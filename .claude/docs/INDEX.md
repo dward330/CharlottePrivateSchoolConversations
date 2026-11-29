@@ -63,6 +63,7 @@ Consolidated, cheap-to-read markdown distilled from the raw PDFs in `source-mate
 
 ### Faith & Spiritual Life (`faith-spiritual-life/`)
 
+- [Carmel Christian School](faith-spiritual-life/carmel-christian.md) — 2 docs
 - [Charlotte Christian School](faith-spiritual-life/charlotte-christian.md) — 2 docs
 - [Covenant Day School](faith-spiritual-life/covenant-day.md) — 2 docs
 - [Hickory Grove Christian School](faith-spiritual-life/hickory-grove-christian.md) — 2 docs
@@ -186,4 +187,4 @@ Consolidated, cheap-to-read markdown distilled from the raw PDFs in `source-mate
 
 
 ## Data layer
-- `src/data/schools.json` — 589 documents across 14 topics and 13 schools.
+- `src/data/schools.json` — 591 documents across 14 topics and 13 schools.

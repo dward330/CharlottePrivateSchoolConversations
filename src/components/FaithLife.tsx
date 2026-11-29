@@ -1,12 +1,14 @@
 // The "Faith & Spiritual Life" research area — the section lead, its stat
-// strip, and the expanded bodies of the ten cards (see data/faithLife.ts for
-// the data and the card contract).
+// strip, and the expanded bodies of the eleven cards (see data/faithLife.ts
+// for the data and the card contract).
 //
 // Built to the Claude Design file "Faith & Spiritual Life Section" (plan
 // `faithlife`, Charlotte Christian first). It REUSES the Learning Support
 // classes (`ls-*`) so the two areas keep one look; the only classes of its own
-// are `fl-articles` (the statement-of-faith list) and `fl-h` (the small
-// in-card heading). Never use an `ad-` prefix, which EasyList hides.
+// are `fl-articles` (the statement-of-faith list), `fl-h` (the small in-card
+// heading), `fl-tenets` and `fl-church-rows` (the Sponsoring Church card's
+// label/detail grid, designed in "Faith & Spiritual Life Section - Carmel
+// Christian"). Never use an `ad-` prefix, which EasyList hides.
 //
 // Three display rules are load-bearing:
 //  - A NOT STATED chip is ALWAYS rendered for a requirement the school's
@@ -21,6 +23,7 @@ import { SHOW_TO_VERIFY } from '../lib/toVerify.ts'
 import { SourceRow } from './SourceRow.tsx'
 import type {
   BeliefsCard,
+  ChurchCard,
   ClassesCard,
   EntriesCard,
   FaithAskCard,
@@ -277,6 +280,35 @@ function BeliefsBody({ data }: { data: BeliefsCard }) {
   )
 }
 
+/**
+ * Sponsoring Church: the church's name and the school's quoted sentence on the
+ * tie, then label/detail rows. Row details carry money ($600), so they go
+ * through localizeMoneyText like every other detail.
+ */
+function ChurchBody({ data }: { data: ChurchCard }) {
+  const { t } = useTranslation()
+  return (
+    <div className="ls-body">
+      <Note
+        note={{ text: data.relationship }}
+        strong={t('faith.churchName', { church: data.church })}
+        className="ls-note ls-note-top"
+      />
+      <div className="fl-church-rows">
+        {data.rows.map((r) => (
+          <div key={r.label} className="ls-row">
+            <div className="ls-row-service">{r.label}</div>
+            <div className="ls-row-detail">{localizeMoneyText(r.detail)}</div>
+          </div>
+        ))}
+      </div>
+      {data.note && <Note note={data.note} />}
+      <VerifyNotes notes={data.verify} />
+      <SourceRow sources={data.sources} className="ls-src" />
+    </div>
+  )
+}
+
 function FamiliesBody({ data }: { data: FamiliesCard }) {
   const { t } = useTranslation()
   const groups = data.groups.filter((g) => g.rows.length > 0)
@@ -393,6 +425,8 @@ export function FaithLifeCardBody({
       return <EntriesBody data={program.groups!} />
     case 'beliefs':
       return <BeliefsBody data={program.beliefs!} />
+    case 'church':
+      return <ChurchBody data={program.church!} />
     case 'families':
       return <FamiliesBody data={program.families!} />
     case 'service':

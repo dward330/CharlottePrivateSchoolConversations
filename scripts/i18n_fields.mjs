@@ -912,6 +912,11 @@ export const PATH_OVERRIDES = new Map([
   ['beliefs.tenets[]', true],
   ['beliefs.outcomes[].name', true],
   ['beliefs.outcomes[].text', true],
+  // Sponsoring Church (plan cmfaithlife): the church's name is a proper noun,
+  // kept as the school prints it; the school's quoted sentence on the tie is
+  // translated whole like every other quote.
+  ['church.church', false],
+  ['church.relationship', true],
   // Note paragraphs and muted follow-ons on every faith card.
   ['chapel.entries[].muted', true],
   ['groups.entries[].muted', true],
@@ -928,6 +933,8 @@ export const PATH_OVERRIDES = new Map([
   ['retreats.note.muted', true],
   ['beliefs.note.strong', true],
   ['beliefs.note.muted', true],
+  ['church.note.strong', true],
+  ['church.note.muted', true],
   ['families.note.strong', true],
   ['families.note.muted', true],
   ['service.note.strong', true],
@@ -941,6 +948,7 @@ export const PATH_OVERRIDES = new Map([
   ['retreats.verify[]', false],
   ['groups.verify[]', false],
   ['beliefs.verify[]', false],
+  ['church.verify[]', false],
   ['families.verify[]', false],
   ['service.verify[]', false],
   ['staff.verify[]', false],

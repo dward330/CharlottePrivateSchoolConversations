@@ -174,27 +174,32 @@ Captured from **Charlotte Country Day**.
 ### Faith & Spiritual Life
 
 Captured from **Hickory Grove Christian** (plan `hgfaithlife`, 2026-11-26), so the capture
-shows the `tenets` and `outcomes` Beliefs blocks. Three schools hold the area: Charlotte
-Christian (added 2026-11-26, plan `faithlife`), Hickory Grove Christian, and Covenant Day
-(added 2026-11-27, plan `cdfaithlife`). A second file, **Faith & Spiritual Life Section -
+shows the `tenets` and `outcomes` Beliefs blocks. Four schools hold the area: Charlotte
+Christian (added 2026-11-26, plan `faithlife`), Hickory Grove Christian, Covenant Day
+(added 2026-11-27, plan `cdfaithlife`) and Carmel Christian (added 2026-11-28, plan
+`cmfaithlife`). A second file, **Faith & Spiritual Life Section -
 Covenant Day**, is captured from Covenant Day (2026-11-27, plan `cdfaithlife`). It shows
 the statement-of-faith list under its heading "Belief statement, in the school’s own words"
 (reworded 2026-11-27 with the user's approval, designed in that file first) and the Retreats
-card. The archive copy `archive/2026-11 pre-hgfaithlife/` is an older Charlotte Christian
+card. A third file, **Faith & Spiritual Life Section - Carmel Christian**, is the only one
+that shows the eleventh card, Sponsoring Church, which only Carmel holds (designed there
+first, 2026-11-28, plan `cmfaithlife`, and re-captured from the built app in that plan's
+Phase 2). The archive copy `archive/2026-11 pre-hgfaithlife/` is an older Charlotte Christian
 capture. The links work once the branch is merged and published.
 
 | Card (link name) | Kind | Held by | Captured from | Deep link |
 |---|---|--:|---|---|
-| `chapel-and-worship` | chapel-and-worship | 3 | Hickory Grove Christian | https://charlotteschoolinsights.com/school/hickory-grove-christian/#faith-and-spiritual-life/chapel-and-worship |
-| `bible-and-faith-classes` | bible-and-faith-classes | 3 | Hickory Grove Christian | https://charlotteschoolinsights.com/school/hickory-grove-christian/#faith-and-spiritual-life/bible-and-faith-classes |
-| `retreats` | retreats | 2 | Covenant Day (second file) | https://charlotteschoolinsights.com/school/covenant-day/#faith-and-spiritual-life/retreats |
-| `small-groups-and-discipleship` | small-groups-and-discipleship | 3 | Hickory Grove Christian | https://charlotteschoolinsights.com/school/hickory-grove-christian/#faith-and-spiritual-life/small-groups-and-discipleship |
-| `what-the-school-believes` | what-the-school-believes | 3 | Hickory Grove Christian | https://charlotteschoolinsights.com/school/hickory-grove-christian/#faith-and-spiritual-life/what-the-school-believes |
-| `what-it-asks-of-families` | what-it-asks-of-families | 3 | Hickory Grove Christian | https://charlotteschoolinsights.com/school/hickory-grove-christian/#faith-and-spiritual-life/what-it-asks-of-families |
-| `service-and-missions` | service-and-missions | 3 | Hickory Grove Christian | https://charlotteschoolinsights.com/school/hickory-grove-christian/#faith-and-spiritual-life/service-and-missions |
-| `who-leads-spiritual-life` | who-leads-spiritual-life | 3 | Hickory Grove Christian | https://charlotteschoolinsights.com/school/hickory-grove-christian/#faith-and-spiritual-life/who-leads-spiritual-life |
-| `faith-life-for-parents` | faith-life-for-parents | 3 | Hickory Grove Christian | https://charlotteschoolinsights.com/school/hickory-grove-christian/#faith-and-spiritual-life/faith-life-for-parents |
-| `ask-the-school` | ask-the-school | 3 | Hickory Grove Christian | https://charlotteschoolinsights.com/school/hickory-grove-christian/#faith-and-spiritual-life/ask-the-school |
+| `chapel-and-worship` | chapel-and-worship | 4 | Hickory Grove Christian | https://charlotteschoolinsights.com/school/hickory-grove-christian/#faith-and-spiritual-life/chapel-and-worship |
+| `bible-and-faith-classes` | bible-and-faith-classes | 4 | Hickory Grove Christian | https://charlotteschoolinsights.com/school/hickory-grove-christian/#faith-and-spiritual-life/bible-and-faith-classes |
+| `retreats` | retreats | 3 | Covenant Day (second file) | https://charlotteschoolinsights.com/school/covenant-day/#faith-and-spiritual-life/retreats |
+| `small-groups-and-discipleship` | small-groups-and-discipleship | 4 | Hickory Grove Christian | https://charlotteschoolinsights.com/school/hickory-grove-christian/#faith-and-spiritual-life/small-groups-and-discipleship |
+| `what-the-school-believes` | what-the-school-believes | 4 | Hickory Grove Christian | https://charlotteschoolinsights.com/school/hickory-grove-christian/#faith-and-spiritual-life/what-the-school-believes |
+| `sponsoring-church` | sponsoring-church | 1 | Carmel Christian (third file) | https://charlotteschoolinsights.com/school/carmel-christian/#faith-and-spiritual-life/sponsoring-church |
+| `what-it-asks-of-families` | what-it-asks-of-families | 4 | Hickory Grove Christian | https://charlotteschoolinsights.com/school/hickory-grove-christian/#faith-and-spiritual-life/what-it-asks-of-families |
+| `service-and-missions` | service-and-missions | 4 | Hickory Grove Christian | https://charlotteschoolinsights.com/school/hickory-grove-christian/#faith-and-spiritual-life/service-and-missions |
+| `who-leads-spiritual-life` | who-leads-spiritual-life | 4 | Hickory Grove Christian | https://charlotteschoolinsights.com/school/hickory-grove-christian/#faith-and-spiritual-life/who-leads-spiritual-life |
+| `faith-life-for-parents` | faith-life-for-parents | 4 | Hickory Grove Christian | https://charlotteschoolinsights.com/school/hickory-grove-christian/#faith-and-spiritual-life/faith-life-for-parents |
+| `ask-the-school` | ask-the-school | 4 | Hickory Grove Christian | https://charlotteschoolinsights.com/school/hickory-grove-christian/#faith-and-spiritual-life/ask-the-school |
 
 ### Student Clubs
 
@@ -395,7 +400,7 @@ names the commit the served build came from.
 
 ```
 # Home
-npm run design:capture -- '--page' '/' '--name' 'Home' '--out' <out> '--refs' 'Home page' '--sha' 'b0bd3adb' '--card-links' 'off' '--interactive' 'the school cards and the language menu'
+npm run design:capture -- '--page' '/' '--name' 'Home' '--out' <out> '--refs' 'Home page' '--sha' 'ebbe7628' '--card-links' 'off' '--interactive' 'the school cards and the language menu'
 
 # Compare Schools
 npm run design:capture -- '--page' '/compare/?topic=college-support&schools=cannon%2Ccarmel-christian%2Ccharlotte-catholic%2Ccharlotte-christian%2Ccharlotte-country-day%2Ccharlotte-latin%2Ccovenant-day%2Cdavidson-day%2Cgaston-day%2Chickory-grove-christian%2Cprovidence-day' '--name' 'Compare Schools' '--out' <out> '--refs' 'every high school, College Support (the default Compare topic)' '--sha' 'ff5ab214' '--interactive' 'the topic and school pickers, row tips and the leader tint'
@@ -469,6 +474,9 @@ npm run design:capture -- '--page' '/school/hickory-grove-christian/' '--name' '
 
 # Faith & Spiritual Life Section - Covenant Day (plan cdfaithlife; the statement-of-faith list, its heading, and Retreats)
 npm run design:capture -- '--page' '/school/covenant-day/' '--name' 'Faith & Spiritual Life Section - Covenant Day' '--out' <out> '--refs' 'Covenant Day (the statement-of-faith list, Retreats, outcomes)' '--sha' '866dc3c4' '--area' 'faith-spiritual-life'
+
+# Faith & Spiritual Life Section - Carmel Christian (plan cmfaithlife; the Sponsoring Church card, only Carmel holds it)
+npm run design:capture -- '--page' '/school/carmel-christian/' '--name' 'Faith & Spiritual Life Section - Carmel Christian' '--out' <out> '--refs' 'Carmel Christian (Sponsoring Church, statement of faith with a mid-article gap)' '--sha' 'ebbe7628' '--area' 'faith-spiritual-life'
 
 # Admissions Section - Covenant Day (plan cdfaithlife; contact lines with email links)
 npm run design:capture -- '--page' '/school/covenant-day/' '--name' 'Admissions Section - Covenant Day' '--out' <out> '--refs' 'Covenant Day (contact lines with email links)' '--sha' '9a256fde' '--area' 'admissions'
@@ -619,6 +627,7 @@ The same table is in the design project as `As Built - Index.md`.
 | Read Reviews Section | captured, replaced 2026-11-25 (plan `readreviews`; the planning mock is gone) |
 | Faith & Spiritual Life Section | captured, replaced 2026-11-26 (plan `faithlife`, English phase; the planning mock is gone); re-captured from Hickory Grove 2026-11-26 (plan `hgfaithlife`) |
 | Faith & Spiritual Life Section - Covenant Day | new 2026-11-27 (plan `cdfaithlife`): designed first with the reworded belief-list heading, then re-captured from the built app at `aad0553a` and verified byte for byte; designed again for the staff email arrow, re-captured at `866dc3c4` |
+| Faith & Spiritual Life Section - Carmel Christian | new 2026-11-28 (plan `cmfaithlife`): designed first for the Sponsoring Church card, before the build; re-captured from the built app in that plan's Phase 2 |
 | Admissions Section - Covenant Day | new 2026-11-27 (plan `cdfaithlife`): designed first for the contact email links, re-captured at `9a256fde`, verified byte for byte |
 | `app-css/app-4.css` | re-written 2026-11-27 (36,652 → 37,172 bytes) for the email-link rules, verified byte for byte; chunks 1–3 unchanged |
 

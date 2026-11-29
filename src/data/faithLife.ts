@@ -1,8 +1,11 @@
-// Structured data for the "Faith & Spiritual Life" research area — ten cards
-// in a fixed order: chapel, Bible classes, retreats, small groups, what the
-// school believes, what it asks of families, service, who leads it, what
-// exists for parents, and the questions to ask on the tour. Every card is
-// optional per school, and a card with zero items is omitted.
+// Structured data for the "Faith & Spiritual Life" research area — eleven
+// cards in a fixed order: chapel, Bible classes, retreats, small groups, what
+// the school believes, the church that sponsors it, what it asks of families,
+// service, who leads it, what exists for parents, and the questions to ask on
+// the tour. Every card is optional per school, and a card with zero items is
+// omitted. The Sponsoring Church card (`church`) was added with Carmel
+// Christian (plan `cmfaithlife`, 2026-11-28), designed first in the Claude
+// Design file "Faith & Spiritual Life Section - Carmel Christian".
 //
 // From the Claude Design file "Faith & Spiritual Life Section" (2026-11-26,
 // plan `faithlife`), built first for Charlotte Christian School. It reuses the
@@ -129,6 +132,23 @@ export type BeliefsCard = {
   verify?: string[]
 }
 
+/**
+ * The school's sponsoring church, from the SCHOOL's own pages only (never the
+ * church's site): how the two are tied (board, appointments, discounts, shared
+ * buildings, church events). Label/detail rows, no status chip.
+ */
+export type ChurchCard = {
+  headline: string
+  /** The church's name as the school prints it. */
+  church: string
+  /** The school's own sentence naming the relationship, quoted. */
+  relationship: string
+  rows: { label: string; detail: string }[]
+  note?: FaithNote
+  sources: Source[]
+  verify?: string[]
+}
+
 export type FamilyRow = {
   label: string
   /** `notStated` = not found on the school's public pages. Never "not required". */
@@ -185,6 +205,7 @@ export type FaithLifeProgram = {
   retreats?: RetreatsCard
   groups?: EntriesCard
   beliefs?: BeliefsCard
+  church?: ChurchCard
   families?: FamiliesCard
   service?: EntriesCard
   staff?: FaithStaffCard
@@ -204,6 +225,7 @@ export const FAITH_LIFE_CARDS = [
   { key: 'retreats', title: 'Retreats' },
   { key: 'groups', title: 'Small Groups & Discipleship' },
   { key: 'beliefs', title: 'What the School Believes' },
+  { key: 'church', title: 'Sponsoring Church' },
   { key: 'families', title: 'What It Asks of Families' },
   { key: 'service', title: 'Service & Missions' },
   { key: 'staff', title: 'Who Leads Spiritual Life' },
@@ -216,6 +238,7 @@ export const FAITH_LIFE_CARDS = [
     | 'retreats'
     | 'groups'
     | 'beliefs'
+    | 'church'
     | 'families'
     | 'service'
     | 'staff'
@@ -236,6 +259,7 @@ export const WIDE_FAITH_CARDS: ReadonlySet<FaithLifeCardKey> = new Set([
   'retreats',
   'groups',
   'beliefs',
+  'church',
   'families',
   'parents',
   'ask',
@@ -244,10 +268,10 @@ export const WIDE_FAITH_CARDS: ReadonlySet<FaithLifeCardKey> = new Set([
 /* ------------------------------------------------------------ school data -- */
 
 /**
- * Per-school entries live in ./faithLife/<slug>.ts. Charlotte Christian,
- * Covenant Day and Hickory Grove Christian are researched; every other school
- * is ABSENT rather than present-and-empty, and with no source-material folder
- * the section never renders on its page.
+ * Per-school entries live in ./faithLife/<slug>.ts. Carmel Christian,
+ * Charlotte Christian, Covenant Day and Hickory Grove Christian are
+ * researched; every other school is ABSENT rather than present-and-empty, and
+ * with no source-material folder the section never renders on its page.
  */
 import {
   localized,
@@ -257,11 +281,13 @@ import {
   hasOverlay,
   type OverlayFile,
 } from '../lib/localizeData.ts'
+import { carmelChristian } from './faithLife/carmel-christian.ts'
 import { charlotteChristian } from './faithLife/charlotte-christian.ts'
 import { covenantDay } from './faithLife/covenant-day.ts'
 import { hickoryGroveChristian } from './faithLife/hickory-grove-christian.ts'
 
 const PROGRAMS: Record<string, FaithLifeProgram> = {
+  'carmel-christian': carmelChristian,
   'charlotte-christian': charlotteChristian,
   'covenant-day': covenantDay,
   'hickory-grove-christian': hickoryGroveChristian,

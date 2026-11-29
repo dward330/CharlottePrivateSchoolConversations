@@ -319,17 +319,21 @@ and city (Niche and SchoolDigger in a browser, GreatSchools by fetch) and record
 ### Faith & Spiritual Life research area
 
 **Faith & Spiritual Life** (slug `faith-spiritual-life`, added 2026-11-26, plan `faithlife`)
-is a ten-card research area for **faith-based schools only**, with **Charlotte Christian**
+is an eleven-card research area for **faith-based schools only**, with **Charlotte Christian**
 first. Its cards, in fixed order: chapel, Bible classes, retreats, small groups, what the
-school believes, what it asks of families, service, who leads it, faith life for parents,
-and questions to ask. It sits after Learning Support and reuses that area's `ls-*`
+school believes, the church that sponsors it, what it asks of families, service, who leads
+it, faith life for parents, and questions to ask. The sponsoring-church card was added with
+Carmel Christian (2026-11-28, plan `cmfaithlife`) and holds only what the school's own
+pages say about the church. It sits after Learning Support and reuses that area's `ls-*`
 components. Later schools are separate plans.
 
 Six rules travel with the area. **Only the school's own public pages are evidence**: no
 third-party page and no church site. **A statement of faith is quoted whole and verbatim**,
 with no summary and no comment, except that the site is rated E for everyone (user,
 2026-11-27): a school's statement on human sexuality is never recorded or printed, even
-inside a statement otherwise quoted whole. **An unpublished requirement is a dashed NOT STATED chip**,
+inside a statement otherwise quoted whole; when that passage sits mid-article, the card
+prints the clean sentences on both sides joined by `…` and says nothing about the gap (user,
+2026-11-28). **An unpublished requirement is a dashed NOT STATED chip**,
 never a blank and never "not required". **No student is named, and no personal staff
 detail is carried** (a directory can print a personal email and a staff member's children).
 **No trip prices or exact travel dates.** **A dated or third-hand document is a lead, never
@@ -339,11 +343,11 @@ School carries the question. It is off Compare (`COMPARE_DEFERRED_TOPICS`) and o
 marked down for lacking it.
 
 **`/faith-life` adds the next school.** It researches the school's own site in two passes
-(no deep-research PDF), re-verifies what the cards would print, scores the ten cards for a
+(no deep-research PDF), re-verifies what the cards would print, scores the eleven cards for a
 go / no-go and checks the draft against what the first build's reviews caught, then hands
 off to `/plan`. Mass, theology courses and clergy go on the existing cards, whose titles
-are shared; material that fits none of them is a new card and needs approval and a Claude
-Design file first.
+are shared, and a sponsoring church, parish or diocese goes on Sponsoring Church; material
+that fits none of the eleven is a new card and needs approval and a Claude Design file first.
 
 See [`src/data/faithLife/README.md`](src/data/faithLife/README.md) and
 [`.claude/skills/faith-life/SKILL.md`](.claude/skills/faith-life/SKILL.md).

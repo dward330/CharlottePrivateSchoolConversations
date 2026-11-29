@@ -7,7 +7,7 @@
 Every level and category of school data this app presents, derived from the code that
 defines it. This is the answer to "what do we hold on a school, and where does it live?"
 
-**13 schools × 14 research areas**, 589 ingested research documents.
+**13 schools × 14 research areas**, 591 ingested research documents.
 
 This file is **generated**. Adding a research area, a card, or a Compare row updates it
 on the next `npm run schema`; `npm run check:schema` fails the build if it has drifted,
@@ -61,7 +61,7 @@ exists yet and **the section does not render at all** for that school.
 | Course Offerings | `course-offerings` | 2 | 2 | 2 | 2 | 2 | 2 | 1 | 4 | 2 | 1 | 3 | 3 | 2 |
 | Global Exposure | `international-travel` | 2 | — | — | 2 | 2 | 2 | — | — | 2 | — | — | 5 | — |
 | Learning Support & Student Services | `learning-support` | 2 | — | 2 | — | 2 | — | — | — | 2 | — | 1 | — | — |
-| Faith & Spiritual Life | `faith-spiritual-life` | — | — | — | 2 | — | — | — | 2 | — | — | 2 | — | — |
+| Faith & Spiritual Life | `faith-spiritual-life` | — | 2 | — | 2 | — | — | — | 2 | — | — | 2 | — | — |
 | Student Clubs | `student-clubs` | 11 | 2 | 2 | 10 | 12 | 9 | 3 | 6 | 11 | 2 | 1 | 9 | 4 |
 | The Arts | `the-arts` | 9 | 2 | 1 | 9 | 9 | 7 | 2 | 8 | 7 | 1 | 3 | 7 | 2 |
 | Sports | `sports` | 19 | 6 | 6 | 20 | 20 | 20 | 2 | 19 | 21 | 5 | 6 | 22 | 2 |
@@ -111,7 +111,7 @@ research dossier folds in behind a structured card.
 
 | Card key | Label | Schools | Distinct subtopic phrasings |
 |---|---|--:|--:|
-| `redesign-research` | Faith & Spiritual Life Research (2026) | 3/13 | 2 |
+| `redesign-research` | Faith & Spiritual Life Research (2026) | 4/13 | 2 |
 
 ### Student Clubs `student-clubs`
 
@@ -1129,6 +1129,7 @@ Root type `FaithLifeProgram` · registry `FAITH_LIFE_CARDS` · `src/data/faithLi
 | `retreats` | Retreats | — |
 | `groups` | Small Groups & Discipleship | — |
 | `beliefs` | What the School Believes | — |
+| `church` | Sponsoring Church | — |
 | `families` | What It Asks of Families | — |
 | `service` | Service & Missions | — |
 | `staff` | Who Leads Spiritual Life | — |
@@ -1144,10 +1145,17 @@ lacking it.
 of faith one article per string, char-for-char, with no summary and no comment.
 One exception: the site is rated E for everyone (user, 2026-11-27), so a school's
 statement on human sexuality is never recorded or printed, even inside a statement
-otherwise quoted whole.
+otherwise quoted whole. When that passage sits inside an article, the card prints
+the clean sentences on both sides joined by `…` and says nothing about the gap
+(user, 2026-11-28).
 `beliefs.tenets` is a list of beliefs the school gives in its own words and is never
 a statement of faith: one whole verbatim item per string, rendered unnumbered.
 `beliefs.outcomes` holds the outcomes a school hopes for, each a name and its line.
+
+**`church` (Sponsoring Church) holds only what the school's own pages say about its
+sponsoring church**: board, appointments, a member discount, shared buildings, church
+events, never the church's site. Added with Carmel Christian (plan `cmfaithlife`,
+2026-11-28). A fact on it is not repeated on `families`.
 
 **An unpublished requirement is `status: 'notStated'`, never a blank** and never
 "not required". The `families` tallies are computed from the rows. When the school's
@@ -1159,9 +1167,9 @@ spoke in chapel is "an Upper School student leader". `staff.people[].email` come
 only from the school's own directory. Trip prices and exact travel dates stay out
 (season and year only), and a dated or third-hand document is a lead, never a fact.
 
-**Schools with data:** 3/13 — absent: `cannon`, `carmel-christian`, `charlotte-catholic`, `charlotte-country-day`, `charlotte-latin`, `charlotte-prep`, `davidson-day`, `gaston-day`, `providence-day`, `trinity-episcopal`
+**Schools with data:** 4/13 — absent: `cannon`, `charlotte-catholic`, `charlotte-country-day`, `charlotte-latin`, `charlotte-prep`, `davidson-day`, `gaston-day`, `providence-day`, `trinity-episcopal`
 
-<details><summary>Types defined in <code>faithLife.ts</code> (19)</summary>
+<details><summary>Types defined in <code>faithLife.ts</code> (20)</summary>
 
 `FaithLead` — `strong`, `muted?`
 
@@ -1187,6 +1195,8 @@ only from the school's own directory. Trip prices and exact travel dates stay ou
 
 `BeliefsCard` — `headline`, `mission?`, `values?`, `tenets?`, `outcomes?`, `note?`, `articles?`, `sources`, `verify?`
 
+`ChurchCard` — `headline`, `church`, `relationship`, `rows`, `note?`, `sources`, `verify?`
+
 `FamilyRow` — `label`, `status`, `detail`
 
 `FamiliesCard` — `headline`, `groups`, `note?`, `sources`, `verify?`
@@ -1197,7 +1207,7 @@ only from the school's own directory. Trip prices and exact travel dates stay ou
 
 `FaithAskCard` — `headline`, `questions`, `asOf`, `verify?`
 
-`FaithLifeProgram` — `colors`, `lead`, `stats`, `chapel?`, `classes?`, `retreats?`, `groups?`, `beliefs?`, `families?`, `service?`, `staff?`, `parents?`, `ask?`
+`FaithLifeProgram` — `colors`, `lead`, `stats`, `chapel?`, `classes?`, `retreats?`, `groups?`, `beliefs?`, `church?`, `families?`, `service?`, `staff?`, `parents?`, `ask?`
 
 </details>
 
@@ -1860,7 +1870,7 @@ sparser in the college-facing areas and no thinner anywhere else.
 | high-school-placement | `placement`, `destinations`, `verdict` | 3/4 |
 | international-travel | — | 0/9 |
 | learning-support | — | 0/6 |
-| faith-spiritual-life | — | 0/10 |
+| faith-spiritual-life | — | 0/11 |
 
 Read from `trinity-episcopal`'s own data files, so it tracks the real page rather than a
 plan. An area at 0 is not necessarily a failure — College Support is 0 by design.

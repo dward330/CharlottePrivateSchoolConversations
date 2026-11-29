@@ -317,7 +317,8 @@
       "of": "68541d89",
       "at": [
         "charlotte-christian:classes.groups[0].rows[1].label",
-        "covenant-day:classes.groups[0].rows[1].label"
+        "covenant-day:classes.groups[0].rows[1].label",
+        "carmel-christian:classes.groups[0].rows[0].label"
       ],
       "t": "Kindergarten"
     },
@@ -334,7 +335,8 @@
       "of": "20673dd7",
       "at": [
         "charlotte-christian:classes.groups[0].rows[2].label",
-        "covenant-day:classes.groups[0].rows[2].label"
+        "covenant-day:classes.groups[0].rows[2].label",
+        "carmel-christian:classes.groups[0].rows[1].label"
       ],
       "t": "1వ తరగతి"
     },
@@ -351,7 +353,8 @@
       "of": "21673f6a",
       "at": [
         "charlotte-christian:classes.groups[0].rows[3].label",
-        "covenant-day:classes.groups[0].rows[3].label"
+        "covenant-day:classes.groups[0].rows[3].label",
+        "carmel-christian:classes.groups[0].rows[2].label"
       ],
       "t": "2వ తరగతి"
     },
@@ -368,7 +371,8 @@
       "of": "226740fd",
       "at": [
         "charlotte-christian:classes.groups[0].rows[4].label",
-        "covenant-day:classes.groups[0].rows[4].label"
+        "covenant-day:classes.groups[0].rows[4].label",
+        "carmel-christian:classes.groups[0].rows[3].label"
       ],
       "t": "3వ తరగతి"
     },
@@ -385,7 +389,8 @@
       "of": "1b6735f8",
       "at": [
         "charlotte-christian:classes.groups[0].rows[5].label",
-        "covenant-day:classes.groups[0].rows[5].label"
+        "covenant-day:classes.groups[0].rows[5].label",
+        "carmel-christian:classes.groups[0].rows[4].label"
       ],
       "t": "4వ తరగతి"
     },
@@ -403,6 +408,7 @@
       "at": [
         "charlotte-christian:classes.groups[1].name",
         "covenant-day:classes.groups[1].name",
+        "carmel-christian:classes.groups[1].name",
         "hickory-grove-christian:classes.groups[1].name"
       ],
       "t": "Middle School"
@@ -953,6 +959,7 @@
       "at": [
         "charlotte-christian:families.headline",
         "covenant-day:families.headline",
+        "carmel-christian:families.headline",
         "hickory-grove-christian:families.headline"
       ],
       "t": "మీరు దరఖాస్తు చేసేటప్పుడు, చేరిన తర్వాత విశ్వాసం గురించి పాఠశాల పబ్లిక్ పేజీలు ఏం చెబుతాయి, ఏం చెప్పకుండా వదిలేస్తాయి."
@@ -963,6 +970,7 @@
       "at": [
         "charlotte-christian:families.groups[0].name",
         "covenant-day:families.groups[0].name",
+        "carmel-christian:families.groups[0].name",
         "hickory-grove-christian:families.groups[0].name"
       ],
       "t": "దరఖాస్తు చేసేటప్పుడు"
@@ -1081,6 +1089,7 @@
       "at": [
         "charlotte-christian:families.groups[1].rows[1].label",
         "covenant-day:families.groups[1].rows[0].label",
+        "carmel-christian:families.groups[1].rows[0].label",
         "hickory-grove-christian:families.groups[1].rows[0].label"
       ],
       "t": "బైబిల్ క్లాసు"
@@ -1147,6 +1156,7 @@
       "at": [
         "charlotte-christian:families.groups[1].rows[5].label",
         "covenant-day:families.groups[1].rows[2].label",
+        "carmel-christian:families.groups[1].rows[5].label",
         "hickory-grove-christian:families.groups[1].rows[3].label"
       ],
       "t": "చాపెల్ హాజరు"
@@ -1157,6 +1167,7 @@
       "at": [
         "charlotte-christian:families.groups[1].rows[5].detail",
         "covenant-day:families.groups[1].rows[2].detail",
+        "carmel-christian:families.groups[1].rows[5].detail",
         "hickory-grove-christian:families.groups[1].rows[3].detail"
       ],
       "t": "చాపెల్ తప్పనిసరా కాదా అనేది పబ్లిక్ పేజీలు చెప్పడం లేదు."
@@ -1617,7 +1628,8 @@
       "text": "a Bible class in every grade",
       "of": "492b06d5",
       "at": [
-        "covenant-day:stats[0].label"
+        "covenant-day:stats[0].label",
+        "carmel-christian:stats[0].label"
       ],
       "t": "ప్రతి తరగతిలో ఒక బైబిల్ క్లాసు"
     },
@@ -1665,7 +1677,8 @@
       "text": "discount for church members",
       "of": "7a38fc6f",
       "at": [
-        "covenant-day:stats[3].label"
+        "covenant-day:stats[3].label",
+        "carmel-christian:stats[3].label"
       ],
       "t": "చర్చి సభ్యులకు రాయితీ"
     },
@@ -1713,7 +1726,8 @@
       "text": "Middle school chapel",
       "of": "c0cec2b7",
       "at": [
-        "covenant-day:chapel.entries[1].title"
+        "covenant-day:chapel.entries[1].title",
+        "carmel-christian:chapel.entries[1].title"
       ],
       "t": "Middle School చాపెల్"
     },
@@ -1826,7 +1840,8 @@
       "of": "374a99f3",
       "at": [
         "covenant-day:classes.groups[0].tally",
-        "covenant-day:classes.groups[1].tally"
+        "covenant-day:classes.groups[1].tally",
+        "carmel-christian:classes.groups[1].tally"
       ],
       "t": "ప్రతి ఏడాది బైబిల్"
     },
@@ -1882,7 +1897,8 @@
       "text": "Grade 5",
       "of": "1c67378b",
       "at": [
-        "covenant-day:classes.groups[0].rows[6].label"
+        "covenant-day:classes.groups[0].rows[6].label",
+        "carmel-christian:classes.groups[0].rows[5].label"
       ],
       "t": "5వ తరగతి"
     },
@@ -1947,6 +1963,7 @@
       "of": "8ab05d33",
       "at": [
         "covenant-day:classes.groups[2].name",
+        "carmel-christian:classes.groups[2].name",
         "hickory-grove-christian:classes.groups[2].name"
       ],
       "t": "High School"
@@ -1997,7 +2014,8 @@
       "text": "A Bible course every year.",
       "of": "f258adb9",
       "at": [
-        "covenant-day:classes.note.strong"
+        "covenant-day:classes.note.strong",
+        "carmel-christian:classes.note.strong"
       ],
       "t": "ప్రతి ఏడాది ఒక బైబిల్ కోర్సు."
     },
@@ -2029,7 +2047,8 @@
       "text": "High school: Windy Gap",
       "of": "763421ce",
       "at": [
-        "covenant-day:retreats.cells[0].title"
+        "covenant-day:retreats.cells[0].title",
+        "carmel-christian:retreats.cells[0].title"
       ],
       "t": "High School: Windy Gap"
     },
@@ -2045,7 +2064,8 @@
       "text": "Middle school: Windy Gap",
       "of": "c710963f",
       "at": [
-        "covenant-day:retreats.cells[1].title"
+        "covenant-day:retreats.cells[1].title",
+        "carmel-christian:retreats.cells[1].title"
       ],
       "t": "Middle School: Windy Gap"
     },
@@ -2389,7 +2409,8 @@
       "text": "Pastor’s recommendation",
       "of": "b1d5c047",
       "at": [
-        "covenant-day:families.groups[0].rows[2].label"
+        "covenant-day:families.groups[0].rows[2].label",
+        "carmel-christian:families.groups[0].rows[2].label"
       ],
       "t": "పాస్టర్ సిఫార్సు"
     },
@@ -2421,7 +2442,8 @@
       "text": "The student’s own faith",
       "of": "7203be33",
       "at": [
-        "covenant-day:families.groups[0].rows[4].label"
+        "covenant-day:families.groups[0].rows[4].label",
+        "carmel-christian:families.groups[0].rows[5].label"
       ],
       "t": "విద్యార్థి సొంత విశ్వాసం"
     },
@@ -2453,7 +2475,8 @@
       "text": "Once you enroll",
       "of": "f37bf47d",
       "at": [
-        "covenant-day:families.groups[1].name"
+        "covenant-day:families.groups[1].name",
+        "carmel-christian:families.groups[1].name"
       ],
       "t": "మీరు చేరిన తర్వాత"
     },
@@ -2775,7 +2798,8 @@
       "text": "Head of School",
       "of": "43515cb8",
       "at": [
-        "covenant-day:staff.people[9].role"
+        "covenant-day:staff.people[9].role",
+        "carmel-christian:staff.people[9].role"
       ],
       "t": "పాఠశాల అధిపతి"
     },
@@ -2871,7 +2895,8 @@
       "text": "Questions the school’s public pages leave open, to bring to a tour or an interview.",
       "of": "0a5de2b7",
       "at": [
-        "covenant-day:ask.headline"
+        "covenant-day:ask.headline",
+        "carmel-christian:ask.headline"
       ],
       "t": "పాఠశాల పబ్లిక్ పేజీలు జవాబు చెప్పకుండా వదిలేసిన ప్రశ్నలు, పాఠశాల సందర్శనకు లేదా ఇంటర్వ్యూకు తీసుకెళ్లడానికి."
     },
@@ -2927,7 +2952,8 @@
       "text": "Which Bible translation do classes use?",
       "of": "5b85035c",
       "at": [
-        "covenant-day:ask.questions[6]"
+        "covenant-day:ask.questions[6]",
+        "carmel-christian:ask.questions[6]"
       ],
       "t": "క్లాసుల్లో ఏ బైబిల్ అనువాదాన్ని వాడతారు?"
     },
@@ -2980,6 +3006,1632 @@
       "t": "నవంబర్ 27, 2026"
     },
     {
+      "text": "Carmel Christian School is “a ministry of Carmel Baptist Church”. Its statement of faith is the Baptist Faith and Message, with the church’s own position papers. Students take Bible in every grade, and chapel meets every week.",
+      "of": "e2d7e863",
+      "at": [
+        "carmel-christian:lead.strong"
+      ],
+      "t": "Carmel Christian School “Carmel Baptist Church పరిచర్యలో భాగం”. దాని విశ్వాస ప్రకటన Baptist Faith and Message, దానితో పాటు చర్చి సొంత వైఖరి పత్రాలు (position papers). విద్యార్థులు ప్రతి తరగతిలో బైబిల్ చదువుతారు, చాపెల్ ప్రతి వారం జరుగుతుంది."
+    },
+    {
+      "text": "Parents are interviewed about their faith. The school says “Carmel serves families who are Christ-followers.”",
+      "of": "67ae68f0",
+      "at": [
+        "carmel-christian:lead.muted"
+      ],
+      "t": "తల్లిదండ్రులను వారి విశ్వాసం గురించి ఇంటర్వ్యూ చేస్తారు. పాఠశాల మాటల్లో: “Carmel క్రీస్తు అనుచరులైన కుటుంబాలకు సేవ చేస్తుంది.”"
+    },
+    {
+      "text": "daily in elementary, a course each year in high school",
+      "of": "0a899782",
+      "at": [
+        "carmel-christian:stats[0].note"
+      ],
+      "t": "Elementaryలో రోజూ, High Schoolలో ప్రతి ఏడాది ఒక కోర్సు"
+    },
+    {
+      "text": "Bible credits to graduate",
+      "of": "0462af41",
+      "at": [
+        "carmel-christian:stats[1].label",
+        "hickory-grove-christian:stats[2].label"
+      ],
+      "t": "గ్రాడ్యుయేట్ కావడానికి బైబిల్ క్రెడిట్లు"
+    },
+    {
+      "text": "of 27 credits in all, one course each year",
+      "of": "0ddc1da8",
+      "at": [
+        "carmel-christian:stats[1].note"
+      ],
+      "t": "మొత్తం 27 క్రెడిట్లలో, ప్రతి ఏడాది ఒక కోర్సు"
+    },
+    {
+      "text": "service hours a year",
+      "of": "61532191",
+      "at": [
+        "carmel-christian:stats[2].label"
+      ],
+      "t": "ఏడాదికి సేవా గంటలు"
+    },
+    {
+      "text": "in high school, plus Impact Week every year",
+      "of": "89a56e70",
+      "at": [
+        "carmel-christian:stats[2].note"
+      ],
+      "t": "High Schoolలో, దానికి తోడు ప్రతి ఏడాది Impact Week"
+    },
+    {
+      "text": "per child, for members of Carmel Baptist Church",
+      "of": "2b8d1275",
+      "at": [
+        "carmel-christian:stats[3].note"
+      ],
+      "t": "ఒక్కో బిడ్డకు, Carmel Baptist Church సభ్యులకు"
+    },
+    {
+      "text": "Chapel meets every week: elementary on Wednesdays, middle and high school on Thursdays. Student praise bands lead the worship.",
+      "of": "085f936d",
+      "at": [
+        "carmel-christian:chapel.headline"
+      ],
+      "t": "చాపెల్ ప్రతి వారం జరుగుతుంది: Elementaryకు బుధవారాల్లో, Middle School, High Schoolకు గురువారాల్లో. విద్యార్థుల స్తుతి బ్యాండ్‌లు ఆరాధనను నడిపిస్తాయి."
+    },
+    {
+      "text": "Elementary chapel",
+      "of": "ae9892da",
+      "at": [
+        "carmel-christian:chapel.entries[0].title",
+        "hickory-grove-christian:chapel.entries[0].title"
+      ],
+      "t": "Elementary చాపెల్"
+    },
+    {
+      "text": "Wednesday mornings in the SC Auditorium, in three groups: K–1st at 8:30, 2nd–3rd at 9:05 and 4th–5th at 9:55.",
+      "of": "3fb7320a",
+      "at": [
+        "carmel-christian:chapel.entries[0].text"
+      ],
+      "t": "బుధవారం ఉదయాల్లో SC Auditoriumలో, మూడు బృందాలుగా: K–1వ తరగతులు 8:30కు, 2వ–3వ తరగతులు 9:05కు, 4వ–5వ తరగతులు 9:55కు."
+    },
+    {
+      "text": "Chapel has worship, teaching and “follow-up small group discussion”. The school says “Parents are always welcome to join us each week.”",
+      "of": "2b24dea0",
+      "at": [
+        "carmel-christian:chapel.entries[0].muted"
+      ],
+      "t": "చాపెల్‌లో ఆరాధన, బోధ, “ఆ తర్వాత చిన్న బృందాల్లో చర్చ” ఉంటాయి. పాఠశాల మాటల్లో: “ప్రతి వారం మాతో చేరడానికి తల్లిదండ్రులకు ఎప్పుడూ స్వాగతం.”"
+    },
+    {
+      "text": "Thursdays, 9:00–9:45 a.m., in the SC Auditorium. The school calls it “a time of worship and relevant, age-appropriate teaching from God’s Word.”",
+      "of": "9d959ba0",
+      "at": [
+        "carmel-christian:chapel.entries[1].text"
+      ],
+      "t": "గురువారాల్లో, ఉదయం 9:00–9:45, SC Auditoriumలో. పాఠశాల దీన్ని “ఆరాధనకు, దేవుని వాక్యం నుంచి సందర్భోచితమైన, వయసుకు తగిన బోధకు సమయం” అని అంటుంది."
+    },
+    {
+      "text": "High school chapel",
+      "of": "5ca2d7f2",
+      "at": [
+        "carmel-christian:chapel.entries[2].title"
+      ],
+      "t": "High School చాపెల్"
+    },
+    {
+      "text": "Thursdays, 10:45–11:30 a.m., in the SC Auditorium. Students worship together and hear “the gospel of God’s grace”.",
+      "of": "54f5eb8d",
+      "at": [
+        "carmel-christian:chapel.entries[2].text"
+      ],
+      "t": "గురువారాల్లో, ఉదయం 10:45–11:30, SC Auditoriumలో. విద్యార్థులు కలిసి ఆరాధిస్తారు, “దేవుని కృపా సువార్త” వింటారు."
+    },
+    {
+      "text": "A student-led praise band leads the worship.",
+      "of": "b709fcc0",
+      "at": [
+        "carmel-christian:chapel.entries[2].muted"
+      ],
+      "t": "విద్యార్థులు నడిపించే ఒక స్తుతి బ్యాండ్ ఆరాధనను నడిపిస్తుంది."
+    },
+    {
+      "text": "Ignite praise bands",
+      "of": "38a144a5",
+      "at": [
+        "carmel-christian:chapel.entries[3].title"
+      ],
+      "t": "Ignite స్తుతి బ్యాండ్‌లు"
+    },
+    {
+      "text": "Worship band students “have opportunities to lead worship during school chapels”. The middle school Ignite Praise Band (grades 7–8, by audition) and the high school Ignite Band lead worship for their peers.",
+      "of": "039aef7b",
+      "at": [
+        "carmel-christian:chapel.entries[3].text"
+      ],
+      "t": "ఆరాధనా బ్యాండ్ విద్యార్థులకు “పాఠశాల చాపెల్‌లలో ఆరాధనను నడిపించే అవకాశాలు ఉంటాయి”. Middle School Ignite Praise Band (7–8 తరగతులు, ఆడిషన్ ద్వారా), High School Ignite Band తమ తోటి విద్యార్థుల కోసం ఆరాధనను నడిపిస్తాయి."
+    },
+    {
+      "text": "Sixth graders can take Ignite the Sound, which teaches “the basics of worship music”.",
+      "of": "5ce3ccb7",
+      "at": [
+        "carmel-christian:chapel.entries[3].muted"
+      ],
+      "t": "ఆరో తరగతి విద్యార్థులు Ignite the Sound తీసుకోవచ్చు; ఇది “ఆరాధనా సంగీతపు ప్రాథమికాంశాలను” నేర్పుతుంది."
+    },
+    {
+      "text": "Special services",
+      "of": "b276a7b0",
+      "at": [
+        "carmel-christian:chapel.entries[4].title"
+      ],
+      "t": "ప్రత్యేక ఆరాధనలు"
+    },
+    {
+      "text": "The 2026–27 calendar lists See You at the Pole in September and high school worship nights in October, January and April. An all-school chapel in the Worship Center opens Imago Dei Week in February.",
+      "of": "cb4bebe7",
+      "at": [
+        "carmel-christian:chapel.entries[4].text"
+      ],
+      "t": "2026–27 క్యాలెండర్‌లో సెప్టెంబర్‌లో See You at the Pole, అక్టోబర్, జనవరి, ఏప్రిల్‌లలో High School ఆరాధనా రాత్రులు ఉన్నాయి. ఫిబ్రవరిలో Worship Centerలో జరిగే పాఠశాల మొత్తం చాపెల్‌తో Imago Dei Week మొదలవుతుంది."
+    },
+    {
+      "text": "It also lists a Baccalaureate service for seniors in the Worship Center in May.",
+      "of": "8d0f0074",
+      "at": [
+        "carmel-christian:chapel.entries[4].muted"
+      ],
+      "t": "మే నెలలో Worship Centerలో చివరి సంవత్సరం విద్యార్థుల కోసం Baccalaureate ఆరాధన (గ్రాడ్యుయేషన్‌కు ముందు జరిగే ఆరాధన) కూడా అందులో ఉంది."
+    },
+    {
+      "text": "Chapel speakers.",
+      "of": "4907b38a",
+      "at": [
+        "carmel-christian:chapel.note.strong"
+      ],
+      "t": "చాపెల్ వక్తలు."
+    },
+    {
+      "text": "Among the steps on its Biblical Unity page, the school lists: “Invited more ethnically diverse pastors and speakers to speak in chapels, classrooms, and other student settings.”",
+      "of": "ee696468",
+      "at": [
+        "carmel-christian:chapel.note.text"
+      ],
+      "t": "తన Biblical Unity పేజీలోని చర్యల్లో పాఠశాల ఇది పేర్కొంటుంది: “చాపెల్‌లు, తరగతి గదులు, ఇతర విద్యార్థి సందర్భాల్లో మాట్లాడటానికి వివిధ జాతి నేపథ్యాల పాస్టర్లను, వక్తలను మరింత ఎక్కువగా ఆహ్వానించాము.”"
+    },
+    {
+      "text": "Bible is taught in every grade, kindergarten through 12th grade. Here is what each grade studies, and the Bible credits a high schooler needs to graduate.",
+      "of": "07e404d8",
+      "at": [
+        "carmel-christian:classes.headline"
+      ],
+      "t": "Kindergarten నుంచి 12వ తరగతి వరకు ప్రతి తరగతిలో బైబిల్ బోధిస్తారు. ప్రతి తరగతి ఏం చదువుతుందో, High School విద్యార్థి గ్రాడ్యుయేట్ కావడానికి అవసరమైన బైబిల్ క్రెడిట్లు ఇక్కడ ఉన్నాయి."
+    },
+    {
+      "text": "In elementary school, “The Bible is not taught as simply a stand-alone class, it is the heart of who we are and is illuminated in all academic courses.”",
+      "of": "2fcf152c",
+      "at": [
+        "carmel-christian:classes.intro.text"
+      ],
+      "t": "Elementary Schoolలో, “బైబిల్‌ను కేవలం ఒక విడి క్లాసుగా బోధించరు; అది మా ఉనికికి గుండెకాయ, అన్ని విద్యా కోర్సుల్లోనూ దాని వెలుగు ప్రసరిస్తుంది.”"
+    },
+    {
+      "text": "Elementary students have daily Bible lessons.",
+      "of": "bd2f052f",
+      "at": [
+        "carmel-christian:classes.intro.muted"
+      ],
+      "t": "Elementary విద్యార్థులకు రోజూ బైబిల్ పాఠాలు ఉంటాయి."
+    },
+    {
+      "text": "Elementary School",
+      "of": "444c2b2d",
+      "at": [
+        "carmel-christian:classes.groups[0].name",
+        "hickory-grove-christian:classes.groups[0].name"
+      ],
+      "t": "Elementary School"
+    },
+    {
+      "text": "Bible every day",
+      "of": "9d765c6c",
+      "at": [
+        "carmel-christian:classes.groups[0].tally",
+        "hickory-grove-christian:classes.groups[0].tally"
+      ],
+      "t": "రోజూ బైబిల్"
+    },
+    {
+      "text": "Familiar Bible truths about God’s loving care.",
+      "of": "d5fc578d",
+      "at": [
+        "carmel-christian:classes.groups[0].rows[0].detail"
+      ],
+      "t": "దేవుని ప్రేమపూర్వక సంరక్షణ గురించి సుపరిచితమైన బైబిల్ సత్యాలు."
+    },
+    {
+      "text": "Familiar Bible truths about God’s relationship to people.",
+      "of": "241568fd",
+      "at": [
+        "carmel-christian:classes.groups[0].rows[1].detail"
+      ],
+      "t": "మనుషులతో దేవుని సంబంధం గురించి సుపరిచితమైన బైబిల్ సత్యాలు."
+    },
+    {
+      "text": "The character of people in the Bible, applied to students’ own lives.",
+      "of": "a0543bdd",
+      "at": [
+        "carmel-christian:classes.groups[0].rows[2].detail"
+      ],
+      "t": "బైబిల్‌లోని వ్యక్తుల స్వభావం, దాన్ని విద్యార్థుల సొంత జీవితాలకు అన్వయించడం."
+    },
+    {
+      "text": "The life of Christ, the early Church, and missions from the time of Paul until now.",
+      "of": "118131e4",
+      "at": [
+        "carmel-christian:classes.groups[0].rows[3].detail"
+      ],
+      "t": "క్రీస్తు జీవితం, ఆదిమ సంఘం, పౌలు కాలం నుంచి ఇప్పటి వరకు మిషన్లు."
+    },
+    {
+      "text": "The basic doctrines of the Church.",
+      "of": "c3f33c4e",
+      "at": [
+        "carmel-christian:classes.groups[0].rows[4].detail"
+      ],
+      "t": "సంఘపు ప్రాథమిక సిద్ధాంతాలు."
+    },
+    {
+      "text": "Old Testament studies on choices and their consequences.",
+      "of": "90cba1a8",
+      "at": [
+        "carmel-christian:classes.groups[0].rows[5].detail"
+      ],
+      "t": "ఎంపికలు, వాటి పర్యవసానాలపై పాత నిబంధన అధ్యయనాలు."
+    },
+    {
+      "text": "Sixth Grade Bible",
+      "of": "ccc2f51e",
+      "at": [
+        "carmel-christian:classes.groups[1].rows[0].label"
+      ],
+      "t": "Sixth Grade Bible"
+    },
+    {
+      "text": "God’s larger story, picking up where 5th grade left off.",
+      "of": "4d60dfc8",
+      "at": [
+        "carmel-christian:classes.groups[1].rows[0].detail"
+      ],
+      "t": "దేవుని విస్తృత కథ, 5వ తరగతి ఆపిన చోటు నుంచి కొనసాగుతుంది."
+    },
+    {
+      "text": "Seventh Grade Bible",
+      "of": "fefe097f",
+      "at": [
+        "carmel-christian:classes.groups[1].rows[1].label"
+      ],
+      "t": "Seventh Grade Bible"
+    },
+    {
+      "text": "The life of Christ. The goal is for students “to develop a personal relationship with Jesus.”",
+      "of": "73382b2b",
+      "at": [
+        "carmel-christian:classes.groups[1].rows[1].detail"
+      ],
+      "t": "క్రీస్తు జీవితం. విద్యార్థులు “యేసుతో వ్యక్తిగత సంబంధాన్ని పెంపొందించుకోవడం” దీని లక్ష్యం."
+    },
+    {
+      "text": "Eighth Grade Bible",
+      "of": "42486ca5",
+      "at": [
+        "carmel-christian:classes.groups[1].rows[2].label"
+      ],
+      "t": "Eighth Grade Bible"
+    },
+    {
+      "text": "Bridging Bible knowledge and daily life, through worldview, philosophy, ethics, history and theology.",
+      "of": "7cde5300",
+      "at": [
+        "carmel-christian:classes.groups[1].rows[2].detail"
+      ],
+      "t": "ప్రపంచ దృక్పథం, తత్వశాస్త్రం, నీతిశాస్త్రం, చరిత్ర, వేదాంతశాస్త్రం ద్వారా బైబిల్ జ్ఞానాన్ని రోజువారీ జీవితంతో అనుసంధానించడం."
+    },
+    {
+      "text": "4 Bible credits to graduate",
+      "of": "f3ba47fd",
+      "at": [
+        "carmel-christian:classes.groups[2].tally",
+        "hickory-grove-christian:classes.groups[2].tally"
+      ],
+      "t": "గ్రాడ్యుయేట్ కావడానికి 4 బైబిల్ క్రెడిట్లు"
+    },
+    {
+      "text": "Biblical Foundations",
+      "of": "7d350a11",
+      "at": [
+        "carmel-christian:classes.groups[2].rows[0].label"
+      ],
+      "t": "Biblical Foundations"
+    },
+    {
+      "text": "The nature and authority of Scripture, the Bible as one story, and Christian living.",
+      "of": "f44d858c",
+      "at": [
+        "carmel-christian:classes.groups[2].rows[0].detail"
+      ],
+      "t": "లేఖనాల స్వభావం, అధికారం, ఒకే కథగా బైబిల్, క్రైస్తవ జీవనం."
+    },
+    {
+      "text": "Apologetics",
+      "of": "93858c8d",
+      "at": [
+        "carmel-christian:classes.groups[2].rows[1].label"
+      ],
+      "t": "Apologetics"
+    },
+    {
+      "text": "How to “explain and support the Christian faith with clarity and confidence.”",
+      "of": "721ffba5",
+      "at": [
+        "carmel-christian:classes.groups[2].rows[1].detail"
+      ],
+      "t": "“క్రైస్తవ విశ్వాసాన్ని స్పష్టతతో, ఆత్మవిశ్వాసంతో వివరించడం, సమర్థించడం” ఎలాగో."
+    },
+    {
+      "text": "Introduction to Worldviews",
+      "of": "03beb3c4",
+      "at": [
+        "carmel-christian:classes.groups[2].rows[2].label"
+      ],
+      "t": "Introduction to Worldviews"
+    },
+    {
+      "text": "The Christian worldview beside five others: secularism, Marxism, postmodernism, new spirituality and Islam.",
+      "of": "d0706e9e",
+      "at": [
+        "carmel-christian:classes.groups[2].rows[2].detail"
+      ],
+      "t": "మరో ఐదు దృక్పథాల పక్కన క్రైస్తవ ప్రపంచ దృక్పథం: లౌకికవాదం, మార్క్సిజం, ఆధునికానంతరవాదం (postmodernism), నూతన ఆధ్యాత్మికత, ఇస్లాం."
+    },
+    {
+      "text": "Understanding the Culture",
+      "of": "033da41c",
+      "at": [
+        "carmel-christian:classes.groups[2].rows[3].label"
+      ],
+      "t": "Understanding the Culture"
+    },
+    {
+      "text": "The last course in the Understanding the Times series.",
+      "of": "db976029",
+      "at": [
+        "carmel-christian:classes.groups[2].rows[3].detail"
+      ],
+      "t": "Understanding the Times సిరీస్‌లో చివరి కోర్సు."
+    },
+    {
+      "text": "Faith electives",
+      "of": "ba940eab",
+      "at": [
+        "carmel-christian:classes.groups[3].name"
+      ],
+      "t": "విశ్వాస ఐచ్ఛిక కోర్సులు"
+    },
+    {
+      "text": "Christian Leadership",
+      "of": "7dddde73",
+      "at": [
+        "carmel-christian:classes.groups[3].rows[0].label",
+        "hickory-grove-christian:groups.entries[3].title"
+      ],
+      "t": "Christian Leadership"
+    },
+    {
+      "text": "A Christ-centered view of leadership in the church. Students apply, with teacher recommendations.",
+      "of": "0a197548",
+      "at": [
+        "carmel-christian:classes.groups[3].rows[0].detail"
+      ],
+      "t": "సంఘంలో నాయకత్వంపై క్రీస్తు కేంద్రిత దృక్పథం. విద్యార్థులు ఉపాధ్యాయుల సిఫార్సులతో దరఖాస్తు చేస్తారు."
+    },
+    {
+      "text": "Young Men and Young Ladies Bible Study",
+      "of": "f94b10a5",
+      "at": [
+        "carmel-christian:classes.groups[3].rows[1].label"
+      ],
+      "t": "Young Men and Young Ladies Bible Study"
+    },
+    {
+      "text": "Weekly Scripture study, discussion and prayer.",
+      "of": "56865486",
+      "at": [
+        "carmel-christian:classes.groups[3].rows[1].detail"
+      ],
+      "t": "వారపు లేఖన అధ్యయనం, చర్చ, ప్రార్థన."
+    },
+    {
+      "text": "Honors Christian Thought",
+      "of": "74ee6b7e",
+      "at": [
+        "carmel-christian:classes.groups[3].rows[2].label"
+      ],
+      "t": "Honors Christian Thought"
+    },
+    {
+      "text": "For students who want to go “above & beyond the scope of their core Bible class”. It does not replace it.",
+      "of": "b87ba0cd",
+      "at": [
+        "carmel-christian:classes.groups[3].rows[2].detail"
+      ],
+      "t": "“తమ ప్రధాన బైబిల్ క్లాసు పరిధిని దాటి, అంతకు మించి” వెళ్లాలనుకునే విద్యార్థుల కోసం. ఇది ఆ క్లాసుకు బదులు కాదు."
+    },
+    {
+      "text": "World Missions: History, Culture, and Future Impact",
+      "of": "ef8b70e4",
+      "at": [
+        "carmel-christian:classes.groups[3].rows[3].label"
+      ],
+      "t": "World Missions: History, Culture, and Future Impact"
+    },
+    {
+      "text": "The history and practice of Christian missions, with talks from missionaries.",
+      "of": "a576c7d6",
+      "at": [
+        "carmel-christian:classes.groups[3].rows[3].detail"
+      ],
+      "t": "క్రైస్తవ మిషన్ల చరిత్ర, ఆచరణ, మిషనరీల ప్రసంగాలతో."
+    },
+    {
+      "text": "High schoolers “will be required to take a Bible Course each year they are enrolled.” Biblical Studies is 4 of the 27 credits needed to graduate.",
+      "of": "6a1021dc",
+      "at": [
+        "carmel-christian:classes.note.text"
+      ],
+      "t": "High School విద్యార్థులు “తాము చదివే ప్రతి ఏడాది ఒక బైబిల్ కోర్సు తీసుకోవాల్సి ఉంటుంది.” గ్రాడ్యుయేట్ కావడానికి అవసరమైన 27 క్రెడిట్లలో 4 బైబిల్ అధ్యయనాలవి."
+    },
+    {
+      "text": "The school does not print a credit for each course.",
+      "of": "09d96572",
+      "at": [
+        "carmel-christian:classes.note.muted"
+      ],
+      "t": "ఒక్కో కోర్సుకు ఎంత క్రెడిట్ వస్తుందో పాఠశాల ప్రచురించడం లేదు."
+    },
+    {
+      "text": "Middle and high school start the year with a fall retreat at Windy Gap, a Young Life camp in the North Carolina mountains. Every student is expected to go.",
+      "of": "28dc7bbf",
+      "at": [
+        "carmel-christian:retreats.headline"
+      ],
+      "t": "Middle School, High School ఏడాదిని Windy Gapలో ఒక శరత్కాల రిట్రీట్‌తో ప్రారంభిస్తాయి; ఇది North Carolina కొండ ప్రాంతాల్లోని ఒక Young Life క్యాంప్. ప్రతి విద్యార్థి వెళ్లాలని ఆశిస్తారు."
+    },
+    {
+      "text": "A retreat that “focuses on a spiritual theme featuring teaching, discussion times and team-building activities.”",
+      "of": "81080bab",
+      "at": [
+        "carmel-christian:retreats.cells[0].text"
+      ],
+      "t": "“బోధ, చర్చా సమయాలు, జట్టు నిర్మాణ కార్యకలాపాలతో ఒక ఆత్మీయ ఇతివృత్తంపై దృష్టి పెట్టే” రిట్రీట్."
+    },
+    {
+      "text": "Students start the school year together “in the mountains of North Carolina”, with worship and small groups by grade. They “develop and grow their relationship with Christ.”",
+      "of": "a6c0baec",
+      "at": [
+        "carmel-christian:retreats.cells[1].text"
+      ],
+      "t": "విద్యార్థులు విద్యా సంవత్సరాన్ని “North Carolina కొండల్లో” కలిసి ప్రారంభిస్తారు; తరగతుల వారీగా ఆరాధన, చిన్న బృందాలు ఉంటాయి. వారు “క్రీస్తుతో తమ సంబంధాన్ని పెంపొందించుకుని, బలపరచుకుంటారు.”"
+    },
+    {
+      "text": "Elementary and middle school: Connexion Week",
+      "of": "224b0b4a",
+      "at": [
+        "carmel-christian:retreats.cells[2].title"
+      ],
+      "t": "Elementary, Middle School: Connexion Week"
+    },
+    {
+      "text": "“This is a spiritual emphasis week that serves as a catalyst for spiritual growth early in the second semester.”",
+      "of": "506d6fd5",
+      "at": [
+        "carmel-christian:retreats.cells[2].text"
+      ],
+      "t": "“ఇది ఆత్మీయ ప్రాధాన్య వారం; రెండో సెమిస్టర్ ప్రారంభంలో ఆత్మీయ ఎదుగుదలకు ఇది ఉత్ప్రేరకంగా పనిచేస్తుంది.”"
+    },
+    {
+      "text": "Expected of every student.",
+      "of": "05e3edac",
+      "at": [
+        "carmel-christian:retreats.note.strong"
+      ],
+      "t": "ప్రతి విద్యార్థి నుంచి ఆశిస్తారు."
+    },
+    {
+      "text": "“All high school students are expected to attend the Windy Gap retreat unless parents have received approval from the High School Principal.”",
+      "of": "74ca1fcd",
+      "at": [
+        "carmel-christian:retreats.note.text"
+      ],
+      "t": "“తల్లిదండ్రులు High School ప్రిన్సిపల్ నుంచి అనుమతి పొందితే తప్ప, High School విద్యార్థులందరూ Windy Gap రిట్రీట్‌కు హాజరు కావాలని ఆశిస్తారు.”"
+    },
+    {
+      "text": "The middle school rule is the same, with the Middle School Principal. A day’s absence is counted for each day a student misses.",
+      "of": "f566953c",
+      "at": [
+        "carmel-christian:retreats.note.muted"
+      ],
+      "t": "Middle School నియమం కూడా ఇదే, అక్కడ Middle School ప్రిన్సిపల్ అనుమతి ఇస్తారు. విద్యార్థి హాజరుకాని ప్రతి రోజుకు ఒక రోజు గైర్హాజరు లెక్కిస్తారు."
+    },
+    {
+      "text": "Weekly small groups in middle and high school, student prayer teams, and an early-morning Bible study for high schoolers.",
+      "of": "69dccd4a",
+      "at": [
+        "carmel-christian:groups.headline"
+      ],
+      "t": "Middle School, High Schoolలో వారపు చిన్న బృందాలు, విద్యార్థి ప్రార్థనా బృందాలు, High School విద్యార్థుల కోసం ఉదయాన్నే జరిగే బైబిల్ అధ్యయనం."
+    },
+    {
+      "text": "House",
+      "of": "b532b2fb",
+      "at": [
+        "carmel-christian:groups.entries[0].title"
+      ],
+      "t": "House"
+    },
+    {
+      "text": "Students meet “in small groups by same gender and grade level once a week to begin their Chapel Day”.",
+      "of": "fd0c060e",
+      "at": [
+        "carmel-christian:groups.entries[0].text"
+      ],
+      "t": "విద్యార్థులు “తమ చాపెల్ రోజును ప్రారంభించడానికి వారానికి ఒకసారి ఒకే లింగం, ఒకే తరగతి వారీగా చిన్న బృందాల్లో” కలుస్తారు."
+    },
+    {
+      "text": "Crew",
+      "of": "15f02898",
+      "at": [
+        "carmel-christian:groups.entries[1].title"
+      ],
+      "t": "Crew"
+    },
+    {
+      "text": "Weekly “Crew” groups build relationships between students and teachers.",
+      "of": "f921b989",
+      "at": [
+        "carmel-christian:groups.entries[1].text"
+      ],
+      "t": "వారపు “Crew” బృందాలు విద్యార్థులు, ఉపాధ్యాయుల మధ్య సంబంధాలను నిర్మిస్తాయి."
+    },
+    {
+      "text": "HS Bible Study",
+      "of": "480af6e7",
+      "at": [
+        "carmel-christian:groups.entries[2].title"
+      ],
+      "t": "High School బైబిల్ అధ్యయనం"
+    },
+    {
+      "text": "The 2026–27 calendar lists it on Tuesdays and Fridays, 7:00–7:45 a.m., in room S202.",
+      "of": "4a11e773",
+      "at": [
+        "carmel-christian:groups.entries[2].text"
+      ],
+      "t": "2026–27 క్యాలెండర్‌లో ఇది మంగళవారాలు, శుక్రవారాల్లో, ఉదయం 7:00–7:45, S202 గదిలో ఉంది."
+    },
+    {
+      "text": "Prayer teams and student-led groups",
+      "of": "ebc5a992",
+      "at": [
+        "carmel-christian:groups.entries[3].title"
+      ],
+      "t": "ప్రార్థనా బృందాలు, విద్యార్థులు నడిపించే బృందాలు"
+    },
+    {
+      "text": "Students meet “with prayer teams to pray for each other and the school”. They also study God’s Word in student-led groups planned by the Christian Leadership Crew.",
+      "of": "4c8b6982",
+      "at": [
+        "carmel-christian:groups.entries[3].text"
+      ],
+      "t": "విద్యార్థులు “ఒకరి కోసం ఒకరు, పాఠశాల కోసం ప్రార్థించడానికి ప్రార్థనా బృందాలతో” కలుస్తారు. Christian Leadership Crew ప్రణాళిక చేసే, విద్యార్థులు నడిపించే బృందాల్లో వారు దేవుని వాక్యాన్ని కూడా అధ్యయనం చేస్తారు."
+    },
+    {
+      "text": "ABLE",
+      "of": "e20fa2d5",
+      "at": [
+        "carmel-christian:groups.entries[4].title"
+      ],
+      "t": "ABLE"
+    },
+    {
+      "text": "The high school’s discipleship model: Abiding in Christ, Building Relationships, Living out the Gospel with Everything.",
+      "of": "64706170",
+      "at": [
+        "carmel-christian:groups.entries[4].text"
+      ],
+      "t": "High School శిష్యరిక నమూనా: క్రీస్తులో నిలిచి ఉండటం (Abiding in Christ), సంబంధాలను నిర్మించుకోవడం (Building Relationships), అన్నింటితో సువార్తను ఆచరించడం (Living out the Gospel with Everything)."
+    },
+    {
+      "text": "Coaches disciple too.",
+      "of": "e03d1ae0",
+      "at": [
+        "carmel-christian:groups.note.strong"
+      ],
+      "t": "కోచ్‌లు కూడా శిష్యులుగా తీర్చిదిద్దుతారు."
+    },
+    {
+      "text": "The athletics mission is “to disciple student-athletes in academic and athletic distinction through faith, servant leadership, and competitive excellence.”",
+      "of": "3d6b376e",
+      "at": [
+        "carmel-christian:groups.note.text"
+      ],
+      "t": "క్రీడా కార్యక్రమ లక్ష్యం “విశ్వాసం, సేవక నాయకత్వం, పోటీలో శ్రేష్ఠత ద్వారా విద్యా, క్రీడా ప్రావీణ్యంలో విద్యార్థి-క్రీడాకారులను శిష్యులుగా తీర్చిదిద్దడం.”"
+    },
+    {
+      "text": "The school’s mission, the five traits it hopes to see in every graduate, what it says about unity, and its statement of faith, in the school’s own words.",
+      "of": "8f0db382",
+      "at": [
+        "carmel-christian:beliefs.headline"
+      ],
+      "t": "పాఠశాల లక్ష్యం, ప్రతి గ్రాడ్యుయేట్‌లో అది చూడాలని ఆశించే ఐదు లక్షణాలు, ఐక్యత గురించి అది చెప్పేది, దాని విశ్వాస ప్రకటన, పాఠశాల సొంత మాటల్లో."
+    },
+    {
+      "text": "“Carmel Christian School exists to provide an excellent education built on biblical truth which equips students to reflect Christ to the world.”",
+      "of": "1fbdef1b",
+      "at": [
+        "carmel-christian:beliefs.mission"
+      ],
+      "t": "“బైబిల్ సత్యంపై నిర్మించిన, విద్యార్థులు లోకానికి క్రీస్తును ప్రతిబింబించేలా వారిని సన్నద్ధం చేసే శ్రేష్ఠమైన విద్యను అందించడానికే Carmel Christian School ఉంది.”"
+    },
+    {
+      "text": "Prepared",
+      "of": "44b2d2c8",
+      "at": [
+        "carmel-christian:beliefs.outcomes[0].name"
+      ],
+      "t": "సన్నద్ధులు"
+    },
+    {
+      "text": "Our graduates will be equipped for the next step and for lifelong learning.",
+      "of": "db9df798",
+      "at": [
+        "carmel-christian:beliefs.outcomes[0].text"
+      ],
+      "t": "మా గ్రాడ్యుయేట్లు తదుపరి అడుగుకూ, జీవితాంతం నేర్చుకోవడానికీ సన్నద్ధులై ఉంటారు."
+    },
+    {
+      "text": "Relational",
+      "of": "3e91ce64",
+      "at": [
+        "carmel-christian:beliefs.outcomes[1].name"
+      ],
+      "t": "సత్సంబంధాలు గలవారు"
+    },
+    {
+      "text": "Our graduates will humbly lead others.",
+      "of": "abaceb29",
+      "at": [
+        "carmel-christian:beliefs.outcomes[1].text"
+      ],
+      "t": "మా గ్రాడ్యుయేట్లు వినయంతో ఇతరులను నడిపిస్తారు."
+    },
+    {
+      "text": "Responsible",
+      "of": "d5fd68e3",
+      "at": [
+        "carmel-christian:beliefs.outcomes[2].name"
+      ],
+      "t": "బాధ్యతాయుతులు"
+    },
+    {
+      "text": "Our graduates will positively transform their environments at home, at work, in the church, and in their community.",
+      "of": "d6caa503",
+      "at": [
+        "carmel-christian:beliefs.outcomes[2].text"
+      ],
+      "t": "మా గ్రాడ్యుయేట్లు ఇంట్లో, పనిలో, చర్చిలో, తమ సమాజంలో తమ పరిసరాలను సానుకూలంగా మారుస్తారు."
+    },
+    {
+      "text": "Gospel-Driven",
+      "of": "711dd1c6",
+      "at": [
+        "carmel-christian:beliefs.outcomes[3].name"
+      ],
+      "t": "సువార్త ప్రేరితులు"
+    },
+    {
+      "text": "Our graduates will live confidently in Christ: with love and without fear.",
+      "of": "bca6a619",
+      "at": [
+        "carmel-christian:beliefs.outcomes[3].text"
+      ],
+      "t": "మా గ్రాడ్యుయేట్లు క్రీస్తులో ఆత్మవిశ్వాసంతో జీవిస్తారు: ప్రేమతో, భయం లేకుండా."
+    },
+    {
+      "text": "Passionate",
+      "of": "c185aa5a",
+      "at": [
+        "carmel-christian:beliefs.outcomes[4].name"
+      ],
+      "t": "తపన గలవారు"
+    },
+    {
+      "text": "Our graduates will surrender themselves and their resources in service to God and others.",
+      "of": "8409d860",
+      "at": [
+        "carmel-christian:beliefs.outcomes[4].text"
+      ],
+      "t": "మా గ్రాడ్యుయేట్లు దేవునికి, ఇతరులకు సేవ చేయడంలో తమను తాము, తమ వనరులను సమర్పించుకుంటారు."
+    },
+    {
+      "text": "Carmel Christian School seeks to create a welcoming environment for all people with an intentional focus on welcoming and embracing those from various ethnic and racial backgrounds.",
+      "of": "2a279dce",
+      "at": [
+        "carmel-christian:beliefs.tenets[0]"
+      ],
+      "t": "Carmel Christian School అందరికీ స్వాగతం పలికే వాతావరణాన్ని సృష్టించాలని కోరుకుంటుంది; వివిధ జాతి, వర్ణ నేపథ్యాల వారిని స్వాగతించడం, అక్కున చేర్చుకోవడంపై ఉద్దేశపూర్వక దృష్టితో."
+    },
+    {
+      "text": "We value and cherish the uniqueness and dignity of each person, believing a diverse community creates a dynamic school.",
+      "of": "480b0fd4",
+      "at": [
+        "carmel-christian:beliefs.tenets[1]"
+      ],
+      "t": "వైవిధ్యమైన సమాజం చైతన్యవంతమైన పాఠశాలను సృష్టిస్తుందని నమ్ముతూ, ప్రతి వ్యక్తి విశిష్టతను, గౌరవాన్ని మేము విలువైనదిగా భావించి, ప్రేమిస్తాము."
+    },
+    {
+      "text": "Galatians 3:28 teaches that we are one family in Christ. We believe our community is enhanced by embracing the differences God has designed in all of his creation.",
+      "of": "788f5c50",
+      "at": [
+        "carmel-christian:beliefs.tenets[2]"
+      ],
+      "t": "క్రీస్తులో మనం ఒకే కుటుంబమని Galatians 3:28 బోధిస్తుంది. దేవుడు తన సృష్టి అంతటిలో రూపొందించిన తేడాలను అక్కున చేర్చుకోవడం ద్వారా మా సమాజం మరింత మెరుగవుతుందని మేము నమ్ముతాము."
+    },
+    {
+      "text": "The Christian Worldview declares that every human being has dignity, worth and value as those made in the image of God.",
+      "of": "07d3e535",
+      "at": [
+        "carmel-christian:beliefs.tenets[3]"
+      ],
+      "t": "దేవుని స్వరూపంలో సృష్టించబడినవారిగా ప్రతి మనిషికీ గౌరవం, యోగ్యత, విలువ ఉన్నాయని క్రైస్తవ ప్రపంచ దృక్పథం ప్రకటిస్తుంది."
+    },
+    {
+      "text": "We condemn racism in any form and teach that racial discrimination, bias, and claims of racial superiority are contrary to scripture.",
+      "of": "1b6262fe",
+      "at": [
+        "carmel-christian:beliefs.tenets[4]"
+      ],
+      "t": "ఏ రూపంలో ఉన్న జాత్యహంకారాన్నైనా మేము ఖండిస్తాము; జాతి వివక్ష, పక్షపాతం, జాతి ఆధిక్యత వాదనలు లేఖనాలకు విరుద్ధమని బోధిస్తాము."
+    },
+    {
+      "text": "The church’s statement of faith.",
+      "of": "7b288973",
+      "at": [
+        "carmel-christian:beliefs.note.strong"
+      ],
+      "t": "చర్చి విశ్వాస ప్రకటన."
+    },
+    {
+      "text": "The school prints portions of the Baptist Faith and Message, then Carmel Baptist Church position papers.",
+      "of": "13a6c29a",
+      "at": [
+        "carmel-christian:beliefs.note.text"
+      ],
+      "t": "పాఠశాల Baptist Faith and Message నుంచి కొన్ని భాగాలను, ఆ తర్వాత Carmel Baptist Church వైఖరి పత్రాలను (position papers) ప్రచురిస్తుంది."
+    },
+    {
+      "text": "“The Holy Bible was written by men divinely inspired and is God's revelation of Himself to man. It is a perfect treasure of divine instruction. It has God for its author, salvation for its end, and truth, without any mixture of error, for its matter.”",
+      "of": "951394db",
+      "at": [
+        "carmel-christian:beliefs.articles[0]"
+      ],
+      "t": "“పరిశుద్ధ బైబిల్‌ను దైవావేశం పొందిన మనుషులు రాశారు; అది దేవుడు మానవునికి తనను తాను ప్రత్యక్షపరచుకున్నది. అది దైవిక ఉపదేశపు పరిపూర్ణ నిధి. దాని రచయిత దేవుడు, దాని గమ్యం రక్షణ, దాని విషయం ఏ దోషమూ కలవని సత్యం.”"
+    },
+    {
+      "text": "“There is one and only one living and true God. The eternal triune God reveals Himself to us as Father, Son, and Holy Spirit, with distinct personal attributes, but without division of nature, essence, or being.”",
+      "of": "0212be4a",
+      "at": [
+        "carmel-christian:beliefs.articles[1]"
+      ],
+      "t": "“సజీవుడు, సత్యవంతుడు అయిన దేవుడు ఒక్కడే, ఒక్కడు మాత్రమే. నిత్యుడైన త్రియేక దేవుడు తండ్రి, కుమారుడు, పరిశుద్ధాత్మగా మనకు తనను తాను ప్రత్యక్షపరచుకుంటాడు; వారికి వేర్వేరు వ్యక్తిగత లక్షణాలు ఉన్నాయి, కానీ స్వభావంలో, సారంలో, అస్తిత్వంలో విభజన లేదు.”"
+    },
+    {
+      "text": "“Christ is the eternal Son of God. In His substitutionary death on the cross He made provision for the redemption of men from sin. He was raised from the dead, He ascended into heaven, and He and is now exalted at the right hand of God where He is the One Mediator, fully God, fully man, in whose Person is effected the reconciliation between God and man.”",
+      "of": "06fe6bcc",
+      "at": [
+        "carmel-christian:beliefs.articles[2]"
+      ],
+      "t": "“క్రీస్తు దేవుని నిత్య కుమారుడు. సిలువపై తన ప్రత్యామ్నాయ మరణంలో ఆయన మనుషులకు పాపం నుంచి విమోచన కలిగే ఏర్పాటు చేశాడు. ఆయన మృతులలో నుంచి లేపబడ్డాడు, పరలోకానికి ఆరోహణమయ్యాడు, ఇప్పుడు దేవుని కుడి వైపున హెచ్చించబడి ఉన్నాడు; అక్కడ ఆయనే ఏకైక మధ్యవర్తి, సంపూర్ణంగా దేవుడు, సంపూర్ణంగా మానవుడు; ఆయన వ్యక్తిత్వంలోనే దేవునికీ మానవునికీ మధ్య సమాధానం నెరవేరుతుంది.”"
+    },
+    {
+      "text": "“The Holy Spirit is the Spirit of God, fully divine. Through illumination He enables men to understand truth. At the moment of regeneration He baptizes every believer into the Body of Christ. He seals the believer unto the day of final redemption. He enlightens and empowers the believer and the church in worship, evangelism, and service.”",
+      "of": "0614d712",
+      "at": [
+        "carmel-christian:beliefs.articles[3]"
+      ],
+      "t": "“పరిశుద్ధాత్మ దేవుని ఆత్మ, సంపూర్ణంగా దైవం. తన వెలుగు ద్వారా ఆయన మనుషులు సత్యాన్ని అర్థం చేసుకునేలా చేస్తాడు. నూతన జన్మ కలిగే క్షణంలో ఆయన ప్రతి విశ్వాసికీ క్రీస్తు శరీరంలోకి బాప్తిస్మమిస్తాడు. తుది విమోచన దినం వరకు ఆయన విశ్వాసిపై ముద్ర వేస్తాడు. ఆరాధన, సువార్త ప్రచారం, సేవలో ఆయన విశ్వాసికీ సంఘానికీ వెలుగునిచ్చి, శక్తినిస్తాడు.”"
+    },
+    {
+      "text": "“Man is the special creation of God, made in His own image. … By his free choice man sinned against God and brought sin into the human race. Only the grace of God can bring man into His holy fellowship and enable man to fulfill the creative purpose of God. God created man in His own image; therefore, every person of every race possesses full dignity and is worthy of respect and Christian love.”",
+      "of": "7c5daa67",
+      "at": [
+        "carmel-christian:beliefs.articles[4]"
+      ],
+      "t": "“మానవుడు దేవుని ప్రత్యేక సృష్టి, ఆయన సొంత స్వరూపంలో చేయబడ్డాడు. … తన స్వేచ్ఛా ఎంపికతో మానవుడు దేవునికి వ్యతిరేకంగా పాపం చేసి, మానవజాతిలోకి పాపాన్ని తెచ్చాడు. దేవుని కృప మాత్రమే మానవుణ్ణి ఆయన పరిశుద్ధ సహవాసంలోకి తీసుకురాగలదు, దేవుని సృష్టి ఉద్దేశాన్ని నెరవేర్చేలా మానవునికి శక్తినివ్వగలదు. దేవుడు మానవుణ్ణి తన సొంత స్వరూపంలో సృష్టించాడు; కాబట్టి ప్రతి జాతిలోని ప్రతి వ్యక్తికీ సంపూర్ణ గౌరవం ఉంది, ప్రతి ఒక్కరూ మర్యాదకు, క్రైస్తవ ప్రేమకు అర్హులు.”"
+    },
+    {
+      "text": "“Salvation involves the redemption of the whole man, and is offered freely to all who accept Jesus Christ as Lord and Saviour, who by His own blood obtained eternal redemption for the believer. There is no salvation apart from personal faith in Jesus Christ as Lord.”",
+      "of": "195b19db",
+      "at": [
+        "carmel-christian:beliefs.articles[5]"
+      ],
+      "t": "“రక్షణలో సంపూర్ణ మానవుని విమోచన ఇమిడి ఉంది; యేసు క్రీస్తును ప్రభువుగా, రక్షకుడిగా అంగీకరించే వారందరికీ అది ఉచితంగా అందించబడుతుంది; ఆయన తన సొంత రక్తం ద్వారా విశ్వాసి కోసం నిత్య విమోచనను సంపాదించాడు. యేసు క్రీస్తును ప్రభువుగా వ్యక్తిగతంగా విశ్వసించకుండా రక్షణ లేదు.”"
+    },
+    {
+      "text": "“Election is the gracious purpose of God, according to which He regenerates, justifies, sanctifies, and glorifies sinners. Those whom God has accepted in Christ, and sanctified by His Spirit, will never fall away from the state of grace, but shall persevere to the end.”",
+      "of": "d706d0ff",
+      "at": [
+        "carmel-christian:beliefs.articles[6]"
+      ],
+      "t": "“ఎన్నిక అనేది దేవుని కృపాపూర్వక సంకల్పం; దాని ప్రకారం ఆయన పాపులకు నూతన జన్మనిస్తాడు, వారిని నీతిమంతులుగా తీరుస్తాడు, పరిశుద్ధపరుస్తాడు, మహిమపరుస్తాడు. దేవుడు క్రీస్తులో అంగీకరించి, తన ఆత్మ ద్వారా పరిశుద్ధపరచినవారు కృపా స్థితి నుంచి ఎన్నడూ తొలగిపోరు, చివరి వరకు స్థిరంగా నిలుస్తారు.”"
+    },
+    {
+      "text": "“A New Testament church of the Lord Jesus Christ is an autonomous local congregation of baptized believers, associated by covenant in the faith and fellowship of the gospel; observing the two ordinances of Christ, governed by His laws, exercising the gifts, rights, and privileges invested in them by His Word, and seeking to extend the gospel to the ends of the earth.”",
+      "of": "17a47144",
+      "at": [
+        "carmel-christian:beliefs.articles[7]"
+      ],
+      "t": "“ప్రభువైన యేసు క్రీస్తు యొక్క కొత్త నిబంధన సంఘం అనేది బాప్తిస్మం పొందిన విశ్వాసుల స్వయంప్రతిపత్తి గల స్థానిక సమాజం; వారు సువార్త విశ్వాసంలో, సహవాసంలో ఒడంబడిక ద్వారా కలిసి ఉంటారు; క్రీస్తు ఏర్పరచిన రెండు విధులను (ordinances) పాటిస్తారు, ఆయన నియమాలచే పాలించబడతారు, ఆయన వాక్యం తమకు ఇచ్చిన వరాలను, హక్కులను, అధికారాలను వినియోగిస్తారు, సువార్తను భూదిగంతముల వరకు విస్తరింపజేయడానికి కృషి చేస్తారు.”"
+    },
+    {
+      "text": "“All Christians are under obligation to seek to make the will of Christ supreme in our own lives and in human society. … We should work to provide for the orphaned, the needy, the abused, the aged, the helpless, and the sick. We should speak on behalf of the unborn and contend for the sanctity of all human life from conception to natural death.”",
+      "of": "0fbe81ed",
+      "at": [
+        "carmel-christian:beliefs.articles[8]"
+      ],
+      "t": "“మన సొంత జీవితాల్లో, మానవ సమాజంలో క్రీస్తు చిత్తమే సర్వోన్నతమయ్యేలా కృషి చేయాల్సిన బాధ్యత క్రైస్తవులందరిపై ఉంది. … అనాథలు, అవసరంలో ఉన్నవారు, వేధింపులకు గురైనవారు, వృద్ధులు, నిస్సహాయులు, రోగుల అవసరాలు తీర్చడానికి మనం కృషి చేయాలి. ఇంకా పుట్టని శిశువుల పక్షాన మనం మాట్లాడాలి, గర్భధారణ నుంచి సహజ మరణం వరకు సమస్త మానవ జీవిత పవిత్రత కోసం పోరాడాలి.”"
+    },
+    {
+      "text": "“Biblical Worldview - A biblical worldview begins with the infallible, unchanging source of truth: the Word of God. Through the Scriptures, God chooses to reveal His nature and character to His creation – namely mankind, who God created in His own image. However, according to a biblical worldview, instead of faithfully walking with God, mankind rebelled, sinning against God. As a result, suffering and death entered the world and mankind’s fellowship with God was broken. Mankind was helpless, in their own strength, to restore this relationship with God. However, Jesus, as a perfect, spotless sacrifice, died in the place of guilty sinners and provided a way to restore that which was broken. All who trust in Him alone as their Savior and Lord now have the privilege of living for Him and eagerly awaiting His return when He will finally put an end to pain, death, and suffering. The Christian worldview is comprehensive as the Bible makes no distinction between one’s “religious” and “secular” life. In fact, it would be wrong to do so. The Christian worldview, rightly applied, will affect literally every aspect of one’s life. As an outflow of our adoption of a Christian worldview, Carmel Baptist Church believes that every human being has dignity, worth and value as those made in the image of God (Gen. 1:27; Col 1:13-15; Mk. 10:1-12). The greatest problem facing mankind is the sin nature inside of the human heart. (Matt 15:18-20; Rom. 3:10-12). It is from this sin nature that atrocities are committed against human beings. (Mk. 7:21-23; Rom. 8:7). The gospel -- the good news of the life, death, burial and resurrection of Jesus and how, through faith in Him, we can be reconciled to God -- is the only lasting solution to the challenges facing our world. (Gal. 3:25-29; Eph 2:11-22) While everyone subscribes to a worldview -- whether knowingly or unknowingly -- because God Himself created us and provided His Word to follow, the Biblical worldview is the only worldview that Carmel recognizes as accurate, truthful and valid. We, therefore, will preach, teach, encourage and live as God mandates in His Word - so that we might be to the praise of His glory (Eph. 1:12).”",
+      "of": "26350c46",
+      "at": [
+        "carmel-christian:beliefs.articles[9]"
+      ],
+      "t": "“బైబిల్ ప్రపంచ దృక్పథం - బైబిల్ ప్రపంచ దృక్పథం తప్పిపోని, మారని సత్య మూలంతో మొదలవుతుంది: అదే దేవుని వాక్యం. లేఖనాల ద్వారా దేవుడు తన స్వభావాన్ని, శీలాన్ని తన సృష్టికి – అంటే, దేవుడు తన సొంత స్వరూపంలో సృష్టించిన మానవజాతికి – ప్రత్యక్షపరచాలని ఎంచుకుంటాడు. అయితే, బైబిల్ ప్రపంచ దృక్పథం ప్రకారం, మానవజాతి దేవునితో విశ్వాసంగా నడవకుండా తిరుగుబాటు చేసి, దేవునికి వ్యతిరేకంగా పాపం చేసింది. దాని ఫలితంగా, లోకంలోకి బాధ, మరణం ప్రవేశించాయి, దేవునితో మానవజాతి సహవాసం తెగిపోయింది. దేవునితో ఈ సంబంధాన్ని పునరుద్ధరించుకోవడానికి మానవజాతి తన సొంత బలంతో నిస్సహాయంగా ఉంది. అయితే, యేసు పరిపూర్ణమైన, నిష్కళంకమైన బలిగా, దోషులైన పాపుల స్థానంలో మరణించి, తెగిపోయిన దాన్ని పునరుద్ధరించే మార్గాన్ని ఏర్పరిచాడు. ఆయనను మాత్రమే తమ రక్షకుడిగా, ప్రభువుగా నమ్ముకునే వారందరికీ ఇప్పుడు ఆయన కోసం జీవించే భాగ్యం ఉంది; ఆయన తిరిగి వచ్చి బాధకు, మరణానికి, శ్రమకు చివరికి అంతం పలికే రోజు కోసం వారు ఆసక్తిగా ఎదురుచూస్తారు. బైబిల్ ఒకరి “మతపరమైన”, “లౌకిక” జీవితాల మధ్య ఎలాంటి తేడా చూపదు కాబట్టి క్రైస్తవ ప్రపంచ దృక్పథం సమగ్రమైనది. నిజానికి, అలా తేడా చూపడం తప్పు. సరిగ్గా అన్వయించిన క్రైస్తవ ప్రపంచ దృక్పథం ఒకరి జీవితంలోని ప్రతి అంశాన్నీ అక్షరాలా ప్రభావితం చేస్తుంది. క్రైస్తవ ప్రపంచ దృక్పథాన్ని మేము స్వీకరించిన దాని ఫలంగా, దేవుని స్వరూపంలో సృష్టించబడినవారిగా ప్రతి మనిషికీ గౌరవం, యోగ్యత, విలువ ఉన్నాయని Carmel Baptist Church నమ్ముతుంది (Gen. 1:27; Col 1:13-15; Mk. 10:1-12). మానవజాతి ఎదుర్కొంటున్న అతి పెద్ద సమస్య మనిషి హృదయంలోని పాప స్వభావం. (Matt 15:18-20; Rom. 3:10-12). ఈ పాప స్వభావం నుంచే మనుషులపై దారుణాలు జరుగుతాయి. (Mk. 7:21-23; Rom. 8:7). సువార్త -- యేసు జీవితం, మరణం, సమాధి, పునరుత్థానం గురించిన శుభవార్త, ఆయనపై విశ్వాసం ద్వారా మనం దేవునితో ఎలా సమాధానపడగలమో తెలిపే వార్త -- మన లోకం ఎదుర్కొంటున్న సవాళ్లకు శాశ్వతమైన ఏకైక పరిష్కారం. (Gal. 3:25-29; Eph 2:11-22) ప్రతి ఒక్కరూ -- తెలిసో తెలియకో -- ఏదో ఒక ప్రపంచ దృక్పథాన్ని అనుసరిస్తారు; అయినా దేవుడే మనల్ని సృష్టించి, అనుసరించడానికి తన వాక్యాన్ని ఇచ్చాడు కాబట్టి, Carmel ఖచ్చితమైనదిగా, సత్యమైనదిగా, సరైనదిగా గుర్తించే ఏకైక ప్రపంచ దృక్పథం బైబిల్ ప్రపంచ దృక్పథమే. కాబట్టి, మేము ఆయన మహిమకు స్తుతికరంగా ఉండేలా, దేవుడు తన వాక్యంలో ఆజ్ఞాపించినట్లు ప్రకటిస్తాము, బోధిస్తాము, ప్రోత్సహిస్తాము, జీవిస్తాము (Eph. 1:12).”"
+    },
+    {
+      "text": "“Sanctity of Life - All human life is sacred and created by God in His image. Human life is of inestimable worth in all its dimensions, including pre-born babies, the aged, the physically or mentally challenged, and every other stage or condition from conception through natural death. We are therefore called to defend, protect, and value all human life.”",
+      "of": "1bd4bdab",
+      "at": [
+        "carmel-christian:beliefs.articles[10]"
+      ],
+      "t": "“జీవిత పవిత్రత - సమస్త మానవ జీవితం పవిత్రమైనది, దేవుడు తన స్వరూపంలో సృష్టించినది. పుట్టబోయే శిశువులు, వృద్ధులు, శారీరక లేదా మానసిక సవాళ్లు ఉన్నవారు, గర్భధారణ నుంచి సహజ మరణం వరకు ప్రతి ఇతర దశ లేదా స్థితి సహా, మానవ జీవితానికి అన్ని కోణాల్లోనూ వెలకట్టలేని విలువ ఉంది. కాబట్టి సమస్త మానవ జీవితాన్ని సమర్థించడానికి, రక్షించడానికి, విలువైనదిగా చూడటానికి మేము పిలువబడ్డాము.”"
+    },
+    {
+      "text": "Carmel Christian is a ministry of Carmel Baptist Church. It holds to the faith statements on its What We Believe page, and church members make up the school board.",
+      "of": "27628879",
+      "at": [
+        "carmel-christian:church.headline"
+      ],
+      "t": "Carmel Christian, Carmel Baptist Church పరిచర్యలో భాగం. తన What We Believe పేజీలోని విశ్వాస ప్రకటనలకు అది కట్టుబడి ఉంటుంది, పాఠశాల బోర్డులో చర్చి సభ్యులే ఉంటారు."
+    },
+    {
+      "text": "“Carmel Christian School, as a ministry of Carmel Baptist Church, holds to the following faith statements”",
+      "of": "2d803155",
+      "at": [
+        "carmel-christian:church.relationship"
+      ],
+      "t": "“Carmel Baptist Church పరిచర్యలో భాగంగా, Carmel Christian School ఈ కింది విశ్వాస ప్రకటనలకు కట్టుబడి ఉంటుంది”"
+    },
+    {
+      "text": "School board",
+      "of": "44de8781",
+      "at": [
+        "carmel-christian:church.rows[0].label"
+      ],
+      "t": "పాఠశాల బోర్డు"
+    },
+    {
+      "text": "A standing committee of the church, made up of twelve church members who serve four-year terms. Its purpose is “to carry out the church’s mission to make disciples of those nearest, our neighbors and the nations, through a K-12 Christian School.”",
+      "of": "179d48c9",
+      "at": [
+        "carmel-christian:church.rows[0].detail"
+      ],
+      "t": "చర్చికి చెందిన ఒక స్థాయీ కమిటీ; నాలుగేళ్ల పదవీకాలం పనిచేసే పన్నెండు మంది చర్చి సభ్యులు ఇందులో ఉంటారు. దీని ఉద్దేశం “K-12 క్రైస్తవ పాఠశాల ద్వారా, మనకు అత్యంత సన్నిహితులను, మన ఇరుగుపొరుగువారిని, దేశాల ప్రజలను శిష్యులుగా చేయాలనే చర్చి లక్ష్యాన్ని నెరవేర్చడం.”"
+    },
+    {
+      "text": "Serving on the board",
+      "of": "8e794e1f",
+      "at": [
+        "carmel-christian:church.rows[1].label"
+      ],
+      "t": "బోర్డులో సేవ చేయడం"
+    },
+    {
+      "text": "“Parents who are members of Carmel Baptist Church may be invited to serve on the School Board.” The 2026–27 board includes an Elder Liaison.",
+      "of": "189420dc",
+      "at": [
+        "carmel-christian:church.rows[1].detail"
+      ],
+      "t": "“Carmel Baptist Church సభ్యులైన తల్లిదండ్రులను పాఠశాల బోర్డులో సేవ చేయడానికి ఆహ్వానించవచ్చు.” 2026–27 బోర్డులో ఒక Elder Liaison (చర్చి పెద్దల ప్రతినిధి) ఉన్నారు."
+    },
+    {
+      "text": "The school’s foundation",
+      "of": "9d6018c1",
+      "at": [
+        "carmel-christian:church.rows[2].label"
+      ],
+      "t": "పాఠశాల ఫౌండేషన్"
+    },
+    {
+      "text": "Gifts to the school go through the Carmel Educational Foundation (CEF). “The CEF is governed by a 7-person Committee appointed by Carmel Baptist Church and is separate from the CCS School Board.”",
+      "of": "255447ce",
+      "at": [
+        "carmel-christian:church.rows[2].detail"
+      ],
+      "t": "పాఠశాలకు ఇచ్చే విరాళాలు Carmel Educational Foundation (CEF) ద్వారా వెళ్తాయి. “CEFను Carmel Baptist Church నియమించిన 7 మంది సభ్యుల కమిటీ నిర్వహిస్తుంది, ఇది CCS పాఠశాల బోర్డు నుంచి వేరు.”"
+    },
+    {
+      "text": "Tuition",
+      "of": "2e7ee27b",
+      "at": [
+        "carmel-christian:church.rows[3].label"
+      ],
+      "t": "ట్యూషన్"
+    },
+    {
+      "text": "Members of Carmel Baptist Church get a $600 discount per child.",
+      "of": "cdf5d8c2",
+      "at": [
+        "carmel-christian:church.rows[3].detail"
+      ],
+      "t": "Carmel Baptist Church సభ్యులకు ఒక్కో బిడ్డకు $600 రాయితీ లభిస్తుంది."
+    },
+    {
+      "text": "A shared campus",
+      "of": "6c9b3cd6",
+      "at": [
+        "carmel-christian:church.rows[4].label"
+      ],
+      "t": "ఉమ్మడి క్యాంపస్"
+    },
+    {
+      "text": "After-school check-in is in the Worship Center, “subject to change based on school/church events”. Parents “park and walk through the Main Church Entrance”. The 2026–27 calendar puts all-school chapel, Baccalaureate and graduation in the Worship Center.",
+      "of": "763bfebf",
+      "at": [
+        "carmel-christian:church.rows[4].detail"
+      ],
+      "t": "పాఠశాల తర్వాతి కార్యక్రమానికి check-in Worship Centerలో ఉంటుంది, “పాఠశాల/చర్చి కార్యక్రమాలను బట్టి ఇది మారవచ్చు”. తల్లిదండ్రులు “కారు పార్క్ చేసి, చర్చి ప్రధాన ద్వారం గుండా నడిచి వస్తారు”. 2026–27 క్యాలెండర్ ప్రకారం పాఠశాల మొత్తం చాపెల్, Baccalaureate, గ్రాడ్యుయేషన్ Worship Centerలో జరుగుతాయి."
+    },
+    {
+      "text": "Church events",
+      "of": "2313c9f3",
+      "at": [
+        "carmel-christian:church.rows[5].label"
+      ],
+      "t": "చర్చి కార్యక్రమాలు"
+    },
+    {
+      "text": "Middle and high school students have performed at the church’s “A Carmel Christmas”. In summer 2026, camps paused for the church’s Vacation Bible School week.",
+      "of": "c06a9cc8",
+      "at": [
+        "carmel-christian:church.rows[5].detail"
+      ],
+      "t": "Middle School, High School విద్యార్థులు చర్చి నిర్వహించే “A Carmel Christmas”లో ప్రదర్శనలు ఇచ్చారు. 2026 వేసవిలో, చర్చి Vacation Bible School వారం కోసం క్యాంప్‌లకు విరామం ఇచ్చారు."
+    },
+    {
+      "text": "Christ-following families",
+      "of": "41d32fe6",
+      "at": [
+        "carmel-christian:families.groups[0].rows[0].label"
+      ],
+      "t": "క్రీస్తును అనుసరించే కుటుంబాలు"
+    },
+    {
+      "text": "“Carmel serves families who are Christ-followers.”",
+      "of": "1eb59cf9",
+      "at": [
+        "carmel-christian:families.groups[0].rows[0].detail"
+      ],
+      "t": "“Carmel క్రీస్తు అనుచరులైన కుటుంబాలకు సేవ చేస్తుంది.”"
+    },
+    {
+      "text": "Your faith story",
+      "of": "409079db",
+      "at": [
+        "carmel-christian:families.groups[0].rows[1].label"
+      ],
+      "t": "మీ విశ్వాస కథ"
+    },
+    {
+      "text": "A formal interview with both parents is scheduled. “The primary purpose of this interview is for the parents to share their personal story of their faith in Jesus.”",
+      "of": "54013f61",
+      "at": [
+        "carmel-christian:families.groups[0].rows[1].detail"
+      ],
+      "t": "తల్లిదండ్రులు ఇద్దరితో ఒక అధికారిక ఇంటర్వ్యూ ఏర్పాటు చేస్తారు. “యేసుపై తమ విశ్వాసం గురించిన వ్యక్తిగత కథను తల్లిదండ్రులు పంచుకోవడమే ఈ ఇంటర్వ్యూ ప్రధాన ఉద్దేశం.”"
+    },
+    {
+      "text": "“Recommendations from your family's pastor and student's teacher(s) are a required part of the admissions process.”",
+      "of": "0c99b1d2",
+      "at": [
+        "carmel-christian:families.groups[0].rows[2].detail"
+      ],
+      "t": "“మీ కుటుంబ పాస్టర్, విద్యార్థి ఉపాధ్యాయుడు/ఉపాధ్యాయుల నుంచి సిఫార్సులు ప్రవేశ ప్రక్రియలో తప్పనిసరి భాగం.”"
+    },
+    {
+      "text": "One parent or both",
+      "of": "45e6a829",
+      "at": [
+        "carmel-christian:families.groups[0].rows[3].label"
+      ],
+      "t": "తల్లిదండ్రుల్లో ఒకరా, ఇద్దరా"
+    },
+    {
+      "text": "The public pages do not say whether one parent or both must be a professing Christian.",
+      "of": "31204ddd",
+      "at": [
+        "carmel-christian:families.groups[0].rows[3].detail"
+      ],
+      "t": "తల్లిదండ్రుల్లో ఒకరు క్రైస్తవ విశ్వాసాన్ని ప్రకటించినవారై ఉండాలా, ఇద్దరూ ఉండాలా అనేది పబ్లిక్ పేజీలు చెప్పడం లేదు."
+    },
+    {
+      "text": "Who writes the pastor’s letter",
+      "of": "fe5a8425",
+      "at": [
+        "carmel-christian:families.groups[0].rows[4].label"
+      ],
+      "t": "పాస్టర్ లేఖను ఎవరు రాస్తారు"
+    },
+    {
+      "text": "The public pages do not say which pastor or church may write it, or what it asks.",
+      "of": "4dd1268f",
+      "at": [
+        "carmel-christian:families.groups[0].rows[4].detail"
+      ],
+      "t": "దాన్ని ఏ పాస్టర్ లేదా ఏ చర్చి రాయవచ్చో, అది ఏం అడుగుతుందో పబ్లిక్ పేజీలు చెప్పడం లేదు."
+    },
+    {
+      "text": "Students in grades 6–12 have a brief interview with the principal. The public pages do not say whether a student must profess faith.",
+      "of": "f212611c",
+      "at": [
+        "carmel-christian:families.groups[0].rows[5].detail"
+      ],
+      "t": "6–12 తరగతుల విద్యార్థులకు ప్రిన్సిపల్‌తో ఒక చిన్న ఇంటర్వ్యూ ఉంటుంది. విద్యార్థి తన విశ్వాసాన్ని ప్రకటించాలా అనేది పబ్లిక్ పేజీలు చెప్పడం లేదు."
+    },
+    {
+      "text": "High schoolers “will be required to take a Bible Course each year they are enrolled.”",
+      "of": "88c1307d",
+      "at": [
+        "carmel-christian:families.groups[1].rows[0].detail"
+      ],
+      "t": "High School విద్యార్థులు “తాము చదివే ప్రతి ఏడాది ఒక బైబిల్ కోర్సు తీసుకోవాల్సి ఉంటుంది.”"
+    },
+    {
+      "text": "Windy Gap",
+      "of": "a55af72a",
+      "at": [
+        "carmel-christian:families.groups[1].rows[1].label"
+      ],
+      "t": "Windy Gap"
+    },
+    {
+      "text": "Every middle and high school student is expected to attend, unless the principal approves an exception.",
+      "of": "99dbff5b",
+      "at": [
+        "carmel-christian:families.groups[1].rows[1].detail"
+      ],
+      "t": "ప్రిన్సిపల్ మినహాయింపు ఆమోదిస్తే తప్ప, ప్రతి Middle School, High School విద్యార్థి హాజరు కావాలని ఆశిస్తారు."
+    },
+    {
+      "text": "Service and missions",
+      "of": "aba7626c",
+      "at": [
+        "carmel-christian:families.groups[1].rows[2].label"
+      ],
+      "t": "సేవ, మిషన్లు"
+    },
+    {
+      "text": "To graduate, high schoolers complete “20 service hours (per year that you attend CCS)”, Impact Week each year, and a mission trip.",
+      "of": "3e791d5a",
+      "at": [
+        "carmel-christian:families.groups[1].rows[2].detail"
+      ],
+      "t": "గ్రాడ్యుయేట్ కావడానికి, High School విద్యార్థులు “20 సేవా గంటలు (మీరు CCSలో చదివే ప్రతి ఏడాదికి)”, ప్రతి ఏడాది Impact Week, ఒక మిషన్ యాత్ర పూర్తి చేస్తారు."
+    },
+    {
+      "text": "Church membership",
+      "of": "94a6936a",
+      "at": [
+        "carmel-christian:families.groups[1].rows[3].label"
+      ],
+      "t": "చర్చి సభ్యత్వం"
+    },
+    {
+      "text": "The public pages do not say whether a family must belong to or attend a church.",
+      "of": "9dfd7e64",
+      "at": [
+        "carmel-christian:families.groups[1].rows[3].detail"
+      ],
+      "t": "కుటుంబం ఏదైనా చర్చికి చెందినదై ఉండాలా, చర్చికి వెళ్లాలా అనేది పబ్లిక్ పేజీలు చెప్పడం లేదు."
+    },
+    {
+      "text": "Signing a statement",
+      "of": "a54c79f6",
+      "at": [
+        "carmel-christian:families.groups[1].rows[4].label"
+      ],
+      "t": "ఒక ప్రకటనపై సంతకం"
+    },
+    {
+      "text": "The public pages do not say whether parents sign a statement of faith or a family agreement.",
+      "of": "10e9df84",
+      "at": [
+        "carmel-christian:families.groups[1].rows[4].detail"
+      ],
+      "t": "తల్లిదండ్రులు విశ్వాస ప్రకటనపై గానీ కుటుంబ ఒప్పందంపై గానీ సంతకం చేస్తారా అనేది పబ్లిక్ పేజీలు చెప్పడం లేదు."
+    },
+    {
+      "text": "For staff",
+      "of": "7abf615e",
+      "at": [
+        "carmel-christian:families.groups[2].name"
+      ],
+      "t": "సిబ్బంది కోసం"
+    },
+    {
+      "text": "Teachers and staff",
+      "of": "0f813aa9",
+      "at": [
+        "carmel-christian:families.groups[2].rows[0].label"
+      ],
+      "t": "ఉపాధ్యాయులు, సిబ్బంది"
+    },
+    {
+      "text": "“All faculty positions and many staff positions at Carmel Christian School require applicants to be practicing Christians and have a personal relationship with Jesus Christ.”",
+      "of": "ba2ecca4",
+      "at": [
+        "carmel-christian:families.groups[2].rows[0].detail"
+      ],
+      "t": "“Carmel Christian Schoolలో అన్ని అధ్యాపక పదవులకు, చాలా సిబ్బంది పదవులకు దరఖాస్తుదారులు విశ్వాసాన్ని ఆచరించే క్రైస్తవులై, యేసు క్రీస్తుతో వ్యక్తిగత సంబంధం కలిగి ఉండాలి.”"
+    },
+    {
+      "text": "Partnering with parents.",
+      "of": "aa6f64fa",
+      "at": [
+        "carmel-christian:families.note.strong"
+      ],
+      "t": "తల్లిదండ్రులతో భాగస్వామ్యం."
+    },
+    {
+      "text": "“Partnering with parents in the disciple-making education of their children is our primary focus.”",
+      "of": "68d84068",
+      "at": [
+        "carmel-christian:families.note.text"
+      ],
+      "t": "“పిల్లలను శిష్యులుగా తీర్చిదిద్దే వారి విద్యలో తల్లిదండ్రులతో భాగస్వాములం కావడమే మా ప్రధాన దృష్టి.”"
+    },
+    {
+      "text": "High schoolers serve 20 hours a year, spend Impact Week each year on a mission, academic or internship project, and take a mission trip before they graduate.",
+      "of": "cb209ebc",
+      "at": [
+        "carmel-christian:service.headline"
+      ],
+      "t": "High School విద్యార్థులు ఏడాదికి 20 గంటలు సేవ చేస్తారు, ప్రతి ఏడాది Impact Weekను ఒక మిషన్, విద్యా లేదా ఇంటర్న్‌షిప్ ప్రాజెక్టులో గడుపుతారు, గ్రాడ్యుయేట్ కావడానికి ముందు ఒక మిషన్ యాత్రకు వెళ్తారు."
+    },
+    {
+      "text": "Class mission projects",
+      "of": "b8b40539",
+      "at": [
+        "carmel-christian:service.entries[0].title"
+      ],
+      "t": "తరగతి మిషన్ ప్రాజెక్టులు"
+    },
+    {
+      "text": "“Each class participates in a mission project during the school year.” Projects include making cards, collecting donations and partnering with local schools.",
+      "of": "3e91c69a",
+      "at": [
+        "carmel-christian:service.entries[0].text"
+      ],
+      "t": "“విద్యా సంవత్సరంలో ప్రతి తరగతి ఒక మిషన్ ప్రాజెక్టులో పాల్గొంటుంది.” ప్రాజెక్టుల్లో కార్డులు తయారు చేయడం, విరాళాలు సేకరించడం, స్థానిక పాఠశాలలతో భాగస్వామ్యం ఉన్నాయి."
+    },
+    {
+      "text": "Middle school service",
+      "of": "c566b42f",
+      "at": [
+        "carmel-christian:service.entries[1].title"
+      ],
+      "t": "Middle School సేవ"
+    },
+    {
+      "text": "The 2026–27 calendar lists Operation Christmas Child for 8th grade in December and a Sudan Interior Missions (SIM) tour for 7th grade in January. Sixth and 7th grade have service days in March.",
+      "of": "062f7209",
+      "at": [
+        "carmel-christian:service.entries[1].text"
+      ],
+      "t": "2026–27 క్యాలెండర్‌లో డిసెంబర్‌లో 8వ తరగతికి Operation Christmas Child, జనవరిలో 7వ తరగతికి Sudan Interior Missions (SIM) సందర్శన ఉన్నాయి. మార్చిలో ఆరో, 7వ తరగతులకు సేవా దినాలు ఉంటాయి."
+    },
+    {
+      "text": "Impact Week",
+      "of": "3d82050d",
+      "at": [
+        "carmel-christian:service.entries[2].title"
+      ],
+      "t": "Impact Week"
+    },
+    {
+      "text": "Each year, high schoolers choose a “Mission Experience, Academic Experience, or Internship Experience.” Mission trips can be local, national or international.",
+      "of": "523dfdb7",
+      "at": [
+        "carmel-christian:service.entries[2].text"
+      ],
+      "t": "ప్రతి ఏడాది High School విద్యార్థులు “మిషన్ అనుభవం, విద్యా అనుభవం, లేదా ఇంటర్న్‌షిప్ అనుభవం”లో ఒకదాన్ని ఎంచుకుంటారు. మిషన్ యాత్రలు స్థానిక, జాతీయ లేదా అంతర్జాతీయ స్థాయిలో ఉండవచ్చు."
+    },
+    {
+      "text": "The tuition sheet lists Impact Week among the costs high school families may pay beyond tuition.",
+      "of": "9a3fdcfb",
+      "at": [
+        "carmel-christian:service.entries[2].muted"
+      ],
+      "t": "High School కుటుంబాలు ట్యూషన్‌కు అదనంగా చెల్లించాల్సి రావచ్చే ఖర్చుల్లో Impact Weekను కూడా ట్యూషన్ పత్రం పేర్కొంటుంది."
+    },
+    {
+      "text": "The Timothy Project",
+      "of": "57b7b38b",
+      "at": [
+        "carmel-christian:service.entries[3].title"
+      ],
+      "t": "The Timothy Project"
+    },
+    {
+      "text": "High schoolers mentor children in the after-school program one hour a week, Monday to Friday, 3:30–4:30 p.m. Its goal is “to encourage and train high school students to impact the next generation for Christ.”",
+      "of": "b4745c0c",
+      "at": [
+        "carmel-christian:service.entries[3].text"
+      ],
+      "t": "High School విద్యార్థులు పాఠశాల తర్వాతి కార్యక్రమంలోని పిల్లలకు వారానికి ఒక గంట మార్గదర్శనం చేస్తారు, సోమవారం నుంచి శుక్రవారం వరకు, మధ్యాహ్నం 3:30–4:30. దీని లక్ష్యం “క్రీస్తు కోసం తర్వాతి తరాన్ని ప్రభావితం చేసేలా High School విద్యార్థులను ప్రోత్సహించడం, వారికి శిక్షణ ఇవ్వడం.”"
+    },
+    {
+      "text": "Applications for 2026–27 are closed.",
+      "of": "c0e7335d",
+      "at": [
+        "carmel-christian:service.entries[3].muted"
+      ],
+      "t": "2026–27కి దరఖాస్తులు ముగిశాయి."
+    },
+    {
+      "text": "20 hours a year.",
+      "of": "256248ee",
+      "at": [
+        "carmel-christian:service.note.strong"
+      ],
+      "t": "ఏడాదికి 20 గంటలు."
+    },
+    {
+      "text": "High schoolers log their hours on a Service Hours Form for the Guidance Office. The form says mission trips “typically fulfill the annual requirement”.",
+      "of": "bce14542",
+      "at": [
+        "carmel-christian:service.note.text"
+      ],
+      "t": "High School విద్యార్థులు తమ గంటలను మార్గదర్శక కార్యాలయం (Guidance Office) కోసం Service Hours Formలో నమోదు చేస్తారు. మిషన్ యాత్రలు “సాధారణంగా వార్షిక అవసరాన్ని నెరవేరుస్తాయి” అని ఆ ఫారం చెబుతుంది."
+    },
+    {
+      "text": "The people who lead spiritual life at Carmel Christian. The school directory gives a contact form for each, not an email address.",
+      "of": "7881d6af",
+      "at": [
+        "carmel-christian:staff.headline"
+      ],
+      "t": "Carmel Christianలో ఆత్మీయ జీవితాన్ని నడిపించే వ్యక్తులు. పాఠశాల డైరెక్టరీ ఒక్కొక్కరికీ ఇమెయిల్ చిరునామా కాకుండా ఒక సంప్రదింపు ఫారం ఇస్తుంది."
+    },
+    {
+      "text": "Executive Director of Spiritual Life",
+      "of": "43b214f1",
+      "at": [
+        "carmel-christian:staff.people[0].role"
+      ],
+      "t": "ఆత్మీయ జీవిత ఎగ్జిక్యూటివ్ డైరెక్టర్"
+    },
+    {
+      "text": "Administrative Assistant for Spiritual Life",
+      "of": "f89457d9",
+      "at": [
+        "carmel-christian:staff.people[1].role"
+      ],
+      "t": "ఆత్మీయ జీవిత పరిపాలనా సహాయకులు"
+    },
+    {
+      "text": "Bible Teacher, Middle School",
+      "of": "fee36d2a",
+      "at": [
+        "carmel-christian:staff.people[2].role",
+        "carmel-christian:staff.people[3].role"
+      ],
+      "t": "బైబిల్ ఉపాధ్యాయులు, Middle School"
+    },
+    {
+      "text": "Bible Teacher, High School",
+      "of": "c98cc87d",
+      "at": [
+        "carmel-christian:staff.people[4].role",
+        "carmel-christian:staff.people[5].role",
+        "carmel-christian:staff.people[6].role",
+        "carmel-christian:staff.people[7].role"
+      ],
+      "t": "బైబిల్ ఉపాధ్యాయులు, High School"
+    },
+    {
+      "text": "IMPACT Assistant, High School",
+      "of": "217d0071",
+      "at": [
+        "carmel-christian:staff.people[8].role"
+      ],
+      "t": "IMPACT సహాయకులు, High School"
+    },
+    {
+      "text": "What teachers do:",
+      "of": "60cd799b",
+      "at": [
+        "carmel-christian:staff.note.strong"
+      ],
+      "t": "ఉపాధ్యాయులు ఏం చేస్తారు:"
+    },
+    {
+      "text": "“We pray for and with our students, creating opportunities for them to confess Christ as their Savior and serve Him as their Lord.”",
+      "of": "dbc98fa7",
+      "at": [
+        "carmel-christian:staff.note.muted"
+      ],
+      "t": "“మేము మా విద్యార్థుల కోసం, వారితో కలిసి ప్రార్థిస్తాము; వారు క్రీస్తును తమ రక్షకుడిగా ఒప్పుకుని, ఆయనను తమ ప్రభువుగా సేవించే అవకాశాలను కల్పిస్తాము.”"
+    },
+    {
+      "text": "Prayer groups for parents and grandparents meet through the year, from twice-weekly prayer for dads to a parent prayer ministry.",
+      "of": "590e44bc",
+      "at": [
+        "carmel-christian:parents.headline"
+      ],
+      "t": "తల్లిదండ్రులు, తాతయ్యలు, అమ్మమ్మ-నానమ్మల కోసం ప్రార్థనా బృందాలు ఏడాది పొడవునా కలుస్తాయి: తండ్రుల కోసం వారానికి రెండుసార్లు జరిగే ప్రార్థన నుంచి తల్లిదండ్రుల ప్రార్థనా పరిచర్య వరకు."
+    },
+    {
+      "text": "CCS Prayer Ministry",
+      "of": "b90696b8",
+      "at": [
+        "carmel-christian:parents.entries[0].title"
+      ],
+      "t": "CCS Prayer Ministry"
+    },
+    {
+      "text": "“Parents gather monthly to pray for our students, families, faculty, staff & school.” Grandparents are welcome too.",
+      "of": "2aeb700e",
+      "at": [
+        "carmel-christian:parents.entries[0].text"
+      ],
+      "t": "“మా విద్యార్థులు, కుటుంబాలు, అధ్యాపకులు, సిబ్బంది & పాఠశాల కోసం ప్రార్థించడానికి తల్లిదండ్రులు నెలకోసారి కలుస్తారు.” తాతయ్యలు, అమ్మమ్మ-నానమ్మలకు కూడా స్వాగతం."
+    },
+    {
+      "text": "The 2026–27 calendar lists its meetings on Friday mornings at 8:30 in the Carmel Room.",
+      "of": "a0987447",
+      "at": [
+        "carmel-christian:parents.entries[0].muted"
+      ],
+      "t": "2026–27 క్యాలెండర్ ప్రకారం దీని సమావేశాలు శుక్రవారం ఉదయాల్లో 8:30కు Carmel Roomలో జరుగుతాయి."
+    },
+    {
+      "text": "Dads for Carmel",
+      "of": "9d5b9d90",
+      "at": [
+        "carmel-christian:parents.entries[1].title"
+      ],
+      "t": "Dads for Carmel"
+    },
+    {
+      "text": "A prayer gathering on Tuesdays and Fridays, 7:15–8:15 a.m., in the Prayer Room.",
+      "of": "a7000be0",
+      "at": [
+        "carmel-christian:parents.entries[1].text"
+      ],
+      "t": "మంగళవారాలు, శుక్రవారాల్లో, ఉదయం 7:15–8:15, Prayer Roomలో ఒక ప్రార్థనా సమావేశం."
+    },
+    {
+      "text": "HS Mom’s Prayer",
+      "of": "7cb1597a",
+      "at": [
+        "carmel-christian:parents.entries[2].title"
+      ],
+      "t": "HS Mom’s Prayer"
+    },
+    {
+      "text": "Thursdays, 8:30–8:50 a.m., online most weeks.",
+      "of": "720b93dc",
+      "at": [
+        "carmel-christian:parents.entries[2].text"
+      ],
+      "t": "గురువారాల్లో, ఉదయం 8:30–8:50, చాలా వారాల్లో ఆన్‌లైన్‌లో."
+    },
+    {
+      "text": "ES Parent Book Study",
+      "of": "b51c60d1",
+      "at": [
+        "carmel-christian:parents.entries[3].title"
+      ],
+      "t": "ES Parent Book Study"
+    },
+    {
+      "text": "The 2026–27 calendar lists it on Monday mornings in the Carmel Room in January and February.",
+      "of": "adbb0fe5",
+      "at": [
+        "carmel-christian:parents.entries[3].text"
+      ],
+      "t": "2026–27 క్యాలెండర్‌లో ఇది జనవరి, ఫిబ్రవరిలలో సోమవారం ఉదయాల్లో Carmel Roomలో ఉంది."
+    },
+    {
+      "text": "Grandparent prayer",
+      "of": "fb333e6c",
+      "at": [
+        "carmel-christian:parents.entries[4].title"
+      ],
+      "t": "తాతయ్యలు, అమ్మమ్మ-నానమ్మల ప్రార్థన"
+    },
+    {
+      "text": "Grandparent Prayer Walks in August and June, and Grandparent Prayer Gatherings in October, January and April.",
+      "of": "496b080d",
+      "at": [
+        "carmel-christian:parents.entries[4].text"
+      ],
+      "t": "ఆగస్టు, జూన్‌లలో తాతయ్యలు, అమ్మమ్మ-నానమ్మల ప్రార్థనా నడకలు; అక్టోబర్, జనవరి, ఏప్రిల్‌లలో తాతయ్యలు, అమ్మమ్మ-నానమ్మల ప్రార్థనా సమావేశాలు."
+    },
+    {
+      "text": "Alumni parents",
+      "of": "2ab4512e",
+      "at": [
+        "carmel-christian:parents.entries[5].title"
+      ],
+      "t": "పూర్వ విద్యార్థుల తల్లిదండ్రులు"
+    },
+    {
+      "text": "An annual Alumni Parent Prayer Gathering and Pack N’ Pray.",
+      "of": "cd37c22e",
+      "at": [
+        "carmel-christian:parents.entries[5].text"
+      ],
+      "t": "వార్షిక పూర్వ విద్యార్థుల తల్లిదండ్రుల ప్రార్థనా సమావేశం, Pack N’ Pray."
+    },
+    {
+      "text": "Parent University",
+      "of": "f77c1a2b",
+      "at": [
+        "carmel-christian:parents.entries[6].title"
+      ],
+      "t": "Parent University"
+    },
+    {
+      "text": "The school lists Parent University: “Resources for parents to grow spiritually and to enhance parenting skills”.",
+      "of": "11c75e6b",
+      "at": [
+        "carmel-christian:parents.entries[6].text"
+      ],
+      "t": "పాఠశాల Parent Universityని ఇలా పేర్కొంటుంది: “తల్లిదండ్రులు ఆత్మీయంగా ఎదగడానికి, పిల్లల పెంపకం నైపుణ్యాలను మెరుగుపరచుకోవడానికి వనరులు”."
+    },
+    {
+      "text": "It does not publish what is offered.",
+      "of": "4e8d5118",
+      "at": [
+        "carmel-christian:parents.entries[6].muted"
+      ],
+      "t": "అందులో ఏం అందిస్తారో పాఠశాల ప్రచురించడం లేదు."
+    },
+    {
+      "text": "Is chapel attendance required, and is there a chapel uniform?",
+      "of": "563229c6",
+      "at": [
+        "carmel-christian:ask.questions[0]"
+      ],
+      "t": "చాపెల్ హాజరు తప్పనిసరా, చాపెల్‌కు ప్రత్యేక యూనిఫాం ఉందా?"
+    },
+    {
+      "text": "Must one parent or both be professing Christians?",
+      "of": "bd2b5562",
+      "at": [
+        "carmel-christian:ask.questions[1]"
+      ],
+      "t": "తల్లిదండ్రుల్లో ఒకరు క్రైస్తవ విశ్వాసాన్ని ప్రకటించినవారై ఉండాలా, ఇద్దరూ ఉండాలా?"
+    },
+    {
+      "text": "Which pastors may write the pastor’s recommendation, and what does it ask?",
+      "of": "e3b6c0a4",
+      "at": [
+        "carmel-christian:ask.questions[2]"
+      ],
+      "t": "పాస్టర్ సిఫార్సును ఏ పాస్టర్లు రాయవచ్చు, అది ఏం అడుగుతుంది?"
+    },
+    {
+      "text": "Must a student profess faith, and what does the 6th–12th grade student interview cover?",
+      "of": "e2f573c0",
+      "at": [
+        "carmel-christian:ask.questions[3]"
+      ],
+      "t": "విద్యార్థి తన విశ్వాసాన్ని ప్రకటించాలా, 6వ–12వ తరగతుల విద్యార్థి ఇంటర్వ్యూలో ఏ అంశాలు ఉంటాయి?"
+    },
+    {
+      "text": "Do parents sign a statement of faith or a family agreement, and must families belong to a church?",
+      "of": "41f68e80",
+      "at": [
+        "carmel-christian:ask.questions[4]"
+      ],
+      "t": "తల్లిదండ్రులు విశ్వాస ప్రకటనపై గానీ కుటుంబ ఒప్పందంపై గానీ సంతకం చేస్తారా, కుటుంబాలు ఏదైనా చర్చికి చెందినవై ఉండాలా?"
+    },
+    {
+      "text": "How many credits does each high school Bible course carry, and what does a student who joins in 10th–12th grade take?",
+      "of": "6e71f504",
+      "at": [
+        "carmel-christian:ask.questions[5]"
+      ],
+      "t": "ప్రతి High School బైబిల్ కోర్సుకు ఎన్ని క్రెడిట్లు వస్తాయి, 10వ–12వ తరగతుల్లో చేరే విద్యార్థి ఏ కోర్సు తీసుకుంటారు?"
+    },
+    {
+      "text": "Is Windy Gap included in tuition, and who leads it?",
+      "of": "f8970459",
+      "at": [
+        "carmel-christian:ask.questions[7]"
+      ],
+      "t": "Windy Gap ట్యూషన్‌లో కలిసి ఉందా, దాన్ని ఎవరు నడిపిస్తారు?"
+    },
+    {
+      "text": "Is Imago Dei Week this year’s Connexion Week? The school’s pages name both.",
+      "of": "4e03cf14",
+      "at": [
+        "carmel-christian:ask.questions[8]"
+      ],
+      "t": "Imago Dei Weekయే ఈ ఏడాది Connexion Weekనా? పాఠశాల పేజీలు రెండింటినీ పేర్కొంటున్నాయి."
+    },
+    {
+      "text": "When is Impact Week in 2026–27, and where do its mission trips go?",
+      "of": "0c5db774",
+      "at": [
+        "carmel-christian:ask.questions[9]"
+      ],
+      "t": "2026–27లో Impact Week ఎప్పుడు, దాని మిషన్ యాత్రలు ఎక్కడికి వెళ్తాయి?"
+    },
+    {
+      "text": "Is Christian Leadership for 6th–7th grade or 7th–8th? The school’s pages give both.",
+      "of": "3823f5a8",
+      "at": [
+        "carmel-christian:ask.questions[10]"
+      ],
+      "t": "Christian Leadership 6వ–7వ తరగతులకా, 7వ–8వ తరగతులకా? పాఠశాల పేజీలు రెండూ చెబుతున్నాయి."
+    },
+    {
+      "text": "What does Parent University offer?",
+      "of": "005fc763",
+      "at": [
+        "carmel-christian:ask.questions[11]"
+      ],
+      "t": "Parent University ఏం అందిస్తుంది?"
+    },
+    {
+      "text": "What does the Executive Director of Spiritual Life lead?",
+      "of": "b840103a",
+      "at": [
+        "carmel-christian:ask.questions[12]"
+      ],
+      "t": "ఆత్మీయ జీవిత ఎగ్జిక్యూటివ్ డైరెక్టర్ ఏం నడిపిస్తారు?"
+    },
+    {
+      "text": "How many members sit on the school board? The board page says twelve and lists thirteen names.",
+      "of": "9f9cfa7a",
+      "at": [
+        "carmel-christian:ask.questions[13]"
+      ],
+      "t": "పాఠశాల బోర్డులో ఎంత మంది సభ్యులు ఉన్నారు? బోర్డు పేజీ పన్నెండు అని చెబుతుంది, పదమూడు పేర్లను జాబితాలో చూపుతుంది."
+    },
+    {
+      "text": "November 28, 2026",
+      "of": "a63657ad",
+      "at": [
+        "carmel-christian:ask.asOf"
+      ],
+      "t": "నవంబర్ 28, 2026"
+    },
+    {
       "text": "Hickory Grove Christian School is “a ministry of Hickory Grove Baptist Church”. The church started it in 1995. Students take Bible as a core class every year, and the church’s pastors teach in chapel.",
       "of": "4b2d51ae",
       "at": [
@@ -3028,14 +4680,6 @@
       "t": "“Kindergarten నుంచి 12వ తరగతి వరకు”"
     },
     {
-      "text": "Bible credits to graduate",
-      "of": "0462af41",
-      "at": [
-        "hickory-grove-christian:stats[2].label"
-      ],
-      "t": "గ్రాడ్యుయేట్ కావడానికి బైబిల్ క్రెడిట్లు"
-    },
-    {
       "text": "one Bible course each year of high school, of 27 credits in all",
       "of": "eb9a213b",
       "at": [
@@ -3066,14 +4710,6 @@
         "hickory-grove-christian:chapel.headline"
       ],
       "t": "చాపెల్ ఏడాదికి పది సార్లు, ఎక్కువగా గురువారం ఉదయాల్లో జరుగుతుంది. ముందుగా Elementary విద్యార్థులు ఆరాధిస్తారు, తర్వాత Middle School, High School విద్యార్థులు. Hickory Grove Baptist Church పాస్టర్లు బోధిస్తారు, విద్యార్థులు సంగీతాన్ని నడిపించడంలో సహాయం చేస్తారు."
-    },
-    {
-      "text": "Elementary chapel",
-      "of": "ae9892da",
-      "at": [
-        "hickory-grove-christian:chapel.entries[0].title"
-      ],
-      "t": "Elementary చాపెల్"
     },
     {
       "text": "At 8:00 AM on chapel mornings. The 2026–27 series “follows men and women of the Bible who took a stand for God.”",
@@ -3244,22 +4880,6 @@
       "t": "Elementary విద్యార్థులు “ప్రతి వారం సుమారు ఒక బైబిల్ వచనాన్ని కంఠస్థం చేస్తారు.”"
     },
     {
-      "text": "Elementary School",
-      "of": "444c2b2d",
-      "at": [
-        "hickory-grove-christian:classes.groups[0].name"
-      ],
-      "t": "Elementary School"
-    },
-    {
-      "text": "Bible every day",
-      "of": "9d765c6c",
-      "at": [
-        "hickory-grove-christian:classes.groups[0].tally"
-      ],
-      "t": "రోజూ బైబిల్"
-    },
-    {
       "text": "Kindergarten–Grade 5",
       "of": "edc71672",
       "at": [
@@ -3362,14 +4982,6 @@
         "hickory-grove-christian:classes.groups[1].rows[3].detail"
       ],
       "t": "కోర్సుల్లో Becoming a Young Man of God, Becoming a Young Woman of God (7–8 తరగతులు), Student on Mission, ఎంపిక చేసిన 8వ తరగతి విద్యార్థుల కోసం Christian Leadership ఉన్నాయి."
-    },
-    {
-      "text": "4 Bible credits to graduate",
-      "of": "f3ba47fd",
-      "at": [
-        "hickory-grove-christian:classes.groups[2].tally"
-      ],
-      "t": "గ్రాడ్యుయేట్ కావడానికి 4 బైబిల్ క్రెడిట్లు"
     },
     {
       "text": "College prep or honors. Students “survey the entire Bible through broad themes”.",
@@ -3514,14 +5126,6 @@
         "hickory-grove-christian:groups.entries[2].text"
       ],
       "t": "చర్చి “విద్యార్థి శిష్యరిక పాస్టర్ క్యాంపస్‌లో ఉంటారు, విద్యార్థులతో విడివిడిగా మాట్లాడటానికి అందుబాటులో ఉంటారు.”"
-    },
-    {
-      "text": "Christian Leadership",
-      "of": "7dddde73",
-      "at": [
-        "hickory-grove-christian:groups.entries[3].title"
-      ],
-      "t": "Christian Leadership"
     },
     {
       "text": "A course for selected 8th graders, who “will be expected to commit to serving as campus leaders throughout the entire school year.”",

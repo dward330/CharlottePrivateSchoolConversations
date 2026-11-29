@@ -94,7 +94,9 @@ the staff directory; the calendar for the whole school year; the news board; fin
       is in tuition; advisory, houses, discipleship groups, student faith leaders)
    4. Spiritual life staff (name, published title, published email, source)
    5. What the school believes (mission; values; the belief statement, verbatim and
-      numbered in page order; denomination or sponsoring body; memberships)
+      numbered in page order; denomination or sponsoring body; memberships; the
+      sponsoring church's tie to the school (board, appointments, discounts, shared
+      buildings), from the school's pages only)
    6. What it asks of families and students (application questions, references, signed
       statements, attendance rules, conduct codes; for staff and trustees as contrast)
    7. Service and missions (purposes, named partners, hour rules, trips, dated figures)
