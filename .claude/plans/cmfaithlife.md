@@ -293,8 +293,9 @@ Scope:
   `src/lib/i18n.ts`; today `es bn ht te fr fa it hi ar`);
 - the two re-worded `student-clubs` units;
 - the `course-offerings` tag paths;
-- the new chrome key `cards.faith-spiritual-life.church` in the nine other `src/locales/*.json` catalogs
-  (`TRANSLATED`).
+- the new chrome keys `cards.faith-spiritual-life.church` and `faith.churchName` (`"{{church}}."`, the
+  church-name opener on the Sponsoring Church card; added in Phase 1, see Implementation notes) in the nine
+  other `src/locales/*.json` catalogs (`TRANSLATED`).
 
 Mechanism: `.claude/docs/prose-translation-architecture.md` and `src/data/overlays/NOTES.md`.
 
@@ -343,7 +344,11 @@ Mechanism: `.claude/docs/prose-translation-architecture.md` and `src/data/overla
      `Gr 6–7` / `Gr 9` … `Gr 12` units, and `Gr 7–8` / `Gr 9–12` stay for other schools.
    - Anything else means stop and investigate.
 6. **Chrome.** Translate `cards.faith-spiritual-life.church` in the nine catalogs. Keep it short (a card
-   title), and reuse each locale's word for "church" if one is already used.
+   title), and reuse each locale's word for "church" if one is already used. Also add `faith.churchName`
+   to each: keep `{{church}}` untouched (the name is never translated) and give it the locale's sentence-end
+   mark (`।` in `hi`, `.` elsewhere unless the locale's catalog already uses another after a bold opener,
+   as `faith.mission` does). `check:chrome` does NOT report a key missing from a catalog, so confirm both
+   keys by grepping all ten files.
 7. **Build overlays** for each locale:
    `node scripts/i18n_build_overlay.mjs --topic <topic> --lang <code>` for `faith-spiritual-life`,
    `student-clubs` and `course-offerings`. `check_work_integrity` cannot validate a new-school splice, so
@@ -403,7 +408,8 @@ Mechanism: `.claude/docs/prose-translation-architecture.md` and `src/data/overla
 - [ ] `npm run build` runs through `vite build` and the prerender. **`check:live` is expected red** in
       Phase 1, on the 2 re-worded Clubs units per locale (and any Carmel course-tag path it reports). Every
       such stamp is listed in the hand-back and cleared by Phase 2. Run each chained check after it on its
-      own, and each must pass: `check:chrome` (the new key reported as awaiting translation, exit 0),
+      own, and each must pass: `check:chrome` (exit 0; it audits skipped fields only and does not list new
+      en-only keys, so the two new keys are confirmed by grep in Phase 2),
       `check:runtime`, `check:moneytext`, `check:dates`, `check:cardlink`, `check:schema`, `check:seo`,
       `check:flags`, `check:spelling` and `check:consistency`.
 - [ ] `node scripts/check_plain_language.mjs --file src/data/faithLife/carmel-christian.ts` is clean. Run it
@@ -440,8 +446,9 @@ Mechanism: `.claude/docs/prose-translation-architecture.md` and `src/data/overla
 
 - [ ] The splices report as expected in all nine locales: faith 0 dropped; Clubs exactly 2 and 2;
       Course Offerings 0 and 0. The by-stamp assertions in step 7 pass.
-- [ ] `npm run build` is fully green, including `check:live`, `check:runtime`, `check:chrome` (the new key
-      in all ten catalogs), `check:dates` and `check:moneytext`.
+- [ ] `npm run build` is fully green, including `check:live`, `check:runtime`, `check:chrome`, `check:dates`
+      and `check:moneytext`. Both new chrome keys are in all ten catalogs (grep; `check:chrome` cannot see
+      a missing key).
 - [ ] `check:fr`, `check:bidi`, `check:fa` and `check:hi` pass.
 - [ ] `check_figures.py --topic faith-spiritual-life` and `npm run check:sepdrift -- --lang <code>` pass for
       all nine. `npm run check:digits` lists only deliberate rewordings. `npm run i18n:leaks -- --lang <code>`
@@ -479,3 +486,56 @@ For the user at the English review. Each has a default.
   an inference. **Default:** print it as written.
 - **Covenant Day's Sponsoring Church card.** It qualifies (a ministry of Christ Covenant Church). **Default:**
   a follow-up plan, if the user wants one.
+
+## Implementation notes
+
+### Phase 1 (2026-11-28)
+
+Built on the research day, so step 4 (re-verify) was skipped as the plan allows. The design step kept the
+proposed `ChurchCard` fields (decision 6), the key `church`, the title and the wide placement. Deviations:
+
+- **A second new chrome key, `faith.churchName` (`"{{church}}."`).** The card's top note opens with the
+  church's name in bold followed by a period. Appending `.` in code would ship one punctuation mark to
+  every locale (Hindi ends a sentence with `।`), so the opener goes through a key, as `faith.mission`
+  ("Mission.") already does. It is not a heading, which step 7 allowed; it is added to Phase 2's scope and
+  step 6 above.
+- **`check:chrome` does not report en-only keys.** The plan expected it to list the new key as awaiting
+  translation; it audits skipped fields only (exit 0, neither key mentioned). The Phase 1 and Phase 2
+  verification lines are corrected above: the keys are confirmed by grep.
+- **Plain-language check on the new data file: 3 flags, all inside one verbatim quote.**
+  `beliefs.articles[9]` (the church's Biblical Worldview position paper) has sentences of 32, 37 and 37
+  words. The checker's quote exemption (`/“[^”]*”/g`, `scripts/check_plain_language.mjs:291`) stops at the
+  first closing mark, and this paper nests “religious” and “secular” inside its own quote, so everything
+  after them is graded as our prose. The text is the school's, printed whole; it is not reworded. The
+  plan's "0 of 227 units" was measured before /plan filled in that article. A nested-quote-aware exemption
+  is a possible follow-up. The Clubs file is clean.
+- **Removed an unused source constant** (`DISCIPLESHIP`, the Discipleship page) from the draft: `tsc -b`
+  failed on it (TS6133). Nothing cited it.
+- **Two `verify` notes updated** from the draft: the church card's "proposal until the Claude Design step"
+  now names the design file, and the parents card's "the plan renames it there" is now past tense.
+- **The 2026-11-28 design screenshots and the built-card screenshots** are in the session scratchpad
+  (`design-church-*.png`, `built-church-*.png`), not committed.
+
+### Adversarial review 2026-11-28
+
+Commit reviewed: `7b7ced62`.
+
+**Pass 1:** 9 found, 8 confirmed, 1 rejected, 8 fixed, 0 declined.
+
+- #1 (R1) should-fix, plain-language flags in the verbatim position paper unrecorded: **fixed** (recorded
+  above; the quote is unchanged).
+- #2 (R2) should-fix, `faith.churchName` unplanned and missing from Phase 2: **fixed** (note above; Phase 2
+  scope, step 6 and both verification lines updated).
+- #3 (R3) should-fix, the research file named a left-out article by its heading: **fixed** (number and
+  marker only; note and chunk regenerated).
+- #4 (R4) should-fix, "CEF" never spelled out: **fixed** ("Gifts to the school go through the Carmel
+  Educational Foundation (CEF)." before the quote, from the Give page, re-checked 2026-11-28).
+- #5 (R5) minor, the VBS line read as a standing rule: **fixed** ("In summer 2026, camps paused…").
+- #6 (R6) minor, Ignite band names read against Course Offerings: **fixed** ("The middle school Ignite
+  Praise Band…").
+- #7 (R7) minor, Christian Leadership's description missing from the research: **fixed** (the u587932
+  course description, re-fetched 2026-11-28, added to File 1 §2).
+- #8 (R8) minor, HS Bible tags uncited: **fixed** (a comment citing the 2026-27 Graduation Requirements PDF).
+- R9 minor, INDEX still "In progress": **rejected**: /implement flips it to English shipped at the
+  English stop, after the review.
+

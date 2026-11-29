@@ -6548,6 +6548,7 @@ const CARMEL_CHRISTIAN: CourseOfferings = {
         {
           name: 'Bible',
           courses: [
+            // Grade per course: the 2026-27 High School Graduation Requirements PDF (Freshman to Senior Year under "Bible (4)").
             { title: 'Biblical Foundations', tag: 'Gr 9', description: 'A Bible course in biblical foundations.' },
             { title: 'Apologetics', tag: 'Gr 10', description: 'A Bible course in apologetics (explaining and defending the faith).' },
             { title: 'Introduction to Worldviews', tag: 'Gr 11', description: 'An introductory Bible course on worldviews.' },

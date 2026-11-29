@@ -115,7 +115,7 @@ export const carmelChristian: FaithLifeProgram = {
       {
         chip: { band: '6–12' },
         title: 'Ignite praise bands',
-        text: 'Worship band students “have opportunities to lead worship during school chapels”. The Ignite Praise Band (grades 7–8, by audition) and the high school Ignite Band lead worship for their peers.',
+        text: 'Worship band students “have opportunities to lead worship during school chapels”. The middle school Ignite Praise Band (grades 7–8, by audition) and the high school Ignite Band lead worship for their peers.',
         muted: 'Sixth graders can take Ignite the Sound, which teaches “the basics of worship music”.',
       },
       {
@@ -349,7 +349,7 @@ export const carmelChristian: FaithLifeProgram = {
       },
       {
         label: 'The school’s foundation',
-        detail: '“The CEF is governed by a 7-person Committee appointed by Carmel Baptist Church and is separate from the CCS School Board.”',
+        detail: 'Gifts to the school go through the Carmel Educational Foundation (CEF). “The CEF is governed by a 7-person Committee appointed by Carmel Baptist Church and is separate from the CCS School Board.”',
       },
       {
         label: 'Tuition',
@@ -361,13 +361,13 @@ export const carmelChristian: FaithLifeProgram = {
       },
       {
         label: 'Church events',
-        detail: 'Middle and high school students have performed at the church’s “A Carmel Christmas”. Summer camps pause for the church’s Vacation Bible School week.',
+        detail: 'Middle and high school students have performed at the church’s “A Carmel Christmas”. In summer 2026, camps paused for the church’s Vacation Bible School week.',
       },
     ],
     sources: [BELIEVE, BOARD, GIVE, TUITION, CALENDAR, EXTENDED_DAY_HB, CHRISTMAS_NEWS, SUMMER],
     verify: [
       'Board: "The Carmel Christian School Board is a standing committee of Carmel Baptist Church, comprised of twelve church members who serve four- year terms." (the space in "four- year" is the page’s). The 2026-2027 list under it has thirteen names, one marked "Elder Liaison" and one "Chair". On Ask the School.',
-      'CEF = Carmel Educational Foundation (Give page: "a 501(c)(3) established in 1998"). Check the label against u487077 at build.',
+      'CEF = Carmel Educational Foundation. Give page (u487077), re-checked 2026-11-28: "donations to Carmel Christian School through the Carmel Educational Foundation (CEF), a 501(c)(3) established in 1998".',
       '$600: "Carmel Baptist Church Member $ 600/child" (Tuition PDF, layout spacing as printed). Not a membership requirement; no page states one.',
       'Worship Center: all-school chapel, Baccalaureate and graduation from the 2026-27 calendar; check-in "is located in the Worship Center, but subject to change based on school/church events" (Extended Day Handbook 26-27).',
       '"A Carmel Christmas": news post "Celebrating at Christmas" (posted January 2026 by its image folder, so the December it describes is 2025). VBS: "Note: June 22-25 Carmel Baptist VBS, no camps" (2026 summer page).',
