@@ -345,9 +345,9 @@ Mechanism: `.claude/docs/prose-translation-architecture.md` and `src/data/overla
    - Splice `--topic financial-aid-report`; expect exactly **1 dropped and 1 added**, Carmel's
      `boxes[1].body` ("A related nonprofit, the **Carmel Educational Foundation** …").
    - Re-translate it from that locale's old rendering (`git show main:src/data/overlays/work/financial-aid-report.<lang>.json`),
-     changing only the last two sentences to match the new English: the school's Give page says gifts to the
-     school go through the Foundation, so the link is stated; the return still gives no school-level aid
-     figure. Every figure stays char-for-char; `**` bold marks stay where English has them.
+     changing only the last two sentences to match the new English: "The school's Give page says gifts to
+     the school go through the Foundation. But the return gives no school-level aid figure, and this report
+     does not present one." (The box's `source` line also gained the Give page; `source` is not extracted.) Every figure stays char-for-char; `**` bold marks stay where English has them.
 5. **Course Offerings.** For each locale:
    - Splice `--topic course-offerings`; expect **0 added and 0 dropped**. Carmel's tag paths join the existing
      `Gr 6–7` / `Gr 9` … `Gr 12` units, and `Gr 7–8` / `Gr 9–12` stay for other schools.
@@ -555,10 +555,20 @@ not re-reviewed (the review stops at two passes):
   to the school was "probable but not explicitly stated", while the Give page states it and the Sponsoring
   Church card now says so. **Fixed** (outside the plan's original scope, chosen by the user): the
   `financialAidReports.ts` box now says "The school's Give page says gifts to the school go through the
-  Foundation, so the link is stated. The return still gives no school-level aid figure, and this report
-  does not present one." The Deep Dive Report gains a dated correction with the Give-page quotes; its note
+  Foundation. But the return gives no school-level aid figure, and this report does not present one."
+  (wording as revised in pass 3) The Deep Dive Report gains a dated correction with the Give-page quotes; its note
   and chunk regenerated (`schools.json` restored to HEAD after the two-topic ingest reordered it). The unit
   is translated, so Phase 2 step 4b re-translates it.
 - P2-R2 minor, the Give-page sentence behind the new CEF line was in no research file: **fixed** (both
   Give-page sentences added to File 1 under Denomination, governance and memberships).
+
+**Pass 3, requested by the developer** after the pass-2 fixes (fix diff `f79f3b01..202e5f8a`; the skill
+caps reviews at two, and the developer asked for this one): 2 found, 2 confirmed, 0 rejected, 2 fixed,
+0 declined. Fixed, not re-reviewed:
+
+- P3-R1 should-fix, the Financial Aid box relied on the Give page but cited only ProPublica: **fixed** (the
+  box's `source` line adds carmelchristian.org — Give, with its URL, retrieved 28 Nov 2026).
+- P3-R2 minor, "so the link is stated … still" read as the site correcting itself: **fixed** (now "The
+  school's Give page says gifts to the school go through the Foundation. But the return gives no
+  school-level aid figure, and this report does not present one."; Phase 2 step 4b updated).
 
