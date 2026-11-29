@@ -316,6 +316,7 @@ Then, on the same page, "CARMEL BAPTIST CHURCH POSITION PAPERS:" (verbatim):
 - "Carmel Christian School, as a ministry of Carmel Baptist Church, holds to the following faith statements" (u503055); the statement is the Baptist Faith and Message (Southern Baptist Convention's confession; INFERENCE from the title and the bfm.sbc.net link).
 - "The Carmel Christian School Board is a standing committee of Carmel Baptist Church, comprised of twelve church members who serve four- year terms. The purpose of the CCS Board is to carry out the church’s mission to make disciples of those nearest, our neighbors and the nations, through a K-12 Christian School." — u487076
 - "The CEF is governed by a 7-person Committee appointed by Carmel Baptist Church and is separate from the CCS School Board." — Give (u487077)
+- "Thank you in advance for your monetary donations to Carmel Christian School through the Carmel Educational Foundation (CEF), a 501(c)(3) established in 1998 (TAX ID# 56-2107877)." and "Financial support that helps advance the mission of CCS is received through the Carmel Educational Foundation via the opportunities below." — Give (u487077), re-fetched 2026-11-28
 - Accreditations "Cognia" and "Association of Christian Schools International (ACSI)"; affiliation "North Carolina Association of Independent Schools (NCAIS)" — u487071.
 
 Not found in this research:

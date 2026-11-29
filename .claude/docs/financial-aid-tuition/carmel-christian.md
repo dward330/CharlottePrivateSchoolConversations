@@ -1,5 +1,5 @@
 # Carmel Christian School — Financial Aid & Tuition
-> Distilled from 1 source document(s) in `source-material/financial-aid-tuition/carmel-christian/`. Auto-extracted full text, lightly cleaned. Rebuilt 2026-09-16.
+> Distilled from 1 source document(s) in `source-material/financial-aid-tuition/carmel-christian/`. Auto-extracted full text, lightly cleaned. Rebuilt 2026-11-28.
 **Documents:** Deep Dive Report
 
 
@@ -86,8 +86,15 @@ partnership in fetched sources — NOT PUBLISHED.
 | 2023 | $806,345 | $329,090 | $1,013,374 |
 
 FY2025 contributions ≈ $1,000,001 (~93.6% of revenue). **No separate scholarship/grant
-line** itemized. The Foundation-to-school link is probable but not explicitly stated, so it
-does NOT yield a school-level aid figure.
+line** itemized. It does NOT yield a school-level aid figure.
+
+**Correction (2026-11-28, plan `cmfaithlife`).** This report first called the Foundation-to-school link
+"probable but not explicitly stated". The school's own Give page states it: "Thank you in advance for
+your monetary donations to Carmel Christian School through the Carmel Educational Foundation (CEF), a
+501(c)(3) established in 1998 (TAX ID# 56-2107877)." and "Financial support that helps advance the
+mission of CCS is received through the Carmel Educational Foundation via the opportunities below."
+(https://www.carmelchristian.org/apps/pages/index.jsp?uREC_ID=487077&type=d, read 2026-11-28). The return
+still has no scholarship or grant line, so there is still no school-level aid figure.
 
 ### Flags
 
@@ -104,6 +111,7 @@ does NOT yield a school-level aid figure.
 - https://ncseaa.edu/k12/opportunity/
 - https://projects.propublica.org/nonprofits/organizations/562107877
 - https://projects.propublica.org/nonprofits/search?q=Carmel+Christian+School+Matthews
+- https://www.carmelchristian.org/apps/pages/index.jsp?uREC_ID=487077&type=d
 - https://www.carmelchristian.org/apps/pages/index.jsp?uREC_ID=503176&type=d
 - https://www.carmelchristian.org/pdf/2026-2027%20Tuition%20and%20Enrollment%20Fees_web.pdf
 - https://www.privateschoolreview.com/carmel-christian-school-profile/28105

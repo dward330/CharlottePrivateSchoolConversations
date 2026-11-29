@@ -2092,7 +2092,7 @@ const CARMEL_CHRISTIAN: FinancialAidReport = {
         },
         {
           tag: 'A RELATED ENTITY — NOT SCHOOL AID',
-          body: 'A related nonprofit, the **Carmel Educational Foundation** (EIN 56-2107877), does file. For FY2025 (year ending 31 July): total revenue **$1,068,745** · total expenses **$618,023** · net assets **$1,894,088** · contributions ~93.6% of revenue. But the return has **no separate scholarship or grant line**. The Foundation\'s link to the school is probable but not explicitly stated. So the return gives no school-level aid figure, and this report does not present one.',
+          body: 'A related nonprofit, the **Carmel Educational Foundation** (EIN 56-2107877), does file. For FY2025 (year ending 31 July): total revenue **$1,068,745** · total expenses **$618,023** · net assets **$1,894,088** · contributions ~93.6% of revenue. But the return has **no separate scholarship or grant line**. The school\'s Give page says gifts to the school go through the Foundation, so the link is stated. The return still gives no school-level aid figure, and this report does not present one.',
         },
       ],
       source:

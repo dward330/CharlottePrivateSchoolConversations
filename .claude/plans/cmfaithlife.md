@@ -1,7 +1,7 @@
 ---
 name: cmfaithlife
 title: Add Carmel Christian School to Faith & Spiritual Life, with a new Sponsoring Church card
-status: in-progress
+status: english-done
 phases: 2
 created: 2026-11-28
 branch: feat/cmfaithlife
@@ -292,6 +292,8 @@ Scope:
 - the `faith-spiritual-life` prose overlay in every `PROSE_TRANSLATED` locale (read the list from
   `src/lib/i18n.ts`; today `es bn ht te fr fa it hi ar`);
 - the two re-worded `student-clubs` units;
+- the one re-worded `financial-aid-report` unit (Carmel's "A related entity" box, stamp `e4944c58` in
+  `check:live`; added at the Phase 1 review, see Implementation notes);
 - the `course-offerings` tag paths;
 - the new chrome keys `cards.faith-spiritual-life.church` and `faith.churchName` (`"{{church}}."`, the
   church-name opener on the Sponsoring Church card; added in Phase 1, see Implementation notes) in the nine
@@ -339,6 +341,13 @@ Mechanism: `.claude/docs/prose-translation-architecture.md` and `src/data/overla
      `not-a-club` flag.
    - Re-translate each from that locale's old rendering (`git show main:src/data/overlays/work/student-clubs.<lang>.json`),
      changing only the group's name to `CCS Prayer Ministry`.
+4b. **Financial Aid.** For each locale:
+   - Splice `--topic financial-aid-report`; expect exactly **1 dropped and 1 added**, Carmel's
+     `boxes[1].body` ("A related nonprofit, the **Carmel Educational Foundation** …").
+   - Re-translate it from that locale's old rendering (`git show main:src/data/overlays/work/financial-aid-report.<lang>.json`),
+     changing only the last two sentences to match the new English: the school's Give page says gifts to the
+     school go through the Foundation, so the link is stated; the return still gives no school-level aid
+     figure. Every figure stays char-for-char; `**` bold marks stay where English has them.
 5. **Course Offerings.** For each locale:
    - Splice `--topic course-offerings`; expect **0 added and 0 dropped**. Carmel's tag paths join the existing
      `Gr 6–7` / `Gr 9` … `Gr 12` units, and `Gr 7–8` / `Gr 9–12` stay for other schools.
@@ -351,7 +360,7 @@ Mechanism: `.claude/docs/prose-translation-architecture.md` and `src/data/overla
    keys by grepping all ten files.
 7. **Build overlays** for each locale:
    `node scripts/i18n_build_overlay.mjs --topic <topic> --lang <code>` for `faith-spiritual-life`,
-   `student-clubs` and `course-offerings`. `check_work_integrity` cannot validate a new-school splice, so
+   `student-clubs`, `financial-aid-report` and `course-offerings`. `check_work_integrity` cannot validate a new-school splice, so
    assert by stamp:
    - 0 changed `t` on the other three faith schools;
    - every new unit is non-empty;
@@ -445,7 +454,7 @@ Mechanism: `.claude/docs/prose-translation-architecture.md` and `src/data/overla
 ### Phase 2 — Locales
 
 - [ ] The splices report as expected in all nine locales: faith 0 dropped; Clubs exactly 2 and 2;
-      Course Offerings 0 and 0. The by-stamp assertions in step 7 pass.
+      Financial Aid exactly 1 and 1; Course Offerings 0 and 0. The by-stamp assertions in step 7 pass.
 - [ ] `npm run build` is fully green, including `check:live`, `check:runtime`, `check:chrome`, `check:dates`
       and `check:moneytext`. Both new chrome keys are in all ten catalogs (grep; `check:chrome` cannot see
       a missing key).
@@ -538,4 +547,18 @@ Commit reviewed: `7b7ced62`.
 - #8 (R8) minor, HS Bible tags uncited: **fixed** (a comment citing the 2026-27 Graduation Requirements PDF).
 - R9 minor, INDEX still "In progress": **rejected**: /implement flips it to English shipped at the
   English stop, after the review.
+
+**Pass 2** (fix diff `7b7ced62..f79f3b01`): 2 found, 2 confirmed, 0 rejected, 2 fixed, 0 declined. Fixed,
+not re-reviewed (the review stops at two passes):
+
+- P2-R1 must-fix, a new second place from fix #4: Carmel's Financial Aid card said the Foundation's link
+  to the school was "probable but not explicitly stated", while the Give page states it and the Sponsoring
+  Church card now says so. **Fixed** (outside the plan's original scope, chosen by the user): the
+  `financialAidReports.ts` box now says "The school's Give page says gifts to the school go through the
+  Foundation, so the link is stated. The return still gives no school-level aid figure, and this report
+  does not present one." The Deep Dive Report gains a dated correction with the Give-page quotes; its note
+  and chunk regenerated (`schools.json` restored to HEAD after the two-topic ingest reordered it). The unit
+  is translated, so Phase 2 step 4b re-translates it.
+- P2-R2 minor, the Give-page sentence behind the new CEF line was in no research file: **fixed** (both
+  Give-page sentences added to File 1 under Denomination, governance and memberships).
 
