@@ -4,8 +4,9 @@ One file per school, `<slug>.ts`, exporting a `FaithLifeProgram` (types and the 
 registry are in [`../faithLife.ts`](../faithLife.ts)). Charlotte Christian School was the
 first school (2026-11-26, plan `faithlife`). Hickory Grove Christian School is the
 second (2026-11-26, plan `hgfaithlife`), Covenant Day School the third (2026-11-27,
-plan `cdfaithlife`) and Carmel Christian School the fourth (2026-11-28, plan
-`cmfaithlife`). The area is for faith-based schools only. It
+plan `cdfaithlife`), Carmel Christian School the fourth (2026-11-28, plan
+`cmfaithlife`) and Charlotte Catholic High School the fifth (2026-11-29, plan
+`cchsfaithlife`). The area is for faith-based schools only. It
 is off Compare (`COMPARE_DEFERRED_TOPICS`) and out of the `/add-school` area floor
 (`FLOOR_EXCLUDED_AREAS`).
 
@@ -21,7 +22,8 @@ The section renders on a school's page only when **both** exist:
 
 `chapel`, `classes`, `retreats`, `groups`, `beliefs`, `church`, `families`, `service`,
 `staff`, `parents`, `ask`. Every card is optional. `church` (Sponsoring Church) was added
-with Carmel Christian (plan `cmfaithlife`, 2026-11-28); the other schools do not have it. **A card with zero items is left off entirely**,
+with Carmel Christian (plan `cmfaithlife`, 2026-11-28); Charlotte Catholic (a diocese) has it
+too, and the other schools do not. **A card with zero items is left off entirely**,
 never shipped empty.
 
 ## Rules
@@ -56,6 +58,10 @@ never shipped empty.
   in the research file (Charlotte Christian's 2014 bylaws are the first case).
 - **A statement linked only from an employment application is not a statement to families
   either.** It stays in the research file (Hickory Grove, user decision 2026-11-26).
+- **A school that publishes no statement of faith of its own may omit What the School
+  Believes.** A creed printed among student prayers is not the school's statement (Charlotte
+  Catholic, user decision 2026-11-29). The mission then goes in the lead, cited on another
+  card.
 - **An unpublished requirement is `status: 'notStated'`**, which renders a dashed NOT
   STATED chip. Never leave it blank and never write "not required": the legend says the
   two are different. The published / not stated tallies are computed from the rows.

@@ -174,32 +174,33 @@ Captured from **Charlotte Country Day**.
 ### Faith & Spiritual Life
 
 Captured from **Hickory Grove Christian** (plan `hgfaithlife`, 2026-11-26), so the capture
-shows the `tenets` and `outcomes` Beliefs blocks. Four schools hold the area: Charlotte
+shows the `tenets` and `outcomes` Beliefs blocks. Five schools hold the area: Charlotte
 Christian (added 2026-11-26, plan `faithlife`), Hickory Grove Christian, Covenant Day
-(added 2026-11-27, plan `cdfaithlife`) and Carmel Christian (added 2026-11-28, plan
-`cmfaithlife`). A second file, **Faith & Spiritual Life Section -
+(added 2026-11-27, plan `cdfaithlife`), Carmel Christian (added 2026-11-28, plan
+`cmfaithlife`) and Charlotte Catholic (added 2026-11-29, plan `cchsfaithlife`, the first
+without a What the School Believes card). A second file, **Faith & Spiritual Life Section -
 Covenant Day**, is captured from Covenant Day (2026-11-27, plan `cdfaithlife`). It shows
 the statement-of-faith list under its heading "Belief statement, in the school’s own words"
 (reworded 2026-11-27 with the user's approval, designed in that file first) and the Retreats
 card. A third file, **Faith & Spiritual Life Section - Carmel Christian**, is the only one
-that shows the eleventh card, Sponsoring Church, which only Carmel holds (designed there
+that shows the eleventh card, Sponsoring Church (designed there
 first, 2026-11-28, plan `cmfaithlife`, and re-captured from the built app in that plan's
-Phase 2). The archive copy `archive/2026-11 pre-hgfaithlife/` is an older Charlotte Christian
+Phase 2). Charlotte Catholic holds that card too, with a diocese under the shared title. The archive copy `archive/2026-11 pre-hgfaithlife/` is an older Charlotte Christian
 capture. The links work once the branch is merged and published.
 
 | Card (link name) | Kind | Held by | Captured from | Deep link |
 |---|---|--:|---|---|
-| `chapel-and-worship` | chapel-and-worship | 4 | Hickory Grove Christian | https://charlotteschoolinsights.com/school/hickory-grove-christian/#faith-and-spiritual-life/chapel-and-worship |
-| `bible-and-faith-classes` | bible-and-faith-classes | 4 | Hickory Grove Christian | https://charlotteschoolinsights.com/school/hickory-grove-christian/#faith-and-spiritual-life/bible-and-faith-classes |
-| `retreats` | retreats | 3 | Covenant Day (second file) | https://charlotteschoolinsights.com/school/covenant-day/#faith-and-spiritual-life/retreats |
-| `small-groups-and-discipleship` | small-groups-and-discipleship | 4 | Hickory Grove Christian | https://charlotteschoolinsights.com/school/hickory-grove-christian/#faith-and-spiritual-life/small-groups-and-discipleship |
+| `chapel-and-worship` | chapel-and-worship | 5 | Hickory Grove Christian | https://charlotteschoolinsights.com/school/hickory-grove-christian/#faith-and-spiritual-life/chapel-and-worship |
+| `bible-and-faith-classes` | bible-and-faith-classes | 5 | Hickory Grove Christian | https://charlotteschoolinsights.com/school/hickory-grove-christian/#faith-and-spiritual-life/bible-and-faith-classes |
+| `retreats` | retreats | 4 | Covenant Day (second file) | https://charlotteschoolinsights.com/school/covenant-day/#faith-and-spiritual-life/retreats |
+| `small-groups-and-discipleship` | small-groups-and-discipleship | 5 | Hickory Grove Christian | https://charlotteschoolinsights.com/school/hickory-grove-christian/#faith-and-spiritual-life/small-groups-and-discipleship |
 | `what-the-school-believes` | what-the-school-believes | 4 | Hickory Grove Christian | https://charlotteschoolinsights.com/school/hickory-grove-christian/#faith-and-spiritual-life/what-the-school-believes |
-| `sponsoring-church` | sponsoring-church | 1 | Carmel Christian (third file) | https://charlotteschoolinsights.com/school/carmel-christian/#faith-and-spiritual-life/sponsoring-church |
-| `what-it-asks-of-families` | what-it-asks-of-families | 4 | Hickory Grove Christian | https://charlotteschoolinsights.com/school/hickory-grove-christian/#faith-and-spiritual-life/what-it-asks-of-families |
-| `service-and-missions` | service-and-missions | 4 | Hickory Grove Christian | https://charlotteschoolinsights.com/school/hickory-grove-christian/#faith-and-spiritual-life/service-and-missions |
-| `who-leads-spiritual-life` | who-leads-spiritual-life | 4 | Hickory Grove Christian | https://charlotteschoolinsights.com/school/hickory-grove-christian/#faith-and-spiritual-life/who-leads-spiritual-life |
-| `faith-life-for-parents` | faith-life-for-parents | 4 | Hickory Grove Christian | https://charlotteschoolinsights.com/school/hickory-grove-christian/#faith-and-spiritual-life/faith-life-for-parents |
-| `ask-the-school` | ask-the-school | 4 | Hickory Grove Christian | https://charlotteschoolinsights.com/school/hickory-grove-christian/#faith-and-spiritual-life/ask-the-school |
+| `sponsoring-church` | sponsoring-church | 2 | Carmel Christian (third file) | https://charlotteschoolinsights.com/school/carmel-christian/#faith-and-spiritual-life/sponsoring-church |
+| `what-it-asks-of-families` | what-it-asks-of-families | 5 | Hickory Grove Christian | https://charlotteschoolinsights.com/school/hickory-grove-christian/#faith-and-spiritual-life/what-it-asks-of-families |
+| `service-and-missions` | service-and-missions | 5 | Hickory Grove Christian | https://charlotteschoolinsights.com/school/hickory-grove-christian/#faith-and-spiritual-life/service-and-missions |
+| `who-leads-spiritual-life` | who-leads-spiritual-life | 5 | Hickory Grove Christian | https://charlotteschoolinsights.com/school/hickory-grove-christian/#faith-and-spiritual-life/who-leads-spiritual-life |
+| `faith-life-for-parents` | faith-life-for-parents | 5 | Hickory Grove Christian | https://charlotteschoolinsights.com/school/hickory-grove-christian/#faith-and-spiritual-life/faith-life-for-parents |
+| `ask-the-school` | ask-the-school | 5 | Hickory Grove Christian | https://charlotteschoolinsights.com/school/hickory-grove-christian/#faith-and-spiritual-life/ask-the-school |
 
 ### Student Clubs
 

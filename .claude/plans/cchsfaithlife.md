@@ -1,0 +1,431 @@
+---
+name: cchsfaithlife
+title: Add Charlotte Catholic High School to Faith & Spiritual Life (ten cards, no Beliefs card), and fix two Clubs sentences
+status: in-progress
+phases: 2
+created: 2026-11-29
+branch: feat/cchsfaithlife
+prs: []
+---
+
+# Add Charlotte Catholic High School to Faith & Spiritual Life
+
+## Goal
+
+Charlotte Catholic High School's page gains the Faith & Spiritual Life section, built from its own public
+menu pages only. It is the fifth school, after Charlotte Christian, Hickory Grove Christian, Covenant Day
+and Carmel Christian, and the first Catholic one. It shows **ten cards**: every card except *What the
+School Believes*, which is omitted because the school publishes no statement of faith of its own. Its
+Sponsoring Church card holds the Diocese of Charlotte and the MACS school system. Two faith-related
+sentences on its Student Clubs page that the current pages do not support are corrected in the same PR.
+
+It worked when five things are true:
+- The page shows ten cards in registry order, in English, then in every prose locale.
+- Beliefs is absent, with no empty shell.
+- The other four faith schools look unchanged.
+- A faith-based school with no data (Trinity Episcopal) still shows no section.
+- The Claude Design *Home* file shows the new research-area count.
+
+## Context
+
+- **Handoff.** `/faith-life` ran on 2026-11-28/29 and scored **GO**. The bar is 6 cards (60% of the
+  thinnest shipped school, Hickory Grove at 9, rounded up); Charlotte Catholic fills 10. The full brief is
+  [`cchsfaithlife-data/BRIEF.md`](cchsfaithlife-data/BRIEF.md). **It is binding: read it in full before
+  step 1.** It holds:
+  - the coverage table and the user's four decisions;
+  - the two Clubs fixes and the second-place findings;
+  - the LEADs and the hard constraints.
+- **Drafted data.** [`cchsfaithlife-data/charlotte-catholic.draft.ts`](cchsfaithlife-data/charlotte-catholic.draft.ts)
+  is the complete module: header comment, source constants, colors, lead, four tiles, all ten cards with
+  `sources` and dev-only `verify` notes.
+  - At planning it passed `check_plain_language.mjs --file` (run against a copy of `src/` holding it).
+  - It type-checked against the live `FaithLifeProgram` type.
+  - It greps clean for `marriage|sexual|gender|homosexual|chastity`.
+  - Its 121 quotes and figures were matched against a fresh download on 2026-11-29.
+- **Research files** (written during planning, uncommitted):
+  - `source-material/faith-spiritual-life/charlotte-catholic/Charlotte Catholic - Faith and Spiritual Life - Official Site Research.md`
+  - `source-material/faith-spiritual-life/charlotte-catholic/Charlotte Catholic - Faith and Spiritual Life - Second Pass Gap Research.md`
+
+  File 1's `## Method` ends with `### Re-verification 2026-11-29 (/faith-life)`.
+- **The area today.**
+  - Types, registry and overlay loader: `src/data/faithLife.ts` (`FAITH_LIFE_CARDS`, `PROGRAMS`, the
+    "researched" comment above it).
+  - Renderer: `src/components/FaithLife.tsx`.
+  - Mounting: `src/pages/SchoolDetail.tsx`. It filters
+    `FAITH_LIFE_CARDS.filter((c) => flEntry[c.key] != null)`, so leaving `beliefs` off the object removes
+    the card with no code change.
+  - Card titles are chrome (`cards.faith-spiritual-life.<key>`); the Sponsoring Church title is shared.
+  - Rules: `src/data/faithLife/README.md`.
+- **The section's colors** come from `colors.brand` / `colors.gold` on the `<section>`.
+  - `--ls-gold` feeds the tints `--ls-100` / `--ls-300`, the rules (`border-bottom`, the inset top line)
+    and the dark-mode ink (`src/index.css` ~7672–7733).
+  - `#75b2dd` is a light blue, like Charlotte Christian's `#60a5fa`, so light and dark both need a look.
+- **Nearest precedents.**
+  - `.claude/plans/cmfaithlife.md` (Carmel, 2026-11-28): the `-data` folder, the splice counts, and
+    "one translator per locale or a stamp→translation map applied centrally".
+  - `.claude/plans/cdfaithlife.md` (Covenant Day, 2026-11-27): a data-only add. Its Implementation notes
+    record three traps:
+    - `check:live` is red in Phase 1 by design when a translated unit's English changes. Here that is
+      the two Clubs units.
+    - Ingest is `build_docs.py`, then `scripts/build_site_content.py` for the `src/content` chunks.
+    - `i18n_restamp.mjs` carries **spelling-only** changes. A reworded unit is spliced and re-translated
+      by hand.
+- **Clubs source.** `src/data/clubsPrograms/charlotte-catholic.ts`:
+  - `affinity.umbrella.detail` (~line 44) ends "The Campus Ministry Club itself runs monthly formation,
+    fellowship and faith events. The club has altar server, sacristan and peer ministry roles."
+  - `service.programs[1].detail` (~line 114) reads "At least five of each year’s hours must be parish
+    service specifically — a diocesan requirement that shapes where students serve, not just how much."
+  - Both units are translated in all nine locales.
+- **Course Offerings** (`src/data/courseOfferings.ts`, `CHARLOTTE_CATHOLIC` › `Theology`) already holds the
+  same theology courses under the Curriculum Guide names. The draft reuses its descriptions **verbatim**,
+  so the two areas agree and those texts may already carry translations in `course-offerings` (a different
+  topic, so they still need translating in `faith-spiritual-life`).
+- **Locales.** `PROSE_TRANSLATED` in `src/lib/i18n.ts`; today `es bn ht te fr fa it hi ar`.
+
+## Decisions
+
+From the user, 2026-11-29 (`/faith-life` Step 6; this is the approval record):
+
+1. **Proceed.** The user chose "Proceed (Recommended)" on the GO.
+2. **Beliefs card: "Omit the card."** The school publishes no statement of faith of its own. Its handbook
+   prints the Nicene Creed among student prayers, which is not the school's own statement. The **mission
+   moves to the lead**, and it is cited on the Sponsoring Church card (`ABOUT` in its `sources`), because
+   no Beliefs card exists to carry it.
+3. **Clubs: "Fix the 2 lines here (Recommended)."** The two sentences above are corrected in this plan,
+   in all ten locales. **The 76-club recount is left for a separate Clubs refresh**: the 2026-27 list
+   shows about 61 clubs with advisors.
+4. **Colors: `{ brand: '#3a759e', gold: '#75b2dd' }`.** The brand blue is `src/data/brands.ts`. The
+   second accent is the school's own light blue from its theme stylesheet. The user chose it over the
+   Learning Support pair (`#d7102a`).
+
+Made at planning:
+
+5. **A diocese goes on Sponsoring Church**, under the shared title, as the `/faith-life` skill directs.
+   `church.church` is `'Diocese of Charlotte'`. No chrome key and no title variant.
+6. **No-statement rule written down.** A school that publishes no statement of faith of its own may omit
+   What the School Believes, and a creed printed among student prayers is not the school's statement. It
+   goes into the faith README, the schema generator's faith block, the skill's Step 6 and `SKILLS.md`, so
+   the next Catholic school does not re-ask.
+7. **The 76-club Clubs text, the `clubCatalog.ts` "Campus Ministry Club … Mr. Quintero" row, and the
+   Clubs Service card's 2025-26 Handbook citations are left alone.** Changing the catalog row moves the
+   76 count, which decision 3 defers.
+8. **Data-only: no design step**, except the *Home* re-capture at the end of Phase 2. No new card, field,
+   component, CSS, chrome key or extractor rule.
+
+## Approvals needed
+
+None outstanding. The user's four decisions above are the approval record. This plan adds no card, field,
+tile type or chrome key, so the UX-design gate is not triggered.
+
+## Source material
+
+Both research files are written and uncommitted (paths in Context). `/implement` re-checks them (step 2),
+ingests them (step 4) and commits them on the branch. Their sources are Charlotte Catholic's own menu
+pages and the documents they link. The main ones:
+- the Campus Ministry pages: staff, schedule, service hours, opportunities, clubs, mission trips, parent
+  involvement;
+- the 2026-27 Student Handbook (rev1), the 2026-2027 Curriculum Guide and the 2026-2027 School Profile;
+- the Theology and Philosophy pages, the PTO pages and the calendar.
+
+The URLs are in each file's `## Source URLs`.
+
+## Out of scope
+
+- The 76-club recount and every other Clubs refresh item (decision 3, 7).
+- A Beliefs card in any form, including printing the Nicene Creed (decision 2).
+- Any change to the four shipped faith schools.
+- Compare (the area is in `COMPARE_DEFERRED_TOPICS`) and the `/add-school` floor (`FLOOR_EXCLUDED_AREAS`).
+- Deploying. **Never run `npm run deploy`** unless the user asks at that moment.
+
+## Steps
+
+### Phase 1 — English
+
+1. **Branch.** Run `git status --short` first. The tree is shared and has unrelated user edits; leave them
+   alone. Then `git checkout main && git pull && git checkout -b feat/cchsfaithlife`. Stage explicit
+   paths only. Never `git add -A`, and never `git stash`.
+2. **Re-check the research files.** Read both in full. Confirm:
+   - no student name, including first names, initials and slugs;
+   - no personal staff detail;
+   - every internal note under a `## Method` heading;
+   - no hand-off lines.
+
+   Grep both for `marriage|sexual|gender|homosexual|chastity`. The one allowed hit is the 051 course line
+   in File 1 §2, which lists vocations by name. Never print a match back in a reply, commit or PR.
+3. **Re-verify, if building later than 2026-11-29.**
+   - Fetch fresh copies (`curl -sL` with a desktop user agent, about one request every 2 seconds).
+   - Re-check every curly-quoted span in the draft, the weekly Mass, Adoration and Confession schedule
+     (`/departments/campus-ministry/campus-ministry-schedule`), the theology credits (School Profile,
+     Curriculum Guide), the 16 staff emails (`mailto:` links on the Campus Ministry staff, Theology faculty
+     and Philosophy pages) and the 9-club faith list (`/departments/campus-ministry/clubs`).
+   - The 2026-11-29 run's quote list is reproduced by the draft's quotes; check each against the stripped
+     page text with whitespace removed.
+   - If a value moved, the live page wins: build from it and record the change under File 1's `## Method`.
+
+   On the same day, skip this step.
+4. **Ingest.** Run `python .claude/skills/ingest-source-material/build_docs.py faith-spiritual-life`, then
+   `python scripts/build_site_content.py`.
+   - Read the new note under `.claude/docs/faith-spiritual-life/` and the new
+     `src/content/faith-spiritual-life/` chunk for student names and for any E-rule text. Run step 2's
+     grep over both.
+   - If `src/data/schools.json` shows a large reorder, restore the HEAD order and keep only the new entry
+     (memory `two-topic-ingest-reorders-manifest`).
+5. **Write `src/data/faithLife/charlotte-catholic.ts`** from the draft, exporting
+   `charlotteCatholic: FaithLifeProgram`.
+   - Copy it **field for field**: header comment (drop the first two "DRAFT" lines and put the plan name
+     in the title line), the `src` helper, the source constants, `colors`, `lead`, the four `stats` and
+     the ten cards with their `sources` and `verify` exactly as written.
+   - Keep every curly quote and apostrophe as written, and the school's straight apostrophe in
+     `Roamin' Catholic`.
+   - Figures stay US-style. No `beliefs` key.
+   - `tsc -b` fails on an unused constant (TS6133, a Carmel trap): delete any source constant no card cites.
+6. **Register it** in `src/data/faithLife.ts`:
+   - `import { charlotteCatholic } from './faithLife/charlotte-catholic.ts'`, in alphabetical order.
+   - Add `'charlotte-catholic': charlotteCatholic` to `PROGRAMS`, also alphabetical.
+   - Rewrite the "researched" comment above `PROGRAMS` to name all five schools.
+7. **Clubs fixes** in `src/data/clubsPrograms/charlotte-catholic.ts` (decision 3):
+   - `affinity.umbrella.detail`: delete its last two sentences ("The Campus Ministry Club itself runs
+     monthly formation, fellowship and faith events. The club has altar server, sacristan and peer
+     ministry roles.") and append: `Campus Ministry’s team includes “student Peer Ministers who help coordinate opportunities for the school community to practice and explore their faith.”`
+     Leave "23 of the 76 clubs" as it is.
+   - `service.programs[1].detail`: replace the whole value with
+     `At least five of each year’s hours must be parish service. That shapes where students serve, not just how much.`
+     Leave its `source` as it is (decision 7).
+   - Run `node scripts/check_plain_language.mjs --file src/data/clubsPrograms/charlotte-catholic.ts`.
+8. **Write the no-statement rule down** (decision 6):
+   - `src/data/faithLife/README.md`:
+     - name Charlotte Catholic High School as the fifth school (2026-11-29, plan `cchsfaithlife`);
+     - add one Rules bullet: "**A school that publishes no statement of faith of its own may omit What
+       the School Believes.** A creed printed among student prayers is not the school's statement (Charlotte
+       Catholic, user decision 2026-11-29). The mission then goes in the lead, cited on another card."
+   - `scripts/gen_data_schema.mjs`, the faith rules block (~838–860): one line with the same rule.
+   - `.claude/skills/faith-life/SKILL.md`, Step 6: add a bullet, "**No statement of faith.** Some schools
+     (Charlotte Catholic) publish none of their own. Offer: omit What the School Believes and move the
+     mission to the lead (the user's choice, 2026-11-29). A creed printed as a prayer is not the school's
+     statement."
+   - `.claude/SKILLS.md`, the `faith-life` section: one line naming the same rule and its date. This is
+     required because the skill changed (CLAUDE.md, the living index).
+9. **Regenerate.**
+   - `npm run schema`. `DATA-SCHEMA.md` gains Charlotte Catholic under the area and the new rule line,
+     with no new type.
+   - `npm run check:cardlink`. The card titles are shared, so no alias is needed. If it asks for a
+     snapshot update, run `npm run check:cardlink -- --update` and confirm the diff adds only Charlotte
+     Catholic rows.
+10. **Docs.** In `.claude/docs/design-sync.md`, "### Faith & Spiritual Life":
+    - name the five schools (Charlotte Catholic added 2026-11-29, plan `cchsfaithlife`, the first without
+      a Beliefs card);
+    - raise "Held by" by one for every card except `what-the-school-believes` (stays 4). That makes
+      `retreats` 3 → 4 and `sponsoring-church` 1 → 2.
+11. **Verify Phase 1** (below).
+12. **Commit and push.**
+    - Commit with explicit paths:
+      - the two research files and the ingest outputs (`src/data/schools.json` only if changed, the new
+        note, `.claude/docs/INDEX.md` if changed, the new chunk);
+      - `src/data/faithLife/charlotte-catholic.ts`, `src/data/faithLife.ts` and the Clubs file;
+      - the README, `gen_data_schema.mjs`, `SKILL.md` and `SKILLS.md`;
+      - `DATA-SCHEMA.md`, `scripts/card_link_names.json` (if updated) and `design-sync.md`;
+      - this plan, `cchsfaithlife-data/` and `INDEX.md`.
+    - The commit message names no student and describes no E-rule text.
+    - Push, then confirm it landed: `git rev-parse HEAD` against
+      `git ls-remote origin feat/cchsfaithlife`.
+    - `/implement` runs its adversarial review here.
+
+**→ STOP. `/implement` ends its turn here and waits for the user's review of the English section.** In
+the hand-back, list the Open questions below. Nothing below runs until the user confirms the English.
+
+### Phase 2 — Every other locale
+
+Scope:
+- the `faith-spiritual-life` prose overlay in every `PROSE_TRANSLATED` locale;
+- the two re-worded `student-clubs` units.
+
+No chrome key changes. For the mechanism, see `.claude/docs/prose-translation-architecture.md` and
+`src/data/overlays/NOTES.md`.
+
+1. **Splice faith, never re-extract.** For each locale, run
+   `node scripts/i18n_splice_work.mjs --lang <code> --topic faith-spiritual-life --dry-run`.
+   - Expect **0 dropped**, every other school's unit kept, and the Charlotte Catholic units added.
+   - Units whose text an existing unit already has are kept with their translation and gain a Charlotte
+     Catholic `at`.
+   - Any dropped unit means a misconfigured extract: stop and investigate.
+   - Then run it without `--dry-run`.
+2. **Translate every added unit** in `src/data/overlays/work/faith-spiritual-life.<lang>.json`. Fill only
+   empty `t`.
+   - For the theology course descriptions, start from that locale's existing rendering of the same English
+     in `src/data/overlays/work/course-offerings.<lang>.json` (matched by English text, never by index),
+     so the two areas agree.
+   - Every quoted school sentence is translated, as the other schools' were.
+   - **Keep as published:**
+     - names: Diocese of Charlotte, Mecklenburg Area Catholic Schools (MACS), Parish Subsidy Program,
+       Catholic Schools Office (CSO), Diocese of Charlotte Foundation, Catholic Charities, Camp
+       Thunderbird, Hogar Immanuel, Mustard Seed Communities, Puerto Plata, Glenmary Missions, GiGi’s
+       Playhouse Charlotte, Humane Society of Charlotte, Missionaries of Charity, CMG Connect, Safe
+       Environment training (translate "training" if the locale did for other schools), Canvas;
+     - club names: Rosary Club, Daughters of Mary, Sons of St. Joseph, Apologetics Club, Beacon of Truth,
+       Voices for Life, Fellowship of Christian Athletes, Roamin' Catholic, The Soul Servants of Uplifting
+       Lives, Peer Ministers;
+     - St. Augustine Scholars Program (SASP), Catholic School Family Covenant Agreement;
+     - every course title (`Faith and Revelation: Knowing God through Sacred Scripture` …, `SASP Theology 9: Sacred Scripture`);
+     - staff names, titles and emails, and `Rev.` / `Fr. Chinonso`;
+     - Bible references (`Colossians 3:14`).
+   - Translate the liturgical terms with each locale's standard Catholic vocabulary (Mass, Eucharistic
+     Adoration, Confession, Holy Days of Obligation, Solemnity of the Immaculate Conception, Ash Wednesday,
+     Baccalaureate Mass, Nicene Creed, Magisterium). Reuse each locale's existing words for chapel, retreat,
+     NOT STATED and the Families group names.
+   - Copy figures char-for-char (`5`, `4.0`, `0.5`, `70`, `10`, `20`, `18`, `40`, `2026–27`, the times).
+     No regrouping and no conversion. Dates follow NOTES.md's "Dates and session labels".
+   - Use **one translator per locale, each writing only its own file** (memory
+     `parallel-locale-agents-collide`), or a stamp→translation map applied centrally by stamp. Give each the
+     Student-name rule and the E-for-everyone rule.
+3. **Clubs units.** For each locale:
+   - Splice `--topic student-clubs`. Expect exactly **2 dropped and 2 added**:
+     `charlotte-catholic:affinity.umbrella.detail` and `charlotte-catholic:service.programs[1].detail`.
+   - Re-translate each from that locale's old rendering
+     (`git show main:src/data/overlays/work/student-clubs.<lang>.json`). Change only what the English
+     changed: the two sentences become the Peer Ministers quote, and the "diocesan requirement" clause goes.
+4. **Build the overlays.** For each locale, run
+   `node scripts/i18n_build_overlay.mjs --topic faith-spiritual-life --lang <code>` and
+   `node scripts/i18n_build_overlay.mjs --topic student-clubs --lang <code>`. Then assert by stamp (as
+   NOTES.md describes, since `check_work_integrity` cannot validate a new-school splice):
+   - 0 lost;
+   - 0 changed `t` on the other four faith schools;
+   - in Clubs, only the 2 expected units changed;
+   - every new unit non-empty;
+   - none byte-identical to its English except agreed keeps (names and course titles).
+5. **RTL and range checks in a browser.** In `fa` and `ar`, at 1280 and 390, every card open, check:
+   - **quotes that close before the period:**
+     - “optional”.
+     - “within the school day hours”.
+     - “in the evening”.
+     - “Rooted in the teachings of the Church”.
+     - “the difficult topics of Catholicism”.
+     - “through the lens of our Catholic faith”.
+     - “with approval from the CSO”,
+     - “not all our students are Catholic”.
+     - “an immersive, accessible and authentically Catholic environment”.
+   - **ranges and times:** `11:35 a.m.–12:35 p.m.`, `12:35–1:35 p.m.`, `8:00 a.m. to 2:30 p.m.`,
+     `9–12`, `11–12`, `10th–12th`, `2026–27`, `2025–26`.
+
+   Reword any that reverses, and record it in NOTES.md.
+6. **Re-capture the Claude Design *Home* file** (it shows each school's research-area count).
+   - Check the MCP with `mcp__claude-design__list_projects`. If it is not connected, stop and ask the user
+     to reconnect it (`/design-login`).
+   - Run `npm run build && npx vite preview`.
+   - Run the `# Home` command in `design-sync.md` with `--sha <build commit>`.
+   - Write the capture with `write_files`, passing the current etag as `if_match`.
+   - Run `npm run design:verify`.
+   - Update `As Built - Index.md` (Home's new commit and a refresh note).
+   - The three *Faith & Spiritual Life Section* files are not re-captured: the section's design is
+     unchanged.
+7. **Ship.**
+   - Open the PR with `--body-file`. The PR names no student and describes no E-rule text.
+   - Merge with `gh pr merge --squash --delete-branch`, check out `main` and pull.
+   - Flip the INDEX row to `Implemented` with the PR link, and add `## Implementation notes` to this plan.
+   - Say "merged — ready to deploy whenever you want it" and stop. **Do not deploy.**
+
+## Files touched
+
+| File | Change |
+|---|---|
+| `source-material/faith-spiritual-life/charlotte-catholic/*.md` (2) | written at planning; committed in step 12 |
+| `src/data/schools.json`, `.claude/docs/faith-spiritual-life/**`, `.claude/docs/INDEX.md`, `src/content/faith-spiritual-life/**` | regenerated by the ingest |
+| `src/data/faithLife/charlotte-catholic.ts` | new, from the draft |
+| `src/data/faithLife.ts` | edit: import, `PROGRAMS` entry, comment |
+| `src/data/clubsPrograms/charlotte-catholic.ts` | edit: two sentences (step 7) |
+| `src/data/faithLife/README.md` | edit: fifth school, no-statement rule |
+| `scripts/gen_data_schema.mjs` | edit: one rule line in the faith block |
+| `.claude/skills/faith-life/SKILL.md`, `.claude/SKILLS.md` | edit: no-statement rule |
+| `.claude/docs/DATA-SCHEMA.md`, `scripts/card_link_names.json` (if asked) | regenerated |
+| `.claude/docs/design-sync.md` | edit: school names, Held-by counts; Home note (Phase 2) |
+| `src/data/overlays/work/faith-spiritual-life.<lang>.json`, `src/data/overlays/faith-spiritual-life.<lang>.json` (9 + 9) | Phase 2: spliced, translated, rebuilt |
+| `src/data/overlays/work/student-clubs.<lang>.json`, `src/data/overlays/student-clubs.<lang>.json` (9 + 9) | Phase 2: 2 units re-translated, rebuilt |
+| `src/data/overlays/NOTES.md` | Phase 2: rollout note, plus any RTL rewording |
+| Claude Design: `Home.dc.html`, `As Built - Index.md` | re-captured in Phase 2 |
+| `.claude/plans/INDEX.md`, this plan, `cchsfaithlife-data/` | status and notes |
+
+## Verification
+
+### Phase 1 — English
+
+- [ ] `npx tsc -b` is clean. Trust `tsc -b`, not `tsc --noEmit`.
+- [ ] `npm run i18n:report -- --residual` reports **0 unclassified** fields.
+- [ ] `npm run build` runs through `vite build` and the prerender. **`check:live` is expected red** in
+      Phase 1 on the 2 re-worded Clubs units per locale. Every other chained check is green, including
+      `check:schema`, `check:cardlink`, `check:seo`, `check:flags`, `check:spelling`, `check:consistency`,
+      `check:runtime`, `check:moneytext` and `check:dates`.
+- [ ] `node scripts/check_plain_language.mjs --file src/data/faithLife/charlotte-catholic.ts` and the same
+      on `src/data/clubsPrograms/charlotte-catholic.ts` report clean.
+- [ ] `npm run coverage:floor`: the floor is unchanged (the area is excluded).
+- [ ] **Name check** on the new data file, both research files, the new note and the new chunk: no student
+      name and no personal staff detail. Don't rely on word boundaries alone, and never print a found name
+      back. Step 2's E-rule grep finds only the allowed research line.
+- [ ] **Real Chrome** (Playwright, `channel: 'chrome'`, headless, never `networkidle`) on
+      `/school/charlotte-catholic/`, every card open, at 1280 light, 1280 dark and 390:
+      - [ ] Ten cards in registry order: Chapel & Worship, Bible & Faith Classes, Retreats, Small Groups &
+            Discipleship, Sponsoring Church, What It Asks of Families, Service & Missions, Who Leads
+            Spiritual Life, Faith Life for Parents, Ask the School. **No What the School Believes**, and no
+            empty shell.
+      - [ ] The lead carries the mission quote. Four tiles: `5`, `4.0`, `70`, `1`.
+      - [ ] Classes: four groups (10 + 2 + 2 + 1 rows), chips like `9 · 0.5 CREDIT`, and no credit on the
+            two SASP rows.
+      - [ ] Sponsoring Church shows "Diocese of Charlotte." and six rows.
+      - [ ] Families shows **9 PUBLISHED and 6 NOT STATED**, computed, in four groups, with the legend.
+      - [ ] Sixteen people, all with mailto links. The chaplain's goes to `rcdoc.org`.
+      - [ ] Fourteen questions, and "Research current as of November 29, 2026".
+      - [ ] `#3a759e` with `#75b2dd`: the gold rule under the heading and the card top line are visible
+            on light, and the dark-mode ink (75% gold) reads clearly. If either fails, raise it with the
+            user rather than picking another hex.
+      - [ ] No kicker, no Compare button, page overflow 0.
+- [ ] Charlotte Christian (10 cards), Hickory Grove (9), Covenant Day (10) and Carmel Christian (11) look
+      unchanged.
+- [ ] **Trinity Episcopal** (faith-based, no faith data) and Cannon show **no** Faith & Spiritual Life
+      section, chip or side-rail entry.
+- [ ] Charlotte Catholic's Student Clubs page shows the two corrected sentences.
+- [ ] `#faith-and-spiritual-life/sponsoring-church` and `#faith-and-spiritual-life/what-the-school-believes`
+      on the Charlotte Catholic page: the first scrolls to its card and opens it; the second, a card the
+      school lacks, lands on the area's section.
+- [ ] `npm run audit:mobile` for Charlotte Catholic at 320/360/390 finds no overflow and no clipped card.
+      Log each audit to a file; never pipe it through `tail`.
+
+### Phase 2 — Locales
+
+- [ ] The faith splice reports 0 dropped in all nine locales. The Clubs splice reports exactly 2 dropped
+      and 2 added. The step-4 by-stamp assertions pass.
+- [ ] `npm run build` is green, including `check:live` (now green), `check:runtime`, `check:dates` and
+      `check:moneytext`.
+- [ ] `check:fr`, `check:bidi`, `check:fa` and `check:hi` pass.
+- [ ] `check_figures.py --topic faith-spiritual-life` and `npm run check:sepdrift -- --lang <code>` pass for
+      all nine. `npm run check:digits` on the new units lists only deliberate rewordings.
+      `npm run i18n:leaks -- --lang <code>` shows no new hit in the area beyond the agreed keeps.
+- [ ] **Browser**, every card open: `es`, `fa` and `hi` at 1280, and `fa` and `ar` at 390. All prose is
+      translated, the step-5 quote endings and ranges are not reversed in RTL, and overflow is 0. Run
+      `npm run audit:daterender` and `npm run audit:moneyrender` on the changed cards (with
+      `npm run build && npx vite preview`).
+- [ ] The two Clubs units render translated in `es` and `fa`.
+- [ ] `design:verify` passes for the re-captured *Home*.
+
+## Risks
+
+| Risk | Mitigation |
+|---|---|
+| The school's pages change before the build | Step 3 re-verifies; the live page wins and the research file records it. |
+| A student name leaks from a news post, award list or retreat page | The research files withhold them; the Phase 1 name check; the commits and PR name no student. |
+| E-rule text slips into a file, chunk or PR | Step 2 and step 4 greps; the research marks both places and records nothing of them. |
+| A splice re-extract blanks another school's translations | `--dry-run` first; 0 dropped is required. |
+| `#75b2dd` reads too faint on light | Checked at 1280 light; raise it with the user rather than choosing a new hex. |
+| Theology descriptions drift from Course Offerings | They are copied verbatim from `courseOfferings.ts`; Phase 2 starts from the same locale rendering. |
+| Ingest reorders `schools.json` | Restore HEAD order (step 4). |
+| A Clubs re-translation is lost in one locale | `check:live` fails on a stale stamp; step 4 asserts per locale. |
+
+## Open questions
+
+For the user at the English review. Each has a default.
+
+- **David Cornwell and Thomas Costa** are on the Theology and Philosophy faculty pages, but the directory
+  titles them "English" and "Math". **Default:** not listed on Who Leads.
+- **Voices for Life paraphrase.** The card says "advocates for others", for the school's "advocate for the
+  voiceless". **Default:** keep it; switch to the school's words if the user prefers.
+- **The communication-policy row** quotes the second half of a 32-word sentence (the whole sentence is in
+  `verify`). **Default:** keep the half-quote.
+- **The Clubs Service card** still cites the 2025-2026 Handbook for rules the 2026-27 Handbook restates
+  (one with a different deadline). **Default:** leave it for the Clubs refresh (decision 7).

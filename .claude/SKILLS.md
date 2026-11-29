@@ -493,7 +493,7 @@ episode to `podcastEpisodes.ts` is a separate PR.
 **Research a faith-based school's Faith & Spiritual Life from its own website, decide
 whether it is enough for a healthy section, and hand a GO to `/plan`.**
 
-`.claude/skills/faith-life/SKILL.md` · added 2026-11-26 · updated 2026-11-28 (an eleventh card, Sponsoring Church, for the school's tie to its sponsoring church from its own pages; a passage left out mid-article prints the clean sentences on both sides joined by `…`; plan `cmfaithlife`; earlier, 2026-11-27: the E-for-everyone rule: never records or prints a school's statement on human sexuality; cards cite only menu-reachable pages, an email archive is a lead; plan `cdfaithlife`; earlier, 2026-11-26: Beliefs scoring counts the new `tenets` and `outcomes` blocks, plan `hgfaithlife`) · supporting files:
+`.claude/skills/faith-life/SKILL.md` · added 2026-11-26 · updated 2026-11-29 (a school that publishes no statement of faith of its own may omit What the School Believes, with the mission moved to the lead; a creed printed as a prayer is not the school's statement; plan `cchsfaithlife`; earlier, 2026-11-28: an eleventh card, Sponsoring Church, for the school's tie to its sponsoring church from its own pages; a passage left out mid-article prints the clean sentences on both sides joined by `…`; plan `cmfaithlife`; earlier, 2026-11-27: the E-for-everyone rule: never records or prints a school's statement on human sexuality; cards cite only menu-reachable pages, an email archive is a lead; plan `cdfaithlife`; earlier, 2026-11-26: Beliefs scoring counts the new `tenets` and `outcomes` blocks, plan `hgfaithlife`) · supporting files:
 `research-brief.md` (the two research passes and their record format),
 `review-lessons.md` (what the first school's reviews caught)
 
@@ -520,7 +520,9 @@ the skill fetches the school's pages itself, in two passes.
 > Covenant Day on; Charlotte Christian's shipped email citations are a recorded exception.
 
 > **📜 A belief statement is copied whole and verbatim.** No summary, no softening, no
-> comment.
+> comment. A school that publishes none of its own may omit What the School Believes, and
+> a creed printed among student prayers is not the school's statement (Charlotte Catholic,
+> user, 2026-11-29).
 
 > **🅴 The site is rated E for everyone (user, 2026-11-27).** The skill refuses to record,
 > print, quote or summarize a school's statement on human sexuality, even inside a

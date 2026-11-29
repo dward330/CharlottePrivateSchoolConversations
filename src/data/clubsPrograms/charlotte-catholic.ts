@@ -41,7 +41,7 @@ export const charlotteCatholic: ClubsProgram = {
     umbrella: {
       name: 'Campus Ministry',
       detail:
-        'The clubs directory sits under Campus Ministry, not student activities, and that shapes the mix. Service is the largest block, with 23 of the 76 clubs, and several clubs in other categories have a faith focus. The Campus Ministry Club itself runs monthly formation, fellowship and faith events. The club has altar server, sacristan and peer ministry roles.',
+        'The clubs directory sits under Campus Ministry, not student activities, and that shapes the mix. Service is the largest block, with 23 of the 76 clubs, and several clubs in other categories have a faith focus. Campus Ministry’s team includes “student Peer Ministers who help coordinate opportunities for the school community to practice and explore their faith.”',
     },
     groups: [
       { name: 'Achievers Club', detail: 'Creates an intentional space for sharing among Black students. Advisor Dr. Sigwald, Room 225.' },
@@ -113,7 +113,7 @@ export const charlotteCatholic: ClubsProgram = {
         valueLabel: 'parish hours a year',
         name: 'The parish-service floor',
         detail:
-          'At least five of each year’s hours must be parish service specifically — a diocesan requirement that shapes where students serve, not just how much.',
+          'At least five of each year’s hours must be parish service. That shapes where students serve, not just how much.',
         source: { label: 'Student Handbook 2025-2026 (PDF)', url: HANDBOOK },
       },
       {

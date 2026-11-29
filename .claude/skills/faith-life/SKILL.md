@@ -195,6 +195,9 @@ that confirms the gaps is a useful result. Never soften a no-go.
   printed whole and which articles a parent is likely to ask about. It is printed whole
   except for any part on human sexuality, which is left out without comment (the E for
   everyone rule above). Never describe that part to the user beyond saying it is left out.
+- **No statement of faith.** Some schools (Charlotte Catholic) publish none of their own.
+  Offer: omit What the School Believes and move the mission to the lead (the user's
+  choice, 2026-11-29). A creed printed as a prayer is not the school's statement.
 - **The two colors.** `colors.brand` is the school's color in `src/data/brands.ts`.
   `colors.gold` is the school's own second color. When the second color is white, or the
   school has none, propose a lighter tint from the brand color's own ramp (Charlotte
