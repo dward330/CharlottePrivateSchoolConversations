@@ -6548,10 +6548,10 @@ const CARMEL_CHRISTIAN: CourseOfferings = {
         {
           name: 'Bible',
           courses: [
-            { title: 'Biblical Foundations', tag: 'Gr 9–12', description: 'A Bible course in biblical foundations.' },
-            { title: 'Apologetics', tag: 'Gr 9–12', description: 'A Bible course in apologetics (explaining and defending the faith).' },
-            { title: 'Introduction to Worldviews', tag: 'Gr 9–12', description: 'An introductory Bible course on worldviews.' },
-            { title: 'Understanding the Culture', tag: 'Gr 9–12', description: 'A Bible course on understanding the culture.' },
+            { title: 'Biblical Foundations', tag: 'Gr 9', description: 'A Bible course in biblical foundations.' },
+            { title: 'Apologetics', tag: 'Gr 10', description: 'A Bible course in apologetics (explaining and defending the faith).' },
+            { title: 'Introduction to Worldviews', tag: 'Gr 11', description: 'An introductory Bible course on worldviews.' },
+            { title: 'Understanding the Culture', tag: 'Gr 12', description: 'A Bible course on understanding the culture.' },
           ],
         },
         {
@@ -6780,7 +6780,9 @@ const CARMEL_CHRISTIAN: CourseOfferings = {
             { title: 'STEM', tag: 'Gr 7–8', description: 'A semester-long STEM elective.' },
             { title: 'Food Traveler', tag: 'Gr 7–8', description: 'A semester-long core-content elective.' },
             { title: 'Creative Writing', tag: 'Gr 7–8', description: 'A semester-long writing elective.' },
-            { title: 'Christian Leadership', tag: 'Gr 7–8', description: 'A semester-long leadership elective.' },
+            // 6th & 7th grades: Electives - Middle School (uREC_ID=587932) and the 2026-27 MS Electives guide; the
+            // older page cited above says 7th & 8th.
+            { title: 'Christian Leadership', tag: 'Gr 6–7', description: 'A semester-long leadership elective.' },
             { title: 'Exploring Design Technology', tag: 'Gr 7–8', description: 'A semester-long design-technology elective.' },
           ],
         },

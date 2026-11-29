@@ -493,7 +493,7 @@ episode to `podcastEpisodes.ts` is a separate PR.
 **Research a faith-based school's Faith & Spiritual Life from its own website, decide
 whether it is enough for a healthy section, and hand a GO to `/plan`.**
 
-`.claude/skills/faith-life/SKILL.md` · added 2026-11-26 · updated 2026-11-27 (the E-for-everyone rule: never records or prints a school's statement on human sexuality; cards cite only menu-reachable pages, an email archive is a lead; plan `cdfaithlife`; earlier, 2026-11-26: Beliefs scoring counts the new `tenets` and `outcomes` blocks, plan `hgfaithlife`) · supporting files:
+`.claude/skills/faith-life/SKILL.md` · added 2026-11-26 · updated 2026-11-28 (an eleventh card, Sponsoring Church, for the school's tie to its sponsoring church from its own pages; a passage left out mid-article prints the clean sentences on both sides joined by `…`; plan `cmfaithlife`; earlier, 2026-11-27: the E-for-everyone rule: never records or prints a school's statement on human sexuality; cards cite only menu-reachable pages, an email archive is a lead; plan `cdfaithlife`; earlier, 2026-11-26: Beliefs scoring counts the new `tenets` and `outcomes` blocks, plan `hgfaithlife`) · supporting files:
 `research-brief.md` (the two research passes and their record format),
 `review-lessons.md` (what the first school's reviews caught)
 
@@ -508,7 +508,7 @@ the skill fetches the school's pages itself, in two passes.
 | **2** | **First pass**: a broad sweep of the school's own pages and linked documents into `Official Site Research.md`, in ten finding sections with a conflicts list. |
 | **3** | **Second pass**: tries to close each "not found" and "could not read" from public official pages, and writes `Second Pass Gap Research.md` with a verdict per gap. |
 | **4** | Folds the corrections into the first file, cleans both, and re-verifies the facts the cards would print against a fresh download. |
-| **5** | Scores the ten cards with counts and gives a **GO / NO-GO**. |
+| **5** | Scores the eleven cards with counts and gives a **GO / NO-GO**. |
 | **6** | One round of questions: proceed, any material that fits no card, the two colors. |
 | **7** | Runs the drafted wording through `review-lessons.md`. |
 | **8** | Invokes `/plan` with the brief. `/implement` follows as usual. |
@@ -525,7 +525,8 @@ the skill fetches the school's pages itself, in two passes.
 > **🅴 The site is rated E for everyone (user, 2026-11-27).** The skill refuses to record,
 > print, quote or summarize a school's statement on human sexuality, even inside a
 > statement otherwise copied whole. The research file records only that further text
-> exists.
+> exists. When the passage sits inside an article, the card prints the clean sentences on
+> both sides joined by `…` and says nothing about the gap (user, 2026-11-28).
 
 > **🚫 No student is named and no personal staff detail is recorded.** A staff directory
 > can print a personal email, a place of worship and a staff member's children.
@@ -535,8 +536,12 @@ the skill fetches the school's pages itself, in two passes.
 > card count, and one named person with a published faith role. A deeper pass is offered
 > before any NO-GO.
 
+> **⛪ Sponsoring Church holds only what the school's own pages say about the church**
+> (board, appointments, a member discount, shared buildings, church events), never the
+> church's site. Added with Carmel Christian (plan `cmfaithlife`, 2026-11-28).
+
 > **🎨 A new card is the only design work.** Mass, theology courses and clergy go on the
-> existing ten cards, whose titles are shared and never renamed per school. Material that
+> existing eleven cards, whose titles are shared and never renamed per school. Material that
 > fits none of them is offered as a new card, which needs the user's approval and a
 > Claude Design file before it is built. A data-only add re-captures only the design
 > project's *Home* file.

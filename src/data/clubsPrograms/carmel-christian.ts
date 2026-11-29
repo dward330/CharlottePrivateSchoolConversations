@@ -62,11 +62,11 @@ export const carmelChristian: ClubsProgram = {
     ],
     footnoteTitle: 'Beyond the standing org',
     footnote:
-      'Spiritual-life traditions carry the rest of the program. They are the Windy Gap fall spiritual retreat in the NC mountains for Middle and High School, See You at the Pole, and the Christmas and Spring Arts programs. Cornerstone Prayer Ministry is a parent gathering, not a student organization, so it is not counted here.',
+      'Spiritual-life traditions carry the rest of the program. They are the Windy Gap fall spiritual retreat in the NC mountains for Middle and High School, See You at the Pole, and the Christmas and Spring Arts programs. CCS Prayer Ministry is a parent gathering, not a student organization, so it is not counted here.',
     flags: [
       {
         kind: 'not-a-club',
-        text: 'The 20-hour service requirement is an expectation for each student, not a membership. J-Term, in the 2021–22 handbook, is a required course rather than a club. Cornerstone Prayer Ministry is a prayer gathering for parents and families, not a student organization. Only the Timothy Project is a standing student service group.',
+        text: 'The 20-hour service requirement is an expectation for each student, not a membership. J-Term, in the 2021–22 handbook, is a required course rather than a club. CCS Prayer Ministry is a prayer gathering for parents and families, not a student organization. Only the Timothy Project is a standing student service group.',
       },
       {
         kind: 'gap',

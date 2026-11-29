@@ -7921,6 +7921,15 @@ a.cs-college-name:focus-visible {
   border-inline-start: 3px solid var(--ls-300);
 }
 .fl-outcome-text { line-height: 1.45; }
+/* Sponsoring Church (plan cmfaithlife, designed first in the Claude Design file
+   "Faith & Spiritual Life Section - Carmel Christian"): the ls-row label/detail
+   pair as a two-track grid, with no status-chip column. Grid tracks follow the
+   writing direction, so fa/ar mirror with no extra rule. Stacks on a phone. */
+.fl-church-rows { display: flex; flex-direction: column; }
+.fl-church-rows .ls-row { display: grid; grid-template-columns: minmax(0, 14rem) minmax(0, 1fr); gap: 4px 16px; }
+@media (max-width: 640px) {
+  .fl-church-rows .ls-row { grid-template-columns: minmax(0, 1fr); }
+}
 
 /* ---- Read Reviews (plan `readreviews`, designed in Claude Design as
    "Read Reviews Section.dc.html") ---- */

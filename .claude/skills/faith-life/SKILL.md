@@ -6,14 +6,14 @@ description: >
   and refuses a school that is not in the app or is not faith-based. Runs two research
   passes over the school's OWN public pages (a broad first pass, then a targeted pass on
   what the first could not find), folds the corrections in, re-verifies the facts the
-  cards would print, scores how much of the ten-card section could be filled, and says
+  cards would print, scores how much of the eleven-card section could be filled, and says
   plainly whether there is enough for a healthy section (go / no-go). On a go it checks
   the draft against every mistake the first build's reviews caught, then hands off to
   /plan. Use when the user types /faith-life, or asks to "add Faith & Spiritual Life for
   <school>", "add the faith section for <school>", "research <school>'s chapel and
   beliefs", "do the next faith school". Charlotte Christian is the shipped model. This
   skill writes ONLY source-material and the plan (via /plan), never app code. A finding
-  that fits none of the ten cards is offered as a new card, which needs the user's
+  that fits none of the eleven cards is offered as a new card, which needs the user's
   approval and a Claude Design file first.
 ---
 
@@ -57,7 +57,10 @@ The rule is *fill every card the school publishes enough for*, never "match its 
   sexuality is never recorded, printed, quoted or summarized: not in a research file, a
   card, a `verify` note, the plan, a commit, a PR or a reply. That holds even inside a
   statement otherwise quoted whole. The research file records only that further text
-  exists and is not recorded, by this rule.
+  exists and is not recorded, by this rule. **When that passage sits inside an article,
+  the card prints the clean sentences on both sides of it, joined by `…`** (user,
+  2026-11-28, Carmel Christian), and the research file records the clean sentences after
+  its marker. Nothing says what was left out.
 - **NOT STATED is a finding.** A requirement the public pages do not state is recorded as
   not stated. It is never written as "not required".
 - **No student is named**, anywhere: research files, the plan, the brief, a commit, a
@@ -135,7 +138,7 @@ question on the Ask the School card. Report it plainly.
 
 ## Step 5 — score the coverage: the go / no-go
 
-Map the verified facts onto the ten cards. Print this table, **always with counts**:
+Map the verified facts onto the eleven cards. Print this table, **always with counts**:
 
 | Card | What this school can fill (verified only) | Status |
 |---|---|---|
@@ -144,6 +147,7 @@ Map the verified facts onto the ten cards. Print this table, **always with count
 | Retreats | retreats or faith days by division: n | … |
 | Small Groups & Discipleship | named groups with who, when or how: n | … |
 | What the School Believes | mission: y/n; values: n; belief-statement articles: n; listed beliefs (`tenets`): n; hoped-for outcomes: n | … |
+| Sponsoring Church | named facts about the church tie (board, governance, discount, shared campus): n | … |
 | What It Asks of Families | rows published: n; not stated: m | … |
 | Service & Missions | named projects or partners: n; an hours rule: stated or not | … |
 | Who Leads Spiritual Life | named people with a published role: n; with a directory email: n | … |
@@ -174,12 +178,15 @@ that confirms the gaps is a useful result. Never soften a no-go.
 
 - **Proceed?** Show the GO / NO-GO with the table.
 - **Material that fits no card.** Other traditions publish things the first school did
-  not: sacraments and sacramental preparation, a religious order or sponsoring body, a
-  campus ministry office, a chaplain's program, clergy on staff. **First try the existing
-  cards**: Mass or Eucharist is worship and belongs on Chapel & Worship; theology and
-  religion courses belong on Bible & Faith Classes; clergy belong on Who Leads Spiritual
-  Life. Card titles are shared chrome and are **not** renamed per school. Propose a new
-  card only when a body of verified material fits none of the ten. Say what it holds, how
+  not: sacraments and sacramental preparation, a religious order, a campus ministry
+  office, a chaplain's program, clergy on staff. **First try the existing cards**: Mass or
+  Eucharist is worship and belongs on Chapel & Worship; theology and religion courses
+  belong on Bible & Faith Classes; clergy belong on Who Leads Spiritual Life; **a
+  sponsoring church, parish or diocese now has its own card, Sponsoring Church**
+  (`church`, added with Carmel Christian, plan `cmfaithlife`), for the tie as the school's
+  own pages describe it: board, appointments, a member discount, shared buildings. Card
+  titles are shared chrome and are **not** renamed per school. Propose a new card only
+  when a body of verified material fits none of the eleven. Say what it holds, how
   many facts support it, and why no card fits. **A new card needs the user's explicit
   approval, and then a Claude Design file before anything is built** (the UX-design
   standard in `CLAUDE.md`). If the Claude Design tools are not connected, stop and ask the
@@ -197,7 +204,7 @@ that confirms the gaps is a useful result. Never soften a no-go.
 
 Draft every card's wording, then run it through
 **[`review-lessons.md`](review-lessons.md)**. It lists the eighteen things four review
-passes caught on the first school, plus the E-for-everyone check (item 19). Each one is cheap to avoid here and costs a review
+passes caught on the first school, plus the E-for-everyone checks (items 19 and 20). Each one is cheap to avoid here and costs a review
 round later. Fix what you find and list in the brief anything you could not settle.
 
 ## Step 8 — hand off to `/plan`

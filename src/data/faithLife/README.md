@@ -3,8 +3,9 @@
 One file per school, `<slug>.ts`, exporting a `FaithLifeProgram` (types and the card
 registry are in [`../faithLife.ts`](../faithLife.ts)). Charlotte Christian School was the
 first school (2026-11-26, plan `faithlife`). Hickory Grove Christian School is the
-second (2026-11-26, plan `hgfaithlife`), and Covenant Day School the third (2026-11-27,
-plan `cdfaithlife`). The area is for faith-based schools only. It
+second (2026-11-26, plan `hgfaithlife`), Covenant Day School the third (2026-11-27,
+plan `cdfaithlife`) and Carmel Christian School the fourth (2026-11-28, plan
+`cmfaithlife`). The area is for faith-based schools only. It
 is off Compare (`COMPARE_DEFERRED_TOPICS`) and out of the `/add-school` area floor
 (`FLOOR_EXCLUDED_AREAS`).
 
@@ -16,10 +17,11 @@ The section renders on a school's page only when **both** exist:
    source URLs, verbatim text). Without it the topic never reaches the school's page.
 2. This data file, registered in `PROGRAMS` in `../faithLife.ts`.
 
-## Ten cards, fixed order
+## Eleven cards, fixed order
 
-`chapel`, `classes`, `retreats`, `groups`, `beliefs`, `families`, `service`, `staff`,
-`parents`, `ask`. Every card is optional. **A card with zero items is left off entirely**,
+`chapel`, `classes`, `retreats`, `groups`, `beliefs`, `church`, `families`, `service`,
+`staff`, `parents`, `ask`. Every card is optional. `church` (Sponsoring Church) was added
+with Carmel Christian (plan `cmfaithlife`, 2026-11-28); the other schools do not have it. **A card with zero items is left off entirely**,
 never shipped empty.
 
 ## Rules
@@ -32,6 +34,14 @@ never shipped empty.
   everyone (user, 2026-11-27), so a school's statement on human sexuality is never
   recorded or printed, even inside a statement otherwise quoted whole. Charlotte
   Christian's card shows nine of its ten articles for this reason.
+- **When the left-out passage sits inside an article, print the clean sentences on both
+  sides, joined by `…`** (user, 2026-11-28; Carmel Christian's articles 5 and 9). Say
+  nothing about what was left out: not in the card, a `verify` note, a commit or a PR.
+- **`church` holds only what the school's own pages say about its sponsoring church**:
+  the board, appointments, a member discount, shared buildings, church events the school
+  takes part in. Never the church's own site. `church.church` is the name as the school
+  prints it; `church.relationship` is the school's own sentence naming the tie, quoted.
+  A fact on this card is not repeated on What It Asks of Families.
 - **Cards cite only pages a visitor can reach from the site's own navigation.** An
   unlinked page or an email archive is a lead, never cited (user, 2026-11-27, for every
   school added from Covenant Day on). Charlotte Christian's shipped cards (2026-11-26) still

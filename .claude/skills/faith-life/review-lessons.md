@@ -91,3 +91,8 @@ rest in the `/plan` brief.
     list of things no one is judged by (Charlotte Christian's SHOW KINDNESS quote) is
     fine; a doctrinal or conduct statement on the topic is removed, leaving only a line
     that further text exists and is not recorded.
+20. **A mid-article gap is printed on both sides, joined by `…`** (user, 2026-11-28,
+    Carmel Christian). When the passage left out by item 19 sits inside a belief article,
+    the card prints the clean sentences before and after it, joined by `…`, and says
+    nothing about what is missing. The research file records the clean sentences after
+    its "not recorded" marker, so the draft can be checked against it char-for-char.
