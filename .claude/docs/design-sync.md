@@ -400,7 +400,7 @@ names the commit the served build came from.
 
 ```
 # Home
-npm run design:capture -- '--page' '/' '--name' 'Home' '--out' <out> '--refs' 'Home page' '--sha' 'b0bd3adb' '--card-links' 'off' '--interactive' 'the school cards and the language menu'
+npm run design:capture -- '--page' '/' '--name' 'Home' '--out' <out> '--refs' 'Home page' '--sha' 'ebbe7628' '--card-links' 'off' '--interactive' 'the school cards and the language menu'
 
 # Compare Schools
 npm run design:capture -- '--page' '/compare/?topic=college-support&schools=cannon%2Ccarmel-christian%2Ccharlotte-catholic%2Ccharlotte-christian%2Ccharlotte-country-day%2Ccharlotte-latin%2Ccovenant-day%2Cdavidson-day%2Cgaston-day%2Chickory-grove-christian%2Cprovidence-day' '--name' 'Compare Schools' '--out' <out> '--refs' 'every high school, College Support (the default Compare topic)' '--sha' 'ff5ab214' '--interactive' 'the topic and school pickers, row tips and the leader tint'
@@ -476,7 +476,7 @@ npm run design:capture -- '--page' '/school/hickory-grove-christian/' '--name' '
 npm run design:capture -- '--page' '/school/covenant-day/' '--name' 'Faith & Spiritual Life Section - Covenant Day' '--out' <out> '--refs' 'Covenant Day (the statement-of-faith list, Retreats, outcomes)' '--sha' '866dc3c4' '--area' 'faith-spiritual-life'
 
 # Faith & Spiritual Life Section - Carmel Christian (plan cmfaithlife; the Sponsoring Church card, only Carmel holds it)
-npm run design:capture -- '--page' '/school/carmel-christian/' '--name' 'Faith & Spiritual Life Section - Carmel Christian' '--out' <out> '--refs' 'Carmel Christian (Sponsoring Church, statement of faith with a mid-article gap)' '--sha' '<build commit>' '--area' 'faith-spiritual-life'
+npm run design:capture -- '--page' '/school/carmel-christian/' '--name' 'Faith & Spiritual Life Section - Carmel Christian' '--out' <out> '--refs' 'Carmel Christian (Sponsoring Church, statement of faith with a mid-article gap)' '--sha' 'ebbe7628' '--area' 'faith-spiritual-life'
 
 # Admissions Section - Covenant Day (plan cdfaithlife; contact lines with email links)
 npm run design:capture -- '--page' '/school/covenant-day/' '--name' 'Admissions Section - Covenant Day' '--out' <out> '--refs' 'Covenant Day (contact lines with email links)' '--sha' '9a256fde' '--area' 'admissions'

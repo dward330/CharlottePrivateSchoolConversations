@@ -317,7 +317,8 @@
       "of": "68541d89",
       "at": [
         "charlotte-christian:classes.groups[0].rows[1].label",
-        "covenant-day:classes.groups[0].rows[1].label"
+        "covenant-day:classes.groups[0].rows[1].label",
+        "carmel-christian:classes.groups[0].rows[0].label"
       ],
       "t": "Kindergarten"
     },
@@ -334,7 +335,8 @@
       "of": "20673dd7",
       "at": [
         "charlotte-christian:classes.groups[0].rows[2].label",
-        "covenant-day:classes.groups[0].rows[2].label"
+        "covenant-day:classes.groups[0].rows[2].label",
+        "carmel-christian:classes.groups[0].rows[1].label"
       ],
       "t": "कक्षा 1"
     },
@@ -351,7 +353,8 @@
       "of": "21673f6a",
       "at": [
         "charlotte-christian:classes.groups[0].rows[3].label",
-        "covenant-day:classes.groups[0].rows[3].label"
+        "covenant-day:classes.groups[0].rows[3].label",
+        "carmel-christian:classes.groups[0].rows[2].label"
       ],
       "t": "कक्षा 2"
     },
@@ -368,7 +371,8 @@
       "of": "226740fd",
       "at": [
         "charlotte-christian:classes.groups[0].rows[4].label",
-        "covenant-day:classes.groups[0].rows[4].label"
+        "covenant-day:classes.groups[0].rows[4].label",
+        "carmel-christian:classes.groups[0].rows[3].label"
       ],
       "t": "कक्षा 3"
     },
@@ -385,7 +389,8 @@
       "of": "1b6735f8",
       "at": [
         "charlotte-christian:classes.groups[0].rows[5].label",
-        "covenant-day:classes.groups[0].rows[5].label"
+        "covenant-day:classes.groups[0].rows[5].label",
+        "carmel-christian:classes.groups[0].rows[4].label"
       ],
       "t": "कक्षा 4"
     },
@@ -403,6 +408,7 @@
       "at": [
         "charlotte-christian:classes.groups[1].name",
         "covenant-day:classes.groups[1].name",
+        "carmel-christian:classes.groups[1].name",
         "hickory-grove-christian:classes.groups[1].name"
       ],
       "t": "Middle School"
@@ -953,6 +959,7 @@
       "at": [
         "charlotte-christian:families.headline",
         "covenant-day:families.headline",
+        "carmel-christian:families.headline",
         "hickory-grove-christian:families.headline"
       ],
       "t": "आवेदन करते समय और नामांकन के बाद आस्था के बारे में स्कूल के सार्वजनिक पेज क्या कहते हैं, और क्या नहीं कहते।"
@@ -963,6 +970,7 @@
       "at": [
         "charlotte-christian:families.groups[0].name",
         "covenant-day:families.groups[0].name",
+        "carmel-christian:families.groups[0].name",
         "hickory-grove-christian:families.groups[0].name"
       ],
       "t": "जब आप आवेदन करते हैं"
@@ -1081,6 +1089,7 @@
       "at": [
         "charlotte-christian:families.groups[1].rows[1].label",
         "covenant-day:families.groups[1].rows[0].label",
+        "carmel-christian:families.groups[1].rows[0].label",
         "hickory-grove-christian:families.groups[1].rows[0].label"
       ],
       "t": "बाइबल की कक्षा"
@@ -1147,6 +1156,7 @@
       "at": [
         "charlotte-christian:families.groups[1].rows[5].label",
         "covenant-day:families.groups[1].rows[2].label",
+        "carmel-christian:families.groups[1].rows[5].label",
         "hickory-grove-christian:families.groups[1].rows[3].label"
       ],
       "t": "चैपल में उपस्थिति"
@@ -1157,6 +1167,7 @@
       "at": [
         "charlotte-christian:families.groups[1].rows[5].detail",
         "covenant-day:families.groups[1].rows[2].detail",
+        "carmel-christian:families.groups[1].rows[5].detail",
         "hickory-grove-christian:families.groups[1].rows[3].detail"
       ],
       "t": "सार्वजनिक पेजों में यह नहीं बताया गया है कि चैपल अनिवार्य है या नहीं।"
@@ -1617,7 +1628,8 @@
       "text": "a Bible class in every grade",
       "of": "492b06d5",
       "at": [
-        "covenant-day:stats[0].label"
+        "covenant-day:stats[0].label",
+        "carmel-christian:stats[0].label"
       ],
       "t": "हर कक्षा में बाइबल की एक कक्षा"
     },
@@ -1665,7 +1677,8 @@
       "text": "discount for church members",
       "of": "7a38fc6f",
       "at": [
-        "covenant-day:stats[3].label"
+        "covenant-day:stats[3].label",
+        "carmel-christian:stats[3].label"
       ],
       "t": "चर्च के सदस्यों के लिए छूट"
     },
@@ -1713,7 +1726,8 @@
       "text": "Middle school chapel",
       "of": "c0cec2b7",
       "at": [
-        "covenant-day:chapel.entries[1].title"
+        "covenant-day:chapel.entries[1].title",
+        "carmel-christian:chapel.entries[1].title"
       ],
       "t": "Middle School चैपल"
     },
@@ -1826,7 +1840,8 @@
       "of": "374a99f3",
       "at": [
         "covenant-day:classes.groups[0].tally",
-        "covenant-day:classes.groups[1].tally"
+        "covenant-day:classes.groups[1].tally",
+        "carmel-christian:classes.groups[1].tally"
       ],
       "t": "हर साल बाइबल"
     },
@@ -1882,7 +1897,8 @@
       "text": "Grade 5",
       "of": "1c67378b",
       "at": [
-        "covenant-day:classes.groups[0].rows[6].label"
+        "covenant-day:classes.groups[0].rows[6].label",
+        "carmel-christian:classes.groups[0].rows[5].label"
       ],
       "t": "कक्षा 5"
     },
@@ -1947,6 +1963,7 @@
       "of": "8ab05d33",
       "at": [
         "covenant-day:classes.groups[2].name",
+        "carmel-christian:classes.groups[2].name",
         "hickory-grove-christian:classes.groups[2].name"
       ],
       "t": "High School"
@@ -1997,7 +2014,8 @@
       "text": "A Bible course every year.",
       "of": "f258adb9",
       "at": [
-        "covenant-day:classes.note.strong"
+        "covenant-day:classes.note.strong",
+        "carmel-christian:classes.note.strong"
       ],
       "t": "हर साल बाइबल का एक कोर्स।"
     },
@@ -2029,7 +2047,8 @@
       "text": "High school: Windy Gap",
       "of": "763421ce",
       "at": [
-        "covenant-day:retreats.cells[0].title"
+        "covenant-day:retreats.cells[0].title",
+        "carmel-christian:retreats.cells[0].title"
       ],
       "t": "High School: Windy Gap"
     },
@@ -2045,7 +2064,8 @@
       "text": "Middle school: Windy Gap",
       "of": "c710963f",
       "at": [
-        "covenant-day:retreats.cells[1].title"
+        "covenant-day:retreats.cells[1].title",
+        "carmel-christian:retreats.cells[1].title"
       ],
       "t": "Middle School: Windy Gap"
     },
@@ -2389,7 +2409,8 @@
       "text": "Pastor’s recommendation",
       "of": "b1d5c047",
       "at": [
-        "covenant-day:families.groups[0].rows[2].label"
+        "covenant-day:families.groups[0].rows[2].label",
+        "carmel-christian:families.groups[0].rows[2].label"
       ],
       "t": "पादरी की सिफ़ारिश"
     },
@@ -2421,7 +2442,8 @@
       "text": "The student’s own faith",
       "of": "7203be33",
       "at": [
-        "covenant-day:families.groups[0].rows[4].label"
+        "covenant-day:families.groups[0].rows[4].label",
+        "carmel-christian:families.groups[0].rows[5].label"
       ],
       "t": "छात्र की अपनी आस्था"
     },
@@ -2453,7 +2475,8 @@
       "text": "Once you enroll",
       "of": "f37bf47d",
       "at": [
-        "covenant-day:families.groups[1].name"
+        "covenant-day:families.groups[1].name",
+        "carmel-christian:families.groups[1].name"
       ],
       "t": "नामांकन के बाद"
     },
@@ -2775,7 +2798,8 @@
       "text": "Head of School",
       "of": "43515cb8",
       "at": [
-        "covenant-day:staff.people[9].role"
+        "covenant-day:staff.people[9].role",
+        "carmel-christian:staff.people[9].role"
       ],
       "t": "विद्यालय प्रमुख"
     },
@@ -2871,7 +2895,8 @@
       "text": "Questions the school’s public pages leave open, to bring to a tour or an interview.",
       "of": "0a5de2b7",
       "at": [
-        "covenant-day:ask.headline"
+        "covenant-day:ask.headline",
+        "carmel-christian:ask.headline"
       ],
       "t": "वे प्रश्न जिनका उत्तर स्कूल के सार्वजनिक पेज नहीं देते, ताकि आप उन्हें स्कूल के दौरे या इंटरव्यू में पूछ सकें।"
     },
@@ -2927,7 +2952,8 @@
       "text": "Which Bible translation do classes use?",
       "of": "5b85035c",
       "at": [
-        "covenant-day:ask.questions[6]"
+        "covenant-day:ask.questions[6]",
+        "carmel-christian:ask.questions[6]"
       ],
       "t": "कक्षाओं में बाइबल का कौन-सा अनुवाद इस्तेमाल होता है?"
     },
@@ -2980,6 +3006,1632 @@
       "t": "27 नवंबर 2026"
     },
     {
+      "text": "Carmel Christian School is “a ministry of Carmel Baptist Church”. Its statement of faith is the Baptist Faith and Message, with the church’s own position papers. Students take Bible in every grade, and chapel meets every week.",
+      "of": "e2d7e863",
+      "at": [
+        "carmel-christian:lead.strong"
+      ],
+      "t": "Carmel Christian School “Carmel Baptist Church की एक सेवकाई” है। इसका आस्था-वक्तव्य Baptist Faith and Message है, साथ में चर्च के अपने स्थिति-पत्र (position papers)। छात्र हर कक्षा में बाइबल पढ़ते हैं, और चैपल हर सप्ताह होता है।"
+    },
+    {
+      "text": "Parents are interviewed about their faith. The school says “Carmel serves families who are Christ-followers.”",
+      "of": "67ae68f0",
+      "at": [
+        "carmel-christian:lead.muted"
+      ],
+      "t": "अभिभावकों से उनकी आस्था के बारे में इंटरव्यू लिया जाता है। स्कूल कहता है “Carmel उन परिवारों की सेवा करता है जो मसीह के अनुयायी हैं।”"
+    },
+    {
+      "text": "daily in elementary, a course each year in high school",
+      "of": "0a899782",
+      "at": [
+        "carmel-christian:stats[0].note"
+      ],
+      "t": "Elementary School में रोज़, High School में हर साल एक कोर्स"
+    },
+    {
+      "text": "Bible credits to graduate",
+      "of": "0462af41",
+      "at": [
+        "carmel-christian:stats[1].label",
+        "hickory-grove-christian:stats[2].label"
+      ],
+      "t": "स्नातक होने के लिए बाइबल के क्रेडिट"
+    },
+    {
+      "text": "of 27 credits in all, one course each year",
+      "of": "0ddc1da8",
+      "at": [
+        "carmel-christian:stats[1].note"
+      ],
+      "t": "कुल 27 क्रेडिट में से, हर साल एक कोर्स"
+    },
+    {
+      "text": "service hours a year",
+      "of": "61532191",
+      "at": [
+        "carmel-christian:stats[2].label"
+      ],
+      "t": "सेवा-घंटे हर साल"
+    },
+    {
+      "text": "in high school, plus Impact Week every year",
+      "of": "89a56e70",
+      "at": [
+        "carmel-christian:stats[2].note"
+      ],
+      "t": "High School में, साथ में हर साल Impact Week"
+    },
+    {
+      "text": "per child, for members of Carmel Baptist Church",
+      "of": "2b8d1275",
+      "at": [
+        "carmel-christian:stats[3].note"
+      ],
+      "t": "प्रति बच्चा, Carmel Baptist Church के सदस्यों के लिए"
+    },
+    {
+      "text": "Chapel meets every week: elementary on Wednesdays, middle and high school on Thursdays. Student praise bands lead the worship.",
+      "of": "085f936d",
+      "at": [
+        "carmel-christian:chapel.headline"
+      ],
+      "t": "चैपल हर सप्ताह होता है: Elementary School का बुधवार को, Middle और High School का गुरुवार को। छात्रों के स्तुति बैंड आराधना की अगुवाई करते हैं।"
+    },
+    {
+      "text": "Elementary chapel",
+      "of": "ae9892da",
+      "at": [
+        "carmel-christian:chapel.entries[0].title",
+        "hickory-grove-christian:chapel.entries[0].title"
+      ],
+      "t": "Elementary School चैपल"
+    },
+    {
+      "text": "Wednesday mornings in the SC Auditorium, in three groups: K–1st at 8:30, 2nd–3rd at 9:05 and 4th–5th at 9:55.",
+      "of": "3fb7320a",
+      "at": [
+        "carmel-christian:chapel.entries[0].text"
+      ],
+      "t": "बुधवार की सुबह SC Auditorium में, तीन समूहों में: K–1ली का 8:30 बजे, 2री–3री का 9:05 बजे और 4थी–5वीं का 9:55 बजे।"
+    },
+    {
+      "text": "Chapel has worship, teaching and “follow-up small group discussion”. The school says “Parents are always welcome to join us each week.”",
+      "of": "2b24dea0",
+      "at": [
+        "carmel-christian:chapel.entries[0].muted"
+      ],
+      "t": "चैपल में आराधना, शिक्षा और “बाद में छोटे समूह में चर्चा” होती है। स्कूल कहता है “हर सप्ताह हमारे साथ जुड़ने के लिए अभिभावकों का हमेशा स्वागत है।”"
+    },
+    {
+      "text": "Thursdays, 9:00–9:45 a.m., in the SC Auditorium. The school calls it “a time of worship and relevant, age-appropriate teaching from God’s Word.”",
+      "of": "9d959ba0",
+      "at": [
+        "carmel-christian:chapel.entries[1].text"
+      ],
+      "t": "हर गुरुवार, सुबह 9:00–9:45 a.m., SC Auditorium में। स्कूल इसे “आराधना का, और परमेश्वर के वचन से प्रासंगिक, उम्र के अनुकूल शिक्षा का समय” कहता है।"
+    },
+    {
+      "text": "High school chapel",
+      "of": "5ca2d7f2",
+      "at": [
+        "carmel-christian:chapel.entries[2].title"
+      ],
+      "t": "High School चैपल"
+    },
+    {
+      "text": "Thursdays, 10:45–11:30 a.m., in the SC Auditorium. Students worship together and hear “the gospel of God’s grace”.",
+      "of": "54f5eb8d",
+      "at": [
+        "carmel-christian:chapel.entries[2].text"
+      ],
+      "t": "हर गुरुवार, सुबह 10:45–11:30 a.m., SC Auditorium में। छात्र मिलकर आराधना करते हैं और “परमेश्वर के अनुग्रह का सुसमाचार” सुनते हैं।"
+    },
+    {
+      "text": "A student-led praise band leads the worship.",
+      "of": "b709fcc0",
+      "at": [
+        "carmel-christian:chapel.entries[2].muted"
+      ],
+      "t": "छात्रों का चलाया एक स्तुति बैंड आराधना की अगुवाई करता है।"
+    },
+    {
+      "text": "Ignite praise bands",
+      "of": "38a144a5",
+      "at": [
+        "carmel-christian:chapel.entries[3].title"
+      ],
+      "t": "Ignite स्तुति बैंड"
+    },
+    {
+      "text": "Worship band students “have opportunities to lead worship during school chapels”. The middle school Ignite Praise Band (grades 7–8, by audition) and the high school Ignite Band lead worship for their peers.",
+      "of": "039aef7b",
+      "at": [
+        "carmel-christian:chapel.entries[3].text"
+      ],
+      "t": "आराधना बैंड के छात्रों को “स्कूल के चैपलों में आराधना की अगुवाई करने के अवसर मिलते हैं”। Middle School का Ignite Praise Band (कक्षा 7–8, ऑडिशन से) और High School का Ignite Band अपने साथियों के लिए आराधना की अगुवाई करते हैं।"
+    },
+    {
+      "text": "Sixth graders can take Ignite the Sound, which teaches “the basics of worship music”.",
+      "of": "5ce3ccb7",
+      "at": [
+        "carmel-christian:chapel.entries[3].muted"
+      ],
+      "t": "छठी कक्षा के छात्र Ignite the Sound ले सकते हैं, जो “आराधना संगीत की बुनियादी बातें” सिखाता है।"
+    },
+    {
+      "text": "Special services",
+      "of": "b276a7b0",
+      "at": [
+        "carmel-christian:chapel.entries[4].title"
+      ],
+      "t": "विशेष आराधना सभाएँ"
+    },
+    {
+      "text": "The 2026–27 calendar lists See You at the Pole in September and high school worship nights in October, January and April. An all-school chapel in the Worship Center opens Imago Dei Week in February.",
+      "of": "cb4bebe7",
+      "at": [
+        "carmel-christian:chapel.entries[4].text"
+      ],
+      "t": "2026–27 के कैलेंडर में सितंबर में See You at the Pole, और अक्टूबर, जनवरी और अप्रैल में High School की आराधना संध्याएँ सूचीबद्ध हैं। फ़रवरी में Worship Center में पूरे स्कूल का एक चैपल Imago Dei Week की शुरुआत करता है।"
+    },
+    {
+      "text": "It also lists a Baccalaureate service for seniors in the Worship Center in May.",
+      "of": "8d0f0074",
+      "at": [
+        "carmel-christian:chapel.entries[4].muted"
+      ],
+      "t": "इसमें मई में Worship Center में अंतिम वर्ष के छात्रों के लिए एक Baccalaureate आराधना सभा भी सूचीबद्ध है।"
+    },
+    {
+      "text": "Chapel speakers.",
+      "of": "4907b38a",
+      "at": [
+        "carmel-christian:chapel.note.strong"
+      ],
+      "t": "चैपल के वक्ता।"
+    },
+    {
+      "text": "Among the steps on its Biblical Unity page, the school lists: “Invited more ethnically diverse pastors and speakers to speak in chapels, classrooms, and other student settings.”",
+      "of": "ee696468",
+      "at": [
+        "carmel-christian:chapel.note.text"
+      ],
+      "t": "अपने Biblical Unity पेज पर दिए गए क़दमों में स्कूल यह भी गिनाता है: “चैपलों, कक्षाओं और छात्रों से जुड़े दूसरे मौक़ों पर बोलने के लिए अलग-अलग जातीय पृष्ठभूमि के और अधिक पादरियों और वक्ताओं को आमंत्रित किया।”"
+    },
+    {
+      "text": "Bible is taught in every grade, kindergarten through 12th grade. Here is what each grade studies, and the Bible credits a high schooler needs to graduate.",
+      "of": "07e404d8",
+      "at": [
+        "carmel-christian:classes.headline"
+      ],
+      "t": "बाइबल हर कक्षा में पढ़ाई जाती है, Kindergarten से 12वीं कक्षा तक। यहाँ देखिए कि हर कक्षा में क्या पढ़ाया जाता है, और High School के छात्र को स्नातक होने के लिए बाइबल के कितने क्रेडिट चाहिए।"
+    },
+    {
+      "text": "In elementary school, “The Bible is not taught as simply a stand-alone class, it is the heart of who we are and is illuminated in all academic courses.”",
+      "of": "2fcf152c",
+      "at": [
+        "carmel-christian:classes.intro.text"
+      ],
+      "t": "Elementary School में, “बाइबल केवल एक अलग कक्षा के रूप में नहीं पढ़ाई जाती, यह हमारी पहचान का केंद्र है और सभी शैक्षिक विषयों में इसकी रोशनी दिखती है।”"
+    },
+    {
+      "text": "Elementary students have daily Bible lessons.",
+      "of": "bd2f052f",
+      "at": [
+        "carmel-christian:classes.intro.muted"
+      ],
+      "t": "Elementary School के छात्रों के हर दिन बाइबल के पाठ होते हैं।"
+    },
+    {
+      "text": "Elementary School",
+      "of": "444c2b2d",
+      "at": [
+        "carmel-christian:classes.groups[0].name",
+        "hickory-grove-christian:classes.groups[0].name"
+      ],
+      "t": "Elementary School"
+    },
+    {
+      "text": "Bible every day",
+      "of": "9d765c6c",
+      "at": [
+        "carmel-christian:classes.groups[0].tally",
+        "hickory-grove-christian:classes.groups[0].tally"
+      ],
+      "t": "हर दिन बाइबल"
+    },
+    {
+      "text": "Familiar Bible truths about God’s loving care.",
+      "of": "d5fc578d",
+      "at": [
+        "carmel-christian:classes.groups[0].rows[0].detail"
+      ],
+      "t": "परमेश्वर की प्रेम भरी देखभाल के बारे में बाइबल की जानी-पहचानी सच्चाइयाँ।"
+    },
+    {
+      "text": "Familiar Bible truths about God’s relationship to people.",
+      "of": "241568fd",
+      "at": [
+        "carmel-christian:classes.groups[0].rows[1].detail"
+      ],
+      "t": "लोगों के साथ परमेश्वर के संबंध के बारे में बाइबल की जानी-पहचानी सच्चाइयाँ।"
+    },
+    {
+      "text": "The character of people in the Bible, applied to students’ own lives.",
+      "of": "a0543bdd",
+      "at": [
+        "carmel-christian:classes.groups[0].rows[2].detail"
+      ],
+      "t": "बाइबल के लोगों का चरित्र, छात्रों के अपने जीवन पर लागू करते हुए।"
+    },
+    {
+      "text": "The life of Christ, the early Church, and missions from the time of Paul until now.",
+      "of": "118131e4",
+      "at": [
+        "carmel-christian:classes.groups[0].rows[3].detail"
+      ],
+      "t": "मसीह का जीवन, आरंभिक कलीसिया, और पौलुस के समय से आज तक के मिशन।"
+    },
+    {
+      "text": "The basic doctrines of the Church.",
+      "of": "c3f33c4e",
+      "at": [
+        "carmel-christian:classes.groups[0].rows[4].detail"
+      ],
+      "t": "कलीसिया के बुनियादी सिद्धांत।"
+    },
+    {
+      "text": "Old Testament studies on choices and their consequences.",
+      "of": "90cba1a8",
+      "at": [
+        "carmel-christian:classes.groups[0].rows[5].detail"
+      ],
+      "t": "चुनावों और उनके परिणामों पर पुराने नियम का अध्ययन।"
+    },
+    {
+      "text": "Sixth Grade Bible",
+      "of": "ccc2f51e",
+      "at": [
+        "carmel-christian:classes.groups[1].rows[0].label"
+      ],
+      "t": "Sixth Grade Bible"
+    },
+    {
+      "text": "God’s larger story, picking up where 5th grade left off.",
+      "of": "4d60dfc8",
+      "at": [
+        "carmel-christian:classes.groups[1].rows[0].detail"
+      ],
+      "t": "परमेश्वर की बड़ी कहानी, वहीं से आगे जहाँ 5वीं कक्षा ने छोड़ा था।"
+    },
+    {
+      "text": "Seventh Grade Bible",
+      "of": "fefe097f",
+      "at": [
+        "carmel-christian:classes.groups[1].rows[1].label"
+      ],
+      "t": "Seventh Grade Bible"
+    },
+    {
+      "text": "The life of Christ. The goal is for students “to develop a personal relationship with Jesus.”",
+      "of": "73382b2b",
+      "at": [
+        "carmel-christian:classes.groups[1].rows[1].detail"
+      ],
+      "t": "मसीह का जीवन। लक्ष्य यह है कि छात्र “यीशु के साथ एक व्यक्तिगत संबंध बनाएँ।”"
+    },
+    {
+      "text": "Eighth Grade Bible",
+      "of": "42486ca5",
+      "at": [
+        "carmel-christian:classes.groups[1].rows[2].label"
+      ],
+      "t": "Eighth Grade Bible"
+    },
+    {
+      "text": "Bridging Bible knowledge and daily life, through worldview, philosophy, ethics, history and theology.",
+      "of": "7cde5300",
+      "at": [
+        "carmel-christian:classes.groups[1].rows[2].detail"
+      ],
+      "t": "विश्वदृष्टि, दर्शन, नैतिकता, इतिहास और धर्मविज्ञान के ज़रिए बाइबल के ज्ञान को रोज़ के जीवन से जोड़ना।"
+    },
+    {
+      "text": "4 Bible credits to graduate",
+      "of": "f3ba47fd",
+      "at": [
+        "carmel-christian:classes.groups[2].tally",
+        "hickory-grove-christian:classes.groups[2].tally"
+      ],
+      "t": "स्नातक होने के लिए बाइबल के 4 क्रेडिट"
+    },
+    {
+      "text": "Biblical Foundations",
+      "of": "7d350a11",
+      "at": [
+        "carmel-christian:classes.groups[2].rows[0].label"
+      ],
+      "t": "Biblical Foundations"
+    },
+    {
+      "text": "The nature and authority of Scripture, the Bible as one story, and Christian living.",
+      "of": "f44d858c",
+      "at": [
+        "carmel-christian:classes.groups[2].rows[0].detail"
+      ],
+      "t": "पवित्रशास्त्र का स्वरूप और अधिकार, एक कहानी के रूप में बाइबल, और मसीही जीवन।"
+    },
+    {
+      "text": "Apologetics",
+      "of": "93858c8d",
+      "at": [
+        "carmel-christian:classes.groups[2].rows[1].label"
+      ],
+      "t": "Apologetics"
+    },
+    {
+      "text": "How to “explain and support the Christian faith with clarity and confidence.”",
+      "of": "721ffba5",
+      "at": [
+        "carmel-christian:classes.groups[2].rows[1].detail"
+      ],
+      "t": "कैसे “मसीही आस्था को स्पष्टता और आत्मविश्वास के साथ समझाया जाए और उसके पक्ष में तर्क दिए जाएँ।”"
+    },
+    {
+      "text": "Introduction to Worldviews",
+      "of": "03beb3c4",
+      "at": [
+        "carmel-christian:classes.groups[2].rows[2].label"
+      ],
+      "t": "Introduction to Worldviews"
+    },
+    {
+      "text": "The Christian worldview beside five others: secularism, Marxism, postmodernism, new spirituality and Islam.",
+      "of": "d0706e9e",
+      "at": [
+        "carmel-christian:classes.groups[2].rows[2].detail"
+      ],
+      "t": "मसीही विश्वदृष्टि, पाँच दूसरी विश्वदृष्टियों के साथ-साथ: धर्मनिरपेक्षतावाद (secularism), मार्क्सवाद, उत्तर-आधुनिकतावाद (postmodernism), नई आध्यात्मिकता और इस्लाम।"
+    },
+    {
+      "text": "Understanding the Culture",
+      "of": "033da41c",
+      "at": [
+        "carmel-christian:classes.groups[2].rows[3].label"
+      ],
+      "t": "Understanding the Culture"
+    },
+    {
+      "text": "The last course in the Understanding the Times series.",
+      "of": "db976029",
+      "at": [
+        "carmel-christian:classes.groups[2].rows[3].detail"
+      ],
+      "t": "Understanding the Times शृंखला का अंतिम कोर्स।"
+    },
+    {
+      "text": "Faith electives",
+      "of": "ba940eab",
+      "at": [
+        "carmel-christian:classes.groups[3].name"
+      ],
+      "t": "आस्था के वैकल्पिक कोर्स"
+    },
+    {
+      "text": "Christian Leadership",
+      "of": "7dddde73",
+      "at": [
+        "carmel-christian:classes.groups[3].rows[0].label",
+        "hickory-grove-christian:groups.entries[3].title"
+      ],
+      "t": "Christian Leadership"
+    },
+    {
+      "text": "A Christ-centered view of leadership in the church. Students apply, with teacher recommendations.",
+      "of": "0a197548",
+      "at": [
+        "carmel-christian:classes.groups[3].rows[0].detail"
+      ],
+      "t": "कलीसिया में नेतृत्व का मसीह-केंद्रित दृष्टिकोण। छात्र शिक्षकों की सिफ़ारिशों के साथ आवेदन करते हैं।"
+    },
+    {
+      "text": "Young Men and Young Ladies Bible Study",
+      "of": "f94b10a5",
+      "at": [
+        "carmel-christian:classes.groups[3].rows[1].label"
+      ],
+      "t": "Young Men and Young Ladies Bible Study"
+    },
+    {
+      "text": "Weekly Scripture study, discussion and prayer.",
+      "of": "56865486",
+      "at": [
+        "carmel-christian:classes.groups[3].rows[1].detail"
+      ],
+      "t": "हर सप्ताह पवित्रशास्त्र का अध्ययन, चर्चा और प्रार्थना।"
+    },
+    {
+      "text": "Honors Christian Thought",
+      "of": "74ee6b7e",
+      "at": [
+        "carmel-christian:classes.groups[3].rows[2].label"
+      ],
+      "t": "Honors Christian Thought"
+    },
+    {
+      "text": "For students who want to go “above & beyond the scope of their core Bible class”. It does not replace it.",
+      "of": "b87ba0cd",
+      "at": [
+        "carmel-christian:classes.groups[3].rows[2].detail"
+      ],
+      "t": "उन छात्रों के लिए जो “अपनी मुख्य बाइबल कक्षा के दायरे से आगे और उससे भी बढ़कर” जाना चाहते हैं। यह उस कक्षा की जगह नहीं लेता।"
+    },
+    {
+      "text": "World Missions: History, Culture, and Future Impact",
+      "of": "ef8b70e4",
+      "at": [
+        "carmel-christian:classes.groups[3].rows[3].label"
+      ],
+      "t": "World Missions: History, Culture, and Future Impact"
+    },
+    {
+      "text": "The history and practice of Christian missions, with talks from missionaries.",
+      "of": "a576c7d6",
+      "at": [
+        "carmel-christian:classes.groups[3].rows[3].detail"
+      ],
+      "t": "मसीही मिशनों का इतिहास और व्यवहार, मिशनरियों के व्याख्यानों के साथ।"
+    },
+    {
+      "text": "High schoolers “will be required to take a Bible Course each year they are enrolled.” Biblical Studies is 4 of the 27 credits needed to graduate.",
+      "of": "6a1021dc",
+      "at": [
+        "carmel-christian:classes.note.text"
+      ],
+      "t": "High School के छात्रों को “जितने साल वे नामांकित रहेंगे, हर साल बाइबल का एक कोर्स लेना होगा।” स्नातक होने के लिए ज़रूरी 27 क्रेडिट में से 4 बाइबल अध्ययन (Biblical Studies) के हैं।"
+    },
+    {
+      "text": "The school does not print a credit for each course.",
+      "of": "09d96572",
+      "at": [
+        "carmel-christian:classes.note.muted"
+      ],
+      "t": "स्कूल हर कोर्स के क्रेडिट प्रकाशित नहीं करता।"
+    },
+    {
+      "text": "Middle and high school start the year with a fall retreat at Windy Gap, a Young Life camp in the North Carolina mountains. Every student is expected to go.",
+      "of": "28dc7bbf",
+      "at": [
+        "carmel-christian:retreats.headline"
+      ],
+      "t": "Middle और High School साल की शुरुआत पतझड़ के एक रिट्रीट से करते हैं, जो North Carolina के पहाड़ों में Young Life के एक कैंप, Windy Gap, में होता है। हर छात्र से इसमें जाने की अपेक्षा है।"
+    },
+    {
+      "text": "A retreat that “focuses on a spiritual theme featuring teaching, discussion times and team-building activities.”",
+      "of": "81080bab",
+      "at": [
+        "carmel-christian:retreats.cells[0].text"
+      ],
+      "t": "एक रिट्रीट, जो “किसी आध्यात्मिक विषय पर केंद्रित होता है, जिसमें शिक्षा, चर्चा का समय और टीम-निर्माण की गतिविधियाँ होती हैं।”"
+    },
+    {
+      "text": "Students start the school year together “in the mountains of North Carolina”, with worship and small groups by grade. They “develop and grow their relationship with Christ.”",
+      "of": "a6c0baec",
+      "at": [
+        "carmel-christian:retreats.cells[1].text"
+      ],
+      "t": "छात्र स्कूल वर्ष की शुरुआत साथ मिलकर “North Carolina के पहाड़ों में” करते हैं, आराधना और कक्षा के अनुसार छोटे समूहों के साथ। वे “मसीह के साथ अपने संबंध को विकसित करते और बढ़ाते हैं।”"
+    },
+    {
+      "text": "Elementary and middle school: Connexion Week",
+      "of": "224b0b4a",
+      "at": [
+        "carmel-christian:retreats.cells[2].title"
+      ],
+      "t": "Elementary और Middle School: Connexion Week"
+    },
+    {
+      "text": "“This is a spiritual emphasis week that serves as a catalyst for spiritual growth early in the second semester.”",
+      "of": "506d6fd5",
+      "at": [
+        "carmel-christian:retreats.cells[2].text"
+      ],
+      "t": "“यह आध्यात्मिक ज़ोर का एक सप्ताह है, जो दूसरे सेमेस्टर की शुरुआत में आध्यात्मिक विकास को गति देता है।”"
+    },
+    {
+      "text": "Expected of every student.",
+      "of": "05e3edac",
+      "at": [
+        "carmel-christian:retreats.note.strong"
+      ],
+      "t": "हर छात्र से अपेक्षित।"
+    },
+    {
+      "text": "“All high school students are expected to attend the Windy Gap retreat unless parents have received approval from the High School Principal.”",
+      "of": "74ca1fcd",
+      "at": [
+        "carmel-christian:retreats.note.text"
+      ],
+      "t": "“High School के सभी छात्रों से Windy Gap रिट्रीट में आने की अपेक्षा है, जब तक कि अभिभावकों को High School के प्रधानाचार्य से स्वीकृति न मिली हो।”"
+    },
+    {
+      "text": "The middle school rule is the same, with the Middle School Principal. A day’s absence is counted for each day a student misses.",
+      "of": "f566953c",
+      "at": [
+        "carmel-christian:retreats.note.muted"
+      ],
+      "t": "Middle School का नियम भी यही है, Middle School के प्रधानाचार्य के साथ। छात्र जितने दिन नहीं जाता, हर दिन की एक अनुपस्थिति गिनी जाती है।"
+    },
+    {
+      "text": "Weekly small groups in middle and high school, student prayer teams, and an early-morning Bible study for high schoolers.",
+      "of": "69dccd4a",
+      "at": [
+        "carmel-christian:groups.headline"
+      ],
+      "t": "Middle और High School में साप्ताहिक छोटे समूह, छात्रों की प्रार्थना टीमें, और High School के छात्रों के लिए सुबह-सवेरे का एक बाइबल अध्ययन।"
+    },
+    {
+      "text": "House",
+      "of": "b532b2fb",
+      "at": [
+        "carmel-christian:groups.entries[0].title"
+      ],
+      "t": "House"
+    },
+    {
+      "text": "Students meet “in small groups by same gender and grade level once a week to begin their Chapel Day”.",
+      "of": "fd0c060e",
+      "at": [
+        "carmel-christian:groups.entries[0].text"
+      ],
+      "t": "छात्र “अपने Chapel Day की शुरुआत करने के लिए सप्ताह में एक बार, एक ही लिंग और कक्षा स्तर के छोटे समूहों में” मिलते हैं।"
+    },
+    {
+      "text": "Crew",
+      "of": "15f02898",
+      "at": [
+        "carmel-christian:groups.entries[1].title"
+      ],
+      "t": "Crew"
+    },
+    {
+      "text": "Weekly “Crew” groups build relationships between students and teachers.",
+      "of": "f921b989",
+      "at": [
+        "carmel-christian:groups.entries[1].text"
+      ],
+      "t": "साप्ताहिक “Crew” समूह छात्रों और शिक्षकों के बीच संबंध बनाते हैं।"
+    },
+    {
+      "text": "HS Bible Study",
+      "of": "480af6e7",
+      "at": [
+        "carmel-christian:groups.entries[2].title"
+      ],
+      "t": "High School बाइबल अध्ययन"
+    },
+    {
+      "text": "The 2026–27 calendar lists it on Tuesdays and Fridays, 7:00–7:45 a.m., in room S202.",
+      "of": "4a11e773",
+      "at": [
+        "carmel-christian:groups.entries[2].text"
+      ],
+      "t": "2026–27 के कैलेंडर में यह मंगलवार और शुक्रवार को, सुबह 7:00–7:45 a.m., कमरा S202 में सूचीबद्ध है।"
+    },
+    {
+      "text": "Prayer teams and student-led groups",
+      "of": "ebc5a992",
+      "at": [
+        "carmel-christian:groups.entries[3].title"
+      ],
+      "t": "प्रार्थना टीमें और छात्रों के चलाए समूह"
+    },
+    {
+      "text": "Students meet “with prayer teams to pray for each other and the school”. They also study God’s Word in student-led groups planned by the Christian Leadership Crew.",
+      "of": "4c8b6982",
+      "at": [
+        "carmel-christian:groups.entries[3].text"
+      ],
+      "t": "छात्र “एक-दूसरे के लिए और स्कूल के लिए प्रार्थना करने के लिए प्रार्थना टीमों के साथ” मिलते हैं। वे Christian Leadership Crew के तय किए गए, छात्रों के चलाए समूहों में परमेश्वर के वचन का अध्ययन भी करते हैं।"
+    },
+    {
+      "text": "ABLE",
+      "of": "e20fa2d5",
+      "at": [
+        "carmel-christian:groups.entries[4].title"
+      ],
+      "t": "ABLE"
+    },
+    {
+      "text": "The high school’s discipleship model: Abiding in Christ, Building Relationships, Living out the Gospel with Everything.",
+      "of": "64706170",
+      "at": [
+        "carmel-christian:groups.entries[4].text"
+      ],
+      "t": "High School का शिष्यता मॉडल: मसीह में बने रहना (Abiding in Christ), संबंध बनाना (Building Relationships), हर बात में सुसमाचार को जीना (Living out the Gospel with Everything)।"
+    },
+    {
+      "text": "Coaches disciple too.",
+      "of": "e03d1ae0",
+      "at": [
+        "carmel-christian:groups.note.strong"
+      ],
+      "t": "कोच भी शिष्य बनाते हैं।"
+    },
+    {
+      "text": "The athletics mission is “to disciple student-athletes in academic and athletic distinction through faith, servant leadership, and competitive excellence.”",
+      "of": "3d6b376e",
+      "at": [
+        "carmel-christian:groups.note.text"
+      ],
+      "t": "खेल-कूद कार्यक्रम का मिशन है “आस्था, सेवक-नेतृत्व और प्रतिस्पर्धी उत्कृष्टता के ज़रिए खिलाड़ी-छात्रों को पढ़ाई और खेल में विशिष्टता की ओर शिष्य बनाना।”"
+    },
+    {
+      "text": "The school’s mission, the five traits it hopes to see in every graduate, what it says about unity, and its statement of faith, in the school’s own words.",
+      "of": "8f0db382",
+      "at": [
+        "carmel-christian:beliefs.headline"
+      ],
+      "t": "स्कूल का मिशन, वे पाँच गुण जो वह हर स्नातक में देखना चाहता है, एकता के बारे में वह क्या कहता है, और उसका आस्था-वक्तव्य, स्कूल के अपने शब्दों में।"
+    },
+    {
+      "text": "“Carmel Christian School exists to provide an excellent education built on biblical truth which equips students to reflect Christ to the world.”",
+      "of": "1fbdef1b",
+      "at": [
+        "carmel-christian:beliefs.mission"
+      ],
+      "t": "“Carmel Christian School का उद्देश्य बाइबल के सत्य पर आधारित उत्कृष्ट शिक्षा देना है, जो छात्रों को संसार के सामने मसीह को प्रतिबिंबित करने के लिए तैयार करती है।”"
+    },
+    {
+      "text": "Prepared",
+      "of": "44b2d2c8",
+      "at": [
+        "carmel-christian:beliefs.outcomes[0].name"
+      ],
+      "t": "तैयार"
+    },
+    {
+      "text": "Our graduates will be equipped for the next step and for lifelong learning.",
+      "of": "db9df798",
+      "at": [
+        "carmel-christian:beliefs.outcomes[0].text"
+      ],
+      "t": "हमारे स्नातक अगले क़दम के लिए और जीवन भर सीखने के लिए तैयार होंगे।"
+    },
+    {
+      "text": "Relational",
+      "of": "3e91ce64",
+      "at": [
+        "carmel-christian:beliefs.outcomes[1].name"
+      ],
+      "t": "संबंध बनाने वाले"
+    },
+    {
+      "text": "Our graduates will humbly lead others.",
+      "of": "abaceb29",
+      "at": [
+        "carmel-christian:beliefs.outcomes[1].text"
+      ],
+      "t": "हमारे स्नातक नम्रता से दूसरों की अगुवाई करेंगे।"
+    },
+    {
+      "text": "Responsible",
+      "of": "d5fd68e3",
+      "at": [
+        "carmel-christian:beliefs.outcomes[2].name"
+      ],
+      "t": "ज़िम्मेदार"
+    },
+    {
+      "text": "Our graduates will positively transform their environments at home, at work, in the church, and in their community.",
+      "of": "d6caa503",
+      "at": [
+        "carmel-christian:beliefs.outcomes[2].text"
+      ],
+      "t": "हमारे स्नातक घर में, काम पर, कलीसिया में और अपने समुदाय में अपने परिवेश को सकारात्मक रूप से बदलेंगे।"
+    },
+    {
+      "text": "Gospel-Driven",
+      "of": "711dd1c6",
+      "at": [
+        "carmel-christian:beliefs.outcomes[3].name"
+      ],
+      "t": "सुसमाचार से प्रेरित"
+    },
+    {
+      "text": "Our graduates will live confidently in Christ: with love and without fear.",
+      "of": "bca6a619",
+      "at": [
+        "carmel-christian:beliefs.outcomes[3].text"
+      ],
+      "t": "हमारे स्नातक मसीह में आत्मविश्वास के साथ जिएँगे: प्रेम के साथ और बिना भय के।"
+    },
+    {
+      "text": "Passionate",
+      "of": "c185aa5a",
+      "at": [
+        "carmel-christian:beliefs.outcomes[4].name"
+      ],
+      "t": "उत्साही"
+    },
+    {
+      "text": "Our graduates will surrender themselves and their resources in service to God and others.",
+      "of": "8409d860",
+      "at": [
+        "carmel-christian:beliefs.outcomes[4].text"
+      ],
+      "t": "हमारे स्नातक परमेश्वर और दूसरों की सेवा में ख़ुद को और अपने संसाधनों को समर्पित कर देंगे।"
+    },
+    {
+      "text": "Carmel Christian School seeks to create a welcoming environment for all people with an intentional focus on welcoming and embracing those from various ethnic and racial backgrounds.",
+      "of": "2a279dce",
+      "at": [
+        "carmel-christian:beliefs.tenets[0]"
+      ],
+      "t": "Carmel Christian School सभी लोगों के लिए स्वागत भरा माहौल बनाना चाहता है, और ख़ास तौर पर अलग-अलग जातीय और नस्लीय पृष्ठभूमि के लोगों का स्वागत करने और उन्हें अपनाने पर सोच-समझकर ध्यान देता है।"
+    },
+    {
+      "text": "We value and cherish the uniqueness and dignity of each person, believing a diverse community creates a dynamic school.",
+      "of": "480b0fd4",
+      "at": [
+        "carmel-christian:beliefs.tenets[1]"
+      ],
+      "t": "हम हर व्यक्ति की अनोखी पहचान और गरिमा को महत्व देते हैं और संजोते हैं, क्योंकि हम मानते हैं कि विविधता वाला समुदाय एक जीवंत स्कूल बनाता है।"
+    },
+    {
+      "text": "Galatians 3:28 teaches that we are one family in Christ. We believe our community is enhanced by embracing the differences God has designed in all of his creation.",
+      "of": "788f5c50",
+      "at": [
+        "carmel-christian:beliefs.tenets[2]"
+      ],
+      "t": "Galatians 3:28 सिखाता है कि हम मसीह में एक परिवार हैं। हम मानते हैं कि परमेश्वर ने अपनी पूरी सृष्टि में जो भिन्नताएँ रची हैं, उन्हें अपनाने से हमारा समुदाय और समृद्ध होता है।"
+    },
+    {
+      "text": "The Christian Worldview declares that every human being has dignity, worth and value as those made in the image of God.",
+      "of": "07d3e535",
+      "at": [
+        "carmel-christian:beliefs.tenets[3]"
+      ],
+      "t": "मसीही विश्वदृष्टि घोषित करती है कि हर मनुष्य की गरिमा, मूल्य और महत्व है, क्योंकि वह परमेश्वर के स्वरूप में बनाया गया है।"
+    },
+    {
+      "text": "We condemn racism in any form and teach that racial discrimination, bias, and claims of racial superiority are contrary to scripture.",
+      "of": "1b6262fe",
+      "at": [
+        "carmel-christian:beliefs.tenets[4]"
+      ],
+      "t": "हम किसी भी रूप में नस्लवाद की निंदा करते हैं और सिखाते हैं कि नस्लीय भेदभाव, पूर्वाग्रह और नस्लीय श्रेष्ठता के दावे पवित्रशास्त्र के विरुद्ध हैं।"
+    },
+    {
+      "text": "The church’s statement of faith.",
+      "of": "7b288973",
+      "at": [
+        "carmel-christian:beliefs.note.strong"
+      ],
+      "t": "चर्च का आस्था-वक्तव्य।"
+    },
+    {
+      "text": "The school prints portions of the Baptist Faith and Message, then Carmel Baptist Church position papers.",
+      "of": "13a6c29a",
+      "at": [
+        "carmel-christian:beliefs.note.text"
+      ],
+      "t": "स्कूल Baptist Faith and Message के कुछ अंश प्रकाशित करता है, फिर Carmel Baptist Church के स्थिति-पत्र (position papers)।"
+    },
+    {
+      "text": "“The Holy Bible was written by men divinely inspired and is God's revelation of Himself to man. It is a perfect treasure of divine instruction. It has God for its author, salvation for its end, and truth, without any mixture of error, for its matter.”",
+      "of": "951394db",
+      "at": [
+        "carmel-christian:beliefs.articles[0]"
+      ],
+      "t": "“पवित्र बाइबल उन मनुष्यों ने लिखी जिन्हें परमेश्वर ने प्रेरणा दी, और यह मनुष्य के लिए परमेश्वर का अपने बारे में प्रकाशन है। यह ईश्वरीय शिक्षा का एक सिद्ध ख़ज़ाना है। इसका रचयिता परमेश्वर है, इसका लक्ष्य उद्धार है, और इसकी विषय-वस्तु सत्य है, जिसमें त्रुटि का कोई मिश्रण नहीं।”"
+    },
+    {
+      "text": "“There is one and only one living and true God. The eternal triune God reveals Himself to us as Father, Son, and Holy Spirit, with distinct personal attributes, but without division of nature, essence, or being.”",
+      "of": "0212be4a",
+      "at": [
+        "carmel-christian:beliefs.articles[1]"
+      ],
+      "t": "“एक ही, और केवल एक ही, जीवित और सच्चा परमेश्वर है। अनंत त्रिएक परमेश्वर अपने आप को हम पर पिता, पुत्र और पवित्र आत्मा के रूप में प्रकट करता है, जिनके अलग-अलग व्यक्तिगत गुण हैं, परंतु स्वभाव, सार या अस्तित्व में कोई विभाजन नहीं।”"
+    },
+    {
+      "text": "“Christ is the eternal Son of God. In His substitutionary death on the cross He made provision for the redemption of men from sin. He was raised from the dead, He ascended into heaven, and He and is now exalted at the right hand of God where He is the One Mediator, fully God, fully man, in whose Person is effected the reconciliation between God and man.”",
+      "of": "06fe6bcc",
+      "at": [
+        "carmel-christian:beliefs.articles[2]"
+      ],
+      "t": "“मसीह परमेश्वर का अनंत पुत्र है। क्रूस पर अपनी स्थानापन्न मृत्यु में उसने मनुष्यों के पाप से छुटकारे का प्रबंध किया। वह मरे हुओं में से जी उठा, स्वर्ग पर चढ़ गया, और अब परमेश्वर के दाहिने हाथ महिमा पाकर विराजमान है, जहाँ वह एकमात्र मध्यस्थ है, पूरी तरह परमेश्वर, पूरी तरह मनुष्य, जिसके व्यक्तित्व में परमेश्वर और मनुष्य के बीच मेल-मिलाप पूरा होता है।”"
+    },
+    {
+      "text": "“The Holy Spirit is the Spirit of God, fully divine. Through illumination He enables men to understand truth. At the moment of regeneration He baptizes every believer into the Body of Christ. He seals the believer unto the day of final redemption. He enlightens and empowers the believer and the church in worship, evangelism, and service.”",
+      "of": "0614d712",
+      "at": [
+        "carmel-christian:beliefs.articles[3]"
+      ],
+      "t": "“पवित्र आत्मा परमेश्वर का आत्मा है, पूरी तरह ईश्वरीय। ज्ञान की ज्योति देकर वह मनुष्यों को सत्य समझने के योग्य बनाता है। नए जन्म के क्षण में वह हर विश्वासी को मसीह की देह में बपतिस्मा देता है। वह अंतिम छुटकारे के दिन तक विश्वासी पर मुहर लगाता है। वह आराधना, सुसमाचार-प्रचार और सेवा में विश्वासी और कलीसिया को ज्योति और सामर्थ्य देता है।”"
+    },
+    {
+      "text": "“Man is the special creation of God, made in His own image. … By his free choice man sinned against God and brought sin into the human race. Only the grace of God can bring man into His holy fellowship and enable man to fulfill the creative purpose of God. God created man in His own image; therefore, every person of every race possesses full dignity and is worthy of respect and Christian love.”",
+      "of": "7c5daa67",
+      "at": [
+        "carmel-christian:beliefs.articles[4]"
+      ],
+      "t": "“मनुष्य परमेश्वर की विशेष रचना है, जो उसके अपने स्वरूप में बनाया गया। … अपनी स्वतंत्र इच्छा से मनुष्य ने परमेश्वर के विरुद्ध पाप किया और मानव जाति में पाप ले आया। केवल परमेश्वर का अनुग्रह ही मनुष्य को उसकी पवित्र संगति में ला सकता है और मनुष्य को परमेश्वर का रचनात्मक उद्देश्य पूरा करने के योग्य बना सकता है। परमेश्वर ने मनुष्य को अपने स्वरूप में रचा; इसलिए हर जाति के हर व्यक्ति की पूरी गरिमा है, और वह सम्मान और मसीही प्रेम के योग्य है।”"
+    },
+    {
+      "text": "“Salvation involves the redemption of the whole man, and is offered freely to all who accept Jesus Christ as Lord and Saviour, who by His own blood obtained eternal redemption for the believer. There is no salvation apart from personal faith in Jesus Christ as Lord.”",
+      "of": "195b19db",
+      "at": [
+        "carmel-christian:beliefs.articles[5]"
+      ],
+      "t": "“उद्धार में पूरे मनुष्य का छुटकारा शामिल है, और यह उन सभी को मुफ़्त में दिया जाता है जो यीशु मसीह को प्रभु और उद्धारकर्ता के रूप में स्वीकार करते हैं, जिसने अपने ही लहू से विश्वासी के लिए अनंत छुटकारा प्राप्त किया। प्रभु के रूप में यीशु मसीह पर व्यक्तिगत विश्वास के बिना कोई उद्धार नहीं है।”"
+    },
+    {
+      "text": "“Election is the gracious purpose of God, according to which He regenerates, justifies, sanctifies, and glorifies sinners. Those whom God has accepted in Christ, and sanctified by His Spirit, will never fall away from the state of grace, but shall persevere to the end.”",
+      "of": "d706d0ff",
+      "at": [
+        "carmel-christian:beliefs.articles[6]"
+      ],
+      "t": "“चुनाव परमेश्वर का अनुग्रहपूर्ण उद्देश्य है, जिसके अनुसार वह पापियों को नया जन्म देता है, धर्मी ठहराता है, पवित्र करता है और महिमा देता है। जिन्हें परमेश्वर ने मसीह में स्वीकार किया है और अपने आत्मा से पवित्र किया है, वे अनुग्रह की अवस्था से कभी नहीं गिरेंगे, बल्कि अंत तक दृढ़ बने रहेंगे।”"
+    },
+    {
+      "text": "“A New Testament church of the Lord Jesus Christ is an autonomous local congregation of baptized believers, associated by covenant in the faith and fellowship of the gospel; observing the two ordinances of Christ, governed by His laws, exercising the gifts, rights, and privileges invested in them by His Word, and seeking to extend the gospel to the ends of the earth.”",
+      "of": "17a47144",
+      "at": [
+        "carmel-christian:beliefs.articles[7]"
+      ],
+      "t": "“प्रभु यीशु मसीह की नए नियम की कलीसिया बपतिस्मा पाए हुए विश्वासियों की एक स्वायत्त स्थानीय मंडली है, जो सुसमाचार के विश्वास और संगति में वाचा के द्वारा जुड़ी है; जो मसीह की दो विधियों का पालन करती है, उसकी व्यवस्था से संचालित होती है, उसके वचन द्वारा उन्हें दिए गए वरदानों, अधिकारों और विशेषाधिकारों का उपयोग करती है, और सुसमाचार को पृथ्वी की छोर तक फैलाने का प्रयास करती है।”"
+    },
+    {
+      "text": "“All Christians are under obligation to seek to make the will of Christ supreme in our own lives and in human society. … We should work to provide for the orphaned, the needy, the abused, the aged, the helpless, and the sick. We should speak on behalf of the unborn and contend for the sanctity of all human life from conception to natural death.”",
+      "of": "0fbe81ed",
+      "at": [
+        "carmel-christian:beliefs.articles[8]"
+      ],
+      "t": "“सभी मसीही इस दायित्व के अधीन हैं कि वे हमारे अपने जीवन में और मानव समाज में मसीह की इच्छा को सर्वोपरि बनाने का प्रयास करें। … हमें अनाथों, ज़रूरतमंदों, दुर्व्यवहार झेलने वालों, बुज़ुर्गों, असहायों और बीमारों के लिए प्रबंध करने का काम करना चाहिए। हमें अजन्मे बच्चों की ओर से बोलना चाहिए और गर्भधारण से लेकर स्वाभाविक मृत्यु तक सारे मानव जीवन की पवित्रता के लिए संघर्ष करना चाहिए।”"
+    },
+    {
+      "text": "“Biblical Worldview - A biblical worldview begins with the infallible, unchanging source of truth: the Word of God. Through the Scriptures, God chooses to reveal His nature and character to His creation – namely mankind, who God created in His own image. However, according to a biblical worldview, instead of faithfully walking with God, mankind rebelled, sinning against God. As a result, suffering and death entered the world and mankind’s fellowship with God was broken. Mankind was helpless, in their own strength, to restore this relationship with God. However, Jesus, as a perfect, spotless sacrifice, died in the place of guilty sinners and provided a way to restore that which was broken. All who trust in Him alone as their Savior and Lord now have the privilege of living for Him and eagerly awaiting His return when He will finally put an end to pain, death, and suffering. The Christian worldview is comprehensive as the Bible makes no distinction between one’s “religious” and “secular” life. In fact, it would be wrong to do so. The Christian worldview, rightly applied, will affect literally every aspect of one’s life. As an outflow of our adoption of a Christian worldview, Carmel Baptist Church believes that every human being has dignity, worth and value as those made in the image of God (Gen. 1:27; Col 1:13-15; Mk. 10:1-12). The greatest problem facing mankind is the sin nature inside of the human heart. (Matt 15:18-20; Rom. 3:10-12). It is from this sin nature that atrocities are committed against human beings. (Mk. 7:21-23; Rom. 8:7). The gospel -- the good news of the life, death, burial and resurrection of Jesus and how, through faith in Him, we can be reconciled to God -- is the only lasting solution to the challenges facing our world. (Gal. 3:25-29; Eph 2:11-22) While everyone subscribes to a worldview -- whether knowingly or unknowingly -- because God Himself created us and provided His Word to follow, the Biblical worldview is the only worldview that Carmel recognizes as accurate, truthful and valid. We, therefore, will preach, teach, encourage and live as God mandates in His Word - so that we might be to the praise of His glory (Eph. 1:12).”",
+      "of": "26350c46",
+      "at": [
+        "carmel-christian:beliefs.articles[9]"
+      ],
+      "t": "“बाइबल-आधारित विश्वदृष्टि - बाइबल-आधारित विश्वदृष्टि सत्य के अचूक, न बदलने वाले स्रोत से शुरू होती है: परमेश्वर का वचन। पवित्रशास्त्र के द्वारा परमेश्वर अपनी सृष्टि पर अपना स्वभाव और चरित्र प्रकट करना चुनता है – अर्थात् मानव जाति पर, जिसे परमेश्वर ने अपने स्वरूप में रचा। परंतु बाइबल-आधारित विश्वदृष्टि के अनुसार, परमेश्वर के साथ विश्वासयोग्यता से चलने के बजाय, मानव जाति ने विद्रोह किया और परमेश्वर के विरुद्ध पाप किया। इसके परिणामस्वरूप संसार में दुःख और मृत्यु आ गई, और परमेश्वर के साथ मानव जाति की संगति टूट गई। मानव जाति अपनी ताक़त से परमेश्वर के साथ इस संबंध को फिर से जोड़ने में असहाय थी। परंतु यीशु ने एक सिद्ध, निष्कलंक बलिदान के रूप में दोषी पापियों के स्थान पर मृत्यु सही, और जो टूट गया था उसे फिर से जोड़ने का मार्ग दिया। जो सब केवल उसी पर अपने उद्धारकर्ता और प्रभु के रूप में भरोसा करते हैं, उन्हें अब उसके लिए जीने का और उत्सुकता से उसके लौटने की प्रतीक्षा करने का सौभाग्य मिला है, जब वह अंततः पीड़ा, मृत्यु और दुःख का अंत कर देगा। मसीही विश्वदृष्टि संपूर्ण है, क्योंकि बाइबल किसी व्यक्ति के “धार्मिक” और “सांसारिक” जीवन में कोई भेद नहीं करती। वास्तव में ऐसा करना ग़लत होगा। सही ढंग से लागू की गई मसीही विश्वदृष्टि किसी व्यक्ति के जीवन के सचमुच हर पहलू पर असर डालेगी। मसीही विश्वदृष्टि को अपनाने के परिणामस्वरूप, Carmel Baptist Church मानता है कि हर मनुष्य की गरिमा, मूल्य और महत्व है, क्योंकि वह परमेश्वर के स्वरूप में बनाया गया है (Gen. 1:27; Col 1:13-15; Mk. 10:1-12)। मानव जाति के सामने सबसे बड़ी समस्या मनुष्य के हृदय के भीतर का पापी स्वभाव है। (Matt 15:18-20; Rom. 3:10-12)। इसी पापी स्वभाव से मनुष्यों के विरुद्ध अत्याचार किए जाते हैं। (Mk. 7:21-23; Rom. 8:7)। सुसमाचार -- यीशु के जीवन, मृत्यु, गाड़े जाने और पुनरुत्थान का शुभ संदेश, और यह कि कैसे उस पर विश्वास के द्वारा हमारा परमेश्वर से मेल हो सकता है -- हमारे संसार के सामने खड़ी चुनौतियों का एकमात्र स्थायी समाधान है। (Gal. 3:25-29; Eph 2:11-22) यद्यपि हर कोई किसी न किसी विश्वदृष्टि को मानता है -- जानते हुए या अनजाने में -- फिर भी, क्योंकि स्वयं परमेश्वर ने हमें रचा और पालन करने के लिए अपना वचन दिया, बाइबल-आधारित विश्वदृष्टि ही एकमात्र विश्वदृष्टि है जिसे Carmel सटीक, सच्ची और मान्य मानता है। इसलिए हम वैसे ही प्रचार करेंगे, सिखाएँगे, प्रोत्साहित करेंगे और जिएँगे जैसा परमेश्वर अपने वचन में आदेश देता है - ताकि हम उसकी महिमा की स्तुति का कारण बनें (Eph. 1:12)।”"
+    },
+    {
+      "text": "“Sanctity of Life - All human life is sacred and created by God in His image. Human life is of inestimable worth in all its dimensions, including pre-born babies, the aged, the physically or mentally challenged, and every other stage or condition from conception through natural death. We are therefore called to defend, protect, and value all human life.”",
+      "of": "1bd4bdab",
+      "at": [
+        "carmel-christian:beliefs.articles[10]"
+      ],
+      "t": "“जीवन की पवित्रता - सारा मानव जीवन पवित्र है और परमेश्वर ने उसे अपने स्वरूप में रचा है। मानव जीवन अपने सभी आयामों में अनमोल है, जिनमें जन्म से पहले के शिशु, बुज़ुर्ग, शारीरिक या मानसिक चुनौतियों वाले लोग, और गर्भधारण से लेकर स्वाभाविक मृत्यु तक की हर दूसरी अवस्था या स्थिति शामिल है। इसलिए हमें सारे मानव जीवन की रक्षा करने, उसे बचाने और उसे महत्व देने के लिए बुलाया गया है।”"
+    },
+    {
+      "text": "Carmel Christian is a ministry of Carmel Baptist Church. It holds to the faith statements on its What We Believe page, and church members make up the school board.",
+      "of": "27628879",
+      "at": [
+        "carmel-christian:church.headline"
+      ],
+      "t": "Carmel Christian, Carmel Baptist Church की एक सेवकाई है। यह अपने What We Believe पेज पर दिए गए आस्था-वक्तव्यों को मानता है, और स्कूल बोर्ड चर्च के सदस्यों से बनता है।"
+    },
+    {
+      "text": "“Carmel Christian School, as a ministry of Carmel Baptist Church, holds to the following faith statements”",
+      "of": "2d803155",
+      "at": [
+        "carmel-christian:church.relationship"
+      ],
+      "t": "“Carmel Christian School, Carmel Baptist Church की एक सेवकाई के रूप में, निम्नलिखित आस्था-वक्तव्यों को मानता है”"
+    },
+    {
+      "text": "School board",
+      "of": "44de8781",
+      "at": [
+        "carmel-christian:church.rows[0].label"
+      ],
+      "t": "स्कूल बोर्ड"
+    },
+    {
+      "text": "A standing committee of the church, made up of twelve church members who serve four-year terms. Its purpose is “to carry out the church’s mission to make disciples of those nearest, our neighbors and the nations, through a K-12 Christian School.”",
+      "of": "179d48c9",
+      "at": [
+        "carmel-christian:church.rows[0].detail"
+      ],
+      "t": "चर्च की एक स्थायी समिति, जिसमें चर्च के बारह सदस्य होते हैं, जो चार-चार साल के कार्यकाल के लिए सेवा करते हैं। इसका उद्देश्य है “एक K-12 मसीही स्कूल के माध्यम से, सबसे निकट के लोगों, हमारे पड़ोसियों और राष्ट्रों को शिष्य बनाने के चर्च के मिशन को पूरा करना।”"
+    },
+    {
+      "text": "Serving on the board",
+      "of": "8e794e1f",
+      "at": [
+        "carmel-christian:church.rows[1].label"
+      ],
+      "t": "बोर्ड में सेवा"
+    },
+    {
+      "text": "“Parents who are members of Carmel Baptist Church may be invited to serve on the School Board.” The 2026–27 board includes an Elder Liaison.",
+      "of": "189420dc",
+      "at": [
+        "carmel-christian:church.rows[1].detail"
+      ],
+      "t": "“Carmel Baptist Church के सदस्य अभिभावकों को स्कूल बोर्ड में सेवा के लिए आमंत्रित किया जा सकता है।” 2026–27 के बोर्ड में एक एल्डर-संपर्क सदस्य (Elder Liaison) भी है।"
+    },
+    {
+      "text": "The school’s foundation",
+      "of": "9d6018c1",
+      "at": [
+        "carmel-christian:church.rows[2].label"
+      ],
+      "t": "स्कूल का फ़ाउंडेशन"
+    },
+    {
+      "text": "Gifts to the school go through the Carmel Educational Foundation (CEF). “The CEF is governed by a 7-person Committee appointed by Carmel Baptist Church and is separate from the CCS School Board.”",
+      "of": "255447ce",
+      "at": [
+        "carmel-christian:church.rows[2].detail"
+      ],
+      "t": "स्कूल को दिए गए दान Carmel Educational Foundation (CEF) के ज़रिए जाते हैं। “CEF का संचालन Carmel Baptist Church द्वारा नियुक्त 7 सदस्यों की एक समिति करती है, और यह CCS स्कूल बोर्ड से अलग है।”"
+    },
+    {
+      "text": "Tuition",
+      "of": "2e7ee27b",
+      "at": [
+        "carmel-christian:church.rows[3].label"
+      ],
+      "t": "ट्यूशन"
+    },
+    {
+      "text": "Members of Carmel Baptist Church get a $600 discount per child.",
+      "of": "cdf5d8c2",
+      "at": [
+        "carmel-christian:church.rows[3].detail"
+      ],
+      "t": "Carmel Baptist Church के सदस्यों को हर बच्चे पर $600 की छूट मिलती है।"
+    },
+    {
+      "text": "A shared campus",
+      "of": "6c9b3cd6",
+      "at": [
+        "carmel-christian:church.rows[4].label"
+      ],
+      "t": "साझा कैंपस"
+    },
+    {
+      "text": "After-school check-in is in the Worship Center, “subject to change based on school/church events”. Parents “park and walk through the Main Church Entrance”. The 2026–27 calendar puts all-school chapel, Baccalaureate and graduation in the Worship Center.",
+      "of": "763bfebf",
+      "at": [
+        "carmel-christian:church.rows[4].detail"
+      ],
+      "t": "स्कूल के बाद की चेक-इन Worship Center में होती है, जो “स्कूल/चर्च के आयोजनों के अनुसार बदल सकती है”। अभिभावक “गाड़ी खड़ी करके चर्च के मुख्य प्रवेश द्वार से होकर अंदर जाते हैं”। 2026–27 का कैलेंडर पूरे स्कूल के चैपल, Baccalaureate और स्नातक समारोह को Worship Center में रखता है।"
+    },
+    {
+      "text": "Church events",
+      "of": "2313c9f3",
+      "at": [
+        "carmel-christian:church.rows[5].label"
+      ],
+      "t": "चर्च के आयोजन"
+    },
+    {
+      "text": "Middle and high school students have performed at the church’s “A Carmel Christmas”. In summer 2026, camps paused for the church’s Vacation Bible School week.",
+      "of": "c06a9cc8",
+      "at": [
+        "carmel-christian:church.rows[5].detail"
+      ],
+      "t": "Middle और High School के छात्रों ने चर्च के “A Carmel Christmas” कार्यक्रम में प्रस्तुति दी है। 2026 की गर्मियों में चर्च के Vacation Bible School सप्ताह के लिए कैंप रोक दिए गए थे।"
+    },
+    {
+      "text": "Christ-following families",
+      "of": "41d32fe6",
+      "at": [
+        "carmel-christian:families.groups[0].rows[0].label"
+      ],
+      "t": "मसीह के अनुयायी परिवार"
+    },
+    {
+      "text": "“Carmel serves families who are Christ-followers.”",
+      "of": "1eb59cf9",
+      "at": [
+        "carmel-christian:families.groups[0].rows[0].detail"
+      ],
+      "t": "“Carmel उन परिवारों की सेवा करता है जो मसीह के अनुयायी हैं।”"
+    },
+    {
+      "text": "Your faith story",
+      "of": "409079db",
+      "at": [
+        "carmel-christian:families.groups[0].rows[1].label"
+      ],
+      "t": "आपकी आस्था की कहानी"
+    },
+    {
+      "text": "A formal interview with both parents is scheduled. “The primary purpose of this interview is for the parents to share their personal story of their faith in Jesus.”",
+      "of": "54013f61",
+      "at": [
+        "carmel-christian:families.groups[0].rows[1].detail"
+      ],
+      "t": "दोनों अभिभावकों के साथ एक औपचारिक इंटरव्यू तय किया जाता है। “इस इंटरव्यू का मुख्य उद्देश्य यह है कि अभिभावक यीशु पर अपनी आस्था की व्यक्तिगत कहानी बताएँ।”"
+    },
+    {
+      "text": "“Recommendations from your family's pastor and student's teacher(s) are a required part of the admissions process.”",
+      "of": "0c99b1d2",
+      "at": [
+        "carmel-christian:families.groups[0].rows[2].detail"
+      ],
+      "t": "“आपके परिवार के पादरी और छात्र के शिक्षक/शिक्षकों की सिफ़ारिशें प्रवेश प्रक्रिया का एक अनिवार्य हिस्सा हैं।”"
+    },
+    {
+      "text": "One parent or both",
+      "of": "45e6a829",
+      "at": [
+        "carmel-christian:families.groups[0].rows[3].label"
+      ],
+      "t": "एक अभिभावक या दोनों"
+    },
+    {
+      "text": "The public pages do not say whether one parent or both must be a professing Christian.",
+      "of": "31204ddd",
+      "at": [
+        "carmel-christian:families.groups[0].rows[3].detail"
+      ],
+      "t": "सार्वजनिक पेजों में यह नहीं बताया गया है कि एक अभिभावक का मसीही आस्था को मानने वाला होना ज़रूरी है या दोनों का।"
+    },
+    {
+      "text": "Who writes the pastor’s letter",
+      "of": "fe5a8425",
+      "at": [
+        "carmel-christian:families.groups[0].rows[4].label"
+      ],
+      "t": "पादरी का पत्र कौन लिखता है"
+    },
+    {
+      "text": "The public pages do not say which pastor or church may write it, or what it asks.",
+      "of": "4dd1268f",
+      "at": [
+        "carmel-christian:families.groups[0].rows[4].detail"
+      ],
+      "t": "सार्वजनिक पेजों में यह नहीं बताया गया है कि इसे कौन-से पादरी या चर्च लिख सकते हैं, या इसमें क्या पूछा जाता है।"
+    },
+    {
+      "text": "Students in grades 6–12 have a brief interview with the principal. The public pages do not say whether a student must profess faith.",
+      "of": "f212611c",
+      "at": [
+        "carmel-christian:families.groups[0].rows[5].detail"
+      ],
+      "t": "कक्षा 6–12 के छात्रों का प्रधानाचार्य के साथ एक छोटा इंटरव्यू होता है। सार्वजनिक पेजों में यह नहीं बताया गया है कि छात्र को अपनी आस्था स्वीकार करनी होती है या नहीं।"
+    },
+    {
+      "text": "High schoolers “will be required to take a Bible Course each year they are enrolled.”",
+      "of": "88c1307d",
+      "at": [
+        "carmel-christian:families.groups[1].rows[0].detail"
+      ],
+      "t": "High School के छात्रों को “जितने साल वे नामांकित रहेंगे, हर साल बाइबल का एक कोर्स लेना होगा।”"
+    },
+    {
+      "text": "Windy Gap",
+      "of": "a55af72a",
+      "at": [
+        "carmel-christian:families.groups[1].rows[1].label"
+      ],
+      "t": "Windy Gap"
+    },
+    {
+      "text": "Every middle and high school student is expected to attend, unless the principal approves an exception.",
+      "of": "99dbff5b",
+      "at": [
+        "carmel-christian:families.groups[1].rows[1].detail"
+      ],
+      "t": "Middle और High School के हर छात्र से इसमें जाने की अपेक्षा है, जब तक प्रधानाचार्य किसी छूट को स्वीकृति न दें।"
+    },
+    {
+      "text": "Service and missions",
+      "of": "aba7626c",
+      "at": [
+        "carmel-christian:families.groups[1].rows[2].label"
+      ],
+      "t": "सेवा और मिशन"
+    },
+    {
+      "text": "To graduate, high schoolers complete “20 service hours (per year that you attend CCS)”, Impact Week each year, and a mission trip.",
+      "of": "3e791d5a",
+      "at": [
+        "carmel-christian:families.groups[1].rows[2].detail"
+      ],
+      "t": "स्नातक होने के लिए High School के छात्र “20 सेवा-घंटे (CCS में आप जितने साल पढ़ते हैं, उसके हर साल)”, हर साल Impact Week, और एक मिशन यात्रा पूरी करते हैं।"
+    },
+    {
+      "text": "Church membership",
+      "of": "94a6936a",
+      "at": [
+        "carmel-christian:families.groups[1].rows[3].label"
+      ],
+      "t": "चर्च की सदस्यता"
+    },
+    {
+      "text": "The public pages do not say whether a family must belong to or attend a church.",
+      "of": "9dfd7e64",
+      "at": [
+        "carmel-christian:families.groups[1].rows[3].detail"
+      ],
+      "t": "सार्वजनिक पेजों में यह नहीं बताया गया है कि परिवार का किसी चर्च का सदस्य होना या उसमें जाना ज़रूरी है या नहीं।"
+    },
+    {
+      "text": "Signing a statement",
+      "of": "a54c79f6",
+      "at": [
+        "carmel-christian:families.groups[1].rows[4].label"
+      ],
+      "t": "किसी वक्तव्य पर हस्ताक्षर"
+    },
+    {
+      "text": "The public pages do not say whether parents sign a statement of faith or a family agreement.",
+      "of": "10e9df84",
+      "at": [
+        "carmel-christian:families.groups[1].rows[4].detail"
+      ],
+      "t": "सार्वजनिक पेजों में यह नहीं बताया गया है कि अभिभावक किसी आस्था-वक्तव्य या पारिवारिक सहमति-पत्र पर हस्ताक्षर करते हैं या नहीं।"
+    },
+    {
+      "text": "For staff",
+      "of": "7abf615e",
+      "at": [
+        "carmel-christian:families.groups[2].name"
+      ],
+      "t": "स्टाफ़ के लिए"
+    },
+    {
+      "text": "Teachers and staff",
+      "of": "0f813aa9",
+      "at": [
+        "carmel-christian:families.groups[2].rows[0].label"
+      ],
+      "t": "शिक्षक और स्टाफ़"
+    },
+    {
+      "text": "“All faculty positions and many staff positions at Carmel Christian School require applicants to be practicing Christians and have a personal relationship with Jesus Christ.”",
+      "of": "ba2ecca4",
+      "at": [
+        "carmel-christian:families.groups[2].rows[0].detail"
+      ],
+      "t": "“Carmel Christian School में सभी शिक्षक पदों और स्टाफ़ के कई पदों के लिए यह ज़रूरी है कि आवेदक अपनी आस्था पर चलने वाले मसीही हों और यीशु मसीह के साथ उनका व्यक्तिगत संबंध हो।”"
+    },
+    {
+      "text": "Partnering with parents.",
+      "of": "aa6f64fa",
+      "at": [
+        "carmel-christian:families.note.strong"
+      ],
+      "t": "अभिभावकों के साथ साझेदारी।"
+    },
+    {
+      "text": "“Partnering with parents in the disciple-making education of their children is our primary focus.”",
+      "of": "68d84068",
+      "at": [
+        "carmel-christian:families.note.text"
+      ],
+      "t": "“अपने बच्चों की, उन्हें शिष्य बनाने वाली शिक्षा में अभिभावकों के साथ साझेदारी करना हमारा मुख्य ध्यान है।”"
+    },
+    {
+      "text": "High schoolers serve 20 hours a year, spend Impact Week each year on a mission, academic or internship project, and take a mission trip before they graduate.",
+      "of": "cb209ebc",
+      "at": [
+        "carmel-christian:service.headline"
+      ],
+      "t": "High School के छात्र हर साल 20 घंटे सेवा करते हैं, हर साल Impact Week किसी मिशन, शैक्षिक या इंटर्नशिप प्रोजेक्ट पर बिताते हैं, और स्नातक होने से पहले एक मिशन यात्रा पर जाते हैं।"
+    },
+    {
+      "text": "Class mission projects",
+      "of": "b8b40539",
+      "at": [
+        "carmel-christian:service.entries[0].title"
+      ],
+      "t": "कक्षाओं के मिशन प्रोजेक्ट"
+    },
+    {
+      "text": "“Each class participates in a mission project during the school year.” Projects include making cards, collecting donations and partnering with local schools.",
+      "of": "3e91c69a",
+      "at": [
+        "carmel-christian:service.entries[0].text"
+      ],
+      "t": "“हर कक्षा स्कूल वर्ष के दौरान एक मिशन प्रोजेक्ट में भाग लेती है।” प्रोजेक्टों में कार्ड बनाना, दान इकट्ठा करना और स्थानीय स्कूलों के साथ साझेदारी शामिल हैं।"
+    },
+    {
+      "text": "Middle school service",
+      "of": "c566b42f",
+      "at": [
+        "carmel-christian:service.entries[1].title"
+      ],
+      "t": "Middle School में सेवा"
+    },
+    {
+      "text": "The 2026–27 calendar lists Operation Christmas Child for 8th grade in December and a Sudan Interior Missions (SIM) tour for 7th grade in January. Sixth and 7th grade have service days in March.",
+      "of": "062f7209",
+      "at": [
+        "carmel-christian:service.entries[1].text"
+      ],
+      "t": "2026–27 के कैलेंडर में दिसंबर में 8वीं कक्षा के लिए Operation Christmas Child और जनवरी में 7वीं कक्षा के लिए Sudan Interior Missions (SIM) का एक दौरा सूचीबद्ध है। छठी और 7वीं कक्षा के सेवा दिवस मार्च में होते हैं।"
+    },
+    {
+      "text": "Impact Week",
+      "of": "3d82050d",
+      "at": [
+        "carmel-christian:service.entries[2].title"
+      ],
+      "t": "Impact Week"
+    },
+    {
+      "text": "Each year, high schoolers choose a “Mission Experience, Academic Experience, or Internship Experience.” Mission trips can be local, national or international.",
+      "of": "523dfdb7",
+      "at": [
+        "carmel-christian:service.entries[2].text"
+      ],
+      "t": "हर साल High School के छात्र “मिशन अनुभव, शैक्षिक अनुभव या इंटर्नशिप अनुभव” में से एक चुनते हैं। मिशन यात्राएँ स्थानीय, राष्ट्रीय या अंतरराष्ट्रीय हो सकती हैं।"
+    },
+    {
+      "text": "The tuition sheet lists Impact Week among the costs high school families may pay beyond tuition.",
+      "of": "9a3fdcfb",
+      "at": [
+        "carmel-christian:service.entries[2].muted"
+      ],
+      "t": "ट्यूशन की सूची में Impact Week उन ख़र्चों में शामिल है जो High School के परिवारों को ट्यूशन के अलावा देने पड़ सकते हैं।"
+    },
+    {
+      "text": "The Timothy Project",
+      "of": "57b7b38b",
+      "at": [
+        "carmel-christian:service.entries[3].title"
+      ],
+      "t": "The Timothy Project"
+    },
+    {
+      "text": "High schoolers mentor children in the after-school program one hour a week, Monday to Friday, 3:30–4:30 p.m. Its goal is “to encourage and train high school students to impact the next generation for Christ.”",
+      "of": "b4745c0c",
+      "at": [
+        "carmel-christian:service.entries[3].text"
+      ],
+      "t": "High School के छात्र स्कूल के बाद के कार्यक्रम में बच्चों का मार्गदर्शन करते हैं, सप्ताह में एक घंटा, सोमवार से शुक्रवार, दोपहर 3:30–4:30 p.m.। इसका लक्ष्य है “High School के छात्रों को मसीह के लिए अगली पीढ़ी पर प्रभाव डालने के लिए प्रोत्साहित और प्रशिक्षित करना।”"
+    },
+    {
+      "text": "Applications for 2026–27 are closed.",
+      "of": "c0e7335d",
+      "at": [
+        "carmel-christian:service.entries[3].muted"
+      ],
+      "t": "2026–27 के लिए आवेदन बंद हो चुके हैं।"
+    },
+    {
+      "text": "20 hours a year.",
+      "of": "256248ee",
+      "at": [
+        "carmel-christian:service.note.strong"
+      ],
+      "t": "हर साल 20 घंटे।"
+    },
+    {
+      "text": "High schoolers log their hours on a Service Hours Form for the Guidance Office. The form says mission trips “typically fulfill the annual requirement”.",
+      "of": "bce14542",
+      "at": [
+        "carmel-christian:service.note.text"
+      ],
+      "t": "High School के छात्र अपने घंटे Guidance Office के लिए एक Service Hours Form पर दर्ज करते हैं। फ़ॉर्म में लिखा है कि मिशन यात्राएँ “आम तौर पर सालाना अनिवार्यता पूरी कर देती हैं”।"
+    },
+    {
+      "text": "The people who lead spiritual life at Carmel Christian. The school directory gives a contact form for each, not an email address.",
+      "of": "7881d6af",
+      "at": [
+        "carmel-christian:staff.headline"
+      ],
+      "t": "वे लोग जो Carmel Christian में आध्यात्मिक जीवन की अगुवाई करते हैं। स्कूल की डायरेक्टरी हर एक के लिए एक संपर्क फ़ॉर्म देती है, ईमेल पता नहीं।"
+    },
+    {
+      "text": "Executive Director of Spiritual Life",
+      "of": "43b214f1",
+      "at": [
+        "carmel-christian:staff.people[0].role"
+      ],
+      "t": "आध्यात्मिक जीवन के कार्यकारी निदेशक"
+    },
+    {
+      "text": "Administrative Assistant for Spiritual Life",
+      "of": "f89457d9",
+      "at": [
+        "carmel-christian:staff.people[1].role"
+      ],
+      "t": "आध्यात्मिक जीवन के प्रशासनिक सहायक"
+    },
+    {
+      "text": "Bible Teacher, Middle School",
+      "of": "fee36d2a",
+      "at": [
+        "carmel-christian:staff.people[2].role",
+        "carmel-christian:staff.people[3].role"
+      ],
+      "t": "बाइबल शिक्षक, Middle School"
+    },
+    {
+      "text": "Bible Teacher, High School",
+      "of": "c98cc87d",
+      "at": [
+        "carmel-christian:staff.people[4].role",
+        "carmel-christian:staff.people[5].role",
+        "carmel-christian:staff.people[6].role",
+        "carmel-christian:staff.people[7].role"
+      ],
+      "t": "बाइबल शिक्षक, High School"
+    },
+    {
+      "text": "IMPACT Assistant, High School",
+      "of": "217d0071",
+      "at": [
+        "carmel-christian:staff.people[8].role"
+      ],
+      "t": "IMPACT सहायक, High School"
+    },
+    {
+      "text": "What teachers do:",
+      "of": "60cd799b",
+      "at": [
+        "carmel-christian:staff.note.strong"
+      ],
+      "t": "शिक्षक क्या करते हैं:"
+    },
+    {
+      "text": "“We pray for and with our students, creating opportunities for them to confess Christ as their Savior and serve Him as their Lord.”",
+      "of": "dbc98fa7",
+      "at": [
+        "carmel-christian:staff.note.muted"
+      ],
+      "t": "“हम अपने छात्रों के लिए और उनके साथ प्रार्थना करते हैं, और उनके लिए ऐसे अवसर बनाते हैं कि वे मसीह को अपने उद्धारकर्ता के रूप में स्वीकार करें और अपने प्रभु के रूप में उसकी सेवा करें।”"
+    },
+    {
+      "text": "Prayer groups for parents and grandparents meet through the year, from twice-weekly prayer for dads to a parent prayer ministry.",
+      "of": "590e44bc",
+      "at": [
+        "carmel-christian:parents.headline"
+      ],
+      "t": "अभिभावकों और दादा-दादी/नाना-नानी के लिए प्रार्थना समूह साल भर मिलते हैं, पिताओं की सप्ताह में दो बार की प्रार्थना से लेकर अभिभावकों की एक प्रार्थना सेवकाई तक।"
+    },
+    {
+      "text": "CCS Prayer Ministry",
+      "of": "b90696b8",
+      "at": [
+        "carmel-christian:parents.entries[0].title"
+      ],
+      "t": "CCS Prayer Ministry"
+    },
+    {
+      "text": "“Parents gather monthly to pray for our students, families, faculty, staff & school.” Grandparents are welcome too.",
+      "of": "2aeb700e",
+      "at": [
+        "carmel-christian:parents.entries[0].text"
+      ],
+      "t": "“अभिभावक हर महीने हमारे छात्रों, परिवारों, शिक्षकों, स्टाफ़ और स्कूल के लिए प्रार्थना करने के लिए इकट्ठा होते हैं।” दादा-दादी/नाना-नानी का भी स्वागत है।"
+    },
+    {
+      "text": "The 2026–27 calendar lists its meetings on Friday mornings at 8:30 in the Carmel Room.",
+      "of": "a0987447",
+      "at": [
+        "carmel-christian:parents.entries[0].muted"
+      ],
+      "t": "2026–27 के कैलेंडर में इसकी सभाएँ शुक्रवार सुबह 8:30 बजे Carmel Room में सूचीबद्ध हैं।"
+    },
+    {
+      "text": "Dads for Carmel",
+      "of": "9d5b9d90",
+      "at": [
+        "carmel-christian:parents.entries[1].title"
+      ],
+      "t": "Dads for Carmel"
+    },
+    {
+      "text": "A prayer gathering on Tuesdays and Fridays, 7:15–8:15 a.m., in the Prayer Room.",
+      "of": "a7000be0",
+      "at": [
+        "carmel-christian:parents.entries[1].text"
+      ],
+      "t": "मंगलवार और शुक्रवार को, सुबह 7:15–8:15 a.m., Prayer Room में एक प्रार्थना सभा।"
+    },
+    {
+      "text": "HS Mom’s Prayer",
+      "of": "7cb1597a",
+      "at": [
+        "carmel-christian:parents.entries[2].title"
+      ],
+      "t": "HS Mom’s Prayer"
+    },
+    {
+      "text": "Thursdays, 8:30–8:50 a.m., online most weeks.",
+      "of": "720b93dc",
+      "at": [
+        "carmel-christian:parents.entries[2].text"
+      ],
+      "t": "हर गुरुवार, सुबह 8:30–8:50 a.m., ज़्यादातर सप्ताह ऑनलाइन।"
+    },
+    {
+      "text": "ES Parent Book Study",
+      "of": "b51c60d1",
+      "at": [
+        "carmel-christian:parents.entries[3].title"
+      ],
+      "t": "ES Parent Book Study"
+    },
+    {
+      "text": "The 2026–27 calendar lists it on Monday mornings in the Carmel Room in January and February.",
+      "of": "adbb0fe5",
+      "at": [
+        "carmel-christian:parents.entries[3].text"
+      ],
+      "t": "2026–27 के कैलेंडर में यह जनवरी और फ़रवरी में सोमवार की सुबह Carmel Room में सूचीबद्ध है।"
+    },
+    {
+      "text": "Grandparent prayer",
+      "of": "fb333e6c",
+      "at": [
+        "carmel-christian:parents.entries[4].title"
+      ],
+      "t": "दादा-दादी/नाना-नानी की प्रार्थना"
+    },
+    {
+      "text": "Grandparent Prayer Walks in August and June, and Grandparent Prayer Gatherings in October, January and April.",
+      "of": "496b080d",
+      "at": [
+        "carmel-christian:parents.entries[4].text"
+      ],
+      "t": "अगस्त और जून में दादा-दादी/नाना-नानी की प्रार्थना-यात्राएँ (Grandparent Prayer Walks), और अक्टूबर, जनवरी और अप्रैल में दादा-दादी/नाना-नानी की प्रार्थना सभाएँ (Grandparent Prayer Gatherings)।"
+    },
+    {
+      "text": "Alumni parents",
+      "of": "2ab4512e",
+      "at": [
+        "carmel-christian:parents.entries[5].title"
+      ],
+      "t": "पूर्व-छात्रों के अभिभावक"
+    },
+    {
+      "text": "An annual Alumni Parent Prayer Gathering and Pack N’ Pray.",
+      "of": "cd37c22e",
+      "at": [
+        "carmel-christian:parents.entries[5].text"
+      ],
+      "t": "पूर्व-छात्रों के अभिभावकों की एक सालाना प्रार्थना सभा (Alumni Parent Prayer Gathering) और Pack N’ Pray।"
+    },
+    {
+      "text": "Parent University",
+      "of": "f77c1a2b",
+      "at": [
+        "carmel-christian:parents.entries[6].title"
+      ],
+      "t": "Parent University"
+    },
+    {
+      "text": "The school lists Parent University: “Resources for parents to grow spiritually and to enhance parenting skills”.",
+      "of": "11c75e6b",
+      "at": [
+        "carmel-christian:parents.entries[6].text"
+      ],
+      "t": "स्कूल Parent University को सूचीबद्ध करता है: “अभिभावकों के लिए आध्यात्मिक रूप से बढ़ने और पालन-पोषण के कौशल बेहतर करने के संसाधन”।"
+    },
+    {
+      "text": "It does not publish what is offered.",
+      "of": "4e8d5118",
+      "at": [
+        "carmel-christian:parents.entries[6].muted"
+      ],
+      "t": "यह प्रकाशित नहीं करता कि इसमें क्या-क्या मिलता है।"
+    },
+    {
+      "text": "Is chapel attendance required, and is there a chapel uniform?",
+      "of": "563229c6",
+      "at": [
+        "carmel-christian:ask.questions[0]"
+      ],
+      "t": "क्या चैपल में उपस्थिति अनिवार्य है, और क्या चैपल के लिए कोई यूनिफ़ॉर्म है?"
+    },
+    {
+      "text": "Must one parent or both be professing Christians?",
+      "of": "bd2b5562",
+      "at": [
+        "carmel-christian:ask.questions[1]"
+      ],
+      "t": "क्या एक अभिभावक का मसीही आस्था को मानने वाला होना ज़रूरी है, या दोनों का?"
+    },
+    {
+      "text": "Which pastors may write the pastor’s recommendation, and what does it ask?",
+      "of": "e3b6c0a4",
+      "at": [
+        "carmel-christian:ask.questions[2]"
+      ],
+      "t": "पादरी की सिफ़ारिश कौन-से पादरी लिख सकते हैं, और उसमें क्या पूछा जाता है?"
+    },
+    {
+      "text": "Must a student profess faith, and what does the 6th–12th grade student interview cover?",
+      "of": "e2f573c0",
+      "at": [
+        "carmel-christian:ask.questions[3]"
+      ],
+      "t": "क्या छात्र को अपनी आस्था स्वीकार करनी होती है, और 6वीं–12वीं कक्षा के छात्र के इंटरव्यू में क्या शामिल होता है?"
+    },
+    {
+      "text": "Do parents sign a statement of faith or a family agreement, and must families belong to a church?",
+      "of": "41f68e80",
+      "at": [
+        "carmel-christian:ask.questions[4]"
+      ],
+      "t": "क्या अभिभावक किसी आस्था-वक्तव्य या पारिवारिक सहमति-पत्र पर हस्ताक्षर करते हैं, और क्या परिवारों का किसी चर्च का सदस्य होना ज़रूरी है?"
+    },
+    {
+      "text": "How many credits does each high school Bible course carry, and what does a student who joins in 10th–12th grade take?",
+      "of": "6e71f504",
+      "at": [
+        "carmel-christian:ask.questions[5]"
+      ],
+      "t": "High School में बाइबल के हर कोर्स के कितने क्रेडिट होते हैं, और 10वीं–12वीं कक्षा में दाख़िल होने वाला छात्र कौन-से कोर्स लेता है?"
+    },
+    {
+      "text": "Is Windy Gap included in tuition, and who leads it?",
+      "of": "f8970459",
+      "at": [
+        "carmel-christian:ask.questions[7]"
+      ],
+      "t": "क्या Windy Gap ट्यूशन में शामिल है, और इसकी अगुवाई कौन करता है?"
+    },
+    {
+      "text": "Is Imago Dei Week this year’s Connexion Week? The school’s pages name both.",
+      "of": "4e03cf14",
+      "at": [
+        "carmel-christian:ask.questions[8]"
+      ],
+      "t": "क्या Imago Dei Week ही इस साल का Connexion Week है? स्कूल के पेजों में दोनों के नाम हैं।"
+    },
+    {
+      "text": "When is Impact Week in 2026–27, and where do its mission trips go?",
+      "of": "0c5db774",
+      "at": [
+        "carmel-christian:ask.questions[9]"
+      ],
+      "t": "2026–27 में Impact Week कब है, और इसकी मिशन यात्राएँ कहाँ जाती हैं?"
+    },
+    {
+      "text": "Is Christian Leadership for 6th–7th grade or 7th–8th? The school’s pages give both.",
+      "of": "3823f5a8",
+      "at": [
+        "carmel-christian:ask.questions[10]"
+      ],
+      "t": "Christian Leadership 6वीं–7वीं कक्षा के लिए है या 7वीं–8वीं के लिए? स्कूल के पेजों में दोनों बातें दी गई हैं।"
+    },
+    {
+      "text": "What does Parent University offer?",
+      "of": "005fc763",
+      "at": [
+        "carmel-christian:ask.questions[11]"
+      ],
+      "t": "Parent University में क्या मिलता है?"
+    },
+    {
+      "text": "What does the Executive Director of Spiritual Life lead?",
+      "of": "b840103a",
+      "at": [
+        "carmel-christian:ask.questions[12]"
+      ],
+      "t": "आध्यात्मिक जीवन के कार्यकारी निदेशक किन कामों की अगुवाई करते हैं?"
+    },
+    {
+      "text": "How many members sit on the school board? The board page says twelve and lists thirteen names.",
+      "of": "9f9cfa7a",
+      "at": [
+        "carmel-christian:ask.questions[13]"
+      ],
+      "t": "स्कूल बोर्ड में कितने सदस्य हैं? बोर्ड का पेज बारह कहता है, पर तेरह नाम सूचीबद्ध करता है।"
+    },
+    {
+      "text": "November 28, 2026",
+      "of": "a63657ad",
+      "at": [
+        "carmel-christian:ask.asOf"
+      ],
+      "t": "28 नवंबर 2026"
+    },
+    {
       "text": "Hickory Grove Christian School is “a ministry of Hickory Grove Baptist Church”. The church started it in 1995. Students take Bible as a core class every year, and the church’s pastors teach in chapel.",
       "of": "4b2d51ae",
       "at": [
@@ -3028,14 +4680,6 @@
       "t": "“Kindergarten से 12वीं कक्षा तक”"
     },
     {
-      "text": "Bible credits to graduate",
-      "of": "0462af41",
-      "at": [
-        "hickory-grove-christian:stats[2].label"
-      ],
-      "t": "स्नातक होने के लिए बाइबल के क्रेडिट"
-    },
-    {
       "text": "one Bible course each year of high school, of 27 credits in all",
       "of": "eb9a213b",
       "at": [
@@ -3066,14 +4710,6 @@
         "hickory-grove-christian:chapel.headline"
       ],
       "t": "चैपल साल में दस बार होता है, ज़्यादातर गुरुवार की सुबह। पहले Elementary School के छात्र आराधना करते हैं, फिर Middle और High School के। Hickory Grove Baptist Church के पादरी शिक्षा देते हैं, और छात्र संगीत की अगुवाई में मदद करते हैं।"
-    },
-    {
-      "text": "Elementary chapel",
-      "of": "ae9892da",
-      "at": [
-        "hickory-grove-christian:chapel.entries[0].title"
-      ],
-      "t": "Elementary School चैपल"
     },
     {
       "text": "At 8:00 AM on chapel mornings. The 2026–27 series “follows men and women of the Bible who took a stand for God.”",
@@ -3244,22 +4880,6 @@
       "t": "Elementary School के छात्र “हर सप्ताह लगभग एक बाइबल पद याद करते हैं।”"
     },
     {
-      "text": "Elementary School",
-      "of": "444c2b2d",
-      "at": [
-        "hickory-grove-christian:classes.groups[0].name"
-      ],
-      "t": "Elementary School"
-    },
-    {
-      "text": "Bible every day",
-      "of": "9d765c6c",
-      "at": [
-        "hickory-grove-christian:classes.groups[0].tally"
-      ],
-      "t": "हर दिन बाइबल"
-    },
-    {
       "text": "Kindergarten–Grade 5",
       "of": "edc71672",
       "at": [
@@ -3362,14 +4982,6 @@
         "hickory-grove-christian:classes.groups[1].rows[3].detail"
       ],
       "t": "इन कोर्सों में Becoming a Young Man of God और Becoming a Young Woman of God (कक्षा 7–8), Student on Mission, और 8वीं कक्षा के चुने हुए छात्रों के लिए Christian Leadership शामिल हैं।"
-    },
-    {
-      "text": "4 Bible credits to graduate",
-      "of": "f3ba47fd",
-      "at": [
-        "hickory-grove-christian:classes.groups[2].tally"
-      ],
-      "t": "स्नातक होने के लिए बाइबल के 4 क्रेडिट"
     },
     {
       "text": "College prep or honors. Students “survey the entire Bible through broad themes”.",
@@ -3514,14 +5126,6 @@
         "hickory-grove-christian:groups.entries[2].text"
       ],
       "t": "चर्च के “छात्र शिष्यता पादरी कैंपस पर रहते हैं और छात्रों से आमने-सामने बातचीत के लिए उपलब्ध हैं।”"
-    },
-    {
-      "text": "Christian Leadership",
-      "of": "7dddde73",
-      "at": [
-        "hickory-grove-christian:groups.entries[3].title"
-      ],
-      "t": "Christian Leadership"
     },
     {
       "text": "A course for selected 8th graders, who “will be expected to commit to serving as campus leaders throughout the entire school year.”",

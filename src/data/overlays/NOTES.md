@@ -3500,3 +3500,78 @@ a gloss). "three-legged stool" is literal everywhere; fa keeps the idiom *چها
 imperatives in fa and hi, to match how Charlotte Christian's core values read. "1 Peter" keeps
 its digit in every locale (fa *رسالهٔ 1 پطرس*, where *اول پطرس* is the usual form). ar renders
 "Chaplain" *قسّيس/ة*; check it beside *راعي*.
+
+## Faith & Spiritual Life — Carmel Christian (`cmfaithlife`) — Phase 2, 2026-11-28
+
+The area's fourth school, and the first with an eleventh card, **Sponsoring Church**. Added
+with `i18n_splice_work.mjs`, never a re-extract: 523 units kept, 196 added, 0 dropped in all
+nine locales. One translator per locale wrote a stamp→translation map in the scratchpad,
+applied centrally by stamp and asserted against `main`: 196 filled, 0 other `t` changed,
+0 empty. The eleven belief articles are translated whole, one unit each, and the `…` in
+`articles[4]` and `articles[8]` stays mid-article in every locale.
+
+Also in this pass, each re-translated from that locale's old rendering:
+- **Student Clubs**, 2 units (`service.footnote` and the `not-a-club` flag): only the group's
+  name changed, to `CCS Prayer Ministry`. Splice: 2 dropped, 2 added per locale.
+- **Financial Aid**, 1 unit (Carmel's "A related entity" box): only the last two sentences
+  changed, to say the Give page routes gifts through the Foundation. Splice: 1 dropped,
+  1 added per locale. Every figure and `**` span is unchanged.
+- **Course Offerings**: Carmel's new tag paths joined existing units. Splice: 0 and 0.
+- **Chrome:** `cards.faith-spiritual-life.church` and `faith.churchName` (`{{church}}.`) are in
+  all ten catalogs. `churchName` ends in `।` in `bn` and `hi`, as `faith.mission` does.
+
+**The card title per locale:** es *Iglesia patrocinadora*, bn *পৃষ্ঠপোষক গির্জা*, ht *Legliz ki
+patwone lekòl la*, te *ప్రాయోజక చర్చి*, fr *Église de tutelle*, fa *کلیسای حامی*, it *La chiesa
+promotrice*, hi *प्रायोजक चर्च*, ar *الكنيسة الراعية للمدرسة*. In ar the shorter *الكنيسة الراعية*
+was set aside because *راعي* is also "pastor" in this area, so it could read "the pastoring
+church".
+
+**Kept Latin in every locale:** Carmel Baptist Church, Baptist Faith and Message, Carmel
+Educational Foundation (CEF), Windy Gap, Young Life, SC Auditorium, Worship Center, Carmel
+Room, Prayer Room, S202, See You at the Pole, Imago Dei Week, Connexion Week, House, Crew,
+ABLE, the Ignite band names, Impact Week, The Timothy Project, Operation Christmas Child,
+Sudan Interior Missions (SIM), CCS Prayer Ministry, Dads for Carmel, HS Mom’s Prayer, ES
+Parent Book Study, Parent University, Pack N’ Pray, “A Carmel Christmas”, the course names
+(including `Sixth`/`Seventh`/`Eighth Grade Bible`), Bible references and staff names. 21
+units are identical to English in every locale, all of them these names.
+
+**One RTL fix, fa only.** The Sponsoring Church card opens with the church's name in bold
+and a period, then the school's quoted tie to it. In fa the quote began with Latin
+(«Carmel Christian School…), so the period, the `«` and the quote's first words joined
+the bold name in one left-to-right run, and the opening guillemet was drawn inside it. The
+quote now opens with a Persian word, «مدرسهٔ Carmel Christian School…», as ar's already
+did (*«تلتزم Carmel…*). Measured in Chrome after the fix: in fa and ar the period and `«`
+sit left of the bold name. **Watch for this shape on any card that puts a Latin name in
+bold before a quote that also starts with Latin.**
+
+**Checks:** `check:runtime`, `check:live`, `check:chrome`, `check:dates`, `check:moneytext`
+(all in the build), `check:fr`, `check:bidi`, `check:fa`, `check:hi`, and `check:sepdrift`
+and `check_figures.py` per locale all pass. `check:digits` compared 1,791 new units and
+flagged 0. `i18n:leaks` finds nothing new in the area: its only hits are the three keeps
+recorded above (es “Israel”, it's two Windy Gap titles).
+
+**Browser (real Chrome, headless, every card open):** es, fa and hi at 1280, fa, ar and es
+at 390. Eleven cards in registry order with the new title translated, eleven articles, no
+English sentence from Carmel's units left on the page (the same probe finds 130 on the
+English page), page overflow 0. In fa and ar, 50 ranges per page, 0 drawn reversed by
+glyph position. `audit:daterender` (all nine) and `audit:moneyrender` (es, fr), full sweep,
+both clean.
+
+**Soft spots for a native reviewer:**
+- **Grade ranges like `K–1st`:** each locale has its own form. es *K–1.º*, it *K–1ª*,
+  hi *K–1ली*, ht *K–1ye ane*, fr *Kindergarten–1re année*, bn *কিন্ডারগার্টেন–গ্রেড 1*.
+- **"Sixth and 7th grade"** mirrors the English mix of a word and a digit: it *La sesta
+  classe e la classe 7*, ar *الصف السادس والصف 7*, bn *ষষ্ঠ শ্রেণি ও গ্রেড 7*.
+- **ABLE:** the acronym is kept, and each locale translates the three phrases with the
+  English beside them so the letters still map. In ar the letters do not map.
+- **The five graduate outcomes:** adjectives, as in English and Hickory Grove, not Covenant
+  Day's imperatives. "Relational" is the weakest everywhere: fr *Tournés vers les autres*,
+  ar *علائقيّون*, bn *সম্পর্কমুখী*.
+- **Wording no earlier card used:**
+  - "position papers": es *documentos de posición*, fr *prises de position*,
+    fa *بیانیه‌های موضعی*, ar *أوراق المواقف*.
+  - "Elder Liaison": glossed, with the English kept in parentheses.
+  - "Guidance Office": translated in most locales. bn keeps it Latin with a gloss, hi keeps
+    it Latin, and te translates it with the English in parentheses.
+- **One typo in the source:** `articles[2]` says "He and is now exalted". Every locale
+  translated the meaning; the English quote is printed as the school published it.

@@ -317,7 +317,8 @@
       "of": "68541d89",
       "at": [
         "charlotte-christian:classes.groups[0].rows[1].label",
-        "covenant-day:classes.groups[0].rows[1].label"
+        "covenant-day:classes.groups[0].rows[1].label",
+        "carmel-christian:classes.groups[0].rows[0].label"
       ],
       "t": "Kindergarten"
     },
@@ -334,7 +335,8 @@
       "of": "20673dd7",
       "at": [
         "charlotte-christian:classes.groups[0].rows[2].label",
-        "covenant-day:classes.groups[0].rows[2].label"
+        "covenant-day:classes.groups[0].rows[2].label",
+        "carmel-christian:classes.groups[0].rows[1].label"
       ],
       "t": "Classe 1"
     },
@@ -351,7 +353,8 @@
       "of": "21673f6a",
       "at": [
         "charlotte-christian:classes.groups[0].rows[3].label",
-        "covenant-day:classes.groups[0].rows[3].label"
+        "covenant-day:classes.groups[0].rows[3].label",
+        "carmel-christian:classes.groups[0].rows[2].label"
       ],
       "t": "Classe 2"
     },
@@ -368,7 +371,8 @@
       "of": "226740fd",
       "at": [
         "charlotte-christian:classes.groups[0].rows[4].label",
-        "covenant-day:classes.groups[0].rows[4].label"
+        "covenant-day:classes.groups[0].rows[4].label",
+        "carmel-christian:classes.groups[0].rows[3].label"
       ],
       "t": "Classe 3"
     },
@@ -385,7 +389,8 @@
       "of": "1b6735f8",
       "at": [
         "charlotte-christian:classes.groups[0].rows[5].label",
-        "covenant-day:classes.groups[0].rows[5].label"
+        "covenant-day:classes.groups[0].rows[5].label",
+        "carmel-christian:classes.groups[0].rows[4].label"
       ],
       "t": "Classe 4"
     },
@@ -403,6 +408,7 @@
       "at": [
         "charlotte-christian:classes.groups[1].name",
         "covenant-day:classes.groups[1].name",
+        "carmel-christian:classes.groups[1].name",
         "hickory-grove-christian:classes.groups[1].name"
       ],
       "t": "Middle School"
@@ -953,6 +959,7 @@
       "at": [
         "charlotte-christian:families.headline",
         "covenant-day:families.headline",
+        "carmel-christian:families.headline",
         "hickory-grove-christian:families.headline"
       ],
       "t": "Che cosa dicono le pagine pubbliche della scuola sulla fede quando si fa domanda e una volta iscritti, e che cosa non dicono."
@@ -963,6 +970,7 @@
       "at": [
         "charlotte-christian:families.groups[0].name",
         "covenant-day:families.groups[0].name",
+        "carmel-christian:families.groups[0].name",
         "hickory-grove-christian:families.groups[0].name"
       ],
       "t": "Quando si fa domanda"
@@ -1081,6 +1089,7 @@
       "at": [
         "charlotte-christian:families.groups[1].rows[1].label",
         "covenant-day:families.groups[1].rows[0].label",
+        "carmel-christian:families.groups[1].rows[0].label",
         "hickory-grove-christian:families.groups[1].rows[0].label"
       ],
       "t": "Corso di Bibbia"
@@ -1147,6 +1156,7 @@
       "at": [
         "charlotte-christian:families.groups[1].rows[5].label",
         "covenant-day:families.groups[1].rows[2].label",
+        "carmel-christian:families.groups[1].rows[5].label",
         "hickory-grove-christian:families.groups[1].rows[3].label"
       ],
       "t": "Partecipazione alle funzioni"
@@ -1157,6 +1167,7 @@
       "at": [
         "charlotte-christian:families.groups[1].rows[5].detail",
         "covenant-day:families.groups[1].rows[2].detail",
+        "carmel-christian:families.groups[1].rows[5].detail",
         "hickory-grove-christian:families.groups[1].rows[3].detail"
       ],
       "t": "Le pagine pubbliche non dicono se la funzione religiosa sia obbligatoria."
@@ -1617,7 +1628,8 @@
       "text": "a Bible class in every grade",
       "of": "492b06d5",
       "at": [
-        "covenant-day:stats[0].label"
+        "covenant-day:stats[0].label",
+        "carmel-christian:stats[0].label"
       ],
       "t": "un corso di Bibbia in ogni classe"
     },
@@ -1665,7 +1677,8 @@
       "text": "discount for church members",
       "of": "7a38fc6f",
       "at": [
-        "covenant-day:stats[3].label"
+        "covenant-day:stats[3].label",
+        "carmel-christian:stats[3].label"
       ],
       "t": "sconto per i membri della chiesa"
     },
@@ -1713,7 +1726,8 @@
       "text": "Middle school chapel",
       "of": "c0cec2b7",
       "at": [
-        "covenant-day:chapel.entries[1].title"
+        "covenant-day:chapel.entries[1].title",
+        "carmel-christian:chapel.entries[1].title"
       ],
       "t": "Funzione della middle school"
     },
@@ -1826,7 +1840,8 @@
       "of": "374a99f3",
       "at": [
         "covenant-day:classes.groups[0].tally",
-        "covenant-day:classes.groups[1].tally"
+        "covenant-day:classes.groups[1].tally",
+        "carmel-christian:classes.groups[1].tally"
       ],
       "t": "Bibbia ogni anno"
     },
@@ -1882,7 +1897,8 @@
       "text": "Grade 5",
       "of": "1c67378b",
       "at": [
-        "covenant-day:classes.groups[0].rows[6].label"
+        "covenant-day:classes.groups[0].rows[6].label",
+        "carmel-christian:classes.groups[0].rows[5].label"
       ],
       "t": "Classe 5"
     },
@@ -1947,6 +1963,7 @@
       "of": "8ab05d33",
       "at": [
         "covenant-day:classes.groups[2].name",
+        "carmel-christian:classes.groups[2].name",
         "hickory-grove-christian:classes.groups[2].name"
       ],
       "t": "High School"
@@ -1997,7 +2014,8 @@
       "text": "A Bible course every year.",
       "of": "f258adb9",
       "at": [
-        "covenant-day:classes.note.strong"
+        "covenant-day:classes.note.strong",
+        "carmel-christian:classes.note.strong"
       ],
       "t": "Un corso di Bibbia ogni anno."
     },
@@ -2029,7 +2047,8 @@
       "text": "High school: Windy Gap",
       "of": "763421ce",
       "at": [
-        "covenant-day:retreats.cells[0].title"
+        "covenant-day:retreats.cells[0].title",
+        "carmel-christian:retreats.cells[0].title"
       ],
       "t": "High school: Windy Gap"
     },
@@ -2045,7 +2064,8 @@
       "text": "Middle school: Windy Gap",
       "of": "c710963f",
       "at": [
-        "covenant-day:retreats.cells[1].title"
+        "covenant-day:retreats.cells[1].title",
+        "carmel-christian:retreats.cells[1].title"
       ],
       "t": "Middle school: Windy Gap"
     },
@@ -2389,7 +2409,8 @@
       "text": "Pastor’s recommendation",
       "of": "b1d5c047",
       "at": [
-        "covenant-day:families.groups[0].rows[2].label"
+        "covenant-day:families.groups[0].rows[2].label",
+        "carmel-christian:families.groups[0].rows[2].label"
       ],
       "t": "Referenza di un pastore"
     },
@@ -2421,7 +2442,8 @@
       "text": "The student’s own faith",
       "of": "7203be33",
       "at": [
-        "covenant-day:families.groups[0].rows[4].label"
+        "covenant-day:families.groups[0].rows[4].label",
+        "carmel-christian:families.groups[0].rows[5].label"
       ],
       "t": "La fede personale dello studente"
     },
@@ -2453,7 +2475,8 @@
       "text": "Once you enroll",
       "of": "f37bf47d",
       "at": [
-        "covenant-day:families.groups[1].name"
+        "covenant-day:families.groups[1].name",
+        "carmel-christian:families.groups[1].name"
       ],
       "t": "Una volta iscritti"
     },
@@ -2775,7 +2798,8 @@
       "text": "Head of School",
       "of": "43515cb8",
       "at": [
-        "covenant-day:staff.people[9].role"
+        "covenant-day:staff.people[9].role",
+        "carmel-christian:staff.people[9].role"
       ],
       "t": "Head of School (dirigente della scuola)"
     },
@@ -2871,7 +2895,8 @@
       "text": "Questions the school’s public pages leave open, to bring to a tour or an interview.",
       "of": "0a5de2b7",
       "at": [
-        "covenant-day:ask.headline"
+        "covenant-day:ask.headline",
+        "carmel-christian:ask.headline"
       ],
       "t": "Domande che le pagine pubbliche della scuola lasciano aperte, da portare a una visita o a un colloquio."
     },
@@ -2927,7 +2952,8 @@
       "text": "Which Bible translation do classes use?",
       "of": "5b85035c",
       "at": [
-        "covenant-day:ask.questions[6]"
+        "covenant-day:ask.questions[6]",
+        "carmel-christian:ask.questions[6]"
       ],
       "t": "Quale traduzione della Bibbia usano le lezioni?"
     },
@@ -2980,6 +3006,1632 @@
       "t": "27 novembre 2026"
     },
     {
+      "text": "Carmel Christian School is “a ministry of Carmel Baptist Church”. Its statement of faith is the Baptist Faith and Message, with the church’s own position papers. Students take Bible in every grade, and chapel meets every week.",
+      "of": "e2d7e863",
+      "at": [
+        "carmel-christian:lead.strong"
+      ],
+      "t": "La Carmel Christian School è “un ministero della Carmel Baptist Church”. La sua dichiarazione di fede è la Baptist Faith and Message, insieme ai documenti di posizione della chiesa stessa. Gli studenti seguono la Bibbia in ogni classe, e la funzione religiosa (chapel) si tiene ogni settimana."
+    },
+    {
+      "text": "Parents are interviewed about their faith. The school says “Carmel serves families who are Christ-followers.”",
+      "of": "67ae68f0",
+      "at": [
+        "carmel-christian:lead.muted"
+      ],
+      "t": "I genitori fanno un colloquio sulla propria fede. La scuola dice: “Carmel serve famiglie che sono seguaci di Cristo.”"
+    },
+    {
+      "text": "daily in elementary, a course each year in high school",
+      "of": "0a899782",
+      "at": [
+        "carmel-christian:stats[0].note"
+      ],
+      "t": "ogni giorno alle elementari, un corso ogni anno alla high school"
+    },
+    {
+      "text": "Bible credits to graduate",
+      "of": "0462af41",
+      "at": [
+        "carmel-christian:stats[1].label",
+        "hickory-grove-christian:stats[2].label"
+      ],
+      "t": "crediti di Bibbia per diplomarsi"
+    },
+    {
+      "text": "of 27 credits in all, one course each year",
+      "of": "0ddc1da8",
+      "at": [
+        "carmel-christian:stats[1].note"
+      ],
+      "t": "su 27 crediti in tutto, un corso ogni anno"
+    },
+    {
+      "text": "service hours a year",
+      "of": "61532191",
+      "at": [
+        "carmel-christian:stats[2].label"
+      ],
+      "t": "ore di servizio all’anno"
+    },
+    {
+      "text": "in high school, plus Impact Week every year",
+      "of": "89a56e70",
+      "at": [
+        "carmel-christian:stats[2].note"
+      ],
+      "t": "alla high school, più l’Impact Week ogni anno"
+    },
+    {
+      "text": "per child, for members of Carmel Baptist Church",
+      "of": "2b8d1275",
+      "at": [
+        "carmel-christian:stats[3].note"
+      ],
+      "t": "per figlio, per i membri della Carmel Baptist Church"
+    },
+    {
+      "text": "Chapel meets every week: elementary on Wednesdays, middle and high school on Thursdays. Student praise bands lead the worship.",
+      "of": "085f936d",
+      "at": [
+        "carmel-christian:chapel.headline"
+      ],
+      "t": "La funzione religiosa si tiene ogni settimana: le elementari il mercoledì, la middle school e la high school il giovedì. Gruppi di lode formati da studenti guidano il momento di lode."
+    },
+    {
+      "text": "Elementary chapel",
+      "of": "ae9892da",
+      "at": [
+        "carmel-christian:chapel.entries[0].title",
+        "hickory-grove-christian:chapel.entries[0].title"
+      ],
+      "t": "Funzione delle elementari"
+    },
+    {
+      "text": "Wednesday mornings in the SC Auditorium, in three groups: K–1st at 8:30, 2nd–3rd at 9:05 and 4th–5th at 9:55.",
+      "of": "3fb7320a",
+      "at": [
+        "carmel-christian:chapel.entries[0].text"
+      ],
+      "t": "Il mercoledì mattina nel SC Auditorium, in tre gruppi: classi K–1ª alle 8:30, 2ª–3ª alle 9:05 e 4ª–5ª alle 9:55."
+    },
+    {
+      "text": "Chapel has worship, teaching and “follow-up small group discussion”. The school says “Parents are always welcome to join us each week.”",
+      "of": "2b24dea0",
+      "at": [
+        "carmel-christian:chapel.entries[0].muted"
+      ],
+      "t": "La funzione comprende lode, insegnamento e una “discussione successiva in piccoli gruppi”. La scuola dice: “I genitori sono sempre i benvenuti a unirsi a noi ogni settimana.”"
+    },
+    {
+      "text": "Thursdays, 9:00–9:45 a.m., in the SC Auditorium. The school calls it “a time of worship and relevant, age-appropriate teaching from God’s Word.”",
+      "of": "9d959ba0",
+      "at": [
+        "carmel-christian:chapel.entries[1].text"
+      ],
+      "t": "Il giovedì, 9:00–9:45 a.m., nel SC Auditorium. La scuola la definisce “un momento di lode e di insegnamento della Parola di Dio, pertinente e adatto all’età.”"
+    },
+    {
+      "text": "High school chapel",
+      "of": "5ca2d7f2",
+      "at": [
+        "carmel-christian:chapel.entries[2].title"
+      ],
+      "t": "Funzione della high school"
+    },
+    {
+      "text": "Thursdays, 10:45–11:30 a.m., in the SC Auditorium. Students worship together and hear “the gospel of God’s grace”.",
+      "of": "54f5eb8d",
+      "at": [
+        "carmel-christian:chapel.entries[2].text"
+      ],
+      "t": "Il giovedì, 10:45–11:30 a.m., nel SC Auditorium. Gli studenti partecipano insieme alla lode e ascoltano “il Vangelo della grazia di Dio”."
+    },
+    {
+      "text": "A student-led praise band leads the worship.",
+      "of": "b709fcc0",
+      "at": [
+        "carmel-christian:chapel.entries[2].muted"
+      ],
+      "t": "Un gruppo di lode guidato da studenti conduce il momento di lode."
+    },
+    {
+      "text": "Ignite praise bands",
+      "of": "38a144a5",
+      "at": [
+        "carmel-christian:chapel.entries[3].title"
+      ],
+      "t": "Gruppi di lode Ignite"
+    },
+    {
+      "text": "Worship band students “have opportunities to lead worship during school chapels”. The middle school Ignite Praise Band (grades 7–8, by audition) and the high school Ignite Band lead worship for their peers.",
+      "of": "039aef7b",
+      "at": [
+        "carmel-christian:chapel.entries[3].text"
+      ],
+      "t": "Gli studenti dei gruppi di lode “hanno l’opportunità di guidare la lode durante le funzioni della scuola”. L’Ignite Praise Band della middle school (classi 7–8, con audizione) e l’Ignite Band della high school guidano la lode per i loro compagni."
+    },
+    {
+      "text": "Sixth graders can take Ignite the Sound, which teaches “the basics of worship music”.",
+      "of": "5ce3ccb7",
+      "at": [
+        "carmel-christian:chapel.entries[3].muted"
+      ],
+      "t": "Gli alunni di sesta possono seguire Ignite the Sound, che insegna “le basi della musica di lode”."
+    },
+    {
+      "text": "Special services",
+      "of": "b276a7b0",
+      "at": [
+        "carmel-christian:chapel.entries[4].title"
+      ],
+      "t": "Funzioni speciali"
+    },
+    {
+      "text": "The 2026–27 calendar lists See You at the Pole in September and high school worship nights in October, January and April. An all-school chapel in the Worship Center opens Imago Dei Week in February.",
+      "of": "cb4bebe7",
+      "at": [
+        "carmel-christian:chapel.entries[4].text"
+      ],
+      "t": "Il calendario 2026–27 indica See You at the Pole a settembre e serate di lode della high school a ottobre, gennaio e aprile. Una funzione di tutta la scuola nel Worship Center apre l’Imago Dei Week a febbraio."
+    },
+    {
+      "text": "It also lists a Baccalaureate service for seniors in the Worship Center in May.",
+      "of": "8d0f0074",
+      "at": [
+        "carmel-christian:chapel.entries[4].muted"
+      ],
+      "t": "Indica anche una funzione di Baccalaureate (per i diplomandi) per gli studenti dell’ultimo anno nel Worship Center, a maggio."
+    },
+    {
+      "text": "Chapel speakers.",
+      "of": "4907b38a",
+      "at": [
+        "carmel-christian:chapel.note.strong"
+      ],
+      "t": "Relatori delle funzioni."
+    },
+    {
+      "text": "Among the steps on its Biblical Unity page, the school lists: “Invited more ethnically diverse pastors and speakers to speak in chapels, classrooms, and other student settings.”",
+      "of": "ee696468",
+      "at": [
+        "carmel-christian:chapel.note.text"
+      ],
+      "t": "Tra i passi indicati nella sua pagina Biblical Unity (unità biblica), la scuola elenca: “Abbiamo invitato pastori e relatori di origini etniche più diverse a parlare nelle funzioni, nelle classi e in altri contesti studenteschi.”"
+    },
+    {
+      "text": "Bible is taught in every grade, kindergarten through 12th grade. Here is what each grade studies, and the Bible credits a high schooler needs to graduate.",
+      "of": "07e404d8",
+      "at": [
+        "carmel-christian:classes.headline"
+      ],
+      "t": "La Bibbia si insegna in ogni classe, dal Kindergarten alla classe 12. Ecco che cosa studia ogni classe, e i crediti di Bibbia che servono a uno studente della high school per diplomarsi."
+    },
+    {
+      "text": "In elementary school, “The Bible is not taught as simply a stand-alone class, it is the heart of who we are and is illuminated in all academic courses.”",
+      "of": "2fcf152c",
+      "at": [
+        "carmel-christian:classes.intro.text"
+      ],
+      "t": "Alle elementari, “La Bibbia non è insegnata semplicemente come una materia a sé stante, è il cuore di ciò che siamo ed è messa in luce in tutte le materie scolastiche.”"
+    },
+    {
+      "text": "Elementary students have daily Bible lessons.",
+      "of": "bd2f052f",
+      "at": [
+        "carmel-christian:classes.intro.muted"
+      ],
+      "t": "Gli alunni delle elementari hanno lezioni di Bibbia ogni giorno."
+    },
+    {
+      "text": "Elementary School",
+      "of": "444c2b2d",
+      "at": [
+        "carmel-christian:classes.groups[0].name",
+        "hickory-grove-christian:classes.groups[0].name"
+      ],
+      "t": "Elementary School"
+    },
+    {
+      "text": "Bible every day",
+      "of": "9d765c6c",
+      "at": [
+        "carmel-christian:classes.groups[0].tally",
+        "hickory-grove-christian:classes.groups[0].tally"
+      ],
+      "t": "Bibbia ogni giorno"
+    },
+    {
+      "text": "Familiar Bible truths about God’s loving care.",
+      "of": "d5fc578d",
+      "at": [
+        "carmel-christian:classes.groups[0].rows[0].detail"
+      ],
+      "t": "Verità bibliche familiari sulla cura amorevole di Dio."
+    },
+    {
+      "text": "Familiar Bible truths about God’s relationship to people.",
+      "of": "241568fd",
+      "at": [
+        "carmel-christian:classes.groups[0].rows[1].detail"
+      ],
+      "t": "Verità bibliche familiari sul rapporto di Dio con le persone."
+    },
+    {
+      "text": "The character of people in the Bible, applied to students’ own lives.",
+      "of": "a0543bdd",
+      "at": [
+        "carmel-christian:classes.groups[0].rows[2].detail"
+      ],
+      "t": "Il carattere dei personaggi della Bibbia, applicato alla vita degli studenti stessi."
+    },
+    {
+      "text": "The life of Christ, the early Church, and missions from the time of Paul until now.",
+      "of": "118131e4",
+      "at": [
+        "carmel-christian:classes.groups[0].rows[3].detail"
+      ],
+      "t": "La vita di Cristo, la Chiesa delle origini e le missioni dal tempo di Paolo a oggi."
+    },
+    {
+      "text": "The basic doctrines of the Church.",
+      "of": "c3f33c4e",
+      "at": [
+        "carmel-christian:classes.groups[0].rows[4].detail"
+      ],
+      "t": "Le dottrine fondamentali della Chiesa."
+    },
+    {
+      "text": "Old Testament studies on choices and their consequences.",
+      "of": "90cba1a8",
+      "at": [
+        "carmel-christian:classes.groups[0].rows[5].detail"
+      ],
+      "t": "Studi sull’Antico Testamento sulle scelte e sulle loro conseguenze."
+    },
+    {
+      "text": "Sixth Grade Bible",
+      "of": "ccc2f51e",
+      "at": [
+        "carmel-christian:classes.groups[1].rows[0].label"
+      ],
+      "t": "Sixth Grade Bible"
+    },
+    {
+      "text": "God’s larger story, picking up where 5th grade left off.",
+      "of": "4d60dfc8",
+      "at": [
+        "carmel-christian:classes.groups[1].rows[0].detail"
+      ],
+      "t": "La grande storia di Dio, riprendendo da dove si era fermata la classe 5."
+    },
+    {
+      "text": "Seventh Grade Bible",
+      "of": "fefe097f",
+      "at": [
+        "carmel-christian:classes.groups[1].rows[1].label"
+      ],
+      "t": "Seventh Grade Bible"
+    },
+    {
+      "text": "The life of Christ. The goal is for students “to develop a personal relationship with Jesus.”",
+      "of": "73382b2b",
+      "at": [
+        "carmel-christian:classes.groups[1].rows[1].detail"
+      ],
+      "t": "La vita di Cristo. L’obiettivo è che gli studenti “sviluppino un rapporto personale con Gesù.”"
+    },
+    {
+      "text": "Eighth Grade Bible",
+      "of": "42486ca5",
+      "at": [
+        "carmel-christian:classes.groups[1].rows[2].label"
+      ],
+      "t": "Eighth Grade Bible"
+    },
+    {
+      "text": "Bridging Bible knowledge and daily life, through worldview, philosophy, ethics, history and theology.",
+      "of": "7cde5300",
+      "at": [
+        "carmel-christian:classes.groups[1].rows[2].detail"
+      ],
+      "t": "Un ponte tra la conoscenza della Bibbia e la vita quotidiana, attraverso visione del mondo, filosofia, etica, storia e teologia."
+    },
+    {
+      "text": "4 Bible credits to graduate",
+      "of": "f3ba47fd",
+      "at": [
+        "carmel-christian:classes.groups[2].tally",
+        "hickory-grove-christian:classes.groups[2].tally"
+      ],
+      "t": "4 crediti di Bibbia per diplomarsi"
+    },
+    {
+      "text": "Biblical Foundations",
+      "of": "7d350a11",
+      "at": [
+        "carmel-christian:classes.groups[2].rows[0].label"
+      ],
+      "t": "Biblical Foundations"
+    },
+    {
+      "text": "The nature and authority of Scripture, the Bible as one story, and Christian living.",
+      "of": "f44d858c",
+      "at": [
+        "carmel-christian:classes.groups[2].rows[0].detail"
+      ],
+      "t": "La natura e l’autorità delle Scritture, la Bibbia come un’unica storia, e la vita cristiana."
+    },
+    {
+      "text": "Apologetics",
+      "of": "93858c8d",
+      "at": [
+        "carmel-christian:classes.groups[2].rows[1].label"
+      ],
+      "t": "Apologetics"
+    },
+    {
+      "text": "How to “explain and support the Christian faith with clarity and confidence.”",
+      "of": "721ffba5",
+      "at": [
+        "carmel-christian:classes.groups[2].rows[1].detail"
+      ],
+      "t": "Come “spiegare e sostenere la fede cristiana con chiarezza e sicurezza.”"
+    },
+    {
+      "text": "Introduction to Worldviews",
+      "of": "03beb3c4",
+      "at": [
+        "carmel-christian:classes.groups[2].rows[2].label"
+      ],
+      "t": "Introduction to Worldviews"
+    },
+    {
+      "text": "The Christian worldview beside five others: secularism, Marxism, postmodernism, new spirituality and Islam.",
+      "of": "d0706e9e",
+      "at": [
+        "carmel-christian:classes.groups[2].rows[2].detail"
+      ],
+      "t": "La visione cristiana del mondo accanto ad altre cinque: secolarismo, marxismo, postmodernismo, nuova spiritualità e islam."
+    },
+    {
+      "text": "Understanding the Culture",
+      "of": "033da41c",
+      "at": [
+        "carmel-christian:classes.groups[2].rows[3].label"
+      ],
+      "t": "Understanding the Culture"
+    },
+    {
+      "text": "The last course in the Understanding the Times series.",
+      "of": "db976029",
+      "at": [
+        "carmel-christian:classes.groups[2].rows[3].detail"
+      ],
+      "t": "L’ultimo corso della serie Understanding the Times."
+    },
+    {
+      "text": "Faith electives",
+      "of": "ba940eab",
+      "at": [
+        "carmel-christian:classes.groups[3].name"
+      ],
+      "t": "Corsi opzionali di fede"
+    },
+    {
+      "text": "Christian Leadership",
+      "of": "7dddde73",
+      "at": [
+        "carmel-christian:classes.groups[3].rows[0].label",
+        "hickory-grove-christian:groups.entries[3].title"
+      ],
+      "t": "Christian Leadership"
+    },
+    {
+      "text": "A Christ-centered view of leadership in the church. Students apply, with teacher recommendations.",
+      "of": "0a197548",
+      "at": [
+        "carmel-christian:classes.groups[3].rows[0].detail"
+      ],
+      "t": "Una visione della leadership nella chiesa incentrata su Cristo. Gli studenti fanno domanda, con le raccomandazioni degli insegnanti."
+    },
+    {
+      "text": "Young Men and Young Ladies Bible Study",
+      "of": "f94b10a5",
+      "at": [
+        "carmel-christian:classes.groups[3].rows[1].label"
+      ],
+      "t": "Young Men and Young Ladies Bible Study"
+    },
+    {
+      "text": "Weekly Scripture study, discussion and prayer.",
+      "of": "56865486",
+      "at": [
+        "carmel-christian:classes.groups[3].rows[1].detail"
+      ],
+      "t": "Studio settimanale delle Scritture, discussione e preghiera."
+    },
+    {
+      "text": "Honors Christian Thought",
+      "of": "74ee6b7e",
+      "at": [
+        "carmel-christian:classes.groups[3].rows[2].label"
+      ],
+      "t": "Honors Christian Thought"
+    },
+    {
+      "text": "For students who want to go “above & beyond the scope of their core Bible class”. It does not replace it.",
+      "of": "b87ba0cd",
+      "at": [
+        "carmel-christian:classes.groups[3].rows[2].detail"
+      ],
+      "t": "Per gli studenti che vogliono andare “ben oltre l’ambito del loro corso di Bibbia di base”. Non lo sostituisce."
+    },
+    {
+      "text": "World Missions: History, Culture, and Future Impact",
+      "of": "ef8b70e4",
+      "at": [
+        "carmel-christian:classes.groups[3].rows[3].label"
+      ],
+      "t": "World Missions: History, Culture, and Future Impact"
+    },
+    {
+      "text": "The history and practice of Christian missions, with talks from missionaries.",
+      "of": "a576c7d6",
+      "at": [
+        "carmel-christian:classes.groups[3].rows[3].detail"
+      ],
+      "t": "La storia e la pratica delle missioni cristiane, con interventi di missionari."
+    },
+    {
+      "text": "High schoolers “will be required to take a Bible Course each year they are enrolled.” Biblical Studies is 4 of the 27 credits needed to graduate.",
+      "of": "6a1021dc",
+      "at": [
+        "carmel-christian:classes.note.text"
+      ],
+      "t": "Gli studenti della high school “dovranno seguire un corso di Bibbia ogni anno in cui sono iscritti.” Gli Studi biblici valgono 4 dei 27 crediti necessari per diplomarsi."
+    },
+    {
+      "text": "The school does not print a credit for each course.",
+      "of": "09d96572",
+      "at": [
+        "carmel-christian:classes.note.muted"
+      ],
+      "t": "La scuola non indica i crediti di ciascun corso."
+    },
+    {
+      "text": "Middle and high school start the year with a fall retreat at Windy Gap, a Young Life camp in the North Carolina mountains. Every student is expected to go.",
+      "of": "28dc7bbf",
+      "at": [
+        "carmel-christian:retreats.headline"
+      ],
+      "t": "La middle school e la high school iniziano l’anno con un ritiro autunnale a Windy Gap, un campo di Young Life sulle montagne del North Carolina. Ci si aspetta che ogni studente partecipi."
+    },
+    {
+      "text": "A retreat that “focuses on a spiritual theme featuring teaching, discussion times and team-building activities.”",
+      "of": "81080bab",
+      "at": [
+        "carmel-christian:retreats.cells[0].text"
+      ],
+      "t": "Un ritiro che “si concentra su un tema spirituale, con insegnamento, momenti di discussione e attività di team building.”"
+    },
+    {
+      "text": "Students start the school year together “in the mountains of North Carolina”, with worship and small groups by grade. They “develop and grow their relationship with Christ.”",
+      "of": "a6c0baec",
+      "at": [
+        "carmel-christian:retreats.cells[1].text"
+      ],
+      "t": "Gli studenti iniziano insieme l’anno scolastico “sulle montagne del North Carolina”, con momenti di lode e piccoli gruppi per classe. Lì “sviluppano e fanno crescere il loro rapporto con Cristo.”"
+    },
+    {
+      "text": "Elementary and middle school: Connexion Week",
+      "of": "224b0b4a",
+      "at": [
+        "carmel-christian:retreats.cells[2].title"
+      ],
+      "t": "Elementari e middle school: Connexion Week"
+    },
+    {
+      "text": "“This is a spiritual emphasis week that serves as a catalyst for spiritual growth early in the second semester.”",
+      "of": "506d6fd5",
+      "at": [
+        "carmel-christian:retreats.cells[2].text"
+      ],
+      "t": "“Questa è una settimana di approfondimento spirituale che fa da catalizzatore per la crescita spirituale all’inizio del secondo semestre.”"
+    },
+    {
+      "text": "Expected of every student.",
+      "of": "05e3edac",
+      "at": [
+        "carmel-christian:retreats.note.strong"
+      ],
+      "t": "Prevista per ogni studente."
+    },
+    {
+      "text": "“All high school students are expected to attend the Windy Gap retreat unless parents have received approval from the High School Principal.”",
+      "of": "74ca1fcd",
+      "at": [
+        "carmel-christian:retreats.note.text"
+      ],
+      "t": "“Tutti gli studenti della high school sono tenuti a partecipare al ritiro di Windy Gap, a meno che i genitori non abbiano ricevuto l’approvazione del preside della high school.”"
+    },
+    {
+      "text": "The middle school rule is the same, with the Middle School Principal. A day’s absence is counted for each day a student misses.",
+      "of": "f566953c",
+      "at": [
+        "carmel-christian:retreats.note.muted"
+      ],
+      "t": "La regola della middle school è la stessa, con il/la preside della middle school. Per ogni giorno di ritiro perso viene conteggiato un giorno di assenza."
+    },
+    {
+      "text": "Weekly small groups in middle and high school, student prayer teams, and an early-morning Bible study for high schoolers.",
+      "of": "69dccd4a",
+      "at": [
+        "carmel-christian:groups.headline"
+      ],
+      "t": "Piccoli gruppi settimanali alla middle school e alla high school, gruppi di preghiera di studenti e uno studio biblico di primo mattino per gli studenti della high school."
+    },
+    {
+      "text": "House",
+      "of": "b532b2fb",
+      "at": [
+        "carmel-christian:groups.entries[0].title"
+      ],
+      "t": "House"
+    },
+    {
+      "text": "Students meet “in small groups by same gender and grade level once a week to begin their Chapel Day”.",
+      "of": "fd0c060e",
+      "at": [
+        "carmel-christian:groups.entries[0].text"
+      ],
+      "t": "Gli studenti si incontrano “in piccoli gruppi per genere e classe una volta alla settimana per iniziare la loro giornata di funzione”."
+    },
+    {
+      "text": "Crew",
+      "of": "15f02898",
+      "at": [
+        "carmel-christian:groups.entries[1].title"
+      ],
+      "t": "Crew"
+    },
+    {
+      "text": "Weekly “Crew” groups build relationships between students and teachers.",
+      "of": "f921b989",
+      "at": [
+        "carmel-christian:groups.entries[1].text"
+      ],
+      "t": "I gruppi settimanali “Crew” costruiscono rapporti tra studenti e insegnanti."
+    },
+    {
+      "text": "HS Bible Study",
+      "of": "480af6e7",
+      "at": [
+        "carmel-christian:groups.entries[2].title"
+      ],
+      "t": "Studio biblico della high school"
+    },
+    {
+      "text": "The 2026–27 calendar lists it on Tuesdays and Fridays, 7:00–7:45 a.m., in room S202.",
+      "of": "4a11e773",
+      "at": [
+        "carmel-christian:groups.entries[2].text"
+      ],
+      "t": "Il calendario 2026–27 lo indica il martedì e il venerdì, 7:00–7:45 a.m., nell’aula S202."
+    },
+    {
+      "text": "Prayer teams and student-led groups",
+      "of": "ebc5a992",
+      "at": [
+        "carmel-christian:groups.entries[3].title"
+      ],
+      "t": "Gruppi di preghiera e gruppi guidati dagli studenti"
+    },
+    {
+      "text": "Students meet “with prayer teams to pray for each other and the school”. They also study God’s Word in student-led groups planned by the Christian Leadership Crew.",
+      "of": "4c8b6982",
+      "at": [
+        "carmel-christian:groups.entries[3].text"
+      ],
+      "t": "Gli studenti si incontrano “con gruppi di preghiera per pregare gli uni per gli altri e per la scuola”. Studiano anche la Parola di Dio in gruppi guidati dagli studenti, organizzati dalla Christian Leadership Crew."
+    },
+    {
+      "text": "ABLE",
+      "of": "e20fa2d5",
+      "at": [
+        "carmel-christian:groups.entries[4].title"
+      ],
+      "t": "ABLE"
+    },
+    {
+      "text": "The high school’s discipleship model: Abiding in Christ, Building Relationships, Living out the Gospel with Everything.",
+      "of": "64706170",
+      "at": [
+        "carmel-christian:groups.entries[4].text"
+      ],
+      "t": "Il modello di discepolato della high school: dimorare in Cristo (Abiding in Christ), costruire relazioni (Building Relationships), vivere il Vangelo (Living out the Gospel) con tutto (with Everything)."
+    },
+    {
+      "text": "Coaches disciple too.",
+      "of": "e03d1ae0",
+      "at": [
+        "carmel-christian:groups.note.strong"
+      ],
+      "t": "Anche gli allenatori fanno discepoli."
+    },
+    {
+      "text": "The athletics mission is “to disciple student-athletes in academic and athletic distinction through faith, servant leadership, and competitive excellence.”",
+      "of": "3d6b376e",
+      "at": [
+        "carmel-christian:groups.note.text"
+      ],
+      "t": "La missione del programma sportivo è “fare discepoli gli studenti-atleti nella distinzione scolastica e sportiva attraverso la fede, la leadership di servizio e l’eccellenza competitiva.”"
+    },
+    {
+      "text": "The school’s mission, the five traits it hopes to see in every graduate, what it says about unity, and its statement of faith, in the school’s own words.",
+      "of": "8f0db382",
+      "at": [
+        "carmel-christian:beliefs.headline"
+      ],
+      "t": "La missione della scuola, i cinque tratti che spera di vedere in ogni diplomato, che cosa dice sull’unità, e la sua dichiarazione di fede, con le parole della scuola."
+    },
+    {
+      "text": "“Carmel Christian School exists to provide an excellent education built on biblical truth which equips students to reflect Christ to the world.”",
+      "of": "1fbdef1b",
+      "at": [
+        "carmel-christian:beliefs.mission"
+      ],
+      "t": "“La Carmel Christian School esiste per offrire un’educazione eccellente, costruita sulla verità biblica, che prepara gli studenti a riflettere Cristo nel mondo.”"
+    },
+    {
+      "text": "Prepared",
+      "of": "44b2d2c8",
+      "at": [
+        "carmel-christian:beliefs.outcomes[0].name"
+      ],
+      "t": "Preparati"
+    },
+    {
+      "text": "Our graduates will be equipped for the next step and for lifelong learning.",
+      "of": "db9df798",
+      "at": [
+        "carmel-christian:beliefs.outcomes[0].text"
+      ],
+      "t": "I nostri diplomati saranno equipaggiati per il passo successivo e per imparare per tutta la vita."
+    },
+    {
+      "text": "Relational",
+      "of": "3e91ce64",
+      "at": [
+        "carmel-christian:beliefs.outcomes[1].name"
+      ],
+      "t": "Relazionali"
+    },
+    {
+      "text": "Our graduates will humbly lead others.",
+      "of": "abaceb29",
+      "at": [
+        "carmel-christian:beliefs.outcomes[1].text"
+      ],
+      "t": "I nostri diplomati guideranno gli altri con umiltà."
+    },
+    {
+      "text": "Responsible",
+      "of": "d5fd68e3",
+      "at": [
+        "carmel-christian:beliefs.outcomes[2].name"
+      ],
+      "t": "Responsabili"
+    },
+    {
+      "text": "Our graduates will positively transform their environments at home, at work, in the church, and in their community.",
+      "of": "d6caa503",
+      "at": [
+        "carmel-christian:beliefs.outcomes[2].text"
+      ],
+      "t": "I nostri diplomati trasformeranno in modo positivo i loro ambienti a casa, al lavoro, nella chiesa e nella loro comunità."
+    },
+    {
+      "text": "Gospel-Driven",
+      "of": "711dd1c6",
+      "at": [
+        "carmel-christian:beliefs.outcomes[3].name"
+      ],
+      "t": "Guidati dal Vangelo"
+    },
+    {
+      "text": "Our graduates will live confidently in Christ: with love and without fear.",
+      "of": "bca6a619",
+      "at": [
+        "carmel-christian:beliefs.outcomes[3].text"
+      ],
+      "t": "I nostri diplomati vivranno con fiducia in Cristo: con amore e senza paura."
+    },
+    {
+      "text": "Passionate",
+      "of": "c185aa5a",
+      "at": [
+        "carmel-christian:beliefs.outcomes[4].name"
+      ],
+      "t": "Appassionati"
+    },
+    {
+      "text": "Our graduates will surrender themselves and their resources in service to God and others.",
+      "of": "8409d860",
+      "at": [
+        "carmel-christian:beliefs.outcomes[4].text"
+      ],
+      "t": "I nostri diplomati doneranno sé stessi e le proprie risorse al servizio di Dio e degli altri."
+    },
+    {
+      "text": "Carmel Christian School seeks to create a welcoming environment for all people with an intentional focus on welcoming and embracing those from various ethnic and racial backgrounds.",
+      "of": "2a279dce",
+      "at": [
+        "carmel-christian:beliefs.tenets[0]"
+      ],
+      "t": "La Carmel Christian School cerca di creare un ambiente accogliente per tutte le persone, con un’attenzione intenzionale ad accogliere e abbracciare chi proviene da diverse origini etniche e razziali."
+    },
+    {
+      "text": "We value and cherish the uniqueness and dignity of each person, believing a diverse community creates a dynamic school.",
+      "of": "480b0fd4",
+      "at": [
+        "carmel-christian:beliefs.tenets[1]"
+      ],
+      "t": "Apprezziamo e custodiamo l’unicità e la dignità di ogni persona, convinti che una comunità diversificata crei una scuola dinamica."
+    },
+    {
+      "text": "Galatians 3:28 teaches that we are one family in Christ. We believe our community is enhanced by embracing the differences God has designed in all of his creation.",
+      "of": "788f5c50",
+      "at": [
+        "carmel-christian:beliefs.tenets[2]"
+      ],
+      "t": "Galatians 3:28 insegna che siamo una sola famiglia in Cristo. Crediamo che la nostra comunità si arricchisca accogliendo le differenze che Dio ha disegnato in tutta la Sua creazione."
+    },
+    {
+      "text": "The Christian Worldview declares that every human being has dignity, worth and value as those made in the image of God.",
+      "of": "07d3e535",
+      "at": [
+        "carmel-christian:beliefs.tenets[3]"
+      ],
+      "t": "La visione cristiana del mondo dichiara che ogni essere umano ha dignità, valore e importanza, in quanto creato a immagine di Dio."
+    },
+    {
+      "text": "We condemn racism in any form and teach that racial discrimination, bias, and claims of racial superiority are contrary to scripture.",
+      "of": "1b6262fe",
+      "at": [
+        "carmel-christian:beliefs.tenets[4]"
+      ],
+      "t": "Condanniamo il razzismo in ogni sua forma e insegniamo che la discriminazione razziale, il pregiudizio e le pretese di superiorità razziale sono contrari alla Scrittura."
+    },
+    {
+      "text": "The church’s statement of faith.",
+      "of": "7b288973",
+      "at": [
+        "carmel-christian:beliefs.note.strong"
+      ],
+      "t": "La dichiarazione di fede della chiesa."
+    },
+    {
+      "text": "The school prints portions of the Baptist Faith and Message, then Carmel Baptist Church position papers.",
+      "of": "13a6c29a",
+      "at": [
+        "carmel-christian:beliefs.note.text"
+      ],
+      "t": "La scuola riporta parti della Baptist Faith and Message, poi i documenti di posizione della Carmel Baptist Church."
+    },
+    {
+      "text": "“The Holy Bible was written by men divinely inspired and is God's revelation of Himself to man. It is a perfect treasure of divine instruction. It has God for its author, salvation for its end, and truth, without any mixture of error, for its matter.”",
+      "of": "951394db",
+      "at": [
+        "carmel-christian:beliefs.articles[0]"
+      ],
+      "t": "“La Sacra Bibbia è stata scritta da uomini divinamente ispirati ed è la rivelazione che Dio fa di Sé stesso all’uomo. È un tesoro perfetto di istruzione divina. Ha Dio come autore, la salvezza come fine e la verità, senza alcuna mescolanza di errore, come contenuto.”"
+    },
+    {
+      "text": "“There is one and only one living and true God. The eternal triune God reveals Himself to us as Father, Son, and Holy Spirit, with distinct personal attributes, but without division of nature, essence, or being.”",
+      "of": "0212be4a",
+      "at": [
+        "carmel-christian:beliefs.articles[1]"
+      ],
+      "t": "“C’è un solo e unico Dio vivente e vero. L’eterno Dio uno e trino si rivela a noi come Padre, Figlio e Spirito Santo, con attributi personali distinti, ma senza divisione di natura, essenza o essere.”"
+    },
+    {
+      "text": "“Christ is the eternal Son of God. In His substitutionary death on the cross He made provision for the redemption of men from sin. He was raised from the dead, He ascended into heaven, and He and is now exalted at the right hand of God where He is the One Mediator, fully God, fully man, in whose Person is effected the reconciliation between God and man.”",
+      "of": "06fe6bcc",
+      "at": [
+        "carmel-christian:beliefs.articles[2]"
+      ],
+      "t": "“Cristo è l’eterno Figlio di Dio. Con la Sua morte sostitutiva sulla croce ha provveduto alla redenzione degli uomini dal peccato. È stato risuscitato dai morti, è asceso al cielo, ed è ora esaltato alla destra di Dio, dove è l’unico Mediatore, pienamente Dio, pienamente uomo, nella cui Persona si compie la riconciliazione tra Dio e l’uomo.”"
+    },
+    {
+      "text": "“The Holy Spirit is the Spirit of God, fully divine. Through illumination He enables men to understand truth. At the moment of regeneration He baptizes every believer into the Body of Christ. He seals the believer unto the day of final redemption. He enlightens and empowers the believer and the church in worship, evangelism, and service.”",
+      "of": "0614d712",
+      "at": [
+        "carmel-christian:beliefs.articles[3]"
+      ],
+      "t": "“Lo Spirito Santo è lo Spirito di Dio, pienamente divino. Mediante l’illuminazione Egli rende gli uomini capaci di comprendere la verità. Nel momento della rigenerazione Egli battezza ogni credente nel Corpo di Cristo. Egli suggella il credente fino al giorno della redenzione finale. Egli illumina e dà forza al credente e alla chiesa nell’adorazione, nell’evangelizzazione e nel servizio.”"
+    },
+    {
+      "text": "“Man is the special creation of God, made in His own image. … By his free choice man sinned against God and brought sin into the human race. Only the grace of God can bring man into His holy fellowship and enable man to fulfill the creative purpose of God. God created man in His own image; therefore, every person of every race possesses full dignity and is worthy of respect and Christian love.”",
+      "of": "7c5daa67",
+      "at": [
+        "carmel-christian:beliefs.articles[4]"
+      ],
+      "t": "“L’uomo è la creazione speciale di Dio, fatto a Sua immagine. … Per sua libera scelta l’uomo ha peccato contro Dio e ha portato il peccato nel genere umano. Solo la grazia di Dio può portare l’uomo nella Sua santa comunione e rendere l’uomo capace di compiere il proposito creativo di Dio. Dio ha creato l’uomo a Sua immagine; perciò ogni persona di ogni razza possiede piena dignità ed è degna di rispetto e di amore cristiano.”"
+    },
+    {
+      "text": "“Salvation involves the redemption of the whole man, and is offered freely to all who accept Jesus Christ as Lord and Saviour, who by His own blood obtained eternal redemption for the believer. There is no salvation apart from personal faith in Jesus Christ as Lord.”",
+      "of": "195b19db",
+      "at": [
+        "carmel-christian:beliefs.articles[5]"
+      ],
+      "t": "“La salvezza comprende la redenzione di tutto l’uomo, ed è offerta gratuitamente a tutti coloro che accettano Gesù Cristo come Signore e Salvatore, il quale con il Suo stesso sangue ha ottenuto la redenzione eterna per il credente. Non c’è salvezza al di fuori della fede personale in Gesù Cristo come Signore.”"
+    },
+    {
+      "text": "“Election is the gracious purpose of God, according to which He regenerates, justifies, sanctifies, and glorifies sinners. Those whom God has accepted in Christ, and sanctified by His Spirit, will never fall away from the state of grace, but shall persevere to the end.”",
+      "of": "d706d0ff",
+      "at": [
+        "carmel-christian:beliefs.articles[6]"
+      ],
+      "t": "“L’elezione è il proposito pieno di grazia di Dio, secondo il quale Egli rigenera, giustifica, santifica e glorifica i peccatori. Coloro che Dio ha accolto in Cristo, e santificato mediante il Suo Spirito, non decadranno mai dallo stato di grazia, ma persevereranno fino alla fine.”"
+    },
+    {
+      "text": "“A New Testament church of the Lord Jesus Christ is an autonomous local congregation of baptized believers, associated by covenant in the faith and fellowship of the gospel; observing the two ordinances of Christ, governed by His laws, exercising the gifts, rights, and privileges invested in them by His Word, and seeking to extend the gospel to the ends of the earth.”",
+      "of": "17a47144",
+      "at": [
+        "carmel-christian:beliefs.articles[7]"
+      ],
+      "t": "“Una chiesa neotestamentaria del Signore Gesù Cristo è una congregazione locale autonoma di credenti battezzati, uniti da un patto nella fede e nella comunione del Vangelo; che osserva le due ordinanze di Cristo, è governata dalle Sue leggi, esercita i doni, i diritti e i privilegi affidati loro dalla Sua Parola, e cerca di estendere il Vangelo fino ai confini della terra.”"
+    },
+    {
+      "text": "“All Christians are under obligation to seek to make the will of Christ supreme in our own lives and in human society. … We should work to provide for the orphaned, the needy, the abused, the aged, the helpless, and the sick. We should speak on behalf of the unborn and contend for the sanctity of all human life from conception to natural death.”",
+      "of": "0fbe81ed",
+      "at": [
+        "carmel-christian:beliefs.articles[8]"
+      ],
+      "t": "“Tutti i cristiani hanno l’obbligo di cercare di rendere la volontà di Cristo suprema nella nostra vita e nella società umana. … Dovremmo adoperarci per provvedere agli orfani, ai bisognosi, ai maltrattati, agli anziani, agli indifesi e ai malati. Dovremmo parlare a favore dei nascituri e batterci per la sacralità di ogni vita umana, dal concepimento alla morte naturale.”"
+    },
+    {
+      "text": "“Biblical Worldview - A biblical worldview begins with the infallible, unchanging source of truth: the Word of God. Through the Scriptures, God chooses to reveal His nature and character to His creation – namely mankind, who God created in His own image. However, according to a biblical worldview, instead of faithfully walking with God, mankind rebelled, sinning against God. As a result, suffering and death entered the world and mankind’s fellowship with God was broken. Mankind was helpless, in their own strength, to restore this relationship with God. However, Jesus, as a perfect, spotless sacrifice, died in the place of guilty sinners and provided a way to restore that which was broken. All who trust in Him alone as their Savior and Lord now have the privilege of living for Him and eagerly awaiting His return when He will finally put an end to pain, death, and suffering. The Christian worldview is comprehensive as the Bible makes no distinction between one’s “religious” and “secular” life. In fact, it would be wrong to do so. The Christian worldview, rightly applied, will affect literally every aspect of one’s life. As an outflow of our adoption of a Christian worldview, Carmel Baptist Church believes that every human being has dignity, worth and value as those made in the image of God (Gen. 1:27; Col 1:13-15; Mk. 10:1-12). The greatest problem facing mankind is the sin nature inside of the human heart. (Matt 15:18-20; Rom. 3:10-12). It is from this sin nature that atrocities are committed against human beings. (Mk. 7:21-23; Rom. 8:7). The gospel -- the good news of the life, death, burial and resurrection of Jesus and how, through faith in Him, we can be reconciled to God -- is the only lasting solution to the challenges facing our world. (Gal. 3:25-29; Eph 2:11-22) While everyone subscribes to a worldview -- whether knowingly or unknowingly -- because God Himself created us and provided His Word to follow, the Biblical worldview is the only worldview that Carmel recognizes as accurate, truthful and valid. We, therefore, will preach, teach, encourage and live as God mandates in His Word - so that we might be to the praise of His glory (Eph. 1:12).”",
+      "of": "26350c46",
+      "at": [
+        "carmel-christian:beliefs.articles[9]"
+      ],
+      "t": "“Visione biblica del mondo - Una visione biblica del mondo inizia dalla fonte di verità infallibile e immutabile: la Parola di Dio. Attraverso le Scritture, Dio sceglie di rivelare la Sua natura e il Suo carattere alla Sua creazione – cioè all’umanità, che Dio ha creato a Sua immagine. Tuttavia, secondo una visione biblica del mondo, invece di camminare fedelmente con Dio, l’umanità si è ribellata, peccando contro Dio. Di conseguenza, la sofferenza e la morte sono entrate nel mondo e la comunione dell’umanità con Dio si è spezzata. L’umanità era incapace, con le proprie forze, di ristabilire questo rapporto con Dio. Tuttavia Gesù, come sacrificio perfetto e senza macchia, è morto al posto dei peccatori colpevoli e ha aperto una via per ristabilire ciò che era spezzato. Tutti coloro che confidano in Lui solo come loro Salvatore e Signore hanno ora il privilegio di vivere per Lui e di attendere con ardore il Suo ritorno, quando Egli porrà finalmente fine al dolore, alla morte e alla sofferenza. La visione cristiana del mondo è completa, poiché la Bibbia non fa distinzione tra la vita “religiosa” e la vita “secolare” di una persona. Anzi, sarebbe sbagliato farlo. La visione cristiana del mondo, applicata correttamente, inciderà letteralmente su ogni aspetto della vita di una persona. Come frutto della nostra adozione di una visione cristiana del mondo, la Carmel Baptist Church crede che ogni essere umano abbia dignità, valore e importanza, in quanto creato a immagine di Dio (Gen. 1:27; Col 1:13-15; Mk. 10:1-12). Il problema più grande che l’umanità deve affrontare è la natura peccaminosa all’interno del cuore umano. (Matt 15:18-20; Rom. 3:10-12). È da questa natura peccaminosa che vengono commesse atrocità contro gli esseri umani. (Mk. 7:21-23; Rom. 8:7). Il Vangelo -- la buona notizia della vita, morte, sepoltura e risurrezione di Gesù e di come, mediante la fede in Lui, possiamo essere riconciliati con Dio -- è l’unica soluzione duratura alle sfide che il nostro mondo deve affrontare. (Gal. 3:25-29; Eph 2:11-22) Anche se tutti aderiscono a una visione del mondo -- consapevolmente o inconsapevolmente -- poiché Dio stesso ci ha creati e ci ha dato la Sua Parola da seguire, la visione biblica del mondo è l’unica visione del mondo che la Carmel riconosce come accurata, veritiera e valida. Noi, perciò, predicheremo, insegneremo, incoraggeremo e vivremo come Dio comanda nella Sua Parola - affinché possiamo essere a lode della Sua gloria (Eph. 1:12).”"
+    },
+    {
+      "text": "“Sanctity of Life - All human life is sacred and created by God in His image. Human life is of inestimable worth in all its dimensions, including pre-born babies, the aged, the physically or mentally challenged, and every other stage or condition from conception through natural death. We are therefore called to defend, protect, and value all human life.”",
+      "of": "1bd4bdab",
+      "at": [
+        "carmel-christian:beliefs.articles[10]"
+      ],
+      "t": "“Sacralità della vita - Ogni vita umana è sacra e creata da Dio a Sua immagine. La vita umana ha un valore inestimabile in tutte le sue dimensioni, compresi i bambini non ancora nati, gli anziani, le persone con difficoltà fisiche o mentali e ogni altra fase o condizione, dal concepimento alla morte naturale. Siamo quindi chiamati a difendere, proteggere e valorizzare ogni vita umana.”"
+    },
+    {
+      "text": "Carmel Christian is a ministry of Carmel Baptist Church. It holds to the faith statements on its What We Believe page, and church members make up the school board.",
+      "of": "27628879",
+      "at": [
+        "carmel-christian:church.headline"
+      ],
+      "t": "La Carmel Christian è un ministero della Carmel Baptist Church. Aderisce alle dichiarazioni di fede della sua pagina What We Believe (in che cosa crediamo), e il consiglio della scuola è composto da membri della chiesa."
+    },
+    {
+      "text": "“Carmel Christian School, as a ministry of Carmel Baptist Church, holds to the following faith statements”",
+      "of": "2d803155",
+      "at": [
+        "carmel-christian:church.relationship"
+      ],
+      "t": "“La Carmel Christian School, in quanto ministero della Carmel Baptist Church, aderisce alle seguenti dichiarazioni di fede”"
+    },
+    {
+      "text": "School board",
+      "of": "44de8781",
+      "at": [
+        "carmel-christian:church.rows[0].label"
+      ],
+      "t": "Consiglio della scuola"
+    },
+    {
+      "text": "A standing committee of the church, made up of twelve church members who serve four-year terms. Its purpose is “to carry out the church’s mission to make disciples of those nearest, our neighbors and the nations, through a K-12 Christian School.”",
+      "of": "179d48c9",
+      "at": [
+        "carmel-christian:church.rows[0].detail"
+      ],
+      "t": "Un comitato permanente della chiesa, composto da dodici membri della chiesa che restano in carica per mandati di quattro anni. Il suo scopo è “portare avanti la missione della chiesa di fare discepoli di coloro che sono più vicini, dei nostri vicini e delle nazioni, attraverso una scuola cristiana K-12.”"
+    },
+    {
+      "text": "Serving on the board",
+      "of": "8e794e1f",
+      "at": [
+        "carmel-christian:church.rows[1].label"
+      ],
+      "t": "Far parte del consiglio"
+    },
+    {
+      "text": "“Parents who are members of Carmel Baptist Church may be invited to serve on the School Board.” The 2026–27 board includes an Elder Liaison.",
+      "of": "189420dc",
+      "at": [
+        "carmel-christian:church.rows[1].detail"
+      ],
+      "t": "“I genitori che sono membri della Carmel Baptist Church possono essere invitati a far parte del consiglio della scuola.” Il consiglio del 2026–27 comprende un anziano di collegamento con la chiesa (Elder Liaison)."
+    },
+    {
+      "text": "The school’s foundation",
+      "of": "9d6018c1",
+      "at": [
+        "carmel-christian:church.rows[2].label"
+      ],
+      "t": "La fondazione della scuola"
+    },
+    {
+      "text": "Gifts to the school go through the Carmel Educational Foundation (CEF). “The CEF is governed by a 7-person Committee appointed by Carmel Baptist Church and is separate from the CCS School Board.”",
+      "of": "255447ce",
+      "at": [
+        "carmel-christian:church.rows[2].detail"
+      ],
+      "t": "Le donazioni alla scuola passano attraverso la Carmel Educational Foundation (CEF). “La CEF è governata da un comitato di 7 persone nominato dalla Carmel Baptist Church ed è separata dal consiglio della scuola (School Board) della CCS.”"
+    },
+    {
+      "text": "Tuition",
+      "of": "2e7ee27b",
+      "at": [
+        "carmel-christian:church.rows[3].label"
+      ],
+      "t": "Retta"
+    },
+    {
+      "text": "Members of Carmel Baptist Church get a $600 discount per child.",
+      "of": "cdf5d8c2",
+      "at": [
+        "carmel-christian:church.rows[3].detail"
+      ],
+      "t": "I membri della Carmel Baptist Church hanno uno sconto di $600 per figlio."
+    },
+    {
+      "text": "A shared campus",
+      "of": "6c9b3cd6",
+      "at": [
+        "carmel-christian:church.rows[4].label"
+      ],
+      "t": "Un campus condiviso"
+    },
+    {
+      "text": "After-school check-in is in the Worship Center, “subject to change based on school/church events”. Parents “park and walk through the Main Church Entrance”. The 2026–27 calendar puts all-school chapel, Baccalaureate and graduation in the Worship Center.",
+      "of": "763bfebf",
+      "at": [
+        "carmel-christian:church.rows[4].detail"
+      ],
+      "t": "La registrazione per il doposcuola si fa nel Worship Center, “soggetta a modifiche in base agli eventi della scuola/della chiesa”. I genitori “parcheggiano e passano dall’ingresso principale della chiesa”. Il calendario 2026–27 colloca nel Worship Center la funzione di tutta la scuola, il Baccalaureate e la cerimonia di diploma."
+    },
+    {
+      "text": "Church events",
+      "of": "2313c9f3",
+      "at": [
+        "carmel-christian:church.rows[5].label"
+      ],
+      "t": "Eventi della chiesa"
+    },
+    {
+      "text": "Middle and high school students have performed at the church’s “A Carmel Christmas”. In summer 2026, camps paused for the church’s Vacation Bible School week.",
+      "of": "c06a9cc8",
+      "at": [
+        "carmel-christian:church.rows[5].detail"
+      ],
+      "t": "Gli studenti della middle school e della high school si sono esibiti in “A Carmel Christmas” della chiesa. Nell’estate 2026, i campi estivi si sono fermati per la settimana della Vacation Bible School (scuola biblica estiva) della chiesa."
+    },
+    {
+      "text": "Christ-following families",
+      "of": "41d32fe6",
+      "at": [
+        "carmel-christian:families.groups[0].rows[0].label"
+      ],
+      "t": "Famiglie che seguono Cristo"
+    },
+    {
+      "text": "“Carmel serves families who are Christ-followers.”",
+      "of": "1eb59cf9",
+      "at": [
+        "carmel-christian:families.groups[0].rows[0].detail"
+      ],
+      "t": "“Carmel serve famiglie che sono seguaci di Cristo.”"
+    },
+    {
+      "text": "Your faith story",
+      "of": "409079db",
+      "at": [
+        "carmel-christian:families.groups[0].rows[1].label"
+      ],
+      "t": "La vostra storia di fede"
+    },
+    {
+      "text": "A formal interview with both parents is scheduled. “The primary purpose of this interview is for the parents to share their personal story of their faith in Jesus.”",
+      "of": "54013f61",
+      "at": [
+        "carmel-christian:families.groups[0].rows[1].detail"
+      ],
+      "t": "È previsto un colloquio formale con entrambi i genitori. “Lo scopo principale di questo colloquio è che i genitori raccontino la loro storia personale di fede in Gesù.”"
+    },
+    {
+      "text": "“Recommendations from your family's pastor and student's teacher(s) are a required part of the admissions process.”",
+      "of": "0c99b1d2",
+      "at": [
+        "carmel-christian:families.groups[0].rows[2].detail"
+      ],
+      "t": "“Le referenze del pastore della vostra famiglia e dell’insegnante o degli insegnanti dello studente sono una parte obbligatoria della procedura di ammissione.”"
+    },
+    {
+      "text": "One parent or both",
+      "of": "45e6a829",
+      "at": [
+        "carmel-christian:families.groups[0].rows[3].label"
+      ],
+      "t": "Un genitore o entrambi"
+    },
+    {
+      "text": "The public pages do not say whether one parent or both must be a professing Christian.",
+      "of": "31204ddd",
+      "at": [
+        "carmel-christian:families.groups[0].rows[3].detail"
+      ],
+      "t": "Le pagine pubbliche non dicono se uno dei genitori o entrambi debbano essere cristiani che professano la fede."
+    },
+    {
+      "text": "Who writes the pastor’s letter",
+      "of": "fe5a8425",
+      "at": [
+        "carmel-christian:families.groups[0].rows[4].label"
+      ],
+      "t": "Chi scrive la lettera del pastore"
+    },
+    {
+      "text": "The public pages do not say which pastor or church may write it, or what it asks.",
+      "of": "4dd1268f",
+      "at": [
+        "carmel-christian:families.groups[0].rows[4].detail"
+      ],
+      "t": "Le pagine pubbliche non dicono quale pastore o quale chiesa possa scriverla, né che cosa chieda."
+    },
+    {
+      "text": "Students in grades 6–12 have a brief interview with the principal. The public pages do not say whether a student must profess faith.",
+      "of": "f212611c",
+      "at": [
+        "carmel-christian:families.groups[0].rows[5].detail"
+      ],
+      "t": "Gli studenti delle classi 6–12 hanno un breve colloquio con il/la preside. Le pagine pubbliche non dicono se uno studente debba professare la fede."
+    },
+    {
+      "text": "High schoolers “will be required to take a Bible Course each year they are enrolled.”",
+      "of": "88c1307d",
+      "at": [
+        "carmel-christian:families.groups[1].rows[0].detail"
+      ],
+      "t": "Gli studenti della high school “dovranno seguire un corso di Bibbia ogni anno in cui sono iscritti.”"
+    },
+    {
+      "text": "Windy Gap",
+      "of": "a55af72a",
+      "at": [
+        "carmel-christian:families.groups[1].rows[1].label"
+      ],
+      "t": "Windy Gap"
+    },
+    {
+      "text": "Every middle and high school student is expected to attend, unless the principal approves an exception.",
+      "of": "99dbff5b",
+      "at": [
+        "carmel-christian:families.groups[1].rows[1].detail"
+      ],
+      "t": "Ci si aspetta che ogni studente della middle e della high school partecipi, a meno che il/la preside non approvi un’eccezione."
+    },
+    {
+      "text": "Service and missions",
+      "of": "aba7626c",
+      "at": [
+        "carmel-christian:families.groups[1].rows[2].label"
+      ],
+      "t": "Servizio e missioni"
+    },
+    {
+      "text": "To graduate, high schoolers complete “20 service hours (per year that you attend CCS)”, Impact Week each year, and a mission trip.",
+      "of": "3e791d5a",
+      "at": [
+        "carmel-christian:families.groups[1].rows[2].detail"
+      ],
+      "t": "Per diplomarsi, gli studenti della high school completano “20 ore di servizio (per ogni anno in cui frequenti la CCS)”, l’Impact Week ogni anno e un viaggio missionario."
+    },
+    {
+      "text": "Church membership",
+      "of": "94a6936a",
+      "at": [
+        "carmel-christian:families.groups[1].rows[3].label"
+      ],
+      "t": "Appartenenza a una chiesa"
+    },
+    {
+      "text": "The public pages do not say whether a family must belong to or attend a church.",
+      "of": "9dfd7e64",
+      "at": [
+        "carmel-christian:families.groups[1].rows[3].detail"
+      ],
+      "t": "Le pagine pubbliche non dicono se una famiglia debba appartenere a una chiesa o frequentarla."
+    },
+    {
+      "text": "Signing a statement",
+      "of": "a54c79f6",
+      "at": [
+        "carmel-christian:families.groups[1].rows[4].label"
+      ],
+      "t": "Firma di una dichiarazione"
+    },
+    {
+      "text": "The public pages do not say whether parents sign a statement of faith or a family agreement.",
+      "of": "10e9df84",
+      "at": [
+        "carmel-christian:families.groups[1].rows[4].detail"
+      ],
+      "t": "Le pagine pubbliche non dicono se i genitori firmano una dichiarazione di fede o un accordo con la famiglia."
+    },
+    {
+      "text": "For staff",
+      "of": "7abf615e",
+      "at": [
+        "carmel-christian:families.groups[2].name"
+      ],
+      "t": "Per il personale"
+    },
+    {
+      "text": "Teachers and staff",
+      "of": "0f813aa9",
+      "at": [
+        "carmel-christian:families.groups[2].rows[0].label"
+      ],
+      "t": "Insegnanti e personale"
+    },
+    {
+      "text": "“All faculty positions and many staff positions at Carmel Christian School require applicants to be practicing Christians and have a personal relationship with Jesus Christ.”",
+      "of": "ba2ecca4",
+      "at": [
+        "carmel-christian:families.groups[2].rows[0].detail"
+      ],
+      "t": "“Tutti i posti da docente e molti posti del personale alla Carmel Christian School richiedono che i candidati siano cristiani praticanti e abbiano un rapporto personale con Gesù Cristo.”"
+    },
+    {
+      "text": "Partnering with parents.",
+      "of": "aa6f64fa",
+      "at": [
+        "carmel-christian:families.note.strong"
+      ],
+      "t": "Collaborazione con i genitori."
+    },
+    {
+      "text": "“Partnering with parents in the disciple-making education of their children is our primary focus.”",
+      "of": "68d84068",
+      "at": [
+        "carmel-christian:families.note.text"
+      ],
+      "t": "“Collaborare con i genitori nell’educazione dei loro figli, volta a farne discepoli, è il nostro obiettivo principale.”"
+    },
+    {
+      "text": "High schoolers serve 20 hours a year, spend Impact Week each year on a mission, academic or internship project, and take a mission trip before they graduate.",
+      "of": "cb209ebc",
+      "at": [
+        "carmel-christian:service.headline"
+      ],
+      "t": "Gli studenti della high school prestano 20 ore di servizio all’anno, dedicano ogni anno l’Impact Week a un progetto missionario, accademico o di stage, e partecipano a un viaggio missionario prima del diploma."
+    },
+    {
+      "text": "Class mission projects",
+      "of": "b8b40539",
+      "at": [
+        "carmel-christian:service.entries[0].title"
+      ],
+      "t": "Progetti missionari di classe"
+    },
+    {
+      "text": "“Each class participates in a mission project during the school year.” Projects include making cards, collecting donations and partnering with local schools.",
+      "of": "3e91c69a",
+      "at": [
+        "carmel-christian:service.entries[0].text"
+      ],
+      "t": "“Ogni classe partecipa a un progetto missionario durante l’anno scolastico.” Tra i progetti ci sono la preparazione di biglietti, la raccolta di donazioni e la collaborazione con scuole locali."
+    },
+    {
+      "text": "Middle school service",
+      "of": "c566b42f",
+      "at": [
+        "carmel-christian:service.entries[1].title"
+      ],
+      "t": "Servizio alla middle school"
+    },
+    {
+      "text": "The 2026–27 calendar lists Operation Christmas Child for 8th grade in December and a Sudan Interior Missions (SIM) tour for 7th grade in January. Sixth and 7th grade have service days in March.",
+      "of": "062f7209",
+      "at": [
+        "carmel-christian:service.entries[1].text"
+      ],
+      "t": "Il calendario 2026–27 indica Operation Christmas Child per la classe 8 a dicembre e una visita alla Sudan Interior Missions (SIM) per la classe 7 a gennaio. La sesta classe e la classe 7 hanno giornate di servizio a marzo."
+    },
+    {
+      "text": "Impact Week",
+      "of": "3d82050d",
+      "at": [
+        "carmel-christian:service.entries[2].title"
+      ],
+      "t": "Impact Week"
+    },
+    {
+      "text": "Each year, high schoolers choose a “Mission Experience, Academic Experience, or Internship Experience.” Mission trips can be local, national or international.",
+      "of": "523dfdb7",
+      "at": [
+        "carmel-christian:service.entries[2].text"
+      ],
+      "t": "Ogni anno, gli studenti della high school scelgono un’“esperienza missionaria, esperienza accademica o esperienza di stage.” I viaggi missionari possono essere locali, nazionali o internazionali."
+    },
+    {
+      "text": "The tuition sheet lists Impact Week among the costs high school families may pay beyond tuition.",
+      "of": "9a3fdcfb",
+      "at": [
+        "carmel-christian:service.entries[2].muted"
+      ],
+      "t": "Il prospetto delle rette indica l’Impact Week tra i costi che le famiglie della high school possono dover pagare oltre alla retta."
+    },
+    {
+      "text": "The Timothy Project",
+      "of": "57b7b38b",
+      "at": [
+        "carmel-christian:service.entries[3].title"
+      ],
+      "t": "The Timothy Project"
+    },
+    {
+      "text": "High schoolers mentor children in the after-school program one hour a week, Monday to Friday, 3:30–4:30 p.m. Its goal is “to encourage and train high school students to impact the next generation for Christ.”",
+      "of": "b4745c0c",
+      "at": [
+        "carmel-christian:service.entries[3].text"
+      ],
+      "t": "Gli studenti della high school fanno da mentori ai bambini del doposcuola un’ora alla settimana, dal lunedì al venerdì, 3:30–4:30 p.m. Il suo obiettivo è “incoraggiare e formare gli studenti della high school a incidere sulla prossima generazione per Cristo.”"
+    },
+    {
+      "text": "Applications for 2026–27 are closed.",
+      "of": "c0e7335d",
+      "at": [
+        "carmel-christian:service.entries[3].muted"
+      ],
+      "t": "Le domande per il 2026–27 sono chiuse."
+    },
+    {
+      "text": "20 hours a year.",
+      "of": "256248ee",
+      "at": [
+        "carmel-christian:service.note.strong"
+      ],
+      "t": "20 ore all’anno."
+    },
+    {
+      "text": "High schoolers log their hours on a Service Hours Form for the Guidance Office. The form says mission trips “typically fulfill the annual requirement”.",
+      "of": "bce14542",
+      "at": [
+        "carmel-christian:service.note.text"
+      ],
+      "t": "Gli studenti della high school registrano le loro ore su un Service Hours Form (modulo delle ore di servizio) per il Guidance Office (ufficio di orientamento). Il modulo dice che i viaggi missionari “di solito soddisfano il requisito annuale”."
+    },
+    {
+      "text": "The people who lead spiritual life at Carmel Christian. The school directory gives a contact form for each, not an email address.",
+      "of": "7881d6af",
+      "at": [
+        "carmel-christian:staff.headline"
+      ],
+      "t": "Le persone che guidano la vita spirituale alla Carmel Christian. L’elenco del personale della scuola indica per ciascuna un modulo di contatto, non un indirizzo email."
+    },
+    {
+      "text": "Executive Director of Spiritual Life",
+      "of": "43b214f1",
+      "at": [
+        "carmel-christian:staff.people[0].role"
+      ],
+      "t": "Direttore esecutivo/Direttrice esecutiva della vita spirituale"
+    },
+    {
+      "text": "Administrative Assistant for Spiritual Life",
+      "of": "f89457d9",
+      "at": [
+        "carmel-christian:staff.people[1].role"
+      ],
+      "t": "Assistente amministrativo/a della vita spirituale"
+    },
+    {
+      "text": "Bible Teacher, Middle School",
+      "of": "fee36d2a",
+      "at": [
+        "carmel-christian:staff.people[2].role",
+        "carmel-christian:staff.people[3].role"
+      ],
+      "t": "Insegnante di Bibbia, middle school"
+    },
+    {
+      "text": "Bible Teacher, High School",
+      "of": "c98cc87d",
+      "at": [
+        "carmel-christian:staff.people[4].role",
+        "carmel-christian:staff.people[5].role",
+        "carmel-christian:staff.people[6].role",
+        "carmel-christian:staff.people[7].role"
+      ],
+      "t": "Insegnante di Bibbia, high school"
+    },
+    {
+      "text": "IMPACT Assistant, High School",
+      "of": "217d0071",
+      "at": [
+        "carmel-christian:staff.people[8].role"
+      ],
+      "t": "Assistente IMPACT, high school"
+    },
+    {
+      "text": "What teachers do:",
+      "of": "60cd799b",
+      "at": [
+        "carmel-christian:staff.note.strong"
+      ],
+      "t": "Che cosa fanno gli insegnanti:"
+    },
+    {
+      "text": "“We pray for and with our students, creating opportunities for them to confess Christ as their Savior and serve Him as their Lord.”",
+      "of": "dbc98fa7",
+      "at": [
+        "carmel-christian:staff.note.muted"
+      ],
+      "t": "“Preghiamo per i nostri studenti e con loro, creando occasioni perché confessino Cristo come loro Salvatore e Lo servano come loro Signore.”"
+    },
+    {
+      "text": "Prayer groups for parents and grandparents meet through the year, from twice-weekly prayer for dads to a parent prayer ministry.",
+      "of": "590e44bc",
+      "at": [
+        "carmel-christian:parents.headline"
+      ],
+      "t": "Gruppi di preghiera per genitori e nonni si incontrano durante l’anno, dalla preghiera due volte a settimana per i papà a un ministero di preghiera per i genitori."
+    },
+    {
+      "text": "CCS Prayer Ministry",
+      "of": "b90696b8",
+      "at": [
+        "carmel-christian:parents.entries[0].title"
+      ],
+      "t": "CCS Prayer Ministry"
+    },
+    {
+      "text": "“Parents gather monthly to pray for our students, families, faculty, staff & school.” Grandparents are welcome too.",
+      "of": "2aeb700e",
+      "at": [
+        "carmel-christian:parents.entries[0].text"
+      ],
+      "t": "“I genitori si riuniscono ogni mese per pregare per i nostri studenti, le famiglie, i docenti, il personale e la scuola.” Anche i nonni sono i benvenuti."
+    },
+    {
+      "text": "The 2026–27 calendar lists its meetings on Friday mornings at 8:30 in the Carmel Room.",
+      "of": "a0987447",
+      "at": [
+        "carmel-christian:parents.entries[0].muted"
+      ],
+      "t": "Il calendario 2026–27 indica i suoi incontri il venerdì mattina alle 8:30 nella Carmel Room."
+    },
+    {
+      "text": "Dads for Carmel",
+      "of": "9d5b9d90",
+      "at": [
+        "carmel-christian:parents.entries[1].title"
+      ],
+      "t": "Dads for Carmel"
+    },
+    {
+      "text": "A prayer gathering on Tuesdays and Fridays, 7:15–8:15 a.m., in the Prayer Room.",
+      "of": "a7000be0",
+      "at": [
+        "carmel-christian:parents.entries[1].text"
+      ],
+      "t": "Un incontro di preghiera il martedì e il venerdì, 7:15–8:15 a.m., nella Prayer Room."
+    },
+    {
+      "text": "HS Mom’s Prayer",
+      "of": "7cb1597a",
+      "at": [
+        "carmel-christian:parents.entries[2].title"
+      ],
+      "t": "HS Mom’s Prayer"
+    },
+    {
+      "text": "Thursdays, 8:30–8:50 a.m., online most weeks.",
+      "of": "720b93dc",
+      "at": [
+        "carmel-christian:parents.entries[2].text"
+      ],
+      "t": "Il giovedì, 8:30–8:50 a.m., online quasi tutte le settimane."
+    },
+    {
+      "text": "ES Parent Book Study",
+      "of": "b51c60d1",
+      "at": [
+        "carmel-christian:parents.entries[3].title"
+      ],
+      "t": "ES Parent Book Study"
+    },
+    {
+      "text": "The 2026–27 calendar lists it on Monday mornings in the Carmel Room in January and February.",
+      "of": "adbb0fe5",
+      "at": [
+        "carmel-christian:parents.entries[3].text"
+      ],
+      "t": "Il calendario 2026–27 lo indica il lunedì mattina nella Carmel Room, a gennaio e febbraio."
+    },
+    {
+      "text": "Grandparent prayer",
+      "of": "fb333e6c",
+      "at": [
+        "carmel-christian:parents.entries[4].title"
+      ],
+      "t": "Preghiera dei nonni"
+    },
+    {
+      "text": "Grandparent Prayer Walks in August and June, and Grandparent Prayer Gatherings in October, January and April.",
+      "of": "496b080d",
+      "at": [
+        "carmel-christian:parents.entries[4].text"
+      ],
+      "t": "Passeggiate di preghiera dei nonni ad agosto e a giugno, e incontri di preghiera dei nonni a ottobre, gennaio e aprile."
+    },
+    {
+      "text": "Alumni parents",
+      "of": "2ab4512e",
+      "at": [
+        "carmel-christian:parents.entries[5].title"
+      ],
+      "t": "Genitori di ex studenti"
+    },
+    {
+      "text": "An annual Alumni Parent Prayer Gathering and Pack N’ Pray.",
+      "of": "cd37c22e",
+      "at": [
+        "carmel-christian:parents.entries[5].text"
+      ],
+      "t": "Un incontro annuale di preghiera per i genitori di ex studenti (Alumni Parent Prayer Gathering) e il Pack N’ Pray."
+    },
+    {
+      "text": "Parent University",
+      "of": "f77c1a2b",
+      "at": [
+        "carmel-christian:parents.entries[6].title"
+      ],
+      "t": "Parent University"
+    },
+    {
+      "text": "The school lists Parent University: “Resources for parents to grow spiritually and to enhance parenting skills”.",
+      "of": "11c75e6b",
+      "at": [
+        "carmel-christian:parents.entries[6].text"
+      ],
+      "t": "La scuola indica la Parent University: “Risorse per i genitori per crescere spiritualmente e migliorare le capacità educative”."
+    },
+    {
+      "text": "It does not publish what is offered.",
+      "of": "4e8d5118",
+      "at": [
+        "carmel-christian:parents.entries[6].muted"
+      ],
+      "t": "Non pubblica che cosa offre."
+    },
+    {
+      "text": "Is chapel attendance required, and is there a chapel uniform?",
+      "of": "563229c6",
+      "at": [
+        "carmel-christian:ask.questions[0]"
+      ],
+      "t": "La partecipazione alla funzione religiosa è obbligatoria, e c’è una divisa per le funzioni?"
+    },
+    {
+      "text": "Must one parent or both be professing Christians?",
+      "of": "bd2b5562",
+      "at": [
+        "carmel-christian:ask.questions[1]"
+      ],
+      "t": "Uno dei genitori o entrambi devono essere cristiani che professano la fede?"
+    },
+    {
+      "text": "Which pastors may write the pastor’s recommendation, and what does it ask?",
+      "of": "e3b6c0a4",
+      "at": [
+        "carmel-christian:ask.questions[2]"
+      ],
+      "t": "Quali pastori possono scrivere la referenza del pastore, e che cosa chiede?"
+    },
+    {
+      "text": "Must a student profess faith, and what does the 6th–12th grade student interview cover?",
+      "of": "e2f573c0",
+      "at": [
+        "carmel-christian:ask.questions[3]"
+      ],
+      "t": "Uno studente deve professare la fede, e che cosa riguarda il colloquio per gli studenti di 6ª–12ª classe?"
+    },
+    {
+      "text": "Do parents sign a statement of faith or a family agreement, and must families belong to a church?",
+      "of": "41f68e80",
+      "at": [
+        "carmel-christian:ask.questions[4]"
+      ],
+      "t": "I genitori firmano una dichiarazione di fede o un accordo con la famiglia, e le famiglie devono appartenere a una chiesa?"
+    },
+    {
+      "text": "How many credits does each high school Bible course carry, and what does a student who joins in 10th–12th grade take?",
+      "of": "6e71f504",
+      "at": [
+        "carmel-christian:ask.questions[5]"
+      ],
+      "t": "Quanti crediti vale ciascun corso di Bibbia della high school, e che cosa segue uno studente che arriva in 10ª–12ª classe?"
+    },
+    {
+      "text": "Is Windy Gap included in tuition, and who leads it?",
+      "of": "f8970459",
+      "at": [
+        "carmel-christian:ask.questions[7]"
+      ],
+      "t": "Windy Gap è compreso nella retta, e chi guida il ritiro?"
+    },
+    {
+      "text": "Is Imago Dei Week this year’s Connexion Week? The school’s pages name both.",
+      "of": "4e03cf14",
+      "at": [
+        "carmel-christian:ask.questions[8]"
+      ],
+      "t": "L’Imago Dei Week è la Connexion Week di quest’anno? Le pagine della scuola le nominano entrambe."
+    },
+    {
+      "text": "When is Impact Week in 2026–27, and where do its mission trips go?",
+      "of": "0c5db774",
+      "at": [
+        "carmel-christian:ask.questions[9]"
+      ],
+      "t": "Quando si terrà l’Impact Week nel 2026–27, e dove vanno i suoi viaggi missionari?"
+    },
+    {
+      "text": "Is Christian Leadership for 6th–7th grade or 7th–8th? The school’s pages give both.",
+      "of": "3823f5a8",
+      "at": [
+        "carmel-christian:ask.questions[10]"
+      ],
+      "t": "Christian Leadership è per la 6ª–7ª classe o per la 7ª–8ª? Le pagine della scuola indicano entrambe."
+    },
+    {
+      "text": "What does Parent University offer?",
+      "of": "005fc763",
+      "at": [
+        "carmel-christian:ask.questions[11]"
+      ],
+      "t": "Che cosa offre la Parent University?"
+    },
+    {
+      "text": "What does the Executive Director of Spiritual Life lead?",
+      "of": "b840103a",
+      "at": [
+        "carmel-christian:ask.questions[12]"
+      ],
+      "t": "Che cosa guida il direttore esecutivo/la direttrice esecutiva della vita spirituale?"
+    },
+    {
+      "text": "How many members sit on the school board? The board page says twelve and lists thirteen names.",
+      "of": "9f9cfa7a",
+      "at": [
+        "carmel-christian:ask.questions[13]"
+      ],
+      "t": "Quanti membri fanno parte del consiglio della scuola? La pagina del consiglio dice dodici ed elenca tredici nomi."
+    },
+    {
+      "text": "November 28, 2026",
+      "of": "a63657ad",
+      "at": [
+        "carmel-christian:ask.asOf"
+      ],
+      "t": "28 novembre 2026"
+    },
+    {
       "text": "Hickory Grove Christian School is “a ministry of Hickory Grove Baptist Church”. The church started it in 1995. Students take Bible as a core class every year, and the church’s pastors teach in chapel.",
       "of": "4b2d51ae",
       "at": [
@@ -3028,14 +4680,6 @@
       "t": "“dal Kindergarten alla classe 12”"
     },
     {
-      "text": "Bible credits to graduate",
-      "of": "0462af41",
-      "at": [
-        "hickory-grove-christian:stats[2].label"
-      ],
-      "t": "crediti di Bibbia per diplomarsi"
-    },
-    {
       "text": "one Bible course each year of high school, of 27 credits in all",
       "of": "eb9a213b",
       "at": [
@@ -3066,14 +4710,6 @@
         "hickory-grove-christian:chapel.headline"
       ],
       "t": "La funzione religiosa si tiene dieci volte all’anno, soprattutto il giovedì mattina. Prima partecipano gli alunni delle elementari, poi la middle school e la high school. Insegnano i pastori della Hickory Grove Baptist Church, e gli studenti aiutano a guidare la musica."
-    },
-    {
-      "text": "Elementary chapel",
-      "of": "ae9892da",
-      "at": [
-        "hickory-grove-christian:chapel.entries[0].title"
-      ],
-      "t": "Funzione delle elementari"
     },
     {
       "text": "At 8:00 AM on chapel mornings. The 2026–27 series “follows men and women of the Bible who took a stand for God.”",
@@ -3244,22 +4880,6 @@
       "t": "Gli alunni delle elementari “imparano a memoria circa un versetto biblico ogni settimana”."
     },
     {
-      "text": "Elementary School",
-      "of": "444c2b2d",
-      "at": [
-        "hickory-grove-christian:classes.groups[0].name"
-      ],
-      "t": "Elementary School"
-    },
-    {
-      "text": "Bible every day",
-      "of": "9d765c6c",
-      "at": [
-        "hickory-grove-christian:classes.groups[0].tally"
-      ],
-      "t": "Bibbia ogni giorno"
-    },
-    {
       "text": "Kindergarten–Grade 5",
       "of": "edc71672",
       "at": [
@@ -3362,14 +4982,6 @@
         "hickory-grove-christian:classes.groups[1].rows[3].detail"
       ],
       "t": "Tra i corsi ci sono Becoming a Young Man of God e Becoming a Young Woman of God (classi 7–8), Student on Mission e Christian Leadership per alcuni studenti selezionati della classe 8."
-    },
-    {
-      "text": "4 Bible credits to graduate",
-      "of": "f3ba47fd",
-      "at": [
-        "hickory-grove-christian:classes.groups[2].tally"
-      ],
-      "t": "4 crediti di Bibbia per diplomarsi"
     },
     {
       "text": "College prep or honors. Students “survey the entire Bible through broad themes”.",
@@ -3514,14 +5126,6 @@
         "hickory-grove-christian:groups.entries[2].text"
       ],
       "t": "Il “pastore per il discepolato degli studenti” della chiesa “è nel campus e disponibile per colloqui individuali con gli studenti”."
-    },
-    {
-      "text": "Christian Leadership",
-      "of": "7dddde73",
-      "at": [
-        "hickory-grove-christian:groups.entries[3].title"
-      ],
-      "t": "Christian Leadership"
     },
     {
       "text": "A course for selected 8th graders, who “will be expected to commit to serving as campus leaders throughout the entire school year.”",

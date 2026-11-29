@@ -1,7 +1,7 @@
 ---
 name: cmfaithlife
 title: Add Carmel Christian School to Faith & Spiritual Life, with a new Sponsoring Church card
-status: english-done
+status: implemented
 phases: 2
 created: 2026-11-28
 branch: feat/cmfaithlife
@@ -575,3 +575,46 @@ caps reviews at two, and the developer asked for this one): 2 found, 2 confirmed
 **Pass 4, requested by the developer** (fix diff `202e5f8a..52b8062f`): 0 found. Both pass-3 fixes
 confirmed; nothing fixed after this pass, so nothing is left un-reviewed. Open: none.
 
+
+**English approved by the user, 2026-11-28** (the `/implement cmfaithlife — Phase 2` request:
+"The English page is approved"). Phase 2 started in a fresh window.
+
+### Phase 2 (2026-11-28)
+
+Run in a fresh window from the plan alone. Two deviations, below.
+
+- **Claude Design (step 1):** `Faith & Spiritual Life Section - Carmel Christian` (11 cards,
+  44,970 bytes) and `Home` (Carmel 10 research areas, 578 source documents) re-captured at
+  `ebbe7628`. `app-css/app-4.css` was re-written for the new card's rules (37,172 → 37,412
+  bytes); `app-1.css` to `app-3.css` were already identical. All four files written and
+  verified byte for byte with `design:verify`. `As Built - Index.md` gained the Carmel row,
+  Home's new commit and a refresh note. `design-sync.md`'s two capture commands now name
+  `ebbe7628`.
+- **Splices:** faith 523 kept, 196 added, 0 dropped; Clubs 1009/2/2; Financial Aid 994/1/1;
+  Course Offerings 3208/0/0, in all nine locales, exactly as planned.
+- **Translation:** one translator per locale wrote a stamp→translation map in the
+  scratchpad, applied centrally by stamp and asserted against `main`: per locale 196 faith,
+  2 Clubs and 1 Financial Aid units filled, 0 other `t` changed, 0 empty. The 21 faith units
+  identical to English are all kept names.
+- **Chrome:** both keys in all ten catalogs (grep). `faith.churchName` ends in `।` in `bn`
+  and `hi`, as `faith.mission` does there.
+- **Deviation 1, ar card title:** the translator's *الكنيسة الراعية* was replaced centrally
+  by its own longer alternative, *الكنيسة الراعية للمدرسة*, because *راعي* also means
+  "pastor" in this area.
+- **Deviation 2, fa RTL fix found in the browser:** the card's bold Latin church name, its
+  period and a quote opening in Latin formed one left-to-right run, drawing the opening
+  `«` inside it. The fa quote now opens with *مدرسهٔ*, as ar's opens with an Arabic word.
+  Re-measured in Chrome: fixed. Recorded in NOTES.md as a shape to watch.
+- **Checks:** `npm run build` green, including `check:live` (red in Phase 1, by design),
+  `check:runtime`, `check:chrome`, `check:dates` and `check:moneytext`. `check:fr`,
+  `check:bidi`, `check:fa`, `check:hi` pass; `check_figures.py` and `check:sepdrift` pass for
+  all nine; `check:digits` 1,791 new units, 0 flagged; `i18n:leaks` area hits are only the
+  three recorded keeps.
+- **Browser (real Chrome, headless, every card open):** Carmel in es, fa and hi at 1280 and
+  fa, ar and es at 390: 11 cards, the new title translated, 11 articles with both `…`
+  mid-article, no Carmel English sentence left on the page, overflow 0, and in fa/ar 50
+  ranges with 0 drawn reversed.
+- **Audits (full sweep, since components and catalogs changed):** `audit:daterender` clean in
+  all nine locales (1,339 s); `audit:moneyrender` clean in es and fr (297 s).
+- **Phase 2 is not reviewed** (per `/implement`). The rollout note in NOTES.md lists the
+  soft spots for a native reviewer.
