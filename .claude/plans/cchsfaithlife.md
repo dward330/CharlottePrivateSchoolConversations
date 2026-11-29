@@ -429,3 +429,25 @@ For the user at the English review. Each has a default.
   `verify`). **Default:** keep the half-quote.
 - **The Clubs Service card** still cites the 2025-2026 Handbook for rules the 2026-27 Handbook restates
   (one with a different deadline). **Default:** leave it for the Clubs refresh (decision 7).
+
+## Implementation notes
+
+### Phase 1 deviations (2026-11-29)
+
+- **Step 2, a name withheld in the research.** File 1's service-club list named one club for a
+  person, and no school page says whether that person is an adult. Under the Student-name
+  standard it is now `[name withheld]` in the research file. The same club is already in the
+  shipped Clubs catalog (`src/data/clubCatalog.ts`); that row is outside this plan and is left
+  for the user's call.
+- **Step 4, date-only note rebuilds reverted.** The ingest also re-stamped the four shipped
+  faith notes with a new "Rebuilt" date and changed nothing else; those four were restored to
+  `main` so the diff holds only Charlotte Catholic.
+- **Step 8, one more README sentence.** The "Eleven cards" paragraph said no school but
+  Carmel holds Sponsoring Church, which this school makes false; it now names Charlotte
+  Catholic too. The same sentence in `design-sync.md` ("which only Carmel holds") was fixed in
+  step 10.
+- **Step 3 skipped** by its own rule: built the same day as the re-verification (2026-11-29).
+- **Step 11, `check:live`** is red only on the two re-worded Clubs stamps × 9 locales, as the
+  plan expects. The build chain stops there, so the eight checks after it were run by hand:
+  `check:chrome`, `check:runtime`, `check:moneytext`, `check:dates`, `check:spans`,
+  `check:news`, `check:photos`, `check:cardlink`, all green.
