@@ -572,3 +572,6 @@ caps reviews at two, and the developer asked for this one): 2 found, 2 confirmed
   school's Give page says gifts to the school go through the Foundation. But the return gives no
   school-level aid figure, and this report does not present one."; Phase 2 step 4b updated).
 
+**Pass 4, requested by the developer** (fix diff `202e5f8a..52b8062f`): 0 found. Both pass-3 fixes
+confirmed; nothing fixed after this pass, so nothing is left un-reviewed. Open: none.
+
