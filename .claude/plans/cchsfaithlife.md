@@ -627,5 +627,12 @@ These fixes are not re-reviewed (fixed, not re-reviewed). Open: none.
   (31 s). The scope left out Compare Student Clubs, so a direct probe checked Charlotte
   Catholic's page and that Compare view in all nine locales: 0 English-form `March 1` /
   `April 1` on either.
+- **Claude Design (step 6):** `Home` re-captured at `2f90ba9a` (18,734 bytes; Charlotte
+  Catholic 10 research areas, the site 580 source documents), written with `finalize_plan` +
+  `write_files` and verified byte for byte with `design:verify`. `As Built - Index.md` gained
+  Home's new commit and a refresh note, and its Carmel row's "only Carmel holds it" now reads
+  "first held by Carmel" (the same fix Phase 1 made in `design-sync.md`); also verified byte
+  for byte. `design-sync.md`'s Home command names `2f90ba9a` and gains a drift-closed note.
+  No CSS or component changed, so `app-css/` was not re-written.
 - **Phase 2 is not reviewed** (per `/implement`). The rollout note in NOTES.md lists the soft
   spots for a native reviewer.
