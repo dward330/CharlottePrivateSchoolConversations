@@ -74,8 +74,11 @@ The rule is *fill every card the school publishes enough for*, never "match its 
   old magazine, a preview-host page, a search-engine summary, anything read by eye from an
   image. Mark it LEAD in the research file and print nothing from it.
 - **This school only.** No comparison with another school's beliefs or practices.
-- **Compare stays off** (`COMPARE_DEFERRED_TOPICS`) and the area stays out of the
-  `/add-school` floor (`FLOOR_EXCLUDED_AREAS`).
+- **The area is on Compare** (plan `faithcompare`, 2026-11-30) through eleven `faith-*`
+  rows, opening on the schools that hold it. A new faith school needs **its eleven
+  Compare cells**, drafted in the plan from the cards (Step 8), and `npm run
+  check:faithrows` fails the build until they exist. The area and its rows stay out of
+  the `/add-school` floor (`FLOOR_EXCLUDED_AREAS`, `FLOOR_EXCLUDED_TOPICS`).
 
 ## Step 0 — which school
 
@@ -224,6 +227,12 @@ Invoke the `plan` skill with a brief carrying everything a fresh window needs:
   every place the school's own pages disagree;
 - the LEADs, marked as not to be printed;
 - the colors;
+- **the eleven Compare cells** (`faith-*` rows in `src/data/metricValues.ts`: value,
+  sub-line and tooltip each), drafted from the cards above. A requirement the pages do
+  not state is `Not stated` and an offering they do not publish is `None published`,
+  never `null`. No cell counts statement-of-faith articles. Name the What It Asks of
+  Families row behind each of the four requirement cells, for the `LINKS` table in
+  `scripts/check_faith_compare_rows.mjs`;
 - the second-place findings from `review-lessons.md` item 9, with any edit they need in
   another area's data file;
 - the hard constraints above.
@@ -232,7 +241,8 @@ Invoke the `plan` skill with a brief carrying everything a fresh window needs:
 
 - It is **two-phase** (English first, then every locale in `PROSE_TRANSLATED`).
 - Phase 1 writes `src/data/faithLife/<slug>.ts`, registers it in `PROGRAMS` in
-  `src/data/faithLife.ts`, ingests the research, and adds **no component, CSS, chrome key
+  `src/data/faithLife.ts`, ingests the research, adds the school's cells to the eleven
+  `faith-*` Compare rows and its `LINKS` entries to `check:faithrows`, and adds **no component, CSS, chrome key
   or extractor rule** unless a new card was approved. `npm run i18n:report -- --residual`
   must still report 0 unclassified fields.
 - A data-only add needs **no design step**, with one exception: the design project's

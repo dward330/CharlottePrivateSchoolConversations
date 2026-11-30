@@ -54,6 +54,21 @@
         "npm run check:consistency -- --report",
         "npm run check:matrices"
       ]
+    },
+    {
+      "id": "faith-spiritual-life",
+      "title": "Faith & Spiritual Life cards (What It Asks of Families, chapel, classes, retreats, service, Sponsoring Church)",
+      "triggers": [
+        "src/data/faithLife/**",
+        "source-material/faith-spiritual-life/**"
+      ],
+      "review": [
+        { "file": "src/data/metricValues.ts", "field": "the eleven faith-* Compare rows: values, subs and quals for the school", "why": "typed restatements of the faith cards (plan faithcompare); check:faithrows ties the four requirement rows to the families rows' NOT STATED status" },
+        { "file": "src/data/overlays/metric-values.<lang>.json", "field": "changed faith-* units", "why": "translation (Phase 2): re-splice by stamp" }
+      ],
+      "commands": [
+        "npm run check:faithrows"
+      ]
     }
   ]
 }

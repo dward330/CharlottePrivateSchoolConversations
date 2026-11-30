@@ -11,8 +11,12 @@ plan `cdfaithlife`), Carmel Christian School the fourth (2026-11-28, plan
 It has no Sponsoring Church card, because no school page names a sponsoring parish or
 diocese, and no statement of faith, because the school publishes none. The area is for
 faith-based schools only. It
-is off Compare (`COMPARE_DEFERRED_TOPICS`) and out of the `/add-school` area floor
-(`FLOOR_EXCLUDED_AREAS`).
+is on Compare (plan `faithcompare`, 2026-11-30) through eleven `faith-*` rows in
+`src/data/metricValues.ts`, and Compare opens that topic on the schools that hold the
+area, Trinity (K–8) included. Every cell restates a card here, and `npm run
+check:faithrows` (in the build) fails until a new school has its eleven cells and its
+requirement cells agree with its What It Asks of Families rows. The area and its rows
+are out of the `/add-school` floor (`FLOOR_EXCLUDED_AREAS`, `FLOOR_EXCLUDED_TOPICS`).
 
 ## Two gates
 

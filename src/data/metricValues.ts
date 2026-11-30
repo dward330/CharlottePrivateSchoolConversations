@@ -2985,6 +2985,547 @@ export const VALUE_METRICS: ValueMetric[] = [
       'providence-day': { kind: 'scope', text: '692.5 points, in NCISAA 4A. Also won in 2020–21, 2022–23, 2023–24 and 2024–25.' },
     },
   },
+  /* ---------------------------------------- Faith & Spiritual Life -- */
+  // Faith & Spiritual Life rows, user-approved 2026-11-30 (plan `faithcompare`).
+  // Every cell restates a fact on that school's src/data/faithLife/<slug>.ts
+  // cards, each cited in source-material/faith-spiritual-life/<slug>/, and
+  // `npm run check:faithrows` (chained into the build) holds the cells to the
+  // cards. All eleven are `compareOnly`, because the section's stat strip is the
+  // program's own `stats`; `noLead`, because no value is better than another
+  // (a family that wants weekly chapel and one that wants none read the same
+  // row); `textValues`, because the values are phrases. "Not stated" means the
+  // school's public pages do not say, never "not required". No row ever
+  // carries a count of statement-of-faith articles. `values` lists exactly the
+  // schools that hold the area. These rows are APPENDED LAST so no overlay
+  // `[N]` path shifts; check:faithrows asserts they stay there.
+  {
+    topic: 'faith-spiritual-life',
+    key: 'faith-tradition',
+    label: 'Church tradition',
+    note: 'The Christian tradition each school belongs to. Beneath, the church or diocese that runs it, where the school names one.',
+    compareOnly: true,
+    noLead: true,
+    textValues: true,
+    values: {
+      'carmel-christian': 'Baptist',
+      'charlotte-catholic': 'Catholic',
+      'charlotte-christian': 'Non-denominational',
+      'covenant-day': 'Presbyterian (PCA)',
+      'hickory-grove-christian': 'Baptist',
+      'trinity-episcopal': 'Episcopal',
+    },
+    subs: {
+      'carmel-christian': 'a ministry of Carmel Baptist Church',
+      'charlotte-catholic': 'Diocese of Charlotte',
+      'charlotte-christian': 'independent of any church',
+      'covenant-day': 'a ministry of Christ Covenant Church',
+      'hickory-grove-christian': 'a ministry of Hickory Grove Baptist Church',
+    },
+    quals: {
+      'carmel-christian': {
+        kind: 'scope',
+        text: 'The school board is a committee of the church, made up of twelve church members.',
+      },
+      'charlotte-catholic': {
+        kind: 'scope',
+        text: 'One of the diocese’s schools in the Mecklenburg Area Catholic Schools (MACS) system. MACS handles admissions.',
+      },
+      'charlotte-christian': {
+        kind: 'scope',
+        text: 'The school says it “is not under the direction, influence or support of any particular church.” Its trustees, teachers and students come from various denominations.',
+      },
+      'covenant-day': {
+        kind: 'scope',
+        text: 'The church is a congregation in the Presbyterian Church in America. Its elders appoint the school’s Board of Trustees.',
+      },
+      'hickory-grove-christian': {
+        kind: 'scope',
+        text: 'The church started the school in 1995. Its pastors teach in chapel.',
+      },
+      'trinity-episcopal': {
+        kind: 'scope',
+        text: 'The school says its roots are “in the Episcopal Church”. Its pages name no sponsoring parish or diocese.',
+      },
+    },
+  },
+  {
+    topic: 'faith-spiritual-life',
+    key: 'faith-family-faith',
+    label: 'A family’s faith at admission',
+    note: 'What each school’s public pages say about a family’s own faith when it applies. “Not stated” means the pages do not say. It does not mean “not required”.',
+    compareOnly: true,
+    noLead: true,
+    textValues: true,
+    values: {
+      'carmel-christian': 'Christ-following families',
+      'charlotte-catholic': 'Not stated',
+      'charlotte-christian': 'Not stated',
+      'covenant-day': 'One Christian parent',
+      'hickory-grove-christian': 'Not stated',
+      'trinity-episcopal': 'Any faith or none',
+    },
+    subs: {
+      'covenant-day': 'active in a local church',
+    },
+    quals: {
+      'carmel-christian': {
+        kind: 'scope',
+        text: '“Carmel serves families who are Christ-followers.” Both parents are interviewed about their faith, and the pages do not say whether one parent or both must be Christian.',
+      },
+      'charlotte-catholic': {
+        kind: 'scope',
+        text: 'The public pages do not say whether a family must be Catholic to apply. The handbook says “not all our students are Catholic”.',
+      },
+      'charlotte-christian': {
+        kind: 'scope',
+        text: 'The public pages do not say whether a parent must be a Christian or attend a church. Applicants to grades 5–12 answer written questions about their faith.',
+      },
+      'covenant-day': {
+        kind: 'scope',
+        text: 'The school partners with families where “at least one parent is a Christ-follower and is actively involved in a local Christian church.” Parents discuss their Christian testimony at the interview.',
+      },
+      'hickory-grove-christian': {
+        kind: 'scope',
+        text: 'The public pages do not say whether a parent must be a Christian or belong to a church. The family interview covers the school’s mission and Statement of Faith.',
+      },
+      'trinity-episcopal': {
+        kind: 'scope',
+        text: 'The school nurtures students’ spirituality “whether they come from a certain faith tradition or no faith background”. It says “Our mission is not to convert”.',
+      },
+    },
+  },
+  {
+    topic: 'faith-spiritual-life',
+    key: 'faith-pastor-reference',
+    label: 'Pastor’s reference to apply',
+    note: 'Whether the published application steps ask for a recommendation from the family’s pastor.',
+    compareOnly: true,
+    noLead: true,
+    textValues: true,
+    values: {
+      'carmel-christian': 'Required',
+      'charlotte-catholic': 'Not stated',
+      'charlotte-christian': 'Not stated',
+      'covenant-day': 'Required',
+      'hickory-grove-christian': 'Required',
+      'trinity-episcopal': 'Not stated',
+    },
+    subs: {
+      'covenant-day': 'grades JK–11',
+      'hickory-grove-christian': 'every grade',
+    },
+    quals: {
+      'carmel-christian': {
+        kind: 'scope',
+        text: '“Recommendations from your family\'s pastor and student\'s teacher(s) are a required part of the admissions process.”',
+      },
+      'charlotte-catholic': {
+        kind: 'scope',
+        text: 'The public pages do not say whether admission asks for a pastor’s letter or proof of parish membership.',
+      },
+      'charlotte-christian': {
+        kind: 'scope',
+        text: 'None is listed in the published application steps or checklists.',
+      },
+      'covenant-day': {
+        kind: 'scope',
+        text: 'If you do not know your senior pastor, another pastor, an elder, a deacon or a ministry leader who knows your family may write it.',
+      },
+      'hickory-grove-christian': {
+        kind: 'scope',
+        text: 'Every grade’s checklist lists a recommendation form from the family’s pastor.',
+      },
+      'trinity-episcopal': {
+        kind: 'scope',
+        text: 'The published application steps list no faith step. The online application is behind a login.',
+      },
+    },
+  },
+  {
+    topic: 'faith-spiritual-life',
+    key: 'faith-staff-faith',
+    label: 'Teachers must share the faith',
+    note: 'Whether the school’s public pages require teachers to hold its faith.',
+    compareOnly: true,
+    noLead: true,
+    textValues: true,
+    values: {
+      'carmel-christian': 'Required for teachers',
+      'charlotte-catholic': 'Not stated',
+      'charlotte-christian': 'Required',
+      'covenant-day': 'Required',
+      'hickory-grove-christian': 'Required',
+      'trinity-episcopal': 'Not stated',
+    },
+    subs: {
+      'carmel-christian': 'and many staff roles',
+    },
+    quals: {
+      'carmel-christian': {
+        kind: 'scope',
+        text: '“All faculty positions and many staff positions at Carmel Christian School require applicants to be practicing Christians and have a personal relationship with Jesus Christ.”',
+      },
+      'charlotte-catholic': {
+        kind: 'scope',
+        text: 'The employment page describes “an immersive, accessible and authentically Catholic environment”. It does not state a faith requirement for staff.',
+      },
+      'charlotte-christian': {
+        kind: 'scope',
+        text: '“All individuals applying for employment must be willing to serve Christ in the daily performance of their duties and to fully support our statement of faith.”',
+      },
+      'covenant-day': {
+        kind: 'scope',
+        text: 'All staff “must subscribe to the Reformed faith and that doctrine as set forth in the Westminster Confession of Faith”.',
+      },
+      'hickory-grove-christian': {
+        kind: 'scope',
+        text: 'The job posting asks for a “Committed Christian in agreement with the school’s Statement of Faith” who is “Active in a local bible-believing church.”',
+      },
+      'trinity-episcopal': {
+        kind: 'scope',
+        text: 'Job postings ask for “a commitment to our three primary values of scholarship, diversity, and spirituality”. The pages do not say whether staff must share a faith.',
+      },
+    },
+  },
+  {
+    topic: 'faith-spiritual-life',
+    key: 'faith-worship-required',
+    label: 'Is chapel or Mass required?',
+    note: 'Whether each school’s public pages say a student must attend. “Not stated” means the pages do not say. It does not mean “not required”.',
+    compareOnly: true,
+    noLead: true,
+    textValues: true,
+    values: {
+      'carmel-christian': 'Not stated',
+      'charlotte-catholic': 'Required',
+      'charlotte-christian': 'Not stated',
+      'covenant-day': 'Not stated',
+      'hickory-grove-christian': 'Not stated',
+      'trinity-episcopal': 'Not stated',
+    },
+    subs: {
+      'charlotte-catholic': 'Catholic or not',
+    },
+    quals: {
+      'carmel-christian': {
+        kind: 'scope',
+        text: 'The public pages do not say whether chapel is required.',
+      },
+      'charlotte-catholic': {
+        kind: 'scope',
+        text: 'The handbook says “it is required that all students attend Mass demonstrating reverence and respect.” Juniors and seniors who miss more than two in a semester lose their exam exemptions.',
+      },
+      'charlotte-christian': {
+        kind: 'scope',
+        text: 'The public pages do not say whether chapel is required.',
+      },
+      'covenant-day': {
+        kind: 'scope',
+        text: 'The public pages do not say whether chapel is required.',
+      },
+      'hickory-grove-christian': {
+        kind: 'scope',
+        text: 'The public pages do not say whether chapel is required. Students in grades 6–12 wear Honor Dress to chapel.',
+      },
+      'trinity-episcopal': {
+        kind: 'scope',
+        text: 'The school says “The entire Trinity Episcopal School community gathers” for Friday chapel. Its pages do not say whether a family may opt a child out.',
+      },
+    },
+  },
+  {
+    topic: 'faith-spiritual-life',
+    key: 'faith-worship',
+    label: 'Chapel or Mass',
+    note: 'How often students gather for worship, on each school’s 2026–27 calendar.',
+    compareOnly: true,
+    noLead: true,
+    textValues: true,
+    values: {
+      'carmel-christian': 'Weekly',
+      'charlotte-catholic': 'Weekly Mass',
+      'charlotte-christian': 'Weekly',
+      'covenant-day': 'Weekly',
+      'hickory-grove-christian': '10 a year',
+      'trinity-episcopal': 'Weekly',
+    },
+    subs: {
+      'carmel-christian': 'Wednesdays or Thursdays',
+      'charlotte-catholic': 'Mass on campus 5 days a week',
+      'charlotte-christian': 'each division has its own',
+      'covenant-day': 'grouped by age',
+      'hickory-grove-christian': 'mostly Thursday mornings',
+      'trinity-episcopal': '3 times a week in Middle School',
+    },
+    quals: {
+      'carmel-christian': {
+        kind: 'scope',
+        text: 'Elementary on Wednesdays, middle and high school on Thursdays. Student praise bands lead the worship.',
+      },
+      'charlotte-catholic': {
+        kind: 'scope',
+        text: 'All-School Mass is on Wednesdays, and Mass is said on campus the other four days. Adoration is held every Friday, and Confession is offered four days a week.',
+      },
+      'charlotte-christian': {
+        kind: 'scope',
+        text: 'Lower School on Thursdays, Middle School on Tuesdays and Upper School on Wednesdays. The whole school gathers for four more chapels a year.',
+      },
+      'covenant-day': {
+        kind: 'scope',
+        text: 'Chapels have praise songs, Scripture and a message. The whole school also gathers in the church’s Worship Center.',
+      },
+      'hickory-grove-christian': {
+        kind: 'scope',
+        text: 'Eight split mornings and two all-school chapels. High schoolers also hear a devotion every Wednesday.',
+      },
+      'trinity-episcopal': {
+        kind: 'scope',
+        text: 'The whole school meets for K-8 Chapel on Fridays. Each Lower School group also has its own chapel every other week.',
+      },
+    },
+  },
+  {
+    topic: 'faith-spiritual-life',
+    key: 'faith-classes',
+    label: 'Bible or theology class',
+    note: 'How often a student takes a faith class. Beneath, the credits a high schooler needs to graduate.',
+    compareOnly: true,
+    noLead: true,
+    textValues: true,
+    values: {
+      'carmel-christian': 'Every year, K–12',
+      'charlotte-catholic': 'Every semester, 9–12',
+      'charlotte-christian': 'Every year, JK–12',
+      'covenant-day': 'Every year, JK–12',
+      'hickory-grove-christian': 'Every year, K–12',
+      'trinity-episcopal': 'Every week, K–8',
+    },
+    subs: {
+      'carmel-christian': '4 credits to graduate',
+      'charlotte-catholic': '4.0 credits to graduate',
+      'charlotte-christian': '4 credits to graduate',
+      'covenant-day': '3.5 units to graduate',
+      'hickory-grove-christian': '4 credits to graduate',
+    },
+    quals: {
+      'carmel-christian': {
+        kind: 'scope',
+        text: 'High schoolers “will be required to take a Bible Course each year they are enrolled.” Bible is 4 of the 27 credits needed to graduate.',
+      },
+      'charlotte-catholic': {
+        kind: 'scope',
+        text: 'Eight theology courses, one each semester. Freshmen also take philosophy.',
+      },
+      'charlotte-christian': {
+        kind: 'scope',
+        text: '“Students must complete a Bible class each year they are enrolled at Charlotte Christian School.”',
+      },
+      'covenant-day': {
+        kind: 'scope',
+        text: 'High schoolers “must be enrolled in a Bible course each year”. Bible is 3.5 of the 25 units needed to graduate.',
+      },
+      'hickory-grove-christian': {
+        kind: 'scope',
+        text: '“Bible classes are mandatory at the elementary, middle, and high school levels”. Bible is 4 of the 27 credits needed to graduate.',
+      },
+      'trinity-episcopal': {
+        kind: 'scope',
+        text: 'Faith Studies covers the Bible and world faiths. Each Middle School grade has its own course, ending with World Religions in 8th grade.',
+      },
+    },
+  },
+  {
+    topic: 'faith-spiritual-life',
+    key: 'faith-retreats',
+    label: 'Retreats',
+    note: 'Which students go on a faith retreat, as each school publishes it.',
+    compareOnly: true,
+    noLead: true,
+    textValues: true,
+    values: {
+      'carmel-christian': 'Middle and high school',
+      'charlotte-catholic': 'Every grade, every year',
+      'charlotte-christian': 'Every division',
+      'covenant-day': 'Middle and high school',
+      'hickory-grove-christian': 'None published',
+      'trinity-episcopal': 'Middle School',
+    },
+    subs: {
+      'carmel-christian': 'every student expected',
+      'charlotte-catholic': 'required',
+      'charlotte-christian': 'included in tuition',
+      'covenant-day': 'included in tuition',
+    },
+    quals: {
+      'carmel-christian': {
+        kind: 'scope',
+        text: 'A fall retreat at Windy Gap, a Young Life camp in the North Carolina mountains. Younger grades have a spiritual emphasis week.',
+      },
+      'charlotte-catholic': {
+        kind: 'scope',
+        text: 'At Camp Thunderbird. The school says “Grade level retreats are mandatory and part of the CCHS curriculum.”',
+      },
+      'charlotte-christian': {
+        kind: 'scope',
+        text: 'Lower School has a full day of Camp S.L.A.M. (Spiritual Life and Meaning) activities. Middle School goes to Carolina Point and Upper School to Windy Gap, both in the North Carolina mountains.',
+      },
+      'covenant-day': {
+        kind: 'scope',
+        text: 'Both start each year with a retreat at Windy Gap.',
+      },
+      'hickory-grove-christian': {
+        kind: 'scope',
+        text: 'The school’s pages describe no retreat.',
+      },
+      'trinity-episcopal': {
+        kind: 'scope',
+        text: 'A 6th-grade retreat to Camp Kanuga and a one-day Middle School retreat. The school does not say what happens on either.',
+      },
+    },
+  },
+  {
+    topic: 'faith-spiritual-life',
+    key: 'faith-service-hours',
+    label: 'Service hours required',
+    note: 'The service hours a student must complete, where the school publishes a number.',
+    compareOnly: true,
+    noLead: true,
+    textValues: true,
+    values: {
+      'carmel-christian': '20 a year',
+      'charlotte-catholic': '70 to graduate',
+      'charlotte-christian': 'Encouraged',
+      'covenant-day': 'None published',
+      'hickory-grove-christian': 'None published',
+      'trinity-episcopal': 'None published',
+    },
+    subs: {
+      'carmel-christian': 'in high school',
+      'charlotte-catholic': 'at least 5 a year at a parish',
+      'charlotte-christian': 'no number published',
+    },
+    quals: {
+      'carmel-christian': {
+        kind: 'scope',
+        text: 'High schoolers log their hours on a form for the Guidance Office. They also spend Impact Week each year on a mission, academic or internship project.',
+      },
+      'charlotte-catholic': {
+        kind: 'scope',
+        text: 'Freshmen submit 10 hours, and sophomores, juniors and seniors 20 each year. The handbook requires them of all students, “Catholic or non-Catholic”.',
+      },
+      'charlotte-christian': {
+        kind: 'scope',
+        text: '“Beginning in sixth grade, students are encouraged to earn service hours each year”. The class of 2026 earned 12,556 hours in the Upper School.',
+      },
+      'covenant-day': {
+        kind: 'scope',
+        text: 'The school publishes no service-hour requirement. Middle schoolers spend two days a year serving local ministries and nonprofits.',
+      },
+      'hickory-grove-christian': {
+        kind: 'scope',
+        text: 'The school’s pages give no service-hour requirement. Each quarter, the whole school gives to a local ministry or cause.',
+      },
+      'trinity-episcopal': {
+        kind: 'scope',
+        text: 'The school publishes no service-hour requirement. Each grade from kindergarten to 7th works with a named community partner.',
+      },
+    },
+  },
+  {
+    topic: 'faith-spiritual-life',
+    key: 'faith-mission-trips',
+    label: 'Mission trips',
+    note: 'Mission trips the school runs, and whether a student must take one.',
+    compareOnly: true,
+    noLead: true,
+    textValues: true,
+    values: {
+      'carmel-christian': 'Required to graduate',
+      'charlotte-catholic': 'Offered',
+      'charlotte-christian': 'Offered',
+      'covenant-day': 'Offered',
+      'hickory-grove-christian': 'Every senior class',
+      'trinity-episcopal': 'None published',
+    },
+    subs: {
+      'carmel-christian': 'high school',
+      'charlotte-catholic': 'two planned for 2027',
+      'charlotte-christian': 'grades 9–12',
+      'hickory-grove-christian': 'Dominican Republic',
+    },
+    quals: {
+      'carmel-christian': {
+        kind: 'scope',
+        text: 'To graduate, a high schooler takes a mission trip. Impact Week mission trips can be local, national or international.',
+      },
+      'charlotte-catholic': {
+        kind: 'scope',
+        text: 'The Dominican Republic in spring 2027 and Kentucky in summer 2027.',
+      },
+      'charlotte-christian': {
+        kind: 'scope',
+        text: '“The upper school offers various local, regional, and international mission trip opportunities throughout the year, including during Winterim.”',
+      },
+      'covenant-day': {
+        kind: 'scope',
+        text: 'Students “have been on school-sponsored mission trips to Spain, Haiti, Belize, and Pine Ridge Reservation in South Dakota.”',
+      },
+      'hickory-grove-christian': {
+        kind: 'scope',
+        text: '“Our seniors serve together annually on a mission trip to the Dominican Republic.” The rest of the high school serves locally that week.',
+      },
+      'trinity-episcopal': {
+        kind: 'scope',
+        text: 'The school publishes no mission trip. 8th grade ends with an advocacy trip to Washington, D.C.',
+      },
+    },
+  },
+  {
+    topic: 'faith-spiritual-life',
+    key: 'faith-church-members',
+    label: 'For members of the school’s church',
+    note: 'A tuition discount or an earlier application date for members of the church or parishes tied to the school.',
+    compareOnly: true,
+    noLead: true,
+    textValues: true,
+    values: {
+      'carmel-christian': '$600 off per child',
+      'charlotte-catholic': 'Parish subsidy',
+      'charlotte-christian': 'No sponsoring church',
+      'covenant-day': '$400 off per student',
+      'hickory-grove-christian': 'Apply two weeks earlier',
+      'trinity-episcopal': 'No church named',
+    },
+    subs: {
+      'covenant-day': 'grades JK–12',
+    },
+    quals: {
+      'carmel-christian': {
+        kind: 'scope',
+        text: 'For members of Carmel Baptist Church.',
+      },
+      'charlotte-catholic': {
+        kind: 'scope',
+        text: 'The MACS Parish Subsidy Program “provides assistance to qualified participating Catholic parishioners with children attending MACS.”',
+      },
+      'charlotte-christian': {
+        kind: 'scope',
+        text: 'No one church runs the school.',
+      },
+      'covenant-day': {
+        kind: 'scope',
+        text: 'For students whose parents are members of Christ Covenant Church. The family affirms its membership during enrollment.',
+      },
+      'hickory-grove-christian': {
+        kind: 'scope',
+        text: 'Applications opened on November 2, 2026, for church members, Early Education Center students and siblings, and on November 16 for all new families.',
+      },
+      'trinity-episcopal': {
+        kind: 'scope',
+        text: 'The school’s pages name no sponsoring parish or diocese. Financial aid is “based on demonstrated need”.',
+      },
+    },
+  },
 ]
 
 /* ---------------------------------------------------------- translations -- */

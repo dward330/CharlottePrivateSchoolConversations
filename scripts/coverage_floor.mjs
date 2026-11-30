@@ -50,8 +50,13 @@ function readManifest() {
  * /add-school bar: the area is built by its own /global-exposure skill, and
  * counting it would make Hickory Grove 27/41 the floor and gate every candidate
  * on Global Exposure research.
+ *
+ * Faith & Spiritual Life joined 2026-11-30 (plan `faithcompare`): only a
+ * faith-based school can hold its eleven rows, so a non-religious candidate
+ * must not be marked down for lacking them — the same reason the area is in
+ * FLOOR_EXCLUDED_AREAS.
  */
-const FLOOR_EXCLUDED_TOPICS = new Set(['international-travel'])
+const FLOOR_EXCLUDED_TOPICS = new Set(['international-travel', 'faith-spiritual-life'])
 
 /**
  * Individual Compare rows left out of the floor. The user decided 2026-11-01

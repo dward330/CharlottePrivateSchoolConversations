@@ -66,7 +66,7 @@ if (bad.length) {
   process.exit(2)
 }
 
-const COMPARE_TOPICS = ['financial-aid-tuition', 'admissions', 'after-school', 'summer-programs', 'college-support']
+const COMPARE_TOPICS = ['financial-aid-tuition', 'admissions', 'after-school', 'summer-programs', 'college-support', 'faith-spiritual-life']
 const scope = await resolveScope({ ...scopeFlags(args), compareTopics: COMPARE_TOPICS })
 if (printScope(scope)) process.exit(0)
 

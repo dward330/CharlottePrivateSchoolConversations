@@ -1137,9 +1137,21 @@ Root type `FaithLifeProgram` · registry `FAITH_LIFE_CARDS` · `src/data/faithLi
 | `ask` | Ask the School | — |
 
 **Only a faith-based school holds this area, and only its own public pages are
-evidence.** No third-party page and no church site. The area is off Compare and out
-of the `/add-school` area floor, so a non-religious school is never marked down for
-lacking it.
+evidence.** No third-party page and no church site. The area and its Compare rows
+are out of the `/add-school` floor, so a non-religious school is never marked down
+for lacking it.
+
+**On Compare (plan `faithcompare`, 2026-11-30), the topic opens on the schools that
+hold the area**, K-8 holder included (`COMPARE_HOLDER_DEFAULT_TOPICS` and
+`compareSchoolsFor` in `src/lib/manifest.ts`): the default is derived from the research,
+so a new faith school joins it with no code change. The picker still offers every high
+school. Its eleven `faith-*` rows are `compareOnly`, `noLead` and `textValues`, and
+`values` lists exactly the schools that hold the area. Every cell restates a card. A
+requirement the pages do not state is the value `Not stated` and an offering they do
+not publish is `None published`, never `null` (which renders N/A, "not in our research
+yet"). Every cell has a tooltip. No row carries a count of statement-of-faith
+articles. `npm run check:faithrows` (in the build) ties the requirement cells to the
+`families` rows' status and fails until a new faith school has all eleven cells.
 
 **Belief statements are verbatim and whole.** `beliefs.articles` holds the statement
 of faith one article per string, char-for-char, with no summary and no comment.
@@ -1247,6 +1259,22 @@ only, no school-page stat tile (the school page shows the figures in a structure
 | `travel-countries` | Countries reached by trips | 6/13 | Q C sub |
 | `travel-continents` | Continents reached by trips | 6/13 | Q C sub |
 
+### Faith & Spiritual Life `faith-spiritual-life`
+
+| Row key | Label | Coverage | Flags |
+|---|---|--:|---|
+| `faith-tradition` | Church tradition | 6/13 | – Q C sub |
+| `faith-family-faith` | A family’s faith at admission | 6/13 | – Q C sub |
+| `faith-pastor-reference` | Pastor’s reference to apply | 6/13 | – Q C sub |
+| `faith-staff-faith` | Teachers must share the faith | 6/13 | – Q C sub |
+| `faith-worship-required` | Is chapel or Mass required? | 6/13 | – Q C sub |
+| `faith-worship` | Chapel or Mass | 6/13 | – Q C sub |
+| `faith-classes` | Bible or theology class | 6/13 | – Q C sub |
+| `faith-retreats` | Retreats | 6/13 | – Q C sub |
+| `faith-service-hours` | Service hours required | 6/13 | – Q C sub |
+| `faith-mission-trips` | Mission trips | 6/13 | – Q C sub |
+| `faith-church-members` | For members of the school’s church | 6/13 | – Q C sub |
+
 ### Student Clubs `student-clubs`
 
 | Row key | Label | Coverage | Flags |
@@ -1328,7 +1356,7 @@ only, no school-page stat tile (the school page shows the figures in a structure
 | `aid-awarded` | Aid awarded / year | 4/13 | Q |
 | `avg-award` | Average award | 2/13 | Q |
 
-**Total:** 55 Compare rows across 9 research areas.
+**Total:** 66 Compare rows across 10 research areas.
 
 <details><summary>ValueMetric shape</summary>
 
@@ -1775,8 +1803,13 @@ counted as gaps in its coverage.
 **The flag is `hasHighSchool: false`** in `src/data/brands.ts`. It drives the
 Compare exclusion (`comparableSchools` in `src/lib/manifest.ts`) and, through it,
 the Compare topic list (`comparableTopics`, same file; it also drops the editorially
-deferred `COMPARE_DEFERRED_TOPICS`, today Learning Support, Faith & Spiritual Life and Read Reviews) — and nothing else
+deferred `COMPARE_DEFERRED_TOPICS`, today Learning Support and Read Reviews) — and nothing else
 automatically. Every rule below is a research and authoring decision.
+
+**One widening:** on a topic in `COMPARE_HOLDER_DEFAULT_TOPICS` (today Faith & Spiritual
+Life) a K-8 school that holds the area is a Compare column, and on no other topic
+(`compareSchoolsFor`, plan `faithcompare`). Its rows (chapel, faith classes, admission
+asks) have meaning for a K-8 school; a credits-to-graduate sub-line it simply omits.
 
 **K-8 schools today (2):** `trinity-episcopal`, `charlotte-prep`
 
@@ -1786,7 +1819,7 @@ automatically. Every rule below is a research and authoring decision.
 |---|---|---|
 | Research areas | up to 13 of 14, or 12 for a school that is not faith-based (only a faith-based school holds Faith & Spiritual Life) | **up to 13 of 14, or 12 if not faith-based** — the same ceiling, but College Support swaps for High School Placement |
 | Compare page | a column | **excluded entirely** — no button, no column, no `metricValues.ts` rows |
-| Compare topics | every area it researches | an area held **only** by K-8 schools (today High School Placement) gets **no Compare topic pill and no home "What you can compare" cell** — derived by `comparableTopics` in `src/lib/manifest.ts`, never a hardcoded slug. Learning Support is likewise off Compare for every school, but as an editorial deferral (`COMPARE_DEFERRED_TOPICS`, with Faith & Spiritual Life and Read Reviews; International Travel left the list when it joined Compare 2026-10-26), not a data absence |
+| Compare topics | every area it researches | an area held **only** by K-8 schools (today High School Placement) gets **no Compare topic pill and no home "What you can compare" cell** — derived by `comparableTopics` in `src/lib/manifest.ts`, never a hardcoded slug. Learning Support is likewise off Compare for every school, but as an editorial deferral (`COMPARE_DEFERRED_TOPICS`, with Read Reviews; International Travel left the list when it joined Compare 2026-10-26, Faith & Spiritual Life on 2026-11-30), not a data absence. A K-8 school that holds Faith & Spiritual Life **is** a column on that one topic |
 | Sports cards | up to 8 | **up to 3** — the 5 college-bound ones do not apply |
 | College Support | 7 cards | **none** |
 | High School Placement | none | **up to 4 cards** |

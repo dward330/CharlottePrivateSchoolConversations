@@ -64,8 +64,10 @@ const KEYS = [
   'travel-countries',
   'travel-continents',
 ]
-// The only rows allowed after the travel rows, in order (plan `cupcompare`).
-// check:cup asserts their own placement.
+// The only non-faith rows allowed after the travel rows, in order (plan
+// `cupcompare`). check:cup asserts their own placement. Faith & Spiritual Life
+// rows (plan `faithcompare`) are appended after them and are skipped here;
+// check:faithrows owns their placement.
 const TAIL_KEYS = ['cup-finish', 'cup-titles', 'cup-best']
 const DOMESTIC = new Set(['New Mexico'])
 const UK = new Set(['England', 'Scotland', 'United Kingdom'])
@@ -172,13 +174,16 @@ function derive(p) {
   }
 }
 
-// Placement: six contiguous rows, in plan order, followed only by TAIL_KEYS.
+// Placement: six contiguous rows, in plan order, followed only by TAIL_KEYS
+// (and the faith rows, which check:faithrows places).
 const idx = VALUE_METRICS.map((r, i) => (r.topic === 'international-travel' ? i : -1)).filter((i) => i >= 0)
 if (idx.length !== KEYS.length) {
   findings.push(`expected ${KEYS.length} international-travel rows, found ${idx.length}`)
 } else {
   if (idx.some((v, i) => v !== idx[0] + i)) findings.push(`travel rows are not contiguous (indices ${idx.join(', ')})`)
-  const tail = VALUE_METRICS.slice(idx[idx.length - 1] + 1).map((r) => r.key)
+  const tail = VALUE_METRICS.slice(idx[idx.length - 1] + 1)
+    .filter((r) => r.topic !== 'faith-spiritual-life')
+    .map((r) => r.key)
   if (tail.join(', ') !== TAIL_KEYS.join(', ')) {
     findings.push(`only ${TAIL_KEYS.join(', ')} may follow the travel rows in VALUE_METRICS (found: ${tail.join(', ') || 'nothing'}) — an insert elsewhere shifts overlay paths`)
   }

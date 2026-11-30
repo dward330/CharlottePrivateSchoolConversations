@@ -118,6 +118,8 @@ the other 40. The five Global Exposure Compare rows (2026-10-26) are excluded fr
 floor by `FLOOR_EXCLUDED_TOPICS` in `coverage_floor.mjs`. A candidate is never gated on
 Global Exposure research. The three Wells Fargo Cup Compare rows (2026-11-01, `cup-best` 2026-11-07) are excluded by
 `FLOOR_EXCLUDED_KEYS`, because only schools in these NC associations can hold them.
+The eleven Faith & Spiritual Life Compare rows (2026-11-30, plan `faithcompare`) are
+excluded by `FLOOR_EXCLUDED_TOPICS` too, because only a faith-based school can hold them.
 
 **Never transcribe the area denominator into this file or the skill — read it from the
 script.** It has moved twice and both documents went quietly stale both times: Admissions
@@ -338,9 +340,12 @@ never a blank and never "not required". **No student is named, and no personal s
 detail is carried** (a directory can print a personal email and a staff member's children).
 **No trip prices or exact travel dates.** **A dated or third-hand document is a lead, never
 a fact.** When the school's pages disagree, the card prints the published fact and Ask the
-School carries the question. It is off Compare (`COMPARE_DEFERRED_TOPICS`) and out of the
-`/add-school` area floor (`FLOOR_EXCLUDED_AREAS`), so a non-religious school is never
-marked down for lacking it.
+School carries the question. It is on Compare (2026-11-30, plan `faithcompare`) through
+eleven Key-stats rows that open on the schools holding the area, Trinity (K–8) included;
+`npm run check:faithrows` holds each cell to its card. A requirement the pages do not
+state is the cell `Not stated`, never N/A. It is out of the `/add-school` area floor
+(`FLOOR_EXCLUDED_AREAS`) and its rows out of the row floor, so a non-religious school is
+never marked down for lacking it.
 
 **`/faith-life` adds the next school.** It researches the school's own site in two passes
 (no deep-research PDF), re-verifies what the cards would print, scores the eleven cards for a

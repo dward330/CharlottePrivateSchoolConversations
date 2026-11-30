@@ -4,7 +4,7 @@
 
 import raw from '../data/schools.json'
 import { BRANDS, brandFor, type Brand } from '../data/brands.ts'
-import { normalizeMetric, orderTopicSlugs, type Metric } from './metrics.ts'
+import { COMPARE_DEFAULT_SCHOOLS, normalizeMetric, orderTopicSlugs, type Metric } from './metrics.ts'
 import type { Manifest, School, Topic } from './types.ts'
 
 const manifest = raw as Manifest
@@ -48,6 +48,13 @@ export function hasHighSchool(slug: string): boolean {
  *
  * Its topic-axis sibling is `comparableTopics` below: excluding these schools
  * also leaves any area only they research with nothing to compare.
+ *
+ * The one sanctioned wider list is `compareSchoolsFor(topic)` below, which
+ * Compare.tsx reads instead of this. For a topic in
+ * COMPARE_HOLDER_DEFAULT_TOPICS it adds the PreK-8 schools that HOLD that
+ * topic (Trinity Episcopal on Faith & Spiritual Life, plan `faithcompare`),
+ * because those rows — chapel, faith classes, admission asks — have meaning
+ * for a K-8 school. On every other topic it is exactly this list.
  */
 export const comparableSchools: School[] = schools.filter((s) => hasHighSchool(s.slug))
 
@@ -114,11 +121,11 @@ export function topicsForSchool(schoolSlug: string): Topic[] {
  */
 // International Travel was deferred the same way 2026-10-11 and moved onto
 // Compare 2026-10-26 (plan `globalcompare`).
-// Faith & Spiritual Life joined 2026-11-26 (plan `faithlife`): seven roster
-// schools can never hold the area, so it stays off Compare until asked for.
+// Faith & Spiritual Life was deferred 2026-11-26 and moved onto Compare by plan
+// `faithcompare` (2026-11-30), opening on the schools that hold it (see
+// COMPARE_HOLDER_DEFAULT_TOPICS below).
 export const COMPARE_DEFERRED_TOPICS: ReadonlySet<string> = new Set([
   'learning-support',
-  'faith-spiritual-life',
   'read-reviews',
 ])
 
@@ -145,6 +152,44 @@ export const comparableTopics: Topic[] = topics.filter(
     !COMPARE_DEFERRED_TOPICS.has(t.slug) &&
     comparableSchools.some((s) => docCount(t.slug, s.slug) > 0),
 )
+
+/**
+ * Compare topics that open on THE SCHOOLS THAT HOLD THEM rather than on
+ * COMPARE_DEFAULT_SCHOOLS (plan `faithcompare`, user 2026-11-30). Faith &
+ * Spiritual Life is held only by faith-based schools, so the general default
+ * would open on columns that are all "N/A". The default is derived from the
+ * research, never typed: a seventh faith school joins it with no code change.
+ */
+export const COMPARE_HOLDER_DEFAULT_TOPICS: ReadonlySet<string> = new Set(['faith-spiritual-life'])
+
+/** Every roster school with research for a topic, in manifest order, PreK-8 included. */
+export function topicHolders(topicSlug: string): School[] {
+  return schools.filter((s) => docCount(topicSlug, s.slug) > 0)
+}
+
+/**
+ * The schools Compare's picker offers on a topic. For a holder-default topic,
+ * every comparable school PLUS any holder that `comparableSchools` excludes
+ * (Trinity Episcopal, PreK-8, on Faith & Spiritual Life): its rows have
+ * meaning for a K-8 school, so it is offered there and on no other topic.
+ * Otherwise exactly `comparableSchools`.
+ */
+export function compareSchoolsFor(topicSlug: string | null): School[] {
+  if (!topicSlug || !COMPARE_HOLDER_DEFAULT_TOPICS.has(topicSlug)) return comparableSchools
+  const holders = new Set(topicHolders(topicSlug).map((s) => s.slug))
+  return schools.filter((s) => holders.has(s.slug) || comparableSchools.includes(s))
+}
+
+/**
+ * The default selection on a topic: its holders for a holder-default topic,
+ * otherwise the comparable schools named in COMPARE_DEFAULT_SCHOOLS.
+ */
+export function compareDefaultSlugsFor(topicSlug: string | null): string[] {
+  if (topicSlug && COMPARE_HOLDER_DEFAULT_TOPICS.has(topicSlug)) {
+    return topicHolders(topicSlug).map((s) => s.slug)
+  }
+  return comparableSchools.map((s) => s.slug).filter((s) => COMPARE_DEFAULT_SCHOOLS.includes(s))
+}
 
 export type MetricCoverage = {
   metric: Metric
