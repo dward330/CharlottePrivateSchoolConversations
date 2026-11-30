@@ -463,11 +463,15 @@ Commit reviewed: `3d27c0e1`. Fixes: `24726390` (pass 1) and the plan-record comm
 **Pass 2** (fix diff `3d27c0e1..24726390`): 2 found, 2 confirmed, 0 rejected, 2 fixed, 0 declined.
 All eight pass-1 fixes confirmed right; no new second place.
 - #1 (P2-R1), minor: the new Middle School room `verify` line gave a wrong reason for holding back
-  the Lower School room and contradicted the line below it. **Fixed** (fixed, not re-reviewed):
+  the Lower School room and contradicted the line below it. **Fixed** (fixed; re-reviewed in pass 3):
   the reason is that no page states the room, and the line below names the one K-5 Gym pop-up.
 - #2 (P2-R2), minor: the same line said the Profile agrees on the day; it gives none. **Fixed**
-  (fixed, not re-reviewed): "the chapel page and the calendar agree on Wednesdays, the Profile
+  (fixed; re-reviewed in pass 3): "the chapel page and the calendar agree on Wednesdays, the Profile
   says "6-8 Weekly Chapel"".
+
+**Pass 3** (requested by the developer, beyond the usual two-pass cap; fix diff
+`24726390..255a9903 -- src`): 0 found. Both pass-2 fixes confirmed right, with no new second
+place.
 
 The planning `BRIEF.md` and `trinity-episcopal.draft.ts` stay as planning snapshots; the data
 file now differs from the draft at the lines above.
