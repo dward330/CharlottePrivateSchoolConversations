@@ -958,6 +958,7 @@
       "of": "2700b011",
       "at": [
         "charlotte-christian:families.headline",
+        "charlotte-catholic:families.headline",
         "covenant-day:families.headline",
         "carmel-christian:families.headline",
         "hickory-grove-christian:families.headline"
@@ -969,6 +970,7 @@
       "of": "fbc4b036",
       "at": [
         "charlotte-christian:families.groups[0].name",
+        "charlotte-catholic:families.groups[0].name",
         "covenant-day:families.groups[0].name",
         "carmel-christian:families.groups[0].name",
         "hickory-grove-christian:families.groups[0].name"
@@ -1106,7 +1108,8 @@
       "text": "Retreats",
       "of": "6e3383f9",
       "at": [
-        "charlotte-christian:families.groups[1].rows[2].label"
+        "charlotte-christian:families.groups[1].rows[2].label",
+        "charlotte-catholic:families.groups[1].rows[2].label"
       ],
       "t": "Retrèt"
     },
@@ -1607,6 +1610,1693 @@
         "hickory-grove-christian:ask.asOf"
       ],
       "t": "26 novanm 2026"
+    },
+    {
+      "text": "Charlotte Catholic High School is a Catholic high school in the Diocese of Charlotte. Its mission: “Grounded in community, Charlotte Catholic High School forms virtuous servant leaders, united in Christ, through a Catholic education of the mind, body, and soul.”",
+      "of": "ec86fcb2",
+      "at": [
+        "charlotte-catholic:lead.strong"
+      ],
+      "t": "Charlotte Catholic High School se yon lekòl segondè Katolik nan Diocese of Charlotte. Misyon li: “Ak rasin li nan kominote a, Charlotte Catholic High School fòme lidè ki gen vèti epi ki sèvi lòt, ini nan Kris, atravè yon edikasyon Katolik pou lespri, kò ak nanm.”"
+    },
+    {
+      "text": "All students, Catholic or not, are required to attend school Mass. Students take theology every semester, go on a retreat each year and complete 70 service hours.",
+      "of": "1e6eb45e",
+      "at": [
+        "charlotte-catholic:lead.muted"
+      ],
+      "t": "Tout elèv, Katolik kou pa Katolik, oblije asiste lamès lekòl la. Elèv yo pran teyoloji chak semès, yo fè yon retrèt chak ane epi yo konplete 70 èdtan sèvis."
+    },
+    {
+      "text": "days a week with Mass on campus",
+      "of": "25550459",
+      "at": [
+        "charlotte-catholic:stats[0].label"
+      ],
+      "t": "jou pa semèn ak lamès sou kanpis la"
+    },
+    {
+      "text": "All-School Mass on Wednesdays, daily Mass the other four days",
+      "of": "a220cbca",
+      "at": [
+        "charlotte-catholic:stats[0].note"
+      ],
+      "t": "Lamès pou tout lekòl la chak mèkredi, lamès chak jou nan kat lòt jou yo"
+    },
+    {
+      "text": "theology credits to graduate",
+      "of": "71dfb244",
+      "at": [
+        "charlotte-catholic:stats[1].label"
+      ],
+      "t": "kredi teyoloji pou gradye"
+    },
+    {
+      "text": "one theology course every semester",
+      "of": "da821074",
+      "at": [
+        "charlotte-catholic:stats[1].note"
+      ],
+      "t": "yon kou teyoloji chak semès"
+    },
+    {
+      "text": "service hours to graduate",
+      "of": "cf57514d",
+      "at": [
+        "charlotte-catholic:stats[2].label"
+      ],
+      "t": "èdtan sèvis pou gradye"
+    },
+    {
+      "text": "at least 5 of them parish service each year",
+      "of": "4c4656d9",
+      "at": [
+        "charlotte-catholic:stats[2].note"
+      ],
+      "t": "omwen 5 nan yo se sèvis nan parwas chak ane"
+    },
+    {
+      "text": "retreat a year for every grade",
+      "of": "40a72d23",
+      "at": [
+        "charlotte-catholic:stats[3].label"
+      ],
+      "t": "retrèt pa ane pou chak klas"
+    },
+    {
+      "text": "required, at Camp Thunderbird",
+      "of": "694f5203",
+      "at": [
+        "charlotte-catholic:stats[3].note"
+      ],
+      "t": "obligatwa, nan Camp Thunderbird"
+    },
+    {
+      "text": "Mass is said on campus every school day, with All-School Mass on Wednesdays. Adoration is held every Friday, and Confession is offered four days a week.",
+      "of": "55ae3180",
+      "at": [
+        "charlotte-catholic:chapel.headline"
+      ],
+      "t": "Yo di lamès sou kanpis la chak jou lekòl, ak Lamès pou tout lekòl la chak mèkredi. Gen Adorasyon chak vandredi, epi yo ofri Konfesyon kat jou pa semèn."
+    },
+    {
+      "text": "All-School Mass",
+      "of": "02db0e29",
+      "at": [
+        "charlotte-catholic:chapel.entries[0].title"
+      ],
+      "t": "Lamès pou tout lekòl la"
+    },
+    {
+      "text": "Wednesday mornings, in the Gym. The handbook says “it is required that all students attend Mass demonstrating reverence and respect.”",
+      "of": "e670c95c",
+      "at": [
+        "charlotte-catholic:chapel.entries[0].text"
+      ],
+      "t": "Mèkredi maten, nan Gym nan. Manyèl la di “li obligatwa pou tout elèv asiste lamès epi montre reverans ak respè.”"
+    },
+    {
+      "text": "Students wear the Mass Day uniform. Students who are not Catholic “may cross their arms over their chest and receive a blessing from the Eucharistic minister.”",
+      "of": "f524bc65",
+      "at": [
+        "charlotte-catholic:chapel.entries[0].muted"
+      ],
+      "t": "Elèv yo mete inifòm Jou Lamès la. Elèv ki pa Katolik “ka kwaze bra yo sou pwatrin yo epi resevwa yon benediksyon nan men minis Ekaristi a.”"
+    },
+    {
+      "text": "Daily Mass",
+      "of": "e8ab5c8a",
+      "at": [
+        "charlotte-catholic:chapel.entries[1].title"
+      ],
+      "t": "Lamès chak jou"
+    },
+    {
+      "text": "Morning Mass on Mondays at 7:00 a.m., Mass at break on Tuesdays and Thursdays, and Mass on Fridays at 3:15 p.m.",
+      "of": "5d94e587",
+      "at": [
+        "charlotte-catholic:chapel.entries[1].text"
+      ],
+      "t": "Lamès maten chak lendi a 7:00 a.m., lamès pandan rekreyasyon chak madi ak jedi, ak lamès chak vandredi a 3:15 p.m."
+    },
+    {
+      "text": "The school calls daily Mass “optional”.",
+      "of": "3f3a64b3",
+      "at": [
+        "charlotte-catholic:chapel.entries[1].muted"
+      ],
+      "t": "Lekòl la rele lamès chak jou a “opsyonèl”."
+    },
+    {
+      "text": "Eucharistic Adoration",
+      "of": "d6ba52c4",
+      "at": [
+        "charlotte-catholic:chapel.entries[2].title"
+      ],
+      "t": "Adorasyon Sen Sakreman"
+    },
+    {
+      "text": "Fridays, 8:00 a.m. to 2:30 p.m., before the 3:15 Mass.",
+      "of": "38863051",
+      "at": [
+        "charlotte-catholic:chapel.entries[2].text"
+      ],
+      "t": "Chak vandredi, 8:00 a.m. rive 2:30 p.m., anvan lamès 3:15 la."
+    },
+    {
+      "text": "“The opportunity to pray in the chapel is always available, along with Adoration.”",
+      "of": "fc24f7a2",
+      "at": [
+        "charlotte-catholic:chapel.entries[2].muted"
+      ],
+      "t": "“Okazyon pou priye nan chapèl la toujou la, ansanm ak Adorasyon.”"
+    },
+    {
+      "text": "Confession",
+      "of": "eee6e312",
+      "at": [
+        "charlotte-catholic:chapel.entries[3].title"
+      ],
+      "t": "Konfesyon"
+    },
+    {
+      "text": "Mondays and Thursdays, 11:35 a.m.–12:35 p.m., and Tuesdays and Fridays, 12:35–1:35 p.m. On Wednesdays and All-School Mass days, it is by appointment.",
+      "of": "de235b10",
+      "at": [
+        "charlotte-catholic:chapel.entries[3].text"
+      ],
+      "t": "Chak lendi ak jedi, 11:35 a.m.–12:35 p.m., epi chak madi ak vandredi, 12:35–1:35 p.m. Chak mèkredi ak jou Lamès pou tout lekòl la, se sou randevou."
+    },
+    {
+      "text": "Morning prayer",
+      "of": "2986e6b2",
+      "at": [
+        "charlotte-catholic:chapel.entries[4].title"
+      ],
+      "t": "Lapriyè maten"
+    },
+    {
+      "text": "Each day begins in homeroom with “attendance, morning prayer, and announcements.”",
+      "of": "fa002701",
+      "at": [
+        "charlotte-catholic:chapel.entries[4].text"
+      ],
+      "t": "Chak jou kòmanse nan homeroom ak “pran prezans, lapriyè maten ak anons.”"
+    },
+    {
+      "text": "The student handbook prints 18 prayers, from the Our Father to the Morning Offering, including the Nicene Creed. Each month, the school spotlights a virtue.",
+      "of": "f303888f",
+      "at": [
+        "charlotte-catholic:chapel.entries[4].muted"
+      ],
+      "t": "Manyèl elèv la gen 18 lapriyè ladan l, depi Papa Nou rive nan Ofrann Maten an, ak Kredo Nise a tou. Chak mwa, lekòl la mete aksan sou yon vèti."
+    },
+    {
+      "text": "Holy days",
+      "of": "40fcf552",
+      "at": [
+        "charlotte-catholic:chapel.entries[5].title"
+      ],
+      "t": "Jou fèt sen yo"
+    },
+    {
+      "text": "The 2026–27 calendar marks the Holy Days of Obligation and Ash Wednesday. There is no school on the Solemnity of the Immaculate Conception, December 8.",
+      "of": "0a6e6ee8",
+      "at": [
+        "charlotte-catholic:chapel.entries[5].text"
+      ],
+      "t": "Kalandriye 2026–27 la make Jou Fèt Obligasyon yo ak Mèkredi Sann. Pa gen lekòl jou Solanite Imakile Konsepsyon an, 8 desanm."
+    },
+    {
+      "text": "Music at Mass",
+      "of": "1c249d87",
+      "at": [
+        "charlotte-catholic:chapel.entries[6].title"
+      ],
+      "t": "Mizik nan lamès"
+    },
+    {
+      "text": "Students in the choral program sing through the year “in concert, school Masses, tours, and in mission/service projects throughout the Diocese of Charlotte.”",
+      "of": "197d7bc2",
+      "at": [
+        "charlotte-catholic:chapel.entries[6].text"
+      ],
+      "t": "Elèv ki nan pwogram koral la chante pandan tout ane a “nan konsè, nan lamès lekòl la, nan toune, ak nan pwojè misyon/sèvis toupatou nan Diocese of Charlotte.”"
+    },
+    {
+      "text": "Theme of 2026–27: Love.",
+      "of": "3343b3c9",
+      "at": [
+        "charlotte-catholic:chapel.note.strong"
+      ],
+      "t": "Tèm 2026–27: Lanmou."
+    },
+    {
+      "text": "Campus Ministry takes the year’s theme from Colossians 3:14: “And over all these put on love, that is, the bond of perfection.”",
+      "of": "e64fdc11",
+      "at": [
+        "charlotte-catholic:chapel.note.text"
+      ],
+      "t": "Campus Ministry pran tèm ane a nan Colossians 3:14: “Epi pi wo pase tout bagay sa yo, mete lanmou, ki se lyen pèfeksyon an.”"
+    },
+    {
+      "text": "Students take a theology course every semester, eight in all, for 4.0 credits. Freshmen also take philosophy.",
+      "of": "f22f372b",
+      "at": [
+        "charlotte-catholic:classes.headline"
+      ],
+      "t": "Elèv yo pran yon kou teyoloji chak semès, uit an tout, pou 4.0 kredi. Elèv premye ane yo pran filozofi tou."
+    },
+    {
+      "text": "The Theology department says it teaches “the Catholic Faith by fostering an understanding of Sacred Scripture, Sacred Tradition, and the Magisterium.”",
+      "of": "00c50cfe",
+      "at": [
+        "charlotte-catholic:classes.intro.text"
+      ],
+      "t": "Depatman Teyoloji a di li anseye “Lafwa Katolik la, lè li ankouraje konpreyansyon Ekriti Sakre, Tradisyon Sakre ak Majistè a.”"
+    },
+    {
+      "text": "The Magisterium is the teaching authority of the Catholic Church.",
+      "of": "52849866",
+      "at": [
+        "charlotte-catholic:classes.intro.muted"
+      ],
+      "t": "Majistè a se otorite ansèyman Legliz Katolik la."
+    },
+    {
+      "text": "Required theology",
+      "of": "cb045185",
+      "at": [
+        "charlotte-catholic:classes.groups[0].name"
+      ],
+      "t": "Teyoloji obligatwa"
+    },
+    {
+      "text": "one course each semester",
+      "of": "bde3c6e1",
+      "at": [
+        "charlotte-catholic:classes.groups[0].tally"
+      ],
+      "t": "yon kou chak semès"
+    },
+    {
+      "text": "Faith and Revelation: Knowing God through Sacred Scripture",
+      "of": "636e6ac0",
+      "at": [
+        "charlotte-catholic:classes.groups[0].rows[0].label"
+      ],
+      "t": "Faith and Revelation: Knowing God through Sacred Scripture"
+    },
+    {
+      "text": "A brief orientation to philosophy and logic, then a study of how God reveals himself to people.",
+      "of": "0454085b",
+      "at": [
+        "charlotte-catholic:classes.groups[0].rows[0].detail"
+      ],
+      "t": "Yon ti oryantasyon nan filozofi ak lojik, apre sa yon etid sou kijan Bondye revele tèt li bay moun."
+    },
+    {
+      "text": "The Blessed Trinity and Our Christian Vocation",
+      "of": "0e8586e6",
+      "at": [
+        "charlotte-catholic:classes.groups[0].rows[1].label"
+      ],
+      "t": "The Blessed Trinity and Our Christian Vocation"
+    },
+    {
+      "text": "Studies the Blessed Trinity – one God in three divine Persons: Father, Son, and Holy Spirit – the central mystery of the Christian Faith.",
+      "of": "d5b8cf1e",
+      "at": [
+        "charlotte-catholic:classes.groups[0].rows[1].detail"
+      ],
+      "t": "Etidye Trinite Sen an – yon sèl Bondye nan twa Pèsòn divin: Papa, Pitit, ak Sentespri – mistè santral Lafwa Kretyen an."
+    },
+    {
+      "text": "The Mystery of Redemption and Christian Discipleship",
+      "of": "5a8253a2",
+      "at": [
+        "charlotte-catholic:classes.groups[0].rows[2].label"
+      ],
+      "t": "The Mystery of Redemption and Christian Discipleship"
+    },
+    {
+      "text": "Covers the meaning of redemption, Original Sin, and how the promise of salvation to the first parents is fulfilled in the life, Death, Resurrection, and Ascension of Jesus Christ.",
+      "of": "065d217e",
+      "at": [
+        "charlotte-catholic:classes.groups[0].rows[2].detail"
+      ],
+      "t": "Kouvri sans redanmsyon an, Peche Orijinèl la, ak kijan pwomès sali yo te fè premye paran yo akonpli nan lavi, Lanmò, Rezirèksyon ak Asansyon Jezikri."
+    },
+    {
+      "text": "The Church: Sacrament of Salvation",
+      "of": "2441fcfb",
+      "at": [
+        "charlotte-catholic:classes.groups[0].rows[3].label"
+      ],
+      "t": "The Church: Sacrament of Salvation"
+    },
+    {
+      "text": "Studies how the Church, established by Jesus Christ and guided by the Holy Spirit, carries on Christ’s saving work as the Sacrament of Communion and the Sacrament of Salvation.",
+      "of": "64843ef3",
+      "at": [
+        "charlotte-catholic:classes.groups[0].rows[3].detail"
+      ],
+      "t": "Etidye kijan Legliz la, ke Jezikri etabli epi Sentespri a gide, kontinye travay sali Kris la kòm Sakreman Kominyon an ak Sakreman Sali a."
+    },
+    {
+      "text": "The Sacraments: Source of Our Life in Christ",
+      "of": "10dd566d",
+      "at": [
+        "charlotte-catholic:classes.groups[0].rows[4].label"
+      ],
+      "t": "The Sacraments: Source of Our Life in Christ"
+    },
+    {
+      "text": "Studies how Jesus Christ, out of his great love for humanity, instituted the Sacraments as the ordinary means of receiving salvation and entrusted them to the Church.",
+      "of": "146e420f",
+      "at": [
+        "charlotte-catholic:classes.groups[0].rows[4].detail"
+      ],
+      "t": "Etidye kijan Jezikri, akoz gwo lanmou li pou limanite, te enstitisyone Sakreman yo kòm mwayen òdinè pou resevwa sali epi li te konfye yo bay Legliz la."
+    },
+    {
+      "text": "Our Moral Life in Christ",
+      "of": "739e4ef4",
+      "at": [
+        "charlotte-catholic:classes.groups[0].rows[5].label"
+      ],
+      "t": "Our Moral Life in Christ"
+    },
+    {
+      "text": "Through participation in this course students will learn how a well-formed conscience is essential to make moral decisions.",
+      "of": "3ed2113f",
+      "at": [
+        "charlotte-catholic:classes.groups[0].rows[5].detail"
+      ],
+      "t": "Nan patisipe nan kou sa a elèv yo ap aprann kijan yon konsyans byen fòme esansyèl pou pran desizyon moral."
+    },
+    {
+      "text": "Catholic Apologetics",
+      "of": "9d641fac",
+      "at": [
+        "charlotte-catholic:classes.groups[0].rows[6].label"
+      ],
+      "t": "Catholic Apologetics"
+    },
+    {
+      "text": "A first-semester choice. Prepares students for active dialogue with non-Catholics in public life.",
+      "of": "0df4a517",
+      "at": [
+        "charlotte-catholic:classes.groups[0].rows[6].detail"
+      ],
+      "t": "Yon chwa pou premye semès la. Li prepare elèv yo pou yon dyalòg aktif ak moun ki pa Katolik nan lavi piblik."
+    },
+    {
+      "text": "Vocations and the Universal Call to Holiness",
+      "of": "f19b6224",
+      "at": [
+        "charlotte-catholic:classes.groups[0].rows[7].label"
+      ],
+      "t": "Vocations and the Universal Call to Holiness"
+    },
+    {
+      "text": "A first-semester choice. Explores the vocations of life that spring from Baptism, and how God calls each person to holiness on earth and to eternal life with him in heaven.",
+      "of": "bff5d2de",
+      "at": [
+        "charlotte-catholic:classes.groups[0].rows[7].detail"
+      ],
+      "t": "Yon chwa pou premye semès la. Li eksplore vokasyon lavi ki soti nan Batèm, ak kijan Bondye rele chak moun nan sentete sou latè ak nan lavi etènèl avè l nan syèl la."
+    },
+    {
+      "text": "The Social Doctrine of the Catholic Church",
+      "of": "2632d339",
+      "at": [
+        "charlotte-catholic:classes.groups[0].rows[8].label"
+      ],
+      "t": "The Social Doctrine of the Catholic Church"
+    },
+    {
+      "text": "A second-semester choice. Introduces the social teachings of the Catholic Church: love and family · law and justice · war and peace · wealth and poverty · rights and duties · freedom and obligation.",
+      "of": "5e8431af",
+      "at": [
+        "charlotte-catholic:classes.groups[0].rows[8].detail"
+      ],
+      "t": "Yon chwa pou dezyèm semès la. Li prezante ansèyman sosyal Legliz Katolik la: lanmou ak fanmi · lalwa ak jistis · lagè ak lapè · richès ak povrete · dwa ak devwa · libète ak obligasyon."
+    },
+    {
+      "text": "History of the Church",
+      "of": "6a4b3da6",
+      "at": [
+        "charlotte-catholic:classes.groups[0].rows[9].label"
+      ],
+      "t": "History of the Church"
+    },
+    {
+      "text": "A second-semester choice. Covers the story from God’s definitive intervention into human history in the Person of his Son, through his Church, to the present day.",
+      "of": "e506a3f2",
+      "at": [
+        "charlotte-catholic:classes.groups[0].rows[9].detail"
+      ],
+      "t": "Yon chwa pou dezyèm semès la. Li kouvri istwa a depi entèvansyon definitif Bondye nan istwa limanite nan Pèsòn Pitit li a, atravè Legliz li a, rive jodi a."
+    },
+    {
+      "text": "Theology electives",
+      "of": "9ac90de0",
+      "at": [
+        "charlotte-catholic:classes.groups[1].name"
+      ],
+      "t": "Kou teyoloji opsyonèl"
+    },
+    {
+      "text": "Honors Gospel and Film",
+      "of": "1c38529d",
+      "at": [
+        "charlotte-catholic:classes.groups[1].rows[0].label"
+      ],
+      "t": "Honors Gospel and Film"
+    },
+    {
+      "text": "Teaches students to develop a standard for analyzing what they see portrayed in movies.",
+      "of": "ed4a56b9",
+      "at": [
+        "charlotte-catholic:classes.groups[1].rows[0].detail"
+      ],
+      "t": "Anseye elèv yo devlope yon estanda pou analize sa yo wè yo prezante nan fim."
+    },
+    {
+      "text": "Honors Ecumenical and Interreligious Studies",
+      "of": "0fa7bafb",
+      "at": [
+        "charlotte-catholic:classes.groups[1].rows[1].label"
+      ],
+      "t": "Honors Ecumenical and Interreligious Studies"
+    },
+    {
+      "text": "An overview of world religions, including Judaism, Christianity, Islam, Hinduism and Buddhism.",
+      "of": "7818f03b",
+      "at": [
+        "charlotte-catholic:classes.groups[1].rows[1].detail"
+      ],
+      "t": "Yon apèsi sou relijyon mondyal yo, tankou Jidayis, Krisyanis, Islam, Endouyis ak Boudis."
+    },
+    {
+      "text": "St. Augustine Scholars Program",
+      "of": "f7a37904",
+      "at": [
+        "charlotte-catholic:classes.groups[2].name",
+        "charlotte-catholic:groups.entries[5].title"
+      ],
+      "t": "St. Augustine Scholars Program"
+    },
+    {
+      "text": "SASP Theology 9: Sacred Scripture",
+      "of": "b06c3859",
+      "at": [
+        "charlotte-catholic:classes.groups[2].rows[0].label"
+      ],
+      "t": "SASP Theology 9: Sacred Scripture"
+    },
+    {
+      "text": "Sacred Scripture offers students a deep encounter with the Word of God through a traditional, liberal arts lens.",
+      "of": "d3241369",
+      "at": [
+        "charlotte-catholic:classes.groups[2].rows[0].detail"
+      ],
+      "t": "Sacred Scripture bay elèv yo yon rankont pwofon ak Pawòl Bondye a atravè yon pèspektiv tradisyonèl nan atizay liberal."
+    },
+    {
+      "text": "SASP Theology 10: Wisdom of the Fathers",
+      "of": "244e4e4a",
+      "at": [
+        "charlotte-catholic:classes.groups[2].rows[1].label"
+      ],
+      "t": "SASP Theology 10: Wisdom of the Fathers"
+    },
+    {
+      "text": "Immerses students in the works of the major Fathers of the Church and how they shaped its theology and understanding of Divine Revelation (Sacred Tradition and Sacred Scripture).",
+      "of": "18e85f3d",
+      "at": [
+        "charlotte-catholic:classes.groups[2].rows[1].detail"
+      ],
+      "t": "Plonje elèv yo nan zèv gwo Papa Legliz yo ak kijan yo te fòme teyoloji Legliz la ak konpreyansyon li sou Revelasyon Divin (Tradisyon Sakre ak Ekriti Sakre)."
+    },
+    {
+      "text": "Philosophy",
+      "of": "7d9e611a",
+      "at": [
+        "charlotte-catholic:classes.groups[3].name"
+      ],
+      "t": "Filozofi"
+    },
+    {
+      "text": "Introduction to Philosophy: Human Person",
+      "of": "6713b605",
+      "at": [
+        "charlotte-catholic:classes.groups[3].rows[0].label"
+      ],
+      "t": "Introduction to Philosophy: Human Person"
+    },
+    {
+      "text": "Required in the freshman year only. The department says its teaching is “Rooted in the teachings of the Church”.",
+      "of": "11e6b7f0",
+      "at": [
+        "charlotte-catholic:classes.groups[3].rows[0].detail"
+      ],
+      "t": "Obligatwa nan premye ane a sèlman. Depatman an di ansèyman li “gen rasin li nan ansèyman Legliz la”."
+    },
+    {
+      "text": "4.0 credits, every year.",
+      "of": "30669163",
+      "at": [
+        "charlotte-catholic:classes.note.strong"
+      ],
+      "t": "4.0 kredi, chak ane."
+    },
+    {
+      "text": "The curriculum guide lists theology among the “Required classes for students each year at CCHS.” Each course is 0.5 credit and lasts a semester.",
+      "of": "b5b85116",
+      "at": [
+        "charlotte-catholic:classes.note.text"
+      ],
+      "t": "Gid pwogram lekòl la mete teyoloji pami “kou obligatwa pou elèv yo chak ane nan CCHS.” Chak kou vo 0.5 kredi epi li dire yon semès."
+    },
+    {
+      "text": "Seniors choose their two theology courses on the registration worksheet.",
+      "of": "2a346077",
+      "at": [
+        "charlotte-catholic:classes.note.muted"
+      ],
+      "t": "Elèv dènye ane yo chwazi de kou teyoloji yo sou fèy enskripsyon an."
+    },
+    {
+      "text": "Every grade goes on a retreat every year, at Camp Thunderbird. The school says “Grade level retreats are mandatory and part of the CCHS curriculum.”",
+      "of": "dd3855e1",
+      "at": [
+        "charlotte-catholic:retreats.headline"
+      ],
+      "t": "Chak klas fè yon retrèt chak ane, nan Camp Thunderbird. Lekòl la di “Retrèt pa nivo klas yo obligatwa epi yo fè pati pwogram CCHS la.”"
+    },
+    {
+      "text": "Freshman and sophomore retreats",
+      "of": "dfdbe716",
+      "at": [
+        "charlotte-catholic:retreats.cells[0].title"
+      ],
+      "t": "Retrèt premye ak dezyèm ane"
+    },
+    {
+      "text": "In fall 2026. Students leave and come back “within the school day hours”.",
+      "of": "7ff987c6",
+      "at": [
+        "charlotte-catholic:retreats.cells[0].text"
+      ],
+      "t": "Nan otòn 2026. Elèv yo pati epi tounen “nan lè jounen lekòl la”."
+    },
+    {
+      "text": "Junior retreat",
+      "of": "dd62ebd3",
+      "at": [
+        "charlotte-catholic:retreats.cells[1].title"
+      ],
+      "t": "Retrèt twazyèm ane"
+    },
+    {
+      "text": "In spring 2027, also within the school day.",
+      "of": "a392d461",
+      "at": [
+        "charlotte-catholic:retreats.cells[1].text"
+      ],
+      "t": "Nan prentan 2027, li menm tou pandan jounen lekòl la."
+    },
+    {
+      "text": "Senior retreat",
+      "of": "e6865fde",
+      "at": [
+        "charlotte-catholic:retreats.cells[2].title"
+      ],
+      "t": "Retrèt dènye ane"
+    },
+    {
+      "text": "In spring 2027. Seniors leave from school and come back “in the evening”. The school calls it “a time for reflection, community, and spiritual growth before graduation.”",
+      "of": "103d0b56",
+      "at": [
+        "charlotte-catholic:retreats.cells[2].text"
+      ],
+      "t": "Nan prentan 2027. Elèv dènye ane yo pati lekòl epi yo tounen “nan aswè”. Lekòl la rele l “yon tan pou refleksyon, kominote ak kwasans espirityèl anvan gradyasyon.”"
+    },
+    {
+      "text": "Getting there",
+      "of": "4e8b47dd",
+      "at": [
+        "charlotte-catholic:retreats.cells[3].title"
+      ],
+      "t": "Kijan pou rive la"
+    },
+    {
+      "text": "The school provides transportation to and from the camp, and students may not drive themselves.",
+      "of": "6d20ff11",
+      "at": [
+        "charlotte-catholic:retreats.cells[3].text"
+      ],
+      "t": "Lekòl la bay transpò pou ale ak tounen nan kan an, epi elèv yo pa gen dwa kondui pou kont yo."
+    },
+    {
+      "text": "Missing a retreat counts.",
+      "of": "cb992dd1",
+      "at": [
+        "charlotte-catholic:retreats.note.strong"
+      ],
+      "t": "Rate yon retrèt gen konsekans."
+    },
+    {
+      "text": "An absence on a retreat day is unexcused, except for a documented medical excuse or a serious family emergency. Juniors and seniors who miss it lose their exam exemptions.",
+      "of": "46d71f3d",
+      "at": [
+        "charlotte-catholic:retreats.note.text"
+      ],
+      "t": "Yon absans jou retrèt se yon absans ki pa jistifye, sof si gen yon eskiz medikal ak papye oswa yon gwo ijans nan fanmi an. Elèv twazyèm ak dènye ane ki rate l pèdi egzanpsyon egzamen yo."
+    },
+    {
+      "text": "College visits are not approved on retreat days.",
+      "of": "da2fbf1d",
+      "at": [
+        "charlotte-catholic:retreats.note.muted"
+      ],
+      "t": "Lekòl la pa apwouve vizit inivèsite nan jou retrèt."
+    },
+    {
+      "text": "Student Peer Ministers help run Campus Ministry, and nine faith clubs are listed for 2026–27. A four-year honors program adds faith formation.",
+      "of": "7f683111",
+      "at": [
+        "charlotte-catholic:groups.headline"
+      ],
+      "t": "Peer Ministers yo (elèv ki fè ministè pami kanmarad yo) ede dirije Campus Ministry, epi gen nèf klib lafwa sou lis pou 2026–27. Yon pwogram honors kat an ajoute fòmasyon nan lafwa."
+    },
+    {
+      "text": "Peer Ministers",
+      "of": "66ea5181",
+      "at": [
+        "charlotte-catholic:groups.entries[0].title"
+      ],
+      "t": "Peer Ministers"
+    },
+    {
+      "text": "The Campus Ministry Team is the chaplain, the Campus Ministry staff, faculty and “student Peer Ministers who help coordinate opportunities for the school community to practice and explore their faith.”",
+      "of": "9c06dcb5",
+      "at": [
+        "charlotte-catholic:groups.entries[0].text"
+      ],
+      "t": "Ekip Campus Ministry a gen chaplen an, anplwaye Campus Ministry yo, pwofesè yo ak “elèv Peer Ministers ki ede kowòdone okazyon pou kominote lekòl la pratike epi eksplore lafwa yo.”"
+    },
+    {
+      "text": "Prayer clubs",
+      "of": "819cfa5b",
+      "at": [
+        "charlotte-catholic:groups.entries[1].title"
+      ],
+      "t": "Klib lapriyè"
+    },
+    {
+      "text": "The Rosary Club aims “to foster a deeper understanding and appreciation of the peaceful grace provided through the prayer of the Holy Rosary.”",
+      "of": "4dff57e8",
+      "at": [
+        "charlotte-catholic:groups.entries[1].text"
+      ],
+      "t": "Rosary Club la vle “devlope yon konpreyansyon ak apresyasyon ki pi pwofon pou gras lapè lapriyè Sen Rozè a bay.”"
+    },
+    {
+      "text": "Daughters of Mary and Sons of St. Joseph both meet in the Chapel.",
+      "of": "c74d7456",
+      "at": [
+        "charlotte-catholic:groups.entries[1].muted"
+      ],
+      "t": "Daughters of Mary ak Sons of St. Joseph tou de reyini nan Chapèl la."
+    },
+    {
+      "text": "Faith and ideas",
+      "of": "c9737e7a",
+      "at": [
+        "charlotte-catholic:groups.entries[2].title"
+      ],
+      "t": "Lafwa ak lide"
+    },
+    {
+      "text": "The Apologetics Club takes on “the difficult topics of Catholicism”. Beacon of Truth looks at current events “through the lens of our Catholic faith”.",
+      "of": "539fe8ce",
+      "at": [
+        "charlotte-catholic:groups.entries[2].text"
+      ],
+      "t": "Apologetics Club la abòde “sijè difisil Katolisis la”. Beacon of Truth gade evènman aktyèl yo “atravè pèspektiv lafwa Katolik nou an”."
+    },
+    {
+      "text": "Voices for Life",
+      "of": "7eb38dd9",
+      "at": [
+        "charlotte-catholic:groups.entries[3].title"
+      ],
+      "t": "Voices for Life"
+    },
+    {
+      "text": "Educates students “on beginning and end of life issues” and works “to advocate for the voiceless through prayer, service projects, and guest speakers.”",
+      "of": "1c4b3900",
+      "at": [
+        "charlotte-catholic:groups.entries[3].text"
+      ],
+      "t": "Li edike elèv yo “sou kesyon kòmansman ak fen lavi” epi li travay “pou defann moun ki pa gen vwa atravè lapriyè, pwojè sèvis ak oratè envite.”"
+    },
+    {
+      "text": "Fellowship of Christian Athletes",
+      "of": "75fe66a6",
+      "at": [
+        "charlotte-catholic:groups.entries[4].title"
+      ],
+      "t": "Fellowship of Christian Athletes"
+    },
+    {
+      "text": "Helps athletes “to know and grow in Christ and lead others to do the same through volunteering and evangelization.”",
+      "of": "8703dd93",
+      "at": [
+        "charlotte-catholic:groups.entries[4].text"
+      ],
+      "t": "Li ede atlèt yo “konnen epi grandi nan Kris epi mennen lòt moun fè menm bagay la atravè travay volontè ak evanjelizasyon.”"
+    },
+    {
+      "text": "A four-year honors pathway “focused on faith, great books, beauty, and holiness.” It began in 2025–26 with a 9th-grade class.",
+      "of": "03f1507a",
+      "at": [
+        "charlotte-catholic:groups.entries[5].text"
+      ],
+      "t": "Yon pakou honors kat an “ki konsantre sou lafwa, gwo liv, bote ak sentete.” Li te kòmanse nan 2025–26 ak yon klas 9yèm ane."
+    },
+    {
+      "text": "Students complete an additional application.",
+      "of": "c2f65ec4",
+      "at": [
+        "charlotte-catholic:groups.entries[5].muted"
+      ],
+      "t": "Elèv yo ranpli yon aplikasyon anplis."
+    },
+    {
+      "text": "Nine faith clubs.",
+      "of": "2bb56fda",
+      "at": [
+        "charlotte-catholic:groups.note.strong"
+      ],
+      "t": "Nèf klib lafwa."
+    },
+    {
+      "text": "The other two are Roamin' Catholic and The Soul Servants of Uplifting Lives, which publish no description. Every club “must be within the teachings of the Catholic Church.”",
+      "of": "0631fd60",
+      "at": [
+        "charlotte-catholic:groups.note.text"
+      ],
+      "t": "De lòt yo se Roamin' Catholic ak The Soul Servants of Uplifting Lives, ki pa pibliye okenn deskripsyon. Chak klib “dwe rete nan ansèyman Legliz Katolik la.”"
+    },
+    {
+      "text": "Charlotte Catholic is one of the Catholic schools of the Diocese of Charlotte, in the Mecklenburg Area Catholic Schools (MACS) system. MACS handles admissions.",
+      "of": "7c4addd8",
+      "at": [
+        "charlotte-catholic:church.headline"
+      ],
+      "t": "Charlotte Catholic se youn nan lekòl Katolik Diocese of Charlotte yo, nan sistèm Mecklenburg Area Catholic Schools (MACS). Se MACS ki okipe admisyon."
+    },
+    {
+      "text": "“These endowments directly aid Charlotte Catholic High School and our other 18 schools in the Diocese.”",
+      "of": "ffad6bd5",
+      "at": [
+        "charlotte-catholic:church.relationship"
+      ],
+      "t": "“Dotasyon sa yo ede Charlotte Catholic High School dirèkteman, ansanm ak 18 lòt lekòl nou yo nan Dyosèz la.”"
+    },
+    {
+      "text": "Admissions",
+      "of": "552e60cf",
+      "at": [
+        "charlotte-catholic:church.rows[0].label"
+      ],
+      "t": "Admisyon"
+    },
+    {
+      "text": "“Admissions for Charlotte Catholic High School are handled by the Mecklenburg Area Catholic Schools (MACS) Office.”",
+      "of": "7f110275",
+      "at": [
+        "charlotte-catholic:church.rows[0].detail"
+      ],
+      "t": "“Se Biwo Mecklenburg Area Catholic Schools (MACS) la ki okipe admisyon pou Charlotte Catholic High School.”"
+    },
+    {
+      "text": "MACS",
+      "of": "8b3621c1",
+      "at": [
+        "charlotte-catholic:church.rows[1].label"
+      ],
+      "t": "MACS"
+    },
+    {
+      "text": "In 1992, the Charlotte area Catholic schools joined into one system, MACS. Each school family pays a yearly MACS capital fee, first set that year.",
+      "of": "9a750474",
+      "at": [
+        "charlotte-catholic:church.rows[1].detail"
+      ],
+      "t": "Nan 1992, lekòl Katolik zòn Charlotte yo te mete ansanm nan yon sèl sistèm, MACS. Chak fanmi lekòl la peye yon frè kapital MACS chak ane, yo te fikse l pou premye fwa ane sa a."
+    },
+    {
+      "text": "Catholic parishioners",
+      "of": "b8c57c55",
+      "at": [
+        "charlotte-catholic:church.rows[2].label"
+      ],
+      "t": "Parwasyen Katolik"
+    },
+    {
+      "text": "The MACS Parish Subsidy Program “provides assistance to qualified participating Catholic parishioners with children attending MACS.”",
+      "of": "90a484cc",
+      "at": [
+        "charlotte-catholic:church.rows[2].detail"
+      ],
+      "t": "Parish Subsidy Program MACS la “bay asistans pou parwasyen Katolik ki kalifye epi ki patisipe, ki gen pitit k ap ale nan MACS.”"
+    },
+    {
+      "text": "Advisory Council",
+      "of": "f598dcc1",
+      "at": [
+        "charlotte-catholic:church.rows[3].label"
+      ],
+      "t": "Konsèy Konsiltatif"
+    },
+    {
+      "text": "The principal appointed the council “with approval from the CSO”, the Catholic Schools Office. Its members include a CSO representative and the chaplain.",
+      "of": "ca057bd1",
+      "at": [
+        "charlotte-catholic:church.rows[3].detail"
+      ],
+      "t": "Direktè a te nonmen konsèy la “avèk apwobasyon CSO a”, Catholic Schools Office la. Pami manm li yo gen yon reprezantan CSO ak chaplen an."
+    },
+    {
+      "text": "Raising a concern",
+      "of": "fc033343",
+      "at": [
+        "charlotte-catholic:church.rows[4].label"
+      ],
+      "t": "Lè ou gen yon enkyetid"
+    },
+    {
+      "text": "The diocese’s guidelines set the steps: a teacher, then the principal, then the president, then the Superintendent of Schools, the Chancellor of the Diocese and, last, the Bishop.",
+      "of": "a48b5ba1",
+      "at": [
+        "charlotte-catholic:church.rows[4].detail"
+      ],
+      "t": "Gid dyosèz la fikse etap yo: yon pwofesè, apre sa direktè a, apre sa prezidan an, apre sa Sipèentandan Lekòl yo, Chanselye Dyosèz la epi, an dènye, Evèk la."
+    },
+    {
+      "text": "Endowments",
+      "of": "2d320b2d",
+      "at": [
+        "charlotte-catholic:church.rows[5].label"
+      ],
+      "t": "Dotasyon"
+    },
+    {
+      "text": "Investment professionals at the Diocese of Charlotte Foundation manage the school’s endowment funds.",
+      "of": "59089dc7",
+      "at": [
+        "charlotte-catholic:church.rows[5].detail"
+      ],
+      "t": "Pwofesyonèl envestisman nan Diocese of Charlotte Foundation jere fon dotasyon lekòl la."
+    },
+    {
+      "text": "A diocese, not one parish.",
+      "of": "1642a090",
+      "at": [
+        "charlotte-catholic:church.note.strong"
+      ],
+      "t": "Yon dyosèz, pa yon sèl parwas."
+    },
+    {
+      "text": "The school’s pages tie it to the Diocese of Charlotte and to MACS. They name no single sponsoring parish.",
+      "of": "81d38663",
+      "at": [
+        "charlotte-catholic:church.note.text"
+      ],
+      "t": "Paj lekòl la mare l ak Diocese of Charlotte ak MACS. Yo pa nonmen okenn sèl parwas ki patwone l."
+    },
+    {
+      "text": "Students of other faiths",
+      "of": "c07a5095",
+      "at": [
+        "charlotte-catholic:families.groups[0].rows[0].label"
+      ],
+      "t": "Elèv lòt relijyon"
+    },
+    {
+      "text": "The handbook says “not all our students are Catholic”.",
+      "of": "9727baba",
+      "at": [
+        "charlotte-catholic:families.groups[0].rows[0].detail"
+      ],
+      "t": "Manyèl la di “se pa tout elèv nou yo ki Katolik”."
+    },
+    {
+      "text": "A family’s faith",
+      "of": "bc216110",
+      "at": [
+        "charlotte-catholic:families.groups[0].rows[1].label"
+      ],
+      "t": "Lafwa yon fanmi"
+    },
+    {
+      "text": "The school’s public pages do not say whether a family must be Catholic to apply.",
+      "of": "614af5c2",
+      "at": [
+        "charlotte-catholic:families.groups[0].rows[1].detail"
+      ],
+      "t": "Paj piblik lekòl la pa di si yon fanmi dwe Katolik pou l aplike."
+    },
+    {
+      "text": "Pastor’s letter or parish proof",
+      "of": "38730d24",
+      "at": [
+        "charlotte-catholic:families.groups[0].rows[2].label"
+      ],
+      "t": "Lèt pè parwas la oswa prèv parwas"
+    },
+    {
+      "text": "The public pages do not say whether admission asks for a pastor’s letter or proof of parish membership.",
+      "of": "8917a530",
+      "at": [
+        "charlotte-catholic:families.groups[0].rows[2].detail"
+      ],
+      "t": "Paj piblik yo pa di si admisyon mande yon lèt pè parwas la oswa yon prèv ke fanmi an manm yon parwas."
+    },
+    {
+      "text": "Family Covenant Agreement",
+      "of": "abf903c7",
+      "at": [
+        "charlotte-catholic:families.groups[0].rows[3].label"
+      ],
+      "t": "Family Covenant Agreement"
+    },
+    {
+      "text": "The handbook names a Catholic School Family Covenant Agreement. Parents acknowledge the school’s communication policy “annually through the enrollment agreement.”",
+      "of": "2e016087",
+      "at": [
+        "charlotte-catholic:families.groups[0].rows[3].detail"
+      ],
+      "t": "Manyèl la nonmen yon Catholic School Family Covenant Agreement (akò angajman fanmi lekòl Katolik la). Paran yo rekonèt politik kominikasyon lekòl la “chak ane atravè kontra enskripsyon an.”"
+    },
+    {
+      "text": "What the agreement says",
+      "of": "2d17a988",
+      "at": [
+        "charlotte-catholic:families.groups[0].rows[4].label"
+      ],
+      "t": "Sa akò a di"
+    },
+    {
+      "text": "The agreement itself is not posted on the school’s public pages.",
+      "of": "2b53ad68",
+      "at": [
+        "charlotte-catholic:families.groups[0].rows[4].detail"
+      ],
+      "t": "Akò a menm pa afiche sou paj piblik lekòl la."
+    },
+    {
+      "text": "Once you enroll",
+      "of": "f37bf47d",
+      "at": [
+        "charlotte-catholic:families.groups[1].name",
+        "covenant-day:families.groups[1].name",
+        "carmel-christian:families.groups[1].name"
+      ],
+      "t": "Yon fwa ou enskri"
+    },
+    {
+      "text": "Mass",
+      "of": "465862f1",
+      "at": [
+        "charlotte-catholic:families.groups[1].rows[0].label"
+      ],
+      "t": "Lamès"
+    },
+    {
+      "text": "All students attend school Mass. Juniors and seniors who miss more than two in a semester lose their exam exemptions.",
+      "of": "713866a6",
+      "at": [
+        "charlotte-catholic:families.groups[1].rows[0].detail"
+      ],
+      "t": "Tout elèv asiste lamès lekòl la. Elèv twazyèm ak dènye ane ki rate plis pase de nan yon semès pèdi egzanpsyon egzamen yo."
+    },
+    {
+      "text": "Theology",
+      "of": "e179f604",
+      "at": [
+        "charlotte-catholic:families.groups[1].rows[1].label"
+      ],
+      "t": "Teyoloji"
+    },
+    {
+      "text": "A theology course every semester, 4.0 credits in all.",
+      "of": "baf234cd",
+      "at": [
+        "charlotte-catholic:families.groups[1].rows[1].detail"
+      ],
+      "t": "Yon kou teyoloji chak semès, 4.0 kredi an tout."
+    },
+    {
+      "text": "One a year for every grade, “mandatory and part of the CCHS curriculum.”",
+      "of": "26a3fa2a",
+      "at": [
+        "charlotte-catholic:families.groups[1].rows[2].detail"
+      ],
+      "t": "Youn chak ane pou chak klas, “obligatwa epi li fè pati pwogram CCHS la.”"
+    },
+    {
+      "text": "Service",
+      "of": "b643c704",
+      "at": [
+        "charlotte-catholic:families.groups[1].rows[3].label"
+      ],
+      "t": "Sèvis"
+    },
+    {
+      "text": "“Service hours are a requirement of all students, Catholic or non-Catholic, to graduate from CCHS.”",
+      "of": "c1be90f8",
+      "at": [
+        "charlotte-catholic:families.groups[1].rows[3].detail"
+      ],
+      "t": "“Èdtan sèvis se yon kondisyon pou tout elèv, Katolik oswa pa Katolik, pou gradye nan CCHS.”"
+    },
+    {
+      "text": "Spiritual life",
+      "of": "3a5bea2c",
+      "at": [
+        "charlotte-catholic:families.groups[1].rows[4].label"
+      ],
+      "t": "Lavi espirityèl"
+    },
+    {
+      "text": "Among a student’s responsibilities, the handbook lists: “Participate in activities relating to his/her own spiritual development and to the spirit of the school, including mass and retreats.”",
+      "of": "2484f52f",
+      "at": [
+        "charlotte-catholic:families.groups[1].rows[4].detail"
+      ],
+      "t": "Pami responsablite yon elèv, manyèl la mete: “Patisipe nan aktivite ki gen rapò ak pwòp devlopman espirityèl li ak lespri lekòl la, tankou lamès ak retrèt.”"
+    },
+    {
+      "text": "Theology for non-Catholics",
+      "of": "c7b9ad79",
+      "at": [
+        "charlotte-catholic:families.groups[1].rows[5].label"
+      ],
+      "t": "Teyoloji pou moun ki pa Katolik"
+    },
+    {
+      "text": "The public pages do not say whether a non-Catholic student takes the same theology courses.",
+      "of": "c8f55d9c",
+      "at": [
+        "charlotte-catholic:families.groups[1].rows[5].detail"
+      ],
+      "t": "Paj piblik yo pa di si yon elèv ki pa Katolik pran menm kou teyoloji yo."
+    },
+    {
+      "text": "Joining after 9th grade",
+      "of": "06b15871",
+      "at": [
+        "charlotte-catholic:families.groups[1].rows[6].label"
+      ],
+      "t": "Antre apre 9yèm ane"
+    },
+    {
+      "text": "The public pages do not say which theology courses a student who joins in 10th–12th grade must take.",
+      "of": "ecb9f308",
+      "at": [
+        "charlotte-catholic:families.groups[1].rows[6].detail"
+      ],
+      "t": "Paj piblik yo pa di ki kou teyoloji yon elèv ki antre nan 10yèm–12yèm ane dwe pran."
+    },
+    {
+      "text": "For parents",
+      "of": "10e32e59",
+      "at": [
+        "charlotte-catholic:families.groups[2].name"
+      ],
+      "t": "Pou paran yo"
+    },
+    {
+      "text": "Speaking about the school",
+      "of": "a4cf965f",
+      "at": [
+        "charlotte-catholic:families.groups[2].rows[0].label"
+      ],
+      "t": "Pale sou lekòl la"
+    },
+    {
+      "text": "Under the handbook’s communication policy, families “will not disparage the Church, the school, its staff, students, or families in any public forum, including social media.”",
+      "of": "6787d701",
+      "at": [
+        "charlotte-catholic:families.groups[2].rows[0].detail"
+      ],
+      "t": "Dapre politik kominikasyon manyèl la, fanmi yo “p ap denigre Legliz la, lekòl la, anplwaye li, elèv li oswa fanmi li nan okenn espas piblik, ni sou rezo sosyal.”"
+    },
+    {
+      "text": "Volunteering",
+      "of": "f328206f",
+      "at": [
+        "charlotte-catholic:families.groups[2].rows[1].label"
+      ],
+      "t": "Travay volontè"
+    },
+    {
+      "text": "The school follows the Diocese of Charlotte’s volunteer policies. “All volunteers must register for a CMG Connect account and complete Safe Environment training.”",
+      "of": "98991d07",
+      "at": [
+        "charlotte-catholic:families.groups[2].rows[1].detail"
+      ],
+      "t": "Lekòl la suiv règleman volontè Diocese of Charlotte. “Tout volontè dwe kreye yon kont CMG Connect epi fè fòmasyon Safe Environment.”"
+    },
+    {
+      "text": "For staff",
+      "of": "7abf615e",
+      "at": [
+        "charlotte-catholic:families.groups[3].name",
+        "carmel-christian:families.groups[2].name"
+      ],
+      "t": "Pou anplwaye"
+    },
+    {
+      "text": "Teachers and staff",
+      "of": "0f813aa9",
+      "at": [
+        "charlotte-catholic:families.groups[3].rows[0].label",
+        "carmel-christian:families.groups[2].rows[0].label"
+      ],
+      "t": "Pwofesè ak anplwaye"
+    },
+    {
+      "text": "The employment page describes “an immersive, accessible and authentically Catholic environment”. It does not state a faith requirement for staff.",
+      "of": "479bbe19",
+      "at": [
+        "charlotte-catholic:families.groups[3].rows[0].detail"
+      ],
+      "t": "Paj anplwa a dekri “yon anviwònman kote ou plonje nèt, ki aksesib epi ki otantikman Katolik”. Li pa di si anplwaye yo dwe gen yon lafwa patikilye."
+    },
+    {
+      "text": "Every student serves 70 hours to graduate, with parish service each year. Campus Ministry also runs a Christmas drive with Catholic Charities and plans two mission trips in 2027.",
+      "of": "90f6c6b3",
+      "at": [
+        "charlotte-catholic:service.headline"
+      ],
+      "t": "Chak elèv fè 70 èdtan sèvis pou gradye, ak sèvis nan parwas chak ane. Campus Ministry òganize tou yon kolèk Nwèl ak Catholic Charities epi li planifye de vwayaj misyonè nan 2027."
+    },
+    {
+      "text": "Service hours",
+      "of": "670d0fe3",
+      "at": [
+        "charlotte-catholic:service.entries[0].title"
+      ],
+      "t": "Èdtan sèvis"
+    },
+    {
+      "text": "Freshmen submit 10 hours, and sophomores, juniors and seniors 20 hours each year: 70 in all. At least 5 hours each year are parish service.",
+      "of": "17b86307",
+      "at": [
+        "charlotte-catholic:service.entries[0].text"
+      ],
+      "t": "Elèv premye ane yo remèt 10 èdtan, epi elèv dezyèm, twazyèm ak dènye ane yo 20 èdtan chak ane: 70 an tout. Omwen 5 èdtan chak ane se sèvis nan parwas."
+    },
+    {
+      "text": "Two school pages set the yearly deadline at March 1; the 2026–27 handbook says April 1. Campus Ministry helps students find service, “including parish hours for students that do not have a home parish.”",
+      "of": "154d8211",
+      "at": [
+        "charlotte-catholic:service.entries[0].muted"
+      ],
+      "t": "De paj lekòl la fikse dat limit chak ane a 1ye mas; manyèl 2026–27 la di 1ye avril. Campus Ministry ede elèv yo jwenn sèvis, “enkli èdtan parwas pou elèv ki pa gen yon parwas lakay yo.”"
+    },
+    {
+      "text": "Christmas with Catholic Charities",
+      "of": "cc3fa5f4",
+      "at": [
+        "charlotte-catholic:service.entries[1].title"
+      ],
+      "t": "Nwèl ak Catholic Charities"
+    },
+    {
+      "text": "“For over 40 years, Charlotte Catholic has partnered with Catholic Charities to help families in need during the Christmas season!”",
+      "of": "bc501deb",
+      "at": [
+        "charlotte-catholic:service.entries[1].text"
+      ],
+      "t": "“Depi plis pase 40 an, Charlotte Catholic travay ansanm ak Catholic Charities pou ede fanmi ki nan bezwen pandan sezon Nwèl la!”"
+    },
+    {
+      "text": "Families send new toys and gifts for refugee children.",
+      "of": "804a7d09",
+      "at": [
+        "charlotte-catholic:service.entries[1].muted"
+      ],
+      "t": "Fanmi yo voye jwèt ak kado tou nèf pou timoun refijye."
+    },
+    {
+      "text": "Parishes and community partners",
+      "of": "bf8e1903",
+      "at": [
+        "charlotte-catholic:service.entries[2].title"
+      ],
+      "t": "Parwas ak patnè nan kominote a"
+    },
+    {
+      "text": "Students can serve at seven parishes and with the Diocese of Charlotte. Community partners include GiGi’s Playhouse Charlotte, the Humane Society of Charlotte and the Missionaries of Charity.",
+      "of": "65c60dc7",
+      "at": [
+        "charlotte-catholic:service.entries[2].text"
+      ],
+      "t": "Elèv yo ka sèvi nan sèt parwas ak ak Diocese of Charlotte. Pami patnè nan kominote a gen GiGi’s Playhouse Charlotte, Humane Society of Charlotte ak Missionaries of Charity."
+    },
+    {
+      "text": "Quarterly service weeks",
+      "of": "01b7a246",
+      "at": [
+        "charlotte-catholic:service.entries[3].title"
+      ],
+      "t": "Semèn sèvis chak trimès"
+    },
+    {
+      "text": "“Each quarter, we will dedicate a week of giving to various organizations.” Clubs help lead them.",
+      "of": "073bacc6",
+      "at": [
+        "charlotte-catholic:service.entries[3].text"
+      ],
+      "t": "“Chak trimès, n ap konsakre yon semèn pou bay divès òganizasyon.” Klib yo ede dirije semèn sa yo."
+    },
+    {
+      "text": "Dominican Republic mission trip",
+      "of": "6b9b6b86",
+      "at": [
+        "charlotte-catholic:service.entries[4].title"
+      ],
+      "t": "Vwayaj misyonè nan Repiblik Dominikèn"
+    },
+    {
+      "text": "Planned for spring 2027 at Hogar Immanuel, a Mustard Seed Communities home near Puerto Plata. It “provides a loving home and individualized care for children and young adults with disabilities.”",
+      "of": "4124f1dd",
+      "at": [
+        "charlotte-catholic:service.entries[4].text"
+      ],
+      "t": "Planifye pou prentan 2027 nan Hogar Immanuel, yon kay Mustard Seed Communities toupre Puerto Plata. Li “bay timoun ak jèn adilt ki gen andikap yon kay plen lanmou ak swen pèsonalize.”"
+    },
+    {
+      "text": "The chaplain, the campus minister and one more adult go with the team. Priority goes to upperclassmen. Students do not have to fundraise, and financial help is available.",
+      "of": "7456a4fa",
+      "at": [
+        "charlotte-catholic:service.entries[4].muted"
+      ],
+      "t": "Chaplen an, minis kanpis la ak yon lòt adilt ale ak ekip la. Elèv twazyèm ak dènye ane yo gen priyorite. Elèv yo pa oblije ranmase lajan, epi gen èd finansye disponib."
+    },
+    {
+      "text": "Kentucky mission trip",
+      "of": "347782dc",
+      "at": [
+        "charlotte-catholic:service.entries[5].title"
+      ],
+      "t": "Vwayaj misyonè nan Kentucky"
+    },
+    {
+      "text": "A domestic mission trip to Kentucky is planned for summer 2027, with Glenmary Missions.",
+      "of": "cef585f1",
+      "at": [
+        "charlotte-catholic:service.entries[5].text"
+      ],
+      "t": "Yon vwayaj misyonè anndan peyi a, nan Kentucky, planifye pou ete 2027, ak Glenmary Missions."
+    },
+    {
+      "text": "Service as identity.",
+      "of": "d2441070",
+      "at": [
+        "charlotte-catholic:service.note.strong"
+      ],
+      "t": "Sèvis kòm idantite."
+    },
+    {
+      "text": "“Service is at the very core of our identity as Catholics, which is why we make it a priority here at Charlotte Catholic.”",
+      "of": "c4d79e1c",
+      "at": [
+        "charlotte-catholic:service.note.text"
+      ],
+      "t": "“Sèvis se nan nannan idantite nou kòm Katolik, se poutèt sa nou fè l yon priyorite isit nan Charlotte Catholic.”"
+    },
+    {
+      "text": "The chaplain and the Campus Ministry staff lead spiritual life, with the Theology and Philosophy departments. Each person here has an email on the school’s pages.",
+      "of": "4191351b",
+      "at": [
+        "charlotte-catholic:staff.headline"
+      ],
+      "t": "Chaplen an ak anplwaye Campus Ministry yo dirije lavi espirityèl, ansanm ak depatman Teyoloji ak Filozofi yo. Chak moun isit la gen yon imel sou paj lekòl la."
+    },
+    {
+      "text": "Chaplain",
+      "of": "f2f2607f",
+      "at": [
+        "charlotte-catholic:staff.people[0].role"
+      ],
+      "t": "Chaplen"
+    },
+    {
+      "text": "Coordinator of Campus Ministry",
+      "of": "43b67818",
+      "at": [
+        "charlotte-catholic:staff.people[1].role"
+      ],
+      "t": "Kowòdonatè Campus Ministry"
+    },
+    {
+      "text": "Assistant to Coordinator of Campus Ministry",
+      "of": "9af272dd",
+      "at": [
+        "charlotte-catholic:staff.people[2].role"
+      ],
+      "t": "Asistan Kowòdonatè Campus Ministry"
+    },
+    {
+      "text": "Theology Department Head",
+      "of": "2920d538",
+      "at": [
+        "charlotte-catholic:staff.people[3].role"
+      ],
+      "t": "Chèf Depatman Teyoloji"
+    },
+    {
+      "text": "Theology teacher",
+      "of": "df51a13a",
+      "at": [
+        "charlotte-catholic:staff.people[4].role",
+        "charlotte-catholic:staff.people[5].role",
+        "charlotte-catholic:staff.people[6].role",
+        "charlotte-catholic:staff.people[7].role",
+        "charlotte-catholic:staff.people[8].role",
+        "charlotte-catholic:staff.people[9].role",
+        "charlotte-catholic:staff.people[10].role",
+        "charlotte-catholic:staff.people[12].role",
+        "charlotte-catholic:staff.people[13].role"
+      ],
+      "t": "Pwofesè teyoloji"
+    },
+    {
+      "text": "Theology teacher, and a seminarian for the Diocese of Charlotte",
+      "of": "75c80bce",
+      "at": [
+        "charlotte-catholic:staff.people[11].role"
+      ],
+      "t": "Pwofesè teyoloji, ak seminaris pou Diocese of Charlotte"
+    },
+    {
+      "text": "Philosophy Department Head; St. Augustine Scholars Program",
+      "of": "9e759ed4",
+      "at": [
+        "charlotte-catholic:staff.people[14].role"
+      ],
+      "t": "Chèf Depatman Filozofi; St. Augustine Scholars Program"
+    },
+    {
+      "text": "Philosophy teacher; teaches the St. Augustine Scholars Sacred Scripture seminar",
+      "of": "58716b00",
+      "at": [
+        "charlotte-catholic:staff.people[15].role"
+      ],
+      "t": "Pwofesè filozofi; li anseye seminè Sacred Scripture St. Augustine Scholars la"
+    },
+    {
+      "text": "Questions of faith:",
+      "of": "dc4c6c67",
+      "at": [
+        "charlotte-catholic:staff.note.strong"
+      ],
+      "t": "Kesyon sou lafwa:"
+    },
+    {
+      "text": "the handbook names the chaplain as the contact for spiritual and religious matters.",
+      "of": "c0bb432e",
+      "at": [
+        "charlotte-catholic:staff.note.muted"
+      ],
+      "t": "manyèl la nonmen chaplen an kòm moun pou kontakte pou zafè espirityèl ak relijye."
+    },
+    {
+      "text": "Parents can pray at Friday Adoration, chaperone the senior retreat, help Campus Ministry, and come to Masses for moms, dads and seniors’ families.",
+      "of": "a083cde7",
+      "at": [
+        "charlotte-catholic:parents.headline"
+      ],
+      "t": "Paran yo ka priye nan Adorasyon vandredi a, akonpaye retrèt dènye ane a kòm chaperon, ede Campus Ministry, epi vin nan lamès pou manman, pou papa ak pou fanmi elèv dènye ane yo."
+    },
+    {
+      "text": "Friday Adoration",
+      "of": "702b1d73",
+      "at": [
+        "charlotte-catholic:parents.entries[0].title"
+      ],
+      "t": "Adorasyon vandredi"
+    },
+    {
+      "text": "“We need a minimum of two parents per 45 minute time slot to be present with our Lord to sit, pray, and reflect.” Adoration runs 8:00 a.m. to 2:30 p.m.",
+      "of": "5e4566a3",
+      "at": [
+        "charlotte-catholic:parents.entries[0].text"
+      ],
+      "t": "“Nou bezwen omwen de paran pou chak plaj 45 minit pou yo la ak Senyè nou an, pou yo chita, priye epi reflechi.” Adorasyon an fèt soti 8:00 a.m. rive 2:30 p.m."
+    },
+    {
+      "text": "Senior retreat chaperones",
+      "of": "1450fd4a",
+      "at": [
+        "charlotte-catholic:parents.entries[1].title"
+      ],
+      "t": "Chaperon pou retrèt dènye ane a"
+    },
+    {
+      "text": "Campus Ministry asks parents to chaperone the senior retreat at Camp Thunderbird.",
+      "of": "ee391f5b",
+      "at": [
+        "charlotte-catholic:parents.entries[1].text"
+      ],
+      "t": "Campus Ministry mande paran yo akonpaye retrèt dènye ane a nan Camp Thunderbird kòm chaperon."
+    },
+    {
+      "text": "Campus Ministry volunteers",
+      "of": "43a7bb84",
+      "at": [
+        "charlotte-catholic:parents.entries[2].title"
+      ],
+      "t": "Volontè Campus Ministry"
+    },
+    {
+      "text": "Parents can help “with service, retreats, and other opportunities to support the spiritual life of the students and faculty at CCHS.”",
+      "of": "3525937e",
+      "at": [
+        "charlotte-catholic:parents.entries[2].text"
+      ],
+      "t": "Paran yo ka ede “ak sèvis, retrèt ak lòt okazyon pou sipòte lavi espirityèl elèv ak pwofesè CCHS yo.”"
+    },
+    {
+      "text": "Moms’ Mass",
+      "of": "53a3a498",
+      "at": [
+        "charlotte-catholic:parents.entries[3].title"
+      ],
+      "t": "Lamès Manman yo"
+    },
+    {
+      "text": "All women in the school community are invited to an all-school Mass and fellowship on the Feast of Our Lady of Mercy. In 2026–27 it was on September 24.",
+      "of": "0dba7050",
+      "at": [
+        "charlotte-catholic:parents.entries[3].text"
+      ],
+      "t": "Yo envite tout fanm nan kominote lekòl la nan yon lamès pou tout lekòl la ak yon moman fratènite jou Fèt Nòtredam Mizèrikòd. Nan 2026–27 se te 24 septanm."
+    },
+    {
+      "text": "Dads Mass",
+      "of": "9f39e7c9",
+      "at": [
+        "charlotte-catholic:parents.entries[4].title"
+      ],
+      "t": "Lamès Papa yo"
+    },
+    {
+      "text": "The PTO calendar lists a Dads Mass in March.",
+      "of": "850b6e8f",
+      "at": [
+        "charlotte-catholic:parents.entries[4].text"
+      ],
+      "t": "Kalandriye PTO a (asosyasyon paran ak pwofesè) gen yon Lamès Papa yo nan mwa mas."
+    },
+    {
+      "text": "Baccalaureate Mass",
+      "of": "c11144b0",
+      "at": [
+        "charlotte-catholic:parents.entries[5].title"
+      ],
+      "t": "Lamès Baccalaureate"
+    },
+    {
+      "text": "The PTO hosts the end-of-year senior breakfast and the Baccalaureate Mass in May.",
+      "of": "06c1ec58",
+      "at": [
+        "charlotte-catholic:parents.entries[5].text"
+      ],
+      "t": "PTO a òganize dejene elèv dènye ane yo nan fen ane a ak Lamès Baccalaureate la (yon lamès pou gradye yo) nan mwa me."
+    },
+    {
+      "text": "Homecoming Mass",
+      "of": "32ce4277",
+      "at": [
+        "charlotte-catholic:parents.entries[6].title"
+      ],
+      "t": "Lamès Homecoming"
+    },
+    {
+      "text": "The calendar invited the school community to a Homecoming Mass with alumni in the CCHS Chapel in October 2026.",
+      "of": "b89b5428",
+      "at": [
+        "charlotte-catholic:parents.entries[6].text"
+      ],
+      "t": "Kalandriye a te envite kominote lekòl la nan yon Lamès Homecoming ak ansyen elèv nan Chapèl CCHS la nan mwa oktòb 2026."
+    },
+    {
+      "text": "Questions the school’s public pages leave open, to bring to a tour or an interview.",
+      "of": "0a5de2b7",
+      "at": [
+        "charlotte-catholic:ask.headline",
+        "covenant-day:ask.headline",
+        "carmel-christian:ask.headline"
+      ],
+      "t": "Kesyon paj piblik lekòl la kite san repons, pou w pote nan yon vizit oswa yon entèvyou."
+    },
+    {
+      "text": "Must a family be Catholic, or belong to a parish, to apply through MACS?",
+      "of": "4655c0a9",
+      "at": [
+        "charlotte-catholic:ask.questions[0]"
+      ],
+      "t": "Èske yon fanmi dwe Katolik, oswa manm yon parwas, pou l aplike atravè MACS?"
+    },
+    {
+      "text": "Does a non-Catholic student take the same theology courses?",
+      "of": "f7bec249",
+      "at": [
+        "charlotte-catholic:ask.questions[1]"
+      ],
+      "t": "Èske yon elèv ki pa Katolik pran menm kou teyoloji yo?"
+    },
+    {
+      "text": "What does a student who joins in 10th–12th grade take in theology?",
+      "of": "d42bbcee",
+      "at": [
+        "charlotte-catholic:ask.questions[2]"
+      ],
+      "t": "Kisa yon elèv ki antre nan 10yèm–12yèm ane pran nan teyoloji?"
+    },
+    {
+      "text": "What happens at each grade retreat, and is there a fee?",
+      "of": "2d5b62d7",
+      "at": [
+        "charlotte-catholic:ask.questions[3]"
+      ],
+      "t": "Kisa ki fèt nan retrèt chak klas, epi èske gen frè pou peye?"
+    },
+    {
+      "text": "Is the senior retreat overnight? One school page says so; the handbook says seniors return in the evening.",
+      "of": "fa90349e",
+      "at": [
+        "charlotte-catholic:ask.questions[4]"
+      ],
+      "t": "Èske elèv yo pase nwit lan deyò pandan retrèt dènye ane a? Yon paj lekòl la di wi; manyèl la di elèv dènye ane yo tounen nan aswè."
+    },
+    {
+      "text": "How many parish service hours are required: 5 a year, or 10 from sophomore year? The school’s pages give both.",
+      "of": "a098921c",
+      "at": [
+        "charlotte-catholic:ask.questions[5]"
+      ],
+      "t": "Konbyen èdtan sèvis nan parwas ki obligatwa: 5 pa ane, oswa 10 apati dezyèm ane? Paj lekòl la bay tou de."
+    },
+    {
+      "text": "Are service hours due March 1 or April 1, and are they logged on a Google form or on Canvas? The school’s pages give both.",
+      "of": "510b7f7d",
+      "at": [
+        "charlotte-catholic:ask.questions[6]"
+      ],
+      "t": "Èske èdtan sèvis yo dwe remèt 1ye mas oswa 1ye avril, epi èske yo anrejistre yo sou yon fòm Google oswa sou Canvas? Paj lekòl la bay tou de."
+    },
+    {
+      "text": "How many hours of Confession are offered each week? One page says two; the schedule lists four.",
+      "of": "6c84e589",
+      "at": [
+        "charlotte-catholic:ask.questions[7]"
+      ],
+      "t": "Konbyen èdtan Konfesyon yo ofri chak semèn? Yon paj di de; orè a mete kat."
+    },
+    {
+      "text": "Where is daily Mass said, and does All-School Mass start at 9:15 or 9:22? The schedule and the calendar differ.",
+      "of": "e5eb83e5",
+      "at": [
+        "charlotte-catholic:ask.questions[8]"
+      ],
+      "t": "Ki kote yo di lamès chak jou a, epi èske Lamès pou tout lekòl la kòmanse a 9:15 oswa 9:22? Orè a ak kalandriye a pa dakò."
+    },
+    {
+      "text": "Is there an All-School Mass every Wednesday? The schedule lists one each week, but some Wednesdays on the school calendar have none.",
+      "of": "d58ea3aa",
+      "at": [
+        "charlotte-catholic:ask.questions[9]"
+      ],
+      "t": "Èske gen yon Lamès pou tout lekòl la chak mèkredi? Orè a mete youn chak semèn, men gen kèk mèkredi sou kalandriye lekòl la ki pa genyen."
+    },
+    {
+      "text": "Who leads the music at All-School Mass?",
+      "of": "239c9de4",
+      "at": [
+        "charlotte-catholic:ask.questions[10]"
+      ],
+      "t": "Kiyès ki dirije mizik la nan Lamès pou tout lekòl la?"
+    },
+    {
+      "text": "How are Peer Ministers chosen, and what do they do?",
+      "of": "b72bd70f",
+      "at": [
+        "charlotte-catholic:ask.questions[11]"
+      ],
+      "t": "Kijan yo chwazi Peer Ministers yo, epi kisa yo fè?"
+    },
+    {
+      "text": "Do St. Augustine Scholars take their program’s theology courses in place of the required ones?",
+      "of": "33921314",
+      "at": [
+        "charlotte-catholic:ask.questions[12]"
+      ],
+      "t": "Èske elèv St. Augustine Scholars yo pran kou teyoloji pwogram yo a olye de kou obligatwa yo?"
+    },
+    {
+      "text": "What does the Catholic School Family Covenant Agreement ask of families?",
+      "of": "b67e5939",
+      "at": [
+        "charlotte-catholic:ask.questions[13]"
+      ],
+      "t": "Kisa Catholic School Family Covenant Agreement la mande fanmi yo?"
+    },
+    {
+      "text": "Is there a parent prayer group or Bible study?",
+      "of": "a2b97bb3",
+      "at": [
+        "charlotte-catholic:ask.questions[14]"
+      ],
+      "t": "Èske gen yon gwoup lapriyè oswa yon etid biblik pou paran?"
+    },
+    {
+      "text": "November 29, 2026",
+      "of": "7a98ecf2",
+      "at": [
+        "charlotte-catholic:ask.asOf"
+      ],
+      "t": "29 novanm 2026"
     },
     {
       "text": "Covenant Day School is “a ministry of Christ Covenant Church (PCA)”, a Presbyterian church in Matthews. Students take Bible in every grade, and chapel meets every week.",
@@ -2472,15 +4162,6 @@
       "t": "Paj piblik yo pa di si paran yo dwe siyen oswa afime rezime kwayans lan."
     },
     {
-      "text": "Once you enroll",
-      "of": "f37bf47d",
-      "at": [
-        "covenant-day:families.groups[1].name",
-        "carmel-christian:families.groups[1].name"
-      ],
-      "t": "Yon fwa ou enskri"
-    },
-    {
       "text": "High schoolers “must be enrolled in a Bible course each year”.",
       "of": "e6604454",
       "at": [
@@ -2890,15 +4571,6 @@
         "covenant-day:parents.entries[3].text"
       ],
       "t": "Manm Booster Club yo ka enskri pou yon “Patenarya lapriyè”: yon antrenè ak yon atlèt pou yo priye pou yo pandan tout ane a."
-    },
-    {
-      "text": "Questions the school’s public pages leave open, to bring to a tour or an interview.",
-      "of": "0a5de2b7",
-      "at": [
-        "covenant-day:ask.headline",
-        "carmel-christian:ask.headline"
-      ],
-      "t": "Kesyon paj piblik lekòl la kite san repons, pou w pote nan yon vizit oswa yon entèvyou."
     },
     {
       "text": "What day and time is chapel for each division, and can parents attend?",
@@ -4170,22 +5842,6 @@
         "carmel-christian:families.groups[1].rows[4].detail"
       ],
       "t": "Paj piblik yo pa di si paran yo siyen yon deklarasyon lafwa oswa yon akò fanmi."
-    },
-    {
-      "text": "For staff",
-      "of": "7abf615e",
-      "at": [
-        "carmel-christian:families.groups[2].name"
-      ],
-      "t": "Pou anplwaye"
-    },
-    {
-      "text": "Teachers and staff",
-      "of": "0f813aa9",
-      "at": [
-        "carmel-christian:families.groups[2].rows[0].label"
-      ],
-      "t": "Pwofesè ak anplwaye"
     },
     {
       "text": "“All faculty positions and many staff positions at Carmel Christian School require applicants to be practicing Christians and have a personal relationship with Jesus Christ.”",

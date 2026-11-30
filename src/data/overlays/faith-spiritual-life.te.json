@@ -840,6 +840,7 @@
       "of": "2700b011",
       "at": [
         "charlotte-christian:families.headline",
+        "charlotte-catholic:families.headline",
         "covenant-day:families.headline",
         "carmel-christian:families.headline",
         "hickory-grove-christian:families.headline"
@@ -850,6 +851,7 @@
       "of": "fbc4b036",
       "at": [
         "charlotte-christian:families.groups[0].name",
+        "charlotte-catholic:families.groups[0].name",
         "covenant-day:families.groups[0].name",
         "carmel-christian:families.groups[0].name",
         "hickory-grove-christian:families.groups[0].name"
@@ -971,7 +973,8 @@
       "t": "రిట్రీట్‌లు",
       "of": "6e3383f9",
       "at": [
-        "charlotte-christian:families.groups[1].rows[2].label"
+        "charlotte-christian:families.groups[1].rows[2].label",
+        "charlotte-catholic:families.groups[1].rows[2].label"
       ]
     },
     {
@@ -1409,6 +1412,1484 @@
       "at": [
         "charlotte-christian:ask.asOf",
         "hickory-grove-christian:ask.asOf"
+      ]
+    },
+    {
+      "t": "Charlotte Catholic High School, Diocese of Charlotte పరిధిలోని ఒక కాథలిక్ High School. దాని లక్ష్యం: “సమాజంలో వేళ్లూనుకుని, Charlotte Catholic High School మనస్సు, శరీరం, ఆత్మలకు అందించే కాథలిక్ విద్య ద్వారా, క్రీస్తులో ఐక్యమైన సద్గుణశీలులైన సేవక నాయకులను తీర్చిదిద్దుతుంది.”",
+      "of": "ec86fcb2",
+      "at": [
+        "charlotte-catholic:lead.strong"
+      ]
+    },
+    {
+      "t": "కాథలిక్కులైనా కాకపోయినా, విద్యార్థులందరూ పాఠశాల దివ్యబలి పూజకు (Mass) తప్పనిసరిగా హాజరు కావాలి. విద్యార్థులు ప్రతి సెమిస్టర్ వేదాంతశాస్త్రం చదువుతారు, ప్రతి ఏడాది ఒక రిట్రీట్‌కు వెళ్తారు, 70 సేవా గంటలు పూర్తి చేస్తారు.",
+      "of": "1e6eb45e",
+      "at": [
+        "charlotte-catholic:lead.muted"
+      ]
+    },
+    {
+      "t": "క్యాంపస్‌లో దివ్యబలి పూజ జరిగే వారపు రోజులు",
+      "of": "25550459",
+      "at": [
+        "charlotte-catholic:stats[0].label"
+      ]
+    },
+    {
+      "t": "బుధవారాల్లో పాఠశాల మొత్తం దివ్యబలి పూజ, మిగతా నాలుగు రోజుల్లో రోజువారీ దివ్యబలి పూజ",
+      "of": "a220cbca",
+      "at": [
+        "charlotte-catholic:stats[0].note"
+      ]
+    },
+    {
+      "t": "గ్రాడ్యుయేట్ కావడానికి వేదాంతశాస్త్ర క్రెడిట్లు",
+      "of": "71dfb244",
+      "at": [
+        "charlotte-catholic:stats[1].label"
+      ]
+    },
+    {
+      "t": "ప్రతి సెమిస్టర్ ఒక వేదాంతశాస్త్ర కోర్సు",
+      "of": "da821074",
+      "at": [
+        "charlotte-catholic:stats[1].note"
+      ]
+    },
+    {
+      "t": "గ్రాడ్యుయేట్ కావడానికి సేవా గంటలు",
+      "of": "cf57514d",
+      "at": [
+        "charlotte-catholic:stats[2].label"
+      ]
+    },
+    {
+      "t": "వాటిలో ప్రతి ఏడాది కనీసం 5 గంటలు parish (విచారణ) సేవ",
+      "of": "4c4656d9",
+      "at": [
+        "charlotte-catholic:stats[2].note"
+      ]
+    },
+    {
+      "t": "ప్రతి తరగతికి ఏడాదికి రిట్రీట్",
+      "of": "40a72d23",
+      "at": [
+        "charlotte-catholic:stats[3].label"
+      ]
+    },
+    {
+      "t": "తప్పనిసరి, Camp Thunderbirdలో",
+      "of": "694f5203",
+      "at": [
+        "charlotte-catholic:stats[3].note"
+      ]
+    },
+    {
+      "t": "ప్రతి పాఠశాల రోజూ క్యాంపస్‌లో దివ్యబలి పూజ జరుగుతుంది; బుధవారాల్లో పాఠశాల మొత్తం దివ్యబలి పూజ ఉంటుంది. ప్రతి శుక్రవారం దివ్యసత్ప్రసాద ఆరాధన జరుగుతుంది, వారానికి నాలుగు రోజులు పాపసంకీర్తనం (Confession) అందుబాటులో ఉంటుంది.",
+      "of": "55ae3180",
+      "at": [
+        "charlotte-catholic:chapel.headline"
+      ]
+    },
+    {
+      "t": "పాఠశాల మొత్తం దివ్యబలి పూజ (All-School Mass)",
+      "of": "02db0e29",
+      "at": [
+        "charlotte-catholic:chapel.entries[0].title"
+      ]
+    },
+    {
+      "t": "బుధవారం ఉదయాల్లో, Gymలో. మార్గదర్శిని (handbook) ఇలా చెబుతుంది: “విద్యార్థులందరూ భక్తిని, గౌరవాన్ని కనబరుస్తూ దివ్యబలి పూజకు హాజరు కావడం తప్పనిసరి.”",
+      "of": "e670c95c",
+      "at": [
+        "charlotte-catholic:chapel.entries[0].text"
+      ]
+    },
+    {
+      "t": "విద్యార్థులు పూజ దినపు యూనిఫాం (Mass Day uniform) ధరిస్తారు. కాథలిక్కులు కాని విద్యార్థులు “ఛాతీపై చేతులు అడ్డంగా ఉంచుకుని, దివ్యసత్ప్రసాద పరిచారకుల (Eucharistic minister) నుంచి ఆశీర్వాదం పొందవచ్చు.”",
+      "of": "f524bc65",
+      "at": [
+        "charlotte-catholic:chapel.entries[0].muted"
+      ]
+    },
+    {
+      "t": "రోజువారీ దివ్యబలి పూజ",
+      "of": "e8ab5c8a",
+      "at": [
+        "charlotte-catholic:chapel.entries[1].title"
+      ]
+    },
+    {
+      "t": "సోమవారాల్లో ఉదయం 7:00కు ఉదయపు దివ్యబలి పూజ, మంగళ, గురువారాల్లో విరామ సమయంలో దివ్యబలి పూజ, శుక్రవారాల్లో మధ్యాహ్నం 3:15కు దివ్యబలి పూజ.",
+      "of": "5d94e587",
+      "at": [
+        "charlotte-catholic:chapel.entries[1].text"
+      ]
+    },
+    {
+      "t": "పాఠశాల రోజువారీ దివ్యబలి పూజను “ఐచ్ఛికం” అని అంటుంది.",
+      "of": "3f3a64b3",
+      "at": [
+        "charlotte-catholic:chapel.entries[1].muted"
+      ]
+    },
+    {
+      "t": "దివ్యసత్ప్రసాద ఆరాధన",
+      "of": "d6ba52c4",
+      "at": [
+        "charlotte-catholic:chapel.entries[2].title"
+      ]
+    },
+    {
+      "t": "శుక్రవారాల్లో, ఉదయం 8:00 నుంచి మధ్యాహ్నం 2:30 వరకు, 3:15 దివ్యబలి పూజకు ముందు.",
+      "of": "38863051",
+      "at": [
+        "charlotte-catholic:chapel.entries[2].text"
+      ]
+    },
+    {
+      "t": "“చాపెల్‌లో ప్రార్థించే అవకాశం ఎప్పుడూ అందుబాటులో ఉంటుంది, దానితో పాటు దివ్యసత్ప్రసాద ఆరాధన కూడా.”",
+      "of": "fc24f7a2",
+      "at": [
+        "charlotte-catholic:chapel.entries[2].muted"
+      ]
+    },
+    {
+      "t": "పాపసంకీర్తనం (Confession)",
+      "of": "eee6e312",
+      "at": [
+        "charlotte-catholic:chapel.entries[3].title"
+      ]
+    },
+    {
+      "t": "సోమ, గురువారాల్లో ఉదయం 11:35–మధ్యాహ్నం 12:35, మంగళ, శుక్రవారాల్లో మధ్యాహ్నం 12:35–1:35. బుధవారాల్లోనూ, పాఠశాల మొత్తం దివ్యబలి పూజ జరిగే రోజుల్లోనూ ముందస్తు అపాయింట్‌మెంట్ ద్వారా మాత్రమే.",
+      "of": "de235b10",
+      "at": [
+        "charlotte-catholic:chapel.entries[3].text"
+      ]
+    },
+    {
+      "t": "ఉదయపు ప్రార్థన",
+      "of": "2986e6b2",
+      "at": [
+        "charlotte-catholic:chapel.entries[4].title"
+      ]
+    },
+    {
+      "t": "ప్రతి రోజూ homeroom (రోజు ప్రారంభ తరగతి)లో “హాజరు, ఉదయపు ప్రార్థన, ప్రకటనలతో” మొదలవుతుంది.",
+      "of": "fa002701",
+      "at": [
+        "charlotte-catholic:chapel.entries[4].text"
+      ]
+    },
+    {
+      "t": "విద్యార్థి మార్గదర్శిని (student handbook) 18 ప్రార్థనలను ముద్రిస్తుంది: పరలోక ప్రార్థన (Our Father) నుంచి ఉదయ సమర్పణ ప్రార్థన (Morning Offering) వరకు, నిసేయ విశ్వాస సంగ్రహం (Nicene Creed) సహా. ప్రతి నెలా పాఠశాల ఒక సద్గుణాన్ని ప్రత్యేకంగా చాటుతుంది.",
+      "of": "f303888f",
+      "at": [
+        "charlotte-catholic:chapel.entries[4].muted"
+      ]
+    },
+    {
+      "t": "పవిత్ర దినాలు",
+      "of": "40fcf552",
+      "at": [
+        "charlotte-catholic:chapel.entries[5].title"
+      ]
+    },
+    {
+      "t": "2026–27 క్యాలెండర్ విధిగా పాటించాల్సిన పవిత్ర దినాలను (Holy Days of Obligation), విభూతి బుధవారాన్ని (Ash Wednesday) గుర్తిస్తుంది. డిసెంబర్ 8న, అమలోద్భవి మాత మహోత్సవం (Solemnity of the Immaculate Conception) రోజున పాఠశాలకు సెలవు.",
+      "of": "0a6e6ee8",
+      "at": [
+        "charlotte-catholic:chapel.entries[5].text"
+      ]
+    },
+    {
+      "t": "దివ్యబలి పూజలో సంగీతం",
+      "of": "1c249d87",
+      "at": [
+        "charlotte-catholic:chapel.entries[6].title"
+      ]
+    },
+    {
+      "t": "గాయక బృంద కార్యక్రమంలోని విద్యార్థులు ఏడాది పొడవునా “కచేరీల్లో, పాఠశాల దివ్యబలి పూజల్లో, పర్యటనల్లో, Diocese of Charlotte అంతటా మిషన్/సేవా ప్రాజెక్టుల్లో” పాడతారు.",
+      "of": "197d7bc2",
+      "at": [
+        "charlotte-catholic:chapel.entries[6].text"
+      ]
+    },
+    {
+      "t": "2026–27 ఇతివృత్తం: ప్రేమ.",
+      "of": "3343b3c9",
+      "at": [
+        "charlotte-catholic:chapel.note.strong"
+      ]
+    },
+    {
+      "t": "Campus Ministry ఈ ఏడాది ఇతివృత్తాన్ని Colossians 3:14 నుంచి తీసుకుంది: “వీటన్నిటిపైన ప్రేమను ధరించుకోండి, అదే పరిపూర్ణతకు బంధం.”",
+      "of": "e64fdc11",
+      "at": [
+        "charlotte-catholic:chapel.note.text"
+      ]
+    },
+    {
+      "t": "విద్యార్థులు ప్రతి సెమిస్టర్ ఒక వేదాంతశాస్త్ర కోర్సు తీసుకుంటారు; మొత్తం ఎనిమిది కోర్సులు, 4.0 క్రెడిట్లు. మొదటి సంవత్సరం విద్యార్థులు తత్వశాస్త్రం కూడా చదువుతారు.",
+      "of": "f22f372b",
+      "at": [
+        "charlotte-catholic:classes.headline"
+      ]
+    },
+    {
+      "t": "వేదాంతశాస్త్ర విభాగం తాను “పవిత్ర గ్రంథం (Sacred Scripture), పవిత్ర సంప్రదాయం (Sacred Tradition), Magisterium పట్ల అవగాహనను పెంపొందిస్తూ కాథలిక్ విశ్వాసాన్ని” బోధిస్తున్నట్లు చెబుతుంది.",
+      "of": "00c50cfe",
+      "at": [
+        "charlotte-catholic:classes.intro.text"
+      ]
+    },
+    {
+      "t": "Magisterium అంటే కాథలిక్ చర్చి బోధనాధికారం.",
+      "of": "52849866",
+      "at": [
+        "charlotte-catholic:classes.intro.muted"
+      ]
+    },
+    {
+      "t": "తప్పనిసరి వేదాంతశాస్త్రం",
+      "of": "cb045185",
+      "at": [
+        "charlotte-catholic:classes.groups[0].name"
+      ]
+    },
+    {
+      "t": "ప్రతి సెమిస్టర్ ఒక కోర్సు",
+      "of": "bde3c6e1",
+      "at": [
+        "charlotte-catholic:classes.groups[0].tally"
+      ]
+    },
+    {
+      "t": "Faith and Revelation: Knowing God through Sacred Scripture",
+      "of": "636e6ac0",
+      "at": [
+        "charlotte-catholic:classes.groups[0].rows[0].label"
+      ]
+    },
+    {
+      "t": "తత్వశాస్త్రం మరియు తర్కానికి సంక్షిప్త పరిచయం, ఆ తర్వాత దేవుడు మనుషులకు తనను తాను ఎలా వెల్లడించుకుంటాడో అధ్యయనం.",
+      "of": "0454085b",
+      "at": [
+        "charlotte-catholic:classes.groups[0].rows[0].detail"
+      ]
+    },
+    {
+      "t": "The Blessed Trinity and Our Christian Vocation",
+      "of": "0e8586e6",
+      "at": [
+        "charlotte-catholic:classes.groups[0].rows[1].label"
+      ]
+    },
+    {
+      "t": "క్రైస్తవ విశ్వాసానికి కేంద్ర రహస్యమైన పరిశుద్ధ త్రిత్వాన్ని — తండ్రి, కుమారుడు మరియు పరిశుద్ధాత్మ అనే ముగ్గురు దైవ వ్యక్తులలో ఒకే దేవుడు — అధ్యయనం చేస్తుంది.",
+      "of": "d5b8cf1e",
+      "at": [
+        "charlotte-catholic:classes.groups[0].rows[1].detail"
+      ]
+    },
+    {
+      "t": "The Mystery of Redemption and Christian Discipleship",
+      "of": "5a8253a2",
+      "at": [
+        "charlotte-catholic:classes.groups[0].rows[2].label"
+      ]
+    },
+    {
+      "t": "రక్షణ అర్థాన్ని, మూల పాపాన్ని, మరియు మొదటి తల్లిదండ్రులకు ఇచ్చిన రక్షణ వాగ్దానం యేసు క్రీస్తు జీవితం, మరణం, పునరుత్థానం మరియు ఆరోహణలో ఎలా నెరవేరిందో కవర్ చేస్తుంది.",
+      "of": "065d217e",
+      "at": [
+        "charlotte-catholic:classes.groups[0].rows[2].detail"
+      ]
+    },
+    {
+      "t": "The Church: Sacrament of Salvation",
+      "of": "2441fcfb",
+      "at": [
+        "charlotte-catholic:classes.groups[0].rows[3].label"
+      ]
+    },
+    {
+      "t": "యేసు క్రీస్తు స్థాపించి పరిశుద్ధాత్మ మార్గనిర్దేశం చేసే చర్చి, సహవాస సంస్కారం మరియు రక్షణ సంస్కారంగా క్రీస్తు రక్షణ కార్యాన్ని ఎలా కొనసాగిస్తుందో అధ్యయనం చేస్తుంది.",
+      "of": "64843ef3",
+      "at": [
+        "charlotte-catholic:classes.groups[0].rows[3].detail"
+      ]
+    },
+    {
+      "t": "The Sacraments: Source of Our Life in Christ",
+      "of": "10dd566d",
+      "at": [
+        "charlotte-catholic:classes.groups[0].rows[4].label"
+      ]
+    },
+    {
+      "t": "యేసు క్రీస్తు మానవాళిపై తనకున్న గొప్ప ప్రేమతో, రక్షణ పొందేందుకు సాధారణ మార్గంగా సంస్కారాలను ఎలా స్థాపించి వాటిని చర్చికి అప్పగించారో అధ్యయనం చేస్తుంది.",
+      "of": "146e420f",
+      "at": [
+        "charlotte-catholic:classes.groups[0].rows[4].detail"
+      ]
+    },
+    {
+      "t": "Our Moral Life in Christ",
+      "of": "739e4ef4",
+      "at": [
+        "charlotte-catholic:classes.groups[0].rows[5].label"
+      ]
+    },
+    {
+      "t": "ఈ కోర్సులో పాల్గొనడం ద్వారా నైతిక నిర్ణయాలు తీసుకోవడానికి చక్కగా రూపొందిన అంతరాత్మ ఎంత అవసరమో విద్యార్థులు నేర్చుకుంటారు.",
+      "of": "3ed2113f",
+      "at": [
+        "charlotte-catholic:classes.groups[0].rows[5].detail"
+      ]
+    },
+    {
+      "t": "Catholic Apologetics",
+      "of": "9d641fac",
+      "at": [
+        "charlotte-catholic:classes.groups[0].rows[6].label"
+      ]
+    },
+    {
+      "t": "మొదటి సెమిస్టర్ ఎంపిక. ప్రజా జీవితంలో కాథలిక్కులు కాని వారితో చురుకైన సంభాషణకు విద్యార్థులను సిద్ధం చేస్తుంది.",
+      "of": "0df4a517",
+      "at": [
+        "charlotte-catholic:classes.groups[0].rows[6].detail"
+      ]
+    },
+    {
+      "t": "Vocations and the Universal Call to Holiness",
+      "of": "f19b6224",
+      "at": [
+        "charlotte-catholic:classes.groups[0].rows[7].label"
+      ]
+    },
+    {
+      "t": "మొదటి సెమిస్టర్ ఎంపిక. జ్ఞానస్నానం (Baptism) నుంచి కలిగే జీవిత పిలుపులను (vocations), దేవుడు ప్రతి వ్యక్తిని భూమిపై పవిత్రతకూ, పరలోకంలో తనతో నిత్యజీవానికీ ఎలా పిలుస్తాడో అన్వేషిస్తుంది.",
+      "of": "bff5d2de",
+      "at": [
+        "charlotte-catholic:classes.groups[0].rows[7].detail"
+      ]
+    },
+    {
+      "t": "The Social Doctrine of the Catholic Church",
+      "of": "2632d339",
+      "at": [
+        "charlotte-catholic:classes.groups[0].rows[8].label"
+      ]
+    },
+    {
+      "t": "రెండో సెమిస్టర్ ఎంపిక. కాథలిక్ చర్చి సామాజిక బోధనలను పరిచయం చేస్తుంది: ప్రేమ, కుటుంబం · చట్టం, న్యాయం · యుద్ధం, శాంతి · సంపద, పేదరికం · హక్కులు, బాధ్యతలు · స్వేచ్ఛ, కర్తవ్యం.",
+      "of": "5e8431af",
+      "at": [
+        "charlotte-catholic:classes.groups[0].rows[8].detail"
+      ]
+    },
+    {
+      "t": "History of the Church",
+      "of": "6a4b3da6",
+      "at": [
+        "charlotte-catholic:classes.groups[0].rows[9].label"
+      ]
+    },
+    {
+      "t": "రెండో సెమిస్టర్ ఎంపిక. దేవుడు తన కుమారుని వ్యక్తిత్వంలో మానవ చరిత్రలోకి నిర్ణయాత్మకంగా ప్రవేశించిన నాటి నుంచి, ఆయన చర్చి ద్వారా, నేటి వరకు సాగిన కథను వివరిస్తుంది.",
+      "of": "e506a3f2",
+      "at": [
+        "charlotte-catholic:classes.groups[0].rows[9].detail"
+      ]
+    },
+    {
+      "t": "వేదాంతశాస్త్ర ఐచ్ఛిక కోర్సులు",
+      "of": "9ac90de0",
+      "at": [
+        "charlotte-catholic:classes.groups[1].name"
+      ]
+    },
+    {
+      "t": "Honors Gospel and Film",
+      "of": "1c38529d",
+      "at": [
+        "charlotte-catholic:classes.groups[1].rows[0].label"
+      ]
+    },
+    {
+      "t": "సినిమాల్లో తాము చూసే చిత్రణను విశ్లేషించడానికి ఒక ప్రమాణాన్ని రూపొందించుకోవడం విద్యార్థులకు నేర్పుతుంది.",
+      "of": "ed4a56b9",
+      "at": [
+        "charlotte-catholic:classes.groups[1].rows[0].detail"
+      ]
+    },
+    {
+      "t": "Honors Ecumenical and Interreligious Studies",
+      "of": "0fa7bafb",
+      "at": [
+        "charlotte-catholic:classes.groups[1].rows[1].label"
+      ]
+    },
+    {
+      "t": "యూదు మతం, క్రైస్తవ మతం, ఇస్లాం, హిందూ మతం మరియు బౌద్ధ మతంతో సహా ప్రపంచ మతాల సమగ్ర పరిచయం.",
+      "of": "7818f03b",
+      "at": [
+        "charlotte-catholic:classes.groups[1].rows[1].detail"
+      ]
+    },
+    {
+      "t": "St. Augustine Scholars Program",
+      "of": "f7a37904",
+      "at": [
+        "charlotte-catholic:classes.groups[2].name",
+        "charlotte-catholic:groups.entries[5].title"
+      ]
+    },
+    {
+      "t": "SASP Theology 9: Sacred Scripture",
+      "of": "b06c3859",
+      "at": [
+        "charlotte-catholic:classes.groups[2].rows[0].label"
+      ]
+    },
+    {
+      "t": "Sacred Scripture సంప్రదాయ, liberal arts దృక్కోణం ద్వారా దేవుని వాక్యంతో లోతైన అనుభవాన్ని విద్యార్థులకు అందిస్తుంది.",
+      "of": "d3241369",
+      "at": [
+        "charlotte-catholic:classes.groups[2].rows[0].detail"
+      ]
+    },
+    {
+      "t": "SASP Theology 10: Wisdom of the Fathers",
+      "of": "244e4e4a",
+      "at": [
+        "charlotte-catholic:classes.groups[2].rows[1].label"
+      ]
+    },
+    {
+      "t": "విద్యార్థులను చర్చి ప్రధాన పితరుల రచనలలో మునిగేలా చేస్తుంది, వారు చర్చి వేదాంతాన్ని మరియు దైవ ప్రత్యక్షత (పవిత్ర సంప్రదాయం మరియు పవిత్ర గ్రంథం) పట్ల దాని అవగాహనను ఎలా తీర్చిదిద్దారో చూపుతుంది.",
+      "of": "18e85f3d",
+      "at": [
+        "charlotte-catholic:classes.groups[2].rows[1].detail"
+      ]
+    },
+    {
+      "t": "తత్వశాస్త్రం",
+      "of": "7d9e611a",
+      "at": [
+        "charlotte-catholic:classes.groups[3].name"
+      ]
+    },
+    {
+      "t": "Introduction to Philosophy: Human Person",
+      "of": "6713b605",
+      "at": [
+        "charlotte-catholic:classes.groups[3].rows[0].label"
+      ]
+    },
+    {
+      "t": "మొదటి సంవత్సరంలో మాత్రమే తప్పనిసరి. తన బోధన “చర్చి బోధనలలో వేళ్లూనుకుని ఉంది” అని విభాగం చెబుతుంది.",
+      "of": "11e6b7f0",
+      "at": [
+        "charlotte-catholic:classes.groups[3].rows[0].detail"
+      ]
+    },
+    {
+      "t": "4.0 క్రెడిట్లు, ప్రతి ఏడాది.",
+      "of": "30669163",
+      "at": [
+        "charlotte-catholic:classes.note.strong"
+      ]
+    },
+    {
+      "t": "పాఠ్యప్రణాళిక మార్గదర్శి (curriculum guide) వేదాంతశాస్త్రాన్ని “CCHSలో ప్రతి ఏడాది విద్యార్థులకు తప్పనిసరి తరగతుల” జాబితాలో చూపుతుంది. ప్రతి కోర్సు 0.5 క్రెడిట్, ఒక సెమిస్టర్ పాటు సాగుతుంది.",
+      "of": "b5b85116",
+      "at": [
+        "charlotte-catholic:classes.note.text"
+      ]
+    },
+    {
+      "t": "చివరి సంవత్సరం విద్యార్థులు తమ రెండు వేదాంతశాస్త్ర కోర్సులను నమోదు పత్రంలో (registration worksheet) ఎంచుకుంటారు.",
+      "of": "2a346077",
+      "at": [
+        "charlotte-catholic:classes.note.muted"
+      ]
+    },
+    {
+      "t": "ప్రతి తరగతి ప్రతి ఏడాది Camp Thunderbirdలో ఒక రిట్రీట్‌కు వెళ్తుంది. పాఠశాల మాటల్లో: “తరగతి స్థాయి రిట్రీట్‌లు తప్పనిసరి, అవి CCHS పాఠ్యప్రణాళికలో భాగం.”",
+      "of": "dd3855e1",
+      "at": [
+        "charlotte-catholic:retreats.headline"
+      ]
+    },
+    {
+      "t": "మొదటి, రెండో సంవత్సరం విద్యార్థుల రిట్రీట్‌లు",
+      "of": "dfdbe716",
+      "at": [
+        "charlotte-catholic:retreats.cells[0].title"
+      ]
+    },
+    {
+      "t": "2026 శరత్కాలంలో. విద్యార్థులు “పాఠశాల రోజు సమయంలోనే” బయలుదేరి తిరిగి వస్తారు.",
+      "of": "7ff987c6",
+      "at": [
+        "charlotte-catholic:retreats.cells[0].text"
+      ]
+    },
+    {
+      "t": "మూడో సంవత్సరం విద్యార్థుల రిట్రీట్",
+      "of": "dd62ebd3",
+      "at": [
+        "charlotte-catholic:retreats.cells[1].title"
+      ]
+    },
+    {
+      "t": "2027 వసంతకాలంలో, ఇది కూడా పాఠశాల రోజు సమయంలోనే.",
+      "of": "a392d461",
+      "at": [
+        "charlotte-catholic:retreats.cells[1].text"
+      ]
+    },
+    {
+      "t": "చివరి సంవత్సరం విద్యార్థుల రిట్రీట్",
+      "of": "e6865fde",
+      "at": [
+        "charlotte-catholic:retreats.cells[2].title"
+      ]
+    },
+    {
+      "t": "2027 వసంతకాలంలో. చివరి సంవత్సరం విద్యార్థులు పాఠశాల నుంచి బయలుదేరి “సాయంత్రం” తిరిగి వస్తారు. పాఠశాల దీన్ని “గ్రాడ్యుయేషన్‌కు ముందు ఆత్మపరిశీలనకు, సహవాసానికి, ఆధ్యాత్మిక ఎదుగుదలకు ఒక సమయం” అని అంటుంది.",
+      "of": "103d0b56",
+      "at": [
+        "charlotte-catholic:retreats.cells[2].text"
+      ]
+    },
+    {
+      "t": "అక్కడికి వెళ్లడం",
+      "of": "4e8b47dd",
+      "at": [
+        "charlotte-catholic:retreats.cells[3].title"
+      ]
+    },
+    {
+      "t": "క్యాంప్‌కు వెళ్లి రావడానికి పాఠశాల రవాణా ఏర్పాటు చేస్తుంది; విద్యార్థులు సొంతంగా వాహనం నడుపుకుని వెళ్లకూడదు.",
+      "of": "6d20ff11",
+      "at": [
+        "charlotte-catholic:retreats.cells[3].text"
+      ]
+    },
+    {
+      "t": "రిట్రీట్‌కు గైర్హాజరైతే అది లెక్కలోకి వస్తుంది.",
+      "of": "cb992dd1",
+      "at": [
+        "charlotte-catholic:retreats.note.strong"
+      ]
+    },
+    {
+      "t": "రిట్రీట్ రోజున గైర్హాజరును అనుమతి లేని గైర్హాజరుగా (unexcused) లెక్కిస్తారు; పత్రాలతో కూడిన వైద్య కారణం లేదా తీవ్రమైన కుటుంబ అత్యవసర పరిస్థితి మాత్రమే మినహాయింపు. రిట్రీట్‌ను తప్పిన మూడో, చివరి సంవత్సరం విద్యార్థులు తమ పరీక్షా మినహాయింపులను (exam exemptions) కోల్పోతారు.",
+      "of": "46d71f3d",
+      "at": [
+        "charlotte-catholic:retreats.note.text"
+      ]
+    },
+    {
+      "t": "రిట్రీట్ రోజుల్లో కళాశాల సందర్శనలకు అనుమతి ఇవ్వరు.",
+      "of": "da2fbf1d",
+      "at": [
+        "charlotte-catholic:retreats.note.muted"
+      ]
+    },
+    {
+      "t": "విద్యార్థి Peer Ministers (సహ విద్యార్థి పరిచారకులు) Campus Ministryని నడపడంలో సహాయం చేస్తారు; 2026–27కి తొమ్మిది విశ్వాస క్లబ్‌లు జాబితాలో ఉన్నాయి. నాలుగేళ్ల honors కార్యక్రమం విశ్వాస నిర్మాణాన్ని జోడిస్తుంది.",
+      "of": "7f683111",
+      "at": [
+        "charlotte-catholic:groups.headline"
+      ]
+    },
+    {
+      "t": "Peer Ministers",
+      "of": "66ea5181",
+      "at": [
+        "charlotte-catholic:groups.entries[0].title"
+      ]
+    },
+    {
+      "t": "Campus Ministry Teamలో చాప్లిన్, Campus Ministry సిబ్బంది, అధ్యాపకులు, “పాఠశాల సమాజం తమ విశ్వాసాన్ని ఆచరించడానికి, అన్వేషించడానికి అవకాశాలను సమన్వయం చేయడంలో సహాయపడే విద్యార్థి Peer Ministers” ఉంటారు.",
+      "of": "9c06dcb5",
+      "at": [
+        "charlotte-catholic:groups.entries[0].text"
+      ]
+    },
+    {
+      "t": "ప్రార్థనా క్లబ్‌లు",
+      "of": "819cfa5b",
+      "at": [
+        "charlotte-catholic:groups.entries[1].title"
+      ]
+    },
+    {
+      "t": "Rosary Club లక్ష్యం “పవిత్ర జపమాల (Holy Rosary) ప్రార్థన ద్వారా లభించే శాంతియుత కృపపై లోతైన అవగాహనను, గౌరవాన్ని పెంపొందించడం.”",
+      "of": "4dff57e8",
+      "at": [
+        "charlotte-catholic:groups.entries[1].text"
+      ]
+    },
+    {
+      "t": "Daughters of Mary, Sons of St. Joseph రెండూ చాపెల్‌లో కలుస్తాయి.",
+      "of": "c74d7456",
+      "at": [
+        "charlotte-catholic:groups.entries[1].muted"
+      ]
+    },
+    {
+      "t": "విశ్వాసం, ఆలోచనలు",
+      "of": "c9737e7a",
+      "at": [
+        "charlotte-catholic:groups.entries[2].title"
+      ]
+    },
+    {
+      "t": "Apologetics Club “కాథలిక్ మతంలోని కష్టమైన అంశాలను” చర్చిస్తుంది. Beacon of Truth వర్తమాన సంఘటనలను “మన కాథలిక్ విశ్వాసపు దృక్కోణం నుంచి” పరిశీలిస్తుంది.",
+      "of": "539fe8ce",
+      "at": [
+        "charlotte-catholic:groups.entries[2].text"
+      ]
+    },
+    {
+      "t": "Voices for Life",
+      "of": "7eb38dd9",
+      "at": [
+        "charlotte-catholic:groups.entries[3].title"
+      ]
+    },
+    {
+      "t": "విద్యార్థులకు “జీవిత ప్రారంభం, అంతిమ దశ సంబంధిత అంశాలపై” అవగాహన కల్పిస్తుంది, “ప్రార్థన, సేవా ప్రాజెక్టులు, అతిథి వక్తల ద్వారా గొంతు లేని వారి తరఫున వాదించడానికి” కృషి చేస్తుంది.",
+      "of": "1c4b3900",
+      "at": [
+        "charlotte-catholic:groups.entries[3].text"
+      ]
+    },
+    {
+      "t": "Fellowship of Christian Athletes",
+      "of": "75fe66a6",
+      "at": [
+        "charlotte-catholic:groups.entries[4].title"
+      ]
+    },
+    {
+      "t": "క్రీడాకారులు “క్రీస్తును తెలుసుకుని ఆయనలో ఎదగడానికి, స్వచ్ఛంద సేవ, సువార్త ప్రచారం ద్వారా ఇతరులను కూడా అలాగే చేసేలా నడిపించడానికి” సహాయం చేస్తుంది.",
+      "of": "8703dd93",
+      "at": [
+        "charlotte-catholic:groups.entries[4].text"
+      ]
+    },
+    {
+      "t": "“విశ్వాసం, గొప్ప గ్రంథాలు, సౌందర్యం, పవిత్రతపై దృష్టి పెట్టిన” నాలుగేళ్ల honors మార్గం. ఇది 2025–26లో 9వ తరగతి బృందంతో ప్రారంభమైంది.",
+      "of": "03f1507a",
+      "at": [
+        "charlotte-catholic:groups.entries[5].text"
+      ]
+    },
+    {
+      "t": "విద్యార్థులు అదనంగా మరో దరఖాస్తును పూర్తి చేస్తారు.",
+      "of": "c2f65ec4",
+      "at": [
+        "charlotte-catholic:groups.entries[5].muted"
+      ]
+    },
+    {
+      "t": "తొమ్మిది విశ్వాస క్లబ్‌లు.",
+      "of": "2bb56fda",
+      "at": [
+        "charlotte-catholic:groups.note.strong"
+      ]
+    },
+    {
+      "t": "మిగతా రెండు Roamin' Catholic, The Soul Servants of Uplifting Lives; వీటికి ఏ వివరణా ప్రచురించలేదు. ప్రతి క్లబ్ “కాథలిక్ చర్చి బోధనలకు లోబడి ఉండాలి.”",
+      "of": "0631fd60",
+      "at": [
+        "charlotte-catholic:groups.note.text"
+      ]
+    },
+    {
+      "t": "Charlotte Catholic, Diocese of Charlotteకు చెందిన కాథలిక్ పాఠశాలల్లో ఒకటి; ఇది Mecklenburg Area Catholic Schools (MACS) వ్యవస్థలో ఉంది. ప్రవేశాలను MACS నిర్వహిస్తుంది.",
+      "of": "7c4addd8",
+      "at": [
+        "charlotte-catholic:church.headline"
+      ]
+    },
+    {
+      "t": "“ఈ నిధులు (endowments) Charlotte Catholic High Schoolకు, డయోసిస్‌లోని మా ఇతర 18 పాఠశాలలకు నేరుగా సహాయపడతాయి.”",
+      "of": "ffad6bd5",
+      "at": [
+        "charlotte-catholic:church.relationship"
+      ]
+    },
+    {
+      "t": "ప్రవేశాలు",
+      "of": "552e60cf",
+      "at": [
+        "charlotte-catholic:church.rows[0].label"
+      ]
+    },
+    {
+      "t": "“Charlotte Catholic High School ప్రవేశాలను Mecklenburg Area Catholic Schools (MACS) Office నిర్వహిస్తుంది.”",
+      "of": "7f110275",
+      "at": [
+        "charlotte-catholic:church.rows[0].detail"
+      ]
+    },
+    {
+      "t": "MACS",
+      "of": "8b3621c1",
+      "at": [
+        "charlotte-catholic:church.rows[1].label"
+      ]
+    },
+    {
+      "t": "1992లో, Charlotte ప్రాంత కాథలిక్ పాఠశాలలు కలిసి MACS అనే ఒకే వ్యవస్థగా ఏర్పడ్డాయి. ప్రతి పాఠశాల కుటుంబం ఏటా MACS capital fee (మూలధన రుసుము) చెల్లిస్తుంది; దీన్ని మొదట ఆ ఏడాదే నిర్ణయించారు.",
+      "of": "9a750474",
+      "at": [
+        "charlotte-catholic:church.rows[1].detail"
+      ]
+    },
+    {
+      "t": "కాథలిక్ parish సభ్యులు",
+      "of": "b8c57c55",
+      "at": [
+        "charlotte-catholic:church.rows[2].label"
+      ]
+    },
+    {
+      "t": "MACS Parish Subsidy Program “MACSలో చదువుతున్న పిల్లలు ఉన్న, అర్హత గల, పాల్గొనే కాథలిక్ parish సభ్యులకు సహాయం అందిస్తుంది.”",
+      "of": "90a484cc",
+      "at": [
+        "charlotte-catholic:church.rows[2].detail"
+      ]
+    },
+    {
+      "t": "సలహా మండలి (Advisory Council)",
+      "of": "f598dcc1",
+      "at": [
+        "charlotte-catholic:church.rows[3].label"
+      ]
+    },
+    {
+      "t": "ప్రిన్సిపల్ ఈ మండలిని “CSO ఆమోదంతో” నియమించారు; CSO అంటే Catholic Schools Office. దీని సభ్యుల్లో ఒక CSO ప్రతినిధి, చాప్లిన్ ఉన్నారు.",
+      "of": "ca057bd1",
+      "at": [
+        "charlotte-catholic:church.rows[3].detail"
+      ]
+    },
+    {
+      "t": "సమస్యను లేవనెత్తడం",
+      "of": "fc033343",
+      "at": [
+        "charlotte-catholic:church.rows[4].label"
+      ]
+    },
+    {
+      "t": "డయోసిస్ మార్గదర్శకాలు ఈ దశలను నిర్ణయిస్తాయి: ముందు ఉపాధ్యాయులు, తర్వాత ప్రిన్సిపల్, తర్వాత అధ్యక్షులు (president), తర్వాత Superintendent of Schools (పాఠశాలల పర్యవేక్షణాధికారి), Chancellor of the Diocese (డయోసిస్ ఛాన్సలర్), చివరగా పీఠాధిపతి (Bishop).",
+      "of": "a48b5ba1",
+      "at": [
+        "charlotte-catholic:church.rows[4].detail"
+      ]
+    },
+    {
+      "t": "నిధులు (Endowments)",
+      "of": "2d320b2d",
+      "at": [
+        "charlotte-catholic:church.rows[5].label"
+      ]
+    },
+    {
+      "t": "Diocese of Charlotte Foundationలోని పెట్టుబడి నిపుణులు పాఠశాల endowment నిధులను నిర్వహిస్తారు.",
+      "of": "59089dc7",
+      "at": [
+        "charlotte-catholic:church.rows[5].detail"
+      ]
+    },
+    {
+      "t": "ఒక parish కాదు, ఒక డయోసిస్.",
+      "of": "1642a090",
+      "at": [
+        "charlotte-catholic:church.note.strong"
+      ]
+    },
+    {
+      "t": "పాఠశాల పేజీలు దాన్ని Diocese of Charlotteతో, MACSతో ముడిపెడతాయి. ఏ ఒక్క ప్రాయోజక parish పేరునూ అవి చెప్పవు.",
+      "of": "81d38663",
+      "at": [
+        "charlotte-catholic:church.note.text"
+      ]
+    },
+    {
+      "t": "ఇతర విశ్వాసాల విద్యార్థులు",
+      "of": "c07a5095",
+      "at": [
+        "charlotte-catholic:families.groups[0].rows[0].label"
+      ]
+    },
+    {
+      "t": "మార్గదర్శిని “మా విద్యార్థులందరూ కాథలిక్కులు కారు” అని చెబుతుంది.",
+      "of": "9727baba",
+      "at": [
+        "charlotte-catholic:families.groups[0].rows[0].detail"
+      ]
+    },
+    {
+      "t": "కుటుంబ విశ్వాసం",
+      "of": "bc216110",
+      "at": [
+        "charlotte-catholic:families.groups[0].rows[1].label"
+      ]
+    },
+    {
+      "t": "దరఖాస్తు చేయడానికి కుటుంబం కాథలిక్ అయి ఉండాలా అనేది పాఠశాల పబ్లిక్ పేజీలు చెప్పడం లేదు.",
+      "of": "614af5c2",
+      "at": [
+        "charlotte-catholic:families.groups[0].rows[1].detail"
+      ]
+    },
+    {
+      "t": "parish గురువు (pastor) లేఖ లేదా parish రుజువు",
+      "of": "38730d24",
+      "at": [
+        "charlotte-catholic:families.groups[0].rows[2].label"
+      ]
+    },
+    {
+      "t": "ప్రవేశానికి parish గురువు లేఖ గానీ parish సభ్యత్వ రుజువు గానీ అడుగుతారా అనేది పబ్లిక్ పేజీలు చెప్పడం లేదు.",
+      "of": "8917a530",
+      "at": [
+        "charlotte-catholic:families.groups[0].rows[2].detail"
+      ]
+    },
+    {
+      "t": "Family Covenant Agreement",
+      "of": "abf903c7",
+      "at": [
+        "charlotte-catholic:families.groups[0].rows[3].label"
+      ]
+    },
+    {
+      "t": "మార్గదర్శిని Catholic School Family Covenant Agreement (కుటుంబ ఒడంబడిక ఒప్పందం) గురించి ప్రస్తావిస్తుంది. తల్లిదండ్రులు పాఠశాల సమాచార విధానాన్ని “ప్రతి ఏడాది నమోదు ఒప్పందం (enrollment agreement) ద్వారా” అంగీకరిస్తున్నట్లు తెలుపుతారు.",
+      "of": "2e016087",
+      "at": [
+        "charlotte-catholic:families.groups[0].rows[3].detail"
+      ]
+    },
+    {
+      "t": "ఒప్పందం ఏం చెబుతుంది",
+      "of": "2d17a988",
+      "at": [
+        "charlotte-catholic:families.groups[0].rows[4].label"
+      ]
+    },
+    {
+      "t": "ఆ ఒప్పందం పాఠశాల పబ్లిక్ పేజీల్లో లేదు.",
+      "of": "2b53ad68",
+      "at": [
+        "charlotte-catholic:families.groups[0].rows[4].detail"
+      ]
+    },
+    {
+      "t": "మీరు చేరిన తర్వాత",
+      "of": "f37bf47d",
+      "at": [
+        "charlotte-catholic:families.groups[1].name",
+        "covenant-day:families.groups[1].name",
+        "carmel-christian:families.groups[1].name"
+      ]
+    },
+    {
+      "t": "దివ్యబలి పూజ",
+      "of": "465862f1",
+      "at": [
+        "charlotte-catholic:families.groups[1].rows[0].label"
+      ]
+    },
+    {
+      "t": "విద్యార్థులందరూ పాఠశాల దివ్యబలి పూజకు హాజరవుతారు. ఒక సెమిస్టర్‌లో రెండు కంటే ఎక్కువ పూజలకు హాజరుకాని మూడో, చివరి సంవత్సరం విద్యార్థులు తమ పరీక్షా మినహాయింపులను కోల్పోతారు.",
+      "of": "713866a6",
+      "at": [
+        "charlotte-catholic:families.groups[1].rows[0].detail"
+      ]
+    },
+    {
+      "t": "వేదాంతశాస్త్రం",
+      "of": "e179f604",
+      "at": [
+        "charlotte-catholic:families.groups[1].rows[1].label"
+      ]
+    },
+    {
+      "t": "ప్రతి సెమిస్టర్ ఒక వేదాంతశాస్త్ర కోర్సు, మొత్తం 4.0 క్రెడిట్లు.",
+      "of": "baf234cd",
+      "at": [
+        "charlotte-catholic:families.groups[1].rows[1].detail"
+      ]
+    },
+    {
+      "t": "ప్రతి తరగతికి ఏడాదికి ఒకటి, “తప్పనిసరి, CCHS పాఠ్యప్రణాళికలో భాగం.”",
+      "of": "26a3fa2a",
+      "at": [
+        "charlotte-catholic:families.groups[1].rows[2].detail"
+      ]
+    },
+    {
+      "t": "సేవ",
+      "of": "b643c704",
+      "at": [
+        "charlotte-catholic:families.groups[1].rows[3].label"
+      ]
+    },
+    {
+      "t": "“కాథలిక్కులైనా, కాకపోయినా, CCHS నుంచి గ్రాడ్యుయేట్ కావడానికి విద్యార్థులందరికీ సేవా గంటలు తప్పనిసరి.”",
+      "of": "c1be90f8",
+      "at": [
+        "charlotte-catholic:families.groups[1].rows[3].detail"
+      ]
+    },
+    {
+      "t": "ఆధ్యాత్మిక జీవితం",
+      "of": "3a5bea2c",
+      "at": [
+        "charlotte-catholic:families.groups[1].rows[4].label"
+      ]
+    },
+    {
+      "t": "విద్యార్థి బాధ్యతల్లో మార్గదర్శిని ఇది పేర్కొంటుంది: “దివ్యబలి పూజ, రిట్రీట్‌లు సహా, తన సొంత ఆధ్యాత్మిక వికాసానికి, పాఠశాల స్ఫూర్తికి సంబంధించిన కార్యక్రమాల్లో పాల్గొనాలి.”",
+      "of": "2484f52f",
+      "at": [
+        "charlotte-catholic:families.groups[1].rows[4].detail"
+      ]
+    },
+    {
+      "t": "కాథలిక్కులు కాని వారికి వేదాంతశాస్త్రం",
+      "of": "c7b9ad79",
+      "at": [
+        "charlotte-catholic:families.groups[1].rows[5].label"
+      ]
+    },
+    {
+      "t": "కాథలిక్ కాని విద్యార్థి కూడా అవే వేదాంతశాస్త్ర కోర్సులు తీసుకుంటారా అనేది పబ్లిక్ పేజీలు చెప్పడం లేదు.",
+      "of": "c8f55d9c",
+      "at": [
+        "charlotte-catholic:families.groups[1].rows[5].detail"
+      ]
+    },
+    {
+      "t": "9వ తరగతి తర్వాత చేరడం",
+      "of": "06b15871",
+      "at": [
+        "charlotte-catholic:families.groups[1].rows[6].label"
+      ]
+    },
+    {
+      "t": "10–12 తరగతుల్లో చేరే విద్యార్థి ఏ వేదాంతశాస్త్ర కోర్సులు తీసుకోవాలో పబ్లిక్ పేజీలు చెప్పడం లేదు.",
+      "of": "ecb9f308",
+      "at": [
+        "charlotte-catholic:families.groups[1].rows[6].detail"
+      ]
+    },
+    {
+      "t": "తల్లిదండ్రుల కోసం",
+      "of": "10e32e59",
+      "at": [
+        "charlotte-catholic:families.groups[2].name"
+      ]
+    },
+    {
+      "t": "పాఠశాల గురించి మాట్లాడటం",
+      "of": "a4cf965f",
+      "at": [
+        "charlotte-catholic:families.groups[2].rows[0].label"
+      ]
+    },
+    {
+      "t": "మార్గదర్శినిలోని సమాచార విధానం ప్రకారం, కుటుంబాలు “సోషల్ మీడియా సహా ఏ బహిరంగ వేదికలోనూ చర్చిని, పాఠశాలను, దాని సిబ్బందిని, విద్యార్థులను లేదా కుటుంబాలను కించపరచవు.”",
+      "of": "6787d701",
+      "at": [
+        "charlotte-catholic:families.groups[2].rows[0].detail"
+      ]
+    },
+    {
+      "t": "స్వచ్ఛంద సేవ",
+      "of": "f328206f",
+      "at": [
+        "charlotte-catholic:families.groups[2].rows[1].label"
+      ]
+    },
+    {
+      "t": "పాఠశాల Diocese of Charlotte స్వచ్ఛంద సేవా విధానాలను అనుసరిస్తుంది. “స్వచ్ఛంద సేవకులందరూ CMG Connect ఖాతా కోసం నమోదు చేసుకుని, Safe Environment శిక్షణ పూర్తి చేయాలి.”",
+      "of": "98991d07",
+      "at": [
+        "charlotte-catholic:families.groups[2].rows[1].detail"
+      ]
+    },
+    {
+      "t": "సిబ్బంది కోసం",
+      "of": "7abf615e",
+      "at": [
+        "charlotte-catholic:families.groups[3].name",
+        "carmel-christian:families.groups[2].name"
+      ]
+    },
+    {
+      "t": "ఉపాధ్యాయులు, సిబ్బంది",
+      "of": "0f813aa9",
+      "at": [
+        "charlotte-catholic:families.groups[3].rows[0].label",
+        "carmel-christian:families.groups[2].rows[0].label"
+      ]
+    },
+    {
+      "t": "ఉద్యోగ పేజీ “లీనమయ్యే, అందరికీ అందుబాటులో ఉండే, నిజమైన కాథలిక్ వాతావరణాన్ని” వివరిస్తుంది. సిబ్బందికి విశ్వాస సంబంధ అర్హత ఏదీ అది పేర్కొనదు.",
+      "of": "479bbe19",
+      "at": [
+        "charlotte-catholic:families.groups[3].rows[0].detail"
+      ]
+    },
+    {
+      "t": "గ్రాడ్యుయేట్ కావడానికి ప్రతి విద్యార్థి 70 గంటలు సేవ చేస్తారు, ప్రతి ఏడాది parish సేవతో సహా. Campus Ministry, Catholic Charitiesతో కలిసి క్రిస్మస్ సేకరణ కార్యక్రమం కూడా నడుపుతుంది, 2027లో రెండు మిషన్ యాత్రలను ప్రణాళిక చేస్తోంది.",
+      "of": "90f6c6b3",
+      "at": [
+        "charlotte-catholic:service.headline"
+      ]
+    },
+    {
+      "t": "సేవా గంటలు",
+      "of": "670d0fe3",
+      "at": [
+        "charlotte-catholic:service.entries[0].title"
+      ]
+    },
+    {
+      "t": "మొదటి సంవత్సరం విద్యార్థులు 10 గంటలు, రెండో, మూడో, చివరి సంవత్సరం విద్యార్థులు ప్రతి ఏడాది 20 గంటల చొప్పున సమర్పిస్తారు: మొత్తం 70. ప్రతి ఏడాది కనీసం 5 గంటలు parish సేవ.",
+      "of": "17b86307",
+      "at": [
+        "charlotte-catholic:service.entries[0].text"
+      ]
+    },
+    {
+      "t": "రెండు పాఠశాల పేజీలు వార్షిక గడువును మార్చి 1గా పేర్కొంటాయి; 2026–27 మార్గదర్శిని ఏప్రిల్ 1 అంటుంది. Campus Ministry విద్యార్థులకు సేవా అవకాశాలను కనుగొనడంలో సహాయపడుతుంది, “సొంత parish లేని విద్యార్థులకు parish గంటలు సహా.”",
+      "of": "154d8211",
+      "at": [
+        "charlotte-catholic:service.entries[0].muted"
+      ]
+    },
+    {
+      "t": "Catholic Charitiesతో క్రిస్మస్",
+      "of": "cc3fa5f4",
+      "at": [
+        "charlotte-catholic:service.entries[1].title"
+      ]
+    },
+    {
+      "t": "“40 ఏళ్లకు పైగా, క్రిస్మస్ కాలంలో అవసరంలో ఉన్న కుటుంబాలకు సహాయం చేయడానికి Charlotte Catholic, Catholic Charitiesతో భాగస్వామ్యం చేస్తోంది!”",
+      "of": "bc501deb",
+      "at": [
+        "charlotte-catholic:service.entries[1].text"
+      ]
+    },
+    {
+      "t": "కుటుంబాలు శరణార్థి పిల్లల కోసం కొత్త బొమ్మలు, బహుమతులు పంపుతాయి.",
+      "of": "804a7d09",
+      "at": [
+        "charlotte-catholic:service.entries[1].muted"
+      ]
+    },
+    {
+      "t": "parishలు, సమాజ భాగస్వాములు",
+      "of": "bf8e1903",
+      "at": [
+        "charlotte-catholic:service.entries[2].title"
+      ]
+    },
+    {
+      "t": "విద్యార్థులు ఏడు parishల్లో, Diocese of Charlotteతో కలిసి సేవ చేయవచ్చు. సమాజ భాగస్వాముల్లో GiGi’s Playhouse Charlotte, Humane Society of Charlotte, Missionaries of Charity ఉన్నాయి.",
+      "of": "65c60dc7",
+      "at": [
+        "charlotte-catholic:service.entries[2].text"
+      ]
+    },
+    {
+      "t": "త్రైమాసిక సేవా వారాలు",
+      "of": "01b7a246",
+      "at": [
+        "charlotte-catholic:service.entries[3].title"
+      ]
+    },
+    {
+      "t": "“ప్రతి త్రైమాసికంలో, వివిధ సంస్థలకు దానం చేయడానికి ఒక వారాన్ని అంకితం చేస్తాము.” వాటిని నడిపించడంలో క్లబ్‌లు సహాయపడతాయి.",
+      "of": "073bacc6",
+      "at": [
+        "charlotte-catholic:service.entries[3].text"
+      ]
+    },
+    {
+      "t": "డొమినికన్ రిపబ్లిక్ మిషన్ యాత్ర",
+      "of": "6b9b6b86",
+      "at": [
+        "charlotte-catholic:service.entries[4].title"
+      ]
+    },
+    {
+      "t": "2027 వసంతకాలంలో Puerto Plata సమీపంలోని, Mustard Seed Communitiesకు చెందిన Hogar Immanuel అనే గృహంలో ప్రణాళికలో ఉంది. అది “వైకల్యాలు ఉన్న పిల్లలకు, యువతకు ప్రేమపూర్వకమైన ఇల్లు, వ్యక్తిగత సంరక్షణ అందిస్తుంది.”",
+      "of": "4124f1dd",
+      "at": [
+        "charlotte-catholic:service.entries[4].text"
+      ]
+    },
+    {
+      "t": "చాప్లిన్, campus minister (Campus Ministry పరిచారకులు), మరో పెద్దవారు బృందంతో వెళ్తారు. పై తరగతుల విద్యార్థులకు ప్రాధాన్యం. విద్యార్థులు నిధులు సేకరించాల్సిన అవసరం లేదు, ఆర్థిక సహాయం అందుబాటులో ఉంది.",
+      "of": "7456a4fa",
+      "at": [
+        "charlotte-catholic:service.entries[4].muted"
+      ]
+    },
+    {
+      "t": "కెంటకీ మిషన్ యాత్ర",
+      "of": "347782dc",
+      "at": [
+        "charlotte-catholic:service.entries[5].title"
+      ]
+    },
+    {
+      "t": "2027 వేసవిలో Glenmary Missionsతో కలిసి కెంటకీకి దేశీయ మిషన్ యాత్ర ప్రణాళికలో ఉంది.",
+      "of": "cef585f1",
+      "at": [
+        "charlotte-catholic:service.entries[5].text"
+      ]
+    },
+    {
+      "t": "సేవే గుర్తింపు.",
+      "of": "d2441070",
+      "at": [
+        "charlotte-catholic:service.note.strong"
+      ]
+    },
+    {
+      "t": "“కాథలిక్కులుగా మా గుర్తింపుకు సేవే మూలకేంద్రం; అందుకే ఇక్కడ Charlotte Catholicలో దానికి ప్రాధాన్యం ఇస్తాము.”",
+      "of": "c4d79e1c",
+      "at": [
+        "charlotte-catholic:service.note.text"
+      ]
+    },
+    {
+      "t": "చాప్లిన్, Campus Ministry సిబ్బంది, వేదాంతశాస్త్ర, తత్వశాస్త్ర విభాగాలతో కలిసి ఆధ్యాత్మిక జీవితాన్ని నడిపిస్తారు. ఇక్కడ ఉన్న ప్రతి వ్యక్తికీ పాఠశాల పేజీల్లో ఒక ఇమెయిల్ ఉంది.",
+      "of": "4191351b",
+      "at": [
+        "charlotte-catholic:staff.headline"
+      ]
+    },
+    {
+      "t": "చాప్లిన్",
+      "of": "f2f2607f",
+      "at": [
+        "charlotte-catholic:staff.people[0].role"
+      ]
+    },
+    {
+      "t": "Campus Ministry సమన్వయకర్త",
+      "of": "43b67818",
+      "at": [
+        "charlotte-catholic:staff.people[1].role"
+      ]
+    },
+    {
+      "t": "Campus Ministry సమన్వయకర్తకు సహాయకులు",
+      "of": "9af272dd",
+      "at": [
+        "charlotte-catholic:staff.people[2].role"
+      ]
+    },
+    {
+      "t": "వేదాంతశాస్త్ర విభాగాధిపతి",
+      "of": "2920d538",
+      "at": [
+        "charlotte-catholic:staff.people[3].role"
+      ]
+    },
+    {
+      "t": "వేదాంతశాస్త్ర ఉపాధ్యాయులు",
+      "of": "df51a13a",
+      "at": [
+        "charlotte-catholic:staff.people[4].role",
+        "charlotte-catholic:staff.people[5].role",
+        "charlotte-catholic:staff.people[6].role",
+        "charlotte-catholic:staff.people[7].role",
+        "charlotte-catholic:staff.people[8].role",
+        "charlotte-catholic:staff.people[9].role",
+        "charlotte-catholic:staff.people[10].role",
+        "charlotte-catholic:staff.people[12].role",
+        "charlotte-catholic:staff.people[13].role"
+      ]
+    },
+    {
+      "t": "వేదాంతశాస్త్ర ఉపాధ్యాయులు, Diocese of Charlotte తరఫున గురువిద్యార్థి (seminarian)",
+      "of": "75c80bce",
+      "at": [
+        "charlotte-catholic:staff.people[11].role"
+      ]
+    },
+    {
+      "t": "తత్వశాస్త్ర విభాగాధిపతి; St. Augustine Scholars Program",
+      "of": "9e759ed4",
+      "at": [
+        "charlotte-catholic:staff.people[14].role"
+      ]
+    },
+    {
+      "t": "తత్వశాస్త్ర ఉపాధ్యాయులు; St. Augustine Scholars Sacred Scripture సెమినార్‌ను బోధిస్తారు",
+      "of": "58716b00",
+      "at": [
+        "charlotte-catholic:staff.people[15].role"
+      ]
+    },
+    {
+      "t": "విశ్వాస సంబంధ ప్రశ్నలు:",
+      "of": "dc4c6c67",
+      "at": [
+        "charlotte-catholic:staff.note.strong"
+      ]
+    },
+    {
+      "t": "ఆధ్యాత్మిక, మతపరమైన విషయాల కోసం సంప్రదించాల్సినవారిగా మార్గదర్శిని చాప్లిన్‌ను పేర్కొంటుంది.",
+      "of": "c0bb432e",
+      "at": [
+        "charlotte-catholic:staff.note.muted"
+      ]
+    },
+    {
+      "t": "తల్లిదండ్రులు శుక్రవారం దివ్యసత్ప్రసాద ఆరాధనలో ప్రార్థించవచ్చు, చివరి సంవత్సరం విద్యార్థుల రిట్రీట్‌కు పర్యవేక్షకులుగా (chaperone) వెళ్లవచ్చు, Campus Ministryకి సహాయం చేయవచ్చు, తల్లుల కోసం, తండ్రుల కోసం, చివరి సంవత్సరం విద్యార్థుల కుటుంబాల కోసం జరిగే దివ్యబలి పూజలకు రావచ్చు.",
+      "of": "a083cde7",
+      "at": [
+        "charlotte-catholic:parents.headline"
+      ]
+    },
+    {
+      "t": "శుక్రవారం దివ్యసత్ప్రసాద ఆరాధన",
+      "of": "702b1d73",
+      "at": [
+        "charlotte-catholic:parents.entries[0].title"
+      ]
+    },
+    {
+      "t": "“మన ప్రభువు సన్నిధిలో కూర్చుని, ప్రార్థించి, ధ్యానించడానికి ప్రతి 45 నిమిషాల సమయ వ్యవధికి కనీసం ఇద్దరు తల్లిదండ్రులు మాకు అవసరం.” దివ్యసత్ప్రసాద ఆరాధన ఉదయం 8:00 నుంచి మధ్యాహ్నం 2:30 వరకు జరుగుతుంది.",
+      "of": "5e4566a3",
+      "at": [
+        "charlotte-catholic:parents.entries[0].text"
+      ]
+    },
+    {
+      "t": "చివరి సంవత్సరం రిట్రీట్ పర్యవేక్షకులు",
+      "of": "1450fd4a",
+      "at": [
+        "charlotte-catholic:parents.entries[1].title"
+      ]
+    },
+    {
+      "t": "Camp Thunderbirdలో జరిగే చివరి సంవత్సరం విద్యార్థుల రిట్రీట్‌కు పర్యవేక్షకులుగా రావాలని Campus Ministry తల్లిదండ్రులను కోరుతుంది.",
+      "of": "ee391f5b",
+      "at": [
+        "charlotte-catholic:parents.entries[1].text"
+      ]
+    },
+    {
+      "t": "Campus Ministry స్వచ్ఛంద సేవకులు",
+      "of": "43a7bb84",
+      "at": [
+        "charlotte-catholic:parents.entries[2].title"
+      ]
+    },
+    {
+      "t": "తల్లిదండ్రులు “సేవలో, రిట్రీట్‌లలో, CCHSలో విద్యార్థుల, అధ్యాపకుల ఆధ్యాత్మిక జీవితానికి తోడ్పడే ఇతర అవకాశాల్లో” సహాయం చేయవచ్చు.",
+      "of": "3525937e",
+      "at": [
+        "charlotte-catholic:parents.entries[2].text"
+      ]
+    },
+    {
+      "t": "తల్లుల దివ్యబలి పూజ (Moms’ Mass)",
+      "of": "53a3a498",
+      "at": [
+        "charlotte-catholic:parents.entries[3].title"
+      ]
+    },
+    {
+      "t": "పాఠశాల సమాజంలోని మహిళలందరినీ కరుణామాత పండుగ (Feast of Our Lady of Mercy) రోజున పాఠశాల మొత్తం దివ్యబలి పూజకు, సహవాసానికి ఆహ్వానిస్తారు. 2026–27లో అది సెప్టెంబర్ 24న జరిగింది.",
+      "of": "0dba7050",
+      "at": [
+        "charlotte-catholic:parents.entries[3].text"
+      ]
+    },
+    {
+      "t": "తండ్రుల దివ్యబలి పూజ (Dads Mass)",
+      "of": "9f39e7c9",
+      "at": [
+        "charlotte-catholic:parents.entries[4].title"
+      ]
+    },
+    {
+      "t": "PTO క్యాలెండర్‌లో మార్చిలో తండ్రుల దివ్యబలి పూజ ఉంది.",
+      "of": "850b6e8f",
+      "at": [
+        "charlotte-catholic:parents.entries[4].text"
+      ]
+    },
+    {
+      "t": "Baccalaureate దివ్యబలి పూజ",
+      "of": "c11144b0",
+      "at": [
+        "charlotte-catholic:parents.entries[5].title"
+      ]
+    },
+    {
+      "t": "PTO ఏడాది ముగింపులో చివరి సంవత్సరం విద్యార్థుల అల్పాహార విందును, మే నెలలో Baccalaureate దివ్యబలి పూజను (గ్రాడ్యుయేషన్‌కు ముందు జరిగే పూజ) నిర్వహిస్తుంది.",
+      "of": "06c1ec58",
+      "at": [
+        "charlotte-catholic:parents.entries[5].text"
+      ]
+    },
+    {
+      "t": "Homecoming దివ్యబలి పూజ",
+      "of": "32ce4277",
+      "at": [
+        "charlotte-catholic:parents.entries[6].title"
+      ]
+    },
+    {
+      "t": "అక్టోబర్ 2026లో CCHS Chapelలో పూర్వ విద్యార్థులతో కలిసి జరిగిన Homecoming దివ్యబలి పూజకు క్యాలెండర్ పాఠశాల సమాజాన్ని ఆహ్వానించింది.",
+      "of": "b89b5428",
+      "at": [
+        "charlotte-catholic:parents.entries[6].text"
+      ]
+    },
+    {
+      "t": "పాఠశాల పబ్లిక్ పేజీలు జవాబు చెప్పకుండా వదిలేసిన ప్రశ్నలు, పాఠశాల సందర్శనకు లేదా ఇంటర్వ్యూకు తీసుకెళ్లడానికి.",
+      "of": "0a5de2b7",
+      "at": [
+        "charlotte-catholic:ask.headline",
+        "covenant-day:ask.headline",
+        "carmel-christian:ask.headline"
+      ]
+    },
+    {
+      "t": "MACS ద్వారా దరఖాస్తు చేయాలంటే కుటుంబం కాథలిక్ అయి ఉండాలా, లేదా ఏదైనా parishకు చెందినదై ఉండాలా?",
+      "of": "4655c0a9",
+      "at": [
+        "charlotte-catholic:ask.questions[0]"
+      ]
+    },
+    {
+      "t": "కాథలిక్ కాని విద్యార్థి కూడా అవే వేదాంతశాస్త్ర కోర్సులు తీసుకుంటారా?",
+      "of": "f7bec249",
+      "at": [
+        "charlotte-catholic:ask.questions[1]"
+      ]
+    },
+    {
+      "t": "10–12 తరగతుల్లో చేరే విద్యార్థి వేదాంతశాస్త్రంలో ఏ కోర్సులు తీసుకుంటారు?",
+      "of": "d42bbcee",
+      "at": [
+        "charlotte-catholic:ask.questions[2]"
+      ]
+    },
+    {
+      "t": "ఒక్కో తరగతి రిట్రీట్‌లో ఏం జరుగుతుంది, దానికి రుసుము ఉందా?",
+      "of": "2d5b62d7",
+      "at": [
+        "charlotte-catholic:ask.questions[3]"
+      ]
+    },
+    {
+      "t": "చివరి సంవత్సరం విద్యార్థుల రిట్రీట్‌లో రాత్రి బస ఉంటుందా? ఒక పాఠశాల పేజీ అలా చెబుతుంది; చివరి సంవత్సరం విద్యార్థులు సాయంత్రం తిరిగి వస్తారని మార్గదర్శిని చెబుతుంది.",
+      "of": "fa90349e",
+      "at": [
+        "charlotte-catholic:ask.questions[4]"
+      ]
+    },
+    {
+      "t": "ఎన్ని parish సేవా గంటలు తప్పనిసరి: ఏడాదికి 5 గంటలా, లేక రెండో సంవత్సరం నుంచి 10 గంటలా? పాఠశాల పేజీలు రెండూ చెబుతాయి.",
+      "of": "a098921c",
+      "at": [
+        "charlotte-catholic:ask.questions[5]"
+      ]
+    },
+    {
+      "t": "సేవా గంటలను మార్చి 1 లోపు సమర్పించాలా, ఏప్రిల్ 1 లోపా, వాటిని Google formలో నమోదు చేయాలా, Canvasలోనా? పాఠశాల పేజీలు రెండూ చెబుతాయి.",
+      "of": "510b7f7d",
+      "at": [
+        "charlotte-catholic:ask.questions[6]"
+      ]
+    },
+    {
+      "t": "వారానికి ఎన్ని గంటలు పాపసంకీర్తనం అందుబాటులో ఉంటుంది? ఒక పేజీ రెండు అంటుంది; సమయ పట్టిక నాలుగు చూపుతుంది.",
+      "of": "6c84e589",
+      "at": [
+        "charlotte-catholic:ask.questions[7]"
+      ]
+    },
+    {
+      "t": "రోజువారీ దివ్యబలి పూజ ఎక్కడ జరుగుతుంది, పాఠశాల మొత్తం దివ్యబలి పూజ 9:15కు మొదలవుతుందా, 9:22కా? సమయ పట్టిక, క్యాలెండర్ వేర్వేరుగా చెబుతాయి.",
+      "of": "e5eb83e5",
+      "at": [
+        "charlotte-catholic:ask.questions[8]"
+      ]
+    },
+    {
+      "t": "ప్రతి బుధవారం పాఠశాల మొత్తం దివ్యబలి పూజ ఉంటుందా? సమయ పట్టిక ప్రతి వారం ఒకటి చూపుతుంది, కానీ పాఠశాల క్యాలెండర్‌లో కొన్ని బుధవారాల్లో అది లేదు.",
+      "of": "d58ea3aa",
+      "at": [
+        "charlotte-catholic:ask.questions[9]"
+      ]
+    },
+    {
+      "t": "పాఠశాల మొత్తం దివ్యబలి పూజలో సంగీతాన్ని ఎవరు నడిపిస్తారు?",
+      "of": "239c9de4",
+      "at": [
+        "charlotte-catholic:ask.questions[10]"
+      ]
+    },
+    {
+      "t": "Peer Ministersను ఎలా ఎంపిక చేస్తారు, వారు ఏం చేస్తారు?",
+      "of": "b72bd70f",
+      "at": [
+        "charlotte-catholic:ask.questions[11]"
+      ]
+    },
+    {
+      "t": "St. Augustine Scholars తమ కార్యక్రమపు వేదాంతశాస్త్ర కోర్సులను తప్పనిసరి కోర్సులకు బదులుగా తీసుకుంటారా?",
+      "of": "33921314",
+      "at": [
+        "charlotte-catholic:ask.questions[12]"
+      ]
+    },
+    {
+      "t": "Catholic School Family Covenant Agreement కుటుంబాల నుంచి ఏం కోరుతుంది?",
+      "of": "b67e5939",
+      "at": [
+        "charlotte-catholic:ask.questions[13]"
+      ]
+    },
+    {
+      "t": "తల్లిదండ్రుల కోసం ప్రార్థనా బృందం లేదా బైబిల్ అధ్యయనం ఏదైనా ఉందా?",
+      "of": "a2b97bb3",
+      "at": [
+        "charlotte-catholic:ask.questions[14]"
+      ]
+    },
+    {
+      "t": "నవంబర్ 29, 2026",
+      "of": "7a98ecf2",
+      "at": [
+        "charlotte-catholic:ask.asOf"
       ]
     },
     {
@@ -2169,14 +3650,6 @@
       ]
     },
     {
-      "t": "మీరు చేరిన తర్వాత",
-      "of": "f37bf47d",
-      "at": [
-        "covenant-day:families.groups[1].name",
-        "carmel-christian:families.groups[1].name"
-      ]
-    },
-    {
       "t": "High School విద్యార్థులు “ప్రతి ఏడాది ఒక బైబిల్ కోర్సులో నమోదై ఉండాలి”.",
       "of": "e6604454",
       "at": [
@@ -2534,14 +4007,6 @@
       "of": "601d121c",
       "at": [
         "covenant-day:parents.entries[3].text"
-      ]
-    },
-    {
-      "t": "పాఠశాల పబ్లిక్ పేజీలు జవాబు చెప్పకుండా వదిలేసిన ప్రశ్నలు, పాఠశాల సందర్శనకు లేదా ఇంటర్వ్యూకు తీసుకెళ్లడానికి.",
-      "of": "0a5de2b7",
-      "at": [
-        "covenant-day:ask.headline",
-        "carmel-christian:ask.headline"
       ]
     },
     {
@@ -3655,20 +5120,6 @@
       "of": "10e9df84",
       "at": [
         "carmel-christian:families.groups[1].rows[4].detail"
-      ]
-    },
-    {
-      "t": "సిబ్బంది కోసం",
-      "of": "7abf615e",
-      "at": [
-        "carmel-christian:families.groups[2].name"
-      ]
-    },
-    {
-      "t": "ఉపాధ్యాయులు, సిబ్బంది",
-      "of": "0f813aa9",
-      "at": [
-        "carmel-christian:families.groups[2].rows[0].label"
       ]
     },
     {

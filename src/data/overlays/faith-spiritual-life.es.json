@@ -840,6 +840,7 @@
       "of": "2700b011",
       "at": [
         "charlotte-christian:families.headline",
+        "charlotte-catholic:families.headline",
         "covenant-day:families.headline",
         "carmel-christian:families.headline",
         "hickory-grove-christian:families.headline"
@@ -850,6 +851,7 @@
       "of": "fbc4b036",
       "at": [
         "charlotte-christian:families.groups[0].name",
+        "charlotte-catholic:families.groups[0].name",
         "covenant-day:families.groups[0].name",
         "carmel-christian:families.groups[0].name",
         "hickory-grove-christian:families.groups[0].name"
@@ -971,7 +973,8 @@
       "t": "Retiros",
       "of": "6e3383f9",
       "at": [
-        "charlotte-christian:families.groups[1].rows[2].label"
+        "charlotte-christian:families.groups[1].rows[2].label",
+        "charlotte-catholic:families.groups[1].rows[2].label"
       ]
     },
     {
@@ -1409,6 +1412,1484 @@
       "at": [
         "charlotte-christian:ask.asOf",
         "hickory-grove-christian:ask.asOf"
+      ]
+    },
+    {
+      "t": "Charlotte Catholic High School es una escuela secundaria católica de la Diocese of Charlotte. Su misión: “Arraigada en la comunidad, Charlotte Catholic High School forma líderes servidores virtuosos, unidos en Cristo, por medio de una educación católica de la mente, el cuerpo y el alma”.",
+      "of": "ec86fcb2",
+      "at": [
+        "charlotte-catholic:lead.strong"
+      ]
+    },
+    {
+      "t": "Todos los estudiantes, católicos o no, deben asistir a la Misa escolar. Los estudiantes toman teología cada semestre, hacen un retiro cada año y completan 70 horas de servicio.",
+      "of": "1e6eb45e",
+      "at": [
+        "charlotte-catholic:lead.muted"
+      ]
+    },
+    {
+      "t": "días a la semana con Misa en el campus",
+      "of": "25550459",
+      "at": [
+        "charlotte-catholic:stats[0].label"
+      ]
+    },
+    {
+      "t": "Misa de toda la escuela los miércoles, Misa diaria los otros cuatro días",
+      "of": "a220cbca",
+      "at": [
+        "charlotte-catholic:stats[0].note"
+      ]
+    },
+    {
+      "t": "créditos de teología para graduarse",
+      "of": "71dfb244",
+      "at": [
+        "charlotte-catholic:stats[1].label"
+      ]
+    },
+    {
+      "t": "un curso de teología cada semestre",
+      "of": "da821074",
+      "at": [
+        "charlotte-catholic:stats[1].note"
+      ]
+    },
+    {
+      "t": "horas de servicio para graduarse",
+      "of": "cf57514d",
+      "at": [
+        "charlotte-catholic:stats[2].label"
+      ]
+    },
+    {
+      "t": "al menos 5 de ellas de servicio parroquial cada año",
+      "of": "4c4656d9",
+      "at": [
+        "charlotte-catholic:stats[2].note"
+      ]
+    },
+    {
+      "t": "retiro al año para cada grado",
+      "of": "40a72d23",
+      "at": [
+        "charlotte-catholic:stats[3].label"
+      ]
+    },
+    {
+      "t": "obligatorio, en Camp Thunderbird",
+      "of": "694f5203",
+      "at": [
+        "charlotte-catholic:stats[3].note"
+      ]
+    },
+    {
+      "t": "La Misa se celebra en el campus cada día de clases, con la Misa de toda la escuela los miércoles. Hay Adoración eucarística cada viernes, y la Confesión se ofrece cuatro días a la semana.",
+      "of": "55ae3180",
+      "at": [
+        "charlotte-catholic:chapel.headline"
+      ]
+    },
+    {
+      "t": "Misa de toda la escuela",
+      "of": "02db0e29",
+      "at": [
+        "charlotte-catholic:chapel.entries[0].title"
+      ]
+    },
+    {
+      "t": "Los miércoles por la mañana, en el gimnasio. El manual dice que “se exige que todos los estudiantes asistan a Misa demostrando reverencia y respeto”.",
+      "of": "e670c95c",
+      "at": [
+        "charlotte-catholic:chapel.entries[0].text"
+      ]
+    },
+    {
+      "t": "Los estudiantes llevan el uniforme del día de Misa. Los estudiantes que no son católicos “pueden cruzar los brazos sobre el pecho y recibir una bendición del ministro de la Eucaristía”.",
+      "of": "f524bc65",
+      "at": [
+        "charlotte-catholic:chapel.entries[0].muted"
+      ]
+    },
+    {
+      "t": "Misa diaria",
+      "of": "e8ab5c8a",
+      "at": [
+        "charlotte-catholic:chapel.entries[1].title"
+      ]
+    },
+    {
+      "t": "Misa matutina los lunes a las 7:00 a.m., Misa durante el recreo los martes y jueves, y Misa los viernes a las 3:15 p.m.",
+      "of": "5d94e587",
+      "at": [
+        "charlotte-catholic:chapel.entries[1].text"
+      ]
+    },
+    {
+      "t": "La escuela califica la Misa diaria de “opcional”.",
+      "of": "3f3a64b3",
+      "at": [
+        "charlotte-catholic:chapel.entries[1].muted"
+      ]
+    },
+    {
+      "t": "Adoración eucarística",
+      "of": "d6ba52c4",
+      "at": [
+        "charlotte-catholic:chapel.entries[2].title"
+      ]
+    },
+    {
+      "t": "Los viernes, de 8:00 a.m. a 2:30 p.m., antes de la Misa de las 3:15.",
+      "of": "38863051",
+      "at": [
+        "charlotte-catholic:chapel.entries[2].text"
+      ]
+    },
+    {
+      "t": "“La oportunidad de orar en la capilla está siempre disponible, junto con la Adoración”.",
+      "of": "fc24f7a2",
+      "at": [
+        "charlotte-catholic:chapel.entries[2].muted"
+      ]
+    },
+    {
+      "t": "Confesión",
+      "of": "eee6e312",
+      "at": [
+        "charlotte-catholic:chapel.entries[3].title"
+      ]
+    },
+    {
+      "t": "Los lunes y jueves, 11:35 a.m.–12:35 p.m., y los martes y viernes, 12:35–1:35 p.m. Los miércoles y los días de Misa de toda la escuela, es con cita previa.",
+      "of": "de235b10",
+      "at": [
+        "charlotte-catholic:chapel.entries[3].text"
+      ]
+    },
+    {
+      "t": "Oración de la mañana",
+      "of": "2986e6b2",
+      "at": [
+        "charlotte-catholic:chapel.entries[4].title"
+      ]
+    },
+    {
+      "t": "Cada día comienza en el homeroom (aula de inicio del día) con “la asistencia, la oración de la mañana y los anuncios”.",
+      "of": "fa002701",
+      "at": [
+        "charlotte-catholic:chapel.entries[4].text"
+      ]
+    },
+    {
+      "t": "El manual del estudiante incluye 18 oraciones, del Padre Nuestro al Ofrecimiento de la mañana, entre ellas el Credo niceno. Cada mes, la escuela destaca una virtud.",
+      "of": "f303888f",
+      "at": [
+        "charlotte-catholic:chapel.entries[4].muted"
+      ]
+    },
+    {
+      "t": "Días santos",
+      "of": "40fcf552",
+      "at": [
+        "charlotte-catholic:chapel.entries[5].title"
+      ]
+    },
+    {
+      "t": "El calendario 2026–27 marca los días de precepto y el Miércoles de Ceniza. No hay clases en la solemnidad de la Inmaculada Concepción, el 8 de diciembre.",
+      "of": "0a6e6ee8",
+      "at": [
+        "charlotte-catholic:chapel.entries[5].text"
+      ]
+    },
+    {
+      "t": "Música en la Misa",
+      "of": "1c249d87",
+      "at": [
+        "charlotte-catholic:chapel.entries[6].title"
+      ]
+    },
+    {
+      "t": "Los estudiantes del programa coral cantan durante todo el año “en conciertos, Misas escolares, giras y en proyectos de misión/servicio en toda la Diocese of Charlotte”.",
+      "of": "197d7bc2",
+      "at": [
+        "charlotte-catholic:chapel.entries[6].text"
+      ]
+    },
+    {
+      "t": "Tema de 2026–27: el amor.",
+      "of": "3343b3c9",
+      "at": [
+        "charlotte-catholic:chapel.note.strong"
+      ]
+    },
+    {
+      "t": "Campus Ministry toma el tema del año de Colossians 3:14: “Y sobre todas estas cosas, vístanse de amor, que es el vínculo de la perfección”.",
+      "of": "e64fdc11",
+      "at": [
+        "charlotte-catholic:chapel.note.text"
+      ]
+    },
+    {
+      "t": "Los estudiantes toman un curso de teología cada semestre, ocho en total, por 4.0 créditos. Los estudiantes de primer año también toman filosofía.",
+      "of": "f22f372b",
+      "at": [
+        "charlotte-catholic:classes.headline"
+      ]
+    },
+    {
+      "t": "El departamento de Teología dice que enseña “la fe católica fomentando la comprensión de la Sagrada Escritura, la Sagrada Tradición y el Magisterio”.",
+      "of": "00c50cfe",
+      "at": [
+        "charlotte-catholic:classes.intro.text"
+      ]
+    },
+    {
+      "t": "El Magisterio es la autoridad de enseñanza de la Iglesia católica.",
+      "of": "52849866",
+      "at": [
+        "charlotte-catholic:classes.intro.muted"
+      ]
+    },
+    {
+      "t": "Teología obligatoria",
+      "of": "cb045185",
+      "at": [
+        "charlotte-catholic:classes.groups[0].name"
+      ]
+    },
+    {
+      "t": "un curso cada semestre",
+      "of": "bde3c6e1",
+      "at": [
+        "charlotte-catholic:classes.groups[0].tally"
+      ]
+    },
+    {
+      "t": "Faith and Revelation: Knowing God through Sacred Scripture",
+      "of": "636e6ac0",
+      "at": [
+        "charlotte-catholic:classes.groups[0].rows[0].label"
+      ]
+    },
+    {
+      "t": "Una breve orientación sobre filosofía y lógica y, después, un estudio de cómo Dios se revela a las personas.",
+      "of": "0454085b",
+      "at": [
+        "charlotte-catholic:classes.groups[0].rows[0].detail"
+      ]
+    },
+    {
+      "t": "The Blessed Trinity and Our Christian Vocation",
+      "of": "0e8586e6",
+      "at": [
+        "charlotte-catholic:classes.groups[0].rows[1].label"
+      ]
+    },
+    {
+      "t": "Estudia la Santísima Trinidad — un solo Dios en tres personas divinas: Padre, Hijo y Espíritu Santo —, el misterio central de la fe cristiana.",
+      "of": "d5b8cf1e",
+      "at": [
+        "charlotte-catholic:classes.groups[0].rows[1].detail"
+      ]
+    },
+    {
+      "t": "The Mystery of Redemption and Christian Discipleship",
+      "of": "5a8253a2",
+      "at": [
+        "charlotte-catholic:classes.groups[0].rows[2].label"
+      ]
+    },
+    {
+      "t": "Aborda el sentido de la redención, el pecado original y cómo la promesa de salvación hecha a los primeros padres se cumple en la vida, muerte, resurrección y ascensión de Jesucristo.",
+      "of": "065d217e",
+      "at": [
+        "charlotte-catholic:classes.groups[0].rows[2].detail"
+      ]
+    },
+    {
+      "t": "The Church: Sacrament of Salvation",
+      "of": "2441fcfb",
+      "at": [
+        "charlotte-catholic:classes.groups[0].rows[3].label"
+      ]
+    },
+    {
+      "t": "Estudia cómo la Iglesia, fundada por Jesucristo y guiada por el Espíritu Santo, continúa la obra salvífica de Cristo como sacramento de comunión y sacramento de salvación.",
+      "of": "64843ef3",
+      "at": [
+        "charlotte-catholic:classes.groups[0].rows[3].detail"
+      ]
+    },
+    {
+      "t": "The Sacraments: Source of Our Life in Christ",
+      "of": "10dd566d",
+      "at": [
+        "charlotte-catholic:classes.groups[0].rows[4].label"
+      ]
+    },
+    {
+      "t": "Estudia cómo Jesucristo, por su gran amor a la humanidad, instituyó los sacramentos como medio ordinario de recibir la salvación y los confió a la Iglesia.",
+      "of": "146e420f",
+      "at": [
+        "charlotte-catholic:classes.groups[0].rows[4].detail"
+      ]
+    },
+    {
+      "t": "Our Moral Life in Christ",
+      "of": "739e4ef4",
+      "at": [
+        "charlotte-catholic:classes.groups[0].rows[5].label"
+      ]
+    },
+    {
+      "t": "Al cursar esta asignatura, el alumnado aprenderá cómo una conciencia bien formada resulta esencial para tomar decisiones morales.",
+      "of": "3ed2113f",
+      "at": [
+        "charlotte-catholic:classes.groups[0].rows[5].detail"
+      ]
+    },
+    {
+      "t": "Catholic Apologetics",
+      "of": "9d641fac",
+      "at": [
+        "charlotte-catholic:classes.groups[0].rows[6].label"
+      ]
+    },
+    {
+      "t": "Opción del primer semestre. Prepara a los estudiantes para un diálogo activo con personas no católicas en la vida pública.",
+      "of": "0df4a517",
+      "at": [
+        "charlotte-catholic:classes.groups[0].rows[6].detail"
+      ]
+    },
+    {
+      "t": "Vocations and the Universal Call to Holiness",
+      "of": "f19b6224",
+      "at": [
+        "charlotte-catholic:classes.groups[0].rows[7].label"
+      ]
+    },
+    {
+      "t": "Opción del primer semestre. Explora las vocaciones de vida que nacen del Bautismo y cómo Dios llama a cada persona a la santidad en la tierra y a la vida eterna con Él en el cielo.",
+      "of": "bff5d2de",
+      "at": [
+        "charlotte-catholic:classes.groups[0].rows[7].detail"
+      ]
+    },
+    {
+      "t": "The Social Doctrine of the Catholic Church",
+      "of": "2632d339",
+      "at": [
+        "charlotte-catholic:classes.groups[0].rows[8].label"
+      ]
+    },
+    {
+      "t": "Opción del segundo semestre. Presenta la doctrina social de la Iglesia católica: el amor y la familia · la ley y la justicia · la guerra y la paz · la riqueza y la pobreza · los derechos y los deberes · la libertad y la obligación.",
+      "of": "5e8431af",
+      "at": [
+        "charlotte-catholic:classes.groups[0].rows[8].detail"
+      ]
+    },
+    {
+      "t": "History of the Church",
+      "of": "6a4b3da6",
+      "at": [
+        "charlotte-catholic:classes.groups[0].rows[9].label"
+      ]
+    },
+    {
+      "t": "Opción del segundo semestre. Recorre la historia desde la intervención definitiva de Dios en la historia humana en la Persona de su Hijo, a través de su Iglesia, hasta el día de hoy.",
+      "of": "e506a3f2",
+      "at": [
+        "charlotte-catholic:classes.groups[0].rows[9].detail"
+      ]
+    },
+    {
+      "t": "Optativas de teología",
+      "of": "9ac90de0",
+      "at": [
+        "charlotte-catholic:classes.groups[1].name"
+      ]
+    },
+    {
+      "t": "Honors Gospel and Film",
+      "of": "1c38529d",
+      "at": [
+        "charlotte-catholic:classes.groups[1].rows[0].label"
+      ]
+    },
+    {
+      "t": "Enseña al alumnado a desarrollar un criterio para analizar lo que ve representado en las películas.",
+      "of": "ed4a56b9",
+      "at": [
+        "charlotte-catholic:classes.groups[1].rows[0].detail"
+      ]
+    },
+    {
+      "t": "Honors Ecumenical and Interreligious Studies",
+      "of": "0fa7bafb",
+      "at": [
+        "charlotte-catholic:classes.groups[1].rows[1].label"
+      ]
+    },
+    {
+      "t": "Un panorama de las religiones del mundo, incluidos el judaísmo, el cristianismo, el islam, el hinduismo y el budismo.",
+      "of": "7818f03b",
+      "at": [
+        "charlotte-catholic:classes.groups[1].rows[1].detail"
+      ]
+    },
+    {
+      "t": "St. Augustine Scholars Program",
+      "of": "f7a37904",
+      "at": [
+        "charlotte-catholic:classes.groups[2].name",
+        "charlotte-catholic:groups.entries[5].title"
+      ]
+    },
+    {
+      "t": "SASP Theology 9: Sacred Scripture",
+      "of": "b06c3859",
+      "at": [
+        "charlotte-catholic:classes.groups[2].rows[0].label"
+      ]
+    },
+    {
+      "t": "Sacred Scripture ofrece al alumnado un encuentro profundo con la Palabra de Dios desde una mirada tradicional y de artes liberales.",
+      "of": "d3241369",
+      "at": [
+        "charlotte-catholic:classes.groups[2].rows[0].detail"
+      ]
+    },
+    {
+      "t": "SASP Theology 10: Wisdom of the Fathers",
+      "of": "244e4e4a",
+      "at": [
+        "charlotte-catholic:classes.groups[2].rows[1].label"
+      ]
+    },
+    {
+      "t": "Sumerge al alumnado en las obras de los principales Padres de la Iglesia y en cómo estos moldearon su teología y su comprensión de la revelación divina (la Sagrada Tradición y la Sagrada Escritura).",
+      "of": "18e85f3d",
+      "at": [
+        "charlotte-catholic:classes.groups[2].rows[1].detail"
+      ]
+    },
+    {
+      "t": "Filosofía",
+      "of": "7d9e611a",
+      "at": [
+        "charlotte-catholic:classes.groups[3].name"
+      ]
+    },
+    {
+      "t": "Introduction to Philosophy: Human Person",
+      "of": "6713b605",
+      "at": [
+        "charlotte-catholic:classes.groups[3].rows[0].label"
+      ]
+    },
+    {
+      "t": "Obligatoria solo en el primer año. El departamento dice que su enseñanza está “arraigada en las enseñanzas de la Iglesia”.",
+      "of": "11e6b7f0",
+      "at": [
+        "charlotte-catholic:classes.groups[3].rows[0].detail"
+      ]
+    },
+    {
+      "t": "4.0 créditos, todos los años.",
+      "of": "30669163",
+      "at": [
+        "charlotte-catholic:classes.note.strong"
+      ]
+    },
+    {
+      "t": "La guía del plan de estudios incluye la teología entre las “clases obligatorias para los estudiantes cada año en CCHS”. Cada curso vale 0.5 crédito y dura un semestre.",
+      "of": "b5b85116",
+      "at": [
+        "charlotte-catholic:classes.note.text"
+      ]
+    },
+    {
+      "t": "Los estudiantes de último año eligen sus dos cursos de teología en la hoja de inscripción.",
+      "of": "2a346077",
+      "at": [
+        "charlotte-catholic:classes.note.muted"
+      ]
+    },
+    {
+      "t": "Cada grado hace un retiro cada año, en Camp Thunderbird. La escuela dice que “los retiros por grado son obligatorios y forman parte del plan de estudios de CCHS”.",
+      "of": "dd3855e1",
+      "at": [
+        "charlotte-catholic:retreats.headline"
+      ]
+    },
+    {
+      "t": "Retiros de primer y segundo año",
+      "of": "dfdbe716",
+      "at": [
+        "charlotte-catholic:retreats.cells[0].title"
+      ]
+    },
+    {
+      "t": "En el otoño de 2026. Los estudiantes salen y regresan “dentro del horario escolar”.",
+      "of": "7ff987c6",
+      "at": [
+        "charlotte-catholic:retreats.cells[0].text"
+      ]
+    },
+    {
+      "t": "Retiro de penúltimo año",
+      "of": "dd62ebd3",
+      "at": [
+        "charlotte-catholic:retreats.cells[1].title"
+      ]
+    },
+    {
+      "t": "En la primavera de 2027, también dentro del horario escolar.",
+      "of": "a392d461",
+      "at": [
+        "charlotte-catholic:retreats.cells[1].text"
+      ]
+    },
+    {
+      "t": "Retiro de último año",
+      "of": "e6865fde",
+      "at": [
+        "charlotte-catholic:retreats.cells[2].title"
+      ]
+    },
+    {
+      "t": "En la primavera de 2027. Los estudiantes de último año salen de la escuela y regresan “al anochecer”. La escuela lo describe como “un tiempo de reflexión, comunidad y crecimiento espiritual antes de la graduación”.",
+      "of": "103d0b56",
+      "at": [
+        "charlotte-catholic:retreats.cells[2].text"
+      ]
+    },
+    {
+      "t": "El traslado",
+      "of": "4e8b47dd",
+      "at": [
+        "charlotte-catholic:retreats.cells[3].title"
+      ]
+    },
+    {
+      "t": "La escuela ofrece transporte de ida y vuelta al campamento, y los estudiantes no pueden ir manejando por su cuenta.",
+      "of": "6d20ff11",
+      "at": [
+        "charlotte-catholic:retreats.cells[3].text"
+      ]
+    },
+    {
+      "t": "Faltar a un retiro tiene consecuencias.",
+      "of": "cb992dd1",
+      "at": [
+        "charlotte-catholic:retreats.note.strong"
+      ]
+    },
+    {
+      "t": "Una ausencia en un día de retiro es injustificada, salvo por una excusa médica documentada o una emergencia familiar grave. Los estudiantes de penúltimo y último año que faltan pierden sus exenciones de exámenes.",
+      "of": "46d71f3d",
+      "at": [
+        "charlotte-catholic:retreats.note.text"
+      ]
+    },
+    {
+      "t": "No se aprueban visitas a universidades en los días de retiro.",
+      "of": "da2fbf1d",
+      "at": [
+        "charlotte-catholic:retreats.note.muted"
+      ]
+    },
+    {
+      "t": "Los Peer Ministers (estudiantes que colaboran en el ministerio) ayudan a dirigir Campus Ministry, y la lista de 2026–27 incluye nueve clubes de fe. Un programa de honores de cuatro años añade formación en la fe.",
+      "of": "7f683111",
+      "at": [
+        "charlotte-catholic:groups.headline"
+      ]
+    },
+    {
+      "t": "Peer Ministers",
+      "of": "66ea5181",
+      "at": [
+        "charlotte-catholic:groups.entries[0].title"
+      ]
+    },
+    {
+      "t": "El equipo de Campus Ministry lo forman el capellán, el personal de Campus Ministry, los docentes y “los Peer Ministers estudiantiles, que ayudan a coordinar oportunidades para que la comunidad escolar practique y explore su fe”.",
+      "of": "9c06dcb5",
+      "at": [
+        "charlotte-catholic:groups.entries[0].text"
+      ]
+    },
+    {
+      "t": "Clubes de oración",
+      "of": "819cfa5b",
+      "at": [
+        "charlotte-catholic:groups.entries[1].title"
+      ]
+    },
+    {
+      "t": "El Rosary Club busca “fomentar una comprensión y un aprecio más hondos de la gracia serena que brinda el rezo del Santo Rosario”.",
+      "of": "4dff57e8",
+      "at": [
+        "charlotte-catholic:groups.entries[1].text"
+      ]
+    },
+    {
+      "t": "Daughters of Mary y Sons of St. Joseph se reúnen en la capilla.",
+      "of": "c74d7456",
+      "at": [
+        "charlotte-catholic:groups.entries[1].muted"
+      ]
+    },
+    {
+      "t": "Fe e ideas",
+      "of": "c9737e7a",
+      "at": [
+        "charlotte-catholic:groups.entries[2].title"
+      ]
+    },
+    {
+      "t": "El Apologetics Club aborda “los temas difíciles del catolicismo”. Beacon of Truth analiza la actualidad “desde la mirada de nuestra fe católica”.",
+      "of": "539fe8ce",
+      "at": [
+        "charlotte-catholic:groups.entries[2].text"
+      ]
+    },
+    {
+      "t": "Voices for Life",
+      "of": "7eb38dd9",
+      "at": [
+        "charlotte-catholic:groups.entries[3].title"
+      ]
+    },
+    {
+      "t": "Forma a los estudiantes “sobre las cuestiones del principio y el final de la vida” y trabaja “para defender a quienes no tienen voz mediante la oración, proyectos de servicio y oradores invitados”.",
+      "of": "1c4b3900",
+      "at": [
+        "charlotte-catholic:groups.entries[3].text"
+      ]
+    },
+    {
+      "t": "Fellowship of Christian Athletes",
+      "of": "75fe66a6",
+      "at": [
+        "charlotte-catholic:groups.entries[4].title"
+      ]
+    },
+    {
+      "t": "Ayuda a los deportistas “a conocer a Cristo y crecer en Él, y a llevar a otros a hacer lo mismo mediante el voluntariado y la evangelización”.",
+      "of": "8703dd93",
+      "at": [
+        "charlotte-catholic:groups.entries[4].text"
+      ]
+    },
+    {
+      "t": "Un itinerario de honores de cuatro años “centrado en la fe, los grandes libros, la belleza y la santidad”. Comenzó en 2025–26 con una clase de 9.º grado.",
+      "of": "03f1507a",
+      "at": [
+        "charlotte-catholic:groups.entries[5].text"
+      ]
+    },
+    {
+      "t": "Los estudiantes completan una solicitud adicional.",
+      "of": "c2f65ec4",
+      "at": [
+        "charlotte-catholic:groups.entries[5].muted"
+      ]
+    },
+    {
+      "t": "Nueve clubes de fe.",
+      "of": "2bb56fda",
+      "at": [
+        "charlotte-catholic:groups.note.strong"
+      ]
+    },
+    {
+      "t": "Los otros dos son Roamin' Catholic y The Soul Servants of Uplifting Lives, que no publican ninguna descripción. Todo club “debe estar dentro de las enseñanzas de la Iglesia católica”.",
+      "of": "0631fd60",
+      "at": [
+        "charlotte-catholic:groups.note.text"
+      ]
+    },
+    {
+      "t": "Charlotte Catholic es una de las escuelas católicas de la Diocese of Charlotte, dentro del sistema Mecklenburg Area Catholic Schools (MACS). MACS gestiona las admisiones.",
+      "of": "7c4addd8",
+      "at": [
+        "charlotte-catholic:church.headline"
+      ]
+    },
+    {
+      "t": "“Estos fondos de dotación ayudan directamente a Charlotte Catholic High School y a nuestras otras 18 escuelas de la diócesis”.",
+      "of": "ffad6bd5",
+      "at": [
+        "charlotte-catholic:church.relationship"
+      ]
+    },
+    {
+      "t": "Admisiones",
+      "of": "552e60cf",
+      "at": [
+        "charlotte-catholic:church.rows[0].label"
+      ]
+    },
+    {
+      "t": "“Las admisiones de Charlotte Catholic High School las gestiona la oficina de Mecklenburg Area Catholic Schools (MACS)”.",
+      "of": "7f110275",
+      "at": [
+        "charlotte-catholic:church.rows[0].detail"
+      ]
+    },
+    {
+      "t": "MACS",
+      "of": "8b3621c1",
+      "at": [
+        "charlotte-catholic:church.rows[1].label"
+      ]
+    },
+    {
+      "t": "En 1992, las escuelas católicas de la zona de Charlotte se unieron en un solo sistema, MACS. Cada familia de la escuela paga una cuota anual de capital de MACS, fijada por primera vez ese año.",
+      "of": "9a750474",
+      "at": [
+        "charlotte-catholic:church.rows[1].detail"
+      ]
+    },
+    {
+      "t": "Feligreses católicos",
+      "of": "b8c57c55",
+      "at": [
+        "charlotte-catholic:church.rows[2].label"
+      ]
+    },
+    {
+      "t": "El Parish Subsidy Program de MACS “brinda ayuda a los feligreses católicos participantes que reúnen los requisitos y cuyos hijos asisten a MACS”.",
+      "of": "90a484cc",
+      "at": [
+        "charlotte-catholic:church.rows[2].detail"
+      ]
+    },
+    {
+      "t": "Consejo asesor",
+      "of": "f598dcc1",
+      "at": [
+        "charlotte-catholic:church.rows[3].label"
+      ]
+    },
+    {
+      "t": "El/la director/a nombró el consejo “con la aprobación de la CSO”, la Catholic Schools Office. Entre sus miembros hay un representante de la CSO y el capellán.",
+      "of": "ca057bd1",
+      "at": [
+        "charlotte-catholic:church.rows[3].detail"
+      ]
+    },
+    {
+      "t": "Cómo plantear una inquietud",
+      "of": "fc033343",
+      "at": [
+        "charlotte-catholic:church.rows[4].label"
+      ]
+    },
+    {
+      "t": "Las directrices de la diócesis fijan los pasos: un docente, luego el/la director/a, luego el/la presidente/a, luego el superintendente de escuelas, el canciller de la diócesis y, por último, el obispo.",
+      "of": "a48b5ba1",
+      "at": [
+        "charlotte-catholic:church.rows[4].detail"
+      ]
+    },
+    {
+      "t": "Fondos de dotación",
+      "of": "2d320b2d",
+      "at": [
+        "charlotte-catholic:church.rows[5].label"
+      ]
+    },
+    {
+      "t": "Profesionales de inversión de la Diocese of Charlotte Foundation gestionan los fondos de dotación de la escuela.",
+      "of": "59089dc7",
+      "at": [
+        "charlotte-catholic:church.rows[5].detail"
+      ]
+    },
+    {
+      "t": "Una diócesis, no una sola parroquia.",
+      "of": "1642a090",
+      "at": [
+        "charlotte-catholic:church.note.strong"
+      ]
+    },
+    {
+      "t": "Las páginas de la escuela la vinculan con la Diocese of Charlotte y con MACS. No nombran ninguna parroquia patrocinadora concreta.",
+      "of": "81d38663",
+      "at": [
+        "charlotte-catholic:church.note.text"
+      ]
+    },
+    {
+      "t": "Estudiantes de otras religiones",
+      "of": "c07a5095",
+      "at": [
+        "charlotte-catholic:families.groups[0].rows[0].label"
+      ]
+    },
+    {
+      "t": "El manual dice que “no todos nuestros estudiantes son católicos”.",
+      "of": "9727baba",
+      "at": [
+        "charlotte-catholic:families.groups[0].rows[0].detail"
+      ]
+    },
+    {
+      "t": "La fe de la familia",
+      "of": "bc216110",
+      "at": [
+        "charlotte-catholic:families.groups[0].rows[1].label"
+      ]
+    },
+    {
+      "t": "Las páginas públicas de la escuela no dicen si una familia debe ser católica para presentar la solicitud.",
+      "of": "614af5c2",
+      "at": [
+        "charlotte-catholic:families.groups[0].rows[1].detail"
+      ]
+    },
+    {
+      "t": "Carta del párroco o constancia parroquial",
+      "of": "38730d24",
+      "at": [
+        "charlotte-catholic:families.groups[0].rows[2].label"
+      ]
+    },
+    {
+      "t": "Las páginas públicas no dicen si la admisión pide una carta del párroco o una constancia de pertenencia a una parroquia.",
+      "of": "8917a530",
+      "at": [
+        "charlotte-catholic:families.groups[0].rows[2].detail"
+      ]
+    },
+    {
+      "t": "Family Covenant Agreement",
+      "of": "abf903c7",
+      "at": [
+        "charlotte-catholic:families.groups[0].rows[3].label"
+      ]
+    },
+    {
+      "t": "El manual nombra un Catholic School Family Covenant Agreement (acuerdo de compromiso familiar). Los padres aceptan la política de comunicación de la escuela “cada año mediante el contrato de inscripción”.",
+      "of": "2e016087",
+      "at": [
+        "charlotte-catholic:families.groups[0].rows[3].detail"
+      ]
+    },
+    {
+      "t": "Qué dice el acuerdo",
+      "of": "2d17a988",
+      "at": [
+        "charlotte-catholic:families.groups[0].rows[4].label"
+      ]
+    },
+    {
+      "t": "El acuerdo en sí no está publicado en las páginas públicas de la escuela.",
+      "of": "2b53ad68",
+      "at": [
+        "charlotte-catholic:families.groups[0].rows[4].detail"
+      ]
+    },
+    {
+      "t": "Una vez que inscribe a su hijo",
+      "of": "f37bf47d",
+      "at": [
+        "charlotte-catholic:families.groups[1].name",
+        "covenant-day:families.groups[1].name",
+        "carmel-christian:families.groups[1].name"
+      ]
+    },
+    {
+      "t": "Misa",
+      "of": "465862f1",
+      "at": [
+        "charlotte-catholic:families.groups[1].rows[0].label"
+      ]
+    },
+    {
+      "t": "Todos los estudiantes asisten a la Misa escolar. Los estudiantes de penúltimo y último año que faltan a más de dos en un semestre pierden sus exenciones de exámenes.",
+      "of": "713866a6",
+      "at": [
+        "charlotte-catholic:families.groups[1].rows[0].detail"
+      ]
+    },
+    {
+      "t": "Teología",
+      "of": "e179f604",
+      "at": [
+        "charlotte-catholic:families.groups[1].rows[1].label"
+      ]
+    },
+    {
+      "t": "Un curso de teología cada semestre, 4.0 créditos en total.",
+      "of": "baf234cd",
+      "at": [
+        "charlotte-catholic:families.groups[1].rows[1].detail"
+      ]
+    },
+    {
+      "t": "Uno al año para cada grado, “obligatorio y parte del plan de estudios de CCHS”.",
+      "of": "26a3fa2a",
+      "at": [
+        "charlotte-catholic:families.groups[1].rows[2].detail"
+      ]
+    },
+    {
+      "t": "Servicio",
+      "of": "b643c704",
+      "at": [
+        "charlotte-catholic:families.groups[1].rows[3].label"
+      ]
+    },
+    {
+      "t": "“Las horas de servicio son un requisito para todos los estudiantes, católicos o no católicos, para graduarse de CCHS”.",
+      "of": "c1be90f8",
+      "at": [
+        "charlotte-catholic:families.groups[1].rows[3].detail"
+      ]
+    },
+    {
+      "t": "Vida espiritual",
+      "of": "3a5bea2c",
+      "at": [
+        "charlotte-catholic:families.groups[1].rows[4].label"
+      ]
+    },
+    {
+      "t": "Entre las responsabilidades del estudiante, el manual incluye: “Participar en actividades relacionadas con su propio desarrollo espiritual y con el espíritu de la escuela, incluidas la Misa y los retiros”.",
+      "of": "2484f52f",
+      "at": [
+        "charlotte-catholic:families.groups[1].rows[4].detail"
+      ]
+    },
+    {
+      "t": "Teología para no católicos",
+      "of": "c7b9ad79",
+      "at": [
+        "charlotte-catholic:families.groups[1].rows[5].label"
+      ]
+    },
+    {
+      "t": "Las páginas públicas no dicen si un estudiante no católico toma los mismos cursos de teología.",
+      "of": "c8f55d9c",
+      "at": [
+        "charlotte-catholic:families.groups[1].rows[5].detail"
+      ]
+    },
+    {
+      "t": "Entrar después de 9.º grado",
+      "of": "06b15871",
+      "at": [
+        "charlotte-catholic:families.groups[1].rows[6].label"
+      ]
+    },
+    {
+      "t": "Las páginas públicas no dicen qué cursos de teología debe tomar un estudiante que entra en los grados 10.º–12.º.",
+      "of": "ecb9f308",
+      "at": [
+        "charlotte-catholic:families.groups[1].rows[6].detail"
+      ]
+    },
+    {
+      "t": "Para los padres",
+      "of": "10e32e59",
+      "at": [
+        "charlotte-catholic:families.groups[2].name"
+      ]
+    },
+    {
+      "t": "Hablar de la escuela",
+      "of": "a4cf965f",
+      "at": [
+        "charlotte-catholic:families.groups[2].rows[0].label"
+      ]
+    },
+    {
+      "t": "Según la política de comunicación del manual, las familias “no denigrarán a la Iglesia, a la escuela, a su personal, a sus estudiantes ni a sus familias en ningún foro público, incluidas las redes sociales”.",
+      "of": "6787d701",
+      "at": [
+        "charlotte-catholic:families.groups[2].rows[0].detail"
+      ]
+    },
+    {
+      "t": "Voluntariado",
+      "of": "f328206f",
+      "at": [
+        "charlotte-catholic:families.groups[2].rows[1].label"
+      ]
+    },
+    {
+      "t": "La escuela sigue las políticas de voluntariado de la Diocese of Charlotte. “Todos los voluntarios deben registrar una cuenta de CMG Connect y completar la capacitación Safe Environment”.",
+      "of": "98991d07",
+      "at": [
+        "charlotte-catholic:families.groups[2].rows[1].detail"
+      ]
+    },
+    {
+      "t": "Para el personal",
+      "of": "7abf615e",
+      "at": [
+        "charlotte-catholic:families.groups[3].name",
+        "carmel-christian:families.groups[2].name"
+      ]
+    },
+    {
+      "t": "Docentes y personal",
+      "of": "0f813aa9",
+      "at": [
+        "charlotte-catholic:families.groups[3].rows[0].label",
+        "carmel-christian:families.groups[2].rows[0].label"
+      ]
+    },
+    {
+      "t": "La página de empleo describe “un entorno inmersivo, accesible y auténticamente católico”. No indica ningún requisito de fe para el personal.",
+      "of": "479bbe19",
+      "at": [
+        "charlotte-catholic:families.groups[3].rows[0].detail"
+      ]
+    },
+    {
+      "t": "Cada estudiante sirve 70 horas para graduarse, con servicio parroquial cada año. Campus Ministry también organiza una colecta de Navidad con Catholic Charities y planea dos viajes misioneros en 2027.",
+      "of": "90f6c6b3",
+      "at": [
+        "charlotte-catholic:service.headline"
+      ]
+    },
+    {
+      "t": "Horas de servicio",
+      "of": "670d0fe3",
+      "at": [
+        "charlotte-catholic:service.entries[0].title"
+      ]
+    },
+    {
+      "t": "Los estudiantes de primer año entregan 10 horas, y los de segundo, penúltimo y último año, 20 horas cada año: 70 en total. Al menos 5 horas de cada año son de servicio parroquial.",
+      "of": "17b86307",
+      "at": [
+        "charlotte-catholic:service.entries[0].text"
+      ]
+    },
+    {
+      "t": "Dos páginas de la escuela fijan la fecha límite anual el 1 de marzo; el manual de 2026–27 dice el 1 de abril. Campus Ministry ayuda a los estudiantes a encontrar servicio, “incluidas horas parroquiales para los estudiantes que no tienen una parroquia propia”.",
+      "of": "154d8211",
+      "at": [
+        "charlotte-catholic:service.entries[0].muted"
+      ]
+    },
+    {
+      "t": "Navidad con Catholic Charities",
+      "of": "cc3fa5f4",
+      "at": [
+        "charlotte-catholic:service.entries[1].title"
+      ]
+    },
+    {
+      "t": "“¡Durante más de 40 años, Charlotte Catholic se ha asociado con Catholic Charities para ayudar a las familias necesitadas en la temporada navideña!”",
+      "of": "bc501deb",
+      "at": [
+        "charlotte-catholic:service.entries[1].text"
+      ]
+    },
+    {
+      "t": "Las familias envían juguetes nuevos y regalos para niños refugiados.",
+      "of": "804a7d09",
+      "at": [
+        "charlotte-catholic:service.entries[1].muted"
+      ]
+    },
+    {
+      "t": "Parroquias y aliados comunitarios",
+      "of": "bf8e1903",
+      "at": [
+        "charlotte-catholic:service.entries[2].title"
+      ]
+    },
+    {
+      "t": "Los estudiantes pueden servir en siete parroquias y con la Diocese of Charlotte. Entre los aliados comunitarios están GiGi’s Playhouse Charlotte, la Humane Society of Charlotte y las Missionaries of Charity.",
+      "of": "65c60dc7",
+      "at": [
+        "charlotte-catholic:service.entries[2].text"
+      ]
+    },
+    {
+      "t": "Semanas de servicio trimestrales",
+      "of": "01b7a246",
+      "at": [
+        "charlotte-catholic:service.entries[3].title"
+      ]
+    },
+    {
+      "t": "“Cada trimestre, dedicaremos una semana de donaciones a diversas organizaciones”. Los clubes ayudan a dirigirlas.",
+      "of": "073bacc6",
+      "at": [
+        "charlotte-catholic:service.entries[3].text"
+      ]
+    },
+    {
+      "t": "Viaje misionero a la República Dominicana",
+      "of": "6b9b6b86",
+      "at": [
+        "charlotte-catholic:service.entries[4].title"
+      ]
+    },
+    {
+      "t": "Previsto para la primavera de 2027 en Hogar Immanuel, un hogar de Mustard Seed Communities cerca de Puerto Plata. Este hogar “brinda un ambiente lleno de amor y atención individualizada a niños y jóvenes adultos con discapacidad”.",
+      "of": "4124f1dd",
+      "at": [
+        "charlotte-catholic:service.entries[4].text"
+      ]
+    },
+    {
+      "t": "El capellán, el/la responsable de Campus Ministry y un adulto más van con el equipo. La prioridad es para los estudiantes de penúltimo y último año. Los estudiantes no tienen que recaudar fondos, y hay ayuda económica disponible.",
+      "of": "7456a4fa",
+      "at": [
+        "charlotte-catholic:service.entries[4].muted"
+      ]
+    },
+    {
+      "t": "Viaje misionero a Kentucky",
+      "of": "347782dc",
+      "at": [
+        "charlotte-catholic:service.entries[5].title"
+      ]
+    },
+    {
+      "t": "Se planea un viaje misionero nacional a Kentucky para el verano de 2027, con Glenmary Missions.",
+      "of": "cef585f1",
+      "at": [
+        "charlotte-catholic:service.entries[5].text"
+      ]
+    },
+    {
+      "t": "El servicio como identidad.",
+      "of": "d2441070",
+      "at": [
+        "charlotte-catholic:service.note.strong"
+      ]
+    },
+    {
+      "t": "“El servicio está en el centro mismo de nuestra identidad como católicos, y por eso lo convertimos en una prioridad aquí en Charlotte Catholic”.",
+      "of": "c4d79e1c",
+      "at": [
+        "charlotte-catholic:service.note.text"
+      ]
+    },
+    {
+      "t": "El capellán y el personal de Campus Ministry dirigen la vida espiritual, junto con los departamentos de Teología y Filosofía. Cada persona aquí tiene un correo electrónico en las páginas de la escuela.",
+      "of": "4191351b",
+      "at": [
+        "charlotte-catholic:staff.headline"
+      ]
+    },
+    {
+      "t": "Capellán",
+      "of": "f2f2607f",
+      "at": [
+        "charlotte-catholic:staff.people[0].role"
+      ]
+    },
+    {
+      "t": "Coordinador/a de Campus Ministry",
+      "of": "43b67818",
+      "at": [
+        "charlotte-catholic:staff.people[1].role"
+      ]
+    },
+    {
+      "t": "Asistente del/de la coordinador/a de Campus Ministry",
+      "of": "9af272dd",
+      "at": [
+        "charlotte-catholic:staff.people[2].role"
+      ]
+    },
+    {
+      "t": "Jefe/a del departamento de Teología",
+      "of": "2920d538",
+      "at": [
+        "charlotte-catholic:staff.people[3].role"
+      ]
+    },
+    {
+      "t": "Docente de Teología",
+      "of": "df51a13a",
+      "at": [
+        "charlotte-catholic:staff.people[4].role",
+        "charlotte-catholic:staff.people[5].role",
+        "charlotte-catholic:staff.people[6].role",
+        "charlotte-catholic:staff.people[7].role",
+        "charlotte-catholic:staff.people[8].role",
+        "charlotte-catholic:staff.people[9].role",
+        "charlotte-catholic:staff.people[10].role",
+        "charlotte-catholic:staff.people[12].role",
+        "charlotte-catholic:staff.people[13].role"
+      ]
+    },
+    {
+      "t": "Docente de Teología y seminarista de la Diocese of Charlotte",
+      "of": "75c80bce",
+      "at": [
+        "charlotte-catholic:staff.people[11].role"
+      ]
+    },
+    {
+      "t": "Jefe/a del departamento de Filosofía; St. Augustine Scholars Program",
+      "of": "9e759ed4",
+      "at": [
+        "charlotte-catholic:staff.people[14].role"
+      ]
+    },
+    {
+      "t": "Docente de Filosofía; imparte el seminario de Sacred Scripture de St. Augustine Scholars",
+      "of": "58716b00",
+      "at": [
+        "charlotte-catholic:staff.people[15].role"
+      ]
+    },
+    {
+      "t": "Preguntas de fe:",
+      "of": "dc4c6c67",
+      "at": [
+        "charlotte-catholic:staff.note.strong"
+      ]
+    },
+    {
+      "t": "el manual nombra al capellán como el contacto para asuntos espirituales y religiosos.",
+      "of": "c0bb432e",
+      "at": [
+        "charlotte-catholic:staff.note.muted"
+      ]
+    },
+    {
+      "t": "Los padres pueden orar en la Adoración de los viernes, acompañar el retiro de último año, ayudar a Campus Ministry y asistir a Misas para mamás, papás y familias de los estudiantes de último año.",
+      "of": "a083cde7",
+      "at": [
+        "charlotte-catholic:parents.headline"
+      ]
+    },
+    {
+      "t": "Adoración de los viernes",
+      "of": "702b1d73",
+      "at": [
+        "charlotte-catholic:parents.entries[0].title"
+      ]
+    },
+    {
+      "t": "“Necesitamos un mínimo de dos padres por cada turno de 45 minutos para estar presentes con nuestro Señor, sentarse, orar y reflexionar”. La Adoración es de 8:00 a.m. a 2:30 p.m.",
+      "of": "5e4566a3",
+      "at": [
+        "charlotte-catholic:parents.entries[0].text"
+      ]
+    },
+    {
+      "t": "Acompañantes del retiro de último año",
+      "of": "1450fd4a",
+      "at": [
+        "charlotte-catholic:parents.entries[1].title"
+      ]
+    },
+    {
+      "t": "Campus Ministry pide a los padres que acompañen como adultos responsables el retiro de último año en Camp Thunderbird.",
+      "of": "ee391f5b",
+      "at": [
+        "charlotte-catholic:parents.entries[1].text"
+      ]
+    },
+    {
+      "t": "Voluntarios de Campus Ministry",
+      "of": "43a7bb84",
+      "at": [
+        "charlotte-catholic:parents.entries[2].title"
+      ]
+    },
+    {
+      "t": "Los padres pueden ayudar “con el servicio, los retiros y otras oportunidades para apoyar la vida espiritual de los estudiantes y los docentes de CCHS”.",
+      "of": "3525937e",
+      "at": [
+        "charlotte-catholic:parents.entries[2].text"
+      ]
+    },
+    {
+      "t": "Misa de las mamás",
+      "of": "53a3a498",
+      "at": [
+        "charlotte-catholic:parents.entries[3].title"
+      ]
+    },
+    {
+      "t": "Todas las mujeres de la comunidad escolar están invitadas a una Misa de toda la escuela y a un rato de convivencia en la fiesta de Nuestra Señora de la Merced. En 2026–27 fue el 24 de septiembre.",
+      "of": "0dba7050",
+      "at": [
+        "charlotte-catholic:parents.entries[3].text"
+      ]
+    },
+    {
+      "t": "Misa de los papás",
+      "of": "9f39e7c9",
+      "at": [
+        "charlotte-catholic:parents.entries[4].title"
+      ]
+    },
+    {
+      "t": "El calendario de la PTO (asociación de padres y docentes) incluye una Misa de los papás en marzo.",
+      "of": "850b6e8f",
+      "at": [
+        "charlotte-catholic:parents.entries[4].text"
+      ]
+    },
+    {
+      "t": "Misa de Baccalaureate",
+      "of": "c11144b0",
+      "at": [
+        "charlotte-catholic:parents.entries[5].title"
+      ]
+    },
+    {
+      "t": "La PTO organiza el desayuno de fin de año para los estudiantes de último año y la Misa de Baccalaureate (misa de graduación) en mayo.",
+      "of": "06c1ec58",
+      "at": [
+        "charlotte-catholic:parents.entries[5].text"
+      ]
+    },
+    {
+      "t": "Misa de Homecoming",
+      "of": "32ce4277",
+      "at": [
+        "charlotte-catholic:parents.entries[6].title"
+      ]
+    },
+    {
+      "t": "El calendario invitó a la comunidad escolar a una Misa de Homecoming (fiesta de reencuentro) con exalumnos en la capilla de CCHS en octubre de 2026.",
+      "of": "b89b5428",
+      "at": [
+        "charlotte-catholic:parents.entries[6].text"
+      ]
+    },
+    {
+      "t": "Preguntas que las páginas públicas de la escuela dejan abiertas, para llevar a una visita o a una entrevista.",
+      "of": "0a5de2b7",
+      "at": [
+        "charlotte-catholic:ask.headline",
+        "covenant-day:ask.headline",
+        "carmel-christian:ask.headline"
+      ]
+    },
+    {
+      "t": "¿Debe una familia ser católica, o pertenecer a una parroquia, para presentar la solicitud a través de MACS?",
+      "of": "4655c0a9",
+      "at": [
+        "charlotte-catholic:ask.questions[0]"
+      ]
+    },
+    {
+      "t": "¿Toma un estudiante no católico los mismos cursos de teología?",
+      "of": "f7bec249",
+      "at": [
+        "charlotte-catholic:ask.questions[1]"
+      ]
+    },
+    {
+      "t": "¿Qué cursos de teología toma un estudiante que entra en los grados 10.º–12.º?",
+      "of": "d42bbcee",
+      "at": [
+        "charlotte-catholic:ask.questions[2]"
+      ]
+    },
+    {
+      "t": "¿Qué pasa en cada retiro por grado, y tiene algún costo?",
+      "of": "2d5b62d7",
+      "at": [
+        "charlotte-catholic:ask.questions[3]"
+      ]
+    },
+    {
+      "t": "¿El retiro de último año incluye pasar la noche? Una página de la escuela dice que sí; el manual dice que los estudiantes de último año regresan al anochecer.",
+      "of": "fa90349e",
+      "at": [
+        "charlotte-catholic:ask.questions[4]"
+      ]
+    },
+    {
+      "t": "¿Cuántas horas de servicio parroquial se exigen: 5 al año, o 10 a partir del segundo año? Las páginas de la escuela dan ambas cifras.",
+      "of": "a098921c",
+      "at": [
+        "charlotte-catholic:ask.questions[5]"
+      ]
+    },
+    {
+      "t": "¿Las horas de servicio vencen el 1 de marzo o el 1 de abril, y se registran en un formulario de Google o en Canvas? Las páginas de la escuela dan ambas respuestas.",
+      "of": "510b7f7d",
+      "at": [
+        "charlotte-catholic:ask.questions[6]"
+      ]
+    },
+    {
+      "t": "¿Cuántas horas de Confesión se ofrecen cada semana? Una página dice dos; el horario indica cuatro.",
+      "of": "6c84e589",
+      "at": [
+        "charlotte-catholic:ask.questions[7]"
+      ]
+    },
+    {
+      "t": "¿Dónde se celebra la Misa diaria, y la Misa de toda la escuela empieza a las 9:15 o a las 9:22? El horario y el calendario no coinciden.",
+      "of": "e5eb83e5",
+      "at": [
+        "charlotte-catholic:ask.questions[8]"
+      ]
+    },
+    {
+      "t": "¿Hay Misa de toda la escuela cada miércoles? El horario indica una cada semana, pero algunos miércoles del calendario escolar no tienen ninguna.",
+      "of": "d58ea3aa",
+      "at": [
+        "charlotte-catholic:ask.questions[9]"
+      ]
+    },
+    {
+      "t": "¿Quién dirige la música en la Misa de toda la escuela?",
+      "of": "239c9de4",
+      "at": [
+        "charlotte-catholic:ask.questions[10]"
+      ]
+    },
+    {
+      "t": "¿Cómo se elige a los Peer Ministers, y qué hacen?",
+      "of": "b72bd70f",
+      "at": [
+        "charlotte-catholic:ask.questions[11]"
+      ]
+    },
+    {
+      "t": "¿Los St. Augustine Scholars toman los cursos de teología de su programa en lugar de los obligatorios?",
+      "of": "33921314",
+      "at": [
+        "charlotte-catholic:ask.questions[12]"
+      ]
+    },
+    {
+      "t": "¿Qué pide a las familias el Catholic School Family Covenant Agreement?",
+      "of": "b67e5939",
+      "at": [
+        "charlotte-catholic:ask.questions[13]"
+      ]
+    },
+    {
+      "t": "¿Hay un grupo de oración o un estudio bíblico para padres?",
+      "of": "a2b97bb3",
+      "at": [
+        "charlotte-catholic:ask.questions[14]"
+      ]
+    },
+    {
+      "t": "29 de noviembre de 2026",
+      "of": "7a98ecf2",
+      "at": [
+        "charlotte-catholic:ask.asOf"
       ]
     },
     {
@@ -2169,14 +3650,6 @@
       ]
     },
     {
-      "t": "Una vez que inscribe a su hijo",
-      "of": "f37bf47d",
-      "at": [
-        "covenant-day:families.groups[1].name",
-        "carmel-christian:families.groups[1].name"
-      ]
-    },
-    {
       "t": "Los estudiantes de secundaria “deben estar inscritos en un curso de Biblia cada año”.",
       "of": "e6604454",
       "at": [
@@ -2534,14 +4007,6 @@
       "of": "601d121c",
       "at": [
         "covenant-day:parents.entries[3].text"
-      ]
-    },
-    {
-      "t": "Preguntas que las páginas públicas de la escuela dejan abiertas, para llevar a una visita o a una entrevista.",
-      "of": "0a5de2b7",
-      "at": [
-        "covenant-day:ask.headline",
-        "carmel-christian:ask.headline"
       ]
     },
     {
@@ -3655,20 +5120,6 @@
       "of": "10e9df84",
       "at": [
         "carmel-christian:families.groups[1].rows[4].detail"
-      ]
-    },
-    {
-      "t": "Para el personal",
-      "of": "7abf615e",
-      "at": [
-        "carmel-christian:families.groups[2].name"
-      ]
-    },
-    {
-      "t": "Docentes y personal",
-      "of": "0f813aa9",
-      "at": [
-        "carmel-christian:families.groups[2].rows[0].label"
       ]
     },
     {

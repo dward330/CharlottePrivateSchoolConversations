@@ -592,3 +592,40 @@ Scope: `git diff 50c7ad9c..4a01bbc4`, the third pass's fixes. All five confirmed
   not extracted, so the Phase 2 counts are unchanged.
 
 These fixes are not re-reviewed (fixed, not re-reviewed). Open: none.
+
+### Phase 2 (2026-11-29)
+
+**English approved by the user, 2026-11-29** (the `/implement cchsfaithlife — Phase 2` request:
+"The English page is approved"). Run in a fresh window from the plan alone.
+
+- **Splices:** faith 719 kept, 205 added, 0 dropped; Clubs 1004/7/7; College Support 1781/2/2;
+  metric-values 922/1/1, in all nine locales, exactly as planned (dry-run first).
+- **Translation:** one translator per locale wrote a stamp→translation map in the scratchpad,
+  applied centrally by stamp. Asserted by stamp against the pre-splice work files and built
+  overlays: per locale 205 faith, 7 Clubs, 2 College Support and 1 metric-values units filled,
+  0 other `t` changed, 0 empty, 0 lost. 20–24 faith units per locale are identical to English,
+  all kept names and course titles, plus three French words spelled like the English.
+- **Deviation 1, grades as digits:** in the Club Catalog Service line and the Compare tip, the
+  bn, fa, it and ar translators wrote "9th" and "10th–12th" as digits where the old rendering
+  spelled them as words. Kept: the figures now match the English.
+- **Deviation 2, two labels off the Course Offerings rendering:** ht "Theology" is *Teyoloji*
+  (the locale's majority spelling, and the card's prose) rather than Course Offerings'
+  *Teoloji*; ar translates "Philosophy" and "Theology" on this card, where its Course Offerings
+  keeps department names Latin. Both recorded in NOTES.md.
+- **Checks:** `npm run build` green, including `check:live` (red in Phase 1 by design),
+  `check:runtime`, `check:chrome`, `check:dates` and `check:moneytext`. `check:fr`,
+  `check:bidi`, `check:fa`, `check:hi` pass; `check_figures.py` (four topics) and
+  `check:sepdrift` pass for all nine; `check:digits` compared 1,935 new units and flagged 0;
+  `i18n:leaks` area hits are the three fr keeps and the recorded es/it keeps.
+- **Browser (real Chrome, headless, every card open):** es, fa, hi at 1280; fa, ar, es at 390.
+  Ten cards in registry order, no English left from the 205 units, the ten re-worded units
+  translated, overflow 0. In fa and ar, 21 ranges per page, 0 reversed by glyph position, and a
+  2× close-up confirms `2026–27` and the `9–12` chip. The step-5 quote endings draw correctly.
+  The Compare service tip renders translated in es and fa.
+- **Audits (branch scope, all five faith pages plus Compare College Support):**
+  `audit:daterender` clean in all nine locales (141 s); `audit:moneyrender` clean in es and fr
+  (31 s). The scope left out Compare Student Clubs, so a direct probe checked Charlotte
+  Catholic's page and that Compare view in all nine locales: 0 English-form `March 1` /
+  `April 1` on either.
+- **Phase 2 is not reviewed** (per `/implement`). The rollout note in NOTES.md lists the soft
+  spots for a native reviewer.
