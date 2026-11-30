@@ -1,11 +1,11 @@
 ---
 name: cchsfaithlife
 title: Add Charlotte Catholic High School to Faith & Spiritual Life (ten cards, no Beliefs card), and fix two Clubs sentences
-status: english-done
+status: implemented
 phases: 2
 created: 2026-11-29
 branch: feat/cchsfaithlife
-prs: []
+prs: [545]
 ---
 
 # Add Charlotte Catholic High School to Faith & Spiritual Life
