@@ -90,7 +90,8 @@
       "t": "Lower School चैपल",
       "of": "00c05305",
       "at": [
-        "charlotte-christian:chapel.entries[0].title"
+        "charlotte-christian:chapel.entries[0].title",
+        "trinity-episcopal:chapel.entries[2].title"
       ]
     },
     {
@@ -111,7 +112,8 @@
       "t": "Middle School चैपल",
       "of": "16378e57",
       "at": [
-        "charlotte-christian:chapel.entries[1].title"
+        "charlotte-christian:chapel.entries[1].title",
+        "trinity-episcopal:chapel.entries[1].title"
       ]
     },
     {
@@ -247,7 +249,8 @@
       "of": "0921a0ca",
       "at": [
         "charlotte-christian:classes.groups[0].name",
-        "covenant-day:classes.groups[0].name"
+        "covenant-day:classes.groups[0].name",
+        "trinity-episcopal:classes.groups[0].name"
       ]
     },
     {
@@ -359,7 +362,8 @@
         "charlotte-christian:classes.groups[1].name",
         "covenant-day:classes.groups[1].name",
         "carmel-christian:classes.groups[1].name",
-        "hickory-grove-christian:classes.groups[1].name"
+        "hickory-grove-christian:classes.groups[1].name",
+        "trinity-episcopal:classes.groups[1].name"
       ]
     },
     {
@@ -489,7 +493,8 @@
       "t": "World Religions",
       "of": "a0cf6333",
       "at": [
-        "charlotte-christian:classes.groups[2].rows[3].label"
+        "charlotte-christian:classes.groups[2].rows[3].label",
+        "trinity-episcopal:classes.groups[1].rows[2].label"
       ]
     },
     {
@@ -843,7 +848,8 @@
         "charlotte-catholic:families.headline",
         "covenant-day:families.headline",
         "carmel-christian:families.headline",
-        "hickory-grove-christian:families.headline"
+        "hickory-grove-christian:families.headline",
+        "trinity-episcopal:families.headline"
       ]
     },
     {
@@ -854,7 +860,8 @@
         "charlotte-catholic:families.groups[0].name",
         "covenant-day:families.groups[0].name",
         "carmel-christian:families.groups[0].name",
-        "hickory-grove-christian:families.groups[0].name"
+        "hickory-grove-christian:families.groups[0].name",
+        "trinity-episcopal:families.groups[0].name"
       ]
     },
     {
@@ -2303,7 +2310,8 @@
       "at": [
         "charlotte-catholic:families.groups[1].name",
         "covenant-day:families.groups[1].name",
-        "carmel-christian:families.groups[1].name"
+        "carmel-christian:families.groups[1].name",
+        "trinity-episcopal:families.groups[1].name"
       ]
     },
     {
@@ -3674,7 +3682,8 @@
       "t": "पारिवारिक सहमति-पत्र",
       "of": "c0c10560",
       "at": [
-        "covenant-day:families.groups[1].rows[3].label"
+        "covenant-day:families.groups[1].rows[3].label",
+        "trinity-episcopal:families.groups[1].rows[4].label"
       ]
     },
     {
@@ -3688,7 +3697,8 @@
       "t": "स्टाफ़ और न्यासियों के लिए",
       "of": "6e6ff958",
       "at": [
-        "covenant-day:families.groups[2].name"
+        "covenant-day:families.groups[2].name",
+        "trinity-episcopal:families.groups[2].name"
       ]
     },
     {
@@ -3709,7 +3719,8 @@
       "t": "न्यासी (Trustees)",
       "of": "24f7a214",
       "at": [
-        "covenant-day:families.groups[2].rows[1].label"
+        "covenant-day:families.groups[2].rows[1].label",
+        "trinity-episcopal:families.groups[2].rows[2].label"
       ]
     },
     {
@@ -6561,6 +6572,1099 @@
       "of": "65b596cb",
       "at": [
         "hickory-grove-christian:ask.questions[11]"
+      ]
+    },
+    {
+      "t": "Trinity Episcopal School कहता है कि वह “हमारे समुदाय में सभी का स्वागत करता है।” हर कक्षा में हर सप्ताह Faith Studies होती है, और पूरा स्कूल शुक्रवार को चैपल के लिए इकट्ठा होता है।",
+      "of": "ce235366",
+      "at": [
+        "trinity-episcopal:lead.strong"
+      ]
+    },
+    {
+      "t": "इसकी जड़ें “एपिस्कोपल चर्च में” हैं। स्कूल कहता है “हमारा मिशन धर्म-परिवर्तन कराना नहीं है” और कोई आस्था-वक्तव्य प्रकाशित नहीं करता।",
+      "of": "5bf89382",
+      "at": [
+        "trinity-episcopal:lead.muted"
+      ]
+    },
+    {
+      "t": "हर कक्षा में Faith Studies",
+      "of": "ddf8b8a1",
+      "at": [
+        "trinity-episcopal:stats[0].label"
+      ]
+    },
+    {
+      "t": "हर सप्ताह कक्षा में पढ़ाई जाती है",
+      "of": "edf40f62",
+      "at": [
+        "trinity-episcopal:stats[0].note"
+      ]
+    },
+    {
+      "t": "स्कूल के चैपलिन",
+      "of": "e1490102",
+      "at": [
+        "trinity-episcopal:stats[1].label"
+      ]
+    },
+    {
+      "t": "एक प्रमुख चैपलिन और हर डिवीज़न के लिए एक",
+      "of": "a14ed6ca",
+      "at": [
+        "trinity-episcopal:stats[1].note"
+      ]
+    },
+    {
+      "t": "बार हर सप्ताह आराधना, Middle School में",
+      "of": "9a726dd8",
+      "at": [
+        "trinity-episcopal:stats[2].label"
+      ]
+    },
+    {
+      "t": "सोमवार, बुधवार और शुक्रवार",
+      "of": "5f81d3c9",
+      "at": [
+        "trinity-episcopal:stats[2].note"
+      ]
+    },
+    {
+      "t": "service-learning साझेदार",
+      "of": "a371977c",
+      "at": [
+        "trinity-episcopal:stats[3].label"
+      ]
+    },
+    {
+      "t": "K से 7 तक हर कक्षा के लिए एक साझेदार",
+      "of": "cbd031dc",
+      "at": [
+        "trinity-episcopal:stats[3].note"
+      ]
+    },
+    {
+      "t": "पूरा स्कूल शुक्रवार को चैपल के लिए इकट्ठा होता है। हर डिवीज़न का अपना चैपल भी होता है, और सप्ताह की शुरुआत सोमवार को Greet the Week से होती है।",
+      "of": "60b876eb",
+      "at": [
+        "trinity-episcopal:chapel.headline"
+      ]
+    },
+    {
+      "t": "K-8 चैपल",
+      "of": "368dd96e",
+      "at": [
+        "trinity-episcopal:chapel.entries[0].title"
+      ]
+    },
+    {
+      "t": "“पूरा Trinity Episcopal School समुदाय हर शुक्रवार K-8 चैपल के लिए जिम में इकट्ठा होता है”। इसमें संगीत और पवित्रशास्त्र होते हैं, और चैपलिन, स्टाफ़ या अतिथि पादरी संदेश देते हैं, जो “एपिस्कोपल चर्च और दूसरे धर्मों से आते हैं।”",
+      "of": "93693892",
+      "at": [
+        "trinity-episcopal:chapel.entries[0].text"
+      ]
+    },
+    {
+      "t": "2026–27 के कैलेंडर में ज़्यादातर सप्ताह यह सुबह 8:05 से 8:45 a.m. तक चलता है।",
+      "of": "a9dfa645",
+      "at": [
+        "trinity-episcopal:chapel.entries[0].muted"
+      ]
+    },
+    {
+      "t": "Middle School के छात्रों का चैपल हर बुधवार, सुबह 8:05 से 8:30 a.m. तक, CCA (Center for Community and the Arts) में होता है। Greet the Week और K-8 चैपल को मिलाकर, वे “सप्ताह में तीन बार” आराधना करते हैं।",
+      "of": "b10ba0cf",
+      "at": [
+        "trinity-episcopal:chapel.entries[1].text"
+      ]
+    },
+    {
+      "t": "Lower School के छात्रों का चैपल भी “हर दो सप्ताह में” होता है। 2026–27 के कैलेंडर में कक्षा K–2 मंगलवार को और कक्षा 3–5 गुरुवार को, सुबह 8:05 से 8:30 a.m. तक मिलती हैं।",
+      "of": "6b0f3c7c",
+      "at": [
+        "trinity-episcopal:chapel.entries[2].text"
+      ]
+    },
+    {
+      "t": "Greet the Week",
+      "of": "12540bb7",
+      "at": [
+        "trinity-episcopal:chapel.entries[3].title"
+      ]
+    },
+    {
+      "t": "सोमवार की सुबह “स्कूल एक समुदाय के रूप में इकट्ठा होता है, ताकि गीतों, बाइबल के पदों, प्रभु की प्रार्थना और घोषणाओं के साथ सप्ताह की शुरुआत करे।”",
+      "of": "59e1df04",
+      "at": [
+        "trinity-episcopal:chapel.entries[3].text"
+      ]
+    },
+    {
+      "t": "2026–27 के कैलेंडर के अनुसार यह आँगन (Courtyard) में, सुबह 8:05 से 8:30 a.m. तक होता है।",
+      "of": "fa083a5f",
+      "at": [
+        "trinity-episcopal:chapel.entries[3].muted"
+      ]
+    },
+    {
+      "t": "चर्च का वर्ष और दूसरे धर्म",
+      "of": "95746b10",
+      "at": [
+        "trinity-episcopal:chapel.entries[4].title"
+      ]
+    },
+    {
+      "t": "विशेष चैपल “एपिस्कोपल चर्च के धर्मविधि (liturgical) कैलेंडर” के अनुसार होते हैं। 2026–27 के कैलेंडर में प्रभु-भोज (Eucharist, Holy Communion) वाले दो K-8 चैपल हैं, एक सितंबर में और एक सर्व संत दिवस (All Saints’ Day) पर। बाक़ी में आगमन काल (Advent), Lessons and Carols (पाठ और कैरोल), राख बुधवार (Ash Wednesday), खजूर रविवार (Palm Sunday) और ईस्टर शामिल हैं।",
+      "of": "7d9b4dd5",
+      "at": [
+        "trinity-episcopal:chapel.entries[4].text"
+      ]
+    },
+    {
+      "t": "दूसरे चैपल Hispanic Heritage Month (हिस्पैनिक विरासत माह), Black History Month (अश्वेत इतिहास माह), यहूदी धर्म के प्रमुख पवित्र दिनों (High Holy Days) और दिवाली पर होते हैं।",
+      "of": "1e88302f",
+      "at": [
+        "trinity-episcopal:chapel.entries[4].muted"
+      ]
+    },
+    {
+      "t": "छात्र अगुवाई करते हैं",
+      "of": "44821af5",
+      "at": [
+        "trinity-episcopal:chapel.entries[5].title"
+      ]
+    },
+    {
+      "t": "“छात्र चैपल में सक्रिय भागीदार हैं, जो प्रार्थनाओं, पवित्रशास्त्र के पाठ और संगीत में हमारी अगुवाई करते हैं।” स्कूल कहता है कि छात्र “कक्षा-स्तर की और पूरे स्कूल की आराधना सभाओं” की अगुवाई करते हैं।",
+      "of": "bcf01572",
+      "at": [
+        "trinity-episcopal:chapel.entries[5].text"
+      ]
+    },
+    {
+      "t": "प्रार्थना-पुस्तक से आराधना।",
+      "of": "857c75b8",
+      "at": [
+        "trinity-episcopal:chapel.note.strong"
+      ]
+    },
+    {
+      "t": "Middle School में आराधना “Book of Common Prayer” (एपिस्कोपल प्रार्थना-पुस्तक) और Revised Common Lectionary (बाइबल-पाठों का एक साझा कैलेंडर) के अनुसार होती है।",
+      "of": "51b1b539",
+      "at": [
+        "trinity-episcopal:chapel.note.text"
+      ]
+    },
+    {
+      "t": "अतिथि प्रचारक “विभिन्न धार्मिक परंपराओं और अभिव्यक्तियों” से आते हैं।",
+      "of": "671531d7",
+      "at": [
+        "trinity-episcopal:chapel.note.muted"
+      ]
+    },
+    {
+      "t": "Faith Studies हर कक्षा में, हर सप्ताह पढ़ाई जाती है। Lower School की कक्षाएँ बाइबल की कहानियाँ और दूसरे धर्मों के बारे में पढ़ती हैं, और Middle School की हर कक्षा का अपना कोर्स है।",
+      "of": "cfd056a7",
+      "at": [
+        "trinity-episcopal:classes.headline"
+      ]
+    },
+    {
+      "t": "“हर कक्षा के सभी Trinity छात्र हर सप्ताह कक्षा में Faith Studies की शिक्षा पाते हैं।”",
+      "of": "af97caf4",
+      "at": [
+        "trinity-episcopal:classes.intro.text"
+      ]
+    },
+    {
+      "t": "इसमें बाइबल और विश्व के धर्म शामिल हैं, और साथ ही “ऐसे अभ्यास, अनुभव और रिश्ते जो परमेश्वर में उनकी आस्था को विकसित और मज़बूत करते हैं।”",
+      "of": "31125ef7",
+      "at": [
+        "trinity-episcopal:classes.intro.muted"
+      ]
+    },
+    {
+      "t": "हर कक्षा, हर सप्ताह",
+      "of": "e0d1cae2",
+      "at": [
+        "trinity-episcopal:classes.groups[0].tally"
+      ]
+    },
+    {
+      "t": "Kindergarten से कक्षा 5 तक",
+      "of": "5a20ecbe",
+      "at": [
+        "trinity-episcopal:classes.groups[0].rows[0].label"
+      ]
+    },
+    {
+      "t": "कक्षाएँ “बाइबल की कहानियाँ सुनती हैं और उन पर चर्चा करती हैं”। छात्र उन्हें अपनी कहानियों से जोड़ते हैं और “दूसरी धार्मिक परंपराओं की कहानियों से।” service learning और विविधता पर सोचने-विचारने का समय भी होता है।",
+      "of": "9c029509",
+      "at": [
+        "trinity-episcopal:classes.groups[0].rows[0].detail"
+      ]
+    },
+    {
+      "t": "हर कक्षा में एक कोर्स",
+      "of": "12702826",
+      "at": [
+        "trinity-episcopal:classes.groups[1].tally"
+      ]
+    },
+    {
+      "t": "Hebrew Scriptures",
+      "of": "df4fefda",
+      "at": [
+        "trinity-episcopal:classes.groups[1].rows[0].label"
+      ]
+    },
+    {
+      "t": "कक्षा 6 का Faith Studies कोर्स। स्कूल केवल इसका नाम प्रकाशित करता है।",
+      "of": "c5e0b0b3",
+      "at": [
+        "trinity-episcopal:classes.groups[1].rows[0].detail"
+      ]
+    },
+    {
+      "t": "Christian Narratives",
+      "of": "07462a63",
+      "at": [
+        "trinity-episcopal:classes.groups[1].rows[1].label"
+      ]
+    },
+    {
+      "t": "कक्षा 7 का Faith Studies कोर्स। स्कूल केवल इसका नाम प्रकाशित करता है।",
+      "of": "ba717834",
+      "at": [
+        "trinity-episcopal:classes.groups[1].rows[1].detail"
+      ]
+    },
+    {
+      "t": "कक्षा 8 का Faith Studies कोर्स। स्कूल केवल इसका नाम प्रकाशित करता है।",
+      "of": "fe122719",
+      "at": [
+        "trinity-episcopal:classes.groups[1].rows[2].detail"
+      ]
+    },
+    {
+      "t": "हर विषय में आस्था।",
+      "of": "305a88e1",
+      "at": [
+        "trinity-episcopal:classes.note.strong"
+      ]
+    },
+    {
+      "t": "“स्कूल के चैपलिन शिक्षकों के साथ मिलकर काम करते हैं, ताकि आस्था की पढ़ाई और समुदाय की सेवा को दूसरे विषयों में भी जोड़ा जा सके।”",
+      "of": "978a3748",
+      "at": [
+        "trinity-episcopal:classes.note.text"
+      ]
+    },
+    {
+      "t": "दो रिट्रीट प्रकाशित हैं: कक्षा 6 का Camp Kanuga रिट्रीट और Middle School का एक दिन का Koinonia रिट्रीट। स्कूल यह नहीं बताता कि इनमें से किसी में भी क्या होता है।",
+      "of": "59aa4c4c",
+      "at": [
+        "trinity-episcopal:retreats.headline"
+      ]
+    },
+    {
+      "t": "कक्षा 6: Camp Kanuga",
+      "of": "1aaf6b22",
+      "at": [
+        "trinity-episcopal:retreats.cells[0].title"
+      ]
+    },
+    {
+      "t": "स्कूल का Beyond the Classroom पेज “Hendersonville में Camp Kanuga के लिए कक्षा 6 का रिट्रीट” दिखाता है।",
+      "of": "c389b826",
+      "at": [
+        "trinity-episcopal:retreats.cells[0].text"
+      ]
+    },
+    {
+      "t": "Middle School: Koinonia रिट्रीट",
+      "of": "47668d53",
+      "at": [
+        "trinity-episcopal:retreats.cells[1].title"
+      ]
+    },
+    {
+      "t": "2026–27 के कैलेंडर में 2026 की गर्मियों में Crowders Mountain पर एक दिन का “Middle School Koinonia Community Builder Retreat” (समुदाय-निर्माण रिट्रीट) सूचीबद्ध था।",
+      "of": "1c2ece67",
+      "at": [
+        "trinity-episcopal:retreats.cells[1].text"
+      ]
+    },
+    {
+      "t": "वर्णन नहीं है।",
+      "of": "ebfa96a5",
+      "at": [
+        "trinity-episcopal:retreats.note.strong"
+      ]
+    },
+    {
+      "t": "स्कूल के पेजों में यह नहीं बताया गया है कि रिट्रीट में क्या-क्या होता है, हर छात्र जाता है या नहीं, या वे ट्यूशन में शामिल हैं या नहीं।",
+      "of": "d1e0d921",
+      "at": [
+        "trinity-episcopal:retreats.note.text"
+      ]
+    },
+    {
+      "t": "छात्र वयस्कों की अगुवाई वाले समूहों में मिलते हैं: कक्षा 3–5 में अलग-अलग कक्षाओं को मिलाकर बने Tribes, और Middle School में Koinonia एडवाइज़री समूह।",
+      "of": "92cc864c",
+      "at": [
+        "trinity-episcopal:groups.headline"
+      ]
+    },
+    {
+      "t": "12 Tribes of Trinity",
+      "of": "25bfd4b3",
+      "at": [
+        "trinity-episcopal:groups.entries[0].title"
+      ]
+    },
+    {
+      "t": "“बाइबल में वर्णित इस्राएल के 12 गोत्रों पर आधारित, Trinity Tribes कक्षा 3-5 के छात्रों और छात्राओं के मिले-जुले समूह हैं”। अलग-अलग कक्षाओं के छात्र एक-दूसरे को जानते हैं। “हर Tribe का नेतृत्व 2 वयस्क staculty सदस्य करते हैं।”",
+      "of": "80ae645f",
+      "at": [
+        "trinity-episcopal:groups.entries[0].text"
+      ]
+    },
+    {
+      "t": "स्कूल अपने शिक्षकों और स्टाफ़ को “staculty” कहता है।",
+      "of": "1fcfdafa",
+      "at": [
+        "trinity-episcopal:groups.entries[0].muted"
+      ]
+    },
+    {
+      "t": "Koinonia एडवाइज़री समूह",
+      "of": "8a5eed3a",
+      "at": [
+        "trinity-episcopal:groups.entries[1].title"
+      ]
+    },
+    {
+      "t": "Middle School के छात्र “अपने Koinonia एडवाइज़री समूहों में साथियों और शिक्षकों के साथ गहरे रिश्ते” बनाते हैं।",
+      "of": "0baf8092",
+      "at": [
+        "trinity-episcopal:groups.entries[1].text"
+      ]
+    },
+    {
+      "t": "2026–27 की School Profile में Middle School के क्लबों और समूहों में Koinonia Representatives का नाम है।",
+      "of": "a01ce79a",
+      "at": [
+        "trinity-episcopal:groups.entries[1].muted"
+      ]
+    },
+    {
+      "t": "Spirituality and Chapel Music",
+      "of": "1472cb99",
+      "at": [
+        "trinity-episcopal:groups.entries[2].title"
+      ]
+    },
+    {
+      "t": "2026–27 की School Profile की सूची में Middle School का एक क्लब। 2026–27 का कोई भी पेज इसका वर्णन नहीं करता।",
+      "of": "34237db9",
+      "at": [
+        "trinity-episcopal:groups.entries[2].text"
+      ]
+    },
+    {
+      "t": "Trinity का मिशन, उसकी एपिस्कोपल पहचान और अपनापन (belonging) बढ़ाने के उसके काम के पीछे की मान्यताएँ, स्कूल के अपने शब्दों में। वह कोई आस्था-वक्तव्य या पंथ-सार (creed) प्रकाशित नहीं करता।",
+      "of": "a1d20631",
+      "at": [
+        "trinity-episcopal:beliefs.headline"
+      ]
+    },
+    {
+      "t": "“Trinity Episcopal School एपिस्कोपल परंपरा की व्यापकता के प्रति, उसकी एकता और विविधता, दोनों में, प्रतिबद्ध है। Trinity Episcopal School के छात्र को शैक्षिक उत्कृष्टता की चुनौती दी जाती है, और साथ ही अनोखी क्षमता वाले एक व्यक्ति के रूप में उसका सम्मान किया जाता है। जब शिक्षक और परिवार युवा जीवनों को प्रभावित करते हैं, तब छात्रों को स्वयं अनुग्रह के दूतों के रूप में, और ऐसे नागरिकों के रूप में पुष्ट किया जाता है जो सेवा और दूसरों के प्रति सम्मान के आचरण को जीते और सिखाते हैं। Trinity Episcopal School के छात्र को मसीह के उदाहरण में, और एक स्वस्थ शरीर, जीवंत आत्मा और विवेकशील मन की देखभाल (stewardship) की ओर प्रशिक्षित किया जाता है।”",
+      "of": "929394f0",
+      "at": [
+        "trinity-episcopal:beliefs.mission"
+      ]
+    },
+    {
+      "t": "पहचान (Identity) वह गरिमा है जो सभी को दी जाती है, और इसका अर्थ है हर किसी के साथ परमेश्वर की संतान जैसा व्यवहार करना",
+      "of": "1e760fb2",
+      "at": [
+        "trinity-episcopal:beliefs.tenets[0]"
+      ]
+    },
+    {
+      "t": "विविधता (Diversity) का अर्थ है अलग-अलग पृष्ठभूमि से आए लोगों और दृष्टिकोणों की विभिन्नता",
+      "of": "b6428ea2",
+      "at": [
+        "trinity-episcopal:beliefs.tenets[1]"
+      ]
+    },
+    {
+      "t": "अपनापन (Belonging) का अर्थ है एक ऐसा स्वागत करने वाला समुदाय बनाना, जहाँ सभी लोगों को लगे कि वे इसका हिस्सा हैं",
+      "of": "71630edb",
+      "at": [
+        "trinity-episcopal:beliefs.tenets[2]"
+      ]
+    },
+    {
+      "t": "समता (Equity) का अर्थ है निष्पक्षता, और हर व्यक्ति को उस तरह सहारा देना जिसकी उसे ज़रूरत है",
+      "of": "dcd850cc",
+      "at": [
+        "trinity-episcopal:beliefs.tenets[3]"
+      ]
+    },
+    {
+      "t": "मैं कौन हूँ?",
+      "of": "79a0ce45",
+      "at": [
+        "trinity-episcopal:beliefs.outcomes[0].name"
+      ]
+    },
+    {
+      "t": "मैं परमेश्वर की संतान हूँ।",
+      "of": "9e17d13c",
+      "at": [
+        "trinity-episcopal:beliefs.outcomes[0].text"
+      ]
+    },
+    {
+      "t": "आप कौन हैं?",
+      "of": "304fa77b",
+      "at": [
+        "trinity-episcopal:beliefs.outcomes[1].name"
+      ]
+    },
+    {
+      "t": "मैं आपकी भिन्नताओं और आपकी प्रतिभाओं को पहचानता/पहचानती हूँ।",
+      "of": "ecc9f9c4",
+      "at": [
+        "trinity-episcopal:beliefs.outcomes[1].text"
+      ]
+    },
+    {
+      "t": "साथ मिलकर हम कौन हैं?",
+      "of": "096416c0",
+      "at": [
+        "trinity-episcopal:beliefs.outcomes[2].name"
+      ]
+    },
+    {
+      "t": "हम एक ही लोग होकर एक-दूसरे की परवाह करते हैं।",
+      "of": "fdbbbd43",
+      "at": [
+        "trinity-episcopal:beliefs.outcomes[2].text"
+      ]
+    },
+    {
+      "t": "हमें क्या करने के लिए बुलाया गया है?",
+      "of": "b28c459b",
+      "at": [
+        "trinity-episcopal:beliefs.outcomes[3].name"
+      ]
+    },
+    {
+      "t": "परमेश्वर के सेवकों के रूप में, हमारा उद्देश्य है न्याय की खोज करना, दया करना और नम्रता से चलना।",
+      "of": "56311002",
+      "at": [
+        "trinity-episcopal:beliefs.outcomes[3].text"
+      ]
+    },
+    {
+      "t": "आध्यात्मिकता का पोषण (Nurturing Spirituality)।",
+      "of": "3bd68070",
+      "at": [
+        "trinity-episcopal:beliefs.note.strong"
+      ]
+    },
+    {
+      "t": "तीन मुख्य मूल्यों में से एक (बाक़ी दो: विद्वान तैयार करना और विविधता को अपनाना): “हम एपिस्कोपल चर्च के प्रिय संस्कारों का पालन करते हैं, जिनमें तर्क, खुलेपन और स्वीकृति की उसकी परंपरा भी शामिल है।”",
+      "of": "8ef996e3",
+      "at": [
+        "trinity-episcopal:beliefs.note.text"
+      ]
+    },
+    {
+      "t": "“Trinity Episcopal School की स्थापना यीशु की शिक्षाओं और उदाहरण पर, और एपिस्कोपल चर्च की समृद्ध शैक्षिक परंपरा पर हुई थी।”",
+      "of": "3a93d74a",
+      "at": [
+        "trinity-episcopal:beliefs.note.muted"
+      ]
+    },
+    {
+      "t": "किसी भी धर्म के परिवार",
+      "of": "e6c25754",
+      "at": [
+        "trinity-episcopal:families.groups[0].rows[0].label"
+      ]
+    },
+    {
+      "t": "स्कूल छात्रों की आध्यात्मिकता का पोषण करता है, “चाहे वे किसी विशेष धार्मिक परंपरा से आते हों या उनकी कोई धार्मिक पृष्ठभूमि न हो”।",
+      "of": "d7336d55",
+      "at": [
+        "trinity-episcopal:families.groups[0].rows[0].detail"
+      ]
+    },
+    {
+      "t": "धर्म-परिवर्तन कराना उद्देश्य नहीं",
+      "of": "24a960bc",
+      "at": [
+        "trinity-episcopal:families.groups[0].rows[1].label"
+      ]
+    },
+    {
+      "t": "“आत्मिक गठन (formation) खोज है, मत-आरोपण नहीं। हमारा मिशन धर्म-परिवर्तन कराना नहीं, बल्कि छात्रों के क्षितिज को विस्तार देना और उन्हें गहराई से सोचने, खुले दिल से स्वागत करने और नेकी से जीने का साहस देना है।”",
+      "of": "dcdaa5f9",
+      "at": [
+        "trinity-episcopal:families.groups[0].rows[1].detail"
+      ]
+    },
+    {
+      "t": "धर्म और प्रवेश",
+      "of": "76e353d2",
+      "at": [
+        "trinity-episcopal:families.groups[0].rows[2].label"
+      ]
+    },
+    {
+      "t": "2026–27 की School Profile के अनुसार, स्कूल “किसी भी नस्ल, रंग, धर्म, राष्ट्रीय और जातीय मूल के छात्रों को प्रवेश देता है”।",
+      "of": "3dc40dab",
+      "at": [
+        "trinity-episcopal:families.groups[0].rows[2].detail"
+      ]
+    },
+    {
+      "t": "आवेदन के चरण",
+      "of": "1a15c09d",
+      "at": [
+        "trinity-episcopal:families.groups[0].rows[3].label"
+      ]
+    },
+    {
+      "t": "$100 शुल्क के साथ ऑनलाइन आवेदन, एक आकलन, शिक्षकों की सिफ़ारिशें, कक्षा 1–8 की ट्रांसक्रिप्ट (अंक-विवरण), एक विज़िट और उसके बाद एक बैठक (follow-up conference)। आस्था से जुड़ा कोई चरण सूचीबद्ध नहीं है।",
+      "of": "8baf7553",
+      "at": [
+        "trinity-episcopal:families.groups[0].rows[3].detail"
+      ]
+    },
+    {
+      "t": "आवेदन में आस्था के प्रश्न",
+      "of": "96117082",
+      "at": [
+        "trinity-episcopal:families.groups[0].rows[4].label"
+      ]
+    },
+    {
+      "t": "ऑनलाइन आवेदन एक लॉगिन के पीछे है। सार्वजनिक पेजों में यह नहीं बताया गया है कि उसमें धर्म के बारे में पूछा जाता है या नहीं।",
+      "of": "a2973566",
+      "at": [
+        "trinity-episcopal:families.groups[0].rows[4].detail"
+      ]
+    },
+    {
+      "t": "वित्तीय सहायता",
+      "of": "d9077902",
+      "at": [
+        "trinity-episcopal:families.groups[0].rows[5].label"
+      ]
+    },
+    {
+      "t": "सहायता “प्रदर्शित ज़रूरत के आधार पर” दी जाती है, और आवेदन करने का “प्रवेश पर कोई असर नहीं पड़ता।” आस्था की कोई शर्त नहीं बताई गई है।",
+      "of": "bbee21f4",
+      "at": [
+        "trinity-episcopal:families.groups[0].rows[5].detail"
+      ]
+    },
+    {
+      "t": "Faith Studies",
+      "of": "d2063546",
+      "at": [
+        "trinity-episcopal:families.groups[1].rows[0].label"
+      ]
+    },
+    {
+      "t": "हर कक्षा में हर सप्ताह Faith Studies होती है।",
+      "of": "45b70a09",
+      "at": [
+        "trinity-episcopal:families.groups[1].rows[0].detail"
+      ]
+    },
+    {
+      "t": "चैपल",
+      "of": "2b5c68ee",
+      "at": [
+        "trinity-episcopal:families.groups[1].rows[1].label"
+      ]
+    },
+    {
+      "t": "शुक्रवार को K-8 चैपल के लिए “पूरा Trinity Episcopal School समुदाय इकट्ठा होता है”।",
+      "of": "2a739ebb",
+      "at": [
+        "trinity-episcopal:families.groups[1].rows[1].detail"
+      ]
+    },
+    {
+      "t": "छूट लेना (opt out)",
+      "of": "1f951b06",
+      "at": [
+        "trinity-episcopal:families.groups[1].rows[2].label"
+      ]
+    },
+    {
+      "t": "सार्वजनिक पेजों में यह नहीं बताया गया है कि कोई परिवार अपने बच्चे को चैपल या Faith Studies से छूट दिला सकता है या नहीं।",
+      "of": "5a430a81",
+      "at": [
+        "trinity-episcopal:families.groups[1].rows[2].detail"
+      ]
+    },
+    {
+      "t": "Honor Code (सम्मान संहिता)",
+      "of": "1ceee0f1",
+      "at": [
+        "trinity-episcopal:families.groups[1].rows[3].label"
+      ]
+    },
+    {
+      "t": "छात्र इसे Kindergarten से सीखते हैं। Middle School Pledge (प्रतिज्ञा) में लिखा है: “परमेश्वर की संतान के रूप में, मैं प्रतिज्ञा करता/करती हूँ कि मैंने इस काम में मदद देकर या लेकर, नक़ल (plagiarism) समेत, कोई बेईमानी नहीं की है। साथ ही, मुझे दूसरे छात्रों द्वारा इस प्रतिज्ञा के किसी उल्लंघन की जानकारी नहीं है।”",
+      "of": "52105445",
+      "at": [
+        "trinity-episcopal:families.groups[1].rows[3].detail"
+      ]
+    },
+    {
+      "t": "स्कूल के सार्वजनिक पेजों पर कोई पारिवारिक पुस्तिका (handbook), नामांकन अनुबंध या अभिभावक सहमति-पत्र नहीं है।",
+      "of": "19faaf0e",
+      "at": [
+        "trinity-episcopal:families.groups[1].rows[4].detail"
+      ]
+    },
+    {
+      "t": "स्टाफ़ के मूल्य",
+      "of": "467ea989",
+      "at": [
+        "trinity-episcopal:families.groups[2].rows[0].label"
+      ]
+    },
+    {
+      "t": "नौकरी के विज्ञापनों में “विद्वत्ता, विविधता और आध्यात्मिकता के हमारे तीन प्रमुख मूल्यों के प्रति प्रतिबद्धता” माँगी जाती है।",
+      "of": "a3cb2463",
+      "at": [
+        "trinity-episcopal:families.groups[2].rows[0].detail"
+      ]
+    },
+    {
+      "t": "स्टाफ़ की आस्था",
+      "of": "a4853f1d",
+      "at": [
+        "trinity-episcopal:families.groups[2].rows[1].label"
+      ]
+    },
+    {
+      "t": "सार्वजनिक पेजों में यह नहीं बताया गया है कि स्टाफ़ का एक ही आस्था को मानना ज़रूरी है या नहीं।",
+      "of": "2ed41ff6",
+      "at": [
+        "trinity-episcopal:families.groups[2].rows[1].detail"
+      ]
+    },
+    {
+      "t": "सार्वजनिक पेजों में यह नहीं बताया गया है कि न्यासियों (trustees) का एक ही आस्था को मानना ज़रूरी है या नहीं, या उन्हें कैसे चुना जाता है। एक न्यासी पादरी-वर्ग (clergy) के सदस्य हैं।",
+      "of": "f4f0c05b",
+      "at": [
+        "trinity-episcopal:families.groups[2].rows[2].detail"
+      ]
+    },
+    {
+      "t": "धार्मिक संबद्धता।",
+      "of": "80d582e8",
+      "at": [
+        "trinity-episcopal:families.note.strong"
+      ]
+    },
+    {
+      "t": "2026–27 की School Profile में 75% ईसाई दर्ज हैं, जिनमें 14% एपिस्कोपेलियन (Episcopalian) हैं, और 4% का कोई धर्म नहीं।",
+      "of": "5be44061",
+      "at": [
+        "trinity-episcopal:families.note.text"
+      ]
+    },
+    {
+      "t": "16% के आगे दर्ज है कि जानकारी नहीं दी गई।",
+      "of": "51ff82d2",
+      "at": [
+        "trinity-episcopal:families.note.muted"
+      ]
+    },
+    {
+      "t": "Kindergarten से कक्षा 7 तक हर कक्षा किसी नामित सामुदायिक साझेदार के साथ काम करती है, कुल 10, और कक्षा 8 का अंत Washington, D.C. की एक पैरवी यात्रा से होता है।",
+      "of": "9b3b5b4b",
+      "at": [
+        "trinity-episcopal:service.headline"
+      ]
+    },
+    {
+      "t": "Nourish Up",
+      "of": "cf566818",
+      "at": [
+        "trinity-episcopal:service.entries[0].title",
+        "trinity-episcopal:service.entries[1].title"
+      ]
+    },
+    {
+      "t": "Kindergarten के छात्र Meals on Wheels कार्यक्रम के ज़रिए हर सप्ताह भोजन पहुँचाते हैं।",
+      "of": "f6c604cf",
+      "at": [
+        "trinity-episcopal:service.entries[0].text"
+      ]
+    },
+    {
+      "t": "पहली कक्षा के छात्र First Presbyterian Church में Nourish Up Food Pantry (खाद्य भंडार) में सामान भरने में मदद करते हैं, और नवंबर में स्कूल के खाद्य-संग्रह अभियान (food drive) की अगुवाई करते हैं।",
+      "of": "e5254991",
+      "at": [
+        "trinity-episcopal:service.entries[1].text"
+      ]
+    },
+    {
+      "t": "InReach",
+      "of": "8becb1c5",
+      "at": [
+        "trinity-episcopal:service.entries[2].title"
+      ]
+    },
+    {
+      "t": "दूसरी कक्षा के छात्र एक self-advocacy (अपनी बात ख़ुद रखने की) कक्षा में दिव्यांग वयस्कों से दोस्ती करते हैं। InReach के मेहमान महीने में एक बार Trinity आते हैं।",
+      "of": "731c8907",
+      "at": [
+        "trinity-episcopal:service.entries[2].text"
+      ]
+    },
+    {
+      "t": "Roof Above",
+      "of": "9ee94822",
+      "at": [
+        "trinity-episcopal:service.entries[3].title"
+      ]
+    },
+    {
+      "t": "हर महीने तीसरी कक्षा के छात्र “एक मील पैदल चलकर Urban Ministry Center जाते हैं, जहाँ वे Charlotte में हमारे बेघर पड़ोसियों के साथ काम करते हैं।”",
+      "of": "25537e65",
+      "at": [
+        "trinity-episcopal:service.entries[3].text"
+      ]
+    },
+    {
+      "t": "Children of the World Learning Center",
+      "of": "f6302a83",
+      "at": [
+        "trinity-episcopal:service.entries[4].title"
+      ]
+    },
+    {
+      "t": "चौथी कक्षा के छात्र सीखते हैं कि प्रीस्कूल के बच्चे कैसे बढ़ते हैं और द्विभाषी शिक्षा कैसे काम करती है।",
+      "of": "193b8fa1",
+      "at": [
+        "trinity-episcopal:service.entries[4].text"
+      ]
+    },
+    {
+      "t": "Galilee Ministries of East Charlotte",
+      "of": "14dd2b13",
+      "at": [
+        "trinity-episcopal:service.entries[5].title"
+      ]
+    },
+    {
+      "t": "यह East Charlotte में शरणार्थियों, आप्रवासियों, प्रवासियों और पड़ोसियों की सेवा करता है। स्कूल इसे “Episcopal Diocese of North Carolina का एक विशेष मिशन” कहता है।",
+      "of": "b358aac3",
+      "at": [
+        "trinity-episcopal:service.entries[5].text"
+      ]
+    },
+    {
+      "t": "अपने पड़ोसियों को भोजन देना (Feeding Our Neighbors)",
+      "of": "f03b5766",
+      "at": [
+        "trinity-episcopal:service.entries[6].title"
+      ]
+    },
+    {
+      "t": "साझेदार: 8th Street Friendship Garden, Charlotte Community ToolBank और Nourish Up।",
+      "of": "a8638403",
+      "at": [
+        "trinity-episcopal:service.entries[6].text"
+      ]
+    },
+    {
+      "t": "अपने पड़ोसियों को समझना (Understanding Our Neighbors)",
+      "of": "f52bdd10",
+      "at": [
+        "trinity-episcopal:service.entries[7].title"
+      ]
+    },
+    {
+      "t": "साझेदार: Crisis Assistance Ministry, Hope Haven और First Ward Child Development Center।",
+      "of": "ad12a167",
+      "at": [
+        "trinity-episcopal:service.entries[7].text"
+      ]
+    },
+    {
+      "t": "पैरवी और सामाजिक कार्य (Advocacy and Social Action)",
+      "of": "c97c1779",
+      "at": [
+        "trinity-episcopal:service.entries[8].title"
+      ]
+    },
+    {
+      "t": "पैरवी के काम का एक साल, “जिसका समापन Washington, DC की एक अंतिम (capstone) पैरवी यात्रा से होता है।”",
+      "of": "e2db1bd7",
+      "at": [
+        "trinity-episcopal:service.entries[8].text"
+      ]
+    },
+    {
+      "t": "यह यात्रा वसंत में होती है।",
+      "of": "4609313e",
+      "at": [
+        "trinity-episcopal:service.entries[8].muted"
+      ]
+    },
+    {
+      "t": "सेवा, एक बुलाहट के रूप में।",
+      "of": "c3246253",
+      "at": [
+        "trinity-episcopal:service.note.strong"
+      ]
+    },
+    {
+      "t": "“परमेश्वर की संतान के रूप में हमारी ज़िम्मेदारी, दूसरों तक पहुँचने और उनकी सेवा करने की हमारी प्रतिबद्धता को पुष्ट करती है।”",
+      "of": "c9727471",
+      "at": [
+        "trinity-episcopal:service.note.text"
+      ]
+    },
+    {
+      "t": "स्कूल सेवा-घंटों की कोई अनिवार्यता प्रकाशित नहीं करता।",
+      "of": "9095b79d",
+      "at": [
+        "trinity-episcopal:service.note.muted"
+      ]
+    },
+    {
+      "t": "Trinity के तीन चैपलिन और उसके चैपल संगीत सहायक, हर एक के साथ वह ईमेल जो स्कूल की डायरेक्टरी में दिया गया है।",
+      "of": "6bc38ff3",
+      "at": [
+        "trinity-episcopal:staff.headline"
+      ]
+    },
+    {
+      "t": "प्रमुख चैपलिन (Head Chaplain)",
+      "of": "e4ab9ab3",
+      "at": [
+        "trinity-episcopal:staff.people[0].role"
+      ]
+    },
+    {
+      "t": "Middle School और संगीत चैपलिन",
+      "of": "dd442490",
+      "at": [
+        "trinity-episcopal:staff.people[1].role"
+      ]
+    },
+    {
+      "t": "Lower School चैपलिन और सामुदायिक जीवन के डीन (Dean of Community Life)",
+      "of": "5c9dc5e5",
+      "at": [
+        "trinity-episcopal:staff.people[2].role"
+      ]
+    },
+    {
+      "t": "Lower School चैपल संगीत सहायक और कक्षा 4 के शिक्षण सहायक",
+      "of": "dbd81b31",
+      "at": [
+        "trinity-episcopal:staff.people[3].role"
+      ]
+    },
+    {
+      "t": "वरिष्ठ नेतृत्व टीम में।",
+      "of": "c05b7164",
+      "at": [
+        "trinity-episcopal:staff.note.strong"
+      ]
+    },
+    {
+      "t": "प्रमुख चैपलिन स्कूल के वरिष्ठ नेतृत्वकर्ताओं में से एक हैं।",
+      "of": "34c188f2",
+      "at": [
+        "trinity-episcopal:staff.note.muted"
+      ]
+    },
+    {
+      "t": "स्कूल अभिभावकों के लिए कोई बाइबल अध्ययन या प्रार्थना समूह प्रकाशित नहीं करता। उसके पेजों पर आस्था से जुड़े ये अवसर हैं, जिनमें परिवार शामिल होते हैं।",
+      "of": "08c2aedb",
+      "at": [
+        "trinity-episcopal:parents.headline"
+      ]
+    },
+    {
+      "t": "बिशप के साथ कॉफ़ी",
+      "of": "bb764661",
+      "at": [
+        "trinity-episcopal:parents.entries[0].title"
+      ]
+    },
+    {
+      "t": "2026–27 के कैलेंडर में 30 अक्टूबर को “Parent Coffee with Bishop Sam Rodman” (अभिभावकों की बिशप Sam Rodman के साथ कॉफ़ी) सूचीबद्ध थी, उसी सुबह प्रभु-भोज वाले सर्व संत दिवस (All Saints’ Day) चैपल के बाद।",
+      "of": "a5c28fc6",
+      "at": [
+        "trinity-episcopal:parents.entries[0].text"
+      ]
+    },
+    {
+      "t": "Grandfriends’ Day चैपल",
+      "of": "1b4e84f6",
+      "at": [
+        "trinity-episcopal:parents.entries[1].title"
+      ]
+    },
+    {
+      "t": "Grandfriends (दादा-दादी/नाना-नानी और बड़े मित्र) “हर मई” आते हैं। 2026–27 के कैलेंडर में 7 मई 2027 को सुबह 10:30 a.m. पर जिम में Grandfriends’ Day के लिए एक K-8 चैपल है।",
+      "of": "d30a2a60",
+      "at": [
+        "trinity-episcopal:parents.entries[1].text"
+      ]
+    },
+    {
+      "t": "पहली कक्षा के छात्रों के साथ सेवा",
+      "of": "4fed2feb",
+      "at": [
+        "trinity-episcopal:parents.entries[2].title"
+      ]
+    },
+    {
+      "t": "पहली कक्षा के छात्रों “और उनके अभिभावकों को उन पड़ोसियों तक राशन पहुँचाने का अवसर मिलेगा, जो उम्र या बीमारी के कारण भोजन नहीं जुटा पाते।”",
+      "of": "11e2f308",
+      "at": [
+        "trinity-episcopal:parents.entries[2].text"
+      ]
+    },
+    {
+      "t": "सेवा-साझेदारों तक गाड़ी से पहुँचाना",
+      "of": "5705a185",
+      "at": [
+        "trinity-episcopal:parents.entries[3].title"
+      ]
+    },
+    {
+      "t": "अभिभावक स्वयंसेवा करते हैं, “जिसमें छात्रों को गाड़ी से उनके service-learning साझेदारों तक पहुँचाना भी शामिल है।”",
+      "of": "60a988bf",
+      "at": [
+        "trinity-episcopal:parents.entries[3].text"
+      ]
+    },
+    {
+      "t": "स्कूल के दौरे पर या बाद की बैठक (follow-up conference) में पूछने के लिए प्रश्न, उन बातों से जिनका उत्तर स्कूल के सार्वजनिक पेज नहीं देते।",
+      "of": "cadbf999",
+      "at": [
+        "trinity-episcopal:ask.headline"
+      ]
+    },
+    {
+      "t": "क्या हर छात्र के लिए चैपल अनिवार्य है? क्या कोई परिवार अपने बच्चे को चैपल या Faith Studies से छूट दिला सकता है?",
+      "of": "2fb69d97",
+      "at": [
+        "trinity-episcopal:ask.questions[0]"
+      ]
+    },
+    {
+      "t": "क्या ऑनलाइन आवेदन में या बाद की बैठक में हमारी आस्था या हमारे चर्च के बारे में पूछा जाता है?",
+      "of": "b65cc9d6",
+      "at": [
+        "trinity-episcopal:ask.questions[1]"
+      ]
+    },
+    {
+      "t": "हर कक्षा में Faith Studies कौन पढ़ाता है, और हर सप्ताह इसकी कक्षा कितनी देर चलती है?",
+      "of": "5b2554f4",
+      "at": [
+        "trinity-episcopal:ask.questions[2]"
+      ]
+    },
+    {
+      "t": "कक्षा 6, 7 और 8 में Hebrew Scriptures, Christian Narratives और World Religions में क्या पढ़ाया जाता है?",
+      "of": "ca33e0fb",
+      "at": [
+        "trinity-episcopal:ask.questions[3]"
+      ]
+    },
+    {
+      "t": "स्कूल में प्रभु-भोज (Eucharist) कितनी बार मनाया जाता है, और इसे कौन ग्रहण कर सकता है?",
+      "of": "fe246a4d",
+      "at": [
+        "trinity-episcopal:ask.questions[4]"
+      ]
+    },
+    {
+      "t": "क्या शुक्रवार के चैपल में अभिभावकों का स्वागत है?",
+      "of": "91518398",
+      "at": [
+        "trinity-episcopal:ask.questions[5]"
+      ]
+    },
+    {
+      "t": "कक्षा 6 के Camp Kanuga रिट्रीट में क्या होता है? क्या कक्षा 6 का हर छात्र जाता है, और क्या यह ट्यूशन में शामिल है?",
+      "of": "ec22a45d",
+      "at": [
+        "trinity-episcopal:ask.questions[6]"
+      ]
+    },
+    {
+      "t": "क्या Koinonia रिट्रीट पूरे Middle School के लिए है? क्या Koinonia समूह प्रार्थना करते हैं या आस्था पर बात करते हैं?",
+      "of": "543a412e",
+      "at": [
+        "trinity-episcopal:ask.questions[7]"
+      ]
+    },
+    {
+      "t": "क्या Trinity किसी पल्ली (parish) या किसी एपिस्कोपल धर्मप्रांत (diocese) से जुड़ा है, उदाहरण के लिए अपने बोर्ड के ज़रिए?",
+      "of": "f15cd3cf",
+      "at": [
+        "trinity-episcopal:ask.questions[8]"
+      ]
+    },
+    {
+      "t": "Spirituality Award किस बात के लिए दिया जाता है?",
+      "of": "efc396c4",
+      "at": [
+        "trinity-episcopal:ask.questions[9]"
+      ]
+    },
+    {
+      "t": "Spirituality and Chapel Music क्लब क्या है, और कौन इसमें शामिल हो सकता है?",
+      "of": "878322a2",
+      "at": [
+        "trinity-episcopal:ask.questions[10]"
+      ]
+    },
+    {
+      "t": "क्या अभिभावकों के लिए कोई प्रार्थना समूह, बाइबल अध्ययन या आस्था से जुड़ा कोई और कार्यक्रम है?",
+      "of": "af8da15d",
+      "at": [
+        "trinity-episcopal:ask.questions[11]"
+      ]
+    },
+    {
+      "t": "आपके प्रिंट करने योग्य कैलेंडर में 25 मार्च 2027 को पुण्य गुरुवार (Maundy Thursday) का चैपल सूचीबद्ध है, पर ऑनलाइन कैलेंडर में नहीं। क्या यह होगा?",
+      "of": "5c548e5e",
+      "at": [
+        "trinity-episcopal:ask.questions[12]"
+      ]
+    },
+    {
+      "t": "30 नवंबर 2026",
+      "of": "890a5dc0",
+      "at": [
+        "trinity-episcopal:ask.asOf"
       ]
     }
   ]

@@ -7,7 +7,7 @@
 Every level and category of school data this app presents, derived from the code that
 defines it. This is the answer to "what do we hold on a school, and where does it live?"
 
-**13 schools × 14 research areas**, 593 ingested research documents.
+**13 schools × 14 research areas**, 595 ingested research documents.
 
 This file is **generated**. Adding a research area, a card, or a Compare row updates it
 on the next `npm run schema`; `npm run check:schema` fails the build if it has drifted,
@@ -61,7 +61,7 @@ exists yet and **the section does not render at all** for that school.
 | Course Offerings | `course-offerings` | 2 | 2 | 2 | 2 | 2 | 2 | 1 | 4 | 2 | 1 | 3 | 3 | 2 |
 | Global Exposure | `international-travel` | 2 | — | — | 2 | 2 | 2 | — | — | 2 | — | — | 5 | — |
 | Learning Support & Student Services | `learning-support` | 2 | — | 2 | — | 2 | — | — | — | 2 | — | 1 | — | — |
-| Faith & Spiritual Life | `faith-spiritual-life` | — | 2 | 2 | 2 | — | — | — | 2 | — | — | 2 | — | — |
+| Faith & Spiritual Life | `faith-spiritual-life` | — | 2 | 2 | 2 | — | — | — | 2 | — | — | 2 | — | 2 |
 | Student Clubs | `student-clubs` | 11 | 2 | 2 | 10 | 12 | 9 | 3 | 6 | 11 | 2 | 1 | 9 | 4 |
 | The Arts | `the-arts` | 9 | 2 | 1 | 9 | 9 | 7 | 2 | 8 | 7 | 1 | 3 | 7 | 2 |
 | Sports | `sports` | 19 | 6 | 6 | 20 | 20 | 20 | 2 | 19 | 21 | 5 | 6 | 22 | 2 |
@@ -111,7 +111,7 @@ research dossier folds in behind a structured card.
 
 | Card key | Label | Schools | Distinct subtopic phrasings |
 |---|---|--:|--:|
-| `redesign-research` | Faith & Spiritual Life Research (2026) | 5/13 | 2 |
+| `redesign-research` | Faith & Spiritual Life Research (2026) | 6/13 | 2 |
 
 ### Student Clubs `student-clubs`
 
@@ -1170,7 +1170,7 @@ spoke in chapel is "an Upper School student leader". `staff.people[].email` come
 only from the school's own directory. Trip prices and exact travel dates stay out
 (season and year only), and a dated or third-hand document is a lead, never a fact.
 
-**Schools with data:** 5/13 — absent: `cannon`, `charlotte-country-day`, `charlotte-latin`, `charlotte-prep`, `davidson-day`, `gaston-day`, `providence-day`, `trinity-episcopal`
+**Schools with data:** 6/13 — absent: `cannon`, `charlotte-country-day`, `charlotte-latin`, `charlotte-prep`, `davidson-day`, `gaston-day`, `providence-day`
 
 <details><summary>Types defined in <code>faithLife.ts</code> (20)</summary>
 
@@ -1873,7 +1873,7 @@ sparser in the college-facing areas and no thinner anywhere else.
 | high-school-placement | `placement`, `destinations`, `verdict` | 3/4 |
 | international-travel | — | 0/9 |
 | learning-support | — | 0/6 |
-| faith-spiritual-life | — | 0/11 |
+| faith-spiritual-life | `chapel`, `classes`, `retreats`, `groups`, `beliefs`, `families`, `service`, `staff`, `parents`, `ask` | 10/11 |
 
 Read from `trinity-episcopal`'s own data files, so it tracks the real page rather than a
 plan. An area at 0 is not necessarily a failure — College Support is 0 by design.

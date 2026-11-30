@@ -104,7 +104,8 @@
       "text": "Lower School chapel",
       "of": "00c05305",
       "at": [
-        "charlotte-christian:chapel.entries[0].title"
+        "charlotte-christian:chapel.entries[0].title",
+        "trinity-episcopal:chapel.entries[2].title"
       ],
       "t": "Lower School చాపెల్"
     },
@@ -128,7 +129,8 @@
       "text": "Middle School chapel",
       "of": "16378e57",
       "at": [
-        "charlotte-christian:chapel.entries[1].title"
+        "charlotte-christian:chapel.entries[1].title",
+        "trinity-episcopal:chapel.entries[1].title"
       ],
       "t": "Middle School చాపెల్"
     },
@@ -283,7 +285,8 @@
       "of": "0921a0ca",
       "at": [
         "charlotte-christian:classes.groups[0].name",
-        "covenant-day:classes.groups[0].name"
+        "covenant-day:classes.groups[0].name",
+        "trinity-episcopal:classes.groups[0].name"
       ],
       "t": "Lower School"
     },
@@ -409,7 +412,8 @@
         "charlotte-christian:classes.groups[1].name",
         "covenant-day:classes.groups[1].name",
         "carmel-christian:classes.groups[1].name",
-        "hickory-grove-christian:classes.groups[1].name"
+        "hickory-grove-christian:classes.groups[1].name",
+        "trinity-episcopal:classes.groups[1].name"
       ],
       "t": "Middle School"
     },
@@ -557,7 +561,8 @@
       "text": "World Religions",
       "of": "a0cf6333",
       "at": [
-        "charlotte-christian:classes.groups[2].rows[3].label"
+        "charlotte-christian:classes.groups[2].rows[3].label",
+        "trinity-episcopal:classes.groups[1].rows[2].label"
       ],
       "t": "World Religions"
     },
@@ -961,7 +966,8 @@
         "charlotte-catholic:families.headline",
         "covenant-day:families.headline",
         "carmel-christian:families.headline",
-        "hickory-grove-christian:families.headline"
+        "hickory-grove-christian:families.headline",
+        "trinity-episcopal:families.headline"
       ],
       "t": "మీరు దరఖాస్తు చేసేటప్పుడు, చేరిన తర్వాత విశ్వాసం గురించి పాఠశాల పబ్లిక్ పేజీలు ఏం చెబుతాయి, ఏం చెప్పకుండా వదిలేస్తాయి."
     },
@@ -973,7 +979,8 @@
         "charlotte-catholic:families.groups[0].name",
         "covenant-day:families.groups[0].name",
         "carmel-christian:families.groups[0].name",
-        "hickory-grove-christian:families.groups[0].name"
+        "hickory-grove-christian:families.groups[0].name",
+        "trinity-episcopal:families.groups[0].name"
       ],
       "t": "దరఖాస్తు చేసేటప్పుడు"
     },
@@ -2626,7 +2633,8 @@
       "at": [
         "charlotte-catholic:families.groups[1].name",
         "covenant-day:families.groups[1].name",
-        "carmel-christian:families.groups[1].name"
+        "carmel-christian:families.groups[1].name",
+        "trinity-episcopal:families.groups[1].name"
       ],
       "t": "మీరు చేరిన తర్వాత"
     },
@@ -4189,7 +4197,8 @@
       "text": "A family agreement",
       "of": "c0c10560",
       "at": [
-        "covenant-day:families.groups[1].rows[3].label"
+        "covenant-day:families.groups[1].rows[3].label",
+        "trinity-episcopal:families.groups[1].rows[4].label"
       ],
       "t": "కుటుంబ ఒప్పందం"
     },
@@ -4205,7 +4214,8 @@
       "text": "For staff and trustees",
       "of": "6e6ff958",
       "at": [
-        "covenant-day:families.groups[2].name"
+        "covenant-day:families.groups[2].name",
+        "trinity-episcopal:families.groups[2].name"
       ],
       "t": "సిబ్బంది, ధర్మకర్తల కోసం"
     },
@@ -4229,7 +4239,8 @@
       "text": "Trustees",
       "of": "24f7a214",
       "at": [
-        "covenant-day:families.groups[2].rows[1].label"
+        "covenant-day:families.groups[2].rows[1].label",
+        "trinity-episcopal:families.groups[2].rows[2].label"
       ],
       "t": "ధర్మకర్తలు"
     },
@@ -7488,6 +7499,1255 @@
         "hickory-grove-christian:ask.questions[11]"
       ],
       "t": "చేరే ముందు మేము Parent-Student Handbook చదవవచ్చా?"
+    },
+    {
+      "text": "Trinity Episcopal School says it “welcomes all to our community.” Every grade has Faith Studies each week, and the whole school meets for chapel on Fridays.",
+      "of": "ce235366",
+      "at": [
+        "trinity-episcopal:lead.strong"
+      ],
+      "t": "Trinity Episcopal School మాటల్లో, అది “మా సమాజంలోకి అందరినీ స్వాగతిస్తుంది.” ప్రతి తరగతికీ ప్రతి వారం Faith Studies ఉంటుంది, శుక్రవారాల్లో పాఠశాల మొత్తం చాపెల్ కోసం సమావేశమవుతుంది."
+    },
+    {
+      "text": "Its roots are “in the Episcopal Church”. The school says “Our mission is not to convert” and publishes no statement of faith.",
+      "of": "5bf89382",
+      "at": [
+        "trinity-episcopal:lead.muted"
+      ],
+      "t": "దాని మూలాలు ఉన్నది “ఎపిస్కోపల్ చర్చిలో”. “మా లక్ష్యం మతం మార్చడం కాదు” అని పాఠశాల చెబుతుంది, ఎలాంటి విశ్వాస ప్రకటననూ ప్రచురించదు."
+    },
+    {
+      "text": "Faith Studies in every grade",
+      "of": "ddf8b8a1",
+      "at": [
+        "trinity-episcopal:stats[0].label"
+      ],
+      "t": "ప్రతి తరగతిలో Faith Studies"
+    },
+    {
+      "text": "taught in class each week",
+      "of": "edf40f62",
+      "at": [
+        "trinity-episcopal:stats[0].note"
+      ],
+      "t": "ప్రతి వారం తరగతిలో బోధిస్తారు"
+    },
+    {
+      "text": "school chaplains",
+      "of": "e1490102",
+      "at": [
+        "trinity-episcopal:stats[1].label"
+      ],
+      "t": "పాఠశాల చాప్లిన్లు"
+    },
+    {
+      "text": "a head chaplain and one for each division",
+      "of": "a14ed6ca",
+      "at": [
+        "trinity-episcopal:stats[1].note"
+      ],
+      "t": "ఒక ప్రధాన చాప్లిన్, ప్రతి విభాగానికి ఒకరు"
+    },
+    {
+      "text": "worship times a week in Middle School",
+      "of": "9a726dd8",
+      "at": [
+        "trinity-episcopal:stats[2].label"
+      ],
+      "t": "Middle Schoolలో వారానికి ఆరాధన జరిగే సార్లు"
+    },
+    {
+      "text": "Monday, Wednesday and Friday",
+      "of": "5f81d3c9",
+      "at": [
+        "trinity-episcopal:stats[2].note"
+      ],
+      "t": "సోమవారం, బుధవారం, శుక్రవారం"
+    },
+    {
+      "text": "service-learning partners",
+      "of": "a371977c",
+      "at": [
+        "trinity-episcopal:stats[3].label"
+      ],
+      "t": "service-learning భాగస్వాములు"
+    },
+    {
+      "text": "with a partner for each grade from K to 7",
+      "of": "cbd031dc",
+      "at": [
+        "trinity-episcopal:stats[3].note"
+      ],
+      "t": "K నుంచి 7 వరకు ప్రతి తరగతికి ఒక భాగస్వామి"
+    },
+    {
+      "text": "The whole school meets for chapel on Fridays. Each division also has its own chapel, and the week starts with Greet the Week on Mondays.",
+      "of": "60b876eb",
+      "at": [
+        "trinity-episcopal:chapel.headline"
+      ],
+      "t": "శుక్రవారాల్లో పాఠశాల మొత్తం చాపెల్ కోసం సమావేశమవుతుంది. ప్రతి విభాగానికి సొంత చాపెల్ కూడా ఉంది, సోమవారాల్లో Greet the Weekతో వారం మొదలవుతుంది."
+    },
+    {
+      "text": "K-8 Chapel",
+      "of": "368dd96e",
+      "at": [
+        "trinity-episcopal:chapel.entries[0].title"
+      ],
+      "t": "K-8 చాపెల్"
+    },
+    {
+      "text": "“The entire Trinity Episcopal School community gathers in the Gym every Friday for K-8 Chapel”. It has music, Scripture and a message from the chaplains, staff or visiting clergy “from the Episcopal Church and other faiths.”",
+      "of": "93693892",
+      "at": [
+        "trinity-episcopal:chapel.entries[0].text"
+      ],
+      "t": "“ప్రతి శుక్రవారం K-8 చాపెల్ కోసం Trinity Episcopal School సమాజం మొత్తం Gymలో సమావేశమవుతుంది”. ఇందులో సంగీతం, లేఖన పఠనం, ఒక సందేశం ఉంటాయి. సందేశం ఇచ్చేది చాప్లిన్లు, సిబ్బంది లేదా అతిథి మతగురువులు; అతిథులు వచ్చేది “ఎపిస్కోపల్ చర్చి నుంచి, ఇతర విశ్వాసాల నుంచి.”"
+    },
+    {
+      "text": "Most weeks on the 2026–27 calendar, it runs from 8:05 to 8:45 a.m.",
+      "of": "a9dfa645",
+      "at": [
+        "trinity-episcopal:chapel.entries[0].muted"
+      ],
+      "t": "2026–27 క్యాలెండర్‌లో చాలా వారాల్లో ఇది ఉదయం 8:05 నుంచి 8:45 వరకు జరుగుతుంది."
+    },
+    {
+      "text": "Middle schoolers have chapel every Wednesday, 8:05 to 8:30 a.m., in the CCA (the Center for Community and the Arts). With Greet the Week and K-8 Chapel, they worship “three times a week”.",
+      "of": "b10ba0cf",
+      "at": [
+        "trinity-episcopal:chapel.entries[1].text"
+      ],
+      "t": "Middle School విద్యార్థులకు ప్రతి బుధవారం ఉదయం 8:05 నుంచి 8:30 వరకు CCA (the Center for Community and the Arts)లో చాపెల్ ఉంటుంది. Greet the Week, K-8 చాపెల్‌తో కలిపి వారు ఆరాధించేది “వారానికి మూడు సార్లు”."
+    },
+    {
+      "text": "Lower School students also have chapel “biweekly”. On the 2026–27 calendar, grades K–2 meet on Tuesdays and grades 3–5 on Thursdays, 8:05 to 8:30 a.m.",
+      "of": "6b0f3c7c",
+      "at": [
+        "trinity-episcopal:chapel.entries[2].text"
+      ],
+      "t": "Lower School విద్యార్థులకూ చాపెల్ ఉంటుంది, అది “రెండు వారాలకొకసారి”. 2026–27 క్యాలెండర్‌లో K–2 తరగతులు మంగళవారాల్లో, 3–5 తరగతులు గురువారాల్లో ఉదయం 8:05 నుంచి 8:30 వరకు కలుస్తాయి."
+    },
+    {
+      "text": "Greet the Week",
+      "of": "12540bb7",
+      "at": [
+        "trinity-episcopal:chapel.entries[3].title"
+      ],
+      "t": "Greet the Week"
+    },
+    {
+      "text": "On Monday mornings “the school gathers as a community to begin the week with songs, Bible verses, the Lord’s Prayer and announcements.”",
+      "of": "59e1df04",
+      "at": [
+        "trinity-episcopal:chapel.entries[3].text"
+      ],
+      "t": "సోమవారం ఉదయాల్లో “పాఠశాల ఒక సమాజంగా సమావేశమై పాటలు, బైబిల్ వచనాలు, ప్రభువు ప్రార్థన, ప్రకటనలతో వారాన్ని ప్రారంభిస్తుంది.”"
+    },
+    {
+      "text": "The 2026–27 calendar places it in the Courtyard, 8:05 to 8:30 a.m.",
+      "of": "fa083a5f",
+      "at": [
+        "trinity-episcopal:chapel.entries[3].muted"
+      ],
+      "t": "2026–27 క్యాలెండర్ ప్రకారం ఇది Courtyard (ప్రాంగణం)లో ఉదయం 8:05 నుంచి 8:30 వరకు జరుగుతుంది."
+    },
+    {
+      "text": "The church year and other faiths",
+      "of": "95746b10",
+      "at": [
+        "trinity-episcopal:chapel.entries[4].title"
+      ],
+      "t": "చర్చి సంవత్సరం, ఇతర విశ్వాసాలు"
+    },
+    {
+      "text": "Special chapels follow “the Episcopal Church's liturgical calendar”. The 2026–27 calendar has two K-8 chapels with Eucharist (Holy Communion), in September and on All Saints’ Day. Others include Advent, Lessons and Carols, Ash Wednesday, Palm Sunday and Easter.",
+      "of": "7d9b4dd5",
+      "at": [
+        "trinity-episcopal:chapel.entries[4].text"
+      ],
+      "t": "ప్రత్యేక చాపెల్‌లు అనుసరించేది “ఎపిస్కోపల్ చర్చి ఆరాధనా క్యాలెండర్‌ను”. 2026–27 క్యాలెండర్‌లో పరిశుద్ధ సహవాసం (Eucharist, Holy Communion) ఉండే రెండు K-8 చాపెల్‌లు ఉన్నాయి: ఒకటి సెప్టెంబర్‌లో, మరొకటి సర్వ పరిశుద్ధుల దినం (All Saints’ Day) నాడు. ఇతర ప్రత్యేక చాపెల్‌లలో ఆగమన కాలం (Advent), Lessons and Carols (బైబిల్ పాఠాలు, క్రిస్మస్ కీర్తనల ఆరాధన), విభూతి బుధవారం (Ash Wednesday), మట్టల ఆదివారం (Palm Sunday), ఈస్టర్ ఉన్నాయి."
+    },
+    {
+      "text": "Other chapels include Hispanic Heritage Month, Black History Month, the Jewish High Holy Days and Diwali.",
+      "of": "1e88302f",
+      "at": [
+        "trinity-episcopal:chapel.entries[4].muted"
+      ],
+      "t": "ఇతర చాపెల్‌లలో Hispanic Heritage Month, Black History Month, యూదుల ప్రధాన పవిత్ర దినాలు (Jewish High Holy Days), దీపావళి కోసం జరిగేవి ఉన్నాయి."
+    },
+    {
+      "text": "Students lead",
+      "of": "44821af5",
+      "at": [
+        "trinity-episcopal:chapel.entries[5].title"
+      ],
+      "t": "విద్యార్థులు నడిపిస్తారు"
+    },
+    {
+      "text": "“Students are active participants in Chapel, leading us in prayers, reading scripture, and music.” The school says students lead “grade-level and schoolwide services”.",
+      "of": "bcf01572",
+      "at": [
+        "trinity-episcopal:chapel.entries[5].text"
+      ],
+      "t": "“విద్యార్థులు చాపెల్‌లో చురుకుగా పాల్గొంటారు; ప్రార్థనల్లో, లేఖన పఠనంలో, సంగీతంలో మమ్మల్ని నడిపిస్తారు.” పాఠశాల ప్రకారం విద్యార్థులు నడిపించేవి “తరగతి స్థాయి ఆరాధనలు, పాఠశాల మొత్తం ఆరాధనలు”."
+    },
+    {
+      "text": "Prayer-book worship.",
+      "of": "857c75b8",
+      "at": [
+        "trinity-episcopal:chapel.note.strong"
+      ],
+      "t": "ప్రార్థనా పుస్తకం ఆధారంగా ఆరాధన."
+    },
+    {
+      "text": "In the Middle School, worship is guided by the “Book of Common Prayer” (the Episcopal prayer book) and the Revised Common Lectionary (a shared calendar of Bible readings).",
+      "of": "51b1b539",
+      "at": [
+        "trinity-episcopal:chapel.note.text"
+      ],
+      "t": "Middle Schoolలో ఆరాధనకు “Book of Common Prayer” (ఎపిస్కోపల్ చర్చి ప్రార్థనా పుస్తకం), Revised Common Lectionary (బైబిల్ పఠనాల ఉమ్మడి క్యాలెండర్) మార్గదర్శనం చేస్తాయి."
+    },
+    {
+      "text": "Guest preachers come from “a variety of religious traditions and expressions”.",
+      "of": "671531d7",
+      "at": [
+        "trinity-episcopal:chapel.note.muted"
+      ],
+      "t": "అతిథి ప్రసంగీకులు వచ్చేది “వివిధ మత సంప్రదాయాలు, వ్యక్తీకరణల నుంచి”."
+    },
+    {
+      "text": "Faith Studies is taught in every grade, every week. Lower School classes study Bible stories and other faiths, and each Middle School grade has its own course.",
+      "of": "cfd056a7",
+      "at": [
+        "trinity-episcopal:classes.headline"
+      ],
+      "t": "Faith Studiesను ప్రతి తరగతిలో, ప్రతి వారం బోధిస్తారు. Lower School తరగతులు బైబిల్ కథలను, ఇతర విశ్వాసాలను అధ్యయనం చేస్తాయి; Middle Schoolలో ప్రతి తరగతికి సొంత కోర్సు ఉంటుంది."
+    },
+    {
+      "text": "“All Trinity students in every grade receive instruction in Faith Studies in the classroom each week.”",
+      "of": "af97caf4",
+      "at": [
+        "trinity-episcopal:classes.intro.text"
+      ],
+      "t": "“ప్రతి తరగతిలోని Trinity విద్యార్థులందరూ ప్రతి వారం తరగతి గదిలో Faith Studies బోధన పొందుతారు.”"
+    },
+    {
+      "text": "It covers the Bible and world faiths, and also “practices, experiences, and relationships that develop and strengthen their faith in God.”",
+      "of": "31125ef7",
+      "at": [
+        "trinity-episcopal:classes.intro.muted"
+      ],
+      "t": "ఇది బైబిల్‌ను, ప్రపంచ విశ్వాసాలను బోధిస్తుంది. దానితో పాటు ఇందులో ఉన్నవి: “దేవునిపై వారి విశ్వాసాన్ని పెంచి బలపరిచే ఆచరణలు, అనుభవాలు, సంబంధాలు.”"
+    },
+    {
+      "text": "every grade, every week",
+      "of": "e0d1cae2",
+      "at": [
+        "trinity-episcopal:classes.groups[0].tally"
+      ],
+      "t": "ప్రతి తరగతి, ప్రతి వారం"
+    },
+    {
+      "text": "Kindergarten to Grade 5",
+      "of": "5a20ecbe",
+      "at": [
+        "trinity-episcopal:classes.groups[0].rows[0].label"
+      ],
+      "t": "Kindergarten నుంచి 5వ తరగతి వరకు"
+    },
+    {
+      "text": "Classes “hear and discuss the stories of the Bible”. Students connect them to their own stories and to “stories from other faith traditions.” There is also time to reflect on service learning and on diversity.",
+      "of": "9c029509",
+      "at": [
+        "trinity-episcopal:classes.groups[0].rows[0].detail"
+      ],
+      "t": "తరగతుల్లో విద్యార్థులు “బైబిల్ కథలను విని, వాటిపై చర్చిస్తారు”. వాటిని తమ సొంత కథలతో, అలాగే వీటితో అనుసంధానిస్తారు: “ఇతర విశ్వాస సంప్రదాయాల కథలు.” service learning (సేవ ద్వారా అభ్యసనం) గురించి, వైవిధ్యం గురించి ఆలోచించడానికి కూడా సమయం ఉంటుంది."
+    },
+    {
+      "text": "a course in each grade",
+      "of": "12702826",
+      "at": [
+        "trinity-episcopal:classes.groups[1].tally"
+      ],
+      "t": "ప్రతి తరగతిలో ఒక కోర్సు"
+    },
+    {
+      "text": "Hebrew Scriptures",
+      "of": "df4fefda",
+      "at": [
+        "trinity-episcopal:classes.groups[1].rows[0].label"
+      ],
+      "t": "Hebrew Scriptures"
+    },
+    {
+      "text": "The 6th-grade Faith Studies course. The school publishes its name only.",
+      "of": "c5e0b0b3",
+      "at": [
+        "trinity-episcopal:classes.groups[1].rows[0].detail"
+      ],
+      "t": "6వ తరగతి Faith Studies కోర్సు. పాఠశాల దాని పేరును మాత్రమే ప్రచురిస్తుంది."
+    },
+    {
+      "text": "Christian Narratives",
+      "of": "07462a63",
+      "at": [
+        "trinity-episcopal:classes.groups[1].rows[1].label"
+      ],
+      "t": "Christian Narratives"
+    },
+    {
+      "text": "The 7th-grade Faith Studies course. The school publishes its name only.",
+      "of": "ba717834",
+      "at": [
+        "trinity-episcopal:classes.groups[1].rows[1].detail"
+      ],
+      "t": "7వ తరగతి Faith Studies కోర్సు. పాఠశాల దాని పేరును మాత్రమే ప్రచురిస్తుంది."
+    },
+    {
+      "text": "The 8th-grade Faith Studies course. The school publishes its name only.",
+      "of": "fe122719",
+      "at": [
+        "trinity-episcopal:classes.groups[1].rows[2].detail"
+      ],
+      "t": "8వ తరగతి Faith Studies కోర్సు. పాఠశాల దాని పేరును మాత్రమే ప్రచురిస్తుంది."
+    },
+    {
+      "text": "Faith across subjects.",
+      "of": "305a88e1",
+      "at": [
+        "trinity-episcopal:classes.note.strong"
+      ],
+      "t": "అన్ని సబ్జెక్టుల్లో విశ్వాసం."
+    },
+    {
+      "text": "“The School’s chaplains work in concert with faculty to integrate faith coursework and service to the community into other subjects.”",
+      "of": "978a3748",
+      "at": [
+        "trinity-episcopal:classes.note.text"
+      ],
+      "t": "“విశ్వాస పాఠ్యాంశాలను, సమాజానికి సేవను ఇతర సబ్జెక్టుల్లో కలిపేందుకు పాఠశాల చాప్లిన్లు అధ్యాపకులతో కలిసి పనిచేస్తారు.”"
+    },
+    {
+      "text": "Two retreats are published: a 6th-grade retreat to Camp Kanuga and a one-day Middle School Koinonia retreat. The school does not say what happens on either.",
+      "of": "59aa4c4c",
+      "at": [
+        "trinity-episcopal:retreats.headline"
+      ],
+      "t": "రెండు రిట్రీట్‌లు ప్రచురితమయ్యాయి: Camp Kanugaకు 6వ తరగతి రిట్రీట్, ఒక రోజు Middle School Koinonia రిట్రీట్. వీటిలో దేనిలోనూ ఏం జరుగుతుందో పాఠశాల చెప్పదు."
+    },
+    {
+      "text": "6th grade: Camp Kanuga",
+      "of": "1aaf6b22",
+      "at": [
+        "trinity-episcopal:retreats.cells[0].title"
+      ],
+      "t": "6వ తరగతి: Camp Kanuga"
+    },
+    {
+      "text": "The school’s Beyond the Classroom page shows a “6th Grade retreat to Camp Kanuga in Hendersonville”.",
+      "of": "c389b826",
+      "at": [
+        "trinity-episcopal:retreats.cells[0].text"
+      ],
+      "t": "పాఠశాల Beyond the Classroom పేజీలో కనిపించేది “Hendersonvilleలోని Camp Kanugaకు 6వ తరగతి రిట్రీట్”."
+    },
+    {
+      "text": "Middle School: Koinonia retreat",
+      "of": "47668d53",
+      "at": [
+        "trinity-episcopal:retreats.cells[1].title"
+      ],
+      "t": "Middle School: Koinonia రిట్రీట్"
+    },
+    {
+      "text": "The 2026–27 calendar listed a one-day “Middle School Koinonia Community Builder Retreat” at Crowders Mountain in summer 2026.",
+      "of": "1c2ece67",
+      "at": [
+        "trinity-episcopal:retreats.cells[1].text"
+      ],
+      "t": "2026–27 క్యాలెండర్‌లో 2026 వేసవిలో Crowders Mountain వద్ద ఒక రోజు “Middle School Koinonia సమాజ నిర్మాణ రిట్రీట్” (Community Builder Retreat) జాబితా అయింది."
+    },
+    {
+      "text": "Not described.",
+      "of": "ebfa96a5",
+      "at": [
+        "trinity-episcopal:retreats.note.strong"
+      ],
+      "t": "వివరించలేదు."
+    },
+    {
+      "text": "The school’s pages do not say what the retreats include, whether every student goes, or whether they are part of tuition.",
+      "of": "d1e0d921",
+      "at": [
+        "trinity-episcopal:retreats.note.text"
+      ],
+      "t": "రిట్రీట్‌లలో ఏం ఉంటాయో, ప్రతి విద్యార్థి వెళ్తారా, అవి ట్యూషన్‌లో కలిసి ఉన్నాయా అనేది పాఠశాల పేజీలు చెప్పడం లేదు."
+    },
+    {
+      "text": "Students meet in groups led by adults: mixed-grade Tribes in grades 3–5 and Koinonia advisory groups in Middle School.",
+      "of": "92cc864c",
+      "at": [
+        "trinity-episcopal:groups.headline"
+      ],
+      "t": "విద్యార్థులు పెద్దలు నడిపించే బృందాల్లో కలుస్తారు: 3–5 తరగతుల్లో వేర్వేరు తరగతుల విద్యార్థులు కలిసి ఉండే Tribes, Middle Schoolలో Koinonia అడ్వైజరీ బృందాలు."
+    },
+    {
+      "text": "12 Tribes of Trinity",
+      "of": "25bfd4b3",
+      "at": [
+        "trinity-episcopal:groups.entries[0].title"
+      ],
+      "t": "12 Tribes of Trinity"
+    },
+    {
+      "text": "“Based on the Biblical 12 Tribes of Israel, Trinity Tribes are co-ed groups of students in grades 3-5”. Students from different grades get to know one another. “Each Tribe is led by 2 adult staculty members.”",
+      "of": "80ae645f",
+      "at": [
+        "trinity-episcopal:groups.entries[0].text"
+      ],
+      "t": "“బైబిల్‌లోని ఇశ్రాయేలు 12 గోత్రాల ఆధారంగా, Trinity Tribes అనేవి 3-5 తరగతుల విద్యార్థుల సహ-విద్యా బృందాలు”. వేర్వేరు తరగతుల విద్యార్థులు ఒకరినొకరు తెలుసుకుంటారు. “ప్రతి Tribeను 2 పెద్దవారైన staculty సభ్యులు నడిపిస్తారు.”"
+    },
+    {
+      "text": "The school calls its faculty and staff “staculty”.",
+      "of": "1fcfdafa",
+      "at": [
+        "trinity-episcopal:groups.entries[0].muted"
+      ],
+      "t": "పాఠశాల తన అధ్యాపకులను, సిబ్బందిని కలిపి పిలిచే పేరు “staculty”."
+    },
+    {
+      "text": "Koinonia advisory groups",
+      "of": "8a5eed3a",
+      "at": [
+        "trinity-episcopal:groups.entries[1].title"
+      ],
+      "t": "Koinonia అడ్వైజరీ బృందాలు"
+    },
+    {
+      "text": "Middle schoolers build “deeper relationships with peers and teachers in their Koinonia advisory groups.”",
+      "of": "0baf8092",
+      "at": [
+        "trinity-episcopal:groups.entries[1].text"
+      ],
+      "t": "Middle School విద్యార్థులు నిర్మించుకునేవి: “తమ Koinonia అడ్వైజరీ బృందాల్లో తోటివారితో, ఉపాధ్యాయులతో మరింత లోతైన సంబంధాలు.”"
+    },
+    {
+      "text": "The 2026–27 School Profile lists Koinonia Representatives among the Middle School clubs and groups.",
+      "of": "a01ce79a",
+      "at": [
+        "trinity-episcopal:groups.entries[1].muted"
+      ],
+      "t": "2026–27 School Profile, Middle School క్లబ్‌లు మరియు బృందాల్లో Koinonia Representativesను పేర్కొంటుంది."
+    },
+    {
+      "text": "Spirituality and Chapel Music",
+      "of": "1472cb99",
+      "at": [
+        "trinity-episcopal:groups.entries[2].title"
+      ],
+      "t": "Spirituality and Chapel Music"
+    },
+    {
+      "text": "A Middle School club on the 2026–27 School Profile’s list. No 2026–27 page describes it.",
+      "of": "34237db9",
+      "at": [
+        "trinity-episcopal:groups.entries[2].text"
+      ],
+      "t": "2026–27 School Profile జాబితాలోని ఒక Middle School క్లబ్. 2026–27కి చెందిన ఏ పేజీ దీన్ని వివరించదు."
+    },
+    {
+      "text": "Trinity’s mission, its Episcopal identity and the beliefs behind its work on belonging, in the school’s own words. It publishes no statement of faith or creed.",
+      "of": "a1d20631",
+      "at": [
+        "trinity-episcopal:beliefs.headline"
+      ],
+      "t": "Trinity లక్ష్యం, దాని ఎపిస్కోపల్ గుర్తింపు, అందరినీ కలుపుకునే (belonging) దాని కృషి వెనుక ఉన్న నమ్మకాలు, పాఠశాల సొంత మాటల్లో. ఇది ఎలాంటి విశ్వాస ప్రకటననూ, విశ్వాస సూత్రాన్నీ (creed) ప్రచురించదు."
+    },
+    {
+      "text": "“Trinity Episcopal School is committed to the breadth of the Episcopal tradition in both its unity and diversity. A student of Trinity Episcopal School is challenged to academic excellence while honored as an individual with unique potential. As faculty and families influence young lives, students themselves are affirmed as ambassadors of grace, and as citizens who live and teach an ethic of service and respect for others. A student of Trinity Episcopal School is trained in the example of Christ and toward stewardship of a healthy body, lively soul, and discerning mind.”",
+      "of": "929394f0",
+      "at": [
+        "trinity-episcopal:beliefs.mission"
+      ],
+      "t": "“Trinity Episcopal School ఎపిస్కోపల్ సంప్రదాయపు విస్తృతికి, దాని ఐక్యతలోనూ వైవిధ్యంలోనూ, కట్టుబడి ఉంది. Trinity Episcopal School విద్యార్థి ప్రత్యేకమైన సామర్థ్యం ఉన్న వ్యక్తిగా గౌరవం పొందుతూనే, విద్యా శ్రేష్ఠతను సాధించే సవాలును అందుకుంటారు. అధ్యాపకులు, కుటుంబాలు చిన్నారుల జీవితాలను ప్రభావితం చేస్తుండగా, విద్యార్థులు స్వయంగా కృపకు రాయబారులుగా, ఇతరుల పట్ల సేవ, గౌరవం అనే నీతిని జీవించి బోధించే పౌరులుగా గుర్తింపు పొందుతారు. Trinity Episcopal School విద్యార్థి క్రీస్తు ఆదర్శంలో శిక్షణ పొందుతారు; ఆరోగ్యకరమైన శరీరం, ఉత్సాహవంతమైన ఆత్మ, వివేచనగల మనస్సులను బాధ్యతగా కాపాడుకునే దిశగా తీర్చిదిద్దబడతారు.”"
+    },
+    {
+      "text": "Identity is the dignity provided to all and is about treating everyone as a child of God",
+      "of": "1e760fb2",
+      "at": [
+        "trinity-episcopal:beliefs.tenets[0]"
+      ],
+      "t": "గుర్తింపు (Identity) అంటే అందరికీ ఇచ్చే గౌరవం; ప్రతి ఒక్కరినీ దేవుని బిడ్డగా చూడటం"
+    },
+    {
+      "text": "Diversity is about the variety of people and perspectives from different backgrounds",
+      "of": "b6428ea2",
+      "at": [
+        "trinity-episcopal:beliefs.tenets[1]"
+      ],
+      "t": "వైవిధ్యం (Diversity) అంటే వేర్వేరు నేపథ్యాల నుంచి వచ్చిన రకరకాల వ్యక్తులు, దృక్కోణాలు"
+    },
+    {
+      "text": "Belonging is about creating a welcoming community where all people feel they belong",
+      "of": "71630edb",
+      "at": [
+        "trinity-episcopal:beliefs.tenets[2]"
+      ],
+      "t": "చెందినతనం (Belonging) అంటే అందరూ తాము ఇక్కడివారమే అని భావించే ఆదరపూర్వక సమాజాన్ని సృష్టించడం"
+    },
+    {
+      "text": "Equity is about fairness and supporting each person in the manner that he or she need",
+      "of": "dcd850cc",
+      "at": [
+        "trinity-episcopal:beliefs.tenets[3]"
+      ],
+      "t": "సమన్యాయం (Equity) అంటే న్యాయంగా ఉండటం, ప్రతి వ్యక్తికీ వారికి అవసరమైన రీతిలో మద్దతు ఇవ్వడం"
+    },
+    {
+      "text": "Who am I?",
+      "of": "79a0ce45",
+      "at": [
+        "trinity-episcopal:beliefs.outcomes[0].name"
+      ],
+      "t": "నేను ఎవరు?"
+    },
+    {
+      "text": "I am a child of God.",
+      "of": "9e17d13c",
+      "at": [
+        "trinity-episcopal:beliefs.outcomes[0].text"
+      ],
+      "t": "నేను దేవుని బిడ్డను."
+    },
+    {
+      "text": "Who are you?",
+      "of": "304fa77b",
+      "at": [
+        "trinity-episcopal:beliefs.outcomes[1].name"
+      ],
+      "t": "మీరు ఎవరు?"
+    },
+    {
+      "text": "I recognize your differences and your gifts.",
+      "of": "ecc9f9c4",
+      "at": [
+        "trinity-episcopal:beliefs.outcomes[1].text"
+      ],
+      "t": "మీ భేదాలను, మీ ప్రతిభలను నేను గుర్తిస్తాను."
+    },
+    {
+      "text": "Who are we together?",
+      "of": "096416c0",
+      "at": [
+        "trinity-episcopal:beliefs.outcomes[2].name"
+      ],
+      "t": "కలిసి మనం ఎవరం?"
+    },
+    {
+      "text": "We care for each other as one people.",
+      "of": "fdbbbd43",
+      "at": [
+        "trinity-episcopal:beliefs.outcomes[2].text"
+      ],
+      "t": "ఒకే ప్రజగా మనం ఒకరినొకరు పట్టించుకుంటాం."
+    },
+    {
+      "text": "What are we called to do?",
+      "of": "b28c459b",
+      "at": [
+        "trinity-episcopal:beliefs.outcomes[3].name"
+      ],
+      "t": "మనం ఏం చేయడానికి పిలువబడ్డాం?"
+    },
+    {
+      "text": "As God’s servants, our purpose is to seek justice, practice kindness and walk humbly.",
+      "of": "56311002",
+      "at": [
+        "trinity-episcopal:beliefs.outcomes[3].text"
+      ],
+      "t": "దేవుని సేవకులుగా, న్యాయాన్ని వెదకడం, దయను ఆచరించడం, వినయంతో నడుచుకోవడమే మన ఉద్దేశం."
+    },
+    {
+      "text": "Nurturing Spirituality.",
+      "of": "3bd68070",
+      "at": [
+        "trinity-episcopal:beliefs.note.strong"
+      ],
+      "t": "ఆధ్యాత్మికతను పెంపొందించడం."
+    },
+    {
+      "text": "One of three core values, with creating scholars and embracing diversity: “We observe the cherished rites of the Episcopal Church, including its tradition of reason, openness, and acceptance.”",
+      "of": "8ef996e3",
+      "at": [
+        "trinity-episcopal:beliefs.note.text"
+      ],
+      "t": "విద్యావంతులను తీర్చిదిద్దడం, వైవిధ్యాన్ని స్వీకరించడంతో పాటు మూడు మూల విలువల్లో ఇది ఒకటి: “హేతుబద్ధత, విశాల దృక్పథం, అందరినీ అంగీకరించడం అనే సంప్రదాయంతో సహా, ఎపిస్కోపల్ చర్చి ప్రియమైన ఆచారాలను మేము పాటిస్తాం.”"
+    },
+    {
+      "text": "“Trinity Episcopal School was founded upon the teachings and example of Jesus, and the rich educational tradition of the Episcopal Church.”",
+      "of": "3a93d74a",
+      "at": [
+        "trinity-episcopal:beliefs.note.muted"
+      ],
+      "t": "“Trinity Episcopal School యేసు బోధలు, ఆయన ఆదర్శం, ఎపిస్కోపల్ చర్చి సుసంపన్నమైన విద్యా సంప్రదాయం పునాదిగా స్థాపించబడింది.”"
+    },
+    {
+      "text": "Families of any faith",
+      "of": "e6c25754",
+      "at": [
+        "trinity-episcopal:families.groups[0].rows[0].label"
+      ],
+      "t": "ఏ విశ్వాసానికి చెందిన కుటుంబాలైనా"
+    },
+    {
+      "text": "The school nurtures students’ spirituality “whether they come from a certain faith tradition or no faith background”.",
+      "of": "d7336d55",
+      "at": [
+        "trinity-episcopal:families.groups[0].rows[0].detail"
+      ],
+      "t": "పాఠశాల విద్యార్థుల ఆధ్యాత్మికతను పెంపొందిస్తుంది, “వారు ఏదైనా ఒక విశ్వాస సంప్రదాయం నుంచి వచ్చినా, ఏ విశ్వాస నేపథ్యం లేకుండా వచ్చినా”."
+    },
+    {
+      "text": "Not to convert",
+      "of": "24a960bc",
+      "at": [
+        "trinity-episcopal:families.groups[0].rows[1].label"
+      ],
+      "t": "మతం మార్చడానికి కాదు"
+    },
+    {
+      "text": "“Formation is exploration, not indoctrination. Our mission is not to convert but rather to expand students' horizons and embolden them to think deeply, welcome broadly, and live nobly.”",
+      "of": "dcdaa5f9",
+      "at": [
+        "trinity-episcopal:families.groups[0].rows[1].detail"
+      ],
+      "t": "“విశ్వాస నిర్మాణం (Formation) అంటే అన్వేషణ, సిద్ధాంతాలను నూరిపోయడం కాదు. మా లక్ష్యం మతం మార్చడం కాదు; విద్యార్థుల దృక్పథాన్ని విస్తరించి, లోతుగా ఆలోచించడానికి, అందరినీ విశాల హృదయంతో ఆహ్వానించడానికి, ఉదాత్తంగా జీవించడానికి వారికి ధైర్యం ఇవ్వడమే.”"
+    },
+    {
+      "text": "Religion and admission",
+      "of": "76e353d2",
+      "at": [
+        "trinity-episcopal:families.groups[0].rows[2].label"
+      ],
+      "t": "మతం, ప్రవేశం"
+    },
+    {
+      "text": "The school “admits students of any race, color, religion, national and ethnic origin”, according to its 2026–27 School Profile.",
+      "of": "3dc40dab",
+      "at": [
+        "trinity-episcopal:families.groups[0].rows[2].detail"
+      ],
+      "t": "2026–27 School Profile ప్రకారం, పాఠశాల “ఏ జాతి, రంగు, మతం, దేశ మూలం, జాతి సమూహ మూలం గల విద్యార్థులనైనా చేర్చుకుంటుంది”."
+    },
+    {
+      "text": "The application steps",
+      "of": "1a15c09d",
+      "at": [
+        "trinity-episcopal:families.groups[0].rows[3].label"
+      ],
+      "t": "దరఖాస్తు దశలు"
+    },
+    {
+      "text": "An online application with a $100 fee, an assessment, teacher recommendations, transcripts for grades 1–8, a visit and a follow-up conference. No faith step is listed.",
+      "of": "8baf7553",
+      "at": [
+        "trinity-episcopal:families.groups[0].rows[3].detail"
+      ],
+      "t": "$100 ఫీజుతో ఆన్‌లైన్ దరఖాస్తు, ఒక అంచనా పరీక్ష (assessment), ఉపాధ్యాయుల సిఫార్సులు, 1–8 తరగతుల ట్రాన్స్‌క్రిప్ట్‌లు, ఒక సందర్శన, తదుపరి సమావేశం (follow-up conference). విశ్వాసానికి సంబంధించిన ఏ దశనూ పేర్కొనలేదు."
+    },
+    {
+      "text": "Faith questions on the application",
+      "of": "96117082",
+      "at": [
+        "trinity-episcopal:families.groups[0].rows[4].label"
+      ],
+      "t": "దరఖాస్తులో విశ్వాస ప్రశ్నలు"
+    },
+    {
+      "text": "The online application is behind a login. The public pages do not say whether it asks about religion.",
+      "of": "a2973566",
+      "at": [
+        "trinity-episcopal:families.groups[0].rows[4].detail"
+      ],
+      "t": "ఆన్‌లైన్ దరఖాస్తు లాగిన్ వెనుక ఉంది. అది మతం గురించి అడుగుతుందా అనేది పబ్లిక్ పేజీలు చెప్పడం లేదు."
+    },
+    {
+      "text": "Financial aid",
+      "of": "d9077902",
+      "at": [
+        "trinity-episcopal:families.groups[0].rows[5].label"
+      ],
+      "t": "ఆర్థిక సహాయం"
+    },
+    {
+      "text": "Awards are “based on demonstrated need”, and applying “has no bearing on admission.” No faith condition is stated.",
+      "of": "bbee21f4",
+      "at": [
+        "trinity-episcopal:families.groups[0].rows[5].detail"
+      ],
+      "t": "సహాయాన్ని “నిరూపిత అవసరం ఆధారంగా” ఇస్తారు, దరఖాస్తు చేయడం వల్ల “ప్రవేశంపై ఎలాంటి ప్రభావం ఉండదు.” విశ్వాసానికి సంబంధించిన ఏ షరతునూ పేర్కొనలేదు."
+    },
+    {
+      "text": "Faith Studies",
+      "of": "d2063546",
+      "at": [
+        "trinity-episcopal:families.groups[1].rows[0].label"
+      ],
+      "t": "Faith Studies"
+    },
+    {
+      "text": "Every grade has Faith Studies each week.",
+      "of": "45b70a09",
+      "at": [
+        "trinity-episcopal:families.groups[1].rows[0].detail"
+      ],
+      "t": "ప్రతి తరగతికీ ప్రతి వారం Faith Studies ఉంటుంది."
+    },
+    {
+      "text": "Chapel",
+      "of": "2b5c68ee",
+      "at": [
+        "trinity-episcopal:families.groups[1].rows[1].label"
+      ],
+      "t": "చాపెల్"
+    },
+    {
+      "text": "“The entire Trinity Episcopal School community gathers” for K-8 Chapel on Fridays.",
+      "of": "2a739ebb",
+      "at": [
+        "trinity-episcopal:families.groups[1].rows[1].detail"
+      ],
+      "t": "శుక్రవారాల్లో K-8 చాపెల్ కోసం “Trinity Episcopal School సమాజం మొత్తం సమావేశమవుతుంది”."
+    },
+    {
+      "text": "Opting out",
+      "of": "1f951b06",
+      "at": [
+        "trinity-episcopal:families.groups[1].rows[2].label"
+      ],
+      "t": "మినహాయింపు కోరడం"
+    },
+    {
+      "text": "The public pages do not say whether a family may opt a child out of chapel or Faith Studies.",
+      "of": "5a430a81",
+      "at": [
+        "trinity-episcopal:families.groups[1].rows[2].detail"
+      ],
+      "t": "కుటుంబం తమ పిల్లలకు చాపెల్ నుంచి గానీ Faith Studies నుంచి గానీ మినహాయింపు కోరవచ్చా అనేది పబ్లిక్ పేజీలు చెప్పడం లేదు."
+    },
+    {
+      "text": "The Honor Code",
+      "of": "1ceee0f1",
+      "at": [
+        "trinity-episcopal:families.groups[1].rows[3].label"
+      ],
+      "t": "Honor Code"
+    },
+    {
+      "text": "Students learn it from kindergarten. The Middle School Pledge reads: “As a child of God, I pledge that I have not cheated by giving or receiving help on this work, including plagiarizing. Moreover, I am unaware of any violation of this pledge by other students.”",
+      "of": "52105445",
+      "at": [
+        "trinity-episcopal:families.groups[1].rows[3].detail"
+      ],
+      "t": "విద్యార్థులు దీన్ని Kindergarten నుంచే నేర్చుకుంటారు. Middle School Pledge ఇలా ఉంటుంది: “దేవుని బిడ్డగా, ఈ పనిలో సహాయం ఇవ్వడం ద్వారా గానీ పొందడం ద్వారా గానీ, ఇతరుల రచనను నా సొంతదిగా చూపడం (plagiarism) సహా, నేను మోసం చేయలేదని ప్రతిజ్ఞ చేస్తున్నాను. అంతేకాక, ఇతర విద్యార్థులు ఈ ప్రతిజ్ఞను ఉల్లంఘించినట్టు నాకు తెలియదు.”"
+    },
+    {
+      "text": "No family handbook, enrollment contract or parent agreement is on the school’s public pages.",
+      "of": "19faaf0e",
+      "at": [
+        "trinity-episcopal:families.groups[1].rows[4].detail"
+      ],
+      "t": "పాఠశాల పబ్లిక్ పేజీల్లో కుటుంబ మార్గదర్శిని (family handbook), ప్రవేశ ఒప్పందం, తల్లిదండ్రుల ఒప్పందం — వీటిలో ఏదీ లేదు."
+    },
+    {
+      "text": "Staff values",
+      "of": "467ea989",
+      "at": [
+        "trinity-episcopal:families.groups[2].rows[0].label"
+      ],
+      "t": "సిబ్బంది విలువలు"
+    },
+    {
+      "text": "Job postings ask for “a commitment to our three primary values of scholarship, diversity, and spirituality”.",
+      "of": "a3cb2463",
+      "at": [
+        "trinity-episcopal:families.groups[2].rows[0].detail"
+      ],
+      "t": "ఉద్యోగ ప్రకటనలు అడిగేది “విద్వత్తు, వైవిధ్యం, ఆధ్యాత్మికత అనే మా మూడు ప్రధాన విలువల పట్ల నిబద్ధత”."
+    },
+    {
+      "text": "Staff faith",
+      "of": "a4853f1d",
+      "at": [
+        "trinity-episcopal:families.groups[2].rows[1].label"
+      ],
+      "t": "సిబ్బంది విశ్వాసం"
+    },
+    {
+      "text": "The public pages do not say whether staff must share a faith.",
+      "of": "2ed41ff6",
+      "at": [
+        "trinity-episcopal:families.groups[2].rows[1].detail"
+      ],
+      "t": "సిబ్బంది ఒకే విశ్వాసాన్ని పంచుకోవాలా అనేది పబ్లిక్ పేజీలు చెప్పడం లేదు."
+    },
+    {
+      "text": "The public pages do not say whether trustees must share a faith or how they are chosen. One trustee is a member of the clergy.",
+      "of": "f4f0c05b",
+      "at": [
+        "trinity-episcopal:families.groups[2].rows[2].detail"
+      ],
+      "t": "ధర్మకర్తలు ఒకే విశ్వాసాన్ని పంచుకోవాలా, వారిని ఎలా ఎంపిక చేస్తారు అనేది పబ్లిక్ పేజీలు చెప్పడం లేదు. ధర్మకర్తల్లో ఒకరు మతగురువు (clergy)."
+    },
+    {
+      "text": "Religious affiliation.",
+      "of": "80d582e8",
+      "at": [
+        "trinity-episcopal:families.note.strong"
+      ],
+      "t": "మత అనుబంధం."
+    },
+    {
+      "text": "The 2026–27 School Profile lists 75% Christian, including 14% Episcopalian, and 4% none.",
+      "of": "5be44061",
+      "at": [
+        "trinity-episcopal:families.note.text"
+      ],
+      "t": "2026–27 School Profile ప్రకారం 75% క్రైస్తవులు, అందులో 14% ఎపిస్కోపాలియన్లు; 4% ఏ మతానికీ చెందనివారు."
+    },
+    {
+      "text": "16% are listed as not reported.",
+      "of": "51ff82d2",
+      "at": [
+        "trinity-episcopal:families.note.muted"
+      ],
+      "t": "16% మంది మత వివరాలు నమోదు కాలేదని జాబితాలో ఉంది."
+    },
+    {
+      "text": "Every grade from kindergarten to 7th works with a named community partner, 10 in all, and 8th grade ends with an advocacy trip to Washington, D.C.",
+      "of": "9b3b5b4b",
+      "at": [
+        "trinity-episcopal:service.headline"
+      ],
+      "t": "Kindergarten నుంచి 7వ తరగతి వరకు ప్రతి తరగతీ ఒక పేరున్న సామాజిక భాగస్వామి సంస్థతో పనిచేస్తుంది, మొత్తం 10; 8వ తరగతి Washington, D.C.కు ఒక వాదన (advocacy) యాత్రతో ముగుస్తుంది."
+    },
+    {
+      "text": "Nourish Up",
+      "of": "cf566818",
+      "at": [
+        "trinity-episcopal:service.entries[0].title",
+        "trinity-episcopal:service.entries[1].title"
+      ],
+      "t": "Nourish Up"
+    },
+    {
+      "text": "Kindergartners deliver meals each week through the Meals on Wheels program.",
+      "of": "f6c604cf",
+      "at": [
+        "trinity-episcopal:service.entries[0].text"
+      ],
+      "t": "Kindergarten విద్యార్థులు Meals on Wheels కార్యక్రమం ద్వారా ప్రతి వారం భోజనాలు అందిస్తారు."
+    },
+    {
+      "text": "First graders help stock the Nourish Up Food Pantry at First Presbyterian Church, and they lead the school’s food drive in November.",
+      "of": "e5254991",
+      "at": [
+        "trinity-episcopal:service.entries[1].text"
+      ],
+      "t": "ఒకటో తరగతి విద్యార్థులు First Presbyterian Churchలోని Nourish Up Food Pantryలో సరుకులు నింపడంలో సహాయం చేస్తారు, నవంబర్‌లో పాఠశాల ఆహార సేకరణకు నాయకత్వం వహిస్తారు."
+    },
+    {
+      "text": "InReach",
+      "of": "8becb1c5",
+      "at": [
+        "trinity-episcopal:service.entries[2].title"
+      ],
+      "t": "InReach"
+    },
+    {
+      "text": "Second graders build friendships with adults with disabilities in a self-advocacy class. InReach visitors come to Trinity once a month.",
+      "of": "731c8907",
+      "at": [
+        "trinity-episcopal:service.entries[2].text"
+      ],
+      "t": "రెండో తరగతి విద్యార్థులు ఒక self-advocacy (తమ కోసం తామే మాట్లాడటం నేర్చుకునే) తరగతిలో వైకల్యం ఉన్న పెద్దలతో స్నేహం పెంచుకుంటారు. InReach సందర్శకులు నెలకొకసారి Trinityకి వస్తారు."
+    },
+    {
+      "text": "Roof Above",
+      "of": "9ee94822",
+      "at": [
+        "trinity-episcopal:service.entries[3].title"
+      ],
+      "t": "Roof Above"
+    },
+    {
+      "text": "Each month, third graders “walk a mile to the Urban Ministry Center where they work with our homeless neighbors in Charlotte.”",
+      "of": "25537e65",
+      "at": [
+        "trinity-episcopal:service.entries[3].text"
+      ],
+      "t": "ప్రతి నెలా మూడో తరగతి విద్యార్థులు “ఒక మైలు నడిచి Urban Ministry Centerకు వెళ్తారు, అక్కడ Charlotteలోని ఇల్లు లేని మా పొరుగువారితో కలిసి పనిచేస్తారు.”"
+    },
+    {
+      "text": "Children of the World Learning Center",
+      "of": "f6302a83",
+      "at": [
+        "trinity-episcopal:service.entries[4].title"
+      ],
+      "t": "Children of the World Learning Center"
+    },
+    {
+      "text": "Fourth graders learn how preschoolers grow and how bilingual education works.",
+      "of": "193b8fa1",
+      "at": [
+        "trinity-episcopal:service.entries[4].text"
+      ],
+      "t": "నాలుగో తరగతి విద్యార్థులు ప్రీస్కూల్ పిల్లలు ఎలా ఎదుగుతారో, ద్విభాషా విద్య ఎలా పనిచేస్తుందో నేర్చుకుంటారు."
+    },
+    {
+      "text": "Galilee Ministries of East Charlotte",
+      "of": "14dd2b13",
+      "at": [
+        "trinity-episcopal:service.entries[5].title"
+      ],
+      "t": "Galilee Ministries of East Charlotte"
+    },
+    {
+      "text": "It serves refugees, immigrants, migrants and neighbors in East Charlotte. The school calls it “a special mission of the Episcopal Diocese of North Carolina”.",
+      "of": "b358aac3",
+      "at": [
+        "trinity-episcopal:service.entries[5].text"
+      ],
+      "t": "ఇది East Charlotteలోని శరణార్థులకు, వలసదారులకు (immigrants), వలస కార్మికులకు (migrants), పొరుగువారికి సేవ చేస్తుంది. పాఠశాల దీన్ని పిలిచేది “Episcopal Diocese of North Carolinaకు చెందిన ఒక ప్రత్యేక మిషన్”."
+    },
+    {
+      "text": "Feeding Our Neighbors",
+      "of": "f03b5766",
+      "at": [
+        "trinity-episcopal:service.entries[6].title"
+      ],
+      "t": "మన పొరుగువారికి ఆహారం"
+    },
+    {
+      "text": "Partners: 8th Street Friendship Garden, Charlotte Community ToolBank and Nourish Up.",
+      "of": "a8638403",
+      "at": [
+        "trinity-episcopal:service.entries[6].text"
+      ],
+      "t": "భాగస్వాములు: 8th Street Friendship Garden, Charlotte Community ToolBank, Nourish Up."
+    },
+    {
+      "text": "Understanding Our Neighbors",
+      "of": "f52bdd10",
+      "at": [
+        "trinity-episcopal:service.entries[7].title"
+      ],
+      "t": "మన పొరుగువారిని అర్థం చేసుకోవడం"
+    },
+    {
+      "text": "Partners: Crisis Assistance Ministry, Hope Haven and First Ward Child Development Center.",
+      "of": "ad12a167",
+      "at": [
+        "trinity-episcopal:service.entries[7].text"
+      ],
+      "t": "భాగస్వాములు: Crisis Assistance Ministry, Hope Haven, First Ward Child Development Center."
+    },
+    {
+      "text": "Advocacy and Social Action",
+      "of": "c97c1779",
+      "at": [
+        "trinity-episcopal:service.entries[8].title"
+      ],
+      "t": "వాదన (advocacy), సామాజిక కార్యాచరణ"
+    },
+    {
+      "text": "A year of advocacy work, “culminating in a capstone advocacy trip to Washington, DC.”",
+      "of": "e2db1bd7",
+      "at": [
+        "trinity-episcopal:service.entries[8].text"
+      ],
+      "t": "ఏడాది పొడవునా వాదన (advocacy) పని; అది “Washington, DCకి ఒక ముగింపు (capstone) వాదన యాత్రతో పరాకాష్ఠకు చేరుతుంది.”"
+    },
+    {
+      "text": "The trip is in the spring.",
+      "of": "4609313e",
+      "at": [
+        "trinity-episcopal:service.entries[8].muted"
+      ],
+      "t": "ఈ యాత్ర వసంత కాలంలో ఉంటుంది."
+    },
+    {
+      "text": "Service as a calling.",
+      "of": "c3246253",
+      "at": [
+        "trinity-episcopal:service.note.strong"
+      ],
+      "t": "పిలుపుగా సేవ."
+    },
+    {
+      "text": "“Our responsibility as children of God affirms our commitment to outreach and service to others.”",
+      "of": "c9727471",
+      "at": [
+        "trinity-episcopal:service.note.text"
+      ],
+      "t": "“దేవుని బిడ్డలుగా మా బాధ్యత, ఇతరులను చేరుకోవడానికి, వారికి సేవ చేయడానికి మా నిబద్ధతను ధ్రువీకరిస్తుంది.”"
+    },
+    {
+      "text": "The school publishes no service-hour requirement.",
+      "of": "9095b79d",
+      "at": [
+        "trinity-episcopal:service.note.muted"
+      ],
+      "t": "పాఠశాల ఎలాంటి సేవా గంటల నిబంధననూ ప్రచురించదు."
+    },
+    {
+      "text": "Trinity’s three chaplains and its chapel music assistant, each with the email the school directory lists.",
+      "of": "6bc38ff3",
+      "at": [
+        "trinity-episcopal:staff.headline"
+      ],
+      "t": "Trinity ముగ్గురు చాప్లిన్లు, దాని చాపెల్ సంగీత సహాయకులు, పాఠశాల డైరెక్టరీలో ఒక్కొక్కరికి పేర్కొన్న ఇమెయిల్‌తో."
+    },
+    {
+      "text": "Head Chaplain",
+      "of": "e4ab9ab3",
+      "at": [
+        "trinity-episcopal:staff.people[0].role"
+      ],
+      "t": "ప్రధాన చాప్లిన్"
+    },
+    {
+      "text": "Middle School and Music Chaplain",
+      "of": "dd442490",
+      "at": [
+        "trinity-episcopal:staff.people[1].role"
+      ],
+      "t": "Middle School, సంగీత చాప్లిన్"
+    },
+    {
+      "text": "Lower School Chaplain and Dean of Community Life",
+      "of": "5c9dc5e5",
+      "at": [
+        "trinity-episcopal:staff.people[2].role"
+      ],
+      "t": "Lower School చాప్లిన్, సమాజ జీవన డీన్ (Dean of Community Life)"
+    },
+    {
+      "text": "Lower School Chapel Music Assistant and 4th Grade Instructional Assistant",
+      "of": "dbd81b31",
+      "at": [
+        "trinity-episcopal:staff.people[3].role"
+      ],
+      "t": "Lower School చాపెల్ సంగీత సహాయకులు, 4వ తరగతి బోధనా సహాయకులు"
+    },
+    {
+      "text": "On the senior team.",
+      "of": "c05b7164",
+      "at": [
+        "trinity-episcopal:staff.note.strong"
+      ],
+      "t": "సీనియర్ నాయకత్వ బృందంలో."
+    },
+    {
+      "text": "The Head Chaplain is one of the school’s senior leaders.",
+      "of": "34c188f2",
+      "at": [
+        "trinity-episcopal:staff.note.muted"
+      ],
+      "t": "ప్రధాన చాప్లిన్ పాఠశాల సీనియర్ నాయకుల్లో ఒకరు."
+    },
+    {
+      "text": "The school publishes no parent Bible study or prayer group. These are the faith-related moments on its pages that include families.",
+      "of": "08c2aedb",
+      "at": [
+        "trinity-episcopal:parents.headline"
+      ],
+      "t": "తల్లిదండ్రుల కోసం బైబిల్ అధ్యయనాన్ని గానీ ప్రార్థనా బృందాన్ని గానీ పాఠశాల ప్రచురించదు. కుటుంబాలను కలుపుకునే విశ్వాస సంబంధిత సందర్భాలు దాని పేజీల్లో ఇవీ."
+    },
+    {
+      "text": "Coffee with the bishop",
+      "of": "bb764661",
+      "at": [
+        "trinity-episcopal:parents.entries[0].title"
+      ],
+      "t": "బిషప్‌తో కాఫీ"
+    },
+    {
+      "text": "The 2026–27 calendar listed a “Parent Coffee with Bishop Sam Rodman” on October 30, after that morning’s All Saints’ Day chapel with Eucharist.",
+      "of": "a5c28fc6",
+      "at": [
+        "trinity-episcopal:parents.entries[0].text"
+      ],
+      "t": "2026–27 క్యాలెండర్‌లో అక్టోబర్ 30న “Bishop Sam Rodmanతో తల్లిదండ్రుల కాఫీ” జాబితా అయింది. అది ఆ ఉదయం పరిశుద్ధ సహవాసంతో (Eucharist) జరిగే సర్వ పరిశుద్ధుల దినం (All Saints’ Day) చాపెల్ తర్వాత."
+    },
+    {
+      "text": "Grandfriends’ Day chapel",
+      "of": "1b4e84f6",
+      "at": [
+        "trinity-episcopal:parents.entries[1].title"
+      ],
+      "t": "Grandfriends’ Day చాపెల్"
+    },
+    {
+      "text": "Grandfriends visit “each May”. The 2026–27 calendar has a K-8 Chapel for Grandfriends’ Day on May 7, 2027, at 10:30 a.m. in the Gym.",
+      "of": "d30a2a60",
+      "at": [
+        "trinity-episcopal:parents.entries[1].text"
+      ],
+      "t": "Grandfriends (తాతయ్యలు, అమ్మమ్మ-నానమ్మలు, ఇతర ఆత్మీయ పెద్దలు) వచ్చేది “ప్రతి మే నెలలో”. 2026–27 క్యాలెండర్‌లో Grandfriends’ Day కోసం మే 7, 2027న ఉదయం 10:30కి Gymలో ఒక K-8 చాపెల్ ఉంది."
+    },
+    {
+      "text": "Serving with first graders",
+      "of": "4fed2feb",
+      "at": [
+        "trinity-episcopal:parents.entries[2].title"
+      ],
+      "t": "ఒకటో తరగతి విద్యార్థులతో కలిసి సేవ"
+    },
+    {
+      "text": "First graders “and their parents will have the opportunity to deliver groceries to our neighbors who are unable to obtain food because of age or infirmity.”",
+      "of": "11e2f308",
+      "at": [
+        "trinity-episcopal:parents.entries[2].text"
+      ],
+      "t": "ఒకటో తరగతి విద్యార్థులకు “వారి తల్లిదండ్రులకు కూడా, వయసు లేదా అనారోగ్యం కారణంగా ఆహారం సంపాదించుకోలేని మా పొరుగువారికి సరుకులు అందించే అవకాశం ఉంటుంది.”"
+    },
+    {
+      "text": "Driving to service partners",
+      "of": "5705a185",
+      "at": [
+        "trinity-episcopal:parents.entries[3].title"
+      ],
+      "t": "సేవా భాగస్వాముల వద్దకు కారులో తీసుకెళ్లడం"
+    },
+    {
+      "text": "Parents volunteer, “including driving students to their service-learning partners.”",
+      "of": "60a988bf",
+      "at": [
+        "trinity-episcopal:parents.entries[3].text"
+      ],
+      "t": "తల్లిదండ్రులు స్వచ్ఛందంగా సహాయం చేస్తారు, “విద్యార్థులను వారి service-learning భాగస్వాముల వద్దకు కారులో తీసుకెళ్లడంతో సహా.”"
+    },
+    {
+      "text": "Questions to ask on a tour or at the follow-up conference, from what the school’s public pages leave open.",
+      "of": "cadbf999",
+      "at": [
+        "trinity-episcopal:ask.headline"
+      ],
+      "t": "పాఠశాల పబ్లిక్ పేజీలు జవాబు చెప్పకుండా వదిలేసిన విషయాల నుంచి, పాఠశాల సందర్శనలో గానీ తదుపరి సమావేశంలో (follow-up conference) గానీ అడగాల్సిన ప్రశ్నలు."
+    },
+    {
+      "text": "Is chapel required for every student? Can a family opt a child out of chapel or Faith Studies?",
+      "of": "2fb69d97",
+      "at": [
+        "trinity-episcopal:ask.questions[0]"
+      ],
+      "t": "ప్రతి విద్యార్థికీ చాపెల్ తప్పనిసరా? కుటుంబం తమ పిల్లలకు చాపెల్ నుంచి గానీ Faith Studies నుంచి గానీ మినహాయింపు కోరవచ్చా?"
+    },
+    {
+      "text": "Does the online application or the follow-up conference ask about our faith or church?",
+      "of": "b65cc9d6",
+      "at": [
+        "trinity-episcopal:ask.questions[1]"
+      ],
+      "t": "ఆన్‌లైన్ దరఖాస్తు గానీ తదుపరి సమావేశం గానీ మా విశ్వాసం గురించి, మా చర్చి గురించి అడుగుతాయా?"
+    },
+    {
+      "text": "Who teaches Faith Studies in each grade, and how long does it meet each week?",
+      "of": "5b2554f4",
+      "at": [
+        "trinity-episcopal:ask.questions[2]"
+      ],
+      "t": "ప్రతి తరగతిలో Faith Studies ఎవరు బోధిస్తారు, అది వారానికి ఎంత సేపు జరుగుతుంది?"
+    },
+    {
+      "text": "What do Hebrew Scriptures, Christian Narratives and World Religions cover in grades 6, 7 and 8?",
+      "of": "ca33e0fb",
+      "at": [
+        "trinity-episcopal:ask.questions[3]"
+      ],
+      "t": "6, 7, 8 తరగతుల్లో Hebrew Scriptures, Christian Narratives, World Religions ఏం బోధిస్తాయి?"
+    },
+    {
+      "text": "How often is the Eucharist celebrated at school, and who may receive communion?",
+      "of": "fe246a4d",
+      "at": [
+        "trinity-episcopal:ask.questions[4]"
+      ],
+      "t": "పాఠశాలలో పరిశుద్ధ సహవాసం (Eucharist) ఎంత తరచుగా జరుగుతుంది, సహవాసాన్ని ఎవరు స్వీకరించవచ్చు?"
+    },
+    {
+      "text": "Are parents welcome at Friday chapel?",
+      "of": "91518398",
+      "at": [
+        "trinity-episcopal:ask.questions[5]"
+      ],
+      "t": "శుక్రవారం చాపెల్‌కు తల్లిదండ్రులు రావచ్చా?"
+    },
+    {
+      "text": "What happens on the 6th-grade retreat to Camp Kanuga? Does every 6th grader go, and is it part of tuition?",
+      "of": "ec22a45d",
+      "at": [
+        "trinity-episcopal:ask.questions[6]"
+      ],
+      "t": "Camp Kanugaకు 6వ తరగతి రిట్రీట్‌లో ఏం జరుగుతుంది? 6వ తరగతి విద్యార్థులందరూ వెళ్తారా, అది ట్యూషన్‌లో కలిసి ఉందా?"
+    },
+    {
+      "text": "Is the Koinonia retreat for the whole Middle School? Do Koinonia groups pray or talk about faith?",
+      "of": "543a412e",
+      "at": [
+        "trinity-episcopal:ask.questions[7]"
+      ],
+      "t": "Koinonia రిట్రీట్ Middle School మొత్తానికా? Koinonia బృందాలు ప్రార్థిస్తాయా, విశ్వాసం గురించి మాట్లాడతాయా?"
+    },
+    {
+      "text": "Is Trinity tied to a parish or to an Episcopal diocese, for example through its board?",
+      "of": "f15cd3cf",
+      "at": [
+        "trinity-episcopal:ask.questions[8]"
+      ],
+      "t": "Trinityకి ఏదైనా parish (స్థానిక చర్చి)తో గానీ ఎపిస్కోపల్ diocese (ప్రాంతీయ చర్చి పాలనా విభాగం)తో గానీ సంబంధం ఉందా, ఉదాహరణకు దాని బోర్డు ద్వారా?"
+    },
+    {
+      "text": "What does the Spirituality Award recognize?",
+      "of": "efc396c4",
+      "at": [
+        "trinity-episcopal:ask.questions[9]"
+      ],
+      "t": "Spirituality Award దేన్ని గుర్తిస్తుంది?"
+    },
+    {
+      "text": "What is the Spirituality and Chapel Music club, and who can join?",
+      "of": "878322a2",
+      "at": [
+        "trinity-episcopal:ask.questions[10]"
+      ],
+      "t": "Spirituality and Chapel Music క్లబ్ ఏమిటి, అందులో ఎవరు చేరవచ్చు?"
+    },
+    {
+      "text": "Is there a prayer group, Bible study or other faith program for parents?",
+      "of": "af8da15d",
+      "at": [
+        "trinity-episcopal:ask.questions[11]"
+      ],
+      "t": "తల్లిదండ్రుల కోసం ప్రార్థనా బృందం, బైబిల్ అధ్యయనం లేదా మరేదైనా విశ్వాస కార్యక్రమం ఉందా?"
+    },
+    {
+      "text": "Your printable calendar lists a Maundy Thursday chapel on March 25, 2027, but the online calendar does not. Is it on?",
+      "of": "5c548e5e",
+      "at": [
+        "trinity-episcopal:ask.questions[12]"
+      ],
+      "t": "మీ ప్రింట్ చేయగల క్యాలెండర్‌లో మార్చి 25, 2027న పవిత్ర గురువారం (Maundy Thursday) చాపెల్ ఉంది, కానీ ఆన్‌లైన్ క్యాలెండర్‌లో లేదు. అది జరుగుతుందా?"
+    },
+    {
+      "text": "November 30, 2026",
+      "of": "890a5dc0",
+      "at": [
+        "trinity-episcopal:ask.asOf"
+      ],
+      "t": "నవంబర్ 30, 2026"
     }
   ]
 }

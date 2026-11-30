@@ -90,7 +90,8 @@
       "t": "Chapelle du Lower School",
       "of": "00c05305",
       "at": [
-        "charlotte-christian:chapel.entries[0].title"
+        "charlotte-christian:chapel.entries[0].title",
+        "trinity-episcopal:chapel.entries[2].title"
       ]
     },
     {
@@ -111,7 +112,8 @@
       "t": "Chapelle du Middle School",
       "of": "16378e57",
       "at": [
-        "charlotte-christian:chapel.entries[1].title"
+        "charlotte-christian:chapel.entries[1].title",
+        "trinity-episcopal:chapel.entries[1].title"
       ]
     },
     {
@@ -247,7 +249,8 @@
       "of": "0921a0ca",
       "at": [
         "charlotte-christian:classes.groups[0].name",
-        "covenant-day:classes.groups[0].name"
+        "covenant-day:classes.groups[0].name",
+        "trinity-episcopal:classes.groups[0].name"
       ]
     },
     {
@@ -359,7 +362,8 @@
         "charlotte-christian:classes.groups[1].name",
         "covenant-day:classes.groups[1].name",
         "carmel-christian:classes.groups[1].name",
-        "hickory-grove-christian:classes.groups[1].name"
+        "hickory-grove-christian:classes.groups[1].name",
+        "trinity-episcopal:classes.groups[1].name"
       ]
     },
     {
@@ -489,7 +493,8 @@
       "t": "World Religions",
       "of": "a0cf6333",
       "at": [
-        "charlotte-christian:classes.groups[2].rows[3].label"
+        "charlotte-christian:classes.groups[2].rows[3].label",
+        "trinity-episcopal:classes.groups[1].rows[2].label"
       ]
     },
     {
@@ -843,7 +848,8 @@
         "charlotte-catholic:families.headline",
         "covenant-day:families.headline",
         "carmel-christian:families.headline",
-        "hickory-grove-christian:families.headline"
+        "hickory-grove-christian:families.headline",
+        "trinity-episcopal:families.headline"
       ]
     },
     {
@@ -854,7 +860,8 @@
         "charlotte-catholic:families.groups[0].name",
         "covenant-day:families.groups[0].name",
         "carmel-christian:families.groups[0].name",
-        "hickory-grove-christian:families.groups[0].name"
+        "hickory-grove-christian:families.groups[0].name",
+        "trinity-episcopal:families.groups[0].name"
       ]
     },
     {
@@ -2303,7 +2310,8 @@
       "at": [
         "charlotte-catholic:families.groups[1].name",
         "covenant-day:families.groups[1].name",
-        "carmel-christian:families.groups[1].name"
+        "carmel-christian:families.groups[1].name",
+        "trinity-episcopal:families.groups[1].name"
       ]
     },
     {
@@ -3674,7 +3682,8 @@
       "t": "Un engagement des familles",
       "of": "c0c10560",
       "at": [
-        "covenant-day:families.groups[1].rows[3].label"
+        "covenant-day:families.groups[1].rows[3].label",
+        "trinity-episcopal:families.groups[1].rows[4].label"
       ]
     },
     {
@@ -3688,7 +3697,8 @@
       "t": "Pour le personnel et les administrateurs",
       "of": "6e6ff958",
       "at": [
-        "covenant-day:families.groups[2].name"
+        "covenant-day:families.groups[2].name",
+        "trinity-episcopal:families.groups[2].name"
       ]
     },
     {
@@ -3709,7 +3719,8 @@
       "t": "Administrateurs",
       "of": "24f7a214",
       "at": [
-        "covenant-day:families.groups[2].rows[1].label"
+        "covenant-day:families.groups[2].rows[1].label",
+        "trinity-episcopal:families.groups[2].rows[2].label"
       ]
     },
     {
@@ -6561,6 +6572,1099 @@
       "of": "65b596cb",
       "at": [
         "hickory-grove-christian:ask.questions[11]"
+      ]
+    },
+    {
+      "t": "Trinity Episcopal School dit qu’elle « accueille tout le monde dans notre communauté. » Chaque niveau suit des Faith Studies (cours sur la foi) chaque semaine, et toute l’école se réunit pour la chapelle le vendredi.",
+      "of": "ce235366",
+      "at": [
+        "trinity-episcopal:lead.strong"
+      ]
+    },
+    {
+      "t": "Ses racines sont « dans l’Église épiscopale ». L’école dit « Notre mission n’est pas de convertir » et ne publie aucune déclaration de foi.",
+      "of": "5bf89382",
+      "at": [
+        "trinity-episcopal:lead.muted"
+      ]
+    },
+    {
+      "t": "Faith Studies à chaque niveau",
+      "of": "ddf8b8a1",
+      "at": [
+        "trinity-episcopal:stats[0].label"
+      ]
+    },
+    {
+      "t": "enseignées en classe chaque semaine",
+      "of": "edf40f62",
+      "at": [
+        "trinity-episcopal:stats[0].note"
+      ]
+    },
+    {
+      "t": "aumôniers de l’école",
+      "of": "e1490102",
+      "at": [
+        "trinity-episcopal:stats[1].label"
+      ]
+    },
+    {
+      "t": "un aumônier principal et un pour chaque division",
+      "of": "a14ed6ca",
+      "at": [
+        "trinity-episcopal:stats[1].note"
+      ]
+    },
+    {
+      "t": "temps de culte par semaine au Middle School",
+      "of": "9a726dd8",
+      "at": [
+        "trinity-episcopal:stats[2].label"
+      ]
+    },
+    {
+      "t": "lundi, mercredi et vendredi",
+      "of": "5f81d3c9",
+      "at": [
+        "trinity-episcopal:stats[2].note"
+      ]
+    },
+    {
+      "t": "partenaires de service-learning",
+      "of": "a371977c",
+      "at": [
+        "trinity-episcopal:stats[3].label"
+      ]
+    },
+    {
+      "t": "avec un partenaire pour chaque niveau, de K à 7",
+      "of": "cbd031dc",
+      "at": [
+        "trinity-episcopal:stats[3].note"
+      ]
+    },
+    {
+      "t": "Toute l’école se réunit pour la chapelle le vendredi. Chaque division a aussi sa propre chapelle, et la semaine commence le lundi par Greet the Week (un rassemblement pour ouvrir la semaine).",
+      "of": "60b876eb",
+      "at": [
+        "trinity-episcopal:chapel.headline"
+      ]
+    },
+    {
+      "t": "Chapelle K-8",
+      "of": "368dd96e",
+      "at": [
+        "trinity-episcopal:chapel.entries[0].title"
+      ]
+    },
+    {
+      "t": "« Toute la communauté de Trinity Episcopal School se réunit au gymnase chaque vendredi pour la chapelle K-8 ». Elle comprend de la musique, les Écritures et un message des aumôniers, du personnel ou de membres du clergé invités « de l’Église épiscopale et d’autres confessions. »",
+      "of": "93693892",
+      "at": [
+        "trinity-episcopal:chapel.entries[0].text"
+      ]
+    },
+    {
+      "t": "La plupart des semaines du calendrier 2026–27, elle a lieu de 8:05 à 8:45 a.m.",
+      "of": "a9dfa645",
+      "at": [
+        "trinity-episcopal:chapel.entries[0].muted"
+      ]
+    },
+    {
+      "t": "Les élèves du Middle School ont la chapelle chaque mercredi, de 8:05 à 8:30 a.m., au CCA (the Center for Community and the Arts). Avec Greet the Week et la chapelle K-8, ils ont un temps de culte « trois fois par semaine ».",
+      "of": "b10ba0cf",
+      "at": [
+        "trinity-episcopal:chapel.entries[1].text"
+      ]
+    },
+    {
+      "t": "Les élèves du Lower School ont aussi la chapelle « une semaine sur deux ». Au calendrier 2026–27, les niveaux K–2 se réunissent le mardi et les niveaux 3–5 le jeudi, de 8:05 à 8:30 a.m.",
+      "of": "6b0f3c7c",
+      "at": [
+        "trinity-episcopal:chapel.entries[2].text"
+      ]
+    },
+    {
+      "t": "Greet the Week",
+      "of": "12540bb7",
+      "at": [
+        "trinity-episcopal:chapel.entries[3].title"
+      ]
+    },
+    {
+      "t": "Le lundi matin, « l’école se rassemble en communauté pour commencer la semaine avec des chants, des versets de la Bible, le Notre Père et des annonces. »",
+      "of": "59e1df04",
+      "at": [
+        "trinity-episcopal:chapel.entries[3].text"
+      ]
+    },
+    {
+      "t": "Le calendrier 2026–27 le place dans la cour (Courtyard), de 8:05 à 8:30 a.m.",
+      "of": "fa083a5f",
+      "at": [
+        "trinity-episcopal:chapel.entries[3].muted"
+      ]
+    },
+    {
+      "t": "L’année liturgique et les autres confessions",
+      "of": "95746b10",
+      "at": [
+        "trinity-episcopal:chapel.entries[4].title"
+      ]
+    },
+    {
+      "t": "Des chapelles spéciales suivent « le calendrier liturgique de l’Église épiscopale ». Le calendrier 2026–27 compte deux chapelles K-8 avec eucharistie (sainte communion), en septembre et à la Toussaint. Les autres marquent notamment l’Avent, Lessons and Carols (lectures et chants de Noël), le mercredi des Cendres, le dimanche des Rameaux et Pâques.",
+      "of": "7d9b4dd5",
+      "at": [
+        "trinity-episcopal:chapel.entries[4].text"
+      ]
+    },
+    {
+      "t": "D’autres chapelles marquent le Hispanic Heritage Month (mois du patrimoine hispanique), le Black History Month (mois de l’histoire des Noirs), les grandes fêtes juives et Diwali.",
+      "of": "1e88302f",
+      "at": [
+        "trinity-episcopal:chapel.entries[4].muted"
+      ]
+    },
+    {
+      "t": "Les élèves animent",
+      "of": "44821af5",
+      "at": [
+        "trinity-episcopal:chapel.entries[5].title"
+      ]
+    },
+    {
+      "t": "« Les élèves participent activement à la chapelle, en nous guidant dans la prière, en lisant les Écritures et en faisant la musique. » L’école dit que les élèves conduisent « des offices par niveau et pour toute l’école ».",
+      "of": "bcf01572",
+      "at": [
+        "trinity-episcopal:chapel.entries[5].text"
+      ]
+    },
+    {
+      "t": "Un culte fondé sur le livre de prières.",
+      "of": "857c75b8",
+      "at": [
+        "trinity-episcopal:chapel.note.strong"
+      ]
+    },
+    {
+      "t": "Au Middle School, le culte suit le « Livre de la prière commune » (Book of Common Prayer, le livre de prières épiscopalien) et le Revised Common Lectionary (un calendrier commun des lectures bibliques).",
+      "of": "51b1b539",
+      "at": [
+        "trinity-episcopal:chapel.note.text"
+      ]
+    },
+    {
+      "t": "Les prédicateurs invités viennent d’« une diversité de traditions et d’expressions religieuses ».",
+      "of": "671531d7",
+      "at": [
+        "trinity-episcopal:chapel.note.muted"
+      ]
+    },
+    {
+      "t": "Les Faith Studies sont enseignées à chaque niveau, chaque semaine. Au Lower School, les classes étudient des récits de la Bible et d’autres confessions, et chaque niveau du Middle School a son propre cours.",
+      "of": "cfd056a7",
+      "at": [
+        "trinity-episcopal:classes.headline"
+      ]
+    },
+    {
+      "t": "« Tous les élèves de Trinity, à chaque niveau, reçoivent chaque semaine en classe un enseignement de Faith Studies. »",
+      "of": "af97caf4",
+      "at": [
+        "trinity-episcopal:classes.intro.text"
+      ]
+    },
+    {
+      "t": "Elles couvrent la Bible et les religions du monde, ainsi que des « pratiques, expériences et relations qui développent et fortifient leur foi en Dieu. »",
+      "of": "31125ef7",
+      "at": [
+        "trinity-episcopal:classes.intro.muted"
+      ]
+    },
+    {
+      "t": "chaque niveau, chaque semaine",
+      "of": "e0d1cae2",
+      "at": [
+        "trinity-episcopal:classes.groups[0].tally"
+      ]
+    },
+    {
+      "t": "Du Kindergarten à la 5e année",
+      "of": "5a20ecbe",
+      "at": [
+        "trinity-episcopal:classes.groups[0].rows[0].label"
+      ]
+    },
+    {
+      "t": "Les classes « écoutent et discutent les récits de la Bible ». Les élèves les relient à leurs propres histoires et à des « récits d’autres traditions religieuses. » Il y a aussi du temps pour réfléchir au service-learning et à la diversité.",
+      "of": "9c029509",
+      "at": [
+        "trinity-episcopal:classes.groups[0].rows[0].detail"
+      ]
+    },
+    {
+      "t": "un cours à chaque niveau",
+      "of": "12702826",
+      "at": [
+        "trinity-episcopal:classes.groups[1].tally"
+      ]
+    },
+    {
+      "t": "Hebrew Scriptures",
+      "of": "df4fefda",
+      "at": [
+        "trinity-episcopal:classes.groups[1].rows[0].label"
+      ]
+    },
+    {
+      "t": "Le cours de Faith Studies de 6e année. L’école n’en publie que le nom.",
+      "of": "c5e0b0b3",
+      "at": [
+        "trinity-episcopal:classes.groups[1].rows[0].detail"
+      ]
+    },
+    {
+      "t": "Christian Narratives",
+      "of": "07462a63",
+      "at": [
+        "trinity-episcopal:classes.groups[1].rows[1].label"
+      ]
+    },
+    {
+      "t": "Le cours de Faith Studies de 7e année. L’école n’en publie que le nom.",
+      "of": "ba717834",
+      "at": [
+        "trinity-episcopal:classes.groups[1].rows[1].detail"
+      ]
+    },
+    {
+      "t": "Le cours de Faith Studies de 8e année. L’école n’en publie que le nom.",
+      "of": "fe122719",
+      "at": [
+        "trinity-episcopal:classes.groups[1].rows[2].detail"
+      ]
+    },
+    {
+      "t": "La foi dans toutes les matières.",
+      "of": "305a88e1",
+      "at": [
+        "trinity-episcopal:classes.note.strong"
+      ]
+    },
+    {
+      "t": "« Les aumôniers de l’école travaillent de concert avec les enseignants pour intégrer les cours sur la foi et le service à la communauté dans les autres matières. »",
+      "of": "978a3748",
+      "at": [
+        "trinity-episcopal:classes.note.text"
+      ]
+    },
+    {
+      "t": "Deux retraites sont publiées : une retraite de 6e année à Camp Kanuga et une retraite Koinonia d’une journée pour le Middle School. L’école ne dit pas ce qui se passe lors de l’une ou de l’autre.",
+      "of": "59aa4c4c",
+      "at": [
+        "trinity-episcopal:retreats.headline"
+      ]
+    },
+    {
+      "t": "6e année : Camp Kanuga",
+      "of": "1aaf6b22",
+      "at": [
+        "trinity-episcopal:retreats.cells[0].title"
+      ]
+    },
+    {
+      "t": "La page Beyond the Classroom de l’école montre une « retraite de 6e année à Camp Kanuga, à Hendersonville ».",
+      "of": "c389b826",
+      "at": [
+        "trinity-episcopal:retreats.cells[0].text"
+      ]
+    },
+    {
+      "t": "Middle School : retraite Koinonia",
+      "of": "47668d53",
+      "at": [
+        "trinity-episcopal:retreats.cells[1].title"
+      ]
+    },
+    {
+      "t": "Le calendrier 2026–27 indiquait une « retraite de cohésion Koinonia du Middle School » (Middle School Koinonia Community Builder Retreat) d’une journée, à Crowders Mountain, à l’été 2026.",
+      "of": "1c2ece67",
+      "at": [
+        "trinity-episcopal:retreats.cells[1].text"
+      ]
+    },
+    {
+      "t": "Non décrit.",
+      "of": "ebfa96a5",
+      "at": [
+        "trinity-episcopal:retreats.note.strong"
+      ]
+    },
+    {
+      "t": "Les pages de l’école ne disent pas ce que comprennent les retraites, si tous les élèves y participent, ni si elles sont comprises dans les frais de scolarité.",
+      "of": "d1e0d921",
+      "at": [
+        "trinity-episcopal:retreats.note.text"
+      ]
+    },
+    {
+      "t": "Les élèves se réunissent en groupes animés par des adultes : des Tribes qui mêlent les niveaux 3–5 et des groupes de tutorat Koinonia au Middle School.",
+      "of": "92cc864c",
+      "at": [
+        "trinity-episcopal:groups.headline"
+      ]
+    },
+    {
+      "t": "12 Tribes of Trinity",
+      "of": "25bfd4b3",
+      "at": [
+        "trinity-episcopal:groups.entries[0].title"
+      ]
+    },
+    {
+      "t": "« Inspirées des 12 tribus d’Israël de la Bible, les Trinity Tribes sont des groupes mixtes d’élèves des niveaux 3-5 ». Les élèves de différents niveaux apprennent à se connaître. « Chaque Tribe est animée par 2 membres adultes du staculty. »",
+      "of": "80ae645f",
+      "at": [
+        "trinity-episcopal:groups.entries[0].text"
+      ]
+    },
+    {
+      "t": "L’école appelle ses enseignants et son personnel le « staculty ».",
+      "of": "1fcfdafa",
+      "at": [
+        "trinity-episcopal:groups.entries[0].muted"
+      ]
+    },
+    {
+      "t": "Groupes de tutorat Koinonia",
+      "of": "8a5eed3a",
+      "at": [
+        "trinity-episcopal:groups.entries[1].title"
+      ]
+    },
+    {
+      "t": "Les élèves du Middle School nouent « des relations plus profondes avec leurs camarades et leurs enseignants dans leurs groupes de tutorat Koinonia. »",
+      "of": "0baf8092",
+      "at": [
+        "trinity-episcopal:groups.entries[1].text"
+      ]
+    },
+    {
+      "t": "Le School Profile 2026–27 cite les Koinonia Representatives (représentants Koinonia) parmi les clubs et groupes du Middle School.",
+      "of": "a01ce79a",
+      "at": [
+        "trinity-episcopal:groups.entries[1].muted"
+      ]
+    },
+    {
+      "t": "Spirituality and Chapel Music",
+      "of": "1472cb99",
+      "at": [
+        "trinity-episcopal:groups.entries[2].title"
+      ]
+    },
+    {
+      "t": "Un club du Middle School qui figure sur la liste du School Profile 2026–27. Aucune page 2026–27 ne le décrit.",
+      "of": "34237db9",
+      "at": [
+        "trinity-episcopal:groups.entries[2].text"
+      ]
+    },
+    {
+      "t": "La mission de Trinity, son identité épiscopale et les convictions qui sous-tendent son travail sur l’appartenance, dans les mots de l’école. Elle ne publie aucune déclaration de foi ni aucun credo.",
+      "of": "a1d20631",
+      "at": [
+        "trinity-episcopal:beliefs.headline"
+      ]
+    },
+    {
+      "t": "« Trinity Episcopal School s’engage envers toute l’ampleur de la tradition épiscopale, dans son unité comme dans sa diversité. Un élève de Trinity Episcopal School est appelé à viser l’excellence scolaire, tout en étant honoré comme une personne au potentiel unique. Tandis que les enseignants et les familles influencent de jeunes vies, les élèves eux-mêmes sont reconnus comme des ambassadeurs de la grâce, et comme des citoyens qui vivent et enseignent une éthique du service et du respect d’autrui. Un élève de Trinity Episcopal School est formé à l’exemple du Christ et à prendre soin, en bon intendant, d’un corps sain, d’une âme vivante et d’un esprit capable de discernement. »",
+      "of": "929394f0",
+      "at": [
+        "trinity-episcopal:beliefs.mission"
+      ]
+    },
+    {
+      "t": "L’identité, c’est la dignité accordée à tous : il s’agit de traiter chacun comme un enfant de Dieu",
+      "of": "1e760fb2",
+      "at": [
+        "trinity-episcopal:beliefs.tenets[0]"
+      ]
+    },
+    {
+      "t": "La diversité, c’est la variété des personnes et des points de vue issus d’horizons différents",
+      "of": "b6428ea2",
+      "at": [
+        "trinity-episcopal:beliefs.tenets[1]"
+      ]
+    },
+    {
+      "t": "L’appartenance, c’est créer une communauté accueillante où chacun sent qu’il a sa place",
+      "of": "71630edb",
+      "at": [
+        "trinity-episcopal:beliefs.tenets[2]"
+      ]
+    },
+    {
+      "t": "L’équité, c’est la justice et le soutien apporté à chaque personne selon ce dont il ou elle a besoin",
+      "of": "dcd850cc",
+      "at": [
+        "trinity-episcopal:beliefs.tenets[3]"
+      ]
+    },
+    {
+      "t": "Qui suis-je ?",
+      "of": "79a0ce45",
+      "at": [
+        "trinity-episcopal:beliefs.outcomes[0].name"
+      ]
+    },
+    {
+      "t": "Je suis un enfant de Dieu.",
+      "of": "9e17d13c",
+      "at": [
+        "trinity-episcopal:beliefs.outcomes[0].text"
+      ]
+    },
+    {
+      "t": "Qui es-tu ?",
+      "of": "304fa77b",
+      "at": [
+        "trinity-episcopal:beliefs.outcomes[1].name"
+      ]
+    },
+    {
+      "t": "Je reconnais tes différences et tes dons.",
+      "of": "ecc9f9c4",
+      "at": [
+        "trinity-episcopal:beliefs.outcomes[1].text"
+      ]
+    },
+    {
+      "t": "Qui sommes-nous ensemble ?",
+      "of": "096416c0",
+      "at": [
+        "trinity-episcopal:beliefs.outcomes[2].name"
+      ]
+    },
+    {
+      "t": "Nous prenons soin les uns des autres comme un seul peuple.",
+      "of": "fdbbbd43",
+      "at": [
+        "trinity-episcopal:beliefs.outcomes[2].text"
+      ]
+    },
+    {
+      "t": "À quoi sommes-nous appelés ?",
+      "of": "b28c459b",
+      "at": [
+        "trinity-episcopal:beliefs.outcomes[3].name"
+      ]
+    },
+    {
+      "t": "En tant que serviteurs de Dieu, notre but est de rechercher la justice, de pratiquer la bonté et de marcher humblement.",
+      "of": "56311002",
+      "at": [
+        "trinity-episcopal:beliefs.outcomes[3].text"
+      ]
+    },
+    {
+      "t": "Nourrir la spiritualité.",
+      "of": "3bd68070",
+      "at": [
+        "trinity-episcopal:beliefs.note.strong"
+      ]
+    },
+    {
+      "t": "L’une des trois valeurs fondamentales, avec former des élèves savants et accueillir la diversité : « Nous observons les rites précieux de l’Église épiscopale, y compris sa tradition de raison, d’ouverture et d’acceptation. »",
+      "of": "8ef996e3",
+      "at": [
+        "trinity-episcopal:beliefs.note.text"
+      ]
+    },
+    {
+      "t": "« Trinity Episcopal School a été fondée sur les enseignements et l’exemple de Jésus, et sur la riche tradition éducative de l’Église épiscopale. »",
+      "of": "3a93d74a",
+      "at": [
+        "trinity-episcopal:beliefs.note.muted"
+      ]
+    },
+    {
+      "t": "Familles de toutes confessions",
+      "of": "e6c25754",
+      "at": [
+        "trinity-episcopal:families.groups[0].rows[0].label"
+      ]
+    },
+    {
+      "t": "L’école nourrit la spiritualité des élèves, « qu’ils viennent d’une tradition religieuse particulière ou d’aucun milieu religieux ».",
+      "of": "d7336d55",
+      "at": [
+        "trinity-episcopal:families.groups[0].rows[0].detail"
+      ]
+    },
+    {
+      "t": "Pas pour convertir",
+      "of": "24a960bc",
+      "at": [
+        "trinity-episcopal:families.groups[0].rows[1].label"
+      ]
+    },
+    {
+      "t": "« La formation est une exploration, non un endoctrinement. Notre mission n’est pas de convertir, mais plutôt d’élargir les horizons des élèves et de leur donner l’audace de penser en profondeur, d’accueillir largement et de vivre noblement. »",
+      "of": "dcdaa5f9",
+      "at": [
+        "trinity-episcopal:families.groups[0].rows[1].detail"
+      ]
+    },
+    {
+      "t": "Religion et admission",
+      "of": "76e353d2",
+      "at": [
+        "trinity-episcopal:families.groups[0].rows[2].label"
+      ]
+    },
+    {
+      "t": "L’école « admet des élèves de toute race, couleur, religion, origine nationale et ethnique », selon son School Profile 2026–27.",
+      "of": "3dc40dab",
+      "at": [
+        "trinity-episcopal:families.groups[0].rows[2].detail"
+      ]
+    },
+    {
+      "t": "Les étapes de la candidature",
+      "of": "1a15c09d",
+      "at": [
+        "trinity-episcopal:families.groups[0].rows[3].label"
+      ]
+    },
+    {
+      "t": "Une candidature en ligne avec des frais de $100, une évaluation, des recommandations d’enseignants, les relevés de notes des niveaux 1–8, une visite et un entretien de suivi. Aucune étape liée à la foi n’est indiquée.",
+      "of": "8baf7553",
+      "at": [
+        "trinity-episcopal:families.groups[0].rows[3].detail"
+      ]
+    },
+    {
+      "t": "Questions sur la foi dans la candidature",
+      "of": "96117082",
+      "at": [
+        "trinity-episcopal:families.groups[0].rows[4].label"
+      ]
+    },
+    {
+      "t": "La candidature en ligne se trouve derrière un accès réservé. Les pages publiques ne disent pas si elle pose des questions sur la religion.",
+      "of": "a2973566",
+      "at": [
+        "trinity-episcopal:families.groups[0].rows[4].detail"
+      ]
+    },
+    {
+      "t": "Aide financière",
+      "of": "d9077902",
+      "at": [
+        "trinity-episcopal:families.groups[0].rows[5].label"
+      ]
+    },
+    {
+      "t": "Les aides sont accordées « en fonction du besoin démontré », et en faire la demande « n’a aucune incidence sur l’admission. » Aucune condition de foi n’est indiquée.",
+      "of": "bbee21f4",
+      "at": [
+        "trinity-episcopal:families.groups[0].rows[5].detail"
+      ]
+    },
+    {
+      "t": "Faith Studies",
+      "of": "d2063546",
+      "at": [
+        "trinity-episcopal:families.groups[1].rows[0].label"
+      ]
+    },
+    {
+      "t": "Chaque niveau suit des Faith Studies chaque semaine.",
+      "of": "45b70a09",
+      "at": [
+        "trinity-episcopal:families.groups[1].rows[0].detail"
+      ]
+    },
+    {
+      "t": "Chapelle",
+      "of": "2b5c68ee",
+      "at": [
+        "trinity-episcopal:families.groups[1].rows[1].label"
+      ]
+    },
+    {
+      "t": "« Toute la communauté de Trinity Episcopal School se réunit » pour la chapelle K-8 le vendredi.",
+      "of": "2a739ebb",
+      "at": [
+        "trinity-episcopal:families.groups[1].rows[1].detail"
+      ]
+    },
+    {
+      "t": "Demander une dispense",
+      "of": "1f951b06",
+      "at": [
+        "trinity-episcopal:families.groups[1].rows[2].label"
+      ]
+    },
+    {
+      "t": "Les pages publiques ne disent pas si une famille peut faire dispenser un enfant de la chapelle ou des Faith Studies.",
+      "of": "5a430a81",
+      "at": [
+        "trinity-episcopal:families.groups[1].rows[2].detail"
+      ]
+    },
+    {
+      "t": "L’Honor Code (code d’honneur)",
+      "of": "1ceee0f1",
+      "at": [
+        "trinity-episcopal:families.groups[1].rows[3].label"
+      ]
+    },
+    {
+      "t": "Les élèves l’apprennent dès le Kindergarten. Le Middle School Pledge (l’engagement du Middle School) dit : « En tant qu’enfant de Dieu, je m’engage à ne pas avoir triché en donnant ou en recevant de l’aide pour ce travail, y compris par le plagiat. De plus, je n’ai connaissance d’aucune violation de cet engagement par d’autres élèves. »",
+      "of": "52105445",
+      "at": [
+        "trinity-episcopal:families.groups[1].rows[3].detail"
+      ]
+    },
+    {
+      "t": "Aucun guide des familles, contrat d’inscription ou engagement des parents ne figure sur les pages publiques de l’école.",
+      "of": "19faaf0e",
+      "at": [
+        "trinity-episcopal:families.groups[1].rows[4].detail"
+      ]
+    },
+    {
+      "t": "Les valeurs du personnel",
+      "of": "467ea989",
+      "at": [
+        "trinity-episcopal:families.groups[2].rows[0].label"
+      ]
+    },
+    {
+      "t": "Les offres d’emploi demandent « un engagement envers nos trois valeurs principales : le savoir, la diversité et la spiritualité ».",
+      "of": "a3cb2463",
+      "at": [
+        "trinity-episcopal:families.groups[2].rows[0].detail"
+      ]
+    },
+    {
+      "t": "La foi du personnel",
+      "of": "a4853f1d",
+      "at": [
+        "trinity-episcopal:families.groups[2].rows[1].label"
+      ]
+    },
+    {
+      "t": "Les pages publiques ne disent pas si le personnel doit partager une foi.",
+      "of": "2ed41ff6",
+      "at": [
+        "trinity-episcopal:families.groups[2].rows[1].detail"
+      ]
+    },
+    {
+      "t": "Les pages publiques ne disent pas si les administrateurs doivent partager une foi, ni comment ils sont choisis. L’un des administrateurs est membre du clergé.",
+      "of": "f4f0c05b",
+      "at": [
+        "trinity-episcopal:families.groups[2].rows[2].detail"
+      ]
+    },
+    {
+      "t": "Appartenance religieuse.",
+      "of": "80d582e8",
+      "at": [
+        "trinity-episcopal:families.note.strong"
+      ]
+    },
+    {
+      "t": "Le School Profile 2026–27 indique 75% de chrétiens, dont 14% d’épiscopaliens, et 4% sans religion.",
+      "of": "5be44061",
+      "at": [
+        "trinity-episcopal:families.note.text"
+      ]
+    },
+    {
+      "t": "16% sont indiqués comme non déclarés.",
+      "of": "51ff82d2",
+      "at": [
+        "trinity-episcopal:families.note.muted"
+      ]
+    },
+    {
+      "t": "Chaque niveau, du Kindergarten à la 7e année, travaille avec un partenaire associatif nommé, 10 au total, et la 8e année se termine par un voyage de plaidoyer à Washington, D.C.",
+      "of": "9b3b5b4b",
+      "at": [
+        "trinity-episcopal:service.headline"
+      ]
+    },
+    {
+      "t": "Nourish Up",
+      "of": "cf566818",
+      "at": [
+        "trinity-episcopal:service.entries[0].title",
+        "trinity-episcopal:service.entries[1].title"
+      ]
+    },
+    {
+      "t": "Les élèves de Kindergarten livrent des repas chaque semaine dans le cadre du programme Meals on Wheels.",
+      "of": "f6c604cf",
+      "at": [
+        "trinity-episcopal:service.entries[0].text"
+      ]
+    },
+    {
+      "t": "Les élèves de première année aident à approvisionner la Nourish Up Food Pantry (banque alimentaire) de la First Presbyterian Church, et ils mènent la collecte alimentaire de l’école en novembre.",
+      "of": "e5254991",
+      "at": [
+        "trinity-episcopal:service.entries[1].text"
+      ]
+    },
+    {
+      "t": "InReach",
+      "of": "8becb1c5",
+      "at": [
+        "trinity-episcopal:service.entries[2].title"
+      ]
+    },
+    {
+      "t": "Les élèves de deuxième année nouent des amitiés avec des adultes en situation de handicap, dans un cours d’auto-représentation. Les visiteurs d’InReach viennent à Trinity une fois par mois.",
+      "of": "731c8907",
+      "at": [
+        "trinity-episcopal:service.entries[2].text"
+      ]
+    },
+    {
+      "t": "Roof Above",
+      "of": "9ee94822",
+      "at": [
+        "trinity-episcopal:service.entries[3].title"
+      ]
+    },
+    {
+      "t": "Chaque mois, les élèves de troisième année « marchent un mile jusqu’à l’Urban Ministry Center, où ils travaillent auprès de nos voisins sans abri de Charlotte. »",
+      "of": "25537e65",
+      "at": [
+        "trinity-episcopal:service.entries[3].text"
+      ]
+    },
+    {
+      "t": "Children of the World Learning Center",
+      "of": "f6302a83",
+      "at": [
+        "trinity-episcopal:service.entries[4].title"
+      ]
+    },
+    {
+      "t": "Les élèves de quatrième année découvrent comment grandissent les enfants d’âge préscolaire et comment fonctionne l’enseignement bilingue.",
+      "of": "193b8fa1",
+      "at": [
+        "trinity-episcopal:service.entries[4].text"
+      ]
+    },
+    {
+      "t": "Galilee Ministries of East Charlotte",
+      "of": "14dd2b13",
+      "at": [
+        "trinity-episcopal:service.entries[5].title"
+      ]
+    },
+    {
+      "t": "Elle sert des réfugiés, des immigrants, des migrants et des voisins d’East Charlotte. L’école la décrit comme « une mission particulière du diocèse épiscopal de Caroline du Nord ».",
+      "of": "b358aac3",
+      "at": [
+        "trinity-episcopal:service.entries[5].text"
+      ]
+    },
+    {
+      "t": "Feeding Our Neighbors (nourrir nos voisins)",
+      "of": "f03b5766",
+      "at": [
+        "trinity-episcopal:service.entries[6].title"
+      ]
+    },
+    {
+      "t": "Partenaires : 8th Street Friendship Garden, Charlotte Community ToolBank et Nourish Up.",
+      "of": "a8638403",
+      "at": [
+        "trinity-episcopal:service.entries[6].text"
+      ]
+    },
+    {
+      "t": "Understanding Our Neighbors (comprendre nos voisins)",
+      "of": "f52bdd10",
+      "at": [
+        "trinity-episcopal:service.entries[7].title"
+      ]
+    },
+    {
+      "t": "Partenaires : Crisis Assistance Ministry, Hope Haven et First Ward Child Development Center.",
+      "of": "ad12a167",
+      "at": [
+        "trinity-episcopal:service.entries[7].text"
+      ]
+    },
+    {
+      "t": "Plaidoyer et action sociale",
+      "of": "c97c1779",
+      "at": [
+        "trinity-episcopal:service.entries[8].title"
+      ]
+    },
+    {
+      "t": "Une année de travail de plaidoyer, « qui culmine avec un voyage de plaidoyer de fin de parcours à Washington, DC. »",
+      "of": "e2db1bd7",
+      "at": [
+        "trinity-episcopal:service.entries[8].text"
+      ]
+    },
+    {
+      "t": "Le voyage a lieu au printemps.",
+      "of": "4609313e",
+      "at": [
+        "trinity-episcopal:service.entries[8].muted"
+      ]
+    },
+    {
+      "t": "Le service comme vocation.",
+      "of": "c3246253",
+      "at": [
+        "trinity-episcopal:service.note.strong"
+      ]
+    },
+    {
+      "t": "« Notre responsabilité d’enfants de Dieu affirme notre engagement envers l’action solidaire et le service des autres. »",
+      "of": "c9727471",
+      "at": [
+        "trinity-episcopal:service.note.text"
+      ]
+    },
+    {
+      "t": "L’école ne publie aucune obligation d’heures de service.",
+      "of": "9095b79d",
+      "at": [
+        "trinity-episcopal:service.note.muted"
+      ]
+    },
+    {
+      "t": "Les trois aumôniers de Trinity et son assistant(e) de musique pour la chapelle, chacun avec l’adresse e-mail qu’indique l’annuaire de l’école.",
+      "of": "6bc38ff3",
+      "at": [
+        "trinity-episcopal:staff.headline"
+      ]
+    },
+    {
+      "t": "Aumônier(ère) principal(e)",
+      "of": "e4ab9ab3",
+      "at": [
+        "trinity-episcopal:staff.people[0].role"
+      ]
+    },
+    {
+      "t": "Aumônier(ère) du Middle School et de la musique",
+      "of": "dd442490",
+      "at": [
+        "trinity-episcopal:staff.people[1].role"
+      ]
+    },
+    {
+      "t": "Aumônier(ère) du Lower School et doyen(ne) de la vie communautaire",
+      "of": "5c9dc5e5",
+      "at": [
+        "trinity-episcopal:staff.people[2].role"
+      ]
+    },
+    {
+      "t": "Assistant(e) de musique pour la chapelle du Lower School et assistant(e) pédagogique en 4e année",
+      "of": "dbd81b31",
+      "at": [
+        "trinity-episcopal:staff.people[3].role"
+      ]
+    },
+    {
+      "t": "Dans l’équipe de direction.",
+      "of": "c05b7164",
+      "at": [
+        "trinity-episcopal:staff.note.strong"
+      ]
+    },
+    {
+      "t": "L’aumônier(ère) principal(e) fait partie des principaux responsables de l’école.",
+      "of": "34c188f2",
+      "at": [
+        "trinity-episcopal:staff.note.muted"
+      ]
+    },
+    {
+      "t": "L’école ne publie aucune étude biblique ni aucun groupe de prière pour les parents. Voici les moments liés à la foi, sur ses pages, qui incluent les familles.",
+      "of": "08c2aedb",
+      "at": [
+        "trinity-episcopal:parents.headline"
+      ]
+    },
+    {
+      "t": "Un café avec l’évêque",
+      "of": "bb764661",
+      "at": [
+        "trinity-episcopal:parents.entries[0].title"
+      ]
+    },
+    {
+      "t": "Le calendrier 2026–27 indiquait un « café des parents avec Bishop Sam Rodman » le 30 octobre, après la chapelle de la Toussaint avec eucharistie, ce matin-là.",
+      "of": "a5c28fc6",
+      "at": [
+        "trinity-episcopal:parents.entries[0].text"
+      ]
+    },
+    {
+      "t": "La chapelle du Grandfriends’ Day",
+      "of": "1b4e84f6",
+      "at": [
+        "trinity-episcopal:parents.entries[1].title"
+      ]
+    },
+    {
+      "t": "Les Grandfriends (grands-parents et amis proches) viennent « chaque mois de mai ». Le calendrier 2026–27 prévoit une chapelle K-8 pour le Grandfriends’ Day le 7 mai 2027, à 10:30 a.m., au gymnase.",
+      "of": "d30a2a60",
+      "at": [
+        "trinity-episcopal:parents.entries[1].text"
+      ]
+    },
+    {
+      "t": "Servir avec les élèves de première année",
+      "of": "4fed2feb",
+      "at": [
+        "trinity-episcopal:parents.entries[2].title"
+      ]
+    },
+    {
+      "t": "Les élèves de première année « et leurs parents auront l’occasion de livrer des courses à nos voisins qui ne peuvent pas se procurer de nourriture en raison de leur âge ou d’une infirmité. »",
+      "of": "11e2f308",
+      "at": [
+        "trinity-episcopal:parents.entries[2].text"
+      ]
+    },
+    {
+      "t": "Conduire les élèves chez les partenaires de service",
+      "of": "5705a185",
+      "at": [
+        "trinity-episcopal:parents.entries[3].title"
+      ]
+    },
+    {
+      "t": "Les parents font du bénévolat, « notamment en conduisant les élèves chez leurs partenaires de service-learning. »",
+      "of": "60a988bf",
+      "at": [
+        "trinity-episcopal:parents.entries[3].text"
+      ]
+    },
+    {
+      "t": "Des questions à poser lors d’une visite ou de l’entretien de suivi, à partir de ce que les pages publiques de l’école laissent sans réponse.",
+      "of": "cadbf999",
+      "at": [
+        "trinity-episcopal:ask.headline"
+      ]
+    },
+    {
+      "t": "La chapelle est-elle obligatoire pour chaque élève ? Une famille peut-elle faire dispenser son enfant de la chapelle ou des Faith Studies ?",
+      "of": "2fb69d97",
+      "at": [
+        "trinity-episcopal:ask.questions[0]"
+      ]
+    },
+    {
+      "t": "La candidature en ligne ou l’entretien de suivi posent-ils des questions sur notre foi ou notre Église ?",
+      "of": "b65cc9d6",
+      "at": [
+        "trinity-episcopal:ask.questions[1]"
+      ]
+    },
+    {
+      "t": "Qui enseigne les Faith Studies à chaque niveau, et combien de temps durent-elles chaque semaine ?",
+      "of": "5b2554f4",
+      "at": [
+        "trinity-episcopal:ask.questions[2]"
+      ]
+    },
+    {
+      "t": "Que couvrent Hebrew Scriptures, Christian Narratives et World Religions en 6e, 7e et 8e année ?",
+      "of": "ca33e0fb",
+      "at": [
+        "trinity-episcopal:ask.questions[3]"
+      ]
+    },
+    {
+      "t": "À quelle fréquence l’eucharistie est-elle célébrée à l’école, et qui peut recevoir la communion ?",
+      "of": "fe246a4d",
+      "at": [
+        "trinity-episcopal:ask.questions[4]"
+      ]
+    },
+    {
+      "t": "Les parents sont-ils les bienvenus à la chapelle du vendredi ?",
+      "of": "91518398",
+      "at": [
+        "trinity-episcopal:ask.questions[5]"
+      ]
+    },
+    {
+      "t": "Que se passe-t-il pendant la retraite de 6e année à Camp Kanuga ? Tous les élèves de 6e année y vont-ils, et est-elle comprise dans les frais de scolarité ?",
+      "of": "ec22a45d",
+      "at": [
+        "trinity-episcopal:ask.questions[6]"
+      ]
+    },
+    {
+      "t": "La retraite Koinonia concerne-t-elle tout le Middle School ? Les groupes Koinonia prient-ils ou parlent-ils de la foi ?",
+      "of": "543a412e",
+      "at": [
+        "trinity-episcopal:ask.questions[7]"
+      ]
+    },
+    {
+      "t": "Trinity est-elle rattachée à une paroisse ou à un diocèse épiscopal, par exemple par son conseil d’administration ?",
+      "of": "f15cd3cf",
+      "at": [
+        "trinity-episcopal:ask.questions[8]"
+      ]
+    },
+    {
+      "t": "Que récompense le Spirituality Award ?",
+      "of": "efc396c4",
+      "at": [
+        "trinity-episcopal:ask.questions[9]"
+      ]
+    },
+    {
+      "t": "Qu’est-ce que le club Spirituality and Chapel Music, et qui peut y participer ?",
+      "of": "878322a2",
+      "at": [
+        "trinity-episcopal:ask.questions[10]"
+      ]
+    },
+    {
+      "t": "Existe-t-il un groupe de prière, une étude biblique ou un autre programme de foi pour les parents ?",
+      "of": "af8da15d",
+      "at": [
+        "trinity-episcopal:ask.questions[11]"
+      ]
+    },
+    {
+      "t": "Votre calendrier imprimable indique une chapelle du Jeudi saint le 25 mars 2027, mais pas le calendrier en ligne. A-t-elle bien lieu ?",
+      "of": "5c548e5e",
+      "at": [
+        "trinity-episcopal:ask.questions[12]"
+      ]
+    },
+    {
+      "t": "30 novembre 2026",
+      "of": "890a5dc0",
+      "at": [
+        "trinity-episcopal:ask.asOf"
       ]
     }
   ]

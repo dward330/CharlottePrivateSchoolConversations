@@ -104,7 +104,8 @@
       "text": "Lower School chapel",
       "of": "00c05305",
       "at": [
-        "charlotte-christian:chapel.entries[0].title"
+        "charlotte-christian:chapel.entries[0].title",
+        "trinity-episcopal:chapel.entries[2].title"
       ],
       "t": "Chapèl Lower School"
     },
@@ -128,7 +129,8 @@
       "text": "Middle School chapel",
       "of": "16378e57",
       "at": [
-        "charlotte-christian:chapel.entries[1].title"
+        "charlotte-christian:chapel.entries[1].title",
+        "trinity-episcopal:chapel.entries[1].title"
       ],
       "t": "Chapèl Middle School"
     },
@@ -283,7 +285,8 @@
       "of": "0921a0ca",
       "at": [
         "charlotte-christian:classes.groups[0].name",
-        "covenant-day:classes.groups[0].name"
+        "covenant-day:classes.groups[0].name",
+        "trinity-episcopal:classes.groups[0].name"
       ],
       "t": "Lower School"
     },
@@ -409,7 +412,8 @@
         "charlotte-christian:classes.groups[1].name",
         "covenant-day:classes.groups[1].name",
         "carmel-christian:classes.groups[1].name",
-        "hickory-grove-christian:classes.groups[1].name"
+        "hickory-grove-christian:classes.groups[1].name",
+        "trinity-episcopal:classes.groups[1].name"
       ],
       "t": "Middle School"
     },
@@ -557,7 +561,8 @@
       "text": "World Religions",
       "of": "a0cf6333",
       "at": [
-        "charlotte-christian:classes.groups[2].rows[3].label"
+        "charlotte-christian:classes.groups[2].rows[3].label",
+        "trinity-episcopal:classes.groups[1].rows[2].label"
       ],
       "t": "World Religions"
     },
@@ -961,7 +966,8 @@
         "charlotte-catholic:families.headline",
         "covenant-day:families.headline",
         "carmel-christian:families.headline",
-        "hickory-grove-christian:families.headline"
+        "hickory-grove-christian:families.headline",
+        "trinity-episcopal:families.headline"
       ],
       "t": "Sa paj piblik lekòl la di sou lafwa lè w ap aplike ak lè ou fin enskri, ak sa yo pa di."
     },
@@ -973,7 +979,8 @@
         "charlotte-catholic:families.groups[0].name",
         "covenant-day:families.groups[0].name",
         "carmel-christian:families.groups[0].name",
-        "hickory-grove-christian:families.groups[0].name"
+        "hickory-grove-christian:families.groups[0].name",
+        "trinity-episcopal:families.groups[0].name"
       ],
       "t": "Lè w ap aplike"
     },
@@ -2626,7 +2633,8 @@
       "at": [
         "charlotte-catholic:families.groups[1].name",
         "covenant-day:families.groups[1].name",
-        "carmel-christian:families.groups[1].name"
+        "carmel-christian:families.groups[1].name",
+        "trinity-episcopal:families.groups[1].name"
       ],
       "t": "Yon fwa ou enskri"
     },
@@ -4189,7 +4197,8 @@
       "text": "A family agreement",
       "of": "c0c10560",
       "at": [
-        "covenant-day:families.groups[1].rows[3].label"
+        "covenant-day:families.groups[1].rows[3].label",
+        "trinity-episcopal:families.groups[1].rows[4].label"
       ],
       "t": "Yon akò fanmi"
     },
@@ -4205,7 +4214,8 @@
       "text": "For staff and trustees",
       "of": "6e6ff958",
       "at": [
-        "covenant-day:families.groups[2].name"
+        "covenant-day:families.groups[2].name",
+        "trinity-episcopal:families.groups[2].name"
       ],
       "t": "Pou anplwaye ak manm konsèy administrasyon"
     },
@@ -4229,7 +4239,8 @@
       "text": "Trustees",
       "of": "24f7a214",
       "at": [
-        "covenant-day:families.groups[2].rows[1].label"
+        "covenant-day:families.groups[2].rows[1].label",
+        "trinity-episcopal:families.groups[2].rows[2].label"
       ],
       "t": "Manm konsèy administrasyon"
     },
@@ -7488,6 +7499,1255 @@
         "hickory-grove-christian:ask.questions[11]"
       ],
       "t": "Èske nou ka li Parent-Student Handbook la anvan nou enskri?"
+    },
+    {
+      "text": "Trinity Episcopal School says it “welcomes all to our community.” Every grade has Faith Studies each week, and the whole school meets for chapel on Fridays.",
+      "of": "ce235366",
+      "at": [
+        "trinity-episcopal:lead.strong"
+      ],
+      "t": "Trinity Episcopal School di li “akeyi tout moun nan kominote nou an.” Chak klas gen Faith Studies chak semèn, epi tout lekòl la reyini pou chapèl chak vandredi."
+    },
+    {
+      "text": "Its roots are “in the Episcopal Church”. The school says “Our mission is not to convert” and publishes no statement of faith.",
+      "of": "5bf89382",
+      "at": [
+        "trinity-episcopal:lead.muted"
+      ],
+      "t": "Rasin li yo “nan Legliz Episkopal la”. Lekòl la di “Misyon nou se pa konvèti moun” epi li pa pibliye okenn deklarasyon lafwa."
+    },
+    {
+      "text": "Faith Studies in every grade",
+      "of": "ddf8b8a1",
+      "at": [
+        "trinity-episcopal:stats[0].label"
+      ],
+      "t": "Faith Studies nan chak klas"
+    },
+    {
+      "text": "taught in class each week",
+      "of": "edf40f62",
+      "at": [
+        "trinity-episcopal:stats[0].note"
+      ],
+      "t": "yo anseye l nan klas chak semèn"
+    },
+    {
+      "text": "school chaplains",
+      "of": "e1490102",
+      "at": [
+        "trinity-episcopal:stats[1].label"
+      ],
+      "t": "chaplen lekòl"
+    },
+    {
+      "text": "a head chaplain and one for each division",
+      "of": "a14ed6ca",
+      "at": [
+        "trinity-episcopal:stats[1].note"
+      ],
+      "t": "yon chaplen prensipal ak youn pou chak divizyon"
+    },
+    {
+      "text": "worship times a week in Middle School",
+      "of": "9a726dd8",
+      "at": [
+        "trinity-episcopal:stats[2].label"
+      ],
+      "t": "fwa adorasyon pa semèn nan Middle School"
+    },
+    {
+      "text": "Monday, Wednesday and Friday",
+      "of": "5f81d3c9",
+      "at": [
+        "trinity-episcopal:stats[2].note"
+      ],
+      "t": "Lendi, mèkredi ak vandredi"
+    },
+    {
+      "text": "service-learning partners",
+      "of": "a371977c",
+      "at": [
+        "trinity-episcopal:stats[3].label"
+      ],
+      "t": "patnè sèvis-aprantisaj"
+    },
+    {
+      "text": "with a partner for each grade from K to 7",
+      "of": "cbd031dc",
+      "at": [
+        "trinity-episcopal:stats[3].note"
+      ],
+      "t": "ak yon patnè pou chak klas, soti K rive 7"
+    },
+    {
+      "text": "The whole school meets for chapel on Fridays. Each division also has its own chapel, and the week starts with Greet the Week on Mondays.",
+      "of": "60b876eb",
+      "at": [
+        "trinity-episcopal:chapel.headline"
+      ],
+      "t": "Tout lekòl la reyini pou chapèl chak vandredi. Chak divizyon gen pwòp chapèl pa li tou, epi semèn nan kòmanse ak Greet the Week chak lendi."
+    },
+    {
+      "text": "K-8 Chapel",
+      "of": "368dd96e",
+      "at": [
+        "trinity-episcopal:chapel.entries[0].title"
+      ],
+      "t": "Chapèl K-8"
+    },
+    {
+      "text": "“The entire Trinity Episcopal School community gathers in the Gym every Friday for K-8 Chapel”. It has music, Scripture and a message from the chaplains, staff or visiting clergy “from the Episcopal Church and other faiths.”",
+      "of": "93693892",
+      "at": [
+        "trinity-episcopal:chapel.entries[0].text"
+      ],
+      "t": "“Tout kominote Trinity Episcopal School la reyini nan Gym nan chak vandredi pou Chapèl K-8”. Li gen mizik, Ekriti, ak yon mesaj chaplen yo, anplwaye yo oswa manm klèje envite bay. Klèje sa yo soti “nan Legliz Episkopal la ak nan lòt relijyon.”"
+    },
+    {
+      "text": "Most weeks on the 2026–27 calendar, it runs from 8:05 to 8:45 a.m.",
+      "of": "a9dfa645",
+      "at": [
+        "trinity-episcopal:chapel.entries[0].muted"
+      ],
+      "t": "Pifò semèn sou kalandriye 2026–27 la, li fèt soti 8:05 rive 8:45 a.m."
+    },
+    {
+      "text": "Middle schoolers have chapel every Wednesday, 8:05 to 8:30 a.m., in the CCA (the Center for Community and the Arts). With Greet the Week and K-8 Chapel, they worship “three times a week”.",
+      "of": "b10ba0cf",
+      "at": [
+        "trinity-episcopal:chapel.entries[1].text"
+      ],
+      "t": "Elèv Middle School yo gen chapèl chak mèkredi, 8:05 rive 8:30 a.m., nan CCA (Center for Community and the Arts). Avèk Greet the Week ak Chapèl K-8, yo fè adorasyon “twa fwa pa semèn”."
+    },
+    {
+      "text": "Lower School students also have chapel “biweekly”. On the 2026–27 calendar, grades K–2 meet on Tuesdays and grades 3–5 on Thursdays, 8:05 to 8:30 a.m.",
+      "of": "6b0f3c7c",
+      "at": [
+        "trinity-episcopal:chapel.entries[2].text"
+      ],
+      "t": "Elèv Lower School yo gen chapèl tou “chak de semèn”. Sou kalandriye 2026–27 la, klas K–2 reyini chak madi epi klas 3–5 chak jedi, 8:05 rive 8:30 a.m."
+    },
+    {
+      "text": "Greet the Week",
+      "of": "12540bb7",
+      "at": [
+        "trinity-episcopal:chapel.entries[3].title"
+      ],
+      "t": "Greet the Week"
+    },
+    {
+      "text": "On Monday mornings “the school gathers as a community to begin the week with songs, Bible verses, the Lord’s Prayer and announcements.”",
+      "of": "59e1df04",
+      "at": [
+        "trinity-episcopal:chapel.entries[3].text"
+      ],
+      "t": "Chak lendi maten, “lekòl la reyini kòm yon kominote pou kòmanse semèn nan ak chante, vèsè biblik, lapriyè Papa Nou ak anons.”"
+    },
+    {
+      "text": "The 2026–27 calendar places it in the Courtyard, 8:05 to 8:30 a.m.",
+      "of": "fa083a5f",
+      "at": [
+        "trinity-episcopal:chapel.entries[3].muted"
+      ],
+      "t": "Kalandriye 2026–27 la mete l nan Courtyard la (lakou lekòl la), 8:05 rive 8:30 a.m."
+    },
+    {
+      "text": "The church year and other faiths",
+      "of": "95746b10",
+      "at": [
+        "trinity-episcopal:chapel.entries[4].title"
+      ],
+      "t": "Ane legliz la ak lòt relijyon"
+    },
+    {
+      "text": "Special chapels follow “the Episcopal Church's liturgical calendar”. The 2026–27 calendar has two K-8 chapels with Eucharist (Holy Communion), in September and on All Saints’ Day. Others include Advent, Lessons and Carols, Ash Wednesday, Palm Sunday and Easter.",
+      "of": "7d9b4dd5",
+      "at": [
+        "trinity-episcopal:chapel.entries[4].text"
+      ],
+      "t": "Chapèl espesyal yo swiv “kalandriye litijik Legliz Episkopal la”. Kalandriye 2026–27 la gen de chapèl K-8 ak Ekaristi (Sent Kominyon), youn nan mwa septanm ak youn jou Latousen. Lòt chapèl yo gen ladan Lavan, Lessons and Carols (lekti biblik ak kantik Nwèl), Mèkredi Sann, Dimanch Ramo ak Pak."
+    },
+    {
+      "text": "Other chapels include Hispanic Heritage Month, Black History Month, the Jewish High Holy Days and Diwali.",
+      "of": "1e88302f",
+      "at": [
+        "trinity-episcopal:chapel.entries[4].muted"
+      ],
+      "t": "Lòt chapèl yo gen ladan Mwa Eritaj Ispanik, Mwa Istwa Moun Nwa, Gwo Fèt Sen Jwif yo (Jewish High Holy Days) ak Diwali."
+    },
+    {
+      "text": "Students lead",
+      "of": "44821af5",
+      "at": [
+        "trinity-episcopal:chapel.entries[5].title"
+      ],
+      "t": "Elèv yo dirije"
+    },
+    {
+      "text": "“Students are active participants in Chapel, leading us in prayers, reading scripture, and music.” The school says students lead “grade-level and schoolwide services”.",
+      "of": "bcf01572",
+      "at": [
+        "trinity-episcopal:chapel.entries[5].text"
+      ],
+      "t": "“Elèv yo patisipe aktivman nan Chapèl la: yo dirije nou nan lapriyè, nan lekti Ekriti yo ak nan mizik.” Lekòl la di elèv yo dirije “sèvis pou chak nivo klas ak pou tout lekòl la”."
+    },
+    {
+      "text": "Prayer-book worship.",
+      "of": "857c75b8",
+      "at": [
+        "trinity-episcopal:chapel.note.strong"
+      ],
+      "t": "Adorasyon ak liv lapriyè."
+    },
+    {
+      "text": "In the Middle School, worship is guided by the “Book of Common Prayer” (the Episcopal prayer book) and the Revised Common Lectionary (a shared calendar of Bible readings).",
+      "of": "51b1b539",
+      "at": [
+        "trinity-episcopal:chapel.note.text"
+      ],
+      "t": "Nan Middle School, adorasyon an swiv “Book of Common Prayer” (liv lapriyè Legliz Episkopal la) ak Revised Common Lectionary (yon kalandriye lekti biblik plizyè legliz pataje)."
+    },
+    {
+      "text": "Guest preachers come from “a variety of religious traditions and expressions”.",
+      "of": "671531d7",
+      "at": [
+        "trinity-episcopal:chapel.note.muted"
+      ],
+      "t": "Predikatè envite yo soti nan “divès tradisyon ak fason pou eksprime relijyon”."
+    },
+    {
+      "text": "Faith Studies is taught in every grade, every week. Lower School classes study Bible stories and other faiths, and each Middle School grade has its own course.",
+      "of": "cfd056a7",
+      "at": [
+        "trinity-episcopal:classes.headline"
+      ],
+      "t": "Yo anseye Faith Studies nan chak klas, chak semèn. Klas Lower School yo etidye istwa Bib la ak lòt relijyon, epi chak klas Middle School gen pwòp kou pa li."
+    },
+    {
+      "text": "“All Trinity students in every grade receive instruction in Faith Studies in the classroom each week.”",
+      "of": "af97caf4",
+      "at": [
+        "trinity-episcopal:classes.intro.text"
+      ],
+      "t": "“Tout elèv Trinity nan chak klas resevwa ansèyman Faith Studies nan salklas la chak semèn.”"
+    },
+    {
+      "text": "It covers the Bible and world faiths, and also “practices, experiences, and relationships that develop and strengthen their faith in God.”",
+      "of": "31125ef7",
+      "at": [
+        "trinity-episcopal:classes.intro.muted"
+      ],
+      "t": "Li kouvri Bib la ak relijyon nan lemonn, epi tou “pratik, eksperyans ak relasyon ki devlope epi fòtifye lafwa yo nan Bondye.”"
+    },
+    {
+      "text": "every grade, every week",
+      "of": "e0d1cae2",
+      "at": [
+        "trinity-episcopal:classes.groups[0].tally"
+      ],
+      "t": "chak klas, chak semèn"
+    },
+    {
+      "text": "Kindergarten to Grade 5",
+      "of": "5a20ecbe",
+      "at": [
+        "trinity-episcopal:classes.groups[0].rows[0].label"
+      ],
+      "t": "Kindergarten rive nan 5yèm ane"
+    },
+    {
+      "text": "Classes “hear and discuss the stories of the Bible”. Students connect them to their own stories and to “stories from other faith traditions.” There is also time to reflect on service learning and on diversity.",
+      "of": "9c029509",
+      "at": [
+        "trinity-episcopal:classes.groups[0].rows[0].detail"
+      ],
+      "t": "Klas yo “tande epi diskite istwa Bib la”. Elèv yo konekte istwa sa yo ak pwòp istwa pa yo ak “istwa ki soti nan lòt tradisyon relijye.” Gen tan tou pou reflechi sou sèvis-aprantisaj ak sou divèsite."
+    },
+    {
+      "text": "a course in each grade",
+      "of": "12702826",
+      "at": [
+        "trinity-episcopal:classes.groups[1].tally"
+      ],
+      "t": "yon kou nan chak klas"
+    },
+    {
+      "text": "Hebrew Scriptures",
+      "of": "df4fefda",
+      "at": [
+        "trinity-episcopal:classes.groups[1].rows[0].label"
+      ],
+      "t": "Hebrew Scriptures"
+    },
+    {
+      "text": "The 6th-grade Faith Studies course. The school publishes its name only.",
+      "of": "c5e0b0b3",
+      "at": [
+        "trinity-episcopal:classes.groups[1].rows[0].detail"
+      ],
+      "t": "Kou Faith Studies 6yèm ane a. Lekòl la pibliye non li sèlman."
+    },
+    {
+      "text": "Christian Narratives",
+      "of": "07462a63",
+      "at": [
+        "trinity-episcopal:classes.groups[1].rows[1].label"
+      ],
+      "t": "Christian Narratives"
+    },
+    {
+      "text": "The 7th-grade Faith Studies course. The school publishes its name only.",
+      "of": "ba717834",
+      "at": [
+        "trinity-episcopal:classes.groups[1].rows[1].detail"
+      ],
+      "t": "Kou Faith Studies 7yèm ane a. Lekòl la pibliye non li sèlman."
+    },
+    {
+      "text": "The 8th-grade Faith Studies course. The school publishes its name only.",
+      "of": "fe122719",
+      "at": [
+        "trinity-episcopal:classes.groups[1].rows[2].detail"
+      ],
+      "t": "Kou Faith Studies 8yèm ane a. Lekòl la pibliye non li sèlman."
+    },
+    {
+      "text": "Faith across subjects.",
+      "of": "305a88e1",
+      "at": [
+        "trinity-episcopal:classes.note.strong"
+      ],
+      "t": "Lafwa nan tout matyè."
+    },
+    {
+      "text": "“The School’s chaplains work in concert with faculty to integrate faith coursework and service to the community into other subjects.”",
+      "of": "978a3748",
+      "at": [
+        "trinity-episcopal:classes.note.text"
+      ],
+      "t": "“Chaplen Lekòl la travay ansanm ak pwofesè yo pou mete kou sou lafwa ak sèvis pou kominote a nan lòt matyè yo.”"
+    },
+    {
+      "text": "Two retreats are published: a 6th-grade retreat to Camp Kanuga and a one-day Middle School Koinonia retreat. The school does not say what happens on either.",
+      "of": "59aa4c4c",
+      "at": [
+        "trinity-episcopal:retreats.headline"
+      ],
+      "t": "De retrèt pibliye: yon retrèt 6yèm ane nan Camp Kanuga ak yon retrèt Koinonia Middle School ki dire yon jou. Lekòl la pa di sa k ap pase nan okenn nan yo."
+    },
+    {
+      "text": "6th grade: Camp Kanuga",
+      "of": "1aaf6b22",
+      "at": [
+        "trinity-episcopal:retreats.cells[0].title"
+      ],
+      "t": "6yèm ane: Camp Kanuga"
+    },
+    {
+      "text": "The school’s Beyond the Classroom page shows a “6th Grade retreat to Camp Kanuga in Hendersonville”.",
+      "of": "c389b826",
+      "at": [
+        "trinity-episcopal:retreats.cells[0].text"
+      ],
+      "t": "Paj Beyond the Classroom lekòl la montre yon “retrèt 6yèm ane nan Camp Kanuga nan Hendersonville”."
+    },
+    {
+      "text": "Middle School: Koinonia retreat",
+      "of": "47668d53",
+      "at": [
+        "trinity-episcopal:retreats.cells[1].title"
+      ],
+      "t": "Middle School: retrèt Koinonia"
+    },
+    {
+      "text": "The 2026–27 calendar listed a one-day “Middle School Koinonia Community Builder Retreat” at Crowders Mountain in summer 2026.",
+      "of": "1c2ece67",
+      "at": [
+        "trinity-episcopal:retreats.cells[1].text"
+      ],
+      "t": "Kalandriye 2026–27 la te mete yon “Middle School Koinonia Community Builder Retreat” (retrèt pou bati kominote) ki dire yon jou, nan Crowders Mountain, nan ete 2026."
+    },
+    {
+      "text": "Not described.",
+      "of": "ebfa96a5",
+      "at": [
+        "trinity-episcopal:retreats.note.strong"
+      ],
+      "t": "Yo pa dekri l."
+    },
+    {
+      "text": "The school’s pages do not say what the retreats include, whether every student goes, or whether they are part of tuition.",
+      "of": "d1e0d921",
+      "at": [
+        "trinity-episcopal:retreats.note.text"
+      ],
+      "t": "Paj lekòl la pa di sa retrèt yo gen ladan, si tout elèv ale, ni si yo fè pati frè eskolè a."
+    },
+    {
+      "text": "Students meet in groups led by adults: mixed-grade Tribes in grades 3–5 and Koinonia advisory groups in Middle School.",
+      "of": "92cc864c",
+      "at": [
+        "trinity-episcopal:groups.headline"
+      ],
+      "t": "Elèv yo reyini nan gwoup granmoun dirije: Tribes ki melanje plizyè klas nan klas 3–5, ak gwoup konsèy Koinonia nan Middle School."
+    },
+    {
+      "text": "12 Tribes of Trinity",
+      "of": "25bfd4b3",
+      "at": [
+        "trinity-episcopal:groups.entries[0].title"
+      ],
+      "t": "12 Tribes of Trinity"
+    },
+    {
+      "text": "“Based on the Biblical 12 Tribes of Israel, Trinity Tribes are co-ed groups of students in grades 3-5”. Students from different grades get to know one another. “Each Tribe is led by 2 adult staculty members.”",
+      "of": "80ae645f",
+      "at": [
+        "trinity-episcopal:groups.entries[0].text"
+      ],
+      "t": "“Trinity Tribes, ki baze sou 12 Tribi Izrayèl yo nan Bib la, se gwoup mikst elèv klas 3-5”. Elèv ki nan klas diferan vin konnen youn lòt. “Chak Tribe gen 2 granmoun staculty ki dirije l.”"
+    },
+    {
+      "text": "The school calls its faculty and staff “staculty”.",
+      "of": "1fcfdafa",
+      "at": [
+        "trinity-episcopal:groups.entries[0].muted"
+      ],
+      "t": "Lekòl la rele pwofesè ak anplwaye li yo “staculty” (yon mo ki mele staff ak faculty an angle)."
+    },
+    {
+      "text": "Koinonia advisory groups",
+      "of": "8a5eed3a",
+      "at": [
+        "trinity-episcopal:groups.entries[1].title"
+      ],
+      "t": "Gwoup konsèy Koinonia"
+    },
+    {
+      "text": "Middle schoolers build “deeper relationships with peers and teachers in their Koinonia advisory groups.”",
+      "of": "0baf8092",
+      "at": [
+        "trinity-episcopal:groups.entries[1].text"
+      ],
+      "t": "Elèv Middle School yo bati “relasyon pi pwofon ak kamarad yo ak pwofesè yo nan gwoup konsèy Koinonia yo.”"
+    },
+    {
+      "text": "The 2026–27 School Profile lists Koinonia Representatives among the Middle School clubs and groups.",
+      "of": "a01ce79a",
+      "at": [
+        "trinity-episcopal:groups.entries[1].muted"
+      ],
+      "t": "School Profile 2026–27 la mete Koinonia Representatives pami klib ak gwoup Middle School yo."
+    },
+    {
+      "text": "Spirituality and Chapel Music",
+      "of": "1472cb99",
+      "at": [
+        "trinity-episcopal:groups.entries[2].title"
+      ],
+      "t": "Spirituality and Chapel Music"
+    },
+    {
+      "text": "A Middle School club on the 2026–27 School Profile’s list. No 2026–27 page describes it.",
+      "of": "34237db9",
+      "at": [
+        "trinity-episcopal:groups.entries[2].text"
+      ],
+      "t": "Yon klib Middle School ki sou lis School Profile 2026–27 la. Pa gen okenn paj 2026–27 ki dekri l."
+    },
+    {
+      "text": "Trinity’s mission, its Episcopal identity and the beliefs behind its work on belonging, in the school’s own words. It publishes no statement of faith or creed.",
+      "of": "a1d20631",
+      "at": [
+        "trinity-episcopal:beliefs.headline"
+      ],
+      "t": "Misyon Trinity, idantite Episkopal li ak kwayans ki dèyè travay li pou chak moun santi yo gen plas yo, nan pwòp mo lekòl la. Li pa pibliye okenn deklarasyon lafwa ni kredo."
+    },
+    {
+      "text": "“Trinity Episcopal School is committed to the breadth of the Episcopal tradition in both its unity and diversity. A student of Trinity Episcopal School is challenged to academic excellence while honored as an individual with unique potential. As faculty and families influence young lives, students themselves are affirmed as ambassadors of grace, and as citizens who live and teach an ethic of service and respect for others. A student of Trinity Episcopal School is trained in the example of Christ and toward stewardship of a healthy body, lively soul, and discerning mind.”",
+      "of": "929394f0",
+      "at": [
+        "trinity-episcopal:beliefs.mission"
+      ],
+      "t": "“Trinity Episcopal School angaje l nan tout lajè tradisyon Episkopal la, nan inite li ak nan divèsite li. Yo bay yon elèv Trinity Episcopal School defi pou l rive nan ekselans akademik, pandan yo onore l kòm yon moun ki gen yon potansyèl inik. Pandan pwofesè ak fanmi yo ap enfliyanse lavi jèn moun yo, yo afime elèv yo menm kòm anbasadè lagras, e kòm sitwayen ki viv epi ki anseye yon etik sèvis ak respè pou lòt moun. Yon elèv Trinity Episcopal School fòme dapre egzanp Kris la, pou l pran swen yon kò ki an sante, yon nanm ki vivan ak yon lespri ki konn disène.”"
+    },
+    {
+      "text": "Identity is the dignity provided to all and is about treating everyone as a child of God",
+      "of": "1e760fb2",
+      "at": [
+        "trinity-episcopal:beliefs.tenets[0]"
+      ],
+      "t": "Idantite se diyite yo bay tout moun, epi se trete chak moun kòm yon pitit Bondye"
+    },
+    {
+      "text": "Diversity is about the variety of people and perspectives from different backgrounds",
+      "of": "b6428ea2",
+      "at": [
+        "trinity-episcopal:beliefs.tenets[1]"
+      ],
+      "t": "Divèsite se varyete moun ak pwennvi ki soti nan orijin diferan"
+    },
+    {
+      "text": "Belonging is about creating a welcoming community where all people feel they belong",
+      "of": "71630edb",
+      "at": [
+        "trinity-episcopal:beliefs.tenets[2]"
+      ],
+      "t": "Apatenans se kreye yon kominote akeyan kote tout moun santi yo gen plas yo"
+    },
+    {
+      "text": "Equity is about fairness and supporting each person in the manner that he or she need",
+      "of": "dcd850cc",
+      "at": [
+        "trinity-episcopal:beliefs.tenets[3]"
+      ],
+      "t": "Ekite se jistis, ak sipòte chak moun nan fason li bezwen"
+    },
+    {
+      "text": "Who am I?",
+      "of": "79a0ce45",
+      "at": [
+        "trinity-episcopal:beliefs.outcomes[0].name"
+      ],
+      "t": "Kiyès mwen ye?"
+    },
+    {
+      "text": "I am a child of God.",
+      "of": "9e17d13c",
+      "at": [
+        "trinity-episcopal:beliefs.outcomes[0].text"
+      ],
+      "t": "Mwen se yon pitit Bondye."
+    },
+    {
+      "text": "Who are you?",
+      "of": "304fa77b",
+      "at": [
+        "trinity-episcopal:beliefs.outcomes[1].name"
+      ],
+      "t": "Kiyès ou ye?"
+    },
+    {
+      "text": "I recognize your differences and your gifts.",
+      "of": "ecc9f9c4",
+      "at": [
+        "trinity-episcopal:beliefs.outcomes[1].text"
+      ],
+      "t": "Mwen rekonèt diferans ou ak don ou yo."
+    },
+    {
+      "text": "Who are we together?",
+      "of": "096416c0",
+      "at": [
+        "trinity-episcopal:beliefs.outcomes[2].name"
+      ],
+      "t": "Kiyès nou ye ansanm?"
+    },
+    {
+      "text": "We care for each other as one people.",
+      "of": "fdbbbd43",
+      "at": [
+        "trinity-episcopal:beliefs.outcomes[2].text"
+      ],
+      "t": "Nou pran swen youn lòt kòm yon sèl pèp."
+    },
+    {
+      "text": "What are we called to do?",
+      "of": "b28c459b",
+      "at": [
+        "trinity-episcopal:beliefs.outcomes[3].name"
+      ],
+      "t": "Kisa nou resevwa apèl pou nou fè?"
+    },
+    {
+      "text": "As God’s servants, our purpose is to seek justice, practice kindness and walk humbly.",
+      "of": "56311002",
+      "at": [
+        "trinity-episcopal:beliefs.outcomes[3].text"
+      ],
+      "t": "Kòm sèvitè Bondye, objektif nou se chèche jistis, pratike bonte epi mache ak imilite."
+    },
+    {
+      "text": "Nurturing Spirituality.",
+      "of": "3bd68070",
+      "at": [
+        "trinity-episcopal:beliefs.note.strong"
+      ],
+      "t": "Nouri lavi espirityèl."
+    },
+    {
+      "text": "One of three core values, with creating scholars and embracing diversity: “We observe the cherished rites of the Episcopal Church, including its tradition of reason, openness, and acceptance.”",
+      "of": "8ef996e3",
+      "at": [
+        "trinity-episcopal:beliefs.note.text"
+      ],
+      "t": "Youn nan twa valè fondamantal lekòl la, ansanm ak fòme moun ki renmen etid ak akeyi divèsite: “Nou respekte rit presye Legliz Episkopal la, tankou tradisyon li nan rezon, ouvèti ak akseptasyon.”"
+    },
+    {
+      "text": "“Trinity Episcopal School was founded upon the teachings and example of Jesus, and the rich educational tradition of the Episcopal Church.”",
+      "of": "3a93d74a",
+      "at": [
+        "trinity-episcopal:beliefs.note.muted"
+      ],
+      "t": "“Trinity Episcopal School te fonde sou ansèyman ak egzanp Jezi, ak sou rich tradisyon edikatif Legliz Episkopal la.”"
+    },
+    {
+      "text": "Families of any faith",
+      "of": "e6c25754",
+      "at": [
+        "trinity-episcopal:families.groups[0].rows[0].label"
+      ],
+      "t": "Fanmi nenpòt relijyon"
+    },
+    {
+      "text": "The school nurtures students’ spirituality “whether they come from a certain faith tradition or no faith background”.",
+      "of": "d7336d55",
+      "at": [
+        "trinity-episcopal:families.groups[0].rows[0].detail"
+      ],
+      "t": "Lekòl la nouri lavi espirityèl elèv yo “kit yo soti nan yon tradisyon relijye patikilye, kit yo pa gen okenn orijin relijye”."
+    },
+    {
+      "text": "Not to convert",
+      "of": "24a960bc",
+      "at": [
+        "trinity-episcopal:families.groups[0].rows[1].label"
+      ],
+      "t": "Pa pou konvèti moun"
+    },
+    {
+      "text": "“Formation is exploration, not indoctrination. Our mission is not to convert but rather to expand students' horizons and embolden them to think deeply, welcome broadly, and live nobly.”",
+      "of": "dcdaa5f9",
+      "at": [
+        "trinity-episcopal:families.groups[0].rows[1].detail"
+      ],
+      "t": "“Fòmasyon se eksplorasyon, se pa endoktrinman. Misyon nou se pa konvèti moun, men pito elaji orizon elèv yo epi ba yo kouraj pou yo reflechi pwofondman, akeyi tout moun ak kè louvri, epi viv ak noblès.”"
+    },
+    {
+      "text": "Religion and admission",
+      "of": "76e353d2",
+      "at": [
+        "trinity-episcopal:families.groups[0].rows[2].label"
+      ],
+      "t": "Relijyon ak admisyon"
+    },
+    {
+      "text": "The school “admits students of any race, color, religion, national and ethnic origin”, according to its 2026–27 School Profile.",
+      "of": "3dc40dab",
+      "at": [
+        "trinity-episcopal:families.groups[0].rows[2].detail"
+      ],
+      "t": "Lekòl la “admèt elèv nenpòt ras, koulè, relijyon, orijin nasyonal ak etnik”, dapre School Profile 2026–27 li a."
+    },
+    {
+      "text": "The application steps",
+      "of": "1a15c09d",
+      "at": [
+        "trinity-episcopal:families.groups[0].rows[3].label"
+      ],
+      "t": "Etap aplikasyon yo"
+    },
+    {
+      "text": "An online application with a $100 fee, an assessment, teacher recommendations, transcripts for grades 1–8, a visit and a follow-up conference. No faith step is listed.",
+      "of": "8baf7553",
+      "at": [
+        "trinity-episcopal:families.groups[0].rows[3].detail"
+      ],
+      "t": "Yon aplikasyon sou entènèt ak yon frè $100, yon evalyasyon, rekòmandasyon pwofesè, dosye nòt pou klas 1–8, yon vizit ak yon rankont swivi. Pa gen okenn etap sou lafwa ki sou lis la."
+    },
+    {
+      "text": "Faith questions on the application",
+      "of": "96117082",
+      "at": [
+        "trinity-episcopal:families.groups[0].rows[4].label"
+      ],
+      "t": "Kesyon sou lafwa nan aplikasyon an"
+    },
+    {
+      "text": "The online application is behind a login. The public pages do not say whether it asks about religion.",
+      "of": "a2973566",
+      "at": [
+        "trinity-episcopal:families.groups[0].rows[4].detail"
+      ],
+      "t": "Aplikasyon sou entènèt la dèyè yon koneksyon (login). Paj piblik yo pa di si li poze kesyon sou relijyon."
+    },
+    {
+      "text": "Financial aid",
+      "of": "d9077902",
+      "at": [
+        "trinity-episcopal:families.groups[0].rows[5].label"
+      ],
+      "t": "Èd finansye"
+    },
+    {
+      "text": "Awards are “based on demonstrated need”, and applying “has no bearing on admission.” No faith condition is stated.",
+      "of": "bbee21f4",
+      "at": [
+        "trinity-episcopal:families.groups[0].rows[5].detail"
+      ],
+      "t": "Lekòl la bay èd yo “dapre bezwen fanmi an demontre”, epi aplike pou èd “pa gen okenn efè sou admisyon.” Pa gen okenn kondisyon lafwa ki deklare."
+    },
+    {
+      "text": "Faith Studies",
+      "of": "d2063546",
+      "at": [
+        "trinity-episcopal:families.groups[1].rows[0].label"
+      ],
+      "t": "Faith Studies"
+    },
+    {
+      "text": "Every grade has Faith Studies each week.",
+      "of": "45b70a09",
+      "at": [
+        "trinity-episcopal:families.groups[1].rows[0].detail"
+      ],
+      "t": "Chak klas gen Faith Studies chak semèn."
+    },
+    {
+      "text": "Chapel",
+      "of": "2b5c68ee",
+      "at": [
+        "trinity-episcopal:families.groups[1].rows[1].label"
+      ],
+      "t": "Chapèl"
+    },
+    {
+      "text": "“The entire Trinity Episcopal School community gathers” for K-8 Chapel on Fridays.",
+      "of": "2a739ebb",
+      "at": [
+        "trinity-episcopal:families.groups[1].rows[1].detail"
+      ],
+      "t": "“Tout kominote Trinity Episcopal School la reyini” pou Chapèl K-8 chak vandredi."
+    },
+    {
+      "text": "Opting out",
+      "of": "1f951b06",
+      "at": [
+        "trinity-episcopal:families.groups[1].rows[2].label"
+      ],
+      "t": "Dispans"
+    },
+    {
+      "text": "The public pages do not say whether a family may opt a child out of chapel or Faith Studies.",
+      "of": "5a430a81",
+      "at": [
+        "trinity-episcopal:families.groups[1].rows[2].detail"
+      ],
+      "t": "Paj piblik yo pa di si yon fanmi ka mande pou pitit li pa patisipe nan chapèl oswa nan Faith Studies."
+    },
+    {
+      "text": "The Honor Code",
+      "of": "1ceee0f1",
+      "at": [
+        "trinity-episcopal:families.groups[1].rows[3].label"
+      ],
+      "t": "Honor Code la"
+    },
+    {
+      "text": "Students learn it from kindergarten. The Middle School Pledge reads: “As a child of God, I pledge that I have not cheated by giving or receiving help on this work, including plagiarizing. Moreover, I am unaware of any violation of this pledge by other students.”",
+      "of": "52105445",
+      "at": [
+        "trinity-episcopal:families.groups[1].rows[3].detail"
+      ],
+      "t": "Elèv yo aprann li depi kindergarten. Middle School Pledge la (angajman onè a) di: “Kòm yon pitit Bondye, mwen pwomèt mwen pa t triche, ni pou m bay ni pou m resevwa èd sou travay sa a, sa gen ladan plajya. Anplis, mwen pa okouran okenn lòt elèv ki vyole angajman sa a.”"
+    },
+    {
+      "text": "No family handbook, enrollment contract or parent agreement is on the school’s public pages.",
+      "of": "19faaf0e",
+      "at": [
+        "trinity-episcopal:families.groups[1].rows[4].detail"
+      ],
+      "t": "Pa gen okenn manyèl fanmi, kontra enskripsyon oswa akò paran sou paj piblik lekòl la."
+    },
+    {
+      "text": "Staff values",
+      "of": "467ea989",
+      "at": [
+        "trinity-episcopal:families.groups[2].rows[0].label"
+      ],
+      "t": "Valè anplwaye yo"
+    },
+    {
+      "text": "Job postings ask for “a commitment to our three primary values of scholarship, diversity, and spirituality”.",
+      "of": "a3cb2463",
+      "at": [
+        "trinity-episcopal:families.groups[2].rows[0].detail"
+      ],
+      "t": "Anons travay yo mande “yon angajman anvè twa valè prensipal nou yo: etid akademik, divèsite ak espirityalite”."
+    },
+    {
+      "text": "Staff faith",
+      "of": "a4853f1d",
+      "at": [
+        "trinity-episcopal:families.groups[2].rows[1].label"
+      ],
+      "t": "Lafwa anplwaye yo"
+    },
+    {
+      "text": "The public pages do not say whether staff must share a faith.",
+      "of": "2ed41ff6",
+      "at": [
+        "trinity-episcopal:families.groups[2].rows[1].detail"
+      ],
+      "t": "Paj piblik yo pa di si anplwaye yo dwe pataje yon lafwa."
+    },
+    {
+      "text": "The public pages do not say whether trustees must share a faith or how they are chosen. One trustee is a member of the clergy.",
+      "of": "f4f0c05b",
+      "at": [
+        "trinity-episcopal:families.groups[2].rows[2].detail"
+      ],
+      "t": "Paj piblik yo pa di si manm konsèy administrasyon yo dwe pataje yon lafwa, ni kijan yo chwazi yo. Youn nan manm konsèy la se yon manm klèje."
+    },
+    {
+      "text": "Religious affiliation.",
+      "of": "80d582e8",
+      "at": [
+        "trinity-episcopal:families.note.strong"
+      ],
+      "t": "Afilyasyon relijye."
+    },
+    {
+      "text": "The 2026–27 School Profile lists 75% Christian, including 14% Episcopalian, and 4% none.",
+      "of": "5be44061",
+      "at": [
+        "trinity-episcopal:families.note.text"
+      ],
+      "t": "School Profile 2026–27 la bay 75% Kretyen, sa gen ladan 14% Episkopalyen, ak 4% san relijyon."
+    },
+    {
+      "text": "16% are listed as not reported.",
+      "of": "51ff82d2",
+      "at": [
+        "trinity-episcopal:families.note.muted"
+      ],
+      "t": "Pou 16%, School Profile la make enfòmasyon an pa rapòte."
+    },
+    {
+      "text": "Every grade from kindergarten to 7th works with a named community partner, 10 in all, and 8th grade ends with an advocacy trip to Washington, D.C.",
+      "of": "9b3b5b4b",
+      "at": [
+        "trinity-episcopal:service.headline"
+      ],
+      "t": "Chak klas, soti kindergarten rive 7yèm ane, travay ak yon patnè kominotè ki gen non, 10 an tout, epi 8yèm ane fini ak yon vwayaj defans kòz (advocacy) nan Washington, D.C."
+    },
+    {
+      "text": "Nourish Up",
+      "of": "cf566818",
+      "at": [
+        "trinity-episcopal:service.entries[0].title",
+        "trinity-episcopal:service.entries[1].title"
+      ],
+      "t": "Nourish Up"
+    },
+    {
+      "text": "Kindergartners deliver meals each week through the Meals on Wheels program.",
+      "of": "f6c604cf",
+      "at": [
+        "trinity-episcopal:service.entries[0].text"
+      ],
+      "t": "Elèv kindergarten yo livre manje chak semèn atravè pwogram Meals on Wheels la."
+    },
+    {
+      "text": "First graders help stock the Nourish Up Food Pantry at First Presbyterian Church, and they lead the school’s food drive in November.",
+      "of": "e5254991",
+      "at": [
+        "trinity-episcopal:service.entries[1].text"
+      ],
+      "t": "Elèv premye ane yo ede ranpli Nourish Up Food Pantry nan First Presbyterian Church, epi yo dirije kolèk manje lekòl la nan mwa novanm."
+    },
+    {
+      "text": "InReach",
+      "of": "8becb1c5",
+      "at": [
+        "trinity-episcopal:service.entries[2].title"
+      ],
+      "t": "InReach"
+    },
+    {
+      "text": "Second graders build friendships with adults with disabilities in a self-advocacy class. InReach visitors come to Trinity once a month.",
+      "of": "731c8907",
+      "at": [
+        "trinity-episcopal:service.entries[2].text"
+      ],
+      "t": "Elèv dezyèm ane yo fè zanmi ak granmoun ki gen andikap, nan yon klas kote moun aprann defann pwòp dwa yo (self-advocacy). Vizitè InReach yo vin Trinity yon fwa pa mwa."
+    },
+    {
+      "text": "Roof Above",
+      "of": "9ee94822",
+      "at": [
+        "trinity-episcopal:service.entries[3].title"
+      ],
+      "t": "Roof Above"
+    },
+    {
+      "text": "Each month, third graders “walk a mile to the Urban Ministry Center where they work with our homeless neighbors in Charlotte.”",
+      "of": "25537e65",
+      "at": [
+        "trinity-episcopal:service.entries[3].text"
+      ],
+      "t": "Chak mwa, elèv twazyèm ane yo “mache yon mil pou rive nan Urban Ministry Center, kote yo travay ak vwazen nou yo ki san kay nan Charlotte.”"
+    },
+    {
+      "text": "Children of the World Learning Center",
+      "of": "f6302a83",
+      "at": [
+        "trinity-episcopal:service.entries[4].title"
+      ],
+      "t": "Children of the World Learning Center"
+    },
+    {
+      "text": "Fourth graders learn how preschoolers grow and how bilingual education works.",
+      "of": "193b8fa1",
+      "at": [
+        "trinity-episcopal:service.entries[4].text"
+      ],
+      "t": "Elèv katriyèm ane yo aprann kijan timoun preskolè grandi ak kijan edikasyon bileng fonksyone."
+    },
+    {
+      "text": "Galilee Ministries of East Charlotte",
+      "of": "14dd2b13",
+      "at": [
+        "trinity-episcopal:service.entries[5].title"
+      ],
+      "t": "Galilee Ministries of East Charlotte"
+    },
+    {
+      "text": "It serves refugees, immigrants, migrants and neighbors in East Charlotte. The school calls it “a special mission of the Episcopal Diocese of North Carolina”.",
+      "of": "b358aac3",
+      "at": [
+        "trinity-episcopal:service.entries[5].text"
+      ],
+      "t": "Li sèvi refijye, imigran, migran ak vwazen nan East Charlotte. Lekòl la rele l “yon misyon espesyal Episcopal Diocese of North Carolina”."
+    },
+    {
+      "text": "Feeding Our Neighbors",
+      "of": "f03b5766",
+      "at": [
+        "trinity-episcopal:service.entries[6].title"
+      ],
+      "t": "Feeding Our Neighbors (bay vwazen nou yo manje)"
+    },
+    {
+      "text": "Partners: 8th Street Friendship Garden, Charlotte Community ToolBank and Nourish Up.",
+      "of": "a8638403",
+      "at": [
+        "trinity-episcopal:service.entries[6].text"
+      ],
+      "t": "Patnè: 8th Street Friendship Garden, Charlotte Community ToolBank ak Nourish Up."
+    },
+    {
+      "text": "Understanding Our Neighbors",
+      "of": "f52bdd10",
+      "at": [
+        "trinity-episcopal:service.entries[7].title"
+      ],
+      "t": "Understanding Our Neighbors (konprann vwazen nou yo)"
+    },
+    {
+      "text": "Partners: Crisis Assistance Ministry, Hope Haven and First Ward Child Development Center.",
+      "of": "ad12a167",
+      "at": [
+        "trinity-episcopal:service.entries[7].text"
+      ],
+      "t": "Patnè: Crisis Assistance Ministry, Hope Haven ak First Ward Child Development Center."
+    },
+    {
+      "text": "Advocacy and Social Action",
+      "of": "c97c1779",
+      "at": [
+        "trinity-episcopal:service.entries[8].title"
+      ],
+      "t": "Advocacy and Social Action (defans kòz ak aksyon sosyal)"
+    },
+    {
+      "text": "A year of advocacy work, “culminating in a capstone advocacy trip to Washington, DC.”",
+      "of": "e2db1bd7",
+      "at": [
+        "trinity-episcopal:service.entries[8].text"
+      ],
+      "t": "Yon ane travay defans kòz, “ki fini ak yon dènye gwo vwayaj defans kòz nan Washington, DC.”"
+    },
+    {
+      "text": "The trip is in the spring.",
+      "of": "4609313e",
+      "at": [
+        "trinity-episcopal:service.entries[8].muted"
+      ],
+      "t": "Vwayaj la fèt nan prentan."
+    },
+    {
+      "text": "Service as a calling.",
+      "of": "c3246253",
+      "at": [
+        "trinity-episcopal:service.note.strong"
+      ],
+      "t": "Sèvis kòm yon apèl."
+    },
+    {
+      "text": "“Our responsibility as children of God affirms our commitment to outreach and service to others.”",
+      "of": "c9727471",
+      "at": [
+        "trinity-episcopal:service.note.text"
+      ],
+      "t": "“Responsablite nou kòm pitit Bondye afime angajman nou pou nou rive jwenn lòt moun epi sèvi yo.”"
+    },
+    {
+      "text": "The school publishes no service-hour requirement.",
+      "of": "9095b79d",
+      "at": [
+        "trinity-episcopal:service.note.muted"
+      ],
+      "t": "Lekòl la pa pibliye okenn egzijans èdtan sèvis."
+    },
+    {
+      "text": "Trinity’s three chaplains and its chapel music assistant, each with the email the school directory lists.",
+      "of": "6bc38ff3",
+      "at": [
+        "trinity-episcopal:staff.headline"
+      ],
+      "t": "Twa chaplen Trinity yo ak asistan mizik chapèl li a, chak ak imel anyè lekòl la bay pou li."
+    },
+    {
+      "text": "Head Chaplain",
+      "of": "e4ab9ab3",
+      "at": [
+        "trinity-episcopal:staff.people[0].role"
+      ],
+      "t": "Chaplen Prensipal"
+    },
+    {
+      "text": "Middle School and Music Chaplain",
+      "of": "dd442490",
+      "at": [
+        "trinity-episcopal:staff.people[1].role"
+      ],
+      "t": "Chaplen Middle School ak Chaplen Mizik"
+    },
+    {
+      "text": "Lower School Chaplain and Dean of Community Life",
+      "of": "5c9dc5e5",
+      "at": [
+        "trinity-episcopal:staff.people[2].role"
+      ],
+      "t": "Chaplen Lower School ak Dwayen Lavi Kominotè"
+    },
+    {
+      "text": "Lower School Chapel Music Assistant and 4th Grade Instructional Assistant",
+      "of": "dbd81b31",
+      "at": [
+        "trinity-episcopal:staff.people[3].role"
+      ],
+      "t": "Asistan Mizik Chapèl Lower School ak Asistan Ansèyman 4yèm Ane"
+    },
+    {
+      "text": "On the senior team.",
+      "of": "c05b7164",
+      "at": [
+        "trinity-episcopal:staff.note.strong"
+      ],
+      "t": "Nan ekip dirijan prensipal yo."
+    },
+    {
+      "text": "The Head Chaplain is one of the school’s senior leaders.",
+      "of": "34c188f2",
+      "at": [
+        "trinity-episcopal:staff.note.muted"
+      ],
+      "t": "Chaplen Prensipal la se youn nan dirijan prensipal lekòl la."
+    },
+    {
+      "text": "The school publishes no parent Bible study or prayer group. These are the faith-related moments on its pages that include families.",
+      "of": "08c2aedb",
+      "at": [
+        "trinity-episcopal:parents.headline"
+      ],
+      "t": "Lekòl la pa pibliye okenn etid biblik ni gwoup lapriyè pou paran. Men moman ki gen rapò ak lafwa sou paj li yo ki enplike fanmi yo."
+    },
+    {
+      "text": "Coffee with the bishop",
+      "of": "bb764661",
+      "at": [
+        "trinity-episcopal:parents.entries[0].title"
+      ],
+      "t": "Kafe ak evèk la"
+    },
+    {
+      "text": "The 2026–27 calendar listed a “Parent Coffee with Bishop Sam Rodman” on October 30, after that morning’s All Saints’ Day chapel with Eucharist.",
+      "of": "a5c28fc6",
+      "at": [
+        "trinity-episcopal:parents.entries[0].text"
+      ],
+      "t": "Kalandriye 2026–27 la te mete yon “Kafe Paran ak Bishop Sam Rodman” nan dat 30 oktòb, apre chapèl Latousen maten an ak Ekaristi."
+    },
+    {
+      "text": "Grandfriends’ Day chapel",
+      "of": "1b4e84f6",
+      "at": [
+        "trinity-episcopal:parents.entries[1].title"
+      ],
+      "t": "Chapèl Grandfriends’ Day"
+    },
+    {
+      "text": "Grandfriends visit “each May”. The 2026–27 calendar has a K-8 Chapel for Grandfriends’ Day on May 7, 2027, at 10:30 a.m. in the Gym.",
+      "of": "d30a2a60",
+      "at": [
+        "trinity-episcopal:parents.entries[1].text"
+      ],
+      "t": "Grandfriends yo (granparan ak lòt granmoun zanmi) vin vizite “chak mwa me”. Kalandriye 2026–27 la gen yon Chapèl K-8 pou Grandfriends’ Day nan dat 7 me 2027, a 10:30 a.m. nan Gym nan."
+    },
+    {
+      "text": "Serving with first graders",
+      "of": "4fed2feb",
+      "at": [
+        "trinity-episcopal:parents.entries[2].title"
+      ],
+      "t": "Sèvi ansanm ak elèv premye ane yo"
+    },
+    {
+      "text": "First graders “and their parents will have the opportunity to deliver groceries to our neighbors who are unable to obtain food because of age or infirmity.”",
+      "of": "11e2f308",
+      "at": [
+        "trinity-episcopal:parents.entries[2].text"
+      ],
+      "t": "Elèv premye ane yo “ak paran yo pral gen okazyon pou livre pwovizyon manje bay vwazen nou yo ki pa ka jwenn manje akoz laj yo oswa maladi.”"
+    },
+    {
+      "text": "Driving to service partners",
+      "of": "5705a185",
+      "at": [
+        "trinity-episcopal:parents.entries[3].title"
+      ],
+      "t": "Kondui elèv yo al jwenn patnè sèvis yo"
+    },
+    {
+      "text": "Parents volunteer, “including driving students to their service-learning partners.”",
+      "of": "60a988bf",
+      "at": [
+        "trinity-episcopal:parents.entries[3].text"
+      ],
+      "t": "Paran yo fè travay volontè, “sa gen ladan kondui elèv yo al jwenn patnè sèvis-aprantisaj yo.”"
+    },
+    {
+      "text": "Questions to ask on a tour or at the follow-up conference, from what the school’s public pages leave open.",
+      "of": "cadbf999",
+      "at": [
+        "trinity-episcopal:ask.headline"
+      ],
+      "t": "Kesyon pou poze pandan yon vizit oswa nan rankont swivi a, dapre sa paj piblik lekòl la kite san repons."
+    },
+    {
+      "text": "Is chapel required for every student? Can a family opt a child out of chapel or Faith Studies?",
+      "of": "2fb69d97",
+      "at": [
+        "trinity-episcopal:ask.questions[0]"
+      ],
+      "t": "Èske chapèl obligatwa pou chak elèv? Èske yon fanmi ka mande pou pitit li pa patisipe nan chapèl oswa nan Faith Studies?"
+    },
+    {
+      "text": "Does the online application or the follow-up conference ask about our faith or church?",
+      "of": "b65cc9d6",
+      "at": [
+        "trinity-episcopal:ask.questions[1]"
+      ],
+      "t": "Èske aplikasyon sou entènèt la oswa rankont swivi a poze kesyon sou lafwa nou oswa legliz nou?"
+    },
+    {
+      "text": "Who teaches Faith Studies in each grade, and how long does it meet each week?",
+      "of": "5b2554f4",
+      "at": [
+        "trinity-episcopal:ask.questions[2]"
+      ],
+      "t": "Kiyès ki anseye Faith Studies nan chak klas, epi konbyen tan kou a dire chak semèn?"
+    },
+    {
+      "text": "What do Hebrew Scriptures, Christian Narratives and World Religions cover in grades 6, 7 and 8?",
+      "of": "ca33e0fb",
+      "at": [
+        "trinity-episcopal:ask.questions[3]"
+      ],
+      "t": "Kisa Hebrew Scriptures, Christian Narratives ak World Religions kouvri nan klas 6, 7 ak 8?"
+    },
+    {
+      "text": "How often is the Eucharist celebrated at school, and who may receive communion?",
+      "of": "fe246a4d",
+      "at": [
+        "trinity-episcopal:ask.questions[4]"
+      ],
+      "t": "Konbyen fwa yo selebre Ekaristi a nan lekòl la, epi kiyès ki ka resevwa kominyon?"
+    },
+    {
+      "text": "Are parents welcome at Friday chapel?",
+      "of": "91518398",
+      "at": [
+        "trinity-episcopal:ask.questions[5]"
+      ],
+      "t": "Èske paran yo byenveni nan chapèl vandredi a?"
+    },
+    {
+      "text": "What happens on the 6th-grade retreat to Camp Kanuga? Does every 6th grader go, and is it part of tuition?",
+      "of": "ec22a45d",
+      "at": [
+        "trinity-episcopal:ask.questions[6]"
+      ],
+      "t": "Kisa k ap pase nan retrèt 6yèm ane a nan Camp Kanuga? Èske tout elèv 6yèm ane ale, epi èske li fè pati frè eskolè a?"
+    },
+    {
+      "text": "Is the Koinonia retreat for the whole Middle School? Do Koinonia groups pray or talk about faith?",
+      "of": "543a412e",
+      "at": [
+        "trinity-episcopal:ask.questions[7]"
+      ],
+      "t": "Èske retrèt Koinonia a se pou tout Middle School la? Èske gwoup Koinonia yo priye oswa pale sou lafwa?"
+    },
+    {
+      "text": "Is Trinity tied to a parish or to an Episcopal diocese, for example through its board?",
+      "of": "f15cd3cf",
+      "at": [
+        "trinity-episcopal:ask.questions[8]"
+      ],
+      "t": "Èske Trinity mare ak yon parwas oswa ak yon dyosèz Episkopal, pa egzanp atravè konsèy administrasyon li?"
+    },
+    {
+      "text": "What does the Spirituality Award recognize?",
+      "of": "efc396c4",
+      "at": [
+        "trinity-episcopal:ask.questions[9]"
+      ],
+      "t": "Kisa Spirituality Award la rekonèt?"
+    },
+    {
+      "text": "What is the Spirituality and Chapel Music club, and who can join?",
+      "of": "878322a2",
+      "at": [
+        "trinity-episcopal:ask.questions[10]"
+      ],
+      "t": "Kisa klib Spirituality and Chapel Music la ye, epi kiyès ki ka antre ladan l?"
+    },
+    {
+      "text": "Is there a prayer group, Bible study or other faith program for parents?",
+      "of": "af8da15d",
+      "at": [
+        "trinity-episcopal:ask.questions[11]"
+      ],
+      "t": "Èske gen yon gwoup lapriyè, yon etid biblik oswa yon lòt pwogram lafwa pou paran?"
+    },
+    {
+      "text": "Your printable calendar lists a Maundy Thursday chapel on March 25, 2027, but the online calendar does not. Is it on?",
+      "of": "5c548e5e",
+      "at": [
+        "trinity-episcopal:ask.questions[12]"
+      ],
+      "t": "Kalandriye nou ka enprime a gen yon chapèl Jedi Sen nan dat 25 mas 2027, men kalandriye sou entènèt la pa genyen l. Èske l ap fèt?"
+    },
+    {
+      "text": "November 30, 2026",
+      "of": "890a5dc0",
+      "at": [
+        "trinity-episcopal:ask.asOf"
+      ],
+      "t": "30 novanm 2026"
     }
   ]
 }

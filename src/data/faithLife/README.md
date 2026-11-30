@@ -5,8 +5,12 @@ registry are in [`../faithLife.ts`](../faithLife.ts)). Charlotte Christian Schoo
 first school (2026-11-26, plan `faithlife`). Hickory Grove Christian School is the
 second (2026-11-26, plan `hgfaithlife`), Covenant Day School the third (2026-11-27,
 plan `cdfaithlife`), Carmel Christian School the fourth (2026-11-28, plan
-`cmfaithlife`) and Charlotte Catholic High School the fifth (2026-11-29, plan
-`cchsfaithlife`). The area is for faith-based schools only. It
+`cmfaithlife`), Charlotte Catholic High School the fifth (2026-11-29, plan
+`cchsfaithlife`) and Trinity Episcopal School the sixth (2026-11-30, plan
+`tesfaithlife`). Trinity is the first Episcopal and the first K–8 school in the area.
+It has no Sponsoring Church card, because no school page names a sponsoring parish or
+diocese, and no statement of faith, because the school publishes none. The area is for
+faith-based schools only. It
 is off Compare (`COMPARE_DEFERRED_TOPICS`) and out of the `/add-school` area floor
 (`FLOOR_EXCLUDED_AREAS`).
 

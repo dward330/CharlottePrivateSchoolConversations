@@ -90,7 +90,8 @@
       "t": "Lower School-এর চ্যাপেল",
       "of": "00c05305",
       "at": [
-        "charlotte-christian:chapel.entries[0].title"
+        "charlotte-christian:chapel.entries[0].title",
+        "trinity-episcopal:chapel.entries[2].title"
       ]
     },
     {
@@ -111,7 +112,8 @@
       "t": "Middle School-এর চ্যাপেল",
       "of": "16378e57",
       "at": [
-        "charlotte-christian:chapel.entries[1].title"
+        "charlotte-christian:chapel.entries[1].title",
+        "trinity-episcopal:chapel.entries[1].title"
       ]
     },
     {
@@ -247,7 +249,8 @@
       "of": "0921a0ca",
       "at": [
         "charlotte-christian:classes.groups[0].name",
-        "covenant-day:classes.groups[0].name"
+        "covenant-day:classes.groups[0].name",
+        "trinity-episcopal:classes.groups[0].name"
       ]
     },
     {
@@ -359,7 +362,8 @@
         "charlotte-christian:classes.groups[1].name",
         "covenant-day:classes.groups[1].name",
         "carmel-christian:classes.groups[1].name",
-        "hickory-grove-christian:classes.groups[1].name"
+        "hickory-grove-christian:classes.groups[1].name",
+        "trinity-episcopal:classes.groups[1].name"
       ]
     },
     {
@@ -489,7 +493,8 @@
       "t": "World Religions",
       "of": "a0cf6333",
       "at": [
-        "charlotte-christian:classes.groups[2].rows[3].label"
+        "charlotte-christian:classes.groups[2].rows[3].label",
+        "trinity-episcopal:classes.groups[1].rows[2].label"
       ]
     },
     {
@@ -843,7 +848,8 @@
         "charlotte-catholic:families.headline",
         "covenant-day:families.headline",
         "carmel-christian:families.headline",
-        "hickory-grove-christian:families.headline"
+        "hickory-grove-christian:families.headline",
+        "trinity-episcopal:families.headline"
       ]
     },
     {
@@ -854,7 +860,8 @@
         "charlotte-catholic:families.groups[0].name",
         "covenant-day:families.groups[0].name",
         "carmel-christian:families.groups[0].name",
-        "hickory-grove-christian:families.groups[0].name"
+        "hickory-grove-christian:families.groups[0].name",
+        "trinity-episcopal:families.groups[0].name"
       ]
     },
     {
@@ -2303,7 +2310,8 @@
       "at": [
         "charlotte-catholic:families.groups[1].name",
         "covenant-day:families.groups[1].name",
-        "carmel-christian:families.groups[1].name"
+        "carmel-christian:families.groups[1].name",
+        "trinity-episcopal:families.groups[1].name"
       ]
     },
     {
@@ -3674,7 +3682,8 @@
       "t": "একটি পারিবারিক সম্মতিপত্র",
       "of": "c0c10560",
       "at": [
-        "covenant-day:families.groups[1].rows[3].label"
+        "covenant-day:families.groups[1].rows[3].label",
+        "trinity-episcopal:families.groups[1].rows[4].label"
       ]
     },
     {
@@ -3688,7 +3697,8 @@
       "t": "কর্মী ও ট্রাস্টিদের জন্য",
       "of": "6e6ff958",
       "at": [
-        "covenant-day:families.groups[2].name"
+        "covenant-day:families.groups[2].name",
+        "trinity-episcopal:families.groups[2].name"
       ]
     },
     {
@@ -3709,7 +3719,8 @@
       "t": "ট্রাস্টি",
       "of": "24f7a214",
       "at": [
-        "covenant-day:families.groups[2].rows[1].label"
+        "covenant-day:families.groups[2].rows[1].label",
+        "trinity-episcopal:families.groups[2].rows[2].label"
       ]
     },
     {
@@ -6561,6 +6572,1099 @@
       "of": "65b596cb",
       "at": [
         "hickory-grove-christian:ask.questions[11]"
+      ]
+    },
+    {
+      "t": "Trinity Episcopal School বলে, স্কুলটি “আমাদের সমাজে সবাইকে স্বাগত জানায়।” প্রতিটি গ্রেডে প্রতি সপ্তাহে Faith Studies হয়, আর প্রতি শুক্রবার পুরো স্কুল চ্যাপেলের জন্য একত্র হয়।",
+      "of": "ce235366",
+      "at": [
+        "trinity-episcopal:lead.strong"
+      ]
+    },
+    {
+      "t": "এর শিকড় “Episcopal Church-এ”। স্কুল বলে, “আমাদের লক্ষ্য ধর্মান্তর করা নয়”, এবং স্কুলটি বিশ্বাসের কোনো ঘোষণা প্রকাশ করে না।",
+      "of": "5bf89382",
+      "at": [
+        "trinity-episcopal:lead.muted"
+      ]
+    },
+    {
+      "t": "প্রতিটি গ্রেডে Faith Studies",
+      "of": "ddf8b8a1",
+      "at": [
+        "trinity-episcopal:stats[0].label"
+      ]
+    },
+    {
+      "t": "প্রতি সপ্তাহে ক্লাসে পড়ানো হয়",
+      "of": "edf40f62",
+      "at": [
+        "trinity-episcopal:stats[0].note"
+      ]
+    },
+    {
+      "t": "স্কুলের চ্যাপলিন",
+      "of": "e1490102",
+      "at": [
+        "trinity-episcopal:stats[1].label"
+      ]
+    },
+    {
+      "t": "একজন প্রধান চ্যাপলিন এবং প্রতিটি বিভাগের জন্য একজন করে",
+      "of": "a14ed6ca",
+      "at": [
+        "trinity-episcopal:stats[1].note"
+      ]
+    },
+    {
+      "t": "Middle School-এ সপ্তাহে যতবার উপাসনা হয়",
+      "of": "9a726dd8",
+      "at": [
+        "trinity-episcopal:stats[2].label"
+      ]
+    },
+    {
+      "t": "সোমবার, বুধবার ও শুক্রবার",
+      "of": "5f81d3c9",
+      "at": [
+        "trinity-episcopal:stats[2].note"
+      ]
+    },
+    {
+      "t": "সেবামূলক শিক্ষার অংশীদার",
+      "of": "a371977c",
+      "at": [
+        "trinity-episcopal:stats[3].label"
+      ]
+    },
+    {
+      "t": "K থেকে গ্রেড 7 পর্যন্ত প্রতিটি গ্রেডের জন্য একটি করে অংশীদার",
+      "of": "cbd031dc",
+      "at": [
+        "trinity-episcopal:stats[3].note"
+      ]
+    },
+    {
+      "t": "প্রতি শুক্রবার পুরো স্কুল চ্যাপেলের জন্য একত্র হয়। প্রতিটি বিভাগের নিজস্ব চ্যাপেলও আছে, আর সপ্তাহ শুরু হয় সোমবারের Greet the Week দিয়ে।",
+      "of": "60b876eb",
+      "at": [
+        "trinity-episcopal:chapel.headline"
+      ]
+    },
+    {
+      "t": "K-8 চ্যাপেল",
+      "of": "368dd96e",
+      "at": [
+        "trinity-episcopal:chapel.entries[0].title"
+      ]
+    },
+    {
+      "t": "“পুরো Trinity Episcopal School সমাজ প্রতি শুক্রবার K-8 চ্যাপেলের জন্য Gym-এ একত্র হয়”। এতে থাকে সংগীত, শাস্ত্রপাঠ, এবং চ্যাপলিন, কর্মী বা অতিথি যাজকদের একটি বার্তা। অতিথিরা আসেন “Episcopal Church ও অন্যান্য ধর্ম থেকে।”",
+      "of": "93693892",
+      "at": [
+        "trinity-episcopal:chapel.entries[0].text"
+      ]
+    },
+    {
+      "t": "2026–27 ক্যালেন্ডারে বেশির ভাগ সপ্তাহে এটি চলে সকাল 8:05 থেকে 8:45 পর্যন্ত।",
+      "of": "a9dfa645",
+      "at": [
+        "trinity-episcopal:chapel.entries[0].muted"
+      ]
+    },
+    {
+      "t": "Middle School-এর শিক্ষার্থীদের চ্যাপেল হয় প্রতি বুধবার, সকাল 8:05 থেকে 8:30, CCA-তে (the Center for Community and the Arts)। Greet the Week ও K-8 চ্যাপেল মিলিয়ে তারা উপাসনা করে “সপ্তাহে তিনবার”।",
+      "of": "b10ba0cf",
+      "at": [
+        "trinity-episcopal:chapel.entries[1].text"
+      ]
+    },
+    {
+      "t": "Lower School-এর শিক্ষার্থীদেরও চ্যাপেল হয় “পক্ষকালে একবার”। 2026–27 ক্যালেন্ডারে গ্রেড K–2 বসে মঙ্গলবার আর গ্রেড 3–5 বৃহস্পতিবার, সকাল 8:05 থেকে 8:30 পর্যন্ত।",
+      "of": "6b0f3c7c",
+      "at": [
+        "trinity-episcopal:chapel.entries[2].text"
+      ]
+    },
+    {
+      "t": "Greet the Week",
+      "of": "12540bb7",
+      "at": [
+        "trinity-episcopal:chapel.entries[3].title"
+      ]
+    },
+    {
+      "t": "সোমবার সকালে “গান, বাইবেলের পদ, প্রভুর প্রার্থনা ও ঘোষণা দিয়ে সপ্তাহ শুরু করতে স্কুল একটি সমাজ হিসেবে একত্র হয়।”",
+      "of": "59e1df04",
+      "at": [
+        "trinity-episcopal:chapel.entries[3].text"
+      ]
+    },
+    {
+      "t": "2026–27 ক্যালেন্ডারে এটি হয় Courtyard-এ (স্কুলের আঙিনা), সকাল 8:05 থেকে 8:30 পর্যন্ত।",
+      "of": "fa083a5f",
+      "at": [
+        "trinity-episcopal:chapel.entries[3].muted"
+      ]
+    },
+    {
+      "t": "গির্জার বর্ষচক্র ও অন্যান্য ধর্ম",
+      "of": "95746b10",
+      "at": [
+        "trinity-episcopal:chapel.entries[4].title"
+      ]
+    },
+    {
+      "t": "বিশেষ চ্যাপেলগুলো অনুসরণ করে “Episcopal Church-এর উপাসনা-বর্ষপঞ্জি”। 2026–27 ক্যালেন্ডারে ইউখারিস্টসহ (পবিত্র কমিউনিয়ন) দুটি K-8 চ্যাপেল আছে: একটি সেপ্টেম্বরে, আরেকটি সকল সাধুর দিবসে (All Saints’ Day)। অন্যগুলোর মধ্যে আছে আগমনকাল (Advent), Lessons and Carols (বাইবেল-পাঠ ও ক্যারলের উপাসনা), ভস্ম বুধবার, তালপত্র রবিবার (Palm Sunday) ও ইস্টার।",
+      "of": "7d9b4dd5",
+      "at": [
+        "trinity-episcopal:chapel.entries[4].text"
+      ]
+    },
+    {
+      "t": "অন্যান্য চ্যাপেলের মধ্যে আছে Hispanic Heritage Month (হিস্পানিক ঐতিহ্য মাস), Black History Month (কৃষ্ণাঙ্গ ইতিহাস মাস), ইহুদিদের প্রধান পবিত্র দিনগুলো (Jewish High Holy Days) ও দিওয়ালি।",
+      "of": "1e88302f",
+      "at": [
+        "trinity-episcopal:chapel.entries[4].muted"
+      ]
+    },
+    {
+      "t": "শিক্ষার্থীরা নেতৃত্ব দেয়",
+      "of": "44821af5",
+      "at": [
+        "trinity-episcopal:chapel.entries[5].title"
+      ]
+    },
+    {
+      "t": "“শিক্ষার্থীরা চ্যাপেলে সক্রিয় অংশগ্রহণকারী; প্রার্থনা, শাস্ত্রপাঠ ও সংগীতে তারাই আমাদের নেতৃত্ব দেয়।” স্কুল বলে, শিক্ষার্থীরা পরিচালনা করে “গ্রেড-পর্যায়ের ও পুরো স্কুলের উপাসনা”।",
+      "of": "bcf01572",
+      "at": [
+        "trinity-episcopal:chapel.entries[5].text"
+      ]
+    },
+    {
+      "t": "প্রার্থনা-গ্রন্থভিত্তিক উপাসনা।",
+      "of": "857c75b8",
+      "at": [
+        "trinity-episcopal:chapel.note.strong"
+      ]
+    },
+    {
+      "t": "Middle School-এ উপাসনা চলে “Book of Common Prayer” (Episcopal চার্চের প্রার্থনা-গ্রন্থ) ও Revised Common Lectionary (বাইবেল-পাঠের একটি অভিন্ন বর্ষপঞ্জি) অনুযায়ী।",
+      "of": "51b1b539",
+      "at": [
+        "trinity-episcopal:chapel.note.text"
+      ]
+    },
+    {
+      "t": "অতিথি প্রচারকেরা আসেন “নানা ধর্মীয় ঐতিহ্য ও প্রকাশভঙ্গি থেকে”।",
+      "of": "671531d7",
+      "at": [
+        "trinity-episcopal:chapel.note.muted"
+      ]
+    },
+    {
+      "t": "প্রতিটি গ্রেডে, প্রতি সপ্তাহে Faith Studies পড়ানো হয়। Lower School-এর ক্লাসে বাইবেলের কাহিনি ও অন্যান্য ধর্ম পড়ানো হয়, আর Middle School-এর প্রতিটি গ্রেডের নিজস্ব কোর্স আছে।",
+      "of": "cfd056a7",
+      "at": [
+        "trinity-episcopal:classes.headline"
+      ]
+    },
+    {
+      "t": "“প্রতিটি গ্রেডের সব Trinity শিক্ষার্থী প্রতি সপ্তাহে ক্লাসরুমে Faith Studies-এর পাঠ পায়।”",
+      "of": "af97caf4",
+      "at": [
+        "trinity-episcopal:classes.intro.text"
+      ]
+    },
+    {
+      "t": "এতে থাকে বাইবেল ও বিশ্বের নানা ধর্ম, আর সেই সঙ্গে “এমন চর্চা, অভিজ্ঞতা ও সম্পর্ক, যা ঈশ্বরের প্রতি তাদের বিশ্বাসকে গড়ে তোলে ও দৃঢ় করে।”",
+      "of": "31125ef7",
+      "at": [
+        "trinity-episcopal:classes.intro.muted"
+      ]
+    },
+    {
+      "t": "প্রতিটি গ্রেডে, প্রতি সপ্তাহে",
+      "of": "e0d1cae2",
+      "at": [
+        "trinity-episcopal:classes.groups[0].tally"
+      ]
+    },
+    {
+      "t": "Kindergarten থেকে গ্রেড 5",
+      "of": "5a20ecbe",
+      "at": [
+        "trinity-episcopal:classes.groups[0].rows[0].label"
+      ]
+    },
+    {
+      "t": "ক্লাসে শিক্ষার্থীরা “বাইবেলের কাহিনি শোনে ও তা নিয়ে আলোচনা করে”। শিক্ষার্থীরা এগুলোকে যুক্ত করে নিজেদের জীবনের গল্পের সঙ্গে এবং “অন্যান্য ধর্মীয় ঐতিহ্যের কাহিনির সঙ্গে।” সেবামূলক শিক্ষা ও বৈচিত্র্য নিয়ে ভাবারও সময় থাকে।",
+      "of": "9c029509",
+      "at": [
+        "trinity-episcopal:classes.groups[0].rows[0].detail"
+      ]
+    },
+    {
+      "t": "প্রতিটি গ্রেডে একটি কোর্স",
+      "of": "12702826",
+      "at": [
+        "trinity-episcopal:classes.groups[1].tally"
+      ]
+    },
+    {
+      "t": "Hebrew Scriptures",
+      "of": "df4fefda",
+      "at": [
+        "trinity-episcopal:classes.groups[1].rows[0].label"
+      ]
+    },
+    {
+      "t": "গ্রেড 6-এর Faith Studies কোর্স। স্কুল শুধু এর নামই প্রকাশ করে।",
+      "of": "c5e0b0b3",
+      "at": [
+        "trinity-episcopal:classes.groups[1].rows[0].detail"
+      ]
+    },
+    {
+      "t": "Christian Narratives",
+      "of": "07462a63",
+      "at": [
+        "trinity-episcopal:classes.groups[1].rows[1].label"
+      ]
+    },
+    {
+      "t": "গ্রেড 7-এর Faith Studies কোর্স। স্কুল শুধু এর নামই প্রকাশ করে।",
+      "of": "ba717834",
+      "at": [
+        "trinity-episcopal:classes.groups[1].rows[1].detail"
+      ]
+    },
+    {
+      "t": "গ্রেড 8-এর Faith Studies কোর্স। স্কুল শুধু এর নামই প্রকাশ করে।",
+      "of": "fe122719",
+      "at": [
+        "trinity-episcopal:classes.groups[1].rows[2].detail"
+      ]
+    },
+    {
+      "t": "নানা বিষয়জুড়ে বিশ্বাস।",
+      "of": "305a88e1",
+      "at": [
+        "trinity-episcopal:classes.note.strong"
+      ]
+    },
+    {
+      "t": "“স্কুলের চ্যাপলিনরা শিক্ষকদের সঙ্গে একযোগে কাজ করেন, যাতে বিশ্বাস-বিষয়ক পাঠ ও সমাজসেবাকে অন্যান্য বিষয়ের সঙ্গে যুক্ত করা যায়।”",
+      "of": "978a3748",
+      "at": [
+        "trinity-episcopal:classes.note.text"
+      ]
+    },
+    {
+      "t": "দুটি রিট্রিটের কথা প্রকাশিত আছে: Camp Kanuga-য় গ্রেড 6-এর একটি রিট্রিট এবং Middle School-এর এক দিনের একটি Koinonia রিট্রিট। কোনোটিতে কী হয়, স্কুল তা বলে না।",
+      "of": "59aa4c4c",
+      "at": [
+        "trinity-episcopal:retreats.headline"
+      ]
+    },
+    {
+      "t": "গ্রেড 6: Camp Kanuga",
+      "of": "1aaf6b22",
+      "at": [
+        "trinity-episcopal:retreats.cells[0].title"
+      ]
+    },
+    {
+      "t": "স্কুলের Beyond the Classroom পাতায় দেখানো আছে “Hendersonville-এর Camp Kanuga-য় গ্রেড 6-এর রিট্রিট”।",
+      "of": "c389b826",
+      "at": [
+        "trinity-episcopal:retreats.cells[0].text"
+      ]
+    },
+    {
+      "t": "Middle School: Koinonia রিট্রিট",
+      "of": "47668d53",
+      "at": [
+        "trinity-episcopal:retreats.cells[1].title"
+      ]
+    },
+    {
+      "t": "2026–27 ক্যালেন্ডারে 2026-এর গ্রীষ্মে Crowders Mountain-এ এক দিনের একটি “Middle School-এর Koinonia সমাজ-গঠন রিট্রিট”-এর উল্লেখ ছিল।",
+      "of": "1c2ece67",
+      "at": [
+        "trinity-episcopal:retreats.cells[1].text"
+      ]
+    },
+    {
+      "t": "বর্ণনা নেই।",
+      "of": "ebfa96a5",
+      "at": [
+        "trinity-episcopal:retreats.note.strong"
+      ]
+    },
+    {
+      "t": "রিট্রিটগুলোতে কী থাকে, প্রত্যেক শিক্ষার্থী যায় কি না, বা এর খরচ টিউশনের মধ্যে ধরা কি না, স্কুলের পাতাগুলো তা বলে না।",
+      "of": "d1e0d921",
+      "at": [
+        "trinity-episcopal:retreats.note.text"
+      ]
+    },
+    {
+      "t": "শিক্ষার্থীরা প্রাপ্তবয়স্কদের পরিচালিত দলে মিলিত হয়: গ্রেড 3–5-এ বিভিন্ন গ্রেড মিলিয়ে গড়া Tribes, আর Middle School-এ Koinonia অ্যাডভাইজরি দল।",
+      "of": "92cc864c",
+      "at": [
+        "trinity-episcopal:groups.headline"
+      ]
+    },
+    {
+      "t": "12 Tribes of Trinity",
+      "of": "25bfd4b3",
+      "at": [
+        "trinity-episcopal:groups.entries[0].title"
+      ]
+    },
+    {
+      "t": "“বাইবেলে বর্ণিত ইসরায়েলের 12 গোষ্ঠীর আদলে গড়া Trinity Tribes হলো গ্রেড 3-5-এর শিক্ষার্থীদের সহশিক্ষার দল”। বিভিন্ন গ্রেডের শিক্ষার্থীরা একে অপরকে চিনে নেয়। “প্রতিটি Tribe পরিচালনা করেন 2 জন প্রাপ্তবয়স্ক staculty সদস্য।”",
+      "of": "80ae645f",
+      "at": [
+        "trinity-episcopal:groups.entries[0].text"
+      ]
+    },
+    {
+      "t": "স্কুল তার শিক্ষক ও কর্মীদের একসঙ্গে বলে “staculty”।",
+      "of": "1fcfdafa",
+      "at": [
+        "trinity-episcopal:groups.entries[0].muted"
+      ]
+    },
+    {
+      "t": "Koinonia অ্যাডভাইজরি দল",
+      "of": "8a5eed3a",
+      "at": [
+        "trinity-episcopal:groups.entries[1].title"
+      ]
+    },
+    {
+      "t": "Middle School-এর শিক্ষার্থীরা গড়ে তোলে “তাদের Koinonia অ্যাডভাইজরি দলে সহপাঠী ও শিক্ষকদের সঙ্গে আরও গভীর সম্পর্ক।”",
+      "of": "0baf8092",
+      "at": [
+        "trinity-episcopal:groups.entries[1].text"
+      ]
+    },
+    {
+      "t": "2026–27-এর School Profile-এ Middle School-এর ক্লাব ও গ্রুপের তালিকায় Koinonia Representatives আছে।",
+      "of": "a01ce79a",
+      "at": [
+        "trinity-episcopal:groups.entries[1].muted"
+      ]
+    },
+    {
+      "t": "Spirituality and Chapel Music",
+      "of": "1472cb99",
+      "at": [
+        "trinity-episcopal:groups.entries[2].title"
+      ]
+    },
+    {
+      "t": "2026–27-এর School Profile-এর তালিকায় থাকা Middle School-এর একটি ক্লাব। 2026–27-এর কোনো পাতায় এর বর্ণনা নেই।",
+      "of": "34237db9",
+      "at": [
+        "trinity-episcopal:groups.entries[2].text"
+      ]
+    },
+    {
+      "t": "Trinity-র লক্ষ্য, এর এপিস্কোপাল পরিচয় এবং সবাইকে আপন করে নেওয়ার কাজের পেছনের বিশ্বাস, স্কুলের নিজের ভাষায়। স্কুলটি বিশ্বাসের কোনো ঘোষণা বা ধর্মমত (creed) প্রকাশ করে না।",
+      "of": "a1d20631",
+      "at": [
+        "trinity-episcopal:beliefs.headline"
+      ]
+    },
+    {
+      "t": "“Trinity Episcopal School এপিস্কোপাল ঐতিহ্যের পুরো ব্যাপ্তির প্রতি, তার ঐক্য ও বৈচিত্র্য দুই দিক থেকেই, অঙ্গীকারবদ্ধ। Trinity Episcopal School-এর একজন শিক্ষার্থীকে শিক্ষায় উৎকর্ষের জন্য চ্যালেঞ্জ দেওয়া হয়, আবার অনন্য সম্ভাবনাময় একজন ব্যক্তি হিসেবে সম্মানও করা হয়। শিক্ষক ও পরিবারগুলো যখন তরুণ জীবনকে প্রভাবিত করেন, তখন শিক্ষার্থীরা নিজেরাই স্বীকৃতি পায় অনুগ্রহের দূত হিসেবে, এবং এমন নাগরিক হিসেবে, যারা সেবা ও অন্যদের প্রতি শ্রদ্ধার নীতি নিজেরা যাপন করে ও অন্যদের শেখায়। Trinity Episcopal School-এর একজন শিক্ষার্থী গড়ে ওঠে খ্রিস্টের দৃষ্টান্তে, এবং একটি সুস্থ দেহ, প্রাণবন্ত আত্মা ও বিচক্ষণ মনের যত্নশীল তত্ত্বাবধানের পথে।”",
+      "of": "929394f0",
+      "at": [
+        "trinity-episcopal:beliefs.mission"
+      ]
+    },
+    {
+      "t": "পরিচয় হলো সবাইকে দেওয়া মর্যাদা, আর এর মানে প্রত্যেকের সঙ্গে ঈশ্বরের সন্তান হিসেবে আচরণ করা",
+      "of": "1e760fb2",
+      "at": [
+        "trinity-episcopal:beliefs.tenets[0]"
+      ]
+    },
+    {
+      "t": "বৈচিত্র্য মানে ভিন্ন ভিন্ন পটভূমি থেকে আসা নানা মানুষ ও দৃষ্টিভঙ্গির সমাহার",
+      "of": "b6428ea2",
+      "at": [
+        "trinity-episcopal:beliefs.tenets[1]"
+      ]
+    },
+    {
+      "t": "আপনত্ববোধ মানে এমন একটি আন্তরিক সমাজ গড়ে তোলা, যেখানে সবাই অনুভব করে যে তারা এখানকারই একজন",
+      "of": "71630edb",
+      "at": [
+        "trinity-episcopal:beliefs.tenets[2]"
+      ]
+    },
+    {
+      "t": "ন্যায্যতা মানে সুবিচার, এবং প্রত্যেককে তার যেভাবে প্রয়োজন সেভাবে সহায়তা করা",
+      "of": "dcd850cc",
+      "at": [
+        "trinity-episcopal:beliefs.tenets[3]"
+      ]
+    },
+    {
+      "t": "আমি কে?",
+      "of": "79a0ce45",
+      "at": [
+        "trinity-episcopal:beliefs.outcomes[0].name"
+      ]
+    },
+    {
+      "t": "আমি ঈশ্বরের সন্তান।",
+      "of": "9e17d13c",
+      "at": [
+        "trinity-episcopal:beliefs.outcomes[0].text"
+      ]
+    },
+    {
+      "t": "তুমি কে?",
+      "of": "304fa77b",
+      "at": [
+        "trinity-episcopal:beliefs.outcomes[1].name"
+      ]
+    },
+    {
+      "t": "আমি তোমার ভিন্নতা ও তোমার গুণগুলোকে স্বীকার করি।",
+      "of": "ecc9f9c4",
+      "at": [
+        "trinity-episcopal:beliefs.outcomes[1].text"
+      ]
+    },
+    {
+      "t": "একসঙ্গে আমরা কে?",
+      "of": "096416c0",
+      "at": [
+        "trinity-episcopal:beliefs.outcomes[2].name"
+      ]
+    },
+    {
+      "t": "এক জনগোষ্ঠী হিসেবে আমরা একে অপরের যত্ন নিই।",
+      "of": "fdbbbd43",
+      "at": [
+        "trinity-episcopal:beliefs.outcomes[2].text"
+      ]
+    },
+    {
+      "t": "আমাদের কী করতে আহ্বান করা হয়েছে?",
+      "of": "b28c459b",
+      "at": [
+        "trinity-episcopal:beliefs.outcomes[3].name"
+      ]
+    },
+    {
+      "t": "ঈশ্বরের সেবক হিসেবে আমাদের উদ্দেশ্য হলো ন্যায়ের সন্ধান করা, দয়ার চর্চা করা এবং নম্রভাবে চলা।",
+      "of": "56311002",
+      "at": [
+        "trinity-episcopal:beliefs.outcomes[3].text"
+      ]
+    },
+    {
+      "t": "আধ্যাত্মিকতার লালন।",
+      "of": "3bd68070",
+      "at": [
+        "trinity-episcopal:beliefs.note.strong"
+      ]
+    },
+    {
+      "t": "তিনটি মূল মূল্যবোধের একটি; অন্য দুটি হলো জ্ঞানী শিক্ষার্থী গড়ে তোলা ও বৈচিত্র্যকে আপন করে নেওয়া: “আমরা Episcopal Church-এর প্রিয় আচার-অনুষ্ঠানগুলো পালন করি, যার মধ্যে আছে তার যুক্তি, উদারতা ও গ্রহণশীলতার ঐতিহ্য।”",
+      "of": "8ef996e3",
+      "at": [
+        "trinity-episcopal:beliefs.note.text"
+      ]
+    },
+    {
+      "t": "“Trinity Episcopal School প্রতিষ্ঠিত হয়েছিল যিশুর শিক্ষা ও দৃষ্টান্ত এবং Episcopal Church-এর সমৃদ্ধ শিক্ষা-ঐতিহ্যের ওপর।”",
+      "of": "3a93d74a",
+      "at": [
+        "trinity-episcopal:beliefs.note.muted"
+      ]
+    },
+    {
+      "t": "যেকোনো ধর্মের পরিবার",
+      "of": "e6c25754",
+      "at": [
+        "trinity-episcopal:families.groups[0].rows[0].label"
+      ]
+    },
+    {
+      "t": "স্কুল শিক্ষার্থীদের আধ্যাত্মিকতার লালন করে, “তারা কোনো নির্দিষ্ট ধর্মীয় ঐতিহ্য থেকে আসুক বা কোনো ধর্মীয় পটভূমি ছাড়াই আসুক”।",
+      "of": "d7336d55",
+      "at": [
+        "trinity-episcopal:families.groups[0].rows[0].detail"
+      ]
+    },
+    {
+      "t": "ধর্মান্তর নয়",
+      "of": "24a960bc",
+      "at": [
+        "trinity-episcopal:families.groups[0].rows[1].label"
+      ]
+    },
+    {
+      "t": "“গঠন মানে অন্বেষণ, মতবাদ চাপিয়ে দেওয়া নয়। আমাদের লক্ষ্য ধর্মান্তর করা নয়, বরং শিক্ষার্থীদের দিগন্ত প্রসারিত করা এবং তাদের সাহস জোগানো, যাতে তারা গভীরভাবে ভাবে, উদারভাবে সবাইকে স্বাগত জানায় এবং মহৎভাবে জীবন যাপন করে।”",
+      "of": "dcdaa5f9",
+      "at": [
+        "trinity-episcopal:families.groups[0].rows[1].detail"
+      ]
+    },
+    {
+      "t": "ধর্ম ও ভর্তি",
+      "of": "76e353d2",
+      "at": [
+        "trinity-episcopal:families.groups[0].rows[2].label"
+      ]
+    },
+    {
+      "t": "স্কুলের 2026–27-এর School Profile অনুযায়ী, স্কুল “যেকোনো জাতি, বর্ণ, ধর্ম, জাতীয় ও নৃতাত্ত্বিক উৎসের শিক্ষার্থী ভর্তি করে”।",
+      "of": "3dc40dab",
+      "at": [
+        "trinity-episcopal:families.groups[0].rows[2].detail"
+      ]
+    },
+    {
+      "t": "আবেদনের ধাপ",
+      "of": "1a15c09d",
+      "at": [
+        "trinity-episcopal:families.groups[0].rows[3].label"
+      ]
+    },
+    {
+      "t": "$100 ফি-সহ একটি অনলাইন আবেদন, একটি মূল্যায়ন, শিক্ষকদের সুপারিশ, গ্রেড 1–8-এর ট্রান্সক্রিপ্ট, একটি পরিদর্শন এবং একটি ফলো-আপ বৈঠক। বিশ্বাস-সংক্রান্ত কোনো ধাপের উল্লেখ নেই।",
+      "of": "8baf7553",
+      "at": [
+        "trinity-episcopal:families.groups[0].rows[3].detail"
+      ]
+    },
+    {
+      "t": "আবেদনে বিশ্বাস নিয়ে প্রশ্ন",
+      "of": "96117082",
+      "at": [
+        "trinity-episcopal:families.groups[0].rows[4].label"
+      ]
+    },
+    {
+      "t": "অনলাইন আবেদনটি লগইনের আড়ালে থাকে। এতে ধর্ম নিয়ে প্রশ্ন করা হয় কি না, প্রকাশ্য পাতাগুলো তা বলে না।",
+      "of": "a2973566",
+      "at": [
+        "trinity-episcopal:families.groups[0].rows[4].detail"
+      ]
+    },
+    {
+      "t": "আর্থিক সহায়তা",
+      "of": "d9077902",
+      "at": [
+        "trinity-episcopal:families.groups[0].rows[5].label"
+      ]
+    },
+    {
+      "t": "সহায়তা দেওয়া হয় “প্রমাণিত প্রয়োজনের ভিত্তিতে”, আর আবেদন করলে তা “ভর্তির ওপর কোনো প্রভাব ফেলে না।” বিশ্বাস-সংক্রান্ত কোনো শর্তের উল্লেখ নেই।",
+      "of": "bbee21f4",
+      "at": [
+        "trinity-episcopal:families.groups[0].rows[5].detail"
+      ]
+    },
+    {
+      "t": "Faith Studies",
+      "of": "d2063546",
+      "at": [
+        "trinity-episcopal:families.groups[1].rows[0].label"
+      ]
+    },
+    {
+      "t": "প্রতিটি গ্রেডে প্রতি সপ্তাহে Faith Studies হয়।",
+      "of": "45b70a09",
+      "at": [
+        "trinity-episcopal:families.groups[1].rows[0].detail"
+      ]
+    },
+    {
+      "t": "চ্যাপেল",
+      "of": "2b5c68ee",
+      "at": [
+        "trinity-episcopal:families.groups[1].rows[1].label"
+      ]
+    },
+    {
+      "t": "প্রতি শুক্রবার K-8 চ্যাপেলের জন্য “পুরো Trinity Episcopal School সমাজ একত্র হয়”।",
+      "of": "2a739ebb",
+      "at": [
+        "trinity-episcopal:families.groups[1].rows[1].detail"
+      ]
+    },
+    {
+      "t": "অংশ না নেওয়ার সুযোগ",
+      "of": "1f951b06",
+      "at": [
+        "trinity-episcopal:families.groups[1].rows[2].label"
+      ]
+    },
+    {
+      "t": "কোনো পরিবার সন্তানকে চ্যাপেল বা Faith Studies থেকে বিরত রাখতে পারে কি না, প্রকাশ্য পাতাগুলো তা বলে না।",
+      "of": "5a430a81",
+      "at": [
+        "trinity-episcopal:families.groups[1].rows[2].detail"
+      ]
+    },
+    {
+      "t": "Honor Code",
+      "of": "1ceee0f1",
+      "at": [
+        "trinity-episcopal:families.groups[1].rows[3].label"
+      ]
+    },
+    {
+      "t": "শিক্ষার্থীরা Kindergarten থেকেই এটি শেখে। Middle School Pledge-এ (অঙ্গীকার) লেখা আছে: “ঈশ্বরের সন্তান হিসেবে আমি অঙ্গীকার করছি যে এই কাজে সাহায্য দিয়ে বা নিয়ে, অন্যের লেখা চুরি করাসহ, আমি কোনো অসদুপায় অবলম্বন করিনি। তা ছাড়া, অন্য শিক্ষার্থীরা এই অঙ্গীকার লঙ্ঘন করেছে এমন কিছু আমার জানা নেই।”",
+      "of": "52105445",
+      "at": [
+        "trinity-episcopal:families.groups[1].rows[3].detail"
+      ]
+    },
+    {
+      "t": "স্কুলের প্রকাশ্য পাতাগুলোতে কোনো পারিবারিক নির্দেশিকা, ভর্তি-চুক্তি বা অভিভাবক সম্মতিপত্র নেই।",
+      "of": "19faaf0e",
+      "at": [
+        "trinity-episcopal:families.groups[1].rows[4].detail"
+      ]
+    },
+    {
+      "t": "কর্মীদের মূল্যবোধ",
+      "of": "467ea989",
+      "at": [
+        "trinity-episcopal:families.groups[2].rows[0].label"
+      ]
+    },
+    {
+      "t": "চাকরির বিজ্ঞপ্তিতে চাওয়া হয় “জ্ঞানচর্চা, বৈচিত্র্য ও আধ্যাত্মিকতা—আমাদের এই তিনটি প্রধান মূল্যবোধের প্রতি অঙ্গীকার”।",
+      "of": "a3cb2463",
+      "at": [
+        "trinity-episcopal:families.groups[2].rows[0].detail"
+      ]
+    },
+    {
+      "t": "কর্মীদের বিশ্বাস",
+      "of": "a4853f1d",
+      "at": [
+        "trinity-episcopal:families.groups[2].rows[1].label"
+      ]
+    },
+    {
+      "t": "কর্মীদের কোনো নির্দিষ্ট বিশ্বাসের অংশীদার হতে হবে কি না, প্রকাশ্য পাতাগুলো তা বলে না।",
+      "of": "2ed41ff6",
+      "at": [
+        "trinity-episcopal:families.groups[2].rows[1].detail"
+      ]
+    },
+    {
+      "t": "ট্রাস্টিদের কোনো নির্দিষ্ট বিশ্বাসের অংশীদার হতে হবে কি না, বা তাঁদের কীভাবে বেছে নেওয়া হয়, প্রকাশ্য পাতাগুলো তা বলে না। একজন ট্রাস্টি যাজকসমাজের সদস্য।",
+      "of": "f4f0c05b",
+      "at": [
+        "trinity-episcopal:families.groups[2].rows[2].detail"
+      ]
+    },
+    {
+      "t": "ধর্মীয় পরিচয়।",
+      "of": "80d582e8",
+      "at": [
+        "trinity-episcopal:families.note.strong"
+      ]
+    },
+    {
+      "t": "2026–27-এর School Profile অনুযায়ী 75% খ্রিস্টান, যার মধ্যে 14% এপিস্কোপাল, আর 4% কোনো ধর্মের নয়।",
+      "of": "5be44061",
+      "at": [
+        "trinity-episcopal:families.note.text"
+      ]
+    },
+    {
+      "t": "16%-এর ক্ষেত্রে লেখা আছে, তথ্য জানানো হয়নি।",
+      "of": "51ff82d2",
+      "at": [
+        "trinity-episcopal:families.note.muted"
+      ]
+    },
+    {
+      "t": "Kindergarten থেকে গ্রেড 7 পর্যন্ত প্রতিটি গ্রেড একটি নির্দিষ্ট সামাজিক অংশীদারের সঙ্গে কাজ করে, মোট 10টি। আর গ্রেড 8 শেষ হয় Washington, D.C.-তে একটি অ্যাডভোকেসি ভ্রমণ দিয়ে।",
+      "of": "9b3b5b4b",
+      "at": [
+        "trinity-episcopal:service.headline"
+      ]
+    },
+    {
+      "t": "Nourish Up",
+      "of": "cf566818",
+      "at": [
+        "trinity-episcopal:service.entries[0].title",
+        "trinity-episcopal:service.entries[1].title"
+      ]
+    },
+    {
+      "t": "Kindergarten-এর শিক্ষার্থীরা প্রতি সপ্তাহে Meals on Wheels কর্মসূচির মাধ্যমে খাবার পৌঁছে দেয়।",
+      "of": "f6c604cf",
+      "at": [
+        "trinity-episcopal:service.entries[0].text"
+      ]
+    },
+    {
+      "t": "প্রথম শ্রেণির শিক্ষার্থীরা First Presbyterian Church-এর Nourish Up Food Pantry (খাদ্যভান্ডার) ভরতে সাহায্য করে, আর নভেম্বরে স্কুলের খাদ্য-সংগ্রহ অভিযানের নেতৃত্ব দেয়।",
+      "of": "e5254991",
+      "at": [
+        "trinity-episcopal:service.entries[1].text"
+      ]
+    },
+    {
+      "t": "InReach",
+      "of": "8becb1c5",
+      "at": [
+        "trinity-episcopal:service.entries[2].title"
+      ]
+    },
+    {
+      "t": "দ্বিতীয় শ্রেণির শিক্ষার্থীরা নিজের পক্ষে কথা বলা শেখার একটি ক্লাসে প্রতিবন্ধিতা আছে এমন প্রাপ্তবয়স্কদের সঙ্গে বন্ধুত্ব গড়ে তোলে। InReach-এর অতিথিরা মাসে একবার Trinity-তে আসেন।",
+      "of": "731c8907",
+      "at": [
+        "trinity-episcopal:service.entries[2].text"
+      ]
+    },
+    {
+      "t": "Roof Above",
+      "of": "9ee94822",
+      "at": [
+        "trinity-episcopal:service.entries[3].title"
+      ]
+    },
+    {
+      "t": "প্রতি মাসে তৃতীয় শ্রেণির শিক্ষার্থীরা “এক মাইল হেঁটে Urban Ministry Center-এ যায়, যেখানে তারা Charlotte-এর আমাদের গৃহহীন প্রতিবেশীদের সঙ্গে কাজ করে।”",
+      "of": "25537e65",
+      "at": [
+        "trinity-episcopal:service.entries[3].text"
+      ]
+    },
+    {
+      "t": "Children of the World Learning Center",
+      "of": "f6302a83",
+      "at": [
+        "trinity-episcopal:service.entries[4].title"
+      ]
+    },
+    {
+      "t": "চতুর্থ শ্রেণির শিক্ষার্থীরা শেখে, প্রি-স্কুলের শিশুরা কীভাবে বেড়ে ওঠে এবং দ্বিভাষিক শিক্ষা কীভাবে কাজ করে।",
+      "of": "193b8fa1",
+      "at": [
+        "trinity-episcopal:service.entries[4].text"
+      ]
+    },
+    {
+      "t": "Galilee Ministries of East Charlotte",
+      "of": "14dd2b13",
+      "at": [
+        "trinity-episcopal:service.entries[5].title"
+      ]
+    },
+    {
+      "t": "এটি East Charlotte-এর শরণার্থী, অভিবাসী, অস্থায়ী অভিবাসী ও প্রতিবেশীদের সেবা করে। স্কুল একে বলে “Episcopal Diocese of North Carolina-এর একটি বিশেষ মিশন”।",
+      "of": "b358aac3",
+      "at": [
+        "trinity-episcopal:service.entries[5].text"
+      ]
+    },
+    {
+      "t": "Feeding Our Neighbors (প্রতিবেশীদের খাবার জোগানো)",
+      "of": "f03b5766",
+      "at": [
+        "trinity-episcopal:service.entries[6].title"
+      ]
+    },
+    {
+      "t": "অংশীদার: 8th Street Friendship Garden, Charlotte Community ToolBank ও Nourish Up।",
+      "of": "a8638403",
+      "at": [
+        "trinity-episcopal:service.entries[6].text"
+      ]
+    },
+    {
+      "t": "Understanding Our Neighbors (প্রতিবেশীদের বোঝা)",
+      "of": "f52bdd10",
+      "at": [
+        "trinity-episcopal:service.entries[7].title"
+      ]
+    },
+    {
+      "t": "অংশীদার: Crisis Assistance Ministry, Hope Haven ও First Ward Child Development Center।",
+      "of": "ad12a167",
+      "at": [
+        "trinity-episcopal:service.entries[7].text"
+      ]
+    },
+    {
+      "t": "Advocacy and Social Action (পক্ষসমর্থন ও সামাজিক কাজ)",
+      "of": "c97c1779",
+      "at": [
+        "trinity-episcopal:service.entries[8].title"
+      ]
+    },
+    {
+      "t": "এক বছরের অ্যাডভোকেসি কাজ, যার “শেষে থাকে Washington, DC-তে একটি সমাপনী অ্যাডভোকেসি ভ্রমণ।”",
+      "of": "e2db1bd7",
+      "at": [
+        "trinity-episcopal:service.entries[8].text"
+      ]
+    },
+    {
+      "t": "ভ্রমণটি হয় বসন্তে।",
+      "of": "4609313e",
+      "at": [
+        "trinity-episcopal:service.entries[8].muted"
+      ]
+    },
+    {
+      "t": "আহ্বান হিসেবে সেবা।",
+      "of": "c3246253",
+      "at": [
+        "trinity-episcopal:service.note.strong"
+      ]
+    },
+    {
+      "t": "“ঈশ্বরের সন্তান হিসেবে আমাদের দায়িত্ব সমাজের কাছে পৌঁছানো ও অন্যদের সেবার প্রতি আমাদের অঙ্গীকারকে দৃঢ় করে।”",
+      "of": "c9727471",
+      "at": [
+        "trinity-episcopal:service.note.text"
+      ]
+    },
+    {
+      "t": "স্কুল সেবা-ঘণ্টার কোনো বাধ্যবাধকতা প্রকাশ করে না।",
+      "of": "9095b79d",
+      "at": [
+        "trinity-episcopal:service.note.muted"
+      ]
+    },
+    {
+      "t": "Trinity-র তিনজন চ্যাপলিন ও চ্যাপেলের সংগীত-সহকারী, প্রত্যেকের সঙ্গে স্কুলের ডিরেক্টরিতে দেওয়া ইমেইল।",
+      "of": "6bc38ff3",
+      "at": [
+        "trinity-episcopal:staff.headline"
+      ]
+    },
+    {
+      "t": "প্রধান চ্যাপলিন",
+      "of": "e4ab9ab3",
+      "at": [
+        "trinity-episcopal:staff.people[0].role"
+      ]
+    },
+    {
+      "t": "Middle School-এর চ্যাপলিন ও সংগীত-চ্যাপলিন",
+      "of": "dd442490",
+      "at": [
+        "trinity-episcopal:staff.people[1].role"
+      ]
+    },
+    {
+      "t": "Lower School-এর চ্যাপলিন ও সামাজিক জীবন বিষয়ক ডিন",
+      "of": "5c9dc5e5",
+      "at": [
+        "trinity-episcopal:staff.people[2].role"
+      ]
+    },
+    {
+      "t": "Lower School-এর চ্যাপেল-সংগীত সহকারী ও গ্রেড 4-এর শিক্ষণ-সহকারী",
+      "of": "dbd81b31",
+      "at": [
+        "trinity-episcopal:staff.people[3].role"
+      ]
+    },
+    {
+      "t": "জ্যেষ্ঠ নেতৃত্বদলে।",
+      "of": "c05b7164",
+      "at": [
+        "trinity-episcopal:staff.note.strong"
+      ]
+    },
+    {
+      "t": "প্রধান চ্যাপলিন স্কুলের জ্যেষ্ঠ নেতাদের একজন।",
+      "of": "34c188f2",
+      "at": [
+        "trinity-episcopal:staff.note.muted"
+      ]
+    },
+    {
+      "t": "স্কুল অভিভাবকদের জন্য কোনো বাইবেল অধ্যয়ন বা প্রার্থনা দলের কথা প্রকাশ করে না। স্কুলের পাতায় বিশ্বাস-সংক্রান্ত যেসব মুহূর্তে পরিবারগুলোও যুক্ত থাকে, সেগুলো এখানে দেওয়া হলো।",
+      "of": "08c2aedb",
+      "at": [
+        "trinity-episcopal:parents.headline"
+      ]
+    },
+    {
+      "t": "বিশপের সঙ্গে কফি",
+      "of": "bb764661",
+      "at": [
+        "trinity-episcopal:parents.entries[0].title"
+      ]
+    },
+    {
+      "t": "2026–27 ক্যালেন্ডারে 30 অক্টোবর একটি “Bishop Sam Rodman-এর সঙ্গে অভিভাবকদের কফি”-র উল্লেখ ছিল, সেদিন সকালের ইউখারিস্টসহ সকল সাধুর দিবসের (All Saints’ Day) চ্যাপেলের পরে।",
+      "of": "a5c28fc6",
+      "at": [
+        "trinity-episcopal:parents.entries[0].text"
+      ]
+    },
+    {
+      "t": "Grandfriends’ Day চ্যাপেল",
+      "of": "1b4e84f6",
+      "at": [
+        "trinity-episcopal:parents.entries[1].title"
+      ]
+    },
+    {
+      "t": "Grandfriends (দাদা-দাদি, নানা-নানি ও প্রিয় বয়স্কজন) আসেন “প্রতি মে মাসে”। 2026–27 ক্যালেন্ডারে 7 মে 2027, সকাল 10:30-এ Gym-এ Grandfriends’ Day-এর জন্য একটি K-8 চ্যাপেল আছে।",
+      "of": "d30a2a60",
+      "at": [
+        "trinity-episcopal:parents.entries[1].text"
+      ]
+    },
+    {
+      "t": "প্রথম শ্রেণির শিক্ষার্থীদের সঙ্গে সেবা",
+      "of": "4fed2feb",
+      "at": [
+        "trinity-episcopal:parents.entries[2].title"
+      ]
+    },
+    {
+      "t": "প্রথম শ্রেণির শিক্ষার্থীরা “এবং তাদের অভিভাবকেরা সেইসব প্রতিবেশীর কাছে মুদি-সামগ্রী পৌঁছে দেওয়ার সুযোগ পাবেন, যাঁরা বয়স বা অসুস্থতার কারণে খাবার জোগাড় করতে পারেন না।”",
+      "of": "11e2f308",
+      "at": [
+        "trinity-episcopal:parents.entries[2].text"
+      ]
+    },
+    {
+      "t": "সেবা-অংশীদারদের কাছে গাড়িতে পৌঁছে দেওয়া",
+      "of": "5705a185",
+      "at": [
+        "trinity-episcopal:parents.entries[3].title"
+      ]
+    },
+    {
+      "t": "অভিভাবকেরা স্বেচ্ছাসেবা দেন, “শিক্ষার্থীদের গাড়িতে করে তাদের সেবামূলক শিক্ষার অংশীদারদের কাছে পৌঁছে দেওয়াসহ।”",
+      "of": "60a988bf",
+      "at": [
+        "trinity-episcopal:parents.entries[3].text"
+      ]
+    },
+    {
+      "t": "স্কুলের প্রকাশ্য পাতাগুলো যেসব বিষয় খোলা রেখেছে, তা থেকে স্কুল পরিদর্শনের সময় বা ফলো-আপ বৈঠকে জিজ্ঞেস করার মতো প্রশ্ন।",
+      "of": "cadbf999",
+      "at": [
+        "trinity-episcopal:ask.headline"
+      ]
+    },
+    {
+      "t": "চ্যাপেল কি প্রত্যেক শিক্ষার্থীর জন্য আবশ্যিক? কোনো পরিবার কি সন্তানকে চ্যাপেল বা Faith Studies থেকে বিরত রাখতে পারে?",
+      "of": "2fb69d97",
+      "at": [
+        "trinity-episcopal:ask.questions[0]"
+      ]
+    },
+    {
+      "t": "অনলাইন আবেদনে বা ফলো-আপ বৈঠকে কি আমাদের বিশ্বাস বা গির্জা নিয়ে প্রশ্ন করা হয়?",
+      "of": "b65cc9d6",
+      "at": [
+        "trinity-episcopal:ask.questions[1]"
+      ]
+    },
+    {
+      "t": "প্রতিটি গ্রেডে Faith Studies কে পড়ান, আর প্রতি সপ্তাহে এর ক্লাস কতক্ষণ হয়?",
+      "of": "5b2554f4",
+      "at": [
+        "trinity-episcopal:ask.questions[2]"
+      ]
+    },
+    {
+      "t": "গ্রেড 6, 7 ও 8-এ Hebrew Scriptures, Christian Narratives ও World Religions-এ কী কী পড়ানো হয়?",
+      "of": "ca33e0fb",
+      "at": [
+        "trinity-episcopal:ask.questions[3]"
+      ]
+    },
+    {
+      "t": "স্কুলে কত ঘন ঘন ইউখারিস্ট উদ্‌যাপন করা হয়, আর কারা কমিউনিয়ন (প্রভুর ভোজ) গ্রহণ করতে পারে?",
+      "of": "fe246a4d",
+      "at": [
+        "trinity-episcopal:ask.questions[4]"
+      ]
+    },
+    {
+      "t": "শুক্রবারের চ্যাপেলে কি অভিভাবকদের স্বাগত জানানো হয়?",
+      "of": "91518398",
+      "at": [
+        "trinity-episcopal:ask.questions[5]"
+      ]
+    },
+    {
+      "t": "Camp Kanuga-য় গ্রেড 6-এর রিট্রিটে কী হয়? গ্রেড 6-এর প্রত্যেক শিক্ষার্থী কি যায়, আর এর খরচ কি টিউশনের মধ্যে ধরা?",
+      "of": "ec22a45d",
+      "at": [
+        "trinity-episcopal:ask.questions[6]"
+      ]
+    },
+    {
+      "t": "Koinonia রিট্রিট কি পুরো Middle School-এর জন্য? Koinonia দলগুলো কি প্রার্থনা করে বা বিশ্বাস নিয়ে কথা বলে?",
+      "of": "543a412e",
+      "at": [
+        "trinity-episcopal:ask.questions[7]"
+      ]
+    },
+    {
+      "t": "Trinity কি কোনো প্যারিশ বা কোনো এপিস্কোপাল ধর্মপ্রদেশের সঙ্গে যুক্ত, যেমন তার বোর্ডের মাধ্যমে?",
+      "of": "f15cd3cf",
+      "at": [
+        "trinity-episcopal:ask.questions[8]"
+      ]
+    },
+    {
+      "t": "Spirituality Award (আধ্যাত্মিকতা পুরস্কার) কিসের স্বীকৃতি দেয়?",
+      "of": "efc396c4",
+      "at": [
+        "trinity-episcopal:ask.questions[9]"
+      ]
+    },
+    {
+      "t": "Spirituality and Chapel Music ক্লাবটি কী, আর কারা এতে যোগ দিতে পারে?",
+      "of": "878322a2",
+      "at": [
+        "trinity-episcopal:ask.questions[10]"
+      ]
+    },
+    {
+      "t": "অভিভাবকদের জন্য কি কোনো প্রার্থনা দল, বাইবেল অধ্যয়ন বা বিশ্বাস-বিষয়ক অন্য কোনো কর্মসূচি আছে?",
+      "of": "af8da15d",
+      "at": [
+        "trinity-episcopal:ask.questions[11]"
+      ]
+    },
+    {
+      "t": "আপনাদের ছাপার উপযোগী ক্যালেন্ডারে 25 মার্চ 2027-এ পুণ্য বৃহস্পতিবারের (Maundy Thursday) একটি চ্যাপেলের উল্লেখ আছে, কিন্তু অনলাইন ক্যালেন্ডারে নেই। এটি কি হবে?",
+      "of": "5c548e5e",
+      "at": [
+        "trinity-episcopal:ask.questions[12]"
+      ]
+    },
+    {
+      "t": "30 নভেম্বর 2026",
+      "of": "890a5dc0",
+      "at": [
+        "trinity-episcopal:ask.asOf"
       ]
     }
   ]

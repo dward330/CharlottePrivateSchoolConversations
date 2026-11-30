@@ -104,7 +104,8 @@
       "text": "Lower School chapel",
       "of": "00c05305",
       "at": [
-        "charlotte-christian:chapel.entries[0].title"
+        "charlotte-christian:chapel.entries[0].title",
+        "trinity-episcopal:chapel.entries[2].title"
       ],
       "t": "الاجتماع الروحي في Lower School"
     },
@@ -128,7 +129,8 @@
       "text": "Middle School chapel",
       "of": "16378e57",
       "at": [
-        "charlotte-christian:chapel.entries[1].title"
+        "charlotte-christian:chapel.entries[1].title",
+        "trinity-episcopal:chapel.entries[1].title"
       ],
       "t": "الاجتماع الروحي في Middle School"
     },
@@ -283,7 +285,8 @@
       "of": "0921a0ca",
       "at": [
         "charlotte-christian:classes.groups[0].name",
-        "covenant-day:classes.groups[0].name"
+        "covenant-day:classes.groups[0].name",
+        "trinity-episcopal:classes.groups[0].name"
       ],
       "t": "Lower School"
     },
@@ -409,7 +412,8 @@
         "charlotte-christian:classes.groups[1].name",
         "covenant-day:classes.groups[1].name",
         "carmel-christian:classes.groups[1].name",
-        "hickory-grove-christian:classes.groups[1].name"
+        "hickory-grove-christian:classes.groups[1].name",
+        "trinity-episcopal:classes.groups[1].name"
       ],
       "t": "Middle School"
     },
@@ -557,7 +561,8 @@
       "text": "World Religions",
       "of": "a0cf6333",
       "at": [
-        "charlotte-christian:classes.groups[2].rows[3].label"
+        "charlotte-christian:classes.groups[2].rows[3].label",
+        "trinity-episcopal:classes.groups[1].rows[2].label"
       ],
       "t": "World Religions"
     },
@@ -961,7 +966,8 @@
         "charlotte-catholic:families.headline",
         "covenant-day:families.headline",
         "carmel-christian:families.headline",
-        "hickory-grove-christian:families.headline"
+        "hickory-grove-christian:families.headline",
+        "trinity-episcopal:families.headline"
       ],
       "t": "ما تقوله صفحات المدرسة العامة عن الإيمان عند التقديم وبعد التسجيل، وما تتركه دون ذكر."
     },
@@ -973,7 +979,8 @@
         "charlotte-catholic:families.groups[0].name",
         "covenant-day:families.groups[0].name",
         "carmel-christian:families.groups[0].name",
-        "hickory-grove-christian:families.groups[0].name"
+        "hickory-grove-christian:families.groups[0].name",
+        "trinity-episcopal:families.groups[0].name"
       ],
       "t": "عند التقديم"
     },
@@ -2626,7 +2633,8 @@
       "at": [
         "charlotte-catholic:families.groups[1].name",
         "covenant-day:families.groups[1].name",
-        "carmel-christian:families.groups[1].name"
+        "carmel-christian:families.groups[1].name",
+        "trinity-episcopal:families.groups[1].name"
       ],
       "t": "بعد التسجيل"
     },
@@ -4189,7 +4197,8 @@
       "text": "A family agreement",
       "of": "c0c10560",
       "at": [
-        "covenant-day:families.groups[1].rows[3].label"
+        "covenant-day:families.groups[1].rows[3].label",
+        "trinity-episcopal:families.groups[1].rows[4].label"
       ],
       "t": "اتفاق الأسرة"
     },
@@ -4205,7 +4214,8 @@
       "text": "For staff and trustees",
       "of": "6e6ff958",
       "at": [
-        "covenant-day:families.groups[2].name"
+        "covenant-day:families.groups[2].name",
+        "trinity-episcopal:families.groups[2].name"
       ],
       "t": "للموظفين والأمناء"
     },
@@ -4229,7 +4239,8 @@
       "text": "Trustees",
       "of": "24f7a214",
       "at": [
-        "covenant-day:families.groups[2].rows[1].label"
+        "covenant-day:families.groups[2].rows[1].label",
+        "trinity-episcopal:families.groups[2].rows[2].label"
       ],
       "t": "الأمناء"
     },
@@ -7488,6 +7499,1255 @@
         "hickory-grove-christian:ask.questions[11]"
       ],
       "t": "هل يمكننا قراءة Parent-Student Handbook قبل التسجيل؟"
+    },
+    {
+      "text": "Trinity Episcopal School says it “welcomes all to our community.” Every grade has Faith Studies each week, and the whole school meets for chapel on Fridays.",
+      "of": "ce235366",
+      "at": [
+        "trinity-episcopal:lead.strong"
+      ],
+      "t": "تقول Trinity Episcopal School إنها «ترحّب بالجميع في مجتمعنا.» ولكل صف حصة Faith Studies كل أسبوع، وتجتمع المدرسة كلها في الاجتماع الروحي أيام الجمعة."
+    },
+    {
+      "text": "Its roots are “in the Episcopal Church”. The school says “Our mission is not to convert” and publishes no statement of faith.",
+      "of": "5bf89382",
+      "at": [
+        "trinity-episcopal:lead.muted"
+      ],
+      "t": "جذورها «في الكنيسة الأسقفية». وتقول المدرسة: «رسالتنا ليست أن نغيّر دين أحد»، ولا تنشر أي بيان إيمان."
+    },
+    {
+      "text": "Faith Studies in every grade",
+      "of": "ddf8b8a1",
+      "at": [
+        "trinity-episcopal:stats[0].label"
+      ],
+      "t": "مادة Faith Studies في كل صف"
+    },
+    {
+      "text": "taught in class each week",
+      "of": "edf40f62",
+      "at": [
+        "trinity-episcopal:stats[0].note"
+      ],
+      "t": "تُدرَّس في الصف كل أسبوع"
+    },
+    {
+      "text": "school chaplains",
+      "of": "e1490102",
+      "at": [
+        "trinity-episcopal:stats[1].label"
+      ],
+      "t": "قساوسة في المدرسة"
+    },
+    {
+      "text": "a head chaplain and one for each division",
+      "of": "a14ed6ca",
+      "at": [
+        "trinity-episcopal:stats[1].note"
+      ],
+      "t": "رئيس/ة لفريق القساوسة، وقسّيس/ة لكل قسم"
+    },
+    {
+      "text": "worship times a week in Middle School",
+      "of": "9a726dd8",
+      "at": [
+        "trinity-episcopal:stats[2].label"
+      ],
+      "t": "مرات عبادة في الأسبوع في Middle School"
+    },
+    {
+      "text": "Monday, Wednesday and Friday",
+      "of": "5f81d3c9",
+      "at": [
+        "trinity-episcopal:stats[2].note"
+      ],
+      "t": "الاثنين والأربعاء والجمعة"
+    },
+    {
+      "text": "service-learning partners",
+      "of": "a371977c",
+      "at": [
+        "trinity-episcopal:stats[3].label"
+      ],
+      "t": "شركاء في التعلّم بالخدمة"
+    },
+    {
+      "text": "with a partner for each grade from K to 7",
+      "of": "cbd031dc",
+      "at": [
+        "trinity-episcopal:stats[3].note"
+      ],
+      "t": "مع شريك لكل صف من رياض الأطفال حتى الصف 7"
+    },
+    {
+      "text": "The whole school meets for chapel on Fridays. Each division also has its own chapel, and the week starts with Greet the Week on Mondays.",
+      "of": "60b876eb",
+      "at": [
+        "trinity-episcopal:chapel.headline"
+      ],
+      "t": "تجتمع المدرسة كلها في الاجتماع الروحي أيام الجمعة. ولكل قسم أيضًا اجتماعه الروحي الخاص، ويبدأ الأسبوع بـGreet the Week أيام الاثنين."
+    },
+    {
+      "text": "K-8 Chapel",
+      "of": "368dd96e",
+      "at": [
+        "trinity-episcopal:chapel.entries[0].title"
+      ],
+      "t": "الاجتماع الروحي لمرحلة K-8"
+    },
+    {
+      "text": "“The entire Trinity Episcopal School community gathers in the Gym every Friday for K-8 Chapel”. It has music, Scripture and a message from the chaplains, staff or visiting clergy “from the Episcopal Church and other faiths.”",
+      "of": "93693892",
+      "at": [
+        "trinity-episcopal:chapel.entries[0].text"
+      ],
+      "t": "«يجتمع مجتمع Trinity Episcopal School بأكمله في الصالة الرياضية (Gym) كل جمعة في الاجتماع الروحي لمرحلة K-8». ويتضمّن موسيقى وقراءات من الكتاب المقدّس وكلمة من القساوسة أو الموظفين أو من رجال الدين الزائرين «من الكنيسة الأسقفية ومن ديانات أخرى.»"
+    },
+    {
+      "text": "Most weeks on the 2026–27 calendar, it runs from 8:05 to 8:45 a.m.",
+      "of": "a9dfa645",
+      "at": [
+        "trinity-episcopal:chapel.entries[0].muted"
+      ],
+      "t": "في معظم الأسابيع بحسب تقويم 2026–27، يُعقد من 8:05 إلى 8:45 صباحًا."
+    },
+    {
+      "text": "Middle schoolers have chapel every Wednesday, 8:05 to 8:30 a.m., in the CCA (the Center for Community and the Arts). With Greet the Week and K-8 Chapel, they worship “three times a week”.",
+      "of": "b10ba0cf",
+      "at": [
+        "trinity-episcopal:chapel.entries[1].text"
+      ],
+      "t": "لطلاب Middle School اجتماع روحي كل أربعاء، من 8:05 إلى 8:30 صباحًا، في CCA (Center for Community and the Arts، أي مركز المجتمع والفنون). ومع Greet the Week والاجتماع الروحي لمرحلة K-8، يتعبّدون «ثلاث مرات في الأسبوع»."
+    },
+    {
+      "text": "Lower School students also have chapel “biweekly”. On the 2026–27 calendar, grades K–2 meet on Tuesdays and grades 3–5 on Thursdays, 8:05 to 8:30 a.m.",
+      "of": "6b0f3c7c",
+      "at": [
+        "trinity-episcopal:chapel.entries[2].text"
+      ],
+      "t": "ولطلاب Lower School أيضًا اجتماع روحي «كل أسبوعين». وبحسب تقويم 2026–27، تجتمع الصفوف K–2 أيام الثلاثاء والصفوف 3–5 أيام الخميس، من 8:05 إلى 8:30 صباحًا."
+    },
+    {
+      "text": "Greet the Week",
+      "of": "12540bb7",
+      "at": [
+        "trinity-episcopal:chapel.entries[3].title"
+      ],
+      "t": "Greet the Week"
+    },
+    {
+      "text": "On Monday mornings “the school gathers as a community to begin the week with songs, Bible verses, the Lord’s Prayer and announcements.”",
+      "of": "59e1df04",
+      "at": [
+        "trinity-episcopal:chapel.entries[3].text"
+      ],
+      "t": "صباح أيام الاثنين، «تجتمع المدرسة بوصفها مجتمعًا واحدًا لتبدأ الأسبوع بالترانيم وآيات من الكتاب المقدّس والصلاة الربانية والإعلانات.»"
+    },
+    {
+      "text": "The 2026–27 calendar places it in the Courtyard, 8:05 to 8:30 a.m.",
+      "of": "fa083a5f",
+      "at": [
+        "trinity-episcopal:chapel.entries[3].muted"
+      ],
+      "t": "يضعه تقويم 2026–27 في الساحة (Courtyard)، من 8:05 إلى 8:30 صباحًا."
+    },
+    {
+      "text": "The church year and other faiths",
+      "of": "95746b10",
+      "at": [
+        "trinity-episcopal:chapel.entries[4].title"
+      ],
+      "t": "السنة الكنسية والديانات الأخرى"
+    },
+    {
+      "text": "Special chapels follow “the Episcopal Church's liturgical calendar”. The 2026–27 calendar has two K-8 chapels with Eucharist (Holy Communion), in September and on All Saints’ Day. Others include Advent, Lessons and Carols, Ash Wednesday, Palm Sunday and Easter.",
+      "of": "7d9b4dd5",
+      "at": [
+        "trinity-episcopal:chapel.entries[4].text"
+      ],
+      "t": "تتبع الاجتماعات الروحية الخاصة «التقويم الليتورجي للكنيسة الأسقفية». وفي تقويم 2026–27 اجتماعان روحيان لمرحلة K-8 يُحتفل فيهما بالإفخارستيا (العشاء الرباني)، في سبتمبر وفي عيد جميع القديسين. ومن الاجتماعات الأخرى زمن المجيء، وLessons and Carols (القراءات والترانيم الميلادية)، وأربعاء الرماد، وأحد الشعانين، وعيد القيامة."
+    },
+    {
+      "text": "Other chapels include Hispanic Heritage Month, Black History Month, the Jewish High Holy Days and Diwali.",
+      "of": "1e88302f",
+      "at": [
+        "trinity-episcopal:chapel.entries[4].muted"
+      ],
+      "t": "ومن الاجتماعات الأخرى اجتماعات بمناسبة شهر تراث ذوي الأصول الإسبانية، وشهر تاريخ السود، والأعياد اليهودية الكبرى، وعيد ديوالي."
+    },
+    {
+      "text": "Students lead",
+      "of": "44821af5",
+      "at": [
+        "trinity-episcopal:chapel.entries[5].title"
+      ],
+      "t": "الطلاب يقودون"
+    },
+    {
+      "text": "“Students are active participants in Chapel, leading us in prayers, reading scripture, and music.” The school says students lead “grade-level and schoolwide services”.",
+      "of": "bcf01572",
+      "at": [
+        "trinity-episcopal:chapel.entries[5].text"
+      ],
+      "t": "«الطلاب مشاركون فاعلون في الاجتماع الروحي، يقودوننا في الصلوات وقراءة الكتاب المقدّس والموسيقى.» وتقول المدرسة إن الطلاب يقودون «خدمات العبادة على مستوى الصف وعلى مستوى المدرسة كلها»."
+    },
+    {
+      "text": "Prayer-book worship.",
+      "of": "857c75b8",
+      "at": [
+        "trinity-episcopal:chapel.note.strong"
+      ],
+      "t": "عبادة وفق كتاب الصلاة."
+    },
+    {
+      "text": "In the Middle School, worship is guided by the “Book of Common Prayer” (the Episcopal prayer book) and the Revised Common Lectionary (a shared calendar of Bible readings).",
+      "of": "51b1b539",
+      "at": [
+        "trinity-episcopal:chapel.note.text"
+      ],
+      "t": "في Middle School، تسترشد العبادة بـ«كتاب الصلاة العامة» (كتاب الصلاة في الكنيسة الأسقفية) وبـRevised Common Lectionary (جدول القراءات المشترك المنقّح، وهو تقويم مشترك لقراءات الكتاب المقدّس)."
+    },
+    {
+      "text": "Guest preachers come from “a variety of religious traditions and expressions”.",
+      "of": "671531d7",
+      "at": [
+        "trinity-episcopal:chapel.note.muted"
+      ],
+      "t": "ويأتي الوعّاظ الضيوف من «مجموعة متنوعة من التقاليد والتعبيرات الدينية»."
+    },
+    {
+      "text": "Faith Studies is taught in every grade, every week. Lower School classes study Bible stories and other faiths, and each Middle School grade has its own course.",
+      "of": "cfd056a7",
+      "at": [
+        "trinity-episcopal:classes.headline"
+      ],
+      "t": "تُدرَّس Faith Studies في كل صف، كل أسبوع. وتدرس حصص Lower School قصص الكتاب المقدّس والديانات الأخرى، ولكل صف في Middle School مقرّره الخاص."
+    },
+    {
+      "text": "“All Trinity students in every grade receive instruction in Faith Studies in the classroom each week.”",
+      "of": "af97caf4",
+      "at": [
+        "trinity-episcopal:classes.intro.text"
+      ],
+      "t": "«يتلقّى جميع طلاب Trinity في كل صف تعليمًا في Faith Studies داخل الصف كل أسبوع.»"
+    },
+    {
+      "text": "It covers the Bible and world faiths, and also “practices, experiences, and relationships that develop and strengthen their faith in God.”",
+      "of": "31125ef7",
+      "at": [
+        "trinity-episcopal:classes.intro.muted"
+      ],
+      "t": "وتغطّي الكتاب المقدّس وديانات العالم، وكذلك «الممارسات والتجارب والعلاقات التي تنمّي إيمانهم بالله وتقوّيه.»"
+    },
+    {
+      "text": "every grade, every week",
+      "of": "e0d1cae2",
+      "at": [
+        "trinity-episcopal:classes.groups[0].tally"
+      ],
+      "t": "كل صف، كل أسبوع"
+    },
+    {
+      "text": "Kindergarten to Grade 5",
+      "of": "5a20ecbe",
+      "at": [
+        "trinity-episcopal:classes.groups[0].rows[0].label"
+      ],
+      "t": "من رياض الأطفال حتى الصف 5"
+    },
+    {
+      "text": "Classes “hear and discuss the stories of the Bible”. Students connect them to their own stories and to “stories from other faith traditions.” There is also time to reflect on service learning and on diversity.",
+      "of": "9c029509",
+      "at": [
+        "trinity-episcopal:classes.groups[0].rows[0].detail"
+      ],
+      "t": "في الحصص، «يستمع الطلاب إلى قصص الكتاب المقدّس ويناقشونها». ويربطها الطلاب بقصصهم الشخصية وبـ«قصص من تقاليد إيمانية أخرى.» وهناك أيضًا وقت للتأمّل في التعلّم بالخدمة وفي التنوّع."
+    },
+    {
+      "text": "a course in each grade",
+      "of": "12702826",
+      "at": [
+        "trinity-episcopal:classes.groups[1].tally"
+      ],
+      "t": "مقرّر في كل صف"
+    },
+    {
+      "text": "Hebrew Scriptures",
+      "of": "df4fefda",
+      "at": [
+        "trinity-episcopal:classes.groups[1].rows[0].label"
+      ],
+      "t": "Hebrew Scriptures"
+    },
+    {
+      "text": "The 6th-grade Faith Studies course. The school publishes its name only.",
+      "of": "c5e0b0b3",
+      "at": [
+        "trinity-episcopal:classes.groups[1].rows[0].detail"
+      ],
+      "t": "مقرّر Faith Studies للصف 6. ولا تنشر المدرسة سوى اسمه."
+    },
+    {
+      "text": "Christian Narratives",
+      "of": "07462a63",
+      "at": [
+        "trinity-episcopal:classes.groups[1].rows[1].label"
+      ],
+      "t": "Christian Narratives"
+    },
+    {
+      "text": "The 7th-grade Faith Studies course. The school publishes its name only.",
+      "of": "ba717834",
+      "at": [
+        "trinity-episcopal:classes.groups[1].rows[1].detail"
+      ],
+      "t": "مقرّر Faith Studies للصف 7. ولا تنشر المدرسة سوى اسمه."
+    },
+    {
+      "text": "The 8th-grade Faith Studies course. The school publishes its name only.",
+      "of": "fe122719",
+      "at": [
+        "trinity-episcopal:classes.groups[1].rows[2].detail"
+      ],
+      "t": "مقرّر Faith Studies للصف 8. ولا تنشر المدرسة سوى اسمه."
+    },
+    {
+      "text": "Faith across subjects.",
+      "of": "305a88e1",
+      "at": [
+        "trinity-episcopal:classes.note.strong"
+      ],
+      "t": "الإيمان عبر المواد الدراسية."
+    },
+    {
+      "text": "“The School’s chaplains work in concert with faculty to integrate faith coursework and service to the community into other subjects.”",
+      "of": "978a3748",
+      "at": [
+        "trinity-episcopal:classes.note.text"
+      ],
+      "t": "«يعمل قساوسة المدرسة بالتنسيق مع هيئة التدريس لدمج مقرّرات الإيمان وخدمة المجتمع في المواد الأخرى.»"
+    },
+    {
+      "text": "Two retreats are published: a 6th-grade retreat to Camp Kanuga and a one-day Middle School Koinonia retreat. The school does not say what happens on either.",
+      "of": "59aa4c4c",
+      "at": [
+        "trinity-episcopal:retreats.headline"
+      ],
+      "t": "تُنشر خلوتان: خلوة للصف 6 إلى Camp Kanuga، وخلوة Koinonia ليوم واحد لـMiddle School. ولا تذكر المدرسة ما يجري في أيٍّ منهما."
+    },
+    {
+      "text": "6th grade: Camp Kanuga",
+      "of": "1aaf6b22",
+      "at": [
+        "trinity-episcopal:retreats.cells[0].title"
+      ],
+      "t": "الصف 6: Camp Kanuga"
+    },
+    {
+      "text": "The school’s Beyond the Classroom page shows a “6th Grade retreat to Camp Kanuga in Hendersonville”.",
+      "of": "c389b826",
+      "at": [
+        "trinity-episcopal:retreats.cells[0].text"
+      ],
+      "t": "تعرض صفحة Beyond the Classroom لدى المدرسة «خلوة الصف 6 إلى Camp Kanuga في Hendersonville»."
+    },
+    {
+      "text": "Middle School: Koinonia retreat",
+      "of": "47668d53",
+      "at": [
+        "trinity-episcopal:retreats.cells[1].title"
+      ],
+      "t": "Middle School: خلوة Koinonia"
+    },
+    {
+      "text": "The 2026–27 calendar listed a one-day “Middle School Koinonia Community Builder Retreat” at Crowders Mountain in summer 2026.",
+      "of": "1c2ece67",
+      "at": [
+        "trinity-episcopal:retreats.cells[1].text"
+      ],
+      "t": "أدرج تقويم 2026–27 خلوةً ليوم واحد باسم «خلوة Koinonia لبناء روح الجماعة في Middle School» في Crowders Mountain في صيف 2026."
+    },
+    {
+      "text": "Not described.",
+      "of": "ebfa96a5",
+      "at": [
+        "trinity-episcopal:retreats.note.strong"
+      ],
+      "t": "غير موصوف."
+    },
+    {
+      "text": "The school’s pages do not say what the retreats include, whether every student goes, or whether they are part of tuition.",
+      "of": "d1e0d921",
+      "at": [
+        "trinity-episcopal:retreats.note.text"
+      ],
+      "t": "لا تذكر صفحات المدرسة ما تتضمّنه الخلوات، ولا ما إذا كان كل طالب يشارك فيها، ولا ما إذا كانت مشمولة في الرسوم الدراسية."
+    },
+    {
+      "text": "Students meet in groups led by adults: mixed-grade Tribes in grades 3–5 and Koinonia advisory groups in Middle School.",
+      "of": "92cc864c",
+      "at": [
+        "trinity-episcopal:groups.headline"
+      ],
+      "t": "يلتقي الطلاب في مجموعات يقودها بالغون: مجموعات Tribes مختلطة الصفوف في الصفوف 3–5، ومجموعات الإرشاد Koinonia في Middle School."
+    },
+    {
+      "text": "12 Tribes of Trinity",
+      "of": "25bfd4b3",
+      "at": [
+        "trinity-episcopal:groups.entries[0].title"
+      ],
+      "t": "12 Tribes of Trinity"
+    },
+    {
+      "text": "“Based on the Biblical 12 Tribes of Israel, Trinity Tribes are co-ed groups of students in grades 3-5”. Students from different grades get to know one another. “Each Tribe is led by 2 adult staculty members.”",
+      "of": "80ae645f",
+      "at": [
+        "trinity-episcopal:groups.entries[0].text"
+      ],
+      "t": "«استنادًا إلى أسباط إسرائيل الـ12 في الكتاب المقدّس، فإن Trinity Tribes مجموعات مختلطة من الطلاب في الصفوف 3-5». ويتعرّف الطلاب من صفوف مختلفة بعضهم إلى بعض. «يقود كل Tribe 2 من أعضاء staculty البالغين.»"
+    },
+    {
+      "text": "The school calls its faculty and staff “staculty”.",
+      "of": "1fcfdafa",
+      "at": [
+        "trinity-episcopal:groups.entries[0].muted"
+      ],
+      "t": "تسمّي المدرسة هيئة التدريس والموظفين لديها «staculty»."
+    },
+    {
+      "text": "Koinonia advisory groups",
+      "of": "8a5eed3a",
+      "at": [
+        "trinity-episcopal:groups.entries[1].title"
+      ],
+      "t": "مجموعات الإرشاد Koinonia"
+    },
+    {
+      "text": "Middle schoolers build “deeper relationships with peers and teachers in their Koinonia advisory groups.”",
+      "of": "0baf8092",
+      "at": [
+        "trinity-episcopal:groups.entries[1].text"
+      ],
+      "t": "يبني طلاب Middle School «علاقات أعمق مع الزملاء والمعلّمين في مجموعات الإرشاد Koinonia الخاصة بهم.»"
+    },
+    {
+      "text": "The 2026–27 School Profile lists Koinonia Representatives among the Middle School clubs and groups.",
+      "of": "a01ce79a",
+      "at": [
+        "trinity-episcopal:groups.entries[1].muted"
+      ],
+      "t": "يُدرج School Profile لعام 2026–27 مجموعة Koinonia Representatives ضمن أندية ومجموعات Middle School."
+    },
+    {
+      "text": "Spirituality and Chapel Music",
+      "of": "1472cb99",
+      "at": [
+        "trinity-episcopal:groups.entries[2].title"
+      ],
+      "t": "Spirituality and Chapel Music"
+    },
+    {
+      "text": "A Middle School club on the 2026–27 School Profile’s list. No 2026–27 page describes it.",
+      "of": "34237db9",
+      "at": [
+        "trinity-episcopal:groups.entries[2].text"
+      ],
+      "t": "نادٍ في Middle School مدرج في قائمة School Profile لعام 2026–27. ولا تصفه أي صفحة لعام 2026–27."
+    },
+    {
+      "text": "Trinity’s mission, its Episcopal identity and the beliefs behind its work on belonging, in the school’s own words. It publishes no statement of faith or creed.",
+      "of": "a1d20631",
+      "at": [
+        "trinity-episcopal:beliefs.headline"
+      ],
+      "t": "رسالة Trinity، وهويتها الأسقفية، والمعتقدات التي يقوم عليها عملها في مجال الانتماء، بكلمات المدرسة نفسها. ولا تنشر أي بيان إيمان أو قانون إيمان."
+    },
+    {
+      "text": "“Trinity Episcopal School is committed to the breadth of the Episcopal tradition in both its unity and diversity. A student of Trinity Episcopal School is challenged to academic excellence while honored as an individual with unique potential. As faculty and families influence young lives, students themselves are affirmed as ambassadors of grace, and as citizens who live and teach an ethic of service and respect for others. A student of Trinity Episcopal School is trained in the example of Christ and toward stewardship of a healthy body, lively soul, and discerning mind.”",
+      "of": "929394f0",
+      "at": [
+        "trinity-episcopal:beliefs.mission"
+      ],
+      "t": "«تلتزم Trinity Episcopal School باتساع التقليد الأسقفي في وحدته وتنوّعه معًا. ويُتحدّى طالب Trinity Episcopal School ليبلغ التميّز الأكاديمي، ويُكرَّم في الوقت نفسه بوصفه فردًا ذا إمكانات فريدة. وفيما تؤثّر هيئة التدريس والأسر في حياة الصغار، يُؤكَّد الطلاب أنفسهم سفراءَ للنعمة، ومواطنين يعيشون أخلاقيات الخدمة واحترام الآخرين ويعلّمونها. ويُدرَّب طالب Trinity Episcopal School على مثال المسيح، ونحو حُسن رعاية جسد سليم، وروح حيّة، وعقل متبصّر.»"
+    },
+    {
+      "text": "Identity is the dignity provided to all and is about treating everyone as a child of God",
+      "of": "1e760fb2",
+      "at": [
+        "trinity-episcopal:beliefs.tenets[0]"
+      ],
+      "t": "الهوية هي الكرامة الممنوحة للجميع، وتعني معاملة الجميع بوصفهم أبناء الله"
+    },
+    {
+      "text": "Diversity is about the variety of people and perspectives from different backgrounds",
+      "of": "b6428ea2",
+      "at": [
+        "trinity-episcopal:beliefs.tenets[1]"
+      ],
+      "t": "التنوّع يعني تعدّد الناس ووجهات النظر من خلفيات مختلفة"
+    },
+    {
+      "text": "Belonging is about creating a welcoming community where all people feel they belong",
+      "of": "71630edb",
+      "at": [
+        "trinity-episcopal:beliefs.tenets[2]"
+      ],
+      "t": "الانتماء يعني بناء مجتمع مرحِّب يشعر فيه جميع الناس بأنهم ينتمون إليه"
+    },
+    {
+      "text": "Equity is about fairness and supporting each person in the manner that he or she need",
+      "of": "dcd850cc",
+      "at": [
+        "trinity-episcopal:beliefs.tenets[3]"
+      ],
+      "t": "الإنصاف يعني العدل ودعم كل شخص بالطريقة التي يحتاج إليها"
+    },
+    {
+      "text": "Who am I?",
+      "of": "79a0ce45",
+      "at": [
+        "trinity-episcopal:beliefs.outcomes[0].name"
+      ],
+      "t": "من أنا؟"
+    },
+    {
+      "text": "I am a child of God.",
+      "of": "9e17d13c",
+      "at": [
+        "trinity-episcopal:beliefs.outcomes[0].text"
+      ],
+      "t": "أنا من أبناء الله."
+    },
+    {
+      "text": "Who are you?",
+      "of": "304fa77b",
+      "at": [
+        "trinity-episcopal:beliefs.outcomes[1].name"
+      ],
+      "t": "من أنت؟"
+    },
+    {
+      "text": "I recognize your differences and your gifts.",
+      "of": "ecc9f9c4",
+      "at": [
+        "trinity-episcopal:beliefs.outcomes[1].text"
+      ],
+      "t": "أعترف باختلافاتك وبمواهبك."
+    },
+    {
+      "text": "Who are we together?",
+      "of": "096416c0",
+      "at": [
+        "trinity-episcopal:beliefs.outcomes[2].name"
+      ],
+      "t": "من نحن معًا؟"
+    },
+    {
+      "text": "We care for each other as one people.",
+      "of": "fdbbbd43",
+      "at": [
+        "trinity-episcopal:beliefs.outcomes[2].text"
+      ],
+      "t": "نرعى بعضنا بعضًا بوصفنا شعبًا واحدًا."
+    },
+    {
+      "text": "What are we called to do?",
+      "of": "b28c459b",
+      "at": [
+        "trinity-episcopal:beliefs.outcomes[3].name"
+      ],
+      "t": "ما الذي دُعينا إلى فعله؟"
+    },
+    {
+      "text": "As God’s servants, our purpose is to seek justice, practice kindness and walk humbly.",
+      "of": "56311002",
+      "at": [
+        "trinity-episcopal:beliefs.outcomes[3].text"
+      ],
+      "t": "بوصفنا خدّامًا لله، غايتنا أن نطلب العدل، ونمارس اللطف، ونسلك بتواضع."
+    },
+    {
+      "text": "Nurturing Spirituality.",
+      "of": "3bd68070",
+      "at": [
+        "trinity-episcopal:beliefs.note.strong"
+      ],
+      "t": "رعاية الروحانية."
+    },
+    {
+      "text": "One of three core values, with creating scholars and embracing diversity: “We observe the cherished rites of the Episcopal Church, including its tradition of reason, openness, and acceptance.”",
+      "of": "8ef996e3",
+      "at": [
+        "trinity-episcopal:beliefs.note.text"
+      ],
+      "t": "إحدى ثلاث قيم أساسية، إلى جانب إعداد الدارسين المتميّزين واحتضان التنوّع: «نحافظ على الطقوس العزيزة للكنيسة الأسقفية، ومنها تقليدها في إعمال العقل والانفتاح والقبول.»"
+    },
+    {
+      "text": "“Trinity Episcopal School was founded upon the teachings and example of Jesus, and the rich educational tradition of the Episcopal Church.”",
+      "of": "3a93d74a",
+      "at": [
+        "trinity-episcopal:beliefs.note.muted"
+      ],
+      "t": "«تأسّست Trinity Episcopal School على تعاليم يسوع ومثاله، وعلى التقليد التعليمي الغني للكنيسة الأسقفية.»"
+    },
+    {
+      "text": "Families of any faith",
+      "of": "e6c25754",
+      "at": [
+        "trinity-episcopal:families.groups[0].rows[0].label"
+      ],
+      "t": "أسر من أي دين"
+    },
+    {
+      "text": "The school nurtures students’ spirituality “whether they come from a certain faith tradition or no faith background”.",
+      "of": "d7336d55",
+      "at": [
+        "trinity-episcopal:families.groups[0].rows[0].detail"
+      ],
+      "t": "ترعى المدرسة روحانية الطلاب «سواء أتوا من تقليد إيماني معيّن أو من خلفية بلا دين»."
+    },
+    {
+      "text": "Not to convert",
+      "of": "24a960bc",
+      "at": [
+        "trinity-episcopal:families.groups[0].rows[1].label"
+      ],
+      "t": "لا لتغيير دين أحد"
+    },
+    {
+      "text": "“Formation is exploration, not indoctrination. Our mission is not to convert but rather to expand students' horizons and embolden them to think deeply, welcome broadly, and live nobly.”",
+      "of": "dcdaa5f9",
+      "at": [
+        "trinity-episcopal:families.groups[0].rows[1].detail"
+      ],
+      "t": "«التكوين استكشاف لا تلقين. فرسالتنا ليست أن نغيّر دين أحد، بل أن نوسّع آفاق الطلاب ونشجّعهم على أن يفكّروا بعمق، ويرحّبوا بسعة، ويعيشوا بنُبل.»"
+    },
+    {
+      "text": "Religion and admission",
+      "of": "76e353d2",
+      "at": [
+        "trinity-episcopal:families.groups[0].rows[2].label"
+      ],
+      "t": "الدين والقبول"
+    },
+    {
+      "text": "The school “admits students of any race, color, religion, national and ethnic origin”, according to its 2026–27 School Profile.",
+      "of": "3dc40dab",
+      "at": [
+        "trinity-episcopal:families.groups[0].rows[2].detail"
+      ],
+      "t": "المدرسة «تقبل الطلاب من أي عرق أو لون أو دين أو أصل قومي وإثني»، بحسب School Profile لعام 2026–27."
+    },
+    {
+      "text": "The application steps",
+      "of": "1a15c09d",
+      "at": [
+        "trinity-episcopal:families.groups[0].rows[3].label"
+      ],
+      "t": "خطوات التقديم"
+    },
+    {
+      "text": "An online application with a $100 fee, an assessment, teacher recommendations, transcripts for grades 1–8, a visit and a follow-up conference. No faith step is listed.",
+      "of": "8baf7553",
+      "at": [
+        "trinity-episcopal:families.groups[0].rows[3].detail"
+      ],
+      "t": "طلب تقديم إلكتروني برسوم قدرها $100، وتقييم، وتوصيات من المعلّمين، وكشوف درجات للصفوف 1–8، وزيارة، ولقاء متابعة. ولا تُذكر أي خطوة تتعلّق بالإيمان."
+    },
+    {
+      "text": "Faith questions on the application",
+      "of": "96117082",
+      "at": [
+        "trinity-episcopal:families.groups[0].rows[4].label"
+      ],
+      "t": "أسئلة عن الإيمان في طلب التقديم"
+    },
+    {
+      "text": "The online application is behind a login. The public pages do not say whether it asks about religion.",
+      "of": "a2973566",
+      "at": [
+        "trinity-episcopal:families.groups[0].rows[4].detail"
+      ],
+      "t": "يقع طلب التقديم الإلكتروني خلف تسجيل دخول. ولا تذكر الصفحات العامة ما إذا كان يسأل عن الدين."
+    },
+    {
+      "text": "Financial aid",
+      "of": "d9077902",
+      "at": [
+        "trinity-episcopal:families.groups[0].rows[5].label"
+      ],
+      "t": "المساعدة المالية"
+    },
+    {
+      "text": "Awards are “based on demonstrated need”, and applying “has no bearing on admission.” No faith condition is stated.",
+      "of": "bbee21f4",
+      "at": [
+        "trinity-episcopal:families.groups[0].rows[5].detail"
+      ],
+      "t": "تُمنح المساعدات «بناءً على الحاجة المُثبَتة»، والتقدّم بطلبها «لا يؤثّر في القبول.» ولا يُذكر أي شرط يتعلّق بالإيمان."
+    },
+    {
+      "text": "Faith Studies",
+      "of": "d2063546",
+      "at": [
+        "trinity-episcopal:families.groups[1].rows[0].label"
+      ],
+      "t": "Faith Studies"
+    },
+    {
+      "text": "Every grade has Faith Studies each week.",
+      "of": "45b70a09",
+      "at": [
+        "trinity-episcopal:families.groups[1].rows[0].detail"
+      ],
+      "t": "لكل صف حصة Faith Studies كل أسبوع."
+    },
+    {
+      "text": "Chapel",
+      "of": "2b5c68ee",
+      "at": [
+        "trinity-episcopal:families.groups[1].rows[1].label"
+      ],
+      "t": "الاجتماع الروحي"
+    },
+    {
+      "text": "“The entire Trinity Episcopal School community gathers” for K-8 Chapel on Fridays.",
+      "of": "2a739ebb",
+      "at": [
+        "trinity-episcopal:families.groups[1].rows[1].detail"
+      ],
+      "t": "«يجتمع مجتمع Trinity Episcopal School بأكمله» في الاجتماع الروحي لمرحلة K-8 أيام الجمعة."
+    },
+    {
+      "text": "Opting out",
+      "of": "1f951b06",
+      "at": [
+        "trinity-episcopal:families.groups[1].rows[2].label"
+      ],
+      "t": "الإعفاء من المشاركة"
+    },
+    {
+      "text": "The public pages do not say whether a family may opt a child out of chapel or Faith Studies.",
+      "of": "5a430a81",
+      "at": [
+        "trinity-episcopal:families.groups[1].rows[2].detail"
+      ],
+      "t": "لا تذكر الصفحات العامة ما إذا كان يمكن للأسرة إعفاء طفلها من الاجتماع الروحي أو من Faith Studies."
+    },
+    {
+      "text": "The Honor Code",
+      "of": "1ceee0f1",
+      "at": [
+        "trinity-episcopal:families.groups[1].rows[3].label"
+      ],
+      "t": "ميثاق الشرف"
+    },
+    {
+      "text": "Students learn it from kindergarten. The Middle School Pledge reads: “As a child of God, I pledge that I have not cheated by giving or receiving help on this work, including plagiarizing. Moreover, I am unaware of any violation of this pledge by other students.”",
+      "of": "52105445",
+      "at": [
+        "trinity-episcopal:families.groups[1].rows[3].detail"
+      ],
+      "t": "يتعلّمه الطلاب منذ رياض الأطفال. وينصّ عهد Middle School على ما يلي: «بوصفي واحدًا من أبناء الله، أتعهّد بأنني لم أغشّ بتقديم المساعدة أو تلقّيها في هذا العمل، بما في ذلك الانتحال. وفضلًا عن ذلك، لا علم لي بأي انتهاك لهذا التعهّد من قِبل طلاب آخرين.»"
+    },
+    {
+      "text": "No family handbook, enrollment contract or parent agreement is on the school’s public pages.",
+      "of": "19faaf0e",
+      "at": [
+        "trinity-episcopal:families.groups[1].rows[4].detail"
+      ],
+      "t": "لا يوجد دليل للأسرة ولا عقد تسجيل ولا اتفاق لأولياء الأمور على صفحات المدرسة العامة."
+    },
+    {
+      "text": "Staff values",
+      "of": "467ea989",
+      "at": [
+        "trinity-episcopal:families.groups[2].rows[0].label"
+      ],
+      "t": "قيم الموظفين"
+    },
+    {
+      "text": "Job postings ask for “a commitment to our three primary values of scholarship, diversity, and spirituality”.",
+      "of": "a3cb2463",
+      "at": [
+        "trinity-episcopal:families.groups[2].rows[0].detail"
+      ],
+      "t": "تطلب إعلانات الوظائف «التزامًا بقيمنا الأساسية الثلاث: التحصيل العلمي، والتنوّع، والروحانية»."
+    },
+    {
+      "text": "Staff faith",
+      "of": "a4853f1d",
+      "at": [
+        "trinity-episcopal:families.groups[2].rows[1].label"
+      ],
+      "t": "إيمان الموظفين"
+    },
+    {
+      "text": "The public pages do not say whether staff must share a faith.",
+      "of": "2ed41ff6",
+      "at": [
+        "trinity-episcopal:families.groups[2].rows[1].detail"
+      ],
+      "t": "لا تذكر الصفحات العامة ما إذا كان يجب على الموظفين أن يشتركوا في إيمان معيّن."
+    },
+    {
+      "text": "The public pages do not say whether trustees must share a faith or how they are chosen. One trustee is a member of the clergy.",
+      "of": "f4f0c05b",
+      "at": [
+        "trinity-episcopal:families.groups[2].rows[2].detail"
+      ],
+      "t": "لا تذكر الصفحات العامة ما إذا كان يجب على الأمناء أن يشتركوا في إيمان معيّن، ولا كيف يُختارون. وأحد الأمناء من رجال الدين."
+    },
+    {
+      "text": "Religious affiliation.",
+      "of": "80d582e8",
+      "at": [
+        "trinity-episcopal:families.note.strong"
+      ],
+      "t": "الانتماء الديني."
+    },
+    {
+      "text": "The 2026–27 School Profile lists 75% Christian, including 14% Episcopalian, and 4% none.",
+      "of": "5be44061",
+      "at": [
+        "trinity-episcopal:families.note.text"
+      ],
+      "t": "يذكر School Profile لعام 2026–27 أن 75% مسيحيون، ومنهم 14% من أتباع الكنيسة الأسقفية، و4% بلا انتماء ديني."
+    },
+    {
+      "text": "16% are listed as not reported.",
+      "of": "51ff82d2",
+      "at": [
+        "trinity-episcopal:families.note.muted"
+      ],
+      "t": "و16% مُدرَجون على أنهم لم يُذكَر انتماؤهم."
+    },
+    {
+      "text": "Every grade from kindergarten to 7th works with a named community partner, 10 in all, and 8th grade ends with an advocacy trip to Washington, D.C.",
+      "of": "9b3b5b4b",
+      "at": [
+        "trinity-episcopal:service.headline"
+      ],
+      "t": "يعمل كل صف من رياض الأطفال حتى الصف 7 مع شريك مجتمعي مذكور بالاسم، 10 شركاء إجمالًا، ويختتم الصف 8 العام برحلة مناصرة إلى Washington, D.C."
+    },
+    {
+      "text": "Nourish Up",
+      "of": "cf566818",
+      "at": [
+        "trinity-episcopal:service.entries[0].title",
+        "trinity-episcopal:service.entries[1].title"
+      ],
+      "t": "Nourish Up"
+    },
+    {
+      "text": "Kindergartners deliver meals each week through the Meals on Wheels program.",
+      "of": "f6c604cf",
+      "at": [
+        "trinity-episcopal:service.entries[0].text"
+      ],
+      "t": "يوصّل طلاب رياض الأطفال الوجبات كل أسبوع عبر برنامج Meals on Wheels."
+    },
+    {
+      "text": "First graders help stock the Nourish Up Food Pantry at First Presbyterian Church, and they lead the school’s food drive in November.",
+      "of": "e5254991",
+      "at": [
+        "trinity-episcopal:service.entries[1].text"
+      ],
+      "t": "يساعد طلاب الصف الأول في تزويد Nourish Up Food Pantry في First Presbyterian Church بالمواد، ويقودون حملة جمع الطعام في المدرسة في نوفمبر."
+    },
+    {
+      "text": "InReach",
+      "of": "8becb1c5",
+      "at": [
+        "trinity-episcopal:service.entries[2].title"
+      ],
+      "t": "InReach"
+    },
+    {
+      "text": "Second graders build friendships with adults with disabilities in a self-advocacy class. InReach visitors come to Trinity once a month.",
+      "of": "731c8907",
+      "at": [
+        "trinity-episcopal:service.entries[2].text"
+      ],
+      "t": "يبني طلاب الصف الثاني صداقات مع بالغين من ذوي الإعاقة ضمن صفّ لتعلّم الدفاع عن الذات (self-advocacy). ويأتي زوّار من InReach إلى Trinity مرة في الشهر."
+    },
+    {
+      "text": "Roof Above",
+      "of": "9ee94822",
+      "at": [
+        "trinity-episcopal:service.entries[3].title"
+      ],
+      "t": "Roof Above"
+    },
+    {
+      "text": "Each month, third graders “walk a mile to the Urban Ministry Center where they work with our homeless neighbors in Charlotte.”",
+      "of": "25537e65",
+      "at": [
+        "trinity-episcopal:service.entries[3].text"
+      ],
+      "t": "كل شهر، «يمشي طلاب الصف الثالث ميلًا إلى Urban Ministry Center حيث يعملون مع جيراننا الذين لا مأوى لهم في شارلوت.»"
+    },
+    {
+      "text": "Children of the World Learning Center",
+      "of": "f6302a83",
+      "at": [
+        "trinity-episcopal:service.entries[4].title"
+      ],
+      "t": "Children of the World Learning Center"
+    },
+    {
+      "text": "Fourth graders learn how preschoolers grow and how bilingual education works.",
+      "of": "193b8fa1",
+      "at": [
+        "trinity-episcopal:service.entries[4].text"
+      ],
+      "t": "يتعلّم طلاب الصف الرابع كيف ينمو أطفال ما قبل المدرسة وكيف يعمل التعليم ثنائي اللغة."
+    },
+    {
+      "text": "Galilee Ministries of East Charlotte",
+      "of": "14dd2b13",
+      "at": [
+        "trinity-episcopal:service.entries[5].title"
+      ],
+      "t": "Galilee Ministries of East Charlotte"
+    },
+    {
+      "text": "It serves refugees, immigrants, migrants and neighbors in East Charlotte. The school calls it “a special mission of the Episcopal Diocese of North Carolina”.",
+      "of": "b358aac3",
+      "at": [
+        "trinity-episcopal:service.entries[5].text"
+      ],
+      "t": "تخدم اللاجئين والمهاجرين والعمّال المتنقّلين والجيران في East Charlotte. وتصفها المدرسة بأنها «إرسالية خاصة تابعة للأبرشية الأسقفية في ولاية كارولاينا الشمالية»."
+    },
+    {
+      "text": "Feeding Our Neighbors",
+      "of": "f03b5766",
+      "at": [
+        "trinity-episcopal:service.entries[6].title"
+      ],
+      "t": "إطعام جيراننا"
+    },
+    {
+      "text": "Partners: 8th Street Friendship Garden, Charlotte Community ToolBank and Nourish Up.",
+      "of": "a8638403",
+      "at": [
+        "trinity-episcopal:service.entries[6].text"
+      ],
+      "t": "الشركاء: 8th Street Friendship Garden وCharlotte Community ToolBank وNourish Up."
+    },
+    {
+      "text": "Understanding Our Neighbors",
+      "of": "f52bdd10",
+      "at": [
+        "trinity-episcopal:service.entries[7].title"
+      ],
+      "t": "فهم جيراننا"
+    },
+    {
+      "text": "Partners: Crisis Assistance Ministry, Hope Haven and First Ward Child Development Center.",
+      "of": "ad12a167",
+      "at": [
+        "trinity-episcopal:service.entries[7].text"
+      ],
+      "t": "الشركاء: Crisis Assistance Ministry وHope Haven وFirst Ward Child Development Center."
+    },
+    {
+      "text": "Advocacy and Social Action",
+      "of": "c97c1779",
+      "at": [
+        "trinity-episcopal:service.entries[8].title"
+      ],
+      "t": "المناصرة والعمل الاجتماعي"
+    },
+    {
+      "text": "A year of advocacy work, “culminating in a capstone advocacy trip to Washington, DC.”",
+      "of": "e2db1bd7",
+      "at": [
+        "trinity-episcopal:service.entries[8].text"
+      ],
+      "t": "عام من عمل المناصرة، «يُتوَّج برحلة مناصرة ختامية إلى Washington, DC.»"
+    },
+    {
+      "text": "The trip is in the spring.",
+      "of": "4609313e",
+      "at": [
+        "trinity-episcopal:service.entries[8].muted"
+      ],
+      "t": "تكون الرحلة في الربيع."
+    },
+    {
+      "text": "Service as a calling.",
+      "of": "c3246253",
+      "at": [
+        "trinity-episcopal:service.note.strong"
+      ],
+      "t": "الخدمة دعوة."
+    },
+    {
+      "text": "“Our responsibility as children of God affirms our commitment to outreach and service to others.”",
+      "of": "c9727471",
+      "at": [
+        "trinity-episcopal:service.note.text"
+      ],
+      "t": "«إن مسؤوليتنا بوصفنا أبناء الله تؤكّد التزامنا بالعمل المجتمعي وخدمة الآخرين.»"
+    },
+    {
+      "text": "The school publishes no service-hour requirement.",
+      "of": "9095b79d",
+      "at": [
+        "trinity-episcopal:service.note.muted"
+      ],
+      "t": "لا تنشر المدرسة أي متطلّب لساعات الخدمة."
+    },
+    {
+      "text": "Trinity’s three chaplains and its chapel music assistant, each with the email the school directory lists.",
+      "of": "6bc38ff3",
+      "at": [
+        "trinity-episcopal:staff.headline"
+      ],
+      "t": "قساوسة Trinity الثلاثة ومساعد/ة موسيقى الاجتماع الروحي، ولكلٍّ منهم البريد الإلكتروني المذكور في دليل المدرسة."
+    },
+    {
+      "text": "Head Chaplain",
+      "of": "e4ab9ab3",
+      "at": [
+        "trinity-episcopal:staff.people[0].role"
+      ],
+      "t": "رئيس/ة فريق القساوسة"
+    },
+    {
+      "text": "Middle School and Music Chaplain",
+      "of": "dd442490",
+      "at": [
+        "trinity-episcopal:staff.people[1].role"
+      ],
+      "t": "قسّيس/ة Middle School وقسّيس/ة الموسيقى"
+    },
+    {
+      "text": "Lower School Chaplain and Dean of Community Life",
+      "of": "5c9dc5e5",
+      "at": [
+        "trinity-episcopal:staff.people[2].role"
+      ],
+      "t": "قسّيس/ة Lower School وعميد/ة الحياة المجتمعية"
+    },
+    {
+      "text": "Lower School Chapel Music Assistant and 4th Grade Instructional Assistant",
+      "of": "dbd81b31",
+      "at": [
+        "trinity-episcopal:staff.people[3].role"
+      ],
+      "t": "مساعد/ة موسيقى الاجتماع الروحي في Lower School، ومساعد/ة تعليمي/ة للصف 4"
+    },
+    {
+      "text": "On the senior team.",
+      "of": "c05b7164",
+      "at": [
+        "trinity-episcopal:staff.note.strong"
+      ],
+      "t": "ضمن فريق القيادة العليا."
+    },
+    {
+      "text": "The Head Chaplain is one of the school’s senior leaders.",
+      "of": "34c188f2",
+      "at": [
+        "trinity-episcopal:staff.note.muted"
+      ],
+      "t": "رئيس/ة فريق القساوسة من كبار قادة المدرسة."
+    },
+    {
+      "text": "The school publishes no parent Bible study or prayer group. These are the faith-related moments on its pages that include families.",
+      "of": "08c2aedb",
+      "at": [
+        "trinity-episcopal:parents.headline"
+      ],
+      "t": "لا تنشر المدرسة أي دراسة للكتاب المقدّس أو مجموعة صلاة لأولياء الأمور. وهذه هي المناسبات المتعلّقة بالإيمان المذكورة على صفحاتها والتي تشمل الأسر."
+    },
+    {
+      "text": "Coffee with the bishop",
+      "of": "bb764661",
+      "at": [
+        "trinity-episcopal:parents.entries[0].title"
+      ],
+      "t": "قهوة مع الأسقف"
+    },
+    {
+      "text": "The 2026–27 calendar listed a “Parent Coffee with Bishop Sam Rodman” on October 30, after that morning’s All Saints’ Day chapel with Eucharist.",
+      "of": "a5c28fc6",
+      "at": [
+        "trinity-episcopal:parents.entries[0].text"
+      ],
+      "t": "أدرج تقويم 2026–27 لقاءً بعنوان «قهوة أولياء الأمور مع Bishop Sam Rodman» في 30 أكتوبر، بعد الاجتماع الروحي لعيد جميع القديسين مع الإفخارستيا صباح ذلك اليوم."
+    },
+    {
+      "text": "Grandfriends’ Day chapel",
+      "of": "1b4e84f6",
+      "at": [
+        "trinity-episcopal:parents.entries[1].title"
+      ],
+      "t": "الاجتماع الروحي في يوم Grandfriends (الأجداد والأصدقاء)"
+    },
+    {
+      "text": "Grandfriends visit “each May”. The 2026–27 calendar has a K-8 Chapel for Grandfriends’ Day on May 7, 2027, at 10:30 a.m. in the Gym.",
+      "of": "d30a2a60",
+      "at": [
+        "trinity-episcopal:parents.entries[1].text"
+      ],
+      "t": "يزور الـGrandfriends المدرسة «كل شهر مايو». وفي تقويم 2026–27 اجتماع روحي لمرحلة K-8 بمناسبة يوم Grandfriends في 7 مايو 2027، في الساعة 10:30 صباحًا في الصالة الرياضية (Gym)."
+    },
+    {
+      "text": "Serving with first graders",
+      "of": "4fed2feb",
+      "at": [
+        "trinity-episcopal:parents.entries[2].title"
+      ],
+      "t": "الخدمة مع طلاب الصف الأول"
+    },
+    {
+      "text": "First graders “and their parents will have the opportunity to deliver groceries to our neighbors who are unable to obtain food because of age or infirmity.”",
+      "of": "11e2f308",
+      "at": [
+        "trinity-episcopal:parents.entries[2].text"
+      ],
+      "t": "سيكون لطلاب الصف الأول «ولأولياء أمورهم فرصة توصيل مواد البقالة إلى جيراننا العاجزين عن الحصول على الطعام بسبب التقدّم في السن أو المرض.»"
+    },
+    {
+      "text": "Driving to service partners",
+      "of": "5705a185",
+      "at": [
+        "trinity-episcopal:parents.entries[3].title"
+      ],
+      "t": "توصيل الطلاب إلى شركاء الخدمة"
+    },
+    {
+      "text": "Parents volunteer, “including driving students to their service-learning partners.”",
+      "of": "60a988bf",
+      "at": [
+        "trinity-episcopal:parents.entries[3].text"
+      ],
+      "t": "يتطوّع أولياء الأمور، «ومن ذلك توصيل الطلاب بالسيارات إلى شركائهم في التعلّم بالخدمة.»"
+    },
+    {
+      "text": "Questions to ask on a tour or at the follow-up conference, from what the school’s public pages leave open.",
+      "of": "cadbf999",
+      "at": [
+        "trinity-episcopal:ask.headline"
+      ],
+      "t": "أسئلة لتطرحها في جولة أو في لقاء المتابعة، مستمدّة مما تتركه صفحات المدرسة العامة بلا إجابة."
+    },
+    {
+      "text": "Is chapel required for every student? Can a family opt a child out of chapel or Faith Studies?",
+      "of": "2fb69d97",
+      "at": [
+        "trinity-episcopal:ask.questions[0]"
+      ],
+      "t": "هل الاجتماع الروحي إلزامي لكل طالب؟ وهل يمكن للأسرة إعفاء طفلها من الاجتماع الروحي أو من Faith Studies؟"
+    },
+    {
+      "text": "Does the online application or the follow-up conference ask about our faith or church?",
+      "of": "b65cc9d6",
+      "at": [
+        "trinity-episcopal:ask.questions[1]"
+      ],
+      "t": "هل يسأل طلب التقديم الإلكتروني أو لقاء المتابعة عن إيماننا أو كنيستنا؟"
+    },
+    {
+      "text": "Who teaches Faith Studies in each grade, and how long does it meet each week?",
+      "of": "5b2554f4",
+      "at": [
+        "trinity-episcopal:ask.questions[2]"
+      ],
+      "t": "من يدرّس Faith Studies في كل صف، وكم من الوقت تُعقد كل أسبوع؟"
+    },
+    {
+      "text": "What do Hebrew Scriptures, Christian Narratives and World Religions cover in grades 6, 7 and 8?",
+      "of": "ca33e0fb",
+      "at": [
+        "trinity-episcopal:ask.questions[3]"
+      ],
+      "t": "ماذا تغطّي مقرّرات Hebrew Scriptures وChristian Narratives وWorld Religions في الصفوف 6 و7 و8؟"
+    },
+    {
+      "text": "How often is the Eucharist celebrated at school, and who may receive communion?",
+      "of": "fe246a4d",
+      "at": [
+        "trinity-episcopal:ask.questions[4]"
+      ],
+      "t": "كم مرة يُحتفل بالإفخارستيا في المدرسة، ومن يحقّ له التناول؟"
+    },
+    {
+      "text": "Are parents welcome at Friday chapel?",
+      "of": "91518398",
+      "at": [
+        "trinity-episcopal:ask.questions[5]"
+      ],
+      "t": "هل أولياء الأمور مرحَّب بهم في الاجتماع الروحي يوم الجمعة؟"
+    },
+    {
+      "text": "What happens on the 6th-grade retreat to Camp Kanuga? Does every 6th grader go, and is it part of tuition?",
+      "of": "ec22a45d",
+      "at": [
+        "trinity-episcopal:ask.questions[6]"
+      ],
+      "t": "ماذا يجري في خلوة الصف 6 إلى Camp Kanuga؟ وهل يذهب إليها كل طلاب الصف 6، وهل هي مشمولة في الرسوم الدراسية؟"
+    },
+    {
+      "text": "Is the Koinonia retreat for the whole Middle School? Do Koinonia groups pray or talk about faith?",
+      "of": "543a412e",
+      "at": [
+        "trinity-episcopal:ask.questions[7]"
+      ],
+      "t": "هل خلوة Koinonia مخصّصة لـMiddle School كلها؟ وهل تصلّي مجموعات Koinonia أو تتحدّث عن الإيمان؟"
+    },
+    {
+      "text": "Is Trinity tied to a parish or to an Episcopal diocese, for example through its board?",
+      "of": "f15cd3cf",
+      "at": [
+        "trinity-episcopal:ask.questions[8]"
+      ],
+      "t": "هل ترتبط Trinity برعية أو بأبرشية أسقفية، من خلال مجلس أمنائها مثلًا؟"
+    },
+    {
+      "text": "What does the Spirituality Award recognize?",
+      "of": "efc396c4",
+      "at": [
+        "trinity-episcopal:ask.questions[9]"
+      ],
+      "t": "ما الذي تكرّمه Spirituality Award (جائزة الروحانية)؟"
+    },
+    {
+      "text": "What is the Spirituality and Chapel Music club, and who can join?",
+      "of": "878322a2",
+      "at": [
+        "trinity-episcopal:ask.questions[10]"
+      ],
+      "t": "ما نادي Spirituality and Chapel Music، ومن يمكنه الانضمام إليه؟"
+    },
+    {
+      "text": "Is there a prayer group, Bible study or other faith program for parents?",
+      "of": "af8da15d",
+      "at": [
+        "trinity-episcopal:ask.questions[11]"
+      ],
+      "t": "هل توجد مجموعة صلاة أو دراسة للكتاب المقدّس أو برنامج إيماني آخر لأولياء الأمور؟"
+    },
+    {
+      "text": "Your printable calendar lists a Maundy Thursday chapel on March 25, 2027, but the online calendar does not. Is it on?",
+      "of": "5c548e5e",
+      "at": [
+        "trinity-episcopal:ask.questions[12]"
+      ],
+      "t": "يذكر تقويمكم القابل للطباعة اجتماعًا روحيًا لخميس العهد في 25 مارس 2027، لكن التقويم الإلكتروني لا يذكره. فهل سيُقام؟"
+    },
+    {
+      "text": "November 30, 2026",
+      "of": "890a5dc0",
+      "at": [
+        "trinity-episcopal:ask.asOf"
+      ],
+      "t": "30 نوفمبر 2026"
     }
   ]
 }
