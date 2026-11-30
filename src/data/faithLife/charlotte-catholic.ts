@@ -430,7 +430,7 @@ export const charlotteCatholic: FaithLifeProgram = {
       strong: 'Service as identity.',
       text: '“Service is at the very core of our identity as Catholics, which is why we make it a priority here at Charlotte Catholic.”',
     },
-    sources: [SERVICE_HOURS, SERVICE_OPPS, TRIPS, TRIP_FAQ, HANDBOOK, PROFILE],
+    sources: [SERVICE_HOURS, NEW_FAMILY, SERVICE_OPPS, TRIPS, TRIP_FAQ, HANDBOOK, PROFILE],
     verify: [
       'Conflict: parish hours are "at least 5" a year on the Student Service Hours page, the Handbook and New Family Resources, but the Parent Information Guide says "at least 10 of which are to be parish hours" for grades 10–12. On Ask the School.',
       'Conflict: "submitted by March 1st" (Student Service Hours page, New Family Resources) vs "submitted by April 1st" (2026-27 Handbook). The card prints both dates (user, 2026-11-29); the question is also on Ask the School.',
@@ -439,7 +439,8 @@ export const charlotteCatholic: FaithLifeProgram = {
       'Mission trip: "Mustard Seed Ministries" in the page intro, "Mustard Seed Communities" in the FAQ and the FAQ PDF. The card uses Communities. No trip cost is published ("The final CCHS trip cost will be posted at a later time."). Exact dates are not printed.',
       'Chaperones: "Father Chinonso, CCHS Chaplain Sarah Jerome, CCHS Campus Minister One additional CCHS adult chaperone" (FAQ PDF).',
       'The Charlotte Catholic Service Award (bronze, silver and gold by hours) is not printed.',
-      'Second place: Student Clubs’ Service card states the same 70 hours, 10/20/20/20 split, 5 parish hours and March 1; its "a diocesan requirement" wording is corrected in this plan (user, 2026-11-29). College Support says "Final service hours are due March 1".',
+      'Second place: Student Clubs’ Service card states the same 70 hours, 10/20/20/20 split and 5 parish hours; its "a diocesan requirement" wording is corrected in this plan (user, 2026-11-29). The Clubs Service card, the Club Catalog’s Service division, College Support’s timeline and the Compare service tip all give both deadlines, March 1 and April 1 (user, 2026-11-29).',
+
     ],
   },
 

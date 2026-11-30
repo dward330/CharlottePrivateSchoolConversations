@@ -53,6 +53,23 @@ From the Student Handbook (S2), verbatim in substance:
 - **Documentation:** students document the activity on Canvas; pictures may be included.
 - **Campus Ministry assists** students in finding service opportunities.
 
+**Update, 2026-11-29 (plan `cchsfaithlife`).** The school's current pages, re-read with `curl`
+the same day, disagree on the deadline and on where hours are logged, so the app now gives both:
+- New Family Resources (https://www.charlottecatholic.org/about-us/new-family-resources):
+  "Each year service hours must be submitted by March 1st to be logged and approved." and
+  "Students will be required to document the service activity (pictures may be included) on
+  Canvas."
+- Student Service Hours (https://www.charlottecatholic.org/departments/campus-ministry/student-service-hours):
+  "submitted by March 1st", but documented "on the google submission form".
+- 2026-27 Student Handbook, rev1
+  (https://resources.finalsite.net/images/v1792434010/charlottecatholicorg/dyhoar9lun1tsumzcefl/Handbook2026-27-rev1.pdf):
+  "Each year service hours must be submitted by April 1st.", documented "on Canvas through
+  their respective Theology classes".
+
+The Service card's rows now cite New Family Resources in place of the 2025-26 Handbook. The full
+record is under `### Re-verification 2026-11-29 (plan cchsfaithlife, implement)` in
+`source-material/faith-spiritual-life/charlotte-catholic/Charlotte Catholic - Faith and Spiritual Life - Official Site Research.md`.
+
 Because service is a condition of graduation, the school profile's claim of **100%
 community service participation** is structurally true rather than a survey result.
 

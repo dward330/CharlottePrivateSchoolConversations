@@ -777,7 +777,7 @@ const CHARLOTTE_CATHOLIC: ClubCatalog = {
     },
     {
       label: 'Service (grades 9–12)',
-      text: '70 approved service hours over four years are required to graduate — 10 in 9th grade and 20 in each of 10th–12th, at least 5 of them parish service each year, submitted by March 1.',
+      text: '70 approved service hours over four years are required to graduate — 10 in 9th grade and 20 in each of 10th–12th. At least 5 of each year’s hours are parish service. Hours are due by March 1 (April 1 in the 2026–27 handbook).',
       tag: 'Graduation requirement',
     },
     {
