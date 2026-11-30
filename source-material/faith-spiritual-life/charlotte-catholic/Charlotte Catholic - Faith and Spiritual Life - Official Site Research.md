@@ -986,3 +986,29 @@ first pass.
 One page defect, recorded so it is not mistaken for a staff change: on the Campus Ministry staff
 page, the first letter of the Assistant to the Coordinator's displayed address ("ssbest@…") is a
 separate link to a different, older address. The displayed address is the one used.
+
+### Re-verification 2026-11-29 (plan cchsfaithlife, implement)
+
+Re-read for the Student Clubs Service card, which the user asked to re-cite from the
+2025-2026 Handbook to current pages (English review, 2026-11-29). Fetched the same day with
+`curl -sL` and a desktop user agent and stripped to text.
+
+- **New Family Resources** (`https://www.charlottecatholic.org/about-us/new-family-resources`),
+  verbatim: "Annual Requirement: Each year, students in grades 9–12 are required to complete
+  and submit service hours, with at least 5 hours designated as Parish Service. Freshmen will
+  submit 10 hours. Sophomores, Juniors, and Seniors will submit 20 hours each year."
+  "Graduation Requirement: To graduate, students must complete a total of 70 approved service
+  hours over four years. (Total hours will be adjusted if years enrolled is less than four)."
+  "Submission Deadline: Each year service hours must be submitted by March 1st to be logged
+  and approved." "Documentation Requirement: Students will be required to document the service
+  activity (pictures may be included) on Canvas." "Service Opportunities: Campus Ministry will
+  assist in finding service opportunities for students, including parish hours for students
+  that do not have a home parish." This page now carries the Clubs Service card's hour,
+  parish and deadline rows.
+- **Student Service Hours** (`https://www.charlottecatholic.org/departments/campus-ministry/student-service-hours`):
+  the same Annual, Graduation, Deadline ("March 1st") and Service Opportunities lines, but
+  "Documentation Requirement: Students will be required to document the service activity
+  (pictures may be included) on the google submission form." Unchanged from section 7.
+- **2026-27 Student Handbook (rev1)**: "Each year service hours must be submitted by April
+  1st." and documentation "on Canvas through their respective Theology classes". Unchanged
+  (Conflicts 3 and 4 stand).

@@ -24,8 +24,8 @@
 import type { ClubsProgram } from '../clubsProgram.ts'
 
 const CLUBS = 'https://www.charlottecatholic.org/departments/campus-ministry/clubs'
-const HANDBOOK =
-  'https://resources.finalsite.net/images/v1753815058/charlottecatholicorg/f73esbbzrom3skvql13w/25-26StudentHandbookFinal.pdf'
+const NEW_FAMILY = 'https://www.charlottecatholic.org/about-us/new-family-resources'
+const SERVICE_HOURS = 'https://www.charlottecatholic.org/departments/campus-ministry/student-service-hours'
 const PROFILE_2627 =
   'https://resources.finalsite.net/images/v1787830297/charlottecatholicorg/ihsker6gva69wmhq5agy/2026-2027CCHSSchoolProfile.pdf'
 const PROFILE_2526 =
@@ -106,7 +106,7 @@ export const charlotteCatholic: ClubsProgram = {
         name: 'The four-year requirement',
         detail:
           'Freshmen submit 10 hours; sophomores, juniors and seniors submit 20 each year. The total is adjusted where a student is enrolled fewer than four years. Service hours are a stated condition of graduation from CCHS.',
-        source: { label: 'Student Handbook 2025-2026 (PDF)', url: HANDBOOK },
+        source: { label: 'New Family Resources', url: NEW_FAMILY },
       },
       {
         value: '≥5',
@@ -114,7 +114,7 @@ export const charlotteCatholic: ClubsProgram = {
         name: 'The parish-service floor',
         detail:
           'At least five of each year’s hours must be parish service. That shapes where students serve, not just how much.',
-        source: { label: 'Student Handbook 2025-2026 (PDF)', url: HANDBOOK },
+        source: { label: 'New Family Resources', url: NEW_FAMILY },
       },
       {
         value: '100%',
@@ -132,13 +132,19 @@ export const charlotteCatholic: ClubsProgram = {
           'The largest of the six club categories. Its clubs include Best Buddies · Habitat for Humanity · Red Cross · Ronald McDonald House · Caritas · Mel’s Diner · Muffin Ministry · Beds for Kids · Helping Moms in Need · Golden Hearts · Live Like Bryant · Wayfinders Ambassadors · the U.S. Service Academy Club. Several meet off campus, at the Habitat ReStore and at St. Matthew’s Parish Center.',
         source: { label: 'Clubs directory', url: CLUBS },
       },
+      // Cited to New Family Resources, which states March 1 and Canvas, with
+      // "pictures may be included" (re-read 2026-11-29, plan cchsfaithlife). The
+      // school's current pages disagree: the Student Service Hours page says
+      // March 1st but "the google submission form"; the 2026-27 Handbook says
+      // "April 1st" and Canvas through Theology classes. The Faith & Spiritual
+      // Life Ask the School card carries the question.
       {
         value: 'March 1',
         valueLabel: 'annual deadline',
         name: 'How hours are logged',
         detail:
           'Hours must be submitted by March 1 each year to be logged and approved, documented on Canvas with photographs permitted. Campus Ministry assists students in finding qualifying opportunities.',
-        source: { label: 'Student Handbook 2025-2026 (PDF)', url: HANDBOOK },
+        source: { label: 'New Family Resources', url: NEW_FAMILY },
       },
     ],
     footnoteTitle: 'What this means for a family',
@@ -146,7 +152,8 @@ export const charlotteCatholic: ClubsProgram = {
       'Every graduate completes 70 hours. So service hours do not set one CCHS applicant apart from another. What sets students apart for a college reader is the parish requirement and the leadership roles behind the hours. A family should also note the practical load: 20 hours a year from sophomore year, with a hard March 1 cutoff, on top of a seven-class schedule.',
     flags: [],
     sources: [
-      { label: 'charlottecatholic.org — Student Handbook 2025-2026 (PDF)', url: HANDBOOK },
+      { label: 'charlottecatholic.org — New Family Resources', url: NEW_FAMILY },
+      { label: 'charlottecatholic.org — Student Service Hours', url: SERVICE_HOURS },
       { label: 'charlottecatholic.org — Clubs directory', url: CLUBS },
     ],
   },

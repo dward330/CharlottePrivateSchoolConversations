@@ -483,3 +483,31 @@ declined. All six pass-1 fixes confirmed right.
   draft at the prayer line and the Ask the School list.
 
 Open: none.
+
+### English review changes (user, 2026-11-29)
+
+The user answered two of the Open questions. The other three keep their defaults: Cornwell
+and Costa not listed, the half-quoted communication-policy row kept, and the shipped Clubs
+catalog row raised in Phase 1 left as it is.
+
+- **Voices for Life: the school's words.** The card now says the club works "to advocate for
+  the voiceless through prayer, service projects, and guest speakers." The paraphrase
+  "advocates for others" is gone. This is a new-school unit, so it adds no Phase 2 work beyond
+  the plan.
+- **Clubs Service card re-cited (this reverses decision 7 for the citations only).** Its three
+  rows citing the 2025-2026 Handbook (70 hours, the parish floor, the March 1 deadline) now
+  cite New Family Resources. That page states every fact in them today: the 10/20 split, the
+  adjusted total, at least 5 parish hours, March 1st, Canvas and "pictures may be included".
+  The card's source list now gives New Family Resources and Student Service Hours. The unused
+  `HANDBOOK` constant is removed. The pages still disagree with each other: Student Service
+  Hours says "the google submission form", and the 2026-27 Handbook says "April 1st" and Canvas
+  through Theology classes. That conflict is recorded in a code comment beside the row, not in a
+  `verify` flag, because a flag would be extracted and add an unplanned unit to the Phase 2
+  Clubs splice. Source labels are not extracted (`*.source.label` and `*.sources[].label` are
+  skip fields), so the Clubs splice is still exactly 2 dropped and 2 added. The re-read is
+  recorded under File 1's `### Re-verification 2026-11-29 (plan cchsfaithlife, implement)`.
+- Checks after these changes: `tsc -b` and plain language on both files are clean. The rebuild
+  is red only on `check:live`'s same two Clubs stamps × 9 locales. The eight checks after it, plus
+  `check:consistency`, `check:schema`, `check:seo` and `check:matrices`, pass. Both changes show
+  in the rebuilt page dump.
+- These two changes are **not** adversarially re-reviewed (the two-pass cap is spent).

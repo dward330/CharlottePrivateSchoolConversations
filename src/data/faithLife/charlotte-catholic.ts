@@ -261,7 +261,7 @@ export const charlotteCatholic: FaithLifeProgram = {
       {
         chip: { band: '9–12' },
         title: 'Voices for Life',
-        text: 'Educates students “on beginning and end of life issues” and advocates for others “through prayer, service projects, and guest speakers.”',
+        text: 'Educates students “on beginning and end of life issues” and works “to advocate for the voiceless through prayer, service projects, and guest speakers.”',
       },
       {
         chip: { band: '9–12' },
@@ -283,7 +283,7 @@ export const charlotteCatholic: FaithLifeProgram = {
     verify: [
       'Nine: Rosary Club, Daughters of Mary, Sons of St. Joseph, Apologetics Club, Beacon of Truth, Voices for Life, Fellowship of Christian Athletes, Roamin\' Catholic, The Soul Servants of Uplifting Lives (Clubs page, "updated for the 26-27 school year"). Recount at build time.',
       'The Clubs page spells it "Fellowship of Christian Atheletes"; the card uses the spelling Student Clubs already ships.',
-      'Voices for Life: "The Voices for Life exists to educate students on beginning and end of life issues and to advocate for the voiceless through prayer, service projects, and guest speakers." The card says "advocates for others" for "advocate for the voiceless"; check the paraphrase keeps the meaning.',
+      'Voices for Life: "The Voices for Life exists to educate students on beginning and end of life issues and to advocate for the voiceless through prayer, service projects, and guest speakers." The card quotes the school’s own "to advocate for the voiceless" (user, 2026-11-29, at the English review).',
       'How Peer Ministers are chosen, how many there are and what they do are not stated. On Ask the School.',
       'No advisory, house or small-group discipleship structure is published.',
       'SASP: "a program that began in the 2025-2026 school year with a 9th-grade cohort" (School Profile); applicants "will complete an additional application" (SASP page). No faith requirement for SASP is stated.',
