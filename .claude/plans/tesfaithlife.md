@@ -477,3 +477,30 @@ The planning `BRIEF.md` and `trinity-episcopal.draft.ts` stay as planning snapsh
 file now differs from the draft at the lines above.
 
 Open: none.
+
+### Phase 2 (2026-11-30)
+
+- **Splice:** 924 kept, 156 added, 0 dropped in all nine locales. One translator per locale wrote
+  a stamp→translation map in the scratchpad, applied centrally by stamp: 156 filled, 0 other `t`
+  changed, 0 empty, every shipped overlay pair kept.
+- **Three corrections after the first pass, all by stamp:**
+  - es moved the period outside the closing quote (`”.`, 21 units), matching the 238 shipped
+    es faith closings. The translator brief had said to keep the English position.
+  - The Families row label "Chapel" had taken Course Offerings' Latin rendering in te, fr, it,
+    hi and ar; it now uses each locale's chapel word, as "Chapel attendance" does.
+  - bn's three grade 6–8 service-theme titles now carry a Bangla gloss, as the other locales
+    do. Both were `i18n:leaks` findings.
+- **Checks:** `npm run build` green (`check:live`, `check:runtime`, `check:dates`,
+  `check:moneytext` included); `check:fr`, `check:bidi`, `check:fa`, `check:hi` pass;
+  `check_figures.py` and `check:sepdrift` pass for all nine; `check:digits` compared 1,404 new
+  units and flagged 0; `i18n:leaks` shows nothing new in the area after the fixes.
+- **Browser** (Playwright, real Chrome, headless, every card open): es, fa, hi at 1280; fa, ar,
+  es at 390. Ten cards, none of the 156 English strings left (fa and hi keep "Head Chaplain"
+  only as a gloss), overflow 0, 30 ranges and every quote closing in order in fa and ar, and
+  every RTL time pair in order. No rewording was needed.
+- **Audits** (scoped to the six faith pages): `audit:daterender` 54 loads in 114 s, clean;
+  `audit:moneyrender` 12 loads in 25 s, clean.
+- **Claude Design:** *Home* re-captured at `7de13800` (Trinity 10 → 11 research areas, 580 →
+  582 source documents) and verified byte for byte; `As Built - Index.md` gained a refresh note.
+  The section files were not re-captured.
+- **Soft spots for a native reviewer** are in `src/data/overlays/NOTES.md` (Trinity section).

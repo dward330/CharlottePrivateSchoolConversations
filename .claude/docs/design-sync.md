@@ -402,7 +402,7 @@ names the commit the served build came from.
 
 ```
 # Home
-npm run design:capture -- '--page' '/' '--name' 'Home' '--out' <out> '--refs' 'Home page' '--sha' '2f90ba9a' '--card-links' 'off' '--interactive' 'the school cards and the language menu'
+npm run design:capture -- '--page' '/' '--name' 'Home' '--out' <out> '--refs' 'Home page' '--sha' '7de13800' '--card-links' 'off' '--interactive' 'the school cards and the language menu'
 
 # Compare Schools
 npm run design:capture -- '--page' '/compare/?topic=college-support&schools=cannon%2Ccarmel-christian%2Ccharlotte-catholic%2Ccharlotte-christian%2Ccharlotte-country-day%2Ccharlotte-latin%2Ccovenant-day%2Cdavidson-day%2Cgaston-day%2Chickory-grove-christian%2Cprovidence-day' '--name' 'Compare Schools' '--out' <out> '--refs' 'every high school, College Support (the default Compare topic)' '--sha' 'ff5ab214' '--interactive' 'the topic and school pickers, row tips and the leader tint'
@@ -717,3 +717,11 @@ for byte): Charlotte Catholic now counts 10 research areas and the site 580 sour
 No CSS or component changed on the branch, so `app-css/` was not re-written, and the three
 Faith & Spiritual Life section files were not re-captured. `As Built - Index.md` gained a
 refresh note, and its Carmel row now says Sponsoring Church was "first held by Carmel".
+
+**Drift closed again 2026-11-30 (plan `tesfaithlife` Phase 2):** Trinity Episcopal gained
+Faith & Spiritual Life (ten cards, no Sponsoring Church, no belief statement), so *Home* was
+re-captured from branch commit `7de13800` once the section's translations landed (18,734 bytes,
+verified byte for byte): Trinity Episcopal now counts 11 research areas and the site 582 source
+documents. No CSS or component changed on the branch, so `app-css/` was not re-written, and the
+three Faith & Spiritual Life section files were not re-captured. `As Built - Index.md` gained a
+refresh note.

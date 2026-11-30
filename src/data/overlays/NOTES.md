@@ -3659,3 +3659,74 @@ service tip renders translated in es and fa.
   alternative. te writes "Church" *చర్చి*, as Course Offerings does, not *తిరుసభ*.
 - **The fa Colossians 3:14 verse** is the translator's own, after the classic Persian Bible.
 - **ht "egzanpsyon egzamen"** (exam exemptions) may lean toward French.
+
+## Faith & Spiritual Life — Trinity Episcopal (`tesfaithlife`) — Phase 2, 2026-11-30
+
+The area's sixth school, and the first Episcopal and first K–8 one. It has ten cards: no
+Sponsoring Church card, and no belief-statement block on What the School Believes. Added with
+`i18n_splice_work.mjs`, never a re-extract: 924 units kept, 156 added, 0 dropped in all nine
+locales. One translator per locale wrote a stamp→translation map in the scratchpad, applied
+centrally by stamp and asserted against `main`: 156 filled, 0 other `t` changed, 0 empty, and
+every shipped overlay pair kept. No chrome key changed.
+
+**Course and partner names follow Trinity's other cards.** The six units whose English
+already had a rendering in the locale (Hebrew Scriptures, Christian Narratives, Faith Studies,
+Chapel, Not described., Financial aid) take it verbatim. The course titles stay Latin where
+Course Offerings keeps them.
+
+**One exception: the Families row label "Chapel".** Its exact-text match came from Course
+Offerings, where it is a course name kept Latin in te, fr, it, hi and ar. On this card it is
+a row label beside translated rows ("Chapel attendance"), so it takes each locale's chapel word
+instead: te *చాపెల్*, fr *Chapelle*, it *Funzioni religiose*, hi *चैपल*, ar *الاجتماع الروحي*.
+`i18n:leaks` flagged it.
+
+**The three grade 6–8 service themes** (Feeding Our Neighbors, Understanding Our Neighbors,
+Advocacy and Social Action) keep the English name with a gloss in most locales; bn first kept
+them bare, as bn Student Clubs does, and `i18n:leaks` flagged it, so bn now glosses them too.
+
+**es moves the period outside the closing quote** (`”.`), as the 238 shipped es faith
+closings do. The other locales follow their own file's convention: fa and ar close `».`.
+
+**Kept Latin in every locale:** the partner names (Nourish Up, Meals on Wheels, InReach,
+Roof Above, Urban Ministry Center, Children of the World Learning Center, Galilee Ministries
+of East Charlotte …), Camp Kanuga, Hendersonville, Crowders Mountain, the program names
+(12 Tribes of Trinity, Koinonia, Greet the Week, Spirituality and Chapel Music, Koinonia
+Representatives), `CCA`, `staculty` (the school's coined word, glossed), Bishop Sam Rodman
+and staff names. 9–14 units per locale are identical to English, all of them these names.
+
+**This is the first card with Episcopal liturgical vocabulary.** Each locale used its
+Anglican/Protestant words, not the Catholic ones on Charlotte Catholic's card: Eucharist is
+es *Eucaristía (Santa Comunión)*, fr *eucharistie*, it *Eucaristia*, hi *प्रभु-भोज*,
+te *పరిశుద్ధ సహవాసం*, bn *ইউখারিস্ট* (not *খ্রিস্টযাগ*), fa *آیین عشای ربانی (شام خداوند)*,
+ar *الإفخارستيا (العشاء الرباني)*, ht *Ekaristi (Sent Kominyon)*. Book of Common Prayer,
+Revised Common Lectionary and Lessons and Carols mostly keep the English with a gloss.
+
+**Checks:** `npm run build` green, including `check:live`, `check:runtime`, `check:dates` and
+`check:moneytext`. `check:fr`, `check:bidi`, `check:fa` and `check:hi` pass.
+`check_figures.py --topic faith-spiritual-life` and `check:sepdrift` pass for all nine.
+`check:digits` compared 1,404 new units and flagged 0. `i18n:leaks` finds nothing new in the
+area once the two fixes above landed.
+
+**Browser (real Chrome, headless, every card open):** es, fa and hi at 1280; fa, ar and es at
+390. Ten cards in registry order, none of the 156 English strings left on the page (fa and hi
+keep "Head Chaplain" only as a gloss after the translated title), page overflow 0. In fa and
+ar, 30 ranges per page with 0 drawn reversed by glyph position, every `».`/`”.` closing in
+order, and every time pair (`8:05 … 8:45`, `8:05 … 8:30`) in RTL order at 1280 and 390.
+
+**Soft spots for a native reviewer:**
+- **Chapel word differs from Trinity's Student Clubs card** in it (*funzione religiosa* here,
+  *cappella* there) and ar (*الاجتماع الروحي* here, *قدّاس* there). The faith card follows the
+  area's own word for all six schools.
+- **Chaplain titles** use the slash form (es *Capellán/a*, it *Cappellano/a*, ar *قسّيس/ة*)
+  or the inclusive fr *Aumônier(ère)*, as Covenant Day's card does, not Charlotte Catholic's
+  masculine form.
+- **"Our mission is not to convert"** is rendered as "not to change anyone's religion" in
+  fa and ar; ht adds *moun* ("convert people").
+- **"Scholarship"** as a core value (not financial aid): es *el estudio*, fr *le savoir*,
+  ht *etid akademik*. Worth a reviewer's look.
+- **"child of God"** is masculine in es and it (*hijo*, *figlio*), plural in ar.
+- **Grandfriends** carries the translator's own gloss in every locale; the school does not
+  define the word.
+- **fa CCA gloss** mixes Latin and Persian inside one pair of parentheses, so the brackets
+  take RTL direction and the line reads `CCA` → bracket → `Center for` in RTL order. It is
+  correct bidi, but an LTR eye reads it as scrambled.
