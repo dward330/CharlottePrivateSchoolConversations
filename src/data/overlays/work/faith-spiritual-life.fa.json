@@ -958,6 +958,7 @@
       "of": "2700b011",
       "at": [
         "charlotte-christian:families.headline",
+        "charlotte-catholic:families.headline",
         "covenant-day:families.headline",
         "carmel-christian:families.headline",
         "hickory-grove-christian:families.headline"
@@ -969,6 +970,7 @@
       "of": "fbc4b036",
       "at": [
         "charlotte-christian:families.groups[0].name",
+        "charlotte-catholic:families.groups[0].name",
         "covenant-day:families.groups[0].name",
         "carmel-christian:families.groups[0].name",
         "hickory-grove-christian:families.groups[0].name"
@@ -1106,7 +1108,8 @@
       "text": "Retreats",
       "of": "6e3383f9",
       "at": [
-        "charlotte-christian:families.groups[1].rows[2].label"
+        "charlotte-christian:families.groups[1].rows[2].label",
+        "charlotte-catholic:families.groups[1].rows[2].label"
       ],
       "t": "اردوهای روحانی"
     },
@@ -1607,6 +1610,1693 @@
         "hickory-grove-christian:ask.asOf"
       ],
       "t": "26 نوامبر 2026"
+    },
+    {
+      "text": "Charlotte Catholic High School is a Catholic high school in the Diocese of Charlotte. Its mission: “Grounded in community, Charlotte Catholic High School forms virtuous servant leaders, united in Christ, through a Catholic education of the mind, body, and soul.”",
+      "of": "ec86fcb2",
+      "at": [
+        "charlotte-catholic:lead.strong"
+      ],
+      "t": "Charlotte Catholic High School یک دبیرستان کاتولیک در Diocese of Charlotte (اسقف‌نشین Charlotte) است. مأموریت آن: «با ریشه در اجتماع، Charlotte Catholic High School از راه آموزشی کاتولیک برای ذهن، بدن و روح، رهبرانی خدمتگزار و بافضیلت و متحد در مسیح پرورش می‌دهد»."
+    },
+    {
+      "text": "All students, Catholic or not, are required to attend school Mass. Students take theology every semester, go on a retreat each year and complete 70 service hours.",
+      "of": "1e6eb45e",
+      "at": [
+        "charlotte-catholic:lead.muted"
+      ],
+      "t": "همهٔ دانش‌آموزان، کاتولیک یا غیرکاتولیک، موظف‌اند در مراسم عشای ربانی مدرسه شرکت کنند. دانش‌آموزان هر نیم‌سال الهیات می‌خوانند، هر سال به یک اردوی روحانی می‌روند و 70 ساعت خدمت را کامل می‌کنند."
+    },
+    {
+      "text": "days a week with Mass on campus",
+      "of": "25550459",
+      "at": [
+        "charlotte-catholic:stats[0].label"
+      ],
+      "t": "روز در هفته با مراسم عشای ربانی در مدرسه"
+    },
+    {
+      "text": "All-School Mass on Wednesdays, daily Mass the other four days",
+      "of": "a220cbca",
+      "at": [
+        "charlotte-catholic:stats[0].note"
+      ],
+      "t": "مراسم عشای ربانی همهٔ مدرسه در چهارشنبه‌ها، و مراسم عشای ربانی روزانه در چهار روز دیگر"
+    },
+    {
+      "text": "theology credits to graduate",
+      "of": "71dfb244",
+      "at": [
+        "charlotte-catholic:stats[1].label"
+      ],
+      "t": "واحد الهیات برای فارغ‌التحصیلی"
+    },
+    {
+      "text": "one theology course every semester",
+      "of": "da821074",
+      "at": [
+        "charlotte-catholic:stats[1].note"
+      ],
+      "t": "هر نیم‌سال یک درس الهیات"
+    },
+    {
+      "text": "service hours to graduate",
+      "of": "cf57514d",
+      "at": [
+        "charlotte-catholic:stats[2].label"
+      ],
+      "t": "ساعت خدمت برای فارغ‌التحصیلی"
+    },
+    {
+      "text": "at least 5 of them parish service each year",
+      "of": "4c4656d9",
+      "at": [
+        "charlotte-catholic:stats[2].note"
+      ],
+      "t": "که دست‌کم 5 ساعت آن هر سال خدمت در کلیسای محلی است"
+    },
+    {
+      "text": "retreat a year for every grade",
+      "of": "40a72d23",
+      "at": [
+        "charlotte-catholic:stats[3].label"
+      ],
+      "t": "اردوی روحانی در سال برای هر پایه"
+    },
+    {
+      "text": "required, at Camp Thunderbird",
+      "of": "694f5203",
+      "at": [
+        "charlotte-catholic:stats[3].note"
+      ],
+      "t": "الزامی، در Camp Thunderbird"
+    },
+    {
+      "text": "Mass is said on campus every school day, with All-School Mass on Wednesdays. Adoration is held every Friday, and Confession is offered four days a week.",
+      "of": "55ae3180",
+      "at": [
+        "charlotte-catholic:chapel.headline"
+      ],
+      "t": "مراسم عشای ربانی هر روز مدرسه در خود مدرسه برگزار می‌شود و مراسم عشای ربانی همهٔ مدرسه در چهارشنبه‌هاست. نیایش در حضور نان مقدس هر جمعه برگزار می‌شود و آیین اعتراف چهار روز در هفته در دسترس است."
+    },
+    {
+      "text": "All-School Mass",
+      "of": "02db0e29",
+      "at": [
+        "charlotte-catholic:chapel.entries[0].title"
+      ],
+      "t": "مراسم عشای ربانی همهٔ مدرسه"
+    },
+    {
+      "text": "Wednesday mornings, in the Gym. The handbook says “it is required that all students attend Mass demonstrating reverence and respect.”",
+      "of": "e670c95c",
+      "at": [
+        "charlotte-catholic:chapel.entries[0].text"
+      ],
+      "t": "صبح‌های چهارشنبه، در سالن ورزش. کتابچهٔ راهنما می‌گوید «الزامی است که همهٔ دانش‌آموزان با نشان دادن احترام و تکریم در مراسم عشای ربانی شرکت کنند»."
+    },
+    {
+      "text": "Students wear the Mass Day uniform. Students who are not Catholic “may cross their arms over their chest and receive a blessing from the Eucharistic minister.”",
+      "of": "f524bc65",
+      "at": [
+        "charlotte-catholic:chapel.entries[0].muted"
+      ],
+      "t": "دانش‌آموزان یونیفرم روز عشای ربانی (Mass Day) را می‌پوشند. دانش‌آموزانی که کاتولیک نیستند «می‌توانند دست‌هایشان را ضربدری روی سینه بگذارند و از خادم عشای ربانی (Eucharistic minister) برکت بگیرند»."
+    },
+    {
+      "text": "Daily Mass",
+      "of": "e8ab5c8a",
+      "at": [
+        "charlotte-catholic:chapel.entries[1].title"
+      ],
+      "t": "مراسم عشای ربانی روزانه"
+    },
+    {
+      "text": "Morning Mass on Mondays at 7:00 a.m., Mass at break on Tuesdays and Thursdays, and Mass on Fridays at 3:15 p.m.",
+      "of": "5d94e587",
+      "at": [
+        "charlotte-catholic:chapel.entries[1].text"
+      ],
+      "t": "مراسم عشای ربانی صبحگاهی در دوشنبه‌ها ساعت 7:00 صبح، مراسم عشای ربانی در وقت استراحت (break) در سه‌شنبه‌ها و پنجشنبه‌ها، و مراسم عشای ربانی در جمعه‌ها ساعت 3:15 بعدازظهر."
+    },
+    {
+      "text": "The school calls daily Mass “optional”.",
+      "of": "3f3a64b3",
+      "at": [
+        "charlotte-catholic:chapel.entries[1].muted"
+      ],
+      "t": "مدرسه مراسم عشای ربانی روزانه را «اختیاری» می‌نامد."
+    },
+    {
+      "text": "Eucharistic Adoration",
+      "of": "d6ba52c4",
+      "at": [
+        "charlotte-catholic:chapel.entries[2].title"
+      ],
+      "t": "نیایش در حضور نان مقدس (Eucharistic Adoration)"
+    },
+    {
+      "text": "Fridays, 8:00 a.m. to 2:30 p.m., before the 3:15 Mass.",
+      "of": "38863051",
+      "at": [
+        "charlotte-catholic:chapel.entries[2].text"
+      ],
+      "t": "جمعه‌ها، از 8:00 صبح تا 2:30 بعدازظهر، پیش از مراسم عشای ربانی ساعت 3:15."
+    },
+    {
+      "text": "“The opportunity to pray in the chapel is always available, along with Adoration.”",
+      "of": "fc24f7a2",
+      "at": [
+        "charlotte-catholic:chapel.entries[2].muted"
+      ],
+      "t": "«فرصت دعا در کلیسای کوچک مدرسه، همراه با نیایش در حضور نان مقدس، همیشه فراهم است»."
+    },
+    {
+      "text": "Confession",
+      "of": "eee6e312",
+      "at": [
+        "charlotte-catholic:chapel.entries[3].title"
+      ],
+      "t": "آیین اعتراف"
+    },
+    {
+      "text": "Mondays and Thursdays, 11:35 a.m.–12:35 p.m., and Tuesdays and Fridays, 12:35–1:35 p.m. On Wednesdays and All-School Mass days, it is by appointment.",
+      "of": "de235b10",
+      "at": [
+        "charlotte-catholic:chapel.entries[3].text"
+      ],
+      "t": "دوشنبه‌ها و پنجشنبه‌ها، از 11:35 صبح تا 12:35 بعدازظهر، و سه‌شنبه‌ها و جمعه‌ها، از 12:35 تا 1:35 بعدازظهر. در چهارشنبه‌ها و روزهای مراسم عشای ربانی همهٔ مدرسه، با تعیین وقت قبلی است."
+    },
+    {
+      "text": "Morning prayer",
+      "of": "2986e6b2",
+      "at": [
+        "charlotte-catholic:chapel.entries[4].title"
+      ],
+      "t": "دعای صبحگاهی"
+    },
+    {
+      "text": "Each day begins in homeroom with “attendance, morning prayer, and announcements.”",
+      "of": "fa002701",
+      "at": [
+        "charlotte-catholic:chapel.entries[4].text"
+      ],
+      "t": "هر روز در کلاس آغاز روز (homeroom) با «حضور و غیاب، دعای صبحگاهی و اطلاعیه‌ها» آغاز می‌شود."
+    },
+    {
+      "text": "The student handbook prints 18 prayers, from the Our Father to the Morning Offering, including the Nicene Creed. Each month, the school spotlights a virtue.",
+      "of": "f303888f",
+      "at": [
+        "charlotte-catholic:chapel.entries[4].muted"
+      ],
+      "t": "کتابچهٔ راهنمای دانش‌آموز 18 دعا را آورده است، از دعای ربانی (ای پدر ما) تا دعای تقدیم صبحگاهی (Morning Offering)، از جمله اعتقادنامهٔ نیقیه. مدرسه هر ماه یک فضیلت را برجسته می‌کند."
+    },
+    {
+      "text": "Holy days",
+      "of": "40fcf552",
+      "at": [
+        "charlotte-catholic:chapel.entries[5].title"
+      ],
+      "t": "روزهای مقدس"
+    },
+    {
+      "text": "The 2026–27 calendar marks the Holy Days of Obligation and Ash Wednesday. There is no school on the Solemnity of the Immaculate Conception, December 8.",
+      "of": "0a6e6ee8",
+      "at": [
+        "charlotte-catholic:chapel.entries[5].text"
+      ],
+      "t": "تقویم 2026–27 روزهای مقدس واجب (Holy Days of Obligation) و چهارشنبهٔ خاکستر را مشخص کرده است. در عید لقاح بی‌آلایش (Solemnity of the Immaculate Conception)، 8 دسامبر، مدرسه تعطیل است."
+    },
+    {
+      "text": "Music at Mass",
+      "of": "1c249d87",
+      "at": [
+        "charlotte-catholic:chapel.entries[6].title"
+      ],
+      "t": "موسیقی در مراسم عشای ربانی"
+    },
+    {
+      "text": "Students in the choral program sing through the year “in concert, school Masses, tours, and in mission/service projects throughout the Diocese of Charlotte.”",
+      "of": "197d7bc2",
+      "at": [
+        "charlotte-catholic:chapel.entries[6].text"
+      ],
+      "t": "دانش‌آموزان برنامهٔ کر در طول سال می‌خوانند، «در کنسرت، مراسم عشای ربانی مدرسه، تورها و در پروژه‌های بشارتی/خدماتی در سراسر Diocese of Charlotte»."
+    },
+    {
+      "text": "Theme of 2026–27: Love.",
+      "of": "3343b3c9",
+      "at": [
+        "charlotte-catholic:chapel.note.strong"
+      ],
+      "t": "موضوع سال 2026–27: محبت."
+    },
+    {
+      "text": "Campus Ministry takes the year’s theme from Colossians 3:14: “And over all these put on love, that is, the bond of perfection.”",
+      "of": "e64fdc11",
+      "at": [
+        "charlotte-catholic:chapel.note.text"
+      ],
+      "t": "Campus Ministry موضوع سال را از Colossians 3:14 برگرفته است: «و بر همهٔ اینها محبت را که کمربند کمال است بپوشید»."
+    },
+    {
+      "text": "Students take a theology course every semester, eight in all, for 4.0 credits. Freshmen also take philosophy.",
+      "of": "f22f372b",
+      "at": [
+        "charlotte-catholic:classes.headline"
+      ],
+      "t": "دانش‌آموزان هر نیم‌سال یک درس الهیات می‌گذرانند، در مجموع هشت درس و 4.0 واحد. دانش‌آموزان سال اول فلسفه هم می‌خوانند."
+    },
+    {
+      "text": "The Theology department says it teaches “the Catholic Faith by fostering an understanding of Sacred Scripture, Sacred Tradition, and the Magisterium.”",
+      "of": "00c50cfe",
+      "at": [
+        "charlotte-catholic:classes.intro.text"
+      ],
+      "t": "گروه آموزشی الهیات می‌گوید «ایمان کاتولیک را با پرورش درکی از کتاب مقدس، سنت مقدس و مرجعیت تعلیمی کلیسا (Magisterium)» آموزش می‌دهد."
+    },
+    {
+      "text": "The Magisterium is the teaching authority of the Catholic Church.",
+      "of": "52849866",
+      "at": [
+        "charlotte-catholic:classes.intro.muted"
+      ],
+      "t": "Magisterium یعنی مرجعیت تعلیمی کلیسای کاتولیک."
+    },
+    {
+      "text": "Required theology",
+      "of": "cb045185",
+      "at": [
+        "charlotte-catholic:classes.groups[0].name"
+      ],
+      "t": "الهیات الزامی"
+    },
+    {
+      "text": "one course each semester",
+      "of": "bde3c6e1",
+      "at": [
+        "charlotte-catholic:classes.groups[0].tally"
+      ],
+      "t": "هر نیم‌سال یک درس"
+    },
+    {
+      "text": "Faith and Revelation: Knowing God through Sacred Scripture",
+      "of": "636e6ac0",
+      "at": [
+        "charlotte-catholic:classes.groups[0].rows[0].label"
+      ],
+      "t": "Faith and Revelation: Knowing God through Sacred Scripture"
+    },
+    {
+      "text": "A brief orientation to philosophy and logic, then a study of how God reveals himself to people.",
+      "of": "0454085b",
+      "at": [
+        "charlotte-catholic:classes.groups[0].rows[0].detail"
+      ],
+      "t": "آشنایی کوتاهی با فلسفه و منطق، سپس بررسی اینکه خداوند چگونه خود را بر مردم آشکار می‌کند."
+    },
+    {
+      "text": "The Blessed Trinity and Our Christian Vocation",
+      "of": "0e8586e6",
+      "at": [
+        "charlotte-catholic:classes.groups[0].rows[1].label"
+      ],
+      "t": "The Blessed Trinity and Our Christian Vocation"
+    },
+    {
+      "text": "Studies the Blessed Trinity – one God in three divine Persons: Father, Son, and Holy Spirit – the central mystery of the Christian Faith.",
+      "of": "d5b8cf1e",
+      "at": [
+        "charlotte-catholic:classes.groups[0].rows[1].detail"
+      ],
+      "t": "تثلیث مقدس را مطالعه می‌کند — یک خدا در سه شخص الهی: پدر، پسر و روح‌القدس — که راز مرکزی ایمان مسیحی است."
+    },
+    {
+      "text": "The Mystery of Redemption and Christian Discipleship",
+      "of": "5a8253a2",
+      "at": [
+        "charlotte-catholic:classes.groups[0].rows[2].label"
+      ],
+      "t": "The Mystery of Redemption and Christian Discipleship"
+    },
+    {
+      "text": "Covers the meaning of redemption, Original Sin, and how the promise of salvation to the first parents is fulfilled in the life, Death, Resurrection, and Ascension of Jesus Christ.",
+      "of": "065d217e",
+      "at": [
+        "charlotte-catholic:classes.groups[0].rows[2].detail"
+      ],
+      "t": "معنای رستگاری، گناه نخستین، و چگونگی تحقق وعدهٔ نجاتی را که به نیاکان نخستین داده شد، در زندگی، مرگ، رستاخیز و صعود عیسی مسیح بررسی می‌کند."
+    },
+    {
+      "text": "The Church: Sacrament of Salvation",
+      "of": "2441fcfb",
+      "at": [
+        "charlotte-catholic:classes.groups[0].rows[3].label"
+      ],
+      "t": "The Church: Sacrament of Salvation"
+    },
+    {
+      "text": "Studies how the Church, established by Jesus Christ and guided by the Holy Spirit, carries on Christ’s saving work as the Sacrament of Communion and the Sacrament of Salvation.",
+      "of": "64843ef3",
+      "at": [
+        "charlotte-catholic:classes.groups[0].rows[3].detail"
+      ],
+      "t": "بررسی می‌کند که کلیسا، که عیسی مسیح آن را بنیاد نهاد و روح‌القدس آن را راهنمایی می‌کند، چگونه کار نجات‌بخش مسیح را به‌عنوان سِرّ اشتراک و سِرّ نجات ادامه می‌دهد."
+    },
+    {
+      "text": "The Sacraments: Source of Our Life in Christ",
+      "of": "10dd566d",
+      "at": [
+        "charlotte-catholic:classes.groups[0].rows[4].label"
+      ],
+      "t": "The Sacraments: Source of Our Life in Christ"
+    },
+    {
+      "text": "Studies how Jesus Christ, out of his great love for humanity, instituted the Sacraments as the ordinary means of receiving salvation and entrusted them to the Church.",
+      "of": "146e420f",
+      "at": [
+        "charlotte-catholic:classes.groups[0].rows[4].detail"
+      ],
+      "t": "بررسی می‌کند که چگونه عیسی مسیح، از سر عشق بزرگش به بشریت، آیین‌های مقدس را به‌عنوان راه عادی دریافت نجات بنیاد نهاد و آن‌ها را به کلیسا سپرد."
+    },
+    {
+      "text": "Our Moral Life in Christ",
+      "of": "739e4ef4",
+      "at": [
+        "charlotte-catholic:classes.groups[0].rows[5].label"
+      ],
+      "t": "Our Moral Life in Christ"
+    },
+    {
+      "text": "Through participation in this course students will learn how a well-formed conscience is essential to make moral decisions.",
+      "of": "3ed2113f",
+      "at": [
+        "charlotte-catholic:classes.groups[0].rows[5].detail"
+      ],
+      "t": "دانش‌آموزان با شرکت در این درس می‌آموزند که وجدانی نیک‌پرورده برای گرفتن تصمیم‌های اخلاقی ضروری است."
+    },
+    {
+      "text": "Catholic Apologetics",
+      "of": "9d641fac",
+      "at": [
+        "charlotte-catholic:classes.groups[0].rows[6].label"
+      ],
+      "t": "Catholic Apologetics"
+    },
+    {
+      "text": "A first-semester choice. Prepares students for active dialogue with non-Catholics in public life.",
+      "of": "0df4a517",
+      "at": [
+        "charlotte-catholic:classes.groups[0].rows[6].detail"
+      ],
+      "t": "انتخابی نیم‌سال اول. دانش‌آموزان را برای گفت‌وگوی فعال با غیرکاتولیک‌ها در زندگی اجتماعی آماده می‌کند."
+    },
+    {
+      "text": "Vocations and the Universal Call to Holiness",
+      "of": "f19b6224",
+      "at": [
+        "charlotte-catholic:classes.groups[0].rows[7].label"
+      ],
+      "t": "Vocations and the Universal Call to Holiness"
+    },
+    {
+      "text": "A first-semester choice. Explores the vocations of life that spring from Baptism, and how God calls each person to holiness on earth and to eternal life with him in heaven.",
+      "of": "bff5d2de",
+      "at": [
+        "charlotte-catholic:classes.groups[0].rows[7].detail"
+      ],
+      "t": "انتخابی نیم‌سال اول. دعوت‌های زندگی (vocations) را که از تعمید سرچشمه می‌گیرند بررسی می‌کند، و اینکه خداوند چگونه هر کس را به قداست بر زمین و به زندگی جاودان با خود در آسمان فرا می‌خواند."
+    },
+    {
+      "text": "The Social Doctrine of the Catholic Church",
+      "of": "2632d339",
+      "at": [
+        "charlotte-catholic:classes.groups[0].rows[8].label"
+      ],
+      "t": "The Social Doctrine of the Catholic Church"
+    },
+    {
+      "text": "A second-semester choice. Introduces the social teachings of the Catholic Church: love and family · law and justice · war and peace · wealth and poverty · rights and duties · freedom and obligation.",
+      "of": "5e8431af",
+      "at": [
+        "charlotte-catholic:classes.groups[0].rows[8].detail"
+      ],
+      "t": "انتخابی نیم‌سال دوم. تعالیم اجتماعی کلیسای کاتولیک را معرفی می‌کند: محبت و خانواده · قانون و عدالت · جنگ و صلح · ثروت و فقر · حقوق و وظایف · آزادی و تعهد."
+    },
+    {
+      "text": "History of the Church",
+      "of": "6a4b3da6",
+      "at": [
+        "charlotte-catholic:classes.groups[0].rows[9].label"
+      ],
+      "t": "History of the Church"
+    },
+    {
+      "text": "A second-semester choice. Covers the story from God’s definitive intervention into human history in the Person of his Son, through his Church, to the present day.",
+      "of": "e506a3f2",
+      "at": [
+        "charlotte-catholic:classes.groups[0].rows[9].detail"
+      ],
+      "t": "انتخابی نیم‌سال دوم. این داستان را از مداخلهٔ قطعی خداوند در تاریخ بشر، در شخص پسرش، و از راه کلیسای او تا امروز دنبال می‌کند."
+    },
+    {
+      "text": "Theology electives",
+      "of": "9ac90de0",
+      "at": [
+        "charlotte-catholic:classes.groups[1].name"
+      ],
+      "t": "درس‌های اختیاری الهیات"
+    },
+    {
+      "text": "Honors Gospel and Film",
+      "of": "1c38529d",
+      "at": [
+        "charlotte-catholic:classes.groups[1].rows[0].label"
+      ],
+      "t": "Honors Gospel and Film"
+    },
+    {
+      "text": "Teaches students to develop a standard for analyzing what they see portrayed in movies.",
+      "of": "ed4a56b9",
+      "at": [
+        "charlotte-catholic:classes.groups[1].rows[0].detail"
+      ],
+      "t": "به دانش‌آموزان می‌آموزد معیاری برای تحلیل آنچه در فیلم‌ها به تصویر کشیده می‌شود بپرورانند."
+    },
+    {
+      "text": "Honors Ecumenical and Interreligious Studies",
+      "of": "0fa7bafb",
+      "at": [
+        "charlotte-catholic:classes.groups[1].rows[1].label"
+      ],
+      "t": "Honors Ecumenical and Interreligious Studies"
+    },
+    {
+      "text": "An overview of world religions, including Judaism, Christianity, Islam, Hinduism and Buddhism.",
+      "of": "7818f03b",
+      "at": [
+        "charlotte-catholic:classes.groups[1].rows[1].detail"
+      ],
+      "t": "مروری کلی بر ادیان جهان، از جمله یهودیت، مسیحیت، اسلام، هندوئیسم و بودیسم."
+    },
+    {
+      "text": "St. Augustine Scholars Program",
+      "of": "f7a37904",
+      "at": [
+        "charlotte-catholic:classes.groups[2].name",
+        "charlotte-catholic:groups.entries[5].title"
+      ],
+      "t": "St. Augustine Scholars Program"
+    },
+    {
+      "text": "SASP Theology 9: Sacred Scripture",
+      "of": "b06c3859",
+      "at": [
+        "charlotte-catholic:classes.groups[2].rows[0].label"
+      ],
+      "t": "SASP Theology 9: Sacred Scripture"
+    },
+    {
+      "text": "Sacred Scripture offers students a deep encounter with the Word of God through a traditional, liberal arts lens.",
+      "of": "d3241369",
+      "at": [
+        "charlotte-catholic:classes.groups[2].rows[0].detail"
+      ],
+      "t": "Sacred Scripture برای دانش‌آموزان دیداری ژرف با کلام خداوند از دریچهٔ سنتی هنرهای آزاد فراهم می‌کند."
+    },
+    {
+      "text": "SASP Theology 10: Wisdom of the Fathers",
+      "of": "244e4e4a",
+      "at": [
+        "charlotte-catholic:classes.groups[2].rows[1].label"
+      ],
+      "t": "SASP Theology 10: Wisdom of the Fathers"
+    },
+    {
+      "text": "Immerses students in the works of the major Fathers of the Church and how they shaped its theology and understanding of Divine Revelation (Sacred Tradition and Sacred Scripture).",
+      "of": "18e85f3d",
+      "at": [
+        "charlotte-catholic:classes.groups[2].rows[1].detail"
+      ],
+      "t": "دانش‌آموزان را در آثار پدران بزرگ کلیسا غرق می‌کند و نشان می‌دهد آنان چگونه الهیات کلیسا و درک آن از مکاشفهٔ الهی (سنت مقدس و کتاب مقدس) را شکل دادند."
+    },
+    {
+      "text": "Philosophy",
+      "of": "7d9e611a",
+      "at": [
+        "charlotte-catholic:classes.groups[3].name"
+      ],
+      "t": "فلسفه"
+    },
+    {
+      "text": "Introduction to Philosophy: Human Person",
+      "of": "6713b605",
+      "at": [
+        "charlotte-catholic:classes.groups[3].rows[0].label"
+      ],
+      "t": "مقدمه‌ای بر فلسفه: انسان"
+    },
+    {
+      "text": "Required in the freshman year only. The department says its teaching is “Rooted in the teachings of the Church”.",
+      "of": "11e6b7f0",
+      "at": [
+        "charlotte-catholic:classes.groups[3].rows[0].detail"
+      ],
+      "t": "فقط در سال اول الزامی است. این گروه آموزشی می‌گوید آموزشش «ریشه در تعالیم کلیسا» دارد."
+    },
+    {
+      "text": "4.0 credits, every year.",
+      "of": "30669163",
+      "at": [
+        "charlotte-catholic:classes.note.strong"
+      ],
+      "t": "4.0 واحد، در هر سال یک درس."
+    },
+    {
+      "text": "The curriculum guide lists theology among the “Required classes for students each year at CCHS.” Each course is 0.5 credit and lasts a semester.",
+      "of": "b5b85116",
+      "at": [
+        "charlotte-catholic:classes.note.text"
+      ],
+      "t": "راهنمای برنامهٔ درسی الهیات را در شمار «درس‌های الزامی دانش‌آموزان در هر سال در CCHS» آورده است. هر درس 0.5 واحد است و یک نیم‌سال طول می‌کشد."
+    },
+    {
+      "text": "Seniors choose their two theology courses on the registration worksheet.",
+      "of": "2a346077",
+      "at": [
+        "charlotte-catholic:classes.note.muted"
+      ],
+      "t": "دانش‌آموزان سال آخر دو درس الهیات خود را در برگهٔ ثبت‌نام درسی انتخاب می‌کنند."
+    },
+    {
+      "text": "Every grade goes on a retreat every year, at Camp Thunderbird. The school says “Grade level retreats are mandatory and part of the CCHS curriculum.”",
+      "of": "dd3855e1",
+      "at": [
+        "charlotte-catholic:retreats.headline"
+      ],
+      "t": "هر پایه هر سال به یک اردوی روحانی در Camp Thunderbird می‌رود. مدرسه می‌گوید «اردوهای روحانی هر پایه الزامی و بخشی از برنامهٔ درسی CCHS هستند»."
+    },
+    {
+      "text": "Freshman and sophomore retreats",
+      "of": "dfdbe716",
+      "at": [
+        "charlotte-catholic:retreats.cells[0].title"
+      ],
+      "t": "اردوهای روحانی سال اول و سال دوم"
+    },
+    {
+      "text": "In fall 2026. Students leave and come back “within the school day hours”.",
+      "of": "7ff987c6",
+      "at": [
+        "charlotte-catholic:retreats.cells[0].text"
+      ],
+      "t": "در پاییز 2026. دانش‌آموزان «در ساعت‌های روز مدرسه» می‌روند و بازمی‌گردند."
+    },
+    {
+      "text": "Junior retreat",
+      "of": "dd62ebd3",
+      "at": [
+        "charlotte-catholic:retreats.cells[1].title"
+      ],
+      "t": "اردوی روحانی سال سوم"
+    },
+    {
+      "text": "In spring 2027, also within the school day.",
+      "of": "a392d461",
+      "at": [
+        "charlotte-catholic:retreats.cells[1].text"
+      ],
+      "t": "در بهار 2027، این اردو هم در ساعت‌های روز مدرسه است."
+    },
+    {
+      "text": "Senior retreat",
+      "of": "e6865fde",
+      "at": [
+        "charlotte-catholic:retreats.cells[2].title"
+      ],
+      "t": "اردوی روحانی سال آخر"
+    },
+    {
+      "text": "In spring 2027. Seniors leave from school and come back “in the evening”. The school calls it “a time for reflection, community, and spiritual growth before graduation.”",
+      "of": "103d0b56",
+      "at": [
+        "charlotte-catholic:retreats.cells[2].text"
+      ],
+      "t": "در بهار 2027. دانش‌آموزان سال آخر از مدرسه راه می‌افتند و «هنگام عصر» بازمی‌گردند. مدرسه آن را «زمانی برای تأمل، اجتماع و رشد روحانی پیش از فارغ‌التحصیلی» می‌نامد."
+    },
+    {
+      "text": "Getting there",
+      "of": "4e8b47dd",
+      "at": [
+        "charlotte-catholic:retreats.cells[3].title"
+      ],
+      "t": "رفت‌وآمد"
+    },
+    {
+      "text": "The school provides transportation to and from the camp, and students may not drive themselves.",
+      "of": "6d20ff11",
+      "at": [
+        "charlotte-catholic:retreats.cells[3].text"
+      ],
+      "t": "مدرسه رفت‌وآمد به اردوگاه و بازگشت از آن را فراهم می‌کند، و دانش‌آموزان اجازه ندارند خودشان رانندگی کنند."
+    },
+    {
+      "text": "Missing a retreat counts.",
+      "of": "cb992dd1",
+      "at": [
+        "charlotte-catholic:retreats.note.strong"
+      ],
+      "t": "غیبت در اردوی روحانی بی‌پیامد نیست."
+    },
+    {
+      "text": "An absence on a retreat day is unexcused, except for a documented medical excuse or a serious family emergency. Juniors and seniors who miss it lose their exam exemptions.",
+      "of": "46d71f3d",
+      "at": [
+        "charlotte-catholic:retreats.note.text"
+      ],
+      "t": "غیبت در روز اردوی روحانی غیبت غیرموجه است، مگر با عذر پزشکی مستند یا یک وضعیت اضطراری جدی خانوادگی. دانش‌آموزان سال سوم و سال آخر که در آن غایب باشند، معافیت‌های امتحانی خود را از دست می‌دهند."
+    },
+    {
+      "text": "College visits are not approved on retreat days.",
+      "of": "da2fbf1d",
+      "at": [
+        "charlotte-catholic:retreats.note.muted"
+      ],
+      "t": "در روزهای اردوی روحانی، بازدید از دانشگاه‌ها تأیید نمی‌شود."
+    },
+    {
+      "text": "Student Peer Ministers help run Campus Ministry, and nine faith clubs are listed for 2026–27. A four-year honors program adds faith formation.",
+      "of": "7f683111",
+      "at": [
+        "charlotte-catholic:groups.headline"
+      ],
+      "t": "دانش‌آموزانی در نقش Peer Ministers (خادمان همتا) در ادارهٔ Campus Ministry کمک می‌کنند، و نُه باشگاه ایمانی برای 2026–27 فهرست شده‌اند. یک برنامهٔ افتخاری چهارساله نیز پرورش ایمانی را می‌افزاید."
+    },
+    {
+      "text": "Peer Ministers",
+      "of": "66ea5181",
+      "at": [
+        "charlotte-catholic:groups.entries[0].title"
+      ],
+      "t": "Peer Ministers"
+    },
+    {
+      "text": "The Campus Ministry Team is the chaplain, the Campus Ministry staff, faculty and “student Peer Ministers who help coordinate opportunities for the school community to practice and explore their faith.”",
+      "of": "9c06dcb5",
+      "at": [
+        "charlotte-catholic:groups.entries[0].text"
+      ],
+      "t": "تیم Campus Ministry شامل کشیش مدرسه، کارکنان Campus Ministry، معلمان و «دانش‌آموزانی در نقش Peer Ministers که در هماهنگ کردن فرصت‌هایی کمک می‌کنند تا جامعهٔ مدرسه ایمان خود را به جا آورد و بکاود» است."
+    },
+    {
+      "text": "Prayer clubs",
+      "of": "819cfa5b",
+      "at": [
+        "charlotte-catholic:groups.entries[1].title"
+      ],
+      "t": "باشگاه‌های دعا"
+    },
+    {
+      "text": "The Rosary Club aims “to foster a deeper understanding and appreciation of the peaceful grace provided through the prayer of the Holy Rosary.”",
+      "of": "4dff57e8",
+      "at": [
+        "charlotte-catholic:groups.entries[1].text"
+      ],
+      "t": "هدف Rosary Club این است: «پرورش درک و قدردانی ژرف‌تر از آرامش پرفیضی که دعای تسبیح مقدس (Holy Rosary) فراهم می‌آورد»."
+    },
+    {
+      "text": "Daughters of Mary and Sons of St. Joseph both meet in the Chapel.",
+      "of": "c74d7456",
+      "at": [
+        "charlotte-catholic:groups.entries[1].muted"
+      ],
+      "t": "Daughters of Mary و Sons of St. Joseph هر دو در کلیسای کوچک مدرسه (Chapel) تشکیل می‌شوند."
+    },
+    {
+      "text": "Faith and ideas",
+      "of": "c9737e7a",
+      "at": [
+        "charlotte-catholic:groups.entries[2].title"
+      ],
+      "t": "ایمان و اندیشه"
+    },
+    {
+      "text": "The Apologetics Club takes on “the difficult topics of Catholicism”. Beacon of Truth looks at current events “through the lens of our Catholic faith”.",
+      "of": "539fe8ce",
+      "at": [
+        "charlotte-catholic:groups.entries[2].text"
+      ],
+      "t": "Apologetics Club به «موضوعات دشوار کاتولیسیسم» می‌پردازد. Beacon of Truth رویدادهای روز را «از دریچهٔ ایمان کاتولیک ما» بررسی می‌کند."
+    },
+    {
+      "text": "Voices for Life",
+      "of": "7eb38dd9",
+      "at": [
+        "charlotte-catholic:groups.entries[3].title"
+      ],
+      "t": "Voices for Life"
+    },
+    {
+      "text": "Educates students “on beginning and end of life issues” and works “to advocate for the voiceless through prayer, service projects, and guest speakers.”",
+      "of": "1c4b3900",
+      "at": [
+        "charlotte-catholic:groups.entries[3].text"
+      ],
+      "t": "دانش‌آموزان را «دربارهٔ مسائل آغاز و پایان زندگی» آگاه می‌کند و می‌کوشد «از راه دعا، پروژه‌های خدماتی و سخنرانان مهمان، از بی‌صدایان دفاع کند»."
+    },
+    {
+      "text": "Fellowship of Christian Athletes",
+      "of": "75fe66a6",
+      "at": [
+        "charlotte-catholic:groups.entries[4].title"
+      ],
+      "t": "Fellowship of Christian Athletes"
+    },
+    {
+      "text": "Helps athletes “to know and grow in Christ and lead others to do the same through volunteering and evangelization.”",
+      "of": "8703dd93",
+      "at": [
+        "charlotte-catholic:groups.entries[4].text"
+      ],
+      "t": "به ورزشکاران کمک می‌کند «مسیح را بشناسند و در او رشد کنند و دیگران را از راه داوطلبی و بشارت به همین راه هدایت کنند»."
+    },
+    {
+      "text": "A four-year honors pathway “focused on faith, great books, beauty, and holiness.” It began in 2025–26 with a 9th-grade class.",
+      "of": "03f1507a",
+      "at": [
+        "charlotte-catholic:groups.entries[5].text"
+      ],
+      "t": "مسیری افتخاری و چهارساله «با تمرکز بر ایمان، کتاب‌های بزرگ، زیبایی و قداست». این برنامه در 2025–26 با گروهی از پایهٔ 9 آغاز شد."
+    },
+    {
+      "text": "Students complete an additional application.",
+      "of": "c2f65ec4",
+      "at": [
+        "charlotte-catholic:groups.entries[5].muted"
+      ],
+      "t": "دانش‌آموزان یک درخواست جداگانه هم پر می‌کنند."
+    },
+    {
+      "text": "Nine faith clubs.",
+      "of": "2bb56fda",
+      "at": [
+        "charlotte-catholic:groups.note.strong"
+      ],
+      "t": "نُه باشگاه ایمانی."
+    },
+    {
+      "text": "The other two are Roamin' Catholic and The Soul Servants of Uplifting Lives, which publish no description. Every club “must be within the teachings of the Catholic Church.”",
+      "of": "0631fd60",
+      "at": [
+        "charlotte-catholic:groups.note.text"
+      ],
+      "t": "دو باشگاه دیگر Roamin' Catholic و The Soul Servants of Uplifting Lives هستند که هیچ توضیحی منتشر نمی‌کنند. هر باشگاه «باید در چارچوب تعالیم کلیسای کاتولیک باشد»."
+    },
+    {
+      "text": "Charlotte Catholic is one of the Catholic schools of the Diocese of Charlotte, in the Mecklenburg Area Catholic Schools (MACS) system. MACS handles admissions.",
+      "of": "7c4addd8",
+      "at": [
+        "charlotte-catholic:church.headline"
+      ],
+      "t": "Charlotte Catholic یکی از مدارس کاتولیک Diocese of Charlotte (اسقف‌نشین Charlotte) و عضو سامانهٔ Mecklenburg Area Catholic Schools (MACS) است. پذیرش را MACS انجام می‌دهد."
+    },
+    {
+      "text": "“These endowments directly aid Charlotte Catholic High School and our other 18 schools in the Diocese.”",
+      "of": "ffad6bd5",
+      "at": [
+        "charlotte-catholic:church.relationship"
+      ],
+      "t": "«این موقوفه‌ها مستقیماً به Charlotte Catholic High School و 18 مدرسهٔ دیگر ما در اسقف‌نشین کمک می‌کنند»."
+    },
+    {
+      "text": "Admissions",
+      "of": "552e60cf",
+      "at": [
+        "charlotte-catholic:church.rows[0].label"
+      ],
+      "t": "پذیرش"
+    },
+    {
+      "text": "“Admissions for Charlotte Catholic High School are handled by the Mecklenburg Area Catholic Schools (MACS) Office.”",
+      "of": "7f110275",
+      "at": [
+        "charlotte-catholic:church.rows[0].detail"
+      ],
+      "t": "«پذیرش Charlotte Catholic High School را دفتر Mecklenburg Area Catholic Schools (MACS) انجام می‌دهد»."
+    },
+    {
+      "text": "MACS",
+      "of": "8b3621c1",
+      "at": [
+        "charlotte-catholic:church.rows[1].label"
+      ],
+      "t": "MACS"
+    },
+    {
+      "text": "In 1992, the Charlotte area Catholic schools joined into one system, MACS. Each school family pays a yearly MACS capital fee, first set that year.",
+      "of": "9a750474",
+      "at": [
+        "charlotte-catholic:church.rows[1].detail"
+      ],
+      "t": "در 1992، مدارس کاتولیک منطقهٔ Charlotte در یک سامانهٔ واحد به نام MACS به هم پیوستند. هر خانوادهٔ مدرسه هر سال یک هزینهٔ سرمایه‌ای MACS می‌پردازد که نخستین بار در همان سال تعیین شد."
+    },
+    {
+      "text": "Catholic parishioners",
+      "of": "b8c57c55",
+      "at": [
+        "charlotte-catholic:church.rows[2].label"
+      ],
+      "t": "اعضای کاتولیک کلیساهای محلی"
+    },
+    {
+      "text": "The MACS Parish Subsidy Program “provides assistance to qualified participating Catholic parishioners with children attending MACS.”",
+      "of": "90a484cc",
+      "at": [
+        "charlotte-catholic:church.rows[2].detail"
+      ],
+      "t": "Parish Subsidy Program در MACS «به اعضای کاتولیک واجد شرایط و مشارکت‌کنندهٔ کلیساهای محلی که فرزندانشان در MACS تحصیل می‌کنند کمک می‌کند»."
+    },
+    {
+      "text": "Advisory Council",
+      "of": "f598dcc1",
+      "at": [
+        "charlotte-catholic:church.rows[3].label"
+      ],
+      "t": "شورای مشورتی"
+    },
+    {
+      "text": "The principal appointed the council “with approval from the CSO”, the Catholic Schools Office. Its members include a CSO representative and the chaplain.",
+      "of": "ca057bd1",
+      "at": [
+        "charlotte-catholic:church.rows[3].detail"
+      ],
+      "t": "مدیر مدرسه این شورا را «با تأیید CSO»، یعنی Catholic Schools Office (دفتر مدارس کاتولیک)، منصوب کرد. اعضای آن شامل نمایندهٔ CSO و کشیش مدرسه هستند."
+    },
+    {
+      "text": "Raising a concern",
+      "of": "fc033343",
+      "at": [
+        "charlotte-catholic:church.rows[4].label"
+      ],
+      "t": "طرح یک نگرانی"
+    },
+    {
+      "text": "The diocese’s guidelines set the steps: a teacher, then the principal, then the president, then the Superintendent of Schools, the Chancellor of the Diocese and, last, the Bishop.",
+      "of": "a48b5ba1",
+      "at": [
+        "charlotte-catholic:church.rows[4].detail"
+      ],
+      "t": "رهنمودهای اسقف‌نشین مراحل را تعیین می‌کنند: معلم، سپس مدیر مدرسه، سپس رئیس مدرسه، سپس سرپرست مدارس (Superintendent of Schools)، دبیر اسقف‌نشین (Chancellor) و در پایان، اسقف."
+    },
+    {
+      "text": "Endowments",
+      "of": "2d320b2d",
+      "at": [
+        "charlotte-catholic:church.rows[5].label"
+      ],
+      "t": "موقوفه‌ها"
+    },
+    {
+      "text": "Investment professionals at the Diocese of Charlotte Foundation manage the school’s endowment funds.",
+      "of": "59089dc7",
+      "at": [
+        "charlotte-catholic:church.rows[5].detail"
+      ],
+      "t": "کارشناسان سرمایه‌گذاری در Diocese of Charlotte Foundation صندوق‌های موقوفهٔ مدرسه را مدیریت می‌کنند."
+    },
+    {
+      "text": "A diocese, not one parish.",
+      "of": "1642a090",
+      "at": [
+        "charlotte-catholic:church.note.strong"
+      ],
+      "t": "یک اسقف‌نشین، نه یک کلیسای محلی."
+    },
+    {
+      "text": "The school’s pages tie it to the Diocese of Charlotte and to MACS. They name no single sponsoring parish.",
+      "of": "81d38663",
+      "at": [
+        "charlotte-catholic:church.note.text"
+      ],
+      "t": "صفحه‌های مدرسه آن را به Diocese of Charlotte و MACS پیوند می‌دهند. این صفحه‌ها هیچ کلیسای محلیِ حامیِ واحدی را نام نمی‌برند."
+    },
+    {
+      "text": "Students of other faiths",
+      "of": "c07a5095",
+      "at": [
+        "charlotte-catholic:families.groups[0].rows[0].label"
+      ],
+      "t": "دانش‌آموزان پیرو ادیان دیگر"
+    },
+    {
+      "text": "The handbook says “not all our students are Catholic”.",
+      "of": "9727baba",
+      "at": [
+        "charlotte-catholic:families.groups[0].rows[0].detail"
+      ],
+      "t": "کتابچهٔ راهنما می‌گوید «همهٔ دانش‌آموزان ما کاتولیک نیستند»."
+    },
+    {
+      "text": "A family’s faith",
+      "of": "bc216110",
+      "at": [
+        "charlotte-catholic:families.groups[0].rows[1].label"
+      ],
+      "t": "ایمان خانواده"
+    },
+    {
+      "text": "The school’s public pages do not say whether a family must be Catholic to apply.",
+      "of": "614af5c2",
+      "at": [
+        "charlotte-catholic:families.groups[0].rows[1].detail"
+      ],
+      "t": "صفحه‌های عمومی مدرسه نمی‌گویند که آیا خانواده برای درخواست باید کاتولیک باشد."
+    },
+    {
+      "text": "Pastor’s letter or parish proof",
+      "of": "38730d24",
+      "at": [
+        "charlotte-catholic:families.groups[0].rows[2].label"
+      ],
+      "t": "نامهٔ کشیش یا مدرک عضویت در کلیسای محلی"
+    },
+    {
+      "text": "The public pages do not say whether admission asks for a pastor’s letter or proof of parish membership.",
+      "of": "8917a530",
+      "at": [
+        "charlotte-catholic:families.groups[0].rows[2].detail"
+      ],
+      "t": "صفحه‌های عمومی نمی‌گویند که آیا پذیرش به نامهٔ کشیش یا مدرک عضویت در کلیسای محلی نیاز دارد."
+    },
+    {
+      "text": "Family Covenant Agreement",
+      "of": "abf903c7",
+      "at": [
+        "charlotte-catholic:families.groups[0].rows[3].label"
+      ],
+      "t": "Family Covenant Agreement"
+    },
+    {
+      "text": "The handbook names a Catholic School Family Covenant Agreement. Parents acknowledge the school’s communication policy “annually through the enrollment agreement.”",
+      "of": "2e016087",
+      "at": [
+        "charlotte-catholic:families.groups[0].rows[3].detail"
+      ],
+      "t": "کتابچهٔ راهنما از Catholic School Family Covenant Agreement (توافق‌نامهٔ عهد خانواده با مدرسهٔ کاتولیک) نام می‌برد. والدین سیاست ارتباطی مدرسه را «هر سال از راه قرارداد ثبت‌نام» تأیید می‌کنند."
+    },
+    {
+      "text": "What the agreement says",
+      "of": "2d17a988",
+      "at": [
+        "charlotte-catholic:families.groups[0].rows[4].label"
+      ],
+      "t": "مفاد توافق‌نامه"
+    },
+    {
+      "text": "The agreement itself is not posted on the school’s public pages.",
+      "of": "2b53ad68",
+      "at": [
+        "charlotte-catholic:families.groups[0].rows[4].detail"
+      ],
+      "t": "خودِ توافق‌نامه در صفحه‌های عمومی مدرسه منتشر نشده است."
+    },
+    {
+      "text": "Once you enroll",
+      "of": "f37bf47d",
+      "at": [
+        "charlotte-catholic:families.groups[1].name",
+        "covenant-day:families.groups[1].name",
+        "carmel-christian:families.groups[1].name"
+      ],
+      "t": "پس از ثبت‌نام"
+    },
+    {
+      "text": "Mass",
+      "of": "465862f1",
+      "at": [
+        "charlotte-catholic:families.groups[1].rows[0].label"
+      ],
+      "t": "مراسم عشای ربانی"
+    },
+    {
+      "text": "All students attend school Mass. Juniors and seniors who miss more than two in a semester lose their exam exemptions.",
+      "of": "713866a6",
+      "at": [
+        "charlotte-catholic:families.groups[1].rows[0].detail"
+      ],
+      "t": "همهٔ دانش‌آموزان در مراسم عشای ربانی مدرسه شرکت می‌کنند. دانش‌آموزان سال سوم و سال آخر که در یک نیم‌سال بیش از دو مراسم را از دست بدهند، معافیت‌های امتحانی خود را از دست می‌دهند."
+    },
+    {
+      "text": "Theology",
+      "of": "e179f604",
+      "at": [
+        "charlotte-catholic:families.groups[1].rows[1].label"
+      ],
+      "t": "الهیات"
+    },
+    {
+      "text": "A theology course every semester, 4.0 credits in all.",
+      "of": "baf234cd",
+      "at": [
+        "charlotte-catholic:families.groups[1].rows[1].detail"
+      ],
+      "t": "هر نیم‌سال یک درس الهیات، در مجموع 4.0 واحد."
+    },
+    {
+      "text": "One a year for every grade, “mandatory and part of the CCHS curriculum.”",
+      "of": "26a3fa2a",
+      "at": [
+        "charlotte-catholic:families.groups[1].rows[2].detail"
+      ],
+      "t": "هر سال یک اردو برای هر پایه، «الزامی و بخشی از برنامهٔ درسی CCHS»."
+    },
+    {
+      "text": "Service",
+      "of": "b643c704",
+      "at": [
+        "charlotte-catholic:families.groups[1].rows[3].label"
+      ],
+      "t": "خدمت"
+    },
+    {
+      "text": "“Service hours are a requirement of all students, Catholic or non-Catholic, to graduate from CCHS.”",
+      "of": "c1be90f8",
+      "at": [
+        "charlotte-catholic:families.groups[1].rows[3].detail"
+      ],
+      "t": "«ساعت‌های خدمت شرط فارغ‌التحصیلی از CCHS برای همهٔ دانش‌آموزان، کاتولیک یا غیرکاتولیک، است»."
+    },
+    {
+      "text": "Spiritual life",
+      "of": "3a5bea2c",
+      "at": [
+        "charlotte-catholic:families.groups[1].rows[4].label"
+      ],
+      "t": "زندگی روحانی"
+    },
+    {
+      "text": "Among a student’s responsibilities, the handbook lists: “Participate in activities relating to his/her own spiritual development and to the spirit of the school, including mass and retreats.”",
+      "of": "2484f52f",
+      "at": [
+        "charlotte-catholic:families.groups[1].rows[4].detail"
+      ],
+      "t": "کتابچهٔ راهنما در میان مسئولیت‌های دانش‌آموز این را آورده است: «شرکت در فعالیت‌های مربوط به رشد روحانی خود و به روح مدرسه، از جمله مراسم عشای ربانی و اردوهای روحانی»."
+    },
+    {
+      "text": "Theology for non-Catholics",
+      "of": "c7b9ad79",
+      "at": [
+        "charlotte-catholic:families.groups[1].rows[5].label"
+      ],
+      "t": "الهیات برای غیرکاتولیک‌ها"
+    },
+    {
+      "text": "The public pages do not say whether a non-Catholic student takes the same theology courses.",
+      "of": "c8f55d9c",
+      "at": [
+        "charlotte-catholic:families.groups[1].rows[5].detail"
+      ],
+      "t": "صفحه‌های عمومی نمی‌گویند که آیا دانش‌آموز غیرکاتولیک همان درس‌های الهیات را می‌گذراند."
+    },
+    {
+      "text": "Joining after 9th grade",
+      "of": "06b15871",
+      "at": [
+        "charlotte-catholic:families.groups[1].rows[6].label"
+      ],
+      "t": "پیوستن پس از پایهٔ 9"
+    },
+    {
+      "text": "The public pages do not say which theology courses a student who joins in 10th–12th grade must take.",
+      "of": "ecb9f308",
+      "at": [
+        "charlotte-catholic:families.groups[1].rows[6].detail"
+      ],
+      "t": "صفحه‌های عمومی نمی‌گویند دانش‌آموزی که در پایه‌های 10–12 به مدرسه می‌پیوندد، کدام درس‌های الهیات را باید بگذراند."
+    },
+    {
+      "text": "For parents",
+      "of": "10e32e59",
+      "at": [
+        "charlotte-catholic:families.groups[2].name"
+      ],
+      "t": "برای والدین"
+    },
+    {
+      "text": "Speaking about the school",
+      "of": "a4cf965f",
+      "at": [
+        "charlotte-catholic:families.groups[2].rows[0].label"
+      ],
+      "t": "سخن گفتن دربارهٔ مدرسه"
+    },
+    {
+      "text": "Under the handbook’s communication policy, families “will not disparage the Church, the school, its staff, students, or families in any public forum, including social media.”",
+      "of": "6787d701",
+      "at": [
+        "charlotte-catholic:families.groups[2].rows[0].detail"
+      ],
+      "t": "طبق سیاست ارتباطی کتابچهٔ راهنما، خانواده‌ها «در هیچ فضای عمومی، از جمله شبکه‌های اجتماعی، از کلیسا، مدرسه، کارکنان، دانش‌آموزان یا خانواده‌های آن بدگویی نخواهند کرد»."
+    },
+    {
+      "text": "Volunteering",
+      "of": "f328206f",
+      "at": [
+        "charlotte-catholic:families.groups[2].rows[1].label"
+      ],
+      "t": "داوطلبی"
+    },
+    {
+      "text": "The school follows the Diocese of Charlotte’s volunteer policies. “All volunteers must register for a CMG Connect account and complete Safe Environment training.”",
+      "of": "98991d07",
+      "at": [
+        "charlotte-catholic:families.groups[2].rows[1].detail"
+      ],
+      "t": "مدرسه از سیاست‌های داوطلبی Diocese of Charlotte پیروی می‌کند. «همهٔ داوطلبان باید در CMG Connect حساب کاربری بسازند و آموزش Safe Environment را بگذرانند»."
+    },
+    {
+      "text": "For staff",
+      "of": "7abf615e",
+      "at": [
+        "charlotte-catholic:families.groups[3].name",
+        "carmel-christian:families.groups[2].name"
+      ],
+      "t": "برای کارکنان"
+    },
+    {
+      "text": "Teachers and staff",
+      "of": "0f813aa9",
+      "at": [
+        "charlotte-catholic:families.groups[3].rows[0].label",
+        "carmel-christian:families.groups[2].rows[0].label"
+      ],
+      "t": "معلمان و کارکنان"
+    },
+    {
+      "text": "The employment page describes “an immersive, accessible and authentically Catholic environment”. It does not state a faith requirement for staff.",
+      "of": "479bbe19",
+      "at": [
+        "charlotte-catholic:families.groups[3].rows[0].detail"
+      ],
+      "t": "صفحهٔ استخدام از «محیطی همه‌جانبه، در دسترس و به‌راستی کاتولیک» سخن می‌گوید. این صفحه هیچ شرط ایمانی برای کارکنان اعلام نمی‌کند."
+    },
+    {
+      "text": "Every student serves 70 hours to graduate, with parish service each year. Campus Ministry also runs a Christmas drive with Catholic Charities and plans two mission trips in 2027.",
+      "of": "90f6c6b3",
+      "at": [
+        "charlotte-catholic:service.headline"
+      ],
+      "t": "هر دانش‌آموز برای فارغ‌التحصیلی 70 ساعت خدمت می‌کند و هر سال در کلیسای محلی خدمت دارد. Campus Ministry همچنین یک کارزار جمع‌آوری کمک کریسمس با Catholic Charities برگزار می‌کند و دو سفر بشارتی برای 2027 برنامه‌ریزی کرده است."
+    },
+    {
+      "text": "Service hours",
+      "of": "670d0fe3",
+      "at": [
+        "charlotte-catholic:service.entries[0].title"
+      ],
+      "t": "ساعت‌های خدمت"
+    },
+    {
+      "text": "Freshmen submit 10 hours, and sophomores, juniors and seniors 20 hours each year: 70 in all. At least 5 hours each year are parish service.",
+      "of": "17b86307",
+      "at": [
+        "charlotte-catholic:service.entries[0].text"
+      ],
+      "t": "سال‌اولی‌ها 10 ساعت و سال دومی‌ها، سال سومی‌ها و سال آخری‌ها هر سال 20 ساعت ارائه می‌دهند: در مجموع 70 ساعت. دست‌کم 5 ساعت در هر سال خدمت در کلیسای محلی است."
+    },
+    {
+      "text": "Two school pages set the yearly deadline at March 1; the 2026–27 handbook says April 1. Campus Ministry helps students find service, “including parish hours for students that do not have a home parish.”",
+      "of": "154d8211",
+      "at": [
+        "charlotte-catholic:service.entries[0].muted"
+      ],
+      "t": "دو صفحهٔ مدرسه مهلت سالانه را 1 مارس تعیین می‌کنند؛ کتابچهٔ راهنمای 2026–27 می‌گوید 1 آوریل. Campus Ministry به دانش‌آموزان در یافتن خدمت کمک می‌کند، «از جمله ساعت‌های خدمت در کلیسای محلی برای دانش‌آموزانی که کلیسای محلیِ خود را ندارند»."
+    },
+    {
+      "text": "Christmas with Catholic Charities",
+      "of": "cc3fa5f4",
+      "at": [
+        "charlotte-catholic:service.entries[1].title"
+      ],
+      "t": "کریسمس با Catholic Charities"
+    },
+    {
+      "text": "“For over 40 years, Charlotte Catholic has partnered with Catholic Charities to help families in need during the Christmas season!”",
+      "of": "bc501deb",
+      "at": [
+        "charlotte-catholic:service.entries[1].text"
+      ],
+      "t": "«بیش از 40 سال است که Charlotte Catholic با Catholic Charities همکاری می‌کند تا در فصل کریسمس به خانواده‌های نیازمند کمک کند!»"
+    },
+    {
+      "text": "Families send new toys and gifts for refugee children.",
+      "of": "804a7d09",
+      "at": [
+        "charlotte-catholic:service.entries[1].muted"
+      ],
+      "t": "خانواده‌ها اسباب‌بازی‌ها و هدیه‌های نو برای کودکان پناهنده می‌فرستند."
+    },
+    {
+      "text": "Parishes and community partners",
+      "of": "bf8e1903",
+      "at": [
+        "charlotte-catholic:service.entries[2].title"
+      ],
+      "t": "کلیساهای محلی و شریکان اجتماعی"
+    },
+    {
+      "text": "Students can serve at seven parishes and with the Diocese of Charlotte. Community partners include GiGi’s Playhouse Charlotte, the Humane Society of Charlotte and the Missionaries of Charity.",
+      "of": "65c60dc7",
+      "at": [
+        "charlotte-catholic:service.entries[2].text"
+      ],
+      "t": "دانش‌آموزان می‌توانند در هفت کلیسای محلی و با Diocese of Charlotte خدمت کنند. شریکان اجتماعی شامل GiGi’s Playhouse Charlotte، Humane Society of Charlotte و Missionaries of Charity هستند."
+    },
+    {
+      "text": "Quarterly service weeks",
+      "of": "01b7a246",
+      "at": [
+        "charlotte-catholic:service.entries[3].title"
+      ],
+      "t": "هفته‌های خدمت سه‌ماهه"
+    },
+    {
+      "text": "“Each quarter, we will dedicate a week of giving to various organizations.” Clubs help lead them.",
+      "of": "073bacc6",
+      "at": [
+        "charlotte-catholic:service.entries[3].text"
+      ],
+      "t": "«هر سه ماه یک بار، یک هفته را به بخشش برای سازمان‌های گوناگون اختصاص خواهیم داد». باشگاه‌ها در رهبری این هفته‌ها کمک می‌کنند."
+    },
+    {
+      "text": "Dominican Republic mission trip",
+      "of": "6b9b6b86",
+      "at": [
+        "charlotte-catholic:service.entries[4].title"
+      ],
+      "t": "سفر بشارتی جمهوری دومینیکن"
+    },
+    {
+      "text": "Planned for spring 2027 at Hogar Immanuel, a Mustard Seed Communities home near Puerto Plata. It “provides a loving home and individualized care for children and young adults with disabilities.”",
+      "of": "4124f1dd",
+      "at": [
+        "charlotte-catholic:service.entries[4].text"
+      ],
+      "t": "برای بهار 2027 در Hogar Immanuel، خانه‌ای از Mustard Seed Communities نزدیک Puerto Plata، برنامه‌ریزی شده است. این خانه «برای کودکان و جوانان دارای معلولیت، خانه‌ای پرمهر و مراقبتی فردی فراهم می‌کند»."
+    },
+    {
+      "text": "The chaplain, the campus minister and one more adult go with the team. Priority goes to upperclassmen. Students do not have to fundraise, and financial help is available.",
+      "of": "7456a4fa",
+      "at": [
+        "charlotte-catholic:service.entries[4].muted"
+      ],
+      "t": "کشیش مدرسه، مسئول Campus Ministry و یک بزرگسال دیگر تیم را همراهی می‌کنند. اولویت با دانش‌آموزان سال‌های بالاتر است. دانش‌آموزان لازم نیست پول جمع‌آوری کنند، و کمک مالی در دسترس است."
+    },
+    {
+      "text": "Kentucky mission trip",
+      "of": "347782dc",
+      "at": [
+        "charlotte-catholic:service.entries[5].title"
+      ],
+      "t": "سفر بشارتی کنتاکی"
+    },
+    {
+      "text": "A domestic mission trip to Kentucky is planned for summer 2027, with Glenmary Missions.",
+      "of": "cef585f1",
+      "at": [
+        "charlotte-catholic:service.entries[5].text"
+      ],
+      "t": "یک سفر بشارتی داخلی به کنتاکی برای تابستان 2027، با Glenmary Missions، برنامه‌ریزی شده است."
+    },
+    {
+      "text": "Service as identity.",
+      "of": "d2441070",
+      "at": [
+        "charlotte-catholic:service.note.strong"
+      ],
+      "t": "خدمت به‌عنوان هویت."
+    },
+    {
+      "text": "“Service is at the very core of our identity as Catholics, which is why we make it a priority here at Charlotte Catholic.”",
+      "of": "c4d79e1c",
+      "at": [
+        "charlotte-catholic:service.note.text"
+      ],
+      "t": "«خدمت در کانون هویت ما به‌عنوان کاتولیک است، و به همین دلیل در Charlotte Catholic آن را در اولویت قرار می‌دهیم»."
+    },
+    {
+      "text": "The chaplain and the Campus Ministry staff lead spiritual life, with the Theology and Philosophy departments. Each person here has an email on the school’s pages.",
+      "of": "4191351b",
+      "at": [
+        "charlotte-catholic:staff.headline"
+      ],
+      "t": "کشیش مدرسه و کارکنان Campus Ministry، همراه با گروه‌های آموزشی الهیات و فلسفه، زندگی روحانی را رهبری می‌کنند. هر یک از افرادی که اینجا آمده‌اند، ایمیلی در صفحه‌های مدرسه دارد."
+    },
+    {
+      "text": "Chaplain",
+      "of": "f2f2607f",
+      "at": [
+        "charlotte-catholic:staff.people[0].role"
+      ],
+      "t": "کشیش مدرسه (chaplain)"
+    },
+    {
+      "text": "Coordinator of Campus Ministry",
+      "of": "43b67818",
+      "at": [
+        "charlotte-catholic:staff.people[1].role"
+      ],
+      "t": "هماهنگ‌کنندهٔ Campus Ministry"
+    },
+    {
+      "text": "Assistant to Coordinator of Campus Ministry",
+      "of": "9af272dd",
+      "at": [
+        "charlotte-catholic:staff.people[2].role"
+      ],
+      "t": "دستیار هماهنگ‌کنندهٔ Campus Ministry"
+    },
+    {
+      "text": "Theology Department Head",
+      "of": "2920d538",
+      "at": [
+        "charlotte-catholic:staff.people[3].role"
+      ],
+      "t": "سرپرست گروه الهیات"
+    },
+    {
+      "text": "Theology teacher",
+      "of": "df51a13a",
+      "at": [
+        "charlotte-catholic:staff.people[4].role",
+        "charlotte-catholic:staff.people[5].role",
+        "charlotte-catholic:staff.people[6].role",
+        "charlotte-catholic:staff.people[7].role",
+        "charlotte-catholic:staff.people[8].role",
+        "charlotte-catholic:staff.people[9].role",
+        "charlotte-catholic:staff.people[10].role",
+        "charlotte-catholic:staff.people[12].role",
+        "charlotte-catholic:staff.people[13].role"
+      ],
+      "t": "معلم الهیات"
+    },
+    {
+      "text": "Theology teacher, and a seminarian for the Diocese of Charlotte",
+      "of": "75c80bce",
+      "at": [
+        "charlotte-catholic:staff.people[11].role"
+      ],
+      "t": "معلم الهیات، و دانشجوی کشیشی (seminarian) برای Diocese of Charlotte"
+    },
+    {
+      "text": "Philosophy Department Head; St. Augustine Scholars Program",
+      "of": "9e759ed4",
+      "at": [
+        "charlotte-catholic:staff.people[14].role"
+      ],
+      "t": "سرپرست گروه فلسفه؛ St. Augustine Scholars Program"
+    },
+    {
+      "text": "Philosophy teacher; teaches the St. Augustine Scholars Sacred Scripture seminar",
+      "of": "58716b00",
+      "at": [
+        "charlotte-catholic:staff.people[15].role"
+      ],
+      "t": "معلم فلسفه؛ مدرس سمینار Sacred Scripture در St. Augustine Scholars Program"
+    },
+    {
+      "text": "Questions of faith:",
+      "of": "dc4c6c67",
+      "at": [
+        "charlotte-catholic:staff.note.strong"
+      ],
+      "t": "پرسش‌های ایمانی:"
+    },
+    {
+      "text": "the handbook names the chaplain as the contact for spiritual and religious matters.",
+      "of": "c0bb432e",
+      "at": [
+        "charlotte-catholic:staff.note.muted"
+      ],
+      "t": "کتابچهٔ راهنما کشیش مدرسه را مرجع تماس برای امور روحانی و دینی معرفی می‌کند."
+    },
+    {
+      "text": "Parents can pray at Friday Adoration, chaperone the senior retreat, help Campus Ministry, and come to Masses for moms, dads and seniors’ families.",
+      "of": "a083cde7",
+      "at": [
+        "charlotte-catholic:parents.headline"
+      ],
+      "t": "والدین می‌توانند در نیایش جمعه در حضور نان مقدس دعا کنند، همراه و سرپرست اردوی روحانی سال آخر باشند، به Campus Ministry کمک کنند، و در مراسم عشای ربانی ویژهٔ مادران، پدران و خانواده‌های دانش‌آموزان سال آخر شرکت کنند."
+    },
+    {
+      "text": "Friday Adoration",
+      "of": "702b1d73",
+      "at": [
+        "charlotte-catholic:parents.entries[0].title"
+      ],
+      "t": "نیایش جمعه در حضور نان مقدس"
+    },
+    {
+      "text": "“We need a minimum of two parents per 45 minute time slot to be present with our Lord to sit, pray, and reflect.” Adoration runs 8:00 a.m. to 2:30 p.m.",
+      "of": "5e4566a3",
+      "at": [
+        "charlotte-catholic:parents.entries[0].text"
+      ],
+      "t": "«برای هر بازهٔ زمانی 45 دقیقه‌ای دست‌کم به دو نفر از والدین نیاز داریم تا در حضور خداوندمان بنشینند، دعا کنند و تأمل کنند». نیایش در حضور نان مقدس از 8:00 صبح تا 2:30 بعدازظهر برگزار می‌شود."
+    },
+    {
+      "text": "Senior retreat chaperones",
+      "of": "1450fd4a",
+      "at": [
+        "charlotte-catholic:parents.entries[1].title"
+      ],
+      "t": "همراهان اردوی روحانی سال آخر"
+    },
+    {
+      "text": "Campus Ministry asks parents to chaperone the senior retreat at Camp Thunderbird.",
+      "of": "ee391f5b",
+      "at": [
+        "charlotte-catholic:parents.entries[1].text"
+      ],
+      "t": "Campus Ministry از والدین می‌خواهد همراه و سرپرست اردوی روحانی سال آخر در Camp Thunderbird باشند."
+    },
+    {
+      "text": "Campus Ministry volunteers",
+      "of": "43a7bb84",
+      "at": [
+        "charlotte-catholic:parents.entries[2].title"
+      ],
+      "t": "داوطلبان Campus Ministry"
+    },
+    {
+      "text": "Parents can help “with service, retreats, and other opportunities to support the spiritual life of the students and faculty at CCHS.”",
+      "of": "3525937e",
+      "at": [
+        "charlotte-catholic:parents.entries[2].text"
+      ],
+      "t": "والدین می‌توانند «در خدمت، اردوهای روحانی و دیگر فرصت‌ها برای پشتیبانی از زندگی روحانی دانش‌آموزان و معلمان CCHS» کمک کنند."
+    },
+    {
+      "text": "Moms’ Mass",
+      "of": "53a3a498",
+      "at": [
+        "charlotte-catholic:parents.entries[3].title"
+      ],
+      "t": "مراسم عشای ربانی مادران"
+    },
+    {
+      "text": "All women in the school community are invited to an all-school Mass and fellowship on the Feast of Our Lady of Mercy. In 2026–27 it was on September 24.",
+      "of": "0dba7050",
+      "at": [
+        "charlotte-catholic:parents.entries[3].text"
+      ],
+      "t": "همهٔ زنان جامعهٔ مدرسه به یک مراسم عشای ربانی همهٔ مدرسه و گردهمایی مشارکت در عید بانوی رحمت (Feast of Our Lady of Mercy) دعوت می‌شوند. در 2026–27 این مراسم در 24 سپتامبر بود."
+    },
+    {
+      "text": "Dads Mass",
+      "of": "9f39e7c9",
+      "at": [
+        "charlotte-catholic:parents.entries[4].title"
+      ],
+      "t": "مراسم عشای ربانی پدران"
+    },
+    {
+      "text": "The PTO calendar lists a Dads Mass in March.",
+      "of": "850b6e8f",
+      "at": [
+        "charlotte-catholic:parents.entries[4].text"
+      ],
+      "t": "تقویم PTO (انجمن اولیا و مربیان) یک مراسم عشای ربانی پدران را در ماه مارس فهرست می‌کند."
+    },
+    {
+      "text": "Baccalaureate Mass",
+      "of": "c11144b0",
+      "at": [
+        "charlotte-catholic:parents.entries[5].title"
+      ],
+      "t": "مراسم عشای ربانی Baccalaureate"
+    },
+    {
+      "text": "The PTO hosts the end-of-year senior breakfast and the Baccalaureate Mass in May.",
+      "of": "06c1ec58",
+      "at": [
+        "charlotte-catholic:parents.entries[5].text"
+      ],
+      "t": "PTO صبحانهٔ پایان سال دانش‌آموزان سال آخر و مراسم عشای ربانی Baccalaureate (مراسم ویژهٔ فارغ‌التحصیلان) را در ماه مه برگزار می‌کند."
+    },
+    {
+      "text": "Homecoming Mass",
+      "of": "32ce4277",
+      "at": [
+        "charlotte-catholic:parents.entries[6].title"
+      ],
+      "t": "مراسم عشای ربانی Homecoming"
+    },
+    {
+      "text": "The calendar invited the school community to a Homecoming Mass with alumni in the CCHS Chapel in October 2026.",
+      "of": "b89b5428",
+      "at": [
+        "charlotte-catholic:parents.entries[6].text"
+      ],
+      "t": "تقویم، جامعهٔ مدرسه را به یک مراسم عشای ربانی Homecoming (بازگشت به خانه) همراه با دانش‌آموختگان، در کلیسای کوچک مدرسه (CCHS Chapel)، در اکتبر 2026 دعوت کرده بود."
+    },
+    {
+      "text": "Questions the school’s public pages leave open, to bring to a tour or an interview.",
+      "of": "0a5de2b7",
+      "at": [
+        "charlotte-catholic:ask.headline",
+        "covenant-day:ask.headline",
+        "carmel-christian:ask.headline"
+      ],
+      "t": "پرسش‌هایی که صفحه‌های عمومی مدرسه بی‌پاسخ می‌گذارند، برای همراه بردن به بازدید از مدرسه یا به مصاحبه."
+    },
+    {
+      "text": "Must a family be Catholic, or belong to a parish, to apply through MACS?",
+      "of": "4655c0a9",
+      "at": [
+        "charlotte-catholic:ask.questions[0]"
+      ],
+      "t": "آیا خانواده برای درخواست از طریق MACS باید کاتولیک یا عضو یک کلیسای محلی باشد؟"
+    },
+    {
+      "text": "Does a non-Catholic student take the same theology courses?",
+      "of": "f7bec249",
+      "at": [
+        "charlotte-catholic:ask.questions[1]"
+      ],
+      "t": "آیا دانش‌آموز غیرکاتولیک همان درس‌های الهیات را می‌گذراند؟"
+    },
+    {
+      "text": "What does a student who joins in 10th–12th grade take in theology?",
+      "of": "d42bbcee",
+      "at": [
+        "charlotte-catholic:ask.questions[2]"
+      ],
+      "t": "دانش‌آموزی که در پایه‌های 10–12 به مدرسه می‌پیوندد، چه درس‌های الهیاتی می‌گذراند؟"
+    },
+    {
+      "text": "What happens at each grade retreat, and is there a fee?",
+      "of": "2d5b62d7",
+      "at": [
+        "charlotte-catholic:ask.questions[3]"
+      ],
+      "t": "در اردوی روحانی هر پایه چه می‌گذرد، و آیا هزینه‌ای دارد؟"
+    },
+    {
+      "text": "Is the senior retreat overnight? One school page says so; the handbook says seniors return in the evening.",
+      "of": "fa90349e",
+      "at": [
+        "charlotte-catholic:ask.questions[4]"
+      ],
+      "t": "آیا اردوی روحانی سال آخر شب‌مانی دارد؟ یکی از صفحه‌های مدرسه چنین می‌گوید؛ کتابچهٔ راهنما می‌گوید دانش‌آموزان سال آخر هنگام عصر بازمی‌گردند."
+    },
+    {
+      "text": "How many parish service hours are required: 5 a year, or 10 from sophomore year? The school’s pages give both.",
+      "of": "a098921c",
+      "at": [
+        "charlotte-catholic:ask.questions[5]"
+      ],
+      "t": "چند ساعت خدمت در کلیسای محلی لازم است: سالی 5 ساعت، یا 10 ساعت از سال دوم به بعد؟ صفحه‌های مدرسه هر دو را ذکر می‌کنند."
+    },
+    {
+      "text": "Are service hours due March 1 or April 1, and are they logged on a Google form or on Canvas? The school’s pages give both.",
+      "of": "510b7f7d",
+      "at": [
+        "charlotte-catholic:ask.questions[6]"
+      ],
+      "t": "مهلت ساعت‌های خدمت 1 مارس است یا 1 آوریل، و آیا ساعت‌ها در یک فرم Google ثبت می‌شوند یا در Canvas؟ صفحه‌های مدرسه هر دو را ذکر می‌کنند."
+    },
+    {
+      "text": "How many hours of Confession are offered each week? One page says two; the schedule lists four.",
+      "of": "6c84e589",
+      "at": [
+        "charlotte-catholic:ask.questions[7]"
+      ],
+      "t": "هر هفته چند ساعت آیین اعتراف برگزار می‌شود؟ یک صفحه می‌گوید دو ساعت؛ برنامهٔ زمانی چهار ساعت را فهرست می‌کند."
+    },
+    {
+      "text": "Where is daily Mass said, and does All-School Mass start at 9:15 or 9:22? The schedule and the calendar differ.",
+      "of": "e5eb83e5",
+      "at": [
+        "charlotte-catholic:ask.questions[8]"
+      ],
+      "t": "مراسم عشای ربانی روزانه کجا برگزار می‌شود، و آیا مراسم عشای ربانی همهٔ مدرسه ساعت 9:15 آغاز می‌شود یا 9:22؟ برنامهٔ زمانی و تقویم با هم فرق دارند."
+    },
+    {
+      "text": "Is there an All-School Mass every Wednesday? The schedule lists one each week, but some Wednesdays on the school calendar have none.",
+      "of": "d58ea3aa",
+      "at": [
+        "charlotte-catholic:ask.questions[9]"
+      ],
+      "t": "آیا هر چهارشنبه یک مراسم عشای ربانی همهٔ مدرسه برگزار می‌شود؟ برنامهٔ زمانی هر هفته یک مراسم را فهرست می‌کند، اما در تقویم مدرسه برخی چهارشنبه‌ها هیچ مراسمی ندارند."
+    },
+    {
+      "text": "Who leads the music at All-School Mass?",
+      "of": "239c9de4",
+      "at": [
+        "charlotte-catholic:ask.questions[10]"
+      ],
+      "t": "چه کسی موسیقی مراسم عشای ربانی همهٔ مدرسه را رهبری می‌کند؟"
+    },
+    {
+      "text": "How are Peer Ministers chosen, and what do they do?",
+      "of": "b72bd70f",
+      "at": [
+        "charlotte-catholic:ask.questions[11]"
+      ],
+      "t": "Peer Ministers چگونه انتخاب می‌شوند، و چه کاری انجام می‌دهند؟"
+    },
+    {
+      "text": "Do St. Augustine Scholars take their program’s theology courses in place of the required ones?",
+      "of": "33921314",
+      "at": [
+        "charlotte-catholic:ask.questions[12]"
+      ],
+      "t": "آیا دانش‌آموزان St. Augustine Scholars درس‌های الهیات برنامهٔ خود را به‌جای درس‌های الزامی می‌گذرانند؟"
+    },
+    {
+      "text": "What does the Catholic School Family Covenant Agreement ask of families?",
+      "of": "b67e5939",
+      "at": [
+        "charlotte-catholic:ask.questions[13]"
+      ],
+      "t": "Catholic School Family Covenant Agreement چه چیزی از خانواده‌ها می‌خواهد؟"
+    },
+    {
+      "text": "Is there a parent prayer group or Bible study?",
+      "of": "a2b97bb3",
+      "at": [
+        "charlotte-catholic:ask.questions[14]"
+      ],
+      "t": "آیا گروه دعا یا مطالعهٔ کتاب‌مقدس برای والدین وجود دارد؟"
+    },
+    {
+      "text": "November 29, 2026",
+      "of": "7a98ecf2",
+      "at": [
+        "charlotte-catholic:ask.asOf"
+      ],
+      "t": "29 نوامبر 2026"
     },
     {
       "text": "Covenant Day School is “a ministry of Christ Covenant Church (PCA)”, a Presbyterian church in Matthews. Students take Bible in every grade, and chapel meets every week.",
@@ -2472,15 +4162,6 @@
       "t": "صفحه‌های عمومی نمی‌گویند که آیا والدین باید خلاصهٔ باورها را امضا یا تأیید کنند."
     },
     {
-      "text": "Once you enroll",
-      "of": "f37bf47d",
-      "at": [
-        "covenant-day:families.groups[1].name",
-        "carmel-christian:families.groups[1].name"
-      ],
-      "t": "پس از ثبت‌نام"
-    },
-    {
       "text": "High schoolers “must be enrolled in a Bible course each year”.",
       "of": "e6604454",
       "at": [
@@ -2890,15 +4571,6 @@
         "covenant-day:parents.entries[3].text"
       ],
       "t": "اعضای Booster Club می‌توانند برای یک «شراکت دعا» ثبت‌نام کنند: یک مربی و یک ورزشکار که در تمام سال برایشان دعا کنند."
-    },
-    {
-      "text": "Questions the school’s public pages leave open, to bring to a tour or an interview.",
-      "of": "0a5de2b7",
-      "at": [
-        "covenant-day:ask.headline",
-        "carmel-christian:ask.headline"
-      ],
-      "t": "پرسش‌هایی که صفحه‌های عمومی مدرسه بی‌پاسخ می‌گذارند، برای همراه بردن به بازدید از مدرسه یا به مصاحبه."
     },
     {
       "text": "What day and time is chapel for each division, and can parents attend?",
@@ -4170,22 +5842,6 @@
         "carmel-christian:families.groups[1].rows[4].detail"
       ],
       "t": "صفحه‌های عمومی نمی‌گویند که آیا والدین اعتقادنامه یا توافق‌نامهٔ خانواده را امضا می‌کنند."
-    },
-    {
-      "text": "For staff",
-      "of": "7abf615e",
-      "at": [
-        "carmel-christian:families.groups[2].name"
-      ],
-      "t": "برای کارکنان"
-    },
-    {
-      "text": "Teachers and staff",
-      "of": "0f813aa9",
-      "at": [
-        "carmel-christian:families.groups[2].rows[0].label"
-      ],
-      "t": "معلمان و کارکنان"
     },
     {
       "text": "“All faculty positions and many staff positions at Carmel Christian School require applicants to be practicing Christians and have a personal relationship with Jesus Christ.”",

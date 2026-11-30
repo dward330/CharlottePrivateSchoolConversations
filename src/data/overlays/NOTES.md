@@ -3575,3 +3575,87 @@ both clean.
     it Latin, and te translates it with the English in parentheses.
 - **One typo in the source:** `articles[2]` says "He and is now exalted". Every locale
   translated the meaning; the English quote is printed as the school published it.
+
+## Faith & Spiritual Life — Charlotte Catholic (`cchsfaithlife`) — Phase 2, 2026-11-29
+
+The area's fifth school and the first Catholic one. It has ten cards: there is no What the
+School Believes card, because the school publishes no statement of faith of its own. Added with
+`i18n_splice_work.mjs`, never a re-extract: 719 units kept, 205 added, 0 dropped in all nine
+locales. One translator per locale wrote a stamp→translation map in the scratchpad, applied
+centrally by stamp and asserted against `main`: 205 filled, 0 other `t` changed, 0 empty.
+
+Also in this pass, each re-translated from that locale's old rendering, changing only what the
+English changed:
+- **Student Clubs**, 7 units (7 dropped, 7 added): the Campus Ministry club roles became the
+  school's Peer Ministers quote, "a diocesan requirement" was dropped, and the service subhead,
+  deadline row, footnote and Club Catalog Service line now give both deadlines (March 1 on two
+  school pages, April 1 in the 2026–27 handbook).
+- **College Support**, 2 units (2 and 2): the grade-9 and grade-12 timeline lines give both
+  deadlines.
+- **Compare**, 1 `metric-values` unit (1 and 1): Charlotte Catholic's service-row tip, now four
+  short sentences with both deadlines.
+
+**Grades now written as digits in two re-worded units.** In the Club Catalog Service line and
+the Compare tip, `bn`, `fa`, `it` and `ar` had spelled "9th grade" and "10th–12th" as words.
+The re-translation writes the digits, so the figures match the English and `check:digits`
+sees them.
+
+**Theology titles follow Course Offerings.** The 27 units whose English is already on
+Charlotte Catholic's Course Offerings card take that card's shipped rendering verbatim, so the
+two areas agree. The course titles are kept English there, so they are here. There are two
+exceptions, both for the card's sake:
+- **ht** writes the row label "Theology" as *Teyoloji*, matching the prose and the locale's
+  majority spelling, where Course Offerings has *Teoloji*.
+- **ar** translates the group name "Philosophy" (*الفلسفة*) and the row label "Theology"
+  (*اللاهوت*). ar Course Offerings keeps its department names Latin, but on this card both sit
+  among Arabic labels and beside *مقرّرات اللاهوت المطلوبة*.
+
+**Kept Latin in every locale:** Diocese of Charlotte, Mecklenburg Area Catholic Schools (MACS),
+Catholic Schools Office (CSO), Diocese of Charlotte Foundation, Catholic Charities, Camp
+Thunderbird, Hogar Immanuel, Mustard Seed Communities, Glenmary Missions, CMG Connect, Canvas,
+Campus Ministry (as Student Clubs keeps it), the club names (Peer Ministers, Voices for Life,
+Fellowship of Christian Athletes, Roamin' Catholic …), St. Augustine Scholars Program (SASP),
+Family Covenant Agreement, the course titles, Bible references and staff names. 20–24 units per
+locale are identical to English, all of them these names. fr adds three that are the same word
+in French (`Admissions`, `Confession`, `Service`): `i18n:leaks` lists them, and they are KEEPs.
+
+**This is the first card with Catholic liturgical vocabulary.** Each locale uses its own
+Catholic usage, not the Protestant words the four earlier schools' cards use for worship:
+es *Misa*, *Adoración*, *Confesión*, *días de precepto*; fr *messe*, *Adoration eucharistique*,
+*fêtes d'obligation*; it *Messa*, *Adorazione (eucaristica)*, *feste di precetto*;
+fa *مراسم عشای ربانی* (as this school's Course Offerings card already had), *آیین اعتراف*;
+ar *القداس*, *السجود للقربان الأقدس*, *سرّ الاعتراف*; hi *मिस्सा*, *पापस्वीकार*;
+bn *খ্রিস্টযাগ*, *পাপস্বীকার*; te *దివ్యబలి పూజ*, *పాపసంకీర్తనం*; ht *lamès*, *Konfesyon*.
+
+**Checks:** `npm run build` green, including `check:live` (red in Phase 1, by design),
+`check:runtime`, `check:chrome`, `check:dates` and `check:moneytext`. `check:fr`, `check:bidi`,
+`check:fa` and `check:hi` pass. `check_figures.py` (all four topics) and `check:sepdrift` pass
+for all nine. `check:digits` compared 1,935 new units and flagged 0. `i18n:leaks` finds nothing
+new in the area beyond the fr keeps above. A script-purity scan finds no foreign script (bn's
+`।` danda excluded), no Eastern digits, no Arabic ي/ك in fa, and no stored bidi characters.
+
+**Browser (real Chrome, headless, every card open):** es, fa and hi at 1280, fa, ar and es at
+390. Ten cards in registry order, no English sentence from the 205 units left on the page, all
+ten re-worded units translated, page overflow 0. In fa and ar, 21 ranges per page, 0 drawn
+reversed by glyph position; a 2× close-up confirms `2026–27` and the `9–12` chip. The Compare
+service tip renders translated in es and fa.
+
+**Soft spots for a native reviewer:**
+- **Mass** and **Adoration** are new in most locales. es capitalizes *Misa*, *Adoración* and
+  *Confesión* so *Adoración* is not read as the general "worship" other cards use; the RAE
+  norm is lowercase. bn, te and hi also avoid their bare "worship" word for Adoration.
+- **Glosses with English in parentheses:** fa and hi title the card *… (Eucharistic Adoration)*;
+  bn, te and fa gloss Holy Days of Obligation, the prayers or the Immaculate Conception.
+- **Peer Ministers** is kept, glossed once: es *(estudiantes que colaboran en el ministerio)*,
+  fr *(animateurs de pastorale entre pairs)*, it *(animatori tra pari)*, ar *خدّام الأقران*,
+  fa *خادمان همتا*.
+- **Chaplain** is masculine in es, fr, it and ar (a priest's post). ar uses *المرشد الروحي*
+  here, against *قسّيس/ة* on Covenant Day's card.
+- **"pastor"** is the Catholic word: fr *curé*, ar *كاهن الرعية* (not *راعي*), fa *کشیش*
+  (not *شبان*), bn *পাল-পুরোহিত*, hi *पल्ली पुरोहित*.
+- **parish** is translated in bn (prose) and hi (*पल्ली*) but kept Latin in the re-worded hi
+  Clubs and College units, and in te, as Student Clubs had it.
+- **Christ** stays *मसीह* in hi, to match the other faith cards; the Catholic *ख्रीस्त* is the
+  alternative. te writes "Church" *చర్చి*, as Course Offerings does, not *తిరుసభ*.
+- **The fa Colossians 3:14 verse** is the translator's own, after the classic Persian Bible.
+- **ht "egzanpsyon egzamen"** (exam exemptions) may lean toward French.

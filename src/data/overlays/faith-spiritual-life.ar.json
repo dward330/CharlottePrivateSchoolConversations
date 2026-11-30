@@ -840,6 +840,7 @@
       "of": "2700b011",
       "at": [
         "charlotte-christian:families.headline",
+        "charlotte-catholic:families.headline",
         "covenant-day:families.headline",
         "carmel-christian:families.headline",
         "hickory-grove-christian:families.headline"
@@ -850,6 +851,7 @@
       "of": "fbc4b036",
       "at": [
         "charlotte-christian:families.groups[0].name",
+        "charlotte-catholic:families.groups[0].name",
         "covenant-day:families.groups[0].name",
         "carmel-christian:families.groups[0].name",
         "hickory-grove-christian:families.groups[0].name"
@@ -971,7 +973,8 @@
       "t": "الخلوات",
       "of": "6e3383f9",
       "at": [
-        "charlotte-christian:families.groups[1].rows[2].label"
+        "charlotte-christian:families.groups[1].rows[2].label",
+        "charlotte-catholic:families.groups[1].rows[2].label"
       ]
     },
     {
@@ -1409,6 +1412,1484 @@
       "at": [
         "charlotte-christian:ask.asOf",
         "hickory-grove-christian:ask.asOf"
+      ]
+    },
+    {
+      "t": "إن Charlotte Catholic High School مدرسة ثانوية كاثوليكية في Diocese of Charlotte (أبرشية شارلوت). ورسالتها: «متجذّرةً في الجماعة، تُنشئ Charlotte Catholic High School قادةً فاضلين يخدمون غيرهم، متّحدين في المسيح، من خلال تعليم كاثوليكي للعقل والجسد والروح».",
+      "of": "ec86fcb2",
+      "at": [
+        "charlotte-catholic:lead.strong"
+      ]
+    },
+    {
+      "t": "يُطلب من جميع الطلاب، كاثوليكًا كانوا أم لا، حضور القداس المدرسي. ويدرس الطلاب اللاهوت كل فصل دراسي، ويشاركون في خلوة كل سنة، ويُتمّون 70 ساعة خدمة.",
+      "of": "1e6eb45e",
+      "at": [
+        "charlotte-catholic:lead.muted"
+      ]
+    },
+    {
+      "t": "أيام في الأسبوع يُقام فيها القداس في الحرم المدرسي",
+      "of": "25550459",
+      "at": [
+        "charlotte-catholic:stats[0].label"
+      ]
+    },
+    {
+      "t": "قداس المدرسة كلها أيام الأربعاء، وقداس يومي في الأيام الأربعة الأخرى",
+      "of": "a220cbca",
+      "at": [
+        "charlotte-catholic:stats[0].note"
+      ]
+    },
+    {
+      "t": "أرصدة في اللاهوت للتخرّج",
+      "of": "71dfb244",
+      "at": [
+        "charlotte-catholic:stats[1].label"
+      ]
+    },
+    {
+      "t": "مقرّر واحد في اللاهوت كل فصل دراسي",
+      "of": "da821074",
+      "at": [
+        "charlotte-catholic:stats[1].note"
+      ]
+    },
+    {
+      "t": "ساعة خدمة للتخرّج",
+      "of": "cf57514d",
+      "at": [
+        "charlotte-catholic:stats[2].label"
+      ]
+    },
+    {
+      "t": "منها 5 على الأقل خدمة في الرعية كل سنة",
+      "of": "4c4656d9",
+      "at": [
+        "charlotte-catholic:stats[2].note"
+      ]
+    },
+    {
+      "t": "خلوة في السنة لكل صف",
+      "of": "40a72d23",
+      "at": [
+        "charlotte-catholic:stats[3].label"
+      ]
+    },
+    {
+      "t": "إلزامية، في Camp Thunderbird",
+      "of": "694f5203",
+      "at": [
+        "charlotte-catholic:stats[3].note"
+      ]
+    },
+    {
+      "t": "يُقام القداس في الحرم المدرسي كل يوم دراسي، مع قداس المدرسة كلها أيام الأربعاء. ويُقام السجود للقربان الأقدس كل يوم جمعة، ويُتاح سرّ الاعتراف أربعة أيام في الأسبوع.",
+      "of": "55ae3180",
+      "at": [
+        "charlotte-catholic:chapel.headline"
+      ]
+    },
+    {
+      "t": "قداس المدرسة كلها",
+      "of": "02db0e29",
+      "at": [
+        "charlotte-catholic:chapel.entries[0].title"
+      ]
+    },
+    {
+      "t": "صباح أيام الأربعاء، في الصالة الرياضية. ويقول دليل الطالب: «من المطلوب أن يحضر جميع الطلاب القداس مُظهرين الخشوع والاحترام».",
+      "of": "e670c95c",
+      "at": [
+        "charlotte-catholic:chapel.entries[0].text"
+      ]
+    },
+    {
+      "t": "يرتدي الطلاب زيّ يوم القداس. ويمكن للطلاب غير الكاثوليك أن «يضعوا أذرعهم متقاطعةً على صدورهم وينالوا بركة من خادم المناولة».",
+      "of": "f524bc65",
+      "at": [
+        "charlotte-catholic:chapel.entries[0].muted"
+      ]
+    },
+    {
+      "t": "القداس اليومي",
+      "of": "e8ab5c8a",
+      "at": [
+        "charlotte-catholic:chapel.entries[1].title"
+      ]
+    },
+    {
+      "t": "قداس صباحي أيام الاثنين في الساعة 7:00 صباحًا، وقداس في وقت الاستراحة أيام الثلاثاء والخميس، وقداس أيام الجمعة في الساعة 3:15 بعد الظهر.",
+      "of": "5d94e587",
+      "at": [
+        "charlotte-catholic:chapel.entries[1].text"
+      ]
+    },
+    {
+      "t": "تصف المدرسة القداس اليومي بأنه «اختياري».",
+      "of": "3f3a64b3",
+      "at": [
+        "charlotte-catholic:chapel.entries[1].muted"
+      ]
+    },
+    {
+      "t": "السجود للقربان الأقدس",
+      "of": "d6ba52c4",
+      "at": [
+        "charlotte-catholic:chapel.entries[2].title"
+      ]
+    },
+    {
+      "t": "أيام الجمعة، من 8:00 صباحًا إلى 2:30 بعد الظهر، قبل قداس الساعة 3:15.",
+      "of": "38863051",
+      "at": [
+        "charlotte-catholic:chapel.entries[2].text"
+      ]
+    },
+    {
+      "t": "«فرصة الصلاة في المصلّى متاحة دائمًا، إلى جانب السجود للقربان».",
+      "of": "fc24f7a2",
+      "at": [
+        "charlotte-catholic:chapel.entries[2].muted"
+      ]
+    },
+    {
+      "t": "سرّ الاعتراف",
+      "of": "eee6e312",
+      "at": [
+        "charlotte-catholic:chapel.entries[3].title"
+      ]
+    },
+    {
+      "t": "أيام الاثنين والخميس، من 11:35 صباحًا إلى 12:35 بعد الظهر، وأيام الثلاثاء والجمعة، من 12:35 إلى 1:35 بعد الظهر. وفي أيام الأربعاء وأيام قداس المدرسة كلها، يكون بموعد مسبق.",
+      "of": "de235b10",
+      "at": [
+        "charlotte-catholic:chapel.entries[3].text"
+      ]
+    },
+    {
+      "t": "صلاة الصباح",
+      "of": "2986e6b2",
+      "at": [
+        "charlotte-catholic:chapel.entries[4].title"
+      ]
+    },
+    {
+      "t": "يبدأ كل يوم في حصة الصف الصباحية بـ«تسجيل الحضور، وصلاة الصباح، والإعلانات».",
+      "of": "fa002701",
+      "at": [
+        "charlotte-catholic:chapel.entries[4].text"
+      ]
+    },
+    {
+      "t": "يطبع دليل الطالب 18 صلاة، من الصلاة الربية إلى تقدمة الصباح، ومنها قانون الإيمان النيقاوي. وفي كل شهر تسلّط المدرسة الضوء على فضيلة من الفضائل.",
+      "of": "f303888f",
+      "at": [
+        "charlotte-catholic:chapel.entries[4].muted"
+      ]
+    },
+    {
+      "t": "الأعياد المقدّسة",
+      "of": "40fcf552",
+      "at": [
+        "charlotte-catholic:chapel.entries[5].title"
+      ]
+    },
+    {
+      "t": "يحدّد تقويم 2026–27 الأعياد الواجبة (التي يُطلب فيها من الكاثوليك حضور القداس) وأربعاء الرماد. ولا دوام في عيد الحبل بلا دنس، 8 ديسمبر.",
+      "of": "0a6e6ee8",
+      "at": [
+        "charlotte-catholic:chapel.entries[5].text"
+      ]
+    },
+    {
+      "t": "الموسيقى في القداس",
+      "of": "1c249d87",
+      "at": [
+        "charlotte-catholic:chapel.entries[6].title"
+      ]
+    },
+    {
+      "t": "يرنّم طلاب برنامج الغناء الجماعي على مدار السنة «في الحفلات، والقداديس المدرسية، والجولات، وفي مشاريع الإرسالية/الخدمة في أنحاء Diocese of Charlotte».",
+      "of": "197d7bc2",
+      "at": [
+        "charlotte-catholic:chapel.entries[6].text"
+      ]
+    },
+    {
+      "t": "شعار 2026–27: المحبة.",
+      "of": "3343b3c9",
+      "at": [
+        "charlotte-catholic:chapel.note.strong"
+      ]
+    },
+    {
+      "t": "يأخذ Campus Ministry شعار السنة من Colossians 3:14: «وعلى جميع هذه البسوا المحبة التي هي رباط الكمال».",
+      "of": "e64fdc11",
+      "at": [
+        "charlotte-catholic:chapel.note.text"
+      ]
+    },
+    {
+      "t": "يدرس الطلاب مقرّرًا في اللاهوت كل فصل دراسي، ثمانية مقرّرات إجمالًا، بما مجموعه 4.0 أرصدة. ويدرس طلاب السنة الأولى الفلسفة أيضًا.",
+      "of": "f22f372b",
+      "at": [
+        "charlotte-catholic:classes.headline"
+      ]
+    },
+    {
+      "t": "يقول قسم اللاهوت إنه يعلّم «الإيمان الكاثوليكي بتنمية فهم الكتاب المقدّس، والتقليد المقدّس، والسلطة التعليمية الكنسية».",
+      "of": "00c50cfe",
+      "at": [
+        "charlotte-catholic:classes.intro.text"
+      ]
+    },
+    {
+      "t": "السلطة التعليمية الكنسية (Magisterium) هي المرجعية التي تعلّم باسم الكنيسة الكاثوليكية.",
+      "of": "52849866",
+      "at": [
+        "charlotte-catholic:classes.intro.muted"
+      ]
+    },
+    {
+      "t": "مقرّرات اللاهوت المطلوبة",
+      "of": "cb045185",
+      "at": [
+        "charlotte-catholic:classes.groups[0].name"
+      ]
+    },
+    {
+      "t": "مقرّر واحد كل فصل دراسي",
+      "of": "bde3c6e1",
+      "at": [
+        "charlotte-catholic:classes.groups[0].tally"
+      ]
+    },
+    {
+      "t": "Faith and Revelation: Knowing God through Sacred Scripture",
+      "of": "636e6ac0",
+      "at": [
+        "charlotte-catholic:classes.groups[0].rows[0].label"
+      ]
+    },
+    {
+      "t": "توجيه موجز إلى الفلسفة والمنطق، ثم دراسة لكيفية إعلان الله عن نفسه للناس.",
+      "of": "0454085b",
+      "at": [
+        "charlotte-catholic:classes.groups[0].rows[0].detail"
+      ]
+    },
+    {
+      "t": "The Blessed Trinity and Our Christian Vocation",
+      "of": "0e8586e6",
+      "at": [
+        "charlotte-catholic:classes.groups[0].rows[1].label"
+      ]
+    },
+    {
+      "t": "تدرس الثالوث الأقدس — إله واحد في ثلاثة أقانيم إلهية: الآب والابن والروح القدس — وهو السرّ المركزي في الإيمان المسيحي.",
+      "of": "d5b8cf1e",
+      "at": [
+        "charlotte-catholic:classes.groups[0].rows[1].detail"
+      ]
+    },
+    {
+      "t": "The Mystery of Redemption and Christian Discipleship",
+      "of": "5a8253a2",
+      "at": [
+        "charlotte-catholic:classes.groups[0].rows[2].label"
+      ]
+    },
+    {
+      "t": "يتناول معنى الفداء، والخطيئة الأصلية، وكيف يتحقّق وعد الخلاص المقطوع للأبوين الأوّلين في حياة يسوع المسيح وموته وقيامته وصعوده.",
+      "of": "065d217e",
+      "at": [
+        "charlotte-catholic:classes.groups[0].rows[2].detail"
+      ]
+    },
+    {
+      "t": "The Church: Sacrament of Salvation",
+      "of": "2441fcfb",
+      "at": [
+        "charlotte-catholic:classes.groups[0].rows[3].label"
+      ]
+    },
+    {
+      "t": "يدرس كيف تواصل الكنيسة، التي أسّسها يسوع المسيح ويرشدها الروح القدس، عمل المسيح الخلاصي بوصفها سرّ الشركة وسرّ الخلاص.",
+      "of": "64843ef3",
+      "at": [
+        "charlotte-catholic:classes.groups[0].rows[3].detail"
+      ]
+    },
+    {
+      "t": "The Sacraments: Source of Our Life in Christ",
+      "of": "10dd566d",
+      "at": [
+        "charlotte-catholic:classes.groups[0].rows[4].label"
+      ]
+    },
+    {
+      "t": "يدرس كيف أسّس يسوع المسيح، بمحبّته العظيمة للبشرية، الأسرار بوصفها الوسيلة العادية لنيل الخلاص وائتمن الكنيسة عليها.",
+      "of": "146e420f",
+      "at": [
+        "charlotte-catholic:classes.groups[0].rows[4].detail"
+      ]
+    },
+    {
+      "t": "Our Moral Life in Christ",
+      "of": "739e4ef4",
+      "at": [
+        "charlotte-catholic:classes.groups[0].rows[5].label"
+      ]
+    },
+    {
+      "t": "عبر المشاركة في هذه الحصّة يتعلّم الطلاب كيف أن الضمير المتكوّن تكوينًا سليمًا أساسي لاتّخاذ القرارات الأخلاقية.",
+      "of": "3ed2113f",
+      "at": [
+        "charlotte-catholic:classes.groups[0].rows[5].detail"
+      ]
+    },
+    {
+      "t": "Catholic Apologetics",
+      "of": "9d641fac",
+      "at": [
+        "charlotte-catholic:classes.groups[0].rows[6].label"
+      ]
+    },
+    {
+      "t": "اختيار في الفصل الدراسي الأول. يُعِدّ الطلاب لحوار فاعل مع غير الكاثوليك في الحياة العامة.",
+      "of": "0df4a517",
+      "at": [
+        "charlotte-catholic:classes.groups[0].rows[6].detail"
+      ]
+    },
+    {
+      "t": "Vocations and the Universal Call to Holiness",
+      "of": "f19b6224",
+      "at": [
+        "charlotte-catholic:classes.groups[0].rows[7].label"
+      ]
+    },
+    {
+      "t": "اختيار في الفصل الدراسي الأول. يستكشف دعوات الحياة النابعة من المعمودية، وكيف يدعو الله كل إنسان إلى القداسة على الأرض وإلى الحياة الأبدية معه في السماء.",
+      "of": "bff5d2de",
+      "at": [
+        "charlotte-catholic:classes.groups[0].rows[7].detail"
+      ]
+    },
+    {
+      "t": "The Social Doctrine of the Catholic Church",
+      "of": "2632d339",
+      "at": [
+        "charlotte-catholic:classes.groups[0].rows[8].label"
+      ]
+    },
+    {
+      "t": "اختيار في الفصل الدراسي الثاني. يعرّف بالتعاليم الاجتماعية للكنيسة الكاثوليكية: المحبة والأسرة · القانون والعدالة · الحرب والسلام · الغنى والفقر · الحقوق والواجبات · الحرية والالتزام.",
+      "of": "5e8431af",
+      "at": [
+        "charlotte-catholic:classes.groups[0].rows[8].detail"
+      ]
+    },
+    {
+      "t": "History of the Church",
+      "of": "6a4b3da6",
+      "at": [
+        "charlotte-catholic:classes.groups[0].rows[9].label"
+      ]
+    },
+    {
+      "t": "اختيار في الفصل الدراسي الثاني. يتناول القصة منذ تدخّل الله الحاسم في التاريخ البشري في شخص ابنه، مرورًا بكنيسته، حتى يومنا هذا.",
+      "of": "e506a3f2",
+      "at": [
+        "charlotte-catholic:classes.groups[0].rows[9].detail"
+      ]
+    },
+    {
+      "t": "مقرّرات اللاهوت الاختيارية",
+      "of": "9ac90de0",
+      "at": [
+        "charlotte-catholic:classes.groups[1].name"
+      ]
+    },
+    {
+      "t": "Honors Gospel and Film",
+      "of": "1c38529d",
+      "at": [
+        "charlotte-catholic:classes.groups[1].rows[0].label"
+      ]
+    },
+    {
+      "t": "تعلّم الطلاب تطوير معيار لتحليل ما يرونه معروضًا في الأفلام.",
+      "of": "ed4a56b9",
+      "at": [
+        "charlotte-catholic:classes.groups[1].rows[0].detail"
+      ]
+    },
+    {
+      "t": "Honors Ecumenical and Interreligious Studies",
+      "of": "0fa7bafb",
+      "at": [
+        "charlotte-catholic:classes.groups[1].rows[1].label"
+      ]
+    },
+    {
+      "t": "عرض عامّ لأديان العالم، منها اليهودية والمسيحية والإسلام والهندوسية والبوذية.",
+      "of": "7818f03b",
+      "at": [
+        "charlotte-catholic:classes.groups[1].rows[1].detail"
+      ]
+    },
+    {
+      "t": "St. Augustine Scholars Program",
+      "of": "f7a37904",
+      "at": [
+        "charlotte-catholic:classes.groups[2].name",
+        "charlotte-catholic:groups.entries[5].title"
+      ]
+    },
+    {
+      "t": "SASP Theology 9: Sacred Scripture",
+      "of": "b06c3859",
+      "at": [
+        "charlotte-catholic:classes.groups[2].rows[0].label"
+      ]
+    },
+    {
+      "t": "تقدّم Sacred Scripture للطلاب لقاءً عميقًا بكلمة الله من خلال عدسة تقليدية قائمة على الفنون الحرّة.",
+      "of": "d3241369",
+      "at": [
+        "charlotte-catholic:classes.groups[2].rows[0].detail"
+      ]
+    },
+    {
+      "t": "SASP Theology 10: Wisdom of the Fathers",
+      "of": "244e4e4a",
+      "at": [
+        "charlotte-catholic:classes.groups[2].rows[1].label"
+      ]
+    },
+    {
+      "t": "يُغرِق الطلاب في أعمال كبار آباء الكنيسة وكيف شكّلوا لاهوتها وفهمها للوحي الإلهي (التقليد المقدّس والكتاب المقدّس).",
+      "of": "18e85f3d",
+      "at": [
+        "charlotte-catholic:classes.groups[2].rows[1].detail"
+      ]
+    },
+    {
+      "t": "الفلسفة",
+      "of": "7d9e611a",
+      "at": [
+        "charlotte-catholic:classes.groups[3].name"
+      ]
+    },
+    {
+      "t": "Introduction to Philosophy: Human Person",
+      "of": "6713b605",
+      "at": [
+        "charlotte-catholic:classes.groups[3].rows[0].label"
+      ]
+    },
+    {
+      "t": "مطلوب في السنة الأولى فقط. ويقول القسم إن تعليمه «متجذّر في تعاليم الكنيسة».",
+      "of": "11e6b7f0",
+      "at": [
+        "charlotte-catholic:classes.groups[3].rows[0].detail"
+      ]
+    },
+    {
+      "t": "4.0 أرصدة، كل سنة.",
+      "of": "30669163",
+      "at": [
+        "charlotte-catholic:classes.note.strong"
+      ]
+    },
+    {
+      "t": "يُدرج دليل المناهج اللاهوت ضمن «المواد المطلوبة من الطلاب كل سنة في CCHS». وكل مقرّر قيمته 0.5 رصيد ومدّته فصل دراسي واحد.",
+      "of": "b5b85116",
+      "at": [
+        "charlotte-catholic:classes.note.text"
+      ]
+    },
+    {
+      "t": "يختار طلاب السنة الأخيرة مقرّرَي اللاهوت على ورقة التسجيل.",
+      "of": "2a346077",
+      "at": [
+        "charlotte-catholic:classes.note.muted"
+      ]
+    },
+    {
+      "t": "يشارك كل صف في خلوة كل سنة، في Camp Thunderbird. وتقول المدرسة: «خلوات الصفوف إلزامية وجزء من منهج CCHS».",
+      "of": "dd3855e1",
+      "at": [
+        "charlotte-catholic:retreats.headline"
+      ]
+    },
+    {
+      "t": "خلوتا السنتين الأولى والثانية",
+      "of": "dfdbe716",
+      "at": [
+        "charlotte-catholic:retreats.cells[0].title"
+      ]
+    },
+    {
+      "t": "في خريف 2026. يغادر الطلاب ويعودون «ضمن ساعات اليوم الدراسي».",
+      "of": "7ff987c6",
+      "at": [
+        "charlotte-catholic:retreats.cells[0].text"
+      ]
+    },
+    {
+      "t": "خلوة السنة الثالثة",
+      "of": "dd62ebd3",
+      "at": [
+        "charlotte-catholic:retreats.cells[1].title"
+      ]
+    },
+    {
+      "t": "في ربيع 2027، ضمن اليوم الدراسي أيضًا.",
+      "of": "a392d461",
+      "at": [
+        "charlotte-catholic:retreats.cells[1].text"
+      ]
+    },
+    {
+      "t": "خلوة السنة الأخيرة",
+      "of": "e6865fde",
+      "at": [
+        "charlotte-catholic:retreats.cells[2].title"
+      ]
+    },
+    {
+      "t": "في ربيع 2027. يغادر طلاب السنة الأخيرة من المدرسة ويعودون «في المساء». وتصفها المدرسة بأنها «وقت للتأمّل والجماعة والنموّ الروحي قبل التخرّج».",
+      "of": "103d0b56",
+      "at": [
+        "charlotte-catholic:retreats.cells[2].text"
+      ]
+    },
+    {
+      "t": "الوصول إلى هناك",
+      "of": "4e8b47dd",
+      "at": [
+        "charlotte-catholic:retreats.cells[3].title"
+      ]
+    },
+    {
+      "t": "توفّر المدرسة النقل إلى المخيّم ومنه، ولا يجوز للطلاب أن يقودوا سياراتهم بأنفسهم.",
+      "of": "6d20ff11",
+      "at": [
+        "charlotte-catholic:retreats.cells[3].text"
+      ]
+    },
+    {
+      "t": "الغياب عن الخلوة له عواقب.",
+      "of": "cb992dd1",
+      "at": [
+        "charlotte-catholic:retreats.note.strong"
+      ]
+    },
+    {
+      "t": "يُعدّ الغياب في يوم الخلوة غيابًا بلا عذر، إلا بعذر طبي موثّق أو طارئ عائلي خطير. ويفقد طلاب السنتين الثالثة والأخيرة الذين يتغيّبون عنها إعفاءاتهم من الامتحانات.",
+      "of": "46d71f3d",
+      "at": [
+        "charlotte-catholic:retreats.note.text"
+      ]
+    },
+    {
+      "t": "لا تُعتمد زيارات الجامعات في أيام الخلوات.",
+      "of": "da2fbf1d",
+      "at": [
+        "charlotte-catholic:retreats.note.muted"
+      ]
+    },
+    {
+      "t": "يساعد طلاب Peer Ministers (خدّام الأقران) في إدارة Campus Ministry، وتُدرج المدرسة تسعة أندية إيمانية لعام 2026–27. ويضيف برنامج للمتفوّقين مدّته أربع سنوات تنشئةً إيمانية.",
+      "of": "7f683111",
+      "at": [
+        "charlotte-catholic:groups.headline"
+      ]
+    },
+    {
+      "t": "Peer Ministers",
+      "of": "66ea5181",
+      "at": [
+        "charlotte-catholic:groups.entries[0].title"
+      ]
+    },
+    {
+      "t": "يتكوّن فريق Campus Ministry من المرشد الروحي، وموظفي Campus Ministry، وأعضاء هيئة التدريس، و«طلاب Peer Ministers الذين يساعدون في تنسيق فرص يمارس فيها مجتمع المدرسة إيمانه ويستكشفه».",
+      "of": "9c06dcb5",
+      "at": [
+        "charlotte-catholic:groups.entries[0].text"
+      ]
+    },
+    {
+      "t": "أندية الصلاة",
+      "of": "819cfa5b",
+      "at": [
+        "charlotte-catholic:groups.entries[1].title"
+      ]
+    },
+    {
+      "t": "يهدف Rosary Club إلى «تعميق فهم النعمة السلامية التي تمنحها صلاة المسبحة الوردية المقدّسة وتقديرها».",
+      "of": "4dff57e8",
+      "at": [
+        "charlotte-catholic:groups.entries[1].text"
+      ]
+    },
+    {
+      "t": "يجتمع ناديا Daughters of Mary وSons of St. Joseph كلاهما في المصلّى.",
+      "of": "c74d7456",
+      "at": [
+        "charlotte-catholic:groups.entries[1].muted"
+      ]
+    },
+    {
+      "t": "الإيمان والأفكار",
+      "of": "c9737e7a",
+      "at": [
+        "charlotte-catholic:groups.entries[2].title"
+      ]
+    },
+    {
+      "t": "يتناول Apologetics Club «المواضيع الصعبة في الكاثوليكية». وينظر Beacon of Truth إلى الأحداث الجارية «من خلال عدسة إيماننا الكاثوليكي».",
+      "of": "539fe8ce",
+      "at": [
+        "charlotte-catholic:groups.entries[2].text"
+      ]
+    },
+    {
+      "t": "Voices for Life",
+      "of": "7eb38dd9",
+      "at": [
+        "charlotte-catholic:groups.entries[3].title"
+      ]
+    },
+    {
+      "t": "يثقّف الطلاب «بشأن قضايا بداية الحياة ونهايتها» ويعمل «للدفاع عمّن لا صوت لهم عبر الصلاة ومشاريع الخدمة والمتحدثين الضيوف».",
+      "of": "1c4b3900",
+      "at": [
+        "charlotte-catholic:groups.entries[3].text"
+      ]
+    },
+    {
+      "t": "Fellowship of Christian Athletes",
+      "of": "75fe66a6",
+      "at": [
+        "charlotte-catholic:groups.entries[4].title"
+      ]
+    },
+    {
+      "t": "يساعد الرياضيين «على معرفة المسيح والنموّ فيه وقيادة غيرهم إلى الشيء نفسه عبر التطوّع والتبشير».",
+      "of": "8703dd93",
+      "at": [
+        "charlotte-catholic:groups.entries[4].text"
+      ]
+    },
+    {
+      "t": "مسار للمتفوّقين مدّته أربع سنوات «يركّز على الإيمان والكتب العظيمة والجمال والقداسة». وقد بدأ في 2025–26 بدفعة من الصف 9.",
+      "of": "03f1507a",
+      "at": [
+        "charlotte-catholic:groups.entries[5].text"
+      ]
+    },
+    {
+      "t": "يقدّم الطلاب طلبًا إضافيًّا.",
+      "of": "c2f65ec4",
+      "at": [
+        "charlotte-catholic:groups.entries[5].muted"
+      ]
+    },
+    {
+      "t": "تسعة أندية إيمانية.",
+      "of": "2bb56fda",
+      "at": [
+        "charlotte-catholic:groups.note.strong"
+      ]
+    },
+    {
+      "t": "الناديان الآخران هما Roamin' Catholic وThe Soul Servants of Uplifting Lives، ولا ينشران أي وصف. ويجب أن يكون كل نادٍ «ضمن تعاليم الكنيسة الكاثوليكية».",
+      "of": "0631fd60",
+      "at": [
+        "charlotte-catholic:groups.note.text"
+      ]
+    },
+    {
+      "t": "تُعدّ Charlotte Catholic إحدى المدارس الكاثوليكية التابعة لـDiocese of Charlotte، ضمن نظام Mecklenburg Area Catholic Schools (MACS). ويتولّى MACS القبول.",
+      "of": "7c4addd8",
+      "at": [
+        "charlotte-catholic:church.headline"
+      ]
+    },
+    {
+      "t": "«تدعم هذه الأوقاف مباشرةً Charlotte Catholic High School ومدارسنا الـ18 الأخرى في الأبرشية».",
+      "of": "ffad6bd5",
+      "at": [
+        "charlotte-catholic:church.relationship"
+      ]
+    },
+    {
+      "t": "القبول",
+      "of": "552e60cf",
+      "at": [
+        "charlotte-catholic:church.rows[0].label"
+      ]
+    },
+    {
+      "t": "«يتولّى مكتب Mecklenburg Area Catholic Schools (MACS) القبول في Charlotte Catholic High School».",
+      "of": "7f110275",
+      "at": [
+        "charlotte-catholic:church.rows[0].detail"
+      ]
+    },
+    {
+      "t": "MACS",
+      "of": "8b3621c1",
+      "at": [
+        "charlotte-catholic:church.rows[1].label"
+      ]
+    },
+    {
+      "t": "في عام 1992، اتّحدت المدارس الكاثوليكية في منطقة Charlotte في نظام واحد، هو MACS. وتدفع كل أسرة في المدرسة رسمًا رأسماليًّا سنويًّا لـMACS، حُدِّد أول مرة في ذلك العام.",
+      "of": "9a750474",
+      "at": [
+        "charlotte-catholic:church.rows[1].detail"
+      ]
+    },
+    {
+      "t": "أبناء الرعايا الكاثوليك",
+      "of": "b8c57c55",
+      "at": [
+        "charlotte-catholic:church.rows[2].label"
+      ]
+    },
+    {
+      "t": "يقدّم Parish Subsidy Program (برنامج دعم الرعايا) التابع لـMACS «المساعدة لأبناء الرعايا الكاثوليك المؤهَّلين المشارِكين الذين لديهم أطفال يدرسون في MACS».",
+      "of": "90a484cc",
+      "at": [
+        "charlotte-catholic:church.rows[2].detail"
+      ]
+    },
+    {
+      "t": "المجلس الاستشاري",
+      "of": "f598dcc1",
+      "at": [
+        "charlotte-catholic:church.rows[3].label"
+      ]
+    },
+    {
+      "t": "عيّن مدير/ة المدرسة المجلسَ «بموافقة من CSO»، أي Catholic Schools Office (مكتب المدارس الكاثوليكية). ومن أعضائه ممثّل عن CSO والمرشد الروحي.",
+      "of": "ca057bd1",
+      "at": [
+        "charlotte-catholic:church.rows[3].detail"
+      ]
+    },
+    {
+      "t": "رفع شكوى",
+      "of": "fc033343",
+      "at": [
+        "charlotte-catholic:church.rows[4].label"
+      ]
+    },
+    {
+      "t": "تحدّد إرشادات الأبرشية الخطوات: المعلّم/ة، ثم مدير/ة المدرسة، ثم رئيس/ة المدرسة، ثم المشرف/ة العام/ة على المدارس، وأمين سرّ الأبرشية، وأخيرًا الأسقف.",
+      "of": "a48b5ba1",
+      "at": [
+        "charlotte-catholic:church.rows[4].detail"
+      ]
+    },
+    {
+      "t": "الأوقاف",
+      "of": "2d320b2d",
+      "at": [
+        "charlotte-catholic:church.rows[5].label"
+      ]
+    },
+    {
+      "t": "يدير خبراء استثمار في Diocese of Charlotte Foundation صناديق أوقاف المدرسة.",
+      "of": "59089dc7",
+      "at": [
+        "charlotte-catholic:church.rows[5].detail"
+      ]
+    },
+    {
+      "t": "أبرشية، لا رعية واحدة.",
+      "of": "1642a090",
+      "at": [
+        "charlotte-catholic:church.note.strong"
+      ]
+    },
+    {
+      "t": "تربط صفحات المدرسة المدرسةَ بـDiocese of Charlotte وبـMACS. ولا تسمّي رعية واحدة تتبعها المدرسة.",
+      "of": "81d38663",
+      "at": [
+        "charlotte-catholic:church.note.text"
+      ]
+    },
+    {
+      "t": "الطلاب من ديانات أخرى",
+      "of": "c07a5095",
+      "at": [
+        "charlotte-catholic:families.groups[0].rows[0].label"
+      ]
+    },
+    {
+      "t": "يقول دليل الطالب: «ليس جميع طلابنا كاثوليكًا».",
+      "of": "9727baba",
+      "at": [
+        "charlotte-catholic:families.groups[0].rows[0].detail"
+      ]
+    },
+    {
+      "t": "إيمان الأسرة",
+      "of": "bc216110",
+      "at": [
+        "charlotte-catholic:families.groups[0].rows[1].label"
+      ]
+    },
+    {
+      "t": "لا تذكر صفحات المدرسة العامة ما إذا كان يجب أن تكون الأسرة كاثوليكية لتتقدّم بطلب.",
+      "of": "614af5c2",
+      "at": [
+        "charlotte-catholic:families.groups[0].rows[1].detail"
+      ]
+    },
+    {
+      "t": "رسالة من كاهن الرعية أو إثبات الانتماء إلى رعية",
+      "of": "38730d24",
+      "at": [
+        "charlotte-catholic:families.groups[0].rows[2].label"
+      ]
+    },
+    {
+      "t": "لا تذكر الصفحات العامة ما إذا كان القبول يتطلّب رسالة من كاهن الرعية أو إثباتًا للعضوية في رعية.",
+      "of": "8917a530",
+      "at": [
+        "charlotte-catholic:families.groups[0].rows[2].detail"
+      ]
+    },
+    {
+      "t": "Family Covenant Agreement",
+      "of": "abf903c7",
+      "at": [
+        "charlotte-catholic:families.groups[0].rows[3].label"
+      ]
+    },
+    {
+      "t": "يذكر دليل الطالب Catholic School Family Covenant Agreement (اتفاق العهد بين الأسرة والمدرسة الكاثوليكية). ويُقرّ أولياء الأمور بسياسة التواصل في المدرسة «سنويًّا من خلال اتفاقية التسجيل».",
+      "of": "2e016087",
+      "at": [
+        "charlotte-catholic:families.groups[0].rows[3].detail"
+      ]
+    },
+    {
+      "t": "مضمون الاتفاق",
+      "of": "2d17a988",
+      "at": [
+        "charlotte-catholic:families.groups[0].rows[4].label"
+      ]
+    },
+    {
+      "t": "الاتفاق نفسه غير منشور في صفحات المدرسة العامة.",
+      "of": "2b53ad68",
+      "at": [
+        "charlotte-catholic:families.groups[0].rows[4].detail"
+      ]
+    },
+    {
+      "t": "بعد التسجيل",
+      "of": "f37bf47d",
+      "at": [
+        "charlotte-catholic:families.groups[1].name",
+        "covenant-day:families.groups[1].name",
+        "carmel-christian:families.groups[1].name"
+      ]
+    },
+    {
+      "t": "القداس",
+      "of": "465862f1",
+      "at": [
+        "charlotte-catholic:families.groups[1].rows[0].label"
+      ]
+    },
+    {
+      "t": "يحضر جميع الطلاب القداس المدرسي. ويفقد طلاب السنتين الثالثة والأخيرة الذين يتغيّبون عن أكثر من قداسين في الفصل الدراسي إعفاءاتهم من الامتحانات.",
+      "of": "713866a6",
+      "at": [
+        "charlotte-catholic:families.groups[1].rows[0].detail"
+      ]
+    },
+    {
+      "t": "اللاهوت",
+      "of": "e179f604",
+      "at": [
+        "charlotte-catholic:families.groups[1].rows[1].label"
+      ]
+    },
+    {
+      "t": "مقرّر في اللاهوت كل فصل دراسي، بما مجموعه 4.0 أرصدة.",
+      "of": "baf234cd",
+      "at": [
+        "charlotte-catholic:families.groups[1].rows[1].detail"
+      ]
+    },
+    {
+      "t": "خلوة واحدة في السنة لكل صف، «إلزامية وجزء من منهج CCHS».",
+      "of": "26a3fa2a",
+      "at": [
+        "charlotte-catholic:families.groups[1].rows[2].detail"
+      ]
+    },
+    {
+      "t": "الخدمة",
+      "of": "b643c704",
+      "at": [
+        "charlotte-catholic:families.groups[1].rows[3].label"
+      ]
+    },
+    {
+      "t": "«ساعات الخدمة شرط على جميع الطلاب، كاثوليكًا كانوا أم غير كاثوليك، للتخرّج من CCHS».",
+      "of": "c1be90f8",
+      "at": [
+        "charlotte-catholic:families.groups[1].rows[3].detail"
+      ]
+    },
+    {
+      "t": "الحياة الروحية",
+      "of": "3a5bea2c",
+      "at": [
+        "charlotte-catholic:families.groups[1].rows[4].label"
+      ]
+    },
+    {
+      "t": "من مسؤوليات الطالب التي يذكرها دليل الطالب: «المشاركة في الأنشطة المتعلّقة بنموّه/نموّها الروحي وبروح المدرسة، ومنها القداس والخلوات».",
+      "of": "2484f52f",
+      "at": [
+        "charlotte-catholic:families.groups[1].rows[4].detail"
+      ]
+    },
+    {
+      "t": "اللاهوت لغير الكاثوليك",
+      "of": "c7b9ad79",
+      "at": [
+        "charlotte-catholic:families.groups[1].rows[5].label"
+      ]
+    },
+    {
+      "t": "لا تذكر الصفحات العامة ما إذا كان الطالب غير الكاثوليكي يدرس مقرّرات اللاهوت نفسها.",
+      "of": "c8f55d9c",
+      "at": [
+        "charlotte-catholic:families.groups[1].rows[5].detail"
+      ]
+    },
+    {
+      "t": "الالتحاق بعد الصف 9",
+      "of": "06b15871",
+      "at": [
+        "charlotte-catholic:families.groups[1].rows[6].label"
+      ]
+    },
+    {
+      "t": "لا تذكر الصفحات العامة مقرّرات اللاهوت التي يجب أن يدرسها طالب يلتحق في الصفوف 10–12.",
+      "of": "ecb9f308",
+      "at": [
+        "charlotte-catholic:families.groups[1].rows[6].detail"
+      ]
+    },
+    {
+      "t": "لأولياء الأمور",
+      "of": "10e32e59",
+      "at": [
+        "charlotte-catholic:families.groups[2].name"
+      ]
+    },
+    {
+      "t": "الحديث عن المدرسة",
+      "of": "a4cf965f",
+      "at": [
+        "charlotte-catholic:families.groups[2].rows[0].label"
+      ]
+    },
+    {
+      "t": "بموجب سياسة التواصل في دليل الطالب، فإن الأسر «لن تسيء إلى الكنيسة أو المدرسة أو موظفيها أو طلابها أو أسرها في أي منتدى عام، بما في ذلك وسائل التواصل الاجتماعي».",
+      "of": "6787d701",
+      "at": [
+        "charlotte-catholic:families.groups[2].rows[0].detail"
+      ]
+    },
+    {
+      "t": "التطوّع",
+      "of": "f328206f",
+      "at": [
+        "charlotte-catholic:families.groups[2].rows[1].label"
+      ]
+    },
+    {
+      "t": "تتبع المدرسة سياسات التطوّع في Diocese of Charlotte. «يجب على جميع المتطوعين التسجيل في حساب CMG Connect وإتمام تدريب Safe Environment».",
+      "of": "98991d07",
+      "at": [
+        "charlotte-catholic:families.groups[2].rows[1].detail"
+      ]
+    },
+    {
+      "t": "للموظفين",
+      "of": "7abf615e",
+      "at": [
+        "charlotte-catholic:families.groups[3].name",
+        "carmel-christian:families.groups[2].name"
+      ]
+    },
+    {
+      "t": "المعلّمون والموظفون",
+      "of": "0f813aa9",
+      "at": [
+        "charlotte-catholic:families.groups[3].rows[0].label",
+        "carmel-christian:families.groups[2].rows[0].label"
+      ]
+    },
+    {
+      "t": "تصف صفحة التوظيف «بيئة غامرة ومتاحة وكاثوليكية أصيلة». ولا تذكر أي شرط إيماني للموظفين.",
+      "of": "479bbe19",
+      "at": [
+        "charlotte-catholic:families.groups[3].rows[0].detail"
+      ]
+    },
+    {
+      "t": "يخدم كل طالب 70 ساعة للتخرّج، مع خدمة في الرعية كل سنة. ويدير Campus Ministry أيضًا حملة لعيد الميلاد مع Catholic Charities، ويخطّط لرحلتين إرساليتين في 2027.",
+      "of": "90f6c6b3",
+      "at": [
+        "charlotte-catholic:service.headline"
+      ]
+    },
+    {
+      "t": "ساعات الخدمة",
+      "of": "670d0fe3",
+      "at": [
+        "charlotte-catholic:service.entries[0].title"
+      ]
+    },
+    {
+      "t": "يقدّم طلاب السنة الأولى 10 ساعات، وطلاب السنوات الثانية والثالثة والأخيرة 20 ساعة كل سنة: 70 إجمالًا. ومن ساعات كل سنة 5 ساعات على الأقل خدمةٌ في الرعية.",
+      "of": "17b86307",
+      "at": [
+        "charlotte-catholic:service.entries[0].text"
+      ]
+    },
+    {
+      "t": "تحدّد صفحتان من صفحات المدرسة الموعد النهائي السنوي في 1 مارس؛ ويذكر دليل الطالب لعام 2026–27 أنه 1 أبريل. ويساعد Campus Ministry الطلاب في إيجاد خدمة، «ومنها ساعات الرعية للطلاب الذين ليست لهم رعية ينتمون إليها».",
+      "of": "154d8211",
+      "at": [
+        "charlotte-catholic:service.entries[0].muted"
+      ]
+    },
+    {
+      "t": "عيد الميلاد مع Catholic Charities",
+      "of": "cc3fa5f4",
+      "at": [
+        "charlotte-catholic:service.entries[1].title"
+      ]
+    },
+    {
+      "t": "«منذ أكثر من 40 عامًا، تتشارك Charlotte Catholic مع Catholic Charities لمساعدة الأسر المحتاجة في موسم عيد الميلاد!»",
+      "of": "bc501deb",
+      "at": [
+        "charlotte-catholic:service.entries[1].text"
+      ]
+    },
+    {
+      "t": "ترسل الأسر ألعابًا وهدايا جديدة للأطفال اللاجئين.",
+      "of": "804a7d09",
+      "at": [
+        "charlotte-catholic:service.entries[1].muted"
+      ]
+    },
+    {
+      "t": "الرعايا والشركاء في المجتمع",
+      "of": "bf8e1903",
+      "at": [
+        "charlotte-catholic:service.entries[2].title"
+      ]
+    },
+    {
+      "t": "يمكن للطلاب الخدمة في سبع رعايا ومع Diocese of Charlotte. ومن الشركاء في المجتمع GiGi’s Playhouse Charlotte وHumane Society of Charlotte وMissionaries of Charity.",
+      "of": "65c60dc7",
+      "at": [
+        "charlotte-catholic:service.entries[2].text"
+      ]
+    },
+    {
+      "t": "أسابيع خدمة كل ربع سنة",
+      "of": "01b7a246",
+      "at": [
+        "charlotte-catholic:service.entries[3].title"
+      ]
+    },
+    {
+      "t": "«في كل ربع سنة، سنخصّص أسبوعًا للعطاء لمنظمات متنوعة». وتساعد الأندية في قيادتها.",
+      "of": "073bacc6",
+      "at": [
+        "charlotte-catholic:service.entries[3].text"
+      ]
+    },
+    {
+      "t": "رحلة إرسالية إلى جمهورية الدومينيكان",
+      "of": "6b9b6b86",
+      "at": [
+        "charlotte-catholic:service.entries[4].title"
+      ]
+    },
+    {
+      "t": "مخطَّط لها في ربيع 2027 في Hogar Immanuel، وهو دار تابعة لـMustard Seed Communities قرب Puerto Plata. وهي «توفّر بيتًا محبًّا ورعاية فردية للأطفال والشباب من ذوي الإعاقة».",
+      "of": "4124f1dd",
+      "at": [
+        "charlotte-catholic:service.entries[4].text"
+      ]
+    },
+    {
+      "t": "يرافق الفريقَ المرشدُ الروحي والمسؤول/ة عن Campus Ministry وشخص بالغ آخر. والأولوية لطلاب السنتين الثالثة والأخيرة. ولا يُطلب من الطلاب جمع التبرعات، والمساعدة المالية متاحة.",
+      "of": "7456a4fa",
+      "at": [
+        "charlotte-catholic:service.entries[4].muted"
+      ]
+    },
+    {
+      "t": "رحلة إرسالية إلى كنتاكي",
+      "of": "347782dc",
+      "at": [
+        "charlotte-catholic:service.entries[5].title"
+      ]
+    },
+    {
+      "t": "رحلة إرسالية داخلية إلى كنتاكي مخطَّط لها في صيف 2027، مع Glenmary Missions.",
+      "of": "cef585f1",
+      "at": [
+        "charlotte-catholic:service.entries[5].text"
+      ]
+    },
+    {
+      "t": "الخدمة جزء من الهوية.",
+      "of": "d2441070",
+      "at": [
+        "charlotte-catholic:service.note.strong"
+      ]
+    },
+    {
+      "t": "«الخدمة في صميم هويتنا بوصفنا كاثوليكًا، ولهذا نجعلها أولوية هنا في Charlotte Catholic».",
+      "of": "c4d79e1c",
+      "at": [
+        "charlotte-catholic:service.note.text"
+      ]
+    },
+    {
+      "t": "يقود المرشد الروحي وموظفو Campus Ministry الحياة الروحية، مع قسمَي اللاهوت والفلسفة. ولكل شخص مذكور هنا بريد إلكتروني على صفحات المدرسة.",
+      "of": "4191351b",
+      "at": [
+        "charlotte-catholic:staff.headline"
+      ]
+    },
+    {
+      "t": "المرشد الروحي (Chaplain)",
+      "of": "f2f2607f",
+      "at": [
+        "charlotte-catholic:staff.people[0].role"
+      ]
+    },
+    {
+      "t": "منسّق/ة Campus Ministry",
+      "of": "43b67818",
+      "at": [
+        "charlotte-catholic:staff.people[1].role"
+      ]
+    },
+    {
+      "t": "مساعد/ة منسّق/ة Campus Ministry",
+      "of": "9af272dd",
+      "at": [
+        "charlotte-catholic:staff.people[2].role"
+      ]
+    },
+    {
+      "t": "رئيس/ة قسم اللاهوت",
+      "of": "2920d538",
+      "at": [
+        "charlotte-catholic:staff.people[3].role"
+      ]
+    },
+    {
+      "t": "معلّم/ة اللاهوت",
+      "of": "df51a13a",
+      "at": [
+        "charlotte-catholic:staff.people[4].role",
+        "charlotte-catholic:staff.people[5].role",
+        "charlotte-catholic:staff.people[6].role",
+        "charlotte-catholic:staff.people[7].role",
+        "charlotte-catholic:staff.people[8].role",
+        "charlotte-catholic:staff.people[9].role",
+        "charlotte-catholic:staff.people[10].role",
+        "charlotte-catholic:staff.people[12].role",
+        "charlotte-catholic:staff.people[13].role"
+      ]
+    },
+    {
+      "t": "معلّم لاهوت، وإكليريكي (طالب كهنوت) في Diocese of Charlotte",
+      "of": "75c80bce",
+      "at": [
+        "charlotte-catholic:staff.people[11].role"
+      ]
+    },
+    {
+      "t": "رئيس/ة قسم الفلسفة؛ St. Augustine Scholars Program",
+      "of": "9e759ed4",
+      "at": [
+        "charlotte-catholic:staff.people[14].role"
+      ]
+    },
+    {
+      "t": "معلّم/ة الفلسفة؛ يدرّس/تدرّس حلقة Sacred Scripture الدراسية في St. Augustine Scholars",
+      "of": "58716b00",
+      "at": [
+        "charlotte-catholic:staff.people[15].role"
+      ]
+    },
+    {
+      "t": "أسئلة الإيمان:",
+      "of": "dc4c6c67",
+      "at": [
+        "charlotte-catholic:staff.note.strong"
+      ]
+    },
+    {
+      "t": "يسمّي دليل الطالب المرشد الروحي جهةَ الاتصال في المسائل الروحية والدينية.",
+      "of": "c0bb432e",
+      "at": [
+        "charlotte-catholic:staff.note.muted"
+      ]
+    },
+    {
+      "t": "يمكن لأولياء الأمور الصلاة في السجود للقربان يوم الجمعة، ومرافقة خلوة السنة الأخيرة، ومساعدة Campus Ministry، وحضور قداديس للأمهات والآباء وأسر طلاب السنة الأخيرة.",
+      "of": "a083cde7",
+      "at": [
+        "charlotte-catholic:parents.headline"
+      ]
+    },
+    {
+      "t": "السجود للقربان يوم الجمعة",
+      "of": "702b1d73",
+      "at": [
+        "charlotte-catholic:parents.entries[0].title"
+      ]
+    },
+    {
+      "t": "«نحتاج إلى وليَّي أمر على الأقل في كل فترة مدتها 45 دقيقة ليكونا حاضرين مع ربّنا، يجلسان ويصلّيان ويتأمّلان». ويستمر السجود للقربان من 8:00 صباحًا إلى 2:30 بعد الظهر.",
+      "of": "5e4566a3",
+      "at": [
+        "charlotte-catholic:parents.entries[0].text"
+      ]
+    },
+    {
+      "t": "مرافقو خلوة السنة الأخيرة",
+      "of": "1450fd4a",
+      "at": [
+        "charlotte-catholic:parents.entries[1].title"
+      ]
+    },
+    {
+      "t": "يطلب Campus Ministry من أولياء الأمور مرافقة خلوة السنة الأخيرة في Camp Thunderbird.",
+      "of": "ee391f5b",
+      "at": [
+        "charlotte-catholic:parents.entries[1].text"
+      ]
+    },
+    {
+      "t": "متطوّعو Campus Ministry",
+      "of": "43a7bb84",
+      "at": [
+        "charlotte-catholic:parents.entries[2].title"
+      ]
+    },
+    {
+      "t": "يمكن لأولياء الأمور المساعدة «في الخدمة والخلوات وغيرها من الفرص لدعم الحياة الروحية للطلاب وهيئة التدريس في CCHS».",
+      "of": "3525937e",
+      "at": [
+        "charlotte-catholic:parents.entries[2].text"
+      ]
+    },
+    {
+      "t": "قداس الأمهات",
+      "of": "53a3a498",
+      "at": [
+        "charlotte-catholic:parents.entries[3].title"
+      ]
+    },
+    {
+      "t": "تُدعى جميع النساء في مجتمع المدرسة إلى قداس للمدرسة كلها ولقاء أخوي في عيد سيدة الرحمة. وفي 2026–27 كان في 24 سبتمبر.",
+      "of": "0dba7050",
+      "at": [
+        "charlotte-catholic:parents.entries[3].text"
+      ]
+    },
+    {
+      "t": "قداس الآباء",
+      "of": "9f39e7c9",
+      "at": [
+        "charlotte-catholic:parents.entries[4].title"
+      ]
+    },
+    {
+      "t": "يذكر تقويم PTO (رابطة أولياء الأمور والمعلّمين) قداسًا للآباء في مارس.",
+      "of": "850b6e8f",
+      "at": [
+        "charlotte-catholic:parents.entries[4].text"
+      ]
+    },
+    {
+      "t": "قداس التخرّج (Baccalaureate Mass)",
+      "of": "c11144b0",
+      "at": [
+        "charlotte-catholic:parents.entries[5].title"
+      ]
+    },
+    {
+      "t": "تستضيف PTO فطور طلاب السنة الأخيرة في نهاية العام وقداس التخرّج في مايو.",
+      "of": "06c1ec58",
+      "at": [
+        "charlotte-catholic:parents.entries[5].text"
+      ]
+    },
+    {
+      "t": "قداس Homecoming",
+      "of": "32ce4277",
+      "at": [
+        "charlotte-catholic:parents.entries[6].title"
+      ]
+    },
+    {
+      "t": "دعا التقويم مجتمع المدرسة إلى قداس Homecoming (العودة) مع الخرّيجين في مصلّى CCHS في أكتوبر 2026.",
+      "of": "b89b5428",
+      "at": [
+        "charlotte-catholic:parents.entries[6].text"
+      ]
+    },
+    {
+      "t": "أسئلة تتركها صفحات المدرسة العامة بلا إجابة، لتطرحها في جولة أو مقابلة.",
+      "of": "0a5de2b7",
+      "at": [
+        "charlotte-catholic:ask.headline",
+        "covenant-day:ask.headline",
+        "carmel-christian:ask.headline"
+      ]
+    },
+    {
+      "t": "هل يجب أن تكون الأسرة كاثوليكية، أو منتمية إلى رعية، لتتقدّم بطلب عبر MACS؟",
+      "of": "4655c0a9",
+      "at": [
+        "charlotte-catholic:ask.questions[0]"
+      ]
+    },
+    {
+      "t": "هل يدرس الطالب غير الكاثوليكي مقرّرات اللاهوت نفسها؟",
+      "of": "f7bec249",
+      "at": [
+        "charlotte-catholic:ask.questions[1]"
+      ]
+    },
+    {
+      "t": "ماذا يدرس في اللاهوت طالب يلتحق في الصفوف 10–12؟",
+      "of": "d42bbcee",
+      "at": [
+        "charlotte-catholic:ask.questions[2]"
+      ]
+    },
+    {
+      "t": "ماذا يجري في خلوة كل صف، وهل توجد رسوم؟",
+      "of": "2d5b62d7",
+      "at": [
+        "charlotte-catholic:ask.questions[3]"
+      ]
+    },
+    {
+      "t": "هل تتضمّن خلوة السنة الأخيرة مبيتًا؟ تقول إحدى صفحات المدرسة ذلك؛ ويقول دليل الطالب إن طلاب السنة الأخيرة يعودون في المساء.",
+      "of": "fa90349e",
+      "at": [
+        "charlotte-catholic:ask.questions[4]"
+      ]
+    },
+    {
+      "t": "كم ساعة خدمة في الرعية مطلوبة: 5 في السنة، أم 10 ابتداءً من السنة الثانية؟ تذكر صفحات المدرسة الرقمين كليهما.",
+      "of": "a098921c",
+      "at": [
+        "charlotte-catholic:ask.questions[5]"
+      ]
+    },
+    {
+      "t": "هل موعد تسليم ساعات الخدمة 1 مارس أم 1 أبريل، وهل تُسجَّل عبر نموذج Google أم على Canvas؟ تذكر صفحات المدرسة الأمرين كليهما.",
+      "of": "510b7f7d",
+      "at": [
+        "charlotte-catholic:ask.questions[6]"
+      ]
+    },
+    {
+      "t": "كم ساعة يُتاح فيها سرّ الاعتراف كل أسبوع؟ تقول إحدى الصفحات ساعتين؛ ويذكر الجدول أربعًا.",
+      "of": "6c84e589",
+      "at": [
+        "charlotte-catholic:ask.questions[7]"
+      ]
+    },
+    {
+      "t": "أين يُقام القداس اليومي، وهل يبدأ قداس المدرسة كلها في الساعة 9:15 أم 9:22؟ يختلف الجدول والتقويم في ذلك.",
+      "of": "e5eb83e5",
+      "at": [
+        "charlotte-catholic:ask.questions[8]"
+      ]
+    },
+    {
+      "t": "هل يُقام قداس للمدرسة كلها كل يوم أربعاء؟ يذكر الجدول قداسًا كل أسبوع، لكن بعض أيام الأربعاء في تقويم المدرسة تخلو منه.",
+      "of": "d58ea3aa",
+      "at": [
+        "charlotte-catholic:ask.questions[9]"
+      ]
+    },
+    {
+      "t": "من يقود الموسيقى في قداس المدرسة كلها؟",
+      "of": "239c9de4",
+      "at": [
+        "charlotte-catholic:ask.questions[10]"
+      ]
+    },
+    {
+      "t": "كيف يُختار Peer Ministers، وما الذي يفعلونه؟",
+      "of": "b72bd70f",
+      "at": [
+        "charlotte-catholic:ask.questions[11]"
+      ]
+    },
+    {
+      "t": "هل يدرس طلاب St. Augustine Scholars مقرّرات اللاهوت الخاصة ببرنامجهم بدلًا من المقرّرات المطلوبة؟",
+      "of": "33921314",
+      "at": [
+        "charlotte-catholic:ask.questions[12]"
+      ]
+    },
+    {
+      "t": "ما الذي يطلبه Catholic School Family Covenant Agreement من الأسر؟",
+      "of": "b67e5939",
+      "at": [
+        "charlotte-catholic:ask.questions[13]"
+      ]
+    },
+    {
+      "t": "هل توجد مجموعة صلاة لأولياء الأمور أو دراسة للكتاب المقدّس؟",
+      "of": "a2b97bb3",
+      "at": [
+        "charlotte-catholic:ask.questions[14]"
+      ]
+    },
+    {
+      "t": "29 نوفمبر 2026",
+      "of": "7a98ecf2",
+      "at": [
+        "charlotte-catholic:ask.asOf"
       ]
     },
     {
@@ -2169,14 +3650,6 @@
       ]
     },
     {
-      "t": "بعد التسجيل",
-      "of": "f37bf47d",
-      "at": [
-        "covenant-day:families.groups[1].name",
-        "carmel-christian:families.groups[1].name"
-      ]
-    },
-    {
       "t": "طلاب المرحلة الثانوية «يجب أن يكونوا مسجّلين في مقرّر للكتاب المقدّس كل سنة».",
       "of": "e6604454",
       "at": [
@@ -2534,14 +4007,6 @@
       "of": "601d121c",
       "at": [
         "covenant-day:parents.entries[3].text"
-      ]
-    },
-    {
-      "t": "أسئلة تتركها صفحات المدرسة العامة بلا إجابة، لتطرحها في جولة أو مقابلة.",
-      "of": "0a5de2b7",
-      "at": [
-        "covenant-day:ask.headline",
-        "carmel-christian:ask.headline"
       ]
     },
     {
@@ -3655,20 +5120,6 @@
       "of": "10e9df84",
       "at": [
         "carmel-christian:families.groups[1].rows[4].detail"
-      ]
-    },
-    {
-      "t": "للموظفين",
-      "of": "7abf615e",
-      "at": [
-        "carmel-christian:families.groups[2].name"
-      ]
-    },
-    {
-      "t": "المعلّمون والموظفون",
-      "of": "0f813aa9",
-      "at": [
-        "carmel-christian:families.groups[2].rows[0].label"
       ]
     },
     {

@@ -1883,7 +1883,7 @@ export const VALUE_METRICS: ValueMetric[] = [
       // See source-material/student-clubs/cannon/…Clubs Redesign Deep Research.md
       cannon: '~10k service hrs', // ~10,000 service hours/year (Upper School)
       'charlotte-christian': null, // no participation figure published
-      'charlotte-catholic': '100% service', // structurally true rather than a survey result: 70 approved service hours over four years is a GRADUATION REQUIREMENT (10 hrs Fr, 20 So/Jr/Sr, >=5 parish hrs/yr, due March 1)
+      'charlotte-catholic': '100% service', // structurally true rather than a survey result: 70 approved service hours over four years is a GRADUATION REQUIREMENT (10 hrs Fr, 20 So/Jr/Sr, >=5 parish hrs/yr, due March 1 on two school pages, April 1 in the 2026-27 Handbook)
       'covenant-day': null, // no club-participation figure published (the school's 82% figure is athletics)
       'carmel-christian': null, // no club-participation rate published
       'charlotte-country-day': '~50% mentor weekly', // ~half of juniors/seniors mentor weekly
@@ -1897,7 +1897,7 @@ export const VALUE_METRICS: ValueMetric[] = [
       'charlotte-catholic': {
         kind: 'scope',
         text:
-          '100% is structurally true rather than a survey result: 70 approved service hours over four years is a graduation requirement at CCHS (10 hours in 9th grade, 20 in each of 10th-12th, at least 5 parish hours a year, submitted by March 1).',
+          '100% is structurally true rather than a survey result. 70 approved service hours over four years is a graduation requirement at CCHS. That is 10 hours in 9th grade and 20 in each of 10th-12th, with at least 5 parish hours a year. Hours are due March 1, or April 1 in the 2026–27 handbook.',
       },
       cannon: {
         kind: 'scope',

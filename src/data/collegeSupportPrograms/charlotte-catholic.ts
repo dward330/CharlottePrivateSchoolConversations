@@ -49,6 +49,9 @@ const GUIDE =
 const COMMONAPP =
   'https://www.charlottecatholic.org/departments/counseling/college-planning-grades-9-12/common-app-essay-prompts'
 const NCSU = 'https://admissions.ncsu.edu/venue/charlotte-catholic-high-school/'
+const NEW_FAMILY = 'https://www.charlottecatholic.org/about-us/new-family-resources'
+const HANDBOOK_2627 =
+  'https://resources.finalsite.net/images/v1792434010/charlottecatholicorg/dyhoar9lun1tsumzcefl/Handbook2026-27-rev1.pdf'
 
 /* The 200 institutions CCHS graduates matriculated to across the Classes of
    2023–2026: the 2025-26 profile's Classes 2023–2025 list (169) merged with the
@@ -474,7 +477,7 @@ export const charlotteCatholic: CollegeSupportProgram = {
           'Placement is set by prior coursework, standardized testing and teacher feedback rather than by student request.',
           'Honors access is capped at one course.',
           'Philosophy (0.5 credit) is taken in freshman year starting with the Class of 2028.',
-          'Service begins immediately — 10 hours due, at least 5 of them parish service, by March 1.',
+          'Service begins immediately — 10 hours due, at least 5 of them parish service, by March 1 (the 2026–27 handbook says April 1).',
         ],
         note: 'Focus: establish the weighted GPA that the decile chart will later place.',
       },
@@ -505,7 +508,7 @@ export const charlotteCatholic: CollegeSupportProgram = {
           'Four AP courses in senior year completes the "most demanding" load.',
           'The counseling office publishes the Common Application essay prompts and supports drafting against them.',
           'Transcripts carry the weighted GPA and no rank; the decile chart travels with the profile.',
-          'Final service hours are due March 1, completing the 70-hour graduation requirement.',
+          'Final service hours are due March 1 (April 1 in the 2026–27 handbook), completing the 70-hour graduation requirement.',
           'Dual Enrollment (college courses taken while in high school) through Central Piedmont Community College opens. Students take one course per semester on their own schedule, with the same extra quality point as AP and Honors.',
         ],
       },
@@ -543,6 +546,8 @@ export const charlotteCatholic: CollegeSupportProgram = {
       { label: 'charlottecatholic.org — Meet our counselors', url: COUNSELORS },
       { label: 'charlottecatholic.org — Common App essay prompts', url: COMMONAPP },
       { label: 'admissions.ncsu.edu — Charlotte Catholic High School visit venue', url: NCSU },
+      { label: 'charlottecatholic.org — New Family Resources (service hours)', url: NEW_FAMILY },
+      { label: 'charlottecatholic.org — Student Handbook 2026-27 (PDF)', url: HANDBOOK_2627 },
     ],
   },
 
