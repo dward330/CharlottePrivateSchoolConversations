@@ -525,7 +525,7 @@ catalog row raised in Phase 1 left as it is.
   is red only on `check:live`'s same two Clubs stamps × 9 locales. The eight checks after it, plus
   `check:consistency`, `check:schema`, `check:seo` and `check:matrices`, pass. Both changes show
   in the rebuilt page dump.
-- These two changes are **not** adversarially re-reviewed (the two-pass cap is spent).
+- These two changes are **not** adversarially re-reviewed (the two-pass cap is spent). *(Superseded: the developer asked for a third pass, recorded below, which confirmed both.)*
 
 ### Service deadline: both dates shown (user, 2026-11-29)
 
@@ -552,7 +552,8 @@ All four files pass plain language and `tsc -b` is clean. Phase 2 grows by eight
 more in Clubs (7/7 in all, with the catalog line from the re-review), two in College Support
 and one in metric-values. These counts were
 measured with `i18n_splice_work.mjs --dry-run` on `es`, and the Phase 2 steps above are updated to
-match. Not adversarially re-reviewed (the two-pass cap is spent). The other disagreements
+match. Not adversarially re-reviewed at the time *(superseded: the developer-requested third pass
+below reviewed it)*. The other disagreements
 (parish hours, senior retreat, Confession hours, the Mass start time) stay as the faith area's rule
 has them: the card prints the published fact and Ask the School carries the question.
 
@@ -573,5 +574,21 @@ citations) were confirmed right.
   **Fixed**: a dated update with the three current pages, their URLs and verbatim lines.
 - #5, minor: this plan said "still exactly 2 dropped and 2 added" and listed two answered Open
   questions as open. **Fixed**.
+
+These fixes were reviewed by the fourth pass below. Open: none.
+
+### Re-review 2026-11-29 (developer-requested fourth pass)
+
+Scope: `git diff 50c7ad9c..4a01bbc4`, the third pass's fixes. All five confirmed right. 3 found,
+3 confirmed, 0 rejected, 3 fixed, 0 declined.
+- #1, minor: the Clubs research note was edited without re-running the ingest, so the generated
+  note and `src/content` chunk still gave March 1 alone. **Fixed**: `build_docs.py student-clubs`
+  and `build_site_content.py`. Only Charlotte Catholic's note and chunk are kept. The twelve
+  date-only note rebuilds and a `schools.json` reorder (no document was added) were restored.
+- #2, minor: two notes in this plan still said these changes were never re-reviewed. **Fixed**:
+  marked superseded.
+- #3, minor: the Club Catalog's source line cited neither the 2026-27 Handbook nor a page giving
+  March 1. **Fixed**: it adds "New Family Resources; 2026-27 Student Handbook (PDF)". The line is
+  not extracted, so the Phase 2 counts are unchanged.
 
 These fixes are not re-reviewed (fixed, not re-reviewed). Open: none.

@@ -787,7 +787,7 @@ const CHARLOTTE_CATHOLIC: ClubCatalog = {
     },
   ],
   source:
-    'charlottecatholic.org — Clubs directory (Campus Ministry), parsed from raw HTML; School Profile 2025-2026 (PDF)',
+    'charlottecatholic.org — Clubs directory (Campus Ministry), parsed from raw HTML; School Profile 2025-2026 (PDF); New Family Resources; 2026-27 Student Handbook (PDF)',
 }
 
 // ── Trinity Episcopal ── the single-source roster, and the sharpest example of

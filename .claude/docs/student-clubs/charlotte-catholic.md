@@ -1,5 +1,5 @@
 # Charlotte Catholic High School — Student Clubs
-> Distilled from 2 source document(s) in `source-material/student-clubs/charlotte-catholic/`. Auto-extracted full text, lightly cleaned. Rebuilt 2026-11-23.
+> Distilled from 2 source document(s) in `source-material/student-clubs/charlotte-catholic/`. Auto-extracted full text, lightly cleaned. Rebuilt 2026-11-29.
 **Documents:** Governance Web Check 2026, Club Catalog and Overview
 
 
@@ -90,6 +90,23 @@ From the Student Handbook (S2), verbatim in substance:
  and approved.
 - **Documentation:** students document the activity on Canvas; pictures may be included.
 - **Campus Ministry assists** students in finding service opportunities.
+
+**Update, 2026-11-29 (plan `cchsfaithlife`).** The school's current pages, re-read with `curl`
+the same day, disagree on the deadline and on where hours are logged, so the app now gives both:
+- New Family Resources (https://www.charlottecatholic.org/about-us/new-family-resources):
+ "Each year service hours must be submitted by March 1st to be logged and approved." and
+ "Students will be required to document the service activity (pictures may be included) on
+ Canvas."
+- Student Service Hours (https://www.charlottecatholic.org/departments/campus-ministry/student-service-hours):
+ "submitted by March 1st", but documented "on the google submission form".
+- 2026-27 Student Handbook, rev1
+ (https://resources.finalsite.net/images/v1792434010/charlottecatholicorg/dyhoar9lun1tsumzcefl/Handbook2026-27-rev1.pdf):
+ "Each year service hours must be submitted by April 1st.", documented "on Canvas through
+ their respective Theology classes".
+
+The Service card's rows now cite New Family Resources in place of the 2025-26 Handbook. The full
+record is under `### Re-verification 2026-11-29 (plan cchsfaithlife, implement)` in
+`source-material/faith-spiritual-life/charlotte-catholic/Charlotte Catholic - Faith and Spiritual Life - Official Site Research.md`.
 
 Because service is a condition of graduation, the school profile's claim of **100%
 community service participation** is structurally true rather than a survey result.
@@ -248,6 +265,9 @@ which is recent, dated and independently verifiable.
 - https://resources.finalsite.net/images/v1753815058/charlottecatholicorg/f73esbbzrom3skvql13w/25-26StudentHandbookFinal.pdf
 - https://resources.finalsite.net/images/v1756128027/charlottecatholicorg/f5yfsecttu3cgmmtsh3f/CCHSSchoolProfile25-26FinalforOnline.pdf
 - https://resources.finalsite.net/images/v1771958102/charlottecatholicorg/ggbqwr7ecdypclivyab5/2026-2027CurriculumGuideedited.pdf
+- https://resources.finalsite.net/images/v1792434010/charlottecatholicorg/dyhoar9lun1tsumzcefl/Handbook2026-27-rev1.pdf
 - https://www.catholicnewsherald.com/faith/147-news/school-header/1702-charlotte-catholic-debate-speech-team-brings-home-more-awards
+- https://www.charlottecatholic.org/about-us/new-family-resources
 - https://www.charlottecatholic.org/community/parents/parent-information-guide/student-life-cougar-passes-student-passes
 - https://www.charlottecatholic.org/departments/campus-ministry/clubs
+- https://www.charlottecatholic.org/departments/campus-ministry/student-service-hours
