@@ -476,7 +476,7 @@ npm run design:capture -- '--page' '/school/hickory-grove-christian/' '--name' '
 # Faith & Spiritual Life Section - Covenant Day (plan cdfaithlife; the statement-of-faith list, its heading, and Retreats)
 npm run design:capture -- '--page' '/school/covenant-day/' '--name' 'Faith & Spiritual Life Section - Covenant Day' '--out' <out> '--refs' 'Covenant Day (the statement-of-faith list, Retreats, outcomes)' '--sha' '866dc3c4' '--area' 'faith-spiritual-life'
 
-# Faith & Spiritual Life Section - Carmel Christian (plan cmfaithlife; the Sponsoring Church card, only Carmel holds it)
+# Faith & Spiritual Life Section - Carmel Christian (plan cmfaithlife; the Sponsoring Church card, first held by Carmel)
 npm run design:capture -- '--page' '/school/carmel-christian/' '--name' 'Faith & Spiritual Life Section - Carmel Christian' '--out' <out> '--refs' 'Carmel Christian (Sponsoring Church, statement of faith with a mid-article gap)' '--sha' 'ebbe7628' '--area' 'faith-spiritual-life'
 
 # Admissions Section - Covenant Day (plan cdfaithlife; contact lines with email links)

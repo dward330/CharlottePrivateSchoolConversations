@@ -161,7 +161,8 @@ sibling card or becomes a question.
 cards each file in `src/data/faithLife/` holds and take the lowest. **GO** when all four
 hold:
 
-1. the school publishes a mission or belief page that can fill What the School Believes;
+1. the school publishes a mission or belief page that can fill What the School Believes,
+   or the lead when that card is omitted (see Step 6, No statement of faith);
 2. at least **two** of Chapel & Worship, Bible & Faith Classes and Retreats are verified
    with a division or grade and a day, time, course or place;
 3. the school can fill at least **60% of the thinnest shipped school's card count**,

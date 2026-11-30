@@ -108,7 +108,7 @@ export const charlotteCatholic: FaithLifeProgram = {
         chip: { word: 'all' },
         title: 'Morning prayer',
         text: 'Each day begins in homeroom with “attendance, morning prayer, and announcements.”',
-        muted: 'The student handbook prints 18 prayers, from the Our Father to the Nicene Creed. Each month, the school spotlights a virtue.',
+        muted: 'The student handbook prints 18 prayers, from the Our Father to the Morning Offering, including the Nicene Creed. Each month, the school spotlights a virtue.',
       },
       {
         chip: { word: 'yearly' },
@@ -128,7 +128,7 @@ export const charlotteCatholic: FaithLifeProgram = {
     sources: [CM_SCHEDULE, PIG_CM, HANDBOOK, NEW_FAMILY, CALENDAR, ARTS, CM],
     verify: [
       'All-School Mass time is not printed: the Campus Ministry Schedule says "WED - All School Mass 9:15am"; every calendar entry says "9:22 AM - 10:22 AM". On Ask the School.',
-      'INFERENCE, not printed: the calendar lists 25 All-School Masses for 2026-27, 20 on Wednesdays; several school-week Wednesdays have none. "Weekly" is the Parent Information Guide’s own word ("All-school Mass will be offered weekly").',
+      'INFERENCE, not printed: the calendar lists 25 All-School Masses for 2026-27, 20 on Wednesdays; several school-week Wednesdays have none. "Weekly" is the Parent Information Guide’s own word ("All-school Mass will be offered weekly"), and the schedule page lists it every Wednesday. The card prints the schedule; weeks with no All-School Mass are on Ask the School.',
       '"in the Gym": the place on the Campus Ministry calendar grid. Where daily, break and Friday Masses are said is not stated; on Ask the School.',
       'Confession: the Parent Information Guide says "two hours per week"; the schedule lists four one-hour slots. The card prints the schedule; the conflict is on Ask the School.',
       '"optional": "All-school Mass will be offered weekly with the optional daily Mass offered." (Parent Information Guide).',
@@ -198,7 +198,7 @@ export const charlotteCatholic: FaithLifeProgram = {
       'Ethics (505) is a philosophy elective with no grade printed in the guide; not listed.',
       'Not stated: the theology rule for a student who joins after grade 9, and whether a non-Catholic student takes the same courses. Both on Ask the School and on What It Asks of Families.',
       'The 051 course text in the guide lists vocations by name; the card uses the shorter shipped Course Offerings description.',
-      'Second place: Course Offerings lists the same 15 theology courses (it also lists World Religions); titles match.',
+      'Second place: Course Offerings lists the same 14 theology courses; titles match.',
     ],
   },
 
@@ -331,7 +331,7 @@ export const charlotteCatholic: FaithLifeProgram = {
       'ABOUT carries the lead’s mission quote: the Beliefs card is omitted (user, 2026-11-29).',
       'MACS: "In 1992, all of the Charlotte area Catholic schools consolidated into the Mecklenburg Area Catholic Schools system…" and "MACS established a capital fee in 1992 that is paid annually by each school family." (/community/fac/tradition). The fee amount is not printed.',
       '"CSO": the Advisory Council page uses the abbreviation; the Strategic Framework spells out "Catholic Schools Office". "appointed by Mr. Telford" — the Principal (Leadership page).',
-      'Concern ladder: the Handbook’s "Diocese of Charlotte Catholic Schools School Communication Guidelines" ("Effective Date: June 16, 2026"), steps 1–7, Student/Parent to Bishop. The card skips step 1 and shortens steps 2 and 4.',
+      'Concern ladder: the Handbook’s "Diocese of Charlotte Catholic Schools School Communication Guidelines" ("Effective Date: June 16, 2026"), steps 1–7, Student/Parent to Bishop. The card skips step 1 and shortens steps 2, 4 and 5.',
       'LEAD, not printed: the "Participating Catholic" and "Community" rates, read by eye from the image-only MACS 2026-2027 Tuition & Fee Schedule; the Sep 9, 2025 Superintendent letter on the President-Principal model.',
       'The diocese and MACS sites were not read: only the school’s pages are evidence.',
       'Card title is the shared "Sponsoring Church" chrome; a diocese goes on this card per the /faith-life skill.',
@@ -546,6 +546,7 @@ export const charlotteCatholic: FaithLifeProgram = {
       'Are service hours due March 1 or April 1, and are they logged on a Google form or on Canvas? The school’s pages give both.',
       'How many hours of Confession are offered each week? One page says two; the schedule lists four.',
       'Where is daily Mass said, and does All-School Mass start at 9:15 or 9:22? The schedule and the calendar differ.',
+      'Is there an All-School Mass every Wednesday? The schedule lists one each week, but some Wednesdays on the school calendar have none.',
       'Who leads the music at All-School Mass?',
       'How are Peer Ministers chosen, and what do they do?',
       'Do St. Augustine Scholars take their program’s theology courses in place of the required ones?',
