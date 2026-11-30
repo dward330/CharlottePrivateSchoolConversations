@@ -1,11 +1,11 @@
 ---
 name: tesfaithlife
 title: Add Trinity Episcopal School to Faith & Spiritual Life (ten cards, no Sponsoring Church, no belief statement)
-status: english-done
+status: implemented
 phases: 2
 created: 2026-11-30
 branch: feat/tesfaithlife
-prs: []
+prs: [546]
 ---
 
 # Add Trinity Episcopal School to Faith & Spiritual Life
