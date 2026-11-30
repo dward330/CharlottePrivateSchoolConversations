@@ -1,7 +1,7 @@
 ---
 name: cchsfaithlife
 title: Add Charlotte Catholic High School to Faith & Spiritual Life (ten cards, no Beliefs card), and fix two Clubs sentences
-status: in-progress
+status: english-done
 phases: 2
 created: 2026-11-29
 branch: feat/cchsfaithlife
@@ -371,7 +371,7 @@ No chrome key changes. For the mechanism, see `.claude/docs/prose-translation-ar
       - [ ] Sponsoring Church shows "Diocese of Charlotte." and six rows.
       - [ ] Families shows **9 PUBLISHED and 6 NOT STATED**, computed, in four groups, with the legend.
       - [ ] Sixteen people, all with mailto links. The chaplain's goes to `rcdoc.org`.
-      - [ ] Fourteen questions, and "Research current as of November 29, 2026".
+      - [ ] Fifteen questions (fourteen as planned, plus one added at review), and "Research current as of November 29, 2026".
       - [ ] `#3a759e` with `#75b2dd`: the gold rule under the heading and the card top line are visible
             on light, and the dark-mode ink (75% gold) reads clearly. If either fails, raise it with the
             user rather than picking another hex.
@@ -445,9 +445,41 @@ For the user at the English review. Each has a default.
 - **Step 8, one more README sentence.** The "Eleven cards" paragraph said no school but
   Carmel holds Sponsoring Church, which this school makes false; it now names Charlotte
   Catholic too. The same sentence in `design-sync.md` ("which only Carmel holds") was fixed in
-  step 10.
+  step 10, and a second copy in its capture-command heading at review (pass 1, #4).
 - **Step 3 skipped** by its own rule: built the same day as the re-verification (2026-11-29).
 - **Step 11, `check:live`** is red only on the two re-worded Clubs stamps × 9 locales, as the
   plan expects. The build chain stops there, so the eight checks after it were run by hand:
   `check:chrome`, `check:runtime`, `check:moneytext`, `check:dates`, `check:spans`,
   `check:news`, `check:photos`, `check:cardlink`, all green.
+
+### Adversarial review 2026-11-29
+
+Commit reviewed: `0db804b4`. Fixes: `ef8795e0` (pass 1) and the plan-record commit after it
+(pass 2).
+
+**Pass 1:** 6 found, 6 confirmed, 0 rejected, 6 fixed, 0 declined.
+- #1 (R1), must-fix: Morning prayer gave the handbook's 18 prayers as running "to the Nicene
+  Creed"; the list ends with the Morning Offering. **Fixed**: "…from the Our Father to the
+  Morning Offering, including the Nicene Creed."
+- #2 (R2), should-fix: "every school day" and the `5` tile follow the weekly schedule, but the
+  school calendar has school-week Wednesdays with no All-School Mass. **Fixed**: the schedule's
+  facts stay; Ask the School gains a 15th question on weeks with no All-School Mass, and the
+  `verify` note says so.
+- #3 (R3), should-fix: the `/faith-life` skill's GO test 1 required a page that can fill What
+  the School Believes, against the new no-statement rule. **Fixed**: "or the lead when that card
+  is omitted (see Step 6, No statement of faith)".
+- #4 (R4), minor: a second "only Carmel holds it" in the `design-sync.md` capture heading.
+  **Fixed**: "first held by Carmel".
+- #5 (R5), minor: a dev-only `verify` note said Course Offerings has 15 theology courses plus
+  World Religions. **Fixed**: 14, no World Religions.
+- #6 (R6), minor: a dev-only `verify` note said the concern ladder shortens steps 2 and 4.
+  **Fixed**: 2, 4 and 5.
+
+**Pass 2** (fix diff `0db804b4..ef8795e0`): 1 found, 1 confirmed, 0 rejected, 1 fixed, 0
+declined. All six pass-1 fixes confirmed right.
+- #1 (P2-R1), minor: this plan's checklist still said fourteen questions. **Fixed** (fixed, not
+  re-reviewed): the checklist line above now says fifteen. The planning `BRIEF.md` and
+  `charlotte-catholic.draft.ts` stay as planning snapshots; the data file now differs from the
+  draft at the prayer line and the Ask the School list.
+
+Open: none.
