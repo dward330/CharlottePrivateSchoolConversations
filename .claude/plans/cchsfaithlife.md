@@ -237,7 +237,9 @@ the hand-back, list the Open questions below. Nothing below runs until the user 
 
 Scope:
 - the `faith-spiritual-life` prose overlay in every `PROSE_TRANSLATED` locale;
-- the two re-worded `student-clubs` units.
+- six re-worded `student-clubs` units, two `college-support` units and one `metric-values`
+  unit (the two planned Clubs units, plus seven from the English review's service-deadline
+  fix, 2026-11-29; see Implementation notes).
 
 No chrome key changes. For the mechanism, see `.claude/docs/prose-translation-architecture.md` and
 `src/data/overlays/NOTES.md`.
@@ -277,19 +279,29 @@ No chrome key changes. For the mechanism, see `.claude/docs/prose-translation-ar
    - Use **one translator per locale, each writing only its own file** (memory
      `parallel-locale-agents-collide`), or a stamp→translation map applied centrally by stamp. Give each the
      Student-name rule and the E-for-everyone rule.
-3. **Clubs units.** For each locale:
-   - Splice `--topic student-clubs`. Expect exactly **2 dropped and 2 added**:
-     `charlotte-catholic:affinity.umbrella.detail` and `charlotte-catholic:service.programs[1].detail`.
+3. **Clubs, College Support and Compare units.** For each locale:
+   - Splice `--topic student-clubs`. Expect exactly **6 dropped and 6 added** (measured with
+     `--dry-run` on `es`, 2026-11-29): `charlotte-catholic:affinity.umbrella.detail`,
+     `service.programs[1].detail`, `service.subhead`, `service.programs[4].valueLabel`,
+     `service.programs[4].detail` and `service.footnote`.
+   - Splice `--topic college-support`. Expect exactly **2 dropped and 2 added**: the grade-9 and
+     grade-12 timeline lines that now give March 1 and the handbook's April 1.
+   - Splice `--topic metric-values`. Expect exactly **1 dropped and 1 added**: Charlotte Catholic's
+     service-row tip (`quals.charlotte-catholic.text`), now four short sentences.
    - Re-translate each from that locale's old rendering
-     (`git show main:src/data/overlays/work/student-clubs.<lang>.json`). Change only what the English
-     changed: the two sentences become the Peer Ministers quote, and the "diocesan requirement" clause goes.
+     (`git show main:src/data/overlays/work/<topic>.<lang>.json`). Change only what the English
+     changed. The two planned Clubs sentences become the Peer Ministers quote, and the "diocesan
+     requirement" clause goes. The other seven now give both deadlines (March 1 on two school
+     pages, April 1 in the 2026–27 handbook), and the Clubs deadline row also gives both places hours are
+     logged (Canvas or a Google form). Dates follow NOTES.md's "Dates and session labels".
 4. **Build the overlays.** For each locale, run
    `node scripts/i18n_build_overlay.mjs --topic faith-spiritual-life --lang <code>` and
-   `node scripts/i18n_build_overlay.mjs --topic student-clubs --lang <code>`. Then assert by stamp (as
+   `node scripts/i18n_build_overlay.mjs --topic student-clubs --lang <code>`, and the same for
+   `--topic college-support` and `--topic metric-values`. Then assert by stamp (as
    NOTES.md describes, since `check_work_integrity` cannot validate a new-school splice):
    - 0 lost;
    - 0 changed `t` on the other four faith schools;
-   - in Clubs, only the 2 expected units changed;
+   - only the expected units changed: 6 in Clubs, 2 in College Support, 1 in metric-values;
    - every new unit non-empty;
    - none byte-identical to its English except agreed keeps (names and course titles).
 5. **RTL and range checks in a browser.** In `fa` and `ar`, at 1280 and 390, every card open, check:
@@ -338,7 +350,8 @@ No chrome key changes. For the mechanism, see `.claude/docs/prose-translation-ar
 | `.claude/docs/DATA-SCHEMA.md`, `scripts/card_link_names.json` (if asked) | regenerated |
 | `.claude/docs/design-sync.md` | edit: school names, Held-by counts; Home note (Phase 2) |
 | `src/data/overlays/work/faith-spiritual-life.<lang>.json`, `src/data/overlays/faith-spiritual-life.<lang>.json` (9 + 9) | Phase 2: spliced, translated, rebuilt |
-| `src/data/overlays/work/student-clubs.<lang>.json`, `src/data/overlays/student-clubs.<lang>.json` (9 + 9) | Phase 2: 2 units re-translated, rebuilt |
+| `src/data/overlays/work/student-clubs.<lang>.json`, `src/data/overlays/student-clubs.<lang>.json` (9 + 9) | Phase 2: 6 units re-translated, rebuilt |
+| `src/data/overlays/work/college-support.<lang>.json` + overlay, `metric-values.<lang>.json` + overlay (9 + 9 each) | Phase 2: 2 and 1 units re-translated, rebuilt (English-review addition) |
 | `src/data/overlays/NOTES.md` | Phase 2: rollout note, plus any RTL rewording |
 | Claude Design: `Home.dc.html`, `As Built - Index.md` | re-captured in Phase 2 |
 | `.claude/plans/INDEX.md`, this plan, `cchsfaithlife-data/` | status and notes |
@@ -389,8 +402,8 @@ No chrome key changes. For the mechanism, see `.claude/docs/prose-translation-ar
 
 ### Phase 2 — Locales
 
-- [ ] The faith splice reports 0 dropped in all nine locales. The Clubs splice reports exactly 2 dropped
-      and 2 added. The step-4 by-stamp assertions pass.
+- [ ] The faith splice reports 0 dropped in all nine locales. The splices report exactly 6/6 for
+      Clubs, 2/2 for College Support and 1/1 for metric-values. The step-4 by-stamp assertions pass.
 - [ ] `npm run build` is green, including `check:live` (now green), `check:runtime`, `check:dates` and
       `check:moneytext`.
 - [ ] `check:fr`, `check:bidi`, `check:fa` and `check:hi` pass.
@@ -401,7 +414,8 @@ No chrome key changes. For the mechanism, see `.claude/docs/prose-translation-ar
       translated, the step-5 quote endings and ranges are not reversed in RTL, and overflow is 0. Run
       `npm run audit:daterender` and `npm run audit:moneyrender` on the changed cards (with
       `npm run build && npx vite preview`).
-- [ ] The two Clubs units render translated in `es` and `fa`.
+- [ ] The six Clubs units, the two College Support timeline lines and the Compare service tip
+      render translated in `es` and `fa`, with both deadlines.
 - [ ] `design:verify` passes for the re-captured *Home*.
 
 ## Risks
@@ -511,3 +525,29 @@ catalog row raised in Phase 1 left as it is.
   `check:consistency`, `check:schema`, `check:seo` and `check:matrices`, pass. Both changes show
   in the rebuilt page dump.
 - These two changes are **not** adversarially re-reviewed (the two-pass cap is spent).
+
+### Service deadline: both dates shown (user, 2026-11-29)
+
+The user asked for the school's pages' disagreement on the service-hour deadline and logging to
+be fixed. Charlotte Catholic's pages can't be changed, so every place on its page that stated one
+side as settled now gives both:
+- **Clubs Service card:** the subhead, the deadline row and the footnote.
+  - The row's label is now "deadline on two school pages", and its detail gives March 1 (New
+    Family Resources, Student Service Hours), April 1 (the 2026-27 Handbook), and both places
+    hours are logged (Canvas, or a Google form).
+  - The figure stays `March 1`. `value` is a figure field, so "March 1 or April 1" there would
+    render untranslated "or".
+  - The card's sources add the 2026-27 Handbook.
+- **College Support:** the grade-9 and grade-12 timeline lines. The counseling card's sources add
+  New Family Resources and the 2026-27 Handbook.
+- **Faith Service & Missions:** the muted line now gives both dates. Ask the School keeps its
+  question.
+- **Compare:** the service-row tip in `metricValues.ts`, rewritten into four short sentences so it
+  passes plain language.
+
+All four files pass plain language and `tsc -b` is clean. Phase 2 grows by seven units: four
+more in Clubs (6/6 in all), two in College Support and one in metric-values. These counts were
+measured with `i18n_splice_work.mjs --dry-run` on `es`, and the Phase 2 steps above are updated to
+match. Not adversarially re-reviewed (the two-pass cap is spent). The other disagreements
+(parish hours, senior retreat, Confession hours, the Mass start time) stay as the faith area's rule
+has them: the card prints the published fact and Ask the School carries the question.

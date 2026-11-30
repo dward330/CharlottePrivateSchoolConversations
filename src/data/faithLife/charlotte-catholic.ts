@@ -396,7 +396,7 @@ export const charlotteCatholic: FaithLifeProgram = {
         chip: { band: '9–12' },
         title: 'Service hours',
         text: 'Freshmen submit 10 hours, and sophomores, juniors and seniors 20 hours each year: 70 in all. At least 5 hours each year are parish service.',
-        muted: 'Hours are due by March 1st each year. Campus Ministry helps students find service, “including parish hours for students that do not have a home parish.”',
+        muted: 'Two school pages set the yearly deadline at March 1; the 2026–27 handbook says April 1. Campus Ministry helps students find service, “including parish hours for students that do not have a home parish.”',
       },
       {
         chip: { word: 'yearly' },
@@ -433,7 +433,7 @@ export const charlotteCatholic: FaithLifeProgram = {
     sources: [SERVICE_HOURS, SERVICE_OPPS, TRIPS, TRIP_FAQ, HANDBOOK, PROFILE],
     verify: [
       'Conflict: parish hours are "at least 5" a year on the Student Service Hours page, the Handbook and New Family Resources, but the Parent Information Guide says "at least 10 of which are to be parish hours" for grades 10–12. On Ask the School.',
-      'Conflict: "submitted by March 1st" (Student Service Hours page, New Family Resources) vs "submitted by April 1st" (2026-27 Handbook). The card prints the menu page; on Ask the School.',
+      'Conflict: "submitted by March 1st" (Student Service Hours page, New Family Resources) vs "submitted by April 1st" (2026-27 Handbook). The card prints both dates (user, 2026-11-29); the question is also on Ask the School.',
       'Conflict: hours go "on the google submission form" (Student Service Hours) or "on Canvas through their respective Theology classes" (Handbook). Not printed; on Ask the School.',
       'Seven parishes: St. Matthew, St. Gabriel, St. Ann, St. Vincent de Paul, St. Patrick Cathedral, St. Peter, St. Mark (Service Hour Opportunities, updated November 17, 2026).',
       'Mission trip: "Mustard Seed Ministries" in the page intro, "Mustard Seed Communities" in the FAQ and the FAQ PDF. The card uses Communities. No trip cost is published ("The final CCHS trip cost will be posted at a later time."). Exact dates are not printed.',

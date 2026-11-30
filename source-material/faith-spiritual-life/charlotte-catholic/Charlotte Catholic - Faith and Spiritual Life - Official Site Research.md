@@ -1012,3 +1012,8 @@ Re-read for the Student Clubs Service card, which the user asked to re-cite from
 - **2026-27 Student Handbook (rev1)**: "Each year service hours must be submitted by April
   1st." and documentation "on Canvas through their respective Theology classes". Unchanged
   (Conflicts 3 and 4 stand).
+
+Where this is used: the user asked the page to show the disagreement rather than pick a side
+(2026-11-29). The Student Clubs Service card, the College Support timeline, the Faith Service &
+Missions card and the Compare service tip now give March 1 (New Family Resources, Student Service
+Hours) and April 1 (the 2026-27 Handbook), and the Clubs card gives both logging places.

@@ -16,7 +16,8 @@
 //
 // ⚠️ Service is a GRADUATION REQUIREMENT here, not a voluntary programme:
 // 70 approved hours over four years, at least 5 of them parish service each
-// year, submitted by March 1. That is why the school can claim 100%
+// year, due March 1 on two school pages and April 1 in the 2026-27 Handbook
+// (the card says both). That is why the school can claim 100%
 // participation — it is structurally true rather than a survey result.
 //
 // See source-material/student-clubs/charlotte-catholic/ for the hard data.
@@ -26,6 +27,8 @@ import type { ClubsProgram } from '../clubsProgram.ts'
 const CLUBS = 'https://www.charlottecatholic.org/departments/campus-ministry/clubs'
 const NEW_FAMILY = 'https://www.charlottecatholic.org/about-us/new-family-resources'
 const SERVICE_HOURS = 'https://www.charlottecatholic.org/departments/campus-ministry/student-service-hours'
+const HANDBOOK_2627 =
+  'https://resources.finalsite.net/images/v1792434010/charlottecatholicorg/dyhoar9lun1tsumzcefl/Handbook2026-27-rev1.pdf'
 const PROFILE_2627 =
   'https://resources.finalsite.net/images/v1787830297/charlottecatholicorg/ihsker6gva69wmhq5agy/2026-2027CCHSSchoolProfile.pdf'
 const PROFILE_2526 =
@@ -98,7 +101,7 @@ export const charlotteCatholic: ClubsProgram = {
   service: {
     headline: 'Service is not encouraged here — it is required to graduate.',
     subhead:
-      '70 approved hours over four years, at least 5 of them parish service every year, documented on Canvas and due by March 1.',
+      '70 approved hours over four years, at least 5 of them parish service every year. The school’s pages give the yearly deadline as March 1 or April 1.',
     programs: [
       {
         value: '70',
@@ -132,28 +135,28 @@ export const charlotteCatholic: ClubsProgram = {
           'The largest of the six club categories. Its clubs include Best Buddies · Habitat for Humanity · Red Cross · Ronald McDonald House · Caritas · Mel’s Diner · Muffin Ministry · Beds for Kids · Helping Moms in Need · Golden Hearts · Live Like Bryant · Wayfinders Ambassadors · the U.S. Service Academy Club. Several meet off campus, at the Habitat ReStore and at St. Matthew’s Parish Center.',
         source: { label: 'Clubs directory', url: CLUBS },
       },
-      // Cited to New Family Resources, which states March 1 and Canvas, with
-      // "pictures may be included" (re-read 2026-11-29, plan cchsfaithlife). The
-      // school's current pages disagree: the Student Service Hours page says
-      // March 1st but "the google submission form"; the 2026-27 Handbook says
-      // "April 1st" and Canvas through Theology classes. The Faith & Spiritual
-      // Life Ask the School card carries the question.
+      // The school's current pages disagree, and the row says so (user,
+      // 2026-11-29, plan cchsfaithlife). New Family Resources: March 1st, on
+      // Canvas, "pictures may be included". Student Service Hours: March 1st,
+      // on "the google submission form". 2026-27 Handbook: "April 1st", on
+      // Canvas through Theology classes. All re-read 2026-11-29.
       {
         value: 'March 1',
-        valueLabel: 'annual deadline',
+        valueLabel: 'deadline on two school pages',
         name: 'How hours are logged',
         detail:
-          'Hours must be submitted by March 1 each year to be logged and approved, documented on Canvas with photographs permitted. Campus Ministry assists students in finding qualifying opportunities.',
+          'Two school pages set the yearly deadline at March 1. The 2026–27 student handbook says April 1. The pages also differ on where hours are logged: on Canvas (the handbook and New Family Resources) or on a Google form (the Student Service Hours page). Pictures may be included. Campus Ministry helps students find qualifying service.',
         source: { label: 'New Family Resources', url: NEW_FAMILY },
       },
     ],
     footnoteTitle: 'What this means for a family',
     footnote:
-      'Every graduate completes 70 hours. So service hours do not set one CCHS applicant apart from another. What sets students apart for a college reader is the parish requirement and the leadership roles behind the hours. A family should also note the practical load: 20 hours a year from sophomore year, with a hard March 1 cutoff, on top of a seven-class schedule.',
+      'Every graduate completes 70 hours. So service hours do not set one CCHS applicant apart from another. What sets students apart for a college reader is the parish requirement and the leadership roles behind the hours. A family should also note the practical load: 20 hours a year from sophomore year, on top of a seven-class schedule. Ask Campus Ministry which deadline applies, since the school’s pages give both March 1 and April 1.',
     flags: [],
     sources: [
       { label: 'charlottecatholic.org — New Family Resources', url: NEW_FAMILY },
       { label: 'charlottecatholic.org — Student Service Hours', url: SERVICE_HOURS },
+      { label: 'charlottecatholic.org — Student Handbook 2026-27 (PDF)', url: HANDBOOK_2627 },
       { label: 'charlottecatholic.org — Clubs directory', url: CLUBS },
     ],
   },
