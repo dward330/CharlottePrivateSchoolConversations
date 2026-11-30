@@ -77,7 +77,7 @@ export const trinityEpiscopal: FaithLifeProgram = {
         chip: { word: 'weekly' },
         title: 'K-8 Chapel',
         text: '“The entire Trinity Episcopal School community gathers in the Gym every Friday for K-8 Chapel”. It has music, Scripture and a message from the chaplains, staff or visiting clergy “from the Episcopal Church and other faiths.”',
-        muted: 'On the 2026–27 calendar it runs from 8:05 to 8:45 a.m.',
+        muted: 'Most weeks on the 2026–27 calendar, it runs from 8:05 to 8:45 a.m.',
       },
       {
         chip: { band: '6–8' },
@@ -115,7 +115,8 @@ export const trinityEpiscopal: FaithLifeProgram = {
     sources: [CHAPEL, MS, K8, PROFILE, CALENDAR, ADMISSION_EVENTS],
     verify: [
       'Days, times and rooms are from the 2026-27 online calendar (element 2820) and its event pop-ups, read 2026-11-29 and 2026-11-30. K-8 Chapel: 30 entries, 28 on Fridays, "8:05 AM - 8:45 AM", "Gym". Two fall on Wednesdays ("K-8 Freedom Fete Chapel", Jan 27; "K-8 Chapel (Ash Wednesday)", Feb 10, in the CCA), Blessing of the Pets (Oct 2) is on "Trinity Field" and Palm Sunday (Mar 19) in the "Courtyard and Gym". The card says "every Friday" only in the school’s own words.',
-      'Middle School Chapel: 31 calendar entries, all Wednesdays, "8:05 AM - 8:30 AM", "CCA" (pop-up). CCA is spelled out on /admissions/admission-events-tours.',
+      'Times: most K-8 chapels are "8:05 AM - 8:45 AM", so the card says "most weeks". Exceptions on the calendar: All Saints Day with Eucharist (Oct 30, "8:05 AM - 9:00 AM"), Lessons and Carols (Dec 18, "10:00 AM - 11:00 AM") and Grandfriends\' Day (May 7 2027, "10:30 AM - 11:15 AM", shown on Faith Life for Parents); a few others end at 8:30 or 8:35.',
+      'Middle School Chapel: 31 calendar entries, all Wednesdays, "8:05 AM - 8:30 AM", "CCA" (pop-up). CCA is spelled out on /admissions/admission-events-tours. The room rests on one pop-up (Sep 2 2026), the only Middle School Chapel pop-up read; it is printed because the chapel page, the Profile and the calendar agree on the day and nothing gives another room. The Lower School room is held back because its pop-ups differ: six say "CCA", five give no room and one K-5 chapel is in the Gym.',
       'Lower School: K-2 Chapel on 13 Tuesdays and 3-5 Chapel on 11 Thursdays, "8:05 AM - 8:30 AM". "Biweekly" is quoted, not glossed; the calendar pattern is about every other week (INFERENCE). Six pop-ups give the room as "CCA" and none another, but no page says so; not printed.',
       'Eucharist appears only in two calendar titles: "K-8 Chapel (Service Learning and Eucharist)", Sep 4 2026, and "K-8 Chapel (All Saints Day with Eucharist)", Oct 30 2026. Who may receive communion is not stated: on Ask the School.',
       'The other-faith list is the chapel page’s ("Hispanic Heritage Month, Black History Month, the Jewish High Holy Days, and others"); Diwali is from the calendar ("K-8 Chapel (Diwali)", Nov 6 2026).',
@@ -162,6 +163,7 @@ export const trinityEpiscopal: FaithLifeProgram = {
     sources: [FAITH_STUDIES, LS, MS, PROFILE],
     verify: [
       'The three Middle School course names are from the 2026-2027 School Profile, "Weekly Enrichments": "Hebrew Scriptures (6), Christian Narratives (7), World Religions (8)". No page describes them. Course Offerings lists the same three as weekly enrichments.',
+      'INFERENCE: that the three are the Middle School grades\' Faith Studies courses. No page calls them that. The Profile lists them under Middle School "Weekly Enrichments" with no separate Faith Studies entry, and /spirituality/faith-studies says every grade has Faith Studies each week.',
       'The Lower School row paraphrases the Faith Studies tile on /academics/lower-school (element 4329, post 36).',
       'Who teaches Faith Studies in each grade is not stated, and no directory title names it. The Head of Lower School job posting has that leader "Collaborate with the Chaplains" on "chapel services, faith studies, and service learning". An old-site page (LEAD, 2018) said the classes were "led by our Chaplains". Not printed; on Ask the School.',
       'Minutes a week, texts, the Bible translation and any opt-out are not stated. Credits do not apply to a K-8 school.',
@@ -178,7 +180,7 @@ export const trinityEpiscopal: FaithLifeProgram = {
       },
       {
         title: 'Middle School: Koinonia retreat',
-        text: 'The 2026–27 calendar listed a one-day “Middle School Koinonia Community Builder Retreat” at Crowders Mountain in August 2026.',
+        text: 'The 2026–27 calendar listed a one-day “Middle School Koinonia Community Builder Retreat” at Crowders Mountain in summer 2026.',
       },
     ],
     note: {
@@ -188,7 +190,7 @@ export const trinityEpiscopal: FaithLifeProgram = {
     sources: [BEYOND, CALENDAR],
     verify: [
       'Kanuga is a photo caption on /academics/beyondclassroom only. No calendar entry or text describes it, and whether it is overnight is not stated.',
-      'The Koinonia retreat is a calendar event pop-up: "8:30 AM - 3:00 PM", "Crowders Mountain", August 2026 (the exact date is left out by the no-travel-dates rule). That it is for the whole Middle School is an INFERENCE from its title; not printed. An old-site page (LEAD, 2005-06) described an overnight version.',
+      'The Koinonia retreat is a calendar event pop-up: "8:30 AM - 3:00 PM", "Crowders Mountain", August 2026 (the card gives the season only, by the no-travel-dates rule). That it is for the whole Middle School is an INFERENCE from its title; not printed. An old-site page (LEAD, 2005-06) described an overnight version.',
       'Neither page states any faith content, and the card claims none.',
       'No K-5 retreat is published. RISE (5th grade) is a PE and Wellness leadership program with no faith element stated; not on this card.',
     ],
@@ -196,7 +198,7 @@ export const trinityEpiscopal: FaithLifeProgram = {
 
   groups: {
     headline:
-      'Students meet in small mixed-age groups led by adults: Tribes in grades 3–5 and Koinonia groups in Middle School.',
+      'Students meet in groups led by adults: mixed-grade Tribes in grades 3–5 and Koinonia advisory groups in Middle School.',
     entries: [
       {
         chip: { band: '3–5' },
@@ -213,13 +215,13 @@ export const trinityEpiscopal: FaithLifeProgram = {
       {
         chip: { band: '6–8' },
         title: 'Spirituality and Chapel Music',
-        text: 'A Middle School club on the 2026–27 School Profile’s list. The school does not describe it.',
+        text: 'A Middle School club on the 2026–27 School Profile’s list. No 2026–27 page describes it.',
       },
     ],
     sources: [LS, MS, PROFILE, CAREERS],
     verify: [
       'Koinonia: how groups are formed, how often they meet and whether they include prayer are not on a live page. The old Middle School Enrichments page (Wayback, LEAD) described 10-12 students and one adult leader meeting every morning; not printed. The Fall 2026 Voice shows one teacher leading a group.',
-      'Spirituality and Chapel Music is a name only, on the Profile club list. The Feb 2026 news (dated) mentions a new "Chapel Music Affinity Group" in Middle School, possibly the same group. On Ask the School.',
+      'Spirituality and Chapel Music is a name only, on the Profile club list. The Feb 2026 news (dated) mentions a new "Chapel Music Affinity Group" in Middle School, possibly the same group. The Student Clubs catalog row for this club quotes that announcement, so the card says no 2026–27 page describes the club. On Ask the School.',
       'The Spirituality Award (8th grade, nominated by classmates; June 2026 commencement) is not on the card: no page says what it recognizes. On Ask the School.',
       'No student Bible study, student vestry or student chaplain role is published.',
       '"staculty": /about-us/career-opportunities defines it as "an inclusive reflection of our shared work".',
@@ -345,7 +347,7 @@ export const trinityEpiscopal: FaithLifeProgram = {
     note: {
       strong: 'Religious affiliation.',
       text: 'The 2026–27 School Profile lists 75% Christian, including 14% Episcopalian, and 4% none.',
-      muted: 'For 16%, none is reported.',
+      muted: '16% are listed as not reported.',
     },
     sources: [SPIRITUALITY, IDENTITY, PROFILE, APPLYING, TUITION, FAITH_STUDIES, CHAPEL, HONOR, CAREERS, LEADERSHIP],
     verify: [
@@ -437,7 +439,7 @@ export const trinityEpiscopal: FaithLifeProgram = {
     },
     sources: [SPIRITUALITY, DIRECTORY, LEADERSHIP],
     verify: [
-      'Titles: /spirituality gives "Middle School and Music Chaplain" and "Lower School Chaplain and Dean of Community Life"; the directory gives "Middle School Chaplain, Music Chaplain" and "Lower School Chaplain, Lower School Dean of Community Life"; a Jun 2026 news post says "Middle School and Musical Chaplain". The card uses /spirituality’s. The Arts card says "Middle School Chaplain and Music Chaplain". Sarah Sauder’s directory title is "4th Grade Instructional Assistant, Lower School Chapel Music Assistant".',
+      'Titles: /spirituality gives "Middle School and Music Chaplain" and "Lower School Chaplain and Dean of Community Life"; the directory gives "Middle School Chaplain, Music Chaplain" and "Lower School Chaplain, Lower School Dean of Community Life"; a Jun 2026 news post says "Middle School and Musical Chaplain". The card uses /spirituality’s. The Arts card and the Student Clubs catalog row (Spirituality and Chapel Music) both say "Middle School Chaplain and Music Chaplain". Sarah Sauder’s directory title is "4th Grade Instructional Assistant, Lower School Chapel Music Assistant".',
       'Emails are from the directory profile pop-ups (FS.util.insertEmail, reversed), re-read 2026-11-30. On /spirituality all three chaplains’ email icons link to lpeery@; not followed.',
       'A Lower School chaplain named in Feb and Jun 2026 news is not on the 2026-27 pages or the directory (LEAD). Sarah Barton Thomas is the Lower School Chaplain on both.',
       'No chaplain bio is published (only Sarah Barton Thomas’s profile lists degrees). No Faith Studies teacher or service-learning coordinator title is in the directory.',
