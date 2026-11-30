@@ -1,7 +1,7 @@
 ---
 name: tesfaithlife
 title: Add Trinity Episcopal School to Faith & Spiritual Life (ten cards, no Sponsoring Church, no belief statement)
-status: in-progress
+status: english-done
 phases: 2
 created: 2026-11-30
 branch: feat/tesfaithlife
@@ -434,3 +434,42 @@ For the user at the English review. Each has a default.
   **4.03:1** on the 11px chips and 4.45:1 on the stat-tile figures, against WCAG AA's 4.5:1 for
   small text (Covenant Day's chips: 4.82:1; Charlotte Catholic's: 7.10:1). Light mode is clear.
   Per the plan, no other hex was picked.
+
+### Adversarial review 2026-11-30
+
+Commit reviewed: `3d27c0e1`. Fixes: `24726390` (pass 1) and the plan-record commit after it (pass 2).
+
+**Pass 1:** 8 found, 8 confirmed, 0 rejected, 8 fixed, 0 declined.
+- #1 (R1), should-fix: Small Groups said the Spirituality and Chapel Music club is not described,
+  while the Student Clubs catalog row on the same page quotes the Feb 2026 announcement. **Fixed**:
+  "No 2026–27 page describes it.", and the `verify` note names the Clubs row.
+- #2 (R2), should-fix: the Small Groups headline called both groups "small mixed-age"; no live
+  page gives a size, and only Tribes are stated mixed-grade. **Fixed**: "Students meet in groups
+  led by adults: mixed-grade Tribes in grades 3–5 and Koinonia advisory groups in Middle School."
+- #3 (R3), should-fix: the K-8 Chapel "runs from 8:05 to 8:45 a.m.", but the Parents card shows a
+  10:30 a.m. K-8 Chapel and the calendar has other off-time chapels. **Fixed**: "Most weeks on the
+  2026–27 calendar, …", with the exceptions in `verify`.
+- #4 (R4), minor: the Middle School chapel room rested on one pop-up while the Lower School room was
+  held back. **Fixed**: the basis is recorded in `verify`.
+- #5 (R5), minor: "4% none. For 16%, none is reported." used "none" two ways. **Fixed**: "16% are
+  listed as not reported."
+- #6 (R6), minor: calling the three Middle School courses "Faith Studies course" had no `verify`
+  line. **Fixed**: an INFERENCE line.
+- #7 (R7), minor: the chaplain-title `verify` note named only the Arts card. **Fixed**: it names the
+  Student Clubs catalog row too.
+- #8 (R8), minor: the Koinonia retreat gave "August 2026" against the README's season-and-year
+  rule. **Fixed**: "summer 2026".
+
+**Pass 2** (fix diff `3d27c0e1..24726390`): 2 found, 2 confirmed, 0 rejected, 2 fixed, 0 declined.
+All eight pass-1 fixes confirmed right; no new second place.
+- #1 (P2-R1), minor: the new Middle School room `verify` line gave a wrong reason for holding back
+  the Lower School room and contradicted the line below it. **Fixed** (fixed, not re-reviewed):
+  the reason is that no page states the room, and the line below names the one K-5 Gym pop-up.
+- #2 (P2-R2), minor: the same line said the Profile agrees on the day; it gives none. **Fixed**
+  (fixed, not re-reviewed): "the chapel page and the calendar agree on Wednesdays, the Profile
+  says "6-8 Weekly Chapel"".
+
+The planning `BRIEF.md` and `trinity-episcopal.draft.ts` stay as planning snapshots; the data
+file now differs from the draft at the lines above.
+
+Open: none.
