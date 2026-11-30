@@ -1322,6 +1322,11 @@ w()
         const i = body.indexOf('= {')
         if (i > 0) shipped = [...body.slice(i).matchAll(/^  (\w+): \{/gm)].map((m) => m[1])
       } catch { /* no file for this area — the school does not carry it */ }
+      // Count only registry cards. A module can hold other top-level objects
+      // (Faith & Spiritual Life's `colors` and `lead`), which are not cards and
+      // would otherwise read as "12/11" (plan tesfaithlife).
+      const cardKeys = new Set((st.cards ?? []).map((c) => c.key))
+      if (cardKeys.size) shipped = shipped.filter((k) => cardKeys.has(k))
       const possible = (st.cards ?? []).length
       const cell = shipped.length
         ? shipped.map((k) => `\`${k}\``).join(', ')
