@@ -571,3 +571,57 @@ passing with no data edit proves that.
 Run `/nc-admissions-refresh` in a new window. It finds Fall 2026, scrapes the 66
 school × campus pairs, merges them into the 11 records, reports the deltas, and hands a
 two-phase `nc2026` brief to `/plan`.
+
+## Implementation notes
+
+### Deviation — the five-year window (user decision 2026-12-01)
+
+The plan said all 11 schools reproduce byte-for-byte, so `check:ncsource` would pass with
+zero `src/data` edits. It did not: **9 of 11 matched, and 2 did not.** At two pairs the
+dashboard publishes no column for some fall terms:
+
+- Davidson Day × UNC Greensboro has no Fall 2018, 2019, 2023 or 2024;
+- Covenant Day × UNC Greensboro has no Fall 2023.
+
+The shipped five-year cells pooled the last five *published columns*, which reached back
+to Fall 2017 / Fall 2020. The card's own labels say the pool is **Fall 2021–2025**. Asked
+which to encode, the user chose the calendar window and a fix in this PR. So:
+
+- `nc_admissions.mjs` pools Fall T−4 … Fall T (header comment "FIVE CALENDAR TERMS, NOT
+  FIVE COLUMNS");
+- `npm run nc:write -- --school davidson-day` and `-- --school covenant-day` rewrote the two
+  cards and the two records' Derived figures:
+  - Davidson Day: headline and tiles 177/298 (59.4%) → 173/294 (58.8%), UNCG 10 of 10 → 6 of 6;
+  - Covenant Day: 301/499 (60.3%) → 300/498 (60.2%), UNCG 11 of 14 (78.6%) → 10 of 13 (76.9%).
+- Both records got a `## Refresh log` entry. The Compare rows did not change (latest term only).
+- **The plan said this PR touches no locale file.** That no longer held. The four changed
+  units per locale (two headlines, two pooled-rate tile labels) were carried in all nine
+  `PROSE_TRANSLATED` locales by figure substitution: the English, the stamp and only the
+  figure tokens in `t`, in both the work file and the shipped overlay. A data correction
+  re-using existing strings is single-phase under `CLAUDE.md`, so the plan stays
+  single-phase. Splice dry-run: 1,783 kept, 0 added, 0 dropped per locale. `check:runtime`,
+  `check:live`, `check:digits` (36 units, 0 to review) and `check:sepdrift` (0) are clean.
+- Ingest regenerated the 11 college-support notes and content. The single-topic ingest
+  reordered `src/data/schools.json` with an identical document set, so it was restored to
+  HEAD.
+- Because two cards now render different figures, a browser check was added: headless real
+  Chrome on Davidson Day (en, es) and Covenant Day (en, fa). New figures present, none of
+  the old ones.
+
+### Step 9 — the Claude in Chrome transport, live (2026-12-01)
+
+It works end to end. Nothing was written to `source-material`.
+
+- **New-term detection:** 8 canvases, term labels Fall 2017 – Fall 2026. Fall 2016 is gone.
+- **Statewide anchor:** Fall 2026 reads 369,671 / 219,018 / 41,157 / 59.2% / 18.8%, as
+  planned.
+- **Smoke test, Cannon School × UNC-Chapel Hill:** all nine overlapping terms (Fall 2017–2025)
+  match the record cell for cell, with no revisions. The new Fall 2026 column reads 50 / 15 /
+  6 (30.0%).
+
+Method corrections were folded into the skill's Browser section and METHOD §2.0 / §2.3:
+
+- click the checkbox `input`, not the row text (a label click left the count unchanged);
+- the NC High School menu opens upward;
+- its length depends on the Institution selected (873 rows for UNC-Chapel Hill, not 1,108);
+- `scrollIntoView` via `javascript_tool`, then click with `computer`.
