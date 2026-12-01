@@ -1,11 +1,11 @@
 ---
 name: faithcompare
 title: Put Faith & Spiritual Life on Compare — eleven Key-stats rows for the six faith-based schools, which are the default selection on that topic, Trinity Episcopal (K–8) included
-status: english-done
+status: implemented
 phases: 2
 created: 2026-11-30
 branch: feat/faithcompare
-prs: []
+prs: [547]
 ---
 
 # Faith & Spiritual Life on the Compare tool
