@@ -409,6 +409,7 @@ export const PATH_OVERRIDES = new Map([
   ['values.carmel-christian', true],
   ['values.hickory-grove-christian', true],
   ['values.gaston-day', true],
+  ['values.trinity-episcopal', true],
   // The second display line under a value (metricValues.ts `subs`) — same money
   // in the other billing period, e.g. "≈$3,250/yr" under "$325/mo". Same shape and
   // same reason as `values` above: the digits round-trip untouched, but the `/yr`
@@ -425,6 +426,7 @@ export const PATH_OVERRIDES = new Map([
   ['subs.carmel-christian', true],
   ['subs.hickory-grove-christian', true],
   ['subs.gaston-day', true],
+  ['subs.trinity-episcopal', true],
   // The school-page tile's basis line (metricValues.ts `tileBasis`, plan
   // consistency3 LAT-13): a phrase a parent reads ("TK/K · 5 days to 6:00 p.m. ·
   // $4,650 a semester"), keyed per slug for the same reason as `subs`.
@@ -501,6 +503,9 @@ export const PATH_OVERRIDES = new Map([
   ['quals.carmel-christian.kind', false],
   ['quals.hickory-grove-christian.kind', false],
   ['quals.gaston-day.kind', false],
+  // Trinity Episcopal (K–8) is a Compare column on Faith & Spiritual Life only
+  // (plan faithcompare), so it has values, subs and quals but no tile or scores.
+  ['quals.trinity-episcopal.kind', false],
   // Course Offerings. Classified from an ENUMERATION of every distinct value in
   // the module, not from the leaf names — the lesson of the three College
   // Support splits.
