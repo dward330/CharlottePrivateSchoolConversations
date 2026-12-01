@@ -1,7 +1,7 @@
 ---
 name: pctrange
 title: Keep the % inside the bidi isolate on a percent range, so fa/ar show "74–100%" not "%74–100"
-status: in-progress
+status: implemented
 phases: 1
 created: 2026-12-01
 branch: fix/pctrange
@@ -132,3 +132,7 @@ needs no Claude Design step.
 - #2 (R2) minor: the plain percent-range rows only checked that some isolate was present.
   **Fixed**: rows without a `$` now require the whole input in one isolate.
 - #3 (R3) minor: the comment inside the regex did not list percent ranges. **Fixed.**
+
+**Pass 2** (fix diff `df7bf20c..e6dc83ab`): 0 found. The reviewer re-ran both negative tests (`✗ 1` for `format.ts` only, `✗ 8` for both copies) and confirmed the double-wrap and overlay claims above.
+
+Fixed, not re-reviewed: none. Open: none.
