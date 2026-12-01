@@ -410,6 +410,9 @@ npm run design:capture -- '--page' '/compare/?topic=college-support&schools=cann
 # Compare Schools - Sports (plan allcommits: the four commit rows, AT LEAST tips)
 npm run design:capture -- '--page' '/compare/?topic=sports&schools=cannon%2Ccarmel-christian%2Ccharlotte-catholic%2Ccharlotte-christian%2Ccharlotte-country-day%2Ccharlotte-latin%2Ccovenant-day%2Cdavidson-day%2Cgaston-day%2Chickory-grove-christian%2Cprovidence-day' '--name' 'Compare Schools - Sports' '--out' <out> '--refs' 'every high school, Sports' '--sha' '<build commit>' '--card-links' 'off' '--interactive' 'row tips and the leader tint'
 # --card-links off: a page with no cards otherwise stops with "found no card headers".
+
+# Compare Schools - Faith & Spiritual Life (plan faithcompare: eleven Key-stats rows, the six faith schools, the dashed NOT STATED chip)
+npm run design:capture -- '--page' '/compare/?topic=faith-spiritual-life&schools=carmel-christian%2Ccharlotte-catholic%2Ccharlotte-christian%2Ccovenant-day%2Chickory-grove-christian%2Ctrinity-episcopal' '--name' 'Compare Schools - Faith & Spiritual Life' '--out' <out> '--refs' 'the six faith-based schools, Trinity Episcopal (K-8) included; Faith & Spiritual Life' '--sha' 'd55507de' '--card-links' 'off' '--interactive' 'row tips and the dashed NOT STATED chip'
 # The project stores the name with a plain hyphen, so the capture uses one too.
 
 # Admissions Checklist
@@ -630,6 +633,7 @@ The same table is in the design project as `As Built - Index.md`.
 | Faith & Spiritual Life Section | captured, replaced 2026-11-26 (plan `faithlife`, English phase; the planning mock is gone); re-captured from Hickory Grove 2026-11-26 (plan `hgfaithlife`) |
 | Faith & Spiritual Life Section - Covenant Day | new 2026-11-27 (plan `cdfaithlife`): designed first with the reworded belief-list heading, then re-captured from the built app at `aad0553a` and verified byte for byte; designed again for the staff email arrow, re-captured at `866dc3c4` |
 | Faith & Spiritual Life Section - Carmel Christian | new 2026-11-28 (plan `cmfaithlife`): designed first for the Sponsoring Church card, before the build; re-captured from the built app in that plan's Phase 2 |
+| Compare Schools - Faith & Spiritual Life | new 2026-11-30 (plan `faithcompare`): designed first, then given the dashed NOT STATED chip at the English review; re-captured from the built app at `d55507de` with Home and the three Faith & Spiritual Life section files (the section header's Compare button), and `app-css/` chunks 2–4 for the `.mark-gap` rule |
 | Admissions Section - Covenant Day | new 2026-11-27 (plan `cdfaithlife`): designed first for the contact email links, re-captured at `9a256fde`, verified byte for byte |
 | `app-css/app-4.css` | re-written 2026-11-27 (36,652 → 37,172 bytes) for the email-link rules, verified byte for byte; chunks 1–3 unchanged |
 

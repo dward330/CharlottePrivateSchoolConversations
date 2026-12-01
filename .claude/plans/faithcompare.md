@@ -857,3 +857,40 @@ Built as planned, with these deviations and defaults:
   (matched on the English value, so it holds in every locale), a `gap` class on the cell and
   `.mark-gap` in `src/index.css`, copied from `.ls-code[data-tone='ns']`. No new chrome key:
   the text is the cell's own value, uppercased by CSS. No other Compare row uses either value.
+
+### Phase 2 (2026-11-30)
+
+The user approved the English and asked for Phase 2 only. Built as planned, with these
+deviations:
+
+- **The extractor stopped on Trinity.** Trinity Episcopal is a Compare column for the first
+  time, so `values.trinity-episcopal` and `subs.trinity-episcopal` were UNCLASSIFIED and the
+  splice's extract exited 1. Phase 1 never ran the extractor, so it could not see this. Fixed in
+  `scripts/i18n_fields.mjs` beside the other slugs. `quals.trinity-episcopal.kind` was added as
+  a skip too: `kind` is prose globally, so without the entry the enum key would have been
+  extracted silently, with no warning.
+- **Splice:** 923 kept, 152 added, 0 dropped in each of the nine locales. Every kept unit's
+  `t` is identical to `HEAD` by stamp. No `t` is empty, and none carries a bidi mark.
+- **Translation:** nine agents, each with a private scratch folder, keyed by stamp. Two
+  wordings were corrected centrally: fr `prêchent` (preach) went back to `enseignent`, to match
+  the English "teach"; es "no 2026–27 trip listed" became `ningún viaje publicado para 2026–27`,
+  since `ningún viaje en 2026–27` read as "no trip that year".
+- **Checks:** `check:runtime` and `check:live` pass for all 9 locales. `check_figures.py`,
+  `check:sepdrift`, `check:dates`, `check:chrome` and `check:bidi` are clean, and
+  `check:digits` reports 0 of 1,368 to review. `i18n:leaks` shows nothing new (the one
+  `metric-values` line is the older `Ivy Plus` keep). `check:work` reports "923 → 1075" on all
+  nine. That is expected after a splice, and its real concern was checked by stamp as above.
+  A script-identity scan of the 152 new units found no wrong-language prose once the Bangla
+  danda (U+0964) is excluded. Italian keeps `high school` in English, as it does 67 times
+  elsewhere. `npm run build` passes, and `audit:daterender` (full sweep, 9 locales) is clean.
+- **Browser:** headless Chrome showed the faith Compare page in all nine locales with six
+  columns and 14 rows, 18 dashed chips translated (`letter-spacing: normal` in bn/te/hi/fa/ar),
+  no run of English, `JK–12` and `12,556` as typed, and `$400` / `$600` rendered as localized
+  money. The user's own Chrome machine-translated the page back to English, so it could not be
+  used.
+- **Design re-capture at `d55507de`:** *Compare Schools - Faith & Spiritual Life*, *Home* and
+  the three Faith & Spiritual Life section files were written and each verified byte for byte
+  with `design:verify`. `app-css/` chunks 2–4 were re-written for the `.mark-gap` rule, since
+  the chunk boundaries had moved; chunk 1 was unchanged. *As Built - Index.md* gained a row for
+  the new file and a re-capture note on the four others. `design-sync.md` gained the capture
+  command and an inventory row.
