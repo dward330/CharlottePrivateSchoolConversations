@@ -592,6 +592,10 @@ export function printScope(scope, { prefix = '' } = {}) {
  * visit is { kind: 'school'|'compare'|'checklist', url, label, roots?, admissions? }:
  * `roots` set means scan only the scoped cards and areas (a whole page has none).
  */
+// Mirrors COMPARE_HOLDER_DEFAULT_TOPICS in src/lib/manifest.ts (which cannot be
+// imported under plain Node: it imports schools.json without an import attribute).
+const HOLDER_DEFAULT_COMPARE = new Set(['faith-spiritual-life'])
+
 export function planVisits(scope, { base, lang, slugs, compareTopics, bands }) {
   if (!(bands instanceof Map)) throw new Error('planVisits: bands is the Map from checklistBands()')
   const out = []
@@ -608,7 +612,10 @@ export function planVisits(scope, { base, lang, slugs, compareTopics, bands }) {
     })
   }
   for (const topic of compareTopics.filter((t) => scope.full || scope.compare.has(t))) {
-    const q = new URLSearchParams({ topic, schools: slugs.join(','), lang })
+    // A holder-default topic opens with no ?schools= so it lands on the schools
+    // that hold it (COMPARE_HOLDER_DEFAULT_TOPICS in src/lib/manifest.ts, plan
+    // `faithcompare`); the full roster would add six all-"N/A" columns.
+    const q = new URLSearchParams(HOLDER_DEFAULT_COMPARE.has(topic) ? { topic, lang } : { topic, schools: slugs.join(','), lang })
     out.push({ kind: 'compare', url: `${base}/compare/?${q}`, label: `/compare/ ${topic}`, route: `/compare/ ${topic}`, roots: null, admissions: true })
   }
   for (const s of scope.full ? slugs : slugs.filter((x) => scope.checklist.has(x))) {
@@ -663,7 +670,7 @@ export function scopeFlags(args) {
 if (process.argv[1] && fileURLToPath(import.meta.url) === process.argv[1]) {
   const args = process.argv.slice(2)
   const { since, repo } = scopeFlags(args)
-  const ALL_COMPARE = ['financial-aid-tuition', 'admissions', 'after-school', 'summer-programs', 'college-support']
+  const ALL_COMPARE = ['financial-aid-tuition', 'admissions', 'after-school', 'summer-programs', 'college-support', 'faith-spiritual-life']
   const scope = await resolveScope({ since, repo, compareTopics: ALL_COMPARE })
   if (args.includes('--json')) {
     console.log(JSON.stringify({ ...scope,

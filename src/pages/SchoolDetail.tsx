@@ -22,7 +22,14 @@ import { toCompare, toHome, toSchool, useNavigate } from '../lib/router.ts'
    which a PreK-8 school MUST appear in — it is how a reader reaches that
    school's dossier. `comparableSchools` drops PreK-8 schools and feeds the
    per-topic Compare links only. Swapping either one silently breaks the other. */
-import { schools as allSchools, comparableSchools, hasHighSchool, COMPARE_DEFERRED_TOPICS } from '../lib/manifest.ts'
+import {
+  schools as allSchools,
+  comparableSchools,
+  hasHighSchool,
+  COMPARE_DEFERRED_TOPICS,
+  COMPARE_HOLDER_DEFAULT_TOPICS,
+  compareDefaultSlugsFor,
+} from '../lib/manifest.ts'
 import { COMPARE_DEFAULT_SCHOOLS } from '../lib/metrics.ts'
 import { valueMetricsForTopic, loadMetricValuesOverlay } from '../data/metricValues.ts'
 import { financialAidReport, loadFinancialAidReportOverlay } from '../data/financialAidReports.ts'
@@ -716,8 +723,9 @@ export function SchoolDetail({ slug }: { slug: string }) {
      reader arrives beside their own school and a consistent comparison group.
      Filtering through the manifest keeps column order stable and drops the
      duplicate when this school is already one of the six. */
-  /* A PreK-8 school is excluded from Compare entirely, so its dossier shows no
-     per-topic Compare button at all (see `comparableSchools`). `comparable`
+  /* A PreK-8 school is excluded from Compare, so its dossier shows no per-topic
+     Compare button (see `comparableSchools`) except on a holder-default topic
+     it holds (Faith & Spiritual Life, plan `faithcompare`). `comparable`
      gates the button below; the slug list also drops the `s === slug`
      self-injection for such a school, so even a stale link cannot name it as a
      column. */
@@ -725,6 +733,10 @@ export function SchoolDetail({ slug }: { slug: string }) {
   const compareSlugs = comparableSchools
     .map((s) => s.slug)
     .filter((s) => (comparable && s === slug) || COMPARE_DEFAULT_SCHOOLS.includes(s))
+  /* A holder-default topic (Faith & Spiritual Life, plan `faithcompare`) opens
+     on the schools that hold it, this one among them, PreK-8 included. */
+  const compareSlugsFor = (topicSlug: string) =>
+    COMPARE_HOLDER_DEFAULT_TOPICS.has(topicSlug) ? compareDefaultSlugsFor(topicSlug) : compareSlugs
 
   return (
     <div className="page school-page" style={{ ['--brand' as string]: brand.color }}>
@@ -1374,17 +1386,20 @@ export function SchoolDetail({ slug }: { slug: string }) {
                           : tr('school.topics', { count: cardCount })}
                     </span>
                   )}
-                  {/* Omitted entirely for a PreK-8 school — it has no Compare
-                      columns to open, so the button would lead to a page it is
-                      absent from. Absence, not a disabled control. */}
+                  {/* Omitted for a PreK-8 school — it has no Compare columns
+                      to open, so the button would lead to a page it is absent
+                      from. Absence, not a disabled control. The exception is a
+                      holder-default topic (COMPARE_HOLDER_DEFAULT_TOPICS), where
+                      a PreK-8 school that holds the area IS a column (Trinity on
+                      Faith & Spiritual Life, plan `faithcompare`). */}
                   {/* Also omitted for a topic deliberately kept off Compare
                       (COMPARE_DEFERRED_TOPICS) — the button would open a
                       Compare page that does not list it. */}
-                  {comparable && !COMPARE_DEFERRED_TOPICS.has(t.slug) && (
+                  {(comparable || COMPARE_HOLDER_DEFAULT_TOPICS.has(t.slug)) && !COMPARE_DEFERRED_TOPICS.has(t.slug) && (
                     <a
                       className="btn"
-                      href={toCompare(t.slug, compareSlugs)}
-                      onClick={(e) => { e.preventDefault(); navigate(toCompare(t.slug, compareSlugs)) }}
+                      href={toCompare(t.slug, compareSlugsFor(t.slug))}
+                      onClick={(e) => { e.preventDefault(); navigate(toCompare(t.slug, compareSlugsFor(t.slug))) }}
                     >
                       {tr('school.compareOn', { topic: topicLabel(tr, t.slug, t.name) })} <ArrowIcon />
                     </a>

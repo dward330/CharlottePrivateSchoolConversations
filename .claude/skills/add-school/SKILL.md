@@ -276,7 +276,10 @@ ACT rows shipped on 2026-11-07, 46 with `all-commits-2426` on 2026-11-23). The f
 (2026-10-26) are excluded from the floor by `FLOOR_EXCLUDED_TOPICS` in
 `coverage_floor.mjs`. A candidate is never gated on Global Exposure research. The two Wells
 Fargo Cup Compare rows (2026-11-01) are excluded by `FLOOR_EXCLUDED_KEYS`, because only
-schools in these NC associations can hold them.
+schools in these NC associations can hold them. The eleven Faith & Spiritual Life Compare
+rows (2026-11-30, plan `faithcompare`) are excluded by `FLOOR_EXCLUDED_TOPICS`, because
+only a faith-based school can hold them: never mark a candidate down for lacking them, and
+never count them from `DATA-SCHEMA.md`'s Compare total by hand.
 
 **The six Top 6 NC admit-rate rows exist only for NC high schools.** They come from the UNC
 System dashboard, which covers NC schools alone, so an out-of-state candidate (Fort Mill,
@@ -340,9 +343,12 @@ research gap.
 
 #### ⚑ The K–8 gate — the Compare axis does not exist
 
-**A K–8 school has ZERO Compare rows, by design.** It is excluded from the Compare
-page entirely (`hasHighSchool: false` → `comparableSchools`), so there are no
-`metricValues.ts` keys to fill and `check:metrics` skips it and prints the skip. Scoring a
+**A K–8 school has ZERO Compare rows counted toward the floor, by design.** It is
+excluded from the Compare page (`hasHighSchool: false` → `comparableSchools`), so there
+are no floor-counted `metricValues.ts` keys to fill and `check:metrics` skips it and prints
+the skip. The one exception is Faith & Spiritual Life: a K–8 school that holds that area is
+a Compare column there and needs its eleven `faith-*` cells (`check:faithrows`), but those
+rows are out of the floor. Scoring a
 K–8 candidate on "≥34 of 46 Compare rows" fails **every** K–8 school at step 1, including
 the one already shipped. Never apply it.
 

@@ -73,8 +73,9 @@
 // would quietly rejoin the Compare page with no error and no failing check.
 //
 // What it drives: a school with no 9th-12th grade is excluded from the Compare
-// page entirely (see `comparableSchools` in lib/manifest.ts) and shows no
-// per-topic Compare button on its own dossier. A research area that ONLY such
+// page (see `comparableSchools` in lib/manifest.ts) and shows no per-topic
+// Compare button on its own dossier, except on a holder-default topic it holds
+// (Faith & Spiritual Life, plan `faithcompare`). A research area that ONLY such
 // schools hold therefore has no Compare topic pill or home "What you can
 // compare" cell either (see `comparableTopics`). It is NOT what hides College
 // Support or shows High School Placement — those follow the standing

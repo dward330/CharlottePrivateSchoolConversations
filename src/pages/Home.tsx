@@ -1,6 +1,17 @@
 import { useTranslation } from 'react-i18next'
 import { topicLabel } from '../lib/labels.ts'
-import { schools, topics, comparableTopics, topicsForSchool, researchDocCount, projectStats, generated, brandOf } from '../lib/manifest.ts'
+import {
+  schools,
+  topics,
+  comparableTopics,
+  topicsForSchool,
+  researchDocCount,
+  projectStats,
+  generated,
+  brandOf,
+  COMPARE_HOLDER_DEFAULT_TOPICS,
+  compareDefaultSlugsFor,
+} from '../lib/manifest.ts'
 import { SchoolBadge } from '../components/SchoolBadge.tsx'
 import { TopicGlyph } from '../components/TopicGlyph.tsx'
 import { toSchool, toCompare, useNavigate } from '../lib/router.ts'
@@ -16,6 +27,10 @@ export function Home() {
      manifest so column order stays stable and an unknown slug drops a column
      rather than crashing. */
   const compareSlugs = schools.map((s) => s.slug).filter((s) => COMPARE_DEFAULT_SCHOOLS.includes(s))
+  /* A holder-default topic (Faith & Spiritual Life, plan `faithcompare`) opens
+     on the schools that hold it instead. */
+  const cellSlugs = (topicSlug: string) =>
+    COMPARE_HOLDER_DEFAULT_TOPICS.has(topicSlug) ? compareDefaultSlugsFor(topicSlug) : compareSlugs
   /* Every cell in this grid links into Compare, so it leads with the same topic
      Compare itself leads with (see COMPARE_DEFAULT_TOPIC and the matching
      ordering in Compare.tsx), and drops Admissions to the end — it is the one
@@ -134,10 +149,10 @@ export function Home() {
             <a
               key={topic.slug}
               className="topic-cell"
-              href={toCompare(topic.slug, compareSlugs)}
+              href={toCompare(topic.slug, cellSlugs(topic.slug))}
               onClick={(e) => {
                 e.preventDefault()
-                navigate(toCompare(topic.slug, compareSlugs))
+                navigate(toCompare(topic.slug, cellSlugs(topic.slug)))
               }}
             >
               <span className="topic-cell-icon"><TopicGlyph slug={topic.slug} size={20} /></span>

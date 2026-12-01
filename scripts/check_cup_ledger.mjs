@@ -21,8 +21,10 @@
  *     "every"; an NCHSAA card holds the published top, and its heading says that;
  *   - Providence Day's card reads the figures verified from the official tables;
  *   - the inline fixtures compute what they should;
- *   - the two Compare rows (`cup-finish`, `cup-titles`, plan `cupcompare`) are
- *     contiguous and last in VALUE_METRICS, compareOnly, noLead and carrying the
+ *   - the Compare rows (`cup-finish`, `cup-titles`, `cup-best`, plan `cupcompare`) are
+ *     contiguous and in order in VALUE_METRICS, followed only by Faith &
+ *     Spiritual Life rows (plan `faithcompare`; check:faithrows owns their
+ *     placement), compareOnly, noLead and carrying the
  *     `cup` header tip, name the seasons in their labels, list the same schools as `d1-commits-2426`, and
  *     every typed cell, sub-line and tooltip matches the ledger.
  *
@@ -374,7 +376,19 @@ const finish = VALUE_METRICS.find((m) => m.key === 'cup-finish')
 const titles = VALUE_METRICS.find((m) => m.key === 'cup-titles')
 const bestRow = VALUE_METRICS.find((m) => m.key === 'cup-best')
 
-eq('Compare rows: last in VALUE_METRICS, in order', VALUE_METRICS.slice(-COMPARE_KEYS.length).map((m) => m.key), COMPARE_KEYS)
+// Contiguous and in order; only Faith & Spiritual Life rows may follow them
+// (plan `faithcompare`, appended after cup-best so no overlay path shifts).
+const cupStart = VALUE_METRICS.findIndex((m) => m.key === COMPARE_KEYS[0])
+eq(
+  'Compare rows: contiguous in VALUE_METRICS, in order',
+  VALUE_METRICS.slice(cupStart, cupStart + COMPARE_KEYS.length).map((m) => m.key),
+  COMPARE_KEYS,
+)
+eq(
+  'Compare rows: only faith-spiritual-life rows follow them',
+  VALUE_METRICS.slice(cupStart + COMPARE_KEYS.length).filter((m) => m.topic !== 'faith-spiritual-life').map((m) => m.key),
+  [],
+)
 eq(
   'Compare rows: exactly these three',
   VALUE_METRICS.filter((m) => m.key.startsWith('cup-')).map((m) => m.key),

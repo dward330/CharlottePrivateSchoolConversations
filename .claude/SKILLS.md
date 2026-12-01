@@ -68,7 +68,7 @@ choice, the design and the `/plan` to the user).
 
 **Assess a candidate school, then hand off to `/plan`.**
 
-`.claude/skills/add-school/SKILL.md` · added 2026-08-15 · updated 2026-11-25 (brief carries the three Read Reviews links, says how each site is checked, and asks for each box's reviewer audience)
+`.claude/skills/add-school/SKILL.md` · added 2026-08-15 · updated 2026-11-30 (the eleven Faith & Spiritual Life Compare rows are out of the floor, and a K–8 faith school is a Compare column on that topic only; plan `faithcompare`; earlier, 2026-11-25: brief carries the three Read Reviews links, says how each site is checked, and asks for each box's reviewer audience)
 
 Answers one question before any work starts: **can this school actually be populated
 against the schema the app already has?** A school with a thin public footprint yields a
@@ -96,8 +96,9 @@ expensive to discover at ingest time.
 > **Never type the area denominator** — it has moved twice (Admissions 2026-08-31, High
 > School Placement 2026-09-16) and a hardcoded figure went quietly wrong both times.
 
-> **⚑ A K–8 school is gated differently — it has ZERO Compare rows by design.**
-> It is excluded from the Compare page entirely, so the row axis does not exist and
+> **⚑ A K–8 school is gated differently — it has ZERO Compare rows counted toward the floor, by design.**
+> It is excluded from the Compare page (except as a column on Faith & Spiritual Life when it
+> holds that area, rows the floor never counts), so the row axis does not exist and
 > applying it fails every K–8 candidate, including the one already shipped. The K–8 gate
 > is the **area axis alone**, over the areas a K–8 school actually has:
 > College Support swapped out, **High School Placement** in — and that area is the one
@@ -493,7 +494,7 @@ episode to `podcastEpisodes.ts` is a separate PR.
 **Research a faith-based school's Faith & Spiritual Life from its own website, decide
 whether it is enough for a healthy section, and hand a GO to `/plan`.**
 
-`.claude/skills/faith-life/SKILL.md` · added 2026-11-26 · updated 2026-11-29 (a school that publishes no statement of faith of its own may omit What the School Believes, with the mission moved to the lead; a creed printed as a prayer is not the school's statement; plan `cchsfaithlife`; earlier, 2026-11-28: an eleventh card, Sponsoring Church, for the school's tie to its sponsoring church from its own pages; a passage left out mid-article prints the clean sentences on both sides joined by `…`; plan `cmfaithlife`; earlier, 2026-11-27: the E-for-everyone rule: never records or prints a school's statement on human sexuality; cards cite only menu-reachable pages, an email archive is a lead; plan `cdfaithlife`; earlier, 2026-11-26: Beliefs scoring counts the new `tenets` and `outcomes` blocks, plan `hgfaithlife`) · supporting files:
+`.claude/skills/faith-life/SKILL.md` · added 2026-11-26 · updated 2026-11-30 (the area is on Compare: a new school's plan drafts its eleven `faith-*` Compare cells from the cards, Phase 2 splices them into `metric-values`, and `check:faithrows` fails the build until they exist; plan `faithcompare`; earlier, 2026-11-29: a school that publishes no statement of faith of its own may omit What the School Believes, with the mission moved to the lead; a creed printed as a prayer is not the school's statement; plan `cchsfaithlife`; earlier, 2026-11-28: an eleventh card, Sponsoring Church, for the school's tie to its sponsoring church from its own pages; a passage left out mid-article prints the clean sentences on both sides joined by `…`; plan `cmfaithlife`; earlier, 2026-11-27: the E-for-everyone rule: never records or prints a school's statement on human sexuality; cards cite only menu-reachable pages, an email archive is a lead; plan `cdfaithlife`; earlier, 2026-11-26: Beliefs scoring counts the new `tenets` and `outcomes` blocks, plan `hgfaithlife`) · supporting files:
 `research-brief.md` (the two research passes and their record format),
 `review-lessons.md` (what the first school's reviews caught)
 

@@ -38,7 +38,8 @@
 // research, not by carrying a flag.
 //
 // NO COMPARE AFFORDANCE ANYWHERE IN THIS AREA. PreK-8 schools are excluded from
-// the Compare page entirely (user decision, 2026-09-15), so this area shows no
+// the Compare page (user decision, 2026-09-15; the one exception is Faith &
+// Spiritual Life, plan `faithcompare`, and this area is never on it), so this area shows no
 // "Compare on this topic" button and no Compare-style column treatment. It is a
 // dossier-only surface. Its stat tiles therefore read the topic's OWN data
 // rather than VALUE_METRICS — a PreK-8 school has no metricValues.ts entries at

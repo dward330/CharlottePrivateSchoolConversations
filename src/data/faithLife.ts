@@ -9,9 +9,10 @@
 //
 // From the Claude Design file "Faith & Spiritual Life Section" (2026-11-26,
 // plan `faithlife`), built first for Charlotte Christian School. It reuses the
-// Learning Support card vocabulary (`ls-*` classes) on purpose. Kept OFF
-// Compare — see COMPARE_DEFERRED_TOPICS in src/lib/manifest.ts — so the stat
-// strip is the topic's own `stats`, never VALUE_METRICS rows.
+// Learning Support card vocabulary (`ls-*` classes) on purpose. On Compare
+// since 2026-11-30 (plan `faithcompare`) through eleven compareOnly `faith-*`
+// rows in metricValues.ts, held to these cards by `npm run check:faithrows`;
+// the stat strip is still the topic's own `stats`, never VALUE_METRICS rows.
 //
 // The rules that shape every type below (see ./faithLife/README.md):
 //

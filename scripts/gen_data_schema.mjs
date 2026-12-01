@@ -233,11 +233,14 @@ const STRUCTURED = [
   // On Compare since 2026-10-26 through five compareOnly `travel-*` rows; its
   // stat strip is still the topic's own data, never VALUE_METRICS.
   { topic: 'international-travel', file: 'internationalTravel.ts', reg: 'INTERNATIONAL_TRAVEL_CARDS', root: 'InternationalTravelProgram', dir: 'internationalTravel' },
-  // Kept off Compare by COMPARE_DEFERRED_TOPICS (src/lib/manifest.ts), with Faith &
-  // Spiritual Life and Read Reviews.
+  // Kept off Compare by COMPARE_DEFERRED_TOPICS (src/lib/manifest.ts), with
+  // Read Reviews.
   { topic: 'learning-support', file: 'learningSupport.ts', reg: 'LEARNING_SUPPORT_CARDS', root: 'LearningSupportProgram', dir: 'learningSupport' },
-  // Off Compare (COMPARE_DEFERRED_TOPICS) and out of the /add-school area
-  // floor (FLOOR_EXCLUDED_AREAS): only a faith-based school can hold it.
+  // On Compare since 2026-11-30 (plan `faithcompare`) through eleven
+  // compareOnly `faith-*` rows, opening on the schools that hold the area
+  // (COMPARE_HOLDER_DEFAULT_TOPICS), K-8 holder included. Out of the
+  // /add-school area floor (FLOOR_EXCLUDED_AREAS) and its rows out of the row
+  // floor (FLOOR_EXCLUDED_TOPICS): only a faith-based school can hold it.
   { topic: 'faith-spiritual-life', file: 'faithLife.ts', reg: 'FAITH_LIFE_CARDS', root: 'FaithLifeProgram', dir: 'faithLife' },
 ]
 
@@ -839,9 +842,23 @@ for (const s of STRUCTURED) {
     // Standing rules from plan `faithlife` (2026-11-26, Charlotte Christian
     // first). The full wording is in src/data/faithLife/README.md.
     w('**Only a faith-based school holds this area, and only its own public pages are')
-    w('evidence.** No third-party page and no church site. The area is off Compare and out')
-    w('of the `/add-school` area floor, so a non-religious school is never marked down for')
-    w('lacking it.')
+    w('evidence.** No third-party page and no church site. The area and its Compare rows')
+    w('are out of the `/add-school` floor, so a non-religious school is never marked down')
+    w('for lacking it.')
+    w()
+    w('**On Compare (plan `faithcompare`, 2026-11-30), the topic opens on the schools that')
+    w('hold the area**, K-8 holder included (`COMPARE_HOLDER_DEFAULT_TOPICS` and')
+    w('`compareSchoolsFor` in `src/lib/manifest.ts`): the default is derived from the research,')
+    w('so a new faith school joins it with no code change. The picker still offers every high')
+    w('school. Its eleven `faith-*` rows are `compareOnly`, `noLead` and `textValues`, and')
+    w('`values` lists exactly the schools that hold the area. Every cell restates a card. A')
+    w('requirement the pages do not state is the value `Not stated` and an offering they do')
+    w('not publish is `None published`, never `null` (which renders N/A, "not in our research')
+    w('yet"). Compare draws those two values as the dashed NOT STATED chip of the')
+    w('`families` card (`GAP_VALUES` in `src/data/metricValues.ts`, user 2026-11-30), so the')
+    w('published answers read first. Every cell has a tooltip. No row carries a count of statement-of-faith')
+    w('articles. `npm run check:faithrows` (in the build) ties the requirement cells to the')
+    w('`families` rows\' status and fails until a new faith school has all eleven cells.')
     w()
     w('**Belief statements are verbatim and whole.** `beliefs.articles` holds the statement')
     w('of faith one article per string, char-for-char, with no summary and no comment.')
@@ -1215,8 +1232,13 @@ w()
   w('**The flag is `hasHighSchool: false`** in `src/data/brands.ts`. It drives the')
   w('Compare exclusion (`comparableSchools` in `src/lib/manifest.ts`) and, through it,')
   w('the Compare topic list (`comparableTopics`, same file; it also drops the editorially')
-  w('deferred `COMPARE_DEFERRED_TOPICS`, today Learning Support, Faith & Spiritual Life and Read Reviews) — and nothing else')
+  w('deferred `COMPARE_DEFERRED_TOPICS`, today Learning Support and Read Reviews) — and nothing else')
   w('automatically. Every rule below is a research and authoring decision.')
+  w()
+  w('**One widening:** on a topic in `COMPARE_HOLDER_DEFAULT_TOPICS` (today Faith & Spiritual')
+  w('Life) a K-8 school that holds the area is a Compare column, and on no other topic')
+  w('(`compareSchoolsFor`, plan `faithcompare`). Its rows (chapel, faith classes, admission')
+  w('asks) have meaning for a K-8 school; a credits-to-graduate sub-line it simply omits.')
   w()
   w(k8.length
     ? `**K-8 schools today (${k8.length}):** ${k8.map((x) => `\`${x}\``).join(', ')}`
@@ -1232,8 +1254,8 @@ w()
   w('| Layer | K-12 school | K-8 school |')
   w('|---|---|---|')
   w(`| Research areas | up to ${topics.length - 1} of ${topics.length}, or ${topics.length - 2} for a school that is not faith-based (only a faith-based school holds Faith & Spiritual Life) | **up to ${topics.length - 1} of ${topics.length}, or ${topics.length - 2} if not faith-based** — the same ceiling, but College Support swaps for High School Placement |`)
-  w('| Compare page | a column | **excluded entirely** — no button, no column, no `metricValues.ts` rows |')
-  w('| Compare topics | every area it researches | an area held **only** by K-8 schools (today High School Placement) gets **no Compare topic pill and no home "What you can compare" cell** — derived by `comparableTopics` in `src/lib/manifest.ts`, never a hardcoded slug. Learning Support is likewise off Compare for every school, but as an editorial deferral (`COMPARE_DEFERRED_TOPICS`, with Faith & Spiritual Life and Read Reviews; International Travel left the list when it joined Compare 2026-10-26), not a data absence |')
+  w('| Compare page | a column | **excluded**, with one exception — no button, no column and no `metricValues.ts` rows on every topic but Faith & Spiritual Life, where a K-8 school that holds the area is a column with its own button and cells (plan `faithcompare`) |')
+  w('| Compare topics | every area it researches | an area held **only** by K-8 schools (today High School Placement) gets **no Compare topic pill and no home "What you can compare" cell** — derived by `comparableTopics` in `src/lib/manifest.ts`, never a hardcoded slug. Learning Support is likewise off Compare for every school, but as an editorial deferral (`COMPARE_DEFERRED_TOPICS`, with Read Reviews; International Travel left the list when it joined Compare 2026-10-26, Faith & Spiritual Life on 2026-11-30), not a data absence. A K-8 school that holds Faith & Spiritual Life **is** a column on that one topic |')
   w(`| Sports cards | up to ${sportsAll} | **up to ${sportsAll - K8_SPORTS_DROPPED.length}** — the ${K8_SPORTS_DROPPED.length} college-bound ones do not apply |`)
   w(`| College Support | ${nCards('college-support')} cards | **none** |`)
   w(`| High School Placement | none | **up to ${nCards('high-school-placement')} cards** |`)

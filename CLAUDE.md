@@ -118,6 +118,8 @@ the other 40. The five Global Exposure Compare rows (2026-10-26) are excluded fr
 floor by `FLOOR_EXCLUDED_TOPICS` in `coverage_floor.mjs`. A candidate is never gated on
 Global Exposure research. The three Wells Fargo Cup Compare rows (2026-11-01, `cup-best` 2026-11-07) are excluded by
 `FLOOR_EXCLUDED_KEYS`, because only schools in these NC associations can hold them.
+The eleven Faith & Spiritual Life Compare rows (2026-11-30, plan `faithcompare`) are
+excluded by `FLOOR_EXCLUDED_TOPICS` too, because only a faith-based school can hold them.
 
 **Never transcribe the area denominator into this file or the skill — read it from the
 script.** It has moved twice and both documents went quietly stale both times: Admissions
@@ -125,9 +127,11 @@ made it 9 on 2026-08-31, High School Placement made it 10 on 2026-09-16. Note al
 school can reach the raw total, since a K–12 school has no High School Placement area and a
 K–8 school has no College Support, so `total − 1` is the real ceiling for either.
 
-**⛔ A K–8 SCHOOL IS GATED ON AREAS ALONE.** It is excluded from the Compare page entirely
-(`hasHighSchool: false`), so it has **zero Compare rows by design** and applying the
-row axis fails every K–8 candidate, including Trinity. `coverage_floor.mjs` already knows
+**⛔ A K–8 SCHOOL IS GATED ON AREAS ALONE.** It is excluded from the Compare page
+(`hasHighSchool: false`), so it has **zero Compare rows counted toward the floor, by
+design**, and applying the row axis fails every K–8 candidate, including Trinity. The one
+exception is Faith & Spiritual Life, where a K–8 school that holds the area is a Compare
+column (plan `faithcompare`); those rows are out of the floor anyway. `coverage_floor.mjs` already knows
 this — it lists such a school under "Excluded from the floor" rather than as the weakest.
 The full K–8 shape is **§7 of `DATA-SCHEMA.md`**, which `/add-school` reads first.
 
@@ -338,9 +342,13 @@ never a blank and never "not required". **No student is named, and no personal s
 detail is carried** (a directory can print a personal email and a staff member's children).
 **No trip prices or exact travel dates.** **A dated or third-hand document is a lead, never
 a fact.** When the school's pages disagree, the card prints the published fact and Ask the
-School carries the question. It is off Compare (`COMPARE_DEFERRED_TOPICS`) and out of the
-`/add-school` area floor (`FLOOR_EXCLUDED_AREAS`), so a non-religious school is never
-marked down for lacking it.
+School carries the question. It is on Compare (2026-11-30, plan `faithcompare`) through
+eleven Key-stats rows that open on the schools holding the area, Trinity (K–8) included;
+`npm run check:faithrows` holds each cell to its card. A requirement the pages do not
+state is the cell `Not stated`, never N/A, drawn as the same dashed chip the school page
+uses (`GAP_VALUES`). It is out of the `/add-school` area floor
+(`FLOOR_EXCLUDED_AREAS`) and its rows out of the row floor, so a non-religious school is
+never marked down for lacking it.
 
 **`/faith-life` adds the next school.** It researches the school's own site in two passes
 (no deep-research PDF), re-verifies what the cards would print, scores the eleven cards for a
@@ -1384,8 +1392,9 @@ a gate.
 - **Data sources list their dependents: `scripts/data_dependents.json`.** A PostToolUse
   hook (`scripts/notify_dependents.mjs --hook`) prints, once per session, everything built
   from or restating a source when one of its files is edited; `npm run dependents` lists the
-  same for a branch. Two entries are filled: `course-offerings` and `honor-societies` (a
-  Clubs edit names the Arts card that restates its chapters). A new derived consumer of a
+  same for a branch. Three entries are filled: `course-offerings`, `honor-societies` (a
+  Clubs edit names the Arts card that restates its chapters) and `faith-spiritual-life`
+  (a faith-card edit names the eleven `faith-*` Compare rows). A new derived consumer of a
   registered source is added to the registry in the same PR.
 
 ## Data-schema standard (required)

@@ -3,16 +3,22 @@ import { useEffect, useLayoutEffect, useRef, useState, type Ref } from 'react'
 import { useTranslation } from 'react-i18next'
 import { topicLabel, metricLabel } from '../lib/labels.ts'
 import {
-  /* Every school on this page comes from the COMPARABLE list, not the full
-     roster: a PreK-8 school has no grades 9-12, so 14 of the 30 rows have no
-     referent and `0 / 8` on the Ivy row would read as a result rather than an
-     absence. See `comparableSchools` in lib/manifest.ts for the full reasoning.
+  /* Every school on this page comes from `compareSchoolsFor(activeTopic)`,
+     read once as `pickable`, not from the full roster. On every topic but a
+     holder-default one that is exactly the COMPARABLE list: a PreK-8 school has
+     no grades 9-12, so most rows have no referent and `0 / 8` on the Ivy row
+     would read as a result rather than an absence (see `comparableSchools` in
+     lib/manifest.ts). On Faith & Spiritual Life it adds the PreK-8 school that
+     holds the area (plan `faithcompare`).
 
-     Aliased to `allSchools` deliberately — this module's six uses (the slug
-     allowlist, toggleSchool, the columns, the picker pills, and BOTH visible
-     "N schools" counts) then all read one filtered list, so the columns and the
-     counts cannot drift apart. Do not re-import the unfiltered `schools` here. */
-  comparableSchools as allSchools,
+     `pickable` feeds all six uses (the slug allowlist, toggleSchool, the
+     columns, the picker pills, and BOTH visible "N schools" counts), so the
+     columns and the counts cannot drift apart. Do not re-import the unfiltered
+     `schools` here. */
+  compareSchoolsFor,
+  compareDefaultSlugsFor,
+  topicHolders,
+  COMPARE_HOLDER_DEFAULT_TOPICS,
   /* Topics likewise come from the COMPARABLE list: an area only PreK-8 schools
      research has no column to fill once they are excluded. See
      `comparableTopics` in lib/manifest.ts. */
@@ -37,10 +43,11 @@ import {
   valueMetricsForTopic,
   loadMetricValuesOverlay,
   englishValueOf,
+  isGapCell,
   type ValueMetric,
   type CellQual as CellQualData,
 } from '../data/metricValues.ts'
-import { COMPARE_DEFAULT_TOPIC, COMPARE_DEFAULT_SCHOOLS } from '../lib/metrics.ts'
+import { COMPARE_DEFAULT_TOPIC } from '../lib/metrics.ts'
 
 type Props = { topic: string | null; schools: string[] }
 
@@ -380,16 +387,47 @@ export function Compare({ topic, schools }: Props) {
      feel broken. toggleSchool() below always navigates with an explicit
      (possibly empty) selection, so `cleared` tells the two apart. */
   const [cleared, setCleared] = useState(false)
-  const wanted = cleared ? [] : schools.length ? schools : COMPARE_DEFAULT_SCHOOLS
+  /* The schools this topic offers, and its default selection. Both are the
+     general ones on every topic but a holder-default one (Faith & Spiritual
+     Life), which opens on the schools that hold it. */
+  const pickable = compareSchoolsFor(activeTopic)
+  const topicDefault = compareDefaultSlugsFor(activeTopic)
+  const wanted = cleared ? [] : schools.length ? schools : topicDefault
   // Keep selection to known slugs, preserving manifest order for stable columns.
-  const selected = allSchools.map((s) => s.slug).filter((slug) => wanted.includes(slug))
+  const inPickable = (list: string[]) => pickable.map((s) => s.slug).filter((slug) => list.includes(slug))
+  const named = inPickable(wanted)
+  /* A link naming only schools this topic does not offer (Charlotte Prep on
+     Faith, Trinity on Sports) falls back to the topic's default rather than
+     the "select at least one school" message. A deliberate deselection
+     (`cleared`) still shows the message. */
+  const selected = named.length === 0 && !cleared && schools.length > 0 ? inPickable(topicDefault) : named
 
-  const setTopic = (t: string) => navigate(toCompare(t, selected))
+  /* Switching topic: an untouched selection (still this topic's default)
+     lands on the next topic's default. A selection the reader changed is
+     carried, minus schools the next topic does not offer. Entering a
+     holder-default topic with no holder left would show an all-"N/A" table,
+     so it lands on that topic's default instead, as does an empty carry. */
+  const setTopic = (next: string) => {
+    const sameAsDefault =
+      selected.length === topicDefault.length && selected.every((s) => topicDefault.includes(s))
+    const nextDefault = compareDefaultSlugsFor(next)
+    // Every branch below navigates with a non-empty selection.
+    setCleared(false)
+    if (sameAsDefault) {
+      navigate(toCompare(next, nextDefault))
+      return
+    }
+    const nextOffered = new Set(compareSchoolsFor(next).map((s) => s.slug))
+    const carried = selected.filter((s) => nextOffered.has(s))
+    const holders = new Set(topicHolders(next).map((s) => s.slug))
+    const noHolder = COMPARE_HOLDER_DEFAULT_TOPICS.has(next) && !carried.some((s) => holders.has(s))
+    navigate(toCompare(next, carried.length === 0 || noHolder ? nextDefault : carried))
+  }
   const toggleSchool = (slug: string) => {
     const set = new Set(selected)
     if (set.has(slug)) set.delete(slug)
     else set.add(slug)
-    const next = allSchools.map((s) => s.slug).filter((s) => set.has(s))
+    const next = pickable.map((s) => s.slug).filter((s) => set.has(s))
     setCleared(next.length === 0)
     navigate(toCompare(activeTopic, next))
   }
@@ -407,7 +445,7 @@ export function Compare({ topic, schools }: Props) {
 
   const metrics = activeTopic ? metricsForTopic(activeTopic) : []
   const valueMetrics = activeTopic ? valueMetricsForTopic(activeTopic, lang) : []
-  const cols = allSchools.filter((s) => selected.includes(s.slug))
+  const cols = pickable.filter((s) => selected.includes(s.slug))
 
   /* The pinned header copy. Vertical pinning is native `position: sticky` on
      .compare-pin; the effects below only measure the nav, copy the real
@@ -512,7 +550,7 @@ export function Compare({ topic, schools }: Props) {
         {t('compare.backHome')}
       </a>
       <h1 className="compare-title">{t('compare.title')}</h1>
-      <p className="compare-sub">{t('compare.sub', { count: allSchools.length })}</p>
+      <p className="compare-sub">{t('compare.sub', { count: pickable.length })}</p>
 
       <div className="controls">
         <fieldset className="control">
@@ -533,9 +571,9 @@ export function Compare({ topic, schools }: Props) {
         </fieldset>
 
         <fieldset className="control">
-          <legend>{t('compare.schoolsLegend', { selected: selected.length, total: allSchools.length })}</legend>
+          <legend>{t('compare.schoolsLegend', { selected: selected.length, total: pickable.length })}</legend>
           <div className="pill-row">
-            {allSchools.map((s) => {
+            {pickable.map((s) => {
               const on = selected.includes(s.slug)
               return (
                 <button
@@ -644,10 +682,13 @@ export function Compare({ topic, schools }: Props) {
                           const sub = vm.subs?.[s.slug] ?? null
                           const lead = best != null && nums[i] === best
                           const cellTip = tip && v != null ? ncAdmitFor(vm, s.slug) : null
+                          // A gap marker ("Not stated", "None published") is drawn as the
+                          // dashed chip, never in the brand face (plan `faithcompare`).
+                          const gap = v != null && isGapCell(vm.key, s.slug)
                           return (
                             <td
                               key={s.slug}
-                              className={v != null ? `cell val${lead ? ' lead' : ''}${vm.textValues ? ' val-text' : ''}` : 'cell no'}
+                              className={v != null ? `cell val${lead ? ' lead' : ''}${vm.textValues ? ' val-text' : ''}${gap ? ' gap' : ''}` : 'cell no'}
                               style={{ ['--brand' as string]: brandOf(s.slug).color }}
                             >
                               {v != null ? (
@@ -695,9 +736,10 @@ export function Compare({ topic, schools }: Props) {
                                       qual={vm.quals[s.slug]}
                                       school={s.name}
                                       metricKey={vm.key}
+                                      valueClassName={gap ? 'mark-gap' : undefined}
                                     />
                                   ) : (
-                                    <span className="mark-val">{localizeMoneyText(v)}</span>
+                                    <span className={gap ? 'mark-gap' : 'mark-val'}>{localizeMoneyText(v)}</span>
                                   )}
                                   {sub && <span className="mark-sub">{localizeMoneyText(sub)}</span>}
                                 </>
