@@ -43,6 +43,7 @@ import {
   valueMetricsForTopic,
   loadMetricValuesOverlay,
   englishValueOf,
+  isGapCell,
   type ValueMetric,
   type CellQual as CellQualData,
 } from '../data/metricValues.ts'
@@ -681,10 +682,13 @@ export function Compare({ topic, schools }: Props) {
                           const sub = vm.subs?.[s.slug] ?? null
                           const lead = best != null && nums[i] === best
                           const cellTip = tip && v != null ? ncAdmitFor(vm, s.slug) : null
+                          // A gap marker ("Not stated", "None published") is drawn as the
+                          // dashed chip, never in the brand face (plan `faithcompare`).
+                          const gap = v != null && isGapCell(vm.key, s.slug)
                           return (
                             <td
                               key={s.slug}
-                              className={v != null ? `cell val${lead ? ' lead' : ''}${vm.textValues ? ' val-text' : ''}` : 'cell no'}
+                              className={v != null ? `cell val${lead ? ' lead' : ''}${vm.textValues ? ' val-text' : ''}${gap ? ' gap' : ''}` : 'cell no'}
                               style={{ ['--brand' as string]: brandOf(s.slug).color }}
                             >
                               {v != null ? (
@@ -732,9 +736,10 @@ export function Compare({ topic, schools }: Props) {
                                       qual={vm.quals[s.slug]}
                                       school={s.name}
                                       metricKey={vm.key}
+                                      valueClassName={gap ? 'mark-gap' : undefined}
                                     />
                                   ) : (
-                                    <span className="mark-val">{localizeMoneyText(v)}</span>
+                                    <span className={gap ? 'mark-gap' : 'mark-val'}>{localizeMoneyText(v)}</span>
                                   )}
                                   {sub && <span className="mark-sub">{localizeMoneyText(sub)}</span>}
                                 </>

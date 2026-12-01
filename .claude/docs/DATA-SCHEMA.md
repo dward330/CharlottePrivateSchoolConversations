@@ -1149,7 +1149,9 @@ school. Its eleven `faith-*` rows are `compareOnly`, `noLead` and `textValues`, 
 `values` lists exactly the schools that hold the area. Every cell restates a card. A
 requirement the pages do not state is the value `Not stated` and an offering they do
 not publish is `None published`, never `null` (which renders N/A, "not in our research
-yet"). Every cell has a tooltip. No row carries a count of statement-of-faith
+yet"). Compare draws those two values as the dashed NOT STATED chip of the
+`families` card (`GAP_VALUES` in `src/data/metricValues.ts`, user 2026-11-30), so the
+published answers read first. Every cell has a tooltip. No row carries a count of statement-of-faith
 articles. `npm run check:faithrows` (in the build) ties the requirement cells to the
 `families` rows' status and fails until a new faith school has all eleven cells.
 

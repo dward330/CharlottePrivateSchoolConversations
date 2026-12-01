@@ -2615,6 +2615,27 @@ table.compare-pin-table thead th { position: static; }   /* keep .corner's left-
    figure and reads as a bigger font, so it steps down a size. */
 .cell.val-text .mark-val { font-size: 20px; }
 .cell.val.lead { background: color-mix(in srgb, var(--brand) 10%, transparent); }
+/* A gap marker ("Not stated", "None published"; GAP_VALUES in metricValues.ts,
+   plan `faithcompare`): the dashed NOT STATED chip of the school page's What It
+   Asks of Families card (`.ls-code[data-tone='ns']`), not the brand face, so a
+   published answer reads first and a gap reads as a gap. The chip's own border
+   replaces the qualified cell's dotted underline; its dot goes grey too. */
+.mark-gap {
+  display: inline-block;
+  font-family: var(--heading);
+  font-weight: 600;
+  font-size: 11px;
+  line-height: 1.4;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  padding: 1px 7px;
+  border: 1px dashed color-mix(in srgb, var(--text) 45%, var(--bg));
+  color: color-mix(in srgb, var(--text) 75%, var(--bg));
+  white-space: nowrap;
+}
+.cell.gap .qual-dot { background: color-mix(in srgb, var(--text) 45%, var(--bg)); }
+.qual:hover .mark-gap,
+.qual:focus-visible .mark-gap { border-color: var(--text); }
 /* Secondary line under a figure — the same money in the other billing period.
    Quieter than .mark-val so the cell still reads as one number with a gloss. */
 .mark-sub {

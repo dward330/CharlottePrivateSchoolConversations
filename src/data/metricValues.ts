@@ -3603,3 +3603,19 @@ export function valueMetricsForTopic(topicSlug: string, lang = 'en'): ValueMetri
 export function englishValueOf(metricKey: string, slug: string): string | null {
   return VALUE_METRICS.find((m) => m.key === metricKey)?.values[slug] ?? null
 }
+
+/**
+ * Cell values that mark a GAP in what the school publishes rather than an
+ * answer: a requirement its public pages do not state, or an offering they do
+ * not publish (Faith & Spiritual Life rows, plan `faithcompare`). Compare draws
+ * them as the dashed NOT STATED chip the school page's What It Asks of Families
+ * card uses (user, 2026-11-30), so the published answers read first. Matched on
+ * the ENGLISH value, like ranking, because the rendered string is translated.
+ */
+export const GAP_VALUES: ReadonlySet<string> = new Set(['Not stated', 'None published'])
+
+/** Is this Compare cell a gap marker (see GAP_VALUES)? */
+export function isGapCell(metricKey: string, slug: string): boolean {
+  const v = englishValueOf(metricKey, slug)
+  return v != null && GAP_VALUES.has(v)
+}

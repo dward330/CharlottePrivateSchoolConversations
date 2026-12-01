@@ -345,7 +345,8 @@ a fact.** When the school's pages disagree, the card prints the published fact a
 School carries the question. It is on Compare (2026-11-30, plan `faithcompare`) through
 eleven Key-stats rows that open on the schools holding the area, Trinity (K–8) included;
 `npm run check:faithrows` holds each cell to its card. A requirement the pages do not
-state is the cell `Not stated`, never N/A. It is out of the `/add-school` area floor
+state is the cell `Not stated`, never N/A, drawn as the same dashed chip the school page
+uses (`GAP_VALUES`). It is out of the `/add-school` area floor
 (`FLOOR_EXCLUDED_AREAS`) and its rows out of the row floor, so a non-religious school is
 never marked down for lacking it.
 

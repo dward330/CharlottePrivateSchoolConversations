@@ -843,3 +843,10 @@ Built as planned, with these deviations and defaults:
 
 - **The N/A column for a non-religious school stays as is** (user): no hint line under the
   picker and no footnote change on this topic.
+- **"Not stated" and "None published" cells use the dashed chip** (user: "yes, please do the
+  dashed style. I like it"), reversing this plan's *Out of scope* line. Designed first: the
+  Claude Design file *Compare Schools - Faith & Spiritual Life* was rewritten with the chip
+  and byte-verified. Built as `GAP_VALUES` / `isGapCell()` in `src/data/metricValues.ts`
+  (matched on the English value, so it holds in every locale), a `gap` class on the cell and
+  `.mark-gap` in `src/index.css`, copied from `.ls-code[data-tone='ns']`. No new chrome key:
+  the text is the cell's own value, uppercased by CSS. No other Compare row uses either value.
