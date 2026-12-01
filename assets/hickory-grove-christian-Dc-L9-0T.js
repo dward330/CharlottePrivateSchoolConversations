@@ -1,4 +1,4 @@
-var e=`hickory-grove-christian`,t=`college-support`,n=22,r=[{subtopic:`School Profile 2026-2027`,source_file:`Hickory Grove Christian - College Support - School Profile 2026-2027.md`,preview:`# Hickory Grove Christian School — College Support (High School Profile 2026–2027)`,text:`# Hickory Grove Christian School — College Support (High School Profile 2026–2027)`},{subtopic:`Source URLs`,source_file:null,preview:`| Ref | URL | What it covers | | --- | --- | --- | | S1 | https://resources.finalsite.net/images/v1790771210/hgchristianorg/l6paia83bjrvwh9kpm20/2026-2027SchoolProfile.pdf | 2026–2027 High School Profile — everything below | | S0 |…`,text:`| Ref | URL | What it covers |
+var e=`hickory-grove-christian`,t=`college-support`,n=23,r=[{subtopic:`School Profile 2026-2027`,source_file:`Hickory Grove Christian - College Support - School Profile 2026-2027.md`,preview:`# Hickory Grove Christian School — College Support (High School Profile 2026–2027)`,text:`# Hickory Grove Christian School — College Support (High School Profile 2026–2027)`},{subtopic:`Source URLs`,source_file:null,preview:`| Ref | URL | What it covers | | --- | --- | --- | | S1 | https://resources.finalsite.net/images/v1790771210/hgchristianorg/l6paia83bjrvwh9kpm20/2026-2027SchoolProfile.pdf | 2026–2027 High School Profile — everything below | | S0 |…`,text:`| Ref | URL | What it covers |
 | --- | --- | --- |
 | S1 | https://resources.finalsite.net/images/v1790771210/hgchristianorg/l6paia83bjrvwh9kpm20/2026-2027SchoolProfile.pdf | **2026–2027 High School Profile** — everything below |
 | S0 | https://resources.finalsite.net/images/v1759254561/hgchristianorg/zymp8lu0k9m6ndgumpgi/HGCSHSProfileFall25.pdf | Prior edition (2025–2026), for the comparisons in the last section |`},{subtopic:`Page 1 — school, staff, grading`,source_file:null,preview:`- CEEB Code: 340661 (unchanged). - Enrollment (verbatim): "We proudly serve a diverse population of 287 high school students with 60% being students of color, including 3 international students representing the countries of Myanmar, South Korea, and Vietnam." (2025–26 edition: 275, 60%, 11 international.) - Admission…`,text:`- **CEEB Code:** 340661 (unchanged).
@@ -418,20 +418,23 @@ https://www.hgchristian.org/about-us/our-staff. Each address is published on the
 | Tracey Bennett | traceybennett@hgchristian.org |
 | Dr. Mildred Similton | mildredsimilton@hgchristian.org |
 
----`},{subtopic:`UNC System Admissions`,source_file:`Hickory Grove Christian School - College Support - UNC System Admissions.md`,preview:"# Hickory Grove Christian School — College Support — UNC System Admissions dashboard on 2026-08-19, using the method recorded in the `nc-admissions-data` skill (`.claude/skills/nc-admissions-data/reference/METHOD.md`) — headful Chrome driven over the DevTools Protocol, real mouse events, clear-then-check-one filter…",text:`# Hickory Grove Christian School — College Support — UNC System Admissions
+---`},{subtopic:`UNC System Admissions`,source_file:`Hickory Grove Christian School - College Support - UNC System Admissions.md`,preview:"# Hickory Grove Christian School — College Support — UNC System Admissions dashboard on 2026-08-19, and refreshed on 2026-12-01 for the Fall 2026 term (see `## Refresh log`), using the method recorded in the `nc-admissions-data` skill (`.claude/skills/nc-admissions-data/reference/METHOD.md`) — headful Chrome driven…",text:`# Hickory Grove Christian School — College Support — UNC System Admissions
 
-dashboard on **2026-08-19**, using the method recorded in the \`nc-admissions-data\`
+dashboard on **2026-08-19**, and refreshed on **2026-12-01** for the Fall 2026 term (see
+\`## Refresh log\`), using the method recorded in the \`nc-admissions-data\`
 skill (\`.claude/skills/nc-admissions-data/reference/METHOD.md\`) — headful Chrome
 driven over the DevTools Protocol, real mouse events, clear-then-check-one filter
 selection, values read from a screenshot because the table is canvas-rendered.
 
 **Why this source matters:** these are *government-published* admissions outcomes per
-(high school × campus) pair — not the school's own marketing figure.`},{subtopic:`Source`,source_file:null,preview:"| Field | Value | |---|---| | Dashboard | https://insight.northcarolina.edu/t/Public/views/db_freshmen/AppliedAdmittedEnrolled?:embed=y&:isGuestRedirectFromVizportal=y | | Sheet | `Applied, Admitted, Enrolled` | | Publisher | The University of North Carolina System — UNC Insight | | Fetched | 2026-08-19 | ### Exact…",text:`| Field | Value |
+(high school × campus) pair — not the school's own marketing figure.`},{subtopic:`Source`,source_file:null,preview:"| Field | Value | |---|---| | Dashboard | https://insight.northcarolina.edu/t/Public/views/db_freshmen/AppliedAdmittedEnrolled?:embed=y&:isGuestRedirectFromVizportal=y | | Sheet | `Applied, Admitted, Enrolled` | | Publisher | The University of North Carolina System — UNC Insight | | Fetched | 2026-08-19; refreshed…",text:`| Field | Value |
 |---|---|
 | Dashboard | https://insight.northcarolina.edu/t/Public/views/db_freshmen/AppliedAdmittedEnrolled?:embed=y&:isGuestRedirectFromVizportal=y |
 | Sheet | \`Applied, Admitted, Enrolled\` |
 | Publisher | The University of North Carolina System — UNC Insight |
-| Fetched | 2026-08-19 |
+| Fetched | 2026-08-19; refreshed 2026-12-01 |
+| Dashboard range | Fall 2017 – Fall 2026 (as of 2026-12-01; Fall 2016 – Fall 2025 on 2026-08-19) |
+| Dashboard last updated | 11/10/2026 (read 2026-12-01, from the dashboard's *About the Dashboard* tab) |
 
 ### Exact filter values used
 
@@ -442,88 +445,109 @@ selection, values read from a screenshot because the table is canvas-rendered.
 | Recent High School Graduate | \`Yes\` **and** \`No\` (the dashboard default — left as-is) |
 | General / Specific High School Type | left at \`(All)\` |
 | NC High School District | auto-set to \`Not Applicable\` by the school selection |
-| Terms | Fall 2016 – Fall 2025 (every term the dashboard publishes for the pair) |
+| Terms | Fall 2016 – Fall 2026 (every term the dashboard publishes for the pair; Fall 2016 is kept from the 2026-08-19 scrape) |
 
-The district/type side effects are Tableau relational filtering, documented in the`},{subtopic:`Per-term counts`,source_file:null,preview:"Full counts, not just the derived rate: a rate without its denominator is not reconstructable. A `—` cell is what the dashboard left blank — read that as not published, never as zero. ### 1. UNC-Chapel Hill | | F2016 | F2017 | F2018 | F2019 | F2020 | F2021 | F2022 | F2023 | F2024 | F2025 |…",text:`Full counts, not just the derived rate: **a rate without its denominator is not
+The district/type side effects are Tableau relational filtering, documented in the`},{subtopic:`Per-term counts`,source_file:null,preview:"Full counts, not just the derived rate: a rate without its denominator is not reconstructable. A `—` cell is what the dashboard left blank — read that as not published, never as zero. ### 1. UNC-Chapel Hill | | F2016 | F2017 | F2018 | F2019 | F2020 | F2021 | F2022 | F2023 | F2024 | F2025 | F2026 |…",text:`Full counts, not just the derived rate: **a rate without its denominator is not
 reconstructable.** A \`—\` cell is what the dashboard left blank — read that as
 **not published**, never as zero.
 
 ### 1. UNC-Chapel Hill
 
-| | F2016 | F2017 | F2018 | F2019 | F2020 | F2021 | F2022 | F2023 | F2024 | F2025 |
-|---|---|---|---|---|---|---|---|---|---|---|
-| Applied | 12 | 15 | 11 | 15 | 6 | 8 | 13 | 9 | 5 | 10 |
-| Admitted | 5 | 7 | 5 | 5 | 3 | 2 | 2 | 5 | 1 | 2 |
-| Enrolled | 2 | 3 | 3 | 2 | 1 | 1 | 1 | — | — | 1 |
-| Admit Rate | 41.7% | 46.7% | 45.5% | 33.3% | 50.0% | 25.0% | 15.4% | 55.6% | 20.0% | 20.0% |
+| | F2016 | F2017 | F2018 | F2019 | F2020 | F2021 | F2022 | F2023 | F2024 | F2025 | F2026 |
+|---|---|---|---|---|---|---|---|---|---|---|---|
+| Applied | 12 | 15 | 11 | 15 | 6 | 8 | 13 | 9 | 5 | 10 | 16 |
+| Admitted | 5 | 7 | 5 | 5 | 3 | 2 | 2 | 5 | 1 | 2 | 4 |
+| Enrolled | 2 | 3 | 3 | 2 | 1 | 1 | 1 | — | — | 1 | 3 |
+| Admit Rate | 41.7% | 46.7% | 45.5% | 33.3% | 50.0% | 25.0% | 15.4% | 55.6% | 20.0% | 20.0% | 25.0% |
+
+Fall 2016 is no longer on the dashboard as of 2026-12-01; values kept from the 2026-08-19 scrape.
 
 > One or more cells are blank on the dashboard and are recorded as \`—\` = **not published**. They are excluded from the pooled sums rather than counted as zero.
 
 ### 2. NC State University
 
-| | F2016 | F2017 | F2018 | F2019 | F2020 | F2021 | F2022 | F2023 | F2024 | F2025 |
-|---|---|---|---|---|---|---|---|---|---|---|
-| Applied | 17 | 18 | 24 | 20 | 19 | 18 | 18 | 12 | 9 | 19 |
-| Admitted | 4 | 10 | 11 | 13 | 3 | 12 | 7 | 7 | 5 | 10 |
-| Enrolled | — | 5 | 4 | 5 | 1 | 7 | 3 | 2 | 1 | 4 |
-| Admit Rate | 23.5% | 55.6% | 45.8% | 65.0% | 15.8% | 66.7% | 38.9% | 58.3% | 55.6% | 52.6% |
+| | F2016 | F2017 | F2018 | F2019 | F2020 | F2021 | F2022 | F2023 | F2024 | F2025 | F2026 |
+|---|---|---|---|---|---|---|---|---|---|---|---|
+| Applied | 17 | 18 | 24 | 20 | 19 | 18 | 18 | 12 | 9 | 19 | 20 |
+| Admitted | 4 | 10 | 11 | 13 | 3 | 12 | 7 | 7 | 5 | 10 | 8 |
+| Enrolled | — | 5 | 4 | 5 | 1 | 7 | 3 | 2 | 1 | 4 | 3 |
+| Admit Rate | 23.5% | 55.6% | 45.8% | 65.0% | 15.8% | 66.7% | 38.9% | 58.3% | 55.6% | 52.6% | 40.0% |
+
+Fall 2016 is no longer on the dashboard as of 2026-12-01; values kept from the 2026-08-19 scrape.
 
 > One or more cells are blank on the dashboard and are recorded as \`—\` = **not published**. They are excluded from the pooled sums rather than counted as zero.
 
 ### 3. UNC Charlotte
 
-| | F2016 | F2017 | F2018 | F2019 | F2020 | F2021 | F2022 | F2023 | F2024 | F2025 |
-|---|---|---|---|---|---|---|---|---|---|---|
-| Applied | 33 | 53 | 41 | 44 | 25 | 19 | 21 | 24 | 18 | 25 |
-| Admitted | 26 | 38 | 30 | 31 | 21 | 18 | 21 | 21 | 17 | 21 |
-| Enrolled | 14 | 20 | 12 | 16 | 10 | 5 | 6 | 8 | 5 | 10 |
-| Admit Rate | 78.8% | 71.7% | 73.2% | 70.5% | 84.0% | 94.7% | 100.0% | 87.5% | 94.4% | 84.0% |
+| | F2016 | F2017 | F2018 | F2019 | F2020 | F2021 | F2022 | F2023 | F2024 | F2025 | F2026 |
+|---|---|---|---|---|---|---|---|---|---|---|---|
+| Applied | 33 | 53 | 41 | 44 | 25 | 19 | 21 | 24 | 18 | 25 | 29 |
+| Admitted | 26 | 38 | 30 | 31 | 21 | 18 | 21 | 21 | 17 | 21 | 27 |
+| Enrolled | 14 | 20 | 12 | 16 | 10 | 5 | 6 | 8 | 5 | 10 | 11 |
+| Admit Rate | 78.8% | 71.7% | 73.2% | 70.5% | 84.0% | 94.7% | 100.0% | 87.5% | 94.4% | 84.0% | 93.1% |
+
+Fall 2016 is no longer on the dashboard as of 2026-12-01; values kept from the 2026-08-19 scrape.
 
 ### 4. East Carolina University
 
-| | F2016 | F2017 | F2018 | F2019 | F2020 | F2021 | F2022 | F2023 | F2024 | F2025 |
-|---|---|---|---|---|---|---|---|---|---|---|
-| Applied | 8 | 6 | 10 | 10 | 7 | 12 | 9 | 8 | 2 | 5 |
-| Admitted | 7 | 4 | 10 | 8 | 7 | 12 | 8 | 7 | 1 | 5 |
-| Enrolled | 3 | — | 3 | 4 | — | 1 | 2 | 2 | — | 1 |
-| Admit Rate | 87.5% | 66.7% | 100.0% | 80.0% | 100.0% | 100.0% | 88.9% | 87.5% | 50.0% | 100.0% |
+| | F2016 | F2017 | F2018 | F2019 | F2020 | F2021 | F2022 | F2023 | F2024 | F2025 | F2026 |
+|---|---|---|---|---|---|---|---|---|---|---|---|
+| Applied | 8 | 6 | 10 | 10 | 7 | 12 | 9 | 8 | 2 | 5 | 14 |
+| Admitted | 7 | 4 | 10 | 8 | 7 | 12 | 8 | 7 | 1 | 5 | 14 |
+| Enrolled | 3 | — | 3 | 4 | — | 1 | 2 | 2 | — | 1 | 2 |
+| Admit Rate | 87.5% | 66.7% | 100.0% | 80.0% | 100.0% | 100.0% | 88.9% | 87.5% | 50.0% | 100.0% | 100.0% |
+
+Fall 2016 is no longer on the dashboard as of 2026-12-01; values kept from the 2026-08-19 scrape.
 
 > One or more cells are blank on the dashboard and are recorded as \`—\` = **not published**. They are excluded from the pooled sums rather than counted as zero.
 
 ### 5. UNC Wilmington
 
-| | F2016 | F2017 | F2018 | F2019 | F2020 | F2021 | F2022 | F2023 | F2024 | F2025 |
-|---|---|---|---|---|---|---|---|---|---|---|
-| Applied | 6 | 7 | 7 | 6 | 3 | 13 | 12 | 8 | 5 | 8 |
-| Admitted | 6 | 4 | 3 | 3 | 3 | 12 | 12 | 7 | 4 | 7 |
-| Enrolled | 4 | 1 | — | — | 2 | 4 | 5 | 3 | — | 1 |
-| Admit Rate | 100.0% | 57.1% | 42.9% | 50.0% | 100.0% | 92.3% | 100.0% | 87.5% | 80.0% | 87.5% |
+| | F2016 | F2017 | F2018 | F2019 | F2020 | F2021 | F2022 | F2023 | F2024 | F2025 | F2026 |
+|---|---|---|---|---|---|---|---|---|---|---|---|
+| Applied | 6 | 7 | 7 | 6 | 3 | 13 | 12 | 8 | 5 | 8 | 12 |
+| Admitted | 6 | 4 | 3 | 3 | 3 | 12 | 12 | 7 | 4 | 7 | 10 |
+| Enrolled | 4 | 1 | — | — | 2 | 4 | 5 | 3 | — | 1 | — |
+| Admit Rate | 100.0% | 57.1% | 42.9% | 50.0% | 100.0% | 92.3% | 100.0% | 87.5% | 80.0% | 87.5% | 83.3% |
+
+Fall 2016 is no longer on the dashboard as of 2026-12-01; values kept from the 2026-08-19 scrape.
 
 > One or more cells are blank on the dashboard and are recorded as \`—\` = **not published**. They are excluded from the pooled sums rather than counted as zero.
 
 ### 6. UNC Greensboro
 
-| | F2016 | F2017 | F2018 | F2019 | F2020 | F2021 | F2022 | F2023 | F2024 | F2025 |
-|---|---|---|---|---|---|---|---|---|---|---|
-| Applied | 5 | 4 | 8 | 6 | 4 | 6 | 6 | 12 | 2 | 6 |
-| Admitted | 5 | 4 | 6 | 5 | 3 | 6 | 5 | 11 | 2 | 6 |
-| Enrolled | — | 3 | 1 | 1 | — | 5 | 1 | 3 | 1 | 2 |
-| Admit Rate | 100.0% | 100.0% | 75.0% | 83.3% | 75.0% | 100.0% | 83.3% | 91.7% | 100.0% | 100.0% |
+| | F2016 | F2017 | F2018 | F2019 | F2020 | F2021 | F2022 | F2023 | F2024 | F2025 | F2026 |
+|---|---|---|---|---|---|---|---|---|---|---|---|
+| Applied | 5 | 4 | 8 | 6 | 4 | 6 | 6 | 12 | 2 | 6 | 13 |
+| Admitted | 5 | 4 | 6 | 5 | 3 | 6 | 5 | 11 | 2 | 6 | 10 |
+| Enrolled | — | 3 | 1 | 1 | — | 5 | 1 | 3 | 1 | 2 | 3 |
+| Admit Rate | 100.0% | 100.0% | 75.0% | 83.3% | 75.0% | 100.0% | 83.3% | 91.7% | 100.0% | 100.0% | 76.9% |
 
-> One or more cells are blank on the dashboard and are recorded as \`—\` = **not published**. They are excluded from the pooled sums rather than counted as zero.`},{subtopic:`Derived figures`,source_file:null,preview:"The five-year figure is pooled — `sum(admitted) / sum(applied)` across the five most recent terms — and deliberately not the mean of the five annual rates, which would weight a 6-applicant year the same as a 60-applicant one. | # | University | Latest term | Applied | Admitted | Admit rate | 5-yr pooled | 5-yr counts…",text:`The five-year figure is **pooled** — \`sum(admitted) / sum(applied)\` across the five
-most recent terms — and deliberately **not** the mean of the five annual rates, which
-would weight a 6-applicant year the same as a 60-applicant one.
+Fall 2016 is no longer on the dashboard as of 2026-12-01; values kept from the 2026-08-19 scrape.
+
+> One or more cells are blank on the dashboard and are recorded as \`—\` = **not published**. They are excluded from the pooled sums rather than counted as zero.`},{subtopic:`Derived figures`,source_file:null,preview:"The five-year figure is pooled — `sum(admitted) / sum(applied)` across the five calendar fall terms ending at the latest one (Fall T−4 … Fall T) — and deliberately not the mean of the five annual rates, which would weight a 6-applicant year the same as a 60-applicant one. A term the dashboard publishes no column for…",text:`The five-year figure is **pooled** — \`sum(admitted) / sum(applied)\` across the five
+calendar fall terms ending at the latest one (Fall T−4 … Fall T) — and deliberately
+**not** the mean of the five annual rates, which would weight a 6-applicant year the
+same as a 60-applicant one. A term the dashboard publishes no column for leaves the
+pool shorter; an older term is never pulled in to make up five. Written by
+\`npm run nc:write\`; never edit this section by hand.
 
 | # | University | Latest term | Applied | Admitted | Admit rate | 5-yr pooled | 5-yr counts |
 |---|---|---|---|---|---|---|---|
-| 1 | UNC-Chapel Hill | Fall 2025 | 10 | 2 | 20.0% | 26.7% | 12 of 45 |
-| 2 | NC State University | Fall 2025 | 19 | 10 | 52.6% | 53.9% | 41 of 76 |
-| 3 | UNC Charlotte | Fall 2025 | 25 | 21 | 84.0% | 91.6% | 98 of 107 |
-| 4 | East Carolina University | Fall 2025 | 5 | 5 | 100.0% | 91.7% | 33 of 36 |
-| 5 | UNC Wilmington | Fall 2025 | 8 | 7 | 87.5% | 91.3% | 42 of 46 |
-| 6 | UNC Greensboro | Fall 2025 | 6 | 6 | 100.0% | 93.8% | 30 of 32 |
+| 1 | UNC-Chapel Hill | Fall 2026 | 16 | 4 | 25.0% | 26.4% | 14 of 53 |
+| 2 | NC State University | Fall 2026 | 20 | 8 | 40.0% | 47.4% | 37 of 78 |
+| 3 | UNC Charlotte | Fall 2026 | 29 | 27 | 93.1% | 91.5% | 107 of 117 |
+| 4 | East Carolina University | Fall 2026 | 14 | 14 | 100.0% | 92.1% | 35 of 38 |
+| 5 | UNC Wilmington | Fall 2026 | 12 | 10 | 83.3% | 88.9% | 40 of 45 |
+| 6 | UNC Greensboro | Fall 2026 | 13 | 10 | 76.9% | 87.2% | 34 of 39 |
 
-**Combined across the six campuses, five most recent terms: 256 admitted of 342 applied = 74.9%.**`},{subtopic:`Interpretation cautions`,source_file:null,preview:`- This is not the university's admit rate, and not the school's selectivity. It is the rate at which that university admitted this high school's applicants — a joint property of the pair. Label it that way wherever it is surfaced. - Carry the denominator. Several cells here are single-digit; a 100% rate off 2…`,text:`- **This is not the university's admit rate, and not the school's selectivity.** It is
+**Combined across the six campuses, Fall 2022–2026 (five fall terms): 267 admitted of 370 applied = 72.2%.**`},{subtopic:`Refresh log`,source_file:null,preview:`- 2026-12-01 — Fall 2026 refresh (scrape). The dashboard's About the Dashboard tab reads "Last Updated on 11/10/2026". Every term it shows (Fall 2017 – Fall 2026) was re-read for all six campuses through the Claude in Chrome extension: real clicks in the user's own Chrome, clear-then-check-one, and the filter panel…`,text:`- **2026-12-01 — Fall 2026 refresh (scrape).** The dashboard's *About the Dashboard* tab reads "Last Updated on
+ 11/10/2026". Every term it shows (Fall 2017 – Fall 2026) was re-read for all six campuses
+ through the Claude in Chrome extension: real clicks in the user's own Chrome,
+ clear-then-check-one, and the filter panel text verified after every selection. The
+ Fall 2026 column was added. No Fall 2017 – Fall 2025 count changed on the dashboard.
+ Fall 2016 is no longer on the dashboard; its values stay from the 2026-08-19 scrape.
+ \`## Derived figures\` is rewritten by \`npm run nc:write\` in \`/implement\`.`},{subtopic:`Interpretation cautions`,source_file:null,preview:`- This is not the university's admit rate, and not the school's selectivity. It is the rate at which that university admitted this high school's applicants — a joint property of the pair. Label it that way wherever it is surfaced. - Carry the denominator. Several cells here are single-digit; a 100% rate off 2…`,text:`- **This is not the university's admit rate, and not the school's selectivity.** It is
  the rate at which that university admitted *this high school's* applicants — a joint
  property of the pair. Label it that way wherever it is surfaced.
 - **Carry the denominator.** Several cells here are single-digit; a 100% rate off 2
@@ -536,4 +560,8 @@ scrape was smoke-tested first against the method file's reference table (Cannon 
 × UNC-Chapel Hill: Fall 2016 = 44 applied / 26 admitted / 13 enrolled / 59.1%; Fall
 2025 = 63 applied / 20 admitted / 31.7%), which reproduced exactly.
 
----`}],i={school_slug:e,topic_slug:t,section_count:22,sections:r};export{i as default,e as school_slug,n as section_count,r as sections,t as topic_slug};
+The 2026-12-01 refresh passed the same checks on every cell, Fall 2026 included. It was
+smoke-tested first against this project's Cannon School × UNC-Chapel Hill record, which the
+dashboard reproduced in all nine Fall 2017 – Fall 2025 columns.
+
+---`}],i={school_slug:e,topic_slug:t,section_count:23,sections:r};export{i as default,e as school_slug,n as section_count,r as sections,t as topic_slug};
