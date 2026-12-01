@@ -128,7 +128,8 @@ export function isolateFigures(text: string): string {
   return text.replace(
     // Any numeric range joined by en-dash/hyphen, spaced or not: years
     // ("2025–26"), grade bands ("10–12", "3 - 5"), scales ("93–100"), clock
-    // times ("9:30–11:00") and chained dates. A range glued to a preceding
+    // times ("9:30–11:00"), chained dates and percent ranges ("74–100%",
+    // the "%" kept inside so it draws beside the high figure). A range glued to a preceding
     // letter or digit-group ("K5–8", "JK–2") is skipped: it already sits in a
     // strong-L run. Then a percentage, a slash-joined fraction ("58 / 75",
     // "8 / 8") or slash date ("8/6/26", whole: matching only "8/6" left "/26"

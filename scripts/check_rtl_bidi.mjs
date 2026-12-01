@@ -167,6 +167,13 @@ const SAFE_CASES = [
   ['Charlotte Latin', 'school name'],
 ]
 
+// A money figure is reformatted (symbol, separators), so only the presence of an
+// isolate can be asserted for it. Every other figure passes through verbatim, so
+// it must sit WHOLE inside one isolate: a mere presence test passed "74–100%"
+// while it came out as LRI 74–100 PDI "%" (plan pctrange review, 2026-12-01).
+const isolated = (out, input) =>
+  input.includes('$') ? out.includes(LRI) && out.includes(PDI) : out.includes(`${LRI}${input}${PDI}`)
+
 let bad = 0
 
 // ── 0. The mirror above must be the live regex ───────────────────────────────
@@ -186,7 +193,7 @@ const fa = makeFormatter('fa', true)
 console.log('RTL (fa) — neutral figures must be isolated')
 for (const [input, what] of NEUTRAL_CASES) {
   const out = fa.localizeMoneyText(`متن ${input} متن`)
-  const ok = out.includes(LRI) && out.includes(PDI)
+  const ok = isolated(out, input)
   if (!ok) bad++
   console.log(`  ${ok ? 'ok ' : 'BAD'}  ${what.padEnd(24)} ${JSON.stringify(out)}`)
 }
@@ -227,7 +234,7 @@ const ar = makeFormatter('ar', true)
 console.log('\nRTL (ar) — neutral figures must be isolated (Western digits, trailing US$)')
 for (const [input, what] of NEUTRAL_CASES) {
   const out = ar.localizeMoneyText(`نص ${input} نص`)
-  const ok = out.includes(LRI) && out.includes(PDI)
+  const ok = isolated(out, input)
   if (!ok) bad++
   console.log(`  ${ok ? 'ok ' : 'BAD'}  ${what.padEnd(24)} ${JSON.stringify(out)}`)
 }

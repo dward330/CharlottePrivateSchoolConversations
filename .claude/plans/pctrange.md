@@ -93,3 +93,42 @@ needs no Claude Design step.
 |---|---|
 | The wider match swallows a `%` that belongs to the next token | `%` must touch the last digit (no space allowed); no `a–b %` shape exists in the data |
 | The mirror drifts again | step 2 copies the live regex; the comment names the source |
+
+## Implementation notes
+
+### Build (2026-12-01)
+
+- **Deviation: `check_rtl_bidi.mjs` now asserts its regex copy equals the live one.** Every case
+  row runs against the checker's own copy, so reverting `format.ts` alone could never fail a case
+  row. That blind spot is how the copy drifted after 2026-10-25. Section 0 reads
+  `isolateFigures()` out of `src/lib/format.ts` and fails if the two differ.
+- **Step 3's negative test, as actually run** (the plan's wording, "revert step 1, fail on the two
+  percent-range rows", cannot happen; review finding #1):
+  - Revert `%?` in `format.ts` only: fails on `BAD  mirror matches isolateFigures() in
+    src/lib/format.ts` alone (`✗ 1`).
+  - Revert `%?` in both copies: fails on exactly the percent-range rows, e.g.
+    `"متن ⁦74–100⁩% متن"`. That was `✗ 4` before review fix #2 (the fa and ar "whole" rows) and
+    `✗ 8` after it (the plain fa and ar rows too).
+  - Both files were restored byte for byte (`cmp`), and `check:bidi` passed again.
+- **`isolateFigures()` runs twice on some text** (`localizeMoneyText()` and a component both call
+  it). A bare percent was already double-wrapped before this change (`⁦⁦32.7%⁩⁩`), and a percent
+  range now renders `⁦74–⁦100%⁩⁩`. An LTR isolate inside an LTR isolate draws the same, as
+  measured below. Left as is: making it idempotent is outside this plan.
+- **Browser check** (headless real Chrome, `vite preview`), glyph x-positions:
+  - fa and ar, Charlotte Christian (`74–100%`) and Charlotte Catholic (`75–100%`) College Support
+    cards: low < high < `%` in all four. fa Charlotte Christian is 124 < 147 < 172; before the fix
+    the `%` was at 124, left of the low figure.
+  - ar Charlotte Christian After School `32–52%`: 778 < 801 < 818. The fa translation words this
+    range "32 تا 52%", so its `52%` is a single percent, which was already handled.
+  - en and es: the same card has no isolate, and the text is unchanged.
+- `npx tsc -b` is clean, and `npm run build` succeeds.
+
+### Adversarial review 2026-12-01
+
+**Pass 1** (commit reviewed `df7bf20c`): 3 found, 3 confirmed, 0 rejected, 3 fixed, 0 declined.
+
+- #1 (R1) should-fix: Step 3's negative test was not possible as written, and no note said so.
+  **Fixed** (the notes above).
+- #2 (R2) minor: the plain percent-range rows only checked that some isolate was present.
+  **Fixed**: rows without a `$` now require the whole input in one isolate.
+- #3 (R3) minor: the comment inside the regex did not list percent ranges. **Fixed.**
