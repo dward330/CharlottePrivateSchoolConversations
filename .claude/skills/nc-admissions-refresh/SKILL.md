@@ -177,7 +177,8 @@ see METHOD §1b.)
 All 11 schools by default (66 pairs); 6 for one named school.
 
 - Use the exact strings: METHOD §3.1 for the institutions, §3.2 for the schools
-  (`Carmel Christian`, not "Carmel Christian School").
+  (use the exact string from the live list: `Carmel Christian School` as of 2026-12-01; it
+  read `Carmel Christian` in August, so re-check every string each run).
 - Order it **institution-outer, school-inner** (METHOD §7).
 - Use clear-then-check-one (METHOD §2.6) with the checkbox rules above, and verify the
   panel text after every selection.

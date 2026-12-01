@@ -177,6 +177,11 @@ filter on `children.length >= 5 && < 200` and match on a known value like `Chape
 > Locate it instead as the `div` whose children hold a checkbox and the exact school
 > string, and if the school is not in the list at all, the pair has no applicants: record
 > it as not published, never as a failed selection.
+>
+> **Menu sizes on 2026-12-01, per selected campus:** UNC-Chapel Hill 873, NC State
+> University 895, UNC Charlotte 931, East Carolina University 948, UNC Wilmington 917,
+> UNC Greensboro 929. All six are above 500, so the `> 500` test happened to work for the
+> Top 6 — but the sizes move every term. Still locate the menu by checkbox + exact string.
 
 ### 2.6 Selection protocol — clear, then check ONE
 
@@ -205,6 +210,19 @@ Checked count:
 > The user stated this rule independently: *"first click all to uncheck everything and
 > then proceed to just check the school you want."* That is exactly right.
 
+> **The NC High School selection persists across an Institution change** (seen
+> 2026-12-01). Right after you switch campus, the table already shows the *last* school
+> you selected under the *new* campus. Verify the panel text, read that pair first, then
+> sweep the remaining schools in reverse order — it saves one full selection pass per
+> campus.
+
+> **`row.scrollIntoView({block:'center'})` puts every school row at the same y** (about
+> 300 in a 1512 × 767 viewport, seen 2026-12-01). So "uncheck the previous school, check
+> the next one" can run as one batch of two clicks at that y. **Read the measured checked
+> count after each click anyway** — the batch saves round trips, it never replaces the
+> measurement. An unchecked count of 0 then 1, with the panel text ending in the target
+> school, is the only proof the selection is right.
+
 ### 2.7 Read the numbers — screenshot, not DOM
 
 The table is **canvas-rendered**. `document.body.innerText` gives you the row labels
@@ -213,9 +231,16 @@ The table is **canvas-rendered**. `document.body.innerText` gives you the row la
 Use `Page.captureScreenshot` and read the values from the image. Close the dropdown
 first (click empty space) or it overlaps the table.
 
+> **TRAP — a blank Enrolled cell still shows a 0.0% yield** beneath it (seen 2026-12-01,
+> Carmel Christian × UNC-Chapel Hill, Fall 2025). The yield row computes from a missing
+> numerator, so a parser that reads the yield back into Enrolled writes `0`. Record the
+> cell as `—`, never `0`: the 2026-08-19 Carmel record got this wrong, and the
+> 2026-12-01 refresh corrected it. Enrolled does not feed the card, but the record is the
+> evidence and must match the screen.
+
 ---
 
-## 3. Filter domain values (verified 2026-08-19)
+## 3. Filter domain values (verified 2026-08-19; school strings re-verified 2026-12-01)
 
 ### 3.1 Institutions — all 16, exact strings
 
@@ -236,12 +261,12 @@ is not. Copy these strings verbatim.
 
 ### 3.2 Our 11 tracked schools — all present, but match EXACTLY
 
-All 11 schools we track exist in the 1,108-entry list. **Verified 11/11.**
+All 11 schools we track exist in the 1,108-entry list. **Verified 11/11** (2026-08-19, and again 2026-12-01 in each campus's filtered list).
 
 | Our name (`schools.json`) | Exact string in Tableau |
 |---|---|
 | Cannon School | `Cannon School` |
-| Carmel Christian School | **`Carmel Christian`** ← no "School" |
+| Carmel Christian School | **`Carmel Christian School`** ← read `Carmel Christian` on 2026-08-19 |
 | Charlotte Catholic High School | `Charlotte Catholic High School` |
 | Charlotte Christian School | `Charlotte Christian School` |
 | Charlotte Country Day School | `Charlotte Country Day School` |
@@ -265,7 +290,11 @@ All 11 schools we track exist in the 1,108-entry list. **Verified 11/11.**
 > | Gaston Day School | `Gaston Christian School Gastonia`, `Gaston Early College High School` |
 >
 > **Always match the exact string from the live list.** Never fuzzy-match, never
-> assume our `schools.json` name is the Tableau name — for Carmel Christian it is not.
+> assume our `schools.json` name is the Tableau name, and never assume last run's string
+> is this run's. Carmel's string changed between 2026-08-19 (`Carmel Christian`, no
+> "School") and 2026-12-01 (`Carmel Christian School`; the 2026-12-01 list holds no
+> `Carmel Christian` at all). **Every refresh re-checks every string against the live
+> list** before the sweep.
 
 ### 3.3 Side effects of selecting a private school
 
@@ -321,7 +350,8 @@ earlier terms are revised (§1b).
 - **"Recent High School Graduate"** defaults to both `Yes` and `No` checked. Leave it
   as-is unless a plan says otherwise, and record whichever you used.
 - **UNC may suppress or round small cells.** Treat a missing cell as *not published*,
-  not as zero — the same `null`-vs-not-found distinction `/add-school` already makes.
+  not as zero — the same `null`-vs-not-found distinction `/add-school` already makes. A
+  blank Enrolled cell sits above a `0.0%` yield; record it as `—` (§2.7).
 
 ---
 
