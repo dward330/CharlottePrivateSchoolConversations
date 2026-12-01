@@ -77,12 +77,22 @@ for (const file of fs.readdirSync(DIR).sort()) {
   const seg = src.slice(start, end < 0 ? undefined : end)
   const school = file.replace(/\.ts$/, '')
 
-  const rows = [...seg.matchAll(
-    /key: '([^']+)',\s*\n\s*name: '([^']+)',[\s\S]*?note: '([^']*)',\s*\n\s*applied: '([\d,]+)',\s*\n\s*accepted: '([\d,]+)',\s*\n\s*rate: '([^']*)'/g,
+  // One match per university object. The gap between name and note may not
+  // cross into the next object, and `rate` is optional: a campus with no
+  // latest-term rate (the publication-gap row) carries `—` counts and no rate,
+  // and takes no ranking label (plan ncrefresh).
+  const all = [...seg.matchAll(
+    /key: '([^']+)',\s*\n\s*name: '([^']+)',(?:(?!key: ')[\s\S])*?note: '([^']*)',\s*\n\s*applied: '([\d,]+|—)',\s*\n\s*accepted: '([\d,]+|—)',(?:\s*\n\s*rate: '([^']*)')?/g,
   )].map((m) => ({
     key: m[1], name: m[2], note: m[3],
-    applied: num(m[4]), accepted: num(m[5]), rate: parseFloat(m[6]),
+    applied: num(m[4]), accepted: num(m[5]), rate: m[6] == null ? null : parseFloat(m[6]),
   }))
+  for (const r of all) {
+    if (r.rate == null && (r.note.includes(LOW_LABEL) || r.note.includes(HIGH_LABEL))) {
+      findings.push(`${school}: ${r.name} has no ${TERM} rate but carries a ranking label`)
+    }
+  }
+  const rows = all.filter((r) => r.rate != null)
 
   if (rows.length === 0) {
     findings.push(`${school}: ncAdmissions present but no university rows parsed`)

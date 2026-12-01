@@ -159,7 +159,8 @@ panel.querySelector('.tabComboBoxButton')  // click this
 ### 2.5 Read the menu — it is NOT `.tabMenuItemName`
 
 The open menu is a `div` with class `tile tab-ctrl-formatted-text` holding **>500
-children** (1,108 entries for NC High School). Locate it structurally, not by class:
+children** (1,108 entries for NC High School with all institutions selected). Locate it
+structurally, not by class:
 
 ```js
 const menu = [...document.querySelectorAll('div')].filter(x => x.children.length > 500)[0];
@@ -168,6 +169,14 @@ const items = [...menu.children].map(c => (c.innerText||'').trim()).filter(Boole
 
 For the **Institution** menu the same trick works but the list is small (17 rows), so
 filter on `children.length >= 5 && < 200` and match on a known value like `Chapel Hill`.
+
+> **TRAP — the school list shrinks once an institution is selected** (seen 2026-12-01).
+> Tableau's relational filtering limits NC High School to the schools that applied to the
+> selected campus: **873 rows** with UNC-Chapel Hill, not 1,108. A sweep always selects
+> the institution first (§7), so the `> 500` test can miss the menu for a smaller campus.
+> Locate it instead as the `div` whose children hold a checkbox and the exact school
+> string, and if the school is not in the list at all, the pair has no applicants: record
+> it as not published, never as a failed selection.
 
 ### 2.6 Selection protocol — clear, then check ONE
 
@@ -284,7 +293,10 @@ This is Tableau's relational filtering, not a bug. Don't "fix" it.
 Institution filter narrows correctly): Fall 2016 = 44 applied, 26 admitted, 13 enrolled,
 **59.1%** admit rate. Fall 2025 = 63 applied, 20 admitted, **31.7%**.
 
-If a scraper reproduces those two tables, it is wired correctly.
+On the 2026-08-19 dashboard, a scraper that reproduced those two tables was wired
+correctly. **Fall 2016 is no longer on the dashboard** (§1b), so today compare the Fall
+2017-and-later columns only: Cannon School × UNC-Chapel Hill matched the record in all
+nine of them on 2026-12-01.
 
 **Statewide, all schools + all institutions** (sanity anchor): Fall 2025 = 367,775
 applied / 219,772 admitted / 40,200 enrolled, 59.8% admit rate (read 2026-08-19).

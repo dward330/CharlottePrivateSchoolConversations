@@ -56,11 +56,20 @@
  * 1.0–2.9 (just), 4.4–6.1 (a little) and 12.7–33.6 (far higher). Moving a
  * threshold moves every card it crosses; --report shows which.
  *
+ * A CAMPUS WITH NO LATEST-TERM RATE (the dashboard skips the column for the
+ * pair, or Applied is 0) is written, not refused: its counts read `—`, `rate`
+ * and `ratePct` are dropped from the card (which renders the publication-gap
+ * row), its Compare cell and sub-line become null, and it is left out of every
+ * ranking. --write adds or removes those field lines itself.
+ *
  * WHAT THE TEMPLATE CANNOT WORD. A tie for the lowest rate, a tie for the
- * runner-up when it is named, a tie for most applications, a campus with no
- * latest-term rate where the sentence says "the other four", or all four
- * others at one rate: each is reported as "needs a wording decision" and fails
- * every mode. The script never guesses a sentence.
+ * runner-up when it is named, a tie for most applications, fewer than four
+ * rated campuses where the sentence says "the other four", fewer than two rated
+ * campuses at all, or all four others at one rate: each is reported as "needs a
+ * wording decision" for THAT school and fails every mode. --write then writes
+ * nothing at all, for any school: Compare states one term per row, so a
+ * refresh lands for every school or none. Extend the template (or decide that
+ * school's sentence) first. The script never guesses a sentence.
  *
  * `latestTerm` IS DERIVED, never configured: the newest term column holding
  * any Applied value. Every school must agree, because Compare states one term
@@ -133,8 +142,8 @@ const T_ = {
   methodNote: (T, W) =>
     `Read each row as a joint figure. It is the rate at which that university admitted this school’s applicants. It is not the university’s overall admit rate, and it does not measure how selective the school itself is. Applied/Accepted are the Fall ${T} entering class. The 5-yr column pools ${W} as sum(accepted)/sum(applied), so a year with many applicants counts more than a year with few. The counts sit beside every rate because several cells are in single digits.`,
   sourceLabel: (first, last) => `insight.northcarolina.edu — Applied, Admitted, Enrolled (Fall ${first}–${last})`,
-  combined: (C, A, P) =>
-    `**Combined across the six campuses, five most recent terms: ${C} admitted of ${A} applied = ${P}.**`,
+  combined: (C, A, P, W) =>
+    `**Combined across the six campuses, ${W} (five fall terms): ${C} admitted of ${A} applied = ${P}.**`,
 }
 const RANK_SUFFIX = / · the (?:lowest|highest) of the six in Fall \d{4}.*$/
 const tieClause = (names) =>
@@ -237,15 +246,15 @@ function derive(rec, schoolName, prefixes) {
       poolTenths: poolApp > 0 ? tenthsOf(poolAcc, poolApp) : null,
     }
   })
-  for (const u of unis) {
-    if (u.tenths == null) issues.push(`${u.name} has no Fall ${T} rate (applied ${u.applied ?? '—'}, admitted ${u.accepted ?? '—'}): the card omits rate/ratePct and the sentences need a wording decision`)
-  }
 
   const C = unis.reduce((s, u) => s + u.poolAcc, 0)
   const A = unis.reduce((s, u) => s + u.poolApp, 0)
   const P = pct1(tenthsOf(C, A))
 
   const rated = unis.filter((u) => u.tenths != null)
+  if (rated.length < 2) {
+    throw new Error(`${rec.where}: needs a wording decision — only ${rated.length} campus(es) have a Fall ${T} rate, so there is no lowest, runner-up or highest to name`)
+  }
   const pick = (list, better) =>
     list.reduce((a, c) => (better(c.tenths, a.tenths) ? c : c.tenths === a.tenths && c.applied > a.applied ? c : a))
   const lo = pick(rated, (x, y) => x < y)
@@ -280,10 +289,12 @@ function derive(rec, schoolName, prefixes) {
     subhead = T_.subheadFar(lo, T)
   }
 
-  const range = rec.range ?? {
-    first: Math.min(...rec.unis.flatMap((u) => u.years)),
-    last: T,
-  }
+  // The source label states the range the dashboard publishes, from the
+  // record's `Dashboard range` row. It must exist and end on the latest term:
+  // a stale row would caption a Fall T card "(Fall …–T−1)" and pass.
+  if (!rec.range) throw new Error(`${rec.where}: no "| Dashboard range | Fall yyyy – Fall yyyy (as of yyyy-mm-dd) |" row in ## Source`)
+  if (rec.range.last !== T) throw new Error(`${rec.where}: the Dashboard range row ends at Fall ${rec.range.last}, but the newest term in the tables is Fall ${T}. Update the row.`)
+  const range = rec.range
 
   const card = {
     headline: T_.headline(schoolName, P, C, A),
@@ -329,7 +340,7 @@ function derive(rec, schoolName, prefixes) {
         `| ${rec.unis[i].num} | ${u.name} | Fall ${T} | ${u.applied ?? '—'} | ${u.accepted ?? '—'} | ${u.tenths == null ? '—' : pct1(u.tenths)} | ${u.poolTenths == null ? '—' : pct1(u.poolTenths)} | ${u.poolTenths == null ? '—' : `${u.poolAcc} of ${u.poolApp}`} |`,
     ),
   ]
-  const combined = T_.combined(C, A, P)
+  const combined = T_.combined(C, A, P, W)
 
   return { T, W, card, compare, table, combined, issues, roles: { lo: lo.name, ru: ru.name, hi: hi.name, most: most.name, form, gap } }
 }
@@ -405,7 +416,13 @@ for (const slug of scope) {
     continue
   }
   const prefixes = cu.map((u) => (u.note ?? '').replace(RANK_SUFFIX, ''))
-  const d = derive(rec, nameOf[slug], prefixes)
+  let d
+  try {
+    d = derive(rec, nameOf[slug], prefixes)
+  } catch (e) {
+    findings.push(e.message)
+    continue
+  }
   results.push({ slug, card, rec, d })
 }
 
@@ -595,7 +612,7 @@ function valueSpan(src, field, from, to, kind = 'string') {
 }
 
 function applyEdits(src, edits, bounds) {
-  edits.sort((a, b) => a.start - b.start)
+  edits.sort((a, b) => a.start - b.start || a.end - b.end)
   for (let i = 0; i < edits.length; i++) {
     const e = edits[i]
     if (!bounds.some(([lo, hi]) => e.start >= lo && e.end <= hi)) throw new Error(`edit at ${e.start} falls outside the allowed spans`)
@@ -655,14 +672,30 @@ for (const r of results) {
     const objOpen = src.lastIndexOf('{', kAt)
     const objClose = matchClose(src, objOpen)
     const u = c.universities[i]
-    for (const f of ['note', 'applied', 'accepted', 'rate', 'fiveYearRate', 'fiveYearApplied', 'fiveYearAccepted']) {
-      const has = new RegExp(`(?<![\\w$])${f}:`).test(src.slice(objOpen, objClose))
-      if (has !== (u[f] !== undefined)) throw new Error(`${r.slug}: ${key}.${f} is ${has ? 'present' : 'absent'} in the card but ${u[f] === undefined ? 'absent' : 'present'} in the derived data; adding or removing a field is a hand edit`)
-      if (has) set(valueSpan(src, f, objOpen, objClose), lit(u[f]))
+    // In file order. A field the derived data drops (a campus with no
+    // latest-term rate) loses its whole line; one it gains is inserted after
+    // the nearest earlier field, at that line's indent.
+    const FIELDS = ['note', 'applied', 'accepted', 'rate', 'ratePct', 'fiveYearRate', 'fiveYearApplied', 'fiveYearAccepted']
+    const out = (f) => (f === 'ratePct' ? String(u[f]) : lit(u[f]))
+    const lineOf = (f) => {
+      const m = new RegExp(`\\n([ \\t]*)${f}:[^\\n]*`).exec(src.slice(objOpen, objClose))
+      return m && { start: objOpen + m.index + 1, end: objOpen + m.index + m[0].length + 1, indent: m[1] }
     }
-    const hasPct = /(?<![\w$])ratePct:/.test(src.slice(objOpen, objClose))
-    if (hasPct !== (u.ratePct !== undefined)) throw new Error(`${r.slug}: ${key}.ratePct presence differs from the derived data`)
-    if (hasPct) set(valueSpan(src, 'ratePct', objOpen, objClose, 'number'), String(u.ratePct))
+    let prev = null
+    for (const f of FIELDS) {
+      const line = lineOf(f)
+      const want = u[f] !== undefined
+      if (line && want) set(valueSpan(src, f, objOpen, objClose, f === 'ratePct' ? 'number' : 'string'), out(f))
+      else if (line && !want) {
+        edits.push({ start: line.start, end: line.end, text: '' })
+        changedFields++
+      } else if (!line && want) {
+        if (!prev) throw new Error(`${r.slug}: ${key}.${f} has no earlier field to insert after`)
+        edits.push({ start: prev.end, end: prev.end, text: `${prev.indent}${f}: ${out(f)},\n` })
+        changedFields++
+      }
+      if (line) prev = line
+    }
   })
   set(valueSpan(src, 'methodNote', open, close), lit(c.methodNote))
   const srcAt = src.indexOf('sources:', src.indexOf('methodNote:', open))
@@ -695,11 +728,13 @@ for (const r of results) {
         const m = re.exec(src)
         if (!m || m.index > bClose) throw new Error(`${key}.${field}: no cell for ${r.slug}; adding a cell is a hand edit`)
         const start = m.index + m[0].length
-        if (want == null) throw new Error(`${key}.${field}: ${r.slug} has no derived ${pick}; nulling a cell is a hand edit`)
-        if (src[start] !== "'") throw new Error(`${key}.${field}: ${r.slug} cell is not a string literal`)
-        const span = { start, end: endOfString(src, start) }
-        if (src.slice(span.start, span.end) !== lit(want)) {
-          edits.push({ ...span, text: lit(want) })
+        let span
+        if (src.startsWith('null', start)) span = { start, end: start + 4 }
+        else if (src[start] === "'") span = { start, end: endOfString(src, start) }
+        else throw new Error(`${key}.${field}: ${r.slug} cell is neither a string literal nor null`)
+        const text = want == null ? 'null' : lit(want)
+        if (src.slice(span.start, span.end) !== text) {
+          edits.push({ ...span, text })
           changedFields++
         }
       }

@@ -101,6 +101,13 @@ idx.forEach((rowIdx, i) => {
 
   for (const s of slugs) {
     const u = programs[s].universities.find((x) => x.key === uKey)
+    // A campus with no latest-term rate (the publication-gap row) has a null
+    // cell and sub-line, never a computed one (plan ncrefresh).
+    if (u.rate == null) {
+      if (row.values[s] != null) findings.push(`${tag} ${s}: the card has no rate, so the cell must be null (is "${row.values[s]}")`)
+      if (row.subs?.[s] != null) findings.push(`${tag} ${s}: the card has no rate, so the sub must be null (is "${row.subs[s]}")`)
+      continue
+    }
     const accepted = num(u.accepted)
     const applied = num(u.applied)
     const want = `${Math.round((100 * accepted) / applied)}%`

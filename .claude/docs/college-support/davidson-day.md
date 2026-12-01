@@ -2278,8 +2278,11 @@ reconstructable.** A `—` cell is what the dashboard left blank — read that a
 ## Derived figures
 
 The five-year figure is **pooled** — `sum(admitted) / sum(applied)` across the five
-most recent terms — and deliberately **not** the mean of the five annual rates, which
-would weight a 6-applicant year the same as a 60-applicant one.
+calendar fall terms ending at the latest one (Fall T−4 … Fall T) — and deliberately
+**not** the mean of the five annual rates, which would weight a 6-applicant year the
+same as a 60-applicant one. A term the dashboard publishes no column for leaves the
+pool shorter; an older term is never pulled in to make up five. Written by
+`npm run nc:write`; never edit this section by hand.
 
 | # | University | Latest term | Applied | Admitted | Admit rate | 5-yr pooled | 5-yr counts |
 |---|---|---|---|---|---|---|---|
@@ -2290,7 +2293,7 @@ would weight a 6-applicant year the same as a 60-applicant one.
 | 5 | UNC Wilmington | Fall 2025 | 9 | 7 | 77.8% | 69.0% | 29 of 42 |
 | 6 | UNC Greensboro | Fall 2025 | 3 | 3 | 100.0% | 100.0% | 6 of 6 |
 
-**Combined across the six campuses, five most recent terms: 173 admitted of 294 applied = 58.8%.**
+**Combined across the six campuses, Fall 2021–2025 (five fall terms): 173 admitted of 294 applied = 58.8%.**
 
 ## Refresh log
 

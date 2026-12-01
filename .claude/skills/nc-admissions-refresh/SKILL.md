@@ -144,6 +144,18 @@ dashboard, wait for the canvases (METHOD §2.2), and read the `Fall yyyy` labels
 Also capture the statewide row (all institutions, all schools; the default view) as the
 smoke anchor, and compare it with METHOD §4.
 
+**Then open the `About the Dashboard` tab** (same workbook, in the same tab):
+
+```
+https://insight.northcarolina.edu/t/Public/views/db_freshmen/AbouttheDashboard?:embed=y&:isGuestRedirectFromVizportal=y
+```
+
+Read its `Last Updated on MM/DD/YYYY` line from `document.body.innerText` (it read
+`11/10/2026` on 2026-12-01). Report it, and record it in every in-scope record (Step 5).
+It is the only publish date the dashboard gives. **A newer date with no new term is
+itself a signal** that earlier terms may have been revised, so say so, and on a no-argument
+run offer a within-term re-verification instead of stopping silently.
+
 ## Step 2 — Browser
 
 See **Browser** above. Set it up before Step 1.
@@ -177,8 +189,8 @@ System Admissions.md`):
 - **Add the new `F<T>` column** to each of the six tables. Columns stay oldest-first.
 - **Keep a dropped term.** The repo never deletes history. Add one line under the table:
   `Fall <yyyy> is no longer on the dashboard as of <date>; values kept from the <date>
-  scrape.` The pooled window only reads the newest five terms, so a dropped term never
-  affects the card.
+  scrape.` The pool only reads the five calendar terms Fall T−4 … Fall T, so a dropped
+  term never affects the card.
 - **Overwrite a revised cell** with the dashboard's current value, and log old → new
   under `## Refresh log` (create it before `## Interpretation cautions` if missing):
   the date, the new term, each revised cell, and the transport used. Earlier terms do
@@ -187,8 +199,18 @@ System Admissions.md`):
   of that table, with the existing `Only N terms` note. The five-year pool is over the
   calendar terms Fall T−4 … Fall T, so a skipped term means fewer terms in the pool,
   never an older one pulled in (fixed 2026-12-01; see the `nc_admissions.mjs` header).
+  **If the skipped term is the NEW term**, that campus becomes a publication-gap row:
+  `nc:write` writes `—` counts, drops its `rate`, sets its Compare cell to null and leaves
+  it out of the rankings, by itself. Record the column as `—` cells (not published, never
+  zero) so the table keeps its shape, and say in the report that a Compare cell goes null.
 - **Update** the `Dashboard range` row in `## Source` (e.g. `Fall 2017 – Fall 2026 (as of
   2026-12-01)`), the `Fetched` row, the `Terms` row and the provenance header's dates.
+  The range row is enforced: `check:ncsource` fails when it is missing or ends before the
+  newest term in the tables, because the card's source line is built from it. Type it with
+  an en dash (`–`), as shown.
+- **Record the dashboard's own date:** add or update `| Dashboard last updated | MM/DD/YYYY
+  (read <date>) |` in `## Source`, and put the same date in this run's `## Refresh log`
+  entry.
 - **Run the METHOD §4 sanity rules:** Admitted ≤ Applied, Enrolled ≤ Admitted, the
   displayed Admit Rate ≈ Admitted / Applied.
 - **Do not edit `## Derived figures` by hand.** `nc:write` rewrites it in `/implement`.
@@ -206,8 +228,14 @@ user its tables. Then say, in prose:
 - every subhead wording flip (`just below` / `a little below` / `far higher`);
 - every revised earlier-term cell;
 - every new `—` cell (not published, never zero);
-- every **"needs a wording decision"** line `nc:report` prints. These are ties or gaps the
-  template cannot word. Surface each one to the user; never invent a sentence.
+- every campus that became a publication-gap row (a Compare cell goes null, so the
+  coverage floor may move; see Step 7);
+- every **"needs a wording decision"** line `nc:report` prints: a tie for lowest, runner-up
+  or most-applied, fewer than four other rated campuses in a "the other four ran …"
+  sentence, or fewer than two rated campuses. Surface each one to the user; never invent a
+  sentence. **`nc:write` writes nothing while one stands**, for any school, because Compare
+  needs one shared term. So the `/plan` brief must carry the decision: extend the template
+  in `scripts/nc_admissions.mjs` (which moves every school) before `nc:write` runs.
 
 ## Step 7 — Hand off to `/plan`
 

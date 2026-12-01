@@ -575,11 +575,18 @@ Four rules travel with that data, and all four are load-bearing:
 - **The figure is a joint property of school × university** — the rate at which that
   university admitted that high school's applicants — not either institution's own
   admit rate. Label it that way; the card's `methodNote` says so on every school.
-- **The rendered term is whatever the dashboard's latest is, per school, not a fixed
-  year.** Terms are per-cell: a school whose high school is young simply has fewer
-  terms. The five-year figure is POOLED — `sum(admitted) / sum(applied)` across the
-  five most recent terms — never the mean of five annual rates, which would weight a
-  6-applicant year equally with a 60-applicant one.
+- **The rendered term is the dashboard's latest, never a fixed year, and every
+  school shares it.** `latestTerm` is derived from the records (the newest term column
+  holding any Applied value), and `check:ncrows` / `check:ncsource` fail unless all
+  cards agree, because Compare states one term per row. A campus with no column in the
+  latest term is a publication-gap row (`—` counts, no `rate`, a null Compare cell),
+  never a school on an older term.
+- **The five-year figure is POOLED over five CALENDAR terms, Fall T−4 … Fall T** —
+  `sum(admitted) / sum(applied)`, never the mean of five annual rates, which would
+  weight a 6-applicant year equally with a 60-applicant one. Where the dashboard skips
+  a term column for a pair, the pool simply holds fewer terms: it never reaches back
+  past T−4 to make up five. (Two pairs did, Davidson Day and Covenant Day × UNC
+  Greensboro, until `check:ncsource` caught it on 2026-12-01.)
 
 This card is **not a matriculation list** and must never be described as one: the
 dashboard covers the 16 public UNC campuses and nothing else, so it says nothing
