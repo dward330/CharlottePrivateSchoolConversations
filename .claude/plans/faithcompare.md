@@ -833,4 +833,13 @@ Built as planned, with these deviations and defaults:
   - #2 (R2) should-fix: SKILLS.md add-school body said K-8 has zero Compare rows — fixed.
   - #3 (R3) minor: faith-life skill said "one exception" for design re-captures — fixed (two).
   - #4 (R4) minor: three more "excluded entirely" comments — fixed.
+- **Pass 3** (developer request, past the two-pass cap; fix diff `baff1153..1a1ef5ca`): 1 found,
+  1 confirmed, 0 rejected; the developer picked it, **fixed, not re-reviewed**.
+  - #1 (R1) minor: `brands.ts` and `highSchoolPlacement.ts` comments still said K-8 is excluded
+    from Compare "entirely" — fixed.
 - **Open:** none.
+
+### English review decisions (2026-11-30)
+
+- **The N/A column for a non-religious school stays as is** (user): no hint line under the
+  picker and no footnote change on this topic.
