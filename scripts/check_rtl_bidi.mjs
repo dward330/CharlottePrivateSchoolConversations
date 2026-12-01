@@ -40,6 +40,8 @@
  *   node scripts/check_rtl_bidi.mjs
  */
 
+import { readFileSync } from 'node:fs'
+
 const LRI = '⁦'
 const PDI = '⁩'
 
@@ -55,6 +57,13 @@ const PDI = '⁩'
 // must NOT be added to this list.
 const FIGURE_SAFE = ['bn', 'fa']
 const numberLocale = (l) => (FIGURE_SAFE.includes(l.slice(0, 2)) ? 'en-US' : l)
+
+// Copied character for character from isolateFigures() in src/lib/format.ts.
+// Section 0 below fails the run if the two ever differ: until plan pctrange
+// (2026-12-01) this copy still held the old year-only range branch, so short
+// ranges ("10–12") and percent ranges went untested here.
+const ISOLATE_FIGURES =
+  /(?<![A-Za-z\d.,:/_$≈⁦\-–])\d+(?:[.,:]\d+)*(?:\s?[–-]\s?\d+(?:[.,:]\d+)*)+%?|\d+(?:\.\d+)?%|\d+(?:\s*\/\s*\d+)+|\d+(?:,\d{3})*(?:\.\d+)?\+/g
 
 function makeFormatter(lang, rtl) {
   const number = (n, fd) =>
@@ -92,8 +101,7 @@ function makeFormatter(lang, rtl) {
     return isolate(out)
   }
 
-  const isolateNeutral = (t) =>
-    rtl ? t.replace(/\d{4}[–-]\d{2,4}|\d+(?:\.\d+)?%|\d+(?:\s*\/\s*\d+)+|\d+(?:,\d{3})*(?:\.\d+)?\+/g, (m) => `${LRI}${m}${PDI}`) : t
+  const isolateNeutral = (t) => (rtl ? t.replace(ISOLATE_FIGURES, (m) => `${LRI}${m}${PDI}`) : t)
 
   const localizeMoneyText = (text) => {
     if (!text.includes('$')) return isolateNeutral(text)
@@ -126,8 +134,11 @@ const NEUTRAL_CASES = [
   ['$3.25M', 'abbreviated magnitude'],
   ['2025–26', 'year range (en-dash)'],
   ['2024-25', 'year range (hyphen)'],
+  ['10–12', 'grade band (short range)'],
   ['82%', 'percentage'],
   ['4.5%', 'decimal percentage'],
+  ['74–100%', 'percent range'],
+  ['5.5–8.5%', 'decimal percent range'],
   ['58 / 75', 'fraction'],
   ['8/6/26', 'slash date'],
   ['250+', 'count with trailing plus'],
@@ -157,6 +168,18 @@ const SAFE_CASES = [
 ]
 
 let bad = 0
+
+// ── 0. The mirror above must be the live regex ───────────────────────────────
+{
+  const src = readFileSync(new URL('../src/lib/format.ts', import.meta.url), 'utf8')
+  const fn = src.slice(src.indexOf('export function isolateFigures('))
+  const live = fn.match(/\n\s*\/(\(\?<!.*)\/g,\n/)?.[1]
+  const ok = live === ISOLATE_FIGURES.source
+  if (!ok) bad++
+  console.log(`${ok ? 'ok ' : 'BAD'}  mirror matches isolateFigures() in src/lib/format.ts`)
+  if (!ok) console.log(`       live   ${live}\n       mirror ${ISOLATE_FIGURES.source}`)
+}
+
 
 // ── 1. RTL: every neutral figure comes out isolated ──────────────────────────
 const fa = makeFormatter('fa', true)
