@@ -113,6 +113,13 @@ function stripIsolate(s: string): string {
  * grade bands, scales and clock times. Before this, it was patched by rewording
  * strings ("1 تا 2").
  *
+ * Percent ranges joined 2026-12-01 (plan pctrange). The range branch stopped
+ * before a trailing "%", so "74–100%" became LRI 74–100 PDI "%". The "%" was
+ * left outside as a neutral and drew on the far side: "%74–100", while a single
+ * "32.7%" in the same sentence kept its sign on the right. Measured by glyph
+ * x-position in Chrome on fa and ar College Support cards. The branch now takes
+ * an optional "%" touching the last digit.
+ *
  * Deliberately narrow. It matches only the shapes proven to break, so it
  * cannot disturb prose it was not aimed at, and it is a no-op outside RTL.
  */
@@ -121,13 +128,14 @@ export function isolateFigures(text: string): string {
   return text.replace(
     // Any numeric range joined by en-dash/hyphen, spaced or not: years
     // ("2025–26"), grade bands ("10–12", "3 - 5"), scales ("93–100"), clock
-    // times ("9:30–11:00") and chained dates. A range glued to a preceding
+    // times ("9:30–11:00"), chained dates and percent ranges ("74–100%",
+    // the "%" kept inside so it draws beside the high figure). A range glued to a preceding
     // letter or digit-group ("K5–8", "JK–2") is skipped: it already sits in a
     // strong-L run. Then a percentage, a slash-joined fraction ("58 / 75",
     // "8 / 8") or slash date ("8/6/26", whole: matching only "8/6" left "/26"
     // outside and it read "26/8/6"), or a count with a trailing plus ("250+",
     // "1,000+"). All anchored on digits so bare punctuation never matches.
-    /(?<![A-Za-z\d.,:/_$≈⁦\-–])\d+(?:[.,:]\d+)*(?:\s?[–-]\s?\d+(?:[.,:]\d+)*)+|\d+(?:\.\d+)?%|\d+(?:\s*\/\s*\d+)+|\d+(?:,\d{3})*(?:\.\d+)?\+/g,
+    /(?<![A-Za-z\d.,:/_$≈⁦\-–])\d+(?:[.,:]\d+)*(?:\s?[–-]\s?\d+(?:[.,:]\d+)*)+%?|\d+(?:\.\d+)?%|\d+(?:\s*\/\s*\d+)+|\d+(?:,\d{3})*(?:\.\d+)?\+/g,
     (m) => `${LRI}${m}${PDI}`,
   )
 }
