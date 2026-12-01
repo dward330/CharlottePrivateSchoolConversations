@@ -3,22 +3,23 @@
   "lang": "te",
   "strings": [
     {
-      "t": "NC-లోని అగ్రశ్రేణి ఆరు ప్రభుత్వ విశ్వవిద్యాలయాల్లో, Providence Day School దరఖాస్తుదారులు గత ఐదు ప్రవేశ బ్యాచ్‌లలో మొత్తంగా 51.1% రేటుతో ప్రవేశం పొందారు — 977 దరఖాస్తులకు 499 ప్రవేశాలు.",
-      "of": "6160090d",
+      "t": "NC-లోని అగ్రశ్రేణి ఆరు ప్రభుత్వ విశ్వవిద్యాలయాల్లో, Providence Day School దరఖాస్తుదారులు గత ఐదు ప్రవేశ బ్యాచ్‌లలో మొత్తంగా 52.1% రేటుతో ప్రవేశం పొందారు — 1,033 దరఖాస్తులకు 538 ప్రవేశాలు.",
+      "of": "b556ba2a",
       "at": [
         "providence-day:ncAdmissions.headline"
       ]
     },
     {
-      "t": "NC State University కష్టమైనది: శరత్కాలం 2025లో 32.4% — 71కి 23 — తక్కువ ఎంపిక ఉన్న విశ్వవిద్యాలయాలలో చాలా ఎక్కువ రేట్లతో పోలిస్తే. ఇవి రాష్ట్రం ప్రచురించిన UNC-వ్యవస్థ గణాంకాలు, స్కూల్ సొంతవి కావు.",
-      "of": "cf61d66d",
+      "t": "NC State University కష్టమైనది: శరత్కాలం 2026లో 32.1% — 56కి 18 — మిగతా ఐదు విశ్వవిద్యాలయాలలో ఎక్కువ రేట్లతో పోలిస్తే. ఇవి రాష్ట్రం ప్రచురించిన UNC-వ్యవస్థ గణాంకాలు, స్కూల్ సొంతవి కావు.",
+      "of": "756155e7",
       "at": [
-        "providence-day:ncAdmissions.subhead"
+        "providence-day:ncAdmissions.subhead",
+        "charlotte-latin:ncAdmissions.subhead"
       ]
     },
     {
-      "t": "ఆరు విశ్వవిద్యాలయాలకు దరఖాస్తులు, శరత్కాలం 2021–2025",
-      "of": "bd6703ca",
+      "t": "ఆరు విశ్వవిద్యాలయాలకు దరఖాస్తులు, శరత్కాలం 2022–2026",
+      "of": "89af6b3c",
       "at": [
         "providence-day:ncAdmissions.stats[0].label",
         "charlotte-latin:ncAdmissions.stats[0].label",
@@ -34,22 +35,23 @@
       ]
     },
     {
-      "t": "మొత్తం ప్రవేశ రేటు — ఆ ఐదు బ్యాచ్‌లలో 977కి 499",
-      "of": "679fe477",
+      "t": "మొత్తం ప్రవేశ రేటు — ఆ ఐదు బ్యాచ్‌లలో 1,033కి 538",
+      "of": "42d99d51",
       "at": [
         "providence-day:ncAdmissions.stats[1].label"
       ]
     },
     {
-      "t": "NC State University-లో — శరత్కాలం 2025లో 71కి 23, ఆ సంవత్సరం ఆరింటిలో అతి తక్కువ",
-      "of": "264c252e",
+      "t": "NC State University-లో — శరత్కాలం 2026లో 56కి 18, ఆ సంవత్సరం ఆరింటిలో అతి తక్కువ",
+      "of": "c0905aa4",
       "at": [
-        "providence-day:ncAdmissions.stats[2].label"
+        "providence-day:ncAdmissions.stats[2].label",
+        "charlotte-latin:ncAdmissions.stats[2].label"
       ]
     },
     {
-      "t": "శరత్కాలం 2025లో అత్యధిక దరఖాస్తులు అందుకుంది (103)",
-      "of": "884365c8",
+      "t": "శరత్కాలం 2026లో అత్యధిక దరఖాస్తులు అందుకుంది (87)",
+      "of": "6c65f144",
       "at": [
         "providence-day:ncAdmissions.stats[3].label"
       ]
@@ -59,15 +61,23 @@
       "of": "e4fbefd6",
       "at": [
         "providence-day:ncAdmissions.universities[0].note",
-        "charlotte-country-day:ncAdmissions.universities[0].note"
+        "charlotte-latin:ncAdmissions.universities[0].note",
+        "charlotte-catholic:ncAdmissions.universities[0].note",
+        "charlotte-country-day:ncAdmissions.universities[0].note",
+        "davidson-day:ncAdmissions.universities[0].note",
+        "gaston-day:ncAdmissions.universities[0].note"
       ]
     },
     {
-      "t": "ప్రధాన STEM క్యాంపస్ · Raleigh · శరత్కాలం 2025లో ఆరింటిలో అతి తక్కువ",
-      "of": "e9a436de",
+      "t": "ప్రధాన STEM క్యాంపస్ · Raleigh · శరత్కాలం 2026లో ఆరింటిలో అతి తక్కువ",
+      "of": "e8a4354b",
       "at": [
         "providence-day:ncAdmissions.universities[1].note",
-        "charlotte-country-day:ncAdmissions.universities[1].note"
+        "charlotte-latin:ncAdmissions.universities[1].note",
+        "charlotte-catholic:ncAdmissions.universities[1].note",
+        "charlotte-country-day:ncAdmissions.universities[1].note",
+        "davidson-day:ncAdmissions.universities[1].note",
+        "gaston-day:ncAdmissions.universities[1].note"
       ]
     },
     {
@@ -75,10 +85,11 @@
       "of": "80c3cf73",
       "at": [
         "providence-day:ncAdmissions.universities[2].note",
-        "charlotte-latin:ncAdmissions.universities[2].note",
         "charlotte-christian:ncAdmissions.universities[2].note",
         "charlotte-catholic:ncAdmissions.universities[2].note",
         "charlotte-country-day:ncAdmissions.universities[2].note",
+        "cannon:ncAdmissions.universities[2].note",
+        "covenant-day:ncAdmissions.universities[2].note",
         "davidson-day:ncAdmissions.universities[2].note",
         "carmel-christian:ncAdmissions.universities[2].note",
         "hickory-grove-christian:ncAdmissions.universities[2].note",
@@ -86,13 +97,12 @@
       ]
     },
     {
-      "t": "Greenville · తూర్పు నార్త్ కరోలినా",
-      "of": "3fca8b24",
+      "t": "Greenville · తూర్పు నార్త్ కరోలినా · శరత్కాలం 2026లో ఆరింటిలో అతి ఎక్కువ",
+      "of": "f381b786",
       "at": [
         "providence-day:ncAdmissions.universities[3].note",
-        "charlotte-christian:ncAdmissions.universities[3].note",
-        "cannon:ncAdmissions.universities[3].note",
         "covenant-day:ncAdmissions.universities[3].note",
+        "carmel-christian:ncAdmissions.universities[3].note",
         "hickory-grove-christian:ncAdmissions.universities[3].note"
       ]
     },
@@ -114,16 +124,24 @@
       ]
     },
     {
-      "t": "Piedmont Triad · శరత్కాలం 2025లో ఆరింటిలో అతి ఎక్కువ",
-      "of": "fb2f93e2",
+      "t": "Piedmont Triad",
+      "of": "91680e35",
       "at": [
         "providence-day:ncAdmissions.universities[5].note",
-        "charlotte-christian:ncAdmissions.universities[5].note"
+        "charlotte-latin:ncAdmissions.universities[5].note",
+        "charlotte-christian:ncAdmissions.universities[5].note",
+        "charlotte-catholic:ncAdmissions.universities[5].note",
+        "charlotte-country-day:ncAdmissions.universities[5].note",
+        "cannon:ncAdmissions.universities[5].note",
+        "covenant-day:ncAdmissions.universities[5].note",
+        "carmel-christian:ncAdmissions.universities[5].note",
+        "hickory-grove-christian:ncAdmissions.universities[5].note",
+        "gaston-day:ncAdmissions.universities[5].note"
       ]
     },
     {
-      "t": "ప్రతి వరుసను ఉమ్మడి గణాంకంగా చదవండి. ఆ విశ్వవిద్యాలయం ఈ స్కూల్ దరఖాస్తుదారులను ప్రవేశపెట్టిన రేటు ఇది. ఇది విశ్వవిద్యాలయం మొత్తం ప్రవేశ రేటు కాదు, మరియు స్కూల్ సొంతంగా ఎంత ఎంపికగా ఉంటుందో కొలవదు. దరఖాస్తులు/అంగీకరించినవి శరత్కాలం 2025 ప్రవేశ బ్యాచ్‌వి. 5-ఏళ్ల కాలమ్ శరత్కాలం 2021–2025ని మొత్తం(అంగీకరించినవి)/మొత్తం(దరఖాస్తులు)గా కలుపుతుంది, కాబట్టి ఎక్కువ దరఖాస్తులున్న సంవత్సరం తక్కువ దరఖాస్తులున్న సంవత్సరం కంటే ఎక్కువ లెక్కకు వస్తుంది. కొన్ని గడులలో సంఖ్యలు ఒక అంకె మాత్రమే ఉన్నందున ప్రతి రేటు పక్కన సంఖ్యలు ఇవ్వబడ్డాయి.",
-      "of": "4c4dd378",
+      "t": "ప్రతి వరుసను ఉమ్మడి గణాంకంగా చదవండి. ఆ విశ్వవిద్యాలయం ఈ స్కూల్ దరఖాస్తుదారులను ప్రవేశపెట్టిన రేటు ఇది. ఇది విశ్వవిద్యాలయం మొత్తం ప్రవేశ రేటు కాదు, మరియు స్కూల్ సొంతంగా ఎంత ఎంపికగా ఉంటుందో కొలవదు. దరఖాస్తులు/అంగీకరించినవి శరత్కాలం 2026 ప్రవేశ బ్యాచ్‌వి. 5-ఏళ్ల కాలమ్ శరత్కాలం 2022–2026ని మొత్తం(అంగీకరించినవి)/మొత్తం(దరఖాస్తులు)గా కలుపుతుంది, కాబట్టి ఎక్కువ దరఖాస్తులున్న సంవత్సరం తక్కువ దరఖాస్తులున్న సంవత్సరం కంటే ఎక్కువ లెక్కకు వస్తుంది. కొన్ని గడులలో సంఖ్యలు ఒక అంకె మాత్రమే ఉన్నందున ప్రతి రేటు పక్కన సంఖ్యలు ఇవ్వబడ్డాయి.",
+      "of": "f4fae47f",
       "at": [
         "providence-day:ncAdmissions.methodNote",
         "charlotte-latin:ncAdmissions.methodNote",
@@ -1747,93 +1765,39 @@
       ]
     },
     {
-      "t": "NC-లోని అగ్రశ్రేణి ఆరు ప్రభుత్వ విశ్వవిద్యాలయాల్లో, Charlotte Latin School దరఖాస్తుదారులు గత ఐదు ప్రవేశ బ్యాచ్‌లలో మొత్తంగా 45.5% రేటుతో ప్రవేశం పొందారు — 734 దరఖాస్తులకు 334 ప్రవేశాలు.",
-      "of": "d2183318",
+      "t": "NC-లోని అగ్రశ్రేణి ఆరు ప్రభుత్వ విశ్వవిద్యాలయాల్లో, Charlotte Latin School దరఖాస్తుదారులు గత ఐదు ప్రవేశ బ్యాచ్‌లలో మొత్తంగా 45.2% రేటుతో ప్రవేశం పొందారు — 783 దరఖాస్తులకు 354 ప్రవేశాలు.",
+      "of": "2302b0a1",
       "at": [
         "charlotte-latin:ncAdmissions.headline"
       ]
     },
     {
-      "t": "UNC-Chapel Hill కష్టమైనది: శరత్కాలం 2025లో 33.3% — 69కి 23 — NC State 34.3% కంటే కొద్దిగా తక్కువ. మిగతా నాలుగూ 52–100% మధ్య ఉన్నాయి. ఇవి రాష్ట్రం ప్రచురించిన UNC-వ్యవస్థ గణాంకాలు, స్కూల్ సొంతవి కావు.",
-      "of": "d09204bd",
-      "at": [
-        "charlotte-latin:ncAdmissions.subhead"
-      ]
-    },
-    {
-      "t": "మొత్తం ప్రవేశ రేటు — ఆ ఐదు బ్యాచ్‌లలో 734కి 334",
-      "of": "6cfab420",
+      "t": "మొత్తం ప్రవేశ రేటు — ఆ ఐదు బ్యాచ్‌లలో 783కి 354",
+      "of": "24f8d22c",
       "at": [
         "charlotte-latin:ncAdmissions.stats[1].label"
       ]
     },
     {
-      "t": "UNC-Chapel Hill-లో — శరత్కాలం 2025లో 69కి 23, ఆ సంవత్సరం ఆరింటిలో అతి తక్కువ",
-      "of": "d8e24898",
+      "t": "శరత్కాలం 2026లో అత్యధిక దరఖాస్తులు అందుకుంది (63)",
+      "of": "5cef6e26",
       "at": [
-        "charlotte-latin:ncAdmissions.stats[2].label"
+        "charlotte-latin:ncAdmissions.stats[3].label"
       ]
     },
     {
-      "t": "శరత్కాలం 2025లో అత్యధిక దరఖాస్తులు అందుకుంది (69)",
-      "of": "3df062ff",
+      "t": "స్థానిక క్యాంపస్ · శరత్కాలం 2026లో ఆరింటిలో అతి ఎక్కువ, East Carolina University మరియు UNC Greensboroలతో సమానంగా",
+      "of": "fce14a20",
       "at": [
-        "charlotte-latin:ncAdmissions.stats[3].label",
-        "charlotte-country-day:ncAdmissions.stats[3].label"
+        "charlotte-latin:ncAdmissions.universities[2].note"
       ]
     },
     {
-      "t": "ప్రధాన క్యాంపస్ · Chapel Hill · శరత్కాలం 2025లో ఆరింటిలో అతి తక్కువ",
-      "of": "86a529a7",
-      "at": [
-        "charlotte-latin:ncAdmissions.universities[0].note",
-        "charlotte-christian:ncAdmissions.universities[0].note",
-        "charlotte-catholic:ncAdmissions.universities[0].note",
-        "cannon:ncAdmissions.universities[0].note",
-        "covenant-day:ncAdmissions.universities[0].note",
-        "davidson-day:ncAdmissions.universities[0].note",
-        "carmel-christian:ncAdmissions.universities[0].note",
-        "hickory-grove-christian:ncAdmissions.universities[0].note",
-        "gaston-day:ncAdmissions.universities[0].note"
-      ]
-    },
-    {
-      "t": "ప్రధాన STEM క్యాంపస్ · Raleigh",
-      "of": "30c46415",
-      "at": [
-        "charlotte-latin:ncAdmissions.universities[1].note",
-        "charlotte-christian:ncAdmissions.universities[1].note",
-        "charlotte-catholic:ncAdmissions.universities[1].note",
-        "cannon:ncAdmissions.universities[1].note",
-        "covenant-day:ncAdmissions.universities[1].note",
-        "davidson-day:ncAdmissions.universities[1].note",
-        "carmel-christian:ncAdmissions.universities[1].note",
-        "hickory-grove-christian:ncAdmissions.universities[1].note",
-        "gaston-day:ncAdmissions.universities[1].note"
-      ]
-    },
-    {
-      "t": "Greenville · తూర్పు నార్త్ కరోలినా · శరత్కాలం 2025లో ఆరింటిలో అతి ఎక్కువ, UNC Greensboroతో సమానంగా",
-      "of": "a93f15c1",
+      "t": "Greenville · తూర్పు నార్త్ కరోలినా",
+      "of": "3fca8b24",
       "at": [
         "charlotte-latin:ncAdmissions.universities[3].note",
-        "davidson-day:ncAdmissions.universities[3].note",
-        "carmel-christian:ncAdmissions.universities[3].note",
-        "gaston-day:ncAdmissions.universities[3].note"
-      ]
-    },
-    {
-      "t": "Piedmont Triad",
-      "of": "91680e35",
-      "at": [
-        "charlotte-latin:ncAdmissions.universities[5].note",
-        "charlotte-catholic:ncAdmissions.universities[5].note",
-        "charlotte-country-day:ncAdmissions.universities[5].note",
-        "cannon:ncAdmissions.universities[5].note",
-        "covenant-day:ncAdmissions.universities[5].note",
-        "davidson-day:ncAdmissions.universities[5].note",
-        "carmel-christian:ncAdmissions.universities[5].note",
-        "gaston-day:ncAdmissions.universities[5].note"
+        "davidson-day:ncAdmissions.universities[3].note"
       ]
     },
     {
@@ -2902,38 +2866,70 @@
       ]
     },
     {
-      "t": "NC-లోని అగ్రశ్రేణి ఆరు ప్రభుత్వ విశ్వవిద్యాలయాల్లో, Charlotte Christian School దరఖాస్తుదారులు గత ఐదు ప్రవేశ బ్యాచ్‌లలో మొత్తంగా 54.8% రేటుతో ప్రవేశం పొందారు — 697 దరఖాస్తులకు 382 ప్రవేశాలు.",
-      "of": "98f4e24d",
+      "t": "NC-లోని అగ్రశ్రేణి ఆరు ప్రభుత్వ విశ్వవిద్యాలయాల్లో, Charlotte Christian School దరఖాస్తుదారులు గత ఐదు ప్రవేశ బ్యాచ్‌లలో మొత్తంగా 54.7% రేటుతో ప్రవేశం పొందారు — 707 దరఖాస్తులకు 387 ప్రవేశాలు.",
+      "of": "56eac92f",
       "at": [
         "charlotte-christian:ncAdmissions.headline"
       ]
     },
     {
-      "t": "UNC-Chapel Hill కష్టమైనది: శరత్కాలం 2025లో 26.3% — 38కి 10 — తక్కువ ఎంపిక ఉన్న విశ్వవిద్యాలయాలలో చాలా ఎక్కువ రేట్లతో పోలిస్తే. ఇవి రాష్ట్రం ప్రచురించిన UNC-వ్యవస్థ గణాంకాలు, స్కూల్ సొంతవి కావు.",
-      "of": "f0de089b",
+      "t": "UNC-Chapel Hill కష్టమైనది: శరత్కాలం 2026లో 23.3% — 43కి 10 — NC State 32.7% కంటే కొంచెం తక్కువ. మిగతా నాలుగూ 74–100% మధ్య ఉన్నాయి. ఇవి రాష్ట్రం ప్రచురించిన UNC-వ్యవస్థ గణాంకాలు, స్కూల్ సొంతవి కావు.",
+      "of": "99509264",
       "at": [
         "charlotte-christian:ncAdmissions.subhead"
       ]
     },
     {
-      "t": "మొత్తం ప్రవేశ రేటు — ఆ ఐదు బ్యాచ్‌లలో 697కి 382",
-      "of": "786b5c5f",
+      "t": "మొత్తం ప్రవేశ రేటు — ఆ ఐదు బ్యాచ్‌లలో 707కి 387",
+      "of": "55d0bd80",
       "at": [
         "charlotte-christian:ncAdmissions.stats[1].label"
       ]
     },
     {
-      "t": "UNC-Chapel Hill-లో — శరత్కాలం 2025లో 38కి 10, ఆ సంవత్సరం ఆరింటిలో అతి తక్కువ",
-      "of": "72f91a2c",
+      "t": "UNC-Chapel Hill-లో — శరత్కాలం 2026లో 43కి 10, ఆ సంవత్సరం ఆరింటిలో అతి తక్కువ",
+      "of": "fdbf1c85",
       "at": [
         "charlotte-christian:ncAdmissions.stats[2].label"
       ]
     },
     {
-      "t": "శరత్కాలం 2025లో అత్యధిక దరఖాస్తులు అందుకుంది (38)",
-      "of": "ba101061",
+      "t": "శరత్కాలం 2026లో అత్యధిక దరఖాస్తులు అందుకుంది (52)",
+      "of": "f855f252",
       "at": [
         "charlotte-christian:ncAdmissions.stats[3].label"
+      ]
+    },
+    {
+      "t": "ప్రధాన క్యాంపస్ · Chapel Hill · శరత్కాలం 2026లో ఆరింటిలో అతి తక్కువ",
+      "of": "87a52b3a",
+      "at": [
+        "charlotte-christian:ncAdmissions.universities[0].note",
+        "cannon:ncAdmissions.universities[0].note",
+        "covenant-day:ncAdmissions.universities[0].note",
+        "carmel-christian:ncAdmissions.universities[0].note",
+        "hickory-grove-christian:ncAdmissions.universities[0].note"
+      ]
+    },
+    {
+      "t": "ప్రధాన STEM క్యాంపస్ · Raleigh",
+      "of": "30c46415",
+      "at": [
+        "charlotte-christian:ncAdmissions.universities[1].note",
+        "cannon:ncAdmissions.universities[1].note",
+        "covenant-day:ncAdmissions.universities[1].note",
+        "carmel-christian:ncAdmissions.universities[1].note",
+        "hickory-grove-christian:ncAdmissions.universities[1].note"
+      ]
+    },
+    {
+      "t": "Greenville · తూర్పు నార్త్ కరోలినా · శరత్కాలం 2026లో ఆరింటిలో అతి ఎక్కువ, UNC Greensboroతో సమానంగా",
+      "of": "d79d4644",
+      "at": [
+        "charlotte-christian:ncAdmissions.universities[3].note",
+        "charlotte-catholic:ncAdmissions.universities[3].note",
+        "cannon:ncAdmissions.universities[3].note",
+        "gaston-day:ncAdmissions.universities[3].note"
       ]
     },
     {
@@ -3962,46 +3958,38 @@
       ]
     },
     {
-      "t": "NC-లోని అగ్రశ్రేణి ఆరు ప్రభుత్వ విశ్వవిద్యాలయాల్లో, Charlotte Catholic High School దరఖాస్తుదారులు గత ఐదు ప్రవేశ బ్యాచ్‌లలో మొత్తంగా 56.0% రేటుతో ప్రవేశం పొందారు — 2,100 దరఖాస్తులకు 1,175 ప్రవేశాలు.",
-      "of": "bd1d168f",
+      "t": "NC-లోని అగ్రశ్రేణి ఆరు ప్రభుత్వ విశ్వవిద్యాలయాల్లో, Charlotte Catholic High School దరఖాస్తుదారులు గత ఐదు ప్రవేశ బ్యాచ్‌లలో మొత్తంగా 56.0% రేటుతో ప్రవేశం పొందారు — 2,098 దరఖాస్తులకు 1,175 ప్రవేశాలు.",
+      "of": "6506823d",
       "at": [
         "charlotte-catholic:ncAdmissions.headline"
       ]
     },
     {
-      "t": "UNC-Chapel Hill కష్టమైనది: శరత్కాలం 2025లో 23.3% — 103కి 24 — NC State 27.7% కంటే కొంచెం తక్కువ. మిగతా నాలుగూ 68–98% మధ్య ఉన్నాయి. ఇవి రాష్ట్రం ప్రచురించిన UNC-వ్యవస్థ గణాంకాలు, స్కూల్ సొంతవి కావు.",
-      "of": "64c15eb0",
+      "t": "NC State University కష్టమైనది: శరత్కాలం 2026లో 30.2% — 139కి 42 — UNC-Chapel Hill 35.6% కంటే కొంచెం తక్కువ. మిగతా నాలుగూ 75–100% మధ్య ఉన్నాయి. ఇవి రాష్ట్రం ప్రచురించిన UNC-వ్యవస్థ గణాంకాలు, స్కూల్ సొంతవి కావు.",
+      "of": "e194d6bf",
       "at": [
         "charlotte-catholic:ncAdmissions.subhead"
       ]
     },
     {
-      "t": "మొత్తం ప్రవేశ రేటు — ఆ ఐదు బ్యాచ్‌లలో 2,100కి 1,175",
-      "of": "933748c1",
+      "t": "మొత్తం ప్రవేశ రేటు — ఆ ఐదు బ్యాచ్‌లలో 2,098కి 1,175",
+      "of": "5fd48ecb",
       "at": [
         "charlotte-catholic:ncAdmissions.stats[1].label"
       ]
     },
     {
-      "t": "UNC-Chapel Hill-లో — శరత్కాలం 2025లో 103కి 24, ఆ సంవత్సరం ఆరింటిలో అతి తక్కువ",
-      "of": "42a46f76",
+      "t": "NC State University-లో — శరత్కాలం 2026లో 139కి 42, ఆ సంవత్సరం ఆరింటిలో అతి తక్కువ",
+      "of": "6cb92ef9",
       "at": [
         "charlotte-catholic:ncAdmissions.stats[2].label"
       ]
     },
     {
-      "t": "శరత్కాలం 2025లో అత్యధిక దరఖాస్తులు అందుకుంది (141)",
-      "of": "a78a3c92",
+      "t": "శరత్కాలం 2026లో అత్యధిక దరఖాస్తులు అందుకుంది (139)",
+      "of": "30ca224e",
       "at": [
         "charlotte-catholic:ncAdmissions.stats[3].label"
-      ]
-    },
-    {
-      "t": "Greenville · తూర్పు నార్త్ కరోలినా · శరత్కాలం 2025లో ఆరింటిలో అతి ఎక్కువ",
-      "of": "f281b5f3",
-      "at": [
-        "charlotte-catholic:ncAdmissions.universities[3].note",
-        "charlotte-country-day:ncAdmissions.universities[3].note"
       ]
     },
     {
@@ -5431,31 +5419,45 @@
       ]
     },
     {
-      "t": "NC-లోని అగ్రశ్రేణి ఆరు ప్రభుత్వ విశ్వవిద్యాలయాల్లో, Charlotte Country Day School దరఖాస్తుదారులు గత ఐదు ప్రవేశ బ్యాచ్‌లలో మొత్తంగా 46.7% రేటుతో ప్రవేశం పొందారు — 702 దరఖాస్తులకు 328 ప్రవేశాలు.",
-      "of": "ddd3a8b3",
+      "t": "NC-లోని అగ్రశ్రేణి ఆరు ప్రభుత్వ విశ్వవిద్యాలయాల్లో, Charlotte Country Day School దరఖాస్తుదారులు గత ఐదు ప్రవేశ బ్యాచ్‌లలో మొత్తంగా 46.8% రేటుతో ప్రవేశం పొందారు — 735 దరఖాస్తులకు 344 ప్రవేశాలు.",
+      "of": "0c386436",
       "at": [
         "charlotte-country-day:ncAdmissions.headline"
       ]
     },
     {
-      "t": "NC State University కష్టమైనది: శరత్కాలం 2025లో 22.9% — 48కి 11 — UNC-Chapel Hill 29.0% కంటే కొంచెం తక్కువ. మిగతా నాలుగూ 59–100% మధ్య ఉన్నాయి. ఇవి రాష్ట్రం ప్రచురించిన UNC-వ్యవస్థ గణాంకాలు, స్కూల్ సొంతవి కావు.",
-      "of": "cb342baa",
+      "t": "NC State University కష్టమైనది: శరత్కాలం 2026లో 27.8% — 36కి 10 — మిగతా ఐదు విశ్వవిద్యాలయాలలో ఎక్కువ రేట్లతో పోలిస్తే. ఇవి రాష్ట్రం ప్రచురించిన UNC-వ్యవస్థ గణాంకాలు, స్కూల్ సొంతవి కావు.",
+      "of": "782d64da",
       "at": [
         "charlotte-country-day:ncAdmissions.subhead"
       ]
     },
     {
-      "t": "మొత్తం ప్రవేశ రేటు — ఆ ఐదు బ్యాచ్‌లలో 702కి 328",
-      "of": "f0709b02",
+      "t": "మొత్తం ప్రవేశ రేటు — ఆ ఐదు బ్యాచ్‌లలో 735కి 344",
+      "of": "371df3e6",
       "at": [
         "charlotte-country-day:ncAdmissions.stats[1].label"
       ]
     },
     {
-      "t": "NC State University-లో — శరత్కాలం 2025లో 48కి 11, ఆ సంవత్సరం ఆరింటిలో అతి తక్కువ",
-      "of": "c029c143",
+      "t": "NC State University-లో — శరత్కాలం 2026లో 36కి 10, ఆ సంవత్సరం ఆరింటిలో అతి తక్కువ",
+      "of": "f1cd9556",
       "at": [
         "charlotte-country-day:ncAdmissions.stats[2].label"
+      ]
+    },
+    {
+      "t": "శరత్కాలం 2026లో అత్యధిక దరఖాస్తులు అందుకుంది (66)",
+      "of": "e0f6f9b7",
+      "at": [
+        "charlotte-country-day:ncAdmissions.stats[3].label"
+      ]
+    },
+    {
+      "t": "Greenville · తూర్పు నార్త్ కరోలినా · శరత్కాలం 2026లో ఆరింటిలో అతి ఎక్కువ, UNC Charlotte మరియు UNC Greensboroలతో సమానంగా",
+      "of": "47f0387b",
+      "at": [
+        "charlotte-country-day:ncAdmissions.universities[3].note"
       ]
     },
     {
@@ -5972,8 +5974,8 @@
       ]
     },
     {
-      "t": "Class of 2026 — 141 మంది చివరి సంవత్సరం విద్యార్థులు — 24 రాష్ట్రాలు, DC మరియు Canadaలో 70 సంస్థలలో చేరారు. ఒక్క UNC–Chapel Hillలోనే వారిలో 32 మందికి ప్రవేశం లభించింది, పాఠశాల లెక్క ప్రకారం ఇది 23 నుంచి పెరిగింది (రాష్ట్ర శరత్కాలం 2025 డేటా 20 చూపుతుంది).",
-      "of": "a18230cf",
+      "t": "Class of 2026 — 141 మంది చివరి సంవత్సరం విద్యార్థులు — 24 రాష్ట్రాలు, DC మరియు Canadaలో 70 సంస్థలలో చేరారు. ఒక్క UNC–Chapel Hillలోనే వారిలో 32 మందికి ప్రవేశం లభించింది, పాఠశాల లెక్క ప్రకారం ఇది 23 నుంచి పెరిగింది. రాష్ట్ర శరత్కాలం 2026 డేటా 31 చూపుతుంది.",
+      "of": "6ca468c9",
       "at": [
         "charlotte-country-day:outcomes.headline"
       ]
@@ -6021,8 +6023,8 @@
       ]
     },
     {
-      "t": "UNC–Chapel Hillలో ప్రవేశం పొందిన చివరి సంవత్సరం విద్యార్థులు (పాఠశాల లెక్క ప్రకారం 23 నుంచి పెరిగింది; రాష్ట్ర శరత్కాలం 2025 డేటా 20 చూపుతుంది)",
-      "of": "0d9ce8b1",
+      "t": "UNC–Chapel Hillలో ప్రవేశం పొందిన చివరి సంవత్సరం విద్యార్థులు (పాఠశాల లెక్క ప్రకారం 23 నుంచి పెరిగింది; రాష్ట్ర శరత్కాలం 2026 డేటా 31 చూపుతుంది)",
+      "of": "9104d838",
       "at": [
         "charlotte-country-day:outcomes.stats[2].label"
       ]
@@ -6196,8 +6198,8 @@
       ]
     },
     {
-      "t": "**UNC–Chapel Hillకు బలమైన మార్గం** — UNC–Chapel Hill Class of 2026లోని 32 మంది చివరి సంవత్సరం విద్యార్థులకు ప్రవేశం ఇచ్చింది. పాఠశాల లెక్క ప్రకారం ఇది 23 నుంచి పెరిగింది; రాష్ట్ర శరత్కాలం 2025 డేటా 20 చూపుతుంది. సర్వకాలంలో 34 మంది Morehead-Cain గ్రహీతలు ఉన్నారని కూడా పాఠశాల లెక్కిస్తుంది. దీనికి UVAతో శాశ్వత Jefferson Scholar సంబంధం మరియు దశాబ్దపు సేవా అకాడమీ నియామకాలు తోడు.",
-      "of": "b2594521",
+      "t": "**UNC–Chapel Hillకు బలమైన మార్గం** — UNC–Chapel Hill Class of 2026లోని 32 మంది చివరి సంవత్సరం విద్యార్థులకు ప్రవేశం ఇచ్చింది, పాఠశాల లెక్క ప్రకారం ఇది 23 నుంచి పెరిగింది. రాష్ట్ర శరత్కాలం 2026 డేటా 31 చూపుతుంది. సర్వకాలంలో 34 మంది Morehead-Cain గ్రహీతలు ఉన్నారని కూడా పాఠశాల లెక్కిస్తుంది. దీనికి UVAతో శాశ్వత Jefferson Scholar సంబంధం మరియు దశాబ్దపు సేవా అకాడమీ నియామకాలు తోడు.",
+      "of": "dd768f20",
       "at": [
         "charlotte-country-day:edge.levers[1].items[2]"
       ]
@@ -6513,45 +6515,38 @@
       ]
     },
     {
-      "t": "NC-లోని అగ్రశ్రేణి ఆరు ప్రభుత్వ విశ్వవిద్యాలయాల్లో, Cannon School దరఖాస్తుదారులు గత ఐదు ప్రవేశ బ్యాచ్‌లలో మొత్తంగా 60.8% రేటుతో ప్రవేశం పొందారు — 788 దరఖాస్తులకు 479 ప్రవేశాలు.",
-      "of": "d5b76392",
+      "t": "NC-లోని అగ్రశ్రేణి ఆరు ప్రభుత్వ విశ్వవిద్యాలయాల్లో, Cannon School దరఖాస్తుదారులు గత ఐదు ప్రవేశ బ్యాచ్‌లలో మొత్తంగా 61.8% రేటుతో ప్రవేశం పొందారు — 804 దరఖాస్తులకు 497 ప్రవేశాలు.",
+      "of": "f7dd0584",
       "at": [
         "cannon:ncAdmissions.headline"
       ]
     },
     {
-      "t": "UNC-Chapel Hill కష్టమైనది: శరత్కాలం 2025లో 31.7% — 63కి 20 — తక్కువ ఎంపిక ఉన్న విశ్వవిద్యాలయాలలో చాలా ఎక్కువ రేట్లతో పోలిస్తే. ఇవి రాష్ట్రం ప్రచురించిన UNC-వ్యవస్థ గణాంకాలు, స్కూల్ సొంతవి కావు.",
-      "of": "829ec004",
+      "t": "UNC-Chapel Hill కష్టమైనది: శరత్కాలం 2026లో 30.0% — 50కి 15 — తక్కువ ఎంపిక ఉన్న విశ్వవిద్యాలయాలలో చాలా ఎక్కువ రేట్లతో పోలిస్తే. ఇవి రాష్ట్రం ప్రచురించిన UNC-వ్యవస్థ గణాంకాలు, స్కూల్ సొంతవి కావు.",
+      "of": "8d2f45df",
       "at": [
         "cannon:ncAdmissions.subhead"
       ]
     },
     {
-      "t": "మొత్తం ప్రవేశ రేటు — ఆ ఐదు బ్యాచ్‌లలో 788కి 479",
-      "of": "2127adad",
+      "t": "మొత్తం ప్రవేశ రేటు — ఆ ఐదు బ్యాచ్‌లలో 804కి 497",
+      "of": "7caf5f2c",
       "at": [
         "cannon:ncAdmissions.stats[1].label"
       ]
     },
     {
-      "t": "UNC-Chapel Hill-లో — శరత్కాలం 2025లో 63కి 20, ఆ సంవత్సరం ఆరింటిలో అతి తక్కువ",
-      "of": "b40911ff",
+      "t": "UNC-Chapel Hill-లో — శరత్కాలం 2026లో 50కి 15, ఆ సంవత్సరం ఆరింటిలో అతి తక్కువ",
+      "of": "ec7470d6",
       "at": [
         "cannon:ncAdmissions.stats[2].label"
       ]
     },
     {
-      "t": "శరత్కాలం 2025లో అత్యధిక దరఖాస్తులు అందుకుంది (63)",
-      "of": "ba092b19",
+      "t": "శరత్కాలం 2026లో అత్యధిక దరఖాస్తులు అందుకుంది (50)",
+      "of": "145a9b94",
       "at": [
         "cannon:ncAdmissions.stats[3].label"
-      ]
-    },
-    {
-      "t": "స్థానిక క్యాంపస్ · శరత్కాలం 2025లో ఆరింటిలో అతి ఎక్కువ, East Carolina University మరియు UNC Greensboroలతో సమానంగా",
-      "of": "c0bba457",
-      "at": [
-        "cannon:ncAdmissions.universities[2].note"
       ]
     },
     {
@@ -7497,45 +7492,38 @@
       ]
     },
     {
-      "t": "NC-లోని అగ్రశ్రేణి ఆరు ప్రభుత్వ విశ్వవిద్యాలయాల్లో, Covenant Day School దరఖాస్తుదారులు గత ఐదు ప్రవేశ బ్యాచ్‌లలో మొత్తంగా 60.2% రేటుతో ప్రవేశం పొందారు — 498 దరఖాస్తులకు 300 ప్రవేశాలు.",
-      "of": "7a71f402",
+      "t": "NC-లోని అగ్రశ్రేణి ఆరు ప్రభుత్వ విశ్వవిద్యాలయాల్లో, Covenant Day School దరఖాస్తుదారులు గత ఐదు ప్రవేశ బ్యాచ్‌లలో మొత్తంగా 59.9% రేటుతో ప్రవేశం పొందారు — 549 దరఖాస్తులకు 329 ప్రవేశాలు.",
+      "of": "9b8734d5",
       "at": [
         "covenant-day:ncAdmissions.headline"
       ]
     },
     {
-      "t": "UNC-Chapel Hill కష్టమైనది: శరత్కాలం 2025లో 27.3% — 33కి 9 — తక్కువ ఎంపిక ఉన్న విశ్వవిద్యాలయాలలో చాలా ఎక్కువ రేట్లతో పోలిస్తే. ఇవి రాష్ట్రం ప్రచురించిన UNC-వ్యవస్థ గణాంకాలు, స్కూల్ సొంతవి కావు.",
-      "of": "227b1381",
+      "t": "UNC-Chapel Hill కష్టమైనది: శరత్కాలం 2026లో 29.0% — 31కి 9 — తక్కువ ఎంపిక ఉన్న విశ్వవిద్యాలయాలలో చాలా ఎక్కువ రేట్లతో పోలిస్తే. ఇవి రాష్ట్రం ప్రచురించిన UNC-వ్యవస్థ గణాంకాలు, స్కూల్ సొంతవి కావు.",
+      "of": "67a8ed55",
       "at": [
         "covenant-day:ncAdmissions.subhead"
       ]
     },
     {
-      "t": "మొత్తం ప్రవేశ రేటు — ఆ ఐదు బ్యాచ్‌లలో 498కి 300",
-      "of": "cf23806a",
+      "t": "మొత్తం ప్రవేశ రేటు — ఆ ఐదు బ్యాచ్‌లలో 549కి 329",
+      "of": "0fe88398",
       "at": [
         "covenant-day:ncAdmissions.stats[1].label"
       ]
     },
     {
-      "t": "UNC-Chapel Hill-లో — శరత్కాలం 2025లో 33కి 9, ఆ సంవత్సరం ఆరింటిలో అతి తక్కువ",
-      "of": "28e4f1ad",
+      "t": "UNC-Chapel Hill-లో — శరత్కాలం 2026లో 31కి 9, ఆ సంవత్సరం ఆరింటిలో అతి తక్కువ",
+      "of": "e48df52c",
       "at": [
         "covenant-day:ncAdmissions.stats[2].label"
       ]
     },
     {
-      "t": "శరత్కాలం 2025లో అత్యధిక దరఖాస్తులు అందుకుంది (42)",
-      "of": "08d287a2",
+      "t": "శరత్కాలం 2026లో అత్యధిక దరఖాస్తులు అందుకుంది (36)",
+      "of": "3b3b1274",
       "at": [
         "covenant-day:ncAdmissions.stats[3].label"
-      ]
-    },
-    {
-      "t": "స్థానిక క్యాంపస్ · శరత్కాలం 2025లో ఆరింటిలో అతి ఎక్కువ",
-      "of": "0374c718",
-      "at": [
-        "covenant-day:ncAdmissions.universities[2].note"
       ]
     },
     {
@@ -8565,39 +8553,45 @@
       ]
     },
     {
-      "t": "NC-లోని అగ్రశ్రేణి ఆరు ప్రభుత్వ విశ్వవిద్యాలయాల్లో, Davidson Day School దరఖాస్తుదారులు గత ఐదు ప్రవేశ బ్యాచ్‌లలో మొత్తంగా 58.8% రేటుతో ప్రవేశం పొందారు — 294 దరఖాస్తులకు 173 ప్రవేశాలు.",
-      "of": "08d51ef3",
+      "t": "NC-లోని అగ్రశ్రేణి ఆరు ప్రభుత్వ విశ్వవిద్యాలయాల్లో, Davidson Day School దరఖాస్తుదారులు గత ఐదు ప్రవేశ బ్యాచ్‌లలో మొత్తంగా 59.2% రేటుతో ప్రవేశం పొందారు — 289 దరఖాస్తులకు 171 ప్రవేశాలు.",
+      "of": "678b53fe",
       "at": [
         "davidson-day:ncAdmissions.headline"
       ]
     },
     {
-      "t": "UNC-Chapel Hill కష్టమైనది: శరత్కాలం 2025లో 40.0% — 25కి 10 — NC State 42.9% కంటే కొద్దిగా తక్కువ. మిగతా నాలుగూ 78–100% మధ్య ఉన్నాయి. ఇవి రాష్ట్రం ప్రచురించిన UNC-వ్యవస్థ గణాంకాలు, స్కూల్ సొంతవి కావు.",
-      "of": "73dfa0a7",
+      "t": "NC State University కష్టమైనది: శరత్కాలం 2026లో 50.0% — 18కి 9 — మిగతా ఐదు విశ్వవిద్యాలయాలలో ఎక్కువ రేట్లతో పోలిస్తే. ఇవి రాష్ట్రం ప్రచురించిన UNC-వ్యవస్థ గణాంకాలు, స్కూల్ సొంతవి కావు.",
+      "of": "b2c51360",
       "at": [
         "davidson-day:ncAdmissions.subhead"
       ]
     },
     {
-      "t": "మొత్తం ప్రవేశ రేటు — ఆ ఐదు బ్యాచ్‌లలో 294కి 173",
-      "of": "da44fa80",
+      "t": "మొత్తం ప్రవేశ రేటు — ఆ ఐదు బ్యాచ్‌లలో 289కి 171",
+      "of": "f8a331a4",
       "at": [
         "davidson-day:ncAdmissions.stats[1].label"
       ]
     },
     {
-      "t": "UNC-Chapel Hill-లో — శరత్కాలం 2025లో 25కి 10, ఆ సంవత్సరం ఆరింటిలో అతి తక్కువ",
-      "of": "4a326382",
+      "t": "NC State University-లో — శరత్కాలం 2026లో 18కి 9, ఆ సంవత్సరం ఆరింటిలో అతి తక్కువ",
+      "of": "4fe27fb0",
       "at": [
         "davidson-day:ncAdmissions.stats[2].label"
       ]
     },
     {
-      "t": "శరత్కాలం 2025లో అత్యధిక దరఖాస్తులు అందుకుంది (25)",
-      "of": "0a7352bf",
+      "t": "శరత్కాలం 2026లో అత్యధిక దరఖాస్తులు అందుకుంది (19)",
+      "of": "c4f935bd",
       "at": [
-        "davidson-day:ncAdmissions.stats[3].label",
-        "hickory-grove-christian:ncAdmissions.stats[3].label"
+        "davidson-day:ncAdmissions.stats[3].label"
+      ]
+    },
+    {
+      "t": "Piedmont Triad · శరత్కాలం 2026లో ఆరింటిలో అతి ఎక్కువ, East Carolina Universityతో సమానంగా",
+      "of": "4b0088f7",
+      "at": [
+        "davidson-day:ncAdmissions.universities[5].note"
       ]
     },
     {
@@ -9637,36 +9631,36 @@
       ]
     },
     {
-      "t": "NC-లోని అగ్రశ్రేణి ఆరు ప్రభుత్వ విశ్వవిద్యాలయాల్లో, Carmel Christian School దరఖాస్తుదారులు గత ఐదు ప్రవేశ బ్యాచ్‌లలో మొత్తంగా 59.2% రేటుతో ప్రవేశం పొందారు — 584 దరఖాస్తులకు 346 ప్రవేశాలు.",
-      "of": "555db8cd",
+      "t": "NC-లోని అగ్రశ్రేణి ఆరు ప్రభుత్వ విశ్వవిద్యాలయాల్లో, Carmel Christian School దరఖాస్తుదారులు గత ఐదు ప్రవేశ బ్యాచ్‌లలో మొత్తంగా 58.3% రేటుతో ప్రవేశం పొందారు — 689 దరఖాస్తులకు 402 ప్రవేశాలు.",
+      "of": "faf050c4",
       "at": [
         "carmel-christian:ncAdmissions.headline"
       ]
     },
     {
-      "t": "UNC-Chapel Hill కష్టమైనది: శరత్కాలం 2025లో 25.0% — 16కి 4 — NC State 30.8% కంటే కొంచెం తక్కువ. మిగతా నాలుగూ 57–100% మధ్య ఉన్నాయి. ఇవి రాష్ట్రం ప్రచురించిన UNC-వ్యవస్థ గణాంకాలు, స్కూల్ సొంతవి కావు.",
-      "of": "57d5ef5f",
+      "t": "UNC-Chapel Hill కష్టమైనది: శరత్కాలం 2026లో 23.3% — 30కి 7 — తక్కువ ఎంపిక ఉన్న విశ్వవిద్యాలయాలలో చాలా ఎక్కువ రేట్లతో పోలిస్తే. ఇవి రాష్ట్రం ప్రచురించిన UNC-వ్యవస్థ గణాంకాలు, స్కూల్ సొంతవి కావు.",
+      "of": "9485dabb",
       "at": [
         "carmel-christian:ncAdmissions.subhead"
       ]
     },
     {
-      "t": "మొత్తం ప్రవేశ రేటు — ఆ ఐదు బ్యాచ్‌లలో 584కి 346",
-      "of": "be1aa1d2",
+      "t": "మొత్తం ప్రవేశ రేటు — ఆ ఐదు బ్యాచ్‌లలో 689కి 402",
+      "of": "b17049cb",
       "at": [
         "carmel-christian:ncAdmissions.stats[1].label"
       ]
     },
     {
-      "t": "UNC-Chapel Hill-లో — శరత్కాలం 2025లో 16కి 4, ఆ సంవత్సరం ఆరింటిలో అతి తక్కువ",
-      "of": "918651e7",
+      "t": "UNC-Chapel Hill-లో — శరత్కాలం 2026లో 30కి 7, ఆ సంవత్సరం ఆరింటిలో అతి తక్కువ",
+      "of": "20025cb9",
       "at": [
         "carmel-christian:ncAdmissions.stats[2].label"
       ]
     },
     {
-      "t": "శరత్కాలం 2025లో అత్యధిక దరఖాస్తులు అందుకుంది (31)",
-      "of": "be25dcfc",
+      "t": "శరత్కాలం 2026లో అత్యధిక దరఖాస్తులు అందుకుంది (44)",
+      "of": "ffb94eeb",
       "at": [
         "carmel-christian:ncAdmissions.stats[3].label"
       ]
@@ -10655,38 +10649,38 @@
       ]
     },
     {
-      "t": "NC-లోని అగ్రశ్రేణి ఆరు ప్రభుత్వ విశ్వవిద్యాలయాల్లో, Hickory Grove Christian School దరఖాస్తుదారులు గత ఐదు ప్రవేశ బ్యాచ్‌లలో మొత్తంగా 74.9% రేటుతో ప్రవేశం పొందారు — 342 దరఖాస్తులకు 256 ప్రవేశాలు.",
-      "of": "031cb01f",
+      "t": "NC-లోని అగ్రశ్రేణి ఆరు ప్రభుత్వ విశ్వవిద్యాలయాల్లో, Hickory Grove Christian School దరఖాస్తుదారులు గత ఐదు ప్రవేశ బ్యాచ్‌లలో మొత్తంగా 72.2% రేటుతో ప్రవేశం పొందారు — 370 దరఖాస్తులకు 267 ప్రవేశాలు.",
+      "of": "5df8cdf5",
       "at": [
         "hickory-grove-christian:ncAdmissions.headline"
       ]
     },
     {
-      "t": "UNC-Chapel Hill కష్టమైనది: శరత్కాలం 2025లో 20.0% — 10కి 2 — తక్కువ ఎంపిక ఉన్న విశ్వవిద్యాలయాలలో చాలా ఎక్కువ రేట్లతో పోలిస్తే. ఇవి రాష్ట్రం ప్రచురించిన UNC-వ్యవస్థ గణాంకాలు, స్కూల్ సొంతవి కావు.",
-      "of": "d2c2212b",
+      "t": "UNC-Chapel Hill కష్టమైనది: శరత్కాలం 2026లో 25.0% — 16కి 4 — తక్కువ ఎంపిక ఉన్న విశ్వవిద్యాలయాలలో చాలా ఎక్కువ రేట్లతో పోలిస్తే. ఇవి రాష్ట్రం ప్రచురించిన UNC-వ్యవస్థ గణాంకాలు, స్కూల్ సొంతవి కావు.",
+      "of": "9dcd5ba9",
       "at": [
         "hickory-grove-christian:ncAdmissions.subhead"
       ]
     },
     {
-      "t": "మొత్తం ప్రవేశ రేటు — ఆ ఐదు బ్యాచ్‌లలో 342కి 256",
-      "of": "ca4ed73c",
+      "t": "మొత్తం ప్రవేశ రేటు — ఆ ఐదు బ్యాచ్‌లలో 370కి 267",
+      "of": "c4ebe4a5",
       "at": [
         "hickory-grove-christian:ncAdmissions.stats[1].label"
       ]
     },
     {
-      "t": "UNC-Chapel Hill-లో — శరత్కాలం 2025లో 10కి 2, ఆ సంవత్సరం ఆరింటిలో అతి తక్కువ",
-      "of": "138cb23b",
+      "t": "UNC-Chapel Hill-లో — శరత్కాలం 2026లో 16కి 4, ఆ సంవత్సరం ఆరింటిలో అతి తక్కువ",
+      "of": "c01e8030",
       "at": [
         "hickory-grove-christian:ncAdmissions.stats[2].label"
       ]
     },
     {
-      "t": "Piedmont Triad · శరత్కాలం 2025లో ఆరింటిలో అతి ఎక్కువ, East Carolina Universityతో సమానంగా",
-      "of": "ae55cd56",
+      "t": "శరత్కాలం 2026లో అత్యధిక దరఖాస్తులు అందుకుంది (29)",
+      "of": "4d9528d4",
       "at": [
-        "hickory-grove-christian:ncAdmissions.universities[5].note"
+        "hickory-grove-christian:ncAdmissions.stats[3].label"
       ]
     },
     {
@@ -11488,36 +11482,36 @@
       ]
     },
     {
-      "t": "NC-లోని అగ్రశ్రేణి ఆరు ప్రభుత్వ విశ్వవిద్యాలయాల్లో, Gaston Day School దరఖాస్తుదారులు గత ఐదు ప్రవేశ బ్యాచ్‌లలో మొత్తంగా 57.9% రేటుతో ప్రవేశం పొందారు — 242 దరఖాస్తులకు 140 ప్రవేశాలు.",
-      "of": "30322e8c",
+      "t": "NC-లోని అగ్రశ్రేణి ఆరు ప్రభుత్వ విశ్వవిద్యాలయాల్లో, Gaston Day School దరఖాస్తుదారులు గత ఐదు ప్రవేశ బ్యాచ్‌లలో మొత్తంగా 62.2% రేటుతో ప్రవేశం పొందారు — 241 దరఖాస్తులకు 150 ప్రవేశాలు.",
+      "of": "accea45b",
       "at": [
         "gaston-day:ncAdmissions.headline"
       ]
     },
     {
-      "t": "UNC-Chapel Hill కష్టమైనది: శరత్కాలం 2025లో 27.3% — 11కి 3 — తక్కువ ఎంపిక ఉన్న విశ్వవిద్యాలయాలలో చాలా ఎక్కువ రేట్లతో పోలిస్తే. ఇవి రాష్ట్రం ప్రచురించిన UNC-వ్యవస్థ గణాంకాలు, స్కూల్ సొంతవి కావు.",
-      "of": "55fc96a3",
+      "t": "NC State University కష్టమైనది: శరత్కాలం 2026లో 54.5% — 11కి 6 — మిగతా ఐదు విశ్వవిద్యాలయాలలో ఎక్కువ రేట్లతో పోలిస్తే. ఇవి రాష్ట్రం ప్రచురించిన UNC-వ్యవస్థ గణాంకాలు, స్కూల్ సొంతవి కావు.",
+      "of": "6b5a125d",
       "at": [
         "gaston-day:ncAdmissions.subhead"
       ]
     },
     {
-      "t": "మొత్తం ప్రవేశ రేటు — ఆ ఐదు బ్యాచ్‌లలో 242కి 140",
-      "of": "688feeb5",
+      "t": "మొత్తం ప్రవేశ రేటు — ఆ ఐదు బ్యాచ్‌లలో 241కి 150",
+      "of": "12fa60e3",
       "at": [
         "gaston-day:ncAdmissions.stats[1].label"
       ]
     },
     {
-      "t": "UNC-Chapel Hill-లో — శరత్కాలం 2025లో 11కి 3, ఆ సంవత్సరం ఆరింటిలో అతి తక్కువ",
-      "of": "9e8607b3",
+      "t": "NC State University-లో — శరత్కాలం 2026లో 11కి 6, ఆ సంవత్సరం ఆరింటిలో అతి తక్కువ",
+      "of": "aaca3f3e",
       "at": [
         "gaston-day:ncAdmissions.stats[2].label"
       ]
     },
     {
-      "t": "శరత్కాలం 2025లో అత్యధిక దరఖాస్తులు అందుకుంది (15)",
-      "of": "67c3defa",
+      "t": "శరత్కాలం 2026లో అత్యధిక దరఖాస్తులు అందుకుంది (11)",
+      "of": "e50cefd5",
       "at": [
         "gaston-day:ncAdmissions.stats[3].label"
       ]

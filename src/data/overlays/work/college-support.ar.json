@@ -5,24 +5,25 @@
   "note": "Translate each `text` into `t`. Leave `of` and `at` untouched — they are how the overlay is rebuilt and drift-checked.",
   "strings": [
     {
-      "text": "Across the six top-ranked NC public universities, Providence Day School’s applicants were admitted at a pooled 51.1% over the last five entering classes — 499 acceptances from 977 applications.",
-      "of": "6160090d",
+      "text": "Across the six top-ranked NC public universities, Providence Day School’s applicants were admitted at a pooled 52.1% over the last five entering classes — 538 acceptances from 1,033 applications.",
+      "of": "b556ba2a",
       "at": [
         "providence-day:ncAdmissions.headline"
       ],
-      "t": "في أفضل ست جامعات حكومية في NC، جرى قبول المتقدمين من Providence Day School بنسبة مجمّعة قدرها 51.1% على مدى الدفعات الخمس الأخيرة — 499 قبولاً من 977 طلب."
+      "t": "في أفضل ست جامعات حكومية في NC، جرى قبول المتقدمين من Providence Day School بنسبة مجمّعة قدرها 52.1% على مدى الدفعات الخمس الأخيرة — 538 قبولاً من 1,033 طلب."
     },
     {
-      "text": "NC State University is the hard one: 32.4% in Fall 2025 — 23 of 71 — against far higher rates at the less-selective universities. These are UNC-system figures published by the state, not the school’s own.",
-      "of": "cf61d66d",
+      "text": "NC State University is the hard one: 32.1% in Fall 2026 — 18 of 56 — against higher rates at the other five universities. These are UNC-system figures published by the state, not the school’s own.",
+      "of": "756155e7",
       "at": [
-        "providence-day:ncAdmissions.subhead"
+        "providence-day:ncAdmissions.subhead",
+        "charlotte-latin:ncAdmissions.subhead"
       ],
-      "t": "NC State University هي الأصعب: 32.4% في خريف 2025 — 23 من 71 — مقابل نسب أعلى بكثير في الجامعات الأقل انتقائية. هذه أرقام نظام UNC تنشرها الولاية، وليست أرقام المدرسة نفسها."
+      "t": "NC State University هي الأصعب: 32.1% في خريف 2026 — 18 من 56 — مقابل نسب أعلى في الجامعات الخمس الأخرى. هذه أرقام نظام UNC تنشرها الولاية، وليست أرقام المدرسة نفسها."
     },
     {
-      "text": "applications to the six universities, Fall 2021–2025",
-      "of": "bd6703ca",
+      "text": "applications to the six universities, Fall 2022–2026",
+      "of": "89af6b3c",
       "at": [
         "providence-day:ncAdmissions.stats[0].label",
         "charlotte-latin:ncAdmissions.stats[0].label",
@@ -36,59 +37,69 @@
         "hickory-grove-christian:ncAdmissions.stats[0].label",
         "gaston-day:ncAdmissions.stats[0].label"
       ],
-      "t": "طلبات إلى الجامعات الست، خريف 2021–2025"
+      "t": "طلبات إلى الجامعات الست، خريف 2022–2026"
     },
     {
-      "text": "pooled admit rate — 499 of 977 across those five classes",
-      "of": "679fe477",
+      "text": "pooled admit rate — 538 of 1,033 across those five classes",
+      "of": "42d99d51",
       "at": [
         "providence-day:ncAdmissions.stats[1].label"
       ],
-      "t": "نسبة القبول المجمّعة — 499 من 977 في تلك الدفعات الخمس"
+      "t": "نسبة القبول المجمّعة — 538 من 1,033 في تلك الدفعات الخمس"
     },
     {
-      "text": "at NC State University — 23 of 71 in Fall 2025, the lowest of the six that year",
-      "of": "264c252e",
+      "text": "at NC State University — 18 of 56 in Fall 2026, the lowest of the six that year",
+      "of": "c0905aa4",
       "at": [
-        "providence-day:ncAdmissions.stats[2].label"
+        "providence-day:ncAdmissions.stats[2].label",
+        "charlotte-latin:ncAdmissions.stats[2].label"
       ],
-      "t": "في NC State University — 23 من 71 في خريف 2025، الأدنى بين الست في تلك السنة"
+      "t": "في NC State University — 18 من 56 في خريف 2026، الأدنى بين الست في تلك السنة"
     },
     {
-      "text": "drew the most applications in Fall 2025 (103)",
-      "of": "884365c8",
+      "text": "drew the most applications in Fall 2026 (87)",
+      "of": "6c65f144",
       "at": [
         "providence-day:ncAdmissions.stats[3].label"
       ],
-      "t": "تلقّت أكبر عدد من الطلبات في خريف 2025 (103)"
+      "t": "تلقّت أكبر عدد من الطلبات في خريف 2026 (87)"
     },
     {
       "text": "Flagship · Chapel Hill",
       "of": "e4fbefd6",
       "at": [
         "providence-day:ncAdmissions.universities[0].note",
-        "charlotte-country-day:ncAdmissions.universities[0].note"
+        "charlotte-latin:ncAdmissions.universities[0].note",
+        "charlotte-catholic:ncAdmissions.universities[0].note",
+        "charlotte-country-day:ncAdmissions.universities[0].note",
+        "davidson-day:ncAdmissions.universities[0].note",
+        "gaston-day:ncAdmissions.universities[0].note"
       ],
       "t": "الجامعة الأمّ · Chapel Hill"
     },
     {
-      "text": "Flagship STEM · Raleigh · the lowest of the six in Fall 2025",
-      "of": "e9a436de",
+      "text": "Flagship STEM · Raleigh · the lowest of the six in Fall 2026",
+      "of": "e8a4354b",
       "at": [
         "providence-day:ncAdmissions.universities[1].note",
-        "charlotte-country-day:ncAdmissions.universities[1].note"
+        "charlotte-latin:ncAdmissions.universities[1].note",
+        "charlotte-catholic:ncAdmissions.universities[1].note",
+        "charlotte-country-day:ncAdmissions.universities[1].note",
+        "davidson-day:ncAdmissions.universities[1].note",
+        "gaston-day:ncAdmissions.universities[1].note"
       ],
-      "t": "جامعة STEM الأمّ · Raleigh · الأدنى بين الست في خريف 2025"
+      "t": "جامعة STEM الأمّ · Raleigh · الأدنى بين الست في خريف 2026"
     },
     {
       "text": "Hometown campus",
       "of": "80c3cf73",
       "at": [
         "providence-day:ncAdmissions.universities[2].note",
-        "charlotte-latin:ncAdmissions.universities[2].note",
         "charlotte-christian:ncAdmissions.universities[2].note",
         "charlotte-catholic:ncAdmissions.universities[2].note",
         "charlotte-country-day:ncAdmissions.universities[2].note",
+        "cannon:ncAdmissions.universities[2].note",
+        "covenant-day:ncAdmissions.universities[2].note",
         "davidson-day:ncAdmissions.universities[2].note",
         "carmel-christian:ncAdmissions.universities[2].note",
         "hickory-grove-christian:ncAdmissions.universities[2].note",
@@ -97,16 +108,15 @@
       "t": "الحرم المحلي"
     },
     {
-      "text": "Greenville · eastern NC",
-      "of": "3fca8b24",
+      "text": "Greenville · eastern NC · the highest of the six in Fall 2026",
+      "of": "f381b786",
       "at": [
         "providence-day:ncAdmissions.universities[3].note",
-        "charlotte-christian:ncAdmissions.universities[3].note",
-        "cannon:ncAdmissions.universities[3].note",
         "covenant-day:ncAdmissions.universities[3].note",
+        "carmel-christian:ncAdmissions.universities[3].note",
         "hickory-grove-christian:ncAdmissions.universities[3].note"
       ],
-      "t": "Greenville · شرق كارولاينا الشمالية"
+      "t": "Greenville · شرق كارولاينا الشمالية · الأعلى بين الست في خريف 2026"
     },
     {
       "text": "Coastal · mid-selectivity",
@@ -127,17 +137,25 @@
       "t": "ساحلية · انتقائية متوسطة"
     },
     {
-      "text": "Piedmont Triad · the highest of the six in Fall 2025",
-      "of": "fb2f93e2",
+      "text": "Piedmont Triad",
+      "of": "91680e35",
       "at": [
         "providence-day:ncAdmissions.universities[5].note",
-        "charlotte-christian:ncAdmissions.universities[5].note"
+        "charlotte-latin:ncAdmissions.universities[5].note",
+        "charlotte-christian:ncAdmissions.universities[5].note",
+        "charlotte-catholic:ncAdmissions.universities[5].note",
+        "charlotte-country-day:ncAdmissions.universities[5].note",
+        "cannon:ncAdmissions.universities[5].note",
+        "covenant-day:ncAdmissions.universities[5].note",
+        "carmel-christian:ncAdmissions.universities[5].note",
+        "hickory-grove-christian:ncAdmissions.universities[5].note",
+        "gaston-day:ncAdmissions.universities[5].note"
       ],
-      "t": "Piedmont Triad · الأعلى بين الست في خريف 2025"
+      "t": "Piedmont Triad"
     },
     {
-      "text": "Read each row as a joint figure. It is the rate at which that university admitted this school’s applicants. It is not the university’s overall admit rate, and it does not measure how selective the school itself is. Applied/Accepted are the Fall 2025 entering class. The 5-yr column pools Fall 2021–2025 as sum(accepted)/sum(applied), so a year with many applicants counts more than a year with few. The counts sit beside every rate because several cells are in single digits.",
-      "of": "4c4dd378",
+      "text": "Read each row as a joint figure. It is the rate at which that university admitted this school’s applicants. It is not the university’s overall admit rate, and it does not measure how selective the school itself is. Applied/Accepted are the Fall 2026 entering class. The 5-yr column pools Fall 2022–2026 as sum(accepted)/sum(applied), so a year with many applicants counts more than a year with few. The counts sit beside every rate because several cells are in single digits.",
+      "of": "f4fae47f",
       "at": [
         "providence-day:ncAdmissions.methodNote",
         "charlotte-latin:ncAdmissions.methodNote",
@@ -151,7 +169,7 @@
         "hickory-grove-christian:ncAdmissions.methodNote",
         "gaston-day:ncAdmissions.methodNote"
       ],
-      "t": "اقرأ كل صف باعتباره رقماً مشتركاً. فهو النسبة التي قبلت بها تلك الجامعة متقدمي هذه المدرسة. وليس نسبة القبول الإجمالية للجامعة، ولا يقيس مدى انتقائية المدرسة نفسها. الطلبات/المقبولون تخص دفعة خريف 2025. أما عمود الـ 5 سنوات فيجمع خريف 2021–2025 على صورة مجموع(المقبولين)/مجموع(الطلبات)، فالسنة التي فيها متقدمون كثيرون تزن أكثر من سنة فيها متقدمون قليلون. تُذكر الأعداد بجانب كل نسبة لأن عدة خانات من رقم واحد."
+      "t": "اقرأ كل صف باعتباره رقماً مشتركاً. فهو النسبة التي قبلت بها تلك الجامعة متقدمي هذه المدرسة. وليس نسبة القبول الإجمالية للجامعة، ولا يقيس مدى انتقائية المدرسة نفسها. الطلبات/المقبولون تخص دفعة خريف 2026. أما عمود الـ 5 سنوات فيجمع خريف 2022–2026 على صورة مجموع(المقبولين)/مجموع(الطلبات)، فالسنة التي فيها متقدمون كثيرون تزن أكثر من سنة فيها متقدمون قليلون. تُذكر الأعداد بجانب كل نسبة لأن عدة خانات من رقم واحد."
     },
     {
       "text": "Rank order follows the US News **National Universities** table for NC publics. That qualifier matters: Appalachian State is ranked in **Regional Universities South**, a different list, so “top 6 in NC” is not self-defining. Re-score when the next edition lands.",
@@ -1959,103 +1977,45 @@
       "t": "يقول ملفّكم إن 100% من الخرّيجين يلتحقون بجامعات مدّتها أربع سنوات، لكن قائمته تُبرز Central Piedmont Community College بخطّ عريض. فأي دفعة تصفها نسبة الـ 100%؟"
     },
     {
-      "text": "Across the six top-ranked NC public universities, Charlotte Latin School’s applicants were admitted at a pooled 45.5% over the last five entering classes — 334 acceptances from 734 applications.",
-      "of": "d2183318",
+      "text": "Across the six top-ranked NC public universities, Charlotte Latin School’s applicants were admitted at a pooled 45.2% over the last five entering classes — 354 acceptances from 783 applications.",
+      "of": "2302b0a1",
       "at": [
         "charlotte-latin:ncAdmissions.headline"
       ],
-      "t": "في أفضل ست جامعات حكومية في NC، جرى قبول المتقدمين من Charlotte Latin School بنسبة مجمّعة قدرها 45.5% على مدى الدفعات الخمس الأخيرة — 334 قبولاً من 734 طلب."
+      "t": "في أفضل ست جامعات حكومية في NC، جرى قبول المتقدمين من Charlotte Latin School بنسبة مجمّعة قدرها 45.2% على مدى الدفعات الخمس الأخيرة — 354 قبولاً من 783 طلب."
     },
     {
-      "text": "UNC-Chapel Hill is the hard one: 33.3% in Fall 2025 — 23 of 69 — just below NC State’s 34.3%. The other four ran 52–100%. These are UNC-system figures published by the state, not the school’s own.",
-      "of": "d09204bd",
-      "at": [
-        "charlotte-latin:ncAdmissions.subhead"
-      ],
-      "t": "UNC-Chapel Hill هي الأصعب: 33.3% في خريف 2025 — 23 من 69 — أي أقل بقليل من 34.3% في NC State. وجاءت نسب الجامعات الأربع الأخرى في نطاق 52–100%. هذه أرقام نظام UNC تنشرها الولاية، وليست أرقام المدرسة نفسها."
-    },
-    {
-      "text": "pooled admit rate — 334 of 734 across those five classes",
-      "of": "6cfab420",
+      "text": "pooled admit rate — 354 of 783 across those five classes",
+      "of": "24f8d22c",
       "at": [
         "charlotte-latin:ncAdmissions.stats[1].label"
       ],
-      "t": "نسبة القبول المجمّعة — 334 من 734 في تلك الدفعات الخمس"
+      "t": "نسبة القبول المجمّعة — 354 من 783 في تلك الدفعات الخمس"
     },
     {
-      "text": "at UNC-Chapel Hill — 23 of 69 in Fall 2025, the lowest of the six that year",
-      "of": "d8e24898",
+      "text": "drew the most applications in Fall 2026 (63)",
+      "of": "5cef6e26",
       "at": [
-        "charlotte-latin:ncAdmissions.stats[2].label"
+        "charlotte-latin:ncAdmissions.stats[3].label"
       ],
-      "t": "في UNC-Chapel Hill — 23 من 69 في خريف 2025، الأدنى بين الست في تلك السنة"
+      "t": "تلقّت أكبر عدد من الطلبات في خريف 2026 (63)"
     },
     {
-      "text": "drew the most applications in Fall 2025 (69)",
-      "of": "3df062ff",
+      "text": "Hometown campus · the highest of the six in Fall 2026, tied with East Carolina University and UNC Greensboro",
+      "of": "fce14a20",
       "at": [
-        "charlotte-latin:ncAdmissions.stats[3].label",
-        "charlotte-country-day:ncAdmissions.stats[3].label"
+        "charlotte-latin:ncAdmissions.universities[2].note"
       ],
-      "t": "تلقّت أكبر عدد من الطلبات في خريف 2025 (69)"
+      "t": "الحرم المحلي · الأعلى بين الست في خريف 2026، بالتساوي مع East Carolina University وUNC Greensboro"
     },
     {
-      "text": "Flagship · Chapel Hill · the lowest of the six in Fall 2025",
-      "of": "86a529a7",
-      "at": [
-        "charlotte-latin:ncAdmissions.universities[0].note",
-        "charlotte-christian:ncAdmissions.universities[0].note",
-        "charlotte-catholic:ncAdmissions.universities[0].note",
-        "cannon:ncAdmissions.universities[0].note",
-        "covenant-day:ncAdmissions.universities[0].note",
-        "davidson-day:ncAdmissions.universities[0].note",
-        "carmel-christian:ncAdmissions.universities[0].note",
-        "hickory-grove-christian:ncAdmissions.universities[0].note",
-        "gaston-day:ncAdmissions.universities[0].note"
-      ],
-      "t": "الجامعة الأمّ · Chapel Hill · الأدنى بين الست في خريف 2025"
-    },
-    {
-      "text": "Flagship STEM · Raleigh",
-      "of": "30c46415",
-      "at": [
-        "charlotte-latin:ncAdmissions.universities[1].note",
-        "charlotte-christian:ncAdmissions.universities[1].note",
-        "charlotte-catholic:ncAdmissions.universities[1].note",
-        "cannon:ncAdmissions.universities[1].note",
-        "covenant-day:ncAdmissions.universities[1].note",
-        "davidson-day:ncAdmissions.universities[1].note",
-        "carmel-christian:ncAdmissions.universities[1].note",
-        "hickory-grove-christian:ncAdmissions.universities[1].note",
-        "gaston-day:ncAdmissions.universities[1].note"
-      ],
-      "t": "جامعة STEM الأمّ · Raleigh"
-    },
-    {
-      "text": "Greenville · eastern NC · the highest of the six in Fall 2025, tied with UNC Greensboro",
-      "of": "a93f15c1",
+      "text": "Greenville · eastern NC",
+      "of": "3fca8b24",
       "at": [
         "charlotte-latin:ncAdmissions.universities[3].note",
-        "davidson-day:ncAdmissions.universities[3].note",
-        "carmel-christian:ncAdmissions.universities[3].note",
-        "gaston-day:ncAdmissions.universities[3].note"
+        "davidson-day:ncAdmissions.universities[3].note"
       ],
-      "t": "Greenville · شرق كارولاينا الشمالية · الأعلى بين الست في خريف 2025، بالتساوي مع UNC Greensboro"
-    },
-    {
-      "text": "Piedmont Triad",
-      "of": "91680e35",
-      "at": [
-        "charlotte-latin:ncAdmissions.universities[5].note",
-        "charlotte-catholic:ncAdmissions.universities[5].note",
-        "charlotte-country-day:ncAdmissions.universities[5].note",
-        "cannon:ncAdmissions.universities[5].note",
-        "covenant-day:ncAdmissions.universities[5].note",
-        "davidson-day:ncAdmissions.universities[5].note",
-        "carmel-christian:ncAdmissions.universities[5].note",
-        "gaston-day:ncAdmissions.universities[5].note"
-      ],
-      "t": "Piedmont Triad"
+      "t": "Greenville · شرق كارولاينا الشمالية"
     },
     {
       "text": "Students in AP classes must sit the exam — and in 2026, 92% of the 833 exams Latin students took scored 3 or higher, with a mean score of 4.10.",
@@ -3274,44 +3234,79 @@
       "t": "يُدرج ملفّكم 24 مادة AP وتُدرج صفحة الحصص لديكم 23. فهل تُقدَّم AP Business with Personal Finance، وهل Cybersecurity وNetworking Fundamentals حصّة واحدة أم حصّتان؟"
     },
     {
-      "text": "Across the six top-ranked NC public universities, Charlotte Christian School’s applicants were admitted at a pooled 54.8% over the last five entering classes — 382 acceptances from 697 applications.",
-      "of": "98f4e24d",
+      "text": "Across the six top-ranked NC public universities, Charlotte Christian School’s applicants were admitted at a pooled 54.7% over the last five entering classes — 387 acceptances from 707 applications.",
+      "of": "56eac92f",
       "at": [
         "charlotte-christian:ncAdmissions.headline"
       ],
-      "t": "في أفضل ست جامعات حكومية في NC، جرى قبول المتقدمين من Charlotte Christian School بنسبة مجمّعة قدرها 54.8% على مدى الدفعات الخمس الأخيرة — 382 قبولاً من 697 طلب."
+      "t": "في أفضل ست جامعات حكومية في NC، جرى قبول المتقدمين من Charlotte Christian School بنسبة مجمّعة قدرها 54.7% على مدى الدفعات الخمس الأخيرة — 387 قبولاً من 707 طلب."
     },
     {
-      "text": "UNC-Chapel Hill is the hard one: 26.3% in Fall 2025 — 10 of 38 — against far higher rates at the less-selective universities. These are UNC-system figures published by the state, not the school’s own.",
-      "of": "f0de089b",
+      "text": "UNC-Chapel Hill is the hard one: 23.3% in Fall 2026 — 10 of 43 — a little below NC State’s 32.7%. The other four ran 74–100%. These are UNC-system figures published by the state, not the school’s own.",
+      "of": "99509264",
       "at": [
         "charlotte-christian:ncAdmissions.subhead"
       ],
-      "t": "UNC-Chapel Hill هي الأصعب: 26.3% في خريف 2025 — 10 من 38 — مقابل نسب أعلى بكثير في الجامعات الأقل انتقائية. هذه أرقام نظام UNC تنشرها الولاية، وليست أرقام المدرسة نفسها."
+      "t": "UNC-Chapel Hill هي الأصعب: 23.3% في خريف 2026 — 10 من 43 — أي أقل قليلًا من 32.7% في NC State. وجاءت نسب الجامعات الأربع الأخرى في نطاق 74–100%. هذه أرقام نظام UNC تنشرها الولاية، وليست أرقام المدرسة نفسها."
     },
     {
-      "text": "pooled admit rate — 382 of 697 across those five classes",
-      "of": "786b5c5f",
+      "text": "pooled admit rate — 387 of 707 across those five classes",
+      "of": "55d0bd80",
       "at": [
         "charlotte-christian:ncAdmissions.stats[1].label"
       ],
-      "t": "نسبة القبول المجمّعة — 382 من 697 في تلك الدفعات الخمس"
+      "t": "نسبة القبول المجمّعة — 387 من 707 في تلك الدفعات الخمس"
     },
     {
-      "text": "at UNC-Chapel Hill — 10 of 38 in Fall 2025, the lowest of the six that year",
-      "of": "72f91a2c",
+      "text": "at UNC-Chapel Hill — 10 of 43 in Fall 2026, the lowest of the six that year",
+      "of": "fdbf1c85",
       "at": [
         "charlotte-christian:ncAdmissions.stats[2].label"
       ],
-      "t": "في UNC-Chapel Hill — 10 من 38 في خريف 2025، الأدنى بين الست في تلك السنة"
+      "t": "في UNC-Chapel Hill — 10 من 43 في خريف 2026، الأدنى بين الست في تلك السنة"
     },
     {
-      "text": "drew the most applications in Fall 2025 (38)",
-      "of": "ba101061",
+      "text": "drew the most applications in Fall 2026 (52)",
+      "of": "f855f252",
       "at": [
         "charlotte-christian:ncAdmissions.stats[3].label"
       ],
-      "t": "تلقّت أكبر عدد من الطلبات في خريف 2025 (38)"
+      "t": "تلقّت أكبر عدد من الطلبات في خريف 2026 (52)"
+    },
+    {
+      "text": "Flagship · Chapel Hill · the lowest of the six in Fall 2026",
+      "of": "87a52b3a",
+      "at": [
+        "charlotte-christian:ncAdmissions.universities[0].note",
+        "cannon:ncAdmissions.universities[0].note",
+        "covenant-day:ncAdmissions.universities[0].note",
+        "carmel-christian:ncAdmissions.universities[0].note",
+        "hickory-grove-christian:ncAdmissions.universities[0].note"
+      ],
+      "t": "الجامعة الأمّ · Chapel Hill · الأدنى بين الست في خريف 2026"
+    },
+    {
+      "text": "Flagship STEM · Raleigh",
+      "of": "30c46415",
+      "at": [
+        "charlotte-christian:ncAdmissions.universities[1].note",
+        "cannon:ncAdmissions.universities[1].note",
+        "covenant-day:ncAdmissions.universities[1].note",
+        "carmel-christian:ncAdmissions.universities[1].note",
+        "hickory-grove-christian:ncAdmissions.universities[1].note"
+      ],
+      "t": "جامعة STEM الأمّ · Raleigh"
+    },
+    {
+      "text": "Greenville · eastern NC · the highest of the six in Fall 2026, tied with UNC Greensboro",
+      "of": "d79d4644",
+      "at": [
+        "charlotte-christian:ncAdmissions.universities[3].note",
+        "charlotte-catholic:ncAdmissions.universities[3].note",
+        "cannon:ncAdmissions.universities[3].note",
+        "gaston-day:ncAdmissions.universities[3].note"
+      ],
+      "t": "Greenville · شرق كارولاينا الشمالية · الأعلى بين الست في خريف 2026، بالتساوي مع UNC Greensboro"
     },
     {
       "text": "Students in AP classes are required to sit the exam, and 94% of 2026’s 435 exams scored 3 or higher — a rate earned on a mandated rather than self-selected pool.",
@@ -4484,53 +4479,44 @@
       "t": "عدد AP، مستندان من المدرسة (plan consistency CC-5، 2026-11-20): تضمّ قائمة AP في دليل المنهج 20 سطرًا (21 مع فصل Calculus AB/BC، بما فيها AP Music Theory دون وصف)، ويصف الدليل على حدة AP Spanish Literature؛ ويُدرج ملفّ 2026–27 20 حصّة AP إضافةً إلى Calculus III. وتستخدم صفحة Compare رقم الدليل 21؛ ويستخدم السؤال 22."
     },
     {
-      "text": "Across the six top-ranked NC public universities, Charlotte Catholic High School’s applicants were admitted at a pooled 56.0% over the last five entering classes — 1,175 acceptances from 2,100 applications.",
-      "of": "bd1d168f",
+      "text": "Across the six top-ranked NC public universities, Charlotte Catholic High School’s applicants were admitted at a pooled 56.0% over the last five entering classes — 1,175 acceptances from 2,098 applications.",
+      "of": "6506823d",
       "at": [
         "charlotte-catholic:ncAdmissions.headline"
       ],
-      "t": "في أفضل ست جامعات حكومية في NC، جرى قبول المتقدمين من Charlotte Catholic High School بنسبة مجمّعة قدرها 56.0% على مدى الدفعات الخمس الأخيرة — 1,175 قبولاً من 2,100 طلب."
+      "t": "في أفضل ست جامعات حكومية في NC، جرى قبول المتقدمين من Charlotte Catholic High School بنسبة مجمّعة قدرها 56.0% على مدى الدفعات الخمس الأخيرة — 1,175 قبولاً من 2,098 طلب."
     },
     {
-      "text": "UNC-Chapel Hill is the hard one: 23.3% in Fall 2025 — 24 of 103 — a little below NC State’s 27.7%. The other four ran 68–98%. These are UNC-system figures published by the state, not the school’s own.",
-      "of": "64c15eb0",
+      "text": "NC State University is the hard one: 30.2% in Fall 2026 — 42 of 139 — a little below UNC-Chapel Hill’s 35.6%. The other four ran 75–100%. These are UNC-system figures published by the state, not the school’s own.",
+      "of": "e194d6bf",
       "at": [
         "charlotte-catholic:ncAdmissions.subhead"
       ],
-      "t": "UNC-Chapel Hill هي الأصعب: 23.3% في خريف 2025 — 24 من 103 — أي أقل قليلًا من 27.7% في NC State. وجاءت نسب الجامعات الأربع الأخرى في نطاق 68–98%. هذه أرقام نظام UNC تنشرها الولاية، وليست أرقام المدرسة نفسها."
+      "t": "NC State University هي الأصعب: 30.2% في خريف 2026 — 42 من 139 — أي أقل قليلًا من 35.6% في UNC-Chapel Hill. وجاءت نسب الجامعات الأربع الأخرى في نطاق 75–100%. هذه أرقام نظام UNC تنشرها الولاية، وليست أرقام المدرسة نفسها."
     },
     {
-      "text": "pooled admit rate — 1,175 of 2,100 across those five classes",
-      "of": "933748c1",
+      "text": "pooled admit rate — 1,175 of 2,098 across those five classes",
+      "of": "5fd48ecb",
       "at": [
         "charlotte-catholic:ncAdmissions.stats[1].label"
       ],
-      "t": "نسبة القبول المجمّعة — 1,175 من 2,100 في تلك الدفعات الخمس"
+      "t": "نسبة القبول المجمّعة — 1,175 من 2,098 في تلك الدفعات الخمس"
     },
     {
-      "text": "at UNC-Chapel Hill — 24 of 103 in Fall 2025, the lowest of the six that year",
-      "of": "42a46f76",
+      "text": "at NC State University — 42 of 139 in Fall 2026, the lowest of the six that year",
+      "of": "6cb92ef9",
       "at": [
         "charlotte-catholic:ncAdmissions.stats[2].label"
       ],
-      "t": "في UNC-Chapel Hill — 24 من 103 في خريف 2025، الأدنى بين الست في تلك السنة"
+      "t": "في NC State University — 42 من 139 في خريف 2026، الأدنى بين الست في تلك السنة"
     },
     {
-      "text": "drew the most applications in Fall 2025 (141)",
-      "of": "a78a3c92",
+      "text": "drew the most applications in Fall 2026 (139)",
+      "of": "30ca224e",
       "at": [
         "charlotte-catholic:ncAdmissions.stats[3].label"
       ],
-      "t": "تلقّت أكبر عدد من الطلبات في خريف 2025 (141)"
-    },
-    {
-      "text": "Greenville · eastern NC · the highest of the six in Fall 2025",
-      "of": "f281b5f3",
-      "at": [
-        "charlotte-catholic:ncAdmissions.universities[3].note",
-        "charlotte-country-day:ncAdmissions.universities[3].note"
-      ],
-      "t": "Greenville · شرق كارولاينا الشمالية · الأعلى بين الست في خريف 2025"
+      "t": "تلقّت أكبر عدد من الطلبات في خريف 2026 (139)"
     },
     {
       "text": "A weighted-only transcript, no class rank, and an AP program where the exam is not optional.",
@@ -6161,36 +6147,52 @@
       "t": "أي الرياضات تقيم يومَي توقيع منفصلين في الخريف والربيع، وأين تُنشَر تلك النتائج؟"
     },
     {
-      "text": "Across the six top-ranked NC public universities, Charlotte Country Day School’s applicants were admitted at a pooled 46.7% over the last five entering classes — 328 acceptances from 702 applications.",
-      "of": "ddd3a8b3",
+      "text": "Across the six top-ranked NC public universities, Charlotte Country Day School’s applicants were admitted at a pooled 46.8% over the last five entering classes — 344 acceptances from 735 applications.",
+      "of": "0c386436",
       "at": [
         "charlotte-country-day:ncAdmissions.headline"
       ],
-      "t": "في أفضل ست جامعات حكومية في NC، جرى قبول المتقدمين من Charlotte Country Day School بنسبة مجمّعة قدرها 46.7% على مدى الدفعات الخمس الأخيرة — 328 قبولاً من 702 طلب."
+      "t": "في أفضل ست جامعات حكومية في NC، جرى قبول المتقدمين من Charlotte Country Day School بنسبة مجمّعة قدرها 46.8% على مدى الدفعات الخمس الأخيرة — 344 قبولاً من 735 طلب."
     },
     {
-      "text": "NC State University is the hard one: 22.9% in Fall 2025 — 11 of 48 — a little below UNC-Chapel Hill’s 29.0%. The other four ran 59–100%. These are UNC-system figures published by the state, not the school’s own.",
-      "of": "cb342baa",
+      "text": "NC State University is the hard one: 27.8% in Fall 2026 — 10 of 36 — against higher rates at the other five universities. These are UNC-system figures published by the state, not the school’s own.",
+      "of": "782d64da",
       "at": [
         "charlotte-country-day:ncAdmissions.subhead"
       ],
-      "t": "NC State University هي الأصعب: 22.9% في خريف 2025 — 11 من 48 — أي أقل قليلًا من 29.0% في UNC-Chapel Hill. وجاءت نسب الجامعات الأربع الأخرى في نطاق 59–100%. هذه أرقام نظام UNC تنشرها الولاية، وليست أرقام المدرسة نفسها."
+      "t": "NC State University هي الأصعب: 27.8% في خريف 2026 — 10 من 36 — مقابل نسب أعلى في الجامعات الخمس الأخرى. هذه أرقام نظام UNC تنشرها الولاية، وليست أرقام المدرسة نفسها."
     },
     {
-      "text": "pooled admit rate — 328 of 702 across those five classes",
-      "of": "f0709b02",
+      "text": "pooled admit rate — 344 of 735 across those five classes",
+      "of": "371df3e6",
       "at": [
         "charlotte-country-day:ncAdmissions.stats[1].label"
       ],
-      "t": "نسبة القبول المجمّعة — 328 من 702 في تلك الدفعات الخمس"
+      "t": "نسبة القبول المجمّعة — 344 من 735 في تلك الدفعات الخمس"
     },
     {
-      "text": "at NC State University — 11 of 48 in Fall 2025, the lowest of the six that year",
-      "of": "c029c143",
+      "text": "at NC State University — 10 of 36 in Fall 2026, the lowest of the six that year",
+      "of": "f1cd9556",
       "at": [
         "charlotte-country-day:ncAdmissions.stats[2].label"
       ],
-      "t": "في NC State University — 11 من 48 في خريف 2025، الأدنى بين الست في تلك السنة"
+      "t": "في NC State University — 10 من 36 في خريف 2026، الأدنى بين الست في تلك السنة"
+    },
+    {
+      "text": "drew the most applications in Fall 2026 (66)",
+      "of": "e0f6f9b7",
+      "at": [
+        "charlotte-country-day:ncAdmissions.stats[3].label"
+      ],
+      "t": "تلقّت أكبر عدد من الطلبات في خريف 2026 (66)"
+    },
+    {
+      "text": "Greenville · eastern NC · the highest of the six in Fall 2026, tied with UNC Charlotte and UNC Greensboro",
+      "of": "47f0387b",
+      "at": [
+        "charlotte-country-day:ncAdmissions.universities[3].note"
+      ],
+      "t": "Greenville · شرق كارولاينا الشمالية · الأعلى بين الست في خريف 2026، بالتساوي مع UNC Charlotte وUNC Greensboro"
     },
     {
       "text": "589 AP exams in 2026 at 96% scoring 3+ and 87% at 4 or 5 — an average score of 4.2 — and the school publishes those results discipline by discipline.",
@@ -6779,12 +6781,12 @@
       "t": "لا يُنشَر عدد زيارات الحرم التي يقوم بها طاقم الإرشاد في أي مكان، ولا تُوصَف أداة أو قاعدة بيانات بحث عن منح مُسمّاة."
     },
     {
-      "text": "The Class of 2026 — 141 seniors — enrolled at 70 institutions across 24 states, DC and Canada. UNC–Chapel Hill alone admitted 32 of them, up from 23 by the school’s count (the state’s Fall 2025 data shows 20).",
-      "of": "a18230cf",
+      "text": "The Class of 2026 — 141 seniors — enrolled at 70 institutions across 24 states, DC and Canada. UNC–Chapel Hill alone admitted 32 of them, up from 23 by the school’s count. The state’s Fall 2026 data shows 31.",
+      "of": "6ca468c9",
       "at": [
         "charlotte-country-day:outcomes.headline"
       ],
-      "t": "دفعة 2026 — 141 طالب سنة أخيرة — التحقت بـ 70 مؤسّسة عبر 24 ولاية وواشنطن العاصمة وكندا. وقبلت UNC–Chapel Hill وحدها 32 منهم، ارتفاعًا من 23 بحسب إحصاء المدرسة (تُظهر بيانات الولاية لخريف 2025 العدد 20)."
+      "t": "دفعة 2026 — 141 طالب سنة أخيرة — التحقت بـ 70 مؤسّسة عبر 24 ولاية وواشنطن العاصمة وكندا. وقبلت UNC–Chapel Hill وحدها 32 منهم، ارتفاعًا من 23 بحسب إحصاء المدرسة. وتُظهر بيانات الولاية لخريف 2026 العدد 31."
     },
     {
       "text": "The published list covers four years of acceptances at 363 colleges. Harvard, Caltech, Johns Hopkins and Northwestern were among those added in the final edition. Only the names in bold are places where a Class of 2026 student actually enrolled. The school’s own documents differ slightly: the profile says 24 states, the Class of 2026 page says 23, and the list bolds 69 colleges against the 70 both pages give.",
@@ -6835,12 +6837,12 @@
       "t": "32"
     },
     {
-      "text": "seniors admitted to UNC–Chapel Hill (up from 23 by the school’s count; the state’s Fall 2025 data shows 20)",
-      "of": "0d9ce8b1",
+      "text": "seniors admitted to UNC–Chapel Hill (up from 23 by the school’s count; the state’s Fall 2026 data shows 31)",
+      "of": "9104d838",
       "at": [
         "charlotte-country-day:outcomes.stats[2].label"
       ],
-      "t": "طالب سنة أخيرة قُبلوا في UNC–Chapel Hill (ارتفاعًا من 23 بحسب إحصاء المدرسة؛ وتُظهر بيانات الولاية لخريف 2025 العدد 20)"
+      "t": "طالب سنة أخيرة قُبلوا في UNC–Chapel Hill (ارتفاعًا من 23 بحسب إحصاء المدرسة؛ وتُظهر بيانات الولاية لخريف 2026 العدد 31)"
     },
     {
       "text": "$14.7M",
@@ -7035,12 +7037,12 @@
       "t": "**الإشارة إلى النزاهة** — Honor Code يتعهّد به الطلاب كل سنة، وHonor Council يديره الطلاب، وعضوية في ACCIS وNACAC وSACAC. وعلامات قوّة المعلّمين تهمّ هنا أيضًا. فيضمّ **83 من الموظّفين التدريسيين والإداريين** في Upper School **قرّاء اختبار AP** ومصحّحي National Board وزملاء Klingenstein. ويحمل 82% شهادات عليا، ويشارك 100% في تدريب المعلّمين كل سنة."
     },
     {
-      "text": "**A dominant UNC–Chapel Hill pipeline** — UNC–Chapel Hill admitted 32 Class of 2026 seniors. That is up from 23 by the school’s count; the state’s Fall 2025 data shows 20. The school also counts 34 Morehead-Cain recipients all-time. Add a lasting Jefferson Scholar link to UVA and a decade of service-academy appointments.",
-      "of": "b2594521",
+      "text": "**A dominant UNC–Chapel Hill pipeline** — UNC–Chapel Hill admitted 32 Class of 2026 seniors, up from 23 by the school’s count. The state’s Fall 2026 data shows 31. The school also counts 34 Morehead-Cain recipients all-time. Add a lasting Jefferson Scholar link to UVA and a decade of service-academy appointments.",
+      "of": "dd768f20",
       "at": [
         "charlotte-country-day:edge.levers[1].items[2]"
       ],
-      "t": "**خطّ مهيمن نحو UNC–Chapel Hill** — قبلت UNC–Chapel Hill 32 طالب سنة أخيرة من دفعة 2026. وهذا ارتفاع من 23 بحسب إحصاء المدرسة؛ وتُظهر بيانات الولاية لخريف 2025 العدد 20. وتعدّ المدرسة أيضًا 34 حاصلًا على Morehead-Cain على مرّ السنين. أضِف صلة Jefferson Scholar دائمة بـ UVA وعقدًا من تعيينات أكاديميات الخدمة."
+      "t": "**خطّ مهيمن نحو UNC–Chapel Hill** — قبلت UNC–Chapel Hill 32 طالب سنة أخيرة من دفعة 2026، ارتفاعًا من 23 بحسب إحصاء المدرسة. وتُظهر بيانات الولاية لخريف 2026 العدد 31. وتعدّ المدرسة أيضًا 34 حاصلًا على Morehead-Cain على مرّ السنين. أضِف صلة Jefferson Scholar دائمة بـ UVA وعقدًا من تعيينات أكاديميات الخدمة."
     },
     {
       "text": "**A substantial HBCU pipeline** — North Carolina A&T, Howard, Hampton and Clark Atlanta all enrolled Class of 2026 students. The list holds 20 HBCUs (historically Black colleges and universities), with Claflin new. Recent awards include a February One Scholarship and a Ron Brown Scholar.",
@@ -7397,52 +7399,44 @@
       "t": "تعطي صفحاتكم أرقامًا مختلفة قليلًا: 23 أو 24 ولاية لدفعة 2026، و$14.7 أو $14.8 مليون في المنح، وأربعة أو خمسة مرشدين بدوام كامل، و100+ أو 175+ ربّ عمل في برنامج Externship. فأيّها الحالي؟"
     },
     {
-      "text": "Across the six top-ranked NC public universities, Cannon School’s applicants were admitted at a pooled 60.8% over the last five entering classes — 479 acceptances from 788 applications.",
-      "of": "d5b76392",
+      "text": "Across the six top-ranked NC public universities, Cannon School’s applicants were admitted at a pooled 61.8% over the last five entering classes — 497 acceptances from 804 applications.",
+      "of": "f7dd0584",
       "at": [
         "cannon:ncAdmissions.headline"
       ],
-      "t": "في أفضل ست جامعات حكومية في NC، جرى قبول المتقدمين من Cannon School بنسبة مجمّعة قدرها 60.8% على مدى الدفعات الخمس الأخيرة — 479 قبولاً من 788 طلب."
+      "t": "في أفضل ست جامعات حكومية في NC، جرى قبول المتقدمين من Cannon School بنسبة مجمّعة قدرها 61.8% على مدى الدفعات الخمس الأخيرة — 497 قبولاً من 804 طلب."
     },
     {
-      "text": "UNC-Chapel Hill is the hard one: 31.7% in Fall 2025 — 20 of 63 — against far higher rates at the less-selective universities. These are UNC-system figures published by the state, not the school’s own.",
-      "of": "829ec004",
+      "text": "UNC-Chapel Hill is the hard one: 30.0% in Fall 2026 — 15 of 50 — against far higher rates at the less-selective universities. These are UNC-system figures published by the state, not the school’s own.",
+      "of": "8d2f45df",
       "at": [
         "cannon:ncAdmissions.subhead"
       ],
-      "t": "UNC-Chapel Hill هي الأصعب: 31.7% في خريف 2025 — 20 من 63 — مقابل نسب أعلى بكثير في الجامعات الأقل انتقائية. هذه أرقام نظام UNC تنشرها الولاية، وليست أرقام المدرسة نفسها."
+      "t": "UNC-Chapel Hill هي الأصعب: 30.0% في خريف 2026 — 15 من 50 — مقابل نسب أعلى بكثير في الجامعات الأقل انتقائية. هذه أرقام نظام UNC تنشرها الولاية، وليست أرقام المدرسة نفسها."
     },
     {
-      "text": "pooled admit rate — 479 of 788 across those five classes",
-      "of": "2127adad",
+      "text": "pooled admit rate — 497 of 804 across those five classes",
+      "of": "7caf5f2c",
       "at": [
         "cannon:ncAdmissions.stats[1].label"
       ],
-      "t": "نسبة القبول المجمّعة — 479 من 788 في تلك الدفعات الخمس"
+      "t": "نسبة القبول المجمّعة — 497 من 804 في تلك الدفعات الخمس"
     },
     {
-      "text": "at UNC-Chapel Hill — 20 of 63 in Fall 2025, the lowest of the six that year",
-      "of": "b40911ff",
+      "text": "at UNC-Chapel Hill — 15 of 50 in Fall 2026, the lowest of the six that year",
+      "of": "ec7470d6",
       "at": [
         "cannon:ncAdmissions.stats[2].label"
       ],
-      "t": "في UNC-Chapel Hill — 20 من 63 في خريف 2025، الأدنى بين الست في تلك السنة"
+      "t": "في UNC-Chapel Hill — 15 من 50 في خريف 2026، الأدنى بين الست في تلك السنة"
     },
     {
-      "text": "drew the most applications in Fall 2025 (63)",
-      "of": "ba092b19",
+      "text": "drew the most applications in Fall 2026 (50)",
+      "of": "145a9b94",
       "at": [
         "cannon:ncAdmissions.stats[3].label"
       ],
-      "t": "تلقّت أكبر عدد من الطلبات في خريف 2025 (63)"
-    },
-    {
-      "text": "Hometown campus · the highest of the six in Fall 2025, tied with East Carolina University and UNC Greensboro",
-      "of": "c0bba457",
-      "at": [
-        "cannon:ncAdmissions.universities[2].note"
-      ],
-      "t": "الحرم المحلي · الأعلى بين الست في خريف 2025، بالتساوي مع East Carolina University وUNC Greensboro"
+      "t": "تلقّت أكبر عدد من الطلبات في خريف 2026 (50)"
     },
     {
       "text": "Cannon publishes something almost no peer does — a maximum AP/AT load by grade. The profile gives the Class of 2027 none in 9th grade and one in 10th, while the 2026–27 catalog allows sophomores two.",
@@ -8521,52 +8515,44 @@
       "t": "يمنح الملفّ دفعة 2027 حصّة AP/AT واحدة في الصف 10، ويسمح كتالوج 2026–27 بحصّتين. فأي الحدّين ينطبق على طلاب الصف العاشر اليوم؟"
     },
     {
-      "text": "Across the six top-ranked NC public universities, Covenant Day School’s applicants were admitted at a pooled 60.2% over the last five entering classes — 300 acceptances from 498 applications.",
-      "of": "7a71f402",
+      "text": "Across the six top-ranked NC public universities, Covenant Day School’s applicants were admitted at a pooled 59.9% over the last five entering classes — 329 acceptances from 549 applications.",
+      "of": "9b8734d5",
       "at": [
         "covenant-day:ncAdmissions.headline"
       ],
-      "t": "في أفضل ست جامعات حكومية في NC، جرى قبول المتقدمين من Covenant Day School بنسبة مجمّعة قدرها 60.2% على مدى الدفعات الخمس الأخيرة — 300 قبولاً من 498 طلب."
+      "t": "في أفضل ست جامعات حكومية في NC، جرى قبول المتقدمين من Covenant Day School بنسبة مجمّعة قدرها 59.9% على مدى الدفعات الخمس الأخيرة — 329 قبولاً من 549 طلب."
     },
     {
-      "text": "UNC-Chapel Hill is the hard one: 27.3% in Fall 2025 — 9 of 33 — against far higher rates at the less-selective universities. These are UNC-system figures published by the state, not the school’s own.",
-      "of": "227b1381",
+      "text": "UNC-Chapel Hill is the hard one: 29.0% in Fall 2026 — 9 of 31 — against far higher rates at the less-selective universities. These are UNC-system figures published by the state, not the school’s own.",
+      "of": "67a8ed55",
       "at": [
         "covenant-day:ncAdmissions.subhead"
       ],
-      "t": "UNC-Chapel Hill هي الأصعب: 27.3% في خريف 2025 — 9 من 33 — مقابل نسب أعلى بكثير في الجامعات الأقل انتقائية. هذه أرقام نظام UNC تنشرها الولاية، وليست أرقام المدرسة نفسها."
+      "t": "UNC-Chapel Hill هي الأصعب: 29.0% في خريف 2026 — 9 من 31 — مقابل نسب أعلى بكثير في الجامعات الأقل انتقائية. هذه أرقام نظام UNC تنشرها الولاية، وليست أرقام المدرسة نفسها."
     },
     {
-      "text": "pooled admit rate — 300 of 498 across those five classes",
-      "of": "cf23806a",
+      "text": "pooled admit rate — 329 of 549 across those five classes",
+      "of": "0fe88398",
       "at": [
         "covenant-day:ncAdmissions.stats[1].label"
       ],
-      "t": "نسبة القبول المجمّعة — 300 من 498 في تلك الدفعات الخمس"
+      "t": "نسبة القبول المجمّعة — 329 من 549 في تلك الدفعات الخمس"
     },
     {
-      "text": "at UNC-Chapel Hill — 9 of 33 in Fall 2025, the lowest of the six that year",
-      "of": "28e4f1ad",
+      "text": "at UNC-Chapel Hill — 9 of 31 in Fall 2026, the lowest of the six that year",
+      "of": "e48df52c",
       "at": [
         "covenant-day:ncAdmissions.stats[2].label"
       ],
-      "t": "في UNC-Chapel Hill — 9 من 33 في خريف 2025، الأدنى بين الست في تلك السنة"
+      "t": "في UNC-Chapel Hill — 9 من 31 في خريف 2026، الأدنى بين الست في تلك السنة"
     },
     {
-      "text": "drew the most applications in Fall 2025 (42)",
-      "of": "08d287a2",
+      "text": "drew the most applications in Fall 2026 (36)",
+      "of": "3b3b1274",
       "at": [
         "covenant-day:ncAdmissions.stats[3].label"
       ],
-      "t": "تلقّت أكبر عدد من الطلبات في خريف 2025 (42)"
-    },
-    {
-      "text": "Hometown campus · the highest of the six in Fall 2025",
-      "of": "0374c718",
-      "at": [
-        "covenant-day:ncAdmissions.universities[2].note"
-      ],
-      "t": "الحرم المحلي · الأعلى بين الست في خريف 2025"
+      "t": "تلقّت أكبر عدد من الطلبات في خريف 2026 (36)"
     },
     {
       "text": "96% of AP exam scores were a 3 or higher in 2026 — the top of a five-year climb from 84% — and every AP student must sit the exam.",
@@ -9741,45 +9727,52 @@
       "t": "كيف يتفاعل شرط NC Opportunity Scholarship مع الجدول الزمني للمساعدة لأسرة تتقدّم أيضًا في أماكن أخرى؟"
     },
     {
-      "text": "Across the six top-ranked NC public universities, Davidson Day School’s applicants were admitted at a pooled 58.8% over the last five entering classes — 173 acceptances from 294 applications.",
-      "of": "08d51ef3",
+      "text": "Across the six top-ranked NC public universities, Davidson Day School’s applicants were admitted at a pooled 59.2% over the last five entering classes — 171 acceptances from 289 applications.",
+      "of": "678b53fe",
       "at": [
         "davidson-day:ncAdmissions.headline"
       ],
-      "t": "في أفضل ست جامعات حكومية في NC، جرى قبول المتقدمين من Davidson Day School بنسبة مجمّعة قدرها 58.8% على مدى الدفعات الخمس الأخيرة — 173 قبولاً من 294 طلب."
+      "t": "في أفضل ست جامعات حكومية في NC، جرى قبول المتقدمين من Davidson Day School بنسبة مجمّعة قدرها 59.2% على مدى الدفعات الخمس الأخيرة — 171 قبولاً من 289 طلب."
     },
     {
-      "text": "UNC-Chapel Hill is the hard one: 40.0% in Fall 2025 — 10 of 25 — just below NC State’s 42.9%. The other four ran 78–100%. These are UNC-system figures published by the state, not the school’s own.",
-      "of": "73dfa0a7",
+      "text": "NC State University is the hard one: 50.0% in Fall 2026 — 9 of 18 — against higher rates at the other five universities. These are UNC-system figures published by the state, not the school’s own.",
+      "of": "b2c51360",
       "at": [
         "davidson-day:ncAdmissions.subhead"
       ],
-      "t": "UNC-Chapel Hill هي الأصعب: 40.0% في خريف 2025 — 10 من 25 — أي أقل بقليل من 42.9% في NC State. وجاءت نسب الجامعات الأربع الأخرى في نطاق 78–100%. هذه أرقام نظام UNC تنشرها الولاية، وليست أرقام المدرسة نفسها."
+      "t": "NC State University هي الأصعب: 50.0% في خريف 2026 — 9 من 18 — مقابل نسب أعلى في الجامعات الخمس الأخرى. هذه أرقام نظام UNC تنشرها الولاية، وليست أرقام المدرسة نفسها."
     },
     {
-      "text": "pooled admit rate — 173 of 294 across those five classes",
-      "of": "da44fa80",
+      "text": "pooled admit rate — 171 of 289 across those five classes",
+      "of": "f8a331a4",
       "at": [
         "davidson-day:ncAdmissions.stats[1].label"
       ],
-      "t": "نسبة القبول المجمّعة — 173 من 294 في تلك الدفعات الخمس"
+      "t": "نسبة القبول المجمّعة — 171 من 289 في تلك الدفعات الخمس"
     },
     {
-      "text": "at UNC-Chapel Hill — 10 of 25 in Fall 2025, the lowest of the six that year",
-      "of": "4a326382",
+      "text": "at NC State University — 9 of 18 in Fall 2026, the lowest of the six that year",
+      "of": "4fe27fb0",
       "at": [
         "davidson-day:ncAdmissions.stats[2].label"
       ],
-      "t": "في UNC-Chapel Hill — 10 من 25 في خريف 2025، الأدنى بين الست في تلك السنة"
+      "t": "في NC State University — 9 من 18 في خريف 2026، الأدنى بين الست في تلك السنة"
     },
     {
-      "text": "drew the most applications in Fall 2025 (25)",
-      "of": "0a7352bf",
+      "text": "drew the most applications in Fall 2026 (19)",
+      "of": "c4f935bd",
       "at": [
-        "davidson-day:ncAdmissions.stats[3].label",
-        "hickory-grove-christian:ncAdmissions.stats[3].label"
+        "davidson-day:ncAdmissions.stats[3].label"
       ],
-      "t": "تلقّت أكبر عدد من الطلبات في خريف 2025 (25)"
+      "t": "تلقّت أكبر عدد من الطلبات في خريف 2026 (19)"
+    },
+    {
+      "text": "Piedmont Triad · the highest of the six in Fall 2026, tied with East Carolina University",
+      "of": "4b0088f7",
+      "at": [
+        "davidson-day:ncAdmissions.universities[5].note"
+      ],
+      "t": "Piedmont Triad · الأعلى بين الست في خريف 2026، بالتساوي مع East Carolina University"
     },
     {
       "text": "Davidson Day publishes how its grades work in full: the scale, the weighting, and an unusually clear list of what the GPA leaves out. But it publishes no AP exam results and no National Merit record at all.",
@@ -10966,44 +10959,44 @@
       "t": "يؤرّخ ملفّكم تنقيب بليز بعام 2009، وتؤرّخ صفحة أبحاثكم AFAR بعام 2006. ففي أيّ سنة كان أول موسم لـ Davidson Day؟"
     },
     {
-      "text": "Across the six top-ranked NC public universities, Carmel Christian School’s applicants were admitted at a pooled 59.2% over the last five entering classes — 346 acceptances from 584 applications.",
-      "of": "555db8cd",
+      "text": "Across the six top-ranked NC public universities, Carmel Christian School’s applicants were admitted at a pooled 58.3% over the last five entering classes — 402 acceptances from 689 applications.",
+      "of": "faf050c4",
       "at": [
         "carmel-christian:ncAdmissions.headline"
       ],
-      "t": "في أفضل ست جامعات حكومية في NC، جرى قبول المتقدمين من Carmel Christian School بنسبة مجمّعة قدرها 59.2% على مدى الدفعات الخمس الأخيرة — 346 قبولاً من 584 طلب."
+      "t": "في أفضل ست جامعات حكومية في NC، جرى قبول المتقدمين من Carmel Christian School بنسبة مجمّعة قدرها 58.3% على مدى الدفعات الخمس الأخيرة — 402 قبولاً من 689 طلب."
     },
     {
-      "text": "UNC-Chapel Hill is the hard one: 25.0% in Fall 2025 — 4 of 16 — a little below NC State’s 30.8%. The other four ran 57–100%. These are UNC-system figures published by the state, not the school’s own.",
-      "of": "57d5ef5f",
+      "text": "UNC-Chapel Hill is the hard one: 23.3% in Fall 2026 — 7 of 30 — against far higher rates at the less-selective universities. These are UNC-system figures published by the state, not the school’s own.",
+      "of": "9485dabb",
       "at": [
         "carmel-christian:ncAdmissions.subhead"
       ],
-      "t": "UNC-Chapel Hill هي الأصعب: 25.0% في خريف 2025 — 4 من 16 — أي أقل قليلًا من 30.8% في NC State. وجاءت نسب الجامعات الأربع الأخرى في نطاق 57–100%. هذه أرقام نظام UNC تنشرها الولاية، وليست أرقام المدرسة نفسها."
+      "t": "UNC-Chapel Hill هي الأصعب: 23.3% في خريف 2026 — 7 من 30 — مقابل نسب أعلى بكثير في الجامعات الأقل انتقائية. هذه أرقام نظام UNC تنشرها الولاية، وليست أرقام المدرسة نفسها."
     },
     {
-      "text": "pooled admit rate — 346 of 584 across those five classes",
-      "of": "be1aa1d2",
+      "text": "pooled admit rate — 402 of 689 across those five classes",
+      "of": "b17049cb",
       "at": [
         "carmel-christian:ncAdmissions.stats[1].label"
       ],
-      "t": "نسبة القبول المجمّعة — 346 من 584 في تلك الدفعات الخمس"
+      "t": "نسبة القبول المجمّعة — 402 من 689 في تلك الدفعات الخمس"
     },
     {
-      "text": "at UNC-Chapel Hill — 4 of 16 in Fall 2025, the lowest of the six that year",
-      "of": "918651e7",
+      "text": "at UNC-Chapel Hill — 7 of 30 in Fall 2026, the lowest of the six that year",
+      "of": "20025cb9",
       "at": [
         "carmel-christian:ncAdmissions.stats[2].label"
       ],
-      "t": "في UNC-Chapel Hill — 4 من 16 في خريف 2025، الأدنى بين الست في تلك السنة"
+      "t": "في UNC-Chapel Hill — 7 من 30 في خريف 2026، الأدنى بين الست في تلك السنة"
     },
     {
-      "text": "drew the most applications in Fall 2025 (31)",
-      "of": "be25dcfc",
+      "text": "drew the most applications in Fall 2026 (44)",
+      "of": "ffb94eeb",
       "at": [
         "carmel-christian:ncAdmissions.stats[3].label"
       ],
-      "t": "تلقّت أكبر عدد من الطلبات في خريف 2025 (31)"
+      "t": "تلقّت أكبر عدد من الطلبات في خريف 2026 (44)"
     },
     {
       "text": "73% of seniors scored a 3 or higher on at least one AP exam, and 80% took at least one. That is enough for the College Board’s Platinum AP School Honor Roll, its top tier.",
@@ -12128,44 +12121,44 @@
       "t": "كم عدد ممثّلي الجامعات الذين يزورون تقريباً كل عام، وكيف تندرج College Admissions Panel ضمن تقويم الطلبات؟"
     },
     {
-      "text": "Across the six top-ranked NC public universities, Hickory Grove Christian School’s applicants were admitted at a pooled 74.9% over the last five entering classes — 256 acceptances from 342 applications.",
-      "of": "031cb01f",
+      "text": "Across the six top-ranked NC public universities, Hickory Grove Christian School’s applicants were admitted at a pooled 72.2% over the last five entering classes — 267 acceptances from 370 applications.",
+      "of": "5df8cdf5",
       "at": [
         "hickory-grove-christian:ncAdmissions.headline"
       ],
-      "t": "في أفضل ست جامعات حكومية في NC، جرى قبول المتقدمين من Hickory Grove Christian School بنسبة مجمّعة قدرها 74.9% على مدى الدفعات الخمس الأخيرة — 256 قبولاً من 342 طلب."
+      "t": "في أفضل ست جامعات حكومية في NC، جرى قبول المتقدمين من Hickory Grove Christian School بنسبة مجمّعة قدرها 72.2% على مدى الدفعات الخمس الأخيرة — 267 قبولاً من 370 طلب."
     },
     {
-      "text": "UNC-Chapel Hill is the hard one: 20.0% in Fall 2025 — 2 of 10 — against far higher rates at the less-selective universities. These are UNC-system figures published by the state, not the school’s own.",
-      "of": "d2c2212b",
+      "text": "UNC-Chapel Hill is the hard one: 25.0% in Fall 2026 — 4 of 16 — against far higher rates at the less-selective universities. These are UNC-system figures published by the state, not the school’s own.",
+      "of": "9dcd5ba9",
       "at": [
         "hickory-grove-christian:ncAdmissions.subhead"
       ],
-      "t": "UNC-Chapel Hill هي الأصعب: 20.0% في خريف 2025 — 2 من 10 — مقابل نسب أعلى بكثير في الجامعات الأقل انتقائية. هذه أرقام نظام UNC تنشرها الولاية، وليست أرقام المدرسة نفسها."
+      "t": "UNC-Chapel Hill هي الأصعب: 25.0% في خريف 2026 — 4 من 16 — مقابل نسب أعلى بكثير في الجامعات الأقل انتقائية. هذه أرقام نظام UNC تنشرها الولاية، وليست أرقام المدرسة نفسها."
     },
     {
-      "text": "pooled admit rate — 256 of 342 across those five classes",
-      "of": "ca4ed73c",
+      "text": "pooled admit rate — 267 of 370 across those five classes",
+      "of": "c4ebe4a5",
       "at": [
         "hickory-grove-christian:ncAdmissions.stats[1].label"
       ],
-      "t": "نسبة القبول المجمّعة — 256 من 342 في تلك الدفعات الخمس"
+      "t": "نسبة القبول المجمّعة — 267 من 370 في تلك الدفعات الخمس"
     },
     {
-      "text": "at UNC-Chapel Hill — 2 of 10 in Fall 2025, the lowest of the six that year",
-      "of": "138cb23b",
+      "text": "at UNC-Chapel Hill — 4 of 16 in Fall 2026, the lowest of the six that year",
+      "of": "c01e8030",
       "at": [
         "hickory-grove-christian:ncAdmissions.stats[2].label"
       ],
-      "t": "في UNC-Chapel Hill — 2 من 10 في خريف 2025، الأدنى بين الست في تلك السنة"
+      "t": "في UNC-Chapel Hill — 4 من 16 في خريف 2026، الأدنى بين الست في تلك السنة"
     },
     {
-      "text": "Piedmont Triad · the highest of the six in Fall 2025, tied with East Carolina University",
-      "of": "ae55cd56",
+      "text": "drew the most applications in Fall 2026 (29)",
+      "of": "4d9528d4",
       "at": [
-        "hickory-grove-christian:ncAdmissions.universities[5].note"
+        "hickory-grove-christian:ncAdmissions.stats[3].label"
       ],
-      "t": "Piedmont Triad · الأعلى بين الست في خريف 2025، بالتساوي مع East Carolina University"
+      "t": "تلقّت أكبر عدد من الطلبات في خريف 2026 (29)"
     },
     {
       "text": "85 students sat 176 AP exams in May 2026 across a 17-course AP program with AP Capstone — and 14 of them earned a 5 on at least one exam.",
@@ -13080,44 +13073,44 @@
       "t": "هل لا يزال College Admissions Boot Camp قائمًا؟ وإن كان كذلك، فكيف يتموضع ضمن رزنامة تقديم الطلبات، وهل هو متاح لجميع المنتقلين إلى الصفين الحادي عشر والثاني عشر؟"
     },
     {
-      "text": "Across the six top-ranked NC public universities, Gaston Day School’s applicants were admitted at a pooled 57.9% over the last five entering classes — 140 acceptances from 242 applications.",
-      "of": "30322e8c",
+      "text": "Across the six top-ranked NC public universities, Gaston Day School’s applicants were admitted at a pooled 62.2% over the last five entering classes — 150 acceptances from 241 applications.",
+      "of": "accea45b",
       "at": [
         "gaston-day:ncAdmissions.headline"
       ],
-      "t": "في أفضل ست جامعات حكومية في NC، جرى قبول المتقدمين من Gaston Day School بنسبة مجمّعة قدرها 57.9% على مدى الدفعات الخمس الأخيرة — 140 قبولاً من 242 طلب."
+      "t": "في أفضل ست جامعات حكومية في NC، جرى قبول المتقدمين من Gaston Day School بنسبة مجمّعة قدرها 62.2% على مدى الدفعات الخمس الأخيرة — 150 قبولاً من 241 طلب."
     },
     {
-      "text": "UNC-Chapel Hill is the hard one: 27.3% in Fall 2025 — 3 of 11 — against far higher rates at the less-selective universities. These are UNC-system figures published by the state, not the school’s own.",
-      "of": "55fc96a3",
+      "text": "NC State University is the hard one: 54.5% in Fall 2026 — 6 of 11 — against higher rates at the other five universities. These are UNC-system figures published by the state, not the school’s own.",
+      "of": "6b5a125d",
       "at": [
         "gaston-day:ncAdmissions.subhead"
       ],
-      "t": "UNC-Chapel Hill هي الأصعب: 27.3% في خريف 2025 — 3 من 11 — مقابل نسب أعلى بكثير في الجامعات الأقل انتقائية. هذه أرقام نظام UNC تنشرها الولاية، وليست أرقام المدرسة نفسها."
+      "t": "NC State University هي الأصعب: 54.5% في خريف 2026 — 6 من 11 — مقابل نسب أعلى في الجامعات الخمس الأخرى. هذه أرقام نظام UNC تنشرها الولاية، وليست أرقام المدرسة نفسها."
     },
     {
-      "text": "pooled admit rate — 140 of 242 across those five classes",
-      "of": "688feeb5",
+      "text": "pooled admit rate — 150 of 241 across those five classes",
+      "of": "12fa60e3",
       "at": [
         "gaston-day:ncAdmissions.stats[1].label"
       ],
-      "t": "نسبة القبول المجمّعة — 140 من 242 في تلك الدفعات الخمس"
+      "t": "نسبة القبول المجمّعة — 150 من 241 في تلك الدفعات الخمس"
     },
     {
-      "text": "at UNC-Chapel Hill — 3 of 11 in Fall 2025, the lowest of the six that year",
-      "of": "9e8607b3",
+      "text": "at NC State University — 6 of 11 in Fall 2026, the lowest of the six that year",
+      "of": "aaca3f3e",
       "at": [
         "gaston-day:ncAdmissions.stats[2].label"
       ],
-      "t": "في UNC-Chapel Hill — 3 من 11 في خريف 2025، الأدنى بين الست في تلك السنة"
+      "t": "في NC State University — 6 من 11 في خريف 2026، الأدنى بين الست في تلك السنة"
     },
     {
-      "text": "drew the most applications in Fall 2025 (15)",
-      "of": "67c3defa",
+      "text": "drew the most applications in Fall 2026 (11)",
+      "of": "e50cefd5",
       "at": [
         "gaston-day:ncAdmissions.stats[3].label"
       ],
-      "t": "تلقّت أكبر عدد من الطلبات في خريف 2025 (15)"
+      "t": "تلقّت أكبر عدد من الطلبات في خريف 2026 (11)"
     },
     {
       "text": "Every AP student must sit the exam, and the share scoring 3+ has climbed five years running — 72% in 2021 to 95% in 2025.",

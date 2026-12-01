@@ -3,22 +3,23 @@
   "lang": "it",
   "strings": [
     {
-      "t": "Nelle sei università pubbliche più quotate della NC, i candidati di Providence Day School sono stati ammessi con un tasso complessivo del 51.1% nelle ultime cinque coorti di immatricolati — 499 ammissioni su 977 domande.",
-      "of": "6160090d",
+      "t": "Nelle sei università pubbliche più quotate della NC, i candidati di Providence Day School sono stati ammessi con un tasso complessivo del 52.1% nelle ultime cinque coorti di immatricolati — 538 ammissioni su 1,033 domande.",
+      "of": "b556ba2a",
       "at": [
         "providence-day:ncAdmissions.headline"
       ]
     },
     {
-      "t": "NC State University è quella difficile: 32.4% nell’autunno 2025 — 23 su 71 — a fronte di tassi molto più alti nelle università meno selettive. Sono dati del sistema UNC pubblicati dallo Stato, non quelli della scuola.",
-      "of": "cf61d66d",
+      "t": "NC State University è quella difficile: 32.1% nell’autunno 2026 — 18 su 56 — a fronte di tassi più alti nelle altre cinque università. Sono dati del sistema UNC pubblicati dallo Stato, non quelli della scuola.",
+      "of": "756155e7",
       "at": [
-        "providence-day:ncAdmissions.subhead"
+        "providence-day:ncAdmissions.subhead",
+        "charlotte-latin:ncAdmissions.subhead"
       ]
     },
     {
-      "t": "domande alle sei università, autunno 2021–2025",
-      "of": "bd6703ca",
+      "t": "domande alle sei università, autunno 2022–2026",
+      "of": "89af6b3c",
       "at": [
         "providence-day:ncAdmissions.stats[0].label",
         "charlotte-latin:ncAdmissions.stats[0].label",
@@ -34,22 +35,23 @@
       ]
     },
     {
-      "t": "tasso di ammissione complessivo — 499 su 977 in quelle cinque coorti",
-      "of": "679fe477",
+      "t": "tasso di ammissione complessivo — 538 su 1,033 in quelle cinque coorti",
+      "of": "42d99d51",
       "at": [
         "providence-day:ncAdmissions.stats[1].label"
       ]
     },
     {
-      "t": "a NC State University — 23 su 71 nell’autunno 2025, il tasso più basso delle sei quell’anno",
-      "of": "264c252e",
+      "t": "a NC State University — 18 su 56 nell’autunno 2026, il tasso più basso delle sei quell’anno",
+      "of": "c0905aa4",
       "at": [
-        "providence-day:ncAdmissions.stats[2].label"
+        "providence-day:ncAdmissions.stats[2].label",
+        "charlotte-latin:ncAdmissions.stats[2].label"
       ]
     },
     {
-      "t": "ha raccolto il maggior numero di domande nell’autunno 2025 (103)",
-      "of": "884365c8",
+      "t": "ha raccolto il maggior numero di domande nell’autunno 2026 (87)",
+      "of": "6c65f144",
       "at": [
         "providence-day:ncAdmissions.stats[3].label"
       ]
@@ -59,15 +61,23 @@
       "of": "e4fbefd6",
       "at": [
         "providence-day:ncAdmissions.universities[0].note",
-        "charlotte-country-day:ncAdmissions.universities[0].note"
+        "charlotte-latin:ncAdmissions.universities[0].note",
+        "charlotte-catholic:ncAdmissions.universities[0].note",
+        "charlotte-country-day:ncAdmissions.universities[0].note",
+        "davidson-day:ncAdmissions.universities[0].note",
+        "gaston-day:ncAdmissions.universities[0].note"
       ]
     },
     {
-      "t": "Ateneo di punta STEM · Raleigh · il tasso più basso delle sei nell’autunno 2025",
-      "of": "e9a436de",
+      "t": "Ateneo di punta STEM · Raleigh · il tasso più basso delle sei nell’autunno 2026",
+      "of": "e8a4354b",
       "at": [
         "providence-day:ncAdmissions.universities[1].note",
-        "charlotte-country-day:ncAdmissions.universities[1].note"
+        "charlotte-latin:ncAdmissions.universities[1].note",
+        "charlotte-catholic:ncAdmissions.universities[1].note",
+        "charlotte-country-day:ncAdmissions.universities[1].note",
+        "davidson-day:ncAdmissions.universities[1].note",
+        "gaston-day:ncAdmissions.universities[1].note"
       ]
     },
     {
@@ -75,10 +85,11 @@
       "of": "80c3cf73",
       "at": [
         "providence-day:ncAdmissions.universities[2].note",
-        "charlotte-latin:ncAdmissions.universities[2].note",
         "charlotte-christian:ncAdmissions.universities[2].note",
         "charlotte-catholic:ncAdmissions.universities[2].note",
         "charlotte-country-day:ncAdmissions.universities[2].note",
+        "cannon:ncAdmissions.universities[2].note",
+        "covenant-day:ncAdmissions.universities[2].note",
         "davidson-day:ncAdmissions.universities[2].note",
         "carmel-christian:ncAdmissions.universities[2].note",
         "hickory-grove-christian:ncAdmissions.universities[2].note",
@@ -86,13 +97,12 @@
       ]
     },
     {
-      "t": "Greenville · Carolina del Nord orientale",
-      "of": "3fca8b24",
+      "t": "Greenville · Carolina del Nord orientale · il tasso più alto delle sei nell’autunno 2026",
+      "of": "f381b786",
       "at": [
         "providence-day:ncAdmissions.universities[3].note",
-        "charlotte-christian:ncAdmissions.universities[3].note",
-        "cannon:ncAdmissions.universities[3].note",
         "covenant-day:ncAdmissions.universities[3].note",
+        "carmel-christian:ncAdmissions.universities[3].note",
         "hickory-grove-christian:ncAdmissions.universities[3].note"
       ]
     },
@@ -114,16 +124,24 @@
       ]
     },
     {
-      "t": "Piedmont Triad · il tasso più alto delle sei nell’autunno 2025",
-      "of": "fb2f93e2",
+      "t": "Piedmont Triad",
+      "of": "91680e35",
       "at": [
         "providence-day:ncAdmissions.universities[5].note",
-        "charlotte-christian:ncAdmissions.universities[5].note"
+        "charlotte-latin:ncAdmissions.universities[5].note",
+        "charlotte-christian:ncAdmissions.universities[5].note",
+        "charlotte-catholic:ncAdmissions.universities[5].note",
+        "charlotte-country-day:ncAdmissions.universities[5].note",
+        "cannon:ncAdmissions.universities[5].note",
+        "covenant-day:ncAdmissions.universities[5].note",
+        "carmel-christian:ncAdmissions.universities[5].note",
+        "hickory-grove-christian:ncAdmissions.universities[5].note",
+        "gaston-day:ncAdmissions.universities[5].note"
       ]
     },
     {
-      "t": "Legga ogni riga come un dato congiunto. È il tasso con cui quell’università ha ammesso i candidati di questa scuola. Non è il tasso di ammissione complessivo dell’università, e non misura quanto sia selettiva la scuola stessa. Domande/Ammessi si riferiscono alla coorte di immatricolati dell’autunno 2025. La colonna a 5 anni aggrega l’autunno 2021–2025 come somma(ammessi)/somma(domande), quindi un anno con molti candidati conta più di un anno con pochi. I valori assoluti stanno accanto a ogni tasso perché diverse celle sono a una cifra.",
-      "of": "4c4dd378",
+      "t": "Legga ogni riga come un dato congiunto. È il tasso con cui quell’università ha ammesso i candidati di questa scuola. Non è il tasso di ammissione complessivo dell’università, e non misura quanto sia selettiva la scuola stessa. Domande/Ammessi si riferiscono alla coorte di immatricolati dell’autunno 2026. La colonna a 5 anni aggrega l’autunno 2022–2026 come somma(ammessi)/somma(domande), quindi un anno con molti candidati conta più di un anno con pochi. I valori assoluti stanno accanto a ogni tasso perché diverse celle sono a una cifra.",
+      "of": "f4fae47f",
       "at": [
         "providence-day:ncAdmissions.methodNote",
         "charlotte-latin:ncAdmissions.methodNote",
@@ -1747,93 +1765,39 @@
       ]
     },
     {
-      "t": "Nelle sei università pubbliche più quotate della NC, i candidati di Charlotte Latin School sono stati ammessi con un tasso complessivo del 45.5% nelle ultime cinque coorti di immatricolati — 334 ammissioni su 734 domande.",
-      "of": "d2183318",
+      "t": "Nelle sei università pubbliche più quotate della NC, i candidati di Charlotte Latin School sono stati ammessi con un tasso complessivo del 45.2% nelle ultime cinque coorti di immatricolati — 354 ammissioni su 783 domande.",
+      "of": "2302b0a1",
       "at": [
         "charlotte-latin:ncAdmissions.headline"
       ]
     },
     {
-      "t": "UNC-Chapel Hill è quella difficile: 33.3% nell’autunno 2025 — 23 su 69 — appena sotto il 34.3% di NC State. Le altre quattro hanno registrato tassi del 52–100%. Sono dati del sistema UNC pubblicati dallo Stato, non quelli della scuola.",
-      "of": "d09204bd",
-      "at": [
-        "charlotte-latin:ncAdmissions.subhead"
-      ]
-    },
-    {
-      "t": "tasso di ammissione complessivo — 334 su 734 in quelle cinque coorti",
-      "of": "6cfab420",
+      "t": "tasso di ammissione complessivo — 354 su 783 in quelle cinque coorti",
+      "of": "24f8d22c",
       "at": [
         "charlotte-latin:ncAdmissions.stats[1].label"
       ]
     },
     {
-      "t": "a UNC-Chapel Hill — 23 su 69 nell’autunno 2025, il tasso più basso delle sei quell’anno",
-      "of": "d8e24898",
+      "t": "ha raccolto il maggior numero di domande nell’autunno 2026 (63)",
+      "of": "5cef6e26",
       "at": [
-        "charlotte-latin:ncAdmissions.stats[2].label"
+        "charlotte-latin:ncAdmissions.stats[3].label"
       ]
     },
     {
-      "t": "ha raccolto il maggior numero di domande nell’autunno 2025 (69)",
-      "of": "3df062ff",
+      "t": "Campus cittadino · il tasso più alto delle sei nell’autunno 2026, a pari merito con East Carolina University e UNC Greensboro",
+      "of": "fce14a20",
       "at": [
-        "charlotte-latin:ncAdmissions.stats[3].label",
-        "charlotte-country-day:ncAdmissions.stats[3].label"
+        "charlotte-latin:ncAdmissions.universities[2].note"
       ]
     },
     {
-      "t": "Ateneo di punta · Chapel Hill · il tasso più basso delle sei nell’autunno 2025",
-      "of": "86a529a7",
-      "at": [
-        "charlotte-latin:ncAdmissions.universities[0].note",
-        "charlotte-christian:ncAdmissions.universities[0].note",
-        "charlotte-catholic:ncAdmissions.universities[0].note",
-        "cannon:ncAdmissions.universities[0].note",
-        "covenant-day:ncAdmissions.universities[0].note",
-        "davidson-day:ncAdmissions.universities[0].note",
-        "carmel-christian:ncAdmissions.universities[0].note",
-        "hickory-grove-christian:ncAdmissions.universities[0].note",
-        "gaston-day:ncAdmissions.universities[0].note"
-      ]
-    },
-    {
-      "t": "Ateneo di punta STEM · Raleigh",
-      "of": "30c46415",
-      "at": [
-        "charlotte-latin:ncAdmissions.universities[1].note",
-        "charlotte-christian:ncAdmissions.universities[1].note",
-        "charlotte-catholic:ncAdmissions.universities[1].note",
-        "cannon:ncAdmissions.universities[1].note",
-        "covenant-day:ncAdmissions.universities[1].note",
-        "davidson-day:ncAdmissions.universities[1].note",
-        "carmel-christian:ncAdmissions.universities[1].note",
-        "hickory-grove-christian:ncAdmissions.universities[1].note",
-        "gaston-day:ncAdmissions.universities[1].note"
-      ]
-    },
-    {
-      "t": "Greenville · Carolina del Nord orientale · il tasso più alto delle sei nell’autunno 2025, a pari merito con UNC Greensboro",
-      "of": "a93f15c1",
+      "t": "Greenville · Carolina del Nord orientale",
+      "of": "3fca8b24",
       "at": [
         "charlotte-latin:ncAdmissions.universities[3].note",
-        "davidson-day:ncAdmissions.universities[3].note",
-        "carmel-christian:ncAdmissions.universities[3].note",
-        "gaston-day:ncAdmissions.universities[3].note"
-      ]
-    },
-    {
-      "t": "Piedmont Triad",
-      "of": "91680e35",
-      "at": [
-        "charlotte-latin:ncAdmissions.universities[5].note",
-        "charlotte-catholic:ncAdmissions.universities[5].note",
-        "charlotte-country-day:ncAdmissions.universities[5].note",
-        "cannon:ncAdmissions.universities[5].note",
-        "covenant-day:ncAdmissions.universities[5].note",
-        "davidson-day:ncAdmissions.universities[5].note",
-        "carmel-christian:ncAdmissions.universities[5].note",
-        "gaston-day:ncAdmissions.universities[5].note"
+        "davidson-day:ncAdmissions.universities[3].note"
       ]
     },
     {
@@ -2902,38 +2866,70 @@
       ]
     },
     {
-      "t": "Nelle sei università pubbliche più quotate della NC, i candidati di Charlotte Christian School sono stati ammessi con un tasso complessivo del 54.8% nelle ultime cinque coorti di immatricolati — 382 ammissioni su 697 domande.",
-      "of": "98f4e24d",
+      "t": "Nelle sei università pubbliche più quotate della NC, i candidati di Charlotte Christian School sono stati ammessi con un tasso complessivo del 54.7% nelle ultime cinque coorti di immatricolati — 387 ammissioni su 707 domande.",
+      "of": "56eac92f",
       "at": [
         "charlotte-christian:ncAdmissions.headline"
       ]
     },
     {
-      "t": "UNC-Chapel Hill è quella difficile: 26.3% nell’autunno 2025 — 10 su 38 — a fronte di tassi molto più alti nelle università meno selettive. Sono dati del sistema UNC pubblicati dallo Stato, non quelli della scuola.",
-      "of": "f0de089b",
+      "t": "UNC-Chapel Hill è quella difficile: 23.3% nell’autunno 2026 — 10 su 43 — poco sotto il 32.7% di NC State. Le altre quattro hanno registrato tassi del 74–100%. Sono dati del sistema UNC pubblicati dallo Stato, non quelli della scuola.",
+      "of": "99509264",
       "at": [
         "charlotte-christian:ncAdmissions.subhead"
       ]
     },
     {
-      "t": "tasso di ammissione complessivo — 382 su 697 in quelle cinque coorti",
-      "of": "786b5c5f",
+      "t": "tasso di ammissione complessivo — 387 su 707 in quelle cinque coorti",
+      "of": "55d0bd80",
       "at": [
         "charlotte-christian:ncAdmissions.stats[1].label"
       ]
     },
     {
-      "t": "a UNC-Chapel Hill — 10 su 38 nell’autunno 2025, il tasso più basso delle sei quell’anno",
-      "of": "72f91a2c",
+      "t": "a UNC-Chapel Hill — 10 su 43 nell’autunno 2026, il tasso più basso delle sei quell’anno",
+      "of": "fdbf1c85",
       "at": [
         "charlotte-christian:ncAdmissions.stats[2].label"
       ]
     },
     {
-      "t": "ha raccolto il maggior numero di domande nell’autunno 2025 (38)",
-      "of": "ba101061",
+      "t": "ha raccolto il maggior numero di domande nell’autunno 2026 (52)",
+      "of": "f855f252",
       "at": [
         "charlotte-christian:ncAdmissions.stats[3].label"
+      ]
+    },
+    {
+      "t": "Ateneo di punta · Chapel Hill · il tasso più basso delle sei nell’autunno 2026",
+      "of": "87a52b3a",
+      "at": [
+        "charlotte-christian:ncAdmissions.universities[0].note",
+        "cannon:ncAdmissions.universities[0].note",
+        "covenant-day:ncAdmissions.universities[0].note",
+        "carmel-christian:ncAdmissions.universities[0].note",
+        "hickory-grove-christian:ncAdmissions.universities[0].note"
+      ]
+    },
+    {
+      "t": "Ateneo di punta STEM · Raleigh",
+      "of": "30c46415",
+      "at": [
+        "charlotte-christian:ncAdmissions.universities[1].note",
+        "cannon:ncAdmissions.universities[1].note",
+        "covenant-day:ncAdmissions.universities[1].note",
+        "carmel-christian:ncAdmissions.universities[1].note",
+        "hickory-grove-christian:ncAdmissions.universities[1].note"
+      ]
+    },
+    {
+      "t": "Greenville · Carolina del Nord orientale · il tasso più alto delle sei nell’autunno 2026, a pari merito con UNC Greensboro",
+      "of": "d79d4644",
+      "at": [
+        "charlotte-christian:ncAdmissions.universities[3].note",
+        "charlotte-catholic:ncAdmissions.universities[3].note",
+        "cannon:ncAdmissions.universities[3].note",
+        "gaston-day:ncAdmissions.universities[3].note"
       ]
     },
     {
@@ -3962,46 +3958,38 @@
       ]
     },
     {
-      "t": "Nelle sei università pubbliche più quotate della NC, i candidati di Charlotte Catholic High School sono stati ammessi con un tasso complessivo del 56.0% nelle ultime cinque coorti di immatricolati — 1,175 ammissioni su 2,100 domande.",
-      "of": "bd1d168f",
+      "t": "Nelle sei università pubbliche più quotate della NC, i candidati di Charlotte Catholic High School sono stati ammessi con un tasso complessivo del 56.0% nelle ultime cinque coorti di immatricolati — 1,175 ammissioni su 2,098 domande.",
+      "of": "6506823d",
       "at": [
         "charlotte-catholic:ncAdmissions.headline"
       ]
     },
     {
-      "t": "UNC-Chapel Hill è quella difficile: 23.3% nell’autunno 2025 — 24 su 103 — poco sotto il 27.7% di NC State. Le altre quattro hanno registrato tassi del 68–98%. Sono dati del sistema UNC pubblicati dallo Stato, non quelli della scuola.",
-      "of": "64c15eb0",
+      "t": "NC State University è quella difficile: 30.2% nell’autunno 2026 — 42 su 139 — poco sotto il 35.6% di UNC-Chapel Hill. Le altre quattro hanno registrato tassi del 75–100%. Sono dati del sistema UNC pubblicati dallo Stato, non quelli della scuola.",
+      "of": "e194d6bf",
       "at": [
         "charlotte-catholic:ncAdmissions.subhead"
       ]
     },
     {
-      "t": "tasso di ammissione complessivo — 1,175 su 2,100 in quelle cinque coorti",
-      "of": "933748c1",
+      "t": "tasso di ammissione complessivo — 1,175 su 2,098 in quelle cinque coorti",
+      "of": "5fd48ecb",
       "at": [
         "charlotte-catholic:ncAdmissions.stats[1].label"
       ]
     },
     {
-      "t": "a UNC-Chapel Hill — 24 su 103 nell’autunno 2025, il tasso più basso delle sei quell’anno",
-      "of": "42a46f76",
+      "t": "a NC State University — 42 su 139 nell’autunno 2026, il tasso più basso delle sei quell’anno",
+      "of": "6cb92ef9",
       "at": [
         "charlotte-catholic:ncAdmissions.stats[2].label"
       ]
     },
     {
-      "t": "ha raccolto il maggior numero di domande nell’autunno 2025 (141)",
-      "of": "a78a3c92",
+      "t": "ha raccolto il maggior numero di domande nell’autunno 2026 (139)",
+      "of": "30ca224e",
       "at": [
         "charlotte-catholic:ncAdmissions.stats[3].label"
-      ]
-    },
-    {
-      "t": "Greenville · Carolina del Nord orientale · il tasso più alto delle sei nell’autunno 2025",
-      "of": "f281b5f3",
-      "at": [
-        "charlotte-catholic:ncAdmissions.universities[3].note",
-        "charlotte-country-day:ncAdmissions.universities[3].note"
       ]
     },
     {
@@ -5431,31 +5419,45 @@
       ]
     },
     {
-      "t": "Nelle sei università pubbliche più quotate della NC, i candidati di Charlotte Country Day School sono stati ammessi con un tasso complessivo del 46.7% nelle ultime cinque coorti di immatricolati — 328 ammissioni su 702 domande.",
-      "of": "ddd3a8b3",
+      "t": "Nelle sei università pubbliche più quotate della NC, i candidati di Charlotte Country Day School sono stati ammessi con un tasso complessivo del 46.8% nelle ultime cinque coorti di immatricolati — 344 ammissioni su 735 domande.",
+      "of": "0c386436",
       "at": [
         "charlotte-country-day:ncAdmissions.headline"
       ]
     },
     {
-      "t": "NC State University è quella difficile: 22.9% nell’autunno 2025 — 11 su 48 — poco sotto il 29.0% di UNC-Chapel Hill. Le altre quattro hanno registrato tassi del 59–100%. Sono dati del sistema UNC pubblicati dallo Stato, non quelli della scuola.",
-      "of": "cb342baa",
+      "t": "NC State University è quella difficile: 27.8% nell’autunno 2026 — 10 su 36 — a fronte di tassi più alti nelle altre cinque università. Sono dati del sistema UNC pubblicati dallo Stato, non quelli della scuola.",
+      "of": "782d64da",
       "at": [
         "charlotte-country-day:ncAdmissions.subhead"
       ]
     },
     {
-      "t": "tasso di ammissione complessivo — 328 su 702 in quelle cinque coorti",
-      "of": "f0709b02",
+      "t": "tasso di ammissione complessivo — 344 su 735 in quelle cinque coorti",
+      "of": "371df3e6",
       "at": [
         "charlotte-country-day:ncAdmissions.stats[1].label"
       ]
     },
     {
-      "t": "a NC State University — 11 su 48 nell’autunno 2025, il tasso più basso delle sei quell’anno",
-      "of": "c029c143",
+      "t": "a NC State University — 10 su 36 nell’autunno 2026, il tasso più basso delle sei quell’anno",
+      "of": "f1cd9556",
       "at": [
         "charlotte-country-day:ncAdmissions.stats[2].label"
+      ]
+    },
+    {
+      "t": "ha raccolto il maggior numero di domande nell’autunno 2026 (66)",
+      "of": "e0f6f9b7",
+      "at": [
+        "charlotte-country-day:ncAdmissions.stats[3].label"
+      ]
+    },
+    {
+      "t": "Greenville · Carolina del Nord orientale · il tasso più alto delle sei nell’autunno 2026, a pari merito con UNC Charlotte e UNC Greensboro",
+      "of": "47f0387b",
+      "at": [
+        "charlotte-country-day:ncAdmissions.universities[3].note"
       ]
     },
     {
@@ -5972,8 +5974,8 @@
       ]
     },
     {
-      "t": "La Class of 2026 — 141 studenti dell'ultimo anno — si è iscritta a 70 istituzioni in 24 stati, DC e Canada. La sola UNC–Chapel Hill ne ha ammessi 32, in aumento da 23 secondo il conteggio della scuola (i dati statali dell'autunno 2025 ne indicano 20).",
-      "of": "a18230cf",
+      "t": "La Class of 2026 — 141 studenti dell'ultimo anno — si è iscritta a 70 istituzioni in 24 stati, DC e Canada. La sola UNC–Chapel Hill ne ha ammessi 32, in aumento da 23 secondo il conteggio della scuola. I dati statali dell'autunno 2026 ne indicano 31.",
+      "of": "6ca468c9",
       "at": [
         "charlotte-country-day:outcomes.headline"
       ]
@@ -6021,8 +6023,8 @@
       ]
     },
     {
-      "t": "studenti dell'ultimo anno ammessi alla UNC–Chapel Hill (in aumento da 23 secondo il conteggio della scuola; i dati statali dell'autunno 2025 ne indicano 20)",
-      "of": "0d9ce8b1",
+      "t": "studenti dell'ultimo anno ammessi alla UNC–Chapel Hill (in aumento da 23 secondo il conteggio della scuola; i dati statali dell'autunno 2026 ne indicano 31)",
+      "of": "9104d838",
       "at": [
         "charlotte-country-day:outcomes.stats[2].label"
       ]
@@ -6196,8 +6198,8 @@
       ]
     },
     {
-      "t": "**Un canale dominante verso UNC–Chapel Hill** — UNC–Chapel Hill ha ammesso 32 studenti dell'ultimo anno della Class of 2026. È un aumento da 23 secondo il conteggio della scuola; i dati statali dell'autunno 2025 ne indicano 20. La scuola conta inoltre 34 Morehead-Cain recipients di tutti i tempi. Aggiungete un legame duraturo con lo Jefferson Scholar verso UVA e un decennio di nomine alle accademie militari.",
-      "of": "b2594521",
+      "t": "**Un canale dominante verso UNC–Chapel Hill** — UNC–Chapel Hill ha ammesso 32 studenti dell'ultimo anno della Class of 2026, in aumento da 23 secondo il conteggio della scuola. I dati statali dell'autunno 2026 ne indicano 31. La scuola conta inoltre 34 Morehead-Cain recipients di tutti i tempi. Aggiungete un legame duraturo con lo Jefferson Scholar verso UVA e un decennio di nomine alle accademie militari.",
+      "of": "dd768f20",
       "at": [
         "charlotte-country-day:edge.levers[1].items[2]"
       ]
@@ -6513,45 +6515,38 @@
       ]
     },
     {
-      "t": "Nelle sei università pubbliche più quotate della NC, i candidati di Cannon School sono stati ammessi con un tasso complessivo del 60.8% nelle ultime cinque coorti di immatricolati — 479 ammissioni su 788 domande.",
-      "of": "d5b76392",
+      "t": "Nelle sei università pubbliche più quotate della NC, i candidati di Cannon School sono stati ammessi con un tasso complessivo del 61.8% nelle ultime cinque coorti di immatricolati — 497 ammissioni su 804 domande.",
+      "of": "f7dd0584",
       "at": [
         "cannon:ncAdmissions.headline"
       ]
     },
     {
-      "t": "UNC-Chapel Hill è quella difficile: 31.7% nell’autunno 2025 — 20 su 63 — a fronte di tassi molto più alti nelle università meno selettive. Sono dati del sistema UNC pubblicati dallo Stato, non quelli della scuola.",
-      "of": "829ec004",
+      "t": "UNC-Chapel Hill è quella difficile: 30.0% nell’autunno 2026 — 15 su 50 — a fronte di tassi molto più alti nelle università meno selettive. Sono dati del sistema UNC pubblicati dallo Stato, non quelli della scuola.",
+      "of": "8d2f45df",
       "at": [
         "cannon:ncAdmissions.subhead"
       ]
     },
     {
-      "t": "tasso di ammissione complessivo — 479 su 788 in quelle cinque coorti",
-      "of": "2127adad",
+      "t": "tasso di ammissione complessivo — 497 su 804 in quelle cinque coorti",
+      "of": "7caf5f2c",
       "at": [
         "cannon:ncAdmissions.stats[1].label"
       ]
     },
     {
-      "t": "a UNC-Chapel Hill — 20 su 63 nell’autunno 2025, il tasso più basso delle sei quell’anno",
-      "of": "b40911ff",
+      "t": "a UNC-Chapel Hill — 15 su 50 nell’autunno 2026, il tasso più basso delle sei quell’anno",
+      "of": "ec7470d6",
       "at": [
         "cannon:ncAdmissions.stats[2].label"
       ]
     },
     {
-      "t": "ha raccolto il maggior numero di domande nell’autunno 2025 (63)",
-      "of": "ba092b19",
+      "t": "ha raccolto il maggior numero di domande nell’autunno 2026 (50)",
+      "of": "145a9b94",
       "at": [
         "cannon:ncAdmissions.stats[3].label"
-      ]
-    },
-    {
-      "t": "Campus cittadino · il tasso più alto delle sei nell’autunno 2025, a pari merito con East Carolina University e UNC Greensboro",
-      "of": "c0bba457",
-      "at": [
-        "cannon:ncAdmissions.universities[2].note"
       ]
     },
     {
@@ -7497,45 +7492,38 @@
       ]
     },
     {
-      "t": "Nelle sei università pubbliche più quotate della NC, i candidati di Covenant Day School sono stati ammessi con un tasso complessivo del 60.2% nelle ultime cinque coorti di immatricolati — 300 ammissioni su 498 domande.",
-      "of": "7a71f402",
+      "t": "Nelle sei università pubbliche più quotate della NC, i candidati di Covenant Day School sono stati ammessi con un tasso complessivo del 59.9% nelle ultime cinque coorti di immatricolati — 329 ammissioni su 549 domande.",
+      "of": "9b8734d5",
       "at": [
         "covenant-day:ncAdmissions.headline"
       ]
     },
     {
-      "t": "UNC-Chapel Hill è quella difficile: 27.3% nell’autunno 2025 — 9 su 33 — a fronte di tassi molto più alti nelle università meno selettive. Sono dati del sistema UNC pubblicati dallo Stato, non quelli della scuola.",
-      "of": "227b1381",
+      "t": "UNC-Chapel Hill è quella difficile: 29.0% nell’autunno 2026 — 9 su 31 — a fronte di tassi molto più alti nelle università meno selettive. Sono dati del sistema UNC pubblicati dallo Stato, non quelli della scuola.",
+      "of": "67a8ed55",
       "at": [
         "covenant-day:ncAdmissions.subhead"
       ]
     },
     {
-      "t": "tasso di ammissione complessivo — 300 su 498 in quelle cinque coorti",
-      "of": "cf23806a",
+      "t": "tasso di ammissione complessivo — 329 su 549 in quelle cinque coorti",
+      "of": "0fe88398",
       "at": [
         "covenant-day:ncAdmissions.stats[1].label"
       ]
     },
     {
-      "t": "a UNC-Chapel Hill — 9 su 33 nell’autunno 2025, il tasso più basso delle sei quell’anno",
-      "of": "28e4f1ad",
+      "t": "a UNC-Chapel Hill — 9 su 31 nell’autunno 2026, il tasso più basso delle sei quell’anno",
+      "of": "e48df52c",
       "at": [
         "covenant-day:ncAdmissions.stats[2].label"
       ]
     },
     {
-      "t": "ha raccolto il maggior numero di domande nell’autunno 2025 (42)",
-      "of": "08d287a2",
+      "t": "ha raccolto il maggior numero di domande nell’autunno 2026 (36)",
+      "of": "3b3b1274",
       "at": [
         "covenant-day:ncAdmissions.stats[3].label"
-      ]
-    },
-    {
-      "t": "Campus cittadino · il tasso più alto delle sei nell’autunno 2025",
-      "of": "0374c718",
-      "at": [
-        "covenant-day:ncAdmissions.universities[2].note"
       ]
     },
     {
@@ -8565,39 +8553,45 @@
       ]
     },
     {
-      "t": "Nelle sei università pubbliche più quotate della NC, i candidati di Davidson Day School sono stati ammessi con un tasso complessivo del 58.8% nelle ultime cinque coorti di immatricolati — 173 ammissioni su 294 domande.",
-      "of": "08d51ef3",
+      "t": "Nelle sei università pubbliche più quotate della NC, i candidati di Davidson Day School sono stati ammessi con un tasso complessivo del 59.2% nelle ultime cinque coorti di immatricolati — 171 ammissioni su 289 domande.",
+      "of": "678b53fe",
       "at": [
         "davidson-day:ncAdmissions.headline"
       ]
     },
     {
-      "t": "UNC-Chapel Hill è quella difficile: 40.0% nell’autunno 2025 — 10 su 25 — appena sotto il 42.9% di NC State. Le altre quattro hanno registrato tassi del 78–100%. Sono dati del sistema UNC pubblicati dallo Stato, non quelli della scuola.",
-      "of": "73dfa0a7",
+      "t": "NC State University è quella difficile: 50.0% nell’autunno 2026 — 9 su 18 — a fronte di tassi più alti nelle altre cinque università. Sono dati del sistema UNC pubblicati dallo Stato, non quelli della scuola.",
+      "of": "b2c51360",
       "at": [
         "davidson-day:ncAdmissions.subhead"
       ]
     },
     {
-      "t": "tasso di ammissione complessivo — 173 su 294 in quelle cinque coorti",
-      "of": "da44fa80",
+      "t": "tasso di ammissione complessivo — 171 su 289 in quelle cinque coorti",
+      "of": "f8a331a4",
       "at": [
         "davidson-day:ncAdmissions.stats[1].label"
       ]
     },
     {
-      "t": "a UNC-Chapel Hill — 10 su 25 nell’autunno 2025, il tasso più basso delle sei quell’anno",
-      "of": "4a326382",
+      "t": "a NC State University — 9 su 18 nell’autunno 2026, il tasso più basso delle sei quell’anno",
+      "of": "4fe27fb0",
       "at": [
         "davidson-day:ncAdmissions.stats[2].label"
       ]
     },
     {
-      "t": "ha raccolto il maggior numero di domande nell’autunno 2025 (25)",
-      "of": "0a7352bf",
+      "t": "ha raccolto il maggior numero di domande nell’autunno 2026 (19)",
+      "of": "c4f935bd",
       "at": [
-        "davidson-day:ncAdmissions.stats[3].label",
-        "hickory-grove-christian:ncAdmissions.stats[3].label"
+        "davidson-day:ncAdmissions.stats[3].label"
+      ]
+    },
+    {
+      "t": "Piedmont Triad · il tasso più alto delle sei nell’autunno 2026, a pari merito con East Carolina University",
+      "of": "4b0088f7",
+      "at": [
+        "davidson-day:ncAdmissions.universities[5].note"
       ]
     },
     {
@@ -9637,36 +9631,36 @@
       ]
     },
     {
-      "t": "Nelle sei università pubbliche più quotate della NC, i candidati di Carmel Christian School sono stati ammessi con un tasso complessivo del 59.2% nelle ultime cinque coorti di immatricolati — 346 ammissioni su 584 domande.",
-      "of": "555db8cd",
+      "t": "Nelle sei università pubbliche più quotate della NC, i candidati di Carmel Christian School sono stati ammessi con un tasso complessivo del 58.3% nelle ultime cinque coorti di immatricolati — 402 ammissioni su 689 domande.",
+      "of": "faf050c4",
       "at": [
         "carmel-christian:ncAdmissions.headline"
       ]
     },
     {
-      "t": "UNC-Chapel Hill è quella difficile: 25.0% nell’autunno 2025 — 4 su 16 — poco sotto il 30.8% di NC State. Le altre quattro hanno registrato tassi del 57–100%. Sono dati del sistema UNC pubblicati dallo Stato, non quelli della scuola.",
-      "of": "57d5ef5f",
+      "t": "UNC-Chapel Hill è quella difficile: 23.3% nell’autunno 2026 — 7 su 30 — a fronte di tassi molto più alti nelle università meno selettive. Sono dati del sistema UNC pubblicati dallo Stato, non quelli della scuola.",
+      "of": "9485dabb",
       "at": [
         "carmel-christian:ncAdmissions.subhead"
       ]
     },
     {
-      "t": "tasso di ammissione complessivo — 346 su 584 in quelle cinque coorti",
-      "of": "be1aa1d2",
+      "t": "tasso di ammissione complessivo — 402 su 689 in quelle cinque coorti",
+      "of": "b17049cb",
       "at": [
         "carmel-christian:ncAdmissions.stats[1].label"
       ]
     },
     {
-      "t": "a UNC-Chapel Hill — 4 su 16 nell’autunno 2025, il tasso più basso delle sei quell’anno",
-      "of": "918651e7",
+      "t": "a UNC-Chapel Hill — 7 su 30 nell’autunno 2026, il tasso più basso delle sei quell’anno",
+      "of": "20025cb9",
       "at": [
         "carmel-christian:ncAdmissions.stats[2].label"
       ]
     },
     {
-      "t": "ha raccolto il maggior numero di domande nell’autunno 2025 (31)",
-      "of": "be25dcfc",
+      "t": "ha raccolto il maggior numero di domande nell’autunno 2026 (44)",
+      "of": "ffb94eeb",
       "at": [
         "carmel-christian:ncAdmissions.stats[3].label"
       ]
@@ -10655,38 +10649,38 @@
       ]
     },
     {
-      "t": "Nelle sei università pubbliche più quotate della NC, i candidati di Hickory Grove Christian School sono stati ammessi con un tasso complessivo del 74.9% nelle ultime cinque coorti di immatricolati — 256 ammissioni su 342 domande.",
-      "of": "031cb01f",
+      "t": "Nelle sei università pubbliche più quotate della NC, i candidati di Hickory Grove Christian School sono stati ammessi con un tasso complessivo del 72.2% nelle ultime cinque coorti di immatricolati — 267 ammissioni su 370 domande.",
+      "of": "5df8cdf5",
       "at": [
         "hickory-grove-christian:ncAdmissions.headline"
       ]
     },
     {
-      "t": "UNC-Chapel Hill è quella difficile: 20.0% nell’autunno 2025 — 2 su 10 — a fronte di tassi molto più alti nelle università meno selettive. Sono dati del sistema UNC pubblicati dallo Stato, non quelli della scuola.",
-      "of": "d2c2212b",
+      "t": "UNC-Chapel Hill è quella difficile: 25.0% nell’autunno 2026 — 4 su 16 — a fronte di tassi molto più alti nelle università meno selettive. Sono dati del sistema UNC pubblicati dallo Stato, non quelli della scuola.",
+      "of": "9dcd5ba9",
       "at": [
         "hickory-grove-christian:ncAdmissions.subhead"
       ]
     },
     {
-      "t": "tasso di ammissione complessivo — 256 su 342 in quelle cinque coorti",
-      "of": "ca4ed73c",
+      "t": "tasso di ammissione complessivo — 267 su 370 in quelle cinque coorti",
+      "of": "c4ebe4a5",
       "at": [
         "hickory-grove-christian:ncAdmissions.stats[1].label"
       ]
     },
     {
-      "t": "a UNC-Chapel Hill — 2 su 10 nell’autunno 2025, il tasso più basso delle sei quell’anno",
-      "of": "138cb23b",
+      "t": "a UNC-Chapel Hill — 4 su 16 nell’autunno 2026, il tasso più basso delle sei quell’anno",
+      "of": "c01e8030",
       "at": [
         "hickory-grove-christian:ncAdmissions.stats[2].label"
       ]
     },
     {
-      "t": "Piedmont Triad · il tasso più alto delle sei nell’autunno 2025, a pari merito con East Carolina University",
-      "of": "ae55cd56",
+      "t": "ha raccolto il maggior numero di domande nell’autunno 2026 (29)",
+      "of": "4d9528d4",
       "at": [
-        "hickory-grove-christian:ncAdmissions.universities[5].note"
+        "hickory-grove-christian:ncAdmissions.stats[3].label"
       ]
     },
     {
@@ -11488,36 +11482,36 @@
       ]
     },
     {
-      "t": "Nelle sei università pubbliche più quotate della NC, i candidati di Gaston Day School sono stati ammessi con un tasso complessivo del 57.9% nelle ultime cinque coorti di immatricolati — 140 ammissioni su 242 domande.",
-      "of": "30322e8c",
+      "t": "Nelle sei università pubbliche più quotate della NC, i candidati di Gaston Day School sono stati ammessi con un tasso complessivo del 62.2% nelle ultime cinque coorti di immatricolati — 150 ammissioni su 241 domande.",
+      "of": "accea45b",
       "at": [
         "gaston-day:ncAdmissions.headline"
       ]
     },
     {
-      "t": "UNC-Chapel Hill è quella difficile: 27.3% nell’autunno 2025 — 3 su 11 — a fronte di tassi molto più alti nelle università meno selettive. Sono dati del sistema UNC pubblicati dallo Stato, non quelli della scuola.",
-      "of": "55fc96a3",
+      "t": "NC State University è quella difficile: 54.5% nell’autunno 2026 — 6 su 11 — a fronte di tassi più alti nelle altre cinque università. Sono dati del sistema UNC pubblicati dallo Stato, non quelli della scuola.",
+      "of": "6b5a125d",
       "at": [
         "gaston-day:ncAdmissions.subhead"
       ]
     },
     {
-      "t": "tasso di ammissione complessivo — 140 su 242 in quelle cinque coorti",
-      "of": "688feeb5",
+      "t": "tasso di ammissione complessivo — 150 su 241 in quelle cinque coorti",
+      "of": "12fa60e3",
       "at": [
         "gaston-day:ncAdmissions.stats[1].label"
       ]
     },
     {
-      "t": "a UNC-Chapel Hill — 3 su 11 nell’autunno 2025, il tasso più basso delle sei quell’anno",
-      "of": "9e8607b3",
+      "t": "a NC State University — 6 su 11 nell’autunno 2026, il tasso più basso delle sei quell’anno",
+      "of": "aaca3f3e",
       "at": [
         "gaston-day:ncAdmissions.stats[2].label"
       ]
     },
     {
-      "t": "ha raccolto il maggior numero di domande nell’autunno 2025 (15)",
-      "of": "67c3defa",
+      "t": "ha raccolto il maggior numero di domande nell’autunno 2026 (11)",
+      "of": "e50cefd5",
       "at": [
         "gaston-day:ncAdmissions.stats[3].label"
       ]

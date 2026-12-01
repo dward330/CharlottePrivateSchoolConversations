@@ -3,22 +3,23 @@
   "lang": "ht",
   "strings": [
     {
-      "t": "Nan sis inivèsite piblik ki pi byen klase nan NC yo, kandida Providence Day School yo te admèt nan yon to konbine 51.1% sou senk dènye pwomosyon ki antre yo — 499 admisyon sou 977 aplikasyon.",
-      "of": "6160090d",
+      "t": "Nan sis inivèsite piblik ki pi byen klase nan NC yo, kandida Providence Day School yo te admèt nan yon to konbine 52.1% sou senk dènye pwomosyon ki antre yo — 538 admisyon sou 1,033 aplikasyon.",
+      "of": "b556ba2a",
       "at": [
         "providence-day:ncAdmissions.headline"
       ]
     },
     {
-      "t": "NC State University se sa ki difisil la: 32.4% nan otòn 2025 — 23 sou 71 — kont to ki pi wo anpil nan inivèsite ki mwens selektif yo. Sa se chif sistèm UNC leta a pibliye, se pa chif lekòl la menm.",
-      "of": "cf61d66d",
+      "t": "NC State University se sa ki difisil la: 32.1% nan otòn 2026 — 18 sou 56 — kont to ki pi wo nan senk lòt inivèsite yo. Sa se chif sistèm UNC leta a pibliye, se pa chif lekòl la menm.",
+      "of": "756155e7",
       "at": [
-        "providence-day:ncAdmissions.subhead"
+        "providence-day:ncAdmissions.subhead",
+        "charlotte-latin:ncAdmissions.subhead"
       ]
     },
     {
-      "t": "aplikasyon nan sis inivèsite yo, otòn 2021–2025",
-      "of": "bd6703ca",
+      "t": "aplikasyon nan sis inivèsite yo, otòn 2022–2026",
+      "of": "89af6b3c",
       "at": [
         "providence-day:ncAdmissions.stats[0].label",
         "charlotte-latin:ncAdmissions.stats[0].label",
@@ -34,22 +35,23 @@
       ]
     },
     {
-      "t": "to admisyon konbine — 499 sou 977 nan senk pwomosyon sa yo",
-      "of": "679fe477",
+      "t": "to admisyon konbine — 538 sou 1,033 nan senk pwomosyon sa yo",
+      "of": "42d99d51",
       "at": [
         "providence-day:ncAdmissions.stats[1].label"
       ]
     },
     {
-      "t": "nan NC State University — 23 sou 71 nan otòn 2025, pi ba nan sis yo ane sa a",
-      "of": "264c252e",
+      "t": "nan NC State University — 18 sou 56 nan otòn 2026, pi ba nan sis yo ane sa a",
+      "of": "c0905aa4",
       "at": [
-        "providence-day:ncAdmissions.stats[2].label"
+        "providence-day:ncAdmissions.stats[2].label",
+        "charlotte-latin:ncAdmissions.stats[2].label"
       ]
     },
     {
-      "t": "te resevwa plis aplikasyon nan otòn 2025 (103)",
-      "of": "884365c8",
+      "t": "te resevwa plis aplikasyon nan otòn 2026 (87)",
+      "of": "6c65f144",
       "at": [
         "providence-day:ncAdmissions.stats[3].label"
       ]
@@ -59,15 +61,23 @@
       "of": "e4fbefd6",
       "at": [
         "providence-day:ncAdmissions.universities[0].note",
-        "charlotte-country-day:ncAdmissions.universities[0].note"
+        "charlotte-latin:ncAdmissions.universities[0].note",
+        "charlotte-catholic:ncAdmissions.universities[0].note",
+        "charlotte-country-day:ncAdmissions.universities[0].note",
+        "davidson-day:ncAdmissions.universities[0].note",
+        "gaston-day:ncAdmissions.universities[0].note"
       ]
     },
     {
-      "t": "Inivèsite prensipal STEM · Raleigh · pi ba nan sis yo nan otòn 2025",
-      "of": "e9a436de",
+      "t": "Inivèsite prensipal STEM · Raleigh · pi ba nan sis yo nan otòn 2026",
+      "of": "e8a4354b",
       "at": [
         "providence-day:ncAdmissions.universities[1].note",
-        "charlotte-country-day:ncAdmissions.universities[1].note"
+        "charlotte-latin:ncAdmissions.universities[1].note",
+        "charlotte-catholic:ncAdmissions.universities[1].note",
+        "charlotte-country-day:ncAdmissions.universities[1].note",
+        "davidson-day:ncAdmissions.universities[1].note",
+        "gaston-day:ncAdmissions.universities[1].note"
       ]
     },
     {
@@ -75,10 +85,11 @@
       "of": "80c3cf73",
       "at": [
         "providence-day:ncAdmissions.universities[2].note",
-        "charlotte-latin:ncAdmissions.universities[2].note",
         "charlotte-christian:ncAdmissions.universities[2].note",
         "charlotte-catholic:ncAdmissions.universities[2].note",
         "charlotte-country-day:ncAdmissions.universities[2].note",
+        "cannon:ncAdmissions.universities[2].note",
+        "covenant-day:ncAdmissions.universities[2].note",
         "davidson-day:ncAdmissions.universities[2].note",
         "carmel-christian:ncAdmissions.universities[2].note",
         "hickory-grove-christian:ncAdmissions.universities[2].note",
@@ -86,13 +97,12 @@
       ]
     },
     {
-      "t": "Greenville · lès Kawolin di Nò",
-      "of": "3fca8b24",
+      "t": "Greenville · lès Kawolin di Nò · pi wo nan sis yo nan otòn 2026",
+      "of": "f381b786",
       "at": [
         "providence-day:ncAdmissions.universities[3].note",
-        "charlotte-christian:ncAdmissions.universities[3].note",
-        "cannon:ncAdmissions.universities[3].note",
         "covenant-day:ncAdmissions.universities[3].note",
+        "carmel-christian:ncAdmissions.universities[3].note",
         "hickory-grove-christian:ncAdmissions.universities[3].note"
       ]
     },
@@ -114,16 +124,24 @@
       ]
     },
     {
-      "t": "Piedmont Triad · pi wo nan sis yo nan otòn 2025",
-      "of": "fb2f93e2",
+      "t": "Piedmont Triad",
+      "of": "91680e35",
       "at": [
         "providence-day:ncAdmissions.universities[5].note",
-        "charlotte-christian:ncAdmissions.universities[5].note"
+        "charlotte-latin:ncAdmissions.universities[5].note",
+        "charlotte-christian:ncAdmissions.universities[5].note",
+        "charlotte-catholic:ncAdmissions.universities[5].note",
+        "charlotte-country-day:ncAdmissions.universities[5].note",
+        "cannon:ncAdmissions.universities[5].note",
+        "covenant-day:ncAdmissions.universities[5].note",
+        "carmel-christian:ncAdmissions.universities[5].note",
+        "hickory-grove-christian:ncAdmissions.universities[5].note",
+        "gaston-day:ncAdmissions.universities[5].note"
       ]
     },
     {
-      "t": "Li chak ranje kòm yon chif konjwen. Se to kote inivèsite sa a te admèt kandida lekòl sa a. Se pa to admisyon jeneral inivèsite a, epi li pa mezire jan lekòl la menm selektif. Aplikasyon/Aksepte se pwomosyon ki antre nan otòn 2025 la. Kolòn 5 an an konbine otòn 2021–2025 kòm sòm(aksepte)/sòm(aplikasyon), konsa yon ane ki gen anpil kandida konte plis pase yon ane ki gen kèk sèlman. Chif yo chita bò kote chak to paske plizyè selil gen yon sèl chif.",
-      "of": "4c4dd378",
+      "t": "Li chak ranje kòm yon chif konjwen. Se to kote inivèsite sa a te admèt kandida lekòl sa a. Se pa to admisyon jeneral inivèsite a, epi li pa mezire jan lekòl la menm selektif. Aplikasyon/Aksepte se pwomosyon ki antre nan otòn 2026 la. Kolòn 5 an an konbine otòn 2022–2026 kòm sòm(aksepte)/sòm(aplikasyon), konsa yon ane ki gen anpil kandida konte plis pase yon ane ki gen kèk sèlman. Chif yo chita bò kote chak to paske plizyè selil gen yon sèl chif.",
+      "of": "f4fae47f",
       "at": [
         "providence-day:ncAdmissions.methodNote",
         "charlotte-latin:ncAdmissions.methodNote",
@@ -1747,93 +1765,39 @@
       ]
     },
     {
-      "t": "Nan sis inivèsite piblik ki pi byen klase nan NC yo, kandida Charlotte Latin School yo te admèt nan yon to konbine 45.5% sou senk dènye pwomosyon ki antre yo — 334 admisyon sou 734 aplikasyon.",
-      "of": "d2183318",
+      "t": "Nan sis inivèsite piblik ki pi byen klase nan NC yo, kandida Charlotte Latin School yo te admèt nan yon to konbine 45.2% sou senk dènye pwomosyon ki antre yo — 354 admisyon sou 783 aplikasyon.",
+      "of": "2302b0a1",
       "at": [
         "charlotte-latin:ncAdmissions.headline"
       ]
     },
     {
-      "t": "UNC-Chapel Hill se sa ki difisil la: 33.3% nan otòn 2025 — 23 sou 69 — jis anba 34.3% NC State la. Kat lòt yo te soti 52–100%. Sa se chif sistèm UNC leta a pibliye, se pa chif lekòl la menm.",
-      "of": "d09204bd",
-      "at": [
-        "charlotte-latin:ncAdmissions.subhead"
-      ]
-    },
-    {
-      "t": "to admisyon konbine — 334 sou 734 nan senk pwomosyon sa yo",
-      "of": "6cfab420",
+      "t": "to admisyon konbine — 354 sou 783 nan senk pwomosyon sa yo",
+      "of": "24f8d22c",
       "at": [
         "charlotte-latin:ncAdmissions.stats[1].label"
       ]
     },
     {
-      "t": "nan UNC-Chapel Hill — 23 sou 69 nan otòn 2025, pi ba nan sis yo ane sa a",
-      "of": "d8e24898",
+      "t": "te resevwa plis aplikasyon nan otòn 2026 (63)",
+      "of": "5cef6e26",
       "at": [
-        "charlotte-latin:ncAdmissions.stats[2].label"
+        "charlotte-latin:ncAdmissions.stats[3].label"
       ]
     },
     {
-      "t": "te resevwa plis aplikasyon nan otòn 2025 (69)",
-      "of": "3df062ff",
+      "t": "Kanpis lakay · pi wo nan sis yo nan otòn 2026, egal ak East Carolina University ak UNC Greensboro",
+      "of": "fce14a20",
       "at": [
-        "charlotte-latin:ncAdmissions.stats[3].label",
-        "charlotte-country-day:ncAdmissions.stats[3].label"
+        "charlotte-latin:ncAdmissions.universities[2].note"
       ]
     },
     {
-      "t": "Inivèsite prensipal · Chapel Hill · pi ba nan sis yo nan otòn 2025",
-      "of": "86a529a7",
-      "at": [
-        "charlotte-latin:ncAdmissions.universities[0].note",
-        "charlotte-christian:ncAdmissions.universities[0].note",
-        "charlotte-catholic:ncAdmissions.universities[0].note",
-        "cannon:ncAdmissions.universities[0].note",
-        "covenant-day:ncAdmissions.universities[0].note",
-        "davidson-day:ncAdmissions.universities[0].note",
-        "carmel-christian:ncAdmissions.universities[0].note",
-        "hickory-grove-christian:ncAdmissions.universities[0].note",
-        "gaston-day:ncAdmissions.universities[0].note"
-      ]
-    },
-    {
-      "t": "Inivèsite prensipal STEM · Raleigh",
-      "of": "30c46415",
-      "at": [
-        "charlotte-latin:ncAdmissions.universities[1].note",
-        "charlotte-christian:ncAdmissions.universities[1].note",
-        "charlotte-catholic:ncAdmissions.universities[1].note",
-        "cannon:ncAdmissions.universities[1].note",
-        "covenant-day:ncAdmissions.universities[1].note",
-        "davidson-day:ncAdmissions.universities[1].note",
-        "carmel-christian:ncAdmissions.universities[1].note",
-        "hickory-grove-christian:ncAdmissions.universities[1].note",
-        "gaston-day:ncAdmissions.universities[1].note"
-      ]
-    },
-    {
-      "t": "Greenville · lès Kawolin di Nò · pi wo nan sis yo nan otòn 2025, egal ak UNC Greensboro",
-      "of": "a93f15c1",
+      "t": "Greenville · lès Kawolin di Nò",
+      "of": "3fca8b24",
       "at": [
         "charlotte-latin:ncAdmissions.universities[3].note",
-        "davidson-day:ncAdmissions.universities[3].note",
-        "carmel-christian:ncAdmissions.universities[3].note",
-        "gaston-day:ncAdmissions.universities[3].note"
-      ]
-    },
-    {
-      "t": "Piedmont Triad",
-      "of": "91680e35",
-      "at": [
-        "charlotte-latin:ncAdmissions.universities[5].note",
-        "charlotte-catholic:ncAdmissions.universities[5].note",
-        "charlotte-country-day:ncAdmissions.universities[5].note",
-        "cannon:ncAdmissions.universities[5].note",
-        "covenant-day:ncAdmissions.universities[5].note",
-        "davidson-day:ncAdmissions.universities[5].note",
-        "carmel-christian:ncAdmissions.universities[5].note",
-        "gaston-day:ncAdmissions.universities[5].note"
+        "davidson-day:ncAdmissions.universities[3].note"
       ]
     },
     {
@@ -2902,38 +2866,70 @@
       ]
     },
     {
-      "t": "Nan sis inivèsite piblik ki pi byen klase nan NC yo, kandida Charlotte Christian School yo te admèt nan yon to konbine 54.8% sou senk dènye pwomosyon ki antre yo — 382 admisyon sou 697 aplikasyon.",
-      "of": "98f4e24d",
+      "t": "Nan sis inivèsite piblik ki pi byen klase nan NC yo, kandida Charlotte Christian School yo te admèt nan yon to konbine 54.7% sou senk dènye pwomosyon ki antre yo — 387 admisyon sou 707 aplikasyon.",
+      "of": "56eac92f",
       "at": [
         "charlotte-christian:ncAdmissions.headline"
       ]
     },
     {
-      "t": "UNC-Chapel Hill se sa ki difisil la: 26.3% nan otòn 2025 — 10 sou 38 — kont to ki pi wo anpil nan inivèsite ki mwens selektif yo. Sa se chif sistèm UNC leta a pibliye, se pa chif lekòl la menm.",
-      "of": "f0de089b",
+      "t": "UNC-Chapel Hill se sa ki difisil la: 23.3% nan otòn 2026 — 10 sou 43 — yon ti jan anba 32.7% NC State la. Kat lòt yo te soti 74–100%. Sa se chif sistèm UNC leta a pibliye, se pa chif lekòl la menm.",
+      "of": "99509264",
       "at": [
         "charlotte-christian:ncAdmissions.subhead"
       ]
     },
     {
-      "t": "to admisyon konbine — 382 sou 697 nan senk pwomosyon sa yo",
-      "of": "786b5c5f",
+      "t": "to admisyon konbine — 387 sou 707 nan senk pwomosyon sa yo",
+      "of": "55d0bd80",
       "at": [
         "charlotte-christian:ncAdmissions.stats[1].label"
       ]
     },
     {
-      "t": "nan UNC-Chapel Hill — 10 sou 38 nan otòn 2025, pi ba nan sis yo ane sa a",
-      "of": "72f91a2c",
+      "t": "nan UNC-Chapel Hill — 10 sou 43 nan otòn 2026, pi ba nan sis yo ane sa a",
+      "of": "fdbf1c85",
       "at": [
         "charlotte-christian:ncAdmissions.stats[2].label"
       ]
     },
     {
-      "t": "te resevwa plis aplikasyon nan otòn 2025 (38)",
-      "of": "ba101061",
+      "t": "te resevwa plis aplikasyon nan otòn 2026 (52)",
+      "of": "f855f252",
       "at": [
         "charlotte-christian:ncAdmissions.stats[3].label"
+      ]
+    },
+    {
+      "t": "Inivèsite prensipal · Chapel Hill · pi ba nan sis yo nan otòn 2026",
+      "of": "87a52b3a",
+      "at": [
+        "charlotte-christian:ncAdmissions.universities[0].note",
+        "cannon:ncAdmissions.universities[0].note",
+        "covenant-day:ncAdmissions.universities[0].note",
+        "carmel-christian:ncAdmissions.universities[0].note",
+        "hickory-grove-christian:ncAdmissions.universities[0].note"
+      ]
+    },
+    {
+      "t": "Inivèsite prensipal STEM · Raleigh",
+      "of": "30c46415",
+      "at": [
+        "charlotte-christian:ncAdmissions.universities[1].note",
+        "cannon:ncAdmissions.universities[1].note",
+        "covenant-day:ncAdmissions.universities[1].note",
+        "carmel-christian:ncAdmissions.universities[1].note",
+        "hickory-grove-christian:ncAdmissions.universities[1].note"
+      ]
+    },
+    {
+      "t": "Greenville · lès Kawolin di Nò · pi wo nan sis yo nan otòn 2026, egal ak UNC Greensboro",
+      "of": "d79d4644",
+      "at": [
+        "charlotte-christian:ncAdmissions.universities[3].note",
+        "charlotte-catholic:ncAdmissions.universities[3].note",
+        "cannon:ncAdmissions.universities[3].note",
+        "gaston-day:ncAdmissions.universities[3].note"
       ]
     },
     {
@@ -3962,46 +3958,38 @@
       ]
     },
     {
-      "t": "Nan sis inivèsite piblik ki pi byen klase nan NC yo, kandida Charlotte Catholic High School yo te admèt nan yon to konbine 56.0% sou senk dènye pwomosyon ki antre yo — 1,175 admisyon sou 2,100 aplikasyon.",
-      "of": "bd1d168f",
+      "t": "Nan sis inivèsite piblik ki pi byen klase nan NC yo, kandida Charlotte Catholic High School yo te admèt nan yon to konbine 56.0% sou senk dènye pwomosyon ki antre yo — 1,175 admisyon sou 2,098 aplikasyon.",
+      "of": "6506823d",
       "at": [
         "charlotte-catholic:ncAdmissions.headline"
       ]
     },
     {
-      "t": "UNC-Chapel Hill se sa ki difisil la: 23.3% nan otòn 2025 — 24 sou 103 — yon ti jan anba 27.7% NC State la. Kat lòt yo te soti 68–98%. Sa se chif sistèm UNC leta a pibliye, se pa chif lekòl la menm.",
-      "of": "64c15eb0",
+      "t": "NC State University se sa ki difisil la: 30.2% nan otòn 2026 — 42 sou 139 — yon ti jan anba 35.6% UNC-Chapel Hill la. Kat lòt yo te soti 75–100%. Sa se chif sistèm UNC leta a pibliye, se pa chif lekòl la menm.",
+      "of": "e194d6bf",
       "at": [
         "charlotte-catholic:ncAdmissions.subhead"
       ]
     },
     {
-      "t": "to admisyon konbine — 1,175 sou 2,100 nan senk pwomosyon sa yo",
-      "of": "933748c1",
+      "t": "to admisyon konbine — 1,175 sou 2,098 nan senk pwomosyon sa yo",
+      "of": "5fd48ecb",
       "at": [
         "charlotte-catholic:ncAdmissions.stats[1].label"
       ]
     },
     {
-      "t": "nan UNC-Chapel Hill — 24 sou 103 nan otòn 2025, pi ba nan sis yo ane sa a",
-      "of": "42a46f76",
+      "t": "nan NC State University — 42 sou 139 nan otòn 2026, pi ba nan sis yo ane sa a",
+      "of": "6cb92ef9",
       "at": [
         "charlotte-catholic:ncAdmissions.stats[2].label"
       ]
     },
     {
-      "t": "te resevwa plis aplikasyon nan otòn 2025 (141)",
-      "of": "a78a3c92",
+      "t": "te resevwa plis aplikasyon nan otòn 2026 (139)",
+      "of": "30ca224e",
       "at": [
         "charlotte-catholic:ncAdmissions.stats[3].label"
-      ]
-    },
-    {
-      "t": "Greenville · lès Kawolin di Nò · pi wo nan sis yo nan otòn 2025",
-      "of": "f281b5f3",
-      "at": [
-        "charlotte-catholic:ncAdmissions.universities[3].note",
-        "charlotte-country-day:ncAdmissions.universities[3].note"
       ]
     },
     {
@@ -5431,31 +5419,45 @@
       ]
     },
     {
-      "t": "Nan sis inivèsite piblik ki pi byen klase nan NC yo, kandida Charlotte Country Day School yo te admèt nan yon to konbine 46.7% sou senk dènye pwomosyon ki antre yo — 328 admisyon sou 702 aplikasyon.",
-      "of": "ddd3a8b3",
+      "t": "Nan sis inivèsite piblik ki pi byen klase nan NC yo, kandida Charlotte Country Day School yo te admèt nan yon to konbine 46.8% sou senk dènye pwomosyon ki antre yo — 344 admisyon sou 735 aplikasyon.",
+      "of": "0c386436",
       "at": [
         "charlotte-country-day:ncAdmissions.headline"
       ]
     },
     {
-      "t": "NC State University se sa ki difisil la: 22.9% nan otòn 2025 — 11 sou 48 — yon ti jan anba 29.0% UNC-Chapel Hill la. Kat lòt yo te soti 59–100%. Sa se chif sistèm UNC leta a pibliye, se pa chif lekòl la menm.",
-      "of": "cb342baa",
+      "t": "NC State University se sa ki difisil la: 27.8% nan otòn 2026 — 10 sou 36 — kont to ki pi wo nan senk lòt inivèsite yo. Sa se chif sistèm UNC leta a pibliye, se pa chif lekòl la menm.",
+      "of": "782d64da",
       "at": [
         "charlotte-country-day:ncAdmissions.subhead"
       ]
     },
     {
-      "t": "to admisyon konbine — 328 sou 702 nan senk pwomosyon sa yo",
-      "of": "f0709b02",
+      "t": "to admisyon konbine — 344 sou 735 nan senk pwomosyon sa yo",
+      "of": "371df3e6",
       "at": [
         "charlotte-country-day:ncAdmissions.stats[1].label"
       ]
     },
     {
-      "t": "nan NC State University — 11 sou 48 nan otòn 2025, pi ba nan sis yo ane sa a",
-      "of": "c029c143",
+      "t": "nan NC State University — 10 sou 36 nan otòn 2026, pi ba nan sis yo ane sa a",
+      "of": "f1cd9556",
       "at": [
         "charlotte-country-day:ncAdmissions.stats[2].label"
+      ]
+    },
+    {
+      "t": "te resevwa plis aplikasyon nan otòn 2026 (66)",
+      "of": "e0f6f9b7",
+      "at": [
+        "charlotte-country-day:ncAdmissions.stats[3].label"
+      ]
+    },
+    {
+      "t": "Greenville · lès Kawolin di Nò · pi wo nan sis yo nan otòn 2026, egal ak UNC Charlotte ak UNC Greensboro",
+      "of": "47f0387b",
+      "at": [
+        "charlotte-country-day:ncAdmissions.universities[3].note"
       ]
     },
     {
@@ -5972,8 +5974,8 @@
       ]
     },
     {
-      "t": "Klas 2026 la — 141 elèv dènye ane — te enskri nan 70 enstitisyon atravè 24 eta, DC ak Kanada. Sèl UNC–Chapel Hill te admèt 32 ladan yo, kont 23 anvan dapre kont lekòl la (done leta pou otòn 2025 montre 20).",
-      "of": "a18230cf",
+      "t": "Klas 2026 la — 141 elèv dènye ane — te enskri nan 70 enstitisyon atravè 24 eta, DC ak Kanada. Sèl UNC–Chapel Hill te admèt 32 ladan yo, kont 23 anvan dapre kont lekòl la. Done leta pou otòn 2026 montre 31.",
+      "of": "6ca468c9",
       "at": [
         "charlotte-country-day:outcomes.headline"
       ]
@@ -6021,8 +6023,8 @@
       ]
     },
     {
-      "t": "elèv dènye ane UNC–Chapel Hill admèt (kont 23 anvan dapre kont lekòl la; done leta pou otòn 2025 montre 20)",
-      "of": "0d9ce8b1",
+      "t": "elèv dènye ane UNC–Chapel Hill admèt (kont 23 anvan dapre kont lekòl la; done leta pou otòn 2026 montre 31)",
+      "of": "9104d838",
       "at": [
         "charlotte-country-day:outcomes.stats[2].label"
       ]
@@ -6196,8 +6198,8 @@
       ]
     },
     {
-      "t": "**Yon rezo UNC–Chapel Hill ki domine** — UNC–Chapel Hill te admèt 32 elèv dènye ane Klas 2026. Sa monte soti 23 dapre kont lekòl la; done leta pou otòn 2025 montre 20. Lekòl la konte tou 34 moun ki resevwa Morehead-Cain pou tout tan. Ajoute yon lyen Jefferson Scholar dirab ak UVA ak yon deseni nominasyon nan akademi sèvis.",
-      "of": "b2594521",
+      "t": "**Yon rezo UNC–Chapel Hill ki domine** — UNC–Chapel Hill te admèt 32 elèv dènye ane Klas 2026, kont 23 anvan dapre kont lekòl la. Done leta pou otòn 2026 montre 31. Lekòl la konte tou 34 moun ki resevwa Morehead-Cain pou tout tan. Ajoute yon lyen Jefferson Scholar dirab ak UVA ak yon deseni nominasyon nan akademi sèvis.",
+      "of": "dd768f20",
       "at": [
         "charlotte-country-day:edge.levers[1].items[2]"
       ]
@@ -6513,45 +6515,38 @@
       ]
     },
     {
-      "t": "Nan sis inivèsite piblik ki pi byen klase nan NC yo, kandida Cannon School yo te admèt nan yon to konbine 60.8% sou senk dènye pwomosyon ki antre yo — 479 admisyon sou 788 aplikasyon.",
-      "of": "d5b76392",
+      "t": "Nan sis inivèsite piblik ki pi byen klase nan NC yo, kandida Cannon School yo te admèt nan yon to konbine 61.8% sou senk dènye pwomosyon ki antre yo — 497 admisyon sou 804 aplikasyon.",
+      "of": "f7dd0584",
       "at": [
         "cannon:ncAdmissions.headline"
       ]
     },
     {
-      "t": "UNC-Chapel Hill se sa ki difisil la: 31.7% nan otòn 2025 — 20 sou 63 — kont to ki pi wo anpil nan inivèsite ki mwens selektif yo. Sa se chif sistèm UNC leta a pibliye, se pa chif lekòl la menm.",
-      "of": "829ec004",
+      "t": "UNC-Chapel Hill se sa ki difisil la: 30.0% nan otòn 2026 — 15 sou 50 — kont to ki pi wo anpil nan inivèsite ki mwens selektif yo. Sa se chif sistèm UNC leta a pibliye, se pa chif lekòl la menm.",
+      "of": "8d2f45df",
       "at": [
         "cannon:ncAdmissions.subhead"
       ]
     },
     {
-      "t": "to admisyon konbine — 479 sou 788 nan senk pwomosyon sa yo",
-      "of": "2127adad",
+      "t": "to admisyon konbine — 497 sou 804 nan senk pwomosyon sa yo",
+      "of": "7caf5f2c",
       "at": [
         "cannon:ncAdmissions.stats[1].label"
       ]
     },
     {
-      "t": "nan UNC-Chapel Hill — 20 sou 63 nan otòn 2025, pi ba nan sis yo ane sa a",
-      "of": "b40911ff",
+      "t": "nan UNC-Chapel Hill — 15 sou 50 nan otòn 2026, pi ba nan sis yo ane sa a",
+      "of": "ec7470d6",
       "at": [
         "cannon:ncAdmissions.stats[2].label"
       ]
     },
     {
-      "t": "te resevwa plis aplikasyon nan otòn 2025 (63)",
-      "of": "ba092b19",
+      "t": "te resevwa plis aplikasyon nan otòn 2026 (50)",
+      "of": "145a9b94",
       "at": [
         "cannon:ncAdmissions.stats[3].label"
-      ]
-    },
-    {
-      "t": "Kanpis lakay · pi wo nan sis yo nan otòn 2025, egal ak East Carolina University ak UNC Greensboro",
-      "of": "c0bba457",
-      "at": [
-        "cannon:ncAdmissions.universities[2].note"
       ]
     },
     {
@@ -7497,45 +7492,38 @@
       ]
     },
     {
-      "t": "Nan sis inivèsite piblik ki pi byen klase nan NC yo, kandida Covenant Day School yo te admèt nan yon to konbine 60.2% sou senk dènye pwomosyon ki antre yo — 300 admisyon sou 498 aplikasyon.",
-      "of": "7a71f402",
+      "t": "Nan sis inivèsite piblik ki pi byen klase nan NC yo, kandida Covenant Day School yo te admèt nan yon to konbine 59.9% sou senk dènye pwomosyon ki antre yo — 329 admisyon sou 549 aplikasyon.",
+      "of": "9b8734d5",
       "at": [
         "covenant-day:ncAdmissions.headline"
       ]
     },
     {
-      "t": "UNC-Chapel Hill se sa ki difisil la: 27.3% nan otòn 2025 — 9 sou 33 — kont to ki pi wo anpil nan inivèsite ki mwens selektif yo. Sa se chif sistèm UNC leta a pibliye, se pa chif lekòl la menm.",
-      "of": "227b1381",
+      "t": "UNC-Chapel Hill se sa ki difisil la: 29.0% nan otòn 2026 — 9 sou 31 — kont to ki pi wo anpil nan inivèsite ki mwens selektif yo. Sa se chif sistèm UNC leta a pibliye, se pa chif lekòl la menm.",
+      "of": "67a8ed55",
       "at": [
         "covenant-day:ncAdmissions.subhead"
       ]
     },
     {
-      "t": "to admisyon konbine — 300 sou 498 nan senk pwomosyon sa yo",
-      "of": "cf23806a",
+      "t": "to admisyon konbine — 329 sou 549 nan senk pwomosyon sa yo",
+      "of": "0fe88398",
       "at": [
         "covenant-day:ncAdmissions.stats[1].label"
       ]
     },
     {
-      "t": "nan UNC-Chapel Hill — 9 sou 33 nan otòn 2025, pi ba nan sis yo ane sa a",
-      "of": "28e4f1ad",
+      "t": "nan UNC-Chapel Hill — 9 sou 31 nan otòn 2026, pi ba nan sis yo ane sa a",
+      "of": "e48df52c",
       "at": [
         "covenant-day:ncAdmissions.stats[2].label"
       ]
     },
     {
-      "t": "te resevwa plis aplikasyon nan otòn 2025 (42)",
-      "of": "08d287a2",
+      "t": "te resevwa plis aplikasyon nan otòn 2026 (36)",
+      "of": "3b3b1274",
       "at": [
         "covenant-day:ncAdmissions.stats[3].label"
-      ]
-    },
-    {
-      "t": "Kanpis lakay · pi wo nan sis yo nan otòn 2025",
-      "of": "0374c718",
-      "at": [
-        "covenant-day:ncAdmissions.universities[2].note"
       ]
     },
     {
@@ -8565,39 +8553,45 @@
       ]
     },
     {
-      "t": "Nan sis inivèsite piblik ki pi byen klase nan NC yo, kandida Davidson Day School yo te admèt nan yon to konbine 58.8% sou senk dènye pwomosyon ki antre yo — 173 admisyon sou 294 aplikasyon.",
-      "of": "08d51ef3",
+      "t": "Nan sis inivèsite piblik ki pi byen klase nan NC yo, kandida Davidson Day School yo te admèt nan yon to konbine 59.2% sou senk dènye pwomosyon ki antre yo — 171 admisyon sou 289 aplikasyon.",
+      "of": "678b53fe",
       "at": [
         "davidson-day:ncAdmissions.headline"
       ]
     },
     {
-      "t": "UNC-Chapel Hill se sa ki difisil la: 40.0% nan otòn 2025 — 10 sou 25 — jis anba 42.9% NC State la. Kat lòt yo te soti 78–100%. Sa se chif sistèm UNC leta a pibliye, se pa chif lekòl la menm.",
-      "of": "73dfa0a7",
+      "t": "NC State University se sa ki difisil la: 50.0% nan otòn 2026 — 9 sou 18 — kont to ki pi wo nan senk lòt inivèsite yo. Sa se chif sistèm UNC leta a pibliye, se pa chif lekòl la menm.",
+      "of": "b2c51360",
       "at": [
         "davidson-day:ncAdmissions.subhead"
       ]
     },
     {
-      "t": "to admisyon konbine — 173 sou 294 nan senk pwomosyon sa yo",
-      "of": "da44fa80",
+      "t": "to admisyon konbine — 171 sou 289 nan senk pwomosyon sa yo",
+      "of": "f8a331a4",
       "at": [
         "davidson-day:ncAdmissions.stats[1].label"
       ]
     },
     {
-      "t": "nan UNC-Chapel Hill — 10 sou 25 nan otòn 2025, pi ba nan sis yo ane sa a",
-      "of": "4a326382",
+      "t": "nan NC State University — 9 sou 18 nan otòn 2026, pi ba nan sis yo ane sa a",
+      "of": "4fe27fb0",
       "at": [
         "davidson-day:ncAdmissions.stats[2].label"
       ]
     },
     {
-      "t": "te resevwa plis aplikasyon nan otòn 2025 (25)",
-      "of": "0a7352bf",
+      "t": "te resevwa plis aplikasyon nan otòn 2026 (19)",
+      "of": "c4f935bd",
       "at": [
-        "davidson-day:ncAdmissions.stats[3].label",
-        "hickory-grove-christian:ncAdmissions.stats[3].label"
+        "davidson-day:ncAdmissions.stats[3].label"
+      ]
+    },
+    {
+      "t": "Piedmont Triad · pi wo nan sis yo nan otòn 2026, egal ak East Carolina University",
+      "of": "4b0088f7",
+      "at": [
+        "davidson-day:ncAdmissions.universities[5].note"
       ]
     },
     {
@@ -9637,36 +9631,36 @@
       ]
     },
     {
-      "t": "Nan sis inivèsite piblik ki pi byen klase nan NC yo, kandida Carmel Christian School yo te admèt nan yon to konbine 59.2% sou senk dènye pwomosyon ki antre yo — 346 admisyon sou 584 aplikasyon.",
-      "of": "555db8cd",
+      "t": "Nan sis inivèsite piblik ki pi byen klase nan NC yo, kandida Carmel Christian School yo te admèt nan yon to konbine 58.3% sou senk dènye pwomosyon ki antre yo — 402 admisyon sou 689 aplikasyon.",
+      "of": "faf050c4",
       "at": [
         "carmel-christian:ncAdmissions.headline"
       ]
     },
     {
-      "t": "UNC-Chapel Hill se sa ki difisil la: 25.0% nan otòn 2025 — 4 sou 16 — yon ti jan anba 30.8% NC State la. Kat lòt yo te soti 57–100%. Sa se chif sistèm UNC leta a pibliye, se pa chif lekòl la menm.",
-      "of": "57d5ef5f",
+      "t": "UNC-Chapel Hill se sa ki difisil la: 23.3% nan otòn 2026 — 7 sou 30 — kont to ki pi wo anpil nan inivèsite ki mwens selektif yo. Sa se chif sistèm UNC leta a pibliye, se pa chif lekòl la menm.",
+      "of": "9485dabb",
       "at": [
         "carmel-christian:ncAdmissions.subhead"
       ]
     },
     {
-      "t": "to admisyon konbine — 346 sou 584 nan senk pwomosyon sa yo",
-      "of": "be1aa1d2",
+      "t": "to admisyon konbine — 402 sou 689 nan senk pwomosyon sa yo",
+      "of": "b17049cb",
       "at": [
         "carmel-christian:ncAdmissions.stats[1].label"
       ]
     },
     {
-      "t": "nan UNC-Chapel Hill — 4 sou 16 nan otòn 2025, pi ba nan sis yo ane sa a",
-      "of": "918651e7",
+      "t": "nan UNC-Chapel Hill — 7 sou 30 nan otòn 2026, pi ba nan sis yo ane sa a",
+      "of": "20025cb9",
       "at": [
         "carmel-christian:ncAdmissions.stats[2].label"
       ]
     },
     {
-      "t": "te resevwa plis aplikasyon nan otòn 2025 (31)",
-      "of": "be25dcfc",
+      "t": "te resevwa plis aplikasyon nan otòn 2026 (44)",
+      "of": "ffb94eeb",
       "at": [
         "carmel-christian:ncAdmissions.stats[3].label"
       ]
@@ -10655,38 +10649,38 @@
       ]
     },
     {
-      "t": "Nan sis inivèsite piblik ki pi byen klase nan NC yo, kandida Hickory Grove Christian School yo te admèt nan yon to konbine 74.9% sou senk dènye pwomosyon ki antre yo — 256 admisyon sou 342 aplikasyon.",
-      "of": "031cb01f",
+      "t": "Nan sis inivèsite piblik ki pi byen klase nan NC yo, kandida Hickory Grove Christian School yo te admèt nan yon to konbine 72.2% sou senk dènye pwomosyon ki antre yo — 267 admisyon sou 370 aplikasyon.",
+      "of": "5df8cdf5",
       "at": [
         "hickory-grove-christian:ncAdmissions.headline"
       ]
     },
     {
-      "t": "UNC-Chapel Hill se sa ki difisil la: 20.0% nan otòn 2025 — 2 sou 10 — kont to ki pi wo anpil nan inivèsite ki mwens selektif yo. Sa se chif sistèm UNC leta a pibliye, se pa chif lekòl la menm.",
-      "of": "d2c2212b",
+      "t": "UNC-Chapel Hill se sa ki difisil la: 25.0% nan otòn 2026 — 4 sou 16 — kont to ki pi wo anpil nan inivèsite ki mwens selektif yo. Sa se chif sistèm UNC leta a pibliye, se pa chif lekòl la menm.",
+      "of": "9dcd5ba9",
       "at": [
         "hickory-grove-christian:ncAdmissions.subhead"
       ]
     },
     {
-      "t": "to admisyon konbine — 256 sou 342 nan senk pwomosyon sa yo",
-      "of": "ca4ed73c",
+      "t": "to admisyon konbine — 267 sou 370 nan senk pwomosyon sa yo",
+      "of": "c4ebe4a5",
       "at": [
         "hickory-grove-christian:ncAdmissions.stats[1].label"
       ]
     },
     {
-      "t": "nan UNC-Chapel Hill — 2 sou 10 nan otòn 2025, pi ba nan sis yo ane sa a",
-      "of": "138cb23b",
+      "t": "nan UNC-Chapel Hill — 4 sou 16 nan otòn 2026, pi ba nan sis yo ane sa a",
+      "of": "c01e8030",
       "at": [
         "hickory-grove-christian:ncAdmissions.stats[2].label"
       ]
     },
     {
-      "t": "Piedmont Triad · pi wo nan sis yo nan otòn 2025, egal ak East Carolina University",
-      "of": "ae55cd56",
+      "t": "te resevwa plis aplikasyon nan otòn 2026 (29)",
+      "of": "4d9528d4",
       "at": [
-        "hickory-grove-christian:ncAdmissions.universities[5].note"
+        "hickory-grove-christian:ncAdmissions.stats[3].label"
       ]
     },
     {
@@ -11488,36 +11482,36 @@
       ]
     },
     {
-      "t": "Nan sis inivèsite piblik ki pi byen klase nan NC yo, kandida Gaston Day School yo te admèt nan yon to konbine 57.9% sou senk dènye pwomosyon ki antre yo — 140 admisyon sou 242 aplikasyon.",
-      "of": "30322e8c",
+      "t": "Nan sis inivèsite piblik ki pi byen klase nan NC yo, kandida Gaston Day School yo te admèt nan yon to konbine 62.2% sou senk dènye pwomosyon ki antre yo — 150 admisyon sou 241 aplikasyon.",
+      "of": "accea45b",
       "at": [
         "gaston-day:ncAdmissions.headline"
       ]
     },
     {
-      "t": "UNC-Chapel Hill se sa ki difisil la: 27.3% nan otòn 2025 — 3 sou 11 — kont to ki pi wo anpil nan inivèsite ki mwens selektif yo. Sa se chif sistèm UNC leta a pibliye, se pa chif lekòl la menm.",
-      "of": "55fc96a3",
+      "t": "NC State University se sa ki difisil la: 54.5% nan otòn 2026 — 6 sou 11 — kont to ki pi wo nan senk lòt inivèsite yo. Sa se chif sistèm UNC leta a pibliye, se pa chif lekòl la menm.",
+      "of": "6b5a125d",
       "at": [
         "gaston-day:ncAdmissions.subhead"
       ]
     },
     {
-      "t": "to admisyon konbine — 140 sou 242 nan senk pwomosyon sa yo",
-      "of": "688feeb5",
+      "t": "to admisyon konbine — 150 sou 241 nan senk pwomosyon sa yo",
+      "of": "12fa60e3",
       "at": [
         "gaston-day:ncAdmissions.stats[1].label"
       ]
     },
     {
-      "t": "nan UNC-Chapel Hill — 3 sou 11 nan otòn 2025, pi ba nan sis yo ane sa a",
-      "of": "9e8607b3",
+      "t": "nan NC State University — 6 sou 11 nan otòn 2026, pi ba nan sis yo ane sa a",
+      "of": "aaca3f3e",
       "at": [
         "gaston-day:ncAdmissions.stats[2].label"
       ]
     },
     {
-      "t": "te resevwa plis aplikasyon nan otòn 2025 (15)",
-      "of": "67c3defa",
+      "t": "te resevwa plis aplikasyon nan otòn 2026 (11)",
+      "of": "e50cefd5",
       "at": [
         "gaston-day:ncAdmissions.stats[3].label"
       ]

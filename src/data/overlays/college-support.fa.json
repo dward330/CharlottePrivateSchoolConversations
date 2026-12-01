@@ -3,22 +3,23 @@
   "lang": "fa",
   "strings": [
     {
-      "t": "در شش دانشگاه دولتی برتر NC، متقاضیان Providence Day School در پنج دورهٔ ورودی اخیر با نرخ تجمیعی 51.1% پذیرفته شدند — 499 پذیرش از 977 درخواست.",
-      "of": "6160090d",
+      "t": "در شش دانشگاه دولتی برتر NC، متقاضیان Providence Day School در پنج دورهٔ ورودی اخیر با نرخ تجمیعی 52.1% پذیرفته شدند — 538 پذیرش از 1,033 درخواست.",
+      "of": "b556ba2a",
       "at": [
         "providence-day:ncAdmissions.headline"
       ]
     },
     {
-      "t": "NC State University دشوارترین است: 32.4% در پاییز 2025 — 23 از 71 — در برابر نرخ‌های بسیار بالاتر در دانشگاه‌های کم‌گزینش‌تر. اینها ارقام سامانهٔ UNC است که ایالت منتشر کرده، نه ارقام خودِ مدرسه.",
-      "of": "cf61d66d",
+      "t": "NC State University دشوارترین است: 32.1% در پاییز 2026 — 18 از 56 — در برابر نرخ‌های بالاتر در پنج دانشگاه دیگر. اینها ارقام سامانهٔ UNC است که ایالت منتشر کرده، نه ارقام خودِ مدرسه.",
+      "of": "756155e7",
       "at": [
-        "providence-day:ncAdmissions.subhead"
+        "providence-day:ncAdmissions.subhead",
+        "charlotte-latin:ncAdmissions.subhead"
       ]
     },
     {
-      "t": "درخواست به شش دانشگاه، پاییز 2021–2025",
-      "of": "bd6703ca",
+      "t": "درخواست به شش دانشگاه، پاییز 2022–2026",
+      "of": "89af6b3c",
       "at": [
         "providence-day:ncAdmissions.stats[0].label",
         "charlotte-latin:ncAdmissions.stats[0].label",
@@ -34,22 +35,23 @@
       ]
     },
     {
-      "t": "نرخ پذیرش تجمیعی — 499 از 977 در آن پنج دوره",
-      "of": "679fe477",
+      "t": "نرخ پذیرش تجمیعی — 538 از 1,033 در آن پنج دوره",
+      "of": "42d99d51",
       "at": [
         "providence-day:ncAdmissions.stats[1].label"
       ]
     },
     {
-      "t": "در NC State University — یعنی 23 از 71 در پاییز 2025، پایین‌ترینِ این شش در آن سال",
-      "of": "264c252e",
+      "t": "در NC State University — یعنی 18 از 56 در پاییز 2026، پایین‌ترینِ این شش در آن سال",
+      "of": "c0905aa4",
       "at": [
-        "providence-day:ncAdmissions.stats[2].label"
+        "providence-day:ncAdmissions.stats[2].label",
+        "charlotte-latin:ncAdmissions.stats[2].label"
       ]
     },
     {
-      "t": "بیشترین درخواست را در پاییز 2025 داشت (103)",
-      "of": "884365c8",
+      "t": "بیشترین درخواست را در پاییز 2026 داشت (87)",
+      "of": "6c65f144",
       "at": [
         "providence-day:ncAdmissions.stats[3].label"
       ]
@@ -59,15 +61,23 @@
       "of": "e4fbefd6",
       "at": [
         "providence-day:ncAdmissions.universities[0].note",
-        "charlotte-country-day:ncAdmissions.universities[0].note"
+        "charlotte-latin:ncAdmissions.universities[0].note",
+        "charlotte-catholic:ncAdmissions.universities[0].note",
+        "charlotte-country-day:ncAdmissions.universities[0].note",
+        "davidson-day:ncAdmissions.universities[0].note",
+        "gaston-day:ncAdmissions.universities[0].note"
       ]
     },
     {
-      "t": "دانشگاه مادر STEM · Raleigh · پایین‌ترینِ این شش در پاییز 2025",
-      "of": "e9a436de",
+      "t": "دانشگاه مادر STEM · Raleigh · پایین‌ترینِ این شش در پاییز 2026",
+      "of": "e8a4354b",
       "at": [
         "providence-day:ncAdmissions.universities[1].note",
-        "charlotte-country-day:ncAdmissions.universities[1].note"
+        "charlotte-latin:ncAdmissions.universities[1].note",
+        "charlotte-catholic:ncAdmissions.universities[1].note",
+        "charlotte-country-day:ncAdmissions.universities[1].note",
+        "davidson-day:ncAdmissions.universities[1].note",
+        "gaston-day:ncAdmissions.universities[1].note"
       ]
     },
     {
@@ -75,10 +85,11 @@
       "of": "80c3cf73",
       "at": [
         "providence-day:ncAdmissions.universities[2].note",
-        "charlotte-latin:ncAdmissions.universities[2].note",
         "charlotte-christian:ncAdmissions.universities[2].note",
         "charlotte-catholic:ncAdmissions.universities[2].note",
         "charlotte-country-day:ncAdmissions.universities[2].note",
+        "cannon:ncAdmissions.universities[2].note",
+        "covenant-day:ncAdmissions.universities[2].note",
         "davidson-day:ncAdmissions.universities[2].note",
         "carmel-christian:ncAdmissions.universities[2].note",
         "hickory-grove-christian:ncAdmissions.universities[2].note",
@@ -86,13 +97,12 @@
       ]
     },
     {
-      "t": "Greenville · شرق کارولینای شمالی",
-      "of": "3fca8b24",
+      "t": "Greenville · شرق کارولینای شمالی · بالاترینِ این شش در پاییز 2026",
+      "of": "f381b786",
       "at": [
         "providence-day:ncAdmissions.universities[3].note",
-        "charlotte-christian:ncAdmissions.universities[3].note",
-        "cannon:ncAdmissions.universities[3].note",
         "covenant-day:ncAdmissions.universities[3].note",
+        "carmel-christian:ncAdmissions.universities[3].note",
         "hickory-grove-christian:ncAdmissions.universities[3].note"
       ]
     },
@@ -114,16 +124,24 @@
       ]
     },
     {
-      "t": "Piedmont Triad · بالاترینِ این شش در پاییز 2025",
-      "of": "fb2f93e2",
+      "t": "Piedmont Triad",
+      "of": "91680e35",
       "at": [
         "providence-day:ncAdmissions.universities[5].note",
-        "charlotte-christian:ncAdmissions.universities[5].note"
+        "charlotte-latin:ncAdmissions.universities[5].note",
+        "charlotte-christian:ncAdmissions.universities[5].note",
+        "charlotte-catholic:ncAdmissions.universities[5].note",
+        "charlotte-country-day:ncAdmissions.universities[5].note",
+        "cannon:ncAdmissions.universities[5].note",
+        "covenant-day:ncAdmissions.universities[5].note",
+        "carmel-christian:ncAdmissions.universities[5].note",
+        "hickory-grove-christian:ncAdmissions.universities[5].note",
+        "gaston-day:ncAdmissions.universities[5].note"
       ]
     },
     {
-      "t": "هر سطر را یک رقم مشترک بخوانید. این نرخی است که آن دانشگاه متقاضیان این مدرسه را پذیرفته است. این نرخ پذیرش کلی دانشگاه نیست و نشان نمی‌دهد خودِ مدرسه چقدر گزینشی است. درخواست/پذیرفته مربوط به دورهٔ ورودی پاییز 2025 است. ستون 5 ساله پاییز 2021–2025 را به‌صورت مجموع(پذیرفته)/مجموع(درخواست) تجمیع می‌کند، بنابراین سالی با متقاضیان زیاد بیشتر از سالی با متقاضیان کم به حساب می‌آید. شمارها کنار هر نرخ آمده‌اند، چون چند خانه تک‌رقمی است.",
-      "of": "4c4dd378",
+      "t": "هر سطر را یک رقم مشترک بخوانید. این نرخی است که آن دانشگاه متقاضیان این مدرسه را پذیرفته است. این نرخ پذیرش کلی دانشگاه نیست و نشان نمی‌دهد خودِ مدرسه چقدر گزینشی است. درخواست/پذیرفته مربوط به دورهٔ ورودی پاییز 2026 است. ستون 5 ساله پاییز 2022–2026 را به‌صورت مجموع(پذیرفته)/مجموع(درخواست) تجمیع می‌کند، بنابراین سالی با متقاضیان زیاد بیشتر از سالی با متقاضیان کم به حساب می‌آید. شمارها کنار هر نرخ آمده‌اند، چون چند خانه تک‌رقمی است.",
+      "of": "f4fae47f",
       "at": [
         "providence-day:ncAdmissions.methodNote",
         "charlotte-latin:ncAdmissions.methodNote",
@@ -1747,93 +1765,39 @@
       ]
     },
     {
-      "t": "در شش دانشگاه دولتی برتر NC، متقاضیان Charlotte Latin School در پنج دورهٔ ورودی اخیر با نرخ تجمیعی 45.5% پذیرفته شدند — 334 پذیرش از 734 درخواست.",
-      "of": "d2183318",
+      "t": "در شش دانشگاه دولتی برتر NC، متقاضیان Charlotte Latin School در پنج دورهٔ ورودی اخیر با نرخ تجمیعی 45.2% پذیرفته شدند — 354 پذیرش از 783 درخواست.",
+      "of": "2302b0a1",
       "at": [
         "charlotte-latin:ncAdmissions.headline"
       ]
     },
     {
-      "t": "UNC-Chapel Hill دشوارترین است: 33.3% در پاییز 2025 — 23 از 69 — اندکی پایین‌تر از 34.3% در NC State. چهار دانشگاه دیگر در بازهٔ 52–100% بودند. اینها ارقام سامانهٔ UNC است که ایالت منتشر کرده، نه ارقام خودِ مدرسه.",
-      "of": "d09204bd",
-      "at": [
-        "charlotte-latin:ncAdmissions.subhead"
-      ]
-    },
-    {
-      "t": "نرخ پذیرش تجمیعی — 334 از 734 در آن پنج دوره",
-      "of": "6cfab420",
+      "t": "نرخ پذیرش تجمیعی — 354 از 783 در آن پنج دوره",
+      "of": "24f8d22c",
       "at": [
         "charlotte-latin:ncAdmissions.stats[1].label"
       ]
     },
     {
-      "t": "در UNC-Chapel Hill — یعنی 23 از 69 در پاییز 2025، پایین‌ترینِ این شش در آن سال",
-      "of": "d8e24898",
+      "t": "بیشترین درخواست را در پاییز 2026 داشت (63)",
+      "of": "5cef6e26",
       "at": [
-        "charlotte-latin:ncAdmissions.stats[2].label"
+        "charlotte-latin:ncAdmissions.stats[3].label"
       ]
     },
     {
-      "t": "بیشترین درخواست را در پاییز 2025 داشت (69)",
-      "of": "3df062ff",
+      "t": "پردیس شهر خود · بالاترینِ این شش در پاییز 2026، هم‌رتبه با East Carolina University و UNC Greensboro",
+      "of": "fce14a20",
       "at": [
-        "charlotte-latin:ncAdmissions.stats[3].label",
-        "charlotte-country-day:ncAdmissions.stats[3].label"
+        "charlotte-latin:ncAdmissions.universities[2].note"
       ]
     },
     {
-      "t": "دانشگاه مادر · Chapel Hill · پایین‌ترینِ این شش در پاییز 2025",
-      "of": "86a529a7",
-      "at": [
-        "charlotte-latin:ncAdmissions.universities[0].note",
-        "charlotte-christian:ncAdmissions.universities[0].note",
-        "charlotte-catholic:ncAdmissions.universities[0].note",
-        "cannon:ncAdmissions.universities[0].note",
-        "covenant-day:ncAdmissions.universities[0].note",
-        "davidson-day:ncAdmissions.universities[0].note",
-        "carmel-christian:ncAdmissions.universities[0].note",
-        "hickory-grove-christian:ncAdmissions.universities[0].note",
-        "gaston-day:ncAdmissions.universities[0].note"
-      ]
-    },
-    {
-      "t": "دانشگاه مادر STEM · Raleigh",
-      "of": "30c46415",
-      "at": [
-        "charlotte-latin:ncAdmissions.universities[1].note",
-        "charlotte-christian:ncAdmissions.universities[1].note",
-        "charlotte-catholic:ncAdmissions.universities[1].note",
-        "cannon:ncAdmissions.universities[1].note",
-        "covenant-day:ncAdmissions.universities[1].note",
-        "davidson-day:ncAdmissions.universities[1].note",
-        "carmel-christian:ncAdmissions.universities[1].note",
-        "hickory-grove-christian:ncAdmissions.universities[1].note",
-        "gaston-day:ncAdmissions.universities[1].note"
-      ]
-    },
-    {
-      "t": "Greenville · شرق کارولینای شمالی · بالاترینِ این شش در پاییز 2025، هم‌رتبه با UNC Greensboro",
-      "of": "a93f15c1",
+      "t": "Greenville · شرق کارولینای شمالی",
+      "of": "3fca8b24",
       "at": [
         "charlotte-latin:ncAdmissions.universities[3].note",
-        "davidson-day:ncAdmissions.universities[3].note",
-        "carmel-christian:ncAdmissions.universities[3].note",
-        "gaston-day:ncAdmissions.universities[3].note"
-      ]
-    },
-    {
-      "t": "Piedmont Triad",
-      "of": "91680e35",
-      "at": [
-        "charlotte-latin:ncAdmissions.universities[5].note",
-        "charlotte-catholic:ncAdmissions.universities[5].note",
-        "charlotte-country-day:ncAdmissions.universities[5].note",
-        "cannon:ncAdmissions.universities[5].note",
-        "covenant-day:ncAdmissions.universities[5].note",
-        "davidson-day:ncAdmissions.universities[5].note",
-        "carmel-christian:ncAdmissions.universities[5].note",
-        "gaston-day:ncAdmissions.universities[5].note"
+        "davidson-day:ncAdmissions.universities[3].note"
       ]
     },
     {
@@ -2902,38 +2866,70 @@
       ]
     },
     {
-      "t": "در شش دانشگاه دولتی برتر NC، متقاضیان Charlotte Christian School در پنج دورهٔ ورودی اخیر با نرخ تجمیعی 54.8% پذیرفته شدند — 382 پذیرش از 697 درخواست.",
-      "of": "98f4e24d",
+      "t": "در شش دانشگاه دولتی برتر NC، متقاضیان Charlotte Christian School در پنج دورهٔ ورودی اخیر با نرخ تجمیعی 54.7% پذیرفته شدند — 387 پذیرش از 707 درخواست.",
+      "of": "56eac92f",
       "at": [
         "charlotte-christian:ncAdmissions.headline"
       ]
     },
     {
-      "t": "UNC-Chapel Hill دشوارترین است: 26.3% در پاییز 2025 — 10 از 38 — در برابر نرخ‌های بسیار بالاتر در دانشگاه‌های کم‌گزینش‌تر. اینها ارقام سامانهٔ UNC است که ایالت منتشر کرده، نه ارقام خودِ مدرسه.",
-      "of": "f0de089b",
+      "t": "UNC-Chapel Hill دشوارترین است: 23.3% در پاییز 2026 — 10 از 43 — کمی پایین‌تر از 32.7% در NC State. چهار دانشگاه دیگر در بازهٔ 74–100% بودند. اینها ارقام سامانهٔ UNC است که ایالت منتشر کرده، نه ارقام خودِ مدرسه.",
+      "of": "99509264",
       "at": [
         "charlotte-christian:ncAdmissions.subhead"
       ]
     },
     {
-      "t": "نرخ پذیرش تجمیعی — 382 از 697 در آن پنج دوره",
-      "of": "786b5c5f",
+      "t": "نرخ پذیرش تجمیعی — 387 از 707 در آن پنج دوره",
+      "of": "55d0bd80",
       "at": [
         "charlotte-christian:ncAdmissions.stats[1].label"
       ]
     },
     {
-      "t": "در UNC-Chapel Hill — یعنی 10 از 38 در پاییز 2025، پایین‌ترینِ این شش در آن سال",
-      "of": "72f91a2c",
+      "t": "در UNC-Chapel Hill — یعنی 10 از 43 در پاییز 2026، پایین‌ترینِ این شش در آن سال",
+      "of": "fdbf1c85",
       "at": [
         "charlotte-christian:ncAdmissions.stats[2].label"
       ]
     },
     {
-      "t": "بیشترین درخواست را در پاییز 2025 داشت (38)",
-      "of": "ba101061",
+      "t": "بیشترین درخواست را در پاییز 2026 داشت (52)",
+      "of": "f855f252",
       "at": [
         "charlotte-christian:ncAdmissions.stats[3].label"
+      ]
+    },
+    {
+      "t": "دانشگاه مادر · Chapel Hill · پایین‌ترینِ این شش در پاییز 2026",
+      "of": "87a52b3a",
+      "at": [
+        "charlotte-christian:ncAdmissions.universities[0].note",
+        "cannon:ncAdmissions.universities[0].note",
+        "covenant-day:ncAdmissions.universities[0].note",
+        "carmel-christian:ncAdmissions.universities[0].note",
+        "hickory-grove-christian:ncAdmissions.universities[0].note"
+      ]
+    },
+    {
+      "t": "دانشگاه مادر STEM · Raleigh",
+      "of": "30c46415",
+      "at": [
+        "charlotte-christian:ncAdmissions.universities[1].note",
+        "cannon:ncAdmissions.universities[1].note",
+        "covenant-day:ncAdmissions.universities[1].note",
+        "carmel-christian:ncAdmissions.universities[1].note",
+        "hickory-grove-christian:ncAdmissions.universities[1].note"
+      ]
+    },
+    {
+      "t": "Greenville · شرق کارولینای شمالی · بالاترینِ این شش در پاییز 2026، هم‌رتبه با UNC Greensboro",
+      "of": "d79d4644",
+      "at": [
+        "charlotte-christian:ncAdmissions.universities[3].note",
+        "charlotte-catholic:ncAdmissions.universities[3].note",
+        "cannon:ncAdmissions.universities[3].note",
+        "gaston-day:ncAdmissions.universities[3].note"
       ]
     },
     {
@@ -3962,46 +3958,38 @@
       ]
     },
     {
-      "t": "در شش دانشگاه دولتی برتر NC، متقاضیان Charlotte Catholic High School در پنج دورهٔ ورودی اخیر با نرخ تجمیعی 56.0% پذیرفته شدند — 1,175 پذیرش از 2,100 درخواست.",
-      "of": "bd1d168f",
+      "t": "در شش دانشگاه دولتی برتر NC، متقاضیان Charlotte Catholic High School در پنج دورهٔ ورودی اخیر با نرخ تجمیعی 56.0% پذیرفته شدند — 1,175 پذیرش از 2,098 درخواست.",
+      "of": "6506823d",
       "at": [
         "charlotte-catholic:ncAdmissions.headline"
       ]
     },
     {
-      "t": "UNC-Chapel Hill دشوارترین است: 23.3% در پاییز 2025 — 24 از 103 — کمی پایین‌تر از 27.7% در NC State. چهار دانشگاه دیگر در بازهٔ 68–98% بودند. اینها ارقام سامانهٔ UNC است که ایالت منتشر کرده، نه ارقام خودِ مدرسه.",
-      "of": "64c15eb0",
+      "t": "NC State University دشوارترین است: 30.2% در پاییز 2026 — 42 از 139 — کمی پایین‌تر از 35.6% در UNC-Chapel Hill. چهار دانشگاه دیگر در بازهٔ 75–100% بودند. اینها ارقام سامانهٔ UNC است که ایالت منتشر کرده، نه ارقام خودِ مدرسه.",
+      "of": "e194d6bf",
       "at": [
         "charlotte-catholic:ncAdmissions.subhead"
       ]
     },
     {
-      "t": "نرخ پذیرش تجمیعی — 1,175 از 2,100 در آن پنج دوره",
-      "of": "933748c1",
+      "t": "نرخ پذیرش تجمیعی — 1,175 از 2,098 در آن پنج دوره",
+      "of": "5fd48ecb",
       "at": [
         "charlotte-catholic:ncAdmissions.stats[1].label"
       ]
     },
     {
-      "t": "در UNC-Chapel Hill — یعنی 24 از 103 در پاییز 2025، پایین‌ترینِ این شش در آن سال",
-      "of": "42a46f76",
+      "t": "در NC State University — یعنی 42 از 139 در پاییز 2026، پایین‌ترینِ این شش در آن سال",
+      "of": "6cb92ef9",
       "at": [
         "charlotte-catholic:ncAdmissions.stats[2].label"
       ]
     },
     {
-      "t": "بیشترین درخواست را در پاییز 2025 داشت (141)",
-      "of": "a78a3c92",
+      "t": "بیشترین درخواست را در پاییز 2026 داشت (139)",
+      "of": "30ca224e",
       "at": [
         "charlotte-catholic:ncAdmissions.stats[3].label"
-      ]
-    },
-    {
-      "t": "Greenville · شرق کارولینای شمالی · بالاترینِ این شش در پاییز 2025",
-      "of": "f281b5f3",
-      "at": [
-        "charlotte-catholic:ncAdmissions.universities[3].note",
-        "charlotte-country-day:ncAdmissions.universities[3].note"
       ]
     },
     {
@@ -5431,31 +5419,45 @@
       ]
     },
     {
-      "t": "در شش دانشگاه دولتی برتر NC، متقاضیان Charlotte Country Day School در پنج دورهٔ ورودی اخیر با نرخ تجمیعی 46.7% پذیرفته شدند — 328 پذیرش از 702 درخواست.",
-      "of": "ddd3a8b3",
+      "t": "در شش دانشگاه دولتی برتر NC، متقاضیان Charlotte Country Day School در پنج دورهٔ ورودی اخیر با نرخ تجمیعی 46.8% پذیرفته شدند — 344 پذیرش از 735 درخواست.",
+      "of": "0c386436",
       "at": [
         "charlotte-country-day:ncAdmissions.headline"
       ]
     },
     {
-      "t": "NC State University دشوارترین است: 22.9% در پاییز 2025 — 11 از 48 — کمی پایین‌تر از 29.0% در UNC-Chapel Hill. چهار دانشگاه دیگر در بازهٔ 59–100% بودند. اینها ارقام سامانهٔ UNC است که ایالت منتشر کرده، نه ارقام خودِ مدرسه.",
-      "of": "cb342baa",
+      "t": "NC State University دشوارترین است: 27.8% در پاییز 2026 — 10 از 36 — در برابر نرخ‌های بالاتر در پنج دانشگاه دیگر. اینها ارقام سامانهٔ UNC است که ایالت منتشر کرده، نه ارقام خودِ مدرسه.",
+      "of": "782d64da",
       "at": [
         "charlotte-country-day:ncAdmissions.subhead"
       ]
     },
     {
-      "t": "نرخ پذیرش تجمیعی — 328 از 702 در آن پنج دوره",
-      "of": "f0709b02",
+      "t": "نرخ پذیرش تجمیعی — 344 از 735 در آن پنج دوره",
+      "of": "371df3e6",
       "at": [
         "charlotte-country-day:ncAdmissions.stats[1].label"
       ]
     },
     {
-      "t": "در NC State University — یعنی 11 از 48 در پاییز 2025، پایین‌ترینِ این شش در آن سال",
-      "of": "c029c143",
+      "t": "در NC State University — یعنی 10 از 36 در پاییز 2026، پایین‌ترینِ این شش در آن سال",
+      "of": "f1cd9556",
       "at": [
         "charlotte-country-day:ncAdmissions.stats[2].label"
+      ]
+    },
+    {
+      "t": "بیشترین درخواست را در پاییز 2026 داشت (66)",
+      "of": "e0f6f9b7",
+      "at": [
+        "charlotte-country-day:ncAdmissions.stats[3].label"
+      ]
+    },
+    {
+      "t": "Greenville · شرق کارولینای شمالی · بالاترینِ این شش در پاییز 2026، هم‌رتبه با UNC Charlotte و UNC Greensboro",
+      "of": "47f0387b",
+      "at": [
+        "charlotte-country-day:ncAdmissions.universities[3].note"
       ]
     },
     {
@@ -5972,8 +5974,8 @@
       ]
     },
     {
-      "t": "دورهٔ 2026 — با 141 دانش‌آموز سال آخر — در 70 مؤسسه در 24 ایالت، واشنگتن دی‌سی و کانادا ثبت‌نام کرد. تنها UNC–Chapel Hill، شمار 32 نفر از آنان را پذیرفت، افزایشی نسبت به 23 نفر به شمار مدرسه (داده‌های ایالت برای پاییز 2025 عدد 20 را نشان می‌دهد).",
-      "of": "a18230cf",
+      "t": "دورهٔ 2026 — با 141 دانش‌آموز سال آخر — در 70 مؤسسه در 24 ایالت، واشنگتن دی‌سی و کانادا ثبت‌نام کرد. تنها UNC–Chapel Hill، شمار 32 نفر از آنان را پذیرفت، افزایشی نسبت به 23 نفر به شمار مدرسه. داده‌های ایالت برای پاییز 2026 عدد 31 را نشان می‌دهد.",
+      "of": "6ca468c9",
       "at": [
         "charlotte-country-day:outcomes.headline"
       ]
@@ -6021,8 +6023,8 @@
       ]
     },
     {
-      "t": "دانش‌آموز سال آخر پذیرفته‌شده در UNC–Chapel Hill (افزایش از 23 به شمار مدرسه؛ داده‌های ایالت برای پاییز 2025 عدد 20 را نشان می‌دهد)",
-      "of": "0d9ce8b1",
+      "t": "دانش‌آموز سال آخر پذیرفته‌شده در UNC–Chapel Hill (افزایش از 23 به شمار مدرسه؛ داده‌های ایالت برای پاییز 2026 عدد 31 را نشان می‌دهد)",
+      "of": "9104d838",
       "at": [
         "charlotte-country-day:outcomes.stats[2].label"
       ]
@@ -6196,8 +6198,8 @@
       ]
     },
     {
-      "t": "**یک مسیر پررنگ به UNC–Chapel Hill** — UNC–Chapel Hill، شمار 32 دانش‌آموز سال آخر دورهٔ 2026 را پذیرفت. این افزایشی از 23 به شمار مدرسه است؛ داده‌های ایالت برای پاییز 2025 عدد 20 را نشان می‌دهد. مدرسه همچنین در کل 34 دریافت‌کنندهٔ Morehead-Cain برمی‌شمارد. به این یک پیوند پایدار Jefferson Scholar با UVA و یک دهه انتصاب در دانشکده‌های نظامی را بیفزایید.",
-      "of": "b2594521",
+      "t": "**یک مسیر پررنگ به UNC–Chapel Hill** — UNC–Chapel Hill، شمار 32 دانش‌آموز سال آخر دورهٔ 2026 را پذیرفت، افزایشی نسبت به 23 نفر به شمار مدرسه. داده‌های ایالت برای پاییز 2026 عدد 31 را نشان می‌دهد. مدرسه همچنین در کل 34 دریافت‌کنندهٔ Morehead-Cain برمی‌شمارد. به این یک پیوند پایدار Jefferson Scholar با UVA و یک دهه انتصاب در دانشکده‌های نظامی را بیفزایید.",
+      "of": "dd768f20",
       "at": [
         "charlotte-country-day:edge.levers[1].items[2]"
       ]
@@ -6513,45 +6515,38 @@
       ]
     },
     {
-      "t": "در شش دانشگاه دولتی برتر NC، متقاضیان Cannon School در پنج دورهٔ ورودی اخیر با نرخ تجمیعی 60.8% پذیرفته شدند — 479 پذیرش از 788 درخواست.",
-      "of": "d5b76392",
+      "t": "در شش دانشگاه دولتی برتر NC، متقاضیان Cannon School در پنج دورهٔ ورودی اخیر با نرخ تجمیعی 61.8% پذیرفته شدند — 497 پذیرش از 804 درخواست.",
+      "of": "f7dd0584",
       "at": [
         "cannon:ncAdmissions.headline"
       ]
     },
     {
-      "t": "UNC-Chapel Hill دشوارترین است: 31.7% در پاییز 2025 — 20 از 63 — در برابر نرخ‌های بسیار بالاتر در دانشگاه‌های کم‌گزینش‌تر. اینها ارقام سامانهٔ UNC است که ایالت منتشر کرده، نه ارقام خودِ مدرسه.",
-      "of": "829ec004",
+      "t": "UNC-Chapel Hill دشوارترین است: 30.0% در پاییز 2026 — 15 از 50 — در برابر نرخ‌های بسیار بالاتر در دانشگاه‌های کم‌گزینش‌تر. اینها ارقام سامانهٔ UNC است که ایالت منتشر کرده، نه ارقام خودِ مدرسه.",
+      "of": "8d2f45df",
       "at": [
         "cannon:ncAdmissions.subhead"
       ]
     },
     {
-      "t": "نرخ پذیرش تجمیعی — 479 از 788 در آن پنج دوره",
-      "of": "2127adad",
+      "t": "نرخ پذیرش تجمیعی — 497 از 804 در آن پنج دوره",
+      "of": "7caf5f2c",
       "at": [
         "cannon:ncAdmissions.stats[1].label"
       ]
     },
     {
-      "t": "در UNC-Chapel Hill — یعنی 20 از 63 در پاییز 2025، پایین‌ترینِ این شش در آن سال",
-      "of": "b40911ff",
+      "t": "در UNC-Chapel Hill — یعنی 15 از 50 در پاییز 2026، پایین‌ترینِ این شش در آن سال",
+      "of": "ec7470d6",
       "at": [
         "cannon:ncAdmissions.stats[2].label"
       ]
     },
     {
-      "t": "بیشترین درخواست را در پاییز 2025 داشت (63)",
-      "of": "ba092b19",
+      "t": "بیشترین درخواست را در پاییز 2026 داشت (50)",
+      "of": "145a9b94",
       "at": [
         "cannon:ncAdmissions.stats[3].label"
-      ]
-    },
-    {
-      "t": "پردیس شهر خود · بالاترینِ این شش در پاییز 2025، هم‌رتبه با East Carolina University و UNC Greensboro",
-      "of": "c0bba457",
-      "at": [
-        "cannon:ncAdmissions.universities[2].note"
       ]
     },
     {
@@ -7497,45 +7492,38 @@
       ]
     },
     {
-      "t": "در شش دانشگاه دولتی برتر NC، متقاضیان Covenant Day School در پنج دورهٔ ورودی اخیر با نرخ تجمیعی 60.2% پذیرفته شدند — 300 پذیرش از 498 درخواست.",
-      "of": "7a71f402",
+      "t": "در شش دانشگاه دولتی برتر NC، متقاضیان Covenant Day School در پنج دورهٔ ورودی اخیر با نرخ تجمیعی 59.9% پذیرفته شدند — 329 پذیرش از 549 درخواست.",
+      "of": "9b8734d5",
       "at": [
         "covenant-day:ncAdmissions.headline"
       ]
     },
     {
-      "t": "UNC-Chapel Hill دشوارترین است: 27.3% در پاییز 2025 — 9 از 33 — در برابر نرخ‌های بسیار بالاتر در دانشگاه‌های کم‌گزینش‌تر. اینها ارقام سامانهٔ UNC است که ایالت منتشر کرده، نه ارقام خودِ مدرسه.",
-      "of": "227b1381",
+      "t": "UNC-Chapel Hill دشوارترین است: 29.0% در پاییز 2026 — 9 از 31 — در برابر نرخ‌های بسیار بالاتر در دانشگاه‌های کم‌گزینش‌تر. اینها ارقام سامانهٔ UNC است که ایالت منتشر کرده، نه ارقام خودِ مدرسه.",
+      "of": "67a8ed55",
       "at": [
         "covenant-day:ncAdmissions.subhead"
       ]
     },
     {
-      "t": "نرخ پذیرش تجمیعی — 300 از 498 در آن پنج دوره",
-      "of": "cf23806a",
+      "t": "نرخ پذیرش تجمیعی — 329 از 549 در آن پنج دوره",
+      "of": "0fe88398",
       "at": [
         "covenant-day:ncAdmissions.stats[1].label"
       ]
     },
     {
-      "t": "در UNC-Chapel Hill — یعنی 9 از 33 در پاییز 2025، پایین‌ترینِ این شش در آن سال",
-      "of": "28e4f1ad",
+      "t": "در UNC-Chapel Hill — یعنی 9 از 31 در پاییز 2026، پایین‌ترینِ این شش در آن سال",
+      "of": "e48df52c",
       "at": [
         "covenant-day:ncAdmissions.stats[2].label"
       ]
     },
     {
-      "t": "بیشترین درخواست را در پاییز 2025 داشت (42)",
-      "of": "08d287a2",
+      "t": "بیشترین درخواست را در پاییز 2026 داشت (36)",
+      "of": "3b3b1274",
       "at": [
         "covenant-day:ncAdmissions.stats[3].label"
-      ]
-    },
-    {
-      "t": "پردیس شهر خود · بالاترینِ این شش در پاییز 2025",
-      "of": "0374c718",
-      "at": [
-        "covenant-day:ncAdmissions.universities[2].note"
       ]
     },
     {
@@ -8565,39 +8553,45 @@
       ]
     },
     {
-      "t": "در شش دانشگاه دولتی برتر NC، متقاضیان Davidson Day School در پنج دورهٔ ورودی اخیر با نرخ تجمیعی 58.8% پذیرفته شدند — 173 پذیرش از 294 درخواست.",
-      "of": "08d51ef3",
+      "t": "در شش دانشگاه دولتی برتر NC، متقاضیان Davidson Day School در پنج دورهٔ ورودی اخیر با نرخ تجمیعی 59.2% پذیرفته شدند — 171 پذیرش از 289 درخواست.",
+      "of": "678b53fe",
       "at": [
         "davidson-day:ncAdmissions.headline"
       ]
     },
     {
-      "t": "UNC-Chapel Hill دشوارترین است: 40.0% در پاییز 2025 — 10 از 25 — اندکی پایین‌تر از 42.9% در NC State. چهار دانشگاه دیگر در بازهٔ 78–100% بودند. اینها ارقام سامانهٔ UNC است که ایالت منتشر کرده، نه ارقام خودِ مدرسه.",
-      "of": "73dfa0a7",
+      "t": "NC State University دشوارترین است: 50.0% در پاییز 2026 — 9 از 18 — در برابر نرخ‌های بالاتر در پنج دانشگاه دیگر. اینها ارقام سامانهٔ UNC است که ایالت منتشر کرده، نه ارقام خودِ مدرسه.",
+      "of": "b2c51360",
       "at": [
         "davidson-day:ncAdmissions.subhead"
       ]
     },
     {
-      "t": "نرخ پذیرش تجمیعی — 173 از 294 در آن پنج دوره",
-      "of": "da44fa80",
+      "t": "نرخ پذیرش تجمیعی — 171 از 289 در آن پنج دوره",
+      "of": "f8a331a4",
       "at": [
         "davidson-day:ncAdmissions.stats[1].label"
       ]
     },
     {
-      "t": "در UNC-Chapel Hill — یعنی 10 از 25 در پاییز 2025، پایین‌ترینِ این شش در آن سال",
-      "of": "4a326382",
+      "t": "در NC State University — یعنی 9 از 18 در پاییز 2026، پایین‌ترینِ این شش در آن سال",
+      "of": "4fe27fb0",
       "at": [
         "davidson-day:ncAdmissions.stats[2].label"
       ]
     },
     {
-      "t": "بیشترین درخواست را در پاییز 2025 داشت (25)",
-      "of": "0a7352bf",
+      "t": "بیشترین درخواست را در پاییز 2026 داشت (19)",
+      "of": "c4f935bd",
       "at": [
-        "davidson-day:ncAdmissions.stats[3].label",
-        "hickory-grove-christian:ncAdmissions.stats[3].label"
+        "davidson-day:ncAdmissions.stats[3].label"
+      ]
+    },
+    {
+      "t": "Piedmont Triad · بالاترینِ این شش در پاییز 2026، هم‌رتبه با East Carolina University",
+      "of": "4b0088f7",
+      "at": [
+        "davidson-day:ncAdmissions.universities[5].note"
       ]
     },
     {
@@ -9637,36 +9631,36 @@
       ]
     },
     {
-      "t": "در شش دانشگاه دولتی برتر NC، متقاضیان Carmel Christian School در پنج دورهٔ ورودی اخیر با نرخ تجمیعی 59.2% پذیرفته شدند — 346 پذیرش از 584 درخواست.",
-      "of": "555db8cd",
+      "t": "در شش دانشگاه دولتی برتر NC، متقاضیان Carmel Christian School در پنج دورهٔ ورودی اخیر با نرخ تجمیعی 58.3% پذیرفته شدند — 402 پذیرش از 689 درخواست.",
+      "of": "faf050c4",
       "at": [
         "carmel-christian:ncAdmissions.headline"
       ]
     },
     {
-      "t": "UNC-Chapel Hill دشوارترین است: 25.0% در پاییز 2025 — 4 از 16 — کمی پایین‌تر از 30.8% در NC State. چهار دانشگاه دیگر در بازهٔ 57–100% بودند. اینها ارقام سامانهٔ UNC است که ایالت منتشر کرده، نه ارقام خودِ مدرسه.",
-      "of": "57d5ef5f",
+      "t": "UNC-Chapel Hill دشوارترین است: 23.3% در پاییز 2026 — 7 از 30 — در برابر نرخ‌های بسیار بالاتر در دانشگاه‌های کم‌گزینش‌تر. اینها ارقام سامانهٔ UNC است که ایالت منتشر کرده، نه ارقام خودِ مدرسه.",
+      "of": "9485dabb",
       "at": [
         "carmel-christian:ncAdmissions.subhead"
       ]
     },
     {
-      "t": "نرخ پذیرش تجمیعی — 346 از 584 در آن پنج دوره",
-      "of": "be1aa1d2",
+      "t": "نرخ پذیرش تجمیعی — 402 از 689 در آن پنج دوره",
+      "of": "b17049cb",
       "at": [
         "carmel-christian:ncAdmissions.stats[1].label"
       ]
     },
     {
-      "t": "در UNC-Chapel Hill — یعنی 4 از 16 در پاییز 2025، پایین‌ترینِ این شش در آن سال",
-      "of": "918651e7",
+      "t": "در UNC-Chapel Hill — یعنی 7 از 30 در پاییز 2026، پایین‌ترینِ این شش در آن سال",
+      "of": "20025cb9",
       "at": [
         "carmel-christian:ncAdmissions.stats[2].label"
       ]
     },
     {
-      "t": "بیشترین درخواست را در پاییز 2025 داشت (31)",
-      "of": "be25dcfc",
+      "t": "بیشترین درخواست را در پاییز 2026 داشت (44)",
+      "of": "ffb94eeb",
       "at": [
         "carmel-christian:ncAdmissions.stats[3].label"
       ]
@@ -10655,38 +10649,38 @@
       ]
     },
     {
-      "t": "در شش دانشگاه دولتی برتر NC، متقاضیان Hickory Grove Christian School در پنج دورهٔ ورودی اخیر با نرخ تجمیعی 74.9% پذیرفته شدند — 256 پذیرش از 342 درخواست.",
-      "of": "031cb01f",
+      "t": "در شش دانشگاه دولتی برتر NC، متقاضیان Hickory Grove Christian School در پنج دورهٔ ورودی اخیر با نرخ تجمیعی 72.2% پذیرفته شدند — 267 پذیرش از 370 درخواست.",
+      "of": "5df8cdf5",
       "at": [
         "hickory-grove-christian:ncAdmissions.headline"
       ]
     },
     {
-      "t": "UNC-Chapel Hill دشوارترین است: 20.0% در پاییز 2025 — 2 از 10 — در برابر نرخ‌های بسیار بالاتر در دانشگاه‌های کم‌گزینش‌تر. اینها ارقام سامانهٔ UNC است که ایالت منتشر کرده، نه ارقام خودِ مدرسه.",
-      "of": "d2c2212b",
+      "t": "UNC-Chapel Hill دشوارترین است: 25.0% در پاییز 2026 — 4 از 16 — در برابر نرخ‌های بسیار بالاتر در دانشگاه‌های کم‌گزینش‌تر. اینها ارقام سامانهٔ UNC است که ایالت منتشر کرده، نه ارقام خودِ مدرسه.",
+      "of": "9dcd5ba9",
       "at": [
         "hickory-grove-christian:ncAdmissions.subhead"
       ]
     },
     {
-      "t": "نرخ پذیرش تجمیعی — 256 از 342 در آن پنج دوره",
-      "of": "ca4ed73c",
+      "t": "نرخ پذیرش تجمیعی — 267 از 370 در آن پنج دوره",
+      "of": "c4ebe4a5",
       "at": [
         "hickory-grove-christian:ncAdmissions.stats[1].label"
       ]
     },
     {
-      "t": "در UNC-Chapel Hill — یعنی 2 از 10 در پاییز 2025، پایین‌ترینِ این شش در آن سال",
-      "of": "138cb23b",
+      "t": "در UNC-Chapel Hill — یعنی 4 از 16 در پاییز 2026، پایین‌ترینِ این شش در آن سال",
+      "of": "c01e8030",
       "at": [
         "hickory-grove-christian:ncAdmissions.stats[2].label"
       ]
     },
     {
-      "t": "Piedmont Triad · بالاترینِ این شش در پاییز 2025، هم‌رتبه با East Carolina University",
-      "of": "ae55cd56",
+      "t": "بیشترین درخواست را در پاییز 2026 داشت (29)",
+      "of": "4d9528d4",
       "at": [
-        "hickory-grove-christian:ncAdmissions.universities[5].note"
+        "hickory-grove-christian:ncAdmissions.stats[3].label"
       ]
     },
     {
@@ -11488,36 +11482,36 @@
       ]
     },
     {
-      "t": "در شش دانشگاه دولتی برتر NC، متقاضیان Gaston Day School در پنج دورهٔ ورودی اخیر با نرخ تجمیعی 57.9% پذیرفته شدند — 140 پذیرش از 242 درخواست.",
-      "of": "30322e8c",
+      "t": "در شش دانشگاه دولتی برتر NC، متقاضیان Gaston Day School در پنج دورهٔ ورودی اخیر با نرخ تجمیعی 62.2% پذیرفته شدند — 150 پذیرش از 241 درخواست.",
+      "of": "accea45b",
       "at": [
         "gaston-day:ncAdmissions.headline"
       ]
     },
     {
-      "t": "UNC-Chapel Hill دشوارترین است: 27.3% در پاییز 2025 — 3 از 11 — در برابر نرخ‌های بسیار بالاتر در دانشگاه‌های کم‌گزینش‌تر. اینها ارقام سامانهٔ UNC است که ایالت منتشر کرده، نه ارقام خودِ مدرسه.",
-      "of": "55fc96a3",
+      "t": "NC State University دشوارترین است: 54.5% در پاییز 2026 — 6 از 11 — در برابر نرخ‌های بالاتر در پنج دانشگاه دیگر. اینها ارقام سامانهٔ UNC است که ایالت منتشر کرده، نه ارقام خودِ مدرسه.",
+      "of": "6b5a125d",
       "at": [
         "gaston-day:ncAdmissions.subhead"
       ]
     },
     {
-      "t": "نرخ پذیرش تجمیعی — 140 از 242 در آن پنج دوره",
-      "of": "688feeb5",
+      "t": "نرخ پذیرش تجمیعی — 150 از 241 در آن پنج دوره",
+      "of": "12fa60e3",
       "at": [
         "gaston-day:ncAdmissions.stats[1].label"
       ]
     },
     {
-      "t": "در UNC-Chapel Hill — یعنی 3 از 11 در پاییز 2025، پایین‌ترینِ این شش در آن سال",
-      "of": "9e8607b3",
+      "t": "در NC State University — یعنی 6 از 11 در پاییز 2026، پایین‌ترینِ این شش در آن سال",
+      "of": "aaca3f3e",
       "at": [
         "gaston-day:ncAdmissions.stats[2].label"
       ]
     },
     {
-      "t": "بیشترین درخواست را در پاییز 2025 داشت (15)",
-      "of": "67c3defa",
+      "t": "بیشترین درخواست را در پاییز 2026 داشت (11)",
+      "of": "e50cefd5",
       "at": [
         "gaston-day:ncAdmissions.stats[3].label"
       ]

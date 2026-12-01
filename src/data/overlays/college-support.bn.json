@@ -3,22 +3,23 @@
   "lang": "bn",
   "strings": [
     {
-      "t": "NC-এর শীর্ষ ছয়টি পাবলিক বিশ্ববিদ্যালয়ে Providence Day School-এর আবেদনকারীরা শেষ পাঁচটি ভর্তি ব্যাচে সম্মিলিতভাবে 51.1% হারে গৃহীত হয়েছেন — 977 আবেদনের মধ্যে 499টি গৃহীত।",
-      "of": "6160090d",
+      "t": "NC-এর শীর্ষ ছয়টি পাবলিক বিশ্ববিদ্যালয়ে Providence Day School-এর আবেদনকারীরা শেষ পাঁচটি ভর্তি ব্যাচে সম্মিলিতভাবে 52.1% হারে গৃহীত হয়েছেন — 1,033 আবেদনের মধ্যে 538টি গৃহীত।",
+      "of": "b556ba2a",
       "at": [
         "providence-day:ncAdmissions.headline"
       ]
     },
     {
-      "t": "NC State University কঠিনতম: শরৎ 2025-এ 32.4% — 71-এর মধ্যে 23 — যেখানে কম বাছাইকারী বিশ্ববিদ্যালয়গুলোতে হার অনেক বেশি। এগুলো রাজ্য কর্তৃক প্রকাশিত UNC-সিস্টেমের পরিসংখ্যান, স্কুলের নিজস্ব নয়।",
-      "of": "cf61d66d",
+      "t": "NC State University কঠিনতম: শরৎ 2026-এ 32.1% — 56-এর মধ্যে 18 — যেখানে বাকি পাঁচটি বিশ্ববিদ্যালয়ে হার বেশি। এগুলো রাজ্য কর্তৃক প্রকাশিত UNC-সিস্টেমের পরিসংখ্যান, স্কুলের নিজস্ব নয়।",
+      "of": "756155e7",
       "at": [
-        "providence-day:ncAdmissions.subhead"
+        "providence-day:ncAdmissions.subhead",
+        "charlotte-latin:ncAdmissions.subhead"
       ]
     },
     {
-      "t": "ছয়টি বিশ্ববিদ্যালয়ে আবেদন, শরৎ 2021–2025",
-      "of": "bd6703ca",
+      "t": "ছয়টি বিশ্ববিদ্যালয়ে আবেদন, শরৎ 2022–2026",
+      "of": "89af6b3c",
       "at": [
         "providence-day:ncAdmissions.stats[0].label",
         "charlotte-latin:ncAdmissions.stats[0].label",
@@ -34,22 +35,23 @@
       ]
     },
     {
-      "t": "সম্মিলিত ভর্তির হার — ওই পাঁচ ব্যাচে 977-এর মধ্যে 499",
-      "of": "679fe477",
+      "t": "সম্মিলিত ভর্তির হার — ওই পাঁচ ব্যাচে 1,033-এর মধ্যে 538",
+      "of": "42d99d51",
       "at": [
         "providence-day:ncAdmissions.stats[1].label"
       ]
     },
     {
-      "t": "NC State University-এ — শরৎ 2025-এ 71-এর মধ্যে 23, ওই বছর ছয়টির মধ্যে সর্বনিম্ন",
-      "of": "264c252e",
+      "t": "NC State University-এ — শরৎ 2026-এ 56-এর মধ্যে 18, ওই বছর ছয়টির মধ্যে সর্বনিম্ন",
+      "of": "c0905aa4",
       "at": [
-        "providence-day:ncAdmissions.stats[2].label"
+        "providence-day:ncAdmissions.stats[2].label",
+        "charlotte-latin:ncAdmissions.stats[2].label"
       ]
     },
     {
-      "t": "শরৎ 2025-এ সবচেয়ে বেশি আবেদন পেয়েছে (103)",
-      "of": "884365c8",
+      "t": "শরৎ 2026-এ সবচেয়ে বেশি আবেদন পেয়েছে (87)",
+      "of": "6c65f144",
       "at": [
         "providence-day:ncAdmissions.stats[3].label"
       ]
@@ -59,15 +61,23 @@
       "of": "e4fbefd6",
       "at": [
         "providence-day:ncAdmissions.universities[0].note",
-        "charlotte-country-day:ncAdmissions.universities[0].note"
+        "charlotte-latin:ncAdmissions.universities[0].note",
+        "charlotte-catholic:ncAdmissions.universities[0].note",
+        "charlotte-country-day:ncAdmissions.universities[0].note",
+        "davidson-day:ncAdmissions.universities[0].note",
+        "gaston-day:ncAdmissions.universities[0].note"
       ]
     },
     {
-      "t": "ফ্ল্যাগশিপ STEM · Raleigh · শরৎ 2025-এ ছয়টির মধ্যে সর্বনিম্ন",
-      "of": "e9a436de",
+      "t": "ফ্ল্যাগশিপ STEM · Raleigh · শরৎ 2026-এ ছয়টির মধ্যে সর্বনিম্ন",
+      "of": "e8a4354b",
       "at": [
         "providence-day:ncAdmissions.universities[1].note",
-        "charlotte-country-day:ncAdmissions.universities[1].note"
+        "charlotte-latin:ncAdmissions.universities[1].note",
+        "charlotte-catholic:ncAdmissions.universities[1].note",
+        "charlotte-country-day:ncAdmissions.universities[1].note",
+        "davidson-day:ncAdmissions.universities[1].note",
+        "gaston-day:ncAdmissions.universities[1].note"
       ]
     },
     {
@@ -75,10 +85,11 @@
       "of": "80c3cf73",
       "at": [
         "providence-day:ncAdmissions.universities[2].note",
-        "charlotte-latin:ncAdmissions.universities[2].note",
         "charlotte-christian:ncAdmissions.universities[2].note",
         "charlotte-catholic:ncAdmissions.universities[2].note",
         "charlotte-country-day:ncAdmissions.universities[2].note",
+        "cannon:ncAdmissions.universities[2].note",
+        "covenant-day:ncAdmissions.universities[2].note",
         "davidson-day:ncAdmissions.universities[2].note",
         "carmel-christian:ncAdmissions.universities[2].note",
         "hickory-grove-christian:ncAdmissions.universities[2].note",
@@ -86,13 +97,12 @@
       ]
     },
     {
-      "t": "Greenville · পূর্ব নর্থ ক্যারোলাইনা",
-      "of": "3fca8b24",
+      "t": "Greenville · পূর্ব নর্থ ক্যারোলাইনা · শরৎ 2026-এ ছয়টির মধ্যে সর্বোচ্চ",
+      "of": "f381b786",
       "at": [
         "providence-day:ncAdmissions.universities[3].note",
-        "charlotte-christian:ncAdmissions.universities[3].note",
-        "cannon:ncAdmissions.universities[3].note",
         "covenant-day:ncAdmissions.universities[3].note",
+        "carmel-christian:ncAdmissions.universities[3].note",
         "hickory-grove-christian:ncAdmissions.universities[3].note"
       ]
     },
@@ -114,16 +124,24 @@
       ]
     },
     {
-      "t": "Piedmont Triad · শরৎ 2025-এ ছয়টির মধ্যে সর্বোচ্চ",
-      "of": "fb2f93e2",
+      "t": "Piedmont Triad",
+      "of": "91680e35",
       "at": [
         "providence-day:ncAdmissions.universities[5].note",
-        "charlotte-christian:ncAdmissions.universities[5].note"
+        "charlotte-latin:ncAdmissions.universities[5].note",
+        "charlotte-christian:ncAdmissions.universities[5].note",
+        "charlotte-catholic:ncAdmissions.universities[5].note",
+        "charlotte-country-day:ncAdmissions.universities[5].note",
+        "cannon:ncAdmissions.universities[5].note",
+        "covenant-day:ncAdmissions.universities[5].note",
+        "carmel-christian:ncAdmissions.universities[5].note",
+        "hickory-grove-christian:ncAdmissions.universities[5].note",
+        "gaston-day:ncAdmissions.universities[5].note"
       ]
     },
     {
-      "t": "প্রতিটি সারি একটি যৌথ পরিসংখ্যান হিসেবে পড়ুন। এটি সেই হার, যে হারে ওই বিশ্ববিদ্যালয় এই স্কুলের আবেদনকারীদের ভর্তি করেছে। এটি বিশ্ববিদ্যালয়ের সামগ্রিক ভর্তির হার নয়, আর স্কুলটি নিজে কতটা বাছাই করে, তারও মাপ নয়। আবেদন/গৃহীত হলো শরৎ 2025-এর ভর্তি ব্যাচ। 5-বছরের কলামটি শরৎ 2021–2025 একত্র করে যোগফল(গৃহীত)/যোগফল(আবেদন) হিসেবে, তাই অনেক আবেদনকারীর বছর কম আবেদনকারীর বছরের চেয়ে বেশি ওজন পায়। প্রতিটি হারের পাশে প্রকৃত সংখ্যা দেওয়া আছে, কারণ কয়েকটি ঘরে সংখ্যা এক অঙ্কের।",
-      "of": "4c4dd378",
+      "t": "প্রতিটি সারি একটি যৌথ পরিসংখ্যান হিসেবে পড়ুন। এটি সেই হার, যে হারে ওই বিশ্ববিদ্যালয় এই স্কুলের আবেদনকারীদের ভর্তি করেছে। এটি বিশ্ববিদ্যালয়ের সামগ্রিক ভর্তির হার নয়, আর স্কুলটি নিজে কতটা বাছাই করে, তারও মাপ নয়। আবেদন/গৃহীত হলো শরৎ 2026-এর ভর্তি ব্যাচ। 5-বছরের কলামটি শরৎ 2022–2026 একত্র করে যোগফল(গৃহীত)/যোগফল(আবেদন) হিসেবে, তাই অনেক আবেদনকারীর বছর কম আবেদনকারীর বছরের চেয়ে বেশি ওজন পায়। প্রতিটি হারের পাশে প্রকৃত সংখ্যা দেওয়া আছে, কারণ কয়েকটি ঘরে সংখ্যা এক অঙ্কের।",
+      "of": "f4fae47f",
       "at": [
         "providence-day:ncAdmissions.methodNote",
         "charlotte-latin:ncAdmissions.methodNote",
@@ -1747,93 +1765,39 @@
       ]
     },
     {
-      "t": "NC-এর শীর্ষ ছয়টি পাবলিক বিশ্ববিদ্যালয়ে Charlotte Latin School-এর আবেদনকারীরা শেষ পাঁচটি ভর্তি ব্যাচে সম্মিলিতভাবে 45.5% হারে গৃহীত হয়েছেন — 734 আবেদনের মধ্যে 334টি গৃহীত।",
-      "of": "d2183318",
+      "t": "NC-এর শীর্ষ ছয়টি পাবলিক বিশ্ববিদ্যালয়ে Charlotte Latin School-এর আবেদনকারীরা শেষ পাঁচটি ভর্তি ব্যাচে সম্মিলিতভাবে 45.2% হারে গৃহীত হয়েছেন — 783 আবেদনের মধ্যে 354টি গৃহীত।",
+      "of": "2302b0a1",
       "at": [
         "charlotte-latin:ncAdmissions.headline"
       ]
     },
     {
-      "t": "UNC-Chapel Hill কঠিনতম: শরৎ 2025-এ 33.3% — 69-এর মধ্যে 23 — NC State-এর 34.3%-এর ঠিক নিচে। বাকি চারটিতে হার ছিল 52–100%। এগুলো রাজ্য কর্তৃক প্রকাশিত UNC-সিস্টেমের পরিসংখ্যান, স্কুলের নিজস্ব নয়।",
-      "of": "d09204bd",
-      "at": [
-        "charlotte-latin:ncAdmissions.subhead"
-      ]
-    },
-    {
-      "t": "সম্মিলিত ভর্তির হার — ওই পাঁচ ব্যাচে 734-এর মধ্যে 334",
-      "of": "6cfab420",
+      "t": "সম্মিলিত ভর্তির হার — ওই পাঁচ ব্যাচে 783-এর মধ্যে 354",
+      "of": "24f8d22c",
       "at": [
         "charlotte-latin:ncAdmissions.stats[1].label"
       ]
     },
     {
-      "t": "UNC-Chapel Hill-এ — শরৎ 2025-এ 69-এর মধ্যে 23, ওই বছর ছয়টির মধ্যে সর্বনিম্ন",
-      "of": "d8e24898",
+      "t": "শরৎ 2026-এ সবচেয়ে বেশি আবেদন পেয়েছে (63)",
+      "of": "5cef6e26",
       "at": [
-        "charlotte-latin:ncAdmissions.stats[2].label"
+        "charlotte-latin:ncAdmissions.stats[3].label"
       ]
     },
     {
-      "t": "শরৎ 2025-এ সবচেয়ে বেশি আবেদন পেয়েছে (69)",
-      "of": "3df062ff",
+      "t": "নিজ শহরের ক্যাম্পাস · শরৎ 2026-এ ছয়টির মধ্যে সর্বোচ্চ, East Carolina University ও UNC Greensboro-র সঙ্গে সমান",
+      "of": "fce14a20",
       "at": [
-        "charlotte-latin:ncAdmissions.stats[3].label",
-        "charlotte-country-day:ncAdmissions.stats[3].label"
+        "charlotte-latin:ncAdmissions.universities[2].note"
       ]
     },
     {
-      "t": "ফ্ল্যাগশিপ · Chapel Hill · শরৎ 2025-এ ছয়টির মধ্যে সর্বনিম্ন",
-      "of": "86a529a7",
-      "at": [
-        "charlotte-latin:ncAdmissions.universities[0].note",
-        "charlotte-christian:ncAdmissions.universities[0].note",
-        "charlotte-catholic:ncAdmissions.universities[0].note",
-        "cannon:ncAdmissions.universities[0].note",
-        "covenant-day:ncAdmissions.universities[0].note",
-        "davidson-day:ncAdmissions.universities[0].note",
-        "carmel-christian:ncAdmissions.universities[0].note",
-        "hickory-grove-christian:ncAdmissions.universities[0].note",
-        "gaston-day:ncAdmissions.universities[0].note"
-      ]
-    },
-    {
-      "t": "ফ্ল্যাগশিপ STEM · Raleigh",
-      "of": "30c46415",
-      "at": [
-        "charlotte-latin:ncAdmissions.universities[1].note",
-        "charlotte-christian:ncAdmissions.universities[1].note",
-        "charlotte-catholic:ncAdmissions.universities[1].note",
-        "cannon:ncAdmissions.universities[1].note",
-        "covenant-day:ncAdmissions.universities[1].note",
-        "davidson-day:ncAdmissions.universities[1].note",
-        "carmel-christian:ncAdmissions.universities[1].note",
-        "hickory-grove-christian:ncAdmissions.universities[1].note",
-        "gaston-day:ncAdmissions.universities[1].note"
-      ]
-    },
-    {
-      "t": "Greenville · পূর্ব নর্থ ক্যারোলাইনা · শরৎ 2025-এ ছয়টির মধ্যে সর্বোচ্চ, UNC Greensboro-র সঙ্গে সমান",
-      "of": "a93f15c1",
+      "t": "Greenville · পূর্ব নর্থ ক্যারোলাইনা",
+      "of": "3fca8b24",
       "at": [
         "charlotte-latin:ncAdmissions.universities[3].note",
-        "davidson-day:ncAdmissions.universities[3].note",
-        "carmel-christian:ncAdmissions.universities[3].note",
-        "gaston-day:ncAdmissions.universities[3].note"
-      ]
-    },
-    {
-      "t": "Piedmont Triad",
-      "of": "91680e35",
-      "at": [
-        "charlotte-latin:ncAdmissions.universities[5].note",
-        "charlotte-catholic:ncAdmissions.universities[5].note",
-        "charlotte-country-day:ncAdmissions.universities[5].note",
-        "cannon:ncAdmissions.universities[5].note",
-        "covenant-day:ncAdmissions.universities[5].note",
-        "davidson-day:ncAdmissions.universities[5].note",
-        "carmel-christian:ncAdmissions.universities[5].note",
-        "gaston-day:ncAdmissions.universities[5].note"
+        "davidson-day:ncAdmissions.universities[3].note"
       ]
     },
     {
@@ -2902,38 +2866,70 @@
       ]
     },
     {
-      "t": "NC-এর শীর্ষ ছয়টি পাবলিক বিশ্ববিদ্যালয়ে Charlotte Christian School-এর আবেদনকারীরা শেষ পাঁচটি ভর্তি ব্যাচে সম্মিলিতভাবে 54.8% হারে গৃহীত হয়েছেন — 697 আবেদনের মধ্যে 382টি গৃহীত।",
-      "of": "98f4e24d",
+      "t": "NC-এর শীর্ষ ছয়টি পাবলিক বিশ্ববিদ্যালয়ে Charlotte Christian School-এর আবেদনকারীরা শেষ পাঁচটি ভর্তি ব্যাচে সম্মিলিতভাবে 54.7% হারে গৃহীত হয়েছেন — 707 আবেদনের মধ্যে 387টি গৃহীত।",
+      "of": "56eac92f",
       "at": [
         "charlotte-christian:ncAdmissions.headline"
       ]
     },
     {
-      "t": "UNC-Chapel Hill কঠিনতম: শরৎ 2025-এ 26.3% — 38-এর মধ্যে 10 — যেখানে কম বাছাইকারী বিশ্ববিদ্যালয়গুলোতে হার অনেক বেশি। এগুলো রাজ্য কর্তৃক প্রকাশিত UNC-সিস্টেমের পরিসংখ্যান, স্কুলের নিজস্ব নয়।",
-      "of": "f0de089b",
+      "t": "UNC-Chapel Hill কঠিনতম: শরৎ 2026-এ 23.3% — 43-এর মধ্যে 10 — NC State-এর 32.7%-এর কিছুটা নিচে। বাকি চারটিতে হার ছিল 74–100%। এগুলো রাজ্য কর্তৃক প্রকাশিত UNC-সিস্টেমের পরিসংখ্যান, স্কুলের নিজস্ব নয়।",
+      "of": "99509264",
       "at": [
         "charlotte-christian:ncAdmissions.subhead"
       ]
     },
     {
-      "t": "সম্মিলিত ভর্তির হার — ওই পাঁচ ব্যাচে 697-এর মধ্যে 382",
-      "of": "786b5c5f",
+      "t": "সম্মিলিত ভর্তির হার — ওই পাঁচ ব্যাচে 707-এর মধ্যে 387",
+      "of": "55d0bd80",
       "at": [
         "charlotte-christian:ncAdmissions.stats[1].label"
       ]
     },
     {
-      "t": "UNC-Chapel Hill-এ — শরৎ 2025-এ 38-এর মধ্যে 10, ওই বছর ছয়টির মধ্যে সর্বনিম্ন",
-      "of": "72f91a2c",
+      "t": "UNC-Chapel Hill-এ — শরৎ 2026-এ 43-এর মধ্যে 10, ওই বছর ছয়টির মধ্যে সর্বনিম্ন",
+      "of": "fdbf1c85",
       "at": [
         "charlotte-christian:ncAdmissions.stats[2].label"
       ]
     },
     {
-      "t": "শরৎ 2025-এ সবচেয়ে বেশি আবেদন পেয়েছে (38)",
-      "of": "ba101061",
+      "t": "শরৎ 2026-এ সবচেয়ে বেশি আবেদন পেয়েছে (52)",
+      "of": "f855f252",
       "at": [
         "charlotte-christian:ncAdmissions.stats[3].label"
+      ]
+    },
+    {
+      "t": "ফ্ল্যাগশিপ · Chapel Hill · শরৎ 2026-এ ছয়টির মধ্যে সর্বনিম্ন",
+      "of": "87a52b3a",
+      "at": [
+        "charlotte-christian:ncAdmissions.universities[0].note",
+        "cannon:ncAdmissions.universities[0].note",
+        "covenant-day:ncAdmissions.universities[0].note",
+        "carmel-christian:ncAdmissions.universities[0].note",
+        "hickory-grove-christian:ncAdmissions.universities[0].note"
+      ]
+    },
+    {
+      "t": "ফ্ল্যাগশিপ STEM · Raleigh",
+      "of": "30c46415",
+      "at": [
+        "charlotte-christian:ncAdmissions.universities[1].note",
+        "cannon:ncAdmissions.universities[1].note",
+        "covenant-day:ncAdmissions.universities[1].note",
+        "carmel-christian:ncAdmissions.universities[1].note",
+        "hickory-grove-christian:ncAdmissions.universities[1].note"
+      ]
+    },
+    {
+      "t": "Greenville · পূর্ব নর্থ ক্যারোলাইনা · শরৎ 2026-এ ছয়টির মধ্যে সর্বোচ্চ, UNC Greensboro-র সঙ্গে সমান",
+      "of": "d79d4644",
+      "at": [
+        "charlotte-christian:ncAdmissions.universities[3].note",
+        "charlotte-catholic:ncAdmissions.universities[3].note",
+        "cannon:ncAdmissions.universities[3].note",
+        "gaston-day:ncAdmissions.universities[3].note"
       ]
     },
     {
@@ -3962,46 +3958,38 @@
       ]
     },
     {
-      "t": "NC-এর শীর্ষ ছয়টি পাবলিক বিশ্ববিদ্যালয়ে Charlotte Catholic High School-এর আবেদনকারীরা শেষ পাঁচটি ভর্তি ব্যাচে সম্মিলিতভাবে 56.0% হারে গৃহীত হয়েছেন — 2,100 আবেদনের মধ্যে 1,175টি গৃহীত।",
-      "of": "bd1d168f",
+      "t": "NC-এর শীর্ষ ছয়টি পাবলিক বিশ্ববিদ্যালয়ে Charlotte Catholic High School-এর আবেদনকারীরা শেষ পাঁচটি ভর্তি ব্যাচে সম্মিলিতভাবে 56.0% হারে গৃহীত হয়েছেন — 2,098 আবেদনের মধ্যে 1,175টি গৃহীত।",
+      "of": "6506823d",
       "at": [
         "charlotte-catholic:ncAdmissions.headline"
       ]
     },
     {
-      "t": "UNC-Chapel Hill কঠিনতম: শরৎ 2025-এ 23.3% — 103-এর মধ্যে 24 — NC State-এর 27.7%-এর কিছুটা নিচে। বাকি চারটিতে হার ছিল 68–98%। এগুলো রাজ্য কর্তৃক প্রকাশিত UNC-সিস্টেমের পরিসংখ্যান, স্কুলের নিজস্ব নয়।",
-      "of": "64c15eb0",
+      "t": "NC State University কঠিনতম: শরৎ 2026-এ 30.2% — 139-এর মধ্যে 42 — UNC-Chapel Hill-এর 35.6%-এর কিছুটা নিচে। বাকি চারটিতে হার ছিল 75–100%। এগুলো রাজ্য কর্তৃক প্রকাশিত UNC-সিস্টেমের পরিসংখ্যান, স্কুলের নিজস্ব নয়।",
+      "of": "e194d6bf",
       "at": [
         "charlotte-catholic:ncAdmissions.subhead"
       ]
     },
     {
-      "t": "সম্মিলিত ভর্তির হার — ওই পাঁচ ব্যাচে 2,100-এর মধ্যে 1,175",
-      "of": "933748c1",
+      "t": "সম্মিলিত ভর্তির হার — ওই পাঁচ ব্যাচে 2,098-এর মধ্যে 1,175",
+      "of": "5fd48ecb",
       "at": [
         "charlotte-catholic:ncAdmissions.stats[1].label"
       ]
     },
     {
-      "t": "UNC-Chapel Hill-এ — শরৎ 2025-এ 103-এর মধ্যে 24, ওই বছর ছয়টির মধ্যে সর্বনিম্ন",
-      "of": "42a46f76",
+      "t": "NC State University-এ — শরৎ 2026-এ 139-এর মধ্যে 42, ওই বছর ছয়টির মধ্যে সর্বনিম্ন",
+      "of": "6cb92ef9",
       "at": [
         "charlotte-catholic:ncAdmissions.stats[2].label"
       ]
     },
     {
-      "t": "শরৎ 2025-এ সবচেয়ে বেশি আবেদন পেয়েছে (141)",
-      "of": "a78a3c92",
+      "t": "শরৎ 2026-এ সবচেয়ে বেশি আবেদন পেয়েছে (139)",
+      "of": "30ca224e",
       "at": [
         "charlotte-catholic:ncAdmissions.stats[3].label"
-      ]
-    },
-    {
-      "t": "Greenville · পূর্ব নর্থ ক্যারোলাইনা · শরৎ 2025-এ ছয়টির মধ্যে সর্বোচ্চ",
-      "of": "f281b5f3",
-      "at": [
-        "charlotte-catholic:ncAdmissions.universities[3].note",
-        "charlotte-country-day:ncAdmissions.universities[3].note"
       ]
     },
     {
@@ -5431,31 +5419,45 @@
       ]
     },
     {
-      "t": "NC-এর শীর্ষ ছয়টি পাবলিক বিশ্ববিদ্যালয়ে Charlotte Country Day School-এর আবেদনকারীরা শেষ পাঁচটি ভর্তি ব্যাচে সম্মিলিতভাবে 46.7% হারে গৃহীত হয়েছেন — 702 আবেদনের মধ্যে 328টি গৃহীত।",
-      "of": "ddd3a8b3",
+      "t": "NC-এর শীর্ষ ছয়টি পাবলিক বিশ্ববিদ্যালয়ে Charlotte Country Day School-এর আবেদনকারীরা শেষ পাঁচটি ভর্তি ব্যাচে সম্মিলিতভাবে 46.8% হারে গৃহীত হয়েছেন — 735 আবেদনের মধ্যে 344টি গৃহীত।",
+      "of": "0c386436",
       "at": [
         "charlotte-country-day:ncAdmissions.headline"
       ]
     },
     {
-      "t": "NC State University কঠিনতম: শরৎ 2025-এ 22.9% — 48-এর মধ্যে 11 — UNC-Chapel Hill-এর 29.0%-এর কিছুটা নিচে। বাকি চারটিতে হার ছিল 59–100%। এগুলো রাজ্য কর্তৃক প্রকাশিত UNC-সিস্টেমের পরিসংখ্যান, স্কুলের নিজস্ব নয়।",
-      "of": "cb342baa",
+      "t": "NC State University কঠিনতম: শরৎ 2026-এ 27.8% — 36-এর মধ্যে 10 — যেখানে বাকি পাঁচটি বিশ্ববিদ্যালয়ে হার বেশি। এগুলো রাজ্য কর্তৃক প্রকাশিত UNC-সিস্টেমের পরিসংখ্যান, স্কুলের নিজস্ব নয়।",
+      "of": "782d64da",
       "at": [
         "charlotte-country-day:ncAdmissions.subhead"
       ]
     },
     {
-      "t": "সম্মিলিত ভর্তির হার — ওই পাঁচ ব্যাচে 702-এর মধ্যে 328",
-      "of": "f0709b02",
+      "t": "সম্মিলিত ভর্তির হার — ওই পাঁচ ব্যাচে 735-এর মধ্যে 344",
+      "of": "371df3e6",
       "at": [
         "charlotte-country-day:ncAdmissions.stats[1].label"
       ]
     },
     {
-      "t": "NC State University-এ — শরৎ 2025-এ 48-এর মধ্যে 11, ওই বছর ছয়টির মধ্যে সর্বনিম্ন",
-      "of": "c029c143",
+      "t": "NC State University-এ — শরৎ 2026-এ 36-এর মধ্যে 10, ওই বছর ছয়টির মধ্যে সর্বনিম্ন",
+      "of": "f1cd9556",
       "at": [
         "charlotte-country-day:ncAdmissions.stats[2].label"
+      ]
+    },
+    {
+      "t": "শরৎ 2026-এ সবচেয়ে বেশি আবেদন পেয়েছে (66)",
+      "of": "e0f6f9b7",
+      "at": [
+        "charlotte-country-day:ncAdmissions.stats[3].label"
+      ]
+    },
+    {
+      "t": "Greenville · পূর্ব নর্থ ক্যারোলাইনা · শরৎ 2026-এ ছয়টির মধ্যে সর্বোচ্চ, UNC Charlotte ও UNC Greensboro-র সঙ্গে সমান",
+      "of": "47f0387b",
+      "at": [
+        "charlotte-country-day:ncAdmissions.universities[3].note"
       ]
     },
     {
@@ -5972,8 +5974,8 @@
       ]
     },
     {
-      "t": "Class of 2026 — 141 জন senior — ভর্তি হয়েছেন 24টি অঙ্গরাজ্য, DC ও কানাডার 70টি প্রতিষ্ঠানে। কেবল UNC–Chapel Hill-ই তাঁদের 32 জনকে ভর্তির সুযোগ দিয়েছে — স্কুলের হিসাবে 23 থেকে বেড়ে (রাজ্যের শরৎ 2025-এর তথ্যে সংখ্যাটি 20)।",
-      "of": "a18230cf",
+      "t": "Class of 2026 — 141 জন senior — ভর্তি হয়েছেন 24টি অঙ্গরাজ্য, DC ও কানাডার 70টি প্রতিষ্ঠানে। কেবল UNC–Chapel Hill-ই তাঁদের 32 জনকে ভর্তির সুযোগ দিয়েছে — স্কুলের হিসাবে 23 থেকে বেড়ে। রাজ্যের শরৎ 2026-এর তথ্যে সংখ্যাটি 31।",
+      "of": "6ca468c9",
       "at": [
         "charlotte-country-day:outcomes.headline"
       ]
@@ -6021,8 +6023,8 @@
       ]
     },
     {
-      "t": "UNC–Chapel Hill-এ ভর্তির সুযোগ পাওয়া senior (স্কুলের হিসাবে 23 থেকে বেড়ে; রাজ্যের শরৎ 2025-এর তথ্যে সংখ্যাটি 20)",
-      "of": "0d9ce8b1",
+      "t": "UNC–Chapel Hill-এ ভর্তির সুযোগ পাওয়া senior (স্কুলের হিসাবে 23 থেকে বেড়ে; রাজ্যের শরৎ 2026-এর তথ্যে সংখ্যাটি 31)",
+      "of": "9104d838",
       "at": [
         "charlotte-country-day:outcomes.stats[2].label"
       ]
@@ -6196,8 +6198,8 @@
       ]
     },
     {
-      "t": "**UNC–Chapel Hill-এ প্রবল একটি সংযোগ** — UNC–Chapel Hill Class of 2026-এর 32 জন senior-কে ভর্তির সুযোগ দিয়েছে। স্কুলের হিসাবে এটি 23 থেকে বেড়েছে; রাজ্যের শরৎ 2025-এর তথ্যে সংখ্যাটি 20। স্কুল সব মিলিয়ে 34 জন Morehead-Cain প্রাপকের হিসাবও দেয়। এর সঙ্গে যোগ করুন UVA-তে Jefferson Scholar-এর দীর্ঘস্থায়ী সংযোগ এবং এক দশক ধরে সার্ভিস অ্যাকাডেমিতে নিয়োগ।",
-      "of": "b2594521",
+      "t": "**UNC–Chapel Hill-এ প্রবল একটি সংযোগ** — UNC–Chapel Hill Class of 2026-এর 32 জন senior-কে ভর্তির সুযোগ দিয়েছে — স্কুলের হিসাবে 23 থেকে বেড়ে। রাজ্যের শরৎ 2026-এর তথ্যে সংখ্যাটি 31। স্কুল সব মিলিয়ে 34 জন Morehead-Cain প্রাপকের হিসাবও দেয়। এর সঙ্গে যোগ করুন UVA-তে Jefferson Scholar-এর দীর্ঘস্থায়ী সংযোগ এবং এক দশক ধরে সার্ভিস অ্যাকাডেমিতে নিয়োগ।",
+      "of": "dd768f20",
       "at": [
         "charlotte-country-day:edge.levers[1].items[2]"
       ]
@@ -6513,45 +6515,38 @@
       ]
     },
     {
-      "t": "NC-এর শীর্ষ ছয়টি পাবলিক বিশ্ববিদ্যালয়ে Cannon School-এর আবেদনকারীরা শেষ পাঁচটি ভর্তি ব্যাচে সম্মিলিতভাবে 60.8% হারে গৃহীত হয়েছেন — 788 আবেদনের মধ্যে 479টি গৃহীত।",
-      "of": "d5b76392",
+      "t": "NC-এর শীর্ষ ছয়টি পাবলিক বিশ্ববিদ্যালয়ে Cannon School-এর আবেদনকারীরা শেষ পাঁচটি ভর্তি ব্যাচে সম্মিলিতভাবে 61.8% হারে গৃহীত হয়েছেন — 804 আবেদনের মধ্যে 497টি গৃহীত।",
+      "of": "f7dd0584",
       "at": [
         "cannon:ncAdmissions.headline"
       ]
     },
     {
-      "t": "UNC-Chapel Hill কঠিনতম: শরৎ 2025-এ 31.7% — 63-এর মধ্যে 20 — যেখানে কম বাছাইকারী বিশ্ববিদ্যালয়গুলোতে হার অনেক বেশি। এগুলো রাজ্য কর্তৃক প্রকাশিত UNC-সিস্টেমের পরিসংখ্যান, স্কুলের নিজস্ব নয়।",
-      "of": "829ec004",
+      "t": "UNC-Chapel Hill কঠিনতম: শরৎ 2026-এ 30.0% — 50-এর মধ্যে 15 — যেখানে কম বাছাইকারী বিশ্ববিদ্যালয়গুলোতে হার অনেক বেশি। এগুলো রাজ্য কর্তৃক প্রকাশিত UNC-সিস্টেমের পরিসংখ্যান, স্কুলের নিজস্ব নয়।",
+      "of": "8d2f45df",
       "at": [
         "cannon:ncAdmissions.subhead"
       ]
     },
     {
-      "t": "সম্মিলিত ভর্তির হার — ওই পাঁচ ব্যাচে 788-এর মধ্যে 479",
-      "of": "2127adad",
+      "t": "সম্মিলিত ভর্তির হার — ওই পাঁচ ব্যাচে 804-এর মধ্যে 497",
+      "of": "7caf5f2c",
       "at": [
         "cannon:ncAdmissions.stats[1].label"
       ]
     },
     {
-      "t": "UNC-Chapel Hill-এ — শরৎ 2025-এ 63-এর মধ্যে 20, ওই বছর ছয়টির মধ্যে সর্বনিম্ন",
-      "of": "b40911ff",
+      "t": "UNC-Chapel Hill-এ — শরৎ 2026-এ 50-এর মধ্যে 15, ওই বছর ছয়টির মধ্যে সর্বনিম্ন",
+      "of": "ec7470d6",
       "at": [
         "cannon:ncAdmissions.stats[2].label"
       ]
     },
     {
-      "t": "শরৎ 2025-এ সবচেয়ে বেশি আবেদন পেয়েছে (63)",
-      "of": "ba092b19",
+      "t": "শরৎ 2026-এ সবচেয়ে বেশি আবেদন পেয়েছে (50)",
+      "of": "145a9b94",
       "at": [
         "cannon:ncAdmissions.stats[3].label"
-      ]
-    },
-    {
-      "t": "নিজ শহরের ক্যাম্পাস · শরৎ 2025-এ ছয়টির মধ্যে সর্বোচ্চ, East Carolina University ও UNC Greensboro-র সঙ্গে সমান",
-      "of": "c0bba457",
-      "at": [
-        "cannon:ncAdmissions.universities[2].note"
       ]
     },
     {
@@ -7497,45 +7492,38 @@
       ]
     },
     {
-      "t": "NC-এর শীর্ষ ছয়টি পাবলিক বিশ্ববিদ্যালয়ে Covenant Day School-এর আবেদনকারীরা শেষ পাঁচটি ভর্তি ব্যাচে সম্মিলিতভাবে 60.2% হারে গৃহীত হয়েছেন — 498 আবেদনের মধ্যে 300টি গৃহীত।",
-      "of": "7a71f402",
+      "t": "NC-এর শীর্ষ ছয়টি পাবলিক বিশ্ববিদ্যালয়ে Covenant Day School-এর আবেদনকারীরা শেষ পাঁচটি ভর্তি ব্যাচে সম্মিলিতভাবে 59.9% হারে গৃহীত হয়েছেন — 549 আবেদনের মধ্যে 329টি গৃহীত।",
+      "of": "9b8734d5",
       "at": [
         "covenant-day:ncAdmissions.headline"
       ]
     },
     {
-      "t": "UNC-Chapel Hill কঠিনতম: শরৎ 2025-এ 27.3% — 33-এর মধ্যে 9 — যেখানে কম বাছাইকারী বিশ্ববিদ্যালয়গুলোতে হার অনেক বেশি। এগুলো রাজ্য কর্তৃক প্রকাশিত UNC-সিস্টেমের পরিসংখ্যান, স্কুলের নিজস্ব নয়।",
-      "of": "227b1381",
+      "t": "UNC-Chapel Hill কঠিনতম: শরৎ 2026-এ 29.0% — 31-এর মধ্যে 9 — যেখানে কম বাছাইকারী বিশ্ববিদ্যালয়গুলোতে হার অনেক বেশি। এগুলো রাজ্য কর্তৃক প্রকাশিত UNC-সিস্টেমের পরিসংখ্যান, স্কুলের নিজস্ব নয়।",
+      "of": "67a8ed55",
       "at": [
         "covenant-day:ncAdmissions.subhead"
       ]
     },
     {
-      "t": "সম্মিলিত ভর্তির হার — ওই পাঁচ ব্যাচে 498-এর মধ্যে 300",
-      "of": "cf23806a",
+      "t": "সম্মিলিত ভর্তির হার — ওই পাঁচ ব্যাচে 549-এর মধ্যে 329",
+      "of": "0fe88398",
       "at": [
         "covenant-day:ncAdmissions.stats[1].label"
       ]
     },
     {
-      "t": "UNC-Chapel Hill-এ — শরৎ 2025-এ 33-এর মধ্যে 9, ওই বছর ছয়টির মধ্যে সর্বনিম্ন",
-      "of": "28e4f1ad",
+      "t": "UNC-Chapel Hill-এ — শরৎ 2026-এ 31-এর মধ্যে 9, ওই বছর ছয়টির মধ্যে সর্বনিম্ন",
+      "of": "e48df52c",
       "at": [
         "covenant-day:ncAdmissions.stats[2].label"
       ]
     },
     {
-      "t": "শরৎ 2025-এ সবচেয়ে বেশি আবেদন পেয়েছে (42)",
-      "of": "08d287a2",
+      "t": "শরৎ 2026-এ সবচেয়ে বেশি আবেদন পেয়েছে (36)",
+      "of": "3b3b1274",
       "at": [
         "covenant-day:ncAdmissions.stats[3].label"
-      ]
-    },
-    {
-      "t": "নিজ শহরের ক্যাম্পাস · শরৎ 2025-এ ছয়টির মধ্যে সর্বোচ্চ",
-      "of": "0374c718",
-      "at": [
-        "covenant-day:ncAdmissions.universities[2].note"
       ]
     },
     {
@@ -8565,39 +8553,45 @@
       ]
     },
     {
-      "t": "NC-এর শীর্ষ ছয়টি পাবলিক বিশ্ববিদ্যালয়ে Davidson Day School-এর আবেদনকারীরা শেষ পাঁচটি ভর্তি ব্যাচে সম্মিলিতভাবে 58.8% হারে গৃহীত হয়েছেন — 294 আবেদনের মধ্যে 173টি গৃহীত।",
-      "of": "08d51ef3",
+      "t": "NC-এর শীর্ষ ছয়টি পাবলিক বিশ্ববিদ্যালয়ে Davidson Day School-এর আবেদনকারীরা শেষ পাঁচটি ভর্তি ব্যাচে সম্মিলিতভাবে 59.2% হারে গৃহীত হয়েছেন — 289 আবেদনের মধ্যে 171টি গৃহীত।",
+      "of": "678b53fe",
       "at": [
         "davidson-day:ncAdmissions.headline"
       ]
     },
     {
-      "t": "UNC-Chapel Hill কঠিনতম: শরৎ 2025-এ 40.0% — 25-এর মধ্যে 10 — NC State-এর 42.9%-এর ঠিক নিচে। বাকি চারটিতে হার ছিল 78–100%। এগুলো রাজ্য কর্তৃক প্রকাশিত UNC-সিস্টেমের পরিসংখ্যান, স্কুলের নিজস্ব নয়।",
-      "of": "73dfa0a7",
+      "t": "NC State University কঠিনতম: শরৎ 2026-এ 50.0% — 18-এর মধ্যে 9 — যেখানে বাকি পাঁচটি বিশ্ববিদ্যালয়ে হার বেশি। এগুলো রাজ্য কর্তৃক প্রকাশিত UNC-সিস্টেমের পরিসংখ্যান, স্কুলের নিজস্ব নয়।",
+      "of": "b2c51360",
       "at": [
         "davidson-day:ncAdmissions.subhead"
       ]
     },
     {
-      "t": "সম্মিলিত ভর্তির হার — ওই পাঁচ ব্যাচে 294-এর মধ্যে 173",
-      "of": "da44fa80",
+      "t": "সম্মিলিত ভর্তির হার — ওই পাঁচ ব্যাচে 289-এর মধ্যে 171",
+      "of": "f8a331a4",
       "at": [
         "davidson-day:ncAdmissions.stats[1].label"
       ]
     },
     {
-      "t": "UNC-Chapel Hill-এ — শরৎ 2025-এ 25-এর মধ্যে 10, ওই বছর ছয়টির মধ্যে সর্বনিম্ন",
-      "of": "4a326382",
+      "t": "NC State University-এ — শরৎ 2026-এ 18-এর মধ্যে 9, ওই বছর ছয়টির মধ্যে সর্বনিম্ন",
+      "of": "4fe27fb0",
       "at": [
         "davidson-day:ncAdmissions.stats[2].label"
       ]
     },
     {
-      "t": "শরৎ 2025-এ সবচেয়ে বেশি আবেদন পেয়েছে (25)",
-      "of": "0a7352bf",
+      "t": "শরৎ 2026-এ সবচেয়ে বেশি আবেদন পেয়েছে (19)",
+      "of": "c4f935bd",
       "at": [
-        "davidson-day:ncAdmissions.stats[3].label",
-        "hickory-grove-christian:ncAdmissions.stats[3].label"
+        "davidson-day:ncAdmissions.stats[3].label"
+      ]
+    },
+    {
+      "t": "Piedmont Triad · শরৎ 2026-এ ছয়টির মধ্যে সর্বোচ্চ, East Carolina University-র সঙ্গে সমান",
+      "of": "4b0088f7",
+      "at": [
+        "davidson-day:ncAdmissions.universities[5].note"
       ]
     },
     {
@@ -9637,36 +9631,36 @@
       ]
     },
     {
-      "t": "NC-এর শীর্ষ ছয়টি পাবলিক বিশ্ববিদ্যালয়ে Carmel Christian School-এর আবেদনকারীরা শেষ পাঁচটি ভর্তি ব্যাচে সম্মিলিতভাবে 59.2% হারে গৃহীত হয়েছেন — 584 আবেদনের মধ্যে 346টি গৃহীত।",
-      "of": "555db8cd",
+      "t": "NC-এর শীর্ষ ছয়টি পাবলিক বিশ্ববিদ্যালয়ে Carmel Christian School-এর আবেদনকারীরা শেষ পাঁচটি ভর্তি ব্যাচে সম্মিলিতভাবে 58.3% হারে গৃহীত হয়েছেন — 689 আবেদনের মধ্যে 402টি গৃহীত।",
+      "of": "faf050c4",
       "at": [
         "carmel-christian:ncAdmissions.headline"
       ]
     },
     {
-      "t": "UNC-Chapel Hill কঠিনতম: শরৎ 2025-এ 25.0% — 16-এর মধ্যে 4 — NC State-এর 30.8%-এর কিছুটা নিচে। বাকি চারটিতে হার ছিল 57–100%। এগুলো রাজ্য কর্তৃক প্রকাশিত UNC-সিস্টেমের পরিসংখ্যান, স্কুলের নিজস্ব নয়।",
-      "of": "57d5ef5f",
+      "t": "UNC-Chapel Hill কঠিনতম: শরৎ 2026-এ 23.3% — 30-এর মধ্যে 7 — যেখানে কম বাছাইকারী বিশ্ববিদ্যালয়গুলোতে হার অনেক বেশি। এগুলো রাজ্য কর্তৃক প্রকাশিত UNC-সিস্টেমের পরিসংখ্যান, স্কুলের নিজস্ব নয়।",
+      "of": "9485dabb",
       "at": [
         "carmel-christian:ncAdmissions.subhead"
       ]
     },
     {
-      "t": "সম্মিলিত ভর্তির হার — ওই পাঁচ ব্যাচে 584-এর মধ্যে 346",
-      "of": "be1aa1d2",
+      "t": "সম্মিলিত ভর্তির হার — ওই পাঁচ ব্যাচে 689-এর মধ্যে 402",
+      "of": "b17049cb",
       "at": [
         "carmel-christian:ncAdmissions.stats[1].label"
       ]
     },
     {
-      "t": "UNC-Chapel Hill-এ — শরৎ 2025-এ 16-এর মধ্যে 4, ওই বছর ছয়টির মধ্যে সর্বনিম্ন",
-      "of": "918651e7",
+      "t": "UNC-Chapel Hill-এ — শরৎ 2026-এ 30-এর মধ্যে 7, ওই বছর ছয়টির মধ্যে সর্বনিম্ন",
+      "of": "20025cb9",
       "at": [
         "carmel-christian:ncAdmissions.stats[2].label"
       ]
     },
     {
-      "t": "শরৎ 2025-এ সবচেয়ে বেশি আবেদন পেয়েছে (31)",
-      "of": "be25dcfc",
+      "t": "শরৎ 2026-এ সবচেয়ে বেশি আবেদন পেয়েছে (44)",
+      "of": "ffb94eeb",
       "at": [
         "carmel-christian:ncAdmissions.stats[3].label"
       ]
@@ -10655,38 +10649,38 @@
       ]
     },
     {
-      "t": "NC-এর শীর্ষ ছয়টি পাবলিক বিশ্ববিদ্যালয়ে Hickory Grove Christian School-এর আবেদনকারীরা শেষ পাঁচটি ভর্তি ব্যাচে সম্মিলিতভাবে 74.9% হারে গৃহীত হয়েছেন — 342 আবেদনের মধ্যে 256টি গৃহীত।",
-      "of": "031cb01f",
+      "t": "NC-এর শীর্ষ ছয়টি পাবলিক বিশ্ববিদ্যালয়ে Hickory Grove Christian School-এর আবেদনকারীরা শেষ পাঁচটি ভর্তি ব্যাচে সম্মিলিতভাবে 72.2% হারে গৃহীত হয়েছেন — 370 আবেদনের মধ্যে 267টি গৃহীত।",
+      "of": "5df8cdf5",
       "at": [
         "hickory-grove-christian:ncAdmissions.headline"
       ]
     },
     {
-      "t": "UNC-Chapel Hill কঠিনতম: শরৎ 2025-এ 20.0% — 10-এর মধ্যে 2 — যেখানে কম বাছাইকারী বিশ্ববিদ্যালয়গুলোতে হার অনেক বেশি। এগুলো রাজ্য কর্তৃক প্রকাশিত UNC-সিস্টেমের পরিসংখ্যান, স্কুলের নিজস্ব নয়।",
-      "of": "d2c2212b",
+      "t": "UNC-Chapel Hill কঠিনতম: শরৎ 2026-এ 25.0% — 16-এর মধ্যে 4 — যেখানে কম বাছাইকারী বিশ্ববিদ্যালয়গুলোতে হার অনেক বেশি। এগুলো রাজ্য কর্তৃক প্রকাশিত UNC-সিস্টেমের পরিসংখ্যান, স্কুলের নিজস্ব নয়।",
+      "of": "9dcd5ba9",
       "at": [
         "hickory-grove-christian:ncAdmissions.subhead"
       ]
     },
     {
-      "t": "সম্মিলিত ভর্তির হার — ওই পাঁচ ব্যাচে 342-এর মধ্যে 256",
-      "of": "ca4ed73c",
+      "t": "সম্মিলিত ভর্তির হার — ওই পাঁচ ব্যাচে 370-এর মধ্যে 267",
+      "of": "c4ebe4a5",
       "at": [
         "hickory-grove-christian:ncAdmissions.stats[1].label"
       ]
     },
     {
-      "t": "UNC-Chapel Hill-এ — শরৎ 2025-এ 10-এর মধ্যে 2, ওই বছর ছয়টির মধ্যে সর্বনিম্ন",
-      "of": "138cb23b",
+      "t": "UNC-Chapel Hill-এ — শরৎ 2026-এ 16-এর মধ্যে 4, ওই বছর ছয়টির মধ্যে সর্বনিম্ন",
+      "of": "c01e8030",
       "at": [
         "hickory-grove-christian:ncAdmissions.stats[2].label"
       ]
     },
     {
-      "t": "Piedmont Triad · শরৎ 2025-এ ছয়টির মধ্যে সর্বোচ্চ, East Carolina University-র সঙ্গে সমান",
-      "of": "ae55cd56",
+      "t": "শরৎ 2026-এ সবচেয়ে বেশি আবেদন পেয়েছে (29)",
+      "of": "4d9528d4",
       "at": [
-        "hickory-grove-christian:ncAdmissions.universities[5].note"
+        "hickory-grove-christian:ncAdmissions.stats[3].label"
       ]
     },
     {
@@ -11488,36 +11482,36 @@
       ]
     },
     {
-      "t": "NC-এর শীর্ষ ছয়টি পাবলিক বিশ্ববিদ্যালয়ে Gaston Day School-এর আবেদনকারীরা শেষ পাঁচটি ভর্তি ব্যাচে সম্মিলিতভাবে 57.9% হারে গৃহীত হয়েছেন — 242 আবেদনের মধ্যে 140টি গৃহীত।",
-      "of": "30322e8c",
+      "t": "NC-এর শীর্ষ ছয়টি পাবলিক বিশ্ববিদ্যালয়ে Gaston Day School-এর আবেদনকারীরা শেষ পাঁচটি ভর্তি ব্যাচে সম্মিলিতভাবে 62.2% হারে গৃহীত হয়েছেন — 241 আবেদনের মধ্যে 150টি গৃহীত।",
+      "of": "accea45b",
       "at": [
         "gaston-day:ncAdmissions.headline"
       ]
     },
     {
-      "t": "UNC-Chapel Hill কঠিনতম: শরৎ 2025-এ 27.3% — 11-এর মধ্যে 3 — যেখানে কম বাছাইকারী বিশ্ববিদ্যালয়গুলোতে হার অনেক বেশি। এগুলো রাজ্য কর্তৃক প্রকাশিত UNC-সিস্টেমের পরিসংখ্যান, স্কুলের নিজস্ব নয়।",
-      "of": "55fc96a3",
+      "t": "NC State University কঠিনতম: শরৎ 2026-এ 54.5% — 11-এর মধ্যে 6 — যেখানে বাকি পাঁচটি বিশ্ববিদ্যালয়ে হার বেশি। এগুলো রাজ্য কর্তৃক প্রকাশিত UNC-সিস্টেমের পরিসংখ্যান, স্কুলের নিজস্ব নয়।",
+      "of": "6b5a125d",
       "at": [
         "gaston-day:ncAdmissions.subhead"
       ]
     },
     {
-      "t": "সম্মিলিত ভর্তির হার — ওই পাঁচ ব্যাচে 242-এর মধ্যে 140",
-      "of": "688feeb5",
+      "t": "সম্মিলিত ভর্তির হার — ওই পাঁচ ব্যাচে 241-এর মধ্যে 150",
+      "of": "12fa60e3",
       "at": [
         "gaston-day:ncAdmissions.stats[1].label"
       ]
     },
     {
-      "t": "UNC-Chapel Hill-এ — শরৎ 2025-এ 11-এর মধ্যে 3, ওই বছর ছয়টির মধ্যে সর্বনিম্ন",
-      "of": "9e8607b3",
+      "t": "NC State University-এ — শরৎ 2026-এ 11-এর মধ্যে 6, ওই বছর ছয়টির মধ্যে সর্বনিম্ন",
+      "of": "aaca3f3e",
       "at": [
         "gaston-day:ncAdmissions.stats[2].label"
       ]
     },
     {
-      "t": "শরৎ 2025-এ সবচেয়ে বেশি আবেদন পেয়েছে (15)",
-      "of": "67c3defa",
+      "t": "শরৎ 2026-এ সবচেয়ে বেশি আবেদন পেয়েছে (11)",
+      "of": "e50cefd5",
       "at": [
         "gaston-day:ncAdmissions.stats[3].label"
       ]
