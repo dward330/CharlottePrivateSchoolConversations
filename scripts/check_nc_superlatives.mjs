@@ -61,8 +61,14 @@ if (terms.size !== 1) {
 }
 const TERM = `Fall ${[...terms][0]}`
 
-const LOW_LABEL = `the lowest of the six in ${TERM}`
-const HIGH_LABEL = `the highest of the six in ${TERM}`
+// "of the six" while every campus has a latest-term rate. With a
+// publication-gap row (no rate, plan ncrefresh) the label counts the campuses
+// actually ranked: "the lowest of the five with a Fall 2026 rate".
+const NUM = { 2: 'two', 3: 'three', 4: 'four', 5: 'five' }
+const labelsFor = (n) =>
+  n === 6
+    ? [`the lowest of the six in ${TERM}`, `the highest of the six in ${TERM}`]
+    : [`the lowest of the ${NUM[n]} with a ${TERM} rate`, `the highest of the ${NUM[n]} with a ${TERM} rate`]
 // Retired 2026-11-23: an undated label is itself a finding.
 const UNDATED = ['the most selective of the six', 'largest admit rates of the six']
 
@@ -88,11 +94,12 @@ for (const file of fs.readdirSync(DIR).sort()) {
     applied: num(m[4]), accepted: num(m[5]), rate: m[6] == null ? null : parseFloat(m[6]),
   }))
   for (const r of all) {
-    if (r.rate == null && (r.note.includes(LOW_LABEL) || r.note.includes(HIGH_LABEL))) {
+    if (r.rate == null && / · the (?:lowest|highest) of the /.test(r.note)) {
       findings.push(`${school}: ${r.name} has no ${TERM} rate but carries a ranking label`)
     }
   }
   const rows = all.filter((r) => r.rate != null)
+  const [LOW_LABEL, HIGH_LABEL] = labelsFor(rows.length)
 
   if (rows.length === 0) {
     findings.push(`${school}: ncAdmissions present but no university rows parsed`)

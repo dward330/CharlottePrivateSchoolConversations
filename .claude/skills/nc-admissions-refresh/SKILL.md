@@ -135,26 +135,30 @@ used in the report and in each record's `## Refresh log`.
 
 Read the shared `latestTerm` from the cards (`npm run check:ncrows` prints it). Load the
 dashboard, wait for the canvases (METHOD §2.2), and read the `Fall yyyy` labels from
-`document.body.innerText`.
+`document.body.innerText`. Also capture the statewide row (all institutions, all schools;
+the default view) as the smoke anchor, and compare it with METHOD §4.
 
-- **Nothing newer, no school named:** report "nothing new" with the dashboard's range, and
-  stop.
-- **Nothing newer, a school named:** continue, as a within-term re-verification.
-
-Also capture the statewide row (all institutions, all schools; the default view) as the
-smoke anchor, and compare it with METHOD §4.
-
-**Then open the `About the Dashboard` tab** (same workbook, in the same tab):
+**Then, before deciding anything, open the `About the Dashboard` tab** (same workbook, in
+the same tab):
 
 ```
 https://insight.northcarolina.edu/t/Public/views/db_freshmen/AbouttheDashboard?:embed=y&:isGuestRedirectFromVizportal=y
 ```
 
 Read its `Last Updated on MM/DD/YYYY` line from `document.body.innerText` (it read
-`11/10/2026` on 2026-12-01). Report it, and record it in every in-scope record (Step 5).
-It is the only publish date the dashboard gives. **A newer date with no new term is
-itself a signal** that earlier terms may have been revised, so say so, and on a no-argument
-run offer a within-term re-verification instead of stopping silently.
+`11/10/2026` on 2026-12-01). It is the only publish date the dashboard gives. Compare it
+with the `Dashboard last updated` row in the records' `## Source`. **On the first run no
+record has that row yet: record the date (Step 5), and compare from the next run on.**
+
+Now decide:
+
+- **A newer term:** continue to the sweep.
+- **Nothing newer, a school named:** continue, as a within-term re-verification.
+- **Nothing newer, no school named, same update date (or no stored date yet):** report
+  "nothing new" with the dashboard's range and update date, and stop.
+- **Nothing newer, no school named, but a newer update date:** earlier terms may have been
+  revised. Say so, and offer a within-term re-verification of every school instead of
+  stopping silently.
 
 ## Step 2 — Browser
 

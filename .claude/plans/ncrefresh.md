@@ -625,3 +625,65 @@ Method corrections were folded into the skill's Browser section and METHOD §2.0
 - the NC High School menu opens upward;
 - its length depends on the Institution selected (873 rows for UNC-Chapel Hill, not 1,108);
 - `scrollIntoView` via `javascript_tool`, then click with `computer`.
+
+### Verification (2026-12-01)
+
+- `npx tsc -b` clean. `npm run build` green with `check:ncsource` in the chain (before and
+  after the review fixes). The page dumps were byte-identical before and after the fixes.
+- `check:ncsource` OK on the shipped data after the two-school correction (825 items).
+- **Negative test 1:** Cannon UNC-Chapel Hill `accepted` 20 → 21 fails on exactly
+  `cannon: unc-chapel-hill.accepted`.
+- **Negative test 2:** Cannon's record Fall 2025 Admitted 20 → 21 fails on the 15
+  dependent fields: the headline, subhead, tiles, the rate and five-year fields, both
+  Compare cells and the record's Derived figures.
+- Both files were restored and re-checked clean.
+- **Round-trip** on a scratch copy with a synthetic F2026 column:
+  - every templated field moves to Fall 2026 / Fall 2022–2026 / Fall 2017–2026;
+  - only the 11 card blocks and the six rows' cell literals change;
+  - `--check`, `check:ncsuper` and `check:ncrows` pass on the copy.
+- **Gap round-trip** (after review fix 2), with Cannon × UNC Greensboro blank in F2026:
+  - the gap row is written (`—` counts, no rate, null Compare cells), and the labels read
+    "of the five with a Fall 2026 rate";
+  - filling the gap restores the original field shape;
+  - a gap at Davidson Day ("just below … the other four" form) is refused as a wording
+    decision.
+- **Scope flag:** `nc:report` covers 11 schools; `--school cannon` covers 1;
+  `trinity-episcopal` and `nosuchschool` exit 1 with their reasons.
+- **Overlays:** `check:runtime` and `check:live` resolve in all 9 locales;
+  `check:digits` compared 36 units with 0 to review; `check:sepdrift` 0 in all 9.
+
+### Adversarial review 2026-12-01
+
+**Pass 1** (commit `017e4546`): 6 found, 6 confirmed, 0 rejected, 6 fixed, 0 declined.
+
+- #1 (R1) must-fix — the skill did not read or record the dashboard's `Last Updated` date
+  (plan Step 1). **Fixed:** Step 1 and Step 5, plus the SKILLS.md rows.
+- #2 (R2) should-fix — one pair with no new-term column made `nc:write` refuse every
+  school. **Fixed:**
+  - the gap row is written by the script;
+  - `check:ncrows` and `check:ncsuper` accept it;
+  - the refusal stays only for an unwordable sentence. It is still all-or-nothing, because
+    Compare needs one shared term, and that is documented.
+- #3 (R3) should-fix — the schema doc said the term is "per school" and pools "the five
+  most recent terms". **Fixed:** the generator now says one shared term and five calendar
+  terms; the 11 records' Derived intro and Combined line now name the window.
+- #4 (R4) minor — the source-label range was never checked against the latest term.
+  **Fixed:** `check:ncsource` fails on a missing or stale `Dashboard range` row.
+- #5 (R5) minor — the INDEX row said "no rendered change". **Fixed** at close-out.
+- #6 (R6) minor — METHOD.md contradicted itself (Fall 2016 smoke tables; the 1,108-row
+  menu). **Fixed:** §2.5 trap, and §4 points at §1b.
+
+**Pass 2** (fix diff `017e4546..c1daca4a`): 3 found, 3 confirmed, 0 rejected, 3 fixed, 0
+declined.
+
+- #1 (P2-1) minor — Step 1 said "stop" before the About-tab read, and the first run had no
+  stored date. **Fixed:** the read now comes before the decision, and the first run
+  records the date.
+- #2 (P2-2) minor — "five most recent terms" survived in the script header and a comment
+  in the 11 card files. **Fixed:** reworded to the calendar window (comments only).
+- #3 (P2-3) minor — a gap row left "of the six" labels. **Fixed:** the script and
+  `check:ncsuper` use "of the five with a Fall T rate" when a campus has no rate.
+
+**Fixed, not re-reviewed:** pass-2 #1, #2 and #3 (no third pass, by rule).
+
+**Open:** none.

@@ -41,8 +41,9 @@ export const covenantDay: CollegeSupportProgram = {
 
      Every rate ships with its denominator: these are small cells, and a bare
      percentage off a single-digit base is not publishable. The five-year figure is
-     POOLED — sum(admitted)/sum(applied) over the five most recent terms — never the
-     mean of the five annual rates. */
+     POOLED — sum(admitted)/sum(applied) over the five calendar terms Fall T−4 … Fall T
+     (a skipped term shortens the pool; an older one is never pulled in) — never the
+     mean of the five annual rates. Written by `npm run nc:write`; never typed. */
   ncAdmissions: {
     headline:
       'Across the six top-ranked NC public universities, Covenant Day School’s applicants were admitted at a pooled 60.2% over the last five entering classes — 300 acceptances from 498 applications.',

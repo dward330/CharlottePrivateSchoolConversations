@@ -341,7 +341,7 @@ rate is `sum(admitted)/sum(applied)` — never the mean of five annual rates.
 | Step | What it does |
 |---|---|
 | **0** | Scope: **every school with the card unless one is named.** With no argument it never asks "which school?". A named school is resolved against `schools.json`; a school without a card or record is refused (first pulls are `nc-admissions-data`'s job). |
-| **1** | Is there a new term? Reads `latestTerm` from the cards and the `Fall yyyy` labels from the dashboard, plus the **About the Dashboard** tab's `Last Updated on` date (recorded in every record). Nothing newer and no school named → "nothing new", stop (a newer update date alone → offer a re-verification). |
+| **1** | Is there a new term? Reads `latestTerm` from the cards and the `Fall yyyy` labels from the dashboard, plus the **About the Dashboard** tab's `Last Updated on` date (recorded in every record from the first run, compared on later runs). Nothing newer and no school named → "nothing new", stop; a newer update date alone → offer a re-verification. |
 | **2** | Browser: the user's own Chrome through the **Claude in Chrome extension**, tools loaded in one `ToolSearch` call, connection checked first, work in a new tab. CDP headful is the fallback. |
 | **3** | Smoke test: Cannon School × UNC-Chapel Hill must match the record. |
 | **4** | Sweep every school in scope × the Top 6, institution-outer, writing each institution's results as it completes. |

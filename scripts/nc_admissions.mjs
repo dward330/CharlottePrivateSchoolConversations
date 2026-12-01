@@ -34,8 +34,8 @@
  * float ever decides a digit.
  *
  * POOLED, NOT MEAN. The five-year figure is sum(admitted) / sum(applied) over
- * the newest five terms, `—` (not published) cells excluded rather than counted
- * as zero. The mean of five annual rates would weight a 6-applicant year the
+ * the five calendar terms Fall T−4 … Fall T (below), `—` (not published) cells
+ * excluded rather than counted as zero. The mean of five annual rates would weight a 6-applicant year the
  * same as a 60-applicant one.
  *
  * FIVE CALENDAR TERMS, NOT FIVE COLUMNS. The window is Fall T−4 … Fall T, the
@@ -115,6 +115,7 @@ function die(msg) {
 const JUST_BELOW = 3 // points, unrounded
 const A_LITTLE_BELOW = 10 // points, unrounded
 const RU_SHORT = { 'NC State University': 'NC State' }
+const NUM = { 2: 'two', 3: 'three', 4: 'four', 5: 'five' }
 const STATE_LINE = 'These are UNC-system figures published by the state, not the school’s own.'
 
 const fmt = (n) => n.toLocaleString('en-US')
@@ -132,20 +133,22 @@ const T_ = {
     `${lo.name} is the hard one: ${pct1(lo.tenths)} in Fall ${T} — ${fmt(lo.accepted)} of ${fmt(lo.applied)} — ${word} below ${RU_SHORT[ru.name] ?? ru.name}’s ${pct1(ru.tenths)}. The other four ran ${min}–${max}%. ${STATE_LINE}`,
   stat0: (A, W) => ({ value: fmt(A), label: `applications to the six universities, ${W}` }),
   stat1: (P, C, A) => ({ value: P, label: `pooled admit rate — ${fmt(C)} of ${fmt(A)} across those five classes` }),
-  stat2: (lo, T) => ({
+  stat2: (lo, T, n) => ({
     value: pct1(lo.tenths),
-    label: `at ${lo.name} — ${fmt(lo.accepted)} of ${fmt(lo.applied)} in Fall ${T}, the lowest of the six that year`,
+    label: `at ${lo.name} — ${fmt(lo.accepted)} of ${fmt(lo.applied)} in Fall ${T}, the lowest of the ${n === 6 ? 'six' : `${NUM[n]} with a rate`} that year`,
   }),
   stat3: (most, T) => ({ value: most.name, label: `drew the most applications in Fall ${T} (${fmt(most.applied)})` }),
-  lowLabel: (T) => `the lowest of the six in Fall ${T}`,
-  highLabel: (T) => `the highest of the six in Fall ${T}`,
+  // "of the six" while every campus has a latest-term rate; with a
+  // publication-gap row the count says how many were ranked (review, plan ncrefresh).
+  lowLabel: (T, n) => (n === 6 ? `the lowest of the six in Fall ${T}` : `the lowest of the ${NUM[n]} with a Fall ${T} rate`),
+  highLabel: (T, n) => (n === 6 ? `the highest of the six in Fall ${T}` : `the highest of the ${NUM[n]} with a Fall ${T} rate`),
   methodNote: (T, W) =>
     `Read each row as a joint figure. It is the rate at which that university admitted this school’s applicants. It is not the university’s overall admit rate, and it does not measure how selective the school itself is. Applied/Accepted are the Fall ${T} entering class. The 5-yr column pools ${W} as sum(accepted)/sum(applied), so a year with many applicants counts more than a year with few. The counts sit beside every rate because several cells are in single digits.`,
   sourceLabel: (first, last) => `insight.northcarolina.edu — Applied, Admitted, Enrolled (Fall ${first}–${last})`,
   combined: (C, A, P, W) =>
     `**Combined across the six campuses, ${W} (five fall terms): ${C} admitted of ${A} applied = ${P}.**`,
 }
-const RANK_SUFFIX = / · the (?:lowest|highest) of the six in Fall \d{4}.*$/
+const RANK_SUFFIX = / · the (?:lowest|highest) of the (?:six in Fall \d{4}|\w+ with a Fall \d{4} rate).*$/
 const tieClause = (names) =>
   names.length === 0
     ? ''
@@ -299,13 +302,13 @@ function derive(rec, schoolName, prefixes) {
   const card = {
     headline: T_.headline(schoolName, P, C, A),
     subhead,
-    stats: [T_.stat0(A, W), T_.stat1(P, C, A), T_.stat2(lo, T), T_.stat3(most, T)],
+    stats: [T_.stat0(A, W), T_.stat1(P, C, A), T_.stat2(lo, T, rated.length), T_.stat3(most, T)],
     latestTerm: String(T),
     universities: unis.map((u, i) => {
       const prefix = prefixes?.[i] ?? ''
       let suffix = ''
-      if (u === lo) suffix = ` · ${T_.lowLabel(T)}${tieClause(loTies)}`
-      else if (u === hi) suffix = ` · ${T_.highLabel(T)}${tieClause(hiTies)}`
+      if (u === lo) suffix = ` · ${T_.lowLabel(T, rated.length)}${tieClause(loTies)}`
+      else if (u === hi) suffix = ` · ${T_.highLabel(T, rated.length)}${tieClause(hiTies)}`
       const out = {
         name: u.name,
         note: prefix + suffix,
