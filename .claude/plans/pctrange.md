@@ -5,7 +5,7 @@ status: implemented
 phases: 1
 created: 2026-12-01
 branch: fix/pctrange
-prs: []
+prs: [550]
 ---
 
 # Keep the % inside the isolate on a percent range
