@@ -621,15 +621,22 @@ so they MOVE rather than being deleted. How the field is built:
 - **`subhead` and the third stat tile name the same hard campus**, on the same
   anchor.
 - **Both labels name their term, and a tie is named.** The exact forms are
-  `the lowest of the six in Fall 2025` and `the highest of the six in Fall 2025`.
-  When another campus has the same Fall 2025 rate, the label adds
+  `the lowest of the six in Fall <latest term>` and `the highest of the six in
+  Fall <latest term>` (e.g. `Fall 2025`), the term being the cards' shared
+  `latestTerm`. When another campus has the same latest-term rate, the label adds
   `, tied with <campus>` (`… and <campus>` for two), using the row names as shown.
   The undated `the most selective of the six` and `largest admit rates of the six`
-  are retired (2026-11-23). When the dashboard adds a term, move every label to it.
+  are retired (2026-11-23). When the dashboard adds a term, every label moves to it.
 - **`npm run check:ncsuper` enforces all of it** and is chained into
   `npm run build`: each label must appear exactly once, on the campus holding the
   lowest (resp. highest) latest-term rate, in its dated form, naming exactly the
-  campuses tied with it.
+  campuses tied with it. It reads the term from `latestTerm`, so a refresh needs
+  no edit to the check.
+- **Every figure and templated sentence on the card is derived, never typed.**
+  `scripts/nc_admissions.mjs` computes them from the `source-material` records;
+  `npm run check:ncsource` (in the build) holds the card, the six Compare rows and
+  each record's Derived figures to those records byte for byte, and
+  `npm run nc:write` rewrites them. A yearly refresh is `/nc-admissions-refresh`.
 
 Note this makes `note` a PER-SCHOOL string. Identical English still collapses to
 one overlay entry by content hash, so the four purely institutional notes remain

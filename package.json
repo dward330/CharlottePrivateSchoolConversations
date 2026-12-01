@@ -5,7 +5,7 @@
   "type": "module",
   "scripts": {
     "dev": "vite",
-    "build": "tsc -b && vite build && npm run gen:og && npm run prerender && npm run seo:files && npm run check:seo && npm run check:schema && npm run check:spelling && npm run check:flags && npm run check:ranks && npm run check:collegeurls && npm run check:schoolurls && npm run check:reviewlinks && npm run check:buckets && npm run check:memberships && npm run check:ncsuper && npm run check:ncrows && npm run check:scores && npm run check:tuition && npm run check:travelrows && npm run check:faithrows && npm run check:cup && npm run check:consistency && npm run check:sportsmatrix && npm run check:matrices && npm run check:live && npm run check:chrome && npm run check:runtime && npm run check:moneytext && npm run check:dates && npm run check:spans && npm run check:news && npm run check:photos && npm run check:cardlink",
+    "build": "tsc -b && vite build && npm run gen:og && npm run prerender && npm run seo:files && npm run check:seo && npm run check:schema && npm run check:spelling && npm run check:flags && npm run check:ranks && npm run check:collegeurls && npm run check:schoolurls && npm run check:reviewlinks && npm run check:buckets && npm run check:memberships && npm run check:ncsource && npm run check:ncsuper && npm run check:ncrows && npm run check:scores && npm run check:tuition && npm run check:travelrows && npm run check:faithrows && npm run check:cup && npm run check:consistency && npm run check:sportsmatrix && npm run check:matrices && npm run check:live && npm run check:chrome && npm run check:runtime && npm run check:moneytext && npm run check:dates && npm run check:spans && npm run check:news && npm run check:photos && npm run check:cardlink",
     "prerender": "node scripts/prerender.mjs",
     "seo:files": "node scripts/gen_seo_files.mjs",
     "check:seo": "node scripts/check_seo.mjs",
@@ -60,6 +60,9 @@
     "check:sources": "node scripts/check_work_sources.mjs",
     "check:podcast": "node scripts/check_podcast_episodes.mjs",
     "episodes:gaps": "node scripts/episode_gaps.mjs",
+    "check:ncsource": "node scripts/nc_admissions.mjs --check",
+    "nc:report": "node scripts/nc_admissions.mjs --report",
+    "nc:write": "node scripts/nc_admissions.mjs --write",
     "check:ncsuper": "node scripts/check_nc_superlatives.mjs",
     "check:ncrows": "node scripts/check_nc_compare_rows.mjs",
     "check:scores": "node scripts/check_score_rows.mjs",

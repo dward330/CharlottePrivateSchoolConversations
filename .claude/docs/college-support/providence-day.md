@@ -1,5 +1,5 @@
 # Providence Day School — College Support
-> Distilled from 12 source document(s) in `source-material/college-support/providence-day/`. Auto-extracted full text, lightly cleaned. Rebuilt 2026-11-23.
+> Distilled from 12 source document(s) in `source-material/college-support/providence-day/`. Auto-extracted full text, lightly cleaned. Rebuilt 2026-12-01.
 **Documents:** Academic Case, Application Support, Counseling Engine, Fit and Rank, Institutional Leverage, NotebookLM Prompt, Outcomes, Redesign Research 2026, School Profile 2026-2027, Standing Out, UNC System Admissions, Deep Research
 
 
@@ -2060,6 +2060,7 @@ selection, values read from a screenshot because the table is canvas-rendered.
 | Sheet | `Applied, Admitted, Enrolled` |
 | Publisher | The University of North Carolina System — UNC Insight |
 | Fetched | 2026-08-19 |
+| Dashboard range | Fall 2016 – Fall 2025 (as of 2026-08-19) |
 
 ### Exact filter values used
 

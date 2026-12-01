@@ -196,7 +196,8 @@ See [`.claude/skills/add-school/SKILL.md`](.claude/skills/add-school/SKILL.md).
 ### NC university admissions data — `nc-admissions-data`
 
 The NC university system publishes a Tableau dashboard giving **Applied / Admitted /
-Enrolled per NC high school × per UNC campus**, Fall 2016–2025. That is a
+Enrolled per NC high school × per UNC campus**, for the ten most recent fall terms (a
+rolling window). That is a
 *government-published* admit rate for a school we track, rather than the school's own
 marketing figure, so it is unusually good evidence for the College Support area — and it
 covers private schools, so **it is worth checking before concluding a school's college
@@ -242,7 +243,16 @@ described as a matriculation list — it covers UNC-system campuses only. The fu
 lives in [`DATA-SCHEMA.md`](.claude/docs/DATA-SCHEMA.md), which is what `/add-school`
 reads first.
 
-See [`.claude/skills/nc-admissions-data/SKILL.md`](.claude/skills/nc-admissions-data/SKILL.md).
+**A new fall term is `/nc-admissions-refresh`'s job, never a hand edit** (plan
+`ncrefresh`, 2026-12-01). The dashboard shows ten fall terms and the oldest drops each
+autumn, and earlier terms get revised. The skill re-reads every term into the
+`source-material` records through the Claude in Chrome extension and hands off to `/plan`.
+`scripts/nc_admissions.mjs` then derives every card figure and templated sentence from
+the records (`npm run nc:write`), and `npm run check:ncsource`, in the build, holds the
+card, the six Compare rows and each record's Derived figures to them byte for byte.
+
+See [`.claude/skills/nc-admissions-data/SKILL.md`](.claude/skills/nc-admissions-data/SKILL.md)
+and [`.claude/skills/nc-admissions-refresh/SKILL.md`](.claude/skills/nc-admissions-refresh/SKILL.md).
 
 ### Learning Support research area — `/learning-support`
 

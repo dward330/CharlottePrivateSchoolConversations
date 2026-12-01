@@ -351,12 +351,12 @@ export const davidsonDay: CollegeSupportProgram = {
      mean of the five annual rates. */
   ncAdmissions: {
     headline:
-      'Across the six top-ranked NC public universities, Davidson Day School’s applicants were admitted at a pooled 59.4% over the last five entering classes — 177 acceptances from 298 applications.',
+      'Across the six top-ranked NC public universities, Davidson Day School’s applicants were admitted at a pooled 58.8% over the last five entering classes — 173 acceptances from 294 applications.',
     subhead:
       'UNC-Chapel Hill is the hard one: 40.0% in Fall 2025 — 10 of 25 — just below NC State’s 42.9%. The other four ran 78–100%. These are UNC-system figures published by the state, not the school’s own.',
     stats: [
-      { value: '298', label: 'applications to the six universities, Fall 2021–2025' },
-      { value: '59.4%', label: 'pooled admit rate — 177 of 298 across those five classes' },
+      { value: '294', label: 'applications to the six universities, Fall 2021–2025' },
+      { value: '58.8%', label: 'pooled admit rate — 173 of 294 across those five classes' },
       { value: '40.0%', label: 'at UNC-Chapel Hill — 10 of 25 in Fall 2025, the lowest of the six that year' },
       { value: 'UNC-Chapel Hill', label: 'drew the most applications in Fall 2025 (25)' },
     ],
@@ -437,8 +437,8 @@ export const davidsonDay: CollegeSupportProgram = {
         rate: '100.0%',
         ratePct: 1,
         fiveYearRate: '100.0%',
-        fiveYearApplied: '10',
-        fiveYearAccepted: '10',
+        fiveYearApplied: '6',
+        fiveYearAccepted: '6',
       },
     ],
     methodNote:

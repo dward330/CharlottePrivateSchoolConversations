@@ -1,5 +1,5 @@
 # Carmel Christian School — College Support
-> Distilled from 3 source document(s) in `source-material/college-support/carmel-christian/`. Auto-extracted full text, lightly cleaned. Rebuilt 2026-11-20.
+> Distilled from 3 source document(s) in `source-material/college-support/carmel-christian/`. Auto-extracted full text, lightly cleaned. Rebuilt 2026-12-01.
 **Documents:** High School Profile 2024-25, Redesign Research 2026, UNC System Admissions
 
 
@@ -301,6 +301,7 @@ selection, values read from a screenshot because the table is canvas-rendered.
 | Sheet | `Applied, Admitted, Enrolled` |
 | Publisher | The University of North Carolina System — UNC Insight |
 | Fetched | 2026-08-19 |
+| Dashboard range | Fall 2016 – Fall 2025 (as of 2026-08-19) |
 
 ### Exact filter values used
 

@@ -1,5 +1,5 @@
 # Charlotte Latin School — College Support
-> Distilled from 13 source document(s) in `source-material/college-support/charlotte-latin/`. Auto-extracted full text, lightly cleaned. Rebuilt 2026-11-22.
+> Distilled from 13 source document(s) in `source-material/college-support/charlotte-latin/`. Auto-extracted full text, lightly cleaned. Rebuilt 2026-12-01.
 **Documents:** Academic Case, Acceptances Window 2023-2026, Application Support, Counseling Engine, Fit and Rank, Institutional Leverage, NotebookLM Prompt v2, Outcomes, Redesign Research 2026, School Profile 2026-2027, Standing Out, UNC System Admissions, Deep Research
 
 
@@ -1749,6 +1749,7 @@ selection, values read from a screenshot because the table is canvas-rendered.
 | Sheet | `Applied, Admitted, Enrolled` |
 | Publisher | The University of North Carolina System — UNC Insight |
 | Fetched | 2026-08-19 |
+| Dashboard range | Fall 2016 – Fall 2025 (as of 2026-08-19) |
 
 ### Exact filter values used
 
