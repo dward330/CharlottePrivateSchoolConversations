@@ -15,7 +15,8 @@
 // placement table, and the destination index with its cross-links.
 //
 // NO COMPARE AFFORDANCE ANYWHERE. PreK-8 schools are excluded from the Compare
-// page entirely, so nothing here links to it or borrows its column treatment.
+// page (except on Faith & Spiritual Life, plan `faithcompare`), and this area is
+// never on it, so nothing here links to it or borrows its column treatment.
 //
 // The three things this area does that College Support does not:
 //

@@ -96,8 +96,9 @@ expensive to discover at ingest time.
 > **Never type the area denominator** — it has moved twice (Admissions 2026-08-31, High
 > School Placement 2026-09-16) and a hardcoded figure went quietly wrong both times.
 
-> **⚑ A K–8 school is gated differently — it has ZERO Compare rows by design.**
-> It is excluded from the Compare page entirely, so the row axis does not exist and
+> **⚑ A K–8 school is gated differently — it has ZERO Compare rows counted toward the floor, by design.**
+> It is excluded from the Compare page (except as a column on Faith & Spiritual Life when it
+> holds that area, rows the floor never counts), so the row axis does not exist and
 > applying it fails every K–8 candidate, including the one already shipped. The K–8 gate
 > is the **area axis alone**, over the areas a K–8 school actually has:
 > College Support swapped out, **High School Placement** in — and that area is the one

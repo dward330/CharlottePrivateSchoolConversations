@@ -37,9 +37,10 @@ const manifest = JSON.parse(
 
 /**
  * The schools the Compare page can actually render, mirroring `comparableSchools`
- * in src/lib/manifest.ts — a PreK-8 school is excluded from Compare entirely
- * (user decision, 2026-09-15), so naming one in ?schools= advertises a column the
- * app will never draw.
+ * in src/lib/manifest.ts — a PreK-8 school is excluded from Compare (user
+ * decision, 2026-09-15; the one exception is Faith & Spiritual Life, plan
+ * `faithcompare`, which this indexed College Support page never shows), so naming
+ * one in ?schools= advertises a column the app will never draw.
  *
  * This reads BRANDS rather than re-listing slugs because that is where the
  * `hasHighSchool` flag lives, and it deliberately does NOT filter the per-school

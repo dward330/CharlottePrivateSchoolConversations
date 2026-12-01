@@ -245,9 +245,10 @@ Invoke the `plan` skill with a brief carrying everything a fresh window needs:
   `faith-*` Compare rows and its `LINKS` entries to `check:faithrows`, and adds **no component, CSS, chrome key
   or extractor rule** unless a new card was approved. `npm run i18n:report -- --residual`
   must still report 0 unclassified fields.
-- A data-only add needs **no design step**, with one exception: the design project's
-  *Home* file shows each school's research-area count, so the plan re-captures *Home* at
-  the end of Phase 2 (see `.claude/docs/design-sync.md`). A new card adds the full
+- A data-only add needs **no design step**, with two exceptions: the design project's
+  *Home* file shows each school's research-area count, and *Compare Schools - Faith &
+  Spiritual Life* shows every faith school's Compare column, so the plan re-captures both
+  at the end of Phase 2 (see `.claude/docs/design-sync.md`). A new card adds the full
   design-first steps.
 - Phase 2 **splices** the new school into the work files and never re-extracts the topic.
   It also splices the school's new `faith-*` Compare cells into the `metric-values` work

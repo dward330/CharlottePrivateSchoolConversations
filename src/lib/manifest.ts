@@ -24,8 +24,8 @@ export function hasHighSchool(slug: string): boolean {
  * The schools the Compare page is allowed to show — every school that teaches
  * grades 9-12.
  *
- * A PreK-8 school is excluded from Compare ENTIRELY (user decision,
- * 2026-09-15), because 14 of the 30 Compare rows structurally require a high
+ * A PreK-8 school is excluded from Compare (user decision, 2026-09-15; the
+ * one exception, `compareSchoolsFor` below, is plan `faithcompare`), because 14 of the 30 Compare rows structurally require a high
  * school to exist: the Upper School course and department counts, AP courses,
  * Upper School organizations, the two recruiting-commit rows, and all eight
  * College Support rows. Those are not gaps a research pass could fill — an 8th

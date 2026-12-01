@@ -798,3 +798,15 @@ Built as planned, with these deviations and defaults:
   Exposure (College Support 1199): the known Compare overflow, not made worse. The Home grid
   now leaves one empty slot at 1280 px where it left two. `audit:mobile`, `audit:cardlink`
   (853 links) and `audit:pageviews` pass.
+- **Four cells differ from the Step 5 tables, after the adversarial review (2026-11-30).**
+  The tables above keep the draft; `metricValues.ts` holds what ships:
+  - `faith-worship` › Trinity tooltip: "The whole school meets for K-8 Chapel on Fridays.
+    Lower School students also have chapel “biweekly”, grades K–2 on Tuesdays and grades 3–5
+    on Thursdays." ("every other week" was an inference the card does not print.)
+  - `faith-retreats` › Carmel tooltip: "…Elementary and middle school also have a spiritual
+    emphasis week." (was "Younger grades").
+  - `faith-mission-trips` › Covenant Day: value `Has run trips`, sub `no 2026–27 trip
+    listed`, tooltip adds "The school does not list the years." (was `Offered`, which read
+    as current).
+  - `faith-mission-trips` › Hickory Grove: value `Seniors, every year` (was `Every senior
+    class`, which could read as every senior goes).
