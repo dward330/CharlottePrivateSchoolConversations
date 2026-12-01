@@ -5,24 +5,25 @@
   "note": "Translate each `text` into `t`. Leave `of` and `at` untouched — they are how the overlay is rebuilt and drift-checked.",
   "strings": [
     {
-      "text": "Across the six top-ranked NC public universities, Providence Day School’s applicants were admitted at a pooled 51.1% over the last five entering classes — 499 acceptances from 977 applications.",
-      "of": "6160090d",
+      "text": "Across the six top-ranked NC public universities, Providence Day School’s applicants were admitted at a pooled 52.1% over the last five entering classes — 538 acceptances from 1,033 applications.",
+      "of": "b556ba2a",
       "at": [
         "providence-day:ncAdmissions.headline"
       ],
-      "t": "NC-లోని అగ్రశ్రేణి ఆరు ప్రభుత్వ విశ్వవిద్యాలయాల్లో, Providence Day School దరఖాస్తుదారులు గత ఐదు ప్రవేశ బ్యాచ్‌లలో మొత్తంగా 51.1% రేటుతో ప్రవేశం పొందారు — 977 దరఖాస్తులకు 499 ప్రవేశాలు."
+      "t": "NC-లోని అగ్రశ్రేణి ఆరు ప్రభుత్వ విశ్వవిద్యాలయాల్లో, Providence Day School దరఖాస్తుదారులు గత ఐదు ప్రవేశ బ్యాచ్‌లలో మొత్తంగా 52.1% రేటుతో ప్రవేశం పొందారు — 1,033 దరఖాస్తులకు 538 ప్రవేశాలు."
     },
     {
-      "text": "NC State University is the hard one: 32.4% in Fall 2025 — 23 of 71 — against far higher rates at the less-selective universities. These are UNC-system figures published by the state, not the school’s own.",
-      "of": "cf61d66d",
+      "text": "NC State University is the hard one: 32.1% in Fall 2026 — 18 of 56 — against higher rates at the other five universities. These are UNC-system figures published by the state, not the school’s own.",
+      "of": "756155e7",
       "at": [
-        "providence-day:ncAdmissions.subhead"
+        "providence-day:ncAdmissions.subhead",
+        "charlotte-latin:ncAdmissions.subhead"
       ],
-      "t": "NC State University కష్టమైనది: శరత్కాలం 2025లో 32.4% — 71కి 23 — తక్కువ ఎంపిక ఉన్న విశ్వవిద్యాలయాలలో చాలా ఎక్కువ రేట్లతో పోలిస్తే. ఇవి రాష్ట్రం ప్రచురించిన UNC-వ్యవస్థ గణాంకాలు, స్కూల్ సొంతవి కావు."
+      "t": "NC State University కష్టమైనది: శరత్కాలం 2026లో 32.1% — 56కి 18 — మిగతా ఐదు విశ్వవిద్యాలయాలలో ఎక్కువ రేట్లతో పోలిస్తే. ఇవి రాష్ట్రం ప్రచురించిన UNC-వ్యవస్థ గణాంకాలు, స్కూల్ సొంతవి కావు."
     },
     {
-      "text": "applications to the six universities, Fall 2021–2025",
-      "of": "bd6703ca",
+      "text": "applications to the six universities, Fall 2022–2026",
+      "of": "89af6b3c",
       "at": [
         "providence-day:ncAdmissions.stats[0].label",
         "charlotte-latin:ncAdmissions.stats[0].label",
@@ -36,59 +37,69 @@
         "hickory-grove-christian:ncAdmissions.stats[0].label",
         "gaston-day:ncAdmissions.stats[0].label"
       ],
-      "t": "ఆరు విశ్వవిద్యాలయాలకు దరఖాస్తులు, శరత్కాలం 2021–2025"
+      "t": "ఆరు విశ్వవిద్యాలయాలకు దరఖాస్తులు, శరత్కాలం 2022–2026"
     },
     {
-      "text": "pooled admit rate — 499 of 977 across those five classes",
-      "of": "679fe477",
+      "text": "pooled admit rate — 538 of 1,033 across those five classes",
+      "of": "42d99d51",
       "at": [
         "providence-day:ncAdmissions.stats[1].label"
       ],
-      "t": "మొత్తం ప్రవేశ రేటు — ఆ ఐదు బ్యాచ్‌లలో 977కి 499"
+      "t": "మొత్తం ప్రవేశ రేటు — ఆ ఐదు బ్యాచ్‌లలో 1,033కి 538"
     },
     {
-      "text": "at NC State University — 23 of 71 in Fall 2025, the lowest of the six that year",
-      "of": "264c252e",
+      "text": "at NC State University — 18 of 56 in Fall 2026, the lowest of the six that year",
+      "of": "c0905aa4",
       "at": [
-        "providence-day:ncAdmissions.stats[2].label"
+        "providence-day:ncAdmissions.stats[2].label",
+        "charlotte-latin:ncAdmissions.stats[2].label"
       ],
-      "t": "NC State University-లో — శరత్కాలం 2025లో 71కి 23, ఆ సంవత్సరం ఆరింటిలో అతి తక్కువ"
+      "t": "NC State University-లో — శరత్కాలం 2026లో 56కి 18, ఆ సంవత్సరం ఆరింటిలో అతి తక్కువ"
     },
     {
-      "text": "drew the most applications in Fall 2025 (103)",
-      "of": "884365c8",
+      "text": "drew the most applications in Fall 2026 (87)",
+      "of": "6c65f144",
       "at": [
         "providence-day:ncAdmissions.stats[3].label"
       ],
-      "t": "శరత్కాలం 2025లో అత్యధిక దరఖాస్తులు అందుకుంది (103)"
+      "t": "శరత్కాలం 2026లో అత్యధిక దరఖాస్తులు అందుకుంది (87)"
     },
     {
       "text": "Flagship · Chapel Hill",
       "of": "e4fbefd6",
       "at": [
         "providence-day:ncAdmissions.universities[0].note",
-        "charlotte-country-day:ncAdmissions.universities[0].note"
+        "charlotte-latin:ncAdmissions.universities[0].note",
+        "charlotte-catholic:ncAdmissions.universities[0].note",
+        "charlotte-country-day:ncAdmissions.universities[0].note",
+        "davidson-day:ncAdmissions.universities[0].note",
+        "gaston-day:ncAdmissions.universities[0].note"
       ],
       "t": "ప్రధాన క్యాంపస్ · Chapel Hill"
     },
     {
-      "text": "Flagship STEM · Raleigh · the lowest of the six in Fall 2025",
-      "of": "e9a436de",
+      "text": "Flagship STEM · Raleigh · the lowest of the six in Fall 2026",
+      "of": "e8a4354b",
       "at": [
         "providence-day:ncAdmissions.universities[1].note",
-        "charlotte-country-day:ncAdmissions.universities[1].note"
+        "charlotte-latin:ncAdmissions.universities[1].note",
+        "charlotte-catholic:ncAdmissions.universities[1].note",
+        "charlotte-country-day:ncAdmissions.universities[1].note",
+        "davidson-day:ncAdmissions.universities[1].note",
+        "gaston-day:ncAdmissions.universities[1].note"
       ],
-      "t": "ప్రధాన STEM క్యాంపస్ · Raleigh · శరత్కాలం 2025లో ఆరింటిలో అతి తక్కువ"
+      "t": "ప్రధాన STEM క్యాంపస్ · Raleigh · శరత్కాలం 2026లో ఆరింటిలో అతి తక్కువ"
     },
     {
       "text": "Hometown campus",
       "of": "80c3cf73",
       "at": [
         "providence-day:ncAdmissions.universities[2].note",
-        "charlotte-latin:ncAdmissions.universities[2].note",
         "charlotte-christian:ncAdmissions.universities[2].note",
         "charlotte-catholic:ncAdmissions.universities[2].note",
         "charlotte-country-day:ncAdmissions.universities[2].note",
+        "cannon:ncAdmissions.universities[2].note",
+        "covenant-day:ncAdmissions.universities[2].note",
         "davidson-day:ncAdmissions.universities[2].note",
         "carmel-christian:ncAdmissions.universities[2].note",
         "hickory-grove-christian:ncAdmissions.universities[2].note",
@@ -97,16 +108,15 @@
       "t": "స్థానిక క్యాంపస్"
     },
     {
-      "text": "Greenville · eastern NC",
-      "of": "3fca8b24",
+      "text": "Greenville · eastern NC · the highest of the six in Fall 2026",
+      "of": "f381b786",
       "at": [
         "providence-day:ncAdmissions.universities[3].note",
-        "charlotte-christian:ncAdmissions.universities[3].note",
-        "cannon:ncAdmissions.universities[3].note",
         "covenant-day:ncAdmissions.universities[3].note",
+        "carmel-christian:ncAdmissions.universities[3].note",
         "hickory-grove-christian:ncAdmissions.universities[3].note"
       ],
-      "t": "Greenville · తూర్పు నార్త్ కరోలినా"
+      "t": "Greenville · తూర్పు నార్త్ కరోలినా · శరత్కాలం 2026లో ఆరింటిలో అతి ఎక్కువ"
     },
     {
       "text": "Coastal · mid-selectivity",
@@ -127,17 +137,25 @@
       "t": "తీర ప్రాంతం · మధ్యస్థ ఎంపిక"
     },
     {
-      "text": "Piedmont Triad · the highest of the six in Fall 2025",
-      "of": "fb2f93e2",
+      "text": "Piedmont Triad",
+      "of": "91680e35",
       "at": [
         "providence-day:ncAdmissions.universities[5].note",
-        "charlotte-christian:ncAdmissions.universities[5].note"
+        "charlotte-latin:ncAdmissions.universities[5].note",
+        "charlotte-christian:ncAdmissions.universities[5].note",
+        "charlotte-catholic:ncAdmissions.universities[5].note",
+        "charlotte-country-day:ncAdmissions.universities[5].note",
+        "cannon:ncAdmissions.universities[5].note",
+        "covenant-day:ncAdmissions.universities[5].note",
+        "carmel-christian:ncAdmissions.universities[5].note",
+        "hickory-grove-christian:ncAdmissions.universities[5].note",
+        "gaston-day:ncAdmissions.universities[5].note"
       ],
-      "t": "Piedmont Triad · శరత్కాలం 2025లో ఆరింటిలో అతి ఎక్కువ"
+      "t": "Piedmont Triad"
     },
     {
-      "text": "Read each row as a joint figure. It is the rate at which that university admitted this school’s applicants. It is not the university’s overall admit rate, and it does not measure how selective the school itself is. Applied/Accepted are the Fall 2025 entering class. The 5-yr column pools Fall 2021–2025 as sum(accepted)/sum(applied), so a year with many applicants counts more than a year with few. The counts sit beside every rate because several cells are in single digits.",
-      "of": "4c4dd378",
+      "text": "Read each row as a joint figure. It is the rate at which that university admitted this school’s applicants. It is not the university’s overall admit rate, and it does not measure how selective the school itself is. Applied/Accepted are the Fall 2026 entering class. The 5-yr column pools Fall 2022–2026 as sum(accepted)/sum(applied), so a year with many applicants counts more than a year with few. The counts sit beside every rate because several cells are in single digits.",
+      "of": "f4fae47f",
       "at": [
         "providence-day:ncAdmissions.methodNote",
         "charlotte-latin:ncAdmissions.methodNote",
@@ -151,7 +169,7 @@
         "hickory-grove-christian:ncAdmissions.methodNote",
         "gaston-day:ncAdmissions.methodNote"
       ],
-      "t": "ప్రతి వరుసను ఉమ్మడి గణాంకంగా చదవండి. ఆ విశ్వవిద్యాలయం ఈ స్కూల్ దరఖాస్తుదారులను ప్రవేశపెట్టిన రేటు ఇది. ఇది విశ్వవిద్యాలయం మొత్తం ప్రవేశ రేటు కాదు, మరియు స్కూల్ సొంతంగా ఎంత ఎంపికగా ఉంటుందో కొలవదు. దరఖాస్తులు/అంగీకరించినవి శరత్కాలం 2025 ప్రవేశ బ్యాచ్‌వి. 5-ఏళ్ల కాలమ్ శరత్కాలం 2021–2025ని మొత్తం(అంగీకరించినవి)/మొత్తం(దరఖాస్తులు)గా కలుపుతుంది, కాబట్టి ఎక్కువ దరఖాస్తులున్న సంవత్సరం తక్కువ దరఖాస్తులున్న సంవత్సరం కంటే ఎక్కువ లెక్కకు వస్తుంది. కొన్ని గడులలో సంఖ్యలు ఒక అంకె మాత్రమే ఉన్నందున ప్రతి రేటు పక్కన సంఖ్యలు ఇవ్వబడ్డాయి."
+      "t": "ప్రతి వరుసను ఉమ్మడి గణాంకంగా చదవండి. ఆ విశ్వవిద్యాలయం ఈ స్కూల్ దరఖాస్తుదారులను ప్రవేశపెట్టిన రేటు ఇది. ఇది విశ్వవిద్యాలయం మొత్తం ప్రవేశ రేటు కాదు, మరియు స్కూల్ సొంతంగా ఎంత ఎంపికగా ఉంటుందో కొలవదు. దరఖాస్తులు/అంగీకరించినవి శరత్కాలం 2026 ప్రవేశ బ్యాచ్‌వి. 5-ఏళ్ల కాలమ్ శరత్కాలం 2022–2026ని మొత్తం(అంగీకరించినవి)/మొత్తం(దరఖాస్తులు)గా కలుపుతుంది, కాబట్టి ఎక్కువ దరఖాస్తులున్న సంవత్సరం తక్కువ దరఖాస్తులున్న సంవత్సరం కంటే ఎక్కువ లెక్కకు వస్తుంది. కొన్ని గడులలో సంఖ్యలు ఒక అంకె మాత్రమే ఉన్నందున ప్రతి రేటు పక్కన సంఖ్యలు ఇవ్వబడ్డాయి."
     },
     {
       "text": "Rank order follows the US News **National Universities** table for NC publics. That qualifier matters: Appalachian State is ranked in **Regional Universities South**, a different list, so “top 6 in NC” is not self-defining. Re-score when the next edition lands.",
@@ -1959,103 +1977,45 @@
       "t": "100% పట్టభద్రులు నాలుగేళ్ల కళాశాలలకు వెళ్తారని మీ profile చెబుతుంది, కానీ దాని జాబితా Central Piedmont Community Collegeను bold చేస్తుంది. ఆ 100% ఏ బ్యాచ్‌ను సూచిస్తుంది?"
     },
     {
-      "text": "Across the six top-ranked NC public universities, Charlotte Latin School’s applicants were admitted at a pooled 45.5% over the last five entering classes — 334 acceptances from 734 applications.",
-      "of": "d2183318",
+      "text": "Across the six top-ranked NC public universities, Charlotte Latin School’s applicants were admitted at a pooled 45.2% over the last five entering classes — 354 acceptances from 783 applications.",
+      "of": "2302b0a1",
       "at": [
         "charlotte-latin:ncAdmissions.headline"
       ],
-      "t": "NC-లోని అగ్రశ్రేణి ఆరు ప్రభుత్వ విశ్వవిద్యాలయాల్లో, Charlotte Latin School దరఖాస్తుదారులు గత ఐదు ప్రవేశ బ్యాచ్‌లలో మొత్తంగా 45.5% రేటుతో ప్రవేశం పొందారు — 734 దరఖాస్తులకు 334 ప్రవేశాలు."
+      "t": "NC-లోని అగ్రశ్రేణి ఆరు ప్రభుత్వ విశ్వవిద్యాలయాల్లో, Charlotte Latin School దరఖాస్తుదారులు గత ఐదు ప్రవేశ బ్యాచ్‌లలో మొత్తంగా 45.2% రేటుతో ప్రవేశం పొందారు — 783 దరఖాస్తులకు 354 ప్రవేశాలు."
     },
     {
-      "text": "UNC-Chapel Hill is the hard one: 33.3% in Fall 2025 — 23 of 69 — just below NC State’s 34.3%. The other four ran 52–100%. These are UNC-system figures published by the state, not the school’s own.",
-      "of": "d09204bd",
-      "at": [
-        "charlotte-latin:ncAdmissions.subhead"
-      ],
-      "t": "UNC-Chapel Hill కష్టమైనది: శరత్కాలం 2025లో 33.3% — 69కి 23 — NC State 34.3% కంటే కొద్దిగా తక్కువ. మిగతా నాలుగూ 52–100% మధ్య ఉన్నాయి. ఇవి రాష్ట్రం ప్రచురించిన UNC-వ్యవస్థ గణాంకాలు, స్కూల్ సొంతవి కావు."
-    },
-    {
-      "text": "pooled admit rate — 334 of 734 across those five classes",
-      "of": "6cfab420",
+      "text": "pooled admit rate — 354 of 783 across those five classes",
+      "of": "24f8d22c",
       "at": [
         "charlotte-latin:ncAdmissions.stats[1].label"
       ],
-      "t": "మొత్తం ప్రవేశ రేటు — ఆ ఐదు బ్యాచ్‌లలో 734కి 334"
+      "t": "మొత్తం ప్రవేశ రేటు — ఆ ఐదు బ్యాచ్‌లలో 783కి 354"
     },
     {
-      "text": "at UNC-Chapel Hill — 23 of 69 in Fall 2025, the lowest of the six that year",
-      "of": "d8e24898",
+      "text": "drew the most applications in Fall 2026 (63)",
+      "of": "5cef6e26",
       "at": [
-        "charlotte-latin:ncAdmissions.stats[2].label"
+        "charlotte-latin:ncAdmissions.stats[3].label"
       ],
-      "t": "UNC-Chapel Hill-లో — శరత్కాలం 2025లో 69కి 23, ఆ సంవత్సరం ఆరింటిలో అతి తక్కువ"
+      "t": "శరత్కాలం 2026లో అత్యధిక దరఖాస్తులు అందుకుంది (63)"
     },
     {
-      "text": "drew the most applications in Fall 2025 (69)",
-      "of": "3df062ff",
+      "text": "Hometown campus · the highest of the six in Fall 2026, tied with East Carolina University and UNC Greensboro",
+      "of": "fce14a20",
       "at": [
-        "charlotte-latin:ncAdmissions.stats[3].label",
-        "charlotte-country-day:ncAdmissions.stats[3].label"
+        "charlotte-latin:ncAdmissions.universities[2].note"
       ],
-      "t": "శరత్కాలం 2025లో అత్యధిక దరఖాస్తులు అందుకుంది (69)"
+      "t": "స్థానిక క్యాంపస్ · శరత్కాలం 2026లో ఆరింటిలో అతి ఎక్కువ, East Carolina University మరియు UNC Greensboroలతో సమానంగా"
     },
     {
-      "text": "Flagship · Chapel Hill · the lowest of the six in Fall 2025",
-      "of": "86a529a7",
-      "at": [
-        "charlotte-latin:ncAdmissions.universities[0].note",
-        "charlotte-christian:ncAdmissions.universities[0].note",
-        "charlotte-catholic:ncAdmissions.universities[0].note",
-        "cannon:ncAdmissions.universities[0].note",
-        "covenant-day:ncAdmissions.universities[0].note",
-        "davidson-day:ncAdmissions.universities[0].note",
-        "carmel-christian:ncAdmissions.universities[0].note",
-        "hickory-grove-christian:ncAdmissions.universities[0].note",
-        "gaston-day:ncAdmissions.universities[0].note"
-      ],
-      "t": "ప్రధాన క్యాంపస్ · Chapel Hill · శరత్కాలం 2025లో ఆరింటిలో అతి తక్కువ"
-    },
-    {
-      "text": "Flagship STEM · Raleigh",
-      "of": "30c46415",
-      "at": [
-        "charlotte-latin:ncAdmissions.universities[1].note",
-        "charlotte-christian:ncAdmissions.universities[1].note",
-        "charlotte-catholic:ncAdmissions.universities[1].note",
-        "cannon:ncAdmissions.universities[1].note",
-        "covenant-day:ncAdmissions.universities[1].note",
-        "davidson-day:ncAdmissions.universities[1].note",
-        "carmel-christian:ncAdmissions.universities[1].note",
-        "hickory-grove-christian:ncAdmissions.universities[1].note",
-        "gaston-day:ncAdmissions.universities[1].note"
-      ],
-      "t": "ప్రధాన STEM క్యాంపస్ · Raleigh"
-    },
-    {
-      "text": "Greenville · eastern NC · the highest of the six in Fall 2025, tied with UNC Greensboro",
-      "of": "a93f15c1",
+      "text": "Greenville · eastern NC",
+      "of": "3fca8b24",
       "at": [
         "charlotte-latin:ncAdmissions.universities[3].note",
-        "davidson-day:ncAdmissions.universities[3].note",
-        "carmel-christian:ncAdmissions.universities[3].note",
-        "gaston-day:ncAdmissions.universities[3].note"
+        "davidson-day:ncAdmissions.universities[3].note"
       ],
-      "t": "Greenville · తూర్పు నార్త్ కరోలినా · శరత్కాలం 2025లో ఆరింటిలో అతి ఎక్కువ, UNC Greensboroతో సమానంగా"
-    },
-    {
-      "text": "Piedmont Triad",
-      "of": "91680e35",
-      "at": [
-        "charlotte-latin:ncAdmissions.universities[5].note",
-        "charlotte-catholic:ncAdmissions.universities[5].note",
-        "charlotte-country-day:ncAdmissions.universities[5].note",
-        "cannon:ncAdmissions.universities[5].note",
-        "covenant-day:ncAdmissions.universities[5].note",
-        "davidson-day:ncAdmissions.universities[5].note",
-        "carmel-christian:ncAdmissions.universities[5].note",
-        "gaston-day:ncAdmissions.universities[5].note"
-      ],
-      "t": "Piedmont Triad"
+      "t": "Greenville · తూర్పు నార్త్ కరోలినా"
     },
     {
       "text": "Students in AP classes must sit the exam — and in 2026, 92% of the 833 exams Latin students took scored 3 or higher, with a mean score of 4.10.",
@@ -3274,44 +3234,79 @@
       "t": "మీ profile 24 AP సబ్జెక్టులను, మీ కోర్సు పేజీ 23ను జాబితా చేస్తాయి. AP Business with Personal Finance అందిస్తున్నారా, మరియు Cybersecurity, Networking Fundamentals ఒకే కోర్సా లేక రెండు కోర్సులా?"
     },
     {
-      "text": "Across the six top-ranked NC public universities, Charlotte Christian School’s applicants were admitted at a pooled 54.8% over the last five entering classes — 382 acceptances from 697 applications.",
-      "of": "98f4e24d",
+      "text": "Across the six top-ranked NC public universities, Charlotte Christian School’s applicants were admitted at a pooled 54.7% over the last five entering classes — 387 acceptances from 707 applications.",
+      "of": "56eac92f",
       "at": [
         "charlotte-christian:ncAdmissions.headline"
       ],
-      "t": "NC-లోని అగ్రశ్రేణి ఆరు ప్రభుత్వ విశ్వవిద్యాలయాల్లో, Charlotte Christian School దరఖాస్తుదారులు గత ఐదు ప్రవేశ బ్యాచ్‌లలో మొత్తంగా 54.8% రేటుతో ప్రవేశం పొందారు — 697 దరఖాస్తులకు 382 ప్రవేశాలు."
+      "t": "NC-లోని అగ్రశ్రేణి ఆరు ప్రభుత్వ విశ్వవిద్యాలయాల్లో, Charlotte Christian School దరఖాస్తుదారులు గత ఐదు ప్రవేశ బ్యాచ్‌లలో మొత్తంగా 54.7% రేటుతో ప్రవేశం పొందారు — 707 దరఖాస్తులకు 387 ప్రవేశాలు."
     },
     {
-      "text": "UNC-Chapel Hill is the hard one: 26.3% in Fall 2025 — 10 of 38 — against far higher rates at the less-selective universities. These are UNC-system figures published by the state, not the school’s own.",
-      "of": "f0de089b",
+      "text": "UNC-Chapel Hill is the hard one: 23.3% in Fall 2026 — 10 of 43 — a little below NC State’s 32.7%. The other four ran 74–100%. These are UNC-system figures published by the state, not the school’s own.",
+      "of": "99509264",
       "at": [
         "charlotte-christian:ncAdmissions.subhead"
       ],
-      "t": "UNC-Chapel Hill కష్టమైనది: శరత్కాలం 2025లో 26.3% — 38కి 10 — తక్కువ ఎంపిక ఉన్న విశ్వవిద్యాలయాలలో చాలా ఎక్కువ రేట్లతో పోలిస్తే. ఇవి రాష్ట్రం ప్రచురించిన UNC-వ్యవస్థ గణాంకాలు, స్కూల్ సొంతవి కావు."
+      "t": "UNC-Chapel Hill కష్టమైనది: శరత్కాలం 2026లో 23.3% — 43కి 10 — NC State 32.7% కంటే కొంచెం తక్కువ. మిగతా నాలుగూ 74–100% మధ్య ఉన్నాయి. ఇవి రాష్ట్రం ప్రచురించిన UNC-వ్యవస్థ గణాంకాలు, స్కూల్ సొంతవి కావు."
     },
     {
-      "text": "pooled admit rate — 382 of 697 across those five classes",
-      "of": "786b5c5f",
+      "text": "pooled admit rate — 387 of 707 across those five classes",
+      "of": "55d0bd80",
       "at": [
         "charlotte-christian:ncAdmissions.stats[1].label"
       ],
-      "t": "మొత్తం ప్రవేశ రేటు — ఆ ఐదు బ్యాచ్‌లలో 697కి 382"
+      "t": "మొత్తం ప్రవేశ రేటు — ఆ ఐదు బ్యాచ్‌లలో 707కి 387"
     },
     {
-      "text": "at UNC-Chapel Hill — 10 of 38 in Fall 2025, the lowest of the six that year",
-      "of": "72f91a2c",
+      "text": "at UNC-Chapel Hill — 10 of 43 in Fall 2026, the lowest of the six that year",
+      "of": "fdbf1c85",
       "at": [
         "charlotte-christian:ncAdmissions.stats[2].label"
       ],
-      "t": "UNC-Chapel Hill-లో — శరత్కాలం 2025లో 38కి 10, ఆ సంవత్సరం ఆరింటిలో అతి తక్కువ"
+      "t": "UNC-Chapel Hill-లో — శరత్కాలం 2026లో 43కి 10, ఆ సంవత్సరం ఆరింటిలో అతి తక్కువ"
     },
     {
-      "text": "drew the most applications in Fall 2025 (38)",
-      "of": "ba101061",
+      "text": "drew the most applications in Fall 2026 (52)",
+      "of": "f855f252",
       "at": [
         "charlotte-christian:ncAdmissions.stats[3].label"
       ],
-      "t": "శరత్కాలం 2025లో అత్యధిక దరఖాస్తులు అందుకుంది (38)"
+      "t": "శరత్కాలం 2026లో అత్యధిక దరఖాస్తులు అందుకుంది (52)"
+    },
+    {
+      "text": "Flagship · Chapel Hill · the lowest of the six in Fall 2026",
+      "of": "87a52b3a",
+      "at": [
+        "charlotte-christian:ncAdmissions.universities[0].note",
+        "cannon:ncAdmissions.universities[0].note",
+        "covenant-day:ncAdmissions.universities[0].note",
+        "carmel-christian:ncAdmissions.universities[0].note",
+        "hickory-grove-christian:ncAdmissions.universities[0].note"
+      ],
+      "t": "ప్రధాన క్యాంపస్ · Chapel Hill · శరత్కాలం 2026లో ఆరింటిలో అతి తక్కువ"
+    },
+    {
+      "text": "Flagship STEM · Raleigh",
+      "of": "30c46415",
+      "at": [
+        "charlotte-christian:ncAdmissions.universities[1].note",
+        "cannon:ncAdmissions.universities[1].note",
+        "covenant-day:ncAdmissions.universities[1].note",
+        "carmel-christian:ncAdmissions.universities[1].note",
+        "hickory-grove-christian:ncAdmissions.universities[1].note"
+      ],
+      "t": "ప్రధాన STEM క్యాంపస్ · Raleigh"
+    },
+    {
+      "text": "Greenville · eastern NC · the highest of the six in Fall 2026, tied with UNC Greensboro",
+      "of": "d79d4644",
+      "at": [
+        "charlotte-christian:ncAdmissions.universities[3].note",
+        "charlotte-catholic:ncAdmissions.universities[3].note",
+        "cannon:ncAdmissions.universities[3].note",
+        "gaston-day:ncAdmissions.universities[3].note"
+      ],
+      "t": "Greenville · తూర్పు నార్త్ కరోలినా · శరత్కాలం 2026లో ఆరింటిలో అతి ఎక్కువ, UNC Greensboroతో సమానంగా"
     },
     {
       "text": "Students in AP classes are required to sit the exam, and 94% of 2026’s 435 exams scored 3 or higher — a rate earned on a mandated rather than self-selected pool.",
@@ -4484,53 +4479,44 @@
       "t": "AP లెక్క, రెండు పాఠశాల పత్రాలు (plan consistency CC-5, 2026-11-20): curriculum guide యొక్క AP జాబితాలో 20 వరుసలు ఉన్నాయి (Calculus AB/BCను విడదీస్తే 21, వివరణ లేని AP Music Theoryతో సహా), మరియు guide AP Spanish Literatureను విడిగా వివరిస్తుంది; 2026–27 profile 20 AP కోర్సులు మరియు Calculus IIIను జాబితా చేస్తుంది. Compare guide యొక్క 21ను వాడుతుంది; ప్రశ్న 22ను వాడుతుంది."
     },
     {
-      "text": "Across the six top-ranked NC public universities, Charlotte Catholic High School’s applicants were admitted at a pooled 56.0% over the last five entering classes — 1,175 acceptances from 2,100 applications.",
-      "of": "bd1d168f",
+      "text": "Across the six top-ranked NC public universities, Charlotte Catholic High School’s applicants were admitted at a pooled 56.0% over the last five entering classes — 1,175 acceptances from 2,098 applications.",
+      "of": "6506823d",
       "at": [
         "charlotte-catholic:ncAdmissions.headline"
       ],
-      "t": "NC-లోని అగ్రశ్రేణి ఆరు ప్రభుత్వ విశ్వవిద్యాలయాల్లో, Charlotte Catholic High School దరఖాస్తుదారులు గత ఐదు ప్రవేశ బ్యాచ్‌లలో మొత్తంగా 56.0% రేటుతో ప్రవేశం పొందారు — 2,100 దరఖాస్తులకు 1,175 ప్రవేశాలు."
+      "t": "NC-లోని అగ్రశ్రేణి ఆరు ప్రభుత్వ విశ్వవిద్యాలయాల్లో, Charlotte Catholic High School దరఖాస్తుదారులు గత ఐదు ప్రవేశ బ్యాచ్‌లలో మొత్తంగా 56.0% రేటుతో ప్రవేశం పొందారు — 2,098 దరఖాస్తులకు 1,175 ప్రవేశాలు."
     },
     {
-      "text": "UNC-Chapel Hill is the hard one: 23.3% in Fall 2025 — 24 of 103 — a little below NC State’s 27.7%. The other four ran 68–98%. These are UNC-system figures published by the state, not the school’s own.",
-      "of": "64c15eb0",
+      "text": "NC State University is the hard one: 30.2% in Fall 2026 — 42 of 139 — a little below UNC-Chapel Hill’s 35.6%. The other four ran 75–100%. These are UNC-system figures published by the state, not the school’s own.",
+      "of": "e194d6bf",
       "at": [
         "charlotte-catholic:ncAdmissions.subhead"
       ],
-      "t": "UNC-Chapel Hill కష్టమైనది: శరత్కాలం 2025లో 23.3% — 103కి 24 — NC State 27.7% కంటే కొంచెం తక్కువ. మిగతా నాలుగూ 68–98% మధ్య ఉన్నాయి. ఇవి రాష్ట్రం ప్రచురించిన UNC-వ్యవస్థ గణాంకాలు, స్కూల్ సొంతవి కావు."
+      "t": "NC State University కష్టమైనది: శరత్కాలం 2026లో 30.2% — 139కి 42 — UNC-Chapel Hill 35.6% కంటే కొంచెం తక్కువ. మిగతా నాలుగూ 75–100% మధ్య ఉన్నాయి. ఇవి రాష్ట్రం ప్రచురించిన UNC-వ్యవస్థ గణాంకాలు, స్కూల్ సొంతవి కావు."
     },
     {
-      "text": "pooled admit rate — 1,175 of 2,100 across those five classes",
-      "of": "933748c1",
+      "text": "pooled admit rate — 1,175 of 2,098 across those five classes",
+      "of": "5fd48ecb",
       "at": [
         "charlotte-catholic:ncAdmissions.stats[1].label"
       ],
-      "t": "మొత్తం ప్రవేశ రేటు — ఆ ఐదు బ్యాచ్‌లలో 2,100కి 1,175"
+      "t": "మొత్తం ప్రవేశ రేటు — ఆ ఐదు బ్యాచ్‌లలో 2,098కి 1,175"
     },
     {
-      "text": "at UNC-Chapel Hill — 24 of 103 in Fall 2025, the lowest of the six that year",
-      "of": "42a46f76",
+      "text": "at NC State University — 42 of 139 in Fall 2026, the lowest of the six that year",
+      "of": "6cb92ef9",
       "at": [
         "charlotte-catholic:ncAdmissions.stats[2].label"
       ],
-      "t": "UNC-Chapel Hill-లో — శరత్కాలం 2025లో 103కి 24, ఆ సంవత్సరం ఆరింటిలో అతి తక్కువ"
+      "t": "NC State University-లో — శరత్కాలం 2026లో 139కి 42, ఆ సంవత్సరం ఆరింటిలో అతి తక్కువ"
     },
     {
-      "text": "drew the most applications in Fall 2025 (141)",
-      "of": "a78a3c92",
+      "text": "drew the most applications in Fall 2026 (139)",
+      "of": "30ca224e",
       "at": [
         "charlotte-catholic:ncAdmissions.stats[3].label"
       ],
-      "t": "శరత్కాలం 2025లో అత్యధిక దరఖాస్తులు అందుకుంది (141)"
-    },
-    {
-      "text": "Greenville · eastern NC · the highest of the six in Fall 2025",
-      "of": "f281b5f3",
-      "at": [
-        "charlotte-catholic:ncAdmissions.universities[3].note",
-        "charlotte-country-day:ncAdmissions.universities[3].note"
-      ],
-      "t": "Greenville · తూర్పు నార్త్ కరోలినా · శరత్కాలం 2025లో ఆరింటిలో అతి ఎక్కువ"
+      "t": "శరత్కాలం 2026లో అత్యధిక దరఖాస్తులు అందుకుంది (139)"
     },
     {
       "text": "A weighted-only transcript, no class rank, and an AP program where the exam is not optional.",
@@ -6161,36 +6147,52 @@
       "t": "ఏ క్రీడలు శరదృతువు మరియు వసంత signing days వేర్వేరుగా నిర్వహిస్తాయి, మరియు ఆ ఫలితాలు ఎక్కడ ప్రచురిస్తారు?"
     },
     {
-      "text": "Across the six top-ranked NC public universities, Charlotte Country Day School’s applicants were admitted at a pooled 46.7% over the last five entering classes — 328 acceptances from 702 applications.",
-      "of": "ddd3a8b3",
+      "text": "Across the six top-ranked NC public universities, Charlotte Country Day School’s applicants were admitted at a pooled 46.8% over the last five entering classes — 344 acceptances from 735 applications.",
+      "of": "0c386436",
       "at": [
         "charlotte-country-day:ncAdmissions.headline"
       ],
-      "t": "NC-లోని అగ్రశ్రేణి ఆరు ప్రభుత్వ విశ్వవిద్యాలయాల్లో, Charlotte Country Day School దరఖాస్తుదారులు గత ఐదు ప్రవేశ బ్యాచ్‌లలో మొత్తంగా 46.7% రేటుతో ప్రవేశం పొందారు — 702 దరఖాస్తులకు 328 ప్రవేశాలు."
+      "t": "NC-లోని అగ్రశ్రేణి ఆరు ప్రభుత్వ విశ్వవిద్యాలయాల్లో, Charlotte Country Day School దరఖాస్తుదారులు గత ఐదు ప్రవేశ బ్యాచ్‌లలో మొత్తంగా 46.8% రేటుతో ప్రవేశం పొందారు — 735 దరఖాస్తులకు 344 ప్రవేశాలు."
     },
     {
-      "text": "NC State University is the hard one: 22.9% in Fall 2025 — 11 of 48 — a little below UNC-Chapel Hill’s 29.0%. The other four ran 59–100%. These are UNC-system figures published by the state, not the school’s own.",
-      "of": "cb342baa",
+      "text": "NC State University is the hard one: 27.8% in Fall 2026 — 10 of 36 — against higher rates at the other five universities. These are UNC-system figures published by the state, not the school’s own.",
+      "of": "782d64da",
       "at": [
         "charlotte-country-day:ncAdmissions.subhead"
       ],
-      "t": "NC State University కష్టమైనది: శరత్కాలం 2025లో 22.9% — 48కి 11 — UNC-Chapel Hill 29.0% కంటే కొంచెం తక్కువ. మిగతా నాలుగూ 59–100% మధ్య ఉన్నాయి. ఇవి రాష్ట్రం ప్రచురించిన UNC-వ్యవస్థ గణాంకాలు, స్కూల్ సొంతవి కావు."
+      "t": "NC State University కష్టమైనది: శరత్కాలం 2026లో 27.8% — 36కి 10 — మిగతా ఐదు విశ్వవిద్యాలయాలలో ఎక్కువ రేట్లతో పోలిస్తే. ఇవి రాష్ట్రం ప్రచురించిన UNC-వ్యవస్థ గణాంకాలు, స్కూల్ సొంతవి కావు."
     },
     {
-      "text": "pooled admit rate — 328 of 702 across those five classes",
-      "of": "f0709b02",
+      "text": "pooled admit rate — 344 of 735 across those five classes",
+      "of": "371df3e6",
       "at": [
         "charlotte-country-day:ncAdmissions.stats[1].label"
       ],
-      "t": "మొత్తం ప్రవేశ రేటు — ఆ ఐదు బ్యాచ్‌లలో 702కి 328"
+      "t": "మొత్తం ప్రవేశ రేటు — ఆ ఐదు బ్యాచ్‌లలో 735కి 344"
     },
     {
-      "text": "at NC State University — 11 of 48 in Fall 2025, the lowest of the six that year",
-      "of": "c029c143",
+      "text": "at NC State University — 10 of 36 in Fall 2026, the lowest of the six that year",
+      "of": "f1cd9556",
       "at": [
         "charlotte-country-day:ncAdmissions.stats[2].label"
       ],
-      "t": "NC State University-లో — శరత్కాలం 2025లో 48కి 11, ఆ సంవత్సరం ఆరింటిలో అతి తక్కువ"
+      "t": "NC State University-లో — శరత్కాలం 2026లో 36కి 10, ఆ సంవత్సరం ఆరింటిలో అతి తక్కువ"
+    },
+    {
+      "text": "drew the most applications in Fall 2026 (66)",
+      "of": "e0f6f9b7",
+      "at": [
+        "charlotte-country-day:ncAdmissions.stats[3].label"
+      ],
+      "t": "శరత్కాలం 2026లో అత్యధిక దరఖాస్తులు అందుకుంది (66)"
+    },
+    {
+      "text": "Greenville · eastern NC · the highest of the six in Fall 2026, tied with UNC Charlotte and UNC Greensboro",
+      "of": "47f0387b",
+      "at": [
+        "charlotte-country-day:ncAdmissions.universities[3].note"
+      ],
+      "t": "Greenville · తూర్పు నార్త్ కరోలినా · శరత్కాలం 2026లో ఆరింటిలో అతి ఎక్కువ, UNC Charlotte మరియు UNC Greensboroలతో సమానంగా"
     },
     {
       "text": "589 AP exams in 2026 at 96% scoring 3+ and 87% at 4 or 5 — an average score of 4.2 — and the school publishes those results discipline by discipline.",
@@ -6779,12 +6781,12 @@
       "t": "counseling సిబ్బంది చేసిన ప్రాంగణ సందర్శనల సంఖ్య ఎక్కడా ప్రచురించబడలేదు, మరియు పేరున్న స్కాలర్‌షిప్ అన్వేషణ సాధనం లేదా డేటాబేస్ ఏదీ వర్ణించబడలేదు."
     },
     {
-      "text": "The Class of 2026 — 141 seniors — enrolled at 70 institutions across 24 states, DC and Canada. UNC–Chapel Hill alone admitted 32 of them, up from 23 by the school’s count (the state’s Fall 2025 data shows 20).",
-      "of": "a18230cf",
+      "text": "The Class of 2026 — 141 seniors — enrolled at 70 institutions across 24 states, DC and Canada. UNC–Chapel Hill alone admitted 32 of them, up from 23 by the school’s count. The state’s Fall 2026 data shows 31.",
+      "of": "6ca468c9",
       "at": [
         "charlotte-country-day:outcomes.headline"
       ],
-      "t": "Class of 2026 — 141 మంది చివరి సంవత్సరం విద్యార్థులు — 24 రాష్ట్రాలు, DC మరియు Canadaలో 70 సంస్థలలో చేరారు. ఒక్క UNC–Chapel Hillలోనే వారిలో 32 మందికి ప్రవేశం లభించింది, పాఠశాల లెక్క ప్రకారం ఇది 23 నుంచి పెరిగింది (రాష్ట్ర శరత్కాలం 2025 డేటా 20 చూపుతుంది)."
+      "t": "Class of 2026 — 141 మంది చివరి సంవత్సరం విద్యార్థులు — 24 రాష్ట్రాలు, DC మరియు Canadaలో 70 సంస్థలలో చేరారు. ఒక్క UNC–Chapel Hillలోనే వారిలో 32 మందికి ప్రవేశం లభించింది, పాఠశాల లెక్క ప్రకారం ఇది 23 నుంచి పెరిగింది. రాష్ట్ర శరత్కాలం 2026 డేటా 31 చూపుతుంది."
     },
     {
       "text": "The published list covers four years of acceptances at 363 colleges. Harvard, Caltech, Johns Hopkins and Northwestern were among those added in the final edition. Only the names in bold are places where a Class of 2026 student actually enrolled. The school’s own documents differ slightly: the profile says 24 states, the Class of 2026 page says 23, and the list bolds 69 colleges against the 70 both pages give.",
@@ -6835,12 +6837,12 @@
       "t": "32"
     },
     {
-      "text": "seniors admitted to UNC–Chapel Hill (up from 23 by the school’s count; the state’s Fall 2025 data shows 20)",
-      "of": "0d9ce8b1",
+      "text": "seniors admitted to UNC–Chapel Hill (up from 23 by the school’s count; the state’s Fall 2026 data shows 31)",
+      "of": "9104d838",
       "at": [
         "charlotte-country-day:outcomes.stats[2].label"
       ],
-      "t": "UNC–Chapel Hillలో ప్రవేశం పొందిన చివరి సంవత్సరం విద్యార్థులు (పాఠశాల లెక్క ప్రకారం 23 నుంచి పెరిగింది; రాష్ట్ర శరత్కాలం 2025 డేటా 20 చూపుతుంది)"
+      "t": "UNC–Chapel Hillలో ప్రవేశం పొందిన చివరి సంవత్సరం విద్యార్థులు (పాఠశాల లెక్క ప్రకారం 23 నుంచి పెరిగింది; రాష్ట్ర శరత్కాలం 2026 డేటా 31 చూపుతుంది)"
     },
     {
       "text": "$14.7M",
@@ -7035,12 +7037,12 @@
       "t": "**నిజాయితీ సూచిక** — విద్యార్థులు ఏటా ప్రతిజ్ఞ చేసే Honor Code, విద్యార్థుల నిర్వహణలోని Honor Council, మరియు ACCIS, NACAC, SACAC సభ్యత్వాలు. బలమైన ఉపాధ్యాయుల సూచికలు కూడా ఇక్కడ ముఖ్యం. Upper Schoolలోని **83 మంది బోధనా మరియు పరిపాలనా సిబ్బంది**లో **AP పరీక్షా మూల్యాంకనదారులు**, National Board మూల్యాంకనదారులు మరియు Klingenstein Fellows ఉన్నారు. 82% మందికి ఉన్నత డిగ్రీలు ఉన్నాయి, మరియు 100% మంది ఏటా ఉపాధ్యాయ శిక్షణలో పాల్గొంటారు."
     },
     {
-      "text": "**A dominant UNC–Chapel Hill pipeline** — UNC–Chapel Hill admitted 32 Class of 2026 seniors. That is up from 23 by the school’s count; the state’s Fall 2025 data shows 20. The school also counts 34 Morehead-Cain recipients all-time. Add a lasting Jefferson Scholar link to UVA and a decade of service-academy appointments.",
-      "of": "b2594521",
+      "text": "**A dominant UNC–Chapel Hill pipeline** — UNC–Chapel Hill admitted 32 Class of 2026 seniors, up from 23 by the school’s count. The state’s Fall 2026 data shows 31. The school also counts 34 Morehead-Cain recipients all-time. Add a lasting Jefferson Scholar link to UVA and a decade of service-academy appointments.",
+      "of": "dd768f20",
       "at": [
         "charlotte-country-day:edge.levers[1].items[2]"
       ],
-      "t": "**UNC–Chapel Hillకు బలమైన మార్గం** — UNC–Chapel Hill Class of 2026లోని 32 మంది చివరి సంవత్సరం విద్యార్థులకు ప్రవేశం ఇచ్చింది. పాఠశాల లెక్క ప్రకారం ఇది 23 నుంచి పెరిగింది; రాష్ట్ర శరత్కాలం 2025 డేటా 20 చూపుతుంది. సర్వకాలంలో 34 మంది Morehead-Cain గ్రహీతలు ఉన్నారని కూడా పాఠశాల లెక్కిస్తుంది. దీనికి UVAతో శాశ్వత Jefferson Scholar సంబంధం మరియు దశాబ్దపు సేవా అకాడమీ నియామకాలు తోడు."
+      "t": "**UNC–Chapel Hillకు బలమైన మార్గం** — UNC–Chapel Hill Class of 2026లోని 32 మంది చివరి సంవత్సరం విద్యార్థులకు ప్రవేశం ఇచ్చింది, పాఠశాల లెక్క ప్రకారం ఇది 23 నుంచి పెరిగింది. రాష్ట్ర శరత్కాలం 2026 డేటా 31 చూపుతుంది. సర్వకాలంలో 34 మంది Morehead-Cain గ్రహీతలు ఉన్నారని కూడా పాఠశాల లెక్కిస్తుంది. దీనికి UVAతో శాశ్వత Jefferson Scholar సంబంధం మరియు దశాబ్దపు సేవా అకాడమీ నియామకాలు తోడు."
     },
     {
       "text": "**A substantial HBCU pipeline** — North Carolina A&T, Howard, Hampton and Clark Atlanta all enrolled Class of 2026 students. The list holds 20 HBCUs (historically Black colleges and universities), with Claflin new. Recent awards include a February One Scholarship and a Ron Brown Scholar.",
@@ -7397,52 +7399,44 @@
       "t": "మీ పేజీలు స్వల్పంగా భిన్నమైన సంఖ్యలు ఇస్తున్నాయి: Class of 2026కు 23 లేదా 24 రాష్ట్రాలు, స్కాలర్‌షిప్‌లలో $14.7 లేదా $14.8 మిలియన్, నలుగురు లేదా ఐదుగురు పూర్తి సమయ counselors, మరియు 100+ లేదా 175+ externship సంస్థలు. వీటిలో ప్రస్తుతమైనవి ఏవి?"
     },
     {
-      "text": "Across the six top-ranked NC public universities, Cannon School’s applicants were admitted at a pooled 60.8% over the last five entering classes — 479 acceptances from 788 applications.",
-      "of": "d5b76392",
+      "text": "Across the six top-ranked NC public universities, Cannon School’s applicants were admitted at a pooled 61.8% over the last five entering classes — 497 acceptances from 804 applications.",
+      "of": "f7dd0584",
       "at": [
         "cannon:ncAdmissions.headline"
       ],
-      "t": "NC-లోని అగ్రశ్రేణి ఆరు ప్రభుత్వ విశ్వవిద్యాలయాల్లో, Cannon School దరఖాస్తుదారులు గత ఐదు ప్రవేశ బ్యాచ్‌లలో మొత్తంగా 60.8% రేటుతో ప్రవేశం పొందారు — 788 దరఖాస్తులకు 479 ప్రవేశాలు."
+      "t": "NC-లోని అగ్రశ్రేణి ఆరు ప్రభుత్వ విశ్వవిద్యాలయాల్లో, Cannon School దరఖాస్తుదారులు గత ఐదు ప్రవేశ బ్యాచ్‌లలో మొత్తంగా 61.8% రేటుతో ప్రవేశం పొందారు — 804 దరఖాస్తులకు 497 ప్రవేశాలు."
     },
     {
-      "text": "UNC-Chapel Hill is the hard one: 31.7% in Fall 2025 — 20 of 63 — against far higher rates at the less-selective universities. These are UNC-system figures published by the state, not the school’s own.",
-      "of": "829ec004",
+      "text": "UNC-Chapel Hill is the hard one: 30.0% in Fall 2026 — 15 of 50 — against far higher rates at the less-selective universities. These are UNC-system figures published by the state, not the school’s own.",
+      "of": "8d2f45df",
       "at": [
         "cannon:ncAdmissions.subhead"
       ],
-      "t": "UNC-Chapel Hill కష్టమైనది: శరత్కాలం 2025లో 31.7% — 63కి 20 — తక్కువ ఎంపిక ఉన్న విశ్వవిద్యాలయాలలో చాలా ఎక్కువ రేట్లతో పోలిస్తే. ఇవి రాష్ట్రం ప్రచురించిన UNC-వ్యవస్థ గణాంకాలు, స్కూల్ సొంతవి కావు."
+      "t": "UNC-Chapel Hill కష్టమైనది: శరత్కాలం 2026లో 30.0% — 50కి 15 — తక్కువ ఎంపిక ఉన్న విశ్వవిద్యాలయాలలో చాలా ఎక్కువ రేట్లతో పోలిస్తే. ఇవి రాష్ట్రం ప్రచురించిన UNC-వ్యవస్థ గణాంకాలు, స్కూల్ సొంతవి కావు."
     },
     {
-      "text": "pooled admit rate — 479 of 788 across those five classes",
-      "of": "2127adad",
+      "text": "pooled admit rate — 497 of 804 across those five classes",
+      "of": "7caf5f2c",
       "at": [
         "cannon:ncAdmissions.stats[1].label"
       ],
-      "t": "మొత్తం ప్రవేశ రేటు — ఆ ఐదు బ్యాచ్‌లలో 788కి 479"
+      "t": "మొత్తం ప్రవేశ రేటు — ఆ ఐదు బ్యాచ్‌లలో 804కి 497"
     },
     {
-      "text": "at UNC-Chapel Hill — 20 of 63 in Fall 2025, the lowest of the six that year",
-      "of": "b40911ff",
+      "text": "at UNC-Chapel Hill — 15 of 50 in Fall 2026, the lowest of the six that year",
+      "of": "ec7470d6",
       "at": [
         "cannon:ncAdmissions.stats[2].label"
       ],
-      "t": "UNC-Chapel Hill-లో — శరత్కాలం 2025లో 63కి 20, ఆ సంవత్సరం ఆరింటిలో అతి తక్కువ"
+      "t": "UNC-Chapel Hill-లో — శరత్కాలం 2026లో 50కి 15, ఆ సంవత్సరం ఆరింటిలో అతి తక్కువ"
     },
     {
-      "text": "drew the most applications in Fall 2025 (63)",
-      "of": "ba092b19",
+      "text": "drew the most applications in Fall 2026 (50)",
+      "of": "145a9b94",
       "at": [
         "cannon:ncAdmissions.stats[3].label"
       ],
-      "t": "శరత్కాలం 2025లో అత్యధిక దరఖాస్తులు అందుకుంది (63)"
-    },
-    {
-      "text": "Hometown campus · the highest of the six in Fall 2025, tied with East Carolina University and UNC Greensboro",
-      "of": "c0bba457",
-      "at": [
-        "cannon:ncAdmissions.universities[2].note"
-      ],
-      "t": "స్థానిక క్యాంపస్ · శరత్కాలం 2025లో ఆరింటిలో అతి ఎక్కువ, East Carolina University మరియు UNC Greensboroలతో సమానంగా"
+      "t": "శరత్కాలం 2026లో అత్యధిక దరఖాస్తులు అందుకుంది (50)"
     },
     {
       "text": "Cannon publishes something almost no peer does — a maximum AP/AT load by grade. The profile gives the Class of 2027 none in 9th grade and one in 10th, while the 2026–27 catalog allows sophomores two.",
@@ -8521,52 +8515,44 @@
       "t": "profile Class of 2027కు 10వ తరగతిలో ఒక AP/AT కోర్సు ఇస్తుంది, 2026–27 catalog రెండింటిని అనుమతిస్తుంది. నేటి రెండో సంవత్సరం విద్యార్థులకు ఏ పరిమితి వర్తిస్తుంది?"
     },
     {
-      "text": "Across the six top-ranked NC public universities, Covenant Day School’s applicants were admitted at a pooled 60.2% over the last five entering classes — 300 acceptances from 498 applications.",
-      "of": "7a71f402",
+      "text": "Across the six top-ranked NC public universities, Covenant Day School’s applicants were admitted at a pooled 59.9% over the last five entering classes — 329 acceptances from 549 applications.",
+      "of": "9b8734d5",
       "at": [
         "covenant-day:ncAdmissions.headline"
       ],
-      "t": "NC-లోని అగ్రశ్రేణి ఆరు ప్రభుత్వ విశ్వవిద్యాలయాల్లో, Covenant Day School దరఖాస్తుదారులు గత ఐదు ప్రవేశ బ్యాచ్‌లలో మొత్తంగా 60.2% రేటుతో ప్రవేశం పొందారు — 498 దరఖాస్తులకు 300 ప్రవేశాలు."
+      "t": "NC-లోని అగ్రశ్రేణి ఆరు ప్రభుత్వ విశ్వవిద్యాలయాల్లో, Covenant Day School దరఖాస్తుదారులు గత ఐదు ప్రవేశ బ్యాచ్‌లలో మొత్తంగా 59.9% రేటుతో ప్రవేశం పొందారు — 549 దరఖాస్తులకు 329 ప్రవేశాలు."
     },
     {
-      "text": "UNC-Chapel Hill is the hard one: 27.3% in Fall 2025 — 9 of 33 — against far higher rates at the less-selective universities. These are UNC-system figures published by the state, not the school’s own.",
-      "of": "227b1381",
+      "text": "UNC-Chapel Hill is the hard one: 29.0% in Fall 2026 — 9 of 31 — against far higher rates at the less-selective universities. These are UNC-system figures published by the state, not the school’s own.",
+      "of": "67a8ed55",
       "at": [
         "covenant-day:ncAdmissions.subhead"
       ],
-      "t": "UNC-Chapel Hill కష్టమైనది: శరత్కాలం 2025లో 27.3% — 33కి 9 — తక్కువ ఎంపిక ఉన్న విశ్వవిద్యాలయాలలో చాలా ఎక్కువ రేట్లతో పోలిస్తే. ఇవి రాష్ట్రం ప్రచురించిన UNC-వ్యవస్థ గణాంకాలు, స్కూల్ సొంతవి కావు."
+      "t": "UNC-Chapel Hill కష్టమైనది: శరత్కాలం 2026లో 29.0% — 31కి 9 — తక్కువ ఎంపిక ఉన్న విశ్వవిద్యాలయాలలో చాలా ఎక్కువ రేట్లతో పోలిస్తే. ఇవి రాష్ట్రం ప్రచురించిన UNC-వ్యవస్థ గణాంకాలు, స్కూల్ సొంతవి కావు."
     },
     {
-      "text": "pooled admit rate — 300 of 498 across those five classes",
-      "of": "cf23806a",
+      "text": "pooled admit rate — 329 of 549 across those five classes",
+      "of": "0fe88398",
       "at": [
         "covenant-day:ncAdmissions.stats[1].label"
       ],
-      "t": "మొత్తం ప్రవేశ రేటు — ఆ ఐదు బ్యాచ్‌లలో 498కి 300"
+      "t": "మొత్తం ప్రవేశ రేటు — ఆ ఐదు బ్యాచ్‌లలో 549కి 329"
     },
     {
-      "text": "at UNC-Chapel Hill — 9 of 33 in Fall 2025, the lowest of the six that year",
-      "of": "28e4f1ad",
+      "text": "at UNC-Chapel Hill — 9 of 31 in Fall 2026, the lowest of the six that year",
+      "of": "e48df52c",
       "at": [
         "covenant-day:ncAdmissions.stats[2].label"
       ],
-      "t": "UNC-Chapel Hill-లో — శరత్కాలం 2025లో 33కి 9, ఆ సంవత్సరం ఆరింటిలో అతి తక్కువ"
+      "t": "UNC-Chapel Hill-లో — శరత్కాలం 2026లో 31కి 9, ఆ సంవత్సరం ఆరింటిలో అతి తక్కువ"
     },
     {
-      "text": "drew the most applications in Fall 2025 (42)",
-      "of": "08d287a2",
+      "text": "drew the most applications in Fall 2026 (36)",
+      "of": "3b3b1274",
       "at": [
         "covenant-day:ncAdmissions.stats[3].label"
       ],
-      "t": "శరత్కాలం 2025లో అత్యధిక దరఖాస్తులు అందుకుంది (42)"
-    },
-    {
-      "text": "Hometown campus · the highest of the six in Fall 2025",
-      "of": "0374c718",
-      "at": [
-        "covenant-day:ncAdmissions.universities[2].note"
-      ],
-      "t": "స్థానిక క్యాంపస్ · శరత్కాలం 2025లో ఆరింటిలో అతి ఎక్కువ"
+      "t": "శరత్కాలం 2026లో అత్యధిక దరఖాస్తులు అందుకుంది (36)"
     },
     {
       "text": "96% of AP exam scores were a 3 or higher in 2026 — the top of a five-year climb from 84% — and every AP student must sit the exam.",
@@ -9741,45 +9727,52 @@
       "t": "వేరే చోట కూడా దరఖాస్తు చేసే కుటుంబానికి NC Opportunity Scholarship ముందస్తు అర్హత, aid కాలక్రమంతో ఎలా ముడిపడుతుంది?"
     },
     {
-      "text": "Across the six top-ranked NC public universities, Davidson Day School’s applicants were admitted at a pooled 58.8% over the last five entering classes — 173 acceptances from 294 applications.",
-      "of": "08d51ef3",
+      "text": "Across the six top-ranked NC public universities, Davidson Day School’s applicants were admitted at a pooled 59.2% over the last five entering classes — 171 acceptances from 289 applications.",
+      "of": "678b53fe",
       "at": [
         "davidson-day:ncAdmissions.headline"
       ],
-      "t": "NC-లోని అగ్రశ్రేణి ఆరు ప్రభుత్వ విశ్వవిద్యాలయాల్లో, Davidson Day School దరఖాస్తుదారులు గత ఐదు ప్రవేశ బ్యాచ్‌లలో మొత్తంగా 58.8% రేటుతో ప్రవేశం పొందారు — 294 దరఖాస్తులకు 173 ప్రవేశాలు."
+      "t": "NC-లోని అగ్రశ్రేణి ఆరు ప్రభుత్వ విశ్వవిద్యాలయాల్లో, Davidson Day School దరఖాస్తుదారులు గత ఐదు ప్రవేశ బ్యాచ్‌లలో మొత్తంగా 59.2% రేటుతో ప్రవేశం పొందారు — 289 దరఖాస్తులకు 171 ప్రవేశాలు."
     },
     {
-      "text": "UNC-Chapel Hill is the hard one: 40.0% in Fall 2025 — 10 of 25 — just below NC State’s 42.9%. The other four ran 78–100%. These are UNC-system figures published by the state, not the school’s own.",
-      "of": "73dfa0a7",
+      "text": "NC State University is the hard one: 50.0% in Fall 2026 — 9 of 18 — against higher rates at the other five universities. These are UNC-system figures published by the state, not the school’s own.",
+      "of": "b2c51360",
       "at": [
         "davidson-day:ncAdmissions.subhead"
       ],
-      "t": "UNC-Chapel Hill కష్టమైనది: శరత్కాలం 2025లో 40.0% — 25కి 10 — NC State 42.9% కంటే కొద్దిగా తక్కువ. మిగతా నాలుగూ 78–100% మధ్య ఉన్నాయి. ఇవి రాష్ట్రం ప్రచురించిన UNC-వ్యవస్థ గణాంకాలు, స్కూల్ సొంతవి కావు."
+      "t": "NC State University కష్టమైనది: శరత్కాలం 2026లో 50.0% — 18కి 9 — మిగతా ఐదు విశ్వవిద్యాలయాలలో ఎక్కువ రేట్లతో పోలిస్తే. ఇవి రాష్ట్రం ప్రచురించిన UNC-వ్యవస్థ గణాంకాలు, స్కూల్ సొంతవి కావు."
     },
     {
-      "text": "pooled admit rate — 173 of 294 across those five classes",
-      "of": "da44fa80",
+      "text": "pooled admit rate — 171 of 289 across those five classes",
+      "of": "f8a331a4",
       "at": [
         "davidson-day:ncAdmissions.stats[1].label"
       ],
-      "t": "మొత్తం ప్రవేశ రేటు — ఆ ఐదు బ్యాచ్‌లలో 294కి 173"
+      "t": "మొత్తం ప్రవేశ రేటు — ఆ ఐదు బ్యాచ్‌లలో 289కి 171"
     },
     {
-      "text": "at UNC-Chapel Hill — 10 of 25 in Fall 2025, the lowest of the six that year",
-      "of": "4a326382",
+      "text": "at NC State University — 9 of 18 in Fall 2026, the lowest of the six that year",
+      "of": "4fe27fb0",
       "at": [
         "davidson-day:ncAdmissions.stats[2].label"
       ],
-      "t": "UNC-Chapel Hill-లో — శరత్కాలం 2025లో 25కి 10, ఆ సంవత్సరం ఆరింటిలో అతి తక్కువ"
+      "t": "NC State University-లో — శరత్కాలం 2026లో 18కి 9, ఆ సంవత్సరం ఆరింటిలో అతి తక్కువ"
     },
     {
-      "text": "drew the most applications in Fall 2025 (25)",
-      "of": "0a7352bf",
+      "text": "drew the most applications in Fall 2026 (19)",
+      "of": "c4f935bd",
       "at": [
-        "davidson-day:ncAdmissions.stats[3].label",
-        "hickory-grove-christian:ncAdmissions.stats[3].label"
+        "davidson-day:ncAdmissions.stats[3].label"
       ],
-      "t": "శరత్కాలం 2025లో అత్యధిక దరఖాస్తులు అందుకుంది (25)"
+      "t": "శరత్కాలం 2026లో అత్యధిక దరఖాస్తులు అందుకుంది (19)"
+    },
+    {
+      "text": "Piedmont Triad · the highest of the six in Fall 2026, tied with East Carolina University",
+      "of": "4b0088f7",
+      "at": [
+        "davidson-day:ncAdmissions.universities[5].note"
+      ],
+      "t": "Piedmont Triad · శరత్కాలం 2026లో ఆరింటిలో అతి ఎక్కువ, East Carolina Universityతో సమానంగా"
     },
     {
       "text": "Davidson Day publishes how its grades work in full: the scale, the weighting, and an unusually clear list of what the GPA leaves out. But it publishes no AP exam results and no National Merit record at all.",
@@ -10966,44 +10959,44 @@
       "t": "మీ profile Belize తవ్వకాన్ని 2009 నాటిదిగా, మీ పరిశోధన పేజీ AFARను 2006 నాటిదిగా చెబుతాయి. Davidson Day మొదటి సీజన్ ఏ సంవత్సరం?"
     },
     {
-      "text": "Across the six top-ranked NC public universities, Carmel Christian School’s applicants were admitted at a pooled 59.2% over the last five entering classes — 346 acceptances from 584 applications.",
-      "of": "555db8cd",
+      "text": "Across the six top-ranked NC public universities, Carmel Christian School’s applicants were admitted at a pooled 58.3% over the last five entering classes — 402 acceptances from 689 applications.",
+      "of": "faf050c4",
       "at": [
         "carmel-christian:ncAdmissions.headline"
       ],
-      "t": "NC-లోని అగ్రశ్రేణి ఆరు ప్రభుత్వ విశ్వవిద్యాలయాల్లో, Carmel Christian School దరఖాస్తుదారులు గత ఐదు ప్రవేశ బ్యాచ్‌లలో మొత్తంగా 59.2% రేటుతో ప్రవేశం పొందారు — 584 దరఖాస్తులకు 346 ప్రవేశాలు."
+      "t": "NC-లోని అగ్రశ్రేణి ఆరు ప్రభుత్వ విశ్వవిద్యాలయాల్లో, Carmel Christian School దరఖాస్తుదారులు గత ఐదు ప్రవేశ బ్యాచ్‌లలో మొత్తంగా 58.3% రేటుతో ప్రవేశం పొందారు — 689 దరఖాస్తులకు 402 ప్రవేశాలు."
     },
     {
-      "text": "UNC-Chapel Hill is the hard one: 25.0% in Fall 2025 — 4 of 16 — a little below NC State’s 30.8%. The other four ran 57–100%. These are UNC-system figures published by the state, not the school’s own.",
-      "of": "57d5ef5f",
+      "text": "UNC-Chapel Hill is the hard one: 23.3% in Fall 2026 — 7 of 30 — against far higher rates at the less-selective universities. These are UNC-system figures published by the state, not the school’s own.",
+      "of": "9485dabb",
       "at": [
         "carmel-christian:ncAdmissions.subhead"
       ],
-      "t": "UNC-Chapel Hill కష్టమైనది: శరత్కాలం 2025లో 25.0% — 16కి 4 — NC State 30.8% కంటే కొంచెం తక్కువ. మిగతా నాలుగూ 57–100% మధ్య ఉన్నాయి. ఇవి రాష్ట్రం ప్రచురించిన UNC-వ్యవస్థ గణాంకాలు, స్కూల్ సొంతవి కావు."
+      "t": "UNC-Chapel Hill కష్టమైనది: శరత్కాలం 2026లో 23.3% — 30కి 7 — తక్కువ ఎంపిక ఉన్న విశ్వవిద్యాలయాలలో చాలా ఎక్కువ రేట్లతో పోలిస్తే. ఇవి రాష్ట్రం ప్రచురించిన UNC-వ్యవస్థ గణాంకాలు, స్కూల్ సొంతవి కావు."
     },
     {
-      "text": "pooled admit rate — 346 of 584 across those five classes",
-      "of": "be1aa1d2",
+      "text": "pooled admit rate — 402 of 689 across those five classes",
+      "of": "b17049cb",
       "at": [
         "carmel-christian:ncAdmissions.stats[1].label"
       ],
-      "t": "మొత్తం ప్రవేశ రేటు — ఆ ఐదు బ్యాచ్‌లలో 584కి 346"
+      "t": "మొత్తం ప్రవేశ రేటు — ఆ ఐదు బ్యాచ్‌లలో 689కి 402"
     },
     {
-      "text": "at UNC-Chapel Hill — 4 of 16 in Fall 2025, the lowest of the six that year",
-      "of": "918651e7",
+      "text": "at UNC-Chapel Hill — 7 of 30 in Fall 2026, the lowest of the six that year",
+      "of": "20025cb9",
       "at": [
         "carmel-christian:ncAdmissions.stats[2].label"
       ],
-      "t": "UNC-Chapel Hill-లో — శరత్కాలం 2025లో 16కి 4, ఆ సంవత్సరం ఆరింటిలో అతి తక్కువ"
+      "t": "UNC-Chapel Hill-లో — శరత్కాలం 2026లో 30కి 7, ఆ సంవత్సరం ఆరింటిలో అతి తక్కువ"
     },
     {
-      "text": "drew the most applications in Fall 2025 (31)",
-      "of": "be25dcfc",
+      "text": "drew the most applications in Fall 2026 (44)",
+      "of": "ffb94eeb",
       "at": [
         "carmel-christian:ncAdmissions.stats[3].label"
       ],
-      "t": "శరత్కాలం 2025లో అత్యధిక దరఖాస్తులు అందుకుంది (31)"
+      "t": "శరత్కాలం 2026లో అత్యధిక దరఖాస్తులు అందుకుంది (44)"
     },
     {
       "text": "73% of seniors scored a 3 or higher on at least one AP exam, and 80% took at least one. That is enough for the College Board’s Platinum AP School Honor Roll, its top tier.",
@@ -12128,44 +12121,44 @@
       "t": "సంవత్సరానికి సుమారు ఎంతమంది కళాశాల ప్రతినిధులు సందర్శిస్తారు, మరియు College Admissions Panel దరఖాస్తు క్యాలెండర్‌కు ఎలా సరిపోతుంది?"
     },
     {
-      "text": "Across the six top-ranked NC public universities, Hickory Grove Christian School’s applicants were admitted at a pooled 74.9% over the last five entering classes — 256 acceptances from 342 applications.",
-      "of": "031cb01f",
+      "text": "Across the six top-ranked NC public universities, Hickory Grove Christian School’s applicants were admitted at a pooled 72.2% over the last five entering classes — 267 acceptances from 370 applications.",
+      "of": "5df8cdf5",
       "at": [
         "hickory-grove-christian:ncAdmissions.headline"
       ],
-      "t": "NC-లోని అగ్రశ్రేణి ఆరు ప్రభుత్వ విశ్వవిద్యాలయాల్లో, Hickory Grove Christian School దరఖాస్తుదారులు గత ఐదు ప్రవేశ బ్యాచ్‌లలో మొత్తంగా 74.9% రేటుతో ప్రవేశం పొందారు — 342 దరఖాస్తులకు 256 ప్రవేశాలు."
+      "t": "NC-లోని అగ్రశ్రేణి ఆరు ప్రభుత్వ విశ్వవిద్యాలయాల్లో, Hickory Grove Christian School దరఖాస్తుదారులు గత ఐదు ప్రవేశ బ్యాచ్‌లలో మొత్తంగా 72.2% రేటుతో ప్రవేశం పొందారు — 370 దరఖాస్తులకు 267 ప్రవేశాలు."
     },
     {
-      "text": "UNC-Chapel Hill is the hard one: 20.0% in Fall 2025 — 2 of 10 — against far higher rates at the less-selective universities. These are UNC-system figures published by the state, not the school’s own.",
-      "of": "d2c2212b",
+      "text": "UNC-Chapel Hill is the hard one: 25.0% in Fall 2026 — 4 of 16 — against far higher rates at the less-selective universities. These are UNC-system figures published by the state, not the school’s own.",
+      "of": "9dcd5ba9",
       "at": [
         "hickory-grove-christian:ncAdmissions.subhead"
       ],
-      "t": "UNC-Chapel Hill కష్టమైనది: శరత్కాలం 2025లో 20.0% — 10కి 2 — తక్కువ ఎంపిక ఉన్న విశ్వవిద్యాలయాలలో చాలా ఎక్కువ రేట్లతో పోలిస్తే. ఇవి రాష్ట్రం ప్రచురించిన UNC-వ్యవస్థ గణాంకాలు, స్కూల్ సొంతవి కావు."
+      "t": "UNC-Chapel Hill కష్టమైనది: శరత్కాలం 2026లో 25.0% — 16కి 4 — తక్కువ ఎంపిక ఉన్న విశ్వవిద్యాలయాలలో చాలా ఎక్కువ రేట్లతో పోలిస్తే. ఇవి రాష్ట్రం ప్రచురించిన UNC-వ్యవస్థ గణాంకాలు, స్కూల్ సొంతవి కావు."
     },
     {
-      "text": "pooled admit rate — 256 of 342 across those five classes",
-      "of": "ca4ed73c",
+      "text": "pooled admit rate — 267 of 370 across those five classes",
+      "of": "c4ebe4a5",
       "at": [
         "hickory-grove-christian:ncAdmissions.stats[1].label"
       ],
-      "t": "మొత్తం ప్రవేశ రేటు — ఆ ఐదు బ్యాచ్‌లలో 342కి 256"
+      "t": "మొత్తం ప్రవేశ రేటు — ఆ ఐదు బ్యాచ్‌లలో 370కి 267"
     },
     {
-      "text": "at UNC-Chapel Hill — 2 of 10 in Fall 2025, the lowest of the six that year",
-      "of": "138cb23b",
+      "text": "at UNC-Chapel Hill — 4 of 16 in Fall 2026, the lowest of the six that year",
+      "of": "c01e8030",
       "at": [
         "hickory-grove-christian:ncAdmissions.stats[2].label"
       ],
-      "t": "UNC-Chapel Hill-లో — శరత్కాలం 2025లో 10కి 2, ఆ సంవత్సరం ఆరింటిలో అతి తక్కువ"
+      "t": "UNC-Chapel Hill-లో — శరత్కాలం 2026లో 16కి 4, ఆ సంవత్సరం ఆరింటిలో అతి తక్కువ"
     },
     {
-      "text": "Piedmont Triad · the highest of the six in Fall 2025, tied with East Carolina University",
-      "of": "ae55cd56",
+      "text": "drew the most applications in Fall 2026 (29)",
+      "of": "4d9528d4",
       "at": [
-        "hickory-grove-christian:ncAdmissions.universities[5].note"
+        "hickory-grove-christian:ncAdmissions.stats[3].label"
       ],
-      "t": "Piedmont Triad · శరత్కాలం 2025లో ఆరింటిలో అతి ఎక్కువ, East Carolina Universityతో సమానంగా"
+      "t": "శరత్కాలం 2026లో అత్యధిక దరఖాస్తులు అందుకుంది (29)"
     },
     {
       "text": "85 students sat 176 AP exams in May 2026 across a 17-course AP program with AP Capstone — and 14 of them earned a 5 on at least one exam.",
@@ -13080,44 +13073,44 @@
       "t": "College Admissions Boot Camp ఇంకా నడుస్తోందా? నడుస్తుంటే, అది దరఖాస్తుల క్యాలెండర్‌లో ఎలా ఇమిడి ఉంటుంది, మరియు మూడో మరియు చివరి సంవత్సరంలోకి వెళ్తున్న విద్యార్థులందరికీ ఇది అందుబాటులో ఉంటుందా?"
     },
     {
-      "text": "Across the six top-ranked NC public universities, Gaston Day School’s applicants were admitted at a pooled 57.9% over the last five entering classes — 140 acceptances from 242 applications.",
-      "of": "30322e8c",
+      "text": "Across the six top-ranked NC public universities, Gaston Day School’s applicants were admitted at a pooled 62.2% over the last five entering classes — 150 acceptances from 241 applications.",
+      "of": "accea45b",
       "at": [
         "gaston-day:ncAdmissions.headline"
       ],
-      "t": "NC-లోని అగ్రశ్రేణి ఆరు ప్రభుత్వ విశ్వవిద్యాలయాల్లో, Gaston Day School దరఖాస్తుదారులు గత ఐదు ప్రవేశ బ్యాచ్‌లలో మొత్తంగా 57.9% రేటుతో ప్రవేశం పొందారు — 242 దరఖాస్తులకు 140 ప్రవేశాలు."
+      "t": "NC-లోని అగ్రశ్రేణి ఆరు ప్రభుత్వ విశ్వవిద్యాలయాల్లో, Gaston Day School దరఖాస్తుదారులు గత ఐదు ప్రవేశ బ్యాచ్‌లలో మొత్తంగా 62.2% రేటుతో ప్రవేశం పొందారు — 241 దరఖాస్తులకు 150 ప్రవేశాలు."
     },
     {
-      "text": "UNC-Chapel Hill is the hard one: 27.3% in Fall 2025 — 3 of 11 — against far higher rates at the less-selective universities. These are UNC-system figures published by the state, not the school’s own.",
-      "of": "55fc96a3",
+      "text": "NC State University is the hard one: 54.5% in Fall 2026 — 6 of 11 — against higher rates at the other five universities. These are UNC-system figures published by the state, not the school’s own.",
+      "of": "6b5a125d",
       "at": [
         "gaston-day:ncAdmissions.subhead"
       ],
-      "t": "UNC-Chapel Hill కష్టమైనది: శరత్కాలం 2025లో 27.3% — 11కి 3 — తక్కువ ఎంపిక ఉన్న విశ్వవిద్యాలయాలలో చాలా ఎక్కువ రేట్లతో పోలిస్తే. ఇవి రాష్ట్రం ప్రచురించిన UNC-వ్యవస్థ గణాంకాలు, స్కూల్ సొంతవి కావు."
+      "t": "NC State University కష్టమైనది: శరత్కాలం 2026లో 54.5% — 11కి 6 — మిగతా ఐదు విశ్వవిద్యాలయాలలో ఎక్కువ రేట్లతో పోలిస్తే. ఇవి రాష్ట్రం ప్రచురించిన UNC-వ్యవస్థ గణాంకాలు, స్కూల్ సొంతవి కావు."
     },
     {
-      "text": "pooled admit rate — 140 of 242 across those five classes",
-      "of": "688feeb5",
+      "text": "pooled admit rate — 150 of 241 across those five classes",
+      "of": "12fa60e3",
       "at": [
         "gaston-day:ncAdmissions.stats[1].label"
       ],
-      "t": "మొత్తం ప్రవేశ రేటు — ఆ ఐదు బ్యాచ్‌లలో 242కి 140"
+      "t": "మొత్తం ప్రవేశ రేటు — ఆ ఐదు బ్యాచ్‌లలో 241కి 150"
     },
     {
-      "text": "at UNC-Chapel Hill — 3 of 11 in Fall 2025, the lowest of the six that year",
-      "of": "9e8607b3",
+      "text": "at NC State University — 6 of 11 in Fall 2026, the lowest of the six that year",
+      "of": "aaca3f3e",
       "at": [
         "gaston-day:ncAdmissions.stats[2].label"
       ],
-      "t": "UNC-Chapel Hill-లో — శరత్కాలం 2025లో 11కి 3, ఆ సంవత్సరం ఆరింటిలో అతి తక్కువ"
+      "t": "NC State University-లో — శరత్కాలం 2026లో 11కి 6, ఆ సంవత్సరం ఆరింటిలో అతి తక్కువ"
     },
     {
-      "text": "drew the most applications in Fall 2025 (15)",
-      "of": "67c3defa",
+      "text": "drew the most applications in Fall 2026 (11)",
+      "of": "e50cefd5",
       "at": [
         "gaston-day:ncAdmissions.stats[3].label"
       ],
-      "t": "శరత్కాలం 2025లో అత్యధిక దరఖాస్తులు అందుకుంది (15)"
+      "t": "శరత్కాలం 2026లో అత్యధిక దరఖాస్తులు అందుకుంది (11)"
     },
     {
       "text": "Every AP student must sit the exam, and the share scoring 3+ has climbed five years running — 72% in 2021 to 95% in 2025.",

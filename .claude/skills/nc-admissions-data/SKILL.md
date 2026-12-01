@@ -124,8 +124,10 @@ Chrome extension** (user request, 2026-12-01; proven the same day, see METHOD §
    Clear via `(All)` until the checked count is 0, then check the one school — and drive
    that loop on the **measured** count, because `(All)` cycles.
 2. **Fuzzy name matching.** The list truncates at ~30 chars and holds decoys
-   (`Covenant School` vs `Covenant Day School`). Our own **Carmel Christian School is
-   listed as `Carmel Christian`**. Match exact strings from §3.2.
+   (`Covenant School` vs `Covenant Day School`). The strings also change between runs:
+   **Carmel Christian School read `Carmel Christian` on 2026-08-19 and `Carmel Christian
+   School` on 2026-12-01.** Match the exact string from the live list, re-checked every
+   run; §3.2 records the last verified set.
 
 Smoke-test against the reference tables in §4 before trusting a run. If Cannon School
 reproduces, the wiring is right.

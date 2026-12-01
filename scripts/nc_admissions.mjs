@@ -52,6 +52,12 @@
  *     gap <  3 points → "… just below <Ru>’s <rate>. The other four ran a–b%."
  *     gap < 10 points → "… a little below <Ru>’s <rate>. The other four ran a–b%."
  *     otherwise       → "… against far higher rates at the less-selective universities."
+ *                         when Lo is UNC-Chapel Hill, else
+ *                         "… against higher rates at the other five universities."
+ * The second far form exists because "the less-selective universities" files
+ * UNC-Chapel Hill among them whenever another campus is the hard one (Fall 2026:
+ * five cards, Latin's 42.9% beside NC State's 32.1%; review, plan nc2026). It
+ * needs five other campuses with a rate, or it is refused as a wording decision.
  * Calibrated 2026-12-01 against all 11 shipped cards, whose measured gaps were
  * 1.0–2.9 (just), 4.4–6.1 (a little) and 12.7–33.6 (far higher). Moving a
  * threshold moves every card it crosses; --report shows which.
@@ -129,6 +135,8 @@ const T_ = {
     `Across the six top-ranked NC public universities, ${name}’s applicants were admitted at a pooled ${P} over the last five entering classes — ${fmt(C)} acceptances from ${fmt(A)} applications.`,
   subheadFar: (lo, T) =>
     `${lo.name} is the hard one: ${pct1(lo.tenths)} in Fall ${T} — ${fmt(lo.accepted)} of ${fmt(lo.applied)} — against far higher rates at the less-selective universities. ${STATE_LINE}`,
+  subheadFarOther: (lo, T) =>
+    `${lo.name} is the hard one: ${pct1(lo.tenths)} in Fall ${T} — ${fmt(lo.accepted)} of ${fmt(lo.applied)} — against higher rates at the other five universities. ${STATE_LINE}`,
   subheadNear: (lo, ru, T, word, min, max) =>
     `${lo.name} is the hard one: ${pct1(lo.tenths)} in Fall ${T} — ${fmt(lo.accepted)} of ${fmt(lo.applied)} — ${word} below ${RU_SHORT[ru.name] ?? ru.name}’s ${pct1(ru.tenths)}. The other four ran ${min}–${max}%. ${STATE_LINE}`,
   stat0: (A, W) => ({ value: fmt(A), label: `applications to the six universities, ${W}` }),
@@ -289,7 +297,12 @@ function derive(rec, schoolName, prefixes) {
     subhead = T_.subheadNear(lo, ru, T, form === 'just below' ? 'just' : 'a little', min, max)
   } else {
     form = 'far higher'
-    subhead = T_.subheadFar(lo, T)
+    if (lo.name === 'UNC-Chapel Hill') {
+      subhead = T_.subheadFar(lo, T)
+    } else {
+      if (others.length !== 5) issues.push(`"the other five universities" has ${others.length} campuses with a Fall ${T} rate: needs a wording decision`)
+      subhead = T_.subheadFarOther(lo, T)
+    }
   }
 
   // The source label states the range the dashboard publishes, from the

@@ -177,7 +177,8 @@ see METHOD §1b.)
 All 11 schools by default (66 pairs); 6 for one named school.
 
 - Use the exact strings: METHOD §3.1 for the institutions, §3.2 for the schools
-  (`Carmel Christian`, not "Carmel Christian School").
+  (use the exact string from the live list: `Carmel Christian School` as of 2026-12-01; it
+  read `Carmel Christian` in August, so re-check every string each run).
 - Order it **institution-outer, school-inner** (METHOD §7).
 - Use clear-then-check-one (METHOD §2.6) with the checkbox rules above, and verify the
   panel text after every selection.
@@ -229,13 +230,18 @@ user its tables. Then say, in prose:
 
 - each school's headline change (pooled rate and counts);
 - the campuses that became lowest, runner-up, highest or most-applied;
-- every subhead wording flip (`just below` / `a little below` / `far higher`);
+- every subhead wording flip (`just below` / `a little below` / `far higher`). `far higher`
+  has two wordings: "against far higher rates at the less-selective universities" when
+  UNC-Chapel Hill is the hard campus, and "against higher rates at the other five
+  universities" when another campus is (plan `nc2026`). `nc:report` files both as
+  `far higher`, so a switch between them shows as a change in the lowest campus;
 - every revised earlier-term cell;
 - every new `—` cell (not published, never zero);
 - every campus that became a publication-gap row (a Compare cell goes null, so the
   coverage floor may move; see Step 7);
 - every **"needs a wording decision"** line `nc:report` prints: a tie for lowest, runner-up
   or most-applied, fewer than four other rated campuses in a "the other four ran …"
+  sentence, fewer than five other rated campuses in a "the other five universities"
   sentence, or fewer than two rated campuses. Surface each one to the user; never invent a
   sentence. **`nc:write` writes nothing while one stands**, for any school, because Compare
   needs one shared term. So the `/plan` brief must carry the decision: extend the template
