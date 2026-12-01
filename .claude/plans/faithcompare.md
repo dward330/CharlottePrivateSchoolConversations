@@ -755,3 +755,46 @@ fa, it, hi, ar.
 - **Should "Not stated" look like the dashed chip on the school page?** — **default:** no,
   plain text with a tooltip. Raise it at the English review if the design shows it would
   read better.
+
+## Implementation notes
+
+### Phase 1 (2026-11-30)
+
+Built as planned, with these deviations and defaults:
+
+- **Defaults applied.** "Non-denominational" is Charlotte Christian's own word (2026–27
+  Academic & Student Profile, in its research record), so it stays. Hickory Grove keeps
+  `Apply two weeks earlier`: its Admissions card says the early window is "not a discount".
+  Charlotte Christian's row-11 tooltip ends after "No one church runs the school.", since
+  "so there is no member discount" was our inference.
+- **Cell wording tightened against the cards.** Carmel's row-2 tooltip is two sentences, not
+  three (a `quals` tooltip is at most two). Charlotte Christian's retreat tooltip says "a full
+  day of Camp S.L.A.M." rather than "on campus", which the card does not say.
+- **`setTopic` also resets `cleared`.** Without it, a reader who deselected every school and
+  then switched topic kept an empty table, because `cleared` outlived the navigation.
+- **The date and money audits now visit the faith Compare page** (`COMPARE_TOPICS` in both,
+  `ALL_COMPARE` in `audit_scope.mjs`), opened with no `?schools=` so it lands on the six
+  (`HOLDER_DEFAULT_COMPARE` in `audit_scope.mjs`, a mirror of the manifest set, which plain
+  Node cannot import). Before, neither audit saw the topic, and its `$400` / `$600` cells and
+  Hickory Grove's dates are what Phase 2's runs should catch.
+- **The schema doc keeps `6/13` on the faith rows (review #2).** Every Compare row in that doc
+  is counted over the whole roster (`11/13` on Course Offerings, `6/13` on Global Exposure),
+  so `6/13` follows the convention and is accurate: all six holders filled. A `/6` on one table
+  would read differently from every other.
+- **`check_qual_coverage --strict` exits 1, for a pre-existing reason (review #12):** the
+  untouched Arts cell `advanced-arts-coursework` › Carmel Christian (`1 AP + 3 Honors`). No
+  faith cell is flagged.
+- **`design:verify` reports a one-byte difference** on the new design file: the preview
+  server's injected block sits right after `<head>`, and the check strips it leaving a newline
+  this file never had. Stripping the block exactly gives a byte-identical file.
+- **`audit:pageviews` has no topic-switch step.** It covers a Compare school toggle (1 view);
+  `setTopic` makes exactly one `navigate()` call, the same path.
+- **Results.** `npm run build` passes with every gate, `check:faithrows` included; its negative
+  test (Covenant Day's Chapel attendance flipped to published) failed naming that school and
+  row, and the file was restored. `coverage:floor` still gives Davidson Day 34/46. The browser
+  walk passed every Phase 1 check (six columns, legend "Schools (6 of 12)", 66 cells with
+  66 tooltips, 13 "Not stated" and 5 "None published" cells, no N/A, no leader tint, every
+  topic-switch and URL case). At 390 px the faith page is 1240 px wide, the same as Global
+  Exposure (College Support 1199): the known Compare overflow, not made worse. The Home grid
+  now leaves one empty slot at 1280 px where it left two. `audit:mobile`, `audit:cardlink`
+  (853 links) and `audit:pageviews` pass.

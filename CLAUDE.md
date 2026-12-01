@@ -127,9 +127,11 @@ made it 9 on 2026-08-31, High School Placement made it 10 on 2026-09-16. Note al
 school can reach the raw total, since a K–12 school has no High School Placement area and a
 K–8 school has no College Support, so `total − 1` is the real ceiling for either.
 
-**⛔ A K–8 SCHOOL IS GATED ON AREAS ALONE.** It is excluded from the Compare page entirely
-(`hasHighSchool: false`), so it has **zero Compare rows by design** and applying the
-row axis fails every K–8 candidate, including Trinity. `coverage_floor.mjs` already knows
+**⛔ A K–8 SCHOOL IS GATED ON AREAS ALONE.** It is excluded from the Compare page
+(`hasHighSchool: false`), so it has **zero Compare rows counted toward the floor, by
+design**, and applying the row axis fails every K–8 candidate, including Trinity. The one
+exception is Faith & Spiritual Life, where a K–8 school that holds the area is a Compare
+column (plan `faithcompare`); those rows are out of the floor anyway. `coverage_floor.mjs` already knows
 this — it lists such a school under "Excluded from the floor" rather than as the weakest.
 The full K–8 shape is **§7 of `DATA-SCHEMA.md`**, which `/add-school` reads first.
 
@@ -1389,8 +1391,9 @@ a gate.
 - **Data sources list their dependents: `scripts/data_dependents.json`.** A PostToolUse
   hook (`scripts/notify_dependents.mjs --hook`) prints, once per session, everything built
   from or restating a source when one of its files is edited; `npm run dependents` lists the
-  same for a branch. Two entries are filled: `course-offerings` and `honor-societies` (a
-  Clubs edit names the Arts card that restates its chapters). A new derived consumer of a
+  same for a branch. Three entries are filled: `course-offerings`, `honor-societies` (a
+  Clubs edit names the Arts card that restates its chapters) and `faith-spiritual-life`
+  (a faith-card edit names the eleven `faith-*` Compare rows). A new derived consumer of a
   registered source is added to the registry in the same PR.
 
 ## Data-schema standard (required)

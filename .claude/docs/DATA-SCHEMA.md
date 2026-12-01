@@ -1818,7 +1818,7 @@ asks) have meaning for a K-8 school; a credits-to-graduate sub-line it simply om
 | Layer | K-12 school | K-8 school |
 |---|---|---|
 | Research areas | up to 13 of 14, or 12 for a school that is not faith-based (only a faith-based school holds Faith & Spiritual Life) | **up to 13 of 14, or 12 if not faith-based** — the same ceiling, but College Support swaps for High School Placement |
-| Compare page | a column | **excluded entirely** — no button, no column, no `metricValues.ts` rows |
+| Compare page | a column | **excluded**, with one exception — no button, no column and no `metricValues.ts` rows on every topic but Faith & Spiritual Life, where a K-8 school that holds the area is a column with its own button and cells (plan `faithcompare`) |
 | Compare topics | every area it researches | an area held **only** by K-8 schools (today High School Placement) gets **no Compare topic pill and no home "What you can compare" cell** — derived by `comparableTopics` in `src/lib/manifest.ts`, never a hardcoded slug. Learning Support is likewise off Compare for every school, but as an editorial deferral (`COMPARE_DEFERRED_TOPICS`, with Read Reviews; International Travel left the list when it joined Compare 2026-10-26, Faith & Spiritual Life on 2026-11-30), not a data absence. A K-8 school that holds Faith & Spiritual Life **is** a column on that one topic |
 | Sports cards | up to 8 | **up to 3** — the 5 college-bound ones do not apply |
 | College Support | 7 cards | **none** |

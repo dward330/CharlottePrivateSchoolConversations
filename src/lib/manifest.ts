@@ -37,7 +37,8 @@ export function hasHighSchool(slug: string): boolean {
  * actively false.
  *
  * DERIVE FROM THIS, never from `schools`, anywhere Compare is the subject.
- * Compare.tsx reads it once as `allSchools` and feeds all six of its uses —
+ * Compare.tsx reads it through `compareSchoolsFor(topic)` (below) once as
+ * `pickable`, which feeds all six of its uses —
  * the slug allowlist, the toggle, the columns, the picker pills AND the two
  * visible "N schools" counts — so the columns and the counts cannot drift out
  * of step with each other later.

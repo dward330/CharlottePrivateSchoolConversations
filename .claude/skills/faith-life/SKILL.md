@@ -249,7 +249,10 @@ Invoke the `plan` skill with a brief carrying everything a fresh window needs:
   *Home* file shows each school's research-area count, so the plan re-captures *Home* at
   the end of Phase 2 (see `.claude/docs/design-sync.md`). A new card adds the full
   design-first steps.
-- Phase 2 **splices** the new school into the work files and never re-extracts the topic,
+- Phase 2 **splices** the new school into the work files and never re-extracts the topic.
+  It also splices the school's new `faith-*` Compare cells into the `metric-values` work
+  files (`node scripts/i18n_splice_work.mjs --lang <l> --topic metric-values`), and
+  re-captures *Compare Schools - Faith & Spiritual Life* in the design project. It
   translates the belief statement whole, and checks quote-then-period endings and time
   and grade ranges in `fa` and `ar` in a browser.
 - Verification: `npx tsc -b`, `npm run build`, the plain-language check on the new file,

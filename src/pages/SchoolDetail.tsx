@@ -723,8 +723,9 @@ export function SchoolDetail({ slug }: { slug: string }) {
      reader arrives beside their own school and a consistent comparison group.
      Filtering through the manifest keeps column order stable and drops the
      duplicate when this school is already one of the six. */
-  /* A PreK-8 school is excluded from Compare entirely, so its dossier shows no
-     per-topic Compare button at all (see `comparableSchools`). `comparable`
+  /* A PreK-8 school is excluded from Compare, so its dossier shows no per-topic
+     Compare button (see `comparableSchools`) except on a holder-default topic
+     it holds (Faith & Spiritual Life, plan `faithcompare`). `comparable`
      gates the button below; the slug list also drops the `s === slug`
      self-injection for such a school, so even a stale link cannot name it as a
      column. */

@@ -3280,7 +3280,7 @@ export const VALUE_METRICS: ValueMetric[] = [
       },
       'trinity-episcopal': {
         kind: 'scope',
-        text: 'The whole school meets for K-8 Chapel on Fridays. Each Lower School group also has its own chapel every other week.',
+        text: 'The whole school meets for K-8 Chapel on Fridays. Lower School students also have chapel “biweekly”, grades K–2 on Tuesdays and grades 3–5 on Thursdays.',
       },
     },
   },
@@ -3359,7 +3359,7 @@ export const VALUE_METRICS: ValueMetric[] = [
     quals: {
       'carmel-christian': {
         kind: 'scope',
-        text: 'A fall retreat at Windy Gap, a Young Life camp in the North Carolina mountains. Younger grades have a spiritual emphasis week.',
+        text: 'A fall retreat at Windy Gap, a Young Life camp in the North Carolina mountains. Elementary and middle school also have a spiritual emphasis week.',
       },
       'charlotte-catholic': {
         kind: 'scope',
@@ -3443,14 +3443,15 @@ export const VALUE_METRICS: ValueMetric[] = [
       'carmel-christian': 'Required to graduate',
       'charlotte-catholic': 'Offered',
       'charlotte-christian': 'Offered',
-      'covenant-day': 'Offered',
-      'hickory-grove-christian': 'Every senior class',
+      'covenant-day': 'Has run trips',
+      'hickory-grove-christian': 'Seniors, every year',
       'trinity-episcopal': 'None published',
     },
     subs: {
       'carmel-christian': 'high school',
       'charlotte-catholic': 'two planned for 2027',
       'charlotte-christian': 'grades 9–12',
+      'covenant-day': 'no 2026–27 trip listed',
       'hickory-grove-christian': 'Dominican Republic',
     },
     quals: {
@@ -3468,7 +3469,7 @@ export const VALUE_METRICS: ValueMetric[] = [
       },
       'covenant-day': {
         kind: 'scope',
-        text: 'Students “have been on school-sponsored mission trips to Spain, Haiti, Belize, and Pine Ridge Reservation in South Dakota.”',
+        text: 'Students “have been on school-sponsored mission trips to Spain, Haiti, Belize, and Pine Ridge Reservation in South Dakota.” The school does not list the years.',
       },
       'hickory-grove-christian': {
         kind: 'scope',

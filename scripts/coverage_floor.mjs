@@ -125,9 +125,10 @@ const report = schools.map(({ slug, name }) => {
 
 // THE FLOOR IS DERIVED FROM COMPARABLE SCHOOLS ONLY.
 //
-// A PreK-8 school is excluded from the Compare page entirely (see
-// `comparableSchools` in src/lib/manifest.ts), so it legitimately has NO
-// metricValues.ts keys at all and scores 0/30 here. Letting it into this
+// A PreK-8 school is excluded from the Compare page (see `comparableSchools`
+// in src/lib/manifest.ts), so it legitimately has NO floor-counted
+// metricValues.ts keys and scores 0/30 here. (Its Faith & Spiritual Life
+// cells, plan `faithcompare`, are in FLOOR_EXCLUDED_TOPICS and never counted.) Letting it into this
 // reduction makes it "the thinnest shipped school" and derives a 0/30 bar —
 // which is not a low bar, it is NO bar, and /add-school reads this number to
 // decide whether a candidate is worth researching. Verified 2026-09-16 against a
