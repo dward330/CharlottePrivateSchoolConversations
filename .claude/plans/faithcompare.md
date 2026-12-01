@@ -1,7 +1,7 @@
 ---
 name: faithcompare
 title: Put Faith & Spiritual Life on Compare — eleven Key-stats rows for the six faith-based schools, which are the default selection on that topic, Trinity Episcopal (K–8) included
-status: in-progress
+status: english-done
 phases: 2
 created: 2026-11-30
 branch: feat/faithcompare
@@ -810,3 +810,27 @@ Built as planned, with these deviations and defaults:
     as current).
   - `faith-mission-trips` › Hickory Grove: value `Seniors, every year` (was `Every senior
     class`, which could read as every senior goes).
+
+### Adversarial review 2026-11-30
+
+- **Pass 1** (commit reviewed `23241076`): 12 found, 12 confirmed, 0 rejected; the developer
+  picked all 12, all fixed in `baff1153`.
+  - #1 (R1) must-fix: Trinity chapel tooltip printed the card's unprinted "every other week" inference — fixed.
+  - #2 (R2) should-fix: schema doc `6/13` with no note — fixed (note above; convention kept).
+  - #3 (R3) should-fix: schema K-8 table cell said "excluded entirely" — fixed.
+  - #4 (R4) should-fix: CLAUDE.md K-8 gate said zero Compare rows — fixed.
+  - #5 (R5) should-fix: /add-school skill lacked the faith floor exclusion and K-8 exception — fixed (outside the plan's scope; developer chose it).
+  - #6 (R6) should-fix: faith-life skill Phase 2 lacked the `metric-values` splice — fixed.
+  - #7 (R7) should-fix: Covenant Day "Offered" read as current — fixed.
+  - #8 (R8) minor: Carmel retreat "younger grades" — fixed.
+  - #9 (R9) minor: Hickory Grove "Every senior class" — fixed.
+  - #10 (R10) minor: three stale comments — fixed.
+  - #11 (R11) minor: CLAUDE.md dependents count, check:metrics skip note — fixed.
+  - #12 (R12) minor: `check_qual_coverage --strict` pre-existing failure — fixed (recorded above).
+- **Pass 2** (fix diff `23241076..baff1153`): 4 found, 4 confirmed, 0 rejected; the developer
+  picked all 4, fixed in `1a1ef5ca`, **fixed, not re-reviewed**.
+  - #1 (R1) should-fix: plan tables showed the four old cells — fixed (note above).
+  - #2 (R2) should-fix: SKILLS.md add-school body said K-8 has zero Compare rows — fixed.
+  - #3 (R3) minor: faith-life skill said "one exception" for design re-captures — fixed (two).
+  - #4 (R4) minor: three more "excluded entirely" comments — fixed.
+- **Open:** none.
