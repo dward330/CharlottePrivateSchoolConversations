@@ -406,7 +406,7 @@ export const charlotteLatin: CollegeSupportProgram = {
     headline:
       'Across the six top-ranked NC public universities, Charlotte Latin School’s applicants were admitted at a pooled 45.2% over the last five entering classes — 354 acceptances from 783 applications.',
     subhead:
-      'NC State University is the hard one: 32.1% in Fall 2026 — 18 of 56 — against far higher rates at the less-selective universities. These are UNC-system figures published by the state, not the school’s own.',
+      'NC State University is the hard one: 32.1% in Fall 2026 — 18 of 56 — against higher rates at the other five universities. These are UNC-system figures published by the state, not the school’s own.',
     stats: [
       { value: '783', label: 'applications to the six universities, Fall 2022–2026' },
       { value: '45.2%', label: 'pooled admit rate — 354 of 783 across those five classes' },

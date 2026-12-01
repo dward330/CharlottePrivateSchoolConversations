@@ -446,7 +446,7 @@ export const providenceDay: CollegeSupportProgram = {
     headline:
       'Across the six top-ranked NC public universities, Providence Day School’s applicants were admitted at a pooled 52.1% over the last five entering classes — 538 acceptances from 1,033 applications.',
     subhead:
-      'NC State University is the hard one: 32.1% in Fall 2026 — 18 of 56 — against far higher rates at the less-selective universities. These are UNC-system figures published by the state, not the school’s own.',
+      'NC State University is the hard one: 32.1% in Fall 2026 — 18 of 56 — against higher rates at the other five universities. These are UNC-system figures published by the state, not the school’s own.',
     stats: [
       { value: '1,033', label: 'applications to the six universities, Fall 2022–2026' },
       { value: '52.1%', label: 'pooled admit rate — 538 of 1,033 across those five classes' },

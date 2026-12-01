@@ -292,7 +292,7 @@ export const gastonDay: CollegeSupportProgram = {
     headline:
       'Across the six top-ranked NC public universities, Gaston Day School’s applicants were admitted at a pooled 62.2% over the last five entering classes — 150 acceptances from 241 applications.',
     subhead:
-      'NC State University is the hard one: 54.5% in Fall 2026 — 6 of 11 — against far higher rates at the less-selective universities. These are UNC-system figures published by the state, not the school’s own.',
+      'NC State University is the hard one: 54.5% in Fall 2026 — 6 of 11 — against higher rates at the other five universities. These are UNC-system figures published by the state, not the school’s own.',
     stats: [
       { value: '241', label: 'applications to the six universities, Fall 2022–2026' },
       { value: '62.2%', label: 'pooled admit rate — 150 of 241 across those five classes' },

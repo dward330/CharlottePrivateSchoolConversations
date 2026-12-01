@@ -623,8 +623,9 @@ so they MOVE rather than being deleted. How the field is built:
   at 100% off 24 applicants, while UNC Charlotte showed 100% off 25 in Fall 2025,
   and the label on the thinner row read as simply wrong beside a column showing
   three campuses at 100.0%. The cost is that a label can now rest on very few
-  applicants -- Charlotte Christian's is 3 of 3 -- which the denominator tiebreak
-  limits but does not remove. Legibility beside the quoted column won.
+  applicants -- Charlotte Christian's was 3 of 3 in Fall 2025 -- which the
+  denominator tiebreak limits but does not remove. Legibility beside the quoted
+  column won.
 - **`subhead` and the third stat tile name the same hard campus**, on the same
   anchor.
 - **Both labels name their term, and a tie is named.** The exact forms are

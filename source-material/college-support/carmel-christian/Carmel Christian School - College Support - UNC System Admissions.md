@@ -26,7 +26,7 @@ selection, values read from a screenshot because the table is canvas-rendered.
 | Filter | Value |
 |---|---|
 | NC High School | `Carmel Christian School` (the 2026-08-19 scrape read `Carmel Christian`; on 2026-12-01 the list holds only `Carmel Christian School`) |
-| ↳ note | The dashboard lists this school as **`Carmel Christian`**, not "Carmel Christian School". Exact-match required. |
+| ↳ note | Exact-match required, and the string can change between runs: re-check it against the live list every time (METHOD §3.2). |
 | Institution | one of the six below, selected one at a time |
 | Recent High School Graduate | `Yes` **and** `No` (the dashboard default — left as-is) |
 | General / Specific High School Type | left at `(All)` |
@@ -64,7 +64,7 @@ Fall 2016 is no longer on the dashboard as of 2026-12-01; values kept from the 2
 | Enrolled | 2 | 4 | 4 | 4 | 2 | 6 |
 | Admit Rate | 100.0% | 44.4% | 24.4% | 30.0% | 30.8% | 40.5% |
 
-> **Only 6 terms.** The dashboard publishes no column at all for Fall 2016, Fall 2017, Fall 2018, Fall 2019, Fall 2020 for this pair — the axis skips it. Not a scrape gap.
+> **6 of the 10 terms on the dashboard (Fall 2017 – Fall 2026).** The dashboard publishes no column at all for Fall 2017, Fall 2018, Fall 2019, Fall 2020 for this pair — the axis skips it. Not a scrape gap. It skipped Fall 2016 too while that term was on the dashboard (2026-08-19).
 
 ### 3. UNC Charlotte
 

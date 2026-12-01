@@ -354,7 +354,7 @@ export const davidsonDay: CollegeSupportProgram = {
     headline:
       'Across the six top-ranked NC public universities, Davidson Day School’s applicants were admitted at a pooled 59.2% over the last five entering classes — 171 acceptances from 289 applications.',
     subhead:
-      'NC State University is the hard one: 50.0% in Fall 2026 — 9 of 18 — against far higher rates at the less-selective universities. These are UNC-system figures published by the state, not the school’s own.',
+      'NC State University is the hard one: 50.0% in Fall 2026 — 9 of 18 — against higher rates at the other five universities. These are UNC-system figures published by the state, not the school’s own.',
     stats: [
       { value: '289', label: 'applications to the six universities, Fall 2022–2026' },
       { value: '59.2%', label: 'pooled admit rate — 171 of 289 across those five classes' },

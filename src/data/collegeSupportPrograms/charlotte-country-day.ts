@@ -436,7 +436,7 @@ export const charlotteCountryDay: CollegeSupportProgram = {
     headline:
       'Across the six top-ranked NC public universities, Charlotte Country Day School’s applicants were admitted at a pooled 46.8% over the last five entering classes — 344 acceptances from 735 applications.',
     subhead:
-      'NC State University is the hard one: 27.8% in Fall 2026 — 10 of 36 — against far higher rates at the less-selective universities. These are UNC-system figures published by the state, not the school’s own.',
+      'NC State University is the hard one: 27.8% in Fall 2026 — 10 of 36 — against higher rates at the other five universities. These are UNC-system figures published by the state, not the school’s own.',
     stats: [
       { value: '735', label: 'applications to the six universities, Fall 2022–2026' },
       { value: '46.8%', label: 'pooled admit rate — 344 of 735 across those five classes' },

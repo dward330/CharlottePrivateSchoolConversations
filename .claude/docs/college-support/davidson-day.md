@@ -2285,7 +2285,7 @@ Fall 2016 is no longer on the dashboard as of 2026-12-01; values kept from the 2
 
 Fall 2016 is no longer on the dashboard as of 2026-12-01; values kept from the 2026-08-19 scrape.
 
-> **Only 7 terms.** The dashboard publishes no column at all for Fall 2018, Fall 2019, Fall 2023, Fall 2024 for this pair — the axis skips it. Not a scrape gap.
+> **6 of the 10 terms on the dashboard (Fall 2017 – Fall 2026).** The dashboard publishes no column at all for Fall 2018, Fall 2019, Fall 2023, Fall 2024 for this pair — the axis skips it. Not a scrape gap. The Fall 2016 column is kept from the 2026-08-19 scrape.
 
 > One or more cells are blank on the dashboard and are recorded as `—` = **not published**. They are excluded from the pooled sums rather than counted as zero.
 
