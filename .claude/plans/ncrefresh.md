@@ -1,11 +1,11 @@
 ---
 name: ncrefresh
 title: /nc-admissions-refresh — a repeatable yearly refresh of the "Admission Rates at the Top NC Public Universities" card, with a derivation script and a source-to-card build gate
-status: in-progress
+status: implemented
 phases: 1
 created: 2026-12-01
 branch: feat/ncrefresh
-prs: []
+prs: [548]
 ---
 
 # /nc-admissions-refresh — roll the Top 6 NC admit-rate card forward a year
