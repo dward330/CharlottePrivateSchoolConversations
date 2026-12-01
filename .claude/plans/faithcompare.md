@@ -837,6 +837,13 @@ Built as planned, with these deviations and defaults:
   1 confirmed, 0 rejected; the developer picked it, **fixed, not re-reviewed**.
   - #1 (R1) minor: `brands.ts` and `highSchoolPlacement.ts` comments still said K-8 is excluded
     from Compare "entirely" — fixed.
+- **Pass 4** (developer's standing ask to review unreviewed changes; fix diff
+  `1a1ef5ca..5f62b8cc`, the pass-3 comment fix plus the dashed chip): 1 found, 1 confirmed,
+  0 rejected; the developer picked it, **fixed, not re-reviewed**.
+  - #1 (R1) must-fix: `.mark-gap` kept `letter-spacing: 0.06em` in bn/te/fa/hi/ar, which cuts
+    Devanagari and Bangla headstrokes and Arabic-script joins once Phase 2 translates the chip
+    — fixed by adding it to the non-Latin reset list beside `.ls-code` (computed `normal` in
+    all five, checked in a browser).
 - **Open:** none.
 
 ### English review decisions (2026-11-30)
