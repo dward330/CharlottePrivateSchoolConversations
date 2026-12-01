@@ -575,11 +575,18 @@ Four rules travel with that data, and all four are load-bearing:
 - **The figure is a joint property of school × university** — the rate at which that
   university admitted that high school's applicants — not either institution's own
   admit rate. Label it that way; the card's `methodNote` says so on every school.
-- **The rendered term is whatever the dashboard's latest is, per school, not a fixed
-  year.** Terms are per-cell: a school whose high school is young simply has fewer
-  terms. The five-year figure is POOLED — `sum(admitted) / sum(applied)` across the
-  five most recent terms — never the mean of five annual rates, which would weight a
-  6-applicant year equally with a 60-applicant one.
+- **The rendered term is the dashboard's latest, never a fixed year, and every
+  school shares it.** `latestTerm` is derived from the records (the newest term column
+  holding any Applied value), and `check:ncrows` / `check:ncsource` fail unless all
+  cards agree, because Compare states one term per row. A campus with no column in the
+  latest term is a publication-gap row (`—` counts, no `rate`, a null Compare cell),
+  never a school on an older term.
+- **The five-year figure is POOLED over five CALENDAR terms, Fall T−4 … Fall T** —
+  `sum(admitted) / sum(applied)`, never the mean of five annual rates, which would
+  weight a 6-applicant year equally with a 60-applicant one. Where the dashboard skips
+  a term column for a pair, the pool simply holds fewer terms: it never reaches back
+  past T−4 to make up five. (Two pairs did, Davidson Day and Covenant Day × UNC
+  Greensboro, until `check:ncsource` caught it on 2026-12-01.)
 
 This card is **not a matriculation list** and must never be described as one: the
 dashboard covers the 16 public UNC campuses and nothing else, so it says nothing
@@ -621,15 +628,22 @@ so they MOVE rather than being deleted. How the field is built:
 - **`subhead` and the third stat tile name the same hard campus**, on the same
   anchor.
 - **Both labels name their term, and a tie is named.** The exact forms are
-  `the lowest of the six in Fall 2025` and `the highest of the six in Fall 2025`.
-  When another campus has the same Fall 2025 rate, the label adds
+  `the lowest of the six in Fall <latest term>` and `the highest of the six in
+  Fall <latest term>` (e.g. `Fall 2025`), the term being the cards' shared
+  `latestTerm`. When another campus has the same latest-term rate, the label adds
   `, tied with <campus>` (`… and <campus>` for two), using the row names as shown.
   The undated `the most selective of the six` and `largest admit rates of the six`
-  are retired (2026-11-23). When the dashboard adds a term, move every label to it.
+  are retired (2026-11-23). When the dashboard adds a term, every label moves to it.
 - **`npm run check:ncsuper` enforces all of it** and is chained into
   `npm run build`: each label must appear exactly once, on the campus holding the
   lowest (resp. highest) latest-term rate, in its dated form, naming exactly the
-  campuses tied with it.
+  campuses tied with it. It reads the term from `latestTerm`, so a refresh needs
+  no edit to the check.
+- **Every figure and templated sentence on the card is derived, never typed.**
+  `scripts/nc_admissions.mjs` computes them from the `source-material` records;
+  `npm run check:ncsource` (in the build) holds the card, the six Compare rows and
+  each record's Derived figures to those records byte for byte, and
+  `npm run nc:write` rewrites them. A yearly refresh is `/nc-admissions-refresh`.
 
 Note this makes `note` a PER-SCHOOL string. Identical English still collapses to
 one overlay entry by content hash, so the four purely institutional notes remain

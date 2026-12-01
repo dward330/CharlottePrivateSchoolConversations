@@ -818,16 +818,18 @@ export const VALUE_METRICS: ValueMetric[] = [
     },
   },
   // ==================== Top 6 NC public universities ======================
-  // Government-published, not school-published: Fall 2025 Applied / Admitted
-  // per NC high school × UNC campus, from the UNC System Insight dashboard via
-  // the nc-admissions-data skill. Provenance per school in
+  // Government-published, not school-published: the latest fall term's Applied /
+  // Admitted per NC high school × UNC campus, from the UNC System Insight
+  // dashboard via the nc-admissions-data skill. Provenance per school in
   // source-material/college-support/<school>/<School> - College Support - UNC System Admissions.md.
   //
   // Each cell is Math.round(100 * accepted / applied) from that school's
   // ncAdmissions.universities[] (collegeSupportPrograms/<slug>.ts), and its
   // sub-line is `accepted / applied`. NEVER re-round the card's one-decimal
   // `rate` — that double-rounds (Covenant Day at UNC Charlotte). Rows follow
-  // the card's US News order. `check:ncrows` re-derives every cell.
+  // the card's US News order. `check:ncrows` re-derives every cell from the
+  // card, and `check:ncsource` from the source-material records; after a
+  // refresh, `npm run nc:write` rewrites the cells — never type them.
   //
   // compareOnly: the school page already shows these figures in the
   // ncAdmissions card, so the rows stay off its stat-tile strip.

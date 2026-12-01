@@ -1,5 +1,5 @@
 # Charlotte Latin School — College Support
-> Distilled from 13 source document(s) in `source-material/college-support/charlotte-latin/`. Auto-extracted full text, lightly cleaned. Rebuilt 2026-11-22.
+> Distilled from 13 source document(s) in `source-material/college-support/charlotte-latin/`. Auto-extracted full text, lightly cleaned. Rebuilt 2026-12-01.
 **Documents:** Academic Case, Acceptances Window 2023-2026, Application Support, Counseling Engine, Fit and Rank, Institutional Leverage, NotebookLM Prompt v2, Outcomes, Redesign Research 2026, School Profile 2026-2027, Standing Out, UNC System Admissions, Deep Research
 
 
@@ -1749,6 +1749,7 @@ selection, values read from a screenshot because the table is canvas-rendered.
 | Sheet | `Applied, Admitted, Enrolled` |
 | Publisher | The University of North Carolina System — UNC Insight |
 | Fetched | 2026-08-19 |
+| Dashboard range | Fall 2016 – Fall 2025 (as of 2026-08-19) |
 
 ### Exact filter values used
 
@@ -1837,8 +1838,11 @@ reconstructable.** A `—` cell is what the dashboard left blank — read that a
 ## Derived figures
 
 The five-year figure is **pooled** — `sum(admitted) / sum(applied)` across the five
-most recent terms — and deliberately **not** the mean of the five annual rates, which
-would weight a 6-applicant year the same as a 60-applicant one.
+calendar fall terms ending at the latest one (Fall T−4 … Fall T) — and deliberately
+**not** the mean of the five annual rates, which would weight a 6-applicant year the
+same as a 60-applicant one. A term the dashboard publishes no column for leaves the
+pool shorter; an older term is never pulled in to make up five. Written by
+`npm run nc:write`; never edit this section by hand.
 
 | # | University | Latest term | Applied | Admitted | Admit rate | 5-yr pooled | 5-yr counts |
 |---|---|---|---|---|---|---|---|
@@ -1849,7 +1853,7 @@ would weight a 6-applicant year the same as a 60-applicant one.
 | 5 | UNC Wilmington | Fall 2025 | 25 | 13 | 52.0% | 51.5% | 35 of 68 |
 | 6 | UNC Greensboro | Fall 2025 | 8 | 8 | 100.0% | 94.7% | 18 of 19 |
 
-**Combined across the six campuses, five most recent terms: 334 admitted of 734 applied = 45.5%.**
+**Combined across the six campuses, Fall 2021–2025 (five fall terms): 334 admitted of 734 applied = 45.5%.**
 
 ## Interpretation cautions
 

@@ -41,16 +41,17 @@ export const covenantDay: CollegeSupportProgram = {
 
      Every rate ships with its denominator: these are small cells, and a bare
      percentage off a single-digit base is not publishable. The five-year figure is
-     POOLED — sum(admitted)/sum(applied) over the five most recent terms — never the
-     mean of the five annual rates. */
+     POOLED — sum(admitted)/sum(applied) over the five calendar terms Fall T−4 … Fall T
+     (a skipped term shortens the pool; an older one is never pulled in) — never the
+     mean of the five annual rates. Written by `npm run nc:write`; never typed. */
   ncAdmissions: {
     headline:
-      'Across the six top-ranked NC public universities, Covenant Day School’s applicants were admitted at a pooled 60.3% over the last five entering classes — 301 acceptances from 499 applications.',
+      'Across the six top-ranked NC public universities, Covenant Day School’s applicants were admitted at a pooled 60.2% over the last five entering classes — 300 acceptances from 498 applications.',
     subhead:
       'UNC-Chapel Hill is the hard one: 27.3% in Fall 2025 — 9 of 33 — against far higher rates at the less-selective universities. These are UNC-system figures published by the state, not the school’s own.',
     stats: [
-      { value: '499', label: 'applications to the six universities, Fall 2021–2025' },
-      { value: '60.3%', label: 'pooled admit rate — 301 of 499 across those five classes' },
+      { value: '498', label: 'applications to the six universities, Fall 2021–2025' },
+      { value: '60.2%', label: 'pooled admit rate — 300 of 498 across those five classes' },
       { value: '27.3%', label: 'at UNC-Chapel Hill — 9 of 33 in Fall 2025, the lowest of the six that year' },
       { value: 'NC State University', label: 'drew the most applications in Fall 2025 (42)' },
     ],
@@ -130,9 +131,9 @@ export const covenantDay: CollegeSupportProgram = {
         accepted: '2',
         rate: '40.0%',
         ratePct: 0.4,
-        fiveYearRate: '78.6%',
-        fiveYearApplied: '14',
-        fiveYearAccepted: '11',
+        fiveYearRate: '76.9%',
+        fiveYearApplied: '13',
+        fiveYearAccepted: '10',
       },
     ],
     methodNote:

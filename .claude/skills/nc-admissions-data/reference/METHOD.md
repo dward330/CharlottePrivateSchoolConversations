@@ -18,9 +18,9 @@ touching the dashboard.
 https://insight.northcarolina.edu/t/Public/views/db_freshmen/AppliedAdmittedEnrolled?:embed=y&:isGuestRedirectFromVizportal=y
 ```
 
-**What it gives you**, per (high school × institution) combination, for **Fall 2016 –
-Fall 2025** (10 terms): Applied, Admitted, Enrolled, Admit Rate (Admitted/Applied),
-Yield Rate (Enrolled/Admitted).
+**What it gives you**, per (high school × institution) combination, for **the ten most
+recent fall terms (a rolling window; §1b)**: Applied, Admitted, Enrolled, Admit Rate
+(Admitted/Applied), Yield Rate (Enrolled/Admitted).
 
 This is genuinely valuable data for the College Support research area: it is a
 *third-party, government-published* admit rate per school, not the school's own
@@ -53,7 +53,36 @@ it if you see it again.
 
 ---
 
+## 1b. The window rolls
+
+**The dashboard shows ten fall terms, and the oldest drops each year.** On 2026-08-19 it
+showed Fall 2016 – Fall 2025. On 2026-12-01 it shows **Fall 2017 – Fall 2026**: Fall 2026
+was added and **Fall 2016 is gone**.
+
+- A record keeps every term it ever scraped. A dropped term is noted, never deleted.
+- **Earlier terms get revised**, so a refresh re-reads every term, not only the new one.
+  Statewide Fall 2025 enrolled read 40,200 on 2026-08-19 and **40,199** on 2026-12-01 (§4).
+- **The Cannon Fall 2016 reference row in §4 can no longer be reproduced.** Smoke-test on
+  the Fall 2017-and-later terms instead (Cannon × UNC-Chapel Hill matched all nine on
+  2026-12-01).
+
+---
+
 ## 2. The method that works
+
+### 2.0 Transport: the Claude in Chrome extension first
+
+**Preferred since 2026-12-01**, at the user's request ("manually using my browser via
+claude extension"). The extension's `computer` clicks are real input events, which the
+dashboard needs (§2.4), and it runs in the user's own headful Chrome, so CloudFront's
+headless block (§1) does not apply. It was proven end to end on 2026-12-01: dashboard
+load, both dropdowns, clear-then-check-one, and a correct Cannon × UNC-Chapel Hill table.
+The tool-by-tool recipe and the click rules it needs (click the checkbox, not the label;
+the school menu opens upward and shrinks with the Institution selected) are in the
+[`nc-admissions-refresh`](../../nc-admissions-refresh/SKILL.md) skill's **Browser** section.
+
+The headful-CDP recipe below (§2.1) is the **fallback**: use it if the extension is
+unavailable, or a dropdown ignores its clicks after two tries. §2.2–§2.7 apply to both.
 
 ### 2.1 Launch headful Chrome with CDP
 
@@ -91,7 +120,10 @@ Filters are `.QuickFilterPanel`, identified by their `innerText`:
 [...document.querySelectorAll('.QuickFilterPanel')]
 ```
 
-Observed panels, in DOM order:
+Observed panels, in DOM order (unchanged on 2026-12-01). The **visual** layout moved
+since 2026-08-19: Recent High School Graduate now sits near the top of the left rail and
+the NC High School dropdown at the bottom, so its menu opens **upward**. Find panels by
+text, never by position.
 
 | # | Panel |
 |---|---|
@@ -127,7 +159,8 @@ panel.querySelector('.tabComboBoxButton')  // click this
 ### 2.5 Read the menu — it is NOT `.tabMenuItemName`
 
 The open menu is a `div` with class `tile tab-ctrl-formatted-text` holding **>500
-children** (1,108 entries for NC High School). Locate it structurally, not by class:
+children** (1,108 entries for NC High School with all institutions selected). Locate it
+structurally, not by class:
 
 ```js
 const menu = [...document.querySelectorAll('div')].filter(x => x.children.length > 500)[0];
@@ -136,6 +169,14 @@ const items = [...menu.children].map(c => (c.innerText||'').trim()).filter(Boole
 
 For the **Institution** menu the same trick works but the list is small (17 rows), so
 filter on `children.length >= 5 && < 200` and match on a known value like `Chapel Hill`.
+
+> **TRAP — the school list shrinks once an institution is selected** (seen 2026-12-01).
+> Tableau's relational filtering limits NC High School to the schools that applied to the
+> selected campus: **873 rows** with UNC-Chapel Hill, not 1,108. A sweep always selects
+> the institution first (§7), so the `> 500` test can miss the menu for a smaller campus.
+> Locate it instead as the `div` whose children hold a checkbox and the exact school
+> string, and if the school is not in the list at all, the pair has no applicants: record
+> it as not published, never as a failed selection.
 
 ### 2.6 Selection protocol — clear, then check ONE
 
@@ -252,10 +293,18 @@ This is Tableau's relational filtering, not a bug. Don't "fix" it.
 Institution filter narrows correctly): Fall 2016 = 44 applied, 26 admitted, 13 enrolled,
 **59.1%** admit rate. Fall 2025 = 63 applied, 20 admitted, **31.7%**.
 
-If a scraper reproduces those two tables, it is wired correctly.
+On the 2026-08-19 dashboard, a scraper that reproduced those two tables was wired
+correctly. **Fall 2016 is no longer on the dashboard** (§1b), so today compare the Fall
+2017-and-later columns only: Cannon School × UNC-Chapel Hill matched the record in all
+nine of them on 2026-12-01.
 
 **Statewide, all schools + all institutions** (sanity anchor): Fall 2025 = 367,775
-applied / 219,772 admitted / 40,200 enrolled, 59.8% admit rate.
+applied / 219,772 admitted / 40,200 enrolled, 59.8% admit rate (read 2026-08-19).
+
+**Statewide, Fall 2026** (read 2026-12-01): 369,671 applied / 219,018 admitted / 41,157
+enrolled, 59.2% admit rate, 18.8% yield. The same day Fall 2025 read 367,775 / 219,772 /
+**40,199** / 59.8%: enrolled moved by one since 2026-08-19, which is the evidence that
+earlier terms are revised (§1b).
 
 ---
 

@@ -2,7 +2,8 @@
 name: nc-admissions-data
 description: >
   Pull North Carolina university admissions outcomes for a given high school — Applied,
-  Admitted, Enrolled, Admit Rate and Yield Rate per institution, Fall 2016–2025 — then
+  Admitted, Enrolled, Admit Rate and Yield Rate per institution, for the ten most recent
+  fall terms (a rolling window) — then
   persist them into source-material with their provenance. The source today is the UNC
   system's public Tableau dashboard, covering all 16 UNC campuses; the skill is named for
   the state so any future non-UNC NC admissions source belongs here too.
@@ -30,8 +31,9 @@ description: >
 
 The NC university system publishes a Tableau dashboard giving, for **every NC high
 school × every UNC-system institution**, the number of students who Applied, were
-Admitted, and Enrolled — plus Admit Rate and Yield Rate — for **Fall 2016 through
-Fall 2025**.
+Admitted, and Enrolled — plus Admit Rate and Yield Rate — for **the ten most recent fall
+terms (a rolling window)**: Fall 2017 – Fall 2026 as of 2026-12-01. Each autumn a new term
+appears and the oldest drops off (METHOD §1b).
 
 This is a **third-party, government-published** admit rate per school. It is not the
 school's own marketing figure, which makes it unusually valuable for the College Support
@@ -72,8 +74,8 @@ Two parameters, and guessing either wastes the whole run:
 - **Which institutions?** **Default to the standing Top 6 below** — that question is
   settled, so do not re-ask it. Only confirm if the user wants something different (one
   campus, all 16, a custom set).
-- **Which terms?** All 10 (Fall 2016–2025), or the recent 3–5? A full sweep is
-  meaningfully slower.
+- **Which terms?** All ten the dashboard publishes (a rolling window), or the recent 3–5?
+  A full sweep is meaningfully slower.
 
 #### The standing Top 6 (default target set)
 
@@ -111,8 +113,10 @@ filter strings.
 
 ### 3. Run the scrape
 
-Follow §2 of the method: headful Chrome + CDP, real mouse events, clear-then-check-one
-selection, screenshot to read values.
+Follow §2 of the method: real mouse events, clear-then-check-one selection, screenshot to
+read values. The preferred transport is the user's own Chrome through the **Claude in
+Chrome extension** (user request, 2026-12-01; proven the same day, see METHOD §2.0 and the
+`nc-admissions-refresh` skill's Browser section). Headful Chrome + CDP is the fallback.
 
 **Two traps produce plausible-but-wrong tables that render without any error:**
 
@@ -168,6 +172,16 @@ the dashboard does not publish is **not found / not published** — never silent
   confirmed `null` only if the dashboard genuinely shows nothing; otherwise it is
   not-found, and the repo treats those differently.
 
+## Refreshing the card
+
+**Rolling the `ncAdmissions` card and its six Compare rows forward to a new fall term is
+not this skill's job.** Use [`nc-admissions-refresh`](../nc-admissions-refresh/SKILL.md):
+it sweeps every school that holds the card, merges the terms into the existing records and
+hands off to `/plan`. Every card figure is then derived by `scripts/nc_admissions.mjs`
+(`npm run nc:write`) and held to the records by `npm run check:ncsource`, so a card figure
+is never typed by hand. This skill stays the method reference and does each school's
+**first** pull.
+
 ## When NOT to use this
 
 - For a school outside North Carolina — the dashboard is NC high schools only.
@@ -185,3 +199,5 @@ the dashboard does not publish is **not found / not published** — never silent
   the method, and should settle the institution-list question at planning time.
 - **`ingest-source-material`** — runs after step 5 to fold the new file into the notes
   and manifest.
+- **`nc-admissions-refresh`** — the yearly refresh of the card, across every school, using
+  this skill's method.

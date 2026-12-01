@@ -7,7 +7,7 @@
 > materially changed gets recorded here **in the same PR that changes it** — see
 > [Maintaining this index](#maintaining) at the bottom.
 
-**17 active** · 0 retired · Last updated **2026-11-26**
+**18 active** · 0 retired · Last updated **2026-12-01**
 
 ---
 
@@ -23,6 +23,7 @@
 | 📥 | [`ingest-source-material`](#ingest-source-material) | Sync derived layers with raw research | ✅ Data only | — |
 | 📰 | [`add-school-news`](#add-school-news) | Wire a school's live news feed | ✅ Yes | Single |
 | 🎓 | [`nc-admissions-data`](#nc-admissions-data) | Government admit rates per school | ✅ Data only | — |
+| 🔄 | [`nc-admissions-refresh`](#nc-admissions-refresh) | Roll the Top 6 NC admit-rate card to the newest fall term | ❌ Never | — |
 | 🎙️ | [`admissions-episode`](#admissions-episode) | One school's admissions → podcast | ❌ Generates files | Single |
 | 🌍 | [`global-exposure`](#global-exposure) | Deep-research prompt → verified Global Exposure plan | ❌ Never | — |
 | 🧩 | [`learning-support`](#learning-support) | Deep-research prompt → go/no-go → Learning Support plan | ❌ Never | — |
@@ -46,8 +47,9 @@
                                                         single time
 ```
 
-Eight skills feed research **into** that road at any point:
-`nc-admissions-data` (admit rates), `global-exposure` (a school's Global Exposure area,
+Nine skills feed research **into** that road at any point:
+`nc-admissions-data` (admit rates), `nc-admissions-refresh` (the yearly roll of the admit-rate
+card to a new fall term, ending in a `/plan` handoff), `global-exposure` (a school's Global Exposure area,
 ending in a `/plan` handoff), `learning-support` (a school's Learning Support area, ending
 in a go/no-go and then a `/plan` handoff), `faith-life` (a faith-based school's Faith &
 Spiritual Life area, researched from the school's own site and ending the same way),
@@ -286,10 +288,11 @@ boilerplate · a photo caption can outrank the opening paragraph · a post may l
 
 **Pull government-published NC admissions outcomes for a school.**
 
-`.claude/skills/nc-admissions-data/SKILL.md` · added 2026-08-19
+`.claude/skills/nc-admissions-data/SKILL.md` · added 2026-08-19 · updated 2026-12-01
 Ships with `reference/METHOD.md` — **required reading, not an appendix.**
 
-Applied / Admitted / Enrolled / Admit Rate / Yield Rate per institution, **Fall 2016–2025**,
+Applied / Admitted / Enrolled / Admit Rate / Yield Rate per institution, for **the ten most
+recent fall terms (a rolling window)** — Fall 2017–2026 as of 2026-12-01,
 for every NC high school × every UNC-system campus. This is a *third-party,
 government-published* admit rate rather than the school's own marketing figure — which
 makes it unusually good evidence for the College Support area.
@@ -319,6 +322,48 @@ of **school × university**, never either one's admit rate.
 
 Lives in the app as `ncAdmissions`, the **second card of College Support**, after Where Graduates Go. Pooled five-year
 rate is `sum(admitted)/sum(applied)` — never the mean of five annual rates.
+
+> **🔄 Rolling the card to a new fall term is [`nc-admissions-refresh`](#nc-admissions-refresh)'s
+> job**, not this skill's. This one stays the method reference and does each school's
+> **first** pull. The preferred transport is now the Claude in Chrome extension (2026-12-01).
+
+---
+
+<a id="nc-admissions-refresh"></a>
+
+## 🔄 `nc-admissions-refresh`
+
+**Roll the Top 6 NC admit-rate card and its six Compare rows to the newest fall term.**
+
+`.claude/skills/nc-admissions-refresh/SKILL.md` · added 2026-12-01 · uses
+`nc-admissions-data/reference/METHOD.md` for the scrape
+
+| Step | What it does |
+|---|---|
+| **0** | Scope: **every school with the card unless one is named.** With no argument it never asks "which school?". A named school is resolved against `schools.json`; a school without a card or record is refused (first pulls are `nc-admissions-data`'s job). |
+| **1** | Is there a new term? Reads `latestTerm` from the cards and the `Fall yyyy` labels from the dashboard, plus the **About the Dashboard** tab's `Last Updated on` date (recorded in every record from the first run, compared on later runs). Nothing newer and no school named → "nothing new", stop; a newer update date alone → offer a re-verification. |
+| **2** | Browser: the user's own Chrome through the **Claude in Chrome extension**, tools loaded in one `ToolSearch` call, connection checked first, work in a new tab. CDP headful is the fallback. |
+| **3** | Smoke test: Cannon School × UNC-Chapel Hill must match the record. |
+| **4** | Sweep every school in scope × the Top 6, institution-outer, writing each institution's results as it completes. |
+| **5** | Merge into the records: new column, dropped terms kept with a note, revised cells overwritten and logged under `## Refresh log`, `Dashboard range` and `Dashboard last updated` rows updated. A campus with no new-term column becomes a publication-gap row, which `nc:write` handles by itself. |
+| **6** | Report with `npm run nc:report`: headline changes, lowest / runner-up / most-applied moves, subhead flips, revisions, new `—` cells, any "needs a wording decision". |
+| **7** | Hands a **two-phase** brief to `/plan` (`nc<T>`), with the full dependents list. |
+
+> **🔒 The one-term rule.** `check:ncrows` requires one shared `latestTerm`, so a single
+> school can never advance to a new term alone. Named school + newer term → it asks once:
+> run all schools (recommended) or re-verify the named school within the current term.
+
+> **⛔ No hand arithmetic.** Every card figure and templated sentence is derived from the
+> records by `scripts/nc_admissions.mjs`: `npm run nc:write` writes them in `/implement`,
+> and `npm run check:ncsource` (in the build) holds them to the records byte for byte. A
+> wording change goes into the script's template, which moves all 11 schools at once.
+
+> **⚠️ Click the checkbox, not the label.** Proven live 2026-12-01: the extension drives
+> the whole protocol, but a click on a menu row's text was ignored, the school menu opens
+> upward, and its length shrinks with the Institution selected (873 rows for UNC-Chapel Hill).
+
+**Deliberately cannot:** edit app code, run `nc:write`, add a school's first pull, change
+the Top 6, or deploy.
 
 ---
 
