@@ -1,7 +1,7 @@
 ---
 name: ncenrolled
 title: Show the state-published Enrolled count beside the NC public university admit data (card column, five-year line, Compare cell tip)
-status: english-done
+status: implemented
 phases: 2
 created: 2026-12-03
 branch: feat/ncenrolled
@@ -436,3 +436,17 @@ Translate exactly these six `src/locales/en.json` keys into the nine catalogs in
 `check:chrome` cannot see a stale translation of a changed key, so check `compare.ncAdmitTip`
 in each catalog by hand. No overlay (prose) work: the plan adds no research prose.
 
+
+### Phase 2 — 2026-12-03
+
+Built as planned, no deviation. The five new keys were inserted beside their English
+neighbours in all nine catalogs, and `compare.ncAdmitTip` was updated by hand in each
+(the old "admitted / applied." tail replaced with the enrolled clause and the dash
+sentence). Enrolled is rendered es *Matriculados*, fr *Inscrits*, it *Iscritti*,
+ht *Enskri*, bn *নথিভুক্ত*, te *చేరినవారు*, hi *नामांकित*, fa *ثبت‌نام‌شدگان*, ar *المسجلون*;
+the note names each locale's own 5-yr header. Interpolation tokens were asserted equal to
+English per key. Checks: `check:chrome` 0, `npm run build` 0, browser probe in `es`, `fa`,
+`hi` (card header, five-year line, note, row tip, 62 per-cell Enrolled lines each; `fa`
+percentages isolated, `hi` digits Western and equal to English).
+`audit:moneyrender` and `audit:daterender` (full sweep, render code changed) — clean in
+every locale.
