@@ -389,6 +389,7 @@ export const gastonDay: CollegeSupportProgram = {
         fiveYearRate: '100.0%',
         fiveYearApplied: '14',
         fiveYearAccepted: '14',
+        fiveYearEnrolled: '—',
       },
     ],
     methodNote:

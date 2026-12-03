@@ -163,7 +163,7 @@
     "cupTipKind": "What it is",
     "ncAdmitLabel": "Admit rate (Fall {{term}}) — {{university}}",
     "ncAdmitTipKind": "Fall {{term}} · latest year published",
-    "ncAdmitTip": "The share of each school’s own applicants that {{university}} admitted for Fall {{term}}, the most recent year on the UNC System’s published admissions dashboard. Beneath each rate: admitted / applied.",
+    "ncAdmitTip": "The share of each school’s own applicants that {{university}} admitted for Fall {{term}}, the most recent year on the UNC System’s published admissions dashboard. Beneath each rate: admitted / applied, then how many enrolled. A dash means the state’s dashboard lists none.",
     "ncAdmitCellKind": "Fall {{term}} admissions · {{university}}",
     "ncAdmitCellAdmitted": "Admitted: {{admitted}} — students from {{school}} whom {{university}} admitted for Fall {{term}}",
     "ncAdmitCellApplied": "Applied: {{applied}} — all students from {{school}} who applied there",
@@ -625,7 +625,7 @@
     "ncFiveYear": "5-yr avg",
     "ncFiveYearCounts": "{{applied}} applied · {{accepted}} in",
     "ncFiveYearCountsEnrolled": "{{applied}} applied · {{accepted}} in · {{enrolled}} enrolled",
-    "ncEnrolledNote": "Enrolled is how many of this school’s seniors started at that university in Fall {{term}}. One student can be accepted by several universities and enrolls at one. A dash means the state’s dashboard lists no students from this school as enrolled that fall."
+    "ncEnrolledNote": "Enrolled is how many students from this school started at that university in Fall {{term}}. One student can be accepted by several universities and enrolls at one. A dash means the state’s dashboard lists no students from this school as enrolled that fall."
   },
   "cards": {
     "admissions.guide": "Grade-by-Grade Application Guide — TK/K · 1–5 · 6–12",

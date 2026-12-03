@@ -146,8 +146,9 @@ export type NcUniversity = {
   enrolled?: string
   /**
    * Five-year pooled Enrolled: the sum of the published Enrolled cells over the
-   * same terms the pooled rate counts. A `—` cell adds nothing. Omitted when
-   * every cell in the window is `—`. Derived by `npm run nc:write`.
+   * same terms the pooled rate counts. A `—` cell adds nothing. `'—'` when
+   * every cell in the window is `—` (printed "· — enrolled", never 0). Derived
+   * by `npm run nc:write`.
    */
   fiveYearEnrolled?: string
 }

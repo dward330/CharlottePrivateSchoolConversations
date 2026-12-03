@@ -421,6 +421,7 @@ export const davidsonDay: CollegeSupportProgram = {
         fiveYearRate: '100.0%',
         fiveYearApplied: '19',
         fiveYearAccepted: '19',
+        fiveYearEnrolled: '—',
       },
       {
         key: 'unc-wilmington',
@@ -450,6 +451,7 @@ export const davidsonDay: CollegeSupportProgram = {
         fiveYearRate: '100.0%',
         fiveYearApplied: '6',
         fiveYearAccepted: '6',
+        fiveYearEnrolled: '—',
       },
     ],
     methodNote:

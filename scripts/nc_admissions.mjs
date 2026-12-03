@@ -42,7 +42,7 @@
  * carries `enrolled` (the latest term's Enrolled cell, `—` when the dashboard
  * leaves it blank, never `0`) and `fiveYearEnrolled` (the sum of the published
  * Enrolled cells over the same terms the pooled rate counts; a `—` adds nothing;
- * omitted when every cell in the window is `—`). On the dashboard a blank
+ * `—` when every cell in the window is `—`). On the dashboard a blank
  * Enrolled cell is no enrolled students: its own yield row reads 0.0% there
  * (Charlotte Catholic record, ## Method). No yield percent is derived: the
  * cells are too small. `enrolled` is written AFTER `ratePct`, never between
@@ -361,7 +361,9 @@ function derive(rec, schoolName, prefixes) {
         out.fiveYearRate = pct1(u.poolTenths)
         out.fiveYearApplied = fmt(u.poolApp)
         out.fiveYearAccepted = fmt(u.poolAcc)
-        if (u.enrCells > 0) out.fiveYearEnrolled = fmt(u.poolEnr)
+        // Every Enrolled cell in the window blank → '—', never '0' and never
+        // dropped (review, plan ncenrolled): the line keeps its three parts.
+        out.fiveYearEnrolled = u.enrCells > 0 ? fmt(u.poolEnr) : '—'
       }
       return out
     }),
