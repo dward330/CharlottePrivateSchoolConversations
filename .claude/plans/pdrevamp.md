@@ -1,11 +1,11 @@
 ---
 name: pdrevamp
 title: Providence Day website revamp — repoint every citation, fix the moved news board, refresh every card the new site changed
-status: english-done
+status: implemented
 phases: 2
 created: 2026-12-03
 branch: feat/pdrevamp
-prs: []
+prs: [551]
 ---
 
 # Providence Day website revamp — repoint every citation, fix the moved news board, refresh every card the new site changed
