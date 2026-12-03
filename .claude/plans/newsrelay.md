@@ -340,3 +340,28 @@ Single-phase — adds no user-facing text.
 
 - #1 (R1) minor: `wrangler.toml` and the SKILL free-tier trap still said the copy is only for a refused fetch → **fixed, not re-reviewed**.
 - #2 (R2) minor: notes did not say steps 8 and 9 run after merge → **fixed, not re-reviewed**.
+
+**Pass 3** (asked for by the developer after merge, on `66ea38a2..c8f97d39`: the pass-2 fixes and
+the status flip): 0 found. Nothing is left unreviewed or open.
+
+### Deploy and live checks 2026-12-03
+
+- **Worker deployed** on the user's go-ahead: version `ff7ad94f-c0e6-4d20-8a21-cfb9afcea9b0`,
+  bound to `NEWS_LAST_GOOD` (`13b1469e57e94e739c9b9757ae2d7e0d`), on
+  `news.charlotteschoolinsights.com`. Main was at 5d78277d.
+- **Relay, plain `curl`:** 9 of the 10 boards in `sources.ts` answered `200 HIT`. Davidson Day
+  answered `403` (no copy yet). A disallowed host still answers
+  `403 {"error":"Host not allowed: example.com"}`.
+- **KV write path, live:** the namespace was empty right after deploy (every answer was a
+  Cache API `HIT`). One uncached Carmel Christian article fetched through the relay answered
+  `200 MISS` with `X-News-Fetched-At`, and its key appeared with `expiration − fetchedAt` =
+  1,209,600 s (14 days).
+- **Browser, live site:** Providence Day and Davidson Day both rendered Latest News. Davidson
+  Day's challenge proved **intermittent**: that page load's fresh fetches passed, and KV then
+  held its board plus all 9 article pages. So Davidson Day now has a 14-day copy to fall
+  back on. The plan's second outcome (error until a first success) did not occur.
+- **Live `STALE` path: not observed** in this session. It needs a stored page's Cache API
+  copy to expire (6 h) and a refused fetch after it. The Node tests cover the logic
+  (cases b, b2, c, e).
+- **Memory (step 9):** `finalsite-cloudflare-challenge-blocks-relay` and
+  `news-relay-cache-capped-at-5-min` updated, with the MEMORY.md lines.
