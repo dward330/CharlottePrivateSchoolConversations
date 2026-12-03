@@ -1082,6 +1082,31 @@ never as a follow-up.**
 | 🔀 A skill is renamed | Rename the section, note the old name in its entry |
 | 🪦 A skill is retired | Move it to **Retired skills** with a reason — do not delete |
 | 📄 A supporting file is added | Note it under the skill's path line |
+| 🗂️ **Any of the above** | Also update the **Skills Guide artifact** (below), in the same PR and the same session |
+
+### The Skills Guide artifact (standing rule, user 2026-12-03)
+
+The user reads the skills through a Claude artifact, **Charlotte Schools Skills Guide**:
+<https://claude.ai/artifact/12e54aoCPJaaWMctRFnkEV>. It groups every skill by purpose (build
+workflow, site maintenance, adding coverage, podcast, what next, standing rules) with when to
+run it, what it produces and what it refuses. **Whenever a skill, command or workflow is
+created, renamed, materially changed or retired, the artifact is updated too**, as part of the
+same change, never as a follow-up. The rule has the same reason as this file: a guide that is
+only sometimes current gets trusted anyway.
+
+How to update it:
+
+1. Edit the page source, [`.claude/docs/skills-guide.html`](docs/skills-guide.html), which is
+   committed so any session can republish it. Keep the entry's shape: command, job line, then
+   *Run it when* / *It produces* / *It never*. Put a new skill in the group its purpose fits,
+   and keep the count in the lede and the footer and the footer's date current.
+2. Republish with the Artifact tool: `action: "publish"`, `file_path` set to that file, `url`
+   set to the artifact link above (a publish without `url` makes a second artifact, which is
+   wrong). Read the artifact first in a session that has not published it yet.
+3. Commit the source in the same PR as the skill change.
+
+The artifact is a reading guide; this file stays the register with the per-step tables and
+the traps. The two must agree on the skill list and the counter.
 
 ### The rule
 

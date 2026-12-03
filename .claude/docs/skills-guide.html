@@ -1,0 +1,304 @@
+<title>Charlotte Schools Skills Guide</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500;600&display=swap">
+<style>
+  /* Layout: a one-column reference, grouped by purpose, with a sticky group nav. Commands set in mono. */
+  :root {
+    --bg: #f7f8f7;
+    --surface: #ffffff;
+    --fg: #17201d;
+    --muted: #5d6a66;
+    --line: #d9dfdc;
+    --accent: #0f6e63;
+    --accent-soft: #e2f1ee;
+    --warn: #8a3b12;
+    --warn-soft: #fbeadf;
+    --code-bg: #eef2f0;
+    --font-body: "IBM Plex Sans", "Segoe UI", system-ui, sans-serif;
+    --font-mono: "IBM Plex Mono", ui-monospace, "SFMono-Regular", Menlo, monospace;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root:not([data-theme="light"]) {
+      --bg: #121716; --surface: #1a2220; --fg: #e8ecea; --muted: #9aa8a3; --line: #2d3835;
+      --accent: #5fc4b5; --accent-soft: #15302c; --warn: #f0a070; --warn-soft: #3a2415; --code-bg: #222c29;
+      color-scheme: dark;
+    }
+  }
+  :root[data-theme="dark"] {
+    --bg: #121716; --surface: #1a2220; --fg: #e8ecea; --muted: #9aa8a3; --line: #2d3835;
+    --accent: #5fc4b5; --accent-soft: #15302c; --warn: #f0a070; --warn-soft: #3a2415; --code-bg: #222c29;
+    color-scheme: dark;
+  }
+  body { background: var(--bg); color: var(--fg); font-family: var(--font-body); line-height: 1.5; font-size: 15px; }
+  .wrap { max-width: 880px; margin: 0 auto; padding-block: 2rem 4rem;
+    padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px)); }
+  h1, h2, h3 { text-wrap: balance; margin: 0; line-height: 1.2; }
+  h1 { font-size: 2rem; font-weight: 700; letter-spacing: -0.01em; }
+  h2 { font-size: 1.3rem; font-weight: 600; padding-top: 2.5rem; margin-bottom: 0.35rem; }
+  h3 { font-size: 1.02rem; font-weight: 600; }
+  p { margin: 0; max-width: 68ch; }
+  .lede { color: var(--muted); margin-top: 0.6rem; font-size: 1.02rem; }
+  .eyebrow { font-size: 0.72rem; letter-spacing: 0.08em; text-transform: uppercase; color: var(--muted); font-weight: 600; }
+  code { font-family: var(--font-mono); font-size: 0.86em; background: var(--code-bg); padding: 0.1em 0.4em; border-radius: 4px; }
+  .nav { position: sticky; top: env(safe-area-inset-top, 0px); z-index: 5; background: var(--bg); border-bottom: 1px solid var(--line);
+    margin-top: 1.5rem; padding-block: 0.6rem; display: flex; flex-wrap: wrap; gap: 0.4rem 1rem; }
+  .nav a { color: var(--accent); text-decoration: none; font-weight: 500; font-size: 0.9rem; }
+  .nav a:hover, .nav a:focus-visible { text-decoration: underline; outline: none; }
+  .road { margin-top: 1.75rem; display: grid; grid-template-columns: repeat(auto-fit, minmax(120px, 1fr)); gap: 0.5rem; }
+  .road div { background: var(--surface); border: 1px solid var(--line); border-radius: 6px; padding: 0.6rem 0.7rem; min-width: 0; }
+  .road .step { font-family: var(--font-mono); font-size: 0.82rem; font-weight: 600; color: var(--accent); }
+  .road .what { font-size: 0.82rem; color: var(--muted); margin-top: 0.15rem; }
+  .road .stop { border-color: var(--warn); }
+  .road .stop .step { color: var(--warn); }
+  .intro { color: var(--muted); margin-bottom: 1rem; }
+  .list { display: grid; gap: 0.75rem; margin-top: 1rem; }
+  .skill { background: var(--surface); border: 1px solid var(--line); border-radius: 8px; padding: 1rem 1.1rem; min-width: 0; }
+  .skill .head { display: flex; flex-wrap: wrap; align-items: baseline; gap: 0.5rem 0.8rem; }
+  .cmd { font-family: var(--font-mono); font-weight: 600; font-size: 0.98rem; color: var(--accent); }
+  .skill .job { margin-top: 0.4rem; }
+  .skill dl { display: grid; grid-template-columns: 7.5rem 1fr; gap: 0.3rem 0.8rem; margin: 0.7rem 0 0; font-size: 0.92rem; }
+  .skill dt { color: var(--muted); font-weight: 500; }
+  .skill dd { margin: 0; min-width: 0; max-width: 68ch; }
+  .tag { font-size: 0.7rem; letter-spacing: 0.06em; text-transform: uppercase; font-weight: 600; padding: 0.15em 0.5em; border-radius: 999px; background: var(--accent-soft); color: var(--accent); }
+  .tag.chrome { background: var(--warn-soft); color: var(--warn); }
+  .rules { margin-top: 1rem; display: grid; gap: 0.5rem; }
+  .rules li { background: var(--surface); border-left: 3px solid var(--warn); padding: 0.55rem 0.8rem; list-style: none; max-width: 68ch; }
+  ul.rules { padding: 0; }
+  .foot { margin-top: 3rem; color: var(--muted); font-size: 0.88rem; border-top: 1px solid var(--line); padding-top: 1rem; }
+  @media (max-width: 520px) { .skill dl { grid-template-columns: 1fr; gap: 0.1rem; } .skill dt { margin-top: 0.4rem; } }
+  @media (prefers-reduced-motion: no-preference) { html { scroll-behavior: smooth; } }
+</style>
+
+<div class="wrap">
+  <p class="eyebrow">Charlotte Private School Conversations</p>
+  <h1>Skills guide</h1>
+  <p class="lede">The nineteen custom skills in the repo, grouped by what each is for: building a change, keeping the shipped site true, adding coverage, making the podcast, and deciding what comes next. Each entry says when to run it, what it produces, and what it will not do.</p>
+
+  <nav class="nav" aria-label="Groups">
+    <a href="#build">Build workflow</a>
+    <a href="#maintain">Site maintenance</a>
+    <a href="#coverage">Adding coverage</a>
+    <a href="#podcast">Podcast</a>
+    <a href="#ideas">What next</a>
+    <a href="#rules">Standing rules</a>
+  </nav>
+
+  <div class="road" aria-label="How a change travels">
+    <div><div class="step">research skill</div><div class="what">finds and records the facts</div></div>
+    <div><div class="step">/plan</div><div class="what">writes the spec</div></div>
+    <div><div class="step">/implement</div><div class="what">builds English, reviews, stops</div></div>
+    <div><div class="step">you review</div><div class="what">English wording</div></div>
+    <div><div class="step">/implement Phase 2</div><div class="what">nine locales, PR, merge</div></div>
+    <div class="stop"><div class="step">npm run deploy</div><div class="what">only when you say so, each time</div></div>
+  </div>
+
+  <h2 id="build">Build workflow</h2>
+  <p class="intro">Every non-trivial change travels this road. The two skills are deliberately split across two windows, so anything not written into the plan is lost on purpose.</p>
+  <div class="list">
+    <div class="skill">
+      <div class="head"><span class="cmd">/plan &lt;name&gt;</span><span class="tag">writes no code</span></div>
+      <p class="job">Researches a change and writes <code>.claude/plans/&lt;name&gt;.md</code>, then registers it in the plan index as Not implemented.</p>
+      <dl>
+        <dt>Run it when</dt><dd>A feature, fix or data refresh is bigger than a one-line edit, or a research skill hands off to it.</dd>
+        <dt>It produces</dt><dd>The plan document and the index row, with the exact <code>/implement &lt;name&gt;</code> command to paste into a new window. Any school data it fetched is saved to source-material, uningested.</dd>
+        <dt>It never</dt><dd>Edits app code. It also surfaces any UX approval the plan needs before implementation, not during it.</dd>
+      </dl>
+    </div>
+    <div class="skill">
+      <div class="head"><span class="cmd">/implement &lt;name&gt;</span><span class="tag">writes code</span></div>
+      <p class="job">Executes a plan on a branch: builds the English version, runs the plan's checks, spawns an adversarial reviewer, asks you which findings to fix, then stops for your review of the wording.</p>
+      <dl>
+        <dt>Run it when</dt><dd>A plan is Not implemented, or is English shipped and you have approved the English. Given no name, it lists the open plans.</dd>
+        <dt>It produces</dt><dd>Phase 1: English on the branch. Phase 2, in a fresh window: the nine other locales, the PR, the squash merge, and the index row flipped to Implemented.</dd>
+        <dt>It never</dt><dd>Deploys, translates before you approve the English, or runs a third review pass on its own.</dd>
+      </dl>
+    </div>
+  </div>
+
+  <h2 id="maintain">Site maintenance</h2>
+  <p class="intro">Keeping what has already shipped true. The schools' sites move, the seasons roll, and the app's own cards drift apart. These are the passes that catch it.</p>
+  <div class="list">
+    <div class="skill">
+      <div class="head"><span class="cmd">/site-recheck &lt;school&gt;</span><span class="tag chrome">needs Chrome</span><span class="tag">writes no code</span></div>
+      <p class="job">Re-checks one school's own website against everything the app cites and says about it: every URL opened and classed live, redirected, moved, reduced or gone; the old-to-new URL map after a redesign; the news board and relay; every card against its page; which cards lack a working Show sources button; which Compare rows move.</p>
+      <dl>
+        <dt>Run it when</dt><dd>Source links look broken, a Latest News section shows its error state, or you suspect a redesign. <code>/site-recheck --links-only</code> sweeps every school's citations and names the ones due a full pass; run it quarterly.</dd>
+        <dt>It produces</dt><dd>Dated records in source-material, a per-fact decision from you on anything the school no longer publishes (keep year-tagged, or remove), and a two-phase <code>/plan</code> brief.</dd>
+        <dt>It never</dt><dd>Edits app code, repoints a URL itself, touches the news relay Worker, or picks between a school's own disagreeing pages.</dd>
+      </dl>
+    </div>
+    <div class="skill">
+      <div class="head"><span class="cmd">/consistency-self-scan [school]</span><span class="tag">writes no code</span></div>
+      <p class="job">Scans every school page for places where the app contradicts itself: a headline that disagrees with its list, one fact stated two ways in two cards, a Compare cell that disagrees with the school page. Diagnoses each against the live source.</p>
+      <dl>
+        <dt>Run it when</dt><dd>After a batch of refreshes or ingests, after a consistency plan ships, or before a big publish. A repeat run first checks the last round's findings for regressions.</dd>
+        <dt>It produces</dt><dd>A diagnosed worklist under <code>.claude/plans/&lt;name&gt;-data/</code> and a <code>/plan</code> handoff. Each round ends with a review and a rescan; rounds repeat until a rescan is clean or you hold off.</dd>
+        <dt>It never</dt><dd>Edits app code, or reports wording or translation preferences. This is the app against itself; <code>/site-recheck</code> is the app against the school's site.</dd>
+      </dl>
+    </div>
+    <div class="skill">
+      <div class="head"><span class="cmd">ingest-source-material</span><span class="tag">data only</span></div>
+      <p class="job">Rebuilds the derived layers after anything changes under source-material: the consolidated notes, the app manifest, the per-school content chunks, then the hand-maintained layers the pipeline cannot touch (metric rules, Compare values, structured reports).</p>
+      <dl>
+        <dt>Run it when</dt><dd>You dropped or edited research files, or added a school or topic folder. <code>/implement</code> runs it for you when a plan fetched data.</dd>
+        <dt>It produces</dt><dd>Regenerated notes, manifest, content and the data-schema catalog, plus a check report of unmatched subtopics and coverage gaps.</dd>
+        <dt>It never</dt><dd>Changes the UX. A new card, section, tile or Compare row needs your approval first, and an unmatched subtopic that would become a card is raised as a blocker, never landed quietly.</dd>
+      </dl>
+    </div>
+    <div class="skill">
+      <div class="head"><span class="cmd">/add-school-news &lt;school&gt;</span><span class="tag">writes code</span><span class="tag chrome">needs a Cloudflare token</span></div>
+      <p class="job">Adds a school's live Latest News section, or repairs one that broke: inspects the site's real HTML, writes a parser for its CMS, and registers the school in the app and in the relay Worker's host allow-list.</p>
+      <dl>
+        <dt>Run it when</dt><dd>A school has no news section, or its section is empty or in its error state after the school redesigned its site. <code>/site-recheck</code> tells you whether the fix is the URL alone or this skill's parser work.</dd>
+        <dt>It produces</dt><dd>A parser, a source entry, the news-board structure record, and a Worker redeploy that needs a one-off Cloudflare token from you.</dd>
+        <dt>It never</dt><dd>Infers which school or which board URL (both are asked), or translates headlines. The news section stays in the source language in every locale, by design.</dd>
+      </dl>
+    </div>
+    <div class="skill">
+      <div class="head"><span class="cmd">/nc-admissions-refresh [school]</span><span class="tag chrome">needs Chrome</span><span class="tag">writes no code</span></div>
+      <p class="job">Rolls the College Support card "Admission Rates at the Top NC Public Universities" and its six Compare rows forward to the newest fall term on the UNC System dashboard, or re-verifies the current term.</p>
+      <dl>
+        <dt>Run it when</dt><dd>Each autumn, or when you ask "is Fall &lt;year&gt; out". It refreshes every school with the card unless you name one.</dd>
+        <dt>It produces</dt><dd>Every term merged into the source-material records, an old-to-new report, and a two-phase <code>/plan</code> brief. The card figures are then derived by script, never typed.</dd>
+        <dt>It never</dt><dd>Edits app code. A new fall term is this skill's job, never a hand edit.</dd>
+      </dl>
+    </div>
+    <div class="skill">
+      <div class="head"><span class="cmd">/athlete-commits &lt;school&gt;</span><span class="tag chrome">needs Chrome</span><span class="tag">writes no code</span></div>
+      <p class="job">Refreshes one school's College Pipeline card and its four Compare commit rows by reading every varsity roster for the last four seasons and following each senior to a college roster, through the recruiting trackers and databases.</p>
+      <dl>
+        <dt>Run it when</dt><dd>A pipeline card may be stale, especially after the signing waves in mid-November, early February and late April.</dd>
+        <dt>It produces</dt><dd>New, changed and ruled-out athletes with the funnel and Compare deltas, the verified roster record, and a <code>/plan</code> handoff.</dd>
+        <dt>It never</dt><dd>Counts a verbal commitment in the window rows, rolls the three-class window for one school alone, or names a student without a documented commitment.</dd>
+      </dl>
+    </div>
+  </div>
+
+  <h2 id="coverage">Adding coverage</h2>
+  <p class="intro">A new school, or a new research area for a school already in the app. Each one ends in a go/no-go and a <code>/plan</code> handoff; none edits app code.</p>
+  <div class="list">
+    <div class="skill">
+      <div class="head"><span class="cmd">/add-school</span><span class="tag">writes no code</span></div>
+      <p class="job">Answers whether a school can be covered at all: a scoped web sweep against the live data schema, reporting what share of each research area, structured card and Compare row could be filled, measured against the thinnest school already shipped.</p>
+      <dl>
+        <dt>Run it when</dt><dd>You are considering a school. It asks the school, the city and the grade span; a K–8 school is judged on areas alone.</dd>
+        <dt>It produces</dt><dd>A coverage table, a per-area walk (dig deeper, include as-is, or omit), the Welcome Video choice, then a <code>/plan</code> handoff.</dd>
+        <dt>It never</dt><dd>Writes source-material (its sweep is sized for estimates, not the record) or edits app code.</dd>
+      </dl>
+    </div>
+    <div class="skill">
+      <div class="head"><span class="cmd">/global-exposure &lt;school&gt;</span><span class="tag">writes no code</span></div>
+      <p class="job">Builds a school's Global Exposure area from Claude deep research, in two modes: first it hands you the deep-research prompt; then, given the PDF, it transcribes it, verifies every claim against the school's own live pages, and maps the findings onto the card registry.</p>
+      <dl>
+        <dt>Run it when</dt><dd>A school in the app has no Global Exposure area, or you have the research PDF in hand.</dd>
+        <dt>It produces</dt><dd>Source-material records, a Source URLs citation record, your include-or-omit calls per card, and a <code>/plan</code> handoff.</dd>
+        <dt>It never</dt><dd>Carries trip prices or exact travel dates, names a student, or uses a third-party page as evidence of a school fact.</dd>
+      </dl>
+    </div>
+    <div class="skill">
+      <div class="head"><span class="cmd">/learning-support &lt;school&gt;</span><span class="tag">writes no code</span></div>
+      <p class="job">Builds a school's Learning Support &amp; Student Services area in four steps: the deep-research prompt, then the PDF verified against the school's own pages and scored go/no-go, then <code>/plan</code>, then the usual <code>/implement</code>.</p>
+      <dl>
+        <dt>Run it when</dt><dd>A school in the app has no Learning Support area, or you have its research PDF.</dd>
+        <dt>It produces</dt><dd>Transcribed and verified records, a go/no-go against the thinnest shipped school, and a <code>/plan</code> handoff. Charlotte Country Day is the depth reference.</dd>
+        <dt>It never</dt><dd>Uses a non-official page as evidence of a service, compares schools, or carries state-funding content. An unpublished service is a Not stated chip, never a blank.</dd>
+      </dl>
+    </div>
+    <div class="skill">
+      <div class="head"><span class="cmd">/faith-life &lt;school&gt;</span><span class="tag">writes no code</span></div>
+      <p class="job">Builds a faith-based school's Faith &amp; Spiritual Life area from the school's own website: two research passes, re-verification of what the eleven cards would print, a go/no-go, and a check against what the first build's reviews caught.</p>
+      <dl>
+        <dt>Run it when</dt><dd>A faith-based school in the app lacks the area. It refuses a school that is not faith-based.</dd>
+        <dt>It produces</dt><dd>Source-material records and a <code>/plan</code> handoff. Material that fits none of the eleven cards is offered as a new card, which needs your approval and a Claude Design file first.</dd>
+        <dt>It never</dt><dd>Uses a church site or a third-party page, names a student, or records a school's statement on human sexuality.</dd>
+      </dl>
+    </div>
+    <div class="skill">
+      <div class="head"><span class="cmd">/wells-fargo-cup &lt;school&gt;</span><span class="tag">writes no code</span></div>
+      <p class="job">Adds the next school to the Sports area's Wells Fargo Cup card: re-verifies that school's rows in the shared ledger against the association's own published tables and builds its "where the points come from" list.</p>
+      <dl>
+        <dt>Run it when</dt><dd>A school in the app has no Cup card. Every roster school had one as of November 2026, so this now serves a newly added school.</dd>
+        <dt>It produces</dt><dd>A go/no-go with the computed headline, tiles and table rows, the verified record, and a <code>/plan</code> handoff.</dd>
+        <dt>It never</dt><dd>Types a computed figure, or trusts an AI report over the association's tables.</dd>
+      </dl>
+    </div>
+    <div class="skill">
+      <div class="head"><span class="cmd">nc-admissions-data</span><span class="tag">data only</span></div>
+      <p class="job">Pulls a school's UNC-system admissions outcomes (applied, admitted, enrolled per campus, ten fall terms) from the state's Tableau dashboard, defaulting to the standing Top 6 NC public universities.</p>
+      <dl>
+        <dt>Run it when</dt><dd>A task needs government-published admit rates for a school, or before concluding a school's college outcomes are not published.</dd>
+        <dt>It produces</dt><dd>Source-material records with provenance. The dashboard blocks every simple export, so the skill carries the one method that works.</dd>
+        <dt>It never</dt><dd>Substitutes for a matriculation list; it covers UNC campuses only.</dd>
+      </dl>
+    </div>
+  </div>
+
+  <h2 id="podcast">Podcast</h2>
+  <p class="intro">Episodes of <em>Charlotte Private School Conversations</em>, built for NotebookLM. Each one re-checks the app's data against the school's live site first, then hands back the source PDF, the talk-show prompt and the upload steps. Coaches may be named; students never are.</p>
+  <div class="list">
+    <div class="skill">
+      <div class="head"><span class="cmd">/admissions-episode &lt;school&gt;</span><span class="tag">generates files</span></div>
+      <p class="job">An episode on how to apply to one school, built from the live values on its admissions pages.</p>
+      <dl>
+        <dt>Run it when</dt><dd>You want an admissions episode. Run it fresh each time; the freshness check is the point.</dd>
+        <dt>It never</dt><dd>Edits app code or research data.</dd>
+      </dl>
+    </div>
+    <div class="skill">
+      <div class="head"><span class="cmd">/learning-support-episode &lt;school&gt;</span><span class="tag">generates files</span></div>
+      <p class="job">An episode on one school's Learning Support area, with every fee, name, email and phone number rewritten out of the source for audio.</p>
+      <dl>
+        <dt>Run it when</dt><dd>The school's Learning Support area has shipped. It also judges a transcript you bring back and writes the next prompt version.</dd>
+        <dt>It never</dt><dd>Edits app code or research data.</dd>
+      </dl>
+    </div>
+    <div class="skill">
+      <div class="head"><span class="cmd">/cup-episode &lt;division&gt;</span><span class="tag">generates files</span></div>
+      <p class="job">An episode on one Wells Fargo Cup division (NCISAA 4A, 3A, 2A or NCHSAA 6A), with hosts covering it like a championship race. Re-checks the ledger against the association's standings and stops on any mismatch.</p>
+      <dl>
+        <dt>Run it when</dt><dd>You want a Cup episode, or you bring back a Cup transcript to check.</dd>
+        <dt>It never</dt><dd>Edits the ledger, a card or app code.</dd>
+      </dl>
+    </div>
+    <div class="skill">
+      <div class="head"><span class="cmd">/episode-ideas</span><span class="tag">suggests only</span></div>
+      <p class="job">Ranks new episode ideas from what the app holds, what parents ask on Reddit, local forums and the press, and the calendar, checked against the live feed so nothing is suggested twice.</p>
+      <dl>
+        <dt>Run it when</dt><dd>You are deciding what to record next. Its list is a running one; an idea drops off when its episode is published.</dd>
+        <dt>It never</dt><dd>Builds an episode or adds a row to the episode table. A forum post is a demand signal, never a fact.</dd>
+      </dl>
+    </div>
+  </div>
+
+  <h2 id="ideas">What next</h2>
+  <p class="intro">Suggestion-only skills. They rank options with evidence and leave the choice, the design and the plan to you.</p>
+  <div class="list">
+    <div class="skill">
+      <div class="head"><span class="cmd">/research-area-ideas</span><span class="tag">suggests only</span></div>
+      <p class="job">Ranks new research areas the school pages could add, from what the schools publish on their own sites and what parents ask about. An area needs at least two schools that publish enough to fill it.</p>
+      <dl>
+        <dt>Run it when</dt><dd>You are deciding what the school pages should cover next.</dd>
+        <dt>It produces</dt><dd>A ranked list with the evidence URLs per school. A chosen area still goes through the UX-design gate and Claude Design.</dd>
+        <dt>It never</dt><dd>Adds an area, writes source-material or starts a plan.</dd>
+      </dl>
+    </div>
+    <div class="skill">
+      <div class="head"><span class="cmd">/episode-ideas</span><span class="tag">suggests only</span></div>
+      <p class="job">Listed under Podcast above; the same skill answers "what haven't we covered on the show".</p>
+    </div>
+  </div>
+
+  <h2 id="rules">Standing rules every skill obeys</h2>
+  <p class="intro">These live in <code>CLAUDE.md</code> and bind every skill, subagent and workflow. They are listed here because each one was set after something went wrong.</p>
+  <ul class="rules">
+    <li><strong>Publishing is yours alone.</strong> <code>npm run deploy</code> runs only when you ask for it in that moment. Merging a PR is pre-authorized; deploying never is, and one authorization does not carry to the next change.</li>
+    <li><strong>Everything lands through a branch and a PR.</strong> No direct commits to main, no <code>git add -A</code>, explicit paths only.</li>
+    <li><strong>No student is named unless an athlete, and only for athletics.</strong> Research files, chunks, plans, commits and PRs included. The live Latest News section is the one exception, and a name never moves from it into a file.</li>
+    <li><strong>Ingestion enriches data and never changes the UX.</strong> A new card, tile, section or Compare row needs your approval, is designed in the Claude Design project first, built to that design, then re-captured from the built app.</li>
+    <li><strong>English first, then nine locales.</strong> Any plan touching user-facing text stops after the English for your review before translating.</li>
+    <li><strong>Only a school's own official pages are evidence</strong> of what it publishes. Figures are copied char-for-char, percentages are whole numbers, and a citation carries its URL.</li>
+    <li><strong>The site is rated E.</strong> A school's statement on human sexuality is never carried, anywhere.</li>
+  </ul>
+
+  <p class="foot">The repo's own register is <code>.claude/SKILLS.md</code>, updated in the same PR as any skill change; it carries the per-step tables and the traps behind each rule. This page is a reading guide to it, current as of December 3, 2026, with nineteen skills registered. Its source is <code>.claude/docs/skills-guide.html</code>, and a standing rule republishes it with every skill change.</p>
+</div>

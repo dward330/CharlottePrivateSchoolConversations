@@ -17,7 +17,12 @@ _Placeholder description — more detail to be added as the project develops._
   same PR as the change it describes.** Creating, renaming, materially changing or retiring a
   skill or command means editing this file in that same PR — a register that is only
   sometimes current is worse than none, because it gets trusted. Retired skills move to its
-  Retired section rather than being deleted.
+  Retired section rather than being deleted. **The same change also updates the Skills Guide
+  artifact** (user, 2026-12-03, standing rule): the user reads the skills through
+  <https://claude.ai/artifact/12e54aoCPJaaWMctRFnkEV>, whose source is committed at
+  [`.claude/docs/skills-guide.html`](.claude/docs/skills-guide.html). Edit that file, republish
+  it to that URL with the Artifact tool, and commit it in the same PR. The procedure is in
+  `SKILLS.md` under *Maintaining this index*.
 - `.claude/plans/` — implementation plans (one `.md` per feature) plus `INDEX.md`
 - `source-material/` — raw reference files. Bulky/original files (PDFs, spreadsheets) are
   read locally and stay **gitignored**; text-based data files (`.md`) ARE committed (see
