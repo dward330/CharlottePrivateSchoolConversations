@@ -537,8 +537,9 @@ runs until they confirm the English version is what they want.
 ### Phase 2 — Every other locale
 
 Two layers. **Chrome:** the one new key `sections.whereClassEnrolled` in every other
-`src/locales/<lang>.json` listed in `TRANSLATED` (`src/lib/i18n.ts`); `npm run check:chrome`
-must then report nothing awaiting translation. **Research prose:** the overlay layer, per
+`src/locales/<lang>.json` listed in `TRANSLATED` (`src/lib/i18n.ts`). `check:chrome` cannot see a
+new chrome key (see Implementation notes), so check it directly: every catalog must carry a
+non-empty `sections.whereClassEnrolled` that keeps the `{{classLabel}}` placeholder. **Research prose:** the overlay layer, per
 `PROSE_TRANSLATED`, for the topics touched — `admissions`, `financial-aid-report` (the
 `financialAidReports.ts` topic name in `scripts/i18n_topics.mjs`), `college-support`,
 `after-school`, `the-arts`, `student-clubs`, `course-offerings`, `international-travel`, and
@@ -617,7 +618,7 @@ method: `ncrefresh` and `pdprofile` *Implementation notes*.
 - [ ] Splice dry runs: 0 unexpected drops per locale and topic.
 - [ ] `npm run check:runtime` — every stamp resolves; `npm run check:live` — 0 stale.
 - [ ] `npm run check:dates`, `npm run check:digits` (scoped to the branch), `check:sepdrift -- --lang <code>` for all nine, `check:moneytext`.
-- [ ] `npm run check:chrome` — nothing awaiting translation.
+- [ ] `sections.whereClassEnrolled` present, non-empty and keeping `{{classLabel}}` in all ten `src/locales/*.json` (checked directly; `check:chrome` cannot see it).
 - [ ] Browser pass in `es`, `fa`, `hi` on the edited cards (the enrolled block's heading and region names included) and the Compare cells; `audit:daterender` / `audit:moneyrender` on scope.
 
 ## Risks
@@ -701,8 +702,10 @@ Deviations from the steps, each deliberate:
 - **Pipeline-card move notes removed, all schools (user, 2026-12-03).** The College Pipeline
   card's roster note no longer reports athletes who changed colleges after committing, or a
   school list that names a different college from the one shown. Removed from Providence Day,
-  Cannon, Charlotte Catholic and Covenant Day (the four that carried such sentences), with the
-  four source rows that existed only to back them (three Providence Day, one Covenant Day).
+  Cannon, Charlotte Catholic and Covenant Day roster notes, with the four source rows that
+  existed only to back them (three Providence Day, one Covenant Day); review pass 2 found two
+  more places, Cannon's funnel note and Carmel Christian's funnel and ranked-recruits text,
+  which now name only the college each athlete committed to out of high school.
   Each roster still shows the college the athlete went to out of high school. Other cards
   (Covenant Day's spotlight "Louisville → Virginia" path) were left as they are.
 - **Club headline 16 → 17.** Review fix #6 put LEGO League on the STEM row, so the Academic &

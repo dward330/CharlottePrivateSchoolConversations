@@ -273,8 +273,8 @@ University 4 · Emory University 4 · TCU 4.
  2 · Belmont Abbey College 1 · Elon University 1 · North Carolina A&T State University 1 ·
  Queens University of Charlotte 1 · University of North Carolina (Asheville) 1 · University
  of North Carolina School of the Arts 1.
-- *Southeast:* Clemson University (SC) 11 · College of Charleston (SC) 5 · Virginia Tech (VA)
- 5 · Auburn University (AL) 4 · Emory University (GA) 4 · Tulane University (LA) 3 ·
+- *Southeast:* Clemson University (SC) 11 · College of Charleston (SC) 5 · Auburn University (AL)
+ 4 · Emory University (GA) 4 · Virginia Tech (VA) 5 · Tulane University (LA) 3 ·
  University of Alabama (AL) 3 · University of Kentucky (KY) 3 · University of South Carolina
  (SC) 3 · University of Tennessee (TN) 3 · Spelman College (GA) 2 · University of Georgia
  (GA) 2 · Furman University (SC) 1 · Hampden-Sydney College (VA) 1 · Hampton University (VA)

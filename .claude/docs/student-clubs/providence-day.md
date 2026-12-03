@@ -649,6 +649,17 @@ Compiled June 24, 2026. Sources cited inline and listed at end of each document.
  2025–26 list does not name. They join the club catalog with this page as their source, and
  the Compare club count moves 77 → 79 (40 interest + 17 competitive + 9 affinity + 6
  recreational + 4 election-based + 3 media).
+- **Source links added to the club rows (plan pdrevamp, 2026-12-03).** Both school news posts
+ below were opened in a browser on 2026-12-03 at the rebuilt site's post prefix and returned
+ the named post: the DECA row links
+ <https://www.providenceday.org/pd-communications/news-media/post/~board/news-media/post/providence-day-deca-club-shines-at-state-competition-and-heads-to-nationals>
+ ("Providence Day DECA Club Shines at State Competition and Heads to Nationals"), and the
+ Health & esports row links
+ <https://www.providenceday.org/pd-communications/news-media/post/~board/news-media/post/pds-hosa-club-holds-inaugural-medical-panel-for-aspiring-healthcare-professionals>
+ ("PD's HOSA Club Holds Inaugural Medical Panel for Aspiring Healthcare Professionals"). The
+ STEM, Business and DECA rows and the Club Catalog also link the Upper School IDEAS page above,
+ and the catalog links `/academics/lower-school` and `/academics/middle-school`. The official
+ 2025–26 Upper School Club List has no recorded URL, so it stays a text citation.
 
 
 ---
@@ -962,6 +973,8 @@ Providence Day rebuilt its website in late 2026. Every URL below was probed in a
 - https://www.providenceday.org/middle-school`
 - https://www.providenceday.org/pd-communications/news-media/post/~board/news-media/post/eleven-upper-school-students-inducted-into-tri-m-music-honor-society>
 - https://www.providenceday.org/pd-communications/news-media/post/~board/news-media/post/pd-celebrates-34-new-members-of-the-cum-laude-society>
+- https://www.providenceday.org/pd-communications/news-media/post/~board/news-media/post/pds-hosa-club-holds-inaugural-medical-panel-for-aspiring-healthcare-professionals>
+- https://www.providenceday.org/pd-communications/news-media/post/~board/news-media/post/providence-day-deca-club-shines-at-state-competition-and-heads-to-nationals>
 - https://www.providenceday.org/pd-communications/news-media/post/~board/news-media/post/students-earn-national-honor-while-serving-their-community>
 - https://www.providenceday.org/pd-communications/news-media/post/~board/news-media/post/upper-school-gsa-supports-time-out-youth>
 - https://www.providenceday.org/the-pd-difference/electives-and-exploration>

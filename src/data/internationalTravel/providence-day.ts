@@ -628,7 +628,7 @@ export const providenceDay: InternationalTravelProgram = {
       },
       {
         title: 'GSD & Global Education',
-        note: 'Upper School · Global Education calendar, December 2026',
+        note: 'Global Education calendar, December 2026',
         events: [
           {
             when: 'December 1, 2026 · 10:25–10:45 AM',

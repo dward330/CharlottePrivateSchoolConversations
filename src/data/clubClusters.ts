@@ -103,7 +103,7 @@ const PROVIDENCE_DAY: ClubClusters = {
       note: 'A standout strand for a school this size — four business and economics competition chapters on the official list.',
       source: "Upper School Club List '25–26",
       sourceLinks: [
-        { label: 'providenceday.org — Upper School IDEAS (DECA, finance clubs)', url: 'https://www.providenceday.org/the-pd-difference/innovation-technology/upper-school-ideas' },
+        { label: 'providenceday.org — Upper School IDEAS (DECA)', url: 'https://www.providenceday.org/the-pd-difference/innovation-technology/upper-school-ideas' },
       ],
     },
     {

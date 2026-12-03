@@ -240,7 +240,7 @@ export const cannon: SportsProgram = {
       },
     ],
     funnelNote:
-      'Treat every figure on this card as a floor. Cannon publishes no "alumni at the next level" roster, so these names come from college rosters and recruiting services rather than from the school. This card counts collegiate athletes, with or without a scholarship. Hayes Galloway began classes at North Carolina a semester early and later joined Clemson as a preferred walk-on (promised a roster spot, without an athletic scholarship). Division III programs award no athletic scholarships.',
+      'Treat every figure on this card as a floor. Cannon publishes no "alumni at the next level" roster, so these names come from college rosters and recruiting services rather than from the school. This card counts collegiate athletes, with or without a scholarship. Division III programs award no athletic scholarships.',
     sportBars: [
       { sport: 'Boys Lacrosse', match: ['Boys Lacrosse'] },
       { sport: 'Boys Basketball', match: ['Boys Basketball'] },
