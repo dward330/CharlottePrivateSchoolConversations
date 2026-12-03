@@ -321,6 +321,8 @@ Single-phase — adds no user-facing text.
 - **Step 6:** the existing "check this first" diagnostics row said any `403` confirms a
   missing host; it now names `403 Host not allowed` and points `403 Upstream returned 403`
   at the new row, since both are 403s.
+- **Steps 8 and 9 run after the merge:** the Worker deploy (asked for first) with its live
+  checks, then the memory updates. Their results are recorded below once done.
 - **Step 7 (feeds):** all nine Finalsite boards checked in Chrome; none declares a feed.
   Recorded in the README's `## Feeds`.
 
@@ -333,3 +335,8 @@ Single-phase — adds no user-facing text.
 - #3 (R3) minor: README "KV is read only on the failure path" → **fixed**.
 - #4 (R4) minor: flat 1-hour re-cache could run past 14 days → **fixed** (capped, test b2).
 - #5 (R5) minor: dropped "three" from a dated measurement comment → **fixed**.
+
+**Pass 2** (on the fix diff `bca17fbe..66ea38a2`): 2 found, 2 confirmed, 0 rejected, 2 fixed, 0 declined.
+
+- #1 (R1) minor: `wrangler.toml` and the SKILL free-tier trap still said the copy is only for a refused fetch → **fixed, not re-reviewed**.
+- #2 (R2) minor: notes did not say steps 8 and 9 run after merge → **fixed, not re-reviewed**.

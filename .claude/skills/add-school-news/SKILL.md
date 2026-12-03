@@ -492,7 +492,7 @@ every non-browser client while browsers passed cleanly.
 - **The free tier is 100k requests/day PER ACCOUNT**, not per Worker. The section
   costs ~11 requests per scrolling visitor (1 board + 10 previews), so roughly
   9,000 visitors/day — and a 6-hour edge cache plus a 14-day last-good copy in
-  Workers KV (served only when the school's site refuses a fresh fetch), and the
+  Workers KV (served only when a fresh fetch fails, usually the Cloudflare bot challenge), and the
   app's 30-minute `sessionStorage` cache, all sit in front of that. Over-cap requests are
   **rejected, never billed**. If headroom ever gets tight, raising the Worker's
   edge TTL is far cheaper than upgrading.
