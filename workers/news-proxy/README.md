@@ -79,6 +79,13 @@ and keeps it until its own expiry.
    With no copy, or an older one, the relay returns the same error as before
    (`Upstream returned 403`, `Upstream timed out`, `Upstream fetch failed`).
 
+**`STALE` means any failed fetch, not only the challenge.** A `403` challenge is the
+usual cause today, but a `404` from a board that moved (Providence Day's rebuild did
+exactly this), a `5xx` or a timeout is served the same way. So a moved board no longer
+shows the error state at once: it shows its last headlines, none newer, for up to 14
+days. When a section stops updating, open the board URL in a browser before assuming the
+challenge.
+
 **It is silent** (user, 2026-12-03). The app reads no response header, and every
 headline prints its own date, so a reader can tell how recent it is. The two headers are
 for diagnosis with `curl` only. `X-News-Fetched-At` is also sent on `MISS`.
@@ -87,17 +94,19 @@ for diagnosis with `curl` only. `X-News-Fetched-At` is also sent on `MISS`.
 check on read (`fetchedAt` in the key's metadata), so a copy is never served past 14 days
 even if KV expiry runs late. The key is the target URL itself.
 
-**A served stale copy goes back into the Cache API for 1 hour** (`STALE_RECACHE_S`).
+**A served stale copy goes back into the Cache API for 1 hour** (`STALE_RECACHE_S`), or
+for the time it has left if that is shorter, so the re-cache never runs past 14 days.
 Without that, every visitor during a challenge streak would send another refused request
-to the school. Inside that hour the copy answers as `HIT`, not `STALE`.
+to the school. Inside that hour the copy answers as `HIT`, not `STALE`. A browser may
+still keep its own copy for up to 15 minutes (`BROWSER_TTL_S`).
 
 **Writes are throttled.** Before a write, the Worker reads the stored copy's
 `fetchedAt` and skips the write when it is under 6 hours old. A failed write (including
 the daily cap's `429`) is ignored: the page was still served and the previous copy stays.
 
 **Free-tier numbers (Workers KV):** 100,000 reads/day, 1,000 writes/day, 1 GB stored,
-values ≤ 25 MiB, keys ≤ 512 bytes. KV is read only on the failure path, so reads stay
-small. Writes follow only successful cold fetches. If the challenge lifts, ~130 board and
+values ≤ 25 MiB, keys ≤ 512 bytes. KV is read on the failure path and once per
+successful cold fetch (the write throttle's check), so reads stay far under the cap. Writes follow only successful cold fetches. If the challenge lifts, ~130 board and
 article URLs × a few data centers × four refreshes a day would approach the write cap,
 and the 6-hour throttle is what keeps it well under.
 
@@ -138,7 +147,9 @@ curl -s -D - -o /dev/null \
   | grep -i '^x-news-'
 ```
 
-`STALE` means the school's site is refusing the relay, not that a parser broke. A `HIT`
+`STALE` means the school's site refused or failed the fresh fetch (a challenge `403`, a
+`404` from a moved board, a `5xx` or a timeout), not that a parser broke. Open the board
+URL in a browser to tell a moved board from the challenge. A `HIT`
 carries no `X-News-Fetched-At`, and inside the 1-hour re-cache a stale copy answers as
 `HIT`, so repeat the check after an hour if the first answer is `HIT`.
 

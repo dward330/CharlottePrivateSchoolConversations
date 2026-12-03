@@ -142,7 +142,7 @@ const TIMEOUT_MS = 12_000
  * ⚠️ `cf.cacheTtl` CANNOT DO THIS. Finalsite schools sit behind Cloudflare and
  * send `s-maxage=300`, and a site controls its own caching, so a TTL on the
  * fetch was silently capped at five minutes (measured 2026-11-01: cached at 4
- * minutes, cold at 6, with hours configured). Pages are stored in the
+ * minutes, cold at 6, with three hours configured). Pages are stored in the
  * Cache API instead.
  *
  * ⚠️ THE CACHE API DOES NOTHING ON `workers.dev`. That is why this relay is on
@@ -185,7 +185,9 @@ const STALE_MAX_S = 14 * 24 * 60 * 60
  * every visitor during a challenge streak would send another refused request to
  * the school and another KV read. This caps retries at one per URL per data
  * center per hour, which is also the polite answer to a site signalling "no
- * bots". Inside that hour the copy is answered as HIT.
+ * bots". Inside that hour the copy is answered as HIT. The re-cache never runs
+ * past the copy's 14 days: a copy near its limit is re-cached only for the time
+ * it has left.
  */
 const STALE_RECACHE_S = 60 * 60
 /**
@@ -340,13 +342,15 @@ export default {
     const staleOr = async (status, message) => {
       const copy = await lastGood(env, kvKey)
       if (!copy) return deny(status, message, origin)
+      const leftS = Math.floor((copy.fetchedAt + STALE_MAX_S * 1000 - Date.now()) / 1000)
+      const recacheS = Math.max(0, Math.min(STALE_RECACHE_S, leftS))
       ctx.waitUntil(
         caches.default.put(
           cacheKey,
           new Response(copy.body.slice(0), {
             headers: {
               'Content-Type': copy.contentType,
-              'Cache-Control': `public, s-maxage=${STALE_RECACHE_S}`,
+              'Cache-Control': `public, s-maxage=${recacheS}`,
             },
           }),
         ),

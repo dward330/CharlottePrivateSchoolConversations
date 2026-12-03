@@ -167,6 +167,21 @@ test('(b) upstream 403 with a 2-day-old KV copy → 200 STALE, re-cached for 1 h
   assert.equal(await again.text(), '<html>last good</html>')
 })
 
+test('(b2) a copy near its 14 days is re-cached only for the time it has left', async () => {
+  const kv = makeKv()
+  kv.seed(BOARD, '<html>nearly expired</html>', Date.now() - 14 * DAY_MS + 10 * 60 * 1000)
+  const ctx = makeCtx()
+  setUpstream({ status: 403 })
+  const res = await worker.fetch(relayRequest(), { NEWS_LAST_GOOD: kv }, ctx)
+  await ctx.settle()
+
+  assert.equal(res.headers.get('X-News-Cache'), 'STALE')
+  const m = /s-maxage=(\d+)/.exec(cache.puts[0].cacheControl)
+  assert.ok(m, 're-cached with an s-maxage')
+  const s = Number(m[1])
+  assert.ok(s > 590 && s <= 600, `re-cache capped at the ~600 s left, got ${s}`)
+})
+
 test('(c) upstream 403 with a 15-day-old copy → the existing 403 JSON error', async () => {
   const kv = makeKv()
   kv.seed(BOARD, '<html>too old</html>', Date.now() - 15 * DAY_MS)

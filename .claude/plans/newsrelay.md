@@ -297,3 +297,39 @@ Single-phase — adds no user-facing text.
 | A stale copy hides a real parser break (site redesign) for 14 days | The parser still sees the old, valid HTML, so it renders the last real headlines; a redesign shows up once a fresh fetch passes or the copy expires. The step 6 diagnostics row tells a maintainer how to spot a `STALE` answer. Accepted by the user's choice of silent stale. |
 | Deploy chained after merge by momentum | Step 8 asks first; never in the same command as `gh pr merge`. |
 | A token pasted into the conversation | Remind the user to roll it after step 8. |
+
+## Implementation notes
+
+### Build 2026-12-03
+
+- **Step 1:** the token arrived mid-build, so steps 2–7 were built first against a placeholder
+  id, then the namespace was created before any merge (review finding #2). Current `wrangler`
+  (4.170.0) titles the namespace **`NEWS_LAST_GOOD`**, not `news-proxy-NEWS_LAST_GOOD` as
+  *Approvals needed* expected. Id `13b1469e57e94e739c9b9757ae2d7e0d`, now in `wrangler.toml`.
+- **Deviation, `STALE` is any failed fetch.** As decided, the copy is served on any non-2xx,
+  timeout or throw, so a board that **moved** (a `404`, as in the Providence Day rebuild) now
+  shows its last headlines for up to 14 days instead of the error state. The README, the
+  `add-school-news` diagnostics and `SKILLS.md` say so and tell a maintainer to open the
+  board URL in a browser (review finding #1). No extra header was added.
+- **Deviation, re-cache capped.** A stale copy is re-cached for `min(STALE_RECACHE_S, time
+  left before 14 days)`, not a flat hour, so the Cache API never extends a copy past 14 days
+  (review finding #4). Test case (b2) covers it; ten cases in all.
+- **Plan's "KV is read only on the failure path" is not quite true:** the write throttle
+  reads once per successful cold fetch. The README states the real figure (finding #3).
+- **`HIT` carries no `X-News-Fetched-At`** (the plan put it on `MISS` and `STALE` only), so
+  the README tells a maintainer to re-check after an hour when the first answer is `HIT`.
+- **Step 6:** the existing "check this first" diagnostics row said any `403` confirms a
+  missing host; it now names `403 Host not allowed` and points `403 Upstream returned 403`
+  at the new row, since both are 403s.
+- **Step 7 (feeds):** all nine Finalsite boards checked in Chrome; none declares a feed.
+  Recorded in the README's `## Feeds`.
+
+### Adversarial review 2026-12-03
+
+**Pass 1:** 5 found, 5 confirmed, 0 rejected, 5 fixed, 0 declined.
+
+- #1 (R1) should-fix: docs said `STALE` means the challenge; it is any failed fetch → **fixed** (docs only).
+- #2 (R2) should-fix: placeholder KV id would break every deploy after merge; no notes on pending steps → **fixed** (namespace created, real id, these notes).
+- #3 (R3) minor: README "KV is read only on the failure path" → **fixed**.
+- #4 (R4) minor: flat 1-hour re-cache could run past 14 days → **fixed** (capped, test b2).
+- #5 (R5) minor: dropped "three" from a dated measurement comment → **fixed**.

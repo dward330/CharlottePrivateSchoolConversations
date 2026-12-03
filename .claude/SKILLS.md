@@ -274,13 +274,15 @@ boilerplate · a photo caption can outrank the opening paragraph · a post may l
 **another host** (most such rows are dropped) · the board may carry no summary at all.
 
 A school's site rebuild can **move the board without changing its markup** (Providence Day,
-2026-12-03): when a working section goes to its error state, check the board URL in a
+2026-12-03): when a working section goes to its error state or stops showing new headlines, check the board URL in a
 browser before touching the parser.
 
 Since 2026-12-03 (plan `newsrelay`) the relay keeps pages **6 hours** and a **14-day
 last-good copy** in Workers KV, served silently when a school's site refuses a fresh fetch
-(Cloudflare bot challenge). The diagnostics table now tells `STALE` and
-`Upstream returned 403` apart from a parser break, and a KV change needs the extra
+(Cloudflare bot challenge, but also a moved board's `404`). So a moved board can show
+**old headlines, none newer** rather than the error state: check the URL in a browser in
+either case. The diagnostics table tells `STALE` and `Upstream returned 403` apart from a
+parser break, and a KV change needs the extra
 **Workers KV Storage → Edit** token permission.
 
 > **⛔ THE ONE EXCEPTION — this section is NEVER translated.** Headlines, dates and

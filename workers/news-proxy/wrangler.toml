@@ -12,7 +12,5 @@ routes = [{ pattern = "news.charlotteschoolinsights.com", custom_domain = true }
 # site refuses a fresh fetch (Cloudflare bot challenge). See STALE_MAX_S in worker.js.
 [[kv_namespaces]]
 binding = "NEWS_LAST_GOOD"
-# TODO(newsrelay step 1): replace with the id printed by
-# `CLOUDFLARE_API_TOKEN=… npx wrangler kv namespace create NEWS_LAST_GOOD`.
-# `wrangler deploy` refuses this placeholder.
-id = "REPLACE_WITH_KV_NAMESPACE_ID"
+# Namespace titled "NEWS_LAST_GOOD", created 2026-12-03 (plan newsrelay). Not a secret.
+id = "13b1469e57e94e739c9b9757ae2d7e0d"
