@@ -1879,9 +1879,15 @@ selection, values read from a screenshot because the table is canvas-rendered.
 | NC High School District | auto-set to \`Not Applicable\` by the school selection |
 | Terms | Fall 2016 – Fall 2026 (every term the dashboard publishes for the pair; Fall 2016 is kept from the 2026-08-19 scrape) |
 
-The district/type side effects are Tableau relational filtering, documented in the`},{subtopic:`Per-term counts`,source_file:null,preview:"Full counts, not just the derived rate: a rate without its denominator is not reconstructable. A `—` cell is what the dashboard left blank — read that as not published, never as zero. ### 1. UNC-Chapel Hill | | F2016 | F2017 | F2018 | F2019 | F2020 | F2021 | F2022 | F2023 | F2024 | F2025 | F2026 |…",text:`Full counts, not just the derived rate: **a rate without its denominator is not
+The district/type side effects are Tableau relational filtering, documented in the`},{subtopic:`Per-term counts`,source_file:null,preview:"Full counts, not just the derived rate: a rate without its denominator is not reconstructable. A `—` cell is what the dashboard left blank — read that as not published, never as zero. The Enrolled row reads differently (checked on the dashboard 2026-12-03, plan `ncenrolled`): where Enrolled is blank, the dashboard's…",text:`Full counts, not just the derived rate: **a rate without its denominator is not
 reconstructable.** A \`—\` cell is what the dashboard left blank — read that as
 **not published**, never as zero.
+
+**The Enrolled row reads differently** (checked on the dashboard 2026-12-03, plan
+\`ncenrolled\`): where Enrolled is blank, the dashboard's own Yield Rate row reads 0.0%, so a
+blank Enrolled cell means no students from this school enrolled that fall. It is still
+recorded \`—\` here and printed \`—\` on the card, never \`0\`, and it adds nothing to the
+five-year enrolled sum. The evidence is in the Charlotte Catholic record's \`## Method\`.
 
 ### 1. UNC-Chapel Hill
 
@@ -1965,15 +1971,17 @@ calendar fall terms ending at the latest one (Fall T−4 … Fall T) — and del
 same as a 60-applicant one. A term the dashboard publishes no column for leaves the
 pool shorter; an older term is never pulled in to make up five. Written by
 \`npm run nc:write\`; never edit this section by hand.
+\`Enrolled\` is the latest term's Enrolled cell. \`5-yr enrolled\` is the sum of the published
+Enrolled cells over the same terms as the pooled rate, or \`—\` when every one is blank.
 
-| # | University | Latest term | Applied | Admitted | Admit rate | 5-yr pooled | 5-yr counts |
-|---|---|---|---|---|---|---|---|
-| 1 | UNC-Chapel Hill | Fall 2026 | 19 | 12 | 63.2% | 45.2% | 42 of 93 |
-| 2 | NC State University | Fall 2026 | 18 | 9 | 50.0% | 43.6% | 41 of 94 |
-| 3 | UNC Charlotte | Fall 2026 | 6 | 5 | 83.3% | 90.3% | 28 of 31 |
-| 4 | East Carolina University | Fall 2026 | 1 | 1 | 100.0% | 100.0% | 19 of 19 |
-| 5 | UNC Wilmington | Fall 2026 | 13 | 11 | 84.6% | 76.1% | 35 of 46 |
-| 6 | UNC Greensboro | Fall 2026 | 2 | 2 | 100.0% | 100.0% | 6 of 6 |
+| # | University | Latest term | Applied | Admitted | Enrolled | Admit rate | 5-yr pooled | 5-yr counts | 5-yr enrolled |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | UNC-Chapel Hill | Fall 2026 | 19 | 12 | 3 | 63.2% | 45.2% | 42 of 93 | 18 |
+| 2 | NC State University | Fall 2026 | 18 | 9 | 2 | 50.0% | 43.6% | 41 of 94 | 11 |
+| 3 | UNC Charlotte | Fall 2026 | 6 | 5 | 1 | 83.3% | 90.3% | 28 of 31 | 4 |
+| 4 | East Carolina University | Fall 2026 | 1 | 1 | — | 100.0% | 100.0% | 19 of 19 | — |
+| 5 | UNC Wilmington | Fall 2026 | 13 | 11 | — | 84.6% | 76.1% | 35 of 46 | 3 |
+| 6 | UNC Greensboro | Fall 2026 | 2 | 2 | — | 100.0% | 100.0% | 6 of 6 | — |
 
 **Combined across the six campuses, Fall 2022–2026 (five fall terms): 171 admitted of 289 applied = 59.2%.**`},{subtopic:`Refresh log`,source_file:null,preview:"- 2026-12-01 — correction, no new scrape (plan `ncrefresh`). The UNC Greensboro five-year pool was re-derived over Fall 2021–2025, the window the card names. It had pooled the last five published columns, which reached back to Fall 2017 and Fall 2020 because the dashboard publishes no column for Fall 2018, Fall 2019,…",text:`- **2026-12-01 — correction, no new scrape (plan \`ncrefresh\`).** The UNC Greensboro five-year
  pool was re-derived over Fall 2021–2025, the window the card names. It had pooled the

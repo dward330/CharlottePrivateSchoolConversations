@@ -1962,9 +1962,15 @@ selection, values read from a screenshot because the table is canvas-rendered.
 | NC High School District | auto-set to \`Not Applicable\` by the school selection |
 | Terms | Fall 2016 – Fall 2026 (every term the dashboard publishes for the pair; Fall 2016 is kept from the 2026-08-19 scrape) |
 
-The district/type side effects are Tableau relational filtering, documented in the`},{subtopic:`Per-term counts`,source_file:null,preview:"Full counts, not just the derived rate: a rate without its denominator is not reconstructable. A `—` cell is what the dashboard left blank — read that as not published, never as zero. ### 1. UNC-Chapel Hill | | F2016 | F2017 | F2018 | F2019 | F2020 | F2021 | F2022 | F2023 | F2024 | F2025 | F2026 |…",text:`Full counts, not just the derived rate: **a rate without its denominator is not
+The district/type side effects are Tableau relational filtering, documented in the`},{subtopic:`Per-term counts`,source_file:null,preview:"Full counts, not just the derived rate: a rate without its denominator is not reconstructable. A `—` cell is what the dashboard left blank — read that as not published, never as zero. The Enrolled row reads differently (checked on the dashboard 2026-12-03, plan `ncenrolled`): where Enrolled is blank, the dashboard's…",text:`Full counts, not just the derived rate: **a rate without its denominator is not
 reconstructable.** A \`—\` cell is what the dashboard left blank — read that as
 **not published**, never as zero.
+
+**The Enrolled row reads differently** (checked on the dashboard 2026-12-03, plan
+\`ncenrolled\`): where Enrolled is blank, the dashboard's own Yield Rate row reads 0.0%, so a
+blank Enrolled cell means no students from this school enrolled that fall. It is still
+recorded \`—\` here and printed \`—\` on the card, never \`0\`, and it adds nothing to the
+five-year enrolled sum. The evidence is in the Charlotte Catholic record's \`## Method\`.
 
 ### 1. UNC-Chapel Hill
 
@@ -2040,15 +2046,17 @@ calendar fall terms ending at the latest one (Fall T−4 … Fall T) — and del
 same as a 60-applicant one. A term the dashboard publishes no column for leaves the
 pool shorter; an older term is never pulled in to make up five. Written by
 \`npm run nc:write\`; never edit this section by hand.
+\`Enrolled\` is the latest term's Enrolled cell. \`5-yr enrolled\` is the sum of the published
+Enrolled cells over the same terms as the pooled rate, or \`—\` when every one is blank.
 
-| # | University | Latest term | Applied | Admitted | Admit rate | 5-yr pooled | 5-yr counts |
-|---|---|---|---|---|---|---|---|
-| 1 | UNC-Chapel Hill | Fall 2026 | 43 | 10 | 23.3% | 27.0% | 48 of 178 |
-| 2 | NC State University | Fall 2026 | 52 | 17 | 32.7% | 35.2% | 76 of 216 |
-| 3 | UNC Charlotte | Fall 2026 | 23 | 22 | 95.7% | 89.8% | 97 of 108 |
-| 4 | East Carolina University | Fall 2026 | 13 | 13 | 100.0% | 95.5% | 64 of 67 |
-| 5 | UNC Wilmington | Fall 2026 | 34 | 25 | 73.5% | 68.4% | 78 of 114 |
-| 6 | UNC Greensboro | Fall 2026 | 5 | 5 | 100.0% | 100.0% | 24 of 24 |
+| # | University | Latest term | Applied | Admitted | Enrolled | Admit rate | 5-yr pooled | 5-yr counts | 5-yr enrolled |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | UNC-Chapel Hill | Fall 2026 | 43 | 10 | 5 | 23.3% | 27.0% | 48 of 178 | 31 |
+| 2 | NC State University | Fall 2026 | 52 | 17 | 4 | 32.7% | 35.2% | 76 of 216 | 22 |
+| 3 | UNC Charlotte | Fall 2026 | 23 | 22 | 2 | 95.7% | 89.8% | 97 of 108 | 16 |
+| 4 | East Carolina University | Fall 2026 | 13 | 13 | 2 | 100.0% | 95.5% | 64 of 67 | 8 |
+| 5 | UNC Wilmington | Fall 2026 | 34 | 25 | 3 | 73.5% | 68.4% | 78 of 114 | 12 |
+| 6 | UNC Greensboro | Fall 2026 | 5 | 5 | — | 100.0% | 100.0% | 24 of 24 | 2 |
 
 **Combined across the six campuses, Fall 2022–2026 (five fall terms): 387 admitted of 707 applied = 54.7%.**`},{subtopic:`Refresh log`,source_file:null,preview:`- 2026-12-01 — Fall 2026 refresh (scrape). The dashboard's About the Dashboard tab reads "Last Updated on 11/10/2026". Every term it shows (Fall 2017 – Fall 2026) was re-read for all six campuses through the Claude in Chrome extension: real clicks in the user's own Chrome, clear-then-check-one, and the filter panel…`,text:`- **2026-12-01 — Fall 2026 refresh (scrape).** The dashboard's *About the Dashboard* tab reads "Last Updated on
  11/10/2026". Every term it shows (Fall 2017 – Fall 2026) was re-read for all six campuses
