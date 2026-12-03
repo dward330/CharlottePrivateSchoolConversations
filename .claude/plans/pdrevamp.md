@@ -710,7 +710,9 @@ Deviations from the steps, each deliberate:
   Cannon, Charlotte Catholic and Covenant Day roster notes, with the four source rows that
   existed only to back them (three Providence Day, one Covenant Day); review pass 2 found two
   more places, Cannon's funnel note and Carmel Christian's funnel and ranked-recruits text,
-  which now name only the college each athlete committed to out of high school.
+  which now name only the college each athlete committed to out of high school, and review
+  pass 3 one more, a Davidson Day roster-note sentence about an athlete's freshman season,
+  dropped at the user's call.
   Each roster still shows the college the athlete went to out of high school. Other cards
   (Covenant Day's spotlight "Louisville → Virginia" path) were left as they are.
 - **Club headline 16 → 17.** Review fix #6 put LEGO League on the STEM row, so the Academic &
@@ -775,4 +777,13 @@ the two doc-only commits were found sound.
   his college, reading as a move note: **dropped** (user's call); his roster row already shows
   the college.
 
-**Fixed, not re-reviewed:** the four pass-3 fixes. **Open:** none.
+**Pass 4** (requested by the developer; fix diff `70ce70d0..3c10d7d1`): 2 found, 2 confirmed,
+0 rejected, 2 fixed, 0 declined, both minor and doc-only. The four pass-3 fixes were found
+correct.
+
+- #1 (R1) minor — the URL-map record's Provenance block still said the relay always gets 403:
+  **fixed** (most uncached fetches; points to the re-verification note).
+- #2 (R2) minor — this plan's note on removed move notes omitted the Davidson Day sentence:
+  **fixed**.
+
+**Fixed, not re-reviewed:** the two pass-4 doc fixes. **Open:** none.

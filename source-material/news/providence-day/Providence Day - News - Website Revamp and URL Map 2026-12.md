@@ -4,9 +4,10 @@
 
 - **Captured:** 2026-12-03, by Claude during the `/plan pdrevamp` planning pass.
 - **How:** every page was read in the user's own Chrome (the Claude in Chrome extension),
-  because www.providenceday.org and summer.providenceday.org now answer every scripted
-  client (curl, the news relay Worker) with HTTP 403 and `cf-mitigated: challenge` — a
-  Cloudflare managed challenge. Page text came from same-origin `fetch()` calls made from
+  because www.providenceday.org and summer.providenceday.org now answer scripted clients
+  with HTTP 403 and `cf-mitigated: challenge` — a Cloudflare managed challenge. That held for
+  every `curl` request and for most uncached fetches by the news relay Worker; some relay
+  fetches get through (see the re-verification note at the end of this record). Page text came from same-origin `fetch()` calls made from
   an open tab; stat-tile values were read from the rendered DOM (`.fsElementStatValue`),
   because the tiles are filled client-side and are empty in the fetched HTML.
 - **Platform:** still **Finalsite** (`fsLiveMode`, theme `default_26`, `main.js?1796250334`),
