@@ -786,4 +786,11 @@ correct.
 - #2 (R2) minor — this plan's note on removed move notes omitted the Davidson Day sentence:
   **fixed**.
 
-**Fixed, not re-reviewed:** the two pass-4 doc fixes. **Open:** none.
+**Pass 5** (requested by the developer; fix diff `3c10d7d1..eff19100`): 1 found, 1 confirmed,
+0 rejected, 0 fixed, 1 declined. Both pass-4 doc fixes were found correct.
+
+- #1 (R1) minor — the Context section's planning-time line that the relay always gets 403:
+  **declined by the developer** — the plan's planning-time sections stay as written, and the
+  dated Implementation note is the correction, as for the four other planning-time relay lines.
+
+**Fixed, not re-reviewed:** none. **Open:** the declined pass-5 note above (documentation only).
