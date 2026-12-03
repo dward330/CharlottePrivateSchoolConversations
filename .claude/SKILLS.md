@@ -7,7 +7,7 @@
 > materially changed gets recorded here **in the same PR that changes it** — see
 > [Maintaining this index](#maintaining) at the bottom.
 
-**18 active** · 0 retired · Last updated **2026-12-01**
+**18 active** · 0 retired · Last updated **2026-12-03**
 
 ---
 
@@ -276,6 +276,12 @@ boilerplate · a photo caption can outrank the opening paragraph · a post may l
 A school's site rebuild can **move the board without changing its markup** (Providence Day,
 2026-12-03): when a working section goes to its error state, check the board URL in a
 browser before touching the parser.
+
+Since 2026-12-03 (plan `newsrelay`) the relay keeps pages **6 hours** and a **14-day
+last-good copy** in Workers KV, served silently when a school's site refuses a fresh fetch
+(Cloudflare bot challenge). The diagnostics table now tells `STALE` and
+`Upstream returned 403` apart from a parser break, and a KV change needs the extra
+**Workers KV Storage → Edit** token permission.
 
 > **⛔ THE ONE EXCEPTION — this section is NEVER translated.** Headlines, dates and
 > previews render in the source language in **every** locale. Not deferred work, not a bug.
