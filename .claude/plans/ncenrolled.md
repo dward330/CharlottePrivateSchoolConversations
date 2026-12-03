@@ -1,7 +1,7 @@
 ---
 name: ncenrolled
 title: Show the state-published Enrolled count beside the NC public university admit data (card column, five-year line, Compare cell tip)
-status: in-progress
+status: english-done
 phases: 2
 created: 2026-12-03
 branch: feat/ncenrolled
@@ -236,7 +236,7 @@ runs until they confirm the English version is what they want.
 
 UI chrome only. No overlay work: this plan changes no research prose.
 
-1. **Translate the four new keys** into the nine non-English catalogs named by `TRANSLATED`
+1. **Translate the six keys** (see Implementation notes → *Phase 2 key list*) into the nine non-English catalogs named by `TRANSLATED`
    in `src/lib/i18n.ts` (today `es`, `bn`, `ht`, `te`, `fr`, `fa`, `it`, `hi`, `ar`; re-read
    the list). Mirror each locale's existing wording for `tables.ncAccepted`,
    `tables.ncFiveYearCounts` and `compare.ncAdmitCellAdmitted`. Interpolation tokens stay
@@ -357,7 +357,7 @@ Phase 1 built 2026-12-03 on `feat/ncenrolled`.
   bullets; with the new Enrolled bullet it now says "Six".
 - **Design files.** Both were designed in the project before the build (written through a
   helper agent because the write API takes inline data only; each verified byte for byte by
-  `design:verify`). Re-captured from the built app: College Support at `c806a1fe` (after the review fixes changed its note), Compare at `de39229f`. The standard Compare
+  `design:verify`). Re-captured from the built app: College Support at `92dd81f6` (after both review passes changed its note), Compare at `de39229f`. The standard Compare
   capture folds the six nc-admit rows into "+11 more in the app" (an unfolded capture is
   87.7 KB, over the largest proven write), so the re-captured `Compare Schools.dc.html`
   carries a labelled block with the six nc-admit rows taken verbatim from an unfolded
@@ -390,4 +390,38 @@ Phase 1 built 2026-12-03 on `feat/ncenrolled`.
   Gaston Day ×1). This replaces the plan's "omitted when every cell is `—`".
 - #6 (R6) minor: the records' Derived-figures intro did not explain the new columns.
   **Fixed**: one sentence per record.
+
+**Pass 2** (fix diff `1be23eb0..d13ba67c`): 4 found, 4 confirmed, 0 rejected, 4 fixed, 0
+declined. These fixes are **fixed, not re-reviewed** (two passes is the cap).
+
+- #1 (R1) must-fix: the project's College Support file was still the `de39229f` capture with
+  the old "seniors" note. That upload had been held until after pass 2 on purpose, to
+  upload once. **Fixed**: re-captured at `92dd81f6` (76,370 bytes, after the #4 note change)
+  and uploaded; `design-sync.md` and these notes point at `92dd81f6`.
+- #2 (R2) must-fix: the project's `As Built - Index.md` had no `ncenrolled` note. **Fixed**:
+  the College Support and Compare rows and a refresh paragraph.
+- #3 (R3) should-fix: `nc-admissions-data/reference/METHOD.md` still called the 0.0% yield a
+  computation "from a missing numerator" with no meaning, and said "Enrolled does not feed
+  the card". **Fixed** at both spots; `SKILLS.md`'s `nc-admissions-data` entry dated. The
+  Skills Guide was not republished: no text in it changes (its `nc-admissions-data` entry
+  says nothing about blank cells or the card's columns).
+- #4 (R4) minor: the "· — enrolled" 5-yr dash was explained only by a note about "that fall".
+  **Fixed**: the note now ends "…enrolled that fall, or, in the 5-yr column, in any of those
+  five falls."
+
+### Phase 2 key list
+
+Translate exactly these six `src/locales/en.json` keys into the nine catalogs in
+`TRANSLATED`. Five are new; `compare.ncAdmitTip` is an existing key whose English changed
+(review pass 1 #4), so its current translation in every catalog is stale.
+
+- `tables.ncEnrolled`
+- `tables.ncFiveYearCountsEnrolled`
+- `tables.ncEnrolledNote`
+- `compare.ncAdmitCellEnrolled`
+- `compare.ncAdmitCellEnrolledLine`
+- `compare.ncAdmitTip` (changed)
+
+`check:chrome` cannot see a stale translation of a changed key, so check `compare.ncAdmitTip`
+in each catalog by hand. No overlay (prose) work: the plan adds no research prose.
 
