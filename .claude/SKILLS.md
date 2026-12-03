@@ -302,7 +302,7 @@ parser break, and a KV change needs the extra
 
 **Pull government-published NC admissions outcomes for a school.**
 
-`.claude/skills/nc-admissions-data/SKILL.md` · added 2026-08-19 · updated 2026-12-01
+`.claude/skills/nc-admissions-data/SKILL.md` · added 2026-08-19 · updated 2026-12-03 (plan `ncenrolled`: `reference/METHOD.md` says a blank Enrolled cell is no students enrolled, still recorded `—`, and that Enrolled now feeds the card)
 Ships with `reference/METHOD.md` — **required reading, not an appendix.**
 
 Applied / Admitted / Enrolled / Admit Rate / Yield Rate per institution, for **the ten most

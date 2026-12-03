@@ -235,8 +235,11 @@ first (click empty space) or it overlaps the table.
 > Carmel Christian × UNC-Chapel Hill, Fall 2025). The yield row computes from a missing
 > numerator, so a parser that reads the yield back into Enrolled writes `0`. Record the
 > cell as `—`, never `0`: the 2026-08-19 Carmel record got this wrong, and the
-> 2026-12-01 refresh corrected it. Enrolled does not feed the card, but the record is the
-> evidence and must match the screen.
+> 2026-12-01 refresh corrected it. The record is the evidence and must match the screen.
+> What the blank MEANS was settled 2026-12-03 (plan `ncenrolled`, Charlotte Catholic
+> record `## Method`): the dashboard itself computes that 0.0% yield, so a blank Enrolled
+> cell is **no students enrolled**, not a withheld count. The card's Enrolled column (which
+> Enrolled feeds since that plan) still prints `—`, never `0`.
 
 ---
 
@@ -351,7 +354,8 @@ earlier terms are revised (§1b).
   as-is unless a plan says otherwise, and record whichever you used.
 - **UNC may suppress or round small cells.** Treat a missing cell as *not published*,
   not as zero — the same `null`-vs-not-found distinction `/add-school` already makes. A
-  blank Enrolled cell sits above a `0.0%` yield; record it as `—` (§2.7).
+  blank Enrolled cell sits above a `0.0%` yield the dashboard computes from it: it means
+  no students enrolled (plan `ncenrolled`, 2026-12-03), and it is still recorded `—` (§2.7).
 
 ---
 
