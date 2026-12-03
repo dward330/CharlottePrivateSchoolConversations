@@ -7,7 +7,7 @@
 > materially changed gets recorded here **in the same PR that changes it** — see
 > [Maintaining this index](#maintaining) at the bottom.
 
-**18 active** · 0 retired · Last updated **2026-12-03**
+**19 active** · 0 retired · Last updated **2026-12-03**
 
 ---
 
@@ -35,6 +35,7 @@
 | 🧭 | [`research-area-ideas`](#research-area-ideas) | What should the school pages cover next? → ranked new research areas, each backed by 2+ schools' own sites | ❌ Never | — |
 | 🎯 | [`athlete-commits`](#athlete-commits) | Varsity rosters → college rosters → missing commits → pipeline plan | ❌ Never | — |
 | 🔍 | [`consistency-self-scan`](#consistency-self-scan) | Where does the app contradict itself? → diagnosed worklist → fix plan | ❌ Never | — |
+| 🌐 | [`site-recheck`](#site-recheck) | Did the school's own website move or change under us? → URL map, news board, every card against its page, Show sources audit → refresh plan | ❌ Never | — |
 
 ### The main road
 
@@ -47,7 +48,7 @@
                                                         single time
 ```
 
-Nine skills feed research **into** that road at any point:
+Ten skills feed research **into** that road at any point:
 `nc-admissions-data` (admit rates), `nc-admissions-refresh` (the yearly roll of the admit-rate
 card to a new fall term, ending in a `/plan` handoff), `global-exposure` (a school's Global Exposure area,
 ending in a `/plan` handoff), `learning-support` (a school's Learning Support area, ending
@@ -56,7 +57,8 @@ Spiritual Life area, researched from the school's own site and ending the same w
 `wells-fargo-cup` (the next school's Cup card,
 ending the same way), `athlete-commits` (a roster school's College Pipeline refresh, ending
 the same way), `consistency-self-scan` (a whole-app scan for self-contradictions, ending the
-same way) and `ingest-source-material` (everything else).
+same way), `site-recheck` (one school's own website against everything the app cites and
+says about it, ending the same way) and `ingest-source-material` (everything else).
 Six stand alone: `add-school-news`, `admissions-episode`, `learning-support-episode`,
 `cup-episode`, `episode-ideas` (which suggests episodes and routes each to the skill
 that makes it) and `research-area-ideas` (which suggests new research areas and leaves the
@@ -864,6 +866,76 @@ school slug.
 **Deliberately cannot:** edit app code or a check, commit, deploy, pick a winner between a
 school's own conflicting pages, report wording or translation issues, or scan a school the app
 does not cover.
+
+---
+
+<a id="site-recheck"></a>
+
+## 🌐 `site-recheck`
+
+**Re-check one school's own website against everything the app cites and says about that
+school, and hand the refresh to `/plan`.**
+
+`.claude/skills/site-recheck/SKILL.md` · added 2026-12-03
+
+The repeatable version of plan `pdrevamp` (PR #551). Providence Day rebuilt its website on a
+new URL tree in late 2026. The only symptom inside the app was the Latest News section's
+error state; behind it were 33 cited pages that 404'd, five facts stated differently, a dozen
+facts no longer published, the next admissions cycle, a new arts season and an infographic
+worth a new block. No build gate could see any of it, because every gate checks the app
+against itself. This skill checks **the app against the school's site**;
+`consistency-self-scan` checks **the app against itself**, and the two do not overlap.
+
+**Use it when** a school's site may have moved or changed: `/site-recheck <school>`, "did
+<school> redesign their site", "are <school>'s source links still working", "is the app still
+right about <school>". `/site-recheck --links-only` sweeps every school's citations and names
+the ones due a full pass; run it quarterly and whenever a Latest News section shows its error
+state on the live site, which is the canary of a redesign.
+
+| Step | What it does |
+|---|---|
+| **0** | Tells the developer to **turn on Claude in Chrome** and loads the browser tools in one call. Every URL and every quoted sentence is confirmed in a browser, never by fetch: seven roster sites answer `curl` and the relay with a Cloudflare challenge. One host, one agent, about 2.5 s between requests. |
+| **1** | Asks which school; **refuses a school not in `schools.json`**. Takes an optional area (steps 6–8 only; the link check is always whole-school) and the `--links-only` mode. |
+| **2** | Builds the **citation census**: every URL the app cites for the school, by file and by host (main site, athletics site, summer site, PDF store, Wayback). Prints the count as the report's denominator. |
+| **3** | Opens every URL and classes it **live / redirected / moved / reduced / gone**. A gone or reduced page gets its newest Wayback capture from the CDX index, and "no capture" is recorded as a result. A dated record, never a build gate. |
+| **4** | When more than a handful moved, reads the site's new navigation and platform and writes the **old → new URL map** record, the Providence Day one being the model. Post URLs are verified both ways before a prefix-swap rule is claimed. |
+| **5** | The **Latest News board** on its own: the board URL, the markup against the parser, and the relay with its `X-News-Cache` header. A 403 is not an outage, and a section that renders is not a working board (the relay keeps a 14-day last-good copy). |
+| **6** | **Every card against its page**, one subagent per area and one host at a time: changed, dropped, new and disagreeing facts, stat tiles from the rendered DOM, linked PDFs and infographics at full size, the other domains, calendars. Every quoted value is re-checked by the parent. |
+| **7** | The **Show sources audit** per card: linked, label-only (a plan step: add the URL) or **no field on the type** (a UX gate: Claude Design first). Notes the four modules with no `verify` flag kind. |
+| **8** | Lists the **Compare rows** the school's facts feed: unchanged, moves, or qualifier changes. Derived rows (Cup, NC rates, commits, faith) stay with their own skills. |
+| **9** | The **dropped-fact walk**: one question per fact, keep year-tagged with a verify flag or remove, batched four to a call. Disagreeing pages are recorded, never reconciled. |
+| **10** | Writes the records with dated `## Method` entries, after checking every new title against `RULES` in `metrics.ts` so no record slugifies into an unapproved card. |
+| **11** | Prints the report (census, board, per-area findings, new material with no action, approvals) and invokes `/plan` as `<slug>revamp` with a two-phase brief: URL swaps touch no overlay, prose edits do. |
+
+> **🔑 Claude in Chrome is required.** `www.providenceday.org`, `summer.providenceday.org`,
+> `cannonschool.org`, `charlottelatin.org`, `charlottechristian.com`, `davidsonday.org` and
+> `covenantday.org` all answered scripted fetches with HTTP 403 and `cf-mitigated: challenge`
+> on 2026-12-03. A scripted link check reports every one of them down while every page is up.
+
+> **⚠️ A 403 to curl is not an outage, and a rendered section is not a working board.** The
+> challenge is intermittent: the relay answered 403 to a cold fetch in the morning and 200
+> with a cache HIT in the afternoon for the same board. Compare the board's newest headline to
+> the section's.
+
+> **⚠️ A page can keep its URL and lose its facts.** Step 3's "live" is not step 6's
+> "unchanged". Every cited fact is still read.
+
+> **⚠️ A new record title is a new card unless a `RULES` entry matches it.** Five of
+> `pdrevamp`'s nine records would have slugified into new metric keys; each needed a rule.
+
+> **🛑 A dropped fact is the user's call, per fact.** Keep year-tagged (the endowment total)
+> and remove (the Class of 2025 college counts) sat side by side in one area on the first run.
+
+> **⚠️ The site's own pages disagree.** AP courses offered 30+ / 31 / 29; an infographic's
+> strip against its own list. Both values, both URLs, a verify flag and an Ask the School
+> question; never a reconciled number.
+
+> **⚠️ Four parallel fetches get a 429 within 20 requests.** One host, one agent, serially.
+
+**Deliberately cannot:** edit app code, repoint a URL itself, touch or redeploy the relay
+Worker, decide on its own whether a dropped fact stays or goes, pick between a school's own
+disagreeing pages, use a third-party page as evidence of what a school publishes, research a
+school the app does not cover, or deploy.
 
 ---
 

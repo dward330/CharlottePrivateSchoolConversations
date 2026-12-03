@@ -370,6 +370,31 @@ that fits none of the eleven is a new card and needs approval and a Claude Desig
 See [`src/data/faithLife/README.md`](src/data/faithLife/README.md) and
 [`.claude/skills/faith-life/SKILL.md`](.claude/skills/faith-life/SKILL.md).
 
+### Re-checking a school's website — `/site-recheck`
+
+**A school's site can move or change under the app, and no build gate can see it.** Every
+gate checks the app against itself. Providence Day's late-2026 rebuild (plan `pdrevamp`,
+PR #551, 2026-12-03) showed up only as the Latest News error state, with 33 dead citations,
+changed and dropped facts and a new admissions cycle behind it. `/site-recheck <school>` is
+the repeatable pass: a **citation census** of every URL the app cites for the school, each
+one opened **in Claude in Chrome** (seven roster sites answer scripted fetches with a
+Cloudflare challenge, so `curl` reports them down while they are up) and classed live /
+redirected / moved / reduced / gone, with a Wayback capture for the gone ones; the **old →
+new URL map** when the site was rebuilt; the news board, its markup and the relay checked
+separately (a 403 there is intermittent, not an outage, and a section that renders may be
+the relay's 14-day last-good copy); **every card read against its page** for changed,
+dropped, new and disagreeing facts, stat tiles from the rendered DOM; a **Show sources
+audit** per card (label-only is a plan step, a type with no source field is a UX gate); the
+Compare rows that move; and a **dropped-fact walk** where the user decides, per fact, between
+keep-year-tagged-with-a-verify-flag and remove. It writes records with dated Method entries,
+checks every new record title against `RULES` so none slugifies into an unapproved card, and
+hands a two-phase brief to `/plan`. `--links-only` sweeps every school's citations and names
+the ones due a full pass: run it quarterly and whenever a live Latest News section shows its
+error state. It is the app against the school's site; `/consistency-self-scan` is the app
+against itself. It never edits app code, never touches the relay Worker and never deploys.
+
+See [`.claude/skills/site-recheck/SKILL.md`](.claude/skills/site-recheck/SKILL.md).
+
 ## Student-name standard (required)
 
 **⛔ Never expose the name of a student who is not an athlete (HARD rule, user 2026-11-22:
