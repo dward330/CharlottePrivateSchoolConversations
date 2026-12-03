@@ -1,7 +1,7 @@
 ---
 name: pdrevamp
 title: Providence Day website revamp — repoint every citation, fix the moved news board, refresh every card the new site changed
-status: in-progress
+status: english-done
 phases: 2
 created: 2026-12-03
 branch: feat/pdrevamp
@@ -712,3 +712,46 @@ Deviations from the steps, each deliberate:
   Competitive Clubs headline now reads "Seventeen clubs compete, in five clusters".
 - **Club source links sized 12px** to match every other sources row (`.catalog-src` and
   `.clubrow-src` set the size only on their text span).
+
+### Adversarial review 2026-12-03
+
+**Pass 1** (commit reviewed `a5644f00`): 14 found, 14 confirmed, 0 rejected, 14 fixed, 0
+declined. Reviewer severities: 4 should-fix, 10 minor.
+
+- #1 (R1) should-fix — December Signing Up events had no record; two Global Education events
+  sat under a "Global Studies Diploma" heading: **fixed** (calendar record; group retitled).
+- #2 (R2) should-fix — glued fee-document URL in the After School Redesign Research record's
+  chunk: **fixed**.
+- #3 (R3) should-fix — `check:chrome` cannot see the new chrome key: **fixed** (Implementation
+  notes; Phase 2 step and checkbox repointed in pass 2).
+- #4 (R4) should-fix — deviations not written down: **fixed** (Implementation notes).
+- #5 (R5) minor — counseling subhead "names" vs note: **fixed** ("has named").
+- #6 (R6) minor — STEM row omitted LEGO League: **fixed** (six programs; headline 16 → 17).
+- #7 (R7) minor — "business micro-credential": **fixed** ("entrepreneurship").
+- #8 (R8) minor — README `~375`: **fixed**.
+- #9 (R9) minor — College Decisions record "about 176": **fixed** (re-read recorded).
+- #10 (R10) minor — Method URLs with trailing punctuation: **fixed**.
+- #11 (R11) minor — INDEX row "six athletics-site links": **fixed**.
+- #12 (R12) minor — SKILLS.md not updated: **fixed**.
+- #13 (R13) minor — financial-aid chunk count 2 → 3: **fixed** (Implementation notes).
+- #14 (R14) minor — "travel or hosting" source note: **fixed**.
+
+Two user requests landed in the same fix diff and were reviewed in pass 2: source links on
+the Club Catalog and the club rows (UX-approved), and removing athlete college-move notes from
+every College Pipeline card.
+
+**Pass 2** (fix diff `a5644f00..f439a271`): 8 found, 8 confirmed, 0 rejected, 8 fixed, 0
+declined. Severities: 1 must-fix, 2 should-fix, 5 minor.
+
+- #1 (R1) must-fix — Cannon's funnel note still carried a college move: **fixed**.
+- #2 (R2) should-fix — Carmel Christian's funnel and ranked-recruits text carried three college
+  moves: **fixed** (each now names only the college committed to out of Carmel).
+- #3 (R4) should-fix — DECA and HOSA news links in no record: **fixed** (Method entry in the
+  IDEAS clubs record; both opened in a browser).
+- #4 (R3) minor — Charlotte Catholic "based on his commitment": **fixed**.
+- #5 (R5) minor — Business row link label over-claimed: **fixed** ("(DECA)").
+- #6 (R6) minor — "Upper School ·" on the mixed GSD & Global Education group: **fixed**.
+- #7 (R7) minor — record list order vs its Method line: **fixed**.
+- #8 (R8) minor — plan Phase 2 still named `check:chrome`: **fixed**.
+
+**Fixed, not re-reviewed:** all eight pass-2 fixes (commit `94daa8a8`). **Open:** none.
