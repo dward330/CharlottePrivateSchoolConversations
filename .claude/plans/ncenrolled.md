@@ -315,3 +315,53 @@ UI chrome only. No overlay work: this plan changes no research prose.
   **Default:** print `—` and use the default note wording.
 - **Should the five-year enrolled count be hidden when any fall in its window is blank?**
   Owner: the user, at the English review. **Default:** show it, counting published falls only.
+
+## Implementation notes
+
+Phase 1 built 2026-12-03 on `feat/ncenrolled`.
+
+- **Step 2 finding: a blank Enrolled cell is zero enrolled.** The *About the Dashboard* tab
+  has no rule on small or withheld counts. Charlotte Catholic × UNC Greensboro shows a blank
+  Enrolled cell in Fall 2019 and Fall 2026, and in both columns the dashboard's own
+  `Yield Rate (Enrolled/Admitted)` row reads `0.0%`; counts of 1 are printed elsewhere.
+  Recorded as a dated `## Method` entry in the Charlotte Catholic record. The card still
+  prints `—` (plan decision), but **the user chose the note's last sentence to say so**
+  (2026-12-03): "A dash means the state’s dashboard lists no students from this school as
+  enrolled that fall." (replacing the default "shows no enrolled count for that fall").
+- **Five-year enrolled with a blank fall in the window: shown** (user, 2026-12-03, the
+  plan's default), summing the published falls.
+- **The 5-yr column is 180px, not 110px** (step 8, user-approved with the design). With
+  three counts the 110px track wrapped the line mid-phrase ("· 90 / enrolled"); 180px keeps
+  it on one line. The mid-breakpoint `min-width` is therefore 820px (660 + 80 for Enrolled
+  + 70 for the wider 5-yr track), not 740px. `.cs-5yr-note` stays `nowrap` at desktop.
+- **Added at the user's request (2026-12-03): an "Enrolled: N" line under each nc-admit
+  Compare cell**, below `admitted / applied`, 12px muted (`.mark-sub-enrolled`), new chrome
+  key `compare.ncAdmitCellEnrolledLine` ("Enrolled: {{enrolled}}"). A blank cell reads
+  "Enrolled: —", never 0, so every school in a row has the same three lines; the hover
+  tip still omits its Enrolled line when the count is a dash. This changes the plan's
+  decision that "the cell's value and sub-line do not change" only by adding a separate,
+  labelled line: the value and the `admitted / applied` line are untouched, so the fraction
+  is still never read as three numbers. Designed first in `Compare Schools.dc.html`, then
+  built. Phase 2 therefore translates **five** keys, not four.
+- **No isolate helper was needed** (step 7). The neighbouring chrome figures (the
+  `ncFiveYearCounts` line, `sections.ncLedgerTerm`, the cell tips) interpolate single
+  figures without an isolate; the new keys do the same. Phase 2's `fa` browser check covers it.
+- **Neither NC skill was edited** (step 10): neither lists the card's columns or the fields
+  `nc:report` prints (it prints any changed field generically). So `SKILLS.md` and the
+  Skills Guide artifact are unchanged.
+- **`check:ncsource` count: 825 → 957** (two fields × six universities × 11 schools). 825 is
+  the structural count of the old `pairs()` (75 per school); the old script could not be run
+  against `main`'s data in isolation. The negative test (Cannon × UNC-Chapel Hill `enrolled`
+  set to `999`) failed naming `cannon: unc-chapel-hill.enrolled`, exit 1, then restored.
+- **`DATA-SCHEMA.md` rule count:** the `ncAdmissions` block said "Four rules" over five
+  bullets; with the new Enrolled bullet it now says "Six".
+- **Design files.** Both were designed in the project before the build (written through a
+  helper agent because the write API takes inline data only; each verified byte for byte by
+  `design:verify`). Re-captured from the built app at `de39229f`. The standard Compare
+  capture folds the six nc-admit rows into "+11 more in the app" (an unfolded capture is
+  87.7 KB, over the largest proven write), so the re-captured `Compare Schools.dc.html`
+  carries a labelled block with the six nc-admit rows taken verbatim from an unfolded
+  capture of the same build, plus the two cell tips shown open (tips are popovers, which a
+  static capture drops). `app-css/` chunks 2–4 were re-written for the new rules.
+- **Step 14: the PR is not opened in Phase 1.** `/implement` keeps a two-phase plan's branch
+  open across the English review and opens one PR after Phase 2; the branch is pushed.
