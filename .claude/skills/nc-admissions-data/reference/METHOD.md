@@ -232,8 +232,8 @@ Use `Page.captureScreenshot` and read the values from the image. Close the dropd
 first (click empty space) or it overlaps the table.
 
 > **TRAP — a blank Enrolled cell still shows a 0.0% yield** beneath it (seen 2026-12-01,
-> Carmel Christian × UNC-Chapel Hill, Fall 2025). The yield row computes from a missing
-> numerator, so a parser that reads the yield back into Enrolled writes `0`. Record the
+> Carmel Christian × UNC-Chapel Hill, Fall 2025). The yield row reads 0.0% under the
+> blank, so a parser that reads the yield back into Enrolled writes `0`. Record the
 > cell as `—`, never `0`: the 2026-08-19 Carmel record got this wrong, and the
 > 2026-12-01 refresh corrected it. The record is the evidence and must match the screen.
 > What the blank MEANS was settled 2026-12-03 (plan `ncenrolled`, Charlotte Catholic
