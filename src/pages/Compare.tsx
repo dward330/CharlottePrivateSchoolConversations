@@ -132,7 +132,7 @@ function ncAdmitFor(vm: ValueMetric, slug: string) {
   const nc = collegeSupportProgram(slug)?.ncAdmissions
   const u = nc?.universities.find((x) => `nc-admit-${x.key}` === vm.key)
   if (!nc?.latestTerm || !u) return null
-  return { term: nc.latestTerm, university: u.name, applied: u.applied, admitted: u.accepted }
+  return { term: nc.latestTerm, university: u.name, applied: u.applied, admitted: u.accepted, enrolled: u.enrolled }
 }
 
 /** The row-header tip. `check:ncrows` holds every school to one shared term,
@@ -721,6 +721,19 @@ export function Compare({ topic, schools }: Props) {
                                           school: s.name,
                                         })}
                                       </span>
+                                      {/* Enrolled (plan `ncenrolled`): a count only, and left out
+                                          when the dashboard shows none ('—'), so the tip never
+                                          prints a dash or a zero. The cell's value and its
+                                          `admitted / applied` line do not change. */}
+                                      {cellTip.enrolled && cellTip.enrolled !== '—' && (
+                                        <span className="tip-body">
+                                          {t('compare.ncAdmitCellEnrolled', {
+                                            ...cellTip,
+                                            enrolled: localizeMoneyText(cellTip.enrolled),
+                                            school: s.name,
+                                          })}
+                                        </span>
+                                      )}
                                     </TopLayerTip>
                                   ) : vm.scores?.[s.slug] ? (
                                     <ScoreStack
