@@ -156,10 +156,12 @@
     "cupTipKind": "Sa li ye",
     "ncAdmitLabel": "To admisyon (otòn {{term}}) — {{university}}",
     "ncAdmitTipKind": "Otòn {{term}} · dènye ane ki pibliye",
-    "ncAdmitTip": "Pousantaj aplikan pwòp chak lekòl ke {{university}} te admèt pou otòn {{term}}, ane ki pi resan sou tablo admisyon sistèm UNC pibliye a. Anba chak to: admèt / aplike.",
+    "ncAdmitTip": "Pousantaj aplikan pwòp chak lekòl ke {{university}} te admèt pou otòn {{term}}, ane ki pi resan sou tablo admisyon sistèm UNC pibliye a. Anba chak to: admèt / aplike, epi konbyen ki te enskri. Yon tirè vle di tablo eta a pa montre okenn.",
     "ncAdmitCellKind": "Admisyon otòn {{term}} · {{university}}",
     "ncAdmitCellAdmitted": "Admèt: {{admitted}} — elèv {{school}} ke {{university}} te admèt pou otòn {{term}}",
     "ncAdmitCellApplied": "Aplike: {{applied}} — tout elèv {{school}} ki te aplike la",
+    "ncAdmitCellEnrolled": "Enskri: {{enrolled}} — elèv {{school}} ki te kòmanse nan {{university}} nan otòn {{term}}",
+    "ncAdmitCellEnrolledLine": "Enskri: {{enrolled}}",
     "sportsMatrix": {
       "group": "Espò yo ofri",
       "yes": "Wi",
@@ -612,9 +614,12 @@
     "ncUniversity": "Inivèsite",
     "ncApplied": "Aplikasyon",
     "ncAccepted": "Aksepte",
+    "ncEnrolled": "Enskri",
     "ncAdmitRate": "To admisyon soti nan {{school}}",
     "ncFiveYear": "Mwayèn 5 an",
-    "ncFiveYearCounts": "{{applied}} aplikasyon · {{accepted}} aksepte"
+    "ncFiveYearCounts": "{{applied}} aplikasyon · {{accepted}} aksepte",
+    "ncFiveYearCountsEnrolled": "{{applied}} aplikasyon · {{accepted}} aksepte · {{enrolled}} enskri",
+    "ncEnrolledNote": "Enskri se konbyen elèv lekòl sa a ki te kòmanse nan inivèsite sa a nan otòn {{term}}. Yon elèv ka aksepte nan plizyè inivèsite, men li enskri nan yon sèl. Yon tirè vle di tablo eta a pa montre okenn elèv lekòl sa a ki te enskri otòn sa a, oswa, nan kolòn Mwayèn 5 an an, nan okenn nan senk otòn sa yo."
   },
   "cards": {
     "admissions.guide": "Gid aplikasyon klas pa klas — TK/K · 1–5 · 6–12",

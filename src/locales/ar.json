@@ -188,10 +188,12 @@
     "cupTipKind": "ما هي",
     "ncAdmitLabel": "نسبة القبول (خريف {{term}}) — {{university}}",
     "ncAdmitTipKind": "خريف {{term}} · أحدث سنة منشورة",
-    "ncAdmitTip": "نسبة المتقدمين من كل مدرسة الذين قبلتهم {{university}} لخريف {{term}}، وهي أحدث سنة في لوحة بيانات القبول التي ينشرها نظام UNC. تحت كل نسبة: المقبولون / المتقدمون.",
+    "ncAdmitTip": "نسبة المتقدمين من كل مدرسة الذين قبلتهم {{university}} لخريف {{term}}، وهي أحدث سنة في لوحة بيانات القبول التي ينشرها نظام UNC. تحت كل نسبة: المقبولون / المتقدمون، ثم عدد المسجلين. تعني الشرطة أن لوحة بيانات الولاية لا تُدرج أحدًا.",
     "ncAdmitCellKind": "قبول خريف {{term}} · {{university}}",
     "ncAdmitCellAdmitted": "المقبولون: {{admitted}} — طلاب {{school}} الذين قبلتهم {{university}} لخريف {{term}}",
     "ncAdmitCellApplied": "المتقدمون: {{applied}} — جميع طلاب {{school}} الذين تقدموا إليها",
+    "ncAdmitCellEnrolled": "المسجلون: {{enrolled}} — طلاب {{school}} الذين بدأوا الدراسة في {{university}} في خريف {{term}}",
+    "ncAdmitCellEnrolledLine": "المسجلون: {{enrolled}}",
     "sportsMatrix": {
       "group": "الرياضات المتاحة",
       "yes": "نعم",
@@ -692,9 +694,12 @@
     "ncUniversity": "الجامعة",
     "ncApplied": "الطلبات",
     "ncAccepted": "المقبولون",
+    "ncEnrolled": "المسجلون",
     "ncAdmitRate": "نسبة القبول من {{school}}",
     "ncFiveYear": "متوسط 5 سنوات",
-    "ncFiveYearCounts": "{{applied}} طلب · {{accepted}} مقبول"
+    "ncFiveYearCounts": "{{applied}} طلب · {{accepted}} مقبول",
+    "ncFiveYearCountsEnrolled": "{{applied}} طلب · {{accepted}} مقبول · {{enrolled}} مسجل",
+    "ncEnrolledNote": "المسجلون هم عدد طلاب هذه المدرسة الذين بدأوا الدراسة في تلك الجامعة في خريف {{term}}. قد تقبل عدة جامعات الطالب نفسه، لكنه يسجل في جامعة واحدة. تعني الشرطة أن لوحة بيانات الولاية لا تُدرج أي طالب من هذه المدرسة مسجلًا في ذلك الخريف، أو في عمود متوسط 5 سنوات، في أي من تلك الخريفات الخمسة."
   },
   "cards": {
     "admissions.guide": "دليل التقديم حسب الصف — TK/K · 1–5 · 6–12",

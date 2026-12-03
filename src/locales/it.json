@@ -156,10 +156,12 @@
     "cupTipKind": "Che cos’è",
     "ncAdmitLabel": "Tasso di ammissione (autunno {{term}}) — {{university}}",
     "ncAdmitTipKind": "Autunno {{term}} · ultimo anno pubblicato",
-    "ncAdmitTip": "La quota dei candidati di ciascuna scuola che {{university}} ha ammesso per l'autunno {{term}}, l'anno più recente nella dashboard delle ammissioni pubblicata dal sistema UNC. Sotto ogni tasso: ammessi / candidati.",
+    "ncAdmitTip": "La quota dei candidati di ciascuna scuola che {{university}} ha ammesso per l'autunno {{term}}, l'anno più recente nella dashboard delle ammissioni pubblicata dal sistema UNC. Sotto ogni tasso: ammessi / candidati, poi quanti si sono iscritti. Un trattino indica che la dashboard dello Stato non ne riporta nessuno.",
     "ncAdmitCellKind": "Ammissioni autunno {{term}} · {{university}}",
     "ncAdmitCellAdmitted": "Ammessi: {{admitted}} — studenti di {{school}} ammessi da {{university}} per l'autunno {{term}}",
     "ncAdmitCellApplied": "Candidati: {{applied}} — tutti gli studenti di {{school}} che vi hanno presentato domanda",
+    "ncAdmitCellEnrolled": "Iscritti: {{enrolled}} — studenti di {{school}} che hanno iniziato a {{university}} nell'autunno {{term}}",
+    "ncAdmitCellEnrolledLine": "Iscritti: {{enrolled}}",
     "sportsMatrix": {
       "group": "Sport offerti",
       "yes": "Sì",
@@ -609,9 +611,12 @@
     "ncUniversity": "Università",
     "ncApplied": "Domande",
     "ncAccepted": "Ammessi",
+    "ncEnrolled": "Iscritti",
     "ncAdmitRate": "Tasso di ammissione da {{school}}",
     "ncFiveYear": "Media 5 anni",
-    "ncFiveYearCounts": "{{applied}} domande · {{accepted}} ammessi"
+    "ncFiveYearCounts": "{{applied}} domande · {{accepted}} ammessi",
+    "ncFiveYearCountsEnrolled": "{{applied}} domande · {{accepted}} ammessi · {{enrolled}} iscritti",
+    "ncEnrolledNote": "Iscritti indica quanti studenti di questa scuola hanno iniziato in quell'università nell'autunno {{term}}. Uno studente può essere ammesso da più università e si iscrive a una sola. Un trattino indica che la dashboard dello Stato non riporta alcuno studente di questa scuola iscritto in quell'autunno o, nella colonna Media 5 anni, in nessuno di quei cinque autunni."
   },
   "cards": {
     "admissions.guide": "Guida alla domanda anno per anno — TK/K · 1–5 · 6–12",

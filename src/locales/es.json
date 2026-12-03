@@ -156,10 +156,12 @@
     "cupTipKind": "Qué es",
     "ncAdmitLabel": "Tasa de admisión (otoño de {{term}}) — {{university}}",
     "ncAdmitTipKind": "Otoño de {{term}} · último año publicado",
-    "ncAdmitTip": "La proporción de los propios solicitantes de cada colegio que {{university}} admitió para el otoño de {{term}}, el año más reciente del panel de admisiones publicado por el sistema UNC. Debajo de cada tasa: admitidos / solicitantes.",
+    "ncAdmitTip": "La proporción de los propios solicitantes de cada colegio que {{university}} admitió para el otoño de {{term}}, el año más reciente del panel de admisiones publicado por el sistema UNC. Debajo de cada tasa: admitidos / solicitantes y luego cuántos se matricularon. Un guion significa que el panel del estado no registra ninguno.",
     "ncAdmitCellKind": "Admisiones de otoño de {{term}} · {{university}}",
     "ncAdmitCellAdmitted": "Admitidos: {{admitted}} — estudiantes de {{school}} a quienes {{university}} admitió para el otoño de {{term}}",
     "ncAdmitCellApplied": "Solicitantes: {{applied}} — todos los estudiantes de {{school}} que presentaron solicitud allí",
+    "ncAdmitCellEnrolled": "Matriculados: {{enrolled}} — estudiantes de {{school}} que empezaron en {{university}} en el otoño de {{term}}",
+    "ncAdmitCellEnrolledLine": "Matriculados: {{enrolled}}",
     "sportsMatrix": {
       "group": "Deportes ofrecidos",
       "yes": "Sí",
@@ -608,9 +610,12 @@
     "ncUniversity": "Universidad",
     "ncApplied": "Solicitudes",
     "ncAccepted": "Admitidos",
+    "ncEnrolled": "Matriculados",
     "ncAdmitRate": "Tasa de admisión desde {{school}}",
     "ncFiveYear": "Media 5 años",
-    "ncFiveYearCounts": "{{applied}} solicitudes · {{accepted}} admitidos"
+    "ncFiveYearCounts": "{{applied}} solicitudes · {{accepted}} admitidos",
+    "ncFiveYearCountsEnrolled": "{{applied}} solicitudes · {{accepted}} admitidos · {{enrolled}} matriculados",
+    "ncEnrolledNote": "Matriculados indica cuántos estudiantes de este colegio empezaron en esa universidad en el otoño de {{term}}. Un estudiante puede ser admitido en varias universidades y se matricula en una. Un guion significa que el panel del estado no registra ningún estudiante de este colegio matriculado ese otoño o, en la columna Media 5 años, en ninguno de esos cinco otoños."
   },
   "cards": {
     "admissions.guide": "Guía de solicitud grado por grado — TK/K · 1–5 · 6–12",
