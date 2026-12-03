@@ -1,11 +1,11 @@
 ---
 name: newsrelay
 title: Keep Latest News alive through Finalsite's bot challenge — 6-hour relay cache plus a 14-day last-good copy in Workers KV
-status: in-progress
+status: implemented
 phases: 1
 created: 2026-12-03
 branch: feat/newsrelay
-prs: []
+prs: [552]
 ---
 
 # Keep Latest News alive through Finalsite's bot challenge — 6-hour relay cache plus a 14-day last-good copy in Workers KV
