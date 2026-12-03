@@ -959,6 +959,13 @@ export const PATH_OVERRIDES = new Map([
   ['staff.verify[]', false],
   ['parents.verify[]', false],
   ['ask.verify[]', false],
+  // College Support's "Where the Class of … enrolled" block (plan `pdrevamp`).
+  // `classLabel` fills the {{classLabel}} slot of the translated chrome heading
+  // `sections.whereClassEnrolled`, so it must translate with it; `region` is a
+  // group heading ("North Carolina", "Southeast"). College `name`s stay skipped
+  // as identifiers, like the acceptance list.
+  ['outcomes.enrolled.classLabel', true],
+  ['outcomes.enrolled.groups[].region', true],
 ])
 
 /**

@@ -794,3 +794,45 @@ correct.
   dated Implementation note is the correction, as for the four other planning-time relay lines.
 
 **Fixed, not re-reviewed:** none. **Open:** the declined pass-5 note above (documentation only).
+
+### Phase 2 (locales), 2026-12-03
+
+Run in a fresh window on `feat/pdrevamp`, after the user approved the English.
+
+- **Two new field paths classified first.** The splice's extract stopped on
+  `outcomes.enrolled.classLabel` and `outcomes.enrolled.groups[].region`, both unclassified.
+  Both are prose and are now pinned as `PATH_OVERRIDES` in `scripts/i18n_fields.mjs` (path-scoped,
+  so no other module's `region` changes class). `classLabel` has to translate because it fills
+  `{{classLabel}}` in the translated heading. "Class of 2026" was already a translated unit, so
+  it came through as kept, not added.
+- **Splice:** 16,873 kept, 136 added, 108 dropped per locale, the same in all nine; the drops are
+  the edited units' predecessors. The `src/content` overlay needed nothing: 45 live blocks, 45
+  shipped, all verified by `check:live` gate 2.
+- **7 units carried by figure substitution** (paired by `at` path, skeleton-equal, each token
+  replaced exactly once): `~36:1`→`~35:1` (card and Compare), `249`→`218`, `50%`→`52%`, `72`→`73`,
+  `77`→`79`, grades `4–5`→`3–5`.
+- **129 units translated** per locale (one agent per locale, each writing its own output file
+  from the unit's new English, old English and reviewed old translation; applied by stamp).
+  Adjusted on review: `$27.8 million` follows each locale's shipped form (fr and ar had
+  drifted from it); Italian keeps "activity bus" in English like the rest of its Financial Aid
+  report; three Signing Up strings that ht/te/it left in English (`GSD & Global Education`,
+  `GSD Help Session`, the IGL dialogue line) were translated to the consensus pattern found by
+  `i18n:leaks`.
+- **Chrome:** `sections.whereClassEnrolled` added to the nine catalogs, worded to fit each
+  locale's existing "Class of 2026" (article gender in es/fr/it/ar); all ten carry the
+  `{{classLabel}}` slot (checked directly).
+- **Kept as is:** `check:digits` reports 5 units, all deliberate wording carried from reviewed
+  translations (ninth grade as a word in fa/it, "1:1s" as "individual meetings" in fr/it,
+  "3D" as a word in fa). The fa translations write `~` as حدود, the reviewed Farsi convention.
+- **Checks:** `npm run build` green (incl. `check:live` 0 stale, `check:runtime`, `check:schema`,
+  `check:cardlink`); `check:dates`, `check:moneytext`, `check:money`, `check:currency`,
+  `check:bidi`, `check:fa`, `check:hi`, `check:fr`, `check:chrome` pass; `check:sepdrift` clean in
+  all nine. `check:work` fails by design after a splice; verified by stamp against HEAD instead:
+  0 blank, 0 English changed, 0 kept translations altered, 1,224 new units.
+- **Browser (headless Chrome, built site):** the Providence Day page in es, fa and hi with every
+  card open shows no new unit's English, and the enrolled heading renders with the translated class
+  label (es/fr/ar checked by `textContent`, since `innerText` follows the CSS uppercase). Compare:
+  the five new qualifiers render translated in es, fa and hi, with no English.
+- **Render audits (full sweep, since locale catalogs changed):** `audit:daterender` — no
+  English-form date on any school, Compare or checklist page in all nine locales;
+  `audit:moneyrender` — no unlocalized `$` figure in es or fr.

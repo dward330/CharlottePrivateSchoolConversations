@@ -48,8 +48,7 @@
       "t": "Global Studies Diploma",
       "of": "e821fd65",
       "at": [
-        "providence-day:stats[2].label",
-        "providence-day:signup.groups[1].title"
+        "providence-day:stats[2].label"
       ]
     },
     {
@@ -673,45 +672,31 @@
       ]
     },
     {
-      "t": "लंदन में प्रदर्शन कलाएँ।",
-      "of": "49889d3f",
+      "t": "घर के क़रीब।",
+      "of": "402a7023",
       "at": [
         "providence-day:trips.alsoOnRecord[1].lead"
       ]
     },
     {
-      "t": "कलाओं में गहरी रुचि रखने वाले Upper School के छात्र प्रदर्शन कलाओं के इतिहास को जानने के लिए लंदन गए।",
-      "of": "c81e0cbb",
+      "t": "Upper School में अलास्का (\"Off the Map\") और प्यूर्टो रिको (\"Community, Culture, and Comida\"); Middle School में एरिज़ोना, कैलिफ़ोर्निया और अटलांटा में एक Round Square सम्मेलन।",
+      "of": "4b75324d",
       "at": [
         "providence-day:trips.alsoOnRecord[1].text"
-      ]
-    },
-    {
-      "t": "घर के क़रीब।",
-      "of": "402a7023",
-      "at": [
-        "providence-day:trips.alsoOnRecord[2].lead"
-      ]
-    },
-    {
-      "t": "Upper School में अलास्का (\"Off the Map\") और प्यूर्टो रिको (\"Community, Culture, and Comida\"); Middle School में एरिज़ोना, कैलिफ़ोर्निया, हवाई और अटलांटा में एक Round Square सम्मेलन।",
-      "of": "746005c6",
-      "at": [
-        "providence-day:trips.alsoOnRecord[2].text"
       ]
     },
     {
       "t": "पहले के वर्ष।",
       "of": "0308d435",
       "at": [
-        "providence-day:trips.alsoOnRecord[3].lead"
+        "providence-day:trips.alsoOnRecord[2].lead"
       ]
     },
     {
       "t": "स्कूल की 2014 की एक समाचार पोस्ट में एक शिक्षक की गर्मियों की तीन कला-इतिहास यात्राओं का वर्णन है: इटली, फ़्रांस, तथा ग्रीस और तुर्की। इसमें छात्रों की दक्षिण-पूर्व एशिया, कंबोडिया, थाईलैंड, दक्षिण अफ़्रीका और मोरक्को की यात्राओं का भी वर्णन है।",
       "of": "1612509a",
       "at": [
-        "providence-day:trips.alsoOnRecord[3].text"
+        "providence-day:trips.alsoOnRecord[2].text"
       ]
     },
     {
@@ -829,8 +814,8 @@
       ]
     },
     {
-      "t": "अटलांटा में Middle School का एक Round Square सम्मेलन (2023–24), और एरिज़ोना, कैलिफ़ोर्निया और हवाई की यात्राएँ",
-      "of": "c5ae190b",
+      "t": "अटलांटा में Middle School का एक Round Square सम्मेलन (2023–24), और एरिज़ोना और कैलिफ़ोर्निया की यात्राएँ",
+      "of": "e43c3ac2",
       "at": [
         "providence-day:start.divisions[1].items[1]"
       ]
@@ -1155,8 +1140,8 @@
       ]
     },
     {
-      "t": "कक्षा 9–12 के लिए एक वैकल्पिक दूसरा डिप्लोमा — वैश्विक विषयों के कोर्स, एक ही भाषा के चार वर्ष, यात्रा या मेज़बानी, और एक Global Leadership कोर्स।",
-      "of": "f638baf2",
+      "t": "कक्षा 9–12 के लिए एक वैकल्पिक दूसरा डिप्लोमा — वैश्विक विषयों के कोर्स, एक ही भाषा के चार वर्ष, यात्रा या मेज़बानी, और Advanced Global Leadership Capstone।",
+      "of": "b35ef17e",
       "at": [
         "providence-day:credential.headline"
       ]
@@ -1169,8 +1154,8 @@
       ]
     },
     {
-      "t": "छात्र आम तौर पर कक्षा 9 में शुरुआत करते हैं, और कुछ परिस्थितियों में Upper School में बाद में भी जुड़ सकते हैं।",
-      "of": "79bbcb48",
+      "t": "कक्षा 9 का हर छात्र पात्र है। कक्षा 10 के ज़्यादातर छात्र अब भी जुड़ सकते हैं, अगर उन्होंने कक्षा 9 में कोई विश्व भाषा पढ़ी हो। कक्षा 11 में जुड़ना शर्तों पर निर्भर है, आम तौर पर किसी transfer छात्र के लिए।",
+      "of": "fcae5e84",
       "at": [
         "providence-day:credential.intro.muted"
       ]
@@ -1197,94 +1182,101 @@
       ]
     },
     {
-      "t": "Global Civics (वैश्विक नागरिकशास्त्र)",
-      "of": "00be0da1",
+      "t": "Global Civics (वैश्विक नागरिकशास्त्र; कक्षा 9, 1 क्रेडिट)",
+      "of": "653f1ab6",
       "at": [
         "providence-day:credential.required[0]"
       ]
     },
     {
-      "t": "World History (या AP World History)",
-      "of": "b01d4166",
+      "t": "World History या AP World History (1 क्रेडिट)",
+      "of": "cad01e68",
       "at": [
         "providence-day:credential.required[1]"
       ]
     },
     {
-      "t": "Comparative Government (तुलनात्मक शासन)",
-      "of": "2e1615e5",
+      "t": "Comparative Government & Politics (तुलनात्मक शासन और राजनीति; 0.5 क्रेडिट)",
+      "of": "3ff6490f",
       "at": [
         "providence-day:credential.required[2]"
       ]
     },
     {
-      "t": "एक ही World Language के 4 वर्ष",
-      "of": "a2918bb1",
+      "t": "दो Global Studies नामित कोर्स (1 क्रेडिट)",
+      "of": "1276fdd2",
       "at": [
         "providence-day:credential.required[3]"
       ]
     },
     {
-      "t": "2 Global Studies कोर्स",
-      "of": "8f7a0cdb",
+      "t": "एक ही विश्व भाषा के 4 वर्ष",
+      "of": "11ea07f3",
       "at": [
         "providence-day:credential.required[4]"
       ]
     },
     {
-      "t": "2.5 GSD वैकल्पिक क्रेडिट",
-      "of": "40f9a0c3",
+      "t": "GSD वैकल्पिक विषयों के 2.5 क्रेडिट",
+      "of": "6c5db81d",
       "at": [
         "providence-day:credential.required[5]"
       ]
     },
     {
-      "t": "Global Leadership (वैश्विक नेतृत्व)",
-      "of": "1ef1e3a5",
+      "t": "Advanced Global Leadership Capstone (कक्षा 12, 0.5 क्रेडिट)",
+      "of": "b9a0a447",
       "at": [
         "providence-day:credential.required[6]"
+      ]
+    },
+    {
+      "t": "एक GSD डिजिटल portfolio, जिसके प्रमाण एक Mastery Learning Record में भेजे जाते हैं",
+      "of": "130cc5fd",
+      "at": [
+        "providence-day:credential.beyond[0]"
+      ]
+    },
+    {
+      "t": "7 में से 5 वैश्विक दक्षताओं में निपुणता, हर एक को Emerging, Developing या Established आँका जाता है",
+      "of": "4050688d",
+      "at": [
+        "providence-day:credential.beyond[1]"
+      ]
+    },
+    {
+      "t": "ये सात: Explore Multiple Perspectives · Identify Issues · Appreciate Culture · Solve Problems · Live Sustainably · Take Action · Promote Diplomacy",
+      "of": "348b84d4",
+      "at": [
+        "providence-day:credential.beyond[2]"
+      ]
+    },
+    {
+      "t": "साल में लगभग छह चिंतन-पोस्ट",
+      "of": "8bae5254",
+      "at": [
+        "providence-day:credential.beyond[3]"
+      ]
+    },
+    {
+      "t": "वैश्विक वक्ता, छात्र संवाद, सांस्कृतिक कार्यक्रम, सम्मेलन और Model UN जैसे क्लब, सभी गिने जाते हैं",
+      "of": "7feb3155",
+      "at": [
+        "providence-day:credential.beyond[4]"
       ]
     },
     {
       "t": "विदेश यात्रा करना और/या आदान-प्रदान छात्रों की मेज़बानी करना",
       "of": "9a949d7a",
       "at": [
-        "providence-day:credential.beyond[0]"
-      ]
-    },
-    {
-      "t": "स्थानीय वैश्विक वक्ता कार्यक्रमों में भाग लेना",
-      "of": "49eb8f9b",
-      "at": [
-        "providence-day:credential.beyond[1]"
-      ]
-    },
-    {
-      "t": "साथियों के सामने अपने वैश्विक अनुभव प्रस्तुत करना",
-      "of": "81f13b9a",
-      "at": [
-        "providence-day:credential.beyond[2]"
-      ]
-    },
-    {
-      "t": "नागरिक पहल करना",
-      "of": "eb0394d3",
-      "at": [
-        "providence-day:credential.beyond[3]"
-      ]
-    },
-    {
-      "t": "Model UN, Round Square, Future Problem Solvers या World Quest",
-      "of": "5adb6f21",
-      "at": [
-        "providence-day:credential.beyond[4]"
-      ]
-    },
-    {
-      "t": "एक व्यक्तिगत पोर्टफ़ोलियो, साथ में वैकल्पिक Global Ambassador सम्मान (2021 से)",
-      "of": "6f61303a",
-      "at": [
         "providence-day:credential.beyond[5]"
+      ]
+    },
+    {
+      "t": "एक वैकल्पिक Global Ambassador Pathway, जिसे junior वर्ष तक चुनना होता है",
+      "of": "b6ccb3d5",
+      "at": [
+        "providence-day:credential.beyond[6]"
       ]
     },
     {
@@ -1417,8 +1409,8 @@
       ]
     },
     {
-      "t": "2006 से Global Educator Certificate में भाषा अध्ययन और कम से कम दो अलग-अलग देशों और संस्कृतियों की यात्रा शामिल रही है। इसमें सीखी गई बातों को स्कूल के साथ साझा करना भी शामिल है। Global Map पर दर्ज शिक्षकों की यात्राओं में शामिल हैं: उरुग्वे · दक्षिण कोरिया · स्विट्ज़रलैंड · इज़राइल · इटली और मध्य यूरोप · जर्मनी · मोरक्को · जापान · थाईलैंड",
-      "of": "eac397a7",
+      "t": "2006 से Global Educator Certificate में भाषा अध्ययन और कम से कम दो अलग-अलग देशों और संस्कृतियों की यात्रा शामिल रही है। इसमें सीखी गई बातों को स्कूल के साथ साझा करना भी शामिल है। Global Map पर दर्ज शिक्षकों की यात्राओं में शामिल हैं: उरुग्वे · दक्षिण कोरिया · स्विट्ज़रलैंड · इज़राइल · इटली और मध्य यूरोप · जर्मनी · इंग्लैंड (Oxford) · वेल्स · मोरक्को · जापान · थाईलैंड · आइसलैंड",
+      "of": "a998f516",
       "at": [
         "providence-day:network.rows[0].text"
       ]
@@ -1438,22 +1430,22 @@
       ]
     },
     {
-      "t": "ग्रीष्म 2027 की यात्राओं के लिए पंजीकरण 16 अक्टूबर को खुलता है और 2 नवंबर को बंद होता है, बीच में एक ऑनलाइन सूचना सत्र होता है, और नए GSD छात्रों के लिए अनिवार्य ओरिएंटेशन होते हैं।",
-      "of": "99540bf1",
+      "t": "ग्रीष्म 2027 की यात्राओं के लिए पंजीकरण 16 अक्टूबर से 2 नवंबर तक चला, और बीच में एक ऑनलाइन सूचना सत्र हुआ। GSD छात्र साल भर मिलते हैं।",
+      "of": "32f2c4ac",
       "at": [
         "providence-day:signup.headline"
       ]
     },
     {
-      "t": "वैश्विक यात्राओं के लिए पंजीकरण 16 अक्टूबर 2026 को खुलता है और 2 नवंबर को बंद होता है, जब नॉन-रिफ़ंडेबल जमा राशि और आर्थिक सहायता का कोई भी आवेदन भी जमा करना होता है।",
-      "of": "dd50e911",
+      "t": "वैश्विक यात्राओं के लिए पंजीकरण 16 अक्टूबर 2026 को खुला और 2 नवंबर को बंद हुआ, जब नॉन-रिफ़ंडेबल जमा राशि और आर्थिक सहायता का कोई भी आवेदन भी जमा करना था।",
+      "of": "8157e3c7",
       "at": [
         "providence-day:signup.intro.strong"
       ]
     },
     {
-      "t": "यात्रा से जुड़े पहले दो कार्यक्रम स्कूल के Global Education कैलेंडर में हैं; बाकी अंतिम तिथियाँ 2027 की यात्राओं के पेजों से ली गई हैं और अभी कैलेंडर में नहीं हैं। वैश्विक यात्राएँ Middle School और Upper School के छात्रों के लिए हैं; GSD कार्यक्रम इस प्रोग्राम में शामिल Upper School के छात्रों के लिए हैं, जो आम तौर पर कक्षा 9 में इसे शुरू करते हैं। 2027 की चार प्रकाशित यात्राओं में से जापान, आइसलैंड और फ़्रांस की यात्राएँ उन छात्रों के लिए हैं जो पंजीकरण के समय कक्षा 9–11 में हों, और स्विट्ज़रलैंड की यात्रा कक्षा 6–8 के लिए है। पंजीकरण के समय एक नॉन-रिफ़ंडेबल जमा राशि देनी होती है, और बाक़ी रक़म एक बार में पूरी या दो किस्तों में चुकाई जा सकती है। जापान और आइसलैंड की यात्राओं में 10 से 16 छात्र, स्विट्ज़रलैंड में 10 से 14 और फ़्रांस में 8 से 14 छात्र जाते हैं, उसके बाद प्रतीक्षा सूची रहती है। Providence Day में किसी छात्र के पूरे समय के दौरान एक वैश्विक यात्रा के लिए सीमित आर्थिक सहायता उपलब्ध है।",
-      "of": "f435c5a5",
+      "t": "यात्रा से जुड़े पहले दो कार्यक्रम स्कूल के Global Education कैलेंडर में थे; बाकी अंतिम तिथियाँ 2027 की यात्राओं के पेजों से ली गई हैं, जिन्हें स्कूल ने पंजीकरण बंद होने के बाद हटा दिया। वैश्विक यात्राएँ Middle School और Upper School के छात्रों के लिए हैं; GSD कार्यक्रम इस प्रोग्राम में शामिल Upper School के छात्रों के लिए हैं, जो आम तौर पर कक्षा 9 में इसे शुरू करते हैं। 2027 की चार प्रकाशित यात्राओं में से जापान, आइसलैंड और फ़्रांस की यात्राएँ उन छात्रों के लिए हैं जो पंजीकरण के समय कक्षा 9–11 में हों, और स्विट्ज़रलैंड की यात्रा कक्षा 6–8 के लिए है। पंजीकरण के समय एक नॉन-रिफ़ंडेबल जमा राशि देनी होती है, और बाक़ी रक़म एक बार में पूरी या दो किस्तों में चुकाई जा सकती है। जापान और आइसलैंड की यात्राओं में 10 से 16 छात्र, स्विट्ज़रलैंड में 10 से 14 और फ़्रांस में 8 से 14 छात्र जाते हैं, उसके बाद प्रतीक्षा सूची रहती है। Providence Day में किसी छात्र के पूरे समय के दौरान एक वैश्विक यात्रा के लिए सीमित आर्थिक सहायता उपलब्ध है।",
+      "of": "af0f682c",
       "at": [
         "providence-day:signup.intro.muted"
       ]
@@ -1624,22 +1616,29 @@
       ]
     },
     {
-      "t": "Upper School · GSD छात्र",
-      "of": "e16f9fa6",
+      "t": "GSD और Global Education",
+      "of": "bc0aff68",
+      "at": [
+        "providence-day:signup.groups[1].title"
+      ]
+    },
+    {
+      "t": "Global Education कैलेंडर, दिसंबर 2026",
+      "of": "e7df6975",
       "at": [
         "providence-day:signup.groups[1].note"
       ]
     },
     {
-      "t": "29 सितंबर 2026 · दोपहर 1:15–2:15",
-      "of": "57af6565",
+      "t": "1 दिसंबर 2026 · सुबह 10:25–10:45",
+      "of": "8c79438b",
       "at": [
         "providence-day:signup.groups[1].events[0].when"
       ]
     },
     {
-      "t": "GSD Donuts and Discussions: Promote Diplomacy!",
-      "of": "650ae345",
+      "t": "GSD सहायता सत्र",
+      "of": "b0375a4c",
       "at": [
         "providence-day:signup.groups[1].events[0].name"
       ]
@@ -1648,40 +1647,69 @@
       "t": "Upper School · GSD छात्र, कक्षा 9–12",
       "of": "244d8a61",
       "at": [
-        "providence-day:signup.groups[1].events[0].audience"
+        "providence-day:signup.groups[1].events[0].audience",
+        "providence-day:signup.groups[1].events[1].audience"
       ]
     },
     {
-      "t": "2 अक्टूबर 2026 · दोपहर 1:00–2:00",
-      "of": "ef5ea89d",
+      "t": "2 दिसंबर 2026 · दोपहर 1:15–2:00",
+      "of": "db86de50",
       "at": [
         "providence-day:signup.groups[1].events[1].when"
       ]
     },
     {
-      "t": "नए GSD छात्रों का अंतिम अनिवार्य ओरिएंटेशन #3",
-      "of": "21173435",
+      "t": "GSD Student Leadership Board की बैठक",
+      "of": "59375dbc",
       "at": [
         "providence-day:signup.groups[1].events[1].name"
       ]
     },
     {
-      "t": "Upper School · नए GSD छात्र, आम तौर पर कक्षा 9",
-      "of": "199ae5b7",
+      "t": "बोर्ड हर दूसरे बुधवार, दोपहर 1:15–2:00 बजे मिलता है",
+      "of": "6ffc2ca4",
       "at": [
-        "providence-day:signup.groups[1].events[1].audience"
+        "providence-day:signup.groups[1].events[1].detail"
       ]
     },
     {
-      "t": "72 मूल देशों के परिवार, पाँच विश्व भाषाएँ, जिनमें से तीन TK से, और अभिभावकों द्वारा चलाई जाने वाली सांस्कृतिक उत्सवों की एक श्रृंखला, जिसमें रिकॉर्ड भीड़ जुटी।",
-      "of": "e34a5f5f",
+      "t": "3 दिसंबर 2026 · दोपहर 3:00–4:00",
+      "of": "9ba69d67",
+      "at": [
+        "providence-day:signup.groups[1].events[2].when"
+      ]
+    },
+    {
+      "t": "IGL छात्र संवाद: \"Pressure, Expectations & Stereotypes: Who Are We Supposed to Be?\"",
+      "of": "7f37304b",
+      "at": [
+        "providence-day:signup.groups[1].events[2].name"
+      ]
+    },
+    {
+      "t": "8 दिसंबर 2026 · दोपहर 1:00–2:00",
+      "of": "17d2e1dc",
+      "at": [
+        "providence-day:signup.groups[1].events[3].when"
+      ]
+    },
+    {
+      "t": "Tastes of Togetherness",
+      "of": "d5c2c04f",
+      "at": [
+        "providence-day:signup.groups[1].events[3].name"
+      ]
+    },
+    {
+      "t": "73 मूल देशों के परिवार, पाँच विश्व भाषाएँ, जिनमें से तीन TK से, और अभिभावकों द्वारा चलाई जाने वाली सांस्कृतिक उत्सवों की एक श्रृंखला, जिसमें रिकॉर्ड भीड़ जुटी।",
+      "of": "9598d558",
       "at": [
         "providence-day:community.headline"
       ]
     },
     {
-      "t": "Providence Day के अनुसार उसके समुदाय में 72 मूल देशों के लोग हैं,",
-      "of": "107d4c73",
+      "t": "Providence Day के अनुसार उसके समुदाय में परिवारों के 73 मूल देश हैं,",
+      "of": "1b48fdf4",
       "at": [
         "providence-day:community.intro.strong"
       ]
@@ -1694,8 +1722,8 @@
       ]
     },
     {
-      "t": "मूल देश",
-      "of": "9debd4a8",
+      "t": "परिवारों के मूल देश",
+      "of": "2f8d8e08",
       "at": [
         "providence-day:community.stats[0].label"
       ]

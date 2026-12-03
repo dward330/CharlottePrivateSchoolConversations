@@ -144,8 +144,6 @@
       "of": "fb579f08",
       "at": [
         "providence-day:guide.stats[2].value",
-        "providence-day:guide.bands[1].deadlines[3].value",
-        "providence-day:guide.bands[2].deadlines[3].value",
         "charlotte-latin:guide.stats[2].value"
       ]
     },
@@ -237,7 +235,6 @@
         "providence-day:guide.bands[0].checklistRows[3].due",
         "providence-day:guide.bands[0].checklistRows[4].due",
         "providence-day:guide.bands[0].checklistRows[5].due",
-        "providence-day:guide.bands[0].checklistRows[6].due",
         "providence-day:guide.comparison.rows[1].cells.tkk",
         "charlotte-christian:guide.bands[0].deadlines[1].value",
         "charlotte-christian:guide.bands[0].checklistRows[5].due",
@@ -500,8 +497,8 @@
       ]
     },
     {
-      "t": "Solicite pronto: la evaluación de preparación no puede programarse hasta que la solicitud esté presentada, y quienes solicitan antes obtienen las primeras citas. El importe de la cuota no está publicado; confírmelo con admisiones.",
-      "of": "603be8d3",
+      "t": "Solicite pronto. La solicitud vence el 2 de enero, y las visitas al aula siguen el 23 y el 30 de enero. El importe de la cuota no está publicado; confírmelo con admisiones.",
+      "of": "34dcf12c",
       "at": [
         "providence-day:guide.bands[0].steps[1].detail"
       ]
@@ -521,7 +518,6 @@
         "providence-day:guide.bands[0].steps[2].tag",
         "providence-day:guide.bands[0].steps[3].tag",
         "providence-day:guide.bands[0].steps[4].tag",
-        "providence-day:guide.bands[0].steps[5].tag",
         "charlotte-christian:guide.bands[0].steps[5].tag",
         "charlotte-country-day:guide.bands[0].steps[5].tag",
         "charlotte-country-day:guide.bands[0].steps[6].tag",
@@ -563,8 +559,8 @@
       ]
     },
     {
-      "t": "\"La solicitud DEBE presentarse antes de programar la evaluación de preparación\": la particularidad de secuencia que vuelve urgente el paso 2.",
-      "of": "d2bdd824",
+      "t": "Una de las tres evaluaciones de TK/K, todas antes del 1 de febrero. Pregunte a admisiones cómo programarla.",
+      "of": "f5e0a4d2",
       "at": [
         "providence-day:guide.bands[0].steps[4].detail"
       ]
@@ -577,8 +573,15 @@
       ]
     },
     {
-      "t": "Una visita obligatoria: la escuela observa la preparación en un aula real.",
-      "of": "b055b157",
+      "t": "23 o 30 de enero",
+      "of": "4e74977a",
+      "at": [
+        "providence-day:guide.bands[0].steps[5].tag"
+      ]
+    },
+    {
+      "t": "Una visita obligatoria, que se celebra en las dos mañanas de visita al aula del calendario: 23 y 30 de enero de 2027, 8:00 a.m.–12:00 p.m. La escuela observa la preparación en un aula real.",
+      "of": "0c8e7c7a",
       "at": [
         "providence-day:guide.bands[0].steps[5].detail"
       ]
@@ -620,8 +623,8 @@
       ]
     },
     {
-      "t": "El nivel más pequeño funciona con un **calendario más temprano** que todos los demás. En lugar de pruebas estandarizadas, usa un **modelo de preparación** con tres partes: la WPPSI-IV, una evaluación de preparación y una visita al aula. Tres partes significan tres citas que programar. Es una razón más para solicitar pronto.",
-      "of": "0ab043b6",
+      "t": "El nivel más pequeño funciona con un **calendario más temprano** que todos los demás. En lugar de pruebas estandarizadas, usa un **modelo de preparación** con tres partes: la WPPSI-IV, una evaluación de preparación y una visita al aula. Tres partes significan tres citas que programar, todas antes del 1 de febrero. Es una razón más para solicitar pronto.",
+      "of": "3d34e7e4",
       "at": [
         "providence-day:guide.bands[0].watchOuts[0].text"
       ]
@@ -648,8 +651,8 @@
       ]
     },
     {
-      "t": "La evaluación de preparación no puede programarse hasta que se presente la solicitud: quienes solicitan antes obtienen las primeras citas de evaluación, y la revisión pasa a ser continua después de la primera ronda.",
-      "of": "b2c8a460",
+      "t": "Solicite antes del 2 de enero para entrar en la primera ronda. Las tres evaluaciones deben completarse antes del 1 de febrero, y la revisión pasa a ser continua después de la primera ronda.",
+      "of": "b990f9f5",
       "at": [
         "providence-day:guide.bands[0].checklistCallout.text"
       ]
@@ -735,8 +738,8 @@
       ]
     },
     {
-      "t": "No puede programarse hasta que se presente la solicitud.",
-      "of": "0b8487f0",
+      "t": "Una de las tres evaluaciones de TK/K. Pregunte a admisiones cómo programarla.",
+      "of": "6f3ad30e",
       "at": [
         "providence-day:guide.bands[0].checklistRows[5].detail"
       ]
@@ -749,10 +752,17 @@
       ]
     },
     {
-      "t": "Una visita obligatoria: la preparación se observa en un aula real.",
-      "of": "5412ebc5",
+      "t": "Se celebra en las dos mañanas de visita al aula del calendario: 23 y 30 de enero de 2027, 8:00 a.m.–12:00 p.m.",
+      "of": "f2eb186e",
       "at": [
         "providence-day:guide.bands[0].checklistRows[6].detail"
+      ]
+    },
+    {
+      "t": "30 de enero de 2027",
+      "of": "5158dee0",
+      "at": [
+        "providence-day:guide.bands[0].checklistRows[6].due"
       ]
     },
     {
@@ -787,7 +797,9 @@
       "t": "Vence al mediodía; el depósito se acredita a la matrícula.",
       "of": "6ee1014f",
       "at": [
-        "providence-day:guide.bands[0].checklistRows[8].detail"
+        "providence-day:guide.bands[0].checklistRows[8].detail",
+        "providence-day:guide.bands[1].checklistRows[6].detail",
+        "providence-day:guide.bands[2].checklistRows[6].detail"
       ]
     },
     {
@@ -812,10 +824,8 @@
       "of": "deb16d0c",
       "at": [
         "providence-day:guide.bands[1].deadlines[2].value",
-        "providence-day:guide.bands[1].steps[4].tag",
         "providence-day:guide.bands[1].checklistRows[5].due",
         "providence-day:guide.bands[2].deadlines[2].value",
-        "providence-day:guide.bands[2].steps[4].tag",
         "providence-day:guide.bands[2].checklistRows[5].due",
         "charlotte-latin:guide.bands[1].deadlines[2].value",
         "charlotte-latin:guide.bands[1].checklistRows[6].due",
@@ -853,8 +863,35 @@
       ]
     },
     {
-      "t": "depósito con el contrato, acreditado a la matrícula",
-      "of": "d6889cfb",
+      "t": "16 de abril de 2027",
+      "of": "91a9b508",
+      "at": [
+        "providence-day:guide.bands[1].deadlines[3].value",
+        "providence-day:guide.bands[1].checklistRows[6].due",
+        "providence-day:guide.bands[2].deadlines[3].value",
+        "providence-day:guide.bands[2].checklistRows[6].due",
+        "charlotte-christian:guide.bands[1].deadlines[3].value",
+        "charlotte-christian:guide.bands[1].checklistRows[8].due",
+        "charlotte-christian:guide.bands[2].deadlines[3].value",
+        "charlotte-christian:guide.bands[2].checklistRows[8].due",
+        "charlotte-christian:guide.bands[3].deadlines[3].value",
+        "charlotte-christian:guide.bands[3].checklistRows[11].due",
+        "charlotte-country-day:guide.bands[1].deadlines[3].value",
+        "charlotte-country-day:guide.bands[1].checklistRows[8].due",
+        "charlotte-country-day:guide.bands[2].deadlines[3].value",
+        "charlotte-country-day:guide.bands[2].checklistRows[9].due",
+        "covenant-day:guide.bands[1].deadlines[3].value",
+        "covenant-day:guide.bands[1].checklistRows[9].due",
+        "covenant-day:guide.bands[2].deadlines[3].value",
+        "covenant-day:guide.bands[2].checklistRows[10].due",
+        "charlotte-prep:guide.bands[1].deadlines[3].value",
+        "charlotte-prep:guide.bands[1].checklistRows[6].due",
+        "charlotte-prep:guide.comparison.rows[3].cells.g18"
+      ]
+    },
+    {
+      "t": "contratos + depósito de $2,500 a entregar al mediodía",
+      "of": "69a267cf",
       "at": [
         "providence-day:guide.bands[1].deadlines[3].label",
         "providence-day:guide.bands[2].deadlines[3].label"
@@ -968,8 +1005,23 @@
       ]
     },
     {
-      "t": "Las decisiones de primera ronda se publican a las 4:00 p.m. del 9 de abril de 2027. Después, el contrato firmado y el depósito de $2,500 aseguran la plaza.",
-      "of": "6c1511dc",
+      "t": "9 de abril → 16 de abril",
+      "of": "f6651621",
+      "at": [
+        "providence-day:guide.bands[1].steps[4].tag",
+        "providence-day:guide.bands[2].steps[4].tag",
+        "charlotte-christian:guide.bands[1].steps[7].tag",
+        "charlotte-christian:guide.bands[2].steps[6].tag",
+        "charlotte-christian:guide.bands[3].steps[7].tag",
+        "charlotte-country-day:guide.bands[1].steps[7].tag",
+        "charlotte-country-day:guide.bands[2].steps[7].tag",
+        "covenant-day:guide.bands[1].steps[5].tag",
+        "covenant-day:guide.bands[2].steps[5].tag"
+      ]
+    },
+    {
+      "t": "Las decisiones de primera ronda se publican a las 4:00 p.m. del 9 de abril de 2027. El contrato firmado y el depósito de $2,500 vencen al mediodía del 16 de abril y aseguran la plaza.",
+      "of": "fd7e477d",
       "at": [
         "providence-day:guide.bands[1].steps[4].detail",
         "providence-day:guide.bands[2].steps[4].detail"
@@ -1058,22 +1110,6 @@
       "at": [
         "providence-day:guide.bands[1].checklistRows[5].detail",
         "providence-day:guide.bands[2].checklistRows[5].detail"
-      ]
-    },
-    {
-      "t": "El depósito se acredita a la matrícula.",
-      "of": "08ea3269",
-      "at": [
-        "providence-day:guide.bands[1].checklistRows[6].detail",
-        "providence-day:guide.bands[2].checklistRows[6].detail"
-      ]
-    },
-    {
-      "t": "Después del 9 de abril de 2027",
-      "of": "7e5c7b9e",
-      "at": [
-        "providence-day:guide.bands[1].checklistRows[6].due",
-        "providence-day:guide.bands[2].checklistRows[6].due"
       ]
     },
     {
@@ -1231,8 +1267,8 @@
       ]
     },
     {
-      "t": "Las familias nuevas en la escuela envían la solicitud de Clarity ($65) antes del **22 de enero**. Complete ambos procesos a tiempo y la decisión sobre la ayuda llegará dentro del Acuerdo de Matriculación. Solicitar ayuda nunca influye en la admisión. Cada decisión la toma un comité distinto.",
-      "of": "ec98f692",
+      "t": "Las familias nuevas en la escuela envían la solicitud de Clarity ($65) antes de la fecha límite de ayuda financiera de la escuela. La página de matrícula renovada ya no publica la fecha, así que confírmela con la oficina administrativa (704-887-7023). Complete ambos procesos a tiempo y la decisión sobre la ayuda llegará dentro del Acuerdo de Matriculación. Solicitar ayuda nunca influye en la admisión. Cada decisión la toma un comité distinto.",
+      "of": "126d33bd",
       "at": [
         "providence-day:guide.aid.text"
       ]
@@ -1365,13 +1401,11 @@
       ]
     },
     {
-      "t": "9 de abril de 2027, 4:00 p. m.",
-      "of": "b70c1bbf",
+      "t": "9 de abril de 2027, 4:00 p.m. → contratos el 16 de abril, al mediodía",
+      "of": "b0957e18",
       "at": [
         "providence-day:guide.comparison.rows[4].cells.g15",
-        "providence-day:guide.comparison.rows[4].cells.g612",
-        "covenant-day:guide.comparison.rows[7].cells.g15",
-        "covenant-day:guide.comparison.rows[7].cells.g611"
+        "providence-day:guide.comparison.rows[4].cells.g612"
       ]
     },
     {
@@ -1508,8 +1542,8 @@
       ]
     },
     {
-      "t": "Complete la solicitud de ayuda financiera de Clarity (cuota de $65) antes del 22 de enero: tanto el progenitor con custodia como el que no la tiene presentan documentación.",
-      "of": "559c8bc8",
+      "t": "Complete la solicitud de ayuda financiera de Clarity (cuota de $65) antes de la fecha límite de ayuda de la escuela. La página de matrícula ya no publica la fecha, así que confírmela con la oficina administrativa (704-887-7023). Tanto el progenitor con custodia como el que no la tiene presentan documentación.",
+      "of": "7151d60a",
       "at": [
         "providence-day:guide.checklist.aidPanel.items[0]"
       ]
@@ -1556,8 +1590,8 @@
       ]
     },
     {
-      "t": "Las fechas corresponden al ciclo de ingreso 2027–28 según se publica en el calendario de admisiones y en las páginas del proceso de admisión de providenceday.org (verificadas con el sitio en vivo en septiembre de 2026). Las fechas del ciclo cambian de un año a otro, así que verifíquelas en el calendario en vivo antes de actuar. Los elementos marcados como «confirmar» no están publicados en el sitio web. Compilado por Charlotte School Compare; sin afiliación con Providence Day School.",
-      "of": "311fd4dc",
+      "t": "Las fechas corresponden al ciclo de ingreso 2027–28 según se publica en el calendario de admisiones y en las páginas del proceso de admisión de providenceday.org (verificadas con el sitio en vivo en diciembre de 2026). Las fechas del ciclo cambian de un año a otro, así que verifíquelas en el calendario en vivo antes de actuar. Los elementos marcados como «confirmar» no están publicados en el sitio web. Compilado por Charlotte School Compare; sin afiliación con Providence Day School.",
+      "of": "7d4408c0",
       "at": [
         "providence-day:guide.checklist.disclaimer"
       ]
@@ -3264,29 +3298,6 @@
       ]
     },
     {
-      "t": "16 de abril de 2027",
-      "of": "91a9b508",
-      "at": [
-        "charlotte-christian:guide.bands[1].deadlines[3].value",
-        "charlotte-christian:guide.bands[1].checklistRows[8].due",
-        "charlotte-christian:guide.bands[2].deadlines[3].value",
-        "charlotte-christian:guide.bands[2].checklistRows[8].due",
-        "charlotte-christian:guide.bands[3].deadlines[3].value",
-        "charlotte-christian:guide.bands[3].checklistRows[11].due",
-        "charlotte-country-day:guide.bands[1].deadlines[3].value",
-        "charlotte-country-day:guide.bands[1].checklistRows[8].due",
-        "charlotte-country-day:guide.bands[2].deadlines[3].value",
-        "charlotte-country-day:guide.bands[2].checklistRows[9].due",
-        "covenant-day:guide.bands[1].deadlines[3].value",
-        "covenant-day:guide.bands[1].checklistRows[9].due",
-        "covenant-day:guide.bands[2].deadlines[3].value",
-        "covenant-day:guide.bands[2].checklistRows[10].due",
-        "charlotte-prep:guide.bands[1].deadlines[3].value",
-        "charlotte-prep:guide.bands[1].checklistRows[6].due",
-        "charlotte-prep:guide.comparison.rows[3].cells.g18"
-      ]
-    },
-    {
       "t": "Las sesiones JK–K del colegio del **8 de octubre de 2026 a las 8:30 a.m.** y del **22 de octubre de 2026 a las 9:30 a.m.** también cubren el grado 1 en el calendario publicado. No se menciona ningún evento aparte para el grado 1. Si ninguna de las dos fechas le sirve, contacte con admisiones para concertar una visita.",
       "of": "dbceed73",
       "at": [
@@ -3327,19 +3338,6 @@
       "of": "237dfc8f",
       "at": [
         "charlotte-christian:guide.bands[1].steps[6].detail"
-      ]
-    },
-    {
-      "t": "9 de abril → 16 de abril",
-      "of": "f6651621",
-      "at": [
-        "charlotte-christian:guide.bands[1].steps[7].tag",
-        "charlotte-christian:guide.bands[2].steps[6].tag",
-        "charlotte-christian:guide.bands[3].steps[7].tag",
-        "charlotte-country-day:guide.bands[1].steps[7].tag",
-        "charlotte-country-day:guide.bands[2].steps[7].tag",
-        "covenant-day:guide.bands[1].steps[5].tag",
-        "covenant-day:guide.bands[2].steps[5].tag"
       ]
     },
     {
@@ -5793,6 +5791,14 @@
       "of": "2ec42b52",
       "at": [
         "covenant-day:guide.comparison.rows[7].cells.jkk"
+      ]
+    },
+    {
+      "t": "9 de abril de 2027, 4:00 p. m.",
+      "of": "b70c1bbf",
+      "at": [
+        "covenant-day:guide.comparison.rows[7].cells.g15",
+        "covenant-day:guide.comparison.rows[7].cells.g611"
       ]
     },
     {

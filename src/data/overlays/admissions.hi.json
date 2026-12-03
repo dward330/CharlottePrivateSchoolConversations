@@ -144,8 +144,6 @@
       "of": "fb579f08",
       "at": [
         "providence-day:guide.stats[2].value",
-        "providence-day:guide.bands[1].deadlines[3].value",
-        "providence-day:guide.bands[2].deadlines[3].value",
         "charlotte-latin:guide.stats[2].value"
       ]
     },
@@ -237,7 +235,6 @@
         "providence-day:guide.bands[0].checklistRows[3].due",
         "providence-day:guide.bands[0].checklistRows[4].due",
         "providence-day:guide.bands[0].checklistRows[5].due",
-        "providence-day:guide.bands[0].checklistRows[6].due",
         "providence-day:guide.comparison.rows[1].cells.tkk",
         "charlotte-christian:guide.bands[0].deadlines[1].value",
         "charlotte-christian:guide.bands[0].checklistRows[5].due",
@@ -500,8 +497,8 @@
       ]
     },
     {
-      "t": "जल्दी आवेदन करें — आवेदन जमा हुए बिना तैयारी जाँच का समय तय नहीं होता, और जो पहले आवेदन करते हैं उन्हें पहले स्लॉट मिलते हैं। शुल्क की राशि प्रकाशित नहीं है; प्रवेश कार्यालय से पुष्टि कर लें।",
-      "of": "603be8d3",
+      "t": "जल्दी आवेदन करें। आवेदन की अंतिम तिथि 2 जनवरी है, और उसके बाद 23 जनवरी और 30 जनवरी को कक्षा भ्रमण होते हैं। शुल्क की राशि प्रकाशित नहीं है; प्रवेश कार्यालय से पुष्टि कर लें।",
+      "of": "34dcf12c",
       "at": [
         "providence-day:guide.bands[0].steps[1].detail"
       ]
@@ -521,7 +518,6 @@
         "providence-day:guide.bands[0].steps[2].tag",
         "providence-day:guide.bands[0].steps[3].tag",
         "providence-day:guide.bands[0].steps[4].tag",
-        "providence-day:guide.bands[0].steps[5].tag",
         "charlotte-christian:guide.bands[0].steps[5].tag",
         "charlotte-country-day:guide.bands[0].steps[5].tag",
         "charlotte-country-day:guide.bands[0].steps[6].tag",
@@ -563,8 +559,8 @@
       ]
     },
     {
-      "t": "\"तैयारी जाँच का समय तय करने से पहले आवेदन अवश्य जमा करना होगा\" — क्रम की यही बात चरण 2 को ज़रूरी बना देती है।",
-      "of": "d2bdd824",
+      "t": "TK/K के तीन मूल्यांकनों में से एक; तीनों 1 फ़रवरी तक पूरे होने हैं। इसका समय कैसे तय करें, यह प्रवेश कार्यालय से पूछें।",
+      "of": "f5e0a4d2",
       "at": [
         "providence-day:guide.bands[0].steps[4].detail"
       ]
@@ -577,8 +573,15 @@
       ]
     },
     {
-      "t": "एक अनिवार्य भ्रमण — स्कूल असली कक्षा के माहौल में बच्चे की तैयारी देखता है।",
-      "of": "b055b157",
+      "t": "23 जनवरी या 30 जनवरी",
+      "of": "4e74977a",
+      "at": [
+        "providence-day:guide.bands[0].steps[5].tag"
+      ]
+    },
+    {
+      "t": "एक अनिवार्य भ्रमण, जो कैलेंडर की दो कक्षा भ्रमण सुबहों में होता है: 23 जनवरी और 30 जनवरी 2027, 8:00 a.m.–12:00 p.m. के बीच। स्कूल असली कक्षा के माहौल में बच्चे की तैयारी देखता है।",
+      "of": "0c8e7c7a",
       "at": [
         "providence-day:guide.bands[0].steps[5].detail"
       ]
@@ -620,8 +623,8 @@
       ]
     },
     {
-      "t": "सबसे छोटा स्तर बाकी सबसे **पहले की समय-सारिणी** पर चलता है। मानकीकृत टेस्ट की जगह यह एक **तैयारी आधारित मॉडल** अपनाता है, जिसके तीन हिस्से हैं: WPPSI-IV, तैयारी जाँच और कक्षा भ्रमण। तीन हिस्सों का मतलब है तीन अपॉइंटमेंट तय करना। जल्दी आवेदन करने का यह एक और कारण है।",
-      "of": "0ab043b6",
+      "t": "सबसे छोटा स्तर बाकी सबसे **पहले की समय-सारिणी** पर चलता है। मानकीकृत टेस्ट की जगह यह एक **तैयारी आधारित मॉडल** अपनाता है, जिसके तीन हिस्से हैं: WPPSI-IV, तैयारी जाँच और कक्षा भ्रमण। तीन हिस्सों का मतलब है तीन अपॉइंटमेंट तय करना, और सभी 1 फ़रवरी तक। जल्दी आवेदन करने का यह एक और कारण है।",
+      "of": "3d34e7e4",
       "at": [
         "providence-day:guide.bands[0].watchOuts[0].text"
       ]
@@ -648,8 +651,8 @@
       ]
     },
     {
-      "t": "आवेदन जमा हुए बिना तैयारी जाँच का समय तय नहीं किया जा सकता — जो पहले आवेदन करते हैं उन्हें पहले मूल्यांकन स्लॉट मिलते हैं, और पहले दौर के बाद समीक्षा निरंतर हो जाती है।",
-      "of": "b2c8a460",
+      "t": "पहले दौर में शामिल होने के लिए 2 जनवरी तक आवेदन करें। तीनों मूल्यांकन 1 फ़रवरी तक पूरे होने हैं, और पहले दौर के बाद समीक्षा निरंतर हो जाती है।",
+      "of": "b990f9f5",
       "at": [
         "providence-day:guide.bands[0].checklistCallout.text"
       ]
@@ -735,8 +738,8 @@
       ]
     },
     {
-      "t": "आवेदन जमा हुए बिना इसका समय तय नहीं किया जा सकता।",
-      "of": "0b8487f0",
+      "t": "TK/K के तीन मूल्यांकनों में से एक। इसका समय कैसे तय करें, यह प्रवेश कार्यालय से पूछें।",
+      "of": "6f3ad30e",
       "at": [
         "providence-day:guide.bands[0].checklistRows[5].detail"
       ]
@@ -749,10 +752,17 @@
       ]
     },
     {
-      "t": "एक अनिवार्य भ्रमण — असली कक्षा में बच्चे की तैयारी देखी जाती है।",
-      "of": "5412ebc5",
+      "t": "कैलेंडर की दो कक्षा भ्रमण सुबहों में आयोजित: 23 जनवरी और 30 जनवरी 2027, 8:00 a.m.–12:00 p.m. के बीच।",
+      "of": "f2eb186e",
       "at": [
         "providence-day:guide.bands[0].checklistRows[6].detail"
+      ]
+    },
+    {
+      "t": "30 जनवरी 2027",
+      "of": "5158dee0",
+      "at": [
+        "providence-day:guide.bands[0].checklistRows[6].due"
       ]
     },
     {
@@ -787,7 +797,9 @@
       "t": "दोपहर तक देना है; जमा राशि ट्यूशन में समायोजित होती है।",
       "of": "6ee1014f",
       "at": [
-        "providence-day:guide.bands[0].checklistRows[8].detail"
+        "providence-day:guide.bands[0].checklistRows[8].detail",
+        "providence-day:guide.bands[1].checklistRows[6].detail",
+        "providence-day:guide.bands[2].checklistRows[6].detail"
       ]
     },
     {
@@ -812,10 +824,8 @@
       "of": "deb16d0c",
       "at": [
         "providence-day:guide.bands[1].deadlines[2].value",
-        "providence-day:guide.bands[1].steps[4].tag",
         "providence-day:guide.bands[1].checklistRows[5].due",
         "providence-day:guide.bands[2].deadlines[2].value",
-        "providence-day:guide.bands[2].steps[4].tag",
         "providence-day:guide.bands[2].checklistRows[5].due",
         "charlotte-latin:guide.bands[1].deadlines[2].value",
         "charlotte-latin:guide.bands[1].checklistRows[6].due",
@@ -853,8 +863,35 @@
       ]
     },
     {
-      "t": "अनुबंध के साथ जमा राशि, ट्यूशन में समायोजित",
-      "of": "d6889cfb",
+      "t": "16 अप्रैल 2027",
+      "of": "91a9b508",
+      "at": [
+        "providence-day:guide.bands[1].deadlines[3].value",
+        "providence-day:guide.bands[1].checklistRows[6].due",
+        "providence-day:guide.bands[2].deadlines[3].value",
+        "providence-day:guide.bands[2].checklistRows[6].due",
+        "charlotte-christian:guide.bands[1].deadlines[3].value",
+        "charlotte-christian:guide.bands[1].checklistRows[8].due",
+        "charlotte-christian:guide.bands[2].deadlines[3].value",
+        "charlotte-christian:guide.bands[2].checklistRows[8].due",
+        "charlotte-christian:guide.bands[3].deadlines[3].value",
+        "charlotte-christian:guide.bands[3].checklistRows[11].due",
+        "charlotte-country-day:guide.bands[1].deadlines[3].value",
+        "charlotte-country-day:guide.bands[1].checklistRows[8].due",
+        "charlotte-country-day:guide.bands[2].deadlines[3].value",
+        "charlotte-country-day:guide.bands[2].checklistRows[9].due",
+        "covenant-day:guide.bands[1].deadlines[3].value",
+        "covenant-day:guide.bands[1].checklistRows[9].due",
+        "covenant-day:guide.bands[2].deadlines[3].value",
+        "covenant-day:guide.bands[2].checklistRows[10].due",
+        "charlotte-prep:guide.bands[1].deadlines[3].value",
+        "charlotte-prep:guide.bands[1].checklistRows[6].due",
+        "charlotte-prep:guide.comparison.rows[3].cells.g18"
+      ]
+    },
+    {
+      "t": "अनुबंध + $2,500 जमा राशि, दोपहर तक देय",
+      "of": "69a267cf",
       "at": [
         "providence-day:guide.bands[1].deadlines[3].label",
         "providence-day:guide.bands[2].deadlines[3].label"
@@ -968,8 +1005,23 @@
       ]
     },
     {
-      "t": "पहले राउंड के नतीजे 9 अप्रैल 2027 को 4:00 p.m. पर जारी होते हैं। उसके बाद हस्ताक्षरित अनुबंध और $2,500 जमा राशि सीट पक्की करती है।",
-      "of": "6c1511dc",
+      "t": "9 अप्रैल → 16 अप्रैल",
+      "of": "f6651621",
+      "at": [
+        "providence-day:guide.bands[1].steps[4].tag",
+        "providence-day:guide.bands[2].steps[4].tag",
+        "charlotte-christian:guide.bands[1].steps[7].tag",
+        "charlotte-christian:guide.bands[2].steps[6].tag",
+        "charlotte-christian:guide.bands[3].steps[7].tag",
+        "charlotte-country-day:guide.bands[1].steps[7].tag",
+        "charlotte-country-day:guide.bands[2].steps[7].tag",
+        "covenant-day:guide.bands[1].steps[5].tag",
+        "covenant-day:guide.bands[2].steps[5].tag"
+      ]
+    },
+    {
+      "t": "पहले राउंड के नतीजे 9 अप्रैल 2027 को 4:00 p.m. पर जारी होते हैं। हस्ताक्षरित अनुबंध और $2,500 जमा राशि 16 अप्रैल को दोपहर तक देनी होती है, और यही सीट पक्की करती है।",
+      "of": "fd7e477d",
       "at": [
         "providence-day:guide.bands[1].steps[4].detail",
         "providence-day:guide.bands[2].steps[4].detail"
@@ -1058,22 +1110,6 @@
       "at": [
         "providence-day:guide.bands[1].checklistRows[5].detail",
         "providence-day:guide.bands[2].checklistRows[5].detail"
-      ]
-    },
-    {
-      "t": "जमा राशि ट्यूशन में समायोजित होती है।",
-      "of": "08ea3269",
-      "at": [
-        "providence-day:guide.bands[1].checklistRows[6].detail",
-        "providence-day:guide.bands[2].checklistRows[6].detail"
-      ]
-    },
-    {
-      "t": "9 अप्रैल 2027 के बाद",
-      "of": "7e5c7b9e",
-      "at": [
-        "providence-day:guide.bands[1].checklistRows[6].due",
-        "providence-day:guide.bands[2].checklistRows[6].due"
       ]
     },
     {
@@ -1231,8 +1267,8 @@
       ]
     },
     {
-      "t": "स्कूल में नए परिवार Clarity आवेदन ($65) **22 जनवरी** तक जमा करते हैं। दोनों प्रक्रियाएँ समय पर पूरी करें, तो सहायता का निर्णय प्रवेश अनुबंध के साथ ही आ जाएगा। सहायता के लिए आवेदन करने का प्रवेश पर कभी असर नहीं पड़ता। दोनों निर्णय अलग-अलग समितियाँ लेती हैं।",
-      "of": "ec98f692",
+      "t": "स्कूल में नए परिवार Clarity आवेदन ($65) स्कूल की वित्तीय सहायता की अंतिम तिथि तक जमा करते हैं। नए सिरे से बने ट्यूशन पेज पर अब यह तारीख़ नहीं छपती, इसलिए बिज़नेस ऑफ़िस (704-887-7023) से इसकी पुष्टि करें। दोनों प्रक्रियाएँ समय पर पूरी करें, तो सहायता का निर्णय प्रवेश अनुबंध के साथ ही आ जाएगा। सहायता के लिए आवेदन करने का प्रवेश पर कभी असर नहीं पड़ता। दोनों निर्णय अलग-अलग समितियाँ लेती हैं।",
+      "of": "126d33bd",
       "at": [
         "providence-day:guide.aid.text"
       ]
@@ -1365,13 +1401,11 @@
       ]
     },
     {
-      "t": "9 अप्रैल 2027, शाम 4:00 बजे",
-      "of": "b70c1bbf",
+      "t": "9 अप्रैल 2027, 4:00 p.m. → अनुबंध 16 अप्रैल, दोपहर",
+      "of": "b0957e18",
       "at": [
         "providence-day:guide.comparison.rows[4].cells.g15",
-        "providence-day:guide.comparison.rows[4].cells.g612",
-        "covenant-day:guide.comparison.rows[7].cells.g15",
-        "covenant-day:guide.comparison.rows[7].cells.g611"
+        "providence-day:guide.comparison.rows[4].cells.g612"
       ]
     },
     {
@@ -1508,8 +1542,8 @@
       ]
     },
     {
-      "t": "22 जनवरी तक Clarity वित्तीय सहायता आवेदन ($65 शुल्क) पूरा करें — अभिरक्षा वाले और बिना अभिरक्षा वाले, दोनों माता-पिता दस्तावेज़ जमा करते हैं।",
-      "of": "559c8bc8",
+      "t": "स्कूल की सहायता की अंतिम तिथि तक Clarity वित्तीय सहायता आवेदन ($65 शुल्क) पूरा करें। ट्यूशन पेज पर अब यह तारीख़ नहीं छपती, इसलिए बिज़नेस ऑफ़िस (704-887-7023) से इसकी पुष्टि करें। अभिरक्षा वाले और बिना अभिरक्षा वाले, दोनों माता-पिता दस्तावेज़ जमा करते हैं।",
+      "of": "7151d60a",
       "at": [
         "providence-day:guide.checklist.aidPanel.items[0]"
       ]
@@ -1556,8 +1590,8 @@
       ]
     },
     {
-      "t": "तारीख़ें 2027–28 प्रवेश चक्र की हैं, जैसी providenceday.org के एडमिशन कैलेंडर और एडमिशन प्रक्रिया पेजों पर प्रकाशित हैं (सितंबर 2026 में लाइव साइट से जाँची गईं)। चक्र की तारीख़ें हर साल बदलती हैं, इसलिए कुछ भी करने से पहले लाइव कैलेंडर पर जाँच लें। जिन चीज़ों पर «पुष्टि करें» लिखा है, वे वेबसाइट पर प्रकाशित नहीं हैं। Charlotte School Compare द्वारा संकलित; Providence Day School से कोई संबंध नहीं।",
-      "of": "311fd4dc",
+      "t": "तारीख़ें 2027–28 प्रवेश चक्र की हैं, जैसी providenceday.org के एडमिशन कैलेंडर और एडमिशन प्रक्रिया पेजों पर प्रकाशित हैं (दिसंबर 2026 में लाइव साइट से जाँची गईं)। चक्र की तारीख़ें हर साल बदलती हैं, इसलिए कुछ भी करने से पहले लाइव कैलेंडर पर जाँच लें। जिन चीज़ों पर «पुष्टि करें» लिखा है, वे वेबसाइट पर प्रकाशित नहीं हैं। Charlotte School Compare द्वारा संकलित; Providence Day School से कोई संबंध नहीं।",
+      "of": "7d4408c0",
       "at": [
         "providence-day:guide.checklist.disclaimer"
       ]
@@ -3264,29 +3298,6 @@
       ]
     },
     {
-      "t": "16 अप्रैल 2027",
-      "of": "91a9b508",
-      "at": [
-        "charlotte-christian:guide.bands[1].deadlines[3].value",
-        "charlotte-christian:guide.bands[1].checklistRows[8].due",
-        "charlotte-christian:guide.bands[2].deadlines[3].value",
-        "charlotte-christian:guide.bands[2].checklistRows[8].due",
-        "charlotte-christian:guide.bands[3].deadlines[3].value",
-        "charlotte-christian:guide.bands[3].checklistRows[11].due",
-        "charlotte-country-day:guide.bands[1].deadlines[3].value",
-        "charlotte-country-day:guide.bands[1].checklistRows[8].due",
-        "charlotte-country-day:guide.bands[2].deadlines[3].value",
-        "charlotte-country-day:guide.bands[2].checklistRows[9].due",
-        "covenant-day:guide.bands[1].deadlines[3].value",
-        "covenant-day:guide.bands[1].checklistRows[9].due",
-        "covenant-day:guide.bands[2].deadlines[3].value",
-        "covenant-day:guide.bands[2].checklistRows[10].due",
-        "charlotte-prep:guide.bands[1].deadlines[3].value",
-        "charlotte-prep:guide.bands[1].checklistRows[6].due",
-        "charlotte-prep:guide.comparison.rows[3].cells.g18"
-      ]
-    },
-    {
       "t": "प्रकाशित कैलेंडर में स्कूल के JK–K सत्र, **8 अक्तूबर 2026, 8:30 a.m.** और **22 अक्तूबर 2026, 9:30 a.m.**, कक्षा 1 को भी शामिल करते हैं। कक्षा 1 के लिए कोई अलग आयोजन नहीं बताया गया। इन दोनों में से कोई तारीख़ ठीक न बैठे, तो मुलाक़ात तय करने के लिए प्रवेश कार्यालय से संपर्क कीजिए।",
       "of": "dbceed73",
       "at": [
@@ -3327,19 +3338,6 @@
       "of": "237dfc8f",
       "at": [
         "charlotte-christian:guide.bands[1].steps[6].detail"
-      ]
-    },
-    {
-      "t": "9 अप्रैल → 16 अप्रैल",
-      "of": "f6651621",
-      "at": [
-        "charlotte-christian:guide.bands[1].steps[7].tag",
-        "charlotte-christian:guide.bands[2].steps[6].tag",
-        "charlotte-christian:guide.bands[3].steps[7].tag",
-        "charlotte-country-day:guide.bands[1].steps[7].tag",
-        "charlotte-country-day:guide.bands[2].steps[7].tag",
-        "covenant-day:guide.bands[1].steps[5].tag",
-        "covenant-day:guide.bands[2].steps[5].tag"
       ]
     },
     {
@@ -5793,6 +5791,14 @@
       "of": "2ec42b52",
       "at": [
         "covenant-day:guide.comparison.rows[7].cells.jkk"
+      ]
+    },
+    {
+      "t": "9 अप्रैल 2027, शाम 4:00 बजे",
+      "of": "b70c1bbf",
+      "at": [
+        "covenant-day:guide.comparison.rows[7].cells.g15",
+        "covenant-day:guide.comparison.rows[7].cells.g611"
       ]
     },
     {
