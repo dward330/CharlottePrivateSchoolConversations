@@ -24,7 +24,7 @@ const frac = (hour: number, minute = 0) => (hour + minute / 60 - 13) / 5
 export const providenceDay: AfterSchoolProgram = {
   coverage: {
     headline:
-      'Two programs cover TK through grade 8 until 6:00 p.m. — a nationally recognized Extended Day for Lower School and the drop-in Clubhouse for Middle School.',
+      'Two programs cover TK through grade 8 until 6:00 p.m. — Extended Day for Lower School, which the school calls “an enriching experience”, and the drop-in Clubhouse for Middle School.',
     subhead:
       'Upper School has no published option after dismissal, and there is no before-school care at any division on regular days. Summer Programs carry the coverage year-round under separate registration.',
     hours: ['1 pm', '2 pm', '3 pm', '4 pm', '5 pm', '6 pm'],
@@ -120,11 +120,11 @@ export const providenceDay: AfterSchoolProgram = {
       },
       {
         label: 'providenceday.org — Extended Day (Lower School)',
-        url: 'https://www.providenceday.org/lower-school/extended-day',
+        url: 'https://www.providenceday.org/admissions/after-school-options/extended-day-tk-5',
       },
       {
         label: 'providenceday.org — Clubhouse (Middle School)',
-        url: 'https://www.providenceday.org/middle-school/clubhouse',
+        url: 'https://www.providenceday.org/admissions/after-school-options/clubhouse',
       },
       { label: 'summer.providenceday.org', url: 'https://summer.providenceday.org/' },
     ],
@@ -231,15 +231,15 @@ export const providenceDay: AfterSchoolProgram = {
       },
       {
         label: 'providenceday.org — Extended Day (Lower School)',
-        url: 'https://www.providenceday.org/lower-school/extended-day',
+        url: 'https://www.providenceday.org/admissions/after-school-options/extended-day-tk-5',
       },
       {
         label: 'providenceday.org — Clubhouse (Middle School)',
-        url: 'https://www.providenceday.org/middle-school/clubhouse',
+        url: 'https://www.providenceday.org/admissions/after-school-options/clubhouse',
       },
       {
         label: 'providenceday.org — Tuition & Financial Assistance',
-        url: 'https://www.providenceday.org/admissions/tuition-and-financial-assistance',
+        url: 'https://www.providenceday.org/admissions/tuition',
       },
     ],
   },
@@ -277,7 +277,7 @@ export const providenceDay: AfterSchoolProgram = {
     wordsTitle: 'The Clubhouse, in the school’s words',
     words: ['study', 'catch up with friends', 'unwind', 'play', 'eat', 'safe & supervised'],
     wordsText:
-      'A drop-in spot for every Middle Schooler, every school day, with no sign-up. Students may **self-register and sign themselves in and out** for practices, games, music lessons and rehearsals. So Middle Schoolers get much more freedom than younger students. In Lower School, study hall runs for grades 3–5 only, Monday–Thursday, 3:15–4:00 p.m., and is explicitly independent study with no one-on-one academic help.',
+      'A drop-in spot for every registered Middle Schooler, every school day, with no daily sign-up. Once registered, students may **sign themselves in and out** for practices, games, music lessons and rehearsals. So Middle Schoolers get much more freedom than younger students. In Lower School, study hall runs for grades 3–5 only, Monday–Thursday, 3:15–4:00 p.m., and is explicitly independent study with no one-on-one academic help.',
     catalogTitle: 'Fall 2026 enrichment classes',
     catalogIntro:
       'The school’s own Fall 2026 packet — real fees, days and grade bands. All classes run **10 sessions**. Most TK/K classes are $200 and most grades 1–5 classes are $220. Karate is $220 and YoLa is $200 for every grade they take. Students may take only **one** enrichment program per day, and enrollment in Extended Day is required to attend any of them.',
@@ -427,18 +427,18 @@ export const providenceDay: AfterSchoolProgram = {
       },
       {
         label: 'providenceday.org — Extended Day (Lower School)',
-        url: 'https://www.providenceday.org/lower-school/extended-day',
+        url: 'https://www.providenceday.org/admissions/after-school-options/extended-day-tk-5',
       },
       {
         label: 'providenceday.org — Clubhouse (Middle School)',
-        url: 'https://www.providenceday.org/middle-school/clubhouse',
+        url: 'https://www.providenceday.org/admissions/after-school-options/clubhouse',
       },
     ],
   },
 
   verdict: {
     headline:
-      'A strong TK–8 story: a nationally recognized Lower School program with unusually transparent pricing, plus a dedicated Middle School drop-in model many peers don’t offer.',
+      'A strong TK–8 story: a Lower School program built on “nurturing relationships” and “flexible scheduling”, with unusually transparent pricing, plus a dedicated Middle School drop-in model many peers don’t offer.',
     subhead:
       'The open questions are ratios, the Upper School gap, and the unpublished Activity Day fee — exactly what a visit answers.',
     strengths: [

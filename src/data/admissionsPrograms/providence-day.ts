@@ -27,6 +27,12 @@
 // cycle" like the other six (user decision 2026-11-10; it said 2026–27 before).
 // A date is never guessed and a prior cycle's date is never carried forward.
 //
+// RE-VERIFIED 2026-12-03 after the school's site rebuild (plan pdrevamp; record
+// `Providence Day - Admissions - Process Page 2027-28 Cycle.md`). Added: the Grades
+// 1–12 contracts deadline (Apr 16, 2027, noon) and the TK/K Classroom Visit mornings
+// (Jan 23 and Jan 30, 2027). The tuition page no longer prints the aid deadline, and
+// the TK/K sequencing quote is gone from the process page; both are reworded.
+//
 // The school's own "NOT PUBLISHED" markers that REMAIN are load-bearing and are
 // rendered as "confirm with admissions" rather than dropped or asserted: the
 // application-fee amount, the ISEE level for Grades 6–12, and the TK/K age
@@ -89,7 +95,7 @@ export const providenceDay: AdmissionsProgram = {
             tag: 'by Jan 2',
             tagKind: 'accent',
             detail:
-              "Apply early — the Readiness Screening can't be scheduled until the application is in, and the earliest applicants get the earliest slots. Fee amount isn't published; confirm with admissions.",
+              "Apply early. The application is due Jan 2, and the Classroom Visits follow on Jan 23 and Jan 30. Fee amount isn't published; confirm with admissions.",
           },
           {
             title: 'Preschool Teacher Recommendation Form',
@@ -108,15 +114,19 @@ export const providenceDay: AdmissionsProgram = {
             title: 'School Readiness Screening',
             tag: 'by Feb 1',
             tagKind: 'outline',
+            // VERIFY (dev note, 2026-12-03): the old admissions page said "Application
+            // MUST be submitted prior to scheduling the Readiness Screening". The
+            // rebuilt admissions-process page no longer says it, so the card states
+            // only the published facts.
             detail:
-              '"Application MUST be submitted prior to scheduling the Readiness Screening" — the sequencing quirk that makes step 2 urgent.',
+              'One of three TK/K assessments, all due by Feb 1. Ask admissions how to schedule it.',
           },
           {
             title: 'TK/K Classroom Visit',
-            tag: 'by Feb 1',
+            tag: 'Jan 23 or Jan 30',
             tagKind: 'outline',
             detail:
-              'A required visit — the school observes readiness in a real classroom setting.',
+              'A required visit, held on the calendar\'s two Classroom Visit mornings: Jan 23 and Jan 30, 2027, 8:00 a.m.–12:00 p.m. The school observes readiness in a real classroom setting.',
           },
           {
             title: 'Decision → contract + deposit',
@@ -129,7 +139,7 @@ export const providenceDay: AdmissionsProgram = {
         watchOuts: [
           {
             kicker: 'Why TK/K is different',
-            text: 'The youngest band runs on an **earlier calendar** than everyone else. Instead of standardized testing, it uses a **readiness model** with three parts: the WPPSI-IV, a Readiness Screening and a Classroom Visit. Three parts means three appointments to schedule. That is one more reason to apply early.',
+            text: 'The youngest band runs on an **earlier calendar** than everyone else. Instead of standardized testing, it uses a **readiness model** with three parts: the WPPSI-IV, a Readiness Screening and a Classroom Visit. Three parts means three appointments to schedule, all by Feb 1. That is one more reason to apply early.',
           },
           {
             kicker: 'Age eligibility',
@@ -138,7 +148,7 @@ export const providenceDay: AdmissionsProgram = {
         ],
         checklistCallout: {
           lead: 'Apply early.',
-          text: 'The Readiness Screening cannot be scheduled until the application is submitted — the earliest applicants get the earliest assessment slots, and review turns rolling after the first round.',
+          text: 'Apply by Jan 2 to be in the first round. The three assessments are due by Feb 1, and review turns rolling after the first round.',
         },
         checklistRows: [
           {
@@ -168,13 +178,13 @@ export const providenceDay: AdmissionsProgram = {
           },
           {
             action: 'Complete the School Readiness Screening',
-            detail: 'Cannot be scheduled until the application is submitted.',
+            detail: 'One of three TK/K assessments. Ask admissions how to schedule it.',
             due: 'Feb 1, 2027',
           },
           {
             action: 'Attend the TK/K Classroom Visit',
-            detail: 'A required visit — readiness is observed in a real classroom.',
-            due: 'Feb 1, 2027',
+            detail: 'Held on the calendar\'s two Classroom Visit mornings: Jan 23 and Jan 30, 2027, 8:00 a.m.–12:00 p.m.',
+            due: 'Jan 30, 2027',
           },
           {
             action: 'Watch for the decision',
@@ -197,7 +207,7 @@ export const providenceDay: AdmissionsProgram = {
           { value: 'Jan 15, 2027', label: 'application form due' },
           { value: 'Feb 26, 2027', label: 'all materials & assessments due' },
           { value: 'Apr 9, 2027', label: 'first-round decisions release, 4:00 p.m.' },
-          { value: '$2,500', label: 'deposit with the contract, credited to tuition' },
+          { value: 'Apr 16, 2027', label: 'contracts + $2,500 deposit due at noon' },
         ],
         steps: [
           {
@@ -230,10 +240,10 @@ export const providenceDay: AdmissionsProgram = {
           },
           {
             title: 'Decision → contract + deposit',
-            tag: 'Apr 9, 2027',
+            tag: 'Apr 9 → Apr 16',
             tagKind: 'accent',
             detail:
-              'First-round decisions release at 4:00 p.m. on April 9, 2027. Then the signed contract and $2,500 deposit secure the seat.',
+              'First-round decisions release at 4:00 p.m. on April 9, 2027. The signed contract and $2,500 deposit are due at noon on April 16 and secure the seat.',
           },
         ],
         watchOuts: [
@@ -284,8 +294,8 @@ export const providenceDay: AdmissionsProgram = {
           },
           {
             action: 'Return the signed contract with the $2,500 deposit',
-            detail: 'The deposit is credited toward tuition.',
-            due: 'After Apr 9, 2027',
+            detail: 'Due at noon; the deposit is credited toward tuition.',
+            due: 'Apr 16, 2027',
           },
         ],
       },
@@ -298,7 +308,7 @@ export const providenceDay: AdmissionsProgram = {
           { value: 'Jan 15, 2027', label: 'application form due' },
           { value: 'Feb 26, 2027', label: 'all materials & testing due' },
           { value: 'Apr 9, 2027', label: 'first-round decisions release, 4:00 p.m.' },
-          { value: '$2,500', label: 'deposit with the contract, credited to tuition' },
+          { value: 'Apr 16, 2027', label: 'contracts + $2,500 deposit due at noon' },
         ],
         steps: [
           {
@@ -331,10 +341,10 @@ export const providenceDay: AdmissionsProgram = {
           },
           {
             title: 'Decision → contract + deposit',
-            tag: 'Apr 9, 2027',
+            tag: 'Apr 9 → Apr 16',
             tagKind: 'accent',
             detail:
-              'First-round decisions release at 4:00 p.m. on April 9, 2027. Then the signed contract and $2,500 deposit secure the seat.',
+              'First-round decisions release at 4:00 p.m. on April 9, 2027. The signed contract and $2,500 deposit are due at noon on April 16 and secure the seat.',
           },
         ],
         watchOuts: [
@@ -385,8 +395,8 @@ export const providenceDay: AdmissionsProgram = {
           },
           {
             action: 'Return the signed contract with the $2,500 deposit',
-            detail: 'The deposit is credited toward tuition.',
-            due: 'After Apr 9, 2027',
+            detail: 'Due at noon; the deposit is credited toward tuition.',
+            due: 'Apr 16, 2027',
           },
         ],
       },
@@ -394,7 +404,10 @@ export const providenceDay: AdmissionsProgram = {
 
     aid: {
       title: 'Running in parallel: the financial-aid clock',
-      text: 'Families new to the school submit the Clarity application ($65) by **Jan 22**. Complete both processes on time, and the aid decision arrives as part of the Enrollment Agreement. Applying for aid never affects admission. Separate committees make each decision.',
+      // VERIFY (dev note, 2026-12-03): the rebuilt tuition page prints no aid
+      // deadline. Last published: Sep 2026 page, Jan 22, 2027 (new families) and
+      // Nov 13, 2026 (current); Jul 2026 page, Jan 23 and Nov 1.
+      text: "Families new to the school submit the Clarity application ($65) by the school's financial-aid deadline. The rebuilt tuition page no longer prints the date, so confirm it with the business office (704-887-7023). Complete both processes on time, and the aid decision arrives as part of the Enrollment Agreement. Applying for aid never affects admission. Separate committees make each decision.",
       button: 'Financial Aid & Tuition',
     },
 
@@ -430,8 +443,8 @@ export const providenceDay: AdmissionsProgram = {
           label: 'Decision & contract',
           cells: {
             tkk: 'Feb 26 → contracts Mar 5, noon',
-            g15: 'Apr 9, 2027, 4:00 p.m.',
-            g612: 'Apr 9, 2027, 4:00 p.m.',
+            g15: 'Apr 9, 2027, 4:00 p.m. → contracts Apr 16, noon',
+            g612: 'Apr 9, 2027, 4:00 p.m. → contracts Apr 16, noon',
           },
         },
         {
@@ -474,7 +487,7 @@ export const providenceDay: AdmissionsProgram = {
       aidPanel: {
         kicker: 'In parallel — the financial aid clock',
         items: [
-          'Complete the Clarity financial-aid application ($65 fee) by Jan 22 — both custodial and non-custodial parents submit documentation.',
+          "Complete the Clarity financial-aid application ($65 fee) by the school's aid deadline. The tuition page no longer prints the date, so confirm it with the business office (704-887-7023). Both custodial and non-custodial parents submit documentation.",
           'Complete both processes on time and any aid decision arrives inside the Enrollment Agreement. Applying for aid does not influence admission.',
         ],
       },
@@ -487,18 +500,18 @@ export const providenceDay: AdmissionsProgram = {
         ],
       },
       disclaimer:
-        'Dates are for the 2027–28 entry cycle, as published on the providenceday.org admissions calendar and admissions-process pages (checked against the live site Sep 2026). Cycle dates change from year to year, so check the live calendar before acting. Items marked "confirm" are not published on the website. Compiled by Charlotte School Compare; not affiliated with Providence Day School.',
+        'Dates are for the 2027–28 entry cycle, as published on the providenceday.org admissions calendar and admissions-process pages (checked against the live site Dec 2026). Cycle dates change from year to year, so check the live calendar before acting. Items marked "confirm" are not published on the website. Compiled by Charlotte School Compare; not affiliated with Providence Day School.',
     },
 
     sources: [
       {
         label:
-          'providenceday.org — admissions process, grade-level detail, live 2026–27 calendar and office contacts',
+          'providenceday.org — admissions process, grade-level detail, live admissions calendar for the 2027–28 application cycle and office contacts',
         url: 'https://www.providenceday.org/admissions',
       },
       {
         label: 'providenceday.org — tuition and financial assistance (Clarity, $65 fee, $2,500 deposit)',
-        url: 'https://www.providenceday.org/admissions/tuition-and-financial-assistance',
+        url: 'https://www.providenceday.org/admissions/tuition',
       },
       {
         label: 'Charger Commons — the application portal',
@@ -506,7 +519,7 @@ export const providenceDay: AdmissionsProgram = {
       },
       {
         label:
-          "Retrieved Aug 2026. Waitlist, sibling/legacy, transfer, and mid-year policies aren't published on the pages reviewed — confirm directly with admissions.",
+          "Retrieved Aug 2026, re-verified Dec 2026. Waitlist, sibling/legacy, transfer, and mid-year policies aren't published on the pages reviewed — confirm directly with admissions.",
       },
     ],
   },

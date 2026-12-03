@@ -28,6 +28,7 @@ import type {
   CsRow,
   CsStat,
   Edge,
+  EnrolledList,
   NcAdmissions,
   Outcomes,
   Transcript,
@@ -639,6 +640,38 @@ function CollegeList({ data }: { data: Outcomes }) {
   )
 }
 
+/**
+ * Where one named class ENROLLED, college by college (plan pdrevamp). Regions
+ * read in the school's own order; the heading is chrome with the class label
+ * interpolated, and the note states the basis so the block is never read as
+ * the acceptance list above it. College names stay as the school prints them.
+ */
+function EnrolledBlock({ data }: { data: EnrolledList }) {
+  const { t } = useTranslation()
+  return (
+    <div className="cs-enrolled">
+      <Heading>{t('sections.whereClassEnrolled', { classLabel: data.classLabel })}</Heading>
+      <p className="cs-enrolled-headline">{data.headline}</p>
+      <div className="cs-enrolled-grid">
+        {data.groups.map((g) => (
+          <div key={g.region} className="cs-enrolled-region">
+            <div className="cs-enrolled-region-name">{g.region}</div>
+            <ul className="cs-enrolled-list">
+              {g.items.map((c) => (
+                <li key={c.name} className="cs-enrolled-item">
+                  <span className="cs-enrolled-name">{c.name}</span>
+                  <span className="cs-enrolled-count">{c.count}</span>
+                </li>
+              ))}
+            </ul>
+          </div>
+        ))}
+      </div>
+      {data.note && <Note text={data.note} />}
+    </div>
+  )
+}
+
 export function OutcomesBody({ data }: { data: Outcomes }) {
   const { t: tr } = useTranslation()
   const { t } = useTranslation()
@@ -680,6 +713,8 @@ export function OutcomesBody({ data }: { data: Outcomes }) {
 
         {data.colleges.length > 0 && <CollegeList data={data} />}
       </div>
+
+      {data.enrolled && <EnrolledBlock data={data.enrolled} />}
 
       {data.scholarships.length > 0 && (
         <div className="cs-band">

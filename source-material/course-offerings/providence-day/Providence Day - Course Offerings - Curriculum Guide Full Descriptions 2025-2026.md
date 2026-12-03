@@ -29,8 +29,8 @@
 | --- | --- | --- |
 | S1 | https://resources.finalsite.net/images/v1759758182/provday/wekh9bxtsqah5givkjk2/2025-2026UpperSchoolCourseofStudy.pdf | 2025-2026 Upper School Course of Study, every Upper School course entry |
 | S2 | https://resources.finalsite.net/images/v1759322022/provday/z3tij4sfwwhthez2vijd/2025-2026MiddleSchoolCourseofStudy.pdf | 2025-2026 Middle School Course of Study, every Grade 6–8 course entry |
-| S3 | https://www.providenceday.org/lower-school | Lower School curriculum areas and Special Area Classes |
-| S4 | https://www.providenceday.org/lower-school/global-education | Lower School world-language sequence and global education |
+| S3 | https://www.providenceday.org/academics/lower-school | Lower School curriculum areas and Special Area Classes |
+| S4 | https://www.providenceday.org/the-pd-difference/global-education/lower-school-global-education | Lower School world-language sequence and global education |
 | S4-post | https://www.providenceday.org/fs/elements/34691?is_popup=true&post_id=<4490, 4491>&show_post=true | The "Connect" and "Explore" posts on S4 |
 
 ## Index — every app course, in app order
@@ -4298,4 +4298,10 @@ M.A., Eötvös Loránd University
 Appointed: 2018
 Table of Contents 72
 ```
+
+## Method
+
+### Re-verification 2026-12-03 (plan pdrevamp)
+
+Providence Day rebuilt its website in late 2026. Every URL below was probed in a browser on 2026-12-03; the full map is in `source-material/news/providence-day/Providence Day - News - Website Revamp and URL Map 2026-12.md`. The source list above was updated in place.
 

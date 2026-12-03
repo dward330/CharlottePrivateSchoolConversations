@@ -13,7 +13,7 @@ Consolidated, cheap-to-read markdown distilled from the raw PDFs in `source-mate
 - [Charlotte Preparatory School](admissions/charlotte-prep.md) — 2 docs
 - [Covenant Day School](admissions/covenant-day.md) — 2 docs
 - [Hickory Grove Christian School](admissions/hickory-grove-christian.md) — 4 docs
-- [Providence Day School](admissions/providence-day.md) — 2 docs
+- [Providence Day School](admissions/providence-day.md) — 3 docs
 - [Trinity Episcopal School](admissions/trinity-episcopal.md) — 2 docs
 
 ### After School (`after-school/`)
@@ -28,7 +28,7 @@ Consolidated, cheap-to-read markdown distilled from the raw PDFs in `source-mate
 - [Davidson Day School](after-school/davidson-day.md) — 5 docs
 - [Gaston Day School](after-school/gaston-day.md) — 1 docs
 - [Hickory Grove Christian School](after-school/hickory-grove-christian.md) — 1 docs
-- [Providence Day School](after-school/providence-day.md) — 6 docs
+- [Providence Day School](after-school/providence-day.md) — 7 docs
 - [Trinity Episcopal School](after-school/trinity-episcopal.md) — 1 docs
 
 ### College Support (`college-support/`)
@@ -43,7 +43,7 @@ Consolidated, cheap-to-read markdown distilled from the raw PDFs in `source-mate
 - [Davidson Day School](college-support/davidson-day.md) — 13 docs
 - [Gaston Day School](college-support/gaston-day.md) — 2 docs
 - [Hickory Grove Christian School](college-support/hickory-grove-christian.md) — 3 docs
-- [Providence Day School](college-support/providence-day.md) — 12 docs
+- [Providence Day School](college-support/providence-day.md) — 13 docs
 
 ### Course Offerings (`course-offerings/`)
 
@@ -58,7 +58,7 @@ Consolidated, cheap-to-read markdown distilled from the raw PDFs in `source-mate
 - [Davidson Day School](course-offerings/davidson-day.md) — 2 docs
 - [Gaston Day School](course-offerings/gaston-day.md) — 1 docs
 - [Hickory Grove Christian School](course-offerings/hickory-grove-christian.md) — 3 docs
-- [Providence Day School](course-offerings/providence-day.md) — 3 docs
+- [Providence Day School](course-offerings/providence-day.md) — 4 docs
 - [Trinity Episcopal School](course-offerings/trinity-episcopal.md) — 2 docs
 
 ### Faith & Spiritual Life (`faith-spiritual-life/`)
@@ -83,7 +83,7 @@ Consolidated, cheap-to-read markdown distilled from the raw PDFs in `source-mate
 - [Davidson Day School](financial-aid-tuition/davidson-day.md) — 2 docs
 - [Gaston Day School](financial-aid-tuition/gaston-day.md) — 1 docs
 - [Hickory Grove Christian School](financial-aid-tuition/hickory-grove-christian.md) — 1 docs
-- [Providence Day School](financial-aid-tuition/providence-day.md) — 2 docs
+- [Providence Day School](financial-aid-tuition/providence-day.md) — 3 docs
 - [Trinity Episcopal School](financial-aid-tuition/trinity-episcopal.md) — 4 docs
 
 ### High School Placement (`high-school-placement/`)
@@ -98,7 +98,7 @@ Consolidated, cheap-to-read markdown distilled from the raw PDFs in `source-mate
 - [Charlotte Country Day School](international-travel/charlotte-country-day.md) — 2 docs
 - [Charlotte Latin School](international-travel/charlotte-latin.md) — 2 docs
 - [Davidson Day School](international-travel/davidson-day.md) — 2 docs
-- [Providence Day School](international-travel/providence-day.md) — 5 docs
+- [Providence Day School](international-travel/providence-day.md) — 6 docs
 
 ### Learning Support & Student Services (`learning-support/`)
 
@@ -153,7 +153,7 @@ Consolidated, cheap-to-read markdown distilled from the raw PDFs in `source-mate
 - [Davidson Day School](student-clubs/davidson-day.md) — 11 docs
 - [Gaston Day School](student-clubs/gaston-day.md) — 2 docs
 - [Hickory Grove Christian School](student-clubs/hickory-grove-christian.md) — 1 docs
-- [Providence Day School](student-clubs/providence-day.md) — 9 docs
+- [Providence Day School](student-clubs/providence-day.md) — 10 docs
 - [Trinity Episcopal School](student-clubs/trinity-episcopal.md) — 4 docs
 
 ### Summer Programs (`summer-programs/`)
@@ -184,9 +184,9 @@ Consolidated, cheap-to-read markdown distilled from the raw PDFs in `source-mate
 - [Davidson Day School](the-arts/davidson-day.md) — 7 docs
 - [Gaston Day School](the-arts/gaston-day.md) — 1 docs
 - [Hickory Grove Christian School](the-arts/hickory-grove-christian.md) — 3 docs
-- [Providence Day School](the-arts/providence-day.md) — 7 docs
+- [Providence Day School](the-arts/providence-day.md) — 8 docs
 - [Trinity Episcopal School](the-arts/trinity-episcopal.md) — 2 docs
 
 
 ## Data layer
-- `src/data/schools.json` — 595 documents across 14 topics and 13 schools.
+- `src/data/schools.json` — 603 documents across 14 topics and 13 schools.

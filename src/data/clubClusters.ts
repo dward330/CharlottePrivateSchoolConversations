@@ -80,8 +80,8 @@ const PROVIDENCE_DAY: ClubClusters = {
       oneLiner: 'Science Olympiad, Robotics, TSA, Drone Club, Build Your Own Boat',
       evidence: 'reported',
       evidenceLabel: 'Official list',
-      note: 'Five STEM programs including the Technology Student Association and a build-your-own-boat competition. Competition-circuit results are not published.',
-      source: "Upper School Club List '25–26",
+      note: 'Five STEM programs including the Technology Student Association and a build-your-own-boat team. The school says the boat team won the overall title at the Whitewater Center’s Build Your Own Boat Festival two years running (the page gives no years). Other competition results are not published.',
+      source: "Upper School Club List '25–26 · Upper School IDEAS page (Dec 2026)",
     },
     {
       name: 'Business & econ clubs →',

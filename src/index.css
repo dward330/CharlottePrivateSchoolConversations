@@ -4879,6 +4879,54 @@ a.cs-uni-link:focus-visible {
 .cs-chips .tag-accent,
 .cs-chips .tag-neutral { font-size: 12px; }
 
+/* Where one named class enrolled, college by college (plan pdrevamp). Sits
+   between the acceptance list and the scholarship band in Where Graduates Go.
+   Regions read across in the school's own order and wrap 3 → 2 → 1; every
+   track is minmax(0, 1fr) so a long college name wraps instead of widening
+   the card (the card-grid blowout). */
+.cs-enrolled { margin-bottom: 16px; }
+.cs-enrolled-headline { font-size: 13px; line-height: 1.55; margin: 0 0 10px; }
+.cs-enrolled-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  border-top: 1px solid var(--border);
+  border-left: 1px solid var(--border);
+}
+.cs-enrolled-region {
+  min-width: 0;
+  padding: 10px 12px;
+  border-right: 1px solid var(--border);
+  border-bottom: 1px solid var(--border);
+}
+.cs-enrolled-region-name {
+  font-family: var(--heading);
+  font-weight: 600;
+  font-size: 14px;
+  margin-bottom: 6px;
+}
+.cs-enrolled-list { list-style: none; margin: 0; padding: 0; font-size: 12.5px; line-height: 1.45; }
+.cs-enrolled-item {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  gap: 8px;
+  align-items: baseline;
+  padding: 2px 0;
+}
+.cs-enrolled-name { overflow-wrap: anywhere; }
+.cs-enrolled-count {
+  font-family: var(--heading);
+  font-weight: 600;
+  font-size: 13px;
+  color: var(--accent-700);
+  font-variant-numeric: tabular-nums;
+}
+@media (max-width: 900px) {
+  .cs-enrolled-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+@media (max-width: 560px) {
+  .cs-enrolled-grid { grid-template-columns: minmax(0, 1fr); }
+}
+
 /* -- 1b · roster & timeline ------------------------------------------------ */
 
 /* Hairline grid drawn PER CELL, not by a painted backing field.

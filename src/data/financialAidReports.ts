@@ -1717,15 +1717,15 @@ const PROVIDENCE_DAY: FinancialAidReport = {
         'A sibling-based variation on the published rate',
       ],
       source:
-        'providenceday.org — [Tuition and Financial Assistance](https://www.providenceday.org/admissions/tuition-and-financial-assistance), retrieved 24 Jul 2026',
+        'providenceday.org — [Tuition and Financial Assistance](https://www.providenceday.org/admissions/tuition), retrieved 24 Jul 2026',
     },
     {
       id: 'fa-beyond',
       navTitle: 'Beyond Tuition',
       title: 'Beyond Tuition — The Real Cost of Attendance',
       confidence: 60,
-      componentsTitle: 'Twenty confirmed components for a 2026–27 family — 10 unpriced',
-      componentsAside: 'All-in estimate not built: 50% unpriced > 33% threshold',
+      componentsTitle: 'Twenty-one confirmed components for a 2026–27 family — 11 unpriced',
+      componentsAside: 'All-in estimate not built: 52% unpriced > 33% threshold',
       components: [
         { label: 'Tuition — four bands, priced', status: 'priced' },
         { label: 'Enrollment deposit · $2,500, non-refundable', status: 'priced' },
@@ -1747,9 +1747,10 @@ const PROVIDENCE_DAY: FinancialAidReport = {
         { label: 'Tutoring services · no rate', status: 'unpriced' },
         { label: 'Extended Day registration · $80/yr', status: 'priced' },
         { label: 'Extended Day Activity Days · no rate', status: 'unpriced' },
+        { label: 'Activity (late) bus, new fall 2026 · no rate', status: 'unpriced' },
       ],
       componentsNote:
-        'Of twenty confirmed cost items, ten have a published price and ten do not. That leaves 50% unpriced. This report shows an all-in estimate only when one-third of the items or fewer are unpriced. So it shows none here, rather than build a range mostly from missing prices. Two endowed funds (Section 5) exist to pay for costs above and beyond tuition. Their existence is separate evidence that these charges are real.',
+        'Of twenty-one confirmed cost items, ten have a published price and eleven do not. That leaves 52% unpriced. This report shows an all-in estimate only when one-third of the items or fewer are unpriced. So it shows none here, rather than build a range mostly from missing prices. Two endowed funds (Section 5) exist to pay for costs above and beyond tuition. Their existence is separate evidence that these charges are real. The school says financial assistance "may be available for some of these additional costs."',
       boxes: [
         {
           title: 'The deposit, 2026–27',
@@ -1757,7 +1758,7 @@ const PROVIDENCE_DAY: FinancialAidReport = {
         },
       ],
       source:
-        'providenceday.org — [Tuition and Financial Assistance](https://www.providenceday.org/admissions/tuition-and-financial-assistance); [Extended Day](https://www.providenceday.org/lower-school/extended-day) (Lower School); [Clubhouse](https://www.providenceday.org/middle-school/clubhouse) (Middle School); [Transportation](https://www.providenceday.org/around-campus/transportation), all retrieved 24 Jul 2026; 2026–27 bus fares and the [Extended Day fee document](https://docs.google.com/document/d/1_5u6M_MQtSRbLpKPYFjKqSXZB2pAV3McqIaD2TFhJWE) retrieved 22 Nov 2026 and re-read 23 Nov 2026; the enrichment withdrawal fee from the school’s Fall 2026 enrichment packet',
+        'providenceday.org — [Tuition and Financial Assistance](https://www.providenceday.org/admissions/tuition); [Extended Day](https://www.providenceday.org/admissions/after-school-options/extended-day-tk-5) (Lower School); [Clubhouse](https://www.providenceday.org/admissions/after-school-options/clubhouse) (Middle School); [Transportation](https://www.providenceday.org/around-campus/transportation), all retrieved 24 Jul 2026 and re-read 3 Dec 2026 (the activity bus); 2026–27 bus fares and the [Extended Day fee document](https://docs.google.com/document/d/1_5u6M_MQtSRbLpKPYFjKqSXZB2pAV3McqIaD2TFhJWE) retrieved 22 Nov 2026 and re-read 23 Nov 2026; the enrichment withdrawal fee from the school’s Fall 2026 enrichment packet',
     },
     {
       id: 'fa-engine',
@@ -1806,7 +1807,7 @@ const PROVIDENCE_DAY: FinancialAidReport = {
         },
       ],
       source:
-        'providenceday.org — [Tuition and Financial Assistance](https://www.providenceday.org/admissions/tuition-and-financial-assistance), Application Process and the five published FAQs, retrieved 24 Jul 2026',
+        'providenceday.org — [Tuition and Financial Assistance](https://www.providenceday.org/admissions/tuition), Application Process and the five published FAQs, retrieved 24 Jul 2026',
     },
     {
       id: 'fa-numbers',
@@ -1817,10 +1818,12 @@ const PROVIDENCE_DAY: FinancialAidReport = {
       // The school's own historical aid figures, published in the Report on
       // Philanthropy "Enrollment at a Glance" pages rather than on the tuition
       // page. The `note` on RangeRow is not available, so the year and figures
-      // are carried in the stats + boxes. No current-year detail is published;
-      // the only current figure is the undated "≈21% of families".
+      // are carried in the stats + boxes. No current-year detail is published.
+      // VERIFY (dev note, 2026-12-03): the undated "≈21% of families" was last
+      // printed on the old tuition page (Nov 2026). The rebuilt
+      // /admissions/tuition page carries no aid figure at all. Kept, dated.
       stats: [
-        { value: '≈21%', label: 'of families receive some assistance — current page, no year and no denominator stated' },
+        { value: '≈21%', label: 'of families receive some assistance — the school\'s tuition page as last published, Nov 2026; no year or denominator stated' },
         { value: '$3,683,971', label: 'total aid awarded, 2017–18 — the most recent detailed year published' },
         { value: '$13,695', label: 'average grant, 2017–18 (the school\'s own term; not a median)' },
         { value: '16%', label: 'of students assisted, 2017–18 — and also 2012–13' },
@@ -1828,7 +1831,7 @@ const PROVIDENCE_DAY: FinancialAidReport = {
       boxes: [
         {
           title: 'Where the detailed figures live',
-          body: 'The tuition page omits every aid figure but one; the numbers live in the annual **Report on Philanthropy**, "Enrollment at a Glance." Published editions: **2012–13** $3,105,191 awarded, avg $12,273, 16% of students · **2013–14** $3,013,928, avg $12,664 · **2017–18** $3,683,971, avg $13,695, 16%. No comparable figures were located after 2017–18. A parent reading only the tuition page would never encounter any of this — a placement finding, not a disclosure gap.',
+          body: 'The rebuilt tuition page gives no aid figure; until Nov 2026 it gave one, the ≈21% of families. The numbers live in the annual **Report on Philanthropy**, "Enrollment at a Glance." Published editions: **2012–13** $3,105,191 awarded, avg $12,273, 16% of students · **2013–14** $3,013,928, avg $12,664 · **2017–18** $3,683,971, avg $13,695, 16%. No comparable figures were located after 2017–18. A parent reading only the tuition page would never encounter any of this — a placement finding, not a disclosure gap.',
         },
         {
           tag: 'AVERAGE IS NOT MEDIAN',
@@ -1836,7 +1839,7 @@ const PROVIDENCE_DAY: FinancialAidReport = {
         },
         {
           tag: 'A UNIT CHANGE THAT BLOCKS COMPARISON',
-          body: 'The historical editions count **students** receiving aid (16%); the current page counts **families** receiving assistance (≈21%). Different units, different bases — the apparent 16% → 21% movement cannot be read as growth in reach. It may be an artifact of the unit change, entirely real, or a mixture. This report declines to reconcile them.',
+          body: 'The historical editions count **students** receiving aid (16%); the tuition page, as last published in Nov 2026, counted **families** receiving assistance (≈21%). Different units, different bases — the apparent 16% → 21% movement cannot be read as growth in reach. It may be an artifact of the unit change, entirely real, or a mixture. This report declines to reconcile them.',
         },
         {
           title: 'An internal discrepancy, reported not resolved',
@@ -1848,7 +1851,7 @@ const PROVIDENCE_DAY: FinancialAidReport = {
         },
       ],
       source:
-        'providenceday.org — [Tuition and Financial Assistance](https://www.providenceday.org/admissions/tuition-and-financial-assistance); [Report on Philanthropy 2012–13](https://www.providenceday.org/uploaded/Giving/ROP_12-13.pdf), [2013–14](https://www.providenceday.org/uploaded/Giving/ROP_13-14.pdf) and [2017–18](https://www.providenceday.org/uploaded/Giving/ROP_2018-19_Web.pdf). I.R.S. Form 990, EIN 56-0952382, via [ProPublica](https://projects.propublica.org/nonprofits/organizations/560952382). Retrieved 24 Jul 2026',
+        'providenceday.org — [Tuition and Financial Assistance](https://www.providenceday.org/admissions/tuition); [Report on Philanthropy 2012–13](https://www.providenceday.org/uploaded/Giving/ROP_12-13.pdf), [2013–14](https://www.providenceday.org/uploaded/Giving/ROP_13-14.pdf) and [2017–18](https://www.providenceday.org/uploaded/Giving/ROP_2018-19_Web.pdf). I.R.S. Form 990, EIN 56-0952382, via [ProPublica](https://projects.propublica.org/nonprofits/organizations/560952382). Retrieved 24 Jul 2026',
     },
     {
       id: 'fa-merit',
@@ -1861,10 +1864,13 @@ const PROVIDENCE_DAY: FinancialAidReport = {
       // Country Day's), so this renders as boxes + a stats strip rather than a
       // `ladder`. Fund market values are as of 30 Jun 2018, the most recent
       // edition located, and are historical.
+      // VERIFY (dev note, 2026-12-03): the rebuilt endowment page names no fund;
+      // the named funds and their values come from the Report on Philanthropy
+      // PDFs, which are still live.
       stats: [
-        { value: '11+', label: 'named endowed funds supporting financial aid or tuition assistance' },
+        { value: '11+', label: 'named endowed funds supporting financial aid or tuition assistance, out of more than forty endowed funds in all' },
         { value: '2', label: 'funds specifically for costs above and beyond tuition (Murdock, Latchwood)' },
-        { value: '$100,000', label: 'minimum gift to establish a named endowment fund (raised from $50,000 in 2013)' },
+        { value: '$100,000', label: 'minimum gift to establish a named endowment fund (raised from $50,000 in 2013); a Student Aid Fund starts at $250,000' },
       ],
       boxes: [
         {
@@ -1885,7 +1891,7 @@ const PROVIDENCE_DAY: FinancialAidReport = {
         },
       ],
       source:
-        'providenceday.org — [Endowment page](https://www.providenceday.org/philanthropy/endowment) and [Donor Recognition](https://www.providenceday.org/philanthropy/donor-recognition); [Report on Philanthropy 2017–18](https://www.providenceday.org/uploaded/Giving/ROP_2018-19_Web.pdf) and [2012–13](https://www.providenceday.org/uploaded/Giving/ROP_12-13.pdf), Endowments sections. Retrieved 24 Jul 2026',
+        '[Report on Philanthropy 2017–18](https://www.providenceday.org/uploaded/Giving/ROP_2018-19_Web.pdf) and [2012–13](https://www.providenceday.org/uploaded/Giving/ROP_12-13.pdf), Endowments sections (the named funds and their values), retrieved 24 Jul 2026 · providenceday.org — [Endowment page](https://www.providenceday.org/community-impact/give-to-pd/endowment) (more than forty funds; gift levels) and [Donor Recognition](https://www.providenceday.org/community-impact/give-to-pd/donor-recognition), re-read 3 Dec 2026',
     },
     {
       id: 'fa-paying',
@@ -1925,7 +1931,7 @@ const PROVIDENCE_DAY: FinancialAidReport = {
         },
       ],
       source:
-        'providenceday.org — [Tuition and Financial Assistance](https://www.providenceday.org/admissions/tuition-and-financial-assistance), "Are tuition payment plans available?" Retrieved 24 Jul 2026',
+        'providenceday.org — [Tuition and Financial Assistance](https://www.providenceday.org/admissions/tuition), "Are tuition payment plans available?" Retrieved 24 Jul 2026',
     },
     {
       id: 'fa-trend',
@@ -1944,13 +1950,14 @@ const PROVIDENCE_DAY: FinancialAidReport = {
       boxes: [
         {
           title: 'The aid trend the school does publish',
-          body: 'Total aid awarded rose from **$3,105,191 (2012–13)** to **$3,683,971 (2017–18)**, with a $3,013,928 dip in 2013–14 between. The average grant rose $12,273 → $13,695; the share of students at 16% at both ends. Enrollment grew 1,552 → 1,627 students over the window. No comparable figures were located after 2017–18. Endowment market value grew $6,486,512 (Jun 2013) → $14,029,707 (Jun 2018); the school\'s strategic framework targets $55M by 2030.',
+          body: 'Total aid awarded rose from **$3,105,191 (2012–13)** to **$3,683,971 (2017–18)**, with a $3,013,928 dip in 2013–14 between. The average grant rose $12,273 → $13,695; the share of students at 16% at both ends. Enrollment grew 1,552 → 1,627 students over the window. No comparable figures were located after 2017–18. Endowment market value grew $6,486,512 (Jun 2013) → $14,029,707 (Jun 2018); the school\'s strategic framework targets $55M by 2030. The school\'s giving history says the Charging Forward Campaign (concluded December 2018, more than $27.8 million) "doubled the school\'s endowment."',
         },
       ],
       questionsNote:
         'Each corresponds to a gap in this report and is ordered by how much it is likely to move a family\'s total.',
       questions: [
         'What do the 8th and 12th grade field trips cost, and when are those charges billed?',
+        'What does the Fall 2026 activity bus cost?',
         'What is the current cost of FLIK Dining participation, and is it charged per meal or per term?',
         'Do the 3-, 10- or 12-installment plans carry a fee or interest, and is there a discount for paying in full?',
         'What are the current-year figures for total assistance awarded, the average grant, and the number of students or families assisted?',
@@ -1964,7 +1971,7 @@ const PROVIDENCE_DAY: FinancialAidReport = {
     },
   ],
   sources:
-    'providenceday.org — [Tuition and Financial Assistance](https://www.providenceday.org/admissions/tuition-and-financial-assistance), [Extended Day](https://www.providenceday.org/lower-school/extended-day) (Lower School), [Clubhouse](https://www.providenceday.org/middle-school/clubhouse) (Middle School), [Transportation](https://www.providenceday.org/around-campus/transportation), [Endowment](https://www.providenceday.org/philanthropy/endowment) and [Donor Recognition](https://www.providenceday.org/philanthropy/donor-recognition), [Strategic Framework](https://www.providenceday.org/the-pd-difference/leadership/strategic-framework) (all 24 Jul 2026; 2026–27 bus fares and [Extended Day fee document](https://docs.google.com/document/d/1_5u6M_MQtSRbLpKPYFjKqSXZB2pAV3McqIaD2TFhJWE) 22 Nov 2026) · [Report on Philanthropy 2012–13](https://www.providenceday.org/uploaded/Giving/ROP_12-13.pdf), [2013–14](https://www.providenceday.org/uploaded/Giving/ROP_13-14.pdf) and [2017–18](https://www.providenceday.org/uploaded/Giving/ROP_2018-19_Web.pdf), "Enrollment at a Glance" and Endowments · I.R.S. Form 990 filings for Providence Day School, Inc., EIN 56-0952382, via [ProPublica Nonprofit Explorer](https://projects.propublica.org/nonprofits/organizations/560952382) (Schedule I and Schedule D not retrieved). Commercial tuition aggregators are the source of no figure here. Every figure was anchored to EIN 56-0952382, the 5800 Sardis Road address, or CEEB 340687 before use. The school did not commission, review or approve this report.',
+    'providenceday.org — [Tuition and Financial Assistance](https://www.providenceday.org/admissions/tuition), [Extended Day](https://www.providenceday.org/admissions/after-school-options/extended-day-tk-5) (Lower School), [Clubhouse](https://www.providenceday.org/admissions/after-school-options/clubhouse) (Middle School), [Transportation](https://www.providenceday.org/around-campus/transportation), [Endowment](https://www.providenceday.org/community-impact/give-to-pd/endowment), [Donor Recognition](https://www.providenceday.org/community-impact/give-to-pd/donor-recognition) and [Give to PD](https://www.providenceday.org/community-impact/give-to-pd), [Strategic Framework](https://www.providenceday.org/about/leadership/strategic-framework) (all 24 Jul 2026, re-read 3 Dec 2026 after the school\'s site rebuild; 2026–27 bus fares and [Extended Day fee document](https://docs.google.com/document/d/1_5u6M_MQtSRbLpKPYFjKqSXZB2pAV3McqIaD2TFhJWE) 22 Nov 2026) · [Report on Philanthropy 2012–13](https://www.providenceday.org/uploaded/Giving/ROP_12-13.pdf), [2013–14](https://www.providenceday.org/uploaded/Giving/ROP_13-14.pdf) and [2017–18](https://www.providenceday.org/uploaded/Giving/ROP_2018-19_Web.pdf), "Enrollment at a Glance" and Endowments · I.R.S. Form 990 filings for Providence Day School, Inc., EIN 56-0952382, via [ProPublica Nonprofit Explorer](https://projects.propublica.org/nonprofits/organizations/560952382) (Schedule I and Schedule D not retrieved). Commercial tuition aggregators are the source of no figure here. Every figure was anchored to EIN 56-0952382, the 5800 Sardis Road address, or CEEB 340687 before use. The school did not commission, review or approve this report.',
 }
 
 /* ── Carmel Christian ── transcribed from the school's own 2026-2027 Tuition

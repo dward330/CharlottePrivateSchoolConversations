@@ -614,10 +614,11 @@ export const providenceDay: SportsProgram = {
         label: 'pdschargers.com — Athletic Facilities',
         url: 'https://www.pdschargers.com/athletic-facilities/',
       },
-      {
-        label: 'Wellness Center & Sports Weight Room',
-        url: 'https://pdschargers.com/wellness-center-sports-weight-room/',
-      },
+      // The athletics site removed this page in late 2026 and the Wayback Machine
+      // holds no capture of it (checked 2026-12-03). The MAC Wellness Center facts
+      // are on the Athletic Facilities page above; the "two weight rooms" quote and
+      // the Field House room come only from the removed page.
+      { label: 'pdschargers.com — Wellness Center & Sports Weight Room (page removed in late 2026)' },
       {
         label: 'Athletic Training & Magnus Health',
         url: 'https://www.pdschargers.com/more/athletic-training-magnus-health/',

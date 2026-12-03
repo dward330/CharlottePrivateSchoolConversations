@@ -27,7 +27,7 @@ year.
 
 - Admissions process / grade-level detail (2025–2026 mirror page) — https://www.providenceday.org/admissions
 - Live admissions calendar (2026–2027 dates) — https://www.providenceday.org/admissions
-- Tuition and Financial Assistance — https://www.providenceday.org/admissions/tuition-and-financial-assistance
+- Tuition and Financial Assistance — https://www.providenceday.org/admissions/tuition
 - Admissions office contacts — https://www.providenceday.org/admissions
 - Charger Commons application portal — https://providenceday.myschoolapp.com
 
@@ -310,3 +310,10 @@ are labeled with their cycle.
 
 **Verify all dates against the current live calendar before acting, as cycle dates shift
 year to year.**
+
+## Method
+
+### Re-verification 2026-12-03 (plan pdrevamp)
+
+Providence Day rebuilt its website in late 2026. Every URL below was probed in a browser on 2026-12-03; the full map is in `source-material/news/providence-day/Providence Day - News - Website Revamp and URL Map 2026-12.md`. The source list above was updated in place.
+

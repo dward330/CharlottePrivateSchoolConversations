@@ -66,7 +66,7 @@ const RULES: Record<string, Rule[]> = {
       // slugifying into a "Lower School And Technology" card this school alone
       // would have. Its technology material (1:1 iPads K-1, Chromebooks 2-8,
       // the IDEA STEM Lab) is course-offerings content, not a separate area.
-      match: /curriculum|course.*offerings|course offerings|course selection|program of stud|lower school and technology/i,
+      match: /curriculum|course.*offerings|course offerings|course selection|program of stud|lower school and technology|department course counts/i,
       key: 'curriculum',
       label: 'Course Offerings',
     },
@@ -178,7 +178,9 @@ const RULES: Record<string, Rule[]> = {
     // two financial aid documents. They feed figures already on the report card,
     // so they fold onto its key rather than standing up cards of their own.
     {
-      match: /^transportation \d{4}-\d{2}$|^scholarships and aid faq$/i,
+      // Providence Day's "Tuition and Endowment Pages 2026-12" (plan pdrevamp) is the
+      // same kind of evidence record: every section sits under ## Method.
+      match: /^transportation \d{4}-\d{2}$|^scholarships and aid faq$|^tuition and endowment pages/i,
       key: 'in-depth-report',
       label: 'In-Depth Report',
     },
@@ -221,7 +223,9 @@ const RULES: Record<string, Rule[]> = {
     // headings also contain words like "counseling engine" and "outcomes" that
     // the later rules would otherwise match.
     {
-      match: /^card —|^card --|redesign research 2026|^provenance$|^sources$/i,
+      // "College Decisions <year> and Guidance Page" (Providence Day, plan pdrevamp)
+      // is research behind the structured cards, folded here like the dossier.
+      match: /^card —|^card --|redesign research 2026|^provenance$|^sources$|^college decisions \d{4}/i,
       key: 'redesign-research',
       label: 'College Support Research Dossier (2026)',
     },
@@ -341,7 +345,7 @@ const RULES: Record<string, Rule[]> = {
     // findings are rendered by the structured 1a/1b/1c cards
     // (data/clubsProgram.ts), so letting it slugify would add a sixth card to
     // every school for material already on screen.
-    { match: /^provenance$|confidence key|^cross-cutting|^technical notes|clubs redesign deep research|^deep research$/i, key: 'catalog', label: 'Club Catalog & Overview' },
+    { match: /^provenance$|confidence key|^cross-cutting|^technical notes|clubs redesign deep research|^deep research$|^ideas clubs and division pages/i, key: 'catalog', label: 'Club Catalog & Overview' },
     { match: /honor societ/i, key: 'honor-societies', label: 'Honor Societies' },
     { match: /affinity|identity|diversity|belonging|global awareness/i, key: 'affinity', label: 'Affinity & Identity Groups' },
     { match: /publication|student media|\bmedia\b/i, key: 'media', label: 'Publications & Media' },
@@ -366,7 +370,9 @@ const RULES: Record<string, Rule[]> = {
     // not a research finding, so it rides along with the report rather than
     // becoming a card. A claim-verification record (Davidson Day's Blumey check)
     // is the same kind of sourcing apparatus.
-    { match: /^provenance$|confidence key|blumey verification/i, key: 'in-depth-report', label: 'In-Depth Report' },
+    // Providence Day's "2026-27 Season and Awards Page" (plan pdrevamp) is a
+    // page re-read behind the structured cards, the same kind of record.
+    { match: /^provenance$|confidence key|blumey verification|season and awards page/i, key: 'in-depth-report', label: 'In-Depth Report' },
     { match: /awards and recognition|recognition and exhibitions/i, key: 'awards', label: 'Awards & Recognition' },
     { match: /program overview/i, key: 'overview', label: 'Program Overview' },
     { match: /visual arts/i, key: 'visual-arts', label: 'Visual Arts' },

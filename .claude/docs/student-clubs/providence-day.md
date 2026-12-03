@@ -1,6 +1,6 @@
 # Providence Day School — Student Clubs
-> Distilled from 9 source document(s) in `source-material/student-clubs/providence-day/`. Auto-extracted full text, lightly cleaned. Rebuilt 2026-11-20.
-**Documents:** Academic and Competitive Programs, Club Catalog and Descriptions, Governance, Formation, Funding and Discovery, NotebookLM Episode Prompt, Participation and Popularity, Service, Leadership and Civic Engagement, Thematic Pathways, Middle School Clubs Web Check 2026, Clubs Redesign Deep Research
+> Distilled from 10 source document(s) in `source-material/student-clubs/providence-day/`. Auto-extracted full text, lightly cleaned. Rebuilt 2026-12-03.
+**Documents:** Academic and Competitive Programs, Club Catalog and Descriptions, Governance, Formation, Funding and Discovery, NotebookLM Episode Prompt, Participation and Popularity, Service, Leadership and Civic Engagement, Thematic Pathways, IDEAS Clubs and Division Pages 2026-12, Middle School Clubs Web Check 2026, Clubs Redesign Deep Research
 
 
 ---
@@ -573,6 +573,86 @@ Compiled June 24, 2026. Sources cited inline and listed at end of each document.
 
 ---
 
+## IDEAS Clubs and Division Pages 2026-12
+
+*Source file: `Providence Day - Clubs - IDEAS Clubs and Division Pages 2026-12.md`*
+
+# Providence Day School — Student Clubs — the IDEAS and division pages after the site rebuild (2026-12-03)
+
+**Provenance**
+
+- Compiled 2026-12-03 by Claude (`/plan pdrevamp`) from the school's own pages, read in a
+ real browser: <https://www.providenceday.org/the-pd-difference/innovation-technology>,
+ <https://www.providenceday.org/the-pd-difference/innovation-technology/upper-school-ideas>
+ (replaces `/upper-school/ideas`), `…/middle-school-ideas`, `…/ideas` (Lower School),
+ <https://www.providenceday.org/academics/middle-school>,
+ <https://www.providenceday.org/academics/lower-school> and
+ <https://www.providenceday.org/the-pd-difference/electives-and-exploration>.
+
+## IDEAS (Innovation, Design, Entrepreneurship, Analytics, and Sustainability)
+
+- Upper School: "Through electives and clubs, they can explore fields like finance,
+ engineering, video production, podcasting, and Esports." The **IDEASxChange** is "an idea
+ lab and makerspace"; on-site tech in the Dickson-Hemby Technology Center: 3D printers, a
+ podcasting studio, an Esports gaming lounge/arena, robotics, drones, AI studies, VR gear,
+ laser cutters, a REC Room. IDEAS is supported by the **Moritz Department for Innovative and
+ Entrepreneurial Learning**.
+- **Diploma in Entrepreneurial Studies (DES):** "one of the first high school diplomas in the
+ nation focused on entrepreneurship. Building on our acclaimed IDEAS program, DES gives
+ students the mindset, skills, and real-world experience to become tomorrow's
+ entrepreneurs"; students develop a business plan and bring an original venture to life.
+- **Industry certification:** students can receive a certificate in Stratasys (3D printing)
+ and LEED (environmental sustainability in design); an entrepreneurship micro-credential is
+ "coming soon".
+- **Build a Boat:** the team "claimed its second consecutive overall winner title at the
+ Whitewater Center's annual Build Your Own Boat Festival" with a sink-shaped design.
+- **Student clubs listed on the Upper School IDEAS page** (club — advisor): LEGO League — Mr.
+ White · Drone Club — Mr. White · Robotics Club — Mr. White · Boat Building — Mr. Johnson ·
+ Esports — Mr. Breitigam · DECA — Mr. Gambell · Females in Finance — Mr. Li.
+- IDEAS faculty: Marcus Breitigam, IDEAS Teacher · Wes Fryer, Computing and Innovation · Hana
+ Galijasevic, Computing & Innovation · Todd Johnson, Maker and Innovation · Brian Li, Finance
+ · James Reeder, Upper School Computer Science · Ryan Welsh, Chief Design Strategist · Travis
+ White, Engineering and Robotics.
+- Middle School IDEAS: 3D printers, robotics, laser cutters, rescue-simulation drones, VR;
+ stories listed include a drone-studies grant, a bridge-building STEM project, mapping the
+ campus in Minecraft, and Discovery Days as the start of sixth-grade capstone projects.
+- Lower School IDEAS: the Learning Loft (LEGO® bricks), tablets in world language, fifth-grade
+ visits to the IDEASxChange; hackathon participation begins in fourth grade.
+- Innovation + Technology: a partnership with **Flint** for AI-driven tutors and assignments;
+ VR headsets (fifth-grade simple machines; Anne Frank House tours); the ENGAGE platform.
+
+## Division pages
+
+- **Middle School:** stat tiles — 25 student clubs and affinity groups · 31 sports teams
+ across seventh and eighth grades · 11 capstone community partners · 5 world languages · 65
+ faculty · 508 students. "From Model U.N. and Science Olympiad to Street Soccer and Art Club,
+ from the Middle School play or musical to extracurricular STEM clubs and Student Council".
+ Electives named: Introduction to Personal Finance, Engineering for the Future, The Amazing
+ Human Body, robotics, creative writing, visual and performing arts. Sixth- and seventh-grade
+ capstone projects. "The majority of our students take part in service activities."
+- **Lower School clubs:** Kaleidoscope (grades 3–5) · Affinity Groups (grades 3–5) · Science
+ Olympiad (grades 4–5) · Battle of the Books (grade 5); after-school enrichments "from Girls
+ on the Run to American Sign Language to martial arts" through Extended Day. Special-area
+ classes: Art, IDEAS, Band/Orchestra/Chorus, Learning Loft, Library, Music, Physical
+ Education, Science Lab, Tech Tank, Theatre, World Language.
+- **Electives and Exploration:** 67 different Upper School electives · 39 Middle School
+ electives · 20 Global Online Academy electives · 12 Middle School capstone community
+ partners (the Middle School page says 11).
+
+## Method
+
+- The Upper School IDEAS club table names advisors by surname only; it is the only club list
+ on the new site. The official 2025–26 Upper School club list used for the Compare count is
+ not republished on the new pages.
+- **Adopted 2026-12-03 (user decision, plan pdrevamp):** LEGO League (competitive) and Females
+ in Finance (interest) are the two clubs on the Upper School IDEAS table that the official
+ 2025–26 list does not name. They join the club catalog with this page as their source, and
+ the Compare club count moves 77 → 79 (40 interest + 17 competitive + 9 affinity + 6
+ recreational + 4 election-based + 3 media).
+
+
+---
+
 ## Middle School Clubs Web Check 2026
 
 *Source file: `Providence Day - Clubs - Middle School Clubs Web Check 2026.md`*
@@ -585,6 +665,14 @@ Source: https://www.providenceday.org/middle-school
 
 - "From Model U.N. and Science Olympiad to Street Soccer and Art Club"
 - "from the Middle School play or musical to extracurricular STEM clubs and Student Council"
+
+## Method
+
+### Re-verification 2026-12-03 (plan pdrevamp)
+
+Providence Day rebuilt its website in late 2026. Every URL below was probed in a browser on 2026-12-03; the full map is in `source-material/news/providence-day/Providence Day - News - Website Revamp and URL Map 2026-12.md`. The dated rows above keep their original URLs; these are where they point now:
+
+- `https://www.providenceday.org/middle-school` → <https://www.providenceday.org/academics/middle-school>
 
 
 ---
@@ -831,6 +919,18 @@ Fetched 2026-11-20.
  article states no total; "48" appears nowhere in it. The "48 students" in Program 2 above is a
  mis-sum of 24 + 5 + 9.
 
+### Re-verification 2026-12-03 (plan pdrevamp)
+
+Providence Day rebuilt its website in late 2026. Every URL below was probed in a browser on 2026-12-03; the full map is in `source-material/news/providence-day/Providence Day - News - Website Revamp and URL Map 2026-12.md`. The dated rows above keep their original URLs; these are where they point now:
+
+- `https://www.providenceday.org/about/freedom-school` → <https://www.providenceday.org/community-impact/freedom-school-clone>
+- `https://www.providenceday.org/about/pd-communications/news-media/post/~board/news-media/post/eleven-upper-school-students-inducted-into-tri-m-music-honor-society` → <https://www.providenceday.org/pd-communications/news-media/post/~board/news-media/post/eleven-upper-school-students-inducted-into-tri-m-music-honor-society>
+- `https://www.providenceday.org/about/pd-communications/news-media/post/~board/news-media/post/pd-celebrates-34-new-members-of-the-cum-laude-society` → <https://www.providenceday.org/pd-communications/news-media/post/~board/news-media/post/pd-celebrates-34-new-members-of-the-cum-laude-society>
+- `https://www.providenceday.org/about/pd-communications/news-media/post/~board/news-media/post/students-earn-national-honor-while-serving-their-community` → <https://www.providenceday.org/pd-communications/news-media/post/~board/news-media/post/students-earn-national-honor-while-serving-their-community>
+- `https://www.providenceday.org/about/pd-communications/news-media/post/~board/news-media/post/upper-school-gsa-supports-time-out-youth` → <https://www.providenceday.org/pd-communications/news-media/post/~board/news-media/post/upper-school-gsa-supports-time-out-youth>
+- `https://www.providenceday.org/admissions/why-providence-day` → gone; its replacement, /admissions/whats-special-about-providence-day-school, carries none of its figures. Last capture: https://web.archive.org/web/20250517165337/https://www.providenceday.org/admissions/why-providence-day
+- `https://www.providenceday.org/the-pd-difference/equity-inclusion-and-belonging` → <https://www.providenceday.org/community-impact/equity-inclusion-and-belonging>
+
 
 ---
 
@@ -840,13 +940,33 @@ Fetched 2026-11-20.
 - https://web.archive.org/web/20231213140845/https://www.providenceday.org/about/equity-inclusion/2022-annual-report-on-equity-inclusion-and-belonging/inclusion
 - https://web.archive.org/web/20250313123919/https://www.providenceday.org/about/equity-inclusion/office-of-equity-inclusion-summary-report/connectivity
 - https://web.archive.org/web/20250407090326/https://www.providenceday.org/about/social-responsibility
+- https://web.archive.org/web/20250517165337/https://www.providenceday.org/admissions/why-providence-day
 - https://www.providenceday.org/about/freedom-school
+- https://www.providenceday.org/about/freedom-school`
 - https://www.providenceday.org/about/pd-communications/news-media/post/~board/news-media/post/eleven-upper-school-students-inducted-into-tri-m-music-honor-society
+- https://www.providenceday.org/about/pd-communications/news-media/post/~board/news-media/post/eleven-upper-school-students-inducted-into-tri-m-music-honor-society`
 - https://www.providenceday.org/about/pd-communications/news-media/post/~board/news-media/post/pd-celebrates-34-new-members-of-the-cum-laude-society
+- https://www.providenceday.org/about/pd-communications/news-media/post/~board/news-media/post/pd-celebrates-34-new-members-of-the-cum-laude-society`
 - https://www.providenceday.org/about/pd-communications/news-media/post/~board/news-media/post/students-earn-national-honor-while-serving-their-community
+- https://www.providenceday.org/about/pd-communications/news-media/post/~board/news-media/post/students-earn-national-honor-while-serving-their-community`
 - https://www.providenceday.org/about/pd-communications/news-media/post/~board/news-media/post/upper-school-gsa-supports-time-out-youth
+- https://www.providenceday.org/about/pd-communications/news-media/post/~board/news-media/post/upper-school-gsa-supports-time-out-youth`
+- https://www.providenceday.org/academics/lower-school>
+- https://www.providenceday.org/academics/middle-school>
 - https://www.providenceday.org/admissions/why-providence-day
+- https://www.providenceday.org/admissions/why-providence-day`
 - https://www.providenceday.org/cf_news/view.cfm?newsid=2101
+- https://www.providenceday.org/community-impact/equity-inclusion-and-belonging>
+- https://www.providenceday.org/community-impact/freedom-school-clone>
 - https://www.providenceday.org/middle-school
+- https://www.providenceday.org/middle-school`
+- https://www.providenceday.org/pd-communications/news-media/post/~board/news-media/post/eleven-upper-school-students-inducted-into-tri-m-music-honor-society>
+- https://www.providenceday.org/pd-communications/news-media/post/~board/news-media/post/pd-celebrates-34-new-members-of-the-cum-laude-society>
+- https://www.providenceday.org/pd-communications/news-media/post/~board/news-media/post/students-earn-national-honor-while-serving-their-community>
+- https://www.providenceday.org/pd-communications/news-media/post/~board/news-media/post/upper-school-gsa-supports-time-out-youth>
+- https://www.providenceday.org/the-pd-difference/electives-and-exploration>
 - https://www.providenceday.org/the-pd-difference/equity-inclusion-and-belonging
+- https://www.providenceday.org/the-pd-difference/equity-inclusion-and-belonging`
 - https://www.providenceday.org/the-pd-difference/global-education
+- https://www.providenceday.org/the-pd-difference/innovation-technology/upper-school-ideas>
+- https://www.providenceday.org/the-pd-difference/innovation-technology>

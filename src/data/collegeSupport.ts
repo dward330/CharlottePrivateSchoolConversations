@@ -325,6 +325,32 @@ export const COLLEGE_FILTERS = [
   { key: 'hbcu', label: 'HBCUs' },
 ] as const
 
+/**
+ * One region of an enrolled list, in the order the school groups it
+ * ("North Carolina", "Southeast", …). Each item is one college and how many
+ * graduates of the named class enrolled there.
+ */
+export type EnrolledGroup = {
+  region: string
+  items: { name: string; count: number }[]
+}
+
+/**
+ * Where one named class ENROLLED, college by college, with counts — the
+ * school's own matriculation list. It is never the acceptance list: the
+ * heading names the class and says "enrolled", and `note` states the basis.
+ * Optional; a school without such a published list omits it.
+ */
+export type EnrolledList = {
+  /** The class, e.g. "Class of 2026" — interpolated into the heading. */
+  classLabel: string
+  /** One line over the regions, e.g. "176 graduates enrolled at 77 colleges …". */
+  headline: string
+  groups: EnrolledGroup[]
+  /** The basis and source, beneath the regions. */
+  note?: string
+}
+
 export type Outcomes = {
   headline: string
   subhead?: string
@@ -349,6 +375,11 @@ export type Outcomes = {
   scholarshipsNote?: string
   /** The honest acceptance-vs-matriculation caveat. Always worth stating. */
   caveat?: string
+  /**
+   * Where one named class enrolled, with counts (plan `pdrevamp`). Renders
+   * between the acceptance list and the scholarship band, only when present.
+   */
+  enrolled?: EnrolledList
   flags: CsFlag[]
   sources: CsSource[]
 }

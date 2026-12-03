@@ -1,6 +1,6 @@
 # Providence Day School — Course Offerings
-> Distilled from 3 source document(s) in `source-material/course-offerings/providence-day/`. Auto-extracted full text, lightly cleaned. Rebuilt 2026-11-20.
-**Documents:** Curriculum Guide Full Descriptions 2025-2026, Curriculum Guide Full Descriptions 2026-2027, Curriculum Guide
+> Distilled from 4 source document(s) in `source-material/course-offerings/providence-day/`. Auto-extracted full text, lightly cleaned. Rebuilt 2026-12-03.
+**Documents:** Curriculum Guide Full Descriptions 2025-2026, Curriculum Guide Full Descriptions 2026-2027, Curriculum Guide, Department Course Counts 2026-27 Site
 
 
 ---
@@ -40,8 +40,8 @@
 | --- | --- | --- |
 | S1 | https://resources.finalsite.net/images/v1759758182/provday/wekh9bxtsqah5givkjk2/2025-2026UpperSchoolCourseofStudy.pdf | 2025-2026 Upper School Course of Study, every Upper School course entry |
 | S2 | https://resources.finalsite.net/images/v1759322022/provday/z3tij4sfwwhthez2vijd/2025-2026MiddleSchoolCourseofStudy.pdf | 2025-2026 Middle School Course of Study, every Grade 6–8 course entry |
-| S3 | https://www.providenceday.org/lower-school | Lower School curriculum areas and Special Area Classes |
-| S4 | https://www.providenceday.org/lower-school/global-education | Lower School world-language sequence and global education |
+| S3 | https://www.providenceday.org/academics/lower-school | Lower School curriculum areas and Special Area Classes |
+| S4 | https://www.providenceday.org/the-pd-difference/global-education/lower-school-global-education | Lower School world-language sequence and global education |
 | S4-post | https://www.providenceday.org/fs/elements/34691?is_popup=true&post_id=<4490, 4491>&show_post=true | The "Connect" and "Explore" posts on S4 |
 
 ## Index — every app course, in app order
@@ -758,7 +758,7 @@ applications in typical, real-world activities of sixth grade students. Special 
 estimation, mental arithmetic, and computational skills.
 History 6 - Year
 The sixth grade history course focuses on the history of selected cultures of the ancient and medieval world.
-Teachers use student-centered learning and stress skills such as listening, note takin
+Teachers use student-centered learning an
 
 …[truncated]
 
@@ -797,8 +797,8 @@ Teachers use student-centered learning and stress skills such as listening, note
 | --- | --- | --- |
 | S1 | https://resources.finalsite.net/images/v1788362356/provday/lefyqhx5ttu0r4ajnpha/2026-2027UpperSchoolCourseofStudy.pdf | 2026-2027 Upper School Course of Study (linked from the Upper School page as `/fs/resource-manager/view/6a2290f0-e553-40b2-952e-58ed6892c487`) |
 | S2 | https://resources.finalsite.net/images/v1788362944/provday/qzrb4ef3hjjfokpysrzd/2026-2027MiddleSchoolCourseofStudy.pdf | 2026-2027 Middle School Course of Study (linked from the Middle School page as `/fs/resource-manager/view/0bbc43eb-cf95-4c20-ae25-eb4b1d10744b`) |
-| S3 | https://www.providenceday.org/upper-school | Upper School page: department tallies and the 2026-27 link |
-| S4 | https://www.providenceday.org/middle-school | Middle School page: the 2026-27 link |
+| S3 | https://www.providenceday.org/academics/upper-school | Upper School page: department tallies and the 2026-27 link |
+| S4 | https://www.providenceday.org/academics/middle-school | Middle School page: the 2026-27 link |
 
 ## Index — every app course (built from 2025-26), located in the 2026-27 editions
 
@@ -1406,7 +1406,7 @@ won’t just read myths-they’ll play, create, and compete as they explore epic
 and more. Through interactive games, creative projects, storytelling challenges, and collaborative quests, students
 will decode Latin words and phrases hidden inside the myths and discover how Latin still shapes the language we
 use today.
-No prior Latin experience is needed—just curiosity
+No prior Latin experience is n
 
 …[truncated]
 
@@ -1440,11 +1440,11 @@ No prior Latin experience is needed—just curiosity
 | S2 | https://resources.finalsite.net/images/v1759322022/provday/z3tij4sfwwhthez2vijd/2025-2026MiddleSchoolCourseofStudy.pdf | **2025-2026 Middle School Course of Study** (28 pp.) — primary source for all Grade 6–8 required courses and electives |
 | S3 | https://www.providenceday.org/fs/resource-manager/view/bc5f6760-48c2-4973-ad2c-4c464f495902 | School-hosted stable permalink to the Upper School Course of Study (survives PDF re-upload) |
 | S4 | https://www.providenceday.org/fs/resource-manager/view/f7d52609-86e2-49c2-9e61-e645bc828d0b | School-hosted stable permalink to the Middle School Course of Study |
-| S5 | https://www.providenceday.org/upper-school | Upper School landing page — per-department course/AP tallies (marketing-side; see Gaps) |
-| S6 | https://www.providenceday.org/middle-school | Middle School landing page — Grades 6–8 required subjects |
-| S7 | https://www.providenceday.org/lower-school | Lower School page — TK–5, four core curriculum areas, Special Area Classes |
-| S8 | https://www.providenceday.org/lower-school/global-education | Lower School world-language sequence (French / Spanish / Mandarin; one language selected by Grade 2) |
-| S9 | https://www.providenceday.org/the-pd-difference/academics | TK–12 grade range, the "11-year journey" language pathway |
+| S5 | https://www.providenceday.org/academics/upper-school | Upper School landing page — per-department course/AP tallies (marketing-side; see Gaps) |
+| S6 | https://www.providenceday.org/academics/middle-school | Middle School landing page — Grades 6–8 required subjects |
+| S7 | https://www.providenceday.org/academics/lower-school | Lower School page — TK–5, four core curriculum areas, Special Area Classes |
+| S8 | https://www.providenceday.org/the-pd-difference/global-education/lower-school-global-education | Lower School world-language sequence (French / Spanish / Mandarin; one language selected by Grade 2) |
+| S9 | https://www.providenceday.org/academics | TK–12 grade range, the "11-year journey" language pathway |
 
 Older editions located for provenance/versioning (not current, do not cite as such):
 [2023-24 Upper School](https://resources.finalsite.net/images/v1690493877/provday/xvn9g3vbgghqjeyy0jxq/2023-2024UpperSchoolCourseofStudy.pdf) ·
@@ -1776,6 +1776,70 @@ Fetched 2026-11-20.
  "149 courses" come from the 2025-26 edition. A full re-count of the 2026-27 edition was not
  done in this pass.
 
+### Re-verification 2026-12-03 (plan pdrevamp)
+
+Providence Day rebuilt its website in late 2026. Every URL below was probed in a browser on 2026-12-03; the full map is in `source-material/news/providence-day/Providence Day - News - Website Revamp and URL Map 2026-12.md`. The source list above was updated in place. The dated rows above keep their original URLs; these are where they point now:
+
+- `https://www.providenceday.org/upper-school` → <https://www.providenceday.org/academics/upper-school>
+
+
+---
+
+## Department Course Counts 2026-27 Site
+
+*Source file: `Providence Day - Course Offerings - Department Course Counts 2026-27 Site.md`*
+
+# Providence Day School — Course Offerings — Upper School department counts as published on the rebuilt site (2026-12-03)
+
+**Provenance**
+
+- Compiled 2026-12-03 by Claude (`/plan pdrevamp`) from
+ <https://www.providenceday.org/academics/upper-school> (replaces `/upper-school`),
+ <https://www.providenceday.org/academics> and
+ <https://www.providenceday.org/the-pd-difference/electives-and-exploration>, read in a real
+ browser. The Upper School and Middle School Course of Study 2026-27 PDFs are linked from the
+ division pages (`/fs/resource-manager/view/6a2290f0-e553-40b2-952e-58ed6892c487` and
+ `/fs/resource-manager/view/0bbc43eb-cf95-4c20-ae25-eb4b1d10744b`).
+
+## Upper School departments (as printed)
+
+| Department | Courses | Of which AP |
+| --- | --- | --- |
+| Arts | 22 | 3 |
+| English | 17 | 3 |
+| Math | 18 | 4 |
+| Computer Science | 9 | 2 |
+| Science | 19 | 5 (and 3 STEM classes) |
+| History | 27 | 8 (and 12 Global Studies) |
+| Physical Education | 8 | — ("including life fitness, dancercise, and international games") |
+| World Languages | 38 "in French, German, Latin, Spanish, and Mandarin Chinese" | 5 |
+
+The AP columns sum to 30. The site's stat tiles print "30+" (`/academics`), "31"
+(`/academics/upper-school`) and "29" (`/the-pd-difference/electives-and-exploration`) for AP
+courses offered. Other tiles: 67 different Upper School electives · 39 different Middle
+School electives · 20 Global Online Academy electives · 5 world languages in Middle School ·
+276 AP Scholars in 2026 · 33 National Merit Semifinalists and Commended in 2026.
+
+## Diplomas
+
+- **Diploma in Entrepreneurial Studies (DES)** — "one of the first high school diplomas in the
+ nation focused on entrepreneurship", building on IDEAS, supported by the Moritz Department
+ for Innovative and Entrepreneurial Learning.
+- **Global Studies Diploma** — "students must complete a set of global courses, study a world
+ language through all four years, and engage in local and global co-curricular experiences."
+
+## Method
+
+- The department table is the school's own summary; the app's course list and its 30-AP count
+ come from the 2026–27 Course of Study, which is still the finer source.
+
+### Re-verification 2026-12-03 (plan pdrevamp)
+
+The Compare AP row keeps `30 AP`, the 2026–27 Course of Study count, which the department
+tallies above also give. The rebuilt site's own stat tiles disagree with it and with each
+other: 30+ on `/academics`, 31 on `/academics/upper-school`, 29 on
+`/the-pd-difference/electives-and-exploration`. The row's qualifier now says so.
+
 
 ---
 
@@ -1787,11 +1851,17 @@ Fetched 2026-11-20.
 - https://resources.finalsite.net/images/v1759758182/provday/wekh9bxtsqah5givkjk2/2025-2026UpperSchoolCourseofStudy.pdf
 - https://resources.finalsite.net/images/v1788362356/provday/lefyqhx5ttu0r4ajnpha/2026-2027UpperSchoolCourseofStudy.pdf
 - https://resources.finalsite.net/images/v1788362944/provday/qzrb4ef3hjjfokpysrzd/2026-2027MiddleSchoolCourseofStudy.pdf
+- https://www.providenceday.org/academics
+- https://www.providenceday.org/academics/lower-school
+- https://www.providenceday.org/academics/middle-school
+- https://www.providenceday.org/academics/upper-school
+- https://www.providenceday.org/academics/upper-school>
+- https://www.providenceday.org/academics>
 - https://www.providenceday.org/fs/elements/34691?is_popup=true&post_id=<4490
 - https://www.providenceday.org/fs/resource-manager/view/bc5f6760-48c2-4973-ad2c-4c464f495902
 - https://www.providenceday.org/fs/resource-manager/view/f7d52609-86e2-49c2-9e61-e645bc828d0b
-- https://www.providenceday.org/lower-school
-- https://www.providenceday.org/lower-school/global-education
 - https://www.providenceday.org/middle-school
-- https://www.providenceday.org/the-pd-difference/academics
+- https://www.providenceday.org/the-pd-difference/electives-and-exploration>
+- https://www.providenceday.org/the-pd-difference/global-education/lower-school-global-education
 - https://www.providenceday.org/upper-school
+- https://www.providenceday.org/upper-school`

@@ -100,7 +100,7 @@ const PROVIDENCE_DAY: CourseOfferings = {
       teaser:
         'Four core curriculum areas plus 11 Special Area Classes — structured literacy from TK and Singapore Math from kindergarten.',
       source: "PDS Lower School curriculum & Global Education pages",
-      sourceUrl: 'https://www.providenceday.org/lower-school',
+      sourceUrl: 'https://www.providenceday.org/academics/lower-school',
       notPublished:
         'Providence Day publishes four core curriculum areas and a Special Area Class list for TK–5, not named courses. It publishes no Lower School course-of-study guide.',
       departments: [

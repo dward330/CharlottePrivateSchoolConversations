@@ -24,11 +24,13 @@ import * as providenceDay from './parsers/providence-day'
  */
 export const NEWS_SOURCES: Record<string, NewsSource> = {
   'providence-day': {
-    // USER-CONFIRMED 2026-08-27. The user stated this is the only site needed
-    // for Providence Day, so it serves as both the parse target and the
-    // "All news & media" destination.
-    boardUrl: 'https://www.providenceday.org/about/pd-communications/news-media',
-    indexUrl: 'https://www.providenceday.org/about/pd-communications/news-media',
+    // USER-CONFIRMED 2026-08-27 at /about/pd-communications/news-media. The
+    // school's late-2026 site rebuild moved the board here (the old path is a
+    // 404 with no redirect); re-verified in a browser 2026-12-03, markup
+    // unchanged. It serves as both the parse target and the "All news & media"
+    // destination. See `Providence Day - News - Website Revamp and URL Map 2026-12.md`.
+    boardUrl: 'https://www.providenceday.org/pd-communications/news-media',
+    indexUrl: 'https://www.providenceday.org/pd-communications/news-media',
     domain: 'providenceday.org',
     parse: providenceDay.parse,
     preview: providenceDay.preview,

@@ -33,7 +33,7 @@ year.
 
 - Admissions process, grade-band detail (LIVE — the page the original research could not reach) — https://www.providenceday.org/admissions/admissions-process
 - Admissions calendar, dates and deadlines, office contacts — https://www.providenceday.org/admissions
-- Tuition and Financial Assistance — https://www.providenceday.org/admissions/tuition-and-financial-assistance
+- Tuition and Financial Assistance — https://www.providenceday.org/admissions/tuition
 - Charger Commons application portal — https://providenceday.myschoolapp.com
 
 ---
@@ -219,3 +219,10 @@ shared glossary has no entry.
 
 Both are flagged for the shared glossary at
 `source-material/admissions/_shared/Admissions - Shared - Terminology Glossary.md`.
+
+## Method
+
+### Re-verification 2026-12-03 (plan pdrevamp)
+
+Providence Day rebuilt its website in late 2026. Every URL below was probed in a browser on 2026-12-03; the full map is in `source-material/news/providence-day/Providence Day - News - Website Revamp and URL Map 2026-12.md`. The source list above was updated in place.
+

@@ -23,30 +23,38 @@ import type { InternationalTravelProgram } from '../internationalTravel.ts'
 
 const GE = 'https://www.providenceday.org/the-pd-difference/global-education'
 const MAP = 'https://www.providenceday.org/the-pd-difference/global-education/global-map'
-const LS = 'https://www.providenceday.org/lower-school/global-education'
-const MS = 'https://www.providenceday.org/middle-school/global-education'
-const US = 'https://www.providenceday.org/upper-school/global-education'
-const ADM = 'https://www.providenceday.org/admissions/why-providence-day'
-const ACAD = 'https://www.providenceday.org/the-pd-difference/academics'
-const GSD = 'https://www.providenceday.org/global-studies-diploma'
+const LS = 'https://www.providenceday.org/the-pd-difference/global-education/lower-school-global-education'
+const MS = 'https://www.providenceday.org/the-pd-difference/global-education/middle-school-global-education'
+const US = 'https://www.providenceday.org/the-pd-difference/global-education/upper-school-global-education'
+// The 2026 rebuild replaced Why Providence Day with a one-paragraph landing that
+// carries none of these facts; the last capture before that holds them.
+const ADM =
+  'https://web.archive.org/web/20250517165337/https://www.providenceday.org/admissions/why-providence-day'
+const ADMISSIONS = 'https://www.providenceday.org/admissions'
+const ACAD = 'https://www.providenceday.org/academics'
+const PASSPORT = 'https://www.providenceday.org/the-pd-difference/global-education/pd-passport'
+const GSD = 'https://www.providenceday.org/the-pd-difference/global-education/global-studies-diploma'
 const GSD_INFO = 'https://sites.google.com/providenceday.org/gsd-homepage/general-information'
 const GSD_FAQ = 'https://sites.google.com/providenceday.org/gsd-homepage/general-information/faq'
 const GSD_ALUMNI = 'https://sites.google.com/providenceday.org/gsd-homepage/alumni'
 const GSD_HOME = 'https://sites.google.com/providenceday.org/gsd-homepage/home'
-const ENDOW = 'https://www.providenceday.org/philanthropy/endowment'
-const STRATEGY = 'https://www.providenceday.org/the-pd-difference/leadership/strategic-framework'
-const CALENDAR = 'https://www.providenceday.org/calendars'
+// The rebuilt endowment page names no fund, so the funds are cited from the
+// last capture of the old page.
+const ENDOW =
+  'https://web.archive.org/web/20260516134136/https://www.providenceday.org/philanthropy/endowment'
+const STRATEGY = 'https://www.providenceday.org/about/leadership/strategic-framework'
+const CALENDAR = 'https://www.providenceday.org/calendar'
 const RS_DUBAI = 'https://www.roundsquare.org/articles/rsic2025-dubai/'
 const LS_NEWS =
-  'https://www.providenceday.org/about/pd-communications/news-media/post/~board/news-media/post/the-lower-school-makes-global-connections-through-round-square'
+  'https://www.providenceday.org/pd-communications/news-media/post/~board/news-media/post/the-lower-school-makes-global-connections-through-round-square'
 const NEWS_2014 = 'https://www.providenceday.org/cf_news/view.cfm?newsid=27'
-const PD_NEWS = 'https://www.providenceday.org/about/pd-communications/news-media/post/~board/news-media/post'
+const PD_NEWS = 'https://www.providenceday.org/pd-communications/news-media/post/~board/news-media/post'
 const N_CULTURE = `${PD_NEWS}/cultural-connections-celebrating-the-traditions-that-make-us-who-we-are`
 const N_CCA = `${PD_NEWS}/celebrating-20-years-of-partnership-with-charlotte-chinese-academy`
 const N_IGL = `${PD_NEWS}/providence-day-earns-prestigious-national-recognition-in-global-education`
 const N_BILITERACY = `${PD_NEWS}/world-language-journey-opens-up-student-opportunities`
-const PODCAST = 'https://www.providenceday.org/about/pd-communications/podcast-from-the-horses-mouth'
-const UPPER = 'https://www.providenceday.org/upper-school'
+const PODCAST = 'https://www.providenceday.org/pd-communications/podcast-from-the-horses-mouth'
+const UPPER = 'https://www.providenceday.org/academics/upper-school'
 const MAG_SPRING_2015 = 'https://www.providenceday.org/uploaded/About_PDS/Magazine/PDMag15-SpringFINAL.pdf'
 // The school redesigned these two pages in 2026; the facts below survive only
 // in the snapshot taken before the redesign.
@@ -55,11 +63,14 @@ const LS_WAYBACK =
 const US_WAYBACK =
   'https://web.archive.org/web/20260421204110/https://www.providenceday.org/upper-school/global-education'
 // The four summer 2027 trips (three Upper School, one Middle School). The slugs say
-// 2026, but the trips run in summer 2027 (school year 2026–27).
-const TRIP_JAPAN_27 = 'https://www.providenceday.org/japan-2026-us'
-const TRIP_ICELAND_27 = 'https://www.providenceday.org/iceland-2026-us'
-const TRIP_FRANCE_27 = 'https://www.providenceday.org/france-2026-us'
-const TRIP_SWITZERLAND_27 = 'https://www.providenceday.org/switzerland-2026-ms'
+// 2026, but the trips run in summer 2027 (school year 2026–27). The school took all
+// four pages down after registration closed (Nov 2, 2026): Iceland and France cite
+// their Wayback captures; Japan and Switzerland have none, so their source rows carry
+// no link and name the date of our transcription instead.
+const TRIP_ICELAND_27 =
+  'https://web.archive.org/web/20261006012436/https://www.providenceday.org/iceland-2026-us'
+const TRIP_FRANCE_27 =
+  'https://web.archive.org/web/20261006012638/https://www.providenceday.org/france-2026-us'
 
 export const providenceDay: InternationalTravelProgram = {
   lead: {
@@ -105,6 +116,9 @@ export const providenceDay: InternationalTravelProgram = {
     years: [
       {
         year: '2026–27',
+        // VERIFY (dev note, 2026-12-03): all four trip pages came down after
+        // registration closed (Nov 2, 2026); the rows come from our transcriptions
+        // and the Iceland/France Wayback captures.
         note: 'planned for summer 2027',
         trips: [
           {
@@ -279,12 +293,8 @@ export const providenceDay: InternationalTravelProgram = {
         text: 'A named endowment funds annual trips to the International Academy of Amman, a fellow Round Square member school.',
       },
       {
-        lead: 'Performing arts in London.',
-        text: 'Upper School students with a passion for the arts traveled to London to explore the history of the performing arts.',
-      },
-      {
         lead: 'Closer to home.',
-        text: 'Alaska ("Off the Map") and Puerto Rico ("Community, Culture, and Comida") in Upper School; Arizona, California, Hawaii and a Round Square conference in Atlanta in Middle School.',
+        text: 'Alaska ("Off the Map") and Puerto Rico ("Community, Culture, and Comida") in Upper School; Arizona, California and a Round Square conference in Atlanta in Middle School.',
       },
       {
         lead: 'Earlier years.',
@@ -296,12 +306,12 @@ export const providenceDay: InternationalTravelProgram = {
       { label: 'providenceday.org — Global Education', url: GE },
       { label: 'providenceday.org — Middle School Global Education', url: MS },
       { label: 'providenceday.org — Upper School Global Education', url: US },
-      { label: 'providenceday.org — Japan trip, 2027', url: TRIP_JAPAN_27 },
-      { label: 'providenceday.org — Iceland trip, 2027', url: TRIP_ICELAND_27 },
-      { label: 'providenceday.org — France trip, 2027', url: TRIP_FRANCE_27 },
-      { label: 'providenceday.org — Switzerland trip, 2027', url: TRIP_SWITZERLAND_27 },
-      { label: 'providenceday.org — Why Providence Day (photo, travel options)', url: ADM },
-      { label: 'providenceday.org — Endowment', url: ENDOW },
+      { label: 'providenceday.org — Japan trip, 2027 (page taken down after registration closed; transcribed 2026-10-12)' },
+      { label: 'providenceday.org — Iceland trip, 2027 (Wayback, Oct 2026)', url: TRIP_ICELAND_27 },
+      { label: 'providenceday.org — France trip, 2027 (Wayback, Oct 2026)', url: TRIP_FRANCE_27 },
+      { label: 'providenceday.org — Switzerland trip, 2027 (page taken down after registration closed; transcribed 2026-10-18)' },
+      { label: 'providenceday.org — Why Providence Day (photo, travel options) (Wayback, May 2025)', url: ADM },
+      { label: 'providenceday.org — Endowment (Wayback, May 2026)', url: ENDOW },
       { label: 'providenceday.org — 2014 news post', url: NEWS_2014 },
       { label: 'roundsquare.org — 57th RSIC, Dubai', url: RS_DUBAI },
     ],
@@ -340,7 +350,7 @@ export const providenceDay: InternationalTravelProgram = {
         theme: 'Exploration + Connection',
         items: [
           '**First trips abroad:** Greece (summer 2024), the Galápagos (2024–25), a Round Square conference in England (2024–25), and Switzerland, planned for summer 2027',
-          'A Middle School Round Square conference in Atlanta (2023–24), and trips to Arizona, California and Hawaii',
+          'A Middle School Round Square conference in Atlanta (2023–24), and trips to Arizona and California',
           'An 8th-grade Global Perspectives course',
         ],
       },
@@ -366,15 +376,16 @@ export const providenceDay: InternationalTravelProgram = {
     },
     sources: [
       { label: 'providenceday.org — Global Education', url: GE },
-      { label: 'providenceday.org — Academics (PD Passport, languages)', url: ACAD },
+      { label: 'providenceday.org — PD Passport', url: PASSPORT },
+      { label: 'providenceday.org — Academics (languages)', url: ACAD },
       { label: 'providenceday.org — Lower School Global Education', url: LS },
       { label: 'Lower School Global Education (Wayback, Apr 2026)', url: LS_WAYBACK },
       { label: 'providenceday.org — Lower School Round Square news', url: LS_NEWS },
       { label: 'providenceday.org — Middle School Global Education', url: MS },
-      { label: 'providenceday.org — Switzerland trip, 2027', url: TRIP_SWITZERLAND_27 },
+      { label: 'providenceday.org — Switzerland trip, 2027 (page taken down after registration closed; transcribed 2026-10-18)' },
       { label: 'providenceday.org — Upper School Global Education', url: US },
       { label: 'providenceday.org — Global Map', url: MAP },
-      { label: 'providenceday.org — Why Providence Day', url: ADM },
+      { label: 'providenceday.org — Why Providence Day (Wayback, May 2025)', url: ADM },
     ],
   },
 
@@ -435,41 +446,45 @@ export const providenceDay: InternationalTravelProgram = {
     sources: [
       { label: 'providenceday.org — Global Map', url: MAP },
       { label: 'providenceday.org — Upper School Global Education', url: US },
-      { label: 'providenceday.org — Why Providence Day (photos)', url: ADM },
+      { label: 'providenceday.org — Why Providence Day (photos) (Wayback, May 2025)', url: ADM },
     ],
   },
 
   /* ------------------------------------------- the global studies diploma -- */
   credential: {
     headline:
-      'An optional second diploma for grades 9–12 — global coursework, four years of one language, travel or hosting, and a Global Leadership course.',
+      'An optional second diploma for grades 9–12 — global coursework, four years of one language, travel or hosting, and the Advanced Global Leadership Capstone.',
     intro: {
       strong:
         'At PD, the Global Studies Diploma is an optional second diploma that recognizes students who pursue advanced global learning throughout their Upper School experience.',
       muted:
-        'Students typically begin in 9th grade, and can join later in Upper School under certain circumstances.',
+        'Every 9th grader is eligible. Most 10th graders can still join if they took a world language in 9th grade. Joining in 11th grade is conditional, usually for a transfer student.',
     },
     stats: [
+      // VERIFY (dev note, 2026-12-03): "~20" and "B−" come from the GSD Google site
+      // (still live; it still lists the B− minimum). The Class of 2026 infographic
+      // counts 23 GSDs.
       { value: '~20', label: 'students earn it in a typical graduating class' },
-      { value: '~375', label: 'students have received the GSD to date' },
+      { value: '375', label: 'students have received the GSD to date' },
       { value: 'B−', label: 'minimum grade in every required GSD course' },
     ],
     required: [
-      'Global Civics',
-      'World History (or AP World History)',
-      'Comparative Government',
-      '4 years of the same World Language',
-      '2 Global Studies courses',
-      '2.5 GSD elective credits',
-      'Global Leadership',
+      'Global Civics (9th grade, 1 credit)',
+      'World History or AP World History (1 credit)',
+      'Comparative Government & Politics (0.5 credit)',
+      'Two Global Studies designated courses (1 credit)',
+      '4 years of a single world language',
+      '2.5 credits of GSD electives',
+      'Advanced Global Leadership Capstone (12th grade, 0.5 credit)',
     ],
     beyond: [
+      'A GSD digital portfolio, with evidence sent to a Mastery Learning Record',
+      'Proficiency in 5 of 7 global competencies, each rated Emerging, Developing or Established',
+      'The seven: Explore Multiple Perspectives · Identify Issues · Appreciate Culture · Solve Problems · Live Sustainably · Take Action · Promote Diplomacy',
+      'About six reflection posts a year',
+      'Global speakers, student dialogues, cultural events, conferences and clubs such as Model UN all count',
       'Traveling abroad and/or hosting exchange students',
-      'Attending local global speaker events',
-      'Presenting global experiences to peers',
-      'Taking civic action',
-      'Model UN, Round Square, Future Problem Solvers or World Quest',
-      'An individual portfolio, plus an optional Global Ambassador distinction (since 2021)',
+      'An optional Global Ambassador Pathway, declared by junior year',
     ],
     quote: {
       text: 'Thanks to Global Education, she can think of herself "as more than a North Carolinian, more than an American, but as a human."',
@@ -487,7 +502,7 @@ export const providenceDay: InternationalTravelProgram = {
       { label: 'GSD site — Alumni', url: GSD_ALUMNI },
       { label: 'GSD site — Home (portfolio)', url: GSD_HOME },
       { label: 'providenceday.org — Global Education (alumna, 9th-grade start)', url: GE },
-      { label: 'providenceday.org — Endowment (award)', url: ENDOW },
+      { label: 'providenceday.org — Endowment (award) (Wayback, May 2026)', url: ENDOW },
     ],
   },
 
@@ -527,7 +542,7 @@ export const providenceDay: InternationalTravelProgram = {
     rows: [
       {
         label: 'Faculty who travel',
-        text: 'Since 2006, the Global Educator Certificate has involved language study and travel to at least two different countries and cultures. It also involves sharing what was learned with the school. Faculty trips on the Global Map include: Uruguay · South Korea · Switzerland · Israel · Italy and Central Europe · Germany · Morocco · Japan · Thailand',
+        text: 'Since 2006, the Global Educator Certificate has involved language study and travel to at least two different countries and cultures. It also involves sharing what was learned with the school. Faculty trips on the Global Map include: Uruguay · South Korea · Switzerland · Israel · Italy and Central Europe · Germany · England (Oxford) · Wales · Morocco · Japan · Thailand · Iceland',
       },
       {
         label: 'Also a member of',
@@ -537,7 +552,7 @@ export const providenceDay: InternationalTravelProgram = {
     sources: [
       { label: 'providenceday.org — Global Education', url: GE },
       { label: 'providenceday.org — Global Map', url: MAP },
-      { label: 'providenceday.org — Why Providence Day (SAIS, certificate)', url: ADM },
+      { label: 'providenceday.org — Why Providence Day (SAIS, certificate) (Wayback, May 2025)', url: ADM },
       { label: 'providenceday.org — Upper School Global Education', url: US },
       { label: 'Upper School Global Education (Wayback, Apr 2026 — Big Builds)', url: US_WAYBACK },
       { label: 'providenceday.org — Global Studies Diploma (speakers)', url: GSD },
@@ -548,12 +563,12 @@ export const providenceDay: InternationalTravelProgram = {
   /* ----------------------------------------------------------- signing up -- */
   signup: {
     headline:
-      'Registration for the summer 2027 trips opens October 16 and closes November 2, with a virtual information session in between and required orientations for new GSD students.',
+      'Registration for the summer 2027 trips ran from October 16 to November 2, with a virtual information session in between. GSD students meet through the year.',
     intro: {
       strong:
-        'Registration for global trips opens October 16, 2026, and closes November 2, when the nonrefundable deposit and any financial aid application are also due.',
+        'Registration for global trips opened October 16, 2026, and closed November 2, when the nonrefundable deposit and any financial aid application were also due.',
       muted:
-        'The first two trip events are on the school\'s Global Education calendar; the other deadlines come from the 2027 trip pages and are not on the calendar yet. Global trips are for Middle and Upper School students; the GSD events are for Upper School students in the program, who typically begin it in 9th grade. Of the four published 2027 trips, Japan, Iceland and France are for students in grades 9–11 when they register, and Switzerland is for grades 6–8. A nonrefundable deposit is due at registration, and the balance can be paid in full or in two installments. Japan and Iceland take 10 to 16 students, Switzerland 10 to 14 and France 8 to 14, with a waitlist after that. Limited financial aid is available toward one global trip during a student\'s time at Providence Day.',
+        'The first two trip events were on the school\'s Global Education calendar; the other deadlines come from the 2027 trip pages, which the school took down after registration closed. Global trips are for Middle and Upper School students; the GSD events are for Upper School students in the program, who typically begin it in 9th grade. Of the four published 2027 trips, Japan, Iceland and France are for students in grades 9–11 when they register, and Switzerland is for grades 6–8. A nonrefundable deposit is due at registration, and the balance can be paid in full or in two installments. Japan and Iceland take 10 to 16 students, Switzerland 10 to 14 and France 8 to 14, with a waitlist after that. Limited financial aid is available toward one global trip during a student\'s time at Providence Day.',
     },
     groups: [
       {
@@ -610,42 +625,55 @@ export const providenceDay: InternationalTravelProgram = {
       },
       {
         title: 'Global Studies Diploma',
-        note: 'Upper School · GSD students',
+        note: 'Upper School · Global Education calendar, December 2026',
         events: [
           {
-            when: 'September 29, 2026 · 1:15–2:15 PM',
-            name: 'GSD Donuts and Discussions: Promote Diplomacy!',
+            when: 'December 1, 2026 · 10:25–10:45 AM',
+            name: 'GSD Help Session',
             audience: 'Upper School · GSD students, grades 9–12',
           },
           {
-            when: 'October 2, 2026 · 1:00–2:00 PM',
-            name: 'Final Required GSD New Student Orientation #3',
-            audience: 'Upper School · new GSD students, typically 9th grade',
+            when: 'December 2, 2026 · 1:15–2:00 PM',
+            name: 'GSD Student Leadership Board meeting',
+            detail: 'The board meets every other Wednesday, 1:15–2:00 PM',
+            audience: 'Upper School · GSD students, grades 9–12',
+          },
+          {
+            when: 'December 3, 2026 · 3:00–4:00 PM',
+            name: 'IGL Student Dialogue: "Pressure, Expectations & Stereotypes: Who Are We Supposed to Be?"',
+          },
+          {
+            when: 'December 8, 2026 · 1:00–2:00 PM',
+            name: 'Tastes of Togetherness',
           },
         ],
       },
     ],
     footnote: true,
     sources: [
-      { label: 'providenceday.org — School calendars', url: CALENDAR },
-      { label: 'providenceday.org — Japan trip, 2027', url: TRIP_JAPAN_27 },
-      { label: 'providenceday.org — Iceland trip, 2027', url: TRIP_ICELAND_27 },
-      { label: 'providenceday.org — France trip, 2027', url: TRIP_FRANCE_27 },
-      { label: 'providenceday.org — Switzerland trip, 2027', url: TRIP_SWITZERLAND_27 },
+      { label: 'providenceday.org — School calendar', url: CALENDAR },
+      { label: 'providenceday.org — Global Studies Diploma (Student Leadership Board)', url: GSD },
+      { label: 'providenceday.org — Japan trip, 2027 (page taken down after registration closed; transcribed 2026-10-12)' },
+      { label: 'providenceday.org — Iceland trip, 2027 (Wayback, Oct 2026)', url: TRIP_ICELAND_27 },
+      { label: 'providenceday.org — France trip, 2027 (Wayback, Oct 2026)', url: TRIP_FRANCE_27 },
+      { label: 'providenceday.org — Switzerland trip, 2027 (page taken down after registration closed; transcribed 2026-10-18)' },
     ],
   },
 
   /* ---------------------------------------------- global community on campus -- */
   community: {
     headline:
-      'Families from 72 countries of origin, five world languages, three of them from TK, and a parent-run series of cultural celebrations that drew record crowds.',
+      'Families from 73 countries of origin, five world languages, three of them from TK, and a parent-run series of cultural celebrations that drew record crowds.',
     intro: {
-      strong: 'Providence Day reports 72 countries of origin across its community,',
+      strong: 'Providence Day reports 73 countries of family origin across its community,',
       muted:
         'including families who have relocated from other countries — and a weekend Chinese school has met on campus for 20 years.',
     },
     stats: [
-      { value: '72', label: 'countries of origin', note: 'represented in the PD community' },
+      // VERIFY (dev note, 2026-12-03): /admissions and the Global Education page say
+      // 73 "countries of family origin"; the EIB page says 72 "countries represented
+      // on campus". The card follows the two pages that agree.
+      { value: '73', label: 'countries of family origin', note: 'represented in the PD community' },
       { value: '500+', label: 'at the Diwali celebration', note: 'a record year for Cultural Connections' },
       { value: '2006', label: 'Charlotte Chinese Academy on campus', note: 'weekend classes for 20 years' },
     ],
@@ -672,14 +700,15 @@ export const providenceDay: InternationalTravelProgram = {
       },
     ],
     sources: [
-      { label: 'providenceday.org — Why Providence Day (countries of origin)', url: ADM },
+      { label: 'providenceday.org — Admissions (countries of family origin)', url: ADMISSIONS },
+      { label: 'providenceday.org — Global Education (countries of family origin)', url: GE },
       { label: 'providenceday.org — Cultural Connections, 2026', url: N_CULTURE },
       { label: 'providenceday.org — Charlotte Chinese Academy partnership, 2026', url: N_CCA },
       { label: 'providenceday.org — Middle School Global Education (languages)', url: MS },
       { label: 'providenceday.org — Upper School (language courses)', url: UPPER },
       { label: 'providenceday.org — Seal of Biliteracy, 2024', url: N_BILITERACY },
       { label: 'providenceday.org — Podcast: From the Horse\'s Mouth', url: PODCAST },
-      { label: 'providenceday.org — Endowment (Bhandari Mehta)', url: ENDOW },
+      { label: 'providenceday.org — Endowment (Bhandari Mehta) (Wayback, May 2026)', url: ENDOW },
       { label: 'providenceday.org — IGL endorsement, 2026', url: N_IGL },
     ],
   },
@@ -749,9 +778,9 @@ export const providenceDay: InternationalTravelProgram = {
       { label: 'providenceday.org — Global Education', url: GE },
       { label: 'providenceday.org — Charlotte Chinese Academy partnership, 2026', url: N_CCA },
       { label: 'providenceday.org — Global Studies Diploma', url: GSD },
-      { label: 'providenceday.org — Endowment (Desoer, Bessant/Clay)', url: ENDOW },
+      { label: 'providenceday.org — Endowment (Desoer, Bessant/Clay) (Wayback, May 2026)', url: ENDOW },
       { label: 'providenceday.org — Global Educator Certificate news, 2014', url: NEWS_2014 },
-      { label: 'providenceday.org — Why Providence Day (SAIS)', url: ADM },
+      { label: 'providenceday.org — Why Providence Day (SAIS) (Wayback, May 2025)', url: ADM },
       { label: 'Global Studies Diploma site — Alumni', url: GSD_ALUMNI },
       { label: 'providenceday.org — IGL endorsement, 2026', url: N_IGL },
     ],
@@ -814,12 +843,12 @@ export const providenceDay: InternationalTravelProgram = {
       { label: 'providenceday.org — Global Education', url: GE },
       { label: 'providenceday.org — Global Map', url: MAP },
       { label: 'providenceday.org — Global Studies Diploma', url: GSD },
-      { label: 'providenceday.org — Endowment (funds, Jordan)', url: ENDOW },
+      { label: 'providenceday.org — Endowment (funds, Jordan) (Wayback, May 2026)', url: ENDOW },
       { label: 'providenceday.org — Strategic Framework', url: STRATEGY },
-      { label: 'providenceday.org — Japan trip, 2027', url: TRIP_JAPAN_27 },
-      { label: 'providenceday.org — Iceland trip, 2027', url: TRIP_ICELAND_27 },
-      { label: 'providenceday.org — France trip, 2027', url: TRIP_FRANCE_27 },
-      { label: 'providenceday.org — Switzerland trip, 2027', url: TRIP_SWITZERLAND_27 },
+      { label: 'providenceday.org — Japan trip, 2027 (page taken down after registration closed; transcribed 2026-10-12)' },
+      { label: 'providenceday.org — Iceland trip, 2027 (Wayback, Oct 2026)', url: TRIP_ICELAND_27 },
+      { label: 'providenceday.org — France trip, 2027 (Wayback, Oct 2026)', url: TRIP_FRANCE_27 },
+      { label: 'providenceday.org — Switzerland trip, 2027 (page taken down after registration closed; transcribed 2026-10-18)' },
     ],
   },
 }

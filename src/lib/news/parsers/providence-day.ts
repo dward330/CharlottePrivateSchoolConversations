@@ -3,8 +3,9 @@ import { truncatePreview, type NewsItem } from '../types'
 /**
  * Providence Day School — Finalsite post board.
  *
- * Structure verified against the live board 2026-08-27; the full capture and
- * both traps are recorded in
+ * Structure verified against the live board 2026-08-27, and re-verified
+ * unchanged 2026-12-03 at the board's new URL after the school's site rebuild
+ * (`/pd-communications/news-media`). The full capture and the traps are recorded in
  * `source-material/news/providence-day/Providence Day - News - News Board Structure.md`.
  *
  * This parser is deliberately isolated to this school. Do NOT generalize it with
@@ -83,9 +84,10 @@ export function parse(html: string, _boardUrl: string): NewsItem[] {
 /**
  * TRAP 2 — `og:description` is boilerplate.
  *
- * Every Providence Day article page returns the literal string "News Post" as
- * its og:description. It is non-empty, so it passes a naive check and would
- * ship as an identical preview on every single row. Re-verified live 2026-08-27.
+ * Every Providence Day article page returns the same boilerplate as its
+ * og:description: "News Post" until the late-2026 rebuild, "News Post -
+ * Providence Day School" since (re-verified 2026-12-03). It is non-empty, so it
+ * passes a naive check and would ship as an identical preview on every row.
  *
  * The only real preview text is the first substantive paragraph of the article
  * body, scoped to `.fsPageBody` so nav and footer prose cannot be mistaken for

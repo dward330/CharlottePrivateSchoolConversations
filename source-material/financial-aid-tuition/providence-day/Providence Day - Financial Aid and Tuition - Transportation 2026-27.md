@@ -39,3 +39,9 @@ on the Financial Aid card: round trip, first child, $1,830–$1,965; siblings $1
 
 - https://docs.google.com/document/d/1_5u6M_MQtSRbLpKPYFjKqSXZB2pAV3McqIaD2TFhJWE/export?format=txt (HTTP 200): "Annual Registration Fee: $80". The Beyond Tuition grid now carries it: seventeen items, eight priced, nine unpriced.
 - https://www.providenceday.org/around-campus/transportation (HTTP 200): "1st Child: $1,830 Siblings: $1,379". Unchanged.
+
+### Re-verification 2026-12-03 (plan pdrevamp)
+
+Providence Day rebuilt its website in late 2026. Every URL below was probed in a browser on 2026-12-03; the full map is in `source-material/news/providence-day/Providence Day - News - Website Revamp and URL Map 2026-12.md`. The dated rows above keep their original URLs; these are where they point now:
+
+- `https://www.providenceday.org/admissions/tuition-and-financial-assistance` → <https://www.providenceday.org/admissions/tuition>

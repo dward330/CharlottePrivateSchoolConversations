@@ -154,8 +154,8 @@ The program in the school's own words
 - "Teachers actively promote each child's social, emotional, and physical development
   through nurturing relationships, flexible scheduling, and choices that reflect each
   child's individual needs, interests, and abilities."
-- The school describes Extended Day as nationally recognized and as providing "an
-  enriching experience".
+- The school describes Extended Day as providing "an enriching experience". (The old page also
+  called it nationally recognized; the rebuilt page, read 2026-12-03, does not.)
 - Director Lynn Mayhew (via Scoop Charlotte, 2016): "It's literally a home away from
   home." / "This truly is their house when they can't be at home."
 
@@ -165,7 +165,7 @@ Middle School Clubhouse, in the school's own words
 - "open to all Middle School students to drop in to catch up with friends, study,
   unwind, play and eat"
 - Emphasis on "a safe, fun, and inclusive space". Daily nutritious snacks provided.
-  Students may self-register and sign themselves in and out for sports practices, games,
+  Students must be registered ($100 a year); once registered, they sign themselves in and out for sports practices, games,
   music lessons, theater rehearsals and other approved campus events.
 
 Health and safety (Extended Day)
@@ -302,13 +302,13 @@ Visit checklist
 
 ## Sources & Where to Verify
 
-Extended Day (Lower School): https://www.providenceday.org/lower-school/extended-day
+Extended Day (Lower School): https://www.providenceday.org/admissions/after-school-options/extended-day-tk-5
 2026-27 Extended Day Schedule and Monthly Fees (official Google Doc): https://docs.google.com/document/d/1_5u6M_MQtSRbLpKPYFjKqSXZB2pAV3McqIaD2TFhJWE
 Official Daily Schedule PDF (all dismissal times): https://www.providenceday.org/uploaded/Admissions/Daily_Schedule.pdf
-Clubhouse (Middle School): https://www.providenceday.org/middle-school/clubhouse
+Clubhouse (Middle School): https://www.providenceday.org/admissions/after-school-options/clubhouse
 After-school options overview: https://www.providenceday.org/admissions/after-school-options
-Tuition & financial assistance: https://www.providenceday.org/admissions/tuition-and-financial-assistance
-Lower School: https://www.providenceday.org/lower-school
+Tuition & financial assistance: https://www.providenceday.org/admissions/tuition
+Lower School: https://www.providenceday.org/academics/lower-school
 Summer at Providence Day: https://summer.providenceday.org/
 Summer dates & rates: https://summer.providenceday.org/dates-rates
 Fall 2026 Enrichment Class Descriptions (school packet, committed alongside this file): source-material/after-school/providence-day/Providence Day - After School - Enrichment Classes Fall 2026.pdf
@@ -343,3 +343,8 @@ Re-opened before typing (PD-V3).
   withdrawal fee is from the committed Fall 2026 enrichment packet, not re-fetched.
 - User ruling (2026-11-23, option a): Beyond Tuition lists every published Extended Day charge, so
   the adjustment rate and the withdrawal fee join the late fee there.
+
+### Re-verification 2026-12-03 (plan pdrevamp)
+
+Providence Day rebuilt its website in late 2026. Every URL below was probed in a browser on 2026-12-03; the full map is in `source-material/news/providence-day/Providence Day - News - Website Revamp and URL Map 2026-12.md`. The source list above was updated in place.
+
