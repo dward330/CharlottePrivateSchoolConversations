@@ -1,0 +1,317 @@
+---
+name: ncenrolled
+title: Show the state-published Enrolled count beside the NC public university admit data (card column, five-year line, Compare cell tip)
+status: in-progress
+phases: 2
+created: 2026-12-03
+branch: feat/ncenrolled
+prs: []
+---
+
+# Enrolled counts on the NC public university admit data
+
+## Goal
+
+The College Support card *Admission Rates at the Top NC Public Universities* shows, per
+university, how many of a school's seniors applied and were accepted. It does not show how
+many **enrolled**, although the same state dashboard publishes it and every school's record
+already holds it. This plan adds the Enrolled count in the three places the app shows that
+admit data: a new column on the card, the card's five-year line, and the Compare cell tip.
+It worked when all 11 high schools show the column, `check:ncsource` holds every new figure
+to the records, and the page reads cleanly at phone width.
+
+## Context
+
+**The data is already in the repo.** Each of the 11 records
+`source-material/college-support/<slug>/<School> - College Support - UNC System Admissions.md`
+has an `| Enrolled |` row per university, Fall 2016 to Fall 2026. No scrape is needed.
+
+**The script already parses it.** `scripts/nc_admissions.mjs` `parseRecord()` (line ~194)
+reads `Applied`, `Admitted` and `Enrolled` into `u.terms.get(year).{applied,admitted,enrolled}`,
+with a `—` cell as `null`. `derive()` (line ~227) then uses only `applied` and `admitted`.
+It builds `card.universities[]`, the six Compare `{value, sub}` pairs and the record's
+`## Derived figures` table. `pairs()` (line ~456) lists what `--check` compares, and
+`--write` (`npm run nc:write`) writes the card files, `metricValues.ts` and the records.
+`npm run check:ncsource` is in the build.
+
+**The card.** `NcAdmissionsBody` in `src/components/CollegeSupport.tsx` (line 229) renders a
+six-column table `.cs-ledger.cs-nc-ledger`: Rank, University, Applied, Accepted, Admit rate
+from <school>, 5-yr avg. The 5-yr cell shows `fiveYearRate` and a line composed from the
+chrome key `tables.ncFiveYearCounts` ("{{applied}} applied · {{accepted}} in"). The type is
+`NcUniversity` in `src/data/collegeSupport.ts` (line 100). Styles are in `src/index.css`:
+`.cs-th-count` (line ~4743), `.cs-nc-ledger` centering (~4790), `min-width: 660px` at the
+mid breakpoint (~5199) and the ≤600px stacked layout (~5211–5276), where each `.cs-td-count`
+is `flex: 1 1 40%` and labels itself from `data-label`.
+
+**Compare.** The six `nc-admit-*` rows in `src/data/metricValues.ts` show a rate with an
+`admitted / applied` sub-line. `src/pages/Compare.tsx` `ncAdmitFor()` (line 131) reads the
+card for the cell tip, which prints two lines: `compare.ncAdmitCellAdmitted` and
+`compare.ncAdmitCellApplied` (line ~708–723). `check:ncrows`
+(`scripts/check_nc_compare_rows.mjs`) holds value and sub-line to the card.
+
+**Three things an implementer would trip over:**
+
+- `scripts/check_nc_superlatives.mjs` (line 91) parses each university block with a regex
+  that expects `applied:`, then `accepted:`, then optionally `rate:` on the next line. A new
+  field written **between `accepted` and `rate` breaks it silently** (the rate reads as
+  absent). Write `enrolled` **after `ratePct`**.
+- `scripts/i18n_fields.mjs` (lines 588–605) classifies every `ncAdmissions.universities[]`
+  figure field by path as not-prose. New figure fields need the same entries, or the
+  extractor sends bare numbers to translation.
+- **Blank Enrolled cells are common.** In Fall 2026, 14 of the 66 Enrolled cells are `—`.
+  They include large pools, such as one school with 29 admitted at UNC Greensboro. The
+  records publish Enrolled counts of 1 and 2 elsewhere, so a blank is probably "nobody
+  enrolled" rather than a withheld small number. That is an inference. The project's
+  standing rule is that a `—` cell is **not published, never zero**
+  (`.claude/skills/nc-admissions-refresh/SKILL.md` line 51), and this plan keeps it.
+
+Nearest analogous work: plan `ncrefresh` (the derive script) and plan `nc2026` (the Fall
+2026 roll). Follow their pattern: figures are derived, never typed.
+
+## Decisions
+
+- **Count only, no "percent who enrolled".** The cells are small, and a yield percent off a
+  single-digit base is not publishable.
+- **Card: one new column, "Enrolled", after "Accepted".** It reads left to right as the
+  funnel: applied, accepted, enrolled, then the rate.
+- **Card: the five-year line gains the pooled enrolled count** through a **new** chrome key
+  `tables.ncFiveYearCountsEnrolled` ("{{applied}} applied · {{accepted}} in · {{enrolled}}
+  enrolled"). The old `tables.ncFiveYearCounts` key stays as the fallback when
+  `fiveYearEnrolled` is absent. A new key, not an edited one, keeps Phase 1 green in the
+  other nine catalogs.
+- **Pooled enrolled = sum of the published Enrolled cells in the same five-term window**
+  (Fall T−4 … Fall T), over the terms that also count toward the pooled rate. A `—` adds
+  nothing. If every cell in the window is `—`, `fiveYearEnrolled` is omitted.
+- **A blank latest-term Enrolled prints `—`,** in the same muted style the rate column uses
+  for a gap. Never `0`.
+- **Compare: a third line in the cell tip,** `compare.ncAdmitCellEnrolled`. It is omitted
+  when the school's Enrolled is `—`. The cell's value and `admitted / applied` sub-line do
+  not change, so a fraction is never read as three numbers. **No new Compare row.**
+- **The explanation is chrome, not prose.** One new key, `tables.ncEnrolledNote`, renders as
+  a second note under the table. `methodNote` is left untouched. Editing `methodNote` would
+  restamp 11 prose units in each of nine locales for one shared sentence.
+- **Headline, subhead and the four stat tiles do not change.**
+- **The record's `## Derived figures` table gains two columns** (`Enrolled`, `5-yr enrolled`)
+  so each new card figure is traceable in the record, and `check:ncsource` holds them.
+
+## Approvals needed
+
+**None outstanding.** The user approved this UX change on 2026-12-03 ("add column and etc …
+in the same locations we have the current admittance data") and gave permission to use
+Claude Design. The Compare tip line and the note under the table are this plan's reading of
+"same locations"; the design step shows both before any code is written.
+
+## Source material
+
+No new files. The 11 existing `UNC System Admissions.md` records are the source. Step 2 adds
+a dated `## Method` entry to one of them, and `nc:write` rewrites each record's Derived
+figures table. Run the `ingest-source-material` skill after the records change.
+
+## Out of scope
+
+- A yield or "percent who enrolled" figure, anywhere.
+- New Compare rows, new stat tiles, a new headline or subhead.
+- Any change to `methodNote` or other overlay prose.
+- Re-scraping the dashboard. The Fall 2026 refresh was done on 2026-12-01.
+- The podcast episode that will use this data. Its design is saved (gitignored) at
+  `reports/episode-ideas/design-nc-admit-rates.md` and is a separate job.
+- `npm run deploy`. Publishing is the user's call.
+
+## Steps
+
+### Phase 1 — English
+
+1. **Branch.** `git checkout main && git pull && git checkout -b feat/ncenrolled`.
+
+2. **Settle what a blank Enrolled cell means, on the dashboard.** With the Claude in Chrome
+   extension, open the dashboard URL in any record's `## Source` table. Read the *About the
+   Dashboard* tab for any statement on small or withheld counts. Then look at one known blank:
+   Charlotte Catholic High School × UNC Greensboro, Fall 2026 (29 admitted, Enrolled blank).
+   Use the `nc-admissions-data` skill for the method; do not improvise.
+   - Record what you find as a dated `## Method` entry in
+     `source-material/college-support/charlotte-catholic/…UNC System Admissions.md`.
+   - **Whatever the finding, the card prints `—`.** The finding only chooses the second
+     sentence of `tables.ncEnrolledNote` (step 6): "withheld" wording if the dashboard says
+     small counts are withheld, otherwise the default wording.
+   - If the extension is not connected, use the default wording and say so in the PR.
+
+3. **Design first, in Claude Design.** Probe with `mcp__claude-design__list_projects`. If it
+   is not connected, stop and ask the user to reconnect (`/design-login`). In project
+   `5da24575-40bf-4787-8934-0fadfc56059f`, edit:
+   - `College Support Section Redesign.dc.html`: the new Enrolled column on the NC card, the
+     three-part five-year line, the note under the table, a row with a `—` Enrolled, and the
+     ≤600px stacked layout with three count cells.
+   - `Compare Schools.dc.html`: the cell tip with its third line.
+   Pass each file's `etag` as `if_match`. Show the user the two files and get a yes before
+   step 4.
+
+4. **Type and extractor.**
+   - `src/data/collegeSupport.ts`, `NcUniversity`: add `enrolled?: string` (latest term; `'—'`
+     when not published) and `fiveYearEnrolled?: string`, each with a doc comment. Update the
+     `NcAdmissions` comment to say the card shows enrolled counts and still is not a list of
+     where graduates go.
+   - `scripts/i18n_fields.mjs`: add `['ncAdmissions.universities[].enrolled', false]` and
+     `['ncAdmissions.universities[].fiveYearEnrolled', false]` beside the entries at
+     lines 588–600.
+
+5. **Derive, check and write.** In `scripts/nc_admissions.mjs`:
+   - `derive()`: per university compute `enrolled = lt.enrolled ?? null` and `poolEnr` (see
+     Decisions). Emit `out.enrolled` (`'—'` or `fmt(n)`) **after `ratePct`**, and
+     `out.fiveYearEnrolled` after `fiveYearAccepted` when there is a pooled rate and at least
+     one published Enrolled cell in the window.
+   - `table`: add the `Enrolled` and `5-yr enrolled` columns.
+   - `pairs()`: add both fields to what `--check` compares. Read `pairs()` and the `--write`
+     edit list (`valueSpan`, `applyEdits`) first: `--write` must be able to **insert** a
+     field that a card file does not have yet, in the position above.
+   - Update the header comment (line 1–70) to describe the two fields and the blank rule.
+   - Run `npm run nc:write`, then `npm run check:ncsource`, `npm run check:ncsuper` and
+     `npm run check:ncrows`. All three must pass. Confirm by eye on one card file that
+     `enrolled` sits after `ratePct`.
+
+6. **English chrome keys** in `src/locales/en.json`:
+   - `tables.ncEnrolled`: `"Enrolled"`.
+   - `tables.ncFiveYearCountsEnrolled`:
+     `"{{applied}} applied · {{accepted}} in · {{enrolled}} enrolled"`.
+   - `tables.ncEnrolledNote`: default wording, `"Enrolled is how many of this school’s
+     seniors started at that university in Fall {{term}}. One student can be accepted by
+     several universities and enrolls at one. A dash means the state’s dashboard shows no
+     enrolled count for that fall."` Swap the last sentence if step 2 found a withholding
+     rule.
+   - `compare.ncAdmitCellEnrolled`: `"Enrolled: {{enrolled}} — students from {{school}} who
+     started at {{university}} in Fall {{term}}"`.
+   Keep every sentence under 30 words (the plain-language hook runs on this file).
+
+7. **Card component.** `src/components/CollegeSupport.tsx`, `NcAdmissionsBody`:
+   - Add the `<th>` (`cs-th cs-th-count`) and `<td>` (`cs-td cs-td-count`,
+     `data-label={t('tables.ncEnrolled')}`) after Accepted. Render `u.enrolled ?? '—'`; a
+     `—` takes the `text-muted` class.
+   - In the 5-yr cell, use `tables.ncFiveYearCountsEnrolled` when `u.fiveYearEnrolled` is
+     set, else the existing key.
+   - After `{data.methodNote && <Note … />}`, render
+     `<Note text={t('tables.ncEnrolledNote', { term: data.latestTerm })} />` when
+     `data.latestTerm` is set and any university has an `enrolled` field.
+   - Match the design from step 3. Figures in the note and tip must read left to right in
+     `fa`/`ar`: use the same isolate helper the neighboring chrome figures use.
+
+8. **Styles.** `src/index.css`: widen `.cs-nc-ledger`'s `min-width` at the mid breakpoint
+   for the extra 80px column, and fit three count cells in the ≤600px stacked layout as the
+   design shows. Do not change `.cs-td-count` outside `.cs-nc-ledger`.
+
+9. **Compare tip.** `src/pages/Compare.tsx`: `ncAdmitFor()` also returns `enrolled`
+   (`u.enrolled`). In the cell tip, add a third `tip-body` line with
+   `compare.ncAdmitCellEnrolled`, through `localizeMoneyText()` like the other two, only when
+   `enrolled` is set and is not `'—'`.
+
+10. **Docs that describe the card.**
+    - `scripts/gen_data_schema.mjs`, the `ncAdmissions` rule block (line ~533): add that the
+      card shows a count-only Enrolled column, that `—` is not published and never zero, and
+      that no yield percent is shown. Then `npm run schema` and `npm run check:schema`.
+    - `scripts/data_dependents.json` (lines ~80–82): name the Enrolled column, the five-year
+      enrolled figure and the Compare tip line.
+    - `CLAUDE.md`, "NC university admissions data": change "applied / accepted / admit rate"
+      to include enrolled, in one sentence.
+    - `.claude/skills/nc-admissions-refresh/SKILL.md` and `nc-admissions-data/SKILL.md`: if
+      either lists the card's columns or what `nc:report` prints, add Enrolled. **If either
+      skill file is edited,** update `.claude/SKILLS.md` and
+      `.claude/docs/skills-guide.html` in this PR and republish the guide to
+      <https://claude.ai/artifact/12e54aoCPJaaWMctRFnkEV> (procedure: `SKILLS.md`,
+      *Maintaining this index*).
+
+11. **Ingest.** Run the `ingest-source-material` skill for the changed records. If
+    `src/data/schools.json` shows a large reorder, restore HEAD order.
+
+12. **Build and browser checks** (see Verification), then commit with explicit paths and
+    push. Verify the push with `git rev-parse HEAD` against `git ls-remote`.
+
+13. **Re-capture the design** from the built app for the two files in step 3
+    (`design:capture` → write → `design:verify`; commands under *College Support* and
+    *Compare Schools* in `.claude/docs/design-sync.md`). Update that doc's row for each file.
+
+14. **Open the PR** (`--body-file`), set the INDEX row to `English shipped`.
+
+**→ STOP. `/implement` ends its turn here and waits for the user's review.** Nothing below
+runs until they confirm the English version is what they want.
+
+### Phase 2 — Every other locale
+
+UI chrome only. No overlay work: this plan changes no research prose.
+
+1. **Translate the four new keys** into the nine non-English catalogs named by `TRANSLATED`
+   in `src/lib/i18n.ts` (today `es`, `bn`, `ht`, `te`, `fr`, `fa`, `it`, `hi`, `ar`; re-read
+   the list). Mirror each locale's existing wording for `tables.ncAccepted`,
+   `tables.ncFiveYearCounts` and `compare.ncAdmitCellAdmitted`. Interpolation tokens stay
+   exactly as written. Dates and terms follow `src/data/overlays/NOTES.md`.
+2. **Re-run the checks** in Verification, Phase 2.
+3. **Re-capture is not needed** (the design files are English). Merge the PR
+   (`gh pr merge --squash --delete-branch`), check out `main`, pull, set the INDEX row to
+   `Implemented`, and tell the user it is merged and ready to deploy when they want.
+
+## Files touched
+
+| File | Change |
+|---|---|
+| `scripts/nc_admissions.mjs` | edit — derive, check and write `enrolled` and `fiveYearEnrolled`; two Derived-table columns |
+| `src/data/collegeSupport.ts` | edit — two optional fields on `NcUniversity` |
+| `src/data/collegeSupportPrograms/<slug>.ts` (11) | written by `nc:write` — two fields per university |
+| `source-material/college-support/<slug>/…UNC System Admissions.md` (11) | written by `nc:write` — Derived figures table; one gets a Method entry |
+| `scripts/i18n_fields.mjs` | edit — two path entries |
+| `src/components/CollegeSupport.tsx` | edit — column, five-year line, note |
+| `src/index.css` | edit — `.cs-nc-ledger` widths and stacked layout |
+| `src/pages/Compare.tsx` | edit — third cell-tip line |
+| `src/locales/en.json` | edit — four keys (Phase 1) |
+| `src/locales/{es,bn,ht,te,fr,fa,it,hi,ar}.json` | edit — four keys (Phase 2) |
+| `scripts/gen_data_schema.mjs`, `.claude/docs/DATA-SCHEMA.md` | edit + regenerate |
+| `scripts/data_dependents.json`, `CLAUDE.md`, `.claude/docs/design-sync.md` | edit — descriptions |
+| `.claude/docs/*` notes, `src/data/schools.json` | regenerated by ingest |
+| `.claude/plans/INDEX.md`, this file | status and PR |
+
+## Verification
+
+### Phase 1 — English
+
+- [ ] `npm run check:ncsource` — OK, and its count of compared figures is higher than
+      before the change (it now holds the new fields).
+- [ ] **Negative test:** change one `enrolled` value in one card file by hand,
+      run `npm run check:ncsource`, confirm it fails **naming that field**, then restore the
+      file with `git checkout`.
+- [ ] `npm run check:ncsuper` and `npm run check:ncrows` — pass.
+- [ ] `npx tsc -b` — clean.
+- [ ] `npm run build` — succeeds (covers `check:schema`, `check:chrome`, `check:live`,
+      `check:runtime`, `check:consistency`, `check:cardlink`).
+- [ ] `npm run build && npx vite preview`, then in a browser:
+      - `/school/charlotte-catholic/#college-support/admission-rates-at-the-top-nc-public-universities`
+        shows the Enrolled column, a `—` on the UNC Greensboro row, and the note.
+      - `/school/providence-day/#college-support/admission-rates-at-the-top-nc-public-universities`:
+        each Enrolled figure matches the record's `| Enrolled |` row, F2026 column.
+      - `/compare/?topic=college-support`: an `nc-admit` cell tip shows three lines; a school
+        with a `—` shows two.
+- [ ] `npm run audit:mobile` (log to a file, never through `tail`) — no overflow at
+      320/360/390px with the card open.
+- [ ] `npm run design:verify` for both re-captured files — byte for byte.
+
+### Phase 2 — Locales
+
+- [ ] `npm run check:chrome` — no key missing in any of the ten catalogs.
+- [ ] `npm run build` — succeeds.
+- [ ] `npm run audit:daterender` and `npm run audit:moneyrender` (default scope) — clean.
+- [ ] In a browser, the card in `es`, `fa` and `hi`: the header, five-year line, note and
+      Compare tip are translated; in `fa` the figures and "Fall 2026" term read left to
+      right; in `hi` the digits match the English card.
+
+## Risks
+
+| Risk | Mitigation |
+|---|---|
+| `enrolled` written between `accepted` and `rate` blinds `check:ncsuper` | Write it after `ratePct`; run `check:ncsuper`; eyeball one file |
+| `--write` cannot insert a field the card file lacks | Read `applyEdits`/`valueSpan` first; extend to insert; verify on one school with `--school` before all 11 |
+| A `—` reads as "zero" or "unknown" to a parent | The note under the table says what a dash means; step 2 picks the wording from the dashboard |
+| Seven columns overflow at tablet and phone widths | Design the stacked layout first; `audit:mobile` with the card open |
+| The pooled enrolled count undercounts if a blank hides a real number | Same rule the pooled rate uses; the note says which falls are counted |
+| The next fall refresh forgets the new fields | They are derived by `nc:write` and held by `check:ncsource`, so a refresh carries them without a hand edit |
+
+## Open questions
+
+- **Does a blank Enrolled cell mean zero or withheld?** Owner: `/implement`, step 2.
+  **Default:** print `—` and use the default note wording.
+- **Should the five-year enrolled count be hidden when any fall in its window is blank?**
+  Owner: the user, at the English review. **Default:** show it, counting published falls only.
