@@ -638,7 +638,7 @@ export const providenceDay: CollegeSupportProgram = {
     headline:
       'Five credentialed counselors each take one fifth of every Upper School class: about 35 students each, by the school’s own count. The director has run the office for 18+ years.',
     subhead:
-      'A four-year cadence from 9th-grade First Year Focus to a senior-fall Application Bootcamp, six application workstreams the office names, and ~150 college reps hosted a year.',
+      'A four-year cadence from 9th-grade First Year Focus to a senior-fall Application Bootcamp, six application workstreams the office has named, and ~150 college reps hosted a year.',
     stats: [
       { value: '~35:1', label: 'students per counselor per graduating class — the school’s figure' },
       { value: '5', label: 'counselors — Director + 4 Associate Directors' },
@@ -926,7 +926,7 @@ export const providenceDay: CollegeSupportProgram = {
         glyph: '◆',
         items: [
           '**Global Studies Diploma** — “the first of its kind in the country”. It begins in 9th grade and requires a world language all four years. It also requires globally focused courses, a cross-cultural experience and a personal portfolio. The final course, the Advanced Global Leadership Capstone, ends in a long research paper. **375 graduates since 2007**, 23 in the Class of 2026 alone.',
-          '**Diploma in Entrepreneurial Studies** — new for 2026, part of IDEAS@PD (Innovation, Design, Entrepreneurship, Analytics, Sustainability), with business partners. Students can earn job certificates in 3D printing (Stratasys) and green building (LEED). The school says a business micro-credential is coming.',
+          '**Diploma in Entrepreneurial Studies** — new for 2026, part of IDEAS@PD (Innovation, Design, Entrepreneurship, Analytics, Sustainability), with business partners. Students can earn job certificates in 3D printing (Stratasys) and green building (LEED). The school says an entrepreneurship micro-credential is coming.',
           '**Required 30-hour Senior Project internship** — every student must complete it to graduate, so every graduate leaves with documented work experience. The school deliberately has no community-service requirement.',
           '**Recruiting & arts tracks** — “Facts About Athletic Recruiting” and “Studying the Arts in College” sessions run in alternating years. The Class of 2026 sent 31 student-athletes to college sport, 13 at Division I.',
         ],

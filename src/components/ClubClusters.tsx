@@ -56,6 +56,18 @@ export function ClubClustersBody({ clusters }: { clusters: ClubClusters }) {
             <p>{row.note}</p>
             <SourceRowRaw className="clubrow-src">
               <span className="clubrow-src-text">{row.source}</span>
+              {/* The pages behind the source line, as links (plan pdrevamp). */}
+              {row.sourceLinks?.map((l) => (
+                <a
+                  key={l.url}
+                  className="srcrow-item"
+                  href={l.url}
+                  target="_blank"
+                  rel="noreferrer noopener"
+                >
+                  {l.label} ↗
+                </a>
+              ))}
             </SourceRowRaw>
           </div>
         </details>

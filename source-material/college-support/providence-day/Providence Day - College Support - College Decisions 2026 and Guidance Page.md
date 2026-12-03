@@ -125,5 +125,9 @@ National Merit Semifinalists and Commended in 2026 · 276 AP Scholars in 2026.
 - The infographic's 30 athletic commitments differs from the 31 signees on the admissions
   page and in the 2026–27 profile; the 91% is a per-student figure, not the profile's 93% of
   exams scoring 3+. Figures are kept with their own basis and never blended.
-- The matriculation counts sum to about 176; the transcription was read from a rendered
-  image, so an implementer re-reads any cell before it is published.
+- The matriculation counts sum to exactly 176 across 77 colleges. During `/implement` (2026-12-03)
+  every count was re-read from the image at full size in a browser, and each region's list was
+  checked in the image's own order (in the Southeast column, Virginia Tech (5) follows Auburn and
+  Emory, as printed). The image's two lists disagree on TCU: the "most represented" strip says 4,
+  while the full list says Texas Christian University (3). The app prints the full list, whose
+  counts sum to the 176 graduates, and carries the conflict in a verify flag.

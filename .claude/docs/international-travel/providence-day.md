@@ -1,6 +1,6 @@
 # Providence Day School — Global Exposure
-> Distilled from 6 source document(s) in `source-material/international-travel/providence-day/`. Auto-extracted full text, lightly cleaned. Rebuilt 2026-12-03.
-**Documents:** 2027 Global Trips, 2027 Switzerland Middle School Trip, Community and Milestones Deep Research, Deep Research, Global Studies Diploma and Global Map 2026-12, Source URLs
+> Distilled from 7 source document(s) in `source-material/international-travel/providence-day/`. Auto-extracted full text, lightly cleaned. Rebuilt 2026-12-03.
+**Documents:** 2027 Global Trips, 2027 Switzerland Middle School Trip, Community and Milestones Deep Research, Deep Research, Global Education Calendar 2026-12, Global Studies Diploma and Global Map 2026-12, Source URLs
 
 
 ---
@@ -542,7 +542,6 @@ or 704-887-7086.
 Providence Day rebuilt its website in late 2026. Every URL below was probed in a browser on 2026-12-03; the full map is in `source-material/news/providence-day/Providence Day - News - Website Revamp and URL Map 2026-12.md`. The dated rows above keep their original URLs; these are where they point now:
 
 - `https://www.providenceday.org/switzerland-2026-ms` → taken down after registration closed; no capture exists; this record is the transcription
-- `https://www.providenceday.org/switzerland-2026-ms.` → taken down after registration closed; no capture exists; this record is the transcription
 
 
 ---
@@ -992,11 +991,11 @@ contradict each other if written in different years; the admissions figure is pr
 Providence Day rebuilt its website in late 2026. Every URL below was probed in a browser on 2026-12-03; the full map is in `source-material/news/providence-day/Providence Day - News - Website Revamp and URL Map 2026-12.md`. The source list above was updated in place. The dated rows above keep their original URLs; these are where they point now:
 
 - `https://www.providenceday.org/about/equity-inclusion/2022-annual-report-on-equity-inclusion-and-belonging/inclusion` → gone, no replacement found
-- `https://www.providenceday.org/about/equity-inclusion/2022-annual-report-on-equity-inclusion-and-belonging/inclusion.` → gone, no replacement found
 - `https://www.providenceday.org/about/pd-communications/news-media/post/~board/news-media/post/celebrating-20-years-of-partnership-with-charlotte-chinese-academy` → <https://www.providenceday.org/pd-communications/news-media/post/~board/news-media/post/celebrating-20-years-of-partnership-with-charlotte-chinese-academy>
 - `https://www.providenceday.org/about/pd-communications/news-media/post/~board/news-media/post/cultural-connections-celebrating-the-traditions-that-make-us-who-we-are` → <https://www.providenceday.org/pd-communications/news-media/post/~board/news-media/post/cultural-connections-celebrating-the-traditions-that-make-us-who-we-are>
 - `https://www.providenceday.org/about/pd-communications/news-media/post/~board/news-media/post/dancing-into-diwali-teachers-and-students-celebrate-culture-and-community-together` → <https://www.providenceday.org/pd-communications/news-media/post/~board/news-media/post/dancing-into-diwali-teachers-and-students-celebrate-culture-and-community-together>
-- `https://www.providenceday.org/about/pd-communications/news-media/post/~board/news-media/post/providence-day-earns-prestigious-national-recognition-in-global-education` → <https://www.providenceday.org/pd-communicat
+- `https://www.providenceday.org/about/pd-communications/news-media/post/~board/news-media/post/providence-day-earns-prestigious-national-recognition-in-global-education` → <https://www.providenceday.org/pd-communications/news-media/post/~board/news-media/post/providence-day-earns-prestigious-national-recognition-in-global-education>
+- `https://www.providenceday.or
 
 …[truncated]
 
@@ -1442,6 +1441,47 @@ alone.)*
  article could not be retrieved, so details there are unconfirmed.
 - **Historical items:** Older catalogs (2014–2018), the art-history trips and the
  commencement statistics are historical and may not reflect current practice.
+
+
+---
+
+## Global Education Calendar 2026-12
+
+*Source file: `Providence Day - International Travel - Global Education Calendar 2026-12.md`*
+
+# Providence Day School — International Travel — Global Education calendar, December 2026
+
+**Provenance**
+
+- Read 2026-12-03 by Claude during `/implement pdrevamp`, in the user's Chrome (Claude in
+ Chrome), from the school's rendered calendar page <https://www.providenceday.org/calendar>
+ (the old `/calendars` now redirects here). The page is filled client-side, so its text was
+ read from the rendered DOM; a scripted fetch would see the Cloudflare challenge instead.
+- It backs the "GSD & Global Education" group on the Signing Up for Travel & GSD card, which
+ replaced the two past GSD events (September 29 and October 2, 2026).
+
+## Events on the calendar's Global Education category (as listed)
+
+| Date | Time | Event (as titled) | Place (as listed) |
+| --- | --- | --- | --- |
+| Tuesday, December 1, 2026 | 10:25–10:45 AM | GSD Help Session | Couches near LAC 410 |
+| Wednesday, December 2, 2026 | 1:15–2:00 PM | GSD Student Leadership Board Meeting | AC320 |
+| Thursday, December 3, 2026 | 3:00–4:00 PM | IGL Student Dialogue — Pressure, Expectations & Stereotypes: Who Are We Supposed to Be? | Levine Academic Center, AC104 |
+| Tuesday, December 8, 2026 | 1:00–2:00 PM | Tastes of Togetherness | The Stable |
+
+The Global Studies Diploma page
+(<https://www.providenceday.org/the-pd-difference/global-education/global-studies-diploma>)
+says the GSD Student Leadership Board meets every other Wednesday, 1:15–2:00 p.m. (LAC-320).
+
+## Method
+
+- The calendar names no audience for the IGL dialogue or Tastes of Togetherness, so the card
+ gives them no audience tag. Both are Global Education events, not GSD requirements, which is
+ why the card's group is titled "GSD & Global Education".
+- The plan's brief also gave the board a January 6 – June 23, 2027 run. That range was not
+ confirmed on the calendar or the GSD page during this read, so the card says only "every
+ other Wednesday".
+- No student is named on these calendar entries, and none is recorded here.
 
 
 ---
@@ -1950,9 +1990,9 @@ Providence Day rebuilt its website in late 2026. Every URL below was probed in a
 - https://www.nais.org/school-directory/school/39665
 - https://www.niche.com/k12/providence-day-school-charlotte-nc/students/
 - https://www.providen
+- https://www.providenceday.or
 - https://www.providenceday.org/
 - https://www.providenceday.org/about/equity-inclusion/2022-annual-report-on-equity-inclusion-and-belonging/inclusion
-- https://www.providenceday.org/about/equity-inclusion/2022-annual-report-on-equity-inclusion-and-belonging/inclusion.`
 - https://www.providenceday.org/about/equity-inclusion/2022-annual-report-on-equity-inclusion-and-belonging/inclusion`
 - https://www.providenceday.org/about/leadership/strategic-framework
 - https://www.providenceday.org/about/pd-communications/news-media/post/~board/news-media/post/celebrating-20-years-of-partnership-with-charlotte-chinese-academy
@@ -1972,6 +2012,7 @@ Providence Day rebuilt its website in late 2026. Every URL below was probed in a
 - https://www.providenceday.org/academics/upper-school
 - https://www.providenceday.org/admissions/why-providence-day
 - https://www.providenceday.org/calendar
+- https://www.providenceday.org/calendar>
 - https://www.providenceday.org/calendars
 - https://www.providenceday.org/cf_enotify/view.cfm?n=882
 - https://www.providenceday.org/cf_news/view.cfm?newsid=1996
@@ -1990,7 +2031,6 @@ Providence Day rebuilt its website in late 2026. Every URL below was probed in a
 - https://www.providenceday.org/japan-2026-us`
 - https://www.providenceday.org/lower-school/global-education
 - https://www.providenceday.org/middle-school/global-education
-- https://www.providenceday.org/pd-communicat
 - https://www.providenceday.org/pd-communications/news-media/post/~board/news-media/post/celebrating-20-years-of-partnership-with-charlotte-chinese-academy>
 - https://www.providenceday.org/pd-communications/news-media/post/~board/news-media/post/cultural-connections-celebrating-the-traditions-that-make-us-who-we-are>
 - https://www.providenceday.org/pd-communications/news-media/post/~board/news-media/post/dancing-into-diwali-teachers-and-students-celebrate-culture-and-community-together
@@ -2004,7 +2044,6 @@ Providence Day rebuilt its website in late 2026. Every URL below was probed in a
 - https://www.providenceday.org/philanthropy
 - https://www.providenceday.org/philanthropy/endowment
 - https://www.providenceday.org/switzerland-2026-ms
-- https://www.providenceday.org/switzerland-2026-ms.`
 - https://www.providenceday.org/switzerland-2026-ms`
 - https://www.providenceday.org/the-pd-difference/academics
 - https://www.providenceday.org/the-pd-difference/global-education

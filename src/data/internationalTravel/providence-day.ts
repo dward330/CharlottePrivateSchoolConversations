@@ -453,6 +453,9 @@ export const providenceDay: InternationalTravelProgram = {
   /* ------------------------------------------- the global studies diploma -- */
   credential: {
     headline:
+      // "Travel or hosting" (and the "Traveling abroad and/or hosting" item below)
+      // come from the GSD Google site, still live 2026-12-03; providenceday.org's
+      // rebuilt GSD page lists co-curricular events instead.
       'An optional second diploma for grades 9–12 — global coursework, four years of one language, travel or hosting, and the Advanced Global Leadership Capstone.',
     intro: {
       strong:
@@ -624,7 +627,7 @@ export const providenceDay: InternationalTravelProgram = {
         ],
       },
       {
-        title: 'Global Studies Diploma',
+        title: 'GSD & Global Education',
         note: 'Upper School · Global Education calendar, December 2026',
         events: [
           {

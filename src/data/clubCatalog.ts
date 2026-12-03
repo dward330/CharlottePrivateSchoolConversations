@@ -69,6 +69,9 @@ export type ClubCatalog = {
   divisions?: CatalogDivision[]
   /** Source line shown in the footer SOURCES row. */
   source: string
+  /** The school pages behind `source`, rendered as links beneath it (plan
+   *  pdrevamp). Optional: a school with no page to link keeps its text line only. */
+  sourceLinks?: { label: string; url: string }[]
   /** Optional noun for the counter, default "clubs" (e.g. "confirmed clubs"). */
   countNoun?: string
 }
@@ -254,7 +257,14 @@ const PROVIDENCE_DAY: ClubCatalog = {
     },
   ],
   source:
-    "providenceday.org — Upper School Club List '25–26 · 82 organizations − 5 arts = 77 · + 2 from the Upper School IDEAS page (https://www.providenceday.org/the-pd-difference/innovation-technology/upper-school-ideas, Dec 2026) = 79 in scope (40 interest + 17 competitive + 9 affinity + 6 recreational + 4 election-based + 3 media) · Lower and Middle School: https://www.providenceday.org/academics/lower-school and https://www.providenceday.org/academics/middle-school (Dec 2026)",
+    "providenceday.org — Upper School Club List '25–26 · 82 organizations − 5 arts = 77 · + 2 from the Upper School IDEAS page (Dec 2026) = 79 in scope (40 interest + 17 competitive + 9 affinity + 6 recreational + 4 election-based + 3 media)",
+  // The official club list has no recorded URL (it came in as PDFs), so it stays
+  // text; the live pages behind the rest of the card are linked.
+  sourceLinks: [
+    { label: 'providenceday.org — Upper School IDEAS (LEGO League, Females in Finance)', url: 'https://www.providenceday.org/the-pd-difference/innovation-technology/upper-school-ideas' },
+    { label: 'providenceday.org — Lower School (clubs)', url: 'https://www.providenceday.org/academics/lower-school' },
+    { label: 'providenceday.org — Middle School (clubs and affinity groups)', url: 'https://www.providenceday.org/academics/middle-school' },
+  ],
 }
 
 // ── Charlotte Country Day ── the published count is ~45–50 Upper School clubs.

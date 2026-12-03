@@ -641,3 +641,60 @@ method: `ncrefresh` and `pdprofile` *Implementation notes*.
 - The TK/K sequencing quote and the old-caption Global Exposure facts — **default:** confirmed in a browser stays; absent moves to a Wayback citation; otherwise dropped and listed in the PR.
 - Whether the "most represented" strip should also render as its own list — **default:** no; the three leaders are named in the block's note.
 - (Resolved 2026-12-03: counselor ratio, the 249/$23M figures, the enrolled block, the two IDEAS clubs — see Decisions.)
+
+## Implementation notes
+
+### Phase 1 (English), 2026-12-03
+
+Built on `feat/pdrevamp`. The relay probe for the new board answered
+`{"error":"Upstream returned 403"}` (HTTP 403), so the Latest News section keeps its
+error state until the `newsrelay` plan lands. The board itself was verified in Chrome:
+10 `article[data-post-id]`, each with `time[datetime]` and `img[data-image-sizes]`.
+
+Deviations from the steps, each deliberate:
+
+- **Verify flags.** The Admissions, Financial Aid, Arts and Global Exposure modules have no
+  `kind: 'verify'` field, so their "verify flags" are `// VERIFY (dev note, 2026-12-03)`
+  comments in the data files. College Support and Clubs use real `verify` flags.
+- **Admissions.** The Grades 1–12 contracts deadline is folded into the existing `$2,500`
+  deadline tile (`Apr 16, 2027 · contracts + $2,500 deposit due at noon`), keeping four tiles
+  per band like TK/K. The TK/K sequencing quote is gone from the live process page, so the
+  step and checklist now state the published facts only.
+- **Arts.** "Auditions the prior fall", not "the prior December": the page prints the window
+  as "November 30 - November 2" and the calendar shows auditions on December 2, so only the
+  season is safe. "Last season the fall show doubled as the NCTC one-act entry" rather than
+  saying this season's does: no page says *The Women of Lockerbie* is the NCTC entry.
+- **Ingest rules.** Five new subtopics would have slugified into new metric keys. Each now
+  folds onto an existing key through a `RULES` entry in `src/lib/metrics.ts` (not in *Files
+  touched*): college-support `^college decisions \d{4}` → `redesign-research`;
+  course-offerings `department course counts` → `curriculum`; financial-aid
+  `^tuition and endowment pages` → `in-depth-report`; student-clubs
+  `^ideas clubs and division pages` → `catalog`; the-arts `season and awards page` →
+  `in-depth-report`. The Financial Aid chunk for Providence Day therefore went from 2
+  sections to 3 (the plan expected "unchanged"); the new section is the record's title and
+  provenance only, it folds into the In-Depth Report group like the Transportation record,
+  and the page shows no new card (confirmed in the page dump).
+- **Enrolled list order.** The block follows the infographic's own order. The staged record
+  had Virginia Tech third in the Southeast list; the image prints it after Auburn and Emory,
+  and the record now says so. The image's own two lists disagree on TCU (strip 4, full list
+  3); the block prints the full list, which sums to 176, and a verify flag records the
+  conflict.
+- **Dropped facts.** Hawaii (Middle School trips) and the London performing-arts trip appear
+  on no live or archived page that could be reached (live division pages, the Global Map,
+  the April and August 2026 captures), so both were removed from Global Exposure. The Signing
+  Up card's Leadership Board line says "every other Wednesday" without the January 6 – June
+  23 range, which could not be confirmed.
+- **Weight room link.** pdschargers.com removed the Wellness Center page and the Wayback
+  Machine has no capture, so the Sports source row names it as removed, with no link.
+- **`check:live` is red in Phase 1, by design.** The build stops there with 97 stale overlay
+  entries per locale, because the English changed and the overlays still carry the old
+  stamps. Every gate after it was run on its own and passed (`check:chrome`,
+  `check:runtime`, `check:moneytext`, `check:dates`, `check:spans`, `check:news`,
+  `check:photos`, `check:cardlink`). Phase 2's re-splice clears it.
+- **`check:chrome` cannot see a new chrome key.** It audits skip-field promises, not the
+  catalogs, so it says nothing about `sections.whereClassEnrolled` either way. Phase 2 must
+  check that key in all ten catalogs directly (e.g. a `node -e` over `src/locales/*.json`).
+- **Extra scope approved mid-build (user, 2026-12-03):** source links on the Club Catalog card
+  and the Academic & Competitive Clubs rows, which until now could hold only a plain-text
+  source line. Designed in `Clubs Section Redesign.dc.html` first, then built, then
+  re-captured.

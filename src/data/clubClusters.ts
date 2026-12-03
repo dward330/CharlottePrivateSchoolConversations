@@ -41,6 +41,9 @@ export type ClubRow = {
   note: string
   /** Source line shown under the note. */
   source: string
+  /** The school pages behind `source`, rendered as links beneath it (plan
+   *  pdrevamp). Optional: a row with no page to link keeps its text line only. */
+  sourceLinks?: { label: string; url: string }[]
 }
 
 export type ClubClusters = {
@@ -66,6 +69,10 @@ const PROVIDENCE_DAY: ClubClusters = {
       evidenceLabel: 'Verified — event',
       note: 'The competitive co-flagship: DECA advanced from the state career development conference to the national ICDC in 2026. Individual placements are not public.',
       source: "Upper School Club List '25–26; school news",
+      sourceLinks: [
+        { label: 'providenceday.org — DECA at the state competition, 2026', url: 'https://www.providenceday.org/pd-communications/news-media/post/~board/news-media/post/providence-day-deca-club-shines-at-state-competition-and-heads-to-nationals' },
+        { label: 'providenceday.org — Upper School IDEAS (club list)', url: 'https://www.providenceday.org/the-pd-difference/innovation-technology/upper-school-ideas' },
+      ],
     },
     {
       name: 'Civic clubs →',
@@ -77,11 +84,14 @@ const PROVIDENCE_DAY: ClubClusters = {
     },
     {
       name: 'STEM clubs →',
-      oneLiner: 'Science Olympiad, Robotics, TSA, Drone Club, Build Your Own Boat',
+      oneLiner: 'Science Olympiad, Robotics, TSA, Drone Club, Build Your Own Boat, LEGO League',
       evidence: 'reported',
       evidenceLabel: 'Official list',
-      note: 'Five STEM programs including the Technology Student Association and a build-your-own-boat team. The school says the boat team won the overall title at the Whitewater Center’s Build Your Own Boat Festival two years running (the page gives no years). Other competition results are not published.',
+      note: 'Six STEM programs including the Technology Student Association, a LEGO League team and a build-your-own-boat team. The school says the boat team won the overall title at the Whitewater Center’s Build Your Own Boat Festival two years running (the page gives no years). Other competition results are not published.',
       source: "Upper School Club List '25–26 · Upper School IDEAS page (Dec 2026)",
+      sourceLinks: [
+        { label: 'providenceday.org — Upper School IDEAS (club list)', url: 'https://www.providenceday.org/the-pd-difference/innovation-technology/upper-school-ideas' },
+      ],
     },
     {
       name: 'Business & econ clubs →',
@@ -90,6 +100,9 @@ const PROVIDENCE_DAY: ClubClusters = {
       evidenceLabel: 'Official list',
       note: 'A standout strand for a school this size — four business and economics competition chapters on the official list.',
       source: "Upper School Club List '25–26",
+      sourceLinks: [
+        { label: 'providenceday.org — Upper School IDEAS (DECA, finance clubs)', url: 'https://www.providenceday.org/the-pd-difference/innovation-technology/upper-school-ideas' },
+      ],
     },
     {
       name: 'Health & esports clubs →',
@@ -98,6 +111,10 @@ const PROVIDENCE_DAY: ClubClusters = {
       evidenceLabel: 'Official list',
       note: 'HOSA (health occupations) and a competitive esports program round out the slate.',
       source: "Upper School Club List '25–26",
+      sourceLinks: [
+        { label: 'providenceday.org — HOSA medical panel, 2023', url: 'https://www.providenceday.org/pd-communications/news-media/post/~board/news-media/post/pds-hosa-club-holds-inaugural-medical-panel-for-aspiring-healthcare-professionals' },
+        { label: 'providenceday.org — Upper School IDEAS (Esports)', url: 'https://www.providenceday.org/the-pd-difference/innovation-technology/upper-school-ideas' },
+      ],
     },
   ],
 }

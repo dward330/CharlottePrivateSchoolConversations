@@ -303,7 +303,6 @@ Providence Day rebuilt its website in late 2026. Every URL below was probed in a
 - `https://www.providenceday.org/about/pd-communications/podcast-from-the-horses-mouth` → <https://www.providenceday.org/pd-communications/podcast-from-the-horses-mouth>
 - `https://www.providenceday.org/admissions/why-providence-day` → gone; its replacement, /admissions/whats-special-about-providence-day-school, carries none of its figures. Last capture: https://web.archive.org/web/20250517165337/https://www.providenceday.org/admissions/why-providence-day
 - `https://www.providenceday.org/calendars` → <https://www.providenceday.org/calendar>
-- `https://www.providenceday.org/calendars,` → <https://www.providenceday.org/calendar,>
 - `https://www.providenceday.org/france-2026-us` → taken down after registration closed; capture https://web.archive.org/web/20261006012638/https://www.providenceday.org/france-2026-us
 - `https://www.providenceday.org/global-studies-diploma` → <https://www.providenceday.org/the-pd-difference/global-education/global-studies-diploma>
 - `https://www.providenceday.org/iceland-2026-us` → taken down after registration closed; capture https://web.archive.org/web/20261006012436/https://www.providenceday.org/iceland-2026-us

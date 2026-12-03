@@ -945,7 +945,7 @@ Visit checklist
 ## Sources & Where to Verify
 
 Extended Day (Lower School): https://www.providenceday.org/admissions/after-school-options/extended-day-tk-5
-2026-27 Extended Day Schedule and Monthly Fees (official Google Doc): https://docs.google.com/document/d/1_5u6M_MQtSRbLpKPYFjKqSXZB2pAV3McqIaD2TFhJWE
+Official 2026-27 Extended Day Schedule and Monthly Fees (Google Doc): https://docs.google.com/document/d/1_5u6M_MQtSRbLpKPYFjKqSXZB2pAV3McqIaD2TFhJWE
 Official Daily Schedule PDF (all dismissal times): https://www.providenceday.org/uploaded/Admissions/Daily_Schedule.pdf
 Clubhouse (Middle School): https://www.providenceday.org/admissions/after-school-options/clubhouse
 After-school options overview: https://www.providenceday.org/admissions/after-school-options
@@ -987,6 +987,8 @@ Re-opened before typing (PD-V3).
  the adjustment rate and the withdrawal fee join the late fee there.
 
 ### Re-verification 2026-12-03 (plan pdrevamp)
+
+The fee-document line in "Sources & Where to Verify" was relabelled so it no longer starts with a digit: the site-content builder glued the URL above it to that line.
 
 Providence Day rebuilt its website in late 2026. Every URL below was probed in a browser on 2026-12-03; the full map is in `source-material/news/providence-day/Providence Day - News - Website Revamp and URL Map 2026-12.md`. The source list above was updated in place.
 
