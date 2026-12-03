@@ -698,3 +698,14 @@ Deviations from the steps, each deliberate:
   and the Academic & Competitive Clubs rows, which until now could hold only a plain-text
   source line. Designed in `Clubs Section Redesign.dc.html` first, then built, then
   re-captured.
+- **Pipeline-card move notes removed, all schools (user, 2026-12-03).** The College Pipeline
+  card's roster note no longer reports athletes who changed colleges after committing, or a
+  school list that names a different college from the one shown. Removed from Providence Day,
+  Cannon, Charlotte Catholic and Covenant Day (the four that carried such sentences), with the
+  four source rows that existed only to back them (three Providence Day, one Covenant Day).
+  Each roster still shows the college the athlete went to out of high school. Other cards
+  (Covenant Day's spotlight "Louisville → Virginia" path) were left as they are.
+- **Club headline 16 → 17.** Review fix #6 put LEGO League on the STEM row, so the Academic &
+  Competitive Clubs headline now reads "Seventeen clubs compete, in five clusters".
+- **Club source links sized 12px** to match every other sources row (`.catalog-src` and
+  `.clubrow-src` set the size only on their text span).

@@ -383,7 +383,7 @@ export const providenceDay: SportsProgram = {
       { cls: "'27", name: 'Justin Abanquah', sport: 'Football', college: 'Elon', conf: 'CAA', level: 'D1' },
     ],
     rosterNote:
-      'This site added the level labels (P4 / D1 / D2 / D3) and conferences from each college’s NCAA status. These labels are not on the school’s list. P4 = SEC · Big Ten · ACC · Big 12. The Class of 2027 rows are public verbal commitments, listed because they are already announced. These rows are not counted in the funnel, the sport bars or the Power 4 and Division I rows until those athletes sign. Three athletes have since moved: Jadyn Davis from Michigan to East Tennessee State, Trajan Thompson from Denver to West Florida and Chase Jackson from Gardner-Webb to Claflin. The roster shows the college each one committed to out of Providence Day. Zach Makemson is listed by the school as a Tennessee commit but enrolled at Appalachian State, which is the college shown here.',
+      'This site added the level labels (P4 / D1 / D2 / D3) and conferences from each college’s NCAA status. These labels are not on the school’s list. P4 = SEC · Big Ten · ACC · Big 12. The Class of 2027 rows are public verbal commitments, listed because they are already announced. These rows are not counted in the funnel, the sport bars or the Power 4 and Division I rows until those athletes sign.',
     sources: [
       { label: 'pdschargers.com — Alumni at the Next Level', url: NEXT_LEVEL },
       { label: 'providenceday.org — 2026–27 profile (Class of 2026: 31 college athletes, 13 at Division I)', url: PROFILE_2627 },
@@ -405,9 +405,6 @@ export const providenceDay: SportsProgram = {
       { label: 'Georgia — Clarke Neace, swimming & diving roster', url: 'https://georgiadogs.com/sports/swimming-and-diving/roster/clarke-neace/9992' },
       { label: 'Pennsylvania — men’s tennis roster (Shaurya Bharadwaj, Class of 2024)', url: 'https://pennathletics.com/sports/mens-tennis/roster' },
       { label: 'Appalachian State — Zach Makemson, men’s track & field roster', url: 'https://appstatesports.com/sports/mens-track-and-field/roster/zach-makemson/10553' },
-      { label: 'Claflin — Chase Jackson, baseball roster (previous school Gardner-Webb)', url: 'https://athletics.claflin.edu/sports/baseball/roster/chase-jackson/2545' },
-      { label: 'East Tennessee State — football roster (Jadyn Davis, via Michigan)', url: 'https://etsubucs.com/sports/football/roster' },
-      { label: 'West Florida — men’s basketball roster (Trajan Thompson, via Denver)', url: 'https://goargos.com/sports/mens-basketball/roster' },
     ],
   },
 

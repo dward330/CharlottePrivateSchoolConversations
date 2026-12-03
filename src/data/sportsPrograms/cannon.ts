@@ -305,7 +305,7 @@ export const cannon: SportsProgram = {
       { cls: "'27", name: 'Hudson Higbea', sport: 'Boys Lacrosse', college: 'Brown', conf: 'Ivy', level: 'D1' },
     ],
     rosterNote:
-      'The Class of 2027 rows are public verbal commitments, listed because they are already announced. These rows are not counted in the funnel, the sport bars or on the Compare page until those athletes sign. JUCO = junior college, a two-year college. Three athletes have since moved: Austin Swartz from Miami to Creighton, Hayes Galloway from North Carolina to Clemson and Jake Baker from East Carolina to Western Carolina. Galloway joined Clemson as a preferred walk-on. The roster shows the college each one committed to out of Cannon.',
+      'The Class of 2027 rows are public verbal commitments, listed because they are already announced. These rows are not counted in the funnel, the sport bars or on the Compare page until those athletes sign. JUCO = junior college, a two-year college.',
     sources: [
       {
         label: 'Charlotte-area signing day roundup',
