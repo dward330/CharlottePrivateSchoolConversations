@@ -755,6 +755,18 @@ export function Compare({ topic, schools }: Props) {
                                     <span className={gap ? 'mark-gap' : 'mark-val'}>{localizeMoneyText(v)}</span>
                                   )}
                                   {sub && <span className="mark-sub">{localizeMoneyText(sub)}</span>}
+                                  {/* NC admit rows: the Enrolled count on its own labelled line
+                                      under `admitted / applied` (user, 2026-12-03, plan
+                                      `ncenrolled`), so it is never read as a third number in the
+                                      fraction. A blank dashboard cell is '—', never 0. Read from
+                                      the card, like the tip. */}
+                                  {cellTip?.enrolled && (
+                                    <span className="mark-sub mark-sub-enrolled">
+                                      {t('compare.ncAdmitCellEnrolledLine', {
+                                        enrolled: localizeMoneyText(cellTip.enrolled),
+                                      })}
+                                    </span>
+                                  )}
                                 </>
                               ) : (
                                 <span className="mark-na" title={t('compare.notAvailable')}>{t('compare.na')}</span>

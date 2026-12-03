@@ -2648,6 +2648,9 @@ table.compare-pin-table thead th { position: static; }   /* keep .corner's left-
   color: var(--muted);
   white-space: nowrap;
 }
+/* NC admit rows: the Enrolled count, a third, smaller line under
+   `admitted / applied` (plan `ncenrolled`). */
+.mark-sub-enrolled { font-size: 12px; margin-top: 4px; }
 /* SAT / ACT cells (metricValues `scores`): Median, Average and Middle 50% as
    labelled lines, a dash where the school publishes nothing, the class beneath.
    The label is not uppercased or tracked, so no :lang() exclusions are needed. */
