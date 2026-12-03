@@ -132,7 +132,7 @@ function ncAdmitFor(vm: ValueMetric, slug: string) {
   const nc = collegeSupportProgram(slug)?.ncAdmissions
   const u = nc?.universities.find((x) => `nc-admit-${x.key}` === vm.key)
   if (!nc?.latestTerm || !u) return null
-  return { term: nc.latestTerm, university: u.name, applied: u.applied, admitted: u.accepted }
+  return { term: nc.latestTerm, university: u.name, applied: u.applied, admitted: u.accepted, enrolled: u.enrolled }
 }
 
 /** The row-header tip. `check:ncrows` holds every school to one shared term,
@@ -721,6 +721,19 @@ export function Compare({ topic, schools }: Props) {
                                           school: s.name,
                                         })}
                                       </span>
+                                      {/* Enrolled (plan `ncenrolled`): a count only, and left out
+                                          when the dashboard shows none ('—'), so the tip never
+                                          prints a dash or a zero. The cell's value and its
+                                          `admitted / applied` line do not change. */}
+                                      {cellTip.enrolled && cellTip.enrolled !== '—' && (
+                                        <span className="tip-body">
+                                          {t('compare.ncAdmitCellEnrolled', {
+                                            ...cellTip,
+                                            enrolled: localizeMoneyText(cellTip.enrolled),
+                                            school: s.name,
+                                          })}
+                                        </span>
+                                      )}
                                     </TopLayerTip>
                                   ) : vm.scores?.[s.slug] ? (
                                     <ScoreStack
@@ -742,6 +755,18 @@ export function Compare({ topic, schools }: Props) {
                                     <span className={gap ? 'mark-gap' : 'mark-val'}>{localizeMoneyText(v)}</span>
                                   )}
                                   {sub && <span className="mark-sub">{localizeMoneyText(sub)}</span>}
+                                  {/* NC admit rows: the Enrolled count on its own labelled line
+                                      under `admitted / applied` (user, 2026-12-03, plan
+                                      `ncenrolled`), so it is never read as a third number in the
+                                      fraction. A blank dashboard cell is '—', never 0. Read from
+                                      the card, like the tip. */}
+                                  {cellTip?.enrolled && (
+                                    <span className="mark-sub mark-sub-enrolled">
+                                      {t('compare.ncAdmitCellEnrolledLine', {
+                                        enrolled: localizeMoneyText(cellTip.enrolled),
+                                      })}
+                                    </span>
+                                  )}
                                 </>
                               ) : (
                                 <span className="mark-na" title={t('compare.notAvailable')}>{t('compare.na')}</span>

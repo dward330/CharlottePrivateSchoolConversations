@@ -156,10 +156,12 @@
     "cupTipKind": "Ce que c’est",
     "ncAdmitLabel": "Taux d'admission (automne {{term}}) — {{university}}",
     "ncAdmitTipKind": "Automne {{term}} · dernière année publiée",
-    "ncAdmitTip": "La part des candidats de chaque établissement que {{university}} a admis pour l'automne {{term}}, l'année la plus récente du tableau de bord des admissions publié par le système UNC. Sous chaque taux : admis / candidats.",
+    "ncAdmitTip": "La part des candidats de chaque établissement que {{university}} a admis pour l'automne {{term}}, l'année la plus récente du tableau de bord des admissions publié par le système UNC. Sous chaque taux : admis / candidats, puis le nombre d'inscrits. Un tiret signifie que le tableau de bord de l'État n'en indique aucun.",
     "ncAdmitCellKind": "Admissions de l'automne {{term}} · {{university}}",
     "ncAdmitCellAdmitted": "Admis : {{admitted}} — élèves de {{school}} admis par {{university}} pour l'automne {{term}}",
     "ncAdmitCellApplied": "Candidats : {{applied}} — tous les élèves de {{school}} qui y ont postulé",
+    "ncAdmitCellEnrolled": "Inscrits : {{enrolled}} — élèves de {{school}} ayant commencé à {{university}} à l'automne {{term}}",
+    "ncAdmitCellEnrolledLine": "Inscrits : {{enrolled}}",
     "sportsMatrix": {
       "group": "Sports proposés",
       "yes": "Oui",
@@ -609,9 +611,12 @@
     "ncUniversity": "Université",
     "ncApplied": "Candidatures",
     "ncAccepted": "Admis",
+    "ncEnrolled": "Inscrits",
     "ncAdmitRate": "Taux d'admission depuis {{school}}",
     "ncFiveYear": "Moyenne 5 ans",
-    "ncFiveYearCounts": "{{applied}} candidatures · {{accepted}} admis"
+    "ncFiveYearCounts": "{{applied}} candidatures · {{accepted}} admis",
+    "ncFiveYearCountsEnrolled": "{{applied}} candidatures · {{accepted}} admis · {{enrolled}} inscrits",
+    "ncEnrolledNote": "Inscrits indique combien d'élèves de cet établissement ont commencé dans cette université à l'automne {{term}}. Un élève peut être admis dans plusieurs universités et s'inscrit dans une seule. Un tiret signifie que le tableau de bord de l'État n'indique aucun élève de cet établissement inscrit cet automne-là ou, dans la colonne Moyenne 5 ans, au cours d'aucun de ces cinq automnes."
   },
   "cards": {
     "admissions.guide": "Guide de candidature niveau par niveau — TK/K · 1–5 · 6–12",

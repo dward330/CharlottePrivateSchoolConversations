@@ -561,7 +561,7 @@ included. Do not improvise the scrape: the dashboard is canvas-rendered and ever
 cheap export path is blocked server-side while still returning HTTP 200, so an
 improvised attempt yields a plausible-but-wrong table.
 
-Four rules travel with that data, and all four are load-bearing:
+Six rules travel with that data, and all six are load-bearing:
 
 - **The target set is the standing Top 6 NC publics, as EXACT dashboard strings** —
   `UNC-Chapel Hill`, `NC State University`, `UNC Charlotte`, `East Carolina
@@ -587,6 +587,13 @@ Four rules travel with that data, and all four are load-bearing:
   a term column for a pair, the pool simply holds fewer terms: it never reaches back
   past T−4 to make up five. (Two pairs did, Davidson Day and Covenant Day × UNC
   Greensboro, until `check:ncsource` caught it on 2026-12-01.)
+- **Enrolled is a count only, never a percent** (plan `ncenrolled`, 2026-12-03). Each
+  university shows the latest term's Enrolled count in its own column and the
+  five-year pooled Enrolled in the 5-yr line (`enrolled`, `fiveYearEnrolled`, derived
+  by `nc:write` and held by `check:ncsource`). No yield percent is shown: the cells are
+  too small. A blank dashboard cell prints `—`, **never `0`**, and a note under the table
+  says what the dash means. (On the dashboard a blank Enrolled cell is no enrolled
+  students: its own yield row reads 0.0% there.) A `—` adds nothing to the pool.
 
 This card is **not a matriculation list** and must never be described as one: the
 dashboard covers the 16 public UNC campuses and nothing else, so it says nothing
@@ -835,7 +842,7 @@ header, everything else suppresses it.
 
 `CsRow` — `label`, `text`
 
-`NcUniversity` — `key`, `name`, `rank`, `note?`, `applied`, `accepted`, `rate?`, `ratePct?`, `fiveYearRate?`, `fiveYearApplied?`, `fiveYearAccepted?`
+`NcUniversity` — `key`, `name`, `rank`, `note?`, `applied`, `accepted`, `rate?`, `ratePct?`, `fiveYearRate?`, `fiveYearApplied?`, `fiveYearAccepted?`, `enrolled?`, `fiveYearEnrolled?`
 
 `NcAdmissions` — `headline`, `subhead?`, `stats`, `ledgerTitle?`, `latestTerm?`, `universities`, `methodNote?`, `flags`, `sources`
 

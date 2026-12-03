@@ -38,6 +38,17 @@
  * excluded rather than counted as zero. The mean of five annual rates would weight a 6-applicant year the
  * same as a 60-applicant one.
  *
+ * ENROLLED, A COUNT ONLY (plan `ncenrolled`, 2026-12-03). Each university
+ * carries `enrolled` (the latest term's Enrolled cell, `—` when the dashboard
+ * leaves it blank, never `0`) and `fiveYearEnrolled` (the sum of the published
+ * Enrolled cells over the same terms the pooled rate counts; a `—` adds nothing;
+ * `—` when every cell in the window is `—`). On the dashboard a blank
+ * Enrolled cell is no enrolled students: its own yield row reads 0.0% there
+ * (Charlotte Catholic record, ## Method). No yield percent is derived: the
+ * cells are too small. `enrolled` is written AFTER `ratePct`, never between
+ * `accepted` and `rate`, because check:ncsuper's block regex expects `rate:`
+ * straight after `accepted:`.
+ *
  * FIVE CALENDAR TERMS, NOT FIVE COLUMNS. The window is Fall T−4 … Fall T, the
  * span the card's labels name ("Fall 2021–2025"). Where the dashboard skips a
  * term column for a pair (no applicants that fall), the window simply holds
@@ -239,17 +250,28 @@ function derive(rec, schoolName, prefixes) {
     const rated = applied != null && applied > 0 && accepted != null
     let poolApp = 0
     let poolAcc = 0
+    let poolEnr = 0
+    let enrCells = 0
     for (const y of win) {
       const t = u.terms.get(y)
       if (t && t.applied != null && t.admitted != null) {
         poolApp += t.applied
         poolAcc += t.admitted
+        // Enrolled pools over the SAME terms as the rate. A `—` adds nothing
+        // and is never counted as zero (plan `ncenrolled`).
+        if (t.enrolled != null) {
+          poolEnr += t.enrolled
+          enrCells++
+        }
       }
     }
     return {
       name: u.name,
       applied,
       accepted,
+      enrolled: lt.enrolled ?? null,
+      poolEnr,
+      enrCells,
       tenths: rated ? tenthsOf(accepted, applied) : null,
       exact: rated ? exact(accepted, applied) : null,
       poolApp,
@@ -332,10 +354,16 @@ function derive(rec, schoolName, prefixes) {
         out.rate = pct1(u.tenths)
         out.ratePct = Number((u.tenths / 1000).toFixed(3))
       }
+      // AFTER ratePct, never between accepted and rate: check:ncsuper's
+      // block regex expects `rate:` straight after `accepted:`.
+      out.enrolled = u.enrolled == null ? '—' : fmt(u.enrolled)
       if (u.poolTenths != null) {
         out.fiveYearRate = pct1(u.poolTenths)
         out.fiveYearApplied = fmt(u.poolApp)
         out.fiveYearAccepted = fmt(u.poolAcc)
+        // Every Enrolled cell in the window blank → '—', never '0' and never
+        // dropped (review, plan ncenrolled): the line keeps its three parts.
+        out.fiveYearEnrolled = u.enrCells > 0 ? fmt(u.poolEnr) : '—'
       }
       return out
     }),
@@ -349,11 +377,11 @@ function derive(rec, schoolName, prefixes) {
   }))
 
   const table = [
-    '| # | University | Latest term | Applied | Admitted | Admit rate | 5-yr pooled | 5-yr counts |',
-    '|---|---|---|---|---|---|---|---|',
+    '| # | University | Latest term | Applied | Admitted | Enrolled | Admit rate | 5-yr pooled | 5-yr counts | 5-yr enrolled |',
+    '|---|---|---|---|---|---|---|---|---|---|',
     ...unis.map(
       (u, i) =>
-        `| ${rec.unis[i].num} | ${u.name} | Fall ${T} | ${u.applied ?? '—'} | ${u.accepted ?? '—'} | ${u.tenths == null ? '—' : pct1(u.tenths)} | ${u.poolTenths == null ? '—' : pct1(u.poolTenths)} | ${u.poolTenths == null ? '—' : `${u.poolAcc} of ${u.poolApp}`} |`,
+        `| ${rec.unis[i].num} | ${u.name} | Fall ${T} | ${u.applied ?? '—'} | ${u.accepted ?? '—'} | ${u.enrolled ?? '—'} | ${u.tenths == null ? '—' : pct1(u.tenths)} | ${u.poolTenths == null ? '—' : pct1(u.poolTenths)} | ${u.poolTenths == null ? '—' : `${u.poolAcc} of ${u.poolApp}`} | ${u.poolTenths == null || u.enrCells === 0 ? '—' : u.poolEnr} |`,
     ),
   ]
   const combined = T_.combined(C, A, P, W)
@@ -469,7 +497,7 @@ function pairs(r) {
   })
   c.universities.forEach((u, i) => {
     const have = nc.universities[i]
-    for (const f of ['note', 'applied', 'accepted', 'rate', 'ratePct', 'fiveYearRate', 'fiveYearApplied', 'fiveYearAccepted']) {
+    for (const f of ['note', 'applied', 'accepted', 'rate', 'ratePct', 'enrolled', 'fiveYearRate', 'fiveYearApplied', 'fiveYearAccepted', 'fiveYearEnrolled']) {
       out.push([`${have.key}.${f}`, have[f], u[f]])
     }
   })
@@ -691,7 +719,7 @@ for (const r of results) {
     // In file order. A field the derived data drops (a campus with no
     // latest-term rate) loses its whole line; one it gains is inserted after
     // the nearest earlier field, at that line's indent.
-    const FIELDS = ['note', 'applied', 'accepted', 'rate', 'ratePct', 'fiveYearRate', 'fiveYearApplied', 'fiveYearAccepted']
+    const FIELDS = ['note', 'applied', 'accepted', 'rate', 'ratePct', 'enrolled', 'fiveYearRate', 'fiveYearApplied', 'fiveYearAccepted', 'fiveYearEnrolled']
     const out = (f) => (f === 'ratePct' ? String(u[f]) : lit(u[f]))
     const lineOf = (f) => {
       const m = new RegExp(`\\n([ \\t]*)${f}:[^\\n]*`).exec(src.slice(objOpen, objClose))

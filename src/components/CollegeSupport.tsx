@@ -264,6 +264,7 @@ export function NcAdmissionsBody({
               <th scope="col" role="columnheader" className="cs-th">{t('tables.ncUniversity')}</th>
               <th scope="col" role="columnheader" className="cs-th cs-th-count">{t('tables.ncApplied')}</th>
               <th scope="col" role="columnheader" className="cs-th cs-th-count">{t('tables.ncAccepted')}</th>
+              <th scope="col" role="columnheader" className="cs-th cs-th-count">{t('tables.ncEnrolled')}</th>
               <th scope="col" role="columnheader" className="cs-th cs-th-rate">{rateLabel}</th>
               <th scope="col" role="columnheader" className="cs-th cs-th-5yr">{t('tables.ncFiveYear')}</th>
             </tr>
@@ -284,6 +285,16 @@ export function NcAdmissionsBody({
                 </td>
                 <td role="cell" className="cs-td cs-td-count" data-label={t('tables.ncApplied')}>{u.applied}</td>
                 <td role="cell" className="cs-td cs-td-count" data-label={t('tables.ncAccepted')}>{u.accepted}</td>
+                {/* Enrolled is a COUNT only — never a percent (small cells). A blank
+                    dashboard cell is '—', drawn muted like the rate column's gap,
+                    never '0'; the note under the table says what the dash means. */}
+                <td role="cell" className="cs-td cs-td-count" data-label={t('tables.ncEnrolled')}>
+                  {u.enrolled == null || u.enrolled === '—' ? (
+                    <span className="text-muted">—</span>
+                  ) : (
+                    u.enrolled
+                  )}
+                </td>
                 <td role="cell" className="cs-td cs-td-rate" data-label={rateLabel}>
                   {/* A row with no `ratePct` is the PUBLICATION GAP case: it
                       renders its counts and NO bar at all. A zero-width bar
@@ -313,10 +324,16 @@ export function NcAdmissionsBody({
                       order is the locale's to choose. */}
                   {u.fiveYearApplied && u.fiveYearAccepted && (
                     <span className="cs-5yr-note text-muted">
-                      {t('tables.ncFiveYearCounts', {
-                        applied: u.fiveYearApplied,
-                        accepted: u.fiveYearAccepted,
-                      })}
+                      {u.fiveYearEnrolled
+                        ? t('tables.ncFiveYearCountsEnrolled', {
+                            applied: u.fiveYearApplied,
+                            accepted: u.fiveYearAccepted,
+                            enrolled: u.fiveYearEnrolled,
+                          })
+                        : t('tables.ncFiveYearCounts', {
+                            applied: u.fiveYearApplied,
+                            accepted: u.fiveYearAccepted,
+                          })}
                     </span>
                   )}
                 </td>
@@ -327,6 +344,11 @@ export function NcAdmissionsBody({
       </div>
 
       {data.methodNote && <Note text={data.methodNote} />}
+      {/* Chrome, not prose: one shared sentence, so it lives in the locale
+          catalogs rather than in eleven methodNotes (plan `ncenrolled`). */}
+      {data.latestTerm && data.universities.some((u) => u.enrolled != null) && (
+        <Note text={t('tables.ncEnrolledNote', { term: data.latestTerm })} />
+      )}
 
       <Flags flags={data.flags} />
       <SourceRow sources={data.sources} className="cs-src" />

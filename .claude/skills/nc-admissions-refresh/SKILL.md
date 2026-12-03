@@ -48,7 +48,10 @@ strings and the traps. This skill uses it and does not copy it.
 - **No student names.** The dashboard holds none. Say so in the `/plan` brief anyway,
   because the brief briefs agents.
 - **Carry the denominator.** A rate is never reported without its `admitted of applied`
-  counts. A `—` cell is **not published**, never zero.
+  counts. A `—` cell is **not published**, never zero. One exception in meaning, not in
+  notation: a blank **Enrolled** cell is no students enrolled (the dashboard's own yield
+  row reads 0.0% there, Charlotte Catholic record `## Method`, 2026-12-03). It is still
+  recorded `—` and printed `—` on the card, never `0`.
 - **No first pulls.** A school without a record is `nc-admissions-data`'s job.
 
 ## Browser: the Claude in Chrome extension
@@ -236,7 +239,8 @@ user its tables. Then say, in prose:
   universities" when another campus is (plan `nc2026`). `nc:report` files both as
   `far higher`, so a switch between them shows as a change in the lowest campus;
 - every revised earlier-term cell;
-- every new `—` cell (not published, never zero);
+- every new `—` cell (not published, never zero; a blank Enrolled cell is no students
+  enrolled, still recorded `—`);
 - every campus that became a publication-gap row (a Compare cell goes null, so the
   coverage floor may move; see Step 7);
 - every **"needs a wording decision"** line `nc:report` prints: a tie for lowest, runner-up

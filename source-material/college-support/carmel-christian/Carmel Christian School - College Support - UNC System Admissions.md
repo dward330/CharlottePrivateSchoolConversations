@@ -42,6 +42,12 @@ Full counts, not just the derived rate: **a rate without its denominator is not
 reconstructable.** A `—` cell is what the dashboard left blank — read that as
 **not published**, never as zero.
 
+**The Enrolled row reads differently** (checked on the dashboard 2026-12-03, plan
+`ncenrolled`): where Enrolled is blank, the dashboard's own Yield Rate row reads 0.0%, so a
+blank Enrolled cell means no students from this school enrolled that fall. It is still
+recorded `—` here and printed `—` on the card, never `0`, and it adds nothing to the
+five-year enrolled sum. The evidence is in the Charlotte Catholic record's `## Method`.
+
 ### 1. UNC-Chapel Hill
 
 | | F2016 | F2017 | F2018 | F2019 | F2020 | F2021 | F2022 | F2023 | F2024 | F2025 | F2026 |
@@ -122,15 +128,17 @@ calendar fall terms ending at the latest one (Fall T−4 … Fall T) — and del
 same as a 60-applicant one. A term the dashboard publishes no column for leaves the
 pool shorter; an older term is never pulled in to make up five. Written by
 `npm run nc:write`; never edit this section by hand.
+`Enrolled` is the latest term's Enrolled cell. `5-yr enrolled` is the sum of the published
+Enrolled cells over the same terms as the pooled rate, or `—` when every one is blank.
 
-| # | University | Latest term | Applied | Admitted | Admit rate | 5-yr pooled | 5-yr counts |
-|---|---|---|---|---|---|---|---|
-| 1 | UNC-Chapel Hill | Fall 2026 | 30 | 7 | 23.3% | 29.1% | 37 of 127 |
-| 2 | NC State University | Fall 2026 | 37 | 15 | 40.5% | 33.5% | 54 of 161 |
-| 3 | UNC Charlotte | Fall 2026 | 30 | 25 | 83.3% | 75.9% | 104 of 137 |
-| 4 | East Carolina University | Fall 2026 | 18 | 17 | 94.4% | 91.4% | 74 of 81 |
-| 5 | UNC Wilmington | Fall 2026 | 44 | 30 | 68.2% | 71.6% | 106 of 148 |
-| 6 | UNC Greensboro | Fall 2026 | 11 | 9 | 81.8% | 77.1% | 27 of 35 |
+| # | University | Latest term | Applied | Admitted | Enrolled | Admit rate | 5-yr pooled | 5-yr counts | 5-yr enrolled |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | UNC-Chapel Hill | Fall 2026 | 30 | 7 | 4 | 23.3% | 29.1% | 37 of 127 | 22 |
+| 2 | NC State University | Fall 2026 | 37 | 15 | 6 | 40.5% | 33.5% | 54 of 161 | 20 |
+| 3 | UNC Charlotte | Fall 2026 | 30 | 25 | 7 | 83.3% | 75.9% | 104 of 137 | 30 |
+| 4 | East Carolina University | Fall 2026 | 18 | 17 | 3 | 94.4% | 91.4% | 74 of 81 | 11 |
+| 5 | UNC Wilmington | Fall 2026 | 44 | 30 | 9 | 68.2% | 71.6% | 106 of 148 | 28 |
+| 6 | UNC Greensboro | Fall 2026 | 11 | 9 | 1 | 81.8% | 77.1% | 27 of 35 | 4 |
 
 **Combined across the six campuses, Fall 2022–2026 (five fall terms): 402 admitted of 689 applied = 58.3%.**
 

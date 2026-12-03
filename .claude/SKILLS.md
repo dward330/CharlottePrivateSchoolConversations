@@ -302,7 +302,7 @@ parser break, and a KV change needs the extra
 
 **Pull government-published NC admissions outcomes for a school.**
 
-`.claude/skills/nc-admissions-data/SKILL.md` · added 2026-08-19 · updated 2026-12-01
+`.claude/skills/nc-admissions-data/SKILL.md` · added 2026-08-19 · updated 2026-12-03 (plan `ncenrolled`: `reference/METHOD.md` says a blank Enrolled cell is no students enrolled, still recorded `—`, and that Enrolled now feeds the card)
 Ships with `reference/METHOD.md` — **required reading, not an appendix.**
 
 Applied / Admitted / Enrolled / Admit Rate / Yield Rate per institution, for **the ten most
@@ -349,7 +349,7 @@ rate is `sum(admitted)/sum(applied)` — never the mean of five annual rates.
 
 **Roll the Top 6 NC admit-rate card and its six Compare rows to the newest fall term.**
 
-`.claude/skills/nc-admissions-refresh/SKILL.md` · added 2026-12-01 · uses
+`.claude/skills/nc-admissions-refresh/SKILL.md` · added 2026-12-01 · updated 2026-12-03 (plan `ncenrolled`: a blank Enrolled cell is no students enrolled, still recorded `—`; the card now shows Enrolled) · uses
 `nc-admissions-data/reference/METHOD.md` for the scrape
 
 | Step | What it does |
@@ -360,7 +360,7 @@ rate is `sum(admitted)/sum(applied)` — never the mean of five annual rates.
 | **3** | Smoke test: Cannon School × UNC-Chapel Hill must match the record. |
 | **4** | Sweep every school in scope × the Top 6, institution-outer, writing each institution's results as it completes. |
 | **5** | Merge into the records: new column, dropped terms kept with a note, revised cells overwritten and logged under `## Refresh log`, `Dashboard range` and `Dashboard last updated` rows updated. A campus with no new-term column becomes a publication-gap row, which `nc:write` handles by itself. |
-| **6** | Report with `npm run nc:report`: headline changes, lowest / runner-up / most-applied moves, subhead flips, revisions, new `—` cells, any "needs a wording decision". |
+| **6** | Report with `npm run nc:report`: headline changes, lowest / runner-up / most-applied moves, subhead flips, revisions, new `—` cells (a blank **Enrolled** cell means no students enrolled: the dashboard's yield row reads 0.0% there; still recorded `—`, never `0`), any "needs a wording decision". |
 | **7** | Hands a **two-phase** brief to `/plan` (`nc<T>`), with the full dependents list. |
 
 > **🔒 The one-term rule.** `check:ncrows` requires one shared `latestTerm`, so a single

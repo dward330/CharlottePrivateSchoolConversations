@@ -2648,6 +2648,9 @@ table.compare-pin-table thead th { position: static; }   /* keep .corner's left-
   color: var(--muted);
   white-space: nowrap;
 }
+/* NC admit rows: the Enrolled count, a third, smaller line under
+   `admitted / applied` (plan `ncenrolled`). */
+.mark-sub-enrolled { font-size: 12px; margin-top: 4px; }
 /* SAT / ACT cells (metricValues `scores`): Median, Average and Middle 50% as
    labelled lines, a dash where the school publishes nothing, the class beneath.
    The label is not uppercased or tracked, so no :lang() exclusions are needed. */
@@ -4789,6 +4792,10 @@ html.photo-viewer-open { overflow: hidden; }
    the shared class, which would restyle the other card. */
 .cs-nc-ledger .cs-th-count,
 .cs-nc-ledger .cs-td-count { text-align: center; }
+/* The 5-yr line carries three counts since plan `ncenrolled` ("435 applied ·
+   185 in · 90 enrolled"). 180px keeps it on one line at desktop; the shared
+   110px track would wrap it mid-phrase. Scoped to this ledger. */
+.cs-nc-ledger .cs-th-5yr { width: 180px; }
 
 .cs-td-rank {
   font-family: var(--heading);
@@ -5196,7 +5203,8 @@ a.cs-college-name:focus-visible {
   .cs-ledger { min-width: 420px; }
   /* Six columns including a proportional bar — needs more room than the
      two-column merit ledger, or the bar column collapses to nothing. */
-  .cs-nc-ledger { min-width: 660px; }
+  /* Seven columns since plan `ncenrolled` (Enrolled, +80px; 5-yr 110 → 180px). */
+  .cs-nc-ledger { min-width: 820px; }
 }
 
 @media (max-width: 600px) {
@@ -5258,8 +5266,8 @@ a.cs-college-name:focus-visible {
   .cs-nc-ledger .cs-td-rate .cs-rate { display: contents; }
   .cs-nc-ledger .cs-td-rate .cs-rate-val { min-width: 0; font-size: 20px; line-height: 1; text-align: right; }
   .cs-nc-ledger .cs-td-rate .cs-bar-track { grid-column: 1 / -1; }
-  /* Applied · Accepted: two halves, label above figure. */
-  .cs-nc-ledger .cs-td-count { order: 2; flex: 1 1 40%; display: flex; flex-direction: column; }
+  /* Applied · Accepted · Enrolled: three thirds, label above figure. */
+  .cs-nc-ledger .cs-td-count { order: 2; flex: 1 1 26%; display: flex; flex-direction: column; }
   /* 5-yr pooled: a tinted line, label left, counts then rate right. */
   .cs-nc-ledger .cs-td-5yr {
     order: 3;

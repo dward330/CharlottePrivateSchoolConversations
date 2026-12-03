@@ -240,8 +240,9 @@ it accordingly.
 Support** — *Admission Rates at the Top NC Public Universities* — added 2026-08-19.
 It led the area until 2026-11-01, when the user moved *Where Graduates Go* to first.
 It is still the area's one government-published card rather than a school-published
-one. The card shows, per school, applied / accepted / admit rate at each of
-the Top 6 for the most recent class, plus a **pooled** five-year rate
+one. The card shows, per school, applied / accepted / enrolled / admit rate at each of
+the Top 6 for the most recent class (enrolled is a count only, `—` where the dashboard is
+blank, never a percent), plus a **pooled** five-year rate
 (`sum(admitted)/sum(applied)`, never the mean of five annual rates). A school with no
 dashboard data omits the card rather than shipping an empty shell, and the card is never
 described as a matriculation list — it covers UNC-system campuses only. The full rule set
