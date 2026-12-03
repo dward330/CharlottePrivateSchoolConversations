@@ -7,3 +7,10 @@ compatibility_date = "2026-08-27"
 # uncached, as a fallback.
 workers_dev = true
 routes = [{ pattern = "news.charlotteschoolinsights.com", custom_domain = true }]
+
+# Last good copy of every fetched page, served for up to 14 days when a fresh
+# fetch fails (usually the Cloudflare bot challenge). See STALE_MAX_S in worker.js.
+[[kv_namespaces]]
+binding = "NEWS_LAST_GOOD"
+# Namespace titled "NEWS_LAST_GOOD", created 2026-12-03 (plan newsrelay). Not a secret.
+id = "13b1469e57e94e739c9b9757ae2d7e0d"

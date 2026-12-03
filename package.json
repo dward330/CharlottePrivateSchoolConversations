@@ -36,6 +36,7 @@
     "check:flags": "node scripts/check_flag_visibility.mjs",
     "plain:review": "node scripts/plain_review.mjs",
     "test:plain": "node --test scripts/check_plain_language.test.mjs",
+    "test:newsrelay": "node --test workers/news-proxy/worker.test.mjs",
     "check:translations": "node scripts/check_translations.mjs",
     "i18n:report": "node scripts/i18n_extract.mjs --report",
     "preview": "vite preview",

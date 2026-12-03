@@ -461,7 +461,9 @@ CLOUDFLARE_API_TOKEN=<token> npx wrangler deploy
 ```
 
 **A redeploy that changes `routes` also needs** Zone → Workers Routes → Edit, DNS → Edit
-and Zone → Read on `charlotteschoolinsights.com`. Adding a host needs only the permission above.
+and Zone → Read on `charlotteschoolinsights.com`. **A change to `kv_namespaces`** (creating
+or rebinding the `NEWS_LAST_GOOD` namespace) **also needs Account → Workers KV Storage →
+Edit.** Adding a host needs only the permission above.
 
 **Tell the user to roll or delete the token afterwards.** A token pasted into a
 conversation lives in that transcript, which is append-only — rotating the
@@ -489,8 +491,9 @@ every non-browser client while browsers passed cleanly.
   that window. This only affects a first-ever deploy, not a redeploy.
 - **The free tier is 100k requests/day PER ACCOUNT**, not per Worker. The section
   costs ~11 requests per scrolling visitor (1 board + 10 previews), so roughly
-  9,000 visitors/day — and a 3-hour edge cache plus the app's 30-minute
-  `sessionStorage` cache both sit in front of that. Over-cap requests are
+  9,000 visitors/day — and a 6-hour edge cache plus a 14-day last-good copy in
+  Workers KV (served only when a fresh fetch fails, usually the Cloudflare bot challenge), and the
+  app's 30-minute `sessionStorage` cache, all sit in front of that. Over-cap requests are
   **rejected, never billed**. If headroom ever gets tight, raising the Worker's
   edge TTL is far cheaper than upgrading.
 - **`localhost` is already an allowed origin, deliberately.** Do not remove it —
@@ -529,8 +532,10 @@ data read 100% has been render-layer:
 | Symptom | Likely cause |
 |---|---|
 | Error state for every school | The Worker is down or misdeployed — check `PROXY` and `npx wrangler deployments list` in `workers/news-proxy/` |
-| Error state, one school — **check this first** | **`ALLOWED_HOSTS` (step 5b)** — host missing from the Worker, or the redeploy never ran. `curl` the Worker with that board URL: `403` confirms it. Costs seconds to rule out. |
+| Error state, one school — **check this first** | **`ALLOWED_HOSTS` (step 5b)** — host missing from the Worker, or the redeploy never ran. `curl` the Worker with that board URL: `403 Host not allowed` confirms it (`403 Upstream returned 403` is the school refusing the relay; see the row below). Costs seconds to rule out. |
 | Error state, one school, Worker returns `200` | Site redesign — re-run step 2 and diff against the `source-material` record |
+| Error state, one school, Worker returns `403 Upstream returned 403` | The school's site is refusing the relay (Cloudflare bot challenge) **and** the relay has no last-good copy under 14 days old. With the KV copy in place, an error now means 14 days of refusals, or a page never fetched successfully since KV was added. Never try to get past the challenge; see `workers/news-proxy/README.md`. |
+| Section shows old headlines, none newer | `curl -s -D - -o /dev/null "<relay>?url=<board>" \| grep -i '^x-news-'`. `X-News-Cache: STALE` with an old `X-News-Fetched-At` means a fresh fetch failed and the 14-day KV copy is being served: not a parser bug. The cause is usually the challenge, but a board that **moved** (a `404`) looks the same, so open the board URL in a browser before waiting it out. A `HIT` can be that copy re-cached for an hour; re-check after it. |
 | Renders, but no photos anywhere | **Trap 1** — photos moved to a data attribute |
 | Every preview identical/boilerplate | **Trap 2** — `og:description` is not a summary |
 | Previews read "Pictured: …" / describe a photo | **Trap 3** — a caption is outranking the body text |
