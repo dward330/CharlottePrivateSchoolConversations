@@ -403,8 +403,8 @@ source was used for a school fact.
    c-iii. **Build it.** In `src/components/CollegeSupport.tsx` render `data.enrolled` between
       `<CollegeList>` (`:681`) and the scholarships band (`:684`), only when present. The heading
       is chrome: add `sections.whereClassEnrolled` ("Where the {{classLabel}} enrolled") to
-      `src/locales/en.json` (and in Phase 2 to the nine other catalogs); `npm run check:chrome`
-      reports it as awaiting translation, not missing. Region names and the note are data
+      `src/locales/en.json` (and in Phase 2 to the nine other catalogs). `check:chrome` cannot see a
+      new chrome key (see Implementation notes); check it directly in all ten catalogs. Region names and the note are data
       (prose, Phase 2 overlay); college names are identifiers (kept English, like the acceptance
       list). The block gets no card deep link of its own (it is inside Where Graduates Go, so
       `check:cardlink` is unaffected) and no kicker. Grid tracks use `minmax(0, 1fr)`.
@@ -607,7 +607,7 @@ method: `ncrefresh` and `pdprofile` *Implementation notes*.
 - [ ] `npm run build` — green, including `check:consistency` (Beyond Tuition counts), `check:dates` (Apr 16, Jan 23/30, Oct 23–25, Apr 15–17, Feb 5–6, Oct 2–3), `check:cardlink`, `check:schema`, `check:live`, `check:runtime`, `check:moneytext`, `check:seo`.
 - [ ] `npm run check:plain` and the edit hook: no new jargon, no sentence over 30 words.
 - [ ] No student name in the diff, commits or PR (`git diff main...HEAD | grep` for surnames from the Past Performances page is the wrong tool — do not repeat names; check the withholding markers are intact instead).
-- [ ] `design:verify` passes for the re-captured `College Support Section Redesign.dc.html`; `npm run check:chrome` reports `sections.whereClassEnrolled` as awaiting translation (exit 0), never missing.
+- [ ] `design:verify` passes for the re-captured `College Support Section Redesign.dc.html`; `sections.whereClassEnrolled` is in `en.json` (checked directly; `check:chrome` cannot see a new chrome key).
 - [ ] Club count: `79` on Compare and in every catalog line (`grep -n "77" src/data/clubCatalog.ts src/data/clubsPrograms/providence-day.ts src/data/metricValues.ts` shows only the "77 from the official list" phrasing); `check:consistency -- --report` has no stray 77.
 - [ ] The enrolled block: counts sum to 176; `npm run audit:mobile` (branch scope) shows no overflow at 320/360/390 with Where Graduates Go open.
 - [ ] Dev server: Providence Day page in English with every edited card opened by deep link; Compare rows `counselor-ratio`, `pct-aid`, the AP row, `travel-credential`, `travel-trips` with Providence Day selected.
@@ -760,3 +760,19 @@ declined. Severities: 1 must-fix, 2 should-fix, 5 minor.
 - #8 (R8) minor — plan Phase 2 still named `check:chrome`: **fixed**.
 
 **Fixed, not re-reviewed:** all eight pass-2 fixes (commit `94daa8a8`). **Open:** none.
+
+**Pass 3** (requested by the developer, beyond the two-pass cap; fix diff `f439a271..70ce70d0`):
+4 found, 4 confirmed, 0 rejected, 4 fixed, 0 declined, all minor. The eight pass-2 fixes and
+the two doc-only commits were found sound.
+
+- #1 (R1) minor — the plan's Phase 1 step and checkbox still named `check:chrome` for the new
+  key: **fixed**.
+- #2 (R2) minor — the URL-map record's earlier relay line was unqualified: **fixed** (marked as
+  the morning's trailing-slash probe, pointing to the later note).
+- #3 (R3) minor — the IDEAS record's link entry omitted the Health & esports row and the post
+  dates: **fixed** (HOSA post November 9, 2023; DECA post March 5, 2026, read from each post).
+- #4 (R4) minor — Davidson Day's pipeline note said an athlete "played his freshman season" at
+  his college, reading as a move note: **dropped** (user's call); his roster row already shows
+  the college.
+
+**Fixed, not re-reviewed:** the four pass-3 fixes. **Open:** none.

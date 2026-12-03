@@ -653,11 +653,12 @@ Compiled June 24, 2026. Sources cited inline and listed at end of each document.
  below were opened in a browser on 2026-12-03 at the rebuilt site's post prefix and returned
  the named post: the DECA row links
  <https://www.providenceday.org/pd-communications/news-media/post/~board/news-media/post/providence-day-deca-club-shines-at-state-competition-and-heads-to-nationals>
- ("Providence Day DECA Club Shines at State Competition and Heads to Nationals"), and the
- Health & esports row links
+ ("Providence Day DECA Club Shines at State Competition and Heads to Nationals", posted March
+ 5, 2026), and the Health & esports row links
  <https://www.providenceday.org/pd-communications/news-media/post/~board/news-media/post/pds-hosa-club-holds-inaugural-medical-panel-for-aspiring-healthcare-professionals>
- ("PD's HOSA Club Holds Inaugural Medical Panel for Aspiring Healthcare Professionals"). The
- STEM, Business and DECA rows and the Club Catalog also link the Upper School IDEAS page above,
+ ("PD's HOSA Club Holds Inaugural Medical Panel for Aspiring Healthcare Professionals", posted
+ November 9, 2023; dates read from each post's `time[datetime]`). The STEM, Business, DECA and
+ Health & esports rows and the Club Catalog also link the Upper School IDEAS page above,
  and the catalog links `/academics/lower-school` and `/academics/middle-school`. The official
  2025–26 Upper School Club List has no recorded URL, so it stays a text citation.
 

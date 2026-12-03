@@ -43,8 +43,10 @@
 
 ## The relay and the Cloudflare challenge (affects more than this school)
 
-- The relay (`news.charlotteschoolinsights.com`) returns `{"error":"Upstream returned 403"}`
-  for the new board URL. A direct `curl` of any www.providenceday.org page returns 403 with
+- The relay (`news.charlotteschoolinsights.com`) returned `{"error":"Upstream returned 403"}`
+  for the new board URL in the morning probe (trailing-slash form). Later the same day the
+  exact URL the app requests answered `200` from the relay's cache: the challenge blocks only
+  some fetches. See the re-verification note at the end of this record. A direct `curl` of any www.providenceday.org page returns 403 with
   `cf-mitigated: challenge` and `server: cloudflare`.
 - **The same challenge now answers cannonschool.org, charlottelatin.org,
   charlottechristian.com, davidsonday.org and covenantday.org** (all 403 to curl and to the
