@@ -79,4 +79,6 @@ history in the Charlotte area".
 ## Method
 
 - Tile values were read from the rendered page; the fetched HTML carries only the labels.
-- The sixth tile (Blumey Award nominations) was not captured.
+- The sixth tile, read from the rendered page during `/implement` (2026-12-03): 28 nominations
+  for high school theatre Blumey Awards. The Past Performances page's own headline counts 26
+  Blumey awards; a nomination count and an award count are different things.

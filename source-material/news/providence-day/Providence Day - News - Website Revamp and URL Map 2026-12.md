@@ -101,8 +101,8 @@ are now `/hs-teams/<sport>/`, `/hs-winter-teams/…`, `/hs-spring-teams/…`.
 
 - `/admissions`: 8:1 student faculty ratio · $21M in merit scholarships offered to the Class
   of '26 · 30+ students awarded the Seal of Biliteracy yearly · 73 family countries of
-  origin · 31 scholar-athlete collegiate signees '25-'26 · (a sixth tile: nominations for
-  the high school theatre Blumey Awards — value not captured)
+  origin · 31 scholar-athlete collegiate signees '25-'26 · 28 nominations for high school theatre Blumey
+  Awards (read from the rendered page during `/implement`, 2026-12-03)
 - `/academics`: 33 National Merit Semifinalists and Commended in 2026 · 8:1 · 276 AP
   Scholars in 2026 · 375 Global Studies Diplomas awarded · 30+ AP courses offered
 - `/academics/lower-school`: 109 Lower School faculty · 800 students TK-5 · 8:1 · 16-22
