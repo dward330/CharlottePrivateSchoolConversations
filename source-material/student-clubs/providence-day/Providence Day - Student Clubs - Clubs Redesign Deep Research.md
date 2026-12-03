@@ -235,3 +235,15 @@ Fetched 2026-11-20.
   then names under Gold (24 names), Silver (5 names) and Bronze (9 names) = **38 students**. The
   article states no total; "48" appears nowhere in it. The "48 students" in Program 2 above is a
   mis-sum of 24 + 5 + 9.
+
+### Re-verification 2026-12-03 (plan pdrevamp)
+
+Providence Day rebuilt its website in late 2026. Every URL below was probed in a browser on 2026-12-03; the full map is in `source-material/news/providence-day/Providence Day - News - Website Revamp and URL Map 2026-12.md`. The dated rows above keep their original URLs; these are where they point now:
+
+- `https://www.providenceday.org/about/freedom-school` → <https://www.providenceday.org/community-impact/freedom-school-clone>
+- `https://www.providenceday.org/about/pd-communications/news-media/post/~board/news-media/post/eleven-upper-school-students-inducted-into-tri-m-music-honor-society` → <https://www.providenceday.org/pd-communications/news-media/post/~board/news-media/post/eleven-upper-school-students-inducted-into-tri-m-music-honor-society>
+- `https://www.providenceday.org/about/pd-communications/news-media/post/~board/news-media/post/pd-celebrates-34-new-members-of-the-cum-laude-society` → <https://www.providenceday.org/pd-communications/news-media/post/~board/news-media/post/pd-celebrates-34-new-members-of-the-cum-laude-society>
+- `https://www.providenceday.org/about/pd-communications/news-media/post/~board/news-media/post/students-earn-national-honor-while-serving-their-community` → <https://www.providenceday.org/pd-communications/news-media/post/~board/news-media/post/students-earn-national-honor-while-serving-their-community>
+- `https://www.providenceday.org/about/pd-communications/news-media/post/~board/news-media/post/upper-school-gsa-supports-time-out-youth` → <https://www.providenceday.org/pd-communications/news-media/post/~board/news-media/post/upper-school-gsa-supports-time-out-youth>
+- `https://www.providenceday.org/admissions/why-providence-day` → gone; its replacement, /admissions/whats-special-about-providence-day-school, carries none of its figures. Last capture: https://web.archive.org/web/20250517165337/https://www.providenceday.org/admissions/why-providence-day
+- `https://www.providenceday.org/the-pd-difference/equity-inclusion-and-belonging` → <https://www.providenceday.org/community-impact/equity-inclusion-and-belonging>

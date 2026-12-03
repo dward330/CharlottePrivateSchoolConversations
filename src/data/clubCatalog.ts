@@ -69,6 +69,9 @@ export type ClubCatalog = {
   divisions?: CatalogDivision[]
   /** Source line shown in the footer SOURCES row. */
   source: string
+  /** The school pages behind `source`, rendered as links beneath it (plan
+   *  pdrevamp). Optional: a school with no page to link keeps its text line only. */
+  sourceLinks?: { label: string; url: string }[]
   /** Optional noun for the counter, default "clubs" (e.g. "confirmed clubs"). */
   countNoun?: string
 }
@@ -136,12 +139,14 @@ const CHARLOTTE_LATIN: ClubCatalog = {
 // (official Upper School Club List '25–26). 77 in-scope US clubs across six of the
 // school's OWN category groupings; only 5 arts clubs excluded. Per-club focus is
 // the dossier's generic descriptor derived from each club's name (the school does
-// not publish per-club descriptions). Counts: interest·39, comp·16, aff·9, rec·6,
-// gov·4, media·3.
+// not publish per-club descriptions). Plus two clubs the live Upper School IDEAS
+// page names that the list does not (LEGO League, Females in Finance; read
+// 2026-12-03, user decision): 79 in scope. Counts: interest·40, comp·17, aff·9,
+// rec·6, gov·4, media·3.
 const PROVIDENCE_DAY: ClubCatalog = {
   verdict:
-    '77 Upper School clubs in scope from the official 25–26 list — the deepest slate in the set; the younger divisions run differently.',
-  verdictHint: 'Filter by interest; only 5 arts clubs are excluded for a clean count.',
+    '79 Upper School clubs in scope, the deepest slate in the set; the younger divisions run differently.',
+  verdictHint: '77 come from the official 25–26 list and two from the Upper School IDEAS page. Filter by interest; only 5 arts clubs are excluded for a clean count.',
   categories: [
     { key: 'interest', short: 'Activity & interest', full: 'Activity & interest' },
     { key: 'comp', short: 'Competitive', full: 'Team-oriented / competitive' },
@@ -151,7 +156,7 @@ const PROVIDENCE_DAY: ClubCatalog = {
     { key: 'media', short: 'Publications', full: 'Publications / media' },
   ],
   clubs: [
-    // Activity & interest (40)
+    // Activity & interest (41 rows: 40 interest + FBLA, which is competitive)
     { name: 'AI / Machine Learning Club', cat: 'interest', note: 'Artificial intelligence and machine-learning exploration' },
     { name: 'Aviation Club', cat: 'interest', note: 'Aviation and flight' },
     { name: 'Book Club', cat: 'interest', note: 'Shared reading and discussion' },
@@ -192,7 +197,9 @@ const PROVIDENCE_DAY: ClubCatalog = {
     { name: 'Students for Students', cat: 'interest', note: 'Peer support and student advocacy' },
     { name: 'Wing Haven', cat: 'interest', note: 'Environmental / garden-stewardship service' },
     { name: 'Women in STEM', cat: 'interest', note: 'Supporting women in science and engineering' },
-    // Team-oriented / competitive (15)
+    // Named on the Upper School IDEAS page (advisor: the IDEAS finance teacher), Dec 2026
+    { name: 'Females in Finance', cat: 'interest', note: 'Finance club for girls, advised by the IDEAS finance teacher' },
+    // Team-oriented / competitive (16 rows, + FBLA above = 17)
     { name: 'Build Your Own Boat', cat: 'comp', note: 'Design-and-build engineering challenge' },
     { name: 'DECA', cat: 'comp', note: 'Marketing, finance, and entrepreneurship competition' },
     { name: 'Drone Club', cat: 'comp', note: 'Drones and unmanned-flight projects' },
@@ -208,6 +215,8 @@ const PROVIDENCE_DAY: ClubCatalog = {
     { name: 'Robotics Team', cat: 'comp', note: 'Competitive robotics design and build' },
     { name: 'Speech & Debate', cat: 'comp', note: 'Interscholastic speech and debate' },
     { name: 'Technology Student Association (TSA)', cat: 'comp', note: 'Technology and engineering competition' },
+    // Named on the Upper School IDEAS page, Dec 2026
+    { name: 'LEGO League', cat: 'comp', note: 'Robotics-league team run through IDEAS' },
     // Affinity / alliance (9)
     { name: 'AMEMSA Affinity Club', cat: 'aff', note: 'Arab, Middle Eastern, Muslim & South Asian community' },
     { name: 'AAPI Affinity Club', cat: 'aff', note: 'Asian American and Pacific Islander community' },
@@ -238,17 +247,24 @@ const PROVIDENCE_DAY: ClubCatalog = {
   divisions: [
     {
       label: 'Middle School',
-      text: 'Continues Model U.N., Science Olympiad, robotics, STEM clubs, and Student Council alongside the IDEAS@PD program — no separate enumerated roster published (arts and Street Soccer out of scope)',
+      text: 'The school counts 25 Middle School clubs and affinity groups in 2026–27. It names Model U.N., Science Olympiad, STEM clubs and Student Council, but posts no full list (arts and Street Soccer out of scope)',
       tag: 'School-reported',
     },
     {
       label: 'Lower School (TK–5)',
-      text: 'Club life runs through Extended Day and enrichment (Auerbach Hall) rather than a named student-club roster — structural, not a gap',
-      tag: 'Structural',
+      text: 'Four named clubs: Kaleidoscope (grades 3–5), Affinity Groups (grades 3–5), Science Olympiad (grades 4–5) and Battle of the Books (grade 5), plus Extended Day enrichment classes',
+      tag: 'School-reported',
     },
   ],
   source:
-    "providenceday.org — Upper School Club List '25–26 · 82 organizations − 5 arts = 77 in scope (39 interest + 16 competitive + 9 affinity + 6 recreational + 4 election-based + 3 media)",
+    "providenceday.org — Upper School Club List '25–26 · 82 organizations − 5 arts = 77 · + 2 from the Upper School IDEAS page (Dec 2026) = 79 in scope (40 interest + 17 competitive + 9 affinity + 6 recreational + 4 election-based + 3 media)",
+  // The official club list has no recorded URL (it came in as PDFs), so it stays
+  // text; the live pages behind the rest of the card are linked.
+  sourceLinks: [
+    { label: 'providenceday.org — Upper School IDEAS (LEGO League, Females in Finance)', url: 'https://www.providenceday.org/the-pd-difference/innovation-technology/upper-school-ideas' },
+    { label: 'providenceday.org — Lower School (clubs)', url: 'https://www.providenceday.org/academics/lower-school' },
+    { label: 'providenceday.org — Middle School (clubs and affinity groups)', url: 'https://www.providenceday.org/academics/middle-school' },
+  ],
 }
 
 // ── Charlotte Country Day ── the published count is ~45–50 Upper School clubs.

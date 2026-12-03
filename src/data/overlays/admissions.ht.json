@@ -144,8 +144,6 @@
       "of": "fb579f08",
       "at": [
         "providence-day:guide.stats[2].value",
-        "providence-day:guide.bands[1].deadlines[3].value",
-        "providence-day:guide.bands[2].deadlines[3].value",
         "charlotte-latin:guide.stats[2].value"
       ]
     },
@@ -237,7 +235,6 @@
         "providence-day:guide.bands[0].checklistRows[3].due",
         "providence-day:guide.bands[0].checklistRows[4].due",
         "providence-day:guide.bands[0].checklistRows[5].due",
-        "providence-day:guide.bands[0].checklistRows[6].due",
         "providence-day:guide.comparison.rows[1].cells.tkk",
         "charlotte-christian:guide.bands[0].deadlines[1].value",
         "charlotte-christian:guide.bands[0].checklistRows[5].due",
@@ -500,8 +497,8 @@
       ]
     },
     {
-      "t": "Aplike bonè — yo pa ka fikse Egzamen Preparasyon an toutotan aplikasyon an poko rive, epi moun ki aplike pi bonè jwenn premye plas yo. Montan frè a pa pibliye; konfime l ak admisyon.",
-      "of": "603be8d3",
+      "t": "Aplike bonè. Aplikasyon an dwe rive 2 janvye, epi Vizit nan Salklas yo vin apre sa, 23 janvye ak 30 janvye. Montan frè a pa pibliye; konfime l ak admisyon.",
+      "of": "34dcf12c",
       "at": [
         "providence-day:guide.bands[0].steps[1].detail"
       ]
@@ -521,7 +518,6 @@
         "providence-day:guide.bands[0].steps[2].tag",
         "providence-day:guide.bands[0].steps[3].tag",
         "providence-day:guide.bands[0].steps[4].tag",
-        "providence-day:guide.bands[0].steps[5].tag",
         "charlotte-christian:guide.bands[0].steps[5].tag",
         "charlotte-country-day:guide.bands[0].steps[5].tag",
         "charlotte-country-day:guide.bands[0].steps[6].tag",
@@ -563,8 +559,8 @@
       ]
     },
     {
-      "t": "\"Aplikasyon an DWE depoze anvan yo fikse Egzamen Preparasyon an\" — se detay lòd sa a ki fè etap 2 a ijan.",
-      "of": "d2bdd824",
+      "t": "Youn nan twa evalyasyon TK/K yo, ki tout dwe fèt anvan 1ye fevriye. Mande admisyon kijan pou fikse l.",
+      "of": "f5e0a4d2",
       "at": [
         "providence-day:guide.bands[0].steps[4].detail"
       ]
@@ -577,8 +573,15 @@
       ]
     },
     {
-      "t": "Yon vizit obligatwa — lekòl la obsève preparasyon an nan yon vrè salklas.",
-      "of": "b055b157",
+      "t": "23 janvye oswa 30 janvye",
+      "of": "4e74977a",
+      "at": [
+        "providence-day:guide.bands[0].steps[5].tag"
+      ]
+    },
+    {
+      "t": "Yon vizit obligatwa, ki fèt pandan de maten Vizit nan Salklas ki nan kalandriye a: 23 janvye ak 30 janvye 2027, 8:00 a.m.–12:00 p.m. Lekòl la obsève preparasyon an nan yon vrè salklas.",
+      "of": "0c8e7c7a",
       "at": [
         "providence-day:guide.bands[0].steps[5].detail"
       ]
@@ -620,8 +623,8 @@
       ]
     },
     {
-      "t": "Nivo ki pi piti a mache sou yon **kalandriye pi bonè** pase tout lòt yo. Olye pou tès estandadize, li itilize yon **modèl preparasyon** ki gen twa pati: WPPSI-IV la, yon Egzamen Preparasyon ak yon Vizit nan Salklas. Twa pati vle di twa randevou pou fikse. Se yon lòt rezon ankò pou aplike bonè.",
-      "of": "0ab043b6",
+      "t": "Nivo ki pi piti a mache sou yon **kalandriye pi bonè** pase tout lòt yo. Olye pou tès estandadize, li itilize yon **modèl preparasyon** ki gen twa pati: WPPSI-IV la, yon Egzamen Preparasyon ak yon Vizit nan Salklas. Twa pati vle di twa randevou pou fikse, tout anvan 1ye fevriye. Se yon lòt rezon ankò pou aplike bonè.",
+      "of": "3d34e7e4",
       "at": [
         "providence-day:guide.bands[0].watchOuts[0].text"
       ]
@@ -648,8 +651,8 @@
       ]
     },
     {
-      "t": "Yo pa ka fikse Egzamen Preparasyon an toutotan aplikasyon an poko depoze — moun ki aplike pi bonè jwenn premye plas evalyasyon yo, epi revizyon an vin kontinyèl apre premye tou a.",
-      "of": "b2c8a460",
+      "t": "Aplike anvan 2 janvye pou w fè pati premye tou a. Twa evalyasyon yo dwe fèt anvan 1ye fevriye, epi revizyon an vin kontinyèl apre premye tou a.",
+      "of": "b990f9f5",
       "at": [
         "providence-day:guide.bands[0].checklistCallout.text"
       ]
@@ -735,8 +738,8 @@
       ]
     },
     {
-      "t": "Yo pa ka fikse l toutotan aplikasyon an poko depoze.",
-      "of": "0b8487f0",
+      "t": "Youn nan twa evalyasyon TK/K yo. Mande admisyon kijan pou fikse l.",
+      "of": "6f3ad30e",
       "at": [
         "providence-day:guide.bands[0].checklistRows[5].detail"
       ]
@@ -749,10 +752,17 @@
       ]
     },
     {
-      "t": "Yon vizit obligatwa — yo obsève preparasyon an nan yon vrè salklas.",
-      "of": "5412ebc5",
+      "t": "Fèt pandan de maten Vizit nan Salklas ki nan kalandriye a: 23 janvye ak 30 janvye 2027, 8:00 a.m.–12:00 p.m.",
+      "of": "f2eb186e",
       "at": [
         "providence-day:guide.bands[0].checklistRows[6].detail"
+      ]
+    },
+    {
+      "t": "30 janvye 2027",
+      "of": "5158dee0",
+      "at": [
+        "providence-day:guide.bands[0].checklistRows[6].due"
       ]
     },
     {
@@ -787,7 +797,9 @@
       "t": "Li dwe rive midi; yo dedwi depo a sou frè eskolè a.",
       "of": "6ee1014f",
       "at": [
-        "providence-day:guide.bands[0].checklistRows[8].detail"
+        "providence-day:guide.bands[0].checklistRows[8].detail",
+        "providence-day:guide.bands[1].checklistRows[6].detail",
+        "providence-day:guide.bands[2].checklistRows[6].detail"
       ]
     },
     {
@@ -812,10 +824,8 @@
       "of": "deb16d0c",
       "at": [
         "providence-day:guide.bands[1].deadlines[2].value",
-        "providence-day:guide.bands[1].steps[4].tag",
         "providence-day:guide.bands[1].checklistRows[5].due",
         "providence-day:guide.bands[2].deadlines[2].value",
-        "providence-day:guide.bands[2].steps[4].tag",
         "providence-day:guide.bands[2].checklistRows[5].due",
         "charlotte-latin:guide.bands[1].deadlines[2].value",
         "charlotte-latin:guide.bands[1].checklistRows[6].due",
@@ -853,8 +863,35 @@
       ]
     },
     {
-      "t": "depo ansanm ak kontra a, yo dedwi l sou frè eskolè a",
-      "of": "d6889cfb",
+      "t": "16 avril 2027",
+      "of": "91a9b508",
+      "at": [
+        "providence-day:guide.bands[1].deadlines[3].value",
+        "providence-day:guide.bands[1].checklistRows[6].due",
+        "providence-day:guide.bands[2].deadlines[3].value",
+        "providence-day:guide.bands[2].checklistRows[6].due",
+        "charlotte-christian:guide.bands[1].deadlines[3].value",
+        "charlotte-christian:guide.bands[1].checklistRows[8].due",
+        "charlotte-christian:guide.bands[2].deadlines[3].value",
+        "charlotte-christian:guide.bands[2].checklistRows[8].due",
+        "charlotte-christian:guide.bands[3].deadlines[3].value",
+        "charlotte-christian:guide.bands[3].checklistRows[11].due",
+        "charlotte-country-day:guide.bands[1].deadlines[3].value",
+        "charlotte-country-day:guide.bands[1].checklistRows[8].due",
+        "charlotte-country-day:guide.bands[2].deadlines[3].value",
+        "charlotte-country-day:guide.bands[2].checklistRows[9].due",
+        "covenant-day:guide.bands[1].deadlines[3].value",
+        "covenant-day:guide.bands[1].checklistRows[9].due",
+        "covenant-day:guide.bands[2].deadlines[3].value",
+        "covenant-day:guide.bands[2].checklistRows[10].due",
+        "charlotte-prep:guide.bands[1].deadlines[3].value",
+        "charlotte-prep:guide.bands[1].checklistRows[6].due",
+        "charlotte-prep:guide.comparison.rows[3].cells.g18"
+      ]
+    },
+    {
+      "t": "kontra + depo $2,500 dwe rive midi",
+      "of": "69a267cf",
       "at": [
         "providence-day:guide.bands[1].deadlines[3].label",
         "providence-day:guide.bands[2].deadlines[3].label"
@@ -968,8 +1005,23 @@
       ]
     },
     {
-      "t": "Rezilta premye tou yo soti a 4:00 p.m. nan dat 9 avril 2027. Apre sa, kontra siyen an ak depo $2,500 la asire plas la.",
-      "of": "6c1511dc",
+      "t": "9 avril → 16 avril",
+      "of": "f6651621",
+      "at": [
+        "providence-day:guide.bands[1].steps[4].tag",
+        "providence-day:guide.bands[2].steps[4].tag",
+        "charlotte-christian:guide.bands[1].steps[7].tag",
+        "charlotte-christian:guide.bands[2].steps[6].tag",
+        "charlotte-christian:guide.bands[3].steps[7].tag",
+        "charlotte-country-day:guide.bands[1].steps[7].tag",
+        "charlotte-country-day:guide.bands[2].steps[7].tag",
+        "covenant-day:guide.bands[1].steps[5].tag",
+        "covenant-day:guide.bands[2].steps[5].tag"
+      ]
+    },
+    {
+      "t": "Rezilta premye tou yo soti a 4:00 p.m. nan dat 9 avril 2027. Kontra siyen an ak depo $2,500 la dwe rive a midi nan dat 16 avril, epi yo asire plas la.",
+      "of": "fd7e477d",
       "at": [
         "providence-day:guide.bands[1].steps[4].detail",
         "providence-day:guide.bands[2].steps[4].detail"
@@ -1058,22 +1110,6 @@
       "at": [
         "providence-day:guide.bands[1].checklistRows[5].detail",
         "providence-day:guide.bands[2].checklistRows[5].detail"
-      ]
-    },
-    {
-      "t": "Yo dedwi depo a sou frè eskolè a.",
-      "of": "08ea3269",
-      "at": [
-        "providence-day:guide.bands[1].checklistRows[6].detail",
-        "providence-day:guide.bands[2].checklistRows[6].detail"
-      ]
-    },
-    {
-      "t": "Apre 9 avril 2027",
-      "of": "7e5c7b9e",
-      "at": [
-        "providence-day:guide.bands[1].checklistRows[6].due",
-        "providence-day:guide.bands[2].checklistRows[6].due"
       ]
     },
     {
@@ -1231,8 +1267,8 @@
       ]
     },
     {
-      "t": "Fanmi ki nouvo nan lekòl la voye aplikasyon Clarity la ($65) anvan **22 janvye**. Fè tou de pwosesis yo alè, epi desizyon èd la ap vini avèk Kontra Enskripsyon an. Mande èd pa janm gen efè sou admisyon. Se komite separe ki pran chak desizyon.",
-      "of": "ec98f692",
+      "t": "Fanmi ki nouvo nan lekòl la voye aplikasyon Clarity la ($65) anvan dat limit èd finansye lekòl la. Nouvo paj frè eskolè a pa bay dat la ankò, kidonk konfime l ak biwo biznis la (704-887-7023). Fè tou de pwosesis yo alè, epi desizyon èd la ap vini avèk Kontra Enskripsyon an. Mande èd pa janm gen efè sou admisyon. Se komite separe ki pran chak desizyon.",
+      "of": "126d33bd",
       "at": [
         "providence-day:guide.aid.text"
       ]
@@ -1365,13 +1401,11 @@
       ]
     },
     {
-      "t": "9 avril 2027, 4:00 p.m.",
-      "of": "b70c1bbf",
+      "t": "9 avril 2027, 4:00 p.m. → kontra 16 avril, midi",
+      "of": "b0957e18",
       "at": [
         "providence-day:guide.comparison.rows[4].cells.g15",
-        "providence-day:guide.comparison.rows[4].cells.g612",
-        "covenant-day:guide.comparison.rows[7].cells.g15",
-        "covenant-day:guide.comparison.rows[7].cells.g611"
+        "providence-day:guide.comparison.rows[4].cells.g612"
       ]
     },
     {
@@ -1508,8 +1542,8 @@
       ]
     },
     {
-      "t": "Ranpli aplikasyon èd finansye Clarity la (frè $65) anvan 22 janvye — ni paran ki gen gad la ni sa ki pa genyen l lan dwe voye dokiman.",
-      "of": "559c8bc8",
+      "t": "Ranpli aplikasyon èd finansye Clarity la (frè $65) anvan dat limit èd lekòl la. Paj frè eskolè a pa bay dat la ankò, kidonk konfime l ak biwo biznis la (704-887-7023). Ni paran ki gen gad la ni sa ki pa genyen l lan dwe voye dokiman.",
+      "of": "7151d60a",
       "at": [
         "providence-day:guide.checklist.aidPanel.items[0]"
       ]
@@ -1556,8 +1590,8 @@
       ]
     },
     {
-      "t": "Dat yo se pou sik antre 2027–28 la, jan yo pibliye l sou kalandriye admisyon an ak sou paj pwosesis admisyon providenceday.org yo (verifye sou sit la an dirèk nan septanm 2026). Dat sik yo chanje chak ane, kidonk verifye kalandriye an dirèk la anvan w aji. Bagay ki make «konfime» pa pibliye sou sit entènèt la. Konpile pa Charlotte School Compare; li pa afilye ak Providence Day School.",
-      "of": "311fd4dc",
+      "t": "Dat yo se pou sik antre 2027–28 la, jan yo pibliye l sou kalandriye admisyon an ak sou paj pwosesis admisyon providenceday.org yo (verifye sou sit la an dirèk nan desanm 2026). Dat sik yo chanje chak ane, kidonk verifye kalandriye an dirèk la anvan w aji. Bagay ki make «konfime» pa pibliye sou sit entènèt la. Konpile pa Charlotte School Compare; li pa afilye ak Providence Day School.",
+      "of": "7d4408c0",
       "at": [
         "providence-day:guide.checklist.disclaimer"
       ]
@@ -3264,29 +3298,6 @@
       ]
     },
     {
-      "t": "16 avril 2027",
-      "of": "91a9b508",
-      "at": [
-        "charlotte-christian:guide.bands[1].deadlines[3].value",
-        "charlotte-christian:guide.bands[1].checklistRows[8].due",
-        "charlotte-christian:guide.bands[2].deadlines[3].value",
-        "charlotte-christian:guide.bands[2].checklistRows[8].due",
-        "charlotte-christian:guide.bands[3].deadlines[3].value",
-        "charlotte-christian:guide.bands[3].checklistRows[11].due",
-        "charlotte-country-day:guide.bands[1].deadlines[3].value",
-        "charlotte-country-day:guide.bands[1].checklistRows[8].due",
-        "charlotte-country-day:guide.bands[2].deadlines[3].value",
-        "charlotte-country-day:guide.bands[2].checklistRows[9].due",
-        "covenant-day:guide.bands[1].deadlines[3].value",
-        "covenant-day:guide.bands[1].checklistRows[9].due",
-        "covenant-day:guide.bands[2].deadlines[3].value",
-        "covenant-day:guide.bands[2].checklistRows[10].due",
-        "charlotte-prep:guide.bands[1].deadlines[3].value",
-        "charlotte-prep:guide.bands[1].checklistRows[6].due",
-        "charlotte-prep:guide.comparison.rows[3].cells.g18"
-      ]
-    },
-    {
       "t": "Seyans JK–K lekòl la **8 oktòb 2026 a 8:30 a.m.** ak **22 oktòb 2026 a 9:30 a.m.** kouvri klas 1 tou nan kalandriye ki pibliye a. Yo pa nonmen okenn aktivite separe pou klas 1. Si okenn nan de dat yo pa bon pou ou, kontakte admisyon pou òganize yon vizit.",
       "of": "dbceed73",
       "at": [
@@ -3327,19 +3338,6 @@
       "of": "237dfc8f",
       "at": [
         "charlotte-christian:guide.bands[1].steps[6].detail"
-      ]
-    },
-    {
-      "t": "9 avril → 16 avril",
-      "of": "f6651621",
-      "at": [
-        "charlotte-christian:guide.bands[1].steps[7].tag",
-        "charlotte-christian:guide.bands[2].steps[6].tag",
-        "charlotte-christian:guide.bands[3].steps[7].tag",
-        "charlotte-country-day:guide.bands[1].steps[7].tag",
-        "charlotte-country-day:guide.bands[2].steps[7].tag",
-        "covenant-day:guide.bands[1].steps[5].tag",
-        "covenant-day:guide.bands[2].steps[5].tag"
       ]
     },
     {
@@ -5793,6 +5791,14 @@
       "of": "2ec42b52",
       "at": [
         "covenant-day:guide.comparison.rows[7].cells.jkk"
+      ]
+    },
+    {
+      "t": "9 avril 2027, 4:00 p.m.",
+      "of": "b70c1bbf",
+      "at": [
+        "covenant-day:guide.comparison.rows[7].cells.g15",
+        "covenant-day:guide.comparison.rows[7].cells.g611"
       ]
     },
     {

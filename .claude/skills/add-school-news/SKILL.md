@@ -343,8 +343,12 @@ Captured 2026-08-27; all 10 articles server-rendered, HTTP 200, ~62KB.
 | Summary | — | **absent** — needs per-article fetch |
 | Preview | first body `<p>` >60 chars, **captions skipped** | **not** `og:description` — **Traps 2 & 3** |
 
-**URL — user-confirmed 2026-08-27:**
-`https://www.providenceday.org/about/pd-communications/news-media`
+**URL — user-confirmed 2026-08-27; moved by the school's site rebuild, re-verified
+2026-12-03:** `https://www.providenceday.org/pd-communications/news-media`
+(was `/about/pd-communications/news-media`, now a 404 with no redirect).
+
+A school's rebuild can move its board without changing its markup. When a working section
+goes to its error state, check the board URL in a browser before touching the parser.
 
 The user stated this is the **only** site needed for Providence Day, so it serves as both
 `boardUrl` and `indexUrl` (the "All news & media" link points back to the same board). An

@@ -423,11 +423,18 @@ const PROFILE_2526 =
   'https://resources.finalsite.net/images/v1755198560/provday/iffyptfgk7pd10q99enw/2025-26AcademicProfile.pdf'
 const PROFILE_2627 =
   'https://resources.finalsite.net/images/v1787160331/provday/uoyzvocbz4fm51bh8lqd/Collegeguidancecollegeprofile26-27updated.pdf'
-const GUIDANCE = 'https://www.providenceday.org/upper-school/college-guidance'
-const ACCEPTANCES = 'https://www.providenceday.org/fs/pages/2728'
-const REPS = 'https://www.providenceday.org/fs/pages/2727'
+const GUIDANCE = 'https://www.providenceday.org/the-pd-difference/college-guidance'
+const ACCEPTANCES = 'https://www.providenceday.org/the-pd-difference/college-guidance/college-acceptances'
+const REPS = 'https://www.providenceday.org/the-pd-difference/college-guidance/college-admission-representatives'
+// "Click here to view the 2026 College Destinations" on the College Acceptances page.
+const DECISIONS_2026 =
+  'https://www.providenceday.org/fs/resource-manager/view/f6aa72bf-363c-4f23-a957-8436971ce2f0'
+// The rebuilt guidance page no longer lists the office's six workstreams; the
+// last capture of the old page does.
+const GUIDANCE_WAYBACK =
+  'https://web.archive.org/web/20260609115820/https://www.providenceday.org/upper-school/college-guidance'
 const ROAD_AHEAD =
-  'https://www.providenceday.org/about/pd-communications/news-media/post/~board/news-media/post/the-road-ahead-whats-next-for-the-class-of-2026'
+  'https://www.providenceday.org/pd-communications/news-media/post/~board/news-media/post/the-road-ahead-whats-next-for-the-class-of-2026'
 
 export const providenceDay: CollegeSupportProgram = {
   /* The area's SECOND card, after Where Graduates Go. Unlike every other card here, these figures are
@@ -609,7 +616,7 @@ export const providenceDay: CollegeSupportProgram = {
     flags: [
       {
         kind: 'verify',
-        text: 'Quote the school’s 93% / 76%; never recompute them from the AP table. The 2026–27 profile prints Computer Science Principles as 116 exams, but that row’s score cells sum to 126, so summing every cell gives 1,292 rather than the headline 1,282. The school’s percentages match the 1,282 denominator.',
+        text: 'Quote the school’s 93% / 76%; never recompute them from the AP table. The rebuilt Upper School page (read 2026-12-03) shows different tiles: 753 students, 31 AP courses, and 91% of students taking AP exams earning a 3, 4 or 5. The card keeps the profile’s 754, 30 and 94%. The 2026–27 profile prints Computer Science Principles as 116 exams, but that row’s score cells sum to 126, so summing every cell gives 1,292 rather than the headline 1,282. The school’s percentages match the 1,282 denominator.',
       },
       {
         kind: 'gap',
@@ -629,11 +636,11 @@ export const providenceDay: CollegeSupportProgram = {
 
   counseling: {
     headline:
-      'Five credentialed counselors each take one fifth of every Upper School class — about 36 seniors apiece — under a director who has run the office for 18+ years.',
+      'Five credentialed counselors each take one fifth of every Upper School class: about 35 students each, by the school’s own count. The director has run the office for 18+ years.',
     subhead:
-      'A four-year cadence from 9th-grade First Year Focus to a senior-fall Application Bootcamp, all six application workstreams named in the published remit, and ~150 college reps hosted a year.',
+      'A four-year cadence from 9th-grade First Year Focus to a senior-fall Application Bootcamp, six application workstreams the office has named, and ~150 college reps hosted a year.',
     stats: [
-      { value: '~36:1', label: 'seniors per counselor (one fifth of each class)' },
+      { value: '~35:1', label: 'students per counselor per graduating class — the school’s figure' },
       { value: '5', label: 'counselors — Director + 4 Associate Directors' },
       { value: '18+ yrs', label: 'director tenure — continuity at the top' },
       { value: 'SCOIR', label: 'platform linking student, parent, counselor and college' },
@@ -675,14 +682,14 @@ export const providenceDay: CollegeSupportProgram = {
       {
         grade: '9',
         intensity: 'Light touch',
-        items: ['**First Year Focus** program (January)', 'Counselor assigned early in Upper School', 'PSAT (October)'],
+        items: ['**First Year Focus** program (January)', 'Counselor assigned after January’s First Year Focus', 'PSAT (October)'],
         note: 'Focus: be a strong Upper School student first',
       },
       {
         grade: '10',
         intensity: 'Ramps up',
         items: ['**Sophomore College Field Trip** (fall)', '**Sophomore Case Studies** — a mock admissions committee', 'PrinciplesYou career assessment (spring)'],
-        note: 'PSAT; PreACT added from 2025. Optional 1:1s begin.',
+        note: 'PreACT in October (from 2025). Optional 1:1s begin.',
       },
       {
         grade: '11',
@@ -707,16 +714,16 @@ export const providenceDay: CollegeSupportProgram = {
       'Scholarship search',
     ],
     mechanicsNote:
-      'That is the school’s own published list, verbatim — six named workstreams. Family programming adds “Paying for College”, “Advice on College Scholarships and Aid”, a Gap Year Fair, and athletic-recruiting and arts-in-college sessions run in alternating years.',
+      'The school named these six workstreams on its guidance page until its 2026 site rebuild. Family programs add grade-level college coffees, “Paying for College” and “Advice on College Scholarships and Aid”. There is also a program on understanding PSAT scores, a Senior Application Workshop and a Gap Year Fair in winter. Athletic-recruiting and arts-in-college sessions run in alternating years.',
     reach: [
       '**~150** college reps hosted annually, especially in the fall travel season',
-      '**50+** campus visits made by the counseling team each year',
+      '**50+** campuses visited each year; the Director says the team has “almost 100 years of combined experience”',
       'SCOIR · the data-rich annual profile · CEEB **340687** · reps are met even when no students sign up',
     ],
     flags: [
       {
         kind: 'verify',
-        text: 'The ~36:1 senior ratio and ~151:1 all-grades ratio are computed from the profile’s enrollment figures (754 Upper School, 179 seniors ÷ 5), not published by the school. Counselor credentials and prior admissions roles are aggregator-sourced.',
+        text: 'The ~35:1 is the school’s own figure: “approximately 35 students per graduating class” per counselor (College Guidance page, read 2026-12-03). Our 179 seniors ÷ 5 computes to about 36, and the ~151:1 all-grades ratio is ours too (754 Upper School ÷ 5). Counselor credentials and prior admissions roles are aggregator-sourced.',
       },
       {
         kind: 'gap',
@@ -725,6 +732,7 @@ export const providenceDay: CollegeSupportProgram = {
     ],
     sources: [
       { label: 'providenceday.org — College Guidance programme page', url: GUIDANCE },
+      { label: 'College Guidance page (Wayback, Jun 2026 — the six workstreams)', url: GUIDANCE_WAYBACK },
       { label: 'College Admission Representatives (~150 visits, SCOIR scheduling)', url: REPS },
       { label: 'providenceday.org — 2026–27 profile (enrollment, CEEB code, contact block)', url: PROFILE_2627 },
       // Not a citation: a methodology note. Aggregated professional profiles are
@@ -738,11 +746,11 @@ export const providenceDay: CollegeSupportProgram = {
     headline:
       'All eight Ivies appear on the 2023–2026 acceptance list — and all eight are bolded as enrolling one or more graduates.',
     subhead:
-      'The Class of 2025 was accepted at a school-record 249 colleges across 39 states, DC and 6 countries. The profile says 100% of graduates attend four-year colleges, yet its 2023–2026 list bolds Central Piedmont Community College as enrolling. Here the 383-institution list is scored against current U.S. News tiers.',
+      'The Class of 2026 — 176 graduates — enrolled at 77 colleges in 24 states, and 70% of its Early Decision applicants were accepted. The profile says 100% of graduates attend four-year colleges, yet its 2023–2026 list bolds Central Piedmont Community College as enrolling. Here the 383-institution list is scored against current U.S. News tiers.',
     stats: [
       { value: '100%', label: 'of graduates attend four-year colleges or universities' },
       { value: '8 of 8', label: 'Ivy League — every one bolded as enrolling' },
-      { value: '249', label: 'colleges accepting the Class of 2025 — a PD record' },
+      { value: '218', label: 'colleges and universities offering acceptances to the Class of 2026' },
       { value: '$21M', label: 'scholarship offers to the Class of 2026 — 82% of seniors honored' },
     ],
     buckets: [
@@ -756,8 +764,125 @@ export const providenceDay: CollegeSupportProgram = {
     collegesTitle: 'Every acceptance, 2023–2026',
     colleges,
     collegesTotal: '383 institutions · bold = enrolling one or more graduates',
+    // Where the Class of 2026 enrolled — every college and count as printed on the
+    // school's College Decisions 2026 infographic (re-read from the image 2026-12-03,
+    // in the image's own order). 77 colleges; the counts sum to the 176 graduates.
+    enrolled: {
+      classLabel: 'Class of 2026',
+      headline: '176 graduates enrolled at 77 colleges and universities in 24 states',
+      groups: [
+        {
+          region: 'North Carolina',
+          items: [
+            { name: 'University of North Carolina (Chapel Hill)', count: 18 },
+            { name: 'North Carolina State University', count: 8 },
+            { name: 'University of North Carolina (Charlotte)', count: 5 },
+            { name: 'University of North Carolina (Wilmington)', count: 5 },
+            { name: 'Appalachian State University', count: 4 },
+            { name: 'Davidson College', count: 3 },
+            { name: 'Duke University', count: 3 },
+            { name: 'Wake Forest University', count: 3 },
+            { name: 'University of North Carolina (Greensboro)', count: 2 },
+            { name: 'Wingate University', count: 2 },
+            { name: 'Belmont Abbey College', count: 1 },
+            { name: 'Elon University', count: 1 },
+            { name: 'North Carolina A&T State University', count: 1 },
+            { name: 'Queens University of Charlotte', count: 1 },
+            { name: 'University of North Carolina (Asheville)', count: 1 },
+            { name: 'University of North Carolina School of the Arts', count: 1 },
+          ],
+        },
+        {
+          region: 'Southeast',
+          items: [
+            { name: 'Clemson University (SC)', count: 11 },
+            { name: 'College of Charleston (SC)', count: 5 },
+            { name: 'Auburn University (AL)', count: 4 },
+            { name: 'Emory University (GA)', count: 4 },
+            { name: 'Virginia Tech (VA)', count: 5 },
+            { name: 'Tulane University (LA)', count: 3 },
+            { name: 'University of Alabama (AL)', count: 3 },
+            { name: 'University of Kentucky (KY)', count: 3 },
+            { name: 'University of South Carolina (SC)', count: 3 },
+            { name: 'University of Tennessee (TN)', count: 3 },
+            { name: 'Spelman College (GA)', count: 2 },
+            { name: 'University of Georgia (GA)', count: 2 },
+            { name: 'Furman University (SC)', count: 1 },
+            { name: 'Hampden-Sydney College (VA)', count: 1 },
+            { name: 'Hampton University (VA)', count: 1 },
+            { name: 'Jacksonville University (FL)', count: 1 },
+            { name: 'Louisiana State University (LA)', count: 1 },
+            { name: 'Morehouse College (GA)', count: 1 },
+            { name: 'Presbyterian College (SC)', count: 1 },
+            { name: 'University of Florida (FL)', count: 1 },
+            { name: 'University of Lynchburg (VA)', count: 1 },
+            { name: 'University of Richmond (VA)', count: 1 },
+            { name: 'Vanderbilt University (TN)', count: 1 },
+            { name: 'Wofford College (SC)', count: 1 },
+          ],
+        },
+        {
+          region: 'Northeast / Mid-Atlantic',
+          items: [
+            { name: 'Bucknell University', count: 2 },
+            { name: 'Dartmouth College', count: 2 },
+            { name: 'George Washington University', count: 2 },
+            { name: 'Johns Hopkins University', count: 2 },
+            { name: 'New York University', count: 2 },
+            { name: 'Syracuse University', count: 2 },
+            { name: 'Boston College', count: 1 },
+            { name: 'Dickinson College', count: 1 },
+            { name: 'Hamilton College', count: 1 },
+            { name: 'Harvard University', count: 1 },
+            { name: 'Howard University', count: 1 },
+            { name: 'Lehigh University', count: 1 },
+            { name: 'Massachusetts Institute of Technology', count: 1 },
+            { name: 'Northeastern University', count: 1 },
+            { name: 'Pace University (New York City)', count: 1 },
+            { name: 'Princeton University', count: 1 },
+            { name: 'Smith College', count: 1 },
+            { name: 'Stevenson University', count: 1 },
+            { name: 'SUNY Buffalo', count: 1 },
+            { name: 'Tufts University', count: 1 },
+            { name: 'University of Maryland', count: 1 },
+          ],
+        },
+        {
+          region: 'Midwest',
+          items: [
+            { name: 'Miami University', count: 5 },
+            { name: 'University of Michigan', count: 4 },
+            { name: 'Denison University', count: 3 },
+            { name: 'The Ohio State University', count: 2 },
+            { name: 'University of Chicago', count: 2 },
+            { name: 'Kenyon College', count: 1 },
+            { name: 'Northwestern University', count: 1 },
+            { name: 'University of Wisconsin', count: 1 },
+          ],
+        },
+        {
+          region: 'Southwest / West',
+          items: [
+            { name: 'Texas Christian University', count: 3 },
+            { name: 'Southern Methodist University', count: 2 },
+            { name: 'Baylor University', count: 1 },
+            { name: 'University of Texas', count: 1 },
+            { name: 'Cal Poly', count: 1 },
+            { name: 'Colorado College', count: 1 },
+            { name: 'University of Utah', count: 1 },
+          ],
+        },
+        {
+          region: 'International',
+          items: [
+            { name: 'Queen Mary University of London', count: 1 },
+          ],
+        },
+      ],
+      note:
+        'From the school’s College Decisions 2026 infographic. The counts show where graduates enrolled, not where they were accepted. The most-represented destinations are UNC Chapel Hill (18), Clemson (11) and NC State (8).',
+    },
     scholarships: [
-      '$23M+ merit offers · Class of 2025',
       '18th Morehead-Cain Scholar (UNC)',
       'QuestBridge Scholar → Stanford',
       '2 full-tuition ROTC awards',
@@ -767,7 +892,15 @@ export const providenceDay: CollegeSupportProgram = {
     flags: [
       {
         kind: 'verify',
-        text: 'Bold markers follow the 2026–27 profile (182 bold, key “one or more”). The live College Acceptances page uses a “more than one” key and bolds 178: Berklee College of Music, Thomas Jefferson University, University of Central Florida, University of North Carolina–Pembroke and William Penn University are bold only in the profile, and Stevenson University only on the page.',
+        text: 'Bold markers follow the 2026–27 profile (182 bold, key “one or more”). The live College Acceptances page uses a “more than one” key and bolds 178: Berklee College of Music, Thomas Jefferson University, University of Central Florida, University of North Carolina–Pembroke and William Penn University are bold only in the profile, and Stevenson University only on the page. The College Decisions 2026 infographic lists one Class of 2026 graduate enrolling at Stevenson.',
+      },
+      {
+        kind: 'verify',
+        text: 'The College Decisions 2026 infographic counts 30 college and post-graduate athletic commitments. The admissions page tile and the 2026–27 profile say 31 scholar-athlete signees. Both are the school’s; the card keeps the profile’s 31.',
+      },
+      {
+        kind: 'verify',
+        text: 'The infographic’s own two lists disagree on TCU: its “most represented” strip says 4, its full list says Texas Christian University (3). The enrolled block prints the full list, whose counts sum to the 176 graduates.',
       },
       {
         kind: 'verify',
@@ -777,7 +910,7 @@ export const providenceDay: CollegeSupportProgram = {
     sources: [
       { label: 'providenceday.org — College Acceptances 2023–2026', url: ACCEPTANCES },
       { label: 'providenceday.org — 2026–27 profile (2023–2026 list and bold key, Class of 2026 awards)', url: PROFILE_2627 },
-      { label: 'Why Providence Day (249 colleges, $23M merit figure)', url: 'https://www.providenceday.org/admissions/why-providence-day' },
+      { label: 'providenceday.org — College Decisions 2026 infographic (Class of 2026 figures and where it enrolled)', url: DECISIONS_2026 },
       { label: 'U.S. News 2027 rankings (tier scoring)', url: 'https://www.usnews.com/best-colleges/rankings/national-universities' },
     ],
   },
@@ -792,8 +925,8 @@ export const providenceDay: CollegeSupportProgram = {
         title: 'Lever 1 — Build the spike',
         glyph: '◆',
         items: [
-          '**Global Studies Diploma** — “the first of its kind in the country”. It begins in 9th grade and requires a world language all four years. It also requires globally focused courses, a cross-cultural experience and a personal portfolio. The final course, Global Leadership, ends in a long research paper. **375 graduates since 2007**, 23 in the Class of 2026 alone.',
-          '**Diploma in Entrepreneurial Studies** — new for 2026, sitting inside IDEAS@PD (Innovation, Design, Entrepreneurship, Analytics, Sustainability) with industry-certification opportunities and business partnerships.',
+          '**Global Studies Diploma** — “the first of its kind in the country”. It begins in 9th grade and requires a world language all four years. It also requires globally focused courses, a cross-cultural experience and a personal portfolio. The final course, the Advanced Global Leadership Capstone, ends in a long research paper. **375 graduates since 2007**, 23 in the Class of 2026 alone.',
+          '**Diploma in Entrepreneurial Studies** — new for 2026, part of IDEAS@PD (Innovation, Design, Entrepreneurship, Analytics, Sustainability), with business partners. Students can earn job certificates in 3D printing (Stratasys) and green building (LEED). The school says an entrepreneurship micro-credential is coming.',
           '**Required 30-hour Senior Project internship** — every student must complete it to graduate, so every graduate leaves with documented work experience. The school deliberately has no community-service requirement.',
           '**Recruiting & arts tracks** — “Facts About Athletic Recruiting” and “Studying the Arts in College” sessions run in alternating years. The Class of 2026 sent 31 student-athletes to college sport, 13 at Division I.',
         ],
@@ -811,10 +944,15 @@ export const providenceDay: CollegeSupportProgram = {
         ],
       },
     ],
-    flags: [],
+    flags: [
+      {
+        kind: 'verify',
+        text: 'The 31 student-athletes follow the 2026–27 profile and the admissions page tile. The College Decisions 2026 infographic says 30 athletic commitments. Both are the school’s own figures.',
+      },
+    ],
     sources: [
       { label: 'providenceday.org — 2026–27 profile (Global Studies, Senior Project, Honor Council, memberships, faculty degrees)', url: PROFILE_2627 },
-      { label: 'IDEAS@PD — Entrepreneurial Studies', url: 'https://www.providenceday.org/upper-school/ideas' },
+      { label: 'IDEAS@PD — Entrepreneurial Studies', url: 'https://www.providenceday.org/the-pd-difference/innovation-technology/upper-school-ideas' },
       { label: '2026–27 Upper School Course of Study (Entrepreneurial Studies Diploma, pp. 12–14)', url: 'https://resources.finalsite.net/images/v1788362356/provday/lefyqhx5ttu0r4ajnpha/2026-2027UpperSchoolCourseofStudy.pdf' },
       { label: 'College Acceptances (pipeline map, bolded institutions)', url: ACCEPTANCES },
     ],
@@ -848,7 +986,7 @@ export const providenceDay: CollegeSupportProgram = {
           { label: 'ACT Science', values: ['—', '21', '—', '32', '—', '25'] },
         ],
         note:
-          '147 SAT and 171 ACT testers in a class of about 178 implies near-universal testing — roughly 83% SAT and 96% ACT participation. The school publishes no formal test-optional position and no submission rate.',
+          '147 SAT and 171 ACT testers in a class of 176 (the school’s Class of 2026 count) implies near-universal testing — roughly 84% SAT and 97% ACT participation. The school publishes no formal test-optional position and no submission rate.',
       },
     ],
     gpaTitle: 'GPA percentiles',
@@ -865,7 +1003,7 @@ export const providenceDay: CollegeSupportProgram = {
     support: [
       {
         label: 'Learning Specialists at every division',
-        text: 'Two are dedicated to the Upper School (Sarah Ramsden, Emily Young), working alongside school counselors Claire Bell and Marissa Kohn. The published role is helping students “become successful learners and self-advocates”.',
+        text: 'Two are dedicated to the Upper School (Sarah Ramsden, Emily Young), working alongside school counselors Michele Mobley and Marissa Kohn. The published role is helping students “become successful learners and self-advocates”.',
       },
       {
         label: 'Why it matters',
@@ -892,13 +1030,17 @@ export const providenceDay: CollegeSupportProgram = {
     ],
     flags: [
       {
+        kind: 'verify',
+        text: 'The Upper School page (read 2026-12-03) names the counselors and learning specialists. The role wording (“successful learners and self-advocates”, “resource consultants”) came from the Student Services page, which the 2026 site rebuild removed with no replacement.',
+      },
+      {
         kind: 'gap',
         text: 'No breakdown of outcomes BY quintile is published. The table gives inputs (GPA, SAT, ACT per fifth) but never says where the middle and bottom fifths actually enroll. That is the single biggest gap in a profile that otherwise shares unusually much.',
       },
     ],
     sources: [
       { label: 'providenceday.org — 2026–27 profile (Class of 2026 test scores, Class of 2027 quintiles, no-rank policy)', url: PROFILE_2627 },
-      { label: 'Student Services — Learning Specialists', url: 'https://www.providenceday.org/academics/student-services' },
+      { label: 'Upper School — counselors and learning specialists (staff list)', url: 'https://www.providenceday.org/academics/upper-school' },
       { label: 'College Acceptances (breadth of destinations)', url: ACCEPTANCES },
     ],
   },
@@ -919,7 +1061,7 @@ export const providenceDay: CollegeSupportProgram = {
       },
       {
         label: 'A deep, veteran, high-touch office',
-        text: 'five counselors for 754 Upper Schoolers (~36 seniors each), an 18-year director, associate directors who came from inside university admissions, ~150 reps hosted and 50+ campuses visited.',
+        text: 'five counselors for 754 Upper Schoolers (about 35 students per class each, the school’s figure), an 18-year director, associate directors who came from inside university admissions, ~150 reps hosted and 50+ campuses visited.',
       },
       {
         label: 'Enrollment at more and less selective colleges',

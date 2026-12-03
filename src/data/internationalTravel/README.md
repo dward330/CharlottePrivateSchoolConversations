@@ -78,8 +78,9 @@ researched" shell.
   question.
 - **Where the school's own pages give different totals, show the most current one,
   marked `~` as an approximation** — not a range with a "pages differ" caveat (user
-  preference, 2026-10-11). Providence Day's GSD tile is `~375`, from the GSD page's "to
-  date" count, though older pages say 250+, 300+ and 325+. Record the other figures in
+  preference, 2026-10-11). Providence Day's GSD tile was `~375` while older pages said
+  250+, 300+ and 325+; since the school's 2026 site rebuild every live page says 375, so
+  the tile is a flat `375` (plan `pdrevamp`, 2026-12-03). Record the other figures in
   the Source URLs file. Our own tallies say they are ours ("our count from the school's
   Global Map").
 - **`credential` and `network` are retitled per school** through `TITLE_OVERRIDES` in

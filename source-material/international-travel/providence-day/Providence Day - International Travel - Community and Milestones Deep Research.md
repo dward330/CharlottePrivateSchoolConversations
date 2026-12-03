@@ -391,23 +391,23 @@ contradict each other if written in different years; the admissions figure is pr
 - What's Special About Providence Day — https://www.providenceday.org/admissions/why-providence-day (published 2026-07-10)
 - Global Education — https://www.providenceday.org/the-pd-difference/global-education (published 2026-08-24)
 - Global Map — https://www.providenceday.org/the-pd-difference/global-education/global-map
-- Upper School — https://www.providenceday.org/upper-school (published 2026-09-12)
-- Global Education in Middle School — https://www.providenceday.org/middle-school/global-education
-- Global Education in Lower School — https://www.providenceday.org/lower-school/global-education
-- Strategic Framework — https://www.providenceday.org/the-pd-difference/leadership/strategic-framework (published 2026-05-06)
-- Endowment — https://www.providenceday.org/philanthropy/endowment (published 2026-08-27)
+- Upper School — https://www.providenceday.org/academics/upper-school (published 2026-09-12)
+- Global Education in Middle School — https://www.providenceday.org/the-pd-difference/global-education/middle-school-global-education
+- Global Education in Lower School — https://www.providenceday.org/the-pd-difference/global-education/lower-school-global-education
+- Strategic Framework — https://www.providenceday.org/about/leadership/strategic-framework (published 2026-05-06)
+- Endowment — https://www.providenceday.org/community-impact/give-to-pd/endowment (published 2026-08-27)
 - Home — https://www.providenceday.org/ (published 2026-09-03)
-- Calendars — https://www.providenceday.org/calendars
+- Calendars — https://www.providenceday.org/calendar
 - Providence Day Magazine, Fall 2015 — https://www.providenceday.org/uploaded/About_PDS/Magazine/PDMag15-Fall.pdf
 - Providence Day Magazine, Spring 2015 — https://www.providenceday.org/uploaded/About_PDS/Magazine/PDMag15-SpringFINAL.pdf
 - 2022 Annual Report on EIB: Inclusion — https://www.providenceday.org/about/equity-inclusion/2022-annual-report-on-equity-inclusion-and-belonging/inclusion (404 on fetch)
-- Dancing into Diwali — https://www.providenceday.org/about/pd-communications/news-media/post/~board/news-media/post/dancing-into-diwali-teachers-and-students-celebrate-culture-and-community-together
-- Tech Talk Goes Global — https://www.providenceday.org/about/pd-communications/news-media/post/~board/news-media/post/tech-talk-goes-global-pd-middle-school-leads-round-square-postcard
-- World Language Journey Opens Up Student Opportunities — https://www.providenceday.org/about/pd-communications/news-media/post/~board/news-media/post/world-language-journey-opens-up-student-opportunities
+- Dancing into Diwali — https://www.providenceday.org/pd-communications/news-media/post/~board/news-media/post/dancing-into-diwali-teachers-and-students-celebrate-culture-and-community-together
+- Tech Talk Goes Global — https://www.providenceday.org/pd-communications/news-media/post/~board/news-media/post/tech-talk-goes-global-pd-middle-school-leads-round-square-postcard
+- World Language Journey Opens Up Student Opportunities — https://www.providenceday.org/pd-communications/news-media/post/~board/news-media/post/world-language-journey-opens-up-student-opportunities
 - English Teacher Latest to Receive Global Educator Certification — https://www.providenceday.org/cf_news/view.cfm?newsid=27 (07/17/2014)
 - Charger Connection Newsletter — https://www.providenceday.org/cf_enotify/view.cfm?n=882 (fall 2016)
 - Upper School Course of Study 2017-2018 — https://www.providenceday.org/uploaded/Portals/Registration/1718CourseofStudy.pdf
-- Podcast: From the Horse's Mouth — https://www.providenceday.org/about/pd-communications/podcast-from-the-horses-mouth
+- Podcast: From the Horse's Mouth — https://www.providenceday.org/pd-communications/podcast-from-the-horses-mouth
 - Institute for Global Learning, Leadership [Secondary] — https://globallearning.org/leadership/
 - Round Square school profile [Secondary] — https://www.roundsquare.org/school/providence-day-school/
 - NAIS directory [Secondary] — https://www.nais.org/school-directory/school/39665
@@ -420,7 +420,7 @@ contradict each other if written in different years; the admissions figure is pr
 **Section B**
 - PD Global Studies – FAQ — https://sites.google.com/providenceday.org/gsd-homepage/general-information/faq
 - PD Global Studies – General Information — https://sites.google.com/providenceday.org/gsd-homepage/general-information
-- Philanthropy — https://www.providenceday.org/philanthropy
+- Philanthropy — https://www.providenceday.org/community-impact/give-to-pd
 - CCA School History [Secondary] — https://charlottechineseacademy.org/org_root/about-cca/history/
 - 2026–27 College Profile — https://resources.finalsite.net/images/v1787160331/provday/uoyzvocbz4fm51bh8lqd/Collegeguidancecollegeprofile26-27updated.pdf
 - Institute for Global Learning, Endorsement and Evaluation [Secondary] — https://globallearning.org/endorsement-and-evaluation/ (modified 2026-09-24)
@@ -431,3 +431,26 @@ contradict each other if written in different years; the admissions figure is pr
 - Commencement 2020 news — https://alumni.providenceday.org/news/21121
 - Upper School awards news — https://www.providenceday.org/cf_news/view.cfm?newsid=1996
 - Institute for Global Learning, Our Mission [Secondary] — https://globallearning.org/our-mission/
+
+## Method
+
+### Re-verification 2026-12-03 (plan pdrevamp)
+
+Providence Day rebuilt its website in late 2026. Every URL below was probed in a browser on 2026-12-03; the full map is in `source-material/news/providence-day/Providence Day - News - Website Revamp and URL Map 2026-12.md`. The source list above was updated in place. The dated rows above keep their original URLs; these are where they point now:
+
+- `https://www.providenceday.org/about/equity-inclusion/2022-annual-report-on-equity-inclusion-and-belonging/inclusion` → gone, no replacement found
+- `https://www.providenceday.org/about/pd-communications/news-media/post/~board/news-media/post/celebrating-20-years-of-partnership-with-charlotte-chinese-academy` → <https://www.providenceday.org/pd-communications/news-media/post/~board/news-media/post/celebrating-20-years-of-partnership-with-charlotte-chinese-academy>
+- `https://www.providenceday.org/about/pd-communications/news-media/post/~board/news-media/post/cultural-connections-celebrating-the-traditions-that-make-us-who-we-are` → <https://www.providenceday.org/pd-communications/news-media/post/~board/news-media/post/cultural-connections-celebrating-the-traditions-that-make-us-who-we-are>
+- `https://www.providenceday.org/about/pd-communications/news-media/post/~board/news-media/post/dancing-into-diwali-teachers-and-students-celebrate-culture-and-community-together` → <https://www.providenceday.org/pd-communications/news-media/post/~board/news-media/post/dancing-into-diwali-teachers-and-students-celebrate-culture-and-community-together>
+- `https://www.providenceday.org/about/pd-communications/news-media/post/~board/news-media/post/providence-day-earns-prestigious-national-recognition-in-global-education` → <https://www.providenceday.org/pd-communications/news-media/post/~board/news-media/post/providence-day-earns-prestigious-national-recognition-in-global-education>
+- `https://www.providenceday.org/about/pd-communications/news-media/post/~board/news-media/post/tech-talk-goes-global-pd-middle-school-leads-round-square-postcard` → <https://www.providenceday.org/pd-communications/news-media/post/~board/news-media/post/tech-talk-goes-global-pd-middle-school-leads-round-square-postcard>
+- `https://www.providenceday.org/about/pd-communications/news-media/post/~board/news-media/post/world-language-journey-opens-up-student-opportunities` → <https://www.providenceday.org/pd-communications/news-media/post/~board/news-media/post/world-language-journey-opens-up-student-opportunities>
+- `https://www.providenceday.org/about/pd-communications/podcast-from-the-horses-mouth` → <https://www.providenceday.org/pd-communications/podcast-from-the-horses-mouth>
+- `https://www.providenceday.org/admissions/why-providence-day` → gone; its replacement, /admissions/whats-special-about-providence-day-school, carries none of its figures. Last capture: https://web.archive.org/web/20250517165337/https://www.providenceday.org/admissions/why-providence-day
+- `https://www.providenceday.org/calendars` → <https://www.providenceday.org/calendar>
+- `https://www.providenceday.org/lower-school/global-education` → <https://www.providenceday.org/the-pd-difference/global-education/lower-school-global-education>
+- `https://www.providenceday.org/middle-school/global-education` → <https://www.providenceday.org/the-pd-difference/global-education/middle-school-global-education>
+- `https://www.providenceday.org/philanthropy` → <https://www.providenceday.org/community-impact/give-to-pd>
+- `https://www.providenceday.org/philanthropy/endowment` → <https://www.providenceday.org/community-impact/give-to-pd/endowment> (content reduced: no total and no named funds; last capture https://web.archive.org/web/20260516134136/https://www.providenceday.org/philanthropy/endowment)
+- `https://www.providenceday.org/the-pd-difference/leadership/strategic-framework` → <https://www.providenceday.org/about/leadership/strategic-framework>
+- `https://www.providenceday.org/upper-school` → <https://www.providenceday.org/academics/upper-school>

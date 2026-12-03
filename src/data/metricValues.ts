@@ -277,7 +277,10 @@ export const VALUE_METRICS: ValueMetric[] = [
       },
       'providence-day': {
         kind: 'scope',
-        text: '30 AP courses are described in the 2026–27 catalog.',
+        // VERIFY (dev note, 2026-12-03): the rebuilt site's own tiles disagree —
+        // "30+" (/academics), "31" (/academics/upper-school), "29" (electives page);
+        // the department tallies sum to 30, as does the Course of Study.
+        text: '30 AP courses are described in the 2026–27 catalog. The school’s web pages give 29, 30+ and 31 in different places.',
       },
       'hickory-grove-christian': {
         kind: 'scope',
@@ -1056,7 +1059,7 @@ export const VALUE_METRICS: ValueMetric[] = [
       'davidson-day': '~25:1', // 50 seniors (Class of 2027) ÷ 2 counselors
       'hickory-grove-christian': '≈34:1', // computed: 67 Class of 2025 graduates ÷ 2 counseling staff (plan consistency HG-19); 67:1 against the Director alone
       'gaston-day': '~18:1', // COMPUTED, not published — 35 seniors over 2 counselors (Director + Assistant); 35:1 against the Director alone
-      'providence-day': '~36:1', // COMPUTED — 179 seniors (2026–27 profile) over 5 counselors (Director + 4 Associate Directors)
+      'providence-day': '~35:1', // SCHOOL-PUBLISHED — College Guidance page, 2026-12-03: "approximately 35 students per graduating class"; 179 seniors ÷ 5 computes to ~36
     },
     quals: {
       'hickory-grove-christian': {
@@ -1078,7 +1081,7 @@ export const VALUE_METRICS: ValueMetric[] = [
       'charlotte-latin': { kind: 'scope', text: 'About 38 seniors per college counselor at peak application season — 151 seniors in the 2026–27 class across 4 counselors (computed; the school publishes no ratio). A lower ratio means more counselor time per student.' },
       'covenant-day': { kind: 'scope', text: '85 seniors against one dedicated Guidance & College Counseling Director — the heaviest caseload here, cushioned by a second guidance counselor and a guidance assistant who carry the non-college load. A lower ratio means more counselor time per student.' },
       'davidson-day': { kind: 'scope', text: 'About 25 seniors per college counselor at peak application season, in a senior class of 50 — the second-lightest caseload here, after Gaston Day. A lower ratio means more counselor time per student.' },
-      'providence-day': { kind: 'scope', text: 'About 36 seniors per college counselor: 179 seniors shared among five counselors. A lower ratio means more counselor time per student.' },
+      'providence-day': { kind: 'scope', text: 'About 35 students per college counselor in each graduating class, the school’s own figure. Its 179 seniors over five counselors computes to about 36. A lower ratio means more counselor time per student.' },
     },
   },
 
@@ -1384,7 +1387,8 @@ export const VALUE_METRICS: ValueMetric[] = [
       },
       'providence-day': {
         kind: 'scope',
-        text: 'Approximately 21% of families — a family-level share rather than a share of students, and the school does not date it.',
+        // VERIFY (dev note, 2026-12-03): gone from the rebuilt /admissions/tuition page.
+        text: 'Approximately 21% of families, from the school’s tuition page as last published in Nov 2026. It is a share of families rather than of students, and the school did not date it.',
       },
     },
   },
@@ -1757,7 +1761,7 @@ export const VALUE_METRICS: ValueMetric[] = [
       'davidson-day': '≥3', // school-named Upper School groups only (user, 2026-11-10, plan plainclubs); the 9 PrivateSchoolReview clubs were removed
       'hickory-grove-christian': '≥4', // school-named high school groups only (user, 2026-11-10, plan plainclubs); the 27-org PrivateSchoolReview roster was removed
       'gaston-day': '≥9', // school-named only (user ruling 2026-11-10, plan thespianname; iGEM dropped 2026-11-22, plan consistency4): 8 clubs/organizations + NHS named on gastonday.org and the Academic Profiles; the 20 third-party-only entries were removed. A floor — students may start clubs
-      'providence-day': '77', // official 25–26 US list, 5 arts clubs excluded
+      'providence-day': '79', // official 25–26 US list (77, 5 arts clubs excluded) + 2 clubs named on the Upper School IDEAS page, 2026-12-03
     },
     quals: {
       'charlotte-catholic': {
@@ -1787,7 +1791,7 @@ export const VALUE_METRICS: ValueMetric[] = [
       },
       'providence-day': {
         kind: 'official',
-        text: 'Taken from the school’s official 2025–26 Upper School club list, with 5 arts clubs excluded for a clean count — the deepest slate in the set.',
+        text: '77 clubs from the school’s official 2025–26 Upper School club list, with 5 arts clubs excluded for a clean count, plus two more its Upper School IDEAS page names (Dec 2026). The deepest slate in the set.',
       },
       'charlotte-latin': {
         kind: 'scope',
@@ -2542,7 +2546,7 @@ export const VALUE_METRICS: ValueMetric[] = [
       'davidson-day': '3',
       'hickory-grove-christian': null,
       'gaston-day': null,
-      'providence-day': '4',
+      'providence-day': '4', // the four 2027 trip pages came down after registration closed (Nov 2, 2026); figures from the transcriptions
     },
     subs: {
       'charlotte-christian': '7 Upper School',
@@ -2718,7 +2722,8 @@ export const VALUE_METRICS: ValueMetric[] = [
       },
       'providence-day': {
         kind: 'scope',
-        text: 'An optional second diploma, grades 9–12: global coursework, four years of one language, travel or hosting, and a Global Leadership course. About 20 students earn it in a typical class.',
+        // "travel or hosting" and "about 20" are from the GSD Google site, still live 2026-12-03.
+        text: 'An optional second diploma, grades 9–12: global coursework, four years of one language, travel or hosting, and the Advanced Global Leadership Capstone. About 20 students earn it in a typical class.',
       },
     },
   },

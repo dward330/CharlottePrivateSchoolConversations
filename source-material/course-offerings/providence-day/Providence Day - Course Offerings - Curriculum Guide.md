@@ -21,11 +21,11 @@
 | S2 | https://resources.finalsite.net/images/v1759322022/provday/z3tij4sfwwhthez2vijd/2025-2026MiddleSchoolCourseofStudy.pdf | **2025-2026 Middle School Course of Study** (28 pp.) — primary source for all Grade 6–8 required courses and electives |
 | S3 | https://www.providenceday.org/fs/resource-manager/view/bc5f6760-48c2-4973-ad2c-4c464f495902 | School-hosted stable permalink to the Upper School Course of Study (survives PDF re-upload) |
 | S4 | https://www.providenceday.org/fs/resource-manager/view/f7d52609-86e2-49c2-9e61-e645bc828d0b | School-hosted stable permalink to the Middle School Course of Study |
-| S5 | https://www.providenceday.org/upper-school | Upper School landing page — per-department course/AP tallies (marketing-side; see Gaps) |
-| S6 | https://www.providenceday.org/middle-school | Middle School landing page — Grades 6–8 required subjects |
-| S7 | https://www.providenceday.org/lower-school | Lower School page — TK–5, four core curriculum areas, Special Area Classes |
-| S8 | https://www.providenceday.org/lower-school/global-education | Lower School world-language sequence (French / Spanish / Mandarin; one language selected by Grade 2) |
-| S9 | https://www.providenceday.org/the-pd-difference/academics | TK–12 grade range, the "11-year journey" language pathway |
+| S5 | https://www.providenceday.org/academics/upper-school | Upper School landing page — per-department course/AP tallies (marketing-side; see Gaps) |
+| S6 | https://www.providenceday.org/academics/middle-school | Middle School landing page — Grades 6–8 required subjects |
+| S7 | https://www.providenceday.org/academics/lower-school | Lower School page — TK–5, four core curriculum areas, Special Area Classes |
+| S8 | https://www.providenceday.org/the-pd-difference/global-education/lower-school-global-education | Lower School world-language sequence (French / Spanish / Mandarin; one language selected by Grade 2) |
+| S9 | https://www.providenceday.org/academics | TK–12 grade range, the "11-year journey" language pathway |
 
 Older editions located for provenance/versioning (not current, do not cite as such):
 [2023-24 Upper School](https://resources.finalsite.net/images/v1690493877/provday/xvn9g3vbgghqjeyy0jxq/2023-2024UpperSchoolCourseofStudy.pdf) ·
@@ -356,3 +356,9 @@ Fetched 2026-11-20.
   History: Modern — **30 AP courses** (AP German now has its own entry). The app's "28 AP" and
   "149 courses" come from the 2025-26 edition. A full re-count of the 2026-27 edition was not
   done in this pass.
+
+### Re-verification 2026-12-03 (plan pdrevamp)
+
+Providence Day rebuilt its website in late 2026. Every URL below was probed in a browser on 2026-12-03; the full map is in `source-material/news/providence-day/Providence Day - News - Website Revamp and URL Map 2026-12.md`. The source list above was updated in place. The dated rows above keep their original URLs; these are where they point now:
+
+- `https://www.providenceday.org/upper-school` → <https://www.providenceday.org/academics/upper-school>

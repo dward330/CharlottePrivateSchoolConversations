@@ -144,8 +144,6 @@
       "of": "fb579f08",
       "at": [
         "providence-day:guide.stats[2].value",
-        "providence-day:guide.bands[1].deadlines[3].value",
-        "providence-day:guide.bands[2].deadlines[3].value",
         "charlotte-latin:guide.stats[2].value"
       ]
     },
@@ -237,7 +235,6 @@
         "providence-day:guide.bands[0].checklistRows[3].due",
         "providence-day:guide.bands[0].checklistRows[4].due",
         "providence-day:guide.bands[0].checklistRows[5].due",
-        "providence-day:guide.bands[0].checklistRows[6].due",
         "providence-day:guide.comparison.rows[1].cells.tkk",
         "charlotte-christian:guide.bands[0].deadlines[1].value",
         "charlotte-christian:guide.bands[0].checklistRows[5].due",
@@ -500,8 +497,8 @@
       ]
     },
     {
-      "t": "زود اقدام کنید — تا زمانی که درخواست ثبت نشود، وقت ارزیابی آمادگی تعیین نمی‌شود و آن‌ها که زودتر اقدام می‌کنند نوبت‌های نخست را می‌گیرند. مبلغ هزینه منتشر نشده است؛ با دفتر پذیرش بررسی کنید.",
-      "of": "603be8d3",
+      "t": "زود اقدام کنید. مهلت درخواست 2 ژانویه است و بازدیدهای کلاس پس از آن در 23 ژانویه و 30 ژانویه برگزار می‌شوند. مبلغ هزینه منتشر نشده است؛ با دفتر پذیرش بررسی کنید.",
+      "of": "34dcf12c",
       "at": [
         "providence-day:guide.bands[0].steps[1].detail"
       ]
@@ -521,7 +518,6 @@
         "providence-day:guide.bands[0].steps[2].tag",
         "providence-day:guide.bands[0].steps[3].tag",
         "providence-day:guide.bands[0].steps[4].tag",
-        "providence-day:guide.bands[0].steps[5].tag",
         "charlotte-christian:guide.bands[0].steps[5].tag",
         "charlotte-country-day:guide.bands[0].steps[5].tag",
         "charlotte-country-day:guide.bands[0].steps[6].tag",
@@ -563,8 +559,8 @@
       ]
     },
     {
-      "t": "«درخواست باید پیش از تعیین وقت ارزیابی آمادگی ثبت شود» — همین ترتیب است که مرحلهٔ 2 را فوری می‌کند.",
-      "of": "d2bdd824",
+      "t": "یکی از سه ارزیابی TK/K، که مهلت همهٔ آن‌ها تا 1 فوریه است. از دفتر پذیرش بپرسید وقت آن را چگونه تعیین کنید.",
+      "of": "f5e0a4d2",
       "at": [
         "providence-day:guide.bands[0].steps[4].detail"
       ]
@@ -577,8 +573,15 @@
       ]
     },
     {
-      "t": "بازدیدی الزامی — مدرسه آمادگی کودک را در یک کلاس واقعی مشاهده می‌کند.",
-      "of": "b055b157",
+      "t": "23 ژانویه یا 30 ژانویه",
+      "of": "4e74977a",
+      "at": [
+        "providence-day:guide.bands[0].steps[5].tag"
+      ]
+    },
+    {
+      "t": "بازدیدی الزامی، که در دو صبحِ بازدید از کلاس در تقویم برگزار می‌شود: 23 ژانویه و 30 ژانویه 2027، 8:00 a.m.–12:00 p.m. مدرسه آمادگی کودک را در یک کلاس واقعی مشاهده می‌کند.",
+      "of": "0c8e7c7a",
       "at": [
         "providence-day:guide.bands[0].steps[5].detail"
       ]
@@ -620,8 +623,8 @@
       ]
     },
     {
-      "t": "کوچک‌ترین پایه بر پایهٔ **تقویمی زودهنگام‌تر** از همه پیش می‌رود. این پایه به‌جای آزمون استاندارد از یک **الگوی آمادگی** سه‌بخشی استفاده می‌کند: WPPSI-IV، ارزیابی آمادگی و بازدید از کلاس. سه بخش یعنی سه نوبت که باید هماهنگ شود. این دلیلی دیگر برای اقدام زودهنگام است.",
-      "of": "0ab043b6",
+      "t": "کوچک‌ترین پایه بر پایهٔ **تقویمی زودهنگام‌تر** از همه پیش می‌رود. این پایه به‌جای آزمون استاندارد از یک **الگوی آمادگی** سه‌بخشی استفاده می‌کند: WPPSI-IV، ارزیابی آمادگی و بازدید از کلاس. سه بخش یعنی سه نوبت که باید همه تا 1 فوریه هماهنگ شوند. این دلیلی دیگر برای اقدام زودهنگام است.",
+      "of": "3d34e7e4",
       "at": [
         "providence-day:guide.bands[0].watchOuts[0].text"
       ]
@@ -648,8 +651,8 @@
       ]
     },
     {
-      "t": "تا زمانی که درخواست ثبت نشود، وقت ارزیابی آمادگی تعیین نمی‌شود — آن‌ها که زودتر اقدام می‌کنند نخستین نوبت‌های ارزیابی را می‌گیرند و پس از دور نخست، بررسی پیوسته می‌شود.",
-      "of": "b2c8a460",
+      "t": "برای قرار گرفتن در دور نخست، تا 2 ژانویه درخواست دهید. مهلت سه ارزیابی تا 1 فوریه است و پس از دور نخست، بررسی پیوسته می‌شود.",
+      "of": "b990f9f5",
       "at": [
         "providence-day:guide.bands[0].checklistCallout.text"
       ]
@@ -735,8 +738,8 @@
       ]
     },
     {
-      "t": "تا زمانی که درخواست ثبت نشود، وقت آن تعیین نمی‌شود.",
-      "of": "0b8487f0",
+      "t": "یکی از سه ارزیابی TK/K. از دفتر پذیرش بپرسید وقت آن را چگونه تعیین کنید.",
+      "of": "6f3ad30e",
       "at": [
         "providence-day:guide.bands[0].checklistRows[5].detail"
       ]
@@ -749,10 +752,17 @@
       ]
     },
     {
-      "t": "بازدیدی الزامی — آمادگی کودک در یک کلاس واقعی مشاهده می‌شود.",
-      "of": "5412ebc5",
+      "t": "در دو صبحِ بازدید از کلاس در تقویم برگزار می‌شود: 23 ژانویه و 30 ژانویه 2027، 8:00 a.m.–12:00 p.m.",
+      "of": "f2eb186e",
       "at": [
         "providence-day:guide.bands[0].checklistRows[6].detail"
+      ]
+    },
+    {
+      "t": "30 ژانویه 2027",
+      "of": "5158dee0",
+      "at": [
+        "providence-day:guide.bands[0].checklistRows[6].due"
       ]
     },
     {
@@ -787,7 +797,9 @@
       "t": "مهلت تا ظهر؛ ودیعه از شهریه کسر می‌شود.",
       "of": "6ee1014f",
       "at": [
-        "providence-day:guide.bands[0].checklistRows[8].detail"
+        "providence-day:guide.bands[0].checklistRows[8].detail",
+        "providence-day:guide.bands[1].checklistRows[6].detail",
+        "providence-day:guide.bands[2].checklistRows[6].detail"
       ]
     },
     {
@@ -812,10 +824,8 @@
       "of": "deb16d0c",
       "at": [
         "providence-day:guide.bands[1].deadlines[2].value",
-        "providence-day:guide.bands[1].steps[4].tag",
         "providence-day:guide.bands[1].checklistRows[5].due",
         "providence-day:guide.bands[2].deadlines[2].value",
-        "providence-day:guide.bands[2].steps[4].tag",
         "providence-day:guide.bands[2].checklistRows[5].due",
         "charlotte-latin:guide.bands[1].deadlines[2].value",
         "charlotte-latin:guide.bands[1].checklistRows[6].due",
@@ -853,8 +863,35 @@
       ]
     },
     {
-      "t": "ودیعه همراه قرارداد، که از شهریه کسر می‌شود",
-      "of": "d6889cfb",
+      "t": "16 آوریل 2027",
+      "of": "91a9b508",
+      "at": [
+        "providence-day:guide.bands[1].deadlines[3].value",
+        "providence-day:guide.bands[1].checklistRows[6].due",
+        "providence-day:guide.bands[2].deadlines[3].value",
+        "providence-day:guide.bands[2].checklistRows[6].due",
+        "charlotte-christian:guide.bands[1].deadlines[3].value",
+        "charlotte-christian:guide.bands[1].checklistRows[8].due",
+        "charlotte-christian:guide.bands[2].deadlines[3].value",
+        "charlotte-christian:guide.bands[2].checklistRows[8].due",
+        "charlotte-christian:guide.bands[3].deadlines[3].value",
+        "charlotte-christian:guide.bands[3].checklistRows[11].due",
+        "charlotte-country-day:guide.bands[1].deadlines[3].value",
+        "charlotte-country-day:guide.bands[1].checklistRows[8].due",
+        "charlotte-country-day:guide.bands[2].deadlines[3].value",
+        "charlotte-country-day:guide.bands[2].checklistRows[9].due",
+        "covenant-day:guide.bands[1].deadlines[3].value",
+        "covenant-day:guide.bands[1].checklistRows[9].due",
+        "covenant-day:guide.bands[2].deadlines[3].value",
+        "covenant-day:guide.bands[2].checklistRows[10].due",
+        "charlotte-prep:guide.bands[1].deadlines[3].value",
+        "charlotte-prep:guide.bands[1].checklistRows[6].due",
+        "charlotte-prep:guide.comparison.rows[3].cells.g18"
+      ]
+    },
+    {
+      "t": "مهلت قراردادها + ودیعهٔ $2,500 تا ظهر",
+      "of": "69a267cf",
       "at": [
         "providence-day:guide.bands[1].deadlines[3].label",
         "providence-day:guide.bands[2].deadlines[3].label"
@@ -968,8 +1005,23 @@
       ]
     },
     {
-      "t": "نتایج دور اول در 9 آوریل 2027 ساعت 4:00 p.m. اعلام می‌شود. سپس قرارداد امضاشده و ودیعهٔ $2,500 جای تحصیلی را تضمین می‌کند.",
-      "of": "6c1511dc",
+      "t": "9 آوریل ← 16 آوریل",
+      "of": "f6651621",
+      "at": [
+        "providence-day:guide.bands[1].steps[4].tag",
+        "providence-day:guide.bands[2].steps[4].tag",
+        "charlotte-christian:guide.bands[1].steps[7].tag",
+        "charlotte-christian:guide.bands[2].steps[6].tag",
+        "charlotte-christian:guide.bands[3].steps[7].tag",
+        "charlotte-country-day:guide.bands[1].steps[7].tag",
+        "charlotte-country-day:guide.bands[2].steps[7].tag",
+        "covenant-day:guide.bands[1].steps[5].tag",
+        "covenant-day:guide.bands[2].steps[5].tag"
+      ]
+    },
+    {
+      "t": "نتایج دور اول در 9 آوریل 2027 ساعت 4:00 p.m. اعلام می‌شود. قرارداد امضاشده و ودیعهٔ $2,500 باید تا ظهر 16 آوریل تحویل شود و جای تحصیلی را تضمین می‌کند.",
+      "of": "fd7e477d",
       "at": [
         "providence-day:guide.bands[1].steps[4].detail",
         "providence-day:guide.bands[2].steps[4].detail"
@@ -1058,22 +1110,6 @@
       "at": [
         "providence-day:guide.bands[1].checklistRows[5].detail",
         "providence-day:guide.bands[2].checklistRows[5].detail"
-      ]
-    },
-    {
-      "t": "ودیعه از شهریه کسر می‌شود.",
-      "of": "08ea3269",
-      "at": [
-        "providence-day:guide.bands[1].checklistRows[6].detail",
-        "providence-day:guide.bands[2].checklistRows[6].detail"
-      ]
-    },
-    {
-      "t": "پس از 9 آوریل 2027",
-      "of": "7e5c7b9e",
-      "at": [
-        "providence-day:guide.bands[1].checklistRows[6].due",
-        "providence-day:guide.bands[2].checklistRows[6].due"
       ]
     },
     {
@@ -1231,8 +1267,8 @@
       ]
     },
     {
-      "t": "خانواده‌هایی که تازه به مدرسه می‌آیند درخواست Clarity ($65) را تا **22 ژانویه** ارسال می‌کنند. هر دو روند را به‌موقع کامل کنید تا تصمیم کمک‌هزینه همراه با قرارداد ثبت‌نام برسد. درخواست کمک‌هزینه هرگز بر پذیرش اثر نمی‌گذارد. هر تصمیم را کمیته‌ای جداگانه می‌گیرد.",
-      "of": "ec98f692",
+      "t": "خانواده‌هایی که تازه به مدرسه می‌آیند درخواست Clarity ($65) را تا مهلت کمک‌هزینهٔ مالی مدرسه ارسال می‌کنند. صفحهٔ بازسازی‌شدهٔ شهریه دیگر این تاریخ را درج نمی‌کند، پس آن را با دفتر امور مالی (704-887-7023) بررسی کنید. هر دو روند را به‌موقع کامل کنید تا تصمیم کمک‌هزینه همراه با قرارداد ثبت‌نام برسد. درخواست کمک‌هزینه هرگز بر پذیرش اثر نمی‌گذارد. هر تصمیم را کمیته‌ای جداگانه می‌گیرد.",
+      "of": "126d33bd",
       "at": [
         "providence-day:guide.aid.text"
       ]
@@ -1365,13 +1401,11 @@
       ]
     },
     {
-      "t": "9 آوریل 2027، ساعت 4:00 بعدازظهر",
-      "of": "b70c1bbf",
+      "t": "9 آوریل 2027، 4:00 p.m. → قراردادها 16 آوریل، ظهر",
+      "of": "b0957e18",
       "at": [
         "providence-day:guide.comparison.rows[4].cells.g15",
-        "providence-day:guide.comparison.rows[4].cells.g612",
-        "covenant-day:guide.comparison.rows[7].cells.g15",
-        "covenant-day:guide.comparison.rows[7].cells.g611"
+        "providence-day:guide.comparison.rows[4].cells.g612"
       ]
     },
     {
@@ -1508,8 +1542,8 @@
       ]
     },
     {
-      "t": "درخواست کمک‌هزینهٔ مالی Clarity (هزینهٔ $65) را تا 22 ژانویه کامل کنید — هر دو والد، چه سرپرست و چه غیرسرپرست، مدارک ارائه می‌دهند.",
-      "of": "559c8bc8",
+      "t": "درخواست کمک‌هزینهٔ مالی Clarity (هزینهٔ $65) را تا مهلت کمک‌هزینهٔ مدرسه کامل کنید. صفحهٔ شهریه دیگر این تاریخ را درج نمی‌کند، پس آن را با دفتر امور مالی (704-887-7023) بررسی کنید. هر دو والد، چه سرپرست و چه غیرسرپرست، مدارک ارائه می‌دهند.",
+      "of": "7151d60a",
       "at": [
         "providence-day:guide.checklist.aidPanel.items[0]"
       ]
@@ -1556,8 +1590,8 @@
       ]
     },
     {
-      "t": "تاریخ‌ها مربوط به دورهٔ ورودی 2027–28 است، همان‌گونه که در تقویم پذیرش و صفحه‌های فرایند پذیرش providenceday.org منتشر شده (در سپتامبر 2026 با سایت زنده راستی‌آزمایی شده). تاریخ‌های هر دوره سال‌به‌سال تغییر می‌کند، پس پیش از هر اقدامی تقویم زنده را بررسی کنید. مواردی که «تأیید شود» علامت خورده‌اند در وب‌سایت منتشر نشده‌اند. گردآوری از Charlotte School Compare؛ وابسته به Providence Day School نیست.",
-      "of": "311fd4dc",
+      "t": "تاریخ‌ها مربوط به دورهٔ ورودی 2027–28 است، همان‌گونه که در تقویم پذیرش و صفحه‌های فرایند پذیرش providenceday.org منتشر شده (در دسامبر 2026 با سایت زنده راستی‌آزمایی شده). تاریخ‌های هر دوره سال‌به‌سال تغییر می‌کند، پس پیش از هر اقدامی تقویم زنده را بررسی کنید. مواردی که «تأیید شود» علامت خورده‌اند در وب‌سایت منتشر نشده‌اند. گردآوری از Charlotte School Compare؛ وابسته به Providence Day School نیست.",
+      "of": "7d4408c0",
       "at": [
         "providence-day:guide.checklist.disclaimer"
       ]
@@ -3264,29 +3298,6 @@
       ]
     },
     {
-      "t": "16 آوریل 2027",
-      "of": "91a9b508",
-      "at": [
-        "charlotte-christian:guide.bands[1].deadlines[3].value",
-        "charlotte-christian:guide.bands[1].checklistRows[8].due",
-        "charlotte-christian:guide.bands[2].deadlines[3].value",
-        "charlotte-christian:guide.bands[2].checklistRows[8].due",
-        "charlotte-christian:guide.bands[3].deadlines[3].value",
-        "charlotte-christian:guide.bands[3].checklistRows[11].due",
-        "charlotte-country-day:guide.bands[1].deadlines[3].value",
-        "charlotte-country-day:guide.bands[1].checklistRows[8].due",
-        "charlotte-country-day:guide.bands[2].deadlines[3].value",
-        "charlotte-country-day:guide.bands[2].checklistRows[9].due",
-        "covenant-day:guide.bands[1].deadlines[3].value",
-        "covenant-day:guide.bands[1].checklistRows[9].due",
-        "covenant-day:guide.bands[2].deadlines[3].value",
-        "covenant-day:guide.bands[2].checklistRows[10].due",
-        "charlotte-prep:guide.bands[1].deadlines[3].value",
-        "charlotte-prep:guide.bands[1].checklistRows[6].due",
-        "charlotte-prep:guide.comparison.rows[3].cells.g18"
-      ]
-    },
-    {
       "t": "جلسه‌های JK–K مدرسه در **8 اکتبر 2026 ساعت 8:30 a.m.** و **22 اکتبر 2026 ساعت 9:30 a.m.** در تقویم منتشرشده پایهٔ 1 را نیز پوشش می‌دهند. هیچ رویداد جداگانه‌ای برای پایهٔ 1 نام برده نشده است. اگر هیچ‌کدام از این دو تاریخ مناسب نبود، برای ترتیب دادن بازدید با پذیرش تماس بگیرید.",
       "of": "dbceed73",
       "at": [
@@ -3327,19 +3338,6 @@
       "of": "237dfc8f",
       "at": [
         "charlotte-christian:guide.bands[1].steps[6].detail"
-      ]
-    },
-    {
-      "t": "9 آوریل ← 16 آوریل",
-      "of": "f6651621",
-      "at": [
-        "charlotte-christian:guide.bands[1].steps[7].tag",
-        "charlotte-christian:guide.bands[2].steps[6].tag",
-        "charlotte-christian:guide.bands[3].steps[7].tag",
-        "charlotte-country-day:guide.bands[1].steps[7].tag",
-        "charlotte-country-day:guide.bands[2].steps[7].tag",
-        "covenant-day:guide.bands[1].steps[5].tag",
-        "covenant-day:guide.bands[2].steps[5].tag"
       ]
     },
     {
@@ -5793,6 +5791,14 @@
       "of": "2ec42b52",
       "at": [
         "covenant-day:guide.comparison.rows[7].cells.jkk"
+      ]
+    },
+    {
+      "t": "9 آوریل 2027، ساعت 4:00 بعدازظهر",
+      "of": "b70c1bbf",
+      "at": [
+        "covenant-day:guide.comparison.rows[7].cells.g15",
+        "covenant-day:guide.comparison.rows[7].cells.g611"
       ]
     },
     {

@@ -342,7 +342,7 @@ export const davidsonDay: SportsProgram = {
       { cls: "'24", name: 'Chase Perry', sport: 'Boys Soccer', college: 'Chicago', conf: 'UAA', level: 'D3' },
     ],
     rosterNote:
-      'The Class of 2024 is listed from college rosters, because the school published no signing list for that year. The Class of 2026 is complete: the school’s 2025–26 Athletics Recap names all eight. Each college is the one the athlete signed with out of Davidson Day. Levon Jacobs played his freshman season at the University of Charleston in West Virginia. This site added the level labels and conferences from each college’s NCAA status. Flagler competes in the Peach Belt Conference through 2026–27 and joins the Sunshine State Conference in 2027–28.',
+      'The Class of 2024 is listed from college rosters, because the school published no signing list for that year. The Class of 2026 is complete: the school’s 2025–26 Athletics Recap names all eight. Each college is the one the athlete signed with out of Davidson Day. This site added the level labels and conferences from each college’s NCAA status. Flagler competes in the Peach Belt Conference through 2026–27 and joins the Sunshine State Conference in 2027–28.',
     sources: [
       {
         label: 'davidsonday.org — seven athletes sign letters of intent',

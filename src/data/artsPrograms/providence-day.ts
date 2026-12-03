@@ -20,13 +20,14 @@
 
 import type { ArtsProgram } from '../artsProgram.ts'
 
-const PD_ARTS = 'https://www.providenceday.org/the-pd-difference/arts'
-const PD_US = 'https://www.providenceday.org/upper-school/arts'
-const PD_MS = 'https://www.providenceday.org/middle-school/arts'
-const PD_LS = 'https://www.providenceday.org/lower-school/arts'
+const PD_ARTS = 'https://www.providenceday.org/arts'
+const PD_US = 'https://www.providenceday.org/arts/upper-school-arts'
+const PD_MS = 'https://www.providenceday.org/arts/middle-school-arts'
+const PD_LS = 'https://www.providenceday.org/arts/lower-school-arts'
 const PD_AWARDS = 'https://www.providenceday.org/performances-and-awards'
+// Removed in the school's 2026 site rebuild; the last capture is the citation.
 const PD_FOTA =
-  'https://www.providenceday.org/the-pd-difference/get-involved/friends-of-the-arts'
+  'https://web.archive.org/web/20260721163632/https://www.providenceday.org/the-pd-difference/get-involved/friends-of-the-arts'
 
 export const providenceDay: ArtsProgram = {
   ladder: {
@@ -49,7 +50,7 @@ export const providenceDay: ArtsProgram = {
           'Sequential music reading; percussion work; 4th graders learn the recorder',
           'Separate Lower School Music, Theatre and Visual Arts strands',
           'Arts field trips on a rotating basis — a musical, a symphony concert or a ballet',
-          'A Lower School musical each year (2025-26: "Schoolhouse Rock Jr.")',
+          'A Lower School musical each year (2026-27: "Jungle Book", Oct 2–3, 2026)',
         ],
       },
       {
@@ -57,7 +58,7 @@ export const providenceDay: ArtsProgram = {
         grades: '6–8',
         items: [
           'Band · chorus · orchestra · theatre · technical theatre — tech starts this early',
-          'A Middle School musical (2025-26: "Disney\'s Descendants The Musical")',
+          'A Middle School musical (2026-27: "Footloose: Youth Edition", Feb 5–6, 2027)',
           'Ensembles perform on and off campus at local and state competitions',
           'Visual arts built to feed progressively into the Upper School studio',
           'First honors doors open — NCAIS honors ensembles are optional from MS',
@@ -85,6 +86,9 @@ export const providenceDay: ArtsProgram = {
         text: 'Master classes and visiting artists add to class work in both Middle and Upper School. The school claims over 40 masterclass opportunities in the performing arts (school-reported, no time window given).',
       },
       {
+        // VERIFY (dev note, 2026-12-03): the Friends of the Arts page was removed in
+        // the school's 2026 site rebuild with no replacement; cited from its Jul 2026
+        // Wayback capture.
         label: 'Friends of the Arts',
         text: 'The Parents’ Association volunteer group that supports both departments. It provides: ushers · a theatre behind-the-scenes crew running concessions and tickets · production photography and T-shirts · the crew that hangs student and faculty artwork across campus. It is open to parents, faculty, alumni and grandparents, with no membership fee.',
       },
@@ -98,7 +102,7 @@ export const providenceDay: ArtsProgram = {
       { label: 'Lower School Arts', url: PD_LS },
       { label: 'Middle School Arts', url: PD_MS },
       { label: 'Upper School Arts', url: PD_US },
-      { label: 'Friends of the Arts', url: PD_FOTA },
+      { label: 'Friends of the Arts (Wayback, Jul 2026 — page removed in the 2026 rebuild)', url: PD_FOTA },
     ],
   },
 
@@ -113,13 +117,16 @@ export const providenceDay: ArtsProgram = {
         season: 'Fall',
         kind: 'Play / One-Act',
         detail:
-          '2025-26: The Crucible (Oct 24–26) — the same production doubles as the NCTC one-act entry. 2026-27 already cast: The Women of Lockerbie. Recent: Psycho Beach Party (2024), Radium Girls (2023).',
+          '2026-27: The Women of Lockerbie, the fall one-act (Oct 23–25, 2026). Last season the fall show doubled as the NCTC one-act entry. Recent: The Crucible (2025), Psycho Beach Party (2024), Radium Girls (2023).',
       },
       {
         season: 'Spring',
         kind: 'Musical',
         detail:
-          '2025-26: Sweet Charity (Apr 16–18), auditions the prior December. Recent: Peter Pan (2025), Freaky Friday (2024), Once Upon a Mattress (2023), Xanadu (2022).',
+          // VERIFY (dev note, 2026-12-03): the Upper School Arts page prints the title
+          // "Mama Mia" and an audition window of "November 30 - November 2, 2026" (a
+          // typo); the card uses the show's real title and does not copy the window.
+          '2026-27: Mamma Mia! (Apr 15–17, 2027), auditions the prior fall. Recent: Sweet Charity (2026), Peter Pan (2025), Freaky Friday (2024), Once Upon a Mattress (2023), Xanadu (2022).',
       },
     ],
     whoRunsIt:
@@ -262,7 +269,7 @@ export const providenceDay: ArtsProgram = {
       { label: 'Arts overview (honors counts)', url: PD_ARTS },
       {
         label: 'PD news — five students earn ACDA Southern Region Honor Choir spots',
-        url: 'https://www.providenceday.org/about/pd-communications/news-media/post/~board/news-media/post/providence-day-students-earn-spot-in-one-of-choral-musics-most-prestigious-honors',
+        url: 'https://www.providenceday.org/pd-communications/news-media/post/~board/news-media/post/providence-day-students-earn-spot-in-one-of-choral-musics-most-prestigious-honors',
       },
     ],
   },
@@ -297,6 +304,8 @@ export const providenceDay: ArtsProgram = {
       {
         when: 'Spring',
         name: 'Best-of-Year exhibit',
+        // VERIFY (dev note, 2026-12-03): the rebuilt Upper School Arts page now says
+        // "Coming Soon" for this show; "month-long run" is from the old page.
         detail: 'the department’s flagship annual show, a month-long run',
       },
       {
@@ -317,7 +326,7 @@ export const providenceDay: ArtsProgram = {
       { label: 'Middle School Arts', url: PD_MS },
       {
         label: 'PD news — 2025 Scholastic Awards',
-        url: 'https://www.providenceday.org/about/pd-communications/news-media/post/~board/news-media/post/artists-and-writers-shine-in-2025-scholastic-awards',
+        url: 'https://www.providenceday.org/pd-communications/news-media/post/~board/news-media/post/artists-and-writers-shine-in-2025-scholastic-awards',
       },
     ],
   },

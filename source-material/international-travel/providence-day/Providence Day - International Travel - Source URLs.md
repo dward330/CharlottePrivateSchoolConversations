@@ -288,3 +288,30 @@ or rendered.**
 - https://www.providenceday.org/switzerland-2026-ms (HTTP 200): "Open To: Current 6-8 grade students".
 - https://www.providenceday.org/fs/elements/34733 (Exchanges tile of /upper-school/global-education, read with ?is_popup=true&show_post=true and post ids 4486-4488): "PD students have engaged in two- to four-week exchanges in countries such as Colombia, Australia, Bermuda, Peru, Germany, Japan, and New Zealand."
 - https://www.providenceday.org/the-pd-difference/global-education/global-map (HTTP 200): two students "spent two separate weeks in March on an exchange to Bermuda High School for Girls" (names omitted here).
+
+### Re-verification 2026-12-03 (plan pdrevamp)
+
+Providence Day rebuilt its website in late 2026. Every URL below was probed in a browser on 2026-12-03; the full map is in `source-material/news/providence-day/Providence Day - News - Website Revamp and URL Map 2026-12.md`. The dated rows above keep their original URLs; these are where they point now:
+
+- `https://www.providenceday.org/about/pd-communications/news-media/post/~board/news-media/post/celebrating-20-years-of-partnership-with-charlotte-chinese-academy` → <https://www.providenceday.org/pd-communications/news-media/post/~board/news-media/post/celebrating-20-years-of-partnership-with-charlotte-chinese-academy>
+- `https://www.providenceday.org/about/pd-communications/news-media/post/~board/news-media/post/cultural-connections-celebrating-the-traditions-that-make-us-who-we-are` → <https://www.providenceday.org/pd-communications/news-media/post/~board/news-media/post/cultural-connections-celebrating-the-traditions-that-make-us-who-we-are>
+- `https://www.providenceday.org/about/pd-communications/news-media/post/~board/news-media/post/dancing-into-diwali-teachers-and-students-celebrate-culture-and-community-together` → <https://www.providenceday.org/pd-communications/news-media/post/~board/news-media/post/dancing-into-diwali-teachers-and-students-celebrate-culture-and-community-together>
+- `https://www.providenceday.org/about/pd-communications/news-media/post/~board/news-media/post/providence-day-earns-prestigious-national-recognition-in-global-education` → <https://www.providenceday.org/pd-communications/news-media/post/~board/news-media/post/providence-day-earns-prestigious-national-recognition-in-global-education>
+- `https://www.providenceday.org/about/pd-communications/news-media/post/~board/news-media/post/tech-talk-goes-global-pd-middle-school-leads-round-square-postcard` → <https://www.providenceday.org/pd-communications/news-media/post/~board/news-media/post/tech-talk-goes-global-pd-middle-school-leads-round-square-postcard>
+- `https://www.providenceday.org/about/pd-communications/news-media/post/~board/news-media/post/the-lower-school-makes-global-connections-through-round-square` → <https://www.providenceday.org/pd-communications/news-media/post/~board/news-media/post/the-lower-school-makes-global-connections-through-round-square>
+- `https://www.providenceday.org/about/pd-communications/news-media/post/~board/news-media/post/world-language-journey-opens-up-student-opportunities` → <https://www.providenceday.org/pd-communications/news-media/post/~board/news-media/post/world-language-journey-opens-up-student-opportunities>
+- `https://www.providenceday.org/about/pd-communications/podcast-from-the-horses-mouth` → <https://www.providenceday.org/pd-communications/podcast-from-the-horses-mouth>
+- `https://www.providenceday.org/admissions/why-providence-day` → gone; its replacement, /admissions/whats-special-about-providence-day-school, carries none of its figures. Last capture: https://web.archive.org/web/20250517165337/https://www.providenceday.org/admissions/why-providence-day
+- `https://www.providenceday.org/calendars` → <https://www.providenceday.org/calendar>
+- `https://www.providenceday.org/france-2026-us` → taken down after registration closed; capture https://web.archive.org/web/20261006012638/https://www.providenceday.org/france-2026-us
+- `https://www.providenceday.org/global-studies-diploma` → <https://www.providenceday.org/the-pd-difference/global-education/global-studies-diploma>
+- `https://www.providenceday.org/iceland-2026-us` → taken down after registration closed; capture https://web.archive.org/web/20261006012436/https://www.providenceday.org/iceland-2026-us
+- `https://www.providenceday.org/japan-2026-us` → taken down after registration closed; no capture exists; this record is the transcription
+- `https://www.providenceday.org/lower-school/global-education` → <https://www.providenceday.org/the-pd-difference/global-education/lower-school-global-education>
+- `https://www.providenceday.org/middle-school/global-education` → <https://www.providenceday.org/the-pd-difference/global-education/middle-school-global-education>
+- `https://www.providenceday.org/philanthropy/endowment` → <https://www.providenceday.org/community-impact/give-to-pd/endowment> (content reduced: no total and no named funds; last capture https://web.archive.org/web/20260516134136/https://www.providenceday.org/philanthropy/endowment)
+- `https://www.providenceday.org/switzerland-2026-ms` → taken down after registration closed; no capture exists; this record is the transcription
+- `https://www.providenceday.org/the-pd-difference/academics` → <https://www.providenceday.org/academics>
+- `https://www.providenceday.org/the-pd-difference/leadership/strategic-framework` → <https://www.providenceday.org/about/leadership/strategic-framework>
+- `https://www.providenceday.org/upper-school` → <https://www.providenceday.org/academics/upper-school>
+- `https://www.providenceday.org/upper-school/global-education` → <https://www.providenceday.org/the-pd-difference/global-education/upper-school-global-education>

@@ -152,8 +152,6 @@
       "of": "fb579f08",
       "at": [
         "providence-day:guide.stats[2].value",
-        "providence-day:guide.bands[1].deadlines[3].value",
-        "providence-day:guide.bands[2].deadlines[3].value",
         "charlotte-latin:guide.stats[2].value"
       ],
       "t": "$2,500"
@@ -256,7 +254,6 @@
         "providence-day:guide.bands[0].checklistRows[3].due",
         "providence-day:guide.bands[0].checklistRows[4].due",
         "providence-day:guide.bands[0].checklistRows[5].due",
-        "providence-day:guide.bands[0].checklistRows[6].due",
         "providence-day:guide.comparison.rows[1].cells.tkk",
         "charlotte-christian:guide.bands[0].deadlines[1].value",
         "charlotte-christian:guide.bands[0].checklistRows[5].due",
@@ -530,12 +527,12 @@
       "t": "anvan 2 janvye"
     },
     {
-      "text": "Apply early — the Readiness Screening can't be scheduled until the application is in, and the earliest applicants get the earliest slots. Fee amount isn't published; confirm with admissions.",
-      "of": "603be8d3",
+      "text": "Apply early. The application is due Jan 2, and the Classroom Visits follow on Jan 23 and Jan 30. Fee amount isn't published; confirm with admissions.",
+      "of": "34dcf12c",
       "at": [
         "providence-day:guide.bands[0].steps[1].detail"
       ],
-      "t": "Aplike bonè — yo pa ka fikse Egzamen Preparasyon an toutotan aplikasyon an poko rive, epi moun ki aplike pi bonè jwenn premye plas yo. Montan frè a pa pibliye; konfime l ak admisyon."
+      "t": "Aplike bonè. Aplikasyon an dwe rive 2 janvye, epi Vizit nan Salklas yo vin apre sa, 23 janvye ak 30 janvye. Montan frè a pa pibliye; konfime l ak admisyon."
     },
     {
       "text": "Preschool Teacher Recommendation Form",
@@ -553,7 +550,6 @@
         "providence-day:guide.bands[0].steps[2].tag",
         "providence-day:guide.bands[0].steps[3].tag",
         "providence-day:guide.bands[0].steps[4].tag",
-        "providence-day:guide.bands[0].steps[5].tag",
         "charlotte-christian:guide.bands[0].steps[5].tag",
         "charlotte-country-day:guide.bands[0].steps[5].tag",
         "charlotte-country-day:guide.bands[0].steps[6].tag",
@@ -600,12 +596,12 @@
       "t": "Egzamen Preparasyon pou Lekòl"
     },
     {
-      "text": "\"Application MUST be submitted prior to scheduling the Readiness Screening\" — the sequencing quirk that makes step 2 urgent.",
-      "of": "d2bdd824",
+      "text": "One of three TK/K assessments, all due by Feb 1. Ask admissions how to schedule it.",
+      "of": "f5e0a4d2",
       "at": [
         "providence-day:guide.bands[0].steps[4].detail"
       ],
-      "t": "\"Aplikasyon an DWE depoze anvan yo fikse Egzamen Preparasyon an\" — se detay lòd sa a ki fè etap 2 a ijan."
+      "t": "Youn nan twa evalyasyon TK/K yo, ki tout dwe fèt anvan 1ye fevriye. Mande admisyon kijan pou fikse l."
     },
     {
       "text": "TK/K Classroom Visit",
@@ -616,12 +612,20 @@
       "t": "Vizit nan Salklas TK/K"
     },
     {
-      "text": "A required visit — the school observes readiness in a real classroom setting.",
-      "of": "b055b157",
+      "text": "Jan 23 or Jan 30",
+      "of": "4e74977a",
+      "at": [
+        "providence-day:guide.bands[0].steps[5].tag"
+      ],
+      "t": "23 janvye oswa 30 janvye"
+    },
+    {
+      "text": "A required visit, held on the calendar's two Classroom Visit mornings: Jan 23 and Jan 30, 2027, 8:00 a.m.–12:00 p.m. The school observes readiness in a real classroom setting.",
+      "of": "0c8e7c7a",
       "at": [
         "providence-day:guide.bands[0].steps[5].detail"
       ],
-      "t": "Yon vizit obligatwa — lekòl la obsève preparasyon an nan yon vrè salklas."
+      "t": "Yon vizit obligatwa, ki fèt pandan de maten Vizit nan Salklas ki nan kalandriye a: 23 janvye ak 30 janvye 2027, 8:00 a.m.–12:00 p.m. Lekòl la obsève preparasyon an nan yon vrè salklas."
     },
     {
       "text": "Decision → contract + deposit",
@@ -664,12 +668,12 @@
       "t": "Poukisa TK/K diferan"
     },
     {
-      "text": "The youngest band runs on an **earlier calendar** than everyone else. Instead of standardized testing, it uses a **readiness model** with three parts: the WPPSI-IV, a Readiness Screening and a Classroom Visit. Three parts means three appointments to schedule. That is one more reason to apply early.",
-      "of": "0ab043b6",
+      "text": "The youngest band runs on an **earlier calendar** than everyone else. Instead of standardized testing, it uses a **readiness model** with three parts: the WPPSI-IV, a Readiness Screening and a Classroom Visit. Three parts means three appointments to schedule, all by Feb 1. That is one more reason to apply early.",
+      "of": "3d34e7e4",
       "at": [
         "providence-day:guide.bands[0].watchOuts[0].text"
       ],
-      "t": "Nivo ki pi piti a mache sou yon **kalandriye pi bonè** pase tout lòt yo. Olye pou tès estandadize, li itilize yon **modèl preparasyon** ki gen twa pati: WPPSI-IV la, yon Egzamen Preparasyon ak yon Vizit nan Salklas. Twa pati vle di twa randevou pou fikse. Se yon lòt rezon ankò pou aplike bonè."
+      "t": "Nivo ki pi piti a mache sou yon **kalandriye pi bonè** pase tout lòt yo. Olye pou tès estandadize, li itilize yon **modèl preparasyon** ki gen twa pati: WPPSI-IV la, yon Egzamen Preparasyon ak yon Vizit nan Salklas. Twa pati vle di twa randevou pou fikse, tout anvan 1ye fevriye. Se yon lòt rezon ankò pou aplike bonè."
     },
     {
       "text": "Age eligibility",
@@ -696,12 +700,12 @@
       "t": "Aplike bonè."
     },
     {
-      "text": "The Readiness Screening cannot be scheduled until the application is submitted — the earliest applicants get the earliest assessment slots, and review turns rolling after the first round.",
-      "of": "b2c8a460",
+      "text": "Apply by Jan 2 to be in the first round. The three assessments are due by Feb 1, and review turns rolling after the first round.",
+      "of": "b990f9f5",
       "at": [
         "providence-day:guide.bands[0].checklistCallout.text"
       ],
-      "t": "Yo pa ka fikse Egzamen Preparasyon an toutotan aplikasyon an poko depoze — moun ki aplike pi bonè jwenn premye plas evalyasyon yo, epi revizyon an vin kontinyèl apre premye tou a."
+      "t": "Aplike anvan 2 janvye pou w fè pati premye tou a. Twa evalyasyon yo dwe fèt anvan 1ye fevriye, epi revizyon an vin kontinyèl apre premye tou a."
     },
     {
       "text": "Submit the Inquiry form and book a campus tour",
@@ -794,12 +798,12 @@
       "t": "Fè Egzamen Preparasyon pou Lekòl la"
     },
     {
-      "text": "Cannot be scheduled until the application is submitted.",
-      "of": "0b8487f0",
+      "text": "One of three TK/K assessments. Ask admissions how to schedule it.",
+      "of": "6f3ad30e",
       "at": [
         "providence-day:guide.bands[0].checklistRows[5].detail"
       ],
-      "t": "Yo pa ka fikse l toutotan aplikasyon an poko depoze."
+      "t": "Youn nan twa evalyasyon TK/K yo. Mande admisyon kijan pou fikse l."
     },
     {
       "text": "Attend the TK/K Classroom Visit",
@@ -810,12 +814,20 @@
       "t": "Patisipe nan Vizit nan Salklas TK/K la"
     },
     {
-      "text": "A required visit — readiness is observed in a real classroom.",
-      "of": "5412ebc5",
+      "text": "Held on the calendar's two Classroom Visit mornings: Jan 23 and Jan 30, 2027, 8:00 a.m.–12:00 p.m.",
+      "of": "f2eb186e",
       "at": [
         "providence-day:guide.bands[0].checklistRows[6].detail"
       ],
-      "t": "Yon vizit obligatwa — yo obsève preparasyon an nan yon vrè salklas."
+      "t": "Fèt pandan de maten Vizit nan Salklas ki nan kalandriye a: 23 janvye ak 30 janvye 2027, 8:00 a.m.–12:00 p.m."
+    },
+    {
+      "text": "Jan 30, 2027",
+      "of": "5158dee0",
+      "at": [
+        "providence-day:guide.bands[0].checklistRows[6].due"
+      ],
+      "t": "30 janvye 2027"
     },
     {
       "text": "Watch for the decision",
@@ -852,7 +864,9 @@
       "text": "Due at noon; the deposit is credited toward tuition.",
       "of": "6ee1014f",
       "at": [
-        "providence-day:guide.bands[0].checklistRows[8].detail"
+        "providence-day:guide.bands[0].checklistRows[8].detail",
+        "providence-day:guide.bands[1].checklistRows[6].detail",
+        "providence-day:guide.bands[2].checklistRows[6].detail"
       ],
       "t": "Li dwe rive midi; yo dedwi depo a sou frè eskolè a."
     },
@@ -880,10 +894,8 @@
       "of": "deb16d0c",
       "at": [
         "providence-day:guide.bands[1].deadlines[2].value",
-        "providence-day:guide.bands[1].steps[4].tag",
         "providence-day:guide.bands[1].checklistRows[5].due",
         "providence-day:guide.bands[2].deadlines[2].value",
-        "providence-day:guide.bands[2].steps[4].tag",
         "providence-day:guide.bands[2].checklistRows[5].due",
         "charlotte-latin:guide.bands[1].deadlines[2].value",
         "charlotte-latin:guide.bands[1].checklistRows[6].due",
@@ -923,13 +935,41 @@
       "t": "rezilta premye tou yo soti, 4:00 p.m."
     },
     {
-      "text": "deposit with the contract, credited to tuition",
-      "of": "d6889cfb",
+      "text": "Apr 16, 2027",
+      "of": "91a9b508",
+      "at": [
+        "providence-day:guide.bands[1].deadlines[3].value",
+        "providence-day:guide.bands[1].checklistRows[6].due",
+        "providence-day:guide.bands[2].deadlines[3].value",
+        "providence-day:guide.bands[2].checklistRows[6].due",
+        "charlotte-christian:guide.bands[1].deadlines[3].value",
+        "charlotte-christian:guide.bands[1].checklistRows[8].due",
+        "charlotte-christian:guide.bands[2].deadlines[3].value",
+        "charlotte-christian:guide.bands[2].checklistRows[8].due",
+        "charlotte-christian:guide.bands[3].deadlines[3].value",
+        "charlotte-christian:guide.bands[3].checklistRows[11].due",
+        "charlotte-country-day:guide.bands[1].deadlines[3].value",
+        "charlotte-country-day:guide.bands[1].checklistRows[8].due",
+        "charlotte-country-day:guide.bands[2].deadlines[3].value",
+        "charlotte-country-day:guide.bands[2].checklistRows[9].due",
+        "covenant-day:guide.bands[1].deadlines[3].value",
+        "covenant-day:guide.bands[1].checklistRows[9].due",
+        "covenant-day:guide.bands[2].deadlines[3].value",
+        "covenant-day:guide.bands[2].checklistRows[10].due",
+        "charlotte-prep:guide.bands[1].deadlines[3].value",
+        "charlotte-prep:guide.bands[1].checklistRows[6].due",
+        "charlotte-prep:guide.comparison.rows[3].cells.g18"
+      ],
+      "t": "16 avril 2027"
+    },
+    {
+      "text": "contracts + $2,500 deposit due at noon",
+      "of": "69a267cf",
       "at": [
         "providence-day:guide.bands[1].deadlines[3].label",
         "providence-day:guide.bands[2].deadlines[3].label"
       ],
-      "t": "depo ansanm ak kontra a, yo dedwi l sou frè eskolè a"
+      "t": "kontra + depo $2,500 dwe rive midi"
     },
     {
       "text": "Submit the Grades 1–5 application + fee",
@@ -1047,13 +1087,29 @@
       "t": "Tès la depann de klas la. **Moun k ap antre nan klas 1** fè WPPSI-IV la, menm echèl Wechsler pou timoun piti yo itilize pou TK/K. **Klas 2–4** fè WISC-V la, Echèl Wechsler Entèlijans pou Timoun. **Klas 5** fè ISEE a, Independent School Entrance Exam. Mande biwo admisyon an kijan pou pran randevou pou sa pitit ou a bezwen an."
     },
     {
-      "text": "First-round decisions release at 4:00 p.m. on April 9, 2027. Then the signed contract and $2,500 deposit secure the seat.",
-      "of": "6c1511dc",
+      "text": "Apr 9 → Apr 16",
+      "of": "f6651621",
+      "at": [
+        "providence-day:guide.bands[1].steps[4].tag",
+        "providence-day:guide.bands[2].steps[4].tag",
+        "charlotte-christian:guide.bands[1].steps[7].tag",
+        "charlotte-christian:guide.bands[2].steps[6].tag",
+        "charlotte-christian:guide.bands[3].steps[7].tag",
+        "charlotte-country-day:guide.bands[1].steps[7].tag",
+        "charlotte-country-day:guide.bands[2].steps[7].tag",
+        "covenant-day:guide.bands[1].steps[5].tag",
+        "covenant-day:guide.bands[2].steps[5].tag"
+      ],
+      "t": "9 avril → 16 avril"
+    },
+    {
+      "text": "First-round decisions release at 4:00 p.m. on April 9, 2027. The signed contract and $2,500 deposit are due at noon on April 16 and secure the seat.",
+      "of": "fd7e477d",
       "at": [
         "providence-day:guide.bands[1].steps[4].detail",
         "providence-day:guide.bands[2].steps[4].detail"
       ],
-      "t": "Rezilta premye tou yo soti a 4:00 p.m. nan dat 9 avril 2027. Apre sa, kontra siyen an ak depo $2,500 la asire plas la."
+      "t": "Rezilta premye tou yo soti a 4:00 p.m. nan dat 9 avril 2027. Kontra siyen an ak depo $2,500 la dwe rive a midi nan dat 16 avril, epi yo asire plas la."
     },
     {
       "text": "The band that splits by grade",
@@ -1151,24 +1207,6 @@
         "providence-day:guide.bands[2].checklistRows[5].detail"
       ],
       "t": "Rezilta premye tou yo soti a 4:00 p.m."
-    },
-    {
-      "text": "The deposit is credited toward tuition.",
-      "of": "08ea3269",
-      "at": [
-        "providence-day:guide.bands[1].checklistRows[6].detail",
-        "providence-day:guide.bands[2].checklistRows[6].detail"
-      ],
-      "t": "Yo dedwi depo a sou frè eskolè a."
-    },
-    {
-      "text": "After Apr 9, 2027",
-      "of": "7e5c7b9e",
-      "at": [
-        "providence-day:guide.bands[1].checklistRows[6].due",
-        "providence-day:guide.bands[2].checklistRows[6].due"
-      ],
-      "t": "Apre 9 avril 2027"
     },
     {
       "text": "Grades 6–12",
@@ -1345,12 +1383,12 @@
       "t": "An menm tan: orè èd finansye a"
     },
     {
-      "text": "Families new to the school submit the Clarity application ($65) by **Jan 22**. Complete both processes on time, and the aid decision arrives as part of the Enrollment Agreement. Applying for aid never affects admission. Separate committees make each decision.",
-      "of": "ec98f692",
+      "text": "Families new to the school submit the Clarity application ($65) by the school's financial-aid deadline. The rebuilt tuition page no longer prints the date, so confirm it with the business office (704-887-7023). Complete both processes on time, and the aid decision arrives as part of the Enrollment Agreement. Applying for aid never affects admission. Separate committees make each decision.",
+      "of": "126d33bd",
       "at": [
         "providence-day:guide.aid.text"
       ],
-      "t": "Fanmi ki nouvo nan lekòl la voye aplikasyon Clarity la ($65) anvan **22 janvye**. Fè tou de pwosesis yo alè, epi desizyon èd la ap vini avèk Kontra Enskripsyon an. Mande èd pa janm gen efè sou admisyon. Se komite separe ki pran chak desizyon."
+      "t": "Fanmi ki nouvo nan lekòl la voye aplikasyon Clarity la ($65) anvan dat limit èd finansye lekòl la. Nouvo paj frè eskolè a pa bay dat la ankò, kidonk konfime l ak biwo biznis la (704-887-7023). Fè tou de pwosesis yo alè, epi desizyon èd la ap vini avèk Kontra Enskripsyon an. Mande èd pa janm gen efè sou admisyon. Se komite separe ki pran chak desizyon."
     },
     {
       "text": "Financial Aid & Tuition",
@@ -1494,15 +1532,13 @@
       "t": "26 fevriye → kontra 5 mas, midi"
     },
     {
-      "text": "Apr 9, 2027, 4:00 p.m.",
-      "of": "b70c1bbf",
+      "text": "Apr 9, 2027, 4:00 p.m. → contracts Apr 16, noon",
+      "of": "b0957e18",
       "at": [
         "providence-day:guide.comparison.rows[4].cells.g15",
-        "providence-day:guide.comparison.rows[4].cells.g612",
-        "covenant-day:guide.comparison.rows[7].cells.g15",
-        "covenant-day:guide.comparison.rows[7].cells.g611"
+        "providence-day:guide.comparison.rows[4].cells.g612"
       ],
-      "t": "9 avril 2027, 4:00 p.m."
+      "t": "9 avril 2027, 4:00 p.m. → kontra 16 avril, midi"
     },
     {
       "text": "After first round",
@@ -1654,12 +1690,12 @@
       "t": "An menm tan — orè èd finansye a"
     },
     {
-      "text": "Complete the Clarity financial-aid application ($65 fee) by Jan 22 — both custodial and non-custodial parents submit documentation.",
-      "of": "559c8bc8",
+      "text": "Complete the Clarity financial-aid application ($65 fee) by the school's aid deadline. The tuition page no longer prints the date, so confirm it with the business office (704-887-7023). Both custodial and non-custodial parents submit documentation.",
+      "of": "7151d60a",
       "at": [
         "providence-day:guide.checklist.aidPanel.items[0]"
       ],
-      "t": "Ranpli aplikasyon èd finansye Clarity la (frè $65) anvan 22 janvye — ni paran ki gen gad la ni sa ki pa genyen l lan dwe voye dokiman."
+      "t": "Ranpli aplikasyon èd finansye Clarity la (frè $65) anvan dat limit èd lekòl la. Paj frè eskolè a pa bay dat la ankò, kidonk konfime l ak biwo biznis la (704-887-7023). Ni paran ki gen gad la ni sa ki pa genyen l lan dwe voye dokiman."
     },
     {
       "text": "Complete both processes on time and any aid decision arrives inside the Enrollment Agreement. Applying for aid does not influence admission.",
@@ -1708,12 +1744,12 @@
       "t": "En español: Claudia Trower — 704-887-7023"
     },
     {
-      "text": "Dates are for the 2027–28 entry cycle, as published on the providenceday.org admissions calendar and admissions-process pages (checked against the live site Sep 2026). Cycle dates change from year to year, so check the live calendar before acting. Items marked \"confirm\" are not published on the website. Compiled by Charlotte School Compare; not affiliated with Providence Day School.",
-      "of": "311fd4dc",
+      "text": "Dates are for the 2027–28 entry cycle, as published on the providenceday.org admissions calendar and admissions-process pages (checked against the live site Dec 2026). Cycle dates change from year to year, so check the live calendar before acting. Items marked \"confirm\" are not published on the website. Compiled by Charlotte School Compare; not affiliated with Providence Day School.",
+      "of": "7d4408c0",
       "at": [
         "providence-day:guide.checklist.disclaimer"
       ],
-      "t": "Dat yo se pou sik antre 2027–28 la, jan yo pibliye l sou kalandriye admisyon an ak sou paj pwosesis admisyon providenceday.org yo (verifye sou sit la an dirèk nan septanm 2026). Dat sik yo chanje chak ane, kidonk verifye kalandriye an dirèk la anvan w aji. Bagay ki make «konfime» pa pibliye sou sit entènèt la. Konpile pa Charlotte School Compare; li pa afilye ak Providence Day School."
+      "t": "Dat yo se pou sik antre 2027–28 la, jan yo pibliye l sou kalandriye admisyon an ak sou paj pwosesis admisyon providenceday.org yo (verifye sou sit la an dirèk nan desanm 2026). Dat sik yo chanje chak ane, kidonk verifye kalandriye an dirèk la anvan w aji. Bagay ki make «konfime» pa pibliye sou sit entènèt la. Konpile pa Charlotte School Compare; li pa afilye ak Providence Day School."
     },
     {
       "text": "Pick your child's entry point and the guide personalizes: the steps in order, the 2027–28 deadlines, and the testing for that band — plus a printable checklist to take with you. All four tracks follow the same main steps. What changes between them is the assessment, who schedules the Visit Day, whether there is an interview, and the deadline.",
@@ -3631,30 +3667,6 @@
       "t": "dokiman dosye yo dwe rive"
     },
     {
-      "text": "Apr 16, 2027",
-      "of": "91a9b508",
-      "at": [
-        "charlotte-christian:guide.bands[1].deadlines[3].value",
-        "charlotte-christian:guide.bands[1].checklistRows[8].due",
-        "charlotte-christian:guide.bands[2].deadlines[3].value",
-        "charlotte-christian:guide.bands[2].checklistRows[8].due",
-        "charlotte-christian:guide.bands[3].deadlines[3].value",
-        "charlotte-christian:guide.bands[3].checklistRows[11].due",
-        "charlotte-country-day:guide.bands[1].deadlines[3].value",
-        "charlotte-country-day:guide.bands[1].checklistRows[8].due",
-        "charlotte-country-day:guide.bands[2].deadlines[3].value",
-        "charlotte-country-day:guide.bands[2].checklistRows[9].due",
-        "covenant-day:guide.bands[1].deadlines[3].value",
-        "covenant-day:guide.bands[1].checklistRows[9].due",
-        "covenant-day:guide.bands[2].deadlines[3].value",
-        "covenant-day:guide.bands[2].checklistRows[10].due",
-        "charlotte-prep:guide.bands[1].deadlines[3].value",
-        "charlotte-prep:guide.bands[1].checklistRows[6].due",
-        "charlotte-prep:guide.comparison.rows[3].cells.g18"
-      ],
-      "t": "16 avril 2027"
-    },
-    {
       "text": "The school's JK–K sessions on **Oct 8, 2026 at 8:30 a.m.** and **Oct 22, 2026 at 9:30 a.m.** also cover Grade 1 in the published calendar. No separate Grade 1 event is named. If neither date works, contact admissions to arrange a visit.",
       "of": "dbceed73",
       "at": [
@@ -3702,20 +3714,6 @@
         "charlotte-christian:guide.bands[1].steps[6].detail"
       ],
       "t": "Klas 1 fè pati menm pwosesis JK–klas 1 an ak nivo ki pi piti a. Kidonk timoun k ap aplike pou klas sa a resevwa **seyans jwe 45 minit sou kanpis la**, se pa entèvyou fanmi an nivo ki pi gran yo ale ladan l. Biwo admisyon an pran randevou pou seyans jwe a apre yo resevwa aplikasyon w lan."
-    },
-    {
-      "text": "Apr 9 → Apr 16",
-      "of": "f6651621",
-      "at": [
-        "charlotte-christian:guide.bands[1].steps[7].tag",
-        "charlotte-christian:guide.bands[2].steps[6].tag",
-        "charlotte-christian:guide.bands[3].steps[7].tag",
-        "charlotte-country-day:guide.bands[1].steps[7].tag",
-        "charlotte-country-day:guide.bands[2].steps[7].tag",
-        "covenant-day:guide.bands[1].steps[5].tag",
-        "covenant-day:guide.bands[2].steps[5].tag"
-      ],
-      "t": "9 avril → 16 avril"
     },
     {
       "text": "This band is six weeks behind JK/K, on the Grades 1–12 track. The decision posts to the myCCS decision tab on **April 9, 2027 at 4 p.m.** and the enrollment contract is due **April 16, 2027 at noon**. The contract carries the **$1,500 per-student enrollment fee**. For a family new to the school, it also carries the **$1,250 new-family fee**.",
@@ -6501,6 +6499,15 @@
         "covenant-day:guide.comparison.rows[7].cells.jkk"
       ],
       "t": "26 fevriye 2027, 4:00 p.m."
+    },
+    {
+      "text": "Apr 9, 2027, 4:00 p.m.",
+      "of": "b70c1bbf",
+      "at": [
+        "covenant-day:guide.comparison.rows[7].cells.g15",
+        "covenant-day:guide.comparison.rows[7].cells.g611"
+      ],
+      "t": "9 avril 2027, 4:00 p.m."
     },
     {
       "text": "A $100 non-refundable application fee · the FACTS/RenWeb online application · a parent interview with the Admissions Director · at least one parent must be a Christ-follower who is active in a local Christian church · a pastor’s recommendation · a $1,000 non-refundable enrollment deposit at contract · rolling admissions after the priority dates · no on-campus testing, shadow visit or parent interview for a late applicant unless space remains after April 9",

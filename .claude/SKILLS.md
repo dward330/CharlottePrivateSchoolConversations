@@ -249,7 +249,7 @@ metrics.ts · metricValues.ts · financialAidReports.ts · locales/*.json
 
 **Wire a school's live "Latest News" section.**
 
-`.claude/skills/add-school-news/SKILL.md` · added 2026-08-27 · updated 2026-11-01
+`.claude/skills/add-school-news/SKILL.md` · added 2026-08-27 · updated 2026-12-03
 
 Every school's news board runs on a different CMS with different markup. **There is no
 universal parser.** This skill is the per-school procedure plus the traps that silently
@@ -272,6 +272,10 @@ Then: inspect the real HTML → write the parser → persist provenance → regi
 **Five documented traps:** the photo may not be in `src` · `og:description` may be
 boilerplate · a photo caption can outrank the opening paragraph · a post may link to
 **another host** (most such rows are dropped) · the board may carry no summary at all.
+
+A school's site rebuild can **move the board without changing its markup** (Providence Day,
+2026-12-03): when a working section goes to its error state, check the board URL in a
+browser before touching the parser.
 
 > **⛔ THE ONE EXCEPTION — this section is NEVER translated.** Headlines, dates and
 > previews render in the source language in **every** locale. Not deferred work, not a bug.

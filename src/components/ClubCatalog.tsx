@@ -121,6 +121,18 @@ export function ClubCatalogBody({ catalog }: { catalog: ClubCatalog }) {
       <div className="catalog-foot">
         <SourceRowRaw className="catalog-src">
           <span className="catalog-src-text text-muted">{catalog.source}</span>
+          {/* The pages behind the source line, as links (plan pdrevamp). */}
+          {catalog.sourceLinks?.map((l) => (
+            <a
+              key={l.url}
+              className="srcrow-item"
+              href={l.url}
+              target="_blank"
+              rel="noreferrer noopener"
+            >
+              {l.label} ↗
+            </a>
+          ))}
         </SourceRowRaw>
       </div>
     </div>

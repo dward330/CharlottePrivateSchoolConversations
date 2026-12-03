@@ -144,8 +144,6 @@
       "of": "fb579f08",
       "at": [
         "providence-day:guide.stats[2].value",
-        "providence-day:guide.bands[1].deadlines[3].value",
-        "providence-day:guide.bands[2].deadlines[3].value",
         "charlotte-latin:guide.stats[2].value"
       ]
     },
@@ -237,7 +235,6 @@
         "providence-day:guide.bands[0].checklistRows[3].due",
         "providence-day:guide.bands[0].checklistRows[4].due",
         "providence-day:guide.bands[0].checklistRows[5].due",
-        "providence-day:guide.bands[0].checklistRows[6].due",
         "providence-day:guide.comparison.rows[1].cells.tkk",
         "charlotte-christian:guide.bands[0].deadlines[1].value",
         "charlotte-christian:guide.bands[0].checklistRows[5].due",
@@ -500,8 +497,8 @@
       ]
     },
     {
-      "t": "قدّم مبكرًا — لا يمكن تحديد موعد فحص الجاهزية قبل وصول الطلب، ومن يتقدّم أولًا يحصل على أولى المواعيد. مبلغ الرسوم غير منشور؛ تأكّد منه مع مكتب القبول.",
-      "of": "603be8d3",
+      "t": "قدّم مبكرًا. موعد تسليم الطلب 2 يناير، وتليه زيارات الصف في 23 يناير و30 يناير. مبلغ الرسوم غير منشور؛ تأكّد منه مع مكتب القبول.",
+      "of": "34dcf12c",
       "at": [
         "providence-day:guide.bands[0].steps[1].detail"
       ]
@@ -521,7 +518,6 @@
         "providence-day:guide.bands[0].steps[2].tag",
         "providence-day:guide.bands[0].steps[3].tag",
         "providence-day:guide.bands[0].steps[4].tag",
-        "providence-day:guide.bands[0].steps[5].tag",
         "charlotte-christian:guide.bands[0].steps[5].tag",
         "charlotte-country-day:guide.bands[0].steps[5].tag",
         "charlotte-country-day:guide.bands[0].steps[6].tag",
@@ -563,8 +559,8 @@
       ]
     },
     {
-      "t": "«يجب تقديم الطلب قبل تحديد موعد فحص الجاهزية» — وهذا الترتيب هو ما يجعل الخطوة 2 عاجلة.",
-      "of": "d2bdd824",
+      "t": "واحد من ثلاثة تقييمات لـ TK/K، وكلها مستحقّة بحلول 1 فبراير. اسأل مكتب القبول عن كيفية تحديد موعده.",
+      "of": "f5e0a4d2",
       "at": [
         "providence-day:guide.bands[0].steps[4].detail"
       ]
@@ -577,8 +573,15 @@
       ]
     },
     {
-      "t": "زيارة إلزامية — تلاحظ المدرسة جاهزية الطفل داخل صف حقيقي.",
-      "of": "b055b157",
+      "t": "23 يناير أو 30 يناير",
+      "of": "4e74977a",
+      "at": [
+        "providence-day:guide.bands[0].steps[5].tag"
+      ]
+    },
+    {
+      "t": "زيارة إلزامية، تُقام في صباحَي زيارة الصف المدرجَين في التقويم: 23 يناير و30 يناير 2027، 8:00 a.m.–12:00 p.m. تلاحظ المدرسة جاهزية الطفل داخل صف حقيقي.",
+      "of": "0c8e7c7a",
       "at": [
         "providence-day:guide.bands[0].steps[5].detail"
       ]
@@ -620,8 +623,8 @@
       ]
     },
     {
-      "t": "يسير أصغر المستويات وفق **تقويم أبكر** من الجميع. وبدلًا من الاختبارات المعيارية، يعتمد **نموذج جاهزية** من ثلاثة أجزاء: WPPSI-IV وفحص الجاهزية وزيارة الصف. وثلاثة أجزاء تعني ثلاثة مواعيد يجب ترتيبها. وهذا سبب آخر للتقديم مبكرًا.",
-      "of": "0ab043b6",
+      "t": "يسير أصغر المستويات وفق **تقويم أبكر** من الجميع. وبدلًا من الاختبارات المعيارية، يعتمد **نموذج جاهزية** من ثلاثة أجزاء: WPPSI-IV وفحص الجاهزية وزيارة الصف. وثلاثة أجزاء تعني ثلاثة مواعيد يجب ترتيبها، وكلها بحلول 1 فبراير. وهذا سبب آخر للتقديم مبكرًا.",
+      "of": "3d34e7e4",
       "at": [
         "providence-day:guide.bands[0].watchOuts[0].text"
       ]
@@ -648,8 +651,8 @@
       ]
     },
     {
-      "t": "لا يمكن تحديد موعد فحص الجاهزية قبل تقديم الطلب — فمن يتقدّم أولًا يحصل على أولى مواعيد التقييم، وتصبح المراجعة مستمرة بعد الجولة الأولى.",
-      "of": "b2c8a460",
+      "t": "قدّم بحلول 2 يناير لتكون ضمن الجولة الأولى. والتقييمات الثلاثة مستحقّة بحلول 1 فبراير، وتصبح المراجعة مستمرة بعد الجولة الأولى.",
+      "of": "b990f9f5",
       "at": [
         "providence-day:guide.bands[0].checklistCallout.text"
       ]
@@ -735,8 +738,8 @@
       ]
     },
     {
-      "t": "لا يمكن تحديد موعده قبل تقديم الطلب.",
-      "of": "0b8487f0",
+      "t": "واحد من ثلاثة تقييمات لـ TK/K. اسأل مكتب القبول عن كيفية تحديد موعده.",
+      "of": "6f3ad30e",
       "at": [
         "providence-day:guide.bands[0].checklistRows[5].detail"
       ]
@@ -749,10 +752,17 @@
       ]
     },
     {
-      "t": "زيارة إلزامية — تُلاحظ الجاهزية داخل صف حقيقي.",
-      "of": "5412ebc5",
+      "t": "تُقام في صباحَي زيارة الصف المدرجَين في التقويم: 23 يناير و30 يناير 2027، 8:00 a.m.–12:00 p.m.",
+      "of": "f2eb186e",
       "at": [
         "providence-day:guide.bands[0].checklistRows[6].detail"
+      ]
+    },
+    {
+      "t": "30 يناير 2027",
+      "of": "5158dee0",
+      "at": [
+        "providence-day:guide.bands[0].checklistRows[6].due"
       ]
     },
     {
@@ -787,7 +797,9 @@
       "t": "التسليم ظهرًا؛ وتُخصم الدفعة من الرسوم الدراسية.",
       "of": "6ee1014f",
       "at": [
-        "providence-day:guide.bands[0].checklistRows[8].detail"
+        "providence-day:guide.bands[0].checklistRows[8].detail",
+        "providence-day:guide.bands[1].checklistRows[6].detail",
+        "providence-day:guide.bands[2].checklistRows[6].detail"
       ]
     },
     {
@@ -812,10 +824,8 @@
       "of": "deb16d0c",
       "at": [
         "providence-day:guide.bands[1].deadlines[2].value",
-        "providence-day:guide.bands[1].steps[4].tag",
         "providence-day:guide.bands[1].checklistRows[5].due",
         "providence-day:guide.bands[2].deadlines[2].value",
-        "providence-day:guide.bands[2].steps[4].tag",
         "providence-day:guide.bands[2].checklistRows[5].due",
         "charlotte-latin:guide.bands[1].deadlines[2].value",
         "charlotte-latin:guide.bands[1].checklistRows[6].due",
@@ -853,8 +863,35 @@
       ]
     },
     {
-      "t": "الدفعة مع العقد، وتُخصم من الرسوم الدراسية",
-      "of": "d6889cfb",
+      "t": "16 أبريل 2027",
+      "of": "91a9b508",
+      "at": [
+        "providence-day:guide.bands[1].deadlines[3].value",
+        "providence-day:guide.bands[1].checklistRows[6].due",
+        "providence-day:guide.bands[2].deadlines[3].value",
+        "providence-day:guide.bands[2].checklistRows[6].due",
+        "charlotte-christian:guide.bands[1].deadlines[3].value",
+        "charlotte-christian:guide.bands[1].checklistRows[8].due",
+        "charlotte-christian:guide.bands[2].deadlines[3].value",
+        "charlotte-christian:guide.bands[2].checklistRows[8].due",
+        "charlotte-christian:guide.bands[3].deadlines[3].value",
+        "charlotte-christian:guide.bands[3].checklistRows[11].due",
+        "charlotte-country-day:guide.bands[1].deadlines[3].value",
+        "charlotte-country-day:guide.bands[1].checklistRows[8].due",
+        "charlotte-country-day:guide.bands[2].deadlines[3].value",
+        "charlotte-country-day:guide.bands[2].checklistRows[9].due",
+        "covenant-day:guide.bands[1].deadlines[3].value",
+        "covenant-day:guide.bands[1].checklistRows[9].due",
+        "covenant-day:guide.bands[2].deadlines[3].value",
+        "covenant-day:guide.bands[2].checklistRows[10].due",
+        "charlotte-prep:guide.bands[1].deadlines[3].value",
+        "charlotte-prep:guide.bands[1].checklistRows[6].due",
+        "charlotte-prep:guide.comparison.rows[3].cells.g18"
+      ]
+    },
+    {
+      "t": "تسليم العقود + دفعة $2,500 ظهرًا",
+      "of": "69a267cf",
       "at": [
         "providence-day:guide.bands[1].deadlines[3].label",
         "providence-day:guide.bands[2].deadlines[3].label"
@@ -968,8 +1005,23 @@
       ]
     },
     {
-      "t": "تُعلن قرارات الجولة الأولى في 9 أبريل 2027 الساعة 4:00 p.m. بعد ذلك يضمن العقد الموقَّع ووديعة $2,500 المقعد.",
-      "of": "6c1511dc",
+      "t": "9 أبريل ← 16 أبريل",
+      "of": "f6651621",
+      "at": [
+        "providence-day:guide.bands[1].steps[4].tag",
+        "providence-day:guide.bands[2].steps[4].tag",
+        "charlotte-christian:guide.bands[1].steps[7].tag",
+        "charlotte-christian:guide.bands[2].steps[6].tag",
+        "charlotte-christian:guide.bands[3].steps[7].tag",
+        "charlotte-country-day:guide.bands[1].steps[7].tag",
+        "charlotte-country-day:guide.bands[2].steps[7].tag",
+        "covenant-day:guide.bands[1].steps[5].tag",
+        "covenant-day:guide.bands[2].steps[5].tag"
+      ]
+    },
+    {
+      "t": "تُعلن قرارات الجولة الأولى في 9 أبريل 2027 الساعة 4:00 p.m. ويجب تسليم العقد الموقَّع ووديعة $2,500 ظهر 16 أبريل، وهما يضمنان المقعد.",
+      "of": "fd7e477d",
       "at": [
         "providence-day:guide.bands[1].steps[4].detail",
         "providence-day:guide.bands[2].steps[4].detail"
@@ -1058,22 +1110,6 @@
       "at": [
         "providence-day:guide.bands[1].checklistRows[5].detail",
         "providence-day:guide.bands[2].checklistRows[5].detail"
-      ]
-    },
-    {
-      "t": "تُخصم الدفعة من الرسوم الدراسية.",
-      "of": "08ea3269",
-      "at": [
-        "providence-day:guide.bands[1].checklistRows[6].detail",
-        "providence-day:guide.bands[2].checklistRows[6].detail"
-      ]
-    },
-    {
-      "t": "بعد 9 أبريل 2027",
-      "of": "7e5c7b9e",
-      "at": [
-        "providence-day:guide.bands[1].checklistRows[6].due",
-        "providence-day:guide.bands[2].checklistRows[6].due"
       ]
     },
     {
@@ -1231,8 +1267,8 @@
       ]
     },
     {
-      "t": "تقدّم الأسر الجديدة على المدرسة طلب Clarity ($65) بحلول **22 يناير**. أكمل الإجراءين في وقتهما، فيصل قرار المساعدة ضمن اتفاقية التسجيل. ولا يؤثر طلب المساعدة إطلاقًا في القبول. إذ تبتّ لجان منفصلة في كل قرار.",
-      "of": "ec98f692",
+      "t": "تقدّم الأسر الجديدة على المدرسة طلب Clarity ($65) بحلول الموعد النهائي للمساعدة المالية لدى المدرسة. ولم تعد صفحة الرسوم بعد إعادة بنائها تطبع هذا التاريخ، لذا تأكّد منه مع المكتب المالي (704-887-7023). أكمل الإجراءين في وقتهما، فيصل قرار المساعدة ضمن اتفاقية التسجيل. ولا يؤثر طلب المساعدة إطلاقًا في القبول. إذ تبتّ لجان منفصلة في كل قرار.",
+      "of": "126d33bd",
       "at": [
         "providence-day:guide.aid.text"
       ]
@@ -1365,13 +1401,11 @@
       ]
     },
     {
-      "t": "9 أبريل 2027، الساعة 4:00 عصرًا",
-      "of": "b70c1bbf",
+      "t": "9 أبريل 2027، 4:00 p.m. ← العقود 16 أبريل، ظهرًا",
+      "of": "b0957e18",
       "at": [
         "providence-day:guide.comparison.rows[4].cells.g15",
-        "providence-day:guide.comparison.rows[4].cells.g612",
-        "covenant-day:guide.comparison.rows[7].cells.g15",
-        "covenant-day:guide.comparison.rows[7].cells.g611"
+        "providence-day:guide.comparison.rows[4].cells.g612"
       ]
     },
     {
@@ -1508,8 +1542,8 @@
       ]
     },
     {
-      "t": "أكمل طلب المساعدة المالية Clarity (رسوم $65) بحلول 22 يناير — ويقدّم كلا الوالدين، الحاضن وغير الحاضن، المستندات المطلوبة.",
-      "of": "559c8bc8",
+      "t": "أكمل طلب المساعدة المالية Clarity (رسوم $65) بحلول الموعد النهائي للمساعدة لدى المدرسة. ولم تعد صفحة الرسوم تطبع التاريخ، لذا تأكّد منه مع المكتب المالي (704-887-7023). ويقدّم كلا الوالدين، الحاضن وغير الحاضن، المستندات المطلوبة.",
+      "of": "7151d60a",
       "at": [
         "providence-day:guide.checklist.aidPanel.items[0]"
       ]
@@ -1556,8 +1590,8 @@
       ]
     },
     {
-      "t": "التواريخ تخص دورة الالتحاق 2027–28، كما هي منشورة في تقويم القبول وصفحات إجراءات القبول على providenceday.org (جرى التحقق منها على الموقع المباشر في سبتمبر 2026). وتتغير تواريخ الدورة من سنة إلى أخرى، لذا تحقق منها في التقويم المباشر قبل اتخاذ أي إجراء. والعناصر المؤشَّر عليها بـ«تأكَّد» غير منشورة على الموقع. أعدّته Charlotte School Compare؛ وهو غير تابع لمدرسة Providence Day School.",
-      "of": "311fd4dc",
+      "t": "التواريخ تخص دورة الالتحاق 2027–28، كما هي منشورة في تقويم القبول وصفحات إجراءات القبول على providenceday.org (جرى التحقق منها على الموقع المباشر في ديسمبر 2026). وتتغير تواريخ الدورة من سنة إلى أخرى، لذا تحقق منها في التقويم المباشر قبل اتخاذ أي إجراء. والعناصر المؤشَّر عليها بـ«تأكَّد» غير منشورة على الموقع. أعدّته Charlotte School Compare؛ وهو غير تابع لمدرسة Providence Day School.",
+      "of": "7d4408c0",
       "at": [
         "providence-day:guide.checklist.disclaimer"
       ]
@@ -3264,29 +3298,6 @@
       ]
     },
     {
-      "t": "16 أبريل 2027",
-      "of": "91a9b508",
-      "at": [
-        "charlotte-christian:guide.bands[1].deadlines[3].value",
-        "charlotte-christian:guide.bands[1].checklistRows[8].due",
-        "charlotte-christian:guide.bands[2].deadlines[3].value",
-        "charlotte-christian:guide.bands[2].checklistRows[8].due",
-        "charlotte-christian:guide.bands[3].deadlines[3].value",
-        "charlotte-christian:guide.bands[3].checklistRows[11].due",
-        "charlotte-country-day:guide.bands[1].deadlines[3].value",
-        "charlotte-country-day:guide.bands[1].checklistRows[8].due",
-        "charlotte-country-day:guide.bands[2].deadlines[3].value",
-        "charlotte-country-day:guide.bands[2].checklistRows[9].due",
-        "covenant-day:guide.bands[1].deadlines[3].value",
-        "covenant-day:guide.bands[1].checklistRows[9].due",
-        "covenant-day:guide.bands[2].deadlines[3].value",
-        "covenant-day:guide.bands[2].checklistRows[10].due",
-        "charlotte-prep:guide.bands[1].deadlines[3].value",
-        "charlotte-prep:guide.bands[1].checklistRows[6].due",
-        "charlotte-prep:guide.comparison.rows[3].cells.g18"
-      ]
-    },
-    {
       "t": "جلستا JK–K الخاصتان بالمدرسة في **8 أكتوبر 2026 الساعة 8:30 a.m.** و**22 أكتوبر 2026 الساعة 9:30 a.m.** تشملان الصف 1 أيضًا في التقويم المنشور. ولم تُذكر أي فعالية منفصلة للصف 1. وإذا لم يناسبك أي من الموعدين، فتواصل مع القبول لترتيب زيارة.",
       "of": "dbceed73",
       "at": [
@@ -3327,19 +3338,6 @@
       "of": "237dfc8f",
       "at": [
         "charlotte-christian:guide.bands[1].steps[6].detail"
-      ]
-    },
-    {
-      "t": "9 أبريل ← 16 أبريل",
-      "of": "f6651621",
-      "at": [
-        "charlotte-christian:guide.bands[1].steps[7].tag",
-        "charlotte-christian:guide.bands[2].steps[6].tag",
-        "charlotte-christian:guide.bands[3].steps[7].tag",
-        "charlotte-country-day:guide.bands[1].steps[7].tag",
-        "charlotte-country-day:guide.bands[2].steps[7].tag",
-        "covenant-day:guide.bands[1].steps[5].tag",
-        "covenant-day:guide.bands[2].steps[5].tag"
       ]
     },
     {
@@ -5793,6 +5791,14 @@
       "of": "2ec42b52",
       "at": [
         "covenant-day:guide.comparison.rows[7].cells.jkk"
+      ]
+    },
+    {
+      "t": "9 أبريل 2027، الساعة 4:00 عصرًا",
+      "of": "b70c1bbf",
+      "at": [
+        "covenant-day:guide.comparison.rows[7].cells.g15",
+        "covenant-day:guide.comparison.rows[7].cells.g611"
       ]
     },
     {

@@ -26,8 +26,8 @@
 | --- | --- | --- |
 | S1 | https://resources.finalsite.net/images/v1788362356/provday/lefyqhx5ttu0r4ajnpha/2026-2027UpperSchoolCourseofStudy.pdf | 2026-2027 Upper School Course of Study (linked from the Upper School page as `/fs/resource-manager/view/6a2290f0-e553-40b2-952e-58ed6892c487`) |
 | S2 | https://resources.finalsite.net/images/v1788362944/provday/qzrb4ef3hjjfokpysrzd/2026-2027MiddleSchoolCourseofStudy.pdf | 2026-2027 Middle School Course of Study (linked from the Middle School page as `/fs/resource-manager/view/0bbc43eb-cf95-4c20-ae25-eb4b1d10744b`) |
-| S3 | https://www.providenceday.org/upper-school | Upper School page: department tallies and the 2026-27 link |
-| S4 | https://www.providenceday.org/middle-school | Middle School page: the 2026-27 link |
+| S3 | https://www.providenceday.org/academics/upper-school | Upper School page: department tallies and the 2026-27 link |
+| S4 | https://www.providenceday.org/academics/middle-school | Middle School page: the 2026-27 link |
 
 ## Index — every app course (built from 2025-26), located in the 2026-27 editions
 
@@ -4345,3 +4345,10 @@ hash above). Values relied on, verbatim from `pdftotext -layout`:
   with departmental approval." No kiln is mentioned.
 - **No "French 8" and no "Latin 6"** anywhere in S1 (0 hits each). The World Language grid tops out at "French 7
   (Adv)", "French AP", "Latin 5 (Adv)" and "AP Latin".
+
+### Re-verification 2026-12-03 (plan pdrevamp)
+
+Providence Day rebuilt its website in late 2026. Every URL below was probed in a browser on 2026-12-03; the full map is in `source-material/news/providence-day/Providence Day - News - Website Revamp and URL Map 2026-12.md`. The source list above was updated in place. The dated rows above keep their original URLs; these are where they point now:
+
+- `https://www.providenceday.org/middle-school` → <https://www.providenceday.org/academics/middle-school>
+- `https://www.providenceday.org/upper-school` → <https://www.providenceday.org/academics/upper-school>

@@ -144,8 +144,6 @@
       "of": "fb579f08",
       "at": [
         "providence-day:guide.stats[2].value",
-        "providence-day:guide.bands[1].deadlines[3].value",
-        "providence-day:guide.bands[2].deadlines[3].value",
         "charlotte-latin:guide.stats[2].value"
       ]
     },
@@ -237,7 +235,6 @@
         "providence-day:guide.bands[0].checklistRows[3].due",
         "providence-day:guide.bands[0].checklistRows[4].due",
         "providence-day:guide.bands[0].checklistRows[5].due",
-        "providence-day:guide.bands[0].checklistRows[6].due",
         "providence-day:guide.comparison.rows[1].cells.tkk",
         "charlotte-christian:guide.bands[0].deadlines[1].value",
         "charlotte-christian:guide.bands[0].checklistRows[5].due",
@@ -500,8 +497,8 @@
       ]
     },
     {
-      "t": "ముందుగానే దరఖాస్తు చేయండి — దరఖాస్తు అందేవరకు సన్నద్ధత పరీక్షకు సమయం కేటాయించరు, ముందుగా దరఖాస్తు చేసినవారికే ముందు స్లాట్లు దక్కుతాయి. రుసుము మొత్తం ప్రచురించలేదు; ప్రవేశాల కార్యాలయంతో నిర్ధారించుకోండి.",
-      "of": "603be8d3",
+      "t": "ముందుగానే దరఖాస్తు చేయండి. దరఖాస్తు గడువు జనవరి 2, ఆ తర్వాత జనవరి 23 మరియు జనవరి 30న తరగతి గది సందర్శనలు (Classroom Visits) ఉంటాయి. రుసుము మొత్తం ప్రచురించలేదు; ప్రవేశాల కార్యాలయంతో నిర్ధారించుకోండి.",
+      "of": "34dcf12c",
       "at": [
         "providence-day:guide.bands[0].steps[1].detail"
       ]
@@ -521,7 +518,6 @@
         "providence-day:guide.bands[0].steps[2].tag",
         "providence-day:guide.bands[0].steps[3].tag",
         "providence-day:guide.bands[0].steps[4].tag",
-        "providence-day:guide.bands[0].steps[5].tag",
         "charlotte-christian:guide.bands[0].steps[5].tag",
         "charlotte-country-day:guide.bands[0].steps[5].tag",
         "charlotte-country-day:guide.bands[0].steps[6].tag",
@@ -563,8 +559,8 @@
       ]
     },
     {
-      "t": "\"సన్నద్ధత పరీక్షకు సమయం కేటాయించే ముందు దరఖాస్తు తప్పనిసరిగా సమర్పించాలి\" — ఈ వరుసక్రమమే 2వ దశను అత్యవసరం చేస్తుంది.",
-      "of": "d2bdd824",
+      "t": "మూడు TK/K మూల్యాంకనాలలో ఇది ఒకటి, అన్నింటి గడువు ఫిబ్రవరి 1. దీనికి సమయం ఎలా కేటాయించుకోవాలో ప్రవేశాల కార్యాలయాన్ని అడగండి.",
+      "of": "f5e0a4d2",
       "at": [
         "providence-day:guide.bands[0].steps[4].detail"
       ]
@@ -577,8 +573,15 @@
       ]
     },
     {
-      "t": "తప్పనిసరి సందర్శన — నిజమైన తరగతి గదిలో పాఠశాల సన్నద్ధతను గమనిస్తుంది.",
-      "of": "b055b157",
+      "t": "జనవరి 23 లేదా జనవరి 30",
+      "of": "4e74977a",
+      "at": [
+        "providence-day:guide.bands[0].steps[5].tag"
+      ]
+    },
+    {
+      "t": "తప్పనిసరి సందర్శన, క్యాలెండర్‌లోని రెండు Classroom Visit ఉదయాల్లో జరుగుతుంది: జనవరి 23 మరియు జనవరి 30, 2027, 8:00 a.m.–12:00 p.m. నిజమైన తరగతి గదిలో పాఠశాల సన్నద్ధతను గమనిస్తుంది.",
+      "of": "0c8e7c7a",
       "at": [
         "providence-day:guide.bands[0].steps[5].detail"
       ]
@@ -620,8 +623,8 @@
       ]
     },
     {
-      "t": "అతి చిన్న స్థాయి మిగతా అందరికంటే **ముందస్తు కాలపట్టిక** ప్రకారం నడుస్తుంది. ప్రామాణిక పరీక్షలకు బదులు ఇది మూడు భాగాల **సన్నద్ధత నమూనా**ను ఉపయోగిస్తుంది: WPPSI-IV, సన్నద్ధత పరీక్ష, తరగతి గది సందర్శన. మూడు భాగాలంటే మూడు అపాయింట్‌మెంట్లు ఏర్పాటు చేసుకోవాలి. ముందుగా దరఖాస్తు చేయడానికి ఇది మరో కారణం.",
-      "of": "0ab043b6",
+      "t": "అతి చిన్న స్థాయి మిగతా అందరికంటే **ముందస్తు కాలపట్టిక** ప్రకారం నడుస్తుంది. ప్రామాణిక పరీక్షలకు బదులు ఇది మూడు భాగాల **సన్నద్ధత నమూనా**ను ఉపయోగిస్తుంది: WPPSI-IV, సన్నద్ధత పరీక్ష, తరగతి గది సందర్శన. మూడు భాగాలంటే మూడు అపాయింట్‌మెంట్లు ఏర్పాటు చేసుకోవాలి, అన్నీ ఫిబ్రవరి 1 లోపు. ముందుగా దరఖాస్తు చేయడానికి ఇది మరో కారణం.",
+      "of": "3d34e7e4",
       "at": [
         "providence-day:guide.bands[0].watchOuts[0].text"
       ]
@@ -648,8 +651,8 @@
       ]
     },
     {
-      "t": "దరఖాస్తు సమర్పించే వరకు సన్నద్ధత పరీక్షకు సమయం కేటాయించరు — ముందుగా దరఖాస్తు చేసినవారికే ముందు మూల్యాంకన స్లాట్లు దక్కుతాయి, మొదటి విడత తర్వాత సమీక్ష నిరంతరంగా మారుతుంది.",
-      "of": "b2c8a460",
+      "t": "మొదటి విడతలో ఉండాలంటే జనవరి 2 లోపు దరఖాస్తు చేయండి. మూడు మూల్యాంకనాల గడువు ఫిబ్రవరి 1, మరియు మొదటి విడత తర్వాత సమీక్ష నిరంతరంగా మారుతుంది.",
+      "of": "b990f9f5",
       "at": [
         "providence-day:guide.bands[0].checklistCallout.text"
       ]
@@ -735,8 +738,8 @@
       ]
     },
     {
-      "t": "దరఖాస్తు సమర్పించే వరకు సమయం కేటాయించలేరు.",
-      "of": "0b8487f0",
+      "t": "మూడు TK/K మూల్యాంకనాలలో ఇది ఒకటి. దీనికి సమయం ఎలా కేటాయించుకోవాలో ప్రవేశాల కార్యాలయాన్ని అడగండి.",
+      "of": "6f3ad30e",
       "at": [
         "providence-day:guide.bands[0].checklistRows[5].detail"
       ]
@@ -749,10 +752,17 @@
       ]
     },
     {
-      "t": "తప్పనిసరి సందర్శన — నిజమైన తరగతి గదిలో సన్నద్ధతను గమనిస్తారు.",
-      "of": "5412ebc5",
+      "t": "క్యాలెండర్‌లోని రెండు Classroom Visit ఉదయాల్లో జరుగుతుంది: జనవరి 23 మరియు జనవరి 30, 2027, 8:00 a.m.–12:00 p.m.",
+      "of": "f2eb186e",
       "at": [
         "providence-day:guide.bands[0].checklistRows[6].detail"
+      ]
+    },
+    {
+      "t": "జనవరి 30, 2027",
+      "of": "5158dee0",
+      "at": [
+        "providence-day:guide.bands[0].checklistRows[6].due"
       ]
     },
     {
@@ -787,7 +797,9 @@
       "t": "మధ్యాహ్నం లోపు అందాలి; డిపాజిట్ ట్యూషన్‌లో సర్దుబాటు అవుతుంది.",
       "of": "6ee1014f",
       "at": [
-        "providence-day:guide.bands[0].checklistRows[8].detail"
+        "providence-day:guide.bands[0].checklistRows[8].detail",
+        "providence-day:guide.bands[1].checklistRows[6].detail",
+        "providence-day:guide.bands[2].checklistRows[6].detail"
       ]
     },
     {
@@ -812,10 +824,8 @@
       "of": "deb16d0c",
       "at": [
         "providence-day:guide.bands[1].deadlines[2].value",
-        "providence-day:guide.bands[1].steps[4].tag",
         "providence-day:guide.bands[1].checklistRows[5].due",
         "providence-day:guide.bands[2].deadlines[2].value",
-        "providence-day:guide.bands[2].steps[4].tag",
         "providence-day:guide.bands[2].checklistRows[5].due",
         "charlotte-latin:guide.bands[1].deadlines[2].value",
         "charlotte-latin:guide.bands[1].checklistRows[6].due",
@@ -853,8 +863,35 @@
       ]
     },
     {
-      "t": "ఒప్పందంతో పాటు డిపాజిట్, ట్యూషన్‌లో సర్దుబాటు",
-      "of": "d6889cfb",
+      "t": "ఏప్రిల్ 16, 2027",
+      "of": "91a9b508",
+      "at": [
+        "providence-day:guide.bands[1].deadlines[3].value",
+        "providence-day:guide.bands[1].checklistRows[6].due",
+        "providence-day:guide.bands[2].deadlines[3].value",
+        "providence-day:guide.bands[2].checklistRows[6].due",
+        "charlotte-christian:guide.bands[1].deadlines[3].value",
+        "charlotte-christian:guide.bands[1].checklistRows[8].due",
+        "charlotte-christian:guide.bands[2].deadlines[3].value",
+        "charlotte-christian:guide.bands[2].checklistRows[8].due",
+        "charlotte-christian:guide.bands[3].deadlines[3].value",
+        "charlotte-christian:guide.bands[3].checklistRows[11].due",
+        "charlotte-country-day:guide.bands[1].deadlines[3].value",
+        "charlotte-country-day:guide.bands[1].checklistRows[8].due",
+        "charlotte-country-day:guide.bands[2].deadlines[3].value",
+        "charlotte-country-day:guide.bands[2].checklistRows[9].due",
+        "covenant-day:guide.bands[1].deadlines[3].value",
+        "covenant-day:guide.bands[1].checklistRows[9].due",
+        "covenant-day:guide.bands[2].deadlines[3].value",
+        "covenant-day:guide.bands[2].checklistRows[10].due",
+        "charlotte-prep:guide.bands[1].deadlines[3].value",
+        "charlotte-prep:guide.bands[1].checklistRows[6].due",
+        "charlotte-prep:guide.comparison.rows[3].cells.g18"
+      ]
+    },
+    {
+      "t": "ఒప్పందాలు + $2,500 డిపాజిట్ గడువు మధ్యాహ్నం",
+      "of": "69a267cf",
       "at": [
         "providence-day:guide.bands[1].deadlines[3].label",
         "providence-day:guide.bands[2].deadlines[3].label"
@@ -968,8 +1005,23 @@
       ]
     },
     {
-      "t": "మొదటి రౌండ్ నిర్ణయాలు ఏప్రిల్ 9, 2027న 4:00 p.m.కు విడుదలవుతాయి. ఆ తర్వాత సంతకం చేసిన ఒప్పందం మరియు $2,500 డిపాజిట్ సీటును ఖాయం చేస్తాయి.",
-      "of": "6c1511dc",
+      "t": "ఏప్రిల్ 9 → ఏప్రిల్ 16",
+      "of": "f6651621",
+      "at": [
+        "providence-day:guide.bands[1].steps[4].tag",
+        "providence-day:guide.bands[2].steps[4].tag",
+        "charlotte-christian:guide.bands[1].steps[7].tag",
+        "charlotte-christian:guide.bands[2].steps[6].tag",
+        "charlotte-christian:guide.bands[3].steps[7].tag",
+        "charlotte-country-day:guide.bands[1].steps[7].tag",
+        "charlotte-country-day:guide.bands[2].steps[7].tag",
+        "covenant-day:guide.bands[1].steps[5].tag",
+        "covenant-day:guide.bands[2].steps[5].tag"
+      ]
+    },
+    {
+      "t": "మొదటి రౌండ్ నిర్ణయాలు ఏప్రిల్ 9, 2027న 4:00 p.m.కు విడుదలవుతాయి. సంతకం చేసిన ఒప్పందం మరియు $2,500 డిపాజిట్ ఏప్రిల్ 16 మధ్యాహ్నం లోపు అందాలి, అవి సీటును ఖాయం చేస్తాయి.",
+      "of": "fd7e477d",
       "at": [
         "providence-day:guide.bands[1].steps[4].detail",
         "providence-day:guide.bands[2].steps[4].detail"
@@ -1058,22 +1110,6 @@
       "at": [
         "providence-day:guide.bands[1].checklistRows[5].detail",
         "providence-day:guide.bands[2].checklistRows[5].detail"
-      ]
-    },
-    {
-      "t": "డిపాజిట్ ట్యూషన్‌లో సర్దుబాటు అవుతుంది.",
-      "of": "08ea3269",
-      "at": [
-        "providence-day:guide.bands[1].checklistRows[6].detail",
-        "providence-day:guide.bands[2].checklistRows[6].detail"
-      ]
-    },
-    {
-      "t": "ఏప్రిల్ 9, 2027 తర్వాత",
-      "of": "7e5c7b9e",
-      "at": [
-        "providence-day:guide.bands[1].checklistRows[6].due",
-        "providence-day:guide.bands[2].checklistRows[6].due"
       ]
     },
     {
@@ -1231,8 +1267,8 @@
       ]
     },
     {
-      "t": "పాఠశాలకు కొత్తగా వచ్చే కుటుంబాలు Clarity దరఖాస్తు ($65)ను **జనవరి 22** లోపు సమర్పించాలి. రెండు ప్రక్రియలూ సకాలంలో పూర్తి చేస్తే, సహాయ నిర్ణయం ప్రవేశ ఒప్పందంలో భాగంగా వస్తుంది. సహాయం కోసం దరఖాస్తు చేయడం ప్రవేశంపై ఎప్పుడూ ప్రభావం చూపదు. ఒక్కో నిర్ణయాన్ని వేర్వేరు కమిటీలు తీసుకుంటాయి.",
-      "of": "ec98f692",
+      "t": "పాఠశాలకు కొత్తగా వచ్చే కుటుంబాలు Clarity దరఖాస్తు ($65)ను పాఠశాల ఆర్థిక సహాయ గడువు లోపు సమర్పించాలి. కొత్తగా రూపొందించిన ట్యూషన్ పేజీ ఇప్పుడు ఆ తేదీని చూపడం లేదు, కాబట్టి బిజినెస్ ఆఫీస్ (704-887-7023)తో నిర్ధారించుకోండి. రెండు ప్రక్రియలూ సకాలంలో పూర్తి చేస్తే, సహాయ నిర్ణయం ప్రవేశ ఒప్పందంలో భాగంగా వస్తుంది. సహాయం కోసం దరఖాస్తు చేయడం ప్రవేశంపై ఎప్పుడూ ప్రభావం చూపదు. ఒక్కో నిర్ణయాన్ని వేర్వేరు కమిటీలు తీసుకుంటాయి.",
+      "of": "126d33bd",
       "at": [
         "providence-day:guide.aid.text"
       ]
@@ -1365,13 +1401,11 @@
       ]
     },
     {
-      "t": "ఏప్రిల్ 9, 2027, సాయంత్రం 4:00 గం.",
-      "of": "b70c1bbf",
+      "t": "ఏప్రిల్ 9, 2027, 4:00 p.m. → ఒప్పందాలు ఏప్రిల్ 16, మధ్యాహ్నం",
+      "of": "b0957e18",
       "at": [
         "providence-day:guide.comparison.rows[4].cells.g15",
-        "providence-day:guide.comparison.rows[4].cells.g612",
-        "covenant-day:guide.comparison.rows[7].cells.g15",
-        "covenant-day:guide.comparison.rows[7].cells.g611"
+        "providence-day:guide.comparison.rows[4].cells.g612"
       ]
     },
     {
@@ -1508,8 +1542,8 @@
       ]
     },
     {
-      "t": "జనవరి 22 లోపు Clarity ఆర్థిక సహాయ దరఖాస్తు ($65 రుసుము) పూర్తి చేయండి — సంరక్షణ ఉన్న, లేని ఇద్దరు తల్లిదండ్రులూ పత్రాలు సమర్పించాలి.",
-      "of": "559c8bc8",
+      "t": "పాఠశాల ఆర్థిక సహాయ గడువు లోపు Clarity ఆర్థిక సహాయ దరఖాస్తు ($65 రుసుము) పూర్తి చేయండి. ట్యూషన్ పేజీ ఇప్పుడు ఆ తేదీని చూపడం లేదు, కాబట్టి బిజినెస్ ఆఫీస్ (704-887-7023)తో నిర్ధారించుకోండి. సంరక్షణ ఉన్న, లేని ఇద్దరు తల్లిదండ్రులూ పత్రాలు సమర్పించాలి.",
+      "of": "7151d60a",
       "at": [
         "providence-day:guide.checklist.aidPanel.items[0]"
       ]
@@ -1556,8 +1590,8 @@
       ]
     },
     {
-      "t": "తేదీలు providenceday.org అడ్మిషన్ల క్యాలెండర్‌లో మరియు అడ్మిషన్ల ప్రక్రియ పేజీలలో ప్రచురించిన 2027–28 ప్రవేశ చక్రానికి చెందినవి (సెప్టెంబర్ 2026లో లైవ్ సైట్‌తో సరిచూశాం). చక్రం తేదీలు సంవత్సరానికి సంవత్సరానికి మారుతుంటాయి, కాబట్టి చర్య తీసుకునే ముందు లైవ్ క్యాలెండర్‌ను చూసుకోండి. «నిర్ధారించుకోండి» అని గుర్తు పెట్టినవి వెబ్‌సైట్‌లో ప్రచురించబడలేదు. Charlotte School Compare సంకలనం చేసింది; Providence Day Schoolతో అనుబంధం లేదు.",
-      "of": "311fd4dc",
+      "t": "తేదీలు providenceday.org అడ్మిషన్ల క్యాలెండర్‌లో మరియు అడ్మిషన్ల ప్రక్రియ పేజీలలో ప్రచురించిన 2027–28 ప్రవేశ చక్రానికి చెందినవి (డిసెంబర్ 2026లో లైవ్ సైట్‌తో సరిచూశాం). చక్రం తేదీలు సంవత్సరానికి సంవత్సరానికి మారుతుంటాయి, కాబట్టి చర్య తీసుకునే ముందు లైవ్ క్యాలెండర్‌ను చూసుకోండి. «నిర్ధారించుకోండి» అని గుర్తు పెట్టినవి వెబ్‌సైట్‌లో ప్రచురించబడలేదు. Charlotte School Compare సంకలనం చేసింది; Providence Day Schoolతో అనుబంధం లేదు.",
+      "of": "7d4408c0",
       "at": [
         "providence-day:guide.checklist.disclaimer"
       ]
@@ -3264,29 +3298,6 @@
       ]
     },
     {
-      "t": "ఏప్రిల్ 16, 2027",
-      "of": "91a9b508",
-      "at": [
-        "charlotte-christian:guide.bands[1].deadlines[3].value",
-        "charlotte-christian:guide.bands[1].checklistRows[8].due",
-        "charlotte-christian:guide.bands[2].deadlines[3].value",
-        "charlotte-christian:guide.bands[2].checklistRows[8].due",
-        "charlotte-christian:guide.bands[3].deadlines[3].value",
-        "charlotte-christian:guide.bands[3].checklistRows[11].due",
-        "charlotte-country-day:guide.bands[1].deadlines[3].value",
-        "charlotte-country-day:guide.bands[1].checklistRows[8].due",
-        "charlotte-country-day:guide.bands[2].deadlines[3].value",
-        "charlotte-country-day:guide.bands[2].checklistRows[9].due",
-        "covenant-day:guide.bands[1].deadlines[3].value",
-        "covenant-day:guide.bands[1].checklistRows[9].due",
-        "covenant-day:guide.bands[2].deadlines[3].value",
-        "covenant-day:guide.bands[2].checklistRows[10].due",
-        "charlotte-prep:guide.bands[1].deadlines[3].value",
-        "charlotte-prep:guide.bands[1].checklistRows[6].due",
-        "charlotte-prep:guide.comparison.rows[3].cells.g18"
-      ]
-    },
-    {
       "t": "ప్రచురించిన క్యాలెండర్‌లో **8 అక్టోబర్ 2026, 8:30 a.m.** మరియు **22 అక్టోబర్ 2026, 9:30 a.m.** నాటి పాఠశాల JK–K సమావేశాలే తరగతి 1ను కూడా కలుపుతాయి. తరగతి 1 కోసం ప్రత్యేక కార్యక్రమం పేర్కొనలేదు. ఈ రెండు తేదీలూ సరిపోకపోతే, సందర్శన ఏర్పాటు చేసుకోవడానికి ప్రవేశాల కార్యాలయాన్ని సంప్రదించండి.",
       "of": "dbceed73",
       "at": [
@@ -3327,19 +3338,6 @@
       "of": "237dfc8f",
       "at": [
         "charlotte-christian:guide.bands[1].steps[6].detail"
-      ]
-    },
-    {
-      "t": "ఏప్రిల్ 9 → ఏప్రిల్ 16",
-      "of": "f6651621",
-      "at": [
-        "charlotte-christian:guide.bands[1].steps[7].tag",
-        "charlotte-christian:guide.bands[2].steps[6].tag",
-        "charlotte-christian:guide.bands[3].steps[7].tag",
-        "charlotte-country-day:guide.bands[1].steps[7].tag",
-        "charlotte-country-day:guide.bands[2].steps[7].tag",
-        "covenant-day:guide.bands[1].steps[5].tag",
-        "covenant-day:guide.bands[2].steps[5].tag"
       ]
     },
     {
@@ -5793,6 +5791,14 @@
       "of": "2ec42b52",
       "at": [
         "covenant-day:guide.comparison.rows[7].cells.jkk"
+      ]
+    },
+    {
+      "t": "ఏప్రిల్ 9, 2027, సాయంత్రం 4:00 గం.",
+      "of": "b70c1bbf",
+      "at": [
+        "covenant-day:guide.comparison.rows[7].cells.g15",
+        "covenant-day:guide.comparison.rows[7].cells.g611"
       ]
     },
     {

@@ -101,3 +101,13 @@ property of the school's server, not something the parser can work around; see t
 The relay chosen at implementation time is **`https://corsproxy.io/?url=`**, held in the
 single `PROXY` constant in `src/lib/news/fetchNews.ts`. Migrating to a Cloudflare Worker
 changes that one constant and no parser code.
+
+## Re-verification 2026-12-03
+
+The school rebuilt its website in late 2026. The board moved from
+`/about/pd-communications/news-media` (now a 404, no redirect) to
+<https://www.providenceday.org/pd-communications/news-media>. The markup is unchanged
+(board 90, 10 × `article[data-post-id]`, `time[datetime]`, `img[data-image-sizes]`), and
+`og:description` is now "News Post - Providence Day School", still boilerplate and still
+unread by the parser. Post URLs move by the same prefix swap. Full record:
+`Providence Day - News - Website Revamp and URL Map 2026-12.md`.

@@ -25,27 +25,26 @@
 
 import type { ClubsProgram } from '../clubsProgram.ts'
 
-const EIB = 'https://www.providenceday.org/the-pd-difference/equity-inclusion-and-belonging'
+const EIB = 'https://www.providenceday.org/community-impact/equity-inclusion-and-belonging'
 const ROSTER_ARCHIVE =
   'https://web.archive.org/web/20250313123919/https://www.providenceday.org/about/equity-inclusion/office-of-equity-inclusion-summary-report/connectivity'
 const REPORT_2022_ARCHIVE =
   'https://web.archive.org/web/20231213140845/https://www.providenceday.org/about/equity-inclusion/2022-annual-report-on-equity-inclusion-and-belonging/inclusion'
 const GSA_NEWS =
-  'https://www.providenceday.org/about/pd-communications/news-media/post/~board/news-media/post/upper-school-gsa-supports-time-out-youth'
-const FREEDOM_SCHOOL = 'https://www.providenceday.org/about/freedom-school'
+  'https://www.providenceday.org/pd-communications/news-media/post/~board/news-media/post/upper-school-gsa-supports-time-out-youth'
+const FREEDOM_SCHOOL = 'https://www.providenceday.org/community-impact/freedom-school-clone'
 const SOCIAL_RESPONSIBILITY_ARCHIVE =
   'https://web.archive.org/web/20250407090326/https://www.providenceday.org/about/social-responsibility'
 const PVSA_NEWS =
-  'https://www.providenceday.org/about/pd-communications/news-media/post/~board/news-media/post/students-earn-national-honor-while-serving-their-community'
+  'https://www.providenceday.org/pd-communications/news-media/post/~board/news-media/post/students-earn-national-honor-while-serving-their-community'
 const GLOBAL_ED = 'https://www.providenceday.org/the-pd-difference/global-education'
-const WHY_PD = 'https://www.providenceday.org/admissions/why-providence-day'
 const CUM_LAUDE_NEWS =
-  'https://www.providenceday.org/about/pd-communications/news-media/post/~board/news-media/post/pd-celebrates-34-new-members-of-the-cum-laude-society'
+  'https://www.providenceday.org/pd-communications/news-media/post/~board/news-media/post/pd-celebrates-34-new-members-of-the-cum-laude-society'
 const NHS_NEWS = 'https://www.providenceday.org/cf_news/view.cfm?newsid=2101'
 const PROFILE_2627 =
   'https://resources.finalsite.net/images/v1787160331/provday/uoyzvocbz4fm51bh8lqd/Collegeguidancecollegeprofile26-27updated.pdf'
 const TRI_M_NEWS =
-  'https://www.providenceday.org/about/pd-communications/news-media/post/~board/news-media/post/eleven-upper-school-students-inducted-into-tri-m-music-honor-society'
+  'https://www.providenceday.org/pd-communications/news-media/post/~board/news-media/post/eleven-upper-school-students-inducted-into-tri-m-music-honor-society'
 
 export const providenceDay: ClubsProgram = {
   affinity: {
@@ -56,7 +55,7 @@ export const providenceDay: ClubsProgram = {
     umbrella: {
       name: 'Office of Equity, Inclusion & Belonging (EIB)',
       detail:
-        'led by Tyrone Jean, Assistant Head of School for EIB and Chief Diversity Officer · 1 assistant head + 2 associate directors + 6 faculty coordinators',
+        'led by Tyrone Jean, Assistant Head of School for Community & Belonging · an associate director of programs and education, an EIB teaching fellow, and faculty EIB coordinators in every division',
     },
     groups: [
       { name: 'Fellowship of Christian Athletes', detail: 'est. 1995 — the oldest group' },
@@ -80,8 +79,8 @@ export const providenceDay: ClubsProgram = {
       },
       {
         title: 'Lower School',
-        hint: '· grades 4–5',
-        text: 'Kaleidoscope, a 5th-grade equity and social-justice learning space, est. 2019 · African-American and Asian Affinity Group for grades 4–5, est. 2020 · a Jewish Affinity Group added by 2022',
+        hint: '· grades 3–5',
+        text: 'Kaleidoscope, an equity and social-justice learning space, est. 2019 and now open to grades 3–5 · affinity groups for grades 3–5, starting with the African-American and Asian Affinity Group, est. 2020 · a Jewish Affinity Group added by 2022',
       },
       {
         title: 'Parents',
@@ -97,7 +96,7 @@ export const providenceDay: ClubsProgram = {
     flags: [
       {
         kind: 'gap',
-        text: 'The school’s live site no longer enumerates its own affinity groups. The EIB page presents them as four unlabeled image tiles — Lower School, Middle School, Upper School, and Families/Faculty/Staff — with no names and no count anywhere in the page. The full roster above survives only in dated web-archive captures of pages that now return 404, which is why the sources below point there.',
+        text: 'The school’s live site no longer names its own affinity groups. Since the 2026 site rebuild, the EIB page counts “25 affinity and alliance groups” in a stat tile, but it names none of them. The full roster above survives only in dated web-archive captures of pages that now return 404, which is why the sources below point there.',
       },
       {
         kind: 'count',
@@ -145,7 +144,7 @@ export const providenceDay: ClubsProgram = {
     ],
     footnoteTitle: 'Beyond the big three',
     footnote:
-      'The school also advertises over 30 student-run service clubs. Each division has its own partnership: 6th grade with Movement School · 7th with Winterfield Elementary · 8th with Wilson STEM Academy · a 9th-grade Charger Impact Challenge. The school has no community service requirement.',
+      'Each division has its own partnership: 6th grade with Movement School · 7th with Winterfield Elementary · 8th with Wilson STEM Academy · a 9th-grade Charger Impact Challenge. The school has no community service requirement.',
     flags: [
       {
         kind: 'not-a-club',
@@ -155,7 +154,6 @@ export const providenceDay: ClubsProgram = {
     sources: [
       { label: 'providenceday.org — Freedom School', url: FREEDOM_SCHOOL },
       { label: 'Social Responsibility — web archive, captured 2025-04-07', url: SOCIAL_RESPONSIBILITY_ARCHIVE },
-      { label: 'Why Providence Day (30+ service clubs)', url: WHY_PD },
       { label: 'providenceday.org — 2026–27 profile (no community service requirement)', url: PROFILE_2627 },
     ],
   },

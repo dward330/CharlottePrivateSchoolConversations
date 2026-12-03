@@ -372,3 +372,10 @@ The Family Night Creatives weekday (brochure and website disagree); the categori
   "Session 1: June 1-4 (4 Days)" to "Session 9: July 26-30". An older block on the same page
   ends "July 28-August 1". Neither is the 2026 season, which the committed 2026 brochure record
   ends on July 31, so no 2026 session runs in August.
+
+### Re-verification 2026-12-03 (plan pdrevamp)
+
+The main site's late-2026 rebuild did not change summer.providenceday.org: it still carries
+the 2026 brochure and planner. The 2027 edition, which the brochure promised for December,
+is not posted yet, and the 2027 session pages (`session-1-june-1-4` … `session-9-july-26-30`)
+are linked but return 404. No card change; re-check later in December.

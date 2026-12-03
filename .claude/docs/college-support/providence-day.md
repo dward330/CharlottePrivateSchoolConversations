@@ -1,6 +1,6 @@
 # Providence Day School — College Support
-> Distilled from 12 source document(s) in `source-material/college-support/providence-day/`. Auto-extracted full text, lightly cleaned. Rebuilt 2026-12-01.
-**Documents:** Academic Case, Application Support, Counseling Engine, Fit and Rank, Institutional Leverage, NotebookLM Prompt, Outcomes, Redesign Research 2026, School Profile 2026-2027, Standing Out, UNC System Admissions, Deep Research
+> Distilled from 13 source document(s) in `source-material/college-support/providence-day/`. Auto-extracted full text, lightly cleaned. Rebuilt 2026-12-03.
+**Documents:** Academic Case, Application Support, College Decisions 2026 and Guidance Page, Counseling Engine, Fit and Rank, Institutional Leverage, NotebookLM Prompt, Outcomes, Redesign Research 2026, School Profile 2026-2027, Standing Out, UNC System Admissions, Deep Research
 
 
 ---
@@ -174,6 +174,147 @@ Sources consulted
 – Providence Day Academic Profile 2024–25 and 2025–26 (scholarship totals, Senior Project requirement)
 – providenceday.org — “What's Special About Providence Day” ($23M figure, named awards)
 Providence Day School | Charlotte, North Carolina | Independent research dossier Page 2
+
+
+---
+
+## College Decisions 2026 and Guidance Page
+
+*Source file: `Providence Day - College Support - College Decisions 2026 and Guidance Page.md`*
+
+# Providence Day School — College Support — the College Guidance pages after the site rebuild, and the "College Decisions 2026" infographic (2026-12-03)
+
+**Provenance**
+
+- Compiled 2026-12-03 by Claude (`/plan pdrevamp`) from the school's own pages, read in a
+ real browser: <https://www.providenceday.org/the-pd-difference/college-guidance> (replaces
+ `/upper-school/college-guidance`),
+ <https://www.providenceday.org/the-pd-difference/college-guidance/college-acceptances>
+ (replaces `/fs/pages/2728`),
+ <https://www.providenceday.org/the-pd-difference/college-guidance/college-admission-representatives>
+ (replaces `/fs/pages/2727`), <https://www.providenceday.org/academics/upper-school> and
+ <https://www.providenceday.org/admissions>. The infographic is the image the acceptances
+ page links as "Click here to view the 2026 College Destinations":
+ <https://www.providenceday.org/fs/resource-manager/view/f6aa72bf-363c-4f23-a957-8436971ce2f0>,
+ which serves
+ <https://resources.finalsite.net/images/f_auto,q_auto/v1779982566/provday/l6f8iwhhsa6jtxe3kv8u/CollegeDecisions26Infographic_FINAL.jpg>
+ (2133 × 3450 px). Its figures were transcribed from the image at full size.
+- The 2026–27 School Profile PDF is unchanged and still linked from the guidance page
+ (`/fs/resource-manager/view/6dd20b2d-13aa-4f35-8b38-ac498f6983b5`).
+
+## The College Guidance office, in the school's words
+
+- "Our five experienced counselors build relationships with students early … With each
+ counselor supporting **approximately 35 students per graduating class**, students benefit
+ from personal attention throughout the process. The team also brings colleges to students,
+ welcoming **more than 150 college admissions representatives** to campus each year."
+- Jack Whelan, Director of College Guidance: "Our team has almost 100 years of combined
+ experience in college counseling … We visit more than 50 campuses each year, stay in close
+ contact with admissions offices, and have built relationships with colleges across the
+ country."
+- Staff: Jack Whelan, Director, 704-887-6020 · Laura Clark, Gina Hubbard, Abby Jones and
+ Darren Morgan, Associate Directors (704-887-7524 / 7088 / 7583 / 6056) · Amy O'Neil,
+ Administrative Assistant, 704-887-6084.
+
+## Grade-by-grade program (as published)
+
+- **Ninth grade:** little direct contact; January First Year Focus Program for students and
+ parents; counselors assigned and SCOIR registration after First Year Focus; PSAT in October.
+- **Tenth grade:** Sophomore College Field Trip in the fall; on-campus college representative
+ visits in the fall; optional individual or family meetings; "Principles: Your Career
+ Interest Assessment" in the spring; Sophomore Case Studies Program in the spring; **PreACT
+ in October (starting in 2025)**; AP exams in May, if appropriate.
+- **Eleventh grade:** on-campus rep visits in the fall; Junior College Kickoff for students
+ and parents in November; Young Alumni Forum in January; individual student and family
+ meetings in winter/spring; group junior college meetings monthly in the second semester;
+ PSAT in October; both ACT and SAT from December onward; AP exams in May.
+- **Twelfth grade:** Application Bootcamp in August; Senior College Night in August;
+ individual meetings through the fall for applications and essays; "Bus Picture in May!";
+ final ACT and/or SAT; AP exams in May.
+- **Additional programming:** grade-level college coffees; Paying for College parent
+ program; Understanding PSAT Scores and the Standardized Testing Parent Program; Athletic
+ Recruiting and Pursuing the Arts in College programs (alternating years); Gap Year Fair in
+ winter. Programs list: First Year Focus · Sophomore College Field Trip · Sophomore Case
+ Studies · Understanding the PSAT and Standardized Testing · Advice on College Scholarships
+ and Aid · Facts About Athletic Recruiting · Studying the Arts in College · Junior College
+ Kickoff · Junior College and Essay Workshops · Senior Application Workshop · Gap Year Fair ·
+ on-campus visits by over 150 college admissions representatives each fall.
+- College representatives are welcome any school day 8:15–3:10; the office is on the second
+ floor of the DeMayo Gateway Center; "We welcome about 150 college representatives to
+ Providence Day annually".
+
+## College Acceptances page
+
+The list is the same Classes of 2023–2026 acceptance list the 2026–27 profile prints, with
+the page's own key: "Bold letters indicate schools enrolling more than one member of the
+Classes of 2023-2026". Read 2026-12-03: 178 bold entries, 386 lines (the "The Universities
+of" block lists 95 campuses under one heading). Only the URL changed.
+
+## College Decisions 2026 (infographic) — Class of 2026
+
+**By the numbers:** 176 members of the Class of 2026 · 77 colleges and universities attending
+· 24 states · 218 colleges and universities offering acceptances · 70% of Early Decision
+applicants accepted · 30 college / post-graduate athletic commitments · 106 AP Scholars, with
+Honors, with Distinction (the image's footnote says this number does not include AP results
+from May 2027) · 66 PD lifers · 23 Global Studies Diplomas · 82% merit scholarships or
+academic honors.
+
+**Most represented destinations:** UNC Chapel Hill 18 · Clemson University 11 · NC State
+University 8 · UNC Charlotte 5 · Miami University 5 · UNC Wilmington 5 · College of
+Charleston 5 · Virginia Tech 5 · University of Michigan 4 · Appalachian State 4 · Auburn
+University 4 · Emory University 4 · TCU 4.
+
+**Our college destinations** (every college with its count, as printed):
+
+- *North Carolina:* University of North Carolina (Chapel Hill) 18 · North Carolina State
+ University 8 · University of North Carolina (Charlotte) 5 · University of North Carolina
+ (Wilmington) 5 · Appalachian State University 4 · Davidson College 3 · Duke University 3 ·
+ Wake Forest University 3 · University of North Carolina (Greensboro) 2 · Wingate University
+ 2 · Belmont Abbey College 1 · Elon University 1 · North Carolina A&T State University 1 ·
+ Queens University of Charlotte 1 · University of North Carolina (Asheville) 1 · University
+ of North Carolina School of the Arts 1.
+- *Southeast:* Clemson University (SC) 11 · College of Charleston (SC) 5 · Auburn University (AL)
+ 4 · Emory University (GA) 4 · Virginia Tech (VA) 5 · Tulane University (LA) 3 ·
+ University of Alabama (AL) 3 · University of Kentucky (KY) 3 · University of South Carolina
+ (SC) 3 · University of Tennessee (TN) 3 · Spelman College (GA) 2 · University of Georgia
+ (GA) 2 · Furman University (SC) 1 · Hampden-Sydney College (VA) 1 · Hampton University (VA)
+ 1 · Jacksonville University (FL) 1 · Louisiana State University (LA) 1 · Morehouse College
+ (GA) 1 · Presbyterian College (SC) 1 · University of Florida (FL) 1 · University of
+ Lynchburg (VA) 1 · University of Richmond (VA) 1 · Vanderbilt University (TN) 1 · Wofford
+ College (SC) 1.
+- *Northeast / Mid-Atlantic:* Bucknell University 2 · Dartmouth College 2 · George Washington
+ University 2 · Johns Hopkins University 2 · New York University 2 · Syracuse University 2 ·
+ Boston College 1 · Dickinson College 1 · Hamilton College 1 · Harvard University 1 · Howard
+ University 1 · Lehigh University 1 · Massachusetts Institute of Technology 1 · Northeastern
+ University 1 · Pace University (New York City) 1 · Princeton University 1 · Smith College 1
+ · Stevenson University 1 · SUNY Buffalo 1 · Tufts University 1 · University of Maryland 1.
+- *Midwest:* Miami University 5 · University of Michigan 4 · Denison University 3 · The Ohio
+ State University 2 · University of Chicago 2 · Kenyon College 1 · Northwestern University 1
+ · University of Wisconsin 1.
+- *Southwest / West:* Texas Christian University 3 · Southern Methodist University 2 · Baylor
+ University 1 · University of Texas 1 · Cal Poly 1 · Colorado College 1 · University of Utah 1.
+- *International:* Queen Mary University of London 1.
+
+## Upper School figures that touch this area (stat tiles, 2026-12-03)
+
+`/academics/upper-school`: 31 AP courses offered · 82% of seniors offered merit scholarships
+or academic honors · 68% of teachers with advanced degrees · 753 total students · 91% of
+students taking AP exams earned 3, 4, or 5 · 100% of Upper School students involved in
+athletics, fine arts or community service. `/admissions`: $21M in merit scholarships offered
+to the Class of '26 · 31 scholar-athlete collegiate signees '25-'26. `/academics`: 33
+National Merit Semifinalists and Commended in 2026 · 276 AP Scholars in 2026.
+
+## Method
+
+- The infographic's 30 athletic commitments differs from the 31 signees on the admissions
+ page and in the 2026–27 profile; the 91% is a per-student figure, not the profile's 93% of
+ exams scoring 3+. Figures are kept with their own basis and never blended.
+- The matriculation counts sum to exactly 176 across 77 colleges. During `/implement` (2026-12-03)
+ every count was re-read from the image at full size in a browser, and each region's list was
+ checked in the image's own order (in the Southeast column, Virginia Tech (5) follows Auburn and
+ Emory, as printed). The image's two lists disagree on TCU: the "most represented" strip says 4,
+ while the full list says Texas Christian University (3). The app prints the full list, whose
+ counts sum to the 176 graduates, and carries the conflict in a verify flag.
 
 
 ---
@@ -778,11 +919,11 @@ take five academic courses."
 ### Sources
 
 - https://resources.finalsite.net/images/v1755198560/provday/iffyptfgk7pd10q99enw/2025-26AcademicProfile.pdf
-- https://www.providenceday.org/about/pd-communications/news-media/post/~board/news-media/post/the-road-ahead-whats-next-for-the-class-of-2026
-- https://www.providenceday.org/about/pd-communications/news-media/post/~board/news-media/post/national-merit-scholarship-organization-recognizes-over-20-students
-- https://www.providenceday.org/about/pd-communications/news-media/post/~board/news-media/post/25pd-studentsrecognized-by-national-merit-and-the-college-board
-- https://www.providenceday.org/about/pd-communications/news-media/post/~board/news-media/post/nine-members-of-the-class-of-2022-win-national-merit-semifinalist-honors
-- https://www.providenceday.org/about/pd-communications/news-media/post/~board/news-media/post/six-members-of-providence-day-schools-class-of-2021-named-national-merit-scholarship-program-semifinalists
+- https://www.providenceday.org/pd-communications/news-media/post/~board/news-media/post/the-road-ahead-whats-next-for-the-class-of-2026
+- https://www.providenceday.org/pd-communications/news-media/post/~board/news-media/post/national-merit-scholarship-organization-recognizes-over-20-students
+- https://www.providenceday.org/pd-communications/news-media/post/~board/news-media/post/25pd-studentsrecognized-by-national-merit-and-the-college-board
+- https://www.providenceday.org/pd-communications/news-media/post/~board/news-media/post/nine-members-of-the-class-of-2022-win-national-merit-semifinalist-honors
+- https://www.providenceday.org/pd-communications/news-media/post/~board/news-media/post/six-members-of-providence-day-schools-class-of-2021-named-national-merit-scholarship-program-semifinalists
 - https://www.providenceday.org/cf_news/view.cfm?newsid=2280
 - https://www.providenceday.org/cf_news/view.cfm?newsid=1780
 
@@ -899,11 +1040,11 @@ Verbatim from the Academic Profile:
 
 ### Sources
 
-- https://www.providenceday.org/upper-school/college-guidance
-- https://www.providenceday.org/fs/pages/2727
+- https://www.providenceday.org/the-pd-difference/college-guidance
+- https://www.providenceday.org/the-pd-difference/college-guidance/college-admission-representatives
 - https://resources.finalsite.net/images/v1755198560/provday/iffyptfgk7pd10q99enw/2025-26AcademicProfile.pdf
 - https://www.providenceday.org/uploaded/Academics/College_Guidance/3456_Counseling_College_Profile_17-18.pdf
-- https://www.providenceday.org/about/pd-communications/news-media/post/~board/news-media/post/national-merit-scholarship-organization-recognizes-over-20-students
+- https://www.providenceday.org/pd-communications/news-media/post/~board/news-media/post/national-merit-scholarship-organization-recognizes-over-20-students
 
 ---
 
@@ -916,24 +1057,14 @@ Verbatim from the Academic Profile:
 | Class size | **176 seniors** | **176 graduates** (profile also lists **178 seniors** enrolled for 2025–26, i.e. the Class of 2026 cohort) | June 2026 post / profile |
 | % attending four-year colleges | **100%** | **100%** | Profile: "100% of our graduates attend four-year colleges or universities." |
 | Colleges **enrolling** grads | **77 colleges and universities**, across **24 states, DC, and as far as England** | NOT PUBLISHED as an enrollment count | June 2026 post |
-| Colleges **accepting** grads | NOT PUBLISHED for 2026 | **249 colleges** ("a PD-record"), in **39 states, DC, and 6 foreign countries** | Why Providence Day page |
-| Merit scholarship offers | **more than $21 million**; **82% of seniors** offered merit scholarships or academic recognition | **more than $23 million** (admissions page) **/ over $20 million** (Academic Profile) | See discrepancy below |
+| Colleges **accepting** grads | **218 colleges and universities** offering acceptances | not carried (see Method, 2026-12-03) | College Decisions 2026 infographic |
+| Merit scholarship offers | **more than $21 million**; **82% of seniors** offered merit scholarships or academic recognition | **over $20 million** (Academic Profile) | Profile |
 
-**Important distinction:** the 2026 figure (**77**) is *colleges enrolling* students; the 2025
-figure (**249**) is *colleges accepting* students. These are not comparable and must not be
-presented as a decline.
+**Important distinction:** for the Class of 2026, **77** is colleges *enrolling* graduates and
+**218** is colleges *offering acceptances*. They count different things.
 
-**⚠ DISCREPANCY FLAGGED — Class of 2025 scholarship dollars.** Two official school sources
-conflict:
-
-- **$23 million** — Why Providence Day admissions page: "Class of 2025 graduates were offered
- more than **$23 million** in merit scholarships."
-- **$20 million** — official 2025–26 Academic Profile PDF: "The 176 graduates in the Class of
- 2025 were offered over **$20 million** in scholarships."
-
-Note the wording differs too: "merit scholarships" ($23M) vs "scholarships" ($20M) — so the
-larger number is the *narrower* category, which is counterintuitive and suggests the two were
-compiled at different dates or by different methods rather than nesting cleanly. **Show both.**
+**Class of 2025 scholarship dollars.** The official 2025–26 Academic Profile PDF says: "The 176
+graduates in the Class of 2025 were offered over **$20 million** in scholarships."
 A third figure, **$21 million** for the Class of 2026, is a different class year and not part of
 this conflict.
 
@@ -993,7 +1124,7 @@ Iowa State, West Virginia, UCF. **All four conferences: saturated.**
 ### Scholarship and named-award headline
 
 **Class of 2025:**
-- **$23M** (admissions page) / **$20M** (Academic Profile) in scholarship offers — see discrepancy.
+- **$20M** in scholarship offers (Academic Profile).
 - **Providence Day's 18th Morehead-Cain Scholar** (UNC–Chapel Hill) — note the "18th" framing
  establishes a multi-decade pipeline, not a one-off.
 - **A QuestBridge Scholar** (Stanford).
@@ -1144,11 +1275,10 @@ Pikeville, San Francisco, Sheffield, and South Alabama.
 
 ### Sources
 
-- https://www.providenceday.org/fs/pages/2728
+- https://www.providenceday.org/the-pd-difference/college-guidance/college-acceptances
 - https://resources.finalsite.net/images/v1755198560/provday/iffyptfgk7pd10q99enw/2025-26AcademicProfile.pdf
-- https://www.providenceday.org/admissions/why-providence-day
-- https://www.providenceday.org/about/pd-communications/news-media/post/~board/news-media/post/the-road-ahead-whats-next-for-the-class-of-2026
-- https://www.providenceday.org/about/pd-communications/news-media/post/~board/news-media/post/what-they-carry-forward-celebrating-the-class-of-2026
+- https://www.providenceday.org/pd-communications/news-media/post/~board/news-media/post/the-road-ahead-whats-next-for-the-class-of-2026
+- https://www.providenceday.org/pd-communications/news-media/post/~board/news-media/post/what-they-carry-forward-celebrating-the-class-of-2026
 - https://www.usnews.com/best-colleges/rankings/national-universities
 - https://www.usnews.com/best-colleges/rankings/national-liberal-arts-colleges
 - https://www.collegekickstart.com/blog/item/u-s-news-world-report-posts-2026-college-rankings
@@ -1229,7 +1359,19 @@ leverage. It voluntarily hands admissions readers:
 This is a school choosing to be legible rather than opaque. It converts a no-rank policy from a
 liability into context.
 
-**Integrity and discipl
+**Integrity and discipline reporting — NACAC compliance.**
+Verbatim from the Academic Profile, under "COLLEGE GUIDANCE PHILOSOPHY":
+
+> "We advise students of their ethical obligations in the admissions process regarding
+> disciplinary issues, withdrawing applications, and placing enrollment deposits."
+>
+> "Providence Day School complies with the **NACAC Guide to Ethical Practice in College
+> Admissions**."
+>
+> "Providence Day School **reports all student behavioral probations, suspensions and expulsions
+> through time of graduation** to any colleges and universities that request this information."
+
+Backed by a **student-run Honor Council**: "Upper School students elect eight c
 
 …[truncated]
 
@@ -1273,7 +1415,7 @@ liability into context.
 | S1 | https://resources.finalsite.net/images/v1787160331/provday/uoyzvocbz4fm51bh8lqd/Collegeguidancecollegeprofile26-27updated.pdf | **2026–2027 profile** — everything in this file |
 | S2 | https://resources.finalsite.net/images/v1755198560/provday/iffyptfgk7pd10q99enw/2025-26AcademicProfile.pdf | Prior edition, 2025–26. Still live |
 | S3 | http://web.archive.org/web/20260316032526/https://resources.finalsite.net/images/v1755198560/provday/iffyptfgk7pd10q99enw/2025-26AcademicProfile.pdf | Wayback capture of S2 |
-| S4 | https://www.providenceday.org/fs/pages/2728 | Live College Acceptances page, 2023–2026 (its own bold key; see below) |
+| S4 | https://www.providenceday.org/the-pd-difference/college-guidance/college-acceptances | Live College Acceptances page, 2023–2026 (its own bold key; see below) |
 
 ## Header and contacts (page 1)
 
@@ -1970,6 +2112,13 @@ Re-opened before typing (PD-V1).
  Business & Personal Finance", "German" and "Music Theory", and none of the three has a score row.
  The transcript tile now calls the 29 exam subjects, and the ask names all three courses.
 
+### Re-verification 2026-12-03 (plan pdrevamp)
+
+Providence Day rebuilt its website in late 2026. Every URL below was probed in a browser on 2026-12-03; the full map is in `source-material/news/providence-day/Providence Day - News - Website Revamp and URL Map 2026-12.md`. The source list above was updated in place. The dated rows above keep their original URLs; these are where they point now:
+
+- `https://www.providenceday.org/fs/pages/2728` → <https://www.providenceday.org/the-pd-difference/college-guidance/college-acceptances>
+- `https://www.providenceday.org/upper-school/college-guidance` → <https://www.providenceday.org/the-pd-difference/college-guidance> (the rebuilt page no longer lists the six workstreams; last capture https://web.archive.org/web/20260609115820/https://www.providenceday.org/upper-school/college-guidance)
+
 
 ---
 
@@ -2414,22 +2563,34 @@ https://claude.ai/chat/68c044a9-3c47-44c8-a722-63dd0ea2c133 Page 5 of 5
 - http://web.archive.org/web/20260316032526/https://resources.finalsite.net/images/v1755198560/provday/iffyptfgk7pd10q99enw/2025-26AcademicProfile.pdf
 - https://claude.ai/chat/68c044a9-3c47-44c8-a722-63dd0ea2c133
 - https://insight.northcarolina.edu/t/Public/views/db_freshmen/AppliedAdmittedEnrolled?:embed=y&:isGuestRedirectFromVizportal=y
+- https://resources.finalsite.net/images/f_auto,q_auto/v1779982566/provday/l6f8iwhhsa6jtxe3kv8u/CollegeDecisions26Infographic_FINAL.jpg>
 - https://resources.finalsite.net/images/v1755198560/provday/iffyptfgk7pd10q99enw/2025-26AcademicProfile.pdf
 - https://resources.finalsite.net/images/v1787160331/provday/uoyzvocbz4fm51bh8lqd/Collegeguidancecollegeprofile26-27updated.pdf
+- https://web.archive.org/web/20260609115820/https://www.providenceday.org/upper-school/college-guidance
 - https://www.collegekickstart.com/blog/item/u-s-news-world-report-posts-2026-college-rankings
-- https://www.providenceday.org/about/pd-communications/news-media/post/~board/news-media/post/25pd-studentsrecognized-by-national-merit-and-the-college-board
-- https://www.providenceday.org/about/pd-communications/news-media/post/~board/news-media/post/national-merit-scholarship-organization-recognizes-over-20-students
-- https://www.providenceday.org/about/pd-communications/news-media/post/~board/news-media/post/nine-members-of-the-class-of-2022-win-national-merit-semifinalist-honors
-- https://www.providenceday.org/about/pd-communications/news-media/post/~board/news-media/post/six-members-of-providence-day-schools-class-of-2021-named-national-merit-scholarship-program-semifinalists
-- https://www.providenceday.org/about/pd-communications/news-media/post/~board/news-media/post/the-road-ahead-whats-next-for-the-class-of-2026
-- https://www.providenceday.org/about/pd-communications/news-media/post/~board/news-media/post/what-they-carry-forward-celebrating-the-class-of-2026
-- https://www.providenceday.org/admissions/why-providence-day
+- https://www.providenceday.org/academics/upper-school>
+- https://www.providenceday.org/admissions>
 - https://www.providenceday.org/cf_news/view.cfm?newsid=1780
 - https://www.providenceday.org/cf_news/view.cfm?newsid=2280
 - https://www.providenceday.org/fs/pages/2727
 - https://www.providenceday.org/fs/pages/2728
+- https://www.providenceday.org/fs/pages/2728`
 - https://www.providenceday.org/fs/resource-manager/view/6dd20b2d-13aa-4f35-8b38-ac498f6983b5
+- https://www.providenceday.org/fs/resource-manager/view/f6aa72bf-363c-4f23-a957-8436971ce2f0>
+- https://www.providenceday.org/pd-communications/news-media/post/~board/news-media/post/25pd-studentsrecognized-by-national-merit-and-the-college-board
+- https://www.providenceday.org/pd-communications/news-media/post/~board/news-media/post/national-merit-scholarship-organization-recognizes-over-20-students
+- https://www.providenceday.org/pd-communications/news-media/post/~board/news-media/post/nine-members-of-the-class-of-2022-win-national-merit-semifinalist-honors
+- https://www.providenceday.org/pd-communications/news-media/post/~board/news-media/post/six-members-of-providence-day-schools-class-of-2021-named-national-merit-scholarship-program-semifinalists
+- https://www.providenceday.org/pd-communications/news-media/post/~board/news-media/post/the-road-ahead-whats-next-for-the-class-of-2026
+- https://www.providenceday.org/pd-communications/news-media/post/~board/news-media/post/what-they-carry-forward-celebrating-the-class-of-2026
+- https://www.providenceday.org/the-pd-difference/college-guidance
+- https://www.providenceday.org/the-pd-difference/college-guidance/college-acceptances
+- https://www.providenceday.org/the-pd-difference/college-guidance/college-acceptances>
+- https://www.providenceday.org/the-pd-difference/college-guidance/college-admission-representatives
+- https://www.providenceday.org/the-pd-difference/college-guidance/college-admission-representatives>
+- https://www.providenceday.org/the-pd-difference/college-guidance>
 - https://www.providenceday.org/uploaded/Academics/College_Guidance/3456_Counseling_College_Profile_17-18.pdf
 - https://www.providenceday.org/upper-school/college-guidance
+- https://www.providenceday.org/upper-school/college-guidance`
 - https://www.usnews.com/best-colleges/rankings/national-liberal-arts-colleges
 - https://www.usnews.com/best-colleges/rankings/national-universities

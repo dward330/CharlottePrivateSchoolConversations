@@ -265,7 +265,7 @@ export const covenantDay: SportsProgram = {
       { cls: "'26", name: 'Matthew Dorsey', sport: 'Baseball', college: 'Wake Tech CC', conf: 'NJCAA', level: 'JUCO' },
     ],
     rosterNote:
-      'Compiled from the school’s own Lions News signing articles (September 2024 through April 2026) and its Lions Beyond CDS alumni lists. Each row shows the college the athlete went to out of Covenant Day. Grant Gardner signed with Davidson and enrolled at Appalachian State. Chris Rivens signed with Guilford for basketball and joined UNC Charlotte’s football roster. This site confirmed the levels and conferences for each college. JUCO = junior college, a two-year college. Since enrolling, Emily Eaton has transferred from Louisville to Virginia, also ACC. Michael Marcus Jr has transferred from Appalachian State to George Mason.',
+      'Compiled from the school’s own Lions News signing articles (September 2024 through April 2026) and its Lions Beyond CDS alumni lists. Each row shows the college the athlete went to out of Covenant Day. This site confirmed the levels and conferences for each college. JUCO = junior college, a two-year college.',
     sources: [
       {
         label: 'covenantday.org — 2 student-athletes commit to D1 schools (Eaton, Marcus)',
@@ -287,7 +287,6 @@ export const covenantDay: SportsProgram = {
       { label: 'Wisconsin Lutheran — 2025 football roster (Jakota Hase)', url: 'https://wlcsports.com/sports/football/roster/2025' },
       { label: 'Appalachian State — 2026 baseball roster (Grant Gardner)', url: 'https://appstatesports.com/sports/baseball/roster/2026' },
       { label: 'Charlotte — 2025 football roster (Chris Rivens)', url: 'https://charlotte49ers.com/sports/football/roster/2025' },
-      { label: 'George Mason — adds Michael Marcus Jr. (May 2026)', url: 'https://gomason.com/news/2026/5/6/mens-basketball-george-mason-adds-forward-michael-marcus-jr-to-roster.aspx' },
     ],
   },
 

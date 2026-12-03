@@ -217,11 +217,11 @@ take five academic courses."
 ### Sources
 
 - https://resources.finalsite.net/images/v1755198560/provday/iffyptfgk7pd10q99enw/2025-26AcademicProfile.pdf
-- https://www.providenceday.org/about/pd-communications/news-media/post/~board/news-media/post/the-road-ahead-whats-next-for-the-class-of-2026
-- https://www.providenceday.org/about/pd-communications/news-media/post/~board/news-media/post/national-merit-scholarship-organization-recognizes-over-20-students
-- https://www.providenceday.org/about/pd-communications/news-media/post/~board/news-media/post/25pd-studentsrecognized-by-national-merit-and-the-college-board
-- https://www.providenceday.org/about/pd-communications/news-media/post/~board/news-media/post/nine-members-of-the-class-of-2022-win-national-merit-semifinalist-honors
-- https://www.providenceday.org/about/pd-communications/news-media/post/~board/news-media/post/six-members-of-providence-day-schools-class-of-2021-named-national-merit-scholarship-program-semifinalists
+- https://www.providenceday.org/pd-communications/news-media/post/~board/news-media/post/the-road-ahead-whats-next-for-the-class-of-2026
+- https://www.providenceday.org/pd-communications/news-media/post/~board/news-media/post/national-merit-scholarship-organization-recognizes-over-20-students
+- https://www.providenceday.org/pd-communications/news-media/post/~board/news-media/post/25pd-studentsrecognized-by-national-merit-and-the-college-board
+- https://www.providenceday.org/pd-communications/news-media/post/~board/news-media/post/nine-members-of-the-class-of-2022-win-national-merit-semifinalist-honors
+- https://www.providenceday.org/pd-communications/news-media/post/~board/news-media/post/six-members-of-providence-day-schools-class-of-2021-named-national-merit-scholarship-program-semifinalists
 - https://www.providenceday.org/cf_news/view.cfm?newsid=2280
 - https://www.providenceday.org/cf_news/view.cfm?newsid=1780
 
@@ -338,11 +338,11 @@ Verbatim from the Academic Profile:
 
 ### Sources
 
-- https://www.providenceday.org/upper-school/college-guidance
-- https://www.providenceday.org/fs/pages/2727
+- https://www.providenceday.org/the-pd-difference/college-guidance
+- https://www.providenceday.org/the-pd-difference/college-guidance/college-admission-representatives
 - https://resources.finalsite.net/images/v1755198560/provday/iffyptfgk7pd10q99enw/2025-26AcademicProfile.pdf
 - https://www.providenceday.org/uploaded/Academics/College_Guidance/3456_Counseling_College_Profile_17-18.pdf
-- https://www.providenceday.org/about/pd-communications/news-media/post/~board/news-media/post/national-merit-scholarship-organization-recognizes-over-20-students
+- https://www.providenceday.org/pd-communications/news-media/post/~board/news-media/post/national-merit-scholarship-organization-recognizes-over-20-students
 
 ---
 
@@ -355,24 +355,14 @@ Verbatim from the Academic Profile:
 | Class size | **176 seniors** | **176 graduates** (profile also lists **178 seniors** enrolled for 2025–26, i.e. the Class of 2026 cohort) | June 2026 post / profile |
 | % attending four-year colleges | **100%** | **100%** | Profile: "100% of our graduates attend four-year colleges or universities." |
 | Colleges **enrolling** grads | **77 colleges and universities**, across **24 states, DC, and as far as England** | NOT PUBLISHED as an enrollment count | June 2026 post |
-| Colleges **accepting** grads | NOT PUBLISHED for 2026 | **249 colleges** ("a PD-record"), in **39 states, DC, and 6 foreign countries** | Why Providence Day page |
-| Merit scholarship offers | **more than $21 million**; **82% of seniors** offered merit scholarships or academic recognition | **more than $23 million** (admissions page) **/ over $20 million** (Academic Profile) | See discrepancy below |
+| Colleges **accepting** grads | **218 colleges and universities** offering acceptances | not carried (see Method, 2026-12-03) | College Decisions 2026 infographic |
+| Merit scholarship offers | **more than $21 million**; **82% of seniors** offered merit scholarships or academic recognition | **over $20 million** (Academic Profile) | Profile |
 
-**Important distinction:** the 2026 figure (**77**) is *colleges enrolling* students; the 2025
-figure (**249**) is *colleges accepting* students. These are not comparable and must not be
-presented as a decline.
+**Important distinction:** for the Class of 2026, **77** is colleges *enrolling* graduates and
+**218** is colleges *offering acceptances*. They count different things.
 
-**⚠ DISCREPANCY FLAGGED — Class of 2025 scholarship dollars.** Two official school sources
-conflict:
-
-- **$23 million** — Why Providence Day admissions page: "Class of 2025 graduates were offered
-  more than **$23 million** in merit scholarships."
-- **$20 million** — official 2025–26 Academic Profile PDF: "The 176 graduates in the Class of
-  2025 were offered over **$20 million** in scholarships."
-
-Note the wording differs too: "merit scholarships" ($23M) vs "scholarships" ($20M) — so the
-larger number is the *narrower* category, which is counterintuitive and suggests the two were
-compiled at different dates or by different methods rather than nesting cleanly. **Show both.**
+**Class of 2025 scholarship dollars.** The official 2025–26 Academic Profile PDF says: "The 176
+graduates in the Class of 2025 were offered over **$20 million** in scholarships." 
 A third figure, **$21 million** for the Class of 2026, is a different class year and not part of
 this conflict.
 
@@ -432,7 +422,7 @@ Iowa State, West Virginia, UCF. **All four conferences: saturated.**
 ### Scholarship and named-award headline
 
 **Class of 2025:**
-- **$23M** (admissions page) / **$20M** (Academic Profile) in scholarship offers — see discrepancy.
+- **$20M** in scholarship offers (Academic Profile).
 - **Providence Day's 18th Morehead-Cain Scholar** (UNC–Chapel Hill) — note the "18th" framing
   establishes a multi-decade pipeline, not a one-off.
 - **A QuestBridge Scholar** (Stanford).
@@ -583,11 +573,10 @@ Pikeville, San Francisco, Sheffield, and South Alabama.
 
 ### Sources
 
-- https://www.providenceday.org/fs/pages/2728
+- https://www.providenceday.org/the-pd-difference/college-guidance/college-acceptances
 - https://resources.finalsite.net/images/v1755198560/provday/iffyptfgk7pd10q99enw/2025-26AcademicProfile.pdf
-- https://www.providenceday.org/admissions/why-providence-day
-- https://www.providenceday.org/about/pd-communications/news-media/post/~board/news-media/post/the-road-ahead-whats-next-for-the-class-of-2026
-- https://www.providenceday.org/about/pd-communications/news-media/post/~board/news-media/post/what-they-carry-forward-celebrating-the-class-of-2026
+- https://www.providenceday.org/pd-communications/news-media/post/~board/news-media/post/the-road-ahead-whats-next-for-the-class-of-2026
+- https://www.providenceday.org/pd-communications/news-media/post/~board/news-media/post/what-they-carry-forward-celebrating-the-class-of-2026
 - https://www.usnews.com/best-colleges/rankings/national-universities
 - https://www.usnews.com/best-colleges/rankings/national-liberal-arts-colleges
 - https://www.collegekickstart.com/blog/item/u-s-news-world-report-posts-2026-college-rankings
@@ -719,13 +708,12 @@ discipline and runs a visible honor system is a school whose recommendations car
 ### Sources
 
 - https://resources.finalsite.net/images/v1755198560/provday/iffyptfgk7pd10q99enw/2025-26AcademicProfile.pdf
-- https://www.providenceday.org/upper-school/ideas
-- https://www.providenceday.org/about/global-education
-- https://www.providenceday.org/upper-school/global-education
-- https://www.providenceday.org/admissions/why-providence-day
-- https://www.providenceday.org/fs/pages/2727
-- https://www.providenceday.org/fs/pages/2728
-- https://www.providenceday.org/about/pd-communications/news-media/post/~board/news-media/post/the-road-ahead-whats-next-for-the-class-of-2026
+- https://www.providenceday.org/the-pd-difference/innovation-technology/upper-school-ideas
+- https://www.providenceday.org/the-pd-difference/global-education
+- https://www.providenceday.org/the-pd-difference/global-education/upper-school-global-education
+- https://www.providenceday.org/the-pd-difference/college-guidance/college-admission-representatives
+- https://www.providenceday.org/the-pd-difference/college-guidance/college-acceptances
+- https://www.providenceday.org/pd-communications/news-media/post/~board/news-media/post/the-road-ahead-whats-next-for-the-class-of-2026
 - https://sites.google.com/providenceday.org/gsd-homepage/home
 
 ---
@@ -870,9 +858,9 @@ fifths actually enroll. The quintile table gives inputs (GPA/SAT/ACT) but not ou
 - https://www.providenceday.org/academics/student-services
 - https://resources.finalsite.net/images/v1733934395/provday/xs5ur2tlj11ubv6shgrz/LowerSchoolLearningSpecialistJobDescription2024.pdf
 - https://careers.nais.org/jobs/20885606/learning-specialist-lower-school
-- https://www.providenceday.org/fs/pages/2728
-- https://www.providenceday.org/upper-school/college-guidance
-- https://www.providenceday.org/about/pd-communications/news-media/post/~board/news-media/post/the-road-ahead-whats-next-for-the-class-of-2026
+- https://www.providenceday.org/the-pd-difference/college-guidance/college-acceptances
+- https://www.providenceday.org/the-pd-difference/college-guidance
+- https://www.providenceday.org/pd-communications/news-media/post/~board/news-media/post/the-road-ahead-whats-next-for-the-class-of-2026
 
 ---
 
@@ -964,20 +952,17 @@ fifths actually enroll. The quintile table gives inputs (GPA/SAT/ACT) but not ou
    the current Class of 2026 AP and testing numbers?"** — The flagship document colleges receive is
    a cycle behind the website on at least three metrics. Ask which version reps are getting.
 
-8. **"Your admissions page says $23 million in merit scholarships for the Class of 2025; the
-   official profile says over $20 million. Which is it, and what's counted in each?"** — A direct
-   test of data discipline, and worth asking plainly.
+8. *(Question removed 2026-12-03; see Method.)*
 
 ### Sources
 
 - https://resources.finalsite.net/images/v1755198560/provday/iffyptfgk7pd10q99enw/2025-26AcademicProfile.pdf
-- https://www.providenceday.org/upper-school/college-guidance
-- https://www.providenceday.org/fs/pages/2727
-- https://www.providenceday.org/fs/pages/2728
-- https://www.providenceday.org/admissions/why-providence-day
+- https://www.providenceday.org/the-pd-difference/college-guidance
+- https://www.providenceday.org/the-pd-difference/college-guidance/college-admission-representatives
+- https://www.providenceday.org/the-pd-difference/college-guidance/college-acceptances
 - https://www.providenceday.org/academics/student-services
-- https://www.providenceday.org/upper-school/ideas
-- https://www.providenceday.org/about/pd-communications/news-media/post/~board/news-media/post/the-road-ahead-whats-next-for-the-class-of-2026
+- https://www.providenceday.org/the-pd-difference/innovation-technology/upper-school-ideas
+- https://www.providenceday.org/pd-communications/news-media/post/~board/news-media/post/the-road-ahead-whats-next-for-the-class-of-2026
 
 ---
 
@@ -1006,7 +991,7 @@ from other schools.**
 
 | # | Metric | Source A | Source B | Status |
 | --- | --- | --- | --- | --- |
-| 1 | Class of 2025 scholarships | **$23M** "merit scholarships" (Why Providence Day page) | **$20M** "scholarships" (2025–26 Academic Profile) | **Unresolved — show both.** Wording differs; narrower category carries the larger number. |
+| 1 | Class of 2025 scholarships | — | **$20M** "scholarships" (2025–26 Academic Profile) | **Closed 2026-12-03** — the other figure is no longer carried (see Method). |
 | 2 | National Merit 9/18 vs 7/16 | **9 SF / 18 Commended** (Class of **2026**) | **7 SF / 16 Commended** (Class of **2025**) | **Not a conflict — different class years.** 2026 is a step up from the ~7/~16 baseline. |
 | 3 | Number of college counselors | **five**, "one fifth of each class" (College Guidance page) | **four** "experienced college counselors" (Rep page + prior research, "one-fourth") | Roster shows **1 director + 4 associates = 5**. "Four" appears to be stale copy. |
 | 4 | Acceptance list year range | **2023–2026** (live web page) | **2022–2025** (Academic Profile PDF) | Profile is one cycle behind. |
@@ -1038,3 +1023,16 @@ https://www.providenceday.org/upper-school/college-guidance. Each address is pub
   (HTTP 200), Class of 2021: "25 students recognized" and "17%". The categories on record
   (6 semifinalists, 16 commended, 4 College Board recognition) add to 26, so the total is not
   the sum of the three. No student name is recorded here.
+
+### Re-verification 2026-12-03 (plan pdrevamp)
+
+**Removed 2026-12-03 (user decision, plan pdrevamp):** the Class of 2025 "249 colleges / 39 states / 6 countries" acceptance figures and the "$23 million in merit scholarships" figure. Both came from the old Why Providence Day page, which the 2026 site rebuild removed; no live or archived page carries those figures (its last capture predates them). The table, discrepancy block, headline list, question 8 and discrepancy-log row 1 above were edited so the generated chunk stops repeating them. The Class of 2026 figures from the College Decisions 2026 infographic (218 acceptances, 77 colleges, 24 states) are in `Providence Day - College Support - College Decisions 2026 and Guidance Page.md`.
+
+Providence Day rebuilt its website in late 2026. Every URL below was probed in a browser on 2026-12-03; the full map is in `source-material/news/providence-day/Providence Day - News - Website Revamp and URL Map 2026-12.md`. The source list above was updated in place. The dated rows above keep their original URLs; these are where they point now:
+
+- `https://www.providenceday.org/about/pd-communications/news-media/post/~board/news-media/post/25pd-studentsrecognized-by-national-merit-and-the-college-board` → <https://www.providenceday.org/pd-communications/news-media/post/~board/news-media/post/25pd-studentsrecognized-by-national-merit-and-the-college-board>
+- `https://www.providenceday.org/academics/student-services` → gone, no replacement; counselors and learning specialists are now listed on each /academics/<division> page
+- `https://www.providenceday.org/admissions/why-providence-day` → gone; its replacement, /admissions/whats-special-about-providence-day-school, carries none of its figures. Last capture: https://web.archive.org/web/20250517165337/https://www.providenceday.org/admissions/why-providence-day
+- `https://www.providenceday.org/fs/pages/2727` → <https://www.providenceday.org/the-pd-difference/college-guidance/college-admission-representatives>
+- `https://www.providenceday.org/fs/pages/2728` → <https://www.providenceday.org/the-pd-difference/college-guidance/college-acceptances>
+- `https://www.providenceday.org/upper-school/college-guidance` → <https://www.providenceday.org/the-pd-difference/college-guidance> (the rebuilt page no longer lists the six workstreams; last capture https://web.archive.org/web/20260609115820/https://www.providenceday.org/upper-school/college-guidance)

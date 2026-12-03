@@ -31,7 +31,7 @@
 | S1 | https://resources.finalsite.net/images/v1787160331/provday/uoyzvocbz4fm51bh8lqd/Collegeguidancecollegeprofile26-27updated.pdf | **2026–2027 profile** — everything in this file |
 | S2 | https://resources.finalsite.net/images/v1755198560/provday/iffyptfgk7pd10q99enw/2025-26AcademicProfile.pdf | Prior edition, 2025–26. Still live |
 | S3 | http://web.archive.org/web/20260316032526/https://resources.finalsite.net/images/v1755198560/provday/iffyptfgk7pd10q99enw/2025-26AcademicProfile.pdf | Wayback capture of S2 |
-| S4 | https://www.providenceday.org/fs/pages/2728 | Live College Acceptances page, 2023–2026 (its own bold key; see below) |
+| S4 | https://www.providenceday.org/the-pd-difference/college-guidance/college-acceptances | Live College Acceptances page, 2023–2026 (its own bold key; see below) |
 
 ## Header and contacts (page 1)
 
@@ -727,3 +727,10 @@ Re-opened before typing (PD-V1).
   (2-D and 3-D) and Physics C prints two (Elec. & Mag., Mechanics). The course table names "AP
   Business & Personal Finance", "German" and "Music Theory", and none of the three has a score row.
   The transcript tile now calls the 29 exam subjects, and the ask names all three courses.
+
+### Re-verification 2026-12-03 (plan pdrevamp)
+
+Providence Day rebuilt its website in late 2026. Every URL below was probed in a browser on 2026-12-03; the full map is in `source-material/news/providence-day/Providence Day - News - Website Revamp and URL Map 2026-12.md`. The source list above was updated in place. The dated rows above keep their original URLs; these are where they point now:
+
+- `https://www.providenceday.org/fs/pages/2728` → <https://www.providenceday.org/the-pd-difference/college-guidance/college-acceptances>
+- `https://www.providenceday.org/upper-school/college-guidance` → <https://www.providenceday.org/the-pd-difference/college-guidance> (the rebuilt page no longer lists the six workstreams; last capture https://web.archive.org/web/20260609115820/https://www.providenceday.org/upper-school/college-guidance)

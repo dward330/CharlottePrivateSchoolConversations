@@ -7,7 +7,7 @@
 Every level and category of school data this app presents, derived from the code that
 defines it. This is the answer to "what do we hold on a school, and where does it live?"
 
-**13 schools × 14 research areas**, 595 ingested research documents.
+**13 schools × 14 research areas**, 604 ingested research documents.
 
 This file is **generated**. Adding a research area, a card, or a Compare row updates it
 on the next `npm run schema`; `npm run check:schema` fails the build if it has drifted,
@@ -57,19 +57,19 @@ exists yet and **the section does not render at all** for that school.
 
 | Research area | Slug | Cannon | Carmel Christian | Charlotte Catholic High | Charlotte Christian | Charlotte Country Day | Charlotte Latin | Charlotte Preparatory | Covenant Day | Davidson Day | Gaston Day | Hickory Grove Christian | Providence Day | Trinity Episcopal |
 |---|---|--:|--:|--:|--:|--:|--:|--:|--:|--:|--:|--:|--:|--:|
-| Admissions | `admissions` | — | — | — | 2 | 3 | 2 | 2 | 2 | — | — | 4 | 2 | 2 |
-| Course Offerings | `course-offerings` | 2 | 2 | 2 | 2 | 2 | 2 | 1 | 4 | 2 | 1 | 3 | 3 | 2 |
-| Global Exposure | `international-travel` | 2 | — | — | 2 | 2 | 2 | — | — | 2 | — | — | 5 | — |
+| Admissions | `admissions` | — | — | — | 2 | 3 | 2 | 2 | 2 | — | — | 4 | 3 | 2 |
+| Course Offerings | `course-offerings` | 2 | 2 | 2 | 2 | 2 | 2 | 1 | 4 | 2 | 1 | 3 | 4 | 2 |
+| Global Exposure | `international-travel` | 2 | — | — | 2 | 2 | 2 | — | — | 2 | — | — | 7 | — |
 | Learning Support & Student Services | `learning-support` | 2 | — | 2 | — | 2 | — | — | — | 2 | — | 1 | — | — |
 | Faith & Spiritual Life | `faith-spiritual-life` | — | 2 | 2 | 2 | — | — | — | 2 | — | — | 2 | — | 2 |
-| Student Clubs | `student-clubs` | 11 | 2 | 2 | 10 | 12 | 9 | 3 | 6 | 11 | 2 | 1 | 9 | 4 |
-| The Arts | `the-arts` | 9 | 2 | 1 | 9 | 9 | 7 | 2 | 8 | 7 | 1 | 3 | 7 | 2 |
+| Student Clubs | `student-clubs` | 11 | 2 | 2 | 10 | 12 | 9 | 3 | 6 | 11 | 2 | 1 | 10 | 4 |
+| The Arts | `the-arts` | 9 | 2 | 1 | 9 | 9 | 7 | 2 | 8 | 7 | 1 | 3 | 8 | 2 |
 | Sports | `sports` | 19 | 6 | 6 | 20 | 20 | 20 | 2 | 19 | 21 | 5 | 6 | 22 | 2 |
-| College Support | `college-support` | 12 | 3 | 3 | 13 | 11 | 13 | — | 9 | 13 | 2 | 3 | 12 | — |
+| College Support | `college-support` | 12 | 3 | 3 | 13 | 11 | 13 | — | 9 | 13 | 2 | 3 | 13 | — |
 | High School Placement | `high-school-placement` | — | — | — | — | — | — | 3 | — | — | — | — | — | 3 |
-| After School | `after-school` | 5 | 1 | — | 6 | 6 | 6 | 1 | 4 | 5 | 1 | 1 | 6 | 1 |
+| After School | `after-school` | 5 | 1 | — | 6 | 6 | 6 | 1 | 4 | 5 | 1 | 1 | 7 | 1 |
 | Summer Programs | `summer-programs` | 1 | 1 | 1 | 1 | 1 | 1 | 2 | 1 | — | 1 | 1 | 1 | 2 |
-| Financial Aid & Tuition | `financial-aid-tuition` | 2 | 1 | 1 | 1 | 2 | 2 | 4 | 2 | 2 | 1 | 1 | 2 | 4 |
+| Financial Aid & Tuition | `financial-aid-tuition` | 2 | 1 | 1 | 1 | 2 | 2 | 4 | 2 | 2 | 1 | 1 | 3 | 4 |
 | Read Reviews | `read-reviews` | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 |
 
 ## 2. Research-area sections (prose layer)
@@ -87,19 +87,19 @@ research dossier folds in behind a structured card.
 
 | Card key | Label | Schools | Distinct subtopic phrasings |
 |---|---|--:|--:|
-| `redesign-research` | Admissions Research Dossier (2026) | 8/13 | 13 |
+| `redesign-research` | Admissions Research Dossier (2026) | 8/13 | 14 |
 
 ### Course Offerings `course-offerings`
 
 | Card key | Label | Schools | Distinct subtopic phrasings |
 |---|---|--:|--:|
-| `curriculum` | Course Offerings | 13/13 | 14 |
+| `curriculum` | Course Offerings | 13/13 | 15 |
 
 ### Global Exposure `international-travel`
 
 | Card key | Label | Schools | Distinct subtopic phrasings |
 |---|---|--:|--:|
-| `redesign-research` | Global Exposure Research Dossier (2026) | 6/13 | 5 |
+| `redesign-research` | Global Exposure Research Dossier (2026) | 6/13 | 7 |
 
 ### Learning Support & Student Services `learning-support`
 
@@ -117,7 +117,7 @@ research dossier folds in behind a structured card.
 
 | Card key | Label | Schools | Distinct subtopic phrasings |
 |---|---|--:|--:|
-| `catalog` | Club Catalog & Overview | 13/13 | 9 |
+| `catalog` | Club Catalog & Overview | 13/13 | 10 |
 | `academic-clubs` | Academic & Competitive Clubs | 9/13 | 5 |
 | `honor-societies` | Honor Societies | 5/13 | 2 |
 | `signature` | Signature Programs & Traditions | 7/13 | 7 |
@@ -135,7 +135,7 @@ research dossier folds in behind a structured card.
 | `performing-arts` | Performing Arts | 2/13 | 1 |
 | `visual-arts` | Visual Arts | 9/13 | 5 |
 | `facilities` | Facilities | 6/13 | 2 |
-| `in-depth-report` | In-Depth Report | 9/13 | 3 |
+| `in-depth-report` | In-Depth Report | 9/13 | 4 |
 | `courses` | Course Offerings | 1/13 | 1 |
 | `music` | Music | 6/13 | 3 |
 | `theatre` | Theatre & Drama | 6/13 | 6 |
@@ -171,7 +171,7 @@ research dossier folds in behind a structured card.
 | `counseling-engine` | Counseling Engine | 7/13 | 1 |
 | `fit-rank` | Fit & Rank | 7/13 | 2 |
 | `institutional-leverage` | Institutional Leverage | 7/13 | 1 |
-| `redesign-research` | College Support Research Dossier (2026) | 8/13 | 1 |
+| `redesign-research` | College Support Research Dossier (2026) | 8/13 | 2 |
 | `standing-out` | Standing Out | 7/13 | 1 |
 | `in-depth-report` | In-Depth Report | 3/13 | 1 |
 
@@ -190,7 +190,7 @@ research dossier folds in behind a structured card.
 | `overview` | Program Overview | 8/13 | 2 |
 | `details` | Program Details | 1/13 | 1 |
 | `enrichment` | Enrichment & Activities | 4/13 | 4 |
-| `aftercare` | Extended Day / Aftercare | 9/13 | 5 |
+| `aftercare` | Extended Day / Aftercare | 9/13 | 6 |
 | `in-depth-report` | In-Depth Report | 7/13 | 3 |
 | `redesign-research` | After School Research Dossier (2026) | 7/13 | 3 |
 
@@ -204,7 +204,7 @@ research dossier folds in behind a structured card.
 
 | Card key | Label | Schools | Distinct subtopic phrasings |
 |---|---|--:|--:|
-| `in-depth-report` | In-Depth Report | 13/13 | 10 |
+| `in-depth-report` | In-Depth Report | 13/13 | 11 |
 | `tuition-history` | Tuition History & Sources | 5/13 | 1 |
 
 ### Read Reviews `read-reviews`
@@ -665,6 +665,17 @@ school's six Compare bucket cells. `npm run check:ranks`
 (`scripts/check_rank_labels.mjs`, chained into `npm run build`) verifies every
 ranked-bucket college resolves in the master and that the master agrees with the doc.
 
+**An optional `outcomes.enrolled` block holds the school's own matriculation list** —
+where one named class enrolled, college by college, with counts, grouped by region in
+the school's own order (`{ classLabel, headline, groups: [{ region, items: [{ name,
+count }] }], note }`). It renders between the acceptance list and the scholarship band,
+under the chrome heading `sections.whereClassEnrolled` ("Where the {{classLabel}}
+enrolled"). It is **never described as the acceptance list**: the heading says
+"enrolled" and `note` states the basis. Counts are copied as the school prints them and
+must sum to the class size the headline states. A school without such a published list
+omits the field. Providence Day (Class of 2026, from its College Decisions infographic)
+is the first.
+
 **Every `cats` bucket is derived from a master, never hand-judged — and two build
 gates enforce it.** `cats` is hand-typed per college per school, and hand-typing
 drifts: a college tagged `nu75` while the rank printed beside it read `#127` shipped
@@ -812,7 +823,7 @@ header, everything else suppresses it.
 
 **Schools with data:** 11/13 — absent: `charlotte-prep`, `trinity-episcopal`
 
-<details><summary>Types defined in <code>collegeSupport.ts</code> (23)</summary>
+<details><summary>Types defined in <code>collegeSupport.ts</code> (25)</summary>
 
 `CsSource` — `label`, `url?`
 
@@ -842,7 +853,11 @@ header, everything else suppresses it.
 
 `College` — `name`, `cats`, `enrolling?`
 
-`Outcomes` — `headline`, `subhead?`, `stats`, `bucketsTitle?`, `buckets`, `bucketsNote?`, `collegesTitle?`, `colleges`, `collegesTotal?`, `scholarshipsTitle?`, `scholarships`, `scholarshipsNote?`, `caveat?`, `flags`, `sources`
+`EnrolledGroup` — `region`, `items`
+
+`EnrolledList` — `classLabel`, `headline`, `groups`, `note?`
+
+`Outcomes` — `headline`, `subhead?`, `stats`, `bucketsTitle?`, `buckets`, `bucketsNote?`, `collegesTitle?`, `colleges`, `collegesTotal?`, `scholarshipsTitle?`, `scholarships`, `scholarshipsNote?`, `caveat?`, `enrolled?`, `flags`, `sources`
 
 `Lever` — `title`, `hint?`, `glyph`, `items`, `note?`
 
@@ -1659,6 +1674,7 @@ The full expandable club list behind the Student Clubs cards.
 | `clubs` | `CatalogClub[]` | yes |
 | `divisions` | `CatalogDivision[]` |  |
 | `source` | `string` | yes |
+| `sourceLinks` | `{ label: string; url: string }[]` |  |
 | `countNoun` | `string` |  |
 
 Supporting types: `CatalogClub`, `CatalogCategory`, `CatalogDivision`

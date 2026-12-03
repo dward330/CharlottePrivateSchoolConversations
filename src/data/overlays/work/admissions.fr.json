@@ -152,8 +152,6 @@
       "of": "fb579f08",
       "at": [
         "providence-day:guide.stats[2].value",
-        "providence-day:guide.bands[1].deadlines[3].value",
-        "providence-day:guide.bands[2].deadlines[3].value",
         "charlotte-latin:guide.stats[2].value"
       ],
       "t": "$2,500"
@@ -256,7 +254,6 @@
         "providence-day:guide.bands[0].checklistRows[3].due",
         "providence-day:guide.bands[0].checklistRows[4].due",
         "providence-day:guide.bands[0].checklistRows[5].due",
-        "providence-day:guide.bands[0].checklistRows[6].due",
         "providence-day:guide.comparison.rows[1].cells.tkk",
         "charlotte-christian:guide.bands[0].deadlines[1].value",
         "charlotte-christian:guide.bands[0].checklistRows[5].due",
@@ -530,12 +527,12 @@
       "t": "avant le 2 janvier"
     },
     {
-      "text": "Apply early — the Readiness Screening can't be scheduled until the application is in, and the earliest applicants get the earliest slots. Fee amount isn't published; confirm with admissions.",
-      "of": "603be8d3",
+      "text": "Apply early. The application is due Jan 2, and the Classroom Visits follow on Jan 23 and Jan 30. Fee amount isn't published; confirm with admissions.",
+      "of": "34dcf12c",
       "at": [
         "providence-day:guide.bands[0].steps[1].detail"
       ],
-      "t": "Candidatez tôt : le dépistage de préparation ne peut être programmé qu’une fois le dossier déposé, et les premiers candidats obtiennent les premiers créneaux. Le montant des frais n’est pas publié ; confirmez-le auprès des admissions."
+      "t": "Candidatez tôt. Le dossier est à déposer avant le 2 janvier, et les visites en classe suivent les 23 et 30 janvier. Le montant des frais n’est pas publié ; confirmez-le auprès des admissions."
     },
     {
       "text": "Preschool Teacher Recommendation Form",
@@ -553,7 +550,6 @@
         "providence-day:guide.bands[0].steps[2].tag",
         "providence-day:guide.bands[0].steps[3].tag",
         "providence-day:guide.bands[0].steps[4].tag",
-        "providence-day:guide.bands[0].steps[5].tag",
         "charlotte-christian:guide.bands[0].steps[5].tag",
         "charlotte-country-day:guide.bands[0].steps[5].tag",
         "charlotte-country-day:guide.bands[0].steps[6].tag",
@@ -600,12 +596,12 @@
       "t": "Dépistage de préparation scolaire"
     },
     {
-      "text": "\"Application MUST be submitted prior to scheduling the Readiness Screening\" — the sequencing quirk that makes step 2 urgent.",
-      "of": "d2bdd824",
+      "text": "One of three TK/K assessments, all due by Feb 1. Ask admissions how to schedule it.",
+      "of": "f5e0a4d2",
       "at": [
         "providence-day:guide.bands[0].steps[4].detail"
       ],
-      "t": "« Le dossier DOIT être déposé avant de programmer le dépistage de préparation » : la particularité d’enchaînement qui rend l’étape 2 urgente."
+      "t": "L’une des trois évaluations TK/K, toutes à effectuer avant le 1er février. Demandez aux admissions comment la programmer."
     },
     {
       "text": "TK/K Classroom Visit",
@@ -616,12 +612,20 @@
       "t": "Visite en classe TK/K"
     },
     {
-      "text": "A required visit — the school observes readiness in a real classroom setting.",
-      "of": "b055b157",
+      "text": "Jan 23 or Jan 30",
+      "of": "4e74977a",
+      "at": [
+        "providence-day:guide.bands[0].steps[5].tag"
+      ],
+      "t": "23 janvier ou 30 janvier"
+    },
+    {
+      "text": "A required visit, held on the calendar's two Classroom Visit mornings: Jan 23 and Jan 30, 2027, 8:00 a.m.–12:00 p.m. The school observes readiness in a real classroom setting.",
+      "of": "0c8e7c7a",
       "at": [
         "providence-day:guide.bands[0].steps[5].detail"
       ],
-      "t": "Une visite obligatoire : l’école observe la préparation dans une vraie salle de classe."
+      "t": "Une visite obligatoire, organisée lors des deux matinées de visite en classe du calendrier : les 23 et 30 janvier 2027, de 8:00 a.m. à 12:00 p.m. L’école observe la préparation dans une vraie salle de classe."
     },
     {
       "text": "Decision → contract + deposit",
@@ -664,12 +668,12 @@
       "t": "Pourquoi TK/K se distingue"
     },
     {
-      "text": "The youngest band runs on an **earlier calendar** than everyone else. Instead of standardized testing, it uses a **readiness model** with three parts: the WPPSI-IV, a Readiness Screening and a Classroom Visit. Three parts means three appointments to schedule. That is one more reason to apply early.",
-      "of": "0ab043b6",
+      "text": "The youngest band runs on an **earlier calendar** than everyone else. Instead of standardized testing, it uses a **readiness model** with three parts: the WPPSI-IV, a Readiness Screening and a Classroom Visit. Three parts means three appointments to schedule, all by Feb 1. That is one more reason to apply early.",
+      "of": "3d34e7e4",
       "at": [
         "providence-day:guide.bands[0].watchOuts[0].text"
       ],
-      "t": "Le niveau le plus jeune suit un **calendrier plus précoce** que tous les autres. Au lieu de tests standardisés, il applique un **modèle de préparation** en trois volets : le WPPSI-IV, un dépistage de préparation et une visite en classe. Trois volets, cela signifie trois rendez-vous à fixer. C’est une raison de plus pour candidater tôt."
+      "t": "Le niveau le plus jeune suit un **calendrier plus précoce** que tous les autres. Au lieu de tests standardisés, il applique un **modèle de préparation** en trois volets : le WPPSI-IV, un dépistage de préparation et une visite en classe. Trois volets, cela signifie trois rendez-vous à fixer, tous avant le 1er février. C’est une raison de plus pour candidater tôt."
     },
     {
       "text": "Age eligibility",
@@ -696,12 +700,12 @@
       "t": "Candidatez tôt."
     },
     {
-      "text": "The Readiness Screening cannot be scheduled until the application is submitted — the earliest applicants get the earliest assessment slots, and review turns rolling after the first round.",
-      "of": "b2c8a460",
+      "text": "Apply by Jan 2 to be in the first round. The three assessments are due by Feb 1, and review turns rolling after the first round.",
+      "of": "b990f9f5",
       "at": [
         "providence-day:guide.bands[0].checklistCallout.text"
       ],
-      "t": "Le dépistage de préparation ne peut être programmé qu’une fois le dossier déposé : les premiers candidats obtiennent les premiers créneaux d’évaluation, et l’examen se fait au fil de l’eau après le premier tour."
+      "t": "Candidatez avant le 2 janvier pour faire partie du premier tour. Les trois évaluations sont à effectuer avant le 1er février, et l’examen se fait au fil de l’eau après le premier tour."
     },
     {
       "text": "Submit the Inquiry form and book a campus tour",
@@ -794,12 +798,12 @@
       "t": "Passer le dépistage de préparation scolaire"
     },
     {
-      "text": "Cannot be scheduled until the application is submitted.",
-      "of": "0b8487f0",
+      "text": "One of three TK/K assessments. Ask admissions how to schedule it.",
+      "of": "6f3ad30e",
       "at": [
         "providence-day:guide.bands[0].checklistRows[5].detail"
       ],
-      "t": "Ne peut être programmé qu’une fois le dossier déposé."
+      "t": "L’une des trois évaluations TK/K. Demandez aux admissions comment la programmer."
     },
     {
       "text": "Attend the TK/K Classroom Visit",
@@ -810,12 +814,20 @@
       "t": "Participer à la visite en classe TK/K"
     },
     {
-      "text": "A required visit — readiness is observed in a real classroom.",
-      "of": "5412ebc5",
+      "text": "Held on the calendar's two Classroom Visit mornings: Jan 23 and Jan 30, 2027, 8:00 a.m.–12:00 p.m.",
+      "of": "f2eb186e",
       "at": [
         "providence-day:guide.bands[0].checklistRows[6].detail"
       ],
-      "t": "Une visite obligatoire : la préparation est observée dans une vraie salle de classe."
+      "t": "Organisée lors des deux matinées de visite en classe du calendrier : les 23 et 30 janvier 2027, de 8:00 a.m. à 12:00 p.m."
+    },
+    {
+      "text": "Jan 30, 2027",
+      "of": "5158dee0",
+      "at": [
+        "providence-day:guide.bands[0].checklistRows[6].due"
+      ],
+      "t": "30 janvier 2027"
     },
     {
       "text": "Watch for the decision",
@@ -852,7 +864,9 @@
       "text": "Due at noon; the deposit is credited toward tuition.",
       "of": "6ee1014f",
       "at": [
-        "providence-day:guide.bands[0].checklistRows[8].detail"
+        "providence-day:guide.bands[0].checklistRows[8].detail",
+        "providence-day:guide.bands[1].checklistRows[6].detail",
+        "providence-day:guide.bands[2].checklistRows[6].detail"
       ],
       "t": "À remettre à midi ; l’acompte est déduit des frais de scolarité."
     },
@@ -880,10 +894,8 @@
       "of": "deb16d0c",
       "at": [
         "providence-day:guide.bands[1].deadlines[2].value",
-        "providence-day:guide.bands[1].steps[4].tag",
         "providence-day:guide.bands[1].checklistRows[5].due",
         "providence-day:guide.bands[2].deadlines[2].value",
-        "providence-day:guide.bands[2].steps[4].tag",
         "providence-day:guide.bands[2].checklistRows[5].due",
         "charlotte-latin:guide.bands[1].deadlines[2].value",
         "charlotte-latin:guide.bands[1].checklistRows[6].due",
@@ -923,13 +935,41 @@
       "t": "publication des décisions du premier tour, 4:00 p.m."
     },
     {
-      "text": "deposit with the contract, credited to tuition",
-      "of": "d6889cfb",
+      "text": "Apr 16, 2027",
+      "of": "91a9b508",
+      "at": [
+        "providence-day:guide.bands[1].deadlines[3].value",
+        "providence-day:guide.bands[1].checklistRows[6].due",
+        "providence-day:guide.bands[2].deadlines[3].value",
+        "providence-day:guide.bands[2].checklistRows[6].due",
+        "charlotte-christian:guide.bands[1].deadlines[3].value",
+        "charlotte-christian:guide.bands[1].checklistRows[8].due",
+        "charlotte-christian:guide.bands[2].deadlines[3].value",
+        "charlotte-christian:guide.bands[2].checklistRows[8].due",
+        "charlotte-christian:guide.bands[3].deadlines[3].value",
+        "charlotte-christian:guide.bands[3].checklistRows[11].due",
+        "charlotte-country-day:guide.bands[1].deadlines[3].value",
+        "charlotte-country-day:guide.bands[1].checklistRows[8].due",
+        "charlotte-country-day:guide.bands[2].deadlines[3].value",
+        "charlotte-country-day:guide.bands[2].checklistRows[9].due",
+        "covenant-day:guide.bands[1].deadlines[3].value",
+        "covenant-day:guide.bands[1].checklistRows[9].due",
+        "covenant-day:guide.bands[2].deadlines[3].value",
+        "covenant-day:guide.bands[2].checklistRows[10].due",
+        "charlotte-prep:guide.bands[1].deadlines[3].value",
+        "charlotte-prep:guide.bands[1].checklistRows[6].due",
+        "charlotte-prep:guide.comparison.rows[3].cells.g18"
+      ],
+      "t": "16 avril 2027"
+    },
+    {
+      "text": "contracts + $2,500 deposit due at noon",
+      "of": "69a267cf",
       "at": [
         "providence-day:guide.bands[1].deadlines[3].label",
         "providence-day:guide.bands[2].deadlines[3].label"
       ],
-      "t": "acompte joint au contrat, déduit des frais de scolarité"
+      "t": "contrats + acompte de $2,500 à remettre à midi"
     },
     {
       "text": "Submit the Grades 1–5 application + fee",
@@ -1047,13 +1087,29 @@
       "t": "Le test dépend du niveau. **Les candidats au niveau 1** passent le WPPSI-IV, la même échelle Wechsler préscolaire que celle utilisée pour TK/K. **Les niveaux 2–4** passent le WISC-V, l’échelle d’intelligence de Wechsler pour enfants. **Le niveau 5** passe l’ISEE, l’Independent School Entrance Exam. Demandez au bureau des admissions comment prendre rendez-vous pour celui qui concerne votre enfant."
     },
     {
-      "text": "First-round decisions release at 4:00 p.m. on April 9, 2027. Then the signed contract and $2,500 deposit secure the seat.",
-      "of": "6c1511dc",
+      "text": "Apr 9 → Apr 16",
+      "of": "f6651621",
+      "at": [
+        "providence-day:guide.bands[1].steps[4].tag",
+        "providence-day:guide.bands[2].steps[4].tag",
+        "charlotte-christian:guide.bands[1].steps[7].tag",
+        "charlotte-christian:guide.bands[2].steps[6].tag",
+        "charlotte-christian:guide.bands[3].steps[7].tag",
+        "charlotte-country-day:guide.bands[1].steps[7].tag",
+        "charlotte-country-day:guide.bands[2].steps[7].tag",
+        "covenant-day:guide.bands[1].steps[5].tag",
+        "covenant-day:guide.bands[2].steps[5].tag"
+      ],
+      "t": "9 avril → 16 avril"
+    },
+    {
+      "text": "First-round decisions release at 4:00 p.m. on April 9, 2027. The signed contract and $2,500 deposit are due at noon on April 16 and secure the seat.",
+      "of": "fd7e477d",
       "at": [
         "providence-day:guide.bands[1].steps[4].detail",
         "providence-day:guide.bands[2].steps[4].detail"
       ],
-      "t": "Les décisions du premier tour sont publiées à 4:00 p.m. le 9 avril 2027. Ensuite, le contrat signé et l’acompte de $2,500 garantissent la place."
+      "t": "Les décisions du premier tour sont publiées à 4:00 p.m. le 9 avril 2027. Le contrat signé et l’acompte de $2,500 sont à remettre à midi le 16 avril et garantissent la place."
     },
     {
       "text": "The band that splits by grade",
@@ -1151,24 +1207,6 @@
         "providence-day:guide.bands[2].checklistRows[5].detail"
       ],
       "t": "Les décisions du premier tour sont publiées à 4:00 p.m."
-    },
-    {
-      "text": "The deposit is credited toward tuition.",
-      "of": "08ea3269",
-      "at": [
-        "providence-day:guide.bands[1].checklistRows[6].detail",
-        "providence-day:guide.bands[2].checklistRows[6].detail"
-      ],
-      "t": "L’acompte est déduit des frais de scolarité."
-    },
-    {
-      "text": "After Apr 9, 2027",
-      "of": "7e5c7b9e",
-      "at": [
-        "providence-day:guide.bands[1].checklistRows[6].due",
-        "providence-day:guide.bands[2].checklistRows[6].due"
-      ],
-      "t": "Après le 9 avril 2027"
     },
     {
       "text": "Grades 6–12",
@@ -1345,12 +1383,12 @@
       "t": "En parallèle : le calendrier de l’aide financière"
     },
     {
-      "text": "Families new to the school submit the Clarity application ($65) by **Jan 22**. Complete both processes on time, and the aid decision arrives as part of the Enrollment Agreement. Applying for aid never affects admission. Separate committees make each decision.",
-      "of": "ec98f692",
+      "text": "Families new to the school submit the Clarity application ($65) by the school's financial-aid deadline. The rebuilt tuition page no longer prints the date, so confirm it with the business office (704-887-7023). Complete both processes on time, and the aid decision arrives as part of the Enrollment Agreement. Applying for aid never affects admission. Separate committees make each decision.",
+      "of": "126d33bd",
       "at": [
         "providence-day:guide.aid.text"
       ],
-      "t": "Les familles nouvelles dans l’école déposent le dossier Clarity ($65) avant le **22 janvier**. Menez les deux démarches dans les délais, et la décision d’aide figurera dans le contrat d’inscription. Demander une aide n’influence jamais l’admission. Des commissions distinctes prennent chaque décision."
+      "t": "Les familles nouvelles dans l’école déposent le dossier Clarity ($65) avant la date limite d’aide financière de l’école. La nouvelle page des frais de scolarité n’indique plus cette date : confirmez-la donc auprès du service financier (704-887-7023). Menez les deux démarches dans les délais, et la décision d’aide figurera dans le contrat d’inscription. Demander une aide n’influence jamais l’admission. Des commissions distinctes prennent chaque décision."
     },
     {
       "text": "Financial Aid & Tuition",
@@ -1494,15 +1532,13 @@
       "t": "26 février → contrats le 5 mars, à midi"
     },
     {
-      "text": "Apr 9, 2027, 4:00 p.m.",
-      "of": "b70c1bbf",
+      "text": "Apr 9, 2027, 4:00 p.m. → contracts Apr 16, noon",
+      "of": "b0957e18",
       "at": [
         "providence-day:guide.comparison.rows[4].cells.g15",
-        "providence-day:guide.comparison.rows[4].cells.g612",
-        "covenant-day:guide.comparison.rows[7].cells.g15",
-        "covenant-day:guide.comparison.rows[7].cells.g611"
+        "providence-day:guide.comparison.rows[4].cells.g612"
       ],
-      "t": "9 avril 2027, 4:00 p.m."
+      "t": "9 avril 2027, 4:00 p.m. → contrats le 16 avril, à midi"
     },
     {
       "text": "After first round",
@@ -1654,12 +1690,12 @@
       "t": "En parallèle : le calendrier de l’aide financière"
     },
     {
-      "text": "Complete the Clarity financial-aid application ($65 fee) by Jan 22 — both custodial and non-custodial parents submit documentation.",
-      "of": "559c8bc8",
+      "text": "Complete the Clarity financial-aid application ($65 fee) by the school's aid deadline. The tuition page no longer prints the date, so confirm it with the business office (704-887-7023). Both custodial and non-custodial parents submit documentation.",
+      "of": "7151d60a",
       "at": [
         "providence-day:guide.checklist.aidPanel.items[0]"
       ],
-      "t": "Remplissez le dossier d’aide financière Clarity (frais de $65) avant le 22 janvier : le parent gardien comme le parent non gardien fournissent des justificatifs."
+      "t": "Remplissez le dossier d’aide financière Clarity (frais de $65) avant la date limite d’aide de l’école. La page des frais de scolarité n’indique plus cette date : confirmez-la donc auprès du service financier (704-887-7023). Le parent gardien comme le parent non gardien fournissent des justificatifs."
     },
     {
       "text": "Complete both processes on time and any aid decision arrives inside the Enrollment Agreement. Applying for aid does not influence admission.",
@@ -1708,12 +1744,12 @@
       "t": "En español : Claudia Trower — 704-887-7023"
     },
     {
-      "text": "Dates are for the 2027–28 entry cycle, as published on the providenceday.org admissions calendar and admissions-process pages (checked against the live site Sep 2026). Cycle dates change from year to year, so check the live calendar before acting. Items marked \"confirm\" are not published on the website. Compiled by Charlotte School Compare; not affiliated with Providence Day School.",
-      "of": "311fd4dc",
+      "text": "Dates are for the 2027–28 entry cycle, as published on the providenceday.org admissions calendar and admissions-process pages (checked against the live site Dec 2026). Cycle dates change from year to year, so check the live calendar before acting. Items marked \"confirm\" are not published on the website. Compiled by Charlotte School Compare; not affiliated with Providence Day School.",
+      "of": "7d4408c0",
       "at": [
         "providence-day:guide.checklist.disclaimer"
       ],
-      "t": "Les dates correspondent au cycle d’entrée 2027–28, tel que publié sur le calendrier des admissions et les pages du processus d’admission de providenceday.org (vérifiées sur le site en direct en septembre 2026). Les dates du cycle changent d’une année à l’autre : vérifiez donc le calendrier en direct avant d’agir. Les éléments marqués « confirmer » ne sont pas publiés sur le site web. Compilé par Charlotte School Compare ; sans affiliation avec Providence Day School."
+      "t": "Les dates correspondent au cycle d’entrée 2027–28, tel que publié sur le calendrier des admissions et les pages du processus d’admission de providenceday.org (vérifiées sur le site en direct en décembre 2026). Les dates du cycle changent d’une année à l’autre : vérifiez donc le calendrier en direct avant d’agir. Les éléments marqués « confirmer » ne sont pas publiés sur le site web. Compilé par Charlotte School Compare ; sans affiliation avec Providence Day School."
     },
     {
       "text": "Pick your child's entry point and the guide personalizes: the steps in order, the 2027–28 deadlines, and the testing for that band — plus a printable checklist to take with you. All four tracks follow the same main steps. What changes between them is the assessment, who schedules the Visit Day, whether there is an interview, and the deadline.",
@@ -3631,30 +3667,6 @@
       "t": "pièces du dossier à remettre"
     },
     {
-      "text": "Apr 16, 2027",
-      "of": "91a9b508",
-      "at": [
-        "charlotte-christian:guide.bands[1].deadlines[3].value",
-        "charlotte-christian:guide.bands[1].checklistRows[8].due",
-        "charlotte-christian:guide.bands[2].deadlines[3].value",
-        "charlotte-christian:guide.bands[2].checklistRows[8].due",
-        "charlotte-christian:guide.bands[3].deadlines[3].value",
-        "charlotte-christian:guide.bands[3].checklistRows[11].due",
-        "charlotte-country-day:guide.bands[1].deadlines[3].value",
-        "charlotte-country-day:guide.bands[1].checklistRows[8].due",
-        "charlotte-country-day:guide.bands[2].deadlines[3].value",
-        "charlotte-country-day:guide.bands[2].checklistRows[9].due",
-        "covenant-day:guide.bands[1].deadlines[3].value",
-        "covenant-day:guide.bands[1].checklistRows[9].due",
-        "covenant-day:guide.bands[2].deadlines[3].value",
-        "covenant-day:guide.bands[2].checklistRows[10].due",
-        "charlotte-prep:guide.bands[1].deadlines[3].value",
-        "charlotte-prep:guide.bands[1].checklistRows[6].due",
-        "charlotte-prep:guide.comparison.rows[3].cells.g18"
-      ],
-      "t": "16 avril 2027"
-    },
-    {
       "text": "The school's JK–K sessions on **Oct 8, 2026 at 8:30 a.m.** and **Oct 22, 2026 at 9:30 a.m.** also cover Grade 1 in the published calendar. No separate Grade 1 event is named. If neither date works, contact admissions to arrange a visit.",
       "of": "dbceed73",
       "at": [
@@ -3702,20 +3714,6 @@
         "charlotte-christian:guide.bands[1].steps[6].detail"
       ],
       "t": "Le niveau 1 fait partie du même processus JK–niveau 1 que le niveau le plus jeune. Les enfants qui candidatent à ce niveau bénéficient donc de la **séance de jeu de 45 minutes sur le campus**, et non de l'entretien familial auquel se rendent les niveaux supérieurs. Le bureau des admissions planifie la séance de jeu une fois votre candidature reçue."
-    },
-    {
-      "text": "Apr 9 → Apr 16",
-      "of": "f6651621",
-      "at": [
-        "charlotte-christian:guide.bands[1].steps[7].tag",
-        "charlotte-christian:guide.bands[2].steps[6].tag",
-        "charlotte-christian:guide.bands[3].steps[7].tag",
-        "charlotte-country-day:guide.bands[1].steps[7].tag",
-        "charlotte-country-day:guide.bands[2].steps[7].tag",
-        "covenant-day:guide.bands[1].steps[5].tag",
-        "covenant-day:guide.bands[2].steps[5].tag"
-      ],
-      "t": "9 avril → 16 avril"
     },
     {
       "text": "This band is six weeks behind JK/K, on the Grades 1–12 track. The decision posts to the myCCS decision tab on **April 9, 2027 at 4 p.m.** and the enrollment contract is due **April 16, 2027 at noon**. The contract carries the **$1,500 per-student enrollment fee**. For a family new to the school, it also carries the **$1,250 new-family fee**.",
@@ -6501,6 +6499,15 @@
         "covenant-day:guide.comparison.rows[7].cells.jkk"
       ],
       "t": "26 février 2027, 4:00 p.m."
+    },
+    {
+      "text": "Apr 9, 2027, 4:00 p.m.",
+      "of": "b70c1bbf",
+      "at": [
+        "covenant-day:guide.comparison.rows[7].cells.g15",
+        "covenant-day:guide.comparison.rows[7].cells.g611"
+      ],
+      "t": "9 avril 2027, 4:00 p.m."
     },
     {
       "text": "A $100 non-refundable application fee · the FACTS/RenWeb online application · a parent interview with the Admissions Director · at least one parent must be a Christ-follower who is active in a local Christian church · a pastor’s recommendation · a $1,000 non-refundable enrollment deposit at contract · rolling admissions after the priority dates · no on-campus testing, shadow visit or parent interview for a late applicant unless space remains after April 9",

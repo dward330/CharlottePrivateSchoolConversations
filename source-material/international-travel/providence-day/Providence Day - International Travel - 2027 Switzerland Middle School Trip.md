@@ -128,3 +128,11 @@ Contact Suzanne Clements at
 suzanne.clements@providenceday.org
 or 704-887-7086.
 ```
+
+## Method
+
+### Re-verification 2026-12-03 (plan pdrevamp)
+
+Providence Day rebuilt its website in late 2026. Every URL below was probed in a browser on 2026-12-03; the full map is in `source-material/news/providence-day/Providence Day - News - Website Revamp and URL Map 2026-12.md`. The dated rows above keep their original URLs; these are where they point now:
+
+- `https://www.providenceday.org/switzerland-2026-ms` → taken down after registration closed; no capture exists; this record is the transcription

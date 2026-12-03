@@ -4879,6 +4879,54 @@ a.cs-uni-link:focus-visible {
 .cs-chips .tag-accent,
 .cs-chips .tag-neutral { font-size: 12px; }
 
+/* Where one named class enrolled, college by college (plan pdrevamp). Sits
+   between the acceptance list and the scholarship band in Where Graduates Go.
+   Regions read across in the school's own order and wrap 3 → 2 → 1; every
+   track is minmax(0, 1fr) so a long college name wraps instead of widening
+   the card (the card-grid blowout). */
+.cs-enrolled { margin-bottom: 16px; }
+.cs-enrolled-headline { font-size: 13px; line-height: 1.55; margin: 0 0 10px; }
+.cs-enrolled-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  border-top: 1px solid var(--border);
+  border-left: 1px solid var(--border);
+}
+.cs-enrolled-region {
+  min-width: 0;
+  padding: 10px 12px;
+  border-right: 1px solid var(--border);
+  border-bottom: 1px solid var(--border);
+}
+.cs-enrolled-region-name {
+  font-family: var(--heading);
+  font-weight: 600;
+  font-size: 14px;
+  margin-bottom: 6px;
+}
+.cs-enrolled-list { list-style: none; margin: 0; padding: 0; font-size: 12.5px; line-height: 1.45; }
+.cs-enrolled-item {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  gap: 8px;
+  align-items: baseline;
+  padding: 2px 0;
+}
+.cs-enrolled-name { overflow-wrap: anywhere; }
+.cs-enrolled-count {
+  font-family: var(--heading);
+  font-weight: 600;
+  font-size: 13px;
+  color: var(--accent-700);
+  font-variant-numeric: tabular-nums;
+}
+@media (max-width: 900px) {
+  .cs-enrolled-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+@media (max-width: 560px) {
+  .cs-enrolled-grid { grid-template-columns: minmax(0, 1fr); }
+}
+
 /* -- 1b · roster & timeline ------------------------------------------------ */
 
 /* Hairline grid drawn PER CELL, not by a painted backing field.
@@ -7628,9 +7676,10 @@ a.cs-college-name:focus-visible {
    An always-on underline was rejected (user's call): stacked forty rows deep it
    reads as noise, where on contact it confirms what the arrow already claims.
 
-   The two URL-LESS rows — the club catalog and the club clusters — cite a
-   document name with no URL in it, so they render as plain text and are
-   untouched here. The financial-aid report's rows used to be a third; since
+   The club catalog and the club clusters cite a document name as plain text.
+   Since plan pdrevamp (2026-12-03) either can also carry `sourceLinks`, the
+   school pages behind that name, rendered as `.srcrow-item` links beneath it
+   and matched by `.srcrow a` below like every other row. The financial-aid report's rows used to be a third; since
    plan consistency3 (2026-11-22) each page they name is a `[name](url)` link,
    rendered by SourceLinks with the same ↗ and matched by `.srcrow a` below.
 
@@ -7643,6 +7692,10 @@ a.cs-college-name:focus-visible {
    underline (it sits inline in a sentence with no arrow-bearing label to lean
    on) and `.source-chip` is deliberately excluded (a bordered chip with its own
    hover treatment; an underline inside it would fight that). */
+/* Those two rows set 12px only on their text span, so their links would
+   otherwise inherit the body size; every other row sets 12px on the row. */
+.catalog-src .srcrow-item,
+.clubrow-src .srcrow-item { font-size: 12px; }
 .srcrow a,
 .clubs-program-src a {
   text-decoration: none;

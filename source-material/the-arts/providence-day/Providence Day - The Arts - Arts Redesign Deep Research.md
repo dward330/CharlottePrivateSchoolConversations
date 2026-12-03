@@ -599,16 +599,16 @@ imagery. **[NOT FOUND]** as direct image URLs.
 ## Sources
 
 Providence Day School:
-1. https://www.providenceday.org/the-pd-difference/arts
-2. https://www.providenceday.org/upper-school/arts
-3. https://www.providenceday.org/middle-school/arts
-4. https://www.providenceday.org/lower-school/arts
-5. https://www.providenceday.org/performances-and-awards (= https://www.providenceday.org/fs/pages/2716)
+1. https://www.providenceday.org/arts
+2. https://www.providenceday.org/arts/upper-school-arts
+3. https://www.providenceday.org/arts/middle-school-arts
+4. https://www.providenceday.org/arts/lower-school-arts
+5. https://www.providenceday.org/performances-and-awards
 6. https://www.providenceday.org/the-pd-difference/get-involved/friends-of-the-arts
-7. https://www.providenceday.org/about/pd-communications/news-media/post/~board/news-media/post/providence-day-students-earn-spot-in-one-of-choral-musics-most-prestigious-honors
-8. https://www.providenceday.org/about/pd-communications/news-media/post/~board/news-media/post/artists-and-writers-shine-in-2025-scholastic-awards
-9. https://www.providenceday.org/about/pd-communications/news-media/post/~board/news-media/post/upper-school-musical-nominated-for-five-blumey-awards (Pippin, 2018)
-10. https://www.providenceday.org/about/pd-communications/news-media/post/~board/news-media/post/upper-school-musical-nominated-for-several-blumey-awards (Sideshow, 2017)
+7. https://www.providenceday.org/pd-communications/news-media/post/~board/news-media/post/providence-day-students-earn-spot-in-one-of-choral-musics-most-prestigious-honors
+8. https://www.providenceday.org/pd-communications/news-media/post/~board/news-media/post/artists-and-writers-shine-in-2025-scholastic-awards
+9. https://www.providenceday.org/pd-communications/news-media/post/~board/news-media/post/upper-school-musical-nominated-for-five-blumey-awards (Pippin, 2018)
+10. https://www.providenceday.org/pd-communications/news-media/post/~board/news-media/post/upper-school-musical-nominated-for-several-blumey-awards (Sideshow, 2017)
 11. https://www.providenceday.org/cf_news/view.cfm?newsid=311 (Into the Woods, 2015)
 12. https://www.providenceday.org/ (news index, for article dates)
 
@@ -702,3 +702,19 @@ left out on purpose.
 - https://www.blumenthalarts.org/assets/doc/2024-Blumey-All-Nominees-and-Finalists-c0f5a7ba22.pdf
 
 2026: five finalists. Two nominations: Best Supporting Actress and Best Student Set Designer (a nominee, not a finalist).
+
+### Re-verification 2026-12-03 (plan pdrevamp)
+
+Providence Day rebuilt its website in late 2026. Every URL below was probed in a browser on 2026-12-03; the full map is in `source-material/news/providence-day/Providence Day - News - Website Revamp and URL Map 2026-12.md`. The source list above was updated in place. The dated rows above keep their original URLs; these are where they point now:
+
+- `https://www.providenceday.org/about/pd-communications/news-media/post/~board/news-media/post/artists-and-writers-shine-in-2025-scholastic-awards` → <https://www.providenceday.org/pd-communications/news-media/post/~board/news-media/post/artists-and-writers-shine-in-2025-scholastic-awards>
+- `https://www.providenceday.org/about/pd-communications/news-media/post/~board/news-media/post/providence-day-students-earn-spot-in-one-of-choral-musics-most-prestigious-honors` → <https://www.providenceday.org/pd-communications/news-media/post/~board/news-media/post/providence-day-students-earn-spot-in-one-of-choral-musics-most-prestigious-honors>
+- `https://www.providenceday.org/about/pd-communications/news-media/post/~board/news-media/post/upper-school-musical-nominated-for-five-blumey-awards` → <https://www.providenceday.org/pd-communications/news-media/post/~board/news-media/post/upper-school-musical-nominated-for-five-blumey-awards>
+- `https://www.providenceday.org/about/pd-communications/news-media/post/~board/news-media/post/upper-school-musical-nominated-for-several-blumey-awards` → <https://www.providenceday.org/pd-communications/news-media/post/~board/news-media/post/upper-school-musical-nominated-for-several-blumey-awards>
+- `https://www.providenceday.org/lower-school` → <https://www.providenceday.org/academics/lower-school>
+- `https://www.providenceday.org/lower-school/arts` → <https://www.providenceday.org/arts/lower-school-arts>
+- `https://www.providenceday.org/middle-school` → <https://www.providenceday.org/academics/middle-school>
+- `https://www.providenceday.org/middle-school/arts` → <https://www.providenceday.org/arts/middle-school-arts>
+- `https://www.providenceday.org/the-pd-difference/arts` → <https://www.providenceday.org/arts>
+- `https://www.providenceday.org/the-pd-difference/get-involved/friends-of-the-arts` → gone, no replacement; last capture https://web.archive.org/web/20260721163632/https://www.providenceday.org/the-pd-difference/get-involved/friends-of-the-arts
+- `https://www.providenceday.org/upper-school/arts` → <https://www.providenceday.org/arts/upper-school-arts>

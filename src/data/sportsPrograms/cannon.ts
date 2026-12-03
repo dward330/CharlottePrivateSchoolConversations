@@ -240,7 +240,7 @@ export const cannon: SportsProgram = {
       },
     ],
     funnelNote:
-      'Treat every figure on this card as a floor. Cannon publishes no "alumni at the next level" roster, so these names come from college rosters and recruiting services rather than from the school. This card counts collegiate athletes, with or without a scholarship. Hayes Galloway began classes at North Carolina a semester early and later joined Clemson as a preferred walk-on (promised a roster spot, without an athletic scholarship). Division III programs award no athletic scholarships.',
+      'Treat every figure on this card as a floor. Cannon publishes no "alumni at the next level" roster, so these names come from college rosters and recruiting services rather than from the school. This card counts collegiate athletes, with or without a scholarship. Division III programs award no athletic scholarships.',
     sportBars: [
       { sport: 'Boys Lacrosse', match: ['Boys Lacrosse'] },
       { sport: 'Boys Basketball', match: ['Boys Basketball'] },
@@ -305,7 +305,7 @@ export const cannon: SportsProgram = {
       { cls: "'27", name: 'Hudson Higbea', sport: 'Boys Lacrosse', college: 'Brown', conf: 'Ivy', level: 'D1' },
     ],
     rosterNote:
-      'The Class of 2027 rows are public verbal commitments, listed because they are already announced. These rows are not counted in the funnel, the sport bars or on the Compare page until those athletes sign. JUCO = junior college, a two-year college. Three athletes have since moved: Austin Swartz from Miami to Creighton, Hayes Galloway from North Carolina to Clemson and Jake Baker from East Carolina to Western Carolina. Galloway joined Clemson as a preferred walk-on. The roster shows the college each one committed to out of Cannon.',
+      'The Class of 2027 rows are public verbal commitments, listed because they are already announced. These rows are not counted in the funnel, the sport bars or on the Compare page until those athletes sign. JUCO = junior college, a two-year college.',
     sources: [
       {
         label: 'Charlotte-area signing day roundup',
