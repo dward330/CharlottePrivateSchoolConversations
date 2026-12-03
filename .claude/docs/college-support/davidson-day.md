@@ -1,5 +1,5 @@
 # Davidson Day School — College Support
-> Distilled from 13 source document(s) in `source-material/college-support/davidson-day/`. Auto-extracted full text, lightly cleaned. Rebuilt 2026-12-01.
+> Distilled from 13 source document(s) in `source-material/college-support/davidson-day/`. Auto-extracted full text, lightly cleaned. Rebuilt 2026-12-03.
 **Documents:** Academic Case, Acceptances Window 2023-2026, Application Support, Counseling Engine, Fit and the Whole Class, Institutional Leverage, NotebookLM Prompt, Outcomes, Redesign Research 2026, School Profile 2020-2021, School Profile 2026-2027, Standing Out, UNC System Admissions
 
 
@@ -2298,14 +2298,14 @@ same as a 60-applicant one. A term the dashboard publishes no column for leaves 
 pool shorter; an older term is never pulled in to make up five. Written by
 `npm run nc:write`; never edit this section by hand.
 
-| # | University | Latest term | Applied | Admitted | Admit rate | 5-yr pooled | 5-yr counts |
-|---|---|---|---|---|---|---|---|
-| 1 | UNC-Chapel Hill | Fall 2026 | 19 | 12 | 63.2% | 45.2% | 42 of 93 |
-| 2 | NC State University | Fall 2026 | 18 | 9 | 50.0% | 43.6% | 41 of 94 |
-| 3 | UNC Charlotte | Fall 2026 | 6 | 5 | 83.3% | 90.3% | 28 of 31 |
-| 4 | East Carolina University | Fall 2026 | 1 | 1 | 100.0% | 100.0% | 19 of 19 |
-| 5 | UNC Wilmington | Fall 2026 | 13 | 11 | 84.6% | 76.1% | 35 of 46 |
-| 6 | UNC Greensboro | Fall 2026 | 2 | 2 | 100.0% | 100.0% | 6 of 6 |
+| # | University | Latest term | Applied | Admitted | Enrolled | Admit rate | 5-yr pooled | 5-yr counts | 5-yr enrolled |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | UNC-Chapel Hill | Fall 2026 | 19 | 12 | 3 | 63.2% | 45.2% | 42 of 93 | 18 |
+| 2 | NC State University | Fall 2026 | 18 | 9 | 2 | 50.0% | 43.6% | 41 of 94 | 11 |
+| 3 | UNC Charlotte | Fall 2026 | 6 | 5 | 1 | 83.3% | 90.3% | 28 of 31 | 4 |
+| 4 | East Carolina University | Fall 2026 | 1 | 1 | — | 100.0% | 100.0% | 19 of 19 | — |
+| 5 | UNC Wilmington | Fall 2026 | 13 | 11 | — | 84.6% | 76.1% | 35 of 46 | 3 |
+| 6 | UNC Greensboro | Fall 2026 | 2 | 2 | — | 100.0% | 100.0% | 6 of 6 | — |
 
 **Combined across the six campuses, Fall 2022–2026 (five fall terms): 171 admitted of 289 applied = 59.2%.**
 

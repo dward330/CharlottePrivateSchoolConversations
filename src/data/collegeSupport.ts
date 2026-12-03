@@ -135,13 +135,30 @@ export type NcUniversity = {
    */
   fiveYearApplied?: string
   fiveYearAccepted?: string
+  /**
+   * Most recent class: how many of this school's applicants enrolled there
+   * (the dashboard's Enrolled row). `'—'` where the dashboard leaves the cell
+   * blank: on the dashboard that is no enrolled students (its own yield row
+   * reads 0.0% there, plan `ncenrolled` step 2), but the card prints the dash,
+   * never `0`, and a note under the table says what it means. A count only:
+   * no "percent who enrolled" is ever derived from it (small cells).
+   */
+  enrolled?: string
+  /**
+   * Five-year pooled Enrolled: the sum of the published Enrolled cells over the
+   * same terms the pooled rate counts. A `—` cell adds nothing. Omitted when
+   * every cell in the window is `—`. Derived by `npm run nc:write`.
+   */
+  fiveYearEnrolled?: string
 }
 
 /**
  * The "Admission Rates at the Top NC Public Universities" card — the area's FIRST
  * card, ahead of the transcript.
  *
- * This is not a matriculation list and must never be described as one: the UNC
+ * The card shows each university's Enrolled count beside Applied and Accepted
+ * (plan `ncenrolled`). It is still not a list of where graduates go, and must
+ * never be described as one: the UNC
  * Insight dashboard covers the 16 public UNC campuses and nothing else, so it
  * says nothing about private or out-of-state outcomes. That is an EDITORIAL
  * rule about how the card is described — the `gap` flag that stated it on-card

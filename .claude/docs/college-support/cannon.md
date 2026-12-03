@@ -1,5 +1,5 @@
 # Cannon School — College Support
-> Distilled from 12 source document(s) in `source-material/college-support/cannon/`. Auto-extracted full text, lightly cleaned. Rebuilt 2026-12-01.
+> Distilled from 12 source document(s) in `source-material/college-support/cannon/`. Auto-extracted full text, lightly cleaned. Rebuilt 2026-12-03.
 **Documents:** Academic Case, Acceptances Window 2023-2026, Application Support, Counseling Engine, Fit and Rank, Institutional Leverage, NotebookLM Prompt, Outcomes, Redesign Research 2026, School Profile 2026-2027, Standing Out, UNC System Admissions
 
 
@@ -1825,14 +1825,14 @@ same as a 60-applicant one. A term the dashboard publishes no column for leaves 
 pool shorter; an older term is never pulled in to make up five. Written by
 `npm run nc:write`; never edit this section by hand.
 
-| # | University | Latest term | Applied | Admitted | Admit rate | 5-yr pooled | 5-yr counts |
-|---|---|---|---|---|---|---|---|
-| 1 | UNC-Chapel Hill | Fall 2026 | 50 | 15 | 30.0% | 36.6% | 101 of 276 |
-| 2 | NC State University | Fall 2026 | 49 | 28 | 57.1% | 59.2% | 142 of 240 |
-| 3 | UNC Charlotte | Fall 2026 | 25 | 24 | 96.0% | 98.1% | 105 of 107 |
-| 4 | East Carolina University | Fall 2026 | 20 | 20 | 100.0% | 98.4% | 61 of 62 |
-| 5 | UNC Wilmington | Fall 2026 | 24 | 14 | 58.3% | 67.7% | 65 of 96 |
-| 6 | UNC Greensboro | Fall 2026 | 5 | 5 | 100.0% | 100.0% | 23 of 23 |
+| # | University | Latest term | Applied | Admitted | Enrolled | Admit rate | 5-yr pooled | 5-yr counts | 5-yr enrolled |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | UNC-Chapel Hill | Fall 2026 | 50 | 15 | 6 | 30.0% | 36.6% | 101 of 276 | 45 |
+| 2 | NC State University | Fall 2026 | 49 | 28 | 7 | 57.1% | 59.2% | 142 of 240 | 43 |
+| 3 | UNC Charlotte | Fall 2026 | 25 | 24 | 3 | 96.0% | 98.1% | 105 of 107 | 18 |
+| 4 | East Carolina University | Fall 2026 | 20 | 20 | 1 | 100.0% | 98.4% | 61 of 62 | 5 |
+| 5 | UNC Wilmington | Fall 2026 | 24 | 14 | 1 | 58.3% | 67.7% | 65 of 96 | 5 |
+| 6 | UNC Greensboro | Fall 2026 | 5 | 5 | 1 | 100.0% | 100.0% | 23 of 23 | 3 |
 
 **Combined across the six campuses, Fall 2022–2026 (five fall terms): 497 admitted of 804 applied = 61.8%.**
 

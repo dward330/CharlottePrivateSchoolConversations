@@ -118,14 +118,14 @@ same as a 60-applicant one. A term the dashboard publishes no column for leaves 
 pool shorter; an older term is never pulled in to make up five. Written by
 `npm run nc:write`; never edit this section by hand.
 
-| # | University | Latest term | Applied | Admitted | Admit rate | 5-yr pooled | 5-yr counts |
-|---|---|---|---|---|---|---|---|
-| 1 | UNC-Chapel Hill | Fall 2026 | 101 | 36 | 35.6% | 31.7% | 147 of 464 |
-| 2 | NC State University | Fall 2026 | 139 | 42 | 30.2% | 31.6% | 201 of 637 |
-| 3 | UNC Charlotte | Fall 2026 | 68 | 59 | 86.8% | 88.1% | 273 of 310 |
-| 4 | East Carolina University | Fall 2026 | 44 | 44 | 100.0% | 96.0% | 215 of 224 |
-| 5 | UNC Wilmington | Fall 2026 | 84 | 63 | 75.0% | 69.1% | 264 of 382 |
-| 6 | UNC Greensboro | Fall 2026 | 29 | 29 | 100.0% | 92.6% | 75 of 81 |
+| # | University | Latest term | Applied | Admitted | Enrolled | Admit rate | 5-yr pooled | 5-yr counts | 5-yr enrolled |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | UNC-Chapel Hill | Fall 2026 | 101 | 36 | 20 | 35.6% | 31.7% | 147 of 464 | 94 |
+| 2 | NC State University | Fall 2026 | 139 | 42 | 15 | 30.2% | 31.6% | 201 of 637 | 67 |
+| 3 | UNC Charlotte | Fall 2026 | 68 | 59 | 10 | 86.8% | 88.1% | 273 of 310 | 55 |
+| 4 | East Carolina University | Fall 2026 | 44 | 44 | 7 | 100.0% | 96.0% | 215 of 224 | 31 |
+| 5 | UNC Wilmington | Fall 2026 | 84 | 63 | 11 | 75.0% | 69.1% | 264 of 382 | 46 |
+| 6 | UNC Greensboro | Fall 2026 | 29 | 29 | — | 100.0% | 92.6% | 75 of 81 | 9 |
 
 **Combined across the six campuses, Fall 2022–2026 (five fall terms): 1175 admitted of 2098 applied = 56.0%.**
 
@@ -161,3 +161,30 @@ scrape was smoke-tested first against the method file's reference table (Cannon 
 The 2026-12-01 refresh passed the same checks on every cell, Fall 2026 included. It was
 smoke-tested first against this project's Cannon School × UNC-Chapel Hill record, which the
 dashboard reproduced in all nine Fall 2017 – Fall 2025 columns.
+
+## Method
+
+### What a blank Enrolled cell means — 2026-12-03 (plan `ncenrolled`, implement step 2)
+
+Checked in the user's own Chrome through the Claude in Chrome extension, on the
+dashboard URL in `## Source`.
+
+- **The *About the Dashboard* tab says nothing about small or withheld counts.** It
+  gives definitions (Freshman, Recent High School Graduate, the school types, Cohort,
+  graduation and persistence rates), race/ethnicity notes, a Pell Grant note, a
+  transcript-policy note, "This dashboard is updated in November and February", and
+  "Last Updated on 11/10/2026". There is no suppression or rounding rule.
+- **The known blank, read directly.** Filters: Institution `UNC Greensboro`, NC High
+  School `Charlotte Catholic High School` (clear-then-check-one; both panels verified;
+  district auto-set to `Not Applicable`). The table matches this record in every
+  column, Fall 2017 – Fall 2026. Enrolled is blank in Fall 2019 and Fall 2026. **In those
+  two columns the dashboard's own `Yield Rate (Enrolled/Admitted)` row reads `0.0%`**
+  (9 admitted in Fall 2019, 29 in Fall 2026). On the chart, the Enrolled line has no
+  point at either term.
+- **Enrolled counts of 1 are printed** in the same table (Fall 2018, Fall 2020), so the
+  dashboard does not hide small counts.
+
+**Finding:** a blank Enrolled cell is the dashboard showing **no enrolled students**
+for that term. The dashboard computes a 0.0% yield from it. It is not a withheld small
+number. The records keep the cell as `—`, as written by the scrape. The card prints `—`
+too (plan `ncenrolled`), with a note under the table that says what the dash means.

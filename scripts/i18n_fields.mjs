@@ -598,6 +598,11 @@ export const PATH_OVERRIDES = new Map([
   // chrome key, which interpolates them. So both stay figures.
   ['ncAdmissions.universities[].fiveYearApplied', false],
   ['ncAdmissions.universities[].fiveYearAccepted', false],
+  // The Enrolled count (latest term, '—' when the dashboard shows none) and its
+  // five-year pooled sum, plan `ncenrolled`. Figures, like the counts above; the
+  // words around the pooled sum live in `tables.ncFiveYearCountsEnrolled`.
+  ['ncAdmissions.universities[].enrolled', false],
+  ['ncAdmissions.universities[].fiveYearEnrolled', false],
   // A bare term year ('2025'), interpolated into the `sections.ncLedgerTerm`
   // chrome key, which is what carries the translatable words around it. The
   // year itself is a figure and does not translate — same reading as the

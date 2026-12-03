@@ -1,5 +1,5 @@
 # Charlotte Christian School — College Support
-> Distilled from 13 source document(s) in `source-material/college-support/charlotte-christian/`. Auto-extracted full text, lightly cleaned. Rebuilt 2026-12-01.
+> Distilled from 13 source document(s) in `source-material/college-support/charlotte-christian/`. Auto-extracted full text, lightly cleaned. Rebuilt 2026-12-03.
 **Documents:** Academic Case, Acceptances Window 2023-2026, Application Support, Counseling Engine, Fit and Rank, Institutional Leverage, NotebookLM Prompt, Outcomes, Redesign Research 2026, School Profile 2026-2027, Standing Out, Deep Research, UNC System Admissions
 
 
@@ -2276,14 +2276,14 @@ same as a 60-applicant one. A term the dashboard publishes no column for leaves 
 pool shorter; an older term is never pulled in to make up five. Written by
 `npm run nc:write`; never edit this section by hand.
 
-| # | University | Latest term | Applied | Admitted | Admit rate | 5-yr pooled | 5-yr counts |
-|---|---|---|---|---|---|---|---|
-| 1 | UNC-Chapel Hill | Fall 2026 | 43 | 10 | 23.3% | 27.0% | 48 of 178 |
-| 2 | NC State University | Fall 2026 | 52 | 17 | 32.7% | 35.2% | 76 of 216 |
-| 3 | UNC Charlotte | Fall 2026 | 23 | 22 | 95.7% | 89.8% | 97 of 108 |
-| 4 | East Carolina University | Fall 2026 | 13 | 13 | 100.0% | 95.5% | 64 of 67 |
-| 5 | UNC Wilmington | Fall 2026 | 34 | 25 | 73.5% | 68.4% | 78 of 114 |
-| 6 | UNC Greensboro | Fall 2026 | 5 | 5 | 100.0% | 100.0% | 24 of 24 |
+| # | University | Latest term | Applied | Admitted | Enrolled | Admit rate | 5-yr pooled | 5-yr counts | 5-yr enrolled |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | UNC-Chapel Hill | Fall 2026 | 43 | 10 | 5 | 23.3% | 27.0% | 48 of 178 | 31 |
+| 2 | NC State University | Fall 2026 | 52 | 17 | 4 | 32.7% | 35.2% | 76 of 216 | 22 |
+| 3 | UNC Charlotte | Fall 2026 | 23 | 22 | 2 | 95.7% | 89.8% | 97 of 108 | 16 |
+| 4 | East Carolina University | Fall 2026 | 13 | 13 | 2 | 100.0% | 95.5% | 64 of 67 | 8 |
+| 5 | UNC Wilmington | Fall 2026 | 34 | 25 | 3 | 73.5% | 68.4% | 78 of 114 | 12 |
+| 6 | UNC Greensboro | Fall 2026 | 5 | 5 | — | 100.0% | 100.0% | 24 of 24 | 2 |
 
 **Combined across the six campuses, Fall 2022–2026 (five fall terms): 387 admitted of 707 applied = 54.7%.**
 

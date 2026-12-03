@@ -1,5 +1,5 @@
 # Hickory Grove Christian School — College Support
-> Distilled from 3 source document(s) in `source-material/college-support/hickory-grove-christian/`. Auto-extracted full text, lightly cleaned. Rebuilt 2026-12-01.
+> Distilled from 3 source document(s) in `source-material/college-support/hickory-grove-christian/`. Auto-extracted full text, lightly cleaned. Rebuilt 2026-12-03.
 **Documents:** School Profile 2026-2027, School Profile, UNC System Admissions
 
 
@@ -656,14 +656,14 @@ same as a 60-applicant one. A term the dashboard publishes no column for leaves 
 pool shorter; an older term is never pulled in to make up five. Written by
 `npm run nc:write`; never edit this section by hand.
 
-| # | University | Latest term | Applied | Admitted | Admit rate | 5-yr pooled | 5-yr counts |
-|---|---|---|---|---|---|---|---|
-| 1 | UNC-Chapel Hill | Fall 2026 | 16 | 4 | 25.0% | 26.4% | 14 of 53 |
-| 2 | NC State University | Fall 2026 | 20 | 8 | 40.0% | 47.4% | 37 of 78 |
-| 3 | UNC Charlotte | Fall 2026 | 29 | 27 | 93.1% | 91.5% | 107 of 117 |
-| 4 | East Carolina University | Fall 2026 | 14 | 14 | 100.0% | 92.1% | 35 of 38 |
-| 5 | UNC Wilmington | Fall 2026 | 12 | 10 | 83.3% | 88.9% | 40 of 45 |
-| 6 | UNC Greensboro | Fall 2026 | 13 | 10 | 76.9% | 87.2% | 34 of 39 |
+| # | University | Latest term | Applied | Admitted | Enrolled | Admit rate | 5-yr pooled | 5-yr counts | 5-yr enrolled |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | UNC-Chapel Hill | Fall 2026 | 16 | 4 | 3 | 25.0% | 26.4% | 14 of 53 | 5 |
+| 2 | NC State University | Fall 2026 | 20 | 8 | 3 | 40.0% | 47.4% | 37 of 78 | 13 |
+| 3 | UNC Charlotte | Fall 2026 | 29 | 27 | 11 | 93.1% | 91.5% | 107 of 117 | 40 |
+| 4 | East Carolina University | Fall 2026 | 14 | 14 | 2 | 100.0% | 92.1% | 35 of 38 | 7 |
+| 5 | UNC Wilmington | Fall 2026 | 12 | 10 | — | 83.3% | 88.9% | 40 of 45 | 9 |
+| 6 | UNC Greensboro | Fall 2026 | 13 | 10 | 3 | 76.9% | 87.2% | 34 of 39 | 10 |
 
 **Combined across the six campuses, Fall 2022–2026 (five fall terms): 267 admitted of 370 applied = 72.2%.**
 
