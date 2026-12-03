@@ -357,7 +357,7 @@ Phase 1 built 2026-12-03 on `feat/ncenrolled`.
   bullets; with the new Enrolled bullet it now says "Six".
 - **Design files.** Both were designed in the project before the build (written through a
   helper agent because the write API takes inline data only; each verified byte for byte by
-  `design:verify`). Re-captured from the built app at `de39229f`. The standard Compare
+  `design:verify`). Re-captured from the built app: College Support at `c806a1fe` (after the review fixes changed its note), Compare at `de39229f`. The standard Compare
   capture folds the six nc-admit rows into "+11 more in the app" (an unfolded capture is
   87.7 KB, over the largest proven write), so the re-captured `Compare Schools.dc.html`
   carries a labelled block with the six nc-admit rows taken verbatim from an unfolded
@@ -365,3 +365,29 @@ Phase 1 built 2026-12-03 on `feat/ncenrolled`.
   static capture drops). `app-css/` chunks 2–4 were re-written for the new rules.
 - **Step 14: the PR is not opened in Phase 1.** `/implement` keeps a two-phase plan's branch
   open across the English review and opens one PR after Phase 2; the branch is pushed.
+
+### Adversarial review 2026-12-03
+
+**Pass 1** (commit reviewed `1be23eb0`): 6 found, 6 confirmed, 0 rejected, 6 fixed, 0 declined.
+
+- #1 (R1) must-fix: `design-sync.md` not updated for the re-capture (step 13). **Fixed**: both
+  rows, both capture commands (Compare now `--card-links off` plus the nc-admit splice
+  procedure) and a drift note.
+- #2 (R2) should-fix: records and the refresh skill said every `—` is "not published, never
+  zero", against the step-2 finding. **Fixed**: each record's intro and the skill (lines 51,
+  239) now say a blank Enrolled cell is no students enrolled, still recorded `—`. The skill
+  change was outside the plan's scope; `SKILLS.md` and the Skills Guide artifact were updated
+  and republished (version 3) in the same branch.
+- #3 (R3) should-fix: the note said "this school’s seniors", but the scrape counts recent and
+  earlier graduates. **Fixed**: "how many students from this school started at that
+  university".
+- #4 (R4) should-fix: "Enrolled: —" under 14 Compare cells with no explanation. **Fixed**: the
+  nc-admit row tip (`compare.ncAdmitTip`) now ends "Beneath each rate: admitted / applied,
+  then how many enrolled. A dash means the state’s dashboard lists none." That edits an
+  existing key, so Phase 2 re-translates it in all nine catalogs (six keys in all, not five).
+- #5 (R5) minor: a university whose five falls were all blank dropped "· N enrolled".
+  **Fixed**: `fiveYearEnrolled` is `'—'` then, printed "· — enrolled" (Davidson Day ×2,
+  Gaston Day ×1). This replaces the plan's "omitted when every cell is `—`".
+- #6 (R6) minor: the records' Derived-figures intro did not explain the new columns.
+  **Fixed**: one sentence per record.
+

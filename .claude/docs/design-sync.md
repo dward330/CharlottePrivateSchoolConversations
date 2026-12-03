@@ -332,11 +332,11 @@ it is not unbuilt work.
 | Design file | Class | Evidence (abridged) | Proposed action |
 |---|---|---|---|
 | `Home.dc.html` | stale | Schools grid now comes before the topic grid; 13 compact school cards; "What you can compare" with 10 areas; one hero CTA. Retired: nav Compare link, per-topic chips on cards | replace |
-| `Compare Schools.dc.html` | stale | 11 columns with a frozen first column; side-by-side pickers; multi-figure SAT/ACT cells; year and denominator lines; 10 topics starting with College Support. Retired: blueprint corner marks, nav Compare link | replace (2 parts) |
+| `Compare Schools.dc.html` | stale | 11 columns with a frozen first column; side-by-side pickers; multi-figure SAT/ACT cells; year and denominator lines; 10 topics starting with College Support. Retired: blueprint corner marks, nav Compare link | replace (2 parts) · designed then re-captured 2026-12-03 from `de39229f` (plan `ncenrolled`; one file, 73.1 KB): the six nc-admit rows, folded by the capture, are added in a labelled block from an unfolded capture of the same build, with their "Enrolled: N" lines, plus two cell tips shown open |
 | `Admissions Checklist.dc.html` | stale | Site header and footer around it; inline toolbar; flat bordered sheet; two-line steps; bullet lists in the aid box | replace |
 | `Providence Day School.dc.html` (606 KB) | **stale + ahead** | Stale: International Travel name, no Wells Fargo Cup, old College Support and Clubs card sets, no Global Community / Firsts / Global Learning cards, inline sources. **Ahead (unbuilt):** "The Summer Campus" photo card, and photo slots in the Arts ladder, Theatre, Studio to Gallery, Where They Go, Exchanges & Homestays and A Day Inside. Retired: tenure bars, roster link-out, TO VERIFY markers | replace (3 parts) — user, 2026-11-20: "what the app shows is the primary, it overrides what the design has". The unbuilt photo-card ideas stay in the archive copy |
 | `Sports Section Redesign.dc.html` | stale | No stat strip or podcast bar; old depth chips (app ships 2c); Cup table now "every NCISAA 4A school" with dossier markers and links; 247 columns in the roster; Girls Basketball row. Retired: tenure bars (user, 2026-10-19), duotone photos, visible TO VERIFY | replace (2 parts) |
-| `College Support Section Redesign.dc.html` | stale | Nine-tile stat strip; new card order with Where Graduates Go first; renamed NC admissions card; counselor emails. Retired: parent-question subtitles, visible TO VERIFY / DISCREPANCY chips | replace (2 parts) · re-captured 2026-11-22 from `229961c8` (plan `consistency3`) · designed then re-captured 2026-12-03 from `e5231016` with the new "Where the Class of 2026 enrolled" block (plan `pdrevamp`; one file, 75.6 KB) |
+| `College Support Section Redesign.dc.html` | stale | Nine-tile stat strip; new card order with Where Graduates Go first; renamed NC admissions card; counselor emails. Retired: parent-question subtitles, visible TO VERIFY / DISCREPANCY chips | replace (2 parts) · re-captured 2026-11-22 from `229961c8` (plan `consistency3`) · designed then re-captured 2026-12-03 from `e5231016` with the new "Where the Class of 2026 enrolled" block (plan `pdrevamp`; one file, 75.6 KB) · designed then re-captured 2026-12-03 from `c806a1fe` with the NC admit card's Enrolled column, three-part 5-yr line and Enrolled note (plan `ncenrolled`; one file, 74.5 KB) |
 | `Arts Section Redesign.dc.html` | stale | Four-tile stat strip and podcast bar; Show sources toggles; card close control. Retired: student names in the Blumey ledger (no-minor-names rule) | replace |
 | `Clubs Section Redesign.dc.html` | stale | Club Catalog now first, Academic & Competitive last; stat strip; podcast bar; Faculty & Alumni strip in Affinity | replace · designed then re-captured 2026-12-03 from `94daa8a8` with source links on the Club Catalog card and the club rows, shown opened in a labelled block (plan `pdrevamp`); `app-css` chunks refreshed the same day |
 | `International Travel Section Redesign.dc.html` | stale | Renamed Global Exposure; adds Global Community on Campus and Firsts & Milestones; new card order; dated sign-up list. Retired: numbered kickers (no-kicker rule) | replace (2 parts) |
@@ -405,7 +405,12 @@ names the commit the served build came from.
 npm run design:capture -- '--page' '/' '--name' 'Home' '--out' <out> '--refs' 'Home page' '--sha' '7de13800' '--card-links' 'off' '--interactive' 'the school cards and the language menu'
 
 # Compare Schools
-npm run design:capture -- '--page' '/compare/?topic=college-support&schools=cannon%2Ccarmel-christian%2Ccharlotte-catholic%2Ccharlotte-christian%2Ccharlotte-country-day%2Ccharlotte-latin%2Ccovenant-day%2Cdavidson-day%2Cgaston-day%2Chickory-grove-christian%2Cprovidence-day' '--name' 'Compare Schools' '--out' <out> '--refs' 'every high school, College Support (the default Compare topic)' '--sha' 'ff5ab214' '--interactive' 'the topic and school pickers, row tips and the leader tint'
+npm run design:capture -- '--page' '/compare/?topic=college-support&schools=cannon%2Ccarmel-christian%2Ccharlotte-catholic%2Ccharlotte-christian%2Ccharlotte-country-day%2Ccharlotte-latin%2Ccovenant-day%2Cdavidson-day%2Cgaston-day%2Chickory-grove-christian%2Cprovidence-day' '--name' 'Compare Schools' '--out' <out> '--refs' 'every high school, College Support (the default Compare topic)' '--sha' 'de39229f' '--card-links' 'off' '--interactive' 'the topic and school pickers, row tips and the leader tint'
+# --card-links off: the page has no cards. The capture folds the six nc-admit rows into
+# "+11 more in the app" (unfolded the file is 87.7 KB, over the largest proven write), so
+# plan ncenrolled re-ran it with '--cap' '200000' into a second folder and spliced those six
+# <tr class="value-row"> rows, verbatim, into a labelled block before </main>, with the two
+# NC cell tips shown open (popovers are dropped by a capture). Repeat that on a re-capture.
 
 # Compare Schools - Sports (plan allcommits: the four commit rows, AT LEAST tips)
 npm run design:capture -- '--page' '/compare/?topic=sports&schools=cannon%2Ccarmel-christian%2Ccharlotte-catholic%2Ccharlotte-christian%2Ccharlotte-country-day%2Ccharlotte-latin%2Ccovenant-day%2Cdavidson-day%2Cgaston-day%2Chickory-grove-christian%2Cprovidence-day' '--name' 'Compare Schools - Sports' '--out' <out> '--refs' 'every high school, Sports' '--sha' '<build commit>' '--card-links' 'off' '--interactive' 'row tips and the leader tint'
@@ -458,7 +463,7 @@ npm run design:capture -- '--page' '/school/providence-day/' '--name' 'Sports Se
 # 96 KB, over the largest proven write.
 
 # College Support Section Redesign
-npm run design:capture -- '--page' '/school/providence-day/' '--name' 'College Support Section Redesign' '--out' <out> '--refs' 'Providence Day + Gaston Day'\''s and Covenant Day'\''s Transcript cards (their merit-table column headers)' '--sha' 'e5231016' '--area' 'college-support' '--extra' 'gaston-day:college-support/the-transcript-colleges-see,covenant-day:college-support/the-transcript-colleges-see'
+npm run design:capture -- '--page' '/school/providence-day/' '--name' 'College Support Section Redesign' '--out' <out> '--refs' 'Providence Day + Gaston Day'\''s and Covenant Day'\''s Transcript cards (their merit-table column headers)' '--sha' 'c806a1fe' '--area' 'college-support' '--extra' 'gaston-day:college-support/the-transcript-colleges-see,covenant-day:college-support/the-transcript-colleges-see'
 # then relabel each extra with what it shows (plan consistency4)
 
 # High School Placement Section Redesign
@@ -731,3 +736,13 @@ verified byte for byte): Trinity Episcopal now counts 11 research areas and the 
 documents. No CSS or component changed on the branch, so `app-css/` was not re-written, and the
 three Faith & Spiritual Life section files were not re-captured. `As Built - Index.md` gained a
 refresh note.
+
+**Drift closed again 2026-12-03 (plan `ncenrolled` Phase 1):** the NC admit card gained an
+Enrolled column, a three-part 5-yr line and an Enrolled note, and the six nc-admit Compare
+cells an "Enrolled: N" line and a third tip line. Both files were designed in the project
+before the build, then re-captured: *College Support Section Redesign* from `c806a1fe`
+(76,318 bytes) and *Compare Schools* from `de39229f` with the spliced nc-admit block
+(73,107 bytes), each verified byte for byte. `app-css/` chunks 2–4 were re-written for the
+new rules (chunk 1 matched; chunk 4 carries two U+00A0 no-break spaces before `↗` in
+`content:` rules, which a copy can silently turn into plain spaces). `As Built - Index.md`
+gained a refresh note.
