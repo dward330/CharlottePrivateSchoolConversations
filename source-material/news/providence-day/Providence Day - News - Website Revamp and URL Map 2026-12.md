@@ -148,3 +148,13 @@ are now `/hs-teams/<sport>/`, `/hs-winter-teams/…`, `/hs-spring-teams/…`.
 - Two pages quote named students (the PD Difference landing and the Upper and Middle School
   global-education pages); the Past Performances page names award winners; the global map
   names exchange students. None of those names is carried into any record.
+
+### Re-verification 2026-12-03, later the same day (plan pdrevamp, implement)
+
+The relay answered `200` with `X-News-Cache: HIT` for
+`https://www.providenceday.org/pd-communications/news-media` (the exact URL the app requests),
+and the local build rendered all ten posts with their preview lines. Uncached URLs still got
+`Upstream returned 403` (the trailing-slash board URL, an older article, a cache-busting query),
+and a direct request to the site still returned `cf-mitigated: challenge`. So the challenge
+blocks some fetches and lets others through; a fetch that passes is cached for 3 hours. The
+section renders while that copy is fresh and shows its error state if a cold fetch is challenged.

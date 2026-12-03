@@ -647,9 +647,14 @@ method: `ncrefresh` and `pdprofile` *Implementation notes*.
 
 ### Phase 1 (English), 2026-12-03
 
-Built on `feat/pdrevamp`. The relay probe for the new board answered
-`{"error":"Upstream returned 403"}` (HTTP 403), so the Latest News section keeps its
-error state until the `newsrelay` plan lands. The board itself was verified in Chrome:
+Built on `feat/pdrevamp`. The relay probe for the new board (trailing-slash form) answered
+`{"error":"Upstream returned 403"}` (HTTP 403) in the morning. Later the same day the local
+build's Latest News section rendered all ten posts with their previews: the relay answered
+`200` with `X-News-Cache: HIT` for the exact board URL the app requests, while uncached URLs
+still got 403. The Cloudflare challenge does not block every request, so some relay fetches
+pass and are cached for 3 hours. The section therefore renders whenever the relay holds a
+fresh copy and shows its error state when a cold fetch is challenged; `newsrelay` is about
+making that reliable, not about an outage. The board itself was verified in Chrome:
 10 `article[data-post-id]`, each with `time[datetime]` and `img[data-image-sizes]`.
 
 Deviations from the steps, each deliberate:
