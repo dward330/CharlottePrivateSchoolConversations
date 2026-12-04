@@ -449,7 +449,8 @@ npm run design:capture -- '--page' '/' '--name' 'Home' '--out' <out> '--refs' 'H
 
 # Compare Schools
 npm run design:capture -- '--page' '/compare/?topic=college-support&schools=cannon%2Ccarmel-christian%2Ccharlotte-catholic%2Ccharlotte-christian%2Ccharlotte-country-day%2Ccharlotte-latin%2Ccovenant-day%2Cdavidson-day%2Cgaston-day%2Chickory-grove-christian%2Cprovidence-day' '--name' 'Compare Schools' '--out' <out> '--refs' 'every high school, College Support (the default Compare topic)' '--sha' 'de39229f' '--card-links' 'off' '--interactive' 'the topic and school pickers, row tips and the leader tint'
-# --card-links off: the page has no cards. The capture folds the six nc-admit rows into
+# --card-links off: the page has no cards (needed before plan designmove made off the default).
+# The capture folds the six nc-admit rows into
 # "+11 more in the app" (unfolded the file is 87.7 KB, over the largest proven write), so
 # plan ncenrolled re-ran it with '--cap' '200000' into a second folder and spliced those six
 # <tr class="value-row"> rows, verbatim, into a labelled block before </main>, with the two
@@ -457,7 +458,7 @@ npm run design:capture -- '--page' '/compare/?topic=college-support&schools=cann
 
 # Compare Schools - Sports (plan allcommits: the four commit rows, AT LEAST tips)
 npm run design:capture -- '--page' '/compare/?topic=sports&schools=cannon%2Ccarmel-christian%2Ccharlotte-catholic%2Ccharlotte-christian%2Ccharlotte-country-day%2Ccharlotte-latin%2Ccovenant-day%2Cdavidson-day%2Cgaston-day%2Chickory-grove-christian%2Cprovidence-day' '--name' 'Compare Schools - Sports' '--out' <out> '--refs' 'every high school, Sports' '--sha' '<build commit>' '--card-links' 'off' '--interactive' 'row tips and the leader tint'
-# --card-links off: a page with no cards otherwise stops with "found no card headers".
+# --card-links off: before plan designmove a page with no cards otherwise stopped with "found no card headers".
 
 # Compare Schools - Faith & Spiritual Life (plan faithcompare: eleven Key-stats rows, the six faith schools, the dashed NOT STATED chip)
 npm run design:capture -- '--page' '/compare/?topic=faith-spiritual-life&schools=carmel-christian%2Ccharlotte-catholic%2Ccharlotte-christian%2Ccovenant-day%2Chickory-grove-christian%2Ctrinity-episcopal' '--name' 'Compare Schools - Faith & Spiritual Life' '--out' <out> '--refs' 'the six faith-based schools, Trinity Episcopal (K-8) included; Faith & Spiritual Life' '--sha' 'd55507de' '--card-links' 'off' '--interactive' 'row tips and the dashed NOT STATED chip'
@@ -474,7 +475,7 @@ npm run design:capture -- '--page' '/school/charlotte-prep/' '--name' 'School Pa
 
 # Shared Components
 npm run design:capture -- '--page' '/school/providence-day/' '--name' 'Shared Components' '--out' <out> '--refs' 'Providence Day: header, school title, topic chips, side rail, Welcome Video, Latest News (live headlines, never translated), a section head with its podcast strip and stat tiles, More Schools, footer, back to top' '--sha' 'e5a65c9a' '--cards' 'closed' '--card-links' 'off' '--drop' '.topic-section:not(#topic-admissions), #topic-admissions .note-cards' '--interactive' 'the language menu, theme toggle, Contact us, the video and podcast players'
-# --card-links off: every card is dropped, so the default stops with "found no card headers".
+# --card-links off: every card is dropped, so before plan designmove the default stopped with "found no card headers".
 
 # Admissions Section
 npm run design:capture -- '--page' '/school/providence-day/' '--name' 'Admissions Section' '--out' <out> '--refs' 'Providence Day' '--sha' 'ff5ab214' '--area' 'admissions'
@@ -758,8 +759,8 @@ Retreats card now live only in the archive copy.
 were behind the app. It was re-captured from branch commit `a99df2f7` (18,732 bytes,
 verified byte for byte): 14 research areas, 574 source documents, and 12 areas each for
 Charlotte Christian and Hickory Grove. `app-css/` was unchanged and not re-written. The
-Home capture needs `--card-links off`, since the page has no cards; the command below
-now carries it.
+Home capture needed `--card-links off`, since the page has no cards; the command below
+carries it (off is the default since plan `designmove`).
 
 **Drift closed again 2026-11-27 (plan `cdfaithlife` Phase 2):** Covenant Day gained Faith &
 Spiritual Life, so *Home* was re-captured from branch commit `b0bd3adb` once the section's
@@ -821,9 +822,9 @@ rows, relabelled extras, the Clubs footer) and pulled in unrelated app drift:
 | Compare Schools | 1 | 0 | 3 | 0 | 73,107 → 72,847 |
 | Compare Schools - Sports | 1 | 0 | 3 | 0 | 72,010 → 71,750 |
 | Compare Schools - Faith & Spiritual Life | 1 | 0 | 3 | 0 | 32,569 → 32,309 |
-| Providence Day School | 1 | 10 | 3 | 45 | 87,418 → 84,788 |
+| Providence Day School | 1 | 10 | 3 | 45 | 87,418 → 84,789 |
 | School Page (K-8) | 1 | 0 | 3 | 25 | 42,566 → 40,369 |
-| Shared Components | 1 | 10 | 3 | 0 | 29,233 → 29,040 |
+| Shared Components | 1 | 10 | 3 | 0 | 29,233 → 29,041 |
 | Sports Section Redesign | 3 | 0 | 3 | 0 | 79,839 → 79,521 |
 | International Travel Section Redesign | 2 | 0 | 3 | 0 | 47,659 → 47,370 |
 
@@ -836,7 +837,10 @@ of `--localize` on its own output changed nothing.
 Providence Day School at 88,586 bytes (with card links rewritten to `#page-` links) became the
 largest proven write. The browser check then showed the card-header click could not open a
 page (see *Card links*), so the two school pages were localized again with the links removed
-and re-written (84,788 / 40,369 bytes), and both verified ✓. In the browser all ten pages
+and re-written (84,788 / 40,369 bytes), and both verified ✓. After the adversarial review,
+`--localize` also adds the boxed images to the band's "embed(s) shown as boxes" count, so
+*Providence Day School* (12 boxes, 84,789 bytes) and *Shared Components* (11 boxes, 29,041
+bytes) were written once more and verified ✓; the other eight were unchanged. In the browser all ten pages
 showed the logo, Barlow Condensed headings, the three Sports facility photos and the two
 Country Day travel photos, with Providence Day's news thumbnails as dashed labelled boxes. The
 artifact's page frame could not be read by the browser's request log, so a scan of the

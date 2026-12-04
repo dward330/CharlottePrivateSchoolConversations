@@ -449,7 +449,8 @@ Single-phase. It adds no user-facing text to the app.
 
 ## Open questions
 
-- **Do card-header clicks reach the area's page from inside the artifact?** The type's
+- **Do card-header clicks reach the area's page from inside the artifact?** *Resolved
+  2026-12-04: no; the default applied, see Implementation notes.* The type's
   `SKILL.md` gives the `#page-` link, but whether `window.top` navigation or `window.open`
   works from the page iframe is unproven. **Default:** try `#page-` with each character
   mapped to `-`, then with runs of `-` collapsed. If neither opens the page, set the
@@ -459,3 +460,64 @@ Single-phase. It adds no user-facing text to the app.
 - **Should the moved project be re-shared org-wide like the old one?** **Default:** leave it
   as `owner`. Mention in the closing report that only the user can share it, from the
   artifact page.
+
+## Implementation notes
+
+Built 2026-12-04 on `chore/designmove`. The artifact was at version `1796375136-683b` at the
+gate and nobody edited it during the work; every publish applied over the version before it.
+
+- **Card links were removed, not rewritten (steps 2, 3, 8; Open question 1).** Steps 2–3 were
+  built as written first: the 10 pages were localized with `AREA_LINKS` `#page-` links and
+  published, and all 19 files verified. The step 8 browser check then showed a card-header
+  click cannot open a page. The page frame is
+  `*.frame.claudeusercontent.com`, sandboxed `allow-scripts allow-same-origin allow-forms
+  allow-pointer-lock allow-popups` with no top navigation, so `window.top.location` fails, and
+  the `window.open` fallback opens a tab that inherits the sandbox and shows a browser error
+  page. The `#page-` link itself is right: typed into the address bar, `#page-Sports-Section-Redesign`,
+  `#page-School-Page--K-8-` and the others open their pages, so there was nothing to collapse.
+  Per the Open-questions default, card links are now **off**: `--card-links` defaults to off
+  (`on` still emits them, pointed at `#page-` links), and `--localize` removes the summary
+  handlers, the `openCard` function, `AREA_FILES` / `AREA_LINKS` and the band's "Click a card…"
+  sentence (45 headers on Providence Day, 25 on the K-8 page). The two school pages were
+  localized again from the original pages and re-published.
+- **Step 8's request check became a file scan.** `read_network_requests` sees nothing inside
+  the page frame, and opening the frame URL directly redirects to claude.ai. So the check
+  that nothing loads from `charlotteschoolinsights.com`, `fonts.googleapis.com` or
+  `resources.finalsite.net` became a scan of the published files: no `src`, `poster`,
+  `url()` or stylesheet link points off the project. The visual checks were done in the
+  browser on all ten pages, as planned.
+- **`ONE_FILE_PROVEN` = 88,586** is the first *Providence Day School* write (with `AREA_LINKS`
+  card links), published and verified ✓ before the card links came out. The page in the
+  project now is smaller (84,789 bytes). The figure is the largest file proven to write and
+  verify, which is what the constant means.
+- **Foreign-image boxes are `<span>`s**, not `<div>`s like the iframe boxes, so the markup
+  stays valid inside the `<a>`/`<span>` that holds a news thumbnail. They carry
+  `overflow:hidden;text-align:center`. In a 90 px news-row thumbnail the label is clipped;
+  the box still reads as a placeholder.
+- **The proof captures** (Home, Shared Components, the K-8 page) ran headless into a scratch
+  folder and were not written to the project.
+- **`list_files` versus `read_file`:** the sha256 passed to `design:verify --sha` came from
+  `read_file`'s summary, which reports the same stored hash as `list_files`.
+
+### Adversarial review 2026-12-04
+
+**Pass 1** (commit reviewed `411c9836`, no page dumps since the diff touches no `src/`):
+6 found, 6 confirmed, 0 rejected, 6 fixed, 0 declined.
+
+- #1 (R1) should-fix: the plan had no Implementation notes for the card-link removal, the
+  file-scan stand-in and the cap's origin. Fixed (this section; open question marked resolved).
+- #2 (R2) minor: `--localize` boxed images without updating the band's embed count
+  (Providence Day said 2 with 12 boxes, Shared Components 1 with 11). Fixed: `localize()` adds
+  the boxed count to the band; the two pages were re-published (84,789 / 29,041 bytes) and
+  verified ✓, and the other eight came out byte-identical.
+- #3 (R3) minor: with card links off, a fresh closed-card capture dropped the whole "Cards are
+  shown closed…" sentence. Fixed: `CLOSED_NOTE` prints it for a closed-card page unless
+  `--card-links off` is given explicitly (as before), adding the click sentence only when card
+  links are on.
+- #4 (R4) minor: `design-sync.md` comments still said a page with no cards stops without
+  `--card-links off`. Fixed: reworded as history.
+- #5 (R5) minor: `research-area-ideas/SKILL.md` and `SKILLS.md` still named "the Claude Design
+  project" / "the Claude Design step". Fixed, with the skill's `updated` date; the Skills Guide's
+  matching line was fixed and republished too.
+- #6 (R6) minor: a header-comment line in `design_capture.mjs` lacked its ` * `. Fixed.
+

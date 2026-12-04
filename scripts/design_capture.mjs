@@ -37,7 +37,7 @@
  *       ONE file, however large: Claude Design's editor cannot edit markup
  *       pulled in from another file, so a split page is read-only below the
  *       split. Over ONE_FILE_PROVEN bytes (the largest file written to the
-       artifact and verified) it warns and exits 1.
+ *       artifact and verified) it warns and exits 1.
  *       With --format plain, over the cap, a capture splits at card / section /
  *       row-group boundaries into "<name> (k of N).dc.html". --drop removes matching elements from the
  *       capture first (the Shared Components file drops the research sections).
@@ -456,7 +456,7 @@ const unesc = (s) => s.replace(/&quot;/g, '"').replace(/&#39;/g, "'").replace(/&
 
 /** Rewrite one design file's text; returns { text, counts, assets }. */
 function localize(text, file) {
-  const counts = { localized: 0, boxed: 0, fonts: 0, cardLinks: 0 }
+  const counts = { localized: 0, boxed: 0, fonts: 0, cardLinks: 0, band: 0 }
   const assets = []
   // Split off script blocks: only markup outside them is rewritten here.
   const parts = text.split(/(<script\b[\s\S]*?<\/script>)/)
@@ -484,6 +484,13 @@ function localize(text, file) {
     parts[k] = parts[k].replace(OLD_FONT_SHEET, () => { counts.fonts++; return FONT_LINK })
   }
   text = parts.join('')
+  // The band counts boxes; add the images boxed here, as a fresh capture would.
+  if (counts.boxed) {
+    text = text.replace(/(Trimmed: \d+ repeated item\(s\))(?: · (\d+) embed\(s\) shown as boxes)?/, (all, t, n) => {
+      counts.band = 1
+      return `${t} · ${Number(n || 0) + counts.boxed} embed(s) shown as boxes`
+    })
+  }
   // Card links: the header handlers, the openCard function, its maps and the
   // band sentence that offers them all go.
   if (text.includes('openCard')) {
@@ -510,7 +517,7 @@ if (has('--localize')) {
     writeFileSync(out, text)
     const b0 = Buffer.byteLength(before), b1 = Buffer.byteLength(text)
     const flag = b1 > ONE_FILE_PROVEN ? `  ⚠ over the ${kb(ONE_FILE_PROVEN)} largest proven write` : ''
-    console.log(`${basename(f)}\n  images localized ${counts.localized} · boxed ${counts.boxed} · font tags swapped ${counts.fonts} · card links removed ${counts.cardLinks}\n  ${b0} → ${b1} bytes  sha256 ${sha(text)}${flag}`)
+    console.log(`${basename(f)}\n  images localized ${counts.localized} · boxed ${counts.boxed} · font tags swapped ${counts.fonts} · card links removed ${counts.cardLinks} · band counts updated ${counts.band}\n  ${b0} → ${b1} bytes  sha256 ${sha(text)}${flag}`)
   }
   copyAssets(allAssets)
   process.exit(0)
@@ -887,6 +894,10 @@ const AREA_FILES = {
   'financial-aid-tuition': 'Financial Aid & Tuition.dc.html',
 }
 const CARD_LINKS = FORMAT === 'dc' && !AREA && CARDS === 'closed' && val('--card-links', 'off') === 'on'
+// The band says a school page's cards are closed, as it did before card links
+// went off by default; a page captured with an explicit --card-links off (Home,
+// Shared Components) never carried the note and still does not.
+const CLOSED_NOTE = FORMAT === 'dc' && !AREA && CARDS === 'closed' && val('--card-links', '') !== 'off'
 
 /** Wrap a plain capture in the component format, keeping its markup. */
 function toComponent(src) {
@@ -976,7 +987,7 @@ function skeleton(title, body, { part = null, trimmed, embeds, extrasNote }) {
     `<span>App commit ${esc(SHA)} · captured ${DATE} from ${esc(route)}</span>`,
     `<span>Trimmed: ${trimmed} repeated item(s)${embeds ? ` · ${embeds} embed(s) shown as boxes` : ''}</span>`,
     extrasNote ? `<span>${esc(extrasNote)}</span>` : '',
-    CARD_LINKS ? `<span>Cards are shown closed, as a parent first sees the page. Click a card to open its section file, where every card is open.</span>` : '',
+    CLOSED_NOTE ? `<span>Cards are shown closed, as a parent first sees the page.${CARD_LINKS ? ' Click a card to open its section file, where every card is open.' : ''}</span>` : '',
     `<span>Static capture: ${esc(INTERACTIVE)} are interactive in the app.</span>`,
     `<button id="ds-theme" type="button">Dark</button>`,
   ].filter(Boolean).join('')

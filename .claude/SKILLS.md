@@ -1015,7 +1015,7 @@ gitignored file.
 **Suggest a ranked list of new research areas, each one backed by what at least two
 schools publish on their own websites.**
 
-`.claude/skills/research-area-ideas/SKILL.md` · added 2026-11-26 · updated 2026-11-26 (parent-demand research on Reddit, forums and press, run before the sweep; scored 0–5)
+`.claude/skills/research-area-ideas/SKILL.md` · added 2026-11-26 · updated 2026-12-04 (a chosen area is designed in the design project, now a Claude artifact, plan `designmove`; 2026-11-26: parent-demand research on Reddit, forums and press, run before the sweep; scored 0–5)
 
 The research-side twin of `episode-ideas`. With no scope it sweeps every roster school and
 returns up to 10 ideas, and fewer when fewer clear the bar.
@@ -1056,7 +1056,7 @@ returns up to 10 ideas, and fewer when fewer clear the bar.
 > one evidence URL per supporting school before an idea is ranked.
 
 > **🎨 A new area is a UX change.** The skill only suggests. Picking an idea is the user's
-> approval to pursue it; the Claude Design step and `/plan` follow, and the skill starts
+> approval to pursue it; the design step (in the design project) and `/plan` follow, and the skill starts
 > neither.
 
 > **⛔ Hard limits drop an idea whatever the support:** an area that depends on naming

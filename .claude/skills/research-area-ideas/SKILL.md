@@ -340,7 +340,7 @@ Close with five short lists:
 Then say what happens if the user picks one, and **stop**:
 
 - A new research area is a UX change. Choosing it from this list is the user's approval to
-  pursue it, and the area is then designed in the Claude Design project before it is built
+  pursue it, and the area is then designed in the design project (the Claude artifact in `CLAUDE.md`) before it is built
   (the UX-design standard in `CLAUDE.md`).
 - The next step is `/plan`, with this report's block and URLs as the brief. Areas that
   needed deep research (Global Exposure, Learning Support) each got their own skill and
