@@ -7,7 +7,7 @@
 > materially changed gets recorded here **in the same PR that changes it** — see
 > [Maintaining this index](#maintaining) at the bottom.
 
-**19 active** · 0 retired · Last updated **2026-12-03**
+**19 active** · 0 retired · Last updated **2026-12-04**
 
 ---
 
@@ -126,7 +126,7 @@ not the vetted record.
 
 **Research a change and write a durable implementation plan.**
 
-`.claude/skills/plan/SKILL.md` · added 2026-08-02 · updated 2026-11-23 (every plan gets `/implement`'s adversarial review, so a plan never lists a review step; `closing_loop:` only selects the consistency brief and the rescan; 2026-11-21: approved UX changes get a Claude Design step before the build and a re-capture after; consistency rounds carry the closing loop)
+`.claude/skills/plan/SKILL.md` · added 2026-08-02 · updated 2026-12-04 (the design project is the Claude artifact it moved to; the design step checks it with `list_files` and re-captures through `publish_files`, plan `designmove`; 2026-11-23: every plan gets `/implement`'s adversarial review, so a plan never lists a review step; `closing_loop:` only selects the consistency brief and the rescan; 2026-11-21: approved UX changes get a Claude Design step before the build and a re-capture after; consistency rounds carry the closing loop)
 Ships with `plan-template.md`.
 
 Produces one self-contained document at `.claude/plans/<name>.md` that a **fresh Claude
@@ -162,7 +162,7 @@ the plan is not done.
 
 **Execute a documented plan: build, verify, PR, close the loop.**
 
-`.claude/skills/implement/SKILL.md` · added 2026-08-02 · updated 2026-11-23 (adversarial review for every plan, developer picks the fixes; new general brief `review.md`, plan implreview; 2026-11-22: a capped second review pass on the fixes; 2026-11-21: source-freshness and Claude Design gates; closing-loop review and rescan; 2026-11-05: Phase 2 runs `check:digits`)
+`.claude/skills/implement/SKILL.md` · added 2026-08-02 · updated 2026-12-04 (the design gate checks the design project's artifact with `list_files`, asks to reconnect the Claude artifacts connector if it fails, and re-captures through `publish_files`, plan `designmove`; 2026-11-23: adversarial review for every plan, developer picks the fixes; new general brief `review.md`, plan implreview; 2026-11-22: a capped second review pass on the fixes; 2026-11-21: source-freshness and Claude Design gates; closing-loop review and rescan; 2026-11-05: Phase 2 runs `check:digits`)
 Ships with `review.md` (the general adversarial reviewer's brief for step 5b, with a second-pass mode; closing-loop plans use `consistency-self-scan`'s brief instead).
 
 The plan is the spec. This skill's job is to execute it faithfully, verify it honestly,
@@ -173,7 +173,7 @@ and leave the index telling the truth about what shipped.
 | Step | |
 |---|---|
 | 1 | Pick the plan (or list unimplemented ones and ask) |
-| 2 | **Gate** — approvals, Claude Design connected, open questions, staleness, staged research, source freshness |
+| 2 | **Gate** — approvals, design project reachable, open questions, staleness, staged research, source freshness |
 | 3 | Branch (never commit to `main`) |
 | 4 | 🇬🇧 **Build Phase 1 — English only** |
 | 5 | Verify Phase 1 · **5b** adversarial review (every plan; you pick which findings to fix), plus one second pass on the fixes (you pick again), capped at two |
@@ -191,10 +191,12 @@ and leave the index telling the truth about what shipped.
 > are recorded as declined. One second pass then checks the fixes and asks you again, and there
 > is never a third. Phase 2 (translation) is not reviewed.
 
-> **🎨 An approved UX change is designed in Claude Design first, and re-captured after.**
-> If the Claude Design MCP is not connected, `/implement` stops and asks you to reconnect it
-> (`/design-login`); it never falls back to an Artifact canvas. Hard rule in `CLAUDE.md`,
-> 2026-11-21, so the design project keeps matching the live site.
+> **🎨 An approved UX change is designed in the design project first, and re-captured after.**
+> The project is the Claude artifact <https://claude.ai/artifact/D5AVGBQ3UNbK1AgznrDZcd>
+> (moved from Claude Design on 2026-12-04; the old project is read-only). If the artifact
+> tools cannot list its files, `/implement` stops and asks you to reconnect the Claude
+> artifacts connector; it never designs in a second artifact or a scratch canvas. Hard rule
+> in `CLAUDE.md`, 2026-11-21, so the design project keeps matching the live site.
 
 > **🕰️ A value fetched more than 7 days ago is re-checked before it is typed.** If the
 > school's page has moved, the item waits for the user's call; the rest of the build goes on.
@@ -212,7 +214,7 @@ and leave the index telling the truth about what shipped.
 
 **Keep the derived layers in sync with raw research.**
 
-`.claude/skills/ingest-source-material/SKILL.md` · added 2026-07-03 · updated 2026-11-22 (no student names)
+`.claude/skills/ingest-source-material/SKILL.md` · added 2026-07-03 · updated 2026-12-04 ("design-project work" in place of "Claude Design MCP work", plan `designmove`; 2026-11-22: no student names)
 Ships with `build_docs.py`. *The oldest skill in the repo.*
 
 Regenerates the distilled notes in `.claude/docs/` and the manifest `src/data/schools.json`
@@ -251,7 +253,7 @@ metrics.ts · metricValues.ts · financialAidReports.ts · locales/*.json
 
 **Wire a school's live "Latest News" section.**
 
-`.claude/skills/add-school-news/SKILL.md` · added 2026-08-27 · updated 2026-12-03
+`.claude/skills/add-school-news/SKILL.md` · added 2026-08-27 · updated 2026-12-04 (the design reference files are in the design project's artifact, plan `designmove`)
 
 Every school's news board runs on a different CMS with different markup. **There is no
 universal parser.** This skill is the per-school procedure plus the traps that silently
@@ -553,7 +555,7 @@ episode to `podcastEpisodes.ts` is a separate PR.
 **Research a faith-based school's Faith & Spiritual Life from its own website, decide
 whether it is enough for a healthy section, and hand a GO to `/plan`.**
 
-`.claude/skills/faith-life/SKILL.md` · added 2026-11-26 · updated 2026-11-30 (the area is on Compare: a new school's plan drafts its eleven `faith-*` Compare cells from the cards, Phase 2 splices them into `metric-values`, and `check:faithrows` fails the build until they exist; plan `faithcompare`; earlier, 2026-11-29: a school that publishes no statement of faith of its own may omit What the School Believes, with the mission moved to the lead; a creed printed as a prayer is not the school's statement; plan `cchsfaithlife`; earlier, 2026-11-28: an eleventh card, Sponsoring Church, for the school's tie to its sponsoring church from its own pages; a passage left out mid-article prints the clean sentences on both sides joined by `…`; plan `cmfaithlife`; earlier, 2026-11-27: the E-for-everyone rule: never records or prints a school's statement on human sexuality; cards cite only menu-reachable pages, an email archive is a lead; plan `cdfaithlife`; earlier, 2026-11-26: Beliefs scoring counts the new `tenets` and `outcomes` blocks, plan `hgfaithlife`) · supporting files:
+`.claude/skills/faith-life/SKILL.md` · added 2026-11-26 · updated 2026-12-04 (if the design project cannot be reached through the Claude artifacts tools, stop and ask to reconnect, plan `designmove`; 2026-11-30: the area is on Compare: a new school's plan drafts its eleven `faith-*` Compare cells from the cards, Phase 2 splices them into `metric-values`, and `check:faithrows` fails the build until they exist; plan `faithcompare`; earlier, 2026-11-29: a school that publishes no statement of faith of its own may omit What the School Believes, with the mission moved to the lead; a creed printed as a prayer is not the school's statement; plan `cchsfaithlife`; earlier, 2026-11-28: an eleventh card, Sponsoring Church, for the school's tie to its sponsoring church from its own pages; a passage left out mid-article prints the clean sentences on both sides joined by `…`; plan `cmfaithlife`; earlier, 2026-11-27: the E-for-everyone rule: never records or prints a school's statement on human sexuality; cards cite only menu-reachable pages, an email archive is a lead; plan `cdfaithlife`; earlier, 2026-11-26: Beliefs scoring counts the new `tenets` and `outcomes` blocks, plan `hgfaithlife`) · supporting files:
 `research-brief.md` (the two research passes and their record format),
 `review-lessons.md` (what the first school's reviews caught)
 

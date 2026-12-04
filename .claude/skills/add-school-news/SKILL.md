@@ -21,9 +21,9 @@ Each school's news board runs on a different CMS with different markup. **There 
 universal parser.** This skill is the procedure for adding one school, plus the traps that
 silently produce a plausible-but-wrong result.
 
-Design reference: `Providence Day School.dc.html` (section `id="news"`) and
-`latest-news-handoff-instructions.md`, in the Claude Design project
-*Charlotte School Compare Website Design* (`5da24575-40bf-4787-8934-0fadfc56059f`).
+Design reference: `project/Providence Day School.dc.html` (section `id="news"`) and
+`project/latest-news-handoff-instructions.md`, in the design project, the Claude artifact
+*Charlotte School Compare Website Design* (<https://claude.ai/artifact/D5AVGBQ3UNbK1AgznrDZcd>).
 Full build spec: [`.claude/plans/latestnews.md`](../../plans/latestnews.md).
 
 ---

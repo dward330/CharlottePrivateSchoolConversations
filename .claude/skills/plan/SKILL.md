@@ -115,13 +115,16 @@ recurring ones are:
 - **UX-design gate** — a new card, section, stat tile, Compare row, metric key, or topic
   needs the user's approval *first*. If the plan needs one, surface it in the closing
   report rather than burying it as a step for `/implement` to run into.
-- **Claude Design for every approved UX change** (hard rule, 2026-11-21). A plan with an
-  approved UX change carries two explicit steps: a **design step before the build** (check
-  the Claude Design MCP with `list_projects`; if it is not connected, stop and ask the user to
-  reconnect, `/design-login`; then design the change in the project's file for that area),
-  and a **re-capture step after the build** (`design:capture` → write → `design:verify`, per
-  `.claude/docs/design-sync.md`), so the project matches what shipped. Name the design files
-  each change touches. Never plan an Artifact-canvas fallback.
+- **The design project for every approved UX change** (hard rule, 2026-11-21). The project
+  is the Claude artifact <https://claude.ai/artifact/D5AVGBQ3UNbK1AgznrDZcd> (slug
+  `61c27c59-5840-4642-8db0-3a225d662262`, moved from Claude Design 2026-12-04). A plan with an
+  approved UX change carries two explicit steps: a **design step before the build** (check the
+  project with the Claude artifacts tools' `list_files`; if that fails, stop and ask the user
+  to reconnect the Claude artifacts connector; then design the change in the project's file
+  for that area), and a **re-capture step after the build** (`design:capture` →
+  `publish_files` → `design:verify`, per `.claude/docs/design-sync.md`), so the project matches
+  what shipped. Name the design files each change touches. Never plan a second artifact or a
+  scratch canvas as a fallback.
 - **Every plan gets an adversarial review from `/implement`** (step 5b) at the end of Phase 1,
   plus a second pass on any fixes, and the user picks which findings to fix in both. Phase 2 is
   not reviewed. Do not write a review step into the plan: it would run twice.

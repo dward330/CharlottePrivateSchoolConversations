@@ -193,8 +193,8 @@ that confirms the gaps is a useful result. Never soften a no-go.
   when a body of verified material fits none of the eleven. Say what it holds, how
   many facts support it, and why no card fits. **A new card needs the user's explicit
   approval, and then a Claude Design file before anything is built** (the UX-design
-  standard in `CLAUDE.md`). If the Claude Design tools are not connected, stop and ask the
-  user to reconnect. Never build a new card undesigned.
+  standard in `CLAUDE.md`). If the design project cannot be reached (the Claude artifacts
+  tools), stop and ask the user to reconnect. Never build a new card undesigned.
 - **A sensitive belief statement.** Tell the user, in one line, that the statement is
   printed whole and which articles a parent is likely to ask about. It is printed whole
   except for any part on human sexuality, which is left out without comment (the E for

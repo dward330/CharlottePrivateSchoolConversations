@@ -24,7 +24,7 @@ design in any way.** This governs both this skill and any workflow that incorpor
 output.
 
 **Out of scope — design work.** This constraint applies when the task at hand is *ingesting
-material*. It does **not** apply to Claude Design MCP work (a `design_handoff_*/` import, a
+material*. It does **not** apply to design-project work (a `design_handoff_*/` import, a
 `.dc.html` reference) or to a direct request to add or restyle UI — that work is meant to
 change the UX and needs no advance approval. If such a task also ingests supporting research,
 the ingestion still follows the provenance rules below; only the approval gate lifts.
