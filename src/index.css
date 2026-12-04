@@ -804,8 +804,16 @@ main { flex: 1; }
    Dropping the gap to 6px removes 12px (8 chips, 7 gaps) from BOTH states, so the
    fallback fits the same single row the settled layout uses and the row count can
    no longer flip. It scales both states equally, which is why it is safe for the
-   other ten schools: they carry 9 chips at 1110px/1028px against an 830px or
-   1014px box and are unambiguously two rows either way — nowhere near a boundary.
+   other schools: they carry 9 chips at 1110px/1028px and are unambiguously two
+   rows either way — nowhere near a boundary.
+
+   Since plan nologos (2026-12-03) there is no school crest beside this row, so
+   every school's box is 1014px at the 1280px desktop width (the crested schools
+   used to get 830px). Row counts still hold across the swap, so nothing moves
+   down, but the narrower Barlow chips slide the second row sideways: measured
+   desktop CLS ~0.025-0.04 on most school pages (Trinity stays ~0.002), against
+   ~0.002 on main for the four that had a crest (Cannon, Charlotte Christian,
+   Country Day, Davidson Day). Still GOOD (< 0.1).
 
    Rejected alternatives, both measured: `min-height` for two rows reserves a
    visible ~39px blank band on this very page (it legitimately wants one row), and
