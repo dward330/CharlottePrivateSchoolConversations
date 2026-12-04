@@ -812,8 +812,8 @@ main { flex: 1; }
    used to get 830px). Row counts still hold across the swap, so nothing moves
    down, but the narrower Barlow chips slide the second row sideways: measured
    desktop CLS ~0.025-0.04 on most school pages (Trinity stays ~0.002), against
-   ~0.002 on main for the four that had a crest (Cannon, Charlotte Christian,
-   Country Day, Davidson Day). Still GOOD (< 0.1).
+   ~0.002 on main for four of the eight schools that had a crest (Cannon,
+   Charlotte Christian, Country Day, Davidson Day). Still GOOD (< 0.1).
 
    Rejected alternatives, both measured: `min-height` for two rows reserves a
    visible ~39px blank band on this very page (it legitimately wants one row), and

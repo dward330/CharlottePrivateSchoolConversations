@@ -254,9 +254,11 @@ Researched 2026-12-03 against `main` at `4b1da4ce`.
   `check:vitals --runs 3`, medians on `main` → the branch: Cannon 0.0021 → 0.0345,
   Charlotte Christian 0.0019 → 0.0352, Charlotte Country Day 0.0021 → 0.0343, Davidson Day
   0.0021 → 0.0322, Charlotte Latin 0.0283 → 0.0350, Charlotte Prep 0.0180 → 0.0248,
-  Providence Day 0.0244 → 0.0301. Schools that never had a crest moved within their
-  run-to-run range (Charlotte Catholic 0.0289 → 0.0362, where `main`'s max was 0.0361).
-  Cause, from the layout-shift sources: the chip row is now 1014px wide on every school
+  Providence Day 0.0244 → 0.0301. Trinity Episcopal had a crest too and did not move
+  (0.0018 → 0.0020). Schools that never had a crest also rose by about 0.007:
+  Charlotte Catholic 0.0289 → 0.0362, Covenant Day 0.0289 → 0.0361, Gaston Day 0.0239 →
+  0.0310, Hickory Grove 0.0324 → 0.0401. So part of the change is not explained by the
+  crest, and its cause is not settled. Cause of the crest-school jump, from the layout-shift sources: the chip row is now 1014px wide on every school
   (it was 830px beside a crest). When the Barlow webfont arrives, the narrower chips slide
   the second row sideways. The row count holds, so nothing moves down and the header height
   is unchanged. Every school page stays under 0.1. The plan's Verification asked for "no
