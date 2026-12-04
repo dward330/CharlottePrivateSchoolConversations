@@ -255,10 +255,12 @@ Researched 2026-12-03 against `main` at `4b1da4ce`.
   Charlotte Christian 0.0019 → 0.0352, Charlotte Country Day 0.0021 → 0.0343, Davidson Day
   0.0021 → 0.0322, Charlotte Latin 0.0283 → 0.0350, Charlotte Prep 0.0180 → 0.0248,
   Providence Day 0.0244 → 0.0301. Trinity Episcopal had a crest too and did not move
-  (0.0018 → 0.0020). Schools that never had a crest also rose by about 0.007:
-  Charlotte Catholic 0.0289 → 0.0362, Covenant Day 0.0289 → 0.0361, Gaston Day 0.0239 →
-  0.0310, Hickory Grove 0.0324 → 0.0401. So part of the change is not explained by the
-  crest, and its cause is not settled. Cause of the crest-school jump, from the layout-shift sources: the chip row is now 1014px wide on every school
+  (0.0018 → 0.0020). Four of the five schools that never had a crest also rose by about
+  0.007: Charlotte Catholic 0.0289 → 0.0362, Covenant Day 0.0289 → 0.0361, Gaston Day
+  0.0239 → 0.0310, Hickory Grove 0.0324 → 0.0401. The fifth, Carmel Christian, did not
+  move (0.0273 → 0.0273). So part of the change is not explained by the crest, and its
+  cause is not settled. Cause of the crest-school jump, from the layout-shift sources:
+  the chip row is now 1014px wide on every school
   (it was 830px beside a crest). When the Barlow webfont arrives, the narrower chips slide
   the second row sideways. The row count holds, so nothing moves down and the header height
   is unchanged. Every school page stays under 0.1. The plan's Verification asked for "no
@@ -280,4 +282,7 @@ Researched 2026-12-03 against `main` at `4b1da4ce`.
 - **Pass 2 (on the fixes):** 2 found, 2 confirmed, 0 rejected, 2 fixed, 0 declined.
   - R1 ("the four that had a crest"; eight had one): fixed.
   - R2 (no-crest schools did not stay in range): fixed, the note now gives the ~0.007 rise.
-- **Fixed, not re-reviewed:** the two pass-2 fixes. **Open:** none.
+- **Pass 3 (user-requested, after the merge, on the two pass-2 fixes in `c23b30e3`):** 1 found,
+  1 confirmed, 0 rejected, 1 fixed, 0 declined.
+  - R1 (the note said the no-crest schools rose, but Carmel Christian did not): fixed.
+- **Fixed, not re-reviewed:** the pass-3 fix (a docs-only rewording of the CLS note). **Open:** none.
