@@ -1,7 +1,12 @@
-# Design sync — the Claude Design project, captured from the built app
+# Design sync — the design project, captured from the built app
 
-The Claude Design project **"Charlotte School Compare Website Design"**
-(`5da24575-40bf-4787-8934-0fadfc56059f`) holds one current-state design file per page
+The design project **"Charlotte School Compare Website Design"** is a Claude artifact:
+<https://claude.ai/artifact/D5AVGBQ3UNbK1AgznrDZcd>, slug
+`61c27c59-5840-4642-8db0-3a225d662262`, type *Migrated Design*. The user moved it there from
+standalone Claude Design on 2026-12-04 (plan [`designmove`](../plans/designmove.md)); the
+old Claude Design project `5da24575-40bf-4787-8934-0fadfc56059f` is read-only and is deleted
+some time after 2026-12-14. Every project file sits under `project/` with its old name, and
+the page list is `project/compat.json`. It holds one current-state design file per page
 type, per research area and for the shared components. Each file is a **capture of the
 built app**, not a redrawing: the real DOM from `npx vite preview`, styled by the app's
 own compiled CSS. Plan: [`designsync`](../plans/designsync.md). This replaces the
@@ -17,14 +22,33 @@ npm run build && npx vite preview              # serves http://localhost:4173
 npm run design:capture -- --css --out <dir>    # app-css/app-1.css … app-N.css
 npm run design:capture -- --page /school/providence-day/ --area sports \
   --name "Sports Section Redesign" --refs "Providence Day" --sha <build commit> --out <dir>
-npm run design:capture -- --screens <url> [--cards closed] --name <n> --out <dir>
-npm run design:verify -- --url '<serve_url>' --file <local file> --path '<project path>'
+npm run design:capture -- --fonts --out <dir>   # fonts/barlow.css + six woff2 (latin)
+npm run design:capture -- --localize '<saved design file>' … --out <dir>
+npm run design:capture -- --screens <app url> [--cards closed] --name <n> --out <dir>
+npm run design:verify -- --file <local file> --remote <file read_file saved> --sha <sha256> --path '<project path>'
 ```
 
-Every file's exact command is under **Capture commands** below. Writing goes through the
-Claude Design MCP (`write_files`, inline data only), then `design:verify` fetches the
-file back and compares it byte for byte. The `serve_url` it needs carries a token: pass
-it on the command line, never into a file.
+Every file's exact command is under **Capture commands** below. Then, with the Claude
+artifacts tools on slug `61c27c59-5840-4642-8db0-3a225d662262`:
+
+1. **`list_files`** for the live `version` (and each file's `sha256`). If it fails, stop and
+   ask the user to reconnect the Claude artifacts connector.
+2. **`publish_files`** with `slug`, `base_version` = that version, `mode: "patch"` and one
+   entry per file: `as: "project/<name>"`, `path: "<absolute local path>"`. The bytes go from
+   disk and never pass through the model. Send a page with or after the files it loads
+   (fonts, images, CSS). On a conflict, `list_files` again, re-read any page you are changing
+   (the user edits pages in the editor too), redo the change, and retry once.
+3. **`read_file`** with `paths` (up to 32 paths, 4 MiB a call) saves each written file whole,
+   unwrapped. Run `design:verify` on each with `--remote <saved file>` and `--sha` from
+   `list_files` (or `read_file`'s summary, the same stored hash). Every file must print ✓.
+
+Never write `index.html`, `SKILL.md` or anything under `artifact-type/`: they belong to the
+artifact type. A **new page** must also be added to `project/compat.json` → `pages`, keeping
+its `report` key exactly as read (it is the Move report the editor shows, written at the
+move and never updated); a replaced page needs no change there. The type's own notes say not
+to verify unless asked: byte-for-byte verification is this project's standing workflow, so it
+always counts as asked. A page's own link is the artifact URL + `#page-` + its path minus
+`.dc.html`, every other character turned into `-` (`#page-School-Page--K-8-`).
 
 What a capture does (`scripts/design_capture.mjs` has the full rules):
 
@@ -58,17 +82,22 @@ What a capture does (`scripts/design_capture.mjs` has the full rules):
   - **Big writes do.** The whole Providence Day page, 80,941 bytes, wrote and verified in
     one call, against the 40 KB that was the largest proven before.
 
-  The capture warns, and exits 1, above 83,159 bytes, the largest write proven so far
-  (Providence Day with card links). The
+  The capture warns, and exits 1, above `ONE_FILE_PROVEN`: **88,586 bytes**, the largest
+  file written to the artifact (with `publish_files`, from disk) and verified byte for byte,
+  Providence Day on 2026-12-04. It was 83,159 under Claude Design, whose write API took
+  inline data through the model. The
   40 KB figure is now only the trimming threshold. `--format plain` still splits over the
   cap into standalone `<name> (k of N).dc.html` files.
-- **Card links.** A school page captured with its cards closed (Providence Day, the K-8
-  page) gets a click handler on every card header (`--card-links`, on by default there,
-  `--card-links off` to drop it). It opens that area's section file in the Claude Design
-  project, where the area's cards are shown open (user, 2026-11-20). It opens the file,
-  not the card, because a Claude Design file link carries no position inside the file.
-  The area-to-file map is `AREA_FILES` in the script. A new research area needs an entry
-  there, or the capture stops and names the missing area.
+- **Card links: off since the move.** Under Claude Design a school page captured with its
+  cards closed gave every card header a click handler that opened that area's section file
+  (user, 2026-11-20). In the artifact that cannot work (checked 2026-12-04): the page runs
+  in a frame sandboxed without top navigation, and a popup it opens inherits the sandbox
+  and shows a browser error page. The `#page-` link itself is right, and opens the page when
+  typed into the address bar. So `--card-links` is **off by default**, `--localize` removes
+  the handlers, the `openCard` function and the band sentence "Click a card to open its
+  section file…", and `--card-links on` still emits them (pointed at `#page-` links) should
+  the sandbox ever allow it. The area-to-file map is `AREA_FILES` in the script; with card
+  links on, a new research area needs an entry there.
 - **Line breaks** go only where a browser treats them as whitespace (after a CSS `}`,
   after a selector-list comma on a very long line, and inside a start tag after its name),
   so no line is too long to read and copy reliably.
@@ -76,7 +105,17 @@ What a capture does (`scripts/design_capture.mjs` has the full rules):
   `app-css/app-K.css` chunks of at most 38 KB before line breaks, written once and linked
   by every file. With the added newlines removed they reassemble byte for byte to
   `dist/assets/index-*.css`.
-- **Links and images** become absolute `https://charlotteschoolinsights.com/…` URLs.
+- **Links stay absolute** `https://charlotteschoolinsights.com/…` URLs (they are links, not
+  loads). **Images and fonts are bundled**, because the artifact blocks loads from other
+  sites: our own images (the logo, `facilities/`, `travel/`, `arts/`, hashed `/assets/`
+  files) load from `public/<site path>`, copied from `dist/` (else `public/`) into
+  `<out>/public/<site path>` to publish as `project/public/<site path>`; every page links
+  `fonts/barlow.css`, written by `--fonts` (Barlow 400/500/600/700 and Barlow Condensed
+  500/600, latin subset, SIL Open Font License; fetched at run time, never committed). An
+  image from any other host (a school's news thumbnail) becomes a dashed `.ds-embed` box
+  reading "Image from <host> — shows in the app", sized from the live DOM: we hold no
+  rights to it. In a 90 px news-row thumbnail that label is clipped; the box still reads
+  as a placeholder.
 - **Format: editable by default.** `--format dc` (the default) writes Claude Design's
   component format, the shape its own files use: the page inside `<x-dc>`, the fonts,
   stylesheets and chrome styles in its `<helmet>`, the project's `./support.js` in the
@@ -88,14 +127,15 @@ What a capture does (`scripts/design_capture.mjs` has the full rules):
 - **Chrome.** Each file opens with a small grey band: title, reference school(s), commit,
   capture date, trimmed count, what is interactive in the app, and a light/dark switch.
 
-**Verifying.** The preview server injects one `<style>`/`<script data-omelette-injected>`
-run after `<head>` into every HTML page it serves. `design:verify` removes exactly that run,
-and refuses to run if the local file contains the marker, so every byte that was written
-is still compared. CSS files come back untouched.
+**Verifying.** `read_file` returns the stored bytes with nothing injected, so
+`design:verify --remote` compares HTML, CSS, images and fonts exactly, and `--sha` checks the
+stored hash `list_files` reports against the local file. (Claude Design's preview server
+injected a `data-omelette-injected` run that the old `--url` mode stripped; that mode is gone.)
 
 **Screenshots.** `--screens` opens every `<details>` unless given `--cards closed`; a
 closed-card capture (the school pages, Shared Components) must be shot with it, or its
-empty cards render as open.
+empty cards render as open. Use it on **app URLs** only: artifact pages need a signed-in
+browser.
 
 ## Card coverage
 
@@ -398,7 +438,10 @@ name that was sent). Never touched: the decision records, the spec records,
 ## Capture commands
 
 Run from the repo root with the preview on `:4173`. `<out>` is any local folder. `--sha`
-names the commit the served build came from.
+names the commit the served build came from. Since plan `designmove` card links are off by
+default, so the `--card-links off` flags below are no longer needed; they are kept because
+they are harmless. A capture now also writes `<out>/public/…` for the images it bundles,
+and needs `<out>/fonts/` from `--fonts` beside it when published.
 
 ```
 # Home
@@ -406,7 +449,8 @@ npm run design:capture -- '--page' '/' '--name' 'Home' '--out' <out> '--refs' 'H
 
 # Compare Schools
 npm run design:capture -- '--page' '/compare/?topic=college-support&schools=cannon%2Ccarmel-christian%2Ccharlotte-catholic%2Ccharlotte-christian%2Ccharlotte-country-day%2Ccharlotte-latin%2Ccovenant-day%2Cdavidson-day%2Cgaston-day%2Chickory-grove-christian%2Cprovidence-day' '--name' 'Compare Schools' '--out' <out> '--refs' 'every high school, College Support (the default Compare topic)' '--sha' 'de39229f' '--card-links' 'off' '--interactive' 'the topic and school pickers, row tips and the leader tint'
-# --card-links off: the page has no cards. The capture folds the six nc-admit rows into
+# --card-links off: the page has no cards (needed before plan designmove made off the default).
+# The capture folds the six nc-admit rows into
 # "+11 more in the app" (unfolded the file is 87.7 KB, over the largest proven write), so
 # plan ncenrolled re-ran it with '--cap' '200000' into a second folder and spliced those six
 # <tr class="value-row"> rows, verbatim, into a labelled block before </main>, with the two
@@ -414,7 +458,7 @@ npm run design:capture -- '--page' '/compare/?topic=college-support&schools=cann
 
 # Compare Schools - Sports (plan allcommits: the four commit rows, AT LEAST tips)
 npm run design:capture -- '--page' '/compare/?topic=sports&schools=cannon%2Ccarmel-christian%2Ccharlotte-catholic%2Ccharlotte-christian%2Ccharlotte-country-day%2Ccharlotte-latin%2Ccovenant-day%2Cdavidson-day%2Cgaston-day%2Chickory-grove-christian%2Cprovidence-day' '--name' 'Compare Schools - Sports' '--out' <out> '--refs' 'every high school, Sports' '--sha' '<build commit>' '--card-links' 'off' '--interactive' 'row tips and the leader tint'
-# --card-links off: a page with no cards otherwise stops with "found no card headers".
+# --card-links off: before plan designmove a page with no cards otherwise stopped with "found no card headers".
 
 # Compare Schools - Faith & Spiritual Life (plan faithcompare: eleven Key-stats rows, the six faith schools, the dashed NOT STATED chip)
 npm run design:capture -- '--page' '/compare/?topic=faith-spiritual-life&schools=carmel-christian%2Ccharlotte-catholic%2Ccharlotte-christian%2Ccovenant-day%2Chickory-grove-christian%2Ctrinity-episcopal' '--name' 'Compare Schools - Faith & Spiritual Life' '--out' <out> '--refs' 'the six faith-based schools, Trinity Episcopal (K-8) included; Faith & Spiritual Life' '--sha' 'd55507de' '--card-links' 'off' '--interactive' 'row tips and the dashed NOT STATED chip'
@@ -431,7 +475,7 @@ npm run design:capture -- '--page' '/school/charlotte-prep/' '--name' 'School Pa
 
 # Shared Components
 npm run design:capture -- '--page' '/school/providence-day/' '--name' 'Shared Components' '--out' <out> '--refs' 'Providence Day: header, school title, topic chips, side rail, Welcome Video, Latest News (live headlines, never translated), a section head with its podcast strip and stat tiles, More Schools, footer, back to top' '--sha' 'e5a65c9a' '--cards' 'closed' '--card-links' 'off' '--drop' '.topic-section:not(#topic-admissions), #topic-admissions .note-cards' '--interactive' 'the language menu, theme toggle, Contact us, the video and podcast players'
-# --card-links off: every card is dropped, so the default stops with "found no card headers".
+# --card-links off: every card is dropped, so before plan designmove the default stopped with "found no card headers".
 
 # Admissions Section
 npm run design:capture -- '--page' '/school/providence-day/' '--name' 'Admissions Section' '--out' <out> '--refs' 'Providence Day' '--sha' 'ff5ab214' '--area' 'admissions'
@@ -619,7 +663,9 @@ written and verified before the build, then the three files were re-captured fro
 - *Sports* (78,625 bytes): the heading reads "Ranked recruits", at every school.
 - *Arts* (37,334 bytes): Gaston Day's theatre card shows its Blumey ledger.
 
-The MCP behind this loop says it stops working no later than **2026-12-14**.
+The Claude Design MCP behind this loop stopped mattering on 2026-12-04, when the project
+moved to a Claude artifact (see *Moved to Claude* below); standalone Claude Design closes
+on **2026-12-14**, and the old project is read-only until then.
 
 **Not represented, by design:** filters, tabs, hover tips, the photo viewer and the
 podcast and video players are static (players are labelled boxes); Latest News shows
@@ -713,8 +759,8 @@ Retreats card now live only in the archive copy.
 were behind the app. It was re-captured from branch commit `a99df2f7` (18,732 bytes,
 verified byte for byte): 14 research areas, 574 source documents, and 12 areas each for
 Charlotte Christian and Hickory Grove. `app-css/` was unchanged and not re-written. The
-Home capture needs `--card-links off`, since the page has no cards; the command below
-now carries it.
+Home capture needed `--card-links off`, since the page has no cards; the command below
+carries it (off is the default since plan `designmove`).
 
 **Drift closed again 2026-11-27 (plan `cdfaithlife` Phase 2):** Covenant Day gained Faith &
 Spiritual Life, so *Home* was re-captured from branch commit `b0bd3adb` once the section's
@@ -757,3 +803,52 @@ history and were left alone. After the build, all three files were re-captured f
 commit `e5a65c9a` (87,418 / 42,566 / 29,233 bytes). The four `app-css/` chunks were re-written
 too, since the crest rules left the stylesheet and every chunk boundary moved (39,351 / 39,302 /
 39,364 / 38,743 bytes). All seven were verified byte for byte.
+
+## Moved to Claude (2026-12-04, plan `designmove`)
+
+The user moved the project into a Claude artifact on 2026-12-04
+(<https://claude.ai/artifact/D5AVGBQ3UNbK1AgznrDZcd>). The move report in
+`project/compat.json` listed **64 pages: 49 ok and 15 partial**, every partial one for
+content from other websites the artifact does not load. Ten of the fifteen were current
+captured pages, and this plan made them self-contained **in place** with `--localize`
+rather than re-capturing them, because a fresh capture would have dropped the hand splices
+recorded under *Capture commands* (the Compare nc-admit block, the Sports JUCO/NAIA/Other
+rows, relabelled extras, the Clubs footer) and pulled in unrelated app drift:
+
+| Page | Images bundled | Images boxed | Font tags swapped | Card links removed | Bytes |
+|---|--:|--:|--:|--:|--:|
+| Home | 1 | 0 | 3 | 0 | 19,318 → 19,058 |
+| Admissions Checklist | 1 | 0 | 3 | 0 | 10,911 → 10,651 |
+| Compare Schools | 1 | 0 | 3 | 0 | 73,107 → 72,847 |
+| Compare Schools - Sports | 1 | 0 | 3 | 0 | 72,010 → 71,750 |
+| Compare Schools - Faith & Spiritual Life | 1 | 0 | 3 | 0 | 32,569 → 32,309 |
+| Providence Day School | 1 | 10 | 3 | 45 | 87,418 → 84,789 |
+| School Page (K-8) | 1 | 0 | 3 | 25 | 42,566 → 40,369 |
+| Shared Components | 1 | 10 | 3 | 0 | 29,233 → 29,041 |
+| Sports Section Redesign | 3 | 0 | 3 | 0 | 79,839 → 79,521 |
+| International Travel Section Redesign | 2 | 0 | 3 | 0 | 47,659 → 47,370 |
+
+Also written: `project/fonts/barlow.css` and its six woff2 files (14,680–15,832 bytes each),
+and `project/public/travel/charlotte-country-day-{southampton,quebec}-exchange.jpg`. The logo
+and the three facility photos were already in the project with the same sha256. A second run
+of `--localize` on its own output changed nothing.
+
+**Verified:** all 19 files of the first write matched byte for byte and by listed sha256;
+Providence Day School at 88,586 bytes (with card links rewritten to `#page-` links) became the
+largest proven write. The browser check then showed the card-header click could not open a
+page (see *Card links*), so the two school pages were localized again with the links removed
+and re-written (84,788 / 40,369 bytes), and both verified ✓. After the adversarial review,
+`--localize` also adds the boxed images to the band's "embed(s) shown as boxes" count, so
+*Providence Day School* (12 boxes, 84,789 bytes) and *Shared Components* (11 boxes, 29,041
+bytes) were written once more and verified ✓; the other eight were unchanged. In the browser all ten pages
+showed the logo, Barlow Condensed headings, the three Sports facility photos and the two
+Country Day travel photos, with Providence Day's news thumbnails as dashed labelled boxes. The
+artifact's page frame could not be read by the browser's request log, so a scan of the
+published files stood in: no `src`, `poster`, `url()` or stylesheet link points off the
+project.
+
+**Left alone:** the five other partial pages (a YouTube embed in three archive and handoff
+Providence Day copies, the Vimeo player in *High School Placement Class Video*, the logo in the
+handoff copies), every other page, `project/compat.json` (its Move report still lists 15
+partial pages; it is never updated) and the artifact's sharing, now `owner` only where the old
+project was org-wide. Only the user can re-share it, from the artifact page.

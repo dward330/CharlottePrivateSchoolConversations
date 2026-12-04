@@ -1,7 +1,10 @@
 #!/usr/bin/env node
 /**
- * Capture the BUILT app as static design files for the Claude Design project
- * (plan `designsync`). A design file made this way is a snapshot of the real
+ * Capture the BUILT app as static design files for the design project
+ * (plan `designsync`). The project lives in a Claude artifact since 2026-12-04
+ * (plan `designmove`): https://claude.ai/artifact/D5AVGBQ3UNbK1AgznrDZcd, its
+ * files under project/. Write a file there with publish_files (from disk,
+ * mode "patch", as "project/<name>") and check it with design:verify. A design file made this way is a snapshot of the real
  * DOM, styled by the app's own compiled CSS, so it cannot drift from the page
  * the way a hand-redrawn mock did.
  *
@@ -33,16 +36,37 @@
  *       "<name>.dc.html" and prints size + sha256. A --format dc page is always
  *       ONE file, however large: Claude Design's editor cannot edit markup
  *       pulled in from another file, so a split page is read-only below the
- *       split. Over 83,159 bytes (the largest write proven) it warns and exits 1.
+ *       split. Over ONE_FILE_PROVEN bytes (the largest file written to the
+ *       artifact and verified) it warns and exits 1.
  *       With --format plain, over the cap, a capture splits at card / section /
  *       row-group boundaries into "<name> (k of N).dc.html". --drop removes matching elements from the
  *       capture first (the Shared Components file drops the research sections).
+ *
+ *   --fonts --out <dir>
+ *       Download Barlow 400/500/600/700 and Barlow Condensed 500/600 (latin
+ *       subset, woff2, SIL Open Font License) into <dir>/fonts/, with
+ *       <dir>/fonts/barlow.css pointing at them by relative URL. Every captured
+ *       page links fonts/barlow.css, so publish these beside the pages as
+ *       project/fonts/*. Fetched at run time; never committed. Exits 1 unless all
+ *       six faces were written.
+ *
+ *   --localize <file> [--localize <file> …] --out <dir>
+ *       Make a design file already in the project self-contained, keeping every
+ *       hand splice: our image URLs (src=, poster=) become bundled public/<path>
+ *       files copied into <dir>/public/; a foreign <img> becomes a labelled box;
+ *       the Google Fonts tags become the fonts/barlow.css link; card links
+ *       (see --card-links) are removed with the band sentence offering them;
+ *       the band's "embed(s) shown as boxes" count gains the images boxed.
+ *       Nothing else changes.
+ *       Writes <dir>/<basename>, prints per-file counts, bytes and sha256.
+ *       Idempotent: a second run on its own output reports zeros.
  *
  *   --screens <url> --name <n> --out <dir> [--area <slug>] [--cards closed|open]
  *       Screenshots at 1280 light, 1280 dark and 390 light (--variants
  *       1280-light,… picks some), tiled into
  *       ≤ 2000px-tall PNGs (<n>-<variant>-NN.png). With --area on an app URL
- *       only that section is shot; a design-file URL is shot whole.
+ *       only that section is shot. Use it on app URLs: artifact pages need a
+ *       signed-in browser.
  *
  * TRIMMING (repeated runs are trimmed only when the untrimmed file would be
  * over the cap), in order: strip <script>/<noscript>/<template>, comments, React
@@ -56,7 +80,14 @@
  * the children of navigation lists, stat strips and card grids. Closed native
  * popovers (hover tips) are dropped: they are display:none in every state.
  *
- * Images and links become absolute live-site URLs (https://charlotteschoolinsights.com).
+ * Images and links. Links (href) become absolute live-site URLs
+ * (https://charlotteschoolinsights.com). Our own images (logo, photos, hashed
+ * /assets/ files) are bundled: src becomes public/<site path> and the file is
+ * copied from dist/ (or public/) to <out>/public/<site path>, to publish as
+ * project/public/<site path>. An image from any other host (a school's news
+ * thumbnail) becomes a dashed box reading "Image from <host> — shows in the
+ * app": we hold no rights to it, and the artifact blocks outside loads.
+ * Fonts load from fonts/barlow.css (see --fonts).
  * English only. Real Chrome, headed by default (--headless to override).
  * domcontentloaded plus selector waits, never networkidle — school pages
  * never go idle.
@@ -66,8 +97,8 @@
  */
 import { chromium } from 'playwright'
 import { createHash } from 'node:crypto'
-import { mkdirSync, readFileSync, readdirSync, writeFileSync } from 'node:fs'
-import { dirname, join } from 'node:path'
+import { copyFileSync, existsSync, mkdirSync, readFileSync, readdirSync, writeFileSync } from 'node:fs'
+import { basename, dirname, join } from 'node:path'
 import { execSync } from 'node:child_process'
 import { fileURLToPath } from 'node:url'
 
@@ -82,12 +113,56 @@ const OUT = val('--out', null)
 const HEADLESS = has('--headless')
 const CSS_CHUNK_MAX = 38 * 1024
 const FILE_CAP = Number(val('--cap', String(40 * 1024)))
-// The largest single file proven to write to Claude Design (Providence Day
-// with card links, 83,159 bytes, 2026-11-20). A component file is never split: the editor cannot edit markup
+// The largest single file proven to write to the design project and verify
+// byte for byte: Providence Day School, 88,586 bytes, written with
+// publish_files from disk and checked by design:verify on 2026-12-04 (plan
+// `designmove`). A component file is never split: the editor cannot edit markup
 // pulled in from another file (<dc-import>), so a page split across files is
 // read-only below the split. Past this size the capture still writes, and warns.
-const ONE_FILE_PROVEN = 83159
-const FONTS = 'https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600&family=Barlow:wght@400;500;600;700&display=swap'
+const ONE_FILE_PROVEN = 88586
+// The design project: a Claude artifact since 2026-12-04 (plan `designmove`).
+const DESIGN_ARTIFACT = 'https://claude.ai/artifact/D5AVGBQ3UNbK1AgznrDZcd'
+/** A page's link inside the artifact: #page- + its path minus .dc.html, every other character → '-'. */
+const pageLink = (file) => DESIGN_ARTIFACT + '#page-' + file.replace(/\.dc\.html$/, '').replace(/[^A-Za-z0-9]/g, '-')
+// The bundled font stylesheet every page links (written by --fonts).
+const FONT_LINK = '<link\nrel="stylesheet" href="fonts/barlow.css">'
+const OUR_HOSTS = ['charlotteschoolinsights.com', 'www.charlotteschoolinsights.com', new URL(BASE).host]
+
+/*
+ * Shared by a fresh capture (run inside the page, passed in as source) and by
+ * --localize (run in Node), so both classify a URL and draw a foreign-image box
+ * the same way. Keep them self-contained: no outside names.
+ */
+function classifyAsset(u, ourHosts) {
+  let url
+  try { url = new URL(u) } catch { return { kind: 'other' } }
+  if (!/^https?:$/.test(url.protocol)) return { kind: 'other' }
+  if (ourHosts.includes(url.host)) return { kind: 'ours', path: decodeURIComponent(url.pathname).replace(/^\/+/, '') }
+  return { kind: 'foreign', host: url.hostname }
+}
+function imageBoxHtml(cls, host, w, h) {
+  const e = (s) => String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;')
+  const size = w > 0 && h > 0 ? `width:100%;max-width:${w}px;aspect-ratio:${w} / ${h}` : 'width:100%;aspect-ratio:16 / 9'
+  const klass = ['ds-embed', ...String(cls || '').split(/\s+/).filter(Boolean)].join(' ')
+  // A span, so the box is valid wherever an <img> was (inside a link or a span).
+  return `<span class="${e(klass)}" style="${size};overflow:hidden;text-align:center">Image from ${e(host)} — shows in the app</span>`
+}
+
+/** Copy each bundled asset from dist/ (else public/) to <out>/public/; die naming any found in neither. */
+function copyAssets(paths) {
+  const missing = []
+  for (const p of [...new Set(paths)].sort()) {
+    if (p.includes('..')) die(`asset path ${p} is not a site path`, 1)
+    const from = [join(ROOT, 'dist', p), join(ROOT, 'public', p)].find((f) => existsSync(f))
+    if (!from) { missing.push(p); continue }
+    const to = join(OUT, 'public', p)
+    mkdirSync(dirname(to), { recursive: true })
+    copyFileSync(from, to)
+    const b = readFileSync(to)
+    console.log(`  asset public/${p}  ${b.length} bytes  sha256 ${sha(b)}`)
+  }
+  if (missing.length) die(`asset(s) in neither dist/ nor public/: ${missing.join(', ')} — run npm run build`, 1)
+}
 
 const sha = (s) => createHash('sha256').update(s).digest('hex')
 const kb = (n) => `${(n / 1024).toFixed(1)} KB`
@@ -316,6 +391,139 @@ if (has('--screens')) {
   process.exit(0)
 }
 
+/* ---------------------------------------------------------------- --fonts */
+
+if (has('--fonts')) {
+  // The only place the Google URL survives: pages link the bundled copy.
+  const GOOGLE_CSS = 'https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600&family=Barlow:wght@400;500;600;700&display=swap'
+  // A current desktop Chrome, so Google serves woff2 (an unknown agent gets ttf).
+  const UA = 'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36'
+  const WANT = ['barlow-400', 'barlow-500', 'barlow-600', 'barlow-700', 'barlow-condensed-500', 'barlow-condensed-600']
+  let css
+  try {
+    const r = await fetch(GOOGLE_CSS, { headers: { 'User-Agent': UA } })
+    if (!r.ok) die(`Google Fonts answered ${r.status}`, 1)
+    css = await r.text()
+  } catch (e) { die(`cannot reach Google Fonts: ${e.message}`) }
+  const dir = join(OUT, 'fonts')
+  mkdirSync(dir, { recursive: true })
+  const faces = []
+  for (const m of css.matchAll(/\/\*\s*([\w-]+)\s*\*\/\s*(@font-face\s*\{[^}]*\})/g)) {
+    if (m[1] !== 'latin') continue
+    const block = m[2]
+    const family = (block.match(/font-family:\s*'([^']+)'/) || [])[1]
+    const weight = (block.match(/font-weight:\s*(\d+)/) || [])[1]
+    const src = (block.match(/url\((https:\/\/fonts\.gstatic\.com\/[^)]+\.woff2)\)/) || [])[1]
+    if (!family || !weight || !src) die(`a latin @font-face is missing its family, weight or woff2 URL:\n${block}`, 1)
+    const name = `${family.toLowerCase().replace(/\s+/g, '-')}-${weight}`
+    const r = await fetch(src, { headers: { 'User-Agent': UA } })
+    if (!r.ok) die(`${src} answered ${r.status}`, 1)
+    const bytes = Buffer.from(await r.arrayBuffer())
+    writeFileSync(join(dir, `${name}.woff2`), bytes)
+    console.log(`  fonts/${name}.woff2  ${bytes.length} bytes  sha256 ${sha(bytes)}`)
+    let face = block.replace(src, `${name}.woff2`)
+    if (!/font-display:/.test(face)) face = face.replace(/\}$/, '  font-display: swap;\n}')
+    faces.push({ name, face })
+  }
+  const got = faces.map((f) => f.name)
+  const missing = WANT.filter((w) => !got.includes(w))
+  if (missing.length) die(`Google served no latin woff2 for: ${missing.join(', ')}`, 1)
+  const out = `/* Barlow and Barlow Condensed, latin subset, from Google Fonts. SIL Open Font
+   License 1.1 (https://openfontlicense.org). Written by design:capture --fonts. */
+${faces.map((f) => f.face).join('\n')}
+`
+  writeFileSync(join(dir, 'barlow.css'), out)
+  console.log(`  fonts/barlow.css  ${Buffer.byteLength(out)} bytes  sha256 ${sha(out)}`)
+  process.exit(0)
+}
+
+/* ------------------------------------------------------------- --localize */
+
+// The tags a capture made before plan `designmove`, matched exactly.
+const OLD_FONT_TAGS = [
+  /<link\s+rel="preconnect"\s+href="https:\/\/fonts\.googleapis\.com">\n?/g,
+  /<link\s+rel="preconnect"\s+href="https:\/\/fonts\.gstatic\.com"\s+crossorigin>\n?/g,
+]
+const OLD_FONT_SHEET = /<link\s+rel="stylesheet"\s+href="https:\/\/fonts\.googleapis\.com\/css2\?[^"]*">/g
+// Card links (a card header opening its area's page) cannot work in the
+// artifact: the page frame is sandboxed without top navigation, and a popup it
+// opens inherits the sandbox and shows an error page (checked 2026-12-04, plan
+// `designmove`). --localize removes them, whichever URL form they carry.
+const CARD_SUMMARY = '<summary onClick="{{ openCard }}">'
+const CARD_HANDLER = /\n {6}openCard: \(e\) => \{[\s\S]*?\n {6}\},/
+const CARD_MAPS = /\nconst AREA_(?:FILES|LINKS) = \{.*\}(?=\n)/g
+const CARD_BAND = ' Click a card to open its section file, where every card is open.'
+const unesc = (s) => s.replace(/&quot;/g, '"').replace(/&#39;/g, "'").replace(/&lt;/g, '<').replace(/&gt;/g, '>').replace(/&amp;/g, '&')
+
+/** Rewrite one design file's text; returns { text, counts, assets }. */
+function localize(text, file) {
+  const counts = { localized: 0, boxed: 0, fonts: 0, cardLinks: 0, band: 0 }
+  const assets = []
+  // Split off script blocks: only markup outside them is rewritten here.
+  const parts = text.split(/(<script\b[\s\S]*?<\/script>)/)
+  for (let k = 0; k < parts.length; k += 2) {
+    parts[k] = parts[k].replace(/<(img|source|video)\b[^>]*>/g, (tag, name) => {
+      const src = (tag.match(/\s(?:src|poster)="([^"]*)"/) || [])[1]
+      let out = tag.replace(/(\s(?:src|poster)=")([^"]*)(")/g, (all, a, v, z) => {
+        const c = classifyAsset(unesc(v), OUR_HOSTS)
+        if (c.kind !== 'ours') return all
+        assets.push(c.path)
+        counts.localized++
+        return `${a}public/${c.path.replace(/&/g, '&amp;').replace(/"/g, '&quot;')}${z}`
+      })
+      if (name === 'img' && src) {
+        const c = classifyAsset(unesc(src), OUR_HOSTS)
+        if (c.kind === 'foreign') {
+          const attr = (n) => { const m = tag.match(new RegExp(`\\s${n}="([^"]*)"`)); return m ? unesc(m[1]) : '' }
+          counts.boxed++
+          out = imageBoxHtml(attr('class'), c.host, Number(attr('width')) || 0, Number(attr('height')) || 0)
+        }
+      }
+      return out
+    })
+    for (const re of OLD_FONT_TAGS) parts[k] = parts[k].replace(re, () => { counts.fonts++; return '' })
+    parts[k] = parts[k].replace(OLD_FONT_SHEET, () => { counts.fonts++; return FONT_LINK })
+  }
+  text = parts.join('')
+  // The band counts boxes; add the images boxed here, as a fresh capture would.
+  if (counts.boxed) {
+    text = text.replace(/(Trimmed: \d+ repeated item\(s\))(?: · (\d+) embed\(s\) shown as boxes)?/, (all, t, n) => {
+      counts.band = 1
+      return `${t} · ${Number(n || 0) + counts.boxed} embed(s) shown as boxes`
+    })
+  }
+  // Card links: the header handlers, the openCard function, its maps and the
+  // band sentence that offers them all go.
+  if (text.includes('openCard')) {
+    const n = text.split(CARD_SUMMARY).length - 1
+    text = text.split(CARD_SUMMARY).join('<summary>')
+    if (!CARD_HANDLER.test(text)) die(`${file}: has openCard but not the handler this script wrote`, 1)
+    text = text.replace(CARD_HANDLER, '').replace(CARD_MAPS, '').split(CARD_BAND).join('')
+    if (text.includes('openCard') || text.includes('AREA_FILES') || text.includes('AREA_LINKS')) die(`${file}: card-link code left after removal`, 1)
+    counts.cardLinks = n
+  }
+  return { text, counts, assets }
+}
+
+if (has('--localize')) {
+  const files = args.flatMap((a, i) => (a === '--localize' ? [args[i + 1]] : [])).filter(Boolean)
+  if (!files.length) die('--localize <file> [--localize <file> …] --out <dir>')
+  const allAssets = []
+  for (const f of files) {
+    let before
+    try { before = readFileSync(f, 'utf8') } catch (e) { die(`cannot read ${f}: ${e.message}`) }
+    const { text, counts, assets } = localize(before, basename(f))
+    allAssets.push(...assets)
+    const out = join(OUT, basename(f))
+    writeFileSync(out, text)
+    const b0 = Buffer.byteLength(before), b1 = Buffer.byteLength(text)
+    const flag = b1 > ONE_FILE_PROVEN ? `  ⚠ over the ${kb(ONE_FILE_PROVEN)} largest proven write` : ''
+    console.log(`${basename(f)}\n  images localized ${counts.localized} · boxed ${counts.boxed} · font tags swapped ${counts.fonts} · card links removed ${counts.cardLinks} · band counts updated ${counts.band}\n  ${b0} → ${b1} bytes  sha256 ${sha(text)}${flag}`)
+  }
+  copyAssets(allAssets)
+  process.exit(0)
+}
+
 /* ---------------------------------------------------------------- --page */
 
 const route = val('--page', null)
@@ -340,10 +548,14 @@ const DATE = (() => { const d = new Date(); return `${d.getFullYear()}-${String(
 /**
  * Runs in the page. Clones the scope with its ancestor chain (so descendant
  * selectors in the app CSS still match), applies the trimming rules, and
- * returns { html, cards: [html…] | null, trimmed, embeds, brand }.
+ * returns { html, units, pre, post, trimmed, embeds, brand, assets }.
+ * `classifySrc` / `boxSrc` are the source of classifyAsset / imageBoxHtml,
+ * passed in because a page function cannot reach module scope.
  * `cards` is set for an area capture so the caller can split at card edges.
  */
-function pageCapture({ areaSel, cards, live, cardSel, drop, keepAttrs, trimRuns }) {
+function pageCapture({ areaSel, cards, live, cardSel, drop, keepAttrs, trimRuns, ourHosts, classifySrc, boxSrc }) {
+  const classifyAsset = new Function(`return (${classifySrc})`)()
+  const imageBoxHtml = new Function(`return (${boxSrc})`)()
   const KEEP_DATA = new Set(['data-card', 'data-theme', ...keepAttrs])
   const NO_TRIM_TAGS = new Set(['TD', 'TH', 'OPTION', 'COL', 'DETAILS', 'SECTION', 'SUMMARY'])
   const INLINE = new Set(['SPAN', 'A', 'BUTTON', 'ABBR', 'EM', 'STRONG', 'CODE', 'IMG', 'B', 'I', 'SMALL', 'LABEL'])
@@ -358,6 +570,13 @@ function pageCapture({ areaSel, cards, live, cardSel, drop, keepAttrs, trimRuns 
     const r = f.getBoundingClientRect()
     f.setAttribute('data-ds-frame', String(i))
     frames.set(String(i), { w: Math.round(r.width), h: Math.round(r.height), src: f.getAttribute('src') || '' })
+  })
+  // And images, the same way: a foreign one becomes a box of its rendered size.
+  const imgs = new Map()
+  document.querySelectorAll('img').forEach((m, i) => {
+    const r = m.getBoundingClientRect()
+    m.setAttribute('data-ds-img', String(i))
+    imgs.set(String(i), { w: Math.round(r.width), h: Math.round(r.height) })
   })
 
   let scope
@@ -391,6 +610,7 @@ function pageCapture({ areaSel, cards, live, cardSel, drop, keepAttrs, trimRuns 
     rootClone = root.cloneNode(true)
   }
   document.querySelectorAll('[data-ds-frame]').forEach((f) => f.removeAttribute('data-ds-frame'))
+  document.querySelectorAll('[data-ds-img]').forEach((m) => m.removeAttribute('data-ds-img'))
 
   const brandEl = scope ? scope.closest('.school-page') : document.querySelector('.school-page')
   const brand = brandEl ? brandEl.getAttribute('style') || '' : ''
@@ -436,6 +656,29 @@ function pageCapture({ areaSel, cards, live, cardSel, drop, keepAttrs, trimRuns 
     embeds++
   })
 
+  // Images: ours load from the bundled copy (public/<site path>), a foreign one
+  // becomes a labelled box. The artifact blocks every outside load.
+  const assets = []
+  const localized = new WeakSet()
+  rootClone.querySelectorAll('img, source, video').forEach((el) => {
+    for (const n of ['src', 'poster']) {
+      const v = el.getAttribute(n)
+      if (!v || /^data:/i.test(v)) continue
+      let abs
+      try { abs = new URL(v, live + '/').href } catch { continue }
+      const c = classifyAsset(abs, ourHosts)
+      if (c.kind === 'ours') { el.setAttribute(n, `public/${c.path}`); assets.push(c.path); localized.add(el) }
+      else if (c.kind === 'foreign' && el.tagName === 'IMG' && n === 'src') {
+        const m = imgs.get(el.getAttribute('data-ds-img')) || { w: 0, h: 0 }
+        const t = document.createElement('template')
+        t.innerHTML = imageBoxHtml(el.getAttribute('class'), c.host, m.w, m.h)
+        el.replaceWith(t.content.firstChild)
+        embeds++
+        break
+      }
+    }
+  })
+
   // Attributes.
   const all = [rootClone, ...rootClone.querySelectorAll('*')]
   for (const el of all) {
@@ -444,6 +687,7 @@ function pageCapture({ areaSel, cards, live, cardSel, drop, keepAttrs, trimRuns 
       if ((n.startsWith('aria-') || n.startsWith('data-')) && !KEEP_DATA.has(n)) el.removeAttribute(n)
       else if (n === 'id' && /^(:|«|radix-|headlessui-)/.test(a.value)) el.removeAttribute(n)
       else if (n === 'srcset' || n === 'sizes' || n === 'tabindex' || n === 'role' || n === 'focusable' || n === 'loading') el.removeAttribute(n)
+      else if ((n === 'src' || n === 'poster') && localized.has(el)) continue
       else if (n === 'src' || n === 'href' || n === 'poster') el.setAttribute(n, absol(a.value))
     }
   }
@@ -546,7 +790,7 @@ function pageCapture({ areaSel, cards, live, cardSel, drop, keepAttrs, trimRuns 
       if (groups.length > 1) units = groups.map((c, k) => tok(c, `U${k}`))
     }
   }
-  return { html: rootClone.outerHTML, units, pre, post, trimmed, embeds, brand }
+  return { html: rootClone.outerHTML, units, pre, post, trimmed, embeds, brand, assets }
 }
 
 // aria-* / data-* attributes the app's CSS selects on (scroll fades, chip
@@ -562,7 +806,8 @@ const routeUrl = `${BASE}${route.startsWith('/') ? '' : '/'}${route}`
 await load(page, routeUrl)
 const scopeSel = AREA ? `#topic-${AREA}` : 'body'
 await setCards(page, scopeSel, CARDS)
-const capArgs = { areaSel: AREA ? `#topic-${AREA}` : null, cards: CARDS, live: LIVE, cardSel: null, drop: DROP, keepAttrs: KEEP_ATTRS }
+const SHARED = { ourHosts: OUR_HOSTS, classifySrc: classifyAsset.toString(), boxSrc: imageBoxHtml.toString() }
+const capArgs = { areaSel: AREA ? `#topic-${AREA}` : null, cards: CARDS, live: LIVE, cardSel: null, drop: DROP, keepAttrs: KEEP_ATTRS, ...SHARED }
 const mainFull = await page.evaluate(pageCapture, { ...capArgs, trimRuns: false })
 const mainTrim = await page.evaluate(pageCapture, { ...capArgs, trimRuns: true })
 if (mainFull.error) die(`${routeUrl}: ${mainFull.error}`, 1)
@@ -575,7 +820,7 @@ for (const ex of EXTRAS) {
   await page.evaluate((id) => { const d = document.getElementById(id); if (d) d.open = true; d?.querySelectorAll('details').forEach((x) => { x.open = true }) }, ex.id)
   await page.waitForTimeout(500)
   const school = await page.evaluate(() => document.querySelector('#school-title')?.textContent?.trim() || '')
-  const exArgs = { areaSel: null, cards: 'open', live: LIVE, cardSel: ex.id, drop: '', keepAttrs: KEEP_ATTRS }
+  const exArgs = { areaSel: null, cards: 'open', live: LIVE, cardSel: ex.id, drop: '', keepAttrs: KEEP_ATTRS, ...SHARED }
   const r = await page.evaluate(pageCapture, { ...exArgs, trimRuns: false })
   if (r.error) die(`/school/${ex.slug}/: ${r.error}`, 1)
   extras.push({ ...ex, school, ...r })
@@ -625,12 +870,14 @@ const cssLinks = (() => {
 const FORMAT = val('--format', 'dc')
 if (!['dc', 'plain'].includes(FORMAT)) die(`--format must be dc or plain, not ${FORMAT}`)
 
-// The Claude Design project these files live in, and the file that shows each
-// research area's cards open. A school page is captured with its cards closed,
-// as a parent first sees it; in the component format a click on a card header
-// opens that area's file instead (--card-links, on by default for a closed-card
-// school page). Names are as Claude Design stores them.
-const DESIGN_PROJECT = '5da24575-40bf-4787-8934-0fadfc56059f'
+// The file that shows each research area's cards open. A school page is
+// captured with its cards closed, as a parent first sees it. In Claude Design
+// a click on a card header opened that area's file (--card-links on). In the
+// artifact it cannot: the page frame is sandboxed without top navigation and a
+// popup inherits the sandbox (checked 2026-12-04, plan `designmove`), so card
+// links are OFF by default and --localize removes them. `--card-links on`
+// still emits them, pointed at the artifact's #page- links. Names are the files
+// under project/.
 const AREA_FILES = {
   'admissions': 'Admissions Section.dc.html',
   'course-offerings': 'Course Offerings Section.dc.html',
@@ -647,7 +894,12 @@ const AREA_FILES = {
   'summer-programs': 'Summer Programs Section.dc.html',
   'financial-aid-tuition': 'Financial Aid & Tuition.dc.html',
 }
-const CARD_LINKS = FORMAT === 'dc' && !AREA && CARDS === 'closed' && val('--card-links', 'on') !== 'off'
+const CARD_LINKS = FORMAT === 'dc' && !AREA && CARDS === 'closed' && val('--card-links', 'off') === 'on'
+// The band says a school page's cards are closed, as it did before card links
+// went off by default. It is keyed to the captured body holding a research card,
+// so a page with none (Home, Compare, the checklist, Shared Components) never
+// carries it, whatever --card-links says.
+const hasClosedCards = (body) => FORMAT === 'dc' && !AREA && CARDS === 'closed' && /<details\s[^>]*class="note-card/.test(body)
 
 /** Wrap a plain capture in the component format, keeping its markup. */
 function toComponent(src) {
@@ -696,13 +948,14 @@ function toComponent(src) {
         const file = sec && AREA_FILES[sec.id.slice(6)]
         if (!file) return
         e.preventDefault()
-        const url = 'https://claude.ai/design/p/${DESIGN_PROJECT}?file=' + encodeURIComponent(file).replace(/%20/g, '+')
+        const url = AREA_LINKS[sec.id.slice(6)]
         try { window.top.location.href = url } catch (_) { window.open(url, '_blank', 'noopener') }
       },` : ''}
     }
   }
 }${CARD_LINKS ? `
-const AREA_FILES = ${JSON.stringify(AREA_FILES)}` : ''}`
+const AREA_FILES = ${JSON.stringify(AREA_FILES)}
+const AREA_LINKS = ${JSON.stringify(Object.fromEntries(Object.entries(AREA_FILES).map(([a, f]) => [a, pageLink(f)])))}` : ''}`
   const attr = (x) => x.replace(/&/g, '&amp;').replace(/"/g, '&quot;')
   return `<!DOCTYPE html>
 <html lang="en" dir="ltr" data-theme="light" data-prose="en">
@@ -736,7 +989,7 @@ function skeleton(title, body, { part = null, trimmed, embeds, extrasNote }) {
     `<span>App commit ${esc(SHA)} · captured ${DATE} from ${esc(route)}</span>`,
     `<span>Trimmed: ${trimmed} repeated item(s)${embeds ? ` · ${embeds} embed(s) shown as boxes` : ''}</span>`,
     extrasNote ? `<span>${esc(extrasNote)}</span>` : '',
-    CARD_LINKS ? `<span>Cards are shown closed, as a parent first sees the page. Click a card to open its section file, where every card is open.</span>` : '',
+    hasClosedCards(body) ? `<span>Cards are shown closed, as a parent first sees the page.${CARD_LINKS ? ' Click a card to open its section file, where every card is open.' : ''}</span>` : '',
     `<span>Static capture: ${esc(INTERACTIVE)} are interactive in the app.</span>`,
     `<button id="ds-theme" type="button">Dark</button>`,
   ].filter(Boolean).join('')
@@ -746,9 +999,7 @@ function skeleton(title, body, { part = null, trimmed, embeds, extrasNote }) {
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>${esc(title)}${part ? ` (${part})` : ''}</title>
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="${FONTS}">
+<link rel="stylesheet" href="fonts/barlow.css">
 ${cssLinks}
 <style>${CHROME_CSS}</style>
 </head>
@@ -832,4 +1083,6 @@ for (const o of outputs) {
   console.log(`  ${o.name}  ${b} bytes (${kb(b)})  sha256 ${sha(o.file)}${flag}`)
 }
 console.log(`  ${unitWord}s: ${main.units ? main.units.length : 'n/a'} · extras: ${extras.length} · trimmed: ${trimmedTotal} · embeds: ${embedsTotal} · commit ${SHA}`)
+// Our images the page loads, bundled beside it (publish as project/public/…).
+copyAssets([...main.assets, ...extras.flatMap((e) => e.assets)])
 process.exit(over ? 1 : 0)

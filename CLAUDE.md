@@ -497,7 +497,7 @@ design.** This applies to the `ingest-source-material` skill and to any workflow
 or ad-hoc pass whose job is to incorporate new source material.
 
 **Scope — this standard governs ingestion, not design work.** Design work driven by the
-Claude Design MCP (a `design_handoff_*/` import, a `.dc.html` reference, or an explicit
+design project (a `design_handoff_*/` import, a `.dc.html` reference, or an explicit
 request to build/restyle a section) is *expected* to change the UX and needs **no** advance
 approval — the handoff itself is the approval. The same is true of any direct request to add
 or restyle UI. The rule below exists so that *ingesting research* never silently grows the
@@ -515,23 +515,25 @@ the reasoning** — what the material contains, why no existing card fits, and w
 addition would look like — then wait for approval. Land the data enrichment meanwhile and
 report the deferred suggestion; never implement the UX change pre-emptively.
 
-**⛔ An approved UX change is designed in the Claude Design project, and the project is kept
-in sync with what ships (HARD rule, user 2026-11-21).** Once the user approves a UX change (a
+**⛔ An approved UX change is designed in the design project, and the project is kept in
+sync with what ships (HARD rule, user 2026-11-21).** Once the user approves a UX change (a
 new card, section, tile, Compare row or column, a component, layout or styling change), three
 things happen, in order:
 
-1. **Design it first** in the app's Claude Design project, *Charlotte School Compare Website
-   Design* (`5da24575-40bf-4787-8934-0fadfc56059f`), in the file for the area or page it
-   touches.
+1. **Design it first** in the app's design project, the Claude artifact *Charlotte School
+   Compare Website Design* (<https://claude.ai/artifact/D5AVGBQ3UNbK1AgznrDZcd>, slug
+   `61c27c59-5840-4642-8db0-3a225d662262`), in the file for the area or page it touches.
+   It moved there from standalone Claude Design on 2026-12-04 (plan `designmove`); the old
+   project `5da24575-…` is read-only.
 2. **Build to that design.**
-3. **Re-capture the changed files from the built app** (`design:capture` → write →
+3. **Re-capture the changed files from the built app** (`design:capture` → `publish_files` →
    `design:verify`; see [`design-sync.md`](.claude/docs/design-sync.md)), so the project shows
    what shipped rather than the mock.
 
 `/plan` writes all three into any plan with an approved UX change, and `/implement` runs them.
-**If the Claude Design MCP is not connected, stop and ask the user to reconnect it**
-(`/design-login`) before any UX work. Never substitute an Artifact canvas, and never build the
-change undesigned. Data-only work in the same plan may go ahead meanwhile. A change that
+**If the artifact tools cannot list the project's files, stop and ask the user to reconnect
+the Claude artifacts connector** before any UX work. Never design in a second artifact or a
+scratch canvas, and never build the change undesigned. Data-only work in the same plan may go ahead meanwhile. A change that
 *arrives* as a Claude Design handoff has done step 1 already, and still owes step 3. The reason
 is drift: the project is the design reference for this app, and it is only worth reading while
 it matches the live site.
