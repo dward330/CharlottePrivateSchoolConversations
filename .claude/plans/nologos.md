@@ -1,11 +1,11 @@
 ---
 name: nologos
 title: Remove every school's own logo from the app; keep our monogram badges
-status: in-progress
+status: implemented
 phases: 1
 created: 2026-12-03
 branch: fix/no-school-logos
-prs: []
+prs: [557]
 ---
 
 # Remove every school's own logo from the app
