@@ -55,7 +55,8 @@
  *       hand splice: our image URLs (src=, poster=) become bundled public/<path>
  *       files copied into <dir>/public/; a foreign <img> becomes a labelled box;
  *       the Google Fonts tags become the fonts/barlow.css link; card links
- *       (see --card-links) are removed with the band sentence offering them.
+ *       (see --card-links) are removed with the band sentence offering them;
+ *       the band's "embed(s) shown as boxes" count gains the images boxed.
  *       Nothing else changes.
  *       Writes <dir>/<basename>, prints per-file counts, bytes and sha256.
  *       Idempotent: a second run on its own output reports zeros.
@@ -895,9 +896,10 @@ const AREA_FILES = {
 }
 const CARD_LINKS = FORMAT === 'dc' && !AREA && CARDS === 'closed' && val('--card-links', 'off') === 'on'
 // The band says a school page's cards are closed, as it did before card links
-// went off by default; a page captured with an explicit --card-links off (Home,
-// Shared Components) never carried the note and still does not.
-const CLOSED_NOTE = FORMAT === 'dc' && !AREA && CARDS === 'closed' && val('--card-links', '') !== 'off'
+// went off by default. It is keyed to the captured body holding a research card,
+// so a page with none (Home, Compare, the checklist, Shared Components) never
+// carries it, whatever --card-links says.
+const hasClosedCards = (body) => FORMAT === 'dc' && !AREA && CARDS === 'closed' && /<details\s[^>]*class="note-card/.test(body)
 
 /** Wrap a plain capture in the component format, keeping its markup. */
 function toComponent(src) {
@@ -987,7 +989,7 @@ function skeleton(title, body, { part = null, trimmed, embeds, extrasNote }) {
     `<span>App commit ${esc(SHA)} · captured ${DATE} from ${esc(route)}</span>`,
     `<span>Trimmed: ${trimmed} repeated item(s)${embeds ? ` · ${embeds} embed(s) shown as boxes` : ''}</span>`,
     extrasNote ? `<span>${esc(extrasNote)}</span>` : '',
-    CLOSED_NOTE ? `<span>Cards are shown closed, as a parent first sees the page.${CARD_LINKS ? ' Click a card to open its section file, where every card is open.' : ''}</span>` : '',
+    hasClosedCards(body) ? `<span>Cards are shown closed, as a parent first sees the page.${CARD_LINKS ? ' Click a card to open its section file, where every card is open.' : ''}</span>` : '',
     `<span>Static capture: ${esc(INTERACTIVE)} are interactive in the app.</span>`,
     `<button id="ds-theme" type="button">Dark</button>`,
   ].filter(Boolean).join('')

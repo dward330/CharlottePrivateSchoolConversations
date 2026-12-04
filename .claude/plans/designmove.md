@@ -511,9 +511,8 @@ gate and nobody edited it during the work; every publish applied over the versio
   the boxed count to the band; the two pages were re-published (84,789 / 29,041 bytes) and
   verified ✓, and the other eight came out byte-identical.
 - #3 (R3) minor: with card links off, a fresh closed-card capture dropped the whole "Cards are
-  shown closed…" sentence. Fixed: `CLOSED_NOTE` prints it for a closed-card page unless
-  `--card-links off` is given explicitly (as before), adding the click sentence only when card
-  links are on.
+  shown closed…" sentence. Fixed: the band prints it for a closed-card page, adding the click
+  sentence only when card links are on (pass 2 then keyed it to the page's cards, below).
 - #4 (R4) minor: `design-sync.md` comments still said a page with no cards stops without
   `--card-links off`. Fixed: reworded as history.
 - #5 (R5) minor: `research-area-ideas/SKILL.md` and `SKILLS.md` still named "the Claude Design
@@ -521,3 +520,17 @@ gate and nobody edited it during the work; every publish applied over the versio
   matching line was fixed and republished too.
 - #6 (R6) minor: a header-comment line in `design_capture.mjs` lacked its ` * `. Fixed.
 
+
+**Pass 2** (fix diff `411c9836..02988e05`): 2 found, 2 confirmed, 0 rejected, 2 fixed,
+0 declined.
+
+- #1 (R1) should-fix: the closed-cards note depended on the `--card-links` flag, so a fresh
+  capture of a page with no cards (the Admissions Checklist command passes no flag) would print
+  a false "Cards are shown closed…", and the docs' "the `--card-links off` flags are harmless"
+  would be untrue. Fixed: `hasClosedCards(body)` prints the note only when the captured body
+  holds a `details.note-card`; checked by capture (checklist: no note; K-8 page: the note, no
+  click sentence).
+- #2 (R2) minor: the `--localize` usage text said "Nothing else changes." without the band's
+  embed count. Fixed.
+
+Fixed after pass 2, not re-reviewed: both items above. Open: none.
