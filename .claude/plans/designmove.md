@@ -1,11 +1,11 @@
 ---
 name: designmove
 title: Move the design workflow to the Claude artifact the design project moved to, and make its pages self-contained
-status: in-progress
+status: implemented
 phases: 1
 created: 2026-12-04
 branch: chore/designmove
-prs: []
+prs: [559]
 ---
 
 # Move the design workflow to the design project's new home
