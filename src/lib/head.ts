@@ -147,7 +147,6 @@ export function metaForRoute(route: Route): PageMeta {
       `${topicList(n, own.length ? own : topics)} and more. Every figure cited to its source.`
     const long = compose(3)
     const description = describe(long.length > DESC_MAX ? compose(2) : long)
-    const logo = BRANDS[school.slug]?.logo
     const city = BRANDS[school.slug]?.city
     return {
       title: `${school.name} — ${SITE_NAME}`,
@@ -180,7 +179,6 @@ export function metaForRoute(route: Route): PageMeta {
               },
             }
           : {}),
-        ...(logo ? { logo: SITE_ORIGIN + logo } : {}),
       },
     }
   }

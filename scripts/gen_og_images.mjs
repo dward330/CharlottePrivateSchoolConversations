@@ -8,10 +8,10 @@
  * — and Facebook is this site's #2 referrer. A per-school card puts the school's
  * name in the preview.
  *
- * NOT composed from school crests. BRANDS carries a `logo:` for only 6 of the
- * 11 schools, so a crest-based template would leave 5 with a broken card. The
- * template uses the SITE wordmark + the school name + the school's brand color,
- * which every school has.
+ * NOT composed from school crests. The app ships no school logos at all (user,
+ * 2026-12-03: we may not hold the rights; plan nologos), and `Brand` has no
+ * `logo` field. The template uses the SITE wordmark + the school name + the
+ * school's brand color, which every school has.
  *
  * The ground is CREAM, not the brand color. The supplied wordmark sits on an
  * opaque cream field (#f7f7ef — verified: alpha is 255 across the whole 2048²

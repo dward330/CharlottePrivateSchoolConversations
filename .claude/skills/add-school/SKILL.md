@@ -713,7 +713,8 @@ implementing window would otherwise get wrong:
   flags for you.
 - **`src/data/brands.ts` degrades gracefully** — `brandFor()` falls back to slate
   `#5b6472` plus initials derived from the name (`brands.ts:70`). So a missing entry is not
-  a breakage, but the school ships with a generic badge and no crest. Add color + initials
+  a breakage, but the school ships with a generic slate badge (the app shows no school logos at all;
+  see CLAUDE.md). Add color + initials
   deliberately; do not let the fallback ship by omission. The same entry carries the
   **`welcomeVideoUrl` from step 1b** (embed form) — or omits it per the user's explicit
   "none".

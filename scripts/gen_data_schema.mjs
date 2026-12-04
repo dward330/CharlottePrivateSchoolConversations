@@ -414,7 +414,7 @@ w('wired to it inside their components, so adding photo DATA to them needs no ex
 w('NEW card or surface that renders photos must wrap each `<img>` in `PhotoZoomButton` and')
 w('render a `PhotoViewer` (`src/components/PhotoViewer.tsx`; `FacilitiesBody` is the worked')
 w('example). `npm run check:photos`, chained into the build, fails on any `<img>` that does')
-w('neither and is not on its short, reasoned exemption list (logos, crests, off-site news')
+w('neither and is not on its short, reasoned exemption list (the site logo, off-site news')
 w('thumbnails). The viewer adds no prose: it reuses the photo\'s own caption, credit and alt.')
 w()
 // Standing note added 2026-08-19: content-hash sharing has now caused confusion

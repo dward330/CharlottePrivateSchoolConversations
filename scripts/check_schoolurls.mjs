@@ -1,11 +1,11 @@
 #!/usr/bin/env node
 /**
  * check:schoolurls — each school's own homepage URL, behind the dossier header's
- * name and crest, must stay well-formed, unambiguous and attached to a real school.
+ * school name, must stay well-formed, unambiguous and attached to a real school.
  *
  * WHERE IT LIVES (2026-09-17): `homepageUrl` on each entry of `BRANDS` in
  * `src/data/brands.ts`, rendered by src/pages/SchoolDetail.tsx as the link on the
- * <h1> school name and on the mascot crest. It is in brands.ts and NOT in
+ * <h1> school name. It is in brands.ts and NOT in
  * schools.json because the ingest pipeline rebuilds every schools.json school
  * record as a bare `{slug, name}` from the source-material folder names, which
  * would erase a URL written there with no error and no failing check.
@@ -24,7 +24,7 @@
  * source-material/branding/_shared/All Schools - Branding - Campus City and
  * Address.md, re-verified when a school is touched.
  *
- * DELIBERATELY NOT ASSERTED: coverage. `homepageUrl` is optional, like `logo` and
+ * DELIBERATELY NOT ASSERTED: coverage. `homepageUrl` is optional, like
  * `welcomeVideoUrl`; a school without one renders its name as plain text rather
  * than a broken link. Failing on a gap would park this gate red the first time a
  * school's site is unreachable, which is the failure mode CLAUDE.md records three
