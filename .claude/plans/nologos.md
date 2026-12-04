@@ -235,3 +235,34 @@ Researched 2026-12-03 against `main` at `4b1da4ce`.
 - Should the school page show our monogram badge where the crest was? — **default:** no;
   leave the header without a mark. Adding the badge is a new UX element and would need
   its own Claude Design pass.
+
+## Implementation notes
+
+- **Shared Components was also edited and re-captured.** It captures the Providence Day
+  header too, so it carried the crest. The plan named only the two school-page files.
+- **The `app-css/` chunks were re-written.** Removing the `.dossier-crest*` rules moved every
+  chunk boundary, so all four changed. The Shared Components capture command now carries
+  `--card-links off`, which it needs.
+- **The plan's Context was wrong about `SchoolBadge`.** It said the badge appears only on Home
+  and Compare. It is already the first item in the school-page header
+  (`src/pages/SchoolDetail.tsx`, `<SchoolBadge … size={84} />`). So the open question about
+  adding it there was moot. The page needed no change.
+- **The `add-school` skill edit is not material.** One phrase changed ("a generic badge and
+  no crest" became "a generic slate badge (the app shows no school logos at all …)"). Neither
+  `.claude/SKILLS.md` nor the Skills Guide mentions a crest or a logo, so neither changed.
+- **CLS: worse than `main` on the schools that had a crest, though still GOOD.** Desktop
+  `check:vitals --runs 3`, medians on `main` → the branch: Cannon 0.0021 → 0.0345,
+  Charlotte Christian 0.0019 → 0.0352, Charlotte Country Day 0.0021 → 0.0343, Davidson Day
+  0.0021 → 0.0322, Charlotte Latin 0.0283 → 0.0350, Charlotte Prep 0.0180 → 0.0248,
+  Providence Day 0.0244 → 0.0301. Schools that never had a crest moved within their
+  run-to-run range (Charlotte Catholic 0.0289 → 0.0362, where `main`'s max was 0.0361).
+  Cause, from the layout-shift sources: the chip row is now 1014px wide on every school
+  (it was 830px beside a crest). When the Barlow webfont arrives, the narrower chips slide
+  the second row sideways. The row count holds, so nothing moves down and the header height
+  is unchanged. Every school page stays under 0.1. The plan's Verification asked for "no
+  worse than `main`", so this is reported rather than fixed: a fix is new CSS the plan does
+  not cover. The `index.css` comment above `.school-header-topics` records the numbers.
+- **Archived design files keep a broken image.** Copies under `archive/` and
+  `design_handoff_*/` in the Claude Design project still reference the deleted
+  `public/logos/providence-day.png`. They are history and were not edited.
+

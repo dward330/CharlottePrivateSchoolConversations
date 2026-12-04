@@ -424,13 +424,14 @@ npm run design:capture -- '--page' '/compare/?topic=faith-spiritual-life&schools
 npm run design:capture -- '--page' '/school/providence-day/admissions-checklist/' '--name' 'Admissions Checklist' '--out' <out> '--refs' 'Providence Day' '--sha' 'ff5ab214' '--interactive' 'the band switch and Print'
 
 # Providence Day School
-npm run design:capture -- '--page' '/school/providence-day/' '--name' 'Providence Day School' '--out' <out> '--refs' 'Providence Day (K-12 school page as first seen, every card closed)' '--sha' '7bec6bae' '--cards' 'closed' '--interactive' 'every card opens; chips, side rail, Latest News, video and podcast players'
+npm run design:capture -- '--page' '/school/providence-day/' '--name' 'Providence Day School' '--out' <out> '--refs' 'Providence Day (K-12 school page as first seen, every card closed)' '--sha' 'e5a65c9a' '--cards' 'closed' '--interactive' 'every card opens; chips, side rail, Latest News, video and podcast players'
 
 # School Page (K-8)
-npm run design:capture -- '--page' '/school/charlotte-prep/' '--name' 'School Page (K-8)' '--out' <out> '--refs' 'Charlotte Prep (K-8 school page as first seen, every card closed)' '--sha' '7bec6bae' '--cards' 'closed' '--interactive' 'every card opens; chips, side rail, Latest News, video and podcast players'
+npm run design:capture -- '--page' '/school/charlotte-prep/' '--name' 'School Page (K-8)' '--out' <out> '--refs' 'Charlotte Prep (K-8 school page as first seen, every card closed)' '--sha' 'e5a65c9a' '--cards' 'closed' '--interactive' 'every card opens; chips, side rail, Latest News, video and podcast players'
 
 # Shared Components
-npm run design:capture -- '--page' '/school/providence-day/' '--name' 'Shared Components' '--out' <out> '--refs' 'Providence Day: header, school title, topic chips, side rail, Welcome Video, Latest News (live headlines, never translated), a section head with its podcast strip and stat tiles, More Schools, footer, back to top' '--sha' 'ff5ab214' '--cards' 'closed' '--drop' '.topic-section:not(#topic-admissions), #topic-admissions .note-cards' '--interactive' 'the language menu, theme toggle, Contact us, the video and podcast players'
+npm run design:capture -- '--page' '/school/providence-day/' '--name' 'Shared Components' '--out' <out> '--refs' 'Providence Day: header, school title, topic chips, side rail, Welcome Video, Latest News (live headlines, never translated), a section head with its podcast strip and stat tiles, More Schools, footer, back to top' '--sha' 'e5a65c9a' '--cards' 'closed' '--card-links' 'off' '--drop' '.topic-section:not(#topic-admissions), #topic-admissions .note-cards' '--interactive' 'the language menu, theme toggle, Contact us, the video and podcast players'
+# --card-links off: every card is dropped, so the default stops with "found no card headers".
 
 # Admissions Section
 npm run design:capture -- '--page' '/school/providence-day/' '--name' 'Admissions Section' '--out' <out> '--refs' 'Providence Day' '--sha' 'ff5ab214' '--area' 'admissions'
@@ -746,3 +747,13 @@ before the build, then re-captured: *College Support Section Redesign* from `92d
 new rules (chunk 1 matched; chunk 4 carries two U+00A0 no-break spaces before `↗` in
 `content:` rules, which a copy can silently turn into plain spaces). `As Built - Index.md`
 gained a refresh note.
+
+**Drift closed 2026-12-03 (plan `nologos`):** the app no longer shows any school's own logo
+(rights not held). Designed first: the crest link and `<img>` were cut from the dossier header
+of *Providence Day School*, *School Page (K-8)* and *Shared Components*, and the one school-logo
+asset in the project, `public/logos/providence-day.png`, was deleted. The older copies under
+`archive/` and `design_handoff_*/` still point at it and now show a broken image; they are
+history and were left alone. After the build, all three files were re-captured from branch
+commit `e5a65c9a` (87,418 / 42,566 / 29,233 bytes). The four `app-css/` chunks were re-written
+too, since the crest rules left the stylesheet and every chunk boundary moved (39,351 / 39,302 /
+39,364 / 38,743 bytes). All seven were verified byte for byte.
