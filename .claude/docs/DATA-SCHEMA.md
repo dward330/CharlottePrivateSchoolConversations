@@ -242,7 +242,7 @@ wired to it inside their components, so adding photo DATA to them needs no extra
 NEW card or surface that renders photos must wrap each `<img>` in `PhotoZoomButton` and
 render a `PhotoViewer` (`src/components/PhotoViewer.tsx`; `FacilitiesBody` is the worked
 example). `npm run check:photos`, chained into the build, fails on any `<img>` that does
-neither and is not on its short, reasoned exemption list (logos, crests, off-site news
+neither and is not on its short, reasoned exemption list (the site logo, off-site news
 thumbnails). The viewer adds no prose: it reuses the photo's own caption, credit and alt.
 
 **Locale overlay entries are keyed by CONTENT HASH, not by school — one entry may serve
@@ -1753,7 +1753,6 @@ Per-school colors and marks used by the page chrome.
 | `color` | `string` | yes |
 | `initials` | `string` | yes |
 | `city` | `string` | yes |
-| `logo` | `string` |  |
 | `welcomeVideoUrl` | `string` |  |
 | `homepageUrl` | `string` |  |
 | `hasHighSchool` | `boolean` |  |

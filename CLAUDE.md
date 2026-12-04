@@ -1317,6 +1317,12 @@ Each was set after a real defect.
   with a page here links to that page. The one other store is `homepageUrl` in
   `src/data/brands.ts`, behind each roster school's own page header. Citations to a deep
   page on a school's site stay with the card that cites them.
+- **No school logos or crests anywhere** (user, 2026-12-03: we may not hold the rights).
+  A school is represented by its name, its brand color and our own monogram badge
+  (`SchoolBadge`, from `initials` + `color` in `src/data/brands.ts`). Never add a school's
+  mark to `public/`, a data file, a design file or the structured data; `Brand` has no
+  `logo` field, so `tsc -b` rejects one. Photos and the school's own embedded video are a
+  separate question.
 - **The real logo always stays.** Never substitute a design-mock mark (e.g. the blueprint
   "CS" square) for `public/logo.png`, even when following a design handoff that shows one.
 - **Research bookkeeping is dev-only.** Text about our own research (what a search

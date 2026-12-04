@@ -818,49 +818,6 @@ main { flex: 1; }
    chip labels, the body face, or the header's width budget change — a longer
    translated label can reopen it. See .claude/plans/ccwrap.md. */
 .school-header-topics { display: flex; flex-wrap: wrap; gap: 6px; }
-/* School's official athletics mascot mark, pinned to the right of the header.
-   dossier-body has flex:1, so the crest sits at the far right; on narrow/wrapping
-   layouts the whole header reflows and the crest drops below the text.
-
-   `width: auto` would collapse the box to zero until the PNG's intrinsic size is
-   known, which is the shift this rule exists to prevent — see the comment on the
-   <img> in src/pages/SchoolDetail.tsx. `aspect-ratio` restates the 3:2 the
-   width/height attributes declare, so the reserved box holds even though the
-   height below is a clamp() rather than the attribute's own pixels. */
-.dossier-crest {
-  flex: 0 0 auto;
-  height: clamp(72px, 9vw, 104px);
-  aspect-ratio: 3 / 2;
-  width: auto;
-  max-width: 40%;
-  object-fit: contain;
-  align-self: center;
-}
-
-/* When the school has a homepageUrl the crest is wrapped in an <a> to that site,
-   which inserts a NEW flex item between .dossier-header and the <img>. The sizing
-   above is applied to the image, and an inline <a> would not carry it — so the
-   reserved 3:2 box is lost and the 0.35 desktop CLS documented on the <img> in
-   src/pages/SchoolDetail.tsx comes straight back.
-
-   The wrapper therefore repeats the flex/box properties, aspect-ratio included:
-   it is the flex item now, and it must reserve the same space before the PNG
-   arrives. The image then simply fills it. Verified with check:vitals against
-   main rather than assumed. See .claude/plans/vitals.md and ccwrap.md. */
-.dossier-crest-link {
-  display: block;
-  flex: 0 0 auto;
-  height: clamp(72px, 9vw, 104px);
-  aspect-ratio: 3 / 2;
-  width: auto;
-  max-width: 40%;
-  align-self: center;
-}
-.dossier-crest-link .dossier-crest {
-  height: 100%;
-  width: 100%;
-  max-width: 100%;
-}
 
 .dossier-layout {
   display: grid;

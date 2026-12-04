@@ -41,7 +41,6 @@ const SRC = path.join(ROOT, 'src')
 const EXEMPT = [
   { file: 'src/components/PhotoViewer.tsx', match: 'className="pv-img"', reason: 'the enlarged image inside the viewer itself' },
   { file: 'src/App.tsx', match: 'className="brand-logo"', reason: 'site logo; it is the home link' },
-  { file: 'src/pages/SchoolDetail.tsx', match: 'className="dossier-crest"', reason: "school crest; it links to the school's own homepage" },
   { file: 'src/components/LatestNews.tsx', match: 'src={lead.photo}', reason: "news thumbnail inside a link to the article on the school's site" },
   { file: 'src/components/LatestNews.tsx', match: 'src={item.photo}', reason: "news thumbnail inside a link to the article on the school's site" },
   { file: 'src/components/ReadReviews.tsx', match: 'src={site.logo}', reason: "a review site's logo inside the link to that site (none ships today; logos need a logoBasis)" },

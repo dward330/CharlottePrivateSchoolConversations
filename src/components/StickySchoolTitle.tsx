@@ -10,7 +10,7 @@ import { useTranslation } from 'react-i18next'
 //
 // The trigger is an IntersectionObserver on #school-title (SchoolDetail.tsx),
 // not a scrollY threshold — the dossier header's height varies with the school
-// (crest, podcast line, chip wrapping) and the viewport, so no fixed pixel
+// (podcast line, chip wrapping) and the viewport, so no fixed pixel
 // value is right everywhere.
 
 export function StickySchoolTitle({ name }: { name: string | null }) {

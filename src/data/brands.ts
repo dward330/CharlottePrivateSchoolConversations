@@ -9,10 +9,11 @@
 // `initials` is the badge monogram. New schools that appear in schools.json but are
 // missing here fall back to a neutral slate color and auto-generated initials.
 //
-// `logo` is the school's official athletics mascot mark, shown on the school-page header.
-// Files live in `public/logos/<slug>.png` (transparent PNG). Provenance + source URLs
-// for each are in `source-material/branding/<slug>/`. These are trademarked marks kept
-// for a private research tool; schools without a logo simply show no crest.
+// The app shows NO school logos or crests anywhere (user, 2026-12-03: we may not hold
+// the rights to them). There is deliberately no `logo` field, so `tsc -b` rejects one.
+// A school is represented by its name, its brand `color` and our own monogram badge
+// (`SchoolBadge`, drawn from `initials` + `color`). The research records in
+// `source-material/branding/<slug>/` still say where each school's marks came from.
 
 // `welcomeVideoUrl` is the school's own introduction video, embedded above the
 // research areas on its dossier page. Must be an **embed** URL, not a watch or
@@ -34,13 +35,13 @@
 // is in NC, and the abbreviation lives in each locale's kicker string as chrome.
 
 // `homepageUrl` is the school's own homepage ROOT — the link behind the school
-// name and the mascot crest in the dossier header, opening in a new tab. Root
+// name in the dossier header, opening in a new tab. Root
 // only, never a deep link: a parent clicking our `<h1>` should land where the
 // school's own front door is, and an admissions or athletics sub-page rots far
 // faster than a homepage does. `scripts/check_schoolurls.mjs` enforces that shape
 // (https, no path beyond `/`, no query or fragment) plus uniqueness across schools.
 //
-// OPTIONAL, like `logo` and `welcomeVideoUrl`. A school with no `homepageUrl`
+// OPTIONAL, like `welcomeVideoUrl`. A school with no `homepageUrl`
 // renders its name as plain text rather than a broken link, the same stance
 // HighSchoolPlacement and CollegeSupport already take on an unresolved URL. The
 // checker therefore reports coverage as an informational count and does NOT fail
@@ -85,7 +86,6 @@ export type Brand = {
   color: string
   initials: string
   city: string
-  logo?: string
   welcomeVideoUrl?: string
   homepageUrl?: string
   hasHighSchool?: boolean
@@ -97,7 +97,6 @@ export const BRANDS: Record<string, Brand> = {
     initials: 'CA',
     city: 'Concord',
     homepageUrl: 'https://www.cannonschool.org/',
-    logo: '/logos/cannon.png',
     welcomeVideoUrl: 'https://www.youtube.com/embed/dI5x4KEkBSY',
   },
   'carmel-christian': {
@@ -138,7 +137,6 @@ export const BRANDS: Record<string, Brand> = {
     initials: 'CC',
     city: 'Charlotte',
     homepageUrl: 'https://www.charlottechristian.com/',
-    logo: '/logos/charlotte-christian.png',
     welcomeVideoUrl: 'https://www.youtube.com/embed/Be0ULPLDrMM',
   },
   'charlotte-country-day': {
@@ -146,7 +144,6 @@ export const BRANDS: Record<string, Brand> = {
     initials: 'CD',
     city: 'Charlotte',
     homepageUrl: 'https://www.charlottecountryday.org/',
-    logo: '/logos/charlotte-country-day.png',
     welcomeVideoUrl: 'https://www.youtube.com/embed/voNR9UF346g',
   },
   'charlotte-latin': {
@@ -154,7 +151,6 @@ export const BRANDS: Record<string, Brand> = {
     initials: 'CL',
     city: 'Charlotte',
     homepageUrl: 'https://www.charlottelatin.org/',
-    logo: '/logos/charlotte-latin.png',
     welcomeVideoUrl: 'https://www.youtube.com/embed/QvM-MuKndus',
   },
   'covenant-day': {
@@ -172,7 +168,6 @@ export const BRANDS: Record<string, Brand> = {
     initials: 'DD',
     city: 'Davidson',
     homepageUrl: 'https://www.davidsonday.org/',
-    logo: '/logos/davidson-day.png',
     welcomeVideoUrl: 'https://www.youtube.com/embed/wTYvCc7FXCs',
   },
   'gaston-day': {
@@ -212,7 +207,6 @@ export const BRANDS: Record<string, Brand> = {
     initials: 'PD',
     city: 'Charlotte',
     homepageUrl: 'https://www.providenceday.org/',
-    logo: '/logos/providence-day.png',
     welcomeVideoUrl: 'https://www.youtube.com/embed/EfrQPAWsqv8',
   },
   'trinity-episcopal': {
@@ -233,7 +227,6 @@ export const BRANDS: Record<string, Brand> = {
     initials: 'TE',
     city: 'Charlotte',
     homepageUrl: 'https://www.tescharlotte.org/',
-    logo: '/logos/trinity-episcopal.png',
     // K-8: no grades 9-12. Drives Compare exclusion — see the note above.
     hasHighSchool: false,
     // Trinity publishes on Vimeo, not YouTube. "Say Yes to TES" (1:25, Apr 2026),
@@ -257,9 +250,6 @@ export const BRANDS: Record<string, Brand> = {
     initials: 'CP',
     city: 'Charlotte',
     homepageUrl: 'https://charlotteprep.org/',
-    // The CP monogram cut from the school's logo-large.svg — there is no shield
-    // or crest, and no tiger mark appears on the site.
-    logo: '/logos/charlotte-prep.png',
     // PreK-8: no grades 9-12. Drives Compare exclusion — see the note above.
     hasHighSchool: false,
     // "Lower School at Charlotte Prep" (1:11, Dec 2025), the school's own Vimeo

@@ -824,48 +824,6 @@ export function SchoolDetail({ slug }: { slug: string }) {
               none, so the line omits itself. */}
           <PodcastDeepDive variant="page" school={slug} schoolName={school.name} />
         </div>
-        {brand.logo && (() => {
-          /* width/height are the crests' real intrinsic pixels (every file in
-             public/logos is 1200x800). They are what lets the browser reserve
-             the 3:2 box before the PNG arrives — without them the crest occupies
-             zero width until it loads, then pops in at 156px and squeezes
-             .school-header-topics from 986px to 830px. On Davidson Day that
-             squeeze re-wraps the chip row from one line to two and pushes the
-             whole page down 39px: desktop CLS 0.35. Not decorative, and not
-             `loading="lazy"` either — the crest is above the fold on every
-             school page, so lazy-loading only delays the pop-in.
-             See .claude/plans/vitals.md. */
-          const crest = (
-            <img
-              className="dossier-crest"
-              src={brand.logo}
-              alt={tr('a11y.crestAlt', { school: school.name })}
-              width={1200}
-              height={800}
-            />
-          )
-          if (!brand.homepageUrl) return crest
-          /* The crest points at the same URL as the school name right beside it.
-             Two links to one target is duplicate-link noise for a screen-reader
-             user, so the crest link is hidden from the accessibility tree and
-             taken out of the tab order — the <h1> link carries the label. The
-             <img alt> stays for the non-link case above.
-
-             .dossier-crest-link carries the flex/sizing that used to sit on the
-             <img>; see the rule in index.css and the CLS note above. */
-          return (
-            <a
-              className="dossier-crest-link"
-              href={brand.homepageUrl}
-              target="_blank"
-              rel="noreferrer noopener"
-              aria-hidden="true"
-              tabIndex={-1}
-            >
-              {crest}
-            </a>
-          )
-        })()}
       </header>
 
       <div className="dossier-layout">
