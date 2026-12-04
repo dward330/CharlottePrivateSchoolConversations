@@ -268,3 +268,16 @@ Researched 2026-12-03 against `main` at `4b1da4ce`.
   `design_handoff_*/` in the Claude Design project still reference the deleted
   `public/logos/providence-day.png`. They are history and were not edited.
 
+
+### Adversarial review 2026-12-03
+
+- **Pass 1:** 5 found, 4 confirmed, 1 rejected, 4 fixed, 0 declined.
+  - R1 (step 9 re-capture not landed): rejected. It had not run yet because it needs the built commit. It has run since (see above).
+  - R2 (CLS comment still described the crest box): fixed, rewritten with the measured CLS.
+  - R3 (`gen_og_images.mjs` comment named a `logo:` field): fixed.
+  - R4 (SKILLS.md / Skills Guide not touched): fixed by recording that the skill edit is not material (note above).
+  - R5 (plan Context wrong about `SchoolBadge`): fixed by the note above.
+- **Pass 2 (on the fixes):** 2 found, 2 confirmed, 0 rejected, 2 fixed, 0 declined.
+  - R1 ("the four that had a crest"; eight had one): fixed.
+  - R2 (no-crest schools did not stay in range): fixed, the note now gives the ~0.007 rise.
+- **Fixed, not re-reviewed:** the two pass-2 fixes. **Open:** none.
