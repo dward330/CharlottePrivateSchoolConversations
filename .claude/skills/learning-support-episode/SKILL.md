@@ -154,11 +154,19 @@ the Global Exposure episodes did.
 
 When the user brings a transcript back, **check its claims against the PDF text**
 (`pdftotext -layout`, then grep). Don't just read it through, because a correct PDF does not
-make a correct episode. Report a verdict (**PUBLISHABLE** or **RE-DO**), each defect with
-the PDF's actual wording, and the minor residue separately.
+make a correct episode. Report a verdict (**PUBLISHABLE**, **EDIT THE AUDIO** or **RE-DO**),
+each defect with the PDF's actual wording, and the minor residue separately.
+
+**Judge the sound as well as the facts** (user, 2026-12-04: every episode sounds like a
+real show). A take that is accurate but plays as a list of figures is not publishable as
+is. The checklist is §2 of [`episode-craft.md`](../../docs/episode-craft.md).
+
+**When a line or two is wrong, cut it from the audio before you regenerate** (user,
+2026-12-04). The method is §3 of `episode-craft.md`: the user gives the times, you splice
+with the tools macOS already has, and the edited file is saved beside the original.
 
 A re-do gets a hand-edited `… Prompt v2.txt` beside the first, with a `#` header line naming
-what it fixes. Keep it under 4,900: fix a defect by rewording a line, not by stacking
+what it fixes, checked against §1 of `episode-craft.md`. Keep it under 4,900: fix a defect by rewording a line, not by stacking
 rules, because the more rules a prompt has, the more of them the hosts recite. **Compare
 takes rather than assume the newest is best.** A fix often moves the loss somewhere else
 (Charlotte Latin take 3 was worse than take 2). If the same fix is needed for a second
