@@ -181,5 +181,12 @@ Specifically checking that:
   domain
 - no score, cutoff, difficulty claim or preparation advice attached to any assessment
 
+Also check that it **sounds like a real show** (user, 2026-12-04): two hosts reacting and
+explaining in everyday words, not a reading of steps and dates. If the user brings back a
+transcript, judge the sound with §2 of
+[`episode-craft.md`](../docs/episode-craft.md) as well as the facts. **If only a line or two
+is wrong, offer to cut it from the audio before suggesting a new take** (§3 of the same
+doc; user, 2026-12-04).
+
 Once an episode is published, adding it to `src/data/podcastEpisodes.ts` — so it appears
 under the school's Admissions header — is a separate one-line change.

@@ -234,13 +234,13 @@
   </div>
 
   <h2 id="podcast">Podcast</h2>
-  <p class="intro">Episodes of <em>Charlotte Private School Conversations</em>, built for NotebookLM. Each one re-checks the app's data against the school's live site first, then hands back the source PDF, the talk-show prompt and the upload steps. Coaches may be named; students never are.</p>
+  <p class="intro">Episodes of <em>Charlotte Private School Conversations</em>, built for NotebookLM. Each one re-checks the app's data against the school's live site first, then hands back the source PDF, the talk-show prompt and the upload steps. Coaches may be named; students never are. Every episode must sound like a real show, not a reading of numbers, so a take is judged on its sound as well as its facts. When only a line or two is wrong, the fix is to cut it from the audio, not to make a new take.</p>
   <div class="list">
     <div class="skill">
       <div class="head"><span class="cmd">/admissions-episode &lt;school&gt;</span><span class="tag">generates files</span></div>
       <p class="job">An episode on how to apply to one school, built from the live values on its admissions pages.</p>
       <dl>
-        <dt>Run it when</dt><dd>You want an admissions episode. Run it fresh each time; the freshness check is the point.</dd>
+        <dt>Run it when</dt><dd>You want an admissions episode. Run it fresh each time; the freshness check is the point. Bring the transcript back and it is checked for facts and for sound.</dd>
         <dt>It never</dt><dd>Edits app code or research data.</dd>
       </dl>
     </div>
@@ -248,7 +248,7 @@
       <div class="head"><span class="cmd">/learning-support-episode &lt;school&gt;</span><span class="tag">generates files</span></div>
       <p class="job">An episode on one school's Learning Support area, with every fee, name, email and phone number rewritten out of the source for audio.</p>
       <dl>
-        <dt>Run it when</dt><dd>The school's Learning Support area has shipped. It also judges a transcript you bring back and writes the next prompt version.</dd>
+        <dt>Run it when</dt><dd>The school's Learning Support area has shipped. It also judges a transcript you bring back, for facts and for sound, and either cuts a bad line from the audio or writes the next prompt version.</dd>
         <dt>It never</dt><dd>Edits app code or research data.</dd>
       </dl>
     </div>
@@ -256,7 +256,7 @@
       <div class="head"><span class="cmd">/cup-episode &lt;division&gt;</span><span class="tag">generates files</span></div>
       <p class="job">An episode on one Wells Fargo Cup division (NCISAA 4A, 3A, 2A or NCHSAA 6A), with hosts covering it like a championship race. Re-checks the ledger against the association's standings and stops on any mismatch.</p>
       <dl>
-        <dt>Run it when</dt><dd>You want a Cup episode, or you bring back a Cup transcript to check.</dd>
+        <dt>Run it when</dt><dd>You want a Cup episode, or you bring back a Cup transcript to check. A line or two wrong is cut from the audio rather than regenerated.</dd>
         <dt>It never</dt><dd>Edits the ledger, a card or app code.</dd>
       </dl>
     </div>
@@ -297,6 +297,7 @@
     <li><strong>Ingestion enriches data and never changes the UX.</strong> A new card, tile, section or Compare row needs your approval, is designed in the design project first (the Claude artifact <em>Charlotte School Compare Website Design</em>, moved there from Claude Design on December 4, 2026), built to that design, then re-captured from the built app. If the project cannot be reached, the work stops until the Claude artifacts connector is reconnected.</li>
     <li><strong>English first, then nine locales.</strong> Any plan touching user-facing text stops after the English for your review before translating.</li>
     <li><strong>Only a school's own official pages are evidence</strong> of what it publishes. Figures are copied char-for-char, percentages are whole numbers, and a citation carries its URL.</li>
+    <li><strong>Every episode sounds like a real show</strong>, and a near-final take is fixed by editing its audio, not by regenerating. The method is in <code>.claude/docs/episode-craft.md</code>.</li>
     <li><strong>The site is rated E.</strong> A school's statement on human sexuality is never carried, anywhere.</li>
   </ul>
 

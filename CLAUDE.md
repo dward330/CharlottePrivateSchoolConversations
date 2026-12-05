@@ -21,7 +21,7 @@ _Placeholder description — more detail to be added as the project develops._
   artifact** (user, 2026-12-03, standing rule): the user reads the skills through
   <https://claude.ai/artifact/12e54aoCPJaaWMctRFnkEV>, whose source is committed at
   [`.claude/docs/skills-guide.html`](.claude/docs/skills-guide.html). Edit that file, republish
-  it to that URL with the Artifact tool, and commit it in the same PR. The procedure is in
+  it to that URL through the Claude artifacts connector, and commit it in the same PR. The procedure is in
   `SKILLS.md` under *Maintaining this index*.
 - `.claude/plans/` — implementation plans (one `.md` per feature) plus `INDEX.md`
 - `source-material/` — raw reference files. Bulky/original files (PDFs, spreadsheets) are
@@ -467,6 +467,24 @@ The talk-show rule is in tension with the invention rules: "share their ideas" i
 descriptive phrase turns into an invented claim about a school. So the prompt always pairs it
 with "opinions voiced as opinions, every fact from the source", and a take is still checked
 claim by claim against the source PDF before publishing.
+
+**Two more standing rules (user, 2026-12-04), set after the eleven-school NC admit-rate
+episode took six takes:**
+
+- **Every episode sounds like a real show, not a recital of numbers.** Accuracy is the
+  floor, not the goal: take 4 had every figure right and still lost to take 6, which
+  explained the numbers. So a take is judged on its sound as well as its facts. The hosts
+  explain *how* a number works in everyday words (a pooled rate as a tug of war, admitted
+  versus enrolled as a shopping cart) and never *why* a school or university shows a pattern.
+  The second is where invented claims came from.
+- **A near-final take is fixed by editing its audio, not by regenerating.** When a line or
+  two is wrong, cut it from the audio. A new take puts every verified figure back to chance.
+  The splice uses only tools macOS already has, and the edited file goes beside the
+  original.
+
+The prompt levers, the checklist for judging a take and the editing method are in
+[`.claude/docs/episode-craft.md`](.claude/docs/episode-craft.md). All three episode skills
+point to it.
 
 **`/episode-ideas` suggests what to make next.** It ranks new episode ideas from what the
 app holds, parent-demand research (Reddit, local forums and press) and the calendar, and it

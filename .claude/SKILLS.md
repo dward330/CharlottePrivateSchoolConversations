@@ -389,7 +389,8 @@ the Top 6, or deploy.
 
 **Turn one school's admissions process into a podcast episode.**
 
-`.claude/commands/admissions-episode.md` · added 2026-09-06 · updated 2026-10-12
+`.claude/commands/admissions-episode.md` · added 2026-09-06 · updated 2026-12-04 ·
+supporting doc: `.claude/docs/episode-craft.md`
 *A slash command rather than a skill directory — the only one so far.*
 
 Produces the PDF, the prompt and the upload steps for an episode of *Charlotte Private
@@ -406,6 +407,11 @@ School Conversations* that walks a parent through **how to actually apply** to o
 > aloud, the exact opening "Welcome to another episode of Charlotte Private School
 > Conversations.", and charlotteschoolinsights.com named as a great resource to learn more.
 > See the Podcast episode standard in `CLAUDE.md`.
+
+> **🎚️ It must sound like a show, and a near-final take is fixed in the audio** (user,
+> 2026-12-04). A take is judged on its sound as well as its facts, and one or two wrong lines
+> are cut from the audio rather than regenerated. Prompt levers, the judging checklist and the
+> editing method: [`.claude/docs/episode-craft.md`](docs/episode-craft.md).
 
 > **⚠️ NotebookLM drops hedges and conditionals.** A correct PDF does **not** mean a correct
 > episode — diff the episode's *claims* against the PDF, and regenerate **all** schools
@@ -515,8 +521,9 @@ evidence, or add a card without the user's approval.
 
 **Turn one school's Learning Support & Student Services area into a podcast episode.**
 
-`.claude/skills/learning-support-episode/SKILL.md` · added 2026-10-25 · generator:
-`scripts/gen_learning_episode.mjs` (`npm run report:learning`)
+`.claude/skills/learning-support-episode/SKILL.md` · added 2026-10-25 · updated 2026-12-04 ·
+generator: `scripts/gen_learning_episode.mjs` (`npm run report:learning`) · supporting doc:
+`.claude/docs/episode-craft.md`
 
 The repeatable form of the hand-built Global Exposure episodes, for schools whose Learning
 Support area has already shipped. It produces the NotebookLM source PDF and the talk-show
@@ -529,7 +536,13 @@ prompt in `reports/learning-support/` (gitignored), then judges the takes the us
    and staff name is rewritten (`--skeleton` writes a starter file)
 4. School notes (pronunciations, 2–4 must-land lines), then the build, under the 4,900-char prompt budget
 5. Hands over the files, the NotebookLM steps and the traps to listen for
-6. Judges each transcript against the PDF text and writes `Prompt v2`, v3… by hand
+6. Judges each transcript against the PDF text **and on how it sounds**; offers an audio
+   edit for a line or two, otherwise writes `Prompt v2`, v3… by hand
+
+> **🎚️ It must sound like a show, and a near-final take is fixed in the audio** (user,
+> 2026-12-04). A take is judged on its sound as well as its facts, and one or two wrong lines
+> are cut from the audio rather than regenerated. Prompt levers, the judging checklist and the
+> editing method: [`.claude/docs/episode-craft.md`](docs/episode-craft.md).
 
 > **🧭 The episode follows a parent's questions, not the card order:** big picture → can
 > they serve my child → how a need gets noticed → day-to-day support → therapy → wellness
@@ -668,8 +681,9 @@ Cup for <school>", "add the next school to the Cup card".
 **Turn one Wells Fargo Cup division (NCISAA 4A, 3A, 2A or NCHSAA 6A) into a podcast
 episode, with hosts who bring a sports network's championship energy.**
 
-`.claude/skills/cup-episode/SKILL.md` · added 2026-11-06 · generator:
-`scripts/gen_cup_episode.mjs` (`npm run report:cup`)
+`.claude/skills/cup-episode/SKILL.md` · added 2026-11-06 · updated 2026-12-04 · generator:
+`scripts/gen_cup_episode.mjs` (`npm run report:cup`) · supporting doc:
+`.claude/docs/episode-craft.md`
 
 The sports counterpart of `learning-support-episode`. It reads the shared Cup ledger and the
 roster schools' sports cards, and produces the NotebookLM source PDF and the talk-show prompt
@@ -685,7 +699,13 @@ in `reports/wells-fargo-cup/` (gitignored), then judges the takes the user bring
 5. **The name gate.** The generator exits 3 until every student or pro name is rewritten
    (`--skeleton` writes a starter file). Then notes and the build, under the 4,900-char budget.
 6. Hands over the files, the NotebookLM steps (**Length: Longer**) and the traps to listen for.
-7. Judges each transcript against the PDF text and writes `Prompt v2`, v3… by hand.
+7. Judges each transcript against the PDF text **and on how it sounds**; offers an audio
+   edit for a line or two, otherwise writes `Prompt v2`, v3… by hand.
+
+> **🎚️ It must sound like a show, and a near-final take is fixed in the audio** (user,
+> 2026-12-04). A take is judged on its sound as well as its facts, and one or two wrong lines
+> are cut from the audio rather than regenerated. Prompt levers, the judging checklist and the
+> editing method: [`.claude/docs/episode-craft.md`](docs/episode-craft.md).
 
 > **🧭 The episode order:** what the Cup is → how points work → the whole field and six
 > seasons of champions → where it stands right now (only with live rows) → one segment per
@@ -1102,9 +1122,11 @@ How to update it:
    committed so any session can republish it. Keep the entry's shape: command, job line, then
    *Run it when* / *It produces* / *It never*. Put a new skill in the group its purpose fits,
    and keep the count in the lede and the footer and the footer's date current.
-2. Republish with the Artifact tool: `action: "publish"`, `file_path` set to that file, `url`
-   set to the artifact link above (a publish without `url` makes a second artifact, which is
-   wrong). Read the artifact first in a session that has not published it yet.
+2. Republish through the Claude artifacts connector (`mcp__claude-artifacts__*`).
+   `get_artifact` on the link above gives the slug and the live version. The live page is
+   the source file inside a standard wrapper, so for a change of a few lines apply the same
+   edits with `edit_version` (base version from `read_artifact`, which marks a partial read
+   `#part`). Never create a new artifact: the link above is the one the user reads.
 3. Commit the source in the same PR as the skill change.
 
 The artifact is a reading guide; this file stays the register with the per-step tables and
