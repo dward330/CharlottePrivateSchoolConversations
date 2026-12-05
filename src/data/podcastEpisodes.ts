@@ -24,7 +24,7 @@
  */
 
 export type PodcastEpisode = {
-  /** Episode number in the show, 1–48. */
+  /** Episode number in the show, 1–49. */
   id: number
   /**
    * The condensed form, shown in the popover's episode list. The published
@@ -48,7 +48,7 @@ export const SHOW_APPLE_URL =
   'https://podcasts.apple.com/us/podcast/charlotte-private-school-conversations/id1894103555'
 
 /**
- * All 32 Season 1 episodes plus the Season 2 episodes (33–48), in id order.
+ * All 32 Season 1 episodes plus the Season 2 episodes (33–49), in id order.
  *
  * The mapping comes from each episode's own title and description in the show's
  * episode guide — every one names the schools it covers explicitly, so nothing
@@ -721,6 +721,34 @@ export const EPISODES: PodcastEpisode[] = [
       'https://podcasts.apple.com/us/podcast/charlotte-private-school-conversations/id1894103555?i=1000804236106',
     schools: ['trinity-episcopal'],
     researchArea: 'high-school-placement',
+  },
+  {
+    id: 49,
+    // The eleven-school NC public university admit-rate episode (user, 2026-12-04):
+    // every high school's Fall 2026 admit rate, with counts, at the Top 6, the
+    // five-falls-together check, who enrolled and each school's hardest university.
+    // Take 6 of the v6 prompt, with one sentence cut from the audio.
+    title: '11 Schools: NC Public University Admit Rates',
+    // Published: "11 Private High Schools - College Support - Your School's Real Admission Rate (Fall 2026) at UNC-Chapel Hill, NC State and Other Top NC Public Universities"
+    fullTitle:
+      "11 Private High Schools - College Support - Your School's Real Admission Rate (Fall 2026) at UNC-Chapel Hill, NC State and Other Top NC Public Universities",
+    spotifyUrl: 'https://open.spotify.com/episode/2ZytxQ7KHXWOgowsso6V9M',
+    appleUrl:
+      'https://podcasts.apple.com/us/podcast/charlotte-private-school-conversations/id1894103555?i=1000805819734',
+    schools: [
+      'providence-day',
+      'charlotte-country-day',
+      'charlotte-latin',
+      'charlotte-catholic',
+      'cannon',
+      'covenant-day',
+      'hickory-grove-christian',
+      'charlotte-christian',
+      'carmel-christian',
+      'davidson-day',
+      'gaston-day',
+    ],
+    researchArea: 'college-support',
   },
 ]
 
