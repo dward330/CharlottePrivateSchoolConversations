@@ -1,7 +1,7 @@
 ---
 name: k8compare
 title: Trinity Episcopal and Charlotte Prep join Compare on Summer Programs, After School and Financial Aid & Tuition, and a tuition row a school's grades cannot have says so
-status: english-done
+status: implemented
 phases: 2
 created: 2026-12-06
 branch: feat/k8compare
@@ -591,3 +591,60 @@ carries the three capture commands and the Inventory rows.
 **Fixed, not re-reviewed:** the pass-2 rewording in `consistency-self-scan/SKILL.md`.
 **Open:** none. Also noted by pass 2, outside the fix diff: a comment at
 `SchoolDetail.tsx:1457` still says Faith is off Compare (stale since `faithcompare`).
+
+### Phase 2 (2026-12-06)
+
+**Chrome.** The five `compare.*` keys were added to all nine non-English catalogs after
+`footnoteRest`, in the same order as `en.json`. Each footnote quotes that locale's own two
+chip labels. French, Farsi and Arabic use « », and the other locales use “ ”, as their
+catalogs do. "8" and "9" stay Western digits, as every catalog's chrome already does. In
+Arabic, "row" is السطر because الصف also means "grade".
+
+**Overlay.** `i18n_splice_work.mjs --topic metric-values` (aidsources precedent) kept 1,078
+translations per locale, added 37 strings and dropped 1, the old "five … five" note. The
+extract first stopped on four unclassified paths, so `scripts/i18n_fields.mjs` gained the
+following (a deviation, since the plan did not foresee it):
+- `values`, `subs` and `tileBasis` for `charlotte-prep`;
+- `quals.charlotte-prep.kind` as skip. Without it, Prep's qual kind (`scope`, `official`,
+  `range`) would have been extracted as prose and translated. The kind is an enum key into
+  `compare.qual.*`.
+- `needsDivisions[]` as skip, also an enum.
+
+**What the 37 strings hold:**
+- The 10 bare figures copy their English byte for byte.
+- `/mo` and `/yr` take each locale's existing suffix.
+- The sub-lines, the age values and Prep's tile basis follow each locale's existing renderings
+  of the same shape.
+- The reworded note is the shipped translation with only its count changed.
+- In `fr` and `ar`, Trinity's `7:45 AM–5:30 PM` is written in the form the other cells on that
+  row already use (`7:45 a.m.–5:30 p.m.`, `صباحًا … مساءً`). The other seven locales keep the
+  English, as their neighbors on that row do.
+- No `$a–$b` money range appears, so the right-to-left range rule did not apply.
+
+**Checks:**
+- Passed: `check:chrome` (no key awaiting translation), `check:runtime` and `check:live`
+  (green again), `check:hashes`, `check:dates`, `check:moneytext`, `check:bidi`,
+  `check:currency`, `check:money`, `check:fa`, `check:fr`, `check:hi`, and `check:sepdrift`
+  for all nine locales.
+- `check:digits`: 333 units compared, 0 to review.
+- `i18n:leaks`: no new metric-values entry flagged in any locale.
+- `npm run build`: passes.
+- `check_work_integrity.mjs` reports metric-values as "1079 → 1115 strings" in each locale.
+  The check joins entries by index and expects an unchanged count, so any splice trips it and
+  it then skips that file's per-entry and foreign-script checks. I ran the same assertions
+  joined by stamp instead. They were clean: every kept translation unchanged, every new entry
+  in its own script, and no new prose identical across `es`/`ht`/`fr`/`it`.
+- `check_bn_numerals` flags 2 Bangla-digit strings. Both are already on `main`
+  (`course-offerings`, `metric-values` Course Offerings note), so this plan did not add them.
+
+**Browser (Claude in Chrome, the preview of this build):**
+- Financial Aid Compare with Charlotte Catholic, Latin, Trinity and Prep, in `es`, `hi` and
+  `fa`: the chips, tips, footnote and translated tips all render. Money is localized at render
+  (`476.679 US$` in es). Hindi regroups the tip figures at render (`$21,39,114`) while the data
+  stays 3-3-3. Farsi lays out right-to-left, with the chip and footnote in Persian.
+- Trinity's page in `hi`: four Compare buttons, translated tiles (`$380/माह`), and no
+  `undefined`, `NaN` or `{{`.
+- The browser's stored `csc.lang` was put back to `fa` afterwards.
+- `audit:moneyrender` (full sweep, `es`/`fr`) and `audit:daterender` (full sweep, all nine
+  locales): both clean. The one date item from Phase 1, Prep's aid tip ("June 2025"), is
+  gone now that the tip is translated.

@@ -410,6 +410,7 @@ export const PATH_OVERRIDES = new Map([
   ['values.hickory-grove-christian', true],
   ['values.gaston-day', true],
   ['values.trinity-episcopal', true],
+  ['values.charlotte-prep', true],
   // The second display line under a value (metricValues.ts `subs`) — same money
   // in the other billing period, e.g. "≈$3,250/yr" under "$325/mo". Same shape and
   // same reason as `values` above: the digits round-trip untouched, but the `/yr`
@@ -427,6 +428,7 @@ export const PATH_OVERRIDES = new Map([
   ['subs.hickory-grove-christian', true],
   ['subs.gaston-day', true],
   ['subs.trinity-episcopal', true],
+  ['subs.charlotte-prep', true],
   // The school-page tile's basis line (metricValues.ts `tileBasis`, plan
   // consistency3 LAT-13): a phrase a parent reads ("TK/K · 5 days to 6:00 p.m. ·
   // $4,650 a semester"), keyed per slug for the same reason as `subs`.
@@ -441,6 +443,7 @@ export const PATH_OVERRIDES = new Map([
   ['tileBasis.carmel-christian', true],
   ['tileBasis.hickory-grove-christian', true],
   ['tileBasis.gaston-day', true],
+  ['tileBasis.charlotte-prep', true],
   // Per-cell provenance tooltips (metricValues.ts `quals`). The `.text` leaf is
   // prose (translated); the `.kind` leaf is an ENUM KEY resolved through the
   // locale catalogs (compare.qual.*), NOT display text — it must NOT be extracted.
@@ -503,9 +506,15 @@ export const PATH_OVERRIDES = new Map([
   ['quals.carmel-christian.kind', false],
   ['quals.hickory-grove-christian.kind', false],
   ['quals.gaston-day.kind', false],
-  // Trinity Episcopal (K–8) is a Compare column on Faith & Spiritual Life only
-  // (plan faithcompare), so it has values, subs and quals but no tile or scores.
+  // The two K–8 schools are Compare columns on the four COMPARE_K8_TOPICS (Faith,
+  // plans faithcompare and k8compare; Summer, After School and Financial Aid, plan
+  // k8compare), so they carry values, subs and quals, and Prep one tileBasis.
   ['quals.trinity-episcopal.kind', false],
+  ['quals.charlotte-prep.kind', false],
+  // `needsDivisions` (metricValues.ts, plan k8compare) — the school divisions a row
+  // needs ('lower' | 'middle' | 'upper'), an ENUM read by Compare to draw "Ends at
+  // grade 8" / "Starts at grade 9". Never display text.
+  ['needsDivisions[]', false],
   // Course Offerings. Classified from an ENUMERATION of every distinct value in
   // the module, not from the leaf names — the lesson of the three College
   // Support splits.
