@@ -5,7 +5,7 @@ status: implemented
 phases: 2
 created: 2026-12-06
 branch: feat/k8compare
-prs: []
+prs: [564]
 ---
 
 # Trinity Episcopal and Charlotte Prep join Compare on Summer Programs, After School and Financial Aid & Tuition
