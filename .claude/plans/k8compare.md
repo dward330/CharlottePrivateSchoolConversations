@@ -1,7 +1,7 @@
 ---
 name: k8compare
 title: Trinity Episcopal and Charlotte Prep join Compare on Summer Programs, After School and Financial Aid & Tuition, and a tuition row a school's grades cannot have says so
-status: in-progress
+status: english-done
 phases: 2
 created: 2026-12-06
 branch: feat/k8compare
@@ -552,3 +552,42 @@ buttons and tiles, 2026-12-06.
   and passed.
 - **The Compare lede reads "13 schools" on the three topics** (it counts the topic's picker);
   the design mock kept the captured "11 schools". Derived, so left as built.
+
+**Audits.** `audit:moneyrender` (full sweep, the change touches render code): clean in `es` and
+`fr`. `audit:daterender` (full sweep): one site per locale, Prep's new `aid-awarded` tip
+("…fiscal year ending June 2025…"), English because Phase 1 adds English only. It is
+metric-values prose, so Phase 2's translation clears it; no field needs promoting.
+
+**Design re-capture (step 15).** Re-captured from the built app at `cd51b5ba`, after the
+review fixes: the three Compare pages with every school selected, unfolded, and *School Page
+(K-8)*, plus `app-css/` chunks 2–4. All seven verified ✓ byte for byte. `design-sync.md`
+carries the three capture commands and the Inventory rows.
+
+### Adversarial review 2026-12-06
+
+**Pass 1:** 10 found, 7 confirmed, 3 rejected, 7 fixed, 0 declined.
+
+- R1 (#1, must-fix) leader tint landed on K–8 cells (Trinity's 31% aid share): fixed, the
+  tint ranks only schools with a high school.
+- R2 (#2, must-fix) DATA-SCHEMA.md Camp categories counted over 11 (`sports 12/11`): fixed,
+  counted over the matrix's own 13.
+- R3 design not re-captured: rejected, step 15 was scheduled after the review fixes.
+- R4 (#3, should-fix) Prep's `summer-care-span` qual lacked "the last season the school
+  published": fixed.
+- R5 (#4, should-fix) Trinity's `aftercare-cost` qual claimed the rate "does not change with
+  days a week": fixed to "the school publishes no days-a-week pricing".
+- R6 (#5, should-fix) stale "K–8 off Compare" wording in two skills, two scripts' comments and
+  two `Compare.tsx` comments: fixed (SKILLS.md dates bumped; the Skills Guide needed no change).
+- R7 (#6, minor) `spanNaKey` between `agePointOf` and its doc comment: fixed.
+- R8 `Division` undefined in the schema doc: rejected, §4's paragraph lists the values.
+- R9 a new R8 report pair: rejected, report only and the figures agree.
+- R10 (#7, minor) Junior Counselor called "not a kind of camp" while counted: fixed (comment).
+
+**Pass 2 (fix diff `3140afa4..cd51b5ba`):** 1 found, 1 confirmed, 0 rejected, 1 fixed.
+
+- #1 (minor) the consistency-scan K–8 line said stat tiles "only" on the four topics, but
+  Admissions and High School Placement have stat bands: fixed, reworded.
+
+**Fixed, not re-reviewed:** the pass-2 rewording in `consistency-self-scan/SKILL.md`.
+**Open:** none. Also noted by pass 2, outside the fix diff: a comment at
+`SchoolDetail.tsx:1457` still says Faith is off Compare (stale since `faithcompare`).
