@@ -1454,7 +1454,9 @@ export function SchoolDetail({ slug }: { slug: string }) {
                 )}
 
                 {/* Faith & Spiritual Life: the lead line, then its stat band —
-                    the topic's own data, off Compare. */}
+                    the topic's own data. The area is on Compare through its eleven
+                    Key-stats rows (plan faithcompare), but this band reads the faith
+                    module, not metricValues. */}
                 {ready && t.slug === 'faith-spiritual-life' && faith && (
                   <>
                     <FaithLifeLead program={faith} />
