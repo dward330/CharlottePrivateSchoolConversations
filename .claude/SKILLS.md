@@ -7,7 +7,7 @@
 > materially changed gets recorded here **in the same PR that changes it** — see
 > [Maintaining this index](#maintaining) at the bottom.
 
-**19 active** · 0 retired · Last updated **2026-12-04**
+**19 active** · 0 retired · Last updated **2026-12-06**
 
 ---
 
@@ -72,7 +72,7 @@ choice, the design and the `/plan` to the user).
 
 **Assess a candidate school, then hand off to `/plan`.**
 
-`.claude/skills/add-school/SKILL.md` · added 2026-08-15 · updated 2026-11-30 (the eleven Faith & Spiritual Life Compare rows are out of the floor, and a K–8 faith school is a Compare column on that topic only; plan `faithcompare`; earlier, 2026-11-25: brief carries the three Read Reviews links, says how each site is checked, and asks for each box's reviewer audience)
+`.claude/skills/add-school/SKILL.md` · added 2026-08-15 · updated 2026-12-06 (a K–8 school is also a Compare column on Summer Programs, After School and Financial Aid & Tuition and owes those cells in the brief, never as gate criteria; a 9–12 school sets `hasLowerGrades: false`; plan `k8compare`; 2026-11-30: the eleven Faith & Spiritual Life Compare rows are out of the floor, and a K–8 faith school is a Compare column on that topic; plan `faithcompare`; earlier, 2026-11-25: brief carries the three Read Reviews links, says how each site is checked, and asks for each box's reviewer audience)
 
 Answers one question before any work starts: **can this school actually be populated
 against the schema the app already has?** A school with a thin public footprint yields a
@@ -101,8 +101,9 @@ expensive to discover at ingest time.
 > School Placement 2026-09-16) and a hardcoded figure went quietly wrong both times.
 
 > **⚑ A K–8 school is gated differently — it has ZERO Compare rows counted toward the floor, by design.**
-> It is excluded from the Compare page (except as a column on Faith & Spiritual Life when it
-> holds that area, rows the floor never counts), so the row axis does not exist and
+> It is excluded from the Compare page except as a column on the four `COMPARE_K8_TOPICS` it
+> holds (Faith & Spiritual Life, Summer Programs, After School, Financial Aid & Tuition),
+> cells the floor never counts and the brief lists as work owed. So the row axis does not exist and
 > applying it fails every K–8 candidate, including the one already shipped. The K–8 gate
 > is the **area axis alone**, over the areas a K–8 school actually has:
 > College Support swapped out, **High School Placement** in — and that area is the one
@@ -834,7 +835,7 @@ a current student without a documented commitment, claim a scholarship, or deplo
 **Scan every school page for places where the app contradicts itself through its own data,
 diagnose each conflict against the live source, and hand the worklist to `/plan`.**
 
-`.claude/skills/consistency-self-scan/SKILL.md` · added 2026-11-21 · updated 2026-11-23 (the developer picks which review findings to fix, and review.md learns "declined" and the student-name rule, plan implreview; eight sweep groups, the brief's student-name rule, plan scangroups); 2026-11-22 (settled S11–S14 and rule R12, plan consistency5; review.md second-pass mode; 2026-11-21: settled ledger; the closing loop) · supporting files: `review.md` (the adversarial reviewer's brief, used by `/implement` step 5b, with a second-pass mode for the fixes),
+`.claude/skills/consistency-self-scan/SKILL.md` · added 2026-11-21 · updated 2026-12-06 (the K–8 sweep group checks the K–8 schools' Compare cells and stat tiles on Faith, Summer, After School and Financial Aid, plan `k8compare`; 2026-11-23: the developer picks which review findings to fix, and review.md learns "declined" and the student-name rule, plan implreview; eight sweep groups, the brief's student-name rule, plan scangroups); 2026-11-22 (settled S11–S14 and rule R12, plan consistency5; review.md second-pass mode; 2026-11-21: settled ledger; the closing loop) · supporting files: `review.md` (the adversarial reviewer's brief, used by `/implement` step 5b, with a second-pass mode for the fixes),
 `brief.md` (the sweep agents' brief, filled per run), `dump_pages.py` (page-text dump of
 `dist/school/*`, copied from `consistency-data/`), `settled.md` (the permanent ledger of settled
 rulings, rule ideas turned down and R8 groups triaged as not a conflict; agents never report
@@ -1035,7 +1036,7 @@ gitignored file.
 **Suggest a ranked list of new research areas, each one backed by what at least two
 schools publish on their own websites.**
 
-`.claude/skills/research-area-ideas/SKILL.md` · added 2026-11-26 · updated 2026-12-04 (a chosen area is designed in the design project, now a Claude artifact, plan `designmove`; 2026-11-26: parent-demand research on Reddit, forums and press, run before the sweep; scored 0–5)
+`.claude/skills/research-area-ideas/SKILL.md` · added 2026-11-26 · updated 2026-12-06 (a K–8 school is on Compare for four topics, plan `k8compare`; 2026-12-04: a chosen area is designed in the design project, now a Claude artifact, plan `designmove`; 2026-11-26: parent-demand research on Reddit, forums and press, run before the sweep; scored 0–5)
 
 The research-side twin of `episode-ideas`. With no scope it sweeps every roster school and
 returns up to 10 ideas, and fewer when fewer clear the bar.

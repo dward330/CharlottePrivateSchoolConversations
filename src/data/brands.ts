@@ -75,12 +75,23 @@
 //
 // What it drives: a school with no 9th-12th grade is excluded from the Compare
 // page (see `comparableSchools` in lib/manifest.ts) and shows no per-topic
-// Compare button on its own dossier, except on a holder-default topic it holds
-// (Faith & Spiritual Life, plan `faithcompare`). A research area that ONLY such
+// Compare button on its own dossier, except on a COMPARE_K8_TOPICS topic it
+// holds (Faith & Spiritual Life, plan `faithcompare`; Summer Programs, After
+// School and Financial Aid & Tuition, plan `k8compare`). There its tuition
+// cells for grades 9-12 render "Ends at grade 8". A research area that ONLY such
 // schools hold therefore has no Compare topic pill or home "What you can
 // compare" cell either (see `comparableTopics`). It is NOT what hides College
 // Support or shows High School Placement — those follow the standing
 // absence-not-emptiness rule and need no flag at all.
+//
+// `hasLowerGrades` is the mirror flag, FALSE only for a school that STARTS at
+// grade 9 (Charlotte Catholic, plan `k8compare`, user 2026-12-06). It is opt-in
+// to the exception in the same way and lives here for the same reason: the
+// ingest would erase it from schools.json. What it drives: on Compare, a row
+// that needs a Lower or Middle School (`needsDivisions` in metricValues.ts)
+// renders "Starts at grade 9" for that school instead of N/A, through
+// `missingDivisions` in lib/manifest.ts. `check:tuition` holds both flags to
+// the school's published tuition bands, so a flag cannot disagree with them.
 
 export type Brand = {
   color: string
@@ -89,6 +100,7 @@ export type Brand = {
   welcomeVideoUrl?: string
   homepageUrl?: string
   hasHighSchool?: boolean
+  hasLowerGrades?: boolean
 }
 
 export const BRANDS: Record<string, Brand> = {
@@ -131,6 +143,8 @@ export const BRANDS: Record<string, Brand> = {
     city: 'Charlotte',
     homepageUrl: 'https://www.charlottecatholic.org/',
     welcomeVideoUrl: 'https://www.youtube.com/embed/mk06OtSv9ps', // user-chosen, 2026-08-18
+    // A 9-12 school: no Lower or Middle School (plan k8compare).
+    hasLowerGrades: false,
   },
   'charlotte-christian': {
     color: '#1e40af', // Knights — royal blue & white

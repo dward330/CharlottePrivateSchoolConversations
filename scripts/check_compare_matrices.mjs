@@ -10,7 +10,8 @@
 // thin. This check is what makes that loud.
 //
 //   exit 1  a club category label, summer filter label or course department
-//           name on a comparable school that its alias table lacks
+//           name on a comparable school (for summer, also a PreK-8 school that
+//           holds Summer Programs, plan `k8compare`) that its alias table lacks
 //   exit 1  an arts claim whose cite is not a substring of that school's
 //           src/data/artsPrograms/<slug>.ts, or whose `{ course }` is not an
 //           exact course title in that division of courseOfferings.ts, or whose
@@ -58,6 +59,14 @@ export async function loadComparableMatrices() {
   const manifest = JSON.parse(readFileSync(path.join(ROOT, 'src/data/schools.json'), 'utf8'))
   const { BRANDS } = await imp('src/data/brands.ts')
   const slugs = manifest.schools.map((s) => s.slug).filter((slug) => BRANDS[slug]?.hasHighSchool !== false)
+  /* The summer matrix also holds the PreK-8 schools that research Summer
+     Programs, matching CompareSummerRows.tsx, which builds from
+     `compareSchoolsFor('summer-programs')` (plan `k8compare`; the topic is in
+     COMPARE_K8_TOPICS in src/lib/manifest.ts, which cannot load under plain
+     Node because it imports schools.json). Manifest order, like the picker. */
+  const holdsSummer = (slug) =>
+    manifest.matrix.some((m) => m.topic_slug === 'summer-programs' && m.school_slug === slug && m.doc_count > 0)
+  const summerSlugs = manifest.schools.map((s) => s.slug).filter((slug) => slugs.includes(slug) || holdsSummer(slug))
 
   const { buildArtsMatrix, ART_KEYS, ART_GROUPS } = await imp('src/lib/artsMatrix.ts')
   const { ARTS_MATRIX, ARTS_UNKNOWN_DIVISIONS } = await imp(ARTS_TABLE)
@@ -74,10 +83,11 @@ export async function loadComparableMatrices() {
     const a = await firstExport(path.join(ARTS_DIR, `${slug}.ts`))
     hasArts[slug] = a != null
     if (a != null) artsText[slug] = readFileSync(path.join(ROOT, ARTS_DIR, `${slug}.ts`), 'utf8')
-    summer[slug] = await firstExport(path.join(SUMMER_DIR, `${slug}.ts`))
   }
+  for (const slug of summerSlugs) summer[slug] = await firstExport(path.join(SUMMER_DIR, `${slug}.ts`))
   return {
     slugs,
+    summerSlugs,
     arts: { matrix: buildArtsMatrix(hasArts, ARTS_MATRIX, ARTS_UNKNOWN_DIVISIONS), text: artsText, keys: ART_KEYS, groups: ART_GROUPS },
     courses: { matrix: buildCourseMatrix(Object.fromEntries(slugs.map((s) => [s, courseOfferings(s)]))), subjectKeys: SUBJECT_KEYS, languageKeys: LANGUAGE_KEYS },
     clubs: { matrix: buildClubsMatrix(Object.fromEntries(slugs.map((s) => [s, clubCatalog(s)]))), keys: CLUB_ROW_KEYS },
@@ -93,7 +103,7 @@ function printTable(title, rows, slugs) {
 }
 
 async function main() {
-  const { slugs, arts, courses, clubs, summer } = await loadComparableMatrices()
+  const { slugs, summerSlugs, arts, courses, clubs, summer } = await loadComparableMatrices()
   const en = JSON.parse(readFileSync(path.join(ROOT, 'src/locales/en.json'), 'utf8'))
   const failures = []
   const notes = []
@@ -173,18 +183,18 @@ async function main() {
     printTable('Subjects by division', courses.matrix.subjects, slugs)
     printTable('World languages', courses.matrix.languages, slugs)
     printTable('Club categories', clubs.matrix.rows, slugs)
-    printTable('Camp categories', summer.matrix.rows, slugs)
+    printTable('Camp categories', summer.matrix.rows, summerSlugs)
     console.log('\nLanguage matches (every title that produced a chip):')
     for (const m of courses.matrix.languageMatches) console.log(`  ${m.slug} ${m.division} [${m.department}] ${m.title} → ${m.keys.join(', ')}`)
     console.log()
     for (const n of notes) console.log(`• ${n}`)
   }
 
-  const na = (m) => slugs.filter((s) => m[0]?.cells[s]?.state === 'na')
+  const na = (m, list = slugs) => list.filter((s) => m[0]?.cells[s]?.state === 'na')
   console.log(
     `\ncheck:matrices — ${slugs.length} comparable schools; arts ${arts.matrix.cites.length} cites verified (${courseCites} course titles, ${sourceCites} source-material quotes), ` +
       `courses ${courses.matrix.subjects.length}+${courses.matrix.languages.length} rows, clubs ${clubs.matrix.rows.length} rows (${clubQuotes} source-material quotes), summer ${summer.matrix.rows.length} rows` +
-      `${na(summer.matrix.rows).length ? `; summer N/A: ${na(summer.matrix.rows).join(', ')}` : ''}`,
+      `${na(summer.matrix.rows, summerSlugs).length ? `; summer N/A: ${na(summer.matrix.rows, summerSlugs).join(', ')}` : ''}`,
   )
   if (failures.length) {
     for (const f of failures) console.error(`✗ ${f}`)

@@ -1,6 +1,6 @@
 import { useMemo } from 'react'
 import { useTranslation } from 'react-i18next'
-import { comparableSchools } from '../lib/manifest.ts'
+import { compareSchoolsFor } from '../lib/manifest.ts'
 import { sortRowsByLabel, type MatrixCell, type MatrixDisplayGroup } from '../lib/compareMatrix.ts'
 import { CompareMatrixRows, stateTip, useLang } from './CompareMatrixRows.tsx'
 import { summerProgram } from '../data/summerPrograms.ts'
@@ -9,8 +9,11 @@ import { buildSummerMatrix, SUMMER_CATALOG_NOTES } from '../lib/summerMatrix.ts'
 /** Compare › Summer Programs, "Camp categories": each school's published filters mapped to canonical rows. */
 type Col = { slug: string; name: string }
 
+/* Built from the schools the Summer Programs picker offers, so the PreK-8
+   schools that hold the area have their column here too (plan `k8compare`).
+   check:matrices builds the same list. */
 const SUMMER = buildSummerMatrix(
-  Object.fromEntries(comparableSchools.map((s) => [s.slug, summerProgram(s.slug)])),
+  Object.fromEntries(compareSchoolsFor('summer-programs').map((s) => [s.slug, summerProgram(s.slug)])),
 )
 
 export function CompareSummerRows({ cols }: { cols: Col[] }) {

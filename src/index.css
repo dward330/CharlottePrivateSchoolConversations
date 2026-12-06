@@ -2601,6 +2601,25 @@ table.compare-pin-table thead th { position: static; }   /* keep .corner's left-
 .cell.gap .qual-dot { background: color-mix(in srgb, var(--text) 45%, var(--bg)); }
 .qual:hover .mark-gap,
 .qual:focus-visible .mark-gap { border-color: var(--text); }
+/* A row this school's grades cannot have ("Ends at grade 8" for a PreK-8
+   school on a high-school tuition row, "Starts at grade 9" for a 9-12 school
+   on a Lower or Middle School one; plan `k8compare`). The .mark-gap type scale
+   with NO border and a muted solid tint, so it reads as a fact about the
+   school: not a gap (the dashed chip) and not research to come (N/A). */
+.mark-span-na {
+  display: inline-block;
+  font-family: var(--heading);
+  font-weight: 600;
+  font-size: 11px;
+  line-height: 1.4;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  padding: 2px 8px;
+  border-radius: 2px;
+  white-space: nowrap;
+  background: color-mix(in srgb, var(--text) 7%, var(--bg));
+  color: color-mix(in srgb, var(--text) 62%, var(--bg));
+}
 /* Secondary line under a figure — the same money in the other billing period.
    Quieter than .mark-val so the cell still reads as one number with a gloss. */
 .mark-sub {
@@ -6622,6 +6641,7 @@ a.cs-college-name:focus-visible {
 :root:is([lang='bn'], [lang='te'], [lang='fa'], [lang='hi'], [lang='ar']) .ls-group-name,
 :root:is([lang='bn'], [lang='te'], [lang='fa'], [lang='hi'], [lang='ar']) .ls-code,
 :root:is([lang='bn'], [lang='te'], [lang='fa'], [lang='hi'], [lang='ar']) .mark-gap,
+:root:is([lang='bn'], [lang='te'], [lang='fa'], [lang='hi'], [lang='ar']) .mark-span-na,
 :root:is([lang='bn'], [lang='te'], [lang='fa'], [lang='hi'], [lang='ar']) .lang-row-label,
 :root:is([lang='bn'], [lang='te'], [lang='fa'], [lang='hi'], [lang='ar']) .lang-soon {
   letter-spacing: 0;

@@ -134,9 +134,12 @@ K–8 school has no College Support, so `total − 1` is the real ceiling for ei
 
 **⛔ A K–8 SCHOOL IS GATED ON AREAS ALONE.** It is excluded from the Compare page
 (`hasHighSchool: false`), so it has **zero Compare rows counted toward the floor, by
-design**, and applying the row axis fails every K–8 candidate, including Trinity. The one
-exception is Faith & Spiritual Life, where a K–8 school that holds the area is a Compare
-column (plan `faithcompare`); those rows are out of the floor anyway. `coverage_floor.mjs` already knows
+design**, and applying the row axis fails every K–8 candidate, including Trinity. The
+exceptions are the four `COMPARE_K8_TOPICS`: Faith & Spiritual Life (plan `faithcompare`),
+Summer Programs, After School and Financial Aid & Tuition (plan `k8compare`, 2026-12-06),
+where a K–8 school that holds the area is a Compare column and owes those cells. Its four
+high-school tuition rows render "Ends at grade 8". None of those cells counts toward the
+floor. `coverage_floor.mjs` already knows
 this — it lists such a school under "Excluded from the floor" rather than as the weakest.
 The full K–8 shape is **§7 of `DATA-SCHEMA.md`**, which `/add-school` reads first.
 
