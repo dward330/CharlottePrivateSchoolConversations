@@ -9,6 +9,7 @@ import * as covenantDay from './parsers/covenant-day'
 import * as davidsonDay from './parsers/davidson-day'
 import * as gastonDay from './parsers/gaston-day'
 import * as providenceDay from './parsers/providence-day'
+import * as trinityEpiscopal from './parsers/trinity-episcopal'
 
 /**
  * Slug → news source. ONE PARSER PER SCHOOL, deliberately isolated: two schools
@@ -251,6 +252,28 @@ export const NEWS_SOURCES: Record<string, NewsSource> = {
     // Cannon, Covenant Day and Davidson Day, NOT with the genuinely dateless
     // Charlotte Christian. See TRAP 1 in the parser.
     publishedAt: gastonDay.publishedAt,
+  },
+  'trinity-episcopal': {
+    // USER-SUPPLIED 2026-12-06. One HTML board URL serves as both the parse
+    // target and the "All news & media" destination.
+    //
+    // The school's new Finalsite site (fall 2026). Its posts are <li>, not the
+    // <article> every sibling Finalsite board uses; see TRAP 1 in the parser.
+    // The board shows 9 posts behind a script-driven "Load More Posts" button
+    // with no page URL, and one post links to Google Drive (dropped by
+    // `normalizeItems`), so the section shows 8 rows.
+    //
+    // Like every Finalsite school since 2026-12-03, the site answers scripted
+    // fetches with a Cloudflare challenge, intermittently. The relay's 14-day
+    // last-good copy carries the section through a refused fetch.
+    boardUrl: 'https://www.tescharlotte.org/about-us/news',
+    indexUrl: 'https://www.tescharlotte.org/about-us/news',
+    domain: 'tescharlotte.org',
+    parse: trinityEpiscopal.parse,
+    // Needed for the 4 posts with no `div.fsSummary`; og:description is
+    // boilerplate. See TRAP 3 and TRAP 4 in the parser.
+    preview: trinityEpiscopal.preview,
+    // No `publishedAt`: every post publishes a real <time> on the board.
   },
 }
 
