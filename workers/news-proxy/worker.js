@@ -125,6 +125,12 @@ const ALLOWED_HOSTS = [
   // load-bearing: the board's DOM order is not chronological until it lands.
   'gastondayathletics.com',
   'www.gastondayathletics.com',
+  // Charlotte Preparatory School. www 301s to the apex (verified 2026-12-06);
+  // both forms are listed because a redirect between them is invisible until
+  // it 403s. The board carries its own dates and summaries, so this school
+  // costs ONE relay request per uncached visitor, no article fetches.
+  'charlotteprep.org',
+  'www.charlotteprep.org',
 ]
 
 const TIMEOUT_MS = 12_000
