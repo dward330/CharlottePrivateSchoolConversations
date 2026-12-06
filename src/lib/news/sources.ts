@@ -5,6 +5,7 @@ import * as charlotteCatholic from './parsers/charlotte-catholic'
 import * as charlotteChristian from './parsers/charlotte-christian'
 import * as charlotteCountryDay from './parsers/charlotte-country-day'
 import * as charlotteLatin from './parsers/charlotte-latin'
+import * as charlottePrep from './parsers/charlotte-prep'
 import * as covenantDay from './parsers/covenant-day'
 import * as davidsonDay from './parsers/davidson-day'
 import * as gastonDay from './parsers/gaston-day'
@@ -161,6 +162,23 @@ export const NEWS_SOURCES: Record<string, NewsSource> = {
     // Measured 2026-11-01: only adjacent rows are out of date order, so a row
     // whose date fetch fails keeps its place. See TRAP 1 in the parser.
     boardIsChronological: true,
+  },
+  'charlotte-prep': {
+    // USER-SUPPLIED 2026-12-06. One HTML board URL serves as both the parse
+    // target and the "All news & media" destination.
+    //
+    // The app's first SoSimpleCMS board, and the second source (after Carmel
+    // Christian's feed) that carries every rendered field inline: photo, title,
+    // a dated timestamp and a real per-story abstract. Its dates are
+    // midnight-Eastern Unix timestamps, converted to the school's calendar day
+    // so a reader in another zone does not see the day before. See TRAP 1 in
+    // the parser.
+    boardUrl: 'https://charlotteprep.org/community/news',
+    indexUrl: 'https://charlotteprep.org/community/news',
+    domain: 'charlotteprep.org',
+    parse: charlottePrep.parse,
+    // No `preview` and no `publishedAt`: the board publishes both the date and
+    // a genuine summary, so a second pass would only re-fetch text in hand.
   },
   'covenant-day': {
     // USER-SUPPLIED 2026-08-28. The news URL serves as both the parse target and
