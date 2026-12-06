@@ -106,6 +106,14 @@ const ALLOWED_HOSTS = [
   // (1 board + 9 articles = 10 requests per uncached visitor).
   'www.davidsonday.org',
   'davidsonday.org',
+  // Trinity Episcopal School (Charlotte). Both forms listed by convention; the
+  // apex answered only a Cloudflare challenge to curl on 2026-12-06, so its
+  // redirect could not be confirmed. Like the other Finalsite schools it
+  // challenges this relay intermittently, and the KV last-good copy covers that.
+  // The board carries summaries on 5 of 9 posts, so an uncached visitor costs
+  // 1 board + up to 4 article fetches.
+  'www.tescharlotte.org',
+  'tescharlotte.org',
   // Gaston Day School's news board is on its OWN ATHLETICS DOMAIN, not on
   // gastonday.org. Ownership was verified from the site itself, not assumed
   // from the domain name: it serves `<title>News - Gaston Day School</title>`
