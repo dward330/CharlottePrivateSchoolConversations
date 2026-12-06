@@ -126,9 +126,11 @@ const report = schools.map(({ slug, name }) => {
 // THE FLOOR IS DERIVED FROM COMPARABLE SCHOOLS ONLY.
 //
 // A PreK-8 school is excluded from the Compare page (see `comparableSchools`
-// in src/lib/manifest.ts), so it legitimately has NO floor-counted
-// metricValues.ts keys and scores 0/30 here. (Its Faith & Spiritual Life
-// cells, plan `faithcompare`, are in FLOOR_EXCLUDED_TOPICS and never counted.) Letting it into this
+// in src/lib/manifest.ts) on every topic but COMPARE_K8_TOPICS, so it can
+// never fill most floor-counted rows and scored 0/30 here before plan
+// `k8compare`. (Its Faith & Spiritual Life cells, plan `faithcompare`, are in
+// FLOOR_EXCLUDED_TOPICS; its Summer, After School and Financial Aid cells, plan
+// `k8compare`, are real cells but it stays out of this reduction.) Letting it into this
 // reduction makes it "the thinnest shipped school" and derives a 0/30 bar —
 // which is not a low bar, it is NO bar, and /add-school reads this number to
 // decide whether a candidate is worth researching. Verified 2026-09-16 against a
@@ -163,8 +165,9 @@ if (asJson) {
   }
   if (excluded.length) {
     console.log(`\nExcluded from the floor: ${excluded.map((r) => `${r.name} (${r.areas}/${r.topics} areas)`).join(', ')}`)
-    console.log(`— no grades 9-12, so no Compare rows are expected. For these schools the gate is`)
-    console.log(`research-area coverage alone; their 0/${rows.length} is correct and is not a floor.`)
+    console.log(`— no grades 9-12. Their Compare cells (Faith & Spiritual Life, Summer Programs, After School,`)
+    console.log(`Financial Aid & Tuition; COMPARE_K8_TOPICS) exist but never count toward the floor. For these`)
+    console.log(`schools the gate is research-area coverage alone, and their row count is not a floor.`)
   }
   const missingComparable = comparable.filter((r) => r.missing)
   if (missingComparable.length) {

@@ -8,8 +8,11 @@ import {
      holder-default one that is exactly the COMPARABLE list: a PreK-8 school has
      no grades 9-12, so most rows have no referent and `0 / 8` on the Ivy row
      would read as a result rather than an absence (see `comparableSchools` in
-     lib/manifest.ts). On Faith & Spiritual Life it adds the PreK-8 school that
-     holds the area (plan `faithcompare`).
+     lib/manifest.ts). On a COMPARE_K8_TOPICS topic it adds the PreK-8 schools
+     that hold it: Faith & Spiritual Life (plan `faithcompare`), and Summer
+     Programs, After School and Financial Aid & Tuition (plan `k8compare`). A
+     tuition row a school's grades cannot have renders "Ends at grade 8" or
+     "Starts at grade 9" (`missingDivisions`), never N/A.
 
      `pickable` feeds all six uses (the slug allowlist, toggleSchool, the
      columns, the picker pills, and BOTH visible "N schools" counts), so the
@@ -19,6 +22,7 @@ import {
   compareDefaultSlugsFor,
   topicHolders,
   COMPARE_HOLDER_DEFAULT_TOPICS,
+  missingDivisions,
   /* Topics likewise come from the COMPARABLE list: an area only PreK-8 schools
      research has no column to fill once they are excluded. See
      `comparableTopics` in lib/manifest.ts. */
@@ -174,7 +178,13 @@ function numericOf(v: string | null | undefined, ratio = false): number | null {
   // "~100:1" (1001) as lighter than "~23:1" (231).
   const text = ratio ? (v.split(':')[0] ?? v) : v
   const n = parseFloat(text.replace(/[^0-9.-]/g, ''))
-  return Number.isFinite(n) ? n : null
+  if (!Number.isFinite(n)) return null
+  // A magnitude suffix on the leading figure ("$477K" beside "$9.4M") scales
+  // it, so a thousands figure is not ranked as 477 against 9.4 (plan
+  // `k8compare`, Charlotte Prep's aid total). Only a suffix directly after the
+  // first number counts.
+  const mag = /^[^0-9]*\d[\d.,]*\s*([KMB])\b/.exec(text)?.[1]
+  return mag ? n * ({ K: 1e3, M: 1e6, B: 1e9 } as const)[mag as 'K' | 'M' | 'B'] : n
 }
 
 /* "7:00 AM" -> 420 (minutes past midnight). Returns null on anything that is
@@ -235,6 +245,18 @@ function fractionOf(v: string | null | undefined): number | null {
    in that grade turns. Without this the two kinds cannot be ranked against each
    other at all, which is why the old reading scored "JK–Grade 12" as 12 and
    "4–18" as 418. */
+/**
+ * The chrome key for a null cell on a row this school's grades cannot have
+ * (plan `k8compare`): `endsAtGrade8` when the row needs an Upper School the
+ * school lacks, `startsAtGrade9` when it needs a Lower or Middle School. Null
+ * when the row needs nothing the school lacks, so the cell stays N/A.
+ */
+function spanNaKey(slug: string, needs: ValueMetric['needsDivisions']): 'endsAtGrade8' | 'startsAtGrade9' | null {
+  const missing = missingDivisions(slug, needs)
+  if (missing.length === 0) return null
+  return missing.includes('upper') ? 'endsAtGrade8' : 'startsAtGrade9'
+}
+
 function agePointOf(part: string): number | null {
   const t = part.trim()
   // Named early-years bands, in the spellings the data actually uses.
@@ -685,10 +707,11 @@ export function Compare({ topic, schools }: Props) {
                           // A gap marker ("Not stated", "None published") is drawn as the
                           // dashed chip, never in the brand face (plan `faithcompare`).
                           const gap = v != null && isGapCell(vm.key, s.slug)
+                          const spanNa = v == null ? spanNaKey(s.slug, vm.needsDivisions) : null
                           return (
                             <td
                               key={s.slug}
-                              className={v != null ? `cell val${lead ? ' lead' : ''}${vm.textValues ? ' val-text' : ''}${gap ? ' gap' : ''}` : 'cell no'}
+                              className={v != null ? `cell val${lead ? ' lead' : ''}${vm.textValues ? ' val-text' : ''}${gap ? ' gap' : ''}` : spanNa ? 'cell span-na' : 'cell no'}
                               style={{ ['--brand' as string]: brandOf(s.slug).color }}
                             >
                               {v != null ? (
@@ -768,6 +791,14 @@ export function Compare({ topic, schools }: Props) {
                                     </span>
                                   )}
                                 </>
+                              ) : spanNa ? (
+                                /* A row this school's grades cannot have (plan `k8compare`):
+                                   a fact about the school, so neither N/A ("not researched
+                                   yet") nor the dashed NOT STATED chip. Derived from the
+                                   row's `needsDivisions` and the brand flags, never typed. */
+                                <span className="mark-span-na" title={t(`compare.${spanNa}Tip`, { school: s.name })}>
+                                  {t(`compare.${spanNa}`)}
+                                </span>
                               ) : (
                                 <span className="mark-na" title={t('compare.notAvailable')}>{t('compare.na')}</span>
                               )}
@@ -824,6 +855,11 @@ export function Compare({ topic, schools }: Props) {
           <span className="mark-check"><CheckIcon /></span> {t('compare.footnote')}{' '}
           <span className="mark-na">{t('compare.na')}</span> {t('compare.footnoteRest')}
         </p>
+      )}
+      {/* Only when a visible Key-stats cell rendered "Ends at grade 8" or
+          "Starts at grade 9" (plan `k8compare`). */}
+      {valueMetrics.some((vm) => cols.some((s) => (vm.values[s.slug] ?? null) == null && spanNaKey(s.slug, vm.needsDivisions))) && (
+        <p className="table-note">{t('compare.footnoteDivisions')}</p>
       )}
     </div>
   )

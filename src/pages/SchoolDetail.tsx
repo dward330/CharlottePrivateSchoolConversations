@@ -28,6 +28,8 @@ import {
   hasHighSchool,
   COMPARE_DEFERRED_TOPICS,
   COMPARE_HOLDER_DEFAULT_TOPICS,
+  COMPARE_K8_TOPICS,
+  compareSchoolsFor,
   compareDefaultSlugsFor,
 } from '../lib/manifest.ts'
 import { COMPARE_DEFAULT_SCHOOLS } from '../lib/metrics.ts'
@@ -724,19 +726,29 @@ export function SchoolDetail({ slug }: { slug: string }) {
      Filtering through the manifest keeps column order stable and drops the
      duplicate when this school is already one of the six. */
   /* A PreK-8 school is excluded from Compare, so its dossier shows no per-topic
-     Compare button (see `comparableSchools`) except on a holder-default topic
-     it holds (Faith & Spiritual Life, plan `faithcompare`). `comparable`
-     gates the button below; the slug list also drops the `s === slug`
-     self-injection for such a school, so even a stale link cannot name it as a
-     column. */
+     Compare button (see `comparableSchools`) except on a COMPARE_K8_TOPICS
+     topic it holds (Faith & Spiritual Life, plan `faithcompare`; Summer
+     Programs, After School and Financial Aid & Tuition, plan `k8compare`).
+     `comparable` gates the button below; the slug list also drops the
+     `s === slug` self-injection for such a school on every other topic, so
+     even a stale link cannot name it as a column. */
   const comparable = hasHighSchool(slug)
   const compareSlugs = comparableSchools
     .map((s) => s.slug)
     .filter((s) => (comparable && s === slug) || COMPARE_DEFAULT_SCHOOLS.includes(s))
   /* A holder-default topic (Faith & Spiritual Life, plan `faithcompare`) opens
-     on the schools that hold it, this one among them, PreK-8 included. */
-  const compareSlugsFor = (topicSlug: string) =>
-    COMPARE_HOLDER_DEFAULT_TOPICS.has(topicSlug) ? compareDefaultSlugsFor(topicSlug) : compareSlugs
+     on the schools that hold it, this one among them, PreK-8 included. A
+     PreK-8 school on any other COMPARE_K8_TOPICS topic opens on the six
+     default schools plus itself, in the topic's picker order (plan
+     `k8compare`): opening Compare without the school you came from would be a
+     broken promise. */
+  const compareSlugsFor = (topicSlug: string) => {
+    if (COMPARE_HOLDER_DEFAULT_TOPICS.has(topicSlug)) return compareDefaultSlugsFor(topicSlug)
+    if (comparable) return compareSlugs
+    return compareSchoolsFor(topicSlug)
+      .map((s) => s.slug)
+      .filter((s) => s === slug || COMPARE_DEFAULT_SCHOOLS.includes(s))
+  }
 
   return (
     <div className="page school-page" style={{ ['--brand' as string]: brand.color }}>
@@ -1347,13 +1359,14 @@ export function SchoolDetail({ slug }: { slug: string }) {
                   {/* Omitted for a PreK-8 school — it has no Compare columns
                       to open, so the button would lead to a page it is absent
                       from. Absence, not a disabled control. The exception is a
-                      holder-default topic (COMPARE_HOLDER_DEFAULT_TOPICS), where
-                      a PreK-8 school that holds the area IS a column (Trinity on
-                      Faith & Spiritual Life, plan `faithcompare`). */}
+                      COMPARE_K8_TOPICS topic, where a PreK-8 school that holds
+                      the area IS a column (Faith & Spiritual Life, plan
+                      `faithcompare`; Summer Programs, After School and Financial
+                      Aid & Tuition, plan `k8compare`). */}
                   {/* Also omitted for a topic deliberately kept off Compare
                       (COMPARE_DEFERRED_TOPICS) — the button would open a
                       Compare page that does not list it. */}
-                  {(comparable || COMPARE_HOLDER_DEFAULT_TOPICS.has(t.slug)) && !COMPARE_DEFERRED_TOPICS.has(t.slug) && (
+                  {(comparable || COMPARE_K8_TOPICS.has(t.slug)) && !COMPARE_DEFERRED_TOPICS.has(t.slug) && (
                     <a
                       className="btn"
                       href={toCompare(t.slug, compareSlugsFor(t.slug))}

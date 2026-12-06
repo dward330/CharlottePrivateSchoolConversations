@@ -4,7 +4,7 @@ description: >
   Assess whether a new school can be added to the app, then hand off to /plan. Asks which
   school, what city/state, and what GRADE SPAN it ends at — a school that stops at 8th
   grade is assessed against the K–8 shape, which has no College Support area and no
-  Compare rows at all. Runs a
+  Compare rows counted toward the floor. Runs a
   scoped web sweep against the live data schema, and
   reports a coverage table — how much of each research area, structured card, and Compare
   row we could actually populate, measured against the thinnest school already shipped. If
@@ -70,13 +70,18 @@ detail — it selects which shape the rest of this skill assesses:
 - **Ends at grade 12** → the K–12 shape. Everything below applies as written.
 - **ENDS AT GRADE 8** (K–8, PreK–8, JK–8) → **the K–8 shape. Read §7 of
   [`DATA-SCHEMA.md`](../../docs/DATA-SCHEMA.md) before going further**, and use the K–8
-  branches flagged ⚑ in steps 2 and 5. A K–8 school has no College Support area and no
-  Compare column, so scoring it against either counts things it cannot structurally have
-  as gaps — the exact mistake this skill exists to prevent.
+  branches flagged ⚑ in steps 2 and 5. A K–8 school has no College Support area, and it
+  is a Compare column only on the four `COMPARE_K8_TOPICS` it holds (Faith & Spiritual
+  Life, Summer Programs, After School, Financial Aid & Tuition), never counted toward the
+  floor. Scoring it against College Support or the Compare-row floor counts things it
+  cannot structurally have as gaps — the exact mistake this skill exists to prevent.
 - **Ends at some other grade** (K–5, 6–12, 9–12) → **stop and ask the user.** The app has
   shapes for K–12 and K–8 only. A 9–12 school like Charlotte Catholic works because it
   simply has no lower-school data, but a K–5 or 6–8 school has no shape at all and
-  needs a decision before any sweep is worth running.
+  needs a decision before any sweep is worth running. A 9–12 school also sets
+  `hasLowerGrades: false` in `src/data/brands.ts`, so its Lower and Middle School tuition
+  cells on Compare read "Starts at grade 9" instead of N/A (plan `k8compare`); put that
+  in the `/plan` brief.
 
 **Do NOT ask about the Welcome Video here.** That question waits until the school has been
 assessed and the user has decided to proceed — it is asked in step 5b, not now. Asking a
@@ -105,7 +110,7 @@ would be wrong the first time someone adds one. Take from it:
   | Areas to score | the 9 that exclude High School Placement | **the 9 that exclude College Support** |
   | College Support | a column | **not a column — do not sweep it** |
   | High School Placement | not a column | **a column, and the headline one** |
-  | Compare rows (§4) | 30 rows to score | **none — the school is Compare-excluded** |
+  | Compare rows (§4) | 30 rows to score | **none scored** — a column only on the four `COMPARE_K8_TOPICS` it holds; those cells are owed work for `/plan`, never gate criteria |
   | Sports cards (§3) | up to 8 | **up to 3**; `cup`/`pipeline`/`honors`/`facilities`/`national` do not apply |
 
   §7 also carries what the first K–8 school ACTUALLY shipped per area, read live from its
@@ -177,7 +182,8 @@ High School Placement area and a K–8 school has no College Support.
 **The per-area table**, with the schema's own areas as rows.
 
 **⚑ For a K–8 school, DROP the Compare-rows column entirely** — do not print it as a
-column of zeros. There are none to score, and a zero column would drag every coverage
+column of zeros. None counts toward the floor (its Summer, After School and Financial Aid
+cells are owed work for the brief, not a score), and a zero column would drag every coverage
 percentage down and read as a school-wide failure. This is the same `—` rule below,
 applied to the whole column rather than one cell. Its rows are also the K–8 area set:
 College Support out, High School Placement in.
@@ -309,7 +315,7 @@ research gap.
   with its dig-deeper option — is what actually decides. An area a hair under it that the
   user obviously wants is included without ceremony.
 - **School-wide (go / no-go), K–12 SCHOOLS:** **≥34 of 46 Compare rows, and one area
-  below what `coverage:floor` derives.** (A K–8 school has no Compare rows at all — see
+  below what `coverage:floor` derives.** (A K–8 school is never gated on Compare rows — see
   the K–8 gate below.)
   The comparison is **inclusive** — exactly 34/46 passes, 33/46 (72%) does not. Count in
   **rows, not rounded percentages**: each row moves the figure ~2.2 points, so "73%" means
@@ -344,11 +350,14 @@ research gap.
 #### ⚑ The K–8 gate — the Compare axis does not exist
 
 **A K–8 school has ZERO Compare rows counted toward the floor, by design.** It is
-excluded from the Compare page (`hasHighSchool: false` → `comparableSchools`), so there
-are no floor-counted `metricValues.ts` keys to fill and `check:metrics` skips it and prints
-the skip. The one exception is Faith & Spiritual Life: a K–8 school that holds that area is
-a Compare column there and needs its eleven `faith-*` cells (`check:faithrows`), but those
-rows are out of the floor. Scoring a
+excluded from the Compare page (`hasHighSchool: false` → `comparableSchools`) on every
+topic but the four `COMPARE_K8_TOPICS`, and the floor script keeps it out of the reduction.
+On those four it is a column and owes cells: its eleven `faith-*` cells if it holds Faith
+& Spiritual Life (`check:faithrows`), and every Summer Programs, After School and
+Financial Aid & Tuition row it holds (plan `k8compare`, 2026-12-06). Its four high-school
+tuition rows stay `null` and render "Ends at grade 8", and it needs a `GRADE_BANDS` entry
+in `scripts/check_tuition_rows.mjs`. **List those cells in the `/plan` brief as work owed,
+never as gate criteria.** Scoring a
 K–8 candidate on "≥34 of 46 Compare rows" fails **every** K–8 school at step 1, including
 the one already shipped. Never apply it.
 
@@ -359,8 +368,8 @@ gate allows: **one area below what `coverage:floor` derives.**
 counts topics live, and that count has moved twice — Admissions made it 9 on 2026-08-31,
 High School Placement made it 10 on 2026-09-16. The script prints each school's areas as
 `N/<total>` and names the floor; a K–8 school appears in its "Excluded from the floor"
-line with its own area count, because the script already knows a Compare-excluded school's
-0/44 is correct rather than a floor.
+line with its own area count, because the script already knows a K–8 school's row count
+is not a floor.
 
 Note that a K–8 school can only ever reach `total − 1` areas, since College Support is
 structurally absent — the same ceiling a K–12 school has against High School Placement.
@@ -408,11 +417,11 @@ independent and the reasoning differs per area.
 >
 > **Dig deeper**, include as-is, or omit the area for this school?
 
-**⚑ For a K–8 school, drop the Compare-row term from every one of these counts** — there
-are none, so "0 of 2 Compare rows" would read as a gap rather than as a structural
-absence. Pool prose cards and structured-card field sets only, and say so once at the top
-of the walk: *"Percentages below pool prose cards and structured-card fields; a K–8 school
-has no Compare rows."*
+**⚑ For a K–8 school, drop the Compare-row term from every one of these counts** — none
+counts toward its gate, so "0 of 2 Compare rows" would read as a gap rather than as
+work owed. Pool prose cards and structured-card field sets only, and say so once at the top
+of the walk: *"Percentages below pool prose cards and structured-card fields; a K–8
+school's Compare cells are listed in the brief, not scored."*
 
 **"Dig deeper" is the important option, and it must be offered wherever it could plausibly
 change the answer.** The step-3 sweep is deliberately shallow — roughly one pass per area —
@@ -588,8 +597,12 @@ The brief must carry, explicitly:
   these four with it. A fresh `/plan` window has no memory of this sweep, and each of these
   costs a wrong turn if it has to be rediscovered:
   1. **It is the K–8 shape** — point at §7 of `DATA-SCHEMA.md` rather than restating it.
-  2. **No College Support area, no Compare column, no `metricValues.ts` rows.** Not thin
-     versions: absent.
+  2. **No College Support area.** Not a thin version: absent. **Compare cells only on the
+     `COMPARE_K8_TOPICS` it holds** (plan `k8compare`): fill every Summer Programs, After
+     School and Financial Aid & Tuition row in `metricValues.ts` (its four high-school
+     tuition rows stay `null` and render "Ends at grade 8"), add its `GRADE_BANDS` entry in
+     `scripts/check_tuition_rows.mjs`, and the eleven `faith-*` cells if it holds Faith.
+     None of it counts toward the floor; no other topic gets a cell.
   3. **No college card, ever**, even if the school publishes a strong college list. The
      rule is settled (§7) and a plan that re-raises it wastes a review cycle.
   4. **Sports ships 2–3 cards**, and `record` needs its own judgment — the `TitleResult`

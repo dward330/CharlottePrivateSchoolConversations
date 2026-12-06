@@ -594,6 +594,9 @@ export function printScope(scope, { prefix = '' } = {}) {
  */
 // Mirrors COMPARE_HOLDER_DEFAULT_TOPICS in src/lib/manifest.ts (which cannot be
 // imported under plain Node: it imports schools.json without an import attribute).
+// Only the holder-default set needs a mirror. The K-8 widening (COMPARE_K8_TOPICS,
+// plan k8compare) needs none: on a non-holder topic `?schools=` already passes
+// every roster slug, and Compare keeps the ones that topic's picker offers.
 const HOLDER_DEFAULT_COMPARE = new Set(['faith-spiritual-life'])
 
 export function planVisits(scope, { base, lang, slugs, compareTopics, bands }) {

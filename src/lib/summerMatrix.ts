@@ -27,7 +27,7 @@ export const SUMMER_ROW_KEYS: SummerRowKey[] = [
 /** Filter tokens that are not categories (the implicit "all" chip). */
 export const SUMMER_SKIP_TOKENS = new Set(['All', 'all'])
 
-/** Every `categoryFilters[].label` on a comparable school → rows, or null for a generic bucket. */
+/** Every `categoryFilters[].label` on a school the Summer Programs picker offers → rows, or null for a generic bucket. */
 export const SUMMER_CATEGORY_ALIASES: Record<string, SummerRowKey[] | null> = {
   // Cannon
   'STEM & Academics': ['stem', 'academic'],
@@ -86,6 +86,20 @@ export const SUMMER_CATEGORY_ALIASES: Record<string, SummerRowKey[] | null> = {
   'Games & hobbies': ['games'],
   'Academic enrichment': ['academic'],
   'Premium specialty': null,
+  // Trinity Episcopal (PreK-8, plan k8compare)
+  'STEM & coding': ['stem'],
+  'Arts & making': ['visualArts'],
+  'Sports & outdoors': ['sports'],
+  'TES Academy': ['academic'],
+  'Games & enrichment': ['games'],
+  'Performing arts': ['performingArts'],
+  // Charlotte Prep (PreK-8, plan k8compare). "Specialty" mixes art, music,
+  // theatre, coding and cooking, so it is a generic bucket and the rows come
+  // from named camps (SUMMER_OVERRIDES). Junior Counselor is a role for
+  // rising 8th graders, not a kind of camp. "Day camp" and "Tutoring" are
+  // already mapped above (Gaston Day).
+  'Specialty': null,
+  'Junior Counselor': null,
 }
 
 /** Row → a camp NAME in that school's catalog, for a school whose filters are not activities. */
@@ -104,6 +118,15 @@ export const SUMMER_OVERRIDES: Record<string, Partial<Record<SummerRowKey, strin
   'gaston-day': { culinary: 'Ice Cream and Popsicles — FULL, waitlist' },
   'providence-day': { culinary: 'Ice Cream Camp', nature: 'Ocean Critter Adventure' },
   'charlotte-latin': { games: 'Junior Master Chess Camp' },
+  // A cooking camp filed under "Games & enrichment" (plan k8compare).
+  'trinity-episcopal': { culinary: 'Farm to Fork' },
+  // Prep's specialty camps, one per row (plan k8compare).
+  'charlotte-prep': {
+    stem: 'GameMakers Coding Camp',
+    visualArts: 'Art Explorers Workshop',
+    performingArts: 'Broadway Bound Juniors',
+    culinary: 'Junior Gourmet Cooking Lab',
+  },
   'charlotte-country-day': {
     dayCamp: 'Camp Buccaneer',
     sports: 'Bucs Basketball Camp',

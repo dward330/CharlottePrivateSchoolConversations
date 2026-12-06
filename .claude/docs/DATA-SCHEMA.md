@@ -1179,8 +1179,8 @@ are out of the `/add-school` floor, so a non-religious school is never marked do
 for lacking it.
 
 **On Compare (plan `faithcompare`, 2026-11-30), the topic opens on the schools that
-hold the area**, K-8 holder included (`COMPARE_HOLDER_DEFAULT_TOPICS` and
-`compareSchoolsFor` in `src/lib/manifest.ts`): the default is derived from the research,
+hold the area**, K-8 holder included (`COMPARE_HOLDER_DEFAULT_TOPICS`, `COMPARE_K8_TOPICS`
+and `compareSchoolsFor` in `src/lib/manifest.ts`): the default is derived from the research,
 so a new faith school joins it with no code change. The picker still offers every high
 school. Its eleven `faith-*` rows are `compareOnly`, `noLead` and `textValues`, and
 `values` lists exactly the schools that hold the area. Every cell restates a card. A
@@ -1277,7 +1277,17 @@ Legend: **↓** lower value is the leader · **–** no leader tint (e.g. cost r
 highest number is not the best) · **Q** carries per-cell provenance tooltips · **C** Compare
 only, no school-page stat tile (the school page shows the figures in a structured card) ·
 **S** stacked score lines (`scores`: Median / Average / Middle 50%, a dash where unpublished;
-`values` mirrors the first published line, guarded by `check:scores`).
+`values` mirrors the first published line, guarded by `check:scores`) · **D** needs a
+school division (`needsDivisions`).
+
+**A row a school's grades cannot have is never N/A** (plan `k8compare`, user 2026-12-06).
+A row that needs a division carries `needsDivisions` (`lower`, `middle`, `upper`; today only
+the six tuition rows). A school that lacks one has a `null` cell with no sub-line and no
+qual, and Compare renders it **"Ends at grade 8"** (no `upper`: `hasHighSchool: false`) or
+**"Starts at grade 9"** (no `lower`/`middle`: `hasLowerGrades: false`), both in
+`src/data/brands.ts`, through `missingDivisions` in `src/lib/manifest.ts`. N/A would tell a
+parent the figure is not researched yet. A new school that ends at 8 or starts at 9 sets
+the brand flag; `check:tuition` holds both flags to the school's tuition bands.
 
 ### Course Offerings `course-offerings`
 
@@ -1369,30 +1379,30 @@ only, no school-page stat tile (the school page shows the figures in a structure
 
 | Row key | Label | Coverage | Flags |
 |---|---|--:|---|
-| `latest-pickup` | Latest pickup time | 10/13 | Q |
-| `aftercare-cost` | Cost of after-school care | 9/13 | – Q sub |
+| `latest-pickup` | Latest pickup time | 12/13 | Q |
+| `aftercare-cost` | Cost of after-school care | 11/13 | – Q sub |
 
 ### Summer Programs `summer-programs`
 
 | Row key | Label | Coverage | Flags |
 |---|---|--:|---|
-| `summer-weeks` | Weeks of summer camp | 10/13 | Q |
-| `summer-camps` | Camps published | 10/13 | Q |
-| `summer-ages` | Ages served | 10/13 | Q |
-| `summer-care-span` | Wrap-around care | 7/13 | Q |
+| `summer-weeks` | Weeks of summer camp | 12/13 | Q |
+| `summer-camps` | Camps published | 12/13 | Q |
+| `summer-ages` | Ages served | 12/13 | Q |
+| `summer-care-span` | Wrap-around care | 9/13 | Q |
 
 ### Financial Aid & Tuition `financial-aid-tuition`
 
 | Row key | Label | Coverage | Flags |
 |---|---|--:|---|
-| `tuition-lower` | Lower School tuition | 10/13 | – Q C sub |
-| `tuition-middle` | Middle School tuition | 10/13 | – Q C sub |
-| `tuition-upper` | Upper School tuition | 11/13 | – Q sub |
-| `run-prek12` | Pre-K through grade 12, at today’s rates | 10/13 | – Q C sub |
-| `run-ms12` | Middle School through grade 12, at today’s rates | 10/13 | – Q C sub |
-| `run-912` | Grades 9–12, at today’s rates | 11/13 | – Q C sub |
-| `pct-aid` | % receiving aid | 5/13 | Q |
-| `aid-awarded` | Aid awarded / year | 4/13 | Q |
+| `tuition-lower` | Lower School tuition | 12/13 | – Q C sub D |
+| `tuition-middle` | Middle School tuition | 12/13 | – Q C sub D |
+| `tuition-upper` | Upper School tuition | 11/13 | – Q sub D |
+| `run-prek12` | Pre-K through grade 12, at today’s rates | 10/13 | – Q C sub D |
+| `run-ms12` | Middle School through grade 12, at today’s rates | 10/13 | – Q C sub D |
+| `run-912` | Grades 9–12, at today’s rates | 11/13 | – Q C sub D |
+| `pct-aid` | % receiving aid | 7/13 | Q |
+| `aid-awarded` | Aid awarded / year | 6/13 | Q |
 | `avg-award` | Average award | 2/13 | Q |
 
 **Total:** 66 Compare rows across 10 research areas.
@@ -1418,6 +1428,7 @@ only, no school-page stat tile (the school page shows the figures in a structure
 | `scores` | `Record<string, { median: string \| null; mean: string \| null; mid5…` |  |
 | `compareOnly` | `boolean` |  |
 | `rowTip` | `'ncAdmit' \| 'cup'` |  |
+| `needsDivisions` | `Division[]` |  |
 
 **`CellQual`**
 
@@ -1585,15 +1596,15 @@ catalog's `intro`, where the sample / archive caveats live. A school with no sum
 
 | Camp row | Schools |
 |---|--:|
-| `dayCamp` | 8/11 |
-| `sports` | 10/11 |
-| `stem` | 8/11 |
-| `visualArts` | 9/11 |
-| `performingArts` | 8/11 |
-| `culinary` | 8/11 |
-| `academic` | 9/11 |
+| `dayCamp` | 9/11 |
+| `sports` | 12/11 |
+| `stem` | 10/11 |
+| `visualArts` | 11/11 |
+| `performingArts` | 10/11 |
+| `culinary` | 10/11 |
+| `academic` | 11/11 |
 | `nature` | 5/11 |
-| `games` | 6/11 |
+| `games` | 7/11 |
 | `faith` | 2/11 |
 
 **Rule for a new school:** every department name, club category label and summer filter label
@@ -1756,6 +1767,7 @@ Per-school colors and marks used by the page chrome.
 | `welcomeVideoUrl` | `string` |  |
 | `homepageUrl` | `string` |  |
 | `hasHighSchool` | `boolean` |  |
+| `hasLowerGrades` | `boolean` |  |
 
 ### Review links (the Read Reviews area)
 
@@ -1845,10 +1857,21 @@ the Compare topic list (`comparableTopics`, same file; it also drops the editori
 deferred `COMPARE_DEFERRED_TOPICS`, today Learning Support and Read Reviews) — and nothing else
 automatically. Every rule below is a research and authoring decision.
 
-**One widening:** on a topic in `COMPARE_HOLDER_DEFAULT_TOPICS` (today Faith & Spiritual
-Life) a K-8 school that holds the area is a Compare column, and on no other topic
-(`compareSchoolsFor`, plan `faithcompare`). Its rows (chapel, faith classes, admission
-asks) have meaning for a K-8 school; a credits-to-graduate sub-line it simply omits.
+**One widening:** on a topic in `COMPARE_K8_TOPICS` (Faith & Spiritual Life, plan
+`faithcompare`; Summer Programs, After School and Financial Aid & Tuition, plan
+`k8compare`, user 2026-12-06) a K-8 school that holds the area is a Compare column, and on
+no other topic (`compareSchoolsFor` in `src/lib/manifest.ts`). Those rows (chapel, camps,
+after-school care, tuition, aid) have meaning for a K-8 school. It is offered in the picker
+but is not in the default selection, except on Faith, which opens on its holders
+(`COMPARE_HOLDER_DEFAULT_TOPICS`). Its own page shows a "Compare on …" button on each of
+these topics it holds, opening the six default schools plus itself.
+
+**A K-8 school holding Summer, After School or Financial Aid fills those rows** in
+`src/data/metricValues.ts`, the same as any school (the values also become its stat tiles).
+Its four tuition rows that need grades 9-12 (`tuition-upper`, `run-prek12`, `run-ms12`,
+`run-912`) stay `null` and render **"Ends at grade 8"** (`needsDivisions`, §4), and it
+gets a `GRADE_BANDS` entry in `scripts/check_tuition_rows.mjs`. **None of these cells counts
+toward the `/add-school` floor:** a K-8 candidate is still gated on areas alone.
 
 **K-8 schools today (2):** `trinity-episcopal`, `charlotte-prep`
 
@@ -1857,8 +1880,8 @@ asks) have meaning for a K-8 school; a credits-to-graduate sub-line it simply om
 | Layer | K-12 school | K-8 school |
 |---|---|---|
 | Research areas | up to 13 of 14, or 12 for a school that is not faith-based (only a faith-based school holds Faith & Spiritual Life) | **up to 13 of 14, or 12 if not faith-based** — the same ceiling, but College Support swaps for High School Placement |
-| Compare page | a column | **excluded**, with one exception — no button, no column and no `metricValues.ts` rows on every topic but Faith & Spiritual Life, where a K-8 school that holds the area is a column with its own button and cells (plan `faithcompare`) |
-| Compare topics | every area it researches | an area held **only** by K-8 schools (today High School Placement) gets **no Compare topic pill and no home "What you can compare" cell** — derived by `comparableTopics` in `src/lib/manifest.ts`, never a hardcoded slug. Learning Support is likewise off Compare for every school, but as an editorial deferral (`COMPARE_DEFERRED_TOPICS`, with Read Reviews; International Travel left the list when it joined Compare 2026-10-26, Faith & Spiritual Life on 2026-11-30), not a data absence. A K-8 school that holds Faith & Spiritual Life **is** a column on that one topic |
+| Compare page | a column | **excluded**, with four exceptions — no button, no column and no `metricValues.ts` rows on every topic but Faith & Spiritual Life, Summer Programs, After School and Financial Aid & Tuition (`COMPARE_K8_TOPICS`), where a K-8 school that holds the area is a column with its own button and cells (plans `faithcompare`, `k8compare`) |
+| Compare topics | every area it researches | an area held **only** by K-8 schools (today High School Placement) gets **no Compare topic pill and no home "What you can compare" cell** — derived by `comparableTopics` in `src/lib/manifest.ts`, never a hardcoded slug. Learning Support is likewise off Compare for every school, but as an editorial deferral (`COMPARE_DEFERRED_TOPICS`, with Read Reviews; International Travel left the list when it joined Compare 2026-10-26, Faith & Spiritual Life on 2026-11-30), not a data absence. A K-8 school that holds Faith & Spiritual Life, Summer Programs, After School or Financial Aid & Tuition **is** a column on that topic |
 | Sports cards | up to 8 | **up to 3** — the 5 college-bound ones do not apply |
 | College Support | 7 cards | **none** |
 | High School Placement | none | **up to 4 cards** |

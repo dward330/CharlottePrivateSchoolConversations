@@ -7,7 +7,7 @@
 > materially changed gets recorded here **in the same PR that changes it** — see
 > [Maintaining this index](#maintaining) at the bottom.
 
-**19 active** · 0 retired · Last updated **2026-12-04**
+**19 active** · 0 retired · Last updated **2026-12-06**
 
 ---
 
@@ -72,7 +72,7 @@ choice, the design and the `/plan` to the user).
 
 **Assess a candidate school, then hand off to `/plan`.**
 
-`.claude/skills/add-school/SKILL.md` · added 2026-08-15 · updated 2026-11-30 (the eleven Faith & Spiritual Life Compare rows are out of the floor, and a K–8 faith school is a Compare column on that topic only; plan `faithcompare`; earlier, 2026-11-25: brief carries the three Read Reviews links, says how each site is checked, and asks for each box's reviewer audience)
+`.claude/skills/add-school/SKILL.md` · added 2026-08-15 · updated 2026-12-06 (a K–8 school is also a Compare column on Summer Programs, After School and Financial Aid & Tuition and owes those cells in the brief, never as gate criteria; a 9–12 school sets `hasLowerGrades: false`; plan `k8compare`; 2026-11-30: the eleven Faith & Spiritual Life Compare rows are out of the floor, and a K–8 faith school is a Compare column on that topic; plan `faithcompare`; earlier, 2026-11-25: brief carries the three Read Reviews links, says how each site is checked, and asks for each box's reviewer audience)
 
 Answers one question before any work starts: **can this school actually be populated
 against the schema the app already has?** A school with a thin public footprint yields a
@@ -101,8 +101,9 @@ expensive to discover at ingest time.
 > School Placement 2026-09-16) and a hardcoded figure went quietly wrong both times.
 
 > **⚑ A K–8 school is gated differently — it has ZERO Compare rows counted toward the floor, by design.**
-> It is excluded from the Compare page (except as a column on Faith & Spiritual Life when it
-> holds that area, rows the floor never counts), so the row axis does not exist and
+> It is excluded from the Compare page except as a column on the four `COMPARE_K8_TOPICS` it
+> holds (Faith & Spiritual Life, Summer Programs, After School, Financial Aid & Tuition),
+> cells the floor never counts and the brief lists as work owed. So the row axis does not exist and
 > applying it fails every K–8 candidate, including the one already shipped. The K–8 gate
 > is the **area axis alone**, over the areas a K–8 school actually has:
 > College Support swapped out, **High School Placement** in — and that area is the one

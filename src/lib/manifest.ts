@@ -6,6 +6,7 @@ import raw from '../data/schools.json'
 import { BRANDS, brandFor, type Brand } from '../data/brands.ts'
 import { COMPARE_DEFAULT_SCHOOLS, normalizeMetric, orderTopicSlugs, type Metric } from './metrics.ts'
 import type { Manifest, School, Topic } from './types.ts'
+import type { Division } from '../data/metricValues.ts'
 
 const manifest = raw as Manifest
 
@@ -25,7 +26,8 @@ export function hasHighSchool(slug: string): boolean {
  * grades 9-12.
  *
  * A PreK-8 school is excluded from Compare (user decision, 2026-09-15; the
- * one exception, `compareSchoolsFor` below, is plan `faithcompare`), because 14 of the 30 Compare rows structurally require a high
+ * exceptions, through `compareSchoolsFor` below, are plans `faithcompare` and
+ * `k8compare`), because 14 of the 30 Compare rows structurally require a high
  * school to exist: the Upper School course and department counts, AP courses,
  * Upper School organizations, the two recruiting-commit rows, and all eight
  * College Support rows. Those are not gaps a research pass could fill — an 8th
@@ -51,11 +53,12 @@ export function hasHighSchool(slug: string): boolean {
  * also leaves any area only they research with nothing to compare.
  *
  * The one sanctioned wider list is `compareSchoolsFor(topic)` below, which
- * Compare.tsx reads instead of this. For a topic in
- * COMPARE_HOLDER_DEFAULT_TOPICS it adds the PreK-8 schools that HOLD that
- * topic (Trinity Episcopal on Faith & Spiritual Life, plan `faithcompare`),
- * because those rows — chapel, faith classes, admission asks — have meaning
- * for a K-8 school. On every other topic it is exactly this list.
+ * Compare.tsx reads instead of this. For a topic in COMPARE_K8_TOPICS it adds
+ * the PreK-8 schools that HOLD that topic: Trinity Episcopal on Faith &
+ * Spiritual Life (plan `faithcompare`), and Trinity and Charlotte Prep on
+ * Summer Programs, After School and Financial Aid & Tuition (plan
+ * `k8compare`, user 2026-12-06), because those rows have meaning for a K-8
+ * school. On every other topic it is exactly this list.
  */
 export const comparableSchools: School[] = schools.filter((s) => hasHighSchool(s.slug))
 
@@ -163,20 +166,59 @@ export const comparableTopics: Topic[] = topics.filter(
  */
 export const COMPARE_HOLDER_DEFAULT_TOPICS: ReadonlySet<string> = new Set(['faith-spiritual-life'])
 
+/**
+ * Compare topics on which a PreK-8 school that holds the topic joins the
+ * picker (plan `k8compare`, user 2026-12-06; Faith first, plan `faithcompare`).
+ * Every row on these topics means the same thing for a school that ends at
+ * grade 8: camps, after-school care, tuition and aid. The tuition rows that
+ * need a high school render "Ends at grade 8" (`missingDivisions` below).
+ *
+ * The other topics stay closed to K-8 schools: Course Offerings, Clubs and
+ * Arts have rows written around the Upper School, and Sports and College
+ * Support do not apply to a school that ends at grade 8.
+ *
+ * Separate from COMPARE_HOLDER_DEFAULT_TOPICS, which decides only the DEFAULT
+ * selection. Every roster school holds Summer, After School and Financial Aid,
+ * so making them holder-default would open those topics on all 13 columns.
+ */
+export const COMPARE_K8_TOPICS: ReadonlySet<string> = new Set([
+  'faith-spiritual-life',
+  'summer-programs',
+  'after-school',
+  'financial-aid-tuition',
+])
+
+export type { Division }
+
+/**
+ * The divisions a row needs that this school does not teach. `upper` is
+ * missing for a PreK-8 school (`hasHighSchool: false`), and `lower` and
+ * `middle` for a school that starts at grade 9 (`hasLowerGrades: false` in
+ * BRANDS). A non-empty answer means the cell is null by structure, and Compare
+ * renders "Ends at grade 8" / "Starts at grade 9" rather than N/A, which would
+ * read as research not done yet (plan `k8compare`). Derived, never typed: no
+ * sentinel string goes in the data.
+ */
+export function missingDivisions(slug: string, needs: readonly Division[] = []): Division[] {
+  return needs.filter((d) =>
+    d === 'upper' ? !hasHighSchool(slug) : BRANDS[slug]?.hasLowerGrades === false,
+  )
+}
+
 /** Every roster school with research for a topic, in manifest order, PreK-8 included. */
 export function topicHolders(topicSlug: string): School[] {
   return schools.filter((s) => docCount(topicSlug, s.slug) > 0)
 }
 
 /**
- * The schools Compare's picker offers on a topic. For a holder-default topic,
- * every comparable school PLUS any holder that `comparableSchools` excludes
- * (Trinity Episcopal, PreK-8, on Faith & Spiritual Life): its rows have
- * meaning for a K-8 school, so it is offered there and on no other topic.
- * Otherwise exactly `comparableSchools`.
+ * The schools Compare's picker offers on a topic. For a COMPARE_K8_TOPICS
+ * topic, every comparable school PLUS any holder that `comparableSchools`
+ * excludes (Trinity Episcopal and Charlotte Prep, PreK-8), in manifest order:
+ * those rows have meaning for a K-8 school, so it is offered there and on no
+ * other topic. Otherwise exactly `comparableSchools`.
  */
 export function compareSchoolsFor(topicSlug: string | null): School[] {
-  if (!topicSlug || !COMPARE_HOLDER_DEFAULT_TOPICS.has(topicSlug)) return comparableSchools
+  if (!topicSlug || !COMPARE_K8_TOPICS.has(topicSlug)) return comparableSchools
   const holders = new Set(topicHolders(topicSlug).map((s) => s.slug))
   return schools.filter((s) => holders.has(s.slug) || comparableSchools.includes(s))
 }

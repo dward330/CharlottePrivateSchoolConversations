@@ -492,3 +492,63 @@ Two layers, both in scope:
   selected.
 - **If the user rejects the K–8 stat tiles at the design review** — **default:** stop and
   ask; do not add a per-school exception.
+
+## Implementation notes
+
+### Phase 1 (2026-12-06)
+
+**Design.** Step 1 ran as written. The three Compare pages were captured from `main` at
+`92ca09d6` (Financial Aid and Summer unfolded with `--cap 200000`, so the aid rows show), the
+two K–8 columns, the new cell, Charlotte Catholic's four cells and the footnote were added by
+a script that copies existing column markup (`k8design.py`, scratch), and *School Page (K-8)*
+got the three buttons and nine tiles. All four plus `compat.json` verified ✓. The user
+accepted both the cell's look (grey fill, no border, `mark-gap` type scale) and the K–8
+buttons and tiles, 2026-12-06.
+
+**Deviations from the plan, each with its reason:**
+
+- **Trinity's `summer-camps` qual says "from 71 distinct camps", not 73.** The card shows 83
+  rows with 71 distinct names, because it lists the three-week Summer LEAP session as one
+  row; 73 counts the grid's three LEAP weeks separately. The qual matches what a parent
+  sees.
+- **`summer-ages` is `rising K–Grade 8` (Trinity) and `rising Primary & TK–Grade 8` (Prep),
+  not `rising K–8`.** The `range-width` parser reads a bare `8` as an age, so `K–8` ranks as
+  a three-year band; `Grade 8` ranks correctly. Carmel's existing `rising K–8` has the same
+  mis-ranking; it never reaches the tint (Latin's 3.5–18 leads) and is left as found.
+- **Prep's `aftercare-cost` tile carries a `tileBasis`** ("Pre-Primary/Primary · 12:00–5:30
+  p.m. · $5,900 a year"), the Latin precedent, because ≈$590/mo prices the Early School's
+  program, not the K–8 one. Shown in the design and accepted.
+- **Trinity's `aftercare-cost` sub is `≈$3,420/yr`**, the row note's 9-billing-month
+  convention for a school that bills monthly with no month count. Trinity's own After School
+  card deliberately prints no annual figure; the Compare qual says the school publishes no
+  month count.
+- **No `SUMMER_CATALOG_NOTES` entries.** The plan suggested `archive` for Prep, but that note
+  says "the school's 2023 camp catalog"; Prep's is its 2026 brochure. Both K–8 schools get
+  the default note. Prep's "Specialty" and "Junior Counselor" filters map to `null` (a mixed
+  bucket and a role), and its rows come from four named camps in `SUMMER_OVERRIDES`, the
+  Carmel pattern; Trinity's cooking camp (Farm to Fork) fills Culinary the same way. No new
+  matrix row.
+- **`check:metrics` now checks K–8 keys on the three topics.** It skipped K–8 schools on every
+  topic, so the plan's verification line ("no missing-key finding for the two schools") could
+  not be met. `K8_VALUE_TOPICS` mirrors `COMPARE_K8_TOPICS` minus Faith (`check:faithrows`).
+- **`check_tuition_rows.mjs` gained `METRICS_FILE` and `BRANDS_FILE`** env overrides, so the
+  two negative tests corrupt copies of the artifact under test. Results: a value in Trinity's
+  `tuition-upper` printed "division cell tuition-upper trinity-episcopal: the school has no
+  upper division…" (plus the derived-value line); removing `hasLowerGrades` from Charlotte
+  Catholic printed "brand flag charlotte-catholic: its bands have no Lower or Middle School…".
+  Both exit 1, and the check passes again after the copies were deleted.
+- **A leader-tint defect, fixed.** The browser check found the "Aid awarded / year" tint on
+  Prep's `$477K` over Country Day's `$9.4M`: `numericOf` read 477 against 9.4. It now scales
+  a K/M/B suffix on the leading figure. A scan of every plain row found the suffix only on
+  `aid-awarded` (and one `noLead` faith row that a loose pattern matched; the shipped
+  pattern requires a digit). `check_span_metrics.mjs`'s copy of `numericOf` serves only
+  range-row fallbacks, where no suffix occurs, and is unchanged.
+- **`check:chrome` does not report the five new keys as awaiting translation**, contrary to
+  the plan's verification line: it audits skip-field promises, not new keys (memory
+  `chrome-check-is-not-a-new-key-gate`). The five keys are in `en.json` only; Phase 2 adds them.
+- **`check:live` fails in Phase 1, as designed:** the reworded `tuition-middle` note ("five …
+  five" → "six … six") leaves stamp `a4423a69` stale in all nine locales. That is Phase 2's
+  input (precedent: `cannoncup`, `aidsources`). Every build gate after it was run on its own
+  and passed.
+- **The Compare lede reads "13 schools" on the three topics** (it counts the topic's picker);
+  the design mock kept the captured "11 schools". Derived, so left as built.

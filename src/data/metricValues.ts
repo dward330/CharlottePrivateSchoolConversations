@@ -30,6 +30,12 @@ export type CellQual = {
   text: string
 }
 
+/**
+ * A school division a Compare row can need (`needsDivisions` below). Defined
+ * here, not in lib/manifest.ts, so this module still loads under plain Node.
+ */
+export type Division = 'lower' | 'middle' | 'upper'
+
 export type ValueMetric = {
   topic: string // topic slug
   key: string
@@ -142,6 +148,15 @@ export type ValueMetric = {
    * because Compare is the only place the term appears for a school with no card.
    */
   rowTip?: 'ncAdmit' | 'cup'
+  /**
+   * The school divisions this row needs (plan `k8compare`, user 2026-12-06).
+   * A school that lacks one (`missingDivisions` in lib/manifest.ts: a PreK-8
+   * school has no `upper`, Charlotte Catholic no `lower` or `middle`) has a
+   * `null` cell with no sub-line and no qual, and Compare renders it "Ends at
+   * grade 8" or "Starts at grade 9", never N/A: N/A means research not done
+   * yet. Only the six tuition rows carry it; `check:tuition` asserts the lists.
+   */
+  needsDivisions?: Division[]
 }
 
 /**
@@ -1100,6 +1115,7 @@ export const VALUE_METRICS: ValueMetric[] = [
   {
     topic: 'financial-aid-tuition',
     key: 'tuition-lower',
+    needsDivisions: ['lower'],
     label: 'Lower School tuition',
     note: 'Tuition for the last Lower School grade at each school, at the published band that prices it; the line beneath names the band and the school year. Younger grades are often cheaper — the tooltip lists them.',
     noLead: true,
@@ -1116,6 +1132,8 @@ export const VALUE_METRICS: ValueMetric[] = [
       'hickory-grove-christian': '$11,900',
       'gaston-day': '$20,300',
       'providence-day': '$32,960',
+      'charlotte-prep': '$28,800', // Grades 1–4 band, 2026–27
+      'trinity-episcopal': '$26,670', // Grades K–5 band, 2026–27
     },
     subs: {
       cannon: '(2026–27 · grades 1–4)',
@@ -1128,6 +1146,8 @@ export const VALUE_METRICS: ValueMetric[] = [
       'hickory-grove-christian': '(2026–27 · TK–5)',
       'gaston-day': '(2026–27 · K–4)',
       'providence-day': '(2026–27 · grades 1–5)',
+      'charlotte-prep': '(2026–27 · grades 1–4)',
+      'trinity-episcopal': '(2026–27 · grades K–5)',
     },
     quals: {
       cannon: { kind: 'scope', text: 'The Grades 1–4 band. Cannon prices its youngest years lower: Junior K $21,450 and Kindergarten $22,300.' },
@@ -1140,13 +1160,16 @@ export const VALUE_METRICS: ValueMetric[] = [
       'hickory-grove-christian': { kind: 'scope', text: 'One Elementary band covers TK through grade 5 ($11,900), the school’s own 2026–27 yearly rate.' },
       'gaston-day': { kind: 'scope', text: 'The Kindergarten–4th all-in band (tuition plus fees, as the school’s own schedule totals it). Preschool/Pre-K is $11,340 full day or $9,145 half day.' },
       'providence-day': { kind: 'scope', text: 'The Grades 1–5 band, which prices grade 5, the last Lower School year at Providence Day. Transitional Kindergarten is $25,510 and Kindergarten $28,010.' },
+      'charlotte-prep': { kind: 'scope', text: 'The Grades 1–4 band. Kindergarten and Montessori K are $25,800. In the Early School, Transitional K is $23,900, Primary $18,500 and Pre-Primary $17,700.' },
+      'trinity-episcopal': { kind: 'scope', text: 'One Grades K–5 band prices every Lower School year, Kindergarten included.' },
     },
   },
   {
     topic: 'financial-aid-tuition',
     key: 'tuition-middle',
+    needsDivisions: ['middle'],
     label: 'Middle School tuition',
-    note: 'Tuition for grade 8 at each school, at the published band that prices it. Middle School starts in grade 5 at five of these schools and in grade 6 at the other five. The line beneath names the band and the school year.',
+    note: 'Tuition for grade 8 at each school, at the published band that prices it. Middle School starts in grade 5 at six of these schools and in grade 6 at the other six. The line beneath names the band and the school year.',
     noLead: true,
     compareOnly: true,
     values: {
@@ -1161,6 +1184,8 @@ export const VALUE_METRICS: ValueMetric[] = [
       'hickory-grove-christian': '$12,900',
       'gaston-day': '$22,300',
       'providence-day': '$36,325',
+      'charlotte-prep': '$30,200', // Grades 5–8 band, 2026–27
+      'trinity-episcopal': '$28,690', // Grades 6–8 band, 2026–27
     },
     subs: {
       cannon: '(2026–27 · grades 5–8)',
@@ -1173,6 +1198,8 @@ export const VALUE_METRICS: ValueMetric[] = [
       'hickory-grove-christian': '(2026–27 · grades 6–8)',
       'gaston-day': '(2026–27 · grades 5–8)',
       'providence-day': '(2026–27 · grades 6–12)',
+      'charlotte-prep': '(2026–27 · grades 5–8)',
+      'trinity-episcopal': '(2026–27 · grades 6–8)',
     },
     quals: {
       'charlotte-latin': { kind: 'scope', text: 'The Grades 6–8 band, which prices all three Middle School years (grades 6–8).' },
@@ -1184,6 +1211,7 @@ export const VALUE_METRICS: ValueMetric[] = [
   {
     topic: 'financial-aid-tuition',
     key: 'tuition-upper',
+    needsDivisions: ['upper'],
     label: 'Upper School tuition',
     note: 'Tuition for grades 9–12, the highest published grade band at each school; the line beneath names the band and the school year.',
     // No leader tint: this is a price, so the highest value is the worst one.
@@ -1200,6 +1228,8 @@ export const VALUE_METRICS: ValueMetric[] = [
       'hickory-grove-christian': '$14,100', // Grades 9–12; the school's own 2026–27 Tuition and Fees page (re-checked 2026-11-10)
       'gaston-day': '$23,310', // Grades 9-12 all-in, 2026-27: tuition $21,025 + fees $2,285, as the school's own schedule totals it
       'providence-day': '$36,325', // Grades 6–12, 2026–27
+      'charlotte-prep': null, // ends at grade 8: renders "Ends at grade 8" (needsDivisions)
+      'trinity-episcopal': null, // ends at grade 8: renders "Ends at grade 8" (needsDivisions)
     },
     subs: {
       cannon: '(2026–27 · grades 9–12)',
@@ -1233,6 +1263,7 @@ export const VALUE_METRICS: ValueMetric[] = [
   {
     topic: 'financial-aid-tuition',
     key: 'run-prek12',
+    needsDivisions: ['lower', 'middle', 'upper'],
     label: 'Pre-K through grade 12, at today’s rates',
     note: 'Our arithmetic: one pre-K year, kindergarten and grades 1–12, each at the band that prices that grade today. Tuition only, and not a projection — published tuition is re-set every year and has historically risen. The line beneath names the rates’ year and the span.',
     noLead: true,
@@ -1249,6 +1280,8 @@ export const VALUE_METRICS: ValueMetric[] = [
       'hickory-grove-christian': '$178,400',
       'gaston-day': '$295,280',
       'providence-day': '$472,595',
+      'charlotte-prep': null, // ends at grade 8: renders "Ends at grade 8" (needsDivisions)
+      'trinity-episcopal': null, // ends at grade 8: renders "Ends at grade 8" (needsDivisions)
     },
     subs: {
       cannon: '(2026–27 rates · JrK–12, 14 years)',
@@ -1278,6 +1311,7 @@ export const VALUE_METRICS: ValueMetric[] = [
   {
     topic: 'financial-aid-tuition',
     key: 'run-ms12',
+    needsDivisions: ['middle', 'upper'],
     label: 'Middle School through grade 12, at today’s rates',
     note: 'Middle School starts in grade 5 at Cannon, Charlotte Christian, Country Day, Davidson Day and Gaston Day, so a run from Middle School to graduation is eight years there. It starts in grade 6 at Covenant Day, Carmel Christian, Hickory Grove, Latin and Providence Day, so the run is seven years. The line beneath each figure says which. Each year is priced at the band for that grade today: tuition only, not a projection.',
     noLead: true,
@@ -1294,6 +1328,8 @@ export const VALUE_METRICS: ValueMetric[] = [
       'hickory-grove-christian': '$95,100',
       'gaston-day': '$182,440',
       'providence-day': '$254,275',
+      'charlotte-prep': null, // ends at grade 8: renders "Ends at grade 8" (needsDivisions)
+      'trinity-episcopal': null, // ends at grade 8: renders "Ends at grade 8" (needsDivisions)
     },
     subs: {
       cannon: '(2026–27 rates · grades 5–12)',
@@ -1317,6 +1353,7 @@ export const VALUE_METRICS: ValueMetric[] = [
   {
     topic: 'financial-aid-tuition',
     key: 'run-912',
+    needsDivisions: ['upper'],
     label: 'Grades 9–12, at today’s rates',
     note: 'Four years at the grades 9–12 band at today’s published rate; tuition only, not a projection.',
     noLead: true,
@@ -1333,6 +1370,8 @@ export const VALUE_METRICS: ValueMetric[] = [
       'hickory-grove-christian': '$56,400',
       'gaston-day': '$93,240',
       'providence-day': '$145,300',
+      'charlotte-prep': null, // ends at grade 8: renders "Ends at grade 8" (needsDivisions)
+      'trinity-episcopal': null, // ends at grade 8: renders "Ends at grade 8" (needsDivisions)
     },
     subs: {
       cannon: '(2026–27 rates · grades 9–12)',
@@ -1371,6 +1410,8 @@ export const VALUE_METRICS: ValueMetric[] = [
       'hickory-grove-christian': null, // church ministry (990-exempt) — no aid share published or derivable
       'gaston-day': '26%', // the school's own 2025-26 Academic Profile (need-based tuition assistance)
       'providence-day': '~21%', // ~21% of families (undated)
+      'charlotte-prep': '10%', // 10% of FAMILIES, 2024–25, the school's own figure
+      'trinity-episcopal': '31%', // 31% of students, 2026–27 School Profile (excludes Tuition Remission)
     },
     quals: {
       cannon: {
@@ -1390,6 +1431,8 @@ export const VALUE_METRICS: ValueMetric[] = [
         // VERIFY (dev note, 2026-12-03): gone from the rebuilt /admissions/tuition page.
         text: 'Approximately 21% of families, from the school’s tuition page as last published in Nov 2026. It is a share of families rather than of students, and the school did not date it.',
       },
+      'charlotte-prep': { kind: 'scope', text: '10% of families received tuition assistance in 2024–25, the school’s own figure. It is a share of families, not of students.' },
+      'trinity-episcopal': { kind: 'scope', text: '31% of students received financial support in 2026–27, per the school’s 2026–27 School Profile. The figure leaves out tuition remission, a tuition benefit for employees.' },
     },
   },
   {
@@ -1409,6 +1452,8 @@ export const VALUE_METRICS: ValueMetric[] = [
       'hickory-grove-christian': null, // church ministry exempt from Form 990 — no filing exists to find
       'gaston-day': null, // no total aid budget published in dollars
       'providence-day': '$3.68M', // $3,683,971 (2017–18, most recent published)
+      'charlotte-prep': '$477K', // $476,679, Form 990, fiscal year ending June 2025 (49 students)
+      'trinity-episcopal': '$2.14M', // $2,139,114, 2026–27 School Profile (excludes Tuition Remission)
     },
     quals: {
       cannon: {
@@ -1427,6 +1472,8 @@ export const VALUE_METRICS: ValueMetric[] = [
         kind: 'scope',
         text: '$3,683,971 — the most recent figure the school publishes, from 2017–18, so it is older than the others shown here.',
       },
+      'charlotte-prep': { kind: 'scope', text: '$476,679 in tuition assistance to 49 students in the fiscal year ending June 2025. It comes from the school’s IRS Form 990, which calls it “Reduction in tuition base.” The school’s own pages publish no total.' },
+      'trinity-episcopal': { kind: 'scope', text: '$2,139,114 in financial support awarded in 2026–27, per the school’s 2026–27 School Profile. It leaves out tuition remission, a tuition benefit for employees.' },
     },
   },
   {
@@ -1446,6 +1493,8 @@ export const VALUE_METRICS: ValueMetric[] = [
       'hickory-grove-christian': null, // church ministry (990-exempt) — no average published or derivable
       'gaston-day': null, // no average award published
       'providence-day': '$13,695', // average grant (2017–18, most recent published)
+      'charlotte-prep': null, // no average published; the 990 total is not divided by its student count
+      'trinity-episcopal': null, // no average published
     },
     quals: {
       'charlotte-latin': {
@@ -1947,6 +1996,8 @@ export const VALUE_METRICS: ValueMetric[] = [
       // blanking the cell.
       'charlotte-christian': '6:00 PM', // LS Extended Day JK–4 to 6:00; MS grades 5–8 stop at 5:00
       'charlotte-catholic': null, // no referent — CCHS is a 9-12 school with no lower school. The MACS ASEP aftercare programme serves 'the K-8 children, full day preschoolers' and its roster names six K-8 schools with CCHS absent; the 90-page CCHS handbook has zero aftercare mentions
+      'charlotte-prep': '5:30 PM', // K–8 After School Program and Early School Extended Day both end 5:30
+      'trinity-episcopal': '6:00 PM', // Trinity Extended Day (TED), K–8, dismissal to 6:00
     },
     quals: {
       'gaston-day': {
@@ -1989,6 +2040,8 @@ export const VALUE_METRICS: ValueMetric[] = [
         kind: 'official',
         text: 'The Afterschool program (TK–5) and Study Hall (grades 6–11) share one 2:30–5:30 p.m. window, so 5:30 p.m. is the latest pickup.',
       },
+      'charlotte-prep': { kind: 'official', text: 'The K–8 After School Program runs from dismissal to 5:30 p.m., and the Early School’s Extended Day also ends at 5:30. There is no morning care.' },
+      'trinity-episcopal': { kind: 'official', text: 'Trinity Extended Day runs from dismissal to 6:00 p.m. on regular school days, for every grade K–8. There is no morning care.' },
     },
   },
 
@@ -2025,9 +2078,12 @@ export const VALUE_METRICS: ValueMetric[] = [
       'hickory-grove-christian': '≈$260/mo', // $2,600/yr ÷ 10 — the TK–5 annual price on the Tuition and Fees page (published since at least 2026-11-20, plan consistency HG-16); $35/day Adventure Days is a separate out-of-session program
       'gaston-day': '$100/wk', // Lower School weekly rate, 2026-27 fee schedule; MS $60/wk; drop-in $30/day LS and $15/day MS
       'providence-day': '$750/mo', // TK · 1–6 p.m. tier · 5 days/wk, 2026-27
+      'charlotte-prep': '≈$590/mo', // $5,900/yr ÷ 10, Pre-Primary/Primary Extended Day 12:00–5:30, 2026–27
+      'trinity-episcopal': '$380/mo', // TED monthly rate, every grade K–8, 2026–27
     },
     tileBasis: {
       'charlotte-latin': 'TK/K · 5 days to 6:00 p.m. · $4,650 a semester',
+      'charlotte-prep': 'Pre-Primary/Primary · 12:00–5:30 p.m. · $5,900 a year',
     },
     // The year's total under each monthly figure. Cannon's, Latin's and Hickory
     // Grove's are the schools' OWN published figures ($3,784/yr, $4,650/sem × 2,
@@ -2043,6 +2099,8 @@ export const VALUE_METRICS: ValueMetric[] = [
       'carmel-christian': '≈$2,205/yr', // $245 × 9 published billing months
       'providence-day': '≈$6,750/yr', // $750 × 9, the months the school's own After School card assumes
       'hickory-grove-christian': '$2,600/yr', // published as an annual figure
+      'charlotte-prep': '$5,900/yr',
+      'trinity-episcopal': '≈$3,420/yr',
     },
     quals: {
       'hickory-grove-christian': {
@@ -2081,6 +2139,8 @@ export const VALUE_METRICS: ValueMetric[] = [
         kind: 'scope',
         text: 'Transitional Kindergarten at the 1–6 p.m. tier, five days a week, billed monthly at $750. The yearly total assumes 9 billing months, and the school states outright that its number of billing months is not published. TK dismisses at 1:00 p.m., so this covers 5 hours a day; Grades 1–5 at 3–6 p.m. is $470/mo, and there is no drop-in option.',
       },
+      'charlotte-prep': { kind: 'scope', text: 'Prep publishes annual prices. The highest is the Early School’s Pre-Primary/Primary Extended Day, 12:00–5:30 p.m., at $5,900 a year. The monthly figure above spreads that over 10 months, not a rate the school quotes. The K–8 After School Program, 3:00–5:30 p.m., is $4,500 a year, and drop-in care is $20 an hour.' },
+      'trinity-episcopal': { kind: 'scope', text: 'Trinity Extended Day has one monthly rate for every grade K–8: $380, or $355 for each additional sibling. It runs from dismissal to 6:00 p.m., and the rate does not change with days a week. The yearly total assumes 9 billing months, which the school does not publish.' },
     },
   },
 
@@ -2118,6 +2178,8 @@ export const VALUE_METRICS: ValueMetric[] = [
       'hickory-grove-christian': '6', // six distinct weeks in the Summer 2023 catalog (May 30, Jun 5, 12, 19, 26, Jul 24); the live pages show no dates (2027 slate due spring 2027)
       'gaston-day': '8', // June 1 - July 31 2026; no camp the week of June 29 or on June 19, so 8 numbered weeks are not 8 consecutive ones
       'providence-day': '9', // June 1 – July 31, the longest season on this row
+      'charlotte-prep': '7', // June 8 – July 31 2026, no camp the week of June 29; the last season published
+      'trinity-episcopal': '6', // June 15 – July 24 2026; June 15–18 and June 29–July 2 were four-day weeks
     },
     quals: {
       'charlotte-catholic': {
@@ -2141,6 +2203,8 @@ export const VALUE_METRICS: ValueMetric[] = [
         kind: 'scope',
         text: 'Eight camp weeks between June 1 and July 31, not consecutive — the week of June 29 has no camps.',
       },
+      'charlotte-prep': { kind: 'scope', text: 'Seven weeks, June 8 to July 31, 2026, with no camp the week of June 29. June 15–18 was a four-day week. Summer 2026 is the last season the school published.' },
+      'trinity-episcopal': { kind: 'scope', text: 'Six weeks, June 15 to July 24, 2026. Two were four-day weeks, with no camp on June 19 or July 3. Registration for the 2027 camps opens in January 2027.' },
     },
   },
   {
@@ -2160,6 +2224,8 @@ export const VALUE_METRICS: ValueMetric[] = [
       'hickory-grove-christian': '15', // Summer 2023 slate (representative): 15 camps in 17 sessions (Science and Fluency run twice) — 9 academic + Boot Camp + 5 athletic
       'gaston-day': '27', // the live 2026 catalog lists 27 entries (2 Camp Spartan + 11 enrichment + 10 partner + 3 Nike + tutoring); re-counted 2026-11-20
       'providence-day': '170', // priced brochure rows; 151 distinct names
+      'charlotte-prep': '16', // camps in the 2026 brochure, each counted once; summer 2026
+      'trinity-episcopal': '83', // priced rows of the school's 2026 grid (sessions); 71 distinct camps on the card
     },
     quals: {
       'charlotte-catholic': {
@@ -2195,6 +2261,8 @@ export const VALUE_METRICS: ValueMetric[] = [
         kind: 'scope',
         text: '19 distinct camps named on the public 2026 page — a per-camp count, not the per-week session count most schools beside it publish. The school separately markets "29 camps"; per-week variants and portal-only offerings likely account for the difference.',
       },
+      'charlotte-prep': { kind: 'scope', text: '16 camps in the school’s own 2026 brochure, each counted once however many weeks it ran. Nike Soccer Camp, run on campus by US Sports Camps, is included. Summer 2026 is the last season the school published.' },
+      'trinity-episcopal': { kind: 'scope', text: '83 camp sessions in the school’s own 2026 grid, from 71 distinct camps. A camp offered in two weeks counts twice.' },
     },
   },
   {
@@ -2221,6 +2289,8 @@ export const VALUE_METRICS: ValueMetric[] = [
       'hickory-grove-christian': 'rising 1–8, plus 11th and 12th', // Summer 2023: camps rising 1st–8th + the HS College Admissions Boot Camp (11–12)
       'gaston-day': 'rising PK–Grade 12', // Camp Spartan Jr from rising PK; tutoring to rising 12th; Nike camps by age (8-17)
       'providence-day': '4–18', // four by January 1, 2026; About page says 4.5 to 18
+      'charlotte-prep': 'rising Primary & TK–Grade 8', // Young Adventurers (rising Primary & TK) to 8th grade; summer 2026
+      'trinity-episcopal': 'rising K–Grade 8', // Wildcat Summer Camp, rising K–8, summer 2026
     },
     quals: {
       'charlotte-catholic': {
@@ -2264,6 +2334,8 @@ export const VALUE_METRICS: ValueMetric[] = [
         kind: 'range',
         text: 'From the Summer 2023 catalog: camps for rising 1st–8th graders, plus a College Admissions Boot Camp for rising 11th and 12th graders. The live page now advertises camps for rising kindergarten through middle school.',
       },
+      'charlotte-prep': { kind: 'range', text: 'The youngest camp, Young Adventurers, takes rising Primary and Transitional Kindergarten campers. The other camps run through 8th grade. Summer 2026 is the last season the school published.' },
+      'trinity-episcopal': { kind: 'range', text: 'Wildcat Summer Camp served rising kindergarten through rising 8th grade in 2026. It is open to any child in the community.' },
     },
   },
   {
@@ -2294,6 +2366,8 @@ export const VALUE_METRICS: ValueMetric[] = [
       'hickory-grove-christian': null, // no summer wrap-around care — after-school program is closed in summer, camps are half-day only
       'gaston-day': '7:45 AM–5:00 PM', // before-camp care 7:45-8:30 ($25/wk) through after-camp care 3:30-5:00 ($35/wk)
       'providence-day': '7:00 AM–6:00 PM', // Before Care from 7, After Care to 6 — the widest span
+      'charlotte-prep': '8:00 AM–5:00 PM', // Before Care 8–9, After Care 4–5, summer 2026
+      'trinity-episcopal': '7:45 AM–5:30 PM', // before-camp 7:45–9:00, after-camp 4:00–5:30, summer 2026
     },
     quals: {
       'gaston-day': {
@@ -2328,6 +2402,8 @@ export const VALUE_METRICS: ValueMetric[] = [
         kind: 'scope',
         text: 'Wrap-around care is limited to the 12–1 PM After Camp Lunch Hour add-on; no before-camp or full-day care is published.',
       },
+      'charlotte-prep': { kind: 'scope', text: 'A nine-hour span in summer 2026. Before Care ran 8:00–9:00 a.m. and After Care 4:00–5:00 p.m., at $60 a week each or $110 a week for both.' },
+      'trinity-episcopal': { kind: 'scope', text: 'A span of nine hours and 45 minutes in summer 2026. Before-camp care ran 7:45–9:00 a.m. at $85 a week, and after-camp care 4:00–5:30 p.m. at $90 a week, or $175 for both. Half-day morning campers could not buy after-care.' },
     },
   },
 

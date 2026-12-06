@@ -34,17 +34,29 @@
  *   - run sub-lines name the span's year count (`14 years` / `13 years`);
  *   - a school with no band for a grade is null on the rows that need it
  *     (Charlotte Catholic: null on four rows, a value on tuition-upper and
- *     run-912).
+ *     run-912; Trinity Episcopal and Charlotte Prep, PreK-8: null on the four
+ *     rows that need grades 9–12);
+ *   - DIVISIONS (plan `k8compare`): the rows carrying `needsDivisions` are
+ *     exactly the six, with exactly the lists in NEEDS; a school missing a
+ *     division a row needs (`missingDivisions`, mirrored below) has a null
+ *     cell with no sub-line and no qual, so Compare can render "Ends at
+ *     grade 8" / "Starts at grade 9"; and the brand flags agree with the
+ *     bands both ways: no Lower/Middle bands (msStart null) ⇔
+ *     `hasLowerGrades: false`, no grade-12 band ⇔ `hasHighSchool: false`.
  *
  * Run: npm run check:tuition  (chained into `npm run build`).
- * REPORTS_FILE=<path> points it at a copy of financialAidReports.ts, for
- * negative tests.
+ * REPORTS_FILE=<path>, METRICS_FILE=<path> and BRANDS_FILE=<path> point it at a
+ * copy of financialAidReports.ts, metricValues.ts or brands.ts, for negative
+ * tests (a metricValues copy must sit in src/data/, for its relative import).
  */
 import path from 'node:path'
 
 const REPORTS_FILE = process.env.REPORTS_FILE || 'src/data/financialAidReports.ts'
-const { VALUE_METRICS } = await import(path.resolve('src/data/metricValues.ts'))
+const METRICS_FILE = process.env.METRICS_FILE || 'src/data/metricValues.ts'
+const { VALUE_METRICS } = await import(path.resolve(METRICS_FILE))
 const { financialAidReport } = await import(path.resolve(REPORTS_FILE))
+const BRANDS_FILE = process.env.BRANDS_FILE || 'src/data/brands.ts'
+const { BRANDS } = await import(path.resolve(BRANDS_FILE))
 
 const KEYS = ['tuition-lower', 'tuition-middle', 'tuition-upper', 'run-prek12', 'run-ms12', 'run-912']
 const TILE_KEY = 'tuition-upper'
@@ -72,7 +84,26 @@ const GRADE_BANDS = {
   'gaston-day': { msStart: 5, grades: { PK: 'Preschool/Pre-K full day', ...span('Kindergarten–4th', 'K', 4), ...span('5th–8th', 5, 8), ...span('9th–12th', 9, 12) } },
   // A 9–12 school: no Lower or Middle School, so four rows are null.
   'charlotte-catholic': { msStart: null, grades: { ...span('Community', 9, 12) } },
+  // PreK-8 schools (plan k8compare): no grade 9–12 band, so the four rows that
+  // need an Upper School are null and render "Ends at grade 8".
+  'trinity-episcopal': { msStart: 6, grades: { ...span('Grades K–5', 'K', 5), ...span('Grades 6–8', 6, 8) } },
+  'charlotte-prep': { msStart: 5, grades: { PK: 'Transitional K (8:30–2:30)', K: 'Kindergarten', ...span('Grades 1–4', 1, 4), ...span('Grades 5–8', 5, 8) } },
 }
+
+/** The divisions each tuition row needs; must equal each row's `needsDivisions`. */
+const NEEDS = {
+  'tuition-lower': ['lower'],
+  'tuition-middle': ['middle'],
+  'tuition-upper': ['upper'],
+  'run-prek12': ['lower', 'middle', 'upper'],
+  'run-ms12': ['middle', 'upper'],
+  'run-912': ['upper'],
+}
+
+/* Mirrors `missingDivisions` in src/lib/manifest.ts, which cannot load under
+   plain Node (it imports schools.json). Keep the two identical. */
+const missingDivisions = (slug, needs = []) =>
+  needs.filter((d) => (d === 'upper' ? BRANDS[slug]?.hasHighSchool === false : BRANDS[slug]?.hasLowerGrades === false))
 
 /** Reports whose own "full run" stat must equal a derived run. */
 const REPORT_RUN_STATS = {
@@ -175,6 +206,36 @@ for (const row of rows) {
       if (row.key.startsWith('run-') && !sub.includes(' rates · ')) findings.push(`${tag} ${s}: run sub-line "${sub}" must read "(<year> rates · <span>)"`)
       if (row.key === 'run-prek12' && !sub.includes(`${d.years} years`)) findings.push(`${tag} ${s}: sub-line "${sub}" must name ${d.years} years`)
     }
+  }
+}
+
+// Divisions (plan k8compare).
+for (const r of VALUE_METRICS) {
+  if (r.needsDivisions == null) continue
+  if (!(r.key in NEEDS)) findings.push(`${r.key}: carries needsDivisions, but only the six tuition rows may`)
+}
+for (const row of rows) {
+  const want = NEEDS[row.key]
+  if (JSON.stringify(row.needsDivisions ?? null) !== JSON.stringify(want)) {
+    findings.push(`${row.key}: needsDivisions must be ${JSON.stringify(want)} (found ${JSON.stringify(row.needsDivisions ?? null)})`)
+  }
+  for (const [s, v] of Object.entries(row.values)) {
+    const missing = missingDivisions(s, row.needsDivisions)
+    if (missing.length === 0) continue
+    if (v != null) findings.push(`division cell ${row.key} ${s}: the school has no ${missing.join('/')} division, so the cell must be null ("${v}" found)`)
+    if (row.subs?.[s] != null) findings.push(`division cell ${row.key} ${s}: the school has no ${missing.join('/')} division, so the cell takes no sub-line`)
+    if (row.quals?.[s]) findings.push(`division cell ${row.key} ${s}: the school has no ${missing.join('/')} division, so the cell takes no qual`)
+  }
+}
+for (const s of slugs) {
+  const cfg = GRADE_BANDS[s]
+  const noLower = cfg.msStart == null
+  const noUpper = cfg.grades['12'] == null
+  if (noLower !== (BRANDS[s]?.hasLowerGrades === false)) {
+    findings.push(`brand flag ${s}: its bands ${noLower ? 'have no Lower or Middle School' : 'price a Lower and Middle School'}, so brands.ts must ${noLower ? 'set' : 'not set'} hasLowerGrades: false`)
+  }
+  if (noUpper !== (BRANDS[s]?.hasHighSchool === false)) {
+    findings.push(`brand flag ${s}: its bands ${noUpper ? 'have no grade-12 band' : 'price grade 12'}, so brands.ts must ${noUpper ? 'set' : 'not set'} hasHighSchool: false`)
   }
 }
 
