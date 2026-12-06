@@ -2140,7 +2140,7 @@ export const VALUE_METRICS: ValueMetric[] = [
         text: 'Transitional Kindergarten at the 1–6 p.m. tier, five days a week, billed monthly at $750. The yearly total assumes 9 billing months, and the school states outright that its number of billing months is not published. TK dismisses at 1:00 p.m., so this covers 5 hours a day; Grades 1–5 at 3–6 p.m. is $470/mo, and there is no drop-in option.',
       },
       'charlotte-prep': { kind: 'scope', text: 'Prep publishes annual prices. The highest is the Early School’s Pre-Primary/Primary Extended Day, 12:00–5:30 p.m., at $5,900 a year. The monthly figure above spreads that over 10 months, not a rate the school quotes. The K–8 After School Program, 3:00–5:30 p.m., is $4,500 a year, and drop-in care is $20 an hour.' },
-      'trinity-episcopal': { kind: 'scope', text: 'Trinity Extended Day has one monthly rate for every grade K–8: $380, or $355 for each additional sibling. It runs from dismissal to 6:00 p.m., and the rate does not change with days a week. The yearly total assumes 9 billing months, which the school does not publish.' },
+      'trinity-episcopal': { kind: 'scope', text: 'Trinity Extended Day has one monthly rate for every grade K–8: $380, or $355 for each additional sibling. It runs from dismissal to 6:00 p.m., and the school publishes no days-a-week pricing. The yearly total assumes 9 billing months, which the school does not publish.' },
     },
   },
 
@@ -2402,7 +2402,7 @@ export const VALUE_METRICS: ValueMetric[] = [
         kind: 'scope',
         text: 'Wrap-around care is limited to the 12–1 PM After Camp Lunch Hour add-on; no before-camp or full-day care is published.',
       },
-      'charlotte-prep': { kind: 'scope', text: 'A nine-hour span in summer 2026. Before Care ran 8:00–9:00 a.m. and After Care 4:00–5:00 p.m., at $60 a week each or $110 a week for both.' },
+      'charlotte-prep': { kind: 'scope', text: 'A nine-hour span in summer 2026. Before Care ran 8:00–9:00 a.m. and After Care 4:00–5:00 p.m., at $60 a week each or $110 a week for both. Summer 2026 is the last season the school published.' },
       'trinity-episcopal': { kind: 'scope', text: 'A span of nine hours and 45 minutes in summer 2026. Before-camp care ran 7:45–9:00 a.m. at $85 a week, and after-camp care 4:00–5:30 p.m. at $90 a week, or $175 for both. Half-day morning campers could not buy after-care.' },
     },
   },

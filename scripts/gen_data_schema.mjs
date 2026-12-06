@@ -1048,11 +1048,13 @@ w()
   // as the components build them, through the checker's loader.
   const { loadComparableMatrices } = await import('./check_compare_matrices.mjs')
   const mx = await loadComparableMatrices()
-  const count = (rows) => rows.map((r) => `${r.count}/${mx.slugs.length}`)
-  const rowTable = (rows, label) => {
+  // The summer matrix also holds the PreK-8 schools that research Summer
+  // Programs (plan `k8compare`), so it is counted over its own schools.
+  const count = (rows, total) => rows.map((r) => `${r.count}/${total}`)
+  const rowTable = (rows, label, total = mx.slugs.length) => {
     w(`| ${label} | Schools |`)
     w('|---|--:|')
-    rows.forEach((r, i) => w(`| \`${r.key}\` | ${count(rows)[i]} |`))
+    rows.forEach((r, i) => w(`| \`${r.key}\` | ${count(rows, total)[i]} |`))
     w()
   }
   w('**The four "offered" matrices** (`src/components/CompareMatrixRows.tsx` and one thin')
@@ -1092,8 +1094,10 @@ w()
   w('(generic buckets → null); Charlotte Country Day files camps by time of day, so its rows come from')
   w('`SUMMER_OVERRIDES`, a camp name per row that the check asserts exists. Every tooltip ends with the')
   w("catalog's `intro`, where the sample / archive caveats live. A school with no summer module is N/A.")
+  w('The PreK-8 schools that hold Summer Programs have columns here too (plan `k8compare`), so its')
+  w('counts are over the high schools plus those schools.')
   w()
-  rowTable(mx.summer.matrix.rows, 'Camp row')
+  rowTable(mx.summer.matrix.rows, 'Camp row', mx.summerSlugs.length)
   w('**Rule for a new school:** every department name, club category label and summer filter label')
   w('must be in its alias table or `check:matrices` fails; its arts claims are typed into')
   w('`src/data/artsMatrix.ts` with a verbatim cite each. A genuinely new row needs a key in the')

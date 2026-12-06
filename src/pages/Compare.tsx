@@ -5,7 +5,7 @@ import { topicLabel, metricLabel } from '../lib/labels.ts'
 import {
   /* Every school on this page comes from `compareSchoolsFor(activeTopic)`,
      read once as `pickable`, not from the full roster. On every topic but a
-     holder-default one that is exactly the COMPARABLE list: a PreK-8 school has
+     COMPARE_K8_TOPICS one that is exactly the COMPARABLE list: a PreK-8 school has
      no grades 9-12, so most rows have no referent and `0 / 8` on the Ivy row
      would read as a result rather than an absence (see `comparableSchools` in
      lib/manifest.ts). On a COMPARE_K8_TOPICS topic it adds the PreK-8 schools
@@ -23,6 +23,7 @@ import {
   topicHolders,
   COMPARE_HOLDER_DEFAULT_TOPICS,
   missingDivisions,
+  hasHighSchool,
   /* Topics likewise come from the COMPARABLE list: an area only PreK-8 schools
      research has no column to fill once they are excluded. See
      `comparableTopics` in lib/manifest.ts. */
@@ -238,13 +239,6 @@ function fractionOf(v: string | null | undefined): number | null {
   return den > 0 ? Number(m[1]) / den : null
 }
 
-/* The two ends of a numeric range, in comparable units.
-
-   Grade bands and ages are mixed in the same column — "4–18" is in years while
-   "JK–Grade 12" is in grades — so grade tokens are mapped onto the age a child
-   in that grade turns. Without this the two kinds cannot be ranked against each
-   other at all, which is why the old reading scored "JK–Grade 12" as 12 and
-   "4–18" as 418. */
 /**
  * The chrome key for a null cell on a row this school's grades cannot have
  * (plan `k8compare`): `endsAtGrade8` when the row needs an Upper School the
@@ -257,6 +251,13 @@ function spanNaKey(slug: string, needs: ValueMetric['needsDivisions']): 'endsAtG
   return missing.includes('upper') ? 'endsAtGrade8' : 'startsAtGrade9'
 }
 
+/* The two ends of a numeric range, in comparable units.
+
+   Grade bands and ages are mixed in the same column — "4–18" is in years while
+   "JK–Grade 12" is in grades — so grade tokens are mapped onto the age a child
+   in that grade turns. Without this the two kinds cannot be ranked against each
+   other at all, which is why the old reading scored "JK–Grade 12" as 12 and
+   "4–18" as 418. */
 function agePointOf(part: string): number | null {
   const t = part.trim()
   // Named early-years bands, in the spellings the data actually uses.
@@ -409,9 +410,11 @@ export function Compare({ topic, schools }: Props) {
      feel broken. toggleSchool() below always navigates with an explicit
      (possibly empty) selection, so `cleared` tells the two apart. */
   const [cleared, setCleared] = useState(false)
-  /* The schools this topic offers, and its default selection. Both are the
-     general ones on every topic but a holder-default one (Faith & Spiritual
-     Life), which opens on the schools that hold it. */
+  /* The schools this topic offers, and its default selection. The picker adds
+     the PreK-8 schools that hold a COMPARE_K8_TOPICS topic (plans
+     `faithcompare`, `k8compare`); the default is the general one on every topic
+     but a holder-default one (Faith & Spiritual Life), which opens on the
+     schools that hold it. */
   const pickable = compareSchoolsFor(activeTopic)
   const topicDefault = compareDefaultSlugsFor(activeTopic)
   const wanted = cleared ? [] : schools.length ? schools : topicDefault
@@ -649,7 +652,10 @@ export function Compare({ topic, schools }: Props) {
                     // differently per language (`a.m.` in French, `صباحًا` in
                     // Arabic), so parsing what the reader sees would rank the row
                     // correctly in English and arbitrarily elsewhere.
-                    const nums = cols.map((s) => rankValueOf(vm, s.slug))
+                    // A PreK-8 column (on a COMPARE_K8_TOPICS topic) is shown but never
+                    // tinted (plan `k8compare`): the tint ranks the high-school peers
+                    // the row was written for, as the accepted design draws it.
+                    const nums = cols.map((s) => (hasHighSchool(s.slug) ? rankValueOf(vm, s.slug) : null))
                     const present = nums.filter((n): n is number => n != null)
                     const best =
                       !vm.noLead && cols.length > 1 && present.length > 1 && Math.min(...present) !== Math.max(...present)

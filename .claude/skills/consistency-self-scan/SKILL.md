@@ -161,7 +161,9 @@ node scripts/check_consistency.mjs --report > "$SCRATCH/r8.txt"
 | `hg-k8` | hickory-grove-christian, trinity-episcopal, charlotte-prep | 263 |
 
 The five largest pages each get an agent. The two K–8 schools stay together, because their shape
-(no College Support, no Compare rows) is a pattern of its own. `dd-gd-car` is the pace-setter, so
+(no College Support; Compare cells and stat tiles only on Faith & Spiritual Life, Summer
+Programs, After School and Financial Aid & Tuition, plan `k8compare`) is a pattern of its own.
+Check those cells and tiles against their cards like any school's. `dd-gd-car` is the pace-setter, so
 a round that wants more speed splits it next.
 
 **Check that the groups cover every slug in `schools.json`.** A school added since this table

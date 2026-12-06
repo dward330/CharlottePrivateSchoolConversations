@@ -95,8 +95,9 @@ export const SUMMER_CATEGORY_ALIASES: Record<string, SummerRowKey[] | null> = {
   'Performing arts': ['performingArts'],
   // Charlotte Prep (PreK-8, plan k8compare). "Specialty" mixes art, music,
   // theatre, coding and cooking, so it is a generic bucket and the rows come
-  // from named camps (SUMMER_OVERRIDES). Junior Counselor is a role for
-  // rising 8th graders, not a kind of camp. "Day camp" and "Tutoring" are
+  // from named camps (SUMMER_OVERRIDES). Junior Counselor is a leadership
+  // program for rising 8th graders, not an activity category (it still counts
+  // as one of Prep's 16 camps). "Day camp" and "Tutoring" are
   // already mapped above (Gaston Day).
   'Specialty': null,
   'Junior Counselor': null,

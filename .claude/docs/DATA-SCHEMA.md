@@ -1593,19 +1593,21 @@ counts (a label mapping to two rows cannot attribute its clubs; `us-organization
 (generic buckets → null); Charlotte Country Day files camps by time of day, so its rows come from
 `SUMMER_OVERRIDES`, a camp name per row that the check asserts exists. Every tooltip ends with the
 catalog's `intro`, where the sample / archive caveats live. A school with no summer module is N/A.
+The PreK-8 schools that hold Summer Programs have columns here too (plan `k8compare`), so its
+counts are over the high schools plus those schools.
 
 | Camp row | Schools |
 |---|--:|
-| `dayCamp` | 9/11 |
-| `sports` | 12/11 |
-| `stem` | 10/11 |
-| `visualArts` | 11/11 |
-| `performingArts` | 10/11 |
-| `culinary` | 10/11 |
-| `academic` | 11/11 |
-| `nature` | 5/11 |
-| `games` | 7/11 |
-| `faith` | 2/11 |
+| `dayCamp` | 9/13 |
+| `sports` | 12/13 |
+| `stem` | 10/13 |
+| `visualArts` | 11/13 |
+| `performingArts` | 10/13 |
+| `culinary` | 10/13 |
+| `academic` | 11/13 |
+| `nature` | 5/13 |
+| `games` | 7/13 |
+| `faith` | 2/13 |
 
 **Rule for a new school:** every department name, club category label and summer filter label
 must be in its alias table or `check:matrices` fails; its arts claims are typed into

@@ -38,12 +38,13 @@
 // research, not by carrying a flag.
 //
 // NO COMPARE AFFORDANCE ANYWHERE IN THIS AREA. PreK-8 schools are excluded from
-// the Compare page (user decision, 2026-09-15; the one exception is Faith &
-// Spiritual Life, plan `faithcompare`, and this area is never on it), so this area shows no
-// "Compare on this topic" button and no Compare-style column treatment. It is a
-// dossier-only surface. Its stat tiles therefore read the topic's OWN data
-// rather than VALUE_METRICS — a PreK-8 school has no metricValues.ts entries at
-// all — following the AdmissionsStatBand precedent.
+// the Compare page (user decision, 2026-09-15; the exceptions are the
+// COMPARE_K8_TOPICS in lib/manifest.ts, plans `faithcompare` and `k8compare`,
+// and this area is never one of them), so this area shows no "Compare on this
+// topic" button and no Compare-style column treatment. It is a dossier-only
+// surface. Its stat tiles therefore read the topic's OWN data rather than
+// VALUE_METRICS, which has no High School Placement rows, following the
+// AdmissionsStatBand precedent.
 //
 // Every figure belongs to the school that published it: transcribed from its own
 // pages and named news coverage, with the hard data and source URLs committed

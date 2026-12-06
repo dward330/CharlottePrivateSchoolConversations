@@ -44,7 +44,8 @@ so it is the truth about what ships.
 - **§2 and §3** for every prose card key and structured card inside each area.
 - **§4** for every Compare row.
 - **§5** for the standalone layers (course catalog, club catalog, Cup ledger, review links).
-- **§7** for the K–8 shape. A K–8 school has no College Support and is off Compare.
+- **§7** for the K–8 shape. A K–8 school has no College Support, and is on Compare only for
+  Faith & Spiritual Life, Summer Programs, After School and Financial Aid & Tuition.
 
 Never list schools, areas or cards from memory. The area list has grown many times.
 
