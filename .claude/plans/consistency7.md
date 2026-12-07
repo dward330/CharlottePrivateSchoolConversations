@@ -680,3 +680,26 @@ from the Phase 1 build, no before-dump kept.
 **Open:** the reviewer could not determine whether Davidson Day's five-year volleyball bar
 (111–33–2) counts 2025–26 with the old 18–11; no record lists the seasons it sums, and no figure
 on the page contradicts it now.
+
+### Extra adversarial review 2026-12-06 (requested by the developer)
+
+After the two standard passes, the developer asked for one more over everything added since
+(`113c46c5..HEAD`: the bold footer, the filtered count, bar periods, bars through 2025–26 and three
+seasons on every bar). One fresh reviewer, the closing-loop brief scoped to that diff, fresh dumps.
+5 found, 5 confirmed, 0 rejected, 5 fixed (developer picked all), 0 declined.
+
+- #1 (R1) must-fix, Providence Day: the girls soccer season note still said no source confirmed
+  2024–25 beside the new 22–2–1 — fixed (the note now gives 22–2–1 and the 1–0 OT final).
+- #2 (R2) should-fix: the research notes and this plan said every MaxPreps overlap matches; PD's
+  2024–25 boys basketball and Covenant Day's 2025–26 baseball do not — fixed (both named).
+- #3 (R3) should-fix, Carmel: the 2020–21 soccer bar sat beside a "2019–20 finals" column; the
+  columns group finals by calendar year — fixed (re-headed "2019 & 2020 finals", "2021 & 2022
+  finals", "2023 to 2026 finals").
+- #4 (R4) should-fix: the new MaxPreps figures were not in Show sources at seven schools — fixed
+  (20 links added, plus Covenant Day's highlights page).
+- #5 (R5) minor: "kept and tagged" did not fit the untagged Estep bar — fixed (note reworded).
+
+Open (not a finding): whether Carmel's 2021–22 26–3 is a full-season record; its season note has
+called it "regular-season" since before this round. **Fixed, not re-reviewed:** all five fixes.
+Sports re-captured from `cf00f499` ✓.
+
