@@ -5,7 +5,7 @@ status: implemented
 phases: 2
 created: 2026-12-07
 branch: fix/consistency8
-prs: []
+prs: [567]
 closing_loop: consistency-self-scan
 ---
 
