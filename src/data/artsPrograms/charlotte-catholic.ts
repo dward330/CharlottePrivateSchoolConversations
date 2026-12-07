@@ -268,7 +268,7 @@ export const charlotteCatholic: ArtsProgram = {
     ],
     ask: [
       'The performances calendar shows "No showings" — where do families actually find the season, and can we see this year’s?',
-      'Twelve ensembles is a lot for 1,330 students: how many students audition for the auditioned groups, and what proportion get in?',
+      'How many students audition for the auditioned groups, and what proportion get in?',
       'The Fine Arts Center serves all MACS schools — how often does that limit CCHS rehearsal or performance time?',
       'Honors ensembles carry a quality point. Is there any cap on how many arts Honors courses count toward the weighted GPA?',
       'Five Blumey finalists a year from 2024 to 2026, and no win in 2025 or 2026 — what does the theatre program think is the gap?',

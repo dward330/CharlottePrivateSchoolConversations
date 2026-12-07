@@ -68,7 +68,7 @@ export const davidsonDay: ClubsProgram = {
       },
       {
         value: '13',
-        valueLabel: 'students · a national first',
+        valueLabel: 'students',
         name: 'Davidson College Deliberative Citizenship Initiative',
         detail:
           'Thirteen Upper Schoolers completed two deliberation modules, on social safety nets and on constitutional rights. The students went to expert panels and two-hour small-group talks. The talks were built around respectful discussion rather than debating to win.',
@@ -89,7 +89,7 @@ export const davidsonDay: ClubsProgram = {
     flags: [
       {
         kind: 'not-a-club',
-        text: 'Two of the school’s most striking service stories are explicitly not clubs. Longevity LKN is a student-founded 501(c)(3) nonprofit, not a school club. The nonprofit has screened over 100 community members for blood pressure across Lake Norman. In the AFAR archaeology work, 13 students excavated the Adam Spach Rock House alongside professional archaeologists. Those students were the first high schoolers to work with the North Carolina State Historic Preservation Office. The school’s own page never defines that work as a club. The Deliberative Citizenship partnership is a structured program, and Patriot Pals is a peer-mentorship tradition.',
+        text: 'Two of the school’s most striking service stories are explicitly not clubs. Longevity LKN is a student-founded 501(c)(3) nonprofit, not a school club. The nonprofit has screened over 100 community members for blood pressure across Lake Norman. In the AFAR archaeology work, 13 students excavated the Adam Spach Rock House alongside professional archaeologists. Those students worked with the North Carolina State Historic Preservation Office. The school’s own page never defines that work as a club. The Deliberative Citizenship partnership is a structured program, and Patriot Pals is a peer-mentorship tradition.',
       },
       {
         kind: 'gap',
