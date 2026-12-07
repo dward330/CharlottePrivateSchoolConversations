@@ -1439,6 +1439,16 @@ a gate.
   opens every card at 320/360/390px and fails on page overflow or clipped content. By
   default it visits only the cards the branch changed since `main`, through their deep
   links, and falls back to the full sweep on any render-code change; `-- --all` forces it.
+- **The browser audits run at their default scope unless render code changed** (user,
+  2026-12-07). `audit:daterender`, `audit:moneyrender` and `audit:mobile` already cover the
+  branch's changed cards, and they switch to the full sweep by themselves on a render-code
+  change. Pass `-- --all` only when you can name a change that could alter pages beyond those
+  cards: a component, render or format code in `src/lib`, a new render site, an extractor
+  field newly skipped or promoted, or a new locale. A changed build check
+  (`scripts/check_*.mjs`), data file or overlay is not a reason, even when a plan's
+  Verification asks for `--all`: run it scoped and say why. `/plan` does not write `--all`
+  into a data-only or check-only plan. The reason: consistency8 ran a full money sweep (~8 min)
+  because `check_consistency.mjs` had changed, and it could not have found anything.
 - **A checker parked at a permanently non-zero count stops being read.** Three checkers in
   this repo reached that state (`check:sepdrift`, `check:live` at 4,646 phantom findings,
   and the identical-strings report). Either fix the findings or ship the check as a
