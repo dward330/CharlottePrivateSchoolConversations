@@ -228,11 +228,16 @@ standing rule prefers anyway:
 https://www.carmelchristian.org/apps/pages/index.jsp?uREC_ID=587932&type=d ("Electives - Middle
 School", linking "the 2026-2027 Middle School Electives in a chart format"), verbatim:
 
-- ARTS: ART FOUNDATIONS (6th grade) · MIDDLE SCHOOL ART (7th & 8th grades) · MIDDLE SCHOOL BAND (6th,
- 7th & 8th grades) · IGNITE THE SOUND (6th grade) · IGNITE PRAISE BAND (7th & 8th grades) · CARMEL
- CHRISTIAN CHOIR (6th, 7th and 8th grades) · BEGINNING THEATRE (6th grade) · THEATRE ARTS (7th & 8th
- grades) · MUSICAL THEATRE (6th, 7th, & 8th grade) · STUDIO THEATRE (7th & 8th grades)
-- PHYSICAL ACTIVITY: PHYSICAL EDUCATION (6th, 7th, & 8th grades)
+- Page lead: "A variety of Middle School electives are offered for each grade level. One Arts course
+ is required in Middle School."
+- ARTS: ART FOUNDATIONS (6th grade) · MIDDLE SCHOOL ART ( 7th & 8th grades) · MIDDLE SCHOOL BAND (6th,
+ 7th & 8th grades - NO AUDITION REQUIRED - (pre-year instrument fittings for beginners) · IGNITE THE
+ SOUND (6th grade - NO AUDITION REQUIRED) · IGNITE PRAISE BAND (7th & 8th grades - AUDITION REQUIRED) ·
+ CARMEL CHRISTIAN CHOIR (6th, 7th and 8th grades - NO AUDITION REQUIRED) · BEGINNING THEATRE (6th grade
+ - NO AUDITION REQUIRED) · THEATRE ARTS (7th & 8th grades - NO AUDITION REQUIRED) · MUSICAL THEATRE
+ (6th, 7th, & 8th grade - NO AUDITION REQUIRED) · STUDIO THEATRE (7th & 8th grades - NO AUDITION
+ REQUIRED)
+- PHYSICAL ACTIVITY: PHYSICAL EDUCATION (6th, 7th, & 8th grades — PE UNIFORM REQUIRED*)
 - CORE CONTENT (Semester Long): FOUNDATIONAL SPANISH (6th grade) · NEWS AND MEDIA PRODUCTION (6th
  grade) · LEARNING CAD THROUGH TINKERCAD (6th grade) · STEM - COMPUTER SCIENCE FOR INNOVATORS AND
  THINKERS (6th grade) · STEM - EXPLORING DESIGN TECHNOLOGY (7th & 8th grades) · CODING (6th, 7th & 8th
