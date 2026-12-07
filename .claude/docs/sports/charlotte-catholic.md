@@ -1,5 +1,5 @@
 # Charlotte Catholic High School — Sports
-> Distilled from 6 source document(s) in `source-material/sports/charlotte-catholic/`. Auto-extracted full text, lightly cleaned. Rebuilt 2026-12-06.
+> Distilled from 6 source document(s) in `source-material/sports/charlotte-catholic/`. Auto-extracted full text, lightly cleaned. Rebuilt 2026-12-07.
 **Documents:** 247Sports Recruiting Rankings, College Commitments 2024-2026, College Commitments Class of 2027, Program Championships and College Commitments, Varsity Roster Cross-Reference 2026, Wells Fargo Cup Standings 2020-2026
 
 
@@ -649,13 +649,17 @@ Fall 2026 NCHSAA results, read 2026-12-06 from the association's own pages:
 
 ### Re-verification 2026-12-06 (plan consistency7, three-season win-% bars)
 
-The user asked (2026-12-06) that every win-% bar cover at least the last three complete seasons, 2023–24 to 2025–26, with ties counted half. The school's own published season record wins where it has one; the school's athletics pages checked publish only the current schedule (or refused scripted and Chrome access), so the rest are MaxPreps (history pages by curl, HTTP 200; per-season schedule pages read in Claude in Chrome where the history table shows 0-0). Every MaxPreps season that overlaps a Winning Record cell matches it.
+The user asked (2026-12-06) that every win-% bar cover at least the last three complete seasons, 2023–24 to 2025–26, with ties counted half. The school's own published season record wins where it has one; the school's athletics pages checked publish only the current schedule (or refused scripted and Chrome access), so the rest are MaxPreps (history pages by curl, HTTP 200; per-season schedule pages read in Claude in Chrome where the history table shows 0-0). Every MaxPreps season that overlaps a figure on the card matches it, with two exceptions found on the roster: Providence Day's 2024–25 boys basketball (24–7 on the card, 27-5 on MaxPreps; the bar keeps the card's cells) and Covenant Day's 2025–26 baseball (the school's 12–14, 13-15 on MaxPreps; the school's figure is used).
 
 Sources: https://www.maxpreps.com/nc/charlotte/charlotte-catholic-cougars/{lacrosse,baseball,football}/history/ (charlottecatholic.org/athletics links no results).
 
 - Boys lacrosse 22-1 · 16-8 · 21-3 = 59–12 (.831)
 - Baseball 23-10 · 22-6-1 · 23-5 = 68–21–1 (.761), replacing the two single-season baseball bars
 - Football 9-4 · 9-3 · 7-5 = 25–12 (.676)
+
+### Re-verification 2026-12-06 (plan consistency8, self-scan)
+
+https://www.maxpreps.com/nc/charlotte/charlotte-catholic-cougars/football/25-26/schedule/ (curl, HTTP 200), read 2026-12-06: "2025-26 Overall 7-5", "Conference 3-3 (3rd)". The twelve games: W 37-14 South Mecklenburg, W 16-7 @ Charlotte Christian, L 32-7 @ Providence Day, W 28-21 Kings Mountain, L 42-7 Weddington, W 14-13 (OT) @ Porter Ridge, L 21-0 Sun Valley, L 7-3 Marvin Ridge, W 28-14 @ Cuthbertson, W 49-0 @ Piedmont, then the playoffs: "11/14 … vs A.C. Reynolds** W 27-0" and "11/21 … @ Watauga** L 27-19". So 7-5 is the full season with both playoff games (6-4 in the regular season), 12 games in all. Points scored sum to 235 and points allowed to 198 across those same twelve games, playoffs included. The card's "across a twelve-game season, then a 27–0 shutout … in the opening playoff round" reads as a thirteenth game, and it leaves out the second-round loss.
 
 
 ---
@@ -1051,6 +1055,7 @@ Every row a school on Charlotte Catholic's table needs in `CUP_RECORDS`, all NCH
 - https://www.highschoolot.com/story/these-class-of-2026-north-carolina-players-are-committed-to-out-of-state-division-i-schools/21559634/
 - https://www.maxpreps.com/nc/charlotte/charlotte-catholic-cougars/<sport>/<yy-yy>/roster/
 - https://www.maxpreps.com/nc/charlotte/charlotte-catholic-cougars/football/
+- https://www.maxpreps.com/nc/charlotte/charlotte-catholic-cougars/football/25-26/schedule/
 - https://www.maxpreps.com/nc/charlotte/charlotte-catholic-cougars/{lacrosse,baseball,football}/history/
 - https://www.nchsaa.org/2020-2021-3a-football-championship-recap-charlotte-catholic-defense-shines-14-7-win/
 - https://www.nchsaa.org/2020-2021-nchsaa-womens-individual-tennis-state-championship-wraps/

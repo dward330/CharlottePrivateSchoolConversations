@@ -168,7 +168,7 @@ export const carmelChristian: SportsProgram = {
     seasonDetail: [
       {
         program: 'Boys Basketball',
-        text: '2021: lost the 4A final 85–94 to Cannon (Feb 27, 2021). 2022: NCISAA 4A champion — beat Greensboro Day 71–66 on Feb 26, 2022 at Wingate, Cade Tyson scoring 31. 2023: 28–4, lost the 4A final 48–53 to Christ School (Feb 25, 2023) behind a Jaeden Mustaf-led team. 2025: reached the 4A final again and lost 50–73 to Christ School (Feb 22, 2025), which three-peated. Regular-season records: 2021–22 26–3, 2022–23 28–4, 2016–17 21–6, 2015–16 22–8.',
+        text: '2021: lost the 4A final 85–94 to Cannon (Feb 27, 2021). 2022: NCISAA 4A champion — beat Greensboro Day 71–66 on Feb 26, 2022 at Wingate, Cade Tyson scoring 31. 2023: 28–4, lost the 4A final 48–53 to Christ School (Feb 25, 2023) behind a Jaeden Mustaf-led team. 2025: reached the 4A final again and lost 50–73 to Christ School (Feb 22, 2025), which three-peated. Season records, state finals included (MaxPreps): 2021–22 26–3, 2022–23 28–4. MaxPreps season records for earlier years: 2016–17 21–6, 2015–16 22–8.',
       },
       {
         program: 'Boys Soccer',
@@ -205,6 +205,7 @@ export const carmelChristian: SportsProgram = {
       { label: 'MaxPreps — Carmel Christian boys basketball, 2025–26', url: 'https://www.maxpreps.com/nc/matthews/carmel-christian-cougars/basketball/25-26/schedule/' },
       { label: 'MaxPreps — Carmel Christian boys soccer, 2025–26', url: 'https://www.maxpreps.com/nc/matthews/carmel-christian-cougars/soccer/25-26/schedule/' },
       { label: 'MaxPreps — Carmel Christian girls soccer, 2025–26', url: 'https://www.maxpreps.com/nc/matthews/carmel-christian-cougars/soccer/girls/spring/25-26/schedule/' },
+      { label: 'MaxPreps — Carmel Christian boys basketball history', url: 'https://www.maxpreps.com/nc/matthews/carmel-christian-cougars/basketball/history/' },
     ],
   },
 

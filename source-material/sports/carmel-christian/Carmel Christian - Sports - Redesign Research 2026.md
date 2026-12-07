@@ -188,3 +188,20 @@ Fetched by curl (HTTP 200) on 2026-12-06 to check whether the card's "Regular-se
 
 So both figures are MaxPreps overall season records with the state final counted, not
 regular-season records. S15 above (the MaxPreps history page) gives the same two figures.
+
+### Re-verification 2026-12-07 (plan consistency8, implement)
+
+Fetched by curl on 2026-12-07 to see whether the two older basketball records on the card are
+also full-season records with playoff games counted.
+
+- https://www.maxpreps.com/nc/matthews/carmel-christian-cougars/basketball/15-16/schedule/ —
+  `HTTP/2 200`, no redirect. Header "Overall 22-8". The game descriptions list conference,
+  non-conference and tournament games; no playoff game is listed (last listed game Feb 9).
+- https://www.maxpreps.com/nc/matthews/carmel-christian-cougars/basketball/16-17/schedule/ —
+  `HTTP/2 200`, no redirect. Header "Overall 21-6". No playoff game is listed (last listed game
+  Feb 18).
+
+So the card now splits the sentence: 2021–22 26–3 and 2022–23 28–4 as "Season records, state
+finals included (MaxPreps)", and 2016–17 21–6 and 2015–16 22–8 as "MaxPreps season records for
+earlier years", without a claim about playoffs. The MaxPreps history page was added to the
+Winning Record sources.

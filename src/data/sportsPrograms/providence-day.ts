@@ -166,7 +166,9 @@ export const providenceDay: SportsProgram = {
         program: 'Boys Basketball',
         cells: [
           { result: 'RUNNER-UP', record: '25–9' },
-          { result: 'SEMIFINAL', record: '24–7' },
+          // MaxPreps 24-25 schedule: "Overall 27-5" (read 2026-12-06). No source cites the 24–7 the
+          // card used to carry; user ruling 2026-12-06 (plan consistency8, PD-X1): MaxPreps wins.
+          { result: 'SEMIFINAL', record: '27–5' },
           { result: 'RUNNER-UP', record: '23–7' },
         ],
         note: 'Elite but title-less in this window',
@@ -190,9 +192,10 @@ export const providenceDay: SportsProgram = {
       // 24–1–1 (2023–24) + 22–2–1 (2024–25, MaxPreps, read in Chrome 2026-12-06) + 18–4–1
       // (2025–26). Ties count half, as before: (64 + 1.5) ÷ 74.
       { program: 'Girls Soccer', record: '64–7–3', pct: 0.885, period: { from: '2023–24', to: '2025–26' } },
+      // 25–9 + 27–5 (2024–25, MaxPreps) + 23–7 (card cells): 75 ÷ 96 = .78125.
+      { program: 'Boys Basketball', record: '75–21', pct: 0.781, period: { from: '2023–24', to: '2025–26' } },
       // 14-6 (2023–24, MaxPreps girls lacrosse history) + 20–1 + 13–8 (card cells).
       { program: 'Girls Lacrosse', record: '47–15', pct: 0.758, period: { from: '2023–24', to: '2025–26' } },
-      { program: 'Boys Basketball', record: '72–23', pct: 0.758, period: { from: '2023–24', to: '2025–26' } },
     ],
     seasonDetail: [
       {
@@ -201,7 +204,7 @@ export const providenceDay: SportsProgram = {
       },
       {
         program: 'Boys Basketball',
-        text: "'23–24 25–9 (lost the final to Christ School) · '24–25 24–7 (semifinal) · '25–26 23–7 (lost the final 69–59 to Forsyth Country Day).",
+        text: "'23–24 25–9 (lost the final to Christ School) · '24–25 27–5 (semifinal) · '25–26 23–7 (lost the final 69–59 to Forsyth Country Day).",
       },
       {
         program: 'Girls Soccer',
@@ -235,6 +238,7 @@ export const providenceDay: SportsProgram = {
         url: 'https://www.highschoolot.com/story/ncisaa-d1-girls-swimming-and-diving-2026-championship/22319386/',
       },
       { label: 'MaxPreps — Providence Day girls lacrosse history', url: 'https://www.maxpreps.com/nc/charlotte/providence-day-chargers/lacrosse/girls/history/' },
+      { label: 'MaxPreps — Providence Day boys basketball history', url: 'https://www.maxpreps.com/nc/charlotte/providence-day-chargers/basketball/history/' },
     ],
   },
 

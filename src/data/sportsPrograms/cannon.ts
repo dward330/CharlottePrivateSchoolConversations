@@ -164,7 +164,7 @@ export const cannon: SportsProgram = {
           { result: 'NONE', record: '15–12' },
           { result: 'NONE', record: '16–13' },
         ],
-        note: 'Second in CISAA at 8–2; lost the 4A quarterfinal at Carmel Christian',
+        note: '2025–26: second in CISAA at 8–2; lost the 4A quarterfinal at Carmel Christian',
       },
       {
         program: 'Football',
@@ -173,7 +173,7 @@ export const cannon: SportsProgram = {
           { result: 'NONE' },
           { result: 'NONE' },
         ],
-        note: 'Playoff 2nd round; beat Charlotte Latin 40–21, lost to Providence Day',
+        note: '2025–26: playoff 2nd round; beat Charlotte Latin 40–21, lost to Providence Day',
       },
       // Appended 2026-12-06 (plan consistency7, CAN-W6; the LAT-V3 ruling covers a
       // track meet). NCISAA D1 championships, 5/15–16/2026, Mitchell Timing results:

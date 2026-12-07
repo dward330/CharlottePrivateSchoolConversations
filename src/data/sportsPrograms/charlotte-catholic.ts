@@ -192,7 +192,7 @@ export const charlotteCatholic: SportsProgram = {
           { result: 'NONE', record: '7–5' },
           { result: 'NONE' },
         ],
-        note: '8 state titles from 11 championship-game appearances historically. The 2025 season finished 7–5 (3–3 conference) with a 27–0 opening-round playoff win over A.C. Reynolds.',
+        note: '8 state titles from 11 championship-game appearances historically. The 2025 season finished 7–5 (3–3 conference): a 27–0 opening-round playoff win over A.C. Reynolds, then a second-round loss at Watauga.',
       },
       // Appended 2026-11-20 (plan consistency CCHS-13) from the check:cup-guarded
       // point sources above; years are the calendar year of each NCHSAA final.
@@ -238,7 +238,7 @@ export const charlotteCatholic: SportsProgram = {
     seasonDetail: [
       {
         program: 'Football 2025',
-        text: '7–5 overall and 3–3 in the Southern Carolina 6A/7A conference, with 235 points scored against 198 allowed across a twelve-game season, then a 27–0 shutout of A.C. Reynolds in the opening playoff round.',
+        text: '7–5 overall and 3–3 in the Southern Carolina 6A/7A conference across twelve games, playoffs included: a 27–0 opening-round win over A.C. Reynolds, then a 27–19 second-round loss at Watauga. The team scored 235 points and allowed 198.',
       },
       {
         program: 'Girls swimming, 2002–2015',

@@ -1,5 +1,5 @@
 # Providence Day School — Sports
-> Distilled from 22 source document(s) in `source-material/sports/providence-day/`. Auto-extracted full text, lightly cleaned. Rebuilt 2026-12-06.
+> Distilled from 22 source document(s) in `source-material/sports/providence-day/`. Auto-extracted full text, lightly cleaned. Rebuilt 2026-12-07.
 **Documents:** Awards and Honors, Championships, Coaches, Pedigree and Continuity, D1 Matriculation, Facilities and Infrastructure, NIL Landscape, National Football Profile, Power 4 Offers, Professional Athletes, Sports Medicine and Performance, Sports Offered, Top 100 Recruiting Rankings, Win-Loss Records, 247Sports Recruiting Rankings, College Commitments 2024-2026, College Commitments Class of 2027, Redesign Research 2026, Varsity Roster Cross-Reference 2026, Wells Fargo Cup Division Sizes 2025-26, Wells Fargo Cup History and Scoring, Wells Fargo Cup Points 2026-27 Season, Wells Fargo Cup Standings 2020-2026
 
 
@@ -2272,11 +2272,25 @@ seasons: 24–1–1 + 22–2–1 + 18–4–1 = **64–7–3**, ties counted hal
 
 ### Re-verification 2026-12-06 (plan consistency7, three-season win-% bars)
 
-The user asked (2026-12-06) that every win-% bar cover at least the last three complete seasons, 2023–24 to 2025–26, with ties counted half. The school's own published season record wins where it has one; the school's athletics pages checked publish only the current schedule (or refused scripted and Chrome access), so the rest are MaxPreps (history pages by curl, HTTP 200; per-season schedule pages read in Claude in Chrome where the history table shows 0-0). Every MaxPreps season that overlaps a Winning Record cell matches it.
+The user asked (2026-12-06) that every win-% bar cover at least the last three complete seasons, 2023–24 to 2025–26, with ties counted half. The school's own published season record wins where it has one; the school's athletics pages checked publish only the current schedule (or refused scripted and Chrome access), so the rest are MaxPreps (history pages by curl, HTTP 200; per-season schedule pages read in Claude in Chrome where the history table shows 0-0). Every MaxPreps season that overlaps a figure on the card matches it, with two exceptions found on the roster: Providence Day's 2024–25 boys basketball (24–7 on the card, 27-5 on MaxPreps; the bar keeps the card's cells) and Covenant Day's 2025–26 baseball (the school's 12–14, 13-15 on MaxPreps; the school's figure is used).
 
 Sources: https://www.maxpreps.com/nc/charlotte/providence-day-chargers/lacrosse/girls/history/ (pdschargers.com embeds only the current schedule).
 
 - Girls lacrosse 14-6 · 20-1 · 13-8 = 47–15 (.758)
+
+### Re-verification 2026-12-06 (plan consistency8, self-scan)
+
+- https://www.maxpreps.com/nc/charlotte/providence-day-chargers/basketball/history/ (curl, HTTP 200): varsity boys basketball "2025-26 … overallRecord 23-7, leagueRecord 9-1"; "2024-25 … overallRecord 27-5, leagueRecord 10-0"; "2023-24 … Ron Johnson … overallRecord 25-9, leagueRecord 8-2".
+- https://www.maxpreps.com/nc/charlotte/providence-day-chargers/basketball/24-25/schedule/ (curl, HTTP 200): header "24-25 Overall 27-5 Conference 10-0 (1st)"; the schedule's result markers count 27 W and 5 L.
+- The card's 2024–25 cell is "SEMIFINAL 24–7" (matrix, season detail) and the Boys Basketball bar sums it into 72–23. No record in this file cites a source for 24–7 (it first appears in the design-handoff matrix table above). Logged as a consistency8 finding; no app change made here.
+
+### Re-verification 2026-12-07 (plan consistency8, implement)
+
+User ruling 2026-12-06 (PD-X1): the MaxPreps figure replaces the unsourced 24–7. The card's
+2024–25 boys basketball cell and season detail now read 27–5, the three-season bar reads 75–21
+(25–9 + 27–5 + 23–7; 75 ÷ 96 = .781) and sits above Girls Lacrosse, and the MaxPreps history page
+above is in the Winning Record sources. The matrix and bar tables earlier in this record keep
+their dated text (24–7, 72–23 .758); they are superseded by this entry.
 
 
 ---
@@ -2944,6 +2958,8 @@ Track and cross country are not listed: the design calls them recurring point so
 - https://www.highschoolot.com/story/state-board-of-education-bans-athletes-at-public-nc-high-schools-from-profiting-off-nil/21478959/
 - https://www.highschoolot.com/story/the-2025-26-ncisaa-team-state-champions-in-every-sport/22322092/
 - https://www.maxpreps.com/nc/charlotte/providence-day-chargers/
+- https://www.maxpreps.com/nc/charlotte/providence-day-chargers/basketball/24-25/schedule/
+- https://www.maxpreps.com/nc/charlotte/providence-day-chargers/basketball/history/
 - https://www.maxpreps.com/nc/charlotte/providence-day-chargers/football/
 - https://www.maxpreps.com/nc/charlotte/providence-day-chargers/football/history/
 - https://www.maxpreps.com/nc/charlotte/providence-day-chargers/football/rankings/

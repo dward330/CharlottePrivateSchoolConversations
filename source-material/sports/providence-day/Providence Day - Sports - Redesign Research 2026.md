@@ -600,3 +600,11 @@ Sources: https://www.maxpreps.com/nc/charlotte/providence-day-chargers/lacrosse/
 - https://www.maxpreps.com/nc/charlotte/providence-day-chargers/basketball/history/ (curl, HTTP 200): varsity boys basketball "2025-26 … overallRecord 23-7, leagueRecord 9-1"; "2024-25 … overallRecord 27-5, leagueRecord 10-0"; "2023-24 … Ron Johnson … overallRecord 25-9, leagueRecord 8-2".
 - https://www.maxpreps.com/nc/charlotte/providence-day-chargers/basketball/24-25/schedule/ (curl, HTTP 200): header "24-25 Overall 27-5 Conference 10-0 (1st)"; the schedule's result markers count 27 W and 5 L.
 - The card's 2024–25 cell is "SEMIFINAL 24–7" (matrix, season detail) and the Boys Basketball bar sums it into 72–23. No record in this file cites a source for 24–7 (it first appears in the design-handoff matrix table above). Logged as a consistency8 finding; no app change made here.
+
+### Re-verification 2026-12-07 (plan consistency8, implement)
+
+User ruling 2026-12-06 (PD-X1): the MaxPreps figure replaces the unsourced 24–7. The card's
+2024–25 boys basketball cell and season detail now read 27–5, the three-season bar reads 75–21
+(25–9 + 27–5 + 23–7; 75 ÷ 96 = .781) and sits above Girls Lacrosse, and the MaxPreps history page
+above is in the Winning Record sources. The matrix and bar tables earlier in this record keep
+their dated text (24–7, 72–23 .758); they are superseded by this entry.

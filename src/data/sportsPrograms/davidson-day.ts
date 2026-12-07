@@ -513,7 +513,7 @@ export const davidsonDay: SportsProgram = {
         stats: [
           { value: '8+ yrs', label: 'heading both boys and girls soccer' },
           { value: '5', label: 'state titles across the two programs' },
-          { value: '63–15–1', label: 'boys record across four title-era seasons' },
+          { value: '63–15–1', label: 'boys record, 2021–22 to 2024–25' },
         ],
         detail:
           'The longest verified head-coaching tenure at the school, and the clearest example of what continuity brings. He rebuilt boys soccer from 7–13 in 2019–20 to 17–4 and a No. 9 state ranking, winning two straight titles (2023, 2024). Girls soccer won three more under him (2023–2025). Both programs collapsed in 2025–26, the season after he left. Girls soccer went from 14–2 to 3–11.',

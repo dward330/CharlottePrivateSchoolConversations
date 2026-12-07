@@ -1,5 +1,5 @@
 # Charlotte Latin School — Sports
-> Distilled from 20 source document(s) in `source-material/sports/charlotte-latin/`. Auto-extracted full text, lightly cleaned. Rebuilt 2026-12-06.
+> Distilled from 20 source document(s) in `source-material/sports/charlotte-latin/`. Auto-extracted full text, lightly cleaned. Rebuilt 2026-12-07.
 **Documents:** 247Sports Recruiting Rankings, Awards and Honors, Championships, Coaches, Pedigree and Continuity, College Commitments 2024-2026, College Commitments Class of 2027, D1 Matriculation, Facilities and Infrastructure, NIL Landscape, National Football Profile, Power 4 Offers, Professional Athletes, Redesign Research 2026, Sports Medicine and Performance, Sports Offered, Top 100 Recruiting Rankings, Varsity Roster Cross-Reference 2026, Wells Fargo Cup Points 2026-27 Season, Wells Fargo Cup Standings 2020-2026, Win-Loss Records
 
 
@@ -1010,8 +1010,8 @@ Compiled June 17, 2026. Sources cited inline and listed at end of each document.
 | Boys Golf | STATE | STATE | STATE (4th straight, 561 / −15) |
 | Wrestling | STATE (250 pts) | RUNNER-UP (264.5, lost by 1) | STATE (321 pts, 26th title, 30–4) |
 | Girls Golf | — | — | STATE (won on a playoff hole) |
-| Girls Lacrosse | STATE 15–3 | RUNNER-UP | RUNNER-UP 10–13 |
-| Boys Swimming | STATE (462 pts, 4 records) | 2nd | 2nd |
+| Girls Lacrosse | STATE 15–3 | SEMIFINAL 12–8 | RUNNER-UP 10–13 |
+| Boys Swimming | STATE (462 pts, 4 records) | 2nd | — |
 | Volleyball | 12–9 | 17–6 | RUNNER-UP 29–2 |
 | Field Hockey | 14–6 | 15–9 | RUNNER-UP 19–5–1 |
 | Girls Soccer | RUNNER-UP | RUNNER-UP | — (quarterfinal) |
@@ -1026,7 +1026,7 @@ Compiled June 17, 2026. Sources cited inline and listed at end of each document.
 
 Three-year win %, from the school's own schedule pages (clshawks.com; updated 2026-12-06, plan
 consistency7, LAT-W1, replacing the MaxPreps figures first recorded here): volleyball 58–17 (.773) ·
-field hockey 48–20–1 (.706) · girls basketball 52–28 (.650) · baseball 44–31 (.587) · football 17–14
+field hockey 48–20–1 (.703) · girls basketball 52–28 (.650) · baseball 44–31 (.587) · football 17–14
 (.548) · boys basketball 45–38 (.542). See the 2026-12-06 implement re-verification under ## Method.
 Volleyball's arc — rank 128 to rank 17 — is the best story in the data.
 https://www.maxpreps.com/nc/charlotte/charlotte-latin-hawks/volleyball/history/
@@ -1283,6 +1283,42 @@ season the label names (fall 2023 for football and volleyball 2023-24, spring 20
 ### Re-verification 2026-12-06 (plan consistency7, three-season win-% bars)
 
 Ties now count half at every school, as the school's own pages compute it ("19-5-1", PCT .780): field hockey 48–20–1 is (48 + 0.5) ÷ 69 = .703 (was .706). No other Latin bar has a tie.
+
+### Re-verification 2026-12-06 (plan consistency8, self-scan)
+
+Read with curl on 2026-12-06 (HTTP 200, no redirects). Only team records were read.
+
+- https://clshawks.com/sports/womens-lacrosse/schedule/2023-24: "Overall 15-3".
+ https://clshawks.com/sports/womens-lacrosse/schedule/2024-25: "Overall 12-8".
+ https://clshawks.com/sports/womens-lacrosse/schedule/2025-26: "Overall 10-13". All three agree
+ with the Winning Record cells (STATE 15–3, SEMIFINAL 12–8, RUNNER-UP 10–13), so the 2026
+ runner-up cell carries the school's season-ending record, not a bracket figure.
+- https://archives.ncisaa.org/index.php?sport=21&years=2024-2025, Division I Softball: "#4 Charlotte
+ Latin School (16-4)" in the final, "Game 1 - Charlotte Christian 3, Charlotte Latin 2", "Game 2 -
+ Charlotte Christian 3, Charlotte Latin 1". So Latin was the 2025 Division I softball runner-up
+ (the 2024–25 season). The Winning Record matrix has no softball row; the Wells Fargo Cup Standings
+ record already lists this finish as "confirmed but left off" the point sources.
+- The win-percentage line in section 2 above still reads field hockey "(.706)"; the card and the
+ three-season note above use .703 (ties counted half).
+
+### Re-verification 2026-12-07 (plan consistency8, implement)
+
+- LAT-X1: the matrix and win-% summary near the top of this record now match the card. Field
+ hockey reads .703 ((48 + 0.5) ÷ 69, ties half), girls lacrosse 2024–25 reads SEMIFINAL 12–8 and
+ boys swimming 2025–26 reads — (no posted result), as corrected in earlier rounds.
+- Softball (user ruling 2026-12-06): NCISAA Division I brackets, fetched by curl (HTTP 200):
+ - https://archives.ncisaa.org/index.php?sport=21&years=2023-2024 — "#7 Charlotte Latin School
+ (7-8)" beat Saint Mary's 15-0 in the first round, then lost 3-0 to "#2 North Raleigh Christian
+ Academy" in the quarterfinal. Card cell: NONE.
+ - https://archives.ncisaa.org/index.php?sport=21&years=2024-2025 — "#4 Charlotte Latin School"
+ reached the final series: "Game 1 - Charlotte Christian 3, Charlotte Latin 2 | Game 2 -
+ Charlotte Christian 3, Charlotte Latin 1". Card cell: RUNNER-UP.
+ - https://archives.ncisaa.org/index.php?sport=21&years=2025-2026 — "#6 Charlotte Latin School
+ (7-12)" won its first-round game 14-4, then lost 4-1 to "#3 Metrolina Christian Academy" in the
+ quarterfinal. Card cell: NONE.
+ The Softball row is appended after Boys Tennis in the Winning Record matrix, with no record in
+ the runner-up cell. The 2024-25 bracket is in the card's sources. Softball's 2025–26 title went
+ to Covenant Day, as `didNotWin` already says. The Cup point list is unchanged.
 
 
 ---
@@ -1897,6 +1933,9 @@ Compiled June 17, 2026. Sources cited inline and listed at end of each document.
 - https://archives.ncisaa.org/index.php?sport=11&currentyear=1:
 - https://archives.ncisaa.org/index.php?sport=12&currentyear=1:
 - https://archives.ncisaa.org/index.php?sport=15&years=2025-2026
+- https://archives.ncisaa.org/index.php?sport=21&years=2023-2024
+- https://archives.ncisaa.org/index.php?sport=21&years=2024-2025
+- https://archives.ncisaa.org/index.php?sport=21&years=2025-2026
 - https://archives.ncisaa.org/index.php?sport=9&currentyear=1:
 - https://archives.ncisaa.org/index.php?sport=9&years=2025-2026
 - https://basketball.realgm.com/highschool/teams/477/Charlotte-Latin-High-School
@@ -1941,6 +1980,9 @@ Compiled June 17, 2026. Sources cited inline and listed at end of each document.
 - https://clshawks.com/sports/football/schedule/2023-24
 - https://clshawks.com/sports/mens-basketball/schedule/2023-24
 - https://clshawks.com/sports/womens-basketball/schedule/2023-24
+- https://clshawks.com/sports/womens-lacrosse/schedule/2023-24:
+- https://clshawks.com/sports/womens-lacrosse/schedule/2024-25:
+- https://clshawks.com/sports/womens-lacrosse/schedule/2025-26:
 - https://clshawks.com/sports/womens-volleyball/schedule/2023-24
 - https://clshawks.com/sports/wrestling/roster/spear-gorelick/4148
 - https://clshawks.com/staff-directory/brad-hoover/162

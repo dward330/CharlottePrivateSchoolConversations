@@ -10,7 +10,7 @@
  * sweep on 2026-11-20 (plan `consistency`) found 101 such findings across the
  * 13 school pages, and no existing check compared a headline with its list.
  *
- * RULES (R1–R7 and R9–R14 gate the build; R8 is a report):
+ * RULES (R1–R7 and R9–R16 gate the build; R8 is a report):
  *   R1  College Pipeline funnel: a typed stage count, and every number in the
  *       headline directly before "commit…", "Division I" or "Power 4/Four"
  *       (at most two words between), equals the count derived from the 2024–26
@@ -96,10 +96,27 @@
  *       short: R14 reads one row at a time and holds it to its own words, so it
  *       needs no registry. "In a four-day one" or "a four-day version runs …"
  *       describes a session the row does not list, and is not read.
+ *   R15 Camp catalog: a row whose `weeks` lists a dated range spanning exactly
+ *       four days ("June 15-18", "June 29-July 2": a Monday-to-Thursday short
+ *       week) has a dayLabel that says so. A label claiming Friday ("M–F",
+ *       "Fri") with no Thursday token, "4-day" or "4 days" fails. Like R14, this
+ *       is NOT the short-week price rule turned down in plan `consistency3`: the
+ *       short week comes from the row's own date range, so it needs no
+ *       per-school registry. Rows listing "Week N" with no dates are not read
+ *       (R14 covers them through their desc). Plan consistency8 (CCD-X1).
+ *   R16 Winning Record: a win-% bar's record equals the sum of its matrix cells.
+ *       Each season in the bar's period (from..to, minus `skip`) maps to a
+ *       column by columnFor(), and the bar's sport and gender to exactly one row
+ *       by parseProgram(). When every season maps and every one of those cells
+ *       carries a W–L or W–L–T record, the summed record must equal the bar's,
+ *       and (W + T/2) ÷ (W + L + T), rounded to three places, its pct. Anything
+ *       else (calendar-year columns, a period reaching past the matrix, a cell
+ *       with no record or a points total) is skipped, never guessed. Plan
+ *       consistency8 (PD-X1).
  *
  * Usage:
- *   node scripts/check_consistency.mjs            gate R1–R7, R9–R14; exit 1 on any finding
- *   node scripts/check_consistency.mjs --report   print R1–R14, always exit 0
+ *   node scripts/check_consistency.mjs            gate R1–R7, R9–R16; exit 1 on any finding
+ *   node scripts/check_consistency.mjs --report   print R1–R16, always exit 0
  *
  * Imports the per-school data files under plain Node (24+ type stripping),
  * never the *Program.ts registries (their import.meta.glob throws in Node).
@@ -743,13 +760,84 @@ for (const [slug, prog] of Object.entries(data.summer)) {
   }
 }
 
+/* ------------------------------------------------------------------- R15 -- */
+
+const MONTHS = ['january', 'february', 'march', 'april', 'may', 'june', 'july', 'august',
+  'september', 'october', 'november', 'december']
+const MONTH_DAYS = [31, 28, 31, 30, 31, 30, 31, 31, 30, 31, 30, 31]
+const monthIdx = (m) => MONTHS.findIndex((x) => x.startsWith(String(m).toLowerCase().slice(0, 3)))
+const dayOfYear = (mi, d) => MONTH_DAYS.slice(0, mi).reduce((a, b) => a + b, 0) + d
+// "June 15-18" or "June 29-July 2" (hyphen or en dash) → inclusive day count, or null.
+function rangeDays(text) {
+  const m = String(text).trim().match(/^([A-Za-z]+)\.?\s+(\d{1,2})\s*[-–]\s*(?:([A-Za-z]+)\.?\s+)?(\d{1,2})$/)
+  if (!m) return null
+  const a = monthIdx(m[1])
+  const b = m[3] ? monthIdx(m[3]) : a
+  if (a < 0 || b < 0) return null
+  return dayOfYear(b, Number(m[4])) - dayOfYear(a, Number(m[2])) + 1
+}
+for (const [slug, prog] of Object.entries(data.summer)) {
+  for (const c of prog.catalog?.camps ?? []) {
+    if (typeof c.weeks !== 'string' || c.dayLabel == null) continue
+    const short = c.weeks.split(';').map((w) => w.trim()).filter((w) => rangeDays(w) === 4)
+    if (!short.length) continue
+    const label = String(c.dayLabel)
+    // Same Thursday token as R14: case-sensitive, a whole day token.
+    if (!/\bF(?:ri)?\b/.test(label)) continue
+    if (/\bTh(?:u|urs)?\b|\b4-day\b|\b4 days\b/.test(label)) continue
+    add('R15', slug, `camp "${c.name}": weeks list the four-day ${short.join(', ')}, but dayLabel "${label}" claims a full week`)
+  }
+}
+
+/* ------------------------------------------------------------------- R16 -- */
+
+// "2023–24" → the spring year 2024; enumerate from..to inclusive.
+const seasonEnd = (s) => {
+  const m = String(s).match(/^(\d{4})[–-](\d\d)$/)
+  return m ? Number(m[1]) + 1 : null
+}
+const seasonName = (endYear) => `${endYear - 1}–${String(endYear).slice(2)}`
+const parseWL = (rec) => {
+  const m = String(rec ?? '').trim().match(/^(\d+)[–-](\d+)(?:[–-](\d+))?$/)
+  return m ? [Number(m[1]), Number(m[2]), Number(m[3] ?? 0)] : null
+}
+for (const [slug, prog] of Object.entries(data.sportsPrograms)) {
+  const rec = prog.record
+  if (!rec?.bars || !rec.rows || !rec.seasonLabels) continue
+  const rows = rec.rows.map((r) => ({ r, ...parseProgram(r.program) }))
+  for (const bar of rec.bars) {
+    const from = seasonEnd(bar.period?.from)
+    const to = bar.period?.to ? seasonEnd(bar.period.to) : from
+    if (from == null || to == null) continue
+    const skip = new Set(bar.period.skip ?? [])
+    const seasons = []
+    for (let y = from; y <= to; y++) if (!skip.has(seasonName(y))) seasons.push(y)
+    const want = parseProgram(bar.program)
+    const match = rows.filter((x) => x.sport === want.sport && want.sport &&
+      x.genders.join() === want.genders.join())
+    if (match.length !== 1) continue
+    const cols = seasons.map((y) => columnFor(rec.seasonLabels, y, 'spring'))
+    if (cols.some((c) => c < 0) || new Set(cols).size !== cols.length) continue
+    const wl = cols.map((c) => parseWL(match[0].r.cells?.[c]?.record))
+    if (wl.some((x) => !x)) continue
+    const [w, l, t] = wl.reduce((a, x) => [a[0] + x[0], a[1] + x[1], a[2] + x[2]], [0, 0, 0])
+    const sum = t ? `${w}–${l}–${t}` : `${w}–${l}`
+    const pct = Math.round(((w + t / 2) / (w + l + t)) * 1000) / 1000
+    const barWL = parseWL(bar.record)
+    if (!barWL || barWL.join() !== [w, l, t].join())
+      add('R16', slug, `win-% bar ${bar.program} (${bar.period.from}${bar.period.to ? `..${bar.period.to}` : ''}) reads ${bar.record}, but its matrix cells sum to ${sum}`)
+    else if (Math.abs(Number(bar.pct) - pct) > 1e-9)
+      add('R16', slug, `win-% bar ${bar.program} reads pct ${bar.pct}, but ${sum} (ties half) is ${pct}`)
+  }
+}
+
 /* ---------------------------------------------------------------- output -- */
 
 // Rules that print with --report but do not fail the build. Empty today: R9–R11
 // joined the gate once the plan `consistency2` fixes brought each to zero.
 const REPORT_ONLY = new Set([])
 const gated = findings.filter((f) => !REPORT_ONLY.has(f.rule))
-const RULES = ['R1', 'R1b', 'R2', 'R3', 'R4', 'R4b', 'R5', 'R6', 'R7', 'R9', 'R10', 'R11', 'R12', 'R13', 'R14']
+const RULES = ['R1', 'R1b', 'R2', 'R3', 'R4', 'R4b', 'R5', 'R6', 'R7', 'R9', 'R10', 'R11', 'R12', 'R13', 'R14', 'R15', 'R16']
 if (REPORT || gated.length) {
   for (const rule of RULES) {
     const fs = (REPORT ? findings : gated).filter((f) => f.rule === rule)
@@ -777,7 +865,7 @@ if (REPORT) {
 
 console.log(
   gated.length
-    ? `\ncheck:consistency: ${gated.length} finding(s) across R1–R7 and R9–R14.`
-    : '\ncheck:consistency: R1–R7 and R9–R14 clean.',
+    ? `\ncheck:consistency: ${gated.length} finding(s) across R1–R7 and R9–R16.`
+    : '\ncheck:consistency: R1–R7 and R9–R16 clean.',
 )
 process.exit(REPORT ? 0 : gated.length ? 1 : 0)
