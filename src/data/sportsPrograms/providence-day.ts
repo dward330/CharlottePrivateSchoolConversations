@@ -166,10 +166,10 @@ export const providenceDay: SportsProgram = {
         program: 'Boys Basketball',
         cells: [
           { result: 'RUNNER-UP', record: '25–9' },
-          // MaxPreps 24-25 schedule: "Overall 27-5" (read 2026-12-06), the full season. The 24–7
-          // the card used to carry came from the HighSchoolOT 2025 bracket (Win-Loss Records PDF),
-          // which prints a team's record going into the game, not its final record. User ruling
-          // 2026-12-06 (plan consistency8, PD-X1): the MaxPreps season record wins.
+          // MaxPreps 24-25 schedule: "Overall 27-5" (read 2026-12-06). The 24–7 the card used to
+          // carry is from the Win-Loss Records PDF, citing HighSchoolOT's 2025 bracket. The two
+          // sources disagree; by the user's ruling of 2026-12-06 (plan consistency8, PD-X1),
+          // MaxPreps wins.
           { result: 'SEMIFINAL', record: '27–5' },
           { result: 'RUNNER-UP', record: '23–7' },
         ],

@@ -1,7 +1,7 @@
 ---
 name: consistency8
 title: Fix the round-8 consistency rescan of consistency7, with two new check:consistency rules
-status: in-progress
+status: english-done
 phases: 2
 created: 2026-12-07
 branch: fix/consistency8
@@ -343,4 +343,79 @@ None open. The user ruled on PD-X1, the Trinity comparisons and the Latin softba
 
 ## Implementation notes
 
-_To be filled in by `/implement`._
+### Phase 1 (2026-12-07, English)
+
+Commits `51a6a0a2` (scan material), `c362ad60` (Phase 1, the commit reviewed), `1323349c` (pass-1
+fixes) and the pass-2 fix commit on `fix/consistency8`.
+
+- **Step 3, CAR-X1 took the split branch.** MaxPreps 15-16 and 16-17 (city path `matthews`, not
+  `charlotte`: the latter 404s) print "Overall 22-8" and "Overall 21-6" but list no playoff game.
+  So the sentence reads "Season records, state finals included (MaxPreps): 2021–22 26–3,
+  2022–23 28–4. MaxPreps season records for earlier years: 2016–17 21–6, 2015–16 22–8." The
+  history page was added to the Winning Record sources (it was only under the Pipeline's).
+- **Step 8, Latin softball.** The 2023-24 and 2025-26 brackets both show a first-round win and a
+  quarterfinal loss, so both cells are `NONE` (matching the user's "— / RUNNER-UP / —"). The
+  plan's "`record.sources` ~L107–120" is the Cup's source list; the bracket went into the
+  Winning Record's own `sources` (~L264).
+- **Step 4, PD-X1: the scan's premise was incomplete.** findings.md said no source cites 24–7.
+  `Providence Day - Sports - Win-Loss Records.pdf` does ("HighSchoolOT NCISAA 2025 brackets
+  (24–7, semifinal loss)"). It cannot be a pre-game bracket record (7 losses against MaxPreps'
+  5), so the two sources disagree. The user's ruling (MaxPreps) stands; the comment and the
+  records now say it this way (review passes 1 and 2).
+- **Step 10/11 deviations from review.** R15 reads every dated range anywhere in `weeks`
+  ("Week 3 — June 15-18", "Jun 5–8 & Jun 12–15, 2023"), with month names whole or three-letter.
+  It now reads ~40 more four-day rows (Trinity, Hickory Grove, Gaston Day), all labelled
+  correctly. R16 skips any matrix with a 4-digit calendar-year column (Catholic, Gaston Day,
+  Hickory Grove), since a bar's period cannot place fall and spring seasons there. R16 compares
+  9 bars at 5 schools, all equal. Both gate at 0. Negative tests: PD bar back to 72–23 → R16;
+  a CCD label back to "M–F" and a Gaston Day "Mon–Thu" → "Mon–Fri" → R15; each restored byte
+  for byte.
+- **Step 15, ingest.** A full rebuild; 131 date-only notes restored and `schools.json` restored
+  (date-only change). Kept: the edited records' notes, plus catch-up notes for Cannon, CCD,
+  Covenant Day and Charlotte Christian, whose round-7 record text had never been regenerated.
+  Only four content chunks changed (Method sections are not chunked).
+- **Outside the plan, picked in review:** Cannon's softball note dated "2025–26: " (one more
+  unit for Phase 2: 12 per locale, not 11); the six other Sports records' round-7 "24–7 on the
+  card" note superseded by a dated Method line; `consistency-self-scan/SKILL.md`, SKILLS.md and
+  the Skills Guide (republished, version `1796634038-2bce`) name R1–R16.
+- **`check:live`** stops the build on 12 changed units per locale (Trinity's two After School
+  points and fee sentence, CCD's Buccaneer desc, PD's season detail, Catholic's season detail
+  and note, Cannon's three notes, DD's tile label, Carmel's season detail). The two CCD
+  `dayLabel`s and Latin's new softball note are not stale entries; Phase 2's splice picks them up
+  as blanks. Every later gate (`check:chrome`, `check:runtime`, `check:moneytext`, `check:dates`,
+  `check:spans`, `check:news`, `check:photos`, `check:cardlink`) exits 0 on its own.
+
+#### Restatement sweep (after-dumps, every card expanded)
+
+| ID | New form present | Old form gone |
+|---|---|---|
+| CCD-X1 | "M–F · M–Th in 4-day wk" ×2 rows; "one of them the shortened Juneteenth week" | — |
+| CCHS-X1 | "across twelve games, playoffs included"; "second-round loss at Watauga" ×2 | "twelve-game season, then" 0 |
+| CAR-X1 | "Season records, state finals included" | "Regular-season records" 0 |
+| PD-X1 | "27–5" ×2, "75–21" (.781), bar order .895 · .885 · .781 · .758; history link under Show sources | "24–7" 0, "72–23" 0 (Compare 0) |
+| TRI-X1 + comparisons | "holds steady only from grade 1 to grade 2" | "few schools do" 0, "several peers" 0 |
+| CAN-X1 | "2025–26: second in CISAA", "2025–26: playoff 2nd round" (+ softball) | undated notes 0 |
+| DD-X1 | "boys record, 2021–22 to 2024–25" | "four title-era seasons" 0 |
+| Latin softball | row "Softball — / RUNNER-UP / —", note; bracket under Show sources | — |
+| LAT-X1 | record .703, SEMIFINAL 12–8, swimming — | .706 0 |
+
+Headless Playwright at 1280 and 360 px, every `<details>` open: all new forms present, old forms
+absent, 0 overflow; the PD, Latin and Carmel source links render after Show sources.
+`audit:mobile` (scoped, 9 pages): 0 broken cards, 0 page overflow. Plain-language check clean on
+every edited data file. Name screen: no student name added (the only names in new text are
+schools).
+
+### Adversarial review 2026-12-07
+
+- **Pass 1:** 7 found, 6 confirmed, 1 rejected, 6 fixed, 0 declined.
+  - #1 (R1) must-fix, PD comment/record said 24–7 unsourced — fixed.
+  - #2 (R2) R16 did not skip calendar-year columns — fixed.
+  - #3 (R3) R15 parser narrower than its docblock — fixed (widened).
+  - #4 (R4) Cannon softball note undated — fixed.
+  - #5 (R6) six records' round-7 "24–7 on the card" note — fixed (Method lines).
+  - #6 (R7) SKILL.md said R1–R12 — fixed (+ SKILLS.md, Skills Guide).
+  - (R5) Implementation notes empty — rejected: written at hand-back, not yet due.
+- **Pass 2 (fix diff `c362ad60..1323349c`):** 1 found, 1 confirmed, 0 rejected, 1 fixed,
+  0 declined. #1 the pass-1 fix explained 24–7 as a pre-game bracket record, which its 7 losses
+  rule out — fixed in all eight places (comment + seven records).
+- **Fixed, not re-reviewed:** the pass-2 rewording of the 24–7 reason. **Open:** none.
