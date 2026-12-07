@@ -794,7 +794,7 @@ export const charlotteCountryDay: CollegeSupportProgram = {
 
   edge: {
     headline:
-      'The IB Diploma is what sets the school apart: a second route to the hardest course load. And the Senior Externship turns 175+ local employers into a network only this school has.',
+      'The IB Diploma is what sets the school apart: a second route to the hardest course load. And the Senior Externship turns 175+ local employers into a network.',
     subhead:
       'What Country Day does not have is a required capstone or research thesis; its spike-building is program breadth rather than a single mandated credential.',
     levers: [
@@ -805,7 +805,7 @@ export const charlotteCountryDay: CollegeSupportProgram = {
           '**IB Diploma Programme** — the school’s profile calls it the **first school in North Carolina** to offer it, and its history page the first private school. **26 seniors in the Class of 2027** take the full diploma from junior year. Its five-year pass rate is 88%. For a student whose strengths do not fit the AP model, it is a second clear path to the hardest course load. It also has an Extended Essay built in.',
           '**Senior Externship** — a January job-shadowing program that started in 2017. The school’s Beyond the Classroom page says it works with **175+ local employers across 20+ industries**, and elsewhere on the same page 100+ employers in 20 industries. In a recent year **136 seniors** were placed with 68 Charlotte-area employers. Most hosts were current and past parents and alumni.',
           '**Science Outreach Program** — rising juniors and seniors work with science professors at local institutions on primary research over the summer, then present at the annual Science Symposium.',
-          '**Weddington Farm** — a **330-acre living classroom** with crops, farm animals, beekeeping, mushroom farming and a ten-mile trail system. It is used for lessons in green farming, ecology and starting a business. Few city private schools have anything like it.',
+          '**Weddington Farm** — a **330-acre living classroom** with crops, farm animals, beekeeping, mushroom farming and a ten-mile trail system. It is used for lessons in green farming, ecology and starting a business.',
           '**Special Olympics Mecklenburg County Spring Games** — the Upper School has paused classes for two days every April **since 1984** to host them. To an admissions office, a 40-year commitment by the whole school reads very differently than a service club.',
         ],
         note:
@@ -838,7 +838,7 @@ export const charlotteCountryDay: CollegeSupportProgram = {
     headline:
       'The quintile table gives the honest answer for the middle of the class. The fourth fifth has a 3.655 median GPA, and the bottom fifth 3.012. The whole-class middle 50% is a 1170–1400 SAT.',
     subhead:
-      'Country Day publishes what most schools hide. Its acceptance list shows the same spread: Harvard, Princeton and MIT at one end, and Cape Fear and Central Piedmont community colleges at the other.',
+      'Its acceptance list shows the same spread: Harvard, Princeton and MIT at one end, and Cape Fear and Central Piedmont community colleges at the other.',
     scoreTables: [
       {
         title: 'SAT score percentiles',
@@ -891,7 +891,7 @@ export const charlotteCountryDay: CollegeSupportProgram = {
       },
       {
         label: 'Community colleges published',
-        text: 'Cape Fear and Central Piedmont both appear on the acceptance list. Many peer schools quietly omit their community-college acceptances; publishing them is a meaningful transparency signal.',
+        text: 'Cape Fear and Central Piedmont both appear on the acceptance list. Publishing them is a meaningful transparency signal.',
       },
       {
         label: 'Non-traditional destinations',
@@ -922,12 +922,12 @@ export const charlotteCountryDay: CollegeSupportProgram = {
 
   verdict: {
     headline:
-      'A deep, stable office and an unusually open profile. Country Day gives admissions readers more useful context than almost any peer school. The 2026–27 edition also brings back the whole-class SAT and ACT ranges it had dropped.',
+      'A deep, stable office and an unusually open profile. The 2026–27 edition also brings back the whole-class SAT and ACT ranges it had dropped.',
     subhead:
       'The strengths are structural and durable; the gaps are disclosure choices, which is exactly what a tour can put pressure on.',
     points: [
       {
-        label: 'The profile gives readers more context than peers',
+        label: 'The profile gives readers useful context',
         text: 'a quintile table of Class of 2027 median GPAs from 4.516 down to 3.012, with a 1170–1400 SAT and 26–31 ACT middle 50% printed beside it. No rank is ever assigned, yet a reader can place any candidate precisely — though the 2025–26 edition’s per-fifth test medians are gone.',
       },
       {

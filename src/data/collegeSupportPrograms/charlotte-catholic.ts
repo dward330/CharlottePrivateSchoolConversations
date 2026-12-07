@@ -448,7 +448,7 @@ export const charlotteCatholic: CollegeSupportProgram = {
     flags: [
       {
         kind: 'gap',
-        text: 'No AP Scholar tier counts are published. Instead, the profile gives results by exam (94% scoring 3+ across 1,184 exams in 2026). That tells you more. But it means the Scholar/Scholar with Distinction ledger many school profiles show cannot be shown for this school.',
+        text: 'No AP Scholar tier counts are published. Instead, the profile gives results by exam (94% scoring 3+ across 1,184 exams in 2026). That tells you more. But it means no Scholar/Scholar with Distinction ledger can be shown for this school.',
       },
       {
         kind: 'verify',
@@ -637,7 +637,7 @@ export const charlotteCatholic: CollegeSupportProgram = {
           'Take the AP exam in every AP course. It is mandatory here, so the 94% scoring 3+ counts every AP student. No one can opt out of it.',
           'Go past 70 service hours. The requirement is universal, so the hours themselves do not differentiate — the parish and leadership roles behind them do.',
           'Use the 61-club directory to build depth rather than breadth: five honor societies carry published GPA thresholds, from NHS at 3.9 to Mu Alpha Theta at 4.5 in mathematics.',
-          'For a classical or theology-facing application, the St. Augustine Scholars Program is a four-year differentiator that few applicants anywhere will carry.',
+          'For a classical or theology-facing application, the St. Augustine Scholars Program is a four-year differentiator.',
         ],
       },
       {
@@ -702,7 +702,7 @@ export const charlotteCatholic: CollegeSupportProgram = {
     ],
     middle: [
       { label: 'The middle band is published', text: 'The 5th and 6th deciles run 3.83–3.97 and 3.70–3.82 — a family can locate a median student, which a school publishing only averages would hide.' },
-      { label: 'The bottom decile is not hidden', text: 'The 10th decile is published as 2.22–3.15 rather than truncated, which is unusually candid for a school profile.' },
+      { label: 'The bottom decile is not hidden', text: 'The 10th decile is published as 2.22–3.15 rather than truncated, which is unusually candid.' },
       { label: '98% continue immediately', text: 'In the Class of 2026, 98% planned to go straight on to post-secondary education. Of those, 2% were headed to two-year institutions.' },
       { label: 'Public-university weighted', text: 'Of those going on in 2026, 76% enrolled at public universities and 24% at private ones — an outcome pattern closer to a strong public high school than to an independent day school.' },
     ],
@@ -719,11 +719,11 @@ export const charlotteCatholic: CollegeSupportProgram = {
   },
 
   verdict: {
-    headline: 'A large, transparent, athletically dominant Catholic high school that publishes more than most.',
+    headline: 'A large, transparent, athletically dominant Catholic high school.',
     subhead:
-      'The profile answers the questions a family actually asks — and the tuition structure answers one few schools raise.',
+      'The profile answers the questions a family actually asks.',
     points: [
-      { label: 'The disclosure is genuinely strong', text: 'A **10-decile GPA chart including the bottom decile**, stated load norms, an explicit no-rank policy and exam-level AP performance. Most schools publish less and frame it more favorably.' },
+      { label: 'The disclosure is genuinely strong', text: 'A **10-decile GPA chart including the bottom decile**, stated load norms, an explicit no-rank policy and exam-level AP performance.' },
       { label: 'The AP rate cannot be flattered', text: '**94% of scores at 3+** across **1,184 exams** in 2026 covers every AP student, because **the exam is mandatory in every AP course**. Weaker students cannot be quietly left out of the count.' },
       { label: 'Read the college list as enrollments', text: '**199 institutions** across the Classes of 2023–2026 is where graduates actually enrolled, a smaller measure than an acceptance list by construction. CCHS looks stronger, not weaker, once that is understood.' },
       { label: 'Athletics is the standout', text: '**79 state championships** since 2000 and **10 Wells Fargo Cups**, won inside the **NCHSAA** against public schools rather than in a private-school bracket.' },

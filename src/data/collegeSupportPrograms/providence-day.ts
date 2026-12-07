@@ -932,7 +932,7 @@ export const providenceDay: CollegeSupportProgram = {
 
   edge: {
     headline:
-      'Two levers work at once. The student builds a standout strength that colleges can check, through first-in-the-nation diploma programs and a required internship. And the Academic Profile shares so much that it vouches for the student.',
+      'Two levers work at once. The student builds a standout strength that colleges can check, through its diploma programs and a required internship. And the Academic Profile shares so much that it vouches for the student.',
     subhead:
       'One is what your child brings; the other is the standing the building lends to the file.',
     levers: [
@@ -952,7 +952,7 @@ export const providenceDay: CollegeSupportProgram = {
         title: 'Lever 2 — What the school brings',
         glyph: '▲',
         items: [
-          '**The Academic Profile as an instrument** — it shares far more than most school profiles, and that openness is what the school brings. It gives the full AP score spread for each of 29 subjects. Its quintile table shows the average SAT and ACT for each fifth of the class. It states the most APs a student may take in each grade. It also gives the weighting formula, with unweighted grades on the transcript. That turns the no-rank policy from a weakness into useful context.',
+          '**The Academic Profile as an instrument** — its openness is what the school brings. It gives the full AP score spread for each of 29 subjects. Its quintile table shows the average SAT and ACT for each fifth of the class. It states the most APs a student may take in each grade. It also gives the weighting formula, with unweighted grades on the transcript. That turns the no-rank policy from a weakness into useful context.',
           '**Integrity signaling** — the school states it follows the **NACAC Guide to Ethical Practice**. It also “reports all student behavioral probations, suspensions and expulsions through time of graduation” to any college that asks. A student-run Honor Council backs this up. It has eight students, two per grade, plus two elected faculty members and a third named by the Head of School. Being this open earns the trust of college readers, and every applicant gains from it.',
           '**Repeat pipelines, numbered rather than implied** — the Class of 2025 scholar was Providence Day’s **18th Morehead-Cain**. That is a record going back decades with North Carolina’s most selective merit award. The colleges in bold, where more than one graduate from the Classes of 2023–2026 enrolled, work as a practical map of the school’s pipelines. Four of the five federal service academies appear.',
           '**Two-way relationships and memberships** — the school belongs to NAIS, NCAIS, SAIS, ERB, NACAC, SACAC, **ACCIS** and the College Board, plus Global Online Academy. It is accredited by SAIS and SACS, and **68%** of Upper School teachers hold advanced degrees, the Upper School page says. The school hosted ~150 college reps and visited 50+ campuses, a real two-way flow. A deep international pipeline (Oxford, St Andrews, UCL, LSE, Trinity Dublin, Toronto) fits its Global Studies focus.',
@@ -1073,7 +1073,7 @@ export const providenceDay: CollegeSupportProgram = {
     points: [
       {
         label: 'A transcript engineered to be readable',
-        text: 'no rank, but a quintile table carrying mean GPA, SAT and ACT for each fifth, the exact weighting formula, and explicit AP-load norms. Most no-rank schools publish far less.',
+        text: 'no rank, but a quintile table carrying mean GPA, SAT and ACT for each fifth, the exact weighting formula, and explicit AP-load norms.',
       },
       {
         label: 'AP results strong and fully disclosed',

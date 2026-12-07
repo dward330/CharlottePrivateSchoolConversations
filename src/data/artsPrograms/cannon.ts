@@ -109,7 +109,7 @@ export const cannon: ArtsProgram = {
       },
       {
         label: 'A documented arts mission process',
-        text: 'In spring 2022, the Head of School assigned the three arts directors and Dr. Regina Nixon to rebuild Cannon’s artistic mission and vision. They spent a year on it, surveying students, faculty and parents through an "I like, I wish, I wonder" exercise. The result is meant to guide decisions about courses and extracurricular activities. Most schools’ arts pages are marketing. Cannon’s mission work is a dated process with named owners, and a good tour topic: what actually changed as a result?',
+        text: 'In spring 2022, the Head of School assigned the three arts directors and Dr. Regina Nixon to rebuild Cannon’s artistic mission and vision. They spent a year on it, surveying students, faculty and parents through an "I like, I wish, I wonder" exercise. The result is meant to guide decisions about courses and extracurricular activities. Cannon’s mission work is a dated process with named owners, and a good tour topic: what actually changed as a result?',
       },
     ],
     photo: {
@@ -251,7 +251,7 @@ export const cannon: ArtsProgram = {
       },
     ],
     boardNote:
-      'Rob Burlington directs Music Arts (since 2012) and teaches Middle and Upper School chorus. No band, strings, jazz or music-technology instructor is named publicly, and the catalog names no instructors. Modern Ensemble is unusually contemporary for a K–12 department. It takes "any combination of rhythm section, winds, strings, vocalists, or Hip-Hop MCs" across rock, R&B and rap. It works heavily in multi-track recording on Soundtrap. A named Hip-Hop MC role in a for-credit honors ensemble is genuinely rare. The Jazz Combo is audition-only and requires a year of "Jazz 1," a course that does not appear in the Upper School catalog.',
+      'Rob Burlington directs Music Arts (since 2012) and teaches Middle and Upper School chorus. No band, strings, jazz or music-technology instructor is named publicly, and the catalog names no instructors. Modern Ensemble is unusually contemporary. It takes "any combination of rhythm section, winds, strings, vocalists, or Hip-Hop MCs" across rock, R&B and rap. It works heavily in multi-track recording on Soundtrap. A named Hip-Hop MC role in a for-credit honors ensemble is genuinely rare. The Jazz Combo is audition-only and requires a year of "Jazz 1," a course that does not appear in the Upper School catalog.',
     ladderTitle: 'The honors ladder — and where it goes undocumented',
     ladder: [
       {
@@ -293,7 +293,7 @@ export const cannon: ArtsProgram = {
       { name: 'Digital painting', detail: 'and illustration, within Studio Arts' },
       { name: 'Media Arts', detail: 'graphic design, commercial illustration, photo manipulation, video' },
       { name: 'CDE fabrication', detail: 'CAD, woodworking, metalworking, textiles, 3D printing, laser, CNC' },
-      { name: 'Electronics & coding', detail: 'inside an arts track — unusual at K–12' },
+      { name: 'Electronics & coding', detail: 'inside an arts track' },
     ],
     path: [
       { name: 'Visual Foundations' },
@@ -361,7 +361,7 @@ export const cannon: ArtsProgram = {
       },
       {
         label: 'A design-engineering track inside the arts',
-        text: 'CDE runs these across three levels: CAD · woodworking · metalworking · electronics · coding · textiles · 3D printing · laser cutting · CNC milling. That is unusual for a K–12 arts department, and the strongest single thing that sets the program apart.',
+        text: 'CDE runs these across three levels: CAD · woodworking · metalworking · electronics · coding · textiles · 3D printing · laser cutting · CNC milling. That is the strongest single thing that sets the program apart.',
       },
       {
         label: 'A real production path for the non-performer',

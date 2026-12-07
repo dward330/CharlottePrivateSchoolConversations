@@ -553,7 +553,7 @@ export const charlotteLatin: CollegeSupportProgram = {
       },
       {
         label: 'Engineering',
-        text: 'Honors courses in Civil Engineering and Engineering in Motion run as non-AP advanced options, alongside Intro Bioengineering and Intro Electrical Engineering — an unusual range at high-school level.',
+        text: 'Honors courses in Civil Engineering and Engineering in Motion run as non-AP advanced options, alongside Intro Bioengineering and Intro Electrical Engineering.',
       },
       {
         label: 'World language',
@@ -602,9 +602,9 @@ export const charlotteLatin: CollegeSupportProgram = {
 
   counseling: {
     headline:
-      'Four full-time counselors inside a nine-person office — and, unusually, three dedicated essay specialists, a role most peer offices do not staff at all.',
+      'Four full-time counselors inside a nine-person office — and, unusually, three dedicated essay specialists.',
     subhead:
-      'Counselors are assigned in freshman year, and the office commits in writing to proofreading each essay and application before submission — a promise most schools decline to make.',
+      'Counselors are assigned in freshman year, and the office commits in writing to proofreading each essay and application before submission.',
     stats: [
       { value: '~38:1', label: 'seniors per counselor (computed — 151 ÷ 4; no ratio is published)' },
       { value: '9', label: 'office staff — 4 counselors, 3 essay specialists, registrar, admin' },
@@ -746,7 +746,7 @@ export const charlotteLatin: CollegeSupportProgram = {
     headline:
       'Latin’s strengths are narrow and deep, and truly elite in two places: a top-20 national debate program and a Fab Lab that follows MIT’s model. The school leaves it almost entirely to the student to build a standout strength.',
     subhead:
-      'There is no required capstone or senior project that manufactures one, which makes the two flagship programs carry more weight than they would elsewhere.',
+      'There is no required capstone or senior project that manufactures one, which makes the two flagship programs carry more weight.',
     levers: [
       {
         title: 'Lever 1 — Build the spike',
@@ -894,11 +894,11 @@ export const charlotteLatin: CollegeSupportProgram = {
       },
       {
         label: 'An unusually well-staffed counseling office',
-        text: 'nine people for 151 seniors, including **three dedicated essay specialists** — a role most peer offices simply do not have — with counselors assigned in freshman year.',
+        text: 'nine people for 151 seniors, including **three dedicated essay specialists**, with counselors assigned in freshman year.',
       },
       {
-        label: 'A written commitment peers avoid',
-        text: 'the office states it proofreads each essay and application before submission. Most schools describe workshops and meetings but stop short of promising a review.',
+        label: 'A written commitment',
+        text: 'the office states it proofreads each essay and application before submission.',
       },
       {
         label: 'Low turnover at the top',

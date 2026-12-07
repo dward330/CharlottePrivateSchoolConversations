@@ -49,6 +49,7 @@
 | Girls Soccer | RUNNER-UP | RUNNER-UP | — (quarterfinal) |
 | Girls Cross Country | — (3rd, 94 pts) | RUNNER-UP (86 to Country Day's 79) | not confirmed |
 | Boys Tennis | — (quarterfinal) | RUNNER-UP | RUNNER-UP |
+| Softball | — (quarterfinal) | RUNNER-UP | — (quarterfinal) |
 
 - 2024 swimming: https://www.highschoolot.com/story/charlotte-latin-wins-ncisaa-d1-boys-swimming-championship-sets-four-records/21295043/
 - 2025 wrestling one-point loss: https://www.highschoolot.com/story/metrolina-christian-takes-ncisaa-wrestling-championship-by-one-point/21863211/

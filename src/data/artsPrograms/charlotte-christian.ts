@@ -365,7 +365,7 @@ export const charlotteChristian: ArtsProgram = {
       },
       {
         label: 'A transcript-level arts credential',
-        text: 'students can graduate "with distinction" in Fine Arts through the Academic Conservatory Program. Three honor societies back it up: Thespian, National Art, and Tri-M. Few peer schools mark arts achievement on the transcript this way.',
+        text: 'students can graduate "with distinction" in Fine Arts through the Academic Conservatory Program. Three honor societies back it up: Thespian, National Art, and Tri-M.',
       },
       {
         label: 'Digital Arts is genuinely resourced',

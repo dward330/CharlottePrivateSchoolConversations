@@ -116,7 +116,7 @@ export const cannon: SportsProgram = {
   /* ----------------------------------------------------------- 1c record -- */
   record: {
     headline:
-      'Three straight NCISAA 4A girls basketball state championships — four titles in six years, and the state’s dominant girls program.',
+      'Three straight NCISAA 4A girls basketball state championships — four titles in six years.',
     subhead:
       'Cannon also won three titles in 2023–24 alone: girls basketball, volleyball and boys lacrosse.',
     seasonLabels: ["'23–24", "'24–25", "'25–26"],
@@ -490,7 +490,7 @@ export const cannon: SportsProgram = {
           { value: "'08", label: 'Cannon alumnus and former Cougar' },
         ],
         detail:
-          'A Cannon graduate who played college basketball at Catawba under Jim Baker, then returned to his old school — five seasons in the boys program before taking the girls job in 2015–16. He led Cannon to its first-ever girls basketball state title in 2021 and has since built the state’s dominant 4A program. He also teaches Lower School PE.',
+          'A Cannon graduate who played college basketball at Catawba under Jim Baker, then returned to his old school — five seasons in the boys program before taking the girls job in 2015–16. He led Cannon to its first-ever girls basketball state title in 2021. He also teaches Lower School PE.',
       },
     ],
     tenure: [

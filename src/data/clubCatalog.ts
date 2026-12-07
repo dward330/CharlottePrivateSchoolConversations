@@ -145,7 +145,7 @@ const CHARLOTTE_LATIN: ClubCatalog = {
 // rec·6, gov·4, media·3.
 const PROVIDENCE_DAY: ClubCatalog = {
   verdict:
-    '79 Upper School clubs in scope, the deepest slate in the set; the younger divisions run differently.',
+    '79 Upper School clubs in scope; the younger divisions run differently.',
   verdictHint: '77 come from the official 25–26 list and two from the Upper School IDEAS page. Filter by interest; only 5 arts clubs are excluded for a clean count.',
   categories: [
     { key: 'interest', short: 'Activity & interest', full: 'Activity & interest' },

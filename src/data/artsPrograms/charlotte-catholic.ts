@@ -199,7 +199,7 @@ export const charlotteCatholic: ArtsProgram = {
       'Twelve choral, band and percussion ensembles carry course codes. The two guitar classes also carry codes, but they are not counted as ensembles. Marching Band, Symphonic Band and Jazz Band run alongside them. Percussionists perform as members of the Symphonic Band in all concerts. Jazz Band is an after-school group, not a course in the school day.',
     ladderTitle: 'The honors pipeline',
     ladder: [
-      { label: 'Entry', text: 'Freshman Men’s or Women’s Chorus (301, 302) — a dedicated ninth-grade rung most schools do not staff separately.' },
+      { label: 'Entry', text: 'Freshman Men’s or Women’s Chorus (301, 302) — a dedicated ninth-grade rung.' },
       { label: 'Development', text: 'Choral Ensemble (332), Concert Band (326), Percussion (372) — the middle of the program, entered by prior experience or audition.' },
       { label: 'Selective', text: 'Women’s and Men’s Chamber Ensembles (304, 303) — auditioned single-sex groups.' },
       { label: 'Honors', text: 'Honors Chamber Ensembles (392, 357), Honors Wind Ensemble (394), Honors Percussion (373) — each carrying the extra quality point.' },
@@ -268,7 +268,7 @@ export const charlotteCatholic: ArtsProgram = {
     ],
     ask: [
       'The performances calendar shows "No showings" — where do families actually find the season, and can we see this year’s?',
-      'Twelve ensembles is a lot for 1,330 students: how many students audition for the auditioned groups, and what proportion get in?',
+      'How many students audition for the auditioned groups, and what proportion get in?',
       'The Fine Arts Center serves all MACS schools — how often does that limit CCHS rehearsal or performance time?',
       'Honors ensembles carry a quality point. Is there any cap on how many arts Honors courses count toward the weighted GPA?',
       'Five Blumey finalists a year from 2024 to 2026, and no win in 2025 or 2026 — what does the theatre program think is the gap?',

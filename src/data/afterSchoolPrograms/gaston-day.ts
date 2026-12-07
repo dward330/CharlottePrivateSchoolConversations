@@ -82,7 +82,7 @@ export const gastonDay: AfterSchoolProgram = {
       },
       {
         label: 'No Upper School care',
-        text: 'The program covers **Preschool through 8th grade only**. No after-school care is published for grades 9–12, which is common but worth stating.',
+        text: 'The program covers **Preschool through 8th grade only**. No after-school care is published for grades 9–12.',
       },
     ],
     flags: [],

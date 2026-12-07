@@ -606,7 +606,7 @@ export const davidsonDay: CollegeSupportProgram = {
     mechanicsNote:
       'Applications and materials are sent through Scoir. Note what that list leaves out. Teacher recommendations appear only as a step in Scoir. There is no published policy on how many, how teachers are asked, or how the office supports them.',
     reach: [
-      '**80+** college reps hosted per year — high per-student exposure for a 184-student Upper School',
+      '**80+** college reps hosted per year for a 184-student Upper School',
       '**~70** colleges at the co-hosted Lake Norman case-studies fair',
       'Scoir · a current, publicly linked 4-page School Profile · NCAA eligibility resources · CEEB 340-971',
     ],
@@ -682,7 +682,7 @@ export const davidsonDay: CollegeSupportProgram = {
 
   edge: {
     headline:
-      'For a 184-student Upper School, the spike-building machinery is disproportionate: real permitted archaeology abroad, and a Global Studies Diploma that sends a second transcript and profile to colleges.',
+      'The spike-building machinery is substantial: real permitted archaeology abroad, and a Global Studies Diploma that sends a second transcript and profile to colleges.',
     subhead:
       'What the school cannot offer is a well-known name. So what it can control is the Profile itself, the number of college rep visits, and access to counselors.',
     levers: [
@@ -770,7 +770,7 @@ export const davidsonDay: CollegeSupportProgram = {
       { label: 'Lowest', gpa: '2.58', detail: 'the school discloses its floor' },
     ],
     gpaNote:
-      'Three summary points are all the school shares. There is no table splitting the class into fifths or tenths. So an admissions reader learns the range and the midpoint, but nothing about the shape. The reader cannot see how tightly the class bunches, how many sit above 4.0, or where the 25th percentile falls. Still, publishing a 2.58 low beside a 4.67 high is a choice to be open that many peer schools avoid.',
+      'Three summary points are all the school shares. There is no table splitting the class into fifths or tenths. So an admissions reader learns the range and the midpoint, but nothing about the shape. The reader cannot see how tightly the class bunches, how many sit above 4.0, or where the 25th percentile falls. Still, publishing a 2.58 low beside a 4.67 high is a choice to be open.',
     support: [
       {
         label: 'The Learning Enrichment Center',
@@ -825,7 +825,7 @@ export const davidsonDay: CollegeSupportProgram = {
     headline:
       'A small, program-rich school whose strengths are process, access and spike-building — and whose weakness is disclosure.',
     subhead:
-      'Every verdict point below is about what the school does. A family that evaluates schools on published outcome metrics will find less here than at most schools, which puts the burden of verification on the tour.',
+      'Every verdict point below is about what the school does. A family that evaluates schools on published outcome metrics will find few of them here, which puts the burden of verification on the tour.',
     points: [
       {
         label: 'The spike machinery is real and credited',

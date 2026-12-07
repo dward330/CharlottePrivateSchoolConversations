@@ -339,7 +339,7 @@ export const charlotteLatin: AfterSchoolProgram = {
       '**A dedicated after-school building**, not a repurposed cafeteria or gym — materially better for a child spending three-plus hours a day there.',
       '**Two credentialed adults per room** — "a dedicated lead teacher and assistant teacher" is a stated, structural commitment.',
       '**Mostly linear pricing with real granularity** — three genuine pickup times and 1–5 day choice, so a family needing exactly two days to 4:30 pays for exactly that.',
-      '**Grades 1–5 pricing is genuinely modest** for this tuition tier — $295 a semester for one day a week to 4:30, and $2,950 a year for five-day coverage to 4:30.',
+      '**Grades 1–5 pricing** — $295 a semester for one day a week to 4:30, and $2,950 a year for five-day coverage to 4:30.',
       '**Full-day coverage on teacher workdays and conference days**, 7:30 a.m.–4:45 p.m., with real field trips — solving the days that most often break childcare.',
       '**A deep 27-class enrichment catalog** with credible outside vendors, spanning STEM, arts and eight-plus sports.',
       '**Talons is a real athletic on-ramp**, explicitly designed as the feeder into Hawks varsity teams.',

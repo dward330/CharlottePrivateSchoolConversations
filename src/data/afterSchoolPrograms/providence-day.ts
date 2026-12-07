@@ -438,16 +438,16 @@ export const providenceDay: AfterSchoolProgram = {
 
   verdict: {
     headline:
-      'A strong TK–8 story: a Lower School program built on “nurturing relationships” and “flexible scheduling”, with unusually transparent pricing, plus a dedicated Middle School drop-in model many peers don’t offer.',
+      'A strong TK–8 story: a Lower School program built on “nurturing relationships” and “flexible scheduling”, with unusually transparent pricing, plus a dedicated Middle School drop-in model.',
     subhead:
       'The open questions are ratios, the Upper School gap, and the unpublished Activity Day fee — exactly what a visit answers.',
     strengths: [
-      '**Best-in-class price transparency** — a complete published 40-cell grade × tier × days matrix, so a family can compute its exact monthly cost before applying.',
+      '**Fully published prices** — a complete published 40-cell grade × tier × days matrix, so a family can compute its exact monthly cost before applying.',
       '**Three tiers for the youngest students**, explicitly designed around sibling-pickup logistics. The 1:00 p.m. TK dismissal is a real burden and the school priced an answer to it.',
       '**A real enrichment catalog with real prices** — 15 Fall 2026 classes at $200–$220 across 10 sessions, taught by named outside professionals and PDS faculty.',
       '**A published, division-specific enrichment rhythm** with escorted transitions and a school-provided nut-free snack — unusually concrete operational detail.',
       '**Serious health and safety infrastructure** — an RN on duty daily, Magnus records integration, full CPR/AED/First Aid training, a nut-free protocol and a locked medication log.',
-      '**Financial assistance may extend to Extended Day and Clubhouse**, written on the tuition page. Uncommon among peers.',
+      '**Financial assistance may extend to Extended Day and Clubhouse**, written on the tuition page.',
       '**Strong Activity Day coverage** — 7:45 a.m.–6:00 p.m. on teacher workdays and most holidays, opening at 7:00 a.m. on conference days.',
       '**Clubhouse is cheap and frictionless** — $100/year flat, unlimited drop-in, with self-sign-out to practices and rehearsals.',
     ],

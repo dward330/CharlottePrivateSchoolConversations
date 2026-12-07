@@ -27,7 +27,7 @@ export const providenceDay: SportsProgram = {
   /* ---------------------------------------------------------- 1a offered -- */
   offered: {
     headline:
-      '27 varsity programs, 66 teams total — among the largest private-school athletic programs in North Carolina.',
+      '27 varsity programs, 66 teams total.',
     subhead:
       'Sports are open to grades 7–12, and historically over 80% of students play. Most varsity sports carry a JV and Middle School ladder beneath them.',
     stats: [
@@ -617,7 +617,7 @@ export const providenceDay: SportsProgram = {
       },
     ],
     careNote:
-      'Many schools partner with a hospital system for sports medicine. PD’s fully in-house model is the main difference to ask about on a tour. Seating capacities are not published for any PD venue.',
+      'PD runs sports medicine fully in-house, which is worth asking about on a tour. Seating capacities are not published for any PD venue.',
     sources: [
       {
         label: 'pdschargers.com — Athletic Facilities',

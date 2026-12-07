@@ -481,7 +481,7 @@ export const charlotteChristian: CollegeSupportProgram = {
       },
       {
         label: 'A Christian-specific load signature',
-        text: 'Graduation requires **27 credits including 4 of Biblical Studies**. Students also need a January Term credit, a half-credit Junior Seminar and a half-credit Speech course. Those four Biblical Studies credits use up elective space that peer schools spend on other courses. They are the transcript’s most distinctive feature.',
+        text: 'Graduation requires **27 credits including 4 of Biblical Studies**. Students also need a January Term credit, a half-credit Junior Seminar and a half-credit Speech course. Those four Biblical Studies credits use up elective space. They are the transcript’s most distinctive feature.',
       },
     ],
     flags: [
@@ -513,7 +513,7 @@ export const charlotteChristian: CollegeSupportProgram = {
     headline:
       'Two college counselors split the alphabet and carry all four grades each — roughly 55 seniors apiece — under a director who has held the seat at least six years.',
     subhead:
-      'The distinctive structure is Junior Seminar: a required, graded half-credit course with a mock admission committee and two mandatory college visits, rather than an optional evening program.',
+      'The distinctive structure is Junior Seminar: a required, graded half-credit course with a mock admission committee and two mandatory college visits.',
     stats: [
       { value: '~55:1', label: 'seniors per counselor (Class of 2026 graduates; current senior class size not published)' },
       { value: '2', label: 'college counselors — Foxx takes K–Z, Miller A–J' },
@@ -640,7 +640,7 @@ export const charlotteChristian: CollegeSupportProgram = {
     headline:
       'The Academic Conservatory is the real differentiator: a transcript-noted arts credential. Winterim gives every student a week of on-campus, local or travel experiences each year, at the turn of February and March.',
     subhead:
-      'The second lever is a Christian-college network most peer schools do not have: NACCAP membership and a named Christian-college tier that 14% of graduates actually use.',
+      'The second lever is a Christian-college network: NACCAP membership and a named Christian-college tier that 14% of graduates actually use.',
     levers: [
       {
         title: 'Lever 1 — Build the spike',
@@ -648,7 +648,7 @@ export const charlotteChristian: CollegeSupportProgram = {
         items: [
           '**Academic Conservatory** — the school’s strongest published credential. Importantly, it is **noted on the transcript**, so it reaches the admissions reader rather than appearing only on a résumé. The 2026–27 profile names six areas: Math and Science; Fine Arts; Bible, Philosophy & Religion; English; Social Studies; World Languages. **20% of the Class of 2026** earned at least one distinction.',
           '**Winterim** (the transcript’s January Term credit) — a required credit every year (0.25 per year toward graduation). It offers internships, travel and job shadowing. The job-shadowing part is small: only about seven placements are published.',
-          '**Junior Seminar** — a required, graded half-credit course containing a mock admission committee and two mandatory college visits. Structurally stronger than the optional evening programming most schools offer.',
+          '**Junior Seminar** — a required, graded half-credit course containing a mock admission committee and two mandatory college visits.',
           '**Athletic recruiting at scale** — 21 signees in the Class of 2025, roughly 22% of a 94-student class, with athletic scholarships at Florida State, Queens, Wake Forest, Kentucky and New Hampshire.',
           '**Seal of Biliteracy** — started in 2019 and awarded for passing a skills exam in two languages. The share earning it fell from 11% of the Class of 2021 to 4% of the Class of 2024. It then rose to 7% of the Class of 2026.',
           '**Scholastic Art & Writing** — 54 awards over the last five years, per the 2026–27 profile.',
@@ -768,14 +768,14 @@ export const charlotteChristian: CollegeSupportProgram = {
       },
       {
         label: 'Junior Seminar is a requirement, not an invitation',
-        text: 'a graded half-credit course carrying a mock admission committee and two mandatory college visits — more structured than the optional evening programming peers offer.',
+        text: 'a graded half-credit course carrying a mock admission committee and two mandatory college visits.',
       },
       {
         label: 'The Conservatory reaches the reader',
         text: 'it is noted on the transcript, so the credential lands in the admissions file rather than only on a résumé.',
       },
       {
-        label: 'A distinctive network few schools have',
+        label: 'A distinctive network',
         text: 'NACCAP membership plus named Christian-college and HBCU tiers, with 14% of graduates actually enrolling at a Christian college and confirmed pipelines to Wheaton, Liberty, Samford and Baylor.',
       },
     ],

@@ -635,7 +635,7 @@ export const gastonDay: CollegeSupportProgram = {
 
   edge: {
     headline:
-      'The standout strengths here are unusually concrete for a small school. Its VEX Robotics squad reached TSA Nationals in its first year. And every senior must complete a 40-hour Capstone.',
+      'The standout strengths here are unusually concrete. Its VEX Robotics squad reached TSA Nationals in its first year. And every senior must complete a 40-hour Capstone.',
     subhead:
       'What the school cannot offer is wide name recognition. Gaston Day is a 510-student school in Gastonia, not a nationally known feeder school. So its case rests on being distinctive, not on sending many students.',
     levers: [
@@ -745,7 +745,7 @@ export const gastonDay: CollegeSupportProgram = {
       },
       {
         kind: 'gap',
-        text: 'The quintile table gives ranges only, with no average SAT or ACT for each fifth. So a reader cannot link a GPA band to test scores, as some peer profiles allow.',
+        text: 'The quintile table gives ranges only, with no average SAT or ACT for each fifth. So a reader cannot link a GPA band to test scores.',
       },
     ],
     sources: [
@@ -756,16 +756,16 @@ export const gastonDay: CollegeSupportProgram = {
 
   verdict: {
     headline:
-      'A small school that publishes like a much larger one — five-year test and AP series, full GPA quintiles and a seven-year acceptance list.',
+      'A small school that publishes a great deal — five-year test and AP series, full GPA quintiles and a seven-year acceptance list.',
     subhead:
       'The concerns are about size and disclosure, not quality. With a 35-senior class, every rate can swing a lot. And the public athletics and club rosters are thinner than the academic record.',
     points: [
       { label: 'The AP trend is real and rising', text: 'The 3+ rate went 72% → 76% → 86% → 89% → **95%** across 2021–2025, and because **every AP student must sit the exam**, that rate is not flattered by opting out.' },
-      { label: 'Rank is replaced, not merely omitted', text: 'Most no-rank schools stop there. Gaston Day publishes a **five-band GPA quintile table** and **defined AP maxima** as substitutes. Its September 2025 profile also has a **grade distribution by department**; the November 2025 edition does not.' },
+      { label: 'Rank is replaced, not merely omitted', text: 'Gaston Day publishes a **five-band GPA quintile table** and **defined AP maxima** as substitutes. Its September 2025 profile also has a **grade distribution by department**; the November 2025 edition does not.' },
       { label: 'Counseling starts in eighth grade', text: 'Course planning begins four years before applications, and two college-counseling staff for 35 seniors is an unusually small caseload.' },
       { label: 'The spike is institutional', text: '**TSA VEX Nationals in year one** and a **required 40-hour Capstone** make distinctiveness part of the program, rather than something left to each student.' },
       { label: 'The acceptance breadth is genuine', text: '**231 institutions** including Yale, Stanford, Dartmouth, Duke, Johns Hopkins and Georgetown, plus 24 top-75 liberal arts colleges — wide range for classes of ~35.' },
-      { label: 'The money is disclosed', text: 'Four years of merit-scholarship totals are published — **$3.76M for 21 students in 2025** — where many schools publish none.' },
+      { label: 'The money is disclosed', text: 'Four years of merit-scholarship totals are published — **$3.76M for 21 students in 2025**.' },
     ],
     checklist: [
       'With 35 seniors and two counselors, does Kristy Smith carry her own caseload, or is the ~18:1 figure really 35:1 against the Director?',

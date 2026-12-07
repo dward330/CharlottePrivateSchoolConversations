@@ -241,6 +241,16 @@ Each entry's **Still a finding** line names what remains reportable even while i
 - **Ruled:** by the user, 2026-11-22 (plan `consistency5`): print 145 with its year, compute no rate.
 - **Still a finding:** one edition printing both numbers, or a rate appearing.
 
+### S15 — "What they didn't win" is a selection, not a census (was CC-Y1 / X1)
+
+- **Covers:** every school's Sports "What they didn't win" line, at any school.
+- **Do not report:** a champion or state title that the line leaves out (for example Charlotte
+  Christian's line omitting girls cross country and boys swimming).
+- **Why:** the line names notable titles the school contested and lost; it was never meant to list
+  every one.
+- **Ruled:** by the user, 2026-12-07 (plan `consistency9`): keep a selection.
+- **Still a finding:** the line naming the wrong champion, or naming as lost a sport the school won.
+
 ## Rule candidates already turned down
 
 Step 5 must not re-propose these as new `check:consistency` rules.

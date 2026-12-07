@@ -60,7 +60,7 @@ export const gastonDay: SportsProgram = {
     headline:
       '19 team sports across three seasons, with about 70% of students in grades 6–12 playing at least one.',
     subhead:
-      'An NCISAA 2A program that has won 15 team state championships since 2021 — a title rate that reads much larger than the school’s 510 enrollment.',
+      'An NCISAA 2A program that has won 15 team state championships since 2021.',
     stats: [
       { value: '19', label: 'team sports across three seasons' },
       { value: '~70%', label: 'of grades 6–12 play at least one sport' },

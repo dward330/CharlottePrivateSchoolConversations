@@ -695,7 +695,7 @@ export const carmelChristian: CollegeSupportProgram = {
     headline:
       'A well-documented, sequenced counseling program and a broad-participation AP record — with the current-year quantitative profile the one real hole a visit should close.',
     subhead:
-      'The process disclosure is unusually complete for a school this size; the outcomes and test data are thinner, and the latest profile could not be located.',
+      'The process disclosure is unusually complete; the outcomes and test data are thinner, and the latest profile could not be located.',
     points: [
       {
         label: 'The AP story is broad, not narrow',
@@ -703,7 +703,7 @@ export const carmelChristian: CollegeSupportProgram = {
       },
       {
         label: 'The counseling program is fully published',
-        text: 'A grade-by-grade timeline, a signature College Boot Camp, an essay workshop, an eight-part application framework and an admissions panel — more process detail than several larger peers publish.',
+        text: 'A grade-by-grade timeline, a signature College Boot Camp, an essay workshop, an eight-part application framework and an admissions panel.',
       },
       {
         label: 'A single dedicated counselor',

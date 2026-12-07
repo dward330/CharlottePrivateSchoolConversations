@@ -388,7 +388,7 @@ export const charlotteCatholic: SportsProgram = {
   },
 
   honors: {
-    headline: 'Six alumni in professional sport, and a national lacrosse ranking that moved 158 places.',
+    headline: 'Six alumni in professional sport, and a national lacrosse ranking that moved 158 places from 2024–25 to 2025–26.',
     subhead: 'The pro list spans four decades, three sports and four leagues.',
     pros: [
       { kicker: 'NFL', name: 'Elijah Hood', detail: 'Drafted by the Oakland Raiders in 2017, 7th round, pick 242. Earlier the US Army Player of the Year (Hall Trophy).', path: 'CCHS → North Carolina → NFL' },
@@ -399,8 +399,8 @@ export const charlotteCatholic: SportsProgram = {
       { kicker: 'WTA', name: 'Laura DuPont', detail: 'Professional tennis — the earliest of the school’s professional alumni.' },
     ],
     honors: [
-      { label: 'Boys lacrosse, national rank', text: '#28 in the country on MaxPreps and #1 in North Carolina — up from #186.', tag: '#28 NATIONAL', tagStyle: 'accent' },
-      { label: 'Football, state rank', text: '#4 in NCHSAA 6A.', tag: '#4 IN 6A', tagStyle: 'outline' },
+      { label: 'Boys lacrosse, national rank', text: '#28 in the country on MaxPreps and #1 in North Carolina in 2025–26 — up from #186 in 2024–25.', tag: '#28 NATIONAL', tagStyle: 'accent' },
+      { label: 'Football, state rank', text: '#6 in North Carolina Division 6A on MaxPreps, 2025–26.', tag: '#6 IN 6A', tagStyle: 'outline' },
       { label: 'Will Hartman', text: 'Charlotte Observer golfer of the year; went on to Vanderbilt.' },
       { label: 'Elijah Hood', text: 'US Army Player of the Year — the Hall Trophy — before North Carolina and the NFL.' },
       { label: 'Mason Poveromo', text: 'Named in athlete-of-the-year recognition.' },
@@ -486,8 +486,8 @@ export const charlotteCatholic: SportsProgram = {
       'CCHS is one of only four parochial members of the North Carolina High School Athletic Association.',
     stats: [
       { value: '4', label: 'parochial schools in the entire NCHSAA' },
-      { value: '#28', label: 'boys lacrosse, national MaxPreps rank' },
-      { value: '#1', label: 'boys lacrosse, rank in North Carolina' },
+      { value: '#28', label: 'boys lacrosse, national MaxPreps rank, 2025–26' },
+      { value: '#1', label: 'boys lacrosse, rank in North Carolina, 2025–26' },
       { value: '6A', label: 'NCHSAA division played' },
     ],
     scheduleTitle: 'What playing NCHSAA actually means',

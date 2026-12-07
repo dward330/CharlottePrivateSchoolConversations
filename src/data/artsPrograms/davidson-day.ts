@@ -177,7 +177,7 @@ export const davidsonDay: ArtsProgram = {
       },
     ],
     honestContext:
-      'For a school this small, the Blumey record is real and better than its enrollment would predict. The 2023 nominations for Best Musical, Best Ensemble/Chorus and Best Overall Direction recognize the whole program, not just standout individuals. Small-school math also helps a student. Mounting a full musical out of a very small student body means far fewer peers competing for a role. A parent should note two things plainly. First, no NCTC participation, placement or award could be found anywhere, so the Blumeys are the whole outside picture. And earlier research credited a production of "Matilda Jr." to this school by mistake. The Davidson Community Players staged that show; they are a separate community theater company in the same town. So the show is left out here.',
+      'The Blumey record is real. The 2023 nominations for Best Musical, Best Ensemble/Chorus and Best Overall Direction recognize the whole program, not just standout individuals. Small-school math also helps a student. Mounting a full musical out of a very small student body means far fewer peers competing for a role. A parent should note two things plainly. First, no NCTC participation, placement or award could be found anywhere, so the Blumeys are the whole outside picture. And earlier research credited a production of "Matilda Jr." to this school by mistake. The Davidson Community Players staged that show; they are a separate community theater company in the same town. So the show is left out here.',
     sources: [
       {
         label: 'Blumenthal Arts — 2026 nominees & finalists',
@@ -242,7 +242,7 @@ export const davidsonDay: ArtsProgram = {
       },
     ],
     ladderNote:
-      'This is the clearest gap in what the school publishes about the arts. That gap is why the tour questions below matter more here than at a school that publishes everything. A student who plays violin or flute, or who sings classically, has no published ensemble to join in grades 9–12. Ask directly what they would join, and whether private lessons happen on campus.',
+      'This is the clearest gap in what the school publishes about the arts. That gap is why the tour questions below matter. A student who plays violin or flute, or who sings classically, has no published ensemble to join in grades 9–12. Ask directly what they would join, and whether private lessons happen on campus.',
     sources: [
       { label: '2026-27 Upper School Course Catalog', url: DD_CATALOG },
       { label: 'davidsonday.org — Arts', url: DD_ARTS },
@@ -254,7 +254,7 @@ export const davidsonDay: ArtsProgram = {
     headline:
       'The strongest part of the program — two parallel tracks, Photography I–III and Studio I → Studio II Honors → AP Studio Art, with Portfolio as a second route in.',
     subhead:
-      'More depth than the enrollment would predict for a school this size. Photography is digital and Lightroom-based throughout; no darkroom is mentioned anywhere.',
+      'Photography is digital and Lightroom-based throughout; no darkroom is mentioned anywhere.',
     mediaTitle: 'Studio media',
     media: [
       { name: 'Graphite & charcoal', detail: 'observational drawing in Studio I' },
@@ -306,7 +306,7 @@ export const davidsonDay: ArtsProgram = {
     headline:
       'An accessible arts program, not a conservatory one — with a real Blumey record and a full visual ladder, but almost nothing about it published.',
     subhead:
-      'Several of the gaps below may simply be unpublished rather than absent, which is exactly why the tour questions matter more here than at a school that documents everything.',
+      'Several of the gaps below may simply be unpublished rather than absent, which is exactly why the tour questions matter.',
     holdsUp: [
       {
         label: 'A genuine no-audition way into performing music',
@@ -314,7 +314,7 @@ export const davidsonDay: ArtsProgram = {
       },
       {
         label: 'Small-school math means real stage time',
-        text: 'the school mounts a full Upper School musical out of a very small student body. So a student who wants to be cast competes against far fewer peers than at a large independent school or public magnet.',
+        text: 'the school mounts a full Upper School musical out of a very small student body. So a student who wants to be cast competes against a small pool of peers.',
       },
       {
         label: 'The Blumey record is program-level, not just lucky individuals',

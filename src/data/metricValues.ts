@@ -245,7 +245,7 @@ export const VALUE_METRICS: ValueMetric[] = [
     topic: 'course-offerings',
     key: 'advanced-courses',
     label: 'AP / advanced courses',
-    note: 'The school’s own count of college-level courses. Country Day is the only school here offering both AP and the IB Diploma; Cannon adds 13 faculty-designed Advanced Topics courses carrying the same weight as an AP.',
+    note: 'The school’s own count of college-level courses. Country Day offers both AP and the IB Diploma; Cannon adds 13 faculty-designed Advanced Topics courses carrying the same weight as an AP.',
     // Compound values ("23 AP + 18 IB") are TOTALLED, since the row asks how
     // many college-level courses a school offers and the note already explains
     // that AT and IB sit alongside AP. The default reading concatenated them,
@@ -280,7 +280,7 @@ export const VALUE_METRICS: ValueMetric[] = [
       },
       'charlotte-country-day': {
         kind: 'scope',
-        text: 'The only school here offering both AP and the full IB Diploma. Beyond the 18 IB courses sit the IB core — Theory of Knowledge, the Extended Essay, and CAS. The 23 AP count is from the 2025–26 guide; the 2026–27 profile counts 26.',
+        text: 'Offers both AP and the full IB Diploma. Beyond the 18 IB courses sit the IB core — Theory of Knowledge, the Extended Essay, and CAS. The 23 AP count is from the 2025–26 guide; the 2026–27 profile counts 26.',
       },
       'charlotte-latin': {
         kind: 'scope',
@@ -1565,7 +1565,7 @@ export const VALUE_METRICS: ValueMetric[] = [
       },
       'davidson-day': {
         kind: 'scope',
-        text: 'Arts run from age 2 through grade 12 — the widest span among these schools, reaching down to the earliest early-childhood years.',
+        text: 'Arts run from age 2 through grade 12, reaching down to the earliest early-childhood years.',
       },
       'providence-day': {
         kind: 'scope',
@@ -1686,7 +1686,7 @@ export const VALUE_METRICS: ValueMetric[] = [
       },
       'charlotte-country-day': {
         kind: 'scope',
-        text: 'Offers both AP and IB arts pathways — a dual AP/IB arts offering that is rare among these schools.',
+        text: 'Offers both AP and IB arts pathways.',
       },
       'covenant-day': {
         kind: 'scope',
@@ -1840,7 +1840,7 @@ export const VALUE_METRICS: ValueMetric[] = [
       },
       'providence-day': {
         kind: 'official',
-        text: '77 clubs from the school’s official 2025–26 Upper School club list, with 5 arts clubs excluded for a clean count, plus two more its Upper School IDEAS page names (Dec 2026). The deepest slate in the set.',
+        text: '77 clubs from the school’s official 2025–26 Upper School club list, with 5 arts clubs excluded for a clean count, plus two more its Upper School IDEAS page names (Dec 2026).',
       },
       'charlotte-latin': {
         kind: 'scope',
@@ -2376,7 +2376,7 @@ export const VALUE_METRICS: ValueMetric[] = [
       },
       'providence-day': {
         kind: 'scope',
-        text: 'An eleven-hour span, the widest on this row — Before Care from 7am and After Care to 6pm, both $120/week, or $220/week bundled as Complete Care.',
+        text: 'An eleven-hour span — Before Care from 7am and After Care to 6pm, both $120/week, or $220/week bundled as Complete Care.',
       },
       'charlotte-christian': {
         kind: 'scope',

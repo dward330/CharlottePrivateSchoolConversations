@@ -115,7 +115,7 @@ export const charlotteChristian: SportsProgram = {
   /* ----------------------------------------------------------- 1c record -- */
   record: {
     headline:
-      'Eighteen baseball state championships — the deepest single-sport dynasty in the Charlotte private-school field — capped by a 28–7 title run in 2026.',
+      'Eighteen baseball state championships, capped by a 28–7 title run in 2026.',
     subhead:
       'Football supplies the second pillar with nine titles, though Providence Day ended the Knights’ season in 2023, 2024 and 2025.',
     seasonLabels: ["'23–24", "'24–25", "'25–26"],
@@ -229,7 +229,7 @@ export const charlotteChristian: SportsProgram = {
     headline:
       '48 college commitments across the classes of 2024, 2025 and 2026, 36 of them Division I and 11 Power 4.',
     subhead:
-      'More than 100 Division I signees across the 2014–2025 classes — one of the deepest sustained pipelines in the Charlotte private-school field.',
+      'More than 100 Division I signees across the 2014–2025 classes.',
     funnel: [
       {
         label: 'Committed to college athletics',

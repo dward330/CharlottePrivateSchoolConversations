@@ -70,7 +70,7 @@ export const trinityEpiscopal: SportsProgram = {
     headline:
       '7 sports across 10 season-teams, with no skill-based cuts — "If a student wants to play one of the sports we offer then we create that opportunity."',
     subhead:
-      'A K–8 middle school program in the Queen City Athletic Association (QCAA), NOT the GCMSAA that the larger Charlotte independents play in. Teams are fielded by grade band, such as 7th and 8th Grade boys soccer, never as varsity, JV or A/B squads. Motto: "Play Hard, Play Smart, Play Together, and Have Fun".',
+      'A K–8 middle school program in the Queen City Athletic Association (QCAA), not the GCMSAA. Teams are fielded by grade band, such as 7th and 8th Grade boys soccer, never as varsity, JV or A/B squads. Motto: "Play Hard, Play Smart, Play Together, and Have Fun".',
     stats: [
       { value: '7', label: 'distinct sports offered' },
       { value: '10', label: 'season-teams across three seasons' },

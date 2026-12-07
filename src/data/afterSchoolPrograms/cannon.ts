@@ -289,7 +289,7 @@ export const cannon: AfterSchoolProgram = {
       'The rate card survives only on an orphaned backup page, the figures are a year old, and grades 9–12 get nothing.',
     strengths: [
       '**Long, uniform coverage** — 3:00 to 6:00 p.m. every regular day across the whole JrK–8 span, with no age-based cutoff and no split Lower/Middle program.',
-      '**Early-dismissal days are covered**, 11:45 a.m.–4:00 p.m., which many schools do not do at all.',
+      '**Early-dismissal days are covered**, 11:45 a.m.–4:00 p.m.',
       '**True drop-in at $11.50 an hour with no contract.** Two afternoons a month is about $69 a month on the hourly rate, against $1,904 a year for a two-day contract. For occasional use, that is unusually forgiving.',
       '**A sharp price ladder** — five days costs only about 3.7× the one-day rate, so heavy users get a real discount rather than a linear bill.',
       '**A large, fully priced enrichment catalog** — 31 distinct classes in a single session, from robot coding and ballet to pottery, golf and photography. Each has a real fee.',

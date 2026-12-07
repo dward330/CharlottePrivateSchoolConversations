@@ -207,7 +207,7 @@ export const charlotteChristian: AfterSchoolProgram = {
 
   dayInside: {
     headline:
-      'Charlotte Christian publishes an actual timed daily schedule, which few schools do, and it protects a homework block in both divisions: 45 minutes in Lower School, 30 in Middle School.',
+      'Charlotte Christian publishes an actual timed daily schedule, and it protects a homework block in both divisions: 45 minutes in Lower School, 30 in Middle School.',
     subhead:
       'The Middle School program deliberately splits students into separate age groups. The school says it is "tailored to the developmental needs of our two distinct cohorts — grades 5 and 6, and grades 7 and 8."',
     rhythmTitle: 'The Lower School afternoon, as published',
@@ -287,11 +287,11 @@ export const charlotteChristian: AfterSchoolProgram = {
     subhead:
       'The two hard edges are the split 5:00/6:00 deadlines between divisions and a club catalog you cannot see until you are already a parent.',
     strengths: [
-      '**A published, structured daily rhythm** for both divisions, with a homework and reading block: 45 minutes in Lower School, 30 in Middle School. Few schools publish their after-school schedule at all.',
+      '**A published, structured daily rhythm** for both divisions, with a homework and reading block: 45 minutes in Lower School, 30 in Middle School.',
       '**Bridge Care is a low-cost option.** It is $125/month for care to 3:15 in JK-K or 3:35 in grades 1–4, instead of a full $325 plan.',
       '**Middle School is pay-as-you-go at $8/hour with automatic registration** — no commitment, no form, no minimum. For occasional users this is far friendlier than a monthly tier.',
       '**The MS program splits into separate age groups**: grades 5–6 and 7–8. The split matters at these ages, since putting 8th and 5th graders in one room often goes badly.',
-      '**Coverage to 6:00 p.m. for JK–4** is among the later end times in this market, and it is a hard, clearly stated cutoff.',
+      '**Coverage to 6:00 p.m. for JK–4** is a hard, clearly stated cutoff.',
       '**Explicit, enforced pickup authorization** with ID checks early in the year.',
       '**A deep summer bench** — 96 distinct camps across six weeks, JK–12, including an Orton-Gillingham literacy intervention.',
     ],
@@ -300,7 +300,7 @@ export const charlotteChristian: AfterSchoolProgram = {
       '**The 3:05 p.m. auto-billing rule is punitive** — 25 minutes late off the 2:40 bell costs a $50 drop-in, with no grace tier.',
       '**Middle School ends at 5:00 p.m., a full hour before Lower School.** A family with a 3rd grader and a 6th grader manages two different hard deadlines, and the MS late fee starts at 5:01.',
       '**No Upper School after-school care at all** — grades 9–12 dismiss at 3:20 with athletics, arts, or nothing.',
-      '**Snack is not provided** in either program, though many schools provide one.',
+      '**Snack is not provided** in either program.',
       '**The sibling discount is thin** — third child only, on the lowest rate. Two-child families get nothing.',
       '**Club fees are invisible before enrollment.** You cannot price the 8-week club sessions without already receiving the parent Focus email.',
       '**Half days cost an extra $25**, so the monthly figure is a floor rather than a ceiling — and no teacher-workday or holiday care is published at all.',

@@ -626,7 +626,7 @@ export const hickoryGroveChristian: CollegeSupportProgram = {
     points: [
       {
         label: 'The AP story is real and broad',
-        text: '17 AP courses with AP Capstone, 176 exams taken in May 2026, 14 students earning a 5 on at least one, and 3 AP Capstone Diplomas. That is a program with real depth for a school this size.',
+        text: '17 AP courses with AP Capstone, 176 exams taken in May 2026, 14 students earning a 5 on at least one, and 3 AP Capstone Diplomas. That is a program with real depth.',
       },
       {
         label: 'Recognition is growing',
@@ -648,7 +648,7 @@ export const hickoryGroveChristian: CollegeSupportProgram = {
     checklist: [
       'How many seniors does each of the two counselors carry, and is there a college-only counselor at peak season?',
       'Which of the 17 AP courses actually run in 2026–27 — the profile names 13, the catalog lists 17?',
-      'The acceptance lists mark no enrollments. Where did the Classes of 2024, 2025 and 2026 actually enroll, and how many went to each college?',
+      'The acceptance lists mark no enrollments. Where did the Classes of 2023, 2025 and 2026 actually enroll, and how many went to each college?',
       'How does the school document and support College Board and ACT testing accommodations for a student with an ESS accommodations plan?',
       'Only 45 students took the SAT and 79 the ACT — what share of the class tests, and how is test-optional handled?',
       'Does the College Admissions Boot Camp still run? If so, how does it fit the application calendar, and is it open to all rising juniors and seniors?',

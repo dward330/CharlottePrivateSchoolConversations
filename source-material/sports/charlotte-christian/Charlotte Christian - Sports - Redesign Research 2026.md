@@ -276,3 +276,16 @@ superseded. By the user's ruling of 2026-12-06 (plan consistency8, PD-X1), Provi
 now reads 27–5 (MaxPreps), and its bar reads 75–21 (.781). The 24–7 is from Providence Day's
 Win-Loss Records PDF, citing HighSchoolOT's 2025 bracket; the two sources disagree, and by the
 user's ruling MaxPreps wins. Nothing on this school's card changes.
+
+### Re-verification 2026-12-07 (plan consistency9, self-scan)
+
+The card's "What they didn't win" line (2025–26) was checked against
+https://www.highschoolot.com/story/the-2025-26-ncisaa-team-state-champions-in-every-sport/22322092/
+(fetched 2026-12-07; the page as served listed fall and winter champions only). NCISAA 4A
+champions it gives: boys cross country **Christ School**, girls cross country **Durham
+Academy**, boys swimming **Cary Academy**, girls swimming **Providence Day**, boys soccer
+**Christ School**. Boys track was not on the page as served; the card's own matrix note says
+Charlotte Christian tied Cary Academy for second behind Christ School in 2026. The card's line
+names neither girls cross country (Durham Academy) nor boys swimming (Cary Academy), though the
+school fields both sports, and it groups boys cross country and boys track as "both boys
+distance titles". Providence Day's record (same HighSchoolOT story) lists all of them.
