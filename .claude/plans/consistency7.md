@@ -560,6 +560,15 @@ page, the Country Day and Davidson Day brackets, the PD endowment capture) it wa
   lists 0-0; no school page publishes it). Providence Day's 2024–25 boys basketball is 24–7 on the
   card and 27-5 on MaxPreps. Carmel's 2020 boys soccer title (Nov 7, 2020, the 2020–21 season) sits
   in the matrix column headed "2019–20 finals".
+- **Multi-season bars through 2025–26 (user, 2026-12-06).** Every bar summing more than one season
+  now ends at the last full season. Two moved, from MaxPreps' per-season schedule pages read in
+  Chrome (Davidson Day's own pages show only the current schedule): Davidson Day boys soccer adds
+  2025–26's 8-13 (71–28–1, 2021–22 to 2025–26) and Providence Day girls soccer adds 2024–25's
+  22-2-1 (64–7–3, all three seasons; that matrix cell carries 22–2–1 too). MaxPreps also prints
+  Davidson Day volleyball's 2025–26 as 18-11, final included, so that figure is published after all:
+  the matrix cell carries it again, cited, and the open item above about the five-season bar is
+  closed. Charlotte Christian's "Football — Estep era" (2007–2022) is a coach's tenure and stays;
+  the James-era bar beside it runs through 2025–26. Sports re-captured from `375d483b` ✓.
 - **PD-W3.** The live page's 178 bold against our 182: 1 added (Stevenson), 5 removed, 177
   unchanged. All eight Ivies and every less selective college the card names stay bold.
 - **CAN-W6** went on the end of Cannon's matrix rather than mid-table, so no overlay path moves.
