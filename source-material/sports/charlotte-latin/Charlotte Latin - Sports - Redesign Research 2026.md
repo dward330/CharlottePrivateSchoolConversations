@@ -254,3 +254,26 @@ Re-opened before typing. Every value below matches the self-scan's read of the s
     finish, and HighSchoolOT's 2025–26 champions list names Durham Academy.
   - No bracket prints a season-ending record for a runner-up, so those cells carry none.
 
+### Re-verification 2026-12-06 (plan consistency7, self-scan)
+
+Field hockey 2025–26 season record. The Winning Record card shows RUNNER-UP 17–5 and a three-year
+bar of 42–19 (.689); section 2 above records 16–5 and 41–19 (.683). Read 2026-12-06 with curl
+(no redirect followed blindly; one 302 on clshawks.com stayed on the same host):
+
+- https://archives.ncisaa.org/index.php?sport=9&years=2025-2026 (HTTP 200), Division I bracket:
+  "#2 Charlotte Latin School (15-4)", then "(16-4)", then "(17-4)" in the final, which "#1 Charlotte
+  Country Day School" won (champion cell "(20-1)"). A bracket cell is the record going into that
+  round, so 17–5 is computed from it, not printed.
+- https://www.maxpreps.com/nc/charlotte/charlotte-latin-hawks/field-hockey/history/ (HTTP 200):
+  2025-26 "overallRecord":"16-5"; 2024-25 "11-8"; 2023-24 "14-6".
+- https://clshawks.com/sports/field-hockey/schedule/2025-26 (HTTP 200), the school's own page:
+  "Season Record Overall 19-5-1". Its result rows, scrimmages excluded, are 19 W, 5 L, 1 T, ending
+  with the Oct 25 loss at Charlotte Country Day, 0-1.
+- https://clshawks.com/sports/field-hockey/schedule/2024-25 (HTTP 200): "Overall 15-9".
+  https://clshawks.com/sports/field-hockey/schedule/2023-24 (HTTP 200): "Overall 14-6".
+- The other five win-percentage bars match MaxPreps history exactly (volleyball 13-11, 18-6,
+  29-2; boys basketball 14-14, 12-14, 19-10; baseball 12-13, 18-6-1, 14-12; football 2-8, 8-3,
+  7-4; girls basketball not re-read). Field hockey is the only bar off that basis.
+- Matrix against the Wells Fargo Cup point sources (round 6's LAT-V3 check, re-run): every point
+  source year inside '23–24 to '25–26 has its matching STATE or RUNNER-UP cell, and no matrix
+  STATE cell lacks a point source.

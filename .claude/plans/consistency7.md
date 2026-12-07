@@ -1,0 +1,470 @@
+---
+name: consistency7
+title: Fix the findings of the round-7 consistency rescan, with two new check:consistency rules
+status: in-progress
+phases: 2
+created: 2026-12-06
+branch: fix/consistency7
+prs: []
+closing_loop: consistency-self-scan
+---
+
+# Fix the round-7 consistency findings
+
+## Goal
+
+The rescan of `main` at `7c1350bb` after consistency6 (PR #523) found **no** regressed or partial
+row, and 34 new findings in 30 rows across 12 schools: 19 A, 3 B, 10 C, 2 D. This plan fixes all
+of them as the user ruled on 2026-12-06. It adds two `check:consistency` gates, R13 (title table
+vs Cup point sources) and R14 (camp day label vs its own four-day price), and stops R8 misreading
+the all-levels commit row. Done means a rescan of the merged `main` shows every ID resolved, in
+all ten languages, and R13 and R14 run at 0.
+
+## Context
+
+- **The worklist is the spec:** [`consistency7-data/findings.md`](consistency7-data/findings.md).
+  Every quote in it was found in the page dumps, and its **"User rulings, 2026-12-06"** section
+  is binding. Each sweep's full evidence, with URLs and what each source said on 2026-12-06, is
+  in the eight `consistency7-data/rescan7-*.md` files. Where they differ, findings.md wins, and
+  this plan wins over both.
+- **Round 6 caused none of these.** The new findings come from work merged since: the Faith &
+  Spiritual Life area (CC-W1, CC-W5, COV-W1, HG-W1, CAR-W1), the Providence Day revamp #551
+  (PD-W2, W3, W5, W6), a moved live source (CCHS-W1) and fall 2026 results (CCHS-W2). The rest is
+  older text no round had caught.
+- **Precedent for everything mechanical:** the `## Implementation notes` of
+  [`consistency6.md`](consistency6.md) (its Phase 2 method: units spliced by stamp, predecessors
+  from the branch's own work files, one translator agent per locale with a brief and a validator,
+  path replay, one squashed commit) and of [`consistency.md`](consistency.md) and
+  [`consistency2.md`](consistency2.md) for B attribution (attributed prose plus a dev-only
+  `kind: 'verify'` flag), chrome overrides and card-link aliases. The scratchpad tools are gone;
+  rebuild them from those descriptions. `.claude/plans/consistency3-data/path_replay.mjs` is
+  committed.
+- **`check:consistency`** is `scripts/check_consistency.mjs`. R1–R7 and R9–R12 gate the build; R8
+  is a report. `RULES` (~L649) lists the gated rules and `REPORT_ONLY` (~L647) is empty. R3 checks
+  only that a catalog's "N of the M … listed" N equals the rows (or distinct names when it says
+  "titles"); it never checks what M counts, which is why X2 slipped past it.
+- **R8's institutions noun** is `NOUNS` ~L518, `/^(?:institutions?|colleges?(?: and
+  universities)?|universities)\b/i`. In `r8For` (~L530) it is tested against each
+  `VALUE_METRICS` label, so the Compare label "College commits (all levels)" (key
+  `all-commits-2426`) joins an institutions group at all 11 high schools.
+- **The title table ("Winning Record" matrix)** is `record` in each
+  `src/data/sportsPrograms/<slug>.ts`: `seasonLabels: ["'23–24", "'24–25", "'25–26"]` and `rows`
+  of `{ program, cells: [{ result, record?, toVerify? } ×3], note }`, `result` one of `STATE`,
+  `RUNNER-UP`, `SEMIFINAL`, `NONE`. Country Day ~L126–184, Davidson Day ~L167–231, Cannon
+  ~L122–180. The Cup card's `cup.pointSources` in the same file lists titles and `runnerUpYears`.
+  A spring year maps to the season ending in it, a fall year to the season starting in it.
+  Latin's `record` and win-% `bars` are in `src/data/sportsPrograms/charlotte-latin.ts` (~L126–230).
+- **The Cup headline** is `cupHeadlineText()` in `src/components/SportsProgram.tsx` (~L149–181).
+  A school that never won uses `sports.cup.headlineNever` ("Best finish: {{place}} in
+  {{association}} {{classification}}, {{season}}.") with `headlineStats().bestFinish` from
+  `src/lib/wellsFargoCup.ts` (~L237, ~L265: "Best place, most recent on a tie"). Other consumers
+  of `bestFinish`, which must keep its meaning: `scripts/check_cup_ledger.mjs` (L168–181, L231,
+  L477, the Compare `cup-best` check) and `scripts/gen_cup_episode.mjs` L602. The Compare
+  `cup-best` Cannon qual already says "Also 4th in 2020–21" (`metricValues.ts` ~L3058).
+  `Intl.ListFormat(lang, { type: 'conjunction' })` is already used in
+  `src/components/CompareSummerRows.tsx`, `CompareClubsRows.tsx` and `CompareMatrixRows.tsx`.
+- **The Clubs honors table** is `HonorsBody` in `src/components/ClubsProgram.tsx` (~L222–250). Its
+  first column header is `t('tables.society')` (`en.json` `tables.society` = "Society"). The data
+  type is `Honors` in `src/data/clubsProgram.ts` ~L167. Trinity and Prep already override only the
+  card title (`cards`: `student-clubs.honors@trinity-episcopal` / `@charlotte-prep` =
+  "Competitions & Student Leadership"). `en.json` has no `tables.program` key today.
+- **The design project** is the Claude artifact <https://claude.ai/artifact/D5AVGBQ3UNbK1AgznrDZcd>
+  (slug `61c27c59-5840-4642-8db0-3a225d662262`); the procedure is
+  [`.claude/docs/design-sync.md`](../docs/design-sync.md). The Clubs file is
+  `project/Clubs Section Redesign.dc.html`, captured from Providence Day only (command in
+  design-sync.md, "Capture commands"); the Competitions & Student Leadership card is listed as
+  "covered by kind (Providence Day)". `School Page (K-8)` is captured with every card closed, so a
+  table header inside a card does not appear in it.
+- **Camp catalogs:** `src/data/summer/<slug>.ts`, `catalog.intro` and `catalog.camps[]` with
+  `dayLabel`, `desc` and `weeks`. `dayLabel` is extracted as prose, so a changed label is
+  translated in Phase 2.
+- **Catholic's clubs:** `src/data/clubsPrograms/charlotte-catholic.ts` (headline ~L41, the "23 of
+  the 76" sentence ~L47, header comment L3–14), plus the catalog and cluster layers in
+  `src/data/clubCatalog.ts` and `src/data/clubClusters.ts`, and the Compare cell
+  `us-organizations` (`metricValues.ts` ~L1805, value comment and qual). The data-dependents
+  registry (`scripts/data_dependents.json`) covers `src/data/clubsPrograms/**`; run
+  `npm run dependents` after editing it.
+
+## Decisions
+
+- **User rulings, 2026-12-06 (do not re-ask; full text in findings.md):**
+  - **TRI-W2:** approved. Trinity's and Prep's honors table first column reads "Program", not
+    "Society". UX-GATE and CHROME: design first, build, re-capture.
+  - **CAN-W5:** option (a). The never-won Cup headline names every season tied at the best place.
+  - **LAT-W1 and a standing rule:** when a third-party figure (MaxPreps, a bracket, press)
+    disagrees with the school's own website, the school's live-verified figure wins, for any
+    school. Latin field hockey uses clshawks.com: 2025-26 "19-5-1", 2024-25 "15-9", 2023-24
+    "14-6", so 48–20–1. **All six** Latin win-% bars are re-checked against the school's own
+    schedule pages, and the school's figure wins wherever it differs.
+  - **PD-W3 and PD-W7, the live page wins over the school's own PDF.**
+    - PD-W7: the Applicant's Edge prints the live Upper School page's "68% Teachers with advanced
+      degrees". The scope was checked: it sits in "Fast Facts Upper School", and no Lower or
+      Middle School Fast Facts box carries a degree figure. The profile's 81% goes in a dev-only
+      flag.
+    - PD-W3: the acceptance list's bold markers **and their key** follow the live College
+      Acceptances page as a whole, not Stevenson alone. The live key reads "Bold letters
+      indicate schools enrolling more than one member of the Classes of 2023-2026"; the
+      profile's key reads "one or more". Diff the full bold set before editing (step 3).
+  - **PD-W8:** drop the On3 "one five-star and seven four-stars" line.
+  - **CAN-W6:** the LAT-V3 ruling covers it. Add Cannon's Girls Track & Field row.
+  - **CCHS-W1:** rebuild Catholic's club catalog and every restatement from the live 2026–27
+    directory (61 clubs).
+  - **CAR-W1:** rebuild Carmel's Middle School electives from the 2026–27 MS guide, read in the
+    user's Chrome. Use the one-clause teaser fallback only if the guide cannot be read.
+  - **Rules:** build R13 and R14 as gates; make R8 skip `all-commits-2426`.
+- **CAN-W5 mechanism:** add `bestFinishSeasons: string[]` to `CupHeadline` (every season at the
+  best place, oldest first), leaving `bestFinish` and its "most recent on a tie" meaning alone. When
+  there is more than one season, render a **new** key `sports.cup.headlineNeverTied`, "Best finish:
+  {{place}} in {{association}} {{classification}}, in {{seasons}}.", where `seasons` is joined with
+  `Intl.ListFormat(lang, { type: 'conjunction' })`. The key is new, not a reworded
+  `headlineNever`, so each locale can phrase a list of seasons in its own grammar. Never
+  concatenate fragments. Cannon reads "Best finish: 4th in NCISAA 4A, in 2020–21 and 2023–24."
+  Keep the Compare `cup-best` qual as it is.
+- **TRI-W2 mechanism:** an optional field on the data, not a slug test in the component. Add
+  `firstColumn?: 'program'` to `Honors` (`src/data/clubsProgram.ts`), set it in
+  `src/data/clubsPrograms/trinity-episcopal.ts` and `charlotte-prep.ts`, and render
+  `t(data.firstColumn === 'program' ? 'tables.program' : 'tables.society')`. Add
+  `tables.program` ("Program") to all ten catalogs. Literal keys keep `check:chrome` able to see
+  both. The card's title and link do not change, so no `cardLinkAliases.ts` entry.
+- **R14 differs from the short-week price rule turned down in `consistency3`.** That rule needed a
+  per-school registry of which weeks are short. R14 reads one row at a time and holds the row to
+  its own words: when `desc` says "four-day" (or "4-day"), the `dayLabel` must name a Thursday
+  ending ("Mon–Thu", "Mon-Thu"). So it needs no registry. Say this in its header comment.
+- **R13's mapping:** a Cup `pointSources` entry's title year or `runnerUpYears` entry that falls
+  inside the matrix's `seasonLabels` (spring year → the season ending in it, fall year → the
+  season starting in it, by the sport's season) needs a matrix row for that program with a `STATE`
+  or `RUNNER-UP` cell in that column. Match programs by name after folding "Girls Track & Field" /
+  "Girls Track", "(B & G)" and similar. Add a fold when one appears; never add a school to skip.
+  Catholic's NCHSAA card lists only the published top, so R13 runs there like anywhere else and
+  must come out 0.
+- **Runner-up cells carry no record** unless the school's own site prints the final season
+  record. A bracket prints the record going into each round, so it is never typed as the season
+  record. Where the school's site prints the final record (Latin field hockey 19-5-1), use it, by
+  the standing rule.
+- **Re-open before typing.** Every outside value is re-opened at build. A value that has moved
+  is held and reported, never typed on judgment.
+- **Fetching.** Scripted fetches to providenceday.org and cannonschool.org return 403, and
+  charlottechristian.com's directory 403s. Read those in the user's Chrome through the Claude in
+  Chrome extension (read `textContent`; hidden tabs). **carmelchristian.org is a refused host for
+  scripted fetches** (rounds 5 and 6): never curl it, never use a mirror, archive or cache. Read it
+  only in the user's Chrome, as the user approved for CAR-W1.
+- **settled.md gains** the Trinity camps R8 row and Catholic's moved clubs row (step 8). The
+  eleven "institutions … vs all-commits" groups are **not** settled: the R8 fix removes them.
+
+## Approvals needed
+
+**None outstanding.** TRI-W2 (UX-GATE + CHROME) and CAN-W5 (CHROME) were approved by the user on
+2026-12-06. TRI-W2 still owes its design step **before** the build (step 2), and its re-capture
+after (step 11). If the Claude artifacts tools cannot list the design project's files, stop and
+ask the user to reconnect the connector. Do not design in a second artifact or a scratch canvas.
+CAN-W5 is a headline wording template, not a layout or component change, so it needs no design
+step.
+
+## Student names, fetching and browsers (hard rules)
+
+- **No non-athlete student name** in data, records, the plan, a worklist, a commit, the PR, an
+  agent brief or a reply (CLAUDE.md, Student-name standard). Athletes may be named only for
+  athletics. Faith & Spiritual Life names no student at all. Put the rule verbatim in every
+  agent's brief, and tell agents to print counts, never matched text, from any source that may
+  hold names (the Catholic club directory lists student leaders: record advisors and rooms only).
+- The ingest needs the local, gitignored `source-material/_name_redactions.json`. Never commit or
+  print it. One of its entries equals the school slug `charlotte-latin`, so a name screen will
+  report path hits there; check the context, not the match.
+- **Refused hosts, do not request by script:** blumenthalarts.org, charlottelatinsummer.com,
+  issuu.com, k12.ncseaa.edu, on3.com, carmelchristian.org. No other agent string, mirror, archive
+  or cache. Never `curl -L` blindly: read the Location header first. Never print or copy the API
+  key in Charlotte Latin's camp-feed URL.
+- **No visible browser windows.** `audit:daterender`, `audit:moneyrender` and `audit:mobile` run
+  headless. Run any ad-hoc Playwright check with `channel: 'chrome', headless: true`. Do not run
+  `audit:cardlink` or `audit:pageviews` without warning the user first. Log every audit to a file
+  and never pipe it through `tail`.
+- **Never `git add -A`, `git stash`, or switch another session's branch.**
+- **Never print a diff of a regenerated content chunk.**
+- **Sites rated E for everyone:** never record or print any school's statement on human
+  sexuality, in Faith or anywhere else.
+
+## Source material
+
+Already written and **uncommitted**: the folder `.claude/plans/consistency7-data/` and
+`### Re-verification 2026-12-06 (plan consistency7, self-scan)` appends under `## Method` in 11
+records (listed in findings.md; three gained a new `## Method` at the end). The parent's
+Providence Day appends (the live Upper School page and the College Acceptances bold markers,
+plus the Fast Facts scope check) are in
+`source-material/college-support/providence-day/Providence Day - College Support - College Decisions 2026 and Guidance Page.md`.
+Commit all of it in step 1. The ingest runs in step 9.
+
+**Still to write (step 3):** the HG-W1 re-verification, whose sweep's write was denied. Target:
+`source-material/admissions/hickory-grove-christian/Hickory Grove Christian - Admissions - Grade-by-Grade Application Plans.md`
+(it has no `## Method`; add one at the end). Evidence: the live checklist
+https://files.smartsites.parentsquare.com/14485/newfamilyadmissionschecklistesnodate.pdf
+("Revised 11/17/25"), which lists "Student Questionnaire (4th & 5th)" under 1st–5th Grade. Linked
+from hgchristian.org/admissions/admissions-process. The record's two older resource-manager
+checklist URLs now return 404.
+
+## Out of scope
+
+| item | why |
+|---|---|
+| The Cannon College Pipeline card's "documented" in its headline and funnel label | Wording outside the `allcommits` plan's scope; not a value conflict |
+| Country Day's "didn't win" list naming boys lacrosse twice | Wording only |
+| `seniors-committed` freshness after the early signing period | An `/athlete-commits` re-run, not a conflict |
+| Win-% bars at schools other than Latin | The standing rule applies where a disagreement is found; none was reported elsewhere |
+| The PD seniors and students R8 groups | Tied to PD-W5; settle at the next rescan if still not a conflict |
+| Deploy | The user's call, in the moment |
+
+## Steps
+
+### Phase 1 — English
+
+**0. Branch.** `git fetch`, then `git switch -c fix/consistency7 origin/main`. The uncommitted
+research comes along. Never stash; if the switch refuses, stop and report. Check
+`git status --short .claude/plans/INDEX.md` first. If another session has uncommitted rows there,
+commit only this plan's row: build that index from HEAD's copy plus the row
+(`git show HEAD:.claude/plans/INDEX.md`, add the row, `git hash-object -w --stdin`,
+`git update-index --cacheinfo 100644,<sha>,.claude/plans/INDEX.md`).
+
+**1. Commit the research** by explicit path: the 11 appended records (see findings.md and
+*Source material*), `consistency7-data/` and this plan.
+
+**2. TRI-W2 design, before any build.** With the Claude artifacts tools on slug
+`61c27c59-5840-4642-8db0-3a225d662262`: `list_files` (if it fails, stop and ask the user to
+reconnect the Claude artifacts connector). Read `project/Clubs Section Redesign.dc.html`. Add the
+Trinity/Prep variant of the honors card beside Providence Day's, with the first column headed
+"Program" and the rows those schools hold (Mock Trial, Honor Council, the Science Fair, Model UN),
+and a one-line caption saying it is the K–8 Competitions & Student Leadership variant. Publish it
+with `publish_files` (`mode: "patch"`) and verify byte for byte (`read_file` + `design:verify`),
+per design-sync.md. This is the design the build follows. Step 11 replaces it with a capture.
+
+**3. Re-open the sources and write the missing record.** Record today's values under `## Method`
+as `### Re-verification <date> (plan consistency7, implement)`:
+- **Latin (LAT-W1):** the six win-% sports' clshawks.com schedule pages for '23–24 to '25–26, read
+  in Chrome if curl is challenged. Write each season's overall record verbatim.
+- **Providence Day (PD-W3), in Chrome:**
+  - The College Acceptances page's full bold set. List every `<strong>` college name.
+  - Diff that set against the `enrolling` markers on our 2023–2026 list in
+    `src/data/collegeSupportPrograms/providence-day.ts`.
+  - Write the counts (added, removed, unchanged) in the record and the Implementation notes. Only
+    count, never paste the full list into the PR.
+- **Providence Day (W1, W2, W4, W6), in Chrome:** the Upper School page, the Wayback endowment
+  capture cited by the Global Exposure card, and the Course Offerings page.
+- **Cannon (CAN-W4, CAN-W3, CAN-W6), in Chrome:** the Jim Baker Q&A and the Drakeford page. Also
+  the 2026 NCISAA girls track results (the tfmeetpro page reset curl).
+- **Catholic (CCHS-W1, CCHS-W2):**
+  - The live clubs directory, https://www.charlottecatholic.org/departments/campus-ministry/clubs,
+    in Chrome. Record counts per category, club names and advisor/room lines, never a student.
+  - The NCHSAA 2026 championship pages for girls golf and men's soccer.
+  - Find the fall 2026 tennis and football results, then recount the 2026 titles (step 4,
+    CCHS-W2).
+  - The faculty page for CCHS-W3.
+- **Charlotte Christian:** the employee directory (CC-W1) and the Upper School page (CC-W3), in
+  Chrome.
+- **Carmel (CAR-W1):** the 2026–27 Middle School Electives guide, in the user's Chrome only. If it
+  cannot be read, use the fallback and say so.
+- **Davidson Day and Country Day (X1):** the NCISAA brackets and the 2024 D3 swim results cited in
+  their rows.
+- **Hickory Grove (HG-W1):** write the missing append described under *Source material*.
+
+**4. The rows.** Wording is each findings.md row's, within these limits:
+
+| id | files | edit |
+|---|---|---|
+| PD-W1 | `src/data/collegeSupportPrograms/providence-day.ts` Verdict ~L1084 | "…more than $21M in merit scholarship offers to the Class of 2026, with 82% of its seniors offered merit scholarships or academic honors." Check the tile and chip use the same basis words. |
+| PD-W2 | same file, scholarship chips and Verdict | Label the Morehead-Cain, QuestBridge → Stanford, 2 ROTC and West Point chips "Class of 2025", and the Verdict's mention too. |
+| PD-W3 | same file, the acceptance list's `enrolling` markers and the bold key (and the enrolled block's note) | Follow the live page as a whole (Decisions): every bold marker as the live page shows it, and the key in the live page's words, attributed ("as the school's College Acceptances page marks them"). Keep the profile's key and the diff count in the dev-only verify flag. Recount anything that restates the number of bold colleges. |
+| PD-W4 | `src/data/internationalTravel/providence-day.ts` ~L815; Global Exposure Source URLs record ~L119 | Reword the ask so it names Murdock and Latchwood under Financial Assistance Beyond Tuition and Bhandari Mehta under Diversity Funds, as the capture shows. Fix the record's L119. Financial Aid stays at 2. |
+| PD-W5 | `collegeSupportPrograms/providence-day.ts` Verdict ~L2580 line | Drop the "for 754 Upper Schoolers" pairing; keep the school's "about 35 students per class each". |
+| PD-W6 | Global Exposure (`internationalTravel/providence-day.ts`), College Support, Compare `travel-credential` qual in `metricValues.ts` | At first mention on each card: "the Advanced Global Leadership Capstone (listed in the course catalog as Global Leadership (Advanced))", as PD-T16 was handled. |
+| PD-W7 | `collegeSupportPrograms/providence-day.ts` Applicant's Edge ~L955 | "68% of Upper School teachers hold advanced degrees" (the Upper School page's figure; scope checked). Dev-only verify flag: the 2026–27 profile says 81% of the Upper School faculty. |
+| PD-W8 | `src/data/sportsPrograms/providence-day.ts` (the line at page L1651) | Delete the "one five-star and seven four-stars in the 2025 football class" clause; leave the sentence grammatical. |
+| LAT-W1 | `src/data/sportsPrograms/charlotte-latin.ts` :192 (matrix cell), :224 and the other five `bars`; Sports Redesign Research record | Field hockey '25–26 runner-up cell: the school's 19–5–1. Bar: 48–20–1 and its `pct`, by the formula the other bars use (read it from the code and the existing bars; state it in the notes). Re-check the other five bars against the school's pages (step 3); where the school differs, use its figures. Dev comment per bar naming the school page and the MaxPreps value replaced. Update the record's L48 and L59. |
+| CAN-W2 | `src/data/sportsPrograms/cannon.ts` ~L255 | "…strongest recruiting signal is in girls basketball … Brooke Busby (’27), a current senior, has committed to Princeton." (athletes, named for athletics) |
+| CAN-W3 | same file ~L467 | Kicker → "The continuity anchor · Girls Basketball, since 2015–16". |
+| CAN-W4 | same file ~L451 | "A former college head coach with 500+ career wins running boys basketball, …" |
+| CC-W1 | `src/data/artsPrograms/charlotte-christian.ts` :149, :262, :349, :379 and the Verdict ask | Say the arts **branch pages** name no faculty, and the school's employee directory lists a Director of Fine Arts, band and orchestra directors and theatre teachers (titles only, from step 3). Reword the ask the same way. L1268's "on either branch page" stays. |
+| CC-W3 | `src/data/collegeSupportPrograms/charlotte-christian.ts` :641 | "…Winterim gives every student a week of on-campus, local or travel experiences each year…" |
+| CC-W4 | `src/data/internationalTravel/charlotte-christian.ts` :784 | "The school awards the Seal of Biliteracy (7% of the Class of 2026). Is a global certificate offered?" Compare `travel-credential` stays null. |
+| CC-W5 | `src/data/courseOfferings.ts` :4347 | "…Kingdom Council (grade 8)…", following the guide's course entry ("KINGDOM COUNCIL 8 Yearlong"). |
+| CCHS-W1 | `src/data/clubsPrograms/charlotte-catholic.ts` (headline, catalog, Affinity, Honor Societies note, Academic & Competitive card, header comment), `src/data/clubCatalog.ts`, `src/data/clubClusters.ts`, the Catholic Applicant's Edge line ("Use the 76-club directory"), `metricValues.ts` `us-organizations` value, comment and qual | Rebuild from step 3's directory: 61 clubs, Education 16 · Service 12 · Community 7 · Culture 5 · Sports 13 · General 8 (or today's counts if they have moved). Education is now the largest block and Sports the second; Culture 5 is still the smallest. Fix every restatement, and the advisors and rooms the directory changed (Voices for Life: Mrs. Cona, Rooms 200 & 202; FCA: Gym). Mock Trial and Moot Court now go on the Academic & Competitive card. The Faith card stays. Run `npm run dependents`. |
+| CCHS-W2 | `src/data/sportsPrograms/charlotte-catholic.ts` :151, :207–214; and L1373, L2291, L2299, L2313 restatements | Girls golf and boys soccer 2026 cells → `STATE`, notes naming fall 2025 and fall 2026. Recount the 2026 titles with step 3's tennis and football results, and write "N of them in 2026 alone" with that count. If tennis or football cannot be confirmed, date the clause instead ("four in winter and spring 2026, before fall titles in girls golf and boys soccer"). Keep 79 as the school's own figure. |
+| CCHS-W3 | `src/data/artsPrograms/charlotte-catholic.ts` :134, :249 | Attribute: "…has led theatre at CCHS for twelve years, as his faculty page puts it". Compute no new number. |
+| COV-W1 | `src/data/faithLife/covenant-day.ts` :395 (the ask), :312 (verify note) | Drop the ask (the list prints no count). Rewrite the verify note: the FAQ and process pages agree (parent interview every band; student interviewed grades 6–11). |
+| CAR-W1 | `src/data/courseOfferings.ts` ~L6692–6790 (Carmel MS) | Rebuild the MS electives from the 2026–27 guide: add Ignite the Sound and the Young Men / Young Ladies Bible Study rows, recount the 46, re-date the teaser to 2026–27. Fallback only if the guide cannot be read: one teaser clause saying Christian Leadership's grades follow the 2026–27 guide. |
+| HG-W1 | `src/data/admissionsPrograms/hickory-grove-christian.ts` :918 | `es: 'Report cards, at least two years · Student Questionnaire (grades 4–5) · any IEP or 504'`. |
+| TRI-W1 | `src/data/afterSchoolPrograms/trinity-episcopal.ts` ~L177, ~L187, ~L195 | `gradeLabel: '—'` on the three enrichment rows, matching day and fee. Check the `grades` filter field still lets the rows show under "All". |
+| TRI-W2 | `src/data/clubsProgram.ts` (`Honors.firstColumn?: 'program'`), `src/data/clubsPrograms/{trinity-episcopal,charlotte-prep}.ts`, `src/components/ClubsProgram.tsx` ~L234, `src/locales/en.json` `tables.program` | As in Decisions. English key only in Phase 1. |
+| CAN-W5 | `src/lib/wellsFargoCup.ts` (`CupHeadline.bestFinishSeasons`), `src/components/SportsProgram.tsx` `cupHeadlineText`, `src/locales/en.json` `sports.cup.headlineNeverTied` | As in Decisions. Add an `eq` to `scripts/check_cup_ledger.mjs` asserting Cannon's `bestFinishSeasons` is `['2020–21', '2023–24']`, and one for a school without a tie. |
+
+**5. The cross-school rows.**
+
+| id | files | edit |
+|---|---|---|
+| X1 · CCD-W1 | `src/data/sportsPrograms/charlotte-country-day.ts` `record.rows` | Append after Boys Lacrosse: `{ program: 'Girls Lacrosse', cells: [RUNNER-UP, RUNNER-UP, NONE], note: 'Lost the 2024 final to Charlotte Latin and the 2025 final to Providence Day' }`, no records. Appending moves no overlay path. |
+| X1 · DD-W1 | `src/data/sportsPrograms/davidson-day.ts` `record.rows`, `didNotWin` (:233) | Add Girls Lacrosse ('25–26 `RUNNER-UP`, note "Lost the 2026 final 9–10 to Asheville School") and Boys Swimming ('23–24 `RUNNER-UP`, note giving Davidson Day 212 behind Trinity School of Durham and Chapel Hill's 341.5). Every other cell is whatever the bracket or meet shows. Add girls lacrosse to `didNotWin`. |
+| X1 · CAN-W6 | `src/data/sportsPrograms/cannon.ts` `record.rows` | Add Girls Track & Field: — / — / `RUNNER-UP` (2026), no record, note naming Durham Academy (123 to 112), from step 3's results. |
+| X2 · CAN-W1 | `src/data/summer/cannon.ts` `catalog.intro` L27 | "76 of the roughly 180 camp titles are listed below…" R3 then reads "titles" and checks against distinct names; confirm it passes. |
+| X2 · CCD-W2 | `src/data/summer/charlotte-country-day.ts` `catalog.intro` | Make the M a title count to match the rows, keeping the session-level sentence: "72 of the roughly 75 distinct camp titles are listed below…". |
+| X3 · CC-W2 | `src/data/summer/charlotte-christian.ts` :116, :343, :382, :422, :461, :487, :735, :1062 | `dayLabel: 'Mon-Fri · Mon-Thu in Week 3'` (the file's own hyphen style). |
+| X3 · CAN-W7 | `src/data/summer/cannon.ts`: Adventure Camp, Cannon Baseball, Golf, Busy Bees Active Adventures, Music Tech for Beginners | `dayLabel: 'Mon–Fri · Mon–Thu in Week 2'` (the file's en dash). Only rows whose own `desc` names the four-day week. |
+| X4 · GD-W1 | `src/data/sportsPrograms/gaston-day.ts` :286 | "…not counted in the funnel, the sport bars, or the Power 4, Division I and all-levels Compare rows until the athlete signs. It is counted in Current seniors committed." |
+| X4 · CAN-W8 | `src/data/sportsPrograms/cannon.ts` ~L308 | The same sentence in the plural ("these athletes sign. They are counted…"). |
+
+**6. The rules.**
+
+- **R13** in `scripts/check_consistency.mjs`, as Decisions describes. Add it to the header's RULES
+  block, to `RULES`, and to the closing messages ("R1–R7 and R9–R14").
+- **R14**, as Decisions describes, with the comment on why it is not the short-week price rule.
+- **R8:** skip `all-commits-2426` in the `VALUE_METRICS` loop (a small `R8_SKIP_KEYS` set with a
+  one-line comment), so the label's "College" no longer reads as a college count.
+- Run `node scripts/check_consistency.mjs` on the fixed tree: R13 and R14 at 0.
+- **Negative tests on a copy, each failing for its own message, then diffed back:**
+  - R13: remove Country Day's new Girls Lacrosse row.
+  - R14: revert one Charlotte Christian `dayLabel` to "Mon-Fri".
+  - R8: run `--report` and confirm no institutions group lists an `all-commits-2426` member.
+- Update `scripts/gen_data_schema.mjs` if it describes the rule list, then `npm run schema`.
+
+**7. Restatement sweep, before any check.** Grep every changed value and its old form across that
+school's fresh page dump, `metricValues.ts` (value, comment, note, qual), `financialAidReports.ts`,
+the club and course modules, `artsMatrix.ts`, the faith modules and the school's records. That
+covers: $21M / 82% / "honored", Morehead-Cain, Stevenson and the bold key, Bhandari Mehta, 754,
+Global Leadership, 81% / 68%, five-star, 17–5 / 42–19 / .689, "underclassmen", "11 seasons",
+"500-win", Best finish, "no music faculty" / "unpublished", "off campus", Seal of Biliteracy,
+Kingdom Council, 76 / 23 / "largest block" / "76-club", "four of them in 2026", "twelve years",
+"parents only, or the student too", "2024-25 Middle School Curriculum Guide" / 46, Student
+Questionnaire, "K–8" on Trinity's enrichments, "Society", "of the 251", "of the 132", Mon-Fri /
+Mon–Fri, and "on the Compare page until". Run `npm run dependents`. List each ID, with where each
+new form was found and any old form left, in the Implementation notes.
+
+**8. `.claude/skills/consistency-self-scan/settled.md`:** add to the R8 table Trinity Episcopal ·
+camps · 21 / 38 / 8 / 13 / 3 / 83 · "83 is the Compare `summer-camps` cell, the sum of the five
+rows". Replace Catholic's "clubs 76 / 15 / 23" row with the new category numbers, once a fresh
+`--report` shows them, as "category subtotals of 61". Add no S-entry: no finding this round was
+ruled "not a conflict".
+
+**9. Ingest** the edited records through `ingest-source-material` (`/usr/bin/python3`). Restore
+HEAD order in `schools.json` and put back date-only note changes, as consistency5 and 6 did. Then
+`npm run schema`.
+
+**10. Checks.** `npx tsc -b`, then `npm run build`, which stops at `check:live` until Phase 2, as
+expected. Run each later gate on its own. Also run `check:consistency` (R13 and R14 at 0),
+`check:cup`, `check:chrome` (`tables.program` and `sports.cup.headlineNeverTied` present in `en`,
+awaiting nine), `check:cardlink`, `check:faithrows`, `check:schema`, `check:spelling`,
+`check:flags` and `coverage:floor` (unchanged). Run the plain-language hook on every edited data
+file.
+
+**11. Browser (headless) and re-capture.**
+- Check at 1280 and 360px, every card open:
+  - Trinity's and Prep's Competitions & Student Leadership table ("Program");
+  - Cannon's Cup headline;
+  - the new title-table rows at Country Day, Davidson Day and Cannon;
+  - Latin's Winning Record;
+  - Catholic's Clubs cards and the Compare `us-organizations` cell;
+  - Charlotte Christian's and Cannon's camp rows;
+  - Providence Day's College Support cards and acceptance list.
+- Run `npm run audit:mobile -- --all`, logged to a file.
+- **Re-capture TRI-W2:** re-run `Clubs Section Redesign`'s capture command (design-sync.md) with
+  `--extra charlotte-prep:student-clubs/competitions-and-student-leadership`, then
+  `publish_files` → `read_file` → `design:verify` (✓ for every file).
+- Update that file's capture command and its "Captured from" row in design-sync.md.
+
+**→ STOP. `/implement` runs its adversarial review here (step 5b), then ends its turn for the
+user's English review.**
+
+### Phase 2 — Every other locale
+
+1. **Merge `origin/main` and splice.** Splice by stamp into the nine prose work files
+   (`es bn ht te fr fa it hi ar`, per `PROSE_TRANSLATED` in `src/lib/i18n.ts`). Take predecessors
+   from this branch's work files only.
+   - Paths move at: X1 (rows appended or inserted at three schools), CCHS-W1 (the club catalog
+     and clusters rebuilt), CAR-W1 (MS electives added), COV-W1 (an ask removed), PD-W8 (a clause
+     removed) and LAT-W1.
+   - Run `.claude/plans/consistency3-data/path_replay.mjs` against a `git archive main` copy until
+     every locale reads `TOTAL 0`, or reads only a never-extracted sport-name field, as round 6
+     recorded.
+2. **Translate the changed units**, per `.claude/docs/prose-translation-architecture.md` and each
+   locale's rollout doc.
+   - Use one agent per locale, each with the brief and validator rebuilt from consistency6's
+     notes and the hard rules above.
+   - Keep Latin's 48–20–1 and every record char for char. Use `←` between steps in RTL prose, and
+     write money ranges in words in fa and ar.
+   - Re-run the content extractor if `src/content` moved (the records edited in steps 3 and 9 do).
+3. **Chrome keys:** add `tables.program` and `sports.cup.headlineNeverTied` to the nine other
+   catalogs in `src/locales/` (`TRANSLATED` in `src/lib/i18n.ts`: es, bn, ht, te, fr, fa, it, hi,
+   ar).
+   - The tied headline must read naturally with a list of two seasons. `Intl.ListFormat` supplies
+     the conjunction, so the template holds no "and".
+   - Then `check:chrome` must show 0 awaiting.
+4. **Ship and close.**
+   - Open the PR with `--body-file`, as one squashed commit of the final tree on `origin/main`.
+   - Squash-merge and move the checkout to `main`.
+   - Close the plan and its INDEX row.
+5. **Rescan:** `/implement` runs `consistency-self-scan` on merged `main` (its step 10). **Do not
+   deploy.**
+
+## Files touched
+
+| File | Change |
+|---|---|
+| `src/data/collegeSupportPrograms/{providence-day,charlotte-christian}.ts` | PD-W1–W3, W5–W7; CC-W3 |
+| `src/data/sportsPrograms/{providence-day,charlotte-latin,cannon,charlotte-catholic,charlotte-country-day,davidson-day,gaston-day}.ts` | PD-W8, LAT-W1, CAN-W2–W4, W6, W8, CCHS-W2, X1, X4 |
+| `src/data/internationalTravel/{providence-day,charlotte-christian}.ts` | PD-W4, PD-W6, CC-W4 |
+| `src/data/artsPrograms/{charlotte-christian,charlotte-catholic}.ts` | CC-W1, CCHS-W3 |
+| `src/data/clubsPrograms/{charlotte-catholic,trinity-episcopal,charlotte-prep}.ts`, `src/data/clubCatalog.ts`, `src/data/clubClusters.ts`, `src/data/clubsProgram.ts` | CCHS-W1, TRI-W2 |
+| `src/data/courseOfferings.ts` | CC-W5, CAR-W1 |
+| `src/data/summer/{cannon,charlotte-country-day,charlotte-christian}.ts` | X2, X3 |
+| `src/data/faithLife/covenant-day.ts`, `src/data/admissionsPrograms/hickory-grove-christian.ts`, `src/data/afterSchoolPrograms/trinity-episcopal.ts` | COV-W1, HG-W1, TRI-W1 |
+| `src/data/metricValues.ts` | CCHS-W1 (`us-organizations`), PD-W6 qual |
+| `src/lib/wellsFargoCup.ts`, `src/components/SportsProgram.tsx`, `src/components/ClubsProgram.tsx` | CAN-W5, TRI-W2 |
+| `src/locales/*.json` (all ten) | `tables.program`, `sports.cup.headlineNeverTied` |
+| `scripts/check_consistency.mjs`, `scripts/check_cup_ledger.mjs`, maybe `scripts/gen_data_schema.mjs` | R13, R14, R8 skip; `bestFinishSeasons` asserts |
+| `.claude/skills/consistency-self-scan/settled.md` | two R8 rows |
+| `.claude/docs/design-sync.md`; the design project's `Clubs Section Redesign.dc.html` | TRI-W2 design and re-capture |
+| `source-material/**` (11 appended records, the HG append, step-3 appends), generated notes, `src/content`, `schools.json`, schema | research and ingest |
+| `src/data/overlays/**` | Phase 2 |
+
+## Verification
+
+### Phase 1 — English
+
+- [ ] `npx tsc -b` clean. `npm run build` passes up to the expected `check:live` stop, and each
+      later gate exits 0 on its own.
+- [ ] `check:consistency` 0 with R13 and R14 gated; each negative test fails for its own message
+      and diffs back. `--report` shows no `all-commits-2426` member in any institutions group.
+- [ ] `check:cup` (with the new `bestFinishSeasons` asserts), `check:chrome`, `check:cardlink`,
+      `check:faithrows`, `check:schema`, `check:spelling`, `check:flags` all 0.
+      `coverage:floor` unchanged.
+- [ ] Fresh page dumps: each ID's new value shows and its old form is gone, Compare included
+      (step 7's table complete).
+- [ ] Plain-language hook clean on every edited file. Name screen on the diff, the records and
+      `dist`: 0 real hits.
+- [ ] Step 11's headless checks; `audit:mobile -- --all` 0 broken cards, 0 overflow.
+- [ ] The design project's Clubs file verified ✓, and shows "Program" on the K–8 variant.
+
+### Phase 2 — Locales
+
+- [ ] `check:live`, `check:runtime`, `check:chrome` (0 awaiting), `check:dates`,
+      `check:translations`, `check:sepdrift -- --lang <code>` for all nine, `check:digits`,
+      `check_figures.py` per locale, `check:fr`, `check:hi`, `check:fa`, `check:bidi`,
+      `i18n:leaks` per locale, and the path replay.
+- [ ] `audit:daterender -- --all` and `audit:moneyrender -- --all --lang es --lang fr --lang it`
+      (scripts and components changed, so full scope).
+- [ ] A headless render probe: every changed unit on its page in all nine locales, plus Cannon's
+      tied Cup headline and Trinity's and Prep's "Program" header in each locale (spot-check es
+      and hi by eye).
+
+## Risks
+
+| Risk | Mitigation |
+|---|---|
+| Catholic's directory moves again, or the counts differ from the scan's 61 | Step 3 re-reads it; type today's counts and say so |
+| PD's live bold set differs from ours at many colleges, not just Stevenson | Step 3 diffs it first and reports the count; the ruling covers the whole set |
+| A Latin bar has no season record on the school's pages | Keep that bar's current basis, with a dev comment, and report it |
+| Carmel's guide cannot be read in Chrome | The CAR-W1 fallback clause |
+| R13 fires at a school no sweep reported (a ledger final the matrix lacks) | Hold it as a new finding: add the row from the official result, or report and ask |
+| The tied headline reads badly in a locale | Phase 2 spot-check; the key is separate, so it can be reworded per locale |
+
+## Open questions
+
+- **CCHS-W2: tennis or football fall 2026 results cannot be confirmed.** **Default:** date the
+  clause as the CCHS-W2 row says. Never type a count that has not been confirmed.
+- **R13 on Catholic's NCHSAA card** (the published top only). **Default:** run it there; if it
+  flags a row, treat it as a finding and report it rather than exempting the school.

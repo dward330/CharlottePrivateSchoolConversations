@@ -203,3 +203,20 @@ Country Day's run of four straight (2022 to 2025) has ended.
 All four 2026 brackets above were re-opened at build and hold. Cross country and girls golf still
 post no 2026-27 results, so the app makes no claim. Field hockey's 2026 title is not typed as a
 "17th": neither the school nor the NCISAA prints that number.
+
+### Re-verification 2026-12-06 (plan consistency7, self-scan)
+
+The Winning Record matrix has no girls lacrosse row, while the Wells Fargo Cup card on the same
+page lists girls lacrosse as runner-up in 2024 and 2025 (inside the matrix's '23–24 and '24–25
+columns). Both finals re-opened in the NCISAA archive:
+
+- https://archives.ncisaa.org/index.php?sport=19&years=2023-2024 (Division I Girls Lacrosse):
+  semifinal winners "#1 Charlotte Latin School (14-3)" and "#3 Charlotte Country Day School
+  (14-7)"; final winner "#1 Charlotte Latin School (15-3)". Country Day runner-up, 2024.
+- https://archives.ncisaa.org/index.php?sport=19&years=2024-2025 (Division I Girls Lacrosse):
+  semifinal winners "#1 Providence Day School (19-1)" and "#2 Charlotte Country Day School
+  (17-6)"; final ("Championship: Saturday, 5/17 @ Providence Day") winner "#1 Providence Day
+  School (20-1)". Country Day runner-up, 2025.
+
+The brackets print only the record going into each round, so no season record is typed for a
+runner-up cell.

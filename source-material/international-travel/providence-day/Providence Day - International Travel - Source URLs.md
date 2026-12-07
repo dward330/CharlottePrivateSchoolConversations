@@ -315,3 +315,10 @@ Providence Day rebuilt its website in late 2026. Every URL below was probed in a
 - `https://www.providenceday.org/the-pd-difference/leadership/strategic-framework` → <https://www.providenceday.org/about/leadership/strategic-framework>
 - `https://www.providenceday.org/upper-school` → <https://www.providenceday.org/academics/upper-school>
 - `https://www.providenceday.org/upper-school/global-education` → <https://www.providenceday.org/the-pd-difference/global-education/upper-school-global-education>
+
+### Re-verification 2026-12-06 (plan consistency7, self-scan)
+
+- https://web.archive.org/web/20260516134136/https://www.providenceday.org/philanthropy/endowment (the capture the Global Exposure card cites as `ENDOW`), fetched 2026-12-06, HTTP 200. The live providenceday.org answered 403 (bot challenge) to a scripted fetch the same day, so the capture was read.
+- Under the heading "Financial Assistance Beyond Tuition" the capture lists exactly two funds: "The Gilmer L. Murdock, Jr. Endowment Fund" ("Awards will cover “extra” expenses including tutoring, SAT review classes, calculators, class trips, sports equipment, team camps, and special tournaments for any student demonstrating financial need.") and "The Latchwood Endowment" ("created by Rob and Caitlin Fessler in 2020-21 and provides financial assistance to students who have a demonstrated financial need beyond tuition").
+- "The Bhandari Mehta Endowment" sits under "Diversity Funds", not under that heading: "Established in 2020, The Bhandari Mehta Endowment supports student financial assistance and entrepreneurship. A portion of the endowment will provide financial assistance to students who have a demonstrated need beyond tuition."
+- So the row above ("Aid question: Murdock / Latchwood / Bhandari Mehta 'beyond tuition'"), which says all three sit under the heading, is not what this capture shows. The Verdict ask that quotes the heading names three funds; the Financial Aid card counts two (Murdock, Latchwood). Logged as a consistency7 finding; no app change made here.

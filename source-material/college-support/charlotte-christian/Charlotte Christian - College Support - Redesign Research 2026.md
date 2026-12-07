@@ -1079,3 +1079,13 @@ https://www.charlottechristian.com/academics/college-counseling. Each address is
 | Jodi Foxx | jodi.foxx@charchrist.com |
 | Lauren Miller | lauren.miller@charchrist.com |
 | Kirsten Mayers | kirsten.mayers@charchrist.com |
+
+## Method
+
+### Re-verification 2026-12-06 (plan consistency7, self-scan)
+
+- https://www.charlottechristian.com/academics/upper-school (read in Chrome on 2026-12-06), Winterim
+  section, verbatim: "Winterim takes place during the end of February and includes multiple
+  on-campus, in-town, domestic, and international opportunities and classes for students".
+- Finding CC-W3: the Applicant's Edge line "Winterim puts every student somewhere off campus each
+  year" disagrees with this page and with the Student Clubs card's "on-campus options".

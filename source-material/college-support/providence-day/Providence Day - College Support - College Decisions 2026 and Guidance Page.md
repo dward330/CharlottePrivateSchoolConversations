@@ -131,3 +131,25 @@ National Merit Semifinalists and Commended in 2026 · 276 AP Scholars in 2026.
   Emory, as printed). The image's two lists disagree on TCU: the "most represented" strip says 4,
   while the full list says Texas Christian University (3). The app prints the full list, whose
   counts sum to the 176 graduates, and carries the conflict in a verify flag.
+
+### Re-verification 2026-12-06 (plan consistency7, self-scan)
+
+Read in Claude in Chrome (scripted fetches to providenceday.org return 403), for PD-W3 and PD-W7.
+The user ruled 2026-12-06 that the live page wins over the 2026–27 profile for both.
+
+- https://www.providenceday.org/academics/upper-school, stat tiles, verbatim:
+  "82% of seniors offered merit scholarships or academic honors" · "68% Teachers with advanced
+  degrees" · "753 Total Students" · "29 AP Courses Offered". The profile's figure is "81% of the
+  Upper School Faculty have advanced degrees" (School Profile 2026–2027 record).
+- https://www.providenceday.org/the-pd-difference/college-guidance/college-acceptances, key,
+  verbatim: "Bold letters indicate schools enrolling more than one member of the Classes of
+  2023-2026". "Stevenson University" is rendered bold (`<strong>`, font-weight 700), as are
+  Clemson University, Elon University, Stevens Institute of Technology and Wake Forest
+  University. The profile does not bold Stevenson, and its key reads "one or more".
+- Scope check, same day (user asked whether the 68% is school-wide). Each division page has
+  its own "Fast Facts" block, read in Chrome by same-origin fetch: Upper School "Fast Facts
+  Upper School … 68% Teachers with advanced degrees 753 Total Students …"; Lower School "Fast
+  Facts Lower School 109 Lower School Faculty 800 Students TK-5 …"; Middle School "Fast Facts
+  Middle School … 65 Middle School Faculty Members 508 Total Students …". No advanced-degree
+  figure appears on the Lower or Middle School pages, the homepage, /about, /academics or
+  /the-pd-difference. So the 68% is the Upper School's, the same scope as the profile's 81%.

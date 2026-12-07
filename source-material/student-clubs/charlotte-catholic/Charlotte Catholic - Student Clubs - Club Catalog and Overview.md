@@ -218,3 +218,27 @@ which is recent, dated and independently verifiable.
 | **Play it Forward** | Mr. Dorsett | 306 | A club that meets once a month to collaborate on board and strategy games. |
 | **Pokemon Club** | Mr. Tucker | 517 | The Pokemon Club allows students to come together in a fun, accepting environment to enjoy Pokemon and make friends. |
 | **Sew Fun** | Ms. Mirizio | 620 | Sew fun is a club that teaches people how to sew and use a sewing machine. During this club we will make things like mini pillows, pencil cases, and more. We will be donating all of our completed projects to Saint Judes Children's Hospital at the end of the year as our service project. Our club prom… |
+## Method
+
+### Re-verification 2026-12-06 (plan consistency7, self-scan)
+
+- https://www.charlottecatholic.org/departments/campus-ministry/clubs, read 2026-12-06 in Chrome
+  (a scripted fetch returns 403). The page now says "The following clubs have been updated for
+  the 26-27 school year." Counted from the rendered `.fsElementTitle` blocks, leaving out the
+  page furniture (Logo Image, Logo Title, Departments, Navigation, Links & Resources, Stay
+  Connected) and the six category headings: **61 clubs**, Education 16, Service 12, Community 7,
+  Culture 5, Sports 13, General Interest 8. The 76-club list above (compiled 2026-08-18) is the
+  2025-26 directory.
+- New on the 2026-27 directory (not in the 76): Cougar Math Tutoring, Health Occupations Students
+  of America, Learning & Lattes, Mock Trial, Moot Court, Science Interest Club, Alex's Lemonade
+  Stand, Daughters of Mary, Holy Angels, Random Acts of Kindness, Sons of St. Joseph, Elderly
+  Hearts, Golden Paws, Mums for Moms, Roamin' Catholic, Bilingual Buddies, Traditional Spanish
+  Music & Culture Club, Collegiate Athletics Recruiting Society, Fishing Club, Fueling Success in
+  Sports, Gloves Up, Sports Debate, Women's Varsity Athletics, Film Club, The Soul Servants of
+  Uplifting Lives, Table Top Games Club, Theatre Club (and renamings such as "Voices for All Club
+  (ASL)", "Mental Health Awareness Club", "Asian American Pacific Islander Awareness Club").
+- Advisor and room lines read verbatim: "Voices for Life Staff Advisor: Mrs. Cona Room: 200 &
+  202"; "Fellowship of Christian Atheletes Staff Advisor: Mr. Christmas Room: Gym"; "Daughters of
+  Mary Staff Advisor: Mrs. Jerome Room: Chapel"; "Sons of St. Joseph Staff Advisor: Mr. Sie Room:
+  Chapel"; "Roamin' Catholic Staff Advisor: Mr. Kuhn Room: 219"; "The Soul Servants of Uplifting
+  Lives Staff Advisor: Mr. Chuttey Room: 400". The page names staff advisors only, no students.

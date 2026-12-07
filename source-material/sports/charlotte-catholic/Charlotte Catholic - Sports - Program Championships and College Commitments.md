@@ -213,3 +213,23 @@ member. **No CCHS-specific NIL deal was found**, and none is claimed.
   placeholders. All 20 individual sport pages are navigation boilerplate. **The diocesan
   newspaper is the enumerable source for this school**, which is why every commitment above
   cites it rather than the school.
+
+## Method
+
+### Re-verification 2026-12-06 (plan consistency7, self-scan)
+
+Fall 2026 NCHSAA results, read 2026-12-06 from the association's own pages:
+
+- https://www.nchsaa.org/2026-mens-soccer-championships/ ("2026 Men’s Soccer Championships
+  November 19, 2026 … concluded November 19-21 at Durham County Memorial Stadium"): the 6A final
+  reads "Charlotte Catholic 0 4 4 Middle Creek 0 1 1". Charlotte Catholic won the 2026 6A title.
+- https://www.nchsaa.org/2026-womens-golf-championships/ ("held October 26-27, 2026"): the 6A
+  row reads "6A Sapona Golf Club Charlotte Catholic …" under the columns "Class Course Team Champ
+  Individual Champ Sportsmanship". Charlotte Catholic won the 2026 6A team title.
+- https://www.nchsaa.org/2026-womens-volleyball-championships/: Charlotte Catholic is not among
+  the champions. The women's tennis and football 2026 championship pages were not found
+  (404 at the guessed slugs), so those sports are unchecked. Football's 6A final had not been
+  played as of this check.
+- The Winning Record card still says "79 state championships since 2000 — four of them in 2026
+  alone", and its 2026 column shows no title for boys soccer or girls golf. The 79 is the
+  school's own figure and was not re-read.
