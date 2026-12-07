@@ -1,5 +1,5 @@
 # Charlotte Christian School — Sports
-> Distilled from 20 source document(s) in `source-material/sports/charlotte-christian/`. Auto-extracted full text, lightly cleaned. Rebuilt 2026-12-06.
+> Distilled from 20 source document(s) in `source-material/sports/charlotte-christian/`. Auto-extracted full text, lightly cleaned. Rebuilt 2026-12-07.
 **Documents:** 247Sports Recruiting Rankings, Awards and Honors, Championships, Coaches, Pedigree and Continuity, College Commitments 2024-2026, College Commitments Class of 2027, D1 Matriculation, Facilities and Infrastructure, NIL Landscape, National Profile, Podcast Episode 33 Saleh Athletic Center, Power 4 Offers, Professional Athletes, Redesign Research 2026, Sports Medicine and Performance, Sports Offered, Top 100 Recruiting Rankings, Varsity Roster Cross-Reference 2026, Wells Fargo Cup Standings 2020-2026, Win-Loss Records
 
 
@@ -1456,6 +1456,15 @@ The user asked (2026-12-06) that every cumulative win-% bar be the last three co
 Estep-era bar (138–42, 2007–2022) cannot be, so it was removed from the chart; his 138–42 stays on
 the coaching card, where it describes his tenure. The football bar (22–14, 2023–24 to 2025–26) is
 now labelled plain "Football".
+
+### Re-verification 2026-12-07 (plan consistency8, implement)
+
+The shared 2026-12-06 note above names one roster exception, Providence Day's 2024–25 boys
+basketball ("24–7 on the card, 27-5 on MaxPreps; the bar keeps the card's cells"). That is
+superseded. By the user's ruling of 2026-12-06 (plan consistency8, PD-X1), Providence Day's card
+now reads 27–5 (MaxPreps full season), and its bar reads 75–21 (.781). The 24–7 came from the
+HighSchoolOT 2025 bracket, which prints the record a team takes into each game. Nothing on this
+school's card changes.
 
 
 ---

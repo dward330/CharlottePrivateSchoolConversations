@@ -215,3 +215,12 @@ Sources: https://www.maxpreps.com/nc/concord/cannon-cougars/{volleyball,lacrosse
 - Boys lacrosse 19-3 · 7-12 · 4-16 = 30–31 (.492)
 - Girls basketball 23-7 · 26-7 · 25-6 = 74–20 (.787)
 - Boys basketball 25-10 · 15-12 · 16-13 = 56–35 (.615)
+
+### Re-verification 2026-12-07 (plan consistency8, implement)
+
+The shared 2026-12-06 note above names one roster exception, Providence Day's 2024–25 boys
+basketball ("24–7 on the card, 27-5 on MaxPreps; the bar keeps the card's cells"). That is
+superseded. By the user's ruling of 2026-12-06 (plan consistency8, PD-X1), Providence Day's card
+now reads 27–5 (MaxPreps full season), and its bar reads 75–21 (.781). The 24–7 came from the
+HighSchoolOT 2025 bracket, which prints the record a team takes into each game. Nothing on this
+school's card changes.

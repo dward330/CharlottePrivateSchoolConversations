@@ -98,11 +98,13 @@
  *       describes a session the row does not list, and is not read.
  *   R15 Camp catalog: a row whose `weeks` lists a dated range spanning exactly
  *       four days ("June 15-18", "June 29-July 2": a Monday-to-Thursday short
- *       week) has a dayLabel that says so. A label claiming Friday ("M–F",
- *       "Fri") with no Thursday token, "4-day" or "4 days" fails. Like R14, this
+ *       week), anywhere in the string ("Week 3 — June 15-18", "June 15–18 and
+ *       July 13–17", "Jun 15–18, 2023"), has a dayLabel that says so. A label
+ *       claiming Friday ("M–F", "Fri") with no Thursday token, "4-day" or
+ *       "4 days" fails. Like R14, this
  *       is NOT the short-week price rule turned down in plan `consistency3`: the
  *       short week comes from the row's own date range, so it needs no
- *       per-school registry. Rows listing "Week N" with no dates are not read
+ *       per-school registry. Rows listing only "Week N" with no dates are not read
  *       (R14 covers them through their desc). Plan consistency8 (CCD-X1).
  *   R16 Winning Record: a win-% bar's record equals the sum of its matrix cells.
  *       Each season in the bar's period (from..to, minus `skip`) maps to a
@@ -110,7 +112,8 @@
  *       by parseProgram(). When every season maps and every one of those cells
  *       carries a W–L or W–L–T record, the summed record must equal the bar's,
  *       and (W + T/2) ÷ (W + L + T), rounded to three places, its pct. Anything
- *       else (calendar-year columns, a period reaching past the matrix, a cell
+ *       else (a matrix with any calendar-year column like "2025", whose fall and
+ *       spring seasons a bar's period cannot place; a period reaching past the matrix, a cell
  *       with no record or a points total) is skipped, never guessed. Plan
  *       consistency8 (PD-X1).
  *
@@ -765,21 +768,31 @@ for (const [slug, prog] of Object.entries(data.summer)) {
 const MONTHS = ['january', 'february', 'march', 'april', 'may', 'june', 'july', 'august',
   'september', 'october', 'november', 'december']
 const MONTH_DAYS = [31, 28, 31, 30, 31, 30, 31, 31, 30, 31, 30, 31]
-const monthIdx = (m) => MONTHS.findIndex((x) => x.startsWith(String(m).toLowerCase().slice(0, 3)))
+// A full month name or its three-letter form ("Jun", "Sept"); never a longer word that
+// merely starts like one ("Junior").
+const monthIdx = (m) => {
+  const w = String(m).toLowerCase()
+  return MONTHS.findIndex((x) => x === w || x.slice(0, 3) === w || (w === 'sept' && x === 'september'))
+}
 const dayOfYear = (mi, d) => MONTH_DAYS.slice(0, mi).reduce((a, b) => a + b, 0) + d
-// "June 15-18" or "June 29-July 2" (hyphen or en dash) → inclusive day count, or null.
-function rangeDays(text) {
-  const m = String(text).trim().match(/^([A-Za-z]+)\.?\s+(\d{1,2})\s*[-–]\s*(?:([A-Za-z]+)\.?\s+)?(\d{1,2})$/)
-  if (!m) return null
-  const a = monthIdx(m[1])
-  const b = m[3] ? monthIdx(m[3]) : a
-  if (a < 0 || b < 0) return null
-  return dayOfYear(b, Number(m[4])) - dayOfYear(a, Number(m[2])) + 1
+// Every dated range in a string, wherever it sits: "June 15-18", "June 29-July 2",
+// "Week 3 — June 15-18", "June 15–18 and July 13–17", "Jun 15–17", "June 15-18, 2023"
+// (hyphen or en dash) → [{ text, days }], days inclusive.
+const RANGE_RE = /\b([A-Za-z]{3,9})\.?\s+(\d{1,2})\s*[-–]\s*(?:([A-Za-z]{3,9})\.?\s+)?(\d{1,2})(?!\d)/g
+function dateRanges(text) {
+  const out = []
+  for (const m of String(text).matchAll(RANGE_RE)) {
+    const a = monthIdx(m[1])
+    const b = m[3] ? monthIdx(m[3]) : a
+    if (a < 0 || b < 0) continue
+    out.push({ text: m[0], days: dayOfYear(b, Number(m[4])) - dayOfYear(a, Number(m[2])) + 1 })
+  }
+  return out
 }
 for (const [slug, prog] of Object.entries(data.summer)) {
   for (const c of prog.catalog?.camps ?? []) {
     if (typeof c.weeks !== 'string' || c.dayLabel == null) continue
-    const short = c.weeks.split(';').map((w) => w.trim()).filter((w) => rangeDays(w) === 4)
+    const short = dateRanges(c.weeks).filter((r) => r.days === 4).map((r) => r.text)
     if (!short.length) continue
     const label = String(c.dayLabel)
     // Same Thursday token as R14: case-sensitive, a whole day token.
@@ -804,6 +817,9 @@ const parseWL = (rec) => {
 for (const [slug, prog] of Object.entries(data.sportsPrograms)) {
   const rec = prog.record
   if (!rec?.bars || !rec.rows || !rec.seasonLabels) continue
+  // Calendar-year columns ("2025") hold a fall season in its starting year and a spring
+  // season in its ending year, and a bar names neither term, so they are never compared.
+  if (rec.seasonLabels.some((l) => /^\d{4}$/.test(String(l).trim()))) continue
   const rows = rec.rows.map((r) => ({ r, ...parseProgram(r.program) }))
   for (const bar of rec.bars) {
     const from = seasonEnd(bar.period?.from)

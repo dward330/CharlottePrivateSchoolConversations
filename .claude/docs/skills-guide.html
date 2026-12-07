@@ -133,7 +133,7 @@
       <dl>
         <dt>Run it when</dt><dd>After a batch of refreshes or ingests, after a consistency plan ships, or before a big publish. A repeat run first checks the last round's findings for regressions.</dd>
         <dt>It produces</dt><dd>A diagnosed worklist under <code>.claude/plans/&lt;name&gt;-data/</code> and a <code>/plan</code> handoff. Each round ends with a review and a rescan; rounds repeat until a rescan is clean or you hold off.</dd>
-        <dt>It never</dt><dd>Edits app code, or reports wording or translation preferences. This is the app against itself; <code>/site-recheck</code> is the app against the school's site.</dd>
+        <dt>It never</dt><dd>Edits app code, or reports wording or translation preferences. This is the app against itself; <code>/site-recheck</code> is the app against the school's site. The build gate <code>check:consistency</code> (rules R1–R16) catches the shapes earlier rounds found; this scan reads the pages for the rest, and its findings become new rules.</dd>
       </dl>
     </div>
     <div class="skill">
@@ -301,5 +301,5 @@
     <li><strong>The site is rated E.</strong> A school's statement on human sexuality is never carried, anywhere.</li>
   </ul>
 
-  <p class="foot">The repo's own register is <code>.claude/SKILLS.md</code>, updated in the same PR as any skill change; it carries the per-step tables and the traps behind each rule. This page is a reading guide to it, current as of December 6, 2026, with nineteen skills registered. Its source is <code>.claude/docs/skills-guide.html</code>, and a standing rule republishes it with every skill change.</p>
+  <p class="foot">The repo's own register is <code>.claude/SKILLS.md</code>, updated in the same PR as any skill change; it carries the per-step tables and the traps behind each rule. This page is a reading guide to it, current as of December 7, 2026, with nineteen skills registered. Its source is <code>.claude/docs/skills-guide.html</code>, and a standing rule republishes it with every skill change.</p>
 </div>

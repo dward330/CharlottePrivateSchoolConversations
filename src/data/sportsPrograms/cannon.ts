@@ -155,7 +155,7 @@ export const cannon: SportsProgram = {
           { result: 'NONE' },
           { result: 'RUNNER-UP', record: 'swept 7–5, 9–5' },
         ],
-        note: 'Lost the D1 series to Covenant Day',
+        note: '2025–26: lost the D1 series to Covenant Day',
       },
       {
         program: 'Boys Basketball',

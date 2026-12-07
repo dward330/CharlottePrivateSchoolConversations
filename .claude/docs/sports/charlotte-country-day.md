@@ -1215,6 +1215,15 @@ Sources: https://www.maxpreps.com/nc/charlotte/charlotte-country-day-school-bucc
 - Volleyball 13-11 · 20-3 · 13-9 = 46–23 (.667)
 - Football 4-7 · 4-7 · 6-4 = 14–18 (.438)
 
+### Re-verification 2026-12-07 (plan consistency8, implement)
+
+The shared 2026-12-06 note above names one roster exception, Providence Day's 2024–25 boys
+basketball ("24–7 on the card, 27-5 on MaxPreps; the bar keeps the card's cells"). That is
+superseded. By the user's ruling of 2026-12-06 (plan consistency8, PD-X1), Providence Day's card
+now reads 27–5 (MaxPreps full season), and its bar reads 75–21 (.781). The 24–7 came from the
+HighSchoolOT 2025 bracket, which prints the record a team takes into each game. Nothing on this
+school's card changes.
+
 
 ---
 

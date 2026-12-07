@@ -661,6 +661,15 @@ Sources: https://www.maxpreps.com/nc/charlotte/charlotte-catholic-cougars/{lacro
 
 https://www.maxpreps.com/nc/charlotte/charlotte-catholic-cougars/football/25-26/schedule/ (curl, HTTP 200), read 2026-12-06: "2025-26 Overall 7-5", "Conference 3-3 (3rd)". The twelve games: W 37-14 South Mecklenburg, W 16-7 @ Charlotte Christian, L 32-7 @ Providence Day, W 28-21 Kings Mountain, L 42-7 Weddington, W 14-13 (OT) @ Porter Ridge, L 21-0 Sun Valley, L 7-3 Marvin Ridge, W 28-14 @ Cuthbertson, W 49-0 @ Piedmont, then the playoffs: "11/14 … vs A.C. Reynolds** W 27-0" and "11/21 … @ Watauga** L 27-19". So 7-5 is the full season with both playoff games (6-4 in the regular season), 12 games in all. Points scored sum to 235 and points allowed to 198 across those same twelve games, playoffs included. The card's "across a twelve-game season, then a 27–0 shutout … in the opening playoff round" reads as a thirteenth game, and it leaves out the second-round loss.
 
+### Re-verification 2026-12-07 (plan consistency8, implement)
+
+The shared 2026-12-06 note above names one roster exception, Providence Day's 2024–25 boys
+basketball ("24–7 on the card, 27-5 on MaxPreps; the bar keeps the card's cells"). That is
+superseded. By the user's ruling of 2026-12-06 (plan consistency8, PD-X1), Providence Day's card
+now reads 27–5 (MaxPreps full season), and its bar reads 75–21 (.781). The 24–7 came from the
+HighSchoolOT 2025 bracket, which prints the record a team takes into each game. Nothing on this
+school's card changes.
+
 
 ---
 

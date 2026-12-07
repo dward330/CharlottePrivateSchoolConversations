@@ -2286,7 +2286,10 @@ Sources: https://www.maxpreps.com/nc/charlotte/providence-day-chargers/lacrosse/
 
 ### Re-verification 2026-12-07 (plan consistency8, implement)
 
-User ruling 2026-12-06 (PD-X1): the MaxPreps figure replaces the unsourced 24–7. The card's
+User ruling 2026-12-06 (PD-X1): the MaxPreps full-season figure replaces 24–7. Correction to the
+self-scan entry above: 24–7 does have a source. `Providence Day - Sports - Win-Loss Records.pdf`
+cites "HighSchoolOT NCISAA 2025 brackets (24–7, semifinal loss)". A bracket prints the record a
+team carries into the game, so it is not the season's final record; MaxPreps' 27-5 is. The card's
 2024–25 boys basketball cell and season detail now read 27–5, the three-season bar reads 75–21
 (25–9 + 27–5 + 23–7; 75 ÷ 96 = .781) and sits above Girls Lacrosse, and the MaxPreps history page
 above is in the Winning Record sources. The matrix and bar tables earlier in this record keep
