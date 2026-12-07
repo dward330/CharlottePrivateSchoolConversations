@@ -1,7 +1,7 @@
 ---
 name: consistency9
 title: Fix the round-9 consistency rescan of consistency8, and remove every cross-school comparison
-status: in-progress
+status: english-done
 phases: 2
 created: 2026-12-07
 branch: fix/consistency9
@@ -277,3 +277,25 @@ None open. The user ruled on all four questions on 2026-12-07.
 - **Step 13:** headless probe at 1280 and 360 (Catholic honors + tiles, DD honors + clubs, PD
   affinity, Carmel and Covenant verdicts): all strings present, no old text, 0 overflow.
   `audit:mobile` (default scope, 88 s): 0 broken cards, 0 page overflow.
+
+### Adversarial review 2026-12-07
+
+Brief: `consistency-self-scan/review.md`; before-dump: none.
+
+- **Pass 1** (commit `3da4122f`): 9 found, 8 confirmed, 1 rejected, 8 fixed, 0 declined.
+  - #1 (R1) DD Arts "For a school this small … better than its enrollment would predict": fixed.
+  - #2 (R2) GD Arts "a substantial house for a school of 510 students": fixed.
+  - #3 (R3) GD Arts "where a larger school would publish counts": fixed.
+  - #4 (R4) GD Sports subhead "a title rate that reads much larger than the school’s 510 enrollment": fixed.
+  - #5 (R6) CC Junior Seminar third card "rather than an optional evening program": fixed.
+  - #6 (R5) DD Clubs "first high school ever" (headline and detail): fixed.
+  - #7 (R7) CCHS Clubs "For a school of 1,330 … is a short list": fixed.
+  - #8 (R8) Compare PD summer-care "the widest on this row": fixed.
+  - R9 PD "committee" vs "series": rejected (the committee runs the series; no conflict).
+- **Pass 2** (fix diff `3da4122f..6f622d88`): 3 found, 3 confirmed, 0 rejected, 3 fixed, 0 declined.
+  - #1 (R1) DD stat label "students · a national first": fixed.
+  - #2 (R2) CCHS Arts ask "Twelve ensembles is a lot for 1,330 students": fixed.
+  - #3 (R3) DD Clubs unattributed SHPO "first high schoolers": fixed.
+- **Pass 3** (fix diff `6f622d88..163f4bf1`): 0 found.
+- Fixed, not re-reviewed: none. Open: none. Noted for the rescan, not reviewed: Charlotte Latin's
+  Service headline "a national first" (dump L798) is an unattributed first in our own words.
