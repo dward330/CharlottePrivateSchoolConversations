@@ -532,6 +532,11 @@ page, the Country Day and Davidson Day brackets, the PD endowment capture) it wa
 - **PD-W6 wording.** Each card names the capstone, then says "The course catalog lists the
   capstone as Global Leadership (Advanced)." The plan's nested parenthetical made the GE
   headline and the Compare qual fail the plain-language hook.
+- **PD-W3, the bold meaning (user, 2026-12-06, after the review).** Every place on Providence
+  Day's College Support cards that explains the bolding now says it the live key's way: a bold
+  college is one where more than one graduate from the Classes of 2023–2026, counted together,
+  enrolled. That covers the headline, subhead, Ivy tile, list footer, Applicant's Edge, the
+  "less selective" box, the Verdict line and the checklist ask.
 - **PD-W3.** The live page's 178 bold against our 182: 1 added (Stevenson), 5 removed, 177
   unchanged. All eight Ivies and every less selective college the card names stay bold.
 - **CAN-W6** went on the end of Cannon's matrix rather than mid-table, so no overlay path moves.

@@ -759,12 +759,12 @@ export const providenceDay: CollegeSupportProgram = {
 
   outcomes: {
     headline:
-      'All eight Ivies appear on the 2023–2026 acceptance list, and the school’s College Acceptances page bolds all eight as enrolling more than one graduate.',
+      'All eight Ivies appear on the 2023–2026 acceptance list, and all eight are bolded, meaning more than one graduate from the Classes of 2023–2026 enrolled there.',
     subhead:
-      'The Class of 2026 — 176 graduates — enrolled at 77 colleges in 24 states, and 70% of its Early Decision applicants were accepted. The profile says 100% of graduates attend four-year colleges, yet its 2023–2026 list bolds Central Piedmont Community College as enrolling. Here the 383-institution list is scored against current U.S. News tiers.',
+      'The Class of 2026 — 176 graduates — enrolled at 77 colleges in 24 states, and 70% of its Early Decision applicants were accepted. The profile says 100% of graduates attend four-year colleges, yet the 2023–2026 list bolds Central Piedmont Community College, meaning more than one graduate from the Classes of 2023–2026 enrolled there. Here the 383-institution list is scored against current U.S. News tiers.',
     stats: [
       { value: '100%', label: 'of graduates attend four-year colleges or universities' },
-      { value: '8 of 8', label: 'Ivy League — every one bolded as enrolling' },
+      { value: '8 of 8', label: 'Ivy League — every one bolded: more than one graduate enrolled' },
       { value: '218', label: 'colleges and universities offering acceptances to the Class of 2026' },
       { value: '$21M', label: 'merit scholarship offers to the Class of 2026 — 82% of seniors offered merit scholarships or academic honors' },
     ],
@@ -778,7 +778,7 @@ export const providenceDay: CollegeSupportProgram = {
     ],
     collegesTitle: 'Every acceptance, 2023–2026',
     colleges,
-    collegesTotal: '383 institutions · bold = enrolling more than one graduate, as the school’s College Acceptances page marks them',
+    collegesTotal: '383 institutions · bold = more than one graduate from the Classes of 2023–2026 enrolled there, as the school’s College Acceptances page marks it',
     // Where the Class of 2026 enrolled — every college and count as printed on the
     // school's College Decisions 2026 infographic (re-read from the image 2026-12-03,
     // in the image's own order). 77 colleges; the counts sum to the 176 graduates.
@@ -954,7 +954,7 @@ export const providenceDay: CollegeSupportProgram = {
         items: [
           '**The Academic Profile as an instrument** — it shares far more than most school profiles, and that openness is what the school brings. It gives the full AP score spread for each of 29 subjects. Its quintile table shows the average SAT and ACT for each fifth of the class. It states the most APs a student may take in each grade. It also gives the weighting formula, with unweighted grades on the transcript. That turns the no-rank policy from a weakness into useful context.',
           '**Integrity signaling** — the school states it follows the **NACAC Guide to Ethical Practice**. It also “reports all student behavioral probations, suspensions and expulsions through time of graduation” to any college that asks. A student-run Honor Council backs this up. It has eight students, two per grade, plus two elected faculty members and a third named by the Head of School. Being this open earns the trust of college readers, and every applicant gains from it.',
-          '**Repeat pipelines, numbered rather than implied** — the Class of 2025 scholar was Providence Day’s **18th Morehead-Cain**. That is a record going back decades with North Carolina’s most selective merit award. The colleges in bold across the list work as a practical map of the school’s pipelines. Four of the five federal service academies appear.',
+          '**Repeat pipelines, numbered rather than implied** — the Class of 2025 scholar was Providence Day’s **18th Morehead-Cain**. That is a record going back decades with North Carolina’s most selective merit award. The colleges in bold, where more than one graduate from the Classes of 2023–2026 enrolled, work as a practical map of the school’s pipelines. Four of the five federal service academies appear.',
           '**Two-way relationships and memberships** — the school belongs to NAIS, NCAIS, SAIS, ERB, NACAC, SACAC, **ACCIS** and the College Board, plus Global Online Academy. It is accredited by SAIS and SACS, and **68%** of Upper School teachers hold advanced degrees, the Upper School page says. The school hosted ~150 college reps and visited 50+ campuses, a real two-way flow. A deep international pipeline (Oxford, St Andrews, UCL, LSE, Trinity Dublin, Toronto) fits its Global Studies focus.',
         ],
       },
@@ -1037,7 +1037,7 @@ export const providenceDay: CollegeSupportProgram = {
     middle: [
       {
         label: 'The list spans selective and less selective colleges',
-        text: 'The 383-institution list runs from Williams, MIT and Harvard down through Catawba, Brevard, Lees-McRae, Pfeiffer and Central Piedmont Community College. Just as important, many less selective options are **bolded**, meaning more than one graduate enrolled there. They include App State, East Carolina, UNC–Charlotte, UNC–Greensboro, Western Carolina, High Point, Wingate, Gardner-Webb, Belmont Abbey and Central Piedmont. So graduates really are enrolling at less selective colleges too. The profile does not say which fifths they come from.',
+        text: 'The 383-institution list runs from Williams, MIT and Harvard down through Catawba, Brevard, Lees-McRae, Pfeiffer and Central Piedmont Community College. Just as important, many less selective options are **bolded**, meaning more than one graduate from the Classes of 2023–2026 enrolled there. They include App State, East Carolina, UNC–Charlotte, UNC–Greensboro, Western Carolina, High Point, Wingate, Gardner-Webb, Belmont Abbey and Central Piedmont. So graduates really are enrolling at less selective colleges too. The profile does not say which fifths they come from.',
       },
       {
         label: 'Fit over prestige',
@@ -1085,7 +1085,7 @@ export const providenceDay: CollegeSupportProgram = {
       },
       {
         label: 'Enrollment at more and less selective colleges',
-        text: '8 of 8 Ivies bolded as enrolling — and accessible in-state options bolded too, right down to Central Piedmont Community College. The profile does not say which fifths of the class those students come from.',
+        text: '8 of 8 Ivies are bolded, meaning more than one graduate from the Classes of 2023–2026 enrolled at each. Accessible in-state options are bolded too, right down to Central Piedmont Community College. The profile does not say which fifths of the class those students come from.',
       },
       {
         label: 'Pipelines numbered, not anecdotal',
@@ -1105,7 +1105,7 @@ export const providenceDay: CollegeSupportProgram = {
       'How many students are enrolled in the Entrepreneurial Studies Diploma, and has anyone completed it yet?',
       'Your profile names 30 AP courses, but AP German, AP Business with Personal Finance and AP Music Theory have no row in its May 2026 score table. Are all three running this year?',
       'Your 2026–27 profile lists French 8 and Latin 6, but the 2026–27 Course of Study does not. Are they offered this year?',
-      'Your profile says 100% of graduates attend four-year colleges, but its list bolds Central Piedmont Community College. Which class does the 100% describe?',
+      'Your profile says 100% of graduates attend four-year colleges, but the 2023–2026 list bolds Central Piedmont Community College, meaning more than one graduate enrolled there. Which class does the 100% describe?',
     ],
     flags: [],
     sources: [
