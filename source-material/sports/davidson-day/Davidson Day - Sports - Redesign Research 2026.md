@@ -276,3 +276,17 @@ NCISAA 2026-27 brackets, fetched with curl. Each championship round was read by 
   cell is "#7 Davidson Day School (9-6)". The 3A champion's cell is "#2 John Paul II Catholic High
   School (22-1-1)".
 - Cross country (sport=2) and girls golf (sport=20) post no 2026-27 results there yet.
+
+### Re-verification 2026-12-06 (plan consistency7, win-% bar periods)
+
+Win-% bar periods (user request, 2026-12-06). MaxPreps history, curl, HTTP 200:
+https://www.maxpreps.com/nc/davidson/davidson-day-patriots/volleyball/history/ and
+https://www.maxpreps.com/nc/davidson/davidson-day-patriots/soccer/history/.
+
+- Volleyball 111–33–2 = 20-5 (2021-22) + 25-9 (2022-23) + 24-4-2 (2023-24) + 24-4 (2024-25) + 18–11
+  (2025–26). MaxPreps lists 0-0 for 2025-26, so the last season is the card's 18–11, which is the
+  bracket's 18-10 plus the lost final (a computed figure; the matrix cell dropped it in this plan's
+  review). No school page publishes the 2025 record. Period: 2021–22 to 2025–26.
+- Boys soccer 63–15–1 = 15-4 (2021-22) + 14-4-1 (2022-23) + 17-3 (2023-24) + 17-4 (2024-25).
+  Period: 2021–22 to 2024–25.
+- Boys basketball 69–31 = the card's 24–7, 22–13, 23–11 (2023–24 to 2025–26); 30–1 is 2019–20.

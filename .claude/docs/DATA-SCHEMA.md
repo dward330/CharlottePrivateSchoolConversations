@@ -374,7 +374,7 @@ file with the name withheld, and is neither listed nor counted (Carmel Christian
 
 `TitleRow` — `program`, `cells`, `note?`
 
-`WinBar` — `program`, `record`, `pct`, `tag?`
+`WinBar` — `program`, `record`, `pct`, `period`, `tag?`
 
 `WinningRecord` — `headline`, `subhead?`, `seasonLabels`, `matrixTitle?`, `rows`, `didNotWin?`, `bars`, `seasonDetail?`, `sources`
 

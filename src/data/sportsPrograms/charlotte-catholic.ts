@@ -225,10 +225,10 @@ export const charlotteCatholic: SportsProgram = {
     didNotWin:
       'The rows above are the programs with a documented result in this window. CCHS does not publish a season-by-season list of titles, so a blank cell means "no title found for that year", not a verified loss. The 79-title total since 2000 is the school’s own figure and spans far more sports than the nine shown here.',
     bars: [
-      { program: 'Boys lacrosse (2026)', record: '21–3', pct: 0.875, tag: 'STATE' },
-      { program: 'Baseball (2025)', record: '22–6–1', pct: 0.776 },
-      { program: 'Baseball (2024)', record: '23–10', pct: 0.697 },
-      { program: 'Football (2025)', record: '7–5', pct: 0.583 },
+      { program: 'Boys lacrosse', record: '21–3', pct: 0.875, period: { from: '2025–26' }, tag: 'STATE' },
+      { program: 'Baseball', record: '22–6–1', pct: 0.776, period: { from: '2024–25' } },
+      { program: 'Baseball', record: '23–10', pct: 0.697, period: { from: '2023–24' } },
+      { program: 'Football', record: '7–5', pct: 0.583, period: { from: '2025–26' } },
     ],
     seasonDetail: [
       {

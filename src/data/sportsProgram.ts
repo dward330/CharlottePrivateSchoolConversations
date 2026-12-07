@@ -155,7 +155,15 @@ export type WinBar = {
   record: string
   /** Win percentage 0–1, drives the bar width. */
   pct: number
-  /** Optional qualifier tag, e.g. "'24 SEASON" when only one year is confirmed. */
+  /**
+   * The seasons the record covers, as school-year labels ("2023–24"): `from`,
+   * `to` when it is more than one season, and `skip` for a season inside the run
+   * whose record is not part of the total. Required, so no bar can ship without
+   * saying what period its percentage is for (user, 2026-12-06, plan
+   * consistency7). Rendered under the sport's name.
+   */
+  period: { from: string; to?: string; skip?: string[] }
+  /** Optional qualifier tag (STATE, PEAK, CONFERENCE GAMES); never the period. */
   tag?: string
 }
 

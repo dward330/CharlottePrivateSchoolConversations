@@ -241,3 +241,11 @@ Re-opened before typing (X2).
   quarterfinal. The final pairs Providence Day and Rabun Gap. So Providence Day ended the Knights'
   season in 2023, 2024 and 2025, and Cannon ended it in 2026. The card's two sentences now carry
   those years.
+
+### Re-verification 2026-12-06 (plan consistency7, win-% bar periods)
+
+Win-% bar periods (user request, 2026-12-06). MaxPreps
+https://www.maxpreps.com/nc/charlotte/charlotte-christian-knights/basketball/history/ (curl, HTTP
+200): 7-20 (2024-25), 17-14 (2025-26), so boys basketball 24–34 is those two seasons. Softball 25–15
+= 16–6 (2024–25) + 9–9 (2025–26). Football: Estep 138–42 over the 2007 to 2022 seasons (16), James
+22–14 over 2023 to 2025 (3). Baseball 28–7 is 2025–26.

@@ -185,10 +185,11 @@ export const providenceDay: SportsProgram = {
     didNotWin:
       'In 2025–26: boys basketball (Forsyth Country Day) · girls basketball (Cannon) · boys cross country, boys soccer & boys track (Christ School) · girls cross country, girls track, boys lacrosse & boys tennis (Durham Academy) · wrestling and both golf titles (Charlotte Latin) · field hockey & girls tennis (Charlotte Country Day) · boys swimming (Cary Academy) · baseball (Charlotte Christian) · volleyball (North Raleigh Christian).',
     bars: [
-      { program: 'Football', record: '34–4', pct: 0.895 },
-      { program: 'Girls Soccer', record: '42–5–2', pct: 0.878, tag: '2 OF 3 YRS' },
-      { program: 'Girls Lacrosse', record: '33–9', pct: 0.786 },
-      { program: 'Boys Basketball', record: '72–23', pct: 0.758 },
+      { program: 'Football', record: '34–4', pct: 0.895, period: { from: '2023–24', to: '2025–26' } },
+      // 24–1–1 (2023–24) + 18–4–1 (2025–26); the 2024–25 title season's W–L is unpublished.
+      { program: 'Girls Soccer', record: '42–5–2', pct: 0.878, period: { from: '2023–24', to: '2025–26', skip: ['2024–25'] } },
+      { program: 'Girls Lacrosse', record: '33–9', pct: 0.786, period: { from: '2024–25', to: '2025–26' } },
+      { program: 'Boys Basketball', record: '72–23', pct: 0.758, period: { from: '2023–24', to: '2025–26' } },
     ],
     seasonDetail: [
       {

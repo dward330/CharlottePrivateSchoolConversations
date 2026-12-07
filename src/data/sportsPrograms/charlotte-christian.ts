@@ -178,11 +178,11 @@ export const charlotteChristian: SportsProgram = {
     didNotWin:
       'In 2025–26: football, girls soccer, girls lacrosse and girls swimming (Providence Day) · boys basketball (Forsyth Country Day) · girls basketball (Cannon) · softball (Covenant Day) · wrestling and both golf titles (Charlotte Latin) · girls tennis and field hockey (Charlotte Country Day) · volleyball (North Raleigh Christian) · boys soccer and both boys distance titles (Christ School) · boys lacrosse, boys tennis and girls track (Durham Academy).',
     bars: [
-      { program: 'Baseball', record: '28–7', pct: 0.8, tag: "'25–26" },
-      { program: 'Football — Estep era', record: '138–42', pct: 0.767, tag: '2007–22' },
-      { program: 'Softball', record: '25–15', pct: 0.625, tag: '2 YRS' },
-      { program: 'Football — James era', record: '22–14', pct: 0.611, tag: '2023–25' },
-      { program: 'Boys Basketball', record: '24–34', pct: 0.414, tag: '2 YRS' },
+      { program: 'Baseball', record: '28–7', pct: 0.8, period: { from: '2025–26' } },
+      { program: 'Football — Estep era', record: '138–42', pct: 0.767, period: { from: '2007–08', to: '2022–23' } },
+      { program: 'Softball', record: '25–15', pct: 0.625, period: { from: '2024–25', to: '2025–26' } },
+      { program: 'Football — James era', record: '22–14', pct: 0.611, period: { from: '2023–24', to: '2025–26' } },
+      { program: 'Boys Basketball', record: '24–34', pct: 0.414, period: { from: '2024–25', to: '2025–26' } },
     ],
     seasonDetail: [
       {

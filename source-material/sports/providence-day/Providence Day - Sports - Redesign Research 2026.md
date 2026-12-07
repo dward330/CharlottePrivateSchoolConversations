@@ -562,3 +562,18 @@ The result of the Division 1 final of Friday, November 20, 2026, checked at the 
 - Cross country (sport=2) and girls golf (sport=20) still posted no 2026-27 results, so the app makes no claim.
 - The 2023-24 girls basketball cell is now RUNNER-UP with no record: the bracket's 21-9 is Providence Day's record
   going into the final it lost, and it prints no season-ending record for the runner-up.
+
+### Re-verification 2026-12-06 (plan consistency7, win-% bar periods)
+
+The user asked (2026-12-06) that every win-% bar say what period it covers. Each bar's seasons,
+from the card's own Winning Record cells and MaxPreps history (curl, HTTP 200):
+
+- Football 34–4 = 12–1 (2023–24) + 9–3 (2024–25) + 13–0 (2025–26). MaxPreps
+  https://www.maxpreps.com/nc/charlotte/providence-day-chargers/football/history/ lists the same
+  three, plus 12-1 for 2026-27 (fall 2026), which the bar does not include.
+- Boys basketball 72–23 = 25–9 + 24–7 + 23–7, the card's 2023–24 to 2025–26 cells. MaxPreps
+  (…/basketball/history/) lists 25-9, 27-5 and 23-7 for those seasons, so its 2024–25 differs from
+  the card's 24–7. Not resolved here; the bar keeps the card's own cells.
+- Girls lacrosse 33–9 = 20–1 (2024–25) + 13–8 (2025–26); MaxPreps (…/lacrosse/girls/history/) agrees.
+- Girls soccer 42–5–2 = 24–1–1 (2023–24) + 18–4–1 (2025–26). The 2024–25 title season's W–L is not
+  published (see above), so the bar names the two seasons it sums.

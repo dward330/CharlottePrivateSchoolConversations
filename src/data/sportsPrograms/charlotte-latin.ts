@@ -233,18 +233,18 @@ export const charlotteLatin: SportsProgram = {
     // LAT-W1). pct = W ÷ (W + L), ties left out, as before. Highest first.
     bars: [
       // womens-volleyball 12-9 · 17-6 · 29-2 (MaxPreps 60–19 replaced)
-      { program: 'Volleyball', record: '58–17', pct: 0.773 },
+      { program: 'Volleyball', record: '58–17', pct: 0.773, period: { from: '2023–24', to: '2025–26' } },
       // field-hockey 14-6 · 15-9 · 19-5-1 (MaxPreps 41–19 replaced; the card had 42–19)
-      { program: 'Field Hockey', record: '48–20–1', pct: 0.706 },
+      { program: 'Field Hockey', record: '48–20–1', pct: 0.706, period: { from: '2023–24', to: '2025–26' } },
       // womens-basketball 13-12 · 17-9 · 22-7 (matches MaxPreps)
-      { program: 'Girls Basketball', record: '52–28', pct: 0.65 },
+      { program: 'Girls Basketball', record: '52–28', pct: 0.65, period: { from: '2023–24', to: '2025–26' } },
       // baseball 12-13 · 18-6 · 14-12 (MaxPreps 44–31–1 replaced: the school prints no tie)
-      { program: 'Baseball', record: '44–31', pct: 0.587 },
+      { program: 'Baseball', record: '44–31', pct: 0.587, period: { from: '2023–24', to: '2025–26' } },
       // football 2-7 · 8-3 · 7-4 (MaxPreps 17–15 replaced). VERIFY: the 2023 page lists
       // the Oct 27 game at Providence Day with no score, so it counts 9 games, not 10.
-      { program: 'Football', record: '17–14', pct: 0.548 },
+      { program: 'Football', record: '17–14', pct: 0.548, period: { from: '2023–24', to: '2025–26' } },
       // mens-basketball 14-14 · 12-14 · 19-10 (matches MaxPreps)
-      { program: 'Boys Basketball', record: '45–38', pct: 0.542 },
+      { program: 'Boys Basketball', record: '45–38', pct: 0.542, period: { from: '2023–24', to: '2025–26' } },
     ],
     seasonDetail: [
       {

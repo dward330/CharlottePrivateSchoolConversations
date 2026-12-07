@@ -1,5 +1,5 @@
 # Carmel Christian School — Sports
-> Distilled from 6 source document(s) in `source-material/sports/carmel-christian/`. Auto-extracted full text, lightly cleaned. Rebuilt 2026-11-23.
+> Distilled from 6 source document(s) in `source-material/sports/carmel-christian/`. Auto-extracted full text, lightly cleaned. Rebuilt 2026-12-06.
 **Documents:** 247Sports Recruiting Rankings, College Commitments 2024-2026, College Commitments Class of 2027, Redesign Research 2026, Varsity Roster Cross-Reference 2026, Wells Fargo Cup Standings 2020-2026
 
 
@@ -449,6 +449,17 @@ named. Thin card — TO VERIFY (capital-campaign pages, campus map, Form 990).
  cards 5 and 6.
 - Pro alumni: none confirmed (Cade Tyson is a draft prospect, not yet pro).
 
+## Method
+
+### Re-verification 2026-12-06 (plan consistency7, win-% bar periods)
+
+Win-% bar periods (user request, 2026-12-06). The boys soccer 4A title story (S8,
+https://www.highschoolot.com/story/carmel-christian-beats-rabun-gap-to-win-4a-soccer-title/19375567/,
+now redirecting to https://www.highschoolot.com/archive/19375567/) carries
+"datePublished":"2020-11-08T01:33:28+00:00", so the 14–1 title season is fall 2020, the 2020–21
+season. The Winning Record matrix shows that title in its "2019–20 finals" column, which does not
+match; not changed here. Boys basketball 26–3 is 2021–22; girls soccer 14–5 is 2025–26.
+
 
 ---
 
@@ -764,6 +775,7 @@ Within the six Cup seasons the brackets give Carmel Christian three team state t
 - https://www.carmelchristianathletics.org/inside-athletics/next-steps/
 - https://www.carmelchristianathletics.org/inside-athletics/next-steps/`
 - https://www.carmelchristianathletics.org/spring-teams/tennis-boys/
+- https://www.highschoolot.com/archive/19375567/
 - https://www.highschoolot.com/story/carmel-christian-beats-rabun-gap-to-win-4a-soccer-title/19375567/
 - https://www.highschoolot.com/story/christ-school-edges-carmel-christian-for-ncisaa-4a-boys-basketball-title/20736737/
 - https://www.highschoolot.com/story/north-carolina-high-school-baseball-recruiting-tracker/21296816/

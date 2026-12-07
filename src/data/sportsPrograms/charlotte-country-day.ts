@@ -191,12 +191,12 @@ export const charlotteCountryDay: SportsProgram = {
     didNotWin:
       'In 2025–26: girls swimming and boys lacrosse, both lost as runner-up (Providence Day and Durham Academy) · girls cross country, girls track, boys tennis and boys lacrosse (Durham Academy) · volleyball (North Raleigh Christian) · girls lacrosse, girls soccer and football (Providence Day) · both golf titles and wrestling (Charlotte Latin) · baseball (Charlotte Christian) · girls basketball (Cannon) · boys basketball (Forsyth Country Day).',
     bars: [
-      { program: 'Field Hockey', record: '20–1', pct: 0.952, tag: "'25–26" },
-      { program: 'Boys Lacrosse', record: '19–3', pct: 0.864, tag: "'25–26" },
-      { program: 'Girls Lacrosse', record: '18–4', pct: 0.818, tag: "'25–26" },
-      { program: 'Boys Soccer', record: '12–7', pct: 0.632, tag: "'25–26" },
-      { program: 'Football', record: '6–4', pct: 0.6, tag: "'25–26" },
-      { program: 'Volleyball', record: '13–9', pct: 0.591, tag: "'25–26" },
+      { program: 'Field Hockey', record: '20–1', pct: 0.952, period: { from: '2025–26' } },
+      { program: 'Boys Lacrosse', record: '19–3', pct: 0.864, period: { from: '2025–26' } },
+      { program: 'Girls Lacrosse', record: '18–4', pct: 0.818, period: { from: '2025–26' } },
+      { program: 'Boys Soccer', record: '12–7', pct: 0.632, period: { from: '2025–26' } },
+      { program: 'Football', record: '6–4', pct: 0.6, period: { from: '2025–26' } },
+      { program: 'Volleyball', record: '13–9', pct: 0.591, period: { from: '2025–26' } },
     ],
     seasonDetail: [
       {
