@@ -180,7 +180,9 @@ export const davidsonDay: SportsProgram = {
         cells: [
           { result: 'STATE', record: '24–4–2' },
           { result: 'STATE', record: '24–4' },
-          { result: 'RUNNER-UP', record: '18–11' },
+          // No record: 18–11 was the 18-10 bracket record plus the final loss, a
+          // computed figure (plan consistency7 review, the LAT-W1 rule).
+          { result: 'RUNNER-UP' },
         ],
         note: 'Lost the 2025 final 1–3 to Wake Christian; won again in fall 2026',
       },

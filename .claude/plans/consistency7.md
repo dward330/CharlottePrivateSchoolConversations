@@ -468,3 +468,126 @@ user's English review.**
   clause as the CCHS-W2 row says. Never type a count that has not been confirmed.
 - **R13 on Catholic's NCHSAA card** (the published top only). **Default:** run it there; if it
   flags a row, treat it as a finding and report it rather than exempting the school.
+
+## Implementation notes
+
+Phase 1 built 2026-12-06 on `fix/consistency7` (commits `79de486a` research, `321a70b7` build,
+`d407772d` design re-capture). Every outside value was re-opened the same day; where the scan's
+own reading was from earlier the same day (Charlotte Christian's directory and Upper School
+page, the Country Day and Davidson Day brackets, the PD endowment capture) it was inside the
+7-day freshness window and was not fetched again.
+
+### Deviations from the plan, and why
+
+- **LAT-W1 moved four more bars, and the volleyball and field hockey cells.** The school's own
+  schedule pages (clshawks.com, curl, HTTP 200) differ from MaxPreps on four of the six bars,
+  not one: volleyball 58–17 (was 60–19), field hockey 48–20–1 (was 42–19), baseball 44–31 (was
+  44–31–1; the school prints no tie), football 17–14 (was 17–15). Girls and boys basketball
+  match. By the standing rule the school's figures win. The win % keeps the old formula,
+  W ÷ (W + L) with ties left out (it reproduced every existing bar), and the bars stay highest
+  first, so football (.548) now sits above boys basketball (.542). The volleyball '23–24 and
+  '24–25 cells (12–9, 17–6), the field hockey '24–25 cell (15–9) and the volleyball season
+  detail restate the same seasons, so they moved too, or the bar would no longer be the sum of
+  its cells. **One caveat for the user:** the school's 2023 football page lists the Oct 27 game
+  at Providence Day with no score, so its "2-7" counts nine games where MaxPreps counts ten.
+  The ruling is applied as written; the bar carries a dev comment.
+- **X2 · CCD-W2 says 70, not 72.** Country Day's 72 rows hold 70 distinct titles: two camps
+  have a separate "· four-day week" row. So the intro reads "70 of the roughly 75 distinct camp
+  titles are listed below, in 72 rows (two camps have a separate four-day-week row)". R3 now
+  reads "of the roughly M" and folds a "· four-day week" row into its title, so it checks
+  this (it would otherwise have matched neither intro, and the plan expected it to run).
+- **X3 reached 7 more rows at Country Day.** R14 found seven Country Day camps whose own desc
+  prices "the four-day weeks" ($230) under a "M–F" label (BUCS Soccer, Pickle Pros, Fun with
+  Chess, Pop Vocals, Sports Spectacular, Ready Set Tumble, Kids Adventure Art). Each lists June
+  15–18 or June 29–July 2, the two short weeks. They are the ruled X3 class, so they got the
+  same fix, in the file's own shorthand: "M–F · M–Th in 4-day wks".
+- **R14's trigger is "in the four-day …".** "In a four-day one" (Providence Day's Jewelry
+  Workshop, whose only listed session is a five-day week) and "a four-day version runs …"
+  (Trinity's STEM Champions, settled in round 6) describe a session the row does not list.
+  Labels that already say so ("4-day wk", "4 days", "4 or 5 days") pass.
+- **CCHS-W2 used the plan's default.** NCHSAA's women's tennis page last changed 2026-10-28,
+  before the Oct 30–31 dual-team finals, and links only pre-tournament brackets; football's
+  final is in December. So the headline dates the four: "79 state championships since 2000 —
+  four in winter and spring 2026, then fall titles in girls golf and boys soccer." The two
+  NCHSAA 2026 sources were added to the Winning Record card.
+- **CAR-W1 read the live page, not the PDF.** The 2026–27 MS Electives guide renders in
+  Chrome's viewer with no text layer. Its live HTML twin, "Electives - Middle School"
+  (uREC_ID=587932), lists the same 2026–27 slate, and the standing rule prefers the live page.
+  The rebuild was bigger than the plan's three rows: Pilates, Digital Photography, Dance
+  Foundations, Life Skills, Sports Science, Problem Solvers, the generic STEM row, Food
+  Traveler and Creative Writing are gone; Ignite the Sound, Musical Theatre, Learning CAD
+  through Tinkercad, STEM - Computer Science for Innovators and Thinkers, Coding, the two Bible
+  Study sections, Newspaper, STEM - Science of Technology and STEM - Medical Detectives are
+  new. 46 → 47 MS courses (24 core + 23 electives). The core departments stay on the 2024-25
+  guide (the live core page now links only the book), and the teaser says so. The card keeps
+  one source link (the older curriculum page): `Division` has a single `sourceUrl`.
+  check:matrices then failed the Compare arts claim "Digital Photography" as an MS course, so
+  that MS cell went.
+- **CCHS-W1 also moved the Compare clubs matrix.** check:matrices failed four Catholic club
+  overrides naming clubs no longer listed; they now name the 2026–27 clubs. The catalog's 61
+  notes are plain-language paraphrases of each club's own description (the hook flagged the
+  school's long sentences), and the 27 clubs with no description yet say so. Affinity &
+  Identity lists 7 groups (Spanish, Legacy, Morgan's Message, Alopecia and Food and Friends are
+  off the directory). Mock Trial and Moot Court are a new row on Academic & Competitive.
+- **PD-W6 wording.** Each card names the capstone, then says "The course catalog lists the
+  capstone as Global Leadership (Advanced)." The plan's nested parenthetical made the GE
+  headline and the Compare qual fail the plain-language hook.
+- **PD-W3.** The live page's 178 bold against our 182: 1 added (Stevenson), 5 removed, 177
+  unchanged. All eight Ivies and every less selective college the card names stay bold.
+- **CAN-W6** went on the end of Cannon's matrix rather than mid-table, so no overlay path moves.
+- **CCHS-W3 says "has taught", not "has led theatre".** The faculty page's sentence is "Mr.
+  Riter has been teaching at Charlotte Catholic for 12 years", so the attributed clause keeps its
+  verb: "Marcus Riter has taught at CCHS for twelve years, as his faculty page puts it."
+
+### Restatement sweep (step 7)
+
+Grepped in the fresh page dumps (built from the Phase 1 tree) and in `metricValues.ts`, the club
+and course modules, `artsMatrix.ts`, `clubsMatrix.ts`, the faith modules and the records. "Old"
+is what was searched for and is gone unless the row says otherwise.
+
+| ID | new form found at | old form left |
+|---|---|---|
+| PD-W1 | College Support tile, chip, Verdict ("82% of seniors offered merit scholarships or academic honors") | none ("82% honored", "$21M+ in merit" gone) |
+| PD-W2 | the four chips ("Class of 2025: …"), Verdict ("in the Class of 2025, …") | none |
+| PD-W3 | header comment, headline, `collegesTotal`, the "less selective" box, verify flag; 178 `enrolling` rows | none ("one or more" only in the dev flag quoting the profile) |
+| PD-W4 | Global Exposure ask; Source URLs record L119 | none |
+| PD-W5 | College Support Verdict | none ("754 Upper Schoolers" gone; 754 left only in a dev flag) |
+| PD-W6 | Global Exposure headline, College Support Lever 1, Compare `travel-credential` qual | none |
+| PD-W7 | Applicant's Edge ("68% of Upper School teachers"), new verify flag, new source link | none ("81%" only in the dev flag) |
+| PD-W8 | Sports pipeline text | none |
+| LAT-W1 | matrix (19–5–1), bars (58–17, 48–20–1, 52–28, 44–31, 17–14, 45–38), volleyball detail, record L48/L59 | none (42–19, 60–19, 17–15, 44–31–1, 17–5, 13–11 gone) |
+| CAN-W2/W3/W4/W8 | pipeline, coaching kicker and headline, roster note | none |
+| CAN-W5 | Cup headline "Best finish: 4th in NCISAA 4A, in 2020–21 and 2023–24." | Compare `cup-best` qual unchanged by design |
+| CC-W1 | Theatre, Music, Verdict headline and ask; directory source link on three cards | none ("anywhere on the school’s pages", "entirely unpublished" gone) |
+| CC-W3/W4/W5 | Applicant's Edge; Global Exposure ask; MS electives teaser | none |
+| CCHS-W1 | Affinity headline, subhead, umbrella, groups, three strips, count flag; Service tile (12); not-a-club flag; Club Catalog (61 rows, verdict, hint, source); clusters (Speech and Debate, STEM, new Mock Trial and Moot Court row); Applicant's Edge; Compare `us-organizations` value, comment and qual; Compare clubs matrix overrides | none ("76 clubs", "23 of the 76", "4 of 76", "76-club" gone) |
+| CCHS-W2 | headline, girls golf and boys soccer 2026 cells and notes, two NCHSAA sources | none |
+| CCHS-W3 | Theatre text and faculty line | none |
+| COV-W1 | Faith verify note; ask removed | none |
+| CAR-W1 | MS electives (three groups), teaser; Compare arts matrix (MS photography cell removed) | none ("2024-25 … Guide, which", Pilates, Dance Foundations, Food Traveler gone) |
+| HG-W1 | Admissions records row | none |
+| TRI-W1 | three enrichment rows ("—") | none |
+| TRI-W2 | Trinity and Prep honors table header "Program"; Providence Day still "Society" | none |
+| X1 | CCD Girls Lacrosse row; DD Girls Lacrosse and Boys Swimming rows and `didNotWin`; Cannon Girls Track & Field row | none |
+| X2 | Cannon and Country Day camp intros | none ("76 of the 251", "72 of the 132" gone) |
+| X3 | 8 Charlotte Christian, 5 Cannon and 7 Country Day day labels | none (R14 at 0) |
+| X4 | Gaston Day and Cannon roster notes | none |
+
+### Checks (Phase 1)
+
+`npx tsc -b` clean. `npm run build` stops at `check:live`, as planned until Phase 2; every gate
+before it passes (check:consistency with R13 and R14, check:cup with the two new
+`bestFinishSeasons` asserts, check:matrices, check:faithrows, check:schema, check:spelling,
+check:flags, check:seo), and each later gate passes on its own (check:chrome, check:runtime,
+check:moneytext, check:dates, check:spans, check:news, check:photos, check:cardlink,
+check:quals). `coverage:floor` unchanged (Davidson Day 34/46). Negative tests: removing
+Country Day's Girls Lacrosse row fails R13 with two lines; reverting one Charlotte Christian
+label fails R14; both files restored byte for byte. `--report`: no `all-commits-2426` member;
+R8 48 → 41 groups. Plain-language hook clean on every edited data file. Name screen on the
+diff: 0 new hits (two content-file matches are identical on `main`). Headless probe at 1280
+and 360px over every changed card: all present, no overflow; `audit:mobile -- --all`: no
+broken card, no overflow. Design: Clubs file designed first and re-captured from `321a70b7`,
+`design:verify` ✓ both times.
+
+check:metrics exits 1 on pre-existing findings only (news-board records, one podcast subtopic,
+topic coverage gaps).

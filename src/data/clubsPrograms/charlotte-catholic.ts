@@ -74,7 +74,7 @@ export const charlotteCatholic: ClubsProgram = {
       },
       {
         title: 'Advisors are named, rooms are published',
-        text: 'Every one of the 61 entries lists a staff advisor, and all but three list a meeting room. That is an unusual amount of published detail about how clubs run. The list also gives a family a practical way to ask who actually runs a group.',
+        text: 'Every one of the 61 entries lists a staff advisor, and all but four list a meeting room. That is an unusual amount of published detail about how clubs run. The list also gives a family a practical way to ask who actually runs a group.',
       },
     ],
     leadership:

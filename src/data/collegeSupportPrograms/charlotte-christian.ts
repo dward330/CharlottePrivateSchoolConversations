@@ -647,7 +647,7 @@ export const charlotteChristian: CollegeSupportProgram = {
         glyph: '◆',
         items: [
           '**Academic Conservatory** — the school’s strongest published credential. Importantly, it is **noted on the transcript**, so it reaches the admissions reader rather than appearing only on a résumé. The 2026–27 profile names six areas: Math and Science; Fine Arts; Bible, Philosophy & Religion; English; Social Studies; World Languages. **20% of the Class of 2026** earned at least one distinction.',
-          '**Winterim / January Term** — a required credit every year (0.25 per year toward graduation). It offers internships, travel and job shadowing. The job-shadowing part is small: only about seven placements are published.',
+          '**Winterim** (the transcript’s January Term credit) — a required credit every year (0.25 per year toward graduation). It offers internships, travel and job shadowing. The job-shadowing part is small: only about seven placements are published.',
           '**Junior Seminar** — a required, graded half-credit course containing a mock admission committee and two mandatory college visits. Structurally stronger than the optional evening programming most schools offer.',
           '**Athletic recruiting at scale** — 21 signees in the Class of 2025, roughly 22% of a 94-student class, with athletic scholarships at Florida State, Queens, Wake Forest, Kentucky and New Hampshire.',
           '**Seal of Biliteracy** — started in 2019 and awarded for passing a skills exam in two languages. The share earning it fell from 11% of the Class of 2021 to 4% of the Class of 2024. It then rose to 7% of the Class of 2026.',

@@ -735,7 +735,9 @@ for (const [slug, prog] of Object.entries(data.summer)) {
   for (const c of prog.catalog?.camps ?? []) {
     const desc = String(c.desc ?? '')
     if (!/\bin the (?:four|4)-day\b/i.test(desc) || c.dayLabel == null) continue
-    if (/Th|\b4\b|four/i.test(String(c.dayLabel))) continue
+    // Case-sensitive on purpose: "Th" is Thursday, never the "th" in "both" or
+    // "through" (plan consistency7 review).
+    if (/\bTh|\b4\b|\bfour\b/.test(String(c.dayLabel))) continue
     add('R14', slug, `camp "${c.name}": desc prices or places it in the four-day week, but dayLabel is "${c.dayLabel}"`)
   }
 }
