@@ -1439,6 +1439,17 @@ https://www.maxpreps.com/nc/charlotte/charlotte-christian-knights/basketball/his
 = 16–6 (2024–25) + 9–9 (2025–26). Football: Estep 138–42 over the 2007 to 2022 seasons (16), James
 22–14 over 2023 to 2025 (3). Baseball 28–7 is 2025–26.
 
+### Re-verification 2026-12-06 (plan consistency7, three-season win-% bars)
+
+The user asked (2026-12-06) that every win-% bar cover at least the last three complete seasons, 2023–24 to 2025–26, with ties counted half. The school's own published season record wins where it has one; the school's athletics pages checked publish only the current schedule (or refused scripted and Chrome access), so the rest are MaxPreps (history pages by curl, HTTP 200; per-season schedule pages read in Claude in Chrome where the history table shows 0-0). Every MaxPreps season that overlaps a Winning Record cell matches it.
+
+Sources: https://www.maxpreps.com/nc/charlotte/charlotte-christian-knights/{baseball,softball,basketball}/history/.
+
+- Baseball 22-8 · 26-6 · 28-7 = 76–21 (.784)
+- Softball 9-8 · 16-6 · 9-9 = 34–23 (.596)
+- Boys basketball 5-23 · 7-20 · 17-14 = 29–57 (.337)
+- Football (James era) = the card's 8–4 · 7–4 · 7–6 = 22–14 (.611); the Estep era stays as a highlight bar
+
 
 ---
 
@@ -2068,6 +2079,7 @@ Compiled June 17, 2026. Sources cited inline and listed at end of each document.
 - https://www.maxpreps.com/nc/charlotte/charlotte-christian-knights/basketball/girls/
 - https://www.maxpreps.com/nc/charlotte/charlotte-christian-knights/basketball/history/
 - https://www.maxpreps.com/nc/charlotte/charlotte-christian-knights/football/
+- https://www.maxpreps.com/nc/charlotte/charlotte-christian-knights/{baseball,softball,basketball}/history/
 - https://www.maxpreps.com/news/Jm-4cT2SiE6sJqN-Lnk7Bw/stephen-curry-has-jersey-retired-at-charlotte-christian-high-school.htm
 - https://www.maxpreps.com/news/tgHbpWvfmE2DfgT_6iiGLQ/2025-north-carolina-preseason-maxpreps-top-25-high-school-football-rankings.htm
 - https://www.milb.com/player/dj-layton-816152

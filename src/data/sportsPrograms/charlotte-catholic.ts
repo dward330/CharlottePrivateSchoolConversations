@@ -224,11 +224,16 @@ export const charlotteCatholic: SportsProgram = {
     ],
     didNotWin:
       'The rows above are the programs with a documented result in this window. CCHS does not publish a season-by-season list of titles, so a blank cell means "no title found for that year", not a verified loss. The 79-title total since 2000 is the school’s own figure and spans far more sports than the nine shown here.',
+    // Last three complete seasons, 2023–24 to 2025–26, for every sport (user, 2026-12-06,
+    // plan consistency7); ties count half. The school's own published figure wins where
+    // it has one; otherwise MaxPreps. Sources per bar below; records in source-material.
     bars: [
-      { program: 'Boys lacrosse', record: '21–3', pct: 0.875, period: { from: '2025–26' }, tag: 'STATE' },
-      { program: 'Baseball', record: '22–6–1', pct: 0.776, period: { from: '2024–25' } },
-      { program: 'Baseball', record: '23–10', pct: 0.697, period: { from: '2023–24' } },
-      { program: 'Football', record: '7–5', pct: 0.583, period: { from: '2025–26' } },
+      // 22-1 + 16-8 + 21-3 (MaxPreps).
+      { program: 'Boys lacrosse', record: '59–12', pct: 0.831, period: { from: '2023–24', to: '2025–26' } },
+      // 23-10 + 22-6-1 + 23-5 (MaxPreps; 2023–24 and 2024–25 = the old bars).
+      { program: 'Baseball', record: '68–21–1', pct: 0.761, period: { from: '2023–24', to: '2025–26' } },
+      // 9-4 + 9-3 + 7-5 (MaxPreps; 2025–26 = card).
+      { program: 'Football', record: '25–12', pct: 0.676, period: { from: '2023–24', to: '2025–26' } },
     ],
     seasonDetail: [
       {

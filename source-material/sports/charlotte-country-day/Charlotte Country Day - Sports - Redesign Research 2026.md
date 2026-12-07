@@ -220,3 +220,16 @@ columns). Both finals re-opened in the NCISAA archive:
 
 The brackets print only the record going into each round, so no season record is typed for a
 runner-up cell.
+
+### Re-verification 2026-12-06 (plan consistency7, three-season win-% bars)
+
+The user asked (2026-12-06) that every win-% bar cover at least the last three complete seasons, 2023–24 to 2025–26, with ties counted half. The school's own published season record wins where it has one; the school's athletics pages checked publish only the current schedule (or refused scripted and Chrome access), so the rest are MaxPreps (history pages by curl, HTTP 200; per-season schedule pages read in Claude in Chrome where the history table shows 0-0). Every MaxPreps season that overlaps a Winning Record cell matches it.
+
+Sources: https://www.maxpreps.com/nc/charlotte/charlotte-country-day-school-buccaneers/{field-hockey,lacrosse,lacrosse/girls,soccer,football,volleyball}/history/ (charlottecountryday.org answers 403 and is not on Chrome's allowed list).
+
+- Field hockey 16-5 · 15-4 · 20-1 = 51–10 (.836)
+- Boys lacrosse 15-8 · 19-7 · 19-3 = 53–18 (.746)
+- Girls lacrosse 14-8 · 18-7 · 18-4 = 50–19 (.725)
+- Boys soccer 13-8-1 · 17-4-1 · 12-7 = 42–19–2 (.683)
+- Volleyball 13-11 · 20-3 · 13-9 = 46–23 (.667)
+- Football 4-7 · 4-7 · 6-4 = 14–18 (.438)

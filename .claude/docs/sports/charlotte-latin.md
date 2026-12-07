@@ -1280,6 +1280,10 @@ season the label names (fall 2023 for football and volleyball 2023-24, spring 20
  figures too: volleyball 12–9 and 17–6 ('23–24, '24–25), field hockey 15–9 ('24–25) and 19–5–1
  ('25–26).
 
+### Re-verification 2026-12-06 (plan consistency7, three-season win-% bars)
+
+Ties now count half at every school, as the school's own pages compute it ("19-5-1", PCT .780): field hockey 48–20–1 is (48 + 0.5) ÷ 69 = .703 (was .706). No other Latin bar has a tie.
+
 
 ---
 

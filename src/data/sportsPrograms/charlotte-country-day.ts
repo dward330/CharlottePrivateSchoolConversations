@@ -190,13 +190,22 @@ export const charlotteCountryDay: SportsProgram = {
     ],
     didNotWin:
       'In 2025–26: girls swimming and boys lacrosse, both lost as runner-up (Providence Day and Durham Academy) · girls cross country, girls track, boys tennis and boys lacrosse (Durham Academy) · volleyball (North Raleigh Christian) · girls lacrosse, girls soccer and football (Providence Day) · both golf titles and wrestling (Charlotte Latin) · baseball (Charlotte Christian) · girls basketball (Cannon) · boys basketball (Forsyth Country Day).',
+    // Last three complete seasons, 2023–24 to 2025–26, for every sport (user, 2026-12-06,
+    // plan consistency7); ties count half. The school's own published figure wins where
+    // it has one; otherwise MaxPreps. Sources per bar below; records in source-material.
     bars: [
-      { program: 'Field Hockey', record: '20–1', pct: 0.952, period: { from: '2025–26' } },
-      { program: 'Boys Lacrosse', record: '19–3', pct: 0.864, period: { from: '2025–26' } },
-      { program: 'Girls Lacrosse', record: '18–4', pct: 0.818, period: { from: '2025–26' } },
-      { program: 'Boys Soccer', record: '12–7', pct: 0.632, period: { from: '2025–26' } },
-      { program: 'Football', record: '6–4', pct: 0.6, period: { from: '2025–26' } },
-      { program: 'Volleyball', record: '13–9', pct: 0.591, period: { from: '2025–26' } },
+      // 16-5 + 15-4 + 20-1 (MaxPreps).
+      { program: 'Field Hockey', record: '51–10', pct: 0.836, period: { from: '2023–24', to: '2025–26' } },
+      // 15-8 + 19-7 + 19-3 (MaxPreps).
+      { program: 'Boys Lacrosse', record: '53–18', pct: 0.746, period: { from: '2023–24', to: '2025–26' } },
+      // 14-8 + 18-7 + 18-4 (MaxPreps).
+      { program: 'Girls Lacrosse', record: '50–19', pct: 0.725, period: { from: '2023–24', to: '2025–26' } },
+      // 13-8-1 + 17-4-1 + 12-7 (MaxPreps).
+      { program: 'Boys Soccer', record: '42–19–2', pct: 0.683, period: { from: '2023–24', to: '2025–26' } },
+      // 13-11 + 20-3 + 13-9 (MaxPreps).
+      { program: 'Volleyball', record: '46–23', pct: 0.667, period: { from: '2023–24', to: '2025–26' } },
+      // 4-7 + 4-7 + 6-4 (MaxPreps).
+      { program: 'Football', record: '14–18', pct: 0.438, period: { from: '2023–24', to: '2025–26' } },
     ],
     seasonDetail: [
       {

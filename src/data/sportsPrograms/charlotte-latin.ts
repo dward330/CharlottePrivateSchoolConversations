@@ -230,12 +230,13 @@ export const charlotteLatin: SportsProgram = {
     // Three-season records ('23–24 to '25–26) summed from each sport's own schedule
     // page on clshawks.com ("Season Record Overall"), read 2026-12-06. The school's
     // figures win over MaxPreps by the user's standing rule (plan consistency7,
-    // LAT-W1). pct = W ÷ (W + L), ties left out, as before. Highest first.
+    // LAT-W1). Ties count half, as on the school's own pages
+    // (19-5-1 is .780 there) and at every other school. Highest first.
     bars: [
       // womens-volleyball 12-9 · 17-6 · 29-2 (MaxPreps 60–19 replaced)
       { program: 'Volleyball', record: '58–17', pct: 0.773, period: { from: '2023–24', to: '2025–26' } },
       // field-hockey 14-6 · 15-9 · 19-5-1 (MaxPreps 41–19 replaced; the card had 42–19)
-      { program: 'Field Hockey', record: '48–20–1', pct: 0.706, period: { from: '2023–24', to: '2025–26' } },
+      { program: 'Field Hockey', record: '48–20–1', pct: 0.703, period: { from: '2023–24', to: '2025–26' } },
       // womens-basketball 13-12 · 17-9 · 22-7 (matches MaxPreps)
       { program: 'Girls Basketball', record: '52–28', pct: 0.65, period: { from: '2023–24', to: '2025–26' } },
       // baseball 12-13 · 18-6 · 14-12 (MaxPreps 44–31–1 replaced: the school prints no tie)

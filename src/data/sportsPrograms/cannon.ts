@@ -186,11 +186,18 @@ export const cannon: SportsProgram = {
     ],
     didNotWin:
       'In 2025–26: football, girls soccer, girls lacrosse and girls swimming (Providence Day) · boys basketball (Forsyth Country Day) · softball, in the D1 series (Covenant Day) · baseball (Charlotte Christian) · volleyball (North Raleigh Christian) · both golf titles and wrestling (Charlotte Latin) · girls tennis and field hockey (Charlotte Country Day) · boys soccer, boys XC and boys track (Christ School) · boys lacrosse, boys tennis, girls XC and girls track (Durham Academy).',
+    // Last three complete seasons, 2023–24 to 2025–26, for every sport (user, 2026-12-06,
+    // plan consistency7); ties count half. The school's own published figure wins where
+    // it has one; otherwise MaxPreps. Sources per bar below; records in source-material.
     bars: [
-      { program: 'Volleyball', record: '23–2', pct: 0.92, period: { from: '2023–24' } },
-      { program: 'Boys Lacrosse', record: '19–3', pct: 0.864, period: { from: '2023–24' } },
+      // 23-7 + 26-7 + 25-6 (card cells = MaxPreps).
       { program: 'Girls Basketball', record: '74–20', pct: 0.787, period: { from: '2023–24', to: '2025–26' } },
-      { program: 'Boys Basketball', record: '31–25', pct: 0.554, period: { from: '2024–25', to: '2025–26' } },
+      // 23-2 + 15-8 + 7-14 (MaxPreps).
+      { program: 'Volleyball', record: '45–24', pct: 0.652, period: { from: '2023–24', to: '2025–26' } },
+      // 25-10 + 15-12 + 16-13 (MaxPreps; 2024–25 and 2025–26 = card cells).
+      { program: 'Boys Basketball', record: '56–35', pct: 0.615, period: { from: '2023–24', to: '2025–26' } },
+      // 19-3 + 7-12 + 4-16 (MaxPreps).
+      { program: 'Boys Lacrosse', record: '30–31', pct: 0.492, period: { from: '2023–24', to: '2025–26' } },
     ],
     seasonDetail: [
       {

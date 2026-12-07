@@ -249,7 +249,6 @@ export const davidsonDay: SportsProgram = {
     didNotWin:
       'In 2025–26: volleyball (Wake Christian) · girls soccer (Gaston Christian) · boys basketball (Greensboro Day, which also eliminated Davidson Day in the semifinal) · both cross country titles (GRACE Christian of Raleigh) · boys soccer (Trinity Academy eliminated the Patriots in the quarterfinals) · girls lacrosse (Asheville School, in the final).',
     bars: [
-      { program: 'Boys Basketball', record: '30–1', pct: 0.968, period: { from: '2019–20' }, tag: 'PEAK' },
       // Seasons 2021–22 to 2025–26: MaxPreps 20-5, 25-9, 24-4-2, 24-4 and 18-11 (the
       // 2025-26 schedule page prints 18-11, final included; its history table shows 0-0).
       { program: 'Volleyball', record: '111–33–2', pct: 0.767, period: { from: '2021–22', to: '2025–26' } }, // ties count half: (111 + 1) ÷ 146
@@ -257,6 +256,8 @@ export const davidsonDay: SportsProgram = {
       // 2026-12-06): 2021–22 to 2025–26, through the last full season (user, 2026-12-06).
       { program: 'Boys Soccer', record: '71–28–1', pct: 0.715, period: { from: '2021–22', to: '2025–26' } }, // ties count half: (71 + 0.5) ÷ 100
       { program: 'Boys Basketball', record: '69–31', pct: 0.69, period: { from: '2023–24', to: '2025–26' } },
+      // Highlight bar: the program's 2019–20 peak season, beside the 3-season record.
+      { program: 'Boys Basketball', record: '30–1', pct: 0.968, period: { from: '2019–20' }, tag: 'PEAK' },
     ],
     seasonDetail: [
       {

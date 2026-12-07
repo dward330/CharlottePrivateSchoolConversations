@@ -202,3 +202,16 @@ Read in Claude in Chrome (scripted fetches to cannonschool.org return 403).
   entering his eleventh season at Cannon and his sixth season as Director of the girls basketball
   program. Previously, he spent five seasons with the Cannon boys basketball program". The page is
   undated, so the card dates his start ("since 2015–16") rather than counting seasons (CAN-W3).
+
+## Method
+
+### Re-verification 2026-12-06 (plan consistency7, three-season win-% bars)
+
+The user asked (2026-12-06) that every win-% bar cover at least the last three complete seasons, 2023–24 to 2025–26, with ties counted half. The school's own published season record wins where it has one; the school's athletics pages checked publish only the current schedule (or refused scripted and Chrome access), so the rest are MaxPreps (history pages by curl, HTTP 200; per-season schedule pages read in Claude in Chrome where the history table shows 0-0). Every MaxPreps season that overlaps a Winning Record cell matches it.
+
+Sources: https://www.maxpreps.com/nc/concord/cannon-cougars/{volleyball,lacrosse,basketball,basketball/girls}/history/ (athletics.cannonschool.org answers 403 and is not on Chrome's allowed list).
+
+- Volleyball 23-2 · 15-8 · 7-14 = 45–24 (.652)
+- Boys lacrosse 19-3 · 7-12 · 4-16 = 30–31 (.492)
+- Girls basketball 23-7 · 26-7 · 25-6 = 74–20 (.787)
+- Boys basketball 25-10 · 15-12 · 16-13 = 56–35 (.615)

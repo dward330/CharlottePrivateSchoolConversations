@@ -190,7 +190,8 @@ export const providenceDay: SportsProgram = {
       // 24–1–1 (2023–24) + 22–2–1 (2024–25, MaxPreps, read in Chrome 2026-12-06) + 18–4–1
       // (2025–26). Ties count half, as before: (64 + 1.5) ÷ 74.
       { program: 'Girls Soccer', record: '64–7–3', pct: 0.885, period: { from: '2023–24', to: '2025–26' } },
-      { program: 'Girls Lacrosse', record: '33–9', pct: 0.786, period: { from: '2024–25', to: '2025–26' } },
+      // 14-6 (2023–24, MaxPreps girls lacrosse history) + 20–1 + 13–8 (card cells).
+      { program: 'Girls Lacrosse', record: '47–15', pct: 0.758, period: { from: '2023–24', to: '2025–26' } },
       { program: 'Boys Basketball', record: '72–23', pct: 0.758, period: { from: '2023–24', to: '2025–26' } },
     ],
     seasonDetail: [

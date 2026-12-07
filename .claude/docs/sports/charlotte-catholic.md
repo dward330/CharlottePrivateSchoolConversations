@@ -647,6 +647,16 @@ Fall 2026 NCHSAA results, read 2026-12-06 from the association's own pages:
  winter and spring 2026, before the fall titles in girls golf and boys soccer. 79 stays the school's
  own figure.
 
+### Re-verification 2026-12-06 (plan consistency7, three-season win-% bars)
+
+The user asked (2026-12-06) that every win-% bar cover at least the last three complete seasons, 2023–24 to 2025–26, with ties counted half. The school's own published season record wins where it has one; the school's athletics pages checked publish only the current schedule (or refused scripted and Chrome access), so the rest are MaxPreps (history pages by curl, HTTP 200; per-season schedule pages read in Claude in Chrome where the history table shows 0-0). Every MaxPreps season that overlaps a Winning Record cell matches it.
+
+Sources: https://www.maxpreps.com/nc/charlotte/charlotte-catholic-cougars/{lacrosse,baseball,football}/history/ (charlottecatholic.org/athletics links no results).
+
+- Boys lacrosse 22-1 · 16-8 · 21-3 = 59–12 (.831)
+- Baseball 23-10 · 22-6-1 · 23-5 = 68–21–1 (.761), replacing the two single-season baseball bars
+- Football 9-4 · 9-3 · 7-5 = 25–12 (.676)
+
 
 ---
 
@@ -1041,6 +1051,7 @@ Every row a school on Charlotte Catholic's table needs in `CUP_RECORDS`, all NCH
 - https://www.highschoolot.com/story/these-class-of-2026-north-carolina-players-are-committed-to-out-of-state-division-i-schools/21559634/
 - https://www.maxpreps.com/nc/charlotte/charlotte-catholic-cougars/<sport>/<yy-yy>/roster/
 - https://www.maxpreps.com/nc/charlotte/charlotte-catholic-cougars/football/
+- https://www.maxpreps.com/nc/charlotte/charlotte-catholic-cougars/{lacrosse,baseball,football}/history/
 - https://www.nchsaa.org/2020-2021-3a-football-championship-recap-charlotte-catholic-defense-shines-14-7-win/
 - https://www.nchsaa.org/2020-2021-nchsaa-womens-individual-tennis-state-championship-wraps/
 - https://www.nchsaa.org/2020-2021-wells-fargo-state-cup-winners-recognized/

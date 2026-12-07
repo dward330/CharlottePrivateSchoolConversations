@@ -460,6 +460,17 @@ now redirecting to https://www.highschoolot.com/archive/19375567/) carries
 season. The Winning Record matrix shows that title in its "2019–20 finals" column, which does not
 match; not changed here. Boys basketball 26–3 is 2021–22; girls soccer 14–5 is 2025–26.
 
+### Re-verification 2026-12-06 (plan consistency7, three-season win-% bars)
+
+The user asked (2026-12-06) that every win-% bar cover at least the last three complete seasons, 2023–24 to 2025–26, with ties counted half. The school's own published season record wins where it has one; the school's athletics pages checked publish only the current schedule (or refused scripted and Chrome access), so the rest are MaxPreps (history pages by curl, HTTP 200; per-season schedule pages read in Claude in Chrome where the history table shows 0-0). Every MaxPreps season that overlaps a Winning Record cell matches it.
+
+Sources: https://www.maxpreps.com/nc/matthews/carmel-christian-cougars/basketball/23-24/schedule/ (and 24-25, 25-26), .../soccer/<season>/schedule/ and .../soccer/girls/spring/<season>/schedule/, read in Chrome (the history tables show 0-0). carmelchristianathletics.org embeds only the current Arbiter schedule.
+
+- Boys basketball 18-11 · 18-9 · 14-12 = 50–32 (.610)
+- Boys soccer 7-9 · 10-6 · 9-7-1 = 26–22–1 (.541)
+- Girls soccer 10-8-1 · 13-5 · 14-5 = 37–18–1 (.670)
+- The 2021–22 basketball (26–3) and 2020–21 soccer (14–1) title seasons stay as tagged highlight bars
+
 
 ---
 
@@ -785,6 +796,7 @@ Within the six Cup seasons the brackets give Carmel Christian three team state t
 - https://www.maxpreps.com/nc/charlotte/east-mecklenburg-eagles/basketball/25-26/roster/
 - https://www.maxpreps.com/nc/matthews/carmel-christian-cougars/
 - https://www.maxpreps.com/nc/matthews/carmel-christian-cougars/<sport>/<yy-yy>/roster/`
+- https://www.maxpreps.com/nc/matthews/carmel-christian-cougars/basketball/23-24/schedule/
 - https://www.maxpreps.com/nc/matthews/carmel-christian-cougars/basketball/history/
 - https://www.ncisaa.org/recognition/wells-fargo-cup/current-champions/
 - https://www.ncisaa.org/recognition/wells-fargo-cup/history/

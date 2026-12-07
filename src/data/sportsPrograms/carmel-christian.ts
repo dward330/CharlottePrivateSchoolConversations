@@ -148,11 +148,19 @@ export const carmelChristian: SportsProgram = {
     ],
     didNotWin:
       "Christ School took the boys basketball 4A titles Carmel lost in 2023 (48–53) and 2025 (50–73, as Christ School took three straight titles). Cannon took the 2021 boys basketball final (85–94). Rabun Gap-Nacoochee beat Carmel in the 2021 (1–0) and 2022 (1–0) boys soccer 4A finals, and Coastal Christian beat Carmel in the 2019 3A final. Providence Day shut Carmel out for the 2026 girls soccer 4A title (0–2).",
+    // Last three complete seasons, 2023–24 to 2025–26, for every sport (user, 2026-12-06,
+    // plan consistency7); ties count half. The school's own published figure wins where
+    // it has one; otherwise MaxPreps. Sources per bar below; records in source-material.
     bars: [
+      // 10-8-1 + 13-5 + 14-5 (MaxPreps season pages (Chrome); 2025–26 = card).
+      { program: 'Girls Soccer', record: '37–18–1', pct: 0.67, period: { from: '2023–24', to: '2025–26' } },
+      // 18-11 + 18-9 + 14-12 (MaxPreps season pages (Chrome)).
+      { program: 'Boys Basketball', record: '50–32', pct: 0.61, period: { from: '2023–24', to: '2025–26' } },
+      // 7-9 + 10-6 + 9-7-1 (MaxPreps season pages (Chrome)).
+      { program: 'Boys Soccer', record: '26–22–1', pct: 0.541, period: { from: '2023–24', to: '2025–26' } },
+      // Highlight bars: one past season or era each, beside the 3-season record.
       { program: 'Boys Basketball', record: '26–3', pct: 0.897, period: { from: '2021–22' }, tag: 'STATE' },
-      // The 4A final was Nov 7, 2020 (HighSchoolOT, published 2020-11-08): the 2020–21 season.
       { program: 'Boys Soccer', record: '14–1', pct: 0.933, period: { from: '2020–21' }, tag: 'STATE' },
-      { program: 'Girls Soccer', record: '14–5', pct: 0.737, period: { from: '2025–26' } },
     ],
     seasonDetail: [
       {

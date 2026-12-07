@@ -586,3 +586,11 @@ https://www.maxpreps.com/nc/charlotte/providence-day-chargers/soccer/girls/sprin
 "Overall 22-2-1" (Conference 8-2), last game May 17 at Charlotte Latin, "W 1-0 (OT)", the title
 game. The matrix's 2024–25 cell now carries 22–2–1, and the girls soccer bar covers all three
 seasons: 24–1–1 + 22–2–1 + 18–4–1 = **64–7–3**, ties counted half as before: (64 + 1.5) ÷ 74 = .885.
+
+### Re-verification 2026-12-06 (plan consistency7, three-season win-% bars)
+
+The user asked (2026-12-06) that every win-% bar cover at least the last three complete seasons, 2023–24 to 2025–26, with ties counted half. The school's own published season record wins where it has one; the school's athletics pages checked publish only the current schedule (or refused scripted and Chrome access), so the rest are MaxPreps (history pages by curl, HTTP 200; per-season schedule pages read in Claude in Chrome where the history table shows 0-0). Every MaxPreps season that overlaps a Winning Record cell matches it.
+
+Sources: https://www.maxpreps.com/nc/charlotte/providence-day-chargers/lacrosse/girls/history/ (pdschargers.com embeds only the current schedule).
+
+- Girls lacrosse 14-6 · 20-1 · 13-8 = 47–15 (.758)
