@@ -65,7 +65,7 @@ export const charlotteCatholic: ClubsProgram = {
       {
         title: 'Culture is the smallest category',
         hint: '5 of 61',
-        text: 'Achievers, Asian American Pacific Islander Awareness, Bilingual Buddies, German, and Traditional Spanish Music & Culture. For a school of 1,330 (2023–24, NCES) in a diverse metro area, five identity-and-culture groups is a short list next to the 16 education clubs. That balance is worth asking about on a visit.',
+        text: 'Achievers, Asian American Pacific Islander Awareness, Bilingual Buddies, German, and Traditional Spanish Music & Culture. That is five identity-and-culture groups, next to 16 education clubs. That balance is worth asking about on a visit.',
       },
       {
         title: 'Sports clubs are a real second tier',

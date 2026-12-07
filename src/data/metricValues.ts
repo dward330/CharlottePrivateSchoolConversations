@@ -2376,7 +2376,7 @@ export const VALUE_METRICS: ValueMetric[] = [
       },
       'providence-day': {
         kind: 'scope',
-        text: 'An eleven-hour span, the widest on this row — Before Care from 7am and After Care to 6pm, both $120/week, or $220/week bundled as Complete Care.',
+        text: 'An eleven-hour span — Before Care from 7am and After Care to 6pm, both $120/week, or $220/week bundled as Complete Care.',
       },
       'charlotte-christian': {
         kind: 'scope',

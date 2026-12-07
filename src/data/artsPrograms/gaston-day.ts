@@ -135,7 +135,7 @@ export const gastonDay: ArtsProgram = {
     whoRunsIt:
       'Travis Johnson chairs the Fine Arts Department (ext. 415). The Actors’ Conservatory Theatre operates as a dedicated program within the school’s theatre offering.',
     venueNote:
-      'The Pamela Kimbrell Warlick Visual & Performing Arts Center seats 550 and carries modern lighting and sound systems plus a professional dance studio — a substantial house for a school of 510 students.',
+      'The Pamela Kimbrell Warlick Visual & Performing Arts Center seats 550 and carries modern lighting and sound systems plus a professional dance studio.',
     ledgerTitle: 'The Blumey ledger — 2024 to 2026',
     ledger: [
       {
@@ -226,7 +226,7 @@ export const gastonDay: ArtsProgram = {
       },
     ],
     ladderNote:
-      'The school does not publish: ensemble sizes · named all-state or all-district selections · festival ratings by year · a music faculty roster beyond the department chair. So the ladder above describes the program without numbers, where a larger school would publish counts.',
+      'The school does not publish: ensemble sizes · named all-state or all-district selections · festival ratings by year · a music faculty roster beyond the department chair. So the ladder above describes the program without numbers.',
     sources: [
       { label: 'gastonday.org — Arts (curriculum, ensembles, adjudication record, conservatory admissions, performance travel)', url: ARTS },
       { label: 'gastonday.org — Academic Profile 2025-2026 (Band and Concert Choir in the course table)', url: PROFILE },

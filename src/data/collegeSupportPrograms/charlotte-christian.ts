@@ -513,7 +513,7 @@ export const charlotteChristian: CollegeSupportProgram = {
     headline:
       'Two college counselors split the alphabet and carry all four grades each — roughly 55 seniors apiece — under a director who has held the seat at least six years.',
     subhead:
-      'The distinctive structure is Junior Seminar: a required, graded half-credit course with a mock admission committee and two mandatory college visits, rather than an optional evening program.',
+      'The distinctive structure is Junior Seminar: a required, graded half-credit course with a mock admission committee and two mandatory college visits.',
     stats: [
       { value: '~55:1', label: 'seniors per counselor (Class of 2026 graduates; current senior class size not published)' },
       { value: '2', label: 'college counselors — Foxx takes K–Z, Miller A–J' },

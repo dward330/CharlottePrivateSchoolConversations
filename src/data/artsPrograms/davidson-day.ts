@@ -177,7 +177,7 @@ export const davidsonDay: ArtsProgram = {
       },
     ],
     honestContext:
-      'For a school this small, the Blumey record is real and better than its enrollment would predict. The 2023 nominations for Best Musical, Best Ensemble/Chorus and Best Overall Direction recognize the whole program, not just standout individuals. Small-school math also helps a student. Mounting a full musical out of a very small student body means far fewer peers competing for a role. A parent should note two things plainly. First, no NCTC participation, placement or award could be found anywhere, so the Blumeys are the whole outside picture. And earlier research credited a production of "Matilda Jr." to this school by mistake. The Davidson Community Players staged that show; they are a separate community theater company in the same town. So the show is left out here.',
+      'The Blumey record is real. The 2023 nominations for Best Musical, Best Ensemble/Chorus and Best Overall Direction recognize the whole program, not just standout individuals. Small-school math also helps a student. Mounting a full musical out of a very small student body means far fewer peers competing for a role. A parent should note two things plainly. First, no NCTC participation, placement or award could be found anywhere, so the Blumeys are the whole outside picture. And earlier research credited a production of "Matilda Jr." to this school by mistake. The Davidson Community Players staged that show; they are a separate community theater company in the same town. So the show is left out here.',
     sources: [
       {
         label: 'Blumenthal Arts — 2026 nominees & finalists',

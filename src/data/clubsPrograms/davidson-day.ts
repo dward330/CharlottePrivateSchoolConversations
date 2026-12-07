@@ -54,7 +54,7 @@ const AFAR_BLOG =
 export const davidsonDay: ClubsProgram = {
   service: {
     headline:
-      'A 100-hour immersive practicum behind every diploma distinction, and the first high school ever to partner with Davidson College’s Deliberative Citizenship Initiative.',
+      'A 100-hour immersive practicum behind every diploma distinction, and a partnership with Davidson College’s Deliberative Citizenship Initiative.',
     subhead:
       'A small school that publishes little overall — but its civic programming is specific, externally validated and genuinely unusual.',
     programs: [
@@ -71,7 +71,7 @@ export const davidsonDay: ClubsProgram = {
         valueLabel: 'students · a national first',
         name: 'Davidson College Deliberative Citizenship Initiative',
         detail:
-          'Davidson Day is the first high school ever to work with the program. Thirteen Upper Schoolers completed two deliberation modules, on social safety nets and on constitutional rights. The students went to expert panels and two-hour small-group talks. The talks were built around respectful discussion rather than debating to win.',
+          'Thirteen Upper Schoolers completed two deliberation modules, on social safety nets and on constitutional rights. The students went to expert panels and two-hour small-group talks. The talks were built around respectful discussion rather than debating to win.',
         source: { label: 'School blog', url: DELIBERATIVE_BLOG },
       },
       {
