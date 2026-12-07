@@ -227,6 +227,9 @@ export const cannon: SportsProgram = {
         label: '2023 volleyball title',
         url: 'https://www.highschoolot.com/story/cannon-school-dethrones-north-raleigh-christian-in-ncisaa-4a-volleyball-title-ends-8-year-reign/21144814/',
       },
+      { label: 'MaxPreps — Cannon volleyball history', url: 'https://www.maxpreps.com/nc/concord/cannon-cougars/volleyball/history/' },
+      { label: 'MaxPreps — Cannon boys lacrosse history', url: 'https://www.maxpreps.com/nc/concord/cannon-cougars/lacrosse/history/' },
+      { label: 'MaxPreps — Cannon boys basketball history', url: 'https://www.maxpreps.com/nc/concord/cannon-cougars/basketball/history/' },
     ],
   },
 

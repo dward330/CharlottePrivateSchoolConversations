@@ -107,7 +107,10 @@ export const carmelChristian: SportsProgram = {
     subhead:
       '"State" = NCISAA (the private-school association); Carmel does not compete in the public-school NCHSAA.',
     matrixTitle: 'State-title matrix, 2019–26',
-    seasonLabels: ['2019–20 finals', '2021–22 finals', '2023–26 finals'],
+    // Columns group finals by the calendar year they were played (Feb 2019 basketball and Nov
+    // 2020 soccer; Feb 2022 basketball and the fall 2021 and 2022 soccer finals), so they are headed
+    // by calendar year, not by season (plan consistency7 review).
+    seasonLabels: ['2019 & 2020 finals', '2021 & 2022 finals', '2023 to 2026 finals'],
     rows: [
       {
         program: 'Boys Basketball',
@@ -199,6 +202,9 @@ export const carmelChristian: SportsProgram = {
       { label: 'NCISAA boys basketball bracket, 2024–25', url: `${ARCHIVE}13&years=2024-2025` },
       { label: 'NCISAA boys tennis bracket, 2024–25', url: `${ARCHIVE}16&years=2024-2025` },
       { label: 'NCISAA girls soccer bracket, 2025–26', url: `${ARCHIVE}17&years=2025-2026` },
+      { label: 'MaxPreps — Carmel Christian boys basketball, 2025–26', url: 'https://www.maxpreps.com/nc/matthews/carmel-christian-cougars/basketball/25-26/schedule/' },
+      { label: 'MaxPreps — Carmel Christian boys soccer, 2025–26', url: 'https://www.maxpreps.com/nc/matthews/carmel-christian-cougars/soccer/25-26/schedule/' },
+      { label: 'MaxPreps — Carmel Christian girls soccer, 2025–26', url: 'https://www.maxpreps.com/nc/matthews/carmel-christian-cougars/soccer/girls/spring/25-26/schedule/' },
     ],
   },
 

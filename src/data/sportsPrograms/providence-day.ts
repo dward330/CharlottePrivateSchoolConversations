@@ -205,7 +205,7 @@ export const providenceDay: SportsProgram = {
       },
       {
         program: 'Girls Soccer',
-        text: '2026: beat Carmel Christian 2–0 for a third straight title, finishing 18–4–1, with Grayson Dudley scoring both goals. No public source confirms the 2024–25 season record yet.',
+        text: '2026: beat Carmel Christian 2–0 for a third straight title, finishing 18–4–1, with Grayson Dudley scoring both goals. In 2024–25 the team went 22–2–1 and won the final 1–0 in overtime over Charlotte Latin.',
       },
       {
         program: 'Girls Swimming',
@@ -234,6 +234,7 @@ export const providenceDay: SportsProgram = {
         label: '2026 girls swimming meet',
         url: 'https://www.highschoolot.com/story/ncisaa-d1-girls-swimming-and-diving-2026-championship/22319386/',
       },
+      { label: 'MaxPreps — Providence Day girls lacrosse history', url: 'https://www.maxpreps.com/nc/charlotte/providence-day-chargers/lacrosse/girls/history/' },
     ],
   },
 

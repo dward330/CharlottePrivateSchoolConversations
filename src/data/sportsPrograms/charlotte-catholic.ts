@@ -254,6 +254,8 @@ export const charlotteCatholic: SportsProgram = {
       { label: 'maxpreps.com — Charlotte Catholic football', url: MAXPREPS },
       { label: 'NCHSAA women’s golf championships, 2026', url: `${NCHSAA}2026-womens-golf-championships/` },
       { label: 'NCHSAA men’s soccer championships, 2026', url: `${NCHSAA}2026-mens-soccer-championships/` },
+      { label: 'MaxPreps — Charlotte Catholic boys lacrosse history', url: 'https://www.maxpreps.com/nc/charlotte/charlotte-catholic-cougars/lacrosse/history/' },
+      { label: 'MaxPreps — Charlotte Catholic baseball history', url: 'https://www.maxpreps.com/nc/charlotte/charlotte-catholic-cougars/baseball/history/' },
     ],
   },
 

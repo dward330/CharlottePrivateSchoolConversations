@@ -220,6 +220,9 @@ export const charlotteChristian: SportsProgram = {
         label: '2025 softball championship',
         url: 'https://www.highschoolot.com/story/charlotte-christian-sweeps-charlotte-latin-in-ncisaa-d1-softball-championship-series/22010718/',
       },
+      { label: 'MaxPreps — Charlotte Christian baseball history', url: 'https://www.maxpreps.com/nc/charlotte/charlotte-christian-knights/baseball/history/' },
+      { label: 'MaxPreps — Charlotte Christian softball history', url: 'https://www.maxpreps.com/nc/charlotte/charlotte-christian-knights/softball/history/' },
+      { label: 'MaxPreps — Charlotte Christian boys basketball history', url: 'https://www.maxpreps.com/nc/charlotte/charlotte-christian-knights/basketball/history/' },
     ],
   },
 

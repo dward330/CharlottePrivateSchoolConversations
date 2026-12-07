@@ -188,6 +188,9 @@ export const covenantDay: SportsProgram = {
       { label: 'HighSchoolOT — 2025–26 NCISAA champions', url: CHAMPS_26 },
       { label: 'NCISAA field hockey bracket, 2025–26', url: `${ARCHIVE}9&years=2025-2026` },
       { label: 'covenantday.org — Athletics (26 championship appearances)', url: ATHLETICS },
+      { label: 'covenantday.org — 2026 Spring Sports Highlights', url: 'https://www.covenantday.org/athletics/lionsnews/lions-news-details/~board/lions-news/post/2026-spring-sports-highlights-1781042195259' },
+      { label: 'MaxPreps — Covenant Day softball history', url: 'https://www.maxpreps.com/nc/matthews/covenant-day-lions/softball/history/' },
+      { label: 'MaxPreps — Covenant Day baseball history', url: 'https://www.maxpreps.com/nc/matthews/covenant-day-lions/baseball/history/' },
     ],
   },
 

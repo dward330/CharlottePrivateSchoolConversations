@@ -236,6 +236,11 @@ export const charlotteCountryDay: SportsProgram = {
         label: 'MaxPreps — field hockey 2025–26',
         url: 'https://www.maxpreps.com/nc/charlotte/charlotte-country-day-school-buccaneers/field-hockey/25-26/',
       },
+      { label: 'MaxPreps — Country Day boys lacrosse history', url: 'https://www.maxpreps.com/nc/charlotte/charlotte-country-day-school-buccaneers/lacrosse/history/' },
+      { label: 'MaxPreps — Country Day girls lacrosse history', url: 'https://www.maxpreps.com/nc/charlotte/charlotte-country-day-school-buccaneers/lacrosse/girls/history/' },
+      { label: 'MaxPreps — Country Day boys soccer history', url: 'https://www.maxpreps.com/nc/charlotte/charlotte-country-day-school-buccaneers/soccer/history/' },
+      { label: 'MaxPreps — Country Day football history', url: 'https://www.maxpreps.com/nc/charlotte/charlotte-country-day-school-buccaneers/football/history/' },
+      { label: 'MaxPreps — Country Day volleyball history', url: 'https://www.maxpreps.com/nc/charlotte/charlotte-country-day-school-buccaneers/volleyball/history/' },
     ],
   },
 
