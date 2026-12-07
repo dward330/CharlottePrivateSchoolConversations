@@ -2261,6 +2261,15 @@ from the card's own Winning Record cells and MaxPreps history (curl, HTTP 200):
 - Girls soccer 42–5–2 = 24–1–1 (2023–24) + 18–4–1 (2025–26). The 2024–25 title season's W–L is not
  published (see above), so the bar names the two seasons it sums.
 
+### Re-verification 2026-12-06 (plan consistency7, bars through 2025–26)
+
+Girls soccer 2024–25, listed above as unpublished: MaxPreps
+https://www.maxpreps.com/nc/charlotte/providence-day-chargers/soccer/girls/spring/24-25/schedule/
+(read in Claude in Chrome 2026-12-06; the /soccer/girls/ history URL returns 404 to curl) prints
+"Overall 22-2-1" (Conference 8-2), last game May 17 at Charlotte Latin, "W 1-0 (OT)", the title
+game. The matrix's 2024–25 cell now carries 22–2–1, and the girls soccer bar covers all three
+seasons: 24–1–1 + 22–2–1 + 18–4–1 = **64–7–3**, ties counted half as before: (64 + 1.5) ÷ 74 = .885.
+
 
 ---
 
@@ -2931,6 +2940,7 @@ Track and cross country are not listed: the design calls them recurring point so
 - https://www.maxpreps.com/nc/charlotte/providence-day-chargers/football/history/
 - https://www.maxpreps.com/nc/charlotte/providence-day-chargers/football/rankings/
 - https://www.maxpreps.com/nc/charlotte/providence-day-chargers/football/schedule/
+- https://www.maxpreps.com/nc/charlotte/providence-day-chargers/soccer/girls/spring/24-25/schedule/
 - https://www.maxpreps.com/news/zV4CX-6SUUy9GSmSTHOLEw/north-car
 - https://www.maxpreps.com/news/zV4CX-6SUUy9GSmSTHOLEw/north-carolina-high-school-football-rankings-providence-day-no-1-in-2024-preseason-maxpreps-top-25.htm
 - https://www.nchsaa.org/2025-2026-wells-fargo-cup-champions/

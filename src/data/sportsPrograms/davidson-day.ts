@@ -180,9 +180,9 @@ export const davidsonDay: SportsProgram = {
         cells: [
           { result: 'STATE', record: '24–4–2' },
           { result: 'STATE', record: '24–4' },
-          // No record: 18–11 was the 18-10 bracket record plus the final loss, a
-          // computed figure (plan consistency7 review, the LAT-W1 rule).
-          { result: 'RUNNER-UP' },
+          // MaxPreps prints the final season record, 18-11, final included (2025-26
+          // schedule, read in Chrome 2026-12-06); the school publishes none.
+          { result: 'RUNNER-UP', record: '18–11' },
         ],
         note: 'Lost the 2025 final 1–3 to Wake Christian; won again in fall 2026',
       },
@@ -250,12 +250,12 @@ export const davidsonDay: SportsProgram = {
       'In 2025–26: volleyball (Wake Christian) · girls soccer (Gaston Christian) · boys basketball (Greensboro Day, which also eliminated Davidson Day in the semifinal) · both cross country titles (GRACE Christian of Raleigh) · boys soccer (Trinity Academy eliminated the Patriots in the quarterfinals) · girls lacrosse (Asheville School, in the final).',
     bars: [
       { program: 'Boys Basketball', record: '30–1', pct: 0.968, period: { from: '2019–20' }, tag: 'PEAK' },
-      // Seasons 2021–22 to 2025–26 (MaxPreps 20-5, 25-9, 24-4-2, 24-4, then 18–11). VERIFY:
-      // the 2025–26 18–11 is the bracket's 18-10 plus the final loss, the computed figure
-      // the matrix cell dropped (plan consistency7 review); MaxPreps lists 0-0 for it.
+      // Seasons 2021–22 to 2025–26: MaxPreps 20-5, 25-9, 24-4-2, 24-4 and 18-11 (the
+      // 2025-26 schedule page prints 18-11, final included; its history table shows 0-0).
       { program: 'Volleyball', record: '111–33–2', pct: 0.767, period: { from: '2021–22', to: '2025–26' } }, // ties count half: (111 + 1) ÷ 146
-      // MaxPreps 15-4, 14-4-1, 17-3, 17-4: 2021–22 to 2024–25.
-      { program: 'Boys Soccer', record: '63–15–1', pct: 0.804, period: { from: '2021–22', to: '2024–25' } }, // ties count half: (63 + 0.5) ÷ 79
+      // MaxPreps 15-4, 14-4-1, 17-3, 17-4 and 8-13 (2025-26 schedule page, read in Chrome
+      // 2026-12-06): 2021–22 to 2025–26, through the last full season (user, 2026-12-06).
+      { program: 'Boys Soccer', record: '71–28–1', pct: 0.715, period: { from: '2021–22', to: '2025–26' } }, // ties count half: (71 + 0.5) ÷ 100
       { program: 'Boys Basketball', record: '69–31', pct: 0.69, period: { from: '2023–24', to: '2025–26' } },
     ],
     seasonDetail: [
@@ -278,6 +278,8 @@ export const davidsonDay: SportsProgram = {
     ],
     sources: [
       { label: 'HighSchoolOT — 2025–26 NCISAA champions', url: CHAMPS_26 },
+      { label: 'MaxPreps — Davidson Day boys soccer, 2025–26 schedule', url: 'https://www.maxpreps.com/nc/davidson/davidson-day-patriots/soccer/25-26/schedule/' },
+      { label: 'MaxPreps — Davidson Day volleyball, 2025–26 schedule', url: 'https://www.maxpreps.com/nc/davidson/davidson-day-patriots/volleyball/25-26/schedule/' },
       {
         label: '2023–24 NCISAA champions',
         url: 'https://www.highschoolot.com/story/the-2023-24-ncisaa-team-state-champions-in-every-sport/21461689/',

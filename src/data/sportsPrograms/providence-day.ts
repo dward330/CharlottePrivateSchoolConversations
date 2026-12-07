@@ -138,7 +138,8 @@ export const providenceDay: SportsProgram = {
         program: 'Girls Soccer',
         cells: [
           { result: 'STATE', record: '24–1–1' },
-          { result: 'STATE', toVerify: true },
+          // MaxPreps 2024-25 schedule: "Overall 22-2-1", through the May 17 final.
+          { result: 'STATE', record: '22–2–1' },
           { result: 'STATE', record: '18–4–1' },
         ],
         note: 'Three-peat — strongest single program',
@@ -186,8 +187,9 @@ export const providenceDay: SportsProgram = {
       'In 2025–26: boys basketball (Forsyth Country Day) · girls basketball (Cannon) · boys cross country, boys soccer & boys track (Christ School) · girls cross country, girls track, boys lacrosse & boys tennis (Durham Academy) · wrestling and both golf titles (Charlotte Latin) · field hockey & girls tennis (Charlotte Country Day) · boys swimming (Cary Academy) · baseball (Charlotte Christian) · volleyball (North Raleigh Christian).',
     bars: [
       { program: 'Football', record: '34–4', pct: 0.895, period: { from: '2023–24', to: '2025–26' } },
-      // 24–1–1 (2023–24) + 18–4–1 (2025–26); the 2024–25 title season's W–L is unpublished.
-      { program: 'Girls Soccer', record: '42–5–2', pct: 0.878, period: { from: '2023–24', to: '2025–26', skip: ['2024–25'] } },
+      // 24–1–1 (2023–24) + 22–2–1 (2024–25, MaxPreps, read in Chrome 2026-12-06) + 18–4–1
+      // (2025–26). Ties count half, as before: (64 + 1.5) ÷ 74.
+      { program: 'Girls Soccer', record: '64–7–3', pct: 0.885, period: { from: '2023–24', to: '2025–26' } },
       { program: 'Girls Lacrosse', record: '33–9', pct: 0.786, period: { from: '2024–25', to: '2025–26' } },
       { program: 'Boys Basketball', record: '72–23', pct: 0.758, period: { from: '2023–24', to: '2025–26' } },
     ],
@@ -211,6 +213,7 @@ export const providenceDay: SportsProgram = {
     ],
     sources: [
       { label: 'HighSchoolOT — 2025–26 NCISAA champions in every sport', url: CHAMPS },
+      { label: 'MaxPreps — Providence Day girls soccer, 2024–25 schedule', url: 'https://www.maxpreps.com/nc/charlotte/providence-day-chargers/soccer/girls/spring/24-25/schedule/' },
       {
         label: 'WBTV — 2026 football final',
         url: 'https://www.wbtv.com/2026/11/21/providence-day-tops-rabun-gap-34-18-capture-ncisaa-division-i-state-title/',
