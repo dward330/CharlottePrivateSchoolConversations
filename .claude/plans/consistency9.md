@@ -1,11 +1,11 @@
 ---
 name: consistency9
 title: Fix the round-9 consistency rescan of consistency8, and remove every cross-school comparison
-status: english-done
+status: implemented
 phases: 2
 created: 2026-12-07
 branch: fix/consistency9
-prs: []
+prs: [569]
 closing_loop: consistency-self-scan
 ---
 
