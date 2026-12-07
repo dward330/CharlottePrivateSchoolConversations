@@ -418,4 +418,12 @@ schools).
 - **Pass 2 (fix diff `c362ad60..1323349c`):** 1 found, 1 confirmed, 0 rejected, 1 fixed,
   0 declined. #1 the pass-1 fix explained 24–7 as a pre-game bracket record, which its 7 losses
   rule out — fixed in all eight places (comment + seven records).
-- **Fixed, not re-reviewed:** the pass-2 rewording of the 24–7 reason. **Open:** none.
+- **Pass 3 (user request, 2026-12-07; fix diff `1323349c..a4ae4123`, src and source-material):**
+  0 found. The pass-2 rewording is right and restated nowhere else.
+- **Fixed, not re-reviewed:** none. **Open:** none.
+
+**Review cap raised to three passes** (user, 2026-12-07, standing). The user asked for a
+re-review of the pass-2 fix and for three passes from now on. This plan's PR carries that skill
+change, outside its own scope: implement/SKILL.md (new pass 3, cap three), both `review.md`
+briefs, plan/SKILL.md, consistency-self-scan/SKILL.md, CLAUDE.md, SKILLS.md and the Skills
+Guide (republished, version `1796634444-fa6d`).

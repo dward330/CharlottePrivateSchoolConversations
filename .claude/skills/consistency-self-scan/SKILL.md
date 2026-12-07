@@ -286,7 +286,7 @@ verifies every finding against the dump and the diff, rejects false positives wi
 asks the developer which confirmed findings to fix (`/implement` step 5b), fixes those, and
 reports the count per pass (found, confirmed, fixed, declined, rejected) in the Phase 1
 hand-back. When anything was fixed, a second pass checks only the fixes and asks the same way,
-capped at two passes. It runs
+and a third pass does the same for the second pass's fixes, capped at three passes. It runs
 before the user's wording review, not after Phase 2, because a defect caught in English is one
 fix, and caught after translation it is ten.
 
