@@ -260,3 +260,10 @@ Sources: https://www.maxpreps.com/nc/charlotte/charlotte-christian-knights/{base
 - Softball 9-8 · 16-6 · 9-9 = 34–23 (.596)
 - Boys basketball 5-23 · 7-20 · 17-14 = 29–57 (.337)
 - Football (James era) = the card's 8–4 · 7–4 · 7–6 = 22–14 (.611); the Estep era stays as a highlight bar
+
+### Re-verification 2026-12-06 (plan consistency7, bars capped at three seasons)
+
+The user asked (2026-12-06) that every cumulative win-% bar be the last three complete seasons. The
+Estep-era bar (138–42, 2007–2022) cannot be, so it was removed from the chart; his 138–42 stays on
+the coaching card, where it describes his tenure. The football bar (22–14, 2023–24 to 2025–26) is
+now labelled plain "Football".

@@ -248,14 +248,16 @@ export const davidsonDay: SportsProgram = {
     ],
     didNotWin:
       'In 2025–26: volleyball (Wake Christian) · girls soccer (Gaston Christian) · boys basketball (Greensboro Day, which also eliminated Davidson Day in the semifinal) · both cross country titles (GRACE Christian of Raleigh) · boys soccer (Trinity Academy eliminated the Patriots in the quarterfinals) · girls lacrosse (Asheville School, in the final).',
+    // Every cumulative bar is the last three complete seasons, 2023–24 to 2025–26, no more
+    // (user, 2026-12-06, plan consistency7); ties count half.
     bars: [
-      // Seasons 2021–22 to 2025–26: MaxPreps 20-5, 25-9, 24-4-2, 24-4 and 18-11 (the
-      // 2025-26 schedule page prints 18-11, final included; its history table shows 0-0).
-      { program: 'Volleyball', record: '111–33–2', pct: 0.767, period: { from: '2021–22', to: '2025–26' } }, // ties count half: (111 + 1) ÷ 146
-      // MaxPreps 15-4, 14-4-1, 17-3, 17-4 and 8-13 (2025-26 schedule page, read in Chrome
-      // 2026-12-06): 2021–22 to 2025–26, through the last full season (user, 2026-12-06).
-      { program: 'Boys Soccer', record: '71–28–1', pct: 0.715, period: { from: '2021–22', to: '2025–26' } }, // ties count half: (71 + 0.5) ÷ 100
+      // 24-4-2 + 24-4 + 18-11 (MaxPreps; the 2025-26 schedule page prints 18-11, final
+      // included) = the card's three cells.
+      { program: 'Volleyball', record: '66–19–2', pct: 0.77, period: { from: '2023–24', to: '2025–26' } }, // (66 + 1) ÷ 87
+      // 24–7 + 22–13 + 23–11 (card cells).
       { program: 'Boys Basketball', record: '69–31', pct: 0.69, period: { from: '2023–24', to: '2025–26' } },
+      // 17-3 + 17-4 + 8-13 (MaxPreps; 2025-26 from its schedule page, read in Chrome 2026-12-06).
+      { program: 'Boys Soccer', record: '42–20', pct: 0.677, period: { from: '2023–24', to: '2025–26' } },
       // Highlight bar: the program's 2019–20 peak season, beside the 3-season record.
       { program: 'Boys Basketball', record: '30–1', pct: 0.968, period: { from: '2019–20' }, tag: 'PEAK' },
     ],

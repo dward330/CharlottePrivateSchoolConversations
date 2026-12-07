@@ -703,3 +703,13 @@ Open (not a finding): whether Carmel's 2021–22 26–3 is a full-season record;
 called it "regular-season" since before this round. **Fixed, not re-reviewed:** all five fixes.
 Sports re-captured from `cf00f499` ✓.
 
+### Win-% bars capped at three seasons (user, 2026-12-06)
+
+Every cumulative bar is now the last three complete seasons, 2023–24 to 2025–26, and no more:
+Davidson Day volleyball 66–19–2 (.770, was 111–33–2 over five) and boys soccer 42–20 (.677, was
+71–28–1 over five). Charlotte Christian's Estep-era bar (2007–2022) could not be capped, so it was
+removed (his 138–42 stays on the coaching card); the James-era bar is now plain "Football", which
+also closes the `bars[].program` row of CLAUDE.md's partly-open defect table. Single-season highlight
+bars (Davidson Day's 2019–20 peak, Carmel's two title seasons) are not cumulative and stay. Neither
+school is in the Sports design file, so no re-capture was needed. Not re-reviewed.
+

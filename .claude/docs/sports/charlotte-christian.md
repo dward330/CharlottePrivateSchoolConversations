@@ -1441,7 +1441,7 @@ https://www.maxpreps.com/nc/charlotte/charlotte-christian-knights/basketball/his
 
 ### Re-verification 2026-12-06 (plan consistency7, three-season win-% bars)
 
-The user asked (2026-12-06) that every win-% bar cover at least the last three complete seasons, 2023–24 to 2025–26, with ties counted half. The school's own published season record wins where it has one; the school's athletics pages checked publish only the current schedule (or refused scripted and Chrome access), so the rest are MaxPreps (history pages by curl, HTTP 200; per-season schedule pages read in Claude in Chrome where the history table shows 0-0). Every MaxPreps season that overlaps a Winning Record cell matches it.
+The user asked (2026-12-06) that every win-% bar cover at least the last three complete seasons, 2023–24 to 2025–26, with ties counted half. The school's own published season record wins where it has one; the school's athletics pages checked publish only the current schedule (or refused scripted and Chrome access), so the rest are MaxPreps (history pages by curl, HTTP 200; per-season schedule pages read in Claude in Chrome where the history table shows 0-0). Every MaxPreps season that overlaps a figure on the card matches it, with two exceptions found on the roster: Providence Day's 2024–25 boys basketball (24–7 on the card, 27-5 on MaxPreps; the bar keeps the card's cells) and Covenant Day's 2025–26 baseball (the school's 12–14, 13-15 on MaxPreps; the school's figure is used).
 
 Sources: https://www.maxpreps.com/nc/charlotte/charlotte-christian-knights/{baseball,softball,basketball}/history/.
 
@@ -1449,6 +1449,13 @@ Sources: https://www.maxpreps.com/nc/charlotte/charlotte-christian-knights/{base
 - Softball 9-8 · 16-6 · 9-9 = 34–23 (.596)
 - Boys basketball 5-23 · 7-20 · 17-14 = 29–57 (.337)
 - Football (James era) = the card's 8–4 · 7–4 · 7–6 = 22–14 (.611); the Estep era stays as a highlight bar
+
+### Re-verification 2026-12-06 (plan consistency7, bars capped at three seasons)
+
+The user asked (2026-12-06) that every cumulative win-% bar be the last three complete seasons. The
+Estep-era bar (138–42, 2007–2022) cannot be, so it was removed from the chart; his 138–42 stays on
+the coaching card, where it describes his tenure. The football bar (22–14, 2023–24 to 2025–26) is
+now labelled plain "Football".
 
 
 ---

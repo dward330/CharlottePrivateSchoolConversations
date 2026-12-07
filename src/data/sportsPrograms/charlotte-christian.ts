@@ -183,14 +183,12 @@ export const charlotteChristian: SportsProgram = {
     bars: [
       // 22-8 + 26-6 + 28-7 (MaxPreps).
       { program: 'Baseball', record: '76–21', pct: 0.784, period: { from: '2023–24', to: '2025–26' } },
-      // 8-4 + 7-4 + 7-6 (card cells (the James era is these three seasons)).
-      { program: 'Football — James era', record: '22–14', pct: 0.611, period: { from: '2023–24', to: '2025–26' } },
+      // 8-4 + 7-4 + 7-6 (card cells).
+      { program: 'Football', record: '22–14', pct: 0.611, period: { from: '2023–24', to: '2025–26' } },
       // 9-8 + 16-6 + 9-9 (MaxPreps = card cells).
       { program: 'Softball', record: '34–23', pct: 0.596, period: { from: '2023–24', to: '2025–26' } },
       // 5-23 + 7-20 + 17-14 (MaxPreps = card cells).
       { program: 'Boys Basketball', record: '29–57', pct: 0.337, period: { from: '2023–24', to: '2025–26' } },
-      // Highlight bars: one past season or era each, beside the 3-season record.
-      { program: 'Football — Estep era', record: '138–42', pct: 0.767, period: { from: '2007–08', to: '2022–23' } },
     ],
     seasonDetail: [
       {

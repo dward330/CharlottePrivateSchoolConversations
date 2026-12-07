@@ -1103,7 +1103,7 @@ are now **fixed**, four are **deliberately left**:
 | Value | Field | File | Status |
 |---|---|---|---|
 | `The 2023–24 peak`, `The 2025–26 decline` | `seasonDetail[].program` | `sportsPrograms/davidson-day.ts` | **FIXED 2026-08-19** — framing moved into the adjacent `text`, which is extracted; `program` is now the bare season (`2023–24`) |
-| `Football — Estep era`, `Football — James era` | `bars[].program` | `sportsPrograms/charlotte-christian.ts` | left — see cost below |
+| `Football — Estep era`, `Football — James era` | `bars[].program` | `sportsPrograms/charlotte-christian.ts` | **FIXED 2026-12-06** — every win-% bar became the last three seasons (plan consistency7): the Estep-era bar was removed and the James-era bar is now plain `Football` |
 | `2 years`, `1 credit` | `value` | `artsPrograms/cannon.ts`, `davidson-day.ts` | left — figure field |
 | `15-yr (2024–25 profile)`, `15-yr (2021–22 profile)` | `year` | `collegeSupportPrograms/charlotte-christian.ts` | left — figure field |
 

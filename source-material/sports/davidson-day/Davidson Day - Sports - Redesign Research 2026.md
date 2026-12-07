@@ -308,3 +308,10 @@ the full 2025–26 seasons that its history table lists as 0-0:
   again, cited, and the five-season bar 111–33–2 (2021–22 to 2025–26) stands. This supersedes the
   "computed" notes above.
 - The coaching card's 63–15–1 stays: it is Brad Laatsch's four seasons, 2021–22 to 2024–25.
+
+### Re-verification 2026-12-06 (plan consistency7, bars capped at three seasons)
+
+The user asked (2026-12-06) that every cumulative win-% bar be the last three complete seasons and
+no more. From the MaxPreps seasons recorded above: volleyball 24-4-2 + 24-4 + 18-11 = **66–19–2**,
+(66 + 1) ÷ 87 = .770; boys soccer 17-3 + 17-4 + 8-13 = **42–20**, .677; boys basketball 69–31 was
+already 2023–24 to 2025–26. The five-season figures (111–33–2, 71–28–1) are retired from the card.
