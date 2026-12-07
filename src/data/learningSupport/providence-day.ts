@@ -66,8 +66,8 @@ export const providenceDay: LearningSupportProgram = {
   colors: { brand: '#002855', gold: '#a83338' },
   lead: {
     strong:
-      'Providence Day’s Student Services Department has a Learning Specialist in every division and two school counselors in each. Its services are for students “diagnosed with learning differences as well as those undergoing psychoeducational evaluations.”',
-    muted: 'Speech and occupational therapy and one-on-one tutoring happen on campus, paid to the provider. No rates are published.',
+      'Providence Day’s Student Services Department has a Learning Specialist in every division and two school counselors in each. Learning Specialist services are for students “diagnosed with learning differences as well as those undergoing psychoeducational evaluations.”',
+    muted: 'Speech and occupational therapy for Lower School students, and one-on-one tutoring at every grade, are paid to the provider. No rates are published.',
   },
   stats: [
     { value: '4', label: 'Learning Specialists', note: 'one each in the Lower and Middle School, two in the Upper School' },
@@ -94,7 +94,7 @@ export const providenceDay: LearningSupportProgram = {
     verdicts: {
       read: {
         head: 'Learning Specialists and paid one-on-one tutoring, but no named reading intervention.',
-        body: 'Lower School literacy is built on “structured literacy principles” in every classroom. The PD Tutoring Program offers “one-on-one tutoring in most subject areas and at all grade levels.”',
+        body: 'Lower School literacy is built on “structured literacy principles.” The PD Tutoring Program offers “one-on-one tutoring in most subject areas and at all grade levels.”',
       },
       attn: {
         head: 'Accommodations through the Learning Specialists; no executive-function coaching is named.',
@@ -134,7 +134,7 @@ export const providenceDay: LearningSupportProgram = {
           {
             service: 'Reading intervention',
             code: 'NS',
-            detail: 'No reading intervention is named. Lower School literacy is built on “structured literacy principles” in every classroom.',
+            detail: 'No reading intervention is named. Lower School literacy is built on “structured literacy principles.”',
             needs: ['read'],
           },
           {
@@ -321,7 +321,7 @@ export const providenceDay: LearningSupportProgram = {
     ],
     note: {
       strong: 'To begin, contact your child’s division Learning Specialist.',
-      muted: 'Tutoring, including summer tutorials, is arranged through the Tutoring and Related Services Coordinator.',
+      muted: 'Summer tutorials can be arranged through the Tutoring and Related Services Coordinator.',
     },
     sources: [SS, MS, LS, US, HEALTH, COS],
   },

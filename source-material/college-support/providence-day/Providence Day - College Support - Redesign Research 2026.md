@@ -812,7 +812,7 @@ and motor planning and isolation." "On-site services allow the therapist to work
 student's academic team and parents." Per prior repo research, OT is **paid directly by
 families** (`TO VERIFY`).
 
-**Speech services:** **NOT PUBLISHED** — I found no published speech-language pathology offering.
+**Speech services:** **NOT PUBLISHED** — I found no published speech-language pathology offering. *(Superseded 2026-12-07, see Method.)*
 
 **Important limitation:** this is a **consultative** model, not a structured
 learning-differences *program*. There is no published evidence of a formal LD track, resource
@@ -941,6 +941,7 @@ fifths actually enroll. The quintile table gives inputs (GPA/SAT/ACT) but not ou
    ("resource consultant," "self-advocates"), with **no published LD program structure, no
    accommodations counts, and no speech services**. If learning support matters, this is
    underspecified. Also confirm whether occupational therapy is billed directly to families.
+   *(Speech and occupational therapy superseded 2026-12-07, see Method.)*
 
 6. **"The Entrepreneurial Studies Diploma is new for 2026 — what exactly does it require, and how
    many students have completed it?"** — The IDEAS page announces the diploma but publishes **no
@@ -983,7 +984,7 @@ from other schools.**
 - Procedural **FAFSA / CSS Profile** timelines
 - **Entrepreneurial Studies Diploma** requirements, capstone, internship structure
 - **Accommodations counts** and College Board/ACT accommodations process
-- **Speech-language services** (no published offering)
+- **Speech-language services** (no published offering) *(superseded 2026-12-07, see Method)*
 - Specific **admissions board seats** held by staff (referenced generically, not named)
 - A published **counselor:student ratio** figure (must be derived from enrollment)
 

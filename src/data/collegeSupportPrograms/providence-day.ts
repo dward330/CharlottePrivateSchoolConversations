@@ -1102,7 +1102,7 @@ export const providenceDay: CollegeSupportProgram = {
       'Is every application read before submission, and do you have a stated Early Decision / Early Action strategy?',
       'What is your position on test-optional, and what share of last year’s class actually submitted scores?',
       'Five counselors share 179 seniors — does each student keep the same counselor from 9th grade to graduation?',
-      'How are testing accommodations documented for College Board and ACT, how many Upper School students hold them, and is occupational therapy billed directly to families?',
+      'How are testing accommodations documented for College Board and ACT, and how many Upper School students hold them?',
       'How many students are enrolled in the Entrepreneurial Studies Diploma, and has anyone completed it yet?',
       'Your profile names 30 AP courses, but AP German, AP Business with Personal Finance and AP Music Theory have no row in its May 2026 score table. Are all three running this year?',
       'Your 2026–27 profile lists French 8 and Latin 6, but the 2026–27 Course of Study does not. Are they offered this year?',
