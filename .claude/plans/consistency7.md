@@ -569,6 +569,19 @@ page, the Country Day and Davidson Day brackets, the PD endowment capture) it wa
   the matrix cell carries it again, cited, and the open item above about the five-season bar is
   closed. Charlotte Christian's "Football — Estep era" (2007–2022) is a coach's tenure and stays;
   the James-era bar beside it runs through 2025–26. Sports re-captured from `375d483b` ✓.
+- **Three complete seasons on every bar (user, 2026-12-06).** Every sport's win-% bar at every
+  school now sums at least 2023–24 to 2025–26 (Davidson Day's five-season runs end there too),
+  ties counted half at every school (Latin field hockey .706 → .703). Highlight bars are kept and
+  tagged after the three-season bars (the default applied, since the user did not choose):
+  Davidson Day's 2019–20 peak, Carmel's 2020–21 and 2021–22 title seasons, Charlotte Christian's
+  Estep era. Catholic's two single-season baseball bars merged into one; Covenant Day's softball bar
+  is now overall (53–25–1), not conference-only. Sources: the school's own figure where published
+  (Covenant Day's 2026 Spring Sports Highlights: softball 23-6, baseball 12-14, where MaxPreps says
+  13-15), else MaxPreps history (curl) or per-season schedule pages (Chrome, for Carmel). The other
+  schools' athletics sites embed only the current schedule (Carmel, Providence Day) or are not
+  reachable (Cannon, Country Day and Charlotte Christian answer 403 and are not on Chrome's allowed
+  list; Catholic's links no results). Every MaxPreps season that overlaps a title-table cell
+  matches it. Sports re-captured from `ac1e35ae` ✓.
 - **PD-W3.** The live page's 178 bold against our 182: 1 added (Stevenson), 5 removed, 177
   unchanged. All eight Ivies and every less selective college the card names stay bold.
 - **CAN-W6** went on the end of Cannon's matrix rather than mid-table, so no overlay path moves.
