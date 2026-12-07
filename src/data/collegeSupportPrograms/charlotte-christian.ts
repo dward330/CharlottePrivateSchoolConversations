@@ -619,7 +619,7 @@ export const charlotteChristian: CollegeSupportProgram = {
     ],
     collegesTitle: 'Every acceptance, 2023–2026',
     colleges,
-    collegesTotal: '249 institutions · bold = a Class of 2025 or 2026 graduate enrolled',
+    collegesTotal: '249 institutions · **bold** = a Class of 2025 or 2026 graduate enrolled',
     scholarships: [
       'Over $3M in academic scholarships offered · Class of 2026',
       '$6.4M scholarships · Class of 2025',

@@ -684,7 +684,7 @@ export const cannon: CollegeSupportProgram = {
     ],
     collegesTitle: 'Every acceptance, 2022–2026',
     colleges,
-    collegesTotal: '352 institutions · bold = a Class of 2023 student enrolled',
+    collegesTotal: '352 institutions · **bold** = a Class of 2023 student enrolled',
     scholarships: [
       'No merit-scholarship total published',
       'Morehead-Cain: a 2015 recipient, nothing current',

@@ -763,7 +763,7 @@ export const charlotteCountryDay: CollegeSupportProgram = {
     ],
     collegesTitle: 'Every acceptance, 2023–2026',
     colleges,
-    collegesTotal: '363 institutions · bold = enrolling a Class of 2026 student',
+    collegesTotal: '363 institutions · **bold** = enrolling a Class of 2026 student',
     scholarships: [
       '$14.7M scholarship offers · Class of 2026',
       '1 Morehead-Cain Scholar (34 all-time)',

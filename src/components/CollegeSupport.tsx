@@ -624,9 +624,22 @@ function CollegeList({ data }: { data: Outcomes }) {
         aria-label={t('collegeSupport.filterAria')}
       />
 
+      {/* The live "N shown" count appears only while a filter or search narrows the
+          list; unfiltered, the school's own total says the same thing (user,
+          2026-12-06). The total runs through RichText so its **bold** key word
+          renders bold, the same weight as the enrolling names it explains. */}
       <div className="cs-count text-muted">
-        {t('tables.shown', { count: shown.length })}
-        {data.collegesTotal && ` · ${data.collegesTotal}`}
+        {(() => {
+          const filtered = shown.length !== data.colleges.length
+          const count = filtered || !data.collegesTotal ? t('tables.shown', { count: shown.length }) : null
+          return (
+            <>
+              {count}
+              {count && data.collegesTotal && ' · '}
+              {data.collegesTotal && <RichText text={data.collegesTotal} />}
+            </>
+          )
+        })()}
       </div>
 
       <div className="cs-college-list">

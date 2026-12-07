@@ -603,7 +603,7 @@ export const gastonDay: CollegeSupportProgram = {
     ],
     collegesTitle: 'Every acceptance, 2019–2025',
     colleges,
-    collegesTotal: '231 institutions · bold = a Class of 2025 student enrolled',
+    collegesTotal: '231 institutions · **bold** = a Class of 2025 student enrolled',
     scholarshipsTitle: 'Merit scholarships won, by class',
     scholarships: [
       '2025 — $3.76M / 21 students',

@@ -778,7 +778,7 @@ export const providenceDay: CollegeSupportProgram = {
     ],
     collegesTitle: 'Every acceptance, 2023–2026',
     colleges,
-    collegesTotal: '383 institutions · bold = more than one graduate from the Classes of 2023–2026 enrolled there, as the school’s College Acceptances page marks it',
+    collegesTotal: '383 institutions · **bold** = more than one graduate from the Classes of 2023–2026 enrolled there',
     // Where the Class of 2026 enrolled — every college and count as printed on the
     // school's College Decisions 2026 infographic (re-read from the image 2026-12-03,
     // in the image's own order). 77 colleges; the counts sum to the 176 graduates.
