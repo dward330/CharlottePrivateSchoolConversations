@@ -299,3 +299,36 @@ Brief: `consistency-self-scan/review.md`; before-dump: none.
 - **Pass 3** (fix diff `6f622d88..163f4bf1`): 0 found.
 - Fixed, not re-reviewed: none. Open: none. Noted for the rescan, not reviewed: Charlotte Latin's
   Service headline "a national first" (dump L798) is an unattributed first in our own words.
+
+### Phase 2 (2026-12-07, nine locales)
+
+**Method.** `origin/main` had not moved (`fe9c68cb`). `i18n_splice_work.mjs` per locale: 16,888
+kept, 145 added, 145 dropped (college-support 48, the-arts 26, sports 23, after-school 14,
+student-clubs 12, financial-aid-report 7, metric-values 6, international-travel 5,
+summer-programs 2, admissions 1, course-offerings 1), the same set in all nine. All 145 were paired
+with their reviewed predecessor by `at` path from this branch's committed work files and edited in
+place, by nine translator agents (one per locale) checked by a validator (figures and `$` amounts
+verbatim, `**` pairs, arrows, native script, no stored bidi controls, length ratio). Overlays
+rebuilt for all 14 topics × 9 locales (99 files changed). No content block or chrome key needed
+work.
+
+**Kept over the validator (reviewed wording wins).** fr "niveaux 1 à 5" / "9 à 12" and fa
+"2014 تا 2025" restored after the translators had re-typed them as dash ranges; fa and ar keep the
+reviewed `←` arrows in Latin's Stagecraft sequence; ar and hi keep the reviewed ordinal words for
+"10th decile" and ar "10-decile". These and the grade-number renderings of "juniors and seniors"
+(es, fr, ht, it), "first … twelfth" (hi), "ninth-grade" (fr) and the ar dual for "age 2" are the
+14 `check:digits` items.
+
+**Verified on the final tree:** `npm run build` passes every gate, `check:live` included.
+`check:translations`, `check:fr`, `check:hi`, `check:fa`, `check:bidi`, `check:currency`,
+`check:money` 0. `check:sepdrift` 0 drifted and `check_figures.py` 0 in all nine. `i18n:leaks`:
+this round's units flag only it "#6 IN 6A" (Italian "in", the reviewed form). Path replay TOTAL 0
+in all nine (each topic's control shortfall equals its edited-unit count). `check_work_integrity`:
+only splice-shaped items (145 re-stamped + 145 replaced per locale), 0 foreign-script entries.
+`audit:daterender` (nine locales) and `audit:moneyrender` (es, fr, it), default scope: 0. Headless
+render probe: all 1,251 changed school-page units render in all nine locales (the 6 Compare quals
+are covered by `check:runtime`/`check:live`).
+
+**For the next round (translators' notes, English left as approved).** Latin's "carry more weight"
+and Latin's after-school "**Grades 1–5 pricing** — $295 …" now read as plain or fragmentary; Latin's
+Service headline "a national first" is an unattributed first (noted in Phase 1).
