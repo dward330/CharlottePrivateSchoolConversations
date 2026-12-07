@@ -537,6 +537,14 @@ page, the Country Day and Davidson Day brackets, the PD endowment capture) it wa
   college is one where more than one graduate from the Classes of 2023–2026, counted together,
   enrolled. That covers the headline, subhead, Ivy tile, list footer, Applicant's Edge, the
   "less selective" box, the Verdict line and the checklist ask.
+- **Acceptance-list footer, all schools (user, 2026-12-06, after the review; a UX change the
+  user asked for).** The word "bold" in every school's `collegesTotal` is now `**bold**`, and
+  the footer renders through `RichText`, so it shows in bold (700). The live "N shown" count
+  appears only while a filter or search narrows the list; unfiltered, the school's total says
+  the same. Providence Day's footer dropped ", as the school's College Acceptances page marks
+  it". Designed in `College Support Section Redesign.dc.html` first, built (`2a7887d7`),
+  re-captured and verified ✓. **Phase 2:** each locale's `collegesTotal` translation must keep
+  the `**…**` markers around its word for "bold".
 - **PD-W3.** The live page's 178 bold against our 182: 1 added (Stevenson), 5 removed, 177
   unchanged. All eight Ivies and every less selective college the card names stay bold.
 - **CAN-W6** went on the end of Cannon's matrix rather than mid-table, so no overlay path moves.
