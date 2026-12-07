@@ -247,3 +247,8 @@ Providence Day rebuilt its website in late 2026. Every URL below was probed in a
 - `https://www.providenceday.org/about/pd-communications/news-media/post/~board/news-media/post/upper-school-gsa-supports-time-out-youth` → <https://www.providenceday.org/pd-communications/news-media/post/~board/news-media/post/upper-school-gsa-supports-time-out-youth>
 - `https://www.providenceday.org/admissions/why-providence-day` → gone; its replacement, /admissions/whats-special-about-providence-day-school, carries none of its figures. Last capture: https://web.archive.org/web/20250517165337/https://www.providenceday.org/admissions/why-providence-day
 - `https://www.providenceday.org/the-pd-difference/equity-inclusion-and-belonging` → <https://www.providenceday.org/community-impact/equity-inclusion-and-belonging>
+
+### Re-verification 2026-12-07 (plan consistency9, self-scan)
+
+- https://web.archive.org/web/20250313123919/https://www.providenceday.org/about/equity-inclusion/office-of-equity-inclusion-summary-report/connectivity (curl, HTTP 200): under "COMMUNITY" the page lists "Anti-Racist Task Force (2020)" ("This parent-led group …") and "Black Families Network and Hispanic Families Network (2021)". That is three parent groups. The Parents' Association Cultural Connections committee is not on this page.
+- The Affinity & Identity Groups card's subhead says "three parent groups", while its Parents row names four entries (the three above plus the Cultural Connections committee). Logged as a consistency9 finding; no app change made here.

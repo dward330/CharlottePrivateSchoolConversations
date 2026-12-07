@@ -176,3 +176,11 @@ $25,010 / $26,320 / $26,910).
 https://www.davidsonday.org/admission/tuition-and-affordability (HTTP 200, 2026-11-22) still prints all three rules
 above. Derived at the Upper School rate of $26,910: 90% is $24,219 and all but $500 is $26,410, both above the
 $23,910 implied by the $3,000 minimum. The report attributes all three and picks none.
+
+### Re-verification 2026-12-07 (plan consistency9, self-scan)
+
+https://www.davidsonday.org/admission/tuition-and-affordability, read in Chrome on 2026-12-07 (a
+scripted fetch gets HTTP 403). The FAQ says: "Davidson Day School currently offers two scholarships:
+Acclaim Scholars, which are for students in the class of 2030, and the Wolter Family Foundation
+Scholarship, which is for Upper School students. Merit and a demonstrated financial need criteria
+must be met." Upper School tuition still reads $26,910.

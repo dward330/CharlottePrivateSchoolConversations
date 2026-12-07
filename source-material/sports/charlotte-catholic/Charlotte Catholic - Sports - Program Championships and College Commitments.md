@@ -273,3 +273,22 @@ superseded. By the user's ruling of 2026-12-06 (plan consistency8, PD-X1), Provi
 now reads 27–5 (MaxPreps), and its bar reads 75–21 (.781). The 24–7 is from Providence Day's
 Win-Loss Records PDF, citing HighSchoolOT's 2025 bracket; the two sources disagree, and by the
 user's ruling MaxPreps wins. Nothing on this school's card changes.
+
+### Re-verification 2026-12-07 (plan consistency9, self-scan)
+
+The card's two rank lines ("National recognition" above) carry no season and no ranker for
+football. MaxPreps team pages read by curl (HTTP 200), 2026-12-07; values are the page's embedded
+ranking objects (`contextName`, `rank`), verbatim:
+
+- https://www.maxpreps.com/nc/charlotte/charlotte-catholic-cougars/lacrosse/25-26/ :
+  "National" 28 · "North Carolina" 1 · "North Carolina Division 1A-6A" 1 · "Charlotte" 1.
+- https://www.maxpreps.com/nc/charlotte/charlotte-catholic-cougars/lacrosse/24-25/ :
+  "National" 186 · "North Carolina" 8 · "North Carolina Division 4A - West" 3 · "Charlotte" 3.
+  So "#28 … up from #186" is MaxPreps 2025–26 against 2024–25.
+- https://www.maxpreps.com/nc/charlotte/charlotte-catholic-cougars/football/25-26/ :
+  "National" 639 · "North Carolina" 35 · "North Carolina Division 6A" 6 · "Charlotte" 20.
+- https://www.maxpreps.com/nc/charlotte/charlotte-catholic-cougars/football/24-25/ :
+  "North Carolina" 17 · "North Carolina Class 4A West" 8 · "Charlotte" 12.
+
+No MaxPreps season shows football at #4 in 6A. The "#4 in 6A" line above has no recorded source
+or date; its origin is undetermined (possibly an in-season poll).
