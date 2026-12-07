@@ -224,6 +224,14 @@ export const charlotteLatin: SportsProgram = {
         cells: [{ result: 'NONE' }, { result: 'RUNNER-UP' }, { result: 'RUNNER-UP' }],
         note: 'Back-to-back finals, lost to Carmel Christian in 2025 and Durham Academy in 2026',
       },
+      {
+        program: 'Softball',
+        // NCISAA Division I brackets, read 2026-12-07 (plan consistency8): 2023-24 and 2025-26 won
+        // a first-round game and lost the quarterfinal; 2024-25 lost the final series to Charlotte
+        // Christian (2–3, 1–3). Bracket rows carry no season record.
+        cells: [{ result: 'NONE' }, { result: 'RUNNER-UP' }, { result: 'NONE' }],
+        note: 'Lost the 2025 final series to Charlotte Christian',
+      },
     ],
     didNotWin:
       'In 2025–26: volleyball (North Raleigh Christian) · field hockey and girls tennis (Charlotte Country Day) · girls lacrosse, girls soccer, football and girls swimming (Providence Day) · boys basketball (Forsyth Country Day) · girls basketball (Cannon) · boys lacrosse, boys tennis, girls cross country and girls track (Durham Academy) · boys soccer, boys cross country and boys track (Christ School) · boys swimming (Cary Academy) · baseball (Charlotte Christian) · softball (Covenant Day).',
@@ -268,6 +276,7 @@ export const charlotteLatin: SportsProgram = {
       { label: 'NCISAA — 2025 girls soccer bracket', url: 'https://archives.ncisaa.org/index.php?sport=17&years=2024-2025' },
       { label: 'NCISAA — 2025 boys tennis bracket', url: 'https://archives.ncisaa.org/index.php?sport=16&years=2024-2025' },
       { label: 'NCISAA — 2026 boys tennis bracket', url: 'https://archives.ncisaa.org/index.php?sport=16&years=2025-2026' },
+      { label: 'NCISAA — 2025 softball bracket', url: 'https://archives.ncisaa.org/index.php?sport=21&years=2024-2025' },
       { label: '2024 cross country team results (official timing)', url: 'http://results.tfmeetpro.com/Mitchell_Timing/NCISAA_XC_Championships_2024/' },
       {
         label: '2024 boys swimming title',

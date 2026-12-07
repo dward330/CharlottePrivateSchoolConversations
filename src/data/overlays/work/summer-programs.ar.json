@@ -6553,8 +6553,6 @@
         "charlotte-country-day:catalog.camps[0].dayLabel",
         "charlotte-country-day:catalog.camps[1].dayLabel",
         "charlotte-country-day:catalog.camps[2].dayLabel",
-        "charlotte-country-day:catalog.camps[3].dayLabel",
-        "charlotte-country-day:catalog.camps[5].dayLabel",
         "charlotte-country-day:catalog.camps[7].dayLabel",
         "charlotte-country-day:catalog.camps[8].dayLabel",
         "charlotte-country-day:catalog.camps[9].dayLabel",
@@ -6723,6 +6721,15 @@
       "t": "الصف 1–الصف 9"
     },
     {
+      "text": "M–F · M–Th in 4-day wk",
+      "of": "4a0b1b32",
+      "at": [
+        "charlotte-country-day:catalog.camps[3].dayLabel",
+        "charlotte-country-day:catalog.camps[5].dayLabel"
+      ],
+      "t": "الاثنين–الجمعة · الاثنين–الخميس في أسبوع الأيام الـ 4"
+    },
+    {
       "text": "June 8-12; June 15-18; June 22-26",
       "of": "4971fb10",
       "at": [
@@ -6765,12 +6772,12 @@
       "t": "29 يونيو–2 يوليو"
     },
     {
-      "text": "The school’s traditional full-day camp, offered in three weeks here, plus the shortened July 3 week (listed separately).",
-      "of": "18207c9b",
+      "text": "The school’s traditional full-day camp, offered in three weeks here, one of them the shortened Juneteenth week, plus the shortened July 3 week (listed separately).",
+      "of": "8b6b44d7",
       "at": [
         "charlotte-country-day:catalog.camps[5].desc"
       ],
-      "t": "مخيم المدرسة التقليدي ليوم كامل، يُقدَّم هنا في ثلاثة أسابيع، إضافةً إلى أسبوع 3 يوليو المختصَر (مُدرَج على حدة)."
+      "t": "مخيم المدرسة التقليدي ليوم كامل، يُقدَّم هنا في ثلاثة أسابيع، أحدها أسبوع Juneteenth المختصَر، إضافةً إلى أسبوع 3 يوليو المختصَر (مُدرَج على حدة)."
     },
     {
       "text": "JK–Grade 5",

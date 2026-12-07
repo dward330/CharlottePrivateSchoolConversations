@@ -73,8 +73,9 @@ out (its *Out of scope* section) unless the diff made it worse.
 ## Second-pass mode
 
 Use this mode when the brief names a **fix diff** and a **first-pass findings file**: `/implement`
-fixed the first-pass findings the developer picked and wants only those fixes checked. It is the last pass;
-`/implement` caps the loop at two.
+fixed the first-pass findings the developer picked and wants only those fixes checked. `/implement`
+uses this mode for pass 2 (on the pass-1 fixes) and pass 3 (on the pass-2 fixes, given both
+findings files) and caps the loop at three.
 
 - **Fix diff:** `{{FIX_DIFF}}`. Run it yourself. It is the only change in scope.
 - **First pass's findings, each marked fixed, declined by the developer, or rejected:**

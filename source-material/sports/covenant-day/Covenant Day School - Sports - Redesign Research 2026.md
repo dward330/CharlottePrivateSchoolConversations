@@ -61,3 +61,12 @@ Sources: https://www.maxpreps.com/nc/matthews/covenant-day-lions/{softball,baseb
 
 - Softball 12-12 · 18-7-1 · 23-6 (school) = 53–25–1 (.677), overall rather than conference-only
 - Baseball 14-13 · 18-7 · 12-14 (school; MaxPreps says 13-15) = 44–34 (.564)
+
+### Re-verification 2026-12-07 (plan consistency8, implement)
+
+The shared 2026-12-06 note above names one roster exception, Providence Day's 2024–25 boys
+basketball ("24–7 on the card, 27-5 on MaxPreps; the bar keeps the card's cells"). That is
+superseded. By the user's ruling of 2026-12-06 (plan consistency8, PD-X1), Providence Day's card
+now reads 27–5 (MaxPreps), and its bar reads 75–21 (.781). The 24–7 is from Providence Day's
+Win-Loss Records PDF, citing HighSchoolOT's 2025 bracket; the two sources disagree, and by the
+user's ruling MaxPreps wins. Nothing on this school's card changes.

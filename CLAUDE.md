@@ -50,8 +50,9 @@ lost. That is the bar a plan is written to.
 
 **Every implementation gets an adversarial review at the end of Phase 1.** `/implement`
 spawns a fresh agent to try to prove the work wrong. `/implement` then checks the findings
-itself and asks you which to fix. One second pass checks those fixes and asks again (never
-a third). Phase 2 is not reviewed. A plan never needs to list this step.
+itself and asks you which to fix. A second pass checks those fixes and asks again, and a third
+pass does the same for the second pass's fixes (never a fourth; user, 2026-12-07). Phase 2 is
+not reviewed. A plan never needs to list this step.
 
 **Every plan that touches user-facing text is built English-first, in two phases.**
 `/implement` builds the feature in English, commits it to the branch, and **stops** — then
@@ -1443,14 +1444,17 @@ a gate.
   and the identical-strings report). Either fix the findings or ship the check as a
   report with exit 0 — never leave a gate red by default.
 - **A headline must agree with the list beneath it: `npm run check:consistency`** (in the
-  build). It gates rules R1–R7 and R9–R12: the College Pipeline funnel headline and Compare
+  build). It gates rules R1–R7 and R9–R16: the College Pipeline funnel headline and Compare
   commit rows against the roster (the funnel and bars are now *derived*,
   `src/lib/pipeline.ts`), camp intros against the camp rows, course teasers against
   Compare and the rendered rows ("shown here as N entries"), the teaser's AP count against `advanced-courses`, `~N:1`
   ratio notation, "absent …" lists against their `n / total`, Sports Offered season
   headers and "N sports" figures, a camp row's "offered in N weeks" against its week list,
   Financial Aid component counts and percentages against the grid, and one conference and
-  level per college and sport group across every school's roster (R12). R8
+  level per college and sport group across every school's roster (R12), the Winning Record
+  title table against the Cup point sources (R13), a camp's day label against its own four-day
+  price (R14) and against a four-day date range in its weeks (R15), and each win-% bar against
+  the sum of its matrix cells (R16). R8
   (`-- --report`) groups every `<number> <noun>` pair per school and **is a report, never
   a gate**. Fix a finding in the data; never allowlist it (plans `consistency`,
   `consistency2`). The gate sees only the shapes it was written for; **`/consistency-self-scan`**

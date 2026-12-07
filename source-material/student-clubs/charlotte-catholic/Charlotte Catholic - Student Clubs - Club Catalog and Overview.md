@@ -351,3 +351,7 @@ Culture 5, Sports 13, General Interest 8, as the self-scan found. Every club, ad
 "The 61 clubs (2026–27 directory)" above. 27 clubs print no description yet. The Club Catalog,
 its headline, the Affinity and Academic & Competitive cards, the Applicant's Edge line and the
 Compare `us-organizations` cell are rebuilt from it (plan consistency7, CCHS-W1).
+
+### Re-verification 2026-12-06 (plan consistency8, self-scan)
+
+https://www.charlottecatholic.org/departments/campus-ministry/clubs, read in Claude in Chrome (rendered `textContent`) 2026-12-06, still "updated for the 26-27 school year". 61 "Staff Advisor:" entries. Mr. Tucker advises two clubs with two different rooms, verbatim: "Robotics Club Staff Advisor: Mr. Tucker Room: 512" and "Collegiate Athletics Recruiting Society Staff Advisor: Mr. Tucker Room: 517". The 2025–26 directory below listed Robotics in 517; the 2026–27 one lists it in 512, the same room as "Global Citizens Club Staff Advisor: Ms. Cabana Room: 512". The app matches the live page on both clubs. Room values: 57 filled, 3 blank and 1 "TBD", so "all but four list a meeting room" holds.

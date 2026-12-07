@@ -313,3 +313,7 @@ Second re-scan after PR #509. Two checks, both against the school's own pages.
 - https://www.charlottecountryday.org/summer (HTTP 200): "over 150 exciting camp options for children ages 4–18" and "$30/week (supervised lunch – bring your own lunch)".
 - https://www.charlottecountryday.org/cd-experience/after-school (HTTP 200): "hundreds of camps for children ages 3–18".
 - https://www.charlottecountryday.org/summer/camp-ready (HTTP 200) says both "Lunch is provided in the dining hall for campers registered for Lunch Care." and, under Lunch Care, "Campers must bring their own packed lunch."
+
+### Re-verification 2026-12-06 (plan consistency8, self-scan)
+
+- https://resources.finalsite.net/images/v1768310602/charlottecds/charlottecds/ffivawlw5eojdrzsp3wn/2026SummerProgramslisting.pdf (HTTP 200, `pdftotext -layout`): the two full-day rows in the starred Juneteenth week read verbatim `Camp Buccaneer  June 15-18*  Full Day  JK  Grade 5  $ 560.00` and `La Finca Farm Camp  June 15-18*  Full Day  Grade 1  Grade 9  $ 560.00`. June 15, 2026 is a Monday and June 18 a Thursday, so that week is Monday to Thursday; the listing prints no legend for the asterisk. Unchanged from 2026-11-22.

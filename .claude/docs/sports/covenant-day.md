@@ -1,5 +1,5 @@
 # Covenant Day School — Sports
-> Distilled from 19 source document(s) in `source-material/sports/covenant-day/`. Auto-extracted full text, lightly cleaned. Rebuilt 2026-12-06.
+> Distilled from 19 source document(s) in `source-material/sports/covenant-day/`. Auto-extracted full text, lightly cleaned. Rebuilt 2026-12-07.
 **Documents:** College Commitments Class of 2027, 247Sports Recruiting Rankings, Awards and Honors, Championships, Coaches Pedigree and Continuity, College Commitments 2024-2026, Facilities and Infrastructure, NIL Landscape, National Profile, Power 4 Offers, Professional Athletes, Redesign Research 2026, Sports Medicine and Performance, Sports Offered, Team Levels (V-JV-MS), Top 100 Recruiting Rankings, Varsity Roster Cross-Reference 2026, Wells Fargo Cup Standings 2020-2026, Win-Loss Records
 
 
@@ -753,12 +753,21 @@ athletes** all-time. The 2024-2026 college pipeline is 33 documented commitments
 
 ### Re-verification 2026-12-06 (plan consistency7, three-season win-% bars)
 
-The user asked (2026-12-06) that every win-% bar cover at least the last three complete seasons, 2023–24 to 2025–26, with ties counted half. The school's own published season record wins where it has one; the school's athletics pages checked publish only the current schedule (or refused scripted and Chrome access), so the rest are MaxPreps (history pages by curl, HTTP 200; per-season schedule pages read in Claude in Chrome where the history table shows 0-0). Every MaxPreps season that overlaps a Winning Record cell matches it.
+The user asked (2026-12-06) that every win-% bar cover at least the last three complete seasons, 2023–24 to 2025–26, with ties counted half. The school's own published season record wins where it has one; the school's athletics pages checked publish only the current schedule (or refused scripted and Chrome access), so the rest are MaxPreps (history pages by curl, HTTP 200; per-season schedule pages read in Claude in Chrome where the history table shows 0-0). Every MaxPreps season that overlaps a figure on the card matches it, with two exceptions found on the roster: Providence Day's 2024–25 boys basketball (24–7 on the card, 27-5 on MaxPreps; the bar keeps the card's cells) and Covenant Day's 2025–26 baseball (the school's 12–14, 13-15 on MaxPreps; the school's figure is used).
 
 Sources: https://www.maxpreps.com/nc/matthews/covenant-day-lions/{softball,baseball}/history/; the school's 2026 Spring Sports Highlights (https://www.covenantday.org/athletics/lionsnews/lions-news-details/~board/lions-news/post/2026-spring-sports-highlights-1781042195259, read in Chrome) prints softball "a 23-6 season" ("10-1" in conference) and baseball 12-14; the school posted no spring highlights for 2024 or 2025.
 
 - Softball 12-12 · 18-7-1 · 23-6 (school) = 53–25–1 (.677), overall rather than conference-only
 - Baseball 14-13 · 18-7 · 12-14 (school; MaxPreps says 13-15) = 44–34 (.564)
+
+### Re-verification 2026-12-07 (plan consistency8, implement)
+
+The shared 2026-12-06 note above names one roster exception, Providence Day's 2024–25 boys
+basketball ("24–7 on the card, 27-5 on MaxPreps; the bar keeps the card's cells"). That is
+superseded. By the user's ruling of 2026-12-06 (plan consistency8, PD-X1), Providence Day's card
+now reads 27–5 (MaxPreps), and its bar reads 75–21 (.781). The 24–7 is from Providence Day's
+Win-Loss Records PDF, citing HighSchoolOT's 2025 bracket; the two sources disagree, and by the
+user's ruling MaxPreps wins. Nothing on this school's card changes.
 
 
 ---

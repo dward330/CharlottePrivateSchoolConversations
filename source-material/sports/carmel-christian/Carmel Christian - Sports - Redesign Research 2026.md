@@ -171,3 +171,45 @@ Sources: https://www.maxpreps.com/nc/matthews/carmel-christian-cougars/basketbal
 - Boys soccer 7-9 · 10-6 · 9-7-1 = 26–22–1 (.541)
 - Girls soccer 10-8-1 · 13-5 · 14-5 = 37–18–1 (.670)
 - The 2021–22 basketball (26–3) and 2020–21 soccer (14–1) title seasons stay as tagged highlight bars
+
+### Re-verification 2026-12-06 (plan consistency8, self-scan)
+
+Fetched by curl (HTTP 200) on 2026-12-06 to check whether the card's "Regular-season records:
+2021–22 26–3, 2022–23 28–4" excludes the state finals.
+
+- https://www.maxpreps.com/nc/matthews/carmel-christian-cougars/basketball/21-22/schedule/ —
+  header "21-22 Overall 26-3", "26-3 0.897 Win Pct". The schedule includes the final: "On 2/26,
+  the Carmel Christian varsity basketball team won their neutral playoff game against Greensboro
+  Day School (Greensboro, NC) by a score of 71-66."
+- https://www.maxpreps.com/nc/matthews/carmel-christian-cougars/basketball/22-23/schedule/ —
+  header "22-23 Overall 28-4", "28-4 0.875 Win Pct". The schedule includes the final: "On 2/25,
+  the Carmel Christian varsity basketball team lost their neutral playoff game against Christ
+  School (Arden, NC) by a score of 53-48."
+
+So both figures are MaxPreps overall season records with the state final counted, not
+regular-season records. S15 above (the MaxPreps history page) gives the same two figures.
+
+### Re-verification 2026-12-07 (plan consistency8, implement)
+
+Fetched by curl on 2026-12-07 to see whether the two older basketball records on the card are
+also full-season records with playoff games counted.
+
+- https://www.maxpreps.com/nc/matthews/carmel-christian-cougars/basketball/15-16/schedule/ —
+  `HTTP/2 200`, no redirect. Header "Overall 22-8". The game descriptions list conference,
+  non-conference and tournament games; no playoff game is listed (last listed game Feb 9).
+- https://www.maxpreps.com/nc/matthews/carmel-christian-cougars/basketball/16-17/schedule/ —
+  `HTTP/2 200`, no redirect. Header "Overall 21-6". No playoff game is listed (last listed game
+  Feb 18).
+
+So the card now splits the sentence: 2021–22 26–3 and 2022–23 28–4 as "Season records, state
+finals included (MaxPreps)", and 2016–17 21–6 and 2015–16 22–8 as "MaxPreps season records for
+earlier years", without a claim about playoffs. The MaxPreps history page was added to the
+Winning Record sources.
+
+
+The shared 2026-12-06 note above names one roster exception, Providence Day's 2024–25 boys
+basketball ("24–7 on the card, 27-5 on MaxPreps; the bar keeps the card's cells"). That is
+superseded. By the user's ruling of 2026-12-06 (plan consistency8, PD-X1), Providence Day's card
+now reads 27–5 (MaxPreps), and its bar reads 75–21 (.781). The 24–7 is from Providence Day's
+Win-Loss Records PDF, citing HighSchoolOT's 2025 bracket; the two sources disagree, and by the
+user's ruling MaxPreps wins. Nothing on this school's card changes.

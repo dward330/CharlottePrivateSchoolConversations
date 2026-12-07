@@ -594,3 +594,21 @@ The user asked (2026-12-06) that every win-% bar cover at least the last three c
 Sources: https://www.maxpreps.com/nc/charlotte/providence-day-chargers/lacrosse/girls/history/ (pdschargers.com embeds only the current schedule).
 
 - Girls lacrosse 14-6 · 20-1 · 13-8 = 47–15 (.758)
+
+### Re-verification 2026-12-06 (plan consistency8, self-scan)
+
+- https://www.maxpreps.com/nc/charlotte/providence-day-chargers/basketball/history/ (curl, HTTP 200): varsity boys basketball "2025-26 … overallRecord 23-7, leagueRecord 9-1"; "2024-25 … overallRecord 27-5, leagueRecord 10-0"; "2023-24 … Ron Johnson … overallRecord 25-9, leagueRecord 8-2".
+- https://www.maxpreps.com/nc/charlotte/providence-day-chargers/basketball/24-25/schedule/ (curl, HTTP 200): header "24-25 Overall 27-5 Conference 10-0 (1st)"; the schedule's result markers count 27 W and 5 L.
+- The card's 2024–25 cell is "SEMIFINAL 24–7" (matrix, season detail) and the Boys Basketball bar sums it into 72–23. No record in this file cites a source for 24–7 (it first appears in the design-handoff matrix table above). Logged as a consistency8 finding; no app change made here.
+
+### Re-verification 2026-12-07 (plan consistency8, implement)
+
+User ruling 2026-12-06 (PD-X1): the MaxPreps full-season figure replaces 24–7. Correction to the
+self-scan entry above: 24–7 does have a source. `Providence Day - Sports - Win-Loss Records.pdf`
+cites "HighSchoolOT NCISAA 2025 brackets (24–7, semifinal loss)". MaxPreps gives 27-5. The two
+sources disagree (24–7 has more losses than 27-5, so it is not an earlier point in the same
+season), and by the user's ruling MaxPreps wins. The card's
+2024–25 boys basketball cell and season detail now read 27–5, the three-season bar reads 75–21
+(25–9 + 27–5 + 23–7; 75 ÷ 96 = .781) and sits above Girls Lacrosse, and the MaxPreps history page
+above is in the Winning Record sources. The matrix and bar tables earlier in this record keep
+their dated text (24–7, 72–23 .758); they are superseded by this entry.

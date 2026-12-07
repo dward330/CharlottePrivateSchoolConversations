@@ -228,10 +228,10 @@ export const trinityEpiscopal: AfterSchoolProgram = {
     strengths: [
       '**The monthly rate is published on the tuition page** — $380 a month, listed with tuition under "Other Fees", so the cost of care is easy to find.',
       '**Every per-day rate is lower with financial support.** Drop-in falls from $31 to $25 and a half day from $51 to $30. A full day falls from $72 to $45 for a first sibling, or $40 for each additional sibling.',
-      '**Half days are complimentary for monthly registered students.** Early-dismissal days are where care is hardest to arrange and where several peers charge a premium.',
+      '**Half days are complimentary for monthly registered students.** Early-dismissal days are where care is hardest to arrange.',
       '**A sibling rate is published** — $355 against $380 for each additional sibling — so the discount is stated rather than implied.',
       '**Coverage runs to 6:00 p.m.**, a late close, and it is one uniform program across the whole K–8 span rather than a split Lower/Middle arrangement.',
-      '**Conference days are covered** — a full-day rate of $72/day is "offered during conferences", which several peers do not address at all.',
+      '**Conference days are covered** — a full-day rate of $72/day is "offered during conferences".',
       '**The program has a stated purpose beyond supervision**: dedicated time for homework and reading, outdoor play, and activities such as art and board games.',
     ],
     // No watch-outs (user, 2026-09-16) — notes on what TED does not publish (no

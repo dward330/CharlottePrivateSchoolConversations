@@ -7,7 +7,7 @@
 > materially changed gets recorded here **in the same PR that changes it** — see
 > [Maintaining this index](#maintaining) at the bottom.
 
-**19 active** · 0 retired · Last updated **2026-12-06**
+**19 active** · 0 retired · Last updated **2026-12-07**
 
 ---
 
@@ -163,7 +163,7 @@ the plan is not done.
 
 **Execute a documented plan: build, verify, PR, close the loop.**
 
-`.claude/skills/implement/SKILL.md` · added 2026-08-02 · updated 2026-12-04 (the design gate checks the design project's artifact with `list_files`, asks to reconnect the Claude artifacts connector if it fails, and re-captures through `publish_files`, plan `designmove`; 2026-11-23: adversarial review for every plan, developer picks the fixes; new general brief `review.md`, plan implreview; 2026-11-22: a capped second review pass on the fixes; 2026-11-21: source-freshness and Claude Design gates; closing-loop review and rescan; 2026-11-05: Phase 2 runs `check:digits`)
+`.claude/skills/implement/SKILL.md` · added 2026-08-02 · updated 2026-12-07 (a third review pass on the second pass's fixes, capped at three, user request after consistency8's pass-2 fix shipped unread; 2026-12-04: the design gate checks the design project's artifact with `list_files`, asks to reconnect the Claude artifacts connector if it fails, and re-captures through `publish_files`, plan `designmove`; 2026-11-23: adversarial review for every plan, developer picks the fixes; new general brief `review.md`, plan implreview; 2026-11-22: a capped second review pass on the fixes; 2026-11-21: source-freshness and Claude Design gates; closing-loop review and rescan; 2026-11-05: Phase 2 runs `check:digits`)
 Ships with `review.md` (the general adversarial reviewer's brief for step 5b, with a second-pass mode; closing-loop plans use `consistency-self-scan`'s brief instead).
 
 The plan is the spec. This skill's job is to execute it faithfully, verify it honestly,
@@ -177,7 +177,7 @@ and leave the index telling the truth about what shipped.
 | 2 | **Gate** — approvals, design project reachable, open questions, staleness, staged research, source freshness |
 | 3 | Branch (never commit to `main`) |
 | 4 | 🇬🇧 **Build Phase 1 — English only** |
-| 5 | Verify Phase 1 · **5b** adversarial review (every plan; you pick which findings to fix), plus one second pass on the fixes (you pick again), capped at two |
+| 5 | Verify Phase 1 · **5b** adversarial review (every plan; you pick which findings to fix), plus a second pass on the fixes and a third on the second pass's fixes (you pick again each time), capped at three |
 | 6 | 🛑 **STOP** — hand the English back for review |
 | 7 | 🌍 Phase 2 — the other nine locales, *after* they confirm |
 | 8 | Commit and PR |
@@ -189,8 +189,9 @@ and leave the index telling the truth about what shipped.
 
 > **🔍 Every plan gets an adversarial review.** A fresh agent tries to prove the work wrong
 > before it comes back to you. You see the confirmed findings and choose which to fix; the rest
-> are recorded as declined. One second pass then checks the fixes and asks you again, and there
-> is never a third. Phase 2 (translation) is not reviewed.
+> are recorded as declined. A second pass then checks the fixes and asks you again, a third pass
+> checks the second pass's fixes, and there is never a fourth. Phase 2 (translation) is not
+> reviewed.
 
 > **🎨 An approved UX change is designed in the design project first, and re-captured after.**
 > The project is the Claude artifact <https://claude.ai/artifact/D5AVGBQ3UNbK1AgznrDZcd>
@@ -835,7 +836,7 @@ a current student without a documented commitment, claim a scholarship, or deplo
 **Scan every school page for places where the app contradicts itself through its own data,
 diagnose each conflict against the live source, and hand the worklist to `/plan`.**
 
-`.claude/skills/consistency-self-scan/SKILL.md` · added 2026-11-21 · updated 2026-12-06 (the K–8 sweep group checks the K–8 schools' Compare cells and stat tiles on Faith, Summer, After School and Financial Aid, plan `k8compare`; 2026-11-23: the developer picks which review findings to fix, and review.md learns "declined" and the student-name rule, plan implreview; eight sweep groups, the brief's student-name rule, plan scangroups); 2026-11-22 (settled S11–S14 and rule R12, plan consistency5; review.md second-pass mode; 2026-11-21: settled ledger; the closing loop) · supporting files: `review.md` (the adversarial reviewer's brief, used by `/implement` step 5b, with a second-pass mode for the fixes),
+`.claude/skills/consistency-self-scan/SKILL.md` · added 2026-11-21 · updated 2026-12-07 (the gate it feeds is now R1–R7 and R9–R16, with R15 short-week day labels and R16 win-% bars against their cells, plan consistency8); 2026-12-06 (the K–8 sweep group checks the K–8 schools' Compare cells and stat tiles on Faith, Summer, After School and Financial Aid, plan `k8compare`; 2026-11-23: the developer picks which review findings to fix, and review.md learns "declined" and the student-name rule, plan implreview; eight sweep groups, the brief's student-name rule, plan scangroups); 2026-11-22 (settled S11–S14 and rule R12, plan consistency5; review.md second-pass mode; 2026-11-21: settled ledger; the closing loop) · supporting files: `review.md` (the adversarial reviewer's brief, used by `/implement` step 5b, with a second-pass mode for the fixes),
 `brief.md` (the sweep agents' brief, filled per run), `dump_pages.py` (page-text dump of
 `dist/school/*`, copied from `consistency-data/`), `settled.md` (the permanent ledger of settled
 rulings, rule ideas turned down and R8 groups triaged as not a conflict; agents never report
@@ -862,7 +863,7 @@ school slug.
 | **4** | Up to eight `general-purpose` sweep agents in parallel, one per school group (eight school groups since plan `scangroups`), each on the filled `brief.md`: ten sweep classes, A/B/C/D, live re-check, R8 triage. |
 | **5** | Greps every quoted value back into the dumps and data files, merges cross-school causes into X rows, checks each new finding's class at schools outside the group that raised it, and records each sweep's time, writes `.claude/plans/<name>-data/` (agent files, `r8.txt`, `findings.md`), and names candidate new `check:consistency` rules. |
 | **6** | Reports the tally, sharpest examples, approvals and decisions, then offers `/plan <name>`, which is two-phase whenever English prose or chrome changes and carries `closing_loop: consistency-self-scan`. A declined plan is marked *Held off* in `findings.md`. |
-| **Loop** | `/implement` runs an **adversarial review** at the end of Phase 1 (one fresh agent on `review.md`, given the diff and page dumps but not the implementer's summary). You pick which of its confirmed findings to fix. When that leads to fixes, a **second pass** checks only those fixes and you pick again, and the loop is **capped at two** because an adversarial reviewer rarely returns empty. A **rescan** follows the merge. Clean ends the loop; otherwise it reports how many findings the round's own fixes caused and offers the next round or a hold-off. |
+| **Loop** | `/implement` runs an **adversarial review** at the end of Phase 1 (one fresh agent on `review.md`, given the diff and page dumps but not the implementer's summary). You pick which of its confirmed findings to fix. When that leads to fixes, a **second pass** checks only those fixes and you pick again, then a **third pass** checks the second pass's fixes, and the loop is **capped at three** because an adversarial reviewer rarely returns empty. A **rescan** follows the merge. Clean ends the loop; otherwise it reports how many findings the round's own fixes caused and offers the next round or a hold-off. |
 
 > **⚠️ A fix lands in one card and misses the second.** Round 2's biggest group was "not
 > published" in one card while another card on the same page published it. A rescan greps every

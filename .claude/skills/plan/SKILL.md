@@ -126,7 +126,8 @@ recurring ones are:
   what shipped. Name the design files each change touches. Never plan a second artifact or a
   scratch canvas as a fallback.
 - **Every plan gets an adversarial review from `/implement`** (step 5b) at the end of Phase 1,
-  plus a second pass on any fixes, and the user picks which findings to fix in both. Phase 2 is
+  plus up to two more passes, each on the previous pass's fixes (three at most), and the user
+  picks which findings to fix in every pass. Phase 2 is
   not reviewed. Do not write a review step into the plan: it would run twice.
 - **Consistency rounds close their own loop.** A plan handed over by `/consistency-self-scan`
   gets `closing_loop: consistency-self-scan` in its front matter, which selects the consistency

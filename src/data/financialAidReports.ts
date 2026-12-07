@@ -2933,7 +2933,7 @@ const TRINITY_EPISCOPAL: FinancialAidReport = {
         { label: 'Grade 8', amount: 1045 },
       ],
       figureNote:
-        'Trinity prices the activity fee **per grade**, which few schools do. It runs from **$215** in Kindergarten to **$1,045** in 8th grade, rising at grade 4 (**$545**) and again at grade 6 (**$965**). What the fee buys is not stated.',
+        'Trinity prices the activity fee **per grade**. It runs from **$215** in Kindergarten to **$1,045** in 8th grade, and it holds steady only from grade 1 to grade 2 (**$225**) and from grade 6 to grade 7 (**$965**). What the fee buys is not stated.',
       componentsTitle: 'What sits outside tuition',
       components: [
         { label: 'Activity fee — per grade · $215 to $1,045', status: 'priced' },
