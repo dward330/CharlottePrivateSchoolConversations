@@ -406,8 +406,8 @@ commits them:
    - `npm run schema`. Only PD's learning-support cells and the document count should
      change in `.claude/docs/DATA-SCHEMA.md`.
    - `npx tsc -b`, then `npm run build`. `check:live` is **expected red** in Phase 1 on the
-     2 retired college-support stamps × 9 locales only (plus the source label if
-     `sources[].label` is extracted; measure, don't assume). If it blocks the browser
+     3 retired college-support stamps × 9 locales only (2 from step 4, 1 from the review's
+     checklist fix; see Implementation notes). The source label is not extracted (measured). If it blocks the browser
      build, use `npx vite build && npm run prerender`.
 
 8. **Browser check** (see Verification). Then commit with **explicit paths** after
@@ -436,8 +436,9 @@ precedent.
    its stamps against `src/data/overlays/work/<topic>.es.json`. Expected:
    - `learning-support`: roughly 70–100 **added** (PD) and **0 dropped**. Shared strings
      only gain `at` paths.
-   - `college-support`: exactly **2 retired** (`support[2]` and `flags[0]`) and 2 new, plus
-     1 new if the source label is extracted.
+   - `college-support`: exactly **3 retired** (`support[2]`, `flags[0]` and the `checklist`
+     question the review reworded; see Implementation notes) and 3 new. The source label is
+     not extracted.
 
    Investigate any other drop before writing.
 
@@ -500,7 +501,7 @@ precedent.
 
 - [ ] `npx tsc -b`: clean (memory `trust-tsc-b-not-tsc-noemit`).
 - [ ] `npm run build`: **exits 1 on `check:live` only**, with findings limited to the
-      retired college-support stamps × 9 locales. Run every check chained after it
+      3 retired college-support stamps × 9 locales. Run every check chained after it
       separately; each must pass. Also run `check:seo` (PD meta description ≤160),
       `check:schema`, `check:spelling` and `check:cardlink`.
 - [ ] **Row count:** a node one-liner over the `services` block prints
@@ -544,7 +545,7 @@ precedent.
 ### Phase 2 — Locales
 
 - [ ] `npm run build` exits **0**: `check:live` green, `check:runtime` resolves all nine.
-- [ ] The splice drops nothing in learning-support and exactly the expected
+- [ ] The splice drops nothing in learning-support and exactly the 3 expected
       college-support stamps.
 - [ ] `npm run check:sepdrift -- --lang <code>` ×9: 0 drifted.
 - [ ] `check_figures.py --topic learning-support` and `--topic college-support` ×9: no new
@@ -584,3 +585,53 @@ precedent.
   did; raise at the Phase 1 stop.
 - **Fourth tile** (`TK–12`) could instead be "3:40 p.m." (when MS/US tutorials start) or
   dropped to three tiles. **Default:** `TK–12`; raise at the Phase 1 stop.
+
+## Implementation notes
+
+### Phase 1 (English) — 2026-12-07
+
+- **Built as planned**, with the review rewordings below. 24 service rows
+  `{ IH: 7, IH_FEE: 3, NS: 14 }`, 10 published; 5 Testing entries, 15 staff, 12 questions.
+  All quoted fragments match the research file case-sensitively (0 misses, 0 word cut at a
+  quote's edge); all 16 emails appear verbatim; 0 hits on the negative-grep list.
+- **Step 3 re-read:** S1a, S1b and S1c were opened in Chrome on 2026-12-07 and every quoted
+  fragment the cards use was found word for word in the live pop-up text. No pop-up had
+  changed, so no `## Method` note was added to the learning-support research file.
+- **Therapy `items[].detail`** are written as short sentences ("Two contracted therapists,
+  on campus, for Lower School students. No rate is published.") rather than the plan's
+  semicolon fragments, matching Davidson Day's sentence style.
+- **Ingest:** the single-topic rebuild appended every learning-support document to the end of
+  `schools.json`; the manifest was restored to `main`'s order with only PD's two documents and
+  matrix row added. The re-stamped notes of the other schools were reverted. The College
+  Support research record's new `## Method` entry and markers reach no generated note or
+  content chunk (only the notes' date stamps moved, reverted).
+- **Review rewordings (developer's picks, pass 1):** lead strong now "Learning Specialist
+  services are for students “…”"; lead muted now "Speech and occupational therapy for Lower
+  School students, and one-on-one tutoring at every grade, are paid to the provider. No rates
+  are published."; "in every classroom" dropped from the reading verdict and the Reading
+  intervention row; staff note muted now "Summer tutorials can be arranged through the
+  Tutoring and Related Services Coordinator."
+- **Deviation: a third College Support string.** The Whole Class `checklist` question about
+  testing accommodations ended "…and is occupational therapy billed directly to families?",
+  which the reworded "Where it stops" row now answers. It now ends "…and how many Upper School
+  students hold them?" (review pass 1, developer's pick; outside the plan's original scope).
+  So `check:live` lists **3** retired college-support stamps × 9 locales in Phase 1
+  (`dfa377e3`, `e8351d03`, `718bb2b3`), and Phase 2 translates 3 replacements.
+- `npm run build` exits 1 on `check:live` only, with exactly those 3 stamps × 9 locales.
+  Every check chained before it passed inside the build (`check:seo`, `check:schema`,
+  `check:spelling`, `check:consistency` …); every check after it passed when run separately
+  (`check:chrome`, `check:runtime`, `check:moneytext`, `check:dates`, `check:spans`,
+  `check:news`, `check:photos`, `check:cardlink`). `npx tsc -b` clean. PD's meta description
+  is 153 characters. The schema diff is the PD learning-support cells and the document count.
+- **Browser (headless real Chrome, Playwright, every `<details>` open):** six cards in order
+  with no kickers and no Compare button; `--brand #002855`, `--ls-gold #a83338`, chip ink
+  navy; tiles `4 / 6 / 2 / TK–12`; 24 rows, 0 blank code cells; NOT STATED chips 14 Services +
+  1 therapy + 2 Testing (plus 2 legend samples); group tallies sum to 10 published · 14 not
+  stated; the Speech and Motor filters show their verdicts; Testing's 5 entries hold no
+  admission test; Therapy shows Joyce Harris with a mailto; 15 staff, no scroll region, 15
+  mailto links all with subject "Providence Day School Inquiry"; 12 questions and "December
+  7, 2026"; College Support's reworded row renders, the "See Learning Support & Student
+  Services →" link lands the section at 79px, the new source shows under Show sources, and
+  the verify flag shows on the dev server only; other schools' rows HG 23, Cannon 25, DD 27,
+  CCD 24, CCHS 24; overflow 0 at 1280 light, 1280 dark and 390; all six card deep links open
+  their card at 80px. `audit:mobile` (scoped): 0 broken cards, 0 page overflow.

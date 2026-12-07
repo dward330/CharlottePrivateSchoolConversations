@@ -810,7 +810,7 @@ identify appropriate outside services."
 regulation, fine and gross motor skill development, visual motor and perceptual strengthening,
 and motor planning and isolation." "On-site services allow the therapist to work closely with the
 student's academic team and parents." Per prior repo research, OT is **paid directly by
-families** (`TO VERIFY`).
+families** (`TO VERIFY`). *(Confirmed 2026-12-07, see Method.)*
 
 **Speech services:** **NOT PUBLISHED** — I found no published speech-language pathology offering. *(Superseded 2026-12-07, see Method.)*
 
@@ -1049,7 +1049,9 @@ its three pop-up posts were read. The Learning Specialist post still carries "he
 become successful learners and self-advocates" and "serves as a resource consultant". The
 Additional Support Resources post now publishes speech-language therapy: "Providence Day
 currently contracts with two speech and language therapists", on campus for Lower School
-students, paid by parents to the clinician. The Whole Class "Where it stops" row and its
+students, paid by parents to the clinician. The same post confirms occupational therapy is
+billed to families: it is provided "on the school campus with payment from the student’s
+parents directly to the therapist", for Lower School students. The Whole Class "Where it stops" row and its
 dev-only flag were reworded to match, and the page was added to that card's sources. The
 full verbatim record is in
 `source-material/learning-support/providence-day/Providence Day - Learning Support - Official Site Research.md`.
