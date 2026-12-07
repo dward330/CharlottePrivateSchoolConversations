@@ -1,5 +1,5 @@
 # Charlotte Country Day School — Sports
-> Distilled from 20 source document(s) in `source-material/sports/charlotte-country-day/`. Auto-extracted full text, lightly cleaned. Rebuilt 2026-11-23.
+> Distilled from 20 source document(s) in `source-material/sports/charlotte-country-day/`. Auto-extracted full text, lightly cleaned. Rebuilt 2026-12-06.
 **Documents:** Awards and Honors, Championships, Coaches Pedigree and Continuity, College Commitments 2024-2026, D1 and Top-50 Academic Matriculation, Facilities and Infrastructure, NIL Landscape, National Swimming Profile, Power 4 Offers, Professional Athletes, Sports Medicine and Performance, Sports Offered, Top 100 Recruiting Rankings, WinLoss Records, 247Sports Recruiting Rankings, College Commitments Class of 2027, Redesign Research 2026, Varsity Roster Cross-Reference 2026, Wells Fargo Cup Points 2026-27 Season, Wells Fargo Cup Standings 2020-2026
 
 
@@ -1185,6 +1185,36 @@ All four 2026 brackets above were re-opened at build and hold. Cross country and
 post no 2026-27 results, so the app makes no claim. Field hockey's 2026 title is not typed as a
 "17th": neither the school nor the NCISAA prints that number.
 
+### Re-verification 2026-12-06 (plan consistency7, self-scan)
+
+The Winning Record matrix has no girls lacrosse row, while the Wells Fargo Cup card on the same
+page lists girls lacrosse as runner-up in 2024 and 2025 (inside the matrix's '23–24 and '24–25
+columns). Both finals re-opened in the NCISAA archive:
+
+- https://archives.ncisaa.org/index.php?sport=19&years=2023-2024 (Division I Girls Lacrosse):
+ semifinal winners "#1 Charlotte Latin School (14-3)" and "#3 Charlotte Country Day School
+ (14-7)"; final winner "#1 Charlotte Latin School (15-3)". Country Day runner-up, 2024.
+- https://archives.ncisaa.org/index.php?sport=19&years=2024-2025 (Division I Girls Lacrosse):
+ semifinal winners "#1 Providence Day School (19-1)" and "#2 Charlotte Country Day School
+ (17-6)"; final ("Championship: Saturday, 5/17 @ Providence Day") winner "#1 Providence Day
+ School (20-1)". Country Day runner-up, 2025.
+
+The brackets print only the record going into each round, so no season record is typed for a
+runner-up cell.
+
+### Re-verification 2026-12-06 (plan consistency7, three-season win-% bars)
+
+The user asked (2026-12-06) that every win-% bar cover at least the last three complete seasons, 2023–24 to 2025–26, with ties counted half. The school's own published season record wins where it has one; the school's athletics pages checked publish only the current schedule (or refused scripted and Chrome access), so the rest are MaxPreps (history pages by curl, HTTP 200; per-season schedule pages read in Claude in Chrome where the history table shows 0-0). Every MaxPreps season that overlaps a Winning Record cell matches it.
+
+Sources: https://www.maxpreps.com/nc/charlotte/charlotte-country-day-school-buccaneers/{field-hockey,lacrosse,lacrosse/girls,soccer,football,volleyball}/history/ (charlottecountryday.org answers 403 and is not on Chrome's allowed list).
+
+- Field hockey 16-5 · 15-4 · 20-1 = 51–10 (.836)
+- Boys lacrosse 15-8 · 19-7 · 19-3 = 53–18 (.746)
+- Girls lacrosse 14-8 · 18-7 · 18-4 = 50–19 (.725)
+- Boys soccer 13-8-1 · 17-4-1 · 12-7 = 42–19–2 (.683)
+- Volleyball 13-11 · 20-3 · 13-9 = 46–23 (.667)
+- Football 4-7 · 4-7 · 6-4 = 14–18 (.438)
+
 
 ---
 
@@ -1484,6 +1514,8 @@ Country Day's list totals 155 state championships, which matches the Sports Offe
 - https://archives.ncisaa.org/
 - https://archives.ncisaa.org/index.php?sport=11&currentyear=1:
 - https://archives.ncisaa.org/index.php?sport=12&currentyear=1:
+- https://archives.ncisaa.org/index.php?sport=19&years=2023-2024
+- https://archives.ncisaa.org/index.php?sport=19&years=2024-2025
 - https://archives.ncisaa.org/index.php?sport=8&currentyear=1:
 - https://archives.ncisaa.org/index.php?sport=9&currentyear=1:
 - https://basketball.realgm.com/highschool/teams/1523/Charlotte-Country-Day-High-School
@@ -1531,6 +1563,7 @@ Country Day's list totals 155 state championships, which matches the Sports Offe
 - https://www.littleonline.com/work/project/charlotte-country-day-school/
 - https://www.maxpreps.com/nc/charlotte/charlotte-country-day-school-buccaneers/<sport>/<yy-yy>/roster/`
 - https://www.maxpreps.com/nc/charlotte/charlotte-country-day-school-buccaneers/field-hockey/25-26/
+- https://www.maxpreps.com/nc/charlotte/charlotte-country-day-school-buccaneers/{field-hockey,lacrosse,lacrosse/girls,soccer,football,volleyball}/history/
 - https://www.ncisaa.org/playoff-brackets/?sport=12&currentyear=1
 - https://www.ncisaa.org/playoff-brackets/?sport=31&currentyear=1
 - https://www.ncisaa.org/playoff-brackets/?sport=8&currentyear=1

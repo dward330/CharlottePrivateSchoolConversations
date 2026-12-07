@@ -781,7 +781,7 @@ export const charlotteChristian: InternationalTravelProgram = {
       },
       {
         topic: 'Credential.',
-        question: 'Is a global certificate, or the Seal of Biliteracy, offered school-wide?',
+        question: 'The school awards the Seal of Biliteracy (7% of the Class of 2026). Is a global certificate offered?',
       },
       {
         topic: 'Scale.',

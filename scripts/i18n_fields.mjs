@@ -337,6 +337,16 @@ export const PATH_OVERRIDES = new Map([
   // The Arts' results column. Translated, every comparison missed, so all nine
   // locales drew each cell as a winner chip, a non-win included.
   ['record.rows[].cells[].result', false],
+  // A win-% bar's period (plan consistency7): school-year season labels
+  // ("2023–24") the component formats into a localized sentence through the
+  // chrome keys sports.barPeriod*. They are figures, never translated text.
+  ['record.bars[].period.from', false],
+  ['record.bars[].period.to', false],
+  ['record.bars[].period.skip[]', false],
+  // Student Clubs `honors.firstColumn` is an enum ('program') the component
+  // compares to pick a chrome key (tables.program); translated, the comparison
+  // misses and the header falls back to "Society" (plan consistency7, TRI-W2).
+  ['honors.firstColumn', false],
 
   // Citation labels are publisher + page name: "providenceday.org — Arts overview".
   // Half proper noun, half descriptive. Left English so a citation always matches

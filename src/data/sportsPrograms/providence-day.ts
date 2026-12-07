@@ -138,7 +138,8 @@ export const providenceDay: SportsProgram = {
         program: 'Girls Soccer',
         cells: [
           { result: 'STATE', record: '24–1–1' },
-          { result: 'STATE', toVerify: true },
+          // MaxPreps 2024-25 schedule: "Overall 22-2-1", through the May 17 final.
+          { result: 'STATE', record: '22–2–1' },
           { result: 'STATE', record: '18–4–1' },
         ],
         note: 'Three-peat — strongest single program',
@@ -185,10 +186,13 @@ export const providenceDay: SportsProgram = {
     didNotWin:
       'In 2025–26: boys basketball (Forsyth Country Day) · girls basketball (Cannon) · boys cross country, boys soccer & boys track (Christ School) · girls cross country, girls track, boys lacrosse & boys tennis (Durham Academy) · wrestling and both golf titles (Charlotte Latin) · field hockey & girls tennis (Charlotte Country Day) · boys swimming (Cary Academy) · baseball (Charlotte Christian) · volleyball (North Raleigh Christian).',
     bars: [
-      { program: 'Football', record: '34–4', pct: 0.895 },
-      { program: 'Girls Soccer', record: '42–5–2', pct: 0.878, tag: '2 OF 3 YRS' },
-      { program: 'Girls Lacrosse', record: '33–9', pct: 0.786 },
-      { program: 'Boys Basketball', record: '72–23', pct: 0.758 },
+      { program: 'Football', record: '34–4', pct: 0.895, period: { from: '2023–24', to: '2025–26' } },
+      // 24–1–1 (2023–24) + 22–2–1 (2024–25, MaxPreps, read in Chrome 2026-12-06) + 18–4–1
+      // (2025–26). Ties count half, as before: (64 + 1.5) ÷ 74.
+      { program: 'Girls Soccer', record: '64–7–3', pct: 0.885, period: { from: '2023–24', to: '2025–26' } },
+      // 14-6 (2023–24, MaxPreps girls lacrosse history) + 20–1 + 13–8 (card cells).
+      { program: 'Girls Lacrosse', record: '47–15', pct: 0.758, period: { from: '2023–24', to: '2025–26' } },
+      { program: 'Boys Basketball', record: '72–23', pct: 0.758, period: { from: '2023–24', to: '2025–26' } },
     ],
     seasonDetail: [
       {
@@ -201,7 +205,7 @@ export const providenceDay: SportsProgram = {
       },
       {
         program: 'Girls Soccer',
-        text: '2026: beat Carmel Christian 2–0 for a third straight title, finishing 18–4–1, with Grayson Dudley scoring both goals. No public source confirms the 2024–25 season record yet.',
+        text: '2026: beat Carmel Christian 2–0 for a third straight title, finishing 18–4–1, with Grayson Dudley scoring both goals. In 2024–25 the team went 22–2–1 and won the final 1–0 in overtime over Charlotte Latin.',
       },
       {
         program: 'Girls Swimming',
@@ -210,6 +214,7 @@ export const providenceDay: SportsProgram = {
     ],
     sources: [
       { label: 'HighSchoolOT — 2025–26 NCISAA champions in every sport', url: CHAMPS },
+      { label: 'MaxPreps — Providence Day girls soccer, 2024–25 schedule', url: 'https://www.maxpreps.com/nc/charlotte/providence-day-chargers/soccer/girls/spring/24-25/schedule/' },
       {
         label: 'WBTV — 2026 football final',
         url: 'https://www.wbtv.com/2026/11/21/providence-day-tops-rabun-gap-34-18-capture-ncisaa-division-i-state-title/',
@@ -229,6 +234,7 @@ export const providenceDay: SportsProgram = {
         label: '2026 girls swimming meet',
         url: 'https://www.highschoolot.com/story/ncisaa-d1-girls-swimming-and-diving-2026-championship/22319386/',
       },
+      { label: 'MaxPreps — Providence Day girls lacrosse history', url: 'https://www.maxpreps.com/nc/charlotte/providence-day-chargers/lacrosse/girls/history/' },
     ],
   },
 
@@ -270,7 +276,7 @@ export const providenceDay: SportsProgram = {
     realityCheck:
       'Baseball, lacrosse, golf, tennis, softball and boys and girls basketball send most of their commits to NCAA Division III: 19 of 31 in 2024–26. These colleges recur heavily: Denison · Hampden-Sydney · Tufts · Emory · Kenyon · Hamilton · Washington & Lee. That pattern fits PD’s identity as an academically selective school. For many families, a D3 offer from a top academic college is the win.',
     rankedRecruits:
-      'Seven PD players made NC Football News’ 53-man consensus list for the class of 2027, which blends 247Sports, Rivals and ESPN. Safety Robert Geathers III leads them. Recent top-rated recruits: David Sanders ’25 (five-star, the No. 1 offensive tackle and ESPN’s No. 4 recruit nationally, to Tennessee) and Jadyn Davis ’24 (NC Mr. Football, to Michigan). PD had one five-star and seven four-stars in the 2025 football class alone.',
+      'Seven PD players made NC Football News’ 53-man consensus list for the class of 2027, which blends 247Sports, Rivals and ESPN. Safety Robert Geathers III leads them. Recent top-rated recruits: David Sanders ’25 (five-star, the No. 1 offensive tackle and ESPN’s No. 4 recruit nationally, to Tennessee) and Jadyn Davis ’24 (NC Mr. Football, to Michigan).',
     roster: [
       { cls: "'26", name: 'Gordon Sellars', sport: 'Football', college: 'Clemson', conf: 'ACC', level: 'P4',
         rank247: { national: 177, state: 10, url: 'https://247sports.com/player/gordon-sellars-iii-46142814/' } },

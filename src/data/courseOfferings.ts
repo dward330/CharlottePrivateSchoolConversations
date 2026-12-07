@@ -4344,7 +4344,7 @@ const CHARLOTTE_CHRISTIAN: CourseOfferings = {
               title: 'Personal Skills electives',
               tag: 'Gr 5–8',
               description:
-                'Grade 5: Global Knights, Leadership, and Study Skills · Grade 6: Public Speaking and Study Skills · Grades 7–8: Game Changers, Kingdom Council, Multicultural Studies, Speech & Debate, Study Hall, and The 24/7 Project.',
+                'Grade 5: Global Knights, Leadership, and Study Skills · Grade 6: Public Speaking and Study Skills · Grades 7–8: Game Changers, Kingdom Council (grade 8), Multicultural Studies, Speech & Debate, Study Hall, and The 24/7 Project.',
             },
             {
               title: 'Language Arts & Life Fitness',
@@ -6689,7 +6689,7 @@ const CARMEL_CHRISTIAN: CourseOfferings = {
       title: 'Middle School Courses',
       grades: 'GRADES 6 – 8',
       teaser:
-        'The Middle School publishes its own named-course list — a full academic core plus an unusually broad elective slate — on its curriculum page, which links the 2024-25 Middle School Curriculum Guide.',
+        'A full academic core plus a broad elective slate. The core follows the 2024-25 Middle School Curriculum Guide. The electives follow the school’s 2026–27 Middle School Electives page.',
       source: 'Carmel Christian Middle School Curriculum',
       sourceUrl:
         'https://carmelchristian.org/apps/pages/index.jsp?uREC_ID=487132&type=d&pREC_ID=935888',
@@ -6748,11 +6748,15 @@ const CARMEL_CHRISTIAN: CourseOfferings = {
             { title: 'North Carolina and American History', tag: 'Gr 8', description: 'The grade-8 social-studies course.' },
           ],
         },
+        // The three elective groups follow the school's live 2026–27 "Electives - Middle
+        // School" page (uREC_ID=587932, read in Chrome 2026-12-06), in its own groups and
+        // grade bands (plan consistency7, CAR-W1). Its Foundational Spanish (6th grade)
+        // is listed under Spanish above. The core departments above follow the
+        // 2024-25 Curriculum Guide, as the live curriculum page now links only the book.
         {
           name: 'Physical Activity Electives',
           courses: [
-            { title: 'Physical Education', tag: 'Gr 6–8', description: 'Middle-school physical education.' },
-            { title: 'Pilates', tag: 'Gr 7–8', description: 'A physical-activity elective in Pilates.' },
+            { title: 'Physical Education', tag: 'Gr 6–8', description: 'Middle-school physical education. A PE uniform is required.' },
           ],
         },
         {
@@ -6760,31 +6764,31 @@ const CARMEL_CHRISTIAN: CourseOfferings = {
           courses: [
             { title: 'Art Foundations', tag: 'Gr 6', description: 'The entry visual-art elective.' },
             { title: 'Middle School Art', tag: 'Gr 7–8', description: 'The continuing visual-art elective.' },
-            { title: 'Digital Photography', tag: 'Gr 6–8', description: 'A visual-art elective in digital photography.' },
-            { title: 'Carmel Christian Choir', tag: 'Gr 6–8', description: 'The middle-school choir.' },
-            { title: 'Middle School Band', tag: 'Gr 6–8', description: 'The middle-school band.' },
-            { title: 'Ignite Praise Band', tag: 'Gr 7–8', description: 'The middle-school praise band.' },
-            { title: 'Beginning Theatre', tag: 'Gr 6', description: 'The entry theatre elective.' },
-            { title: 'Theatre Arts', tag: 'Gr 7–8', description: 'The continuing theatre elective.' },
-            { title: 'Dance Foundations', tag: 'Gr 6–8', description: 'A movement/dance elective.' },
-            { title: 'Studio Theatre', tag: 'Gr 7–8', description: 'A theatre elective.' },
+            { title: 'Middle School Band', tag: 'Gr 6–8', description: 'The middle-school band. No audition; beginners are fitted for an instrument before the year.' },
+            { title: 'Ignite the Sound', tag: 'Gr 6', description: 'A sixth-grade music elective. No audition.' },
+            { title: 'Ignite Praise Band', tag: 'Gr 7–8', description: 'The middle-school praise band. Audition required.' },
+            { title: 'Carmel Christian Choir', tag: 'Gr 6–8', description: 'The middle-school choir. No audition.' },
+            { title: 'Beginning Theatre', tag: 'Gr 6', description: 'The entry theatre elective. No audition.' },
+            { title: 'Theatre Arts', tag: 'Gr 7–8', description: 'The continuing theatre elective. No audition.' },
+            { title: 'Musical Theatre', tag: 'Gr 6–8', description: 'A musical-theatre elective. No audition.' },
+            { title: 'Studio Theatre', tag: 'Gr 7–8', description: 'A theatre elective. No audition.' },
           ],
         },
         {
           name: 'Core Content Electives',
           courses: [
-            { title: 'Life Skills', tag: 'Gr 6', description: 'A semester-long core-content elective.' },
-            { title: 'News and Media Production', tag: 'Gr 6', description: 'A semester-long core-content elective.' },
-            { title: 'Sports Science', tag: 'Gr 6', description: 'A semester-long core-content elective.' },
-            { title: 'Problem Solvers', tag: 'Gr 6–8', description: 'A semester-long core-content elective.' },
-            { title: 'Study Hall', tag: 'Gr 6–8', description: 'A supervised study period.' },
-            { title: 'STEM', tag: 'Gr 7–8', description: 'A semester-long STEM elective.' },
-            { title: 'Food Traveler', tag: 'Gr 7–8', description: 'A semester-long core-content elective.' },
-            { title: 'Creative Writing', tag: 'Gr 7–8', description: 'A semester-long writing elective.' },
-            // 6th & 7th grades: Electives - Middle School (uREC_ID=587932) and the 2026-27 MS Electives guide; the
-            // older page cited above says 7th & 8th.
+            { title: 'News and Media Production', tag: 'Gr 6', description: 'A semester-long news and media elective.' },
+            { title: 'Learning CAD through Tinkercad', tag: 'Gr 6', description: 'A semester-long elective in computer-aided design.' },
+            { title: 'STEM - Computer Science for Innovators and Thinkers', tag: 'Gr 6', description: 'A semester-long computer-science elective.' },
+            { title: 'STEM - Exploring Design Technology', tag: 'Gr 7–8', description: 'A semester-long design-technology elective.' },
+            { title: 'Coding', tag: 'Gr 6–8', description: 'A semester-long coding elective.' },
             { title: 'Christian Leadership', tag: 'Gr 6–7', description: 'A semester-long leadership elective.' },
-            { title: 'Exploring Design Technology', tag: 'Gr 7–8', description: 'A semester-long design-technology elective.' },
+            { title: 'Young Men - Bible Study', tag: 'Gr 8', description: 'A semester-long Bible study for eighth-grade boys.' },
+            { title: 'Young Ladies - Bible Study', tag: 'Gr 8', description: 'A semester-long Bible study for eighth-grade girls.' },
+            { title: 'Newspaper', tag: 'Gr 7–8', description: 'A semester-long newspaper elective.' },
+            { title: 'STEM - Science of Technology', tag: 'Gr 7', description: 'A semester-long STEM elective.' },
+            { title: 'STEM - Medical Detectives', tag: 'Gr 8', description: 'A semester-long STEM elective in medical science.' },
+            { title: 'Study Hall', tag: 'Gr 6–8', description: 'A supervised study period.' },
           ],
         },
       ],

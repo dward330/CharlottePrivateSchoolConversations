@@ -722,7 +722,7 @@ export const charlotteLatin: CollegeSupportProgram = {
     ],
     collegesTitle: 'Every acceptance, 2023–2026',
     colleges,
-    collegesTotal: '337 institutions · bold = at least one student enrolled, 2024–26',
+    collegesTotal: '337 institutions · **bold** = at least one student enrolled, 2024–26',
     scholarships: [
       '$13M+ merit offers · Class of 2023',
       '231 merit scholarships at 85 colleges (2023)',

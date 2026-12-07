@@ -213,3 +213,50 @@ member. **No CCHS-specific NIL deal was found**, and none is claimed.
   placeholders. All 20 individual sport pages are navigation boilerplate. **The diocesan
   newspaper is the enumerable source for this school**, which is why every commitment above
   cites it rather than the school.
+
+## Method
+
+### Re-verification 2026-12-06 (plan consistency7, self-scan)
+
+Fall 2026 NCHSAA results, read 2026-12-06 from the association's own pages:
+
+- https://www.nchsaa.org/2026-mens-soccer-championships/ ("2026 Men’s Soccer Championships
+  November 19, 2026 … concluded November 19-21 at Durham County Memorial Stadium"): the 6A final
+  reads "Charlotte Catholic 0 4 4 Middle Creek 0 1 1". Charlotte Catholic won the 2026 6A title.
+- https://www.nchsaa.org/2026-womens-golf-championships/ ("held October 26-27, 2026"): the 6A
+  row reads "6A Sapona Golf Club Charlotte Catholic …" under the columns "Class Course Team Champ
+  Individual Champ Sportsmanship". Charlotte Catholic won the 2026 6A team title.
+- https://www.nchsaa.org/2026-womens-volleyball-championships/: Charlotte Catholic is not among
+  the champions. The women's tennis and football 2026 championship pages were not found
+  (404 at the guessed slugs), so those sports are unchecked. Football's 6A final had not been
+  played as of this check.
+- The Winning Record card still says "79 state championships since 2000 — four of them in 2026
+  alone", and its 2026 column shows no title for boys soccer or girls golf. The 79 is the
+  school's own figure and was not re-read.
+
+### Re-verification 2026-12-06 (plan consistency7, implement)
+
+- https://www.nchsaa.org/2026-womens-golf-championships/ (curl, HTTP 200): "held October 26-27,
+  2026"; 6A row "Sapona Golf Club Charlotte Catholic". Girls golf: NCHSAA 6A team champions, fall 2026.
+- https://www.nchsaa.org/2026-mens-soccer-championships/ (HTTP 200): "Charlotte Catholic 0 4 4
+  Middle Creek 0 1 1". Boys soccer: NCHSAA 6A champions, fall 2026.
+- Women's dual-team tennis, fall 2026: https://www.nchsaa.org/championships/womens-tennis/ lists the
+  dual-team finals for "October 30-31, 2026" at Burlington Tennis Center, but its last change
+  (dateModified 2026-10-28) predates them and links only the pre-tournament brackets
+  (`WDTTennis_FinalBrackets.pdf`). The usual results page (`2026-womens-dual-team-tennis-championships/`)
+  returns 404. Not confirmed.
+- Football, fall 2026: the NCHSAA final is played in December; no `2026-football-championships/`
+  page exists yet (404). Not confirmed.
+- So the "four of them in 2026" clause is dated rather than recounted (plan default): four titles in
+  winter and spring 2026, before the fall titles in girls golf and boys soccer. 79 stays the school's
+  own figure.
+
+### Re-verification 2026-12-06 (plan consistency7, three-season win-% bars)
+
+The user asked (2026-12-06) that every win-% bar cover at least the last three complete seasons, 2023–24 to 2025–26, with ties counted half. The school's own published season record wins where it has one; the school's athletics pages checked publish only the current schedule (or refused scripted and Chrome access), so the rest are MaxPreps (history pages by curl, HTTP 200; per-season schedule pages read in Claude in Chrome where the history table shows 0-0). Every MaxPreps season that overlaps a figure on the card matches it, with two exceptions found on the roster: Providence Day's 2024–25 boys basketball (24–7 on the card, 27-5 on MaxPreps; the bar keeps the card's cells) and Covenant Day's 2025–26 baseball (the school's 12–14, 13-15 on MaxPreps; the school's figure is used).
+
+Sources: https://www.maxpreps.com/nc/charlotte/charlotte-catholic-cougars/{lacrosse,baseball,football}/history/ (charlottecatholic.org/athletics links no results).
+
+- Boys lacrosse 22-1 · 16-8 · 21-3 = 59–12 (.831)
+- Baseball 23-10 · 22-6-1 · 23-5 = 68–21–1 (.761), replacing the two single-season baseball bars
+- Football 9-4 · 9-3 · 7-5 = 25–12 (.676)

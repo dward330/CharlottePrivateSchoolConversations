@@ -452,7 +452,6 @@
         "charlotte-latin:catalog.camps[63].dayLabel",
         "charlotte-latin:catalog.camps[64].dayLabel",
         "charlotte-latin:catalog.camps[65].dayLabel",
-        "cannon:catalog.camps[0].dayLabel",
         "cannon:catalog.camps[1].dayLabel",
         "cannon:catalog.camps[2].dayLabel",
         "cannon:catalog.camps[3].dayLabel",
@@ -471,15 +470,12 @@
         "cannon:catalog.camps[17].dayLabel",
         "cannon:catalog.camps[18].dayLabel",
         "cannon:catalog.camps[19].dayLabel",
-        "cannon:catalog.camps[20].dayLabel",
         "cannon:catalog.camps[21].dayLabel",
         "cannon:catalog.camps[22].dayLabel",
         "cannon:catalog.camps[23].dayLabel",
         "cannon:catalog.camps[24].dayLabel",
         "cannon:catalog.camps[25].dayLabel",
         "cannon:catalog.camps[28].dayLabel",
-        "cannon:catalog.camps[30].dayLabel",
-        "cannon:catalog.camps[31].dayLabel",
         "cannon:catalog.camps[32].dayLabel",
         "cannon:catalog.camps[33].dayLabel",
         "cannon:catalog.camps[34].dayLabel",
@@ -502,7 +498,6 @@
         "cannon:catalog.camps[52].dayLabel",
         "cannon:catalog.camps[53].dayLabel",
         "cannon:catalog.camps[54].dayLabel",
-        "cannon:catalog.camps[55].dayLabel",
         "cannon:catalog.camps[56].dayLabel",
         "cannon:catalog.camps[57].dayLabel",
         "cannon:catalog.camps[58].dayLabel",
@@ -4065,7 +4060,6 @@
         "charlotte-christian:catalog.camps[1].dayLabel",
         "charlotte-christian:catalog.camps[2].dayLabel",
         "charlotte-christian:catalog.camps[3].dayLabel",
-        "charlotte-christian:catalog.camps[4].dayLabel",
         "charlotte-christian:catalog.camps[5].dayLabel",
         "charlotte-christian:catalog.camps[6].dayLabel",
         "charlotte-christian:catalog.camps[7].dayLabel",
@@ -4080,18 +4074,13 @@
         "charlotte-christian:catalog.camps[19].dayLabel",
         "charlotte-christian:catalog.camps[20].dayLabel",
         "charlotte-christian:catalog.camps[21].dayLabel",
-        "charlotte-christian:catalog.camps[22].dayLabel",
         "charlotte-christian:catalog.camps[23].dayLabel",
         "charlotte-christian:catalog.camps[24].dayLabel",
-        "charlotte-christian:catalog.camps[25].dayLabel",
         "charlotte-christian:catalog.camps[26].dayLabel",
         "charlotte-christian:catalog.camps[27].dayLabel",
-        "charlotte-christian:catalog.camps[28].dayLabel",
         "charlotte-christian:catalog.camps[29].dayLabel",
         "charlotte-christian:catalog.camps[30].dayLabel",
-        "charlotte-christian:catalog.camps[31].dayLabel",
         "charlotte-christian:catalog.camps[32].dayLabel",
-        "charlotte-christian:catalog.camps[33].dayLabel",
         "charlotte-christian:catalog.camps[34].dayLabel",
         "charlotte-christian:catalog.camps[35].dayLabel",
         "charlotte-christian:catalog.camps[36].dayLabel",
@@ -4108,7 +4097,6 @@
         "charlotte-christian:catalog.camps[49].dayLabel",
         "charlotte-christian:catalog.camps[50].dayLabel",
         "charlotte-christian:catalog.camps[51].dayLabel",
-        "charlotte-christian:catalog.camps[52].dayLabel",
         "charlotte-christian:catalog.camps[53].dayLabel",
         "charlotte-christian:catalog.camps[54].dayLabel",
         "charlotte-christian:catalog.camps[56].dayLabel",
@@ -4131,7 +4119,6 @@
         "charlotte-christian:catalog.camps[73].dayLabel",
         "charlotte-christian:catalog.camps[74].dayLabel",
         "charlotte-christian:catalog.camps[75].dayLabel",
-        "charlotte-christian:catalog.camps[77].dayLabel",
         "charlotte-christian:catalog.camps[78].dayLabel",
         "charlotte-christian:catalog.camps[81].dayLabel",
         "charlotte-christian:catalog.camps[82].dayLabel",
@@ -4418,6 +4405,21 @@
         "charlotte-christian:catalog.camps[4].gradeLabel"
       ],
       "t": "कक्षा 1-11"
+    },
+    {
+      "text": "Mon-Fri · Mon-Thu in Week 3",
+      "of": "7ae20376",
+      "at": [
+        "charlotte-christian:catalog.camps[4].dayLabel",
+        "charlotte-christian:catalog.camps[22].dayLabel",
+        "charlotte-christian:catalog.camps[25].dayLabel",
+        "charlotte-christian:catalog.camps[28].dayLabel",
+        "charlotte-christian:catalog.camps[31].dayLabel",
+        "charlotte-christian:catalog.camps[33].dayLabel",
+        "charlotte-christian:catalog.camps[52].dayLabel",
+        "charlotte-christian:catalog.camps[77].dayLabel"
+      ],
+      "t": "सोम-शुक्र · सप्ताह 3 में सोम-गुरु"
     },
     {
       "text": "Weeks 1, 2, 3, 4, 5",
@@ -6397,12 +6399,12 @@
       "t": "सीज़न 1 जून से 24 जुलाई 2026 तक चलता है। आठ में से दो सप्ताह छोटे हैं — Juneteenth और 3 जुलाई के कारण। आधे दिन के कैंपों का शुल्क दोनों में $230 है। पूरे दिन के कैंपों का शुल्क केवल 3 जुलाई वाले सप्ताह में कम है (Camp Buccaneer $460, Outdoor Adventure $480)।"
     },
     {
-      "text": "**72 of the 132 published rows are listed below**, sampled across every category, tier and week. The full listing is the school’s own 2026 catalog PDF, linked in the sources. Note that these are session-level rows: a camp running three weeks appears three times in the school’s count, so the 132 covers roughly **75 distinct camp titles**. The school separately markets the program as \"over 150 exciting camp options\".",
-      "of": "3d24f1c0",
+      "text": "**70 of the roughly 75 distinct camp titles are listed below**, in 72 rows (two camps have a separate four-day-week row), sampled across every category, tier and week. The full listing is the school’s own 2026 catalog PDF, linked in the sources. The school’s count of 132 is session-level: a camp running three weeks appears there three times. The school separately markets the program as \"over 150 exciting camp options\".",
+      "of": "af952f93",
       "at": [
         "charlotte-country-day:catalog.intro"
       ],
-      "t": "**132 प्रकाशित पंक्तियों में से 72 नीचे सूचीबद्ध हैं**, हर श्रेणी, स्तर और सप्ताह से चुनकर। पूरी सूची स्कूल का अपना 2026 कैटलॉग PDF है, जिसका लिंक स्रोतों में है। ध्यान दें कि ये सत्र-स्तरीय पंक्तियाँ हैं: तीन सप्ताह चलने वाला कैंप स्कूल की गिनती में तीन बार आता है, इसलिए 132 में लगभग **75 अलग-अलग कैंप शीर्षक** शामिल हैं। स्कूल इस कार्यक्रम का अलग से \"over 150 exciting camp options\" के रूप में प्रचार करता है।"
+      "t": "**लगभग 75 अलग-अलग कैंप शीर्षकों में से 70 नीचे सूचीबद्ध हैं**, 72 पंक्तियों में (दो कैंपों की चार-दिन वाले सप्ताह के लिए अलग पंक्ति है), हर श्रेणी, स्तर और सप्ताह से चुनकर। पूरी सूची स्कूल का अपना 2026 कैटलॉग PDF है, जिसका लिंक स्रोतों में है। स्कूल की 132 की गिनती सत्र-स्तरीय है: तीन सप्ताह चलने वाला कैंप उसमें तीन बार आता है। स्कूल इस कार्यक्रम का अलग से \"over 150 exciting camp options\" के रूप में प्रचार करता है।"
     },
     {
       "text": "Full day",
@@ -6566,7 +6568,6 @@
         "charlotte-country-day:catalog.camps[19].dayLabel",
         "charlotte-country-day:catalog.camps[20].dayLabel",
         "charlotte-country-day:catalog.camps[21].dayLabel",
-        "charlotte-country-day:catalog.camps[22].dayLabel",
         "charlotte-country-day:catalog.camps[23].dayLabel",
         "charlotte-country-day:catalog.camps[24].dayLabel",
         "charlotte-country-day:catalog.camps[25].dayLabel",
@@ -6577,13 +6578,11 @@
         "charlotte-country-day:catalog.camps[30].dayLabel",
         "charlotte-country-day:catalog.camps[31].dayLabel",
         "charlotte-country-day:catalog.camps[32].dayLabel",
-        "charlotte-country-day:catalog.camps[33].dayLabel",
         "charlotte-country-day:catalog.camps[34].dayLabel",
         "charlotte-country-day:catalog.camps[35].dayLabel",
         "charlotte-country-day:catalog.camps[36].dayLabel",
         "charlotte-country-day:catalog.camps[37].dayLabel",
         "charlotte-country-day:catalog.camps[38].dayLabel",
-        "charlotte-country-day:catalog.camps[39].dayLabel",
         "charlotte-country-day:catalog.camps[40].dayLabel",
         "charlotte-country-day:catalog.camps[41].dayLabel",
         "charlotte-country-day:catalog.camps[42].dayLabel",
@@ -6593,17 +6592,13 @@
         "charlotte-country-day:catalog.camps[46].dayLabel",
         "charlotte-country-day:catalog.camps[47].dayLabel",
         "charlotte-country-day:catalog.camps[48].dayLabel",
-        "charlotte-country-day:catalog.camps[49].dayLabel",
         "charlotte-country-day:catalog.camps[50].dayLabel",
         "charlotte-country-day:catalog.camps[51].dayLabel",
         "charlotte-country-day:catalog.camps[52].dayLabel",
         "charlotte-country-day:catalog.camps[53].dayLabel",
-        "charlotte-country-day:catalog.camps[54].dayLabel",
         "charlotte-country-day:catalog.camps[55].dayLabel",
         "charlotte-country-day:catalog.camps[56].dayLabel",
-        "charlotte-country-day:catalog.camps[57].dayLabel",
         "charlotte-country-day:catalog.camps[58].dayLabel",
-        "charlotte-country-day:catalog.camps[59].dayLabel",
         "charlotte-country-day:catalog.camps[60].dayLabel",
         "charlotte-country-day:catalog.camps[61].dayLabel",
         "charlotte-country-day:catalog.camps[62].dayLabel",
@@ -7280,6 +7275,20 @@
         "charlotte-country-day:catalog.camps[22].desc"
       ],
       "t": "सामान्य सॉकर कैंप, तीन सप्ताहों में उपलब्ध। चार-दिवसीय सप्ताहों में $230, अन्यथा $280।"
+    },
+    {
+      "text": "M–F · M–Th in 4-day wks",
+      "of": "d07be753",
+      "at": [
+        "charlotte-country-day:catalog.camps[22].dayLabel",
+        "charlotte-country-day:catalog.camps[33].dayLabel",
+        "charlotte-country-day:catalog.camps[39].dayLabel",
+        "charlotte-country-day:catalog.camps[49].dayLabel",
+        "charlotte-country-day:catalog.camps[54].dayLabel",
+        "charlotte-country-day:catalog.camps[57].dayLabel",
+        "charlotte-country-day:catalog.camps[59].dayLabel"
+      ],
+      "t": "सोम–शुक्र · 4-दिन वाले सप्ताहों में सोम–गुरु"
     },
     {
       "text": "June 15-18; July 13-17; July 20-24",
@@ -8273,12 +8282,12 @@
       "t": "सीज़न 8 जून से 31 जुलाई 2026 तक चलता है, Juneteenth के दिन और 29 जून–3 जुलाई के पूरे सप्ताह बंद रहता है। सप्ताह 2 चार-दिवसीय सप्ताह है और उसके लिए हर स्तर का शुल्क कम है।"
     },
     {
-      "text": "**76 of the 251 offerings are listed below**, sampled across all five categories, every price tier and all seven weeks. The full catalog is the \"Camp Planning Workbook\" on pp. 5–11 of the school’s 2026 brochure, linked in the sources. Camp Cannon indexes by **age**, not grade, except for a handful of school-readiness camps that name a rising grade.",
-      "of": "72973fb4",
+      "text": "**76 of the roughly 180 camp titles are listed below**, sampled across all five categories, every price tier and all seven weeks. The full catalog is the \"Camp Planning Workbook\" on pp. 5–11 of the school’s 2026 brochure, linked in the sources. Camp Cannon indexes by **age**, not grade, except for a handful of school-readiness camps that name a rising grade.",
+      "of": "144dd79a",
       "at": [
         "cannon:catalog.intro"
       ],
-      "t": "**251 विकल्पों में से 76 नीचे सूचीबद्ध हैं**, पाँचों श्रेणियों, हर मूल्य-स्तर और सातों सप्ताहों से चुनकर। पूरा कैटलॉग स्कूल के 2026 ब्रोशर के pp. 5–11 पर दी गई \"Camp Planning Workbook\" है, जिसका लिंक स्रोतों में है। Camp Cannon **उम्र** के अनुसार सूचीबद्ध करता है, कक्षा के अनुसार नहीं, सिवाय कुछ स्कूल-तैयारी कैंपों के जो rising कक्षा का नाम देते हैं।"
+      "t": "**लगभग 180 कैंप शीर्षकों में से 76 नीचे सूचीबद्ध हैं**, पाँचों श्रेणियों, हर मूल्य-स्तर और सातों सप्ताहों से चुनकर। पूरा कैटलॉग स्कूल के 2026 ब्रोशर के pp. 5–11 पर दी गई \"Camp Planning Workbook\" है, जिसका लिंक स्रोतों में है। Camp Cannon **उम्र** के अनुसार सूचीबद्ध करता है, कक्षा के अनुसार नहीं, सिवाय कुछ स्कूल-तैयारी कैंपों के जो rising कक्षा का नाम देते हैं।"
     },
     {
       "text": "STEM & Academics",
@@ -8431,6 +8440,18 @@
         "cannon:catalog.camps[59].gradeLabel"
       ],
       "t": "10-15"
+    },
+    {
+      "text": "Mon–Fri · Mon–Thu in Week 2",
+      "of": "7a3c5a2d",
+      "at": [
+        "cannon:catalog.camps[0].dayLabel",
+        "cannon:catalog.camps[20].dayLabel",
+        "cannon:catalog.camps[30].dayLabel",
+        "cannon:catalog.camps[31].dayLabel",
+        "cannon:catalog.camps[55].dayLabel"
+      ],
+      "t": "सोम–शुक्र · सप्ताह 2 में सोम–गुरु"
     },
     {
       "text": "9:00 - 4:00",

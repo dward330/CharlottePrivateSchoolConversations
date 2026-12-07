@@ -1,5 +1,5 @@
 # Carmel Christian School — Course Offerings
-> Distilled from 2 source document(s) in `source-material/course-offerings/carmel-christian/`. Auto-extracted full text, lightly cleaned. Rebuilt 2026-11-22.
+> Distilled from 2 source document(s) in `source-material/course-offerings/carmel-christian/`. Auto-extracted full text, lightly cleaned. Rebuilt 2026-12-06.
 **Documents:** Curriculum Guide, Elementary Curriculum Guide
 
 
@@ -217,6 +217,46 @@ the Bible-title TO VERIFY above.
 | Arts | 12 | Art I · Art II · Honors Art III · Honors Art IV · Wired for Wonder: A Creative Arts Journey · AP 2-D Art & Design · Symphonic Band · Ignite Praise Band · Theatrical Studies · Honors Acting Studio · Digital Photography I · Yearbook |
 | Electives | 9 | AP Seminar · AP Research · Entrepreneurship and Marketing · Business Capstone · Educational Internship · Public Speaking and Debate · Computer Science & AI · World Missions: History, Culture, and Future Impact · Honors Christian Thought |
 
+### Re-verification 2026-12-06 (plan consistency7, implement)
+
+Read in the user's Chrome (scripted fetches to carmelchristian.org are refused; user-approved for
+CAR-W1). The 2026–27 MS Electives guide PDF
+(https://www.carmelchristian.org/ourpages/auto/2026/5/11/61488797/2026-2027%20MS%20Electives%20Course%20Guide2.pdf)
+renders in Chrome's viewer without a text layer, so its live HTML page was read instead, which the
+standing rule prefers anyway:
+
+https://www.carmelchristian.org/apps/pages/index.jsp?uREC_ID=587932&type=d ("Electives - Middle
+School", linking "the 2026-2027 Middle School Electives in a chart format"), verbatim:
+
+- Page lead: "A variety of Middle School electives are offered for each grade level. One Arts course
+ is required in Middle School."
+- ARTS: ART FOUNDATIONS (6th grade) · MIDDLE SCHOOL ART ( 7th & 8th grades) · MIDDLE SCHOOL BAND (6th,
+ 7th & 8th grades - NO AUDITION REQUIRED - (pre-year instrument fittings for beginners) · IGNITE THE
+ SOUND (6th grade - NO AUDITION REQUIRED) · IGNITE PRAISE BAND (7th & 8th grades - AUDITION REQUIRED) ·
+ CARMEL CHRISTIAN CHOIR (6th, 7th and 8th grades - NO AUDITION REQUIRED) · BEGINNING THEATRE (6th grade
+ - NO AUDITION REQUIRED) · THEATRE ARTS (7th & 8th grades - NO AUDITION REQUIRED) · MUSICAL THEATRE
+ (6th, 7th, & 8th grade - NO AUDITION REQUIRED) · STUDIO THEATRE (7th & 8th grades - NO AUDITION
+ REQUIRED)
+- PHYSICAL ACTIVITY: PHYSICAL EDUCATION (6th, 7th, & 8th grades — PE UNIFORM REQUIRED*)
+- CORE CONTENT (Semester Long): FOUNDATIONAL SPANISH (6th grade) · NEWS AND MEDIA PRODUCTION (6th
+ grade) · LEARNING CAD THROUGH TINKERCAD (6th grade) · STEM - COMPUTER SCIENCE FOR INNOVATORS AND
+ THINKERS (6th grade) · STEM - EXPLORING DESIGN TECHNOLOGY (7th & 8th grades) · CODING (6th, 7th & 8th
+ grades) · CHRISTIAN LEADERSHIP (6th & 7th grades) · YOUNG MEN - BIBLE STUDY (8th grade) · YOUNG
+ LADIES - BIBLE STUDY (8th grade) · NEWSPAPER (7th & 8th grades) · STEM - SCIENCE OF TECHNOLOGY (7th
+ grade) · STEM - MEDICAL DETECTIVES (8th grade) · STUDY HALL (6th, 7th, & 8th grades)
+
+Against the 2024–25 list the card carried: Pilates, Digital Photography, Dance Foundations, Life
+Skills, Sports Science, Problem Solvers, the generic STEM row, Food Traveler and Creative Writing
+are no longer offered; Ignite the Sound, Musical Theatre, Learning CAD through Tinkercad, STEM -
+Computer Science for Innovators and Thinkers, Coding, the two Bible Study sections, Newspaper, STEM -
+Science of Technology and STEM - Medical Detectives are new. Foundational Spanish stays in the
+Spanish department, where the card already lists it.
+
+https://www.carmelchristian.org/apps/pages/index.jsp?uREC_ID=587938&type=d ("Curriculum - Middle
+School") now prints only "COUGAR COMMUNITY TIME (6th grade-REQUIRED)" and a link to the course book,
+so the academic core (Bible, Language Arts, Math, Spanish, Science, Social Studies) stays on the
+2024–25 guide.
+
 
 ---
 
@@ -311,5 +351,8 @@ Carolina history through Reconstruction (Gr 4) → early American history 1400s�
 - https://drive.google.com/file/d/1WWkiHYPy9PVPCAMgzsNr1yV6TdsovRNE/view
 - https://www.calameo.com/read/00320361962a97fb5020d`
 - https://www.calameo.com/read/003203619b939a7cb178b
+- https://www.carmelchristian.org/apps/pages/index.jsp?uREC_ID=587932&type=d
+- https://www.carmelchristian.org/apps/pages/index.jsp?uREC_ID=587938&type=d
 - https://www.carmelchristian.org/apps/pages/index.jsp?uREC_ID=587939&type=d&pREC_ID=1133088
 - https://www.carmelchristian.org/ourpages/auto/2024/8/28/37308823/HS_Graduation_Requirements_26_27.pdf
+- https://www.carmelchristian.org/ourpages/auto/2026/5/11/61488797/2026-2027%20MS%20Electives%20Course%20Guide2.pdf

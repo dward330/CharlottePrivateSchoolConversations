@@ -75,6 +75,9 @@ export const charlottePrep: ClubsProgram = {
       'Recognition here is won, not chartered: first place in Junior Physics at the regional science fair three years running, and delegate awards at Charlotte’s Model UN conference.',
     subhead:
       'Charlotte Prep has no honor society. Its character framework is the Honor Code and the Four Pillars of leadership — respect, integrity, perseverance and courage.',
+    // No honor-society chapter, so the table's first column reads "Program"
+    // (user-approved, plan consistency7, TRI-W2).
+    firstColumn: 'program',
     societies: [
       {
         name: 'Science & Engineering Fair — Region 6',

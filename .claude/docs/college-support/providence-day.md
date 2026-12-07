@@ -1,5 +1,5 @@
 # Providence Day School — College Support
-> Distilled from 13 source document(s) in `source-material/college-support/providence-day/`. Auto-extracted full text, lightly cleaned. Rebuilt 2026-12-03.
+> Distilled from 13 source document(s) in `source-material/college-support/providence-day/`. Auto-extracted full text, lightly cleaned. Rebuilt 2026-12-06.
 **Documents:** Academic Case, Application Support, College Decisions 2026 and Guidance Page, Counseling Engine, Fit and Rank, Institutional Leverage, NotebookLM Prompt, Outcomes, Redesign Research 2026, School Profile 2026-2027, Standing Out, UNC System Admissions, Deep Research
 
 
@@ -315,6 +315,47 @@ National Merit Semifinalists and Commended in 2026 · 276 AP Scholars in 2026.
  Emory, as printed). The image's two lists disagree on TCU: the "most represented" strip says 4,
  while the full list says Texas Christian University (3). The app prints the full list, whose
  counts sum to the 176 graduates, and carries the conflict in a verify flag.
+
+### Re-verification 2026-12-06 (plan consistency7, self-scan)
+
+Read in Claude in Chrome (scripted fetches to providenceday.org return 403), for PD-W3 and PD-W7.
+The user ruled 2026-12-06 that the live page wins over the 2026–27 profile for both.
+
+- https://www.providenceday.org/academics/upper-school, stat tiles, verbatim:
+ "82% of seniors offered merit scholarships or academic honors" · "68% Teachers with advanced
+ degrees" · "753 Total Students" · "29 AP Courses Offered". The profile's figure is "81% of the
+ Upper School Faculty have advanced degrees" (School Profile 2026–2027 record).
+- https://www.providenceday.org/the-pd-difference/college-guidance/college-acceptances, key,
+ verbatim: "Bold letters indicate schools enrolling more than one member of the Classes of
+ 2023-2026". "Stevenson University" is rendered bold (`<strong>`, font-weight 700), as are
+ Clemson University, Elon University, Stevens Institute of Technology and Wake Forest
+ University. The profile does not bold Stevenson, and its key reads "one or more".
+- Scope check, same day (user asked whether the 68% is school-wide). Each division page has
+ its own "Fast Facts" block, read in Chrome by same-origin fetch: Upper School "Fast Facts
+ Upper School … 68% Teachers with advanced degrees 753 Total Students …"; Lower School "Fast
+ Facts Lower School 109 Lower School Faculty 800 Students TK-5 …"; Middle School "Fast Facts
+ Middle School … 65 Middle School Faculty Members 508 Total Students …". No advanced-degree
+ figure appears on the Lower or Middle School pages, the homepage, /about, /academics or
+ /the-pd-difference. So the 68% is the Upper School's, the same scope as the profile's 81%.
+
+### Re-verification 2026-12-06 (plan consistency7, implement)
+
+Read in Claude in Chrome.
+
+- https://www.providenceday.org/academics/upper-school, "Fast Facts Upper School", unchanged since
+ the self-scan: "82% of seniors offered merit scholarships or academic honors" · "68% Teachers with
+ advanced degrees" · "753 Total Students" · "29 AP Courses Offered".
+- https://www.providenceday.org/admissions (same-origin fetch): "$21M in merit scholarships offered
+ to the Class of '26".
+- https://www.providenceday.org/the-pd-difference/college-guidance/college-acceptances: the key
+ still reads "Bold letters indicate schools enrolling more than one member of the Classes of
+ 2023-2026". The page lists 383 colleges; **178 are bold**. Diffed against the app's 182
+ `enrolling` markers (names matched after folding dashes and the "University of" list heading):
+ **1 added** (Stevenson University), **5 removed** (Berklee College of Music, Thomas Jefferson
+ University, University of Central Florida, University of North Carolina–Pembroke, William Penn
+ University), **177 unchanged**. One name differs only in spelling (the page's "Embry-Riddle
+ Aeronautical Inst." keeps its period; the app's has none) and stays bold. After the change the app
+ marks 178, the page's own count.
 
 
 ---
@@ -2576,7 +2617,9 @@ https://claude.ai/chat/68c044a9-3c47-44c8-a722-63dd0ea2c133 Page 5 of 5
 - https://resources.finalsite.net/images/v1787160331/provday/uoyzvocbz4fm51bh8lqd/Collegeguidancecollegeprofile26-27updated.pdf
 - https://web.archive.org/web/20260609115820/https://www.providenceday.org/upper-school/college-guidance
 - https://www.collegekickstart.com/blog/item/u-s-news-world-report-posts-2026-college-rankings
+- https://www.providenceday.org/academics/upper-school
 - https://www.providenceday.org/academics/upper-school>
+- https://www.providenceday.org/admissions
 - https://www.providenceday.org/admissions>
 - https://www.providenceday.org/cf_news/view.cfm?newsid=1780
 - https://www.providenceday.org/cf_news/view.cfm?newsid=2280
@@ -2593,6 +2636,7 @@ https://claude.ai/chat/68c044a9-3c47-44c8-a722-63dd0ea2c133 Page 5 of 5
 - https://www.providenceday.org/pd-communications/news-media/post/~board/news-media/post/what-they-carry-forward-celebrating-the-class-of-2026
 - https://www.providenceday.org/the-pd-difference/college-guidance
 - https://www.providenceday.org/the-pd-difference/college-guidance/college-acceptances
+- https://www.providenceday.org/the-pd-difference/college-guidance/college-acceptances:
 - https://www.providenceday.org/the-pd-difference/college-guidance/college-acceptances>
 - https://www.providenceday.org/the-pd-difference/college-guidance/college-admission-representatives
 - https://www.providenceday.org/the-pd-difference/college-guidance/college-admission-representatives>

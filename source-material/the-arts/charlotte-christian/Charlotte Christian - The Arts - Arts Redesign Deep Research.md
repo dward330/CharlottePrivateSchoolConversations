@@ -722,3 +722,18 @@ that site. Roles only: no student is named.
 
 2023: https://www.blumenthalarts.org/assets/doc/2023-Blumey-Nominees-and-Finalists-dc56d4a6fb.pdf. This supersedes "2014–2023 [NOT FOUND]" above for 2023, and the 54 Scholastic
 awards in the 2026-27 profile supersede "no award counts".
+
+### Re-verification 2026-12-06 (plan consistency7, self-scan)
+
+- https://www.charlottechristian.com/about/employee-directory (read in Chrome on 2026-12-06; curl
+  returns 403). 18 pages, 210 distinct entries, paged through in the browser. Arts staff listed
+  today, title verbatim: "Leslie Niessner Director of Fine Arts"; "Skylar Giller Fine Arts & Worship
+  Coordinator"; "Jill Brooks Middle and Upper School Band Director"; "Jessica Taylor Orchestra
+  Director"; "Melanie Setzer Theatre Teacher"; "Brittany Zacarias Theatre Teacher"; "Bryn Gillette
+  Upper School Visual Arts Teacher"; "Kerri Staviski Middle School Art Teacher"; "Dana Peele Lower
+  School Art Teacher"; "Ed Bender Lower School Music Teacher"; "Don Humphries Digital Music Teacher";
+  "Chad Fair Upper School Broadcasting and Film Teacher, Service Coordinator".
+- So the school's own directory names current arts faculty. The arts branch pages still name none
+  (not re-read this pass). Finding CC-W1: the Arts card's "No music faculty … named anywhere on the
+  school's pages", "a program whose faculty are entirely unpublished" and "the only names findable
+  date to 2016" disagree with this directory, which the Faith card already cites for two of them.

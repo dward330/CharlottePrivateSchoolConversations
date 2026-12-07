@@ -651,6 +651,7 @@
         "carmel-christian:divisions[1].departments[4].courses[0].tag",
         "carmel-christian:divisions[1].departments[5].courses[0].tag",
         "carmel-christian:divisions[1].departments[7].courses[0].tag",
+        "carmel-christian:divisions[1].departments[7].courses[3].tag",
         "carmel-christian:divisions[1].departments[7].courses[6].tag",
         "carmel-christian:divisions[1].departments[8].courses[0].tag",
         "carmel-christian:divisions[1].departments[8].courses[1].tag",
@@ -729,6 +730,7 @@
         "carmel-christian:divisions[1].departments[3].courses[1].tag",
         "carmel-christian:divisions[1].departments[4].courses[1].tag",
         "carmel-christian:divisions[1].departments[5].courses[1].tag",
+        "carmel-christian:divisions[1].departments[8].courses[9].tag",
         "hickory-grove-christian:divisions[1].departments[0].courses[1].tag",
         "hickory-grove-christian:divisions[1].departments[1].courses[1].tag",
         "hickory-grove-christian:divisions[1].departments[2].courses[1].tag",
@@ -805,6 +807,9 @@
         "carmel-christian:divisions[1].departments[3].courses[2].tag",
         "carmel-christian:divisions[1].departments[4].courses[2].tag",
         "carmel-christian:divisions[1].departments[5].courses[2].tag",
+        "carmel-christian:divisions[1].departments[8].courses[6].tag",
+        "carmel-christian:divisions[1].departments[8].courses[7].tag",
+        "carmel-christian:divisions[1].departments[8].courses[10].tag",
         "hickory-grove-christian:divisions[1].departments[0].courses[2].tag",
         "hickory-grove-christian:divisions[1].departments[1].courses[2].tag",
         "hickory-grove-christian:divisions[1].departments[2].courses[2].tag",
@@ -1003,7 +1008,7 @@
         "charlotte-latin:divisions[1].departments[2].courses[1].tag",
         "cannon:divisions[1].departments[1].courses[1].tag",
         "davidson-day:divisions[1].departments[0].courses[3].tag",
-        "carmel-christian:divisions[1].departments[8].courses[8].tag"
+        "carmel-christian:divisions[1].departments[8].courses[5].tag"
       ],
       "t": "Gr 6–7"
     },
@@ -1042,15 +1047,12 @@
         "davidson-day:divisions[1].departments[0].courses[6].tag",
         "davidson-day:divisions[1].departments[1].courses[1].tag",
         "carmel-christian:divisions[1].departments[2].courses[3].tag",
-        "carmel-christian:divisions[1].departments[6].courses[1].tag",
         "carmel-christian:divisions[1].departments[7].courses[1].tag",
-        "carmel-christian:divisions[1].departments[7].courses[5].tag",
+        "carmel-christian:divisions[1].departments[7].courses[4].tag",
         "carmel-christian:divisions[1].departments[7].courses[7].tag",
         "carmel-christian:divisions[1].departments[7].courses[9].tag",
-        "carmel-christian:divisions[1].departments[8].courses[5].tag",
-        "carmel-christian:divisions[1].departments[8].courses[6].tag",
-        "carmel-christian:divisions[1].departments[8].courses[7].tag",
-        "carmel-christian:divisions[1].departments[8].courses[9].tag",
+        "carmel-christian:divisions[1].departments[8].courses[3].tag",
+        "carmel-christian:divisions[1].departments[8].courses[8].tag",
         "hickory-grove-christian:divisions[1].departments[5].courses[1].tag",
         "hickory-grove-christian:divisions[1].departments[5].courses[2].tag",
         "hickory-grove-christian:divisions[1].departments[5].courses[3].tag",
@@ -1585,11 +1587,10 @@
         "covenant-day:divisions[1].departments[3].courses[6].tag",
         "carmel-christian:divisions[1].departments[6].courses[0].tag",
         "carmel-christian:divisions[1].departments[7].courses[2].tag",
-        "carmel-christian:divisions[1].departments[7].courses[3].tag",
-        "carmel-christian:divisions[1].departments[7].courses[4].tag",
+        "carmel-christian:divisions[1].departments[7].courses[5].tag",
         "carmel-christian:divisions[1].departments[7].courses[8].tag",
-        "carmel-christian:divisions[1].departments[8].courses[3].tag",
         "carmel-christian:divisions[1].departments[8].courses[4].tag",
+        "carmel-christian:divisions[1].departments[8].courses[11].tag",
         "hickory-grove-christian:divisions[1].departments[7].courses[0].tag",
         "trinity-episcopal:divisions[1].departments[3].courses[0].tag",
         "trinity-episcopal:divisions[1].departments[3].courses[1].tag",
@@ -2285,7 +2286,6 @@
         "providence-day:divisions[2].departments[0].courses[3].title",
         "charlotte-christian:divisions[2].departments[1].courses[12].title",
         "charlotte-country-day:divisions[2].departments[0].courses[8].title",
-        "carmel-christian:divisions[1].departments[8].courses[7].title",
         "hickory-grove-christian:divisions[0].departments[11].courses[5].title",
         "gaston-day:divisions[1].departments[7].courses[4].title"
       ],
@@ -4840,6 +4840,7 @@
       "of": "0a9bd0ea",
       "at": [
         "providence-day:divisions[2].departments[8].courses[7].title",
+        "carmel-christian:divisions[1].departments[7].courses[8].title",
         "hickory-grove-christian:divisions[1].departments[6].courses[7].title"
       ],
       "t": "మ్యూజికల్ థియేటర్"
@@ -8544,12 +8545,12 @@
       "t": "Personal Skills electives"
     },
     {
-      "text": "Grade 5: Global Knights, Leadership, and Study Skills · Grade 6: Public Speaking and Study Skills · Grades 7–8: Game Changers, Kingdom Council, Multicultural Studies, Speech & Debate, Study Hall, and The 24/7 Project.",
-      "of": "e3a26052",
+      "text": "Grade 5: Global Knights, Leadership, and Study Skills · Grade 6: Public Speaking and Study Skills · Grades 7–8: Game Changers, Kingdom Council (grade 8), Multicultural Studies, Speech & Debate, Study Hall, and The 24/7 Project.",
+      "of": "4895c930",
       "at": [
         "charlotte-christian:divisions[1].departments[5].courses[2].description"
       ],
-      "t": "5వ తరగతి: Global Knights, Leadership మరియు Study Skills · 6వ తరగతి: Public Speaking మరియు Study Skills · 7–8 తరగతులు: Game Changers, Kingdom Council, Multicultural Studies, Speech & Debate, Study Hall మరియు The 24/7 Project."
+      "t": "5వ తరగతి: Global Knights, Leadership మరియు Study Skills · 6వ తరగతి: Public Speaking మరియు Study Skills · 7–8 తరగతులు: Game Changers, Kingdom Council (8వ తరగతి), Multicultural Studies, Speech & Debate, Study Hall మరియు The 24/7 Project."
     },
     {
       "text": "Language Arts & Life Fitness",
@@ -10351,8 +10352,7 @@
       "of": "3ef991bc",
       "at": [
         "charlotte-christian:divisions[2].departments[7].courses[23].title",
-        "covenant-day:divisions[0].departments[6].courses[11].title",
-        "carmel-christian:divisions[1].departments[7].courses[2].title"
+        "covenant-day:divisions[0].departments[6].courses[11].title"
       ],
       "t": "Digital Photography"
     },
@@ -11016,7 +11016,7 @@
       "of": "7e263085",
       "at": [
         "charlotte-catholic:divisions[0].departments[1].courses[3].title",
-        "carmel-christian:divisions[1].departments[8].courses[4].title"
+        "carmel-christian:divisions[1].departments[8].courses[11].title"
       ],
       "t": "Study Hall"
     },
@@ -22630,7 +22630,7 @@
       "of": "fdcc7b94",
       "at": [
         "carmel-christian:divisions[0].departments[7].courses[7].title",
-        "carmel-christian:divisions[1].departments[7].courses[5].title"
+        "carmel-christian:divisions[1].departments[7].courses[4].title"
       ],
       "t": "Ignite Praise Band"
     },
@@ -22844,12 +22844,12 @@
       "t": "క్రైస్తవ చింతనలో ఒక honors కోర్సు."
     },
     {
-      "text": "The Middle School publishes its own named-course list — a full academic core plus an unusually broad elective slate — on its curriculum page, which links the 2024-25 Middle School Curriculum Guide.",
-      "of": "84a9097e",
+      "text": "A full academic core plus a broad elective slate. The core follows the 2024-25 Middle School Curriculum Guide. The electives follow the school’s 2026–27 Middle School Electives page.",
+      "of": "ca52368a",
       "at": [
         "carmel-christian:divisions[1].teaser"
       ],
-      "t": "Middle School తన సొంత పేరున్న కోర్సుల జాబితాను — పూర్తి ప్రధాన విద్యా కోర్సులతో పాటు అసాధారణంగా విస్తృతమైన ఐచ్ఛిక కోర్సుల శ్రేణిని — తన పాఠ్యప్రణాళిక పేజీలో ప్రచురిస్తుంది, ఆ పేజీ 2024-25 Middle School Curriculum Guideకు లింక్ ఇస్తుంది."
+      "t": "పూర్తి ప్రధాన విద్యా కోర్సులతో పాటు విస్తృతమైన ఐచ్ఛిక కోర్సుల శ్రేణి. ప్రధాన కోర్సులు 2024-25 Middle School Curriculum Guideను అనుసరిస్తాయి. ఐచ్ఛిక కోర్సులు పాఠశాల 2026–27 Middle School Electives పేజీని అనుసరిస్తాయి."
     },
     {
       "text": "Sixth Grade Bible",
@@ -23190,28 +23190,12 @@
       "t": "Physical Activity Electives"
     },
     {
-      "text": "Middle-school physical education.",
-      "of": "4c1798bc",
+      "text": "Middle-school physical education. A PE uniform is required.",
+      "of": "a186f0c7",
       "at": [
         "carmel-christian:divisions[1].departments[6].courses[0].description"
       ],
-      "t": "middle-school physical education."
-    },
-    {
-      "text": "Pilates",
-      "of": "f5faf1d7",
-      "at": [
-        "carmel-christian:divisions[1].departments[6].courses[1].title"
-      ],
-      "t": "Pilates"
-    },
-    {
-      "text": "A physical-activity elective in Pilates.",
-      "of": "957044f3",
-      "at": [
-        "carmel-christian:divisions[1].departments[6].courses[1].description"
-      ],
-      "t": "Pilates లో ఒక physical-activity ఐచ్ఛికం."
+      "t": "middle-school శారీరక విద్య. PE యూనిఫాం తప్పనిసరి."
     },
     {
       "text": "Arts Electives",
@@ -23254,52 +23238,60 @@
       "t": "కొనసాగే visual-art ఐచ్ఛికం."
     },
     {
-      "text": "A visual-art elective in digital photography.",
-      "of": "1d559efd",
+      "text": "Middle School Band",
+      "of": "720dc0bb",
+      "at": [
+        "carmel-christian:divisions[1].departments[7].courses[2].title"
+      ],
+      "t": "Middle School Band"
+    },
+    {
+      "text": "The middle-school band. No audition; beginners are fitted for an instrument before the year.",
+      "of": "d0c2be53",
       "at": [
         "carmel-christian:divisions[1].departments[7].courses[2].description"
       ],
-      "t": "digital photography లో ఒక visual-art ఐచ్ఛికం."
+      "t": "middle-school band. ఆడిషన్ లేదు; ప్రారంభకులకు సంవత్సరం మొదలయ్యే ముందే తగిన వాయిద్యాన్ని ఎంపిక చేస్తారు."
+    },
+    {
+      "text": "Ignite the Sound",
+      "of": "3b674573",
+      "at": [
+        "carmel-christian:divisions[1].departments[7].courses[3].title"
+      ],
+      "t": "Ignite the Sound"
+    },
+    {
+      "text": "A sixth-grade music elective. No audition.",
+      "of": "bafbef96",
+      "at": [
+        "carmel-christian:divisions[1].departments[7].courses[3].description"
+      ],
+      "t": "ఒక గ్రేడ్-6 సంగీత ఐచ్ఛికం. ఆడిషన్ లేదు."
+    },
+    {
+      "text": "The middle-school praise band. Audition required.",
+      "of": "dc90abe3",
+      "at": [
+        "carmel-christian:divisions[1].departments[7].courses[4].description"
+      ],
+      "t": "middle-school praise band. ఆడిషన్ తప్పనిసరి."
     },
     {
       "text": "Carmel Christian Choir",
       "of": "b73a7251",
       "at": [
-        "carmel-christian:divisions[1].departments[7].courses[3].title"
+        "carmel-christian:divisions[1].departments[7].courses[5].title"
       ],
       "t": "Carmel Christian Choir"
     },
     {
-      "text": "The middle-school choir.",
-      "of": "73f4053b",
-      "at": [
-        "carmel-christian:divisions[1].departments[7].courses[3].description"
-      ],
-      "t": "middle-school choir."
-    },
-    {
-      "text": "Middle School Band",
-      "of": "720dc0bb",
-      "at": [
-        "carmel-christian:divisions[1].departments[7].courses[4].title"
-      ],
-      "t": "Middle School Band"
-    },
-    {
-      "text": "The middle-school band.",
-      "of": "8169abbb",
-      "at": [
-        "carmel-christian:divisions[1].departments[7].courses[4].description"
-      ],
-      "t": "middle-school band."
-    },
-    {
-      "text": "The middle-school praise band.",
-      "of": "c0bfd0cb",
+      "text": "The middle-school choir. No audition.",
+      "of": "4cbefee1",
       "at": [
         "carmel-christian:divisions[1].departments[7].courses[5].description"
       ],
-      "t": "middle school praise band."
+      "t": "middle-school choir. ఆడిషన్ లేదు."
     },
     {
       "text": "Beginning Theatre",
@@ -23310,12 +23302,12 @@
       "t": "Beginning Theatre"
     },
     {
-      "text": "The entry theatre elective.",
-      "of": "3c5c33c8",
+      "text": "The entry theatre elective. No audition.",
+      "of": "edbcacf0",
       "at": [
         "carmel-christian:divisions[1].departments[7].courses[6].description"
       ],
-      "t": "ప్రవేశ theatre ఐచ్ఛికం."
+      "t": "ప్రవేశ theatre ఐచ్ఛికం. ఆడిషన్ లేదు."
     },
     {
       "text": "Theatre Arts",
@@ -23326,28 +23318,20 @@
       "t": "Theatre Arts"
     },
     {
-      "text": "The continuing theatre elective.",
-      "of": "bd2514be",
+      "text": "The continuing theatre elective. No audition.",
+      "of": "b428bd66",
       "at": [
         "carmel-christian:divisions[1].departments[7].courses[7].description"
       ],
-      "t": "కొనసాగే theatre ఐచ్ఛికం."
+      "t": "కొనసాగే theatre ఐచ్ఛికం. ఆడిషన్ లేదు."
     },
     {
-      "text": "Dance Foundations",
-      "of": "14c87ae2",
-      "at": [
-        "carmel-christian:divisions[1].departments[7].courses[8].title"
-      ],
-      "t": "Dance Foundations"
-    },
-    {
-      "text": "A movement/dance elective.",
-      "of": "fa07088e",
+      "text": "A musical-theatre elective. No audition.",
+      "of": "0c5a1605",
       "at": [
         "carmel-christian:divisions[1].departments[7].courses[8].description"
       ],
-      "t": "ఒక movement/dance ఐచ్ఛికం."
+      "t": "ఒక musical-theatre ఐచ్ఛికం. ఆడిషన్ లేదు."
     },
     {
       "text": "Studio Theatre",
@@ -23358,12 +23342,12 @@
       "t": "Studio Theatre"
     },
     {
-      "text": "A theatre elective.",
-      "of": "a751a3a4",
+      "text": "A theatre elective. No audition.",
+      "of": "de6b7034",
       "at": [
         "carmel-christian:divisions[1].departments[7].courses[9].description"
       ],
-      "t": "ఒక theatre ఐచ్ఛికం."
+      "t": "ఒక theatre ఐచ్ఛికం. ఆడిషన్ లేదు."
     },
     {
       "text": "Core Content Electives",
@@ -23374,96 +23358,92 @@
       "t": "Core Content Electives"
     },
     {
-      "text": "Life Skills",
-      "of": "42a28f27",
-      "at": [
-        "carmel-christian:divisions[1].departments[8].courses[0].title",
-        "hickory-grove-christian:divisions[1].departments[5].name"
-      ],
-      "t": "Life Skills"
-    },
-    {
-      "text": "A semester-long core-content elective.",
-      "of": "96ef82f9",
-      "at": [
-        "carmel-christian:divisions[1].departments[8].courses[0].description",
-        "carmel-christian:divisions[1].departments[8].courses[1].description",
-        "carmel-christian:divisions[1].departments[8].courses[2].description",
-        "carmel-christian:divisions[1].departments[8].courses[3].description",
-        "carmel-christian:divisions[1].departments[8].courses[6].description"
-      ],
-      "t": "ఒక సెమిస్టర్-పొడవు core-content ఐచ్ఛికం."
-    },
-    {
       "text": "News and Media Production",
       "of": "4e51251a",
       "at": [
-        "carmel-christian:divisions[1].departments[8].courses[1].title"
+        "carmel-christian:divisions[1].departments[8].courses[0].title"
       ],
       "t": "News and Media Production"
     },
     {
-      "text": "Sports Science",
-      "of": "fc8053b4",
+      "text": "A semester-long news and media elective.",
+      "of": "6c241ce8",
+      "at": [
+        "carmel-christian:divisions[1].departments[8].courses[0].description"
+      ],
+      "t": "ఒక సెమిస్టర్-పొడవు వార్తలు మరియు మీడియా ఐచ్ఛికం."
+    },
+    {
+      "text": "Learning CAD through Tinkercad",
+      "of": "2f99b427",
+      "at": [
+        "carmel-christian:divisions[1].departments[8].courses[1].title"
+      ],
+      "t": "Learning CAD through Tinkercad"
+    },
+    {
+      "text": "A semester-long elective in computer-aided design.",
+      "of": "97e7d65c",
+      "at": [
+        "carmel-christian:divisions[1].departments[8].courses[1].description"
+      ],
+      "t": "computer-aided designలో ఒక సెమిస్టర్-పొడవు ఐచ్ఛికం."
+    },
+    {
+      "text": "STEM - Computer Science for Innovators and Thinkers",
+      "of": "0886c623",
       "at": [
         "carmel-christian:divisions[1].departments[8].courses[2].title"
       ],
-      "t": "Sports Science"
+      "t": "STEM - Computer Science for Innovators and Thinkers"
     },
     {
-      "text": "Problem Solvers",
-      "of": "a33fe80c",
+      "text": "A semester-long computer-science elective.",
+      "of": "d10e2c0c",
+      "at": [
+        "carmel-christian:divisions[1].departments[8].courses[2].description"
+      ],
+      "t": "ఒక సెమిస్టర్-పొడవు computer-science ఐచ్ఛికం."
+    },
+    {
+      "text": "STEM - Exploring Design Technology",
+      "of": "2ea1c597",
       "at": [
         "carmel-christian:divisions[1].departments[8].courses[3].title"
       ],
-      "t": "Problem Solvers"
+      "t": "STEM - Exploring Design Technology"
     },
     {
-      "text": "A supervised study period.",
-      "of": "ef14b196",
+      "text": "A semester-long design-technology elective.",
+      "of": "1351b4f3",
+      "at": [
+        "carmel-christian:divisions[1].departments[8].courses[3].description"
+      ],
+      "t": "ఒక సెమిస్టర్-పొడవు design-technology ఐచ్ఛికం."
+    },
+    {
+      "text": "Coding",
+      "of": "606d7627",
+      "at": [
+        "carmel-christian:divisions[1].departments[8].courses[4].title",
+        "hickory-grove-christian:divisions[0].departments[9].courses[0].title",
+        "hickory-grove-christian:divisions[1].departments[7].courses[2].title"
+      ],
+      "t": "Coding"
+    },
+    {
+      "text": "A semester-long coding elective.",
+      "of": "47c201e8",
       "at": [
         "carmel-christian:divisions[1].departments[8].courses[4].description"
       ],
-      "t": "ఒక పర్యవేక్షించబడిన అధ్యయన కాలం."
-    },
-    {
-      "text": "STEM",
-      "of": "b79768d8",
-      "at": [
-        "carmel-christian:divisions[1].departments[8].courses[5].title",
-        "carmel-christian:divisions[2].departments[1].courses[5].title"
-      ],
-      "t": "STEM"
-    },
-    {
-      "text": "A semester-long STEM elective.",
-      "of": "35ba6f27",
-      "at": [
-        "carmel-christian:divisions[1].departments[8].courses[5].description"
-      ],
-      "t": "ఒక సెమిస్టర్-పొడవు STEM ఐచ్ఛికం."
-    },
-    {
-      "text": "Food Traveler",
-      "of": "4eea3bf4",
-      "at": [
-        "carmel-christian:divisions[1].departments[8].courses[6].title"
-      ],
-      "t": "Food Traveler"
-    },
-    {
-      "text": "A semester-long writing elective.",
-      "of": "da27b498",
-      "at": [
-        "carmel-christian:divisions[1].departments[8].courses[7].description"
-      ],
-      "t": "ఒక సెమిస్టర్-పొడవు రచన ఐచ్ఛికం."
+      "t": "ఒక సెమిస్టర్-పొడవు coding ఐచ్ఛికం."
     },
     {
       "text": "Christian Leadership",
       "of": "7dddde73",
       "at": [
-        "carmel-christian:divisions[1].departments[8].courses[8].title",
+        "carmel-christian:divisions[1].departments[8].courses[5].title",
         "hickory-grove-christian:divisions[1].departments[8].courses[4].title"
       ],
       "t": "Christian Leadership"
@@ -23472,25 +23452,97 @@
       "text": "A semester-long leadership elective.",
       "of": "a3aca2f1",
       "at": [
-        "carmel-christian:divisions[1].departments[8].courses[8].description"
+        "carmel-christian:divisions[1].departments[8].courses[5].description"
       ],
       "t": "ఒక సెమిస్టర్-పొడవు నాయకత్వ ఐచ్ఛికం."
     },
     {
-      "text": "Exploring Design Technology",
-      "of": "89b701af",
+      "text": "Young Men - Bible Study",
+      "of": "f39c60b3",
+      "at": [
+        "carmel-christian:divisions[1].departments[8].courses[6].title"
+      ],
+      "t": "Young Men - Bible Study"
+    },
+    {
+      "text": "A semester-long Bible study for eighth-grade boys.",
+      "of": "5a434999",
+      "at": [
+        "carmel-christian:divisions[1].departments[8].courses[6].description"
+      ],
+      "t": "గ్రేడ్-8 బాలుర కోసం ఒక సెమిస్టర్-పొడవు Bible అధ్యయనం."
+    },
+    {
+      "text": "Young Ladies - Bible Study",
+      "of": "e0fd27dd",
+      "at": [
+        "carmel-christian:divisions[1].departments[8].courses[7].title"
+      ],
+      "t": "Young Ladies - Bible Study"
+    },
+    {
+      "text": "A semester-long Bible study for eighth-grade girls.",
+      "of": "b603ed51",
+      "at": [
+        "carmel-christian:divisions[1].departments[8].courses[7].description"
+      ],
+      "t": "గ్రేడ్-8 బాలికల కోసం ఒక సెమిస్టర్-పొడవు Bible అధ్యయనం."
+    },
+    {
+      "text": "Newspaper",
+      "of": "44969328",
+      "at": [
+        "carmel-christian:divisions[1].departments[8].courses[8].title"
+      ],
+      "t": "Newspaper"
+    },
+    {
+      "text": "A semester-long newspaper elective.",
+      "of": "2533be57",
+      "at": [
+        "carmel-christian:divisions[1].departments[8].courses[8].description"
+      ],
+      "t": "ఒక సెమిస్టర్-పొడవు వార్తాపత్రిక ఐచ్ఛికం."
+    },
+    {
+      "text": "STEM - Science of Technology",
+      "of": "98599ccc",
       "at": [
         "carmel-christian:divisions[1].departments[8].courses[9].title"
       ],
-      "t": "Exploring Design Technology"
+      "t": "STEM - Science of Technology"
     },
     {
-      "text": "A semester-long design-technology elective.",
-      "of": "1351b4f3",
+      "text": "A semester-long STEM elective.",
+      "of": "35ba6f27",
       "at": [
         "carmel-christian:divisions[1].departments[8].courses[9].description"
       ],
-      "t": "ఒక సెమిస్టర్-పొడవు design-technology ఐచ్ఛికం."
+      "t": "ఒక సెమిస్టర్-పొడవు STEM ఐచ్ఛికం."
+    },
+    {
+      "text": "STEM - Medical Detectives",
+      "of": "d8cbb99c",
+      "at": [
+        "carmel-christian:divisions[1].departments[8].courses[10].title"
+      ],
+      "t": "STEM - Medical Detectives"
+    },
+    {
+      "text": "A semester-long STEM elective in medical science.",
+      "of": "bc40254f",
+      "at": [
+        "carmel-christian:divisions[1].departments[8].courses[10].description"
+      ],
+      "t": "వైద్య శాస్త్రంలో ఒక సెమిస్టర్-పొడవు STEM ఐచ్ఛికం."
+    },
+    {
+      "text": "A supervised study period.",
+      "of": "ef14b196",
+      "at": [
+        "carmel-christian:divisions[1].departments[8].courses[11].description"
+      ],
+      "t": "ఒక పర్యవేక్షించబడిన అధ్యయన కాలం."
     },
     {
       "text": "KINDERGARTEN – GRADE 5",
@@ -23639,6 +23691,14 @@
         "carmel-christian:divisions[2].departments[1].courses[4].description"
       ],
       "t": "ప్రాదేశిక అవగాహన, ఆటలు, ఫిట్‌నెస్ సవాళ్లు, సూక్ష్మ- మరియు పెద్ద-చలన అభివృద్ధి, జట్టుకృషి మరియు వ్యక్తిగత మరియు సామాజిక బాధ్యత యొక్క పునాదులు."
+    },
+    {
+      "text": "STEM",
+      "of": "b79768d8",
+      "at": [
+        "carmel-christian:divisions[2].departments[1].courses[5].title"
+      ],
+      "t": "STEM"
     },
     {
       "text": "The STEM Lab — engineering builds, Dash-robot coding, codable Lego kits and 3D-printer designs, often tied directly to the classroom science curriculum.",
@@ -24977,15 +25037,6 @@
       "t": "దరఖాస్తు ఆధారిత ముగింపు అనుభవం, Director of Media & Communications తో కలిసి పాఠశాల వ్యాప్త వాస్తవ విషయాలపై, ప్రత్యక్ష కార్యక్రమాలపై పని."
     },
     {
-      "text": "Coding",
-      "of": "606d7627",
-      "at": [
-        "hickory-grove-christian:divisions[0].departments[9].courses[0].title",
-        "hickory-grove-christian:divisions[1].departments[7].courses[2].title"
-      ],
-      "t": "Coding"
-    },
-    {
       "text": "Building interactive web pages from scratch in HTML5, CSS3 and JavaScript, including accessibility, performance and debugging.",
       "of": "60dedf6a",
       "at": [
@@ -25552,6 +25603,14 @@
         "hickory-grove-christian:divisions[1].departments[4].courses[2].description"
       ],
       "t": "భూవిజ్ఞానం, భూమి రూపకల్పన జీవాన్ని ఎలా పోషిస్తుందో దానిపై కేంద్రీకృతం — దాని ఉపరితలం, వాతావరణం, అంతరిక్షం, నీరు — ప్రయోగశాలలు, ప్రాజెక్టుల ద్వారా."
+    },
+    {
+      "text": "Life Skills",
+      "of": "42a28f27",
+      "at": [
+        "hickory-grove-christian:divisions[1].departments[5].name"
+      ],
+      "t": "Life Skills"
     },
     {
       "text": "Individual and team sports built on the components of fitness, from football and soccer to volleyball and jump rope, with rules and skills tested.",

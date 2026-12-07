@@ -452,7 +452,6 @@
         "charlotte-latin:catalog.camps[63].dayLabel",
         "charlotte-latin:catalog.camps[64].dayLabel",
         "charlotte-latin:catalog.camps[65].dayLabel",
-        "cannon:catalog.camps[0].dayLabel",
         "cannon:catalog.camps[1].dayLabel",
         "cannon:catalog.camps[2].dayLabel",
         "cannon:catalog.camps[3].dayLabel",
@@ -471,15 +470,12 @@
         "cannon:catalog.camps[17].dayLabel",
         "cannon:catalog.camps[18].dayLabel",
         "cannon:catalog.camps[19].dayLabel",
-        "cannon:catalog.camps[20].dayLabel",
         "cannon:catalog.camps[21].dayLabel",
         "cannon:catalog.camps[22].dayLabel",
         "cannon:catalog.camps[23].dayLabel",
         "cannon:catalog.camps[24].dayLabel",
         "cannon:catalog.camps[25].dayLabel",
         "cannon:catalog.camps[28].dayLabel",
-        "cannon:catalog.camps[30].dayLabel",
-        "cannon:catalog.camps[31].dayLabel",
         "cannon:catalog.camps[32].dayLabel",
         "cannon:catalog.camps[33].dayLabel",
         "cannon:catalog.camps[34].dayLabel",
@@ -502,7 +498,6 @@
         "cannon:catalog.camps[52].dayLabel",
         "cannon:catalog.camps[53].dayLabel",
         "cannon:catalog.camps[54].dayLabel",
-        "cannon:catalog.camps[55].dayLabel",
         "cannon:catalog.camps[56].dayLabel",
         "cannon:catalog.camps[57].dayLabel",
         "cannon:catalog.camps[58].dayLabel",
@@ -4065,7 +4060,6 @@
         "charlotte-christian:catalog.camps[1].dayLabel",
         "charlotte-christian:catalog.camps[2].dayLabel",
         "charlotte-christian:catalog.camps[3].dayLabel",
-        "charlotte-christian:catalog.camps[4].dayLabel",
         "charlotte-christian:catalog.camps[5].dayLabel",
         "charlotte-christian:catalog.camps[6].dayLabel",
         "charlotte-christian:catalog.camps[7].dayLabel",
@@ -4080,18 +4074,13 @@
         "charlotte-christian:catalog.camps[19].dayLabel",
         "charlotte-christian:catalog.camps[20].dayLabel",
         "charlotte-christian:catalog.camps[21].dayLabel",
-        "charlotte-christian:catalog.camps[22].dayLabel",
         "charlotte-christian:catalog.camps[23].dayLabel",
         "charlotte-christian:catalog.camps[24].dayLabel",
-        "charlotte-christian:catalog.camps[25].dayLabel",
         "charlotte-christian:catalog.camps[26].dayLabel",
         "charlotte-christian:catalog.camps[27].dayLabel",
-        "charlotte-christian:catalog.camps[28].dayLabel",
         "charlotte-christian:catalog.camps[29].dayLabel",
         "charlotte-christian:catalog.camps[30].dayLabel",
-        "charlotte-christian:catalog.camps[31].dayLabel",
         "charlotte-christian:catalog.camps[32].dayLabel",
-        "charlotte-christian:catalog.camps[33].dayLabel",
         "charlotte-christian:catalog.camps[34].dayLabel",
         "charlotte-christian:catalog.camps[35].dayLabel",
         "charlotte-christian:catalog.camps[36].dayLabel",
@@ -4108,7 +4097,6 @@
         "charlotte-christian:catalog.camps[49].dayLabel",
         "charlotte-christian:catalog.camps[50].dayLabel",
         "charlotte-christian:catalog.camps[51].dayLabel",
-        "charlotte-christian:catalog.camps[52].dayLabel",
         "charlotte-christian:catalog.camps[53].dayLabel",
         "charlotte-christian:catalog.camps[54].dayLabel",
         "charlotte-christian:catalog.camps[56].dayLabel",
@@ -4131,7 +4119,6 @@
         "charlotte-christian:catalog.camps[73].dayLabel",
         "charlotte-christian:catalog.camps[74].dayLabel",
         "charlotte-christian:catalog.camps[75].dayLabel",
-        "charlotte-christian:catalog.camps[77].dayLabel",
         "charlotte-christian:catalog.camps[78].dayLabel",
         "charlotte-christian:catalog.camps[81].dayLabel",
         "charlotte-christian:catalog.camps[82].dayLabel",
@@ -4418,6 +4405,21 @@
         "charlotte-christian:catalog.camps[4].gradeLabel"
       ],
       "t": "Classi 1-11"
+    },
+    {
+      "text": "Mon-Fri · Mon-Thu in Week 3",
+      "of": "7ae20376",
+      "at": [
+        "charlotte-christian:catalog.camps[4].dayLabel",
+        "charlotte-christian:catalog.camps[22].dayLabel",
+        "charlotte-christian:catalog.camps[25].dayLabel",
+        "charlotte-christian:catalog.camps[28].dayLabel",
+        "charlotte-christian:catalog.camps[31].dayLabel",
+        "charlotte-christian:catalog.camps[33].dayLabel",
+        "charlotte-christian:catalog.camps[52].dayLabel",
+        "charlotte-christian:catalog.camps[77].dayLabel"
+      ],
+      "t": "Lun-Ven · Lun-Gio nella Settimana 3"
     },
     {
       "text": "Weeks 1, 2, 3, 4, 5",
@@ -6397,12 +6399,12 @@
       "t": "La stagione va dal 1º giugno al 24 luglio 2026. Due delle otto settimane sono accorciate — per il Juneteenth e per il 3 luglio. I campi a mezza giornata costano $230 in entrambe. I campi a giornata intera costano meno solo nella settimana del 3 luglio (Camp Buccaneer $460, Outdoor Adventure $480)."
     },
     {
-      "text": "**72 of the 132 published rows are listed below**, sampled across every category, tier and week. The full listing is the school’s own 2026 catalog PDF, linked in the sources. Note that these are session-level rows: a camp running three weeks appears three times in the school’s count, so the 132 covers roughly **75 distinct camp titles**. The school separately markets the program as \"over 150 exciting camp options\".",
-      "of": "3d24f1c0",
+      "text": "**70 of the roughly 75 distinct camp titles are listed below**, in 72 rows (two camps have a separate four-day-week row), sampled across every category, tier and week. The full listing is the school’s own 2026 catalog PDF, linked in the sources. The school’s count of 132 is session-level: a camp running three weeks appears there three times. The school separately markets the program as \"over 150 exciting camp options\".",
+      "of": "af952f93",
       "at": [
         "charlotte-country-day:catalog.intro"
       ],
-      "t": "**Di seguito sono elencate 72 delle 132 righe pubblicate**, con un campione per ogni categoria, fascia e settimana. L’elenco completo è il PDF del catalogo 2026 della scuola, collegato nelle fonti. Si noti che si tratta di righe per turno: un campo che si svolge per tre settimane compare tre volte nel conteggio della scuola, quindi le 132 righe coprono all’incirca **75 titoli di campo distinti**. La scuola promuove separatamente il programma come “oltre 150 entusiasmanti proposte di campo”."
+      "t": "**Di seguito sono elencati 70 dei circa 75 titoli di campo distinti**, in 72 righe (due campi hanno una riga separata per la settimana di quattro giorni), con un campione per ogni categoria, fascia e settimana. L’elenco completo è il PDF del catalogo 2026 della scuola, collegato nelle fonti. Il conteggio di 132 della scuola è per turno: un campo che si svolge per tre settimane vi compare tre volte. La scuola promuove separatamente il programma come “oltre 150 entusiasmanti proposte di campo”."
     },
     {
       "text": "Full day",
@@ -6566,7 +6568,6 @@
         "charlotte-country-day:catalog.camps[19].dayLabel",
         "charlotte-country-day:catalog.camps[20].dayLabel",
         "charlotte-country-day:catalog.camps[21].dayLabel",
-        "charlotte-country-day:catalog.camps[22].dayLabel",
         "charlotte-country-day:catalog.camps[23].dayLabel",
         "charlotte-country-day:catalog.camps[24].dayLabel",
         "charlotte-country-day:catalog.camps[25].dayLabel",
@@ -6577,13 +6578,11 @@
         "charlotte-country-day:catalog.camps[30].dayLabel",
         "charlotte-country-day:catalog.camps[31].dayLabel",
         "charlotte-country-day:catalog.camps[32].dayLabel",
-        "charlotte-country-day:catalog.camps[33].dayLabel",
         "charlotte-country-day:catalog.camps[34].dayLabel",
         "charlotte-country-day:catalog.camps[35].dayLabel",
         "charlotte-country-day:catalog.camps[36].dayLabel",
         "charlotte-country-day:catalog.camps[37].dayLabel",
         "charlotte-country-day:catalog.camps[38].dayLabel",
-        "charlotte-country-day:catalog.camps[39].dayLabel",
         "charlotte-country-day:catalog.camps[40].dayLabel",
         "charlotte-country-day:catalog.camps[41].dayLabel",
         "charlotte-country-day:catalog.camps[42].dayLabel",
@@ -6593,17 +6592,13 @@
         "charlotte-country-day:catalog.camps[46].dayLabel",
         "charlotte-country-day:catalog.camps[47].dayLabel",
         "charlotte-country-day:catalog.camps[48].dayLabel",
-        "charlotte-country-day:catalog.camps[49].dayLabel",
         "charlotte-country-day:catalog.camps[50].dayLabel",
         "charlotte-country-day:catalog.camps[51].dayLabel",
         "charlotte-country-day:catalog.camps[52].dayLabel",
         "charlotte-country-day:catalog.camps[53].dayLabel",
-        "charlotte-country-day:catalog.camps[54].dayLabel",
         "charlotte-country-day:catalog.camps[55].dayLabel",
         "charlotte-country-day:catalog.camps[56].dayLabel",
-        "charlotte-country-day:catalog.camps[57].dayLabel",
         "charlotte-country-day:catalog.camps[58].dayLabel",
-        "charlotte-country-day:catalog.camps[59].dayLabel",
         "charlotte-country-day:catalog.camps[60].dayLabel",
         "charlotte-country-day:catalog.camps[61].dayLabel",
         "charlotte-country-day:catalog.camps[62].dayLabel",
@@ -7280,6 +7275,20 @@
         "charlotte-country-day:catalog.camps[22].desc"
       ],
       "t": "Il campo di calcio generale, proposto in tre settimane. $230 nelle settimane di quattro giorni, $280 nelle altre."
+    },
+    {
+      "text": "M–F · M–Th in 4-day wks",
+      "of": "d07be753",
+      "at": [
+        "charlotte-country-day:catalog.camps[22].dayLabel",
+        "charlotte-country-day:catalog.camps[33].dayLabel",
+        "charlotte-country-day:catalog.camps[39].dayLabel",
+        "charlotte-country-day:catalog.camps[49].dayLabel",
+        "charlotte-country-day:catalog.camps[54].dayLabel",
+        "charlotte-country-day:catalog.camps[57].dayLabel",
+        "charlotte-country-day:catalog.camps[59].dayLabel"
+      ],
+      "t": "L–V · L–G nelle sett. di 4 giorni"
     },
     {
       "text": "June 15-18; July 13-17; July 20-24",
@@ -8273,12 +8282,12 @@
       "t": "La stagione va dall’8 giugno al 31 luglio 2026, con chiusura per il Juneteenth e per l’intera settimana dal 29 giugno al 3 luglio. La settimana 2 è di quattro giorni e tutte le fasce hanno un prezzo ridotto."
     },
     {
-      "text": "**76 of the 251 offerings are listed below**, sampled across all five categories, every price tier and all seven weeks. The full catalog is the \"Camp Planning Workbook\" on pp. 5–11 of the school’s 2026 brochure, linked in the sources. Camp Cannon indexes by **age**, not grade, except for a handful of school-readiness camps that name a rising grade.",
-      "of": "72973fb4",
+      "text": "**76 of the roughly 180 camp titles are listed below**, sampled across all five categories, every price tier and all seven weeks. The full catalog is the \"Camp Planning Workbook\" on pp. 5–11 of the school’s 2026 brochure, linked in the sources. Camp Cannon indexes by **age**, not grade, except for a handful of school-readiness camps that name a rising grade.",
+      "of": "144dd79a",
       "at": [
         "cannon:catalog.intro"
       ],
-      "t": "**Di seguito sono elencate 76 delle 251 proposte**, con un campione per tutte e cinque le categorie, ogni fascia di prezzo e tutte e sette le settimane. Il catalogo completo è il “Camp Planning Workbook” alle pp. 5–11 della brochure 2026 della scuola, collegata nelle fonti. Camp Cannon indicizza per **età**, non per classe, tranne per una manciata di campi di preparazione scolastica che indicano una classe in ingresso."
+      "t": "**Di seguito sono elencati 76 dei circa 180 titoli di campo**, con un campione per tutte e cinque le categorie, ogni fascia di prezzo e tutte e sette le settimane. Il catalogo completo è il “Camp Planning Workbook” alle pp. 5–11 della brochure 2026 della scuola, collegata nelle fonti. Camp Cannon indicizza per **età**, non per classe, tranne per una manciata di campi di preparazione scolastica che indicano una classe in ingresso."
     },
     {
       "text": "STEM & Academics",
@@ -8431,6 +8440,18 @@
         "cannon:catalog.camps[59].gradeLabel"
       ],
       "t": "10-15"
+    },
+    {
+      "text": "Mon–Fri · Mon–Thu in Week 2",
+      "of": "7a3c5a2d",
+      "at": [
+        "cannon:catalog.camps[0].dayLabel",
+        "cannon:catalog.camps[20].dayLabel",
+        "cannon:catalog.camps[30].dayLabel",
+        "cannon:catalog.camps[31].dayLabel",
+        "cannon:catalog.camps[55].dayLabel"
+      ],
+      "t": "Lun–Ven · Lun–Gio nella Settimana 2"
     },
     {
       "text": "9:00 - 4:00",

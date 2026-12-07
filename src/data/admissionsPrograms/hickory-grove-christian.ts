@@ -915,7 +915,7 @@ export const hickoryGroveChristian: AdmissionsProgram = {
           label: 'Records required',
           cells: {
             tkk5: 'Birth certificate · immunization record · Information form',
-            es: 'Report cards, at least two years · any IEP or 504',
+            es: 'Report cards, at least two years · Student Questionnaire (grades 4–5) · any IEP or 504',
             ms: 'Transcript · two years of report cards · standardized scores · Student Questionnaire · any IEP, 504 or testing',
             hs: 'Transcript · two years of report cards · standardized scores · Student Questionnaire · any IEP, 504 or testing',
             intl: 'Transcript and two years of report cards, translated into English · passport and birth certificate copies',

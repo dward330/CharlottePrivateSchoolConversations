@@ -148,7 +148,10 @@ export const charlotteCatholic: SportsProgram = {
   },
 
   record: {
-    headline: '79 state championships since 2000 — four of them in 2026 alone.',
+    // Fall 2026 (plan consistency7, CCHS-W2): girls golf and boys soccer won NCHSAA 6A
+    // titles; fall 2026 tennis and football were not yet confirmed on 2026-12-06, so
+    // the headline dates the four rather than recounting the year.
+    headline: '79 state championships since 2000 — four in winter and spring 2026, then fall titles in girls golf and boys soccer.',
     subhead:
       'Girls soccer went undefeated; both lacrosse programs won in overtime, each ending a twelve-year drought. All NCHSAA titles.',
     seasonLabels: ['2024', '2025', '2026'],
@@ -205,13 +208,13 @@ export const charlotteCatholic: SportsProgram = {
       },
       {
         program: 'Girls golf',
-        cells: [{ result: 'RUNNER-UP' }, { result: 'STATE' }, { result: 'NONE' }],
-        note: 'Runner-up in fall 2024, then NCHSAA champions in fall 2025.',
+        cells: [{ result: 'RUNNER-UP' }, { result: 'STATE' }, { result: 'STATE' }],
+        note: 'Runner-up in fall 2024, then NCHSAA champions in fall 2025 and fall 2026.',
       },
       {
         program: 'Boys soccer',
-        cells: [{ result: 'NONE' }, { result: 'STATE' }, { result: 'NONE' }],
-        note: 'NCHSAA champions in fall 2025.',
+        cells: [{ result: 'NONE' }, { result: 'STATE' }, { result: 'STATE' }],
+        note: 'NCHSAA champions in fall 2025 and fall 2026.',
       },
       {
         program: 'Boys golf',
@@ -221,11 +224,16 @@ export const charlotteCatholic: SportsProgram = {
     ],
     didNotWin:
       'The rows above are the programs with a documented result in this window. CCHS does not publish a season-by-season list of titles, so a blank cell means "no title found for that year", not a verified loss. The 79-title total since 2000 is the school’s own figure and spans far more sports than the nine shown here.',
+    // Last three complete seasons, 2023–24 to 2025–26, for every sport (user, 2026-12-06,
+    // plan consistency7); ties count half. The school's own published figure wins where
+    // it has one; otherwise MaxPreps. Sources per bar below; records in source-material.
     bars: [
-      { program: 'Boys lacrosse (2026)', record: '21–3', pct: 0.875, tag: 'STATE' },
-      { program: 'Baseball (2025)', record: '22–6–1', pct: 0.776 },
-      { program: 'Baseball (2024)', record: '23–10', pct: 0.697 },
-      { program: 'Football (2025)', record: '7–5', pct: 0.583 },
+      // 22-1 + 16-8 + 21-3 (MaxPreps).
+      { program: 'Boys lacrosse', record: '59–12', pct: 0.831, period: { from: '2023–24', to: '2025–26' } },
+      // 23-10 + 22-6-1 + 23-5 (MaxPreps; 2023–24 and 2024–25 = the old bars).
+      { program: 'Baseball', record: '68–21–1', pct: 0.761, period: { from: '2023–24', to: '2025–26' } },
+      // 9-4 + 9-3 + 7-5 (MaxPreps; 2025–26 = card).
+      { program: 'Football', record: '25–12', pct: 0.676, period: { from: '2023–24', to: '2025–26' } },
     ],
     seasonDetail: [
       {
@@ -244,6 +252,10 @@ export const charlotteCatholic: SportsProgram = {
       { label: 'highschoolot.com — 2026 NCHSAA 1A-6A boys lacrosse final', url: BLAX26 },
       { label: 'highschoolot.com — 2026 NCHSAA 1A-6A girls lacrosse final', url: GLAX26 },
       { label: 'maxpreps.com — Charlotte Catholic football', url: MAXPREPS },
+      { label: 'NCHSAA women’s golf championships, 2026', url: `${NCHSAA}2026-womens-golf-championships/` },
+      { label: 'NCHSAA men’s soccer championships, 2026', url: `${NCHSAA}2026-mens-soccer-championships/` },
+      { label: 'MaxPreps — Charlotte Catholic boys lacrosse history', url: 'https://www.maxpreps.com/nc/charlotte/charlotte-catholic-cougars/lacrosse/history/' },
+      { label: 'MaxPreps — Charlotte Catholic baseball history', url: 'https://www.maxpreps.com/nc/charlotte/charlotte-catholic-cougars/baseball/history/' },
     ],
   },
 

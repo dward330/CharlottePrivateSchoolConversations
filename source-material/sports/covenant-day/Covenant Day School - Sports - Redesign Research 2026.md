@@ -50,3 +50,14 @@ athletes** all-time. The 2024-2026 college pipeline is 33 documented commitments
 - Per-sport V/JV/MS level breakdowns are aggregate-only on the school's site.
 - Full win-loss tables are not published by the school (MaxPreps holds them).
 - The 2017 state title's sport is not named in the 2026 article that references it.
+
+## Method
+
+### Re-verification 2026-12-06 (plan consistency7, three-season win-% bars)
+
+The user asked (2026-12-06) that every win-% bar cover at least the last three complete seasons, 2023–24 to 2025–26, with ties counted half. The school's own published season record wins where it has one; the school's athletics pages checked publish only the current schedule (or refused scripted and Chrome access), so the rest are MaxPreps (history pages by curl, HTTP 200; per-season schedule pages read in Claude in Chrome where the history table shows 0-0). Every MaxPreps season that overlaps a figure on the card matches it, with two exceptions found on the roster: Providence Day's 2024–25 boys basketball (24–7 on the card, 27-5 on MaxPreps; the bar keeps the card's cells) and Covenant Day's 2025–26 baseball (the school's 12–14, 13-15 on MaxPreps; the school's figure is used).
+
+Sources: https://www.maxpreps.com/nc/matthews/covenant-day-lions/{softball,baseball}/history/; the school's 2026 Spring Sports Highlights (https://www.covenantday.org/athletics/lionsnews/lions-news-details/~board/lions-news/post/2026-spring-sports-highlights-1781042195259, read in Chrome) prints softball "a 23-6 season" ("10-1" in conference) and baseball 12-14; the school posted no spring highlights for 2024 or 2025.
+
+- Softball 12-12 · 18-7-1 · 23-6 (school) = 53–25–1 (.677), overall rather than conference-only
+- Baseball 14-13 · 18-7 · 12-14 (school; MaxPreps says 13-15) = 44–34 (.564)

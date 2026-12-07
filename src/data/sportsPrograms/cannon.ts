@@ -175,14 +175,29 @@ export const cannon: SportsProgram = {
         ],
         note: 'Playoff 2nd round; beat Charlotte Latin 40–21, lost to Providence Day',
       },
+      // Appended 2026-12-06 (plan consistency7, CAN-W6; the LAT-V3 ruling covers a
+      // track meet). NCISAA D1 championships, 5/15–16/2026, Mitchell Timing results:
+      // "1 Durham Academy 123", "2 Cannon 112". A team score is not a season record.
+      {
+        program: 'Girls Track & Field',
+        cells: [{ result: 'NONE' }, { result: 'NONE' }, { result: 'RUNNER-UP' }],
+        note: 'Second at the 2026 NCISAA meet, 112 points to Durham Academy’s 123',
+      },
     ],
     didNotWin:
       'In 2025–26: football, girls soccer, girls lacrosse and girls swimming (Providence Day) · boys basketball (Forsyth Country Day) · softball, in the D1 series (Covenant Day) · baseball (Charlotte Christian) · volleyball (North Raleigh Christian) · both golf titles and wrestling (Charlotte Latin) · girls tennis and field hockey (Charlotte Country Day) · boys soccer, boys XC and boys track (Christ School) · boys lacrosse, boys tennis, girls XC and girls track (Durham Academy).',
+    // Last three complete seasons, 2023–24 to 2025–26, for every sport (user, 2026-12-06,
+    // plan consistency7); ties count half. The school's own published figure wins where
+    // it has one; otherwise MaxPreps. Sources per bar below; records in source-material.
     bars: [
-      { program: 'Volleyball', record: '23–2', pct: 0.92, tag: "'23–24" },
-      { program: 'Boys Lacrosse', record: '19–3', pct: 0.864, tag: "'23–24" },
-      { program: 'Girls Basketball', record: '74–20', pct: 0.787 },
-      { program: 'Boys Basketball', record: '31–25', pct: 0.554, tag: '2 YRS' },
+      // 23-7 + 26-7 + 25-6 (card cells = MaxPreps).
+      { program: 'Girls Basketball', record: '74–20', pct: 0.787, period: { from: '2023–24', to: '2025–26' } },
+      // 23-2 + 15-8 + 7-14 (MaxPreps).
+      { program: 'Volleyball', record: '45–24', pct: 0.652, period: { from: '2023–24', to: '2025–26' } },
+      // 25-10 + 15-12 + 16-13 (MaxPreps; 2024–25 and 2025–26 = card cells).
+      { program: 'Boys Basketball', record: '56–35', pct: 0.615, period: { from: '2023–24', to: '2025–26' } },
+      // 19-3 + 7-12 + 4-16 (MaxPreps).
+      { program: 'Boys Lacrosse', record: '30–31', pct: 0.492, period: { from: '2023–24', to: '2025–26' } },
     ],
     seasonDetail: [
       {
@@ -212,6 +227,9 @@ export const cannon: SportsProgram = {
         label: '2023 volleyball title',
         url: 'https://www.highschoolot.com/story/cannon-school-dethrones-north-raleigh-christian-in-ncisaa-4a-volleyball-title-ends-8-year-reign/21144814/',
       },
+      { label: 'MaxPreps — Cannon volleyball history', url: 'https://www.maxpreps.com/nc/concord/cannon-cougars/volleyball/history/' },
+      { label: 'MaxPreps — Cannon boys lacrosse history', url: 'https://www.maxpreps.com/nc/concord/cannon-cougars/lacrosse/history/' },
+      { label: 'MaxPreps — Cannon boys basketball history', url: 'https://www.maxpreps.com/nc/concord/cannon-cougars/basketball/history/' },
     ],
   },
 
@@ -252,7 +270,7 @@ export const cannon: SportsProgram = {
     realityCheck:
       'Lacrosse, not basketball, is Cannon’s deepest pipeline. Eight of the twenty-three commitments and five of the twelve Division I places come from one sport. Most of them come from a single class that won three straight titles. The four Power 4 commits are a swimmer to Notre Dame, an offensive lineman and a lacrosse attackman to North Carolina, and one basketball player to Miami. The flagship boys’ basketball program’s other placements in this window are East Carolina, two Division III colleges and a junior college. Title-winning programs and recruiting pipelines are not the same thing.',
     rankedRecruits:
-      'Cannon’s strongest recruiting signal is its underclassmen. JaKaila Gaskin (’28, 6\'3" center) is ranked No. 30 nationally by Prep Girls Hoops and No. 3 in NC for her class. Gaskin is a four-star recruit with a USA Basketball profile and offers from Ohio State, Tennessee, Alabama, Auburn, Florida and Louisville. Brooke Busby (’27) has committed to Princeton. Earlier, Jaden Bradley was a five-star recruit, No. 18 nationally, and Reigan Richardson ’21 was a McDonald’s All-American.',
+      'Cannon’s strongest recruiting signal is in girls basketball. JaKaila Gaskin (’28, 6\'3" center) is ranked No. 30 nationally by Prep Girls Hoops and No. 3 in NC for her class. Gaskin is a four-star recruit with a USA Basketball profile and offers from Ohio State, Tennessee, Alabama, Auburn, Florida and Louisville. Brooke Busby (’27), a current senior, has committed to Princeton. Earlier, Jaden Bradley was a five-star recruit, No. 18 nationally, and Reigan Richardson ’21 was a McDonald’s All-American.',
     roster: [
       // Class of 2026
       { cls: "'26", name: 'Michael Trojan', sport: 'Football', college: 'Hampden-Sydney', conf: 'ODAC', level: 'D3' },
@@ -305,7 +323,7 @@ export const cannon: SportsProgram = {
       { cls: "'27", name: 'Hudson Higbea', sport: 'Boys Lacrosse', college: 'Brown', conf: 'Ivy', level: 'D1' },
     ],
     rosterNote:
-      'The Class of 2027 rows are public verbal commitments, listed because they are already announced. These rows are not counted in the funnel, the sport bars or on the Compare page until those athletes sign. JUCO = junior college, a two-year college.',
+      'The Class of 2027 rows are public verbal commitments, listed because they are already announced. These rows are not counted in the funnel, the sport bars, or the Power 4, Division I and all-levels Compare rows until these athletes sign. They are counted in Current seniors committed. JUCO = junior college, a two-year college.',
     sources: [
       {
         label: 'Charlotte-area signing day roundup',
@@ -448,7 +466,7 @@ export const cannon: SportsProgram = {
   /* --------------------------------------------------------- 1f coaching -- */
   coaching: {
     headline:
-      'A 500-win college head coach running boys basketball, and the girls dynasty built by his own former player.',
+      'A former college head coach with 500+ career wins running boys basketball, and the girls dynasty built by his own former player.',
     subhead:
       'Athletic Director: Chris Satterfield. Cannon’s continuity anchor and its marquee hire are former player and coach, now colleagues.',
     featured: [
@@ -464,7 +482,7 @@ export const cannon: SportsProgram = {
           'He spent twenty seasons as an NCAA head coach at Catawba, with six SAC regular-season titles, six conference tournament titles and nine NCAA regional appearances. Then he won back-to-back NCHSAA 3A state championships at Central Cabarrus, with a 65-game winning streak. Very few high schools at any level hire a coach with a two-decade college head-coaching record. His 500th win came in January 2026.',
       },
       {
-        kicker: 'The continuity anchor · Girls Basketball, 11 seasons',
+        kicker: 'The continuity anchor · Girls Basketball, since 2015–16',
         name: 'Kelvin Drakeford',
         stats: [
           { value: '4', label: 'state titles in six years' },

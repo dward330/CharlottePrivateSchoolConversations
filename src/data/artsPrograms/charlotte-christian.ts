@@ -48,6 +48,9 @@ const CC_DIGITAL = 'https://www.charlottechristian.com/fine-arts/digital-arts'
 const CC_FOTA = 'https://www.charlottechristian.com/fine-arts/friends-of-the-arts'
 const CC_US = 'https://www.charlottechristian.com/academics/upper-school'
 const CC_BOX = 'https://www.charlottechristian.com/fine-arts/box-office'
+// Read in Chrome 2026-12-06 (curl gets 403): lists a Director of Fine Arts, band,
+// orchestra and theatre staff (plan consistency7, CC-W1).
+const CC_DIRECTORY = 'https://www.charlottechristian.com/about/employee-directory'
 const CC_GUIDE =
   'https://resources.finalsite.net/images/v1769627723/charlotte/charlotte/charlotte/charlotte/charlotte/charlotte/zfkrvos5nbatuumajvz4/2026-27USCourseCurriculumGuidedocx.pdf'
 
@@ -146,7 +149,7 @@ export const charlotteChristian: ArtsProgram = {
       },
     ],
     whoRunsIt:
-      'Two audition-only competition teams do the competitive work: ACT 1 (high school) and ACT 2 (middle school). The tech track has more behind it than the school advertises. First, the seven theatre electives for grades 6–12 cover technical directing and stage management. The venue also has a scene shop and dressing rooms, per the contractor. And students place in technical categories at off-campus competitions: a CITA Technical Theatre Costume Design award, plus the 2013 Blumey win for Best Lighting Execution. A caution on staff: the only theatre staff names found anywhere are Angela Tomaselli (ACT 1) and Conrad Bear (ACT 2). Both names date to a 2016 news post and may be out of date. No current director or technical director is published, and no faculty are named on any of the four branch pages.',
+      'Two audition-only competition teams do the competitive work: ACT 1 (high school) and ACT 2 (middle school). The tech track has more behind it than the school advertises. First, the seven theatre electives for grades 6–12 cover technical directing and stage management. The venue also has a scene shop and dressing rooms, per the contractor. And students place in technical categories at off-campus competitions: a CITA Technical Theatre Costume Design award, plus the 2013 Blumey win for Best Lighting Execution. A caution on staff: a 2016 news post named Angela Tomaselli (ACT 1) and Conrad Bear (ACT 2) as the team directors, and no newer page says who directs them. No faculty are named on any of the four arts branch pages. The school’s employee directory lists a Director of Fine Arts and two Theatre Teachers, but no technical director.',
     venueNote:
       'Productions are staged in the Center for Worship and Performing Arts, which also hosts weekly chapel and assemblies — a dual-purpose room by design. The black box theater gives the program a second space that does not compete with the chapel calendar.',
     ledgerTitle: 'The awards ledger — Blumeys and CITA',
@@ -194,6 +197,7 @@ export const charlotteChristian: ArtsProgram = {
       'The 2013 Best Musical win is the program’s top arts achievement, and it is confirmed directly by Blumenthal Arts. The school later reported three nominations, for Shrek the Musical in 2015. Into the Woods had five finalists in 2023. The 2024 Tarzan finalist places sit one tier below nomination, in a field that had grown from 17 schools to 50. In 2026 Cinderella had five finalists, and one was a top-six nominee. The CITA record is the school’s most distinctive credential, because the circuit fits the school’s identity. But it rests on a single published year: 2016. The school describes CITA honors as earned "each year," and that wording has one data point behind it. Separately, no specific NCTC award could be found for any year.',
     sources: [
       { label: 'charlottechristian.com — Theatre', url: CC_THEATRE },
+      { label: 'charlottechristian.com — Employee Directory (arts staff titles)', url: CC_DIRECTORY },
       { label: 'Box Office (2026-27 season)', url: CC_BOX },
       {
         label: 'Blumenthal Arts — 2013 Blumey winners',
@@ -259,7 +263,7 @@ export const charlotteChristian: ArtsProgram = {
       },
     ],
     boardNote:
-      'No music faculty, directors or chairs are named anywhere on the school’s pages. The 2026–27 curriculum guide gives the entry rules. Honors Jazz Band, Honors Choir and uKnight Worship require an audition. Wind Ensemble and Orchestra need "departmental approval/instrument proficiency," and Chamber Ensemble needs departmental approval. A separate Choir, without the Honors label, is open to grades 9–12. Note one real gap: the music pages name no music theory course. AP Music Theory appears only on the Upper School curriculum guide’s AP roster, with no course description, so whether it runs is not published.',
+      'No music faculty are named on the music branch page. The school’s employee directory lists a Middle and Upper School Band Director, an Orchestra Director, a Lower School Music Teacher and a Digital Music Teacher. The 2026–27 curriculum guide gives the entry rules. Honors Jazz Band, Honors Choir and uKnight Worship require an audition. Wind Ensemble and Orchestra need "departmental approval/instrument proficiency," and Chamber Ensemble needs departmental approval. A separate Choir, without the Honors label, is open to grades 9–12. Note one real gap: the music pages name no music theory course. AP Music Theory appears only on the Upper School curriculum guide’s AP roster, with no course description, so whether it runs is not published.',
     ladderTitle: 'The honors ladder — how far it goes',
     ladder: [
       {
@@ -283,6 +287,7 @@ export const charlotteChristian: ArtsProgram = {
       'No named student or year could be found for any honors-ensemble placement, so no count is given.',
     sources: [
       { label: 'charlottechristian.com — Music', url: CC_MUSIC },
+      { label: 'charlottechristian.com — Employee Directory (arts staff titles)', url: CC_DIRECTORY },
       { label: 'Fine Arts', url: CC_ARTS },
       { label: 'Upper School (honor societies)', url: CC_US },
       { label: 'Upper School Curriculum Guide 2026–27 (entry rules, PDF)', url: CC_GUIDE },
@@ -346,7 +351,7 @@ export const charlotteChristian: ArtsProgram = {
 
   verdict: {
     headline:
-      'A Best Musical Blumey, a purpose-built two-venue arts facility, a transcript-level arts distinction — and a program whose faculty are entirely unpublished.',
+      'A Best Musical Blumey, a purpose-built two-venue arts facility, a transcript-level arts distinction — and arts pages that name none of the faculty.',
     subhead:
       'The faith integration is structural rather than decorative, which is both the program’s distinctive asset and the thing a comparing parent should probe.',
     holdsUp: [
@@ -376,7 +381,7 @@ export const charlotteChristian: ArtsProgram = {
       },
     ],
     ask: [
-      'Who directs theatre and who is your technical director, and how long have they been here? No faculty are named for any of the four branches, and the only names findable date to 2016 — ask this first.',
+      'Who directs theatre and who is your technical director, and how long have they been here? The four arts pages name no faculty. The employee directory lists two Theatre Teachers but no technical director, so ask this first.',
       'Tarzan had five finalists and no top-six nominee in 2024. Cinderella had five finalists and one top-six nominee in 2026. What is the gap you are working on before another win?',
       'Can you show me CITA results for the last three years, by category? The 2016 ledger is strong; nothing after it is public.',
       'Show me the black box and the scene shop. How often is the black box used, and who builds the sets — students or contractors?',
@@ -388,6 +393,7 @@ export const charlotteChristian: ArtsProgram = {
     ],
     sources: [
       { label: 'charlottechristian.com — Fine Arts', url: CC_ARTS },
+      { label: 'charlottechristian.com — Employee Directory (arts staff titles)', url: CC_DIRECTORY },
       { label: 'Upper School', url: CC_US },
       {
         label: 'Verdict synthesized by the researcher from the sources cited on cards 1a–1d',

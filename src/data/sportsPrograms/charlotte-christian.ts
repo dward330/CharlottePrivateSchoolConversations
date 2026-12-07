@@ -177,12 +177,18 @@ export const charlotteChristian: SportsProgram = {
     ],
     didNotWin:
       'In 2025–26: football, girls soccer, girls lacrosse and girls swimming (Providence Day) · boys basketball (Forsyth Country Day) · girls basketball (Cannon) · softball (Covenant Day) · wrestling and both golf titles (Charlotte Latin) · girls tennis and field hockey (Charlotte Country Day) · volleyball (North Raleigh Christian) · boys soccer and both boys distance titles (Christ School) · boys lacrosse, boys tennis and girls track (Durham Academy).',
+    // Last three complete seasons, 2023–24 to 2025–26, for every sport (user, 2026-12-06,
+    // plan consistency7); ties count half. The school's own published figure wins where
+    // it has one; otherwise MaxPreps. Sources per bar below; records in source-material.
     bars: [
-      { program: 'Baseball', record: '28–7', pct: 0.8, tag: "'25–26" },
-      { program: 'Football — Estep era', record: '138–42', pct: 0.767, tag: '2007–22' },
-      { program: 'Softball', record: '25–15', pct: 0.625, tag: '2 YRS' },
-      { program: 'Football — James era', record: '22–14', pct: 0.611, tag: '2023–25' },
-      { program: 'Boys Basketball', record: '24–34', pct: 0.414, tag: '2 YRS' },
+      // 22-8 + 26-6 + 28-7 (MaxPreps).
+      { program: 'Baseball', record: '76–21', pct: 0.784, period: { from: '2023–24', to: '2025–26' } },
+      // 8-4 + 7-4 + 7-6 (card cells).
+      { program: 'Football', record: '22–14', pct: 0.611, period: { from: '2023–24', to: '2025–26' } },
+      // 9-8 + 16-6 + 9-9 (MaxPreps = card cells).
+      { program: 'Softball', record: '34–23', pct: 0.596, period: { from: '2023–24', to: '2025–26' } },
+      // 5-23 + 7-20 + 17-14 (MaxPreps = card cells).
+      { program: 'Boys Basketball', record: '29–57', pct: 0.337, period: { from: '2023–24', to: '2025–26' } },
     ],
     seasonDetail: [
       {
@@ -212,6 +218,9 @@ export const charlotteChristian: SportsProgram = {
         label: '2025 softball championship',
         url: 'https://www.highschoolot.com/story/charlotte-christian-sweeps-charlotte-latin-in-ncisaa-d1-softball-championship-series/22010718/',
       },
+      { label: 'MaxPreps — Charlotte Christian baseball history', url: 'https://www.maxpreps.com/nc/charlotte/charlotte-christian-knights/baseball/history/' },
+      { label: 'MaxPreps — Charlotte Christian softball history', url: 'https://www.maxpreps.com/nc/charlotte/charlotte-christian-knights/softball/history/' },
+      { label: 'MaxPreps — Charlotte Christian boys basketball history', url: 'https://www.maxpreps.com/nc/charlotte/charlotte-christian-knights/basketball/history/' },
     ],
   },
 

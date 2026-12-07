@@ -1,5 +1,5 @@
 # Charlotte Christian School — Sports
-> Distilled from 20 source document(s) in `source-material/sports/charlotte-christian/`. Auto-extracted full text, lightly cleaned. Rebuilt 2026-11-23.
+> Distilled from 20 source document(s) in `source-material/sports/charlotte-christian/`. Auto-extracted full text, lightly cleaned. Rebuilt 2026-12-06.
 **Documents:** 247Sports Recruiting Rankings, Awards and Honors, Championships, Coaches, Pedigree and Continuity, College Commitments 2024-2026, College Commitments Class of 2027, D1 Matriculation, Facilities and Infrastructure, NIL Landscape, National Profile, Podcast Episode 33 Saleh Athletic Center, Power 4 Offers, Professional Athletes, Redesign Research 2026, Sports Medicine and Performance, Sports Offered, Top 100 Recruiting Rankings, Varsity Roster Cross-Reference 2026, Wells Fargo Cup Standings 2020-2026, Win-Loss Records
 
 
@@ -1431,6 +1431,32 @@ Re-opened before typing (X2).
  season in 2023, 2024 and 2025, and Cannon ended it in 2026. The card's two sentences now carry
  those years.
 
+### Re-verification 2026-12-06 (plan consistency7, win-% bar periods)
+
+Win-% bar periods (user request, 2026-12-06). MaxPreps
+https://www.maxpreps.com/nc/charlotte/charlotte-christian-knights/basketball/history/ (curl, HTTP
+200): 7-20 (2024-25), 17-14 (2025-26), so boys basketball 24–34 is those two seasons. Softball 25–15
+= 16–6 (2024–25) + 9–9 (2025–26). Football: Estep 138–42 over the 2007 to 2022 seasons (16), James
+22–14 over 2023 to 2025 (3). Baseball 28–7 is 2025–26.
+
+### Re-verification 2026-12-06 (plan consistency7, three-season win-% bars)
+
+The user asked (2026-12-06) that every win-% bar cover at least the last three complete seasons, 2023–24 to 2025–26, with ties counted half. The school's own published season record wins where it has one; the school's athletics pages checked publish only the current schedule (or refused scripted and Chrome access), so the rest are MaxPreps (history pages by curl, HTTP 200; per-season schedule pages read in Claude in Chrome where the history table shows 0-0). Every MaxPreps season that overlaps a figure on the card matches it, with two exceptions found on the roster: Providence Day's 2024–25 boys basketball (24–7 on the card, 27-5 on MaxPreps; the bar keeps the card's cells) and Covenant Day's 2025–26 baseball (the school's 12–14, 13-15 on MaxPreps; the school's figure is used).
+
+Sources: https://www.maxpreps.com/nc/charlotte/charlotte-christian-knights/{baseball,softball,basketball}/history/.
+
+- Baseball 22-8 · 26-6 · 28-7 = 76–21 (.784)
+- Softball 9-8 · 16-6 · 9-9 = 34–23 (.596)
+- Boys basketball 5-23 · 7-20 · 17-14 = 29–57 (.337)
+- Football (James era) = the card's 8–4 · 7–4 · 7–6 = 22–14 (.611); the Estep era stays as a highlight bar
+
+### Re-verification 2026-12-06 (plan consistency7, bars capped at three seasons)
+
+The user asked (2026-12-06) that every cumulative win-% bar be the last three complete seasons. The
+Estep-era bar (138–42, 2007–2022) cannot be, so it was removed from the chart; his 138–42 stays on
+the coaching card, where it describes his tenure. The football bar (22–14, 2023–24 to 2025–26) is
+now labelled plain "Football".
+
 
 ---
 
@@ -2058,7 +2084,9 @@ Compiled June 17, 2026. Sources cited inline and listed at end of each document.
 - https://www.maxpreps.com/nc/charlotte/charlotte-christian-knights/
 - https://www.maxpreps.com/nc/charlotte/charlotte-christian-knights/basketball/
 - https://www.maxpreps.com/nc/charlotte/charlotte-christian-knights/basketball/girls/
+- https://www.maxpreps.com/nc/charlotte/charlotte-christian-knights/basketball/history/
 - https://www.maxpreps.com/nc/charlotte/charlotte-christian-knights/football/
+- https://www.maxpreps.com/nc/charlotte/charlotte-christian-knights/{baseball,softball,basketball}/history/
 - https://www.maxpreps.com/news/Jm-4cT2SiE6sJqN-Lnk7Bw/stephen-curry-has-jersey-retired-at-charlotte-christian-high-school.htm
 - https://www.maxpreps.com/news/tgHbpWvfmE2DfgT_6iiGLQ/2025-north-carolina-preseason-maxpreps-top-25-high-school-football-rankings.htm
 - https://www.milb.com/player/dj-layton-816152

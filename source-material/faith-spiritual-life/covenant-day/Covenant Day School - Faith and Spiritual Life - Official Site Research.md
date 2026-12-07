@@ -474,3 +474,18 @@ A fresh download of every page and document the cards would quote, checked char-
 - **Staff:** all 13 titles and published emails in section 4, against a fresh directory list (element 34652, `FS.util.insertEmail` arguments reversed). All match.
 
 41 quoted strings plus 13 staff rows checked; nothing moved.
+
+### Re-verification 2026-12-06 (plan consistency7, self-scan)
+
+Who is interviewed, read in Chrome 2026-12-06 (scripted fetches return 403):
+
+- https://www.covenantday.org/admissions/faqs: the admission criteria list "The interview with
+  the parents and student (grades 6-11)".
+- https://www.covenantday.org/admissions/process: "The Admissions Office will provide a link to
+  schedule your parent interview with the Admissions Director. … parents will be asked to discuss
+  their Christian testimony during the interview. We also want to get to know your student!
+  Therefore, every applicant will schedule a time to join us on campus."
+
+The two pages agree: a parent interview at every grade, and a student interview in grades 6–11.
+The Admissions card already prints that split ("Student interview: No / No / Yes — the first
+band where the student is interviewed").

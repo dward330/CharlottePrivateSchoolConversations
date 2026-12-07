@@ -206,6 +206,9 @@ export const trinityEpiscopal: ClubsProgram = {
       'An Honor Council students elect each fall, an Honor Code students wrote, and Mock Trial and Speech & Debate taught as classes with their own coach.',
     subhead:
       'Trinity has no honor-society chapter. Its student leadership runs through an elected Honor Council, and its competitive programs, Mock Trial and Speech & Debate, are part of the Middle School schedule.',
+    // No honor-society chapter, so the table's first column reads "Program"
+    // (user-approved, plan consistency7, TRI-W2).
+    firstColumn: 'program',
     societies: [
       {
         name: 'Mock Trial',

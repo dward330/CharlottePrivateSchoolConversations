@@ -1,5 +1,5 @@
 # Cannon School — Sports
-> Distilled from 19 source document(s) in `source-material/sports/cannon/`. Auto-extracted full text, lightly cleaned. Rebuilt 2026-11-23.
+> Distilled from 19 source document(s) in `source-material/sports/cannon/`. Auto-extracted full text, lightly cleaned. Rebuilt 2026-12-06.
 **Documents:** 247Sports Recruiting Rankings, Awards and Honors, Championships, Coaches, Pedigree and Continuity, College Commitments 2024-2026, College Commitments Class of 2027, D1 Matriculation, Facilities and Infrastructure, NIL Landscape, National Basketball Profile, Power 4 Offers, Professional Athletes, Redesign Research 2026, Sports Medicine and Performance, Sports Offered, Top 100 Recruiting Rankings, Varsity Roster Cross-Reference 2026, Wells Fargo Cup Standings 2020-2026, Win-Loss Records
 
 
@@ -1265,6 +1265,33 @@ coverage. NCISAA filings are not public. This is a confirmed negative, not a res
 - The three CISAA Players of the Year preceding Austin Swartz are never named.
 - MaxPreps lists boys volleyball and girls wrestling; the school's own teams list does not.
 
+### Re-verification 2026-12-06 (plan consistency7, implement)
+
+Read in Claude in Chrome (scripted fetches to cannonschool.org return 403).
+
+- https://www.cannonschool.org/news-and-stories/in-the-news-details/~board/cannon-news-cougar-news-internal-sources/post/qa-with-coach-jim-baker-on-500-wins:
+ "In January 2026, Cannon’s 75–65 victory over Northwest Guilford High School marked Baker’s 500th
+ career win (344 at the collegiate level and 156 in high school)." and "In 1994, Baker became head
+ coach at Catawba, where he compiled a 344–236 record over 20 seasons." So 500+ is a career total
+ across college and high school, not a college-only figure (CAN-W4).
+- https://www.cannonschool.org/kelvin-drakeford: "Head Coach of varsity girls basketball … is
+ entering his eleventh season at Cannon and his sixth season as Director of the girls basketball
+ program. Previously, he spent five seasons with the Cannon boys basketball program". The page is
+ undated, so the card dates his start ("since 2015–16") rather than counting seasons (CAN-W3).
+
+## Method
+
+### Re-verification 2026-12-06 (plan consistency7, three-season win-% bars)
+
+The user asked (2026-12-06) that every win-% bar cover at least the last three complete seasons, 2023–24 to 2025–26, with ties counted half. The school's own published season record wins where it has one; the school's athletics pages checked publish only the current schedule (or refused scripted and Chrome access), so the rest are MaxPreps (history pages by curl, HTTP 200; per-season schedule pages read in Claude in Chrome where the history table shows 0-0). Every MaxPreps season that overlaps a Winning Record cell matches it.
+
+Sources: https://www.maxpreps.com/nc/concord/cannon-cougars/{volleyball,lacrosse,basketball,basketball/girls}/history/ (athletics.cannonschool.org answers 403 and is not on Chrome's allowed list).
+
+- Volleyball 23-2 · 15-8 · 7-14 = 45–24 (.652)
+- Boys lacrosse 19-3 · 7-12 · 4-16 = 30–31 (.492)
+- Girls basketball 23-7 · 26-7 · 25-6 = 74–20 (.787)
+- Boys basketball 25-10 · 15-12 · 16-13 = 56–35 (.615)
+
 
 ---
 
@@ -1691,6 +1718,15 @@ Sources:
 - 2021 Division II football, co-op and final score (Cannon Magazine, Winter/Spring 2022): https://issuu.com/cannonschool/docs/cannonmag_winterspring_2022issuurev/26
 - 2021 Division II football, 34–31 on 11/19/2021 (MaxPreps): https://www.maxpreps.com/nc/concord/cannon-cannon-concord-academy-cougars/football/schedule/all-time
 
+### Re-verification 2026-12-06 (plan consistency7, implement)
+
+- http://results.tfmeetpro.com/Mitchell_Timing/NCISAA_Division_1_Track_and_Field_Championships/
+ (curl, HTTP 200; "NCISAA Division 1 Track and Field Championships Lewisvile, NC 5/15/2026 -
+ 5/16/2026"), "Female Teams": "1 Durham Academy DAU 123", "2 Cannon CAN 112", "3 Charlotte Country
+ Day CCDS 104". Girls track is Cannon's runner-up finish of 2025–26; the Winning Record card gains a
+ Girls Track & Field row (user ruling, CAN-W6). The same page's "Male Teams" shows "2 Cary Academy
+ 87" and "2 Charlotte Christian 87", tied for second.
+
 ## Wells Fargo Cup results for Cannon
 
 All six seasons are NCISAA 4A. Copied from the official tables and identical to `CUP_RECORDS`.
@@ -1935,7 +1971,9 @@ Compiled June 17, 2026. Sources cited inline and listed at end of each document.
 - https://www.cannonschool.org/athletics/team-pages/team-details/~athletics-team-id/153
 - https://www.cannonschool.org/cannon-school-news
 - https://www.cannonschool.org/kelvin-drakeford
+- https://www.cannonschool.org/kelvin-drakeford:
 - https://www.cannonschool.org/news-and-stories/in-the-news-details/~board/cannon-news-cougar-news-internal-sources/post/qa-with-coach-jim-baker-on-500-wins
+- https://www.cannonschool.org/news-and-stories/in-the-news-details/~board/cannon-news-cougar-news-internal-sources/post/qa-with-coach-jim-baker-on-500-wins:
 - https://www.cannonschool.org/support-cannon/a-flourishing-future
 - https://www.cannonschool.org/support-cannon/capital-giving
 - https://www.elonphoenix.com/sports/womens-basketball/roster
@@ -1969,6 +2007,7 @@ Compiled June 17, 2026. Sources cited inline and listed at end of each document.
 - https://www.maxpreps.com/nc/concord/cannon-cougars/<sport>/<yy-yy>/roster/`
 - https://www.maxpreps.com/nc/concord/cannon-cougars/basketball/
 - https://www.maxpreps.com/nc/concord/cannon-cougars/basketball/girls/
+- https://www.maxpreps.com/nc/concord/cannon-cougars/{volleyball,lacrosse,basketball,basketball/girls}/history/
 - https://www.nba.com/draft/2026/prospects/jaden-bradley
 - https://www.ncisaa.org/
 - https://www.ncisaa.org/recognition/wells-fargo-cup/current-champions/

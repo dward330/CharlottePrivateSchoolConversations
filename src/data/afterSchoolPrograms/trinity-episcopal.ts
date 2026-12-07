@@ -174,7 +174,7 @@ export const trinityEpiscopal: AfterSchoolProgram = {
         desc: 'Named by the school as an example of a seasonal TED enrichment; day, grade band and fee are not published.',
         day: '—',
         grades: [],
-        gradeLabel: 'K–8',
+        gradeLabel: '—',
         fee: '—',
       },
       {
@@ -184,7 +184,7 @@ export const trinityEpiscopal: AfterSchoolProgram = {
         desc: 'Named by the school as an example of a seasonal TED enrichment; day, grade band and fee are not published. Separately, the 2026-27 School Profile lists Girls on the Run & Let Me Run as Lower School clubs.',
         day: '—',
         grades: [],
-        gradeLabel: 'K–8',
+        gradeLabel: '—',
         fee: '—',
       },
       {
@@ -192,7 +192,7 @@ export const trinityEpiscopal: AfterSchoolProgram = {
         desc: 'Named by the school as an example of a seasonal TED enrichment; day, grade band and fee are not published.',
         day: '—',
         grades: [],
-        gradeLabel: 'K–8',
+        gradeLabel: '—',
         fee: '—',
       },
     ],

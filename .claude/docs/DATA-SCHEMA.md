@@ -374,7 +374,7 @@ file with the name withheld, and is neither listed nor counted (Carmel Christian
 
 `TitleRow` — `program`, `cells`, `note?`
 
-`WinBar` — `program`, `record`, `pct`, `tag?`
+`WinBar` — `program`, `record`, `pct`, `period`, `tag?`
 
 `WinningRecord` — `headline`, `subhead?`, `seasonLabels`, `matrixTitle?`, `rows`, `didNotWin?`, `bars`, `seasonDetail?`, `sources`
 
@@ -531,7 +531,7 @@ this area yet". `check:metrics` cannot catch this: every subtopic DID match a ru
 
 `Society` — `name`, `division`, `recognizes`, `feedsFrom`
 
-`Honors` — `headline`, `subhead?`, `societies`, `adjacentTitle?`, `adjacent?`, `flags`, `sources`
+`Honors` — `headline`, `subhead?`, `firstColumn?`, `societies`, `adjacentTitle?`, `adjacent?`, `flags`, `sources`
 
 `ClubsProgram` — `affinity?`, `service?`, `honors?`
 

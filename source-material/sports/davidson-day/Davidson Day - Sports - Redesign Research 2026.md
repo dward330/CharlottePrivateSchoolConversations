@@ -276,3 +276,42 @@ NCISAA 2026-27 brackets, fetched with curl. Each championship round was read by 
   cell is "#7 Davidson Day School (9-6)". The 3A champion's cell is "#2 John Paul II Catholic High
   School (22-1-1)".
 - Cross country (sport=2) and girls golf (sport=20) post no 2026-27 results there yet.
+
+### Re-verification 2026-12-06 (plan consistency7, win-% bar periods)
+
+Win-% bar periods (user request, 2026-12-06). MaxPreps history, curl, HTTP 200:
+https://www.maxpreps.com/nc/davidson/davidson-day-patriots/volleyball/history/ and
+https://www.maxpreps.com/nc/davidson/davidson-day-patriots/soccer/history/.
+
+- Volleyball 111–33–2 = 20-5 (2021-22) + 25-9 (2022-23) + 24-4-2 (2023-24) + 24-4 (2024-25) + 18–11
+  (2025–26). MaxPreps lists 0-0 for 2025-26, so the last season is the card's 18–11, which is the
+  bracket's 18-10 plus the lost final (a computed figure; the matrix cell dropped it in this plan's
+  review). No school page publishes the 2025 record. Period: 2021–22 to 2025–26.
+- Boys soccer 63–15–1 = 15-4 (2021-22) + 14-4-1 (2022-23) + 17-3 (2023-24) + 17-4 (2024-25).
+  Period: 2021–22 to 2024–25.
+- Boys basketball 69–31 = the card's 24–7, 22–13, 23–11 (2023–24 to 2025–26); 30–1 is 2019–20.
+
+### Re-verification 2026-12-06 (plan consistency7, bars through 2025–26)
+
+The user asked (2026-12-06) that every multi-season bar run through the last full season, 2025–26.
+Davidson Day's own team pages show only the current 2026 schedule, with no past results. MaxPreps'
+per-season schedule pages, read in Claude in Chrome (curl returns them without the record), print
+the full 2025–26 seasons that its history table lists as 0-0:
+
+- https://www.maxpreps.com/nc/davidson/davidson-day-patriots/soccer/25-26/schedule/ — "Overall 8-13",
+  last game Oct 18 at Trinity Academy, "L 3-2 (OT)" (the NCISAA bracket's quarterfinal: #8 Davidson
+  Day entered at 6-12, won twice, then lost to #1 Trinity Academy). Boys soccer bar: 15-4 + 14-4-1 +
+  17-3 + 17-4 + 8-13 = **71–28–1**, 2021–22 to 2025–26, ties counted half: (71 + 0.5) ÷ 100 = .715.
+- https://www.maxpreps.com/nc/davidson/davidson-day-patriots/volleyball/25-26/schedule/ — "Overall
+  18-11", last game Oct 25 vs Wake Christian Academy, "L 3-1" (the state final). So the 2025–26 18–11
+  is a published figure, not only the bracket's 18-10 plus the loss: the matrix cell carries it
+  again, cited, and the five-season bar 111–33–2 (2021–22 to 2025–26) stands. This supersedes the
+  "computed" notes above.
+- The coaching card's 63–15–1 stays: it is Brad Laatsch's four seasons, 2021–22 to 2024–25.
+
+### Re-verification 2026-12-06 (plan consistency7, bars capped at three seasons)
+
+The user asked (2026-12-06) that every cumulative win-% bar be the last three complete seasons and
+no more. From the MaxPreps seasons recorded above: volleyball 24-4-2 + 24-4 + 18-11 = **66–19–2**,
+(66 + 1) ÷ 87 = .770; boys soccer 17-3 + 17-4 + 8-13 = **42–20**, .677; boys basketball 69–31 was
+already 2023–24 to 2025–26. The five-season figures (111–33–2, 71–28–1) are retired from the card.

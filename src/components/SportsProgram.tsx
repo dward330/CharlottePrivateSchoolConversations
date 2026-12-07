@@ -17,6 +17,7 @@ import { SHOW_TO_VERIFY } from '../lib/toVerify.ts'
 import type { PipelineCounts } from '../lib/pipeline.ts'
 import { assetUrl } from '../lib/asset.ts'
 import { useTranslation } from 'react-i18next'
+import i18n from '../lib/i18n.ts'
 import { SourceRow } from './SourceRow.tsx'
 import { DepthChip, DepthLegend } from './DepthChip.tsx'
 import { PhotoViewer, PhotoZoomButton, type ViewerPhoto } from './PhotoViewer.tsx'
@@ -53,6 +54,7 @@ import type {
   StatTile,
   TitleCell,
   TitleRow,
+  WinBar,
   WinningRecord,
 } from '../data/sportsProgram.ts'
 
@@ -145,9 +147,31 @@ function CupSigned({ value }: { value: number }) {
   return <bdi dir="ltr">{`${value >= 0 ? '+' : '−'}${number(Math.abs(value))}`}</bdi>
 }
 
+/**
+ * "2025–26 season", "2023–24 to 2025–26 · 3 seasons", or, when a season inside
+ * the run is left out, the seasons themselves: "2023–24 and 2025–26 · 2 seasons".
+ * Season labels are school years ("2023–24"); the count is derived, never typed.
+ */
+function barPeriodText(period: WinBar['period'], t: ReturnType<typeof useTranslation>['t']) {
+  const start = (label: string) => Number(label.slice(0, 4))
+  const label = (y: number) => `${y}–${String(y + 1).slice(2)}`
+  const to = period.to ?? period.from
+  const all: string[] = []
+  for (let y = start(period.from); y <= start(to); y++) all.push(label(y))
+  const skip = new Set(period.skip ?? [])
+  const seasons = all.filter((s) => !skip.has(s)).map(keepSeasonsWhole)
+  if (seasons.length === 1) return t('sports.barPeriodOne', { season: seasons[0] })
+  if (!skip.size) return t('sports.barPeriodSpan', { from: seasons[0], to: seasons.at(-1), count: seasons.length })
+  const lang = i18n.resolvedLanguage ?? i18n.language ?? 'en'
+  return t('sports.barPeriodList', {
+    seasons: new Intl.ListFormat(lang, { type: 'conjunction' }).format(seasons),
+    count: seasons.length,
+  })
+}
+
 /** The headline sentence for whichever state the school is in. */
 function cupHeadlineText(stats: CupHeadline, t: ReturnType<typeof useTranslation>['t']) {
-  const { latest, lastWin, bestFinish, cupsWon, seasonsTotal, currentStreak } = stats
+  const { latest, lastWin, bestFinish, bestFinishSeasons, cupsWon, seasonsTotal, currentStreak } = stats
   if (currentStreak >= 2) {
     return t('sports.cup.headlineStreak', {
       count: currentStreak,
@@ -172,8 +196,20 @@ function cupHeadlineText(stats: CupHeadline, t: ReturnType<typeof useTranslation
     })
   }
   const ordinal = t('sports.cup.place', { count: bestFinish.place, ordinal: true })
+  const place = bestFinish.tied ? t('sports.cup.tied', { place: ordinal }) : ordinal
+  // The same best place in more than one season names every one of them, joined
+  // in the reader's language (a separate key, so each locale phrases a list).
+  if (bestFinishSeasons.length > 1) {
+    const lang = i18n.resolvedLanguage ?? i18n.language ?? 'en'
+    return t('sports.cup.headlineNeverTied', {
+      place,
+      association: bestFinish.association,
+      classification: bestFinish.classification,
+      seasons: new Intl.ListFormat(lang, { type: 'conjunction' }).format(bestFinishSeasons),
+    })
+  }
   return t('sports.cup.headlineNever', {
-    place: bestFinish.tied ? t('sports.cup.tied', { place: ordinal }) : ordinal,
+    place,
     association: bestFinish.association,
     classification: bestFinish.classification,
     season: bestFinish.season,
@@ -677,10 +713,11 @@ export function WinningRecordBody({ data }: { data: WinningRecord }) {
                 basketball at both its '19–20 peak and its 3-year span — and the
                 tag is what tells those rows apart. */}
             {data.bars.map((bar) => (
-              <div key={`${bar.program}-${bar.tag ?? ''}`} className="sports-bar-row">
+              <div key={`${bar.program}-${bar.period.from}-${bar.tag ?? ''}`} className="sports-bar-row">
                 <span className="sports-bar-name">
                   {bar.program}
                   {bar.tag && <span className="tag-neutral sports-verify">{bar.tag}</span>}
+                  <span className="sports-bar-period text-muted">{barPeriodText(bar.period, t)}</span>
                 </span>
                 <span className="sports-bar-track">
                   <span

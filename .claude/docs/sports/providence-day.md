@@ -1,5 +1,5 @@
 # Providence Day School — Sports
-> Distilled from 22 source document(s) in `source-material/sports/providence-day/`. Auto-extracted full text, lightly cleaned. Rebuilt 2026-11-22.
+> Distilled from 22 source document(s) in `source-material/sports/providence-day/`. Auto-extracted full text, lightly cleaned. Rebuilt 2026-12-06.
 **Documents:** Awards and Honors, Championships, Coaches, Pedigree and Continuity, D1 Matriculation, Facilities and Infrastructure, NIL Landscape, National Football Profile, Power 4 Offers, Professional Athletes, Sports Medicine and Performance, Sports Offered, Top 100 Recruiting Rankings, Win-Loss Records, 247Sports Recruiting Rankings, College Commitments 2024-2026, College Commitments Class of 2027, Redesign Research 2026, Varsity Roster Cross-Reference 2026, Wells Fargo Cup Division Sizes 2025-26, Wells Fargo Cup History and Scoring, Wells Fargo Cup Points 2026-27 Season, Wells Fargo Cup Standings 2020-2026
 
 
@@ -2246,6 +2246,38 @@ The result of the Division 1 final of Friday, November 20, 2026, checked at the 
 - The 2023-24 girls basketball cell is now RUNNER-UP with no record: the bracket's 21-9 is Providence Day's record
  going into the final it lost, and it prints no season-ending record for the runner-up.
 
+### Re-verification 2026-12-06 (plan consistency7, win-% bar periods)
+
+The user asked (2026-12-06) that every win-% bar say what period it covers. Each bar's seasons,
+from the card's own Winning Record cells and MaxPreps history (curl, HTTP 200):
+
+- Football 34–4 = 12–1 (2023–24) + 9–3 (2024–25) + 13–0 (2025–26). MaxPreps
+ https://www.maxpreps.com/nc/charlotte/providence-day-chargers/football/history/ lists the same
+ three, plus 12-1 for 2026-27 (fall 2026), which the bar does not include.
+- Boys basketball 72–23 = 25–9 + 24–7 + 23–7, the card's 2023–24 to 2025–26 cells. MaxPreps
+ (…/basketball/history/) lists 25-9, 27-5 and 23-7 for those seasons, so its 2024–25 differs from
+ the card's 24–7. Not resolved here; the bar keeps the card's own cells.
+- Girls lacrosse 33–9 = 20–1 (2024–25) + 13–8 (2025–26); MaxPreps (…/lacrosse/girls/history/) agrees.
+- Girls soccer 42–5–2 = 24–1–1 (2023–24) + 18–4–1 (2025–26). The 2024–25 title season's W–L is not
+ published (see above), so the bar names the two seasons it sums.
+
+### Re-verification 2026-12-06 (plan consistency7, bars through 2025–26)
+
+Girls soccer 2024–25, listed above as unpublished: MaxPreps
+https://www.maxpreps.com/nc/charlotte/providence-day-chargers/soccer/girls/spring/24-25/schedule/
+(read in Claude in Chrome 2026-12-06; the /soccer/girls/ history URL returns 404 to curl) prints
+"Overall 22-2-1" (Conference 8-2), last game May 17 at Charlotte Latin, "W 1-0 (OT)", the title
+game. The matrix's 2024–25 cell now carries 22–2–1, and the girls soccer bar covers all three
+seasons: 24–1–1 + 22–2–1 + 18–4–1 = **64–7–3**, ties counted half as before: (64 + 1.5) ÷ 74 = .885.
+
+### Re-verification 2026-12-06 (plan consistency7, three-season win-% bars)
+
+The user asked (2026-12-06) that every win-% bar cover at least the last three complete seasons, 2023–24 to 2025–26, with ties counted half. The school's own published season record wins where it has one; the school's athletics pages checked publish only the current schedule (or refused scripted and Chrome access), so the rest are MaxPreps (history pages by curl, HTTP 200; per-season schedule pages read in Claude in Chrome where the history table shows 0-0). Every MaxPreps season that overlaps a Winning Record cell matches it.
+
+Sources: https://www.maxpreps.com/nc/charlotte/providence-day-chargers/lacrosse/girls/history/ (pdschargers.com embeds only the current schedule).
+
+- Girls lacrosse 14-6 · 20-1 · 13-8 = 47–15 (.758)
+
 
 ---
 
@@ -2913,8 +2945,11 @@ Track and cross country are not listed: the design calls them recurring point so
 - https://www.highschoolot.com/story/the-2025-26-ncisaa-team-state-champions-in-every-sport/22322092/
 - https://www.maxpreps.com/nc/charlotte/providence-day-chargers/
 - https://www.maxpreps.com/nc/charlotte/providence-day-chargers/football/
+- https://www.maxpreps.com/nc/charlotte/providence-day-chargers/football/history/
 - https://www.maxpreps.com/nc/charlotte/providence-day-chargers/football/rankings/
 - https://www.maxpreps.com/nc/charlotte/providence-day-chargers/football/schedule/
+- https://www.maxpreps.com/nc/charlotte/providence-day-chargers/lacrosse/girls/history/
+- https://www.maxpreps.com/nc/charlotte/providence-day-chargers/soccer/girls/spring/24-25/schedule/
 - https://www.maxpreps.com/news/zV4CX-6SUUy9GSmSTHOLEw/north-car
 - https://www.maxpreps.com/news/zV4CX-6SUUy9GSmSTHOLEw/north-carolina-high-school-football-rankings-providence-day-no-1-in-2024-preseason-maxpreps-top-25.htm
 - https://www.nchsaa.org/2025-2026-wells-fargo-cup-champions/

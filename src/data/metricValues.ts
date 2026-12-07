@@ -1802,7 +1802,7 @@ export const VALUE_METRICS: ValueMetric[] = [
     values: {
       cannon: '≥21', // 9 named US orgs (Honor Council added 2026-11-22, plan consistency5) + 12 US honor societies (NHS chapter 2025); no chartered directory published
       'charlotte-christian': '23', // 23 named US orgs (part of 38 across JK–12)
-      'charlotte-catholic': '76', // counted from the clubs directory's raw HTML — 6 categories: Education 16, Service 23, Community 9, Culture 4, Sports 15, General Interest 9. The school profile's 'over 50' is a round prose figure
+      'charlotte-catholic': '61', // the 2026–27 clubs directory, read in Chrome 2026-12-06 (plan consistency7, CCHS-W1) — 6 categories: Education 16, Service 12, Community 7, Culture 5, Sports 13, General Interest 8. It was 76 in the 2025–26 directory. The school profile's 'over 50' is a round prose figure
       'charlotte-country-day': '~45–50', // school publishes a range; only 11 confirmed by name
       'charlotte-latin': '25', // 22 of the 27 listed US clubs (5 arts/writing clubs excluded, as at PD) + 3 groups listed separately
       'covenant-day': '≥10', // school-named Upper School groups only (user, 2026-11-10, plan plainclubs): 5 clubs/teams + 5 honor societies; the third-party roster was removed
@@ -1816,7 +1816,7 @@ export const VALUE_METRICS: ValueMetric[] = [
       'charlotte-catholic': {
         kind: 'official',
         text:
-          'Counted from the clubs directory\'s raw HTML across its six categories — Education 16, Service 23, Community 9, Culture 4, Sports 15, General Interest 9. The school profile separately says \'over 50 club opportunities\', a round prose figure rather than a count.',
+          'Counted from the 2026–27 clubs directory across its six categories: Education 16, Service 12, Community 7, Culture 5, Sports 13 and General Interest 8. The school profile separately says \'over 50 club opportunities\', a round prose figure rather than a count.',
       },
       cannon: {
         kind: 'minimum',
@@ -2799,7 +2799,7 @@ export const VALUE_METRICS: ValueMetric[] = [
       'providence-day': {
         kind: 'scope',
         // "travel or hosting" and "about 20" are from the GSD Google site, still live 2026-12-03.
-        text: 'An optional second diploma, grades 9–12: global coursework, four years of one language, travel or hosting, and the Advanced Global Leadership Capstone. About 20 students earn it in a typical class.',
+        text: 'An optional second diploma, grades 9–12: global coursework, four years of one language, travel or hosting, and the Advanced Global Leadership Capstone. The course catalog lists the capstone as Global Leadership (Advanced). About 20 students earn it in a typical class.',
       },
     },
   },

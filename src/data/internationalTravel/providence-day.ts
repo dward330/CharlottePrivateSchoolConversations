@@ -456,7 +456,7 @@ export const providenceDay: InternationalTravelProgram = {
       // "Travel or hosting" (and the "Traveling abroad and/or hosting" item below)
       // come from the GSD Google site, still live 2026-12-03; providenceday.org's
       // rebuilt GSD page lists co-curricular events instead.
-      'An optional second diploma for grades 9–12 — global coursework, four years of one language, travel or hosting, and the Advanced Global Leadership Capstone.',
+      'An optional second diploma for grades 9–12: global coursework, four years of one language, travel or hosting, and the Advanced Global Leadership Capstone. The course catalog lists the capstone as Global Leadership (Advanced).',
     intro: {
       strong:
         'At PD, the Global Studies Diploma is an optional second diploma that recognizes students who pursue advanced global learning throughout their Upper School experience.',
@@ -812,7 +812,7 @@ export const providenceDay: InternationalTravelProgram = {
       {
         topic: 'Aid.',
         question:
-          'Trip aid is limited and covers one global trip per student. How much does a typical award cover, and do the endowed funds listed under "Financial Assistance Beyond Tuition" (Murdock, Latchwood, Bhandari Mehta) contribute?',
+          'Trip aid is limited and covers one global trip per student. How much does a typical award cover, and do the two endowed funds listed under "Financial Assistance Beyond Tuition" (Murdock, Latchwood), or the Bhandari Mehta Endowment listed under "Diversity Funds", contribute?',
       },
       {
         topic: 'Jordan.',

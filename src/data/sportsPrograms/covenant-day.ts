@@ -152,9 +152,14 @@ export const covenantDay: SportsProgram = {
     ],
     didNotWin:
       'boys soccer (Christ School won the 2025–26 final 2–1 at Covenant Day) · field hockey (eliminated in overtime by Providence Day in 2025–26) · volleyball, whose three consecutive state runner-up finishes are the program’s standing high-water mark.',
+    // Last three complete seasons, 2023–24 to 2025–26, for every sport (user, 2026-12-06,
+    // plan consistency7); ties count half. The school's own published figure wins where
+    // it has one; otherwise MaxPreps. Sources per bar below; records in source-material.
     bars: [
-      { program: 'Softball', record: '10–1', pct: 0.909, tag: "'25–26 CONF" },
-      { program: 'Baseball', record: '12–14', pct: 0.462, tag: "'25–26" },
+      // 12-12 + 18-7-1 + 23-6 (MaxPreps; 2025–26 = the school’s 2026 Spring Sports Highlights "23-6").
+      { program: 'Softball', record: '53–25–1', pct: 0.677, period: { from: '2023–24', to: '2025–26' } },
+      // 14-13 + 18-7 + 12-14 (MaxPreps; 2025–26 = the school’s highlights "12-14" (MaxPreps 13-15)).
+      { program: 'Baseball', record: '44–34', pct: 0.564, period: { from: '2023–24', to: '2025–26' } },
     ],
     seasonDetail: [
       {
@@ -183,6 +188,9 @@ export const covenantDay: SportsProgram = {
       { label: 'HighSchoolOT — 2025–26 NCISAA champions', url: CHAMPS_26 },
       { label: 'NCISAA field hockey bracket, 2025–26', url: `${ARCHIVE}9&years=2025-2026` },
       { label: 'covenantday.org — Athletics (26 championship appearances)', url: ATHLETICS },
+      { label: 'covenantday.org — 2026 Spring Sports Highlights', url: 'https://www.covenantday.org/athletics/lionsnews/lions-news-details/~board/lions-news/post/2026-spring-sports-highlights-1781042195259' },
+      { label: 'MaxPreps — Covenant Day softball history', url: 'https://www.maxpreps.com/nc/matthews/covenant-day-lions/softball/history/' },
+      { label: 'MaxPreps — Covenant Day baseball history', url: 'https://www.maxpreps.com/nc/matthews/covenant-day-lions/baseball/history/' },
     ],
   },
 

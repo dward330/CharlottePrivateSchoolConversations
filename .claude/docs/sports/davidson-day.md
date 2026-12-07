@@ -1,5 +1,5 @@
 # Davidson Day School — Sports
-> Distilled from 21 source document(s) in `source-material/sports/davidson-day/`. Auto-extracted full text, lightly cleaned. Rebuilt 2026-11-22.
+> Distilled from 21 source document(s) in `source-material/sports/davidson-day/`. Auto-extracted full text, lightly cleaned. Rebuilt 2026-12-06.
 **Documents:** 247Sports Recruiting Rankings, Athletics Recap 2025-2026, College Commitments 2024-2026, College Commitments Class of 2027, Redesign Research 2026, School Profile 2026-2027, Varsity Roster Cross-Reference 2026, Wells Fargo Cup Standings 2020-2026, Awards and Honors, Championships, Coaches Pedigree and Continuity, D1 and Top-50 Academic Matriculation, Facilities and Infrastructure, NIL Landscape, National Basketball Profile, Power 4 Offers, Professional Athletes, Sports Medicine and Performance, Sports Offered, Top 100 Recruiting Rankings, WinLoss Records
 
 
@@ -757,6 +757,45 @@ NCISAA 2026-27 brackets, fetched with curl. Each championship round was read by 
  School (22-1-1)".
 - Cross country (sport=2) and girls golf (sport=20) post no 2026-27 results there yet.
 
+### Re-verification 2026-12-06 (plan consistency7, win-% bar periods)
+
+Win-% bar periods (user request, 2026-12-06). MaxPreps history, curl, HTTP 200:
+https://www.maxpreps.com/nc/davidson/davidson-day-patriots/volleyball/history/ and
+https://www.maxpreps.com/nc/davidson/davidson-day-patriots/soccer/history/.
+
+- Volleyball 111–33–2 = 20-5 (2021-22) + 25-9 (2022-23) + 24-4-2 (2023-24) + 24-4 (2024-25) + 18–11
+ (2025–26). MaxPreps lists 0-0 for 2025-26, so the last season is the card's 18–11, which is the
+ bracket's 18-10 plus the lost final (a computed figure; the matrix cell dropped it in this plan's
+ review). No school page publishes the 2025 record. Period: 2021–22 to 2025–26.
+- Boys soccer 63–15–1 = 15-4 (2021-22) + 14-4-1 (2022-23) + 17-3 (2023-24) + 17-4 (2024-25).
+ Period: 2021–22 to 2024–25.
+- Boys basketball 69–31 = the card's 24–7, 22–13, 23–11 (2023–24 to 2025–26); 30–1 is 2019–20.
+
+### Re-verification 2026-12-06 (plan consistency7, bars through 2025–26)
+
+The user asked (2026-12-06) that every multi-season bar run through the last full season, 2025–26.
+Davidson Day's own team pages show only the current 2026 schedule, with no past results. MaxPreps'
+per-season schedule pages, read in Claude in Chrome (curl returns them without the record), print
+the full 2025–26 seasons that its history table lists as 0-0:
+
+- https://www.maxpreps.com/nc/davidson/davidson-day-patriots/soccer/25-26/schedule/ — "Overall 8-13",
+ last game Oct 18 at Trinity Academy, "L 3-2 (OT)" (the NCISAA bracket's quarterfinal: #8 Davidson
+ Day entered at 6-12, won twice, then lost to #1 Trinity Academy). Boys soccer bar: 15-4 + 14-4-1 +
+ 17-3 + 17-4 + 8-13 = **71–28–1**, 2021–22 to 2025–26, ties counted half: (71 + 0.5) ÷ 100 = .715.
+- https://www.maxpreps.com/nc/davidson/davidson-day-patriots/volleyball/25-26/schedule/ — "Overall
+ 18-11", last game Oct 25 vs Wake Christian Academy, "L 3-1" (the state final). So the 2025–26 18–11
+ is a published figure, not only the bracket's 18-10 plus the loss: the matrix cell carries it
+ again, cited, and the five-season bar 111–33–2 (2021–22 to 2025–26) stands. This supersedes the
+ "computed" notes above.
+- The coaching card's 63–15–1 stays: it is Brad Laatsch's four seasons, 2021–22 to 2024–25.
+
+### Re-verification 2026-12-06 (plan consistency7, bars capped at three seasons)
+
+The user asked (2026-12-06) that every cumulative win-% bar be the last three complete seasons and
+no more. From the MaxPreps seasons recorded above: volleyball 24-4-2 + 24-4 + 18-11 = **66–19–2**,
+(66 + 1) ÷ 87 = .770; boys soccer 17-3 + 17-4 + 8-13 = **42–20**, .677; boys basketball 69–31 was
+already 2023–24 to 2025–26. The five-season figures (111–33–2, 71–28–1) are retired from the card.
+
 
 ---
 
@@ -1451,6 +1490,42 @@ Listed on the published tables with a blank place and 0 points. These stay out o
 ### Re-verification 2026-11-20 (plan `consistency`)
 
 Fetched https://www.davidsonday.org/athletics/history-and-achievements (live). The school's list today, verbatim by sport: Boys Soccer "2022, 2023, 2024" · Girls Soccer "2011, 2012, 2013, 2023, 2024, 2025" · Boys Tennis "2023, 2024, 2025" · Volleyball "2016, 2019, 2023, 2024" · Boys Cross Country "2020, 2021, 2022, 2023". The page states "37 team state championships". So the disagreements recorded above (boys soccer 2022, boys cross country 2022, boys tennis 2026 missing) still stand on the live page.
+
+### Re-verification 2026-12-06 (plan consistency7, self-scan)
+
+Read to check the Winning Record matrix ("State-title matrix, last 3 seasons") against the two
+in-window finals on the point-source table above (girls lacrosse runner-up 2026, boys swimming
+runner-up 2024). All fetched by GET on 2026-12-06, HTTP 200, no redirect.
+
+- https://archives.ncisaa.org/index.php?sport=19&years=2025-2026 ("Division 2 Girls Lacrosse"):
+ "#1 Davidson Day School (12-3)" won 21-5 over "#8 Arendell Parrott Academy (6-6)";
+ "#1 Davidson Day School (13-3)" won 18-8 over "#5 Forsyth Country Day School (9-8)";
+ "#1 Davidson Day School (14-3)" met "#2 Asheville School (12-1)" in the final, "10-9", with
+ "#2 Asheville School (13-1)" in the champion cell ("Championship: Saturday, May 16 @ Higher
+ Seed"). The 14-3 is the pre-final bracket record.
+- https://archives.ncisaa.org/index.php?sport=19&years=2023-2024 and
+ https://archives.ncisaa.org/index.php?sport=19&years=2024-2025: Davidson Day appears as
+ "Davidson Day School (8-7)" (2023-24, once) and as "(5-9)" then "(6-9)" (2024-25). It reached
+ neither final. The round of each loss was not worked out here.
+- https://admin.ncisaa.org/uploads/SWIMMING/2024/2024%20NCISAA%20D3%20results.pdf ("2024 NCISAA
+ Division III State Champs - 2/12/2024"), "Men - Team Rankings - Through Event 22":
+ "1. Trinity School of Durham and C 341.5", "2. Davidson Day School 212".
+- https://archives.ncisaa.org/index.php?sport=12&years=2025-2026 (volleyball, for the matrix's
+ '25-26 cell): "#4 Davidson Day School (16-10)", "(17-10)", then "(18-10)" in the final, lost "3-1"
+ to "#2 Wake Christian Academy" (champion cell "(26-7)"). The card's 18–11 is the 18-10 bracket
+ record plus the final loss, so it holds.
+
+Result: the point-source table agrees with the brackets. The Winning Record matrix and its
+"What they didn't win: In 2025–26" list have no girls lacrosse or boys swimming row. No value
+was changed.
+
+### Re-verification 2026-12-06 (plan consistency7, implement)
+
+- The Winning Record's volleyball '25–26 runner-up cell no longer carries "18–11" (developer's pick
+ at the plan's adversarial review). The bracket prints only the record going into the final
+ ("(18-10)"), so 18–11 was a computed figure, the same kind as Latin's old field hockey 17–5. The
+ self-scan line above ("The card's 18–11 … so it holds") describes the old cell. The five-year
+ volleyball bar (111–33–2) was not re-derived here: no record lists the seasons it sums.
 
 
 ---
@@ -2268,6 +2343,8 @@ Davidson Day School — Athletics Research Series · compiled from public source
 - https://archives.ncisaa.org/index.php?sport=12&currentyear=1
 - https://archives.ncisaa.org/index.php?sport=12&years=2025-2026
 - https://archives.ncisaa.org/index.php?sport=16&years=2025-2026
+- https://archives.ncisaa.org/index.php?sport=19&years=2023-2024
+- https://archives.ncisaa.org/index.php?sport=19&years=2024-2025:
 - https://archives.ncisaa.org/index.php?sport=19&years=2025-2026
 - https://archives.ncisaa.org/index.php?sport=22&years=2025-2026
 - https://archives.ncisaa.org/index.php?sport=8&currentyear=1
@@ -2359,7 +2436,11 @@ Davidson Day School — Athletics Research Series · compiled from public source
 - https://www.maxpreps.com/nc/davidson/davidson-day-patriots/basketball/history/
 - https://www.maxpreps.com/nc/davidson/davidson-day-patriots/soccer/23-24/roster/
 - https://www.maxpreps.com/nc/davidson/davidson-day-patriots/soccer/24-25/roster/
+- https://www.maxpreps.com/nc/davidson/davidson-day-patriots/soccer/25-26/schedule/
 - https://www.maxpreps.com/nc/davidson/davidson-day-patriots/soccer/girls/spring/roster/
+- https://www.maxpreps.com/nc/davidson/davidson-day-patriots/soccer/history/
+- https://www.maxpreps.com/nc/davidson/davidson-day-patriots/volleyball/25-26/schedule/
+- https://www.maxpreps.com/nc/davidson/davidson-day-patriots/volleyball/history/
 - https://www.maxpreps.com/news/DENPuVfqpEmRw2iffpG6ew/basketball-recap-oak-hill-academys-undefeated-season-over-after-six-games.htm
 - https://www.ncisaa.org/recognition/wells-fargo-cup/current-champions/
 - https://www.ncisaa.org/recognition/wells-fargo-cup/history/

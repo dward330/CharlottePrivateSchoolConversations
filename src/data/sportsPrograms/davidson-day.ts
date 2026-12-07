@@ -180,6 +180,8 @@ export const davidsonDay: SportsProgram = {
         cells: [
           { result: 'STATE', record: '24–4–2' },
           { result: 'STATE', record: '24–4' },
+          // MaxPreps prints the final season record, 18-11, final included (2025-26
+          // schedule, read in Chrome 2026-12-06); the school publishes none.
           { result: 'RUNNER-UP', record: '18–11' },
         ],
         note: 'Lost the 2025 final 1–3 to Wake Christian; won again in fall 2026',
@@ -229,14 +231,35 @@ export const davidsonDay: SportsProgram = {
         ],
         note: 'Seven different head coaches in eight documented seasons',
       },
+      // Appended 2026-12-06 (plan consistency7, X1 · DD-W1) from the Cup point sources'
+      // own evidence: the NCISAA archive (sport=19, 2025-2026, Division 2 girls
+      // lacrosse; Davidson Day reached neither earlier final) and the 2024 NCISAA
+      // Division III swimming results PDF. No record is typed for a runner-up cell.
+      {
+        program: 'Girls Lacrosse',
+        cells: [{ result: 'NONE' }, { result: 'NONE' }, { result: 'RUNNER-UP' }],
+        note: 'Lost the 2026 final 9–10 to Asheville School',
+      },
+      {
+        program: 'Boys Swimming',
+        cells: [{ result: 'RUNNER-UP' }, { result: 'NONE' }, { result: 'NONE' }],
+        note: 'Second at the 2024 Division III meet with 212 points, behind Trinity School of Durham and Chapel Hill’s 341.5',
+      },
     ],
     didNotWin:
-      'In 2025–26: volleyball (Wake Christian) · girls soccer (Gaston Christian) · boys basketball (Greensboro Day, which also eliminated Davidson Day in the semifinal) · both cross country titles (GRACE Christian of Raleigh) · boys soccer (Trinity Academy eliminated the Patriots in the quarterfinals).',
+      'In 2025–26: volleyball (Wake Christian) · girls soccer (Gaston Christian) · boys basketball (Greensboro Day, which also eliminated Davidson Day in the semifinal) · both cross country titles (GRACE Christian of Raleigh) · boys soccer (Trinity Academy eliminated the Patriots in the quarterfinals) · girls lacrosse (Asheville School, in the final).',
+    // Every cumulative bar is the last three complete seasons, 2023–24 to 2025–26, no more
+    // (user, 2026-12-06, plan consistency7); ties count half.
     bars: [
-      { program: 'Boys Basketball', record: '30–1', pct: 0.968, tag: "'19–20 PEAK" },
-      { program: 'Volleyball', record: '111–33–2', pct: 0.767, tag: '5 YRS' }, // ties count half: (111 + 1) ÷ 146
-      { program: 'Boys Soccer', record: '63–15–1', pct: 0.804, tag: '4 YRS' }, // ties count half: (63 + 0.5) ÷ 79
-      { program: 'Boys Basketball', record: '69–31', pct: 0.69, tag: '3 YRS' },
+      // 24-4-2 + 24-4 + 18-11 (MaxPreps; the 2025-26 schedule page prints 18-11, final
+      // included) = the card's three cells.
+      { program: 'Volleyball', record: '66–19–2', pct: 0.77, period: { from: '2023–24', to: '2025–26' } }, // (66 + 1) ÷ 87
+      // 24–7 + 22–13 + 23–11 (card cells).
+      { program: 'Boys Basketball', record: '69–31', pct: 0.69, period: { from: '2023–24', to: '2025–26' } },
+      // 17-3 + 17-4 + 8-13 (MaxPreps; 2025-26 from its schedule page, read in Chrome 2026-12-06).
+      { program: 'Boys Soccer', record: '42–20', pct: 0.677, period: { from: '2023–24', to: '2025–26' } },
+      // Highlight bar: the program's 2019–20 peak season, beside the 3-season record.
+      { program: 'Boys Basketball', record: '30–1', pct: 0.968, period: { from: '2019–20' }, tag: 'PEAK' },
     ],
     seasonDetail: [
       {
@@ -258,6 +281,8 @@ export const davidsonDay: SportsProgram = {
     ],
     sources: [
       { label: 'HighSchoolOT — 2025–26 NCISAA champions', url: CHAMPS_26 },
+      { label: 'MaxPreps — Davidson Day boys soccer, 2025–26 schedule', url: 'https://www.maxpreps.com/nc/davidson/davidson-day-patriots/soccer/25-26/schedule/' },
+      { label: 'MaxPreps — Davidson Day volleyball, 2025–26 schedule', url: 'https://www.maxpreps.com/nc/davidson/davidson-day-patriots/volleyball/25-26/schedule/' },
       {
         label: '2023–24 NCISAA champions',
         url: 'https://www.highschoolot.com/story/the-2023-24-ncisaa-team-state-champions-in-every-sport/21461689/',

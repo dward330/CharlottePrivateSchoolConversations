@@ -179,16 +179,33 @@ export const charlotteCountryDay: SportsProgram = {
         ],
         note: 'Lost 6–5 in overtime to Durham Academy; outright CISAA champions',
       },
+      // Appended 2026-12-06 (plan consistency7, X1 · CCD-W1) from the NCISAA archive
+      // (sport=19, 2023-2024 and 2024-2025): Country Day lost both Division I finals.
+      // A bracket prints the record going into each round, so no record is typed.
+      {
+        program: 'Girls Lacrosse',
+        cells: [{ result: 'RUNNER-UP' }, { result: 'RUNNER-UP' }, { result: 'NONE' }],
+        note: 'Lost the 2024 final to Charlotte Latin and the 2025 final to Providence Day',
+      },
     ],
     didNotWin:
       'In 2025–26: girls swimming and boys lacrosse, both lost as runner-up (Providence Day and Durham Academy) · girls cross country, girls track, boys tennis and boys lacrosse (Durham Academy) · volleyball (North Raleigh Christian) · girls lacrosse, girls soccer and football (Providence Day) · both golf titles and wrestling (Charlotte Latin) · baseball (Charlotte Christian) · girls basketball (Cannon) · boys basketball (Forsyth Country Day).',
+    // Last three complete seasons, 2023–24 to 2025–26, for every sport (user, 2026-12-06,
+    // plan consistency7); ties count half. The school's own published figure wins where
+    // it has one; otherwise MaxPreps. Sources per bar below; records in source-material.
     bars: [
-      { program: 'Field Hockey', record: '20–1', pct: 0.952, tag: "'25–26" },
-      { program: 'Boys Lacrosse', record: '19–3', pct: 0.864, tag: "'25–26" },
-      { program: 'Girls Lacrosse', record: '18–4', pct: 0.818, tag: "'25–26" },
-      { program: 'Boys Soccer', record: '12–7', pct: 0.632, tag: "'25–26" },
-      { program: 'Football', record: '6–4', pct: 0.6, tag: "'25–26" },
-      { program: 'Volleyball', record: '13–9', pct: 0.591, tag: "'25–26" },
+      // 16-5 + 15-4 + 20-1 (MaxPreps).
+      { program: 'Field Hockey', record: '51–10', pct: 0.836, period: { from: '2023–24', to: '2025–26' } },
+      // 15-8 + 19-7 + 19-3 (MaxPreps).
+      { program: 'Boys Lacrosse', record: '53–18', pct: 0.746, period: { from: '2023–24', to: '2025–26' } },
+      // 14-8 + 18-7 + 18-4 (MaxPreps).
+      { program: 'Girls Lacrosse', record: '50–19', pct: 0.725, period: { from: '2023–24', to: '2025–26' } },
+      // 13-8-1 + 17-4-1 + 12-7 (MaxPreps).
+      { program: 'Boys Soccer', record: '42–19–2', pct: 0.683, period: { from: '2023–24', to: '2025–26' } },
+      // 13-11 + 20-3 + 13-9 (MaxPreps).
+      { program: 'Volleyball', record: '46–23', pct: 0.667, period: { from: '2023–24', to: '2025–26' } },
+      // 4-7 + 4-7 + 6-4 (MaxPreps).
+      { program: 'Football', record: '14–18', pct: 0.438, period: { from: '2023–24', to: '2025–26' } },
     ],
     seasonDetail: [
       {
@@ -219,6 +236,11 @@ export const charlotteCountryDay: SportsProgram = {
         label: 'MaxPreps — field hockey 2025–26',
         url: 'https://www.maxpreps.com/nc/charlotte/charlotte-country-day-school-buccaneers/field-hockey/25-26/',
       },
+      { label: 'MaxPreps — Country Day boys lacrosse history', url: 'https://www.maxpreps.com/nc/charlotte/charlotte-country-day-school-buccaneers/lacrosse/history/' },
+      { label: 'MaxPreps — Country Day girls lacrosse history', url: 'https://www.maxpreps.com/nc/charlotte/charlotte-country-day-school-buccaneers/lacrosse/girls/history/' },
+      { label: 'MaxPreps — Country Day boys soccer history', url: 'https://www.maxpreps.com/nc/charlotte/charlotte-country-day-school-buccaneers/soccer/history/' },
+      { label: 'MaxPreps — Country Day football history', url: 'https://www.maxpreps.com/nc/charlotte/charlotte-country-day-school-buccaneers/football/history/' },
+      { label: 'MaxPreps — Country Day volleyball history', url: 'https://www.maxpreps.com/nc/charlotte/charlotte-country-day-school-buccaneers/volleyball/history/' },
     ],
   },
 

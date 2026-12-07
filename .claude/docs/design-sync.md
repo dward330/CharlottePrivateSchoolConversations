@@ -245,7 +245,10 @@ capture. The links work once the branch is merged and published.
 
 ### Student Clubs
 
-Captured from **Providence Day**.
+Captured from **Providence Day**, plus Charlotte Prep's Competitions & Student Leadership card
+(plan `consistency7`, 2026-12-06): it is the honors kind with its first column headed "Program"
+(`Honors.firstColumn`), which Providence Day's Society table cannot show. Designed in the file
+first, then re-captured from `321a70b7`.
 
 | Card (link name) | Kind | Held by | Captured from | Deep link |
 |---|---|--:|---|---|
@@ -255,7 +258,7 @@ Captured from **Providence Day**.
 | `honor-societies` | honor-societies | 10 | Providence Day | https://charlotteschoolinsights.com/school/providence-day/#student-clubs/honor-societies |
 | `academic-and-competitive-clubs` | academic-and-competitive-clubs | 11 | Providence Day | https://charlotteschoolinsights.com/school/providence-day/#student-clubs/academic-and-competitive-clubs |
 | `global-and-cultural-groups` | affinity (TITLE_OVERRIDE) | 1 | covered by kind (Providence Day) | https://charlotteschoolinsights.com/school/charlotte-christian/#student-clubs/global-and-cultural-groups |
-| `competitions-and-student-leadership` | honors (TITLE_OVERRIDE) | 2 | covered by kind (Providence Day) | https://charlotteschoolinsights.com/school/charlotte-prep/#student-clubs/competitions-and-student-leadership |
+| `competitions-and-student-leadership` | honors (TITLE_OVERRIDE, "Program" column) | 2 | Charlotte Prep (extra) | https://charlotteschoolinsights.com/school/charlotte-prep/#student-clubs/competitions-and-student-leadership |
 
 ### The Arts
 
@@ -375,10 +378,10 @@ it is not unbuilt work.
 | `Compare Schools.dc.html` | stale | 11 columns with a frozen first column; side-by-side pickers; multi-figure SAT/ACT cells; year and denominator lines; 10 topics starting with College Support. Retired: blueprint corner marks, nav Compare link | replace (2 parts) · designed then re-captured 2026-12-03 from `de39229f` (plan `ncenrolled`; one file, 73.1 KB): the six nc-admit rows, folded by the capture, are added in a labelled block from an unfolded capture of the same build, with their "Enrolled: N" lines, plus two cell tips shown open |
 | `Admissions Checklist.dc.html` | stale | Site header and footer around it; inline toolbar; flat bordered sheet; two-line steps; bullet lists in the aid box | replace |
 | `Providence Day School.dc.html` (606 KB) | **stale + ahead** | Stale: International Travel name, no Wells Fargo Cup, old College Support and Clubs card sets, no Global Community / Firsts / Global Learning cards, inline sources. **Ahead (unbuilt):** "The Summer Campus" photo card, and photo slots in the Arts ladder, Theatre, Studio to Gallery, Where They Go, Exchanges & Homestays and A Day Inside. Retired: tenure bars, roster link-out, TO VERIFY markers | replace (3 parts) — user, 2026-11-20: "what the app shows is the primary, it overrides what the design has". The unbuilt photo-card ideas stay in the archive copy |
-| `Sports Section Redesign.dc.html` | stale | No stat strip or podcast bar; old depth chips (app ships 2c); Cup table now "every NCISAA 4A school" with dossier markers and links; 247 columns in the roster; Girls Basketball row. Retired: tenure bars (user, 2026-10-19), duotone photos, visible TO VERIFY | replace (2 parts) |
-| `College Support Section Redesign.dc.html` | stale | Nine-tile stat strip; new card order with Where Graduates Go first; renamed NC admissions card; counselor emails. Retired: parent-question subtitles, visible TO VERIFY / DISCREPANCY chips | replace (2 parts) · re-captured 2026-11-22 from `229961c8` (plan `consistency3`) · designed then re-captured 2026-12-03 from `e5231016` with the new "Where the Class of 2026 enrolled" block (plan `pdrevamp`; one file, 75.6 KB) · designed then re-captured 2026-12-03 from `92dd81f6` with the NC admit card's Enrolled column, three-part 5-yr line and Enrolled note (plan `ncenrolled`; one file, 74.6 KB) |
+| `Sports Section Redesign.dc.html` | stale | No stat strip or podcast bar; old depth chips (app ships 2c); Cup table now "every NCISAA 4A school" with dossier markers and links; 247 columns in the roster; Girls Basketball row. Retired: tenure bars (user, 2026-10-19), duotone photos, visible TO VERIFY | replace (2 parts) · designed then re-captured 2026-12-06 from `47397483`: every win-% bar names its season span under the sport (plan `consistency7`); `app-css` chunks 2–4 refreshed the same day; re-captured again from `375d483b` once the multi-season bars ran through 2025–26, and from `ac1e35ae` once every sport's bar covered 2023–24 to 2025–26, and from `cf00f499` after the extra review (Carmel's matrix headed by calendar year) |
+| `College Support Section Redesign.dc.html` | stale | Nine-tile stat strip; new card order with Where Graduates Go first; renamed NC admissions card; counselor emails. Retired: parent-question subtitles, visible TO VERIFY / DISCREPANCY chips | replace (2 parts) · re-captured 2026-11-22 from `229961c8` (plan `consistency3`) · designed then re-captured 2026-12-03 from `e5231016` with the new "Where the Class of 2026 enrolled" block (plan `pdrevamp`; one file, 75.6 KB) · designed then re-captured 2026-12-03 from `92dd81f6` with the NC admit card's Enrolled column, three-part 5-yr line and Enrolled note (plan `ncenrolled`; one file, 74.6 KB) · designed then re-captured 2026-12-06 from `2a7887d7`: the acceptance-list footer bolds the word "bold" and shows the live count only while filtered (plan `consistency7`) |
 | `Arts Section Redesign.dc.html` | stale | Four-tile stat strip and podcast bar; Show sources toggles; card close control. Retired: student names in the Blumey ledger (no-minor-names rule) | replace |
-| `Clubs Section Redesign.dc.html` | stale | Club Catalog now first, Academic & Competitive last; stat strip; podcast bar; Faculty & Alumni strip in Affinity | replace · designed then re-captured 2026-12-03 from `94daa8a8` with source links on the Club Catalog card and the club rows, shown opened in a labelled block (plan `pdrevamp`); `app-css` chunks refreshed the same day |
+| `Clubs Section Redesign.dc.html` | stale | Club Catalog now first, Academic & Competitive last; stat strip; podcast bar; Faculty & Alumni strip in Affinity | replace · designed then re-captured 2026-12-03 from `94daa8a8` with source links on the Club Catalog card and the club rows, shown opened in a labelled block (plan `pdrevamp`); `app-css` chunks refreshed the same day · designed then re-captured 2026-12-06 from `321a70b7` with Charlotte Prep's Competitions & Student Leadership card appended, first column "Program" (plan `consistency7`, TRI-W2) |
 | `International Travel Section Redesign.dc.html` | stale | Renamed Global Exposure; adds Global Community on Campus and Firsts & Milestones; new card order; dated sign-up list. Retired: numbered kickers (no-kicker rule) | replace (2 parts) |
 | `Learning Support Section Redesign.dc.html` | stale | Testing & Evaluation moved second; RF/REQUIRED chip legend; email column. Retired: Compare button (area is off Compare), kickers. Possibly ahead: a "THIRD-PARTY · NOT CODED" chip and letter prefixes on service headers | replace |
 | `High School Placement Section Redesign.dc.html` | stale (some ahead?) | Where They Land merged into Where Graduates Go at Charlotte Prep; per-class rate tiles; class selector and school search; Visit Checklist; class video. Shown in the file but not rendered: the Class by Class table (component supports it, Charlotte Prep's data has none), "Why it holds up" / "Where it is thin" in the verdict | replace (user accepted the recommendation, 2026-11-20) |
@@ -419,7 +422,7 @@ the existing name.
 | `Course Offerings Section.dc.html` | new | Providence Day | 18.1 KB | ✓ |
 | `International Travel Section Redesign.dc.html` + `International Travel Section Redesign (2 of 2).dc.html` | replaced | Charlotte Country Day (Global Exposure standard) + Providence Day's credential card | 38.2 KB + 14.1 KB | ✓ |
 | `Learning Support Section Redesign.dc.html` | replaced | Charlotte Country Day (Learning Support depth reference) | 31.1 KB | ✓ |
-| `Clubs Section Redesign.dc.html` | replaced | Providence Day | 25.3 KB | ✓ |
+| `Clubs Section Redesign.dc.html` | replaced | Providence Day + Charlotte Prep's Competitions & Student Leadership card (2026-12-06) | 29.8 KB | ✓ |
 | `Arts Section Redesign.dc.html` | replaced | Providence Day | 30.8 KB | ✓ |
 | `Sports Section Redesign.dc.html` + `Sports Section Redesign (2 of 2).dc.html` | replaced | Providence Day | 33.1 KB + 36.4 KB | ✓ |
 | `College Support Section Redesign.dc.html` + `College Support Section Redesign (2 of 2).dc.html` | replaced | Providence Day | 36.5 KB + 24.4 KB | ✓ |
@@ -498,7 +501,7 @@ npm run design:capture -- '--page' '/school/charlotte-country-day/' '--name' 'In
 npm run design:capture -- '--page' '/school/charlotte-country-day/' '--name' 'Learning Support Section Redesign' '--out' <out> '--refs' 'Charlotte Country Day (Learning Support depth reference)' '--sha' 'ff5ab214' '--area' 'learning-support'
 
 # Clubs Section Redesign
-npm run design:capture -- '--page' '/school/providence-day/' '--name' 'Clubs Section Redesign' '--out' <out> '--refs' 'Providence Day' '--sha' '94daa8a8' '--area' 'student-clubs'
+npm run design:capture -- '--page' '/school/providence-day/' '--name' 'Clubs Section Redesign' '--out' <out> '--refs' 'Providence Day, plus the K-8 Competitions & Student Leadership card from Charlotte Prep' '--sha' '321a70b7' '--area' 'student-clubs' '--extra' 'charlotte-prep:student-clubs/competitions-and-student-leadership'
 # then append the Club Catalog footer and the DECA row with their sources opened, as a labelled
 # ds-extra block before </section> (plan pdrevamp): source rows are closed by default
 
@@ -507,7 +510,7 @@ npm run design:capture -- '--page' '/school/providence-day/' '--name' 'Arts Sect
 # then relabel the extra with what it shows (plan consistency5)
 
 # Sports Section Redesign
-npm run design:capture -- '--page' '/school/providence-day/' '--name' 'Sports Section Redesign' '--out' <out> '--refs' 'Providence Day + Carmel Christian'\''s and Hickory Grove'\''s Winning Record cards (their per-school matrix headings)' '--sha' '7511268d' '--area' 'sports' '--extra' 'carmel-christian:sports/winning-record,hickory-grove-christian:sports/winning-record'
+npm run design:capture -- '--page' '/school/providence-day/' '--name' 'Sports Section Redesign' '--out' <out> '--refs' 'Providence Day + Carmel Christian'\''s and Hickory Grove'\''s Winning Record cards (their per-school matrix headings)' '--sha' 'cf00f499' '--area' 'sports' '--extra' 'carmel-christian:sports/winning-record,hickory-grove-christian:sports/winning-record'
 # then relabel each extra with what it shows (plan consistency4)
 # then append one JUCO, one NAIA and one Other roster row (Hickory Grove, Covenant Day,
 # Charlotte Latin) from the built pipeline cards as a labelled block, 247 rank cells dropped
@@ -516,7 +519,7 @@ npm run design:capture -- '--page' '/school/providence-day/' '--name' 'Sports Se
 # 96 KB, over the largest proven write.
 
 # College Support Section Redesign
-npm run design:capture -- '--page' '/school/providence-day/' '--name' 'College Support Section Redesign' '--out' <out> '--refs' 'Providence Day + Gaston Day'\''s and Covenant Day'\''s Transcript cards (their merit-table column headers)' '--sha' '92dd81f6' '--area' 'college-support' '--extra' 'gaston-day:college-support/the-transcript-colleges-see,covenant-day:college-support/the-transcript-colleges-see'
+npm run design:capture -- '--page' '/school/providence-day/' '--name' 'College Support Section Redesign' '--out' <out> '--refs' 'Providence Day + Gaston Day'\''s and Covenant Day'\''s Transcript cards (their merit-table column headers)' '--sha' '2a7887d7' '--area' 'college-support' '--extra' 'gaston-day:college-support/the-transcript-colleges-see,covenant-day:college-support/the-transcript-colleges-see'
 # then relabel each extra with what it shows (plan consistency4)
 
 # High School Placement Section Redesign

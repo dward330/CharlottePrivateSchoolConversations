@@ -562,3 +562,35 @@ The result of the Division 1 final of Friday, November 20, 2026, checked at the 
 - Cross country (sport=2) and girls golf (sport=20) still posted no 2026-27 results, so the app makes no claim.
 - The 2023-24 girls basketball cell is now RUNNER-UP with no record: the bracket's 21-9 is Providence Day's record
   going into the final it lost, and it prints no season-ending record for the runner-up.
+
+### Re-verification 2026-12-06 (plan consistency7, win-% bar periods)
+
+The user asked (2026-12-06) that every win-% bar say what period it covers. Each bar's seasons,
+from the card's own Winning Record cells and MaxPreps history (curl, HTTP 200):
+
+- Football 34–4 = 12–1 (2023–24) + 9–3 (2024–25) + 13–0 (2025–26). MaxPreps
+  https://www.maxpreps.com/nc/charlotte/providence-day-chargers/football/history/ lists the same
+  three, plus 12-1 for 2026-27 (fall 2026), which the bar does not include.
+- Boys basketball 72–23 = 25–9 + 24–7 + 23–7, the card's 2023–24 to 2025–26 cells. MaxPreps
+  (…/basketball/history/) lists 25-9, 27-5 and 23-7 for those seasons, so its 2024–25 differs from
+  the card's 24–7. Not resolved here; the bar keeps the card's own cells.
+- Girls lacrosse 33–9 = 20–1 (2024–25) + 13–8 (2025–26); MaxPreps (…/lacrosse/girls/history/) agrees.
+- Girls soccer 42–5–2 = 24–1–1 (2023–24) + 18–4–1 (2025–26). The 2024–25 title season's W–L is not
+  published (see above), so the bar names the two seasons it sums.
+
+### Re-verification 2026-12-06 (plan consistency7, bars through 2025–26)
+
+Girls soccer 2024–25, listed above as unpublished: MaxPreps
+https://www.maxpreps.com/nc/charlotte/providence-day-chargers/soccer/girls/spring/24-25/schedule/
+(read in Claude in Chrome 2026-12-06; the /soccer/girls/ history URL returns 404 to curl) prints
+"Overall 22-2-1" (Conference 8-2), last game May 17 at Charlotte Latin, "W 1-0 (OT)", the title
+game. The matrix's 2024–25 cell now carries 22–2–1, and the girls soccer bar covers all three
+seasons: 24–1–1 + 22–2–1 + 18–4–1 = **64–7–3**, ties counted half as before: (64 + 1.5) ÷ 74 = .885.
+
+### Re-verification 2026-12-06 (plan consistency7, three-season win-% bars)
+
+The user asked (2026-12-06) that every win-% bar cover at least the last three complete seasons, 2023–24 to 2025–26, with ties counted half. The school's own published season record wins where it has one; the school's athletics pages checked publish only the current schedule (or refused scripted and Chrome access), so the rest are MaxPreps (history pages by curl, HTTP 200; per-season schedule pages read in Claude in Chrome where the history table shows 0-0). Every MaxPreps season that overlaps a figure on the card matches it, with two exceptions found on the roster: Providence Day's 2024–25 boys basketball (24–7 on the card, 27-5 on MaxPreps; the bar keeps the card's cells) and Covenant Day's 2025–26 baseball (the school's 12–14, 13-15 on MaxPreps; the school's figure is used).
+
+Sources: https://www.maxpreps.com/nc/charlotte/providence-day-chargers/lacrosse/girls/history/ (pdschargers.com embeds only the current schedule).
+
+- Girls lacrosse 14-6 · 20-1 · 13-8 = 47–15 (.758)
