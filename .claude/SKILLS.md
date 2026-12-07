@@ -495,8 +495,8 @@ field a school publishes; never match CCD's counts (40 staff, 6 Testing entries)
 > **🔒 Official school sources only** (user rule, 2026-10-20). No third-party page is
 > evidence of a school service, and no state-funding or public-district content renders.
 
-> **📏 The GO bar is computed at run time from the THINNEST shipped school** (Hickory
-> Grove today, 14 published rows): a named program page, ≥2 of 3 eligibility cells,
+> **📏 The GO bar is computed at run time from the THINNEST shipped school** (Providence
+> Day today, 10 published rows): a named program page, ≥2 of 3 eligibility cells,
 > ≥ half that school's published service rows, and a named staff member or a published
 > fee. Build to the richest school, gate on the thinnest. A deeper pass is offered
 > before any NO-GO.

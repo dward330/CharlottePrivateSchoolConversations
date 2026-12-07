@@ -1036,3 +1036,19 @@ Providence Day rebuilt its website in late 2026. Every URL below was probed in a
 - `https://www.providenceday.org/fs/pages/2727` → <https://www.providenceday.org/the-pd-difference/college-guidance/college-admission-representatives>
 - `https://www.providenceday.org/fs/pages/2728` → <https://www.providenceday.org/the-pd-difference/college-guidance/college-acceptances>
 - `https://www.providenceday.org/upper-school/college-guidance` → <https://www.providenceday.org/the-pd-difference/college-guidance> (the rebuilt page no longer lists the six workstreams; last capture https://web.archive.org/web/20260609115820/https://www.providenceday.org/upper-school/college-guidance)
+
+### Re-verification 2026-12-07 (plan pdlearning, implement)
+
+The Student Services page **returned** in the rebuilt site at a new address,
+<https://www.providenceday.org/around-campus/student-services> (also `/fs/pages/3313`,
+linked from Campus Services). The 2026-12-03 entry above recorded the old
+`/academics/student-services` address as gone with no replacement; that was true of the old
+address, and the content now lives at the new one. It was opened in Chrome on 2026-12-07 and
+its three pop-up posts were read. The Learning Specialist post still carries "help students
+become successful learners and self-advocates" and "serves as a resource consultant". The
+Additional Support Resources post now publishes speech-language therapy: "Providence Day
+currently contracts with two speech and language therapists", on campus for Lower School
+students, paid by parents to the clinician. The Whole Class "Where it stops" row and its
+dev-only flag were reworded to match, and the page was added to that card's sources. The
+full verbatim record is in
+`source-material/learning-support/providence-day/Providence Day - Learning Support - Official Site Research.md`.

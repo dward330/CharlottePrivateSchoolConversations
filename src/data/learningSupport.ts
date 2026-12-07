@@ -199,6 +199,7 @@ import { charlotteCatholic } from './learningSupport/charlotte-catholic.ts'
 import { charlotteCountryDay } from './learningSupport/charlotte-country-day.ts'
 import { davidsonDay } from './learningSupport/davidson-day.ts'
 import { hickoryGroveChristian } from './learningSupport/hickory-grove-christian.ts'
+import { providenceDay } from './learningSupport/providence-day.ts'
 
 const PROGRAMS: Record<string, LearningSupportProgram> = {
   cannon,
@@ -206,6 +207,7 @@ const PROGRAMS: Record<string, LearningSupportProgram> = {
   'charlotte-country-day': charlotteCountryDay,
   'davidson-day': davidsonDay,
   'hickory-grove-christian': hickoryGroveChristian,
+  'providence-day': providenceDay,
 }
 
 /* ---------------------------------------------------------- translations -- */

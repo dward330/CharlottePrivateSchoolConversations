@@ -107,6 +107,7 @@ Consolidated, cheap-to-read markdown distilled from the raw PDFs in `source-mate
 - [Charlotte Country Day School](learning-support/charlotte-country-day.md) — 2 docs
 - [Davidson Day School](learning-support/davidson-day.md) — 2 docs
 - [Hickory Grove Christian School](learning-support/hickory-grove-christian.md) — 1 docs
+- [Providence Day School](learning-support/providence-day.md) — 2 docs
 
 ### Read Reviews (`read-reviews/`)
 
@@ -189,4 +190,4 @@ Consolidated, cheap-to-read markdown distilled from the raw PDFs in `source-mate
 
 
 ## Data layer
-- `src/data/schools.json` — 604 documents across 14 topics and 13 schools.
+- `src/data/schools.json` — 606 documents across 14 topics and 13 schools.
