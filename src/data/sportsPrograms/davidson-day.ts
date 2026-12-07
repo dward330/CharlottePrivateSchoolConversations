@@ -411,7 +411,7 @@ export const davidsonDay: SportsProgram = {
     // attended, so surfacing the denial would raise a question nobody asked and
     // put another school's athlete on Davidson Day's page.
     subhead:
-      'Unusually wide professional reach for a school of about 565 students — across three leagues (NBA, NFL and WNBA) and NASCAR.',
+      'Professional reach across three leagues (NBA, NFL and WNBA) and NASCAR.',
     pros: [
       {
         kicker: "NBA · Class of '20",
@@ -455,7 +455,7 @@ export const davidsonDay: SportsProgram = {
       },
       {
         label: 'Team state championships',
-        text: 'The school’s page counts 37 team titles across 13 programs through 2025–26 — girls soccer leads with six, and the school has won the NCISAA Wells Fargo Cup twice, in 2019–20 and 2023–24. In 2025–26 it had five NCISAA state runners-up: volleyball and girls lacrosse, plus the girls’ 100 meters, boys shot put and boys discus in track and field.',
+        text: 'The school’s page counts 37 team titles across 13 programs — girls soccer leads with six, and the school has won the NCISAA Wells Fargo Cup twice, in 2019–20 and 2023–24. In 2025–26 it had five NCISAA state runners-up: volleyball and girls lacrosse, plus the girls’ 100 meters, boys shot put and boys discus in track and field.',
         tag: 'Program-wide',
       },
       {
@@ -505,7 +505,7 @@ export const davidsonDay: SportsProgram = {
           { value: '9×', label: 'conference Coach of the Year' },
         ],
         detail:
-          'A genuinely significant hire for a school this size. His record: two state titles, nine conference championships, eight Sweet 16 appearances and two North Carolina Basketball Coaches Association Coach of the Year awards. In year one at Davidson Day he went 23–11, reached the state semifinal and beat Oak Hill Academy. He also serves as the Upper School Strength Teacher, the only documented strength-training role on campus.',
+          'A genuinely significant hire. His record: two state titles, nine conference championships, eight Sweet 16 appearances and two North Carolina Basketball Coaches Association Coach of the Year awards. In year one at Davidson Day he went 23–11, reached the state semifinal and beat Oak Hill Academy. He also serves as the Upper School Strength Teacher, the only documented strength-training role on campus.',
       },
       {
         kicker: 'The continuity anchor · Soccer, 2017–2025',

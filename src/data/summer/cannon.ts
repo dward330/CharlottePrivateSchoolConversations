@@ -635,7 +635,7 @@ export const cannon: SummerProgram = {
       },
       {
         name: 'Chicken Camp',
-        desc: 'Poultry keeping — one of the more unusual camps in any of these catalogs.',
+        desc: 'Poultry keeping.',
         category: 'stem',
         categoryLabel: 'STEM & Academics',
         grades: ['a79'],

@@ -4229,7 +4229,7 @@ const CHARLOTTE_CHRISTIAN: CourseOfferings = {
       title: 'Middle School Courses',
       grades: 'Grades 5 – 8',
       teaser:
-        'Grade-by-grade sequences across 5 areas plus three elective tracks — Grade 5 begins Middle School here, not Lower.',
+        'Grade-by-grade sequences across 5 areas, three elective tracks, and Language Arts and Life Fitness strands — Grade 5 begins Middle School here, not Lower.',
       source: 'Charlotte Christian Middle School Curriculum brochure',
       sourceUrl:
         'https://resources.finalsite.net/images/v1740582395/charlotte/avxqip1tnakoukzjqeew/MiddleSchoolCourseCurriculumoverview.pdf',

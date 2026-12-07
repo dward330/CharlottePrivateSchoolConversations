@@ -377,7 +377,7 @@ const COUNTRY_DAY: FinancialAidReport = {
         },
         {
           tag: 'THE MIDDLE-INCOME QUESTION',
-          body: 'Nothing is published for families above the typical aid threshold who would still find full tuition hard to pay. No sliding scale is published, and no indexed tuition (a price set by family income). This gap is shared by most independent schools. It is not a finding about this one.',
+          body: 'Nothing is published for families above the typical aid threshold who would still find full tuition hard to pay. No sliding scale is published, and no indexed tuition (a price set by family income).',
         },
       ],
       questionsNote:
@@ -763,7 +763,7 @@ const CHARLOTTE_CHRISTIAN: FinancialAidReport = {
       boxes: [
         {
           title: 'An unusual requirement',
-          body: 'Every family applying for aid must **also apply to the North Carolina Opportunity Scholarship Program**. Applications for that state program open 1 Feb 2027. Few schools make their own aid application depend on a state application.',
+          body: 'Every family applying for aid must **also apply to the North Carolina Opportunity Scholarship Program**. Applications for that state program open 1 Feb 2027.',
         },
         {
           tag: 'DOCUMENTATION HAZARD',
@@ -937,7 +937,7 @@ const COVENANT_DAY: FinancialAidReport = {
       figureNote:
         'Four bands from junior kindergarten through grade 12, a $7,300 spread. The rise from 2025–26 was a flat $1,200 at every band — a dollar increase, not a percentage one, which is why the youngest band shows the steepest percent change.',
       figureNote2:
-        'The school states what tuition includes: on-campus computers/iPads · technology expenses · school retreats and required field trips · science lab and elective fees · most athletic expenses. Many schools do not publish a list like this.',
+        'The school states what tuition includes: on-campus computers/iPads · technology expenses · school retreats and required field trips · science lab and elective fees · most athletic expenses.',
       source:
         'covenantday.org — [Tuition & Financial Aid](https://www.covenantday.org/admissions/tuition-financial-aid) (2026-27 table); [2026-2027 Tuition Payment Terms and Conditions](https://resources.finalsite.net/images/v1768486957/covenant/gmuysnpyrcfzpsnlxnnc/2026-2027TuitionPaymentTermsandConditions.pdf) PDF; [2025-2026 Tuition Payment Terms and Conditions](https://resources.finalsite.net/images/v1754326613/covenant/bhpp1ljaepvofjcqlxnh/2025-2026TuitionPaymentTermsandConditions.pdf) PDF (prior-year rates), retrieved 22 Nov 2026',
     },
@@ -980,7 +980,7 @@ const COVENANT_DAY: FinancialAidReport = {
         },
         {
           when: 'Prerequisite',
-          detail: 'Proof of application for the **NC Opportunity Scholarship** is mandatory before any CDS aid is considered — a hard gate few schools impose',
+          detail: 'Proof of application for the **NC Opportunity Scholarship** is mandatory before any CDS aid is considered',
           emphasis: true,
         },
         {
@@ -1706,7 +1706,7 @@ const PROVIDENCE_DAY: FinancialAidReport = {
         { label: 'Grades 6–12', amount: 36325 },
       ],
       figureNote:
-        'Four bands cover all fourteen grade levels from TK through Grade 12, with no gap and no overlap. TK and Kindergarten each have their own price, Grades 1–5 share one rate, and Grades 6–12 share another. The school lists what tuition includes: student iPads and all technology · all textbooks (including A.P. textbooks) · A.P. exam fees · most class field trips · all Lower School student supplies. Many schools do not publish this kind of list.',
+        'Four bands cover all fourteen grade levels from TK through Grade 12, with no gap and no overlap. TK and Kindergarten each have their own price, Grades 1–5 share one rate, and Grades 6–12 share another. The school lists what tuition includes: student iPads and all technology · all textbooks (including A.P. textbooks) · A.P. exam fees · most class field trips · all Lower School student supplies.',
       figureNote2:
         'The page notes tuition is subject to change for 2027–28.',
       boxes: [{ tag: 'NOT PUBLISHED', title: 'Tuition-table specifics', body: '' }],
@@ -2525,7 +2525,7 @@ const GASTON_DAY: FinancialAidReport = {
       boxes: [
         {
           title: 'The 80% ceiling is the most useful published number',
-          body: 'The school states aid of **up to 80% of tuition** for Kindergarten through grade 12. That is a real ceiling a family can plan against, and few schools publish one at all.',
+          body: 'The school states aid of **up to 80% of tuition** for Kindergarten through grade 12. That is a real ceiling a family can plan against.',
         },
         {
           tag: 'NOT PUBLISHED',
@@ -2674,7 +2674,7 @@ const CHARLOTTE_CATHOLIC: FinancialAidReport = {
         { label: 'High International', amount: 23562 },
       ],
       figureNote:
-        'Few schools price tuition this way: **price depends on parish participation, not on grade level or financial need**. A participating Catholic family pays **$15,041**, and a community family pays **$21,562**, for the same seat in the same classroom. That is a **$6,521 difference, roughly 30%**. CCHS is a 9–12 school, so there is no ladder of grade bands at all. These three rows are the standard high-school schedule. The Options Program at CCHS has its own rates: **$24,077** (community) and **$18,345** (participating Catholic).',
+        '**Price depends on parish participation, not on grade level or financial need**. A participating Catholic family pays **$15,041**, and a community family pays **$21,562**, for the same seat in the same classroom. That is a **$6,521 difference, roughly 30%**. CCHS is a 9–12 school, so there is no ladder of grade bands at all. These three rows are the standard high-school schedule. The Options Program at CCHS has its own rates: **$24,077** (community) and **$18,345** (participating Catholic).',
       figureNote2:
         'The International rate applies to students requiring an I-20. The **$21,562** community rate is the figure to compare against other schools\' published tuition, since it is the price to a family with no parish affiliation.',
       source: 'discovermacs.org — [Tuition & Affordability](https://www.discovermacs.org/admissions/tuitionandaffordability), retrieved 18 Aug 2026',

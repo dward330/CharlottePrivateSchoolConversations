@@ -247,3 +247,33 @@ user's English review.**
 ## Open questions
 
 None open. The user ruled on all four questions on 2026-12-07.
+
+## Implementation notes
+
+### Phase 1 (2026-12-07)
+
+- **Steps 2–8** landed as written. CC-Y2: the MS Electives filter holds Fine Arts, Innovation and
+  Personal Skills tracks plus a Language Arts & Life Fitness row; 6 rows × 4 = 24 courses, so the
+  new teaser matches the rows and the header; `check:consistency` stays 0.
+- **Step 9 census.** The plan's regex plus a widened paraphrase pass over the dumps found 71
+  comparisons; a by-eye read of every school's Verdict, Applicant's Edge, After School, College
+  Support, Arts and Sports verdict cards (and the `metricValues.ts` per-school texts) found 51 more.
+  122 rows in [`compare-worklist.md`](consistency9-data/compare-worklist.md), with a Kept table.
+- **Deviation — attributed school claims are kept.** The plan keeps only verbatim quotes. Country
+  Day's international timeline is framed "each below as the school states it", so its "first"
+  claims stay; one 1993 timeline line was cut and then restored. The same "first" claims stated in
+  our own words elsewhere (Country Day ESL card, Providence Day Freedom School, Providence Day's
+  Applicant's Edge "first-in-the-nation") were removed.
+- **Step 9c:** no record needed editing — every rendered hit traced to `src/data`; generated
+  notes do not render on school pages.
+- **Step 10 ingest:** full rebuild; date-only notes and the reordered `schools.json` restored.
+  Kept: five sports/fin-aid notes (the scan appends plus the Latin and Catholic record edits) and
+  two `src/content/sports` chunks (Catholic, Latin).
+- **Step 11:** `tsc -b` 0; `npm run build` stops at `check:live` as expected; `check:consistency`,
+  `check:cup`, `check:matrices`, `check:schema`, `check:spelling`, `check:flags`, `check:cardlink`
+  0; `coverage:floor` unchanged. Plain-language hook (vs HEAD) clean on all edited files.
+- **Step 12:** every Y finding's new form present and old form absent in the dumps; census re-run
+  leaves only the kept Prep quotes and neutral "peer" uses (peer mentoring, peer tutoring).
+- **Step 13:** headless probe at 1280 and 360 (Catholic honors + tiles, DD honors + clubs, PD
+  affinity, Carmel and Covenant verdicts): all strings present, no old text, 0 overflow.
+  `audit:mobile` (default scope, 88 s): 0 broken cards, 0 page overflow.

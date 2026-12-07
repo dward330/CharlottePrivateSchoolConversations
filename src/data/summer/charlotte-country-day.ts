@@ -50,7 +50,7 @@ export const charlotteCountryDay: SummerProgram = {
       /* --------------------------------------------------- the farm campus -- */
       {
         name: 'Farm Camp',
-        desc: 'On the school’s own farm, a rare setting for a summer camp.',
+        desc: 'On the school’s own farm.',
         category: 'farm',
         categoryLabel: 'Full Day - Farm',
         grades: ['k2', 'g35'],

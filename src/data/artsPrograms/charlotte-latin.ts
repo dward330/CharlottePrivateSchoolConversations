@@ -91,7 +91,7 @@ export const charlotteLatin: ArtsProgram = {
     enrichment: [
       {
         label: 'Latin Arts Association',
-        text: 'A parent AND faculty group with five standing committees: Friends of Creative Writing, Music, Speech & Debate, Theater, and Visual Arts. Latin counts creative writing and speech & debate as part of "the arts," a wider definition than most peer schools use. Volunteer jobs are concrete: ushering, ticketing, backstage and costume work, debate judging, and helping with The Blue Review. The LAA also organizes fall play and musical auditions.',
+        text: 'A parent AND faculty group with five standing committees: Friends of Creative Writing, Music, Speech & Debate, Theater, and Visual Arts. Latin counts creative writing and speech & debate as part of "the arts." Volunteer jobs are concrete: ushering, ticketing, backstage and costume work, debate judging, and helping with The Blue Review. The LAA also organizes fall play and musical auditions.',
       },
       {
         label: 'Arts Walk',
@@ -149,9 +149,9 @@ export const charlotteLatin: ArtsProgram = {
       },
     ],
     whoRunsIt:
-      'Alicia Long heads the performing arts program. The tech track is laid out step by step, and the school undersells it. First, the arts page lists Backstage from Grade 6, a year before Theater, though the Middle School course list names no backstage class. Then the Upper School sequence runs Stagecraft I → Stagecraft II → Advanced Design, plus an after-school stagecraft option. The track produced a 2025 Blumey nomination for Best Student Stage Manager. For a student who would rather build than perform, this is stronger than most peer schools publish.',
+      'Alicia Long heads the performing arts program. The tech track is laid out step by step, and the school undersells it. First, the arts page lists Backstage from Grade 6, a year before Theater, though the Middle School course list names no backstage class. Then the Upper School sequence runs Stagecraft I → Stagecraft II → Advanced Design, plus an after-school stagecraft option. The track produced a 2025 Blumey nomination for Best Student Stage Manager.',
     venueNote:
-      'Latin runs a dedicated box office (boxoffice@charlottelatin.org) with a waitlist for sold-out shows. The theatre program runs like a ticketed venue. The school publishes no name for a theatre director or technical director. That is a real gap in openness compared with peer schools.',
+      'Latin runs a dedicated box office (boxoffice@charlottelatin.org) with a waitlist for sold-out shows. The theatre program runs like a ticketed venue. The school publishes no name for a theatre director or technical director.',
     ledgerTitle: 'The Blumey ledger — results from six years',
     ledger: [
       {

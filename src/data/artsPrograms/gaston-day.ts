@@ -288,7 +288,7 @@ export const gastonDay: ArtsProgram = {
   /* ---------------------------------------------------------- 2e verdict -- */
   verdict: {
     headline:
-      'A serious arts program for a 510-student school — a named 550-seat center, a six-year adjudication record, and a student magazine with a national award history.',
+      'A serious arts program — a named 550-seat center, a six-year adjudication record, and a student magazine with a national award history.',
     subhead:
       'What is missing is detail from the school itself: it publishes almost nothing by year, by title or by name. Blumenthal’s lists supply three years of its Blumey record.',
     holdsUp: [

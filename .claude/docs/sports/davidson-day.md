@@ -1,5 +1,5 @@
 # Davidson Day School — Sports
-> Distilled from 21 source document(s) in `source-material/sports/davidson-day/`. Auto-extracted full text, lightly cleaned. Rebuilt 2026-12-06.
+> Distilled from 21 source document(s) in `source-material/sports/davidson-day/`. Auto-extracted full text, lightly cleaned. Rebuilt 2026-12-07.
 **Documents:** 247Sports Recruiting Rankings, Athletics Recap 2025-2026, College Commitments 2024-2026, College Commitments Class of 2027, Redesign Research 2026, School Profile 2026-2027, Varsity Roster Cross-Reference 2026, Wells Fargo Cup Standings 2020-2026, Awards and Honors, Championships, Coaches Pedigree and Continuity, D1 and Top-50 Academic Matriculation, Facilities and Infrastructure, NIL Landscape, National Basketball Profile, Power 4 Offers, Professional Athletes, Sports Medicine and Performance, Sports Offered, Top 100 Recruiting Rankings, WinLoss Records
 
 
@@ -1526,6 +1526,17 @@ was changed.
  ("(18-10)"), so 18–11 was a computed figure, the same kind as Latin's old field hockey 17–5. The
  self-scan line above ("The card's 18–11 … so it holds") describes the old cell. The five-year
  volleyball bar (111–33–2) was not re-derived here: no record lists the seasons it sums.
+
+### Re-verification 2026-12-07 (plan consistency9, self-scan)
+
+https://www.davidsonday.org/athletics/history-and-achievements, read in Chrome on 2026-12-07 (a
+scripted fetch gets HTTP 403). The page still says "Our Patriots have won an impressive 37 team state
+championships, 37 individual state championships". Its Team State Championships list, verbatim for
+the sports in question: "Boys' Soccer 2022, 2023, 2024" · "Girls' Soccer 2011, 2012, 2013, 2023,
+2024, 2025" · "Boys' Tennis 2023, 2024, 2025" · "Volleyball 2016, 2019, 2023, 2024". The listed years
+sum to 37 across 13 programs. The newest year on the list is 2025, and the spring 2026 boys tennis
+title (2025–26) is still missing. So the school's 37 runs through 2024–25 (with the two years the
+NCISAA results do not support, recorded above), not through 2025–26 as the Honors ledger says.
 
 
 ---

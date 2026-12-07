@@ -531,7 +531,7 @@ export const cannon: CollegeSupportProgram = {
   },
   transcript: {
     headline:
-      'Cannon publishes something almost no peer does — a maximum AP/AT load by grade. The profile gives the Class of 2027 none in 9th grade and one in 10th, while the 2026–27 catalog allows sophomores two.',
+      'Cannon publishes a maximum AP/AT load by grade. The profile gives the Class of 2027 none in 9th grade and one in 10th, while the 2026–27 catalog allows sophomores two.',
     subhead:
       'That ceiling is the key to reading a Cannon transcript. Here, “most rigorous” has a published limit, though the two documents differ for 10th grade. And the 90% scoring 3+ comes from students who chose to take an optional exam.',
     stats: [
@@ -571,7 +571,7 @@ export const cannon: CollegeSupportProgram = {
       },
       {
         label: 'No rank, and a modest ceiling',
-        text: 'No rank, no decile or quintile table — but the narrow weighting plus the AP/AT limit in each grade means the weighted top decile tops out around **4.28**. Cannon does not produce inflated 4.9 GPAs, which needs context for readers used to heavier schemes.',
+        text: 'No rank, no decile or quintile table — but the narrow weighting plus the AP/AT limit in each grade means the weighted top decile tops out around **4.28**. Cannon’s weighted GPAs do not reach 4.9.',
       },
       {
         label: 'A key to the hardest courses in each subject',
@@ -605,7 +605,7 @@ export const cannon: CollegeSupportProgram = {
 
   counseling: {
     headline:
-      'Cannon promises something structural that most schools do not: a student keeps the same college counselor for all four years, rather than being handed off in junior year.',
+      'Cannon promises something structural: a student keeps the same college counselor for all four years, rather than being handed off in junior year.',
     subhead:
       'Five staff, the same four directors across three published profiles, and a co-director model — plus the regional case-studies program it physically hosts.',
     stats: [
@@ -818,7 +818,7 @@ export const cannon: CollegeSupportProgram = {
 
   verdict: {
     headline:
-      'A stable program that is honest by design. Students keep the same counselor for all four years. It also has a published course-load ceiling, real research defences and a genuine list of where graduates enrolled. But it shares less about outcomes than many larger schools do.',
+      'A stable program that is honest by design. Students keep the same counselor for all four years. It also has a published course-load ceiling, real research defences and a genuine list of where graduates enrolled.',
     subhead:
       'Most of what is missing here is publication rather than practice, which makes almost every gap a question a tour can answer.',
     points: [

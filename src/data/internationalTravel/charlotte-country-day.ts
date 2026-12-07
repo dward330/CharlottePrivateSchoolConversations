@@ -573,7 +573,7 @@ export const charlotteCountryDay: InternationalTravelProgram = {
   /* ------------------------------------------- global community on campus -- */
   community: {
     headline:
-      'Families from 57 nations, teachers who speak 20 languages, and a full-time ESL program — the first among the area\'s independent schools.',
+      'Families from 57 nations, teachers who speak 20 languages, and a full-time ESL program.',
     intro: {
       strong:
         'Country Day is home to families and students who represent a wide range of cultures and nationalities,',

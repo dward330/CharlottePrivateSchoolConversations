@@ -100,7 +100,7 @@ const PROVIDENCE_DAY: ClubClusters = {
       oneLiner: 'FBLA, Euro Challenge, PD Economics Challenge — plus DECA',
       evidence: 'reported',
       evidenceLabel: 'Official list',
-      note: 'A standout strand for a school this size — four business and economics competition chapters on the official list.',
+      note: 'A standout strand — four business and economics competition chapters on the official list.',
       source: "Upper School Club List '25–26",
       sourceLinks: [
         { label: 'providenceday.org — Upper School IDEAS (DECA)', url: 'https://www.providenceday.org/the-pd-difference/innovation-technology/upper-school-ideas' },
@@ -311,7 +311,7 @@ const DAVIDSON_DAY: ClubClusters = {
       oneLiner: 'National Honor Society (28 in ’25), Global Studies Diploma, Acclaim Scholars',
       evidence: 'reported',
       evidenceLabel: 'School-reported',
-      note: 'Davidson Day has a confirmed National Honor Society chapter (28 members, Class of 2025). It also has a Global Studies Diploma that recognizes research and international study, and the Acclaim Scholars merit program. Chapter details are not published.',
+      note: 'Davidson Day has a confirmed National Honor Society chapter (28 members, Class of 2025). It also has a Global Studies Diploma that recognizes research and international study, and the Acclaim Scholars program (merit and financial need). Chapter details are not published.',
       source: 'davidsonday.org — College Counseling; Diploma Distinctions; Tuition & Affordability',
     },
     {

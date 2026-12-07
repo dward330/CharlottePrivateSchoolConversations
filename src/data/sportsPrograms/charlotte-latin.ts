@@ -30,7 +30,7 @@ export const charlotteLatin: SportsProgram = {
     headline:
       '66 teams across 17 sports on a 128-acre campus, with about 90% of students in grades 7–12 playing something.',
     subhead:
-      'The largest campus among Charlotte-area independent schools, and 200 NCISAA state titles through spring 2026 (the school’s athletics site).',
+      '200 NCISAA state titles through spring 2026 (the school’s athletics site).',
     stats: [
       { value: '17', label: 'sports offered' },
       { value: '66', label: 'teams, grades 7–12' },
@@ -553,7 +553,7 @@ export const charlotteLatin: SportsProgram = {
   /* ------------------------------------------------------- 1g facilities -- */
   facilities: {
     headline:
-      'A 128-acre campus — the largest of any Charlotte-area independent school — with three gymnasiums, nine tennis courts and seven playing fields.',
+      'A 128-acre campus with three gymnasiums, nine tennis courts and seven playing fields.',
     subhead:
       'Three certified athletic trainers and two treatment centers, run in-house rather than through a hospital system.',
     photos: [
@@ -605,7 +605,7 @@ export const charlotteLatin: SportsProgram = {
       },
       {
         label: 'S&C staff',
-        text: '4 coaches led by David Paige, a certified S&C coach who also heads wrestling — unusually deep for a high school',
+        text: '4 coaches led by David Paige, a certified S&C coach who also heads wrestling',
       },
       {
         label: 'Concussion protocol',

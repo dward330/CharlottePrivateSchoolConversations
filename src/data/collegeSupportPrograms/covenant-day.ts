@@ -568,7 +568,7 @@ export const covenantDay: CollegeSupportProgram = {
   /* -------------------------------------------------------------- 3d edge -- */
   edge: {
     headline:
-      'The differentiators are depth stories: a department few schools have, a housing build on Pine Ridge, and college credit from the PCA’s own college.',
+      'The differentiators are depth stories: a Restoration & Sustainability department, a housing build on Pine Ridge, and college credit from the PCA’s own college.',
     subhead:
       'No research-program or Olympiad credentials — the edge here is distinctiveness and legibility, not national competition results.',
     levers: [
@@ -579,7 +579,7 @@ export const covenantDay: CollegeSupportProgram = {
         items: [
           'A named high-school department with its own director (Dr. Rebeca Burnett) — an unusual structure',
           'Course ladder: Augustine Literacy Project, ContainIt, Intercultural Practicum, Introduction to Engineering, Restore525',
-          'The profile gives it a stand-alone descriptive block — a transcript line few applicants carry',
+          'The profile gives it a stand-alone descriptive block',
         ],
       },
       {
@@ -702,7 +702,7 @@ export const covenantDay: CollegeSupportProgram = {
       },
       {
         label: 'You can actually see where graduates enrolled',
-        text: 'Bold marks on two overlapping multi-year lists let you verify where students enrolled, not just where they were accepted — disclosure peers rarely offer.',
+        text: 'Bold marks on two overlapping multi-year lists let you verify where students enrolled, not just where they were accepted.',
       },
       {
         label: 'The ceiling is real but episodic',

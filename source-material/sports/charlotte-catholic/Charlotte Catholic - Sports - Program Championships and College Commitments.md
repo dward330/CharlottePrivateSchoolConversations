@@ -192,9 +192,11 @@ derived from this table and nothing else.
 
 ## National recognition
 
-- Boys lacrosse ranked **#28 nationally** (MaxPreps) and **#1 in North Carolina**, up from
-  #186.
-- Football ranked **#4 in 6A**.
+- Boys lacrosse ranked **#28 nationally** (MaxPreps) and **#1 in North Carolina** in 2025–26,
+  up from #186 in 2024–25.
+  https://www.maxpreps.com/nc/charlotte/charlotte-catholic-cougars/lacrosse/25-26/
+- Football ranked **#6 in North Carolina Division 6A** on MaxPreps, 2025–26.
+  https://www.maxpreps.com/nc/charlotte/charlotte-catholic-cougars/football/25-26/
 - **Will Hartman** — Charlotte Observer golfer of the year.
 - **Mason Poveromo** — named athlete recognition.
 

@@ -588,9 +588,11 @@ derived from this table and nothing else.
 
 ## National recognition
 
-- Boys lacrosse ranked **#28 nationally** (MaxPreps) and **#1 in North Carolina**, up from
- #186.
-- Football ranked **#4 in 6A**.
+- Boys lacrosse ranked **#28 nationally** (MaxPreps) and **#1 in North Carolina** in 2025–26,
+ up from #186 in 2024–25.
+ https://www.maxpreps.com/nc/charlotte/charlotte-catholic-cougars/lacrosse/25-26/
+- Football ranked **#6 in North Carolina Division 6A** on MaxPreps, 2025–26.
+ https://www.maxpreps.com/nc/charlotte/charlotte-catholic-cougars/football/25-26/
 - **Will Hartman** — Charlotte Observer golfer of the year.
 - **Mason Poveromo** — named athlete recognition.
 
@@ -669,6 +671,25 @@ superseded. By the user's ruling of 2026-12-06 (plan consistency8, PD-X1), Provi
 now reads 27–5 (MaxPreps), and its bar reads 75–21 (.781). The 24–7 is from Providence Day's
 Win-Loss Records PDF, citing HighSchoolOT's 2025 bracket; the two sources disagree, and by the
 user's ruling MaxPreps wins. Nothing on this school's card changes.
+
+### Re-verification 2026-12-07 (plan consistency9, self-scan)
+
+The card's two rank lines ("National recognition" above) carry no season and no ranker for
+football. MaxPreps team pages read by curl (HTTP 200), 2026-12-07; values are the page's embedded
+ranking objects (`contextName`, `rank`), verbatim:
+
+- https://www.maxpreps.com/nc/charlotte/charlotte-catholic-cougars/lacrosse/25-26/ :
+ "National" 28 · "North Carolina" 1 · "North Carolina Division 1A-6A" 1 · "Charlotte" 1.
+- https://www.maxpreps.com/nc/charlotte/charlotte-catholic-cougars/lacrosse/24-25/ :
+ "National" 186 · "North Carolina" 8 · "North Carolina Division 4A - West" 3 · "Charlotte" 3.
+ So "#28 … up from #186" is MaxPreps 2025–26 against 2024–25.
+- https://www.maxpreps.com/nc/charlotte/charlotte-catholic-cougars/football/25-26/ :
+ "National" 639 · "North Carolina" 35 · "North Carolina Division 6A" 6 · "Charlotte" 20.
+- https://www.maxpreps.com/nc/charlotte/charlotte-catholic-cougars/football/24-25/ :
+ "North Carolina" 17 · "North Carolina Class 4A West" 8 · "Charlotte" 12.
+
+No MaxPreps season shows football at #4 in 6A. The "#4 in 6A" line above has no recorded source
+or date; its origin is undetermined (possibly an in-season poll).
 
 
 ---
@@ -1064,7 +1085,11 @@ Every row a school on Charlotte Catholic's table needs in `CUP_RECORDS`, all NCH
 - https://www.highschoolot.com/story/these-class-of-2026-north-carolina-players-are-committed-to-out-of-state-division-i-schools/21559634/
 - https://www.maxpreps.com/nc/charlotte/charlotte-catholic-cougars/<sport>/<yy-yy>/roster/
 - https://www.maxpreps.com/nc/charlotte/charlotte-catholic-cougars/football/
+- https://www.maxpreps.com/nc/charlotte/charlotte-catholic-cougars/football/24-25/
+- https://www.maxpreps.com/nc/charlotte/charlotte-catholic-cougars/football/25-26/
 - https://www.maxpreps.com/nc/charlotte/charlotte-catholic-cougars/football/25-26/schedule/
+- https://www.maxpreps.com/nc/charlotte/charlotte-catholic-cougars/lacrosse/24-25/
+- https://www.maxpreps.com/nc/charlotte/charlotte-catholic-cougars/lacrosse/25-26/
 - https://www.maxpreps.com/nc/charlotte/charlotte-catholic-cougars/{lacrosse,baseball,football}/history/
 - https://www.nchsaa.org/2020-2021-3a-football-championship-recap-charlotte-catholic-defense-shines-14-7-win/
 - https://www.nchsaa.org/2020-2021-nchsaa-womens-individual-tennis-state-championship-wraps/

@@ -49,7 +49,7 @@ const TRI_M_NEWS =
 export const providenceDay: ClubsProgram = {
   affinity: {
     headline:
-      'Nine Upper School affinity groups, each with a documented founding year. There are also Middle and Lower School groups, faculty and alumni networks, and three parent groups. All of them sit under a staffed DEI office.',
+      'Nine Upper School affinity groups, each with a documented founding year. There are also Middle and Lower School groups, faculty and alumni networks, three parent groups and a Parents’ Association committee. All of them sit under a staffed DEI office.',
     subhead:
       'An unusually deep affinity structure, built out from 1995 onward and named on the school’s earlier DEI pages. The live site no longer lists it, and the 2025–26 club list names a slightly different nine.',
     umbrella: {
@@ -113,7 +113,7 @@ export const providenceDay: ClubsProgram = {
 
   service: {
     headline:
-      'The first independent school in the country to host a Children’s Defense Fund Freedom School — and still the only one running it every summer.',
+      'A Children’s Defense Fund Freedom School, hosted every summer.',
     subhead:
       'Service here is measured and externally recognized: thousands of logged hours, national volunteer awards, and a global network membership only one other school in the state holds.',
     programs: [
@@ -122,7 +122,7 @@ export const providenceDay: ClubsProgram = {
         valueLabel: 'scholars each summer · since 2012',
         name: 'Providence Day Freedom School',
         detail:
-          'A summer literacy program for K–8 Charlotte scholars, run with Freedom School Partners. Providence Day was the first independent school in the country to host a CDF Freedom School. It is still the only one hosting a program every summer. The school community collects supplies for all 18 Charlotte sites.',
+          'A summer literacy program for K–8 Charlotte scholars, run with Freedom School Partners. Providence Day hosts a CDF Freedom School program every summer. The school community collects supplies for all 18 Charlotte sites.',
         source: { label: 'Freedom School', url: FREEDOM_SCHOOL },
       },
       {

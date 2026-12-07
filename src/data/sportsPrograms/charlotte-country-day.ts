@@ -282,7 +282,7 @@ export const charlotteCountryDay: SportsProgram = {
     realityCheck:
       'Swimming is clearly the biggest source of Power 4 commits: five of nine P4 commits, and every 2026 P4 signee. Football and basketball, the sports that dominate national recruiting coverage, produced one D1 commit each across three classes. For most Country Day families, the pipeline runs through Olympic sports like swimming and track, and racquet sports like tennis. It leads into academically selective programs. For most families, the pipeline does not run through football and basketball.',
     rankedRecruits:
-      'No Country Day athlete appears in a national top-100 composite for football or basketball in the classes on this card. That is consistent with a school whose best athletes compete in swimming, tennis and distance running, which those databases do not rank. But the school holds 7 of the 22 NCISAA Division I state swimming records, more than any other school in the division. The school also produced 13 USA Swimming All-American nominations from eight swimmers in a single state meet.',
+      'No Country Day athlete appears in a national top-100 composite for football or basketball in the classes on this card. That is consistent with a school whose best athletes compete in swimming, tennis and distance running, which those databases do not rank. But the school holds 7 of the 22 NCISAA Division I state swimming records. The school also produced 13 USA Swimming All-American nominations from eight swimmers in a single state meet.',
     roster: [
       { cls: "'26", name: 'Taylor Klein', sport: 'Swimming', college: 'Stanford', conf: 'ACC', level: 'P4' },
       { cls: "'26", name: 'Santiago Alzate-Celin', sport: 'Swimming', college: 'Florida', conf: 'SEC', level: 'P4' },
@@ -406,7 +406,7 @@ export const charlotteCountryDay: SportsProgram = {
       },
       {
         label: 'Swimming records & All-Americans',
-        text: 'Country Day holds 7 of the 22 NCISAA Division I state swimming records, more than any other school in the division. The school also produced 13 USA Swimming All-American nominations from eight swimmers in a single state meet.',
+        text: 'Country Day holds 7 of the 22 NCISAA Division I state swimming records. The school also produced 13 USA Swimming All-American nominations from eight swimmers in a single state meet.',
         tag: 'National',
       },
       {
@@ -502,7 +502,7 @@ export const charlotteCountryDay: SportsProgram = {
     headline:
       'A $30.5M athletics build opened in 2022 — a 700-seat natatorium and a 1,200-seat performance gym — anchored by an OrthoCarolina sports-medicine partnership.',
     subhead:
-      'Five named certified athletic trainers across two campuses, an unusually large staff for a high school.',
+      'Five named certified athletic trainers across two campuses.',
     photos: [
       {
         src: '/facilities/charlotte-country-day-belk-stadium.jpg',

@@ -620,7 +620,7 @@ export const charlotteChristian: InternationalTravelProgram = {
       strong:
         "Charlotte Christian's travel runs through long-standing mission and service partners, above all SCORE International in the Dominican Republic.",
       muted:
-        'At home, the Upper School has a Model UN club, and in 2010–11 it sent the largest delegation of any school in the nation to Harvard Model Congress.',
+        'At home, the Upper School has a Model UN club, and in 2010–11 it sent a delegation to Harvard Model Congress.',
     },
     ledgerTitle: 'SCORE International trips on record',
     conferences: [
@@ -656,7 +656,7 @@ export const charlotteChristian: InternationalTravelProgram = {
       },
       {
         label: 'Harvard Model Congress',
-        text: 'In 2010–11, 43 juniors and seniors made up the largest delegation of any school in the nation, in the school\'s eighth year there.',
+        text: 'In 2010–11, 43 juniors and seniors made up the school\'s delegation, in its eighth year there.',
       },
       {
         label: 'Academic WorldQuest',
@@ -712,7 +712,7 @@ export const charlotteChristian: InternationalTravelProgram = {
       {
         year: '2010–11',
         title: 'Harvard Model Congress',
-        text: 'The largest delegation of any school in the nation.',
+        text: '43 juniors and seniors made up the school’s delegation.',
       },
       {
         year: '2013–14',

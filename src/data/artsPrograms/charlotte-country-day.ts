@@ -341,11 +341,11 @@ export const charlotteCountryDay: ArtsProgram = {
       },
       {
         label: 'Two wet darkrooms',
-        text: 'almost no peer K–12 program still runs film. Two darkrooms, a ceramics studio with wheels and kilns, and sculpture in glass and metal mean the material side of art survives here.',
+        text: 'the program still runs film. Two darkrooms, a ceramics studio with wheels and kilns, and sculpture in glass and metal mean the material side of art survives here.',
       },
       {
         label: 'A genuine dual AP-and-IB ceiling',
-        text: 'students can top out via AP (Sculpture, Music Theory) or IB (Theatre Arts, art courses). Most competitors offer one framework, not both.',
+        text: 'students can top out via AP (Sculpture, Music Theory) or IB (Theatre Arts, art courses).',
       },
       {
         label: 'Externally validated theatre at the highest level',

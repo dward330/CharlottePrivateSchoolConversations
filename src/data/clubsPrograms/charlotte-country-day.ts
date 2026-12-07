@@ -40,7 +40,7 @@ export const charlotteCountryDay: ClubsProgram = {
     headline:
       'Fifteen affinity groups enumerated across all three divisions — every one open to all students — under a single umbrella forum, with a student leadership corps behind it.',
     subhead:
-      'A more developed structure than most peer schools publish, running from first grade through twelfth and extending to parents.',
+      'A developed structure, running from first grade through twelfth and extending to parents.',
     umbrella: {
       name: 'Diversity Awareness Forum (DAF)',
       detail:
