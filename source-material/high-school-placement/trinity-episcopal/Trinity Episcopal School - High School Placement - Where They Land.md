@@ -357,3 +357,14 @@ It is transcribed here for provenance completeness only.
 - Winthrop University
 - Wofford College *
 - Xavier of Louisiana
+
+## Method
+
+### Re-verification 2026-12-07 (plan consistency10, self-scan)
+
+- Fetched https://resources.finalsite.net/images/v1790266877/tescharlotteorg/jraele9yxiqjc8nohifm/26-27SchoolProfile.pdf
+  (2 pages, read with `pdftotext -layout`). The destination list still prints the entry verbatim as
+  "Hickory Grove Christian Academy *". That school's own site and its Niche card name it
+  "Hickory Grove Christian School" (see `_shared/High School Destinations.md`). The app shows
+  Trinity's wording as the canonical name and links it to the `hickory-grove-christian` dossier,
+  which is titled "Hickory Grove Christian School" (finding TRI-Z1).

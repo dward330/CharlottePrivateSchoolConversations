@@ -133,3 +133,11 @@ https://www.blumenthalarts.org/assets/doc/2025-Blumey-All-Nominees-and-Finalists
 lists "Gaston Day – Once Upon a Mattress" under "Best Direction", by text order and by position
 on the page. Best Ensemble is the category above it, and its six rows do not include Gaston Day.
 Every finalist role in the table was re-read and holds. No request was made to the site.
+
+### Re-verification 2026-12-07 (plan consistency10, self-scan)
+
+Fetched https://www.gastonday.org/arts/ (curl, HTTP 200, 2026-12-07). The visual-arts sentence
+reads today, verbatim: "Upper school students who choose to continue with art are trained in
+drawing, painting, ceramics, printmaking, and portfolio development." That is four media plus
+portfolio development. The Studio to Gallery card's "taught across five media" counts portfolio
+development as a medium (finding GD-Z1).
