@@ -601,6 +601,7 @@
         "carmel-christian:divisions[1].departments[4].courses[0].tag",
         "carmel-christian:divisions[1].departments[5].courses[0].tag",
         "carmel-christian:divisions[1].departments[7].courses[0].tag",
+        "carmel-christian:divisions[1].departments[7].courses[3].tag",
         "carmel-christian:divisions[1].departments[7].courses[6].tag",
         "carmel-christian:divisions[1].departments[8].courses[0].tag",
         "carmel-christian:divisions[1].departments[8].courses[1].tag",
@@ -676,6 +677,7 @@
         "carmel-christian:divisions[1].departments[3].courses[1].tag",
         "carmel-christian:divisions[1].departments[4].courses[1].tag",
         "carmel-christian:divisions[1].departments[5].courses[1].tag",
+        "carmel-christian:divisions[1].departments[8].courses[9].tag",
         "hickory-grove-christian:divisions[1].departments[0].courses[1].tag",
         "hickory-grove-christian:divisions[1].departments[1].courses[1].tag",
         "hickory-grove-christian:divisions[1].departments[2].courses[1].tag",
@@ -749,6 +751,9 @@
         "carmel-christian:divisions[1].departments[3].courses[2].tag",
         "carmel-christian:divisions[1].departments[4].courses[2].tag",
         "carmel-christian:divisions[1].departments[5].courses[2].tag",
+        "carmel-christian:divisions[1].departments[8].courses[6].tag",
+        "carmel-christian:divisions[1].departments[8].courses[7].tag",
+        "carmel-christian:divisions[1].departments[8].courses[10].tag",
         "hickory-grove-christian:divisions[1].departments[0].courses[2].tag",
         "hickory-grove-christian:divisions[1].departments[1].courses[2].tag",
         "hickory-grove-christian:divisions[1].departments[2].courses[2].tag",
@@ -941,7 +946,7 @@
         "charlotte-latin:divisions[1].departments[2].courses[1].tag",
         "cannon:divisions[1].departments[1].courses[1].tag",
         "davidson-day:divisions[1].departments[0].courses[3].tag",
-        "carmel-christian:divisions[1].departments[8].courses[8].tag"
+        "carmel-christian:divisions[1].departments[8].courses[5].tag"
       ]
     },
     {
@@ -977,15 +982,12 @@
         "davidson-day:divisions[1].departments[0].courses[6].tag",
         "davidson-day:divisions[1].departments[1].courses[1].tag",
         "carmel-christian:divisions[1].departments[2].courses[3].tag",
-        "carmel-christian:divisions[1].departments[6].courses[1].tag",
         "carmel-christian:divisions[1].departments[7].courses[1].tag",
-        "carmel-christian:divisions[1].departments[7].courses[5].tag",
+        "carmel-christian:divisions[1].departments[7].courses[4].tag",
         "carmel-christian:divisions[1].departments[7].courses[7].tag",
         "carmel-christian:divisions[1].departments[7].courses[9].tag",
-        "carmel-christian:divisions[1].departments[8].courses[5].tag",
-        "carmel-christian:divisions[1].departments[8].courses[6].tag",
-        "carmel-christian:divisions[1].departments[8].courses[7].tag",
-        "carmel-christian:divisions[1].departments[8].courses[9].tag",
+        "carmel-christian:divisions[1].departments[8].courses[3].tag",
+        "carmel-christian:divisions[1].departments[8].courses[8].tag",
         "hickory-grove-christian:divisions[1].departments[5].courses[1].tag",
         "hickory-grove-christian:divisions[1].departments[5].courses[2].tag",
         "hickory-grove-christian:divisions[1].departments[5].courses[3].tag",
@@ -1470,11 +1472,10 @@
         "covenant-day:divisions[1].departments[3].courses[6].tag",
         "carmel-christian:divisions[1].departments[6].courses[0].tag",
         "carmel-christian:divisions[1].departments[7].courses[2].tag",
-        "carmel-christian:divisions[1].departments[7].courses[3].tag",
-        "carmel-christian:divisions[1].departments[7].courses[4].tag",
+        "carmel-christian:divisions[1].departments[7].courses[5].tag",
         "carmel-christian:divisions[1].departments[7].courses[8].tag",
-        "carmel-christian:divisions[1].departments[8].courses[3].tag",
         "carmel-christian:divisions[1].departments[8].courses[4].tag",
+        "carmel-christian:divisions[1].departments[8].courses[11].tag",
         "hickory-grove-christian:divisions[1].departments[7].courses[0].tag",
         "trinity-episcopal:divisions[1].departments[3].courses[0].tag",
         "trinity-episcopal:divisions[1].departments[3].courses[1].tag",
@@ -2102,7 +2103,6 @@
         "providence-day:divisions[2].departments[0].courses[3].title",
         "charlotte-christian:divisions[2].departments[1].courses[12].title",
         "charlotte-country-day:divisions[2].departments[0].courses[8].title",
-        "carmel-christian:divisions[1].departments[8].courses[7].title",
         "hickory-grove-christian:divisions[0].departments[11].courses[5].title",
         "gaston-day:divisions[1].departments[7].courses[4].title"
       ]
@@ -4387,6 +4387,7 @@
       "of": "0a9bd0ea",
       "at": [
         "providence-day:divisions[2].departments[8].courses[7].title",
+        "carmel-christian:divisions[1].departments[7].courses[8].title",
         "hickory-grove-christian:divisions[1].departments[6].courses[7].title"
       ]
     },
@@ -7694,8 +7695,8 @@
       ]
     },
     {
-      "t": "कक्षा 5: Global Knights, Leadership और Study Skills · कक्षा 6: Public Speaking और Study Skills · कक्षा 7–8: Game Changers, Kingdom Council, Multicultural Studies, Speech & Debate, Study Hall और The 24/7 Project।",
-      "of": "e3a26052",
+      "t": "कक्षा 5: Global Knights, Leadership और Study Skills · कक्षा 6: Public Speaking और Study Skills · कक्षा 7–8: Game Changers, Kingdom Council (कक्षा 8), Multicultural Studies, Speech & Debate, Study Hall और The 24/7 Project।",
+      "of": "4895c930",
       "at": [
         "charlotte-christian:divisions[1].departments[5].courses[2].description"
       ]
@@ -9284,8 +9285,7 @@
       "of": "3ef991bc",
       "at": [
         "charlotte-christian:divisions[2].departments[7].courses[23].title",
-        "covenant-day:divisions[0].departments[6].courses[11].title",
-        "carmel-christian:divisions[1].departments[7].courses[2].title"
+        "covenant-day:divisions[0].departments[6].courses[11].title"
       ]
     },
     {
@@ -9868,7 +9868,7 @@
       "of": "7e263085",
       "at": [
         "charlotte-catholic:divisions[0].departments[1].courses[3].title",
-        "carmel-christian:divisions[1].departments[8].courses[4].title"
+        "carmel-christian:divisions[1].departments[8].courses[11].title"
       ]
     },
     {
@@ -20071,7 +20071,7 @@
       "of": "fdcc7b94",
       "at": [
         "carmel-christian:divisions[0].departments[7].courses[7].title",
-        "carmel-christian:divisions[1].departments[7].courses[5].title"
+        "carmel-christian:divisions[1].departments[7].courses[4].title"
       ]
     },
     {
@@ -20258,8 +20258,8 @@
       ]
     },
     {
-      "t": "Middle School अपनी नामित-कोर्स सूची अपने पाठ्यक्रम पेज पर प्रकाशित करता है — एक पूर्ण शैक्षणिक core और साथ ही असामान्य रूप से व्यापक वैकल्पिक कोर्सों की सूची — और यह पेज 2024-25 Middle School Curriculum Guide से लिंक करता है।",
-      "of": "84a9097e",
+      "t": "एक पूर्ण शैक्षणिक core और साथ ही वैकल्पिक कोर्सों की व्यापक सूची। core 2024-25 Middle School Curriculum Guide पर आधारित है। वैकल्पिक कोर्स स्कूल के 2026–27 Middle School Electives पेज पर आधारित हैं।",
+      "of": "ca52368a",
       "at": [
         "carmel-christian:divisions[1].teaser"
       ]
@@ -20561,24 +20561,10 @@
       ]
     },
     {
-      "t": "middle-school physical education।",
-      "of": "4c1798bc",
+      "t": "middle-school physical education। PE यूनिफ़ॉर्म ज़रूरी है।",
+      "of": "a186f0c7",
       "at": [
         "carmel-christian:divisions[1].departments[6].courses[0].description"
-      ]
-    },
-    {
-      "t": "Pilates",
-      "of": "f5faf1d7",
-      "at": [
-        "carmel-christian:divisions[1].departments[6].courses[1].title"
-      ]
-    },
-    {
-      "t": "Pilates में एक physical-activity elective।",
-      "of": "957044f3",
-      "at": [
-        "carmel-christian:divisions[1].departments[6].courses[1].description"
       ]
     },
     {
@@ -20617,43 +20603,50 @@
       ]
     },
     {
-      "t": "digital photography में एक visual-art elective।",
-      "of": "1d559efd",
+      "t": "Middle School Band",
+      "of": "720dc0bb",
+      "at": [
+        "carmel-christian:divisions[1].departments[7].courses[2].title"
+      ]
+    },
+    {
+      "t": "middle-school band। कोई ऑडिशन नहीं; शुरुआती छात्रों को साल शुरू होने से पहले वाद्य-यंत्र दिलाया जाता है।",
+      "of": "d0c2be53",
       "at": [
         "carmel-christian:divisions[1].departments[7].courses[2].description"
+      ]
+    },
+    {
+      "t": "Ignite the Sound",
+      "of": "3b674573",
+      "at": [
+        "carmel-christian:divisions[1].departments[7].courses[3].title"
+      ]
+    },
+    {
+      "t": "कक्षा 6 का एक संगीत elective। कोई ऑडिशन नहीं।",
+      "of": "bafbef96",
+      "at": [
+        "carmel-christian:divisions[1].departments[7].courses[3].description"
+      ]
+    },
+    {
+      "t": "middle school का praise band। ऑडिशन ज़रूरी है।",
+      "of": "dc90abe3",
+      "at": [
+        "carmel-christian:divisions[1].departments[7].courses[4].description"
       ]
     },
     {
       "t": "Carmel Christian Choir",
       "of": "b73a7251",
       "at": [
-        "carmel-christian:divisions[1].departments[7].courses[3].title"
+        "carmel-christian:divisions[1].departments[7].courses[5].title"
       ]
     },
     {
-      "t": "middle-school choir।",
-      "of": "73f4053b",
-      "at": [
-        "carmel-christian:divisions[1].departments[7].courses[3].description"
-      ]
-    },
-    {
-      "t": "Middle School Band",
-      "of": "720dc0bb",
-      "at": [
-        "carmel-christian:divisions[1].departments[7].courses[4].title"
-      ]
-    },
-    {
-      "t": "middle-school band।",
-      "of": "8169abbb",
-      "at": [
-        "carmel-christian:divisions[1].departments[7].courses[4].description"
-      ]
-    },
-    {
-      "t": "middle school का praise band।",
-      "of": "c0bfd0cb",
+      "t": "middle-school choir। कोई ऑडिशन नहीं।",
+      "of": "4cbefee1",
       "at": [
         "carmel-christian:divisions[1].departments[7].courses[5].description"
       ]
@@ -20666,8 +20659,8 @@
       ]
     },
     {
-      "t": "प्रवेश-स्तरीय theatre elective।",
-      "of": "3c5c33c8",
+      "t": "प्रवेश-स्तरीय theatre elective। कोई ऑडिशन नहीं।",
+      "of": "edbcacf0",
       "at": [
         "carmel-christian:divisions[1].departments[7].courses[6].description"
       ]
@@ -20680,22 +20673,15 @@
       ]
     },
     {
-      "t": "जारी रहने वाली theatre elective।",
-      "of": "bd2514be",
+      "t": "जारी रहने वाली theatre elective। कोई ऑडिशन नहीं।",
+      "of": "b428bd66",
       "at": [
         "carmel-christian:divisions[1].departments[7].courses[7].description"
       ]
     },
     {
-      "t": "Dance Foundations",
-      "of": "14c87ae2",
-      "at": [
-        "carmel-christian:divisions[1].departments[7].courses[8].title"
-      ]
-    },
-    {
-      "t": "एक movement/dance elective।",
-      "of": "fa07088e",
+      "t": "एक musical-theatre elective। कोई ऑडिशन नहीं।",
+      "of": "0c5a1605",
       "at": [
         "carmel-christian:divisions[1].departments[7].courses[8].description"
       ]
@@ -20708,8 +20694,8 @@
       ]
     },
     {
-      "t": "रंगमंच का एक वैकल्पिक कोर्स।",
-      "of": "a751a3a4",
+      "t": "रंगमंच का एक वैकल्पिक कोर्स। कोई ऑडिशन नहीं।",
+      "of": "de6b7034",
       "at": [
         "carmel-christian:divisions[1].departments[7].courses[9].description"
       ]
@@ -20722,86 +20708,82 @@
       ]
     },
     {
-      "t": "Life Skills",
-      "of": "42a28f27",
-      "at": [
-        "carmel-christian:divisions[1].departments[8].courses[0].title",
-        "hickory-grove-christian:divisions[1].departments[5].name"
-      ]
-    },
-    {
-      "t": "एक सेमेस्टर-भर की core-content elective।",
-      "of": "96ef82f9",
-      "at": [
-        "carmel-christian:divisions[1].departments[8].courses[0].description",
-        "carmel-christian:divisions[1].departments[8].courses[1].description",
-        "carmel-christian:divisions[1].departments[8].courses[2].description",
-        "carmel-christian:divisions[1].departments[8].courses[3].description",
-        "carmel-christian:divisions[1].departments[8].courses[6].description"
-      ]
-    },
-    {
       "t": "News and Media Production",
       "of": "4e51251a",
+      "at": [
+        "carmel-christian:divisions[1].departments[8].courses[0].title"
+      ]
+    },
+    {
+      "t": "एक सेमेस्टर-भर की news और media elective।",
+      "of": "6c241ce8",
+      "at": [
+        "carmel-christian:divisions[1].departments[8].courses[0].description"
+      ]
+    },
+    {
+      "t": "Learning CAD through Tinkercad",
+      "of": "2f99b427",
       "at": [
         "carmel-christian:divisions[1].departments[8].courses[1].title"
       ]
     },
     {
-      "t": "Sports Science",
-      "of": "fc8053b4",
+      "t": "computer-aided design में एक सेमेस्टर-भर की elective।",
+      "of": "97e7d65c",
+      "at": [
+        "carmel-christian:divisions[1].departments[8].courses[1].description"
+      ]
+    },
+    {
+      "t": "STEM - Computer Science for Innovators and Thinkers",
+      "of": "0886c623",
       "at": [
         "carmel-christian:divisions[1].departments[8].courses[2].title"
       ]
     },
     {
-      "t": "Problem Solvers",
-      "of": "a33fe80c",
+      "t": "एक सेमेस्टर-भर की computer-science elective।",
+      "of": "d10e2c0c",
+      "at": [
+        "carmel-christian:divisions[1].departments[8].courses[2].description"
+      ]
+    },
+    {
+      "t": "STEM - Exploring Design Technology",
+      "of": "2ea1c597",
       "at": [
         "carmel-christian:divisions[1].departments[8].courses[3].title"
       ]
     },
     {
-      "t": "एक निगरानी-सहित अध्ययन अवधि।",
-      "of": "ef14b196",
+      "t": "एक सेमेस्टर-भर की design-technology elective।",
+      "of": "1351b4f3",
+      "at": [
+        "carmel-christian:divisions[1].departments[8].courses[3].description"
+      ]
+    },
+    {
+      "t": "Coding",
+      "of": "606d7627",
+      "at": [
+        "carmel-christian:divisions[1].departments[8].courses[4].title",
+        "hickory-grove-christian:divisions[0].departments[9].courses[0].title",
+        "hickory-grove-christian:divisions[1].departments[7].courses[2].title"
+      ]
+    },
+    {
+      "t": "एक सेमेस्टर-भर की coding elective।",
+      "of": "47c201e8",
       "at": [
         "carmel-christian:divisions[1].departments[8].courses[4].description"
-      ]
-    },
-    {
-      "t": "STEM",
-      "of": "b79768d8",
-      "at": [
-        "carmel-christian:divisions[1].departments[8].courses[5].title",
-        "carmel-christian:divisions[2].departments[1].courses[5].title"
-      ]
-    },
-    {
-      "t": "एक सेमेस्टर-भर की STEM elective।",
-      "of": "35ba6f27",
-      "at": [
-        "carmel-christian:divisions[1].departments[8].courses[5].description"
-      ]
-    },
-    {
-      "t": "Food Traveler",
-      "of": "4eea3bf4",
-      "at": [
-        "carmel-christian:divisions[1].departments[8].courses[6].title"
-      ]
-    },
-    {
-      "t": "एक सेमेस्टर-भर की writing elective।",
-      "of": "da27b498",
-      "at": [
-        "carmel-christian:divisions[1].departments[8].courses[7].description"
       ]
     },
     {
       "t": "Christian Leadership",
       "of": "7dddde73",
       "at": [
-        "carmel-christian:divisions[1].departments[8].courses[8].title",
+        "carmel-christian:divisions[1].departments[8].courses[5].title",
         "hickory-grove-christian:divisions[1].departments[8].courses[4].title"
       ]
     },
@@ -20809,21 +20791,84 @@
       "t": "एक सेमेस्टर-भर की leadership elective।",
       "of": "a3aca2f1",
       "at": [
+        "carmel-christian:divisions[1].departments[8].courses[5].description"
+      ]
+    },
+    {
+      "t": "Young Men - Bible Study",
+      "of": "f39c60b3",
+      "at": [
+        "carmel-christian:divisions[1].departments[8].courses[6].title"
+      ]
+    },
+    {
+      "t": "कक्षा 8 के लड़कों के लिए एक सेमेस्टर-भर का Bible अध्ययन।",
+      "of": "5a434999",
+      "at": [
+        "carmel-christian:divisions[1].departments[8].courses[6].description"
+      ]
+    },
+    {
+      "t": "Young Ladies - Bible Study",
+      "of": "e0fd27dd",
+      "at": [
+        "carmel-christian:divisions[1].departments[8].courses[7].title"
+      ]
+    },
+    {
+      "t": "कक्षा 8 की लड़कियों के लिए एक सेमेस्टर-भर का Bible अध्ययन।",
+      "of": "b603ed51",
+      "at": [
+        "carmel-christian:divisions[1].departments[8].courses[7].description"
+      ]
+    },
+    {
+      "t": "Newspaper",
+      "of": "44969328",
+      "at": [
+        "carmel-christian:divisions[1].departments[8].courses[8].title"
+      ]
+    },
+    {
+      "t": "एक सेमेस्टर-भर की newspaper elective।",
+      "of": "2533be57",
+      "at": [
         "carmel-christian:divisions[1].departments[8].courses[8].description"
       ]
     },
     {
-      "t": "Exploring Design Technology",
-      "of": "89b701af",
+      "t": "STEM - Science of Technology",
+      "of": "98599ccc",
       "at": [
         "carmel-christian:divisions[1].departments[8].courses[9].title"
       ]
     },
     {
-      "t": "एक सेमेस्टर-भर की design-technology elective।",
-      "of": "1351b4f3",
+      "t": "एक सेमेस्टर-भर की STEM elective।",
+      "of": "35ba6f27",
       "at": [
         "carmel-christian:divisions[1].departments[8].courses[9].description"
+      ]
+    },
+    {
+      "t": "STEM - Medical Detectives",
+      "of": "d8cbb99c",
+      "at": [
+        "carmel-christian:divisions[1].departments[8].courses[10].title"
+      ]
+    },
+    {
+      "t": "चिकित्सा विज्ञान में एक सेमेस्टर-भर की STEM elective।",
+      "of": "bc40254f",
+      "at": [
+        "carmel-christian:divisions[1].departments[8].courses[10].description"
+      ]
+    },
+    {
+      "t": "एक निगरानी-सहित अध्ययन अवधि।",
+      "of": "ef14b196",
+      "at": [
+        "carmel-christian:divisions[1].departments[8].courses[11].description"
       ]
     },
     {
@@ -20956,6 +21001,13 @@
       "of": "93e50e16",
       "at": [
         "carmel-christian:divisions[2].departments[1].courses[4].description"
+      ]
+    },
+    {
+      "t": "STEM",
+      "of": "b79768d8",
+      "at": [
+        "carmel-christian:divisions[2].departments[1].courses[5].title"
       ]
     },
     {
@@ -22128,14 +22180,6 @@
       ]
     },
     {
-      "t": "Coding",
-      "of": "606d7627",
-      "at": [
-        "hickory-grove-christian:divisions[0].departments[9].courses[0].title",
-        "hickory-grove-christian:divisions[1].departments[7].courses[2].title"
-      ]
-    },
-    {
       "t": "HTML5, CSS3 और JavaScript में शून्य से इंटरैक्टिव वेब पेज बनाना, जिसमें सुगम्यता, प्रदर्शन और डीबगिंग शामिल हैं।",
       "of": "60dedf6a",
       "at": [
@@ -22630,6 +22674,13 @@
       "of": "8af0ac45",
       "at": [
         "hickory-grove-christian:divisions[1].departments[4].courses[2].description"
+      ]
+    },
+    {
+      "t": "Life Skills",
+      "of": "42a28f27",
+      "at": [
+        "hickory-grove-christian:divisions[1].departments[5].name"
       ]
     },
     {

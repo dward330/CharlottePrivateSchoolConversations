@@ -651,6 +651,7 @@
         "carmel-christian:divisions[1].departments[4].courses[0].tag",
         "carmel-christian:divisions[1].departments[5].courses[0].tag",
         "carmel-christian:divisions[1].departments[7].courses[0].tag",
+        "carmel-christian:divisions[1].departments[7].courses[3].tag",
         "carmel-christian:divisions[1].departments[7].courses[6].tag",
         "carmel-christian:divisions[1].departments[8].courses[0].tag",
         "carmel-christian:divisions[1].departments[8].courses[1].tag",
@@ -729,6 +730,7 @@
         "carmel-christian:divisions[1].departments[3].courses[1].tag",
         "carmel-christian:divisions[1].departments[4].courses[1].tag",
         "carmel-christian:divisions[1].departments[5].courses[1].tag",
+        "carmel-christian:divisions[1].departments[8].courses[9].tag",
         "hickory-grove-christian:divisions[1].departments[0].courses[1].tag",
         "hickory-grove-christian:divisions[1].departments[1].courses[1].tag",
         "hickory-grove-christian:divisions[1].departments[2].courses[1].tag",
@@ -805,6 +807,9 @@
         "carmel-christian:divisions[1].departments[3].courses[2].tag",
         "carmel-christian:divisions[1].departments[4].courses[2].tag",
         "carmel-christian:divisions[1].departments[5].courses[2].tag",
+        "carmel-christian:divisions[1].departments[8].courses[6].tag",
+        "carmel-christian:divisions[1].departments[8].courses[7].tag",
+        "carmel-christian:divisions[1].departments[8].courses[10].tag",
         "hickory-grove-christian:divisions[1].departments[0].courses[2].tag",
         "hickory-grove-christian:divisions[1].departments[1].courses[2].tag",
         "hickory-grove-christian:divisions[1].departments[2].courses[2].tag",
@@ -1003,7 +1008,7 @@
         "charlotte-latin:divisions[1].departments[2].courses[1].tag",
         "cannon:divisions[1].departments[1].courses[1].tag",
         "davidson-day:divisions[1].departments[0].courses[3].tag",
-        "carmel-christian:divisions[1].departments[8].courses[8].tag"
+        "carmel-christian:divisions[1].departments[8].courses[5].tag"
       ],
       "t": "Gr 6–7"
     },
@@ -1042,15 +1047,12 @@
         "davidson-day:divisions[1].departments[0].courses[6].tag",
         "davidson-day:divisions[1].departments[1].courses[1].tag",
         "carmel-christian:divisions[1].departments[2].courses[3].tag",
-        "carmel-christian:divisions[1].departments[6].courses[1].tag",
         "carmel-christian:divisions[1].departments[7].courses[1].tag",
-        "carmel-christian:divisions[1].departments[7].courses[5].tag",
+        "carmel-christian:divisions[1].departments[7].courses[4].tag",
         "carmel-christian:divisions[1].departments[7].courses[7].tag",
         "carmel-christian:divisions[1].departments[7].courses[9].tag",
-        "carmel-christian:divisions[1].departments[8].courses[5].tag",
-        "carmel-christian:divisions[1].departments[8].courses[6].tag",
-        "carmel-christian:divisions[1].departments[8].courses[7].tag",
-        "carmel-christian:divisions[1].departments[8].courses[9].tag",
+        "carmel-christian:divisions[1].departments[8].courses[3].tag",
+        "carmel-christian:divisions[1].departments[8].courses[8].tag",
         "hickory-grove-christian:divisions[1].departments[5].courses[1].tag",
         "hickory-grove-christian:divisions[1].departments[5].courses[2].tag",
         "hickory-grove-christian:divisions[1].departments[5].courses[3].tag",
@@ -1585,11 +1587,10 @@
         "covenant-day:divisions[1].departments[3].courses[6].tag",
         "carmel-christian:divisions[1].departments[6].courses[0].tag",
         "carmel-christian:divisions[1].departments[7].courses[2].tag",
-        "carmel-christian:divisions[1].departments[7].courses[3].tag",
-        "carmel-christian:divisions[1].departments[7].courses[4].tag",
+        "carmel-christian:divisions[1].departments[7].courses[5].tag",
         "carmel-christian:divisions[1].departments[7].courses[8].tag",
-        "carmel-christian:divisions[1].departments[8].courses[3].tag",
         "carmel-christian:divisions[1].departments[8].courses[4].tag",
+        "carmel-christian:divisions[1].departments[8].courses[11].tag",
         "hickory-grove-christian:divisions[1].departments[7].courses[0].tag",
         "trinity-episcopal:divisions[1].departments[3].courses[0].tag",
         "trinity-episcopal:divisions[1].departments[3].courses[1].tag",
@@ -2285,7 +2286,6 @@
         "providence-day:divisions[2].departments[0].courses[3].title",
         "charlotte-christian:divisions[2].departments[1].courses[12].title",
         "charlotte-country-day:divisions[2].departments[0].courses[8].title",
-        "carmel-christian:divisions[1].departments[8].courses[7].title",
         "hickory-grove-christian:divisions[0].departments[11].courses[5].title",
         "gaston-day:divisions[1].departments[7].courses[4].title"
       ],
@@ -4840,6 +4840,7 @@
       "of": "0a9bd0ea",
       "at": [
         "providence-day:divisions[2].departments[8].courses[7].title",
+        "carmel-christian:divisions[1].departments[7].courses[8].title",
         "hickory-grove-christian:divisions[1].departments[6].courses[7].title"
       ],
       "t": "Teyat mizikal"
@@ -8544,12 +8545,12 @@
       "t": "Elektif Konpetans Pèsonèl"
     },
     {
-      "text": "Grade 5: Global Knights, Leadership, and Study Skills · Grade 6: Public Speaking and Study Skills · Grades 7–8: Game Changers, Kingdom Council, Multicultural Studies, Speech & Debate, Study Hall, and The 24/7 Project.",
-      "of": "e3a26052",
+      "text": "Grade 5: Global Knights, Leadership, and Study Skills · Grade 6: Public Speaking and Study Skills · Grades 7–8: Game Changers, Kingdom Council (grade 8), Multicultural Studies, Speech & Debate, Study Hall, and The 24/7 Project.",
+      "of": "4895c930",
       "at": [
         "charlotte-christian:divisions[1].departments[5].courses[2].description"
       ],
-      "t": "Grad 5: Global Knights, Leadership, ak Study Skills · Grad 6: Public Speaking ak Study Skills · Grad 7–8: Game Changers, Kingdom Council, Multicultural Studies, Speech & Debate, Study Hall, ak The 24/7 Project."
+      "t": "Grad 5: Global Knights, Leadership, ak Study Skills · Grad 6: Public Speaking ak Study Skills · Grad 7–8: Game Changers, Kingdom Council (grad 8), Multicultural Studies, Speech & Debate, Study Hall, ak The 24/7 Project."
     },
     {
       "text": "Language Arts & Life Fitness",
@@ -10351,8 +10352,7 @@
       "of": "3ef991bc",
       "at": [
         "charlotte-christian:divisions[2].departments[7].courses[23].title",
-        "covenant-day:divisions[0].departments[6].courses[11].title",
-        "carmel-christian:divisions[1].departments[7].courses[2].title"
+        "covenant-day:divisions[0].departments[6].courses[11].title"
       ],
       "t": "Digital Photography"
     },
@@ -11016,7 +11016,7 @@
       "of": "7e263085",
       "at": [
         "charlotte-catholic:divisions[0].departments[1].courses[3].title",
-        "carmel-christian:divisions[1].departments[8].courses[4].title"
+        "carmel-christian:divisions[1].departments[8].courses[11].title"
       ],
       "t": "Study Hall"
     },
@@ -22630,7 +22630,7 @@
       "of": "fdcc7b94",
       "at": [
         "carmel-christian:divisions[0].departments[7].courses[7].title",
-        "carmel-christian:divisions[1].departments[7].courses[5].title"
+        "carmel-christian:divisions[1].departments[7].courses[4].title"
       ],
       "t": "Ignite Praise Band"
     },
@@ -22844,12 +22844,12 @@
       "t": "Yon kou honors nan panse kretyen."
     },
     {
-      "text": "The Middle School publishes its own named-course list — a full academic core plus an unusually broad elective slate — on its curriculum page, which links the 2024-25 Middle School Curriculum Guide.",
-      "of": "84a9097e",
+      "text": "A full academic core plus a broad elective slate. The core follows the 2024-25 Middle School Curriculum Guide. The electives follow the school’s 2026–27 Middle School Electives page.",
+      "of": "ca52368a",
       "at": [
         "carmel-christian:divisions[1].teaser"
       ],
-      "t": "Middle School la pibliye pwòp lis kou ki gen non li — yon nwayo akademik konplè plis yon seri elektif ki laj yon fason ki pa abityèl — sou paj kourikoulòm li, ki gen yon lyen sou Middle School Curriculum Guide 2024-25 la."
+      "t": "Yon nwayo akademik konplè plis yon seri elektif ki laj. Nwayo a swiv Middle School Curriculum Guide 2024-25 la. Elektif yo swiv paj Middle School Electives 2026–27 lekòl la."
     },
     {
       "text": "Sixth Grade Bible",
@@ -23190,28 +23190,12 @@
       "t": "Physical Activity Electives"
     },
     {
-      "text": "Middle-school physical education.",
-      "of": "4c1798bc",
+      "text": "Middle-school physical education. A PE uniform is required.",
+      "of": "a186f0c7",
       "at": [
         "carmel-christian:divisions[1].departments[6].courses[0].description"
       ],
-      "t": "Edikasyon fizik middle-school."
-    },
-    {
-      "text": "Pilates",
-      "of": "f5faf1d7",
-      "at": [
-        "carmel-christian:divisions[1].departments[6].courses[1].title"
-      ],
-      "t": "Pilates"
-    },
-    {
-      "text": "A physical-activity elective in Pilates.",
-      "of": "957044f3",
-      "at": [
-        "carmel-christian:divisions[1].departments[6].courses[1].description"
-      ],
-      "t": "Yon elektif aktivite fizik nan Pilates."
+      "t": "Edikasyon fizik middle-school. Yo mande yon inifòm PE."
     },
     {
       "text": "Arts Electives",
@@ -23254,52 +23238,60 @@
       "t": "Elektif atizay vizyèl kontinye a."
     },
     {
-      "text": "A visual-art elective in digital photography.",
-      "of": "1d559efd",
+      "text": "Middle School Band",
+      "of": "720dc0bb",
+      "at": [
+        "carmel-christian:divisions[1].departments[7].courses[2].title"
+      ],
+      "t": "Middle School Band"
+    },
+    {
+      "text": "The middle-school band. No audition; beginners are fitted for an instrument before the year.",
+      "of": "d0c2be53",
       "at": [
         "carmel-christian:divisions[1].departments[7].courses[2].description"
       ],
-      "t": "Yon elektif atizay vizyèl nan fotografi dijital."
+      "t": "Band middle-school la. Pa gen odisyon; yo pare yon enstriman pou debitan yo anvan ane a."
+    },
+    {
+      "text": "Ignite the Sound",
+      "of": "3b674573",
+      "at": [
+        "carmel-christian:divisions[1].departments[7].courses[3].title"
+      ],
+      "t": "Ignite the Sound"
+    },
+    {
+      "text": "A sixth-grade music elective. No audition.",
+      "of": "bafbef96",
+      "at": [
+        "carmel-christian:divisions[1].departments[7].courses[3].description"
+      ],
+      "t": "Yon elektif mizik pou sizyèm ane. Pa gen odisyon."
+    },
+    {
+      "text": "The middle-school praise band. Audition required.",
+      "of": "dc90abe3",
+      "at": [
+        "carmel-christian:divisions[1].departments[7].courses[4].description"
+      ],
+      "t": "Band louwanj middle school la. Yo mande odisyon."
     },
     {
       "text": "Carmel Christian Choir",
       "of": "b73a7251",
       "at": [
-        "carmel-christian:divisions[1].departments[7].courses[3].title"
+        "carmel-christian:divisions[1].departments[7].courses[5].title"
       ],
       "t": "Carmel Christian Choir"
     },
     {
-      "text": "The middle-school choir.",
-      "of": "73f4053b",
-      "at": [
-        "carmel-christian:divisions[1].departments[7].courses[3].description"
-      ],
-      "t": "Koral middle-school la."
-    },
-    {
-      "text": "Middle School Band",
-      "of": "720dc0bb",
-      "at": [
-        "carmel-christian:divisions[1].departments[7].courses[4].title"
-      ],
-      "t": "Middle School Band"
-    },
-    {
-      "text": "The middle-school band.",
-      "of": "8169abbb",
-      "at": [
-        "carmel-christian:divisions[1].departments[7].courses[4].description"
-      ],
-      "t": "Band middle-school la."
-    },
-    {
-      "text": "The middle-school praise band.",
-      "of": "c0bfd0cb",
+      "text": "The middle-school choir. No audition.",
+      "of": "4cbefee1",
       "at": [
         "carmel-christian:divisions[1].departments[7].courses[5].description"
       ],
-      "t": "Band louwanj middle school la."
+      "t": "Koral middle-school la. Pa gen odisyon."
     },
     {
       "text": "Beginning Theatre",
@@ -23310,12 +23302,12 @@
       "t": "Beginning Theatre"
     },
     {
-      "text": "The entry theatre elective.",
-      "of": "3c5c33c8",
+      "text": "The entry theatre elective. No audition.",
+      "of": "edbcacf0",
       "at": [
         "carmel-christian:divisions[1].departments[7].courses[6].description"
       ],
-      "t": "Elektif teyat antre a."
+      "t": "Elektif teyat antre a. Pa gen odisyon."
     },
     {
       "text": "Theatre Arts",
@@ -23326,28 +23318,20 @@
       "t": "Theatre Arts"
     },
     {
-      "text": "The continuing theatre elective.",
-      "of": "bd2514be",
+      "text": "The continuing theatre elective. No audition.",
+      "of": "b428bd66",
       "at": [
         "carmel-christian:divisions[1].departments[7].courses[7].description"
       ],
-      "t": "Elektif teyat kontinye a."
+      "t": "Elektif teyat kontinye a. Pa gen odisyon."
     },
     {
-      "text": "Dance Foundations",
-      "of": "14c87ae2",
-      "at": [
-        "carmel-christian:divisions[1].departments[7].courses[8].title"
-      ],
-      "t": "Dance Foundations"
-    },
-    {
-      "text": "A movement/dance elective.",
-      "of": "fa07088e",
+      "text": "A musical-theatre elective. No audition.",
+      "of": "0c5a1605",
       "at": [
         "carmel-christian:divisions[1].departments[7].courses[8].description"
       ],
-      "t": "Yon elektif mouvman/dans."
+      "t": "Yon elektif teyat mizikal. Pa gen odisyon."
     },
     {
       "text": "Studio Theatre",
@@ -23358,12 +23342,12 @@
       "t": "Studio Theatre"
     },
     {
-      "text": "A theatre elective.",
-      "of": "a751a3a4",
+      "text": "A theatre elective. No audition.",
+      "of": "de6b7034",
       "at": [
         "carmel-christian:divisions[1].departments[7].courses[9].description"
       ],
-      "t": "Yon elektif teyat."
+      "t": "Yon elektif teyat. Pa gen odisyon."
     },
     {
       "text": "Core Content Electives",
@@ -23374,96 +23358,92 @@
       "t": "Core Content Electives"
     },
     {
-      "text": "Life Skills",
-      "of": "42a28f27",
-      "at": [
-        "carmel-christian:divisions[1].departments[8].courses[0].title",
-        "hickory-grove-christian:divisions[1].departments[5].name"
-      ],
-      "t": "Life Skills"
-    },
-    {
-      "text": "A semester-long core-content elective.",
-      "of": "96ef82f9",
-      "at": [
-        "carmel-christian:divisions[1].departments[8].courses[0].description",
-        "carmel-christian:divisions[1].departments[8].courses[1].description",
-        "carmel-christian:divisions[1].departments[8].courses[2].description",
-        "carmel-christian:divisions[1].departments[8].courses[3].description",
-        "carmel-christian:divisions[1].departments[8].courses[6].description"
-      ],
-      "t": "Yon elektif core-content ki dire yon semès."
-    },
-    {
       "text": "News and Media Production",
       "of": "4e51251a",
       "at": [
-        "carmel-christian:divisions[1].departments[8].courses[1].title"
+        "carmel-christian:divisions[1].departments[8].courses[0].title"
       ],
       "t": "News and Media Production"
     },
     {
-      "text": "Sports Science",
-      "of": "fc8053b4",
+      "text": "A semester-long news and media elective.",
+      "of": "6c241ce8",
+      "at": [
+        "carmel-christian:divisions[1].departments[8].courses[0].description"
+      ],
+      "t": "Yon elektif nouvèl ak medya ki dire yon semès."
+    },
+    {
+      "text": "Learning CAD through Tinkercad",
+      "of": "2f99b427",
+      "at": [
+        "carmel-christian:divisions[1].departments[8].courses[1].title"
+      ],
+      "t": "Learning CAD through Tinkercad"
+    },
+    {
+      "text": "A semester-long elective in computer-aided design.",
+      "of": "97e7d65c",
+      "at": [
+        "carmel-christian:divisions[1].departments[8].courses[1].description"
+      ],
+      "t": "Yon elektif konsepsyon asiste pa òdinatè ki dire yon semès."
+    },
+    {
+      "text": "STEM - Computer Science for Innovators and Thinkers",
+      "of": "0886c623",
       "at": [
         "carmel-christian:divisions[1].departments[8].courses[2].title"
       ],
-      "t": "Sports Science"
+      "t": "STEM - Computer Science for Innovators and Thinkers"
     },
     {
-      "text": "Problem Solvers",
-      "of": "a33fe80c",
+      "text": "A semester-long computer-science elective.",
+      "of": "d10e2c0c",
+      "at": [
+        "carmel-christian:divisions[1].departments[8].courses[2].description"
+      ],
+      "t": "Yon elektif syans enfòmatik ki dire yon semès."
+    },
+    {
+      "text": "STEM - Exploring Design Technology",
+      "of": "2ea1c597",
       "at": [
         "carmel-christian:divisions[1].departments[8].courses[3].title"
       ],
-      "t": "Problem Solvers"
+      "t": "STEM - Exploring Design Technology"
     },
     {
-      "text": "A supervised study period.",
-      "of": "ef14b196",
+      "text": "A semester-long design-technology elective.",
+      "of": "1351b4f3",
+      "at": [
+        "carmel-christian:divisions[1].departments[8].courses[3].description"
+      ],
+      "t": "Yon elektif teknoloji-design ki dire yon semès."
+    },
+    {
+      "text": "Coding",
+      "of": "606d7627",
+      "at": [
+        "carmel-christian:divisions[1].departments[8].courses[4].title",
+        "hickory-grove-christian:divisions[0].departments[9].courses[0].title",
+        "hickory-grove-christian:divisions[1].departments[7].courses[2].title"
+      ],
+      "t": "Coding"
+    },
+    {
+      "text": "A semester-long coding elective.",
+      "of": "47c201e8",
       "at": [
         "carmel-christian:divisions[1].departments[8].courses[4].description"
       ],
-      "t": "Yon peryòd etid ak siveyans."
-    },
-    {
-      "text": "STEM",
-      "of": "b79768d8",
-      "at": [
-        "carmel-christian:divisions[1].departments[8].courses[5].title",
-        "carmel-christian:divisions[2].departments[1].courses[5].title"
-      ],
-      "t": "STEM"
-    },
-    {
-      "text": "A semester-long STEM elective.",
-      "of": "35ba6f27",
-      "at": [
-        "carmel-christian:divisions[1].departments[8].courses[5].description"
-      ],
-      "t": "Yon elektif STEM ki dire yon semès."
-    },
-    {
-      "text": "Food Traveler",
-      "of": "4eea3bf4",
-      "at": [
-        "carmel-christian:divisions[1].departments[8].courses[6].title"
-      ],
-      "t": "Food Traveler"
-    },
-    {
-      "text": "A semester-long writing elective.",
-      "of": "da27b498",
-      "at": [
-        "carmel-christian:divisions[1].departments[8].courses[7].description"
-      ],
-      "t": "Yon elektif ekri ki dire yon semès."
+      "t": "Yon elektif kodaj ki dire yon semès."
     },
     {
       "text": "Christian Leadership",
       "of": "7dddde73",
       "at": [
-        "carmel-christian:divisions[1].departments[8].courses[8].title",
+        "carmel-christian:divisions[1].departments[8].courses[5].title",
         "hickory-grove-christian:divisions[1].departments[8].courses[4].title"
       ],
       "t": "Christian Leadership"
@@ -23472,25 +23452,97 @@
       "text": "A semester-long leadership elective.",
       "of": "a3aca2f1",
       "at": [
-        "carmel-christian:divisions[1].departments[8].courses[8].description"
+        "carmel-christian:divisions[1].departments[8].courses[5].description"
       ],
       "t": "Yon elektif lidèchip ki dire yon semès."
     },
     {
-      "text": "Exploring Design Technology",
-      "of": "89b701af",
+      "text": "Young Men - Bible Study",
+      "of": "f39c60b3",
+      "at": [
+        "carmel-christian:divisions[1].departments[8].courses[6].title"
+      ],
+      "t": "Young Men - Bible Study"
+    },
+    {
+      "text": "A semester-long Bible study for eighth-grade boys.",
+      "of": "5a434999",
+      "at": [
+        "carmel-christian:divisions[1].departments[8].courses[6].description"
+      ],
+      "t": "Yon etid Bib ki dire yon semès pou ti gason uityèm ane."
+    },
+    {
+      "text": "Young Ladies - Bible Study",
+      "of": "e0fd27dd",
+      "at": [
+        "carmel-christian:divisions[1].departments[8].courses[7].title"
+      ],
+      "t": "Young Ladies - Bible Study"
+    },
+    {
+      "text": "A semester-long Bible study for eighth-grade girls.",
+      "of": "b603ed51",
+      "at": [
+        "carmel-christian:divisions[1].departments[8].courses[7].description"
+      ],
+      "t": "Yon etid Bib ki dire yon semès pou ti fi uityèm ane."
+    },
+    {
+      "text": "Newspaper",
+      "of": "44969328",
+      "at": [
+        "carmel-christian:divisions[1].departments[8].courses[8].title"
+      ],
+      "t": "Newspaper"
+    },
+    {
+      "text": "A semester-long newspaper elective.",
+      "of": "2533be57",
+      "at": [
+        "carmel-christian:divisions[1].departments[8].courses[8].description"
+      ],
+      "t": "Yon elektif jounal ki dire yon semès."
+    },
+    {
+      "text": "STEM - Science of Technology",
+      "of": "98599ccc",
       "at": [
         "carmel-christian:divisions[1].departments[8].courses[9].title"
       ],
-      "t": "Exploring Design Technology"
+      "t": "STEM - Science of Technology"
     },
     {
-      "text": "A semester-long design-technology elective.",
-      "of": "1351b4f3",
+      "text": "A semester-long STEM elective.",
+      "of": "35ba6f27",
       "at": [
         "carmel-christian:divisions[1].departments[8].courses[9].description"
       ],
-      "t": "Yon elektif teknoloji-design ki dire yon semès."
+      "t": "Yon elektif STEM ki dire yon semès."
+    },
+    {
+      "text": "STEM - Medical Detectives",
+      "of": "d8cbb99c",
+      "at": [
+        "carmel-christian:divisions[1].departments[8].courses[10].title"
+      ],
+      "t": "STEM - Medical Detectives"
+    },
+    {
+      "text": "A semester-long STEM elective in medical science.",
+      "of": "bc40254f",
+      "at": [
+        "carmel-christian:divisions[1].departments[8].courses[10].description"
+      ],
+      "t": "Yon elektif STEM nan syans medikal ki dire yon semès."
+    },
+    {
+      "text": "A supervised study period.",
+      "of": "ef14b196",
+      "at": [
+        "carmel-christian:divisions[1].departments[8].courses[11].description"
+      ],
+      "t": "Yon peryòd etid ak siveyans."
     },
     {
       "text": "KINDERGARTEN – GRADE 5",
@@ -23639,6 +23691,14 @@
         "carmel-christian:divisions[2].departments[1].courses[4].description"
       ],
       "t": "Konsyans espasyal, jwèt, defi fòm fizik, devlopman motè fen ak gwo, travay an ekip ak fondasyon responsablite pèsonèl ak sosyal."
+    },
+    {
+      "text": "STEM",
+      "of": "b79768d8",
+      "at": [
+        "carmel-christian:divisions[2].departments[1].courses[5].title"
+      ],
+      "t": "STEM"
     },
     {
       "text": "The STEM Lab — engineering builds, Dash-robot coding, codable Lego kits and 3D-printer designs, often tied directly to the classroom science curriculum.",
@@ -24977,15 +25037,6 @@
       "t": "Yon pwojè final sou kandidati, k ap travay ansanm ak Director of Media & Communications la sou kontni reyèl tout lekòl la ak evènman an dirèk."
     },
     {
-      "text": "Coding",
-      "of": "606d7627",
-      "at": [
-        "hickory-grove-christian:divisions[0].departments[9].courses[0].title",
-        "hickory-grove-christian:divisions[1].departments[7].courses[2].title"
-      ],
-      "t": "Coding"
-    },
-    {
       "text": "Building interactive web pages from scratch in HTML5, CSS3 and JavaScript, including accessibility, performance and debugging.",
       "of": "60dedf6a",
       "at": [
@@ -25552,6 +25603,14 @@
         "hickory-grove-christian:divisions[1].departments[4].courses[2].description"
       ],
       "t": "Syans latè ki konsantre sou kijan konsepsyon latè sipòte lavi — sifas li, atmosfè a, lespas ak dlo — atravè laboratwa ak pwojè."
+    },
+    {
+      "text": "Life Skills",
+      "of": "42a28f27",
+      "at": [
+        "hickory-grove-christian:divisions[1].departments[5].name"
+      ],
+      "t": "Life Skills"
     },
     {
       "text": "Individual and team sports built on the components of fitness, from football and soccer to volleyball and jump rope, with rules and skills tested.",

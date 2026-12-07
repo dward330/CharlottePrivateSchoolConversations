@@ -1,7 +1,7 @@
 ---
 name: consistency7
 title: Fix the findings of the round-7 consistency rescan, with two new check:consistency rules
-status: english-done
+status: implemented
 phases: 2
 created: 2026-12-06
 branch: fix/consistency7
@@ -713,3 +713,60 @@ also closes the `bars[].program` row of CLAUDE.md's partly-open defect table. Si
 bars (Davidson Day's 2019–20 peak, Carmel's two title seasons) are not cumulative and stay. Neither
 school is in the Sports design file, so no re-capture was needed. Not re-reviewed.
 
+
+### Phase 2 (2026-12-06, nine locales)
+
+**Method.** `origin/main` had not moved, so there was nothing to merge. `i18n_splice_work.mjs`
+spliced a fresh extract of all 14 topics into the nine work files by stamp: per locale 16,852
+units kept byte for byte, 180 new (179 translatable plus the one legitimately empty
+`financial-aid-report` unit, `811c9dc5`), 193 obsolete dropped, the same set in all nine. 172 of
+the 180 were paired with the reviewed translation they replace, read from this branch's committed
+work files by `at` path. The other eight took sibling renderings. Nine translator agents, one per
+locale, worked from a brief carrying the student-name rule and the figure, arrow, `**`, bidi and
+quote rules, checked by a validator (figures and `$` amounts verbatim, `**` pairs, arrows, native
+script, bidi controls, length ratio) to 0 FAIL. Each `collegesTotal` keeps its `**…**` around the
+locale's word for "bold". `src/content` needed no work: `check:live` verified all 45 content blocks.
+Chrome: `tables.program`, `sports.cup.headlineNeverTied`, `sports.barPeriodOne` and the
+`barPeriodSpan_*` / `barPeriodList_*` plurals added to the nine catalogs (ar with all six plural
+forms). The only keys still absent are the en-only `sports.cup.place_ordinal_*` plural forms, which
+those languages never use.
+
+**Deviations.**
+
+- **ar and fa, Providence Day scholarships:** the validator forced the digits in "18th" (ar
+  "رقم 18", fa "18مین"), in ar's "two … ROTC awards" ("2 من منح") and a `←` arrow. All were restored
+  to the reviewed predecessor wording: الثامن عشر / هجدهمین, the ar dual منحتا, and `→`, because the
+  arrow sits between two Latin names, where it displays left to right. These are five of the 14
+  `check:digits` items.
+- **hi, Catholic catalog:** "one-to-one friendships" had become "1:1". It now reads एक-से-एक.
+- **The other nine `check:digits` items** render "sixth-grade" / "eighth-grade" as a grade number
+  (fr, hi, te), the accepted rewording class.
+- **The path replay prints TOTAL 16 in every locale,** not 0. All 16 are never-extracted name
+  fields that the replay flags only because the same English is translated at another path:
+  15 sport names in `record.bars[].program` and `record.rows[].program`, and Catholic's
+  `catalog.clubs[12].name` ("Speech and Debate", translated as a cluster name). This is the
+  convention round 6 recorded.
+
+**Verified on the final tree:** `npx tsc -b` clean; `npm run build` passes every gate, `check:live`
+included. `check:runtime`, `check:chrome`, `check:dates`, `check:translations`, `check:fr`,
+`check:hi`, `check:fa`, `check:bidi`, `check:moneytext`, `check:currency`, `check:money`,
+`check:cardlink` and `check:consistency` all 0. `check:sepdrift` 0 drifted in all nine.
+`check_figures.py` intact in all nine. `check:digits` 14 to review, all explained above.
+`i18n:leaks`: this round's units flag only kept names (the club-name list, "Class of 2025:
+QuestBridge Scholar → Stanford" in the four locales whose shipped list keeps "Class of 2026" in
+English, and fr's "13 clubs", which is French). `check_work_integrity`: only splice-shaped items
+(33 per locale: row counts, re-stamped and replaced units), 0 foreign-script entries; no two
+locales share a translation. `audit:moneyrender -- --all` (es, fr, it): 0. `audit:daterender --
+--all` (nine locales): 0. Headless render probe: 1,605 placements found plus all 18 Compare quals
+(with Catholic and Providence Day selected). The misses are all non-defects: dev-only verify flags
+(absent in English too), card teasers (in the DOM, hidden while the card is open) and CSS-uppercased
+kickers and headers. Cannon's tied Cup headline and Trinity's and Prep's "Program" header render in
+every locale.
+
+**For the next round (found by the translators, English left as approved).**
+
+- Charlotte Catholic: Robotics is in room 512 (cluster and catalog), while the Collegiate Athletics
+  Recruiting Society, under the same advisor, is in 517, the room Robotics used to list. Worth one
+  look against the directory.
+- Davidson Day's `record.rows[8].note`: "behind Trinity School of Durham and Chapel Hill’s 341.5"
+  reads at first like two schools.

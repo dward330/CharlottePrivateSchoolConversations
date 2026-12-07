@@ -430,7 +430,6 @@
         "charlotte-latin:catalog.camps[63].dayLabel",
         "charlotte-latin:catalog.camps[64].dayLabel",
         "charlotte-latin:catalog.camps[65].dayLabel",
-        "cannon:catalog.camps[0].dayLabel",
         "cannon:catalog.camps[1].dayLabel",
         "cannon:catalog.camps[2].dayLabel",
         "cannon:catalog.camps[3].dayLabel",
@@ -449,15 +448,12 @@
         "cannon:catalog.camps[17].dayLabel",
         "cannon:catalog.camps[18].dayLabel",
         "cannon:catalog.camps[19].dayLabel",
-        "cannon:catalog.camps[20].dayLabel",
         "cannon:catalog.camps[21].dayLabel",
         "cannon:catalog.camps[22].dayLabel",
         "cannon:catalog.camps[23].dayLabel",
         "cannon:catalog.camps[24].dayLabel",
         "cannon:catalog.camps[25].dayLabel",
         "cannon:catalog.camps[28].dayLabel",
-        "cannon:catalog.camps[30].dayLabel",
-        "cannon:catalog.camps[31].dayLabel",
         "cannon:catalog.camps[32].dayLabel",
         "cannon:catalog.camps[33].dayLabel",
         "cannon:catalog.camps[34].dayLabel",
@@ -480,7 +476,6 @@
         "cannon:catalog.camps[52].dayLabel",
         "cannon:catalog.camps[53].dayLabel",
         "cannon:catalog.camps[54].dayLabel",
-        "cannon:catalog.camps[55].dayLabel",
         "cannon:catalog.camps[56].dayLabel",
         "cannon:catalog.camps[57].dayLabel",
         "cannon:catalog.camps[58].dayLabel",
@@ -3666,7 +3661,6 @@
         "charlotte-christian:catalog.camps[1].dayLabel",
         "charlotte-christian:catalog.camps[2].dayLabel",
         "charlotte-christian:catalog.camps[3].dayLabel",
-        "charlotte-christian:catalog.camps[4].dayLabel",
         "charlotte-christian:catalog.camps[5].dayLabel",
         "charlotte-christian:catalog.camps[6].dayLabel",
         "charlotte-christian:catalog.camps[7].dayLabel",
@@ -3681,18 +3675,13 @@
         "charlotte-christian:catalog.camps[19].dayLabel",
         "charlotte-christian:catalog.camps[20].dayLabel",
         "charlotte-christian:catalog.camps[21].dayLabel",
-        "charlotte-christian:catalog.camps[22].dayLabel",
         "charlotte-christian:catalog.camps[23].dayLabel",
         "charlotte-christian:catalog.camps[24].dayLabel",
-        "charlotte-christian:catalog.camps[25].dayLabel",
         "charlotte-christian:catalog.camps[26].dayLabel",
         "charlotte-christian:catalog.camps[27].dayLabel",
-        "charlotte-christian:catalog.camps[28].dayLabel",
         "charlotte-christian:catalog.camps[29].dayLabel",
         "charlotte-christian:catalog.camps[30].dayLabel",
-        "charlotte-christian:catalog.camps[31].dayLabel",
         "charlotte-christian:catalog.camps[32].dayLabel",
-        "charlotte-christian:catalog.camps[33].dayLabel",
         "charlotte-christian:catalog.camps[34].dayLabel",
         "charlotte-christian:catalog.camps[35].dayLabel",
         "charlotte-christian:catalog.camps[36].dayLabel",
@@ -3709,7 +3698,6 @@
         "charlotte-christian:catalog.camps[49].dayLabel",
         "charlotte-christian:catalog.camps[50].dayLabel",
         "charlotte-christian:catalog.camps[51].dayLabel",
-        "charlotte-christian:catalog.camps[52].dayLabel",
         "charlotte-christian:catalog.camps[53].dayLabel",
         "charlotte-christian:catalog.camps[54].dayLabel",
         "charlotte-christian:catalog.camps[56].dayLabel",
@@ -3732,7 +3720,6 @@
         "charlotte-christian:catalog.camps[73].dayLabel",
         "charlotte-christian:catalog.camps[74].dayLabel",
         "charlotte-christian:catalog.camps[75].dayLabel",
-        "charlotte-christian:catalog.camps[77].dayLabel",
         "charlotte-christian:catalog.camps[78].dayLabel",
         "charlotte-christian:catalog.camps[81].dayLabel",
         "charlotte-christian:catalog.camps[82].dayLabel",
@@ -4002,6 +3989,20 @@
       "of": "18a874d7",
       "at": [
         "charlotte-christian:catalog.camps[4].gradeLabel"
+      ]
+    },
+    {
+      "t": "Lun-Ven · Lun-Gio nella Settimana 3",
+      "of": "7ae20376",
+      "at": [
+        "charlotte-christian:catalog.camps[4].dayLabel",
+        "charlotte-christian:catalog.camps[22].dayLabel",
+        "charlotte-christian:catalog.camps[25].dayLabel",
+        "charlotte-christian:catalog.camps[28].dayLabel",
+        "charlotte-christian:catalog.camps[31].dayLabel",
+        "charlotte-christian:catalog.camps[33].dayLabel",
+        "charlotte-christian:catalog.camps[52].dayLabel",
+        "charlotte-christian:catalog.camps[77].dayLabel"
       ]
     },
     {
@@ -5754,8 +5755,8 @@
       ]
     },
     {
-      "t": "**Di seguito sono elencate 72 delle 132 righe pubblicate**, con un campione per ogni categoria, fascia e settimana. L’elenco completo è il PDF del catalogo 2026 della scuola, collegato nelle fonti. Si noti che si tratta di righe per turno: un campo che si svolge per tre settimane compare tre volte nel conteggio della scuola, quindi le 132 righe coprono all’incirca **75 titoli di campo distinti**. La scuola promuove separatamente il programma come “oltre 150 entusiasmanti proposte di campo”.",
-      "of": "3d24f1c0",
+      "t": "**Di seguito sono elencati 70 dei circa 75 titoli di campo distinti**, in 72 righe (due campi hanno una riga separata per la settimana di quattro giorni), con un campione per ogni categoria, fascia e settimana. L’elenco completo è il PDF del catalogo 2026 della scuola, collegato nelle fonti. Il conteggio di 132 della scuola è per turno: un campo che si svolge per tre settimane vi compare tre volte. La scuola promuove separatamente il programma come “oltre 150 entusiasmanti proposte di campo”.",
+      "of": "af952f93",
       "at": [
         "charlotte-country-day:catalog.intro"
       ]
@@ -5912,7 +5913,6 @@
         "charlotte-country-day:catalog.camps[19].dayLabel",
         "charlotte-country-day:catalog.camps[20].dayLabel",
         "charlotte-country-day:catalog.camps[21].dayLabel",
-        "charlotte-country-day:catalog.camps[22].dayLabel",
         "charlotte-country-day:catalog.camps[23].dayLabel",
         "charlotte-country-day:catalog.camps[24].dayLabel",
         "charlotte-country-day:catalog.camps[25].dayLabel",
@@ -5923,13 +5923,11 @@
         "charlotte-country-day:catalog.camps[30].dayLabel",
         "charlotte-country-day:catalog.camps[31].dayLabel",
         "charlotte-country-day:catalog.camps[32].dayLabel",
-        "charlotte-country-day:catalog.camps[33].dayLabel",
         "charlotte-country-day:catalog.camps[34].dayLabel",
         "charlotte-country-day:catalog.camps[35].dayLabel",
         "charlotte-country-day:catalog.camps[36].dayLabel",
         "charlotte-country-day:catalog.camps[37].dayLabel",
         "charlotte-country-day:catalog.camps[38].dayLabel",
-        "charlotte-country-day:catalog.camps[39].dayLabel",
         "charlotte-country-day:catalog.camps[40].dayLabel",
         "charlotte-country-day:catalog.camps[41].dayLabel",
         "charlotte-country-day:catalog.camps[42].dayLabel",
@@ -5939,17 +5937,13 @@
         "charlotte-country-day:catalog.camps[46].dayLabel",
         "charlotte-country-day:catalog.camps[47].dayLabel",
         "charlotte-country-day:catalog.camps[48].dayLabel",
-        "charlotte-country-day:catalog.camps[49].dayLabel",
         "charlotte-country-day:catalog.camps[50].dayLabel",
         "charlotte-country-day:catalog.camps[51].dayLabel",
         "charlotte-country-day:catalog.camps[52].dayLabel",
         "charlotte-country-day:catalog.camps[53].dayLabel",
-        "charlotte-country-day:catalog.camps[54].dayLabel",
         "charlotte-country-day:catalog.camps[55].dayLabel",
         "charlotte-country-day:catalog.camps[56].dayLabel",
-        "charlotte-country-day:catalog.camps[57].dayLabel",
         "charlotte-country-day:catalog.camps[58].dayLabel",
-        "charlotte-country-day:catalog.camps[59].dayLabel",
         "charlotte-country-day:catalog.camps[60].dayLabel",
         "charlotte-country-day:catalog.camps[61].dayLabel",
         "charlotte-country-day:catalog.camps[62].dayLabel",
@@ -6563,6 +6557,19 @@
       "of": "e96afce8",
       "at": [
         "charlotte-country-day:catalog.camps[22].desc"
+      ]
+    },
+    {
+      "t": "L–V · L–G nelle sett. di 4 giorni",
+      "of": "d07be753",
+      "at": [
+        "charlotte-country-day:catalog.camps[22].dayLabel",
+        "charlotte-country-day:catalog.camps[33].dayLabel",
+        "charlotte-country-day:catalog.camps[39].dayLabel",
+        "charlotte-country-day:catalog.camps[49].dayLabel",
+        "charlotte-country-day:catalog.camps[54].dayLabel",
+        "charlotte-country-day:catalog.camps[57].dayLabel",
+        "charlotte-country-day:catalog.camps[59].dayLabel"
       ]
     },
     {
@@ -7440,8 +7447,8 @@
       ]
     },
     {
-      "t": "**Di seguito sono elencate 76 delle 251 proposte**, con un campione per tutte e cinque le categorie, ogni fascia di prezzo e tutte e sette le settimane. Il catalogo completo è il “Camp Planning Workbook” alle pp. 5–11 della brochure 2026 della scuola, collegata nelle fonti. Camp Cannon indicizza per **età**, non per classe, tranne per una manciata di campi di preparazione scolastica che indicano una classe in ingresso.",
-      "of": "72973fb4",
+      "t": "**Di seguito sono elencati 76 dei circa 180 titoli di campo**, con un campione per tutte e cinque le categorie, ogni fascia di prezzo e tutte e sette le settimane. Il catalogo completo è il “Camp Planning Workbook” alle pp. 5–11 della brochure 2026 della scuola, collegata nelle fonti. Camp Cannon indicizza per **età**, non per classe, tranne per una manciata di campi di preparazione scolastica che indicano una classe in ingresso.",
+      "of": "144dd79a",
       "at": [
         "cannon:catalog.intro"
       ]
@@ -7586,6 +7593,17 @@
       "at": [
         "cannon:catalog.camps[0].gradeLabel",
         "cannon:catalog.camps[59].gradeLabel"
+      ]
+    },
+    {
+      "t": "Lun–Ven · Lun–Gio nella Settimana 2",
+      "of": "7a3c5a2d",
+      "at": [
+        "cannon:catalog.camps[0].dayLabel",
+        "cannon:catalog.camps[20].dayLabel",
+        "cannon:catalog.camps[30].dayLabel",
+        "cannon:catalog.camps[31].dayLabel",
+        "cannon:catalog.camps[55].dayLabel"
       ]
     },
     {

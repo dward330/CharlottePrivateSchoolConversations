@@ -452,7 +452,6 @@
         "charlotte-latin:catalog.camps[63].dayLabel",
         "charlotte-latin:catalog.camps[64].dayLabel",
         "charlotte-latin:catalog.camps[65].dayLabel",
-        "cannon:catalog.camps[0].dayLabel",
         "cannon:catalog.camps[1].dayLabel",
         "cannon:catalog.camps[2].dayLabel",
         "cannon:catalog.camps[3].dayLabel",
@@ -471,15 +470,12 @@
         "cannon:catalog.camps[17].dayLabel",
         "cannon:catalog.camps[18].dayLabel",
         "cannon:catalog.camps[19].dayLabel",
-        "cannon:catalog.camps[20].dayLabel",
         "cannon:catalog.camps[21].dayLabel",
         "cannon:catalog.camps[22].dayLabel",
         "cannon:catalog.camps[23].dayLabel",
         "cannon:catalog.camps[24].dayLabel",
         "cannon:catalog.camps[25].dayLabel",
         "cannon:catalog.camps[28].dayLabel",
-        "cannon:catalog.camps[30].dayLabel",
-        "cannon:catalog.camps[31].dayLabel",
         "cannon:catalog.camps[32].dayLabel",
         "cannon:catalog.camps[33].dayLabel",
         "cannon:catalog.camps[34].dayLabel",
@@ -502,7 +498,6 @@
         "cannon:catalog.camps[52].dayLabel",
         "cannon:catalog.camps[53].dayLabel",
         "cannon:catalog.camps[54].dayLabel",
-        "cannon:catalog.camps[55].dayLabel",
         "cannon:catalog.camps[56].dayLabel",
         "cannon:catalog.camps[57].dayLabel",
         "cannon:catalog.camps[58].dayLabel",
@@ -4065,7 +4060,6 @@
         "charlotte-christian:catalog.camps[1].dayLabel",
         "charlotte-christian:catalog.camps[2].dayLabel",
         "charlotte-christian:catalog.camps[3].dayLabel",
-        "charlotte-christian:catalog.camps[4].dayLabel",
         "charlotte-christian:catalog.camps[5].dayLabel",
         "charlotte-christian:catalog.camps[6].dayLabel",
         "charlotte-christian:catalog.camps[7].dayLabel",
@@ -4080,18 +4074,13 @@
         "charlotte-christian:catalog.camps[19].dayLabel",
         "charlotte-christian:catalog.camps[20].dayLabel",
         "charlotte-christian:catalog.camps[21].dayLabel",
-        "charlotte-christian:catalog.camps[22].dayLabel",
         "charlotte-christian:catalog.camps[23].dayLabel",
         "charlotte-christian:catalog.camps[24].dayLabel",
-        "charlotte-christian:catalog.camps[25].dayLabel",
         "charlotte-christian:catalog.camps[26].dayLabel",
         "charlotte-christian:catalog.camps[27].dayLabel",
-        "charlotte-christian:catalog.camps[28].dayLabel",
         "charlotte-christian:catalog.camps[29].dayLabel",
         "charlotte-christian:catalog.camps[30].dayLabel",
-        "charlotte-christian:catalog.camps[31].dayLabel",
         "charlotte-christian:catalog.camps[32].dayLabel",
-        "charlotte-christian:catalog.camps[33].dayLabel",
         "charlotte-christian:catalog.camps[34].dayLabel",
         "charlotte-christian:catalog.camps[35].dayLabel",
         "charlotte-christian:catalog.camps[36].dayLabel",
@@ -4108,7 +4097,6 @@
         "charlotte-christian:catalog.camps[49].dayLabel",
         "charlotte-christian:catalog.camps[50].dayLabel",
         "charlotte-christian:catalog.camps[51].dayLabel",
-        "charlotte-christian:catalog.camps[52].dayLabel",
         "charlotte-christian:catalog.camps[53].dayLabel",
         "charlotte-christian:catalog.camps[54].dayLabel",
         "charlotte-christian:catalog.camps[56].dayLabel",
@@ -4131,7 +4119,6 @@
         "charlotte-christian:catalog.camps[73].dayLabel",
         "charlotte-christian:catalog.camps[74].dayLabel",
         "charlotte-christian:catalog.camps[75].dayLabel",
-        "charlotte-christian:catalog.camps[77].dayLabel",
         "charlotte-christian:catalog.camps[78].dayLabel",
         "charlotte-christian:catalog.camps[81].dayLabel",
         "charlotte-christian:catalog.camps[82].dayLabel",
@@ -4418,6 +4405,21 @@
         "charlotte-christian:catalog.camps[4].gradeLabel"
       ],
       "t": "Grad 1-11"
+    },
+    {
+      "text": "Mon-Fri · Mon-Thu in Week 3",
+      "of": "7ae20376",
+      "at": [
+        "charlotte-christian:catalog.camps[4].dayLabel",
+        "charlotte-christian:catalog.camps[22].dayLabel",
+        "charlotte-christian:catalog.camps[25].dayLabel",
+        "charlotte-christian:catalog.camps[28].dayLabel",
+        "charlotte-christian:catalog.camps[31].dayLabel",
+        "charlotte-christian:catalog.camps[33].dayLabel",
+        "charlotte-christian:catalog.camps[52].dayLabel",
+        "charlotte-christian:catalog.camps[77].dayLabel"
+      ],
+      "t": "Len-Van · Len-Jed nan Semèn 3"
     },
     {
       "text": "Weeks 1, 2, 3, 4, 5",
@@ -6397,12 +6399,12 @@
       "t": "Sezon an woule 1ye jen rive 24 jiyè 2026. De nan uit semèn yo pi kout — pou Juneteenth ak pou 3 jiyè. Kan demi-jounen yo koute $230 nan tou de semèn yo. Se sèlman nan semèn 3 jiyè a kan jounen konplè yo koute mwens (Camp Buccaneer $460, Outdoor Adventure $480)."
     },
     {
-      "text": "**72 of the 132 published rows are listed below**, sampled across every category, tier and week. The full listing is the school’s own 2026 catalog PDF, linked in the sources. Note that these are session-level rows: a camp running three weeks appears three times in the school’s count, so the 132 covers roughly **75 distinct camp titles**. The school separately markets the program as \"over 150 exciting camp options\".",
-      "of": "3d24f1c0",
+      "text": "**70 of the roughly 75 distinct camp titles are listed below**, in 72 rows (two camps have a separate four-day-week row), sampled across every category, tier and week. The full listing is the school’s own 2026 catalog PDF, linked in the sources. The school’s count of 132 is session-level: a camp running three weeks appears there three times. The school separately markets the program as \"over 150 exciting camp options\".",
+      "of": "af952f93",
       "at": [
         "charlotte-country-day:catalog.intro"
       ],
-      "t": "**72 nan 132 liy ki pibliye yo parèt anba a**, chwazi atravè chak kategori, nivo ak semèn. Lis konplè a se pwòp katalòg PDF 2026 lekòl la, ki gen lyen nan sous yo. Remake ke sa yo se liy nivo-sesyon: yon kan k ap woule twa semèn parèt twa fwa nan kont lekòl la, kidonk 132 la kouvri anviwon **75 tit kan diferan**. Lekòl la make pwogram nan apa kòm \"over 150 exciting camp options\"."
+      "t": "**70 nan anviwon 75 tit kan diferan yo parèt anba a**, nan 72 liy (de kan gen yon liy apa pou semèn kat jou), chwazi atravè chak kategori, nivo ak semèn. Lis konplè a se pwòp katalòg PDF 2026 lekòl la, ki gen lyen nan sous yo. Kont 132 lekòl la se nivo-sesyon: yon kan k ap woule twa semèn parèt la twa fwa. Lekòl la make pwogram nan apa kòm \"over 150 exciting camp options\"."
     },
     {
       "text": "Full day",
@@ -6566,7 +6568,6 @@
         "charlotte-country-day:catalog.camps[19].dayLabel",
         "charlotte-country-day:catalog.camps[20].dayLabel",
         "charlotte-country-day:catalog.camps[21].dayLabel",
-        "charlotte-country-day:catalog.camps[22].dayLabel",
         "charlotte-country-day:catalog.camps[23].dayLabel",
         "charlotte-country-day:catalog.camps[24].dayLabel",
         "charlotte-country-day:catalog.camps[25].dayLabel",
@@ -6577,13 +6578,11 @@
         "charlotte-country-day:catalog.camps[30].dayLabel",
         "charlotte-country-day:catalog.camps[31].dayLabel",
         "charlotte-country-day:catalog.camps[32].dayLabel",
-        "charlotte-country-day:catalog.camps[33].dayLabel",
         "charlotte-country-day:catalog.camps[34].dayLabel",
         "charlotte-country-day:catalog.camps[35].dayLabel",
         "charlotte-country-day:catalog.camps[36].dayLabel",
         "charlotte-country-day:catalog.camps[37].dayLabel",
         "charlotte-country-day:catalog.camps[38].dayLabel",
-        "charlotte-country-day:catalog.camps[39].dayLabel",
         "charlotte-country-day:catalog.camps[40].dayLabel",
         "charlotte-country-day:catalog.camps[41].dayLabel",
         "charlotte-country-day:catalog.camps[42].dayLabel",
@@ -6593,17 +6592,13 @@
         "charlotte-country-day:catalog.camps[46].dayLabel",
         "charlotte-country-day:catalog.camps[47].dayLabel",
         "charlotte-country-day:catalog.camps[48].dayLabel",
-        "charlotte-country-day:catalog.camps[49].dayLabel",
         "charlotte-country-day:catalog.camps[50].dayLabel",
         "charlotte-country-day:catalog.camps[51].dayLabel",
         "charlotte-country-day:catalog.camps[52].dayLabel",
         "charlotte-country-day:catalog.camps[53].dayLabel",
-        "charlotte-country-day:catalog.camps[54].dayLabel",
         "charlotte-country-day:catalog.camps[55].dayLabel",
         "charlotte-country-day:catalog.camps[56].dayLabel",
-        "charlotte-country-day:catalog.camps[57].dayLabel",
         "charlotte-country-day:catalog.camps[58].dayLabel",
-        "charlotte-country-day:catalog.camps[59].dayLabel",
         "charlotte-country-day:catalog.camps[60].dayLabel",
         "charlotte-country-day:catalog.camps[61].dayLabel",
         "charlotte-country-day:catalog.camps[62].dayLabel",
@@ -7280,6 +7275,20 @@
         "charlotte-country-day:catalog.camps[22].desc"
       ],
       "t": "Kan foutbòl jeneral la, ofri nan twa semèn. $230 nan semèn kat jou yo, $280 nan lòt semèn yo."
+    },
+    {
+      "text": "M–F · M–Th in 4-day wks",
+      "of": "d07be753",
+      "at": [
+        "charlotte-country-day:catalog.camps[22].dayLabel",
+        "charlotte-country-day:catalog.camps[33].dayLabel",
+        "charlotte-country-day:catalog.camps[39].dayLabel",
+        "charlotte-country-day:catalog.camps[49].dayLabel",
+        "charlotte-country-day:catalog.camps[54].dayLabel",
+        "charlotte-country-day:catalog.camps[57].dayLabel",
+        "charlotte-country-day:catalog.camps[59].dayLabel"
+      ],
+      "t": "Len–Van · Len–Jed nan sem 4 jou"
     },
     {
       "text": "June 15-18; July 13-17; July 20-24",
@@ -8273,12 +8282,12 @@
       "t": "Sezon an woule 8 jen rive 31 jiyè 2026, fèmen pou Juneteenth ak pou tout semèn 29 jen–3 jiyè a. Semèn 2 se yon semèn kat jou epi chak nivo gen pri bese pou li."
     },
     {
-      "text": "**76 of the 251 offerings are listed below**, sampled across all five categories, every price tier and all seven weeks. The full catalog is the \"Camp Planning Workbook\" on pp. 5–11 of the school’s 2026 brochure, linked in the sources. Camp Cannon indexes by **age**, not grade, except for a handful of school-readiness camps that name a rising grade.",
-      "of": "72973fb4",
+      "text": "**76 of the roughly 180 camp titles are listed below**, sampled across all five categories, every price tier and all seven weeks. The full catalog is the \"Camp Planning Workbook\" on pp. 5–11 of the school’s 2026 brochure, linked in the sources. Camp Cannon indexes by **age**, not grade, except for a handful of school-readiness camps that name a rising grade.",
+      "of": "144dd79a",
       "at": [
         "cannon:catalog.intro"
       ],
-      "t": "**76 nan 251 ofrann yo parèt anba a**, chwazi atravè tout senk kategori yo, chak nivo pri ak tout sèt semèn yo. Katalòg konplè a se \"Camp Planning Workbook\" nan paj 5–11 bwochi 2026 lekòl la, ki gen lyen nan sous yo. Camp Cannon klase pa **laj**, pa pa nivo klas, eksepte pou yon ti kantite kan preparasyon lekòl ki site yon nivo k ap monte."
+      "t": "**76 nan anviwon 180 tit kan yo parèt anba a**, chwazi atravè tout senk kategori yo, chak nivo pri ak tout sèt semèn yo. Katalòg konplè a se \"Camp Planning Workbook\" nan paj 5–11 bwochi 2026 lekòl la, ki gen lyen nan sous yo. Camp Cannon klase pa **laj**, pa pa nivo klas, eksepte pou yon ti kantite kan preparasyon lekòl ki site yon nivo k ap monte."
     },
     {
       "text": "STEM & Academics",
@@ -8431,6 +8440,18 @@
         "cannon:catalog.camps[59].gradeLabel"
       ],
       "t": "10-15"
+    },
+    {
+      "text": "Mon–Fri · Mon–Thu in Week 2",
+      "of": "7a3c5a2d",
+      "at": [
+        "cannon:catalog.camps[0].dayLabel",
+        "cannon:catalog.camps[20].dayLabel",
+        "cannon:catalog.camps[30].dayLabel",
+        "cannon:catalog.camps[31].dayLabel",
+        "cannon:catalog.camps[55].dayLabel"
+      ],
+      "t": "Len–Van · Len–Jed nan Semèn 2"
     },
     {
       "text": "9:00 - 4:00",
