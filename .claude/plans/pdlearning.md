@@ -643,6 +643,7 @@ precedent.
 | 1 | 8 | 6 | 2 | 6 | 0 |
 | 2 | 2 | 2 | 0 | 2 | 0 |
 | 3 | 1 | 1 | 0 | 1 | 0 |
+| 4 (developer's request) | 0 | 0 | 0 | 0 | 0 |
 
 Pass 1 (renumbered by severity; reviewer's number in brackets):
 - #1 (R1) should-fix — College Support checklist question asked what the reworded row answers: **fixed** (OT clause dropped).
@@ -659,6 +660,11 @@ Pass 2:
 - #2 minor — the Method entry did not cover occupational therapy though a marker pointed to it: **fixed** (S1c sentence quoted; `TO VERIFY` marked confirmed).
 
 Pass 3:
-- #1 minor — *Files touched* still listed two College Support strings: **fixed, not re-reviewed** (the checklist question added).
+- #1 minor — *Files touched* still listed two College Support strings: **fixed** (the checklist question added), and re-reviewed in pass 4.
+
+Pass 4 (outside the three-pass cap, run at the developer's request, 2026-12-07): checked
+the pass-3 fix, this review record and the status flip. No findings.
+
+Fixed, not re-reviewed: none.
 
 Open: none.
