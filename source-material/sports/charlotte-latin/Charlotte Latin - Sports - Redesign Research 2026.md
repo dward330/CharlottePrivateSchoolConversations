@@ -315,3 +315,20 @@ season the label names (fall 2023 for football and volleyball 2023-24, spring 20
 ### Re-verification 2026-12-06 (plan consistency7, three-season win-% bars)
 
 Ties now count half at every school, as the school's own pages compute it ("19-5-1", PCT .780): field hockey 48–20–1 is (48 + 0.5) ÷ 69 = .703 (was .706). No other Latin bar has a tie.
+
+### Re-verification 2026-12-06 (plan consistency8, self-scan)
+
+Read with curl on 2026-12-06 (HTTP 200, no redirects). Only team records were read.
+
+- https://clshawks.com/sports/womens-lacrosse/schedule/2023-24: "Overall 15-3".
+  https://clshawks.com/sports/womens-lacrosse/schedule/2024-25: "Overall 12-8".
+  https://clshawks.com/sports/womens-lacrosse/schedule/2025-26: "Overall 10-13". All three agree
+  with the Winning Record cells (STATE 15–3, SEMIFINAL 12–8, RUNNER-UP 10–13), so the 2026
+  runner-up cell carries the school's season-ending record, not a bracket figure.
+- https://archives.ncisaa.org/index.php?sport=21&years=2024-2025, Division I Softball: "#4 Charlotte
+  Latin School (16-4)" in the final, "Game 1 - Charlotte Christian 3, Charlotte Latin 2", "Game 2 -
+  Charlotte Christian 3, Charlotte Latin 1". So Latin was the 2025 Division I softball runner-up
+  (the 2024–25 season). The Winning Record matrix has no softball row; the Wells Fargo Cup Standings
+  record already lists this finish as "confirmed but left off" the point sources.
+- The win-percentage line in section 2 above still reads field hockey "(.706)"; the card and the
+  three-season note above use .703 (ties counted half).
