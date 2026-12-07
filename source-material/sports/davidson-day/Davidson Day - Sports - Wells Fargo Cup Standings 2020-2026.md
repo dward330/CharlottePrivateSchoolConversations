@@ -497,3 +497,11 @@ runner-up 2024). All fetched by GET on 2026-12-06, HTTP 200, no redirect.
 Result: the point-source table agrees with the brackets. The Winning Record matrix and its
 "What they didn't win: In 2025–26" list have no girls lacrosse or boys swimming row. No value
 was changed.
+
+### Re-verification 2026-12-06 (plan consistency7, implement)
+
+- The Winning Record's volleyball '25–26 runner-up cell no longer carries "18–11" (developer's pick
+  at the plan's adversarial review). The bracket prints only the record going into the final
+  ("(18-10)"), so 18–11 was a computed figure, the same kind as Latin's old field hockey 17–5. The
+  self-scan line above ("The card's 18–11 … so it holds") describes the old cell. The five-year
+  volleyball bar (111–33–2) was not re-derived here: no record lists the seasons it sums.

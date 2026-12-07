@@ -1,7 +1,7 @@
 ---
 name: consistency7
 title: Fix the findings of the round-7 consistency rescan, with two new check:consistency rules
-status: in-progress
+status: english-done
 phases: 2
 created: 2026-12-06
 branch: fix/consistency7
@@ -591,3 +591,39 @@ broken card, no overflow. Design: Clubs file designed first and re-captured from
 
 check:metrics exits 1 on pre-existing findings only (news-board records, one podcast subtopic,
 topic coverage gaps).
+
+### Adversarial review 2026-12-06
+
+Commit reviewed: `d407772d`. Closing-loop brief (`consistency-self-scan/review.md`), page dumps
+from the Phase 1 build, no before-dump kept.
+
+**Pass 1:** 8 found, 7 confirmed, 1 rejected, 7 fixed (developer picked all), 0 declined.
+
+- #1 (R1) must-fix, Charlotte Christian Theatre: "the only theatre staff names found anywhere"
+  beside a directory that lists two Theatre Teachers — fixed (attributed to the 2016 news post).
+- #2 (R2) must-fix, Charlotte Catholic: "all but three list a meeting room", four don't — fixed
+  ("all but four").
+- #3 (R3) should-fix, Carmel: audition, PE-uniform and instrument-fitting details on the new
+  electives were not in the record — fixed (the page's lines added verbatim to the record).
+- #4 (R5) should-fix, R14 case-insensitive Thursday test — fixed (case-sensitive; negative test).
+- #5 (R4) should-fix, Implementation notes lacked the step-7 table and the CCHS-W3 wording note —
+  fixed.
+- #6 (R7) should-fix, outside scope, Davidson Day volleyball '25–26 "18–11" computed from the
+  bracket — fixed (no record).
+- #7 (R6) minor, outside scope, Charlotte Christian "Winterim / January Term" beside a Feb–Mar
+  headline — fixed differently: "January Term" is the transcript's credit name, so it is
+  attributed ("Winterim (the transcript’s January Term credit)") rather than dropped.
+- R8 rejected: the Latin football caveat is a code comment no parent sees, and the bars have no
+  flag field.
+
+**Pass 2** (fix diff `d407772d..eb722213`): 2 found, 2 confirmed, 0 rejected, 2 fixed, 0 declined.
+
+- #1 (R1) minor: R14 still read a capitalized "Through" or "The" as Thursday — fixed
+  (`/\bTh(?:u|urs)?\b|\b4\b|\bfour\b/`; "Mon–Fri · Through July 2" now fails R14).
+- #2 (R2) minor: the Davidson Day Cup Standings record still said the 18–11 holds — fixed (dated
+  Method line).
+
+**Fixed, not re-reviewed:** pass 2's two fixes (the R14 regex and the Davidson Day record line).
+**Open:** the reviewer could not determine whether Davidson Day's five-year volleyball bar
+(111–33–2) counts 2025–26 with the old 18–11; no record lists the seasons it sums, and no figure
+on the page contradicts it now.
