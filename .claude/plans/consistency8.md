@@ -1,7 +1,7 @@
 ---
 name: consistency8
 title: Fix the round-8 consistency rescan of consistency7, with two new check:consistency rules
-status: english-done
+status: implemented
 phases: 2
 created: 2026-12-07
 branch: fix/consistency8
@@ -427,3 +427,29 @@ re-review of the pass-2 fix and for three passes from now on. This plan's PR car
 change, outside its own scope: implement/SKILL.md (new pass 3, cap three), both `review.md`
 briefs, plan/SKILL.md, consistency-self-scan/SKILL.md, CLAUDE.md, SKILLS.md and the Skills
 Guide (republished, version `1796634444-fa6d`).
+
+### Phase 2 (2026-12-07, nine locales)
+
+**Method.** `origin/main` had not moved. `i18n_splice_work.mjs` per locale: 17,019 kept, 14 added,
+12 dropped (sports 9/8, after-school 2/2, summer-programs 2/1, financial-aid-report 1/1), the
+same set in all nine. 13 of the 14 were paired with their reviewed predecessor by `at` path from
+the committed work files and edited in place; Latin's new softball note took the locale's shipped
+"lost the … to" wording. The day label is each locale's shipped "M–F · M–Th in 4-day wks" made
+singular. Translated in the main window (126 units, too few for nine agents), checked by a
+validator: figures and `$` amounts verbatim, `**` pairs, length ratio. Overlays rebuilt for all
+14 topics × 9 locales. No content block or chrome key needed work.
+
+**Kept over the validator:** Cannon's "playoff 2nd round" is an ordinal word in es, ht, hi, fa
+and ar, as in each locale's reviewed predecessor. These are `check:digits`' 5 items.
+
+**Verified:** `npx tsc -b` clean; `npm run build` passes every gate, `check:live` included.
+`check:runtime`, `check:chrome`, `check:dates`, `check:translations`, `check:fr`, `check:hi`,
+`check:fa`, `check:bidi`, `check:moneytext`, `check:currency`, `check:money`,
+`check:consistency`, `check:cardlink` all 0. `check:sepdrift` and `check_figures.py` 0 in all
+nine. `i18n:leaks`: none of this round's strings flagged in any locale. Path replay: TOTAL 3 per
+locale, exactly the plan's expected set (PD's two reordered `bars[].program` names and Latin's
+new `rows[10].program`, never-extracted name fields). `audit:moneyrender -- --all` (es, fr, it)
+0. `audit:daterender` 0 at its default branch scope, not `--all`: the only script change is
+`check_consistency.mjs`, a build check, so the plan's "full scope" was more than needed (user
+asked, 2026-12-07). Headless render probe, every `<details>` open: 135/135 placements in nine
+locales (fa/ar after stripping render-time bidi isolates).

@@ -6553,8 +6553,6 @@
         "charlotte-country-day:catalog.camps[0].dayLabel",
         "charlotte-country-day:catalog.camps[1].dayLabel",
         "charlotte-country-day:catalog.camps[2].dayLabel",
-        "charlotte-country-day:catalog.camps[3].dayLabel",
-        "charlotte-country-day:catalog.camps[5].dayLabel",
         "charlotte-country-day:catalog.camps[7].dayLabel",
         "charlotte-country-day:catalog.camps[8].dayLabel",
         "charlotte-country-day:catalog.camps[9].dayLabel",
@@ -6723,6 +6721,15 @@
       "t": "Classi 1–9"
     },
     {
+      "text": "M–F · M–Th in 4-day wk",
+      "of": "4a0b1b32",
+      "at": [
+        "charlotte-country-day:catalog.camps[3].dayLabel",
+        "charlotte-country-day:catalog.camps[5].dayLabel"
+      ],
+      "t": "L–V · L–G nella sett. di 4 giorni"
+    },
+    {
       "text": "June 8-12; June 15-18; June 22-26",
       "of": "4971fb10",
       "at": [
@@ -6765,12 +6772,12 @@
       "t": "29 giugno-2 luglio"
     },
     {
-      "text": "The school’s traditional full-day camp, offered in three weeks here, plus the shortened July 3 week (listed separately).",
-      "of": "18207c9b",
+      "text": "The school’s traditional full-day camp, offered in three weeks here, one of them the shortened Juneteenth week, plus the shortened July 3 week (listed separately).",
+      "of": "8b6b44d7",
       "at": [
         "charlotte-country-day:catalog.camps[5].desc"
       ],
-      "t": "Il campo tradizionale a giornata intera della scuola, proposto qui in tre settimane, più la settimana accorciata del 3 luglio (elencata a parte)."
+      "t": "Il campo tradizionale a giornata intera della scuola, proposto qui in tre settimane, tra cui la settimana accorciata di Juneteenth, più la settimana accorciata del 3 luglio (elencata a parte)."
     },
     {
       "text": "JK–Grade 5",
