@@ -1,7 +1,7 @@
 ---
 name: pdlearning
 title: Add Providence Day School to Learning Support & Student Services
-status: in-progress
+status: english-done
 phases: 2
 created: 2026-12-07
 branch: feat/pdlearning
@@ -488,7 +488,7 @@ precedent.
 | `src/data/learningSupport.ts` | import + `PROGRAMS` entry |
 | `src/data/learningSupport/README.md` | school list |
 | `scripts/i18n_topics.mjs` | comment only |
-| `src/data/collegeSupportPrograms/providence-day.ts` | reword `wholeClass.support[2].text` and `flags[0].text`; add a source |
+| `src/data/collegeSupportPrograms/providence-day.ts` | reword `wholeClass.support[2].text` and `flags[0].text`, and the `verdict.checklist[4]` question (review pass 1); add a source |
 | `.claude/skills/learning-support/SKILL.md`, `.claude/SKILLS.md` | thinnest school → Providence Day |
 | `.claude/docs/DATA-SCHEMA.md` | regenerated |
 | `src/data/overlays/work/{learning-support,college-support}.<lang>.json` ×9 | splice (Phase 2) |
@@ -635,3 +635,30 @@ precedent.
   the verify flag shows on the dev server only; other schools' rows HG 23, Cannon 25, DD 27,
   CCD 24, CCHS 24; overflow 0 at 1280 light, 1280 dark and 390; all six card deep links open
   their card at 80px. `audit:mobile` (scoped): 0 broken cards, 0 page overflow.
+
+### Adversarial review 2026-12-07
+
+| Pass | Found | Confirmed | Rejected | Fixed | Declined |
+|---|---|---|---|---|---|
+| 1 | 8 | 6 | 2 | 6 | 0 |
+| 2 | 2 | 2 | 0 | 2 | 0 |
+| 3 | 1 | 1 | 0 | 1 | 0 |
+
+Pass 1 (renumbered by severity; reviewer's number in brackets):
+- #1 (R1) should-fix — College Support checklist question asked what the reworded row answers: **fixed** (OT clause dropped).
+- #2 (R2) should-fix — lead credited the Learning Specialist eligibility sentence to the whole department: **fixed**.
+- #3 (R3) should-fix — lead muted line dropped "Lower School" and called tutoring "on campus": **fixed**.
+- #4 (R4) minor — "in every classroom" was our inference: **fixed** (dropped in two places).
+- #5 (R5) minor — staff note widened "summer tutorials" to all tutoring: **fixed**.
+- #6 (R7) minor — College Support research body still said speech not published: **fixed** (three lines marked superseded).
+- R6 — `counselors: 5 vs 6` R8 pair: **rejected**, college counselors vs school counselors, a legitimate difference.
+- R8 — status not yet flipped: **rejected**, the flip happens at the English stop by design.
+
+Pass 2:
+- #1 should-fix — the plan still expected 2 retired college-support stamps and showed the pre-review wording: **fixed** (counts in steps 7 and 9 and Verification; Implementation notes).
+- #2 minor — the Method entry did not cover occupational therapy though a marker pointed to it: **fixed** (S1c sentence quoted; `TO VERIFY` marked confirmed).
+
+Pass 3:
+- #1 minor — *Files touched* still listed two College Support strings: **fixed, not re-reviewed** (the checklist question added).
+
+Open: none.
