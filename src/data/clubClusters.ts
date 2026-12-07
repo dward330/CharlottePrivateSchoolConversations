@@ -445,7 +445,7 @@ const CHARLOTTE_CATHOLIC: ClubClusters = {
       oneLiner: 'The one club with a documented competitive record — but it is from 2017',
       evidence: 'reported',
       evidenceLabel: 'School news — stale',
-      note: 'Diocesan coverage records a North Carolina state runner-up finish and a Program Oral Interpretation state champion. That coverage is from 2017, so no current standing can be claimed. The club meets in the CCHS Media Center under Mrs. Jennifer Taylor.',
+      note: 'Diocesan coverage records a North Carolina state runner-up finish and a Program Oral Interpretation state champion. That coverage is from 2017, so no current standing can be claimed. The 2026–27 directory lists Mrs. Montague as advisor, in Room 308.',
       source: 'catholicnewsherald.com (2017); clubs directory',
     },
     {
@@ -459,10 +459,10 @@ const CHARLOTTE_CATHOLIC: ClubClusters = {
     },
     {
       name: 'STEM clubs →',
-      oneLiner: 'Robotics, Medical Pathways, Finance',
+      oneLiner: 'Robotics, Health Occupations Students of America, Science Interest, Finance',
       evidence: 'reported',
       evidenceLabel: 'Named only',
-      note: 'Robotics exists to "promote STEAM in Charlotte Catholic and allow members to get hands-on experience" under Mr. Tucker in Room 517. But no competition circuit, team number or result is published for it. Medical Pathways and Finance are career-exploration clubs with guest speakers rather than competitive teams.',
+      note: 'Robotics exists to "promote STEAM in Charlotte Catholic and allow members to get hands-on experience" under Mr. Tucker in Room 512. But no competition circuit, team number or result is published for it. Health Occupations Students of America and the Science Interest Club are new to the 2026–27 directory and publish no description yet. Finance is a career-exploration club, not a competitive team.',
       source: 'Clubs directory',
     },
     {
@@ -472,6 +472,15 @@ const CHARLOTTE_CATHOLIC: ClubClusters = {
       evidenceLabel: 'Named only',
       note: 'Model UN is the only entry that competes in the usual way, and CCHS publishes no conference attendance or awards for it. The rest are discussion and faith-formation clubs. Several are explicitly framed through a Catholic lens, which is what sets this school\u2019s academic clubs apart.',
       source: 'Clubs directory',
+    },
+    // New to the 2026–27 directory (plan consistency7, CCHS-W1).
+    {
+      name: 'Mock Trial and Moot Court',
+      oneLiner: 'New to the 2026–27 directory, both under Mr. DePalma',
+      evidence: 'reported',
+      evidenceLabel: 'Named only',
+      note: 'Both are listed in the Education category of the 2026–27 clubs directory, with Mr. DePalma as advisor in Room 513. Neither entry publishes a description yet, and CCHS publishes no competition circuit or result for either.',
+      source: 'Clubs directory (2026–27)',
     },
     {
       name: 'The publications gap',

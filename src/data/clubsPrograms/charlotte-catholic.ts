@@ -1,17 +1,16 @@
 // Charlotte Catholic High School — the three Student Clubs cards.
 //
-// The clubs directory is unusually enumerable for this roster: 76 clubs across
-// six named categories, most carrying a staff advisor, a meeting room and a
-// written purpose. That count was established by parsing the page's RAW HTML,
-// not by reading a summary — a page-summarizer pass over the same page returned
-// 106 clubs, an overcount produced by renumbering within categories. The raw
-// parse yields 78 title blocks, two of which ("Links & Resources", "Stay
-// Connected") are sidebar furniture rather than clubs, giving 76.
+// The clubs directory is unusually enumerable for this roster: 61 clubs across
+// six named categories in its 2026–27 edition ("updated for the 26-27 school
+// year"), every one with a staff advisor and nearly all with a meeting room. Read
+// in Chrome 2026-12-06 and counted from the rendered title blocks, leaving out
+// the page furniture and the six category headings (plan consistency7, CCHS-W1).
+// It replaces the 2025–26 directory's 76, compiled 2026-08-18 from raw HTML.
 //
 // Worth knowing: the 2025-26 school PROFILE says CCHS "offers over 50 club
 // opportunities each year" — a conservative round number in prose. The 2026-27
 // edition does not reprint the figure, so the quote stays cited to 2025-26. The
-// directory is the countable source and it enumerates 76, which is what the
+// directory is the countable source and it enumerates 61, which is what the
 // Compare row uses.
 //
 // ⚠️ Service is a GRADUATION REQUIREMENT here, not a voluntary programme:
@@ -38,45 +37,44 @@ const GUIDE =
 
 export const charlotteCatholic: ClubsProgram = {
   affinity: {
-    headline: '76 clubs in six categories, nearly all with a named advisor and a room.',
+    headline: '61 clubs in six categories, every one with a named advisor and nearly all with a room.',
     subhead:
-      'The directory is unusually transparent: most entries publish a written purpose, a staff advisor and where the club actually meets.',
+      'The directory is unusually transparent. Every entry names a staff advisor, nearly all say where the club meets, and 34 of the 61 already publish a written purpose.',
     umbrella: {
       name: 'Campus Ministry',
       detail:
-        'The clubs directory sits under Campus Ministry, not student activities, and that shapes the mix. Service is the largest block, with 23 of the 76 clubs, and several clubs in other categories have a faith focus. Campus Ministry’s team includes “student Peer Ministers who help coordinate opportunities for the school community to practice and explore their faith.”',
+        'The clubs directory sits under Campus Ministry, not student activities, and that shapes the mix. Education is the largest block, with 16 of the 61 clubs, then Sports with 13 and Service with 12. Several clubs have a faith focus. Campus Ministry’s team includes “student Peer Ministers who help coordinate opportunities for the school community to practice and explore their faith.”',
     },
     groups: [
+      // Rebuilt from the 2026–27 directory (plan consistency7, CCHS-W1). Spanish Club,
+      // Legacy Club, Morgan’s Message, Alopecia and Food and Friends are not on it.
       { name: 'Achievers Club', detail: 'Creates an intentional space for sharing among Black students. Advisor Dr. Sigwald, Room 225.' },
-      { name: 'Asian American Pacific Islander Club', detail: 'For students who share or are interested in an Asian-American and Pacific Islander background. Advisor Mr. Pham, Library.' },
-      { name: 'German Club', detail: 'Promotes German language and culture. Advisor Mrs. Schmid-Rankin, Room 527.' },
-      { name: 'Spanish Club', detail: 'Shares the experiences of Spanish-speaking communities. Advisor Ms. Palomino, Room 204.' },
-      { name: 'Voices for All Club', detail: 'Promotes awareness and understanding of sign language. Advisor Mrs. Bick, Room 318.' },
-      { name: 'Legacy Club', detail: 'Brings together students whose parents graduated from CCHS. Advisors Mrs. Clementi and Mr. Morgan, Room 218.' },
-      { name: 'Mental Health Club', detail: 'Raises awareness of mental health in the school community. Advisor Mrs. Clementi, Counseling.' },
-      { name: 'Morgan’s Message Club', detail: 'Normalizes conversations about mental and physical challenges among student-athletes. Advisor Mr. Christmas, Gym.' },
-      { name: 'Alopecia Club', detail: 'Supports students affected by alopecia. Advisor Mrs. Best, Campus Ministry.' },
-      { name: 'Food and Friends', detail: 'Food-allergy awareness, with food-drive service. Advisor Ms. Davaz, Room 205.' },
+      { name: 'Asian American Pacific Islander Awareness Club', detail: 'For students who share or are interested in an Asian-American and Pacific Islander background. Advisor Mr. Pham, SLC.' },
+      { name: 'Bilingual Buddies', detail: 'Listed in the Culture category, with no description yet. Advisor Mrs. Garmilla, Room 202.' },
+      { name: 'German Club', detail: 'Promotes German language and culture. Advisor Mrs. Schmid-Rankin.' },
+      { name: 'Traditional Spanish Music & Culture Club', detail: 'Listed in the Culture category, with no description yet. Advisor Mrs. Davaz, Room 205.' },
+      { name: 'Voices for All Club (ASL)', detail: 'Promotes awareness and understanding of sign language. Advisor Mrs. Montione, Room 313.' },
+      { name: 'Mental Health Awareness Club', detail: 'Raises awareness of mental health in the school community. Advisor Mrs. Clementi, SLC.' },
     ],
     strips: [
       {
         title: 'The six categories',
         hint: 'as the school groups them',
-        text: 'Education 16 · Service 23 · Community 9 · Culture 4 · Sports 15 · General Interest 9. Service is the single largest block, which follows from a school where service is a graduation requirement.',
+        text: 'Education 16 · Service 12 · Community 7 · Culture 5 · Sports 13 · General Interest 8. Education is the largest block and Sports the second, in the 2026–27 directory.',
       },
       {
         title: 'Culture is the smallest category',
-        hint: '4 of 76',
-        text: 'Achievers, Asian American Pacific Islander, German and Spanish clubs. For a school of 1,330 (2023–24, NCES) in a diverse metro area, four identity-and-culture groups is a short list next to the 23 service clubs. That balance is worth asking about on a visit.',
+        hint: '5 of 61',
+        text: 'Achievers, Asian American Pacific Islander Awareness, Bilingual Buddies, German, and Traditional Spanish Music & Culture. For a school of 1,330 (2023–24, NCES) in a diverse metro area, five identity-and-culture groups is a short list next to the 16 education clubs. That balance is worth asking about on a visit.',
       },
       {
         title: 'Sports clubs are a real second tier',
-        hint: '15 clubs',
-        text: 'Climbing · figure skating · girls’ rugby · men’s rugby · golf · lacrosse · pickleball · ping pong · sailing · skateboarding · soccer · wakeboarding and more. Several meet off campus, at Inner Peaks, Davie Park, Renaissance Skate Park and the Carolina Sports Complex. A student who does not make a 6A varsity team still has somewhere to play.',
+        hint: '13 clubs',
+        text: 'Figure skating · fishing · pickleball · ping pong · sailing · Gloves Up · Running for a Reason, plus clubs about sport: Fellowship of Christian Athletes, athletic recruiting, Sports Medicine, Sports Debate, Fueling Success in Sports and Women’s Varsity Athletics. A student who does not make a 6A varsity team still has somewhere to play.',
       },
       {
         title: 'Advisors are named, rooms are published',
-        text: 'Almost every one of the 76 entries lists a staff advisor and a meeting room. That is an unusual amount of published detail about how clubs run. The list also gives a family a practical way to ask who actually runs a group.',
+        text: 'Every one of the 61 entries lists a staff advisor, and all but three list a meeting room. That is an unusual amount of published detail about how clubs run. The list also gives a family a practical way to ask who actually runs a group.',
       },
     ],
     leadership:
@@ -84,7 +82,7 @@ export const charlotteCatholic: ClubsProgram = {
     flags: [
       {
         kind: 'count',
-        text: 'The 2025-26 school profile says "over 50 club opportunities"; the clubs directory enumerates 76. Both are the school’s own figures. The directory is the countable one and is what this app reports.',
+        text: 'The 2025-26 school profile says "over 50 club opportunities"; the 2026–27 clubs directory enumerates 61. Both are the school’s own figures. The directory is the countable one and is what this app reports.',
       },
       {
         kind: 'gap',
@@ -128,11 +126,11 @@ export const charlotteCatholic: ClubsProgram = {
         source: { label: 'School Profile 2026-2027 (PDF)', url: PROFILE_2627 },
       },
       {
-        value: '23',
+        value: '12',
         valueLabel: 'service clubs',
         name: 'The service block',
         detail:
-          'The largest of the six club categories. Its clubs include Best Buddies · Habitat for Humanity · Red Cross · Ronald McDonald House · Caritas · Mel’s Diner · Muffin Ministry · Beds for Kids · Helping Moms in Need · Golden Hearts · Live Like Bryant · Wayfinders Ambassadors · the U.S. Service Academy Club. Several meet off campus, at the Habitat ReStore and at St. Matthew’s Parish Center.',
+          'The third-largest of the six club categories in the 2026–27 directory, after Education (16) and Sports (13). Its clubs include Best Buddies · Habitat for Humanity · Alex’s Lemonade Stand · Change Lives Together · Environmental Club · Letters to Little Buddies · Live Like Bryant · Random Acts of Kindness · Holy Angels · Daughters of Mary · Sons of St. Joseph · the U.S. Service Academy Club. Habitat meets at the ReStore or a construction site, and Holy Angels meets at Holy Angels.',
         source: { label: 'Clubs directory', url: CLUBS },
       },
       // The school's current pages disagree, and the row says so (user,
@@ -191,7 +189,7 @@ export const charlotteCatholic: ClubsProgram = {
       },
       {
         kind: 'not-a-club',
-        text: 'CCHS runs a school newspaper, a literary magazine, a yearbook and a podcast. But they run as ENGLISH COURSES (Journalism 234 and Yearbook 235), not as clubs, which is why none appears in the 76-club directory. Both are year-long electives for grades 10–12. Each requires a B average in English and a teacher recommendation. Yearbook also requires an application and an interview.',
+        text: 'CCHS runs a school newspaper, a literary magazine, a yearbook and a podcast. But they run as ENGLISH COURSES (Journalism 234 and Yearbook 235), not as clubs, which is why none appears in the 61-club directory. Both are year-long electives for grades 10–12. Each requires a B average in English and a teacher recommendation. Yearbook also requires an application and an interview.',
       },
     ],
     sources: [

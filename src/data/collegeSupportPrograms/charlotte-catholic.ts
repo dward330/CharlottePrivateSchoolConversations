@@ -636,7 +636,7 @@ export const charlotteCatholic: CollegeSupportProgram = {
           'Take the AP load the school names as most demanding — 2 in junior year, 4 in senior year — and clear the competitive application for each course.',
           'Take the AP exam in every AP course. It is mandatory here, so the 94% scoring 3+ counts every AP student. No one can opt out of it.',
           'Go past 70 service hours. The requirement is universal, so the hours themselves do not differentiate — the parish and leadership roles behind them do.',
-          'Use the 76-club directory to build depth rather than breadth: five honor societies carry published GPA thresholds, from NHS at 3.9 to Mu Alpha Theta at 4.5 in mathematics.',
+          'Use the 61-club directory to build depth rather than breadth: five honor societies carry published GPA thresholds, from NHS at 3.9 to Mu Alpha Theta at 4.5 in mathematics.',
           'For a classical or theology-facing application, the St. Augustine Scholars Program is a four-year differentiator that few applicants anywhere will carry.',
         ],
       },

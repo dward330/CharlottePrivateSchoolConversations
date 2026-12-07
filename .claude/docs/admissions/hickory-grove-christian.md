@@ -1,5 +1,5 @@
 # Hickory Grove Christian School — Admissions
-> Distilled from 4 source document(s) in `source-material/admissions/hickory-grove-christian/`. Auto-extracted full text, lightly cleaned. Rebuilt 2026-11-22.
+> Distilled from 4 source document(s) in `source-material/admissions/hickory-grove-christian/`. Auto-extracted full text, lightly cleaned. Rebuilt 2026-12-06.
 **Documents:** Grade-by-Grade Application Plans, Live-Site Refresh 2026-10-04, Live-Site Refresh 2026-11-04, School Profile 2026-2027
 
 
@@ -440,6 +440,16 @@ School and Grace Christian School (VT) were never treated as HGCS policy.
  page about the school; used only for the 704-531-4198 number and program facts
 - `/admissions/registration-info` — **404 on live fetch**; stale 2024–25 duplicate. Recorded
  so a later pass does not go looking for it.
+
+## Method
+
+### Re-verification 2026-12-06 (plan consistency7, implement)
+
+- https://files.smartsites.parentsquare.com/14485/newfamilyadmissionschecklistesnodate.pdf (linked from
+ https://hgchristian.org/admissions/admissions-process; curl, HTTP 200, application/pdf), "Revised
+ 11/17/25". Under "1st-5th Grade" it lists "Student Questionnaire (4th & 5th)". So the Elementary
+ records cell names the questionnaire for grades 4–5 (finding HG-W1). The self-scan sweep found the
+ record's two older resource-manager checklist URLs now return 404.
 
 
 ---

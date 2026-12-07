@@ -17,6 +17,7 @@ import { SHOW_TO_VERIFY } from '../lib/toVerify.ts'
 import type { PipelineCounts } from '../lib/pipeline.ts'
 import { assetUrl } from '../lib/asset.ts'
 import { useTranslation } from 'react-i18next'
+import i18n from '../lib/i18n.ts'
 import { SourceRow } from './SourceRow.tsx'
 import { DepthChip, DepthLegend } from './DepthChip.tsx'
 import { PhotoViewer, PhotoZoomButton, type ViewerPhoto } from './PhotoViewer.tsx'
@@ -147,7 +148,7 @@ function CupSigned({ value }: { value: number }) {
 
 /** The headline sentence for whichever state the school is in. */
 function cupHeadlineText(stats: CupHeadline, t: ReturnType<typeof useTranslation>['t']) {
-  const { latest, lastWin, bestFinish, cupsWon, seasonsTotal, currentStreak } = stats
+  const { latest, lastWin, bestFinish, bestFinishSeasons, cupsWon, seasonsTotal, currentStreak } = stats
   if (currentStreak >= 2) {
     return t('sports.cup.headlineStreak', {
       count: currentStreak,
@@ -172,8 +173,20 @@ function cupHeadlineText(stats: CupHeadline, t: ReturnType<typeof useTranslation
     })
   }
   const ordinal = t('sports.cup.place', { count: bestFinish.place, ordinal: true })
+  const place = bestFinish.tied ? t('sports.cup.tied', { place: ordinal }) : ordinal
+  // The same best place in more than one season names every one of them, joined
+  // in the reader's language (a separate key, so each locale phrases a list).
+  if (bestFinishSeasons.length > 1) {
+    const lang = i18n.resolvedLanguage ?? i18n.language ?? 'en'
+    return t('sports.cup.headlineNeverTied', {
+      place,
+      association: bestFinish.association,
+      classification: bestFinish.classification,
+      seasons: new Intl.ListFormat(lang, { type: 'conjunction' }).format(bestFinishSeasons),
+    })
+  }
   return t('sports.cup.headlineNever', {
-    place: bestFinish.tied ? t('sports.cup.tied', { place: ordinal }) : ordinal,
+    place,
     association: bestFinish.association,
     classification: bestFinish.classification,
     season: bestFinish.season,

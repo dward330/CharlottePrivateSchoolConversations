@@ -229,9 +229,23 @@ export const davidsonDay: SportsProgram = {
         ],
         note: 'Seven different head coaches in eight documented seasons',
       },
+      // Appended 2026-12-06 (plan consistency7, X1 · DD-W1) from the Cup point sources'
+      // own evidence: the NCISAA archive (sport=19, 2025-2026, Division 2 girls
+      // lacrosse; Davidson Day reached neither earlier final) and the 2024 NCISAA
+      // Division III swimming results PDF. No record is typed for a runner-up cell.
+      {
+        program: 'Girls Lacrosse',
+        cells: [{ result: 'NONE' }, { result: 'NONE' }, { result: 'RUNNER-UP' }],
+        note: 'Lost the 2026 final 9–10 to Asheville School',
+      },
+      {
+        program: 'Boys Swimming',
+        cells: [{ result: 'RUNNER-UP' }, { result: 'NONE' }, { result: 'NONE' }],
+        note: 'Second at the 2024 Division III meet with 212 points, behind Trinity School of Durham and Chapel Hill’s 341.5',
+      },
     ],
     didNotWin:
-      'In 2025–26: volleyball (Wake Christian) · girls soccer (Gaston Christian) · boys basketball (Greensboro Day, which also eliminated Davidson Day in the semifinal) · both cross country titles (GRACE Christian of Raleigh) · boys soccer (Trinity Academy eliminated the Patriots in the quarterfinals).',
+      'In 2025–26: volleyball (Wake Christian) · girls soccer (Gaston Christian) · boys basketball (Greensboro Day, which also eliminated Davidson Day in the semifinal) · both cross country titles (GRACE Christian of Raleigh) · boys soccer (Trinity Academy eliminated the Patriots in the quarterfinals) · girls lacrosse (Asheville School, in the final).',
     bars: [
       { program: 'Boys Basketball', record: '30–1', pct: 0.968, tag: "'19–20 PEAK" },
       { program: 'Volleyball', record: '111–33–2', pct: 0.767, tag: '5 YRS' }, // ties count half: (111 + 1) ÷ 146

@@ -44,8 +44,8 @@
 | Girls Golf | — | — | STATE (won on a playoff hole) |
 | Girls Lacrosse | STATE 15–3 | RUNNER-UP | RUNNER-UP 10–13 |
 | Boys Swimming | STATE (462 pts, 4 records) | 2nd | 2nd |
-| Volleyball | 13–11 | 18–6 | RUNNER-UP 29–2 |
-| Field Hockey | 14–6 | 11–8 | RUNNER-UP 16–5 |
+| Volleyball | 12–9 | 17–6 | RUNNER-UP 29–2 |
+| Field Hockey | 14–6 | 15–9 | RUNNER-UP 19–5–1 |
 | Girls Soccer | RUNNER-UP | RUNNER-UP | — (quarterfinal) |
 | Girls Cross Country | — (3rd, 94 pts) | RUNNER-UP (86 to Country Day's 79) | not confirmed |
 | Boys Tennis | — (quarterfinal) | RUNNER-UP | RUNNER-UP |
@@ -56,8 +56,10 @@
 - 2026 boys golf: https://www.highschoolot.com/story/the-2026-ncisaa-4a-boys-golf-championships-scores-and-top-ten-results/22357812/
 - 2025–26 champions list: https://www.highschoolot.com/story/the-2025-26-ncisaa-team-state-champions-in-every-sport/22322092/
 
-Three-year win %: volleyball 60–19 (.759) · field hockey 41–19 (.683) · girls basketball
-52–28 (.650) · baseball 44–31–1 (.587) · boys basketball 45–38 (.542) · football 17–15 (.531).
+Three-year win %, from the school's own schedule pages (clshawks.com; updated 2026-12-06, plan
+consistency7, LAT-W1, replacing the MaxPreps figures first recorded here): volleyball 58–17 (.773) ·
+field hockey 48–20–1 (.706) · girls basketball 52–28 (.650) · baseball 44–31 (.587) · football 17–14
+(.548) · boys basketball 45–38 (.542). See the 2026-12-06 implement re-verification under ## Method.
 Volleyball's arc — rank 128 to rank 17 — is the best story in the data.
 https://www.maxpreps.com/nc/charlotte/charlotte-latin-hawks/volleyball/history/
 
@@ -277,3 +279,35 @@ bar of 42–19 (.689); section 2 above records 16–5 and 41–19 (.683). Read 2
 - Matrix against the Wells Fargo Cup point sources (round 6's LAT-V3 check, re-run): every point
   source year inside '23–24 to '25–26 has its matching STATE or RUNNER-UP cell, and no matrix
   STATE cell lacks a point source.
+
+### Re-verification 2026-12-06 (plan consistency7, implement)
+
+The user ruled 2026-12-06 that the school's own live figures win over MaxPreps for all six win-%
+bars. Each sport's schedule page on the school's athletics site was read with curl (HTTP 200; the
+volleyball slug is `womens-volleyball`, the bare `volleyball` path 302s to the home page). Each page
+prints "Season Record Overall W-L[-T]":
+
+| Sport | 2023-24 | 2024-25 | 2025-26 | Three seasons | MaxPreps basis it replaces |
+|---|---|---|---|---|---|
+| Volleyball | 12-9 | 17-6 | 29-2 | 58–17 | 13-11, 18-6, 29-2 (60–19) |
+| Field hockey | 14-6 | 15-9 | 19-5-1 | 48–20–1 | 14-6, 11-8, 16-5 (41–19); card had 42–19 |
+| Girls basketball | 13-12 | 17-9 | 22-7 | 52–28 | same total (52–28) |
+| Baseball | 12-13 | 18-6 | 14-12 | 44–31 | 12-13, 18-6-1, 14-12 (44–31–1) |
+| Boys basketball | 14-14 | 12-14 | 19-10 | 45–38 | same (45–38) |
+| Football | 2-7 | 8-3 | 7-4 | 17–14 | 2-8, 8-3, 7-4 (17–15) |
+
+URLs: https://clshawks.com/sports/womens-volleyball/schedule/2023-24 (and /2024-25, /2025-26);
+https://clshawks.com/sports/field-hockey/schedule/2023-24 (…); https://clshawks.com/sports/womens-basketball/schedule/2023-24 (…);
+https://clshawks.com/sports/baseball/schedule/2023-24 (…); https://clshawks.com/sports/mens-basketball/schedule/2023-24 (…);
+https://clshawks.com/sports/football/schedule/2023-24 (…). Each season's dates were checked to be the
+season the label names (fall 2023 for football and volleyball 2023-24, spring 2024 for baseball 2023-24).
+
+- Win percentage is W ÷ (W + L), ties left out, the formula every existing bar used (baseball
+  44–31–1 at .587, field hockey 42–19 at .689). So: volleyball .773, field hockey .706, girls
+  basketball .650, baseball .587, boys basketball .542, football .548.
+- One caveat, recorded rather than resolved: the 2023 football page lists the Oct 27 game at
+  Providence Day with no score, so its "2-7" counts nine games where MaxPreps counts ten (2-8). The
+  ruling (the school's own figure wins) is applied as written.
+- The volleyball and field hockey matrix cells restate these seasons, so they move to the school's
+  figures too: volleyball 12–9 and 17–6 ('23–24, '24–25), field hockey 15–9 ('24–25) and 19–5–1
+  ('25–26).

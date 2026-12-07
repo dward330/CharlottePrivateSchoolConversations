@@ -131,7 +131,7 @@ export const charlotteCatholic: ArtsProgram = {
       { season: '2025–26', kind: 'Musical', detail: 'The Wizard of Oz — five Blumey finalists' },
     ],
     whoRunsIt:
-      'Marcus Riter has led theatre at CCHS for twelve years. The program runs acting, directing, design and tech, costume and film as separate course strands, each with an Honors rung.',
+      'Marcus Riter has taught at CCHS for twelve years, as his faculty page puts it. The program runs acting, directing, design and tech, costume and film as separate course strands, each with an Honors rung.',
     venueNote:
       'Performances are staged in the MACS Fine Arts Center’s 650-seat auditorium, dedicated in 2022 and shared across all Mecklenburg Area Catholic Schools.',
     ledgerTitle: 'Blumey Awards ledger',
@@ -246,7 +246,7 @@ export const charlotteCatholic: ArtsProgram = {
       { when: 'Ongoing', name: 'Fine Arts Center gallery spaces', detail: 'exhibits alongside performances in the 2022 building' },
     ],
     footnote:
-      'Faculty: Melissa Parks (visual art and AP Studio Art) · Barry Johnson (photography and graphic design) · Jacob Bohan (band) · Marcus Riter (theatre, twelve years) · Tara Ryan (dance) · Christopher Jones (guitar). The nine named Fine Arts Center spaces: the 650-seat auditorium · two art studios · the band room · the broadcast studio · the ceramics studio · the dance studio · the darkroom · the photography/digital lab. The center serves all MACS schools, not CCHS alone, so CCHS shares its use with the other MACS schools.',
+      'Faculty: Melissa Parks (visual art and AP Studio Art) · Barry Johnson (photography and graphic design) · Jacob Bohan (band) · Marcus Riter (theatre; twelve years at CCHS, per the faculty page) · Tara Ryan (dance) · Christopher Jones (guitar). The nine named Fine Arts Center spaces: the 650-seat auditorium · two art studios · the band room · the broadcast studio · the ceramics studio · the dance studio · the darkroom · the photography/digital lab. The center serves all MACS schools, not CCHS alone, so CCHS shares its use with the other MACS schools.',
     sources: [
       { label: 'charlottecatholic.org — Meet the arts faculty', url: FACULTY },
       { label: 'charlottecatholic.org — MACS Fine Arts Center', url: FAC },

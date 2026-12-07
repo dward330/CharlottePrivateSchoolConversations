@@ -179,6 +179,14 @@ export const charlotteCountryDay: SportsProgram = {
         ],
         note: 'Lost 6–5 in overtime to Durham Academy; outright CISAA champions',
       },
+      // Appended 2026-12-06 (plan consistency7, X1 · CCD-W1) from the NCISAA archive
+      // (sport=19, 2023-2024 and 2024-2025): Country Day lost both Division I finals.
+      // A bracket prints the record going into each round, so no record is typed.
+      {
+        program: 'Girls Lacrosse',
+        cells: [{ result: 'RUNNER-UP' }, { result: 'RUNNER-UP' }, { result: 'NONE' }],
+        note: 'Lost the 2024 final to Charlotte Latin and the 2025 final to Providence Day',
+      },
     ],
     didNotWin:
       'In 2025–26: girls swimming and boys lacrosse, both lost as runner-up (Providence Day and Durham Academy) · girls cross country, girls track, boys tennis and boys lacrosse (Durham Academy) · volleyball (North Raleigh Christian) · girls lacrosse, girls soccer and football (Providence Day) · both golf titles and wrestling (Charlotte Latin) · baseball (Charlotte Christian) · girls basketball (Cannon) · boys basketball (Forsyth Country Day).',

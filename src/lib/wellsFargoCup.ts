@@ -235,6 +235,12 @@ export type CupHeadline = {
   currentStreak: number
   /** Best place, most recent on a tie. */
   bestFinish: CupRecord
+  /**
+   * Every season at the best place, oldest first. The never-won headline names
+   * them all when there is more than one (plan consistency7, CAN-W5), so it does
+   * not read as if the latest were the only one. `bestFinish` keeps its meaning.
+   */
+  bestFinishSeasons: string[]
 }
 
 export function headlineStats(slug: string, ledger: CupLedger = CUP_LEDGER): CupHeadline | null {
@@ -263,6 +269,10 @@ export function headlineStats(slug: string, ledger: CupLedger = CUP_LEDGER): Cup
         : null,
     currentStreak: own.length - 1 - firstNonWin,
     bestFinish: own.reduce((best, r) => (r.place <= best.place ? r : best)),
+    bestFinishSeasons: (() => {
+      const best = Math.min(...own.map((r) => r.place))
+      return own.filter((r) => r.place === best).map((r) => r.season)
+    })(),
   }
 }
 

@@ -188,3 +188,17 @@ coverage. NCISAA filings are not public. This is a confirmed negative, not a res
   swimming, wrestling, tennis, golf, XC and track are not published.
 - The three CISAA Players of the Year preceding Austin Swartz are never named.
 - MaxPreps lists boys volleyball and girls wrestling; the school's own teams list does not.
+
+### Re-verification 2026-12-06 (plan consistency7, implement)
+
+Read in Claude in Chrome (scripted fetches to cannonschool.org return 403).
+
+- https://www.cannonschool.org/news-and-stories/in-the-news-details/~board/cannon-news-cougar-news-internal-sources/post/qa-with-coach-jim-baker-on-500-wins:
+  "In January 2026, Cannon’s 75–65 victory over Northwest Guilford High School marked Baker’s 500th
+  career win (344 at the collegiate level and 156 in high school)." and "In 1994, Baker became head
+  coach at Catawba, where he compiled a 344–236 record over 20 seasons." So 500+ is a career total
+  across college and high school, not a college-only figure (CAN-W4).
+- https://www.cannonschool.org/kelvin-drakeford: "Head Coach of varsity girls basketball … is
+  entering his eleventh season at Cannon and his sixth season as Director of the girls basketball
+  program. Previously, he spent five seasons with the Cannon boys basketball program". The page is
+  undated, so the card dates his start ("since 2015–16") rather than counting seasons (CAN-W3).

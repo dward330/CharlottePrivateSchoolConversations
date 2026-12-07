@@ -638,7 +638,7 @@ export const charlotteChristian: CollegeSupportProgram = {
 
   edge: {
     headline:
-      'The Academic Conservatory is the real differentiator — a transcript-noted arts credential — and Winterim puts every student somewhere off campus each year, at the turn of February and March.',
+      'The Academic Conservatory is the real differentiator: a transcript-noted arts credential. Winterim gives every student a week of on-campus, local or travel experiences each year, at the turn of February and March.',
     subhead:
       'The second lever is a Christian-college network most peer schools do not have: NACCAP membership and a named Christian-college tier that 14% of graduates actually use.',
     levers: [

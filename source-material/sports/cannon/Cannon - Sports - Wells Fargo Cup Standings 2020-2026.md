@@ -64,6 +64,15 @@ Sources:
 - 2021 Division II football, co-op and final score (Cannon Magazine, Winter/Spring 2022): https://issuu.com/cannonschool/docs/cannonmag_winterspring_2022issuurev/26
 - 2021 Division II football, 34–31 on 11/19/2021 (MaxPreps): https://www.maxpreps.com/nc/concord/cannon-cannon-concord-academy-cougars/football/schedule/all-time
 
+### Re-verification 2026-12-06 (plan consistency7, implement)
+
+- http://results.tfmeetpro.com/Mitchell_Timing/NCISAA_Division_1_Track_and_Field_Championships/
+  (curl, HTTP 200; "NCISAA Division 1 Track and Field Championships Lewisvile, NC 5/15/2026 -
+  5/16/2026"), "Female Teams": "1 Durham Academy DAU 123", "2 Cannon CAN 112", "3 Charlotte Country
+  Day CCDS 104". Girls track is Cannon's runner-up finish of 2025–26; the Winning Record card gains a
+  Girls Track & Field row (user ruling, CAN-W6). The same page's "Male Teams" shows "2 Cary Academy
+  87" and "2 Charlotte Christian 87", tied for second.
+
 ## Wells Fargo Cup results for Cannon
 
 All six seasons are NCISAA 4A. Copied from the official tables and identical to `CUP_RECORDS`.

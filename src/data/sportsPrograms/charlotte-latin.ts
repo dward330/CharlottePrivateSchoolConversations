@@ -177,19 +177,27 @@ export const charlotteLatin: SportsProgram = {
       },
       {
         program: 'Volleyball',
+        // Season records from the school's own schedule pages (clshawks.com
+        // womens-volleyball/schedule/<season>, read 2026-12-06), which win over
+        // MaxPreps by the user's standing rule (plan consistency7, LAT-W1).
+        // MaxPreps had 13-11 and 18-6 for the first two seasons.
         cells: [
-          { result: 'NONE', record: '13–11' },
-          { result: 'NONE', record: '18–6' },
+          { result: 'NONE', record: '12–9' },
+          { result: 'NONE', record: '17–6' },
           { result: 'RUNNER-UP', record: '29–2' },
         ],
         note: 'From rank 128 to rank 17 in three years — the best arc in the program',
       },
       {
         program: 'Field Hockey',
+        // The school's own schedule pages (clshawks.com field-hockey/schedule/<season>,
+        // read 2026-12-06): "Overall 14-6", "15-9", "19-5-1". The '25–26 page prints
+        // the final season record, so the runner-up cell carries it (plan consistency7,
+        // LAT-W1). MaxPreps had 11-8 and 16-5; the old 17–5 was a pre-final bracket cell.
         cells: [
           { result: 'NONE', record: '14–6' },
-          { result: 'NONE', record: '11–8' },
-          { result: 'RUNNER-UP', record: '17–5' },
+          { result: 'NONE', record: '15–9' },
+          { result: 'RUNNER-UP', record: '19–5–1' },
         ],
         note: 'Lost the final 1–0 to top-seed Charlotte Country Day',
       },
@@ -219,18 +227,29 @@ export const charlotteLatin: SportsProgram = {
     ],
     didNotWin:
       'In 2025–26: volleyball (North Raleigh Christian) · field hockey and girls tennis (Charlotte Country Day) · girls lacrosse, girls soccer, football and girls swimming (Providence Day) · boys basketball (Forsyth Country Day) · girls basketball (Cannon) · boys lacrosse, boys tennis, girls cross country and girls track (Durham Academy) · boys soccer, boys cross country and boys track (Christ School) · boys swimming (Cary Academy) · baseball (Charlotte Christian) · softball (Covenant Day).',
+    // Three-season records ('23–24 to '25–26) summed from each sport's own schedule
+    // page on clshawks.com ("Season Record Overall"), read 2026-12-06. The school's
+    // figures win over MaxPreps by the user's standing rule (plan consistency7,
+    // LAT-W1). pct = W ÷ (W + L), ties left out, as before. Highest first.
     bars: [
-      { program: 'Volleyball', record: '60–19', pct: 0.759 },
-      { program: 'Field Hockey', record: '42–19', pct: 0.689 },
+      // womens-volleyball 12-9 · 17-6 · 29-2 (MaxPreps 60–19 replaced)
+      { program: 'Volleyball', record: '58–17', pct: 0.773 },
+      // field-hockey 14-6 · 15-9 · 19-5-1 (MaxPreps 41–19 replaced; the card had 42–19)
+      { program: 'Field Hockey', record: '48–20–1', pct: 0.706 },
+      // womens-basketball 13-12 · 17-9 · 22-7 (matches MaxPreps)
       { program: 'Girls Basketball', record: '52–28', pct: 0.65 },
-      { program: 'Baseball', record: '44–31–1', pct: 0.587 },
+      // baseball 12-13 · 18-6 · 14-12 (MaxPreps 44–31–1 replaced: the school prints no tie)
+      { program: 'Baseball', record: '44–31', pct: 0.587 },
+      // football 2-7 · 8-3 · 7-4 (MaxPreps 17–15 replaced). VERIFY: the 2023 page lists
+      // the Oct 27 game at Providence Day with no score, so it counts 9 games, not 10.
+      { program: 'Football', record: '17–14', pct: 0.548 },
+      // mens-basketball 14-14 · 12-14 · 19-10 (matches MaxPreps)
       { program: 'Boys Basketball', record: '45–38', pct: 0.542 },
-      { program: 'Football', record: '17–15', pct: 0.531 },
     ],
     seasonDetail: [
       {
         program: 'Volleyball',
-        text: 'The clearest rise at the school: 13–11 and ranked 128th in NC, then 18–6 and 35th, then 29–2 and 17th with a state-final appearance. Under Caitlin Peters, the 2025 team won 22 straight before its first loss.',
+        text: 'The clearest rise at the school: 12–9 and ranked 128th in NC, then 17–6 and 35th, then 29–2 and 17th with a state-final appearance. Under Caitlin Peters, the 2025 team won 22 straight before its first loss.',
       },
       {
         program: 'Wrestling',

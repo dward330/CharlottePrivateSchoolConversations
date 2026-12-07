@@ -531,7 +531,7 @@ this area yet". `check:metrics` cannot catch this: every subtopic DID match a ru
 
 `Society` — `name`, `division`, `recognizes`, `feedsFrom`
 
-`Honors` — `headline`, `subhead?`, `societies`, `adjacentTitle?`, `adjacent?`, `flags`, `sources`
+`Honors` — `headline`, `subhead?`, `firstColumn?`, `societies`, `adjacentTitle?`, `adjacent?`, `flags`, `sources`
 
 `ClubsProgram` — `affinity?`, `service?`, `honors?`
 

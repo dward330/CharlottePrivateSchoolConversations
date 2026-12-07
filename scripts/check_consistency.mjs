@@ -10,7 +10,7 @@
  * sweep on 2026-11-20 (plan `consistency`) found 101 such findings across the
  * 13 school pages, and no existing check compared a headline with its list.
  *
- * RULES (R1–R7 and R9–R12 gate the build; R8 is a report):
+ * RULES (R1–R7 and R9–R14 gate the build; R8 is a report):
  *   R1  College Pipeline funnel: a typed stage count, and every number in the
  *       headline directly before "commit…", "Division I" or "Power 4/Four"
  *       (at most two words between), equals the count derived from the 2024–26
@@ -22,9 +22,10 @@
  *   R2  "D1 commits by sport" bars: every D1 row lands in exactly one bar, and
  *       no bar names a sport the roster never uses. (Typed bar counts, the old
  *       shape, must sum to the D1 count.)
- *   R3  Camp catalog: a sampled catalog's "N of the M … are listed" equals the
- *       listed rows (or the distinct camp names, when it says "titles"); on a
- *       complete slate, every "N camps" in the intro or headline equals the
+ *   R3  Camp catalog: a sampled catalog's "N of the [roughly] M … are listed"
+ *       equals the listed rows (or the distinct camp titles, when it says
+ *       "titles" — a camp's separate "· four-day week" row is the same title);
+ *       on a complete slate, every "N camps" in the intro or headline equals the
  *       rows or the distinct names.
  *   R4  Course Offerings, Upper/High School: the teaser's leading count equals
  *       the Compare `us-courses` cell; where it differs from the rendered row
@@ -43,7 +44,8 @@
  *       sum of the headers.
  *   R8  REPORT ONLY. Per school, every "<number> <noun>" pair across all of its
  *       data (AP courses, seniors, counselors, camps, clubs, teams …) grouped by
- *       noun; a group holding more than one number is printed. Strings carrying
+ *       noun (the Compare row all-commits-2426 is skipped: its label's
+ *       "College commits" is athletes, not a college count; plan consistency7); a group holding more than one number is printed. Strings carrying
  *       a 4-digit year or "Class of" are skipped. Exit 0 always — a noun
  *       collision is a question, often a legitimate difference of basis, and a
  *       checker parked at a permanent non-zero count stops being read. The noun
@@ -77,10 +79,27 @@
  *       (Charlotte) is never the Providence campus, "South Atlantic" is SAC. Add a
  *       spelling to the fold when one appears. Never add a school to skip.
  *       Rows at level `Other` (dance, cheer: no association) are skipped.
+ *   R13 Winning Record vs the Wells Fargo Cup point sources (same page): every
+ *       title year or runner-up year a Cup point source lists that falls inside
+ *       the matrix's seasonLabels needs a matrix row for that program with a
+ *       STATE or RUNNER-UP cell in that column. A spring or winter year is the
+ *       season ending in it, a fall year the season starting in it; a 4-digit
+ *       column label is the calendar year of the final, and "2023–26" spans
+ *       those seasons. Programs match by sport and gender after folding names
+ *       ("Girls Track & Field" = trackField, "(B & G)" = both, swimming & diving
+ *       = swimming, football11 = football). Add a fold when one appears. Never
+ *       add a school to skip: Catholic's NCHSAA card runs like any other.
+ *   R14 Camp catalog: a row whose own desc prices or places it "in the four-day
+ *       …" week has a dayLabel that says so ("Mon–Thu", "M–Th", "4-day wk",
+ *       "4 days"). This is NOT the short-week price rule turned down in plan
+ *       `consistency3`, which needed a per-school registry of which weeks are
+ *       short: R14 reads one row at a time and holds it to its own words, so it
+ *       needs no registry. "In a four-day one" or "a four-day version runs …"
+ *       describes a session the row does not list, and is not read.
  *
  * Usage:
- *   node scripts/check_consistency.mjs            gate R1–R7, R9–R12; exit 1 on any finding
- *   node scripts/check_consistency.mjs --report   print R1–R12, always exit 0
+ *   node scripts/check_consistency.mjs            gate R1–R7, R9–R14; exit 1 on any finding
+ *   node scripts/check_consistency.mjs --report   print R1–R14, always exit 0
  *
  * Imports the per-school data files under plain Node (24+ type stripping),
  * never the *Program.ts registries (their import.meta.glob throws in Node).
@@ -247,10 +266,11 @@ for (const [slug, prog] of Object.entries(data.summer)) {
   const c = prog.catalog
   if (!c?.camps) continue
   const rows = c.camps.length
-  const names = new Set(c.camps.map((x) => x.name)).size
+  // A camp's separate four-day-week row is the same title (Country Day lists two).
+  const names = new Set(c.camps.map((x) => x.name.replace(/\s*·\s*(?:four|five)-day week$/i, ''))).size
   const intro = plain(c.intro)
   // A sampled catalog says so: "60 of the 251 offerings are listed below".
-  const sample = intro.match(/(\d[\d,]*) of the ([\d,]+) ([^.;:]{0,40}?)(?:are )?listed\b/)
+  const sample = intro.match(/(\d[\d,]*) of the (?:roughly |about |some )?([\d,]+) ([^.;:]{0,40}?)(?:are )?listed\b/)
   if (sample) {
     const n = Number(sample[1].replace(/,/g, ''))
     const byName = /titles|distinct/.test(sample[3])
@@ -526,6 +546,10 @@ const NOUNS = [
 // The noun is letters, spaces and hyphens only. `\w` here once let one match run
 // on through a second figure — "9 varsity sports across roughly 28 teams" read as
 // a single pair, so "28 teams" was never seen (plan `consistency2`).
+// Compare rows whose label reads as a noun group it is not: "College commits (all
+// levels)" counts athletes, so its "College" joined an institutions group at every
+// high school (plan consistency7, rule candidate 3).
+const R8_SKIP_KEYS = new Set(['all-commits-2426'])
 const PAIR = /(?<![\d.,$])(~?\d[\d,]*\+?)\s+([A-Za-z][A-Za-z -]{0,40})/g
 function r8For(slug) {
   const groups = new Map() // noun → Map(number → [where])
@@ -555,6 +579,7 @@ function r8For(slug) {
     }
   }
   for (const m of VALUE_METRICS) {
+    if (R8_SKIP_KEYS.has(m.key)) continue
     const v = m.values?.[slug]
     if (typeof v !== 'string') continue
     for (const [noun, re] of NOUNS)
@@ -640,13 +665,88 @@ for (const [key, rows] of byCollege) {
     `one college, one conference — ${key} disagrees: ${where.join(' | ')}`)
 }
 
+/* ------------------------------------------------------------------- R13 -- */
+
+const SPORT_FOLD = {
+  football11: 'football', football8: 'football', swimmingDiving: 'swimming', trackField: 'track',
+}
+const canonSport = (k) => SPORT_FOLD[k] ?? k
+// A matrix program name → { genders, sport }. Folds: "(B & G)" is both genders,
+// "& diving" / "& field" drop, "XC" is cross country. Add a fold when one appears.
+function parseProgram(name) {
+  let s = String(name).toLowerCase().replace(/\s+—.*$/, '').replace(/,.*$/, '')
+  const both = /\(b\s*&\s*g\)/.test(s)
+  s = s.replace(/\(.*?\)/g, '').trim()
+  const g = s.match(/^(boys|girls|men['’]s|women['’]s)\s+/)
+  const genders = both ? ['boys', 'girls'] : g ? [/^(boys|men)/.test(g[1]) ? 'boys' : 'girls'] : ['*']
+  if (g) s = s.slice(g[0].length)
+  const SPORTS = [
+    ['basketball', /basketball/], ['lacrosse', /lacrosse/], ['softball', /softball/],
+    ['baseball', /baseball/], ['volleyball', /volleyball/], ['golf', /golf/],
+    ['football', /football/], ['swimming', /swim/], ['track', /track/],
+    ['crossCountry', /cross country|\bxc\b/], ['fieldHockey', /field hockey/],
+    ['soccer', /soccer/], ['tennis', /tennis/], ['wrestling', /wrestling/],
+  ]
+  const sport = SPORTS.find(([, re]) => re.test(s))?.[0] ?? null
+  return { genders, sport }
+}
+// The column a point-source year falls in, or -1. Season labels: "'23–24",
+// "2024–25", "2019–20 finals", "2023–26 finals" (a span) or a 4-digit calendar year.
+function columnFor(labels, year, term) {
+  const [start, end] = term === 'fall' ? [year, year + 1] : [year - 1, year]
+  return labels.findIndex((l) => {
+    const y4 = String(l).match(/^(\d{4})$/)
+    if (y4) return Number(y4[1]) === year
+    const m = String(l).match(/(?:'|(\d\d))(\d\d)[–-](\d\d)/)
+    if (!m) return false
+    const century = m[1] ? Number(m[1]) * 100 : 2000
+    const a = century + Number(m[2])
+    let b = century + Number(m[3])
+    if (b < a) b += 100
+    return start >= a && end <= b
+  })
+}
+for (const [slug, prog] of Object.entries(data.sportsPrograms)) {
+  const rec = prog.record
+  const sources = prog.cup?.pointSources
+  if (!rec?.rows || !rec.seasonLabels || !sources) continue
+  const rows = rec.rows.map((r) => ({ r, ...parseProgram(r.program) }))
+  for (const ps of sources) {
+    const sport = canonSport(ps.sport)
+    const want = [
+      ...(ps.titleYears ?? []).map((y) => [y, 'title']),
+      ...(ps.runnerUpYears ?? []).map((y) => [y, 'runner-up']),
+    ]
+    for (const [year, kind] of want) {
+      const col = columnFor(rec.seasonLabels, year, ps.season)
+      if (col < 0) continue
+      const hit = rows.some(({ r, genders, sport: s }) =>
+        s === sport && (genders.includes('*') || genders.includes(ps.gender)) &&
+        /^(STATE|RUNNER-UP)/.test(String(r.cells?.[col]?.result ?? '')))
+      if (!hit)
+        add('R13', slug, `Cup point source ${ps.gender} ${ps.sport} lists a ${year} ${kind} (column "${rec.seasonLabels[col]}"), but the Winning Record has no ${ps.gender} ${sport} row with STATE or RUNNER-UP there`)
+    }
+  }
+}
+
+/* ------------------------------------------------------------------- R14 -- */
+
+for (const [slug, prog] of Object.entries(data.summer)) {
+  for (const c of prog.catalog?.camps ?? []) {
+    const desc = String(c.desc ?? '')
+    if (!/\bin the (?:four|4)-day\b/i.test(desc) || c.dayLabel == null) continue
+    if (/Th|\b4\b|four/i.test(String(c.dayLabel))) continue
+    add('R14', slug, `camp "${c.name}": desc prices or places it in the four-day week, but dayLabel is "${c.dayLabel}"`)
+  }
+}
+
 /* ---------------------------------------------------------------- output -- */
 
 // Rules that print with --report but do not fail the build. Empty today: R9–R11
 // joined the gate once the plan `consistency2` fixes brought each to zero.
 const REPORT_ONLY = new Set([])
 const gated = findings.filter((f) => !REPORT_ONLY.has(f.rule))
-const RULES = ['R1', 'R1b', 'R2', 'R3', 'R4', 'R4b', 'R5', 'R6', 'R7', 'R9', 'R10', 'R11', 'R12']
+const RULES = ['R1', 'R1b', 'R2', 'R3', 'R4', 'R4b', 'R5', 'R6', 'R7', 'R9', 'R10', 'R11', 'R12', 'R13', 'R14']
 if (REPORT || gated.length) {
   for (const rule of RULES) {
     const fs = (REPORT ? findings : gated).filter((f) => f.rule === rule)
@@ -674,7 +774,7 @@ if (REPORT) {
 
 console.log(
   gated.length
-    ? `\ncheck:consistency: ${gated.length} finding(s) across R1–R7 and R9–R12.`
-    : '\ncheck:consistency: R1–R7 and R9–R12 clean.',
+    ? `\ncheck:consistency: ${gated.length} finding(s) across R1–R7 and R9–R14.`
+    : '\ncheck:consistency: R1–R7 and R9–R14 clean.',
 )
 process.exit(REPORT ? 0 : gated.length ? 1 : 0)

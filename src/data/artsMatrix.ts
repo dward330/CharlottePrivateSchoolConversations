@@ -164,7 +164,8 @@ export const ARTS_MATRIX: ArtsTable = {
     ceramics: { MS: { source: 'Carmel Christian - The Arts - Middle School Visual Arts Curriculum 2026.md', quote: 'Projects will include drawing, painting, oven-baked clay, printmaking, design and many more.' } },
     printmaking: { MS: { source: 'Carmel Christian - The Arts - Middle School Visual Arts Curriculum 2026.md', quote: 'Drawing, painting, and printmaking as well as concept art is the focus for this elective.' } },
     drawingPainting: { MS: { source: 'Carmel Christian - The Arts - Middle School Visual Arts Curriculum 2026.md', quote: 'Drawing, painting, and printmaking as well as concept art is the focus for this elective.' } },
-    photography: { MS: { course: 'Digital Photography' }, US: 'Digital Photography' },
+    // No MS photography elective in the 2026–27 list (plan consistency7, CAR-W1).
+    photography: { US: 'Digital Photography' },
     visualArt: { LS: 'every K–4 student takes music and art', MS: 'Band · Choir · Ignite (MS Praise Band) · Art · Theatre', US: 'Visual Arts' },
     generalMusic: { LS: 'takes music and art' },
     choir: { LS: 'may join choir / creative arts', MS: 'Band · Choir', US: 'Choir (HS · 5th · MS)' },

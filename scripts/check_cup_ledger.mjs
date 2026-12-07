@@ -166,6 +166,10 @@ eq('CCD lead over next', cup.leadOverNext('charlotte-country-day'), [110, 27.5, 
 eq('Latin lead over next', cup.leadOverNext('charlotte-latin'), [71.25, 27.5, 42.5, 142.5, 92.5, 87.5])
 eq('Cannon lead over next', cup.leadOverNext('cannon'), [1.25, 17.5, 12.5, 7.5, 2.5, 15])
 eq('Cannon best finish', [cup.headlineStats('cannon').bestFinish.place, cup.headlineStats('cannon').bestFinish.season], [4, '2023–24'])
+// Every season at the best place, oldest first (plan consistency7, CAN-W5): the
+// never-won headline names both of Cannon's 4th places.
+eq('Cannon best-finish seasons', cup.headlineStats('cannon').bestFinishSeasons, ['2020–21', '2023–24'])
+eq('Charlotte Christian best-finish seasons (no tie)', cup.headlineStats('charlotte-christian').bestFinishSeasons, ['2023–24'])
 eq('Charlotte Christian lead over next', cup.leadOverNext('charlotte-christian'), [65, 52.5, 22.5, 5, 2.5, 80])
 eq('Charlotte Christian best finish', [cup.headlineStats('charlotte-christian').bestFinish.place, cup.headlineStats('charlotte-christian').bestFinish.season], [5, '2023–24'])
 eq('Covenant Day lead over next', cup.leadOverNext('covenant-day'), [17.5, 2.5, 17.5, 12.5, 50, 25])

@@ -111,7 +111,107 @@ any other school on this roster. **It is not used as the flagship result.** The 
 uses the **Blumey Awards finalists of 2024 to 2026** (fifteen finalist places, five in each year),
 which is recent, dated and independently verifiable.
 
-## The 76 clubs
+## The 61 clubs (2026–27 directory)
+
+Read 2026-12-06 in Claude in Chrome from https://www.charlottecatholic.org/departments/campus-ministry/clubs,
+which now says "The following clubs have been updated for the 26-27 school year. We ask for your
+patience as we update club descriptions". It replaces the 76-club list below (the 2025–26
+directory, compiled 2026-08-18) as the source of the Club Catalog. 61 clubs: Education 16 ·
+Service 12 · Community 7 · Culture 5 · Sports 13 · General Interest 8. The page names staff
+advisors only, no students. Descriptions are the page's own; a cut one ends in "…".
+
+### Education — 16 clubs
+
+| Club | Staff advisor | Room | Description |
+| --- | --- | --- | --- |
+| **Apologetics Club** | Mr. Sifuentes | 304 | The purpose of the Apologetics Club is to push the difficult topics of Catholicism into light as to give the students at CCHS more insight into what the Catholic faith teaches. |
+| **Beacon of Truth** | Mr. Kennelly | 309 | Educate the Beacon’s members with information pertaining to current events and the changing climate in the west through the lens of our Catholic faith. |
+| **Cougar Math Tutoring** | Mrs. Best | Commons | (none printed yet) |
+| **Finance Club** | Mrs. Moricone | 212 | The purpose of the Finance club is to learn more about personal finance, the stock market, and financial careers. |
+| **Global Citizens Club** | Ms. Cabana | 512 | The Global Citizens Club will meet to discuss global events and raise awareness by supporting organizations with fundraising and service grounded in faith and charity. |
+| **Good Reads Club** | Ms. Davaz | 205 | Good Reads Club strives to foster a love of reading outside of school by giving book recommendations and encouraging members to trade books with one another. Good Reads Club hosts a yearly children's book drive… |
+| **Health Occupations Students of America** | Mrs. Neider | 533 | (none printed yet) |
+| **Learning & Lattes** | Mr. DePalma | 513 | (none printed yet) |
+| **Mock Trial** | Mr. DePalma | 513 | (none printed yet) |
+| **Moot Court** | Mr. DePalma | 513 | (none printed yet) |
+| **Robotics Club** | Mr. Tucker | 512 | The purpose of the Robotics Club is to promote STEAM in charlotte Catholic and allow members to get hands on experience in one of the most important fields of engineering for the future. |
+| **Science Interest Club** | Mrs. Bick | (not printed) | (none printed yet) |
+| **Speech and Debate** | Mrs. Montague | 308 | The Speech and Debate team helps people to improve speaking and debating skills by competing at tournaments and creating a great community. |
+| **Voices for All Club (ASL)** | Mrs. Montione | 313 | The mission of our club is to promote awareness and understanding of sign language. The main goal is to provide a supportive and inclusive environment for learning beginner sign language. |
+| **Voices for Life** | Mrs. Cona | 200 & 202 | The Voices for Life exists to educate students on beginning and end of life issues and to advocate for the voiceless through prayer, service projects, and guest speakers. |
+| **Young Authors Club** | Mr. Smith | 222 | The Young Authors Club works to improve creative writing skills, share writing projects, and cultivate a love of creating writing. |
+
+### Service — 12 clubs
+
+| Club | Staff advisor | Room | Description |
+| --- | --- | --- | --- |
+| **Alex's Lemonade Stand** | Mr. Kennelly | 309 | (none printed yet) |
+| **Best Buddies** | Ms. Reynolds | 228 | The Best Buddies Club is dedicated to establishing a global volunteer movement that creates opportunities for 1:1 friendships. |
+| **Change Lives Together Club** | Mr. Goodier | 300 | The purpose of CLT Foundation is to enrich and change the lives of special needs kids as well as kids with life altering medical circumstances. |
+| **Daughters of Mary** | Mrs. Jerome | Chapel | (none printed yet) |
+| **Environmental Club** | Mrs. Albertson | 325 | The purpose of this Club is to establish a physical connection of stewardship for God’s creation with service projects that improve our treatment of ecosystems and resources. |
+| **Habitat for Humanity** | Mr. Smith | HFH Restore/Construction Site | The Habitat for Humanity club focuses on service opportunities revolving around the construction of houses as well as volunteer work within various restore departments around the Charlotte area. |
+| **Holy Angels** | Mr. Gbenyon | Holy Angels | (none printed yet) |
+| **Letters to Little Buddies** | Mrs. Fisher | 535 | Each member of the Letters to Little Buddies Club will have a pen pal from a MACS elementary school and write letters to them and do different projects with them. |
+| **Live Like Bryant** | Mr. Chuttey | 400 | The Mission of the Live Like Bryant Club is to raise money for the LLB foundation and help underprivileged children. |
+| **Random Acts of Kindness** | Mr. Sifuentes | 304 | (none printed yet) |
+| **Sons of St. Joseph** | Mr. Sie | Chapel | (none printed yet) |
+| **U.S. Service Academy Club** | Mrs. D'Ettore | College Room | The Service Academy Club will work to help students apply and prepare for each aspect of being in a military academy. |
+
+### Community — 7 clubs
+
+| Club | Staff advisor | Room | Description |
+| --- | --- | --- | --- |
+| **Elderly Hearts** | Mr. Goodier | 300 | (none printed yet) |
+| **Golden Paws** | Mrs. McManus | 305 | (none printed yet) |
+| **Mental Health Awareness Club** | Mrs. Clementi | SLC | The purpose of the Mental Health Club is to bring awareness to mental health issues in our school community and helping others in need |
+| **Mums for Moms** | Mrs. Simpson | 514 | (none printed yet) |
+| **Photography Club** | Mr. Johnson | 623 | The Photography Club creates an opportunity for students to build a community of interest through exploring the world of photography. |
+| **Roamin' Catholic** | Mr. Kuhn | 219 | (none printed yet) |
+| **Rosary Club** | Mrs. Friedman | 303 | The purpose of the Rosary club is to foster a deeper understanding and appreciation of the peaceful grace provided through the prayer of the Holy Rosary. |
+
+### Culture — 5 clubs
+
+| Club | Staff advisor | Room | Description |
+| --- | --- | --- | --- |
+| **Achievers Club** | Dr. Sigwald | 225 | The purpose of the Achievers Club is to create an intentional space for sharing among Black students and other students at Charlotte Catholic. |
+| **Asian American Pacific Islander Awareness Club** | Mr. Pham | SLC | The AAPI Awareness Club is a club that allows students who are interested in or share an Asian-American Pacific Islander… |
+| **Bilingual Buddies** | Mrs. Garmilla | 202 | (none printed yet) |
+| **German Club** | Mrs. Schmid-Rankin | TBD | The German Club works to promote the German language and culture through educational meetings, events, and service projects. |
+| **Traditional Spanish Music & Culture Club** | Mrs. Davaz | 205 | (none printed yet) |
+
+### Sports — 13 clubs
+
+| Club | Staff advisor | Room | Description |
+| --- | --- | --- | --- |
+| **Collegiate Athletics Recruiting Society** | Mr. Tucker | 517 | (none printed yet) |
+| **Fellowship of Christian Atheletes** | Mr. Christmas | Gym | The purpose of the Fellowship of Christian Athletes is to help athletes to know and grow in Christ and lead others to do the same… |
+| **Figure Skating Club** | Ms. El Fahsi | 208 | The purpose of the Figure Skating Club is to connect students who share a passion for figure skating and to help those interested learn how to skate. |
+| **Fishing Club** | Mr. Keese | Various Ponds | (none printed yet) |
+| **Fueling Success in Sports** | Mrs. Cusack | 310 | (none printed yet) |
+| **Gloves Up** | Mr. Christmas | Dance Room | (none printed yet) |
+| **Pickleball Club** | Mr. Queen | Gym | The purpose of the Pickleball Club is to allow students to participate in a very fun sport and make lasting connections with other students. |
+| **Ping Pong Club** | Mr. Silvey | Commons | The Ping Pong Club’s goal is to establish a community of new or existing ping pong players. |
+| **Running for a Reason** | Mr. Georges | 316 | The purpose of the Running with Reason club is to help raise awareness for different charities in charlotte by attending 5ks that are supporting them. |
+| **Sailing Club** | Mrs. Tripp | 324 | The purpose of the Sailing Club is to have fun sailing with friends and learn how to sail. |
+| **Sports Debate** | Mr. Regan | 321 | (none printed yet) |
+| **Sports Medicine** | Mr. Wisocki | Training Room | The Sports Medicine Club works to provide the best healthcare for athletes at CCHS while also educating students in methods of sports medicine and athletic care. |
+| **Women's Varsity Athletics** | Mrs. Bier | 312 | (none printed yet) |
+
+### General Interest — 8 clubs
+
+| Club | Staff advisor | Room | Description |
+| --- | --- | --- | --- |
+| **Art Club** | Mrs. Melissa Parks and Mr. Joshua Cornwell | 621 | The Art club will work to build a community with a shared common love for art and learn and improve drawing, painting, and 3D art skills. |
+| **Card Game Club** | Mr. Sifuentes | 304 | The Card Game Club is centered around playing various card games. Some of these games include Go Fish, Uno, and Blackjack. |
+| **Film Club** | Mrs. Tesch | (not printed) | (none printed yet) |
+| **Model United Nations** | Mr. Kalbaugh | 211 | The purpose of MUN is to further the understanding of the United Nations. Modeling the promotion of peace through cooperat… |
+| **Music Appreciation Club** | Mr. Queen | 533 | The Music Appreciation Club provides a space for students to explore and discuss influential albums from across genres… |
+| **The Soul Servants of Uplifting Lives** | Mr. Chuttey | 400 | (none printed yet) |
+| **Table Top Games Club** | Mr. Kossman | (not printed) | (none printed yet) |
+| **Theatre Club** | Mr. Riter | Theatre | (none printed yet) |
+
+## The 76 clubs (2025–26 directory, superseded)
 
 ### Education — 16 clubs
 
@@ -242,3 +342,12 @@ which is recent, dated and independently verifiable.
   Mary Staff Advisor: Mrs. Jerome Room: Chapel"; "Sons of St. Joseph Staff Advisor: Mr. Sie Room:
   Chapel"; "Roamin' Catholic Staff Advisor: Mr. Kuhn Room: 219"; "The Soul Servants of Uplifting
   Lives Staff Advisor: Mr. Chuttey Room: 400". The page names staff advisors only, no students.
+
+### Re-verification 2026-12-06 (plan consistency7, implement)
+
+Re-read the directory in Chrome and counted it from the rendered `.fsElementTitle` blocks (page
+furniture and the six category headings left out): 61 clubs, Education 16, Service 12, Community 7,
+Culture 5, Sports 13, General Interest 8, as the self-scan found. Every club, advisor and room is in
+"The 61 clubs (2026–27 directory)" above. 27 clubs print no description yet. The Club Catalog,
+its headline, the Affinity and Academic & Competitive cards, the Applicant's Edge line and the
+Compare `us-organizations` cell are rebuilt from it (plan consistency7, CCHS-W1).

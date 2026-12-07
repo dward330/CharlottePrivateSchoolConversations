@@ -24,14 +24,17 @@
 
 import type { CollegeSupportProgram } from '../collegeSupport.ts'
 
-/* The Classes of 2023–2026 acceptance list from the 2026–27 profile PDF: 383
-   institutions. `enrolling` follows the profile's own key — bold marks a school
-   enrolling ONE OR MORE members of those classes — and was set by script from
-   the bold font face recorded in the source file (182 bold). The markers shipped
-   before 2026-11 (107 rows, every "University of …" row among them) were a
-   transcription error, not a difference between sources. The live College
-   Acceptances page uses a "more than one" key and differs on six names; that is
-   a dev-only verify flag on the card.
+/* The Classes of 2023–2026 acceptance list: 383 institutions, the same on the
+   2026–27 profile PDF and the live College Acceptances page. `enrolling` follows
+   the LIVE page and its key — bold marks a school "enrolling more than one member
+   of the Classes of 2023-2026" — read in Chrome 2026-12-06 (178 bold; user ruling
+   in plan consistency7, PD-W3: the live page wins over the school's own PDF). The
+   profile's key says "one or more" and bolds 182; against it the page adds
+   Stevenson University and drops Berklee College of Music, Thomas Jefferson
+   University, University of Central Florida, University of North
+   Carolina–Pembroke and William Penn University. That difference is a dev-only
+   verify flag on the card. The markers shipped before 2026-11 (107 rows) were a
+   transcription error, not a difference between sources.
    Rank labels and buckets are scored against the 2027 U.S. News tables. */
 const colleges = [
   { name: 'American College of Building Arts', cats: [] },
@@ -51,7 +54,7 @@ const colleges = [
   { name: 'Belmont Abbey College', cats: [], enrolling: true },
   { name: 'Belmont University', cats: [], enrolling: true },
   { name: 'Bentley University', cats: [] },
-  { name: 'Berklee College of Music', cats: [], enrolling: true },
+  { name: 'Berklee College of Music', cats: [] },
   { name: 'Berry College', cats: [] },
   { name: 'Binghamton University', cats: ['nu75'] },
   { name: 'Birmingham Southern College', cats: [] },
@@ -272,7 +275,7 @@ const colleges = [
   { name: 'Stanford University', cats: ['ivyplus', 'nu75', 'p4'], enrolling: true },
   { name: 'SUNY Buffalo', cats: [], enrolling: true },
   { name: 'Stevens Institute of Technology', cats: ['nu75'], enrolling: true },
-  { name: 'Stevenson University', cats: [] },
+  { name: 'Stevenson University', cats: [], enrolling: true },
   { name: 'Stony Brook University', cats: ['nu75'] },
   { name: 'Suffolk University', cats: [] },
   { name: 'Swarthmore College', cats: ['lac75'], enrolling: true },
@@ -287,7 +290,7 @@ const colleges = [
   { name: 'Texas Tech University', cats: ['p4'] },
   { name: 'The Citadel', cats: [], enrolling: true },
   { name: 'The Ohio State University', cats: ['nu75', 'p4'], enrolling: true },
-  { name: 'Thomas Jefferson University', cats: [], enrolling: true },
+  { name: 'Thomas Jefferson University', cats: [] },
   { name: 'Trinity College', cats: ['lac75'] },
   { name: 'Trinity College Dublin', cats: [], enrolling: true },
   { name: 'Trinity University', cats: ['lac75'] },
@@ -313,7 +316,7 @@ const colleges = [
   { name: 'Western Carolina University', cats: [], enrolling: true },
   { name: 'Western Kentucky University', cats: [] },
   { name: 'Whittier College', cats: [] },
-  { name: 'William Penn University', cats: [], enrolling: true },
+  { name: 'William Penn University', cats: [] },
   { name: 'Williams College', cats: ['lac75'], enrolling: true },
   { name: 'Wingate University', cats: [], enrolling: true },
   { name: 'Winston-Salem State University', cats: ['hbcu'], enrolling: true },
@@ -342,7 +345,7 @@ const colleges = [
   { name: 'University of California–San Diego', cats: ['nu75'], enrolling: true },
   { name: 'University of California–Santa Barbara', cats: ['nu75'] },
   { name: 'University of California–Santa Cruz', cats: [] },
-  { name: 'University of Central Florida', cats: ['p4'], enrolling: true },
+  { name: 'University of Central Florida', cats: ['p4'] },
   { name: 'University of Chicago', cats: ['ivyplus', 'nu75'], enrolling: true },
   { name: 'University of Cincinnati', cats: ['p4'] },
   { name: 'University of Colorado–Boulder', cats: ['p4'], enrolling: true },
@@ -382,7 +385,7 @@ const colleges = [
   { name: 'University of North Carolina–Chapel Hill', cats: ['nu75', 'p4'], enrolling: true },
   { name: 'University of North Carolina–Charlotte', cats: [], enrolling: true },
   { name: 'University of North Carolina–Greensboro', cats: [], enrolling: true },
-  { name: 'University of North Carolina–Pembroke', cats: [], enrolling: true },
+  { name: 'University of North Carolina–Pembroke', cats: [] },
   { name: 'University of North Carolina–School of the Arts', cats: [], enrolling: true },
   { name: 'University of North Carolina–Wilmington', cats: [], enrolling: true },
   { name: 'University of North Texas', cats: [] },
@@ -756,14 +759,14 @@ export const providenceDay: CollegeSupportProgram = {
 
   outcomes: {
     headline:
-      'All eight Ivies appear on the 2023–2026 acceptance list — and all eight are bolded as enrolling one or more graduates.',
+      'All eight Ivies appear on the 2023–2026 acceptance list, and the school’s College Acceptances page bolds all eight as enrolling more than one graduate.',
     subhead:
       'The Class of 2026 — 176 graduates — enrolled at 77 colleges in 24 states, and 70% of its Early Decision applicants were accepted. The profile says 100% of graduates attend four-year colleges, yet its 2023–2026 list bolds Central Piedmont Community College as enrolling. Here the 383-institution list is scored against current U.S. News tiers.',
     stats: [
       { value: '100%', label: 'of graduates attend four-year colleges or universities' },
       { value: '8 of 8', label: 'Ivy League — every one bolded as enrolling' },
       { value: '218', label: 'colleges and universities offering acceptances to the Class of 2026' },
-      { value: '$21M', label: 'scholarship offers to the Class of 2026 — 82% of seniors honored' },
+      { value: '$21M', label: 'merit scholarship offers to the Class of 2026 — 82% of seniors offered merit scholarships or academic honors' },
     ],
     buckets: [
       { tier: 'Ivy League', count: '8 / 8', note: '— no absences, all bolded' },
@@ -775,7 +778,7 @@ export const providenceDay: CollegeSupportProgram = {
     ],
     collegesTitle: 'Every acceptance, 2023–2026',
     colleges,
-    collegesTotal: '383 institutions · bold = enrolling one or more graduates',
+    collegesTotal: '383 institutions · bold = enrolling more than one graduate, as the school’s College Acceptances page marks them',
     // Where the Class of 2026 enrolled — every college and count as printed on the
     // school's College Decisions 2026 infographic (re-read from the image 2026-12-03,
     // in the image's own order). 77 colleges; the counts sum to the 176 graduates.
@@ -895,16 +898,16 @@ export const providenceDay: CollegeSupportProgram = {
         'From the school’s College Decisions 2026 infographic. The counts show where graduates enrolled, not where they were accepted. The most-represented destinations are UNC Chapel Hill (18), Clemson (11) and NC State (8).',
     },
     scholarships: [
-      '18th Morehead-Cain Scholar (UNC)',
-      'QuestBridge Scholar → Stanford',
-      '2 full-tuition ROTC awards',
-      'West Point appointment',
-      'Class of 2026: $21M in scholarship offers · 82% honored · 9 National Merit Finalists',
+      'Class of 2025: 18th Morehead-Cain Scholar (UNC)',
+      'Class of 2025: QuestBridge Scholar → Stanford',
+      'Class of 2025: 2 full-tuition ROTC awards',
+      'Class of 2025: West Point appointment',
+      'Class of 2026: $21M in merit scholarship offers · 82% of seniors offered merit scholarships or academic honors · 9 National Merit Finalists',
     ],
     flags: [
       {
         kind: 'verify',
-        text: 'Bold markers follow the 2026–27 profile (182 bold, key “one or more”). The live College Acceptances page uses a “more than one” key and bolds 178: Berklee College of Music, Thomas Jefferson University, University of Central Florida, University of North Carolina–Pembroke and William Penn University are bold only in the profile, and Stevenson University only on the page. The College Decisions 2026 infographic lists one Class of 2026 graduate enrolling at Stevenson.',
+        text: 'Bold markers follow the live College Acceptances page (178 bold, key “more than one”), by the user’s ruling of 2026-12-06 (plan consistency7, PD-W3). The 2026–27 profile bolds 182 with the key “one or more”: it also bolds Berklee College of Music, Thomas Jefferson University, University of Central Florida, University of North Carolina–Pembroke and William Penn University, and does not bold Stevenson University. Diff read 2026-12-06: 1 added, 5 removed, 177 unchanged.',
       },
       {
         kind: 'verify',
@@ -937,7 +940,7 @@ export const providenceDay: CollegeSupportProgram = {
         title: 'Lever 1 — Build the spike',
         glyph: '◆',
         items: [
-          '**Global Studies Diploma** — “the first of its kind in the country”. It begins in 9th grade and requires a world language all four years. It also requires globally focused courses, a cross-cultural experience and a personal portfolio. The final course, the Advanced Global Leadership Capstone, ends in a long research paper. **375 graduates since 2007**, 23 in the Class of 2026 alone.',
+          '**Global Studies Diploma** — “the first of its kind in the country”. It begins in 9th grade and requires a world language all four years. It also requires globally focused courses, a cross-cultural experience and a personal portfolio. The final course, the Advanced Global Leadership Capstone, ends in a long research paper. The course catalog lists it as Global Leadership (Advanced). **375 graduates since 2007**, 23 in the Class of 2026 alone.',
           '**Diploma in Entrepreneurial Studies** — new for 2026, part of IDEAS@PD (Innovation, Design, Entrepreneurship, Analytics, Sustainability), with business partners. Students can earn job certificates in 3D printing (Stratasys) and green building (LEED). The school says an entrepreneurship micro-credential is coming.',
           '**Required 30-hour Senior Project internship** — every student must complete it to graduate, so every graduate leaves with documented work experience. The school deliberately has no community-service requirement.',
           '**Recruiting & arts tracks** — “Facts About Athletic Recruiting” and “Studying the Arts in College” sessions run in alternating years. The Class of 2026 sent 31 student-athletes to college sport, 13 at Division I.',
@@ -952,7 +955,7 @@ export const providenceDay: CollegeSupportProgram = {
           '**The Academic Profile as an instrument** — it shares far more than most school profiles, and that openness is what the school brings. It gives the full AP score spread for each of 29 subjects. Its quintile table shows the average SAT and ACT for each fifth of the class. It states the most APs a student may take in each grade. It also gives the weighting formula, with unweighted grades on the transcript. That turns the no-rank policy from a weakness into useful context.',
           '**Integrity signaling** — the school states it follows the **NACAC Guide to Ethical Practice**. It also “reports all student behavioral probations, suspensions and expulsions through time of graduation” to any college that asks. A student-run Honor Council backs this up. It has eight students, two per grade, plus two elected faculty members and a third named by the Head of School. Being this open earns the trust of college readers, and every applicant gains from it.',
           '**Repeat pipelines, numbered rather than implied** — the Class of 2025 scholar was Providence Day’s **18th Morehead-Cain**. That is a record going back decades with North Carolina’s most selective merit award. The colleges in bold across the list work as a practical map of the school’s pipelines. Four of the five federal service academies appear.',
-          '**Two-way relationships and memberships** — the school belongs to NAIS, NCAIS, SAIS, ERB, NACAC, SACAC, **ACCIS** and the College Board, plus Global Online Academy. It is accredited by SAIS and SACS, and **81%** of Upper School faculty hold advanced degrees. The school hosted ~150 college reps and visited 50+ campuses, a real two-way flow. A deep international pipeline (Oxford, St Andrews, UCL, LSE, Trinity Dublin, Toronto) fits its Global Studies focus.',
+          '**Two-way relationships and memberships** — the school belongs to NAIS, NCAIS, SAIS, ERB, NACAC, SACAC, **ACCIS** and the College Board, plus Global Online Academy. It is accredited by SAIS and SACS, and **68%** of Upper School teachers hold advanced degrees, the Upper School page says. The school hosted ~150 college reps and visited 50+ campuses, a real two-way flow. A deep international pipeline (Oxford, St Andrews, UCL, LSE, Trinity Dublin, Toronto) fits its Global Studies focus.',
         ],
       },
     ],
@@ -961,9 +964,14 @@ export const providenceDay: CollegeSupportProgram = {
         kind: 'verify',
         text: 'The 31 student-athletes follow the 2026–27 profile and the admissions page tile. The College Decisions 2026 infographic says 30 athletic commitments. Both are the school’s own figures.',
       },
+      {
+        kind: 'verify',
+        text: 'Advanced degrees: the card prints the live Upper School page’s “68% Teachers with advanced degrees” (Fast Facts Upper School, read 2026-12-06), by the user’s ruling that the live page wins over the school’s PDF (plan consistency7, PD-W7). The 2026–27 profile says “81% of the Upper School Faculty have advanced degrees”. No Lower or Middle School Fast Facts box carries a degree figure, so both are Upper School figures.',
+      },
     ],
     sources: [
-      { label: 'providenceday.org — 2026–27 profile (Global Studies, Senior Project, Honor Council, memberships, faculty degrees)', url: PROFILE_2627 },
+      { label: 'providenceday.org — 2026–27 profile (Global Studies, Senior Project, Honor Council, memberships)', url: PROFILE_2627 },
+      { label: 'providenceday.org — Upper School (Fast Facts: teachers with advanced degrees)', url: 'https://www.providenceday.org/academics/upper-school' },
       { label: 'IDEAS@PD — Entrepreneurial Studies', url: 'https://www.providenceday.org/the-pd-difference/innovation-technology/upper-school-ideas' },
       { label: '2026–27 Upper School Course of Study (Entrepreneurial Studies Diploma, pp. 12–14)', url: 'https://resources.finalsite.net/images/v1788362356/provday/lefyqhx5ttu0r4ajnpha/2026-2027UpperSchoolCourseofStudy.pdf' },
       { label: 'College Acceptances (pipeline map, bolded institutions)', url: ACCEPTANCES },
@@ -1029,7 +1037,7 @@ export const providenceDay: CollegeSupportProgram = {
     middle: [
       {
         label: 'The list spans selective and less selective colleges',
-        text: 'The 383-institution list runs from Williams, MIT and Harvard down through Catawba, Brevard, Lees-McRae, Pfeiffer and Central Piedmont Community College. Just as important, many less selective options are **bolded**, meaning students enrolled there. They include App State, East Carolina, UNC–Charlotte, UNC–Greensboro, Western Carolina, High Point, Wingate, Gardner-Webb, Belmont Abbey and Central Piedmont. So graduates really are enrolling at less selective colleges too. The profile does not say which fifths they come from.',
+        text: 'The 383-institution list runs from Williams, MIT and Harvard down through Catawba, Brevard, Lees-McRae, Pfeiffer and Central Piedmont Community College. Just as important, many less selective options are **bolded**, meaning more than one graduate enrolled there. They include App State, East Carolina, UNC–Charlotte, UNC–Greensboro, Western Carolina, High Point, Wingate, Gardner-Webb, Belmont Abbey and Central Piedmont. So graduates really are enrolling at less selective colleges too. The profile does not say which fifths they come from.',
       },
       {
         label: 'Fit over prestige',
@@ -1073,7 +1081,7 @@ export const providenceDay: CollegeSupportProgram = {
       },
       {
         label: 'A deep, veteran, high-touch office',
-        text: 'five counselors for 754 Upper Schoolers (about 35 students per class each, the school’s figure), an 18-year director, associate directors who came from inside university admissions, ~150 reps hosted and 50+ campuses visited.',
+        text: 'five counselors, each with about 35 students per graduating class (the school’s figure), an 18-year director, associate directors who came from inside university admissions, ~150 reps hosted and 50+ campuses visited.',
       },
       {
         label: 'Enrollment at more and less selective colleges',
@@ -1081,7 +1089,7 @@ export const providenceDay: CollegeSupportProgram = {
       },
       {
         label: 'Pipelines numbered, not anecdotal',
-        text: 'the 18th Morehead-Cain Scholar, a QuestBridge Scholar at Stanford, two full-tuition ROTC awards and a West Point appointment — then $21M+ in merit offers to 82% of the Class of 2026.',
+        text: 'in the Class of 2025, the 18th Morehead-Cain Scholar, a QuestBridge Scholar at Stanford, two full-tuition ROTC awards and a West Point appointment. Then more than $21M in merit scholarship offers to the Class of 2026, with 82% of its seniors offered merit scholarships or academic honors.',
       },
       {
         label: 'Integrity stated in writing',

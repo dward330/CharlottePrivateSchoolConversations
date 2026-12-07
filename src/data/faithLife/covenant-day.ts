@@ -309,7 +309,7 @@ export const covenantDay: FaithLifeProgram = {
     sources: [PROCESS, FAQS, TUITION, TUITION_TERMS, PROFILE, CAREERS, LEADERSHIP],
     verify: [
       'Two wordings of the parent rule: /admissions/process ("at least one parent is a Christ-follower and is actively involved in a local Christian church") and /admissions/faqs ("at least one parent must be a professing Christian with a personal relationship with Jesus Christ and active participation in a Christian church"). The card quotes the process page, as the Admissions card does.',
-      'Who is interviewed: the FAQ lists "The interview with the parents and student (grades 6-11)"; the process page has every family meet the Admissions Director. On Ask the School.',
+      'Who is interviewed: the FAQ lists "The interview with the parents and student (grades 6-11)", and the process page has every family schedule a parent interview with the Admissions Director. The two pages agree: a parent interview in every band, and a student interview in grades 6–11, as the Admissions card shows (re-checked 2026-12-06, plan consistency7, COV-W1).',
       'The online application, the pastor’s form and the enrollment church membership statement are behind a login and were not read.',
       'The membership-statement sentence is from the 2026-2027 Tuition Payment Terms and Conditions PDF: "To receive this discount, the responsible party must affirm the church membership statement that is part of the online enrollment process."',
       '"Session (the elders)" glosses the church’s governing body for parents; the school’s own sentence is "The Session of Christ Covenant Church appoints the Board of Trustees of Covenant Day School to hold the school in trust".',
@@ -392,7 +392,6 @@ export const covenantDay: FaithLifeProgram = {
       'Is chapel attendance required?',
       'Must a student share the family’s faith, or answer faith questions, to be admitted?',
       'Do parents sign or affirm the school’s belief summary, or any family agreement?',
-      'Who is interviewed at each grade: parents only, or the student too?',
       'Which high school Bible course carries the half unit, and what does a student who joins in 10th–12th grade take?',
       'Which Bible translation do classes use?',
       'Must every middle and high school student go to Windy Gap, and who leads it?',

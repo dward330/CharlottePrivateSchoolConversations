@@ -1,5 +1,5 @@
 # Charlotte Catholic High School — The Arts
-> Distilled from 1 source document(s) in `source-material/the-arts/charlotte-catholic/`. Auto-extracted full text, lightly cleaned. Rebuilt 2026-11-22.
+> Distilled from 1 source document(s) in `source-material/the-arts/charlotte-catholic/`. Auto-extracted full text, lightly cleaned. Rebuilt 2026-12-06.
 **Documents:** Program Facilities and Recognition 2026
 
 
@@ -206,6 +206,13 @@ that site. Roles only: no student is named.
 two of those years: The Phantom (2024) then Motel (2025), and Hodel (2025) then Dorothy (2026).
 "Two years" and "one student" above are superseded. No 2024 winners list was read, so "no win"
 covers 2025 and 2026 only.
+
+### Re-verification 2026-12-06 (plan consistency7, self-scan)
+
+https://www.charlottecatholic.org/academics/visual-and-performing-arts/meet-the-faculty, read in
+Chrome 2026-12-06: "Mr. Riter has been teaching at Charlotte Catholic for 12 years and has been
+in education for 17 years." The page carries no date, so the "twelve years" figure has no as-of
+year. The page also lists "Mr. Benjamin Ranzinger" with an email and no role.
 
 
 ---

@@ -1,5 +1,5 @@
 # Providence Day School — Global Exposure
-> Distilled from 7 source document(s) in `source-material/international-travel/providence-day/`. Auto-extracted full text, lightly cleaned. Rebuilt 2026-12-03.
+> Distilled from 7 source document(s) in `source-material/international-travel/providence-day/`. Auto-extracted full text, lightly cleaned. Rebuilt 2026-12-06.
 **Documents:** 2027 Global Trips, 2027 Switzerland Middle School Trip, Community and Milestones Deep Research, Deep Research, Global Education Calendar 2026-12, Global Studies Diploma and Global Map 2026-12, Source URLs
 
 
@@ -1765,7 +1765,7 @@ differ.** What the app renders follows it.
 | GSD intro "An optional second diploma that …" as a standalone quote | A clause of: "Providence Day was the first school in the nation to establish a Global Studies Diploma, an optional second diploma that recognizes students who pursue advanced global learning throughout their Upper School experience." | https://www.providenceday.org/global-studies-diploma | Quoted as a clause, lowercase |
 | "The GSD helped her …" (Class of 2025 alumna) | "Thanks to this department [Global Education], I'm able to think of myself as more than a North Carolinian, more than an American, but as a human." She is Class of '25, Columbia University '29. "When I started freshman year at Providence Day School, I had never left the United States." "I have jumped off cliffs in Wales, met with students from Japan at Oxford University, and explored La Alhambra in Spain." | https://www.providenceday.org/the-pd-difference/global-education | Attributed to Global Education, not the GSD; she stays unnamed |
 | Distinguished Global Scholar Award "one GSD candidate each year" | "given annually to an Upper School Global Studies Diploma candidate. The recipient of this award must maintain a GPA of 3.75 or higher …"; funded by the Bessant/Clay Endowment for Global Education | https://www.providenceday.org/philanthropy/endowment | Reworded |
-| Aid question: Murdock / Latchwood / Bhandari Mehta "beyond tuition" | All three sit under the heading "Financial Assistance Beyond Tuition"; Murdock's text lists "class trips" among "extra" expenses | Endowment page | Question reworded to quote the heading |
+| Aid question: Murdock / Latchwood / Bhandari Mehta "beyond tuition" | Murdock and Latchwood sit under the heading "Financial Assistance Beyond Tuition"; Bhandari Mehta sits under "Diversity Funds" (corrected 2026-12-06, plan consistency7 PD-W4: the earlier "all three" was not what the capture shows). Murdock's text lists "class trips" among "extra" expenses | Endowment page (Wayback, May 2026) | Question reworded: two funds under the heading, Bhandari Mehta under Diversity Funds |
 | "Recognition — the July 2026 national recognition" ask question | Premise found on no live page | — | **Question dropped** (10 tour questions, not 11) |
 | "GSD — is the points system still used?" | No points system mentioned on any GSD page | GSD site | That clause dropped from the GSD question |
 | Earlier-years art history trips ("an older school news post") | Found: a 2014-07-17 post about one teacher — "He regularly leads student trips one to two times a year, having visited Southeast Asia, North Vietnam, Cambodia, Thailand, South Africa and Morocco. Each summer is reserved for one of his three art history trips — Italian Art and Architecture …; French Art …; and Greek and Turkish Art." | https://www.providenceday.org/cf_news/view.cfm?newsid=27 | Kept, framed as one teacher's trips in a 2014 post |
@@ -1947,8 +1947,7 @@ Providence Day rebuilt its website in late 2026. Every URL below was probed in a
 - `https://www.providenceday.org/about/pd-communications/news-media/post/~board/news-media/post/dancing-into-diwali-teachers-and-students-celebrate-culture-and-community-together` → <https://www.providenceday.org/pd-communications/news-media/post/~board/news-media/post/dancing-into-diwali-teachers-and-students-celebrate-culture-and-community-together>
 - `https://www.providenceday.org/about/pd-communications/news-media/post/~board/news-media/post/providence-day-earns-prestigious-national-recognition-in-global-education` → <https://www.providenceday.org/pd-communications/news-media/post/~board/news-media/post/providence-day-earns-prestigious-national-recognition-in-global-education>
 - `https://www.providenceday.org/about/pd-communications/news-media/post/~board/news-media/post/tech-talk-goes-global-pd-middle-school-leads-round-square-postcard` → <https://www.providenceday.org/pd-communications/news-media/post/~board/news-media/post/tech-talk-goes-global-pd-middle-school-leads-round-square-postcard>
-- `https://www.providenceday.org/about/pd-communications/news-media/post/~board/news-media/post/the-lower-school-makes-global-connections-through-round-square` → <https://www.providenceday.org/pd-communications/news-media/post/~board/news-media/post/the-lower-school-makes-global-connections-through-round-square>
-- `https://www.providen
+- `https://www.providenceday.org/about/pd-communications/news-media/post/~board/news-media/post/the-lower-scho
 
 …[truncated]
 
@@ -1989,7 +1988,6 @@ Providence Day rebuilt its website in late 2026. Every URL below was probed in a
 - https://www.homes.com/school/charlotte-nc/providence-day-school/hdbhmfdcdc5gc/
 - https://www.nais.org/school-directory/school/39665
 - https://www.niche.com/k12/providence-day-school-charlotte-nc/students/
-- https://www.providen
 - https://www.providenceday.or
 - https://www.providenceday.org/
 - https://www.providenceday.org/about/equity-inclusion/2022-annual-report-on-equity-inclusion-and-belonging/inclusion
@@ -2005,8 +2003,8 @@ Providence Day rebuilt its website in late 2026. Every URL below was probed in a
 - https://www.providenceday.org/about/pd-communications/news-media/post/~board/news-media/post/providence-day-earns-prestigious-national-recognition-in-global-education`
 - https://www.providenceday.org/about/pd-communications/news-media/post/~board/news-media/post/tech-talk-goes-global-pd-middle-school-leads-round-square-postcard
 - https://www.providenceday.org/about/pd-communications/news-media/post/~board/news-media/post/tech-talk-goes-global-pd-middle-school-leads-round-square-postcard`
+- https://www.providenceday.org/about/pd-communications/news-media/post/~board/news-media/post/the-lower-scho
 - https://www.providenceday.org/about/pd-communications/news-media/post/~board/news-media/post/the-lower-school-makes-global-connections-through-round-square
-- https://www.providenceday.org/about/pd-communications/news-media/post/~board/news-media/post/the-lower-school-makes-global-connections-through-round-square`
 - https://www.providenceday.org/about/pd-communications/news-media/post/~board/news-media/post/world-language-journey-opens-up-student-opportunities
 - https://www.providenceday.org/about/pd-communications/podcast-from-the-horses-mouth
 - https://www.providenceday.org/academics/upper-school
@@ -2038,7 +2036,6 @@ Providence Day rebuilt its website in late 2026. Every URL below was probed in a
 - https://www.providenceday.org/pd-communications/news-media/post/~board/news-media/post/providence-day-earns-prestigious-national-recognition-in-global-education>
 - https://www.providenceday.org/pd-communications/news-media/post/~board/news-media/post/tech-talk-goes-global-pd-middle-school-leads-round-square-postcard
 - https://www.providenceday.org/pd-communications/news-media/post/~board/news-media/post/tech-talk-goes-global-pd-middle-school-leads-round-square-postcard>
-- https://www.providenceday.org/pd-communications/news-media/post/~board/news-media/post/the-lower-school-makes-global-connections-through-round-square>
 - https://www.providenceday.org/pd-communications/news-media/post/~board/news-media/post/world-language-journey-opens-up-student-opportunities
 - https://www.providenceday.org/pd-communications/podcast-from-the-horses-mouth
 - https://www.providenceday.org/philanthropy

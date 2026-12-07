@@ -148,7 +148,10 @@ export const charlotteCatholic: SportsProgram = {
   },
 
   record: {
-    headline: '79 state championships since 2000 — four of them in 2026 alone.',
+    // Fall 2026 (plan consistency7, CCHS-W2): girls golf and boys soccer won NCHSAA 6A
+    // titles; fall 2026 tennis and football were not yet confirmed on 2026-12-06, so
+    // the headline dates the four rather than recounting the year.
+    headline: '79 state championships since 2000 — four in winter and spring 2026, then fall titles in girls golf and boys soccer.',
     subhead:
       'Girls soccer went undefeated; both lacrosse programs won in overtime, each ending a twelve-year drought. All NCHSAA titles.',
     seasonLabels: ['2024', '2025', '2026'],
@@ -205,13 +208,13 @@ export const charlotteCatholic: SportsProgram = {
       },
       {
         program: 'Girls golf',
-        cells: [{ result: 'RUNNER-UP' }, { result: 'STATE' }, { result: 'NONE' }],
-        note: 'Runner-up in fall 2024, then NCHSAA champions in fall 2025.',
+        cells: [{ result: 'RUNNER-UP' }, { result: 'STATE' }, { result: 'STATE' }],
+        note: 'Runner-up in fall 2024, then NCHSAA champions in fall 2025 and fall 2026.',
       },
       {
         program: 'Boys soccer',
-        cells: [{ result: 'NONE' }, { result: 'STATE' }, { result: 'NONE' }],
-        note: 'NCHSAA champions in fall 2025.',
+        cells: [{ result: 'NONE' }, { result: 'STATE' }, { result: 'STATE' }],
+        note: 'NCHSAA champions in fall 2025 and fall 2026.',
       },
       {
         program: 'Boys golf',
@@ -244,6 +247,8 @@ export const charlotteCatholic: SportsProgram = {
       { label: 'highschoolot.com — 2026 NCHSAA 1A-6A boys lacrosse final', url: BLAX26 },
       { label: 'highschoolot.com — 2026 NCHSAA 1A-6A girls lacrosse final', url: GLAX26 },
       { label: 'maxpreps.com — Charlotte Catholic football', url: MAXPREPS },
+      { label: 'NCHSAA women’s golf championships, 2026', url: `${NCHSAA}2026-womens-golf-championships/` },
+      { label: 'NCHSAA men’s soccer championships, 2026', url: `${NCHSAA}2026-mens-soccer-championships/` },
     ],
   },
 

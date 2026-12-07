@@ -167,6 +167,12 @@ export type Society = {
 export type Honors = {
   headline: string
   subhead?: string
+  /**
+   * The first column's header. Omitted = "Society". 'program' = "Program", for a
+   * school with no honor-society chapter whose rows are competitions and
+   * leadership programs (Trinity Episcopal, Charlotte Prep; plan consistency7).
+   */
+  firstColumn?: 'program'
   societies: Society[]
   /**
    * Recognition that is NOT an honor society — named prizes, graduation

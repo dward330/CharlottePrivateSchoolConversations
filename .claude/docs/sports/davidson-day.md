@@ -1,5 +1,5 @@
 # Davidson Day School — Sports
-> Distilled from 21 source document(s) in `source-material/sports/davidson-day/`. Auto-extracted full text, lightly cleaned. Rebuilt 2026-11-22.
+> Distilled from 21 source document(s) in `source-material/sports/davidson-day/`. Auto-extracted full text, lightly cleaned. Rebuilt 2026-12-06.
 **Documents:** 247Sports Recruiting Rankings, Athletics Recap 2025-2026, College Commitments 2024-2026, College Commitments Class of 2027, Redesign Research 2026, School Profile 2026-2027, Varsity Roster Cross-Reference 2026, Wells Fargo Cup Standings 2020-2026, Awards and Honors, Championships, Coaches Pedigree and Continuity, D1 and Top-50 Academic Matriculation, Facilities and Infrastructure, NIL Landscape, National Basketball Profile, Power 4 Offers, Professional Athletes, Sports Medicine and Performance, Sports Offered, Top 100 Recruiting Rankings, WinLoss Records
 
 
@@ -1452,6 +1452,34 @@ Listed on the published tables with a blank place and 0 points. These stay out o
 
 Fetched https://www.davidsonday.org/athletics/history-and-achievements (live). The school's list today, verbatim by sport: Boys Soccer "2022, 2023, 2024" · Girls Soccer "2011, 2012, 2013, 2023, 2024, 2025" · Boys Tennis "2023, 2024, 2025" · Volleyball "2016, 2019, 2023, 2024" · Boys Cross Country "2020, 2021, 2022, 2023". The page states "37 team state championships". So the disagreements recorded above (boys soccer 2022, boys cross country 2022, boys tennis 2026 missing) still stand on the live page.
 
+### Re-verification 2026-12-06 (plan consistency7, self-scan)
+
+Read to check the Winning Record matrix ("State-title matrix, last 3 seasons") against the two
+in-window finals on the point-source table above (girls lacrosse runner-up 2026, boys swimming
+runner-up 2024). All fetched by GET on 2026-12-06, HTTP 200, no redirect.
+
+- https://archives.ncisaa.org/index.php?sport=19&years=2025-2026 ("Division 2 Girls Lacrosse"):
+ "#1 Davidson Day School (12-3)" won 21-5 over "#8 Arendell Parrott Academy (6-6)";
+ "#1 Davidson Day School (13-3)" won 18-8 over "#5 Forsyth Country Day School (9-8)";
+ "#1 Davidson Day School (14-3)" met "#2 Asheville School (12-1)" in the final, "10-9", with
+ "#2 Asheville School (13-1)" in the champion cell ("Championship: Saturday, May 16 @ Higher
+ Seed"). The 14-3 is the pre-final bracket record.
+- https://archives.ncisaa.org/index.php?sport=19&years=2023-2024 and
+ https://archives.ncisaa.org/index.php?sport=19&years=2024-2025: Davidson Day appears as
+ "Davidson Day School (8-7)" (2023-24, once) and as "(5-9)" then "(6-9)" (2024-25). It reached
+ neither final. The round of each loss was not worked out here.
+- https://admin.ncisaa.org/uploads/SWIMMING/2024/2024%20NCISAA%20D3%20results.pdf ("2024 NCISAA
+ Division III State Champs - 2/12/2024"), "Men - Team Rankings - Through Event 22":
+ "1. Trinity School of Durham and C 341.5", "2. Davidson Day School 212".
+- https://archives.ncisaa.org/index.php?sport=12&years=2025-2026 (volleyball, for the matrix's
+ '25-26 cell): "#4 Davidson Day School (16-10)", "(17-10)", then "(18-10)" in the final, lost "3-1"
+ to "#2 Wake Christian Academy" (champion cell "(26-7)"). The card's 18–11 is the 18-10 bracket
+ record plus the final loss, so it holds.
+
+Result: the point-source table agrees with the brackets. The Winning Record matrix and its
+"What they didn't win: In 2025–26" list have no girls lacrosse or boys swimming row. No value
+was changed.
+
 
 ---
 
@@ -2268,6 +2296,8 @@ Davidson Day School — Athletics Research Series · compiled from public source
 - https://archives.ncisaa.org/index.php?sport=12&currentyear=1
 - https://archives.ncisaa.org/index.php?sport=12&years=2025-2026
 - https://archives.ncisaa.org/index.php?sport=16&years=2025-2026
+- https://archives.ncisaa.org/index.php?sport=19&years=2023-2024
+- https://archives.ncisaa.org/index.php?sport=19&years=2024-2025:
 - https://archives.ncisaa.org/index.php?sport=19&years=2025-2026
 - https://archives.ncisaa.org/index.php?sport=22&years=2025-2026
 - https://archives.ncisaa.org/index.php?sport=8&currentyear=1

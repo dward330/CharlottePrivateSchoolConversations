@@ -205,3 +205,38 @@ the Bible-title TO VERIFY above.
 | Health & Fitness | 3 | Health and Physical Education · Team Sports and Weight Training (Men) · Team Sports and Athletic Conditioning (Women) |
 | Arts | 12 | Art I · Art II · Honors Art III · Honors Art IV · Wired for Wonder: A Creative Arts Journey · AP 2-D Art & Design · Symphonic Band · Ignite Praise Band · Theatrical Studies · Honors Acting Studio · Digital Photography I · Yearbook |
 | Electives | 9 | AP Seminar · AP Research · Entrepreneurship and Marketing · Business Capstone · Educational Internship · Public Speaking and Debate · Computer Science & AI · World Missions: History, Culture, and Future Impact · Honors Christian Thought |
+
+### Re-verification 2026-12-06 (plan consistency7, implement)
+
+Read in the user's Chrome (scripted fetches to carmelchristian.org are refused; user-approved for
+CAR-W1). The 2026–27 MS Electives guide PDF
+(https://www.carmelchristian.org/ourpages/auto/2026/5/11/61488797/2026-2027%20MS%20Electives%20Course%20Guide2.pdf)
+renders in Chrome's viewer without a text layer, so its live HTML page was read instead, which the
+standing rule prefers anyway:
+
+https://www.carmelchristian.org/apps/pages/index.jsp?uREC_ID=587932&type=d ("Electives - Middle
+School", linking "the 2026-2027 Middle School Electives in a chart format"), verbatim:
+
+- ARTS: ART FOUNDATIONS (6th grade) · MIDDLE SCHOOL ART (7th & 8th grades) · MIDDLE SCHOOL BAND (6th,
+  7th & 8th grades) · IGNITE THE SOUND (6th grade) · IGNITE PRAISE BAND (7th & 8th grades) · CARMEL
+  CHRISTIAN CHOIR (6th, 7th and 8th grades) · BEGINNING THEATRE (6th grade) · THEATRE ARTS (7th & 8th
+  grades) · MUSICAL THEATRE (6th, 7th, & 8th grade) · STUDIO THEATRE (7th & 8th grades)
+- PHYSICAL ACTIVITY: PHYSICAL EDUCATION (6th, 7th, & 8th grades)
+- CORE CONTENT (Semester Long): FOUNDATIONAL SPANISH (6th grade) · NEWS AND MEDIA PRODUCTION (6th
+  grade) · LEARNING CAD THROUGH TINKERCAD (6th grade) · STEM - COMPUTER SCIENCE FOR INNOVATORS AND
+  THINKERS (6th grade) · STEM - EXPLORING DESIGN TECHNOLOGY (7th & 8th grades) · CODING (6th, 7th & 8th
+  grades) · CHRISTIAN LEADERSHIP (6th & 7th grades) · YOUNG MEN - BIBLE STUDY (8th grade) · YOUNG
+  LADIES - BIBLE STUDY (8th grade) · NEWSPAPER (7th & 8th grades) · STEM - SCIENCE OF TECHNOLOGY (7th
+  grade) · STEM - MEDICAL DETECTIVES (8th grade) · STUDY HALL (6th, 7th, & 8th grades)
+
+Against the 2024–25 list the card carried: Pilates, Digital Photography, Dance Foundations, Life
+Skills, Sports Science, Problem Solvers, the generic STEM row, Food Traveler and Creative Writing
+are no longer offered; Ignite the Sound, Musical Theatre, Learning CAD through Tinkercad, STEM -
+Computer Science for Innovators and Thinkers, Coding, the two Bible Study sections, Newspaper, STEM -
+Science of Technology and STEM - Medical Detectives are new. Foundational Spanish stays in the
+Spanish department, where the card already lists it.
+
+https://www.carmelchristian.org/apps/pages/index.jsp?uREC_ID=587938&type=d ("Curriculum - Middle
+School") now prints only "COUGAR COMMUNITY TIME (6th grade-REQUIRED)" and a link to the course book,
+so the academic core (Bible, Language Arts, Math, Spanish, Science, Social Studies) stays on the
+2024–25 guide.

@@ -110,9 +110,12 @@ export const CLUB_OVERRIDES: Record<string, Partial<Record<ClubRowKey, ClubOverr
   },
   'charlotte-catholic': {
     leadership: [{ source: 'Charlotte Catholic - Clubs - Governance Web Check 2026.md', quote: 'The executive Student Council consists of a secretary, treasurer, first vice-president, second vice-president, and president' }],
-    affinity: ['Achievers Club', 'Asian American Pacific Islander Club'],
-    artsPerformance: ['Art Club', 'Music Production Club', 'Photography Club'],
-    faith: ['Campus Ministry Club', 'Rosary Club', 'St. Augustine Club'],
+    // Names follow the 2026–27 clubs directory (plan consistency7, CCHS-W1): the AAPI
+    // club was renamed, and Music Production, Campus Ministry and St. Augustine are
+    // not on it.
+    affinity: ['Achievers Club', 'Asian American Pacific Islander Awareness Club'],
+    artsPerformance: ['Art Club', 'Photography Club', 'Theatre Club'],
+    faith: ['Rosary Club', 'Daughters of Mary', 'Sons of St. Joseph'],
     stem: ['Robotics Club'],
   },
   'charlotte-christian': {

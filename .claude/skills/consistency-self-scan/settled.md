@@ -286,7 +286,7 @@ The parent appends newly verified "not a conflict" groups here through the round
 | Charlotte Catholic | AP | 22 / 2 | Subjects examined vs junior-year load |
 | Charlotte Catholic | seniors | 336 / 56 / 67 | Seniors, per counselor of six, and per counselor of the five assigned by last name |
 | Charlotte Catholic | students | 1330 / 9 / 10 / 11 / 12 | Enrollment vs grade numbers |
-| Charlotte Catholic | clubs | 76 / 15 / 23 | Category subtotals of 76 |
+| Charlotte Catholic | clubs | 61 / 13 | Category subtotals of 61 (the 2026–27 directory, plan consistency7) |
 | Charlotte Christian | teams | 50 / 44 | School's "50+", footnoted against 44 chips |
 | Charlotte Christian | AP | 22 / 21 | Attributed guide-list vs titles split (CC-5) |
 | Covenant Day | camps | 29 / 19 | Marketed 29 vs 19 enumerable camps, attributed |
@@ -304,7 +304,7 @@ The parent appends newly verified "not a conflict" groups here through the round
 | Hickory Grove | teams | 30 / 28 / 27 | Attributed: athletics page, Wikipedia, coached-level chips |
 | Hickory Grove | seniors | 1 / 34 | "≈34:1" parsed as 1 |
 | Trinity Episcopal | teams | 4 / 2 / 4 / 10 | Headers sum to 10, matching the chips |
-| Trinity Episcopal | camps | 21 / 38 / 8 / 13 / 3 | Price bands summing to 83, the row count |
+| Trinity Episcopal | camps | 21 / 38 / 8 / 13 / 3 / 83 | Price bands summing to 83, the row count; 83 is the Compare `summer-camps` cell, the sum of the five rows (plan consistency7) |
 | Trinity Episcopal | students | 5 / 419 | "K-5 students" parsed as 5; 419 is enrollment |
 | Charlotte Prep | teams | 10 / 4 / 2 / 3 / 11 / 9 | 4 + 2 + 3 = 9, plus cheer = 10; Fast Facts 11 attributed on the tile |
 
