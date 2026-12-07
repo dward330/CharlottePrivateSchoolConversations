@@ -545,6 +545,21 @@ page, the Country Day and Davidson Day brackets, the PD endowment capture) it wa
   it". Designed in `College Support Section Redesign.dc.html` first, built (`2a7887d7`),
   re-captured and verified ✓. **Phase 2:** each locale's `collegesTotal` translation must keep
   the `**…**` markers around its word for "bold".
+- **Win-% bar periods, all schools (user, 2026-12-06, after the review; a UX change the user
+  asked for).** `WinBar` gains a required `period` (`from`, `to`, `skip`, school years), so no bar
+  can ship without one, and the card prints it under the sport: "2025–26 season", "2023–24 to
+  2025–26 · 3 seasons", or the seasons themselves when one inside the run is left out. Tags keep
+  only qualifiers (STATE, PEAK, CONFERENCE GAMES). All 38 bars at 9 schools were traced to the
+  card's own cells, MaxPreps history or the school's pages (recorded under `## Method` in the
+  PD, DD, Charlotte Christian and Carmel sports records). Designed in `Sports Section
+  Redesign.dc.html` first, built (`47397483`), re-captured with `app-css` 2–4, all ✓. New chrome
+  keys `sports.barPeriodOne`, `barPeriodSpan_*`, `barPeriodList_*` are en only until Phase 2; the
+  period fields and Clubs' `honors.firstColumn` (an enum from TRI-W2 that the extractor flagged)
+  are classified non-prose in `i18n_fields.mjs`. **Open for the user:** Davidson Day's five-season
+  volleyball 111–33–2 includes 2025–26's 18–11, the computed figure the matrix cell dropped (MaxPreps
+  lists 0-0; no school page publishes it). Providence Day's 2024–25 boys basketball is 24–7 on the
+  card and 27-5 on MaxPreps. Carmel's 2020 boys soccer title (Nov 7, 2020, the 2020–21 season) sits
+  in the matrix column headed "2019–20 finals".
 - **PD-W3.** The live page's 178 bold against our 182: 1 added (Stevenson), 5 removed, 177
   unchanged. All eight Ivies and every less selective college the card names stay bold.
 - **CAN-W6** went on the end of Cannon's matrix rather than mid-table, so no overlay path moves.
