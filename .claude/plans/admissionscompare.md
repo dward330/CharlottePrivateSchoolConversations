@@ -1,7 +1,7 @@
 ---
 name: admissionscompare
 title: Put Admissions on Compare — nineteen rows in five groups (key dates for TK/JK, K, 6th and 9th grade; costs to apply; testing; visit, interview and references; priority) for all 13 schools, built to the approved design
-status: in-progress
+status: english-done
 phases: 2
 created: 2026-12-08
 branch: admissionscompare
@@ -755,3 +755,7 @@ Verification:
   - #5 schema full stop: fixed.
   - #6 `i18n_fields.mjs` comment: fixed.
   - #7 Catholic Method line: fixed.
+- **Pass 3** (fix diff `8dd08672..273f7a84`): 0 found. The review ends here; nothing is
+  "fixed, not re-reviewed" and nothing is open.
+- **Not opened yet: the PR.** Step 11 asks for it at the end of Phase 1, but `/implement`
+  keeps both phases on one branch and opens the PR after Phase 2, so the branch waits unmerged.
