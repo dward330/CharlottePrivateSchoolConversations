@@ -1,11 +1,11 @@
 ---
 name: admissionscompare
 title: Put Admissions on Compare — nineteen rows in five groups (key dates for TK/JK, K, 6th and 9th grade; costs to apply; testing; visit, interview and references; priority) for all 13 schools, built to the approved design
-status: english-done
+status: implemented
 phases: 2
 created: 2026-12-08
 branch: admissionscompare
-prs: []
+prs: [575]
 ---
 
 # Admissions on the Compare tool
