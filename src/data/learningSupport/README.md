@@ -49,6 +49,12 @@ The section renders on a school's page only when **both** exist:
   still renders. Each address and its directory id is recorded in the school's research
   file. The link's subject is "<School name> Inquiry" (`schoolInquiryMailto`), in
   English in every locale.
+- **A contracted provider on campus whom the family pays is `IH_FEE`, never `RF`**
+  (2026-12-08, the `lscompare` review). Therapy or tutoring the school arranges on campus
+  during the school day costs extra whether the school bills it or the provider does, so
+  it reads `Extra fee` on Compare. `RF` is only a service the family gets elsewhere: an
+  outside evaluator, a provider list, crisis lines. Providence Day, Davidson Day and
+  Charlotte Country Day follow it.
 - **Testing & Evaluation is about how a learning need is identified, not admission**
   (user rule, 2026-10-25). Its entries cover screening, psychoeducational evaluation
   (in-house, referral or family-supplied), documentation asked for at admission (an
