@@ -5,7 +5,7 @@ status: implemented
 phases: 2
 created: 2026-12-07
 branch: feat/lscompare
-prs: []
+prs: [573]
 ---
 
 # Learning Support & Student Services on the Compare tool
