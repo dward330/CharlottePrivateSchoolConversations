@@ -759,3 +759,54 @@ Verification:
   "fixed, not re-reviewed" and nothing is open.
 - **Not opened yet: the PR.** Step 11 asks for it at the end of Phase 1, but `/implement`
   keeps both phases on one branch and opens the PR after Phase 2, so the branch waits unmerged.
+
+### Phase 2 (2026-12-08)
+
+The user approved the English and asked for Phase 2 only. Built as planned, with these notes:
+
+- **Splice:** 1303 kept, 385 added, 0 dropped in each of the nine locales. No other topic
+  gained a unit. Every kept unit's `t` is identical to `HEAD` by stamp.
+- **Translation:** nine agents, each in its own scratch folder, keyed by stamp and merged
+  centrally. `Not stated` reuses each locale's existing faith/LS wording, and `<gap>` in
+  `compare.admKeyGap` holds the same text. `noTk` follows each catalog's
+  `endsAtGrade8` pattern (es `Sin TK`, fr `Pas de TK`, hi `TK नहीं`, ar `لا يوجد TK`).
+- **One central correction.** The Phase 2 brief listed `JK–Grade 1` as a figure to copy
+  as-is, so `JK–Grade 4` / `JK–Grade 1` stayed English in bn, te, fa, hi and ar. te also
+  kept `(Grades 2–4)`, `Grade 5`, `Grades 1–8` and similar. All of them now use each
+  locale's own grade word, as es (`JK–grado 1`) and the other Latin locales already did.
+  The first pass of that fix also rewrote 21 older, reviewed te units (the tuition-band
+  labels). It was caught by a stamp diff against `HEAD`, and all 21 were restored
+  unchanged.
+- **RTL (found in the browser, not by any check):**
+  - The `{{cycle}}` heading (`2027–28`) read `28–2027` in fa and ar, and so did the
+    `{{cycle}}` / `{{prior}}` values in the key note. `Compare.tsx` now passes both through
+    `isolateFigures()`, which is a no-op outside RTL.
+  - The literal `2–12` in fa/ar `admKeyTerms` read reversed. It is now wrapped in
+    U+2066…U+2069, the catalogs' existing precedent.
+  - Both read right in a headless-Chrome screenshot after the fix.
+- **Checks:**
+  - All pass: `check:runtime`, `check:live`, `check:chrome`, `check:dates` (0 across 9
+    locales), `check:bidi`, `check:money` and `check:moneytext`.
+  - `check_figures.py --topic metric-values` and `check:sepdrift` pass for all nine
+    locales. `check:digits` reports 3,483 units compared and 0 to review.
+  - `i18n:leaks` shows nothing new; its one `metric-values` line per locale is the older
+    `Ivy Plus` keep.
+  - `check:work` reports "1303 → 1688" on all nine. That is expected after a splice, and
+    its real concern was checked by stamp as above.
+  - A script-identity scan of the 385 new units found no wrong-language prose. The bn hits
+    were dandas; the Latin-only units are figures and test or program names.
+  - `npx tsc -b` and `npm run build` pass.
+  - `audit:daterender` (all nine locales) and `audit:moneyrender` (es, fr) took the full
+    sweep on their own, visited `/compare/ admissions` and were clean.
+- **Browser (headless Chrome, 1280 px):** `/compare/?topic=admissions` in en, es, hi, fa
+  and ar. Each shows 19 rows under the five translated group headings, with no English chip,
+  heading or month left. es and ar show no `$<digit>`. In fa, the fee cells, `2026–27`
+  sub-lines and dashed chips read right.
+- **Design re-capture at `67712037`:**
+  - Written with `publish_files` and verified byte for byte by `design:verify`:
+    - *Compare Schools - Admissions* (77,850 bytes, all nineteen rows, nothing folded,
+      replacing the hand-made 113.6 KB design);
+    - *Home* (Admissions second in the grid).
+  - The `app-css/` chunks were byte-identical and were not re-written.
+  - *As Built - Index.md* gained the row and a refresh paragraph.
+  - `design-sync.md` gained the capture command and an inventory row.
