@@ -1,0 +1,1300 @@
+{
+ "_about": "Cell values for plan admissionscompare, exactly as drawn in the approved design 'Compare Schools - Admissions' (design version 1796726393-4f20). A cell is {v, sub?} (a value), {gap:'Not stated', sub?} (the dashed chip; value 'Not stated'), or {na:'...'} (structural: becomes null in VALUE_METRICS and renders from needsDivisions + BRANDS).",
+ "groupTitles": {
+  "keyDates": "Key dates · 2027–28 entry",
+  "applyCosts": "What it costs to apply",
+  "admTesting": "Testing",
+  "visitReferences": "Visit, interview and references",
+  "priority": "Priority"
+ },
+ "rows": [
+  {
+   "key": "adm-deadline-tk",
+   "group": "keyDates",
+   "label": "TK or JK application deadline",
+   "note": "The year before kindergarten. Schools call it TK, JK or Pre-K.",
+   "needsDivisions": [
+    "lower",
+    "tk"
+   ],
+   "cells": {
+    "cannon": {
+     "v": "Jan 15",
+     "sub": "Junior Kindergarten; first round, rolling after",
+     "tip": "Cannon prints January 15 as its first-round date every year, with no year attached, for every grade including Junior Kindergarten. Later applications are reviewed on a rolling basis from March 16, “space permitting.”"
+    },
+    "carmel-christian": {
+     "na": "No TK"
+    },
+    "charlotte-catholic": {
+     "na": "Starts at grade 9"
+    },
+    "charlotte-christian": {
+     "v": "Jan 2, 2027",
+     "sub": "JK; same date as K",
+     "tip": "This is a CAIS priority date for the JK application and its $100 fee. After it, the school “maintains rolling admissions where grade level space permits.”"
+    },
+    "charlotte-country-day": {
+     "v": "Jan 2, 2027",
+     "sub": "JK; same date as K",
+     "tip": "The application form and $100 fee are due by this date. The teacher recommendation follows by Jan 15, 2027, and the CAIS test and the child’s classroom visit by Feb 1, 2027."
+    },
+    "charlotte-latin": {
+     "v": "Jan 2, 2027",
+     "sub": "TK, for children newly five",
+     "tip": "Only the application is due by this date; the CAIS brochure the school links sets testing by Feb 1, 2027. No age or birthday cutoff is published, so families ask admissions where their child falls."
+    },
+    "charlotte-prep": {
+     "v": "Jan 2, 2027",
+     "sub": "TK; priority deadline",
+     "tip": "TK applies on the Early School and Kindergarten track, through the FACTS portal with the $100 fee. TK applicants take no test, and the teacher recommendation is due February 1, 2027."
+    },
+    "covenant-day": {
+     "v": "Jan 2, 2027",
+     "sub": "JK; priority deadline",
+     "tip": "Junior Kindergarten (JK) applies by this priority date, with the $100 fee; testing and documents are due February 1, 2027. A later application is considered if space allows."
+    },
+    "davidson-day": {
+     "gap": "Not stated",
+     "sub": "Junior Kindergarten",
+     "tip": "Davidson Day’s admission pages do not give an application deadline for Junior Kindergarten. Its process page says first-round decisions come at the beginning of March."
+    },
+    "gaston-day": {
+     "v": "Rolling",
+     "sub": "Pre-K; priority date Feb 15",
+     "tip": "Gaston Day reviews applications “on a rolling basis, depending on available space.” It suggests applying by February 15 each year, and Pre-K children should be 4 by August 15th."
+    },
+    "hickory-grove-christian": {
+     "v": "Rolling",
+     "sub": "TK; opens to the public Nov 16, 2026",
+     "tip": "Church members, Early Education Center (EEC) students and current-student siblings can apply from November 2, 2026. There is no closing date; admission is rolling and depends on space in the grade."
+    },
+    "providence-day": {
+     "v": "Jan 2, 2027",
+     "sub": "TK; same date as K",
+     "tip": "Applications in by this date get first-round review, and materials and all three TK assessments are due Feb 1, 2027. Later applications are reviewed on a rolling basis for any remaining seats."
+    },
+    "trinity-episcopal": {
+     "na": "No TK"
+    }
+   }
+  },
+  {
+   "key": "adm-decision-tk",
+   "group": "keyDates",
+   "label": "TK or JK decisions released",
+   "note": "When families hear back, for applications made by the deadline.",
+   "needsDivisions": [
+    "lower",
+    "tk"
+   ],
+   "cells": {
+    "cannon": {
+     "v": "Mar 1",
+     "sub": "first-round decisions",
+     "tip": "The school’s timeline says first-round decision letters are “mailed” on March 1. Families who accept return the new-student enrollment contract online by March 15."
+    },
+    "carmel-christian": {
+     "na": "No TK"
+    },
+    "charlotte-catholic": {
+     "na": "Starts at grade 9"
+    },
+    "charlotte-christian": {
+     "v": "Feb 26, 2027",
+     "tip": "Decisions post at 4 p.m. on the decision tab of myCCS, the school’s admissions portal. The signed enrollment contract is due by noon on Mar 5, 2027."
+    },
+    "charlotte-country-day": {
+     "v": "Feb 26, 2027",
+     "tip": "Decisions come out on this date, and the family’s response and enrollment contract are due Mar 5, 2027. Any financial aid award is sent with the contract."
+    },
+    "charlotte-latin": {
+     "v": "Feb 26, 2027",
+     "tip": "The school calls this the “TK and K notification day,” and financial aid award decisions come the same day. The CAIS brochure the school links sets the enrollment contract due Mar 5, 2027."
+    },
+    "charlotte-prep": {
+     "v": "Feb 26, 2027",
+     "sub": "emailed",
+     "tip": "Decisions are emailed at 4:00 p.m. The enrollment contract and the $2,000 down payment are due by noon on March 5, 2027."
+    },
+    "covenant-day": {
+     "v": "Feb 26, 2027",
+     "tip": "Priority decisions are emailed at 4:00 p.m., six weeks ahead of the grades 1–11 track. The signed enrollment contract is due by noon on March 5, 2027."
+    },
+    "davidson-day": {
+     "v": "Early March",
+     "sub": "first round",
+     "tip": "“The first round of admission decisions are released at the beginning of March,” one line for every grade. The school does not give an exact date or say how decisions are sent."
+    },
+    "gaston-day": {
+     "gap": "Not stated",
+     "sub": "decisions sent by mail",
+     "tip": "Gaston Day gives no decision date for Pre-K. After an on-campus readiness assessment and the Admissions Committee’s review, “notification of admission will be sent by mail.”"
+    },
+    "hickory-grove-christian": {
+     "v": "Rolling",
+     "sub": "no fixed date",
+     "tip": "The decision is sent in writing once testing and the family interview are done. If your child is accepted, a nonrefundable $500 deposit is due and applies toward tuition."
+    },
+    "providence-day": {
+     "v": "Feb 26, 2027",
+     "tip": "First-round decisions release at 4:00 p.m. The signed contract and $2,500 deposit are due at noon on Mar 5, 2027."
+    },
+    "trinity-episcopal": {
+     "na": "No TK"
+    }
+   }
+  },
+  {
+   "key": "adm-deadline-k",
+   "group": "keyDates",
+   "label": "Kindergarten application deadline",
+   "note": "The last day to apply for kindergarten.",
+   "needsDivisions": [
+    "lower"
+   ],
+   "cells": {
+    "cannon": {
+     "v": "Jan 15",
+     "sub": "first round, every grade; rolling after",
+     "tip": "January 15 is the first-round date for every grade, printed the same each year. Supplemental application materials are due February 15, and later applications roll from March 16."
+    },
+    "carmel-christian": {
+     "v": "Jan 6, 2027",
+     "sub": "early deadline Dec 2, 2026, with $100 off the fee",
+     "tip": "Kindergarten applicants “must be five by July 31st” of the school year. After the deadline, the school still “accepts applications on a continuing basis,” as space allows."
+    },
+    "charlotte-catholic": {
+     "na": "Starts at grade 9"
+    },
+    "charlotte-christian": {
+     "v": "Jan 2, 2027",
+     "tip": "The application and $100 fee are due by this CAIS priority date, two weeks before grades 1–12. The teacher recommendation follows by Jan 15, 2027 and CAIS testing by Feb 1, 2027."
+    },
+    "charlotte-country-day": {
+     "v": "Jan 2, 2027",
+     "tip": "The application form and $100 fee are due by this date, two weeks ahead of grades 1–12. CAIS testing and the child’s classroom visit follow by Feb 1, 2027."
+    },
+    "charlotte-latin": {
+     "v": "Jan 2, 2027",
+     "tip": "The application is due by this date, thirteen days ahead of Grades 1–11. The school publishes no date for the rest of the file, so the portal checklist shows what is still due."
+    },
+    "charlotte-prep": {
+     "v": "Jan 2, 2027",
+     "sub": "priority deadline; later applications still possible",
+     "tip": "Apply in the FACTS portal and pay the $100 fee by this date; testing and the teacher recommendation are due February 1, 2027. Later applications “will be scheduled for a visit as slots become available.”"
+    },
+    "covenant-day": {
+     "v": "Jan 2, 2027",
+     "sub": "priority deadline",
+     "tip": "The application and $100 fee are due by this priority date, two weeks ahead of grades 1–11. A child should be five by June 1, 2027 to apply for kindergarten."
+    },
+    "davidson-day": {
+     "gap": "Not stated",
+     "tip": "Davidson Day’s admission pages do not give an application deadline for kindergarten. Its process page says first-round decisions come at the beginning of March."
+    },
+    "gaston-day": {
+     "v": "Rolling",
+     "sub": "priority date Feb 15, every grade",
+     "tip": "Applications are reviewed as they arrive, while space lasts. The school recommends applying by February 15, printed the same every year, and kindergarten applicants should be 5 by August 15th."
+    },
+    "hickory-grove-christian": {
+     "v": "Rolling",
+     "sub": "opens to the public Nov 16, 2026",
+     "tip": "Church members, Early Education Center (EEC) students and siblings can apply from November 2, 2026. A child turning five by October 16 is eligible for Kindergarten (K5); admission then rolls as space allows."
+    },
+    "providence-day": {
+     "v": "Jan 2, 2027",
+     "tip": "Applications in by this date get first-round review. The WPPSI-IV, the School Readiness Screening and the Classroom Visit are all due by Feb 1, 2027."
+    },
+    "trinity-episcopal": {
+     "v": "Jan 2, 2027",
+     "tip": "The application and $100 fee are due through the FACTS portal, two weeks ahead of every other grade. Recommendations and WPPSI-IV testing are due February 1, 2027."
+    }
+   }
+  },
+  {
+   "key": "adm-decision-k",
+   "group": "keyDates",
+   "label": "Kindergarten decisions released",
+   "note": "When families hear back, for applications made by the deadline.",
+   "needsDivisions": [
+    "lower"
+   ],
+   "cells": {
+    "cannon": {
+     "v": "Mar 1",
+     "sub": "first-round decisions",
+     "tip": "First-round decision letters are mailed on March 1. New-student enrollment contracts are then due online on March 15."
+    },
+    "carmel-christian": {
+     "v": "Feb 23, 2027",
+     "sub": "for files complete by Feb 2",
+     "tip": "Decisions begin February 23, 2027 for files complete by February 2, 2027. The family is “notified by email” after the Admissions Committee’s final review."
+    },
+    "charlotte-catholic": {
+     "na": "Starts at grade 9"
+    },
+    "charlotte-christian": {
+     "v": "Feb 26, 2027",
+     "tip": "The decision appears on the myCCS decision tab at 4 p.m., six weeks ahead of the grades 1–12 track. Families return the enrollment contract by noon on Mar 5, 2027."
+    },
+    "charlotte-country-day": {
+     "v": "Feb 26, 2027",
+     "tip": "Kindergarten hears back six weeks ahead of grades 1–12. The family’s response and the enrollment contract are due Mar 5, 2027."
+    },
+    "charlotte-latin": {
+     "v": "Feb 26, 2027",
+     "tip": "Admission and financial aid award decisions both come on this notification day. The CAIS brochure the school links sets the enrollment contract due Mar 5, 2027."
+    },
+    "charlotte-prep": {
+     "v": "Feb 26, 2027",
+     "sub": "emailed",
+     "tip": "Decisions are emailed at 4:00 p.m., six weeks before Grades 1–8. The enrollment contract and the $2,000 down payment are due by noon on March 5, 2027."
+    },
+    "covenant-day": {
+     "v": "Feb 26, 2027",
+     "tip": "Priority decisions are emailed at 4:00 p.m. The signed enrollment contract and the $1,000 deposit are due by noon on March 5, 2027."
+    },
+    "davidson-day": {
+     "v": "Early March",
+     "sub": "first round",
+     "tip": "The school’s process page gives one decision line for every grade: “The first round of admission decisions are released at the beginning of March.” No exact date is printed."
+    },
+    "gaston-day": {
+     "gap": "Not stated",
+     "sub": "decisions sent by mail",
+     "tip": "No decision date is published. Once the file is complete and the child has had an on-campus readiness assessment, the Admissions Committee reviews it and sends the decision by mail."
+    },
+    "hickory-grove-christian": {
+     "v": "Rolling",
+     "sub": "no fixed date",
+     "tip": "The decision is sent in writing and weighs testing, recommendations, the interview and behavior reports. Suspensions, expulsions or failed courses on record mean an automatic denial."
+    },
+    "providence-day": {
+     "v": "Feb 26, 2027",
+     "tip": "First-round decisions release at 4:00 p.m. Any financial aid decision arrives inside the Enrollment Agreement, which is due with the deposit at noon on Mar 5, 2027."
+    },
+    "trinity-episcopal": {
+     "v": "Feb 26, 2027",
+     "sub": "emailed",
+     "tip": "Decisions are emailed on Friday, February 26, 2027, and no CAIS school requires a contract before March 5, 2027. Every family that finishes the process is invited to a Follow-Up Conference, whatever the outcome."
+    }
+   }
+  },
+  {
+   "key": "adm-deadline-6",
+   "group": "keyDates",
+   "label": "6th-grade application deadline",
+   "note": "The last day to apply to start middle school here.",
+   "needsDivisions": [
+    "middle"
+   ],
+   "cells": {
+    "cannon": {
+     "v": "Jan 15",
+     "sub": "first round; rolling after",
+     "tip": "Applications received by January 15, a date Cannon prints the same every year, are part of first-round decisions. Later ones are processed on a rolling basis beginning March 16."
+    },
+    "carmel-christian": {
+     "v": "Feb 3, 2027",
+     "tip": "February 3, 2027 is the one deadline for grades 1–12. After it, the school “accepts applications on a continuing basis,” and acceptances depend on available space."
+    },
+    "charlotte-catholic": {
+     "na": "Starts at grade 9"
+    },
+    "charlotte-christian": {
+     "v": "Jan 15, 2027",
+     "tip": "This CAIS priority date covers the application and $100 fee; the questionnaire, recommendations, records and ISEE scores are due Feb 26, 2027. After that, admissions roll where the grade has space."
+    },
+    "charlotte-country-day": {
+     "v": "Jan 15, 2027",
+     "tip": "The application form and $100 fee are due by this date. The ISEE, the faculty meeting and supporting materials follow by Feb 26, 2027, and grade 6 attends the Bissell campus."
+    },
+    "charlotte-latin": {
+     "v": "Jan 15, 2027",
+     "tip": "This is the deadline for Grades 1–11. The ISEE and all file material are due Feb 26, 2027, and sixth grade is a year the school “naturally expand[s]” in."
+    },
+    "charlotte-prep": {
+     "v": "Jan 15, 2027",
+     "sub": "priority deadline",
+     "tip": "Apply in the FACTS portal and pay the $100 fee by this priority date. Recommendations, ISEE results and transcripts are due February 26, 2027."
+    },
+    "covenant-day": {
+     "v": "Jan 15, 2027",
+     "sub": "priority deadline; rolling after",
+     "tip": "The application and $100 fee are due by this priority date, and ISEE scores must be submitted by February 26, 2027. A later application gets no shadow visit or interview until priority decisions finish April 9."
+    },
+    "davidson-day": {
+     "gap": "Not stated",
+     "tip": "Davidson Day’s admission pages do not give an application deadline for 6th grade. Its process page says first-round decisions come at the beginning of March."
+    },
+    "gaston-day": {
+     "v": "Rolling",
+     "sub": "priority date Feb 15",
+     "tip": "The same rolling review and February 15 recommendation cover every division. The date carries no year and stays the same from year to year."
+    },
+    "hickory-grove-christian": {
+     "v": "Rolling",
+     "sub": "opens to the public Nov 16, 2026",
+     "tip": "Church members, Early Education Center (EEC) students and siblings can apply from November 2, 2026. Testing is scheduled only after all four recommendations and the records arrive, so the forms set the pace."
+    },
+    "providence-day": {
+     "v": "Jan 15, 2027",
+     "tip": "Applications in by this date get first-round review, with materials and the ISEE due Feb 26, 2027. Later applications are reviewed on a rolling basis for any remaining seats."
+    },
+    "trinity-episcopal": {
+     "v": "Jan 15, 2027",
+     "tip": "The application and $100 fee are due through the FACTS portal. Two teacher recommendations (English and math), the transcript and ISEE scores are due February 26, 2027."
+    }
+   }
+  },
+  {
+   "key": "adm-decision-6",
+   "group": "keyDates",
+   "label": "6th-grade decisions released",
+   "note": "When families hear back, for applications made by the deadline.",
+   "needsDivisions": [
+    "middle"
+   ],
+   "cells": {
+    "cannon": {
+     "v": "Mar 1",
+     "sub": "first-round decisions",
+     "tip": "Cannon mails its first round of decision letters on March 1. Families who accept submit the enrollment contract online by March 15."
+    },
+    "carmel-christian": {
+     "v": "Mar 16, 2027",
+     "sub": "for files complete by Mar 2",
+     "tip": "Decisions begin on this date for files complete by March 2, 2027. The family is “notified by email” after the Admissions Committee’s final review."
+    },
+    "charlotte-catholic": {
+     "na": "Starts at grade 9"
+    },
+    "charlotte-christian": {
+     "v": "Apr 9, 2027",
+     "tip": "Decisions post to the myCCS decision tab at 4 p.m., and the enrollment contract is due by noon on Apr 16, 2027. A sibling of a JK or K applicant hears on Feb 26, 2027 instead."
+    },
+    "charlotte-country-day": {
+     "v": "Apr 9, 2027",
+     "tip": "Decisions come out on this date, and the family’s response and enrollment contract are due Apr 16, 2027. Any financial aid award is sent with the contract."
+    },
+    "charlotte-latin": {
+     "v": "Apr 9, 2027",
+     "tip": "This is the school’s “Grades 1-11 notification day,” and financial aid award decisions come the same day. No enrollment contract due date is published, so families ask admissions."
+    },
+    "charlotte-prep": {
+     "v": "Apr 9, 2027",
+     "tip": "Decisions are emailed at 4:00 p.m. The enrollment contract and the $2,000 down payment are due by noon on April 16, 2027."
+    },
+    "covenant-day": {
+     "v": "Apr 9, 2027",
+     "tip": "Priority decisions are emailed at 4:00 p.m. The signed enrollment contract and the $1,000 deposit are due by noon on April 16, 2027."
+    },
+    "davidson-day": {
+     "v": "Early March",
+     "sub": "first round",
+     "tip": "First-round decisions for every grade are released at the beginning of March. Families who enroll then pay a deposit, which the school drafts from the bank account on file."
+    },
+    "gaston-day": {
+     "gap": "Not stated",
+     "sub": "decisions sent by mail",
+     "tip": "No decision date is given for Middle School. Once the file is complete, the Admissions Committee reviews it, and “notification of admission will be sent by mail.”"
+    },
+    "hickory-grove-christian": {
+     "v": "Rolling",
+     "sub": "no fixed date",
+     "tip": "The decision is sent in writing after testing and the family interview. It weighs grades, recommendations, behavior reports and testing, and suspensions, expulsions or failed courses mean an automatic denial."
+    },
+    "providence-day": {
+     "v": "Apr 9, 2027",
+     "tip": "First-round decisions release at 4:00 p.m. The signed contract and $2,500 deposit are due at noon on Apr 16, 2027 to secure the seat."
+    },
+    "trinity-episcopal": {
+     "v": "Apr 9, 2027",
+     "sub": "emailed",
+     "tip": "Decisions are emailed on Friday, April 9, 2027. Every family that finishes the process, admitted or not, is invited to a Follow-Up Conference with the admission team."
+    }
+   }
+  },
+  {
+   "key": "adm-deadline-9",
+   "group": "keyDates",
+   "label": "9th-grade application deadline",
+   "note": "The last day to apply to start high school here.",
+   "needsDivisions": [
+    "upper"
+   ],
+   "cells": {
+    "cannon": {
+     "v": "Jan 15",
+     "sub": "first round; rolling after",
+     "tip": "January 15 is the first-round date, printed the same each year for every grade. Applications after it are processed on a rolling basis beginning March 16, “space permitting.”"
+    },
+    "carmel-christian": {
+     "v": "Feb 3, 2027",
+     "tip": "February 3, 2027 is the one deadline for grades 1–12. Later applications are still taken “on a continuing basis,” and acceptances depend on available space."
+    },
+    "charlotte-catholic": {
+     "v": "End of Feb 2027",
+     "sub": "priority round for all MACS schools; rolling after",
+     "tip": "Mecklenburg Area Catholic Schools (MACS) runs admissions for the school. Files complete, checklist included, by the last day of February 2027 are in the priority round; later ones are reviewed on a rolling basis."
+    },
+    "charlotte-christian": {
+     "v": "Jan 15, 2027",
+     "tip": "The application and $100 fee are due by this CAIS priority date; the rest of the file is due Feb 26, 2027. Then the school “maintains rolling admissions where grade level space permits.”"
+    },
+    "charlotte-country-day": {
+     "v": "Jan 15, 2027",
+     "tip": "The application form and $100 fee are due by this date. The ISEE, the faculty meeting and supporting materials follow by Feb 26, 2027, and grade 9 attends the Cannon campus."
+    },
+    "charlotte-latin": {
+     "v": "Jan 15, 2027",
+     "tip": "This date covers Grades 9–11; the school’s dates list names no deadline for Grade 12. The ISEE and all file material are due Feb 26, 2027."
+    },
+    "charlotte-prep": {
+     "na": "Ends at grade 8"
+    },
+    "covenant-day": {
+     "v": "Jan 15, 2027",
+     "sub": "priority deadline; rolling after",
+     "tip": "The application and $100 fee are due by this priority date, and ISEE scores must be submitted by February 26, 2027. A later application gets no shadow visit or interview until priority decisions finish April 9."
+    },
+    "davidson-day": {
+     "gap": "Not stated",
+     "tip": "Davidson Day’s admission pages do not give an application deadline for 9th grade. Its process page says first-round decisions come at the beginning of March."
+    },
+    "gaston-day": {
+     "v": "Rolling",
+     "sub": "priority date Feb 15",
+     "tip": "Upper School applications are reviewed “on a rolling basis, depending on available space.” February 15 is a recommended date, printed the same every year, not a cutoff."
+    },
+    "hickory-grove-christian": {
+     "v": "Rolling",
+     "sub": "opens to the public Nov 16, 2026",
+     "tip": "Church members, Early Education Center (EEC) students and siblings can apply from November 2, 2026. High school adds a required shadow day and a placement test, both after the forms arrive."
+    },
+    "providence-day": {
+     "v": "Jan 15, 2027",
+     "tip": "Applications in by this date get first-round review, with the ISEE, recommendations and interviews due Feb 26, 2027. Later applications are reviewed on a rolling basis for any remaining seats."
+    },
+    "trinity-episcopal": {
+     "na": "Ends at grade 8"
+    }
+   }
+  },
+  {
+   "key": "adm-decision-9",
+   "group": "keyDates",
+   "label": "9th-grade decisions released",
+   "note": "When families hear back, for applications made by the deadline.",
+   "needsDivisions": [
+    "upper"
+   ],
+   "cells": {
+    "cannon": {
+     "v": "Mar 1",
+     "sub": "first-round decisions",
+     "tip": "First-round decision letters are mailed on March 1. Accepted families then have until March 15 to submit the new-student enrollment contract online."
+    },
+    "carmel-christian": {
+     "v": "Mar 16, 2027",
+     "sub": "for files complete by Mar 2",
+     "tip": "Decisions begin on this date for files complete by March 2, 2027. The family is “notified by email” after the Admissions Committee’s final review."
+    },
+    "charlotte-catholic": {
+     "v": "Mar 15",
+     "sub": "by email, priority round",
+     "tip": "MACS emails priority-round decisions on March 15. Families who accept then submit a non-refundable enrollment deposit to hold the seat."
+    },
+    "charlotte-christian": {
+     "v": "Apr 9, 2027",
+     "tip": "Decisions post to the myCCS decision tab at 4 p.m., and the enrollment contract is due by noon on Apr 16, 2027. A sibling of a JK or K applicant hears on Feb 26, 2027 instead."
+    },
+    "charlotte-country-day": {
+     "v": "Apr 9, 2027",
+     "tip": "Families have one week to respond: the response and enrollment contract are due Apr 16, 2027. Any financial aid award arrives with the contract."
+    },
+    "charlotte-latin": {
+     "v": "Apr 9, 2027",
+     "tip": "This notification day covers Grades 9–11, and financial aid award decisions come the same day. No date is published for Grade 12, and no contract due date is published."
+    },
+    "charlotte-prep": {
+     "na": "Ends at grade 8"
+    },
+    "covenant-day": {
+     "v": "Apr 9, 2027",
+     "tip": "Priority decisions are emailed at 4:00 p.m. The signed enrollment contract and the $1,000 deposit are due by noon on April 16, 2027."
+    },
+    "davidson-day": {
+     "v": "Early March",
+     "sub": "first round",
+     "tip": "First-round decisions for every grade are released at the beginning of March. The school does not print an exact date or say whether later rounds follow."
+    },
+    "gaston-day": {
+     "gap": "Not stated",
+     "sub": "decisions sent by mail",
+     "tip": "Gaston Day gives no decision date for Upper School. After the Admissions Committee reviews a complete file, “notification of admission will be sent by mail.”"
+    },
+    "hickory-grove-christian": {
+     "v": "Rolling",
+     "sub": "no fixed date",
+     "tip": "The decision is sent in writing, with no fixed date. Any suspensions, expulsions or failed courses on record mean an automatic denial, which matters most with a long high school transcript."
+    },
+    "providence-day": {
+     "v": "Apr 9, 2027",
+     "tip": "First-round decisions release at 4:00 p.m. The signed contract and $2,500 deposit are due at noon on Apr 16, 2027, and any aid decision arrives inside the Enrollment Agreement."
+    },
+    "trinity-episcopal": {
+     "na": "Ends at grade 8"
+    }
+   }
+  },
+  {
+   "key": "adm-app-fee",
+   "group": "applyCosts",
+   "label": "Application fee",
+   "note": "Paid when you apply. Not refunded.",
+   "needsDivisions": [],
+   "cells": {
+    "cannon": {
+     "v": "$95",
+     "tip": "The fee is “nonrefundable” and is sent with the online enrollment application. It is the same for every grade."
+    },
+    "carmel-christian": {
+     "v": "$250",
+     "sub": "$100 off for kindergarten by the early deadline",
+     "tip": "The fee is “non-refundable” and paid when the online application is submitted. It covers on-campus admissions testing; the $100 early discount is for kindergarten applications by December 2, 2026."
+    },
+    "charlotte-catholic": {
+     "v": "$120",
+     "sub": "per student",
+     "tip": "The $120 fee is paid when applying through MACS, the Charlotte diocese’s school system. It covers the cost of reviewing a new application."
+    },
+    "charlotte-christian": {
+     "v": "$100",
+     "tip": "The fee is paid with the application, for each child, and is not refunded. It is separate from the $65 fee for the Clarity financial aid application."
+    },
+    "charlotte-country-day": {
+     "v": "$100",
+     "tip": "The school says “A $100 fee is required as part of your child’s application,” so it is paid when applying. It is separate from the $300 CAIS testing fee for JK–Grade 4."
+    },
+    "charlotte-latin": {
+     "gap": "Not stated",
+     "tip": "The school’s public admissions pages do not list an application fee. The application’s requirements appear in the Finalsite Enrollment portal once a family creates a profile."
+    },
+    "charlotte-prep": {
+     "v": "$100",
+     "tip": "Paid in the FACTS admissions portal when you start the application. It is non-refundable and the same for every grade."
+    },
+    "covenant-day": {
+     "v": "$100",
+     "tip": "Paid through the FACTS/RenWeb portal with the online application, at every grade. It is non-refundable and charged per application."
+    },
+    "davidson-day": {
+     "v": "$100",
+     "tip": "The fee is sent with the application, which comes after the family’s first meeting and tour with the admission team. The school does not say whether it is refunded."
+    },
+    "gaston-day": {
+     "v": "$75",
+     "tip": "“An application fee of $75 is required” for every division. Applying for financial aid through Clarity has its own separate $65 fee."
+    },
+    "hickory-grove-christian": {
+     "v": "$300",
+     "sub": "$550 from Jun 1, 2027",
+     "tip": "Paid when you apply in the FACTS portal for applications made from November 2, 2026 through May 31, 2027. It is non-refundable and is not applied toward tuition."
+    },
+    "providence-day": {
+     "gap": "Not stated",
+     "tip": "The school’s admissions pages say a fee is paid with the application but do not list the amount. Families can confirm it with the admissions office at 704-887-6000."
+    },
+    "trinity-episcopal": {
+     "v": "$100",
+     "tip": "Instructions for paying the fee arrive after you click submit in your FACTS admission account. Families applying for financial support should contact the Admission Office before they submit."
+    }
+   }
+  },
+  {
+   "key": "adm-testing-fee",
+   "group": "applyCosts",
+   "label": "Testing fee",
+   "note": "A separate fee for the admission test, often paid to an outside tester.",
+   "needsDivisions": [],
+   "cells": {
+    "cannon": {
+     "gap": "Not stated",
+     "tip": "Cannon’s application, timeline, FAQ and tuition pages list the $95 application fee and an entrance evaluation, but name no separate testing fee."
+    },
+    "carmel-christian": {
+     "v": "None",
+     "sub": "included in the application fee",
+     "tip": "The $250 application fee “includes on campus admissions testing.” Testing for kindergarten through 12th grade is scheduled through the Admissions Office."
+    },
+    "charlotte-catholic": {
+     "gap": "Not stated",
+     "tip": "The MACS fee table lists no 9th-grade testing fee. The application fee covers ABC testing, which MACS lists only for applicants in Pre-K 4 through 8th grade."
+    },
+    "charlotte-christian": {
+     "v": "Paid to the tester",
+     "sub": "JK–4, through CAIS",
+     "tip": "Families book and pay a psychologist from the list of CAIS, the local group of schools that shares one set of testing psychologists. The school does not arrange or collect payment for the test."
+    },
+    "charlotte-country-day": {
+     "v": "$300",
+     "sub": "JK–4, through CAIS",
+     "tip": "Families pay the $300 directly to a CAIS psychologist, not the school, for the WPPSI-IV (JK–Grade 1) or WISC-V (Grades 2–4). CAIS is the local group of schools that shares one set of testing psychologists."
+    },
+    "charlotte-latin": {
+     "v": "$300",
+     "sub": "TK–4, through CAIS",
+     "tip": "The CAIS brochure the school links sets $300 for the WPPSI-IV or WISC-V, paid to the psychologist the family books. From Grade 5 the test is the ISEE, registered through the Educational Records Bureau instead."
+    },
+    "charlotte-prep": {
+     "v": "$300",
+     "sub": "K–4, through CAIS",
+     "tip": "Covers the WPPSI-IV (Montessori K, K and Grade 1) or WISC-V (Grades 2–4), booked with one psychologist from CAIS, the local group of schools sharing one testing setup. Grades 5–8 take the ISEE through ERB instead."
+    },
+    "covenant-day": {
+     "v": "Paid to the tester",
+     "sub": "JK–4, through CAIS",
+     "tip": "JK through Grade 4 book the WPPSi or WISC V directly with a qualified psychologist and pay that psychologist, not the school. The school does not list the amount."
+    },
+    "davidson-day": {
+     "gap": "Not stated",
+     "tip": "Davidson Day names the Gesell and the ISEE as its entrance tests, but its admission pages list no separate testing fee."
+    },
+    "gaston-day": {
+     "gap": "Not stated",
+     "tip": "Gaston Day lists no testing fee on its admission page or its 2026–2027 fee schedule. Upper School applicants send scores from a test they have already taken."
+    },
+    "hickory-grove-christian": {
+     "gap": "Not stated",
+     "tip": "The school’s admissions pages do not list a fee for entrance testing. The Student Services office schedules the testing only after every required form has arrived."
+    },
+    "providence-day": {
+     "gap": "Not stated",
+     "tip": "The school’s admissions pages do not list a testing fee. TK and K applicants take the WPPSI-IV and a School Readiness Screening, and families ask admissions how to schedule them."
+    },
+    "trinity-episcopal": {
+     "v": "$300",
+     "sub": "K–4, through CAIS",
+     "tip": "Kindergarten through Grade 4 pay $300 to a psychologist from CAIS, the seven-school group that shares one testing setup, not to Trinity. Payment is due within 24 hours of booking, and any cancellation costs a $100 nonrefundable fee."
+    }
+   }
+  },
+  {
+   "key": "adm-deposit",
+   "group": "applyCosts",
+   "label": "Deposit to hold a seat",
+   "note": "Paid when you accept an offer. Most schools apply it to tuition.",
+   "needsDivisions": [],
+   "cells": {
+    "cannon": {
+     "v": "$2,000",
+     "sub": "$650 for aid applicants · 2026–27",
+     "tip": "On the school’s 2026–27 fee schedule, a “non-refundable tuition deposit of $2,000 is required upon acceptance.” Families applying for financial aid pay $650 instead."
+    },
+    "carmel-christian": {
+     "v": "$500",
+     "sub": "enrollment fee · 2026–27",
+     "tip": "On the school’s 2026–27 fee schedule, the $500 fee is “non-refundable” and must be paid in full at enrollment. The sheet calls it a “Re-enrollment Fee” for grades 1–12, at the same amount."
+    },
+    "charlotte-catholic": {
+     "v": "$150",
+     "sub": "enrollment fee · 2026–27",
+     "tip": "On the school’s 2026–27 fee schedule, the $150 Continuous Enrollment Fee is “Required to reserve your student’s seat each year.” MACS says the enrollment deposit is non-refundable."
+    },
+    "charlotte-christian": {
+     "v": "$1,500",
+     "sub": "plus a $1,250 new-family fee",
+     "tip": "The $1,500 per-student enrollment fee comes with the signed contract, is non-refundable and is applied to the tuition balance. The $1,250 new-family fee is paid once, when a family first enrolls."
+    },
+    "charlotte-country-day": {
+     "v": "10% of tuition",
+     "sub": "credited toward tuition",
+     "tip": "The deposit is paid with the enrollment contract and counts toward the year’s tuition. Families with a financial aid application in progress pay a reduced deposit, refundable if the award falls short."
+    },
+    "charlotte-latin": {
+     "v": "$2,500",
+     "tip": "The deposit is non-refundable and is “deducted from the second tuition payment.” It is required at first enrollment and at reenrollment, and no student can enroll without it."
+    },
+    "charlotte-prep": {
+     "v": "$2,000",
+     "sub": "down payment",
+     "tip": "Due with the signed enrollment contract, by noon on March 5, 2027 (Early School and Kindergarten) or April 16, 2027 (Grades 1–8). It is credited to tuition."
+    },
+    "covenant-day": {
+     "v": "$1,000",
+     "tip": "Non-refundable, per student, due with the signed contract and applied toward the year’s tuition. A family that completes an aid application before enrolling can ask to pay half the deposit."
+    },
+    "davidson-day": {
+     "gap": "Not stated",
+     "sub": "a deposit is required",
+     "tip": "The school’s enrollment instructions say “the enrollment deposit will be drafted immediately from the bank account on file.” Its pages do not give the amount."
+    },
+    "gaston-day": {
+     "gap": "Not stated",
+     "tip": "Gaston Day’s 2026–2027 fee schedule gives deposits only for re-enrolling students, such as $1,150 for kindergarten through fourth grade. No deposit for a newly admitted student is printed."
+    },
+    "hickory-grove-christian": {
+     "v": "$500",
+     "sub": "applied toward tuition",
+     "tip": "Due only if your child is accepted, after the written decision. It is nonrefundable."
+    },
+    "providence-day": {
+     "v": "$2,500",
+     "sub": "credited toward tuition",
+     "tip": "The deposit is non-refundable and is paid with the signed contract, by noon on Mar 5, 2027 for TK/K or Apr 16, 2027 for grades 1–12."
+    },
+    "trinity-episcopal": {
+     "gap": "Not stated",
+     "tip": "Trinity’s admission pages do not list a deposit amount. No CAIS school requires a contract before March 5, 2027 for Kindergarten or April 16, 2027 for Grades 1–4."
+    }
+   }
+  },
+  {
+   "key": "adm-test-tk",
+   "group": "admTesting",
+   "label": "TK or JK assessment",
+   "note": "How the school checks readiness for the year before kindergarten.",
+   "needsDivisions": [
+    "lower",
+    "tk"
+   ],
+   "cells": {
+    "cannon": {
+     "v": "Readiness evaluation",
+     "sub": "Junior Kindergarten, age 4",
+     "tip": "Cannon gives its own readiness evaluation and does not name a published test. Junior Kindergarten applicants must be 4 years old by the first day of school."
+    },
+    "carmel-christian": {
+     "na": "No TK"
+    },
+    "charlotte-catholic": {
+     "na": "Starts at grade 9"
+    },
+    "charlotte-christian": {
+     "v": "WPPSI-IV",
+     "sub": "given by a CAIS psychologist",
+     "tip": "The WPPSI-IV is the Wechsler Preschool and Primary Scale of Intelligence. Families book a CAIS psychologist directly, ask that scores go to the school, and finish by Feb 1, 2027."
+    },
+    "charlotte-country-day": {
+     "v": "WPPSI-IV",
+     "sub": "given by a CAIS psychologist",
+     "tip": "Families book and pay a CAIS-designated psychologist directly, and appointments open the day after Labor Day. The test and the child’s classroom visit are both due Feb 1, 2027."
+    },
+    "charlotte-latin": {
+     "v": "WPPSI",
+     "sub": "given by a CAIS psychologist",
+     "tip": "The family books a CAIS psychologist in advance and asks that scores go to the school. The CAIS brochure the school links sets testing by Feb 1, 2027."
+    },
+    "charlotte-prep": {
+     "v": "None",
+     "sub": "no test before Montessori K and K",
+     "tip": "The school says “External testing is not required before Montessori Kindergarten,” so TK applicants sit no test. Testing starts at Montessori K and Kindergarten, with the WPPSI-IV."
+    },
+    "covenant-day": {
+     "v": "WPPSI",
+     "sub": "given by a CAIS psychologist",
+     "tip": "JK applicants take the Weschler Preschool and Primary Scale of Intelligence (WPPSi), the school’s own spelling, by February 1, 2027. Families book it directly with the psychologist, and the child also joins the small-group Little Lions Assessment on campus."
+    },
+    "davidson-day": {
+     "v": "Gesell",
+     "sub": "readiness assessment, JK–1",
+     "tip": "Junior Kindergarten through 1st-grade applicants take the Gesell Readiness Assessment, a check of a young child’s readiness for school."
+    },
+    "gaston-day": {
+     "v": "One-on-one screening",
+     "sub": "Pre-K, with a Lower School leader",
+     "tip": "A Lower School administrator meets the child for “a 1/1, interactive evaluation” of Pre-K readiness. The school contacts the family to schedule it on campus."
+    },
+    "hickory-grove-christian": {
+     "v": "Readiness skills check",
+     "sub": "also decides TK or K placement",
+     "tip": "A developmentally appropriate skills assessment, arranged by the Student Services office once every form is in. Qualifying depends on passing it, and the school does not publish which test it uses."
+    },
+    "providence-day": {
+     "v": "WPPSI-IV",
+     "sub": "plus a readiness screening",
+     "tip": "TK uses three parts: the WPPSI-IV, a School Readiness Screening and a required Classroom Visit, all due Feb 1, 2027. A child “must be at least 4 years old at the time of assessment administration.”"
+    },
+    "trinity-episcopal": {
+     "na": "No TK"
+    }
+   }
+  },
+  {
+   "key": "adm-test-k",
+   "group": "admTesting",
+   "label": "Kindergarten assessment",
+   "note": "How the school checks readiness for kindergarten.",
+   "needsDivisions": [
+    "lower"
+   ],
+   "cells": {
+    "cannon": {
+     "v": "Readiness evaluation",
+     "tip": "The applicant’s checklist “may include” a readiness evaluation given by the school. Cannon does not name the test it uses."
+    },
+    "carmel-christian": {
+     "v": "School’s own test",
+     "sub": "plus a Kindergarten Experience day",
+     "tip": "Carmel gives its own on-campus test and does not name it. Kindergarten applicants also spend a Saturday morning on campus in January, called the Kindergarten Experience."
+    },
+    "charlotte-catholic": {
+     "na": "Starts at grade 9"
+    },
+    "charlotte-christian": {
+     "v": "WPPSI-IV",
+     "sub": "given by a CAIS psychologist",
+     "tip": "The school does not arrange the test: families book a psychologist from the CAIS booklet and pay them directly. Scores go to the school by Feb 1, 2027."
+    },
+    "charlotte-country-day": {
+     "v": "WPPSI-IV",
+     "sub": "given by a CAIS psychologist",
+     "tip": "The WPPSI-IV is the CAIS screening for kindergarten, booked with one CAIS-designated psychologist only. It is due Feb 1, 2027, together with the child’s classroom visit."
+    },
+    "charlotte-latin": {
+     "v": "WPPSI",
+     "sub": "given by a CAIS psychologist",
+     "tip": "A CAIS psychologist gives the test, and the family books the appointment directly. The admissions office separately schedules this band’s Visit Day, a few hours in a Latin classroom."
+    },
+    "charlotte-prep": {
+     "v": "WPPSI-IV",
+     "sub": "given by a CAIS psychologist",
+     "tip": "Booked with one CAIS psychologist only, for $300, with appointments open after Labor Day. Testing is due February 1, 2027, and CAIS also interviews each child, typically November–February."
+    },
+    "covenant-day": {
+     "v": "WPPSI",
+     "sub": "given by a CAIS psychologist",
+     "tip": "The school spells it “WPPSi” and books no appointment itself: families schedule it with the psychologist, due February 1, 2027. The child also joins the small-group Little Lions Assessment on campus."
+    },
+    "davidson-day": {
+     "v": "Gesell",
+     "sub": "readiness assessment, JK–1",
+     "tip": "Kindergarten applicants take the Gesell Readiness Assessment, a check of a young child’s readiness for school. The school gives it to applicants from Junior Kindergarten through 1st grade."
+    },
+    "gaston-day": {
+     "v": "One-on-one screening",
+     "sub": "with a Lower School leader",
+     "tip": "Kindergarten applicants are contacted to schedule an on-campus assessment “in order to determine Kindergarten readiness.” It is a one-on-one, interactive evaluation with a Lower School administrator."
+    },
+    "hickory-grove-christian": {
+     "v": "Readiness skills check",
+     "tip": "A developmentally appropriate skills assessment, arranged by Student Services after every form arrives. With the birthday cutoffs, it settles whether a child is placed in TK or K5."
+    },
+    "providence-day": {
+     "v": "WPPSI-IV",
+     "sub": "plus a readiness screening",
+     "tip": "Kindergarten uses the same three parts as TK: the WPPSI-IV, a School Readiness Screening and a Classroom Visit. The visit mornings are Jan 23 and Jan 30, 2027, and everything is due Feb 1, 2027."
+    },
+    "trinity-episcopal": {
+     "v": "WPPSI-IV",
+     "sub": "given by a CAIS psychologist",
+     "tip": "Families book it with one CAIS psychologist only, from the day after Labor Day, by February 1, 2027. The child must be four or older, and coaching or re-testing invalidates the application at all seven CAIS schools."
+    }
+   }
+  },
+  {
+   "key": "adm-test-6",
+   "group": "admTesting",
+   "label": "6th-grade entrance test",
+   "note": "The test a middle-school applicant takes or sends.",
+   "needsDivisions": [
+    "middle"
+   ],
+   "cells": {
+    "cannon": {
+     "v": "School’s own evaluation",
+     "tip": "Cannon gives its own entrance evaluation and names no outside test such as the ISEE. Records, teacher recommendations, test results, writing samples and an interview form the basis of the decision."
+    },
+    "carmel-christian": {
+     "v": "School’s own test",
+     "sub": "taken on campus",
+     "tip": "Students are “educationally assessed” on campus at no extra charge, and the test is not named. Families also send report cards, transcripts and any earlier testing."
+    },
+    "charlotte-catholic": {
+     "na": "Starts at grade 9"
+    },
+    "charlotte-christian": {
+     "v": "ISEE",
+     "tip": "Families register at iseetest.org and ask that scores go to the school. The school hosts its own testing day on Jan 23, 2027, and scores are due by Feb 26, 2027."
+    },
+    "charlotte-country-day": {
+     "v": "ISEE",
+     "sub": "the school hosts an ISEE day, Feb 6, 2027",
+     "tip": "The ISEE covers verbal and math ability, math skills, reading and writing. Families may test on the school’s day or book another ISEE date, as long as scores arrive by Feb 26, 2027."
+    },
+    "charlotte-latin": {
+     "v": "ISEE",
+     "tip": "Families register through the Educational Records Bureau, which gives the ISEE, not through the school. All Middle School testing is due by Feb 26, 2027, and the Visit Day adds an on-site assessment."
+    },
+    "charlotte-prep": {
+     "v": "ISEE",
+     "tip": "Families register for the ISEE (Independent School Entrance Exam) themselves through ERB, outside CAIS. Results are due February 26, 2027, and an on-campus experience may follow, “subject to the results of academic assessments”."
+    },
+    "covenant-day": {
+     "v": "ISEE",
+     "sub": "plus a math and English check at the shadow visit",
+     "tip": "The school offers the ISEE (Independent School Entrance Exam) on campus on December 12, 2026, or families register through the ISEE’s own site. Scores must be submitted by February 26, 2027."
+    },
+    "davidson-day": {
+     "v": "ISEE",
+     "tip": "Applicants for grades 5–12 take the Independent School Entrance Exam (ISEE), a standardized admission test. The school also requests current transcripts and teacher recommendations."
+    },
+    "gaston-day": {
+     "v": "None named",
+     "sub": "send records and test scores",
+     "tip": "Gaston Day names no entrance test for Middle School. Applicants send school records and standardized test scores, and spend a partial day at school doing “some grade appropriate work.”"
+    },
+    "hickory-grove-christian": {
+     "v": "Entrance test",
+     "sub": "test not named",
+     "tip": "The Student Services office gives the entrance testing, scheduled only after all required forms arrive. The school does not name the test, and standardized test results from the current school also go in the file."
+    },
+    "providence-day": {
+     "v": "ISEE",
+     "tip": "The ISEE, the Independent School Entrance Exam, is required and due by Feb 26, 2027. The school does not publish which ISEE level a grade takes, so families confirm it with admissions."
+    },
+    "trinity-episcopal": {
+     "v": "ISEE",
+     "tip": "Grades 5–8 take the ISEE (Independent School Entrance Exam), registered by the family, outside the CAIS testing group. Scores are due with the other supporting materials by February 26, 2027."
+    }
+   }
+  },
+  {
+   "key": "adm-test-9",
+   "group": "admTesting",
+   "label": "9th-grade entrance test",
+   "note": "The test a high-school applicant takes or sends.",
+   "needsDivisions": [
+    "upper"
+   ],
+   "cells": {
+    "cannon": {
+     "v": "School’s own evaluation",
+     "tip": "The school’s own entrance testing counts alongside academic records, teacher recommendations, writing samples and a student interview. No outside test such as the ISEE or SSAT is named."
+    },
+    "carmel-christian": {
+     "v": "School’s own test",
+     "sub": "taken on campus",
+     "tip": "The school gives its own test on campus, included in the application fee, and does not name it. Families also send transcripts, standardized test scores and any earlier testing."
+    },
+    "charlotte-catholic": {
+     "v": "None",
+     "sub": "send recent test scores",
+     "tip": "Charlotte Catholic lists no entrance test for admission. Families send current and prior-year standardized test scores; a placement test is used later only to place 9th graders in courses."
+    },
+    "charlotte-christian": {
+     "v": "ISEE",
+     "tip": "Families register at iseetest.org; the school hosts a testing day on Jan 23, 2027, and scores are due by Feb 26, 2027. International applicants also take the TOEFL, an English test."
+    },
+    "charlotte-country-day": {
+     "v": "ISEE",
+     "tip": "The school hosts an ISEE testing day on Feb 6, 2027, or families book another date through the ISEE website. International applicants also take the TOEFL, an English test."
+    },
+    "charlotte-latin": {
+     "v": "ISEE",
+     "tip": "The school names the ISEE for Grades 9–11, registered through the Educational Records Bureau and due by Feb 26, 2027. No entrance test is published for Grade 12."
+    },
+    "charlotte-prep": {
+     "na": "Ends at grade 8"
+    },
+    "covenant-day": {
+     "v": "ISEE",
+     "tip": "The ISEE (Independent School Entrance Exam) covers verbal and quantitative ability, math, reading and writing. The school hosts it on campus December 12, 2026, and scores must be submitted by February 26, 2027."
+    },
+    "davidson-day": {
+     "v": "ISEE",
+     "tip": "“5th through 12th Grade students will take the Independent School Entrance Exam (ISEE),” a standardized admission test. Transcripts and teacher recommendations are also requested."
+    },
+    "gaston-day": {
+     "v": "Your choice",
+     "sub": "ISEE, SSAT, PSAT, SAT, ACT or PACT",
+     "tip": "Upper School applicants send scores from one test of their choice. The school says “We will accept the ISEE, PSAT, SAT,PACT,ACT or SSAT.”"
+    },
+    "hickory-grove-christian": {
+     "v": "Entrance test",
+     "sub": "also sets grade placement; test not named",
+     "tip": "Student Services schedules the entrance test once every form arrives, and for high school the test also sets grade placement. Applicants “must score at or above their grade level” to be admitted, says the 2026–27 High School Profile."
+    },
+    "providence-day": {
+     "v": "ISEE",
+     "tip": "Scores are due by Feb 26, 2027, and families confirm the ISEE level with admissions. International applicants send ISEE scores plus the TOEFL if English is not their primary language."
+    },
+    "trinity-episcopal": {
+     "na": "Ends at grade 8"
+    }
+   }
+  },
+  {
+   "key": "adm-visit-9",
+   "group": "visitReferences",
+   "label": "Student visit or shadow day",
+   "note": "A day for a 9th-grade applicant to attend classes.",
+   "needsDivisions": [
+    "upper"
+   ],
+   "cells": {
+    "cannon": {
+     "v": "Visit Day",
+     "sub": "may be on the applicant’s checklist",
+     "tip": "Cannon says each applicant’s checklist “may include” a Visit Day, a Dean Meeting and a writing sample. The checklist is set per applicant, so a visit is not promised for every family."
+    },
+    "carmel-christian": {
+     "v": "Required",
+     "sub": "a day on campus",
+     "tip": "Applicants for grades 6–12 “spend a day on campus experiencing a taste of student life.” The school says “This visit is a requirement for 6th-12th grade students.”"
+    },
+    "charlotte-catholic": {
+     "gap": "Not stated",
+     "sub": "a family tour is suggested",
+     "tip": "Neither the school’s nor MACS’s admissions pages describe a shadow day. The school says “We recommend scheduling a tour to visit Charlotte Catholic with your family.”"
+    },
+    "charlotte-christian": {
+     "v": "By invitation",
+     "tip": "Student visit days happen only when the school invites the applicant, not on request. Separately, the school schedules a family interview once the applicant’s file is complete."
+    },
+    "charlotte-country-day": {
+     "gap": "Not stated",
+     "tip": "The school’s admissions pages describe no shadow day for 9th grade. Each applicant meets a faculty member instead, and the grades 9–12 open house is Nov 5, 2026, 1:30 p.m. on Country Day’s Cannon Campus."
+    },
+    "charlotte-latin": {
+     "v": "Required",
+     "sub": "Visit Day with a shadow",
+     "tip": "The family books the Visit Day. The student has an interview, meets a Latin Student Ambassador and will “experience the day in the life of a Latin student.”"
+    },
+    "charlotte-prep": {
+     "na": "Ends at grade 8"
+    },
+    "covenant-day": {
+     "v": "Required",
+     "sub": "a shadow morning",
+     "tip": "The applicant spends a morning shadowing a current student, has lunch with peers and meets an admissions staff member. It is scheduled after applying."
+    },
+    "davidson-day": {
+     "v": "Required",
+     "sub": "half or full shadow day",
+     "tip": "Scheduling the on-campus visit is step 3 of the school’s admission process. The applicant spends a half or full shadow day at school."
+    },
+    "gaston-day": {
+     "v": "Requested",
+     "sub": "a partial-day shadow visit",
+     "tip": "Applicants in grades 9–12 are asked to spend part of a day at the school. They “attend class, interact with students” and talk with faculty."
+    },
+    "hickory-grove-christian": {
+     "v": "Required",
+     "sub": "shadow day",
+     "tip": "High school applicants must shadow a current Hickory Grove student for a day, requested through a shadow request form. Grades 6–8 have no shadow day."
+    },
+    "providence-day": {
+     "v": "Optional",
+     "sub": "day visit",
+     "tip": "The school lists an “Optional Day Visit” among the grades 6–12 steps. Student and parent interviews are part of the same steps, tracked in the Charger Commons portal checklist."
+    },
+    "trinity-episcopal": {
+     "na": "Ends at grade 8"
+    }
+   }
+  },
+  {
+   "key": "adm-interview-9",
+   "group": "visitReferences",
+   "label": "Interview",
+   "note": "Who meets with the school for a 9th-grade application.",
+   "needsDivisions": [
+    "upper"
+   ],
+   "cells": {
+    "cannon": {
+     "v": "Student",
+     "sub": "plus a meeting with the dean",
+     "tip": "A student interview is one of the five things the decision rests on. The applicant’s checklist “may include” a separate meeting with a dean as well."
+    },
+    "carmel-christian": {
+     "v": "Student + both parents",
+     "sub": "with the principal",
+     "tip": "Both parents have a formal interview, mainly for them “to share their personal story of their faith in Jesus.” The applicant also meets briefly with the principal."
+    },
+    "charlotte-catholic": {
+     "gap": "Not stated",
+     "tip": "The MACS application steps and required items list no interview. They do require test scores and principal and teacher recommendations."
+    },
+    "charlotte-christian": {
+     "v": "Family",
+     "tip": "The school schedules a family interview only once the applicant’s file materials are complete. Finishing the paperwork early moves the interview earlier."
+    },
+    "charlotte-country-day": {
+     "v": "Student",
+     "sub": "meets a faculty member",
+     "tip": "Each applicant “meets with a grade-appropriate member of our faculty,” step 4 of the school’s six steps. It is due by Feb 26, 2027, with testing and supporting materials."
+    },
+    "charlotte-latin": {
+     "v": "Student",
+     "sub": "at the Visit Day",
+     "tip": "The interview is part of the required Visit Day, which the family schedules. The same day pairs the student with a Latin Student Ambassador."
+    },
+    "charlotte-prep": {
+     "na": "Ends at grade 8"
+    },
+    "covenant-day": {
+     "v": "Student + parents",
+     "tip": "Parents interview with the Admissions Director and are asked to discuss their Christian testimony; at least one parent must be a Christ-follower active in a local church. From Grade 6, the student is interviewed too."
+    },
+    "davidson-day": {
+     "v": "Family",
+     "tip": "The first step is an initial interview and tour, when the family meets with the admission team. The school does not describe a separate student interview."
+    },
+    "gaston-day": {
+     "gap": "Not stated",
+     "tip": "Gaston Day’s admission page describes no Upper School interview. During the partial-day visit, the applicant attends class and talks with faculty."
+    },
+    "hickory-grove-christian": {
+     "v": "Family",
+     "tip": "The family interview comes after testing, once the earlier steps have gone well. It covers the school’s mission, vision and statement of faith, and whether the school fits your family."
+    },
+    "providence-day": {
+     "v": "Student + parents",
+     "tip": "The school lists “Student and Parent Interviews” for grades 6–12. They are due with the other materials by Feb 26, 2027 and are tracked in the portal checklist."
+    },
+    "trinity-episcopal": {
+     "na": "Ends at grade 8"
+    }
+   }
+  },
+  {
+   "key": "adm-recs-9",
+   "group": "visitReferences",
+   "label": "Recommendations",
+   "note": "Who writes one for a 9th-grade applicant.",
+   "needsDivisions": [
+    "upper"
+   ],
+   "cells": {
+    "cannon": {
+     "v": "Teachers",
+     "sub": "number not given",
+     "tip": "Teacher recommendations are one of the five things the decision rests on, with records, testing, writing samples and the interview. The school does not say which subjects."
+    },
+    "carmel-christian": {
+     "v": "Teachers + pastor",
+     "tip": "Recommendations from the family’s pastor and the student’s teacher(s) are required. The application system emails each one the request and collects the reply."
+    },
+    "charlotte-catholic": {
+     "v": "Principal + teacher",
+     "tip": "MACS requires “Principal and Teacher Recommendations for all 6th - 12th” applicants. They are part of the checklist that must be complete by the priority deadline."
+    },
+    "charlotte-christian": {
+     "v": "English + math + principal or counselor",
+     "tip": "Grades 7–12 need English, math and principal or school counselor recommendations, requested through the myCCS checklist. All are due by Feb 26, 2027, with current-year and two prior years of records."
+    },
+    "charlotte-country-day": {
+     "v": "Teachers",
+     "sub": "listed in the application portal",
+     "tip": "The portal checklist lists which teacher recommendations and records your child’s grade needs. They are due with all materials by Feb 26, 2027."
+    },
+    "charlotte-latin": {
+     "gap": "Not stated",
+     "tip": "The school’s public pages do not name recommendation forms for 9th grade. The Finalsite Enrollment portal lists each file item still due, and all file material is due Feb 26, 2027."
+    },
+    "charlotte-prep": {
+     "na": "Ends at grade 8"
+    },
+    "covenant-day": {
+     "v": "English + math + principal or counselor + pastor",
+     "tip": "Four forms: a math teacher, an English teacher, a principal or school counselor, and a pastor. All are filled in online and go to the email addresses you enter in the application."
+    },
+    "davidson-day": {
+     "v": "Teachers",
+     "sub": "number not given",
+     "tip": "The school asks for “current transcripts and teacher recommendations.” It does not say how many teachers or which subjects."
+    },
+    "gaston-day": {
+     "v": "English + math teachers",
+     "tip": "Upper School applicants need recommendation forms from their current English and math teachers. The forms go into the file the Admissions Committee reviews."
+    },
+    "hickory-grove-christian": {
+     "v": "English + math + principal or counselor + pastor",
+     "tip": "A math teacher, an English teacher, a principal or guidance counselor, and the family’s pastor, whose form every grade needs. Testing waits until all four have arrived."
+    },
+    "providence-day": {
+     "v": "English + math teachers",
+     "tip": "An English Recommendation Form and a Math Recommendation Form go out through the Charger Commons portal checklist. Both are due with a Transcript Release Form by Feb 26, 2027."
+    },
+    "trinity-episcopal": {
+     "na": "Ends at grade 8"
+    }
+   }
+  },
+  {
+   "key": "adm-priority",
+   "group": "priority",
+   "label": "Who gets priority",
+   "note": "Families the school considers first or gives an earlier window.",
+   "needsDivisions": [],
+   "cells": {
+    "cannon": {
+     "gap": "Not stated",
+     "tip": "Cannon’s admissions pages and FAQ name no admission priority for siblings, alumni families or staff children. All applications received by January 15 are part of the first round."
+    },
+    "carmel-christian": {
+     "gap": "Not stated",
+     "tip": "Carmel’s admissions pages name no priority group. Its calendar says “Acceptances for qualified applicants are based on available space,” and for kindergarten the date an application is sent can affect admission."
+    },
+    "charlotte-catholic": {
+     "v": "Siblings, staff children, participating Catholics",
+     "sub": "in that order",
+     "tip": "In the priority round, MACS considers siblings of current MACS students first, then children of MACS staff, then participating Catholics. Catholic priority needs a pastor-signed Parish Participation Voucher, uploaded by the deadline."
+    },
+    "charlotte-christian": {
+     "v": "Siblings",
+     "sub": "a JK/K applicant’s older sibling hears Feb 26",
+     "tip": "A sibling of a JK or K applicant is decided on the JK/K track, Feb 26, 2027, whatever grade they apply for. No legacy or faculty-child preference is published."
+    },
+    "charlotte-country-day": {
+     "gap": "Not stated",
+     "tip": "The school’s admissions pages state no sibling, legacy or faculty-child preference. Decisions come on fixed dates: Feb 26, 2027 for JK/K and Apr 9, 2027 for grades 1–12."
+    },
+    "charlotte-latin": {
+     "gap": "Not stated",
+     "tip": "The school’s calendar listed a separate deadline for K-12 sibling applications, Oct 15, 2026. The school publishes no sibling, legacy or faculty-child admission preference for TK–12."
+    },
+    "charlotte-prep": {
+     "gap": "Not stated",
+     "tip": "The school’s admissions pages do not name any group of families that gets priority. Its January dates are “priority” deadlines, and later applications are scheduled for a visit “as slots become available.”"
+    },
+    "covenant-day": {
+     "gap": "Not stated",
+     "tip": "The school’s admissions pages do not give siblings or any other group priority. Applying by the priority date secures a first-round decision; a later application is considered if space allows."
+    },
+    "davidson-day": {
+     "gap": "Not stated",
+     "tip": "Davidson Day’s admission and enrollment pages name no admission priority for siblings, alumni or staff families. Its enrollment instructions mention siblings only about the deposit’s bank account."
+    },
+    "gaston-day": {
+     "gap": "Not stated",
+     "tip": "Gaston Day’s admissions pages give no admission priority for any group of applicants. Current families keep their child’s place by re-enrolling by the school’s February date."
+    },
+    "hickory-grove-christian": {
+     "v": "Church members, EEC students, siblings",
+     "sub": "window opens Nov 2, 2026",
+     "tip": "Members of Hickory Grove Baptist Church, Early Education Center (EEC) students and siblings of current students can apply two weeks before other families. It is an earlier place in the queue, not a discount."
+    },
+    "providence-day": {
+     "gap": "Not stated",
+     "tip": "The school’s admissions pages state no sibling, legacy or waitlist policy. Applications by the deadline get first-round review, and later ones are reviewed for any remaining seats."
+    },
+    "trinity-episcopal": {
+     "gap": "Not stated",
+     "tip": "Trinity’s admission pages do not name any group of families that gets priority. Kindergarten applies on an earlier calendar, by January 2, 2027, than every other grade."
+    }
+   }
+  }
+ ],
+ "tableNotes_design": [
+  "<span class=\"mark-gap\">Not stated</span>: not found on the school’s public pages, which is not the same as not required. Dates are the 2027–28 entry cycle unless a fee is marked 2026–27; a date with no year is one the school prints the same every year.",
+  "<strong>CAIS</strong>: the Charlotte Area Independent Schools group, whose member schools share kindergarten testing through one set of psychologists. <strong>ISEE</strong>: a common private-school entrance test for grades 2–12.",
+  "<span class=\"mark-span-na\">Ends at grade 8</span>, <span class=\"mark-span-na\">Starts at grade 9</span> and <span class=\"mark-span-na\">No TK</span>: the row does not apply to that school’s grades. <strong>TK or JK</strong> is the year before kindergarten; Charlotte Latin’s TK is for children who are newly five."
+ ],
+ "tooltipKicker": "What the school says"
+}
