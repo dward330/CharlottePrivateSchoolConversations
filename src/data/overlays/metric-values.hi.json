@@ -324,7 +324,8 @@
         "providence-day:[2].values.carmel-christian",
         "providence-day:[2].values.davidson-day",
         "providence-day:[38].values.providence-day",
-        "providence-day:[42].values.charlotte-country-day"
+        "providence-day:[42].values.charlotte-country-day",
+        "providence-day:[66].values.hickory-grove-christian"
       ]
     },
     {
@@ -340,7 +341,8 @@
       "of": "1deb2d6a",
       "at": [
         "providence-day:[2].values.hickory-grove-christian",
-        "providence-day:[43].values.cannon"
+        "providence-day:[43].values.cannon",
+        "providence-day:[66].values.cannon"
       ]
     },
     {
@@ -5357,7 +5359,10 @@
         "providence-day:[38].values.trinity-episcopal",
         "providence-day:[43].values.carmel-christian",
         "providence-day:[45].values.cannon",
-        "providence-day:[51].values.charlotte-country-day"
+        "providence-day:[51].values.charlotte-country-day",
+        "providence-day:[67].values.charlotte-catholic",
+        "providence-day:[67].values.charlotte-country-day",
+        "providence-day:[67].values.providence-day"
       ]
     },
     {
@@ -5486,7 +5491,8 @@
       "of": "18eb258b",
       "at": [
         "providence-day:[39].values.hickory-grove-christian",
-        "providence-day:[42].values.charlotte-catholic"
+        "providence-day:[42].values.charlotte-catholic",
+        "providence-day:[66].values.providence-day"
       ]
     },
     {
@@ -5925,7 +5931,8 @@
         "providence-day:[42].values.davidson-day",
         "providence-day:[45].values.charlotte-catholic",
         "providence-day:[48].values.charlotte-country-day",
-        "providence-day:[53].values.providence-day"
+        "providence-day:[53].values.providence-day",
+        "providence-day:[67].values.cannon"
       ]
     },
     {
@@ -6052,7 +6059,8 @@
       "of": "370cabd5",
       "at": [
         "providence-day:[43].values.gaston-day",
-        "providence-day:[51].values.davidson-day"
+        "providence-day:[51].values.davidson-day",
+        "providence-day:[67].values.davidson-day"
       ]
     },
     {
@@ -6145,7 +6153,8 @@
       "of": "8cf297ec",
       "at": [
         "providence-day:[44].values.davidson-day",
-        "providence-day:[50].values.charlotte-country-day"
+        "providence-day:[50].values.charlotte-country-day",
+        "providence-day:[66].values.charlotte-catholic"
       ]
     },
     {
@@ -7267,7 +7276,22 @@
         "providence-day:[59].values.charlotte-christian",
         "providence-day:[59].values.covenant-day",
         "providence-day:[59].values.hickory-grove-christian",
-        "providence-day:[59].values.trinity-episcopal"
+        "providence-day:[59].values.trinity-episcopal",
+        "providence-day:[67].values.hickory-grove-christian",
+        "providence-day:[71].values.providence-day",
+        "providence-day:[72].values.davidson-day",
+        "providence-day:[73].values.cannon",
+        "providence-day:[73].values.providence-day",
+        "providence-day:[75].values.davidson-day",
+        "providence-day:[76].values.davidson-day",
+        "providence-day:[76].values.providence-day",
+        "providence-day:[77].values.davidson-day",
+        "providence-day:[77].values.providence-day",
+        "providence-day:[78].values.charlotte-catholic",
+        "providence-day:[78].values.hickory-grove-christian",
+        "providence-day:[80].values.davidson-day",
+        "providence-day:[80].values.providence-day",
+        "providence-day:[81].values.hickory-grove-christian"
       ]
     },
     {
@@ -8200,6 +8224,1389 @@
       "of": "eec6521a",
       "at": [
         "providence-day:[65].quals.trinity-episcopal.text"
+      ]
+    },
+    {
+      "t": "नामित स्टाफ़",
+      "of": "007205c8",
+      "at": [
+        "providence-day:[66].label"
+      ]
+    },
+    {
+      "t": "वे लोग जिनके नाम स्कूल के पेज उसकी अधिगम सहायता और Student Services टीम में देते हैं। गिनती “आप किनके साथ काम करेंगे” कार्ड से की गई है।",
+      "of": "c6f45bd5",
+      "at": [
+        "providence-day:[66].note"
+      ]
+    },
+    {
+      "t": "40",
+      "of": "89e388a9",
+      "at": [
+        "providence-day:[66].values.charlotte-country-day"
+      ]
+    },
+    {
+      "t": "18",
+      "of": "13eb1dac",
+      "at": [
+        "providence-day:[66].values.davidson-day"
+      ]
+    },
+    {
+      "t": "स्कूल जिस टीम के नाम देता है, उसमें अधिगम विशेषज्ञ, शैक्षणिक सहायता के डीन, Academic Resource Center के शिक्षक और पाँच स्कूल काउंसलर शामिल हैं।",
+      "of": "780b0559",
+      "at": [
+        "providence-day:[66].quals.cannon.text"
+      ]
+    },
+    {
+      "t": "स्कूल जिस टीम के नाम देता है, उसमें Academic Achievement स्टाफ़, Options और Pathways स्टाफ़, काउंसलिंग टीम और स्वास्थ्य स्टाफ़ शामिल हैं।",
+      "of": "03e68bf4",
+      "at": [
+        "providence-day:[66].quals.charlotte-catholic.text"
+      ]
+    },
+    {
+      "t": "स्कूल जिस टीम के नाम देता है, उसमें अधिगम विशेषज्ञ, शैक्षणिक कोच, स्कूल काउंसलर और स्कूल नर्सें शामिल हैं।",
+      "of": "6e58bdd2",
+      "at": [
+        "providence-day:[66].quals.charlotte-country-day.text"
+      ]
+    },
+    {
+      "t": "स्कूल जिस टीम के नाम देता है, उसमें अधिगम विशेषज्ञ, एक स्पीच-लैंग्वेज थेरेपिस्ट, एक ऑक्यूपेशनल थेरेपिस्ट, दो स्कूल काउंसलर और एक स्कूल नर्स शामिल हैं।",
+      "of": "a1fc29e4",
+      "at": [
+        "providence-day:[66].quals.davidson-day.text"
+      ]
+    },
+    {
+      "t": "स्कूल जिस टीम के नाम देता है, उसमें Student Services के प्रमुख, Educational Support Services के शिक्षक और सहायक, और शैक्षणिक कोच शामिल हैं।",
+      "of": "91f8229b",
+      "at": [
+        "providence-day:[66].quals.hickory-grove-christian.text"
+      ]
+    },
+    {
+      "t": "स्कूल जिस टीम के नाम देता है, उसमें अधिगम विशेषज्ञ, स्कूल काउंसलर, एक ट्यूशन कोऑर्डिनेटर और नर्सें शामिल हैं।",
+      "of": "2c3a881a",
+      "at": [
+        "providence-day:[66].quals.providence-day.text"
+      ]
+    },
+    {
+      "t": "स्कूल काउंसलर",
+      "of": "3f6b0344",
+      "at": [
+        "providence-day:[67].label"
+      ]
+    },
+    {
+      "t": "स्कूल द्वारा सूचीबद्ध स्कूल काउंसलर। वेलनेस, पादरी (चैपलेन) या मानसिक स्वास्थ्य इंटरवेंशन की भूमिका नहीं गिनी जाती।",
+      "of": "b9ac0cb5",
+      "at": [
+        "providence-day:[67].note"
+      ]
+    },
+    {
+      "t": "एक अलग वेलनेस टीम; हाई स्कूल में एक काउंसलिंग निदेशक हैं",
+      "of": "6b225e8c",
+      "at": [
+        "providence-day:[67].subs.hickory-grove-christian"
+      ]
+    },
+    {
+      "t": "हर डिवीज़न में दो",
+      "of": "113186e4",
+      "at": [
+        "providence-day:[67].subs.providence-day"
+      ]
+    },
+    {
+      "t": "Student Support Team में पाँच स्कूल काउंसलर, Junior Kindergarten से 12वीं कक्षा तक।",
+      "of": "9e1d14c3",
+      "at": [
+        "providence-day:[67].quals.cannon.text"
+      ]
+    },
+    {
+      "t": "एक काउंसलिंग निदेशक और पाँच स्कूल काउंसलर। स्कूल एक मानसिक स्वास्थ्य इंटरवेंशन काउंसलर भी सूचीबद्ध करता है, जो मानसिक स्वास्थ्य की भूमिका है और इस पंक्ति में नहीं गिनी जाती।",
+      "of": "48c4fcbc",
+      "at": [
+        "providence-day:[67].quals.charlotte-catholic.text"
+      ]
+    },
+    {
+      "t": "हर डिवीज़न में दो स्कूल काउंसलर, साथ में एक स्वास्थ्य और कल्याण निदेशक।",
+      "of": "dc19e819",
+      "at": [
+        "providence-day:[67].quals.charlotte-country-day.text"
+      ]
+    },
+    {
+      "t": "स्टाफ़ डायरेक्टरी के अनुसार, एक Lower School काउंसलर और एक Middle और Upper School काउंसलर।",
+      "of": "58e56ae8",
+      "at": [
+        "providence-day:[67].quals.davidson-day.text"
+      ]
+    },
+    {
+      "t": "स्कूल के पेज स्कूल काउंसलरों की संख्या नहीं बताते। इसकी वेलनेस टीम ESS से अलग है, और हाई स्कूल में एक काउंसलिंग निदेशक हैं।",
+      "of": "099b8c5a",
+      "at": [
+        "providence-day:[67].quals.hickory-grove-christian.text"
+      ]
+    },
+    {
+      "t": "हर डिवीज़न में दो स्कूल काउंसलर।",
+      "of": "4e628705",
+      "at": [
+        "providence-day:[67].quals.providence-day.text"
+      ]
+    },
+    {
+      "t": "ट्यूशन के अलावा शुल्क वाली कोई सेवा",
+      "of": "c3729ee9",
+      "at": [
+        "providence-day:[68].label"
+      ]
+    },
+    {
+      "t": "क्या कोई सहायता सेवा अलग से शुल्क लेती है। राशियाँ हर स्कूल के पेज पर हैं, यहाँ कभी नहीं।",
+      "of": "a60b155e",
+      "at": [
+        "providence-day:[68].note"
+      ]
+    },
+    {
+      "t": "कोई सूचीबद्ध नहीं",
+      "of": "f73e21f4",
+      "at": [
+        "providence-day:[68].values.cannon"
+      ]
+    },
+    {
+      "t": "हाँ",
+      "of": "b3a43630",
+      "at": [
+        "providence-day:[68].values.charlotte-catholic",
+        "providence-day:[68].values.charlotte-country-day",
+        "providence-day:[68].values.davidson-day",
+        "providence-day:[68].values.hickory-grove-christian",
+        "providence-day:[68].values.providence-day"
+      ]
+    },
+    {
+      "t": "इसके पेजों पर कोई भी सेवा ट्यूशन के अलावा शुल्क नहीं लेती",
+      "of": "29e8129f",
+      "at": [
+        "providence-day:[68].subs.cannon"
+      ]
+    },
+    {
+      "t": "Options Program",
+      "of": "f9579f9e",
+      "at": [
+        "providence-day:[68].subs.charlotte-catholic"
+      ]
+    },
+    {
+      "t": "1:1 सत्र और शैक्षणिक कोचिंग",
+      "of": "1031bd40",
+      "at": [
+        "providence-day:[68].subs.charlotte-country-day"
+      ]
+    },
+    {
+      "t": "LEC सत्र, कोचिंग और थेरेपी",
+      "of": "44ffbf56",
+      "at": [
+        "providence-day:[68].subs.davidson-day"
+      ]
+    },
+    {
+      "t": "ESS सेवाएँ और सुविधा-योजनाएँ",
+      "of": "32000f43",
+      "at": [
+        "providence-day:[68].subs.hickory-grove-christian"
+      ]
+    },
+    {
+      "t": "ट्यूशन, स्पीच और ऑक्यूपेशनल थेरेपी",
+      "of": "f19616d1",
+      "at": [
+        "providence-day:[68].subs.providence-day"
+      ]
+    },
+    {
+      "t": "स्कूल के पेजों पर कोई भी सहायता सेवा ट्यूशन के अलावा शुल्क नहीं लेती।",
+      "of": "490e79f3",
+      "at": [
+        "providence-day:[68].quals.cannon.text"
+      ]
+    },
+    {
+      "t": "Options Program की अपनी ट्यूशन है, जो सामान्य दर की जगह ली जाती है। राशि स्कूल के Learning Support पेज पर है।",
+      "of": "73104de8",
+      "at": [
+        "providence-day:[68].quals.charlotte-catholic.text"
+      ]
+    },
+    {
+      "t": "व्यक्तिगत (वन-ऑन-वन) सत्र, Upper School की शैक्षणिक कोचिंग, और पढ़ने और गणित में इंटरवेंशन का बिल छात्र के खाते में जाता है। दरें स्कूल के Learning Support पेज पर हैं।",
+      "of": "ac7e19b5",
+      "at": [
+        "providence-day:[68].quals.charlotte-country-day.text"
+      ]
+    },
+    {
+      "t": "Learning Enrichment Center की ट्यूशन, शैक्षणिक कोचिंग, सामाजिक कौशल समूह, और स्पीच और ऑक्यूपेशनल थेरेपी का शुल्क अलग से लगता है। गर्मियों की ट्यूशन का भी।",
+      "of": "3df2638d",
+      "at": [
+        "providence-day:[68].quals.davidson-day.text"
+      ]
+    },
+    {
+      "t": "Educational Support Services की पढ़ाई, शैक्षणिक कोचिंग, HS Instructional Support Class, टेस्ट में सुविधाएँ और Accommodations Plan, हर एक का अलग शुल्क है।",
+      "of": "6a14f874",
+      "at": [
+        "providence-day:[68].quals.hickory-grove-christian.text"
+      ]
+    },
+    {
+      "t": "PD Tutoring Program और कैंपस पर स्पीच और ऑक्यूपेशनल थेरेपी का भुगतान प्रदाता को किया जाता है। कोई दर प्रकाशित नहीं है।",
+      "of": "f56fcb0f",
+      "at": [
+        "providence-day:[68].quals.providence-day.text"
+      ]
+    },
+    {
+      "t": "विशेष शिक्षक",
+      "of": "04298f91",
+      "at": [
+        "providence-day:[69].label"
+      ]
+    },
+    {
+      "t": "स्टाफ़ में अधिगम विशेषज्ञ या सहायता शिक्षक।",
+      "of": "ac0c4d23",
+      "at": [
+        "providence-day:[69].note"
+      ]
+    },
+    {
+      "t": "शामिल",
+      "of": "b8adfdd9",
+      "at": [
+        "providence-day:[69].values.cannon",
+        "providence-day:[69].values.charlotte-catholic",
+        "providence-day:[69].values.charlotte-country-day",
+        "providence-day:[69].values.davidson-day",
+        "providence-day:[69].values.hickory-grove-christian",
+        "providence-day:[69].values.providence-day",
+        "providence-day:[70].values.cannon",
+        "providence-day:[70].values.charlotte-catholic",
+        "providence-day:[71].values.cannon",
+        "providence-day:[71].values.charlotte-catholic",
+        "providence-day:[72].values.cannon",
+        "providence-day:[72].values.charlotte-catholic",
+        "providence-day:[72].values.charlotte-country-day",
+        "providence-day:[72].values.providence-day",
+        "providence-day:[73].values.charlotte-catholic",
+        "providence-day:[73].values.davidson-day",
+        "providence-day:[74].values.cannon",
+        "providence-day:[74].values.charlotte-catholic",
+        "providence-day:[74].values.charlotte-country-day",
+        "providence-day:[74].values.davidson-day",
+        "providence-day:[74].values.hickory-grove-christian",
+        "providence-day:[74].values.providence-day",
+        "providence-day:[75].values.cannon",
+        "providence-day:[75].values.charlotte-catholic",
+        "providence-day:[75].values.charlotte-country-day",
+        "providence-day:[75].values.providence-day",
+        "providence-day:[79].values.cannon",
+        "providence-day:[79].values.charlotte-catholic",
+        "providence-day:[79].values.charlotte-country-day",
+        "providence-day:[79].values.davidson-day",
+        "providence-day:[79].values.hickory-grove-christian",
+        "providence-day:[79].values.providence-day",
+        "providence-day:[81].values.cannon",
+        "providence-day:[81].values.charlotte-catholic",
+        "providence-day:[81].values.charlotte-country-day",
+        "providence-day:[81].values.davidson-day",
+        "providence-day:[81].values.providence-day"
+      ]
+    },
+    {
+      "t": "हर डिवीज़न में एक अधिगम विशेषज्ञ",
+      "of": "c07a9576",
+      "at": [
+        "providence-day:[69].subs.cannon"
+      ]
+    },
+    {
+      "t": "Academic Achievement Program के शिक्षक",
+      "of": "7899d654",
+      "at": [
+        "providence-day:[69].subs.charlotte-catholic"
+      ]
+    },
+    {
+      "t": "अधिगम विशेषज्ञ और शैक्षणिक कोच",
+      "of": "6da7b3a5",
+      "at": [
+        "providence-day:[69].subs.charlotte-country-day"
+      ]
+    },
+    {
+      "t": "Learning Enrichment Center का स्टाफ़",
+      "of": "2a14b99f",
+      "at": [
+        "providence-day:[69].subs.davidson-day"
+      ]
+    },
+    {
+      "t": "ESS शिक्षक और शैक्षणिक कोच",
+      "of": "5c2867e1",
+      "at": [
+        "providence-day:[69].subs.hickory-grove-christian"
+      ]
+    },
+    {
+      "t": "चार अधिगम विशेषज्ञ",
+      "of": "e1b203eb",
+      "at": [
+        "providence-day:[69].subs.providence-day"
+      ]
+    },
+    {
+      "t": "हर डिवीज़न के लिए एक अधिगम विशेषज्ञ, जिनमें से चार के नाम दिए गए हैं, साथ में Lower School के एक reading interventionist।",
+      "of": "dce8e604",
+      "at": [
+        "providence-day:[69].quals.cannon.text"
+      ]
+    },
+    {
+      "t": "Academic Achievement Program के तीन शिक्षक: एक 9वीं कक्षा, एक 10वीं कक्षा, और एक 11वीं और 12वीं कक्षा के लिए। Options/Pathways Program का अपना स्टाफ़ है।",
+      "of": "4537d12f",
+      "at": [
+        "providence-day:[69].quals.charlotte-catholic.text"
+      ]
+    },
+    {
+      "t": "उन्नीस अधिगम विशेषज्ञ और Upper School के चार शैक्षणिक कोच, जिनका नेतृत्व हर डिवीज़न में एक निदेशक करते हैं। Lower School के विशेषज्ञ “Orton-Gillingham सहित उन्नत प्रशिक्षण लाते हैं।”",
+      "of": "be681241",
+      "at": [
+        "providence-day:[69].quals.charlotte-country-day.text"
+      ]
+    },
+    {
+      "t": "नौ अधिगम विशेषज्ञ, Lower School की एक साक्षरता कोच और एक Director of Learning Services, Learning Enrichment Center में काम करते हैं।",
+      "of": "cfafc446",
+      "at": [
+        "providence-day:[69].quals.davidson-day.text"
+      ]
+    },
+    {
+      "t": "“ESS शिक्षकों और शैक्षणिक कोच/ट्यूटरों के पास विशेष प्रशिक्षण है।” दो ESS शिक्षकों और दो शिक्षक-सहायकों के नाम दिए गए हैं।",
+      "of": "bdb06ce6",
+      "at": [
+        "providence-day:[69].quals.hickory-grove-christian.text"
+      ]
+    },
+    {
+      "t": "चार अधिगम विशेषज्ञ: Lower School और Middle School में एक-एक, और Upper School में दो।",
+      "of": "bbfe7c22",
+      "at": [
+        "providence-day:[69].quals.providence-day.text"
+      ]
+    },
+    {
+      "t": "1:1 या छोटे समूह में मदद",
+      "of": "1fbd4d0e",
+      "at": [
+        "providence-day:[70].label"
+      ]
+    },
+    {
+      "t": "किसी विशेषज्ञ के साथ व्यक्तिगत (वन-ऑन-वन) या छोटे समूह में पढ़ाई।",
+      "of": "3fc88e74",
+      "at": [
+        "providence-day:[70].note"
+      ]
+    },
+    {
+      "t": "अतिरिक्त शुल्क",
+      "of": "df3b8869",
+      "at": [
+        "providence-day:[70].values.charlotte-country-day",
+        "providence-day:[70].values.davidson-day",
+        "providence-day:[70].values.hickory-grove-christian",
+        "providence-day:[70].values.providence-day",
+        "providence-day:[71].values.charlotte-country-day",
+        "providence-day:[71].values.davidson-day",
+        "providence-day:[71].values.hickory-grove-christian",
+        "providence-day:[72].values.hickory-grove-christian",
+        "providence-day:[73].values.charlotte-country-day",
+        "providence-day:[73].values.hickory-grove-christian",
+        "providence-day:[75].values.hickory-grove-christian",
+        "providence-day:[78].values.davidson-day",
+        "providence-day:[78].values.providence-day"
+      ]
+    },
+    {
+      "t": "कक्षा K–8",
+      "of": "4dab017f",
+      "at": [
+        "providence-day:[70].subs.hickory-grove-christian"
+      ]
+    },
+    {
+      "t": "PD Tutoring Program",
+      "of": "8f61d703",
+      "at": [
+        "providence-day:[70].subs.providence-day"
+      ]
+    },
+    {
+      "t": "Lower School में छोटे समूहों में पढ़ना, और Middle और Upper School के अधिगम विशेषज्ञों के साथ व्यक्तिगत (वन-ऑन-वन) कोचिंग।",
+      "of": "daac4a86",
+      "at": [
+        "providence-day:[70].quals.cannon.text"
+      ]
+    },
+    {
+      "t": "जिन छात्रों को सबसे ज़्यादा मदद चाहिए, उन्हें प्रोग्राम के शिक्षक “व्यक्तिगत, छोटे समूह में, और/या कक्षा के भीतर सहायता” देते हैं।",
+      "of": "7a34c7b5",
+      "at": [
+        "providence-day:[70].quals.charlotte-catholic.text"
+      ]
+    },
+    {
+      "t": "हर डिवीज़न में व्यक्तिगत (वन-ऑन-वन) सत्र, जिनका बिल ट्यूशन के अलावा होता है। छोटे समूह केवल K–1 साक्षरता के लिए हैं।",
+      "of": "3458e669",
+      "at": [
+        "providence-day:[70].quals.charlotte-country-day.text"
+      ]
+    },
+    {
+      "t": "प्रशिक्षक “हर हफ़्ते एक या अधिक सत्रों के लिए छात्रों से व्यक्तिगत रूप से मिलते हैं।” परिवार इन सत्रों का भुगतान ट्यूशन के अलावा करता है।",
+      "of": "a84186ad",
+      "at": [
+        "providence-day:[70].quals.davidson-day.text"
+      ]
+    },
+    {
+      "t": "कक्षा से बाहर या कक्षा के भीतर सत्र, हफ़्ते में 1 से 5, कक्षा K–8 के लिए। शुल्क में केस मैनेजमेंट और टेस्टिंग भी शामिल है।",
+      "of": "8154b39b",
+      "at": [
+        "providence-day:[70].quals.hickory-grove-christian.text"
+      ]
+    },
+    {
+      "t": "PD Tutoring Program स्कूल से पहले और बाद में “ज़्यादातर विषयों में और सभी कक्षाओं के लिए व्यक्तिगत (वन-ऑन-वन) ट्यूशन” देता है। माता-पिता ट्यूटर को भुगतान करते हैं, और कोई दर प्रकाशित नहीं है।",
+      "of": "46d89452",
+      "at": [
+        "providence-day:[70].quals.providence-day.text"
+      ]
+    },
+    {
+      "t": "एग्ज़ीक्यूटिव फ़ंक्शन कोचिंग",
+      "of": "7e3c07fa",
+      "at": [
+        "providence-day:[71].label"
+      ]
+    },
+    {
+      "t": "योजना बनाने, व्यवस्थित रहने और पढ़ाई की आदतों पर कोचिंग।",
+      "of": "1822468d",
+      "at": [
+        "providence-day:[71].note"
+      ]
+    },
+    {
+      "t": "Academic Skills कोर्स में पढ़ाया जाता है",
+      "of": "f42aa97e",
+      "at": [
+        "providence-day:[71].subs.charlotte-catholic"
+      ]
+    },
+    {
+      "t": "Upper School की शैक्षणिक कोचिंग",
+      "of": "b6b9d24e",
+      "at": [
+        "providence-day:[71].subs.charlotte-country-day"
+      ]
+    },
+    {
+      "t": "हाई स्कूल की Academic Coaching",
+      "of": "bf5b0004",
+      "at": [
+        "providence-day:[71].subs.hickory-grove-christian"
+      ]
+    },
+    {
+      "t": "Middle School में व्यक्तिगत (वन-ऑन-वन) शैक्षणिक कोचिंग, और Upper School के Academic Coaches जो “एग्ज़ीक्यूटिव फ़ंक्शनिंग (EF) कौशल” विकसित करते हैं।",
+      "of": "5bda22ef",
+      "at": [
+        "providence-day:[71].quals.cannon.text"
+      ]
+    },
+    {
+      "t": "Academic Skills कोर्स “कार्यकारी क्षमता की रणनीतियाँ और आत्म-पक्षधरता” सिखाता है।",
+      "of": "f5d9b9cf",
+      "at": [
+        "providence-day:[71].quals.charlotte-catholic.text"
+      ]
+    },
+    {
+      "t": "Upper School की शैक्षणिक कोचिंग का शुल्क अलग से है: 9वीं कक्षा में मुख्य विषयों के लिए एक कोच, फिर Humanities या STEM कोचिंग। Middle School की सहायता में “संगठन, योजना, अध्ययन की दिनचर्या” शामिल हैं।",
+      "of": "e8d9a194",
+      "at": [
+        "providence-day:[71].quals.charlotte-country-day.text"
+      ]
+    },
+    {
+      "t": "शैक्षणिक कोचिंग “संगठन और समय प्रबंधन के कौशल, सीखने की तकनीकें और आत्म-पक्षधरता” विकसित करती है। परिवार इसका भुगतान ट्यूशन के अलावा करता है।",
+      "of": "88a6d7ef",
+      "at": [
+        "providence-day:[71].quals.davidson-day.text"
+      ]
+    },
+    {
+      "t": "हाई स्कूल की Academic Coaching, हफ़्ते में 3 घंटे तक, ट्यूशन के अलावा शुल्क लेती है। ESS “एग्ज़ीक्यूटिव फ़ंक्शनिंग कौशल” भी विकसित करता है।",
+      "of": "62984ec0",
+      "at": [
+        "providence-day:[71].quals.hickory-grove-christian.text"
+      ]
+    },
+    {
+      "t": "स्कूल के पेज एग्ज़ीक्यूटिव फ़ंक्शन कोचिंग का वर्णन नहीं करते।",
+      "of": "9c461ae2",
+      "at": [
+        "providence-day:[71].quals.providence-day.text"
+      ]
+    },
+    {
+      "t": "सुविधा-योजना",
+      "of": "3750420b",
+      "at": [
+        "providence-day:[72].label"
+      ]
+    },
+    {
+      "t": "एक लिखित योजना जिसमें छात्र की कक्षा और टेस्ट की सुविधाएँ दर्ज होती हैं (जैसे टेस्ट में अतिरिक्त समय)।",
+      "of": "dfbcac88",
+      "at": [
+        "providence-day:[72].note"
+      ]
+    },
+    {
+      "t": "Learning Plan",
+      "of": "083709de",
+      "at": [
+        "providence-day:[72].subs.cannon"
+      ]
+    },
+    {
+      "t": "Student Accommodation Plan",
+      "of": "60abac83",
+      "at": [
+        "providence-day:[72].subs.charlotte-catholic"
+      ]
+    },
+    {
+      "t": "Confidential Academic Plan",
+      "of": "d79ff665",
+      "at": [
+        "providence-day:[72].subs.charlotte-country-day"
+      ]
+    },
+    {
+      "t": "HGCS Accommodations Plan",
+      "of": "a21e2302",
+      "at": [
+        "providence-day:[72].subs.hickory-grove-christian"
+      ]
+    },
+    {
+      "t": "अधिगम विशेषज्ञों के ज़रिए",
+      "of": "4ee058db",
+      "at": [
+        "providence-day:[72].subs.providence-day"
+      ]
+    },
+    {
+      "t": "अधिगम विशेषज्ञ एक Learning Plan लिखते हैं जिसमें कक्षा और टेस्ट की सुविधाएँ दर्ज होती हैं, जैसे “टेस्ट के लिए अतिरिक्त समय।”",
+      "of": "e9340d5c",
+      "at": [
+        "providence-day:[72].quals.cannon.text"
+      ]
+    },
+    {
+      "t": "स्वीकृत सुविधाएँ एक “Student Accommodation Plan” में दर्ज की जाती हैं।",
+      "of": "e6305922",
+      "at": [
+        "providence-day:[72].quals.charlotte-catholic.text"
+      ]
+    },
+    {
+      "t": "सुविधाएँ स्कूल की स्वीकृत सूची से आती हैं और एक “Confidential Academic Plan (CAP)” में दर्ज होती हैं, जिसे हर शिक्षक देख सकता है।",
+      "of": "e3bacb7a",
+      "at": [
+        "providence-day:[72].quals.charlotte-country-day.text"
+      ]
+    },
+    {
+      "t": "स्कूल के पेज किसी सुविधा-योजना का वर्णन नहीं करते। अधिगम विशेषज्ञ “कक्षा के शिक्षक के साथ सीधे संपर्क में रहेंगे।”",
+      "of": "87f0ca8c",
+      "at": [
+        "providence-day:[72].quals.davidson-day.text"
+      ]
+    },
+    {
+      "t": "HGCS Accommodations Plan शैक्षिक टेस्टिंग या पहले की 504/IEP के आधार पर बनती है और हर साल उसकी समीक्षा होती है। इसका शुल्क ट्यूशन के अलावा है।",
+      "of": "079f2e6a",
+      "at": [
+        "providence-day:[72].quals.hickory-grove-christian.text"
+      ]
+    },
+    {
+      "t": "परिवार “अधिगम विशेषज्ञों के ज़रिए कक्षा की परीक्षाओं और मानकीकृत परीक्षाओं के लिए सुविधाएँ माँग सकते हैं।”",
+      "of": "1609e11f",
+      "at": [
+        "providence-day:[72].quals.providence-day.text"
+      ]
+    },
+    {
+      "t": "समय-सारिणी में सहायता कक्षा",
+      "of": "7b86a801",
+      "at": [
+        "providence-day:[73].label"
+      ]
+    },
+    {
+      "t": "छात्र के दिन में अधिगम सहायता के लिए तय एक कक्षा या नियमित पीरियड।",
+      "of": "726849c1",
+      "at": [
+        "providence-day:[73].note"
+      ]
+    },
+    {
+      "t": "Academic Skills वैकल्पिक कोर्स",
+      "of": "1d72fb6b",
+      "at": [
+        "providence-day:[73].subs.charlotte-catholic"
+      ]
+    },
+    {
+      "t": "सत्र कक्षा के पीरियड के रूप में होते हैं",
+      "of": "c537256f",
+      "at": [
+        "providence-day:[73].subs.charlotte-country-day"
+      ]
+    },
+    {
+      "t": "Middle School का अध्ययन-कौशल कोर्स",
+      "of": "06226b16",
+      "at": [
+        "providence-day:[73].subs.davidson-day"
+      ]
+    },
+    {
+      "t": "HS Instructional Support Class",
+      "of": "c8d0679a",
+      "at": [
+        "providence-day:[73].subs.hickory-grove-christian"
+      ]
+    },
+    {
+      "t": "2026-2027 के Upper School Course Catalog में अधिगम सहायता का कोई कोर्स नहीं है।",
+      "of": "29a87cfd",
+      "at": [
+        "providence-day:[73].quals.cannon.text"
+      ]
+    },
+    {
+      "t": "Academic Skills कक्षा 9–12 के लिए एक सेमेस्टर का वैकल्पिक कोर्स है। इसके बाद कक्षा 10–12 में Guided Academic Support आता है।",
+      "of": "b48dd5a5",
+      "at": [
+        "providence-day:[73].quals.charlotte-catholic.text"
+      ]
+    },
+    {
+      "t": "अधिगम सहायता की कोई कक्षा नहीं है, लेकिन शुल्क वाले सत्र “छात्रों की समय-सारिणी का स्थायी हिस्सा हैं” और “कक्षा के पीरियड की तरह माने जाते हैं।”",
+      "of": "2953a622",
+      "at": [
+        "providence-day:[73].quals.charlotte-country-day.text"
+      ]
+    },
+    {
+      "t": "अधिगम सहायता की किसी कक्षा का वर्णन नहीं है, लेकिन “Middle School का हर छात्र हर साल एक अध्ययन-कौशल कोर्स लेता है।”",
+      "of": "0c4efb51",
+      "at": [
+        "providence-day:[73].quals.davidson-day.text"
+      ]
+    },
+    {
+      "t": "HS Instructional Support Class हफ़्ते में 5 पीरियड होती है, जो सेमेस्टर के हिसाब से तय होती है। इसका शुल्क ट्यूशन के अलावा है।",
+      "of": "883f7f93",
+      "at": [
+        "providence-day:[73].quals.hickory-grove-christian.text"
+      ]
+    },
+    {
+      "t": "स्कूल के पेज अधिगम सहायता की किसी कक्षा का वर्णन नहीं करते।",
+      "of": "0fe583e8",
+      "at": [
+        "providence-day:[73].quals.providence-day.text"
+      ]
+    },
+    {
+      "t": "प्रवेश टेस्ट",
+      "of": "3e1537ff",
+      "at": [
+        "providence-day:[74].label"
+      ]
+    },
+    {
+      "t": "वे टेस्ट जो स्कूल आवेदकों से करवाता है। यह प्रवेश के बारे में है, सीखने की ज़रूरत पहचानने के बारे में नहीं।",
+      "of": "e9c3f64c",
+      "at": [
+        "providence-day:[74].note"
+      ]
+    },
+    {
+      "t": "High School Placement Test",
+      "of": "b44ab720",
+      "at": [
+        "providence-day:[74].subs.charlotte-catholic"
+      ]
+    },
+    {
+      "t": "स्क्रीनिंग, ISEE",
+      "of": "78ce2411",
+      "at": [
+        "providence-day:[74].subs.charlotte-country-day"
+      ]
+    },
+    {
+      "t": "Gesell, ISEE",
+      "of": "44248aff",
+      "at": [
+        "providence-day:[74].subs.davidson-day"
+      ]
+    },
+    {
+      "t": "WPPSI-IV, WISC-V, ISEE",
+      "of": "42e52f7d",
+      "at": [
+        "providence-day:[74].subs.providence-day"
+      ]
+    },
+    {
+      "t": "प्रवेश की चेकलिस्ट में एक Entrance Evaluation और एक Readiness Evaluation “शामिल हो सकते हैं।”",
+      "of": "74877feb",
+      "at": [
+        "providence-day:[74].quals.cannon.text"
+      ]
+    },
+    {
+      "t": "9वीं कक्षा के छात्रों का कोर्स प्लेसमेंट High School Placement Test के नतीजों, मिडिल स्कूल के ग्रेड और रिकॉर्ड के आधार पर होता है।",
+      "of": "bb4446c4",
+      "at": [
+        "providence-day:[74].quals.charlotte-catholic.text"
+      ]
+    },
+    {
+      "t": "छोटे आवेदकों के लिए एक मनोवैज्ञानिक की मानकीकृत स्क्रीनिंग, कक्षा 5–12 के लिए ISEE, और अंतरराष्ट्रीय आवेदकों के लिए TOEFL।",
+      "of": "75577f81",
+      "at": [
+        "providence-day:[74].quals.charlotte-country-day.text"
+      ]
+    },
+    {
+      "t": "Junior Kindergarten–कक्षा 1 के लिए Gesell Readiness Assessment, कक्षा 2–4 के लिए एक रीडिंग आकलन और घर पर दिया जाने वाला ISEE, और कक्षा 5–12 के लिए ISEE।",
+      "of": "49d889e4",
+      "at": [
+        "providence-day:[74].quals.davidson-day.text"
+      ]
+    },
+    {
+      "t": "प्रवेश कार्यालय को सभी ज़रूरी फ़ॉर्म मिल जाने के बाद Student Services कार्यालय के ज़रिए तय किया जाता है।",
+      "of": "381205a8",
+      "at": [
+        "providence-day:[74].quals.hickory-grove-christian.text"
+      ]
+    },
+    {
+      "t": "TK से कक्षा 1 में जाने वाले छात्रों तक WPPSI-IV, कक्षा 2–4 के लिए WISC-V, और कक्षा 5 से ISEE।",
+      "of": "f874c32d",
+      "at": [
+        "providence-day:[74].quals.providence-day.text"
+      ]
+    },
+    {
+      "t": "टेस्ट में सुविधाएँ",
+      "of": "c0f1a794",
+      "at": [
+        "providence-day:[75].label"
+      ]
+    },
+    {
+      "t": "स्कूल के टेस्ट में अतिरिक्त समय या अन्य बदलाव, और College Board और ACT से ये सुविधाएँ माँगने में मदद।",
+      "of": "19a2c2f6",
+      "at": [
+        "providence-day:[75].note"
+      ]
+    },
+    {
+      "t": "College Board और ACT में मदद",
+      "of": "ed3f84ea",
+      "at": [
+        "providence-day:[75].subs.cannon"
+      ]
+    },
+    {
+      "t": "SAT और ACT Special Testing",
+      "of": "d763eb91",
+      "at": [
+        "providence-day:[75].subs.charlotte-catholic"
+      ]
+    },
+    {
+      "t": "College Board, ACT और IB अनुरोध",
+      "of": "7e33ac6c",
+      "at": [
+        "providence-day:[75].subs.charlotte-country-day"
+      ]
+    },
+    {
+      "t": "टेस्ट में सुविधाएँ हर Learning Plan का हिस्सा हैं। योजना “कम से कम चार महीने” लागू रहने के बाद, अधिगम विशेषज्ञ College Board और ACT की सुविधाएँ माँगने में मदद कर सकते हैं।",
+      "of": "f6e7876b",
+      "at": [
+        "providence-day:[75].quals.cannon.text"
+      ]
+    },
+    {
+      "t": "SAT और ACT Special Testing “सीधे Academic Achievement के ज़रिए करवाई जाती है।”",
+      "of": "bfd5a022",
+      "at": [
+        "providence-day:[75].quals.charlotte-catholic.text"
+      ]
+    },
+    {
+      "t": "स्वीकृत सुविधाओं में Country Day के टेस्ट में “अतिरिक्त समय (50% ज़्यादा)” शामिल है। स्कूल College Board, ACT और IB के अनुरोध भेजता है, लेकिन “Country Day की सुविधाएँ अपने आप आगे लागू नहीं होतीं।”",
+      "of": "95bf1c4e",
+      "at": [
+        "providence-day:[75].quals.charlotte-country-day.text"
+      ]
+    },
+    {
+      "t": "स्कूल के पेज ISEE या स्कूल की परीक्षाओं के लिए टेस्ट में सुविधाओं का वर्णन नहीं करते।",
+      "of": "674341e7",
+      "at": [
+        "providence-day:[75].quals.davidson-day.text"
+      ]
+    },
+    {
+      "t": "स्वीकृत टेस्टिंग, कक्षा से बाहर या कक्षा के भीतर, ट्यूशन के अलावा शुल्क लेती है, जो विषयों की संख्या से तय होता है।",
+      "of": "8752183d",
+      "at": [
+        "providence-day:[75].quals.hickory-grove-christian.text"
+      ]
+    },
+    {
+      "t": "कक्षा की परीक्षाओं और मानकीकृत परीक्षाओं के लिए, अधिगम विशेषज्ञों के ज़रिए अनुरोध किया जाता है। पेज यह नहीं बताते कि College Board और ACT के अनुरोध कौन भेजता है।",
+      "of": "097ddb29",
+      "at": [
+        "providence-day:[75].quals.providence-day.text"
+      ]
+    },
+    {
+      "t": "साइकोएजुकेशनल मूल्यांकन",
+      "of": "69f00356",
+      "at": [
+        "providence-day:[76].label"
+      ]
+    },
+    {
+      "t": "वह टेस्टिंग कौन करता है जो दिखाती है कि बच्चा कैसे सीखता है (साइकोएजुकेशनल मूल्यांकन)।",
+      "of": "750ffed9",
+      "at": [
+        "providence-day:[76].note"
+      ]
+    },
+    {
+      "t": "परिवार देता है",
+      "of": "d5fa520d",
+      "at": [
+        "providence-day:[76].values.cannon",
+        "providence-day:[77].values.cannon",
+        "providence-day:[77].values.charlotte-catholic",
+        "providence-day:[77].values.charlotte-country-day",
+        "providence-day:[77].values.hickory-grove-christian"
+      ]
+    },
+    {
+      "t": "बाहर रेफ़रल",
+      "of": "08130a08",
+      "at": [
+        "providence-day:[76].values.charlotte-catholic",
+        "providence-day:[76].values.charlotte-country-day",
+        "providence-day:[76].values.hickory-grove-christian",
+        "providence-day:[78].values.cannon",
+        "providence-day:[78].values.charlotte-country-day",
+        "providence-day:[80].values.cannon",
+        "providence-day:[80].values.charlotte-catholic",
+        "providence-day:[80].values.charlotte-country-day",
+        "providence-day:[80].values.hickory-grove-christian"
+      ]
+    },
+    {
+      "t": "किसी लाइसेंस प्राप्त मनोवैज्ञानिक से",
+      "of": "63ae719b",
+      "at": [
+        "providence-day:[76].subs.cannon"
+      ]
+    },
+    {
+      "t": "बाहरी मूल्यांकन करने वालों की एक सूची",
+      "of": "2398a96c",
+      "at": [
+        "providence-day:[76].subs.charlotte-catholic"
+      ]
+    },
+    {
+      "t": "पसंदीदा प्रदाताओं की एक सूची",
+      "of": "c62f6bce",
+      "at": [
+        "providence-day:[76].subs.charlotte-country-day"
+      ]
+    },
+    {
+      "t": "परिवार इसे “एक लाइसेंस प्राप्त क्लिनिकल मनोवैज्ञानिक” से करवाकर देते हैं। स्कूल यह नहीं बताता कि वह खुद टेस्टिंग करता है, और न ही किसी प्रदाता का नाम देता है।",
+      "of": "d50808ad",
+      "at": [
+        "providence-day:[76].quals.cannon.text"
+      ]
+    },
+    {
+      "t": "स्कूल के बाहर होता है। स्कूल परिवारों के लिए 12 मूल्यांकन करने वालों की सूची देता है, लेकिन उनकी सिफ़ारिश नहीं करता।",
+      "of": "f54fc9ec",
+      "at": [
+        "providence-day:[76].quals.charlotte-catholic.text"
+      ]
+    },
+    {
+      "t": "बाहरी प्रदाता परिवार के ख़र्च पर करते हैं। स्कूल पसंदीदा प्रदाताओं की एक सूची प्रकाशित करता है, जिनमें से कुछ बीमा स्वीकार करते हैं।",
+      "of": "b4faa447",
+      "at": [
+        "providence-day:[76].quals.charlotte-country-day.text"
+      ]
+    },
+    {
+      "t": "स्कूल के पेज न तो स्कूल में टेस्टिंग का वर्णन करते हैं, न ही रेफ़रल की किसी सूची का।",
+      "of": "5f82d867",
+      "at": [
+        "providence-day:[76].quals.davidson-day.text"
+      ]
+    },
+    {
+      "t": "“ज़रूरत के अनुसार, हम परिवारों को शैक्षिक टेस्टिंग प्रदाताओं से जुड़ने में मदद करते हैं।”",
+      "of": "fc7086aa",
+      "at": [
+        "providence-day:[76].quals.hickory-grove-christian.text"
+      ]
+    },
+    {
+      "t": "स्कूल उन छात्रों को सेवा देता है “जिनका साइकोएजुकेशनल मूल्यांकन चल रहा है,” लेकिन यह नहीं बताता कि मूल्यांकन कौन करता है।",
+      "of": "088aef0c",
+      "at": [
+        "providence-day:[76].quals.providence-day.text"
+      ]
+    },
+    {
+      "t": "सहायता के लिए ज़रूरी दस्तावेज़",
+      "of": "40ad1582",
+      "at": [
+        "providence-day:[77].label"
+      ]
+    },
+    {
+      "t": "स्कूल की सहायता शुरू होने से पहले परिवार को क्या जमा करना होता है।",
+      "of": "a5560618",
+      "at": [
+        "providence-day:[77].note"
+      ]
+    },
+    {
+      "t": "पिछले 3 साल के भीतर का मूल्यांकन",
+      "of": "a11aff2a",
+      "at": [
+        "providence-day:[77].subs.cannon"
+      ]
+    },
+    {
+      "t": "पिछले 3 साल के भीतर का मूल्यांकन और एक निदान",
+      "of": "0a408fe9",
+      "at": [
+        "providence-day:[77].subs.charlotte-catholic"
+      ]
+    },
+    {
+      "t": "एक पूरा साइकोएजुकेशनल मूल्यांकन",
+      "of": "bc37ea40",
+      "at": [
+        "providence-day:[77].subs.charlotte-country-day"
+      ]
+    },
+    {
+      "t": "टेस्टिंग के नतीजे या मौजूदा IEP/504",
+      "of": "96687e9e",
+      "at": [
+        "providence-day:[77].subs.hickory-grove-christian"
+      ]
+    },
+    {
+      "t": "पिछले 3 साल के भीतर का एक पूरा साइकोएजुकेशनल मूल्यांकन, सबटेस्ट के अंकों और अनुशंसित सुविधाओं के साथ।",
+      "of": "a47ce802",
+      "at": [
+        "providence-day:[77].quals.cannon.text"
+      ]
+    },
+    {
+      "t": "पिछले तीन साल के भीतर का एक साइकोएजुकेशनल या न्यूरोलॉजिकल मूल्यांकन, और किसी मनोवैज्ञानिक का DSM निदान।",
+      "of": "f3be790c",
+      "at": [
+        "providence-day:[77].quals.charlotte-catholic.text"
+      ]
+    },
+    {
+      "t": "औपचारिक सुविधाओं के लिए एक पूरा साइकोएजुकेशनल मूल्यांकन चाहिए, जो एक सुरक्षित ऑनलाइन फ़ॉर्म से भेजा जाता है। अधिगम सहायता के सत्रों के लिए कुछ नहीं चाहिए।",
+      "of": "9700b81d",
+      "at": [
+        "providence-day:[77].quals.charlotte-country-day.text"
+      ]
+    },
+    {
+      "t": "स्कूल के पेज कोई दस्तावेज़ नहीं माँगते। लर्निंग सेंटर का अनुरोध फ़ॉर्म कक्षा, सेवाएँ, लक्ष्य और सत्रों की आवृत्ति पूछता है।",
+      "of": "89c1cb4d",
+      "at": [
+        "providence-day:[77].quals.davidson-day.text"
+      ]
+    },
+    {
+      "t": "प्रवेश की चेकलिस्ट, अगर लागू हो, तो “शैक्षिक/निदान टेस्टिंग के नतीजे, मौजूदा IEP/504” माँगती है।",
+      "of": "2459db35",
+      "at": [
+        "providence-day:[77].quals.hickory-grove-christian.text"
+      ]
+    },
+    {
+      "t": "सेवाएँ उन छात्रों के लिए हैं जिनका निदान हुआ है या मूल्यांकन चल रहा है, लेकिन पेज यह नहीं बताते कि क्या और कब जमा करना है।",
+      "of": "306db8c2",
+      "at": [
+        "providence-day:[77].quals.providence-day.text"
+      ]
+    },
+    {
+      "t": "स्पीच-लैंग्वेज थेरेपी",
+      "of": "b37d3705",
+      "at": [
+        "providence-day:[78].label"
+      ]
+    },
+    {
+      "t": "जिन छात्रों को ज़रूरत हो, उनके लिए बोलने और भाषा की थेरेपी।",
+      "of": "14d593ef",
+      "at": [
+        "providence-day:[78].note"
+      ]
+    },
+    {
+      "t": "कैंपस पर अनुबंधित थेरेपिस्ट; परिवार प्रदाता को भुगतान करता है",
+      "of": "23abf659",
+      "at": [
+        "providence-day:[78].subs.charlotte-country-day"
+      ]
+    },
+    {
+      "t": "कैंपस पर, एक अनुबंध के ज़रिए",
+      "of": "7c885ef1",
+      "at": [
+        "providence-day:[78].subs.davidson-day"
+      ]
+    },
+    {
+      "t": "दो अनुबंधित थेरेपिस्ट; Lower School",
+      "of": "2baa6003",
+      "at": [
+        "providence-day:[78].subs.providence-day"
+      ]
+    },
+    {
+      "t": "Lower School के अधिगम विशेषज्ञ परिवारों को “स्पीच थेरेपिस्ट जैसे बाहरी संसाधन पाने” में मदद करते हैं।",
+      "of": "732b1c0e",
+      "at": [
+        "providence-day:[78].quals.cannon.text"
+      ]
+    },
+    {
+      "t": "स्कूल के पेज स्पीच-लैंग्वेज थेरेपी सूचीबद्ध नहीं करते।",
+      "of": "37b0827c",
+      "at": [
+        "providence-day:[78].quals.charlotte-catholic.text",
+        "providence-day:[78].quals.hickory-grove-christian.text"
+      ]
+    },
+    {
+      "t": "अनुबंधित थेरेपिस्ट स्कूल में स्क्रीनिंग और थेरेपी कर सकते हैं। परिवार प्रदाता को सीधे भुगतान करता है।",
+      "of": "93235df5",
+      "at": [
+        "providence-day:[78].quals.charlotte-country-day.text"
+      ]
+    },
+    {
+      "t": "Speech Techniques के साथ एक अनुबंध के ज़रिए, व्यक्तिगत (वन-ऑन-वन) और “स्कूल के दिन में कैंपस पर।” परिवार ट्यूशन के अलावा भुगतान करता है।",
+      "of": "58a424ec",
+      "at": [
+        "providence-day:[78].quals.davidson-day.text"
+      ]
+    },
+    {
+      "t": "“Providence Day फ़िलहाल दो स्पीच और लैंग्वेज थेरेपिस्ट के साथ अनुबंध रखता है।” सत्र Lower School के छात्रों के लिए कैंपस पर होते हैं, और माता-पिता थेरेपिस्ट को सीधे भुगतान करते हैं।",
+      "of": "76185204",
+      "at": [
+        "providence-day:[78].quals.providence-day.text"
+      ]
+    },
+    {
+      "t": "काउंसलिंग और भावनात्मक सहायता",
+      "of": "eb1c87aa",
+      "at": [
+        "providence-day:[79].label"
+      ]
+    },
+    {
+      "t": "निजी, भावनात्मक या सामाजिक परेशानियों के लिए स्कूल काउंसलिंग।",
+      "of": "4d6ed9e8",
+      "at": [
+        "providence-day:[79].note"
+      ]
+    },
+    {
+      "t": "अल्पकालिक काउंसलिंग और छोटे समूह",
+      "of": "d9336c63",
+      "at": [
+        "providence-day:[79].subs.cannon"
+      ]
+    },
+    {
+      "t": "चारों साल एक ही काउंसलर",
+      "of": "51e7e1af",
+      "at": [
+        "providence-day:[79].subs.charlotte-catholic"
+      ]
+    },
+    {
+      "t": "हर डिवीज़न में दो काउंसलर",
+      "of": "f672d7e7",
+      "at": [
+        "providence-day:[79].subs.charlotte-country-day",
+        "providence-day:[79].subs.providence-day"
+      ]
+    },
+    {
+      "t": "आस्था पर आधारित वेलनेस टीम",
+      "of": "ece63cc1",
+      "at": [
+        "providence-day:[79].subs.hickory-grove-christian"
+      ]
+    },
+    {
+      "t": "पाँच स्कूल काउंसलर वेलनेस के पाठ, हालचाल की बातचीत, “अल्पकालिक व्यक्तिगत काउंसलिंग सत्र” और छोटे समूह देते हैं।",
+      "of": "f402dada",
+      "at": [
+        "providence-day:[79].quals.cannon.text"
+      ]
+    },
+    {
+      "t": "पाँच स्कूल काउंसलर, जो उपनाम (सरनेम) के हिसाब से दिए जाते हैं और चारों साल वही रहते हैं, “निजी, भावनात्मक या सामाजिक परेशानियों” में मदद करते हैं।",
+      "of": "d0d388f0",
+      "at": [
+        "providence-day:[79].quals.charlotte-catholic.text"
+      ]
+    },
+    {
+      "t": "छह स्कूल काउंसलर, हर डिवीज़न में दो। Lower School के काउंसलर “उचित होने पर” परिवारों को “बाहरी विशेषज्ञों के पास” भेजते हैं।",
+      "of": "55e8f02e",
+      "at": [
+        "providence-day:[79].quals.charlotte-country-day.text"
+      ]
+    },
+    {
+      "t": "स्टाफ़ डायरेक्टरी में एक Lower School काउंसलर और एक Middle और Upper School काउंसलर सूचीबद्ध हैं।",
+      "of": "2db87016",
+      "at": [
+        "providence-day:[79].quals.davidson-day.text"
+      ]
+    },
+    {
+      "t": "वेलनेस टीम “मार्गदर्शन (मेंटरशिप) और शिष्यत्व के ज़रिए बाइबल पर आधारित परामर्श, और साथियों के सहायता समूह” देती है। यह ESS से अलग है, और स्कूल इसे क्लिनिकल नहीं बताता।",
+      "of": "41318478",
+      "at": [
+        "providence-day:[79].quals.hickory-grove-christian.text"
+      ]
+    },
+    {
+      "t": "हर डिवीज़न में दो स्कूल काउंसलर “सीधी काउंसलिंग सेवाएँ” देते हैं।",
+      "of": "1da80644",
+      "at": [
+        "providence-day:[79].quals.providence-day.text"
+      ]
+    },
+    {
+      "t": "संकट के समय के संसाधन",
+      "of": "e074ef65",
+      "at": [
+        "providence-day:[80].label"
+      ]
+    },
+    {
+      "t": "स्कूल द्वारा प्रकाशित संकट हेल्पलाइनें या संकट वाला पेज।",
+      "of": "4852a50f",
+      "at": [
+        "providence-day:[80].note"
+      ]
+    },
+    {
+      "t": "संकट के समय के संसाधनों का एक पेज",
+      "of": "0e4cbca3",
+      "at": [
+        "providence-day:[80].subs.cannon",
+        "providence-day:[80].subs.hickory-grove-christian"
+      ]
+    },
+    {
+      "t": "एक संकट वाला पेज",
+      "of": "862731f4",
+      "at": [
+        "providence-day:[80].subs.charlotte-catholic"
+      ]
+    },
+    {
+      "t": "Health Services पेज पर संकट हेल्पलाइनें",
+      "of": "3ea28e6c",
+      "at": [
+        "providence-day:[80].subs.charlotte-country-day"
+      ]
+    },
+    {
+      "t": "Mental Health and Crisis Resources पेज पर 988 Suicide and Crisis Lifeline और NC Peer Warmline दी गई हैं।",
+      "of": "95027848",
+      "at": [
+        "providence-day:[80].quals.cannon.text"
+      ]
+    },
+    {
+      "t": "स्कूल के संकट वाले पेज पर 988 Suicide & Crisis Lifeline और North Carolina Peer Warmline दी गई हैं।",
+      "of": "117ec36d",
+      "at": [
+        "providence-day:[80].quals.charlotte-catholic.text"
+      ]
+    },
+    {
+      "t": "Health Services पेज पर 988 Suicide & Crisis Lifeline, Crisis Text Line और NC Peer Warmline के लिंक हैं।",
+      "of": "a2b143a6",
+      "at": [
+        "providence-day:[80].quals.charlotte-country-day.text"
+      ]
+    },
+    {
+      "t": "स्कूल के पेज संकट के समय का कोई संसाधन प्रकाशित नहीं करते।",
+      "of": "9992bc70",
+      "at": [
+        "providence-day:[80].quals.davidson-day.text"
+      ]
+    },
+    {
+      "t": "Mental Health & Crisis Resources पेज पर 988 Suicide & Crisis Lifeline और NC Peer Warmline दी गई हैं।",
+      "of": "91495fc0",
+      "at": [
+        "providence-day:[80].quals.hickory-grove-christian.text"
+      ]
+    },
+    {
+      "t": "स्कूल के पेज कोई संकट हेल्पलाइन सूचीबद्ध नहीं करते। स्कूल काउंसलर “संकट की रोकथाम और हस्तक्षेप” में प्रशिक्षित हैं।",
+      "of": "719ebc02",
+      "at": [
+        "providence-day:[80].quals.providence-day.text"
+      ]
+    },
+    {
+      "t": "स्कूल नर्स",
+      "of": "cf02f710",
+      "at": [
+        "providence-day:[81].label"
+      ]
+    },
+    {
+      "t": "स्कूल के समय कैंपस पर एक नर्स।",
+      "of": "a4bc3343",
+      "at": [
+        "providence-day:[81].note"
+      ]
+    },
+    {
+      "t": "हर कैंपस पर दो फ़ुल-टाइम नर्सें",
+      "of": "fc68ae61",
+      "at": [
+        "providence-day:[81].subs.charlotte-country-day"
+      ]
+    },
+    {
+      "t": "स्टाफ़ डायरेक्टरी में एक प्रमुख स्कूल नर्स और एक स्कूल नर्स सूचीबद्ध हैं।",
+      "of": "aed15d04",
+      "at": [
+        "providence-day:[81].quals.cannon.text"
+      ]
+    },
+    {
+      "t": "एक प्रमुख नर्स, जो MACS स्कूलों की छात्र स्वास्थ्य सेवाओं का संचालन करते हैं, और दो स्वास्थ्य स्टाफ़ सदस्य।",
+      "of": "25ca0994",
+      "at": [
+        "providence-day:[81].quals.charlotte-catholic.text"
+      ]
+    },
+    {
+      "t": "“हर कैंपस पर दो फ़ुल-टाइम नर्सें।”",
+      "of": "275ef46e",
+      "at": [
+        "providence-day:[81].quals.charlotte-country-day.text"
+      ]
+    },
+    {
+      "t": "स्टाफ़ डायरेक्टरी में एक स्कूल नर्स सूचीबद्ध हैं।",
+      "of": "9dd19015",
+      "at": [
+        "providence-day:[81].quals.davidson-day.text"
+      ]
+    },
+    {
+      "t": "स्कूल के पेज किसी स्कूल नर्स का नाम नहीं देते।",
+      "of": "55b1afd3",
+      "at": [
+        "providence-day:[81].quals.hickory-grove-christian.text"
+      ]
+    },
+    {
+      "t": "हेल्थ रूम की नर्सें सोमवार से शुक्रवार, सुबह 7:45 बजे से दोपहर 3:45 बजे तक ड्यूटी पर रहती हैं। Extended Day की अपनी अलग नर्स है।",
+      "of": "c64dfadf",
+      "at": [
+        "providence-day:[81].quals.providence-day.text"
       ]
     }
   ]
