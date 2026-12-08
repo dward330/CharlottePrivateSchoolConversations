@@ -1,7 +1,7 @@
 ---
 name: lscompare
 title: Put Learning Support & Student Services on Compare — sixteen rows in five groups for the six schools that hold the area, which are the default selection, with no fee amounts
-status: english-done
+status: implemented
 phases: 2
 created: 2026-12-07
 branch: feat/lscompare
@@ -662,3 +662,45 @@ coding rule for "contracted, on campus, family pays the provider" is a card-data
 - **Pass 2** (fix diff `1f59147f..cc025402`): 1 found, 1 confirmed, 0 rejected, 1 fixed, 0 declined.
   - #1 the R2 fix left the Charlotte Catholic tooltip excluding a listed counselor with no rule in the row note — fixed: the `ls-counselors` note now reads "School counselors the school lists. A wellness, chaplaincy or mental-health intervention role is not counted." (the plan table's draft note is superseded), and the tooltip says it is "a mental-health role this row does not count".
 - **Pass 3** (fix diff `cc025402..39f398be`): 0 found. Review closed; nothing fixed after pass 3.
+
+### Phase 2 (2026-12-08)
+
+The user approved the English and asked for Phase 2 only. Built as planned, with these notes:
+
+- **Splice:** 1115 kept, 188 added, 0 dropped in each of the nine locales. Every kept unit's
+  `t` is identical to `HEAD` by stamp. The extractor ran clean: the Phase 1 `[].group` skip
+  held, and no new UNCLASSIFIED path appeared.
+- **Translation:** nine agents, each with a private scratch folder, keyed by stamp, merged
+  centrally (the run was paused once by a usage limit before any output, then resumed). The
+  chip words are fixed per locale and match the key line, and `<gap>` reuses each locale's
+  faith `Not stated` wording. Three corrections were made centrally. In bn, te, fr and ar,
+  the `ls-staff` row note named the "Who You'll Work With" card with a wording other than
+  that catalog's own card title (`cards.learning-support.staff`). All four now quote the
+  catalog title. In ar, "two ESS teachers" had been written as "two female or two male
+  teachers"; it is now the masculine dual, the standard form for unknown gender.
+- **Chrome:** `compare.groups.*`, `compare.lsKeyCodes` and `compare.lsKeyTint` in all nine
+  catalogs, with every `<b>` / `<gap>` tag checked against English at merge time.
+- **Checks:** `check:runtime`, `check:live`, `check:chrome` (nothing awaiting
+  translation), `check:dates` and `check:bidi` pass. `check_figures.py` and `check:sepdrift`
+  pass for all nine locales. `check:digits` reports 0 of 1,692 to review. `i18n:leaks` shows
+  nothing new (the one `metric-values` line per locale is the older `Ivy Plus` keep).
+  `check:work` reports "1115 → 1303" on all nine. That is expected after a splice, and its
+  real concern was checked by stamp as above. A script-identity scan of the 188 new units
+  found no wrong-language prose: the units with no native script are program names
+  (`Learning Plan`, `PD Tutoring Program` …), and ar holds no Persian-only letter. `npx tsc -b`
+  and `npm run build` pass. `audit:moneyrender` (es, fr) and `audit:daterender` (all nine)
+  picked the full sweep by themselves, since Phase 1 changed render code, and both are clean.
+  The money sweep visited `/compare/?topic=learning-support` in both locales.
+- **Browser (headless Chrome, 1280 px):** `/compare/?topic=learning-support` in en, es, hi,
+  fa, ar, bn and te. Each shows 16 rows under Key stats and the four groups, 0 `$`, and no
+  English chip or heading left. The tint sits on exactly the same cells as in English in
+  every locale. The dashed chip has `letter-spacing: normal` in bn/te/hi/fa/ar. An ar
+  screenshot shows the chips, sub-lines, `1:1` and the Latin program names reading right.
+- **Design re-capture at `261c6a46`:** *Compare Schools - Learning Support* (40,702 bytes,
+  all sixteen rows and six group headings, nothing folded), *Home* (the Learning Support cell)
+  and *Learning Support Section Redesign* (the section header's Compare button) were written
+  with `publish_files` and each verified byte for byte with `design:verify`. The `app-css/`
+  chunks were byte-identical, so they were not re-written. *As Built - Index.md* gained a row
+  for the Compare file, re-capture notes on the two others and a refresh paragraph.
+  `design-sync.md` gained the capture command and an inventory row, and the section
+  command's sha now reads `261c6a46`.
