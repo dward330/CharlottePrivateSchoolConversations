@@ -71,9 +71,9 @@ detail — it selects which shape the rest of this skill assesses:
 - **ENDS AT GRADE 8** (K–8, PreK–8, JK–8) → **the K–8 shape. Read §7 of
   [`DATA-SCHEMA.md`](../../docs/DATA-SCHEMA.md) before going further**, and use the K–8
   branches flagged ⚑ in steps 2 and 5. A K–8 school has no College Support area, and it
-  is a Compare column only on the four `COMPARE_K8_TOPICS` it holds (Faith & Spiritual
-  Life, Summer Programs, After School, Financial Aid & Tuition), never counted toward the
-  floor. Scoring it against College Support or the Compare-row floor counts things it
+  is a Compare column only on the five `COMPARE_K8_TOPICS` it holds (Faith & Spiritual
+  Life, Summer Programs, After School, Financial Aid & Tuition, Admissions), never counted
+  toward the floor. Scoring it against College Support or the Compare-row floor counts things it
   cannot structurally have as gaps — the exact mistake this skill exists to prevent.
 - **Ends at some other grade** (K–5, 6–12, 9–12) → **stop and ask the user.** The app has
   shapes for K–12 and K–8 only. A 9–12 school like Charlotte Catholic works because it
@@ -110,7 +110,7 @@ would be wrong the first time someone adds one. Take from it:
   | Areas to score | the 9 that exclude High School Placement | **the 9 that exclude College Support** |
   | College Support | a column | **not a column — do not sweep it** |
   | High School Placement | not a column | **a column, and the headline one** |
-  | Compare rows (§4) | 30 rows to score | **none scored** — a column only on the four `COMPARE_K8_TOPICS` it holds; those cells are owed work for `/plan`, never gate criteria |
+  | Compare rows (§4) | 30 rows to score | **none scored** — a column only on the five `COMPARE_K8_TOPICS` it holds; those cells are owed work for `/plan`, never gate criteria |
   | Sports cards (§3) | up to 8 | **up to 3**; `cup`/`pipeline`/`honors`/`facilities`/`national` do not apply |
 
   §7 also carries what the first K–8 school ACTUALLY shipped per area, read live from its
@@ -351,12 +351,13 @@ research gap.
 
 **A K–8 school has ZERO Compare rows counted toward the floor, by design.** It is
 excluded from the Compare page (`hasHighSchool: false` → `comparableSchools`) on every
-topic but the four `COMPARE_K8_TOPICS`, and the floor script keeps it out of the reduction.
-On those four it is a column and owes cells: its eleven `faith-*` cells if it holds Faith
-& Spiritual Life (`check:faithrows`), and every Summer Programs, After School and
-Financial Aid & Tuition row it holds (plan `k8compare`, 2026-12-06). Its four high-school
-tuition rows stay `null` and render "Ends at grade 8", and it needs a `GRADE_BANDS` entry
-in `scripts/check_tuition_rows.mjs`. **List those cells in the `/plan` brief as work owed,
+topic but the five `COMPARE_K8_TOPICS`, and the floor script keeps it out of the reduction.
+On those five it is a column and owes cells: its eleven `faith-*` cells if it holds Faith
+& Spiritual Life (`check:faithrows`), every Summer Programs, After School and
+Financial Aid & Tuition row it holds (plan `k8compare`, 2026-12-06), and its nineteen
+`adm-*` Admissions cells (plan `admissionscompare`, 2026-12-08, `check:admrows`). Its four
+high-school tuition rows and its high-school Admissions rows stay `null` and render "Ends
+at grade 8", and it needs a `GRADE_BANDS` entry in `scripts/check_tuition_rows.mjs`. **List those cells in the `/plan` brief as work owed,
 never as gate criteria.** Scoring a
 K–8 candidate on "≥34 of 46 Compare rows" fails **every** K–8 school at step 1, including
 the one already shipped. Never apply it.
@@ -601,13 +602,26 @@ The brief must carry, explicitly:
      `COMPARE_K8_TOPICS` it holds** (plan `k8compare`): fill every Summer Programs, After
      School and Financial Aid & Tuition row in `metricValues.ts` (its four high-school
      tuition rows stay `null` and render "Ends at grade 8"), add its `GRADE_BANDS` entry in
-     `scripts/check_tuition_rows.mjs`, and the eleven `faith-*` cells if it holds Faith.
-     None of it counts toward the floor; no other topic gets a cell.
+     `scripts/check_tuition_rows.mjs`, its nineteen `adm-*` Admissions cells, and the eleven
+     `faith-*` cells if it holds Faith. None of it counts toward the floor; no other topic
+     gets a cell.
   3. **No college card, ever**, even if the school publishes a strong college list. The
      rule is settled (§7) and a plan that re-raises it wastes a review cycle.
   4. **Sports ships 2–3 cards**, and `record` needs its own judgment — the `TitleResult`
      vocabulary is NCISAA state titles, so a middle-school conference championship cannot
      be expressed in it without printing a false claim in ten locales.
+- **Its nineteen Admissions Compare cells are owed work** (plan `admissionscompare`,
+  2026-12-08) for any school with grades 9–12, whether or not it gets an Admissions area, and
+  for a K–8 school only if it gets the Admissions area (a K–8 school without one is never a
+  column on Admissions, so it owes none):
+  deadline and decision for TK/JK, K, 6th and 9th grade, application fee, testing fee,
+  deposit, the four tests, visit, interview, recommendations and priority, each from the
+  school's own live pages with a "What the school says" tooltip. A school with no Admissions
+  area records them in `source-material/admissions/_compare/<School> - Admissions - Compare
+  Row Research.md` (never ingested), and the `/plan` brief says so; `npm run check:admrows`
+  fails the build until all nineteen exist. A grade it does not teach is `null`, never
+  typed (`hasTk: false` in `brands.ts` if its youngest grade is kindergarten). Never a gate
+  criterion: the rows are out of the floor.
 - **Every source URL found**, per area. This is the plan's head start.
 - **Its three Read Reviews links** (GreatSchools, Niche, SchoolDigger), as leads. Every
   school gets the Read Reviews area, which is not part of the coverage floor. The plan must

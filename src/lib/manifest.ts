@@ -57,8 +57,9 @@ export function hasHighSchool(slug: string): boolean {
  * the PreK-8 schools that HOLD that topic: Trinity Episcopal on Faith &
  * Spiritual Life (plan `faithcompare`), and Trinity and Charlotte Prep on
  * Summer Programs, After School and Financial Aid & Tuition (plan
- * `k8compare`, user 2026-12-06), because those rows have meaning for a K-8
- * school. On every other topic it is exactly this list.
+ * `k8compare`, user 2026-12-06) and Admissions (plan `admissionscompare`,
+ * 2026-12-08), because those rows have meaning for a K-8 school. On every
+ * other topic it is exactly this list.
  */
 export const comparableSchools: School[] = schools.filter((s) => hasHighSchool(s.slug))
 
@@ -194,7 +195,29 @@ export const COMPARE_K8_TOPICS: ReadonlySet<string> = new Set([
   'summer-programs',
   'after-school',
   'financial-aid-tuition',
+  // Admissions (plan `admissionscompare`, 2026-12-08): deadlines, fees, tests
+  // and priority mean the same for a K-8 school; its 9th-grade, visit,
+  // interview and recommendation rows read "Ends at grade 8".
+  'admissions',
 ])
+
+/**
+ * Compare topics that open on EVERY school the topic's picker offers
+ * (`compareSchoolsFor`), not on the six defaults or on the holders (plan
+ * `admissionscompare`, user 2026-12-08). Admissions has Compare cells for all
+ * 13 schools, but only 8 hold the research area, so holder-default would hide
+ * the five whose cells come from `source-material/admissions/_compare/`.
+ */
+export const COMPARE_ALL_DEFAULT_TOPICS: ReadonlySet<string> = new Set(['admissions'])
+
+/**
+ * Does this topic have its own default selection (holders, or every school)?
+ * A link into such a topic passes `compareDefaultSlugsFor(topic)` rather than
+ * the standing six-school peer set.
+ */
+export function hasTopicDefault(topicSlug: string): boolean {
+  return COMPARE_HOLDER_DEFAULT_TOPICS.has(topicSlug) || COMPARE_ALL_DEFAULT_TOPICS.has(topicSlug)
+}
 
 export type { Division }
 
@@ -202,15 +225,21 @@ export type { Division }
  * The divisions a row needs that this school does not teach. `upper` is
  * missing for a PreK-8 school (`hasHighSchool: false`), and `lower` and
  * `middle` for a school that starts at grade 9 (`hasLowerGrades: false` in
- * BRANDS). A non-empty answer means the cell is null by structure, and Compare
- * renders "Ends at grade 8" / "Starts at grade 9" rather than N/A, which would
- * read as research not done yet (plan `k8compare`). Derived, never typed: no
- * sentinel string goes in the data.
+ * BRANDS). `tk`, the year before kindergarten, is missing for that same
+ * school and for one whose youngest grade is kindergarten (`hasTk: false`,
+ * plan `admissionscompare`). A non-empty answer means the cell is null by
+ * structure, and Compare renders "Ends at grade 8" / "Starts at grade 9" /
+ * "No TK" rather than N/A, which would read as research not done yet (plan
+ * `k8compare`). Derived, never typed: no sentinel string goes in the data.
+ * `scripts/check_tuition_rows.mjs` and `check_admissions_compare_rows.mjs`
+ * mirror it; keep all three identical.
  */
 export function missingDivisions(slug: string, needs: readonly Division[] = []): Division[] {
-  return needs.filter((d) =>
-    d === 'upper' ? !hasHighSchool(slug) : BRANDS[slug]?.hasLowerGrades === false,
-  )
+  return needs.filter((d) => {
+    if (d === 'upper') return !hasHighSchool(slug)
+    if (d === 'tk') return BRANDS[slug]?.hasLowerGrades === false || BRANDS[slug]?.hasTk === false
+    return BRANDS[slug]?.hasLowerGrades === false
+  })
 }
 
 /** Every roster school with research for a topic, in manifest order, PreK-8 included. */
@@ -233,11 +262,15 @@ export function compareSchoolsFor(topicSlug: string | null): School[] {
 
 /**
  * The default selection on a topic: its holders for a holder-default topic,
- * otherwise the comparable schools named in COMPARE_DEFAULT_SCHOOLS.
+ * every school its picker offers for an all-default topic, otherwise the
+ * comparable schools named in COMPARE_DEFAULT_SCHOOLS.
  */
 export function compareDefaultSlugsFor(topicSlug: string | null): string[] {
   if (topicSlug && COMPARE_HOLDER_DEFAULT_TOPICS.has(topicSlug)) {
     return topicHolders(topicSlug).map((s) => s.slug)
+  }
+  if (topicSlug && COMPARE_ALL_DEFAULT_TOPICS.has(topicSlug)) {
+    return compareSchoolsFor(topicSlug).map((s) => s.slug)
   }
   return comparableSchools.map((s) => s.slug).filter((s) => COMPARE_DEFAULT_SCHOOLS.includes(s))
 }

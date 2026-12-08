@@ -433,10 +433,12 @@ const TOPIC_LAST: string[] = ['read-reviews']
  * prospective parent needs; the Compare landing wants the topic with the most
  * to compare.
  *
- * Admissions has ONE research-coverage row and no Compare value rows (its four
- * figures live in the topic's own data — see the Compare deferral in
- * .claude/plans/admissions.md), so opening there showed a near-empty table and
- * dropped the pre-rendered page under check:seo's byte floor. College Support
+ * Admissions used to have ONE research-coverage row and no Compare value rows
+ * (the Compare deferral in .claude/plans/admissions.md), so opening there showed
+ * a near-empty table and dropped the pre-rendered page under check:seo's byte
+ * floor. Plan `admissionscompare` (2026-12-08) gave it nineteen rows, all
+ * `compareOnly`, but this stays College Support: the default is the landing
+ * table, and changing it would move the canonical `/compare/` URL. College Support
  * carries 8 value rows in src/data/metricValues.ts, more than any other topic
  * (Course Offerings, which this used to be, has 3), so it is the densest
  * landing table and clears that floor most comfortably.

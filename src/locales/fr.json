@@ -157,13 +157,19 @@
       "academicSupport": "Soutien scolaire",
       "testingEvaluation": "Tests et évaluation",
       "therapy": "Thérapie",
-      "wellnessHealth": "Bien-être et santé"
+      "wellnessHealth": "Bien-être et santé",
+      "keyDates": "Dates clés · rentrée {{cycle}}",
+      "applyCosts": "Ce que coûte la candidature",
+      "admTesting": "Tests",
+      "visitReferences": "Visite, entretien et recommandations",
+      "priority": "Priorité"
     },
     "qual": {
       "minimum": "Au moins",
       "range": "Fourchette publiée",
       "official": "Liste officielle",
-      "scope": "Note de portée"
+      "scope": "Note de portée",
+      "school": "Ce que dit l’école"
     },
     "qualAria": "{{value}} — ce que ce chiffre représente pour {{school}}",
     "cupTipKind": "Ce que c’est",
@@ -323,7 +329,12 @@
       "note_sample": "Notre liste est un échantillon du catalogue complet de l’école : un type de camp peut donc être proposé même s’il n’apparaît pas ici. Consultez le site de l’école pour la liste actuelle.",
       "note_archive": "D’après le catalogue de camps 2023 de l’école, le plus récent qu’elle ait publié en accès libre. Consultez le site de l’école pour la liste actuelle.",
       "note_sportsOnly": "L’offre d’été de cette école se compose de camps sportifs encadrés par ses propres entraîneurs."
-    }
+    },
+    "noTk": "Pas de TK",
+    "noTkTip": "{{school}} n’a pas de niveau TK ou JK, donc cette ligne ne s’applique pas.",
+    "admKeyGap": "<gap>Non précisé</gap> : introuvable sur les pages publiques de l’école, ce qui ne veut pas dire non exigé. Les dates correspondent au cycle d’admission pour la rentrée {{cycle}}, sauf si des frais portent la mention {{prior}} ; une date sans année est une date que l’école indique à l’identique chaque année.",
+    "admKeyTerms": "<b>CAIS</b> : le groupe Charlotte Area Independent Schools, dont les écoles membres partagent les tests de Kindergarten via un même ensemble de psychologues. <b>ISEE</b> : un test d’entrée courant des écoles privées pour les niveaux 2–12.",
+    "footnoteNoTk": "« Pas de TK » signale une ligne sur l’année avant le Kindergarten, pour une école dont le plus jeune niveau est le Kindergarten. Le TK ou JK est l’année avant le Kindergarten ; le TK de Charlotte Latin s’adresse aux enfants qui viennent d’avoir cinq ans."
   },
   "school": {
     "allSchools": "← Toutes les écoles",

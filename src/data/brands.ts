@@ -92,6 +92,13 @@
 // renders "Starts at grade 9" for that school instead of N/A, through
 // `missingDivisions` in lib/manifest.ts. `check:tuition` holds both flags to
 // the school's published tuition bands, so a flag cannot disagree with them.
+//
+// `hasTk` is FALSE only for a school whose youngest grade is kindergarten, so
+// it has no TK, JK or Pre-K year (Carmel Christian, Trinity Episcopal; plan
+// `admissionscompare`, 2026-12-08). On Compare, an Admissions row about the
+// year before kindergarten (`needsDivisions: ['lower', 'tk']`) renders "No TK"
+// for that school instead of N/A. A school that starts at grade 9 needs no
+// flag: it already lacks `lower`, and reads "Starts at grade 9".
 
 export type Brand = {
   color: string
@@ -101,6 +108,7 @@ export type Brand = {
   homepageUrl?: string
   hasHighSchool?: boolean
   hasLowerGrades?: boolean
+  hasTk?: boolean
 }
 
 export const BRANDS: Record<string, Brand> = {
@@ -120,6 +128,8 @@ export const BRANDS: Record<string, Brand> = {
     city: 'Matthews',
     homepageUrl: 'https://www.carmelchristian.org/',
     welcomeVideoUrl: 'https://www.youtube.com/embed/0ILLfsxWGYg', // user-chosen, 2026-08-16
+
+    hasTk: false, // youngest grade is kindergarten (plan admissionscompare)
   },
   'charlotte-catholic': {
     // Cougars — LIGHT BLUE, white & red (Wikipedia's infobox; the planning note
@@ -248,6 +258,7 @@ export const BRANDS: Record<string, Brand> = {
     // curl regardless of Referer — that is Vimeo bot-blocking, not an embed
     // restriction, and it renders fine in the app.
     welcomeVideoUrl: 'https://player.vimeo.com/video/1179403154',
+    hasTk: false, // youngest grade is kindergarten (plan admissionscompare)
   },
   'charlotte-prep': {
     // Tigers. The school's navy is #1d2e5e — seven fills in its own

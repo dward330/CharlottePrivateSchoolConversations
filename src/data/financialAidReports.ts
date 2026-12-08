@@ -1176,7 +1176,7 @@ const DAVIDSON_DAY: FinancialAidReport = {
       navTitle: 'Fees & Added Costs',
       title: 'Fees and Additional Costs',
       confidence: 70,
-      componentsTitle: 'Roughly a dozen components — only 5 priced',
+      componentsTitle: 'Roughly a dozen components — only 6 priced',
       componentsAside: 'All-in estimate not built: too few parts priced',
       components: [
         { label: 'Refund Plan fee · 2.8% of tuition', status: 'priced' },
@@ -1189,7 +1189,7 @@ const DAVIDSON_DAY: FinancialAidReport = {
         { label: 'Athletics team packs & equipment · no rate', status: 'unpriced' },
         { label: 'Arts supplies & instruments · no rate', status: 'unpriced' },
         { label: 'Summer programs · no rate', status: 'unpriced' },
-        { label: 'Admission application fee · no amount', status: 'unpriced' },
+        { label: 'Admission application fee · $100', status: 'priced' },
         { label: 'Current enrollment deposit · no amount', status: 'unpriced' },
       ],
       componentsNote:
@@ -1205,7 +1205,7 @@ const DAVIDSON_DAY: FinancialAidReport = {
         },
       ],
       source:
-        'davidsonday.org — [Tuition and Affordability](https://www.davidsonday.org/admission/tuition-and-affordability); deposit, [enrollment](https://www.davidsonday.org/enrollment-instructions) and [back-to-school](https://web.archive.org/web/20260810043917/https://www.davidsonday.org/back-to-school-site) pages, retrieved 22 Jul 2026',
+        'davidsonday.org — [Tuition and Affordability](https://www.davidsonday.org/admission/tuition-and-affordability); deposit, [enrollment](https://www.davidsonday.org/enrollment-instructions) and [back-to-school](https://web.archive.org/web/20260810043917/https://www.davidsonday.org/back-to-school-site) pages, retrieved 22 Jul 2026; application fee, [Admission Process](https://www.davidsonday.org/admission/admission-process), retrieved 8 Dec 2026',
     },
     {
       id: 'fa-engine',

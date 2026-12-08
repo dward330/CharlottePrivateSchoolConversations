@@ -8277,7 +8277,41 @@
         "providence-day:[78].values.hickory-grove-christian",
         "providence-day:[80].values.davidson-day",
         "providence-day:[80].values.providence-day",
-        "providence-day:[81].values.hickory-grove-christian"
+        "providence-day:[81].values.hickory-grove-christian",
+        "providence-day:[82].values.davidson-day",
+        "providence-day:[83].values.gaston-day",
+        "providence-day:[84].values.davidson-day",
+        "providence-day:[85].values.gaston-day",
+        "providence-day:[86].values.davidson-day",
+        "providence-day:[87].values.gaston-day",
+        "providence-day:[88].values.davidson-day",
+        "providence-day:[89].values.gaston-day",
+        "providence-day:[90].values.charlotte-latin",
+        "providence-day:[90].values.providence-day",
+        "providence-day:[91].values.cannon",
+        "providence-day:[91].values.charlotte-catholic",
+        "providence-day:[91].values.davidson-day",
+        "providence-day:[91].values.gaston-day",
+        "providence-day:[91].values.hickory-grove-christian",
+        "providence-day:[91].values.providence-day",
+        "providence-day:[92].values.davidson-day",
+        "providence-day:[92].values.gaston-day",
+        "providence-day:[92].values.trinity-episcopal",
+        "providence-day:[97].values.charlotte-catholic",
+        "providence-day:[97].values.charlotte-country-day",
+        "providence-day:[98].values.charlotte-catholic",
+        "providence-day:[98].values.gaston-day",
+        "providence-day:[99].values.charlotte-latin",
+        "providence-day:[100].values.cannon",
+        "providence-day:[100].values.carmel-christian",
+        "providence-day:[100].values.charlotte-country-day",
+        "providence-day:[100].values.charlotte-latin",
+        "providence-day:[100].values.charlotte-prep",
+        "providence-day:[100].values.covenant-day",
+        "providence-day:[100].values.davidson-day",
+        "providence-day:[100].values.gaston-day",
+        "providence-day:[100].values.providence-day",
+        "providence-day:[100].values.trinity-episcopal"
       ],
       "t": "No indicado"
     },
@@ -8379,7 +8413,12 @@
         "providence-day:[58].values.charlotte-christian",
         "providence-day:[58].values.covenant-day",
         "providence-day:[58].values.hickory-grove-christian",
-        "providence-day:[59].values.charlotte-catholic"
+        "providence-day:[59].values.charlotte-catholic",
+        "providence-day:[97].values.carmel-christian",
+        "providence-day:[97].values.charlotte-latin",
+        "providence-day:[97].values.covenant-day",
+        "providence-day:[97].values.davidson-day",
+        "providence-day:[97].values.hickory-grove-christian"
       ],
       "t": "Obligatorio"
     },
@@ -10913,6 +10952,3257 @@
         "providence-day:[81].quals.providence-day.text"
       ],
       "t": "Los enfermeros del Health Room atienden de 7:45 a.m. a 3:45 p.m., de lunes a viernes. Extended Day tiene su propio enfermero."
+    },
+    {
+      "text": "TK or JK application deadline",
+      "of": "8858beae",
+      "at": [
+        "providence-day:[82].label"
+      ],
+      "t": "Fecha límite de solicitud para TK o JK"
+    },
+    {
+      "text": "The year before kindergarten. Schools call it TK, JK or Pre-K.",
+      "of": "abf0d052",
+      "at": [
+        "providence-day:[82].note"
+      ],
+      "t": "El año anterior al kindergarten. Las escuelas lo llaman TK, JK o Pre-K."
+    },
+    {
+      "text": "Jan 15",
+      "of": "c09d273c",
+      "at": [
+        "providence-day:[82].values.cannon",
+        "providence-day:[84].values.cannon",
+        "providence-day:[86].values.cannon",
+        "providence-day:[88].values.cannon"
+      ],
+      "t": "15 de enero"
+    },
+    {
+      "text": "Jan 2, 2027",
+      "of": "105471a1",
+      "at": [
+        "providence-day:[82].values.charlotte-christian",
+        "providence-day:[82].values.charlotte-country-day",
+        "providence-day:[82].values.charlotte-latin",
+        "providence-day:[82].values.charlotte-prep",
+        "providence-day:[82].values.covenant-day",
+        "providence-day:[82].values.providence-day",
+        "providence-day:[84].values.charlotte-christian",
+        "providence-day:[84].values.charlotte-country-day",
+        "providence-day:[84].values.charlotte-latin",
+        "providence-day:[84].values.charlotte-prep",
+        "providence-day:[84].values.covenant-day",
+        "providence-day:[84].values.providence-day",
+        "providence-day:[84].values.trinity-episcopal"
+      ],
+      "t": "2 de enero de 2027"
+    },
+    {
+      "text": "Rolling",
+      "of": "3914a792",
+      "at": [
+        "providence-day:[82].values.gaston-day",
+        "providence-day:[82].values.hickory-grove-christian",
+        "providence-day:[83].values.hickory-grove-christian",
+        "providence-day:[84].values.gaston-day",
+        "providence-day:[84].values.hickory-grove-christian",
+        "providence-day:[85].values.hickory-grove-christian",
+        "providence-day:[86].values.gaston-day",
+        "providence-day:[86].values.hickory-grove-christian",
+        "providence-day:[87].values.hickory-grove-christian",
+        "providence-day:[88].values.gaston-day",
+        "providence-day:[88].values.hickory-grove-christian",
+        "providence-day:[89].values.hickory-grove-christian"
+      ],
+      "t": "Admisión continua"
+    },
+    {
+      "text": "Junior Kindergarten; first round, rolling after",
+      "of": "d605c856",
+      "at": [
+        "providence-day:[82].subs.cannon"
+      ],
+      "t": "Junior Kindergarten; primera ronda, después admisión continua"
+    },
+    {
+      "text": "JK; same date as K",
+      "of": "fe1867da",
+      "at": [
+        "providence-day:[82].subs.charlotte-christian",
+        "providence-day:[82].subs.charlotte-country-day"
+      ],
+      "t": "JK; misma fecha que K"
+    },
+    {
+      "text": "TK, for children newly five",
+      "of": "fc190781",
+      "at": [
+        "providence-day:[82].subs.charlotte-latin"
+      ],
+      "t": "TK, para niños que acaban de cumplir cinco años"
+    },
+    {
+      "text": "TK; priority deadline",
+      "of": "3f9881f9",
+      "at": [
+        "providence-day:[82].subs.charlotte-prep"
+      ],
+      "t": "TK; fecha límite prioritaria"
+    },
+    {
+      "text": "JK; priority deadline",
+      "of": "de526d33",
+      "at": [
+        "providence-day:[82].subs.covenant-day"
+      ],
+      "t": "JK; fecha límite prioritaria"
+    },
+    {
+      "text": "Junior Kindergarten",
+      "of": "5ee6535c",
+      "at": [
+        "providence-day:[82].subs.davidson-day"
+      ],
+      "t": "Junior Kindergarten"
+    },
+    {
+      "text": "Pre-K; priority date Feb 15",
+      "of": "2c8b7060",
+      "at": [
+        "providence-day:[82].subs.gaston-day"
+      ],
+      "t": "Pre-K; fecha prioritaria 15 de febrero"
+    },
+    {
+      "text": "TK; opens to the public Nov 16, 2026",
+      "of": "cee43a49",
+      "at": [
+        "providence-day:[82].subs.hickory-grove-christian"
+      ],
+      "t": "TK; se abre al público el 16 de noviembre de 2026"
+    },
+    {
+      "text": "TK; same date as K",
+      "of": "695ae580",
+      "at": [
+        "providence-day:[82].subs.providence-day"
+      ],
+      "t": "TK; misma fecha que K"
+    },
+    {
+      "text": "Cannon prints January 15 as its first-round date every year, with no year attached, for every grade including Junior Kindergarten. Later applications are reviewed on a rolling basis from March 16, “space permitting.”",
+      "of": "3e40f81d",
+      "at": [
+        "providence-day:[82].quals.cannon.text"
+      ],
+      "t": "Cannon publica el 15 de enero como su fecha de primera ronda cada año, sin indicar el año, para todos los grados, incluido Junior Kindergarten. Las solicitudes posteriores se revisan de forma continua a partir del 16 de marzo, “si hay plazas”."
+    },
+    {
+      "text": "This is a CAIS priority date for the JK application and its $100 fee. After it, the school “maintains rolling admissions where grade level space permits.”",
+      "of": "42c2f9a7",
+      "at": [
+        "providence-day:[82].quals.charlotte-christian.text"
+      ],
+      "t": "Esta es una fecha prioritaria de CAIS para la solicitud de JK y su cuota de $100. Después, la escuela “mantiene la admisión continua mientras haya plazas en el grado”."
+    },
+    {
+      "text": "The application form and $100 fee are due by this date. The teacher recommendation follows by Jan 15, 2027, and the CAIS test and the child’s classroom visit by Feb 1, 2027.",
+      "of": "1a36a408",
+      "at": [
+        "providence-day:[82].quals.charlotte-country-day.text"
+      ],
+      "t": "El formulario de solicitud y la cuota de $100 vencen en esta fecha. La recomendación del maestro sigue antes del 15 de enero de 2027, y la prueba de CAIS y la visita del niño al aula, antes del 1 de febrero de 2027."
+    },
+    {
+      "text": "Only the application is due by this date; the CAIS brochure the school links sets testing by Feb 1, 2027. No age or birthday cutoff is published, so families ask admissions where their child falls.",
+      "of": "aa3747bf",
+      "at": [
+        "providence-day:[82].quals.charlotte-latin.text"
+      ],
+      "t": "En esta fecha solo vence la solicitud; el folleto de CAIS que enlaza la escuela fija las pruebas antes del 1 de febrero de 2027. No se publica ninguna edad ni fecha de nacimiento límite, así que las familias preguntan a admisiones en qué grupo queda su hijo."
+    },
+    {
+      "text": "TK applies on the Early School and Kindergarten track, through the FACTS portal with the $100 fee. TK applicants take no test, and the teacher recommendation is due February 1, 2027.",
+      "of": "dbfd5c0f",
+      "at": [
+        "providence-day:[82].quals.charlotte-prep.text"
+      ],
+      "t": "TK presenta la solicitud en el itinerario de Early School y Kindergarten, a través del portal FACTS con la cuota de $100. Los aspirantes a TK no hacen ninguna prueba, y la recomendación del maestro vence el 1 de febrero de 2027."
+    },
+    {
+      "text": "Junior Kindergarten (JK) applies by this priority date, with the $100 fee; testing and documents are due February 1, 2027. A later application is considered if space allows.",
+      "of": "7a8af347",
+      "at": [
+        "providence-day:[82].quals.covenant-day.text"
+      ],
+      "t": "Junior Kindergarten (JK) presenta la solicitud antes de esta fecha prioritaria, con la cuota de $100; las pruebas y los documentos vencen el 1 de febrero de 2027. Una solicitud posterior se considera si hay plazas."
+    },
+    {
+      "text": "Davidson Day’s admission pages do not give an application deadline for Junior Kindergarten. Its process page says first-round decisions come at the beginning of March.",
+      "of": "38f1c3eb",
+      "at": [
+        "providence-day:[82].quals.davidson-day.text"
+      ],
+      "t": "Las páginas de admisión de Davidson Day no dan una fecha límite de solicitud para Junior Kindergarten. Su página del proceso dice que las decisiones de la primera ronda llegan a principios de marzo."
+    },
+    {
+      "text": "Gaston Day reviews applications “on a rolling basis, depending on available space.” It suggests applying by February 15 each year, and Pre-K children should be 4 by August 15th.",
+      "of": "a2a5c16b",
+      "at": [
+        "providence-day:[82].quals.gaston-day.text"
+      ],
+      "t": "Gaston Day revisa las solicitudes “de forma continua, según las plazas disponibles”. Sugiere presentar la solicitud antes del 15 de febrero cada año, y los niños de Pre-K deben tener 4 años al 15 de agosto."
+    },
+    {
+      "text": "Church members, Early Education Center (EEC) students and current-student siblings can apply from November 2, 2026. There is no closing date; admission is rolling and depends on space in the grade.",
+      "of": "1a2c2a65",
+      "at": [
+        "providence-day:[82].quals.hickory-grove-christian.text"
+      ],
+      "t": "Los miembros de la iglesia, los alumnos del Early Education Center (EEC) y los hermanos de alumnos actuales pueden presentar la solicitud desde el 2 de noviembre de 2026. No hay fecha de cierre; la admisión es continua y depende de las plazas del grado."
+    },
+    {
+      "text": "Applications in by this date get first-round review, and materials and all three TK assessments are due Feb 1, 2027. Later applications are reviewed on a rolling basis for any remaining seats.",
+      "of": "82879c8d",
+      "at": [
+        "providence-day:[82].quals.providence-day.text"
+      ],
+      "t": "Las solicitudes recibidas antes de esta fecha entran en la revisión de la primera ronda, y los documentos y las tres evaluaciones de TK vencen el 1 de febrero de 2027. Las solicitudes posteriores se revisan de forma continua para las plazas que queden."
+    },
+    {
+      "text": "TK or JK decisions released",
+      "of": "bdfa8482",
+      "at": [
+        "providence-day:[83].label"
+      ],
+      "t": "Publicación de decisiones para TK o JK"
+    },
+    {
+      "text": "When families hear back, for applications made by the deadline.",
+      "of": "7fe8de0d",
+      "at": [
+        "providence-day:[83].note",
+        "providence-day:[85].note",
+        "providence-day:[87].note",
+        "providence-day:[89].note"
+      ],
+      "t": "Cuándo reciben respuesta las familias que presentaron la solicitud antes de la fecha límite."
+    },
+    {
+      "text": "Mar 1",
+      "of": "e8ed8f20",
+      "at": [
+        "providence-day:[83].values.cannon",
+        "providence-day:[85].values.cannon",
+        "providence-day:[87].values.cannon",
+        "providence-day:[89].values.cannon"
+      ],
+      "t": "1 de marzo"
+    },
+    {
+      "text": "Feb 26, 2027",
+      "of": "fa7e6753",
+      "at": [
+        "providence-day:[83].values.charlotte-christian",
+        "providence-day:[83].values.charlotte-country-day",
+        "providence-day:[83].values.charlotte-latin",
+        "providence-day:[83].values.charlotte-prep",
+        "providence-day:[83].values.covenant-day",
+        "providence-day:[83].values.providence-day",
+        "providence-day:[85].values.charlotte-christian",
+        "providence-day:[85].values.charlotte-country-day",
+        "providence-day:[85].values.charlotte-latin",
+        "providence-day:[85].values.charlotte-prep",
+        "providence-day:[85].values.covenant-day",
+        "providence-day:[85].values.providence-day",
+        "providence-day:[85].values.trinity-episcopal"
+      ],
+      "t": "26 de febrero de 2027"
+    },
+    {
+      "text": "Early March",
+      "of": "a36c2b27",
+      "at": [
+        "providence-day:[83].values.davidson-day",
+        "providence-day:[85].values.davidson-day",
+        "providence-day:[87].values.davidson-day",
+        "providence-day:[89].values.davidson-day"
+      ],
+      "t": "Principios de marzo"
+    },
+    {
+      "text": "first-round decisions",
+      "of": "97a7e8a3",
+      "at": [
+        "providence-day:[83].subs.cannon",
+        "providence-day:[85].subs.cannon",
+        "providence-day:[87].subs.cannon",
+        "providence-day:[89].subs.cannon"
+      ],
+      "t": "decisiones de la primera ronda"
+    },
+    {
+      "text": "emailed",
+      "of": "5ea11246",
+      "at": [
+        "providence-day:[83].subs.charlotte-prep",
+        "providence-day:[85].subs.charlotte-prep",
+        "providence-day:[85].subs.trinity-episcopal",
+        "providence-day:[87].subs.trinity-episcopal"
+      ],
+      "t": "por correo electrónico"
+    },
+    {
+      "text": "first round",
+      "of": "22d63b99",
+      "at": [
+        "providence-day:[83].subs.davidson-day",
+        "providence-day:[85].subs.davidson-day",
+        "providence-day:[87].subs.davidson-day",
+        "providence-day:[89].subs.davidson-day"
+      ],
+      "t": "primera ronda"
+    },
+    {
+      "text": "decisions sent by mail",
+      "of": "446be4c2",
+      "at": [
+        "providence-day:[83].subs.gaston-day",
+        "providence-day:[85].subs.gaston-day",
+        "providence-day:[87].subs.gaston-day",
+        "providence-day:[89].subs.gaston-day"
+      ],
+      "t": "decisiones enviadas por correo postal"
+    },
+    {
+      "text": "no fixed date",
+      "of": "b82a6abc",
+      "at": [
+        "providence-day:[83].subs.hickory-grove-christian",
+        "providence-day:[85].subs.hickory-grove-christian",
+        "providence-day:[87].subs.hickory-grove-christian",
+        "providence-day:[89].subs.hickory-grove-christian"
+      ],
+      "t": "sin fecha fija"
+    },
+    {
+      "text": "The school’s timeline says first-round decision letters are “mailed” on March 1. Families who accept return the new-student enrollment contract online by March 15.",
+      "of": "5f7e3e1f",
+      "at": [
+        "providence-day:[83].quals.cannon.text"
+      ],
+      "t": "El calendario de la escuela dice que las cartas de decisión de la primera ronda se “envían por correo” el 1 de marzo. Las familias que aceptan devuelven en línea el contrato de matriculación para alumnos nuevos antes del 15 de marzo."
+    },
+    {
+      "text": "Decisions post at 4 p.m. on the decision tab of myCCS, the school’s admissions portal. The signed enrollment contract is due by noon on Mar 5, 2027.",
+      "of": "aa7069f3",
+      "at": [
+        "providence-day:[83].quals.charlotte-christian.text"
+      ],
+      "t": "Las decisiones se publican a las 4 p.m. en la pestaña de decisiones de myCCS, el portal de admisiones de la escuela. El contrato de matriculación firmado vence a mediodía del 5 de marzo de 2027."
+    },
+    {
+      "text": "Decisions come out on this date, and the family’s response and enrollment contract are due Mar 5, 2027. Any financial aid award is sent with the contract.",
+      "of": "9b4eb32a",
+      "at": [
+        "providence-day:[83].quals.charlotte-country-day.text"
+      ],
+      "t": "Las decisiones salen en esta fecha, y la respuesta de la familia y el contrato de matriculación vencen el 5 de marzo de 2027. Cualquier beca de ayuda financiera se envía junto con el contrato."
+    },
+    {
+      "text": "The school calls this the “TK and K notification day,” and financial aid award decisions come the same day. The CAIS brochure the school links sets the enrollment contract due Mar 5, 2027.",
+      "of": "899905b7",
+      "at": [
+        "providence-day:[83].quals.charlotte-latin.text"
+      ],
+      "t": "La escuela lo llama el “día de notificación de TK y K”, y las decisiones de ayuda financiera llegan el mismo día. El folleto de CAIS que enlaza la escuela fija el vencimiento del contrato de matriculación el 5 de marzo de 2027."
+    },
+    {
+      "text": "Decisions are emailed at 4:00 p.m. The enrollment contract and the $2,000 down payment are due by noon on March 5, 2027.",
+      "of": "976da693",
+      "at": [
+        "providence-day:[83].quals.charlotte-prep.text"
+      ],
+      "t": "Las decisiones se envían por correo electrónico a las 4:00 p.m. El contrato de matriculación y el pago inicial de $2,000 vencen a mediodía del 5 de marzo de 2027."
+    },
+    {
+      "text": "Priority decisions are emailed at 4:00 p.m., six weeks ahead of the grades 1–11 track. The signed enrollment contract is due by noon on March 5, 2027.",
+      "of": "5860842c",
+      "at": [
+        "providence-day:[83].quals.covenant-day.text"
+      ],
+      "t": "Las decisiones prioritarias se envían por correo electrónico a las 4:00 p.m., seis semanas antes que el itinerario de los grados 1–11. El contrato de matriculación firmado vence a mediodía del 5 de marzo de 2027."
+    },
+    {
+      "text": "“The first round of admission decisions are released at the beginning of March,” one line for every grade. The school does not give an exact date or say how decisions are sent.",
+      "of": "eb6c869e",
+      "at": [
+        "providence-day:[83].quals.davidson-day.text"
+      ],
+      "t": "“La primera ronda de decisiones de admisión se publica a principios de marzo”, una misma línea para todos los grados. La escuela no da una fecha exacta ni dice cómo se envían las decisiones."
+    },
+    {
+      "text": "Gaston Day gives no decision date for Pre-K. After an on-campus readiness assessment and the Admissions Committee’s review, “notification of admission will be sent by mail.”",
+      "of": "6cccaae8",
+      "at": [
+        "providence-day:[83].quals.gaston-day.text"
+      ],
+      "t": "Gaston Day no da una fecha de decisión para Pre-K. Tras una evaluación de preparación en el campus y la revisión del Admissions Committee, “la notificación de admisión se enviará por correo”."
+    },
+    {
+      "text": "The decision is sent in writing once testing and the family interview are done. If your child is accepted, a nonrefundable $500 deposit is due and applies toward tuition.",
+      "of": "797f3711",
+      "at": [
+        "providence-day:[83].quals.hickory-grove-christian.text"
+      ],
+      "t": "La decisión se envía por escrito una vez terminadas las pruebas y la entrevista familiar. Si su hijo es aceptado, se debe pagar un depósito no reembolsable de $500, que se abona a la matrícula."
+    },
+    {
+      "text": "First-round decisions release at 4:00 p.m. The signed contract and $2,500 deposit are due at noon on Mar 5, 2027.",
+      "of": "991bf0ed",
+      "at": [
+        "providence-day:[83].quals.providence-day.text"
+      ],
+      "t": "Las decisiones de la primera ronda se publican a las 4:00 p.m. El contrato firmado y el depósito de $2,500 vencen a mediodía del 5 de marzo de 2027."
+    },
+    {
+      "text": "Kindergarten application deadline",
+      "of": "129a5261",
+      "at": [
+        "providence-day:[84].label"
+      ],
+      "t": "Fecha límite de solicitud para kindergarten"
+    },
+    {
+      "text": "The last day to apply for kindergarten.",
+      "of": "4eb39d72",
+      "at": [
+        "providence-day:[84].note"
+      ],
+      "t": "El último día para presentar la solicitud de kindergarten."
+    },
+    {
+      "text": "Jan 6, 2027",
+      "of": "262c520d",
+      "at": [
+        "providence-day:[84].values.carmel-christian"
+      ],
+      "t": "6 de enero de 2027"
+    },
+    {
+      "text": "first round, every grade; rolling after",
+      "of": "b28d593f",
+      "at": [
+        "providence-day:[84].subs.cannon"
+      ],
+      "t": "primera ronda, todos los grados; después admisión continua"
+    },
+    {
+      "text": "early deadline Dec 2, 2026, with $100 off the fee",
+      "of": "fb52c421",
+      "at": [
+        "providence-day:[84].subs.carmel-christian"
+      ],
+      "t": "fecha límite anticipada 2 de diciembre de 2026, con $100 de descuento en la cuota"
+    },
+    {
+      "text": "priority deadline; later applications still possible",
+      "of": "326a2872",
+      "at": [
+        "providence-day:[84].subs.charlotte-prep"
+      ],
+      "t": "fecha límite prioritaria; todavía se admiten solicitudes posteriores"
+    },
+    {
+      "text": "priority deadline",
+      "of": "281460ef",
+      "at": [
+        "providence-day:[84].subs.covenant-day",
+        "providence-day:[86].subs.charlotte-prep"
+      ],
+      "t": "fecha límite prioritaria"
+    },
+    {
+      "text": "priority date Feb 15, every grade",
+      "of": "5fdff724",
+      "at": [
+        "providence-day:[84].subs.gaston-day"
+      ],
+      "t": "fecha prioritaria 15 de febrero, todos los grados"
+    },
+    {
+      "text": "opens to the public Nov 16, 2026",
+      "of": "dba169c7",
+      "at": [
+        "providence-day:[84].subs.hickory-grove-christian",
+        "providence-day:[86].subs.hickory-grove-christian",
+        "providence-day:[88].subs.hickory-grove-christian"
+      ],
+      "t": "se abre al público el 16 de noviembre de 2026"
+    },
+    {
+      "text": "January 15 is the first-round date for every grade, printed the same each year. Supplemental application materials are due February 15, and later applications roll from March 16.",
+      "of": "233a7756",
+      "at": [
+        "providence-day:[84].quals.cannon.text"
+      ],
+      "t": "El 15 de enero es la fecha de primera ronda para todos los grados, publicada igual cada año. Los documentos complementarios de la solicitud vencen el 15 de febrero, y las solicitudes posteriores se revisan de forma continua desde el 16 de marzo."
+    },
+    {
+      "text": "Kindergarten applicants “must be five by July 31st” of the school year. After the deadline, the school still “accepts applications on a continuing basis,” as space allows.",
+      "of": "29d62d57",
+      "at": [
+        "providence-day:[84].quals.carmel-christian.text"
+      ],
+      "t": "Los aspirantes a kindergarten “deben tener cinco años al 31 de julio” del año escolar. Después de la fecha límite, la escuela todavía “acepta solicitudes de forma continua”, si hay plazas."
+    },
+    {
+      "text": "The application and $100 fee are due by this CAIS priority date, two weeks before grades 1–12. The teacher recommendation follows by Jan 15, 2027 and CAIS testing by Feb 1, 2027.",
+      "of": "7245afa8",
+      "at": [
+        "providence-day:[84].quals.charlotte-christian.text"
+      ],
+      "t": "La solicitud y la cuota de $100 vencen en esta fecha prioritaria de CAIS, dos semanas antes que los grados 1–12. La recomendación del maestro sigue antes del 15 de enero de 2027 y las pruebas de CAIS antes del 1 de febrero de 2027."
+    },
+    {
+      "text": "The application form and $100 fee are due by this date, two weeks ahead of grades 1–12. CAIS testing and the child’s classroom visit follow by Feb 1, 2027.",
+      "of": "ee7cb274",
+      "at": [
+        "providence-day:[84].quals.charlotte-country-day.text"
+      ],
+      "t": "El formulario de solicitud y la cuota de $100 vencen en esta fecha, dos semanas antes que los grados 1–12. Las pruebas de CAIS y la visita del niño al aula siguen antes del 1 de febrero de 2027."
+    },
+    {
+      "text": "The application is due by this date, thirteen days ahead of Grades 1–11. The school publishes no date for the rest of the file, so the portal checklist shows what is still due.",
+      "of": "21ec6e69",
+      "at": [
+        "providence-day:[84].quals.charlotte-latin.text"
+      ],
+      "t": "La solicitud vence en esta fecha, trece días antes que los grados 1–11. La escuela no publica ninguna fecha para el resto del expediente, así que la lista de pendientes del portal muestra lo que falta."
+    },
+    {
+      "text": "Apply in the FACTS portal and pay the $100 fee by this date; testing and the teacher recommendation are due February 1, 2027. Later applications “will be scheduled for a visit as slots become available.”",
+      "of": "3b0d4a30",
+      "at": [
+        "providence-day:[84].quals.charlotte-prep.text"
+      ],
+      "t": "Presente la solicitud en el portal FACTS y pague la cuota de $100 antes de esta fecha; las pruebas y la recomendación del maestro vencen el 1 de febrero de 2027. A las solicitudes posteriores “se les programará una visita a medida que haya horarios disponibles”."
+    },
+    {
+      "text": "The application and $100 fee are due by this priority date, two weeks ahead of grades 1–11. A child should be five by June 1, 2027 to apply for kindergarten.",
+      "of": "3d69e4f4",
+      "at": [
+        "providence-day:[84].quals.covenant-day.text"
+      ],
+      "t": "La solicitud y la cuota de $100 vencen en esta fecha prioritaria, dos semanas antes que los grados 1–11. Un niño debe tener cinco años al 1 de junio de 2027 para solicitar kindergarten."
+    },
+    {
+      "text": "Davidson Day’s admission pages do not give an application deadline for kindergarten. Its process page says first-round decisions come at the beginning of March.",
+      "of": "a90fa778",
+      "at": [
+        "providence-day:[84].quals.davidson-day.text"
+      ],
+      "t": "Las páginas de admisión de Davidson Day no dan una fecha límite de solicitud para kindergarten. Su página del proceso dice que las decisiones de la primera ronda llegan a principios de marzo."
+    },
+    {
+      "text": "Applications are reviewed as they arrive, while space lasts. The school recommends applying by February 15, printed the same every year, and kindergarten applicants should be 5 by August 15th.",
+      "of": "32343661",
+      "at": [
+        "providence-day:[84].quals.gaston-day.text"
+      ],
+      "t": "Las solicitudes se revisan a medida que llegan, mientras haya plazas. La escuela recomienda presentar la solicitud antes del 15 de febrero, fecha publicada igual cada año, y los aspirantes a kindergarten deben tener 5 años al 15 de agosto."
+    },
+    {
+      "text": "Church members, Early Education Center (EEC) students and siblings can apply from November 2, 2026. A child turning five by October 16 is eligible for Kindergarten (K5); admission then rolls as space allows.",
+      "of": "abeaa30d",
+      "at": [
+        "providence-day:[84].quals.hickory-grove-christian.text"
+      ],
+      "t": "Los miembros de la iglesia, los alumnos del Early Education Center (EEC) y los hermanos pueden presentar la solicitud desde el 2 de noviembre de 2026. Un niño que cumple cinco años antes del 16 de octubre puede entrar en Kindergarten (K5); después, la admisión es continua mientras haya plazas."
+    },
+    {
+      "text": "Applications in by this date get first-round review. The WPPSI-IV, the School Readiness Screening and the Classroom Visit are all due by Feb 1, 2027.",
+      "of": "12c99eff",
+      "at": [
+        "providence-day:[84].quals.providence-day.text"
+      ],
+      "t": "Las solicitudes recibidas antes de esta fecha entran en la revisión de la primera ronda. El WPPSI-IV, la evaluación de preparación escolar (School Readiness Screening) y la visita al aula (Classroom Visit) vencen el 1 de febrero de 2027."
+    },
+    {
+      "text": "The application and $100 fee are due through the FACTS portal, two weeks ahead of every other grade. Recommendations and WPPSI-IV testing are due February 1, 2027.",
+      "of": "6ca324da",
+      "at": [
+        "providence-day:[84].quals.trinity-episcopal.text"
+      ],
+      "t": "La solicitud y la cuota de $100 se presentan por el portal FACTS, dos semanas antes que todos los demás grados. Las recomendaciones y la prueba WPPSI-IV vencen el 1 de febrero de 2027."
+    },
+    {
+      "text": "Kindergarten decisions released",
+      "of": "7b07a245",
+      "at": [
+        "providence-day:[85].label"
+      ],
+      "t": "Publicación de decisiones para kindergarten"
+    },
+    {
+      "text": "Feb 23, 2027",
+      "of": "885cdbcc",
+      "at": [
+        "providence-day:[85].values.carmel-christian"
+      ],
+      "t": "23 de febrero de 2027"
+    },
+    {
+      "text": "for files complete by Feb 2",
+      "of": "b3686c2c",
+      "at": [
+        "providence-day:[85].subs.carmel-christian"
+      ],
+      "t": "para expedientes completos antes del 2 de febrero"
+    },
+    {
+      "text": "First-round decision letters are mailed on March 1. New-student enrollment contracts are then due online on March 15.",
+      "of": "8d56b7f9",
+      "at": [
+        "providence-day:[85].quals.cannon.text"
+      ],
+      "t": "Las cartas de decisión de la primera ronda se envían por correo el 1 de marzo. Después, los contratos de matriculación para alumnos nuevos vencen en línea el 15 de marzo."
+    },
+    {
+      "text": "Decisions begin February 23, 2027 for files complete by February 2, 2027. The family is “notified by email” after the Admissions Committee’s final review.",
+      "of": "bd19b943",
+      "at": [
+        "providence-day:[85].quals.carmel-christian.text"
+      ],
+      "t": "Las decisiones empiezan el 23 de febrero de 2027 para los expedientes completos antes del 2 de febrero de 2027. La familia es “notificada por correo electrónico” tras la revisión final del Admissions Committee."
+    },
+    {
+      "text": "The decision appears on the myCCS decision tab at 4 p.m., six weeks ahead of the grades 1–12 track. Families return the enrollment contract by noon on Mar 5, 2027.",
+      "of": "9c4f9ad3",
+      "at": [
+        "providence-day:[85].quals.charlotte-christian.text"
+      ],
+      "t": "La decisión aparece en la pestaña de decisiones de myCCS a las 4 p.m., seis semanas antes que el itinerario de los grados 1–12. Las familias devuelven el contrato de matriculación antes del mediodía del 5 de marzo de 2027."
+    },
+    {
+      "text": "Kindergarten hears back six weeks ahead of grades 1–12. The family’s response and the enrollment contract are due Mar 5, 2027.",
+      "of": "264a3435",
+      "at": [
+        "providence-day:[85].quals.charlotte-country-day.text"
+      ],
+      "t": "Kindergarten recibe respuesta seis semanas antes que los grados 1–12. La respuesta de la familia y el contrato de matriculación vencen el 5 de marzo de 2027."
+    },
+    {
+      "text": "Admission and financial aid award decisions both come on this notification day. The CAIS brochure the school links sets the enrollment contract due Mar 5, 2027.",
+      "of": "bde5a42e",
+      "at": [
+        "providence-day:[85].quals.charlotte-latin.text"
+      ],
+      "t": "Las decisiones de admisión y de ayuda financiera llegan las dos en este día de notificación. El folleto de CAIS que enlaza la escuela fija el vencimiento del contrato de matriculación el 5 de marzo de 2027."
+    },
+    {
+      "text": "Decisions are emailed at 4:00 p.m., six weeks before Grades 1–8. The enrollment contract and the $2,000 down payment are due by noon on March 5, 2027.",
+      "of": "437520f1",
+      "at": [
+        "providence-day:[85].quals.charlotte-prep.text"
+      ],
+      "t": "Las decisiones se envían por correo electrónico a las 4:00 p.m., seis semanas antes que los grados 1–8. El contrato de matriculación y el pago inicial de $2,000 vencen a mediodía del 5 de marzo de 2027."
+    },
+    {
+      "text": "Priority decisions are emailed at 4:00 p.m. The signed enrollment contract and the $1,000 deposit are due by noon on March 5, 2027.",
+      "of": "d524d0a8",
+      "at": [
+        "providence-day:[85].quals.covenant-day.text"
+      ],
+      "t": "Las decisiones prioritarias se envían por correo electrónico a las 4:00 p.m. El contrato de matriculación firmado y el depósito de $1,000 vencen a mediodía del 5 de marzo de 2027."
+    },
+    {
+      "text": "The school’s process page gives one decision line for every grade: “The first round of admission decisions are released at the beginning of March.” No exact date is printed.",
+      "of": "2f96b666",
+      "at": [
+        "providence-day:[85].quals.davidson-day.text"
+      ],
+      "t": "La página del proceso de la escuela da una sola línea de decisión para todos los grados: “La primera ronda de decisiones de admisión se publica a principios de marzo”. No se publica una fecha exacta."
+    },
+    {
+      "text": "No decision date is published. Once the file is complete and the child has had an on-campus readiness assessment, the Admissions Committee reviews it and sends the decision by mail.",
+      "of": "618b9b03",
+      "at": [
+        "providence-day:[85].quals.gaston-day.text"
+      ],
+      "t": "No se publica ninguna fecha de decisión. Una vez completo el expediente y hecha la evaluación de preparación del niño en el campus, el Admissions Committee lo revisa y envía la decisión por correo."
+    },
+    {
+      "text": "The decision is sent in writing and weighs testing, recommendations, the interview and behavior reports. Suspensions, expulsions or failed courses on record mean an automatic denial.",
+      "of": "93850cc3",
+      "at": [
+        "providence-day:[85].quals.hickory-grove-christian.text"
+      ],
+      "t": "La decisión se envía por escrito y tiene en cuenta las pruebas, las recomendaciones, la entrevista y los informes de conducta. Las suspensiones, expulsiones o materias reprobadas en el expediente suponen un rechazo automático."
+    },
+    {
+      "text": "First-round decisions release at 4:00 p.m. Any financial aid decision arrives inside the Enrollment Agreement, which is due with the deposit at noon on Mar 5, 2027.",
+      "of": "d02341fa",
+      "at": [
+        "providence-day:[85].quals.providence-day.text"
+      ],
+      "t": "Las decisiones de la primera ronda se publican a las 4:00 p.m. Cualquier decisión de ayuda financiera llega dentro del Enrollment Agreement, que vence junto con el depósito a mediodía del 5 de marzo de 2027."
+    },
+    {
+      "text": "Decisions are emailed on Friday, February 26, 2027, and no CAIS school requires a contract before March 5, 2027. Every family that finishes the process is invited to a Follow-Up Conference, whatever the outcome.",
+      "of": "0373a78d",
+      "at": [
+        "providence-day:[85].quals.trinity-episcopal.text"
+      ],
+      "t": "Las decisiones se envían por correo electrónico el viernes 26 de febrero de 2027, y ninguna escuela de CAIS exige un contrato antes del 5 de marzo de 2027. Toda familia que termina el proceso es invitada a una Follow-Up Conference, sea cual sea el resultado."
+    },
+    {
+      "text": "6th-grade application deadline",
+      "of": "267ea753",
+      "at": [
+        "providence-day:[86].label"
+      ],
+      "t": "Fecha límite de solicitud para 6.º grado"
+    },
+    {
+      "text": "The last day to apply to start middle school here.",
+      "of": "b1cb25ff",
+      "at": [
+        "providence-day:[86].note"
+      ],
+      "t": "El último día para presentar la solicitud para empezar aquí la escuela intermedia."
+    },
+    {
+      "text": "Feb 3, 2027",
+      "of": "8130a6ba",
+      "at": [
+        "providence-day:[86].values.carmel-christian",
+        "providence-day:[88].values.carmel-christian"
+      ],
+      "t": "3 de febrero de 2027"
+    },
+    {
+      "text": "Jan 15, 2027",
+      "of": "b1671085",
+      "at": [
+        "providence-day:[86].values.charlotte-christian",
+        "providence-day:[86].values.charlotte-country-day",
+        "providence-day:[86].values.charlotte-latin",
+        "providence-day:[86].values.charlotte-prep",
+        "providence-day:[86].values.covenant-day",
+        "providence-day:[86].values.providence-day",
+        "providence-day:[86].values.trinity-episcopal",
+        "providence-day:[88].values.charlotte-christian",
+        "providence-day:[88].values.charlotte-country-day",
+        "providence-day:[88].values.charlotte-latin",
+        "providence-day:[88].values.covenant-day",
+        "providence-day:[88].values.providence-day"
+      ],
+      "t": "15 de enero de 2027"
+    },
+    {
+      "text": "first round; rolling after",
+      "of": "1d56cbcd",
+      "at": [
+        "providence-day:[86].subs.cannon",
+        "providence-day:[88].subs.cannon"
+      ],
+      "t": "primera ronda; después admisión continua"
+    },
+    {
+      "text": "priority deadline; rolling after",
+      "of": "b7e5d0eb",
+      "at": [
+        "providence-day:[86].subs.covenant-day",
+        "providence-day:[88].subs.covenant-day"
+      ],
+      "t": "fecha límite prioritaria; después admisión continua"
+    },
+    {
+      "text": "priority date Feb 15",
+      "of": "690d7168",
+      "at": [
+        "providence-day:[86].subs.gaston-day",
+        "providence-day:[88].subs.gaston-day"
+      ],
+      "t": "fecha prioritaria 15 de febrero"
+    },
+    {
+      "text": "Applications received by January 15, a date Cannon prints the same every year, are part of first-round decisions. Later ones are processed on a rolling basis beginning March 16.",
+      "of": "c2032c46",
+      "at": [
+        "providence-day:[86].quals.cannon.text"
+      ],
+      "t": "Las solicitudes recibidas antes del 15 de enero, fecha que Cannon publica igual cada año, entran en las decisiones de la primera ronda. Las posteriores se tramitan de forma continua a partir del 16 de marzo."
+    },
+    {
+      "text": "February 3, 2027 is the one deadline for grades 1–12. After it, the school “accepts applications on a continuing basis,” and acceptances depend on available space.",
+      "of": "107d10da",
+      "at": [
+        "providence-day:[86].quals.carmel-christian.text"
+      ],
+      "t": "El 3 de febrero de 2027 es la única fecha límite para los grados 1–12. Después, la escuela “acepta solicitudes de forma continua”, y las admisiones dependen de las plazas disponibles."
+    },
+    {
+      "text": "This CAIS priority date covers the application and $100 fee; the questionnaire, recommendations, records and ISEE scores are due Feb 26, 2027. After that, admissions roll where the grade has space.",
+      "of": "17b2578e",
+      "at": [
+        "providence-day:[86].quals.charlotte-christian.text"
+      ],
+      "t": "Esta fecha prioritaria de CAIS cubre la solicitud y la cuota de $100; el cuestionario, las recomendaciones, los expedientes y los resultados del ISEE vencen el 26 de febrero de 2027. Después, la admisión es continua en los grados que tengan plazas."
+    },
+    {
+      "text": "The application form and $100 fee are due by this date. The ISEE, the faculty meeting and supporting materials follow by Feb 26, 2027, and grade 6 attends the Bissell campus.",
+      "of": "e0ad94cf",
+      "at": [
+        "providence-day:[86].quals.charlotte-country-day.text"
+      ],
+      "t": "El formulario de solicitud y la cuota de $100 vencen en esta fecha. El ISEE, la reunión con un docente y los documentos complementarios siguen antes del 26 de febrero de 2027, y el 6.º grado asiste al campus Bissell."
+    },
+    {
+      "text": "This is the deadline for Grades 1–11. The ISEE and all file material are due Feb 26, 2027, and sixth grade is a year the school “naturally expand[s]” in.",
+      "of": "30be33c3",
+      "at": [
+        "providence-day:[86].quals.charlotte-latin.text"
+      ],
+      "t": "Esta es la fecha límite para los grados 1–11. El ISEE y todo el material del expediente vencen el 26 de febrero de 2027, y el sexto grado es un año en el que la escuela “crece de forma natural”."
+    },
+    {
+      "text": "Apply in the FACTS portal and pay the $100 fee by this priority date. Recommendations, ISEE results and transcripts are due February 26, 2027.",
+      "of": "0b47449f",
+      "at": [
+        "providence-day:[86].quals.charlotte-prep.text"
+      ],
+      "t": "Presente la solicitud en el portal FACTS y pague la cuota de $100 antes de esta fecha prioritaria. Las recomendaciones, los resultados del ISEE y los expedientes académicos vencen el 26 de febrero de 2027."
+    },
+    {
+      "text": "The application and $100 fee are due by this priority date, and ISEE scores must be submitted by February 26, 2027. A later application gets no shadow visit or interview until priority decisions finish April 9.",
+      "of": "3dc230c1",
+      "at": [
+        "providence-day:[86].quals.covenant-day.text",
+        "providence-day:[88].quals.covenant-day.text"
+      ],
+      "t": "La solicitud y la cuota de $100 vencen en esta fecha prioritaria, y los resultados del ISEE deben enviarse antes del 26 de febrero de 2027. Una solicitud posterior no tiene jornada de acompañamiento ni entrevista hasta que terminan las decisiones prioritarias, el 9 de abril."
+    },
+    {
+      "text": "Davidson Day’s admission pages do not give an application deadline for 6th grade. Its process page says first-round decisions come at the beginning of March.",
+      "of": "9f1d36e9",
+      "at": [
+        "providence-day:[86].quals.davidson-day.text"
+      ],
+      "t": "Las páginas de admisión de Davidson Day no dan una fecha límite de solicitud para 6.º grado. Su página del proceso dice que las decisiones de la primera ronda llegan a principios de marzo."
+    },
+    {
+      "text": "The same rolling review and February 15 recommendation cover every division. The date carries no year and stays the same from year to year.",
+      "of": "d221af8f",
+      "at": [
+        "providence-day:[86].quals.gaston-day.text"
+      ],
+      "t": "La misma revisión continua y la misma recomendación del 15 de febrero valen para todas las divisiones. La fecha no lleva año y se mantiene igual de un año a otro."
+    },
+    {
+      "text": "Church members, Early Education Center (EEC) students and siblings can apply from November 2, 2026. Testing is scheduled only after all four recommendations and the records arrive, so the forms set the pace.",
+      "of": "d78fbfa6",
+      "at": [
+        "providence-day:[86].quals.hickory-grove-christian.text"
+      ],
+      "t": "Los miembros de la iglesia, los alumnos del Early Education Center (EEC) y los hermanos pueden presentar la solicitud desde el 2 de noviembre de 2026. Las pruebas se programan solo cuando llegan las cuatro recomendaciones y los expedientes, así que los formularios marcan el ritmo."
+    },
+    {
+      "text": "Applications in by this date get first-round review, with materials and the ISEE due Feb 26, 2027. Later applications are reviewed on a rolling basis for any remaining seats.",
+      "of": "a613c751",
+      "at": [
+        "providence-day:[86].quals.providence-day.text"
+      ],
+      "t": "Las solicitudes recibidas antes de esta fecha entran en la revisión de la primera ronda, con los documentos y el ISEE para el 26 de febrero de 2027. Las solicitudes posteriores se revisan de forma continua para las plazas que queden."
+    },
+    {
+      "text": "The application and $100 fee are due through the FACTS portal. Two teacher recommendations (English and math), the transcript and ISEE scores are due February 26, 2027.",
+      "of": "3060df95",
+      "at": [
+        "providence-day:[86].quals.trinity-episcopal.text"
+      ],
+      "t": "La solicitud y la cuota de $100 se presentan por el portal FACTS. Dos recomendaciones de maestros (inglés y matemáticas), el expediente académico y los resultados del ISEE vencen el 26 de febrero de 2027."
+    },
+    {
+      "text": "6th-grade decisions released",
+      "of": "50a2966b",
+      "at": [
+        "providence-day:[87].label"
+      ],
+      "t": "Publicación de decisiones para 6.º grado"
+    },
+    {
+      "text": "Mar 16, 2027",
+      "of": "a5b06367",
+      "at": [
+        "providence-day:[87].values.carmel-christian",
+        "providence-day:[89].values.carmel-christian"
+      ],
+      "t": "16 de marzo de 2027"
+    },
+    {
+      "text": "Apr 9, 2027",
+      "of": "deb16d0c",
+      "at": [
+        "providence-day:[87].values.charlotte-christian",
+        "providence-day:[87].values.charlotte-country-day",
+        "providence-day:[87].values.charlotte-latin",
+        "providence-day:[87].values.charlotte-prep",
+        "providence-day:[87].values.covenant-day",
+        "providence-day:[87].values.providence-day",
+        "providence-day:[87].values.trinity-episcopal",
+        "providence-day:[89].values.charlotte-christian",
+        "providence-day:[89].values.charlotte-country-day",
+        "providence-day:[89].values.charlotte-latin",
+        "providence-day:[89].values.covenant-day",
+        "providence-day:[89].values.providence-day"
+      ],
+      "t": "9 de abril de 2027"
+    },
+    {
+      "text": "for files complete by Mar 2",
+      "of": "c33b3189",
+      "at": [
+        "providence-day:[87].subs.carmel-christian",
+        "providence-day:[89].subs.carmel-christian"
+      ],
+      "t": "para expedientes completos antes del 2 de marzo"
+    },
+    {
+      "text": "Cannon mails its first round of decision letters on March 1. Families who accept submit the enrollment contract online by March 15.",
+      "of": "f2760b2d",
+      "at": [
+        "providence-day:[87].quals.cannon.text"
+      ],
+      "t": "Cannon envía por correo su primera ronda de cartas de decisión el 1 de marzo. Las familias que aceptan presentan en línea el contrato de matriculación antes del 15 de marzo."
+    },
+    {
+      "text": "Decisions begin on this date for files complete by March 2, 2027. The family is “notified by email” after the Admissions Committee’s final review.",
+      "of": "01fa20a3",
+      "at": [
+        "providence-day:[87].quals.carmel-christian.text",
+        "providence-day:[89].quals.carmel-christian.text"
+      ],
+      "t": "Las decisiones empiezan en esta fecha para los expedientes completos antes del 2 de marzo de 2027. La familia es “notificada por correo electrónico” tras la revisión final del Admissions Committee."
+    },
+    {
+      "text": "Decisions post to the myCCS decision tab at 4 p.m., and the enrollment contract is due by noon on Apr 16, 2027. A sibling of a JK or K applicant hears on Feb 26, 2027 instead.",
+      "of": "e4cd6c1b",
+      "at": [
+        "providence-day:[87].quals.charlotte-christian.text",
+        "providence-day:[89].quals.charlotte-christian.text"
+      ],
+      "t": "Las decisiones se publican en la pestaña de decisiones de myCCS a las 4 p.m., y el contrato de matriculación vence a mediodía del 16 de abril de 2027. Un hermano de un aspirante a JK o K recibe respuesta el 26 de febrero de 2027."
+    },
+    {
+      "text": "Decisions come out on this date, and the family’s response and enrollment contract are due Apr 16, 2027. Any financial aid award is sent with the contract.",
+      "of": "b9eb61cf",
+      "at": [
+        "providence-day:[87].quals.charlotte-country-day.text"
+      ],
+      "t": "Las decisiones salen en esta fecha, y la respuesta de la familia y el contrato de matriculación vencen el 16 de abril de 2027. Cualquier beca de ayuda financiera se envía junto con el contrato."
+    },
+    {
+      "text": "This is the school’s “Grades 1-11 notification day,” and financial aid award decisions come the same day. No enrollment contract due date is published, so families ask admissions.",
+      "of": "15ef96ad",
+      "at": [
+        "providence-day:[87].quals.charlotte-latin.text"
+      ],
+      "t": "Este es el “día de notificación de los grados 1-11” de la escuela, y las decisiones de ayuda financiera llegan el mismo día. No se publica una fecha de vencimiento del contrato de matriculación, así que las familias preguntan a admisiones."
+    },
+    {
+      "text": "Decisions are emailed at 4:00 p.m. The enrollment contract and the $2,000 down payment are due by noon on April 16, 2027.",
+      "of": "c2db1a46",
+      "at": [
+        "providence-day:[87].quals.charlotte-prep.text"
+      ],
+      "t": "Las decisiones se envían por correo electrónico a las 4:00 p.m. El contrato de matriculación y el pago inicial de $2,000 vencen a mediodía del 16 de abril de 2027."
+    },
+    {
+      "text": "Priority decisions are emailed at 4:00 p.m. The signed enrollment contract and the $1,000 deposit are due by noon on April 16, 2027.",
+      "of": "f8a2de6b",
+      "at": [
+        "providence-day:[87].quals.covenant-day.text",
+        "providence-day:[89].quals.covenant-day.text"
+      ],
+      "t": "Las decisiones prioritarias se envían por correo electrónico a las 4:00 p.m. El contrato de matriculación firmado y el depósito de $1,000 vencen a mediodía del 16 de abril de 2027."
+    },
+    {
+      "text": "First-round decisions for every grade are released at the beginning of March. Families who enroll then pay a deposit, which the school drafts from the bank account on file.",
+      "of": "85ee23f1",
+      "at": [
+        "providence-day:[87].quals.davidson-day.text"
+      ],
+      "t": "Las decisiones de la primera ronda para todos los grados se publican a principios de marzo. Las familias que matriculan entonces pagan un depósito, que la escuela carga en la cuenta bancaria registrada."
+    },
+    {
+      "text": "No decision date is given for Middle School. Once the file is complete, the Admissions Committee reviews it, and “notification of admission will be sent by mail.”",
+      "of": "cee3c994",
+      "at": [
+        "providence-day:[87].quals.gaston-day.text"
+      ],
+      "t": "No se da fecha de decisión para Middle School. Una vez completo el expediente, el Admissions Committee lo revisa y “la notificación de admisión se enviará por correo”."
+    },
+    {
+      "text": "The decision is sent in writing after testing and the family interview. It weighs grades, recommendation letters, behavior and tests, and a suspension, expulsion or failed course means automatic denial.",
+      "of": "f662263d",
+      "at": [
+        "providence-day:[87].quals.hickory-grove-christian.text"
+      ],
+      "t": "La decisión se envía por escrito después de las pruebas y la entrevista familiar. Tiene en cuenta las calificaciones, las cartas de recomendación, la conducta y las pruebas, y una suspensión, una expulsión o una materia reprobada supone un rechazo automático."
+    },
+    {
+      "text": "First-round decisions release at 4:00 p.m. The signed contract and $2,500 deposit are due at noon on Apr 16, 2027 to secure the seat.",
+      "of": "88a29e3c",
+      "at": [
+        "providence-day:[87].quals.providence-day.text"
+      ],
+      "t": "Las decisiones de la primera ronda se publican a las 4:00 p.m. El contrato firmado y el depósito de $2,500 vencen a mediodía del 16 de abril de 2027 para asegurar la plaza."
+    },
+    {
+      "text": "Decisions are emailed on Friday, April 9, 2027. Every family that finishes the process, admitted or not, is invited to a Follow-Up Conference with the admission team.",
+      "of": "8b68643f",
+      "at": [
+        "providence-day:[87].quals.trinity-episcopal.text"
+      ],
+      "t": "Las decisiones se envían por correo electrónico el viernes 9 de abril de 2027. Toda familia que termina el proceso, admitida o no, es invitada a una Follow-Up Conference con el equipo de admisión."
+    },
+    {
+      "text": "9th-grade application deadline",
+      "of": "bb008f80",
+      "at": [
+        "providence-day:[88].label"
+      ],
+      "t": "Fecha límite de solicitud para 9.º grado"
+    },
+    {
+      "text": "The last day to apply to start high school here.",
+      "of": "d3deac3c",
+      "at": [
+        "providence-day:[88].note"
+      ],
+      "t": "El último día para presentar la solicitud para empezar aquí la secundaria."
+    },
+    {
+      "text": "End of Feb 2027",
+      "of": "e54905b7",
+      "at": [
+        "providence-day:[88].values.charlotte-catholic"
+      ],
+      "t": "Fin de febrero de 2027"
+    },
+    {
+      "text": "priority round for all MACS schools; rolling after",
+      "of": "e96ddc94",
+      "at": [
+        "providence-day:[88].subs.charlotte-catholic"
+      ],
+      "t": "ronda prioritaria para todas las escuelas de MACS; después admisión continua"
+    },
+    {
+      "text": "January 15 is the first-round date, printed the same each year for every grade. Applications after it are processed on a rolling basis beginning March 16, “space permitting.”",
+      "of": "04e63d47",
+      "at": [
+        "providence-day:[88].quals.cannon.text"
+      ],
+      "t": "El 15 de enero es la fecha de primera ronda, publicada igual cada año para todos los grados. Las solicitudes posteriores se tramitan de forma continua a partir del 16 de marzo, “si hay plazas”."
+    },
+    {
+      "text": "February 3, 2027 is the one deadline for grades 1–12. Later applications are still taken “on a continuing basis,” and acceptances depend on available space.",
+      "of": "347fb6b2",
+      "at": [
+        "providence-day:[88].quals.carmel-christian.text"
+      ],
+      "t": "El 3 de febrero de 2027 es la única fecha límite para los grados 1–12. Las solicitudes posteriores todavía se aceptan “de forma continua”, y las admisiones dependen de las plazas disponibles."
+    },
+    {
+      "text": "Mecklenburg Area Catholic Schools (MACS) runs admissions for the school. Files complete, checklist included, by the last day of February 2027 are in the priority round; later ones are reviewed on a rolling basis.",
+      "of": "d47b7f68",
+      "at": [
+        "providence-day:[88].quals.charlotte-catholic.text"
+      ],
+      "t": "Mecklenburg Area Catholic Schools (MACS) gestiona las admisiones de la escuela. Los expedientes completos, lista de pendientes incluida, antes del último día de febrero de 2027 entran en la ronda prioritaria; los posteriores se revisan de forma continua."
+    },
+    {
+      "text": "The application and $100 fee are due by this CAIS priority date; the rest of the file is due Feb 26, 2027. Then the school “maintains rolling admissions where grade level space permits.”",
+      "of": "e3a7c4e9",
+      "at": [
+        "providence-day:[88].quals.charlotte-christian.text"
+      ],
+      "t": "La solicitud y la cuota de $100 vencen en esta fecha prioritaria de CAIS; el resto del expediente vence el 26 de febrero de 2027. Después, la escuela “mantiene la admisión continua mientras haya plazas en el grado”."
+    },
+    {
+      "text": "The application form and $100 fee are due by this date. The ISEE, the faculty meeting and supporting materials follow by Feb 26, 2027, and grade 9 attends the Cannon campus.",
+      "of": "9545b13f",
+      "at": [
+        "providence-day:[88].quals.charlotte-country-day.text"
+      ],
+      "t": "El formulario de solicitud y la cuota de $100 vencen en esta fecha. El ISEE, la reunión con un docente y los documentos complementarios siguen antes del 26 de febrero de 2027, y el 9.º grado asiste al campus Cannon."
+    },
+    {
+      "text": "This date covers Grades 9–11; the school’s dates list names no deadline for Grade 12. The ISEE and all file material are due Feb 26, 2027.",
+      "of": "74e63ee4",
+      "at": [
+        "providence-day:[88].quals.charlotte-latin.text"
+      ],
+      "t": "Esta fecha cubre los grados 9–11; la lista de fechas de la escuela no da ninguna fecha límite para el grado 12. El ISEE y todo el material del expediente vencen el 26 de febrero de 2027."
+    },
+    {
+      "text": "Davidson Day’s admission pages do not give an application deadline for 9th grade. Its process page says first-round decisions come at the beginning of March.",
+      "of": "1e3b7c06",
+      "at": [
+        "providence-day:[88].quals.davidson-day.text"
+      ],
+      "t": "Las páginas de admisión de Davidson Day no dan una fecha límite de solicitud para 9.º grado. Su página del proceso dice que las decisiones de la primera ronda llegan a principios de marzo."
+    },
+    {
+      "text": "Upper School applications are reviewed “on a rolling basis, depending on available space.” February 15 is a recommended date, printed the same every year, not a cutoff.",
+      "of": "6916a727",
+      "at": [
+        "providence-day:[88].quals.gaston-day.text"
+      ],
+      "t": "Las solicitudes de Upper School se revisan “de forma continua, según las plazas disponibles”. El 15 de febrero es una fecha recomendada, publicada igual cada año, no un cierre."
+    },
+    {
+      "text": "Church members, Early Education Center (EEC) students and siblings can apply from November 2, 2026. High school adds a required shadow day and a placement test, both after the forms arrive.",
+      "of": "7e1df6f2",
+      "at": [
+        "providence-day:[88].quals.hickory-grove-christian.text"
+      ],
+      "t": "Los miembros de la iglesia, los alumnos del Early Education Center (EEC) y los hermanos pueden presentar la solicitud desde el 2 de noviembre de 2026. En secundaria se añaden una jornada de acompañamiento obligatoria y una prueba de ubicación, ambas después de que lleguen los formularios."
+    },
+    {
+      "text": "Applications in by this date get first-round review, with the ISEE, recommendations and interviews due Feb 26, 2027. Later applications are reviewed on a rolling basis for any remaining seats.",
+      "of": "00824097",
+      "at": [
+        "providence-day:[88].quals.providence-day.text"
+      ],
+      "t": "Las solicitudes recibidas antes de esta fecha entran en la revisión de la primera ronda, con el ISEE, las recomendaciones y las entrevistas para el 26 de febrero de 2027. Las solicitudes posteriores se revisan de forma continua para las plazas que queden."
+    },
+    {
+      "text": "9th-grade decisions released",
+      "of": "92465dd0",
+      "at": [
+        "providence-day:[89].label"
+      ],
+      "t": "Publicación de decisiones para 9.º grado"
+    },
+    {
+      "text": "Mar 15",
+      "of": "c2f83e0f",
+      "at": [
+        "providence-day:[89].values.charlotte-catholic"
+      ],
+      "t": "15 de marzo"
+    },
+    {
+      "text": "by email, 2027 priority round",
+      "of": "7f6de893",
+      "at": [
+        "providence-day:[89].subs.charlotte-catholic"
+      ],
+      "t": "por correo electrónico, ronda prioritaria de 2027"
+    },
+    {
+      "text": "First-round decision letters are mailed on March 1. Accepted families then have until March 15 to submit the new-student enrollment contract online.",
+      "of": "13600aba",
+      "at": [
+        "providence-day:[89].quals.cannon.text"
+      ],
+      "t": "Las cartas de decisión de la primera ronda se envían por correo el 1 de marzo. Las familias aceptadas tienen hasta el 15 de marzo para presentar en línea el contrato de matriculación para alumnos nuevos."
+    },
+    {
+      "text": "MACS emails priority-round decisions on March 15. Families who accept then submit a non-refundable enrollment deposit to hold the seat.",
+      "of": "5dff3de2",
+      "at": [
+        "providence-day:[89].quals.charlotte-catholic.text"
+      ],
+      "t": "MACS envía por correo electrónico las decisiones de la ronda prioritaria el 15 de marzo. Las familias que aceptan pagan entonces un depósito de matriculación no reembolsable para reservar la plaza."
+    },
+    {
+      "text": "Families have one week to respond: the response and enrollment contract are due Apr 16, 2027. Any financial aid award arrives with the contract.",
+      "of": "250328d8",
+      "at": [
+        "providence-day:[89].quals.charlotte-country-day.text"
+      ],
+      "t": "Las familias tienen una semana para responder: la respuesta y el contrato de matriculación vencen el 16 de abril de 2027. Cualquier beca de ayuda financiera llega con el contrato."
+    },
+    {
+      "text": "This notification day covers Grades 9–11, and financial aid award decisions come the same day. No date is published for Grade 12, and no contract due date is published.",
+      "of": "c03c560f",
+      "at": [
+        "providence-day:[89].quals.charlotte-latin.text"
+      ],
+      "t": "Este día de notificación cubre los grados 9–11, y las decisiones de ayuda financiera llegan el mismo día. No se publica ninguna fecha para el grado 12 ni una fecha de vencimiento del contrato."
+    },
+    {
+      "text": "First-round decisions for every grade are released at the beginning of March. The school does not print an exact date or say whether later rounds follow.",
+      "of": "23a49999",
+      "at": [
+        "providence-day:[89].quals.davidson-day.text"
+      ],
+      "t": "Las decisiones de la primera ronda para todos los grados se publican a principios de marzo. La escuela no publica una fecha exacta ni dice si hay rondas posteriores."
+    },
+    {
+      "text": "Gaston Day gives no decision date for Upper School. After the Admissions Committee reviews a complete file, “notification of admission will be sent by mail.”",
+      "of": "616fad61",
+      "at": [
+        "providence-day:[89].quals.gaston-day.text"
+      ],
+      "t": "Gaston Day no da fecha de decisión para Upper School. Después de que el Admissions Committee revisa un expediente completo, “la notificación de admisión se enviará por correo”."
+    },
+    {
+      "text": "The decision is sent in writing, with no fixed date. Any suspensions, expulsions or failed courses on record mean an automatic denial, which matters most with a long high school transcript.",
+      "of": "fa67abef",
+      "at": [
+        "providence-day:[89].quals.hickory-grove-christian.text"
+      ],
+      "t": "La decisión se envía por escrito, sin fecha fija. Cualquier suspensión, expulsión o materia reprobada en el expediente supone un rechazo automático, lo que pesa más con un expediente largo de secundaria."
+    },
+    {
+      "text": "First-round decisions release at 4:00 p.m. The signed contract and $2,500 deposit are due at noon on Apr 16, 2027, and any aid decision arrives inside the Enrollment Agreement.",
+      "of": "3c601522",
+      "at": [
+        "providence-day:[89].quals.providence-day.text"
+      ],
+      "t": "Las decisiones de la primera ronda se publican a las 4:00 p.m. El contrato firmado y el depósito de $2,500 vencen a mediodía del 16 de abril de 2027, y cualquier decisión de ayuda llega dentro del Enrollment Agreement."
+    },
+    {
+      "text": "Application fee",
+      "of": "b01f638d",
+      "at": [
+        "providence-day:[90].label"
+      ],
+      "t": "Cuota de solicitud"
+    },
+    {
+      "text": "Paid when you apply.",
+      "of": "21e5a568",
+      "at": [
+        "providence-day:[90].note"
+      ],
+      "t": "Se paga al presentar la solicitud."
+    },
+    {
+      "text": "$95",
+      "of": "e286a8d1",
+      "at": [
+        "providence-day:[90].values.cannon"
+      ],
+      "t": "$95"
+    },
+    {
+      "text": "$250",
+      "of": "a98d0546",
+      "at": [
+        "providence-day:[90].values.carmel-christian"
+      ],
+      "t": "$250"
+    },
+    {
+      "text": "$120",
+      "of": "2a17a2a4",
+      "at": [
+        "providence-day:[90].values.charlotte-catholic"
+      ],
+      "t": "$120"
+    },
+    {
+      "text": "$100",
+      "of": "961cc9d6",
+      "at": [
+        "providence-day:[90].values.charlotte-christian",
+        "providence-day:[90].values.charlotte-country-day",
+        "providence-day:[90].values.charlotte-prep",
+        "providence-day:[90].values.covenant-day",
+        "providence-day:[90].values.davidson-day",
+        "providence-day:[90].values.trinity-episcopal"
+      ],
+      "t": "$100"
+    },
+    {
+      "text": "$75",
+      "of": "5e78617b",
+      "at": [
+        "providence-day:[90].values.gaston-day"
+      ],
+      "t": "$75"
+    },
+    {
+      "text": "$300",
+      "of": "b8ee2fe0",
+      "at": [
+        "providence-day:[90].values.hickory-grove-christian",
+        "providence-day:[91].values.charlotte-country-day",
+        "providence-day:[91].values.charlotte-latin",
+        "providence-day:[91].values.charlotte-prep",
+        "providence-day:[91].values.trinity-episcopal"
+      ],
+      "t": "$300"
+    },
+    {
+      "text": "$100 off for kindergarten by the early deadline",
+      "of": "c9142667",
+      "at": [
+        "providence-day:[90].subs.carmel-christian"
+      ],
+      "t": "$100 de descuento para kindergarten antes de la fecha límite anticipada"
+    },
+    {
+      "text": "per student",
+      "of": "aacf32a7",
+      "at": [
+        "providence-day:[90].subs.charlotte-catholic"
+      ],
+      "t": "por estudiante"
+    },
+    {
+      "text": "$550 from Jun 1, 2027",
+      "of": "24709066",
+      "at": [
+        "providence-day:[90].subs.hickory-grove-christian"
+      ],
+      "t": "$550 a partir del 1 de junio de 2027"
+    },
+    {
+      "text": "The fee is “nonrefundable” and is sent with the online enrollment application. It is the same for every grade.",
+      "of": "a6e7e914",
+      "at": [
+        "providence-day:[90].quals.cannon.text"
+      ],
+      "t": "La cuota “no es reembolsable” y se envía con la solicitud de matrícula en línea. Es la misma para todos los grados."
+    },
+    {
+      "text": "The fee is “non-refundable” and paid when the online application is submitted. It covers on-campus admissions testing; the $100 early discount is for kindergarten applications by December 2, 2026.",
+      "of": "faebe022",
+      "at": [
+        "providence-day:[90].quals.carmel-christian.text"
+      ],
+      "t": "La cuota “no es reembolsable” y se paga al enviar la solicitud en línea. Cubre las pruebas de admisión en el campus; el descuento anticipado de $100 es para las solicitudes de kindergarten presentadas antes del 2 de diciembre de 2026."
+    },
+    {
+      "text": "The $120 fee is paid when applying through MACS, the Charlotte diocese’s school system. It covers the cost of reviewing a new application.",
+      "of": "31eb0087",
+      "at": [
+        "providence-day:[90].quals.charlotte-catholic.text"
+      ],
+      "t": "La cuota de $120 se paga al presentar la solicitud a través de MACS, el sistema escolar de la diócesis de Charlotte. Cubre el costo de revisar una solicitud nueva."
+    },
+    {
+      "text": "The fee is paid with the application, for each child, and is not refunded. It is separate from the $65 fee for the Clarity financial aid application.",
+      "of": "1a37ca3d",
+      "at": [
+        "providence-day:[90].quals.charlotte-christian.text"
+      ],
+      "t": "La cuota se paga con la solicitud, por cada niño, y no se reembolsa. Es aparte de la cuota de $65 de la solicitud de ayuda financiera de Clarity."
+    },
+    {
+      "text": "The school says “A $100 fee is required as part of your child’s application,” so it is paid when applying. It is separate from the $300 CAIS testing fee for JK–Grade 4.",
+      "of": "4b6adfee",
+      "at": [
+        "providence-day:[90].quals.charlotte-country-day.text"
+      ],
+      "t": "La escuela dice que “Se requiere una cuota de $100 como parte de la solicitud de su hijo”, así que se paga al presentar la solicitud. Es aparte de la cuota de $300 de las pruebas de CAIS para JK–grado 4."
+    },
+    {
+      "text": "The school’s public admissions pages do not list an application fee. The application’s requirements appear in the Finalsite Enrollment portal once a family creates a profile.",
+      "of": "3f45d372",
+      "at": [
+        "providence-day:[90].quals.charlotte-latin.text"
+      ],
+      "t": "Las páginas públicas de admisiones de la escuela no indican una cuota de solicitud. Los requisitos de la solicitud aparecen en el portal Finalsite Enrollment cuando la familia crea un perfil."
+    },
+    {
+      "text": "Paid in the FACTS admissions portal when you start the application. It is non-refundable and the same for every grade.",
+      "of": "f35e3f28",
+      "at": [
+        "providence-day:[90].quals.charlotte-prep.text"
+      ],
+      "t": "Se paga en el portal de admisiones FACTS al iniciar la solicitud. No es reembolsable y es la misma para todos los grados."
+    },
+    {
+      "text": "Paid through the FACTS/RenWeb portal with the online application, at every grade. It is non-refundable and charged per application.",
+      "of": "9f4f33fc",
+      "at": [
+        "providence-day:[90].quals.covenant-day.text"
+      ],
+      "t": "Se paga a través del portal FACTS/RenWeb con la solicitud en línea, en todos los grados. No es reembolsable y se cobra por solicitud."
+    },
+    {
+      "text": "The fee is sent with the application, which comes after the family’s first meeting and tour with the admission team. The school does not say whether it is refunded.",
+      "of": "a5e71452",
+      "at": [
+        "providence-day:[90].quals.davidson-day.text"
+      ],
+      "t": "La cuota se envía con la solicitud, que llega después de la primera reunión y la visita guiada de la familia con el equipo de admisión. La escuela no dice si se reembolsa."
+    },
+    {
+      "text": "“An application fee of $75 is required” for every division. Applying for financial aid through Clarity has its own separate $65 fee.",
+      "of": "a53299e1",
+      "at": [
+        "providence-day:[90].quals.gaston-day.text"
+      ],
+      "t": "“Se requiere una cuota de solicitud de $75” para todas las divisiones. Solicitar ayuda financiera a través de Clarity tiene su propia cuota aparte de $65."
+    },
+    {
+      "text": "Paid when you apply in the FACTS portal for applications made from November 2, 2026 through May 31, 2027. It is non-refundable and is not applied toward tuition.",
+      "of": "02140fb6",
+      "at": [
+        "providence-day:[90].quals.hickory-grove-christian.text"
+      ],
+      "t": "Se paga al presentar la solicitud en el portal FACTS para las solicitudes hechas desde el 2 de noviembre de 2026 hasta el 31 de mayo de 2027. No es reembolsable y no se abona a la matrícula."
+    },
+    {
+      "text": "The school’s admissions pages say a fee is paid with the application but do not list the amount. Families can confirm it with the admissions office at 704-887-6000.",
+      "of": "012b713e",
+      "at": [
+        "providence-day:[90].quals.providence-day.text"
+      ],
+      "t": "Las páginas de admisiones de la escuela dicen que se paga una cuota con la solicitud, pero no indican el monto. Las familias pueden confirmarlo con la oficina de admisiones en el 704-887-6000."
+    },
+    {
+      "text": "Instructions for paying the fee arrive after you click submit in your FACTS admission account. Families applying for financial support should contact the Admission Office before they submit.",
+      "of": "9a6c7e34",
+      "at": [
+        "providence-day:[90].quals.trinity-episcopal.text"
+      ],
+      "t": "Las instrucciones para pagar la cuota llegan después de hacer clic en enviar en su cuenta de admisión de FACTS. Las familias que solicitan ayuda económica deben contactar con la Admission Office antes de enviarla."
+    },
+    {
+      "text": "Testing fee",
+      "of": "50d33e3f",
+      "at": [
+        "providence-day:[91].label"
+      ],
+      "t": "Cuota de las pruebas"
+    },
+    {
+      "text": "A separate fee for the admission test, often paid to an outside tester.",
+      "of": "49c67132",
+      "at": [
+        "providence-day:[91].note"
+      ],
+      "t": "Una cuota aparte para la prueba de admisión, que a menudo se paga a un evaluador externo."
+    },
+    {
+      "text": "None",
+      "of": "304ff7fb",
+      "at": [
+        "providence-day:[91].values.carmel-christian",
+        "providence-day:[93].values.charlotte-prep",
+        "providence-day:[96].values.charlotte-catholic"
+      ],
+      "t": "Ninguna"
+    },
+    {
+      "text": "Paid to the tester",
+      "of": "e85d71be",
+      "at": [
+        "providence-day:[91].values.charlotte-christian",
+        "providence-day:[91].values.covenant-day"
+      ],
+      "t": "Se paga al evaluador"
+    },
+    {
+      "text": "included in the application fee",
+      "of": "a569dcd1",
+      "at": [
+        "providence-day:[91].subs.carmel-christian"
+      ],
+      "t": "incluida en la cuota de solicitud"
+    },
+    {
+      "text": "JK–4, through CAIS",
+      "of": "5dcfaeb2",
+      "at": [
+        "providence-day:[91].subs.charlotte-christian",
+        "providence-day:[91].subs.charlotte-country-day",
+        "providence-day:[91].subs.covenant-day"
+      ],
+      "t": "JK–4, a través de CAIS"
+    },
+    {
+      "text": "TK–4, through CAIS",
+      "of": "a1cce798",
+      "at": [
+        "providence-day:[91].subs.charlotte-latin"
+      ],
+      "t": "TK–4, a través de CAIS"
+    },
+    {
+      "text": "K–4, through CAIS",
+      "of": "71fb724a",
+      "at": [
+        "providence-day:[91].subs.charlotte-prep",
+        "providence-day:[91].subs.trinity-episcopal"
+      ],
+      "t": "K–4, a través de CAIS"
+    },
+    {
+      "text": "Cannon’s application, timeline, FAQ and tuition pages list the $95 application fee and an entrance evaluation, but name no separate testing fee.",
+      "of": "838f80c5",
+      "at": [
+        "providence-day:[91].quals.cannon.text"
+      ],
+      "t": "Las páginas de solicitud, calendario, preguntas frecuentes y matrícula de Cannon indican la cuota de solicitud de $95 y una evaluación de ingreso, pero no mencionan ninguna cuota aparte por las pruebas."
+    },
+    {
+      "text": "The $250 application fee “includes on campus admissions testing.” Testing for kindergarten through 12th grade is scheduled through the Admissions Office.",
+      "of": "e3505eae",
+      "at": [
+        "providence-day:[91].quals.carmel-christian.text"
+      ],
+      "t": "La cuota de solicitud de $250 “incluye las pruebas de admisión en el campus”. Las pruebas de kindergarten a 12.º grado se programan a través de la Admissions Office."
+    },
+    {
+      "text": "The MACS fee table lists no 9th-grade testing fee. The application fee covers ABC testing, which MACS lists only for applicants in Pre-K 4 through 8th grade.",
+      "of": "97acbafc",
+      "at": [
+        "providence-day:[91].quals.charlotte-catholic.text"
+      ],
+      "t": "La tabla de cuotas de MACS no indica ninguna cuota de pruebas para 9.º grado. La cuota de solicitud cubre las pruebas ABC, que MACS indica solo para aspirantes de Pre-K 4 a 8.º grado."
+    },
+    {
+      "text": "Families book and pay a psychologist from the list of CAIS, the local group of schools that shares one set of testing psychologists. The school does not arrange or collect payment for the test.",
+      "of": "d2041c8a",
+      "at": [
+        "providence-day:[91].quals.charlotte-christian.text"
+      ],
+      "t": "Las familias reservan y pagan a un psicólogo de la lista de CAIS, el grupo local de escuelas que comparte un mismo equipo de psicólogos evaluadores. La escuela no organiza la prueba ni cobra por ella."
+    },
+    {
+      "text": "Families pay the $300 directly to a CAIS psychologist, not the school, for the WPPSI-IV (JK–Grade 1) or WISC-V (Grades 2–4). CAIS is the local group of schools that shares one set of testing psychologists.",
+      "of": "eaa049b1",
+      "at": [
+        "providence-day:[91].quals.charlotte-country-day.text"
+      ],
+      "t": "Las familias pagan los $300 directamente a un psicólogo de CAIS, no a la escuela, por el WPPSI-IV (JK–grado 1) o el WISC-V (grados 2–4). CAIS es el grupo local de escuelas que comparte un mismo equipo de psicólogos evaluadores."
+    },
+    {
+      "text": "The CAIS brochure the school links sets $300 for the WPPSI-IV or WISC-V, paid to the psychologist the family books. From Grade 5 the test is the ISEE, registered through the Educational Records Bureau instead.",
+      "of": "8e77c3a5",
+      "at": [
+        "providence-day:[91].quals.charlotte-latin.text"
+      ],
+      "t": "El folleto de CAIS que enlaza la escuela fija $300 por el WPPSI-IV o el WISC-V, que se pagan al psicólogo que reserva la familia. A partir del grado 5, la prueba es el ISEE, que se inscribe en cambio a través del Educational Records Bureau."
+    },
+    {
+      "text": "Covers the WPPSI-IV (Montessori K, K and Grade 1) or WISC-V (Grades 2–4), booked with one psychologist from CAIS, the local group of schools sharing one testing setup. Grades 5–8 take the ISEE through ERB instead.",
+      "of": "c87fdc88",
+      "at": [
+        "providence-day:[91].quals.charlotte-prep.text"
+      ],
+      "t": "Cubre el WPPSI-IV (Montessori K, K y grado 1) o el WISC-V (grados 2–4), reservado con un psicólogo de CAIS, el grupo local de escuelas que comparte un mismo sistema de pruebas. Los grados 5–8 hacen en cambio el ISEE a través de ERB."
+    },
+    {
+      "text": "JK through Grade 4 book the WPPSi or WISC V directly with a qualified psychologist and pay that psychologist, not the school. The school does not list the amount.",
+      "of": "a1f5aa35",
+      "at": [
+        "providence-day:[91].quals.covenant-day.text"
+      ],
+      "t": "De JK a grado 4, las familias reservan el WPPSi o el WISC V directamente con un psicólogo cualificado y le pagan a él, no a la escuela. La escuela no indica el monto."
+    },
+    {
+      "text": "Davidson Day names the Gesell and the ISEE as its entrance tests, but its admission pages list no separate testing fee.",
+      "of": "366e8353",
+      "at": [
+        "providence-day:[91].quals.davidson-day.text"
+      ],
+      "t": "Davidson Day nombra el Gesell y el ISEE como sus pruebas de ingreso, pero sus páginas de admisión no indican ninguna cuota aparte por las pruebas."
+    },
+    {
+      "text": "Gaston Day lists no testing fee on its admission page or its 2026–2027 fee schedule. Upper School applicants send scores from a test they have already taken.",
+      "of": "1935bf38",
+      "at": [
+        "providence-day:[91].quals.gaston-day.text"
+      ],
+      "t": "Gaston Day no indica ninguna cuota de pruebas en su página de admisión ni en su tabla de cuotas 2026–2027. Los aspirantes a Upper School envían los resultados de una prueba que ya hayan hecho."
+    },
+    {
+      "text": "The school’s admissions pages do not list a fee for entrance testing. The Student Services office schedules the testing only after every required form has arrived.",
+      "of": "2ebf4b20",
+      "at": [
+        "providence-day:[91].quals.hickory-grove-christian.text"
+      ],
+      "t": "Las páginas de admisiones de la escuela no indican una cuota por las pruebas de ingreso. La oficina de Student Services programa las pruebas solo cuando han llegado todos los formularios requeridos."
+    },
+    {
+      "text": "The school’s admissions pages do not list a testing fee. TK and K applicants take the WPPSI-IV and a School Readiness Screening, and families ask admissions how to schedule them.",
+      "of": "3ddb732c",
+      "at": [
+        "providence-day:[91].quals.providence-day.text"
+      ],
+      "t": "Las páginas de admisiones de la escuela no indican una cuota de pruebas. Los aspirantes a TK y K hacen el WPPSI-IV y una evaluación de preparación escolar (School Readiness Screening), y las familias preguntan a admisiones cómo programarlas."
+    },
+    {
+      "text": "Kindergarten through Grade 4 pay $300 to a psychologist from CAIS, the seven-school group that shares one testing setup, not to Trinity. Payment is due within 24 hours of booking, and any cancellation costs a $100 nonrefundable fee.",
+      "of": "70a35cba",
+      "at": [
+        "providence-day:[91].quals.trinity-episcopal.text"
+      ],
+      "t": "De kindergarten a grado 4, las familias pagan $300 a un psicólogo de CAIS, el grupo de siete escuelas que comparte un mismo sistema de pruebas, no a Trinity. El pago vence en las 24 horas siguientes a la reserva, y cualquier cancelación cuesta una cuota no reembolsable de $100."
+    },
+    {
+      "text": "Deposit to hold a seat",
+      "of": "dd40c4fd",
+      "at": [
+        "providence-day:[92].label"
+      ],
+      "t": "Depósito para reservar la plaza"
+    },
+    {
+      "text": "Paid when you accept an offer. Most schools apply it to tuition.",
+      "of": "e14f2c71",
+      "at": [
+        "providence-day:[92].note"
+      ],
+      "t": "Se paga al aceptar una oferta. La mayoría de las escuelas lo abonan a la matrícula."
+    },
+    {
+      "text": "$2,000",
+      "of": "953a52df",
+      "at": [
+        "providence-day:[92].values.cannon",
+        "providence-day:[92].values.charlotte-prep"
+      ],
+      "t": "$2,000"
+    },
+    {
+      "text": "$500",
+      "of": "d16849e2",
+      "at": [
+        "providence-day:[92].values.carmel-christian",
+        "providence-day:[92].values.hickory-grove-christian"
+      ],
+      "t": "$500"
+    },
+    {
+      "text": "$150",
+      "of": "24155a9b",
+      "at": [
+        "providence-day:[92].values.charlotte-catholic"
+      ],
+      "t": "$150"
+    },
+    {
+      "text": "$1,500",
+      "of": "7634a7b9",
+      "at": [
+        "providence-day:[92].values.charlotte-christian"
+      ],
+      "t": "$1,500"
+    },
+    {
+      "text": "10% of tuition",
+      "of": "7b00492c",
+      "at": [
+        "providence-day:[92].values.charlotte-country-day"
+      ],
+      "t": "10% de la matrícula"
+    },
+    {
+      "text": "$2,500",
+      "of": "fb579f08",
+      "at": [
+        "providence-day:[92].values.charlotte-latin",
+        "providence-day:[92].values.providence-day"
+      ],
+      "t": "$2,500"
+    },
+    {
+      "text": "$1,000",
+      "of": "5338a5da",
+      "at": [
+        "providence-day:[92].values.covenant-day"
+      ],
+      "t": "$1,000"
+    },
+    {
+      "text": "$650 for aid applicants · 2026–27",
+      "of": "1fcd5a1b",
+      "at": [
+        "providence-day:[92].subs.cannon"
+      ],
+      "t": "$650 para quienes solicitan ayuda · 2026–27"
+    },
+    {
+      "text": "enrollment fee · 2026–27",
+      "of": "b965ffe4",
+      "at": [
+        "providence-day:[92].subs.carmel-christian",
+        "providence-day:[92].subs.charlotte-catholic"
+      ],
+      "t": "cuota de matriculación · 2026–27"
+    },
+    {
+      "text": "plus a $1,250 new-family fee",
+      "of": "296ca527",
+      "at": [
+        "providence-day:[92].subs.charlotte-christian"
+      ],
+      "t": "más una cuota de $1,250 para familias nuevas"
+    },
+    {
+      "text": "credited toward tuition",
+      "of": "385499dc",
+      "at": [
+        "providence-day:[92].subs.charlotte-country-day",
+        "providence-day:[92].subs.providence-day"
+      ],
+      "t": "se acredita a la matrícula"
+    },
+    {
+      "text": "down payment",
+      "of": "0532b14b",
+      "at": [
+        "providence-day:[92].subs.charlotte-prep"
+      ],
+      "t": "pago inicial"
+    },
+    {
+      "text": "a deposit is required",
+      "of": "84e47277",
+      "at": [
+        "providence-day:[92].subs.davidson-day"
+      ],
+      "t": "se exige un depósito"
+    },
+    {
+      "text": "applied toward tuition",
+      "of": "463526b5",
+      "at": [
+        "providence-day:[92].subs.hickory-grove-christian"
+      ],
+      "t": "se abona a la matrícula"
+    },
+    {
+      "text": "On the school’s 2026–27 fee schedule, a “non-refundable tuition deposit of $2,000 is required upon acceptance.” Families applying for financial aid pay $650 instead.",
+      "of": "80f02f20",
+      "at": [
+        "providence-day:[92].quals.cannon.text"
+      ],
+      "t": "En la tabla de cuotas 2026–27 de la escuela, “se exige un depósito de matrícula no reembolsable de $2,000 al ser aceptado”. Las familias que solicitan ayuda financiera pagan $650 en su lugar."
+    },
+    {
+      "text": "On the school’s 2026–27 fee schedule, the $500 fee is “non-refundable” and must be paid in full at enrollment. The sheet calls it a “Re-enrollment Fee” for grades 1–12, at the same amount.",
+      "of": "b3e92195",
+      "at": [
+        "providence-day:[92].quals.carmel-christian.text"
+      ],
+      "t": "En la tabla de cuotas 2026–27 de la escuela, la cuota de $500 “no es reembolsable” y debe pagarse completa al matricularse. La tabla la llama “Re-enrollment Fee” para los grados 1–12, por el mismo monto."
+    },
+    {
+      "text": "On the school’s 2026–27 fee schedule, the $150 Continuous Enrollment Fee is “Required to reserve your student’s seat each year.” MACS says the enrollment deposit is non-refundable.",
+      "of": "dd7f1427",
+      "at": [
+        "providence-day:[92].quals.charlotte-catholic.text"
+      ],
+      "t": "En la tabla de cuotas 2026–27 de la escuela, la Continuous Enrollment Fee de $150 “se exige para reservar la plaza de su estudiante cada año”. MACS dice que el depósito de matriculación no es reembolsable."
+    },
+    {
+      "text": "The $1,500 per-student enrollment fee comes with the signed contract, is non-refundable and is applied to the tuition balance. The $1,250 new-family fee is paid once, when a family first enrolls.",
+      "of": "d7505a8a",
+      "at": [
+        "providence-day:[92].quals.charlotte-christian.text"
+      ],
+      "t": "La cuota de matriculación de $1,500 por estudiante se paga con el contrato firmado, no es reembolsable y se abona al saldo de la matrícula. La cuota de $1,250 para familias nuevas se paga una sola vez, cuando la familia matricula por primera vez."
+    },
+    {
+      "text": "The deposit is paid with the enrollment contract and counts toward the year’s tuition. Families with a financial aid application in progress pay a reduced deposit, refundable if the award falls short.",
+      "of": "f63490f5",
+      "at": [
+        "providence-day:[92].quals.charlotte-country-day.text"
+      ],
+      "t": "El depósito se paga con el contrato de matriculación y cuenta para la matrícula del año. Las familias con una solicitud de ayuda financiera en curso pagan un depósito reducido, reembolsable si la beca no alcanza."
+    },
+    {
+      "text": "The deposit is non-refundable and is “deducted from the second tuition payment.” It is required at first enrollment and at reenrollment, and no student can enroll without it.",
+      "of": "23488b71",
+      "at": [
+        "providence-day:[92].quals.charlotte-latin.text"
+      ],
+      "t": "El depósito no es reembolsable y “se descuenta del segundo pago de matrícula”. Se exige en la primera matriculación y en la rematriculación, y ningún estudiante puede matricularse sin él."
+    },
+    {
+      "text": "Due with the signed enrollment contract, by noon on March 5, 2027 (Early School and Kindergarten) or April 16, 2027 (Grades 1–8). It is credited to tuition.",
+      "of": "7a624f38",
+      "at": [
+        "providence-day:[92].quals.charlotte-prep.text"
+      ],
+      "t": "Vence con el contrato de matriculación firmado, a mediodía del 5 de marzo de 2027 (Early School y Kindergarten) o del 16 de abril de 2027 (grados 1–8). Se acredita a la matrícula."
+    },
+    {
+      "text": "Non-refundable, per student, due with the signed contract and applied toward the year’s tuition. A family that completes an aid application before enrolling can ask to pay half the deposit.",
+      "of": "23ea950f",
+      "at": [
+        "providence-day:[92].quals.covenant-day.text"
+      ],
+      "t": "No reembolsable, por estudiante, vence con el contrato firmado y se abona a la matrícula del año. Una familia que completa una solicitud de ayuda antes de matricularse puede pedir pagar la mitad del depósito."
+    },
+    {
+      "text": "The school’s enrollment instructions say “the enrollment deposit will be drafted immediately from the bank account on file.” Its pages do not give the amount.",
+      "of": "bc33ecfa",
+      "at": [
+        "providence-day:[92].quals.davidson-day.text"
+      ],
+      "t": "Las instrucciones de matriculación de la escuela dicen que “el depósito de matriculación se cargará de inmediato en la cuenta bancaria registrada”. Sus páginas no indican el monto."
+    },
+    {
+      "text": "Gaston Day’s 2026–2027 fee schedule gives deposits only for re-enrolling students, such as $1,150 for kindergarten through fourth grade. No deposit for a newly admitted student is printed.",
+      "of": "3393ebbe",
+      "at": [
+        "providence-day:[92].quals.gaston-day.text"
+      ],
+      "t": "La tabla de cuotas 2026–2027 de Gaston Day da depósitos solo para los estudiantes que se vuelven a matricular, como $1,150 de kindergarten a cuarto grado. No se publica ningún depósito para un estudiante recién admitido."
+    },
+    {
+      "text": "Due only if your child is accepted, after the written decision. It is nonrefundable.",
+      "of": "8cf205ea",
+      "at": [
+        "providence-day:[92].quals.hickory-grove-christian.text"
+      ],
+      "t": "Se paga solo si su hijo es aceptado, después de la decisión por escrito. No es reembolsable."
+    },
+    {
+      "text": "The deposit is non-refundable and is paid with the signed contract, by noon on Mar 5, 2027 for TK/K or Apr 16, 2027 for grades 1–12.",
+      "of": "5d0004b0",
+      "at": [
+        "providence-day:[92].quals.providence-day.text"
+      ],
+      "t": "El depósito no es reembolsable y se paga con el contrato firmado, a mediodía del 5 de marzo de 2027 para TK/K o del 16 de abril de 2027 para los grados 1–12."
+    },
+    {
+      "text": "Trinity’s admission pages do not list a deposit amount. No CAIS school requires a contract before March 5, 2027 for Kindergarten or April 16, 2027 for Grades 1–4.",
+      "of": "abf92a45",
+      "at": [
+        "providence-day:[92].quals.trinity-episcopal.text"
+      ],
+      "t": "Las páginas de admisión de Trinity no indican el monto del depósito. Ninguna escuela de CAIS exige un contrato antes del 5 de marzo de 2027 para Kindergarten o del 16 de abril de 2027 para los grados 1–4."
+    },
+    {
+      "text": "TK or JK assessment",
+      "of": "30f5abce",
+      "at": [
+        "providence-day:[93].label"
+      ],
+      "t": "Evaluación para TK o JK"
+    },
+    {
+      "text": "How the school checks readiness for the year before kindergarten.",
+      "of": "dd8fd799",
+      "at": [
+        "providence-day:[93].note"
+      ],
+      "t": "Cómo comprueba la escuela la preparación para el año anterior al kindergarten."
+    },
+    {
+      "text": "Readiness evaluation",
+      "of": "c6f2b6a7",
+      "at": [
+        "providence-day:[93].values.cannon",
+        "providence-day:[94].values.cannon"
+      ],
+      "t": "Evaluación de preparación"
+    },
+    {
+      "text": "WPPSI-IV",
+      "of": "8a5b93ae",
+      "at": [
+        "providence-day:[93].values.charlotte-christian",
+        "providence-day:[93].values.charlotte-country-day",
+        "providence-day:[93].values.providence-day",
+        "providence-day:[94].values.charlotte-christian",
+        "providence-day:[94].values.charlotte-country-day",
+        "providence-day:[94].values.charlotte-prep",
+        "providence-day:[94].values.providence-day",
+        "providence-day:[94].values.trinity-episcopal"
+      ],
+      "t": "WPPSI-IV"
+    },
+    {
+      "text": "WPPSI",
+      "of": "ba951af2",
+      "at": [
+        "providence-day:[93].values.charlotte-latin",
+        "providence-day:[93].values.covenant-day",
+        "providence-day:[94].values.charlotte-latin",
+        "providence-day:[94].values.covenant-day"
+      ],
+      "t": "WPPSI"
+    },
+    {
+      "text": "Gesell",
+      "of": "beabfd61",
+      "at": [
+        "providence-day:[93].values.davidson-day",
+        "providence-day:[94].values.davidson-day"
+      ],
+      "t": "Gesell"
+    },
+    {
+      "text": "One-on-one screening",
+      "of": "6963532a",
+      "at": [
+        "providence-day:[93].values.gaston-day",
+        "providence-day:[94].values.gaston-day"
+      ],
+      "t": "Evaluación individual"
+    },
+    {
+      "text": "Readiness skills check",
+      "of": "a3295d07",
+      "at": [
+        "providence-day:[93].values.hickory-grove-christian",
+        "providence-day:[94].values.hickory-grove-christian"
+      ],
+      "t": "Evaluación de habilidades de preparación"
+    },
+    {
+      "text": "Junior Kindergarten, age 4",
+      "of": "064fa89f",
+      "at": [
+        "providence-day:[93].subs.cannon"
+      ],
+      "t": "Junior Kindergarten, 4 años"
+    },
+    {
+      "text": "given by a CAIS psychologist",
+      "of": "779a370a",
+      "at": [
+        "providence-day:[93].subs.charlotte-christian",
+        "providence-day:[93].subs.charlotte-country-day",
+        "providence-day:[93].subs.charlotte-latin",
+        "providence-day:[93].subs.covenant-day",
+        "providence-day:[94].subs.charlotte-christian",
+        "providence-day:[94].subs.charlotte-country-day",
+        "providence-day:[94].subs.charlotte-latin",
+        "providence-day:[94].subs.charlotte-prep",
+        "providence-day:[94].subs.covenant-day",
+        "providence-day:[94].subs.trinity-episcopal"
+      ],
+      "t": "a cargo de un psicólogo de CAIS"
+    },
+    {
+      "text": "no test before Montessori K and K",
+      "of": "c35a18eb",
+      "at": [
+        "providence-day:[93].subs.charlotte-prep"
+      ],
+      "t": "sin prueba antes de Montessori K y K"
+    },
+    {
+      "text": "readiness assessment, JK–1",
+      "of": "94a6fbf8",
+      "at": [
+        "providence-day:[93].subs.davidson-day",
+        "providence-day:[94].subs.davidson-day"
+      ],
+      "t": "evaluación de preparación, JK–1"
+    },
+    {
+      "text": "Pre-K, with a Lower School leader",
+      "of": "f2f47df5",
+      "at": [
+        "providence-day:[93].subs.gaston-day"
+      ],
+      "t": "Pre-K, con un directivo de Lower School"
+    },
+    {
+      "text": "also decides TK or K placement",
+      "of": "dbc7739f",
+      "at": [
+        "providence-day:[93].subs.hickory-grove-christian"
+      ],
+      "t": "también decide la ubicación en TK o K"
+    },
+    {
+      "text": "plus a readiness screening",
+      "of": "7c91aa96",
+      "at": [
+        "providence-day:[93].subs.providence-day",
+        "providence-day:[94].subs.providence-day"
+      ],
+      "t": "más una evaluación de preparación"
+    },
+    {
+      "text": "Cannon gives its own readiness evaluation and does not name a published test. Junior Kindergarten applicants must be 4 years old by the first day of school.",
+      "of": "e353fa63",
+      "at": [
+        "providence-day:[93].quals.cannon.text"
+      ],
+      "t": "Cannon hace su propia evaluación de preparación y no nombra ninguna prueba publicada. Los aspirantes a Junior Kindergarten deben tener 4 años el primer día de clases."
+    },
+    {
+      "text": "The WPPSI-IV is the Wechsler Preschool and Primary Scale of Intelligence. Families book a CAIS psychologist directly, ask that scores go to the school, and finish by Feb 1, 2027.",
+      "of": "7c8dcb6e",
+      "at": [
+        "providence-day:[93].quals.charlotte-christian.text"
+      ],
+      "t": "El WPPSI-IV es la Wechsler Preschool and Primary Scale of Intelligence. Las familias reservan directamente a un psicólogo de CAIS, piden que los resultados se envíen a la escuela y terminan antes del 1 de febrero de 2027."
+    },
+    {
+      "text": "Families book and pay a CAIS-designated psychologist directly, and appointments open the day after Labor Day. The test and the child’s classroom visit are both due Feb 1, 2027.",
+      "of": "5bced0a4",
+      "at": [
+        "providence-day:[93].quals.charlotte-country-day.text"
+      ],
+      "t": "Las familias reservan y pagan directamente a un psicólogo designado por CAIS, y las citas se abren el día después del Labor Day. La prueba y la visita del niño al aula vencen el 1 de febrero de 2027."
+    },
+    {
+      "text": "The family books a CAIS psychologist in advance and asks that scores go to the school. The CAIS brochure the school links sets testing by Feb 1, 2027.",
+      "of": "9682f695",
+      "at": [
+        "providence-day:[93].quals.charlotte-latin.text"
+      ],
+      "t": "La familia reserva con antelación a un psicólogo de CAIS y pide que los resultados se envíen a la escuela. El folleto de CAIS que enlaza la escuela fija las pruebas antes del 1 de febrero de 2027."
+    },
+    {
+      "text": "The school says “External testing is not required before Montessori Kindergarten,” so TK applicants sit no test. Testing starts at Montessori K and Kindergarten, with the WPPSI-IV.",
+      "of": "71a87656",
+      "at": [
+        "providence-day:[93].quals.charlotte-prep.text"
+      ],
+      "t": "La escuela dice que “No se requieren pruebas externas antes de Montessori Kindergarten”, así que los aspirantes a TK no hacen ninguna prueba. Las pruebas empiezan en Montessori K y Kindergarten, con el WPPSI-IV."
+    },
+    {
+      "text": "JK applicants take the Weschler Preschool and Primary Scale of Intelligence (WPPSi), the school’s own spelling, by February 1, 2027. Families book it directly with the psychologist, and the child also joins the small-group Little Lions Assessment on campus.",
+      "of": "50829fee",
+      "at": [
+        "providence-day:[93].quals.covenant-day.text"
+      ],
+      "t": "Los aspirantes a JK hacen la Weschler Preschool and Primary Scale of Intelligence (WPPSi), con la ortografía propia de la escuela, antes del 1 de febrero de 2027. Las familias la reservan directamente con el psicólogo, y el niño también participa en la Little Lions Assessment en grupo pequeño en el campus."
+    },
+    {
+      "text": "Junior Kindergarten through 1st-grade applicants take the Gesell Readiness Assessment, a check of a young child’s readiness for school.",
+      "of": "9d3bfa8c",
+      "at": [
+        "providence-day:[93].quals.davidson-day.text"
+      ],
+      "t": "Los aspirantes de Junior Kindergarten a 1.er grado hacen la Gesell Readiness Assessment, una evaluación de la preparación de un niño pequeño para la escuela."
+    },
+    {
+      "text": "A Lower School administrator meets the child for “a 1/1, interactive evaluation” of Pre-K readiness. The school contacts the family to schedule it on campus.",
+      "of": "9cee7cc7",
+      "at": [
+        "providence-day:[93].quals.gaston-day.text"
+      ],
+      "t": "Un directivo de Lower School se reúne con el niño para “una evaluación interactiva 1/1” de su preparación para Pre-K. La escuela contacta a la familia para programarla en el campus."
+    },
+    {
+      "text": "A developmentally appropriate skills assessment, arranged by the Student Services office once every form is in. Qualifying depends on passing it, and the school does not publish which test it uses.",
+      "of": "dc6442bc",
+      "at": [
+        "providence-day:[93].quals.hickory-grove-christian.text"
+      ],
+      "t": "Una evaluación de habilidades adecuada a la etapa de desarrollo, que organiza la oficina de Student Services cuando están todos los formularios. La admisión depende de aprobarla, y la escuela no publica qué prueba usa."
+    },
+    {
+      "text": "TK uses three parts: the WPPSI-IV, a School Readiness Screening and a required Classroom Visit, all due Feb 1, 2027. A child “must be at least 4 years old at the time of assessment administration.”",
+      "of": "fb0fbdab",
+      "at": [
+        "providence-day:[93].quals.providence-day.text"
+      ],
+      "t": "TK tiene tres partes: el WPPSI-IV, una evaluación de preparación escolar (School Readiness Screening) y una visita al aula (Classroom Visit) obligatoria, todas para el 1 de febrero de 2027. Un niño “debe tener al menos 4 años en el momento de hacer la evaluación”."
+    },
+    {
+      "text": "Kindergarten assessment",
+      "of": "39c482c9",
+      "at": [
+        "providence-day:[94].label"
+      ],
+      "t": "Evaluación para kindergarten"
+    },
+    {
+      "text": "How the school checks readiness for kindergarten.",
+      "of": "707f666e",
+      "at": [
+        "providence-day:[94].note"
+      ],
+      "t": "Cómo comprueba la escuela la preparación para kindergarten."
+    },
+    {
+      "text": "School’s own test",
+      "of": "885dbf03",
+      "at": [
+        "providence-day:[94].values.carmel-christian",
+        "providence-day:[95].values.carmel-christian",
+        "providence-day:[96].values.carmel-christian"
+      ],
+      "t": "Prueba propia de la escuela"
+    },
+    {
+      "text": "plus a Kindergarten Experience day",
+      "of": "e7d285d0",
+      "at": [
+        "providence-day:[94].subs.carmel-christian"
+      ],
+      "t": "más un día de Kindergarten Experience"
+    },
+    {
+      "text": "with a Lower School leader",
+      "of": "5ecb0476",
+      "at": [
+        "providence-day:[94].subs.gaston-day"
+      ],
+      "t": "con un directivo de Lower School"
+    },
+    {
+      "text": "The applicant’s checklist “may include” a readiness evaluation given by the school. Cannon does not name the test it uses.",
+      "of": "69cdd9f6",
+      "at": [
+        "providence-day:[94].quals.cannon.text"
+      ],
+      "t": "La lista de pendientes del aspirante “puede incluir” una evaluación de preparación que hace la escuela. Cannon no nombra la prueba que usa."
+    },
+    {
+      "text": "Carmel gives its own on-campus test and does not name it. Kindergarten applicants also spend a Saturday morning on campus in January, called the Kindergarten Experience.",
+      "of": "b22ad62a",
+      "at": [
+        "providence-day:[94].quals.carmel-christian.text"
+      ],
+      "t": "Carmel hace su propia prueba en el campus y no la nombra. Los aspirantes a kindergarten también pasan un sábado por la mañana en el campus en enero, llamado Kindergarten Experience."
+    },
+    {
+      "text": "The school does not arrange the test: families book a psychologist from the CAIS booklet and pay them directly. Scores go to the school by Feb 1, 2027.",
+      "of": "36f4f4d2",
+      "at": [
+        "providence-day:[94].quals.charlotte-christian.text"
+      ],
+      "t": "La escuela no organiza la prueba: las familias reservan a un psicólogo del folleto de CAIS y le pagan directamente. Los resultados llegan a la escuela antes del 1 de febrero de 2027."
+    },
+    {
+      "text": "The WPPSI-IV is the CAIS screening for kindergarten, booked with one CAIS-designated psychologist only. It is due Feb 1, 2027, together with the child’s classroom visit.",
+      "of": "8a79879b",
+      "at": [
+        "providence-day:[94].quals.charlotte-country-day.text"
+      ],
+      "t": "El WPPSI-IV es la evaluación de CAIS para kindergarten, y se reserva solo con un psicólogo designado por CAIS. Vence el 1 de febrero de 2027, junto con la visita del niño al aula."
+    },
+    {
+      "text": "A CAIS psychologist gives the test, and the family books the appointment directly. The admissions office separately schedules this band’s Visit Day, a few hours in a Latin classroom.",
+      "of": "4abc0d0f",
+      "at": [
+        "providence-day:[94].quals.charlotte-latin.text"
+      ],
+      "t": "Un psicólogo de CAIS hace la prueba, y la familia reserva la cita directamente. La oficina de admisiones programa por separado el Visit Day de este nivel, unas horas en un aula de Latin."
+    },
+    {
+      "text": "Booked with one CAIS psychologist only, for $300, with appointments open after Labor Day. Testing is due February 1, 2027, and CAIS also interviews each child, typically November–February.",
+      "of": "a757a738",
+      "at": [
+        "providence-day:[94].quals.charlotte-prep.text"
+      ],
+      "t": "Se reserva solo con un psicólogo de CAIS, por $300, y las citas se abren después del Labor Day. Las pruebas vencen el 1 de febrero de 2027, y CAIS también entrevista a cada niño, normalmente de noviembre a febrero."
+    },
+    {
+      "text": "The school spells it “WPPSi” and books no appointment itself: families schedule it with the psychologist, due February 1, 2027. The child also joins the small-group Little Lions Assessment on campus.",
+      "of": "d8e94c2b",
+      "at": [
+        "providence-day:[94].quals.covenant-day.text"
+      ],
+      "t": "La escuela lo escribe “WPPSi” y no reserva ninguna cita: las familias la programan con el psicólogo, para el 1 de febrero de 2027. El niño también participa en la Little Lions Assessment en grupo pequeño en el campus."
+    },
+    {
+      "text": "Kindergarten applicants take the Gesell Readiness Assessment, a check of a young child’s readiness for school. The school gives it to applicants from Junior Kindergarten through 1st grade.",
+      "of": "bedae233",
+      "at": [
+        "providence-day:[94].quals.davidson-day.text"
+      ],
+      "t": "Los aspirantes a kindergarten hacen la Gesell Readiness Assessment, una evaluación de la preparación de un niño pequeño para la escuela. La escuela la hace a los aspirantes de Junior Kindergarten a 1.er grado."
+    },
+    {
+      "text": "Kindergarten applicants are contacted to schedule an on-campus assessment “in order to determine Kindergarten readiness.” It is a one-on-one, interactive evaluation with a Lower School administrator.",
+      "of": "5ea8b61b",
+      "at": [
+        "providence-day:[94].quals.gaston-day.text"
+      ],
+      "t": "La escuela contacta a los aspirantes a kindergarten para programar una evaluación en el campus “para determinar la preparación para Kindergarten”. Es una evaluación individual e interactiva con un directivo de Lower School."
+    },
+    {
+      "text": "A developmentally appropriate skills assessment, arranged by Student Services after every form arrives. With the birthday cutoffs, it settles whether a child is placed in TK or K5.",
+      "of": "17677774",
+      "at": [
+        "providence-day:[94].quals.hickory-grove-christian.text"
+      ],
+      "t": "Una evaluación de habilidades adecuada a la etapa de desarrollo, que organiza Student Services cuando llegan todos los formularios. Junto con las fechas de nacimiento límite, decide si un niño se ubica en TK o en K5."
+    },
+    {
+      "text": "Kindergarten uses the same three parts as TK: the WPPSI-IV, a School Readiness Screening and a Classroom Visit. The visit mornings are Jan 23 and Jan 30, 2027, and everything is due Feb 1, 2027.",
+      "of": "fffb1072",
+      "at": [
+        "providence-day:[94].quals.providence-day.text"
+      ],
+      "t": "Kindergarten tiene las mismas tres partes que TK: el WPPSI-IV, una evaluación de preparación escolar (School Readiness Screening) y una visita al aula (Classroom Visit). Las mañanas de visita son el 23 y el 30 de enero de 2027, y todo vence el 1 de febrero de 2027."
+    },
+    {
+      "text": "Families book it with one CAIS psychologist only, from the day after Labor Day, by February 1, 2027. The child must be four or older, and coaching or re-testing invalidates the application at all seven CAIS schools.",
+      "of": "b8b4aaa4",
+      "at": [
+        "providence-day:[94].quals.trinity-episcopal.text"
+      ],
+      "t": "Las familias la reservan solo con un psicólogo de CAIS, desde el día después del Labor Day y antes del 1 de febrero de 2027. El niño debe tener cuatro años o más, y la preparación específica o repetir la prueba anula la solicitud en las siete escuelas de CAIS."
+    },
+    {
+      "text": "6th-grade entrance test",
+      "of": "7b5a5ca1",
+      "at": [
+        "providence-day:[95].label"
+      ],
+      "t": "Prueba de ingreso para 6.º grado"
+    },
+    {
+      "text": "The test a middle-school applicant takes or sends.",
+      "of": "ee474989",
+      "at": [
+        "providence-day:[95].note"
+      ],
+      "t": "La prueba que hace o envía un aspirante a la escuela intermedia."
+    },
+    {
+      "text": "School’s own evaluation",
+      "of": "dfd94715",
+      "at": [
+        "providence-day:[95].values.cannon",
+        "providence-day:[96].values.cannon"
+      ],
+      "t": "Evaluación propia de la escuela"
+    },
+    {
+      "text": "ISEE",
+      "of": "eac03f6f",
+      "at": [
+        "providence-day:[95].values.charlotte-christian",
+        "providence-day:[95].values.charlotte-country-day",
+        "providence-day:[95].values.charlotte-latin",
+        "providence-day:[95].values.charlotte-prep",
+        "providence-day:[95].values.covenant-day",
+        "providence-day:[95].values.davidson-day",
+        "providence-day:[95].values.providence-day",
+        "providence-day:[95].values.trinity-episcopal",
+        "providence-day:[96].values.charlotte-christian",
+        "providence-day:[96].values.charlotte-country-day",
+        "providence-day:[96].values.charlotte-latin",
+        "providence-day:[96].values.covenant-day",
+        "providence-day:[96].values.davidson-day",
+        "providence-day:[96].values.providence-day"
+      ],
+      "t": "ISEE"
+    },
+    {
+      "text": "None named",
+      "of": "d33aecfa",
+      "at": [
+        "providence-day:[95].values.gaston-day"
+      ],
+      "t": "No se nombra ninguna"
+    },
+    {
+      "text": "Entrance test",
+      "of": "d2dbb321",
+      "at": [
+        "providence-day:[95].values.hickory-grove-christian",
+        "providence-day:[96].values.hickory-grove-christian"
+      ],
+      "t": "Prueba de ingreso"
+    },
+    {
+      "text": "taken on campus",
+      "of": "a01bc396",
+      "at": [
+        "providence-day:[95].subs.carmel-christian",
+        "providence-day:[96].subs.carmel-christian"
+      ],
+      "t": "se hace en el campus"
+    },
+    {
+      "text": "the school hosts an ISEE day, Feb 6, 2027",
+      "of": "c66a3f28",
+      "at": [
+        "providence-day:[95].subs.charlotte-country-day"
+      ],
+      "t": "la escuela organiza un día del ISEE, 6 de febrero de 2027"
+    },
+    {
+      "text": "plus a math and English check at the shadow visit",
+      "of": "6dd520b0",
+      "at": [
+        "providence-day:[95].subs.covenant-day"
+      ],
+      "t": "más una evaluación de matemáticas e inglés en la jornada de acompañamiento"
+    },
+    {
+      "text": "send records and test scores",
+      "of": "3b3cef17",
+      "at": [
+        "providence-day:[95].subs.gaston-day"
+      ],
+      "t": "enviar expedientes y resultados de pruebas"
+    },
+    {
+      "text": "test not named",
+      "of": "e74c2f75",
+      "at": [
+        "providence-day:[95].subs.hickory-grove-christian"
+      ],
+      "t": "prueba sin nombrar"
+    },
+    {
+      "text": "Cannon gives its own entrance evaluation and names no outside test such as the ISEE. Records, teacher recommendations, test results, writing samples and an interview form the basis of the decision.",
+      "of": "abfd467a",
+      "at": [
+        "providence-day:[95].quals.cannon.text"
+      ],
+      "t": "Cannon hace su propia evaluación de ingreso y no nombra ninguna prueba externa como el ISEE. Los expedientes, las recomendaciones de los maestros, los resultados de pruebas, las muestras de escritura y una entrevista son la base de la decisión."
+    },
+    {
+      "text": "Students are “educationally assessed” on campus at no extra charge, and the test is not named. Families also send report cards, transcripts and any earlier testing.",
+      "of": "8a3cfa1b",
+      "at": [
+        "providence-day:[95].quals.carmel-christian.text"
+      ],
+      "t": "Los estudiantes son “evaluados académicamente” en el campus sin costo adicional, y la prueba no se nombra. Las familias también envían boletas de calificaciones, expedientes académicos y cualquier prueba anterior."
+    },
+    {
+      "text": "Families register at iseetest.org and ask that scores go to the school. The school hosts its own testing day on Jan 23, 2027, and scores are due by Feb 26, 2027.",
+      "of": "ec60a064",
+      "at": [
+        "providence-day:[95].quals.charlotte-christian.text"
+      ],
+      "t": "Las familias se inscriben en iseetest.org y piden que los resultados se envíen a la escuela. La escuela organiza su propio día de pruebas el 23 de enero de 2027, y los resultados vencen el 26 de febrero de 2027."
+    },
+    {
+      "text": "The ISEE covers verbal and math ability, math skills, reading and writing. Families may test on the school’s day or book another ISEE date, as long as scores arrive by Feb 26, 2027.",
+      "of": "f2b9d7b7",
+      "at": [
+        "providence-day:[95].quals.charlotte-country-day.text"
+      ],
+      "t": "El ISEE evalúa la capacidad verbal y matemática, las habilidades de matemáticas, la lectura y la escritura. Las familias pueden hacer la prueba el día de la escuela o reservar otra fecha del ISEE, siempre que los resultados lleguen antes del 26 de febrero de 2027."
+    },
+    {
+      "text": "Families register through the Educational Records Bureau, which gives the ISEE, not through the school. All Middle School testing is due by Feb 26, 2027, and the Visit Day adds an on-site assessment.",
+      "of": "7d071836",
+      "at": [
+        "providence-day:[95].quals.charlotte-latin.text"
+      ],
+      "t": "Las familias se inscriben a través del Educational Records Bureau, que administra el ISEE, no a través de la escuela. Todas las pruebas de Middle School vencen el 26 de febrero de 2027, y el Visit Day añade una evaluación en el campus."
+    },
+    {
+      "text": "Families register for the ISEE (Independent School Entrance Exam) themselves through ERB, outside CAIS. Results are due February 26, 2027, and an on-campus experience may follow, “subject to the results of academic assessments”.",
+      "of": "a483635d",
+      "at": [
+        "providence-day:[95].quals.charlotte-prep.text"
+      ],
+      "t": "Las familias inscriben ellas mismas al estudiante en el ISEE (Independent School Entrance Exam) a través de ERB, fuera de CAIS. Los resultados vencen el 26 de febrero de 2027, y puede seguir una experiencia en el campus, “según los resultados de las evaluaciones académicas”."
+    },
+    {
+      "text": "The school offers the ISEE (Independent School Entrance Exam) on campus on December 12, 2026, or families register through the ISEE’s own site. Scores must be submitted by February 26, 2027.",
+      "of": "2ece4aee",
+      "at": [
+        "providence-day:[95].quals.covenant-day.text"
+      ],
+      "t": "La escuela ofrece el ISEE (Independent School Entrance Exam) en el campus el 12 de diciembre de 2026, o las familias se inscriben a través del sitio del propio ISEE. Los resultados deben enviarse antes del 26 de febrero de 2027."
+    },
+    {
+      "text": "Applicants for grades 5–12 take the Independent School Entrance Exam (ISEE), a standardized admission test. The school also requests current transcripts and teacher recommendations.",
+      "of": "833733f4",
+      "at": [
+        "providence-day:[95].quals.davidson-day.text"
+      ],
+      "t": "Los aspirantes a los grados 5–12 hacen el Independent School Entrance Exam (ISEE), una prueba de admisión estandarizada. La escuela también pide los expedientes académicos actuales y las recomendaciones de los maestros."
+    },
+    {
+      "text": "Gaston Day names no entrance test for Middle School. Applicants send school records and standardized test scores, and spend a partial day at school doing “some grade appropriate work.”",
+      "of": "a091b285",
+      "at": [
+        "providence-day:[95].quals.gaston-day.text"
+      ],
+      "t": "Gaston Day no nombra ninguna prueba de ingreso para Middle School. Los aspirantes envían su expediente escolar y los resultados de pruebas estandarizadas, y pasan parte de un día en la escuela haciendo “algunas tareas adecuadas a su grado”."
+    },
+    {
+      "text": "The Student Services office gives the entrance testing, scheduled only after all required forms arrive. The school does not name the test, and standardized test results from the current school also go in the file.",
+      "of": "ab99d091",
+      "at": [
+        "providence-day:[95].quals.hickory-grove-christian.text"
+      ],
+      "t": "La oficina de Student Services hace las pruebas de ingreso, que se programan solo cuando llegan todos los formularios requeridos. La escuela no nombra la prueba, y los resultados de pruebas estandarizadas de la escuela actual también van al expediente."
+    },
+    {
+      "text": "The ISEE, the Independent School Entrance Exam, is required and due by Feb 26, 2027. The school does not publish which ISEE level a grade takes, so families confirm it with admissions.",
+      "of": "aea6578f",
+      "at": [
+        "providence-day:[95].quals.providence-day.text"
+      ],
+      "t": "El ISEE, el Independent School Entrance Exam, es obligatorio y vence el 26 de febrero de 2027. La escuela no publica qué nivel del ISEE hace cada grado, así que las familias lo confirman con admisiones."
+    },
+    {
+      "text": "Grades 5–8 take the ISEE (Independent School Entrance Exam), registered by the family, outside the CAIS testing group. Scores are due with the other supporting materials by February 26, 2027.",
+      "of": "fb483203",
+      "at": [
+        "providence-day:[95].quals.trinity-episcopal.text"
+      ],
+      "t": "Los grados 5–8 hacen el ISEE (Independent School Entrance Exam), en el que inscribe la familia, fuera del grupo de pruebas de CAIS. Los resultados vencen con los demás documentos complementarios el 26 de febrero de 2027."
+    },
+    {
+      "text": "9th-grade entrance test",
+      "of": "6959a298",
+      "at": [
+        "providence-day:[96].label"
+      ],
+      "t": "Prueba de ingreso para 9.º grado"
+    },
+    {
+      "text": "The test a high-school applicant takes or sends.",
+      "of": "1fd02c7e",
+      "at": [
+        "providence-day:[96].note"
+      ],
+      "t": "La prueba que hace o envía un aspirante a la secundaria."
+    },
+    {
+      "text": "Your choice",
+      "of": "e493a4bd",
+      "at": [
+        "providence-day:[96].values.gaston-day"
+      ],
+      "t": "A elección"
+    },
+    {
+      "text": "send recent test scores",
+      "of": "0e000c95",
+      "at": [
+        "providence-day:[96].subs.charlotte-catholic"
+      ],
+      "t": "enviar resultados de pruebas recientes"
+    },
+    {
+      "text": "ISEE, SSAT, PSAT, SAT, ACT or PACT",
+      "of": "85ad8a07",
+      "at": [
+        "providence-day:[96].subs.gaston-day"
+      ],
+      "t": "ISEE, SSAT, PSAT, SAT, ACT o PACT"
+    },
+    {
+      "text": "also sets grade placement; test not named",
+      "of": "f3476b90",
+      "at": [
+        "providence-day:[96].subs.hickory-grove-christian"
+      ],
+      "t": "también define la ubicación de grado; prueba sin nombrar"
+    },
+    {
+      "text": "The school’s own entrance testing counts alongside academic records, teacher recommendations, writing samples and a student interview. No outside test such as the ISEE or SSAT is named.",
+      "of": "35cc65f9",
+      "at": [
+        "providence-day:[96].quals.cannon.text"
+      ],
+      "t": "Las pruebas de ingreso propias de la escuela cuentan junto con el expediente académico, las recomendaciones de los maestros, las muestras de escritura y una entrevista con el estudiante. No se nombra ninguna prueba externa como el ISEE o el SSAT."
+    },
+    {
+      "text": "The school gives its own test on campus, included in the application fee, and does not name it. Families also send transcripts, standardized test scores and any earlier testing.",
+      "of": "af3c7a80",
+      "at": [
+        "providence-day:[96].quals.carmel-christian.text"
+      ],
+      "t": "La escuela hace su propia prueba en el campus, incluida en la cuota de solicitud, y no la nombra. Las familias también envían expedientes académicos, resultados de pruebas estandarizadas y cualquier prueba anterior."
+    },
+    {
+      "text": "Charlotte Catholic lists no entrance test for admission. Families send current and prior-year standardized test scores; a placement test is used later only to place 9th graders in courses.",
+      "of": "2d17915e",
+      "at": [
+        "providence-day:[96].quals.charlotte-catholic.text"
+      ],
+      "t": "Charlotte Catholic no indica ninguna prueba de ingreso para la admisión. Las familias envían los resultados de pruebas estandarizadas del año actual y del anterior; más adelante se usa una prueba de ubicación solo para asignar cursos a los alumnos de 9.º grado."
+    },
+    {
+      "text": "Families register at iseetest.org; the school hosts a testing day on Jan 23, 2027, and scores are due by Feb 26, 2027. International applicants also take the TOEFL, an English test.",
+      "of": "a00b5cc7",
+      "at": [
+        "providence-day:[96].quals.charlotte-christian.text"
+      ],
+      "t": "Las familias se inscriben en iseetest.org; la escuela organiza un día de pruebas el 23 de enero de 2027, y los resultados vencen el 26 de febrero de 2027. Los aspirantes internacionales también hacen el TOEFL, una prueba de inglés."
+    },
+    {
+      "text": "The school hosts an ISEE testing day on Feb 6, 2027, or families book another date through the ISEE website. International applicants also take the TOEFL, an English test.",
+      "of": "5f5c2398",
+      "at": [
+        "providence-day:[96].quals.charlotte-country-day.text"
+      ],
+      "t": "La escuela organiza un día de pruebas del ISEE el 6 de febrero de 2027, o las familias reservan otra fecha en el sitio web del ISEE. Los aspirantes internacionales también hacen el TOEFL, una prueba de inglés."
+    },
+    {
+      "text": "The school names the ISEE for Grades 9–11, registered through the Educational Records Bureau and due by Feb 26, 2027. No entrance test is published for Grade 12.",
+      "of": "80a41f4d",
+      "at": [
+        "providence-day:[96].quals.charlotte-latin.text"
+      ],
+      "t": "La escuela nombra el ISEE para los grados 9–11, con inscripción a través del Educational Records Bureau y resultados para el 26 de febrero de 2027. No se publica ninguna prueba de ingreso para el grado 12."
+    },
+    {
+      "text": "The ISEE (Independent School Entrance Exam) covers verbal and quantitative ability, math, reading and writing. The school hosts it on campus December 12, 2026, and scores must be submitted by February 26, 2027.",
+      "of": "a3bcd503",
+      "at": [
+        "providence-day:[96].quals.covenant-day.text"
+      ],
+      "t": "El ISEE (Independent School Entrance Exam) evalúa la capacidad verbal y cuantitativa, las matemáticas, la lectura y la escritura. La escuela lo ofrece en el campus el 12 de diciembre de 2026, y los resultados deben enviarse antes del 26 de febrero de 2027."
+    },
+    {
+      "text": "“5th through 12th Grade students will take the Independent School Entrance Exam (ISEE),” a standardized admission test. Transcripts and teacher recommendations are also requested.",
+      "of": "c1c0dd00",
+      "at": [
+        "providence-day:[96].quals.davidson-day.text"
+      ],
+      "t": "“Los estudiantes de 5.º a 12.º grado harán el Independent School Entrance Exam (ISEE)”, una prueba de admisión estandarizada. También se piden expedientes académicos y recomendaciones de los maestros."
+    },
+    {
+      "text": "Upper School applicants send scores from one test of their choice. The school says “We will accept the ISEE, PSAT, SAT,PACT,ACT or SSAT.”",
+      "of": "1a419b60",
+      "at": [
+        "providence-day:[96].quals.gaston-day.text"
+      ],
+      "t": "Los aspirantes a Upper School envían los resultados de una prueba a su elección. La escuela dice: “Aceptaremos el ISEE, PSAT, SAT,PACT,ACT o SSAT”."
+    },
+    {
+      "text": "Student Services schedules the entrance test once every form arrives, and for high school the test also sets grade placement. Applicants “must score at or above their grade level” to be admitted, says the 2026–27 High School Profile.",
+      "of": "1c6b0b0f",
+      "at": [
+        "providence-day:[96].quals.hickory-grove-christian.text"
+      ],
+      "t": "Student Services programa la prueba de ingreso cuando llegan todos los formularios, y en secundaria la prueba también define la ubicación de grado. Los aspirantes “deben obtener una puntuación igual o superior a su nivel de grado” para ser admitidos, según el High School Profile 2026–27."
+    },
+    {
+      "text": "Scores are due by Feb 26, 2027, and families confirm the ISEE level with admissions. International applicants send ISEE scores plus the TOEFL if English is not their primary language.",
+      "of": "bd77dc04",
+      "at": [
+        "providence-day:[96].quals.providence-day.text"
+      ],
+      "t": "Los resultados vencen el 26 de febrero de 2027, y las familias confirman el nivel del ISEE con admisiones. Los aspirantes internacionales envían los resultados del ISEE y además el TOEFL si el inglés no es su idioma principal."
+    },
+    {
+      "text": "Student visit or shadow day",
+      "of": "9757dffe",
+      "at": [
+        "providence-day:[97].label"
+      ],
+      "t": "Visita del estudiante o jornada de acompañamiento"
+    },
+    {
+      "text": "A day for a 9th-grade applicant to attend classes.",
+      "of": "0facc914",
+      "at": [
+        "providence-day:[97].note"
+      ],
+      "t": "Un día en el que un aspirante a 9.º grado asiste a clases."
+    },
+    {
+      "text": "Visit Day",
+      "of": "2de9144e",
+      "at": [
+        "providence-day:[97].values.cannon"
+      ],
+      "t": "Visit Day"
+    },
+    {
+      "text": "By invitation",
+      "of": "01e08bd3",
+      "at": [
+        "providence-day:[97].values.charlotte-christian"
+      ],
+      "t": "Por invitación"
+    },
+    {
+      "text": "Requested",
+      "of": "77ea8663",
+      "at": [
+        "providence-day:[97].values.gaston-day"
+      ],
+      "t": "Se solicita"
+    },
+    {
+      "text": "Optional",
+      "of": "fdd15019",
+      "at": [
+        "providence-day:[97].values.providence-day"
+      ],
+      "t": "Opcional"
+    },
+    {
+      "text": "may be on the applicant’s checklist",
+      "of": "bd1e786d",
+      "at": [
+        "providence-day:[97].subs.cannon"
+      ],
+      "t": "puede estar en la lista de pendientes del aspirante"
+    },
+    {
+      "text": "a day on campus",
+      "of": "01c7fac4",
+      "at": [
+        "providence-day:[97].subs.carmel-christian"
+      ],
+      "t": "un día en el campus"
+    },
+    {
+      "text": "a family tour is suggested",
+      "of": "c6d400f1",
+      "at": [
+        "providence-day:[97].subs.charlotte-catholic"
+      ],
+      "t": "se sugiere una visita guiada en familia"
+    },
+    {
+      "text": "Visit Day with a shadow",
+      "of": "f0b8cbeb",
+      "at": [
+        "providence-day:[97].subs.charlotte-latin"
+      ],
+      "t": "Visit Day con acompañamiento"
+    },
+    {
+      "text": "a shadow morning",
+      "of": "a2eee028",
+      "at": [
+        "providence-day:[97].subs.covenant-day"
+      ],
+      "t": "una mañana de acompañamiento"
+    },
+    {
+      "text": "half or full shadow day",
+      "of": "3c38ab74",
+      "at": [
+        "providence-day:[97].subs.davidson-day"
+      ],
+      "t": "jornada de acompañamiento de medio día o día completo"
+    },
+    {
+      "text": "a partial-day shadow visit",
+      "of": "d0d519c9",
+      "at": [
+        "providence-day:[97].subs.gaston-day"
+      ],
+      "t": "una visita de acompañamiento de parte del día"
+    },
+    {
+      "text": "shadow day",
+      "of": "45e75bff",
+      "at": [
+        "providence-day:[97].subs.hickory-grove-christian"
+      ],
+      "t": "jornada de acompañamiento"
+    },
+    {
+      "text": "day visit",
+      "of": "2cb135ea",
+      "at": [
+        "providence-day:[97].subs.providence-day"
+      ],
+      "t": "visita de un día"
+    },
+    {
+      "text": "Cannon says each applicant’s checklist “may include” a Visit Day, a Dean Meeting and a writing sample. The checklist is set per applicant, so a visit is not promised for every family.",
+      "of": "4f996fe1",
+      "at": [
+        "providence-day:[97].quals.cannon.text"
+      ],
+      "t": "Cannon dice que la lista de pendientes de cada aspirante “puede incluir” un Visit Day, una Dean Meeting y una muestra de escritura. La lista se define para cada aspirante, así que no se promete una visita a todas las familias."
+    },
+    {
+      "text": "Applicants for grades 6–12 “spend a day on campus experiencing a taste of student life.” The school says “This visit is a requirement for 6th-12th grade students.”",
+      "of": "d818b4c3",
+      "at": [
+        "providence-day:[97].quals.carmel-christian.text"
+      ],
+      "t": "Los aspirantes a los grados 6–12 “pasan un día en el campus probando un poco de la vida estudiantil”. La escuela dice: “Esta visita es un requisito para los estudiantes de 6.º a 12.º grado”."
+    },
+    {
+      "text": "Neither the school’s nor MACS’s admissions pages describe a shadow day. The school says “We recommend scheduling a tour to visit Charlotte Catholic with your family.”",
+      "of": "acfe5f7d",
+      "at": [
+        "providence-day:[97].quals.charlotte-catholic.text"
+      ],
+      "t": "Ni las páginas de admisiones de la escuela ni las de MACS describen una jornada de acompañamiento. La escuela dice: “Recomendamos programar una visita guiada para conocer Charlotte Catholic con su familia”."
+    },
+    {
+      "text": "Student visit days happen only when the school invites the applicant, not on request. Separately, the school schedules a family interview once the applicant’s file is complete.",
+      "of": "55dc92fd",
+      "at": [
+        "providence-day:[97].quals.charlotte-christian.text"
+      ],
+      "t": "Los días de visita del estudiante se hacen solo cuando la escuela invita al aspirante, no a petición. Aparte, la escuela programa una entrevista familiar cuando el expediente del aspirante está completo."
+    },
+    {
+      "text": "The school’s admissions pages describe no shadow day for 9th grade. Each applicant meets a faculty member instead.",
+      "of": "cfe77987",
+      "at": [
+        "providence-day:[97].quals.charlotte-country-day.text"
+      ],
+      "t": "Las páginas de admisiones de la escuela no describen ninguna jornada de acompañamiento para 9.º grado. En su lugar, cada aspirante se reúne con un docente."
+    },
+    {
+      "text": "The family books the Visit Day. The student has an interview, meets a Latin Student Ambassador and will “experience the day in the life of a Latin student.”",
+      "of": "6f1ab173",
+      "at": [
+        "providence-day:[97].quals.charlotte-latin.text"
+      ],
+      "t": "La familia reserva el Visit Day. El estudiante tiene una entrevista, conoce a un Latin Student Ambassador y va a “vivir un día en la vida de un estudiante de Latin”."
+    },
+    {
+      "text": "The applicant spends a morning shadowing a current student, has lunch with peers and meets an admissions staff member. It is scheduled after applying.",
+      "of": "9810f148",
+      "at": [
+        "providence-day:[97].quals.covenant-day.text"
+      ],
+      "t": "El aspirante pasa una mañana acompañando a un estudiante actual, almuerza con compañeros y se reúne con un miembro del personal de admisiones. Se programa después de presentar la solicitud."
+    },
+    {
+      "text": "Scheduling the on-campus visit is step 3 of the school’s admission process. The applicant spends a half or full shadow day at school.",
+      "of": "e26158ee",
+      "at": [
+        "providence-day:[97].quals.davidson-day.text"
+      ],
+      "t": "Programar la visita al campus es el paso 3 del proceso de admisión de la escuela. El aspirante pasa una jornada de acompañamiento de medio día o de día completo en la escuela."
+    },
+    {
+      "text": "Applicants in grades 9–12 are asked to spend part of a day at the school. They “attend class, interact with students” and talk with faculty.",
+      "of": "907cdcac",
+      "at": [
+        "providence-day:[97].quals.gaston-day.text"
+      ],
+      "t": "A los aspirantes a los grados 9–12 se les pide pasar parte de un día en la escuela. “Asisten a clase, conviven con los estudiantes” y hablan con los docentes."
+    },
+    {
+      "text": "High school applicants must shadow a current Hickory Grove student for a day, requested through a shadow request form. Grades 6–8 have no shadow day.",
+      "of": "415b43df",
+      "at": [
+        "providence-day:[97].quals.hickory-grove-christian.text"
+      ],
+      "t": "Los aspirantes a secundaria deben acompañar durante un día a un estudiante actual de Hickory Grove, pedido mediante un formulario de solicitud de acompañamiento. Los grados 6–8 no tienen jornada de acompañamiento."
+    },
+    {
+      "text": "The school lists an “Optional Day Visit” among the grades 6–12 steps. Student and parent interviews are part of the same steps, tracked in the Charger Commons portal checklist.",
+      "of": "b1c5de66",
+      "at": [
+        "providence-day:[97].quals.providence-day.text"
+      ],
+      "t": "La escuela incluye una “visita opcional de un día” entre los pasos de los grados 6–12. Las entrevistas con el estudiante y con los padres forman parte de los mismos pasos, que se siguen en la lista de pendientes del portal Charger Commons."
+    },
+    {
+      "text": "Interview",
+      "of": "47260334",
+      "at": [
+        "providence-day:[98].label"
+      ],
+      "t": "Entrevista"
+    },
+    {
+      "text": "Who meets with the school for a 9th-grade application.",
+      "of": "88679941",
+      "at": [
+        "providence-day:[98].note"
+      ],
+      "t": "Quién se reúne con la escuela en una solicitud para 9.º grado."
+    },
+    {
+      "text": "Student",
+      "of": "1a07c0c0",
+      "at": [
+        "providence-day:[98].values.cannon",
+        "providence-day:[98].values.charlotte-country-day",
+        "providence-day:[98].values.charlotte-latin"
+      ],
+      "t": "Estudiante"
+    },
+    {
+      "text": "Student + both parents",
+      "of": "622746d1",
+      "at": [
+        "providence-day:[98].values.carmel-christian"
+      ],
+      "t": "Estudiante + ambos padres"
+    },
+    {
+      "text": "Family",
+      "of": "c46f8f49",
+      "at": [
+        "providence-day:[98].values.charlotte-christian",
+        "providence-day:[98].values.davidson-day",
+        "providence-day:[98].values.hickory-grove-christian"
+      ],
+      "t": "Familia"
+    },
+    {
+      "text": "Student + parents",
+      "of": "1abfaca8",
+      "at": [
+        "providence-day:[98].values.covenant-day",
+        "providence-day:[98].values.providence-day"
+      ],
+      "t": "Estudiante + padres"
+    },
+    {
+      "text": "plus a meeting with the dean",
+      "of": "375b32ba",
+      "at": [
+        "providence-day:[98].subs.cannon"
+      ],
+      "t": "más una reunión con el decano"
+    },
+    {
+      "text": "with the principal",
+      "of": "e0a7ffdc",
+      "at": [
+        "providence-day:[98].subs.carmel-christian"
+      ],
+      "t": "con el director"
+    },
+    {
+      "text": "meets a faculty member",
+      "of": "c1601a6e",
+      "at": [
+        "providence-day:[98].subs.charlotte-country-day"
+      ],
+      "t": "se reúne con un docente"
+    },
+    {
+      "text": "at the Visit Day",
+      "of": "9d8acb82",
+      "at": [
+        "providence-day:[98].subs.charlotte-latin"
+      ],
+      "t": "en el Visit Day"
+    },
+    {
+      "text": "A student interview is one of the five things the decision rests on. The applicant’s checklist “may include” a separate meeting with a dean as well.",
+      "of": "0fa407fb",
+      "at": [
+        "providence-day:[98].quals.cannon.text"
+      ],
+      "t": "Una entrevista con el estudiante es uno de los cinco elementos en los que se basa la decisión. La lista de pendientes del aspirante “puede incluir” además una reunión aparte con un decano."
+    },
+    {
+      "text": "Both parents have a formal interview, mainly for them “to share their personal story of their faith in Jesus.” The applicant also meets briefly with the principal.",
+      "of": "52f517cb",
+      "at": [
+        "providence-day:[98].quals.carmel-christian.text"
+      ],
+      "t": "Ambos padres tienen una entrevista formal, sobre todo para que “compartan su historia personal de fe en Jesús”. El aspirante también se reúne brevemente con el director."
+    },
+    {
+      "text": "The MACS application steps and required items list no interview. They do require test scores and principal and teacher recommendations.",
+      "of": "f6d1e488",
+      "at": [
+        "providence-day:[98].quals.charlotte-catholic.text"
+      ],
+      "t": "Los pasos de la solicitud de MACS y los documentos requeridos no incluyen ninguna entrevista. Sí exigen resultados de pruebas y recomendaciones del director y de los maestros."
+    },
+    {
+      "text": "The school schedules a family interview only once the applicant’s file materials are complete. Finishing the paperwork early moves the interview earlier.",
+      "of": "91295d93",
+      "at": [
+        "providence-day:[98].quals.charlotte-christian.text"
+      ],
+      "t": "La escuela programa una entrevista familiar solo cuando los documentos del expediente del aspirante están completos. Terminar el papeleo antes adelanta la entrevista."
+    },
+    {
+      "text": "Each applicant “meets with a grade-appropriate member of our faculty,” step 4 of the school’s six steps. It is due by Feb 26, 2027, with testing and supporting materials.",
+      "of": "588b6543",
+      "at": [
+        "providence-day:[98].quals.charlotte-country-day.text"
+      ],
+      "t": "Cada aspirante “se reúne con un docente adecuado a su grado”, el paso 4 de los seis pasos de la escuela. Vence el 26 de febrero de 2027, con las pruebas y los documentos complementarios."
+    },
+    {
+      "text": "The interview is part of the required Visit Day, which the family schedules. The same day pairs the student with a Latin Student Ambassador.",
+      "of": "aec7cc0d",
+      "at": [
+        "providence-day:[98].quals.charlotte-latin.text"
+      ],
+      "t": "La entrevista forma parte del Visit Day obligatorio, que programa la familia. Ese mismo día, el estudiante va acompañado de un Latin Student Ambassador."
+    },
+    {
+      "text": "Parents interview with the Admissions Director and are asked to discuss their Christian testimony; at least one parent must be a Christ-follower active in a local church. From Grade 6, the student is interviewed too.",
+      "of": "23256e86",
+      "at": [
+        "providence-day:[98].quals.covenant-day.text"
+      ],
+      "t": "Los padres tienen una entrevista con el Admissions Director y se les pide hablar de su testimonio cristiano; al menos uno de los padres debe ser seguidor de Cristo y participar activamente en una iglesia local. A partir del grado 6, también se entrevista al estudiante."
+    },
+    {
+      "text": "The first step is an initial interview and tour, when the family meets with the admission team. The school does not describe a separate student interview.",
+      "of": "260eddf1",
+      "at": [
+        "providence-day:[98].quals.davidson-day.text"
+      ],
+      "t": "El primer paso es una entrevista inicial con visita guiada, en la que la familia se reúne con el equipo de admisión. La escuela no describe una entrevista aparte con el estudiante."
+    },
+    {
+      "text": "Gaston Day’s admission page describes no Upper School interview. During the partial-day visit, the applicant attends class and talks with faculty.",
+      "of": "0f7191c6",
+      "at": [
+        "providence-day:[98].quals.gaston-day.text"
+      ],
+      "t": "La página de admisión de Gaston Day no describe ninguna entrevista para Upper School. Durante la visita de parte del día, el aspirante asiste a clase y habla con los docentes."
+    },
+    {
+      "text": "The family interview comes after testing, once the earlier steps have gone well. It covers the school’s mission, vision and statement of faith, and whether the school fits your family.",
+      "of": "c15e171d",
+      "at": [
+        "providence-day:[98].quals.hickory-grove-christian.text"
+      ],
+      "t": "La entrevista familiar llega después de las pruebas, si los pasos anteriores han ido bien. Trata la misión, la visión y la declaración de fe de la escuela, y si la escuela es adecuada para su familia."
+    },
+    {
+      "text": "The school lists “Student and Parent Interviews” for grades 6–12. They are due with the other materials by Feb 26, 2027 and are tracked in the portal checklist.",
+      "of": "69bd7d5a",
+      "at": [
+        "providence-day:[98].quals.providence-day.text"
+      ],
+      "t": "La escuela incluye “entrevistas con el estudiante y con los padres” para los grados 6–12. Vencen con los demás documentos el 26 de febrero de 2027 y se siguen en la lista de pendientes del portal."
+    },
+    {
+      "text": "Recommendations",
+      "of": "7e9ff507",
+      "at": [
+        "providence-day:[99].label"
+      ],
+      "t": "Recomendaciones"
+    },
+    {
+      "text": "Who writes one for a 9th-grade applicant.",
+      "of": "3b29b1d0",
+      "at": [
+        "providence-day:[99].note"
+      ],
+      "t": "Quién escribe una para un aspirante a 9.º grado."
+    },
+    {
+      "text": "Teachers",
+      "of": "02e37232",
+      "at": [
+        "providence-day:[99].values.cannon",
+        "providence-day:[99].values.charlotte-country-day",
+        "providence-day:[99].values.davidson-day"
+      ],
+      "t": "Maestros"
+    },
+    {
+      "text": "Teachers + pastor",
+      "of": "70e1e52c",
+      "at": [
+        "providence-day:[99].values.carmel-christian"
+      ],
+      "t": "Maestros + pastor"
+    },
+    {
+      "text": "Principal + teacher",
+      "of": "f3292b3e",
+      "at": [
+        "providence-day:[99].values.charlotte-catholic"
+      ],
+      "t": "Director + maestro"
+    },
+    {
+      "text": "English + math + principal or counselor",
+      "of": "f8c2114a",
+      "at": [
+        "providence-day:[99].values.charlotte-christian"
+      ],
+      "t": "Inglés + matemáticas + director u orientador"
+    },
+    {
+      "text": "English + math + principal or counselor + pastor",
+      "of": "c8254a14",
+      "at": [
+        "providence-day:[99].values.covenant-day",
+        "providence-day:[99].values.hickory-grove-christian"
+      ],
+      "t": "Inglés + matemáticas + director u orientador + pastor"
+    },
+    {
+      "text": "English + math teachers",
+      "of": "af944807",
+      "at": [
+        "providence-day:[99].values.gaston-day",
+        "providence-day:[99].values.providence-day"
+      ],
+      "t": "Maestros de inglés + matemáticas"
+    },
+    {
+      "text": "number not given",
+      "of": "91c23f8c",
+      "at": [
+        "providence-day:[99].subs.cannon",
+        "providence-day:[99].subs.davidson-day"
+      ],
+      "t": "número no indicado"
+    },
+    {
+      "text": "listed in the application portal",
+      "of": "0df67e7c",
+      "at": [
+        "providence-day:[99].subs.charlotte-country-day"
+      ],
+      "t": "aparecen en el portal de solicitud"
+    },
+    {
+      "text": "Teacher recommendations are one of the five things the decision rests on, with records, testing, writing samples and the interview. The school does not say which subjects.",
+      "of": "4a8e57b3",
+      "at": [
+        "providence-day:[99].quals.cannon.text"
+      ],
+      "t": "Las recomendaciones de los maestros son uno de los cinco elementos en los que se basa la decisión, junto con el expediente, las pruebas, las muestras de escritura y la entrevista. La escuela no dice de qué materias."
+    },
+    {
+      "text": "Recommendations from the family’s pastor and the student’s teacher(s) are required. The application system emails each one the request and collects the reply.",
+      "of": "284133b0",
+      "at": [
+        "providence-day:[99].quals.carmel-christian.text"
+      ],
+      "t": "Se exigen recomendaciones del pastor de la familia y del maestro o los maestros del estudiante. El sistema de solicitud envía a cada uno la petición por correo electrónico y recoge la respuesta."
+    },
+    {
+      "text": "MACS requires “Principal and Teacher Recommendations for all 6th - 12th” applicants. They are part of the checklist that must be complete by the priority deadline.",
+      "of": "0d486803",
+      "at": [
+        "providence-day:[99].quals.charlotte-catholic.text"
+      ],
+      "t": "MACS exige “recomendaciones del director y de los maestros para todos los aspirantes de 6.º a 12.º”. Forman parte de la lista de pendientes que debe estar completa antes de la fecha límite prioritaria."
+    },
+    {
+      "text": "Grades 7–12 need English, math and principal or school counselor recommendations, requested through the myCCS checklist. All are due by Feb 26, 2027, with current-year and two prior years of records.",
+      "of": "0c9bd806",
+      "at": [
+        "providence-day:[99].quals.charlotte-christian.text"
+      ],
+      "t": "Los grados 7–12 necesitan recomendaciones de inglés, de matemáticas y del director o del orientador escolar, que se piden a través de la lista de pendientes de myCCS. Todas vencen el 26 de febrero de 2027, con los expedientes del año actual y de los dos años anteriores."
+    },
+    {
+      "text": "The portal checklist lists which teacher recommendations and records your child’s grade needs. They are due with all materials by Feb 26, 2027.",
+      "of": "1b041758",
+      "at": [
+        "providence-day:[99].quals.charlotte-country-day.text"
+      ],
+      "t": "La lista de pendientes del portal indica qué recomendaciones de maestros y qué expedientes necesita el grado de su hijo. Vencen con todos los documentos el 26 de febrero de 2027."
+    },
+    {
+      "text": "The school’s public pages do not name recommendation forms for 9th grade. The Finalsite Enrollment portal lists each file item still due, and all file material is due Feb 26, 2027.",
+      "of": "8c151093",
+      "at": [
+        "providence-day:[99].quals.charlotte-latin.text"
+      ],
+      "t": "Las páginas públicas de la escuela no nombran formularios de recomendación para 9.º grado. El portal Finalsite Enrollment indica cada documento del expediente que falta, y todo el material del expediente vence el 26 de febrero de 2027."
+    },
+    {
+      "text": "Four forms: a math teacher, an English teacher, a principal or school counselor, and a pastor. All are filled in online and go to the email addresses you enter in the application.",
+      "of": "a764d958",
+      "at": [
+        "providence-day:[99].quals.covenant-day.text"
+      ],
+      "t": "Cuatro formularios: un maestro de matemáticas, un maestro de inglés, un director u orientador escolar y un pastor. Todos se completan en línea y van a los correos electrónicos que usted indica en la solicitud."
+    },
+    {
+      "text": "The school asks for “current transcripts and teacher recommendations.” It does not say how many teachers or which subjects.",
+      "of": "4d3026a4",
+      "at": [
+        "providence-day:[99].quals.davidson-day.text"
+      ],
+      "t": "La escuela pide “expedientes académicos actuales y recomendaciones de los maestros”. No dice cuántos maestros ni de qué materias."
+    },
+    {
+      "text": "Upper School applicants need recommendation forms from their current English and math teachers. The forms go into the file the Admissions Committee reviews.",
+      "of": "23e9cabb",
+      "at": [
+        "providence-day:[99].quals.gaston-day.text"
+      ],
+      "t": "Los aspirantes a Upper School necesitan formularios de recomendación de sus maestros actuales de inglés y de matemáticas. Los formularios van al expediente que revisa el Admissions Committee."
+    },
+    {
+      "text": "A math teacher, an English teacher, a principal or guidance counselor, and the family’s pastor, whose form every grade needs. Testing waits until all four have arrived.",
+      "of": "6bb08301",
+      "at": [
+        "providence-day:[99].quals.hickory-grove-christian.text"
+      ],
+      "t": "Un maestro de matemáticas, un maestro de inglés, un director u orientador escolar y el pastor de la familia, cuyo formulario se exige en todos los grados. Las pruebas esperan hasta que lleguen los cuatro."
+    },
+    {
+      "text": "An English Recommendation Form and a Math Recommendation Form go out through the Charger Commons portal checklist. Both are due with a Transcript Release Form by Feb 26, 2027.",
+      "of": "4f80435e",
+      "at": [
+        "providence-day:[99].quals.providence-day.text"
+      ],
+      "t": "Un English Recommendation Form y un Math Recommendation Form se envían a través de la lista de pendientes del portal Charger Commons. Ambos vencen junto con un Transcript Release Form el 26 de febrero de 2027."
+    },
+    {
+      "text": "Who gets priority",
+      "of": "0dfbd394",
+      "at": [
+        "providence-day:[100].label"
+      ],
+      "t": "Quién tiene prioridad"
+    },
+    {
+      "text": "Families the school considers first or gives an earlier window.",
+      "of": "da121d5c",
+      "at": [
+        "providence-day:[100].note"
+      ],
+      "t": "Familias que la escuela considera primero o a las que da un plazo anterior."
+    },
+    {
+      "text": "Siblings, staff children, participating Catholics",
+      "of": "0ce2fe6a",
+      "at": [
+        "providence-day:[100].values.charlotte-catholic"
+      ],
+      "t": "Hermanos, hijos del personal, católicos practicantes"
+    },
+    {
+      "text": "Siblings",
+      "of": "70b3463e",
+      "at": [
+        "providence-day:[100].values.charlotte-christian"
+      ],
+      "t": "Hermanos"
+    },
+    {
+      "text": "Church members, EEC students, siblings",
+      "of": "221127eb",
+      "at": [
+        "providence-day:[100].values.hickory-grove-christian"
+      ],
+      "t": "Miembros de la iglesia, alumnos del EEC, hermanos"
+    },
+    {
+      "text": "in that order",
+      "of": "75c9e48b",
+      "at": [
+        "providence-day:[100].subs.charlotte-catholic"
+      ],
+      "t": "en ese orden"
+    },
+    {
+      "text": "a JK/K applicant’s sibling hears Feb 26",
+      "of": "180467c3",
+      "at": [
+        "providence-day:[100].subs.charlotte-christian"
+      ],
+      "t": "un hermano de un aspirante a JK/K recibe respuesta el 26 de febrero"
+    },
+    {
+      "text": "window opens Nov 2, 2026",
+      "of": "02084a03",
+      "at": [
+        "providence-day:[100].subs.hickory-grove-christian"
+      ],
+      "t": "el plazo se abre el 2 de noviembre de 2026"
+    },
+    {
+      "text": "Cannon’s admissions pages and FAQ name no admission priority for siblings, alumni families or staff children. All applications received by January 15 are part of the first round.",
+      "of": "7eb5a803",
+      "at": [
+        "providence-day:[100].quals.cannon.text"
+      ],
+      "t": "Las páginas de admisiones y las preguntas frecuentes de Cannon no nombran ninguna prioridad de admisión para hermanos, familias de exalumnos ni hijos del personal. Todas las solicitudes recibidas antes del 15 de enero entran en la primera ronda."
+    },
+    {
+      "text": "Carmel’s admissions pages name no priority group. Its calendar says “Acceptances for qualified applicants are based on available space,” and for kindergarten the date an application is sent can affect admission.",
+      "of": "5b109e22",
+      "at": [
+        "providence-day:[100].quals.carmel-christian.text"
+      ],
+      "t": "Las páginas de admisiones de Carmel no nombran ningún grupo con prioridad. Su calendario dice que “la aceptación de los aspirantes que cumplen los requisitos depende de las plazas disponibles”, y en kindergarten la fecha en que se envía una solicitud puede influir en la admisión."
+    },
+    {
+      "text": "In the priority round, MACS considers siblings of current MACS students first, then children of MACS staff, then participating Catholics. Catholic priority needs a pastor-signed Parish Participation Voucher, uploaded by the deadline.",
+      "of": "9fcb0972",
+      "at": [
+        "providence-day:[100].quals.charlotte-catholic.text"
+      ],
+      "t": "En la ronda prioritaria, MACS considera primero a los hermanos de estudiantes actuales de MACS, después a los hijos del personal de MACS y después a los católicos practicantes. La prioridad católica requiere un Parish Participation Voucher firmado por el párroco, subido antes de la fecha límite."
+    },
+    {
+      "text": "A sibling of a JK or K applicant is decided on the JK/K track, Feb 26, 2027, whatever grade they apply for. No legacy or faculty-child preference is published.",
+      "of": "91954c92",
+      "at": [
+        "providence-day:[100].quals.charlotte-christian.text"
+      ],
+      "t": "Un hermano de un aspirante a JK o K se decide en el itinerario de JK/K, el 26 de febrero de 2027, sea cual sea el grado al que se presente. No se publica ninguna preferencia para hijos de exalumnos ni de docentes."
+    },
+    {
+      "text": "The school’s admissions pages state no sibling, legacy or faculty-child preference. Decisions come on fixed dates: Feb 26, 2027 for JK/K and Apr 9, 2027 for grades 1–12.",
+      "of": "bcb6106f",
+      "at": [
+        "providence-day:[100].quals.charlotte-country-day.text"
+      ],
+      "t": "Las páginas de admisiones de la escuela no indican ninguna preferencia para hermanos, hijos de exalumnos ni hijos de docentes. Las decisiones llegan en fechas fijas: el 26 de febrero de 2027 para JK/K y el 9 de abril de 2027 para los grados 1–12."
+    },
+    {
+      "text": "The school’s calendar listed a separate deadline for K-12 sibling applications, Oct 15, 2026. The school publishes no sibling, legacy or faculty-child admission preference for TK–12.",
+      "of": "21170448",
+      "at": [
+        "providence-day:[100].quals.charlotte-latin.text"
+      ],
+      "t": "El calendario de la escuela indicaba una fecha límite aparte para las solicitudes de hermanos de K-12, el 15 de octubre de 2026. La escuela no publica ninguna preferencia de admisión para hermanos, hijos de exalumnos ni hijos de docentes en TK–12."
+    },
+    {
+      "text": "The school’s admissions pages do not name any group of families that gets priority. Its January dates are “priority” deadlines, and later applications are scheduled for a visit “as slots become available.”",
+      "of": "7b1652c6",
+      "at": [
+        "providence-day:[100].quals.charlotte-prep.text"
+      ],
+      "t": "Las páginas de admisiones de la escuela no nombran ningún grupo de familias con prioridad. Sus fechas de enero son fechas límite “prioritarias”, y a las solicitudes posteriores se les programa una visita “a medida que haya horarios disponibles”."
+    },
+    {
+      "text": "The school’s admissions pages do not give siblings or any other group priority. Applying by the priority date secures a first-round decision; a later application is considered if space allows.",
+      "of": "95a26ef5",
+      "at": [
+        "providence-day:[100].quals.covenant-day.text"
+      ],
+      "t": "Las páginas de admisiones de la escuela no dan prioridad a los hermanos ni a ningún otro grupo. Presentar la solicitud antes de la fecha prioritaria asegura una decisión en la primera ronda; una solicitud posterior se considera si hay plazas."
+    },
+    {
+      "text": "Davidson Day’s admission and enrollment pages name no admission priority for siblings, alumni or staff families. Its enrollment instructions mention siblings only about the deposit’s bank account.",
+      "of": "2556fbfa",
+      "at": [
+        "providence-day:[100].quals.davidson-day.text"
+      ],
+      "t": "Las páginas de admisión y matriculación de Davidson Day no nombran ninguna prioridad de admisión para hermanos, exalumnos ni familias del personal. Sus instrucciones de matriculación mencionan a los hermanos solo en relación con la cuenta bancaria del depósito."
+    },
+    {
+      "text": "Gaston Day’s admissions pages give no admission priority for any group of applicants. Current families keep their child’s place by re-enrolling by the school’s February date.",
+      "of": "57fc52b4",
+      "at": [
+        "providence-day:[100].quals.gaston-day.text"
+      ],
+      "t": "Las páginas de admisiones de Gaston Day no dan prioridad de admisión a ningún grupo de aspirantes. Las familias actuales conservan la plaza de su hijo al volver a matricularlo antes de la fecha de febrero de la escuela."
+    },
+    {
+      "text": "Members of Hickory Grove Baptist Church, Early Education Center (EEC) students and siblings of current students can apply two weeks before other families. It is an earlier place in the queue, not a discount.",
+      "of": "004e42ac",
+      "at": [
+        "providence-day:[100].quals.hickory-grove-christian.text"
+      ],
+      "t": "Los miembros de Hickory Grove Baptist Church, los alumnos del Early Education Center (EEC) y los hermanos de estudiantes actuales pueden presentar la solicitud dos semanas antes que las demás familias. Es un lugar anterior en la fila, no un descuento."
+    },
+    {
+      "text": "The school’s admissions pages state no sibling, legacy or waitlist policy. Applications by the deadline get first-round review, and later ones are reviewed for any remaining seats.",
+      "of": "a3d124c9",
+      "at": [
+        "providence-day:[100].quals.providence-day.text"
+      ],
+      "t": "Las páginas de admisiones de la escuela no indican ninguna política para hermanos, hijos de exalumnos ni lista de espera. Las solicitudes presentadas antes de la fecha límite entran en la revisión de la primera ronda, y las posteriores se revisan para las plazas que queden."
+    },
+    {
+      "text": "Trinity’s admission pages do not name any group of families that gets priority. Kindergarten applies on an earlier calendar, by January 2, 2027, than every other grade.",
+      "of": "52cd122f",
+      "at": [
+        "providence-day:[100].quals.trinity-episcopal.text"
+      ],
+      "t": "Las páginas de admisión de Trinity no nombran ningún grupo de familias con prioridad. Kindergarten presenta la solicitud en un calendario anterior, antes del 2 de enero de 2027, que todos los demás grados."
     }
   ]
 }

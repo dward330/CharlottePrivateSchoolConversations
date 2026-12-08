@@ -184,3 +184,12 @@ scripted fetch gets HTTP 403). The FAQ says: "Davidson Day School currently offe
 Acclaim Scholars, which are for students in the class of 2030, and the Wolter Family Foundation
 Scholarship, which is for Upper School students. Merit and a demonstrated financial need criteria
 must be met." Upper School tuition still reads $26,910.
+
+### Re-verification 2026-12-08 (plan admissionscompare, implement review)
+
+The live [Admission Process](https://www.davidsonday.org/admission/admission-process) page,
+read 2026-12-08, prints the application fee: "you'll also send an application fee of $100".
+It gives no year and does not say whether the fee is refunded. The Financial Aid card's
+"Admission application fee" component moves from unpriced to `$100`, so the card's count
+becomes 6 priced. Full record: `source-material/admissions/_compare/Davidson Day - Admissions -
+Compare Row Research.md`.

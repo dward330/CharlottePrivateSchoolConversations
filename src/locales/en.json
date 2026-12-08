@@ -157,20 +157,31 @@
     "endsAtGrade8Tip": "{{school}} ends at grade 8, so this row does not apply.",
     "startsAtGrade9": "Starts at grade 9",
     "startsAtGrade9Tip": "{{school}} starts at grade 9, so this row does not apply.",
+    "noTk": "No TK",
+    "noTkTip": "{{school}} has no TK or JK grade, so this row does not apply.",
     "footnoteDivisions": "“Ends at grade 8” and “Starts at grade 9” mark a row that does not apply to a school’s grades.",
+    "footnoteNoTk": "“No TK” marks a row about the year before kindergarten, for a school whose youngest grade is kindergarten. TK or JK is the year before kindergarten; Charlotte Latin’s TK is for children who are newly five.",
     "lsKeyCodes": "<b>Included</b>: in-house, part of tuition · <b>Extra fee</b>: in-house, billed beyond tuition (amounts are on each school’s page) · <b>Referred out</b>: the school points families elsewhere · <b>Family provides</b>: the family supplies it · <gap>Not stated</gap>: not found on the school’s public pages, which is not the same as not offered.",
+    "admKeyGap": "<gap>Not stated</gap>: not found on the school’s public pages, which is not the same as not required. Dates are the {{cycle}} entry cycle unless a fee is marked {{prior}}; a date with no year is one the school prints the same every year.",
+    "admKeyTerms": "<b>CAIS</b>: the Charlotte Area Independent Schools group, whose member schools share kindergarten testing through one set of psychologists. <b>ISEE</b>: a common private-school entrance test for grades 2–12.",
     "lsKeyTint": "On rows that mix <b>Included</b> and <b>Extra fee</b>, the tint marks the schools where the service comes with tuition. It shows cost, not program quality.",
     "groups": {
       "academicSupport": "Academic support",
       "testingEvaluation": "Testing and evaluation",
       "therapy": "Therapy",
-      "wellnessHealth": "Wellness and health"
+      "wellnessHealth": "Wellness and health",
+      "keyDates": "Key dates · {{cycle}} entry",
+      "applyCosts": "What it costs to apply",
+      "admTesting": "Testing",
+      "visitReferences": "Visit, interview and references",
+      "priority": "Priority"
     },
     "qual": {
       "minimum": "At least",
       "range": "Published range",
       "official": "Official list",
-      "scope": "Scope note"
+      "scope": "Scope note",
+      "school": "What the school says"
     },
     "qualAria": "{{value}} — what this figure counts for {{school}}",
     "cupTipKind": "What it is",

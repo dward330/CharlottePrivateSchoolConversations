@@ -28,7 +28,8 @@
  *
  * Asserts:
  *   - exactly six `international-travel` rows, keys in plan order, contiguous
- *     and followed by nothing but TAIL_KEYS, the rows appended after them (an
+ *     and followed by nothing but TAIL_KEYS, the rows appended after them, and
+ *     the faith, Learning Support and Admissions rows their own gates place (an
  *     insert elsewhere shifts every overlay `[N]` path after it), all
  *     `compareOnly: true`;
  *   - every row lists the same school keys, including every school with a
@@ -176,15 +177,15 @@ function derive(p) {
 }
 
 // Placement: six contiguous rows, in plan order, followed only by TAIL_KEYS
-// (and the faith and Learning Support rows, which check:faithrows and
-// check:lsrows place).
+// (and the faith, Learning Support and Admissions rows, which check:faithrows,
+// check:lsrows and check:admrows place).
 const idx = VALUE_METRICS.map((r, i) => (r.topic === 'international-travel' ? i : -1)).filter((i) => i >= 0)
 if (idx.length !== KEYS.length) {
   findings.push(`expected ${KEYS.length} international-travel rows, found ${idx.length}`)
 } else {
   if (idx.some((v, i) => v !== idx[0] + i)) findings.push(`travel rows are not contiguous (indices ${idx.join(', ')})`)
   const tail = VALUE_METRICS.slice(idx[idx.length - 1] + 1)
-    .filter((r) => r.topic !== 'faith-spiritual-life' && r.topic !== 'learning-support')
+    .filter((r) => r.topic !== 'faith-spiritual-life' && r.topic !== 'learning-support' && r.topic !== 'admissions')
     .map((r) => r.key)
   if (tail.join(', ') !== TAIL_KEYS.join(', ')) {
     findings.push(`only ${TAIL_KEYS.join(', ')} may follow the travel rows in VALUE_METRICS (found: ${tail.join(', ') || 'nothing'}) — an insert elsewhere shifts overlay paths`)

@@ -7291,7 +7291,41 @@
         "providence-day:[78].values.hickory-grove-christian",
         "providence-day:[80].values.davidson-day",
         "providence-day:[80].values.providence-day",
-        "providence-day:[81].values.hickory-grove-christian"
+        "providence-day:[81].values.hickory-grove-christian",
+        "providence-day:[82].values.davidson-day",
+        "providence-day:[83].values.gaston-day",
+        "providence-day:[84].values.davidson-day",
+        "providence-day:[85].values.gaston-day",
+        "providence-day:[86].values.davidson-day",
+        "providence-day:[87].values.gaston-day",
+        "providence-day:[88].values.davidson-day",
+        "providence-day:[89].values.gaston-day",
+        "providence-day:[90].values.charlotte-latin",
+        "providence-day:[90].values.providence-day",
+        "providence-day:[91].values.cannon",
+        "providence-day:[91].values.charlotte-catholic",
+        "providence-day:[91].values.davidson-day",
+        "providence-day:[91].values.gaston-day",
+        "providence-day:[91].values.hickory-grove-christian",
+        "providence-day:[91].values.providence-day",
+        "providence-day:[92].values.davidson-day",
+        "providence-day:[92].values.gaston-day",
+        "providence-day:[92].values.trinity-episcopal",
+        "providence-day:[97].values.charlotte-catholic",
+        "providence-day:[97].values.charlotte-country-day",
+        "providence-day:[98].values.charlotte-catholic",
+        "providence-day:[98].values.gaston-day",
+        "providence-day:[99].values.charlotte-latin",
+        "providence-day:[100].values.cannon",
+        "providence-day:[100].values.carmel-christian",
+        "providence-day:[100].values.charlotte-country-day",
+        "providence-day:[100].values.charlotte-latin",
+        "providence-day:[100].values.charlotte-prep",
+        "providence-day:[100].values.covenant-day",
+        "providence-day:[100].values.davidson-day",
+        "providence-day:[100].values.gaston-day",
+        "providence-day:[100].values.providence-day",
+        "providence-day:[100].values.trinity-episcopal"
       ]
     },
     {
@@ -7381,7 +7415,12 @@
         "providence-day:[58].values.charlotte-christian",
         "providence-day:[58].values.covenant-day",
         "providence-day:[58].values.hickory-grove-christian",
-        "providence-day:[59].values.charlotte-catholic"
+        "providence-day:[59].values.charlotte-catholic",
+        "providence-day:[97].values.carmel-christian",
+        "providence-day:[97].values.charlotte-latin",
+        "providence-day:[97].values.covenant-day",
+        "providence-day:[97].values.davidson-day",
+        "providence-day:[97].values.hickory-grove-christian"
       ]
     },
     {
@@ -9607,6 +9646,2872 @@
       "of": "c64dfadf",
       "at": [
         "providence-day:[81].quals.providence-day.text"
+      ]
+    },
+    {
+      "t": "Date limite de candidature en TK ou JK",
+      "of": "8858beae",
+      "at": [
+        "providence-day:[82].label"
+      ]
+    },
+    {
+      "t": "L’année avant le Kindergarten. Les écoles l’appellent TK, JK ou Pre-K.",
+      "of": "abf0d052",
+      "at": [
+        "providence-day:[82].note"
+      ]
+    },
+    {
+      "t": "15 janvier",
+      "of": "c09d273c",
+      "at": [
+        "providence-day:[82].values.cannon",
+        "providence-day:[84].values.cannon",
+        "providence-day:[86].values.cannon",
+        "providence-day:[88].values.cannon"
+      ]
+    },
+    {
+      "t": "2 janvier 2027",
+      "of": "105471a1",
+      "at": [
+        "providence-day:[82].values.charlotte-christian",
+        "providence-day:[82].values.charlotte-country-day",
+        "providence-day:[82].values.charlotte-latin",
+        "providence-day:[82].values.charlotte-prep",
+        "providence-day:[82].values.covenant-day",
+        "providence-day:[82].values.providence-day",
+        "providence-day:[84].values.charlotte-christian",
+        "providence-day:[84].values.charlotte-country-day",
+        "providence-day:[84].values.charlotte-latin",
+        "providence-day:[84].values.charlotte-prep",
+        "providence-day:[84].values.covenant-day",
+        "providence-day:[84].values.providence-day",
+        "providence-day:[84].values.trinity-episcopal"
+      ]
+    },
+    {
+      "t": "En continu",
+      "of": "3914a792",
+      "at": [
+        "providence-day:[82].values.gaston-day",
+        "providence-day:[82].values.hickory-grove-christian",
+        "providence-day:[83].values.hickory-grove-christian",
+        "providence-day:[84].values.gaston-day",
+        "providence-day:[84].values.hickory-grove-christian",
+        "providence-day:[85].values.hickory-grove-christian",
+        "providence-day:[86].values.gaston-day",
+        "providence-day:[86].values.hickory-grove-christian",
+        "providence-day:[87].values.hickory-grove-christian",
+        "providence-day:[88].values.gaston-day",
+        "providence-day:[88].values.hickory-grove-christian",
+        "providence-day:[89].values.hickory-grove-christian"
+      ]
+    },
+    {
+      "t": "Junior Kindergarten ; premier tour, puis en continu",
+      "of": "d605c856",
+      "at": [
+        "providence-day:[82].subs.cannon"
+      ]
+    },
+    {
+      "t": "JK ; même date que le K",
+      "of": "fe1867da",
+      "at": [
+        "providence-day:[82].subs.charlotte-christian",
+        "providence-day:[82].subs.charlotte-country-day"
+      ]
+    },
+    {
+      "t": "TK, pour les enfants qui viennent d’avoir cinq ans",
+      "of": "fc190781",
+      "at": [
+        "providence-day:[82].subs.charlotte-latin"
+      ]
+    },
+    {
+      "t": "TK ; date limite prioritaire",
+      "of": "3f9881f9",
+      "at": [
+        "providence-day:[82].subs.charlotte-prep"
+      ]
+    },
+    {
+      "t": "JK ; date limite prioritaire",
+      "of": "de526d33",
+      "at": [
+        "providence-day:[82].subs.covenant-day"
+      ]
+    },
+    {
+      "t": "Junior Kindergarten",
+      "of": "5ee6535c",
+      "at": [
+        "providence-day:[82].subs.davidson-day"
+      ]
+    },
+    {
+      "t": "Pre-K ; date prioritaire le 15 février",
+      "of": "2c8b7060",
+      "at": [
+        "providence-day:[82].subs.gaston-day"
+      ]
+    },
+    {
+      "t": "TK ; ouvert au public le 16 novembre 2026",
+      "of": "cee43a49",
+      "at": [
+        "providence-day:[82].subs.hickory-grove-christian"
+      ]
+    },
+    {
+      "t": "TK ; même date que le K",
+      "of": "695ae580",
+      "at": [
+        "providence-day:[82].subs.providence-day"
+      ]
+    },
+    {
+      "t": "Cannon indique chaque année le 15 janvier comme date du premier tour, sans année, pour tous les niveaux, y compris le Junior Kindergarten. Les candidatures plus tardives sont examinées en continu à partir du 16 mars, « dans la limite des places disponibles ».",
+      "of": "3e40f81d",
+      "at": [
+        "providence-day:[82].quals.cannon.text"
+      ]
+    },
+    {
+      "t": "C’est une date prioritaire CAIS pour la candidature en JK et ses frais de $100. Ensuite, l’école « maintient des admissions en continu lorsque le niveau a des places ».",
+      "of": "42c2f9a7",
+      "at": [
+        "providence-day:[82].quals.charlotte-christian.text"
+      ]
+    },
+    {
+      "t": "Le formulaire de candidature et les frais de $100 sont dus à cette date. La recommandation de l’enseignant suit au plus tard le 15 janvier 2027, puis le test CAIS et la visite en classe de l’enfant au plus tard le 1er février 2027.",
+      "of": "1a36a408",
+      "at": [
+        "providence-day:[82].quals.charlotte-country-day.text"
+      ]
+    },
+    {
+      "t": "Seule la candidature est due à cette date ; la brochure CAIS vers laquelle l’école renvoie fixe les tests au 1er février 2027. Aucune date limite d’âge ou d’anniversaire n’est publiée, donc les familles demandent aux admissions où se situe leur enfant.",
+      "of": "aa3747bf",
+      "at": [
+        "providence-day:[82].quals.charlotte-latin.text"
+      ]
+    },
+    {
+      "t": "Le TK candidate sur le parcours Early School et Kindergarten, via le portail FACTS, avec les frais de $100. Les candidats en TK ne passent aucun test, et la recommandation de l’enseignant est due le 1er février 2027.",
+      "of": "dbfd5c0f",
+      "at": [
+        "providence-day:[82].quals.charlotte-prep.text"
+      ]
+    },
+    {
+      "t": "Le Junior Kindergarten (JK) candidate avant cette date prioritaire, avec les frais de $100 ; les tests et les documents sont dus le 1er février 2027. Une candidature plus tardive est examinée s’il reste de la place.",
+      "of": "7a8af347",
+      "at": [
+        "providence-day:[82].quals.covenant-day.text"
+      ]
+    },
+    {
+      "t": "Les pages d’admission de Davidson Day ne donnent pas de date limite de candidature pour le Junior Kindergarten. Sa page sur la procédure indique que les décisions du premier tour arrivent début mars.",
+      "of": "38f1c3eb",
+      "at": [
+        "providence-day:[82].quals.davidson-day.text"
+      ]
+    },
+    {
+      "t": "Gaston Day examine les candidatures « au fil de l’eau, selon les places disponibles ». Elle conseille de candidater avant le 15 février chaque année, et les enfants de Pre-K doivent avoir 4 ans au 15 août.",
+      "of": "a2a5c16b",
+      "at": [
+        "providence-day:[82].quals.gaston-day.text"
+      ]
+    },
+    {
+      "t": "Les membres de l’église, les élèves de l’Early Education Center (EEC) et les frères et sœurs d’élèves actuels peuvent candidater à partir du 2 novembre 2026. Il n’y a pas de date de clôture ; l’admission se fait en continu, selon les places dans le niveau.",
+      "of": "1a2c2a65",
+      "at": [
+        "providence-day:[82].quals.hickory-grove-christian.text"
+      ]
+    },
+    {
+      "t": "Les candidatures reçues avant cette date passent au premier tour, et les documents ainsi que les trois évaluations de TK sont dus le 1er février 2027. Les candidatures plus tardives sont examinées en continu pour les places restantes.",
+      "of": "82879c8d",
+      "at": [
+        "providence-day:[82].quals.providence-day.text"
+      ]
+    },
+    {
+      "t": "Décisions de TK ou JK communiquées",
+      "of": "bdfa8482",
+      "at": [
+        "providence-day:[83].label"
+      ]
+    },
+    {
+      "t": "Quand les familles reçoivent une réponse, pour les candidatures déposées avant la date limite.",
+      "of": "7fe8de0d",
+      "at": [
+        "providence-day:[83].note",
+        "providence-day:[85].note",
+        "providence-day:[87].note",
+        "providence-day:[89].note"
+      ]
+    },
+    {
+      "t": "1er mars",
+      "of": "e8ed8f20",
+      "at": [
+        "providence-day:[83].values.cannon",
+        "providence-day:[85].values.cannon",
+        "providence-day:[87].values.cannon",
+        "providence-day:[89].values.cannon"
+      ]
+    },
+    {
+      "t": "26 février 2027",
+      "of": "fa7e6753",
+      "at": [
+        "providence-day:[83].values.charlotte-christian",
+        "providence-day:[83].values.charlotte-country-day",
+        "providence-day:[83].values.charlotte-latin",
+        "providence-day:[83].values.charlotte-prep",
+        "providence-day:[83].values.covenant-day",
+        "providence-day:[83].values.providence-day",
+        "providence-day:[85].values.charlotte-christian",
+        "providence-day:[85].values.charlotte-country-day",
+        "providence-day:[85].values.charlotte-latin",
+        "providence-day:[85].values.charlotte-prep",
+        "providence-day:[85].values.covenant-day",
+        "providence-day:[85].values.providence-day",
+        "providence-day:[85].values.trinity-episcopal"
+      ]
+    },
+    {
+      "t": "Début mars",
+      "of": "a36c2b27",
+      "at": [
+        "providence-day:[83].values.davidson-day",
+        "providence-day:[85].values.davidson-day",
+        "providence-day:[87].values.davidson-day",
+        "providence-day:[89].values.davidson-day"
+      ]
+    },
+    {
+      "t": "décisions du premier tour",
+      "of": "97a7e8a3",
+      "at": [
+        "providence-day:[83].subs.cannon",
+        "providence-day:[85].subs.cannon",
+        "providence-day:[87].subs.cannon",
+        "providence-day:[89].subs.cannon"
+      ]
+    },
+    {
+      "t": "envoyées par e-mail",
+      "of": "5ea11246",
+      "at": [
+        "providence-day:[83].subs.charlotte-prep",
+        "providence-day:[85].subs.charlotte-prep",
+        "providence-day:[85].subs.trinity-episcopal",
+        "providence-day:[87].subs.trinity-episcopal"
+      ]
+    },
+    {
+      "t": "premier tour",
+      "of": "22d63b99",
+      "at": [
+        "providence-day:[83].subs.davidson-day",
+        "providence-day:[85].subs.davidson-day",
+        "providence-day:[87].subs.davidson-day",
+        "providence-day:[89].subs.davidson-day"
+      ]
+    },
+    {
+      "t": "décisions envoyées par courrier",
+      "of": "446be4c2",
+      "at": [
+        "providence-day:[83].subs.gaston-day",
+        "providence-day:[85].subs.gaston-day",
+        "providence-day:[87].subs.gaston-day",
+        "providence-day:[89].subs.gaston-day"
+      ]
+    },
+    {
+      "t": "pas de date fixe",
+      "of": "b82a6abc",
+      "at": [
+        "providence-day:[83].subs.hickory-grove-christian",
+        "providence-day:[85].subs.hickory-grove-christian",
+        "providence-day:[87].subs.hickory-grove-christian",
+        "providence-day:[89].subs.hickory-grove-christian"
+      ]
+    },
+    {
+      "t": "Le calendrier de l’école indique que les lettres de décision du premier tour sont « envoyées par courrier » le 1er mars. Les familles qui acceptent renvoient en ligne le contrat d’inscription des nouveaux élèves au plus tard le 15 mars.",
+      "of": "5f7e3e1f",
+      "at": [
+        "providence-day:[83].quals.cannon.text"
+      ]
+    },
+    {
+      "t": "Les décisions sont publiées à 4 p.m. dans l’onglet des décisions de myCCS, le portail d’admission de l’école. Le contrat d’inscription signé est dû avant midi le 5 mars 2027.",
+      "of": "aa7069f3",
+      "at": [
+        "providence-day:[83].quals.charlotte-christian.text"
+      ]
+    },
+    {
+      "t": "Les décisions sont communiquées à cette date, et la réponse de la famille ainsi que le contrat d’inscription sont dus le 5 mars 2027. Toute aide financière accordée est envoyée avec le contrat.",
+      "of": "9b4eb32a",
+      "at": [
+        "providence-day:[83].quals.charlotte-country-day.text"
+      ]
+    },
+    {
+      "t": "L’école appelle ce jour la « journée de notification TK et K », et les décisions d’aide financière arrivent le même jour. La brochure CAIS vers laquelle l’école renvoie fixe la remise du contrat d’inscription au 5 mars 2027.",
+      "of": "899905b7",
+      "at": [
+        "providence-day:[83].quals.charlotte-latin.text"
+      ]
+    },
+    {
+      "t": "Les décisions sont envoyées par e-mail à 4:00 p.m. Le contrat d’inscription et le versement initial de $2,000 sont dus avant midi le 5 mars 2027.",
+      "of": "976da693",
+      "at": [
+        "providence-day:[83].quals.charlotte-prep.text"
+      ]
+    },
+    {
+      "t": "Les décisions prioritaires sont envoyées par e-mail à 4:00 p.m., six semaines avant le calendrier des niveaux 1–11. Le contrat d’inscription signé est dû avant midi le 5 mars 2027.",
+      "of": "5860842c",
+      "at": [
+        "providence-day:[83].quals.covenant-day.text"
+      ]
+    },
+    {
+      "t": "« Le premier tour des décisions d’admission est communiqué début mars », une seule ligne pour tous les niveaux. L’école ne donne pas de date exacte et ne dit pas comment les décisions sont envoyées.",
+      "of": "eb6c869e",
+      "at": [
+        "providence-day:[83].quals.davidson-day.text"
+      ]
+    },
+    {
+      "t": "Gaston Day ne donne aucune date de décision pour le Pre-K. Après une évaluation de maturité scolaire sur le campus et l’examen du comité d’admission, « la notification d’admission sera envoyée par courrier ».",
+      "of": "6cccaae8",
+      "at": [
+        "providence-day:[83].quals.gaston-day.text"
+      ]
+    },
+    {
+      "t": "La décision est envoyée par écrit une fois les tests et l’entretien familial terminés. Si votre enfant est admis, un acompte non remboursable de $500 est dû et vient en déduction des frais de scolarité.",
+      "of": "797f3711",
+      "at": [
+        "providence-day:[83].quals.hickory-grove-christian.text"
+      ]
+    },
+    {
+      "t": "Les décisions du premier tour sont communiquées à 4:00 p.m. Le contrat signé et l’acompte de $2,500 sont dus à midi le 5 mars 2027.",
+      "of": "991bf0ed",
+      "at": [
+        "providence-day:[83].quals.providence-day.text"
+      ]
+    },
+    {
+      "t": "Date limite de candidature en Kindergarten",
+      "of": "129a5261",
+      "at": [
+        "providence-day:[84].label"
+      ]
+    },
+    {
+      "t": "Le dernier jour pour candidater en Kindergarten.",
+      "of": "4eb39d72",
+      "at": [
+        "providence-day:[84].note"
+      ]
+    },
+    {
+      "t": "6 janvier 2027",
+      "of": "262c520d",
+      "at": [
+        "providence-day:[84].values.carmel-christian"
+      ]
+    },
+    {
+      "t": "premier tour, tous niveaux ; puis en continu",
+      "of": "b28d593f",
+      "at": [
+        "providence-day:[84].subs.cannon"
+      ]
+    },
+    {
+      "t": "date limite anticipée le 2 décembre 2026, avec $100 de réduction sur les frais",
+      "of": "fb52c421",
+      "at": [
+        "providence-day:[84].subs.carmel-christian"
+      ]
+    },
+    {
+      "t": "date limite prioritaire ; candidatures plus tardives encore possibles",
+      "of": "326a2872",
+      "at": [
+        "providence-day:[84].subs.charlotte-prep"
+      ]
+    },
+    {
+      "t": "date limite prioritaire",
+      "of": "281460ef",
+      "at": [
+        "providence-day:[84].subs.covenant-day",
+        "providence-day:[86].subs.charlotte-prep"
+      ]
+    },
+    {
+      "t": "date prioritaire le 15 février, tous niveaux",
+      "of": "5fdff724",
+      "at": [
+        "providence-day:[84].subs.gaston-day"
+      ]
+    },
+    {
+      "t": "ouvert au public le 16 novembre 2026",
+      "of": "dba169c7",
+      "at": [
+        "providence-day:[84].subs.hickory-grove-christian",
+        "providence-day:[86].subs.hickory-grove-christian",
+        "providence-day:[88].subs.hickory-grove-christian"
+      ]
+    },
+    {
+      "t": "Le 15 janvier est la date du premier tour pour tous les niveaux, indiquée de la même façon chaque année. Les documents complémentaires sont dus le 15 février, et les candidatures plus tardives sont examinées en continu à partir du 16 mars.",
+      "of": "233a7756",
+      "at": [
+        "providence-day:[84].quals.cannon.text"
+      ]
+    },
+    {
+      "t": "Les candidats en Kindergarten « doivent avoir cinq ans au 31 juillet » de l’année scolaire. Après la date limite, l’école « accepte encore des candidatures en continu », selon les places.",
+      "of": "29d62d57",
+      "at": [
+        "providence-day:[84].quals.carmel-christian.text"
+      ]
+    },
+    {
+      "t": "La candidature et les frais de $100 sont dus à cette date prioritaire CAIS, deux semaines avant les niveaux 1–12. La recommandation de l’enseignant suit au plus tard le 15 janvier 2027 et les tests CAIS au plus tard le 1er février 2027.",
+      "of": "7245afa8",
+      "at": [
+        "providence-day:[84].quals.charlotte-christian.text"
+      ]
+    },
+    {
+      "t": "Le formulaire de candidature et les frais de $100 sont dus à cette date, deux semaines avant les niveaux 1–12. Les tests CAIS et la visite en classe de l’enfant suivent au plus tard le 1er février 2027.",
+      "of": "ee7cb274",
+      "at": [
+        "providence-day:[84].quals.charlotte-country-day.text"
+      ]
+    },
+    {
+      "t": "La candidature est due à cette date, treize jours avant les niveaux 1–11. L’école ne publie aucune date pour le reste du dossier ; la liste de contrôle du portail indique ce qui reste à fournir.",
+      "of": "21ec6e69",
+      "at": [
+        "providence-day:[84].quals.charlotte-latin.text"
+      ]
+    },
+    {
+      "t": "Candidatez sur le portail FACTS et payez les frais de $100 avant cette date ; les tests et la recommandation de l’enseignant sont dus le 1er février 2027. Les candidatures plus tardives « recevront une date de visite à mesure que des créneaux se libèrent ».",
+      "of": "3b0d4a30",
+      "at": [
+        "providence-day:[84].quals.charlotte-prep.text"
+      ]
+    },
+    {
+      "t": "La candidature et les frais de $100 sont dus à cette date prioritaire, deux semaines avant les niveaux 1–11. Pour candidater en Kindergarten, l’enfant doit avoir cinq ans au 1er juin 2027.",
+      "of": "3d69e4f4",
+      "at": [
+        "providence-day:[84].quals.covenant-day.text"
+      ]
+    },
+    {
+      "t": "Les pages d’admission de Davidson Day ne donnent pas de date limite de candidature pour le Kindergarten. Sa page sur la procédure indique que les décisions du premier tour arrivent début mars.",
+      "of": "a90fa778",
+      "at": [
+        "providence-day:[84].quals.davidson-day.text"
+      ]
+    },
+    {
+      "t": "Les candidatures sont examinées à leur arrivée, tant qu’il reste de la place. L’école recommande de candidater avant le 15 février, date indiquée de la même façon chaque année, et les candidats en Kindergarten doivent avoir 5 ans au 15 août.",
+      "of": "32343661",
+      "at": [
+        "providence-day:[84].quals.gaston-day.text"
+      ]
+    },
+    {
+      "t": "Les membres de l’église, les élèves de l’Early Education Center (EEC) et les frères et sœurs peuvent candidater à partir du 2 novembre 2026. Un enfant qui a cinq ans au plus tard le 16 octobre peut entrer en Kindergarten (K5) ; l’admission se fait ensuite en continu, selon les places.",
+      "of": "abeaa30d",
+      "at": [
+        "providence-day:[84].quals.hickory-grove-christian.text"
+      ]
+    },
+    {
+      "t": "Les candidatures reçues avant cette date passent au premier tour. Le WPPSI-IV, la School Readiness Screening et la Classroom Visit sont tous dus au plus tard le 1er février 2027.",
+      "of": "12c99eff",
+      "at": [
+        "providence-day:[84].quals.providence-day.text"
+      ]
+    },
+    {
+      "t": "La candidature et les frais de $100 sont dus via le portail FACTS, deux semaines avant tous les autres niveaux. Les recommandations et le test WPPSI-IV sont dus le 1er février 2027.",
+      "of": "6ca324da",
+      "at": [
+        "providence-day:[84].quals.trinity-episcopal.text"
+      ]
+    },
+    {
+      "t": "Décisions de Kindergarten communiquées",
+      "of": "7b07a245",
+      "at": [
+        "providence-day:[85].label"
+      ]
+    },
+    {
+      "t": "23 février 2027",
+      "of": "885cdbcc",
+      "at": [
+        "providence-day:[85].values.carmel-christian"
+      ]
+    },
+    {
+      "t": "pour les dossiers complets au 2 février",
+      "of": "b3686c2c",
+      "at": [
+        "providence-day:[85].subs.carmel-christian"
+      ]
+    },
+    {
+      "t": "Les lettres de décision du premier tour sont envoyées par courrier le 1er mars. Les contrats d’inscription des nouveaux élèves sont ensuite dus en ligne le 15 mars.",
+      "of": "8d56b7f9",
+      "at": [
+        "providence-day:[85].quals.cannon.text"
+      ]
+    },
+    {
+      "t": "Les décisions commencent le 23 février 2027 pour les dossiers complets au 2 février 2027. La famille est « informée par e-mail » après l’examen final du comité d’admission.",
+      "of": "bd19b943",
+      "at": [
+        "providence-day:[85].quals.carmel-christian.text"
+      ]
+    },
+    {
+      "t": "La décision apparaît dans l’onglet des décisions de myCCS à 4 p.m., six semaines avant le calendrier des niveaux 1–12. Les familles renvoient le contrat d’inscription avant midi le 5 mars 2027.",
+      "of": "9c4f9ad3",
+      "at": [
+        "providence-day:[85].quals.charlotte-christian.text"
+      ]
+    },
+    {
+      "t": "Le Kindergarten reçoit sa réponse six semaines avant les niveaux 1–12. La réponse de la famille et le contrat d’inscription sont dus le 5 mars 2027.",
+      "of": "264a3435",
+      "at": [
+        "providence-day:[85].quals.charlotte-country-day.text"
+      ]
+    },
+    {
+      "t": "Les décisions d’admission et d’aide financière arrivent toutes deux lors de cette journée de notification. La brochure CAIS vers laquelle l’école renvoie fixe la remise du contrat d’inscription au 5 mars 2027.",
+      "of": "bde5a42e",
+      "at": [
+        "providence-day:[85].quals.charlotte-latin.text"
+      ]
+    },
+    {
+      "t": "Les décisions sont envoyées par e-mail à 4:00 p.m., six semaines avant les niveaux 1–8. Le contrat d’inscription et le versement initial de $2,000 sont dus avant midi le 5 mars 2027.",
+      "of": "437520f1",
+      "at": [
+        "providence-day:[85].quals.charlotte-prep.text"
+      ]
+    },
+    {
+      "t": "Les décisions prioritaires sont envoyées par e-mail à 4:00 p.m. Le contrat d’inscription signé et l’acompte de $1,000 sont dus avant midi le 5 mars 2027.",
+      "of": "d524d0a8",
+      "at": [
+        "providence-day:[85].quals.covenant-day.text"
+      ]
+    },
+    {
+      "t": "La page sur la procédure de l’école donne une seule ligne de décision pour tous les niveaux : « Le premier tour des décisions d’admission est communiqué début mars. » Aucune date exacte n’est indiquée.",
+      "of": "2f96b666",
+      "at": [
+        "providence-day:[85].quals.davidson-day.text"
+      ]
+    },
+    {
+      "t": "Aucune date de décision n’est publiée. Une fois le dossier complet et l’évaluation de maturité scolaire passée sur le campus, le comité d’admission l’examine et envoie la décision par courrier.",
+      "of": "618b9b03",
+      "at": [
+        "providence-day:[85].quals.gaston-day.text"
+      ]
+    },
+    {
+      "t": "La décision est envoyée par écrit et tient compte des tests, des recommandations, de l’entretien et des rapports de comportement. Une suspension, une exclusion ou un échec à un cours dans le dossier entraîne un refus automatique.",
+      "of": "93850cc3",
+      "at": [
+        "providence-day:[85].quals.hickory-grove-christian.text"
+      ]
+    },
+    {
+      "t": "Les décisions du premier tour sont communiquées à 4:00 p.m. Toute décision d’aide financière figure dans l’Enrollment Agreement, dû avec l’acompte à midi le 5 mars 2027.",
+      "of": "d02341fa",
+      "at": [
+        "providence-day:[85].quals.providence-day.text"
+      ]
+    },
+    {
+      "t": "Les décisions sont envoyées par e-mail le vendredi 26 février 2027, et aucune école CAIS n’exige de contrat avant le 5 mars 2027. Chaque famille qui termine la procédure est invitée à une Follow-Up Conference, quelle que soit l’issue.",
+      "of": "0373a78d",
+      "at": [
+        "providence-day:[85].quals.trinity-episcopal.text"
+      ]
+    },
+    {
+      "t": "Date limite de candidature en 6e année",
+      "of": "267ea753",
+      "at": [
+        "providence-day:[86].label"
+      ]
+    },
+    {
+      "t": "Le dernier jour pour candidater afin d’entrer au collège dans cette école.",
+      "of": "b1cb25ff",
+      "at": [
+        "providence-day:[86].note"
+      ]
+    },
+    {
+      "t": "3 février 2027",
+      "of": "8130a6ba",
+      "at": [
+        "providence-day:[86].values.carmel-christian",
+        "providence-day:[88].values.carmel-christian"
+      ]
+    },
+    {
+      "t": "15 janvier 2027",
+      "of": "b1671085",
+      "at": [
+        "providence-day:[86].values.charlotte-christian",
+        "providence-day:[86].values.charlotte-country-day",
+        "providence-day:[86].values.charlotte-latin",
+        "providence-day:[86].values.charlotte-prep",
+        "providence-day:[86].values.covenant-day",
+        "providence-day:[86].values.providence-day",
+        "providence-day:[86].values.trinity-episcopal",
+        "providence-day:[88].values.charlotte-christian",
+        "providence-day:[88].values.charlotte-country-day",
+        "providence-day:[88].values.charlotte-latin",
+        "providence-day:[88].values.covenant-day",
+        "providence-day:[88].values.providence-day"
+      ]
+    },
+    {
+      "t": "premier tour ; puis en continu",
+      "of": "1d56cbcd",
+      "at": [
+        "providence-day:[86].subs.cannon",
+        "providence-day:[88].subs.cannon"
+      ]
+    },
+    {
+      "t": "date limite prioritaire ; puis en continu",
+      "of": "b7e5d0eb",
+      "at": [
+        "providence-day:[86].subs.covenant-day",
+        "providence-day:[88].subs.covenant-day"
+      ]
+    },
+    {
+      "t": "date prioritaire le 15 février",
+      "of": "690d7168",
+      "at": [
+        "providence-day:[86].subs.gaston-day",
+        "providence-day:[88].subs.gaston-day"
+      ]
+    },
+    {
+      "t": "Les candidatures reçues avant le 15 janvier, une date que Cannon indique de la même façon chaque année, font partie des décisions du premier tour. Les suivantes sont traitées en continu à partir du 16 mars.",
+      "of": "c2032c46",
+      "at": [
+        "providence-day:[86].quals.cannon.text"
+      ]
+    },
+    {
+      "t": "Le 3 février 2027 est la date limite unique pour les niveaux 1–12. Ensuite, l’école « accepte encore des candidatures en continu », et les admissions dépendent des places disponibles.",
+      "of": "107d10da",
+      "at": [
+        "providence-day:[86].quals.carmel-christian.text"
+      ]
+    },
+    {
+      "t": "Cette date prioritaire CAIS concerne la candidature et les frais de $100 ; le questionnaire, les recommandations, les dossiers scolaires et les scores ISEE sont dus le 26 février 2027. Ensuite, les admissions se font en continu lorsque le niveau a des places.",
+      "of": "17b2578e",
+      "at": [
+        "providence-day:[86].quals.charlotte-christian.text"
+      ]
+    },
+    {
+      "t": "Le formulaire de candidature et les frais de $100 sont dus à cette date. L’ISEE, la rencontre avec un enseignant et les pièces justificatives suivent au plus tard le 26 février 2027, et la 6e année se trouve sur le campus Bissell.",
+      "of": "e0ad94cf",
+      "at": [
+        "providence-day:[86].quals.charlotte-country-day.text"
+      ]
+    },
+    {
+      "t": "C’est la date limite pour les niveaux 1–11. L’ISEE et toutes les pièces du dossier sont dus le 26 février 2027, et la sixième année est une année où l’école « s’agrandit naturellement ».",
+      "of": "30be33c3",
+      "at": [
+        "providence-day:[86].quals.charlotte-latin.text"
+      ]
+    },
+    {
+      "t": "Candidatez sur le portail FACTS et payez les frais de $100 avant cette date prioritaire. Les recommandations, les résultats ISEE et les relevés de notes sont dus le 26 février 2027.",
+      "of": "0b47449f",
+      "at": [
+        "providence-day:[86].quals.charlotte-prep.text"
+      ]
+    },
+    {
+      "t": "La candidature et les frais de $100 sont dus à cette date prioritaire, et les scores ISEE doivent être envoyés au plus tard le 26 février 2027. Une candidature plus tardive n’obtient ni journée d’immersion ni entretien avant la fin des décisions prioritaires, le 9 avril.",
+      "of": "3dc230c1",
+      "at": [
+        "providence-day:[86].quals.covenant-day.text",
+        "providence-day:[88].quals.covenant-day.text"
+      ]
+    },
+    {
+      "t": "Les pages d’admission de Davidson Day ne donnent pas de date limite de candidature pour la 6e année. Sa page sur la procédure indique que les décisions du premier tour arrivent début mars.",
+      "of": "9f1d36e9",
+      "at": [
+        "providence-day:[86].quals.davidson-day.text"
+      ]
+    },
+    {
+      "t": "Le même examen en continu et la même date conseillée du 15 février valent pour toutes les divisions. La date ne comporte pas d’année et reste la même d’une année sur l’autre.",
+      "of": "d221af8f",
+      "at": [
+        "providence-day:[86].quals.gaston-day.text"
+      ]
+    },
+    {
+      "t": "Les membres de l’église, les élèves de l’Early Education Center (EEC) et les frères et sœurs peuvent candidater à partir du 2 novembre 2026. Les tests ne sont programmés qu’après réception des quatre recommandations et des dossiers scolaires ; ce sont donc les formulaires qui donnent le rythme.",
+      "of": "d78fbfa6",
+      "at": [
+        "providence-day:[86].quals.hickory-grove-christian.text"
+      ]
+    },
+    {
+      "t": "Les candidatures reçues avant cette date passent au premier tour, avec les documents et l’ISEE dus le 26 février 2027. Les candidatures plus tardives sont examinées en continu pour les places restantes.",
+      "of": "a613c751",
+      "at": [
+        "providence-day:[86].quals.providence-day.text"
+      ]
+    },
+    {
+      "t": "La candidature et les frais de $100 sont dus via le portail FACTS. Deux recommandations d’enseignants (anglais et maths), le relevé de notes et les scores ISEE sont dus le 26 février 2027.",
+      "of": "3060df95",
+      "at": [
+        "providence-day:[86].quals.trinity-episcopal.text"
+      ]
+    },
+    {
+      "t": "Décisions de 6e année communiquées",
+      "of": "50a2966b",
+      "at": [
+        "providence-day:[87].label"
+      ]
+    },
+    {
+      "t": "16 mars 2027",
+      "of": "a5b06367",
+      "at": [
+        "providence-day:[87].values.carmel-christian",
+        "providence-day:[89].values.carmel-christian"
+      ]
+    },
+    {
+      "t": "9 avril 2027",
+      "of": "deb16d0c",
+      "at": [
+        "providence-day:[87].values.charlotte-christian",
+        "providence-day:[87].values.charlotte-country-day",
+        "providence-day:[87].values.charlotte-latin",
+        "providence-day:[87].values.charlotte-prep",
+        "providence-day:[87].values.covenant-day",
+        "providence-day:[87].values.providence-day",
+        "providence-day:[87].values.trinity-episcopal",
+        "providence-day:[89].values.charlotte-christian",
+        "providence-day:[89].values.charlotte-country-day",
+        "providence-day:[89].values.charlotte-latin",
+        "providence-day:[89].values.covenant-day",
+        "providence-day:[89].values.providence-day"
+      ]
+    },
+    {
+      "t": "pour les dossiers complets au 2 mars",
+      "of": "c33b3189",
+      "at": [
+        "providence-day:[87].subs.carmel-christian",
+        "providence-day:[89].subs.carmel-christian"
+      ]
+    },
+    {
+      "t": "Cannon envoie par courrier son premier tour de lettres de décision le 1er mars. Les familles qui acceptent remettent en ligne le contrat d’inscription au plus tard le 15 mars.",
+      "of": "f2760b2d",
+      "at": [
+        "providence-day:[87].quals.cannon.text"
+      ]
+    },
+    {
+      "t": "Les décisions commencent à cette date pour les dossiers complets au 2 mars 2027. La famille est « informée par e-mail » après l’examen final du comité d’admission.",
+      "of": "01fa20a3",
+      "at": [
+        "providence-day:[87].quals.carmel-christian.text",
+        "providence-day:[89].quals.carmel-christian.text"
+      ]
+    },
+    {
+      "t": "Les décisions sont publiées dans l’onglet des décisions de myCCS à 4 p.m., et le contrat d’inscription est dû avant midi le 16 avril 2027. Un frère ou une sœur d’un candidat en JK ou K reçoit plutôt sa réponse le 26 février 2027.",
+      "of": "e4cd6c1b",
+      "at": [
+        "providence-day:[87].quals.charlotte-christian.text",
+        "providence-day:[89].quals.charlotte-christian.text"
+      ]
+    },
+    {
+      "t": "Les décisions sont communiquées à cette date, et la réponse de la famille ainsi que le contrat d’inscription sont dus le 16 avril 2027. Toute aide financière accordée est envoyée avec le contrat.",
+      "of": "b9eb61cf",
+      "at": [
+        "providence-day:[87].quals.charlotte-country-day.text"
+      ]
+    },
+    {
+      "t": "C’est la « journée de notification des niveaux 1-11 » de l’école, et les décisions d’aide financière arrivent le même jour. Aucune date limite pour le contrat d’inscription n’est publiée ; les familles se renseignent donc auprès des admissions.",
+      "of": "15ef96ad",
+      "at": [
+        "providence-day:[87].quals.charlotte-latin.text"
+      ]
+    },
+    {
+      "t": "Les décisions sont envoyées par e-mail à 4:00 p.m. Le contrat d’inscription et le versement initial de $2,000 sont dus avant midi le 16 avril 2027.",
+      "of": "c2db1a46",
+      "at": [
+        "providence-day:[87].quals.charlotte-prep.text"
+      ]
+    },
+    {
+      "t": "Les décisions prioritaires sont envoyées par e-mail à 4:00 p.m. Le contrat d’inscription signé et l’acompte de $1,000 sont dus avant midi le 16 avril 2027.",
+      "of": "f8a2de6b",
+      "at": [
+        "providence-day:[87].quals.covenant-day.text",
+        "providence-day:[89].quals.covenant-day.text"
+      ]
+    },
+    {
+      "t": "Les décisions du premier tour pour tous les niveaux sont communiquées début mars. Les familles qui inscrivent alors leur enfant versent un acompte, que l’école prélève sur le compte bancaire enregistré.",
+      "of": "85ee23f1",
+      "at": [
+        "providence-day:[87].quals.davidson-day.text"
+      ]
+    },
+    {
+      "t": "Aucune date de décision n’est donnée pour la Middle School. Une fois le dossier complet, le comité d’admission l’examine, et « la notification d’admission sera envoyée par courrier ».",
+      "of": "cee3c994",
+      "at": [
+        "providence-day:[87].quals.gaston-day.text"
+      ]
+    },
+    {
+      "t": "La décision est envoyée par écrit après les tests et l’entretien familial. Elle tient compte des notes, des lettres de recommandation, du comportement et des tests, et une suspension, une exclusion ou un échec à un cours entraîne un refus automatique.",
+      "of": "f662263d",
+      "at": [
+        "providence-day:[87].quals.hickory-grove-christian.text"
+      ]
+    },
+    {
+      "t": "Les décisions du premier tour sont communiquées à 4:00 p.m. Le contrat signé et l’acompte de $2,500 sont dus à midi le 16 avril 2027 pour réserver la place.",
+      "of": "88a29e3c",
+      "at": [
+        "providence-day:[87].quals.providence-day.text"
+      ]
+    },
+    {
+      "t": "Les décisions sont envoyées par e-mail le vendredi 9 avril 2027. Chaque famille qui termine la procédure, admise ou non, est invitée à une Follow-Up Conference avec l’équipe d’admission.",
+      "of": "8b68643f",
+      "at": [
+        "providence-day:[87].quals.trinity-episcopal.text"
+      ]
+    },
+    {
+      "t": "Date limite de candidature en 9e année",
+      "of": "bb008f80",
+      "at": [
+        "providence-day:[88].label"
+      ]
+    },
+    {
+      "t": "Le dernier jour pour candidater afin d’entrer au lycée dans cette école.",
+      "of": "d3deac3c",
+      "at": [
+        "providence-day:[88].note"
+      ]
+    },
+    {
+      "t": "Fin février 2027",
+      "of": "e54905b7",
+      "at": [
+        "providence-day:[88].values.charlotte-catholic"
+      ]
+    },
+    {
+      "t": "tour prioritaire pour toutes les écoles MACS ; puis en continu",
+      "of": "e96ddc94",
+      "at": [
+        "providence-day:[88].subs.charlotte-catholic"
+      ]
+    },
+    {
+      "t": "Le 15 janvier est la date du premier tour, indiquée de la même façon chaque année pour tous les niveaux. Les candidatures suivantes sont traitées en continu à partir du 16 mars, « dans la limite des places disponibles ».",
+      "of": "04e63d47",
+      "at": [
+        "providence-day:[88].quals.cannon.text"
+      ]
+    },
+    {
+      "t": "Le 3 février 2027 est la date limite unique pour les niveaux 1–12. Les candidatures plus tardives sont encore acceptées « en continu », et les admissions dépendent des places disponibles.",
+      "of": "347fb6b2",
+      "at": [
+        "providence-day:[88].quals.carmel-christian.text"
+      ]
+    },
+    {
+      "t": "Les Mecklenburg Area Catholic Schools (MACS) gèrent les admissions de l’école. Les dossiers complets, liste de contrôle comprise, au dernier jour de février 2027 entrent dans le tour prioritaire ; les suivants sont examinés en continu.",
+      "of": "d47b7f68",
+      "at": [
+        "providence-day:[88].quals.charlotte-catholic.text"
+      ]
+    },
+    {
+      "t": "La candidature et les frais de $100 sont dus à cette date prioritaire CAIS ; le reste du dossier est dû le 26 février 2027. Ensuite, l’école « maintient des admissions en continu lorsque le niveau a des places ».",
+      "of": "e3a7c4e9",
+      "at": [
+        "providence-day:[88].quals.charlotte-christian.text"
+      ]
+    },
+    {
+      "t": "Le formulaire de candidature et les frais de $100 sont dus à cette date. L’ISEE, la rencontre avec un enseignant et les pièces justificatives suivent au plus tard le 26 février 2027, et la 9e année se trouve sur le campus Cannon.",
+      "of": "9545b13f",
+      "at": [
+        "providence-day:[88].quals.charlotte-country-day.text"
+      ]
+    },
+    {
+      "t": "Cette date couvre les niveaux 9–11 ; la liste des dates de l’école ne donne aucune date limite pour la 12e année. L’ISEE et toutes les pièces du dossier sont dus le 26 février 2027.",
+      "of": "74e63ee4",
+      "at": [
+        "providence-day:[88].quals.charlotte-latin.text"
+      ]
+    },
+    {
+      "t": "Les pages d’admission de Davidson Day ne donnent pas de date limite de candidature pour la 9e année. Sa page sur la procédure indique que les décisions du premier tour arrivent début mars.",
+      "of": "1e3b7c06",
+      "at": [
+        "providence-day:[88].quals.davidson-day.text"
+      ]
+    },
+    {
+      "t": "Les candidatures à l’Upper School sont examinées « au fil de l’eau, selon les places disponibles ». Le 15 février est une date conseillée, indiquée de la même façon chaque année, et non une date butoir.",
+      "of": "6916a727",
+      "at": [
+        "providence-day:[88].quals.gaston-day.text"
+      ]
+    },
+    {
+      "t": "Les membres de l’église, les élèves de l’Early Education Center (EEC) et les frères et sœurs peuvent candidater à partir du 2 novembre 2026. Au lycée s’ajoutent une journée d’immersion obligatoire et un test de placement, tous deux après réception des formulaires.",
+      "of": "7e1df6f2",
+      "at": [
+        "providence-day:[88].quals.hickory-grove-christian.text"
+      ]
+    },
+    {
+      "t": "Les candidatures reçues avant cette date passent au premier tour, avec l’ISEE, les recommandations et les entretiens dus le 26 février 2027. Les candidatures plus tardives sont examinées en continu pour les places restantes.",
+      "of": "00824097",
+      "at": [
+        "providence-day:[88].quals.providence-day.text"
+      ]
+    },
+    {
+      "t": "Décisions de 9e année communiquées",
+      "of": "92465dd0",
+      "at": [
+        "providence-day:[89].label"
+      ]
+    },
+    {
+      "t": "15 mars",
+      "of": "c2f83e0f",
+      "at": [
+        "providence-day:[89].values.charlotte-catholic"
+      ]
+    },
+    {
+      "t": "par e-mail, tour prioritaire 2027",
+      "of": "7f6de893",
+      "at": [
+        "providence-day:[89].subs.charlotte-catholic"
+      ]
+    },
+    {
+      "t": "Les lettres de décision du premier tour sont envoyées par courrier le 1er mars. Les familles admises ont ensuite jusqu’au 15 mars pour remettre en ligne le contrat d’inscription des nouveaux élèves.",
+      "of": "13600aba",
+      "at": [
+        "providence-day:[89].quals.cannon.text"
+      ]
+    },
+    {
+      "t": "Les MACS envoient par e-mail les décisions du tour prioritaire le 15 mars. Les familles qui acceptent versent ensuite un acompte d’inscription non remboursable pour réserver la place.",
+      "of": "5dff3de2",
+      "at": [
+        "providence-day:[89].quals.charlotte-catholic.text"
+      ]
+    },
+    {
+      "t": "Les familles ont une semaine pour répondre : la réponse et le contrat d’inscription sont dus le 16 avril 2027. Toute aide financière accordée arrive avec le contrat.",
+      "of": "250328d8",
+      "at": [
+        "providence-day:[89].quals.charlotte-country-day.text"
+      ]
+    },
+    {
+      "t": "Cette journée de notification couvre les niveaux 9–11, et les décisions d’aide financière arrivent le même jour. Aucune date n’est publiée pour la 12e année, ni aucune date limite pour le contrat.",
+      "of": "c03c560f",
+      "at": [
+        "providence-day:[89].quals.charlotte-latin.text"
+      ]
+    },
+    {
+      "t": "Les décisions du premier tour pour tous les niveaux sont communiquées début mars. L’école n’indique pas de date exacte et ne dit pas si d’autres tours suivent.",
+      "of": "23a49999",
+      "at": [
+        "providence-day:[89].quals.davidson-day.text"
+      ]
+    },
+    {
+      "t": "Gaston Day ne donne aucune date de décision pour l’Upper School. Après l’examen d’un dossier complet par le comité d’admission, « la notification d’admission sera envoyée par courrier ».",
+      "of": "616fad61",
+      "at": [
+        "providence-day:[89].quals.gaston-day.text"
+      ]
+    },
+    {
+      "t": "La décision est envoyée par écrit, sans date fixe. Une suspension, une exclusion ou un échec à un cours dans le dossier entraîne un refus automatique, ce qui compte surtout avec un long relevé de notes de lycée.",
+      "of": "fa67abef",
+      "at": [
+        "providence-day:[89].quals.hickory-grove-christian.text"
+      ]
+    },
+    {
+      "t": "Les décisions du premier tour sont communiquées à 4:00 p.m. Le contrat signé et l’acompte de $2,500 sont dus à midi le 16 avril 2027, et toute décision d’aide figure dans l’Enrollment Agreement.",
+      "of": "3c601522",
+      "at": [
+        "providence-day:[89].quals.providence-day.text"
+      ]
+    },
+    {
+      "t": "Frais de dossier",
+      "of": "b01f638d",
+      "at": [
+        "providence-day:[90].label"
+      ]
+    },
+    {
+      "t": "Payés au moment de la candidature.",
+      "of": "21e5a568",
+      "at": [
+        "providence-day:[90].note"
+      ]
+    },
+    {
+      "t": "$95",
+      "of": "e286a8d1",
+      "at": [
+        "providence-day:[90].values.cannon"
+      ]
+    },
+    {
+      "t": "$250",
+      "of": "a98d0546",
+      "at": [
+        "providence-day:[90].values.carmel-christian"
+      ]
+    },
+    {
+      "t": "$120",
+      "of": "2a17a2a4",
+      "at": [
+        "providence-day:[90].values.charlotte-catholic"
+      ]
+    },
+    {
+      "t": "$100",
+      "of": "961cc9d6",
+      "at": [
+        "providence-day:[90].values.charlotte-christian",
+        "providence-day:[90].values.charlotte-country-day",
+        "providence-day:[90].values.charlotte-prep",
+        "providence-day:[90].values.covenant-day",
+        "providence-day:[90].values.davidson-day",
+        "providence-day:[90].values.trinity-episcopal"
+      ]
+    },
+    {
+      "t": "$75",
+      "of": "5e78617b",
+      "at": [
+        "providence-day:[90].values.gaston-day"
+      ]
+    },
+    {
+      "t": "$300",
+      "of": "b8ee2fe0",
+      "at": [
+        "providence-day:[90].values.hickory-grove-christian",
+        "providence-day:[91].values.charlotte-country-day",
+        "providence-day:[91].values.charlotte-latin",
+        "providence-day:[91].values.charlotte-prep",
+        "providence-day:[91].values.trinity-episcopal"
+      ]
+    },
+    {
+      "t": "$100 de réduction en Kindergarten avant la date limite anticipée",
+      "of": "c9142667",
+      "at": [
+        "providence-day:[90].subs.carmel-christian"
+      ]
+    },
+    {
+      "t": "par élève",
+      "of": "aacf32a7",
+      "at": [
+        "providence-day:[90].subs.charlotte-catholic"
+      ]
+    },
+    {
+      "t": "$550 à partir du 1er juin 2027",
+      "of": "24709066",
+      "at": [
+        "providence-day:[90].subs.hickory-grove-christian"
+      ]
+    },
+    {
+      "t": "Les frais sont « non remboursables » et sont envoyés avec la candidature d’inscription en ligne. Ils sont les mêmes pour tous les niveaux.",
+      "of": "a6e7e914",
+      "at": [
+        "providence-day:[90].quals.cannon.text"
+      ]
+    },
+    {
+      "t": "Les frais sont « non remboursables » et payés à l’envoi de la candidature en ligne. Ils couvrent les tests d’admission sur le campus ; la réduction anticipée de $100 concerne les candidatures en Kindergarten déposées avant le 2 décembre 2026.",
+      "of": "faebe022",
+      "at": [
+        "providence-day:[90].quals.carmel-christian.text"
+      ]
+    },
+    {
+      "t": "Les frais de $120 sont payés lors de la candidature via les MACS, le réseau scolaire du diocèse de Charlotte. Ils couvrent le coût de l’examen d’une nouvelle candidature.",
+      "of": "31eb0087",
+      "at": [
+        "providence-day:[90].quals.charlotte-catholic.text"
+      ]
+    },
+    {
+      "t": "Les frais sont payés avec la candidature, pour chaque enfant, et ne sont pas remboursés. Ils s’ajoutent aux frais de $65 de la demande d’aide financière Clarity.",
+      "of": "1a37ca3d",
+      "at": [
+        "providence-day:[90].quals.charlotte-christian.text"
+      ]
+    },
+    {
+      "t": "L’école indique : « Des frais de $100 sont exigés dans le cadre de la candidature de votre enfant » ; ils sont donc payés au moment de la candidature. Ils s’ajoutent aux frais de test CAIS de $300 pour JK–Grade 4.",
+      "of": "4b6adfee",
+      "at": [
+        "providence-day:[90].quals.charlotte-country-day.text"
+      ]
+    },
+    {
+      "t": "Les pages d’admission publiques de l’école n’indiquent pas de frais de dossier. Les exigences de la candidature apparaissent dans le portail Finalsite Enrollment une fois qu’une famille a créé un profil.",
+      "of": "3f45d372",
+      "at": [
+        "providence-day:[90].quals.charlotte-latin.text"
+      ]
+    },
+    {
+      "t": "Payés sur le portail d’admission FACTS au début de la candidature. Ils ne sont pas remboursables et sont les mêmes pour tous les niveaux.",
+      "of": "f35e3f28",
+      "at": [
+        "providence-day:[90].quals.charlotte-prep.text"
+      ]
+    },
+    {
+      "t": "Payés via le portail FACTS/RenWeb avec la candidature en ligne, à tous les niveaux. Ils ne sont pas remboursables et sont facturés par candidature.",
+      "of": "9f4f33fc",
+      "at": [
+        "providence-day:[90].quals.covenant-day.text"
+      ]
+    },
+    {
+      "t": "Les frais sont envoyés avec la candidature, qui vient après la première rencontre et la visite de la famille avec l’équipe d’admission. L’école ne dit pas s’ils sont remboursés.",
+      "of": "a5e71452",
+      "at": [
+        "providence-day:[90].quals.davidson-day.text"
+      ]
+    },
+    {
+      "t": "« Des frais de dossier de $75 sont exigés » pour toutes les divisions. La demande d’aide financière via Clarity a ses propres frais de $65.",
+      "of": "a53299e1",
+      "at": [
+        "providence-day:[90].quals.gaston-day.text"
+      ]
+    },
+    {
+      "t": "Payés lors de la candidature sur le portail FACTS, pour les candidatures déposées du 2 novembre 2026 au 31 mai 2027. Ils ne sont pas remboursables et ne sont pas déduits des frais de scolarité.",
+      "of": "02140fb6",
+      "at": [
+        "providence-day:[90].quals.hickory-grove-christian.text"
+      ]
+    },
+    {
+      "t": "Les pages d’admission de l’école indiquent que des frais sont payés avec la candidature, mais n’en donnent pas le montant. Les familles peuvent le confirmer auprès du bureau des admissions au 704-887-6000.",
+      "of": "012b713e",
+      "at": [
+        "providence-day:[90].quals.providence-day.text"
+      ]
+    },
+    {
+      "t": "Les instructions de paiement des frais arrivent après avoir cliqué sur submit dans votre compte d’admission FACTS. Les familles qui demandent une aide financière doivent contacter le bureau des admissions avant l’envoi.",
+      "of": "9a6c7e34",
+      "at": [
+        "providence-day:[90].quals.trinity-episcopal.text"
+      ]
+    },
+    {
+      "t": "Frais de test",
+      "of": "50d33e3f",
+      "at": [
+        "providence-day:[91].label"
+      ]
+    },
+    {
+      "t": "Des frais distincts pour le test d’admission, souvent payés à un examinateur externe.",
+      "of": "49c67132",
+      "at": [
+        "providence-day:[91].note"
+      ]
+    },
+    {
+      "t": "Aucun",
+      "of": "304ff7fb",
+      "at": [
+        "providence-day:[91].values.carmel-christian",
+        "providence-day:[93].values.charlotte-prep",
+        "providence-day:[96].values.charlotte-catholic"
+      ]
+    },
+    {
+      "t": "Payés à l’examinateur",
+      "of": "e85d71be",
+      "at": [
+        "providence-day:[91].values.charlotte-christian",
+        "providence-day:[91].values.covenant-day"
+      ]
+    },
+    {
+      "t": "compris dans les frais de dossier",
+      "of": "a569dcd1",
+      "at": [
+        "providence-day:[91].subs.carmel-christian"
+      ]
+    },
+    {
+      "t": "JK–4, via CAIS",
+      "of": "5dcfaeb2",
+      "at": [
+        "providence-day:[91].subs.charlotte-christian",
+        "providence-day:[91].subs.charlotte-country-day",
+        "providence-day:[91].subs.covenant-day"
+      ]
+    },
+    {
+      "t": "TK–4, via CAIS",
+      "of": "a1cce798",
+      "at": [
+        "providence-day:[91].subs.charlotte-latin"
+      ]
+    },
+    {
+      "t": "K–4, via CAIS",
+      "of": "71fb724a",
+      "at": [
+        "providence-day:[91].subs.charlotte-prep",
+        "providence-day:[91].subs.trinity-episcopal"
+      ]
+    },
+    {
+      "t": "Les pages de Cannon sur la candidature, le calendrier, la FAQ et les frais de scolarité indiquent les frais de dossier de $95 et une évaluation d’entrée, mais aucuns frais de test distincts.",
+      "of": "838f80c5",
+      "at": [
+        "providence-day:[91].quals.cannon.text"
+      ]
+    },
+    {
+      "t": "Les frais de dossier de $250 « comprennent les tests d’admission sur le campus ». Les tests du Kindergarten à la 12e année sont programmés par le bureau des admissions.",
+      "of": "e3505eae",
+      "at": [
+        "providence-day:[91].quals.carmel-christian.text"
+      ]
+    },
+    {
+      "t": "Le barème des frais des MACS n’indique aucuns frais de test en 9e année. Les frais de dossier couvrent les tests ABC, que les MACS prévoient seulement pour les candidats de Pre-K 4 à la 8e année.",
+      "of": "97acbafc",
+      "at": [
+        "providence-day:[91].quals.charlotte-catholic.text"
+      ]
+    },
+    {
+      "t": "Les familles réservent et paient un psychologue de la liste CAIS, le groupe local d’écoles qui partage un même ensemble de psychologues pour les tests. L’école n’organise pas le test et n’en encaisse pas le paiement.",
+      "of": "d2041c8a",
+      "at": [
+        "providence-day:[91].quals.charlotte-christian.text"
+      ]
+    },
+    {
+      "t": "Les familles paient les $300 directement à un psychologue CAIS, et non à l’école, pour le WPPSI-IV (JK–Grade 1) ou le WISC-V (niveaux 2–4). CAIS est le groupe local d’écoles qui partage un même ensemble de psychologues pour les tests.",
+      "of": "eaa049b1",
+      "at": [
+        "providence-day:[91].quals.charlotte-country-day.text"
+      ]
+    },
+    {
+      "t": "La brochure CAIS vers laquelle l’école renvoie fixe $300 pour le WPPSI-IV ou le WISC-V, payés au psychologue que la famille réserve. À partir de la 5e année, le test est l’ISEE, auquel on s’inscrit plutôt auprès de l’Educational Records Bureau.",
+      "of": "8e77c3a5",
+      "at": [
+        "providence-day:[91].quals.charlotte-latin.text"
+      ]
+    },
+    {
+      "t": "Couvre le WPPSI-IV (Montessori K, K et 1re année) ou le WISC-V (niveaux 2–4), réservé auprès d’un psychologue de CAIS, le groupe local d’écoles qui partage un même dispositif de tests. Les niveaux 5–8 passent plutôt l’ISEE via ERB.",
+      "of": "c87fdc88",
+      "at": [
+        "providence-day:[91].quals.charlotte-prep.text"
+      ]
+    },
+    {
+      "t": "Du JK à la 4e année, les familles réservent le WPPSi ou le WISC V directement auprès d’un psychologue qualifié et paient ce psychologue, et non l’école. L’école n’indique pas le montant.",
+      "of": "a1f5aa35",
+      "at": [
+        "providence-day:[91].quals.covenant-day.text"
+      ]
+    },
+    {
+      "t": "Davidson Day cite le Gesell et l’ISEE comme tests d’entrée, mais ses pages d’admission n’indiquent aucuns frais de test distincts.",
+      "of": "366e8353",
+      "at": [
+        "providence-day:[91].quals.davidson-day.text"
+      ]
+    },
+    {
+      "t": "Gaston Day n’indique aucuns frais de test sur sa page d’admission ni dans son barème des frais 2026–2027. Les candidats à l’Upper School envoient les scores d’un test qu’ils ont déjà passé.",
+      "of": "1935bf38",
+      "at": [
+        "providence-day:[91].quals.gaston-day.text"
+      ]
+    },
+    {
+      "t": "Les pages d’admission de l’école n’indiquent pas de frais pour les tests d’entrée. Le service Student Services ne programme les tests qu’après réception de tous les formulaires exigés.",
+      "of": "2ebf4b20",
+      "at": [
+        "providence-day:[91].quals.hickory-grove-christian.text"
+      ]
+    },
+    {
+      "t": "Les pages d’admission de l’école n’indiquent pas de frais de test. Les candidats en TK et K passent le WPPSI-IV et une School Readiness Screening, et les familles demandent aux admissions comment les programmer.",
+      "of": "3ddb732c",
+      "at": [
+        "providence-day:[91].quals.providence-day.text"
+      ]
+    },
+    {
+      "t": "Du Kindergarten à la 4e année, les familles paient $300 à un psychologue de CAIS, le groupe de sept écoles qui partage un même dispositif de tests, et non à Trinity. Le paiement est dû dans les 24 heures suivant la réservation, et toute annulation coûte des frais non remboursables de $100.",
+      "of": "70a35cba",
+      "at": [
+        "providence-day:[91].quals.trinity-episcopal.text"
+      ]
+    },
+    {
+      "t": "Acompte pour réserver une place",
+      "of": "dd40c4fd",
+      "at": [
+        "providence-day:[92].label"
+      ]
+    },
+    {
+      "t": "Payé quand vous acceptez une offre. La plupart des écoles le déduisent des frais de scolarité.",
+      "of": "e14f2c71",
+      "at": [
+        "providence-day:[92].note"
+      ]
+    },
+    {
+      "t": "$2,000",
+      "of": "953a52df",
+      "at": [
+        "providence-day:[92].values.cannon",
+        "providence-day:[92].values.charlotte-prep"
+      ]
+    },
+    {
+      "t": "$500",
+      "of": "d16849e2",
+      "at": [
+        "providence-day:[92].values.carmel-christian",
+        "providence-day:[92].values.hickory-grove-christian"
+      ]
+    },
+    {
+      "t": "$150",
+      "of": "24155a9b",
+      "at": [
+        "providence-day:[92].values.charlotte-catholic"
+      ]
+    },
+    {
+      "t": "$1,500",
+      "of": "7634a7b9",
+      "at": [
+        "providence-day:[92].values.charlotte-christian"
+      ]
+    },
+    {
+      "t": "10% des frais de scolarité",
+      "of": "7b00492c",
+      "at": [
+        "providence-day:[92].values.charlotte-country-day"
+      ]
+    },
+    {
+      "t": "$2,500",
+      "of": "fb579f08",
+      "at": [
+        "providence-day:[92].values.charlotte-latin",
+        "providence-day:[92].values.providence-day"
+      ]
+    },
+    {
+      "t": "$1,000",
+      "of": "5338a5da",
+      "at": [
+        "providence-day:[92].values.covenant-day"
+      ]
+    },
+    {
+      "t": "$650 pour les demandeurs d’aide · 2026–27",
+      "of": "1fcd5a1b",
+      "at": [
+        "providence-day:[92].subs.cannon"
+      ]
+    },
+    {
+      "t": "frais d’inscription · 2026–27",
+      "of": "b965ffe4",
+      "at": [
+        "providence-day:[92].subs.carmel-christian",
+        "providence-day:[92].subs.charlotte-catholic"
+      ]
+    },
+    {
+      "t": "plus des frais de $1,250 pour les nouvelles familles",
+      "of": "296ca527",
+      "at": [
+        "providence-day:[92].subs.charlotte-christian"
+      ]
+    },
+    {
+      "t": "déduit des frais de scolarité",
+      "of": "385499dc",
+      "at": [
+        "providence-day:[92].subs.charlotte-country-day",
+        "providence-day:[92].subs.providence-day"
+      ]
+    },
+    {
+      "t": "versement initial",
+      "of": "0532b14b",
+      "at": [
+        "providence-day:[92].subs.charlotte-prep"
+      ]
+    },
+    {
+      "t": "un acompte est exigé",
+      "of": "84e47277",
+      "at": [
+        "providence-day:[92].subs.davidson-day"
+      ]
+    },
+    {
+      "t": "déduit des frais de scolarité",
+      "of": "463526b5",
+      "at": [
+        "providence-day:[92].subs.hickory-grove-christian"
+      ]
+    },
+    {
+      "t": "Selon le barème des frais 2026–27 de l’école, « un acompte non remboursable de $2,000 sur les frais de scolarité est exigé dès l’admission ». Les familles qui demandent une aide financière paient $650 à la place.",
+      "of": "80f02f20",
+      "at": [
+        "providence-day:[92].quals.cannon.text"
+      ]
+    },
+    {
+      "t": "Selon le barème des frais 2026–27 de l’école, les frais de $500 sont « non remboursables » et doivent être payés en totalité à l’inscription. Le document les appelle « frais de réinscription » pour les niveaux 1–12, au même montant.",
+      "of": "b3e92195",
+      "at": [
+        "providence-day:[92].quals.carmel-christian.text"
+      ]
+    },
+    {
+      "t": "Selon le barème des frais 2026–27 de l’école, les Continuous Enrollment Fee de $150 sont « exigés pour réserver la place de votre enfant chaque année ». Les MACS précisent que l’acompte d’inscription n’est pas remboursable.",
+      "of": "dd7f1427",
+      "at": [
+        "providence-day:[92].quals.charlotte-catholic.text"
+      ]
+    },
+    {
+      "t": "Les frais d’inscription de $1,500 par élève accompagnent le contrat signé, ne sont pas remboursables et sont déduits du solde des frais de scolarité. Les frais de $1,250 pour les nouvelles familles sont payés une seule fois, à la première inscription.",
+      "of": "d7505a8a",
+      "at": [
+        "providence-day:[92].quals.charlotte-christian.text"
+      ]
+    },
+    {
+      "t": "L’acompte est payé avec le contrat d’inscription et compte dans les frais de scolarité de l’année. Les familles dont la demande d’aide financière est en cours paient un acompte réduit, remboursable si l’aide accordée ne suffit pas.",
+      "of": "f63490f5",
+      "at": [
+        "providence-day:[92].quals.charlotte-country-day.text"
+      ]
+    },
+    {
+      "t": "L’acompte n’est pas remboursable et est « déduit du deuxième versement des frais de scolarité ». Il est exigé à la première inscription et à la réinscription, et aucun élève ne peut s’inscrire sans lui.",
+      "of": "23488b71",
+      "at": [
+        "providence-day:[92].quals.charlotte-latin.text"
+      ]
+    },
+    {
+      "t": "Dû avec le contrat d’inscription signé, avant midi le 5 mars 2027 (Early School et Kindergarten) ou le 16 avril 2027 (niveaux 1–8). Il est déduit des frais de scolarité.",
+      "of": "7a624f38",
+      "at": [
+        "providence-day:[92].quals.charlotte-prep.text"
+      ]
+    },
+    {
+      "t": "Non remboursable, par élève, dû avec le contrat signé et déduit des frais de scolarité de l’année. Une famille qui termine une demande d’aide avant l’inscription peut demander à ne payer que la moitié de l’acompte.",
+      "of": "23ea950f",
+      "at": [
+        "providence-day:[92].quals.covenant-day.text"
+      ]
+    },
+    {
+      "t": "Les instructions d’inscription de l’école indiquent que « l’acompte d’inscription sera prélevé immédiatement sur le compte bancaire enregistré ». Ses pages n’en donnent pas le montant.",
+      "of": "bc33ecfa",
+      "at": [
+        "providence-day:[92].quals.davidson-day.text"
+      ]
+    },
+    {
+      "t": "Le barème des frais 2026–2027 de Gaston Day donne les acomptes seulement pour les élèves qui se réinscrivent, par exemple $1,150 du Kindergarten à la quatrième année. Aucun acompte n’est indiqué pour un élève nouvellement admis.",
+      "of": "3393ebbe",
+      "at": [
+        "providence-day:[92].quals.gaston-day.text"
+      ]
+    },
+    {
+      "t": "Dû seulement si votre enfant est admis, après la décision écrite. Il n’est pas remboursable.",
+      "of": "8cf205ea",
+      "at": [
+        "providence-day:[92].quals.hickory-grove-christian.text"
+      ]
+    },
+    {
+      "t": "L’acompte n’est pas remboursable et se paie avec le contrat signé, avant midi le 5 mars 2027 pour le TK/K ou le 16 avril 2027 pour les niveaux 1–12.",
+      "of": "5d0004b0",
+      "at": [
+        "providence-day:[92].quals.providence-day.text"
+      ]
+    },
+    {
+      "t": "Les pages d’admission de Trinity n’indiquent pas le montant de l’acompte. Aucune école CAIS n’exige de contrat avant le 5 mars 2027 pour le Kindergarten ou le 16 avril 2027 pour les niveaux 1–4.",
+      "of": "abf92a45",
+      "at": [
+        "providence-day:[92].quals.trinity-episcopal.text"
+      ]
+    },
+    {
+      "t": "Évaluation en TK ou JK",
+      "of": "30f5abce",
+      "at": [
+        "providence-day:[93].label"
+      ]
+    },
+    {
+      "t": "Comment l’école vérifie la maturité scolaire pour l’année avant le Kindergarten.",
+      "of": "dd8fd799",
+      "at": [
+        "providence-day:[93].note"
+      ]
+    },
+    {
+      "t": "Évaluation de maturité scolaire",
+      "of": "c6f2b6a7",
+      "at": [
+        "providence-day:[93].values.cannon",
+        "providence-day:[94].values.cannon"
+      ]
+    },
+    {
+      "t": "WPPSI-IV",
+      "of": "8a5b93ae",
+      "at": [
+        "providence-day:[93].values.charlotte-christian",
+        "providence-day:[93].values.charlotte-country-day",
+        "providence-day:[93].values.providence-day",
+        "providence-day:[94].values.charlotte-christian",
+        "providence-day:[94].values.charlotte-country-day",
+        "providence-day:[94].values.charlotte-prep",
+        "providence-day:[94].values.providence-day",
+        "providence-day:[94].values.trinity-episcopal"
+      ]
+    },
+    {
+      "t": "WPPSI",
+      "of": "ba951af2",
+      "at": [
+        "providence-day:[93].values.charlotte-latin",
+        "providence-day:[93].values.covenant-day",
+        "providence-day:[94].values.charlotte-latin",
+        "providence-day:[94].values.covenant-day"
+      ]
+    },
+    {
+      "t": "Gesell",
+      "of": "beabfd61",
+      "at": [
+        "providence-day:[93].values.davidson-day",
+        "providence-day:[94].values.davidson-day"
+      ]
+    },
+    {
+      "t": "Évaluation individuelle",
+      "of": "6963532a",
+      "at": [
+        "providence-day:[93].values.gaston-day",
+        "providence-day:[94].values.gaston-day"
+      ]
+    },
+    {
+      "t": "Vérification des acquis de maturité scolaire",
+      "of": "a3295d07",
+      "at": [
+        "providence-day:[93].values.hickory-grove-christian",
+        "providence-day:[94].values.hickory-grove-christian"
+      ]
+    },
+    {
+      "t": "Junior Kindergarten, 4 ans",
+      "of": "064fa89f",
+      "at": [
+        "providence-day:[93].subs.cannon"
+      ]
+    },
+    {
+      "t": "fait passer par un psychologue CAIS",
+      "of": "779a370a",
+      "at": [
+        "providence-day:[93].subs.charlotte-christian",
+        "providence-day:[93].subs.charlotte-country-day",
+        "providence-day:[93].subs.charlotte-latin",
+        "providence-day:[93].subs.covenant-day",
+        "providence-day:[94].subs.charlotte-christian",
+        "providence-day:[94].subs.charlotte-country-day",
+        "providence-day:[94].subs.charlotte-latin",
+        "providence-day:[94].subs.charlotte-prep",
+        "providence-day:[94].subs.covenant-day",
+        "providence-day:[94].subs.trinity-episcopal"
+      ]
+    },
+    {
+      "t": "aucun test avant le Montessori K et le K",
+      "of": "c35a18eb",
+      "at": [
+        "providence-day:[93].subs.charlotte-prep"
+      ]
+    },
+    {
+      "t": "évaluation de maturité scolaire, JK–1",
+      "of": "94a6fbf8",
+      "at": [
+        "providence-day:[93].subs.davidson-day",
+        "providence-day:[94].subs.davidson-day"
+      ]
+    },
+    {
+      "t": "Pre-K, avec un responsable de la Lower School",
+      "of": "f2f47df5",
+      "at": [
+        "providence-day:[93].subs.gaston-day"
+      ]
+    },
+    {
+      "t": "décide aussi du placement en TK ou en K",
+      "of": "dbc7739f",
+      "at": [
+        "providence-day:[93].subs.hickory-grove-christian"
+      ]
+    },
+    {
+      "t": "plus une évaluation de maturité scolaire",
+      "of": "7c91aa96",
+      "at": [
+        "providence-day:[93].subs.providence-day",
+        "providence-day:[94].subs.providence-day"
+      ]
+    },
+    {
+      "t": "Cannon fait passer sa propre évaluation de maturité scolaire et ne cite aucun test publié. Les candidats en Junior Kindergarten doivent avoir 4 ans le premier jour d’école.",
+      "of": "e353fa63",
+      "at": [
+        "providence-day:[93].quals.cannon.text"
+      ]
+    },
+    {
+      "t": "Le WPPSI-IV est la Wechsler Preschool and Primary Scale of Intelligence. Les familles réservent directement un psychologue CAIS, demandent que les scores soient envoyés à l’école et terminent avant le 1er février 2027.",
+      "of": "7c8dcb6e",
+      "at": [
+        "providence-day:[93].quals.charlotte-christian.text"
+      ]
+    },
+    {
+      "t": "Les familles réservent et paient directement un psychologue désigné par CAIS, et les rendez-vous ouvrent le lendemain du Labor Day. Le test et la visite en classe de l’enfant sont tous deux dus le 1er février 2027.",
+      "of": "5bced0a4",
+      "at": [
+        "providence-day:[93].quals.charlotte-country-day.text"
+      ]
+    },
+    {
+      "t": "La famille réserve à l’avance un psychologue CAIS et demande que les scores soient envoyés à l’école. La brochure CAIS vers laquelle l’école renvoie fixe les tests au 1er février 2027.",
+      "of": "9682f695",
+      "at": [
+        "providence-day:[93].quals.charlotte-latin.text"
+      ]
+    },
+    {
+      "t": "L’école indique : « Aucun test externe n’est exigé avant le Montessori Kindergarten » ; les candidats en TK ne passent donc aucun test. Les tests commencent au Montessori K et au Kindergarten, avec le WPPSI-IV.",
+      "of": "71a87656",
+      "at": [
+        "providence-day:[93].quals.charlotte-prep.text"
+      ]
+    },
+    {
+      "t": "Les candidats en JK passent la Weschler Preschool and Primary Scale of Intelligence (WPPSi), selon l’orthographe de l’école, avant le 1er février 2027. Les familles la réservent directement auprès du psychologue, et l’enfant participe aussi à la Little Lions Assessment en petit groupe sur le campus.",
+      "of": "50829fee",
+      "at": [
+        "providence-day:[93].quals.covenant-day.text"
+      ]
+    },
+    {
+      "t": "Les candidats du Junior Kindergarten à la 1re année passent la Gesell Readiness Assessment, une vérification de la maturité scolaire du jeune enfant.",
+      "of": "9d3bfa8c",
+      "at": [
+        "providence-day:[93].quals.davidson-day.text"
+      ]
+    },
+    {
+      "t": "Un membre de la direction de la Lower School rencontre l’enfant pour « une évaluation interactive en 1/1 » de sa maturité pour le Pre-K. L’école contacte la famille pour la programmer sur le campus.",
+      "of": "9cee7cc7",
+      "at": [
+        "providence-day:[93].quals.gaston-day.text"
+      ]
+    },
+    {
+      "t": "Une évaluation des acquis adaptée à l’âge, organisée par le service Student Services une fois tous les formulaires reçus. L’admission dépend de sa réussite, et l’école ne publie pas le test utilisé.",
+      "of": "dc6442bc",
+      "at": [
+        "providence-day:[93].quals.hickory-grove-christian.text"
+      ]
+    },
+    {
+      "t": "Le TK comporte trois parties : le WPPSI-IV, une School Readiness Screening et une Classroom Visit obligatoire, toutes dues le 1er février 2027. Un enfant « doit avoir au moins 4 ans au moment de l’évaluation ».",
+      "of": "fb0fbdab",
+      "at": [
+        "providence-day:[93].quals.providence-day.text"
+      ]
+    },
+    {
+      "t": "Évaluation en Kindergarten",
+      "of": "39c482c9",
+      "at": [
+        "providence-day:[94].label"
+      ]
+    },
+    {
+      "t": "Comment l’école vérifie la maturité scolaire pour le Kindergarten.",
+      "of": "707f666e",
+      "at": [
+        "providence-day:[94].note"
+      ]
+    },
+    {
+      "t": "Test propre à l’école",
+      "of": "885dbf03",
+      "at": [
+        "providence-day:[94].values.carmel-christian",
+        "providence-day:[95].values.carmel-christian",
+        "providence-day:[96].values.carmel-christian"
+      ]
+    },
+    {
+      "t": "plus une journée Kindergarten Experience",
+      "of": "e7d285d0",
+      "at": [
+        "providence-day:[94].subs.carmel-christian"
+      ]
+    },
+    {
+      "t": "avec un responsable de la Lower School",
+      "of": "5ecb0476",
+      "at": [
+        "providence-day:[94].subs.gaston-day"
+      ]
+    },
+    {
+      "t": "La liste de contrôle du candidat « peut inclure » une évaluation de maturité scolaire faite par l’école. Cannon ne cite pas le test utilisé.",
+      "of": "69cdd9f6",
+      "at": [
+        "providence-day:[94].quals.cannon.text"
+      ]
+    },
+    {
+      "t": "Carmel fait passer son propre test sur le campus sans le nommer. Les candidats en Kindergarten passent aussi un samedi matin sur le campus en janvier, appelé Kindergarten Experience.",
+      "of": "b22ad62a",
+      "at": [
+        "providence-day:[94].quals.carmel-christian.text"
+      ]
+    },
+    {
+      "t": "L’école n’organise pas le test : les familles réservent un psychologue de la brochure CAIS et le paient directement. Les scores sont envoyés à l’école au plus tard le 1er février 2027.",
+      "of": "36f4f4d2",
+      "at": [
+        "providence-day:[94].quals.charlotte-christian.text"
+      ]
+    },
+    {
+      "t": "Le WPPSI-IV est le test CAIS pour le Kindergarten, réservé auprès d’un seul psychologue désigné par CAIS. Il est dû le 1er février 2027, avec la visite en classe de l’enfant.",
+      "of": "8a79879b",
+      "at": [
+        "providence-day:[94].quals.charlotte-country-day.text"
+      ]
+    },
+    {
+      "t": "Un psychologue CAIS fait passer le test, et la famille prend rendez-vous directement. Le bureau des admissions programme séparément le Visit Day de cette tranche, quelques heures dans une classe de Latin.",
+      "of": "4abc0d0f",
+      "at": [
+        "providence-day:[94].quals.charlotte-latin.text"
+      ]
+    },
+    {
+      "t": "Réservé auprès d’un seul psychologue CAIS, pour $300, avec des rendez-vous ouverts après le Labor Day. Les tests sont dus le 1er février 2027, et CAIS fait aussi passer un entretien à chaque enfant, en général de novembre à février.",
+      "of": "a757a738",
+      "at": [
+        "providence-day:[94].quals.charlotte-prep.text"
+      ]
+    },
+    {
+      "t": "L’école écrit « WPPSi » et ne prend aucun rendez-vous elle-même : les familles le programment avec le psychologue, avant le 1er février 2027. L’enfant participe aussi à la Little Lions Assessment en petit groupe sur le campus.",
+      "of": "d8e94c2b",
+      "at": [
+        "providence-day:[94].quals.covenant-day.text"
+      ]
+    },
+    {
+      "t": "Les candidats en Kindergarten passent la Gesell Readiness Assessment, une vérification de la maturité scolaire du jeune enfant. L’école la fait passer aux candidats du Junior Kindergarten à la 1re année.",
+      "of": "bedae233",
+      "at": [
+        "providence-day:[94].quals.davidson-day.text"
+      ]
+    },
+    {
+      "t": "Les candidats en Kindergarten sont contactés pour programmer une évaluation sur le campus « afin de déterminer la maturité pour le Kindergarten ». C’est une évaluation individuelle et interactive avec un membre de la direction de la Lower School.",
+      "of": "5ea8b61b",
+      "at": [
+        "providence-day:[94].quals.gaston-day.text"
+      ]
+    },
+    {
+      "t": "Une évaluation des acquis adaptée à l’âge, organisée par le service Student Services après réception de tous les formulaires. Avec les dates limites d’anniversaire, elle détermine si un enfant est placé en TK ou en K5.",
+      "of": "17677774",
+      "at": [
+        "providence-day:[94].quals.hickory-grove-christian.text"
+      ]
+    },
+    {
+      "t": "Le Kindergarten comporte les trois mêmes parties que le TK : le WPPSI-IV, une School Readiness Screening et une Classroom Visit. Les matinées de visite ont lieu les 23 janvier et 30 janvier 2027, et tout est dû le 1er février 2027.",
+      "of": "fffb1072",
+      "at": [
+        "providence-day:[94].quals.providence-day.text"
+      ]
+    },
+    {
+      "t": "Les familles le réservent auprès d’un seul psychologue CAIS, à partir du lendemain du Labor Day, avant le 1er février 2027. L’enfant doit avoir quatre ans ou plus, et toute préparation ou tout nouveau passage du test annule la candidature dans les sept écoles CAIS.",
+      "of": "b8b4aaa4",
+      "at": [
+        "providence-day:[94].quals.trinity-episcopal.text"
+      ]
+    },
+    {
+      "t": "Test d’entrée en 6e année",
+      "of": "7b5a5ca1",
+      "at": [
+        "providence-day:[95].label"
+      ]
+    },
+    {
+      "t": "Le test qu’un candidat au collège passe ou envoie.",
+      "of": "ee474989",
+      "at": [
+        "providence-day:[95].note"
+      ]
+    },
+    {
+      "t": "Évaluation propre à l’école",
+      "of": "dfd94715",
+      "at": [
+        "providence-day:[95].values.cannon",
+        "providence-day:[96].values.cannon"
+      ]
+    },
+    {
+      "t": "ISEE",
+      "of": "eac03f6f",
+      "at": [
+        "providence-day:[95].values.charlotte-christian",
+        "providence-day:[95].values.charlotte-country-day",
+        "providence-day:[95].values.charlotte-latin",
+        "providence-day:[95].values.charlotte-prep",
+        "providence-day:[95].values.covenant-day",
+        "providence-day:[95].values.davidson-day",
+        "providence-day:[95].values.providence-day",
+        "providence-day:[95].values.trinity-episcopal",
+        "providence-day:[96].values.charlotte-christian",
+        "providence-day:[96].values.charlotte-country-day",
+        "providence-day:[96].values.charlotte-latin",
+        "providence-day:[96].values.covenant-day",
+        "providence-day:[96].values.davidson-day",
+        "providence-day:[96].values.providence-day"
+      ]
+    },
+    {
+      "t": "Aucun cité",
+      "of": "d33aecfa",
+      "at": [
+        "providence-day:[95].values.gaston-day"
+      ]
+    },
+    {
+      "t": "Test d’entrée",
+      "of": "d2dbb321",
+      "at": [
+        "providence-day:[95].values.hickory-grove-christian",
+        "providence-day:[96].values.hickory-grove-christian"
+      ]
+    },
+    {
+      "t": "passé sur le campus",
+      "of": "a01bc396",
+      "at": [
+        "providence-day:[95].subs.carmel-christian",
+        "providence-day:[96].subs.carmel-christian"
+      ]
+    },
+    {
+      "t": "l’école organise une journée ISEE, le 6 février 2027",
+      "of": "c66a3f28",
+      "at": [
+        "providence-day:[95].subs.charlotte-country-day"
+      ]
+    },
+    {
+      "t": "plus une vérification en maths et en anglais lors de la journée d’immersion",
+      "of": "6dd520b0",
+      "at": [
+        "providence-day:[95].subs.covenant-day"
+      ]
+    },
+    {
+      "t": "envoyer les dossiers scolaires et les scores de tests",
+      "of": "3b3cef17",
+      "at": [
+        "providence-day:[95].subs.gaston-day"
+      ]
+    },
+    {
+      "t": "test non nommé",
+      "of": "e74c2f75",
+      "at": [
+        "providence-day:[95].subs.hickory-grove-christian"
+      ]
+    },
+    {
+      "t": "Cannon fait passer sa propre évaluation d’entrée et ne cite aucun test externe comme l’ISEE. La décision repose sur les dossiers scolaires, les recommandations des enseignants, les résultats de tests, des exemples de rédaction et un entretien.",
+      "of": "abfd467a",
+      "at": [
+        "providence-day:[95].quals.cannon.text"
+      ]
+    },
+    {
+      "t": "Les élèves sont « évalués sur le plan scolaire » sur le campus sans frais supplémentaires, et le test n’est pas nommé. Les familles envoient aussi les bulletins, les relevés de notes et tout test antérieur.",
+      "of": "8a3cfa1b",
+      "at": [
+        "providence-day:[95].quals.carmel-christian.text"
+      ]
+    },
+    {
+      "t": "Les familles s’inscrivent sur iseetest.org et demandent que les scores soient envoyés à l’école. L’école organise sa propre journée de tests le 23 janvier 2027, et les scores sont dus au plus tard le 26 février 2027.",
+      "of": "ec60a064",
+      "at": [
+        "providence-day:[95].quals.charlotte-christian.text"
+      ]
+    },
+    {
+      "t": "L’ISEE porte sur le raisonnement verbal et mathématique, les compétences en maths, la lecture et l’écriture. Les familles peuvent passer le test le jour organisé par l’école ou réserver une autre date ISEE, tant que les scores arrivent au plus tard le 26 février 2027.",
+      "of": "f2b9d7b7",
+      "at": [
+        "providence-day:[95].quals.charlotte-country-day.text"
+      ]
+    },
+    {
+      "t": "Les familles s’inscrivent auprès de l’Educational Records Bureau, qui fait passer l’ISEE, et non auprès de l’école. Tous les tests de Middle School sont dus au plus tard le 26 février 2027, et le Visit Day ajoute une évaluation sur place.",
+      "of": "7d071836",
+      "at": [
+        "providence-day:[95].quals.charlotte-latin.text"
+      ]
+    },
+    {
+      "t": "Les familles inscrivent elles-mêmes leur enfant à l’ISEE (Independent School Entrance Exam) via ERB, en dehors de CAIS. Les résultats sont dus le 26 février 2027, et une expérience sur le campus peut suivre, « selon les résultats des évaluations scolaires ».",
+      "of": "a483635d",
+      "at": [
+        "providence-day:[95].quals.charlotte-prep.text"
+      ]
+    },
+    {
+      "t": "L’école propose l’ISEE (Independent School Entrance Exam) sur le campus le 12 décembre 2026, ou les familles s’inscrivent sur le site de l’ISEE. Les scores doivent être envoyés au plus tard le 26 février 2027.",
+      "of": "2ece4aee",
+      "at": [
+        "providence-day:[95].quals.covenant-day.text"
+      ]
+    },
+    {
+      "t": "Les candidats des niveaux 5–12 passent l’Independent School Entrance Exam (ISEE), un test d’admission standardisé. L’école demande aussi les relevés de notes actuels et des recommandations d’enseignants.",
+      "of": "833733f4",
+      "at": [
+        "providence-day:[95].quals.davidson-day.text"
+      ]
+    },
+    {
+      "t": "Gaston Day ne cite aucun test d’entrée pour la Middle School. Les candidats envoient leurs dossiers scolaires et leurs scores de tests standardisés, et passent une partie de journée à l’école à faire « quelques travaux adaptés à leur niveau ».",
+      "of": "a091b285",
+      "at": [
+        "providence-day:[95].quals.gaston-day.text"
+      ]
+    },
+    {
+      "t": "Le service Student Services fait passer les tests d’entrée, programmés seulement après réception de tous les formulaires exigés. L’école ne nomme pas le test, et les résultats de tests standardisés de l’école actuelle vont aussi dans le dossier.",
+      "of": "ab99d091",
+      "at": [
+        "providence-day:[95].quals.hickory-grove-christian.text"
+      ]
+    },
+    {
+      "t": "L’ISEE, l’Independent School Entrance Exam, est obligatoire et dû au plus tard le 26 février 2027. L’école ne publie pas le niveau d’ISEE passé par chaque classe ; les familles le confirment donc auprès des admissions.",
+      "of": "aea6578f",
+      "at": [
+        "providence-day:[95].quals.providence-day.text"
+      ]
+    },
+    {
+      "t": "Les niveaux 5–8 passent l’ISEE (Independent School Entrance Exam), auquel la famille inscrit l’enfant, en dehors du groupe de tests CAIS. Les scores sont dus avec les autres pièces justificatives au plus tard le 26 février 2027.",
+      "of": "fb483203",
+      "at": [
+        "providence-day:[95].quals.trinity-episcopal.text"
+      ]
+    },
+    {
+      "t": "Test d’entrée en 9e année",
+      "of": "6959a298",
+      "at": [
+        "providence-day:[96].label"
+      ]
+    },
+    {
+      "t": "Le test qu’un candidat au lycée passe ou envoie.",
+      "of": "1fd02c7e",
+      "at": [
+        "providence-day:[96].note"
+      ]
+    },
+    {
+      "t": "Au choix",
+      "of": "e493a4bd",
+      "at": [
+        "providence-day:[96].values.gaston-day"
+      ]
+    },
+    {
+      "t": "envoyer des scores de tests récents",
+      "of": "0e000c95",
+      "at": [
+        "providence-day:[96].subs.charlotte-catholic"
+      ]
+    },
+    {
+      "t": "ISEE, SSAT, PSAT, SAT, ACT ou PACT",
+      "of": "85ad8a07",
+      "at": [
+        "providence-day:[96].subs.gaston-day"
+      ]
+    },
+    {
+      "t": "fixe aussi le niveau de placement ; test non nommé",
+      "of": "f3476b90",
+      "at": [
+        "providence-day:[96].subs.hickory-grove-christian"
+      ]
+    },
+    {
+      "t": "Les tests d’entrée propres à l’école comptent avec les dossiers scolaires, les recommandations des enseignants, des exemples de rédaction et un entretien avec l’élève. Aucun test externe comme l’ISEE ou le SSAT n’est cité.",
+      "of": "35cc65f9",
+      "at": [
+        "providence-day:[96].quals.cannon.text"
+      ]
+    },
+    {
+      "t": "L’école fait passer son propre test sur le campus, compris dans les frais de dossier, sans le nommer. Les familles envoient aussi les relevés de notes, les scores de tests standardisés et tout test antérieur.",
+      "of": "af3c7a80",
+      "at": [
+        "providence-day:[96].quals.carmel-christian.text"
+      ]
+    },
+    {
+      "t": "Charlotte Catholic n’indique aucun test d’entrée pour l’admission. Les familles envoient les scores de tests standardisés de l’année en cours et de l’année précédente ; un test de placement sert ensuite seulement à répartir les élèves de 9e année dans les cours.",
+      "of": "2d17915e",
+      "at": [
+        "providence-day:[96].quals.charlotte-catholic.text"
+      ]
+    },
+    {
+      "t": "Les familles s’inscrivent sur iseetest.org ; l’école organise une journée de tests le 23 janvier 2027, et les scores sont dus au plus tard le 26 février 2027. Les candidats internationaux passent aussi le TOEFL, un test d’anglais.",
+      "of": "a00b5cc7",
+      "at": [
+        "providence-day:[96].quals.charlotte-christian.text"
+      ]
+    },
+    {
+      "t": "L’école organise une journée de tests ISEE le 6 février 2027, ou les familles réservent une autre date sur le site de l’ISEE. Les candidats internationaux passent aussi le TOEFL, un test d’anglais.",
+      "of": "5f5c2398",
+      "at": [
+        "providence-day:[96].quals.charlotte-country-day.text"
+      ]
+    },
+    {
+      "t": "L’école cite l’ISEE pour les niveaux 9–11, avec inscription auprès de l’Educational Records Bureau et scores dus au plus tard le 26 février 2027. Aucun test d’entrée n’est publié pour la 12e année.",
+      "of": "80a41f4d",
+      "at": [
+        "providence-day:[96].quals.charlotte-latin.text"
+      ]
+    },
+    {
+      "t": "L’ISEE (Independent School Entrance Exam) porte sur le raisonnement verbal et quantitatif, les maths, la lecture et l’écriture. L’école le fait passer sur le campus le 12 décembre 2026, et les scores doivent être envoyés au plus tard le 26 février 2027.",
+      "of": "a3bcd503",
+      "at": [
+        "providence-day:[96].quals.covenant-day.text"
+      ]
+    },
+    {
+      "t": "« Les élèves de la 5e à la 12e année passeront l’Independent School Entrance Exam (ISEE) », un test d’admission standardisé. Les relevés de notes et des recommandations d’enseignants sont aussi demandés.",
+      "of": "c1c0dd00",
+      "at": [
+        "providence-day:[96].quals.davidson-day.text"
+      ]
+    },
+    {
+      "t": "Les candidats à l’Upper School envoient les scores d’un test de leur choix. L’école indique : « Nous acceptons l’ISEE, le PSAT, le SAT,PACT,ACT ou le SSAT. »",
+      "of": "1a419b60",
+      "at": [
+        "providence-day:[96].quals.gaston-day.text"
+      ]
+    },
+    {
+      "t": "Le service Student Services programme le test d’entrée dès réception de tous les formulaires, et au lycée le test fixe aussi le niveau de placement. Les candidats « doivent obtenir un score égal ou supérieur à leur niveau scolaire » pour être admis, selon le High School Profile 2026–27.",
+      "of": "1c6b0b0f",
+      "at": [
+        "providence-day:[96].quals.hickory-grove-christian.text"
+      ]
+    },
+    {
+      "t": "Les scores sont dus au plus tard le 26 février 2027, et les familles confirment le niveau d’ISEE auprès des admissions. Les candidats internationaux envoient leurs scores ISEE et le TOEFL si l’anglais n’est pas leur langue principale.",
+      "of": "bd77dc04",
+      "at": [
+        "providence-day:[96].quals.providence-day.text"
+      ]
+    },
+    {
+      "t": "Visite de l’élève ou journée d’immersion",
+      "of": "9757dffe",
+      "at": [
+        "providence-day:[97].label"
+      ]
+    },
+    {
+      "t": "Une journée où un candidat en 9e année assiste aux cours.",
+      "of": "0facc914",
+      "at": [
+        "providence-day:[97].note"
+      ]
+    },
+    {
+      "t": "Visit Day",
+      "of": "2de9144e",
+      "at": [
+        "providence-day:[97].values.cannon"
+      ]
+    },
+    {
+      "t": "Sur invitation",
+      "of": "01e08bd3",
+      "at": [
+        "providence-day:[97].values.charlotte-christian"
+      ]
+    },
+    {
+      "t": "Demandée",
+      "of": "77ea8663",
+      "at": [
+        "providence-day:[97].values.gaston-day"
+      ]
+    },
+    {
+      "t": "Facultative",
+      "of": "fdd15019",
+      "at": [
+        "providence-day:[97].values.providence-day"
+      ]
+    },
+    {
+      "t": "peut figurer sur la liste de contrôle du candidat",
+      "of": "bd1e786d",
+      "at": [
+        "providence-day:[97].subs.cannon"
+      ]
+    },
+    {
+      "t": "une journée sur le campus",
+      "of": "01c7fac4",
+      "at": [
+        "providence-day:[97].subs.carmel-christian"
+      ]
+    },
+    {
+      "t": "une visite en famille est conseillée",
+      "of": "c6d400f1",
+      "at": [
+        "providence-day:[97].subs.charlotte-catholic"
+      ]
+    },
+    {
+      "t": "Visit Day avec immersion",
+      "of": "f0b8cbeb",
+      "at": [
+        "providence-day:[97].subs.charlotte-latin"
+      ]
+    },
+    {
+      "t": "une matinée d’immersion",
+      "of": "a2eee028",
+      "at": [
+        "providence-day:[97].subs.covenant-day"
+      ]
+    },
+    {
+      "t": "demi-journée ou journée complète d’immersion",
+      "of": "3c38ab74",
+      "at": [
+        "providence-day:[97].subs.davidson-day"
+      ]
+    },
+    {
+      "t": "une visite d’immersion d’une partie de journée",
+      "of": "d0d519c9",
+      "at": [
+        "providence-day:[97].subs.gaston-day"
+      ]
+    },
+    {
+      "t": "journée d’immersion",
+      "of": "45e75bff",
+      "at": [
+        "providence-day:[97].subs.hickory-grove-christian"
+      ]
+    },
+    {
+      "t": "visite d’une journée",
+      "of": "2cb135ea",
+      "at": [
+        "providence-day:[97].subs.providence-day"
+      ]
+    },
+    {
+      "t": "Cannon indique que la liste de contrôle de chaque candidat « peut inclure » un Visit Day, une Dean Meeting et un exemple de rédaction. La liste est établie pour chaque candidat ; une visite n’est donc pas garantie à toutes les familles.",
+      "of": "4f996fe1",
+      "at": [
+        "providence-day:[97].quals.cannon.text"
+      ]
+    },
+    {
+      "t": "Les candidats des niveaux 6–12 « passent une journée sur le campus pour avoir un aperçu de la vie d’élève ». L’école précise : « Cette visite est obligatoire pour les élèves de 6e-12e année. »",
+      "of": "d818b4c3",
+      "at": [
+        "providence-day:[97].quals.carmel-christian.text"
+      ]
+    },
+    {
+      "t": "Ni les pages d’admission de l’école ni celles des MACS ne décrivent de journée d’immersion. L’école indique : « Nous vous recommandons de prévoir une visite de Charlotte Catholic en famille. »",
+      "of": "acfe5f7d",
+      "at": [
+        "providence-day:[97].quals.charlotte-catholic.text"
+      ]
+    },
+    {
+      "t": "Les journées de visite des élèves n’ont lieu que sur invitation de l’école, et non sur demande. Par ailleurs, l’école programme un entretien familial une fois le dossier du candidat complet.",
+      "of": "55dc92fd",
+      "at": [
+        "providence-day:[97].quals.charlotte-christian.text"
+      ]
+    },
+    {
+      "t": "Les pages d’admission de l’école ne décrivent aucune journée d’immersion pour la 9e année. Chaque candidat rencontre plutôt un membre du corps enseignant.",
+      "of": "cfe77987",
+      "at": [
+        "providence-day:[97].quals.charlotte-country-day.text"
+      ]
+    },
+    {
+      "t": "La famille réserve le Visit Day. L’élève passe un entretien, rencontre un Latin Student Ambassador et va « vivre une journée dans la peau d’un élève de Latin ».",
+      "of": "6f1ab173",
+      "at": [
+        "providence-day:[97].quals.charlotte-latin.text"
+      ]
+    },
+    {
+      "t": "Le candidat passe une matinée à suivre un élève actuel, déjeune avec des camarades et rencontre un membre de l’équipe d’admission. La visite est programmée après la candidature.",
+      "of": "9810f148",
+      "at": [
+        "providence-day:[97].quals.covenant-day.text"
+      ]
+    },
+    {
+      "t": "Programmer la visite sur le campus est l’étape 3 de la procédure d’admission de l’école. Le candidat passe une demi-journée ou une journée complète d’immersion à l’école.",
+      "of": "e26158ee",
+      "at": [
+        "providence-day:[97].quals.davidson-day.text"
+      ]
+    },
+    {
+      "t": "Les candidats des niveaux 9–12 sont invités à passer une partie de journée à l’école. Ils « assistent aux cours, échangent avec les élèves » et discutent avec les enseignants.",
+      "of": "907cdcac",
+      "at": [
+        "providence-day:[97].quals.gaston-day.text"
+      ]
+    },
+    {
+      "t": "Les candidats au lycée doivent suivre pendant une journée un élève actuel de Hickory Grove, sur demande via un formulaire de demande d’immersion. Les niveaux 6–8 n’ont pas de journée d’immersion.",
+      "of": "415b43df",
+      "at": [
+        "providence-day:[97].quals.hickory-grove-christian.text"
+      ]
+    },
+    {
+      "t": "L’école cite une « visite d’une journée facultative » parmi les étapes des niveaux 6–12. Les entretiens avec l’élève et les parents font partie des mêmes étapes, suivies dans la liste de contrôle du portail Charger Commons.",
+      "of": "b1c5de66",
+      "at": [
+        "providence-day:[97].quals.providence-day.text"
+      ]
+    },
+    {
+      "t": "Entretien",
+      "of": "47260334",
+      "at": [
+        "providence-day:[98].label"
+      ]
+    },
+    {
+      "t": "Qui rencontre l’école pour une candidature en 9e année.",
+      "of": "88679941",
+      "at": [
+        "providence-day:[98].note"
+      ]
+    },
+    {
+      "t": "Élève",
+      "of": "1a07c0c0",
+      "at": [
+        "providence-day:[98].values.cannon",
+        "providence-day:[98].values.charlotte-country-day",
+        "providence-day:[98].values.charlotte-latin"
+      ]
+    },
+    {
+      "t": "Élève + les deux parents",
+      "of": "622746d1",
+      "at": [
+        "providence-day:[98].values.carmel-christian"
+      ]
+    },
+    {
+      "t": "Famille",
+      "of": "c46f8f49",
+      "at": [
+        "providence-day:[98].values.charlotte-christian",
+        "providence-day:[98].values.davidson-day",
+        "providence-day:[98].values.hickory-grove-christian"
+      ]
+    },
+    {
+      "t": "Élève + parents",
+      "of": "1abfaca8",
+      "at": [
+        "providence-day:[98].values.covenant-day",
+        "providence-day:[98].values.providence-day"
+      ]
+    },
+    {
+      "t": "plus une rencontre avec le doyen",
+      "of": "375b32ba",
+      "at": [
+        "providence-day:[98].subs.cannon"
+      ]
+    },
+    {
+      "t": "avec le chef d’établissement",
+      "of": "e0a7ffdc",
+      "at": [
+        "providence-day:[98].subs.carmel-christian"
+      ]
+    },
+    {
+      "t": "rencontre un membre du corps enseignant",
+      "of": "c1601a6e",
+      "at": [
+        "providence-day:[98].subs.charlotte-country-day"
+      ]
+    },
+    {
+      "t": "lors du Visit Day",
+      "of": "9d8acb82",
+      "at": [
+        "providence-day:[98].subs.charlotte-latin"
+      ]
+    },
+    {
+      "t": "Un entretien avec l’élève est l’un des cinq éléments sur lesquels repose la décision. La liste de contrôle du candidat « peut inclure » aussi une rencontre distincte avec un doyen.",
+      "of": "0fa407fb",
+      "at": [
+        "providence-day:[98].quals.cannon.text"
+      ]
+    },
+    {
+      "t": "Les deux parents ont un entretien formel, surtout pour « raconter leur histoire personnelle de foi en Jésus ». Le candidat rencontre aussi brièvement le chef d’établissement.",
+      "of": "52f517cb",
+      "at": [
+        "providence-day:[98].quals.carmel-christian.text"
+      ]
+    },
+    {
+      "t": "Les étapes de candidature et les pièces exigées par les MACS ne prévoient aucun entretien. Elles exigent en revanche des scores de tests et des recommandations du chef d’établissement et des enseignants.",
+      "of": "f6d1e488",
+      "at": [
+        "providence-day:[98].quals.charlotte-catholic.text"
+      ]
+    },
+    {
+      "t": "L’école programme un entretien familial seulement une fois les pièces du dossier du candidat complètes. Terminer les formalités plus tôt avance l’entretien.",
+      "of": "91295d93",
+      "at": [
+        "providence-day:[98].quals.charlotte-christian.text"
+      ]
+    },
+    {
+      "t": "Chaque candidat « rencontre un enseignant adapté à son niveau », l’étape 4 des six étapes de l’école. Elle est due au plus tard le 26 février 2027, avec les tests et les pièces justificatives.",
+      "of": "588b6543",
+      "at": [
+        "providence-day:[98].quals.charlotte-country-day.text"
+      ]
+    },
+    {
+      "t": "L’entretien fait partie du Visit Day obligatoire, que la famille programme. Le même jour, l’élève est accompagné d’un Latin Student Ambassador.",
+      "of": "aec7cc0d",
+      "at": [
+        "providence-day:[98].quals.charlotte-latin.text"
+      ]
+    },
+    {
+      "t": "Les parents ont un entretien avec l’Admissions Director et sont invités à parler de leur témoignage chrétien ; au moins un parent doit être un disciple du Christ actif dans une église locale. À partir de la 6e année, l’élève passe aussi un entretien.",
+      "of": "23256e86",
+      "at": [
+        "providence-day:[98].quals.covenant-day.text"
+      ]
+    },
+    {
+      "t": "La première étape est un entretien initial et une visite, où la famille rencontre l’équipe d’admission. L’école ne décrit pas d’entretien distinct avec l’élève.",
+      "of": "260eddf1",
+      "at": [
+        "providence-day:[98].quals.davidson-day.text"
+      ]
+    },
+    {
+      "t": "La page d’admission de Gaston Day ne décrit aucun entretien pour l’Upper School. Pendant la visite d’une partie de journée, le candidat assiste aux cours et discute avec les enseignants.",
+      "of": "0f7191c6",
+      "at": [
+        "providence-day:[98].quals.gaston-day.text"
+      ]
+    },
+    {
+      "t": "L’entretien familial a lieu après les tests, une fois les étapes précédentes bien passées. Il porte sur la mission, la vision et la déclaration de foi de l’école, et sur l’adéquation entre l’école et votre famille.",
+      "of": "c15e171d",
+      "at": [
+        "providence-day:[98].quals.hickory-grove-christian.text"
+      ]
+    },
+    {
+      "t": "L’école cite des « entretiens avec l’élève et les parents » pour les niveaux 6–12. Ils sont dus avec les autres pièces au plus tard le 26 février 2027 et suivis dans la liste de contrôle du portail.",
+      "of": "69bd7d5a",
+      "at": [
+        "providence-day:[98].quals.providence-day.text"
+      ]
+    },
+    {
+      "t": "Recommandations",
+      "of": "7e9ff507",
+      "at": [
+        "providence-day:[99].label"
+      ]
+    },
+    {
+      "t": "Qui en rédige une pour un candidat en 9e année.",
+      "of": "3b29b1d0",
+      "at": [
+        "providence-day:[99].note"
+      ]
+    },
+    {
+      "t": "Enseignants",
+      "of": "02e37232",
+      "at": [
+        "providence-day:[99].values.cannon",
+        "providence-day:[99].values.charlotte-country-day",
+        "providence-day:[99].values.davidson-day"
+      ]
+    },
+    {
+      "t": "Enseignants + pasteur",
+      "of": "70e1e52c",
+      "at": [
+        "providence-day:[99].values.carmel-christian"
+      ]
+    },
+    {
+      "t": "Chef d’établissement + enseignant",
+      "of": "f3292b3e",
+      "at": [
+        "providence-day:[99].values.charlotte-catholic"
+      ]
+    },
+    {
+      "t": "Anglais + maths + chef d’établissement ou conseiller",
+      "of": "f8c2114a",
+      "at": [
+        "providence-day:[99].values.charlotte-christian"
+      ]
+    },
+    {
+      "t": "Anglais + maths + chef d’établissement ou conseiller + pasteur",
+      "of": "c8254a14",
+      "at": [
+        "providence-day:[99].values.covenant-day",
+        "providence-day:[99].values.hickory-grove-christian"
+      ]
+    },
+    {
+      "t": "Enseignants d’anglais + de maths",
+      "of": "af944807",
+      "at": [
+        "providence-day:[99].values.gaston-day",
+        "providence-day:[99].values.providence-day"
+      ]
+    },
+    {
+      "t": "nombre non indiqué",
+      "of": "91c23f8c",
+      "at": [
+        "providence-day:[99].subs.cannon",
+        "providence-day:[99].subs.davidson-day"
+      ]
+    },
+    {
+      "t": "indiquées dans le portail de candidature",
+      "of": "0df67e7c",
+      "at": [
+        "providence-day:[99].subs.charlotte-country-day"
+      ]
+    },
+    {
+      "t": "Les recommandations des enseignants sont l’un des cinq éléments sur lesquels repose la décision, avec les dossiers scolaires, les tests, les exemples de rédaction et l’entretien. L’école ne précise pas de quelles matières.",
+      "of": "4a8e57b3",
+      "at": [
+        "providence-day:[99].quals.cannon.text"
+      ]
+    },
+    {
+      "t": "Des recommandations du pasteur de la famille et du ou des enseignants de l’élève sont exigées. Le système de candidature envoie la demande à chacun par e-mail et recueille la réponse.",
+      "of": "284133b0",
+      "at": [
+        "providence-day:[99].quals.carmel-christian.text"
+      ]
+    },
+    {
+      "t": "Les MACS exigent des « recommandations du chef d’établissement et des enseignants pour tous les candidats de 6e - 12e année ». Elles font partie de la liste de contrôle qui doit être complète à la date limite prioritaire.",
+      "of": "0d486803",
+      "at": [
+        "providence-day:[99].quals.charlotte-catholic.text"
+      ]
+    },
+    {
+      "t": "Les niveaux 7–12 ont besoin de recommandations en anglais, en maths et du chef d’établissement ou du conseiller scolaire, demandées via la liste de contrôle myCCS. Toutes sont dues au plus tard le 26 février 2027, avec les dossiers scolaires de l’année en cours et des deux années précédentes.",
+      "of": "0c9bd806",
+      "at": [
+        "providence-day:[99].quals.charlotte-christian.text"
+      ]
+    },
+    {
+      "t": "La liste de contrôle du portail indique les recommandations d’enseignants et les dossiers scolaires dont le niveau de votre enfant a besoin. Ils sont dus avec toutes les pièces au plus tard le 26 février 2027.",
+      "of": "1b041758",
+      "at": [
+        "providence-day:[99].quals.charlotte-country-day.text"
+      ]
+    },
+    {
+      "t": "Les pages publiques de l’école ne citent aucun formulaire de recommandation pour la 9e année. Le portail Finalsite Enrollment indique chaque pièce du dossier encore à fournir, et toutes les pièces sont dues le 26 février 2027.",
+      "of": "8c151093",
+      "at": [
+        "providence-day:[99].quals.charlotte-latin.text"
+      ]
+    },
+    {
+      "t": "Quatre formulaires : un enseignant de maths, un enseignant d’anglais, un chef d’établissement ou conseiller scolaire, et un pasteur. Tous se remplissent en ligne et partent vers les adresses e-mail saisies dans la candidature.",
+      "of": "a764d958",
+      "at": [
+        "providence-day:[99].quals.covenant-day.text"
+      ]
+    },
+    {
+      "t": "L’école demande « les relevés de notes actuels et des recommandations d’enseignants ». Elle ne précise ni combien d’enseignants ni quelles matières.",
+      "of": "4d3026a4",
+      "at": [
+        "providence-day:[99].quals.davidson-day.text"
+      ]
+    },
+    {
+      "t": "Les candidats à l’Upper School ont besoin de formulaires de recommandation de leurs enseignants actuels d’anglais et de maths. Les formulaires rejoignent le dossier examiné par le comité d’admission.",
+      "of": "23e9cabb",
+      "at": [
+        "providence-day:[99].quals.gaston-day.text"
+      ]
+    },
+    {
+      "t": "Un enseignant de maths, un enseignant d’anglais, un chef d’établissement ou conseiller d’orientation, et le pasteur de la famille, dont le formulaire est exigé à tous les niveaux. Les tests attendent que les quatre soient arrivés.",
+      "of": "6bb08301",
+      "at": [
+        "providence-day:[99].quals.hickory-grove-christian.text"
+      ]
+    },
+    {
+      "t": "Un English Recommendation Form et un Math Recommendation Form sont envoyés via la liste de contrôle du portail Charger Commons. Tous deux sont dus avec un Transcript Release Form au plus tard le 26 février 2027.",
+      "of": "4f80435e",
+      "at": [
+        "providence-day:[99].quals.providence-day.text"
+      ]
+    },
+    {
+      "t": "Qui est prioritaire",
+      "of": "0dfbd394",
+      "at": [
+        "providence-day:[100].label"
+      ]
+    },
+    {
+      "t": "Les familles que l’école examine en premier ou à qui elle ouvre une période plus tôt.",
+      "of": "da121d5c",
+      "at": [
+        "providence-day:[100].note"
+      ]
+    },
+    {
+      "t": "Frères et sœurs, enfants du personnel, catholiques pratiquants",
+      "of": "0ce2fe6a",
+      "at": [
+        "providence-day:[100].values.charlotte-catholic"
+      ]
+    },
+    {
+      "t": "Frères et sœurs",
+      "of": "70b3463e",
+      "at": [
+        "providence-day:[100].values.charlotte-christian"
+      ]
+    },
+    {
+      "t": "Membres de l’église, élèves de l’EEC, frères et sœurs",
+      "of": "221127eb",
+      "at": [
+        "providence-day:[100].values.hickory-grove-christian"
+      ]
+    },
+    {
+      "t": "dans cet ordre",
+      "of": "75c9e48b",
+      "at": [
+        "providence-day:[100].subs.charlotte-catholic"
+      ]
+    },
+    {
+      "t": "le frère ou la sœur d’un candidat en JK/K reçoit sa réponse le 26 février",
+      "of": "180467c3",
+      "at": [
+        "providence-day:[100].subs.charlotte-christian"
+      ]
+    },
+    {
+      "t": "période ouverte le 2 novembre 2026",
+      "of": "02084a03",
+      "at": [
+        "providence-day:[100].subs.hickory-grove-christian"
+      ]
+    },
+    {
+      "t": "Les pages d’admission et la FAQ de Cannon ne citent aucune priorité d’admission pour les frères et sœurs, les familles d’anciens élèves ou les enfants du personnel. Toutes les candidatures reçues avant le 15 janvier font partie du premier tour.",
+      "of": "7eb5a803",
+      "at": [
+        "providence-day:[100].quals.cannon.text"
+      ]
+    },
+    {
+      "t": "Les pages d’admission de Carmel ne citent aucun groupe prioritaire. Son calendrier indique : « Les admissions des candidats qualifiés dépendent des places disponibles », et en Kindergarten la date d’envoi d’une candidature peut jouer sur l’admission.",
+      "of": "5b109e22",
+      "at": [
+        "providence-day:[100].quals.carmel-christian.text"
+      ]
+    },
+    {
+      "t": "Lors du tour prioritaire, les MACS examinent d’abord les frères et sœurs d’élèves actuels des MACS, puis les enfants du personnel des MACS, puis les catholiques pratiquants. La priorité catholique exige un Parish Participation Voucher signé par le pasteur, téléversé avant la date limite.",
+      "of": "9fcb0972",
+      "at": [
+        "providence-day:[100].quals.charlotte-catholic.text"
+      ]
+    },
+    {
+      "t": "Le frère ou la sœur d’un candidat en JK ou K reçoit sa décision selon le calendrier JK/K, le 26 février 2027, quel que soit le niveau demandé. Aucune préférence pour les familles d’anciens élèves ou les enfants d’enseignants n’est publiée.",
+      "of": "91954c92",
+      "at": [
+        "providence-day:[100].quals.charlotte-christian.text"
+      ]
+    },
+    {
+      "t": "Les pages d’admission de l’école n’indiquent aucune préférence pour les frères et sœurs, les familles d’anciens élèves ou les enfants d’enseignants. Les décisions arrivent à dates fixes : le 26 février 2027 pour le JK/K et le 9 avril 2027 pour les niveaux 1–12.",
+      "of": "bcb6106f",
+      "at": [
+        "providence-day:[100].quals.charlotte-country-day.text"
+      ]
+    },
+    {
+      "t": "Le calendrier de l’école indiquait une date limite distincte pour les candidatures des frères et sœurs en K-12, le 15 octobre 2026. L’école ne publie aucune préférence d’admission pour les frères et sœurs, les familles d’anciens élèves ou les enfants d’enseignants en TK–12.",
+      "of": "21170448",
+      "at": [
+        "providence-day:[100].quals.charlotte-latin.text"
+      ]
+    },
+    {
+      "t": "Les pages d’admission de l’école ne citent aucun groupe de familles prioritaire. Ses dates de janvier sont des dates limites « prioritaires », et les candidatures plus tardives reçoivent une date de visite « à mesure que des créneaux se libèrent ».",
+      "of": "7b1652c6",
+      "at": [
+        "providence-day:[100].quals.charlotte-prep.text"
+      ]
+    },
+    {
+      "t": "Les pages d’admission de l’école ne donnent la priorité ni aux frères et sœurs ni à aucun autre groupe. Candidater avant la date prioritaire garantit une décision au premier tour ; une candidature plus tardive est examinée s’il reste de la place.",
+      "of": "95a26ef5",
+      "at": [
+        "providence-day:[100].quals.covenant-day.text"
+      ]
+    },
+    {
+      "t": "Les pages d’admission et d’inscription de Davidson Day ne citent aucune priorité d’admission pour les frères et sœurs, les anciens élèves ou les familles du personnel. Ses instructions d’inscription ne mentionnent les frères et sœurs qu’à propos du compte bancaire de l’acompte.",
+      "of": "2556fbfa",
+      "at": [
+        "providence-day:[100].quals.davidson-day.text"
+      ]
+    },
+    {
+      "t": "Les pages d’admission de Gaston Day ne donnent aucune priorité d’admission à un groupe de candidats. Les familles actuelles gardent la place de leur enfant en le réinscrivant avant la date de février fixée par l’école.",
+      "of": "57fc52b4",
+      "at": [
+        "providence-day:[100].quals.gaston-day.text"
+      ]
+    },
+    {
+      "t": "Les membres de la Hickory Grove Baptist Church, les élèves de l’Early Education Center (EEC) et les frères et sœurs d’élèves actuels peuvent candidater deux semaines avant les autres familles. C’est une place plus tôt dans la file d’attente, pas une réduction.",
+      "of": "004e42ac",
+      "at": [
+        "providence-day:[100].quals.hickory-grove-christian.text"
+      ]
+    },
+    {
+      "t": "Les pages d’admission de l’école n’indiquent aucune politique pour les frères et sœurs, les familles d’anciens élèves ou la liste d’attente. Les candidatures déposées avant la date limite passent au premier tour, et les suivantes sont examinées pour les places restantes.",
+      "of": "a3d124c9",
+      "at": [
+        "providence-day:[100].quals.providence-day.text"
+      ]
+    },
+    {
+      "t": "Les pages d’admission de Trinity ne citent aucun groupe de familles prioritaire. Le Kindergarten candidate selon un calendrier plus précoce, avant le 2 janvier 2027, que tous les autres niveaux.",
+      "of": "52cd122f",
+      "at": [
+        "providence-day:[100].quals.trinity-episcopal.text"
       ]
     }
   ]
