@@ -369,7 +369,8 @@
         "providence-day:[2].values.carmel-christian",
         "providence-day:[2].values.davidson-day",
         "providence-day:[38].values.providence-day",
-        "providence-day:[42].values.charlotte-country-day"
+        "providence-day:[42].values.charlotte-country-day",
+        "providence-day:[66].values.hickory-grove-christian"
       ],
       "t": "9"
     },
@@ -387,7 +388,8 @@
       "of": "1deb2d6a",
       "at": [
         "providence-day:[2].values.hickory-grove-christian",
-        "providence-day:[43].values.cannon"
+        "providence-day:[43].values.cannon",
+        "providence-day:[66].values.cannon"
       ],
       "t": "12"
     },
@@ -6087,7 +6089,10 @@
         "providence-day:[38].values.trinity-episcopal",
         "providence-day:[43].values.carmel-christian",
         "providence-day:[45].values.cannon",
-        "providence-day:[51].values.charlotte-country-day"
+        "providence-day:[51].values.charlotte-country-day",
+        "providence-day:[67].values.charlotte-catholic",
+        "providence-day:[67].values.charlotte-country-day",
+        "providence-day:[67].values.providence-day"
       ],
       "t": "6"
     },
@@ -6233,7 +6238,8 @@
       "of": "18eb258b",
       "at": [
         "providence-day:[39].values.hickory-grove-christian",
-        "providence-day:[42].values.charlotte-catholic"
+        "providence-day:[42].values.charlotte-catholic",
+        "providence-day:[66].values.providence-day"
       ],
       "t": "15"
     },
@@ -6732,7 +6738,8 @@
         "providence-day:[42].values.davidson-day",
         "providence-day:[45].values.charlotte-catholic",
         "providence-day:[48].values.charlotte-country-day",
-        "providence-day:[53].values.providence-day"
+        "providence-day:[53].values.providence-day",
+        "providence-day:[67].values.cannon"
       ],
       "t": "5"
     },
@@ -6874,7 +6881,8 @@
       "of": "370cabd5",
       "at": [
         "providence-day:[43].values.gaston-day",
-        "providence-day:[51].values.davidson-day"
+        "providence-day:[51].values.davidson-day",
+        "providence-day:[67].values.davidson-day"
       ],
       "t": "2"
     },
@@ -6980,7 +6988,8 @@
       "of": "8cf297ec",
       "at": [
         "providence-day:[44].values.davidson-day",
-        "providence-day:[50].values.charlotte-country-day"
+        "providence-day:[50].values.charlotte-country-day",
+        "providence-day:[66].values.charlotte-catholic"
       ],
       "t": "21"
     },
@@ -8253,7 +8262,22 @@
         "providence-day:[59].values.charlotte-christian",
         "providence-day:[59].values.covenant-day",
         "providence-day:[59].values.hickory-grove-christian",
-        "providence-day:[59].values.trinity-episcopal"
+        "providence-day:[59].values.trinity-episcopal",
+        "providence-day:[67].values.hickory-grove-christian",
+        "providence-day:[71].values.providence-day",
+        "providence-day:[72].values.davidson-day",
+        "providence-day:[73].values.cannon",
+        "providence-day:[73].values.providence-day",
+        "providence-day:[75].values.davidson-day",
+        "providence-day:[76].values.davidson-day",
+        "providence-day:[76].values.providence-day",
+        "providence-day:[77].values.davidson-day",
+        "providence-day:[77].values.providence-day",
+        "providence-day:[78].values.charlotte-catholic",
+        "providence-day:[78].values.hickory-grove-christian",
+        "providence-day:[80].values.davidson-day",
+        "providence-day:[80].values.providence-day",
+        "providence-day:[81].values.hickory-grove-christian"
       ],
       "t": "Pa endike"
     },
@@ -9318,6 +9342,1577 @@
         "providence-day:[65].quals.trinity-episcopal.text"
       ],
       "t": "Paj lekòl la pa nonmen okenn parwas oswa dyosèz ki patwone l. Èd finansye a “dapre bezwen fanmi an demontre”."
+    },
+    {
+      "text": "Named staff",
+      "of": "007205c8",
+      "at": [
+        "providence-day:[66].label"
+      ],
+      "t": "Estaf ki gen non"
+    },
+    {
+      "text": "People the school’s pages name on its learning-support and student-services team. Counted from the Who You'll Work With card.",
+      "of": "c6f45bd5",
+      "at": [
+        "providence-day:[66].note"
+      ],
+      "t": "Moun paj lekòl la nonmen nan ekip sipò aprantisaj ak sèvis pou elèv li. Nou konte yo nan kat “Ak kiyès w ap travay” la."
+    },
+    {
+      "text": "40",
+      "of": "89e388a9",
+      "at": [
+        "providence-day:[66].values.charlotte-country-day"
+      ],
+      "t": "40"
+    },
+    {
+      "text": "18",
+      "of": "13eb1dac",
+      "at": [
+        "providence-day:[66].values.davidson-day"
+      ],
+      "t": "18"
+    },
+    {
+      "text": "The team the school names includes learning specialists, deans of academic support, Academic Resource Center faculty and five school counselors.",
+      "of": "780b0559",
+      "at": [
+        "providence-day:[66].quals.cannon.text"
+      ],
+      "t": "Ekip lekòl la nonmen an gen ladan espesyalis aprantisaj, dwayen sipò akademik, pwofesè Academic Resource Center ak senk konseye lekòl."
+    },
+    {
+      "text": "The team the school names includes Academic Achievement staff, the Options and Pathways staff, the counseling team and health staff.",
+      "of": "03e68bf4",
+      "at": [
+        "providence-day:[66].quals.charlotte-catholic.text"
+      ],
+      "t": "Ekip lekòl la nonmen an gen ladan estaf Academic Achievement, estaf Options ak Pathways, ekip konsèy la ak estaf sante."
+    },
+    {
+      "text": "The team the school names includes learning specialists, academic coaches, school counselors and school nurses.",
+      "of": "6e58bdd2",
+      "at": [
+        "providence-day:[66].quals.charlotte-country-day.text"
+      ],
+      "t": "Ekip lekòl la nonmen an gen ladan espesyalis aprantisaj, coach akademik, konseye lekòl ak enfimyè lekòl."
+    },
+    {
+      "text": "The team the school names includes learning specialists, a speech-language pathologist, an occupational therapist, two school counselors and a school nurse.",
+      "of": "a1fc29e4",
+      "at": [
+        "providence-day:[66].quals.davidson-day.text"
+      ],
+      "t": "Ekip lekòl la nonmen an gen ladan espesyalis aprantisaj, yon terapis lapawòl ak langaj, yon terapis okipasyonèl, de konseye lekòl ak yon enfimyè lekòl."
+    },
+    {
+      "text": "The team the school names includes Student Services leaders, Educational Support Services teachers and assistants, and academic coaches.",
+      "of": "91f8229b",
+      "at": [
+        "providence-day:[66].quals.hickory-grove-christian.text"
+      ],
+      "t": "Ekip lekòl la nonmen an gen ladan dirijan Student Services, pwofesè ak asistan Educational Support Services, ak coach akademik."
+    },
+    {
+      "text": "The team the school names includes learning specialists, school counselors, a tutoring coordinator and nurses.",
+      "of": "2c3a881a",
+      "at": [
+        "providence-day:[66].quals.providence-day.text"
+      ],
+      "t": "Ekip lekòl la nonmen an gen ladan espesyalis aprantisaj, konseye lekòl, yon kowòdonatè titora ak enfimyè."
+    },
+    {
+      "text": "School counselors",
+      "of": "3f6b0344",
+      "at": [
+        "providence-day:[67].label"
+      ],
+      "t": "Konseye lekòl"
+    },
+    {
+      "text": "School counselors the school lists. A wellness, chaplaincy or mental-health intervention role is not counted.",
+      "of": "b9ac0cb5",
+      "at": [
+        "providence-day:[67].note"
+      ],
+      "t": "Konseye lekòl lekòl la mete sou lis li. Nou pa konte yon wòl byennèt, chaplen oswa entèvansyon nan sante mantal."
+    },
+    {
+      "text": "a separate wellness team; the high school has a Director of Counseling",
+      "of": "6b225e8c",
+      "at": [
+        "providence-day:[67].subs.hickory-grove-christian"
+      ],
+      "t": "yon ekip byennèt apa; lekòl segondè a gen yon Direktè Konsèy"
+    },
+    {
+      "text": "two in each division",
+      "of": "113186e4",
+      "at": [
+        "providence-day:[67].subs.providence-day"
+      ],
+      "t": "de nan chak divizyon"
+    },
+    {
+      "text": "Five school counselors on the Student Support Team, Junior Kindergarten through 12th grade.",
+      "of": "9e1d14c3",
+      "at": [
+        "providence-day:[67].quals.cannon.text"
+      ],
+      "t": "Senk konseye lekòl nan Student Support Team, depi Junior Kindergarten rive 12yèm ane."
+    },
+    {
+      "text": "A Director of Counseling and five school counselors. The school also lists a Mental Health Intervention Counselor, a mental-health role this row does not count.",
+      "of": "48c4fcbc",
+      "at": [
+        "providence-day:[67].quals.charlotte-catholic.text"
+      ],
+      "t": "Yon Direktè Konsèy ak senk konseye lekòl. Lekòl la mete yon Konseye Entèvansyon nan Sante Mantal sou lis li tou, yon wòl sante mantal ranje sa a pa konte."
+    },
+    {
+      "text": "Two school counselors in each division, alongside a Director of Health and Wellness.",
+      "of": "dc19e819",
+      "at": [
+        "providence-day:[67].quals.charlotte-country-day.text"
+      ],
+      "t": "De konseye lekòl nan chak divizyon, ansanm ak yon Direktè Sante ak Byennèt."
+    },
+    {
+      "text": "A Lower School Counselor and a Middle and Upper School Counselor, per the staff directory.",
+      "of": "58e56ae8",
+      "at": [
+        "providence-day:[67].quals.davidson-day.text"
+      ],
+      "t": "Yon Konseye Lower School ak yon Konseye Middle School ak Upper School, dapre anyè estaf la."
+    },
+    {
+      "text": "The school’s pages give no count of school counselors. Its wellness team is separate from ESS, and the high school has a Director of Counseling.",
+      "of": "099b8c5a",
+      "at": [
+        "providence-day:[67].quals.hickory-grove-christian.text"
+      ],
+      "t": "Paj lekòl la pa bay kantite konseye lekòl. Ekip byennèt li apa de ESS, epi lekòl segondè a gen yon Direktè Konsèy."
+    },
+    {
+      "text": "Two school counselors in each division.",
+      "of": "4e628705",
+      "at": [
+        "providence-day:[67].quals.providence-day.text"
+      ],
+      "t": "De konseye lekòl nan chak divizyon."
+    },
+    {
+      "text": "Any service billed beyond tuition",
+      "of": "c3729ee9",
+      "at": [
+        "providence-day:[68].label"
+      ],
+      "t": "Nenpòt sèvis ki koute plis pase eskolarite"
+    },
+    {
+      "text": "Whether any support service costs extra. Amounts are on each school’s page, never here.",
+      "of": "a60b155e",
+      "at": [
+        "providence-day:[68].note"
+      ],
+      "t": "Si nenpòt sèvis sipò koute anplis. Montan yo sou paj chak lekòl, jamè isit la."
+    },
+    {
+      "text": "None listed",
+      "of": "f73e21f4",
+      "at": [
+        "providence-day:[68].values.cannon"
+      ],
+      "t": "Okenn pa mansyone"
+    },
+    {
+      "text": "Yes",
+      "of": "b3a43630",
+      "at": [
+        "providence-day:[68].values.charlotte-catholic",
+        "providence-day:[68].values.charlotte-country-day",
+        "providence-day:[68].values.davidson-day",
+        "providence-day:[68].values.hickory-grove-christian",
+        "providence-day:[68].values.providence-day"
+      ],
+      "t": "Wi"
+    },
+    {
+      "text": "no service on its pages is billed beyond tuition",
+      "of": "29e8129f",
+      "at": [
+        "providence-day:[68].subs.cannon"
+      ],
+      "t": "okenn sèvis sou paj li yo pa koute plis pase eskolarite"
+    },
+    {
+      "text": "the Options Program",
+      "of": "f9579f9e",
+      "at": [
+        "providence-day:[68].subs.charlotte-catholic"
+      ],
+      "t": "Options Program lan"
+    },
+    {
+      "text": "1:1 sessions and academic coaching",
+      "of": "1031bd40",
+      "at": [
+        "providence-day:[68].subs.charlotte-country-day"
+      ],
+      "t": "sesyon 1:1 ak coaching akademik"
+    },
+    {
+      "text": "LEC sessions, coaching and therapy",
+      "of": "44ffbf56",
+      "at": [
+        "providence-day:[68].subs.davidson-day"
+      ],
+      "t": "sesyon LEC, coaching ak terapi"
+    },
+    {
+      "text": "ESS services and accommodation plans",
+      "of": "32000f43",
+      "at": [
+        "providence-day:[68].subs.hickory-grove-christian"
+      ],
+      "t": "sèvis ESS ak plan akomodasyon"
+    },
+    {
+      "text": "tutoring, speech and occupational therapy",
+      "of": "f19616d1",
+      "at": [
+        "providence-day:[68].subs.providence-day"
+      ],
+      "t": "titora, terapi lapawòl ak terapi okipasyonèl"
+    },
+    {
+      "text": "No support service on the school’s pages is billed beyond tuition.",
+      "of": "490e79f3",
+      "at": [
+        "providence-day:[68].quals.cannon.text"
+      ],
+      "t": "Okenn sèvis sipò sou paj lekòl la pa koute plis pase eskolarite."
+    },
+    {
+      "text": "The Options Program has its own tuition, in place of the standard rate. The amount is on the school’s Learning Support page.",
+      "of": "73104de8",
+      "at": [
+        "providence-day:[68].quals.charlotte-catholic.text"
+      ],
+      "t": "Options Program lan gen pwòp eskolarite pa li, olye de pri nòmal la. Montan an sou paj Learning Support lekòl la."
+    },
+    {
+      "text": "One-on-one sessions, Upper School academic coaching, and reading and math intervention are billed through the student’s account. The rates are on the school’s Learning Support page.",
+      "of": "ac7e19b5",
+      "at": [
+        "providence-day:[68].quals.charlotte-country-day.text"
+      ],
+      "t": "Sesyon youn a youn, coaching akademik nan Upper School, ak entèvansyon nan lekti ak matematik, yo mete yo sou kont elèv la. Pri yo sou paj Learning Support lekòl la."
+    },
+    {
+      "text": "Learning Enrichment Center tutoring, academic coaching, social skills groups, and speech and occupational therapy cost extra. So does summer tutoring.",
+      "of": "3df2638d",
+      "at": [
+        "providence-day:[68].quals.davidson-day.text"
+      ],
+      "t": "Titora nan Learning Enrichment Center, coaching akademik, gwoup konpetans sosyal, ak terapi lapawòl ak terapi okipasyonèl koute anplis. Titora pandan ete a koute anplis tou."
+    },
+    {
+      "text": "Educational Support Services instruction, academic coaching, the HS Instructional Support Class, testing accommodations and the Accommodations Plan each carry a fee.",
+      "of": "6a14f874",
+      "at": [
+        "providence-day:[68].quals.hickory-grove-christian.text"
+      ],
+      "t": "Ansèyman Educational Support Services, coaching akademik, HS Instructional Support Class, akomodasyon pou tès ak Accommodations Plan, chak gen yon frè."
+    },
+    {
+      "text": "The PD Tutoring Program and on-campus speech and occupational therapy are paid to the provider. No rates are published.",
+      "of": "f56fcb0f",
+      "at": [
+        "providence-day:[68].quals.providence-day.text"
+      ],
+      "t": "PD Tutoring Program ak terapi lapawòl ak terapi okipasyonèl sou kanpis la, se founisè a yo peye. Yo pa pibliye okenn pri."
+    },
+    {
+      "text": "Specialized teachers",
+      "of": "04298f91",
+      "at": [
+        "providence-day:[69].label"
+      ],
+      "t": "Pwofesè espesyalize"
+    },
+    {
+      "text": "Learning specialists or support teachers on staff.",
+      "of": "ac0c4d23",
+      "at": [
+        "providence-day:[69].note"
+      ],
+      "t": "Espesyalis aprantisaj oswa pwofesè sipò ki nan estaf la."
+    },
+    {
+      "text": "Included",
+      "of": "b8adfdd9",
+      "at": [
+        "providence-day:[69].values.cannon",
+        "providence-day:[69].values.charlotte-catholic",
+        "providence-day:[69].values.charlotte-country-day",
+        "providence-day:[69].values.davidson-day",
+        "providence-day:[69].values.hickory-grove-christian",
+        "providence-day:[69].values.providence-day",
+        "providence-day:[70].values.cannon",
+        "providence-day:[70].values.charlotte-catholic",
+        "providence-day:[71].values.cannon",
+        "providence-day:[71].values.charlotte-catholic",
+        "providence-day:[72].values.cannon",
+        "providence-day:[72].values.charlotte-catholic",
+        "providence-day:[72].values.charlotte-country-day",
+        "providence-day:[72].values.providence-day",
+        "providence-day:[73].values.charlotte-catholic",
+        "providence-day:[73].values.davidson-day",
+        "providence-day:[74].values.cannon",
+        "providence-day:[74].values.charlotte-catholic",
+        "providence-day:[74].values.charlotte-country-day",
+        "providence-day:[74].values.davidson-day",
+        "providence-day:[74].values.hickory-grove-christian",
+        "providence-day:[74].values.providence-day",
+        "providence-day:[75].values.cannon",
+        "providence-day:[75].values.charlotte-catholic",
+        "providence-day:[75].values.charlotte-country-day",
+        "providence-day:[75].values.providence-day",
+        "providence-day:[79].values.cannon",
+        "providence-day:[79].values.charlotte-catholic",
+        "providence-day:[79].values.charlotte-country-day",
+        "providence-day:[79].values.davidson-day",
+        "providence-day:[79].values.hickory-grove-christian",
+        "providence-day:[79].values.providence-day",
+        "providence-day:[81].values.cannon",
+        "providence-day:[81].values.charlotte-catholic",
+        "providence-day:[81].values.charlotte-country-day",
+        "providence-day:[81].values.davidson-day",
+        "providence-day:[81].values.providence-day"
+      ],
+      "t": "Enkli"
+    },
+    {
+      "text": "a learning specialist in each division",
+      "of": "c07a9576",
+      "at": [
+        "providence-day:[69].subs.cannon"
+      ],
+      "t": "yon espesyalis aprantisaj nan chak divizyon"
+    },
+    {
+      "text": "Academic Achievement Program teachers",
+      "of": "7899d654",
+      "at": [
+        "providence-day:[69].subs.charlotte-catholic"
+      ],
+      "t": "pwofesè Academic Achievement Program"
+    },
+    {
+      "text": "learning specialists and academic coaches",
+      "of": "6da7b3a5",
+      "at": [
+        "providence-day:[69].subs.charlotte-country-day"
+      ],
+      "t": "espesyalis aprantisaj ak coach akademik"
+    },
+    {
+      "text": "Learning Enrichment Center staff",
+      "of": "2a14b99f",
+      "at": [
+        "providence-day:[69].subs.davidson-day"
+      ],
+      "t": "estaf Learning Enrichment Center"
+    },
+    {
+      "text": "ESS teachers and academic coaches",
+      "of": "5c2867e1",
+      "at": [
+        "providence-day:[69].subs.hickory-grove-christian"
+      ],
+      "t": "pwofesè ESS ak coach akademik"
+    },
+    {
+      "text": "four Learning Specialists",
+      "of": "e1b203eb",
+      "at": [
+        "providence-day:[69].subs.providence-day"
+      ],
+      "t": "kat Learning Specialist"
+    },
+    {
+      "text": "A learning specialist for each division, with four named, plus a Lower School Reading Interventionist.",
+      "of": "dce8e604",
+      "at": [
+        "providence-day:[69].quals.cannon.text"
+      ],
+      "t": "Yon espesyalis aprantisaj pou chak divizyon, kat ki gen non, plis yon Espesyalis Entèvansyon nan Lekti pou Lower School."
+    },
+    {
+      "text": "Three Academic Achievement Program teachers, one each for 9th grade, 10th grade, and 11th and 12th grade. The Options/Pathways Program has its own staff.",
+      "of": "4537d12f",
+      "at": [
+        "providence-day:[69].quals.charlotte-catholic.text"
+      ],
+      "t": "Twa pwofesè Academic Achievement Program, youn pou 9yèm ane, youn pou 10yèm ane, epi youn pou 11yèm ak 12yèm ane. Options/Pathways Program lan gen pwòp estaf pa li."
+    },
+    {
+      "text": "Nineteen learning specialists and four Upper School academic coaches, led by a director in each division. Lower School specialists “bring advanced training, including Orton-Gillingham.”",
+      "of": "be681241",
+      "at": [
+        "providence-day:[69].quals.charlotte-country-day.text"
+      ],
+      "t": "Diznèf espesyalis aprantisaj ak kat coach akademik Upper School, avèk yon direktè k ap dirije yo nan chak divizyon. Espesyalis Lower School yo “gen fòmasyon avanse, tankou Orton-Gillingham”."
+    },
+    {
+      "text": "Nine Learning Specialists, a Lower School Literacy Coach and a Director of Learning Services staff the Learning Enrichment Center.",
+      "of": "cfafc446",
+      "at": [
+        "providence-day:[69].quals.davidson-day.text"
+      ],
+      "t": "Nèf Learning Specialist, yon Coach Lekti Lower School ak yon Direktè Sèvis Aprantisaj travay nan Learning Enrichment Center."
+    },
+    {
+      "text": "“ESS teachers and academic coaches/tutors have specialized training.” Two ESS teachers and two teacher assistants are named.",
+      "of": "bdb06ce6",
+      "at": [
+        "providence-day:[69].quals.hickory-grove-christian.text"
+      ],
+      "t": "“Pwofesè ESS ak coach akademik/titè yo gen fòmasyon espesyalize.” Yo nonmen de pwofesè ESS ak de asistan pwofesè."
+    },
+    {
+      "text": "Four Learning Specialists: one each in the Lower and Middle School and two in the Upper School.",
+      "of": "bbfe7c22",
+      "at": [
+        "providence-day:[69].quals.providence-day.text"
+      ],
+      "t": "Kat Learning Specialist: youn nan Lower School, youn nan Middle School, ak de nan Upper School."
+    },
+    {
+      "text": "1:1 or small-group help",
+      "of": "1fbd4d0e",
+      "at": [
+        "providence-day:[70].label"
+      ],
+      "t": "Èd 1:1 oswa an ti gwoup"
+    },
+    {
+      "text": "One-on-one or small-group instruction with a specialist.",
+      "of": "3fc88e74",
+      "at": [
+        "providence-day:[70].note"
+      ],
+      "t": "Ansèyman youn a youn oswa an ti gwoup ak yon espesyalis."
+    },
+    {
+      "text": "Extra fee",
+      "of": "df3b8869",
+      "at": [
+        "providence-day:[70].values.charlotte-country-day",
+        "providence-day:[70].values.davidson-day",
+        "providence-day:[70].values.hickory-grove-christian",
+        "providence-day:[70].values.providence-day",
+        "providence-day:[71].values.charlotte-country-day",
+        "providence-day:[71].values.davidson-day",
+        "providence-day:[71].values.hickory-grove-christian",
+        "providence-day:[72].values.hickory-grove-christian",
+        "providence-day:[73].values.charlotte-country-day",
+        "providence-day:[73].values.hickory-grove-christian",
+        "providence-day:[75].values.hickory-grove-christian",
+        "providence-day:[78].values.davidson-day",
+        "providence-day:[78].values.providence-day"
+      ],
+      "t": "Frè anplis"
+    },
+    {
+      "text": "grades K–8",
+      "of": "4dab017f",
+      "at": [
+        "providence-day:[70].subs.hickory-grove-christian"
+      ],
+      "t": "klas K–8"
+    },
+    {
+      "text": "PD Tutoring Program",
+      "of": "8f61d703",
+      "at": [
+        "providence-day:[70].subs.providence-day"
+      ],
+      "t": "PD Tutoring Program"
+    },
+    {
+      "text": "Small-group reading in the Lower School, and one-on-one coaching with the Middle and Upper School learning specialists.",
+      "of": "daac4a86",
+      "at": [
+        "providence-day:[70].quals.cannon.text"
+      ],
+      "t": "Lekti an ti gwoup nan Lower School, ak coaching youn a youn ak espesyalis aprantisaj Middle School ak Upper School yo."
+    },
+    {
+      "text": "Program teachers provide “individual, small group, and/or push-in support” for students who need the most help.",
+      "of": "7a34c7b5",
+      "at": [
+        "providence-day:[70].quals.charlotte-catholic.text"
+      ],
+      "t": "Pwofesè pwogram nan bay “sipò endividyèl, an ti gwoup, ak/oswa anndan klas la” pou elèv ki bezwen plis èd."
+    },
+    {
+      "text": "One-on-one sessions in every division, billed beyond tuition. Small groups are for K–1 literacy only.",
+      "of": "3458e669",
+      "at": [
+        "providence-day:[70].quals.charlotte-country-day.text"
+      ],
+      "t": "Sesyon youn a youn nan chak divizyon, ki koute plis pase eskolarite. Ti gwoup yo se pou lekti K–1 sèlman."
+    },
+    {
+      "text": "Instructors “meet with students in a one-on-one setting for one or more sessions per week.” The family pays for these sessions beyond tuition.",
+      "of": "a84186ad",
+      "at": [
+        "providence-day:[70].quals.davidson-day.text"
+      ],
+      "t": "Enstriktè yo “rankontre elèv yo youn a youn pou youn oswa plizyè sesyon chak semèn”. Fanmi an peye sesyon sa yo anplis eskolarite."
+    },
+    {
+      "text": "Pull-out or push-in sessions, 1 to 5 a week, for grades K–8. The fee covers case management and testing too.",
+      "of": "8154b39b",
+      "at": [
+        "providence-day:[70].quals.hickory-grove-christian.text"
+      ],
+      "t": "Sesyon andeyò klas oswa anndan klas, 1 rive 5 fwa pa semèn, pou klas K–8. Frè a kouvri jesyon dosye ak tès tou."
+    },
+    {
+      "text": "The PD Tutoring Program offers “one-on-one tutoring in most subject areas and at all grade levels,” before and after school. Parents pay the tutor, and no rate is published.",
+      "of": "46d89452",
+      "at": [
+        "providence-day:[70].quals.providence-day.text"
+      ],
+      "t": "PD Tutoring Program lan ofri “titora youn a youn nan pifò matyè ak nan tout nivo klas”, anvan ak apre lekòl. Paran yo peye titè a, epi yo pa pibliye okenn pri."
+    },
+    {
+      "text": "Executive-function coaching",
+      "of": "7e3c07fa",
+      "at": [
+        "providence-day:[71].label"
+      ],
+      "t": "Coaching pou fonksyon egzekitif"
+    },
+    {
+      "text": "Coaching on planning, organization and study habits.",
+      "of": "1822468d",
+      "at": [
+        "providence-day:[71].note"
+      ],
+      "t": "Coaching sou planifikasyon, òganizasyon ak abitid etid."
+    },
+    {
+      "text": "taught in the Academic Skills course",
+      "of": "f42aa97e",
+      "at": [
+        "providence-day:[71].subs.charlotte-catholic"
+      ],
+      "t": "yo anseye l nan kou Academic Skills la"
+    },
+    {
+      "text": "Upper School academic coaching",
+      "of": "b6b9d24e",
+      "at": [
+        "providence-day:[71].subs.charlotte-country-day"
+      ],
+      "t": "coaching akademik Upper School"
+    },
+    {
+      "text": "high school Academic Coaching",
+      "of": "bf5b0004",
+      "at": [
+        "providence-day:[71].subs.hickory-grove-christian"
+      ],
+      "t": "Academic Coaching lekòl segondè"
+    },
+    {
+      "text": "One-on-one academic coaching in the Middle School, and Upper School Academic Coaches who build “executive functioning (EF) skills.”",
+      "of": "5bda22ef",
+      "at": [
+        "providence-day:[71].quals.cannon.text"
+      ],
+      "t": "Coaching akademik youn a youn nan Middle School, ak Academic Coach Upper School ki devlope “konpetans fonksyon egzekitif (EF)”."
+    },
+    {
+      "text": "The Academic Skills course teaches “executive function strategies and self-advocacy.”",
+      "of": "f5d9b9cf",
+      "at": [
+        "providence-day:[71].quals.charlotte-catholic.text"
+      ],
+      "t": "Kou Academic Skills la anseye “estrateji fonksyon egzekitif ak defann tèt ou”."
+    },
+    {
+      "text": "Upper School academic coaching costs extra: one coach across core classes in 9th grade, then Humanities or STEM coaching. Middle School support covers “organization, planning, study routines.”",
+      "of": "e8d9a194",
+      "at": [
+        "providence-day:[71].quals.charlotte-country-day.text"
+      ],
+      "t": "Coaching akademik Upper School koute anplis: yon coach pou tout kou prensipal yo nan 9yèm ane, apre sa coaching nan Imanite oswa STEM. Sipò Middle School kouvri “òganizasyon, planifikasyon, woutin etid”."
+    },
+    {
+      "text": "Academic coaching builds “organizational and time management skills, learning techniques, and self-advocacy.” The family pays for it beyond tuition.",
+      "of": "88a6d7ef",
+      "at": [
+        "providence-day:[71].quals.davidson-day.text"
+      ],
+      "t": "Coaching akademik devlope “konpetans pou òganize ak jere tan, teknik aprantisaj, ak defann tèt ou”. Fanmi an peye l anplis eskolarite."
+    },
+    {
+      "text": "High school Academic Coaching, up to 3 hours a week, carries a fee beyond tuition. ESS also builds “executive functioning skills.”",
+      "of": "62984ec0",
+      "at": [
+        "providence-day:[71].quals.hickory-grove-christian.text"
+      ],
+      "t": "Academic Coaching lekòl segondè, jiska 3 èdtan pa semèn, gen yon frè anplis eskolarite. ESS devlope “konpetans fonksyon egzekitif” tou."
+    },
+    {
+      "text": "The school’s pages do not describe executive-function coaching.",
+      "of": "9c461ae2",
+      "at": [
+        "providence-day:[71].quals.providence-day.text"
+      ],
+      "t": "Paj lekòl la pa dekri coaching pou fonksyon egzekitif."
+    },
+    {
+      "text": "Accommodations plan",
+      "of": "3750420b",
+      "at": [
+        "providence-day:[72].label"
+      ],
+      "t": "Plan akomodasyon"
+    },
+    {
+      "text": "A written plan listing a student’s classroom and testing accommodations (such as extra time on tests).",
+      "of": "dfbcac88",
+      "at": [
+        "providence-day:[72].note"
+      ],
+      "t": "Yon plan ekri ki bay lis akomodasyon yon elèv genyen nan klas ak pou tès (tankou plis tan pou fè tès)."
+    },
+    {
+      "text": "Learning Plan",
+      "of": "083709de",
+      "at": [
+        "providence-day:[72].subs.cannon"
+      ],
+      "t": "Learning Plan"
+    },
+    {
+      "text": "Student Accommodation Plan",
+      "of": "60abac83",
+      "at": [
+        "providence-day:[72].subs.charlotte-catholic"
+      ],
+      "t": "Student Accommodation Plan"
+    },
+    {
+      "text": "Confidential Academic Plan",
+      "of": "d79ff665",
+      "at": [
+        "providence-day:[72].subs.charlotte-country-day"
+      ],
+      "t": "Confidential Academic Plan"
+    },
+    {
+      "text": "HGCS Accommodations Plan",
+      "of": "a21e2302",
+      "at": [
+        "providence-day:[72].subs.hickory-grove-christian"
+      ],
+      "t": "HGCS Accommodations Plan"
+    },
+    {
+      "text": "through the Learning Specialists",
+      "of": "4ee058db",
+      "at": [
+        "providence-day:[72].subs.providence-day"
+      ],
+      "t": "atravè Learning Specialist yo"
+    },
+    {
+      "text": "The Learning Specialist writes a Learning Plan listing classroom and testing accommodations, such as “extended time for tests.”",
+      "of": "e9340d5c",
+      "at": [
+        "providence-day:[72].quals.cannon.text"
+      ],
+      "t": "Espesyalis aprantisaj la ekri yon Learning Plan ki bay lis akomodasyon nan klas ak pou tès, tankou “plis tan pou tès”."
+    },
+    {
+      "text": "Approved accommodations are recorded in a “Student Accommodation Plan.”",
+      "of": "e6305922",
+      "at": [
+        "providence-day:[72].quals.charlotte-catholic.text"
+      ],
+      "t": "Yo anrejistre akomodasyon ki apwouve yo nan yon “Student Accommodation Plan”."
+    },
+    {
+      "text": "Accommodations come from the school’s approved list and are recorded in a “Confidential Academic Plan (CAP)” that every teacher can see.",
+      "of": "e3bacb7a",
+      "at": [
+        "providence-day:[72].quals.charlotte-country-day.text"
+      ],
+      "t": "Akomodasyon yo soti nan lis lekòl la apwouve, epi yo anrejistre yo nan yon “Confidential Academic Plan (CAP)” tout pwofesè ka wè."
+    },
+    {
+      "text": "The school’s pages do not describe an accommodations plan. Learning specialists “will have direct contact with the classroom teacher.”",
+      "of": "87f0ca8c",
+      "at": [
+        "providence-day:[72].quals.davidson-day.text"
+      ],
+      "t": "Paj lekòl la pa dekri yon plan akomodasyon. Espesyalis aprantisaj yo “ap gen kontak dirèk ak pwofesè klas la”."
+    },
+    {
+      "text": "An HGCS Accommodations Plan is built from educational testing or a prior 504/IEP and reviewed each year. It carries a fee beyond tuition.",
+      "of": "079f2e6a",
+      "at": [
+        "providence-day:[72].quals.hickory-grove-christian.text"
+      ],
+      "t": "Yo bati yon HGCS Accommodations Plan apati tès edikasyonèl oswa yon 504/IEP anvan, epi yo revize l chak ane. Li gen yon frè anplis eskolarite."
+    },
+    {
+      "text": "Families “may seek classroom and standardized testing accommodations through the Learning Specialists.”",
+      "of": "1609e11f",
+      "at": [
+        "providence-day:[72].quals.providence-day.text"
+      ],
+      "t": "Fanmi yo “ka mande akomodasyon pou tès nan klas ak tès estanda atravè Learning Specialist yo”."
+    },
+    {
+      "text": "Support class in the schedule",
+      "of": "7b86a801",
+      "at": [
+        "providence-day:[73].label"
+      ],
+      "t": "Klas sipò nan orè a"
+    },
+    {
+      "text": "A class or regular period in the student’s day set aside for learning support.",
+      "of": "726849c1",
+      "at": [
+        "providence-day:[73].note"
+      ],
+      "t": "Yon klas oswa yon peryòd regilye nan jounen elèv la ki rezève pou sipò aprantisaj."
+    },
+    {
+      "text": "Academic Skills elective",
+      "of": "1d72fb6b",
+      "at": [
+        "providence-day:[73].subs.charlotte-catholic"
+      ],
+      "t": "kou opsyonèl Academic Skills"
+    },
+    {
+      "text": "sessions held as class periods",
+      "of": "c537256f",
+      "at": [
+        "providence-day:[73].subs.charlotte-country-day"
+      ],
+      "t": "sesyon ki fèt kòm peryòd klas"
+    },
+    {
+      "text": "Middle School study skills course",
+      "of": "06226b16",
+      "at": [
+        "providence-day:[73].subs.davidson-day"
+      ],
+      "t": "kou konpetans etid Middle School"
+    },
+    {
+      "text": "HS Instructional Support Class",
+      "of": "c8d0679a",
+      "at": [
+        "providence-day:[73].subs.hickory-grove-christian"
+      ],
+      "t": "HS Instructional Support Class"
+    },
+    {
+      "text": "No learning-support course appears in the 2026-2027 Upper School Course Catalog.",
+      "of": "29a87cfd",
+      "at": [
+        "providence-day:[73].quals.cannon.text"
+      ],
+      "t": "Pa gen okenn kou sipò aprantisaj nan Upper School Course Catalog 2026-2027 la."
+    },
+    {
+      "text": "Academic Skills is a one-semester elective for grades 9–12. Guided Academic Support follows in grades 10–12.",
+      "of": "b48dd5a5",
+      "at": [
+        "providence-day:[73].quals.charlotte-catholic.text"
+      ],
+      "t": "Academic Skills se yon kou opsyonèl yon semès pou klas 9–12. Guided Academic Support vini apre, nan klas 10–12."
+    },
+    {
+      "text": "There is no learning-support class, but paid sessions “are a permanent part of student schedules” and are “treated as class periods.”",
+      "of": "2953a622",
+      "at": [
+        "providence-day:[73].quals.charlotte-country-day.text"
+      ],
+      "t": "Pa gen klas sipò aprantisaj, men sesyon ki peye yo “se yon pati pèmanan nan orè elèv yo” epi yo “trete yo tankou peryòd klas”."
+    },
+    {
+      "text": "No learning-support class is described, but “every Middle School student takes a study skills course each year.”",
+      "of": "0c4efb51",
+      "at": [
+        "providence-day:[73].quals.davidson-day.text"
+      ],
+      "t": "Yo pa dekri okenn klas sipò aprantisaj, men “chak elèv Middle School pran yon kou konpetans etid chak ane”."
+    },
+    {
+      "text": "The HS Instructional Support Class meets 5 class periods a week, scheduled by semester. It carries a fee beyond tuition.",
+      "of": "883f7f93",
+      "at": [
+        "providence-day:[73].quals.hickory-grove-christian.text"
+      ],
+      "t": "HS Instructional Support Class la fèt 5 peryòd klas pa semèn, dapre orè chak semès. Li gen yon frè anplis eskolarite."
+    },
+    {
+      "text": "The school’s pages do not describe a learning-support class.",
+      "of": "0fe583e8",
+      "at": [
+        "providence-day:[73].quals.providence-day.text"
+      ],
+      "t": "Paj lekòl la pa dekri yon klas sipò aprantisaj."
+    },
+    {
+      "text": "Entrance testing",
+      "of": "3e1537ff",
+      "at": [
+        "providence-day:[74].label"
+      ],
+      "t": "Tès pou admisyon"
+    },
+    {
+      "text": "Tests the school gives applicants. This is about admission, not about finding a learning need.",
+      "of": "e9c3f64c",
+      "at": [
+        "providence-day:[74].note"
+      ],
+      "t": "Tès lekòl la fè kandida yo pase. Sa a se pou admisyon, se pa pou jwenn yon bezwen aprantisaj."
+    },
+    {
+      "text": "High School Placement Test",
+      "of": "b44ab720",
+      "at": [
+        "providence-day:[74].subs.charlotte-catholic"
+      ],
+      "t": "High School Placement Test"
+    },
+    {
+      "text": "screening, ISEE",
+      "of": "78ce2411",
+      "at": [
+        "providence-day:[74].subs.charlotte-country-day"
+      ],
+      "t": "depistaj, ISEE"
+    },
+    {
+      "text": "Gesell, ISEE",
+      "of": "44248aff",
+      "at": [
+        "providence-day:[74].subs.davidson-day"
+      ],
+      "t": "Gesell, ISEE"
+    },
+    {
+      "text": "WPPSI-IV, WISC-V, ISEE",
+      "of": "42e52f7d",
+      "at": [
+        "providence-day:[74].subs.providence-day"
+      ],
+      "t": "WPPSI-IV, WISC-V, ISEE"
+    },
+    {
+      "text": "The admissions checklist “may include” an Entrance Evaluation and a Readiness Evaluation.",
+      "of": "74877feb",
+      "at": [
+        "providence-day:[74].quals.cannon.text"
+      ],
+      "t": "Lis verifikasyon admisyon an “ka gen ladan” yon Entrance Evaluation ak yon Readiness Evaluation."
+    },
+    {
+      "text": "Course placement for 9th graders uses High School Placement Test results, with middle school grades and records.",
+      "of": "bb4446c4",
+      "at": [
+        "providence-day:[74].quals.charlotte-catholic.text"
+      ],
+      "t": "Pou plase elèv 9yèm ane nan kou yo, lekòl la sèvi ak rezilta High School Placement Test, ansanm ak nòt ak dosye middle school yo."
+    },
+    {
+      "text": "A psychologist’s standardized screening for younger applicants, the ISEE for grades 5–12, and the TOEFL for international applicants.",
+      "of": "75577f81",
+      "at": [
+        "providence-day:[74].quals.charlotte-country-day.text"
+      ],
+      "t": "Yon depistaj estanda yon sikològ fè pou kandida ki pi piti yo, ISEE pou klas 5–12, ak TOEFL pou kandida entènasyonal yo."
+    },
+    {
+      "text": "The Gesell Readiness Assessment for Junior Kindergarten–1st Grade, a reading assessment and the at-home ISEE for 2nd–4th Grade, and the ISEE for 5th–12th Grade.",
+      "of": "49d889e4",
+      "at": [
+        "providence-day:[74].quals.davidson-day.text"
+      ],
+      "t": "Gesell Readiness Assessment pou Junior Kindergarten rive 1ye ane, yon evalyasyon lekti ak ISEE lakay pou 2yèm rive 4yèm ane, ak ISEE pou 5yèm rive 12yèm ane."
+    },
+    {
+      "text": "Scheduled through the Student Services office once admissions has every required form.",
+      "of": "381205a8",
+      "at": [
+        "providence-day:[74].quals.hickory-grove-christian.text"
+      ],
+      "t": "Biwo Student Services la fikse dat la yon fwa admisyon gen tout fòm obligatwa yo."
+    },
+    {
+      "text": "The WPPSI-IV for TK through rising 1st grade, the WISC-V for grades 2–4, and the ISEE from grade 5.",
+      "of": "f874c32d",
+      "at": [
+        "providence-day:[74].quals.providence-day.text"
+      ],
+      "t": "WPPSI-IV pou TK rive elèv k ap antre 1ye ane, WISC-V pou klas 2–4, ak ISEE apati klas 5."
+    },
+    {
+      "text": "Testing accommodations",
+      "of": "c0f1a794",
+      "at": [
+        "providence-day:[75].label"
+      ],
+      "t": "Akomodasyon pou tès"
+    },
+    {
+      "text": "Extra time or other changes on school tests, and help asking College Board and ACT for them.",
+      "of": "19a2c2f6",
+      "at": [
+        "providence-day:[75].note"
+      ],
+      "t": "Plis tan oswa lòt chanjman sou tès lekòl la, ak èd pou mande College Board ak ACT yo."
+    },
+    {
+      "text": "College Board and ACT help",
+      "of": "ed3f84ea",
+      "at": [
+        "providence-day:[75].subs.cannon"
+      ],
+      "t": "èd pou College Board ak ACT"
+    },
+    {
+      "text": "SAT and ACT Special Testing",
+      "of": "d763eb91",
+      "at": [
+        "providence-day:[75].subs.charlotte-catholic"
+      ],
+      "t": "SAT and ACT Special Testing"
+    },
+    {
+      "text": "College Board, ACT and IB requests",
+      "of": "7e33ac6c",
+      "at": [
+        "providence-day:[75].subs.charlotte-country-day"
+      ],
+      "t": "demann bay College Board, ACT ak IB"
+    },
+    {
+      "text": "Testing accommodations are part of each Learning Plan. After a plan has been in place “for at least four months,” the Learning Specialist may help request College Board and ACT accommodations.",
+      "of": "f6e7876b",
+      "at": [
+        "providence-day:[75].quals.cannon.text"
+      ],
+      "t": "Akomodasyon pou tès fè pati chak Learning Plan. Lè yon plan la “depi omwen kat mwa”, espesyalis aprantisaj la ka ede mande akomodasyon bay College Board ak ACT."
+    },
+    {
+      "text": "SAT and ACT Special Testing is “directly administered through Academic Achievement.”",
+      "of": "bfd5a022",
+      "at": [
+        "providence-day:[75].quals.charlotte-catholic.text"
+      ],
+      "t": "SAT and ACT Special Testing “fèt dirèkteman atravè Academic Achievement”."
+    },
+    {
+      "text": "Approved accommodations include “Extended time (50% more)” on Country Day tests. The school submits College Board, ACT and IB requests, but “Country Day accommodations do not automatically transfer.”",
+      "of": "95bf1c4e",
+      "at": [
+        "providence-day:[75].quals.charlotte-country-day.text"
+      ],
+      "t": "Akomodasyon ki apwouve yo gen ladan “Plis tan (50% anplis)” sou tès Country Day. Lekòl la soumèt demann bay College Board, ACT ak IB, men “akomodasyon Country Day yo pa transfere otomatikman”."
+    },
+    {
+      "text": "The school’s pages do not describe testing accommodations, for the ISEE or school exams.",
+      "of": "674341e7",
+      "at": [
+        "providence-day:[75].quals.davidson-day.text"
+      ],
+      "t": "Paj lekòl la pa dekri akomodasyon pou tès, ni pou ISEE ni pou egzamen lekòl yo."
+    },
+    {
+      "text": "Approved pull-out or push-in testing carries a fee beyond tuition, set by the number of subjects.",
+      "of": "8752183d",
+      "at": [
+        "providence-day:[75].quals.hickory-grove-christian.text"
+      ],
+      "t": "Tès andeyò klas oswa anndan klas ki apwouve gen yon frè anplis eskolarite, dapre kantite matyè."
+    },
+    {
+      "text": "Requested through the Learning Specialists, for classroom and standardized tests. The pages do not say who files College Board and ACT requests.",
+      "of": "097ddb29",
+      "at": [
+        "providence-day:[75].quals.providence-day.text"
+      ],
+      "t": "Fanmi yo mande yo atravè Learning Specialist yo, pou tès nan klas ak tès estanda. Paj yo pa di kiyès ki soumèt demann bay College Board ak ACT."
+    },
+    {
+      "text": "Psychoeducational evaluation",
+      "of": "69f00356",
+      "at": [
+        "providence-day:[76].label"
+      ],
+      "t": "Evalyasyon psikoedikasyonèl"
+    },
+    {
+      "text": "Who does the testing that shows how a child learns (a psychoeducational evaluation).",
+      "of": "750ffed9",
+      "at": [
+        "providence-day:[76].note"
+      ],
+      "t": "Kiyès ki fè tès ki montre kijan yon timoun aprann (yon evalyasyon psikoedikasyonèl)."
+    },
+    {
+      "text": "Family provides",
+      "of": "d5fa520d",
+      "at": [
+        "providence-day:[76].values.cannon",
+        "providence-day:[77].values.cannon",
+        "providence-day:[77].values.charlotte-catholic",
+        "providence-day:[77].values.charlotte-country-day",
+        "providence-day:[77].values.hickory-grove-christian"
+      ],
+      "t": "Fanmi an bay li"
+    },
+    {
+      "text": "Referred out",
+      "of": "08130a08",
+      "at": [
+        "providence-day:[76].values.charlotte-catholic",
+        "providence-day:[76].values.charlotte-country-day",
+        "providence-day:[76].values.hickory-grove-christian",
+        "providence-day:[78].values.cannon",
+        "providence-day:[78].values.charlotte-country-day",
+        "providence-day:[80].values.cannon",
+        "providence-day:[80].values.charlotte-catholic",
+        "providence-day:[80].values.charlotte-country-day",
+        "providence-day:[80].values.hickory-grove-christian"
+      ],
+      "t": "Referans deyò"
+    },
+    {
+      "text": "from a licensed psychologist",
+      "of": "63ae719b",
+      "at": [
+        "providence-day:[76].subs.cannon"
+      ],
+      "t": "nan men yon sikològ ki gen lisans"
+    },
+    {
+      "text": "a list of outside evaluators",
+      "of": "2398a96c",
+      "at": [
+        "providence-day:[76].subs.charlotte-catholic"
+      ],
+      "t": "yon lis evalyatè deyò"
+    },
+    {
+      "text": "a list of preferred providers",
+      "of": "c62f6bce",
+      "at": [
+        "providence-day:[76].subs.charlotte-country-day"
+      ],
+      "t": "yon lis founisè lekòl la rekòmande"
+    },
+    {
+      "text": "Families supply it, from “a licensed clinical psychologist.” The school does not say it tests in-house or name providers.",
+      "of": "d50808ad",
+      "at": [
+        "providence-day:[76].quals.cannon.text"
+      ],
+      "t": "Fanmi yo bay li, nan men “yon sikològ klinik ki gen lisans”. Lekòl la pa di li fè tès anndan lekòl la, ni li pa nonmen founisè."
+    },
+    {
+      "text": "Done outside the school. The school lists 12 evaluators for families but does not endorse them.",
+      "of": "f54fc9ec",
+      "at": [
+        "providence-day:[76].quals.charlotte-catholic.text"
+      ],
+      "t": "Sa fèt andeyò lekòl la. Lekòl la bay fanmi yo yon lis 12 evalyatè, men li pa andose yo."
+    },
+    {
+      "text": "Done by outside providers at the family’s cost. The school publishes a list of preferred providers, some accepting insurance.",
+      "of": "b4faa447",
+      "at": [
+        "providence-day:[76].quals.charlotte-country-day.text"
+      ],
+      "t": "Se founisè deyò ki fè l, epi fanmi an peye. Lekòl la pibliye yon lis founisè li rekòmande, kèk ladan yo aksepte asirans."
+    },
+    {
+      "text": "The school’s pages describe neither in-house testing nor a referral list.",
+      "of": "5f82d867",
+      "at": [
+        "providence-day:[76].quals.davidson-day.text"
+      ],
+      "t": "Paj lekòl la pa dekri ni tès anndan lekòl la ni yon lis referans."
+    },
+    {
+      "text": "“We assist families in connecting with educational testing providers, as needed.”",
+      "of": "fc7086aa",
+      "at": [
+        "providence-day:[76].quals.hickory-grove-christian.text"
+      ],
+      "t": "“Nou ede fanmi yo jwenn founisè tès edikasyonèl, lè sa nesesè.”"
+    },
+    {
+      "text": "The school serves students “undergoing psychoeducational evaluations” but does not say who carries them out.",
+      "of": "088aef0c",
+      "at": [
+        "providence-day:[76].quals.providence-day.text"
+      ],
+      "t": "Lekòl la sèvi elèv “k ap pase evalyasyon psikoedikasyonèl”, men li pa di kiyès ki fè yo."
+    },
+    {
+      "text": "Documents needed for support",
+      "of": "40ad1582",
+      "at": [
+        "providence-day:[77].label"
+      ],
+      "t": "Dokiman pou jwenn sipò"
+    },
+    {
+      "text": "What the family must hand in before the school provides support.",
+      "of": "a5560618",
+      "at": [
+        "providence-day:[77].note"
+      ],
+      "t": "Kisa fanmi an dwe remèt anvan lekòl la bay sipò."
+    },
+    {
+      "text": "an evaluation from the last 3 years",
+      "of": "a11aff2a",
+      "at": [
+        "providence-day:[77].subs.cannon"
+      ],
+      "t": "yon evalyasyon ki gen mwens pase 3 ane"
+    },
+    {
+      "text": "an evaluation from the last 3 years and a diagnosis",
+      "of": "0a408fe9",
+      "at": [
+        "providence-day:[77].subs.charlotte-catholic"
+      ],
+      "t": "yon evalyasyon ki gen mwens pase 3 ane ak yon dyagnostik"
+    },
+    {
+      "text": "a full psychoeducational evaluation",
+      "of": "bc37ea40",
+      "at": [
+        "providence-day:[77].subs.charlotte-country-day"
+      ],
+      "t": "yon evalyasyon psikoedikasyonèl konplè"
+    },
+    {
+      "text": "testing results or a current IEP/504",
+      "of": "96687e9e",
+      "at": [
+        "providence-day:[77].subs.hickory-grove-christian"
+      ],
+      "t": "rezilta tès oswa yon IEP/504 aktyèl"
+    },
+    {
+      "text": "A complete psychoeducational evaluation from the last 3 years, with subtest scores and recommended accommodations.",
+      "of": "a47ce802",
+      "at": [
+        "providence-day:[77].quals.cannon.text"
+      ],
+      "t": "Yon evalyasyon psikoedikasyonèl konplè ki fèt nan 3 dènye ane yo, ak nòt pa sou-tès ak akomodasyon yo rekòmande."
+    },
+    {
+      "text": "A Psychoeducational or Neurological Assessment dated within the last three years, and a DSM diagnosis from a psychologist.",
+      "of": "f3be790c",
+      "at": [
+        "providence-day:[77].quals.charlotte-catholic.text"
+      ],
+      "t": "Yon evalyasyon psikoedikasyonèl oswa newolojik ki fèt nan twa dènye ane yo, ak yon dyagnostik DSM yon sikològ bay."
+    },
+    {
+      "text": "Formal accommodations need a full psychoeducational evaluation, sent through a secure online form. Learning-support sessions need none.",
+      "of": "9700b81d",
+      "at": [
+        "providence-day:[77].quals.charlotte-country-day.text"
+      ],
+      "t": "Akomodasyon fòmèl yo mande yon evalyasyon psikoedikasyonèl konplè, voye atravè yon fòm an liy ki an sekirite. Sesyon sipò aprantisaj yo pa mande okenn."
+    },
+    {
+      "text": "The school’s pages ask for no documents. The learning center’s request form asks for grade, services, goals and frequency.",
+      "of": "89c1cb4d",
+      "at": [
+        "providence-day:[77].quals.davidson-day.text"
+      ],
+      "t": "Paj lekòl la pa mande okenn dokiman. Fòm demann sant aprantisaj la mande klas elèv la, sèvis yo, objektif yo ak konbyen fwa."
+    },
+    {
+      "text": "Admissions checklists ask for “Educational/diagnostic testing results, current IEP/504” if applicable.",
+      "of": "2459db35",
+      "at": [
+        "providence-day:[77].quals.hickory-grove-christian.text"
+      ],
+      "t": "Lis verifikasyon admisyon yo mande “rezilta tès edikasyonèl/dyagnostik, IEP/504 aktyèl” si genyen."
+    },
+    {
+      "text": "Services are for students with a diagnosis or an evaluation under way, but the pages do not say what to submit or when.",
+      "of": "306db8c2",
+      "at": [
+        "providence-day:[77].quals.providence-day.text"
+      ],
+      "t": "Sèvis yo se pou elèv ki gen yon dyagnostik oswa yon evalyasyon k ap fèt, men paj yo pa di kisa pou soumèt ni kilè."
+    },
+    {
+      "text": "Speech-language therapy",
+      "of": "b37d3705",
+      "at": [
+        "providence-day:[78].label"
+      ],
+      "t": "Terapi pou pale ak langaj"
+    },
+    {
+      "text": "Speech and language therapy for students who need it.",
+      "of": "14d593ef",
+      "at": [
+        "providence-day:[78].note"
+      ],
+      "t": "Terapi lapawòl ak langaj pou elèv ki bezwen l."
+    },
+    {
+      "text": "contracted therapists on campus; family pays the provider",
+      "of": "23abf659",
+      "at": [
+        "providence-day:[78].subs.charlotte-country-day"
+      ],
+      "t": "terapis sou kontra sou kanpis la; fanmi an peye founisè a"
+    },
+    {
+      "text": "on campus, through a contract",
+      "of": "7c885ef1",
+      "at": [
+        "providence-day:[78].subs.davidson-day"
+      ],
+      "t": "sou kanpis la, atravè yon kontra"
+    },
+    {
+      "text": "two contracted therapists; Lower School",
+      "of": "2baa6003",
+      "at": [
+        "providence-day:[78].subs.providence-day"
+      ],
+      "t": "de terapis sou kontra; Lower School"
+    },
+    {
+      "text": "The Lower School Learning Specialist helps families “secure external resources, such as speech therapists.”",
+      "of": "732b1c0e",
+      "at": [
+        "providence-day:[78].quals.cannon.text"
+      ],
+      "t": "Espesyalis aprantisaj Lower School la ede fanmi yo “jwenn resous deyò, tankou terapis lapawòl”."
+    },
+    {
+      "text": "The school’s pages do not list speech-language therapy.",
+      "of": "37b0827c",
+      "at": [
+        "providence-day:[78].quals.charlotte-catholic.text",
+        "providence-day:[78].quals.hickory-grove-christian.text"
+      ],
+      "t": "Paj lekòl la pa mansyone terapi lapawòl ak langaj."
+    },
+    {
+      "text": "Contracted therapists can screen and provide therapy at school. The family pays the provider directly.",
+      "of": "93235df5",
+      "at": [
+        "providence-day:[78].quals.charlotte-country-day.text"
+      ],
+      "t": "Terapis sou kontra ka fè depistaj epi bay terapi nan lekòl la. Fanmi an peye founisè a dirèkteman."
+    },
+    {
+      "text": "Through a contract with Speech Techniques, one-on-one and “on campus during the school day.” The family pays beyond tuition.",
+      "of": "58a424ec",
+      "at": [
+        "providence-day:[78].quals.davidson-day.text"
+      ],
+      "t": "Atravè yon kontra ak Speech Techniques, youn a youn epi “sou kanpis la pandan jounen lekòl la”. Fanmi an peye anplis eskolarite."
+    },
+    {
+      "text": "“Providence Day currently contracts with two speech and language therapists.” Sessions are on campus for Lower School students, and parents pay the clinician directly.",
+      "of": "76185204",
+      "at": [
+        "providence-day:[78].quals.providence-day.text"
+      ],
+      "t": "“Kounye a, Providence Day gen kontra ak de terapis lapawòl ak langaj.” Sesyon yo fèt sou kanpis la pou elèv Lower School, epi paran yo peye klinisyen an dirèkteman."
+    },
+    {
+      "text": "Counseling and emotional support",
+      "of": "eb1c87aa",
+      "at": [
+        "providence-day:[79].label"
+      ],
+      "t": "Konsèy ak sipò emosyonèl"
+    },
+    {
+      "text": "School counseling for personal, emotional or social concerns.",
+      "of": "4d6ed9e8",
+      "at": [
+        "providence-day:[79].note"
+      ],
+      "t": "Konsèy lekòl pou pwoblèm pèsonèl, emosyonèl oswa sosyal."
+    },
+    {
+      "text": "short-term counseling and small groups",
+      "of": "d9336c63",
+      "at": [
+        "providence-day:[79].subs.cannon"
+      ],
+      "t": "konsèy kout tèm ak ti gwoup"
+    },
+    {
+      "text": "counselor kept for all four years",
+      "of": "51e7e1af",
+      "at": [
+        "providence-day:[79].subs.charlotte-catholic"
+      ],
+      "t": "menm konseye a pou tout kat ane yo"
+    },
+    {
+      "text": "two counselors in each division",
+      "of": "f672d7e7",
+      "at": [
+        "providence-day:[79].subs.charlotte-country-day",
+        "providence-day:[79].subs.providence-day"
+      ],
+      "t": "de konseye nan chak divizyon"
+    },
+    {
+      "text": "faith-based wellness team",
+      "of": "ece63cc1",
+      "at": [
+        "providence-day:[79].subs.hickory-grove-christian"
+      ],
+      "t": "ekip byennèt ki baze sou lafwa"
+    },
+    {
+      "text": "Five school counselors offer wellness lessons, check-ins, “short-term individual counseling sessions” and small groups.",
+      "of": "f402dada",
+      "at": [
+        "providence-day:[79].quals.cannon.text"
+      ],
+      "t": "Senk konseye lekòl bay leson byennèt, ti rankont swivi, “sesyon konsèy endividyèl kout tèm” ak ti gwoup."
+    },
+    {
+      "text": "Five school counselors, assigned by last name and kept for all four years, help with “personal, emotional, or social concerns.”",
+      "of": "d0d388f0",
+      "at": [
+        "providence-day:[79].quals.charlotte-catholic.text"
+      ],
+      "t": "Senk konseye lekòl, yo asiyen dapre siyati elèv la epi yo rete avè l pou tout kat ane yo, ede ak “pwoblèm pèsonèl, emosyonèl oswa sosyal”."
+    },
+    {
+      "text": "Six school counselors, two in each division. Lower School counselors refer families “to outside experts when appropriate.”",
+      "of": "55e8f02e",
+      "at": [
+        "providence-day:[79].quals.charlotte-country-day.text"
+      ],
+      "t": "Sis konseye lekòl, de nan chak divizyon. Konseye Lower School yo voye fanmi yo bay “ekspè deyò lè sa apwopriye”."
+    },
+    {
+      "text": "The staff directory lists a Lower School Counselor and a Middle and Upper School Counselor.",
+      "of": "2db87016",
+      "at": [
+        "providence-day:[79].quals.davidson-day.text"
+      ],
+      "t": "Anyè estaf la gen yon Konseye Lower School ak yon Konseye Middle School ak Upper School."
+    },
+    {
+      "text": "The wellness team offers “biblical counsel through mentorship and discipleship, peer support groups.” It is separate from ESS, and the school does not describe it as clinical.",
+      "of": "41318478",
+      "at": [
+        "providence-day:[79].quals.hickory-grove-christian.text"
+      ],
+      "t": "Ekip byennèt la ofri “konsèy biblik atravè mantora ak fòmasyon disip, gwoup sipò ant kanmarad”. Li apa de ESS, epi lekòl la pa dekri l kòm klinik."
+    },
+    {
+      "text": "Two school counselors in each division offer “direct counseling services.”",
+      "of": "1da80644",
+      "at": [
+        "providence-day:[79].quals.providence-day.text"
+      ],
+      "t": "De konseye lekòl nan chak divizyon ofri “sèvis konsèy dirèk”."
+    },
+    {
+      "text": "Crisis resources",
+      "of": "e074ef65",
+      "at": [
+        "providence-day:[80].label"
+      ],
+      "t": "Resous pou kriz"
+    },
+    {
+      "text": "Crisis lines or a crisis page the school publishes.",
+      "of": "4852a50f",
+      "at": [
+        "providence-day:[80].note"
+      ],
+      "t": "Liy kriz oswa yon paj kriz lekòl la pibliye."
+    },
+    {
+      "text": "a crisis resources page",
+      "of": "0e4cbca3",
+      "at": [
+        "providence-day:[80].subs.cannon",
+        "providence-day:[80].subs.hickory-grove-christian"
+      ],
+      "t": "yon paj resous pou kriz"
+    },
+    {
+      "text": "a crisis page",
+      "of": "862731f4",
+      "at": [
+        "providence-day:[80].subs.charlotte-catholic"
+      ],
+      "t": "yon paj kriz"
+    },
+    {
+      "text": "crisis lines on the Health Services page",
+      "of": "3ea28e6c",
+      "at": [
+        "providence-day:[80].subs.charlotte-country-day"
+      ],
+      "t": "liy kriz sou paj Health Services la"
+    },
+    {
+      "text": "A Mental Health and Crisis Resources page lists the 988 Suicide and Crisis Lifeline and the NC Peer Warmline.",
+      "of": "95027848",
+      "at": [
+        "providence-day:[80].quals.cannon.text"
+      ],
+      "t": "Yon paj Mental Health and Crisis Resources bay 988 Suicide and Crisis Lifeline ak NC Peer Warmline."
+    },
+    {
+      "text": "The school’s crisis page lists the 988 Suicide & Crisis Lifeline and the North Carolina Peer Warmline.",
+      "of": "117ec36d",
+      "at": [
+        "providence-day:[80].quals.charlotte-catholic.text"
+      ],
+      "t": "Paj kriz lekòl la bay 988 Suicide & Crisis Lifeline ak North Carolina Peer Warmline."
+    },
+    {
+      "text": "The Health Services page links the 988 Suicide & Crisis Lifeline, the Crisis Text Line and the NC Peer Warmline.",
+      "of": "a2b143a6",
+      "at": [
+        "providence-day:[80].quals.charlotte-country-day.text"
+      ],
+      "t": "Paj Health Services la gen lyen pou 988 Suicide & Crisis Lifeline, Crisis Text Line ak NC Peer Warmline."
+    },
+    {
+      "text": "The school’s pages publish no crisis resources.",
+      "of": "9992bc70",
+      "at": [
+        "providence-day:[80].quals.davidson-day.text"
+      ],
+      "t": "Paj lekòl la pa pibliye okenn resous pou kriz."
+    },
+    {
+      "text": "A Mental Health & Crisis Resources page lists the 988 Suicide & Crisis Lifeline and the NC Peer Warmline.",
+      "of": "91495fc0",
+      "at": [
+        "providence-day:[80].quals.hickory-grove-christian.text"
+      ],
+      "t": "Yon paj Mental Health & Crisis Resources bay 988 Suicide & Crisis Lifeline ak NC Peer Warmline."
+    },
+    {
+      "text": "The school’s pages list no crisis lines. School counselors are trained in “crisis prevention and intervention.”",
+      "of": "719ebc02",
+      "at": [
+        "providence-day:[80].quals.providence-day.text"
+      ],
+      "t": "Paj lekòl la pa bay okenn liy kriz. Konseye lekòl yo gen fòmasyon nan “prevansyon ak entèvansyon nan kriz”."
+    },
+    {
+      "text": "School nurse",
+      "of": "cf02f710",
+      "at": [
+        "providence-day:[81].label"
+      ],
+      "t": "Enfimyè lekòl"
+    },
+    {
+      "text": "A nurse on campus during the school day.",
+      "of": "a4bc3343",
+      "at": [
+        "providence-day:[81].note"
+      ],
+      "t": "Yon enfimyè sou kanpis la pandan jounen lekòl la."
+    },
+    {
+      "text": "two full-time nurses on each campus",
+      "of": "fc68ae61",
+      "at": [
+        "providence-day:[81].subs.charlotte-country-day"
+      ],
+      "t": "de enfimyè aplentan sou chak kanpis"
+    },
+    {
+      "text": "A Lead School Nurse and a School Nurse are listed in the staff directory.",
+      "of": "aed15d04",
+      "at": [
+        "providence-day:[81].quals.cannon.text"
+      ],
+      "t": "Yon Enfimyè Lekòl an Chèf ak yon Enfimyè Lekòl nan anyè estaf la."
+    },
+    {
+      "text": "A lead nurse, who directs student health services for the MACS schools, and two health staff.",
+      "of": "25ca0994",
+      "at": [
+        "providence-day:[81].quals.charlotte-catholic.text"
+      ],
+      "t": "Yon enfimyè an chèf, ki dirije sèvis sante elèv pou lekòl MACS yo, ak de manm estaf sante."
+    },
+    {
+      "text": "“Two full-time nurses on each campus.”",
+      "of": "275ef46e",
+      "at": [
+        "providence-day:[81].quals.charlotte-country-day.text"
+      ],
+      "t": "“De enfimyè aplentan sou chak kanpis.”"
+    },
+    {
+      "text": "A School Nurse is listed in the staff directory.",
+      "of": "9dd19015",
+      "at": [
+        "providence-day:[81].quals.davidson-day.text"
+      ],
+      "t": "Yon Enfimyè Lekòl nan anyè estaf la."
+    },
+    {
+      "text": "The school’s pages name no school nurse.",
+      "of": "55b1afd3",
+      "at": [
+        "providence-day:[81].quals.hickory-grove-christian.text"
+      ],
+      "t": "Paj lekòl la pa nonmen okenn enfimyè lekòl."
+    },
+    {
+      "text": "Health Room nurses are on duty 7:45 a.m. to 3:45 p.m., Monday through Friday. Extended Day has its own nurse.",
+      "of": "c64dfadf",
+      "at": [
+        "providence-day:[81].quals.providence-day.text"
+      ],
+      "t": "Enfimyè Health Room yo disponib de 7:45 a.m. rive 3:45 p.m., lendi rive vandredi. Extended Day gen pwòp enfimyè pa li."
     }
   ]
 }

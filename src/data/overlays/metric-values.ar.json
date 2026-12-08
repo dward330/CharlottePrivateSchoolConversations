@@ -324,7 +324,8 @@
         "providence-day:[2].values.carmel-christian",
         "providence-day:[2].values.davidson-day",
         "providence-day:[38].values.providence-day",
-        "providence-day:[42].values.charlotte-country-day"
+        "providence-day:[42].values.charlotte-country-day",
+        "providence-day:[66].values.hickory-grove-christian"
       ]
     },
     {
@@ -340,7 +341,8 @@
       "of": "1deb2d6a",
       "at": [
         "providence-day:[2].values.hickory-grove-christian",
-        "providence-day:[43].values.cannon"
+        "providence-day:[43].values.cannon",
+        "providence-day:[66].values.cannon"
       ]
     },
     {
@@ -5357,7 +5359,10 @@
         "providence-day:[38].values.trinity-episcopal",
         "providence-day:[43].values.carmel-christian",
         "providence-day:[45].values.cannon",
-        "providence-day:[51].values.charlotte-country-day"
+        "providence-day:[51].values.charlotte-country-day",
+        "providence-day:[67].values.charlotte-catholic",
+        "providence-day:[67].values.charlotte-country-day",
+        "providence-day:[67].values.providence-day"
       ]
     },
     {
@@ -5486,7 +5491,8 @@
       "of": "18eb258b",
       "at": [
         "providence-day:[39].values.hickory-grove-christian",
-        "providence-day:[42].values.charlotte-catholic"
+        "providence-day:[42].values.charlotte-catholic",
+        "providence-day:[66].values.providence-day"
       ]
     },
     {
@@ -5925,7 +5931,8 @@
         "providence-day:[42].values.davidson-day",
         "providence-day:[45].values.charlotte-catholic",
         "providence-day:[48].values.charlotte-country-day",
-        "providence-day:[53].values.providence-day"
+        "providence-day:[53].values.providence-day",
+        "providence-day:[67].values.cannon"
       ]
     },
     {
@@ -6052,7 +6059,8 @@
       "of": "370cabd5",
       "at": [
         "providence-day:[43].values.gaston-day",
-        "providence-day:[51].values.davidson-day"
+        "providence-day:[51].values.davidson-day",
+        "providence-day:[67].values.davidson-day"
       ]
     },
     {
@@ -6145,7 +6153,8 @@
       "of": "8cf297ec",
       "at": [
         "providence-day:[44].values.davidson-day",
-        "providence-day:[50].values.charlotte-country-day"
+        "providence-day:[50].values.charlotte-country-day",
+        "providence-day:[66].values.charlotte-catholic"
       ]
     },
     {
@@ -7267,7 +7276,22 @@
         "providence-day:[59].values.charlotte-christian",
         "providence-day:[59].values.covenant-day",
         "providence-day:[59].values.hickory-grove-christian",
-        "providence-day:[59].values.trinity-episcopal"
+        "providence-day:[59].values.trinity-episcopal",
+        "providence-day:[67].values.hickory-grove-christian",
+        "providence-day:[71].values.providence-day",
+        "providence-day:[72].values.davidson-day",
+        "providence-day:[73].values.cannon",
+        "providence-day:[73].values.providence-day",
+        "providence-day:[75].values.davidson-day",
+        "providence-day:[76].values.davidson-day",
+        "providence-day:[76].values.providence-day",
+        "providence-day:[77].values.davidson-day",
+        "providence-day:[77].values.providence-day",
+        "providence-day:[78].values.charlotte-catholic",
+        "providence-day:[78].values.hickory-grove-christian",
+        "providence-day:[80].values.davidson-day",
+        "providence-day:[80].values.providence-day",
+        "providence-day:[81].values.hickory-grove-christian"
       ]
     },
     {
@@ -8200,6 +8224,1389 @@
       "of": "eec6521a",
       "at": [
         "providence-day:[65].quals.trinity-episcopal.text"
+      ]
+    },
+    {
+      "t": "الموظفون المذكورون بالاسم",
+      "of": "007205c8",
+      "at": [
+        "providence-day:[66].label"
+      ]
+    },
+    {
+      "t": "الأشخاص الذين تذكرهم صفحات المدرسة بالاسم ضمن فريق دعم التعلّم وخدمات الطلاب. العدد مأخوذ من بطاقة «مع من ستتعامل».",
+      "of": "c6f45bd5",
+      "at": [
+        "providence-day:[66].note"
+      ]
+    },
+    {
+      "t": "40",
+      "of": "89e388a9",
+      "at": [
+        "providence-day:[66].values.charlotte-country-day"
+      ]
+    },
+    {
+      "t": "18",
+      "of": "13eb1dac",
+      "at": [
+        "providence-day:[66].values.davidson-day"
+      ]
+    },
+    {
+      "t": "يضم الفريق الذي تذكره المدرسة أخصائيي تعلّم، وعمداء للدعم الأكاديمي، ومعلّمي Academic Resource Center، وخمسة مرشدين مدرسيين.",
+      "of": "780b0559",
+      "at": [
+        "providence-day:[66].quals.cannon.text"
+      ]
+    },
+    {
+      "t": "يضم الفريق الذي تذكره المدرسة موظفي Academic Achievement، وموظفي Options وPathways، وفريق الإرشاد، وموظفي الصحة.",
+      "of": "03e68bf4",
+      "at": [
+        "providence-day:[66].quals.charlotte-catholic.text"
+      ]
+    },
+    {
+      "t": "يضم الفريق الذي تذكره المدرسة أخصائيي تعلّم، ومدرّبين أكاديميين، ومرشدين مدرسيين، وممرّضين مدرسيين.",
+      "of": "6e58bdd2",
+      "at": [
+        "providence-day:[66].quals.charlotte-country-day.text"
+      ]
+    },
+    {
+      "t": "يضم الفريق الذي تذكره المدرسة أخصائيي تعلّم، وأخصائي/ة نطق ولغة، ومعالج/ة وظيفي/ة، ومرشدَين مدرسيين اثنين، وممرّض/ة مدرسي/ة.",
+      "of": "a1fc29e4",
+      "at": [
+        "providence-day:[66].quals.davidson-day.text"
+      ]
+    },
+    {
+      "t": "يضم الفريق الذي تذكره المدرسة قادة Student Services، ومعلّمي Educational Support Services ومساعديهم، ومدرّبين أكاديميين.",
+      "of": "91f8229b",
+      "at": [
+        "providence-day:[66].quals.hickory-grove-christian.text"
+      ]
+    },
+    {
+      "t": "يضم الفريق الذي تذكره المدرسة أخصائيي تعلّم، ومرشدين مدرسيين، ومنسّق/ة للدروس الخصوصية، وممرّضين.",
+      "of": "2c3a881a",
+      "at": [
+        "providence-day:[66].quals.providence-day.text"
+      ]
+    },
+    {
+      "t": "المرشدون المدرسيون",
+      "of": "3f6b0344",
+      "at": [
+        "providence-day:[67].label"
+      ]
+    },
+    {
+      "t": "المرشدون المدرسيون الذين تذكرهم المدرسة. لا تُحتسب وظائف العافية أو الإرشاد الديني أو التدخّل في الصحة النفسية.",
+      "of": "b9ac0cb5",
+      "at": [
+        "providence-day:[67].note"
+      ]
+    },
+    {
+      "t": "فريق عافية منفصل؛ وللمدرسة الثانوية Director of Counseling",
+      "of": "6b225e8c",
+      "at": [
+        "providence-day:[67].subs.hickory-grove-christian"
+      ]
+    },
+    {
+      "t": "اثنان في كل قسم",
+      "of": "113186e4",
+      "at": [
+        "providence-day:[67].subs.providence-day"
+      ]
+    },
+    {
+      "t": "خمسة مرشدين مدرسيين ضمن Student Support Team، من Junior Kindergarten حتى الصف 12.",
+      "of": "9e1d14c3",
+      "at": [
+        "providence-day:[67].quals.cannon.text"
+      ]
+    },
+    {
+      "t": "Director of Counseling وخمسة مرشدين مدرسيين. وتذكر المدرسة أيضًا Mental Health Intervention Counselor، وهي وظيفة في الصحة النفسية لا يحتسبها هذا السطر.",
+      "of": "48c4fcbc",
+      "at": [
+        "providence-day:[67].quals.charlotte-catholic.text"
+      ]
+    },
+    {
+      "t": "مرشدان مدرسيان في كل قسم، إلى جانب مدير/ة للصحة والرفاه.",
+      "of": "dc19e819",
+      "at": [
+        "providence-day:[67].quals.charlotte-country-day.text"
+      ]
+    },
+    {
+      "t": "مرشد/ة في Lower School ومرشد/ة في Middle School وUpper School، بحسب دليل الموظفين.",
+      "of": "58e56ae8",
+      "at": [
+        "providence-day:[67].quals.davidson-day.text"
+      ]
+    },
+    {
+      "t": "لا تذكر صفحات المدرسة عدد المرشدين المدرسيين. فريق العافية فيها منفصل عن ESS، وللمدرسة الثانوية Director of Counseling.",
+      "of": "099b8c5a",
+      "at": [
+        "providence-day:[67].quals.hickory-grove-christian.text"
+      ]
+    },
+    {
+      "t": "مرشدان مدرسيان في كل قسم.",
+      "of": "4e628705",
+      "at": [
+        "providence-day:[67].quals.providence-day.text"
+      ]
+    },
+    {
+      "t": "أي خدمة برسوم إضافية على الرسوم الدراسية",
+      "of": "c3729ee9",
+      "at": [
+        "providence-day:[68].label"
+      ]
+    },
+    {
+      "t": "هل تكلّف أي خدمة دعم مبلغًا إضافيًا. المبالغ موجودة في صفحة كل مدرسة، وليس هنا أبدًا.",
+      "of": "a60b155e",
+      "at": [
+        "providence-day:[68].note"
+      ]
+    },
+    {
+      "t": "لا شيء مذكور",
+      "of": "f73e21f4",
+      "at": [
+        "providence-day:[68].values.cannon"
+      ]
+    },
+    {
+      "t": "نعم",
+      "of": "b3a43630",
+      "at": [
+        "providence-day:[68].values.charlotte-catholic",
+        "providence-day:[68].values.charlotte-country-day",
+        "providence-day:[68].values.davidson-day",
+        "providence-day:[68].values.hickory-grove-christian",
+        "providence-day:[68].values.providence-day"
+      ]
+    },
+    {
+      "t": "لا توجد في صفحاتها خدمة برسوم إضافية على الرسوم الدراسية",
+      "of": "29e8129f",
+      "at": [
+        "providence-day:[68].subs.cannon"
+      ]
+    },
+    {
+      "t": "Options Program",
+      "of": "f9579f9e",
+      "at": [
+        "providence-day:[68].subs.charlotte-catholic"
+      ]
+    },
+    {
+      "t": "جلسات 1:1 وتدريب أكاديمي",
+      "of": "1031bd40",
+      "at": [
+        "providence-day:[68].subs.charlotte-country-day"
+      ]
+    },
+    {
+      "t": "جلسات LEC وتدريب وعلاج",
+      "of": "44ffbf56",
+      "at": [
+        "providence-day:[68].subs.davidson-day"
+      ]
+    },
+    {
+      "t": "خدمات ESS وخطط التيسيرات",
+      "of": "32000f43",
+      "at": [
+        "providence-day:[68].subs.hickory-grove-christian"
+      ]
+    },
+    {
+      "t": "دروس خصوصية وعلاج النطق والعلاج الوظيفي",
+      "of": "f19616d1",
+      "at": [
+        "providence-day:[68].subs.providence-day"
+      ]
+    },
+    {
+      "t": "لا توجد في صفحات المدرسة أي خدمة دعم برسوم إضافية على الرسوم الدراسية.",
+      "of": "490e79f3",
+      "at": [
+        "providence-day:[68].quals.cannon.text"
+      ]
+    },
+    {
+      "t": "لـ Options Program رسوم دراسية خاصة به، بدلًا من السعر المعتاد. والمبلغ مذكور في صفحة Learning Support الخاصة بالمدرسة.",
+      "of": "73104de8",
+      "at": [
+        "providence-day:[68].quals.charlotte-catholic.text"
+      ]
+    },
+    {
+      "t": "تُحتسب الجلسات الفردية، والتدريب الأكاديمي في Upper School، والتدخّل في القراءة والرياضيات على حساب الطالب. والأسعار مذكورة في صفحة Learning Support الخاصة بالمدرسة.",
+      "of": "ac7e19b5",
+      "at": [
+        "providence-day:[68].quals.charlotte-country-day.text"
+      ]
+    },
+    {
+      "t": "الدروس الخصوصية في Learning Enrichment Center، والتدريب الأكاديمي، ومجموعات المهارات الاجتماعية، وعلاج النطق والعلاج الوظيفي كلها برسوم إضافية. وكذلك الدروس الخصوصية الصيفية.",
+      "of": "3df2638d",
+      "at": [
+        "providence-day:[68].quals.davidson-day.text"
+      ]
+    },
+    {
+      "t": "لكلٍّ من تعليم Educational Support Services، والتدريب الأكاديمي، وHS Instructional Support Class، وتيسيرات الاختبارات، وAccommodations Plan رسوم خاصة.",
+      "of": "6a14f874",
+      "at": [
+        "providence-day:[68].quals.hickory-grove-christian.text"
+      ]
+    },
+    {
+      "t": "تُدفع رسوم PD Tutoring Program وعلاج النطق والعلاج الوظيفي داخل الحرم لمقدّم الخدمة. ولا تُنشر أي أسعار.",
+      "of": "f56fcb0f",
+      "at": [
+        "providence-day:[68].quals.providence-day.text"
+      ]
+    },
+    {
+      "t": "معلّمون متخصصون",
+      "of": "04298f91",
+      "at": [
+        "providence-day:[69].label"
+      ]
+    },
+    {
+      "t": "أخصائيو تعلّم أو معلّمو دعم ضمن الموظفين.",
+      "of": "ac0c4d23",
+      "at": [
+        "providence-day:[69].note"
+      ]
+    },
+    {
+      "t": "مشمول",
+      "of": "b8adfdd9",
+      "at": [
+        "providence-day:[69].values.cannon",
+        "providence-day:[69].values.charlotte-catholic",
+        "providence-day:[69].values.charlotte-country-day",
+        "providence-day:[69].values.davidson-day",
+        "providence-day:[69].values.hickory-grove-christian",
+        "providence-day:[69].values.providence-day",
+        "providence-day:[70].values.cannon",
+        "providence-day:[70].values.charlotte-catholic",
+        "providence-day:[71].values.cannon",
+        "providence-day:[71].values.charlotte-catholic",
+        "providence-day:[72].values.cannon",
+        "providence-day:[72].values.charlotte-catholic",
+        "providence-day:[72].values.charlotte-country-day",
+        "providence-day:[72].values.providence-day",
+        "providence-day:[73].values.charlotte-catholic",
+        "providence-day:[73].values.davidson-day",
+        "providence-day:[74].values.cannon",
+        "providence-day:[74].values.charlotte-catholic",
+        "providence-day:[74].values.charlotte-country-day",
+        "providence-day:[74].values.davidson-day",
+        "providence-day:[74].values.hickory-grove-christian",
+        "providence-day:[74].values.providence-day",
+        "providence-day:[75].values.cannon",
+        "providence-day:[75].values.charlotte-catholic",
+        "providence-day:[75].values.charlotte-country-day",
+        "providence-day:[75].values.providence-day",
+        "providence-day:[79].values.cannon",
+        "providence-day:[79].values.charlotte-catholic",
+        "providence-day:[79].values.charlotte-country-day",
+        "providence-day:[79].values.davidson-day",
+        "providence-day:[79].values.hickory-grove-christian",
+        "providence-day:[79].values.providence-day",
+        "providence-day:[81].values.cannon",
+        "providence-day:[81].values.charlotte-catholic",
+        "providence-day:[81].values.charlotte-country-day",
+        "providence-day:[81].values.davidson-day",
+        "providence-day:[81].values.providence-day"
+      ]
+    },
+    {
+      "t": "أخصائي/ة تعلّم في كل قسم",
+      "of": "c07a9576",
+      "at": [
+        "providence-day:[69].subs.cannon"
+      ]
+    },
+    {
+      "t": "معلّمو Academic Achievement Program",
+      "of": "7899d654",
+      "at": [
+        "providence-day:[69].subs.charlotte-catholic"
+      ]
+    },
+    {
+      "t": "أخصائيو تعلّم ومدرّبون أكاديميون",
+      "of": "6da7b3a5",
+      "at": [
+        "providence-day:[69].subs.charlotte-country-day"
+      ]
+    },
+    {
+      "t": "موظفو Learning Enrichment Center",
+      "of": "2a14b99f",
+      "at": [
+        "providence-day:[69].subs.davidson-day"
+      ]
+    },
+    {
+      "t": "معلّمو ESS ومدرّبون أكاديميون",
+      "of": "5c2867e1",
+      "at": [
+        "providence-day:[69].subs.hickory-grove-christian"
+      ]
+    },
+    {
+      "t": "أربعة Learning Specialists",
+      "of": "e1b203eb",
+      "at": [
+        "providence-day:[69].subs.providence-day"
+      ]
+    },
+    {
+      "t": "أخصائي/ة تعلّم لكل قسم، مع ذكر أربعة بالاسم، إضافة إلى Lower School Reading Interventionist.",
+      "of": "dce8e604",
+      "at": [
+        "providence-day:[69].quals.cannon.text"
+      ]
+    },
+    {
+      "t": "ثلاثة معلّمين في Academic Achievement Program، واحد لكلٍّ من الصف 9، والصف 10، والصفين 11 و12. ولـ Options/Pathways Program موظفوه الخاصون.",
+      "of": "4537d12f",
+      "at": [
+        "providence-day:[69].quals.charlotte-catholic.text"
+      ]
+    },
+    {
+      "t": "تسعة عشر أخصائي/ة تعلّم وأربعة مدرّبين أكاديميين في Upper School، يقودهم مدير/ة في كل قسم. ويقول عن أخصائيي Lower School إنهم «يتمتعون بتدريب متقدّم، يشمل Orton-Gillingham».",
+      "of": "be681241",
+      "at": [
+        "providence-day:[69].quals.charlotte-country-day.text"
+      ]
+    },
+    {
+      "t": "يعمل في Learning Enrichment Center تسعة Learning Specialists، وLower School Literacy Coach، وDirector of Learning Services.",
+      "of": "cfafc446",
+      "at": [
+        "providence-day:[69].quals.davidson-day.text"
+      ]
+    },
+    {
+      "t": "«لدى معلّمي ESS والمدرّبين الأكاديميين/المدرّسين الخصوصيين تدريب متخصص.» وتُذكر بالاسم معلّمان في ESS ومساعدا تدريس اثنان.",
+      "of": "bdb06ce6",
+      "at": [
+        "providence-day:[69].quals.hickory-grove-christian.text"
+      ]
+    },
+    {
+      "t": "أربعة Learning Specialists: واحد في كلٍّ من Lower School وMiddle School، واثنان في Upper School.",
+      "of": "bbfe7c22",
+      "at": [
+        "providence-day:[69].quals.providence-day.text"
+      ]
+    },
+    {
+      "t": "مساعدة 1:1 أو في مجموعات صغيرة",
+      "of": "1fbd4d0e",
+      "at": [
+        "providence-day:[70].label"
+      ]
+    },
+    {
+      "t": "تعليم فردي أو في مجموعات صغيرة مع أخصائي.",
+      "of": "3fc88e74",
+      "at": [
+        "providence-day:[70].note"
+      ]
+    },
+    {
+      "t": "برسوم إضافية",
+      "of": "df3b8869",
+      "at": [
+        "providence-day:[70].values.charlotte-country-day",
+        "providence-day:[70].values.davidson-day",
+        "providence-day:[70].values.hickory-grove-christian",
+        "providence-day:[70].values.providence-day",
+        "providence-day:[71].values.charlotte-country-day",
+        "providence-day:[71].values.davidson-day",
+        "providence-day:[71].values.hickory-grove-christian",
+        "providence-day:[72].values.hickory-grove-christian",
+        "providence-day:[73].values.charlotte-country-day",
+        "providence-day:[73].values.hickory-grove-christian",
+        "providence-day:[75].values.hickory-grove-christian",
+        "providence-day:[78].values.davidson-day",
+        "providence-day:[78].values.providence-day"
+      ]
+    },
+    {
+      "t": "الصفوف K–8",
+      "of": "4dab017f",
+      "at": [
+        "providence-day:[70].subs.hickory-grove-christian"
+      ]
+    },
+    {
+      "t": "PD Tutoring Program",
+      "of": "8f61d703",
+      "at": [
+        "providence-day:[70].subs.providence-day"
+      ]
+    },
+    {
+      "t": "قراءة في مجموعات صغيرة في Lower School، وتدريب فردي مع أخصائيي التعلّم في Middle School وUpper School.",
+      "of": "daac4a86",
+      "at": [
+        "providence-day:[70].quals.cannon.text"
+      ]
+    },
+    {
+      "t": "يقدّم معلّمو البرنامج «دعمًا فرديًا، وفي مجموعات صغيرة، و/أو داخل الصف» للطلاب الأكثر حاجة إلى المساعدة.",
+      "of": "7a34c7b5",
+      "at": [
+        "providence-day:[70].quals.charlotte-catholic.text"
+      ]
+    },
+    {
+      "t": "جلسات فردية في كل الأقسام، برسوم إضافية على الرسوم الدراسية. والمجموعات الصغيرة مخصّصة لتعلّم القراءة والكتابة في K–1 فقط.",
+      "of": "3458e669",
+      "at": [
+        "providence-day:[70].quals.charlotte-country-day.text"
+      ]
+    },
+    {
+      "t": "يقوم المدرّسون بـ«الالتقاء بالطلاب بشكل فردي في جلسة واحدة أو أكثر أسبوعيًا». وتدفع الأسرة ثمن هذه الجلسات إضافةً إلى الرسوم الدراسية.",
+      "of": "a84186ad",
+      "at": [
+        "providence-day:[70].quals.davidson-day.text"
+      ]
+    },
+    {
+      "t": "جلسات خارج الصف أو داخله، من 1 إلى 5 أسبوعيًا، للصفوف K–8. وتشمل الرسوم أيضًا متابعة الحالة والاختبارات.",
+      "of": "8154b39b",
+      "at": [
+        "providence-day:[70].quals.hickory-grove-christian.text"
+      ]
+    },
+    {
+      "t": "يقدّم PD Tutoring Program «دروسًا خصوصية فردية في معظم المواد وفي جميع المراحل الدراسية»، قبل الدوام وبعده. ويدفع الوالدان للمدرّس، ولا يُنشر أي سعر.",
+      "of": "46d89452",
+      "at": [
+        "providence-day:[70].quals.providence-day.text"
+      ]
+    },
+    {
+      "t": "التدريب على الوظائف التنفيذية",
+      "of": "7e3c07fa",
+      "at": [
+        "providence-day:[71].label"
+      ]
+    },
+    {
+      "t": "تدريب على التخطيط والتنظيم وعادات المذاكرة.",
+      "of": "1822468d",
+      "at": [
+        "providence-day:[71].note"
+      ]
+    },
+    {
+      "t": "يُدرَّس في مقرّر Academic Skills",
+      "of": "f42aa97e",
+      "at": [
+        "providence-day:[71].subs.charlotte-catholic"
+      ]
+    },
+    {
+      "t": "التدريب الأكاديمي في Upper School",
+      "of": "b6b9d24e",
+      "at": [
+        "providence-day:[71].subs.charlotte-country-day"
+      ]
+    },
+    {
+      "t": "Academic Coaching في المرحلة الثانوية",
+      "of": "bf5b0004",
+      "at": [
+        "providence-day:[71].subs.hickory-grove-christian"
+      ]
+    },
+    {
+      "t": "تدريب أكاديمي فردي في Middle School، وفي Upper School يبني Academic Coaches «مهارات الوظائف التنفيذية (EF)».",
+      "of": "5bda22ef",
+      "at": [
+        "providence-day:[71].quals.cannon.text"
+      ]
+    },
+    {
+      "t": "يعلّم مقرّر Academic Skills «استراتيجيات الوظائف التنفيذية والدفاع عن الذات».",
+      "of": "f5d9b9cf",
+      "at": [
+        "providence-day:[71].quals.charlotte-catholic.text"
+      ]
+    },
+    {
+      "t": "التدريب الأكاديمي في Upper School برسوم إضافية: مدرّب واحد لجميع المواد الأساسية في الصف 9، ثم تدريب في Humanities أو STEM. ويشمل الدعم في Middle School «التنظيم، والتخطيط، وروتين المذاكرة».",
+      "of": "e8d9a194",
+      "at": [
+        "providence-day:[71].quals.charlotte-country-day.text"
+      ]
+    },
+    {
+      "t": "يبني التدريب الأكاديمي «مهارات التنظيم وإدارة الوقت، وأساليب التعلّم، والدفاع عن الذات». وتدفع الأسرة ثمنه إضافةً إلى الرسوم الدراسية.",
+      "of": "88a6d7ef",
+      "at": [
+        "providence-day:[71].quals.davidson-day.text"
+      ]
+    },
+    {
+      "t": "Academic Coaching في المرحلة الثانوية، حتى 3 ساعات أسبوعيًا، برسوم إضافية على الرسوم الدراسية. ويبني ESS أيضًا «مهارات الوظائف التنفيذية».",
+      "of": "62984ec0",
+      "at": [
+        "providence-day:[71].quals.hickory-grove-christian.text"
+      ]
+    },
+    {
+      "t": "لا تصف صفحات المدرسة أي تدريب على الوظائف التنفيذية.",
+      "of": "9c461ae2",
+      "at": [
+        "providence-day:[71].quals.providence-day.text"
+      ]
+    },
+    {
+      "t": "خطة التيسيرات",
+      "of": "3750420b",
+      "at": [
+        "providence-day:[72].label"
+      ]
+    },
+    {
+      "t": "خطة مكتوبة تذكر تيسيرات الطالب في الصف وفي الاختبارات (مثل وقت إضافي في الاختبارات).",
+      "of": "dfbcac88",
+      "at": [
+        "providence-day:[72].note"
+      ]
+    },
+    {
+      "t": "Learning Plan",
+      "of": "083709de",
+      "at": [
+        "providence-day:[72].subs.cannon"
+      ]
+    },
+    {
+      "t": "Student Accommodation Plan",
+      "of": "60abac83",
+      "at": [
+        "providence-day:[72].subs.charlotte-catholic"
+      ]
+    },
+    {
+      "t": "Confidential Academic Plan",
+      "of": "d79ff665",
+      "at": [
+        "providence-day:[72].subs.charlotte-country-day"
+      ]
+    },
+    {
+      "t": "HGCS Accommodations Plan",
+      "of": "a21e2302",
+      "at": [
+        "providence-day:[72].subs.hickory-grove-christian"
+      ]
+    },
+    {
+      "t": "من خلال Learning Specialists",
+      "of": "4ee058db",
+      "at": [
+        "providence-day:[72].subs.providence-day"
+      ]
+    },
+    {
+      "t": "يكتب أخصائي/ة التعلّم Learning Plan تذكر تيسيرات الصف والاختبارات، مثل «وقت إضافي للاختبارات».",
+      "of": "e9340d5c",
+      "at": [
+        "providence-day:[72].quals.cannon.text"
+      ]
+    },
+    {
+      "t": "تُسجَّل التيسيرات المعتمدة في «Student Accommodation Plan».",
+      "of": "e6305922",
+      "at": [
+        "providence-day:[72].quals.charlotte-catholic.text"
+      ]
+    },
+    {
+      "t": "تُختار التيسيرات من القائمة المعتمدة لدى المدرسة وتُسجَّل في «Confidential Academic Plan (CAP)» التي يمكن لكل معلّم الاطلاع عليها.",
+      "of": "e3bacb7a",
+      "at": [
+        "providence-day:[72].quals.charlotte-country-day.text"
+      ]
+    },
+    {
+      "t": "لا تصف صفحات المدرسة أي خطة للتيسيرات. ويكون لأخصائيي التعلّم «تواصل مباشر مع معلّم الصف».",
+      "of": "87f0ca8c",
+      "at": [
+        "providence-day:[72].quals.davidson-day.text"
+      ]
+    },
+    {
+      "t": "تُبنى HGCS Accommodations Plan على نتائج اختبارات تربوية أو على 504/IEP سابقة، وتُراجَع كل عام. وهي برسوم إضافية على الرسوم الدراسية.",
+      "of": "079f2e6a",
+      "at": [
+        "providence-day:[72].quals.hickory-grove-christian.text"
+      ]
+    },
+    {
+      "t": "يمكن للأسر «طلب تيسيرات في الاختبارات الصفية والاختبارات المعيارية من خلال أخصائيي التعلّم».",
+      "of": "1609e11f",
+      "at": [
+        "providence-day:[72].quals.providence-day.text"
+      ]
+    },
+    {
+      "t": "حصة دعم ضمن الجدول",
+      "of": "7b86a801",
+      "at": [
+        "providence-day:[73].label"
+      ]
+    },
+    {
+      "t": "حصة أو فترة منتظمة في يوم الطالب مخصّصة لدعم التعلّم.",
+      "of": "726849c1",
+      "at": [
+        "providence-day:[73].note"
+      ]
+    },
+    {
+      "t": "مقرّر Academic Skills الاختياري",
+      "of": "1d72fb6b",
+      "at": [
+        "providence-day:[73].subs.charlotte-catholic"
+      ]
+    },
+    {
+      "t": "جلسات تُعقد كحصص دراسية",
+      "of": "c537256f",
+      "at": [
+        "providence-day:[73].subs.charlotte-country-day"
+      ]
+    },
+    {
+      "t": "مقرّر مهارات المذاكرة في Middle School",
+      "of": "06226b16",
+      "at": [
+        "providence-day:[73].subs.davidson-day"
+      ]
+    },
+    {
+      "t": "HS Instructional Support Class",
+      "of": "c8d0679a",
+      "at": [
+        "providence-day:[73].subs.hickory-grove-christian"
+      ]
+    },
+    {
+      "t": "لا يظهر أي مقرّر لدعم التعلّم في Upper School Course Catalog لعام 2026-2027.",
+      "of": "29a87cfd",
+      "at": [
+        "providence-day:[73].quals.cannon.text"
+      ]
+    },
+    {
+      "t": "Academic Skills مقرّر اختياري لفصل دراسي واحد للصفوف 9–12. ويليه Guided Academic Support في الصفوف 10–12.",
+      "of": "b48dd5a5",
+      "at": [
+        "providence-day:[73].quals.charlotte-catholic.text"
+      ]
+    },
+    {
+      "t": "لا توجد حصة لدعم التعلّم، لكن الجلسات المدفوعة «جزء دائم من جداول الطلاب» و«تُعامَل كحصص دراسية».",
+      "of": "2953a622",
+      "at": [
+        "providence-day:[73].quals.charlotte-country-day.text"
+      ]
+    },
+    {
+      "t": "لا توصف أي حصة لدعم التعلّم، لكن «كل طالب في Middle School يدرس مقرّرًا في مهارات المذاكرة كل عام».",
+      "of": "0c4efb51",
+      "at": [
+        "providence-day:[73].quals.davidson-day.text"
+      ]
+    },
+    {
+      "t": "تُعقد HS Instructional Support Class في 5 حصص أسبوعيًا، وتُجدوَل حسب الفصل الدراسي. وهي برسوم إضافية على الرسوم الدراسية.",
+      "of": "883f7f93",
+      "at": [
+        "providence-day:[73].quals.hickory-grove-christian.text"
+      ]
+    },
+    {
+      "t": "لا تصف صفحات المدرسة أي حصة لدعم التعلّم.",
+      "of": "0fe583e8",
+      "at": [
+        "providence-day:[73].quals.providence-day.text"
+      ]
+    },
+    {
+      "t": "اختبارات القبول",
+      "of": "3e1537ff",
+      "at": [
+        "providence-day:[74].label"
+      ]
+    },
+    {
+      "t": "الاختبارات التي تجريها المدرسة للمتقدّمين. يتعلّق هذا بالقبول، لا باكتشاف حاجة تعلّمية.",
+      "of": "e9c3f64c",
+      "at": [
+        "providence-day:[74].note"
+      ]
+    },
+    {
+      "t": "High School Placement Test",
+      "of": "b44ab720",
+      "at": [
+        "providence-day:[74].subs.charlotte-catholic"
+      ]
+    },
+    {
+      "t": "فحص أولي، ISEE",
+      "of": "78ce2411",
+      "at": [
+        "providence-day:[74].subs.charlotte-country-day"
+      ]
+    },
+    {
+      "t": "Gesell، ISEE",
+      "of": "44248aff",
+      "at": [
+        "providence-day:[74].subs.davidson-day"
+      ]
+    },
+    {
+      "t": "WPPSI-IV، WISC-V، ISEE",
+      "of": "42e52f7d",
+      "at": [
+        "providence-day:[74].subs.providence-day"
+      ]
+    },
+    {
+      "t": "قائمة متطلبات القبول «قد تشمل» Entrance Evaluation وReadiness Evaluation.",
+      "of": "74877feb",
+      "at": [
+        "providence-day:[74].quals.cannon.text"
+      ]
+    },
+    {
+      "t": "يعتمد توزيع طلاب الصف 9 على المقرّرات على نتائج High School Placement Test، مع درجات المرحلة المتوسطة وسجلاتها.",
+      "of": "bb4446c4",
+      "at": [
+        "providence-day:[74].quals.charlotte-catholic.text"
+      ]
+    },
+    {
+      "t": "فحص معياري يجريه أخصائي/ة نفسي/ة للمتقدّمين الأصغر سنًا، وISEE للصفوف 5–12، وTOEFL للمتقدّمين الدوليين.",
+      "of": "75577f81",
+      "at": [
+        "providence-day:[74].quals.charlotte-country-day.text"
+      ]
+    },
+    {
+      "t": "Gesell Readiness Assessment من Junior Kindergarten حتى الصف 1، وتقييم للقراءة وISEE المنزلي للصفوف 2–4، وISEE للصفوف 5–12.",
+      "of": "49d889e4",
+      "at": [
+        "providence-day:[74].quals.davidson-day.text"
+      ]
+    },
+    {
+      "t": "يُحدَّد موعده عبر مكتب Student Services بعد أن يستلم قسم القبول كل النماذج المطلوبة.",
+      "of": "381205a8",
+      "at": [
+        "providence-day:[74].quals.hickory-grove-christian.text"
+      ]
+    },
+    {
+      "t": "WPPSI-IV من TK حتى المنتقلين إلى الصف 1، وWISC-V للصفوف 2–4، وISEE ابتداءً من الصف 5.",
+      "of": "f874c32d",
+      "at": [
+        "providence-day:[74].quals.providence-day.text"
+      ]
+    },
+    {
+      "t": "تيسيرات الاختبارات",
+      "of": "c0f1a794",
+      "at": [
+        "providence-day:[75].label"
+      ]
+    },
+    {
+      "t": "وقت إضافي أو تعديلات أخرى في اختبارات المدرسة، ومساعدة في طلبها من College Board وACT.",
+      "of": "19a2c2f6",
+      "at": [
+        "providence-day:[75].note"
+      ]
+    },
+    {
+      "t": "مساعدة مع College Board وACT",
+      "of": "ed3f84ea",
+      "at": [
+        "providence-day:[75].subs.cannon"
+      ]
+    },
+    {
+      "t": "SAT وACT Special Testing",
+      "of": "d763eb91",
+      "at": [
+        "providence-day:[75].subs.charlotte-catholic"
+      ]
+    },
+    {
+      "t": "طلبات إلى College Board وACT وIB",
+      "of": "7e33ac6c",
+      "at": [
+        "providence-day:[75].subs.charlotte-country-day"
+      ]
+    },
+    {
+      "t": "تيسيرات الاختبارات جزء من كل Learning Plan. وبعد أن تكون الخطة مطبّقة «لمدة أربعة أشهر على الأقل»، يمكن لأخصائي/ة التعلّم المساعدة في طلب تيسيرات من College Board وACT.",
+      "of": "f6e7876b",
+      "at": [
+        "providence-day:[75].quals.cannon.text"
+      ]
+    },
+    {
+      "t": "تُدار SAT وACT Special Testing «مباشرةً من خلال Academic Achievement».",
+      "of": "bfd5a022",
+      "at": [
+        "providence-day:[75].quals.charlotte-catholic.text"
+      ]
+    },
+    {
+      "t": "تشمل التيسيرات المعتمدة «وقتًا إضافيًا (50% أكثر)» في اختبارات Country Day. وتقدّم المدرسة الطلبات إلى College Board وACT وIB، لكن «تيسيرات Country Day لا تنتقل تلقائيًا».",
+      "of": "95bf1c4e",
+      "at": [
+        "providence-day:[75].quals.charlotte-country-day.text"
+      ]
+    },
+    {
+      "t": "لا تصف صفحات المدرسة أي تيسيرات للاختبارات، لا لـ ISEE ولا لامتحانات المدرسة.",
+      "of": "674341e7",
+      "at": [
+        "providence-day:[75].quals.davidson-day.text"
+      ]
+    },
+    {
+      "t": "الاختبار المعتمد خارج الصف أو داخله برسوم إضافية على الرسوم الدراسية، تُحدَّد حسب عدد المواد.",
+      "of": "8752183d",
+      "at": [
+        "providence-day:[75].quals.hickory-grove-christian.text"
+      ]
+    },
+    {
+      "t": "تُطلب من خلال أخصائيي التعلّم، للاختبارات الصفية والاختبارات المعيارية. ولا تذكر الصفحات من يقدّم الطلبات إلى College Board وACT.",
+      "of": "097ddb29",
+      "at": [
+        "providence-day:[75].quals.providence-day.text"
+      ]
+    },
+    {
+      "t": "التقييم النفسي التربوي",
+      "of": "69f00356",
+      "at": [
+        "providence-day:[76].label"
+      ]
+    },
+    {
+      "t": "من يُجري الاختبارات التي تبيّن كيف يتعلّم الطفل (التقييم النفسي التربوي).",
+      "of": "750ffed9",
+      "at": [
+        "providence-day:[76].note"
+      ]
+    },
+    {
+      "t": "تقدّمه الأسرة",
+      "of": "d5fa520d",
+      "at": [
+        "providence-day:[76].values.cannon",
+        "providence-day:[77].values.cannon",
+        "providence-day:[77].values.charlotte-catholic",
+        "providence-day:[77].values.charlotte-country-day",
+        "providence-day:[77].values.hickory-grove-christian"
+      ]
+    },
+    {
+      "t": "إحالة خارجية",
+      "of": "08130a08",
+      "at": [
+        "providence-day:[76].values.charlotte-catholic",
+        "providence-day:[76].values.charlotte-country-day",
+        "providence-day:[76].values.hickory-grove-christian",
+        "providence-day:[78].values.cannon",
+        "providence-day:[78].values.charlotte-country-day",
+        "providence-day:[80].values.cannon",
+        "providence-day:[80].values.charlotte-catholic",
+        "providence-day:[80].values.charlotte-country-day",
+        "providence-day:[80].values.hickory-grove-christian"
+      ]
+    },
+    {
+      "t": "من أخصائي/ة نفسي/ة مرخّص/ة",
+      "of": "63ae719b",
+      "at": [
+        "providence-day:[76].subs.cannon"
+      ]
+    },
+    {
+      "t": "قائمة بمقيّمين من خارج المدرسة",
+      "of": "2398a96c",
+      "at": [
+        "providence-day:[76].subs.charlotte-catholic"
+      ]
+    },
+    {
+      "t": "قائمة بمقدّمي خدمة مفضّلين",
+      "of": "c62f6bce",
+      "at": [
+        "providence-day:[76].subs.charlotte-country-day"
+      ]
+    },
+    {
+      "t": "تقدّمه الأسر، من «اختصاصي نفسي إكلينيكي مرخّص». ولا تقول المدرسة إنها تُجري الاختبارات بنفسها ولا تسمّي مقدّمي خدمة.",
+      "of": "d50808ad",
+      "at": [
+        "providence-day:[76].quals.cannon.text"
+      ]
+    },
+    {
+      "t": "يُجرى خارج المدرسة. وتذكر المدرسة 12 مقيّمًا للأسر لكنها لا تزكّيهم.",
+      "of": "f54fc9ec",
+      "at": [
+        "providence-day:[76].quals.charlotte-catholic.text"
+      ]
+    },
+    {
+      "t": "يجريه مقدّمو خدمة من خارج المدرسة على نفقة الأسرة. وتنشر المدرسة قائمة بمقدّمي خدمة مفضّلين، يقبل بعضهم التأمين.",
+      "of": "b4faa447",
+      "at": [
+        "providence-day:[76].quals.charlotte-country-day.text"
+      ]
+    },
+    {
+      "t": "لا تصف صفحات المدرسة اختبارات داخلية ولا قائمة إحالة.",
+      "of": "5f82d867",
+      "at": [
+        "providence-day:[76].quals.davidson-day.text"
+      ]
+    },
+    {
+      "t": "«نساعد الأسر على التواصل مع مقدّمي الاختبارات التربوية، عند الحاجة.»",
+      "of": "fc7086aa",
+      "at": [
+        "providence-day:[76].quals.hickory-grove-christian.text"
+      ]
+    },
+    {
+      "t": "تخدم المدرسة الطلاب «الذين يخضعون لتقييمات نفسية تربوية»، لكنها لا تذكر من يُجري هذه التقييمات.",
+      "of": "088aef0c",
+      "at": [
+        "providence-day:[76].quals.providence-day.text"
+      ]
+    },
+    {
+      "t": "المستندات المطلوبة للحصول على الدعم",
+      "of": "40ad1582",
+      "at": [
+        "providence-day:[77].label"
+      ]
+    },
+    {
+      "t": "ما يجب على الأسرة تقديمه قبل أن تقدّم المدرسة الدعم.",
+      "of": "a5560618",
+      "at": [
+        "providence-day:[77].note"
+      ]
+    },
+    {
+      "t": "تقييم من آخر 3 سنوات",
+      "of": "a11aff2a",
+      "at": [
+        "providence-day:[77].subs.cannon"
+      ]
+    },
+    {
+      "t": "تقييم من آخر 3 سنوات وتشخيص",
+      "of": "0a408fe9",
+      "at": [
+        "providence-day:[77].subs.charlotte-catholic"
+      ]
+    },
+    {
+      "t": "تقييم نفسي تربوي كامل",
+      "of": "bc37ea40",
+      "at": [
+        "providence-day:[77].subs.charlotte-country-day"
+      ]
+    },
+    {
+      "t": "نتائج اختبارات أو IEP/504 سارية",
+      "of": "96687e9e",
+      "at": [
+        "providence-day:[77].subs.hickory-grove-christian"
+      ]
+    },
+    {
+      "t": "تقييم نفسي تربوي كامل من آخر 3 سنوات، مع درجات الاختبارات الفرعية والتيسيرات الموصى بها.",
+      "of": "a47ce802",
+      "at": [
+        "providence-day:[77].quals.cannon.text"
+      ]
+    },
+    {
+      "t": "تقييم نفسي تربوي أو عصبي مؤرَّخ خلال السنوات الثلاث الأخيرة، وتشخيص وفق DSM من أخصائي/ة نفسي/ة.",
+      "of": "f3be790c",
+      "at": [
+        "providence-day:[77].quals.charlotte-catholic.text"
+      ]
+    },
+    {
+      "t": "تتطلب التيسيرات الرسمية تقييمًا نفسيًا تربويًا كاملًا، يُرسَل عبر نموذج إلكتروني آمن. أما جلسات دعم التعلّم فلا تتطلب أي تقييم.",
+      "of": "9700b81d",
+      "at": [
+        "providence-day:[77].quals.charlotte-country-day.text"
+      ]
+    },
+    {
+      "t": "لا تطلب صفحات المدرسة أي مستندات. ونموذج الطلب في مركز التعلّم يسأل عن الصف والخدمات والأهداف وعدد الجلسات.",
+      "of": "89c1cb4d",
+      "at": [
+        "providence-day:[77].quals.davidson-day.text"
+      ]
+    },
+    {
+      "t": "تطلب قوائم متطلبات القبول «نتائج الاختبارات التربوية/التشخيصية، وIEP/504 سارية» إن وُجدت.",
+      "of": "2459db35",
+      "at": [
+        "providence-day:[77].quals.hickory-grove-christian.text"
+      ]
+    },
+    {
+      "t": "الخدمات مخصّصة للطلاب الذين لديهم تشخيص أو تقييم قيد الإجراء، لكن الصفحات لا تذكر ما يجب تقديمه ولا متى.",
+      "of": "306db8c2",
+      "at": [
+        "providence-day:[77].quals.providence-day.text"
+      ]
+    },
+    {
+      "t": "علاج النطق واللغة",
+      "of": "b37d3705",
+      "at": [
+        "providence-day:[78].label"
+      ]
+    },
+    {
+      "t": "علاج النطق واللغة للطلاب الذين يحتاجون إليه.",
+      "of": "14d593ef",
+      "at": [
+        "providence-day:[78].note"
+      ]
+    },
+    {
+      "t": "معالجون متعاقدون داخل الحرم؛ وتدفع الأسرة لمقدّم الخدمة",
+      "of": "23abf659",
+      "at": [
+        "providence-day:[78].subs.charlotte-country-day"
+      ]
+    },
+    {
+      "t": "داخل الحرم، عبر عقد",
+      "of": "7c885ef1",
+      "at": [
+        "providence-day:[78].subs.davidson-day"
+      ]
+    },
+    {
+      "t": "معالجان متعاقدان؛ Lower School",
+      "of": "2baa6003",
+      "at": [
+        "providence-day:[78].subs.providence-day"
+      ]
+    },
+    {
+      "t": "يساعد أخصائي/ة التعلّم في Lower School الأسر على «تأمين موارد خارجية، مثل معالجي النطق».",
+      "of": "732b1c0e",
+      "at": [
+        "providence-day:[78].quals.cannon.text"
+      ]
+    },
+    {
+      "t": "لا تذكر صفحات المدرسة علاج النطق واللغة.",
+      "of": "37b0827c",
+      "at": [
+        "providence-day:[78].quals.charlotte-catholic.text",
+        "providence-day:[78].quals.hickory-grove-christian.text"
+      ]
+    },
+    {
+      "t": "يمكن لمعالجين متعاقدين إجراء الفحص الأولي وتقديم العلاج في المدرسة. وتدفع الأسرة لمقدّم الخدمة مباشرةً.",
+      "of": "93235df5",
+      "at": [
+        "providence-day:[78].quals.charlotte-country-day.text"
+      ]
+    },
+    {
+      "t": "عبر عقد مع Speech Techniques، بشكل فردي و«داخل الحرم المدرسي خلال اليوم الدراسي». وتدفع الأسرة إضافةً إلى الرسوم الدراسية.",
+      "of": "58a424ec",
+      "at": [
+        "providence-day:[78].quals.davidson-day.text"
+      ]
+    },
+    {
+      "t": "«تتعاقد Providence Day حاليًا مع معالجَين اثنين للنطق واللغة.» وتُعقد الجلسات داخل الحرم لطلاب Lower School، ويدفع الوالدان للمعالج مباشرةً.",
+      "of": "76185204",
+      "at": [
+        "providence-day:[78].quals.providence-day.text"
+      ]
+    },
+    {
+      "t": "الإرشاد والدعم العاطفي",
+      "of": "eb1c87aa",
+      "at": [
+        "providence-day:[79].label"
+      ]
+    },
+    {
+      "t": "إرشاد مدرسي للمخاوف الشخصية أو العاطفية أو الاجتماعية.",
+      "of": "4d6ed9e8",
+      "at": [
+        "providence-day:[79].note"
+      ]
+    },
+    {
+      "t": "إرشاد قصير المدى ومجموعات صغيرة",
+      "of": "d9336c63",
+      "at": [
+        "providence-day:[79].subs.cannon"
+      ]
+    },
+    {
+      "t": "المرشد نفسه طوال السنوات الأربع",
+      "of": "51e7e1af",
+      "at": [
+        "providence-day:[79].subs.charlotte-catholic"
+      ]
+    },
+    {
+      "t": "مرشدان في كل قسم",
+      "of": "f672d7e7",
+      "at": [
+        "providence-day:[79].subs.charlotte-country-day",
+        "providence-day:[79].subs.providence-day"
+      ]
+    },
+    {
+      "t": "فريق عافية قائم على الإيمان",
+      "of": "ece63cc1",
+      "at": [
+        "providence-day:[79].subs.hickory-grove-christian"
+      ]
+    },
+    {
+      "t": "يقدّم خمسة مرشدين مدرسيين دروسًا في العافية، ولقاءات متابعة، و«جلسات إرشاد فردية قصيرة المدى»، ومجموعات صغيرة.",
+      "of": "f402dada",
+      "at": [
+        "providence-day:[79].quals.cannon.text"
+      ]
+    },
+    {
+      "t": "خمسة مرشدين مدرسيين، يُوزَّع الطلاب عليهم حسب اسم العائلة ويبقون معهم طوال السنوات الأربع، يساعدون في «المخاوف الشخصية أو العاطفية أو الاجتماعية».",
+      "of": "d0d388f0",
+      "at": [
+        "providence-day:[79].quals.charlotte-catholic.text"
+      ]
+    },
+    {
+      "t": "ستة مرشدين مدرسيين، اثنان في كل قسم. ويحيل مرشدو Lower School الأسر «إلى خبراء من خارج المدرسة عند الاقتضاء».",
+      "of": "55e8f02e",
+      "at": [
+        "providence-day:[79].quals.charlotte-country-day.text"
+      ]
+    },
+    {
+      "t": "يذكر دليل الموظفين مرشد/ة في Lower School ومرشد/ة في Middle School وUpper School.",
+      "of": "2db87016",
+      "at": [
+        "providence-day:[79].quals.davidson-day.text"
+      ]
+    },
+    {
+      "t": "يقدّم فريق العافية «مشورة كتابية من خلال الإرشاد والتلمذة، ومجموعات دعم الأقران». وهو منفصل عن ESS، ولا تصفه المدرسة بأنه سريري.",
+      "of": "41318478",
+      "at": [
+        "providence-day:[79].quals.hickory-grove-christian.text"
+      ]
+    },
+    {
+      "t": "يقدّم مرشدان مدرسيان في كل قسم «خدمات إرشاد مباشرة».",
+      "of": "1da80644",
+      "at": [
+        "providence-day:[79].quals.providence-day.text"
+      ]
+    },
+    {
+      "t": "موارد الأزمات",
+      "of": "e074ef65",
+      "at": [
+        "providence-day:[80].label"
+      ]
+    },
+    {
+      "t": "خطوط الأزمات أو صفحة الأزمات التي تنشرها المدرسة.",
+      "of": "4852a50f",
+      "at": [
+        "providence-day:[80].note"
+      ]
+    },
+    {
+      "t": "صفحة لموارد الأزمات",
+      "of": "0e4cbca3",
+      "at": [
+        "providence-day:[80].subs.cannon",
+        "providence-day:[80].subs.hickory-grove-christian"
+      ]
+    },
+    {
+      "t": "صفحة للأزمات",
+      "of": "862731f4",
+      "at": [
+        "providence-day:[80].subs.charlotte-catholic"
+      ]
+    },
+    {
+      "t": "خطوط الأزمات في صفحة Health Services",
+      "of": "3ea28e6c",
+      "at": [
+        "providence-day:[80].subs.charlotte-country-day"
+      ]
+    },
+    {
+      "t": "تذكر صفحة Mental Health and Crisis Resources كلًّا من 988 Suicide and Crisis Lifeline وNC Peer Warmline.",
+      "of": "95027848",
+      "at": [
+        "providence-day:[80].quals.cannon.text"
+      ]
+    },
+    {
+      "t": "تذكر صفحة الأزمات في المدرسة 988 Suicide & Crisis Lifeline وNorth Carolina Peer Warmline.",
+      "of": "117ec36d",
+      "at": [
+        "providence-day:[80].quals.charlotte-catholic.text"
+      ]
+    },
+    {
+      "t": "تضع صفحة Health Services روابط إلى 988 Suicide & Crisis Lifeline وCrisis Text Line وNC Peer Warmline.",
+      "of": "a2b143a6",
+      "at": [
+        "providence-day:[80].quals.charlotte-country-day.text"
+      ]
+    },
+    {
+      "t": "لا تنشر صفحات المدرسة أي موارد للأزمات.",
+      "of": "9992bc70",
+      "at": [
+        "providence-day:[80].quals.davidson-day.text"
+      ]
+    },
+    {
+      "t": "تذكر صفحة Mental Health & Crisis Resources كلًّا من 988 Suicide & Crisis Lifeline وNC Peer Warmline.",
+      "of": "91495fc0",
+      "at": [
+        "providence-day:[80].quals.hickory-grove-christian.text"
+      ]
+    },
+    {
+      "t": "لا تذكر صفحات المدرسة أي خطوط للأزمات. والمرشدون المدرسيون مدرَّبون على «الوقاية من الأزمات والتدخّل فيها».",
+      "of": "719ebc02",
+      "at": [
+        "providence-day:[80].quals.providence-day.text"
+      ]
+    },
+    {
+      "t": "ممرّض مدرسي",
+      "of": "cf02f710",
+      "at": [
+        "providence-day:[81].label"
+      ]
+    },
+    {
+      "t": "ممرّض/ة داخل الحرم خلال اليوم الدراسي.",
+      "of": "a4bc3343",
+      "at": [
+        "providence-day:[81].note"
+      ]
+    },
+    {
+      "t": "ممرّضان بدوام كامل في كل حرم",
+      "of": "fc68ae61",
+      "at": [
+        "providence-day:[81].subs.charlotte-country-day"
+      ]
+    },
+    {
+      "t": "يرد في دليل الموظفين Lead School Nurse وSchool Nurse.",
+      "of": "aed15d04",
+      "at": [
+        "providence-day:[81].quals.cannon.text"
+      ]
+    },
+    {
+      "t": "ممرّض/ة رئيسي/ة يدير/تدير الخدمات الصحية للطلاب في مدارس MACS، واثنان من موظفي الصحة.",
+      "of": "25ca0994",
+      "at": [
+        "providence-day:[81].quals.charlotte-catholic.text"
+      ]
+    },
+    {
+      "t": "«ممرّضان بدوام كامل في كل حرم.»",
+      "of": "275ef46e",
+      "at": [
+        "providence-day:[81].quals.charlotte-country-day.text"
+      ]
+    },
+    {
+      "t": "يرد في دليل الموظفين School Nurse.",
+      "of": "9dd19015",
+      "at": [
+        "providence-day:[81].quals.davidson-day.text"
+      ]
+    },
+    {
+      "t": "لا تذكر صفحات المدرسة أي ممرّض مدرسي.",
+      "of": "55b1afd3",
+      "at": [
+        "providence-day:[81].quals.hickory-grove-christian.text"
+      ]
+    },
+    {
+      "t": "يتوفر ممرّضو Health Room من 7:45 صباحًا حتى 3:45 مساءً، من الاثنين إلى الجمعة. ولـ Extended Day ممرّض/ة خاص/ة به.",
+      "of": "c64dfadf",
+      "at": [
+        "providence-day:[81].quals.providence-day.text"
       ]
     }
   ]

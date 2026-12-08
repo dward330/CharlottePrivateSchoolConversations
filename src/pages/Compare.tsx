@@ -1,6 +1,7 @@
 import { isolateFigures, keepSeasonsWhole, localizeMoneyText } from '../lib/format.ts'
-import { useEffect, useLayoutEffect, useRef, useState, type Ref } from 'react'
-import { useTranslation } from 'react-i18next'
+import { Fragment, useEffect, useLayoutEffect, useRef, useState, type Ref } from 'react'
+import { Trans, useTranslation } from 'react-i18next'
+import type { TFunction } from 'i18next'
 import { topicLabel, metricLabel } from '../lib/labels.ts'
 import {
   /* Every school on this page comes from `compareSchoolsFor(activeTopic)`,
@@ -148,6 +149,23 @@ function ncAdmitTip(vm: ValueMetric, slugs: string[]): { term: string; universit
     if (f) return { term: f.term, university: f.university }
   }
   return null
+}
+
+/**
+ * The sub-heading for a value-row group (plan `lscompare`). One literal `t()`
+ * call per key, so a grep for the key finds its render site.
+ */
+function groupLabel(t: TFunction, group: NonNullable<ValueMetric['group']>): string {
+  switch (group) {
+    case 'academicSupport':
+      return t('compare.groups.academicSupport')
+    case 'testingEvaluation':
+      return t('compare.groups.testingEvaluation')
+    case 'therapy':
+      return t('compare.groups.therapy')
+    case 'wellnessHealth':
+      return t('compare.groups.wellnessHealth')
+  }
 }
 
 function CheckIcon() {
@@ -320,8 +338,16 @@ function rankValueOf(vm: ValueMetric, slug: string): number | null {
       // so it still competes against the school that published a band.
       return numericOf(en)
     }
+    case 'included':
+      return en == null ? null : (INCLUDED_RANK[en] ?? null)
   }
 }
+
+/**
+ * `compareAs: 'included'` (plan `lscompare`): a service that comes with
+ * tuition outranks one billed beyond it. Every other value is unranked.
+ */
+const INCLUDED_RANK: Record<string, number> = { Included: 1, 'None listed': 1, 'Extra fee': 0, Yes: 0 }
 
 /**
  * The Compare table's header row — the active topic in the corner and one
@@ -640,7 +666,7 @@ export function Compare({ topic, schools }: Props) {
                   <tr className="group-row">
                     <td className="group-label" colSpan={cols.length + 1}><span className="group-label-text">{t('compare.keyStats')}</span></td>
                   </tr>
-                  {valueMetrics.map((vm) => {
+                  {valueMetrics.map((vm, vmIndex) => {
                     // Highlight the best value only when there's a real spread.
                     // `noLead` rows opt out entirely — on a cost row the highest
                     // value is the worst one, so tinting it would read as a win —
@@ -662,8 +688,17 @@ export function Compare({ topic, schools }: Props) {
                         ? (vm.lowerIsBetter ? Math.min(...present) : Math.max(...present))
                         : null
                     const tip = vm.rowTip === 'ncAdmit' ? ncAdmitTip(vm, cols.map((s) => s.slug)) : null
+                    // A sub-heading wherever the row's group changes (plan `lscompare`).
+                    // A topic whose rows carry no group renders no extra row.
+                    const groupStarts = vm.group != null && vm.group !== valueMetrics[vmIndex - 1]?.group
                     return (
-                      <tr key={vm.key} className="value-row">
+                      <Fragment key={vm.key}>
+                      {groupStarts && (
+                        <tr className="group-row">
+                          <td className="group-label" colSpan={cols.length + 1}><span className="group-label-text">{groupLabel(t, vm.group!)}</span></td>
+                        </tr>
+                      )}
+                      <tr className="value-row">
                         <th scope="row" className="row-metric">
                           {tip ? (
                             <TopLayerTip
@@ -812,6 +847,7 @@ export function Compare({ topic, schools }: Props) {
                           )
                         })}
                       </tr>
+                      </Fragment>
                     )
                   })}
                 </tbody>
@@ -860,6 +896,17 @@ export function Compare({ topic, schools }: Props) {
         <p className="table-note">
           <span className="mark-check"><CheckIcon /></span> {t('compare.footnote')}{' '}
           <span className="mark-na">{t('compare.na')}</span> {t('compare.footnoteRest')}
+        </p>
+      )}
+      {/* The Learning Support key (plan `lscompare`): what each cell word means,
+          and what the tint on the service rows does and does not say. */}
+      {cols.length > 0 && activeTopic === 'learning-support' && (
+        <p className="table-note">
+          <Trans
+            i18nKey="compare.lsKeyCodes"
+            components={{ b: <strong />, gap: <span className="mark-gap" /> }}
+          />{' '}
+          <Trans i18nKey="compare.lsKeyTint" components={{ b: <strong /> }} />
         </p>
       )}
       {/* Only when a visible Key-stats cell rendered "Ends at grade 8" or

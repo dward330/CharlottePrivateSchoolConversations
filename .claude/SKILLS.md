@@ -477,7 +477,7 @@ the Source URLs file has not verified.
 **Get a school's Learning Support & Student Services research from Claude deep research,
 decide whether it is enough for a healthy section, and hand a GO to `/plan`.**
 
-`.claude/skills/learning-support/SKILL.md` · added 2026-10-21 · updated 2026-10-25 · supporting file:
+`.claude/skills/learning-support/SKILL.md` · added 2026-10-21 · updated 2026-12-07 · supporting file:
 `prompt-template.md` (the deep-research prompt, with `{{PLACEHOLDERS}}`)
 
 First built with Hickory Grove Christian's section (plan `learningsupport`). **Charlotte
@@ -507,6 +507,10 @@ field a school publishes; never match CCD's counts (40 staff, 6 Testing entries)
 
 > **🔎 Testing & Evaluation means identifying a need, not admission** (2026-10-25).
 > Entrance tests go in the Services "Entrance testing" row.
+
+> **⚖️ A new school owes its sixteen Compare cells** (2026-12-07, plan `lscompare`). The
+> area is on Compare; the plan drafts the school's `ls-*` cells from its cards, with no fee
+> amount anywhere, and `check:lsrows` fails the build until they exist and match.
 
 > **⚠️ Programs get renamed.** Hickory Grove's "SCA" URL 404ed because the program had
 > become "Educational Support Services". A 404 sends the skill to the site's own

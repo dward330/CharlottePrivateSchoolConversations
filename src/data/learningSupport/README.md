@@ -18,7 +18,8 @@ The section renders on a school's page only when **both** exist:
 
 - **This school only.** No comparisons with other schools, no "X of N schools", no
   state-funding content (ESA+, Opportunity Scholarship), no public-district evaluation
-  route, even where the school's own page links them.
+  route, even where the school's own page links them. The rule governs the section on
+  the school page. Compare is the one side-by-side view (below).
 - **Only the school's own pages are evidence.** A service is coded only from what an
   official school page or a PDF it links states. Third-party listings are not used.
 - **A gap is shown, never blank.** An unmentioned service carries `code: 'NS'` and
@@ -69,3 +70,22 @@ The section renders on a school's page only when **both** exist:
   card's people never scroll.
 
 Build new schools through `/learning-support` → `/plan` → `/implement`.
+
+## Compare
+
+Since 2026-12-07 (plan `lscompare`) the area is on Compare as sixteen `ls-*` rows in
+`src/data/metricValues.ts`, under five headings: Key stats, Academic support, Testing and
+evaluation, Therapy, and Wellness and health. The topic opens on the schools that hold the
+area. Every cell restates a card in this folder:
+
+- a service row is the card's `code` as a word: IH `Included`, IH_FEE `Extra fee`, RF
+  `Referred out`, REQUIRED `Family provides`, NS `Not stated` (the dashed chip), EXCLUDED
+  `Not offered`;
+- Named staff is `staff.people.length`, and School counselors is the stats tile whose label
+  says "counselors" (`Not stated` without one);
+- the fee row is `Yes` when any service, therapy item or testing entry is IH_FEE, otherwise
+  `None listed`.
+
+**No fee amount ever reaches Compare**, in a cell, sub-line or tooltip. Amounts stay on the
+school page. A new school needs its sixteen cells, and `npm run check:lsrows` (in the
+build) fails until they exist and match the cards.

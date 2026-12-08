@@ -12,8 +12,9 @@
  * together on every build.
  *
  * Asserts:
- *   - the faith rows are exactly KEYS, in order, contiguous and LAST in
- *     VALUE_METRICS (appended, so no overlay `[N]` path shifts);
+ *   - the faith rows are exactly KEYS, in order, contiguous, and followed
+ *     only by Learning Support rows (plan `lscompare`, appended after them;
+ *     check:lsrows owns their placement), so no overlay `[N]` path shifts;
  *     `faith-worship-required` sits directly before `faith-worship`;
  *   - every row is `compareOnly`, `noLead` and `textValues`;
  *   - every row's `values` keys equal the set of data files in
@@ -132,8 +133,12 @@ const idx = VALUE_METRICS.map((r, i) => (r.topic === TOPIC ? i : -1)).filter((i)
 const got = idx.map((i) => VALUE_METRICS[i].key)
 if (got.join(', ') !== KEYS.join(', ')) findings.push(`faith row keys/order: ${got.join(', ') || 'none'} ≠ ${KEYS.join(', ')}`)
 if (idx.some((v, i) => v !== idx[0] + i)) findings.push(`faith rows are not contiguous (indices ${idx.join(', ')})`)
-if (idx.length && idx[idx.length - 1] !== VALUE_METRICS.length - 1) {
-  findings.push('faith rows are not last in VALUE_METRICS — an insert after them shifts no path, but one before them shifts theirs')
+// Only Learning Support rows (plan `lscompare`) may follow the faith rows.
+const afterFaith = idx.length
+  ? VALUE_METRICS.slice(idx[idx.length - 1] + 1).filter((r) => r.topic !== 'learning-support').map((r) => r.key)
+  : []
+if (afterFaith.length) {
+  findings.push(`only learning-support rows may follow the faith rows in VALUE_METRICS (found: ${afterFaith.join(', ')}) — an insert before them shifts their paths`)
 }
 const wr = got.indexOf('faith-worship-required')
 if (wr < 0 || got[wr + 1] !== 'faith-worship') findings.push('faith-worship-required must sit directly before faith-worship')

@@ -324,7 +324,8 @@
         "providence-day:[2].values.carmel-christian",
         "providence-day:[2].values.davidson-day",
         "providence-day:[38].values.providence-day",
-        "providence-day:[42].values.charlotte-country-day"
+        "providence-day:[42].values.charlotte-country-day",
+        "providence-day:[66].values.hickory-grove-christian"
       ]
     },
     {
@@ -340,7 +341,8 @@
       "of": "1deb2d6a",
       "at": [
         "providence-day:[2].values.hickory-grove-christian",
-        "providence-day:[43].values.cannon"
+        "providence-day:[43].values.cannon",
+        "providence-day:[66].values.cannon"
       ]
     },
     {
@@ -5357,7 +5359,10 @@
         "providence-day:[38].values.trinity-episcopal",
         "providence-day:[43].values.carmel-christian",
         "providence-day:[45].values.cannon",
-        "providence-day:[51].values.charlotte-country-day"
+        "providence-day:[51].values.charlotte-country-day",
+        "providence-day:[67].values.charlotte-catholic",
+        "providence-day:[67].values.charlotte-country-day",
+        "providence-day:[67].values.providence-day"
       ]
     },
     {
@@ -5486,7 +5491,8 @@
       "of": "18eb258b",
       "at": [
         "providence-day:[39].values.hickory-grove-christian",
-        "providence-day:[42].values.charlotte-catholic"
+        "providence-day:[42].values.charlotte-catholic",
+        "providence-day:[66].values.providence-day"
       ]
     },
     {
@@ -5925,7 +5931,8 @@
         "providence-day:[42].values.davidson-day",
         "providence-day:[45].values.charlotte-catholic",
         "providence-day:[48].values.charlotte-country-day",
-        "providence-day:[53].values.providence-day"
+        "providence-day:[53].values.providence-day",
+        "providence-day:[67].values.cannon"
       ]
     },
     {
@@ -6052,7 +6059,8 @@
       "of": "370cabd5",
       "at": [
         "providence-day:[43].values.gaston-day",
-        "providence-day:[51].values.davidson-day"
+        "providence-day:[51].values.davidson-day",
+        "providence-day:[67].values.davidson-day"
       ]
     },
     {
@@ -6145,7 +6153,8 @@
       "of": "8cf297ec",
       "at": [
         "providence-day:[44].values.davidson-day",
-        "providence-day:[50].values.charlotte-country-day"
+        "providence-day:[50].values.charlotte-country-day",
+        "providence-day:[66].values.charlotte-catholic"
       ]
     },
     {
@@ -7267,7 +7276,22 @@
         "providence-day:[59].values.charlotte-christian",
         "providence-day:[59].values.covenant-day",
         "providence-day:[59].values.hickory-grove-christian",
-        "providence-day:[59].values.trinity-episcopal"
+        "providence-day:[59].values.trinity-episcopal",
+        "providence-day:[67].values.hickory-grove-christian",
+        "providence-day:[71].values.providence-day",
+        "providence-day:[72].values.davidson-day",
+        "providence-day:[73].values.cannon",
+        "providence-day:[73].values.providence-day",
+        "providence-day:[75].values.davidson-day",
+        "providence-day:[76].values.davidson-day",
+        "providence-day:[76].values.providence-day",
+        "providence-day:[77].values.davidson-day",
+        "providence-day:[77].values.providence-day",
+        "providence-day:[78].values.charlotte-catholic",
+        "providence-day:[78].values.hickory-grove-christian",
+        "providence-day:[80].values.davidson-day",
+        "providence-day:[80].values.providence-day",
+        "providence-day:[81].values.hickory-grove-christian"
       ]
     },
     {
@@ -8200,6 +8224,1389 @@
       "of": "eec6521a",
       "at": [
         "providence-day:[65].quals.trinity-episcopal.text"
+      ]
+    },
+    {
+      "t": "Estaf ki gen non",
+      "of": "007205c8",
+      "at": [
+        "providence-day:[66].label"
+      ]
+    },
+    {
+      "t": "Moun paj lekòl la nonmen nan ekip sipò aprantisaj ak sèvis pou elèv li. Nou konte yo nan kat “Ak kiyès w ap travay” la.",
+      "of": "c6f45bd5",
+      "at": [
+        "providence-day:[66].note"
+      ]
+    },
+    {
+      "t": "40",
+      "of": "89e388a9",
+      "at": [
+        "providence-day:[66].values.charlotte-country-day"
+      ]
+    },
+    {
+      "t": "18",
+      "of": "13eb1dac",
+      "at": [
+        "providence-day:[66].values.davidson-day"
+      ]
+    },
+    {
+      "t": "Ekip lekòl la nonmen an gen ladan espesyalis aprantisaj, dwayen sipò akademik, pwofesè Academic Resource Center ak senk konseye lekòl.",
+      "of": "780b0559",
+      "at": [
+        "providence-day:[66].quals.cannon.text"
+      ]
+    },
+    {
+      "t": "Ekip lekòl la nonmen an gen ladan estaf Academic Achievement, estaf Options ak Pathways, ekip konsèy la ak estaf sante.",
+      "of": "03e68bf4",
+      "at": [
+        "providence-day:[66].quals.charlotte-catholic.text"
+      ]
+    },
+    {
+      "t": "Ekip lekòl la nonmen an gen ladan espesyalis aprantisaj, coach akademik, konseye lekòl ak enfimyè lekòl.",
+      "of": "6e58bdd2",
+      "at": [
+        "providence-day:[66].quals.charlotte-country-day.text"
+      ]
+    },
+    {
+      "t": "Ekip lekòl la nonmen an gen ladan espesyalis aprantisaj, yon terapis lapawòl ak langaj, yon terapis okipasyonèl, de konseye lekòl ak yon enfimyè lekòl.",
+      "of": "a1fc29e4",
+      "at": [
+        "providence-day:[66].quals.davidson-day.text"
+      ]
+    },
+    {
+      "t": "Ekip lekòl la nonmen an gen ladan dirijan Student Services, pwofesè ak asistan Educational Support Services, ak coach akademik.",
+      "of": "91f8229b",
+      "at": [
+        "providence-day:[66].quals.hickory-grove-christian.text"
+      ]
+    },
+    {
+      "t": "Ekip lekòl la nonmen an gen ladan espesyalis aprantisaj, konseye lekòl, yon kowòdonatè titora ak enfimyè.",
+      "of": "2c3a881a",
+      "at": [
+        "providence-day:[66].quals.providence-day.text"
+      ]
+    },
+    {
+      "t": "Konseye lekòl",
+      "of": "3f6b0344",
+      "at": [
+        "providence-day:[67].label"
+      ]
+    },
+    {
+      "t": "Konseye lekòl lekòl la mete sou lis li. Nou pa konte yon wòl byennèt, chaplen oswa entèvansyon nan sante mantal.",
+      "of": "b9ac0cb5",
+      "at": [
+        "providence-day:[67].note"
+      ]
+    },
+    {
+      "t": "yon ekip byennèt apa; lekòl segondè a gen yon Direktè Konsèy",
+      "of": "6b225e8c",
+      "at": [
+        "providence-day:[67].subs.hickory-grove-christian"
+      ]
+    },
+    {
+      "t": "de nan chak divizyon",
+      "of": "113186e4",
+      "at": [
+        "providence-day:[67].subs.providence-day"
+      ]
+    },
+    {
+      "t": "Senk konseye lekòl nan Student Support Team, depi Junior Kindergarten rive 12yèm ane.",
+      "of": "9e1d14c3",
+      "at": [
+        "providence-day:[67].quals.cannon.text"
+      ]
+    },
+    {
+      "t": "Yon Direktè Konsèy ak senk konseye lekòl. Lekòl la mete yon Konseye Entèvansyon nan Sante Mantal sou lis li tou, yon wòl sante mantal ranje sa a pa konte.",
+      "of": "48c4fcbc",
+      "at": [
+        "providence-day:[67].quals.charlotte-catholic.text"
+      ]
+    },
+    {
+      "t": "De konseye lekòl nan chak divizyon, ansanm ak yon Direktè Sante ak Byennèt.",
+      "of": "dc19e819",
+      "at": [
+        "providence-day:[67].quals.charlotte-country-day.text"
+      ]
+    },
+    {
+      "t": "Yon Konseye Lower School ak yon Konseye Middle School ak Upper School, dapre anyè estaf la.",
+      "of": "58e56ae8",
+      "at": [
+        "providence-day:[67].quals.davidson-day.text"
+      ]
+    },
+    {
+      "t": "Paj lekòl la pa bay kantite konseye lekòl. Ekip byennèt li apa de ESS, epi lekòl segondè a gen yon Direktè Konsèy.",
+      "of": "099b8c5a",
+      "at": [
+        "providence-day:[67].quals.hickory-grove-christian.text"
+      ]
+    },
+    {
+      "t": "De konseye lekòl nan chak divizyon.",
+      "of": "4e628705",
+      "at": [
+        "providence-day:[67].quals.providence-day.text"
+      ]
+    },
+    {
+      "t": "Nenpòt sèvis ki koute plis pase eskolarite",
+      "of": "c3729ee9",
+      "at": [
+        "providence-day:[68].label"
+      ]
+    },
+    {
+      "t": "Si nenpòt sèvis sipò koute anplis. Montan yo sou paj chak lekòl, jamè isit la.",
+      "of": "a60b155e",
+      "at": [
+        "providence-day:[68].note"
+      ]
+    },
+    {
+      "t": "Okenn pa mansyone",
+      "of": "f73e21f4",
+      "at": [
+        "providence-day:[68].values.cannon"
+      ]
+    },
+    {
+      "t": "Wi",
+      "of": "b3a43630",
+      "at": [
+        "providence-day:[68].values.charlotte-catholic",
+        "providence-day:[68].values.charlotte-country-day",
+        "providence-day:[68].values.davidson-day",
+        "providence-day:[68].values.hickory-grove-christian",
+        "providence-day:[68].values.providence-day"
+      ]
+    },
+    {
+      "t": "okenn sèvis sou paj li yo pa koute plis pase eskolarite",
+      "of": "29e8129f",
+      "at": [
+        "providence-day:[68].subs.cannon"
+      ]
+    },
+    {
+      "t": "Options Program lan",
+      "of": "f9579f9e",
+      "at": [
+        "providence-day:[68].subs.charlotte-catholic"
+      ]
+    },
+    {
+      "t": "sesyon 1:1 ak coaching akademik",
+      "of": "1031bd40",
+      "at": [
+        "providence-day:[68].subs.charlotte-country-day"
+      ]
+    },
+    {
+      "t": "sesyon LEC, coaching ak terapi",
+      "of": "44ffbf56",
+      "at": [
+        "providence-day:[68].subs.davidson-day"
+      ]
+    },
+    {
+      "t": "sèvis ESS ak plan akomodasyon",
+      "of": "32000f43",
+      "at": [
+        "providence-day:[68].subs.hickory-grove-christian"
+      ]
+    },
+    {
+      "t": "titora, terapi lapawòl ak terapi okipasyonèl",
+      "of": "f19616d1",
+      "at": [
+        "providence-day:[68].subs.providence-day"
+      ]
+    },
+    {
+      "t": "Okenn sèvis sipò sou paj lekòl la pa koute plis pase eskolarite.",
+      "of": "490e79f3",
+      "at": [
+        "providence-day:[68].quals.cannon.text"
+      ]
+    },
+    {
+      "t": "Options Program lan gen pwòp eskolarite pa li, olye de pri nòmal la. Montan an sou paj Learning Support lekòl la.",
+      "of": "73104de8",
+      "at": [
+        "providence-day:[68].quals.charlotte-catholic.text"
+      ]
+    },
+    {
+      "t": "Sesyon youn a youn, coaching akademik nan Upper School, ak entèvansyon nan lekti ak matematik, yo mete yo sou kont elèv la. Pri yo sou paj Learning Support lekòl la.",
+      "of": "ac7e19b5",
+      "at": [
+        "providence-day:[68].quals.charlotte-country-day.text"
+      ]
+    },
+    {
+      "t": "Titora nan Learning Enrichment Center, coaching akademik, gwoup konpetans sosyal, ak terapi lapawòl ak terapi okipasyonèl koute anplis. Titora pandan ete a koute anplis tou.",
+      "of": "3df2638d",
+      "at": [
+        "providence-day:[68].quals.davidson-day.text"
+      ]
+    },
+    {
+      "t": "Ansèyman Educational Support Services, coaching akademik, HS Instructional Support Class, akomodasyon pou tès ak Accommodations Plan, chak gen yon frè.",
+      "of": "6a14f874",
+      "at": [
+        "providence-day:[68].quals.hickory-grove-christian.text"
+      ]
+    },
+    {
+      "t": "PD Tutoring Program ak terapi lapawòl ak terapi okipasyonèl sou kanpis la, se founisè a yo peye. Yo pa pibliye okenn pri.",
+      "of": "f56fcb0f",
+      "at": [
+        "providence-day:[68].quals.providence-day.text"
+      ]
+    },
+    {
+      "t": "Pwofesè espesyalize",
+      "of": "04298f91",
+      "at": [
+        "providence-day:[69].label"
+      ]
+    },
+    {
+      "t": "Espesyalis aprantisaj oswa pwofesè sipò ki nan estaf la.",
+      "of": "ac0c4d23",
+      "at": [
+        "providence-day:[69].note"
+      ]
+    },
+    {
+      "t": "Enkli",
+      "of": "b8adfdd9",
+      "at": [
+        "providence-day:[69].values.cannon",
+        "providence-day:[69].values.charlotte-catholic",
+        "providence-day:[69].values.charlotte-country-day",
+        "providence-day:[69].values.davidson-day",
+        "providence-day:[69].values.hickory-grove-christian",
+        "providence-day:[69].values.providence-day",
+        "providence-day:[70].values.cannon",
+        "providence-day:[70].values.charlotte-catholic",
+        "providence-day:[71].values.cannon",
+        "providence-day:[71].values.charlotte-catholic",
+        "providence-day:[72].values.cannon",
+        "providence-day:[72].values.charlotte-catholic",
+        "providence-day:[72].values.charlotte-country-day",
+        "providence-day:[72].values.providence-day",
+        "providence-day:[73].values.charlotte-catholic",
+        "providence-day:[73].values.davidson-day",
+        "providence-day:[74].values.cannon",
+        "providence-day:[74].values.charlotte-catholic",
+        "providence-day:[74].values.charlotte-country-day",
+        "providence-day:[74].values.davidson-day",
+        "providence-day:[74].values.hickory-grove-christian",
+        "providence-day:[74].values.providence-day",
+        "providence-day:[75].values.cannon",
+        "providence-day:[75].values.charlotte-catholic",
+        "providence-day:[75].values.charlotte-country-day",
+        "providence-day:[75].values.providence-day",
+        "providence-day:[79].values.cannon",
+        "providence-day:[79].values.charlotte-catholic",
+        "providence-day:[79].values.charlotte-country-day",
+        "providence-day:[79].values.davidson-day",
+        "providence-day:[79].values.hickory-grove-christian",
+        "providence-day:[79].values.providence-day",
+        "providence-day:[81].values.cannon",
+        "providence-day:[81].values.charlotte-catholic",
+        "providence-day:[81].values.charlotte-country-day",
+        "providence-day:[81].values.davidson-day",
+        "providence-day:[81].values.providence-day"
+      ]
+    },
+    {
+      "t": "yon espesyalis aprantisaj nan chak divizyon",
+      "of": "c07a9576",
+      "at": [
+        "providence-day:[69].subs.cannon"
+      ]
+    },
+    {
+      "t": "pwofesè Academic Achievement Program",
+      "of": "7899d654",
+      "at": [
+        "providence-day:[69].subs.charlotte-catholic"
+      ]
+    },
+    {
+      "t": "espesyalis aprantisaj ak coach akademik",
+      "of": "6da7b3a5",
+      "at": [
+        "providence-day:[69].subs.charlotte-country-day"
+      ]
+    },
+    {
+      "t": "estaf Learning Enrichment Center",
+      "of": "2a14b99f",
+      "at": [
+        "providence-day:[69].subs.davidson-day"
+      ]
+    },
+    {
+      "t": "pwofesè ESS ak coach akademik",
+      "of": "5c2867e1",
+      "at": [
+        "providence-day:[69].subs.hickory-grove-christian"
+      ]
+    },
+    {
+      "t": "kat Learning Specialist",
+      "of": "e1b203eb",
+      "at": [
+        "providence-day:[69].subs.providence-day"
+      ]
+    },
+    {
+      "t": "Yon espesyalis aprantisaj pou chak divizyon, kat ki gen non, plis yon Espesyalis Entèvansyon nan Lekti pou Lower School.",
+      "of": "dce8e604",
+      "at": [
+        "providence-day:[69].quals.cannon.text"
+      ]
+    },
+    {
+      "t": "Twa pwofesè Academic Achievement Program, youn pou 9yèm ane, youn pou 10yèm ane, epi youn pou 11yèm ak 12yèm ane. Options/Pathways Program lan gen pwòp estaf pa li.",
+      "of": "4537d12f",
+      "at": [
+        "providence-day:[69].quals.charlotte-catholic.text"
+      ]
+    },
+    {
+      "t": "Diznèf espesyalis aprantisaj ak kat coach akademik Upper School, avèk yon direktè k ap dirije yo nan chak divizyon. Espesyalis Lower School yo “gen fòmasyon avanse, tankou Orton-Gillingham”.",
+      "of": "be681241",
+      "at": [
+        "providence-day:[69].quals.charlotte-country-day.text"
+      ]
+    },
+    {
+      "t": "Nèf Learning Specialist, yon Coach Lekti Lower School ak yon Direktè Sèvis Aprantisaj travay nan Learning Enrichment Center.",
+      "of": "cfafc446",
+      "at": [
+        "providence-day:[69].quals.davidson-day.text"
+      ]
+    },
+    {
+      "t": "“Pwofesè ESS ak coach akademik/titè yo gen fòmasyon espesyalize.” Yo nonmen de pwofesè ESS ak de asistan pwofesè.",
+      "of": "bdb06ce6",
+      "at": [
+        "providence-day:[69].quals.hickory-grove-christian.text"
+      ]
+    },
+    {
+      "t": "Kat Learning Specialist: youn nan Lower School, youn nan Middle School, ak de nan Upper School.",
+      "of": "bbfe7c22",
+      "at": [
+        "providence-day:[69].quals.providence-day.text"
+      ]
+    },
+    {
+      "t": "Èd 1:1 oswa an ti gwoup",
+      "of": "1fbd4d0e",
+      "at": [
+        "providence-day:[70].label"
+      ]
+    },
+    {
+      "t": "Ansèyman youn a youn oswa an ti gwoup ak yon espesyalis.",
+      "of": "3fc88e74",
+      "at": [
+        "providence-day:[70].note"
+      ]
+    },
+    {
+      "t": "Frè anplis",
+      "of": "df3b8869",
+      "at": [
+        "providence-day:[70].values.charlotte-country-day",
+        "providence-day:[70].values.davidson-day",
+        "providence-day:[70].values.hickory-grove-christian",
+        "providence-day:[70].values.providence-day",
+        "providence-day:[71].values.charlotte-country-day",
+        "providence-day:[71].values.davidson-day",
+        "providence-day:[71].values.hickory-grove-christian",
+        "providence-day:[72].values.hickory-grove-christian",
+        "providence-day:[73].values.charlotte-country-day",
+        "providence-day:[73].values.hickory-grove-christian",
+        "providence-day:[75].values.hickory-grove-christian",
+        "providence-day:[78].values.davidson-day",
+        "providence-day:[78].values.providence-day"
+      ]
+    },
+    {
+      "t": "klas K–8",
+      "of": "4dab017f",
+      "at": [
+        "providence-day:[70].subs.hickory-grove-christian"
+      ]
+    },
+    {
+      "t": "PD Tutoring Program",
+      "of": "8f61d703",
+      "at": [
+        "providence-day:[70].subs.providence-day"
+      ]
+    },
+    {
+      "t": "Lekti an ti gwoup nan Lower School, ak coaching youn a youn ak espesyalis aprantisaj Middle School ak Upper School yo.",
+      "of": "daac4a86",
+      "at": [
+        "providence-day:[70].quals.cannon.text"
+      ]
+    },
+    {
+      "t": "Pwofesè pwogram nan bay “sipò endividyèl, an ti gwoup, ak/oswa anndan klas la” pou elèv ki bezwen plis èd.",
+      "of": "7a34c7b5",
+      "at": [
+        "providence-day:[70].quals.charlotte-catholic.text"
+      ]
+    },
+    {
+      "t": "Sesyon youn a youn nan chak divizyon, ki koute plis pase eskolarite. Ti gwoup yo se pou lekti K–1 sèlman.",
+      "of": "3458e669",
+      "at": [
+        "providence-day:[70].quals.charlotte-country-day.text"
+      ]
+    },
+    {
+      "t": "Enstriktè yo “rankontre elèv yo youn a youn pou youn oswa plizyè sesyon chak semèn”. Fanmi an peye sesyon sa yo anplis eskolarite.",
+      "of": "a84186ad",
+      "at": [
+        "providence-day:[70].quals.davidson-day.text"
+      ]
+    },
+    {
+      "t": "Sesyon andeyò klas oswa anndan klas, 1 rive 5 fwa pa semèn, pou klas K–8. Frè a kouvri jesyon dosye ak tès tou.",
+      "of": "8154b39b",
+      "at": [
+        "providence-day:[70].quals.hickory-grove-christian.text"
+      ]
+    },
+    {
+      "t": "PD Tutoring Program lan ofri “titora youn a youn nan pifò matyè ak nan tout nivo klas”, anvan ak apre lekòl. Paran yo peye titè a, epi yo pa pibliye okenn pri.",
+      "of": "46d89452",
+      "at": [
+        "providence-day:[70].quals.providence-day.text"
+      ]
+    },
+    {
+      "t": "Coaching pou fonksyon egzekitif",
+      "of": "7e3c07fa",
+      "at": [
+        "providence-day:[71].label"
+      ]
+    },
+    {
+      "t": "Coaching sou planifikasyon, òganizasyon ak abitid etid.",
+      "of": "1822468d",
+      "at": [
+        "providence-day:[71].note"
+      ]
+    },
+    {
+      "t": "yo anseye l nan kou Academic Skills la",
+      "of": "f42aa97e",
+      "at": [
+        "providence-day:[71].subs.charlotte-catholic"
+      ]
+    },
+    {
+      "t": "coaching akademik Upper School",
+      "of": "b6b9d24e",
+      "at": [
+        "providence-day:[71].subs.charlotte-country-day"
+      ]
+    },
+    {
+      "t": "Academic Coaching lekòl segondè",
+      "of": "bf5b0004",
+      "at": [
+        "providence-day:[71].subs.hickory-grove-christian"
+      ]
+    },
+    {
+      "t": "Coaching akademik youn a youn nan Middle School, ak Academic Coach Upper School ki devlope “konpetans fonksyon egzekitif (EF)”.",
+      "of": "5bda22ef",
+      "at": [
+        "providence-day:[71].quals.cannon.text"
+      ]
+    },
+    {
+      "t": "Kou Academic Skills la anseye “estrateji fonksyon egzekitif ak defann tèt ou”.",
+      "of": "f5d9b9cf",
+      "at": [
+        "providence-day:[71].quals.charlotte-catholic.text"
+      ]
+    },
+    {
+      "t": "Coaching akademik Upper School koute anplis: yon coach pou tout kou prensipal yo nan 9yèm ane, apre sa coaching nan Imanite oswa STEM. Sipò Middle School kouvri “òganizasyon, planifikasyon, woutin etid”.",
+      "of": "e8d9a194",
+      "at": [
+        "providence-day:[71].quals.charlotte-country-day.text"
+      ]
+    },
+    {
+      "t": "Coaching akademik devlope “konpetans pou òganize ak jere tan, teknik aprantisaj, ak defann tèt ou”. Fanmi an peye l anplis eskolarite.",
+      "of": "88a6d7ef",
+      "at": [
+        "providence-day:[71].quals.davidson-day.text"
+      ]
+    },
+    {
+      "t": "Academic Coaching lekòl segondè, jiska 3 èdtan pa semèn, gen yon frè anplis eskolarite. ESS devlope “konpetans fonksyon egzekitif” tou.",
+      "of": "62984ec0",
+      "at": [
+        "providence-day:[71].quals.hickory-grove-christian.text"
+      ]
+    },
+    {
+      "t": "Paj lekòl la pa dekri coaching pou fonksyon egzekitif.",
+      "of": "9c461ae2",
+      "at": [
+        "providence-day:[71].quals.providence-day.text"
+      ]
+    },
+    {
+      "t": "Plan akomodasyon",
+      "of": "3750420b",
+      "at": [
+        "providence-day:[72].label"
+      ]
+    },
+    {
+      "t": "Yon plan ekri ki bay lis akomodasyon yon elèv genyen nan klas ak pou tès (tankou plis tan pou fè tès).",
+      "of": "dfbcac88",
+      "at": [
+        "providence-day:[72].note"
+      ]
+    },
+    {
+      "t": "Learning Plan",
+      "of": "083709de",
+      "at": [
+        "providence-day:[72].subs.cannon"
+      ]
+    },
+    {
+      "t": "Student Accommodation Plan",
+      "of": "60abac83",
+      "at": [
+        "providence-day:[72].subs.charlotte-catholic"
+      ]
+    },
+    {
+      "t": "Confidential Academic Plan",
+      "of": "d79ff665",
+      "at": [
+        "providence-day:[72].subs.charlotte-country-day"
+      ]
+    },
+    {
+      "t": "HGCS Accommodations Plan",
+      "of": "a21e2302",
+      "at": [
+        "providence-day:[72].subs.hickory-grove-christian"
+      ]
+    },
+    {
+      "t": "atravè Learning Specialist yo",
+      "of": "4ee058db",
+      "at": [
+        "providence-day:[72].subs.providence-day"
+      ]
+    },
+    {
+      "t": "Espesyalis aprantisaj la ekri yon Learning Plan ki bay lis akomodasyon nan klas ak pou tès, tankou “plis tan pou tès”.",
+      "of": "e9340d5c",
+      "at": [
+        "providence-day:[72].quals.cannon.text"
+      ]
+    },
+    {
+      "t": "Yo anrejistre akomodasyon ki apwouve yo nan yon “Student Accommodation Plan”.",
+      "of": "e6305922",
+      "at": [
+        "providence-day:[72].quals.charlotte-catholic.text"
+      ]
+    },
+    {
+      "t": "Akomodasyon yo soti nan lis lekòl la apwouve, epi yo anrejistre yo nan yon “Confidential Academic Plan (CAP)” tout pwofesè ka wè.",
+      "of": "e3bacb7a",
+      "at": [
+        "providence-day:[72].quals.charlotte-country-day.text"
+      ]
+    },
+    {
+      "t": "Paj lekòl la pa dekri yon plan akomodasyon. Espesyalis aprantisaj yo “ap gen kontak dirèk ak pwofesè klas la”.",
+      "of": "87f0ca8c",
+      "at": [
+        "providence-day:[72].quals.davidson-day.text"
+      ]
+    },
+    {
+      "t": "Yo bati yon HGCS Accommodations Plan apati tès edikasyonèl oswa yon 504/IEP anvan, epi yo revize l chak ane. Li gen yon frè anplis eskolarite.",
+      "of": "079f2e6a",
+      "at": [
+        "providence-day:[72].quals.hickory-grove-christian.text"
+      ]
+    },
+    {
+      "t": "Fanmi yo “ka mande akomodasyon pou tès nan klas ak tès estanda atravè Learning Specialist yo”.",
+      "of": "1609e11f",
+      "at": [
+        "providence-day:[72].quals.providence-day.text"
+      ]
+    },
+    {
+      "t": "Klas sipò nan orè a",
+      "of": "7b86a801",
+      "at": [
+        "providence-day:[73].label"
+      ]
+    },
+    {
+      "t": "Yon klas oswa yon peryòd regilye nan jounen elèv la ki rezève pou sipò aprantisaj.",
+      "of": "726849c1",
+      "at": [
+        "providence-day:[73].note"
+      ]
+    },
+    {
+      "t": "kou opsyonèl Academic Skills",
+      "of": "1d72fb6b",
+      "at": [
+        "providence-day:[73].subs.charlotte-catholic"
+      ]
+    },
+    {
+      "t": "sesyon ki fèt kòm peryòd klas",
+      "of": "c537256f",
+      "at": [
+        "providence-day:[73].subs.charlotte-country-day"
+      ]
+    },
+    {
+      "t": "kou konpetans etid Middle School",
+      "of": "06226b16",
+      "at": [
+        "providence-day:[73].subs.davidson-day"
+      ]
+    },
+    {
+      "t": "HS Instructional Support Class",
+      "of": "c8d0679a",
+      "at": [
+        "providence-day:[73].subs.hickory-grove-christian"
+      ]
+    },
+    {
+      "t": "Pa gen okenn kou sipò aprantisaj nan Upper School Course Catalog 2026-2027 la.",
+      "of": "29a87cfd",
+      "at": [
+        "providence-day:[73].quals.cannon.text"
+      ]
+    },
+    {
+      "t": "Academic Skills se yon kou opsyonèl yon semès pou klas 9–12. Guided Academic Support vini apre, nan klas 10–12.",
+      "of": "b48dd5a5",
+      "at": [
+        "providence-day:[73].quals.charlotte-catholic.text"
+      ]
+    },
+    {
+      "t": "Pa gen klas sipò aprantisaj, men sesyon ki peye yo “se yon pati pèmanan nan orè elèv yo” epi yo “trete yo tankou peryòd klas”.",
+      "of": "2953a622",
+      "at": [
+        "providence-day:[73].quals.charlotte-country-day.text"
+      ]
+    },
+    {
+      "t": "Yo pa dekri okenn klas sipò aprantisaj, men “chak elèv Middle School pran yon kou konpetans etid chak ane”.",
+      "of": "0c4efb51",
+      "at": [
+        "providence-day:[73].quals.davidson-day.text"
+      ]
+    },
+    {
+      "t": "HS Instructional Support Class la fèt 5 peryòd klas pa semèn, dapre orè chak semès. Li gen yon frè anplis eskolarite.",
+      "of": "883f7f93",
+      "at": [
+        "providence-day:[73].quals.hickory-grove-christian.text"
+      ]
+    },
+    {
+      "t": "Paj lekòl la pa dekri yon klas sipò aprantisaj.",
+      "of": "0fe583e8",
+      "at": [
+        "providence-day:[73].quals.providence-day.text"
+      ]
+    },
+    {
+      "t": "Tès pou admisyon",
+      "of": "3e1537ff",
+      "at": [
+        "providence-day:[74].label"
+      ]
+    },
+    {
+      "t": "Tès lekòl la fè kandida yo pase. Sa a se pou admisyon, se pa pou jwenn yon bezwen aprantisaj.",
+      "of": "e9c3f64c",
+      "at": [
+        "providence-day:[74].note"
+      ]
+    },
+    {
+      "t": "High School Placement Test",
+      "of": "b44ab720",
+      "at": [
+        "providence-day:[74].subs.charlotte-catholic"
+      ]
+    },
+    {
+      "t": "depistaj, ISEE",
+      "of": "78ce2411",
+      "at": [
+        "providence-day:[74].subs.charlotte-country-day"
+      ]
+    },
+    {
+      "t": "Gesell, ISEE",
+      "of": "44248aff",
+      "at": [
+        "providence-day:[74].subs.davidson-day"
+      ]
+    },
+    {
+      "t": "WPPSI-IV, WISC-V, ISEE",
+      "of": "42e52f7d",
+      "at": [
+        "providence-day:[74].subs.providence-day"
+      ]
+    },
+    {
+      "t": "Lis verifikasyon admisyon an “ka gen ladan” yon Entrance Evaluation ak yon Readiness Evaluation.",
+      "of": "74877feb",
+      "at": [
+        "providence-day:[74].quals.cannon.text"
+      ]
+    },
+    {
+      "t": "Pou plase elèv 9yèm ane nan kou yo, lekòl la sèvi ak rezilta High School Placement Test, ansanm ak nòt ak dosye middle school yo.",
+      "of": "bb4446c4",
+      "at": [
+        "providence-day:[74].quals.charlotte-catholic.text"
+      ]
+    },
+    {
+      "t": "Yon depistaj estanda yon sikològ fè pou kandida ki pi piti yo, ISEE pou klas 5–12, ak TOEFL pou kandida entènasyonal yo.",
+      "of": "75577f81",
+      "at": [
+        "providence-day:[74].quals.charlotte-country-day.text"
+      ]
+    },
+    {
+      "t": "Gesell Readiness Assessment pou Junior Kindergarten rive 1ye ane, yon evalyasyon lekti ak ISEE lakay pou 2yèm rive 4yèm ane, ak ISEE pou 5yèm rive 12yèm ane.",
+      "of": "49d889e4",
+      "at": [
+        "providence-day:[74].quals.davidson-day.text"
+      ]
+    },
+    {
+      "t": "Biwo Student Services la fikse dat la yon fwa admisyon gen tout fòm obligatwa yo.",
+      "of": "381205a8",
+      "at": [
+        "providence-day:[74].quals.hickory-grove-christian.text"
+      ]
+    },
+    {
+      "t": "WPPSI-IV pou TK rive elèv k ap antre 1ye ane, WISC-V pou klas 2–4, ak ISEE apati klas 5.",
+      "of": "f874c32d",
+      "at": [
+        "providence-day:[74].quals.providence-day.text"
+      ]
+    },
+    {
+      "t": "Akomodasyon pou tès",
+      "of": "c0f1a794",
+      "at": [
+        "providence-day:[75].label"
+      ]
+    },
+    {
+      "t": "Plis tan oswa lòt chanjman sou tès lekòl la, ak èd pou mande College Board ak ACT yo.",
+      "of": "19a2c2f6",
+      "at": [
+        "providence-day:[75].note"
+      ]
+    },
+    {
+      "t": "èd pou College Board ak ACT",
+      "of": "ed3f84ea",
+      "at": [
+        "providence-day:[75].subs.cannon"
+      ]
+    },
+    {
+      "t": "SAT and ACT Special Testing",
+      "of": "d763eb91",
+      "at": [
+        "providence-day:[75].subs.charlotte-catholic"
+      ]
+    },
+    {
+      "t": "demann bay College Board, ACT ak IB",
+      "of": "7e33ac6c",
+      "at": [
+        "providence-day:[75].subs.charlotte-country-day"
+      ]
+    },
+    {
+      "t": "Akomodasyon pou tès fè pati chak Learning Plan. Lè yon plan la “depi omwen kat mwa”, espesyalis aprantisaj la ka ede mande akomodasyon bay College Board ak ACT.",
+      "of": "f6e7876b",
+      "at": [
+        "providence-day:[75].quals.cannon.text"
+      ]
+    },
+    {
+      "t": "SAT and ACT Special Testing “fèt dirèkteman atravè Academic Achievement”.",
+      "of": "bfd5a022",
+      "at": [
+        "providence-day:[75].quals.charlotte-catholic.text"
+      ]
+    },
+    {
+      "t": "Akomodasyon ki apwouve yo gen ladan “Plis tan (50% anplis)” sou tès Country Day. Lekòl la soumèt demann bay College Board, ACT ak IB, men “akomodasyon Country Day yo pa transfere otomatikman”.",
+      "of": "95bf1c4e",
+      "at": [
+        "providence-day:[75].quals.charlotte-country-day.text"
+      ]
+    },
+    {
+      "t": "Paj lekòl la pa dekri akomodasyon pou tès, ni pou ISEE ni pou egzamen lekòl yo.",
+      "of": "674341e7",
+      "at": [
+        "providence-day:[75].quals.davidson-day.text"
+      ]
+    },
+    {
+      "t": "Tès andeyò klas oswa anndan klas ki apwouve gen yon frè anplis eskolarite, dapre kantite matyè.",
+      "of": "8752183d",
+      "at": [
+        "providence-day:[75].quals.hickory-grove-christian.text"
+      ]
+    },
+    {
+      "t": "Fanmi yo mande yo atravè Learning Specialist yo, pou tès nan klas ak tès estanda. Paj yo pa di kiyès ki soumèt demann bay College Board ak ACT.",
+      "of": "097ddb29",
+      "at": [
+        "providence-day:[75].quals.providence-day.text"
+      ]
+    },
+    {
+      "t": "Evalyasyon psikoedikasyonèl",
+      "of": "69f00356",
+      "at": [
+        "providence-day:[76].label"
+      ]
+    },
+    {
+      "t": "Kiyès ki fè tès ki montre kijan yon timoun aprann (yon evalyasyon psikoedikasyonèl).",
+      "of": "750ffed9",
+      "at": [
+        "providence-day:[76].note"
+      ]
+    },
+    {
+      "t": "Fanmi an bay li",
+      "of": "d5fa520d",
+      "at": [
+        "providence-day:[76].values.cannon",
+        "providence-day:[77].values.cannon",
+        "providence-day:[77].values.charlotte-catholic",
+        "providence-day:[77].values.charlotte-country-day",
+        "providence-day:[77].values.hickory-grove-christian"
+      ]
+    },
+    {
+      "t": "Referans deyò",
+      "of": "08130a08",
+      "at": [
+        "providence-day:[76].values.charlotte-catholic",
+        "providence-day:[76].values.charlotte-country-day",
+        "providence-day:[76].values.hickory-grove-christian",
+        "providence-day:[78].values.cannon",
+        "providence-day:[78].values.charlotte-country-day",
+        "providence-day:[80].values.cannon",
+        "providence-day:[80].values.charlotte-catholic",
+        "providence-day:[80].values.charlotte-country-day",
+        "providence-day:[80].values.hickory-grove-christian"
+      ]
+    },
+    {
+      "t": "nan men yon sikològ ki gen lisans",
+      "of": "63ae719b",
+      "at": [
+        "providence-day:[76].subs.cannon"
+      ]
+    },
+    {
+      "t": "yon lis evalyatè deyò",
+      "of": "2398a96c",
+      "at": [
+        "providence-day:[76].subs.charlotte-catholic"
+      ]
+    },
+    {
+      "t": "yon lis founisè lekòl la rekòmande",
+      "of": "c62f6bce",
+      "at": [
+        "providence-day:[76].subs.charlotte-country-day"
+      ]
+    },
+    {
+      "t": "Fanmi yo bay li, nan men “yon sikològ klinik ki gen lisans”. Lekòl la pa di li fè tès anndan lekòl la, ni li pa nonmen founisè.",
+      "of": "d50808ad",
+      "at": [
+        "providence-day:[76].quals.cannon.text"
+      ]
+    },
+    {
+      "t": "Sa fèt andeyò lekòl la. Lekòl la bay fanmi yo yon lis 12 evalyatè, men li pa andose yo.",
+      "of": "f54fc9ec",
+      "at": [
+        "providence-day:[76].quals.charlotte-catholic.text"
+      ]
+    },
+    {
+      "t": "Se founisè deyò ki fè l, epi fanmi an peye. Lekòl la pibliye yon lis founisè li rekòmande, kèk ladan yo aksepte asirans.",
+      "of": "b4faa447",
+      "at": [
+        "providence-day:[76].quals.charlotte-country-day.text"
+      ]
+    },
+    {
+      "t": "Paj lekòl la pa dekri ni tès anndan lekòl la ni yon lis referans.",
+      "of": "5f82d867",
+      "at": [
+        "providence-day:[76].quals.davidson-day.text"
+      ]
+    },
+    {
+      "t": "“Nou ede fanmi yo jwenn founisè tès edikasyonèl, lè sa nesesè.”",
+      "of": "fc7086aa",
+      "at": [
+        "providence-day:[76].quals.hickory-grove-christian.text"
+      ]
+    },
+    {
+      "t": "Lekòl la sèvi elèv “k ap pase evalyasyon psikoedikasyonèl”, men li pa di kiyès ki fè yo.",
+      "of": "088aef0c",
+      "at": [
+        "providence-day:[76].quals.providence-day.text"
+      ]
+    },
+    {
+      "t": "Dokiman pou jwenn sipò",
+      "of": "40ad1582",
+      "at": [
+        "providence-day:[77].label"
+      ]
+    },
+    {
+      "t": "Kisa fanmi an dwe remèt anvan lekòl la bay sipò.",
+      "of": "a5560618",
+      "at": [
+        "providence-day:[77].note"
+      ]
+    },
+    {
+      "t": "yon evalyasyon ki gen mwens pase 3 ane",
+      "of": "a11aff2a",
+      "at": [
+        "providence-day:[77].subs.cannon"
+      ]
+    },
+    {
+      "t": "yon evalyasyon ki gen mwens pase 3 ane ak yon dyagnostik",
+      "of": "0a408fe9",
+      "at": [
+        "providence-day:[77].subs.charlotte-catholic"
+      ]
+    },
+    {
+      "t": "yon evalyasyon psikoedikasyonèl konplè",
+      "of": "bc37ea40",
+      "at": [
+        "providence-day:[77].subs.charlotte-country-day"
+      ]
+    },
+    {
+      "t": "rezilta tès oswa yon IEP/504 aktyèl",
+      "of": "96687e9e",
+      "at": [
+        "providence-day:[77].subs.hickory-grove-christian"
+      ]
+    },
+    {
+      "t": "Yon evalyasyon psikoedikasyonèl konplè ki fèt nan 3 dènye ane yo, ak nòt pa sou-tès ak akomodasyon yo rekòmande.",
+      "of": "a47ce802",
+      "at": [
+        "providence-day:[77].quals.cannon.text"
+      ]
+    },
+    {
+      "t": "Yon evalyasyon psikoedikasyonèl oswa newolojik ki fèt nan twa dènye ane yo, ak yon dyagnostik DSM yon sikològ bay.",
+      "of": "f3be790c",
+      "at": [
+        "providence-day:[77].quals.charlotte-catholic.text"
+      ]
+    },
+    {
+      "t": "Akomodasyon fòmèl yo mande yon evalyasyon psikoedikasyonèl konplè, voye atravè yon fòm an liy ki an sekirite. Sesyon sipò aprantisaj yo pa mande okenn.",
+      "of": "9700b81d",
+      "at": [
+        "providence-day:[77].quals.charlotte-country-day.text"
+      ]
+    },
+    {
+      "t": "Paj lekòl la pa mande okenn dokiman. Fòm demann sant aprantisaj la mande klas elèv la, sèvis yo, objektif yo ak konbyen fwa.",
+      "of": "89c1cb4d",
+      "at": [
+        "providence-day:[77].quals.davidson-day.text"
+      ]
+    },
+    {
+      "t": "Lis verifikasyon admisyon yo mande “rezilta tès edikasyonèl/dyagnostik, IEP/504 aktyèl” si genyen.",
+      "of": "2459db35",
+      "at": [
+        "providence-day:[77].quals.hickory-grove-christian.text"
+      ]
+    },
+    {
+      "t": "Sèvis yo se pou elèv ki gen yon dyagnostik oswa yon evalyasyon k ap fèt, men paj yo pa di kisa pou soumèt ni kilè.",
+      "of": "306db8c2",
+      "at": [
+        "providence-day:[77].quals.providence-day.text"
+      ]
+    },
+    {
+      "t": "Terapi pou pale ak langaj",
+      "of": "b37d3705",
+      "at": [
+        "providence-day:[78].label"
+      ]
+    },
+    {
+      "t": "Terapi lapawòl ak langaj pou elèv ki bezwen l.",
+      "of": "14d593ef",
+      "at": [
+        "providence-day:[78].note"
+      ]
+    },
+    {
+      "t": "terapis sou kontra sou kanpis la; fanmi an peye founisè a",
+      "of": "23abf659",
+      "at": [
+        "providence-day:[78].subs.charlotte-country-day"
+      ]
+    },
+    {
+      "t": "sou kanpis la, atravè yon kontra",
+      "of": "7c885ef1",
+      "at": [
+        "providence-day:[78].subs.davidson-day"
+      ]
+    },
+    {
+      "t": "de terapis sou kontra; Lower School",
+      "of": "2baa6003",
+      "at": [
+        "providence-day:[78].subs.providence-day"
+      ]
+    },
+    {
+      "t": "Espesyalis aprantisaj Lower School la ede fanmi yo “jwenn resous deyò, tankou terapis lapawòl”.",
+      "of": "732b1c0e",
+      "at": [
+        "providence-day:[78].quals.cannon.text"
+      ]
+    },
+    {
+      "t": "Paj lekòl la pa mansyone terapi lapawòl ak langaj.",
+      "of": "37b0827c",
+      "at": [
+        "providence-day:[78].quals.charlotte-catholic.text",
+        "providence-day:[78].quals.hickory-grove-christian.text"
+      ]
+    },
+    {
+      "t": "Terapis sou kontra ka fè depistaj epi bay terapi nan lekòl la. Fanmi an peye founisè a dirèkteman.",
+      "of": "93235df5",
+      "at": [
+        "providence-day:[78].quals.charlotte-country-day.text"
+      ]
+    },
+    {
+      "t": "Atravè yon kontra ak Speech Techniques, youn a youn epi “sou kanpis la pandan jounen lekòl la”. Fanmi an peye anplis eskolarite.",
+      "of": "58a424ec",
+      "at": [
+        "providence-day:[78].quals.davidson-day.text"
+      ]
+    },
+    {
+      "t": "“Kounye a, Providence Day gen kontra ak de terapis lapawòl ak langaj.” Sesyon yo fèt sou kanpis la pou elèv Lower School, epi paran yo peye klinisyen an dirèkteman.",
+      "of": "76185204",
+      "at": [
+        "providence-day:[78].quals.providence-day.text"
+      ]
+    },
+    {
+      "t": "Konsèy ak sipò emosyonèl",
+      "of": "eb1c87aa",
+      "at": [
+        "providence-day:[79].label"
+      ]
+    },
+    {
+      "t": "Konsèy lekòl pou pwoblèm pèsonèl, emosyonèl oswa sosyal.",
+      "of": "4d6ed9e8",
+      "at": [
+        "providence-day:[79].note"
+      ]
+    },
+    {
+      "t": "konsèy kout tèm ak ti gwoup",
+      "of": "d9336c63",
+      "at": [
+        "providence-day:[79].subs.cannon"
+      ]
+    },
+    {
+      "t": "menm konseye a pou tout kat ane yo",
+      "of": "51e7e1af",
+      "at": [
+        "providence-day:[79].subs.charlotte-catholic"
+      ]
+    },
+    {
+      "t": "de konseye nan chak divizyon",
+      "of": "f672d7e7",
+      "at": [
+        "providence-day:[79].subs.charlotte-country-day",
+        "providence-day:[79].subs.providence-day"
+      ]
+    },
+    {
+      "t": "ekip byennèt ki baze sou lafwa",
+      "of": "ece63cc1",
+      "at": [
+        "providence-day:[79].subs.hickory-grove-christian"
+      ]
+    },
+    {
+      "t": "Senk konseye lekòl bay leson byennèt, ti rankont swivi, “sesyon konsèy endividyèl kout tèm” ak ti gwoup.",
+      "of": "f402dada",
+      "at": [
+        "providence-day:[79].quals.cannon.text"
+      ]
+    },
+    {
+      "t": "Senk konseye lekòl, yo asiyen dapre siyati elèv la epi yo rete avè l pou tout kat ane yo, ede ak “pwoblèm pèsonèl, emosyonèl oswa sosyal”.",
+      "of": "d0d388f0",
+      "at": [
+        "providence-day:[79].quals.charlotte-catholic.text"
+      ]
+    },
+    {
+      "t": "Sis konseye lekòl, de nan chak divizyon. Konseye Lower School yo voye fanmi yo bay “ekspè deyò lè sa apwopriye”.",
+      "of": "55e8f02e",
+      "at": [
+        "providence-day:[79].quals.charlotte-country-day.text"
+      ]
+    },
+    {
+      "t": "Anyè estaf la gen yon Konseye Lower School ak yon Konseye Middle School ak Upper School.",
+      "of": "2db87016",
+      "at": [
+        "providence-day:[79].quals.davidson-day.text"
+      ]
+    },
+    {
+      "t": "Ekip byennèt la ofri “konsèy biblik atravè mantora ak fòmasyon disip, gwoup sipò ant kanmarad”. Li apa de ESS, epi lekòl la pa dekri l kòm klinik.",
+      "of": "41318478",
+      "at": [
+        "providence-day:[79].quals.hickory-grove-christian.text"
+      ]
+    },
+    {
+      "t": "De konseye lekòl nan chak divizyon ofri “sèvis konsèy dirèk”.",
+      "of": "1da80644",
+      "at": [
+        "providence-day:[79].quals.providence-day.text"
+      ]
+    },
+    {
+      "t": "Resous pou kriz",
+      "of": "e074ef65",
+      "at": [
+        "providence-day:[80].label"
+      ]
+    },
+    {
+      "t": "Liy kriz oswa yon paj kriz lekòl la pibliye.",
+      "of": "4852a50f",
+      "at": [
+        "providence-day:[80].note"
+      ]
+    },
+    {
+      "t": "yon paj resous pou kriz",
+      "of": "0e4cbca3",
+      "at": [
+        "providence-day:[80].subs.cannon",
+        "providence-day:[80].subs.hickory-grove-christian"
+      ]
+    },
+    {
+      "t": "yon paj kriz",
+      "of": "862731f4",
+      "at": [
+        "providence-day:[80].subs.charlotte-catholic"
+      ]
+    },
+    {
+      "t": "liy kriz sou paj Health Services la",
+      "of": "3ea28e6c",
+      "at": [
+        "providence-day:[80].subs.charlotte-country-day"
+      ]
+    },
+    {
+      "t": "Yon paj Mental Health and Crisis Resources bay 988 Suicide and Crisis Lifeline ak NC Peer Warmline.",
+      "of": "95027848",
+      "at": [
+        "providence-day:[80].quals.cannon.text"
+      ]
+    },
+    {
+      "t": "Paj kriz lekòl la bay 988 Suicide & Crisis Lifeline ak North Carolina Peer Warmline.",
+      "of": "117ec36d",
+      "at": [
+        "providence-day:[80].quals.charlotte-catholic.text"
+      ]
+    },
+    {
+      "t": "Paj Health Services la gen lyen pou 988 Suicide & Crisis Lifeline, Crisis Text Line ak NC Peer Warmline.",
+      "of": "a2b143a6",
+      "at": [
+        "providence-day:[80].quals.charlotte-country-day.text"
+      ]
+    },
+    {
+      "t": "Paj lekòl la pa pibliye okenn resous pou kriz.",
+      "of": "9992bc70",
+      "at": [
+        "providence-day:[80].quals.davidson-day.text"
+      ]
+    },
+    {
+      "t": "Yon paj Mental Health & Crisis Resources bay 988 Suicide & Crisis Lifeline ak NC Peer Warmline.",
+      "of": "91495fc0",
+      "at": [
+        "providence-day:[80].quals.hickory-grove-christian.text"
+      ]
+    },
+    {
+      "t": "Paj lekòl la pa bay okenn liy kriz. Konseye lekòl yo gen fòmasyon nan “prevansyon ak entèvansyon nan kriz”.",
+      "of": "719ebc02",
+      "at": [
+        "providence-day:[80].quals.providence-day.text"
+      ]
+    },
+    {
+      "t": "Enfimyè lekòl",
+      "of": "cf02f710",
+      "at": [
+        "providence-day:[81].label"
+      ]
+    },
+    {
+      "t": "Yon enfimyè sou kanpis la pandan jounen lekòl la.",
+      "of": "a4bc3343",
+      "at": [
+        "providence-day:[81].note"
+      ]
+    },
+    {
+      "t": "de enfimyè aplentan sou chak kanpis",
+      "of": "fc68ae61",
+      "at": [
+        "providence-day:[81].subs.charlotte-country-day"
+      ]
+    },
+    {
+      "t": "Yon Enfimyè Lekòl an Chèf ak yon Enfimyè Lekòl nan anyè estaf la.",
+      "of": "aed15d04",
+      "at": [
+        "providence-day:[81].quals.cannon.text"
+      ]
+    },
+    {
+      "t": "Yon enfimyè an chèf, ki dirije sèvis sante elèv pou lekòl MACS yo, ak de manm estaf sante.",
+      "of": "25ca0994",
+      "at": [
+        "providence-day:[81].quals.charlotte-catholic.text"
+      ]
+    },
+    {
+      "t": "“De enfimyè aplentan sou chak kanpis.”",
+      "of": "275ef46e",
+      "at": [
+        "providence-day:[81].quals.charlotte-country-day.text"
+      ]
+    },
+    {
+      "t": "Yon Enfimyè Lekòl nan anyè estaf la.",
+      "of": "9dd19015",
+      "at": [
+        "providence-day:[81].quals.davidson-day.text"
+      ]
+    },
+    {
+      "t": "Paj lekòl la pa nonmen okenn enfimyè lekòl.",
+      "of": "55b1afd3",
+      "at": [
+        "providence-day:[81].quals.hickory-grove-christian.text"
+      ]
+    },
+    {
+      "t": "Enfimyè Health Room yo disponib de 7:45 a.m. rive 3:45 p.m., lendi rive vandredi. Extended Day gen pwòp enfimyè pa li.",
+      "of": "c64dfadf",
+      "at": [
+        "providence-day:[81].quals.providence-day.text"
       ]
     }
   ]

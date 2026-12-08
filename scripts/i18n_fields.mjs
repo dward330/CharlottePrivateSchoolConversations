@@ -512,6 +512,12 @@ export const PATH_OVERRIDES = new Map([
   // tooltip Compare composes from chrome keys (compare.ncAdmitTip*, compare.cupTipKind
   // and sports.cup.what*), never display text.
   ['rowTip', false],
+  // `group` (metricValues.ts, plan `lscompare`) — an ENUM ('academicSupport' |
+  // 'testingEvaluation' | 'therapy' | 'wellnessHealth') naming the Compare
+  // sub-heading a row sits under; the label is chrome (compare.groups.*).
+  // Anchored to the root array (`[].group`): a bare `group` would also pin
+  // international-travel's `trips[].group`, which is prose.
+  ['[].group', false],
   ['quals.davidson-day.kind', false],
   ['quals.carmel-christian.kind', false],
   ['quals.hickory-grove-christian.kind', false],

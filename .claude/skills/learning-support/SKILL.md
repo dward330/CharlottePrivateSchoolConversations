@@ -60,8 +60,14 @@ Their shape, tone and depth are the model; their facts are not.
   row is `EXCLUDED` and stays out of the matrix.
 - **No student is named**, including in research files. Staff are named as the school
   names them.
-- **Compare stays off** for this area (`COMPARE_DEFERRED_TOPICS`) until the user says
-  otherwise.
+- **Compare: a new school owes its sixteen cells** (plan `lscompare`, 2026-12-07). The
+  area is on Compare as sixteen `ls-*` rows. The plan this skill hands to `/plan` must
+  draft the new school's sixteen cells from its cards: each service cell is the card code
+  as a word, Named staff is the staff count, School counselors is the counselors tile, and
+  the fee row is Yes or None listed. **No fee amount, ever**, in a cell, sub-line or
+  tooltip. `npm run check:lsrows` fails the build until the cells exist and match, and
+  Phase 2 re-splices `metric-values` for the new units. "This school only" governs the
+  school page; Compare is the one side-by-side view.
 
 ## Mode detection
 

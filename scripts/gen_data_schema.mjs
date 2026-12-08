@@ -233,8 +233,11 @@ const STRUCTURED = [
   // On Compare since 2026-10-26 through five compareOnly `travel-*` rows; its
   // stat strip is still the topic's own data, never VALUE_METRICS.
   { topic: 'international-travel', file: 'internationalTravel.ts', reg: 'INTERNATIONAL_TRAVEL_CARDS', root: 'InternationalTravelProgram', dir: 'internationalTravel' },
-  // Kept off Compare by COMPARE_DEFERRED_TOPICS (src/lib/manifest.ts), with
-  // Read Reviews.
+  // On Compare since 2026-12-07 (plan `lscompare`) through sixteen compareOnly
+  // `ls-*` rows in five groups, opening on the schools that hold the area
+  // (COMPARE_HOLDER_DEFAULT_TOPICS), no fee amounts, gated by check:lsrows. Its
+  // rows are out of the /add-school row floor (FLOOR_EXCLUDED_TOPICS); the area
+  // stays in the area floor.
   { topic: 'learning-support', file: 'learningSupport.ts', reg: 'LEARNING_SUPPORT_CARDS', root: 'LearningSupportProgram', dir: 'learningSupport' },
   // On Compare since 2026-11-30 (plan `faithcompare`) through eleven
   // compareOnly `faith-*` rows, opening on the schools that hold the area
@@ -871,6 +874,22 @@ for (const s of STRUCTURED) {
     w('comes only from the school\'s own directory, never from a name pattern. A person on')
     w('the Therapy card goes in `therapy.people`, not only in `therapy.note`.')
     w()
+    w('**On Compare (plan `lscompare`, 2026-12-07), the topic opens on the schools that hold')
+    w('the area** (`COMPARE_HOLDER_DEFAULT_TOPICS` in `src/lib/manifest.ts`); the picker still')
+    w('offers every high school. Its sixteen `ls-*` rows are `compareOnly` and sit under five')
+    w('headings (Key stats, then the `group` values `academicSupport`, `testingEvaluation`,')
+    w('`therapy`, `wellnessHealth`). Every cell restates a card: a service row is the card')
+    w('code as a word (IH `Included`, IH_FEE `Extra fee`, RF `Referred out`, REQUIRED')
+    w('`Family provides`, NS `Not stated`, EXCLUDED `Not offered`), Named staff is')
+    w('`staff.people.length`, School counselors is the `/counselors/i` stat tile, and the fee')
+    w('row is `Yes` iff any service, therapy item or testing entry is IH_FEE. **No fee amount')
+    w('ever reaches a Compare cell, sub-line or tooltip**: amounts stay on the school page.')
+    w('The two count rows tint the highest value; the service rows (`compareAs: \'included\'`)')
+    w('tint `Included` where a row mixes it with `Extra fee`. A new school needs its sixteen')
+    w('cells, and `npm run check:lsrows` (in the build) fails until they exist. The rows are out')
+    w('of the `/add-school` row floor (`FLOOR_EXCLUDED_TOPICS`); the area still counts. The')
+    w('area\'s "this school only" rule governs the school page, which never compares.')
+    w()
   }
   if (s.topic === 'faith-spiritual-life') {
     // Standing rules from plan `faithlife` (2026-11-26, Charlotte Christian
@@ -1281,7 +1300,7 @@ w()
   w('**The flag is `hasHighSchool: false`** in `src/data/brands.ts`. It drives the')
   w('Compare exclusion (`comparableSchools` in `src/lib/manifest.ts`) and, through it,')
   w('the Compare topic list (`comparableTopics`, same file; it also drops the editorially')
-  w('deferred `COMPARE_DEFERRED_TOPICS`, today Learning Support and Read Reviews) — and nothing else')
+  w('deferred `COMPARE_DEFERRED_TOPICS`, today Read Reviews alone) — and nothing else')
   w('automatically. Every rule below is a research and authoring decision.')
   w()
   w('**One widening:** on a topic in `COMPARE_K8_TOPICS` (Faith & Spiritual Life, plan')
@@ -1290,7 +1309,8 @@ w()
   w('no other topic (`compareSchoolsFor` in `src/lib/manifest.ts`). Those rows (chapel, camps,')
   w('after-school care, tuition, aid) have meaning for a K-8 school. It is offered in the picker')
   w('but is not in the default selection, except on Faith, which opens on its holders')
-  w('(`COMPARE_HOLDER_DEFAULT_TOPICS`). Its own page shows a "Compare on …" button on each of')
+  w('(`COMPARE_HOLDER_DEFAULT_TOPICS`; Learning Support opens on its holders too, all high')
+  w('schools). Its own page shows a "Compare on …" button on each of')
   w('these topics it holds, opening the six default schools plus itself.')
   w()
   w('**A K-8 school holding Summer, After School or Financial Aid fills those rows** in')
@@ -1315,7 +1335,7 @@ w()
   w('|---|---|---|')
   w(`| Research areas | up to ${topics.length - 1} of ${topics.length}, or ${topics.length - 2} for a school that is not faith-based (only a faith-based school holds Faith & Spiritual Life) | **up to ${topics.length - 1} of ${topics.length}, or ${topics.length - 2} if not faith-based** — the same ceiling, but College Support swaps for High School Placement |`)
   w('| Compare page | a column | **excluded**, with four exceptions — no button, no column and no `metricValues.ts` rows on every topic but Faith & Spiritual Life, Summer Programs, After School and Financial Aid & Tuition (`COMPARE_K8_TOPICS`), where a K-8 school that holds the area is a column with its own button and cells (plans `faithcompare`, `k8compare`) |')
-  w('| Compare topics | every area it researches | an area held **only** by K-8 schools (today High School Placement) gets **no Compare topic pill and no home "What you can compare" cell** — derived by `comparableTopics` in `src/lib/manifest.ts`, never a hardcoded slug. Learning Support is likewise off Compare for every school, but as an editorial deferral (`COMPARE_DEFERRED_TOPICS`, with Read Reviews; International Travel left the list when it joined Compare 2026-10-26, Faith & Spiritual Life on 2026-11-30), not a data absence. A K-8 school that holds Faith & Spiritual Life, Summer Programs, After School or Financial Aid & Tuition **is** a column on that topic |')
+  w('| Compare topics | every area it researches | an area held **only** by K-8 schools (today High School Placement) gets **no Compare topic pill and no home "What you can compare" cell** — derived by `comparableTopics` in `src/lib/manifest.ts`, never a hardcoded slug. Read Reviews is likewise off Compare for every school, but as an editorial deferral (`COMPARE_DEFERRED_TOPICS`; International Travel left the list when it joined Compare 2026-10-26, Faith & Spiritual Life on 2026-11-30, Learning Support on 2026-12-07), not a data absence. A K-8 school that holds Faith & Spiritual Life, Summer Programs, After School or Financial Aid & Tuition **is** a column on that topic |')
   w(`| Sports cards | up to ${sportsAll} | **up to ${sportsAll - K8_SPORTS_DROPPED.length}** — the ${K8_SPORTS_DROPPED.length} college-bound ones do not apply |`)
   w(`| College Support | ${nCards('college-support')} cards | **none** |`)
   w(`| High School Placement | none | **up to ${nCards('high-school-placement')} cards** |`)
