@@ -810,3 +810,11 @@ The user approved the English and asked for Phase 2 only. Built as planned, with
   - The `app-css/` chunks were byte-identical and were not re-written.
   - *As Built - Index.md* gained the row and a refresh paragraph.
   - `design-sync.md` gained the capture command and an inventory row.
+
+### After merge (2026-12-08): the default selection
+
+The user asked that Admissions on Compare open on the same default as College Support. So
+`COMPARE_ALL_DEFAULT_TOPICS` is gone, and Admissions now opens on `COMPARE_DEFAULT_SCHOOLS`
+(the six) on Compare, Home and each school page's Compare button. The picker still offers all
+13 schools. `Home.dc.html` was re-captured at `c946a0ce` and verified. The *Compare Schools -
+Admissions* capture still shows all 13 selected, which is a valid view of the page.

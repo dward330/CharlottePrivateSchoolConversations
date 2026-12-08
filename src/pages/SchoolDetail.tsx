@@ -743,7 +743,7 @@ export function SchoolDetail({ slug }: { slug: string }) {
      `k8compare`): opening Compare without the school you came from would be a
      broken promise. */
   const compareSlugsFor = (topicSlug: string) => {
-    // Holder-default topics, and Admissions on all 13 (plan `admissionscompare`).
+    // Holder-default topics open on their holders.
     if (hasTopicDefault(topicSlug)) return compareDefaultSlugsFor(topicSlug)
     if (comparable) return compareSlugs
     return compareSchoolsFor(topicSlug)

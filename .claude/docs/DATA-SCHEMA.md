@@ -974,9 +974,9 @@ Root type `AdmissionsProgram` · registry `ADMISSIONS_CARDS` · `src/data/admiss
 |---|---|---|
 | `guide` | Grade-by-Grade Application Guide — TK/K · 1–5 · 6–12 | Which steps, which deadlines, and which test for my child? |
 
-**On Compare (plan `admissionscompare`, 2026-12-08), the topic opens on all 13 schools**
-(`COMPARE_ALL_DEFAULT_TOPICS` in `src/lib/manifest.ts`), K-8 schools included
-(`COMPARE_K8_TOPICS`). Its nineteen `adm-*` rows are `compareOnly`, `textValues` and
+**On Compare (plan `admissionscompare`, 2026-12-08), the topic has cells for all 13 schools**
+and opens on the six default schools, like College Support (user, 2026-12-08). The picker
+offers all 13, K-8 schools included (`COMPARE_K8_TOPICS`). Its nineteen `adm-*` rows are `compareOnly`, `textValues` and
 `noLead`, and sit under five headings with no Key stats heading: Key dates · <cycle> entry
 (`keyDates`: deadline and decision for TK/JK, K, 6th and 9th grade), What it costs to apply
 (`applyCosts`), Testing (`admTesting`), Visit, interview and references (`visitReferences`)
@@ -1958,9 +1958,8 @@ no other topic (`compareSchoolsFor` in `src/lib/manifest.ts`). Those rows (chape
 after-school care, tuition, aid, deadlines and tests) have meaning for a K-8 school. It is
 offered in the picker but is not in the default selection, except on Faith, which opens on
 its holders (`COMPARE_HOLDER_DEFAULT_TOPICS`; Learning Support opens on its holders too, all
-high schools), and Admissions, which opens on all 13 (`COMPARE_ALL_DEFAULT_TOPICS`). Its own
-page shows a "Compare on …" button on each of these topics it holds, opening the six default
-schools plus itself (on Faith and Admissions, that topic's own default).
+high schools). Its own page shows a "Compare on …" button on each of these topics it holds,
+opening the six default schools plus itself (on Faith, that topic's own default).
 
 **A K-8 school holding Summer, After School or Financial Aid fills those rows** in
 `src/data/metricValues.ts`, the same as any school (the values also become its stat tiles).

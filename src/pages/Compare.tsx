@@ -468,8 +468,8 @@ export function Compare({ topic, schools }: Props) {
      the PreK-8 schools that hold a COMPARE_K8_TOPICS topic (plans
      `faithcompare`, `k8compare`, `admissionscompare`); the default is the
      general one on every topic but a holder-default one (Faith & Spiritual
-     Life, Learning Support), which opens on the schools that hold it, and an
-     all-default one (Admissions), which opens on every school it offers. */
+     Life, Learning Support), which opens on the schools that hold it.
+     Admissions opens on the general default, like College Support. */
   const pickable = compareSchoolsFor(activeTopic)
   const topicDefault = compareDefaultSlugsFor(activeTopic)
   const wanted = cleared ? [] : schools.length ? schools : topicDefault
