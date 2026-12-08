@@ -202,21 +202,15 @@ export const COMPARE_K8_TOPICS: ReadonlySet<string> = new Set([
 ])
 
 /**
- * Compare topics that open on EVERY school the topic's picker offers
- * (`compareSchoolsFor`), not on the six defaults or on the holders (plan
- * `admissionscompare`, user 2026-12-08). Admissions has Compare cells for all
- * 13 schools, but only 8 hold the research area, so holder-default would hide
- * the five whose cells come from `source-material/admissions/_compare/`.
- */
-export const COMPARE_ALL_DEFAULT_TOPICS: ReadonlySet<string> = new Set(['admissions'])
-
-/**
- * Does this topic have its own default selection (holders, or every school)?
+ * Does this topic have its own default selection (its holders)? Admissions
+ * does not: it opens on the six default schools, the same as College Support
+ * (user, 2026-12-08, replacing the all-13 default plan `admissionscompare`
+ * shipped with). Its picker still offers all 13 (COMPARE_K8_TOPICS).
  * A link into such a topic passes `compareDefaultSlugsFor(topic)` rather than
  * the standing six-school peer set.
  */
 export function hasTopicDefault(topicSlug: string): boolean {
-  return COMPARE_HOLDER_DEFAULT_TOPICS.has(topicSlug) || COMPARE_ALL_DEFAULT_TOPICS.has(topicSlug)
+  return COMPARE_HOLDER_DEFAULT_TOPICS.has(topicSlug)
 }
 
 export type { Division }
@@ -262,15 +256,11 @@ export function compareSchoolsFor(topicSlug: string | null): School[] {
 
 /**
  * The default selection on a topic: its holders for a holder-default topic,
- * every school its picker offers for an all-default topic, otherwise the
- * comparable schools named in COMPARE_DEFAULT_SCHOOLS.
+ * otherwise the comparable schools named in COMPARE_DEFAULT_SCHOOLS.
  */
 export function compareDefaultSlugsFor(topicSlug: string | null): string[] {
   if (topicSlug && COMPARE_HOLDER_DEFAULT_TOPICS.has(topicSlug)) {
     return topicHolders(topicSlug).map((s) => s.slug)
-  }
-  if (topicSlug && COMPARE_ALL_DEFAULT_TOPICS.has(topicSlug)) {
-    return compareSchoolsFor(topicSlug).map((s) => s.slug)
   }
   return comparableSchools.map((s) => s.slug).filter((s) => COMPARE_DEFAULT_SCHOOLS.includes(s))
 }

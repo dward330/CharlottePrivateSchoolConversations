@@ -226,8 +226,8 @@ const STRUCTURED = [
   { topic: 'after-school', file: 'afterSchool.ts', reg: 'AFTER_SCHOOL_CARDS', root: 'AfterSchoolProgram', dir: 'afterSchoolPrograms' },
   { topic: 'summer-programs', file: 'summerPrograms.ts', reg: 'SUMMER_CARDS', root: 'SummerProgram', dir: 'summer' },
   // On Compare since 2026-12-08 (plan `admissionscompare`) through nineteen
-  // compareOnly `adm-*` rows in five groups for all 13 schools, opening on every
-  // school (COMPARE_ALL_DEFAULT_TOPICS), K-8 schools included (COMPARE_K8_TOPICS),
+  // compareOnly `adm-*` rows in five groups for all 13 schools, opening on the six
+  // default schools like College Support, K-8 schools offered (COMPARE_K8_TOPICS),
   // gated by check:admrows. Rows out of the row floor; the area stays in the area floor.
   { topic: 'admissions', file: 'admissionsPrograms.ts', reg: 'ADMISSIONS_CARDS', root: 'AdmissionsProgram', dir: 'admissionsPrograms' },
   // The K-8 analogue of college-support, and the ONLY area a K-8 school has
@@ -903,9 +903,9 @@ for (const s of STRUCTURED) {
   }
   if (s.topic === 'admissions') {
     // Plan `admissionscompare` (2026-12-08, user-approved design).
-    w('**On Compare (plan `admissionscompare`, 2026-12-08), the topic opens on all 13 schools**')
-    w('(`COMPARE_ALL_DEFAULT_TOPICS` in `src/lib/manifest.ts`), K-8 schools included')
-    w('(`COMPARE_K8_TOPICS`). Its nineteen `adm-*` rows are `compareOnly`, `textValues` and')
+    w('**On Compare (plan `admissionscompare`, 2026-12-08), the topic has cells for all 13 schools**')
+    w('and opens on the six default schools, like College Support (user, 2026-12-08). The picker')
+    w('offers all 13, K-8 schools included (`COMPARE_K8_TOPICS`). Its nineteen `adm-*` rows are `compareOnly`, `textValues` and')
     w('`noLead`, and sit under five headings with no Key stats heading: Key dates · <cycle> entry')
     w('(`keyDates`: deadline and decision for TK/JK, K, 6th and 9th grade), What it costs to apply')
     w('(`applyCosts`), Testing (`admTesting`), Visit, interview and references (`visitReferences`)')
@@ -1347,9 +1347,8 @@ w()
   w('after-school care, tuition, aid, deadlines and tests) have meaning for a K-8 school. It is')
   w('offered in the picker but is not in the default selection, except on Faith, which opens on')
   w('its holders (`COMPARE_HOLDER_DEFAULT_TOPICS`; Learning Support opens on its holders too, all')
-  w('high schools), and Admissions, which opens on all 13 (`COMPARE_ALL_DEFAULT_TOPICS`). Its own')
-  w('page shows a "Compare on …" button on each of these topics it holds, opening the six default')
-  w('schools plus itself (on Faith and Admissions, that topic\'s own default).')
+  w('high schools). Its own page shows a "Compare on …" button on each of these topics it holds,')
+  w('opening the six default schools plus itself (on Faith, that topic\'s own default).')
   w()
   w('**A K-8 school holding Summer, After School or Financial Aid fills those rows** in')
   w('`src/data/metricValues.ts`, the same as any school (the values also become its stat tiles).')

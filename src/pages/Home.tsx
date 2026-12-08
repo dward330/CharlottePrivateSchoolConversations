@@ -28,8 +28,8 @@ export function Home() {
      rather than crashing. */
   const compareSlugs = schools.map((s) => s.slug).filter((s) => COMPARE_DEFAULT_SCHOOLS.includes(s))
   /* A topic with its own default opens on it instead: a holder-default topic
-     (Faith & Spiritual Life, plan `faithcompare`) on the schools that hold it,
-     and Admissions on all 13 (plan `admissionscompare`). */
+     (Faith & Spiritual Life, plan `faithcompare`) on the schools that hold it.
+     Admissions opens on the six, like College Support. */
   const cellSlugs = (topicSlug: string) =>
     hasTopicDefault(topicSlug) ? compareDefaultSlugsFor(topicSlug) : compareSlugs
   /* Every cell in this grid links into Compare, so it leads with the same topic
