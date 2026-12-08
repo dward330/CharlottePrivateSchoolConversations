@@ -6,14 +6,17 @@
 // tour. Every card is optional per school.
 //
 // From the Claude Design handoff "Learning Support Section Redesign"
-// (2026-10-20), built first for Hickory Grove Christian. Kept OFF Compare — see
-// COMPARE_DEFERRED_TOPICS in src/lib/manifest.ts — so the stat strip is the
-// topic's own `stats`, never VALUE_METRICS rows.
+// (2026-10-20), built first for Hickory Grove Christian. The stat strip is the
+// topic's own `stats`, never VALUE_METRICS rows. On Compare since 2026-12-07
+// (plan `lscompare`) through sixteen compareOnly `ls-*` rows in metricValues.ts
+// that restate these cards without any fee amount; `check:lsrows` holds them
+// to the cards, so a new school needs its sixteen cells.
 //
 // The rules that shape every type below (see ./learningSupport/README.md):
 //
 //  - THIS SCHOOL ONLY. No cohort comparisons, no state-funding (ESA+ /
 //    Opportunity Scholarship) content, no public-district evaluation route.
+//    The rule governs the school page; Compare is the one side-by-side view.
 //  - A GAP IS SHOWN, NEVER BLANK. A service the school's pages do not mention
 //    carries the code 'NS' and renders a dashed NOT STATED chip — a blank cell
 //    reads as "not offered", which is a different (and unsupported) claim.

@@ -55,8 +55,13 @@ function readManifest() {
  * faith-based school can hold its eleven rows, so a non-religious candidate
  * must not be marked down for lacking them — the same reason the area is in
  * FLOOR_EXCLUDED_AREAS.
+ *
+ * Learning Support & Student Services joined 2026-12-07 (plan `lscompare`):
+ * only 6 of 13 schools hold the area, so its sixteen rows are not counted.
+ * The AREA still counts toward the area floor (it is not in
+ * FLOOR_EXCLUDED_AREAS).
  */
-const FLOOR_EXCLUDED_TOPICS = new Set(['international-travel', 'faith-spiritual-life'])
+const FLOOR_EXCLUDED_TOPICS = new Set(['international-travel', 'faith-spiritual-life', 'learning-support'])
 
 /**
  * Individual Compare rows left out of the floor. The user decided 2026-11-01

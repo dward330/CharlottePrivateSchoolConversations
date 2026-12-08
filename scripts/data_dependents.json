@@ -71,6 +71,21 @@
       ]
     },
     {
+      "id": "learning-support",
+      "title": "Learning Support & Student Services cards (Services, Who You'll Work With, stat tiles, Therapy, Testing)",
+      "triggers": [
+        "src/data/learningSupport/**",
+        "source-material/learning-support/**"
+      ],
+      "review": [
+        { "file": "src/data/metricValues.ts", "field": "the sixteen ls-* Compare rows: values, subs and quals for the school", "why": "typed restatements of the Learning Support cards (plan lscompare); check:lsrows ties each service cell to its card code, the staff count, the counselors tile and the IH_FEE rule, and forbids any fee amount" },
+        { "file": "src/data/overlays/metric-values.<lang>.json", "field": "changed ls-* units", "why": "translation (Phase 2): re-splice by stamp" }
+      ],
+      "commands": [
+        "npm run check:lsrows"
+      ]
+    },
+    {
       "id": "nc-admissions",
       "title": "Top 6 NC admit rates (UNC System dashboard)",
       "triggers": [

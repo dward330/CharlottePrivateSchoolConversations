@@ -597,7 +597,7 @@ export function printScope(scope, { prefix = '' } = {}) {
 // Only the holder-default set needs a mirror. The K-8 widening (COMPARE_K8_TOPICS,
 // plan k8compare) needs none: on a non-holder topic `?schools=` already passes
 // every roster slug, and Compare keeps the ones that topic's picker offers.
-const HOLDER_DEFAULT_COMPARE = new Set(['faith-spiritual-life'])
+const HOLDER_DEFAULT_COMPARE = new Set(['faith-spiritual-life', 'learning-support'])
 
 export function planVisits(scope, { base, lang, slugs, compareTopics, bands }) {
   if (!(bands instanceof Map)) throw new Error('planVisits: bands is the Map from checklistBands()')
@@ -673,7 +673,7 @@ export function scopeFlags(args) {
 if (process.argv[1] && fileURLToPath(import.meta.url) === process.argv[1]) {
   const args = process.argv.slice(2)
   const { since, repo } = scopeFlags(args)
-  const ALL_COMPARE = ['financial-aid-tuition', 'admissions', 'after-school', 'summer-programs', 'college-support', 'faith-spiritual-life']
+  const ALL_COMPARE = ['financial-aid-tuition', 'admissions', 'after-school', 'summer-programs', 'college-support', 'faith-spiritual-life', 'learning-support']
   const scope = await resolveScope({ since, repo, compareTopics: ALL_COMPARE })
   if (args.includes('--json')) {
     console.log(JSON.stringify({ ...scope,

@@ -128,8 +128,10 @@ export function topicsForSchool(schoolSlug: string): Topic[] {
 // Faith & Spiritual Life was deferred 2026-11-26 and moved onto Compare by plan
 // `faithcompare` (2026-11-30), opening on the schools that hold it (see
 // COMPARE_HOLDER_DEFAULT_TOPICS below).
+// Learning Support & Student Services moved onto Compare 2026-12-07 (plan
+// `lscompare`), also opening on the schools that hold it. Read Reviews alone
+// stays deferred.
 export const COMPARE_DEFERRED_TOPICS: ReadonlySet<string> = new Set([
-  'learning-support',
   'read-reviews',
 ])
 
@@ -163,8 +165,14 @@ export const comparableTopics: Topic[] = topics.filter(
  * Spiritual Life is held only by faith-based schools, so the general default
  * would open on columns that are all "N/A". The default is derived from the
  * research, never typed: a seventh faith school joins it with no code change.
+ *
+ * Learning Support & Student Services joined 2026-12-07 (plan `lscompare`):
+ * six of the eleven Compare high schools hold it, so it opens on those six.
  */
-export const COMPARE_HOLDER_DEFAULT_TOPICS: ReadonlySet<string> = new Set(['faith-spiritual-life'])
+export const COMPARE_HOLDER_DEFAULT_TOPICS: ReadonlySet<string> = new Set([
+  'faith-spiritual-life',
+  'learning-support',
+])
 
 /**
  * Compare topics on which a PreK-8 school that holds the topic joins the

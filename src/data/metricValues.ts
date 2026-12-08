@@ -116,10 +116,26 @@ export type ValueMetric = {
    * ranked on its midpoint so it competes against the plain numbers beside it
    * instead of concatenating into 4550.
    *
+   * `'included'` ranks a service row by WHO PAYS (plan `lscompare`, user
+   * 2026-12-07): `Included` and `None listed` rank 1, `Extra fee` and `Yes`
+   * rank 0, and every other value (`Referred out`, `Family provides`,
+   * `Not stated`, `Not offered`) is unranked. So only a row that mixes the two
+   * tints, and it tints the cells where the service comes with tuition. It
+   * shows cost, not program quality.
+   *
    * All of these rank on the English source, never the rendered cell — see
    * `englishValueOf` for why.
    */
-  compareAs?: 'span' | 'sum' | 'fraction' | 'range-width' | 'range-start' | 'range-mid'
+  compareAs?: 'span' | 'sum' | 'fraction' | 'range-width' | 'range-start' | 'range-mid' | 'included'
+  /**
+   * The sub-heading this row sits under on Compare (plan `lscompare`). A row
+   * with no group sits under Key stats, so every topic whose rows carry none
+   * renders exactly one Key stats heading, as before. A new heading starts
+   * wherever the group changes. The first value row of a topic must have no
+   * group, so the table opens on Key stats. The label is chrome
+   * (`compare.groups.*`), never data.
+   */
+  group?: 'academicSupport' | 'testingEvaluation' | 'therapy' | 'wellnessHealth'
   /** Optional per-school provenance. Only cells needing a caveat appear here. */
   quals?: Record<string, CellQual>
   /**
@@ -3607,6 +3623,796 @@ export const VALUE_METRICS: ValueMetric[] = [
       'trinity-episcopal': {
         kind: 'scope',
         text: 'The school’s pages name no sponsoring parish or diocese. Financial aid is “based on demonstrated need”.',
+      },
+    },
+  },
+  /*
+   * Learning Support & Student Services (plan `lscompare`, approved 2026-12-07).
+   * Every cell restates src/data/learningSupport/<slug>.ts and is held to it by
+   * `check:lsrows`. No fee amount, ever: amounts stay on each school's own page.
+   * The leader tint marks the highest count on the two count rows, and on the
+   * service rows (`compareAs: 'included'`) the cells where a service comes with
+   * tuition. Appended last so no metric-values overlay path shifts.
+   */
+  {
+    topic: 'learning-support',
+    key: 'ls-named-staff',
+    label: 'Named staff',
+    note: 'People the school’s pages name on its learning-support and student-services team. Counted from the Who You\'ll Work With card.',
+    compareOnly: true,
+    values: {
+      cannon: '12',
+      'charlotte-catholic': '21',
+      'charlotte-country-day': '40',
+      'davidson-day': '18',
+      'hickory-grove-christian': '9',
+      'providence-day': '15',
+    },
+    quals: {
+      cannon: {
+        kind: 'scope',
+        text: 'The team the school names includes learning specialists, deans of academic support, Academic Resource Center faculty and five school counselors.',
+      },
+      'charlotte-catholic': {
+        kind: 'scope',
+        text: 'The team the school names includes Academic Achievement staff, the Options and Pathways staff, the counseling team and health staff.',
+      },
+      'charlotte-country-day': {
+        kind: 'scope',
+        text: 'The team the school names includes learning specialists, academic coaches, school counselors and school nurses.',
+      },
+      'davidson-day': {
+        kind: 'scope',
+        text: 'The team the school names includes learning specialists, a speech-language pathologist, an occupational therapist, two school counselors and a school nurse.',
+      },
+      'hickory-grove-christian': {
+        kind: 'scope',
+        text: 'The team the school names includes Student Services leaders, Educational Support Services teachers and assistants, and academic coaches.',
+      },
+      'providence-day': {
+        kind: 'scope',
+        text: 'The team the school names includes learning specialists, school counselors, a tutoring coordinator and nurses.',
+      },
+    },
+  },
+  {
+    topic: 'learning-support',
+    key: 'ls-counselors',
+    label: 'School counselors',
+    note: 'Counselors the school lists. A wellness or chaplaincy team the school does not call counseling is not counted.',
+    compareOnly: true,
+    values: {
+      cannon: '5',
+      'charlotte-catholic': '6',
+      'charlotte-country-day': '6',
+      'davidson-day': '2',
+      'hickory-grove-christian': 'Not stated',
+      'providence-day': '6',
+    },
+    subs: {
+      'hickory-grove-christian': 'a separate wellness team; the high school has a Director of Counseling',
+      'providence-day': 'two in each division',
+    },
+    quals: {
+      cannon: {
+        kind: 'scope',
+        text: 'Five school counselors on the Student Support Team, Junior Kindergarten through 12th grade.',
+      },
+      'charlotte-catholic': {
+        kind: 'scope',
+        text: 'A Director of Counseling and five school counselors. The school also lists a Mental Health Intervention Counselor.',
+      },
+      'charlotte-country-day': {
+        kind: 'scope',
+        text: 'Two school counselors in each division, alongside a Director of Health and Wellness.',
+      },
+      'davidson-day': {
+        kind: 'scope',
+        text: 'A Lower School Counselor and a Middle and Upper School Counselor, per the staff directory.',
+      },
+      'hickory-grove-christian': {
+        kind: 'scope',
+        text: 'The school’s pages give no count of school counselors. Its wellness team is separate from ESS, and the high school has a Director of Counseling.',
+      },
+      'providence-day': {
+        kind: 'scope',
+        text: 'Two school counselors in each division.',
+      },
+    },
+  },
+  {
+    topic: 'learning-support',
+    key: 'ls-extra-fee',
+    label: 'Any service billed beyond tuition',
+    note: 'Whether any support service costs extra. Amounts are on each school’s page, never here.',
+    compareOnly: true,
+    textValues: true,
+    compareAs: 'included',
+    values: {
+      cannon: 'None listed',
+      'charlotte-catholic': 'Yes',
+      'charlotte-country-day': 'Yes',
+      'davidson-day': 'Yes',
+      'hickory-grove-christian': 'Yes',
+      'providence-day': 'Yes',
+    },
+    subs: {
+      cannon: 'every service on its pages is part of tuition',
+      'charlotte-catholic': 'the Options Program',
+      'charlotte-country-day': '1:1 sessions and academic coaching',
+      'davidson-day': 'LEC sessions, coaching and therapy',
+      'hickory-grove-christian': 'ESS services and accommodation plans',
+      'providence-day': 'tutoring, speech and occupational therapy',
+    },
+    quals: {
+      cannon: {
+        kind: 'scope',
+        text: 'No support service on the school’s pages is billed beyond tuition.',
+      },
+      'charlotte-catholic': {
+        kind: 'scope',
+        text: 'The Options Program has its own tuition, in place of the standard rate. The amount is on the school’s Learning Support page.',
+      },
+      'charlotte-country-day': {
+        kind: 'scope',
+        text: 'One-on-one sessions, Upper School academic coaching, and reading and math intervention are billed through the student’s account. The rates are on the school’s Learning Support page.',
+      },
+      'davidson-day': {
+        kind: 'scope',
+        text: 'Learning Enrichment Center tutoring, academic coaching, social skills groups, and speech and occupational therapy cost extra. So does summer tutoring.',
+      },
+      'hickory-grove-christian': {
+        kind: 'scope',
+        text: 'Educational Support Services instruction, academic coaching, the HS Instructional Support Class, testing accommodations and the Accommodations Plan each carry a fee.',
+      },
+      'providence-day': {
+        kind: 'scope',
+        text: 'The PD Tutoring Program and on-campus speech and occupational therapy are paid to the provider. No rates are published.',
+      },
+    },
+  },
+  {
+    topic: 'learning-support',
+    key: 'ls-specialized-teachers',
+    label: 'Specialized teachers',
+    note: 'Learning specialists or support teachers on staff.',
+    group: 'academicSupport',
+    compareOnly: true,
+    textValues: true,
+    compareAs: 'included',
+    values: {
+      cannon: 'Included',
+      'charlotte-catholic': 'Included',
+      'charlotte-country-day': 'Included',
+      'davidson-day': 'Included',
+      'hickory-grove-christian': 'Included',
+      'providence-day': 'Included',
+    },
+    subs: {
+      cannon: 'a learning specialist in each division',
+      'charlotte-catholic': 'Academic Achievement Program teachers',
+      'charlotte-country-day': 'learning specialists and academic coaches',
+      'davidson-day': 'Learning Enrichment Center staff',
+      'hickory-grove-christian': 'ESS teachers and academic coaches',
+      'providence-day': 'four Learning Specialists',
+    },
+    quals: {
+      cannon: {
+        kind: 'scope',
+        text: 'A learning specialist for each division, with four named, plus a Lower School Reading Interventionist.',
+      },
+      'charlotte-catholic': {
+        kind: 'scope',
+        text: 'Three Academic Achievement Program teachers, one each for 9th grade, 10th grade, and 11th and 12th grade. The Options/Pathways Program has its own staff.',
+      },
+      'charlotte-country-day': {
+        kind: 'scope',
+        text: 'Nineteen learning specialists and four Upper School academic coaches, led by a director in each division. Lower School specialists “bring advanced training, including Orton-Gillingham.”',
+      },
+      'davidson-day': {
+        kind: 'scope',
+        text: 'Nine Learning Specialists, a Lower School Literacy Coach and a Director of Learning Services staff the Learning Enrichment Center.',
+      },
+      'hickory-grove-christian': {
+        kind: 'scope',
+        text: '“ESS teachers and academic coaches/tutors have specialized training.” Two ESS teachers and two teacher assistants are named.',
+      },
+      'providence-day': {
+        kind: 'scope',
+        text: 'Four Learning Specialists: one each in the Lower and Middle School and two in the Upper School.',
+      },
+    },
+  },
+  {
+    topic: 'learning-support',
+    key: 'ls-one-on-one',
+    label: '1:1 or small-group help',
+    note: 'One-on-one or small-group instruction with a specialist.',
+    group: 'academicSupport',
+    compareOnly: true,
+    textValues: true,
+    compareAs: 'included',
+    values: {
+      cannon: 'Included',
+      'charlotte-catholic': 'Included',
+      'charlotte-country-day': 'Extra fee',
+      'davidson-day': 'Extra fee',
+      'hickory-grove-christian': 'Extra fee',
+      'providence-day': 'Extra fee',
+    },
+    subs: {
+      'hickory-grove-christian': 'grades K–8',
+      'providence-day': 'PD Tutoring Program',
+    },
+    quals: {
+      cannon: {
+        kind: 'scope',
+        text: 'Small-group reading in the Lower School, and one-on-one coaching with the Middle and Upper School learning specialists.',
+      },
+      'charlotte-catholic': {
+        kind: 'scope',
+        text: 'Program teachers provide “individual, small group, and/or push-in support” for students who need the most help.',
+      },
+      'charlotte-country-day': {
+        kind: 'scope',
+        text: 'One-on-one sessions in every division, billed beyond tuition. Small groups are for K–1 literacy only.',
+      },
+      'davidson-day': {
+        kind: 'scope',
+        text: 'Instructors “meet with students in a one-on-one setting for one or more sessions per week.” The family pays for these sessions beyond tuition.',
+      },
+      'hickory-grove-christian': {
+        kind: 'scope',
+        text: 'Pull-out or push-in sessions, 1 to 5 a week, for grades K–8. The fee covers case management and testing too.',
+      },
+      'providence-day': {
+        kind: 'scope',
+        text: 'The PD Tutoring Program offers “one-on-one tutoring in most subject areas and at all grade levels,” before and after school. Parents pay the tutor, and no rate is published.',
+      },
+    },
+  },
+  {
+    topic: 'learning-support',
+    key: 'ls-ef-coaching',
+    label: 'Executive-function coaching',
+    note: 'Coaching on planning, organization and study habits.',
+    group: 'academicSupport',
+    compareOnly: true,
+    textValues: true,
+    compareAs: 'included',
+    values: {
+      cannon: 'Included',
+      'charlotte-catholic': 'Included',
+      'charlotte-country-day': 'Extra fee',
+      'davidson-day': 'Extra fee',
+      'hickory-grove-christian': 'Extra fee',
+      'providence-day': 'Not stated',
+    },
+    subs: {
+      'charlotte-catholic': 'taught in the Academic Skills course',
+      'charlotte-country-day': 'Upper School academic coaching',
+      'hickory-grove-christian': 'high school Academic Coaching',
+    },
+    quals: {
+      cannon: {
+        kind: 'scope',
+        text: 'One-on-one academic coaching in the Middle School, and Upper School Academic Coaches who build “executive functioning (EF) skills.”',
+      },
+      'charlotte-catholic': {
+        kind: 'scope',
+        text: 'The Academic Skills course teaches “executive function strategies and self-advocacy.”',
+      },
+      'charlotte-country-day': {
+        kind: 'scope',
+        text: 'Upper School academic coaching costs extra: one coach across core classes in 9th grade, then Humanities or STEM coaching. Middle School support covers “organization, planning, study routines.”',
+      },
+      'davidson-day': {
+        kind: 'scope',
+        text: 'Academic coaching builds “organizational and time management skills, learning techniques, and self-advocacy.” The family pays for it beyond tuition.',
+      },
+      'hickory-grove-christian': {
+        kind: 'scope',
+        text: 'High school Academic Coaching, up to 3 hours a week, carries a fee beyond tuition. ESS also builds “executive functioning skills.”',
+      },
+      'providence-day': {
+        kind: 'scope',
+        text: 'The school’s pages do not describe executive-function coaching.',
+      },
+    },
+  },
+  {
+    topic: 'learning-support',
+    key: 'ls-accommodations-plan',
+    label: 'Accommodations plan',
+    note: 'A written plan listing a student’s classroom and testing accommodations (such as extra time on tests).',
+    group: 'academicSupport',
+    compareOnly: true,
+    textValues: true,
+    compareAs: 'included',
+    values: {
+      cannon: 'Included',
+      'charlotte-catholic': 'Included',
+      'charlotte-country-day': 'Included',
+      'davidson-day': 'Not stated',
+      'hickory-grove-christian': 'Extra fee',
+      'providence-day': 'Included',
+    },
+    subs: {
+      cannon: 'Learning Plan',
+      'charlotte-catholic': 'Student Accommodation Plan',
+      'charlotte-country-day': 'Confidential Academic Plan',
+      'hickory-grove-christian': 'HGCS Accommodations Plan',
+      'providence-day': 'through the Learning Specialists',
+    },
+    quals: {
+      cannon: {
+        kind: 'scope',
+        text: 'The Learning Specialist writes a Learning Plan listing classroom and testing accommodations, such as “extended time for tests.”',
+      },
+      'charlotte-catholic': {
+        kind: 'scope',
+        text: 'Approved accommodations are recorded in a “Student Accommodation Plan.”',
+      },
+      'charlotte-country-day': {
+        kind: 'scope',
+        text: 'Accommodations come from the school’s approved list and are recorded in a “Confidential Academic Plan (CAP)” that every teacher can see.',
+      },
+      'davidson-day': {
+        kind: 'scope',
+        text: 'The school’s pages do not describe an accommodations plan. Learning specialists “will have direct contact with the classroom teacher.”',
+      },
+      'hickory-grove-christian': {
+        kind: 'scope',
+        text: 'An HGCS Accommodations Plan is built from educational testing or a prior 504/IEP and reviewed each year. It carries a fee beyond tuition.',
+      },
+      'providence-day': {
+        kind: 'scope',
+        text: 'Families “may seek classroom and standardized testing accommodations through the Learning Specialists.”',
+      },
+    },
+  },
+  {
+    topic: 'learning-support',
+    key: 'ls-support-class',
+    label: 'Support class in the schedule',
+    note: 'A class or regular period in the student’s day set aside for learning support.',
+    group: 'academicSupport',
+    compareOnly: true,
+    textValues: true,
+    compareAs: 'included',
+    values: {
+      cannon: 'Not stated',
+      'charlotte-catholic': 'Included',
+      'charlotte-country-day': 'Extra fee',
+      'davidson-day': 'Included',
+      'hickory-grove-christian': 'Extra fee',
+      'providence-day': 'Not stated',
+    },
+    subs: {
+      'charlotte-catholic': 'Academic Skills elective',
+      'charlotte-country-day': 'sessions held as class periods',
+      'davidson-day': 'Middle School study skills course',
+      'hickory-grove-christian': 'HS Instructional Support Class',
+    },
+    quals: {
+      cannon: {
+        kind: 'scope',
+        text: 'No learning-support course appears in the 2026-2027 Upper School Course Catalog.',
+      },
+      'charlotte-catholic': {
+        kind: 'scope',
+        text: 'Academic Skills is a one-semester elective for grades 9–12. Guided Academic Support follows in grades 10–12.',
+      },
+      'charlotte-country-day': {
+        kind: 'scope',
+        text: 'There is no learning-support class, but paid sessions “are a permanent part of student schedules” and are “treated as class periods.”',
+      },
+      'davidson-day': {
+        kind: 'scope',
+        text: 'No learning-support class is described, but “every Middle School student takes a study skills course each year.”',
+      },
+      'hickory-grove-christian': {
+        kind: 'scope',
+        text: 'The HS Instructional Support Class meets 5 class periods a week, scheduled by semester. It carries a fee beyond tuition.',
+      },
+      'providence-day': {
+        kind: 'scope',
+        text: 'The school’s pages do not describe a learning-support class.',
+      },
+    },
+  },
+  {
+    topic: 'learning-support',
+    key: 'ls-entrance-testing',
+    label: 'Entrance testing',
+    note: 'Tests the school gives applicants. This is about admission, not about finding a learning need.',
+    group: 'testingEvaluation',
+    compareOnly: true,
+    textValues: true,
+    compareAs: 'included',
+    values: {
+      cannon: 'Included',
+      'charlotte-catholic': 'Included',
+      'charlotte-country-day': 'Included',
+      'davidson-day': 'Included',
+      'hickory-grove-christian': 'Included',
+      'providence-day': 'Included',
+    },
+    subs: {
+      'charlotte-catholic': 'High School Placement Test',
+      'charlotte-country-day': 'screening, ISEE',
+      'davidson-day': 'Gesell, ISEE',
+      'providence-day': 'WPPSI-IV, WISC-V, ISEE',
+    },
+    quals: {
+      cannon: {
+        kind: 'scope',
+        text: 'The admissions checklist “may include” an Entrance Evaluation and a Readiness Evaluation.',
+      },
+      'charlotte-catholic': {
+        kind: 'scope',
+        text: 'Course placement for 9th graders uses High School Placement Test results, with middle school grades and records.',
+      },
+      'charlotte-country-day': {
+        kind: 'scope',
+        text: 'A psychologist’s standardized screening for younger applicants, the ISEE for grades 5–12, and the TOEFL for international applicants.',
+      },
+      'davidson-day': {
+        kind: 'scope',
+        text: 'The Gesell Readiness Assessment for Junior Kindergarten–1st Grade, a reading assessment and the at-home ISEE for 2nd–4th Grade, and the ISEE for 5th–12th Grade.',
+      },
+      'hickory-grove-christian': {
+        kind: 'scope',
+        text: 'Scheduled through the Student Services office once admissions has every required form.',
+      },
+      'providence-day': {
+        kind: 'scope',
+        text: 'The WPPSI-IV for TK through rising 1st grade, the WISC-V for grades 2–4, and the ISEE from grade 5.',
+      },
+    },
+  },
+  {
+    topic: 'learning-support',
+    key: 'ls-testing-accommodations',
+    label: 'Testing accommodations',
+    note: 'Extra time or other changes on school tests, and help asking College Board and ACT for them.',
+    group: 'testingEvaluation',
+    compareOnly: true,
+    textValues: true,
+    compareAs: 'included',
+    values: {
+      cannon: 'Included',
+      'charlotte-catholic': 'Included',
+      'charlotte-country-day': 'Included',
+      'davidson-day': 'Not stated',
+      'hickory-grove-christian': 'Extra fee',
+      'providence-day': 'Included',
+    },
+    subs: {
+      cannon: 'College Board and ACT help',
+      'charlotte-catholic': 'SAT and ACT Special Testing',
+      'charlotte-country-day': 'College Board, ACT and IB requests',
+    },
+    quals: {
+      cannon: {
+        kind: 'scope',
+        text: 'Testing accommodations are part of each Learning Plan. After a plan has been in place “for at least four months,” the Learning Specialist may help request College Board and ACT accommodations.',
+      },
+      'charlotte-catholic': {
+        kind: 'scope',
+        text: 'SAT and ACT Special Testing is “directly administered through Academic Achievement.”',
+      },
+      'charlotte-country-day': {
+        kind: 'scope',
+        text: 'Approved accommodations include “Extended time (50% more)” on Country Day tests. The school submits College Board, ACT and IB requests.',
+      },
+      'davidson-day': {
+        kind: 'scope',
+        text: 'The school’s pages do not describe testing accommodations, for the ISEE or school exams.',
+      },
+      'hickory-grove-christian': {
+        kind: 'scope',
+        text: 'Approved pull-out or push-in testing carries a fee beyond tuition, set by the number of subjects.',
+      },
+      'providence-day': {
+        kind: 'scope',
+        text: 'Requested through the Learning Specialists, for classroom and standardized tests. The pages do not say who files College Board and ACT requests.',
+      },
+    },
+  },
+  {
+    topic: 'learning-support',
+    key: 'ls-psychoed',
+    label: 'Psychoeducational evaluation',
+    note: 'Who does the testing that shows how a child learns (a psychoeducational evaluation).',
+    group: 'testingEvaluation',
+    compareOnly: true,
+    textValues: true,
+    compareAs: 'included',
+    values: {
+      cannon: 'Family provides',
+      'charlotte-catholic': 'Referred out',
+      'charlotte-country-day': 'Referred out',
+      'davidson-day': 'Not stated',
+      'hickory-grove-christian': 'Referred out',
+      'providence-day': 'Not stated',
+    },
+    subs: {
+      cannon: 'from a licensed psychologist',
+      'charlotte-catholic': 'a list of outside evaluators',
+      'charlotte-country-day': 'a list of preferred providers',
+    },
+    quals: {
+      cannon: {
+        kind: 'scope',
+        text: 'Families supply it, from “a licensed clinical psychologist.” The school does not say it tests in-house or name providers.',
+      },
+      'charlotte-catholic': {
+        kind: 'scope',
+        text: 'Done outside the school. The school lists 12 evaluators for families but does not endorse them.',
+      },
+      'charlotte-country-day': {
+        kind: 'scope',
+        text: 'Done by outside providers at the family’s cost. The school publishes a list of preferred providers, some accepting insurance.',
+      },
+      'davidson-day': {
+        kind: 'scope',
+        text: 'The school’s pages describe neither in-house testing nor a referral list.',
+      },
+      'hickory-grove-christian': {
+        kind: 'scope',
+        text: '“We assist families in connecting with educational testing providers, as needed.”',
+      },
+      'providence-day': {
+        kind: 'scope',
+        text: 'The school serves students “undergoing psychoeducational evaluations” but does not say who carries them out.',
+      },
+    },
+  },
+  {
+    topic: 'learning-support',
+    key: 'ls-documents',
+    label: 'Documents needed for support',
+    note: 'What the family must hand in before the school provides support.',
+    group: 'testingEvaluation',
+    compareOnly: true,
+    textValues: true,
+    compareAs: 'included',
+    values: {
+      cannon: 'Family provides',
+      'charlotte-catholic': 'Family provides',
+      'charlotte-country-day': 'Family provides',
+      'davidson-day': 'Not stated',
+      'hickory-grove-christian': 'Family provides',
+      'providence-day': 'Not stated',
+    },
+    subs: {
+      cannon: 'an evaluation from the last 3 years',
+      'charlotte-catholic': 'an evaluation from the last 3 years and a diagnosis',
+      'charlotte-country-day': 'a full psychoeducational evaluation',
+      'hickory-grove-christian': 'testing results or a current IEP/504',
+    },
+    quals: {
+      cannon: {
+        kind: 'scope',
+        text: 'A complete psychoeducational evaluation from the last 3 years, with subtest scores and recommended accommodations.',
+      },
+      'charlotte-catholic': {
+        kind: 'scope',
+        text: 'A Psychoeducational or Neurological Assessment dated within the last three years, and a DSM diagnosis from a psychologist.',
+      },
+      'charlotte-country-day': {
+        kind: 'scope',
+        text: 'Formal accommodations need a full psychoeducational evaluation, sent through a secure online form. Learning-support sessions need none.',
+      },
+      'davidson-day': {
+        kind: 'scope',
+        text: 'The school’s pages ask for no documents. The learning center’s request form asks for grade, services, goals and frequency.',
+      },
+      'hickory-grove-christian': {
+        kind: 'scope',
+        text: 'Admissions checklists ask for “Educational/diagnostic testing results, current IEP/504” if applicable.',
+      },
+      'providence-day': {
+        kind: 'scope',
+        text: 'Services are for students with a diagnosis or an evaluation under way, but the pages do not say what to submit or when.',
+      },
+    },
+  },
+  {
+    topic: 'learning-support',
+    key: 'ls-speech',
+    label: 'Speech-language therapy',
+    note: 'Speech and language therapy for students who need it.',
+    group: 'therapy',
+    compareOnly: true,
+    textValues: true,
+    compareAs: 'included',
+    values: {
+      cannon: 'Referred out',
+      'charlotte-catholic': 'Not stated',
+      'charlotte-country-day': 'Referred out',
+      'davidson-day': 'Extra fee',
+      'hickory-grove-christian': 'Not stated',
+      'providence-day': 'Extra fee',
+    },
+    subs: {
+      'charlotte-country-day': 'contracted therapists on campus; family pays the provider',
+      'davidson-day': 'on campus, through a contract',
+      'providence-day': 'two contracted therapists; Lower School',
+    },
+    quals: {
+      cannon: {
+        kind: 'scope',
+        text: 'The Lower School Learning Specialist helps families “secure external resources, such as speech therapists.”',
+      },
+      'charlotte-catholic': {
+        kind: 'scope',
+        text: 'The school’s pages do not list speech-language therapy.',
+      },
+      'charlotte-country-day': {
+        kind: 'scope',
+        text: 'Contracted therapists can screen and provide therapy at school. The family pays the provider directly.',
+      },
+      'davidson-day': {
+        kind: 'scope',
+        text: 'Through a contract with Speech Techniques, one-on-one and “on campus during the school day.” The family pays beyond tuition.',
+      },
+      'hickory-grove-christian': {
+        kind: 'scope',
+        text: 'The school’s pages do not list speech-language therapy.',
+      },
+      'providence-day': {
+        kind: 'scope',
+        text: '“Providence Day currently contracts with two speech and language therapists.” Sessions are on campus for Lower School students, and parents pay the clinician directly.',
+      },
+    },
+  },
+  {
+    topic: 'learning-support',
+    key: 'ls-counseling',
+    label: 'Counseling and emotional support',
+    note: 'School counseling for personal, emotional or social concerns.',
+    group: 'wellnessHealth',
+    compareOnly: true,
+    textValues: true,
+    compareAs: 'included',
+    values: {
+      cannon: 'Included',
+      'charlotte-catholic': 'Included',
+      'charlotte-country-day': 'Included',
+      'davidson-day': 'Included',
+      'hickory-grove-christian': 'Included',
+      'providence-day': 'Included',
+    },
+    subs: {
+      cannon: 'short-term counseling and small groups',
+      'charlotte-catholic': 'counselor kept for all four years',
+      'charlotte-country-day': 'two counselors in each division',
+      'hickory-grove-christian': 'faith-based wellness team',
+      'providence-day': 'two counselors in each division',
+    },
+    quals: {
+      cannon: {
+        kind: 'scope',
+        text: 'Five school counselors offer wellness lessons, check-ins, “short-term individual counseling sessions” and small groups.',
+      },
+      'charlotte-catholic': {
+        kind: 'scope',
+        text: 'Five school counselors, assigned by last name and kept for all four years, help with “personal, emotional, or social concerns.”',
+      },
+      'charlotte-country-day': {
+        kind: 'scope',
+        text: 'Six school counselors, two in each division. Lower School counselors refer families “to outside experts when appropriate.”',
+      },
+      'davidson-day': {
+        kind: 'scope',
+        text: 'The staff directory lists a Lower School Counselor and a Middle and Upper School Counselor.',
+      },
+      'hickory-grove-christian': {
+        kind: 'scope',
+        text: 'The wellness team offers “biblical counsel through mentorship and discipleship, peer support groups.” It is separate from ESS, and the school does not describe it as clinical.',
+      },
+      'providence-day': {
+        kind: 'scope',
+        text: 'Two school counselors in each division offer “direct counseling services.”',
+      },
+    },
+  },
+  {
+    topic: 'learning-support',
+    key: 'ls-crisis',
+    label: 'Crisis resources',
+    note: 'Crisis lines or a crisis page the school publishes.',
+    group: 'wellnessHealth',
+    compareOnly: true,
+    textValues: true,
+    compareAs: 'included',
+    values: {
+      cannon: 'Referred out',
+      'charlotte-catholic': 'Referred out',
+      'charlotte-country-day': 'Referred out',
+      'davidson-day': 'Not stated',
+      'hickory-grove-christian': 'Referred out',
+      'providence-day': 'Not stated',
+    },
+    subs: {
+      cannon: 'a crisis resources page',
+      'charlotte-catholic': 'a crisis page',
+      'charlotte-country-day': 'crisis lines on the Health Services page',
+      'hickory-grove-christian': 'a crisis resources page',
+    },
+    quals: {
+      cannon: {
+        kind: 'scope',
+        text: 'A Mental Health and Crisis Resources page lists the 988 Suicide and Crisis Lifeline and the NC Peer Warmline.',
+      },
+      'charlotte-catholic': {
+        kind: 'scope',
+        text: 'The school’s crisis page lists the 988 Suicide & Crisis Lifeline and the North Carolina Peer Warmline.',
+      },
+      'charlotte-country-day': {
+        kind: 'scope',
+        text: 'The Health Services page links the 988 Suicide & Crisis Lifeline, the Crisis Text Line and the NC Peer Warmline.',
+      },
+      'davidson-day': {
+        kind: 'scope',
+        text: 'The school’s pages publish no crisis resources.',
+      },
+      'hickory-grove-christian': {
+        kind: 'scope',
+        text: 'A Mental Health & Crisis Resources page lists the 988 Suicide & Crisis Lifeline and the NC Peer Warmline.',
+      },
+      'providence-day': {
+        kind: 'scope',
+        text: 'The school’s pages list no crisis lines. School counselors are trained in “crisis prevention and intervention.”',
+      },
+    },
+  },
+  {
+    topic: 'learning-support',
+    key: 'ls-nurse',
+    label: 'School nurse',
+    note: 'A nurse on campus during the school day.',
+    group: 'wellnessHealth',
+    compareOnly: true,
+    textValues: true,
+    compareAs: 'included',
+    values: {
+      cannon: 'Included',
+      'charlotte-catholic': 'Included',
+      'charlotte-country-day': 'Included',
+      'davidson-day': 'Included',
+      'hickory-grove-christian': 'Not stated',
+      'providence-day': 'Included',
+    },
+    subs: {
+      'charlotte-country-day': 'two full-time nurses on each campus',
+    },
+    quals: {
+      cannon: {
+        kind: 'scope',
+        text: 'A Lead School Nurse and a School Nurse are listed in the staff directory.',
+      },
+      'charlotte-catholic': {
+        kind: 'scope',
+        text: 'A lead nurse, who directs student health services for the MACS schools, and two health staff.',
+      },
+      'charlotte-country-day': {
+        kind: 'scope',
+        text: '“Two full-time nurses on each campus.”',
+      },
+      'davidson-day': {
+        kind: 'scope',
+        text: 'A School Nurse is listed in the staff directory.',
+      },
+      'hickory-grove-christian': {
+        kind: 'scope',
+        text: 'The school’s pages name no school nurse.',
+      },
+      'providence-day': {
+        kind: 'scope',
+        text: 'Health Room nurses are on duty 7:45 a.m. to 3:45 p.m., Monday through Friday. Extended Day has its own nurse.',
       },
     },
   },

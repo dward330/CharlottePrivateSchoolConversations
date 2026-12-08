@@ -1125,6 +1125,22 @@ therapist the school names) render the same name / role / mailto row. The `email
 comes only from the school's own directory, never from a name pattern. A person on
 the Therapy card goes in `therapy.people`, not only in `therapy.note`.
 
+**On Compare (plan `lscompare`, 2026-12-07), the topic opens on the schools that hold
+the area** (`COMPARE_HOLDER_DEFAULT_TOPICS` in `src/lib/manifest.ts`); the picker still
+offers every high school. Its sixteen `ls-*` rows are `compareOnly` and sit under five
+headings (Key stats, then the `group` values `academicSupport`, `testingEvaluation`,
+`therapy`, `wellnessHealth`). Every cell restates a card: a service row is the card
+code as a word (IH `Included`, IH_FEE `Extra fee`, RF `Referred out`, REQUIRED
+`Family provides`, NS `Not stated`, EXCLUDED `Not offered`), Named staff is
+`staff.people.length`, School counselors is the `/counselors/i` stat tile, and the fee
+row is `Yes` iff any service, therapy item or testing entry is IH_FEE. **No fee amount
+ever reaches a Compare cell, sub-line or tooltip**: amounts stay on the school page.
+The two count rows tint the highest value; the service rows (`compareAs: 'included'`)
+tint `Included` where a row mixes it with `Extra fee`. A new school needs its sixteen
+cells, and `npm run check:lsrows` (in the build) fails until they exist. The rows are out
+of the `/add-school` row floor (`FLOOR_EXCLUDED_TOPICS`); the area still counts. The
+area's "this school only" rule governs the school page, which never compares.
+
 **Schools with data:** 6/13 — absent: `carmel-christian`, `charlotte-christian`, `charlotte-latin`, `charlotte-prep`, `covenant-day`, `gaston-day`, `trinity-episcopal`
 
 <details><summary>Types defined in <code>learningSupport.ts</code> (14)</summary>
@@ -1308,6 +1324,27 @@ the brand flag; `check:tuition` holds both flags to the school's tuition bands.
 | `travel-countries` | Countries reached by trips | 6/13 | Q C sub |
 | `travel-continents` | Continents reached by trips | 6/13 | Q C sub |
 
+### Learning Support & Student Services `learning-support`
+
+| Row key | Label | Coverage | Flags |
+|---|---|--:|---|
+| `ls-named-staff` | Named staff | 6/13 | Q C |
+| `ls-counselors` | School counselors | 6/13 | Q C sub |
+| `ls-extra-fee` | Any service billed beyond tuition | 6/13 | Q C sub |
+| `ls-specialized-teachers` | Specialized teachers | 6/13 | Q C sub |
+| `ls-one-on-one` | 1:1 or small-group help | 6/13 | Q C sub |
+| `ls-ef-coaching` | Executive-function coaching | 6/13 | Q C sub |
+| `ls-accommodations-plan` | Accommodations plan | 6/13 | Q C sub |
+| `ls-support-class` | Support class in the schedule | 6/13 | Q C sub |
+| `ls-entrance-testing` | Entrance testing | 6/13 | Q C sub |
+| `ls-testing-accommodations` | Testing accommodations | 6/13 | Q C sub |
+| `ls-psychoed` | Psychoeducational evaluation | 6/13 | Q C sub |
+| `ls-documents` | Documents needed for support | 6/13 | Q C sub |
+| `ls-speech` | Speech-language therapy | 6/13 | Q C sub |
+| `ls-counseling` | Counseling and emotional support | 6/13 | Q C sub |
+| `ls-crisis` | Crisis resources | 6/13 | Q C sub |
+| `ls-nurse` | School nurse | 6/13 | Q C sub |
+
 ### Faith & Spiritual Life `faith-spiritual-life`
 
 | Row key | Label | Coverage | Flags |
@@ -1405,7 +1442,7 @@ the brand flag; `check:tuition` holds both flags to the school's tuition bands.
 | `aid-awarded` | Aid awarded / year | 6/13 | Q |
 | `avg-award` | Average award | 2/13 | Q |
 
-**Total:** 66 Compare rows across 10 research areas.
+**Total:** 82 Compare rows across 11 research areas.
 
 <details><summary>ValueMetric shape</summary>
 
@@ -1424,6 +1461,7 @@ the brand flag; `check:tuition` holds both flags to the school's tuition bands.
 | `lowerIsBetter` | `boolean` |  |
 | `textValues` | `boolean` |  |
 | `compareAs` | `'span' \| 'sum' \| 'fraction' \| 'range-width' \| 'range-start' \| 'ra…` |  |
+| `group` | `'academicSupport' \| 'testingEvaluation' \| 'therapy' \| 'wellnessHe…` |  |
 | `quals` | `Record<string, CellQual>` |  |
 | `scores` | `Record<string, { median: string \| null; mean: string \| null; mid5…` |  |
 | `compareOnly` | `boolean` |  |
@@ -1856,7 +1894,7 @@ counted as gaps in its coverage.
 **The flag is `hasHighSchool: false`** in `src/data/brands.ts`. It drives the
 Compare exclusion (`comparableSchools` in `src/lib/manifest.ts`) and, through it,
 the Compare topic list (`comparableTopics`, same file; it also drops the editorially
-deferred `COMPARE_DEFERRED_TOPICS`, today Learning Support and Read Reviews) — and nothing else
+deferred `COMPARE_DEFERRED_TOPICS`, today Read Reviews alone) — and nothing else
 automatically. Every rule below is a research and authoring decision.
 
 **One widening:** on a topic in `COMPARE_K8_TOPICS` (Faith & Spiritual Life, plan
@@ -1865,7 +1903,8 @@ automatically. Every rule below is a research and authoring decision.
 no other topic (`compareSchoolsFor` in `src/lib/manifest.ts`). Those rows (chapel, camps,
 after-school care, tuition, aid) have meaning for a K-8 school. It is offered in the picker
 but is not in the default selection, except on Faith, which opens on its holders
-(`COMPARE_HOLDER_DEFAULT_TOPICS`). Its own page shows a "Compare on …" button on each of
+(`COMPARE_HOLDER_DEFAULT_TOPICS`; Learning Support opens on its holders too, all high
+schools). Its own page shows a "Compare on …" button on each of
 these topics it holds, opening the six default schools plus itself.
 
 **A K-8 school holding Summer, After School or Financial Aid fills those rows** in
@@ -1883,7 +1922,7 @@ toward the `/add-school` floor:** a K-8 candidate is still gated on areas alone.
 |---|---|---|
 | Research areas | up to 13 of 14, or 12 for a school that is not faith-based (only a faith-based school holds Faith & Spiritual Life) | **up to 13 of 14, or 12 if not faith-based** — the same ceiling, but College Support swaps for High School Placement |
 | Compare page | a column | **excluded**, with four exceptions — no button, no column and no `metricValues.ts` rows on every topic but Faith & Spiritual Life, Summer Programs, After School and Financial Aid & Tuition (`COMPARE_K8_TOPICS`), where a K-8 school that holds the area is a column with its own button and cells (plans `faithcompare`, `k8compare`) |
-| Compare topics | every area it researches | an area held **only** by K-8 schools (today High School Placement) gets **no Compare topic pill and no home "What you can compare" cell** — derived by `comparableTopics` in `src/lib/manifest.ts`, never a hardcoded slug. Learning Support is likewise off Compare for every school, but as an editorial deferral (`COMPARE_DEFERRED_TOPICS`, with Read Reviews; International Travel left the list when it joined Compare 2026-10-26, Faith & Spiritual Life on 2026-11-30), not a data absence. A K-8 school that holds Faith & Spiritual Life, Summer Programs, After School or Financial Aid & Tuition **is** a column on that topic |
+| Compare topics | every area it researches | an area held **only** by K-8 schools (today High School Placement) gets **no Compare topic pill and no home "What you can compare" cell** — derived by `comparableTopics` in `src/lib/manifest.ts`, never a hardcoded slug. Read Reviews is likewise off Compare for every school, but as an editorial deferral (`COMPARE_DEFERRED_TOPICS`; International Travel left the list when it joined Compare 2026-10-26, Faith & Spiritual Life on 2026-11-30, Learning Support on 2026-12-07), not a data absence. A K-8 school that holds Faith & Spiritual Life, Summer Programs, After School or Financial Aid & Tuition **is** a column on that topic |
 | Sports cards | up to 8 | **up to 3** — the 5 college-bound ones do not apply |
 | College Support | 7 cards | **none** |
 | High School Placement | none | **up to 4 cards** |

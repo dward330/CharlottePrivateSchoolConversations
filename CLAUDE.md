@@ -126,6 +126,8 @@ Global Exposure research. The three Wells Fargo Cup Compare rows (2026-11-01, `c
 `FLOOR_EXCLUDED_KEYS`, because only schools in these NC associations can hold them.
 The eleven Faith & Spiritual Life Compare rows (2026-11-30, plan `faithcompare`) are
 excluded by `FLOOR_EXCLUDED_TOPICS` too, because only a faith-based school can hold them.
+So are the sixteen Learning Support rows (2026-12-07, plan `lscompare`): only 6 of 13
+schools hold that area. The area itself still counts toward the area floor.
 
 **Never transcribe the area denominator into this file or the skill — read it from the
 script.** It has moved twice and both documents went quietly stale both times: Admissions
@@ -284,9 +286,13 @@ school and gate on the thinnest, the same split as `/add-school`.
 
 Four rules travel with the area. **Official school sources only**: no third-party page is
 evidence of a school service. **This school only**: no comparisons, no state-funding (ESA+
-/ Opportunity Scholarship) content, no public-district evaluation route. **An unpublished
-service is a dashed NOT STATED chip, never a blank**, because blank reads as "not
-offered". **It is off Compare** (`COMPARE_DEFERRED_TOPICS`) until the user asks for it. The
+/ Opportunity Scholarship) content, no public-district evaluation route; this governs the
+section on the school page. **An unpublished service is a dashed NOT STATED chip, never a
+blank**, because blank reads as "not offered". **It is on Compare** (2026-12-07, plan
+`lscompare`) as sixteen `ls-*` rows in five groups, opening on the schools that hold the
+area (`COMPARE_HOLDER_DEFAULT_TOPICS`). Compare is the one side-by-side view, and its cells
+restate the cards with **no fee amount, ever**; `npm run check:lsrows` (in the build) holds
+each cell to its card, so a new school needs its sixteen cells. The
 section takes each school's own two colours from its data file (`colors.brand` /
 `colors.gold`).
 

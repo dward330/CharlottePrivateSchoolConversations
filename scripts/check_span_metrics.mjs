@@ -1,6 +1,11 @@
 #!/usr/bin/env node
 /**
- * Guard for every `compareAs` row in src/data/metricValues.ts.
+ * Guard for every `compareAs` row in src/data/metricValues.ts, except
+ * `compareAs: 'included'` (plan `lscompare`). Those Learning Support rows rank
+ * a closed vocabulary where most words are unranked BY DESIGN (`Referred out`,
+ * `Not stated` …) and a row with no Included/Extra-fee mix tints nothing, so
+ * both failure modes below would misfire. check:lsrows owns them: it pins
+ * every cell to one word of that vocabulary, read from the card's code.
  *
  * These rows opt out of the default numeric reading because that reading ranked
  * them WRONG — it strips punctuation and parses whatever digits remain, so
@@ -175,7 +180,7 @@ const rowRe = /\n  \{\n(?:.*\n)*?  \},/g
 for (const m of src.matchAll(rowRe)) {
   const body = m[0]
   const kind = /\n    compareAs:\s*'([^']+)'/.exec(body)?.[1]
-  if (!kind) continue
+  if (!kind || kind === 'included') continue
   const key = /\n    key:\s*'([^']+)'/.exec(body)?.[1]
   const vb = /\n    values:\s*\{\n((?:.*\n)*?)    \},/.exec(body)
   if (!key || !vb) continue
