@@ -5,6 +5,1174 @@
   "note": "Translate each `text` into `t`. Leave `of` and `at` untouched — they are how the overlay is rebuilt and drift-checked.",
   "strings": [
     {
+      "text": "Providence Day’s Student Services Department has a Learning Specialist in every division and two school counselors in each. Learning Specialist services are for students “diagnosed with learning differences as well as those undergoing psychoeducational evaluations.”",
+      "of": "d76b0dde",
+      "at": [
+        "providence-day:lead.strong"
+      ],
+      "t": "يضمّ قسم Student Services في Providence Day أخصائي/ة تعلّم في كل قسم دراسي، ومرشدَين/مرشدتَين مدرسيَّين في كل قسم. وخدمات أخصائيي التعلّم مخصّصة للطلاب «المشخَّصين بفروق في التعلّم، وكذلك الذين يخضعون لتقييمات نفسية تربوية»."
+    },
+    {
+      "text": "Speech and occupational therapy for Lower School students, and one-on-one tutoring at every grade, are paid to the provider. No rates are published.",
+      "of": "175ffba3",
+      "at": [
+        "providence-day:lead.muted"
+      ],
+      "t": "يُدفع ثمن علاج النطق والعلاج الوظيفي لطلاب Lower School، والدروس الخصوصية الفردية في كل الصفوف، مباشرةً لمقدّم الخدمة. ولا تُنشر أي أسعار."
+    },
+    {
+      "text": "Learning Specialists",
+      "of": "5d64c7c1",
+      "at": [
+        "providence-day:stats[0].label"
+      ],
+      "t": "أخصائيو التعلّم"
+    },
+    {
+      "text": "one each in the Lower and Middle School, two in the Upper School",
+      "of": "2936c5d7",
+      "at": [
+        "providence-day:stats[0].note"
+      ],
+      "t": "واحد/ة في كلٍّ من Lower School وMiddle School، واثنان/اثنتان في Upper School"
+    },
+    {
+      "text": "school counselors",
+      "of": "83d116a4",
+      "at": [
+        "providence-day:stats[1].label",
+        "charlotte-country-day:stats[3].label",
+        "cannon:stats[3].label",
+        "davidson-day:stats[3].label"
+      ],
+      "t": "مرشدون مدرسيون"
+    },
+    {
+      "text": "two in each division",
+      "of": "113186e4",
+      "at": [
+        "providence-day:stats[1].note"
+      ],
+      "t": "اثنان في كل قسم"
+    },
+    {
+      "text": "contracted speech and language therapists",
+      "of": "a67cffc0",
+      "at": [
+        "providence-day:stats[2].label"
+      ],
+      "t": "أخصائيو/أخصائيات علاج النطق واللغة المتعاقَد معهم"
+    },
+    {
+      "text": "on campus for Lower School students; parents pay the clinician",
+      "of": "71274c24",
+      "at": [
+        "providence-day:stats[2].note"
+      ],
+      "t": "داخل الحرم لطلاب Lower School؛ ويدفع الوالدان للمعالج/ة"
+    },
+    {
+      "text": "grades Student Services serves",
+      "of": "fe9532aa",
+      "at": [
+        "providence-day:stats[3].label"
+      ],
+      "t": "الصفوف التي يخدمها Student Services"
+    },
+    {
+      "text": "from Transitional Kindergarten through 12th grade",
+      "of": "365c581a",
+      "at": [
+        "providence-day:stats[3].note"
+      ],
+      "t": "من الروضة الانتقالية حتى الصف 12"
+    },
+    {
+      "text": "Learning support is for students with a diagnosed learning difference or an evaluation under way. Families ask the Learning Specialists for accommodations.",
+      "of": "d74b7bc2",
+      "at": [
+        "providence-day:eligibility.headline"
+      ],
+      "t": "دعم التعلّم مخصّص للطلاب الذين لديهم فرق تعلّم مشخَّص أو تقييم قيد الإجراء. وتطلب الأسر التيسيرات من أخصائيي التعلّم."
+    },
+    {
+      "text": "“Services are available to students who have been diagnosed with learning differences as well as those undergoing psychoeducational evaluations.” Teachers may also consult a Learning Specialist about a student who seems to be struggling.",
+      "of": "9379f56e",
+      "at": [
+        "providence-day:eligibility.eligible"
+      ],
+      "t": "«تتوفر الخدمات للطلاب المشخَّصين بفروق في التعلّم، وكذلك الذين يخضعون لتقييمات نفسية تربوية». ويمكن للمعلّمين أيضًا استشارة أخصائي/ة التعلّم بشأن طالب يبدو أنه يواجه صعوبة."
+    },
+    {
+      "text": "The school’s pages do not say how a 504 plan or IEP from another school is handled. Families “may seek classroom and standardized testing accommodations through the Learning Specialists.”",
+      "of": "03029b4e",
+      "at": [
+        "providence-day:eligibility.plan"
+      ],
+      "t": "لا تذكر صفحات المدرسة كيف يُتعامل مع خطة 504 أو IEP من مدرسة أخرى. ويمكن للأسر «طلب تيسيرات في الاختبارات الصفية والاختبارات المعيارية من خلال أخصائيي التعلّم»."
+    },
+    {
+      "text": "“In the event students require more specialized services, the Learning Specialists will work with parents and school personnel to identify appropriate outside services when necessary.”",
+      "of": "48359947",
+      "at": [
+        "providence-day:eligibility.scope"
+      ],
+      "t": "«في حال احتاج الطلاب إلى خدمات أكثر تخصصًا، يعمل أخصائيو التعلّم مع الوالدين وموظفي المدرسة لتحديد الخدمات الخارجية المناسبة عند الضرورة»."
+    },
+    {
+      "text": "Every service the school’s pages describe, grouped and coded by who delivers it. Learning Specialist support has no published fee; tutoring and therapy are paid to the provider. Pick your child’s need to see what applies.",
+      "of": "00dbbffc",
+      "at": [
+        "providence-day:services.headline"
+      ],
+      "t": "كل خدمة تصفها صفحات المدرسة، مجمّعة ومرمّزة بحسب الجهة التي تقدّمها. لا توجد رسوم منشورة لدعم أخصائيي التعلّم؛ ويُدفع ثمن الدروس الخصوصية والعلاج لمقدّم الخدمة. اختر حاجة طفلك لترى ما ينطبق عليه."
+    },
+    {
+      "text": "Learning Specialists and paid one-on-one tutoring, but no named reading intervention.",
+      "of": "e52c65b1",
+      "at": [
+        "providence-day:services.verdicts.read.head"
+      ],
+      "t": "أخصائيو تعلّم ودروس خصوصية فردية مدفوعة، لكن لا يُذكر أي تدخّل مُسمّى في القراءة."
+    },
+    {
+      "text": "Lower School literacy is built on “structured literacy principles.” The PD Tutoring Program offers “one-on-one tutoring in most subject areas and at all grade levels.”",
+      "of": "2e91a65d",
+      "at": [
+        "providence-day:services.verdicts.read.body"
+      ],
+      "t": "يقوم تعليم القراءة والكتابة في Lower School على «مبادئ التعليم المنظَّم للقراءة والكتابة». ويقدّم PD Tutoring Program «دروسًا خصوصية فردية في معظم المواد وفي جميع الصفوف»."
+    },
+    {
+      "text": "Accommodations through the Learning Specialists; no executive-function coaching is named.",
+      "of": "85701826",
+      "at": [
+        "providence-day:services.verdicts.attn.head"
+      ],
+      "t": "تيسيرات من خلال أخصائيي التعلّم؛ ولا يُذكر أي تدريب على الوظائف التنفيذية."
+    },
+    {
+      "text": "Their “primary role” is to “help students become successful learners and self-advocates.” Families can request accommodations for classroom and standardized tests through them.",
+      "of": "c9ee6c56",
+      "at": [
+        "providence-day:services.verdicts.attn.body"
+      ],
+      "t": "«دورهم الأساسي» هو «مساعدة الطلاب على أن يصبحوا متعلّمين ناجحين ومدافعين عن أنفسهم». ويمكن للأسر من خلالهم طلب تيسيرات في الاختبارات الصفية والاختبارات المعيارية."
+    },
+    {
+      "text": "No math intervention is named.",
+      "of": "b886441c",
+      "at": [
+        "providence-day:services.verdicts.math.head"
+      ],
+      "t": "لا يُذكر أي تدخّل في الرياضيات."
+    },
+    {
+      "text": "Kindergarten through fifth grade use Singapore Math. One-on-one tutoring is available at every grade, paid to the tutor.",
+      "of": "4ce00a44",
+      "at": [
+        "providence-day:services.verdicts.math.body"
+      ],
+      "t": "تستخدم الصفوف من الروضة حتى الصف الخامس Singapore Math. وتتوفر الدروس الخصوصية الفردية في كل الصفوف، ويُدفع ثمنها للمدرّس/ة."
+    },
+    {
+      "text": "Speech-language therapy on campus for Lower School students, paid to the clinician.",
+      "of": "de201d7b",
+      "at": [
+        "providence-day:services.verdicts.speech.head"
+      ],
+      "t": "علاج النطق واللغة داخل الحرم لطلاب Lower School، ويُدفع ثمنه للمعالج/ة."
+    },
+    {
+      "text": "“Providence Day currently contracts with two speech and language therapists.” The pages do not say whether Middle or Upper School students can be seen.",
+      "of": "ab18f863",
+      "at": [
+        "providence-day:services.verdicts.speech.body"
+      ],
+      "t": "«تتعاقد Providence Day حاليًا مع اثنين من أخصائيي علاج النطق واللغة». ولا تذكر الصفحات ما إذا كان يمكن لطلاب Middle School أو Upper School الحصول على الجلسات."
+    },
+    {
+      "text": "Occupational therapy on campus for Lower School students; no physical therapy is listed.",
+      "of": "d60d9487",
+      "at": [
+        "providence-day:services.verdicts.motor.head"
+      ],
+      "t": "علاج وظيفي داخل الحرم لطلاب Lower School؛ ولا يُدرج العلاج الطبيعي."
+    },
+    {
+      "text": "OT covers handwriting, sensory regulation and motor skills, “on the school campus with payment from the student’s parents directly to the therapist.”",
+      "of": "079aa117",
+      "at": [
+        "providence-day:services.verdicts.motor.body"
+      ],
+      "t": "يشمل OT الكتابة اليدوية وتنظيم الحواس والمهارات الحركية، «داخل حرم المدرسة مع دفع والدَي الطالب مباشرةً للمعالج»."
+    },
+    {
+      "text": "Two school counselors in each division.",
+      "of": "4e628705",
+      "at": [
+        "providence-day:services.verdicts.social.head"
+      ],
+      "t": "مرشدان/مرشدتان مدرسيان في كل قسم."
+    },
+    {
+      "text": "The counseling program has three parts: “direct counseling services, indirect support services, and creating social-emotional programming for all students.” Counselors also “partner with families, therapists, and other treatment providers.”",
+      "of": "fdc3f305",
+      "at": [
+        "providence-day:services.verdicts.social.body"
+      ],
+      "t": "لبرنامج الإرشاد ثلاثة أجزاء: «خدمات إرشاد مباشرة، وخدمات دعم غير مباشرة، وإعداد برامج اجتماعية وعاطفية لجميع الطلاب». ويعمل المرشدون أيضًا «بالشراكة مع الأسر والمعالجين ومقدّمي العلاج الآخرين»."
+    },
+    {
+      "text": "No gifted program is described.",
+      "of": "da1d5786",
+      "at": [
+        "providence-day:services.verdicts.gifted.head"
+      ],
+      "t": "لا يُوصف أي برنامج للموهوبين."
+    },
+    {
+      "text": "The school’s pages describe no gifted identification or services.",
+      "of": "2f3703ba",
+      "at": [
+        "providence-day:services.verdicts.gifted.body"
+      ],
+      "t": "لا تصف صفحات المدرسة أي آلية لتحديد الموهوبين ولا أي خدمات لهم."
+    },
+    {
+      "text": "Learning & academic support",
+      "of": "b050d84b",
+      "at": [
+        "providence-day:services.groups[0].name",
+        "charlotte-catholic:services.groups[0].name",
+        "charlotte-country-day:services.groups[0].name",
+        "cannon:services.groups[0].name",
+        "davidson-day:services.groups[0].name",
+        "hickory-grove-christian:services.groups[0].name"
+      ],
+      "t": "الدعم الأكاديمي ودعم التعلّم"
+    },
+    {
+      "text": "Specialized teachers",
+      "of": "04298f91",
+      "at": [
+        "providence-day:services.groups[0].rows[0].service",
+        "charlotte-catholic:services.groups[0].rows[0].service",
+        "charlotte-country-day:services.groups[0].rows[0].service",
+        "cannon:services.groups[0].rows[0].service",
+        "davidson-day:services.groups[0].rows[0].service",
+        "hickory-grove-christian:services.groups[0].rows[0].service"
+      ],
+      "t": "معلمون متخصصون"
+    },
+    {
+      "text": "Four Learning Specialists: one each in the Lower and Middle School and two in the Upper School. They help students “become successful learners and self-advocates.”",
+      "of": "1963d117",
+      "at": [
+        "providence-day:services.groups[0].rows[0].detail"
+      ],
+      "t": "أربعة أخصائيي/أخصائيات تعلّم: واحد/ة في كلٍّ من Lower School وMiddle School، واثنان/اثنتان في Upper School. وهم يساعدون الطلاب على أن «يصبحوا متعلّمين ناجحين ومدافعين عن أنفسهم»."
+    },
+    {
+      "text": "Reading intervention",
+      "of": "18b7d3f0",
+      "at": [
+        "providence-day:services.groups[0].rows[1].service",
+        "charlotte-catholic:services.groups[0].rows[1].service",
+        "charlotte-country-day:services.groups[0].rows[1].service",
+        "cannon:services.groups[0].rows[1].service",
+        "davidson-day:services.groups[0].rows[1].service",
+        "hickory-grove-christian:services.groups[0].rows[1].service"
+      ],
+      "t": "التدخّل في القراءة"
+    },
+    {
+      "text": "No reading intervention is named. Lower School literacy is built on “structured literacy principles.”",
+      "of": "1022df67",
+      "at": [
+        "providence-day:services.groups[0].rows[1].detail"
+      ],
+      "t": "لا يُذكر أي تدخّل في القراءة. ويقوم تعليم القراءة والكتابة في Lower School على «مبادئ التعليم المنظَّم للقراءة والكتابة»."
+    },
+    {
+      "text": "Math intervention",
+      "of": "9fc9f294",
+      "at": [
+        "providence-day:services.groups[0].rows[2].service",
+        "charlotte-catholic:services.groups[0].rows[2].service",
+        "charlotte-country-day:services.groups[0].rows[2].service",
+        "cannon:services.groups[0].rows[2].service",
+        "davidson-day:services.groups[0].rows[2].service",
+        "hickory-grove-christian:services.groups[0].rows[2].service"
+      ],
+      "t": "التدخّل في الرياضيات"
+    },
+    {
+      "text": "No math intervention is named. Kindergarten through fifth grade use Singapore Math.",
+      "of": "c7c9b332",
+      "at": [
+        "providence-day:services.groups[0].rows[2].detail"
+      ],
+      "t": "لا يُذكر أي تدخّل في الرياضيات. وتستخدم الصفوف من الروضة حتى الصف الخامس Singapore Math."
+    },
+    {
+      "text": "1:1 / small-group instruction",
+      "of": "c8ed8f2d",
+      "at": [
+        "providence-day:services.groups[0].rows[3].service",
+        "charlotte-catholic:services.groups[0].rows[3].service",
+        "charlotte-country-day:services.groups[0].rows[3].service",
+        "cannon:services.groups[0].rows[3].service",
+        "davidson-day:services.groups[0].rows[3].service"
+      ],
+      "t": "تعليم 1:1 / في مجموعات صغيرة"
+    },
+    {
+      "text": "The PD Tutoring Program offers “one-on-one tutoring in most subject areas and at all grade levels,” before and after school. Parents pay the tutor weekly or monthly; no rate is published.",
+      "of": "731cf871",
+      "at": [
+        "providence-day:services.groups[0].rows[3].detail"
+      ],
+      "t": "يقدّم PD Tutoring Program «دروسًا خصوصية فردية في معظم المواد وفي جميع الصفوف»، قبل الدوام وبعده. ويدفع الوالدان للمدرّس/ة أسبوعيًا أو شهريًا؛ ولا يُنشر أي سعر."
+    },
+    {
+      "text": "Executive-function coaching",
+      "of": "7e3c07fa",
+      "at": [
+        "providence-day:services.groups[0].rows[4].service",
+        "charlotte-catholic:services.groups[0].rows[4].service",
+        "charlotte-country-day:services.groups[0].rows[4].service",
+        "cannon:services.groups[0].rows[5].service",
+        "davidson-day:services.groups[0].rows[5].service",
+        "hickory-grove-christian:services.groups[0].rows[5].service"
+      ],
+      "t": "التدريب على الوظائف التنفيذية"
+    },
+    {
+      "text": "Not listed by the school.",
+      "of": "6bbf4ac9",
+      "at": [
+        "providence-day:services.groups[0].rows[4].detail",
+        "providence-day:services.groups[0].rows[5].detail",
+        "providence-day:services.groups[0].rows[7].detail",
+        "providence-day:services.groups[0].rows[8].detail",
+        "providence-day:services.groups[0].rows[9].detail",
+        "providence-day:services.groups[1].rows[2].detail",
+        "providence-day:services.groups[3].rows[1].detail",
+        "charlotte-catholic:services.groups[1].rows[0].detail",
+        "charlotte-catholic:services.groups[1].rows[1].detail",
+        "charlotte-catholic:services.groups[1].rows[2].detail",
+        "charlotte-country-day:services.groups[1].rows[2].detail",
+        "cannon:services.groups[1].rows[1].detail",
+        "cannon:services.groups[1].rows[2].detail",
+        "davidson-day:services.groups[1].rows[2].detail",
+        "hickory-grove-christian:services.groups[1].rows[0].detail",
+        "hickory-grove-christian:services.groups[1].rows[1].detail",
+        "hickory-grove-christian:services.groups[1].rows[2].detail"
+      ],
+      "t": "لم تذكره المدرسة."
+    },
+    {
+      "text": "Learning-support class",
+      "of": "fd470495",
+      "at": [
+        "providence-day:services.groups[0].rows[5].service",
+        "charlotte-catholic:services.groups[0].rows[5].service",
+        "charlotte-country-day:services.groups[0].rows[5].service",
+        "cannon:services.groups[0].rows[6].service",
+        "davidson-day:services.groups[0].rows[6].service"
+      ],
+      "t": "صف لدعم التعلّم"
+    },
+    {
+      "text": "Accommodations & learning plan",
+      "of": "c65478ab",
+      "at": [
+        "providence-day:services.groups[0].rows[6].service",
+        "charlotte-catholic:services.groups[0].rows[6].service",
+        "charlotte-country-day:services.groups[0].rows[6].service",
+        "cannon:services.groups[0].rows[7].service",
+        "davidson-day:services.groups[0].rows[7].service"
+      ],
+      "t": "التيسيرات وخطة التعلّم"
+    },
+    {
+      "text": "Families “may seek classroom and standardized testing accommodations through the Learning Specialists.”",
+      "of": "1609e11f",
+      "at": [
+        "providence-day:services.groups[0].rows[6].detail",
+        "providence-day:testing.entries[2].text"
+      ],
+      "t": "يمكن للأسر «طلب تيسيرات في الاختبارات الصفية والاختبارات المعيارية من خلال أخصائيي التعلّم»."
+    },
+    {
+      "text": "Specially designed instruction",
+      "of": "0add9126",
+      "at": [
+        "providence-day:services.groups[0].rows[7].service",
+        "charlotte-catholic:services.groups[0].rows[7].service",
+        "charlotte-country-day:services.groups[0].rows[7].service",
+        "cannon:services.groups[0].rows[8].service",
+        "davidson-day:services.groups[0].rows[8].service",
+        "hickory-grove-christian:services.groups[0].rows[8].service"
+      ],
+      "t": "تعليم مصمَّم خصيصًا"
+    },
+    {
+      "text": "Self-contained / separate program",
+      "of": "2586e367",
+      "at": [
+        "providence-day:services.groups[0].rows[8].service",
+        "charlotte-catholic:services.groups[0].rows[8].service",
+        "charlotte-country-day:services.groups[0].rows[8].service",
+        "cannon:services.groups[0].rows[9].service",
+        "davidson-day:services.groups[0].rows[9].service",
+        "hickory-grove-christian:services.groups[0].rows[9].service"
+      ],
+      "t": "برنامج مستقل / صف منفصل"
+    },
+    {
+      "text": "Gifted / advanced",
+      "of": "2de5aed3",
+      "at": [
+        "providence-day:services.groups[0].rows[9].service",
+        "charlotte-catholic:services.groups[0].rows[9].service",
+        "charlotte-country-day:services.groups[0].rows[9].service",
+        "cannon:services.groups[0].rows[10].service",
+        "davidson-day:services.groups[0].rows[10].service",
+        "hickory-grove-christian:services.groups[0].rows[10].service"
+      ],
+      "t": "الموهوبون / المستوى المتقدّم"
+    },
+    {
+      "text": "Eligibility documentation",
+      "of": "4702441c",
+      "at": [
+        "providence-day:services.groups[0].rows[10].service",
+        "charlotte-catholic:services.groups[0].rows[10].service",
+        "charlotte-country-day:services.groups[0].rows[10].service",
+        "cannon:services.groups[0].rows[11].service",
+        "davidson-day:services.groups[0].rows[11].service",
+        "hickory-grove-christian:services.groups[0].rows[11].service"
+      ],
+      "t": "مستندات الأهلية"
+    },
+    {
+      "text": "Services are for students with a diagnosis or an evaluation under way, but the pages do not say what to submit or when.",
+      "of": "306db8c2",
+      "at": [
+        "providence-day:services.groups[0].rows[10].detail"
+      ],
+      "t": "الخدمات مخصّصة للطلاب الذين لديهم تشخيص أو تقييم قيد الإجراء، لكن الصفحات لا تذكر ما يجب تقديمه ولا متى."
+    },
+    {
+      "text": "Therapy & related services",
+      "of": "832d48e5",
+      "at": [
+        "providence-day:services.groups[1].name",
+        "charlotte-catholic:services.groups[1].name",
+        "charlotte-country-day:services.groups[1].name",
+        "cannon:services.groups[1].name",
+        "davidson-day:services.groups[1].name",
+        "hickory-grove-christian:services.groups[1].name"
+      ],
+      "t": "العلاجات والخدمات المرتبطة"
+    },
+    {
+      "text": "Speech-language therapy",
+      "of": "b37d3705",
+      "at": [
+        "providence-day:services.groups[1].rows[0].service",
+        "charlotte-catholic:services.groups[1].rows[0].service",
+        "charlotte-country-day:services.groups[1].rows[0].service",
+        "cannon:services.groups[1].rows[0].service",
+        "davidson-day:services.groups[1].rows[0].service",
+        "hickory-grove-christian:services.groups[1].rows[0].service"
+      ],
+      "t": "علاج النطق واللغة"
+    },
+    {
+      "text": "“Providence Day currently contracts with two speech and language therapists.” Sessions are on campus for Lower School students, and parents pay the clinician directly.",
+      "of": "76185204",
+      "at": [
+        "providence-day:services.groups[1].rows[0].detail"
+      ],
+      "t": "«تتعاقد Providence Day حاليًا مع اثنين من أخصائيي علاج النطق واللغة». وتُعقد الجلسات داخل الحرم لطلاب Lower School، ويدفع الوالدان للمعالج/ة مباشرةً."
+    },
+    {
+      "text": "Occupational therapy",
+      "of": "e216f28e",
+      "at": [
+        "providence-day:services.groups[1].rows[1].service",
+        "charlotte-catholic:services.groups[1].rows[1].service",
+        "charlotte-country-day:services.groups[1].rows[1].service",
+        "cannon:services.groups[1].rows[1].service",
+        "davidson-day:services.groups[1].rows[1].service",
+        "hickory-grove-christian:services.groups[1].rows[1].service"
+      ],
+      "t": "العلاج الوظيفي"
+    },
+    {
+      "text": "For Lower School students, on campus, “with payment from the student’s parents directly to the therapist.”",
+      "of": "586dbf3d",
+      "at": [
+        "providence-day:services.groups[1].rows[1].detail"
+      ],
+      "t": "لطلاب Lower School، داخل الحرم، «مع دفع والدَي الطالب مباشرةً للمعالج»."
+    },
+    {
+      "text": "Physical therapy",
+      "of": "2ab8c569",
+      "at": [
+        "providence-day:services.groups[1].rows[2].service",
+        "charlotte-catholic:services.groups[1].rows[2].service",
+        "charlotte-country-day:services.groups[1].rows[2].service",
+        "cannon:services.groups[1].rows[2].service",
+        "davidson-day:services.groups[1].rows[2].service",
+        "hickory-grove-christian:services.groups[1].rows[2].service"
+      ],
+      "t": "العلاج الطبيعي"
+    },
+    {
+      "text": "Assessment",
+      "of": "7f464e4f",
+      "at": [
+        "providence-day:services.groups[2].name",
+        "charlotte-catholic:services.groups[2].name",
+        "charlotte-country-day:services.groups[2].name",
+        "cannon:services.groups[2].name",
+        "davidson-day:services.groups[2].name",
+        "hickory-grove-christian:services.groups[2].name"
+      ],
+      "t": "التقييم"
+    },
+    {
+      "text": "Early identification",
+      "of": "6e9b9552",
+      "at": [
+        "providence-day:services.groups[2].rows[0].service"
+      ],
+      "t": "التحديد المبكر"
+    },
+    {
+      "text": "Teachers “may also consult with the Learning Specialist” when a learning difference may be holding a student back. Counselors work with teachers and parents on “early identification and intervention.” No screening program is described.",
+      "of": "8a07b8c5",
+      "at": [
+        "providence-day:services.groups[2].rows[0].detail"
+      ],
+      "t": "يمكن للمعلّمين «أيضًا استشارة أخصائي/ة التعلّم» عندما قد يكون فرق في التعلّم سببًا في تعثّر الطالب. ويعمل المرشدون مع المعلّمين والوالدين على «التحديد والتدخّل المبكرين». ولا يُوصف أي برنامج للفحص المبدئي."
+    },
+    {
+      "text": "Testing accommodations",
+      "of": "c0f1a794",
+      "at": [
+        "providence-day:services.groups[2].rows[1].service",
+        "charlotte-catholic:services.groups[2].rows[1].service",
+        "charlotte-country-day:services.groups[2].rows[1].service",
+        "charlotte-country-day:testing.entries[5].title",
+        "cannon:services.groups[2].rows[1].service",
+        "davidson-day:services.groups[2].rows[1].service",
+        "hickory-grove-christian:services.groups[2].rows[0].service"
+      ],
+      "t": "تسهيلات الاختبارات"
+    },
+    {
+      "text": "Requested through the Learning Specialists, for classroom tests and standardized tests. Who files College Board and ACT requests is not stated.",
+      "of": "debab2ee",
+      "at": [
+        "providence-day:services.groups[2].rows[1].detail"
+      ],
+      "t": "تُطلب من خلال أخصائيي التعلّم، للاختبارات الصفية والاختبارات المعيارية. ولا يُذكر من يقدّم الطلبات إلى College Board وACT."
+    },
+    {
+      "text": "Entrance testing",
+      "of": "3e1537ff",
+      "at": [
+        "providence-day:services.groups[2].rows[2].service",
+        "charlotte-catholic:services.groups[2].rows[2].service",
+        "charlotte-country-day:services.groups[2].rows[2].service",
+        "cannon:services.groups[2].rows[2].service",
+        "davidson-day:services.groups[2].rows[2].service",
+        "hickory-grove-christian:services.groups[2].rows[1].service"
+      ],
+      "t": "اختبارات القبول"
+    },
+    {
+      "text": "TK and K: the WPPSI-IV and a School Readiness Screening. Rising 1st grade: the WPPSI-IV. Grades 2–4: the WISC-V. Grade 5 and grades 6–12: the ISEE. International applicants whose primary language is not English also send TOEFL scores.",
+      "of": "2cd9174c",
+      "at": [
+        "providence-day:services.groups[2].rows[2].detail"
+      ],
+      "t": "TK وK: اختبار WPPSI-IV وفحص مبدئي للاستعداد المدرسي. الصاعدون إلى الصف 1: اختبار WPPSI-IV. الصفوف 2–4: اختبار WISC-V. الصف 5 والصفوف 6–12: اختبار ISEE. ويرسل المتقدّمون الدوليون الذين ليست الإنجليزية لغتهم الأولى درجات TOEFL أيضًا."
+    },
+    {
+      "text": "Psychoeducational evaluation",
+      "of": "69f00356",
+      "at": [
+        "providence-day:services.groups[2].rows[3].service",
+        "providence-day:testing.entries[3].title",
+        "charlotte-catholic:services.groups[2].rows[3].service",
+        "charlotte-catholic:testing.entries[1].title",
+        "charlotte-country-day:services.groups[2].rows[3].service",
+        "charlotte-country-day:testing.entries[3].title",
+        "cannon:services.groups[2].rows[3].service",
+        "davidson-day:services.groups[2].rows[3].service",
+        "davidson-day:testing.entries[2].title",
+        "hickory-grove-christian:services.groups[2].rows[2].service"
+      ],
+      "t": "التقييم النفسي التربوي"
+    },
+    {
+      "text": "The school serves students “undergoing psychoeducational evaluations” but does not say who carries them out.",
+      "of": "088aef0c",
+      "at": [
+        "providence-day:services.groups[2].rows[3].detail"
+      ],
+      "t": "تخدم المدرسة الطلاب «الذين يخضعون لتقييمات نفسية تربوية»، لكنها لا تذكر من يُجري هذه التقييمات."
+    },
+    {
+      "text": "Wellness & health",
+      "of": "92456e4a",
+      "at": [
+        "providence-day:services.groups[3].name",
+        "charlotte-catholic:services.groups[3].name",
+        "charlotte-country-day:services.groups[3].name",
+        "cannon:services.groups[3].name",
+        "davidson-day:services.groups[3].name",
+        "hickory-grove-christian:services.groups[3].name"
+      ],
+      "t": "العافية والصحة"
+    },
+    {
+      "text": "Counseling & emotional support",
+      "of": "0613b801",
+      "at": [
+        "providence-day:services.groups[3].rows[0].service",
+        "charlotte-catholic:services.groups[3].rows[0].service",
+        "charlotte-country-day:services.groups[3].rows[0].service",
+        "cannon:services.groups[3].rows[0].service",
+        "davidson-day:services.groups[3].rows[0].service",
+        "hickory-grove-christian:services.groups[3].rows[0].service"
+      ],
+      "t": "الإرشاد والدعم العاطفي"
+    },
+    {
+      "text": "Two school counselors in each division offer “direct counseling services,” and Middle and Upper School students meet in small Advisory groups.",
+      "of": "1d7ee7d9",
+      "at": [
+        "providence-day:services.groups[3].rows[0].detail"
+      ],
+      "t": "يقدّم مرشدان/مرشدتان مدرسيان في كل قسم «خدمات إرشاد مباشرة»، ويلتقي طلاب Middle School وUpper School في مجموعات إرشادية صغيرة (Advisory)."
+    },
+    {
+      "text": "Emotional & behavioral intervention",
+      "of": "a9f79269",
+      "at": [
+        "providence-day:services.groups[3].rows[1].service",
+        "charlotte-catholic:services.groups[3].rows[1].service",
+        "charlotte-country-day:services.groups[3].rows[1].service",
+        "cannon:services.groups[3].rows[1].service",
+        "davidson-day:services.groups[3].rows[2].service",
+        "hickory-grove-christian:services.groups[3].rows[1].service"
+      ],
+      "t": "التدخّل العاطفي والسلوكي"
+    },
+    {
+      "text": "Crisis resources",
+      "of": "e074ef65",
+      "at": [
+        "providence-day:services.groups[3].rows[2].service",
+        "charlotte-catholic:services.groups[3].rows[2].service",
+        "charlotte-country-day:services.groups[3].rows[2].service",
+        "cannon:services.groups[3].rows[2].service",
+        "davidson-day:services.groups[3].rows[3].service",
+        "hickory-grove-christian:services.groups[3].rows[2].service"
+      ],
+      "t": "موارد الأزمات"
+    },
+    {
+      "text": "No crisis lines are listed. School counselors are trained in “crisis prevention and intervention.”",
+      "of": "dd59ef16",
+      "at": [
+        "providence-day:services.groups[3].rows[2].detail"
+      ],
+      "t": "لا تُدرج أي خطوط للأزمات. والمرشدون المدرسيون مدرَّبون على «الوقاية من الأزمات والتدخّل فيها»."
+    },
+    {
+      "text": "School psychologist",
+      "of": "61585e81",
+      "at": [
+        "providence-day:services.groups[3].rows[3].service",
+        "charlotte-catholic:services.groups[3].rows[3].service",
+        "charlotte-country-day:services.groups[3].rows[3].service",
+        "cannon:services.groups[3].rows[3].service",
+        "davidson-day:services.groups[3].rows[4].service",
+        "hickory-grove-christian:services.groups[3].rows[3].service"
+      ],
+      "t": "أخصائي نفسي مدرسي"
+    },
+    {
+      "text": "None named.",
+      "of": "59c2d1bc",
+      "at": [
+        "providence-day:services.groups[3].rows[3].detail",
+        "charlotte-catholic:services.groups[3].rows[3].detail",
+        "cannon:services.groups[3].rows[3].detail",
+        "davidson-day:services.groups[3].rows[4].detail",
+        "hickory-grove-christian:services.groups[3].rows[3].detail",
+        "hickory-grove-christian:services.groups[3].rows[4].detail"
+      ],
+      "t": "لم يُذكر أحد بالاسم."
+    },
+    {
+      "text": "School nurse",
+      "of": "cf02f710",
+      "at": [
+        "providence-day:services.groups[3].rows[4].service",
+        "charlotte-catholic:services.groups[3].rows[4].service",
+        "charlotte-country-day:services.groups[3].rows[4].service",
+        "cannon:services.groups[3].rows[4].service",
+        "davidson-day:services.groups[3].rows[5].service",
+        "hickory-grove-christian:services.groups[3].rows[4].service"
+      ],
+      "t": "ممرّض مدرسي"
+    },
+    {
+      "text": "Health Room nurses are available 7:45 a.m. to 3:45 p.m., Monday through Friday, and Extended Day has its own nurse.",
+      "of": "fda9a520",
+      "at": [
+        "providence-day:services.groups[3].rows[4].detail"
+      ],
+      "t": "يتوفر ممرّضو/ممرّضات Health Room من 7:45 صباحًا حتى 3:45 مساءً، من الاثنين إلى الجمعة، ولـ Extended Day ممرّض/ة خاص/ة به."
+    },
+    {
+      "text": "Language",
+      "of": "9a73db9b",
+      "at": [
+        "providence-day:services.groups[4].name",
+        "charlotte-catholic:services.groups[4].name",
+        "charlotte-country-day:services.groups[4].name",
+        "cannon:services.groups[4].name",
+        "davidson-day:services.groups[4].name",
+        "hickory-grove-christian:services.groups[4].name"
+      ],
+      "t": "اللغة"
+    },
+    {
+      "text": "ESL / English-language support",
+      "of": "ffd3df8c",
+      "at": [
+        "providence-day:services.groups[4].rows[0].service",
+        "charlotte-catholic:services.groups[4].rows[0].service",
+        "charlotte-country-day:services.groups[4].rows[0].service",
+        "cannon:services.groups[4].rows[0].service",
+        "davidson-day:services.groups[4].rows[0].service",
+        "hickory-grove-christian:services.groups[4].rows[0].service"
+      ],
+      "t": "ESL / دعم اللغة الإنجليزية"
+    },
+    {
+      "text": "Not described on the school’s pages.",
+      "of": "8920b8b7",
+      "at": [
+        "providence-day:services.groups[4].rows[0].detail",
+        "charlotte-catholic:services.groups[4].rows[0].detail"
+      ],
+      "t": "غير موصوف في صفحات المدرسة."
+    },
+    {
+      "text": "Speech-language and occupational therapy happen on campus for Lower School students, paid to the provider. Physical therapy is not listed.",
+      "of": "89a22991",
+      "at": [
+        "providence-day:therapy.headline"
+      ],
+      "t": "يُقدَّم علاج النطق واللغة والعلاج الوظيفي داخل الحرم لطلاب Lower School، ويُدفع ثمنهما لمقدّم الخدمة. ولا يُدرج العلاج الطبيعي."
+    },
+    {
+      "text": "Speech-language",
+      "of": "d9f2c22c",
+      "at": [
+        "providence-day:therapy.items[0].name",
+        "charlotte-catholic:therapy.items[0].name",
+        "charlotte-country-day:therapy.items[0].name",
+        "cannon:therapy.items[0].name",
+        "davidson-day:therapy.items[0].name",
+        "hickory-grove-christian:therapy.items[0].name"
+      ],
+      "t": "النطق واللغة"
+    },
+    {
+      "text": "Two contracted therapists, on campus, for Lower School students. No rate is published.",
+      "of": "afe1a998",
+      "at": [
+        "providence-day:therapy.items[0].detail"
+      ],
+      "t": "معالجان/معالجتان متعاقَد معهما، داخل الحرم، لطلاب Lower School. ولا يُنشر أي سعر."
+    },
+    {
+      "text": "Occupational",
+      "of": "a971a0b7",
+      "at": [
+        "providence-day:therapy.items[1].name",
+        "charlotte-catholic:therapy.items[1].name",
+        "charlotte-country-day:therapy.items[1].name",
+        "cannon:therapy.items[1].name",
+        "davidson-day:therapy.items[1].name",
+        "hickory-grove-christian:therapy.items[1].name"
+      ],
+      "t": "الوظيفي"
+    },
+    {
+      "text": "On campus, for Lower School students. No rate is published.",
+      "of": "df080c26",
+      "at": [
+        "providence-day:therapy.items[1].detail"
+      ],
+      "t": "داخل الحرم، لطلاب Lower School. ولا يُنشر أي سعر."
+    },
+    {
+      "text": "Physical",
+      "of": "d7c1ee80",
+      "at": [
+        "providence-day:therapy.items[2].name",
+        "charlotte-catholic:therapy.items[2].name",
+        "charlotte-country-day:therapy.items[2].name",
+        "cannon:therapy.items[2].name",
+        "davidson-day:therapy.items[2].name",
+        "hickory-grove-christian:therapy.items[2].name"
+      ],
+      "t": "الطبيعي"
+    },
+    {
+      "text": "Tutoring and Related Services Coordinator",
+      "of": "ff58ac8b",
+      "at": [
+        "providence-day:therapy.people[0].role",
+        "providence-day:staff.people[11].role"
+      ],
+      "t": "منسّق/ة الدروس الخصوصية والخدمات ذات الصلة"
+    },
+    {
+      "text": "The therapists are not named. When a student needs more specialized help, the Learning Specialists work with parents to find outside services.",
+      "of": "edef193f",
+      "at": [
+        "providence-day:therapy.note"
+      ],
+      "t": "لا تُذكر أسماء المعالجين. وعندما يحتاج الطالب إلى مساعدة أكثر تخصصًا، يعمل أخصائيو التعلّم مع الوالدين لإيجاد خدمات خارجية."
+    },
+    {
+      "text": "Teachers and counselors flag a possible learning need, and the Learning Specialists arrange accommodations. The school does not say who does evaluations.",
+      "of": "7ed77757",
+      "at": [
+        "providence-day:testing.headline"
+      ],
+      "t": "ينبّه المعلّمون والمرشدون إلى احتمال وجود حاجة تعلّمية، ويرتّب أخصائيو التعلّم التيسيرات. ولا تذكر المدرسة من يُجري التقييمات."
+    },
+    {
+      "text": "Teacher consultation",
+      "of": "c1b82a9e",
+      "at": [
+        "providence-day:testing.entries[0].title"
+      ],
+      "t": "استشارة المعلّمين"
+    },
+    {
+      "text": "Teachers “may also consult with the Learning Specialist when a potential learning difference may be interfering with a student’s academic progress.”",
+      "of": "a84893f8",
+      "at": [
+        "providence-day:testing.entries[0].text"
+      ],
+      "t": "يمكن للمعلّمين «أيضًا استشارة أخصائي/ة التعلّم عندما يكون فرق محتمل في التعلّم قد يعيق التقدّم الدراسي للطالب»."
+    },
+    {
+      "text": "Counselors’ early identification",
+      "of": "6bab28a8",
+      "at": [
+        "providence-day:testing.entries[1].title"
+      ],
+      "t": "التحديد المبكر من قِبل المرشدين"
+    },
+    {
+      "text": "School counselors “collaborate with teachers and parents on early identification and intervention of children’s academic and social-emotional needs.”",
+      "of": "c2c34dc3",
+      "at": [
+        "providence-day:testing.entries[1].text"
+      ],
+      "t": "يقوم المرشدون المدرسيون بـ«التعاون مع المعلّمين والوالدين على التحديد والتدخّل المبكرين في احتياجات الأطفال الدراسية والاجتماعية والعاطفية»."
+    },
+    {
+      "text": "Accommodations",
+      "of": "da216088",
+      "at": [
+        "providence-day:testing.entries[2].title"
+      ],
+      "t": "التيسيرات"
+    },
+    {
+      "text": "Who files College Board and ACT requests is not stated.",
+      "of": "cdf21e20",
+      "at": [
+        "providence-day:testing.entries[2].muted"
+      ],
+      "t": "لا يُذكر من يقدّم الطلبات إلى College Board وACT."
+    },
+    {
+      "text": "Services cover students “undergoing psychoeducational evaluations,” but the pages do not say who carries them out or whether the school keeps a list of evaluators.",
+      "of": "d56f3086",
+      "at": [
+        "providence-day:testing.entries[3].text"
+      ],
+      "t": "تشمل الخدمات الطلاب «الذين يخضعون لتقييمات نفسية تربوية»، لكن الصفحات لا تذكر من يُجريها ولا ما إذا كانت المدرسة تحتفظ بقائمة بالمقيّمين."
+    },
+    {
+      "text": "Documents for an existing plan",
+      "of": "4dc15d39",
+      "at": [
+        "providence-day:testing.entries[4].title"
+      ],
+      "t": "وثائق لخطة قائمة"
+    },
+    {
+      "text": "The pages do not say what a family should send about an earlier diagnosis, 504 plan or IEP, or when.",
+      "of": "06facc2a",
+      "at": [
+        "providence-day:testing.entries[4].text"
+      ],
+      "t": "لا تذكر الصفحات ما يجب على الأسرة إرساله عن تشخيص سابق أو خطة 504 أو IEP، ولا متى."
+    },
+    {
+      "text": "Fifteen named staff: the four Learning Specialists, six school counselors, the Student Services Liaison, the Tutoring and Related Services Coordinator and three nurses.",
+      "of": "f34cb694",
+      "at": [
+        "providence-day:staff.headline"
+      ],
+      "t": "خمسة عشر موظفًا بالاسم: أخصائيو التعلّم الأربعة، وستة مرشدين/مرشدات مدرسيين، ومسؤول/ة الاتصال في Student Services، ومنسّق/ة الدروس الخصوصية والخدمات ذات الصلة، وثلاثة ممرّضين/ممرّضات."
+    },
+    {
+      "text": "Middle School Counselor and Student Services Department Chair",
+      "of": "7cf8c39b",
+      "at": [
+        "providence-day:staff.people[0].role"
+      ],
+      "t": "مرشد/ة Middle School ورئيس/ة قسم Student Services"
+    },
+    {
+      "text": "Lower School Learning Specialist",
+      "of": "28342de9",
+      "at": [
+        "providence-day:staff.people[1].role",
+        "cannon:staff.people[0].role"
+      ],
+      "t": "أخصائي/ة التعلّم في Lower School"
+    },
+    {
+      "text": "Lower School Counselor",
+      "of": "cca1ced8",
+      "at": [
+        "providence-day:staff.people[2].role",
+        "providence-day:staff.people[3].role",
+        "charlotte-country-day:staff.people[29].role",
+        "davidson-day:staff.people[14].role"
+      ],
+      "t": "مرشد/ة Lower School"
+    },
+    {
+      "text": "Middle School Learning Specialist",
+      "of": "51223e7f",
+      "at": [
+        "providence-day:staff.people[4].role"
+      ],
+      "t": "أخصائي/ة التعلّم في Middle School"
+    },
+    {
+      "text": "Middle School Counselor",
+      "of": "c1f784da",
+      "at": [
+        "providence-day:staff.people[5].role",
+        "charlotte-country-day:staff.people[31].role"
+      ],
+      "t": "مرشد/ة Middle School"
+    },
+    {
+      "text": "Upper School Learning Specialist",
+      "of": "3464be0e",
+      "at": [
+        "providence-day:staff.people[6].role",
+        "providence-day:staff.people[7].role",
+        "cannon:staff.people[3].role"
+      ],
+      "t": "أخصائي/ة التعلّم في Upper School"
+    },
+    {
+      "text": "Upper School Counselor",
+      "of": "9b93583f",
+      "at": [
+        "providence-day:staff.people[8].role",
+        "providence-day:staff.people[9].role",
+        "charlotte-country-day:staff.people[33].role",
+        "cannon:staff.people[10].role",
+        "cannon:staff.people[11].role"
+      ],
+      "t": "مرشد/ة Upper School"
+    },
+    {
+      "text": "Student Services Liaison",
+      "of": "fed025bf",
+      "at": [
+        "providence-day:staff.people[10].role"
+      ],
+      "t": "مسؤول/ة الاتصال في Student Services"
+    },
+    {
+      "text": "Health Room nurse (RN)",
+      "of": "04b1370a",
+      "at": [
+        "providence-day:staff.people[12].role",
+        "providence-day:staff.people[13].role"
+      ],
+      "t": "ممرّض/ة Health Room (RN)"
+    },
+    {
+      "text": "Extended Day nurse",
+      "of": "125e418b",
+      "at": [
+        "providence-day:staff.people[14].role"
+      ],
+      "t": "ممرّض/ة Extended Day"
+    },
+    {
+      "text": "To begin, contact your child’s division Learning Specialist.",
+      "of": "0595829e",
+      "at": [
+        "providence-day:staff.note.strong"
+      ],
+      "t": "للبدء، تواصل مع أخصائي/ة التعلّم في القسم الذي يدرس فيه طفلك."
+    },
+    {
+      "text": "Summer tutorials can be arranged through the Tutoring and Related Services Coordinator.",
+      "of": "42b17ad6",
+      "at": [
+        "providence-day:staff.note.muted"
+      ],
+      "t": "يمكن ترتيب دروس صيفية من خلال منسّق/ة الدروس الخصوصية والخدمات ذات الصلة."
+    },
+    {
+      "text": "Twelve questions to take on the tour, covering what the school’s site leaves unanswered: prior plans, evaluations, costs, therapy beyond Lower School and support during the school day.",
+      "of": "9c3983e2",
+      "at": [
+        "providence-day:ask.headline"
+      ],
+      "t": "اثنا عشر سؤالًا لطرحها خلال الزيارة، حول ما يتركه موقع المدرسة بلا إجابة: الخطط السابقة، والتقييمات، والتكاليف، والعلاج بعد Lower School، والدعم خلال اليوم الدراسي."
+    },
+    {
+      "text": "How do you handle a 504 plan or IEP from a previous school, and who decides what support my child gets?",
+      "of": "6b2eb71e",
+      "at": [
+        "providence-day:ask.questions[0]"
+      ],
+      "t": "كيف تتعاملون مع خطة 504 أو IEP من مدرسة سابقة، ومن يقرّر الدعم الذي يحصل عليه طفلي؟"
+    },
+    {
+      "text": "What documents should we send about a diagnosis or evaluation, and should they come with the application or after enrollment?",
+      "of": "8e55a8c7",
+      "at": [
+        "providence-day:ask.questions[1]"
+      ],
+      "t": "ما الوثائق التي يجب أن نرسلها عن تشخيص أو تقييم، وهل ترفق بطلب الالتحاق أم تُرسل بعد التسجيل؟"
+    },
+    {
+      "text": "Who does psychoeducational evaluations? Do you keep a list of outside evaluators?",
+      "of": "6520b2d8",
+      "at": [
+        "providence-day:ask.questions[2]"
+      ],
+      "t": "من يُجري التقييمات النفسية التربوية؟ وهل لديكم قائمة بمقيّمين من خارج المدرسة؟"
+    },
+    {
+      "text": "What does the PD Tutoring Program cost, and what do speech and occupational therapy sessions cost?",
+      "of": "47e6371b",
+      "at": [
+        "providence-day:ask.questions[3]"
+      ],
+      "t": "كم تكلفة PD Tutoring Program، وكم تكلفة جلسات علاج النطق والعلاج الوظيفي؟"
+    },
+    {
+      "text": "Can Middle and Upper School students see the speech or occupational therapist on campus?",
+      "of": "7c8ae6a7",
+      "at": [
+        "providence-day:ask.questions[4]"
+      ],
+      "t": "هل يمكن لطلاب Middle School وUpper School مراجعة معالج/ة النطق أو المعالج/ة الوظيفي/ة داخل الحرم؟"
+    },
+    {
+      "text": "Is there a reading or math intervention beyond the classroom curriculum?",
+      "of": "6c893ac5",
+      "at": [
+        "providence-day:ask.questions[5]"
+      ],
+      "t": "هل يوجد تدخّل في القراءة أو الرياضيات يتجاوز منهج الفصل الدراسي؟"
+    },
+    {
+      "text": "Is executive-function coaching or a support period available during the school day?",
+      "of": "224ccc3a",
+      "at": [
+        "providence-day:ask.questions[6]"
+      ],
+      "t": "هل يتوفر تدريب على الوظائف التنفيذية أو حصة دعم خلال اليوم الدراسي؟"
+    },
+    {
+      "text": "Who files College Board and ACT accommodation requests?",
+      "of": "3e51a21b",
+      "at": [
+        "providence-day:ask.questions[7]"
+      ],
+      "t": "من يقدّم طلبات التيسيرات إلى College Board وACT؟"
+    },
+    {
+      "text": "Is there a school psychologist?",
+      "of": "1f66e227",
+      "at": [
+        "providence-day:ask.questions[8]",
+        "charlotte-catholic:ask.questions[7]"
+      ],
+      "t": "هل يوجد أخصائي نفسي في المدرسة؟"
+    },
+    {
+      "text": "Which crisis resources do you share with families?",
+      "of": "3e115188",
+      "at": [
+        "providence-day:ask.questions[9]"
+      ],
+      "t": "ما موارد الأزمات التي تشاركونها مع الأسر؟"
+    },
+    {
+      "text": "Is any English-language (ESL) support offered?",
+      "of": "4d801524",
+      "at": [
+        "providence-day:ask.questions[10]",
+        "charlotte-catholic:ask.questions[11]",
+        "cannon:ask.questions[7]",
+        "davidson-day:ask.questions[8]"
+      ],
+      "t": "هل يُقدَّم أي دعم في اللغة الإنجليزية (ESL)؟"
+    },
+    {
+      "text": "Is there support for gifted learners?",
+      "of": "666ca8d5",
+      "at": [
+        "providence-day:ask.questions[11]"
+      ],
+      "t": "هل يوجد دعم للمتعلّمين الموهوبين؟"
+    },
+    {
+      "text": "December 7, 2026",
+      "of": "271bac65",
+      "at": [
+        "providence-day:ask.asOf"
+      ],
+      "t": "7 ديسمبر 2026"
+    },
+    {
       "text": "Charlotte Catholic runs two programs: the Academic Achievement Program, formerly the Learning Support Program, for students with a psychologist’s DSM diagnosis, and the Options/Pathways Program, “tailored specifically for students with developmental disabilities.”",
       "of": "4bfa9727",
       "at": [
@@ -245,48 +1413,12 @@
       "t": "St. Augustine Scholars Program هو «مسار للتميّز مدته أربع سنوات». ولا يُوصف أي تحديد أو خدمات للطلاب الموهوبين."
     },
     {
-      "text": "Learning & academic support",
-      "of": "b050d84b",
-      "at": [
-        "charlotte-catholic:services.groups[0].name",
-        "charlotte-country-day:services.groups[0].name",
-        "cannon:services.groups[0].name",
-        "davidson-day:services.groups[0].name",
-        "hickory-grove-christian:services.groups[0].name"
-      ],
-      "t": "الدعم الأكاديمي ودعم التعلّم"
-    },
-    {
-      "text": "Specialized teachers",
-      "of": "04298f91",
-      "at": [
-        "charlotte-catholic:services.groups[0].rows[0].service",
-        "charlotte-country-day:services.groups[0].rows[0].service",
-        "cannon:services.groups[0].rows[0].service",
-        "davidson-day:services.groups[0].rows[0].service",
-        "hickory-grove-christian:services.groups[0].rows[0].service"
-      ],
-      "t": "معلمون متخصصون"
-    },
-    {
       "text": "Three Academic Achievement Program teachers, one each for 9th grade, 10th grade, and 11th and 12th grade, plus a test coordinator and a testing proctor. The Options/Pathways Program has its own co-directors and staff.",
       "of": "4ea05c70",
       "at": [
         "charlotte-catholic:services.groups[0].rows[0].detail"
       ],
       "t": "ثلاثة معلّمين/معلّمات في Academic Achievement Program، واحد/ة للصف التاسع، وواحد/ة للصف العاشر، وواحد/ة للصفين الحادي عشر والثاني عشر، إضافة إلى منسّق/ة اختبارات ومراقب/ة اختبارات. ولـ Options/Pathways Program مديرون مشاركون وموظفون خاصون به."
-    },
-    {
-      "text": "Reading intervention",
-      "of": "18b7d3f0",
-      "at": [
-        "charlotte-catholic:services.groups[0].rows[1].service",
-        "charlotte-country-day:services.groups[0].rows[1].service",
-        "cannon:services.groups[0].rows[1].service",
-        "davidson-day:services.groups[0].rows[1].service",
-        "hickory-grove-christian:services.groups[0].rows[1].service"
-      ],
-      "t": "التدخّل في القراءة"
     },
     {
       "text": "No reading-intervention method is named for Academic Achievement students.",
@@ -297,35 +1429,12 @@
       "t": "لا تُذكر أي طريقة للتدخّل في القراءة لطلاب Academic Achievement."
     },
     {
-      "text": "Math intervention",
-      "of": "9fc9f294",
-      "at": [
-        "charlotte-catholic:services.groups[0].rows[2].service",
-        "charlotte-country-day:services.groups[0].rows[2].service",
-        "cannon:services.groups[0].rows[2].service",
-        "davidson-day:services.groups[0].rows[2].service",
-        "hickory-grove-christian:services.groups[0].rows[2].service"
-      ],
-      "t": "التدخّل في الرياضيات"
-    },
-    {
       "text": "No math intervention is described for Academic Achievement students. Options Program students take life-skills math courses.",
       "of": "88154ecb",
       "at": [
         "charlotte-catholic:services.groups[0].rows[2].detail"
       ],
       "t": "لا يُوصف أي تدخّل في الرياضيات لطلاب Academic Achievement. ويدرس طلاب Options Program مقرّرات في رياضيات الحياة اليومية."
-    },
-    {
-      "text": "1:1 / small-group instruction",
-      "of": "c8ed8f2d",
-      "at": [
-        "charlotte-catholic:services.groups[0].rows[3].service",
-        "charlotte-country-day:services.groups[0].rows[3].service",
-        "cannon:services.groups[0].rows[3].service",
-        "davidson-day:services.groups[0].rows[3].service"
-      ],
-      "t": "تعليم 1:1 / في مجموعات صغيرة"
     },
     {
       "text": "Program teachers provide “individual, small group, and/or push-in support” for students who need the most help.",
@@ -336,35 +1445,12 @@
       "t": "يقدّم معلّمو البرنامج «دعمًا فرديًا، وفي مجموعات صغيرة، و/أو داخل الصف» للطلاب الأكثر حاجة إلى المساعدة."
     },
     {
-      "text": "Executive-function coaching",
-      "of": "7e3c07fa",
-      "at": [
-        "charlotte-catholic:services.groups[0].rows[4].service",
-        "charlotte-country-day:services.groups[0].rows[4].service",
-        "cannon:services.groups[0].rows[5].service",
-        "davidson-day:services.groups[0].rows[5].service",
-        "hickory-grove-christian:services.groups[0].rows[5].service"
-      ],
-      "t": "التدريب على الوظائف التنفيذية"
-    },
-    {
       "text": "The Academic Skills course teaches “executive function strategies and self-advocacy alongside lessons that develop independent work habits and effective time management and organizational skills.”",
       "of": "f75783e1",
       "at": [
         "charlotte-catholic:services.groups[0].rows[4].detail"
       ],
       "t": "يعلّم مقرّر Academic Skills «استراتيجيات الوظائف التنفيذية والدفاع عن الذات إلى جانب دروس تنمّي عادات العمل المستقل والإدارة الفعّالة للوقت ومهارات التنظيم»."
-    },
-    {
-      "text": "Learning-support class",
-      "of": "fd470495",
-      "at": [
-        "charlotte-catholic:services.groups[0].rows[5].service",
-        "charlotte-country-day:services.groups[0].rows[5].service",
-        "cannon:services.groups[0].rows[6].service",
-        "davidson-day:services.groups[0].rows[6].service"
-      ],
-      "t": "صف لدعم التعلّم"
     },
     {
       "text": "Academic Skills (508 for grades 9–10, 509 for grades 11–12) is a one-semester elective, weighted A = 4. Guided Academic Support (511) follows in grades 10–12 and is not weighted into the GPA.",
@@ -375,35 +1461,12 @@
       "t": "Academic Skills (508 للصفين 9–10، و509 للصفين 11–12) مقرّر اختياري لفصل دراسي واحد، بوزن A = 4. ثم يأتي Guided Academic Support (511) في الصفوف 10–12، ولا يُحتسب في GPA."
     },
     {
-      "text": "Accommodations & learning plan",
-      "of": "c65478ab",
-      "at": [
-        "charlotte-catholic:services.groups[0].rows[6].service",
-        "charlotte-country-day:services.groups[0].rows[6].service",
-        "cannon:services.groups[0].rows[7].service",
-        "davidson-day:services.groups[0].rows[7].service"
-      ],
-      "t": "التيسيرات وخطة التعلّم"
-    },
-    {
       "text": "The program’s goals include “Identify, provide, and assess accommodations and interventions,” and approved accommodations are recorded in a “Student Accommodation Plan.”",
       "of": "f74d7515",
       "at": [
         "charlotte-catholic:services.groups[0].rows[6].detail"
       ],
       "t": "من أهداف البرنامج «تحديد التيسيرات والتدخّلات وتقديمها وتقييمها»، وتُسجَّل التيسيرات المعتمدة في «Student Accommodation Plan»."
-    },
-    {
-      "text": "Specially designed instruction",
-      "of": "0add9126",
-      "at": [
-        "charlotte-catholic:services.groups[0].rows[7].service",
-        "charlotte-country-day:services.groups[0].rows[7].service",
-        "cannon:services.groups[0].rows[8].service",
-        "davidson-day:services.groups[0].rows[8].service",
-        "hickory-grove-christian:services.groups[0].rows[8].service"
-      ],
-      "t": "تعليم مصمَّم خصيصًا"
     },
     {
       "text": "Options Program only: a “Life Skills Curriculum” of “Specialized English and Mathematics courses,” alongside classes with peers.",
@@ -414,36 +1477,12 @@
       "t": "في Options Program فقط: «منهج المهارات الحياتية» القائم على «مقرّرات متخصصة في الإنجليزية والرياضيات»، إلى جانب حصص مع الأقران."
     },
     {
-      "text": "Self-contained / separate program",
-      "of": "2586e367",
-      "at": [
-        "charlotte-catholic:services.groups[0].rows[8].service",
-        "charlotte-country-day:services.groups[0].rows[8].service",
-        "cannon:services.groups[0].rows[9].service",
-        "davidson-day:services.groups[0].rows[9].service",
-        "hickory-grove-christian:services.groups[0].rows[9].service"
-      ],
-      "t": "برنامج مستقل / صف منفصل"
-    },
-    {
       "text": "Options Program only, for students with developmental disabilities. 2026-27 tuition is $24,077 at the Community rate and $18,345 at the Participating Catholic rate, in place of the standard $21,562 and $15,041. Graduates receive a Certificate of Achievement, and the Pathways Program extends support two years beyond high school.",
       "of": "ddf2071f",
       "at": [
         "charlotte-catholic:services.groups[0].rows[8].detail"
       ],
       "t": "في Options Program فقط، للطلاب ذوي الإعاقات النمائية. تبلغ الرسوم الدراسية لعام 2026-27 مبلغ $24,077 بالسعر المجتمعي و$18,345 بسعر الكاثوليك المشارِكين، بدلًا من السعرين القياسيين $21,562 و$15,041. ويحصل الخرّيجون على Certificate of Achievement، ويمدّ Pathways Program الدعم سنتين بعد المرحلة الثانوية."
-    },
-    {
-      "text": "Gifted / advanced",
-      "of": "2de5aed3",
-      "at": [
-        "charlotte-catholic:services.groups[0].rows[9].service",
-        "charlotte-country-day:services.groups[0].rows[9].service",
-        "cannon:services.groups[0].rows[10].service",
-        "davidson-day:services.groups[0].rows[10].service",
-        "hickory-grove-christian:services.groups[0].rows[10].service"
-      ],
-      "t": "الموهوبون / المستوى المتقدّم"
     },
     {
       "text": "No gifted program is described. The St. Augustine Scholars Program is a “four-year honors pathway.”",
@@ -454,101 +1493,12 @@
       "t": "لا يُوصف أي برنامج للموهوبين. St. Augustine Scholars Program هو «مسار للتميّز مدته أربع سنوات»."
     },
     {
-      "text": "Eligibility documentation",
-      "of": "4702441c",
-      "at": [
-        "charlotte-catholic:services.groups[0].rows[10].service",
-        "charlotte-country-day:services.groups[0].rows[10].service",
-        "cannon:services.groups[0].rows[11].service",
-        "davidson-day:services.groups[0].rows[11].service",
-        "hickory-grove-christian:services.groups[0].rows[11].service"
-      ],
-      "t": "مستندات الأهلية"
-    },
-    {
       "text": "A Psychoeducational or Neurological Assessment dated within the last three years, and a DSM diagnosis from a psychologist, submitted with the program application.",
       "of": "4638048e",
       "at": [
         "charlotte-catholic:services.groups[0].rows[10].detail"
       ],
       "t": "تقييم نفسي تربوي أو عصبي لا يزيد عمره على ثلاث سنوات، وتشخيص وفق DSM من أخصائي نفسي، يُقدَّمان مع طلب الالتحاق بالبرنامج."
-    },
-    {
-      "text": "Therapy & related services",
-      "of": "832d48e5",
-      "at": [
-        "charlotte-catholic:services.groups[1].name",
-        "charlotte-country-day:services.groups[1].name",
-        "cannon:services.groups[1].name",
-        "davidson-day:services.groups[1].name",
-        "hickory-grove-christian:services.groups[1].name"
-      ],
-      "t": "العلاجات والخدمات المرتبطة"
-    },
-    {
-      "text": "Speech-language therapy",
-      "of": "b37d3705",
-      "at": [
-        "charlotte-catholic:services.groups[1].rows[0].service",
-        "charlotte-country-day:services.groups[1].rows[0].service",
-        "cannon:services.groups[1].rows[0].service",
-        "davidson-day:services.groups[1].rows[0].service",
-        "hickory-grove-christian:services.groups[1].rows[0].service"
-      ],
-      "t": "علاج النطق واللغة"
-    },
-    {
-      "text": "Not listed by the school.",
-      "of": "6bbf4ac9",
-      "at": [
-        "charlotte-catholic:services.groups[1].rows[0].detail",
-        "charlotte-catholic:services.groups[1].rows[1].detail",
-        "charlotte-catholic:services.groups[1].rows[2].detail",
-        "charlotte-country-day:services.groups[1].rows[2].detail",
-        "cannon:services.groups[1].rows[1].detail",
-        "cannon:services.groups[1].rows[2].detail",
-        "davidson-day:services.groups[1].rows[2].detail",
-        "hickory-grove-christian:services.groups[1].rows[0].detail",
-        "hickory-grove-christian:services.groups[1].rows[1].detail",
-        "hickory-grove-christian:services.groups[1].rows[2].detail"
-      ],
-      "t": "لم تذكره المدرسة."
-    },
-    {
-      "text": "Occupational therapy",
-      "of": "e216f28e",
-      "at": [
-        "charlotte-catholic:services.groups[1].rows[1].service",
-        "charlotte-country-day:services.groups[1].rows[1].service",
-        "cannon:services.groups[1].rows[1].service",
-        "davidson-day:services.groups[1].rows[1].service",
-        "hickory-grove-christian:services.groups[1].rows[1].service"
-      ],
-      "t": "العلاج الوظيفي"
-    },
-    {
-      "text": "Physical therapy",
-      "of": "2ab8c569",
-      "at": [
-        "charlotte-catholic:services.groups[1].rows[2].service",
-        "charlotte-country-day:services.groups[1].rows[2].service",
-        "cannon:services.groups[1].rows[2].service",
-        "davidson-day:services.groups[1].rows[2].service",
-        "hickory-grove-christian:services.groups[1].rows[2].service"
-      ],
-      "t": "العلاج الطبيعي"
-    },
-    {
-      "text": "Assessment",
-      "of": "7f464e4f",
-      "at": [
-        "charlotte-catholic:services.groups[2].name",
-        "charlotte-country-day:services.groups[2].name",
-        "cannon:services.groups[2].name",
-        "davidson-day:services.groups[2].name",
-        "hickory-grove-christian:services.groups[2].name"
-      ],
-      "t": "التقييم"
     },
     {
       "text": "Screening & identification",
@@ -567,37 +1517,12 @@
       "t": "لا تُوصف أي عملية للفحص المبدئي."
     },
     {
-      "text": "Testing accommodations",
-      "of": "c0f1a794",
-      "at": [
-        "charlotte-catholic:services.groups[2].rows[1].service",
-        "charlotte-country-day:services.groups[2].rows[1].service",
-        "charlotte-country-day:testing.entries[5].title",
-        "cannon:services.groups[2].rows[1].service",
-        "davidson-day:services.groups[2].rows[1].service",
-        "hickory-grove-christian:services.groups[2].rows[0].service"
-      ],
-      "t": "تسهيلات الاختبارات"
-    },
-    {
       "text": "SAT and ACT Special Testing is “directly administered through Academic Achievement.” The school is a national test center for the SAT but not the ACT.",
       "of": "6b7967fa",
       "at": [
         "charlotte-catholic:services.groups[2].rows[1].detail"
       ],
       "t": "تُدار Special Testing لاختباري SAT وACT «مباشرةً من خلال Academic Achievement». والمدرسة مركز وطني لاختبار SAT، لكنها ليست مركزًا لـ ACT."
-    },
-    {
-      "text": "Entrance testing",
-      "of": "3e1537ff",
-      "at": [
-        "charlotte-catholic:services.groups[2].rows[2].service",
-        "charlotte-country-day:services.groups[2].rows[2].service",
-        "cannon:services.groups[2].rows[2].service",
-        "davidson-day:services.groups[2].rows[2].service",
-        "hickory-grove-christian:services.groups[2].rows[1].service"
-      ],
-      "t": "اختبارات القبول"
     },
     {
       "text": "Course placement for 9th graders uses High School Placement Test results, with middle school grades and records.",
@@ -608,51 +1533,12 @@
       "t": "يعتمد توزيع طلاب الصف التاسع على المقرّرات على نتائج High School Placement Test، إلى جانب درجات المرحلة المتوسطة وسجلاتها."
     },
     {
-      "text": "Psychoeducational evaluation",
-      "of": "69f00356",
-      "at": [
-        "charlotte-catholic:services.groups[2].rows[3].service",
-        "charlotte-catholic:testing.entries[1].title",
-        "charlotte-country-day:services.groups[2].rows[3].service",
-        "charlotte-country-day:testing.entries[3].title",
-        "cannon:services.groups[2].rows[3].service",
-        "davidson-day:services.groups[2].rows[3].service",
-        "davidson-day:testing.entries[2].title",
-        "hickory-grove-christian:services.groups[2].rows[2].service"
-      ],
-      "t": "التقييم النفسي التربوي"
-    },
-    {
       "text": "Done outside the school. The school lists 12 evaluators for families but does not endorse them.",
       "of": "f54fc9ec",
       "at": [
         "charlotte-catholic:services.groups[2].rows[3].detail"
       ],
       "t": "يُجرى خارج المدرسة. تقدّم المدرسة للأسر قائمة تضمّ 12 مقيّمًا، لكنها لا تزكّيهم."
-    },
-    {
-      "text": "Wellness & health",
-      "of": "92456e4a",
-      "at": [
-        "charlotte-catholic:services.groups[3].name",
-        "charlotte-country-day:services.groups[3].name",
-        "cannon:services.groups[3].name",
-        "davidson-day:services.groups[3].name",
-        "hickory-grove-christian:services.groups[3].name"
-      ],
-      "t": "العافية والصحة"
-    },
-    {
-      "text": "Counseling & emotional support",
-      "of": "0613b801",
-      "at": [
-        "charlotte-catholic:services.groups[3].rows[0].service",
-        "charlotte-country-day:services.groups[3].rows[0].service",
-        "cannon:services.groups[3].rows[0].service",
-        "davidson-day:services.groups[3].rows[0].service",
-        "hickory-grove-christian:services.groups[3].rows[0].service"
-      ],
-      "t": "الإرشاد والدعم العاطفي"
     },
     {
       "text": "Five school counselors, assigned by last name and kept for all four years, help with “personal, emotional, or social concerns.” A Director of Counseling counsels new students in grades 10–12.",
@@ -663,36 +1549,12 @@
       "t": "خمسة مرشدين/مرشدات مدرسيين، يُعيَّنون بحسب اسم العائلة ويبقون أنفسهم طوال السنوات الأربع، يساعدون في «المخاوف الشخصية أو العاطفية أو الاجتماعية». ويتولّى Director of Counseling إرشاد الطلاب الجدد في الصفوف 10–12."
     },
     {
-      "text": "Emotional & behavioral intervention",
-      "of": "a9f79269",
-      "at": [
-        "charlotte-catholic:services.groups[3].rows[1].service",
-        "charlotte-country-day:services.groups[3].rows[1].service",
-        "cannon:services.groups[3].rows[1].service",
-        "davidson-day:services.groups[3].rows[2].service",
-        "hickory-grove-christian:services.groups[3].rows[1].service"
-      ],
-      "t": "التدخّل العاطفي والسلوكي"
-    },
-    {
       "text": "A Mental Health Interventionist provides “in-depth short-term counseling” to students referred by their counselors.",
       "of": "1fcc9f4c",
       "at": [
         "charlotte-catholic:services.groups[3].rows[1].detail"
       ],
       "t": "يقدّم أخصائي/ة للتدخّل في الصحة النفسية «إرشادًا معمّقًا قصير الأمد» للطلاب الذين يحيلهم مرشدوهم."
-    },
-    {
-      "text": "Crisis resources",
-      "of": "e074ef65",
-      "at": [
-        "charlotte-catholic:services.groups[3].rows[2].service",
-        "charlotte-country-day:services.groups[3].rows[2].service",
-        "cannon:services.groups[3].rows[2].service",
-        "davidson-day:services.groups[3].rows[3].service",
-        "hickory-grove-christian:services.groups[3].rows[2].service"
-      ],
-      "t": "موارد الأزمات"
     },
     {
       "text": "The school’s crisis page lists the 988 Suicide & Crisis Lifeline and the North Carolina Peer Warmline (855-733-7762).",
@@ -703,42 +1565,6 @@
       "t": "تذكر صفحة الأزمات في المدرسة 988 Suicide & Crisis Lifeline وNorth Carolina Peer Warmline (855-733-7762)."
     },
     {
-      "text": "School psychologist",
-      "of": "61585e81",
-      "at": [
-        "charlotte-catholic:services.groups[3].rows[3].service",
-        "charlotte-country-day:services.groups[3].rows[3].service",
-        "cannon:services.groups[3].rows[3].service",
-        "davidson-day:services.groups[3].rows[4].service",
-        "hickory-grove-christian:services.groups[3].rows[3].service"
-      ],
-      "t": "أخصائي نفسي مدرسي"
-    },
-    {
-      "text": "None named.",
-      "of": "59c2d1bc",
-      "at": [
-        "charlotte-catholic:services.groups[3].rows[3].detail",
-        "cannon:services.groups[3].rows[3].detail",
-        "davidson-day:services.groups[3].rows[4].detail",
-        "hickory-grove-christian:services.groups[3].rows[3].detail",
-        "hickory-grove-christian:services.groups[3].rows[4].detail"
-      ],
-      "t": "لم يُذكر أحد بالاسم."
-    },
-    {
-      "text": "School nurse",
-      "of": "cf02f710",
-      "at": [
-        "charlotte-catholic:services.groups[3].rows[4].service",
-        "charlotte-country-day:services.groups[3].rows[4].service",
-        "cannon:services.groups[3].rows[4].service",
-        "davidson-day:services.groups[3].rows[5].service",
-        "hickory-grove-christian:services.groups[3].rows[4].service"
-      ],
-      "t": "ممرّض مدرسي"
-    },
-    {
       "text": "A lead nurse, who directs student health services for the MACS schools, and two health staff.",
       "of": "25ca0994",
       "at": [
@@ -747,80 +1573,12 @@
       "t": "ممرّض/ة رئيسي/ة يدير/تدير الخدمات الصحية للطلاب في مدارس MACS، واثنان من الطاقم الصحي."
     },
     {
-      "text": "Language",
-      "of": "9a73db9b",
-      "at": [
-        "charlotte-catholic:services.groups[4].name",
-        "charlotte-country-day:services.groups[4].name",
-        "cannon:services.groups[4].name",
-        "davidson-day:services.groups[4].name",
-        "hickory-grove-christian:services.groups[4].name"
-      ],
-      "t": "اللغة"
-    },
-    {
-      "text": "ESL / English-language support",
-      "of": "ffd3df8c",
-      "at": [
-        "charlotte-catholic:services.groups[4].rows[0].service",
-        "charlotte-country-day:services.groups[4].rows[0].service",
-        "cannon:services.groups[4].rows[0].service",
-        "davidson-day:services.groups[4].rows[0].service",
-        "hickory-grove-christian:services.groups[4].rows[0].service"
-      ],
-      "t": "ESL / دعم اللغة الإنجليزية"
-    },
-    {
-      "text": "Not described on the school’s pages.",
-      "of": "8920b8b7",
-      "at": [
-        "charlotte-catholic:services.groups[4].rows[0].detail"
-      ],
-      "t": "غير موصوف في صفحات المدرسة."
-    },
-    {
       "text": "The school’s pages list no speech-language, occupational or physical therapy. Occupational and physical therapy appear only as terms in the Academic Achievement glossary.",
       "of": "95e3407e",
       "at": [
         "charlotte-catholic:therapy.headline"
       ],
       "t": "لا تُدرج صفحات المدرسة أي علاج للنطق واللغة أو علاج وظيفي أو علاج طبيعي. ولا يرد العلاج الوظيفي والعلاج الطبيعي إلا كمصطلحين في مسرد Academic Achievement."
-    },
-    {
-      "text": "Speech-language",
-      "of": "d9f2c22c",
-      "at": [
-        "charlotte-catholic:therapy.items[0].name",
-        "charlotte-country-day:therapy.items[0].name",
-        "cannon:therapy.items[0].name",
-        "davidson-day:therapy.items[0].name",
-        "hickory-grove-christian:therapy.items[0].name"
-      ],
-      "t": "النطق واللغة"
-    },
-    {
-      "text": "Occupational",
-      "of": "a971a0b7",
-      "at": [
-        "charlotte-catholic:therapy.items[1].name",
-        "charlotte-country-day:therapy.items[1].name",
-        "cannon:therapy.items[1].name",
-        "davidson-day:therapy.items[1].name",
-        "hickory-grove-christian:therapy.items[1].name"
-      ],
-      "t": "الوظيفي"
-    },
-    {
-      "text": "Physical",
-      "of": "d7c1ee80",
-      "at": [
-        "charlotte-catholic:therapy.items[2].name",
-        "charlotte-country-day:therapy.items[2].name",
-        "cannon:therapy.items[2].name",
-        "davidson-day:therapy.items[2].name",
-        "hickory-grove-christian:therapy.items[2].name"
-      ],
-      "t": "الطبيعي"
     },
     {
       "text": "When necessary, school counselors “refer students to other professionals for assistance in meeting their personal and academic needs.”",
@@ -1149,14 +1907,6 @@
       "t": "هل يمكن إجراء علاج النطق واللغة أو العلاج الوظيفي أو العلاج الطبيعي داخل الحرم خلال اليوم الدراسي؟"
     },
     {
-      "text": "Is there a school psychologist?",
-      "of": "1f66e227",
-      "at": [
-        "charlotte-catholic:ask.questions[7]"
-      ],
-      "t": "هل يوجد أخصائي نفسي في المدرسة؟"
-    },
-    {
       "text": "Is there a screening process for a student who is struggling but has no diagnosis?",
       "of": "ca7c90fa",
       "at": [
@@ -1179,16 +1929,6 @@
         "charlotte-catholic:ask.questions[10]"
       ],
       "t": "متى مواعيد Special Testing لاختباري SAT وACT هذا العام؟ كلاهما مدرج على أنه TBA."
-    },
-    {
-      "text": "Is any English-language (ESL) support offered?",
-      "of": "4d801524",
-      "at": [
-        "charlotte-catholic:ask.questions[11]",
-        "cannon:ask.questions[7]",
-        "davidson-day:ask.questions[8]"
-      ],
-      "t": "هل يُقدَّم أي دعم في اللغة الإنجليزية (ESL)؟"
     },
     {
       "text": "Beyond Honors, AP and the St. Augustine Scholars Program, is there support for gifted learners?",
@@ -1269,16 +2009,6 @@
         "charlotte-country-day:stats[2].note"
       ],
       "t": "ثلاثة مديرين/مديرات للأقسام، وتسعة عشر أخصائي/ة تعلّم، وأربعة مدرّبين/مدرّبات أكاديميين"
-    },
-    {
-      "text": "school counselors",
-      "of": "83d116a4",
-      "at": [
-        "charlotte-country-day:stats[3].label",
-        "cannon:stats[3].label",
-        "davidson-day:stats[3].label"
-      ],
-      "t": "مرشدون مدرسيون"
     },
     {
       "text": "two in each division, alongside a Director of Health and Wellness",
@@ -1889,15 +2619,6 @@
       "t": "مدير/ة الإرشاد في Lower School"
     },
     {
-      "text": "Lower School Counselor",
-      "of": "cca1ced8",
-      "at": [
-        "charlotte-country-day:staff.people[29].role",
-        "davidson-day:staff.people[14].role"
-      ],
-      "t": "مرشد/ة Lower School"
-    },
-    {
       "text": "Director of Middle School Counseling",
       "of": "f407e15e",
       "at": [
@@ -1906,30 +2627,12 @@
       "t": "مدير/ة الإرشاد في Middle School"
     },
     {
-      "text": "Middle School Counselor",
-      "of": "c1f784da",
-      "at": [
-        "charlotte-country-day:staff.people[31].role"
-      ],
-      "t": "مرشد/ة Middle School"
-    },
-    {
       "text": "Director of Upper School Counseling",
       "of": "ec9d7943",
       "at": [
         "charlotte-country-day:staff.people[32].role"
       ],
       "t": "مدير/ة الإرشاد في Upper School"
-    },
-    {
-      "text": "Upper School Counselor",
-      "of": "9b93583f",
-      "at": [
-        "charlotte-country-day:staff.people[33].role",
-        "cannon:staff.people[10].role",
-        "cannon:staff.people[11].role"
-      ],
-      "t": "مرشد/ة Upper School"
     },
     {
       "text": "Assistant Director of Athletics, Student Health",
@@ -2618,14 +3321,6 @@
       "t": "اثنا عشر موظفًا مُسمًّى: أربعة أخصائيي تعلّم وعمداء، وأخصائي تدخّل في القراءة، ومعلّمان في ARC، وخمسة مرشدين مدرسيين."
     },
     {
-      "text": "Lower School Learning Specialist",
-      "of": "28342de9",
-      "at": [
-        "cannon:staff.people[0].role"
-      ],
-      "t": "أخصائي/ة التعلّم في Lower School"
-    },
-    {
       "text": "Lower School Reading Interventionist",
       "of": "b69d4dbd",
       "at": [
@@ -2640,14 +3335,6 @@
         "cannon:staff.people[2].role"
       ],
       "t": "عميد/ة الدعم الأكاديمي في Middle School"
-    },
-    {
-      "text": "Upper School Learning Specialist",
-      "of": "3464be0e",
-      "at": [
-        "cannon:staff.people[3].role"
-      ],
-      "t": "أخصائي/ة التعلّم في Upper School"
     },
     {
       "text": "Upper School Dean of Academic Support",

@@ -5,6 +5,1174 @@
   "note": "Translate each `text` into `t`. Leave `of` and `at` untouched — they are how the overlay is rebuilt and drift-checked.",
   "strings": [
     {
+      "text": "Providence Day’s Student Services Department has a Learning Specialist in every division and two school counselors in each. Learning Specialist services are for students “diagnosed with learning differences as well as those undergoing psychoeducational evaluations.”",
+      "of": "d76b0dde",
+      "at": [
+        "providence-day:lead.strong"
+      ],
+      "t": "Providence Day యొక్క Student Services విభాగంలో ప్రతి విభాగానికి (division) ఒక అభ్యసన నిపుణులు, ప్రతి దానిలో ఇద్దరు పాఠశాల కౌన్సెలర్లు ఉన్నారు. అభ్యసన నిపుణుల సేవలు “అభ్యసన తేడాలు ఉన్నట్లు నిర్ధారణ అయిన విద్యార్థులతో పాటు సైకోఎడ్యుకేషనల్ మూల్యాంకనాలు జరుగుతున్న విద్యార్థుల” కోసం."
+    },
+    {
+      "text": "Speech and occupational therapy for Lower School students, and one-on-one tutoring at every grade, are paid to the provider. No rates are published.",
+      "of": "175ffba3",
+      "at": [
+        "providence-day:lead.muted"
+      ],
+      "t": "Lower School విద్యార్థులకు స్పీచ్, ఆక్యుపేషనల్ థెరపీలకు, అలాగే ప్రతి తరగతిలో ఒకరికొకరు (వన్-ఆన్-వన్) ట్యూటరింగ్‌కు చెల్లింపు నేరుగా ప్రదాతకే. రేట్లు ఏవీ ప్రచురించలేదు."
+    },
+    {
+      "text": "Learning Specialists",
+      "of": "5d64c7c1",
+      "at": [
+        "providence-day:stats[0].label"
+      ],
+      "t": "అభ్యసన నిపుణులు"
+    },
+    {
+      "text": "one each in the Lower and Middle School, two in the Upper School",
+      "of": "2936c5d7",
+      "at": [
+        "providence-day:stats[0].note"
+      ],
+      "t": "Lower School, Middle Schoolలో ఒక్కొక్కరు, Upper Schoolలో ఇద్దరు"
+    },
+    {
+      "text": "school counselors",
+      "of": "83d116a4",
+      "at": [
+        "providence-day:stats[1].label",
+        "charlotte-country-day:stats[3].label",
+        "cannon:stats[3].label",
+        "davidson-day:stats[3].label"
+      ],
+      "t": "పాఠశాల కౌన్సెలర్లు"
+    },
+    {
+      "text": "two in each division",
+      "of": "113186e4",
+      "at": [
+        "providence-day:stats[1].note"
+      ],
+      "t": "ప్రతి విభాగంలో ఇద్దరు"
+    },
+    {
+      "text": "contracted speech and language therapists",
+      "of": "a67cffc0",
+      "at": [
+        "providence-day:stats[2].label"
+      ],
+      "t": "కాంట్రాక్టుపై పనిచేసే స్పీచ్, లాంగ్వేజ్ థెరపిస్టులు"
+    },
+    {
+      "text": "on campus for Lower School students; parents pay the clinician",
+      "of": "71274c24",
+      "at": [
+        "providence-day:stats[2].note"
+      ],
+      "t": "Lower School విద్యార్థుల కోసం క్యాంపస్‌లో; తల్లిదండ్రులు నేరుగా థెరపిస్టుకు చెల్లిస్తారు"
+    },
+    {
+      "text": "grades Student Services serves",
+      "of": "fe9532aa",
+      "at": [
+        "providence-day:stats[3].label"
+      ],
+      "t": "Student Services సేవలు అందించే తరగతులు"
+    },
+    {
+      "text": "from Transitional Kindergarten through 12th grade",
+      "of": "365c581a",
+      "at": [
+        "providence-day:stats[3].note"
+      ],
+      "t": "ట్రాన్సిషనల్ కిండర్‌గార్టెన్ నుంచి 12వ తరగతి వరకు"
+    },
+    {
+      "text": "Learning support is for students with a diagnosed learning difference or an evaluation under way. Families ask the Learning Specialists for accommodations.",
+      "of": "d74b7bc2",
+      "at": [
+        "providence-day:eligibility.headline"
+      ],
+      "t": "అభ్యసన సహాయం నిర్ధారణ అయిన అభ్యసన తేడా ఉన్న లేదా మూల్యాంకనం జరుగుతున్న విద్యార్థుల కోసం. వెసులుబాట్ల కోసం కుటుంబాలు అభ్యసన నిపుణులను అడుగుతాయి."
+    },
+    {
+      "text": "“Services are available to students who have been diagnosed with learning differences as well as those undergoing psychoeducational evaluations.” Teachers may also consult a Learning Specialist about a student who seems to be struggling.",
+      "of": "9379f56e",
+      "at": [
+        "providence-day:eligibility.eligible"
+      ],
+      "t": "“అభ్యసన తేడాలు ఉన్నట్లు నిర్ధారణ అయిన విద్యార్థులకు, అలాగే సైకోఎడ్యుకేషనల్ మూల్యాంకనాలు జరుగుతున్న విద్యార్థులకు సేవలు అందుబాటులో ఉన్నాయి.” ఇబ్బంది పడుతున్నట్లు కనిపించే విద్యార్థి గురించి ఉపాధ్యాయులు కూడా అభ్యసన నిపుణులను సంప్రదించవచ్చు."
+    },
+    {
+      "text": "The school’s pages do not say how a 504 plan or IEP from another school is handled. Families “may seek classroom and standardized testing accommodations through the Learning Specialists.”",
+      "of": "03029b4e",
+      "at": [
+        "providence-day:eligibility.plan"
+      ],
+      "t": "మరో పాఠశాల నుంచి వచ్చిన 504 ప్రణాళిక లేదా IEPని ఎలా పరిగణిస్తారో పాఠశాల పేజీలు చెప్పవు. కుటుంబాలు “అభ్యసన నిపుణుల ద్వారా తరగతి గది, ప్రామాణిక పరీక్షల వెసులుబాట్లను కోరవచ్చు.”"
+    },
+    {
+      "text": "“In the event students require more specialized services, the Learning Specialists will work with parents and school personnel to identify appropriate outside services when necessary.”",
+      "of": "48359947",
+      "at": [
+        "providence-day:eligibility.scope"
+      ],
+      "t": "“విద్యార్థులకు మరింత ప్రత్యేక సేవలు అవసరమైనప్పుడు, అవసరమైతే తగిన బయటి సేవలను గుర్తించడానికి అభ్యసన నిపుణులు తల్లిదండ్రులు, పాఠశాల సిబ్బందితో కలిసి పనిచేస్తారు.”"
+    },
+    {
+      "text": "Every service the school’s pages describe, grouped and coded by who delivers it. Learning Specialist support has no published fee; tutoring and therapy are paid to the provider. Pick your child’s need to see what applies.",
+      "of": "00dbbffc",
+      "at": [
+        "providence-day:services.headline"
+      ],
+      "t": "పాఠశాల పేజీలు వివరించే ప్రతి సేవ, ఎవరు అందిస్తారనే దాని ప్రకారం సమూహాలుగా, గుర్తులతో. అభ్యసన నిపుణుల సహాయానికి ప్రచురించిన రుసుము లేదు; ట్యూటరింగ్, థెరపీలకు చెల్లింపు నేరుగా ప్రదాతకే. మీ పిల్లల అవసరాన్ని ఎంచుకుని ఏవి వర్తిస్తాయో చూడండి."
+    },
+    {
+      "text": "Learning Specialists and paid one-on-one tutoring, but no named reading intervention.",
+      "of": "e52c65b1",
+      "at": [
+        "providence-day:services.verdicts.read.head"
+      ],
+      "t": "అభ్యసన నిపుణులు, రుసుముతో ఒకరికొకరు ట్యూటరింగ్ ఉన్నాయి, కానీ పేరున్న చదవడంలో జోక్యం ఏదీ లేదు."
+    },
+    {
+      "text": "Lower School literacy is built on “structured literacy principles.” The PD Tutoring Program offers “one-on-one tutoring in most subject areas and at all grade levels.”",
+      "of": "2e91a65d",
+      "at": [
+        "providence-day:services.verdicts.read.body"
+      ],
+      "t": "Lower Schoolలో అక్షరాస్యత బోధన “నిర్మాణాత్మక అక్షరాస్యత సూత్రాల” మీద ఆధారపడింది. PD Tutoring Program “చాలా సబ్జెక్టుల్లో, అన్ని తరగతుల్లో ఒకరికొకరు ట్యూటరింగ్” అందిస్తుంది."
+    },
+    {
+      "text": "Accommodations through the Learning Specialists; no executive-function coaching is named.",
+      "of": "85701826",
+      "at": [
+        "providence-day:services.verdicts.attn.head"
+      ],
+      "t": "అభ్యసన నిపుణుల ద్వారా వెసులుబాట్లు; ఎగ్జిక్యూటివ్ ఫంక్షన్ కోచింగ్ పేరుతో ఏదీ లేదు."
+    },
+    {
+      "text": "Their “primary role” is to “help students become successful learners and self-advocates.” Families can request accommodations for classroom and standardized tests through them.",
+      "of": "c9ee6c56",
+      "at": [
+        "providence-day:services.verdicts.attn.body"
+      ],
+      "t": "వారి “ప్రధాన పాత్ర” “విద్యార్థులు విజయవంతంగా నేర్చుకునేవారిగా, తమ అవసరాల కోసం తామే మాట్లాడేవారిగా ఎదగడానికి సహాయపడటం.” తరగతి పరీక్షలు, ప్రామాణిక పరీక్షల కోసం వెసులుబాట్లను కుటుంబాలు వారి ద్వారా అభ్యర్థించవచ్చు."
+    },
+    {
+      "text": "No math intervention is named.",
+      "of": "b886441c",
+      "at": [
+        "providence-day:services.verdicts.math.head"
+      ],
+      "t": "గణితంలో జోక్యం పేరుతో ఏదీ లేదు."
+    },
+    {
+      "text": "Kindergarten through fifth grade use Singapore Math. One-on-one tutoring is available at every grade, paid to the tutor.",
+      "of": "4ce00a44",
+      "at": [
+        "providence-day:services.verdicts.math.body"
+      ],
+      "t": "కిండర్‌గార్టెన్ నుంచి ఐదో తరగతి వరకు Singapore Math వాడతారు. ప్రతి తరగతిలో ఒకరికొకరు ట్యూటరింగ్ అందుబాటులో ఉంది, చెల్లింపు నేరుగా ట్యూటర్‌కే."
+    },
+    {
+      "text": "Speech-language therapy on campus for Lower School students, paid to the clinician.",
+      "of": "de201d7b",
+      "at": [
+        "providence-day:services.verdicts.speech.head"
+      ],
+      "t": "Lower School విద్యార్థులకు క్యాంపస్‌లో స్పీచ్-లాంగ్వేజ్ థెరపీ, చెల్లింపు నేరుగా థెరపిస్టుకే."
+    },
+    {
+      "text": "“Providence Day currently contracts with two speech and language therapists.” The pages do not say whether Middle or Upper School students can be seen.",
+      "of": "ab18f863",
+      "at": [
+        "providence-day:services.verdicts.speech.body"
+      ],
+      "t": "“Providence Day ప్రస్తుతం ఇద్దరు స్పీచ్, లాంగ్వేజ్ థెరపిస్టులతో కాంట్రాక్టు కలిగి ఉంది.” Middle School లేదా Upper School విద్యార్థులకు వారు సేవలు అందిస్తారో లేదో పేజీలు చెప్పవు."
+    },
+    {
+      "text": "Occupational therapy on campus for Lower School students; no physical therapy is listed.",
+      "of": "d60d9487",
+      "at": [
+        "providence-day:services.verdicts.motor.head"
+      ],
+      "t": "Lower School విద్యార్థులకు క్యాంపస్‌లో ఆక్యుపేషనల్ థెరపీ; ఫిజికల్ థెరపీ జాబితాలో లేదు."
+    },
+    {
+      "text": "OT covers handwriting, sensory regulation and motor skills, “on the school campus with payment from the student’s parents directly to the therapist.”",
+      "of": "079aa117",
+      "at": [
+        "providence-day:services.verdicts.motor.body"
+      ],
+      "t": "ఆక్యుపేషనల్ థెరపీ చేతిరాత, ఇంద్రియ నియంత్రణ, చలన నైపుణ్యాలను కవర్ చేస్తుంది, “పాఠశాల క్యాంపస్‌లో, విద్యార్థి తల్లిదండ్రులు నేరుగా థెరపిస్టుకు చెల్లించే విధంగా.”"
+    },
+    {
+      "text": "Two school counselors in each division.",
+      "of": "4e628705",
+      "at": [
+        "providence-day:services.verdicts.social.head"
+      ],
+      "t": "ప్రతి విభాగంలో ఇద్దరు పాఠశాల కౌన్సెలర్లు."
+    },
+    {
+      "text": "The counseling program has three parts: “direct counseling services, indirect support services, and creating social-emotional programming for all students.” Counselors also “partner with families, therapists, and other treatment providers.”",
+      "of": "fdc3f305",
+      "at": [
+        "providence-day:services.verdicts.social.body"
+      ],
+      "t": "కౌన్సెలింగ్ కార్యక్రమంలో మూడు భాగాలు ఉన్నాయి: “ప్రత్యక్ష కౌన్సెలింగ్ సేవలు, పరోక్ష సహాయ సేవలు, విద్యార్థులందరి కోసం సామాజిక-భావోద్వేగ కార్యక్రమాల రూపకల్పన.” కౌన్సెలర్లు “కుటుంబాలు, థెరపిస్టులు, ఇతర చికిత్స ప్రదాతలతో కలిసి పనిచేస్తారు.”"
+    },
+    {
+      "text": "No gifted program is described.",
+      "of": "da1d5786",
+      "at": [
+        "providence-day:services.verdicts.gifted.head"
+      ],
+      "t": "ప్రతిభావంతుల ప్రోగ్రామ్ ఏదీ వివరించలేదు."
+    },
+    {
+      "text": "The school’s pages describe no gifted identification or services.",
+      "of": "2f3703ba",
+      "at": [
+        "providence-day:services.verdicts.gifted.body"
+      ],
+      "t": "పాఠశాల పేజీలు ప్రతిభావంతుల గుర్తింపు గానీ సేవలు గానీ ఏవీ వివరించవు."
+    },
+    {
+      "text": "Learning & academic support",
+      "of": "b050d84b",
+      "at": [
+        "providence-day:services.groups[0].name",
+        "charlotte-catholic:services.groups[0].name",
+        "charlotte-country-day:services.groups[0].name",
+        "cannon:services.groups[0].name",
+        "davidson-day:services.groups[0].name",
+        "hickory-grove-christian:services.groups[0].name"
+      ],
+      "t": "అభ్యసన, అకడమిక్ సహాయం"
+    },
+    {
+      "text": "Specialized teachers",
+      "of": "04298f91",
+      "at": [
+        "providence-day:services.groups[0].rows[0].service",
+        "charlotte-catholic:services.groups[0].rows[0].service",
+        "charlotte-country-day:services.groups[0].rows[0].service",
+        "cannon:services.groups[0].rows[0].service",
+        "davidson-day:services.groups[0].rows[0].service",
+        "hickory-grove-christian:services.groups[0].rows[0].service"
+      ],
+      "t": "ప్రత్యేక ఉపాధ్యాయులు"
+    },
+    {
+      "text": "Four Learning Specialists: one each in the Lower and Middle School and two in the Upper School. They help students “become successful learners and self-advocates.”",
+      "of": "1963d117",
+      "at": [
+        "providence-day:services.groups[0].rows[0].detail"
+      ],
+      "t": "నలుగురు అభ్యసన నిపుణులు: Lower School, Middle Schoolలో ఒక్కొక్కరు, Upper Schoolలో ఇద్దరు. వారు విద్యార్థులు “విజయవంతంగా నేర్చుకునేవారిగా, తమ అవసరాల కోసం తామే మాట్లాడేవారిగా ఎదగడానికి” సహాయపడతారు."
+    },
+    {
+      "text": "Reading intervention",
+      "of": "18b7d3f0",
+      "at": [
+        "providence-day:services.groups[0].rows[1].service",
+        "charlotte-catholic:services.groups[0].rows[1].service",
+        "charlotte-country-day:services.groups[0].rows[1].service",
+        "cannon:services.groups[0].rows[1].service",
+        "davidson-day:services.groups[0].rows[1].service",
+        "hickory-grove-christian:services.groups[0].rows[1].service"
+      ],
+      "t": "చదవడంలో జోక్యం"
+    },
+    {
+      "text": "No reading intervention is named. Lower School literacy is built on “structured literacy principles.”",
+      "of": "1022df67",
+      "at": [
+        "providence-day:services.groups[0].rows[1].detail"
+      ],
+      "t": "చదవడంలో జోక్యం పేరుతో ఏదీ లేదు. Lower Schoolలో అక్షరాస్యత బోధన “నిర్మాణాత్మక అక్షరాస్యత సూత్రాల” మీద ఆధారపడింది."
+    },
+    {
+      "text": "Math intervention",
+      "of": "9fc9f294",
+      "at": [
+        "providence-day:services.groups[0].rows[2].service",
+        "charlotte-catholic:services.groups[0].rows[2].service",
+        "charlotte-country-day:services.groups[0].rows[2].service",
+        "cannon:services.groups[0].rows[2].service",
+        "davidson-day:services.groups[0].rows[2].service",
+        "hickory-grove-christian:services.groups[0].rows[2].service"
+      ],
+      "t": "గణితంలో జోక్యం"
+    },
+    {
+      "text": "No math intervention is named. Kindergarten through fifth grade use Singapore Math.",
+      "of": "c7c9b332",
+      "at": [
+        "providence-day:services.groups[0].rows[2].detail"
+      ],
+      "t": "గణితంలో జోక్యం పేరుతో ఏదీ లేదు. కిండర్‌గార్టెన్ నుంచి ఐదో తరగతి వరకు Singapore Math వాడతారు."
+    },
+    {
+      "text": "1:1 / small-group instruction",
+      "of": "c8ed8f2d",
+      "at": [
+        "providence-day:services.groups[0].rows[3].service",
+        "charlotte-catholic:services.groups[0].rows[3].service",
+        "charlotte-country-day:services.groups[0].rows[3].service",
+        "cannon:services.groups[0].rows[3].service",
+        "davidson-day:services.groups[0].rows[3].service"
+      ],
+      "t": "1:1 / చిన్న బృంద బోధన"
+    },
+    {
+      "text": "The PD Tutoring Program offers “one-on-one tutoring in most subject areas and at all grade levels,” before and after school. Parents pay the tutor weekly or monthly; no rate is published.",
+      "of": "731cf871",
+      "at": [
+        "providence-day:services.groups[0].rows[3].detail"
+      ],
+      "t": "PD Tutoring Program పాఠశాల సమయానికి ముందు, తర్వాత “చాలా సబ్జెక్టుల్లో, అన్ని తరగతుల్లో ఒకరికొకరు ట్యూటరింగ్” అందిస్తుంది. తల్లిదండ్రులు ట్యూటర్‌కు వారానికి లేదా నెలకు ఒకసారి చెల్లిస్తారు; రేటు ఏదీ ప్రచురించలేదు."
+    },
+    {
+      "text": "Executive-function coaching",
+      "of": "7e3c07fa",
+      "at": [
+        "providence-day:services.groups[0].rows[4].service",
+        "charlotte-catholic:services.groups[0].rows[4].service",
+        "charlotte-country-day:services.groups[0].rows[4].service",
+        "cannon:services.groups[0].rows[5].service",
+        "davidson-day:services.groups[0].rows[5].service",
+        "hickory-grove-christian:services.groups[0].rows[5].service"
+      ],
+      "t": "ఎగ్జిక్యూటివ్ ఫంక్షన్ కోచింగ్"
+    },
+    {
+      "text": "Not listed by the school.",
+      "of": "6bbf4ac9",
+      "at": [
+        "providence-day:services.groups[0].rows[4].detail",
+        "providence-day:services.groups[0].rows[5].detail",
+        "providence-day:services.groups[0].rows[7].detail",
+        "providence-day:services.groups[0].rows[8].detail",
+        "providence-day:services.groups[0].rows[9].detail",
+        "providence-day:services.groups[1].rows[2].detail",
+        "providence-day:services.groups[3].rows[1].detail",
+        "charlotte-catholic:services.groups[1].rows[0].detail",
+        "charlotte-catholic:services.groups[1].rows[1].detail",
+        "charlotte-catholic:services.groups[1].rows[2].detail",
+        "charlotte-country-day:services.groups[1].rows[2].detail",
+        "cannon:services.groups[1].rows[1].detail",
+        "cannon:services.groups[1].rows[2].detail",
+        "davidson-day:services.groups[1].rows[2].detail",
+        "hickory-grove-christian:services.groups[1].rows[0].detail",
+        "hickory-grove-christian:services.groups[1].rows[1].detail",
+        "hickory-grove-christian:services.groups[1].rows[2].detail"
+      ],
+      "t": "పాఠశాల ప్రస్తావించలేదు."
+    },
+    {
+      "text": "Learning-support class",
+      "of": "fd470495",
+      "at": [
+        "providence-day:services.groups[0].rows[5].service",
+        "charlotte-catholic:services.groups[0].rows[5].service",
+        "charlotte-country-day:services.groups[0].rows[5].service",
+        "cannon:services.groups[0].rows[6].service",
+        "davidson-day:services.groups[0].rows[6].service"
+      ],
+      "t": "అభ్యసన మద్దతు తరగతి"
+    },
+    {
+      "text": "Accommodations & learning plan",
+      "of": "c65478ab",
+      "at": [
+        "providence-day:services.groups[0].rows[6].service",
+        "charlotte-catholic:services.groups[0].rows[6].service",
+        "charlotte-country-day:services.groups[0].rows[6].service",
+        "cannon:services.groups[0].rows[7].service",
+        "davidson-day:services.groups[0].rows[7].service"
+      ],
+      "t": "వెసులుబాట్లు, అభ్యసన ప్రణాళిక"
+    },
+    {
+      "text": "Families “may seek classroom and standardized testing accommodations through the Learning Specialists.”",
+      "of": "1609e11f",
+      "at": [
+        "providence-day:services.groups[0].rows[6].detail",
+        "providence-day:testing.entries[2].text"
+      ],
+      "t": "కుటుంబాలు “అభ్యసన నిపుణుల ద్వారా తరగతి గది, ప్రామాణిక పరీక్షల వెసులుబాట్లను కోరవచ్చు.”"
+    },
+    {
+      "text": "Specially designed instruction",
+      "of": "0add9126",
+      "at": [
+        "providence-day:services.groups[0].rows[7].service",
+        "charlotte-catholic:services.groups[0].rows[7].service",
+        "charlotte-country-day:services.groups[0].rows[7].service",
+        "cannon:services.groups[0].rows[8].service",
+        "davidson-day:services.groups[0].rows[8].service",
+        "hickory-grove-christian:services.groups[0].rows[8].service"
+      ],
+      "t": "ప్రత్యేకంగా రూపొందించిన బోధన"
+    },
+    {
+      "text": "Self-contained / separate program",
+      "of": "2586e367",
+      "at": [
+        "providence-day:services.groups[0].rows[8].service",
+        "charlotte-catholic:services.groups[0].rows[8].service",
+        "charlotte-country-day:services.groups[0].rows[8].service",
+        "cannon:services.groups[0].rows[9].service",
+        "davidson-day:services.groups[0].rows[9].service",
+        "hickory-grove-christian:services.groups[0].rows[9].service"
+      ],
+      "t": "ప్రత్యేక కార్యక్రమం / వేరే తరగతి"
+    },
+    {
+      "text": "Gifted / advanced",
+      "of": "2de5aed3",
+      "at": [
+        "providence-day:services.groups[0].rows[9].service",
+        "charlotte-catholic:services.groups[0].rows[9].service",
+        "charlotte-country-day:services.groups[0].rows[9].service",
+        "cannon:services.groups[0].rows[10].service",
+        "davidson-day:services.groups[0].rows[10].service",
+        "hickory-grove-christian:services.groups[0].rows[10].service"
+      ],
+      "t": "ప్రతిభావంతులు / ఉన్నత స్థాయి"
+    },
+    {
+      "text": "Eligibility documentation",
+      "of": "4702441c",
+      "at": [
+        "providence-day:services.groups[0].rows[10].service",
+        "charlotte-catholic:services.groups[0].rows[10].service",
+        "charlotte-country-day:services.groups[0].rows[10].service",
+        "cannon:services.groups[0].rows[11].service",
+        "davidson-day:services.groups[0].rows[11].service",
+        "hickory-grove-christian:services.groups[0].rows[11].service"
+      ],
+      "t": "అర్హత పత్రాలు"
+    },
+    {
+      "text": "Services are for students with a diagnosis or an evaluation under way, but the pages do not say what to submit or when.",
+      "of": "306db8c2",
+      "at": [
+        "providence-day:services.groups[0].rows[10].detail"
+      ],
+      "t": "నిర్ధారణ ఉన్న లేదా మూల్యాంకనం జరుగుతున్న విద్యార్థుల కోసం సేవలు ఉన్నాయి, కానీ ఏ పత్రాలు, ఎప్పుడు సమర్పించాలో పేజీలు చెప్పవు."
+    },
+    {
+      "text": "Therapy & related services",
+      "of": "832d48e5",
+      "at": [
+        "providence-day:services.groups[1].name",
+        "charlotte-catholic:services.groups[1].name",
+        "charlotte-country-day:services.groups[1].name",
+        "cannon:services.groups[1].name",
+        "davidson-day:services.groups[1].name",
+        "hickory-grove-christian:services.groups[1].name"
+      ],
+      "t": "థెరపీ, సంబంధిత సేవలు"
+    },
+    {
+      "text": "Speech-language therapy",
+      "of": "b37d3705",
+      "at": [
+        "providence-day:services.groups[1].rows[0].service",
+        "charlotte-catholic:services.groups[1].rows[0].service",
+        "charlotte-country-day:services.groups[1].rows[0].service",
+        "cannon:services.groups[1].rows[0].service",
+        "davidson-day:services.groups[1].rows[0].service",
+        "hickory-grove-christian:services.groups[1].rows[0].service"
+      ],
+      "t": "స్పీచ్-లాంగ్వేజ్ థెరపీ"
+    },
+    {
+      "text": "“Providence Day currently contracts with two speech and language therapists.” Sessions are on campus for Lower School students, and parents pay the clinician directly.",
+      "of": "76185204",
+      "at": [
+        "providence-day:services.groups[1].rows[0].detail"
+      ],
+      "t": "“Providence Day ప్రస్తుతం ఇద్దరు స్పీచ్, లాంగ్వేజ్ థెరపిస్టులతో కాంట్రాక్టు కలిగి ఉంది.” సెషన్లు Lower School విద్యార్థులకు క్యాంపస్‌లో జరుగుతాయి, తల్లిదండ్రులు నేరుగా థెరపిస్టుకు చెల్లిస్తారు."
+    },
+    {
+      "text": "Occupational therapy",
+      "of": "e216f28e",
+      "at": [
+        "providence-day:services.groups[1].rows[1].service",
+        "charlotte-catholic:services.groups[1].rows[1].service",
+        "charlotte-country-day:services.groups[1].rows[1].service",
+        "cannon:services.groups[1].rows[1].service",
+        "davidson-day:services.groups[1].rows[1].service",
+        "hickory-grove-christian:services.groups[1].rows[1].service"
+      ],
+      "t": "ఆక్యుపేషనల్ థెరపీ"
+    },
+    {
+      "text": "For Lower School students, on campus, “with payment from the student’s parents directly to the therapist.”",
+      "of": "586dbf3d",
+      "at": [
+        "providence-day:services.groups[1].rows[1].detail"
+      ],
+      "t": "Lower School విద్యార్థులకు, క్యాంపస్‌లో, “విద్యార్థి తల్లిదండ్రులు నేరుగా థెరపిస్టుకు చెల్లించే విధంగా.”"
+    },
+    {
+      "text": "Physical therapy",
+      "of": "2ab8c569",
+      "at": [
+        "providence-day:services.groups[1].rows[2].service",
+        "charlotte-catholic:services.groups[1].rows[2].service",
+        "charlotte-country-day:services.groups[1].rows[2].service",
+        "cannon:services.groups[1].rows[2].service",
+        "davidson-day:services.groups[1].rows[2].service",
+        "hickory-grove-christian:services.groups[1].rows[2].service"
+      ],
+      "t": "ఫిజికల్ థెరపీ"
+    },
+    {
+      "text": "Assessment",
+      "of": "7f464e4f",
+      "at": [
+        "providence-day:services.groups[2].name",
+        "charlotte-catholic:services.groups[2].name",
+        "charlotte-country-day:services.groups[2].name",
+        "cannon:services.groups[2].name",
+        "davidson-day:services.groups[2].name",
+        "hickory-grove-christian:services.groups[2].name"
+      ],
+      "t": "మూల్యాంకనం"
+    },
+    {
+      "text": "Early identification",
+      "of": "6e9b9552",
+      "at": [
+        "providence-day:services.groups[2].rows[0].service"
+      ],
+      "t": "ముందస్తు గుర్తింపు"
+    },
+    {
+      "text": "Teachers “may also consult with the Learning Specialist” when a learning difference may be holding a student back. Counselors work with teachers and parents on “early identification and intervention.” No screening program is described.",
+      "of": "8a07b8c5",
+      "at": [
+        "providence-day:services.groups[2].rows[0].detail"
+      ],
+      "t": "అభ్యసన తేడా ఒక విద్యార్థిని వెనక్కి లాగుతుండవచ్చు అనిపించినప్పుడు ఉపాధ్యాయులు “అభ్యసన నిపుణులను కూడా సంప్రదించవచ్చు.” కౌన్సెలర్లు “ముందస్తు గుర్తింపు, జోక్యం” విషయంలో ఉపాధ్యాయులు, తల్లిదండ్రులతో కలిసి పనిచేస్తారు. స్క్రీనింగ్ కార్యక్రమం ఏదీ వివరించలేదు."
+    },
+    {
+      "text": "Testing accommodations",
+      "of": "c0f1a794",
+      "at": [
+        "providence-day:services.groups[2].rows[1].service",
+        "charlotte-catholic:services.groups[2].rows[1].service",
+        "charlotte-country-day:services.groups[2].rows[1].service",
+        "charlotte-country-day:testing.entries[5].title",
+        "cannon:services.groups[2].rows[1].service",
+        "davidson-day:services.groups[2].rows[1].service",
+        "hickory-grove-christian:services.groups[2].rows[0].service"
+      ],
+      "t": "పరీక్షలలో వెసులుబాట్లు"
+    },
+    {
+      "text": "Requested through the Learning Specialists, for classroom tests and standardized tests. Who files College Board and ACT requests is not stated.",
+      "of": "debab2ee",
+      "at": [
+        "providence-day:services.groups[2].rows[1].detail"
+      ],
+      "t": "తరగతి పరీక్షలు, ప్రామాణిక పరీక్షల కోసం అభ్యసన నిపుణుల ద్వారా అభ్యర్థిస్తారు. College Board, ACT అభ్యర్థనలను ఎవరు సమర్పిస్తారో చెప్పలేదు."
+    },
+    {
+      "text": "Entrance testing",
+      "of": "3e1537ff",
+      "at": [
+        "providence-day:services.groups[2].rows[2].service",
+        "charlotte-catholic:services.groups[2].rows[2].service",
+        "charlotte-country-day:services.groups[2].rows[2].service",
+        "cannon:services.groups[2].rows[2].service",
+        "davidson-day:services.groups[2].rows[2].service",
+        "hickory-grove-christian:services.groups[2].rows[1].service"
+      ],
+      "t": "ప్రవేశ పరీక్ష"
+    },
+    {
+      "text": "TK and K: the WPPSI-IV and a School Readiness Screening. Rising 1st grade: the WPPSI-IV. Grades 2–4: the WISC-V. Grade 5 and grades 6–12: the ISEE. International applicants whose primary language is not English also send TOEFL scores.",
+      "of": "2cd9174c",
+      "at": [
+        "providence-day:services.groups[2].rows[2].detail"
+      ],
+      "t": "TK, K: WPPSI-IV, ఒక School Readiness Screening. 1వ తరగతిలోకి వెళ్లేవారు: WPPSI-IV. 2–4 తరగతులు: WISC-V. 5వ తరగతి, 6–12 తరగతులు: ISEE. ఆంగ్లం మాతృభాష కాని అంతర్జాతీయ దరఖాస్తుదారులు TOEFL స్కోర్‌లను కూడా పంపుతారు."
+    },
+    {
+      "text": "Psychoeducational evaluation",
+      "of": "69f00356",
+      "at": [
+        "providence-day:services.groups[2].rows[3].service",
+        "providence-day:testing.entries[3].title",
+        "charlotte-catholic:services.groups[2].rows[3].service",
+        "charlotte-catholic:testing.entries[1].title",
+        "charlotte-country-day:services.groups[2].rows[3].service",
+        "charlotte-country-day:testing.entries[3].title",
+        "cannon:services.groups[2].rows[3].service",
+        "davidson-day:services.groups[2].rows[3].service",
+        "davidson-day:testing.entries[2].title",
+        "hickory-grove-christian:services.groups[2].rows[2].service"
+      ],
+      "t": "సైకోఎడ్యుకేషనల్ మూల్యాంకనం"
+    },
+    {
+      "text": "The school serves students “undergoing psychoeducational evaluations” but does not say who carries them out.",
+      "of": "088aef0c",
+      "at": [
+        "providence-day:services.groups[2].rows[3].detail"
+      ],
+      "t": "పాఠశాల “సైకోఎడ్యుకేషనల్ మూల్యాంకనాలు జరుగుతున్న” విద్యార్థులకు సేవలు అందిస్తుంది, కానీ వాటిని ఎవరు చేస్తారో చెప్పదు."
+    },
+    {
+      "text": "Wellness & health",
+      "of": "92456e4a",
+      "at": [
+        "providence-day:services.groups[3].name",
+        "charlotte-catholic:services.groups[3].name",
+        "charlotte-country-day:services.groups[3].name",
+        "cannon:services.groups[3].name",
+        "davidson-day:services.groups[3].name",
+        "hickory-grove-christian:services.groups[3].name"
+      ],
+      "t": "వెల్‌నెస్, ఆరోగ్యం"
+    },
+    {
+      "text": "Counseling & emotional support",
+      "of": "0613b801",
+      "at": [
+        "providence-day:services.groups[3].rows[0].service",
+        "charlotte-catholic:services.groups[3].rows[0].service",
+        "charlotte-country-day:services.groups[3].rows[0].service",
+        "cannon:services.groups[3].rows[0].service",
+        "davidson-day:services.groups[3].rows[0].service",
+        "hickory-grove-christian:services.groups[3].rows[0].service"
+      ],
+      "t": "సలహా, భావోద్వేగ సహాయం"
+    },
+    {
+      "text": "Two school counselors in each division offer “direct counseling services,” and Middle and Upper School students meet in small Advisory groups.",
+      "of": "1d7ee7d9",
+      "at": [
+        "providence-day:services.groups[3].rows[0].detail"
+      ],
+      "t": "ప్రతి విభాగంలో ఇద్దరు పాఠశాల కౌన్సెలర్లు “ప్రత్యక్ష కౌన్సెలింగ్ సేవలు” అందిస్తారు, Middle School, Upper School విద్యార్థులు చిన్న Advisory బృందాల్లో కలుస్తారు."
+    },
+    {
+      "text": "Emotional & behavioral intervention",
+      "of": "a9f79269",
+      "at": [
+        "providence-day:services.groups[3].rows[1].service",
+        "charlotte-catholic:services.groups[3].rows[1].service",
+        "charlotte-country-day:services.groups[3].rows[1].service",
+        "cannon:services.groups[3].rows[1].service",
+        "davidson-day:services.groups[3].rows[2].service",
+        "hickory-grove-christian:services.groups[3].rows[1].service"
+      ],
+      "t": "భావోద్వేగ, ప్రవర్తనా జోక్యం"
+    },
+    {
+      "text": "Crisis resources",
+      "of": "e074ef65",
+      "at": [
+        "providence-day:services.groups[3].rows[2].service",
+        "charlotte-catholic:services.groups[3].rows[2].service",
+        "charlotte-country-day:services.groups[3].rows[2].service",
+        "cannon:services.groups[3].rows[2].service",
+        "davidson-day:services.groups[3].rows[3].service",
+        "hickory-grove-christian:services.groups[3].rows[2].service"
+      ],
+      "t": "సంక్షోభ సమయ వనరులు"
+    },
+    {
+      "text": "No crisis lines are listed. School counselors are trained in “crisis prevention and intervention.”",
+      "of": "dd59ef16",
+      "at": [
+        "providence-day:services.groups[3].rows[2].detail"
+      ],
+      "t": "సంక్షోభ హెల్ప్‌లైన్లు ఏవీ జాబితాలో లేవు. పాఠశాల కౌన్సెలర్లకు “సంక్షోభ నివారణ, జోక్యం”లో శిక్షణ ఉంది."
+    },
+    {
+      "text": "School psychologist",
+      "of": "61585e81",
+      "at": [
+        "providence-day:services.groups[3].rows[3].service",
+        "charlotte-catholic:services.groups[3].rows[3].service",
+        "charlotte-country-day:services.groups[3].rows[3].service",
+        "cannon:services.groups[3].rows[3].service",
+        "davidson-day:services.groups[3].rows[4].service",
+        "hickory-grove-christian:services.groups[3].rows[3].service"
+      ],
+      "t": "పాఠశాల మనస్తత్వవేత్త"
+    },
+    {
+      "text": "None named.",
+      "of": "59c2d1bc",
+      "at": [
+        "providence-day:services.groups[3].rows[3].detail",
+        "charlotte-catholic:services.groups[3].rows[3].detail",
+        "cannon:services.groups[3].rows[3].detail",
+        "davidson-day:services.groups[3].rows[4].detail",
+        "hickory-grove-christian:services.groups[3].rows[3].detail",
+        "hickory-grove-christian:services.groups[3].rows[4].detail"
+      ],
+      "t": "ఎవరి పేరూ ఇవ్వలేదు."
+    },
+    {
+      "text": "School nurse",
+      "of": "cf02f710",
+      "at": [
+        "providence-day:services.groups[3].rows[4].service",
+        "charlotte-catholic:services.groups[3].rows[4].service",
+        "charlotte-country-day:services.groups[3].rows[4].service",
+        "cannon:services.groups[3].rows[4].service",
+        "davidson-day:services.groups[3].rows[5].service",
+        "hickory-grove-christian:services.groups[3].rows[4].service"
+      ],
+      "t": "పాఠశాల నర్సు"
+    },
+    {
+      "text": "Health Room nurses are available 7:45 a.m. to 3:45 p.m., Monday through Friday, and Extended Day has its own nurse.",
+      "of": "fda9a520",
+      "at": [
+        "providence-day:services.groups[3].rows[4].detail"
+      ],
+      "t": "Health Room నర్సులు సోమవారం నుంచి శుక్రవారం వరకు ఉదయం 7:45 నుంచి సాయంత్రం 3:45 వరకు అందుబాటులో ఉంటారు, Extended Dayకి సొంత నర్సు ఉన్నారు."
+    },
+    {
+      "text": "Language",
+      "of": "9a73db9b",
+      "at": [
+        "providence-day:services.groups[4].name",
+        "charlotte-catholic:services.groups[4].name",
+        "charlotte-country-day:services.groups[4].name",
+        "cannon:services.groups[4].name",
+        "davidson-day:services.groups[4].name",
+        "hickory-grove-christian:services.groups[4].name"
+      ],
+      "t": "భాష"
+    },
+    {
+      "text": "ESL / English-language support",
+      "of": "ffd3df8c",
+      "at": [
+        "providence-day:services.groups[4].rows[0].service",
+        "charlotte-catholic:services.groups[4].rows[0].service",
+        "charlotte-country-day:services.groups[4].rows[0].service",
+        "cannon:services.groups[4].rows[0].service",
+        "davidson-day:services.groups[4].rows[0].service",
+        "hickory-grove-christian:services.groups[4].rows[0].service"
+      ],
+      "t": "ESL / ఇంగ్లీష్ భాషా సహాయం"
+    },
+    {
+      "text": "Not described on the school’s pages.",
+      "of": "8920b8b7",
+      "at": [
+        "providence-day:services.groups[4].rows[0].detail",
+        "charlotte-catholic:services.groups[4].rows[0].detail"
+      ],
+      "t": "పాఠశాల పేజీల్లో వివరించలేదు."
+    },
+    {
+      "text": "Speech-language and occupational therapy happen on campus for Lower School students, paid to the provider. Physical therapy is not listed.",
+      "of": "89a22991",
+      "at": [
+        "providence-day:therapy.headline"
+      ],
+      "t": "స్పీచ్-లాంగ్వేజ్, ఆక్యుపేషనల్ థెరపీలు Lower School విద్యార్థులకు క్యాంపస్‌లో జరుగుతాయి, చెల్లింపు నేరుగా ప్రదాతకే. ఫిజికల్ థెరపీ జాబితాలో లేదు."
+    },
+    {
+      "text": "Speech-language",
+      "of": "d9f2c22c",
+      "at": [
+        "providence-day:therapy.items[0].name",
+        "charlotte-catholic:therapy.items[0].name",
+        "charlotte-country-day:therapy.items[0].name",
+        "cannon:therapy.items[0].name",
+        "davidson-day:therapy.items[0].name",
+        "hickory-grove-christian:therapy.items[0].name"
+      ],
+      "t": "స్పీచ్-లాంగ్వేజ్"
+    },
+    {
+      "text": "Two contracted therapists, on campus, for Lower School students. No rate is published.",
+      "of": "afe1a998",
+      "at": [
+        "providence-day:therapy.items[0].detail"
+      ],
+      "t": "కాంట్రాక్టుపై పనిచేసే ఇద్దరు థెరపిస్టులు, క్యాంపస్‌లో, Lower School విద్యార్థుల కోసం. రేటు ఏదీ ప్రచురించలేదు."
+    },
+    {
+      "text": "Occupational",
+      "of": "a971a0b7",
+      "at": [
+        "providence-day:therapy.items[1].name",
+        "charlotte-catholic:therapy.items[1].name",
+        "charlotte-country-day:therapy.items[1].name",
+        "cannon:therapy.items[1].name",
+        "davidson-day:therapy.items[1].name",
+        "hickory-grove-christian:therapy.items[1].name"
+      ],
+      "t": "ఆక్యుపేషనల్"
+    },
+    {
+      "text": "On campus, for Lower School students. No rate is published.",
+      "of": "df080c26",
+      "at": [
+        "providence-day:therapy.items[1].detail"
+      ],
+      "t": "క్యాంపస్‌లో, Lower School విద్యార్థుల కోసం. రేటు ఏదీ ప్రచురించలేదు."
+    },
+    {
+      "text": "Physical",
+      "of": "d7c1ee80",
+      "at": [
+        "providence-day:therapy.items[2].name",
+        "charlotte-catholic:therapy.items[2].name",
+        "charlotte-country-day:therapy.items[2].name",
+        "cannon:therapy.items[2].name",
+        "davidson-day:therapy.items[2].name",
+        "hickory-grove-christian:therapy.items[2].name"
+      ],
+      "t": "ఫిజికల్"
+    },
+    {
+      "text": "Tutoring and Related Services Coordinator",
+      "of": "ff58ac8b",
+      "at": [
+        "providence-day:therapy.people[0].role",
+        "providence-day:staff.people[11].role"
+      ],
+      "t": "ట్యూటరింగ్, అనుబంధ సేవల కోఆర్డినేటర్"
+    },
+    {
+      "text": "The therapists are not named. When a student needs more specialized help, the Learning Specialists work with parents to find outside services.",
+      "of": "edef193f",
+      "at": [
+        "providence-day:therapy.note"
+      ],
+      "t": "థెరపిస్టుల పేర్లు ఇవ్వలేదు. విద్యార్థికి మరింత ప్రత్యేక సహాయం అవసరమైనప్పుడు, బయటి సేవలను కనుగొనడానికి అభ్యసన నిపుణులు తల్లిదండ్రులతో కలిసి పనిచేస్తారు."
+    },
+    {
+      "text": "Teachers and counselors flag a possible learning need, and the Learning Specialists arrange accommodations. The school does not say who does evaluations.",
+      "of": "7ed77757",
+      "at": [
+        "providence-day:testing.headline"
+      ],
+      "t": "ఉపాధ్యాయులు, కౌన్సెలర్లు ఒక అభ్యసన అవసరం ఉండవచ్చని గుర్తిస్తారు, అభ్యసన నిపుణులు వెసులుబాట్లను ఏర్పాటు చేస్తారు. మూల్యాంకనాలు ఎవరు చేస్తారో పాఠశాల చెప్పదు."
+    },
+    {
+      "text": "Teacher consultation",
+      "of": "c1b82a9e",
+      "at": [
+        "providence-day:testing.entries[0].title"
+      ],
+      "t": "ఉపాధ్యాయుల సంప్రదింపు"
+    },
+    {
+      "text": "Teachers “may also consult with the Learning Specialist when a potential learning difference may be interfering with a student’s academic progress.”",
+      "of": "a84893f8",
+      "at": [
+        "providence-day:testing.entries[0].text"
+      ],
+      "t": "ఉపాధ్యాయులు “అభ్యసన తేడా ఒకటి విద్యార్థి చదువు పురోగతికి అడ్డుపడుతుండవచ్చు అనిపించినప్పుడు అభ్యసన నిపుణులను కూడా సంప్రదించవచ్చు.”"
+    },
+    {
+      "text": "Counselors’ early identification",
+      "of": "6bab28a8",
+      "at": [
+        "providence-day:testing.entries[1].title"
+      ],
+      "t": "కౌన్సెలర్ల ముందస్తు గుర్తింపు"
+    },
+    {
+      "text": "School counselors “collaborate with teachers and parents on early identification and intervention of children’s academic and social-emotional needs.”",
+      "of": "c2c34dc3",
+      "at": [
+        "providence-day:testing.entries[1].text"
+      ],
+      "t": "పాఠశాల కౌన్సెలర్లు “పిల్లల చదువు, సామాజిక-భావోద్వేగ అవసరాలను ముందుగానే గుర్తించి జోక్యం చేసుకోవడంలో ఉపాధ్యాయులు, తల్లిదండ్రులతో కలిసి పనిచేస్తారు.”"
+    },
+    {
+      "text": "Accommodations",
+      "of": "da216088",
+      "at": [
+        "providence-day:testing.entries[2].title"
+      ],
+      "t": "వెసులుబాట్లు"
+    },
+    {
+      "text": "Who files College Board and ACT requests is not stated.",
+      "of": "cdf21e20",
+      "at": [
+        "providence-day:testing.entries[2].muted"
+      ],
+      "t": "College Board, ACT అభ్యర్థనలను ఎవరు సమర్పిస్తారో చెప్పలేదు."
+    },
+    {
+      "text": "Services cover students “undergoing psychoeducational evaluations,” but the pages do not say who carries them out or whether the school keeps a list of evaluators.",
+      "of": "d56f3086",
+      "at": [
+        "providence-day:testing.entries[3].text"
+      ],
+      "t": "సేవలు “సైకోఎడ్యుకేషనల్ మూల్యాంకనాలు జరుగుతున్న” విద్యార్థులకు వర్తిస్తాయి, కానీ వాటిని ఎవరు చేస్తారో, పాఠశాల మూల్యాంకనదారుల జాబితా ఉంచుతుందో లేదో పేజీలు చెప్పవు."
+    },
+    {
+      "text": "Documents for an existing plan",
+      "of": "4dc15d39",
+      "at": [
+        "providence-day:testing.entries[4].title"
+      ],
+      "t": "ఇప్పటికే ఉన్న ప్రణాళికకు సంబంధించిన పత్రాలు"
+    },
+    {
+      "text": "The pages do not say what a family should send about an earlier diagnosis, 504 plan or IEP, or when.",
+      "of": "06facc2a",
+      "at": [
+        "providence-day:testing.entries[4].text"
+      ],
+      "t": "మునుపటి నిర్ధారణ, 504 ప్రణాళిక లేదా IEP గురించి కుటుంబం ఏమి పంపాలో, ఎప్పుడు పంపాలో పేజీలు చెప్పవు."
+    },
+    {
+      "text": "Fifteen named staff: the four Learning Specialists, six school counselors, the Student Services Liaison, the Tutoring and Related Services Coordinator and three nurses.",
+      "of": "f34cb694",
+      "at": [
+        "providence-day:staff.headline"
+      ],
+      "t": "పేర్లు ఇచ్చిన పదిహేను మంది సిబ్బంది: నలుగురు అభ్యసన నిపుణులు, ఆరుగురు పాఠశాల కౌన్సెలర్లు, Student Services అనుసంధానకర్త, ట్యూటరింగ్, అనుబంధ సేవల కోఆర్డినేటర్, ముగ్గురు నర్సులు."
+    },
+    {
+      "text": "Middle School Counselor and Student Services Department Chair",
+      "of": "7cf8c39b",
+      "at": [
+        "providence-day:staff.people[0].role"
+      ],
+      "t": "Middle School కౌన్సెలర్, Student Services విభాగాధిపతి"
+    },
+    {
+      "text": "Lower School Learning Specialist",
+      "of": "28342de9",
+      "at": [
+        "providence-day:staff.people[1].role",
+        "cannon:staff.people[0].role"
+      ],
+      "t": "Lower School అభ్యసన నిపుణులు"
+    },
+    {
+      "text": "Lower School Counselor",
+      "of": "cca1ced8",
+      "at": [
+        "providence-day:staff.people[2].role",
+        "providence-day:staff.people[3].role",
+        "charlotte-country-day:staff.people[29].role",
+        "davidson-day:staff.people[14].role"
+      ],
+      "t": "Lower School కౌన్సెలర్"
+    },
+    {
+      "text": "Middle School Learning Specialist",
+      "of": "51223e7f",
+      "at": [
+        "providence-day:staff.people[4].role"
+      ],
+      "t": "Middle School అభ్యసన నిపుణులు"
+    },
+    {
+      "text": "Middle School Counselor",
+      "of": "c1f784da",
+      "at": [
+        "providence-day:staff.people[5].role",
+        "charlotte-country-day:staff.people[31].role"
+      ],
+      "t": "Middle School కౌన్సెలర్"
+    },
+    {
+      "text": "Upper School Learning Specialist",
+      "of": "3464be0e",
+      "at": [
+        "providence-day:staff.people[6].role",
+        "providence-day:staff.people[7].role",
+        "cannon:staff.people[3].role"
+      ],
+      "t": "Upper School అభ్యసన నిపుణులు"
+    },
+    {
+      "text": "Upper School Counselor",
+      "of": "9b93583f",
+      "at": [
+        "providence-day:staff.people[8].role",
+        "providence-day:staff.people[9].role",
+        "charlotte-country-day:staff.people[33].role",
+        "cannon:staff.people[10].role",
+        "cannon:staff.people[11].role"
+      ],
+      "t": "Upper School కౌన్సెలర్"
+    },
+    {
+      "text": "Student Services Liaison",
+      "of": "fed025bf",
+      "at": [
+        "providence-day:staff.people[10].role"
+      ],
+      "t": "Student Services అనుసంధానకర్త"
+    },
+    {
+      "text": "Health Room nurse (RN)",
+      "of": "04b1370a",
+      "at": [
+        "providence-day:staff.people[12].role",
+        "providence-day:staff.people[13].role"
+      ],
+      "t": "Health Room నర్సు (RN)"
+    },
+    {
+      "text": "Extended Day nurse",
+      "of": "125e418b",
+      "at": [
+        "providence-day:staff.people[14].role"
+      ],
+      "t": "Extended Day నర్సు"
+    },
+    {
+      "text": "To begin, contact your child’s division Learning Specialist.",
+      "of": "0595829e",
+      "at": [
+        "providence-day:staff.note.strong"
+      ],
+      "t": "మొదలుపెట్టడానికి, మీ పిల్లల విభాగపు అభ్యసన నిపుణులను సంప్రదించండి."
+    },
+    {
+      "text": "Summer tutorials can be arranged through the Tutoring and Related Services Coordinator.",
+      "of": "42b17ad6",
+      "at": [
+        "providence-day:staff.note.muted"
+      ],
+      "t": "వేసవి ట్యుటోరియల్స్‌ను ట్యూటరింగ్, అనుబంధ సేవల కోఆర్డినేటర్ ద్వారా ఏర్పాటు చేసుకోవచ్చు."
+    },
+    {
+      "text": "Twelve questions to take on the tour, covering what the school’s site leaves unanswered: prior plans, evaluations, costs, therapy beyond Lower School and support during the school day.",
+      "of": "9c3983e2",
+      "at": [
+        "providence-day:ask.headline"
+      ],
+      "t": "పాఠశాల సందర్శనకు తీసుకెళ్లాల్సిన పన్నెండు ప్రశ్నలు, పాఠశాల సైట్ జవాబివ్వని విషయాలపై: మునుపటి ప్రణాళికలు, మూల్యాంకనాలు, ఖర్చులు, Lower School తర్వాత థెరపీ, పాఠశాల సమయంలో సహాయం."
+    },
+    {
+      "text": "How do you handle a 504 plan or IEP from a previous school, and who decides what support my child gets?",
+      "of": "6b2eb71e",
+      "at": [
+        "providence-day:ask.questions[0]"
+      ],
+      "t": "మునుపటి పాఠశాల నుంచి వచ్చిన 504 ప్రణాళిక లేదా IEPని మీరు ఎలా పరిగణిస్తారు, నా పిల్లలకు ఏ సహాయం అందాలో ఎవరు నిర్ణయిస్తారు?"
+    },
+    {
+      "text": "What documents should we send about a diagnosis or evaluation, and should they come with the application or after enrollment?",
+      "of": "8e55a8c7",
+      "at": [
+        "providence-day:ask.questions[1]"
+      ],
+      "t": "నిర్ధారణ లేదా మూల్యాంకనం గురించి మేము ఏ పత్రాలు పంపాలి, అవి దరఖాస్తుతో పాటు రావాలా లేక ప్రవేశం తర్వాతా?"
+    },
+    {
+      "text": "Who does psychoeducational evaluations? Do you keep a list of outside evaluators?",
+      "of": "6520b2d8",
+      "at": [
+        "providence-day:ask.questions[2]"
+      ],
+      "t": "సైకోఎడ్యుకేషనల్ మూల్యాంకనాలు ఎవరు చేస్తారు? బయటి మూల్యాంకనదారుల జాబితాను మీరు ఉంచుతారా?"
+    },
+    {
+      "text": "What does the PD Tutoring Program cost, and what do speech and occupational therapy sessions cost?",
+      "of": "47e6371b",
+      "at": [
+        "providence-day:ask.questions[3]"
+      ],
+      "t": "PD Tutoring Program ఖర్చు ఎంత, స్పీచ్, ఆక్యుపేషనల్ థెరపీ సెషన్ల ఖర్చు ఎంత?"
+    },
+    {
+      "text": "Can Middle and Upper School students see the speech or occupational therapist on campus?",
+      "of": "7c8ae6a7",
+      "at": [
+        "providence-day:ask.questions[4]"
+      ],
+      "t": "Middle School, Upper School విద్యార్థులు క్యాంపస్‌లో స్పీచ్ లేదా ఆక్యుపేషనల్ థెరపిస్టును కలవవచ్చా?"
+    },
+    {
+      "text": "Is there a reading or math intervention beyond the classroom curriculum?",
+      "of": "6c893ac5",
+      "at": [
+        "providence-day:ask.questions[5]"
+      ],
+      "t": "తరగతి గది పాఠ్యప్రణాళికకు మించి చదవడంలో లేదా గణితంలో జోక్యం ఏదైనా ఉందా?"
+    },
+    {
+      "text": "Is executive-function coaching or a support period available during the school day?",
+      "of": "224ccc3a",
+      "at": [
+        "providence-day:ask.questions[6]"
+      ],
+      "t": "పాఠశాల సమయంలో ఎగ్జిక్యూటివ్ ఫంక్షన్ కోచింగ్ లేదా సహాయ పీరియడ్ అందుబాటులో ఉందా?"
+    },
+    {
+      "text": "Who files College Board and ACT accommodation requests?",
+      "of": "3e51a21b",
+      "at": [
+        "providence-day:ask.questions[7]"
+      ],
+      "t": "College Board, ACT వెసులుబాట్ల అభ్యర్థనలను ఎవరు సమర్పిస్తారు?"
+    },
+    {
+      "text": "Is there a school psychologist?",
+      "of": "1f66e227",
+      "at": [
+        "providence-day:ask.questions[8]",
+        "charlotte-catholic:ask.questions[7]"
+      ],
+      "t": "పాఠశాల సైకాలజిస్టు ఉన్నారా?"
+    },
+    {
+      "text": "Which crisis resources do you share with families?",
+      "of": "3e115188",
+      "at": [
+        "providence-day:ask.questions[9]"
+      ],
+      "t": "కుటుంబాలతో మీరు ఏ సంక్షోభ వనరులను పంచుకుంటారు?"
+    },
+    {
+      "text": "Is any English-language (ESL) support offered?",
+      "of": "4d801524",
+      "at": [
+        "providence-day:ask.questions[10]",
+        "charlotte-catholic:ask.questions[11]",
+        "cannon:ask.questions[7]",
+        "davidson-day:ask.questions[8]"
+      ],
+      "t": "ఆంగ్ల భాషా (ESL) మద్దతు ఏదైనా అందిస్తారా?"
+    },
+    {
+      "text": "Is there support for gifted learners?",
+      "of": "666ca8d5",
+      "at": [
+        "providence-day:ask.questions[11]"
+      ],
+      "t": "ప్రతిభావంతులైన విద్యార్థులకు ఏదైనా సహాయం ఉందా?"
+    },
+    {
+      "text": "December 7, 2026",
+      "of": "271bac65",
+      "at": [
+        "providence-day:ask.asOf"
+      ],
+      "t": "డిసెంబర్ 7, 2026"
+    },
+    {
       "text": "Charlotte Catholic runs two programs: the Academic Achievement Program, formerly the Learning Support Program, for students with a psychologist’s DSM diagnosis, and the Options/Pathways Program, “tailored specifically for students with developmental disabilities.”",
       "of": "4bfa9727",
       "at": [
@@ -245,48 +1413,12 @@
       "t": "St. Augustine Scholars Program “నాలుగేళ్ల ఆనర్స్ మార్గం.” ప్రతిభావంతుల గుర్తింపు గానీ సేవలు గానీ వివరించలేదు."
     },
     {
-      "text": "Learning & academic support",
-      "of": "b050d84b",
-      "at": [
-        "charlotte-catholic:services.groups[0].name",
-        "charlotte-country-day:services.groups[0].name",
-        "cannon:services.groups[0].name",
-        "davidson-day:services.groups[0].name",
-        "hickory-grove-christian:services.groups[0].name"
-      ],
-      "t": "అభ్యసన, అకడమిక్ సహాయం"
-    },
-    {
-      "text": "Specialized teachers",
-      "of": "04298f91",
-      "at": [
-        "charlotte-catholic:services.groups[0].rows[0].service",
-        "charlotte-country-day:services.groups[0].rows[0].service",
-        "cannon:services.groups[0].rows[0].service",
-        "davidson-day:services.groups[0].rows[0].service",
-        "hickory-grove-christian:services.groups[0].rows[0].service"
-      ],
-      "t": "ప్రత్యేక ఉపాధ్యాయులు"
-    },
-    {
       "text": "Three Academic Achievement Program teachers, one each for 9th grade, 10th grade, and 11th and 12th grade, plus a test coordinator and a testing proctor. The Options/Pathways Program has its own co-directors and staff.",
       "of": "4ea05c70",
       "at": [
         "charlotte-catholic:services.groups[0].rows[0].detail"
       ],
       "t": "Academic Achievement Program ఉపాధ్యాయులు ముగ్గురు, 9వ తరగతికి ఒకరు, 10వ తరగతికి ఒకరు, 11, 12వ తరగతులకు ఒకరు, అదనంగా ఒక టెస్ట్ కోఆర్డినేటర్, ఒక టెస్టింగ్ ప్రాక్టర్. Options/Pathways Programకు సొంత సహ-డైరెక్టర్లు, సిబ్బంది ఉన్నారు."
-    },
-    {
-      "text": "Reading intervention",
-      "of": "18b7d3f0",
-      "at": [
-        "charlotte-catholic:services.groups[0].rows[1].service",
-        "charlotte-country-day:services.groups[0].rows[1].service",
-        "cannon:services.groups[0].rows[1].service",
-        "davidson-day:services.groups[0].rows[1].service",
-        "hickory-grove-christian:services.groups[0].rows[1].service"
-      ],
-      "t": "చదవడంలో జోక్యం"
     },
     {
       "text": "No reading-intervention method is named for Academic Achievement students.",
@@ -297,35 +1429,12 @@
       "t": "Academic Achievement విద్యార్థులకు ఏ రీడింగ్-ఇంటర్వెన్షన్ పద్ధతి పేరూ ఇవ్వలేదు."
     },
     {
-      "text": "Math intervention",
-      "of": "9fc9f294",
-      "at": [
-        "charlotte-catholic:services.groups[0].rows[2].service",
-        "charlotte-country-day:services.groups[0].rows[2].service",
-        "cannon:services.groups[0].rows[2].service",
-        "davidson-day:services.groups[0].rows[2].service",
-        "hickory-grove-christian:services.groups[0].rows[2].service"
-      ],
-      "t": "గణితంలో జోక్యం"
-    },
-    {
       "text": "No math intervention is described for Academic Achievement students. Options Program students take life-skills math courses.",
       "of": "88154ecb",
       "at": [
         "charlotte-catholic:services.groups[0].rows[2].detail"
       ],
       "t": "Academic Achievement విద్యార్థులకు గణిత జోక్యం వివరించలేదు. Options Program విద్యార్థులు దైనందిన జీవిత గణిత కోర్సులు చదువుతారు."
-    },
-    {
-      "text": "1:1 / small-group instruction",
-      "of": "c8ed8f2d",
-      "at": [
-        "charlotte-catholic:services.groups[0].rows[3].service",
-        "charlotte-country-day:services.groups[0].rows[3].service",
-        "cannon:services.groups[0].rows[3].service",
-        "davidson-day:services.groups[0].rows[3].service"
-      ],
-      "t": "1:1 / చిన్న బృంద బోధన"
     },
     {
       "text": "Program teachers provide “individual, small group, and/or push-in support” for students who need the most help.",
@@ -336,35 +1445,12 @@
       "t": "ఎక్కువ సహాయం అవసరమైన విద్యార్థులకు ప్రోగ్రామ్ ఉపాధ్యాయులు “వ్యక్తిగత, చిన్న బృంద, మరియు/లేదా తరగతి లోపలి సహాయం” అందిస్తారు."
     },
     {
-      "text": "Executive-function coaching",
-      "of": "7e3c07fa",
-      "at": [
-        "charlotte-catholic:services.groups[0].rows[4].service",
-        "charlotte-country-day:services.groups[0].rows[4].service",
-        "cannon:services.groups[0].rows[5].service",
-        "davidson-day:services.groups[0].rows[5].service",
-        "hickory-grove-christian:services.groups[0].rows[5].service"
-      ],
-      "t": "ఎగ్జిక్యూటివ్ ఫంక్షన్ కోచింగ్"
-    },
-    {
       "text": "The Academic Skills course teaches “executive function strategies and self-advocacy alongside lessons that develop independent work habits and effective time management and organizational skills.”",
       "of": "f75783e1",
       "at": [
         "charlotte-catholic:services.groups[0].rows[4].detail"
       ],
       "t": "Academic Skills కోర్సు “కార్యనిర్వాహక నైపుణ్యాల వ్యూహాలు, స్వీయ-వాదనతో పాటు స్వతంత్రంగా పనిచేసే అలవాట్లు, సమర్థమైన సమయ నిర్వహణ, వ్యవస్థీకరణ నైపుణ్యాలను పెంచే పాఠాలు” నేర్పుతుంది."
-    },
-    {
-      "text": "Learning-support class",
-      "of": "fd470495",
-      "at": [
-        "charlotte-catholic:services.groups[0].rows[5].service",
-        "charlotte-country-day:services.groups[0].rows[5].service",
-        "cannon:services.groups[0].rows[6].service",
-        "davidson-day:services.groups[0].rows[6].service"
-      ],
-      "t": "అభ్యసన మద్దతు తరగతి"
     },
     {
       "text": "Academic Skills (508 for grades 9–10, 509 for grades 11–12) is a one-semester elective, weighted A = 4. Guided Academic Support (511) follows in grades 10–12 and is not weighted into the GPA.",
@@ -375,35 +1461,12 @@
       "t": "Academic Skills (9–10 తరగతులకు 508, 11–12 తరగతులకు 509) ఒక సెమిస్టర్ ఐచ్ఛిక కోర్సు, వెయిటింగ్ A = 4. తర్వాత 10–12 తరగతుల్లో Guided Academic Support (511) ఉంటుంది, దాన్ని GPAలో లెక్కించరు."
     },
     {
-      "text": "Accommodations & learning plan",
-      "of": "c65478ab",
-      "at": [
-        "charlotte-catholic:services.groups[0].rows[6].service",
-        "charlotte-country-day:services.groups[0].rows[6].service",
-        "cannon:services.groups[0].rows[7].service",
-        "davidson-day:services.groups[0].rows[7].service"
-      ],
-      "t": "వెసులుబాట్లు, అభ్యసన ప్రణాళిక"
-    },
-    {
       "text": "The program’s goals include “Identify, provide, and assess accommodations and interventions,” and approved accommodations are recorded in a “Student Accommodation Plan.”",
       "of": "f74d7515",
       "at": [
         "charlotte-catholic:services.groups[0].rows[6].detail"
       ],
       "t": "ప్రోగ్రామ్ లక్ష్యాల్లో “వెసులుబాట్లు, జోక్యాలను గుర్తించడం, అందించడం, అంచనా వేయడం” ఉంది, ఆమోదించిన వెసులుబాట్లను “Student Accommodation Plan”లో నమోదు చేస్తారు."
-    },
-    {
-      "text": "Specially designed instruction",
-      "of": "0add9126",
-      "at": [
-        "charlotte-catholic:services.groups[0].rows[7].service",
-        "charlotte-country-day:services.groups[0].rows[7].service",
-        "cannon:services.groups[0].rows[8].service",
-        "davidson-day:services.groups[0].rows[8].service",
-        "hickory-grove-christian:services.groups[0].rows[8].service"
-      ],
-      "t": "ప్రత్యేకంగా రూపొందించిన బోధన"
     },
     {
       "text": "Options Program only: a “Life Skills Curriculum” of “Specialized English and Mathematics courses,” alongside classes with peers.",
@@ -414,36 +1477,12 @@
       "t": "Options Programకు మాత్రమే: “ఇంగ్లీష్, గణితాల ప్రత్యేక కోర్సుల”తో కూడిన “జీవన నైపుణ్యాల పాఠ్యప్రణాళిక,” తోటి విద్యార్థులతో కలిసి తరగతులతో పాటు."
     },
     {
-      "text": "Self-contained / separate program",
-      "of": "2586e367",
-      "at": [
-        "charlotte-catholic:services.groups[0].rows[8].service",
-        "charlotte-country-day:services.groups[0].rows[8].service",
-        "cannon:services.groups[0].rows[9].service",
-        "davidson-day:services.groups[0].rows[9].service",
-        "hickory-grove-christian:services.groups[0].rows[9].service"
-      ],
-      "t": "ప్రత్యేక కార్యక్రమం / వేరే తరగతి"
-    },
-    {
       "text": "Options Program only, for students with developmental disabilities. 2026-27 tuition is $24,077 at the Community rate and $18,345 at the Participating Catholic rate, in place of the standard $21,562 and $15,041. Graduates receive a Certificate of Achievement, and the Pathways Program extends support two years beyond high school.",
       "of": "ddf2071f",
       "at": [
         "charlotte-catholic:services.groups[0].rows[8].detail"
       ],
       "t": "Options Programకు మాత్రమే, అభివృద్ధి వైకల్యాలు ఉన్న విద్యార్థుల కోసం. 2026-27 ట్యూషన్ community రేటులో $24,077, భాగస్వామ్యం ఉన్న కాథలిక్ రేటులో $18,345, సాధారణ $21,562, $15,041 స్థానంలో. గ్రాడ్యుయేట్లకు Certificate of Achievement ఇస్తారు, Pathways Program హైస్కూల్ తర్వాత మరో రెండేళ్లు సహాయం కొనసాగిస్తుంది."
-    },
-    {
-      "text": "Gifted / advanced",
-      "of": "2de5aed3",
-      "at": [
-        "charlotte-catholic:services.groups[0].rows[9].service",
-        "charlotte-country-day:services.groups[0].rows[9].service",
-        "cannon:services.groups[0].rows[10].service",
-        "davidson-day:services.groups[0].rows[10].service",
-        "hickory-grove-christian:services.groups[0].rows[10].service"
-      ],
-      "t": "ప్రతిభావంతులు / ఉన్నత స్థాయి"
     },
     {
       "text": "No gifted program is described. The St. Augustine Scholars Program is a “four-year honors pathway.”",
@@ -454,101 +1493,12 @@
       "t": "ప్రతిభావంతుల ప్రోగ్రామ్ ఏదీ వివరించలేదు. St. Augustine Scholars Program “నాలుగేళ్ల ఆనర్స్ మార్గం.”"
     },
     {
-      "text": "Eligibility documentation",
-      "of": "4702441c",
-      "at": [
-        "charlotte-catholic:services.groups[0].rows[10].service",
-        "charlotte-country-day:services.groups[0].rows[10].service",
-        "cannon:services.groups[0].rows[11].service",
-        "davidson-day:services.groups[0].rows[11].service",
-        "hickory-grove-christian:services.groups[0].rows[11].service"
-      ],
-      "t": "అర్హత పత్రాలు"
-    },
-    {
       "text": "A Psychoeducational or Neurological Assessment dated within the last three years, and a DSM diagnosis from a psychologist, submitted with the program application.",
       "of": "4638048e",
       "at": [
         "charlotte-catholic:services.groups[0].rows[10].detail"
       ],
       "t": "గత మూడేళ్లలోపు జరిగిన సైకోఎడ్యుకేషనల్ లేదా న్యూరలాజికల్ మూల్యాంకనం, సైకాలజిస్టు ఇచ్చిన DSM నిర్ధారణ, ప్రోగ్రామ్ దరఖాస్తుతో పాటు సమర్పించాలి."
-    },
-    {
-      "text": "Therapy & related services",
-      "of": "832d48e5",
-      "at": [
-        "charlotte-catholic:services.groups[1].name",
-        "charlotte-country-day:services.groups[1].name",
-        "cannon:services.groups[1].name",
-        "davidson-day:services.groups[1].name",
-        "hickory-grove-christian:services.groups[1].name"
-      ],
-      "t": "థెరపీ, సంబంధిత సేవలు"
-    },
-    {
-      "text": "Speech-language therapy",
-      "of": "b37d3705",
-      "at": [
-        "charlotte-catholic:services.groups[1].rows[0].service",
-        "charlotte-country-day:services.groups[1].rows[0].service",
-        "cannon:services.groups[1].rows[0].service",
-        "davidson-day:services.groups[1].rows[0].service",
-        "hickory-grove-christian:services.groups[1].rows[0].service"
-      ],
-      "t": "స్పీచ్-లాంగ్వేజ్ థెరపీ"
-    },
-    {
-      "text": "Not listed by the school.",
-      "of": "6bbf4ac9",
-      "at": [
-        "charlotte-catholic:services.groups[1].rows[0].detail",
-        "charlotte-catholic:services.groups[1].rows[1].detail",
-        "charlotte-catholic:services.groups[1].rows[2].detail",
-        "charlotte-country-day:services.groups[1].rows[2].detail",
-        "cannon:services.groups[1].rows[1].detail",
-        "cannon:services.groups[1].rows[2].detail",
-        "davidson-day:services.groups[1].rows[2].detail",
-        "hickory-grove-christian:services.groups[1].rows[0].detail",
-        "hickory-grove-christian:services.groups[1].rows[1].detail",
-        "hickory-grove-christian:services.groups[1].rows[2].detail"
-      ],
-      "t": "పాఠశాల ప్రస్తావించలేదు."
-    },
-    {
-      "text": "Occupational therapy",
-      "of": "e216f28e",
-      "at": [
-        "charlotte-catholic:services.groups[1].rows[1].service",
-        "charlotte-country-day:services.groups[1].rows[1].service",
-        "cannon:services.groups[1].rows[1].service",
-        "davidson-day:services.groups[1].rows[1].service",
-        "hickory-grove-christian:services.groups[1].rows[1].service"
-      ],
-      "t": "ఆక్యుపేషనల్ థెరపీ"
-    },
-    {
-      "text": "Physical therapy",
-      "of": "2ab8c569",
-      "at": [
-        "charlotte-catholic:services.groups[1].rows[2].service",
-        "charlotte-country-day:services.groups[1].rows[2].service",
-        "cannon:services.groups[1].rows[2].service",
-        "davidson-day:services.groups[1].rows[2].service",
-        "hickory-grove-christian:services.groups[1].rows[2].service"
-      ],
-      "t": "ఫిజికల్ థెరపీ"
-    },
-    {
-      "text": "Assessment",
-      "of": "7f464e4f",
-      "at": [
-        "charlotte-catholic:services.groups[2].name",
-        "charlotte-country-day:services.groups[2].name",
-        "cannon:services.groups[2].name",
-        "davidson-day:services.groups[2].name",
-        "hickory-grove-christian:services.groups[2].name"
-      ],
-      "t": "మూల్యాంకనం"
     },
     {
       "text": "Screening & identification",
@@ -567,37 +1517,12 @@
       "t": "స్క్రీనింగ్ ప్రక్రియ ఏదీ వివరించలేదు."
     },
     {
-      "text": "Testing accommodations",
-      "of": "c0f1a794",
-      "at": [
-        "charlotte-catholic:services.groups[2].rows[1].service",
-        "charlotte-country-day:services.groups[2].rows[1].service",
-        "charlotte-country-day:testing.entries[5].title",
-        "cannon:services.groups[2].rows[1].service",
-        "davidson-day:services.groups[2].rows[1].service",
-        "hickory-grove-christian:services.groups[2].rows[0].service"
-      ],
-      "t": "పరీక్షలలో వెసులుబాట్లు"
-    },
-    {
       "text": "SAT and ACT Special Testing is “directly administered through Academic Achievement.” The school is a national test center for the SAT but not the ACT.",
       "of": "6b7967fa",
       "at": [
         "charlotte-catholic:services.groups[2].rows[1].detail"
       ],
       "t": "SAT, ACT Special Testing “నేరుగా Academic Achievement ద్వారా నిర్వహిస్తారు.” పాఠశాల SATకి జాతీయ పరీక్ష కేంద్రం, కానీ ACTకి కాదు."
-    },
-    {
-      "text": "Entrance testing",
-      "of": "3e1537ff",
-      "at": [
-        "charlotte-catholic:services.groups[2].rows[2].service",
-        "charlotte-country-day:services.groups[2].rows[2].service",
-        "cannon:services.groups[2].rows[2].service",
-        "davidson-day:services.groups[2].rows[2].service",
-        "hickory-grove-christian:services.groups[2].rows[1].service"
-      ],
-      "t": "ప్రవేశ పరీక్ష"
     },
     {
       "text": "Course placement for 9th graders uses High School Placement Test results, with middle school grades and records.",
@@ -608,51 +1533,12 @@
       "t": "9వ తరగతి విద్యార్థుల కోర్సు ప్లేస్‌మెంట్‌కు High School Placement Test ఫలితాలు, మిడిల్ స్కూల్ గ్రేడ్‌లు, రికార్డులను ఉపయోగిస్తారు."
     },
     {
-      "text": "Psychoeducational evaluation",
-      "of": "69f00356",
-      "at": [
-        "charlotte-catholic:services.groups[2].rows[3].service",
-        "charlotte-catholic:testing.entries[1].title",
-        "charlotte-country-day:services.groups[2].rows[3].service",
-        "charlotte-country-day:testing.entries[3].title",
-        "cannon:services.groups[2].rows[3].service",
-        "davidson-day:services.groups[2].rows[3].service",
-        "davidson-day:testing.entries[2].title",
-        "hickory-grove-christian:services.groups[2].rows[2].service"
-      ],
-      "t": "సైకోఎడ్యుకేషనల్ మూల్యాంకనం"
-    },
-    {
       "text": "Done outside the school. The school lists 12 evaluators for families but does not endorse them.",
       "of": "f54fc9ec",
       "at": [
         "charlotte-catholic:services.groups[2].rows[3].detail"
       ],
       "t": "పాఠశాల బయట జరుగుతుంది. పాఠశాల కుటుంబాల కోసం 12 మంది మూల్యాంకనదారుల జాబితా ఇస్తుంది, కానీ వారిని సమర్థించదు."
-    },
-    {
-      "text": "Wellness & health",
-      "of": "92456e4a",
-      "at": [
-        "charlotte-catholic:services.groups[3].name",
-        "charlotte-country-day:services.groups[3].name",
-        "cannon:services.groups[3].name",
-        "davidson-day:services.groups[3].name",
-        "hickory-grove-christian:services.groups[3].name"
-      ],
-      "t": "వెల్‌నెస్, ఆరోగ్యం"
-    },
-    {
-      "text": "Counseling & emotional support",
-      "of": "0613b801",
-      "at": [
-        "charlotte-catholic:services.groups[3].rows[0].service",
-        "charlotte-country-day:services.groups[3].rows[0].service",
-        "cannon:services.groups[3].rows[0].service",
-        "davidson-day:services.groups[3].rows[0].service",
-        "hickory-grove-christian:services.groups[3].rows[0].service"
-      ],
-      "t": "సలహా, భావోద్వేగ సహాయం"
     },
     {
       "text": "Five school counselors, assigned by last name and kept for all four years, help with “personal, emotional, or social concerns.” A Director of Counseling counsels new students in grades 10–12.",
@@ -663,36 +1549,12 @@
       "t": "ఇంటిపేరు ఆధారంగా కేటాయించి, నాలుగేళ్లూ మారని ఐదుగురు పాఠశాల కౌన్సెలర్లు “వ్యక్తిగత, భావోద్వేగ, లేదా సామాజిక సమస్యల”లో సహాయపడతారు. ఒక Director of Counseling 10–12 తరగతుల కొత్త విద్యార్థులకు కౌన్సెలింగ్ ఇస్తారు."
     },
     {
-      "text": "Emotional & behavioral intervention",
-      "of": "a9f79269",
-      "at": [
-        "charlotte-catholic:services.groups[3].rows[1].service",
-        "charlotte-country-day:services.groups[3].rows[1].service",
-        "cannon:services.groups[3].rows[1].service",
-        "davidson-day:services.groups[3].rows[2].service",
-        "hickory-grove-christian:services.groups[3].rows[1].service"
-      ],
-      "t": "భావోద్వేగ, ప్రవర్తనా జోక్యం"
-    },
-    {
       "text": "A Mental Health Interventionist provides “in-depth short-term counseling” to students referred by their counselors.",
       "of": "1fcc9f4c",
       "at": [
         "charlotte-catholic:services.groups[3].rows[1].detail"
       ],
       "t": "కౌన్సెలర్లు సూచించిన విద్యార్థులకు ఒక మానసిక ఆరోగ్య ఇంటర్వెన్షనిస్టు “లోతైన స్వల్పకాలిక కౌన్సెలింగ్” అందిస్తారు."
-    },
-    {
-      "text": "Crisis resources",
-      "of": "e074ef65",
-      "at": [
-        "charlotte-catholic:services.groups[3].rows[2].service",
-        "charlotte-country-day:services.groups[3].rows[2].service",
-        "cannon:services.groups[3].rows[2].service",
-        "davidson-day:services.groups[3].rows[3].service",
-        "hickory-grove-christian:services.groups[3].rows[2].service"
-      ],
-      "t": "సంక్షోభ సమయ వనరులు"
     },
     {
       "text": "The school’s crisis page lists the 988 Suicide & Crisis Lifeline and the North Carolina Peer Warmline (855-733-7762).",
@@ -703,42 +1565,6 @@
       "t": "పాఠశాల సంక్షోభ పేజీలో 988 Suicide & Crisis Lifeline, North Carolina Peer Warmline (855-733-7762) ఉన్నాయి."
     },
     {
-      "text": "School psychologist",
-      "of": "61585e81",
-      "at": [
-        "charlotte-catholic:services.groups[3].rows[3].service",
-        "charlotte-country-day:services.groups[3].rows[3].service",
-        "cannon:services.groups[3].rows[3].service",
-        "davidson-day:services.groups[3].rows[4].service",
-        "hickory-grove-christian:services.groups[3].rows[3].service"
-      ],
-      "t": "పాఠశాల మనస్తత్వవేత్త"
-    },
-    {
-      "text": "None named.",
-      "of": "59c2d1bc",
-      "at": [
-        "charlotte-catholic:services.groups[3].rows[3].detail",
-        "cannon:services.groups[3].rows[3].detail",
-        "davidson-day:services.groups[3].rows[4].detail",
-        "hickory-grove-christian:services.groups[3].rows[3].detail",
-        "hickory-grove-christian:services.groups[3].rows[4].detail"
-      ],
-      "t": "ఎవరి పేరూ ఇవ్వలేదు."
-    },
-    {
-      "text": "School nurse",
-      "of": "cf02f710",
-      "at": [
-        "charlotte-catholic:services.groups[3].rows[4].service",
-        "charlotte-country-day:services.groups[3].rows[4].service",
-        "cannon:services.groups[3].rows[4].service",
-        "davidson-day:services.groups[3].rows[5].service",
-        "hickory-grove-christian:services.groups[3].rows[4].service"
-      ],
-      "t": "పాఠశాల నర్సు"
-    },
-    {
       "text": "A lead nurse, who directs student health services for the MACS schools, and two health staff.",
       "of": "25ca0994",
       "at": [
@@ -747,80 +1573,12 @@
       "t": "MACS పాఠశాలల విద్యార్థి ఆరోగ్య సేవలను నిర్వహించే ఒక ప్రధాన నర్స్, ఇద్దరు ఆరోగ్య సిబ్బంది."
     },
     {
-      "text": "Language",
-      "of": "9a73db9b",
-      "at": [
-        "charlotte-catholic:services.groups[4].name",
-        "charlotte-country-day:services.groups[4].name",
-        "cannon:services.groups[4].name",
-        "davidson-day:services.groups[4].name",
-        "hickory-grove-christian:services.groups[4].name"
-      ],
-      "t": "భాష"
-    },
-    {
-      "text": "ESL / English-language support",
-      "of": "ffd3df8c",
-      "at": [
-        "charlotte-catholic:services.groups[4].rows[0].service",
-        "charlotte-country-day:services.groups[4].rows[0].service",
-        "cannon:services.groups[4].rows[0].service",
-        "davidson-day:services.groups[4].rows[0].service",
-        "hickory-grove-christian:services.groups[4].rows[0].service"
-      ],
-      "t": "ESL / ఇంగ్లీష్ భాషా సహాయం"
-    },
-    {
-      "text": "Not described on the school’s pages.",
-      "of": "8920b8b7",
-      "at": [
-        "charlotte-catholic:services.groups[4].rows[0].detail"
-      ],
-      "t": "పాఠశాల పేజీల్లో వివరించలేదు."
-    },
-    {
       "text": "The school’s pages list no speech-language, occupational or physical therapy. Occupational and physical therapy appear only as terms in the Academic Achievement glossary.",
       "of": "95e3407e",
       "at": [
         "charlotte-catholic:therapy.headline"
       ],
       "t": "పాఠశాల పేజీల్లో స్పీచ్-లాంగ్వేజ్, ఆక్యుపేషనల్, ఫిజికల్ థెరపీ ఏదీ జాబితాలో లేదు. ఆక్యుపేషనల్, ఫిజికల్ థెరపీలు Academic Achievement పదకోశంలో పదాలుగా మాత్రమే కనిపిస్తాయి."
-    },
-    {
-      "text": "Speech-language",
-      "of": "d9f2c22c",
-      "at": [
-        "charlotte-catholic:therapy.items[0].name",
-        "charlotte-country-day:therapy.items[0].name",
-        "cannon:therapy.items[0].name",
-        "davidson-day:therapy.items[0].name",
-        "hickory-grove-christian:therapy.items[0].name"
-      ],
-      "t": "స్పీచ్-లాంగ్వేజ్"
-    },
-    {
-      "text": "Occupational",
-      "of": "a971a0b7",
-      "at": [
-        "charlotte-catholic:therapy.items[1].name",
-        "charlotte-country-day:therapy.items[1].name",
-        "cannon:therapy.items[1].name",
-        "davidson-day:therapy.items[1].name",
-        "hickory-grove-christian:therapy.items[1].name"
-      ],
-      "t": "ఆక్యుపేషనల్"
-    },
-    {
-      "text": "Physical",
-      "of": "d7c1ee80",
-      "at": [
-        "charlotte-catholic:therapy.items[2].name",
-        "charlotte-country-day:therapy.items[2].name",
-        "cannon:therapy.items[2].name",
-        "davidson-day:therapy.items[2].name",
-        "hickory-grove-christian:therapy.items[2].name"
-      ],
-      "t": "ఫిజికల్"
     },
     {
       "text": "When necessary, school counselors “refer students to other professionals for assistance in meeting their personal and academic needs.”",
@@ -1149,14 +1907,6 @@
       "t": "పాఠశాల సమయంలో క్యాంపస్‌లో స్పీచ్-లాంగ్వేజ్, ఆక్యుపేషనల్ లేదా ఫిజికల్ థెరపీ జరగవచ్చా?"
     },
     {
-      "text": "Is there a school psychologist?",
-      "of": "1f66e227",
-      "at": [
-        "charlotte-catholic:ask.questions[7]"
-      ],
-      "t": "పాఠశాల సైకాలజిస్టు ఉన్నారా?"
-    },
-    {
       "text": "Is there a screening process for a student who is struggling but has no diagnosis?",
       "of": "ca7c90fa",
       "at": [
@@ -1179,16 +1929,6 @@
         "charlotte-catholic:ask.questions[10]"
       ],
       "t": "ఈ ఏడాది SAT, ACT Special Testing తేదీలు ఎప్పుడు? రెండూ TBAగా ఉన్నాయి."
-    },
-    {
-      "text": "Is any English-language (ESL) support offered?",
-      "of": "4d801524",
-      "at": [
-        "charlotte-catholic:ask.questions[11]",
-        "cannon:ask.questions[7]",
-        "davidson-day:ask.questions[8]"
-      ],
-      "t": "ఆంగ్ల భాషా (ESL) మద్దతు ఏదైనా అందిస్తారా?"
     },
     {
       "text": "Beyond Honors, AP and the St. Augustine Scholars Program, is there support for gifted learners?",
@@ -1269,16 +2009,6 @@
         "charlotte-country-day:stats[2].note"
       ],
       "t": "ముగ్గురు విభాగ డైరెక్టర్లు, పంతొమ్మిది మంది అభ్యసన నిపుణులు, నలుగురు అకడమిక్ కోచ్‌లు"
-    },
-    {
-      "text": "school counselors",
-      "of": "83d116a4",
-      "at": [
-        "charlotte-country-day:stats[3].label",
-        "cannon:stats[3].label",
-        "davidson-day:stats[3].label"
-      ],
-      "t": "పాఠశాల కౌన్సెలర్లు"
     },
     {
       "text": "two in each division, alongside a Director of Health and Wellness",
@@ -1889,15 +2619,6 @@
       "t": "Lower School కౌన్సెలింగ్ డైరెక్టర్"
     },
     {
-      "text": "Lower School Counselor",
-      "of": "cca1ced8",
-      "at": [
-        "charlotte-country-day:staff.people[29].role",
-        "davidson-day:staff.people[14].role"
-      ],
-      "t": "Lower School కౌన్సెలర్"
-    },
-    {
       "text": "Director of Middle School Counseling",
       "of": "f407e15e",
       "at": [
@@ -1906,30 +2627,12 @@
       "t": "Middle School కౌన్సెలింగ్ డైరెక్టర్"
     },
     {
-      "text": "Middle School Counselor",
-      "of": "c1f784da",
-      "at": [
-        "charlotte-country-day:staff.people[31].role"
-      ],
-      "t": "Middle School కౌన్సెలర్"
-    },
-    {
       "text": "Director of Upper School Counseling",
       "of": "ec9d7943",
       "at": [
         "charlotte-country-day:staff.people[32].role"
       ],
       "t": "Upper School కౌన్సెలింగ్ డైరెక్టర్"
-    },
-    {
-      "text": "Upper School Counselor",
-      "of": "9b93583f",
-      "at": [
-        "charlotte-country-day:staff.people[33].role",
-        "cannon:staff.people[10].role",
-        "cannon:staff.people[11].role"
-      ],
-      "t": "Upper School కౌన్సెలర్"
     },
     {
       "text": "Assistant Director of Athletics, Student Health",
@@ -2618,14 +3321,6 @@
       "t": "పన్నెండు మంది పేరున్న సిబ్బంది: నలుగురు అభ్యసన నిపుణులు, డీన్‌లు, ఒక రీడింగ్ ఇంటర్వెన్షనిస్టు, ఇద్దరు ARC అధ్యాపకులు, ఐదుగురు పాఠశాల కౌన్సెలర్లు."
     },
     {
-      "text": "Lower School Learning Specialist",
-      "of": "28342de9",
-      "at": [
-        "cannon:staff.people[0].role"
-      ],
-      "t": "Lower School అభ్యసన నిపుణులు"
-    },
-    {
       "text": "Lower School Reading Interventionist",
       "of": "b69d4dbd",
       "at": [
@@ -2640,14 +3335,6 @@
         "cannon:staff.people[2].role"
       ],
       "t": "Middle School అకడమిక్ సపోర్ట్ డీన్"
-    },
-    {
-      "text": "Upper School Learning Specialist",
-      "of": "3464be0e",
-      "at": [
-        "cannon:staff.people[3].role"
-      ],
-      "t": "Upper School అభ్యసన నిపుణులు"
     },
     {
       "text": "Upper School Dean of Academic Support",

@@ -3,6 +3,1053 @@
   "lang": "bn",
   "strings": [
     {
+      "t": "Providence Day-এর Student Services Department-এ প্রতিটি বিভাগে একজন করে শেখার বিশেষজ্ঞ (Learning Specialist) এবং দুজন করে স্কুল কাউন্সেলর আছেন। শেখার বিশেষজ্ঞের সেবা সেই শিক্ষার্থীদের জন্য, যাদের “শেখার পার্থক্য রোগনির্ণয় করা হয়েছে, এবং যাদের সাইকোএডুকেশনাল মূল্যায়ন চলছে।”",
+      "of": "d76b0dde",
+      "at": [
+        "providence-day:lead.strong"
+      ]
+    },
+    {
+      "t": "Lower School-এর শিক্ষার্থীদের জন্য স্পিচ ও অকুপেশনাল থেরাপি, এবং প্রতিটি শ্রেণিতে এক-এক টিউটরিংয়ের খরচ সরাসরি সেবাদাতাকে দিতে হয়। কোনো ফি প্রকাশিত নেই।",
+      "of": "175ffba3",
+      "at": [
+        "providence-day:lead.muted"
+      ]
+    },
+    {
+      "t": "শেখার বিশেষজ্ঞ",
+      "of": "5d64c7c1",
+      "at": [
+        "providence-day:stats[0].label"
+      ]
+    },
+    {
+      "t": "Lower School ও Middle School-এ একজন করে, Upper School-এ দুজন",
+      "of": "2936c5d7",
+      "at": [
+        "providence-day:stats[0].note"
+      ]
+    },
+    {
+      "t": "স্কুল কাউন্সেলর",
+      "of": "83d116a4",
+      "at": [
+        "providence-day:stats[1].label",
+        "charlotte-country-day:stats[3].label",
+        "cannon:stats[3].label",
+        "davidson-day:stats[3].label"
+      ]
+    },
+    {
+      "t": "প্রতিটি বিভাগে দুজন",
+      "of": "113186e4",
+      "at": [
+        "providence-day:stats[1].note"
+      ]
+    },
+    {
+      "t": "চুক্তিভিত্তিক স্পিচ ও ল্যাঙ্গুয়েজ থেরাপিস্ট",
+      "of": "a67cffc0",
+      "at": [
+        "providence-day:stats[2].label"
+      ]
+    },
+    {
+      "t": "Lower School-এর শিক্ষার্থীদের জন্য ক্যাম্পাসে; খরচ অভিভাবকেরা থেরাপিস্টকে দেন",
+      "of": "71274c24",
+      "at": [
+        "providence-day:stats[2].note"
+      ]
+    },
+    {
+      "t": "Student Services যে শ্রেণিগুলোকে সেবা দেয়",
+      "of": "fe9532aa",
+      "at": [
+        "providence-day:stats[3].label"
+      ]
+    },
+    {
+      "t": "ট্রানজিশনাল কিন্ডারগার্টেন থেকে 12তম শ্রেণি পর্যন্ত",
+      "of": "365c581a",
+      "at": [
+        "providence-day:stats[3].note"
+      ]
+    },
+    {
+      "t": "শেখার সহায়তা সেই শিক্ষার্থীদের জন্য, যাদের শেখার পার্থক্য রোগনির্ণয় করা হয়েছে বা যাদের মূল্যায়ন চলছে। সুবিধা-ব্যবস্থার জন্য পরিবারগুলো শেখার বিশেষজ্ঞদের কাছে আবেদন করে।",
+      "of": "d74b7bc2",
+      "at": [
+        "providence-day:eligibility.headline"
+      ]
+    },
+    {
+      "t": "“যেসব শিক্ষার্থীর শেখার পার্থক্য রোগনির্ণয় করা হয়েছে, এবং যাদের সাইকোএডুকেশনাল মূল্যায়ন চলছে, তাদের জন্য সেবা পাওয়া যায়।” কোনো শিক্ষার্থীকে সমস্যায় পড়ছে বলে মনে হলে শিক্ষকেরাও তার বিষয়ে একজন শেখার বিশেষজ্ঞের পরামর্শ নিতে পারেন।",
+      "of": "9379f56e",
+      "at": [
+        "providence-day:eligibility.eligible"
+      ]
+    },
+    {
+      "t": "অন্য স্কুলের 504 প্ল্যান বা IEP কীভাবে বিবেচনা করা হয়, স্কুলের পাতাগুলো তা বলে না। পরিবারগুলো “শেখার বিশেষজ্ঞদের মাধ্যমে ক্লাসের পরীক্ষা ও মানসম্মত পরীক্ষার জন্য সুবিধা-ব্যবস্থা চাইতে পারে।”",
+      "of": "03029b4e",
+      "at": [
+        "providence-day:eligibility.plan"
+      ]
+    },
+    {
+      "t": "“শিক্ষার্থীদের আরও বিশেষায়িত সেবার প্রয়োজন হলে, শেখার বিশেষজ্ঞরা প্রয়োজনমতো অভিভাবক ও স্কুলের কর্মীদের সঙ্গে মিলে উপযুক্ত বাইরের সেবা খুঁজে বের করবেন।”",
+      "of": "48359947",
+      "at": [
+        "providence-day:eligibility.scope"
+      ]
+    },
+    {
+      "t": "স্কুলের পাতায় বর্ণিত প্রতিটি সেবা, কে তা দেয় সেই অনুযায়ী দলবদ্ধ ও চিহ্নিত। শেখার বিশেষজ্ঞের সহায়তার কোনো প্রকাশিত ফি নেই; টিউটরিং ও থেরাপির খরচ সরাসরি সেবাদাতাকে দিতে হয়। কোনগুলো প্রযোজ্য তা দেখতে আপনার সন্তানের প্রয়োজনটি বেছে নিন।",
+      "of": "00dbbffc",
+      "at": [
+        "providence-day:services.headline"
+      ]
+    },
+    {
+      "t": "শেখার বিশেষজ্ঞ ও খরচসাপেক্ষ এক-এক টিউটরিং আছে, কিন্তু পড়ায় হস্তক্ষেপের কোনো নির্দিষ্ট কর্মসূচির নাম নেই।",
+      "of": "e52c65b1",
+      "at": [
+        "providence-day:services.verdicts.read.head"
+      ]
+    },
+    {
+      "t": "Lower School-এর সাক্ষরতা শিক্ষা “কাঠামোবদ্ধ সাক্ষরতার নীতির” ওপর গড়া। PD Tutoring Program দেয় “বেশিরভাগ বিষয়ে এবং সব শ্রেণিতে এক-এক টিউটরিং।”",
+      "of": "2e91a65d",
+      "at": [
+        "providence-day:services.verdicts.read.body"
+      ]
+    },
+    {
+      "t": "শেখার বিশেষজ্ঞদের মাধ্যমে সুবিধা-ব্যবস্থা; এক্সিকিউটিভ ফাংশন কোচিংয়ের কোনো উল্লেখ নেই।",
+      "of": "85701826",
+      "at": [
+        "providence-day:services.verdicts.attn.head"
+      ]
+    },
+    {
+      "t": "তাঁদের “প্রধান ভূমিকা” হলো “শিক্ষার্থীদের সফল শিক্ষার্থী ও নিজের পক্ষে কথা বলতে সক্ষম হয়ে উঠতে সাহায্য করা।” তাঁদের মাধ্যমে পরিবারগুলো ক্লাসের পরীক্ষা ও মানসম্মত পরীক্ষার জন্য সুবিধা-ব্যবস্থা চাইতে পারে।",
+      "of": "c9ee6c56",
+      "at": [
+        "providence-day:services.verdicts.attn.body"
+      ]
+    },
+    {
+      "t": "গণিতে হস্তক্ষেপের কোনো কর্মসূচির নাম নেই।",
+      "of": "b886441c",
+      "at": [
+        "providence-day:services.verdicts.math.head"
+      ]
+    },
+    {
+      "t": "কিন্ডারগার্টেন থেকে পঞ্চম শ্রেণি পর্যন্ত Singapore Math ব্যবহার করা হয়। প্রতিটি শ্রেণিতে এক-এক টিউটরিং পাওয়া যায়, যার খরচ টিউটরকে দিতে হয়।",
+      "of": "4ce00a44",
+      "at": [
+        "providence-day:services.verdicts.math.body"
+      ]
+    },
+    {
+      "t": "Lower School-এর শিক্ষার্থীদের জন্য ক্যাম্পাসে স্পিচ-ল্যাঙ্গুয়েজ থেরাপি, খরচ থেরাপিস্টকে দিতে হয়।",
+      "of": "de201d7b",
+      "at": [
+        "providence-day:services.verdicts.speech.head"
+      ]
+    },
+    {
+      "t": "“Providence Day বর্তমানে দুজন স্পিচ ও ল্যাঙ্গুয়েজ থেরাপিস্টের সঙ্গে চুক্তিবদ্ধ।” Middle School বা Upper School-এর শিক্ষার্থীরা এই সেবা পেতে পারে কি না, পাতাগুলো তা বলে না।",
+      "of": "ab18f863",
+      "at": [
+        "providence-day:services.verdicts.speech.body"
+      ]
+    },
+    {
+      "t": "Lower School-এর শিক্ষার্থীদের জন্য ক্যাম্পাসে অকুপেশনাল থেরাপি; ফিজিক্যাল থেরাপির উল্লেখ নেই।",
+      "of": "d60d9487",
+      "at": [
+        "providence-day:services.verdicts.motor.head"
+      ]
+    },
+    {
+      "t": "OT হাতের লেখা, ইন্দ্রিয়গত নিয়ন্ত্রণ ও চলনদক্ষতা (মোটর স্কিল) নিয়ে কাজ করে, “স্কুল ক্যাম্পাসে, এবং শিক্ষার্থীর অভিভাবক সরাসরি থেরাপিস্টকে অর্থ দেন।”",
+      "of": "079aa117",
+      "at": [
+        "providence-day:services.verdicts.motor.body"
+      ]
+    },
+    {
+      "t": "প্রতিটি বিভাগে দুজন স্কুল কাউন্সেলর।",
+      "of": "4e628705",
+      "at": [
+        "providence-day:services.verdicts.social.head"
+      ]
+    },
+    {
+      "t": "কাউন্সেলিং কর্মসূচির তিনটি অংশ: “সরাসরি কাউন্সেলিং সেবা, পরোক্ষ সহায়তা সেবা, এবং সব শিক্ষার্থীর জন্য সামাজিক-আবেগীয় কর্মসূচি তৈরি।” কাউন্সেলররা “পরিবার, থেরাপিস্ট ও অন্যান্য চিকিৎসা-সেবাদাতাদের সঙ্গেও একসঙ্গে কাজ করেন।”",
+      "of": "fdc3f305",
+      "at": [
+        "providence-day:services.verdicts.social.body"
+      ]
+    },
+    {
+      "t": "মেধাবী শিক্ষার্থীদের জন্য কোনো প্রোগ্রামের বর্ণনা নেই।",
+      "of": "da1d5786",
+      "at": [
+        "providence-day:services.verdicts.gifted.head"
+      ]
+    },
+    {
+      "t": "স্কুলের পাতাগুলোতে মেধাবী শিক্ষার্থী শনাক্তকরণ বা তাদের জন্য কোনো সেবার বর্ণনা নেই।",
+      "of": "2f3703ba",
+      "at": [
+        "providence-day:services.verdicts.gifted.body"
+      ]
+    },
+    {
+      "t": "শেখা ও একাডেমিক সহায়তা",
+      "of": "b050d84b",
+      "at": [
+        "providence-day:services.groups[0].name",
+        "charlotte-catholic:services.groups[0].name",
+        "charlotte-country-day:services.groups[0].name",
+        "cannon:services.groups[0].name",
+        "davidson-day:services.groups[0].name",
+        "hickory-grove-christian:services.groups[0].name"
+      ]
+    },
+    {
+      "t": "বিশেষায়িত শিক্ষক",
+      "of": "04298f91",
+      "at": [
+        "providence-day:services.groups[0].rows[0].service",
+        "charlotte-catholic:services.groups[0].rows[0].service",
+        "charlotte-country-day:services.groups[0].rows[0].service",
+        "cannon:services.groups[0].rows[0].service",
+        "davidson-day:services.groups[0].rows[0].service",
+        "hickory-grove-christian:services.groups[0].rows[0].service"
+      ]
+    },
+    {
+      "t": "চারজন শেখার বিশেষজ্ঞ: Lower School ও Middle School-এ একজন করে এবং Upper School-এ দুজন। তাঁরা শিক্ষার্থীদের “সফল শিক্ষার্থী ও নিজের পক্ষে কথা বলতে সক্ষম হয়ে উঠতে” সাহায্য করেন।",
+      "of": "1963d117",
+      "at": [
+        "providence-day:services.groups[0].rows[0].detail"
+      ]
+    },
+    {
+      "t": "পড়ায় হস্তক্ষেপ",
+      "of": "18b7d3f0",
+      "at": [
+        "providence-day:services.groups[0].rows[1].service",
+        "charlotte-catholic:services.groups[0].rows[1].service",
+        "charlotte-country-day:services.groups[0].rows[1].service",
+        "cannon:services.groups[0].rows[1].service",
+        "davidson-day:services.groups[0].rows[1].service",
+        "hickory-grove-christian:services.groups[0].rows[1].service"
+      ]
+    },
+    {
+      "t": "পড়ায় হস্তক্ষেপের কোনো কর্মসূচির নাম নেই। Lower School-এর সাক্ষরতা শিক্ষা “কাঠামোবদ্ধ সাক্ষরতার নীতির” ওপর গড়া।",
+      "of": "1022df67",
+      "at": [
+        "providence-day:services.groups[0].rows[1].detail"
+      ]
+    },
+    {
+      "t": "গণিতে হস্তক্ষেপ",
+      "of": "9fc9f294",
+      "at": [
+        "providence-day:services.groups[0].rows[2].service",
+        "charlotte-catholic:services.groups[0].rows[2].service",
+        "charlotte-country-day:services.groups[0].rows[2].service",
+        "cannon:services.groups[0].rows[2].service",
+        "davidson-day:services.groups[0].rows[2].service",
+        "hickory-grove-christian:services.groups[0].rows[2].service"
+      ]
+    },
+    {
+      "t": "গণিতে হস্তক্ষেপের কোনো কর্মসূচির নাম নেই। কিন্ডারগার্টেন থেকে পঞ্চম শ্রেণি পর্যন্ত Singapore Math ব্যবহার করা হয়।",
+      "of": "c7c9b332",
+      "at": [
+        "providence-day:services.groups[0].rows[2].detail"
+      ]
+    },
+    {
+      "t": "1:1 / ছোট দলে পাঠদান",
+      "of": "c8ed8f2d",
+      "at": [
+        "providence-day:services.groups[0].rows[3].service",
+        "charlotte-catholic:services.groups[0].rows[3].service",
+        "charlotte-country-day:services.groups[0].rows[3].service",
+        "cannon:services.groups[0].rows[3].service",
+        "davidson-day:services.groups[0].rows[3].service"
+      ]
+    },
+    {
+      "t": "PD Tutoring Program স্কুলের আগে ও পরে “বেশিরভাগ বিষয়ে এবং সব শ্রেণিতে এক-এক টিউটরিং” দেয়। অভিভাবকেরা টিউটরকে সাপ্তাহিক বা মাসিক ভিত্তিতে অর্থ দেন; কোনো ফি প্রকাশিত নেই।",
+      "of": "731cf871",
+      "at": [
+        "providence-day:services.groups[0].rows[3].detail"
+      ]
+    },
+    {
+      "t": "এক্সিকিউটিভ ফাংশন কোচিং",
+      "of": "7e3c07fa",
+      "at": [
+        "providence-day:services.groups[0].rows[4].service",
+        "charlotte-catholic:services.groups[0].rows[4].service",
+        "charlotte-country-day:services.groups[0].rows[4].service",
+        "cannon:services.groups[0].rows[5].service",
+        "davidson-day:services.groups[0].rows[5].service",
+        "hickory-grove-christian:services.groups[0].rows[5].service"
+      ]
+    },
+    {
+      "t": "স্কুল এর উল্লেখ করেনি।",
+      "of": "6bbf4ac9",
+      "at": [
+        "providence-day:services.groups[0].rows[4].detail",
+        "providence-day:services.groups[0].rows[5].detail",
+        "providence-day:services.groups[0].rows[7].detail",
+        "providence-day:services.groups[0].rows[8].detail",
+        "providence-day:services.groups[0].rows[9].detail",
+        "providence-day:services.groups[1].rows[2].detail",
+        "providence-day:services.groups[3].rows[1].detail",
+        "charlotte-catholic:services.groups[1].rows[0].detail",
+        "charlotte-catholic:services.groups[1].rows[1].detail",
+        "charlotte-catholic:services.groups[1].rows[2].detail",
+        "charlotte-country-day:services.groups[1].rows[2].detail",
+        "cannon:services.groups[1].rows[1].detail",
+        "cannon:services.groups[1].rows[2].detail",
+        "davidson-day:services.groups[1].rows[2].detail",
+        "hickory-grove-christian:services.groups[1].rows[0].detail",
+        "hickory-grove-christian:services.groups[1].rows[1].detail",
+        "hickory-grove-christian:services.groups[1].rows[2].detail"
+      ]
+    },
+    {
+      "t": "শেখার সহায়তার ক্লাস",
+      "of": "fd470495",
+      "at": [
+        "providence-day:services.groups[0].rows[5].service",
+        "charlotte-catholic:services.groups[0].rows[5].service",
+        "charlotte-country-day:services.groups[0].rows[5].service",
+        "cannon:services.groups[0].rows[6].service",
+        "davidson-day:services.groups[0].rows[6].service"
+      ]
+    },
+    {
+      "t": "সুবিধা-ব্যবস্থা ও শিখন-পরিকল্পনা",
+      "of": "c65478ab",
+      "at": [
+        "providence-day:services.groups[0].rows[6].service",
+        "charlotte-catholic:services.groups[0].rows[6].service",
+        "charlotte-country-day:services.groups[0].rows[6].service",
+        "cannon:services.groups[0].rows[7].service",
+        "davidson-day:services.groups[0].rows[7].service"
+      ]
+    },
+    {
+      "t": "পরিবারগুলো “শেখার বিশেষজ্ঞদের মাধ্যমে ক্লাসের পরীক্ষা ও মানসম্মত পরীক্ষার জন্য সুবিধা-ব্যবস্থা চাইতে পারে।”",
+      "of": "1609e11f",
+      "at": [
+        "providence-day:services.groups[0].rows[6].detail",
+        "providence-day:testing.entries[2].text"
+      ]
+    },
+    {
+      "t": "বিশেষভাবে পরিকল্পিত পাঠদান",
+      "of": "0add9126",
+      "at": [
+        "providence-day:services.groups[0].rows[7].service",
+        "charlotte-catholic:services.groups[0].rows[7].service",
+        "charlotte-country-day:services.groups[0].rows[7].service",
+        "cannon:services.groups[0].rows[8].service",
+        "davidson-day:services.groups[0].rows[8].service",
+        "hickory-grove-christian:services.groups[0].rows[8].service"
+      ]
+    },
+    {
+      "t": "স্বতন্ত্র কর্মসূচি / আলাদা ক্লাস",
+      "of": "2586e367",
+      "at": [
+        "providence-day:services.groups[0].rows[8].service",
+        "charlotte-catholic:services.groups[0].rows[8].service",
+        "charlotte-country-day:services.groups[0].rows[8].service",
+        "cannon:services.groups[0].rows[9].service",
+        "davidson-day:services.groups[0].rows[9].service",
+        "hickory-grove-christian:services.groups[0].rows[9].service"
+      ]
+    },
+    {
+      "t": "মেধাবী / উচ্চতর স্তর",
+      "of": "2de5aed3",
+      "at": [
+        "providence-day:services.groups[0].rows[9].service",
+        "charlotte-catholic:services.groups[0].rows[9].service",
+        "charlotte-country-day:services.groups[0].rows[9].service",
+        "cannon:services.groups[0].rows[10].service",
+        "davidson-day:services.groups[0].rows[10].service",
+        "hickory-grove-christian:services.groups[0].rows[10].service"
+      ]
+    },
+    {
+      "t": "যোগ্যতার নথি",
+      "of": "4702441c",
+      "at": [
+        "providence-day:services.groups[0].rows[10].service",
+        "charlotte-catholic:services.groups[0].rows[10].service",
+        "charlotte-country-day:services.groups[0].rows[10].service",
+        "cannon:services.groups[0].rows[11].service",
+        "davidson-day:services.groups[0].rows[11].service",
+        "hickory-grove-christian:services.groups[0].rows[11].service"
+      ]
+    },
+    {
+      "t": "সেবা সেই শিক্ষার্থীদের জন্য, যাদের রোগনির্ণয় হয়েছে বা মূল্যায়ন চলছে, কিন্তু কী জমা দিতে হবে বা কখন, পাতাগুলো তা বলে না।",
+      "of": "306db8c2",
+      "at": [
+        "providence-day:services.groups[0].rows[10].detail"
+      ]
+    },
+    {
+      "t": "থেরাপি ও সংশ্লিষ্ট সেবা",
+      "of": "832d48e5",
+      "at": [
+        "providence-day:services.groups[1].name",
+        "charlotte-catholic:services.groups[1].name",
+        "charlotte-country-day:services.groups[1].name",
+        "cannon:services.groups[1].name",
+        "davidson-day:services.groups[1].name",
+        "hickory-grove-christian:services.groups[1].name"
+      ]
+    },
+    {
+      "t": "স্পিচ-ল্যাঙ্গুয়েজ থেরাপি",
+      "of": "b37d3705",
+      "at": [
+        "providence-day:services.groups[1].rows[0].service",
+        "charlotte-catholic:services.groups[1].rows[0].service",
+        "charlotte-country-day:services.groups[1].rows[0].service",
+        "cannon:services.groups[1].rows[0].service",
+        "davidson-day:services.groups[1].rows[0].service",
+        "hickory-grove-christian:services.groups[1].rows[0].service"
+      ]
+    },
+    {
+      "t": "“Providence Day বর্তমানে দুজন স্পিচ ও ল্যাঙ্গুয়েজ থেরাপিস্টের সঙ্গে চুক্তিবদ্ধ।” Lower School-এর শিক্ষার্থীদের সেশন হয় ক্যাম্পাসে, এবং অভিভাবকেরা সরাসরি থেরাপিস্টকে অর্থ দেন।",
+      "of": "76185204",
+      "at": [
+        "providence-day:services.groups[1].rows[0].detail"
+      ]
+    },
+    {
+      "t": "অকুপেশনাল থেরাপি",
+      "of": "e216f28e",
+      "at": [
+        "providence-day:services.groups[1].rows[1].service",
+        "charlotte-catholic:services.groups[1].rows[1].service",
+        "charlotte-country-day:services.groups[1].rows[1].service",
+        "cannon:services.groups[1].rows[1].service",
+        "davidson-day:services.groups[1].rows[1].service",
+        "hickory-grove-christian:services.groups[1].rows[1].service"
+      ]
+    },
+    {
+      "t": "Lower School-এর শিক্ষার্থীদের জন্য, ক্যাম্পাসে, “শিক্ষার্থীর অভিভাবক সরাসরি থেরাপিস্টকে অর্থ দেন।”",
+      "of": "586dbf3d",
+      "at": [
+        "providence-day:services.groups[1].rows[1].detail"
+      ]
+    },
+    {
+      "t": "ফিজিক্যাল থেরাপি",
+      "of": "2ab8c569",
+      "at": [
+        "providence-day:services.groups[1].rows[2].service",
+        "charlotte-catholic:services.groups[1].rows[2].service",
+        "charlotte-country-day:services.groups[1].rows[2].service",
+        "cannon:services.groups[1].rows[2].service",
+        "davidson-day:services.groups[1].rows[2].service",
+        "hickory-grove-christian:services.groups[1].rows[2].service"
+      ]
+    },
+    {
+      "t": "মূল্যায়ন",
+      "of": "7f464e4f",
+      "at": [
+        "providence-day:services.groups[2].name",
+        "charlotte-catholic:services.groups[2].name",
+        "charlotte-country-day:services.groups[2].name",
+        "cannon:services.groups[2].name",
+        "davidson-day:services.groups[2].name",
+        "hickory-grove-christian:services.groups[2].name"
+      ]
+    },
+    {
+      "t": "প্রাথমিক পর্যায়ে শনাক্তকরণ",
+      "of": "6e9b9552",
+      "at": [
+        "providence-day:services.groups[2].rows[0].service"
+      ]
+    },
+    {
+      "t": "শেখার কোনো পার্থক্য শিক্ষার্থীকে পিছিয়ে দিচ্ছে বলে মনে হলে শিক্ষকেরা “শেখার বিশেষজ্ঞের সঙ্গেও পরামর্শ করতে পারেন।” কাউন্সেলররা শিক্ষক ও অভিভাবকদের সঙ্গে “প্রাথমিক পর্যায়ে শনাক্তকরণ ও হস্তক্ষেপ” নিয়ে কাজ করেন। কোনো স্ক্রিনিং কর্মসূচির বর্ণনা নেই।",
+      "of": "8a07b8c5",
+      "at": [
+        "providence-day:services.groups[2].rows[0].detail"
+      ]
+    },
+    {
+      "t": "পরীক্ষায় সুবিধা-ব্যবস্থা",
+      "of": "c0f1a794",
+      "at": [
+        "providence-day:services.groups[2].rows[1].service",
+        "charlotte-catholic:services.groups[2].rows[1].service",
+        "charlotte-country-day:services.groups[2].rows[1].service",
+        "charlotte-country-day:testing.entries[5].title",
+        "cannon:services.groups[2].rows[1].service",
+        "davidson-day:services.groups[2].rows[1].service",
+        "hickory-grove-christian:services.groups[2].rows[0].service"
+      ]
+    },
+    {
+      "t": "শেখার বিশেষজ্ঞদের মাধ্যমে চাইতে হয়, ক্লাসের পরীক্ষা ও মানসম্মত পরীক্ষার জন্য। College Board ও ACT-এর অনুরোধ কে জমা দেন, তা বলা নেই।",
+      "of": "debab2ee",
+      "at": [
+        "providence-day:services.groups[2].rows[1].detail"
+      ]
+    },
+    {
+      "t": "ভর্তি পরীক্ষা",
+      "of": "3e1537ff",
+      "at": [
+        "providence-day:services.groups[2].rows[2].service",
+        "charlotte-catholic:services.groups[2].rows[2].service",
+        "charlotte-country-day:services.groups[2].rows[2].service",
+        "cannon:services.groups[2].rows[2].service",
+        "davidson-day:services.groups[2].rows[2].service",
+        "hickory-grove-christian:services.groups[2].rows[1].service"
+      ]
+    },
+    {
+      "t": "TK ও K: WPPSI-IV এবং একটি School Readiness Screening। 1ম শ্রেণিতে উঠতে যাওয়া শিক্ষার্থী: WPPSI-IV। 2–4 শ্রেণি: WISC-V। 5ম শ্রেণি এবং 6–12 শ্রেণি: ISEE। যেসব আন্তর্জাতিক আবেদনকারীর প্রধান ভাষা ইংরেজি নয়, তারা TOEFL স্কোরও পাঠায়।",
+      "of": "2cd9174c",
+      "at": [
+        "providence-day:services.groups[2].rows[2].detail"
+      ]
+    },
+    {
+      "t": "সাইকোএডুকেশনাল মূল্যায়ন",
+      "of": "69f00356",
+      "at": [
+        "providence-day:services.groups[2].rows[3].service",
+        "providence-day:testing.entries[3].title",
+        "charlotte-catholic:services.groups[2].rows[3].service",
+        "charlotte-catholic:testing.entries[1].title",
+        "charlotte-country-day:services.groups[2].rows[3].service",
+        "charlotte-country-day:testing.entries[3].title",
+        "cannon:services.groups[2].rows[3].service",
+        "davidson-day:services.groups[2].rows[3].service",
+        "davidson-day:testing.entries[2].title",
+        "hickory-grove-christian:services.groups[2].rows[2].service"
+      ]
+    },
+    {
+      "t": "স্কুল “সাইকোএডুকেশনাল মূল্যায়ন চলছে” এমন শিক্ষার্থীদের সেবা দেয়, কিন্তু মূল্যায়ন কে করেন তা বলে না।",
+      "of": "088aef0c",
+      "at": [
+        "providence-day:services.groups[2].rows[3].detail"
+      ]
+    },
+    {
+      "t": "সুস্থতা ও স্বাস্থ্য",
+      "of": "92456e4a",
+      "at": [
+        "providence-day:services.groups[3].name",
+        "charlotte-catholic:services.groups[3].name",
+        "charlotte-country-day:services.groups[3].name",
+        "cannon:services.groups[3].name",
+        "davidson-day:services.groups[3].name",
+        "hickory-grove-christian:services.groups[3].name"
+      ]
+    },
+    {
+      "t": "পরামর্শ ও মানসিক সহায়তা",
+      "of": "0613b801",
+      "at": [
+        "providence-day:services.groups[3].rows[0].service",
+        "charlotte-catholic:services.groups[3].rows[0].service",
+        "charlotte-country-day:services.groups[3].rows[0].service",
+        "cannon:services.groups[3].rows[0].service",
+        "davidson-day:services.groups[3].rows[0].service",
+        "hickory-grove-christian:services.groups[3].rows[0].service"
+      ]
+    },
+    {
+      "t": "প্রতিটি বিভাগে দুজন স্কুল কাউন্সেলর “সরাসরি কাউন্সেলিং সেবা” দেন, এবং Middle School ও Upper School-এর শিক্ষার্থীরা ছোট Advisory দলে মিলিত হয়।",
+      "of": "1d7ee7d9",
+      "at": [
+        "providence-day:services.groups[3].rows[0].detail"
+      ]
+    },
+    {
+      "t": "আবেগ ও আচরণগত হস্তক্ষেপ",
+      "of": "a9f79269",
+      "at": [
+        "providence-day:services.groups[3].rows[1].service",
+        "charlotte-catholic:services.groups[3].rows[1].service",
+        "charlotte-country-day:services.groups[3].rows[1].service",
+        "cannon:services.groups[3].rows[1].service",
+        "davidson-day:services.groups[3].rows[2].service",
+        "hickory-grove-christian:services.groups[3].rows[1].service"
+      ]
+    },
+    {
+      "t": "সংকটকালীন সহায়তা",
+      "of": "e074ef65",
+      "at": [
+        "providence-day:services.groups[3].rows[2].service",
+        "charlotte-catholic:services.groups[3].rows[2].service",
+        "charlotte-country-day:services.groups[3].rows[2].service",
+        "cannon:services.groups[3].rows[2].service",
+        "davidson-day:services.groups[3].rows[3].service",
+        "hickory-grove-christian:services.groups[3].rows[2].service"
+      ]
+    },
+    {
+      "t": "কোনো সংকট হেল্পলাইনের উল্লেখ নেই। স্কুল কাউন্সেলররা “সংকট প্রতিরোধ ও হস্তক্ষেপে” প্রশিক্ষিত।",
+      "of": "dd59ef16",
+      "at": [
+        "providence-day:services.groups[3].rows[2].detail"
+      ]
+    },
+    {
+      "t": "স্কুল মনোবিজ্ঞানী",
+      "of": "61585e81",
+      "at": [
+        "providence-day:services.groups[3].rows[3].service",
+        "charlotte-catholic:services.groups[3].rows[3].service",
+        "charlotte-country-day:services.groups[3].rows[3].service",
+        "cannon:services.groups[3].rows[3].service",
+        "davidson-day:services.groups[3].rows[4].service",
+        "hickory-grove-christian:services.groups[3].rows[3].service"
+      ]
+    },
+    {
+      "t": "কারও নাম দেওয়া নেই।",
+      "of": "59c2d1bc",
+      "at": [
+        "providence-day:services.groups[3].rows[3].detail",
+        "charlotte-catholic:services.groups[3].rows[3].detail",
+        "cannon:services.groups[3].rows[3].detail",
+        "davidson-day:services.groups[3].rows[4].detail",
+        "hickory-grove-christian:services.groups[3].rows[3].detail",
+        "hickory-grove-christian:services.groups[3].rows[4].detail"
+      ]
+    },
+    {
+      "t": "স্কুল নার্স",
+      "of": "cf02f710",
+      "at": [
+        "providence-day:services.groups[3].rows[4].service",
+        "charlotte-catholic:services.groups[3].rows[4].service",
+        "charlotte-country-day:services.groups[3].rows[4].service",
+        "cannon:services.groups[3].rows[4].service",
+        "davidson-day:services.groups[3].rows[5].service",
+        "hickory-grove-christian:services.groups[3].rows[4].service"
+      ]
+    },
+    {
+      "t": "Health Room-এর নার্সরা সোমবার থেকে শুক্রবার 7:45 a.m. থেকে 3:45 p.m. পর্যন্ত থাকেন, এবং Extended Day-এর নিজস্ব একজন নার্স আছেন।",
+      "of": "fda9a520",
+      "at": [
+        "providence-day:services.groups[3].rows[4].detail"
+      ]
+    },
+    {
+      "t": "ভাষা",
+      "of": "9a73db9b",
+      "at": [
+        "providence-day:services.groups[4].name",
+        "charlotte-catholic:services.groups[4].name",
+        "charlotte-country-day:services.groups[4].name",
+        "cannon:services.groups[4].name",
+        "davidson-day:services.groups[4].name",
+        "hickory-grove-christian:services.groups[4].name"
+      ]
+    },
+    {
+      "t": "ESL / ইংরেজি ভাষায় সহায়তা",
+      "of": "ffd3df8c",
+      "at": [
+        "providence-day:services.groups[4].rows[0].service",
+        "charlotte-catholic:services.groups[4].rows[0].service",
+        "charlotte-country-day:services.groups[4].rows[0].service",
+        "cannon:services.groups[4].rows[0].service",
+        "davidson-day:services.groups[4].rows[0].service",
+        "hickory-grove-christian:services.groups[4].rows[0].service"
+      ]
+    },
+    {
+      "t": "স্কুলের পাতায় বর্ণিত নয়।",
+      "of": "8920b8b7",
+      "at": [
+        "providence-day:services.groups[4].rows[0].detail",
+        "charlotte-catholic:services.groups[4].rows[0].detail"
+      ]
+    },
+    {
+      "t": "Lower School-এর শিক্ষার্থীদের জন্য স্পিচ-ল্যাঙ্গুয়েজ ও অকুপেশনাল থেরাপি ক্যাম্পাসে হয়, খরচ সরাসরি সেবাদাতাকে দিতে হয়। ফিজিক্যাল থেরাপির উল্লেখ নেই।",
+      "of": "89a22991",
+      "at": [
+        "providence-day:therapy.headline"
+      ]
+    },
+    {
+      "t": "স্পিচ-ল্যাঙ্গুয়েজ",
+      "of": "d9f2c22c",
+      "at": [
+        "providence-day:therapy.items[0].name",
+        "charlotte-catholic:therapy.items[0].name",
+        "charlotte-country-day:therapy.items[0].name",
+        "cannon:therapy.items[0].name",
+        "davidson-day:therapy.items[0].name",
+        "hickory-grove-christian:therapy.items[0].name"
+      ]
+    },
+    {
+      "t": "দুজন চুক্তিভিত্তিক থেরাপিস্ট, ক্যাম্পাসে, Lower School-এর শিক্ষার্থীদের জন্য। কোনো ফি প্রকাশিত নেই।",
+      "of": "afe1a998",
+      "at": [
+        "providence-day:therapy.items[0].detail"
+      ]
+    },
+    {
+      "t": "অকুপেশনাল",
+      "of": "a971a0b7",
+      "at": [
+        "providence-day:therapy.items[1].name",
+        "charlotte-catholic:therapy.items[1].name",
+        "charlotte-country-day:therapy.items[1].name",
+        "cannon:therapy.items[1].name",
+        "davidson-day:therapy.items[1].name",
+        "hickory-grove-christian:therapy.items[1].name"
+      ]
+    },
+    {
+      "t": "ক্যাম্পাসে, Lower School-এর শিক্ষার্থীদের জন্য। কোনো ফি প্রকাশিত নেই।",
+      "of": "df080c26",
+      "at": [
+        "providence-day:therapy.items[1].detail"
+      ]
+    },
+    {
+      "t": "ফিজিক্যাল",
+      "of": "d7c1ee80",
+      "at": [
+        "providence-day:therapy.items[2].name",
+        "charlotte-catholic:therapy.items[2].name",
+        "charlotte-country-day:therapy.items[2].name",
+        "cannon:therapy.items[2].name",
+        "davidson-day:therapy.items[2].name",
+        "hickory-grove-christian:therapy.items[2].name"
+      ]
+    },
+    {
+      "t": "টিউটরিং ও সংশ্লিষ্ট সেবা সমন্বয়ক",
+      "of": "ff58ac8b",
+      "at": [
+        "providence-day:therapy.people[0].role",
+        "providence-day:staff.people[11].role"
+      ]
+    },
+    {
+      "t": "থেরাপিস্টদের নাম দেওয়া নেই। কোনো শিক্ষার্থীর আরও বিশেষায়িত সাহায্যের প্রয়োজন হলে, শেখার বিশেষজ্ঞরা অভিভাবকদের সঙ্গে মিলে বাইরের সেবা খুঁজে বের করেন।",
+      "of": "edef193f",
+      "at": [
+        "providence-day:therapy.note"
+      ]
+    },
+    {
+      "t": "শিক্ষক ও কাউন্সেলররা শেখার সম্ভাব্য প্রয়োজন চিহ্নিত করেন, এবং শেখার বিশেষজ্ঞরা সুবিধা-ব্যবস্থার আয়োজন করেন। মূল্যায়ন কে করেন, স্কুল তা বলে না।",
+      "of": "7ed77757",
+      "at": [
+        "providence-day:testing.headline"
+      ]
+    },
+    {
+      "t": "শিক্ষকের পরামর্শ",
+      "of": "c1b82a9e",
+      "at": [
+        "providence-day:testing.entries[0].title"
+      ]
+    },
+    {
+      "t": "শিক্ষকেরা “শেখার সম্ভাব্য কোনো পার্থক্য শিক্ষার্থীর একাডেমিক অগ্রগতিতে বাধা দিচ্ছে বলে মনে হলে শেখার বিশেষজ্ঞের সঙ্গেও পরামর্শ করতে পারেন।”",
+      "of": "a84893f8",
+      "at": [
+        "providence-day:testing.entries[0].text"
+      ]
+    },
+    {
+      "t": "কাউন্সেলরদের মাধ্যমে প্রাথমিক পর্যায়ে শনাক্তকরণ",
+      "of": "6bab28a8",
+      "at": [
+        "providence-day:testing.entries[1].title"
+      ]
+    },
+    {
+      "t": "স্কুল কাউন্সেলররা “শিশুদের একাডেমিক ও সামাজিক-আবেগীয় প্রয়োজন প্রাথমিক পর্যায়ে শনাক্তকরণ ও হস্তক্ষেপে শিক্ষক ও অভিভাবকদের সঙ্গে একসঙ্গে কাজ করেন।”",
+      "of": "c2c34dc3",
+      "at": [
+        "providence-day:testing.entries[1].text"
+      ]
+    },
+    {
+      "t": "সুবিধা-ব্যবস্থা",
+      "of": "da216088",
+      "at": [
+        "providence-day:testing.entries[2].title"
+      ]
+    },
+    {
+      "t": "College Board ও ACT-এর অনুরোধ কে জমা দেন, তা বলা নেই।",
+      "of": "cdf21e20",
+      "at": [
+        "providence-day:testing.entries[2].muted"
+      ]
+    },
+    {
+      "t": "সেবা “সাইকোএডুকেশনাল মূল্যায়ন চলছে” এমন শিক্ষার্থীদের জন্য, কিন্তু মূল্যায়ন কে করেন বা স্কুল মূল্যায়নকারীদের কোনো তালিকা রাখে কি না, পাতাগুলো তা বলে না।",
+      "of": "d56f3086",
+      "at": [
+        "providence-day:testing.entries[3].text"
+      ]
+    },
+    {
+      "t": "আগের পরিকল্পনার নথি",
+      "of": "4dc15d39",
+      "at": [
+        "providence-day:testing.entries[4].title"
+      ]
+    },
+    {
+      "t": "আগের রোগনির্ণয়, 504 প্ল্যান বা IEP সম্পর্কে পরিবারকে কী পাঠাতে হবে বা কখন, পাতাগুলো তা বলে না।",
+      "of": "06facc2a",
+      "at": [
+        "providence-day:testing.entries[4].text"
+      ]
+    },
+    {
+      "t": "নামসহ পনেরোজন কর্মী: চারজন শেখার বিশেষজ্ঞ, ছয়জন স্কুল কাউন্সেলর, Student Services লিয়াজোঁ, টিউটরিং ও সংশ্লিষ্ট সেবা সমন্বয়ক এবং তিনজন নার্স।",
+      "of": "f34cb694",
+      "at": [
+        "providence-day:staff.headline"
+      ]
+    },
+    {
+      "t": "Middle School কাউন্সেলর ও Student Services Department-এর প্রধান",
+      "of": "7cf8c39b",
+      "at": [
+        "providence-day:staff.people[0].role"
+      ]
+    },
+    {
+      "t": "Lower School-এর শেখার বিশেষজ্ঞ",
+      "of": "28342de9",
+      "at": [
+        "providence-day:staff.people[1].role",
+        "cannon:staff.people[0].role"
+      ]
+    },
+    {
+      "t": "Lower School কাউন্সেলর",
+      "of": "cca1ced8",
+      "at": [
+        "providence-day:staff.people[2].role",
+        "providence-day:staff.people[3].role",
+        "charlotte-country-day:staff.people[29].role",
+        "davidson-day:staff.people[14].role"
+      ]
+    },
+    {
+      "t": "Middle School-এর শেখার বিশেষজ্ঞ",
+      "of": "51223e7f",
+      "at": [
+        "providence-day:staff.people[4].role"
+      ]
+    },
+    {
+      "t": "Middle School কাউন্সেলর",
+      "of": "c1f784da",
+      "at": [
+        "providence-day:staff.people[5].role",
+        "charlotte-country-day:staff.people[31].role"
+      ]
+    },
+    {
+      "t": "Upper School-এর শেখার বিশেষজ্ঞ",
+      "of": "3464be0e",
+      "at": [
+        "providence-day:staff.people[6].role",
+        "providence-day:staff.people[7].role",
+        "cannon:staff.people[3].role"
+      ]
+    },
+    {
+      "t": "Upper School কাউন্সেলর",
+      "of": "9b93583f",
+      "at": [
+        "providence-day:staff.people[8].role",
+        "providence-day:staff.people[9].role",
+        "charlotte-country-day:staff.people[33].role",
+        "cannon:staff.people[10].role",
+        "cannon:staff.people[11].role"
+      ]
+    },
+    {
+      "t": "Student Services লিয়াজোঁ",
+      "of": "fed025bf",
+      "at": [
+        "providence-day:staff.people[10].role"
+      ]
+    },
+    {
+      "t": "Health Room নার্স (RN)",
+      "of": "04b1370a",
+      "at": [
+        "providence-day:staff.people[12].role",
+        "providence-day:staff.people[13].role"
+      ]
+    },
+    {
+      "t": "Extended Day নার্স",
+      "of": "125e418b",
+      "at": [
+        "providence-day:staff.people[14].role"
+      ]
+    },
+    {
+      "t": "শুরু করতে, আপনার সন্তানের বিভাগের শেখার বিশেষজ্ঞের সঙ্গে যোগাযোগ করুন।",
+      "of": "0595829e",
+      "at": [
+        "providence-day:staff.note.strong"
+      ]
+    },
+    {
+      "t": "টিউটরিং ও সংশ্লিষ্ট সেবা সমন্বয়কের মাধ্যমে গ্রীষ্মকালীন টিউটোরিয়ালের ব্যবস্থা করা যায়।",
+      "of": "42b17ad6",
+      "at": [
+        "providence-day:staff.note.muted"
+      ]
+    },
+    {
+      "t": "স্কুল পরিদর্শনে নিয়ে যাওয়ার জন্য বারোটি প্রশ্ন, স্কুলের সাইট যা অমীমাংসিত রাখে সেসব নিয়ে: আগের পরিকল্পনা, মূল্যায়ন, খরচ, Lower School-এর বাইরে থেরাপি এবং স্কুল চলাকালীন সহায়তা।",
+      "of": "9c3983e2",
+      "at": [
+        "providence-day:ask.headline"
+      ]
+    },
+    {
+      "t": "আগের স্কুলের 504 প্ল্যান বা IEP আপনারা কীভাবে বিবেচনা করেন, এবং আমার সন্তান কী সহায়তা পাবে তা কে ঠিক করেন?",
+      "of": "6b2eb71e",
+      "at": [
+        "providence-day:ask.questions[0]"
+      ]
+    },
+    {
+      "t": "রোগনির্ণয় বা মূল্যায়ন সম্পর্কে আমাদের কোন নথি পাঠাতে হবে, এবং সেগুলো কি আবেদনের সঙ্গে দিতে হবে, নাকি ভর্তির পরে?",
+      "of": "8e55a8c7",
+      "at": [
+        "providence-day:ask.questions[1]"
+      ]
+    },
+    {
+      "t": "সাইকোএডুকেশনাল মূল্যায়ন কে করেন? আপনারা কি বাইরের মূল্যায়নকারীদের কোনো তালিকা রাখেন?",
+      "of": "6520b2d8",
+      "at": [
+        "providence-day:ask.questions[2]"
+      ]
+    },
+    {
+      "t": "PD Tutoring Program-এর খরচ কত, এবং স্পিচ ও অকুপেশনাল থেরাপির সেশনের খরচ কত?",
+      "of": "47e6371b",
+      "at": [
+        "providence-day:ask.questions[3]"
+      ]
+    },
+    {
+      "t": "Middle School ও Upper School-এর শিক্ষার্থীরা কি ক্যাম্পাসে স্পিচ বা অকুপেশনাল থেরাপিস্টের সেবা নিতে পারে?",
+      "of": "7c8ae6a7",
+      "at": [
+        "providence-day:ask.questions[4]"
+      ]
+    },
+    {
+      "t": "ক্লাসের পাঠ্যক্রমের বাইরে পড়া বা গণিতে কোনো হস্তক্ষেপের ব্যবস্থা আছে কি?",
+      "of": "6c893ac5",
+      "at": [
+        "providence-day:ask.questions[5]"
+      ]
+    },
+    {
+      "t": "স্কুল চলাকালীন এক্সিকিউটিভ ফাংশন কোচিং বা সহায়তার জন্য আলাদা কোনো পিরিয়ড আছে কি?",
+      "of": "224ccc3a",
+      "at": [
+        "providence-day:ask.questions[6]"
+      ]
+    },
+    {
+      "t": "College Board ও ACT-এর সুবিধা-ব্যবস্থার অনুরোধ কে জমা দেন?",
+      "of": "3e51a21b",
+      "at": [
+        "providence-day:ask.questions[7]"
+      ]
+    },
+    {
+      "t": "স্কুলে কি কোনো মনোবিজ্ঞানী আছেন?",
+      "of": "1f66e227",
+      "at": [
+        "providence-day:ask.questions[8]",
+        "charlotte-catholic:ask.questions[7]"
+      ]
+    },
+    {
+      "t": "পরিবারগুলোকে আপনারা সংকটকালীন কোন কোন সহায়তার তথ্য দেন?",
+      "of": "3e115188",
+      "at": [
+        "providence-day:ask.questions[9]"
+      ]
+    },
+    {
+      "t": "ইংরেজি ভাষার (ESL) কোনো সহায়তা কি দেওয়া হয়?",
+      "of": "4d801524",
+      "at": [
+        "providence-day:ask.questions[10]",
+        "charlotte-catholic:ask.questions[11]",
+        "cannon:ask.questions[7]",
+        "davidson-day:ask.questions[8]"
+      ]
+    },
+    {
+      "t": "মেধাবী শিক্ষার্থীদের জন্য কোনো সহায়তা আছে কি?",
+      "of": "666ca8d5",
+      "at": [
+        "providence-day:ask.questions[11]"
+      ]
+    },
+    {
+      "t": "7 ডিসেম্বর 2026",
+      "of": "271bac65",
+      "at": [
+        "providence-day:ask.asOf"
+      ]
+    },
+    {
       "t": "Charlotte Catholic দুটি প্রোগ্রাম চালায়: Academic Achievement Program, আগে যার নাম ছিল Learning Support Program, মনোবিজ্ঞানীর দেওয়া DSM রোগনির্ণয় থাকা শিক্ষার্থীদের জন্য, এবং Options/Pathways Program, যা “বিশেষভাবে বিকাশগত প্রতিবন্ধকতা থাকা শিক্ষার্থীদের জন্য তৈরি।”",
       "of": "4bfa9727",
       "at": [
@@ -213,43 +1260,10 @@
       ]
     },
     {
-      "t": "শেখা ও একাডেমিক সহায়তা",
-      "of": "b050d84b",
-      "at": [
-        "charlotte-catholic:services.groups[0].name",
-        "charlotte-country-day:services.groups[0].name",
-        "cannon:services.groups[0].name",
-        "davidson-day:services.groups[0].name",
-        "hickory-grove-christian:services.groups[0].name"
-      ]
-    },
-    {
-      "t": "বিশেষায়িত শিক্ষক",
-      "of": "04298f91",
-      "at": [
-        "charlotte-catholic:services.groups[0].rows[0].service",
-        "charlotte-country-day:services.groups[0].rows[0].service",
-        "cannon:services.groups[0].rows[0].service",
-        "davidson-day:services.groups[0].rows[0].service",
-        "hickory-grove-christian:services.groups[0].rows[0].service"
-      ]
-    },
-    {
       "t": "Academic Achievement Program-এর তিনজন শিক্ষক, 9ম শ্রেণির জন্য একজন, 10ম শ্রেণির জন্য একজন, এবং 11তম ও 12তম শ্রেণির জন্য একজন, সঙ্গে একজন টেস্ট কোঅর্ডিনেটর ও একজন টেস্টিং প্রক্টর। Options/Pathways Program-এর নিজস্ব সহ-পরিচালক ও কর্মী আছেন।",
       "of": "4ea05c70",
       "at": [
         "charlotte-catholic:services.groups[0].rows[0].detail"
-      ]
-    },
-    {
-      "t": "পড়ায় হস্তক্ষেপ",
-      "of": "18b7d3f0",
-      "at": [
-        "charlotte-catholic:services.groups[0].rows[1].service",
-        "charlotte-country-day:services.groups[0].rows[1].service",
-        "cannon:services.groups[0].rows[1].service",
-        "davidson-day:services.groups[0].rows[1].service",
-        "hickory-grove-christian:services.groups[0].rows[1].service"
       ]
     },
     {
@@ -260,31 +1274,10 @@
       ]
     },
     {
-      "t": "গণিতে হস্তক্ষেপ",
-      "of": "9fc9f294",
-      "at": [
-        "charlotte-catholic:services.groups[0].rows[2].service",
-        "charlotte-country-day:services.groups[0].rows[2].service",
-        "cannon:services.groups[0].rows[2].service",
-        "davidson-day:services.groups[0].rows[2].service",
-        "hickory-grove-christian:services.groups[0].rows[2].service"
-      ]
-    },
-    {
       "t": "Academic Achievement-এর শিক্ষার্থীদের জন্য গণিতে কোনো হস্তক্ষেপের বর্ণনা নেই। Options Program-এর শিক্ষার্থীরা দৈনন্দিন জীবনের গণিতের কোর্স নেয়।",
       "of": "88154ecb",
       "at": [
         "charlotte-catholic:services.groups[0].rows[2].detail"
-      ]
-    },
-    {
-      "t": "1:1 / ছোট দলে পাঠদান",
-      "of": "c8ed8f2d",
-      "at": [
-        "charlotte-catholic:services.groups[0].rows[3].service",
-        "charlotte-country-day:services.groups[0].rows[3].service",
-        "cannon:services.groups[0].rows[3].service",
-        "davidson-day:services.groups[0].rows[3].service"
       ]
     },
     {
@@ -295,31 +1288,10 @@
       ]
     },
     {
-      "t": "এক্সিকিউটিভ ফাংশন কোচিং",
-      "of": "7e3c07fa",
-      "at": [
-        "charlotte-catholic:services.groups[0].rows[4].service",
-        "charlotte-country-day:services.groups[0].rows[4].service",
-        "cannon:services.groups[0].rows[5].service",
-        "davidson-day:services.groups[0].rows[5].service",
-        "hickory-grove-christian:services.groups[0].rows[5].service"
-      ]
-    },
-    {
       "t": "Academic Skills কোর্স শেখায় “নির্বাহী কার্যকারিতার কৌশল ও আত্ম-সমর্থন, সঙ্গে এমন পাঠ যা স্বাধীনভাবে কাজের অভ্যাস, কার্যকর সময় ব্যবস্থাপনা ও সাংগঠনিক দক্ষতা গড়ে তোলে।”",
       "of": "f75783e1",
       "at": [
         "charlotte-catholic:services.groups[0].rows[4].detail"
-      ]
-    },
-    {
-      "t": "শেখার সহায়তার ক্লাস",
-      "of": "fd470495",
-      "at": [
-        "charlotte-catholic:services.groups[0].rows[5].service",
-        "charlotte-country-day:services.groups[0].rows[5].service",
-        "cannon:services.groups[0].rows[6].service",
-        "davidson-day:services.groups[0].rows[6].service"
       ]
     },
     {
@@ -330,31 +1302,10 @@
       ]
     },
     {
-      "t": "সুবিধা-ব্যবস্থা ও শিখন-পরিকল্পনা",
-      "of": "c65478ab",
-      "at": [
-        "charlotte-catholic:services.groups[0].rows[6].service",
-        "charlotte-country-day:services.groups[0].rows[6].service",
-        "cannon:services.groups[0].rows[7].service",
-        "davidson-day:services.groups[0].rows[7].service"
-      ]
-    },
-    {
       "t": "প্রোগ্রামের লক্ষ্যগুলোর মধ্যে আছে “সুবিধা-ব্যবস্থা ও হস্তক্ষেপ শনাক্ত করা, প্রদান করা ও মূল্যায়ন করা”, এবং অনুমোদিত সুবিধা-ব্যবস্থা একটি “Student Accommodation Plan”-এ লিপিবদ্ধ হয়।",
       "of": "f74d7515",
       "at": [
         "charlotte-catholic:services.groups[0].rows[6].detail"
-      ]
-    },
-    {
-      "t": "বিশেষভাবে পরিকল্পিত পাঠদান",
-      "of": "0add9126",
-      "at": [
-        "charlotte-catholic:services.groups[0].rows[7].service",
-        "charlotte-country-day:services.groups[0].rows[7].service",
-        "cannon:services.groups[0].rows[8].service",
-        "davidson-day:services.groups[0].rows[8].service",
-        "hickory-grove-christian:services.groups[0].rows[8].service"
       ]
     },
     {
@@ -365,32 +1316,10 @@
       ]
     },
     {
-      "t": "স্বতন্ত্র কর্মসূচি / আলাদা ক্লাস",
-      "of": "2586e367",
-      "at": [
-        "charlotte-catholic:services.groups[0].rows[8].service",
-        "charlotte-country-day:services.groups[0].rows[8].service",
-        "cannon:services.groups[0].rows[9].service",
-        "davidson-day:services.groups[0].rows[9].service",
-        "hickory-grove-christian:services.groups[0].rows[9].service"
-      ]
-    },
-    {
       "t": "শুধু Options Program, বিকাশগত প্রতিবন্ধকতা থাকা শিক্ষার্থীদের জন্য। 2026-27-এর টিউশন সাধারণ হারে $24,077 এবং অংশগ্রহণকারী ক্যাথলিক হারে $18,345, আদর্শ $21,562 ও $15,041-এর পরিবর্তে। স্নাতকেরা একটি Certificate of Achievement পায়, এবং Pathways Program হাই স্কুলের পরে আরও দুই বছর সহায়তা দেয়।",
       "of": "ddf2071f",
       "at": [
         "charlotte-catholic:services.groups[0].rows[8].detail"
-      ]
-    },
-    {
-      "t": "মেধাবী / উচ্চতর স্তর",
-      "of": "2de5aed3",
-      "at": [
-        "charlotte-catholic:services.groups[0].rows[9].service",
-        "charlotte-country-day:services.groups[0].rows[9].service",
-        "cannon:services.groups[0].rows[10].service",
-        "davidson-day:services.groups[0].rows[10].service",
-        "hickory-grove-christian:services.groups[0].rows[10].service"
       ]
     },
     {
@@ -401,92 +1330,10 @@
       ]
     },
     {
-      "t": "যোগ্যতার নথি",
-      "of": "4702441c",
-      "at": [
-        "charlotte-catholic:services.groups[0].rows[10].service",
-        "charlotte-country-day:services.groups[0].rows[10].service",
-        "cannon:services.groups[0].rows[11].service",
-        "davidson-day:services.groups[0].rows[11].service",
-        "hickory-grove-christian:services.groups[0].rows[11].service"
-      ]
-    },
-    {
       "t": "গত তিন বছরের মধ্যে করা একটি সাইকোএডুকেশনাল বা নিউরোলজিক্যাল মূল্যায়ন এবং মনোবিজ্ঞানীর দেওয়া DSM রোগনির্ণয়, প্রোগ্রামের আবেদনের সঙ্গে জমা দিতে হয়।",
       "of": "4638048e",
       "at": [
         "charlotte-catholic:services.groups[0].rows[10].detail"
-      ]
-    },
-    {
-      "t": "থেরাপি ও সংশ্লিষ্ট সেবা",
-      "of": "832d48e5",
-      "at": [
-        "charlotte-catholic:services.groups[1].name",
-        "charlotte-country-day:services.groups[1].name",
-        "cannon:services.groups[1].name",
-        "davidson-day:services.groups[1].name",
-        "hickory-grove-christian:services.groups[1].name"
-      ]
-    },
-    {
-      "t": "স্পিচ-ল্যাঙ্গুয়েজ থেরাপি",
-      "of": "b37d3705",
-      "at": [
-        "charlotte-catholic:services.groups[1].rows[0].service",
-        "charlotte-country-day:services.groups[1].rows[0].service",
-        "cannon:services.groups[1].rows[0].service",
-        "davidson-day:services.groups[1].rows[0].service",
-        "hickory-grove-christian:services.groups[1].rows[0].service"
-      ]
-    },
-    {
-      "t": "স্কুল এর উল্লেখ করেনি।",
-      "of": "6bbf4ac9",
-      "at": [
-        "charlotte-catholic:services.groups[1].rows[0].detail",
-        "charlotte-catholic:services.groups[1].rows[1].detail",
-        "charlotte-catholic:services.groups[1].rows[2].detail",
-        "charlotte-country-day:services.groups[1].rows[2].detail",
-        "cannon:services.groups[1].rows[1].detail",
-        "cannon:services.groups[1].rows[2].detail",
-        "davidson-day:services.groups[1].rows[2].detail",
-        "hickory-grove-christian:services.groups[1].rows[0].detail",
-        "hickory-grove-christian:services.groups[1].rows[1].detail",
-        "hickory-grove-christian:services.groups[1].rows[2].detail"
-      ]
-    },
-    {
-      "t": "অকুপেশনাল থেরাপি",
-      "of": "e216f28e",
-      "at": [
-        "charlotte-catholic:services.groups[1].rows[1].service",
-        "charlotte-country-day:services.groups[1].rows[1].service",
-        "cannon:services.groups[1].rows[1].service",
-        "davidson-day:services.groups[1].rows[1].service",
-        "hickory-grove-christian:services.groups[1].rows[1].service"
-      ]
-    },
-    {
-      "t": "ফিজিক্যাল থেরাপি",
-      "of": "2ab8c569",
-      "at": [
-        "charlotte-catholic:services.groups[1].rows[2].service",
-        "charlotte-country-day:services.groups[1].rows[2].service",
-        "cannon:services.groups[1].rows[2].service",
-        "davidson-day:services.groups[1].rows[2].service",
-        "hickory-grove-christian:services.groups[1].rows[2].service"
-      ]
-    },
-    {
-      "t": "মূল্যায়ন",
-      "of": "7f464e4f",
-      "at": [
-        "charlotte-catholic:services.groups[2].name",
-        "charlotte-country-day:services.groups[2].name",
-        "cannon:services.groups[2].name",
-        "davidson-day:services.groups[2].name",
-        "hickory-grove-christian:services.groups[2].name"
       ]
     },
     {
@@ -504,33 +1351,10 @@
       ]
     },
     {
-      "t": "পরীক্ষায় সুবিধা-ব্যবস্থা",
-      "of": "c0f1a794",
-      "at": [
-        "charlotte-catholic:services.groups[2].rows[1].service",
-        "charlotte-country-day:services.groups[2].rows[1].service",
-        "charlotte-country-day:testing.entries[5].title",
-        "cannon:services.groups[2].rows[1].service",
-        "davidson-day:services.groups[2].rows[1].service",
-        "hickory-grove-christian:services.groups[2].rows[0].service"
-      ]
-    },
-    {
       "t": "SAT ও ACT Special Testing “সরাসরি Academic Achievement-এর মাধ্যমে পরিচালিত হয়।” স্কুলটি SAT-এর জাতীয় পরীক্ষাকেন্দ্র, তবে ACT-এর নয়।",
       "of": "6b7967fa",
       "at": [
         "charlotte-catholic:services.groups[2].rows[1].detail"
-      ]
-    },
-    {
-      "t": "ভর্তি পরীক্ষা",
-      "of": "3e1537ff",
-      "at": [
-        "charlotte-catholic:services.groups[2].rows[2].service",
-        "charlotte-country-day:services.groups[2].rows[2].service",
-        "cannon:services.groups[2].rows[2].service",
-        "davidson-day:services.groups[2].rows[2].service",
-        "hickory-grove-christian:services.groups[2].rows[1].service"
       ]
     },
     {
@@ -541,46 +1365,10 @@
       ]
     },
     {
-      "t": "সাইকোএডুকেশনাল মূল্যায়ন",
-      "of": "69f00356",
-      "at": [
-        "charlotte-catholic:services.groups[2].rows[3].service",
-        "charlotte-catholic:testing.entries[1].title",
-        "charlotte-country-day:services.groups[2].rows[3].service",
-        "charlotte-country-day:testing.entries[3].title",
-        "cannon:services.groups[2].rows[3].service",
-        "davidson-day:services.groups[2].rows[3].service",
-        "davidson-day:testing.entries[2].title",
-        "hickory-grove-christian:services.groups[2].rows[2].service"
-      ]
-    },
-    {
       "t": "স্কুলের বাইরে করা হয়। স্কুল পরিবারগুলোর জন্য 12 জন মূল্যায়নকারীর তালিকা দেয়, তবে তাঁদের সমর্থন করে না।",
       "of": "f54fc9ec",
       "at": [
         "charlotte-catholic:services.groups[2].rows[3].detail"
-      ]
-    },
-    {
-      "t": "সুস্থতা ও স্বাস্থ্য",
-      "of": "92456e4a",
-      "at": [
-        "charlotte-catholic:services.groups[3].name",
-        "charlotte-country-day:services.groups[3].name",
-        "cannon:services.groups[3].name",
-        "davidson-day:services.groups[3].name",
-        "hickory-grove-christian:services.groups[3].name"
-      ]
-    },
-    {
-      "t": "পরামর্শ ও মানসিক সহায়তা",
-      "of": "0613b801",
-      "at": [
-        "charlotte-catholic:services.groups[3].rows[0].service",
-        "charlotte-country-day:services.groups[3].rows[0].service",
-        "cannon:services.groups[3].rows[0].service",
-        "davidson-day:services.groups[3].rows[0].service",
-        "hickory-grove-christian:services.groups[3].rows[0].service"
       ]
     },
     {
@@ -591,32 +1379,10 @@
       ]
     },
     {
-      "t": "আবেগ ও আচরণগত হস্তক্ষেপ",
-      "of": "a9f79269",
-      "at": [
-        "charlotte-catholic:services.groups[3].rows[1].service",
-        "charlotte-country-day:services.groups[3].rows[1].service",
-        "cannon:services.groups[3].rows[1].service",
-        "davidson-day:services.groups[3].rows[2].service",
-        "hickory-grove-christian:services.groups[3].rows[1].service"
-      ]
-    },
-    {
       "t": "একজন মানসিক স্বাস্থ্য ইন্টারভেনশনিস্ট কাউন্সেলরদের রেফার করা শিক্ষার্থীদের “স্বল্পমেয়াদি গভীর কাউন্সেলিং” দেন।",
       "of": "1fcc9f4c",
       "at": [
         "charlotte-catholic:services.groups[3].rows[1].detail"
-      ]
-    },
-    {
-      "t": "সংকটকালীন সহায়তা",
-      "of": "e074ef65",
-      "at": [
-        "charlotte-catholic:services.groups[3].rows[2].service",
-        "charlotte-country-day:services.groups[3].rows[2].service",
-        "cannon:services.groups[3].rows[2].service",
-        "davidson-day:services.groups[3].rows[3].service",
-        "hickory-grove-christian:services.groups[3].rows[2].service"
       ]
     },
     {
@@ -627,39 +1393,6 @@
       ]
     },
     {
-      "t": "স্কুল মনোবিজ্ঞানী",
-      "of": "61585e81",
-      "at": [
-        "charlotte-catholic:services.groups[3].rows[3].service",
-        "charlotte-country-day:services.groups[3].rows[3].service",
-        "cannon:services.groups[3].rows[3].service",
-        "davidson-day:services.groups[3].rows[4].service",
-        "hickory-grove-christian:services.groups[3].rows[3].service"
-      ]
-    },
-    {
-      "t": "কারও নাম দেওয়া নেই।",
-      "of": "59c2d1bc",
-      "at": [
-        "charlotte-catholic:services.groups[3].rows[3].detail",
-        "cannon:services.groups[3].rows[3].detail",
-        "davidson-day:services.groups[3].rows[4].detail",
-        "hickory-grove-christian:services.groups[3].rows[3].detail",
-        "hickory-grove-christian:services.groups[3].rows[4].detail"
-      ]
-    },
-    {
-      "t": "স্কুল নার্স",
-      "of": "cf02f710",
-      "at": [
-        "charlotte-catholic:services.groups[3].rows[4].service",
-        "charlotte-country-day:services.groups[3].rows[4].service",
-        "cannon:services.groups[3].rows[4].service",
-        "davidson-day:services.groups[3].rows[5].service",
-        "hickory-grove-christian:services.groups[3].rows[4].service"
-      ]
-    },
-    {
       "t": "একজন প্রধান নার্স, যিনি MACS স্কুলগুলোর শিক্ষার্থী স্বাস্থ্যসেবা পরিচালনা করেন, এবং দুজন স্বাস্থ্যকর্মী।",
       "of": "25ca0994",
       "at": [
@@ -667,72 +1400,10 @@
       ]
     },
     {
-      "t": "ভাষা",
-      "of": "9a73db9b",
-      "at": [
-        "charlotte-catholic:services.groups[4].name",
-        "charlotte-country-day:services.groups[4].name",
-        "cannon:services.groups[4].name",
-        "davidson-day:services.groups[4].name",
-        "hickory-grove-christian:services.groups[4].name"
-      ]
-    },
-    {
-      "t": "ESL / ইংরেজি ভাষায় সহায়তা",
-      "of": "ffd3df8c",
-      "at": [
-        "charlotte-catholic:services.groups[4].rows[0].service",
-        "charlotte-country-day:services.groups[4].rows[0].service",
-        "cannon:services.groups[4].rows[0].service",
-        "davidson-day:services.groups[4].rows[0].service",
-        "hickory-grove-christian:services.groups[4].rows[0].service"
-      ]
-    },
-    {
-      "t": "স্কুলের পাতায় বর্ণিত নয়।",
-      "of": "8920b8b7",
-      "at": [
-        "charlotte-catholic:services.groups[4].rows[0].detail"
-      ]
-    },
-    {
       "t": "স্কুলের পাতায় কোনো স্পিচ-ল্যাঙ্গুয়েজ, অকুপেশনাল বা ফিজিক্যাল থেরাপির উল্লেখ নেই। অকুপেশনাল ও ফিজিক্যাল থেরাপি কেবল Academic Achievement-এর শব্দকোষে পরিভাষা হিসেবে আছে।",
       "of": "95e3407e",
       "at": [
         "charlotte-catholic:therapy.headline"
-      ]
-    },
-    {
-      "t": "স্পিচ-ল্যাঙ্গুয়েজ",
-      "of": "d9f2c22c",
-      "at": [
-        "charlotte-catholic:therapy.items[0].name",
-        "charlotte-country-day:therapy.items[0].name",
-        "cannon:therapy.items[0].name",
-        "davidson-day:therapy.items[0].name",
-        "hickory-grove-christian:therapy.items[0].name"
-      ]
-    },
-    {
-      "t": "অকুপেশনাল",
-      "of": "a971a0b7",
-      "at": [
-        "charlotte-catholic:therapy.items[1].name",
-        "charlotte-country-day:therapy.items[1].name",
-        "cannon:therapy.items[1].name",
-        "davidson-day:therapy.items[1].name",
-        "hickory-grove-christian:therapy.items[1].name"
-      ]
-    },
-    {
-      "t": "ফিজিক্যাল",
-      "of": "d7c1ee80",
-      "at": [
-        "charlotte-catholic:therapy.items[2].name",
-        "charlotte-country-day:therapy.items[2].name",
-        "cannon:therapy.items[2].name",
-        "davidson-day:therapy.items[2].name",
-        "hickory-grove-christian:therapy.items[2].name"
       ]
     },
     {
@@ -1022,13 +1693,6 @@
       ]
     },
     {
-      "t": "স্কুলে কি কোনো মনোবিজ্ঞানী আছেন?",
-      "of": "1f66e227",
-      "at": [
-        "charlotte-catholic:ask.questions[7]"
-      ]
-    },
-    {
       "t": "যে শিক্ষার্থী সমস্যায় আছে কিন্তু কোনো রোগনির্ণয় নেই, তার জন্য কি কোনো স্ক্রিনিং প্রক্রিয়া আছে?",
       "of": "ca7c90fa",
       "at": [
@@ -1047,15 +1711,6 @@
       "of": "480f07ad",
       "at": [
         "charlotte-catholic:ask.questions[10]"
-      ]
-    },
-    {
-      "t": "ইংরেজি ভাষার (ESL) কোনো সহায়তা কি দেওয়া হয়?",
-      "of": "4d801524",
-      "at": [
-        "charlotte-catholic:ask.questions[11]",
-        "cannon:ask.questions[7]",
-        "davidson-day:ask.questions[8]"
       ]
     },
     {
@@ -1126,15 +1781,6 @@
       "of": "372507eb",
       "at": [
         "charlotte-country-day:stats[2].note"
-      ]
-    },
-    {
-      "t": "স্কুল কাউন্সেলর",
-      "of": "83d116a4",
-      "at": [
-        "charlotte-country-day:stats[3].label",
-        "cannon:stats[3].label",
-        "davidson-day:stats[3].label"
       ]
     },
     {
@@ -1673,14 +2319,6 @@
       ]
     },
     {
-      "t": "Lower School কাউন্সেলর",
-      "of": "cca1ced8",
-      "at": [
-        "charlotte-country-day:staff.people[29].role",
-        "davidson-day:staff.people[14].role"
-      ]
-    },
-    {
       "t": "Middle School কাউন্সেলিং পরিচালক",
       "of": "f407e15e",
       "at": [
@@ -1688,26 +2326,10 @@
       ]
     },
     {
-      "t": "Middle School কাউন্সেলর",
-      "of": "c1f784da",
-      "at": [
-        "charlotte-country-day:staff.people[31].role"
-      ]
-    },
-    {
       "t": "Upper School কাউন্সেলিং পরিচালক",
       "of": "ec9d7943",
       "at": [
         "charlotte-country-day:staff.people[32].role"
-      ]
-    },
-    {
-      "t": "Upper School কাউন্সেলর",
-      "of": "9b93583f",
-      "at": [
-        "charlotte-country-day:staff.people[33].role",
-        "cannon:staff.people[10].role",
-        "cannon:staff.people[11].role"
       ]
     },
     {
@@ -2312,13 +2934,6 @@
       ]
     },
     {
-      "t": "Lower School-এর শেখার বিশেষজ্ঞ",
-      "of": "28342de9",
-      "at": [
-        "cannon:staff.people[0].role"
-      ]
-    },
-    {
       "t": "Lower School-এর পড়ার হস্তক্ষেপ বিশেষজ্ঞ",
       "of": "b69d4dbd",
       "at": [
@@ -2330,13 +2945,6 @@
       "of": "8fef66e3",
       "at": [
         "cannon:staff.people[2].role"
-      ]
-    },
-    {
-      "t": "Upper School-এর শেখার বিশেষজ্ঞ",
-      "of": "3464be0e",
-      "at": [
-        "cannon:staff.people[3].role"
       ]
     },
     {
