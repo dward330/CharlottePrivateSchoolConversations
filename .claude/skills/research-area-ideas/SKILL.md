@@ -45,7 +45,7 @@ so it is the truth about what ships.
 - **§4** for every Compare row.
 - **§5** for the standalone layers (course catalog, club catalog, Cup ledger, review links).
 - **§7** for the K–8 shape. A K–8 school has no College Support, and is on Compare only for
-  Faith & Spiritual Life, Summer Programs, After School and Financial Aid & Tuition.
+  Faith & Spiritual Life, Summer Programs, After School, Financial Aid & Tuition and Admissions.
 
 Never list schools, areas or cards from memory. The area list has grown many times.
 

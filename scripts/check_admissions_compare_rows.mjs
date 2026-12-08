@@ -17,14 +17,20 @@
  *     contiguous and LAST in VALUE_METRICS (appended, so no overlay `[N]` path
  *     shifts); each is `compareOnly`, `textValues` and `noLead`, with its GROUP
  *     (contiguous runs, in order) and its NEEDS list;
- *   - COLUMNS: `values` keys equal the roster slugs in src/data/schools.json, so
- *     a new school fails until its nineteen cells exist; a cell is null iff the
+ *   - COLUMNS: `values` keys equal the schools Compare can show on Admissions
+ *     (mirroring `compareSchoolsFor` in src/lib/manifest.ts: every school with a
+ *     high school, plus a K-8 school that holds the Admissions area in
+ *     src/data/schools.json), so a new school fails until its nineteen cells
+ *     exist, and a K-8 school with no Admissions area owes none (it is never a
+ *     column); a cell is null iff the
  *     mirrored `missingDivisions` is non-empty for it; a null cell has no sub
  *     and no qual; every other cell has a `quals` entry with kind `school`;
  *   - TOOLTIP STYLE: at most two sentences, each 30 words or fewer (split on
  *     ". " outside a.m. / p.m.), and no word about our own research;
  *   - SOURCE TIE: every date token in value + sub + tooltip, and every money
- *     token (`$1,234`, `10% of tuition`), occurs in that school's source text.
+ *     token (`$1,234`, `10% of tuition`), occurs in that school's source text
+ *     as a WHOLE token: no digit may sit right before or after it, so "Jan 1"
+ *     never passes against "Jan 15", nor "$10" against "$100".
  *     Months are NORMALIZED on both sides to their three-letter form ("March 1"
  *     and "Mar 1" both read "Mar 1"), ordinals lose their suffix ("15th" →
  *     "15"), a numeric date reads as a named one ("3/2/2027" → "Mar 2, 2027"),
@@ -70,7 +76,14 @@ const NEEDS = (key) => {
 const { VALUE_METRICS, ADMISSIONS_COMPARE_CYCLE } = await import(path.resolve('src/data/metricValues.ts'))
 const { BRANDS } = await import(path.resolve('src/data/brands.ts'))
 const manifest = JSON.parse(fs.readFileSync('src/data/schools.json', 'utf8'))
-const roster = manifest.schools.map((s) => s.slug).sort()
+/* Mirrors `compareSchoolsFor('admissions')` (lib/manifest.ts cannot load under
+   plain Node): a school with a high school, or a K-8 school holding the area. */
+const holdsAdmissions = (slug) =>
+  manifest.matrix.some((m) => m.topic_slug === TOPIC && m.school_slug === slug && m.doc_count > 0)
+const roster = manifest.schools
+  .map((s) => s.slug)
+  .filter((slug) => BRANDS[slug]?.hasHighSchool !== false || holdsAdmissions(slug))
+  .sort()
 
 /* Mirrors `missingDivisions` in src/lib/manifest.ts, which cannot load under
    plain Node (it imports schools.json). Keep it identical to that one and to
@@ -98,6 +111,9 @@ const normalize = (s) =>
     .replace(/\*\*/g, '')
 const DATE_TOKEN = new RegExp(`\\b(?:${MONTHS.join('|')}) \\d{1,2}(?:, \\d{4})?(?!\\d)`, 'g')
 const MONEY_TOKEN = /\$[\d,]*\d|\d+% of tuition/g
+const escapeRe = (t) => t.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')
+/** Is `tok` in `text` as a whole token (no digit on either side)? */
+const hasToken = (text, tok) => new RegExp(`(?<!\\d)${escapeRe(tok)}(?!\\d)`).test(text)
 
 const sourceFor = {}
 for (const slug of roster) {
@@ -191,12 +207,12 @@ for (const i of idx) {
     for (const text of [v, sub ?? '', qual?.text ?? '']) {
       const norm = normalize(text)
       for (const tok of norm.match(DATE_TOKEN) ?? []) {
-        if (!src.text.includes(tok)) findings.push(`${tag} ${s}: date "${tok}" is not in ${src.file}`)
+        if (!hasToken(src.text, tok)) findings.push(`${tag} ${s}: date "${tok}" is not in ${src.file}`)
         const yr = /, (\d{4})$/.exec(tok)
         if (yr && Number(yr[1]) > maxYear) findings.push(`${tag} ${s}: "${tok}" is past the ${ADMISSIONS_COMPARE_CYCLE} cycle`)
       }
       for (const tok of norm.match(MONEY_TOKEN) ?? []) {
-        if (!src.text.includes(tok)) findings.push(`${tag} ${s}: amount "${tok}" is not in ${src.file}`)
+        if (!hasToken(src.text, tok)) findings.push(`${tag} ${s}: amount "${tok}" is not in ${src.file}`)
       }
     }
   }

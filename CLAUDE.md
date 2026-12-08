@@ -129,9 +129,10 @@ excluded by `FLOOR_EXCLUDED_TOPICS` too, because only a faith-based school can h
 So are the sixteen Learning Support rows (2026-12-07, plan `lscompare`): only 6 of 13
 schools hold that area. So are the nineteen Admissions rows (2026-12-08, plan
 `admissionscompare`): five of 13 schools hold no Admissions area. Each area itself still
-counts toward the area floor. **A new school still owes its nineteen Admissions cells**,
-from its own pages (recorded in `source-material/admissions/_compare/` when it has no
-Admissions area); `check:admrows` fails the build until they exist.
+counts toward the area floor. **A new high school still owes its nineteen Admissions
+cells**, from its own pages (recorded in `source-material/admissions/_compare/` when it has
+no Admissions area), and so does a K–8 school that holds the Admissions area; a K–8 school
+without one is never a column and owes none. `check:admrows` fails the build until they exist.
 
 **Never transcribe the area denominator into this file or the skill — read it from the
 script.** It has moved twice and both documents went quietly stale both times: Admissions

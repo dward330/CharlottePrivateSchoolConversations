@@ -981,7 +981,7 @@ Root type `AdmissionsProgram` · registry `ADMISSIONS_CARDS` · `src/data/admiss
 (`keyDates`: deadline and decision for TK/JK, K, 6th and 9th grade), What it costs to apply
 (`applyCosts`), Testing (`admTesting`), Visit, interview and references (`visitReferences`)
 and Priority (`priority`). The cycle is `ADMISSIONS_COMPARE_CYCLE` in
-`src/data/metricValues.ts`; the heading is chrome. **Every school has a cell in every row.**
+`src/data/metricValues.ts`; the heading is chrome. **Every school Compare can show has a cell in every row**
 For a school with an Admissions guide the cell restates `src/data/admissionsPrograms/<slug>.ts`;
 for a school with no Admissions area it restates its live-page record in
 `source-material/admissions/_compare/<School> - Admissions - Compare Row Research.md`, a
@@ -1969,8 +1969,9 @@ Its four tuition rows that need grades 9-12 (`tuition-upper`, `run-prek12`, `run
 gets a `GRADE_BANDS` entry in `scripts/check_tuition_rows.mjs`. **None of these cells counts
 toward the `/add-school` floor:** a K-8 candidate is still gated on areas alone.
 
-**A K-8 school owes its nineteen Admissions cells** (plan `admissionscompare`), from its own
-pages: its 9th-grade, visit, interview and recommendation rows stay `null` and render "Ends
+**A K-8 school that holds the Admissions area owes its nineteen Admissions cells** (plan
+`admissionscompare`), from its own pages; one without the area is never a column and owes
+none. Its 9th-grade, visit, interview and recommendation rows stay `null` and render "Ends
 at grade 8", and its TK rows render "No TK" if it starts at kindergarten (`hasTk: false`).
 `npm run check:admrows` fails the build until they exist.
 

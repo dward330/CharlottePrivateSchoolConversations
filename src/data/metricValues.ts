@@ -5041,7 +5041,7 @@ export const VALUE_METRICS: ValueMetric[] = [
     subs: {
       cannon: 'first-round decisions',
       'carmel-christian': 'for files complete by Mar 2',
-      'charlotte-catholic': 'by email, priority round',
+      'charlotte-catholic': 'by email, 2027 priority round',
       'davidson-day': 'first round',
       'gaston-day': 'decisions sent by mail',
       'hickory-grove-christian': 'no fixed date',
@@ -5097,7 +5097,7 @@ export const VALUE_METRICS: ValueMetric[] = [
     topic: 'admissions',
     key: 'adm-app-fee',
     label: 'Application fee',
-    note: 'Paid when you apply. Not refunded.',
+    note: 'Paid when you apply.',
     group: 'applyCosts',
     compareOnly: true,
     textValues: true,
@@ -5739,7 +5739,7 @@ export const VALUE_METRICS: ValueMetric[] = [
       },
       'charlotte-country-day': {
         kind: 'school',
-        text: 'The school’s admissions pages describe no shadow day for 9th grade. Each applicant meets a faculty member instead, and the grades 9–12 open house is Nov 5, 2026, 1:30 p.m. on Country Day’s Cannon Campus.',
+        text: 'The school’s admissions pages describe no shadow day for 9th grade. Each applicant meets a faculty member instead.',
       },
       'charlotte-latin': {
         kind: 'school',
@@ -5948,7 +5948,7 @@ export const VALUE_METRICS: ValueMetric[] = [
     },
     subs: {
       'charlotte-catholic': 'in that order',
-      'charlotte-christian': 'a JK/K applicant’s older sibling hears Feb 26',
+      'charlotte-christian': 'a JK/K applicant’s sibling hears Feb 26',
       'hickory-grove-christian': 'window opens Nov 2, 2026',
     },
     quals: {

@@ -163,7 +163,8 @@ node scripts/check_consistency.mjs --report > "$SCRATCH/r8.txt"
 
 The five largest pages each get an agent. The two K–8 schools stay together, because their shape
 (no College Support; Compare cells, and the stat tiles that restate them, only on Faith &
-Spiritual Life, Summer Programs, After School and Financial Aid & Tuition, plan `k8compare`)
+Spiritual Life, Summer Programs, After School, Financial Aid & Tuition and Admissions, plans
+`k8compare` and `admissionscompare`)
 is a pattern of its own. Check those cells and tiles against their cards like any school's. `dd-gd-car` is the pace-setter, so
 a round that wants more speed splits it next.
 

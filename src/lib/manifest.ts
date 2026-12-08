@@ -57,8 +57,9 @@ export function hasHighSchool(slug: string): boolean {
  * the PreK-8 schools that HOLD that topic: Trinity Episcopal on Faith &
  * Spiritual Life (plan `faithcompare`), and Trinity and Charlotte Prep on
  * Summer Programs, After School and Financial Aid & Tuition (plan
- * `k8compare`, user 2026-12-06), because those rows have meaning for a K-8
- * school. On every other topic it is exactly this list.
+ * `k8compare`, user 2026-12-06) and Admissions (plan `admissionscompare`,
+ * 2026-12-08), because those rows have meaning for a K-8 school. On every
+ * other topic it is exactly this list.
  */
 export const comparableSchools: School[] = schools.filter((s) => hasHighSchool(s.slug))
 

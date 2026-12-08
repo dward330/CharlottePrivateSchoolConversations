@@ -32,7 +32,7 @@ student is named.
 | adm-decision-k | First round: beginning of March | https://www.davidsonday.org/admission/admission-process | "The first round of admission decisions are released at the beginning of March." |
 | adm-deadline-6 | Not stated | https://www.davidsonday.org/admission/admission-process | No grade-level deadline on any live admission page |
 | adm-decision-6 | First round: beginning of March | https://www.davidsonday.org/admission/admission-process | "The first round of admission decisions are released at the beginning of March." |
-| adm-test-tk | Gesell Readiness Assessment (on shadow visit) | https://www.davidsonday.org/admission/admission-process | "Junior Kindergarten through 1st Grade students will take the Gesell Readiness Assessment" |
+| adm-test-tk | Gesell Readiness Assessment | https://www.davidsonday.org/admission/admission-process | "Junior Kindergarten through 1st Grade students will take the Gesell Readiness Assessment" |
 | adm-test-6 | ISEE (grades 5–12) | https://www.davidsonday.org/admission/admission-process | "5th through 12th Grade students will take the Independent School Entrance Exam (ISEE)" |
 
 ## Source URLs

@@ -611,7 +611,9 @@ The brief must carry, explicitly:
      vocabulary is NCISAA state titles, so a middle-school conference championship cannot
      be expressed in it without printing a false claim in ten locales.
 - **Its nineteen Admissions Compare cells are owed work** (plan `admissionscompare`,
-  2026-12-08), whatever the school's span and whether or not it gets an Admissions area:
+  2026-12-08) for any school with grades 9–12, whether or not it gets an Admissions area, and
+  for a K–8 school only if it gets the Admissions area (a K–8 school without one is never a
+  column on Admissions, so it owes none):
   deadline and decision for TK/JK, K, 6th and 9th grade, application fee, testing fee,
   deposit, the four tests, visit, interview, recommendations and priority, each from the
   school's own live pages with a "What the school says" tooltip. A school with no Admissions
