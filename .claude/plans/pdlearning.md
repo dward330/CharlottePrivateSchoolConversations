@@ -668,3 +668,36 @@ the pass-3 fix, this review record and the status flip. No findings.
 Fixed, not re-reviewed: none.
 
 Open: none.
+
+### Phase 2 (locales) — 2026-12-07
+
+- **Scope matched the plan, in all nine locales.** Splice: learning-support 490 kept, 79
+  added, 0 dropped (569); college-support 1791 kept, 3 added, exactly the 3 expected dropped
+  (`dfa377e3`, `e8351d03`, `718bb2b3`).
+- **Translated by nine parallel agents, one per locale, each in a private scratch folder**,
+  writing only a stamp→translation map (memory `parallel-locale-agents-collide`). The maps were
+  applied centrally by stamp, to blank `t` only, refusing any map with a missing, extra, empty
+  or bidi-control value. All nine hit the 5-hour usage limit mid-run and were resumed after
+  the reset; none had written a map before stopping.
+- **Integrity:** matched by stamp, 0 existing translations changed in any locale.
+  `check_work_integrity --base af19b01b` compares by position, so it reports only the three
+  College Support swaps and the Learning Support growth per locale (7 per locale, 63 total),
+  the shape cchslearning recorded. A stopword census confirms each Latin-script locale holds
+  its own language; bn/te/hi/ar new strings are 79/79 in their script, and fa's 9 without a
+  Persian-only letter were read and are Persian.
+- **Renderings the agents chose where no earlier entry existed:** "Health Room" kept in
+  English in es/it/ht/te/bn/fa/ar, translated in fr ("infirmerie") and hi (हेल्थ रूम);
+  "Advisory" follows each locale's existing treatment; fa/ar write grade numbers as digits
+  (`پایهٔ 12`, `الصف 12`) so the digits match the English; it keeps "disturbi
+  dell’apprendimento" for "learning differences", as its other schools' entries do.
+- **Verification:** `npm run build` exits 0 (`check:live` green, `check:runtime` resolves all
+  nine). `check:sepdrift` 0 drifted ×9. `check:fr/bidi/fa/hi/script/dates/money/moneytext/
+  currency` clean. `check:digits`: 738 new units, 0 to review. `check_figures` ×9 × 2 topics
+  and `i18n:leaks` ×9 identical to `main` apart from the string count. Real Chrome at 1280,
+  every card open, es/hi/fa/ar: 0 English sentences in Learning Support, the old College
+  Support English gone, tiles `4 / 6 / 2 / TK–12`, dates translated, 0 overflow; fa/ar ranges
+  draw left to right (`2–4`, `6–12`). In ar at exactly 1280px `2–4` wraps across a line
+  break; at 1100 and 900 it sits on one line in order. `audit:daterender` (scoped): clean in
+  all nine. `audit:mobile` (scoped, ×9): 0 broken cards; 5 locales (bn, te, fa, hi, ar) show
+  Charlotte Catholic overflowing 3–5px at 320px, caused by its Financial Aid & Tuition fee
+  table (untouched by this plan, pre-existing).
