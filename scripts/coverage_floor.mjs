@@ -60,8 +60,13 @@ function readManifest() {
  * only 6 of 13 schools hold the area, so its sixteen rows are not counted.
  * The AREA still counts toward the area floor (it is not in
  * FLOOR_EXCLUDED_AREAS).
+ *
+ * Admissions joined 2026-12-08 (plan `admissionscompare`): five of 13 schools
+ * hold no Admissions area (their nineteen cells come from short live-page
+ * records), and Davidson Day, the floor school, has Not stated deadlines. The
+ * AREA still counts toward the area floor.
  */
-const FLOOR_EXCLUDED_TOPICS = new Set(['international-travel', 'faith-spiritual-life', 'learning-support'])
+const FLOOR_EXCLUDED_TOPICS = new Set(['international-travel', 'faith-spiritual-life', 'learning-support', 'admissions'])
 
 /**
  * Individual Compare rows left out of the floor. The user decided 2026-11-01
@@ -171,7 +176,7 @@ if (asJson) {
   if (excluded.length) {
     console.log(`\nExcluded from the floor: ${excluded.map((r) => `${r.name} (${r.areas}/${r.topics} areas)`).join(', ')}`)
     console.log(`— no grades 9-12. Their Compare cells (Faith & Spiritual Life, Summer Programs, After School,`)
-    console.log(`Financial Aid & Tuition; COMPARE_K8_TOPICS) exist but never count toward the floor. For these`)
+    console.log(`Financial Aid & Tuition, Admissions; COMPARE_K8_TOPICS) exist but never count toward the floor. For these`)
     console.log(`schools the gate is research-area coverage alone, and their row count is not a floor.`)
   }
   const missingComparable = comparable.filter((r) => r.missing)

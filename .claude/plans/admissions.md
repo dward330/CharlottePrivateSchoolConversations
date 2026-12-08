@@ -239,6 +239,9 @@ from the topic's own data (`AdmissionsProgram.stats`) using the same `.stat-stri
 `.stat-tile` classes, so it looks identical to every other topic's band. Step 15 has the
 detail and the trade-off.
 
+> **Lifted 2026-12-08 by plan [`admissionscompare`](admissionscompare.md):** Admissions now has
+> nineteen `compareOnly` Compare rows (so the stat band is unchanged), for all 13 schools.
+
 Note `stats` on the school page runs `localizeMoneyText()` on every value
 (`SchoolDetail.tsx:779`); a plain date passes through unchanged, so `Jan 15, 2027` is safe
 and `$2,500` gets correctly localized. The Admissions band must do the same.

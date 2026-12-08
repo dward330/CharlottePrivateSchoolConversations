@@ -10,8 +10,9 @@
  * every build.
  *
  * Asserts:
- *   - the learning-support rows are exactly KEYS, in order, contiguous and LAST
- *     in VALUE_METRICS (appended, so no overlay `[N]` path shifts);
+ *   - the learning-support rows are exactly KEYS, in order, and contiguous, and
+ *     only Admissions rows (plan `admissionscompare`, placed by check:admrows)
+ *     follow them in VALUE_METRICS (appended, so no overlay `[N]` path shifts);
  *   - every row is `compareOnly` and none is `noLead`. Rows 3–16 are
  *     `textValues` with `compareAs: 'included'` (the "no extra cost" tint);
  *     rows 1–2 have neither, so they tint the highest count;
@@ -128,8 +129,12 @@ const idx = VALUE_METRICS.map((r, i) => (r.topic === TOPIC ? i : -1)).filter((i)
 const got = idx.map((i) => VALUE_METRICS[i].key)
 if (got.join(', ') !== KEYS.join(', ')) findings.push(`learning-support row keys/order: ${got.join(', ') || 'none'} ≠ ${KEYS.join(', ')}`)
 if (idx.some((v, i) => v !== idx[0] + i)) findings.push(`learning-support rows are not contiguous (indices ${idx.join(', ')})`)
-if (idx.length && idx[idx.length - 1] !== VALUE_METRICS.length - 1) {
-  findings.push('learning-support rows are not last in VALUE_METRICS — an insert before them shifts their overlay paths')
+// Only Admissions rows (plan `admissionscompare`) may follow them.
+const afterLs = idx.length
+  ? VALUE_METRICS.slice(idx[idx.length - 1] + 1).filter((r) => r.topic !== 'admissions').map((r) => r.key)
+  : []
+if (afterLs.length) {
+  findings.push(`only admissions rows may follow the learning-support rows in VALUE_METRICS (found: ${afterLs.join(', ')}) — an insert before them shifts their overlay paths`)
 }
 
 const expectedGroup = {}

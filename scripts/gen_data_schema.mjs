@@ -225,6 +225,10 @@ const STRUCTURED = [
   { topic: 'college-support', file: 'collegeSupport.ts', reg: 'COLLEGE_SUPPORT_CARDS', root: 'CollegeSupportProgram', dir: 'collegeSupportPrograms' },
   { topic: 'after-school', file: 'afterSchool.ts', reg: 'AFTER_SCHOOL_CARDS', root: 'AfterSchoolProgram', dir: 'afterSchoolPrograms' },
   { topic: 'summer-programs', file: 'summerPrograms.ts', reg: 'SUMMER_CARDS', root: 'SummerProgram', dir: 'summer' },
+  // On Compare since 2026-12-08 (plan `admissionscompare`) through nineteen
+  // compareOnly `adm-*` rows in five groups for all 13 schools, opening on every
+  // school (COMPARE_ALL_DEFAULT_TOPICS), K-8 schools included (COMPARE_K8_TOPICS),
+  // gated by check:admrows. Rows out of the row floor; the area stays in the area floor.
   { topic: 'admissions', file: 'admissionsPrograms.ts', reg: 'ADMISSIONS_CARDS', root: 'AdmissionsProgram', dir: 'admissionsPrograms' },
   // The K-8 analogue of college-support, and the ONLY area a K-8 school has
   // that a K-12 school does not. Trinity Episcopal is its first occupant; see
@@ -897,6 +901,32 @@ for (const s of STRUCTURED) {
     w('area\'s "this school only" rule governs the school page, which never compares.')
     w()
   }
+  if (s.topic === 'admissions') {
+    // Plan `admissionscompare` (2026-12-08, user-approved design).
+    w('**On Compare (plan `admissionscompare`, 2026-12-08), the topic opens on all 13 schools**')
+    w('(`COMPARE_ALL_DEFAULT_TOPICS` in `src/lib/manifest.ts`), K-8 schools included')
+    w('(`COMPARE_K8_TOPICS`). Its nineteen `adm-*` rows are `compareOnly`, `textValues` and')
+    w('`noLead`, and sit under five headings with no Key stats heading: Key dates · <cycle> entry')
+    w('(`keyDates`: deadline and decision for TK/JK, K, 6th and 9th grade), What it costs to apply')
+    w('(`applyCosts`), Testing (`admTesting`), Visit, interview and references (`visitReferences`)')
+    w('and Priority (`priority`). The cycle is `ADMISSIONS_COMPARE_CYCLE` in')
+    w('`src/data/metricValues.ts`; the heading is chrome. **Every school has a cell in every row.**')
+    w('For a school with an Admissions guide the cell restates `src/data/admissionsPrograms/<slug>.ts`;')
+    w('for a school with no Admissions area it restates its live-page record in')
+    w('`source-material/admissions/_compare/<School> - Admissions - Compare Row Research.md`, a')
+    w('folder the ingest pipeline skips (`_` prefix), so that school never grows an Admissions')
+    w('section. An unpublished answer is `Not stated` (the dashed chip). A row the school\'s grades')
+    w('cannot have is `null` and renders from `needsDivisions` + BRANDS: "Ends at grade 8",')
+    w('"Starts at grade 9", or **"No TK"** (`needsDivisions: [\'lower\', \'tk\']` and `hasTk: false`')
+    w('for a school whose youngest grade is kindergarten). Every other cell carries a tooltip of')
+    w('kind `school` ("What the school says"): at most two sentences of 30 words or fewer, the')
+    w('school\'s deciding phrase quoted, no word about our own research. **A new school owes its')
+    w('nineteen cells**, and `npm run check:admrows` (in the build) fails until they exist; it also')
+    w('ties every date and fee in a cell, sub-line or tooltip to the source above, so a refreshed')
+    w('guide or a new cycle fails until Compare follows. The rows are out of the `/add-school` row')
+    w('floor (`FLOOR_EXCLUDED_TOPICS`); the area still counts.')
+    w()
+  }
   if (s.topic === 'faith-spiritual-life') {
     // Standing rules from plan `faithlife` (2026-11-26, Charlotte Christian
     // first). The full wording is in src/data/faithLife/README.md.
@@ -1311,13 +1341,15 @@ w()
   w()
   w('**One widening:** on a topic in `COMPARE_K8_TOPICS` (Faith & Spiritual Life, plan')
   w('`faithcompare`; Summer Programs, After School and Financial Aid & Tuition, plan')
-  w('`k8compare`, user 2026-12-06) a K-8 school that holds the area is a Compare column, and on')
+  w('`k8compare`, user 2026-12-06; Admissions, plan `admissionscompare`, 2026-12-08) a K-8')
+  w('school that holds the area is a Compare column, and on')
   w('no other topic (`compareSchoolsFor` in `src/lib/manifest.ts`). Those rows (chapel, camps,')
-  w('after-school care, tuition, aid) have meaning for a K-8 school. It is offered in the picker')
-  w('but is not in the default selection, except on Faith, which opens on its holders')
-  w('(`COMPARE_HOLDER_DEFAULT_TOPICS`; Learning Support opens on its holders too, all high')
-  w('schools). Its own page shows a "Compare on …" button on each of')
-  w('these topics it holds, opening the six default schools plus itself.')
+  w('after-school care, tuition, aid, deadlines and tests) have meaning for a K-8 school. It is')
+  w('offered in the picker but is not in the default selection, except on Faith, which opens on')
+  w('its holders (`COMPARE_HOLDER_DEFAULT_TOPICS`; Learning Support opens on its holders too, all')
+  w('high schools), and Admissions, which opens on all 13 (`COMPARE_ALL_DEFAULT_TOPICS`). Its own')
+  w('page shows a "Compare on …" button on each of these topics it holds, opening the six default')
+  w('schools plus itself (on Faith and Admissions, that topic\'s own default).')
   w()
   w('**A K-8 school holding Summer, After School or Financial Aid fills those rows** in')
   w('`src/data/metricValues.ts`, the same as any school (the values also become its stat tiles).')
@@ -1325,6 +1357,11 @@ w()
   w('`run-912`) stay `null` and render **"Ends at grade 8"** (`needsDivisions`, §4), and it')
   w('gets a `GRADE_BANDS` entry in `scripts/check_tuition_rows.mjs`. **None of these cells counts')
   w('toward the `/add-school` floor:** a K-8 candidate is still gated on areas alone.')
+  w()
+  w('**A K-8 school owes its nineteen Admissions cells** (plan `admissionscompare`), from its own')
+  w('pages: its 9th-grade, visit, interview and recommendation rows stay `null` and render "Ends')
+  w('at grade 8", and its TK rows render "No TK" if it starts at kindergarten (`hasTk: false`).')
+  w('`npm run check:admrows` fails the build until they exist.')
   w()
   w(k8.length
     ? `**K-8 schools today (${k8.length}):** ${k8.map((x) => `\`${x}\``).join(', ')}`
@@ -1340,8 +1377,8 @@ w()
   w('| Layer | K-12 school | K-8 school |')
   w('|---|---|---|')
   w(`| Research areas | up to ${topics.length - 1} of ${topics.length}, or ${topics.length - 2} for a school that is not faith-based (only a faith-based school holds Faith & Spiritual Life) | **up to ${topics.length - 1} of ${topics.length}, or ${topics.length - 2} if not faith-based** — the same ceiling, but College Support swaps for High School Placement |`)
-  w('| Compare page | a column | **excluded**, with four exceptions — no button, no column and no `metricValues.ts` rows on every topic but Faith & Spiritual Life, Summer Programs, After School and Financial Aid & Tuition (`COMPARE_K8_TOPICS`), where a K-8 school that holds the area is a column with its own button and cells (plans `faithcompare`, `k8compare`) |')
-  w('| Compare topics | every area it researches | an area held **only** by K-8 schools (today High School Placement) gets **no Compare topic pill and no home "What you can compare" cell** — derived by `comparableTopics` in `src/lib/manifest.ts`, never a hardcoded slug. Read Reviews is likewise off Compare for every school, but as an editorial deferral (`COMPARE_DEFERRED_TOPICS`; International Travel left the list when it joined Compare 2026-10-26, Faith & Spiritual Life on 2026-11-30, Learning Support on 2026-12-07), not a data absence. A K-8 school that holds Faith & Spiritual Life, Summer Programs, After School or Financial Aid & Tuition **is** a column on that topic |')
+  w('| Compare page | a column | **excluded**, with five exceptions — no button, no column and no `metricValues.ts` rows on every topic but Faith & Spiritual Life, Summer Programs, After School, Financial Aid & Tuition and Admissions (`COMPARE_K8_TOPICS`), where a K-8 school that holds the area is a column with its own button and cells (plans `faithcompare`, `k8compare`, `admissionscompare`) |')
+  w('| Compare topics | every area it researches | an area held **only** by K-8 schools (today High School Placement) gets **no Compare topic pill and no home "What you can compare" cell** — derived by `comparableTopics` in `src/lib/manifest.ts`, never a hardcoded slug. Read Reviews is likewise off Compare for every school, but as an editorial deferral (`COMPARE_DEFERRED_TOPICS`; International Travel left the list when it joined Compare 2026-10-26, Faith & Spiritual Life on 2026-11-30, Learning Support on 2026-12-07), not a data absence. A K-8 school that holds Faith & Spiritual Life, Summer Programs, After School, Financial Aid & Tuition or Admissions **is** a column on that topic |')
   w(`| Sports cards | up to ${sportsAll} | **up to ${sportsAll - K8_SPORTS_DROPPED.length}** — the ${K8_SPORTS_DROPPED.length} college-bound ones do not apply |`)
   w(`| College Support | ${nCards('college-support')} cards | **none** |`)
   w(`| High School Placement | none | **up to ${nCards('high-school-placement')} cards** |`)

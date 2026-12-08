@@ -9,7 +9,7 @@ import {
   projectStats,
   generated,
   brandOf,
-  COMPARE_HOLDER_DEFAULT_TOPICS,
+  hasTopicDefault,
   compareDefaultSlugsFor,
 } from '../lib/manifest.ts'
 import { SchoolBadge } from '../components/SchoolBadge.tsx'
@@ -27,27 +27,26 @@ export function Home() {
      manifest so column order stays stable and an unknown slug drops a column
      rather than crashing. */
   const compareSlugs = schools.map((s) => s.slug).filter((s) => COMPARE_DEFAULT_SCHOOLS.includes(s))
-  /* A holder-default topic (Faith & Spiritual Life, plan `faithcompare`) opens
-     on the schools that hold it instead. */
+  /* A topic with its own default opens on it instead: a holder-default topic
+     (Faith & Spiritual Life, plan `faithcompare`) on the schools that hold it,
+     and Admissions on all 13 (plan `admissionscompare`). */
   const cellSlugs = (topicSlug: string) =>
-    COMPARE_HOLDER_DEFAULT_TOPICS.has(topicSlug) ? compareDefaultSlugsFor(topicSlug) : compareSlugs
+    hasTopicDefault(topicSlug) ? compareDefaultSlugsFor(topicSlug) : compareSlugs
   /* Every cell in this grid links into Compare, so it leads with the same topic
      Compare itself leads with (see COMPARE_DEFAULT_TOPIC and the matching
-     ordering in Compare.tsx), and drops Admissions to the end — it is the one
-     topic with no Compare value rows, so it is the least useful cell to lead a
-     reader into. Everything between keeps TOPIC_ORDER.
+     ordering in Compare.tsx). Everything after keeps TOPIC_ORDER. (Admissions
+     used to sit last, as the topic with no Compare value rows; plan
+     `admissionscompare` gave it nineteen.)
 
      Done HERE and not in TOPIC_ORDER: that array is the reading order of a
-     school DOSSIER, where Admissions leads deliberately, and reordering it
-     would move College Support to the top of all eleven school pages and push
-     Admissions to the bottom of each.
+     school DOSSIER, and reordering it would move College Support to the top
+     of every school page.
 
      Built from `comparableTopics`, not `topics`: the grid is a Compare entry
      point, so it lists Compare's topics rather than every research area. */
   const homeTopics = [
     ...comparableTopics.filter((x) => x.slug === COMPARE_DEFAULT_TOPIC),
-    ...comparableTopics.filter((x) => x.slug !== COMPARE_DEFAULT_TOPIC && x.slug !== 'admissions'),
-    ...comparableTopics.filter((x) => x.slug === 'admissions'),
+    ...comparableTopics.filter((x) => x.slug !== COMPARE_DEFAULT_TOPIC),
   ]
 
   return (

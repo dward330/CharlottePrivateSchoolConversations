@@ -115,6 +115,23 @@
         "npm run coverage:floor",
         "npm run check:live"
       ]
+    },
+    {
+      "id": "admissions",
+      "title": "Admissions guides (src/data/admissionsPrograms) and the five _compare/ live-page records",
+      "triggers": [
+        "src/data/admissionsPrograms/**",
+        "source-material/admissions/**"
+      ],
+      "auto": [],
+      "review": [
+        { "file": "src/data/metricValues.ts", "field": "the nineteen adm-* Compare rows: values, subs and quals for the school", "why": "typed restatements of the guide or the _compare/ record (plan admissionscompare); check:admrows ties every date and fee to its source and the structural cells to BRANDS" },
+        { "file": "src/data/metricValues.ts", "field": "ADMISSIONS_COMPARE_CYCLE", "why": "a new entry cycle rolls this constant and every adm-* date together" },
+        { "file": "src/data/overlays/metric-values.<lang>.json", "field": "changed adm-* units", "why": "translation (Phase 2): re-splice by stamp" }
+      ],
+      "commands": [
+        "npm run check:admrows"
+      ]
     }
   ]
 }

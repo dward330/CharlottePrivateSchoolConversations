@@ -50,6 +50,7 @@ import {
   loadMetricValuesOverlay,
   englishValueOf,
   isGapCell,
+  ADMISSIONS_COMPARE_CYCLE,
   type ValueMetric,
   type CellQual as CellQualData,
 } from '../data/metricValues.ts'
@@ -165,7 +166,27 @@ function groupLabel(t: TFunction, group: NonNullable<ValueMetric['group']>): str
       return t('compare.groups.therapy')
     case 'wellnessHealth':
       return t('compare.groups.wellnessHealth')
+    // Admissions (plan `admissionscompare`). The cycle year is data, the
+    // heading chrome, so a new cycle never touches the catalogs.
+    case 'keyDates':
+      return t('compare.groups.keyDates', { cycle: ADMISSIONS_COMPARE_CYCLE })
+    case 'applyCosts':
+      return t('compare.groups.applyCosts')
+    case 'admTesting':
+      return t('compare.groups.admTesting')
+    case 'visitReferences':
+      return t('compare.groups.visitReferences')
+    case 'priority':
+      return t('compare.groups.priority')
   }
+}
+
+/** The entry year before ADMISSIONS_COMPARE_CYCLE ('2027–28' → '2026–27'). */
+function priorCycle(cycle: string): string {
+  const m = /^(\d{4})–(\d{2})$/.exec(cycle)
+  if (!m) return cycle
+  const start = Number(m[1]) - 1
+  return `${start}–${String((start + 1) % 100).padStart(2, '0')}`
 }
 
 function CheckIcon() {
@@ -263,10 +284,17 @@ function fractionOf(v: string | null | undefined): number | null {
  * school lacks, `startsAtGrade9` when it needs a Lower or Middle School. Null
  * when the row needs nothing the school lacks, so the cell stays N/A.
  */
-function spanNaKey(slug: string, needs: ValueMetric['needsDivisions']): 'endsAtGrade8' | 'startsAtGrade9' | null {
+function spanNaKey(
+  slug: string,
+  needs: ValueMetric['needsDivisions'],
+): 'endsAtGrade8' | 'startsAtGrade9' | 'noTk' | null {
   const missing = missingDivisions(slug, needs)
   if (missing.length === 0) return null
-  return missing.includes('upper') ? 'endsAtGrade8' : 'startsAtGrade9'
+  // Precedence upper → lower/middle → tk: a school that starts at grade 9 also
+  // lacks `tk`, and reads "Starts at grade 9" (plan `admissionscompare`).
+  if (missing.includes('upper')) return 'endsAtGrade8'
+  if (missing.includes('lower') || missing.includes('middle')) return 'startsAtGrade9'
+  return 'noTk'
 }
 
 /* The two ends of a numeric range, in comparable units.
@@ -663,9 +691,14 @@ export function Compare({ topic, schools }: Props) {
               <CompareHead cols={cols} activeTopic={activeTopic} theadRef={realTheadRef} />
               {valueMetrics.length > 0 && (
                 <tbody>
-                  <tr className="group-row">
-                    <td className="group-label" colSpan={cols.length + 1}><span className="group-label-text">{t('compare.keyStats')}</span></td>
-                  </tr>
+                  {/* A topic whose first row has a group opens on that group's
+                      heading instead (Admissions opens on Key dates, plan
+                      `admissionscompare`); every other topic is unchanged. */}
+                  {valueMetrics[0]?.group == null && (
+                    <tr className="group-row">
+                      <td className="group-label" colSpan={cols.length + 1}><span className="group-label-text">{t('compare.keyStats')}</span></td>
+                    </tr>
+                  )}
                   {valueMetrics.map((vm, vmIndex) => {
                     // Highlight the best value only when there's a real spread.
                     // `noLead` rows opt out entirely — on a cost row the highest
@@ -909,11 +942,31 @@ export function Compare({ topic, schools }: Props) {
           <Trans i18nKey="compare.lsKeyTint" components={{ b: <strong /> }} />
         </p>
       )}
+      {/* The Admissions key (plan `admissionscompare`): what Not stated means,
+          which cycle the dates describe, and the two acronyms the cells use. */}
+      {cols.length > 0 && activeTopic === 'admissions' && (
+        <p className="table-note">
+          <Trans
+            i18nKey="compare.admKeyGap"
+            values={{ cycle: ADMISSIONS_COMPARE_CYCLE, prior: priorCycle(ADMISSIONS_COMPARE_CYCLE) }}
+            components={{ b: <strong />, gap: <span className="mark-gap" /> }}
+          />{' '}
+          <Trans i18nKey="compare.admKeyTerms" components={{ b: <strong /> }} />
+        </p>
+      )}
       {/* Only when a visible Key-stats cell rendered "Ends at grade 8" or
           "Starts at grade 9" (plan `k8compare`). */}
-      {valueMetrics.some((vm) => cols.some((s) => (vm.values[s.slug] ?? null) == null && spanNaKey(s.slug, vm.needsDivisions))) && (
-        <p className="table-note">{t('compare.footnoteDivisions')}</p>
-      )}
+      {valueMetrics.some((vm) =>
+        cols.some((s) => {
+          if ((vm.values[s.slug] ?? null) != null) return false
+          const k = spanNaKey(s.slug, vm.needsDivisions)
+          return k === 'endsAtGrade8' || k === 'startsAtGrade9'
+        }),
+      ) && <p className="table-note">{t('compare.footnoteDivisions')}</p>}
+      {/* Only when a visible cell rendered "No TK" (plan `admissionscompare`). */}
+      {valueMetrics.some((vm) =>
+        cols.some((s) => (vm.values[s.slug] ?? null) == null && spanNaKey(s.slug, vm.needsDivisions) === 'noTk'),
+      ) && <p className="table-note">{t('compare.footnoteNoTk')}</p>}
     </div>
   )
 }

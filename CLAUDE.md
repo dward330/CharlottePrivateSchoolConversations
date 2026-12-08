@@ -127,7 +127,11 @@ Global Exposure research. The three Wells Fargo Cup Compare rows (2026-11-01, `c
 The eleven Faith & Spiritual Life Compare rows (2026-11-30, plan `faithcompare`) are
 excluded by `FLOOR_EXCLUDED_TOPICS` too, because only a faith-based school can hold them.
 So are the sixteen Learning Support rows (2026-12-07, plan `lscompare`): only 6 of 13
-schools hold that area. The area itself still counts toward the area floor.
+schools hold that area. So are the nineteen Admissions rows (2026-12-08, plan
+`admissionscompare`): five of 13 schools hold no Admissions area. Each area itself still
+counts toward the area floor. **A new school still owes its nineteen Admissions cells**,
+from its own pages (recorded in `source-material/admissions/_compare/` when it has no
+Admissions area); `check:admrows` fails the build until they exist.
 
 **Never transcribe the area denominator into this file or the skill — read it from the
 script.** It has moved twice and both documents went quietly stale both times: Admissions
@@ -138,10 +142,11 @@ K–8 school has no College Support, so `total − 1` is the real ceiling for ei
 **⛔ A K–8 SCHOOL IS GATED ON AREAS ALONE.** It is excluded from the Compare page
 (`hasHighSchool: false`), so it has **zero Compare rows counted toward the floor, by
 design**, and applying the row axis fails every K–8 candidate, including Trinity. The
-exceptions are the four `COMPARE_K8_TOPICS`: Faith & Spiritual Life (plan `faithcompare`),
-Summer Programs, After School and Financial Aid & Tuition (plan `k8compare`, 2026-12-06),
-where a K–8 school that holds the area is a Compare column and owes those cells. Its four
-high-school tuition rows render "Ends at grade 8". None of those cells counts toward the
+exceptions are the five `COMPARE_K8_TOPICS`: Faith & Spiritual Life (plan `faithcompare`),
+Summer Programs, After School and Financial Aid & Tuition (plan `k8compare`, 2026-12-06)
+and Admissions (plan `admissionscompare`, 2026-12-08), where a K–8 school that holds the
+area is a Compare column and owes those cells. Its four high-school tuition rows and its
+high-school Admissions rows render "Ends at grade 8". None of those cells counts toward the
 floor. `coverage_floor.mjs` already knows
 this — it lists such a school under "Excluded from the floor" rather than as the weakest.
 The full K–8 shape is **§7 of `DATA-SCHEMA.md`**, which `/add-school` reads first.

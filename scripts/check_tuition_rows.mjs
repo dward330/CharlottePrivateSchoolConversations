@@ -101,9 +101,14 @@ const NEEDS = {
 }
 
 /* Mirrors `missingDivisions` in src/lib/manifest.ts, which cannot load under
-   plain Node (it imports schools.json). Keep the two identical. */
+   plain Node (it imports schools.json). Keep the two identical (and the copy
+   in check_admissions_compare_rows.mjs). */
 const missingDivisions = (slug, needs = []) =>
-  needs.filter((d) => (d === 'upper' ? BRANDS[slug]?.hasHighSchool === false : BRANDS[slug]?.hasLowerGrades === false))
+  needs.filter((d) => {
+    if (d === 'upper') return BRANDS[slug]?.hasHighSchool === false
+    if (d === 'tk') return BRANDS[slug]?.hasLowerGrades === false || BRANDS[slug]?.hasTk === false
+    return BRANDS[slug]?.hasLowerGrades === false
+  })
 
 /** Reports whose own "full run" stat must equal a derived run. */
 const REPORT_RUN_STATS = {
@@ -210,9 +215,11 @@ for (const row of rows) {
 }
 
 // Divisions (plan k8compare).
+// The Admissions rows (plan `admissionscompare`) carry their own lists, which
+// check:admrows asserts; every other row must be one of the six tuition rows.
 for (const r of VALUE_METRICS) {
-  if (r.needsDivisions == null) continue
-  if (!(r.key in NEEDS)) findings.push(`${r.key}: carries needsDivisions, but only the six tuition rows may`)
+  if (r.needsDivisions == null || r.topic === 'admissions') continue
+  if (!(r.key in NEEDS)) findings.push(`${r.key}: carries needsDivisions, but only the six tuition rows and the admissions rows may`)
 }
 for (const row of rows) {
   const want = NEEDS[row.key]

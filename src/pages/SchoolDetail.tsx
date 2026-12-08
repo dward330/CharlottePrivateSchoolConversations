@@ -27,7 +27,7 @@ import {
   comparableSchools,
   hasHighSchool,
   COMPARE_DEFERRED_TOPICS,
-  COMPARE_HOLDER_DEFAULT_TOPICS,
+  hasTopicDefault,
   COMPARE_K8_TOPICS,
   compareSchoolsFor,
   compareDefaultSlugsFor,
@@ -743,7 +743,8 @@ export function SchoolDetail({ slug }: { slug: string }) {
      `k8compare`): opening Compare without the school you came from would be a
      broken promise. */
   const compareSlugsFor = (topicSlug: string) => {
-    if (COMPARE_HOLDER_DEFAULT_TOPICS.has(topicSlug)) return compareDefaultSlugsFor(topicSlug)
+    // Holder-default topics, and Admissions on all 13 (plan `admissionscompare`).
+    if (hasTopicDefault(topicSlug)) return compareDefaultSlugsFor(topicSlug)
     if (comparable) return compareSlugs
     return compareSchoolsFor(topicSlug)
       .map((s) => s.slug)

@@ -24,8 +24,9 @@
  *   - the Compare rows (`cup-finish`, `cup-titles`, `cup-best`, plan `cupcompare`) are
  *     contiguous and in order in VALUE_METRICS, followed only by Faith &
  *     Spiritual Life rows (plan `faithcompare`; check:faithrows owns their
- *     placement) and Learning Support rows (plan `lscompare`; check:lsrows
- *     owns theirs), compareOnly, noLead and carrying the
+ *     placement), Learning Support rows (plan `lscompare`; check:lsrows
+ *     owns theirs) and Admissions rows (plan `admissionscompare`;
+ *     check:admrows), compareOnly, noLead and carrying the
  *     `cup` header tip, name the seasons in their labels, list the same schools as `d1-commits-2426`, and
  *     every typed cell, sub-line and tooltip matches the ledger.
  *
@@ -382,8 +383,9 @@ const titles = VALUE_METRICS.find((m) => m.key === 'cup-titles')
 const bestRow = VALUE_METRICS.find((m) => m.key === 'cup-best')
 
 // Contiguous and in order; only Faith & Spiritual Life rows (plan
-// `faithcompare`) and Learning Support rows (plan `lscompare`) may follow them,
-// appended after cup-best so no overlay path shifts.
+// `faithcompare`), Learning Support rows (plan `lscompare`) and Admissions rows
+// (plan `admissionscompare`) may follow them, appended after cup-best so no
+// overlay path shifts.
 const cupStart = VALUE_METRICS.findIndex((m) => m.key === COMPARE_KEYS[0])
 eq(
   'Compare rows: contiguous in VALUE_METRICS, in order',
@@ -391,9 +393,9 @@ eq(
   COMPARE_KEYS,
 )
 eq(
-  'Compare rows: only faith-spiritual-life and learning-support rows follow them',
+  'Compare rows: only faith-spiritual-life, learning-support and admissions rows follow them',
   VALUE_METRICS.slice(cupStart + COMPARE_KEYS.length)
-    .filter((m) => m.topic !== 'faith-spiritual-life' && m.topic !== 'learning-support')
+    .filter((m) => m.topic !== 'faith-spiritual-life' && m.topic !== 'learning-support' && m.topic !== 'admissions')
     .map((m) => m.key),
   [],
 )
