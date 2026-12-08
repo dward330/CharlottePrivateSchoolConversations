@@ -653,3 +653,105 @@ Only after that confirmation. Two layers:
 - **A cell that disagrees with its guide at build time** (a guide refreshed since
   2026-12-08). **Default:** the guide wins; update the cell and the cells file, and record it
   in *Implementation notes*.
+
+## Implementation notes
+
+### Phase 1 (2026-12-08)
+
+Built as planned, to the design at version `1796727258-e8e3` (sha256 matched, so no edits to
+absorb). Every source was fetched 2026-12-08, so no re-verification was due. Deviations and
+additions:
+
+- **Hickory Grove `adm-decision-6` tooltip reworded.** The plain-language hook read the
+  approved draft at grade 12.3. It now reads "The decision is sent in writing after testing and
+  the family interview. It weighs grades, recommendation letters, behavior and tests, and a
+  suspension, expulsion or failed course means automatic denial." The meaning is unchanged.
+  The automatic-denial rule is on the school's shared process footer, so it applies at 6th
+  grade too. The cells file carries the same text, so it now differs from the design for this
+  one tooltip.
+- **`check:admrows` asks for cells only from schools Compare can show** (review pass 1 #5).
+  That is every school with a high school, plus a K-8 school that holds the Admissions area,
+  mirroring `compareSchoolsFor`. This replaces step 7's "values keys equal the roster slugs".
+  A K-8 school with no Admissions area is never a column, so it owes no cells. Today all 13
+  schools are in scope. CLAUDE.md, the add-school skill, SKILLS.md, the Skills Guide and
+  DATA-SCHEMA say the same.
+- **The gate also normalizes numeric dates** (`2/2/2027` → `Feb 2, 2027`), because the Carmel
+  Christian record quotes the school's own calendar in that form. Tokens match whole: no digit
+  on either side, and an amount may not run on past `,<digit>` or `.<digit>`.
+- **Four negative tests, all reverted clean:**
+  - Providence Day's guide date `Jan 15, 2027` changed → findings on `adm-deadline-6` and `-9`;
+  - Trinity's `adm-deadline-tk` typed → the structural rule fires;
+  - Cannon's `Jan 15` cut to `Jan 1` → caught;
+  - Providence Day's `$2,500` cut to `$2` → caught.
+- **`check:tuition` skips the admissions rows** in its "only the six tuition rows carry
+  `needsDivisions`" rule; `check:admrows` owns their lists.
+- **`compare.footnoteDivisions` shows only for an "Ends at grade 8" or "Starts at grade 9" cell**,
+  and `compare.footnoteNoTk` only for "No TK". Without that, a No TK cell alone would show the
+  divisions note too. Every other topic renders as before.
+- **`compare.admKeyGap` interpolates `{{cycle}}` and `{{prior}}`**, derived from
+  `ADMISSIONS_COMPARE_CYCLE` in `Compare.tsx`, so the next cycle needs no catalog edit.
+- **`data_dependents.json`:** the new `admissions` entry needs an `auto` list
+  (`notify_dependents.mjs` crashes without one). The existing `learning-support` entry has the
+  same gap, which crashes the tool whenever a Learning Support file changes. That was there
+  before this plan and is not fixed here.
+- **`check:chrome` cannot confirm the new keys.** It audits skip-field promises, not new
+  catalog keys, so the plan's expected "awaiting translation" report does not exist. The keys
+  were checked in the browser instead.
+- **Davidson Day's Financial Aid card now prices the application fee at `$100`** (review pass
+  1 #1), from the same live Admission Process page as the Compare cell. The card title reads
+  "only 6 priced". Both strings were already translated, so their translations were carried
+  over in all nine locales with only the figure changed, through `i18n_splice_work.mjs` and
+  `i18n_build_overlay.mjs`. Without that, `check:live` failed the build. Phase 2 has nothing
+  left to do for `financial-aid-report`.
+- **Charlotte Catholic's `Mar 15` sub-line now reads "by email, 2027 priority round"** (review
+  pass 1 #6). The school prints no year, but the date sits inside the 2027 round, so it is not
+  one of the dates the key note calls printed every year. *Source material* above lists it
+  among those dates, which is no longer how it renders. The record's Method says why.
+- **Other cell edits from review pass 1:**
+  - the Application fee note is now "Paid when you apply." (not every school says the fee is
+    not refunded);
+  - Charlotte Christian's priority sub drops "older";
+  - Country Day's visit tooltip drops the Nov 5, 2026 open house, which has passed.
+
+  The cells file matches `metricValues.ts` throughout.
+
+Verification:
+- `tsc -b`, `npm run build` (every gate, `check:admrows` included) and `check:schema` pass.
+- `coverage:floor` still gives Davidson Day 34/46, with 55 rows not counted.
+- Real Chrome (headless), checked on `/compare/?topic=admissions`:
+  - it opens on 13 columns, under the five group headings, with no Key stats heading;
+  - all 247 cells match the cells file, including 6 No TK, 9 Starts at grade 9 and 12 Ends at grade 8;
+  - every gap shows the dashed chip, and no cell is tinted;
+  - the three notes render;
+  - five tooltips open on "What the school says" with the cells-file text.
+- Faith, Learning Support, Financial Aid, Summer and College Support still open on Key stats.
+- Home lists Admissions second, and its cell opens on 13 schools. So do the Prep and Trinity
+  Compare buttons.
+- `audit:mobile -- --all` is clean. `audit:daterender` (full sweep, render code changed)
+  reports 158 English dates per locale, all on the Admissions Compare page: the untranslated
+  new rows, which Phase 2 covers.
+
+### Adversarial review 2026-12-08
+
+- **Pass 1** (commit reviewed `281cb2ef`): 11 found, 11 confirmed, 0 rejected, 11 fixed, 0
+  declined.
+  - #1 Davidson Day fee unpriced on its Financial Aid card: fixed.
+  - #2 "Not refunded" row note: fixed.
+  - #3 gate substring match: fixed.
+  - #4 four K-8 topics in two skills and a comment: fixed.
+  - #5 owed cells for a K-8 school with no area: fixed.
+  - #6 Catholic yearless date: fixed.
+  - #7 "older sibling": fixed.
+  - #8 Hickory Grove tooltip unrecorded: fixed here (pass 2 #1 found the note missing at first).
+  - #9 Davidson Day record phrase: fixed.
+  - #10 past Country Day open house: fixed.
+  - #11 Compare.tsx comment: fixed.
+- **Pass 2** (fix diff `281cb2ef..8dd08672`): 7 found, 7 confirmed, 0 rejected, 7 fixed, 0
+  declined.
+  - #1 Implementation notes missing: fixed (this section).
+  - #2 gate column rule not recorded: fixed (above).
+  - #3 gate message wording: fixed.
+  - #4 cut-short amounts: fixed.
+  - #5 schema full stop: fixed.
+  - #6 `i18n_fields.mjs` comment: fixed.
+  - #7 Catholic Method line: fixed.

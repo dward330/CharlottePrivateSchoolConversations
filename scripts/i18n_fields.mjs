@@ -522,9 +522,10 @@ export const PATH_OVERRIDES = new Map([
   ['quals.carmel-christian.kind', false],
   ['quals.hickory-grove-christian.kind', false],
   ['quals.gaston-day.kind', false],
-  // The two K–8 schools are Compare columns on the four COMPARE_K8_TOPICS (Faith,
+  // The two K–8 schools are Compare columns on the five COMPARE_K8_TOPICS (Faith,
   // plans faithcompare and k8compare; Summer, After School and Financial Aid, plan
-  // k8compare), so they carry values, subs and quals, and Prep one tileBasis.
+  // k8compare; Admissions, plan admissionscompare), so they carry values, subs and
+  // quals, and Prep one tileBasis.
   ['quals.trinity-episcopal.kind', false],
   ['quals.charlotte-prep.kind', false],
   // `needsDivisions` (metricValues.ts, plan k8compare) — the school divisions a row

@@ -29,8 +29,10 @@
  *     ". " outside a.m. / p.m.), and no word about our own research;
  *   - SOURCE TIE: every date token in value + sub + tooltip, and every money
  *     token (`$1,234`, `10% of tuition`), occurs in that school's source text
- *     as a WHOLE token: no digit may sit right before or after it, so "Jan 1"
- *     never passes against "Jan 15", nor "$10" against "$100".
+ *     as a WHOLE token: no digit may sit right before or after it, and an amount
+ *     may not be followed by ",<digit>" or ".<digit>", so "Jan 1" never passes
+ *     against "Jan 15", nor "$10" against "$100" or "$10,000", nor "$5" against
+ *     "$5.50".
  *     Months are NORMALIZED on both sides to their three-letter form ("March 1"
  *     and "Mar 1" both read "Mar 1"), ordinals lose their suffix ("15th" →
  *     "15"), a numeric date reads as a named one ("3/2/2027" → "Mar 2, 2027"),
@@ -112,8 +114,10 @@ const normalize = (s) =>
 const DATE_TOKEN = new RegExp(`\\b(?:${MONTHS.join('|')}) \\d{1,2}(?:, \\d{4})?(?!\\d)`, 'g')
 const MONEY_TOKEN = /\$[\d,]*\d|\d+% of tuition/g
 const escapeRe = (t) => t.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')
-/** Is `tok` in `text` as a whole token (no digit on either side)? */
-const hasToken = (text, tok) => new RegExp(`(?<!\\d)${escapeRe(tok)}(?!\\d)`).test(text)
+/** Is `tok` in `text` as a whole token (no digit on either side)? An amount
+    also may not run on past a comma or decimal point ("$10" vs "$10,000"). */
+const hasToken = (text, tok) =>
+  new RegExp(`(?<!\\d)${escapeRe(tok)}(?!\\d)${tok.startsWith('$') ? '(?![.,]\\d)' : ''}`).test(text)
 
 const sourceFor = {}
 for (const slug of roster) {
@@ -171,7 +175,7 @@ for (const i of idx) {
   if (cols.join(',') !== roster.join(',')) {
     const missing = roster.filter((s) => !cols.includes(s))
     const extra = cols.filter((s) => !roster.includes(s))
-    findings.push(`${tag}: values must cover every roster school (missing: ${missing.join(', ') || 'none'}; unknown: ${extra.join(', ') || 'none'})`)
+    findings.push(`${tag}: values must cover every school Compare shows on Admissions (missing: ${missing.join(', ') || 'none'}; unknown: ${extra.join(', ') || 'none'})`)
   }
   for (const k of Object.keys(row.subs ?? {})) if (!roster.includes(k)) findings.push(`${tag}: sub for unknown school ${k}`)
   for (const k of Object.keys(row.quals ?? {})) if (!roster.includes(k)) findings.push(`${tag}: qual for unknown school ${k}`)

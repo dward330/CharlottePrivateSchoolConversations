@@ -64,3 +64,4 @@ Notes:
 - A web search found no official Charlotte Catholic page with HSPT dates. Third-party
   profiles were not used.
 - 2026-12-08: the draft table added TK, kindergarten and 6th-grade date and test rows. They do not apply here because Charlotte Catholic serves grades 9–12, so every one of those cells is "Starts at grade 9". No new research was needed.
+- 2026-12-08 (plan `admissionscompare`, implement review): the decision date is printed as "March 15th" with no year, inside the round whose deadline is the "last day in February 2027". The Compare cell keeps the date as printed (`Mar 15`), and its sub-line names the 2027 priority round, so a reader is not left to assume the date recurs every year.

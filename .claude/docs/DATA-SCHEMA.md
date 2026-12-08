@@ -981,7 +981,7 @@ Root type `AdmissionsProgram` · registry `ADMISSIONS_CARDS` · `src/data/admiss
 (`keyDates`: deadline and decision for TK/JK, K, 6th and 9th grade), What it costs to apply
 (`applyCosts`), Testing (`admTesting`), Visit, interview and references (`visitReferences`)
 and Priority (`priority`). The cycle is `ADMISSIONS_COMPARE_CYCLE` in
-`src/data/metricValues.ts`; the heading is chrome. **Every school Compare can show has a cell in every row**
+`src/data/metricValues.ts`; the heading is chrome. **Every school Compare can show has a cell in every row.**
 For a school with an Admissions guide the cell restates `src/data/admissionsPrograms/<slug>.ts`;
 for a school with no Admissions area it restates its live-page record in
 `source-material/admissions/_compare/<School> - Admissions - Compare Row Research.md`, a

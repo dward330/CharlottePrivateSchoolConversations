@@ -910,7 +910,7 @@ for (const s of STRUCTURED) {
     w('(`keyDates`: deadline and decision for TK/JK, K, 6th and 9th grade), What it costs to apply')
     w('(`applyCosts`), Testing (`admTesting`), Visit, interview and references (`visitReferences`)')
     w('and Priority (`priority`). The cycle is `ADMISSIONS_COMPARE_CYCLE` in')
-    w('`src/data/metricValues.ts`; the heading is chrome. **Every school Compare can show has a cell in every row**')
+    w('`src/data/metricValues.ts`; the heading is chrome. **Every school Compare can show has a cell in every row.**')
     w('For a school with an Admissions guide the cell restates `src/data/admissionsPrograms/<slug>.ts`;')
     w('for a school with no Admissions area it restates its live-page record in')
     w('`source-material/admissions/_compare/<School> - Admissions - Compare Row Research.md`, a')
