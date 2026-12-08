@@ -906,7 +906,7 @@ export function Compare({ topic, schools }: Props) {
             i18nKey="compare.lsKeyCodes"
             components={{ b: <strong />, gap: <span className="mark-gap" /> }}
           />{' '}
-          {t('compare.lsKeyTint')}
+          <Trans i18nKey="compare.lsKeyTint" components={{ b: <strong /> }} />
         </p>
       )}
       {/* Only when a visible Key-stats cell rendered "Ends at grade 8" or

@@ -3700,7 +3700,7 @@ export const VALUE_METRICS: ValueMetric[] = [
       },
       'charlotte-catholic': {
         kind: 'scope',
-        text: 'A Director of Counseling and five school counselors. The school also lists a Mental Health Intervention Counselor.',
+        text: 'A Director of Counseling and five school counselors. The school also lists a Mental Health Intervention Counselor, who is not in this count.',
       },
       'charlotte-country-day': {
         kind: 'scope',
@@ -3737,7 +3737,7 @@ export const VALUE_METRICS: ValueMetric[] = [
       'providence-day': 'Yes',
     },
     subs: {
-      cannon: 'every service on its pages is part of tuition',
+      cannon: 'no service on its pages is billed beyond tuition',
       'charlotte-catholic': 'the Options Program',
       'charlotte-country-day': '1:1 sessions and academic coaching',
       'davidson-day': 'LEC sessions, coaching and therapy',
@@ -4104,7 +4104,7 @@ export const VALUE_METRICS: ValueMetric[] = [
       },
       'charlotte-country-day': {
         kind: 'scope',
-        text: 'Approved accommodations include “Extended time (50% more)” on Country Day tests. The school submits College Board, ACT and IB requests.',
+        text: 'Approved accommodations include “Extended time (50% more)” on Country Day tests. The school submits College Board, ACT and IB requests, but “Country Day accommodations do not automatically transfer.”',
       },
       'davidson-day': {
         kind: 'scope',

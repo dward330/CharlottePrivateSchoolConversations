@@ -605,3 +605,57 @@ Only after that confirmation. Two layers, different mechanisms:
   counselors plus a Director of Counseling)?** — **default:** the cell follows the tile, and
   its tooltip says "five counselors and a Director of Counseling". If the two disagree on
   the live page, report it and do not change the card.
+
+## Implementation notes
+
+### Deviations from the plan (2026-12-07, Phase 1)
+
+- **Providence Day's fee-row sub-line** reads "tutoring, speech and occupational therapy",
+  not the plan's "tutoring and contracted speech therapy": the card codes occupational
+  therapy IH_FEE as well, so the plan's sub-line left one billed service out. The Phase 2
+  re-capture carries the built wording into the design page.
+- **Cannon's fee-row sub-line** reads "no service on its pages is billed beyond tuition"
+  (review R1): the plan's "every service on its pages is part of tuition" overclaimed, since
+  three Cannon cells are Referred out or Family provides.
+- **`check:spans` skips `compareAs: 'included'` rows.** The plan did not foresee that
+  `scripts/check_span_metrics.mjs` mirrors every `compareAs` mode and requires every value to
+  rank and every row to have a confirmed winner. On the included rows most words are
+  unranked by design and rows with no mix tint nothing, so the check now skips them;
+  `check:lsrows` pins every such cell to the closed vocabulary.
+- **The extractor skip is `[].group`, not `group`.** A bare `group` also pinned
+  international-travel's `trips[].group` (prose) and failed `check:chrome` with 666 shipped
+  paths. The root-anchored pattern matches only `metric-values:[].group`; removing it brings
+  back an UNCLASSIFIED line for that path, so it is the entry doing the work.
+- **Group labels** use a `switch` with one literal `t()` call per key rather than an object
+  map. `check:chrome` does not scan `t()` calls at all, so either form is invisible to it;
+  the switch keeps each key greppable.
+- **The key line** renders through `<Trans>` (`compare.lsKeyCodes`, `compare.lsKeyTint`),
+  with `<b>` for the terms and `<gap>` for the dashed Not stated chip, as the design draws it.
+- **`audit:mobile` never visits Compare** (`compareTopics: []`), so the overflow question was
+  answered by hand at 320 and 390 px: the page is 1240 px wide on both Learning Support and
+  Faith (no worse than before); inside the panning table frame Learning Support is 1898 px
+  against Faith's 1488 px, from its longer sub-lines.
+- `audit:pageviews` has no topic-switch step; a switch uses the same `navigate(toCompare())`
+  path as the school toggle it does test (1 page-view).
+- `check:metrics` and `check_qual_coverage --strict` both exit 1 on findings that exist on
+  `main` (uningested news records; one Carmel Christian arts cell). Neither names an `ls-*`
+  row, which is the plan's criterion.
+
+### Open, for a separate plan (review R3)
+
+Contracted on-campus speech therapy paid to the provider is coded **RF** on Charlotte
+Country Day's card but **IH_FEE** on Providence Day's and Davidson Day's, so the Compare
+cells differ (Referred out vs Extra fee) for what reads as the same arrangement. The fee row
+counts Providence Day's as billed beyond tuition. This plan bars card edits; settling one
+coding rule for "contracted, on campus, family pays the provider" is a card-data change.
+
+### Adversarial review 2026-12-07
+
+- **Pass 1:** 7 found, 6 confirmed, 1 rejected, 5 fixed, 0 declined, 1 recorded for a separate plan.
+  - #1 (R1) Cannon fee sub-line overclaims — fixed.
+  - #2 (R2) Charlotte Catholic counselor tooltip names 7 against a cell of 6 — fixed (tooltip says the Mental Health Intervention Counselor is not counted).
+  - #3 (R3) speech coding split RF vs IH_FEE — recorded above; outside scope.
+  - #4 (R4) Providence Day fee sub-line differs from the plan with no note — fixed (note above).
+  - #5 (R5) Country Day testing tooltip dropped the transfer caveat — fixed.
+  - #6 (R7) tint sentence not bolded as in the design — fixed.
+  - R6 `audit:mobile` cannot see Compare — rejected: measured by hand (above).
