@@ -16,8 +16,12 @@
 // those pages publish ($82 per 45-minute Lower School session, $85 a session in
 // the Middle and Upper Schools). Speech and occupational therapy come from
 // independent providers who "are not employees of the school" and bill the
-// family directly, so both are RF, and neither company's staff is named on the
-// Therapy card. The school's pages never use the terms 504 or IEP, so no
+// family directly. The school calls them "contracted" therapists "who provide
+// additional services during the school day", on campus, so both are IH_FEE, as
+// at Providence Day and Davidson Day (rule: a contracted provider on campus whom
+// the family pays is IH_FEE; RF is only a service the family gets elsewhere).
+// Their $25 on-campus screening is IH_FEE for the same reason. Neither
+// company's staff is named on the Therapy card. The school's pages never use the terms 504 or IEP, so no
 // glossary marker appears here; that absence is itself the finding.
 // The 2015–2017 policy, accommodations and referral PDFs still hosted at
 // /uploaded/ are no longer linked and are deliberately unused; the current
@@ -240,13 +244,13 @@ export const charlotteCountryDay: LearningSupportProgram = {
         rows: [
           {
             service: 'Speech-language therapy',
-            code: 'RF',
+            code: 'IH_FEE',
             detail: 'TerrificTalkers screens on campus for $25.00 and can provide therapy at school; the family pays the provider directly. The school calls them “contracted” therapists “who provide additional services during the school day.”',
             needs: ['speech'],
           },
           {
             service: 'Occupational therapy',
-            code: 'RF',
+            code: 'IH_FEE',
             detail: 'Southern Piedmont Pediatric Therapy screens for $25 and is “on campus 1-2 days per week”; therapy is arranged and paid for with the provider.',
             needs: ['motor'],
           },
@@ -331,8 +335,8 @@ export const charlotteCountryDay: LearningSupportProgram = {
     headline:
       'Speech and occupational therapy are available on campus during the school day from independent providers, arranged and paid for directly by the family. Physical therapy is not listed.',
     items: [
-      { name: 'Speech-language', code: 'RF', detail: 'TerrificTalkers, on campus. Screening $25.00; therapy fees are set by the provider.' },
-      { name: 'Occupational', code: 'RF', detail: 'Southern Piedmont Pediatric Therapy, on campus 1–2 days a week. Screening $25; therapy fees are set by the provider.' },
+      { name: 'Speech-language', code: 'IH_FEE', detail: 'TerrificTalkers, on campus. Screening $25.00; therapy fees are set by the provider.' },
+      { name: 'Occupational', code: 'IH_FEE', detail: 'Southern Piedmont Pediatric Therapy, on campus 1–2 days a week. Screening $25; therapy fees are set by the provider.' },
       { name: 'Physical', code: 'NS' },
     ],
     note: 'Both providers “operate independently” of the school. Screening forms go home through the Lower School; the school does not say whether screening is offered in the Middle or Upper School.',
@@ -355,7 +359,7 @@ export const charlotteCountryDay: LearningSupportProgram = {
         text: 'With a parent’s signed consent, the school does “an educational screening” to “identify individual educational needs in order to aid in individualizing instruction.”',
       },
       {
-        code: 'RF',
+        code: 'IH_FEE',
         title: 'Speech-language and occupational therapy screening',
         text: 'Independent providers screen on campus for $25. OT screenings are “brief 15-20 minute clinical observations to determine if an OT evaluation is needed”; the speech screening “does not serve as a comprehensive speech/language evaluation.”',
       },

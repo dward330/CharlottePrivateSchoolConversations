@@ -1125,6 +1125,12 @@ therapist the school names) render the same name / role / mailto row. The `email
 comes only from the school's own directory, never from a name pattern. A person on
 the Therapy card goes in `therapy.people`, not only in `therapy.note`.
 
+**A contracted provider on campus whom the family pays is `IH_FEE`, never `RF`**
+(2026-12-08, the `lscompare` review): therapy or tutoring the school arranges on campus
+during the school day costs extra whether the school bills it or the provider does, so it
+reads `Extra fee` on Compare. `RF` is only a service the family gets elsewhere (an outside
+evaluator, a provider list, crisis lines).
+
 **On Compare (plan `lscompare`, 2026-12-07), the topic opens on the schools that hold
 the area** (`COMPARE_HOLDER_DEFAULT_TOPICS` in `src/lib/manifest.ts`); the picker still
 offers every high school. Its sixteen `ls-*` rows are `compareOnly` and sit under five

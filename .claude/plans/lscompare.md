@@ -641,7 +641,14 @@ Only after that confirmation. Two layers, different mechanisms:
   `main` (uningested news records; one Carmel Christian arts cell). Neither names an `ls-*`
   row, which is the plan's criterion.
 
-### Open, for a separate plan (review R3)
+### Resolved 2026-12-08 (review R3; branch `fix/ls-speech-coding`)
+
+Settled as `IH_FEE`: Country Day's own pages call its providers "contracted" therapists
+"who provide additional services during the school day", on campus, so its speech and
+occupational therapy and their screening moved from RF to IH_FEE, and its Compare speech cell
+now reads Extra fee. The rule is in the area README and `DATA-SCHEMA.md`. The original note
+follows.
+
 
 Contracted on-campus speech therapy paid to the provider is coded **RF** on Charlotte
 Country Day's card but **IH_FEE** on Providence Day's and Davidson Day's, so the Compare

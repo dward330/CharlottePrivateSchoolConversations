@@ -3739,7 +3739,7 @@ export const VALUE_METRICS: ValueMetric[] = [
     subs: {
       cannon: 'no service on its pages is billed beyond tuition',
       'charlotte-catholic': 'the Options Program',
-      'charlotte-country-day': '1:1 sessions and academic coaching',
+      'charlotte-country-day': '1:1 sessions, coaching and therapy',
       'davidson-day': 'LEC sessions, coaching and therapy',
       'hickory-grove-christian': 'ESS services and accommodation plans',
       'providence-day': 'tutoring, speech and occupational therapy',
@@ -3755,7 +3755,7 @@ export const VALUE_METRICS: ValueMetric[] = [
       },
       'charlotte-country-day': {
         kind: 'scope',
-        text: 'One-on-one sessions, Upper School academic coaching, and reading and math intervention are billed through the student’s account. The rates are on the school’s Learning Support page.',
+        text: 'One-on-one sessions, Upper School academic coaching, and reading and math intervention are billed through the student’s account. On-campus speech and occupational therapy are paid to the provider. The rates are on the school’s Learning Support page.',
       },
       'davidson-day': {
         kind: 'scope',
@@ -4231,7 +4231,7 @@ export const VALUE_METRICS: ValueMetric[] = [
     values: {
       cannon: 'Referred out',
       'charlotte-catholic': 'Not stated',
-      'charlotte-country-day': 'Referred out',
+      'charlotte-country-day': 'Extra fee',
       'davidson-day': 'Extra fee',
       'hickory-grove-christian': 'Not stated',
       'providence-day': 'Extra fee',
