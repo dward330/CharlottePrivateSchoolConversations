@@ -3679,7 +3679,7 @@ export const VALUE_METRICS: ValueMetric[] = [
     topic: 'learning-support',
     key: 'ls-counselors',
     label: 'School counselors',
-    note: 'Counselors the school lists. A wellness or chaplaincy team the school does not call counseling is not counted.',
+    note: 'School counselors the school lists. A wellness, chaplaincy or mental-health intervention role is not counted.',
     compareOnly: true,
     values: {
       cannon: '5',
@@ -3700,7 +3700,7 @@ export const VALUE_METRICS: ValueMetric[] = [
       },
       'charlotte-catholic': {
         kind: 'scope',
-        text: 'A Director of Counseling and five school counselors. The school also lists a Mental Health Intervention Counselor, who is not in this count.',
+        text: 'A Director of Counseling and five school counselors. The school also lists a Mental Health Intervention Counselor, a mental-health role this row does not count.',
       },
       'charlotte-country-day': {
         kind: 'scope',

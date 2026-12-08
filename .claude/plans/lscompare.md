@@ -659,3 +659,5 @@ coding rule for "contracted, on campus, family pays the provider" is a card-data
   - #5 (R5) Country Day testing tooltip dropped the transfer caveat — fixed.
   - #6 (R7) tint sentence not bolded as in the design — fixed.
   - R6 `audit:mobile` cannot see Compare — rejected: measured by hand (above).
+- **Pass 2** (fix diff `1f59147f..cc025402`): 1 found, 1 confirmed, 0 rejected, 1 fixed, 0 declined.
+  - #1 the R2 fix left the Charlotte Catholic tooltip excluding a listed counselor with no rule in the row note — fixed: the `ls-counselors` note now reads "School counselors the school lists. A wellness, chaplaincy or mental-health intervention role is not counted." (the plan table's draft note is superseded), and the tooltip says it is "a mental-health role this row does not count".
