@@ -810,9 +810,9 @@ identify appropriate outside services."
 regulation, fine and gross motor skill development, visual motor and perceptual strengthening,
 and motor planning and isolation." "On-site services allow the therapist to work closely with the
 student's academic team and parents." Per prior repo research, OT is **paid directly by
-families** (`TO VERIFY`).
+families** (`TO VERIFY`). *(Confirmed 2026-12-07, see Method.)*
 
-**Speech services:** **NOT PUBLISHED** — I found no published speech-language pathology offering.
+**Speech services:** **NOT PUBLISHED** — I found no published speech-language pathology offering. *(Superseded 2026-12-07, see Method.)*
 
 **Important limitation:** this is a **consultative** model, not a structured
 learning-differences *program*. There is no published evidence of a formal LD track, resource
@@ -941,6 +941,7 @@ fifths actually enroll. The quintile table gives inputs (GPA/SAT/ACT) but not ou
    ("resource consultant," "self-advocates"), with **no published LD program structure, no
    accommodations counts, and no speech services**. If learning support matters, this is
    underspecified. Also confirm whether occupational therapy is billed directly to families.
+   *(Speech and occupational therapy superseded 2026-12-07, see Method.)*
 
 6. **"The Entrepreneurial Studies Diploma is new for 2026 — what exactly does it require, and how
    many students have completed it?"** — The IDEAS page announces the diploma but publishes **no
@@ -983,7 +984,7 @@ from other schools.**
 - Procedural **FAFSA / CSS Profile** timelines
 - **Entrepreneurial Studies Diploma** requirements, capstone, internship structure
 - **Accommodations counts** and College Board/ACT accommodations process
-- **Speech-language services** (no published offering)
+- **Speech-language services** (no published offering) *(superseded 2026-12-07, see Method)*
 - Specific **admissions board seats** held by staff (referenced generically, not named)
 - A published **counselor:student ratio** figure (must be derived from enrollment)
 
@@ -1036,3 +1037,21 @@ Providence Day rebuilt its website in late 2026. Every URL below was probed in a
 - `https://www.providenceday.org/fs/pages/2727` → <https://www.providenceday.org/the-pd-difference/college-guidance/college-admission-representatives>
 - `https://www.providenceday.org/fs/pages/2728` → <https://www.providenceday.org/the-pd-difference/college-guidance/college-acceptances>
 - `https://www.providenceday.org/upper-school/college-guidance` → <https://www.providenceday.org/the-pd-difference/college-guidance> (the rebuilt page no longer lists the six workstreams; last capture https://web.archive.org/web/20260609115820/https://www.providenceday.org/upper-school/college-guidance)
+
+### Re-verification 2026-12-07 (plan pdlearning, implement)
+
+The Student Services page **returned** in the rebuilt site at a new address,
+<https://www.providenceday.org/around-campus/student-services> (also `/fs/pages/3313`,
+linked from Campus Services). The 2026-12-03 entry above recorded the old
+`/academics/student-services` address as gone with no replacement; that was true of the old
+address, and the content now lives at the new one. It was opened in Chrome on 2026-12-07 and
+its three pop-up posts were read. The Learning Specialist post still carries "help students
+become successful learners and self-advocates" and "serves as a resource consultant". The
+Additional Support Resources post now publishes speech-language therapy: "Providence Day
+currently contracts with two speech and language therapists", on campus for Lower School
+students, paid by parents to the clinician. The same post confirms occupational therapy is
+billed to families: it is provided "on the school campus with payment from the student’s
+parents directly to the therapist", for Lower School students. The Whole Class "Where it stops" row and its
+dev-only flag were reworded to match, and the page was added to that card's sources. The
+full verbatim record is in
+`source-material/learning-support/providence-day/Providence Day - Learning Support - Official Site Research.md`.

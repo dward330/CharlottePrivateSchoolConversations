@@ -3,6 +3,1053 @@
   "lang": "es",
   "strings": [
     {
+      "t": "El Student Services Department de Providence Day tiene un/a especialista en aprendizaje (Learning Specialist) en cada división y dos consejeros escolares en cada una. Los servicios de los especialistas en aprendizaje son para estudiantes “diagnosticados con diferencias de aprendizaje, así como para quienes están en proceso de evaluación psicoeducativa”.",
+      "of": "d76b0dde",
+      "at": [
+        "providence-day:lead.strong"
+      ]
+    },
+    {
+      "t": "La terapia del habla y la ocupacional para estudiantes de Lower School, y las tutorías individuales en todos los grados, se pagan directamente al proveedor. No se publican tarifas.",
+      "of": "175ffba3",
+      "at": [
+        "providence-day:lead.muted"
+      ]
+    },
+    {
+      "t": "Especialistas en aprendizaje",
+      "of": "5d64c7c1",
+      "at": [
+        "providence-day:stats[0].label"
+      ]
+    },
+    {
+      "t": "uno/a en Lower School y otro/a en Middle School, dos en Upper School",
+      "of": "2936c5d7",
+      "at": [
+        "providence-day:stats[0].note"
+      ]
+    },
+    {
+      "t": "consejeros escolares",
+      "of": "83d116a4",
+      "at": [
+        "providence-day:stats[1].label",
+        "charlotte-country-day:stats[3].label",
+        "cannon:stats[3].label",
+        "davidson-day:stats[3].label"
+      ]
+    },
+    {
+      "t": "dos en cada división",
+      "of": "113186e4",
+      "at": [
+        "providence-day:stats[1].note"
+      ]
+    },
+    {
+      "t": "terapeutas del habla y el lenguaje contratados",
+      "of": "a67cffc0",
+      "at": [
+        "providence-day:stats[2].label"
+      ]
+    },
+    {
+      "t": "en el campus para estudiantes de Lower School; los padres pagan al terapeuta",
+      "of": "71274c24",
+      "at": [
+        "providence-day:stats[2].note"
+      ]
+    },
+    {
+      "t": "grados que atiende Student Services",
+      "of": "fe9532aa",
+      "at": [
+        "providence-day:stats[3].label"
+      ]
+    },
+    {
+      "t": "desde Kindergarten de transición hasta 12.º grado",
+      "of": "365c581a",
+      "at": [
+        "providence-day:stats[3].note"
+      ]
+    },
+    {
+      "t": "El apoyo de aprendizaje es para estudiantes con una diferencia de aprendizaje diagnosticada o con una evaluación en curso. Las familias piden las adaptaciones a los especialistas en aprendizaje.",
+      "of": "d74b7bc2",
+      "at": [
+        "providence-day:eligibility.headline"
+      ]
+    },
+    {
+      "t": "“Los servicios están disponibles para estudiantes diagnosticados con diferencias de aprendizaje, así como para quienes están en proceso de evaluación psicoeducativa”. Los docentes también pueden consultar a un/a especialista en aprendizaje sobre un estudiante que parece tener dificultades.",
+      "of": "9379f56e",
+      "at": [
+        "providence-day:eligibility.eligible"
+      ]
+    },
+    {
+      "t": "Las páginas de la escuela no dicen cómo se trata un plan 504 o un IEP de otra escuela. Las familias “pueden solicitar adaptaciones para el aula y para las pruebas estandarizadas a través de los especialistas en aprendizaje”.",
+      "of": "03029b4e",
+      "at": [
+        "providence-day:eligibility.plan"
+      ]
+    },
+    {
+      "t": "“En caso de que los estudiantes necesiten servicios más especializados, los especialistas en aprendizaje trabajarán con los padres y el personal escolar para identificar servicios externos adecuados cuando sea necesario”.",
+      "of": "48359947",
+      "at": [
+        "providence-day:eligibility.scope"
+      ]
+    },
+    {
+      "t": "Cada servicio que describen las páginas de la escuela, agrupado y codificado según quién lo presta. El apoyo de los especialistas en aprendizaje no tiene una tarifa publicada; las tutorías y la terapia se pagan directamente al proveedor. Elija la necesidad de su hijo para ver lo que aplica.",
+      "of": "00dbbffc",
+      "at": [
+        "providence-day:services.headline"
+      ]
+    },
+    {
+      "t": "Especialistas en aprendizaje y tutorías individuales pagadas, pero no se nombra ninguna intervención en lectura.",
+      "of": "e52c65b1",
+      "at": [
+        "providence-day:services.verdicts.read.head"
+      ]
+    },
+    {
+      "t": "La lectoescritura en Lower School se basa en “principios de alfabetización estructurada”. El PD Tutoring Program ofrece “tutorías individuales en la mayoría de las materias y en todos los grados”.",
+      "of": "2e91a65d",
+      "at": [
+        "providence-day:services.verdicts.read.body"
+      ]
+    },
+    {
+      "t": "Adaptaciones a través de los especialistas en aprendizaje; no se nombra coaching de funciones ejecutivas.",
+      "of": "85701826",
+      "at": [
+        "providence-day:services.verdicts.attn.head"
+      ]
+    },
+    {
+      "t": "Su “función principal” es “ayudar a los estudiantes a convertirse en aprendices exitosos y en defensores de sí mismos”. Las familias pueden solicitar a través de ellos adaptaciones para las pruebas del aula y las pruebas estandarizadas.",
+      "of": "c9ee6c56",
+      "at": [
+        "providence-day:services.verdicts.attn.body"
+      ]
+    },
+    {
+      "t": "No se nombra ninguna intervención en matemáticas.",
+      "of": "b886441c",
+      "at": [
+        "providence-day:services.verdicts.math.head"
+      ]
+    },
+    {
+      "t": "De Kindergarten a quinto grado se usa Singapore Math. Hay tutorías individuales en todos los grados, que se pagan directamente al tutor.",
+      "of": "4ce00a44",
+      "at": [
+        "providence-day:services.verdicts.math.body"
+      ]
+    },
+    {
+      "t": "Terapia del habla y el lenguaje en el campus para estudiantes de Lower School, que se paga directamente al terapeuta.",
+      "of": "de201d7b",
+      "at": [
+        "providence-day:services.verdicts.speech.head"
+      ]
+    },
+    {
+      "t": "“Providence Day actualmente tiene contratados a dos terapeutas del habla y el lenguaje”. Las páginas no dicen si pueden atender a estudiantes de Middle School o Upper School.",
+      "of": "ab18f863",
+      "at": [
+        "providence-day:services.verdicts.speech.body"
+      ]
+    },
+    {
+      "t": "Terapia ocupacional en el campus para estudiantes de Lower School; no figura fisioterapia.",
+      "of": "d60d9487",
+      "at": [
+        "providence-day:services.verdicts.motor.head"
+      ]
+    },
+    {
+      "t": "La terapia ocupacional abarca la escritura a mano, la regulación sensorial y las habilidades motoras, “en el campus de la escuela, con pago directo de los padres del estudiante al terapeuta”.",
+      "of": "079aa117",
+      "at": [
+        "providence-day:services.verdicts.motor.body"
+      ]
+    },
+    {
+      "t": "Dos consejeros escolares en cada división.",
+      "of": "4e628705",
+      "at": [
+        "providence-day:services.verdicts.social.head"
+      ]
+    },
+    {
+      "t": "El programa de orientación tiene tres partes: “servicios de orientación directa, servicios de apoyo indirecto y la creación de programas socioemocionales para todos los estudiantes”. Los consejeros también “colaboran con las familias, los terapeutas y otros proveedores de tratamiento”.",
+      "of": "fdc3f305",
+      "at": [
+        "providence-day:services.verdicts.social.body"
+      ]
+    },
+    {
+      "t": "No se describe ningún programa para estudiantes dotados.",
+      "of": "da1d5786",
+      "at": [
+        "providence-day:services.verdicts.gifted.head"
+      ]
+    },
+    {
+      "t": "Las páginas de la escuela no describen ninguna identificación ni servicio para estudiantes dotados.",
+      "of": "2f3703ba",
+      "at": [
+        "providence-day:services.verdicts.gifted.body"
+      ]
+    },
+    {
+      "t": "Apoyo académico y de aprendizaje",
+      "of": "b050d84b",
+      "at": [
+        "providence-day:services.groups[0].name",
+        "charlotte-catholic:services.groups[0].name",
+        "charlotte-country-day:services.groups[0].name",
+        "cannon:services.groups[0].name",
+        "davidson-day:services.groups[0].name",
+        "hickory-grove-christian:services.groups[0].name"
+      ]
+    },
+    {
+      "t": "Maestros especializados",
+      "of": "04298f91",
+      "at": [
+        "providence-day:services.groups[0].rows[0].service",
+        "charlotte-catholic:services.groups[0].rows[0].service",
+        "charlotte-country-day:services.groups[0].rows[0].service",
+        "cannon:services.groups[0].rows[0].service",
+        "davidson-day:services.groups[0].rows[0].service",
+        "hickory-grove-christian:services.groups[0].rows[0].service"
+      ]
+    },
+    {
+      "t": "Cuatro especialistas en aprendizaje: uno/a en Lower School, uno/a en Middle School y dos en Upper School. Ayudan a los estudiantes a “convertirse en aprendices exitosos y en defensores de sí mismos”.",
+      "of": "1963d117",
+      "at": [
+        "providence-day:services.groups[0].rows[0].detail"
+      ]
+    },
+    {
+      "t": "Intervención en lectura",
+      "of": "18b7d3f0",
+      "at": [
+        "providence-day:services.groups[0].rows[1].service",
+        "charlotte-catholic:services.groups[0].rows[1].service",
+        "charlotte-country-day:services.groups[0].rows[1].service",
+        "cannon:services.groups[0].rows[1].service",
+        "davidson-day:services.groups[0].rows[1].service",
+        "hickory-grove-christian:services.groups[0].rows[1].service"
+      ]
+    },
+    {
+      "t": "No se nombra ninguna intervención en lectura. La lectoescritura en Lower School se basa en “principios de alfabetización estructurada”.",
+      "of": "1022df67",
+      "at": [
+        "providence-day:services.groups[0].rows[1].detail"
+      ]
+    },
+    {
+      "t": "Intervención en matemáticas",
+      "of": "9fc9f294",
+      "at": [
+        "providence-day:services.groups[0].rows[2].service",
+        "charlotte-catholic:services.groups[0].rows[2].service",
+        "charlotte-country-day:services.groups[0].rows[2].service",
+        "cannon:services.groups[0].rows[2].service",
+        "davidson-day:services.groups[0].rows[2].service",
+        "hickory-grove-christian:services.groups[0].rows[2].service"
+      ]
+    },
+    {
+      "t": "No se nombra ninguna intervención en matemáticas. De Kindergarten a quinto grado se usa Singapore Math.",
+      "of": "c7c9b332",
+      "at": [
+        "providence-day:services.groups[0].rows[2].detail"
+      ]
+    },
+    {
+      "t": "Instrucción 1:1 / en grupos pequeños",
+      "of": "c8ed8f2d",
+      "at": [
+        "providence-day:services.groups[0].rows[3].service",
+        "charlotte-catholic:services.groups[0].rows[3].service",
+        "charlotte-country-day:services.groups[0].rows[3].service",
+        "cannon:services.groups[0].rows[3].service",
+        "davidson-day:services.groups[0].rows[3].service"
+      ]
+    },
+    {
+      "t": "El PD Tutoring Program ofrece “tutorías individuales en la mayoría de las materias y en todos los grados”, antes y después del horario escolar. Los padres pagan al tutor cada semana o cada mes; no se publica ninguna tarifa.",
+      "of": "731cf871",
+      "at": [
+        "providence-day:services.groups[0].rows[3].detail"
+      ]
+    },
+    {
+      "t": "Coaching de funciones ejecutivas",
+      "of": "7e3c07fa",
+      "at": [
+        "providence-day:services.groups[0].rows[4].service",
+        "charlotte-catholic:services.groups[0].rows[4].service",
+        "charlotte-country-day:services.groups[0].rows[4].service",
+        "cannon:services.groups[0].rows[5].service",
+        "davidson-day:services.groups[0].rows[5].service",
+        "hickory-grove-christian:services.groups[0].rows[5].service"
+      ]
+    },
+    {
+      "t": "La escuela no la menciona.",
+      "of": "6bbf4ac9",
+      "at": [
+        "providence-day:services.groups[0].rows[4].detail",
+        "providence-day:services.groups[0].rows[5].detail",
+        "providence-day:services.groups[0].rows[7].detail",
+        "providence-day:services.groups[0].rows[8].detail",
+        "providence-day:services.groups[0].rows[9].detail",
+        "providence-day:services.groups[1].rows[2].detail",
+        "providence-day:services.groups[3].rows[1].detail",
+        "charlotte-catholic:services.groups[1].rows[0].detail",
+        "charlotte-catholic:services.groups[1].rows[1].detail",
+        "charlotte-catholic:services.groups[1].rows[2].detail",
+        "charlotte-country-day:services.groups[1].rows[2].detail",
+        "cannon:services.groups[1].rows[1].detail",
+        "cannon:services.groups[1].rows[2].detail",
+        "davidson-day:services.groups[1].rows[2].detail",
+        "hickory-grove-christian:services.groups[1].rows[0].detail",
+        "hickory-grove-christian:services.groups[1].rows[1].detail",
+        "hickory-grove-christian:services.groups[1].rows[2].detail"
+      ]
+    },
+    {
+      "t": "Clase de apoyo al aprendizaje",
+      "of": "fd470495",
+      "at": [
+        "providence-day:services.groups[0].rows[5].service",
+        "charlotte-catholic:services.groups[0].rows[5].service",
+        "charlotte-country-day:services.groups[0].rows[5].service",
+        "cannon:services.groups[0].rows[6].service",
+        "davidson-day:services.groups[0].rows[6].service"
+      ]
+    },
+    {
+      "t": "Adaptaciones y plan de aprendizaje",
+      "of": "c65478ab",
+      "at": [
+        "providence-day:services.groups[0].rows[6].service",
+        "charlotte-catholic:services.groups[0].rows[6].service",
+        "charlotte-country-day:services.groups[0].rows[6].service",
+        "cannon:services.groups[0].rows[7].service",
+        "davidson-day:services.groups[0].rows[7].service"
+      ]
+    },
+    {
+      "t": "Las familias “pueden solicitar adaptaciones para el aula y para las pruebas estandarizadas a través de los especialistas en aprendizaje”.",
+      "of": "1609e11f",
+      "at": [
+        "providence-day:services.groups[0].rows[6].detail",
+        "providence-day:testing.entries[2].text"
+      ]
+    },
+    {
+      "t": "Instrucción especialmente diseñada",
+      "of": "0add9126",
+      "at": [
+        "providence-day:services.groups[0].rows[7].service",
+        "charlotte-catholic:services.groups[0].rows[7].service",
+        "charlotte-country-day:services.groups[0].rows[7].service",
+        "cannon:services.groups[0].rows[8].service",
+        "davidson-day:services.groups[0].rows[8].service",
+        "hickory-grove-christian:services.groups[0].rows[8].service"
+      ]
+    },
+    {
+      "t": "Programa independiente / aula separada",
+      "of": "2586e367",
+      "at": [
+        "providence-day:services.groups[0].rows[8].service",
+        "charlotte-catholic:services.groups[0].rows[8].service",
+        "charlotte-country-day:services.groups[0].rows[8].service",
+        "cannon:services.groups[0].rows[9].service",
+        "davidson-day:services.groups[0].rows[9].service",
+        "hickory-grove-christian:services.groups[0].rows[9].service"
+      ]
+    },
+    {
+      "t": "Dotados / avanzados",
+      "of": "2de5aed3",
+      "at": [
+        "providence-day:services.groups[0].rows[9].service",
+        "charlotte-catholic:services.groups[0].rows[9].service",
+        "charlotte-country-day:services.groups[0].rows[9].service",
+        "cannon:services.groups[0].rows[10].service",
+        "davidson-day:services.groups[0].rows[10].service",
+        "hickory-grove-christian:services.groups[0].rows[10].service"
+      ]
+    },
+    {
+      "t": "Documentación de elegibilidad",
+      "of": "4702441c",
+      "at": [
+        "providence-day:services.groups[0].rows[10].service",
+        "charlotte-catholic:services.groups[0].rows[10].service",
+        "charlotte-country-day:services.groups[0].rows[10].service",
+        "cannon:services.groups[0].rows[11].service",
+        "davidson-day:services.groups[0].rows[11].service",
+        "hickory-grove-christian:services.groups[0].rows[11].service"
+      ]
+    },
+    {
+      "t": "Los servicios son para estudiantes con un diagnóstico o con una evaluación en curso, pero las páginas no dicen qué presentar ni cuándo.",
+      "of": "306db8c2",
+      "at": [
+        "providence-day:services.groups[0].rows[10].detail"
+      ]
+    },
+    {
+      "t": "Terapias y servicios relacionados",
+      "of": "832d48e5",
+      "at": [
+        "providence-day:services.groups[1].name",
+        "charlotte-catholic:services.groups[1].name",
+        "charlotte-country-day:services.groups[1].name",
+        "cannon:services.groups[1].name",
+        "davidson-day:services.groups[1].name",
+        "hickory-grove-christian:services.groups[1].name"
+      ]
+    },
+    {
+      "t": "Terapia del habla y lenguaje",
+      "of": "b37d3705",
+      "at": [
+        "providence-day:services.groups[1].rows[0].service",
+        "charlotte-catholic:services.groups[1].rows[0].service",
+        "charlotte-country-day:services.groups[1].rows[0].service",
+        "cannon:services.groups[1].rows[0].service",
+        "davidson-day:services.groups[1].rows[0].service",
+        "hickory-grove-christian:services.groups[1].rows[0].service"
+      ]
+    },
+    {
+      "t": "“Providence Day actualmente tiene contratados a dos terapeutas del habla y el lenguaje”. Las sesiones son en el campus para estudiantes de Lower School, y los padres pagan directamente al terapeuta.",
+      "of": "76185204",
+      "at": [
+        "providence-day:services.groups[1].rows[0].detail"
+      ]
+    },
+    {
+      "t": "Terapia ocupacional",
+      "of": "e216f28e",
+      "at": [
+        "providence-day:services.groups[1].rows[1].service",
+        "charlotte-catholic:services.groups[1].rows[1].service",
+        "charlotte-country-day:services.groups[1].rows[1].service",
+        "cannon:services.groups[1].rows[1].service",
+        "davidson-day:services.groups[1].rows[1].service",
+        "hickory-grove-christian:services.groups[1].rows[1].service"
+      ]
+    },
+    {
+      "t": "Para estudiantes de Lower School, en el campus, “con pago directo de los padres del estudiante al terapeuta”.",
+      "of": "586dbf3d",
+      "at": [
+        "providence-day:services.groups[1].rows[1].detail"
+      ]
+    },
+    {
+      "t": "Fisioterapia",
+      "of": "2ab8c569",
+      "at": [
+        "providence-day:services.groups[1].rows[2].service",
+        "charlotte-catholic:services.groups[1].rows[2].service",
+        "charlotte-country-day:services.groups[1].rows[2].service",
+        "cannon:services.groups[1].rows[2].service",
+        "davidson-day:services.groups[1].rows[2].service",
+        "hickory-grove-christian:services.groups[1].rows[2].service"
+      ]
+    },
+    {
+      "t": "Evaluación",
+      "of": "7f464e4f",
+      "at": [
+        "providence-day:services.groups[2].name",
+        "charlotte-catholic:services.groups[2].name",
+        "charlotte-country-day:services.groups[2].name",
+        "cannon:services.groups[2].name",
+        "davidson-day:services.groups[2].name",
+        "hickory-grove-christian:services.groups[2].name"
+      ]
+    },
+    {
+      "t": "Identificación temprana",
+      "of": "6e9b9552",
+      "at": [
+        "providence-day:services.groups[2].rows[0].service"
+      ]
+    },
+    {
+      "t": "Los docentes “también pueden consultar con el/la especialista en aprendizaje” cuando una posible diferencia de aprendizaje puede estar frenando a un estudiante. Los consejeros trabajan con los docentes y los padres en la “identificación e intervención tempranas”. No se describe ningún programa de evaluación inicial.",
+      "of": "8a07b8c5",
+      "at": [
+        "providence-day:services.groups[2].rows[0].detail"
+      ]
+    },
+    {
+      "t": "Adaptaciones en las pruebas",
+      "of": "c0f1a794",
+      "at": [
+        "providence-day:services.groups[2].rows[1].service",
+        "charlotte-catholic:services.groups[2].rows[1].service",
+        "charlotte-country-day:services.groups[2].rows[1].service",
+        "charlotte-country-day:testing.entries[5].title",
+        "cannon:services.groups[2].rows[1].service",
+        "davidson-day:services.groups[2].rows[1].service",
+        "hickory-grove-christian:services.groups[2].rows[0].service"
+      ]
+    },
+    {
+      "t": "Se solicitan a través de los especialistas en aprendizaje, para las pruebas del aula y las pruebas estandarizadas. No se indica quién presenta las solicitudes ante College Board y ACT.",
+      "of": "debab2ee",
+      "at": [
+        "providence-day:services.groups[2].rows[1].detail"
+      ]
+    },
+    {
+      "t": "Pruebas de ingreso",
+      "of": "3e1537ff",
+      "at": [
+        "providence-day:services.groups[2].rows[2].service",
+        "charlotte-catholic:services.groups[2].rows[2].service",
+        "charlotte-country-day:services.groups[2].rows[2].service",
+        "cannon:services.groups[2].rows[2].service",
+        "davidson-day:services.groups[2].rows[2].service",
+        "hickory-grove-christian:services.groups[2].rows[1].service"
+      ]
+    },
+    {
+      "t": "TK y K: el WPPSI-IV y una School Readiness Screening. Ingreso a 1.er grado: el WPPSI-IV. Grados 2–4: el WISC-V. Grado 5 y grados 6–12: el ISEE. Los solicitantes internacionales cuya lengua principal no es el inglés también envían sus resultados del TOEFL.",
+      "of": "2cd9174c",
+      "at": [
+        "providence-day:services.groups[2].rows[2].detail"
+      ]
+    },
+    {
+      "t": "Evaluación psicoeducativa",
+      "of": "69f00356",
+      "at": [
+        "providence-day:services.groups[2].rows[3].service",
+        "providence-day:testing.entries[3].title",
+        "charlotte-catholic:services.groups[2].rows[3].service",
+        "charlotte-catholic:testing.entries[1].title",
+        "charlotte-country-day:services.groups[2].rows[3].service",
+        "charlotte-country-day:testing.entries[3].title",
+        "cannon:services.groups[2].rows[3].service",
+        "davidson-day:services.groups[2].rows[3].service",
+        "davidson-day:testing.entries[2].title",
+        "hickory-grove-christian:services.groups[2].rows[2].service"
+      ]
+    },
+    {
+      "t": "La escuela atiende a estudiantes “en proceso de evaluación psicoeducativa”, pero no dice quién realiza esas evaluaciones.",
+      "of": "088aef0c",
+      "at": [
+        "providence-day:services.groups[2].rows[3].detail"
+      ]
+    },
+    {
+      "t": "Bienestar y salud",
+      "of": "92456e4a",
+      "at": [
+        "providence-day:services.groups[3].name",
+        "charlotte-catholic:services.groups[3].name",
+        "charlotte-country-day:services.groups[3].name",
+        "cannon:services.groups[3].name",
+        "davidson-day:services.groups[3].name",
+        "hickory-grove-christian:services.groups[3].name"
+      ]
+    },
+    {
+      "t": "Consejería y apoyo emocional",
+      "of": "0613b801",
+      "at": [
+        "providence-day:services.groups[3].rows[0].service",
+        "charlotte-catholic:services.groups[3].rows[0].service",
+        "charlotte-country-day:services.groups[3].rows[0].service",
+        "cannon:services.groups[3].rows[0].service",
+        "davidson-day:services.groups[3].rows[0].service",
+        "hickory-grove-christian:services.groups[3].rows[0].service"
+      ]
+    },
+    {
+      "t": "Dos consejeros escolares en cada división ofrecen “servicios de orientación directa”, y los estudiantes de Middle School y Upper School se reúnen en pequeños grupos de Advisory.",
+      "of": "1d7ee7d9",
+      "at": [
+        "providence-day:services.groups[3].rows[0].detail"
+      ]
+    },
+    {
+      "t": "Intervención emocional y conductual",
+      "of": "a9f79269",
+      "at": [
+        "providence-day:services.groups[3].rows[1].service",
+        "charlotte-catholic:services.groups[3].rows[1].service",
+        "charlotte-country-day:services.groups[3].rows[1].service",
+        "cannon:services.groups[3].rows[1].service",
+        "davidson-day:services.groups[3].rows[2].service",
+        "hickory-grove-christian:services.groups[3].rows[1].service"
+      ]
+    },
+    {
+      "t": "Recursos para crisis",
+      "of": "e074ef65",
+      "at": [
+        "providence-day:services.groups[3].rows[2].service",
+        "charlotte-catholic:services.groups[3].rows[2].service",
+        "charlotte-country-day:services.groups[3].rows[2].service",
+        "cannon:services.groups[3].rows[2].service",
+        "davidson-day:services.groups[3].rows[3].service",
+        "hickory-grove-christian:services.groups[3].rows[2].service"
+      ]
+    },
+    {
+      "t": "No figuran líneas de crisis. Los consejeros escolares están formados en “prevención e intervención en crisis”.",
+      "of": "dd59ef16",
+      "at": [
+        "providence-day:services.groups[3].rows[2].detail"
+      ]
+    },
+    {
+      "t": "Psicólogo/a escolar",
+      "of": "61585e81",
+      "at": [
+        "providence-day:services.groups[3].rows[3].service",
+        "charlotte-catholic:services.groups[3].rows[3].service",
+        "charlotte-country-day:services.groups[3].rows[3].service",
+        "cannon:services.groups[3].rows[3].service",
+        "davidson-day:services.groups[3].rows[4].service",
+        "hickory-grove-christian:services.groups[3].rows[3].service"
+      ]
+    },
+    {
+      "t": "No se nombra a nadie.",
+      "of": "59c2d1bc",
+      "at": [
+        "providence-day:services.groups[3].rows[3].detail",
+        "charlotte-catholic:services.groups[3].rows[3].detail",
+        "cannon:services.groups[3].rows[3].detail",
+        "davidson-day:services.groups[3].rows[4].detail",
+        "hickory-grove-christian:services.groups[3].rows[3].detail",
+        "hickory-grove-christian:services.groups[3].rows[4].detail"
+      ]
+    },
+    {
+      "t": "Enfermero/a escolar",
+      "of": "cf02f710",
+      "at": [
+        "providence-day:services.groups[3].rows[4].service",
+        "charlotte-catholic:services.groups[3].rows[4].service",
+        "charlotte-country-day:services.groups[3].rows[4].service",
+        "cannon:services.groups[3].rows[4].service",
+        "davidson-day:services.groups[3].rows[5].service",
+        "hickory-grove-christian:services.groups[3].rows[4].service"
+      ]
+    },
+    {
+      "t": "El personal de enfermería de la Health Room atiende de 7:45 a.m. a 3:45 p.m., de lunes a viernes, y Extended Day tiene su propio/a enfermero/a.",
+      "of": "fda9a520",
+      "at": [
+        "providence-day:services.groups[3].rows[4].detail"
+      ]
+    },
+    {
+      "t": "Idioma",
+      "of": "9a73db9b",
+      "at": [
+        "providence-day:services.groups[4].name",
+        "charlotte-catholic:services.groups[4].name",
+        "charlotte-country-day:services.groups[4].name",
+        "cannon:services.groups[4].name",
+        "davidson-day:services.groups[4].name",
+        "hickory-grove-christian:services.groups[4].name"
+      ]
+    },
+    {
+      "t": "ESL / apoyo en inglés",
+      "of": "ffd3df8c",
+      "at": [
+        "providence-day:services.groups[4].rows[0].service",
+        "charlotte-catholic:services.groups[4].rows[0].service",
+        "charlotte-country-day:services.groups[4].rows[0].service",
+        "cannon:services.groups[4].rows[0].service",
+        "davidson-day:services.groups[4].rows[0].service",
+        "hickory-grove-christian:services.groups[4].rows[0].service"
+      ]
+    },
+    {
+      "t": "No se describe en las páginas de la escuela.",
+      "of": "8920b8b7",
+      "at": [
+        "providence-day:services.groups[4].rows[0].detail",
+        "charlotte-catholic:services.groups[4].rows[0].detail"
+      ]
+    },
+    {
+      "t": "La terapia del habla y el lenguaje y la ocupacional se realizan en el campus para estudiantes de Lower School, y se pagan directamente al proveedor. No figura fisioterapia.",
+      "of": "89a22991",
+      "at": [
+        "providence-day:therapy.headline"
+      ]
+    },
+    {
+      "t": "Habla y lenguaje",
+      "of": "d9f2c22c",
+      "at": [
+        "providence-day:therapy.items[0].name",
+        "charlotte-catholic:therapy.items[0].name",
+        "charlotte-country-day:therapy.items[0].name",
+        "cannon:therapy.items[0].name",
+        "davidson-day:therapy.items[0].name",
+        "hickory-grove-christian:therapy.items[0].name"
+      ]
+    },
+    {
+      "t": "Dos terapeutas contratados, en el campus, para estudiantes de Lower School. No se publica ninguna tarifa.",
+      "of": "afe1a998",
+      "at": [
+        "providence-day:therapy.items[0].detail"
+      ]
+    },
+    {
+      "t": "Ocupacional",
+      "of": "a971a0b7",
+      "at": [
+        "providence-day:therapy.items[1].name",
+        "charlotte-catholic:therapy.items[1].name",
+        "charlotte-country-day:therapy.items[1].name",
+        "cannon:therapy.items[1].name",
+        "davidson-day:therapy.items[1].name",
+        "hickory-grove-christian:therapy.items[1].name"
+      ]
+    },
+    {
+      "t": "En el campus, para estudiantes de Lower School. No se publica ninguna tarifa.",
+      "of": "df080c26",
+      "at": [
+        "providence-day:therapy.items[1].detail"
+      ]
+    },
+    {
+      "t": "Física",
+      "of": "d7c1ee80",
+      "at": [
+        "providence-day:therapy.items[2].name",
+        "charlotte-catholic:therapy.items[2].name",
+        "charlotte-country-day:therapy.items[2].name",
+        "cannon:therapy.items[2].name",
+        "davidson-day:therapy.items[2].name",
+        "hickory-grove-christian:therapy.items[2].name"
+      ]
+    },
+    {
+      "t": "Coordinador/a de Tutorías y Servicios Relacionados",
+      "of": "ff58ac8b",
+      "at": [
+        "providence-day:therapy.people[0].role",
+        "providence-day:staff.people[11].role"
+      ]
+    },
+    {
+      "t": "No se nombra a los terapeutas. Cuando un estudiante necesita ayuda más especializada, los especialistas en aprendizaje trabajan con los padres para encontrar servicios externos.",
+      "of": "edef193f",
+      "at": [
+        "providence-day:therapy.note"
+      ]
+    },
+    {
+      "t": "Los docentes y los consejeros señalan una posible necesidad de aprendizaje, y los especialistas en aprendizaje organizan las adaptaciones. La escuela no dice quién realiza las evaluaciones.",
+      "of": "7ed77757",
+      "at": [
+        "providence-day:testing.headline"
+      ]
+    },
+    {
+      "t": "Consulta de los docentes",
+      "of": "c1b82a9e",
+      "at": [
+        "providence-day:testing.entries[0].title"
+      ]
+    },
+    {
+      "t": "Los docentes “también pueden consultar con el/la especialista en aprendizaje cuando una posible diferencia de aprendizaje pueda estar interfiriendo con el progreso académico de un estudiante”.",
+      "of": "a84893f8",
+      "at": [
+        "providence-day:testing.entries[0].text"
+      ]
+    },
+    {
+      "t": "Identificación temprana por parte de los consejeros",
+      "of": "6bab28a8",
+      "at": [
+        "providence-day:testing.entries[1].title"
+      ]
+    },
+    {
+      "t": "Los consejeros escolares “colaboran con los docentes y los padres en la identificación e intervención tempranas de las necesidades académicas y socioemocionales de los niños”.",
+      "of": "c2c34dc3",
+      "at": [
+        "providence-day:testing.entries[1].text"
+      ]
+    },
+    {
+      "t": "Adaptaciones",
+      "of": "da216088",
+      "at": [
+        "providence-day:testing.entries[2].title"
+      ]
+    },
+    {
+      "t": "No se indica quién presenta las solicitudes ante College Board y ACT.",
+      "of": "cdf21e20",
+      "at": [
+        "providence-day:testing.entries[2].muted"
+      ]
+    },
+    {
+      "t": "Los servicios abarcan a estudiantes “en proceso de evaluación psicoeducativa”, pero las páginas no dicen quién realiza esas evaluaciones ni si la escuela tiene una lista de evaluadores.",
+      "of": "d56f3086",
+      "at": [
+        "providence-day:testing.entries[3].text"
+      ]
+    },
+    {
+      "t": "Documentos de un plan existente",
+      "of": "4dc15d39",
+      "at": [
+        "providence-day:testing.entries[4].title"
+      ]
+    },
+    {
+      "t": "Las páginas no dicen qué debe enviar una familia sobre un diagnóstico previo, un plan 504 o un IEP, ni cuándo.",
+      "of": "06facc2a",
+      "at": [
+        "providence-day:testing.entries[4].text"
+      ]
+    },
+    {
+      "t": "Quince personas con nombre: los cuatro especialistas en aprendizaje, seis consejeros escolares, el/la Student Services Liaison, el/la Coordinador/a de Tutorías y Servicios Relacionados y tres enfermeros/as.",
+      "of": "f34cb694",
+      "at": [
+        "providence-day:staff.headline"
+      ]
+    },
+    {
+      "t": "Consejero/a de Middle School y jefe/a del Student Services Department",
+      "of": "7cf8c39b",
+      "at": [
+        "providence-day:staff.people[0].role"
+      ]
+    },
+    {
+      "t": "Especialista en aprendizaje de Lower School",
+      "of": "28342de9",
+      "at": [
+        "providence-day:staff.people[1].role",
+        "cannon:staff.people[0].role"
+      ]
+    },
+    {
+      "t": "Consejero/a de Lower School",
+      "of": "cca1ced8",
+      "at": [
+        "providence-day:staff.people[2].role",
+        "providence-day:staff.people[3].role",
+        "charlotte-country-day:staff.people[29].role",
+        "davidson-day:staff.people[14].role"
+      ]
+    },
+    {
+      "t": "Especialista en aprendizaje de Middle School",
+      "of": "51223e7f",
+      "at": [
+        "providence-day:staff.people[4].role"
+      ]
+    },
+    {
+      "t": "Consejero/a de Middle School",
+      "of": "c1f784da",
+      "at": [
+        "providence-day:staff.people[5].role",
+        "charlotte-country-day:staff.people[31].role"
+      ]
+    },
+    {
+      "t": "Especialista en aprendizaje de Upper School",
+      "of": "3464be0e",
+      "at": [
+        "providence-day:staff.people[6].role",
+        "providence-day:staff.people[7].role",
+        "cannon:staff.people[3].role"
+      ]
+    },
+    {
+      "t": "Consejero/a de Upper School",
+      "of": "9b93583f",
+      "at": [
+        "providence-day:staff.people[8].role",
+        "providence-day:staff.people[9].role",
+        "charlotte-country-day:staff.people[33].role",
+        "cannon:staff.people[10].role",
+        "cannon:staff.people[11].role"
+      ]
+    },
+    {
+      "t": "Enlace de Student Services (Student Services Liaison)",
+      "of": "fed025bf",
+      "at": [
+        "providence-day:staff.people[10].role"
+      ]
+    },
+    {
+      "t": "Enfermero/a de la Health Room (RN)",
+      "of": "04b1370a",
+      "at": [
+        "providence-day:staff.people[12].role",
+        "providence-day:staff.people[13].role"
+      ]
+    },
+    {
+      "t": "Enfermero/a de Extended Day",
+      "of": "125e418b",
+      "at": [
+        "providence-day:staff.people[14].role"
+      ]
+    },
+    {
+      "t": "Para empezar, comuníquese con el/la especialista en aprendizaje de la división de su hijo.",
+      "of": "0595829e",
+      "at": [
+        "providence-day:staff.note.strong"
+      ]
+    },
+    {
+      "t": "Las tutorías de verano se pueden organizar a través del/de la Coordinador/a de Tutorías y Servicios Relacionados.",
+      "of": "42b17ad6",
+      "at": [
+        "providence-day:staff.note.muted"
+      ]
+    },
+    {
+      "t": "Doce preguntas para llevar a la visita, sobre lo que el sitio de la escuela deja sin responder: planes anteriores, evaluaciones, costos, terapia más allá de Lower School y apoyo durante la jornada escolar.",
+      "of": "9c3983e2",
+      "at": [
+        "providence-day:ask.headline"
+      ]
+    },
+    {
+      "t": "¿Cómo tratan un plan 504 o un IEP de una escuela anterior, y quién decide qué apoyo recibe mi hijo?",
+      "of": "6b2eb71e",
+      "at": [
+        "providence-day:ask.questions[0]"
+      ]
+    },
+    {
+      "t": "¿Qué documentos debemos enviar sobre un diagnóstico o una evaluación, y deben ir con la solicitud o después de la inscripción?",
+      "of": "8e55a8c7",
+      "at": [
+        "providence-day:ask.questions[1]"
+      ]
+    },
+    {
+      "t": "¿Quién realiza las evaluaciones psicoeducativas? ¿Tienen una lista de evaluadores externos?",
+      "of": "6520b2d8",
+      "at": [
+        "providence-day:ask.questions[2]"
+      ]
+    },
+    {
+      "t": "¿Cuánto cuesta el PD Tutoring Program, y cuánto cuestan las sesiones de terapia del habla y ocupacional?",
+      "of": "47e6371b",
+      "at": [
+        "providence-day:ask.questions[3]"
+      ]
+    },
+    {
+      "t": "¿Pueden los estudiantes de Middle School y Upper School ver al terapeuta del habla o al ocupacional en el campus?",
+      "of": "7c8ae6a7",
+      "at": [
+        "providence-day:ask.questions[4]"
+      ]
+    },
+    {
+      "t": "¿Hay alguna intervención en lectura o matemáticas más allá del currículo del aula?",
+      "of": "6c893ac5",
+      "at": [
+        "providence-day:ask.questions[5]"
+      ]
+    },
+    {
+      "t": "¿Hay coaching de funciones ejecutivas o un período de apoyo durante la jornada escolar?",
+      "of": "224ccc3a",
+      "at": [
+        "providence-day:ask.questions[6]"
+      ]
+    },
+    {
+      "t": "¿Quién presenta las solicitudes de adaptaciones ante College Board y ACT?",
+      "of": "3e51a21b",
+      "at": [
+        "providence-day:ask.questions[7]"
+      ]
+    },
+    {
+      "t": "¿Hay un psicólogo escolar?",
+      "of": "1f66e227",
+      "at": [
+        "providence-day:ask.questions[8]",
+        "charlotte-catholic:ask.questions[7]"
+      ]
+    },
+    {
+      "t": "¿Qué recursos para crisis comparten con las familias?",
+      "of": "3e115188",
+      "at": [
+        "providence-day:ask.questions[9]"
+      ]
+    },
+    {
+      "t": "¿Se ofrece algún apoyo en inglés (ESL)?",
+      "of": "4d801524",
+      "at": [
+        "providence-day:ask.questions[10]",
+        "charlotte-catholic:ask.questions[11]",
+        "cannon:ask.questions[7]",
+        "davidson-day:ask.questions[8]"
+      ]
+    },
+    {
+      "t": "¿Hay apoyo para estudiantes dotados?",
+      "of": "666ca8d5",
+      "at": [
+        "providence-day:ask.questions[11]"
+      ]
+    },
+    {
+      "t": "7 de diciembre de 2026",
+      "of": "271bac65",
+      "at": [
+        "providence-day:ask.asOf"
+      ]
+    },
+    {
       "t": "Charlotte Catholic tiene dos programas: el Academic Achievement Program, antes llamado Learning Support Program, para estudiantes con un diagnóstico DSM emitido por un psicólogo, y el Options/Pathways Program, “diseñado específicamente para estudiantes con discapacidades del desarrollo”.",
       "of": "4bfa9727",
       "at": [
@@ -213,43 +1260,10 @@
       ]
     },
     {
-      "t": "Apoyo académico y de aprendizaje",
-      "of": "b050d84b",
-      "at": [
-        "charlotte-catholic:services.groups[0].name",
-        "charlotte-country-day:services.groups[0].name",
-        "cannon:services.groups[0].name",
-        "davidson-day:services.groups[0].name",
-        "hickory-grove-christian:services.groups[0].name"
-      ]
-    },
-    {
-      "t": "Maestros especializados",
-      "of": "04298f91",
-      "at": [
-        "charlotte-catholic:services.groups[0].rows[0].service",
-        "charlotte-country-day:services.groups[0].rows[0].service",
-        "cannon:services.groups[0].rows[0].service",
-        "davidson-day:services.groups[0].rows[0].service",
-        "hickory-grove-christian:services.groups[0].rows[0].service"
-      ]
-    },
-    {
       "t": "Tres docentes del Academic Achievement Program, uno para 9.º grado, otro para 10.º grado y otro para 11.º y 12.º grado, además de un/a coordinador/a de pruebas y un/a supervisor/a de pruebas. El Options/Pathways Program tiene sus propios codirectores y personal.",
       "of": "4ea05c70",
       "at": [
         "charlotte-catholic:services.groups[0].rows[0].detail"
-      ]
-    },
-    {
-      "t": "Intervención en lectura",
-      "of": "18b7d3f0",
-      "at": [
-        "charlotte-catholic:services.groups[0].rows[1].service",
-        "charlotte-country-day:services.groups[0].rows[1].service",
-        "cannon:services.groups[0].rows[1].service",
-        "davidson-day:services.groups[0].rows[1].service",
-        "hickory-grove-christian:services.groups[0].rows[1].service"
       ]
     },
     {
@@ -260,31 +1274,10 @@
       ]
     },
     {
-      "t": "Intervención en matemáticas",
-      "of": "9fc9f294",
-      "at": [
-        "charlotte-catholic:services.groups[0].rows[2].service",
-        "charlotte-country-day:services.groups[0].rows[2].service",
-        "cannon:services.groups[0].rows[2].service",
-        "davidson-day:services.groups[0].rows[2].service",
-        "hickory-grove-christian:services.groups[0].rows[2].service"
-      ]
-    },
-    {
       "t": "No se describe intervención en matemáticas para los estudiantes de Academic Achievement. Los estudiantes del Options Program cursan matemáticas para la vida diaria.",
       "of": "88154ecb",
       "at": [
         "charlotte-catholic:services.groups[0].rows[2].detail"
-      ]
-    },
-    {
-      "t": "Instrucción 1:1 / en grupos pequeños",
-      "of": "c8ed8f2d",
-      "at": [
-        "charlotte-catholic:services.groups[0].rows[3].service",
-        "charlotte-country-day:services.groups[0].rows[3].service",
-        "cannon:services.groups[0].rows[3].service",
-        "davidson-day:services.groups[0].rows[3].service"
       ]
     },
     {
@@ -295,31 +1288,10 @@
       ]
     },
     {
-      "t": "Coaching de funciones ejecutivas",
-      "of": "7e3c07fa",
-      "at": [
-        "charlotte-catholic:services.groups[0].rows[4].service",
-        "charlotte-country-day:services.groups[0].rows[4].service",
-        "cannon:services.groups[0].rows[5].service",
-        "davidson-day:services.groups[0].rows[5].service",
-        "hickory-grove-christian:services.groups[0].rows[5].service"
-      ]
-    },
-    {
       "t": "El curso Academic Skills enseña “estrategias de funciones ejecutivas y autodefensa junto con lecciones que desarrollan hábitos de trabajo independiente y una gestión eficaz del tiempo y habilidades de organización”.",
       "of": "f75783e1",
       "at": [
         "charlotte-catholic:services.groups[0].rows[4].detail"
-      ]
-    },
-    {
-      "t": "Clase de apoyo al aprendizaje",
-      "of": "fd470495",
-      "at": [
-        "charlotte-catholic:services.groups[0].rows[5].service",
-        "charlotte-country-day:services.groups[0].rows[5].service",
-        "cannon:services.groups[0].rows[6].service",
-        "davidson-day:services.groups[0].rows[6].service"
       ]
     },
     {
@@ -330,31 +1302,10 @@
       ]
     },
     {
-      "t": "Adaptaciones y plan de aprendizaje",
-      "of": "c65478ab",
-      "at": [
-        "charlotte-catholic:services.groups[0].rows[6].service",
-        "charlotte-country-day:services.groups[0].rows[6].service",
-        "cannon:services.groups[0].rows[7].service",
-        "davidson-day:services.groups[0].rows[7].service"
-      ]
-    },
-    {
       "t": "Entre los objetivos del programa figura “identificar, ofrecer y evaluar adaptaciones e intervenciones”, y las adaptaciones aprobadas se registran en un “Student Accommodation Plan”.",
       "of": "f74d7515",
       "at": [
         "charlotte-catholic:services.groups[0].rows[6].detail"
-      ]
-    },
-    {
-      "t": "Instrucción especialmente diseñada",
-      "of": "0add9126",
-      "at": [
-        "charlotte-catholic:services.groups[0].rows[7].service",
-        "charlotte-country-day:services.groups[0].rows[7].service",
-        "cannon:services.groups[0].rows[8].service",
-        "davidson-day:services.groups[0].rows[8].service",
-        "hickory-grove-christian:services.groups[0].rows[8].service"
       ]
     },
     {
@@ -365,32 +1316,10 @@
       ]
     },
     {
-      "t": "Programa independiente / aula separada",
-      "of": "2586e367",
-      "at": [
-        "charlotte-catholic:services.groups[0].rows[8].service",
-        "charlotte-country-day:services.groups[0].rows[8].service",
-        "cannon:services.groups[0].rows[9].service",
-        "davidson-day:services.groups[0].rows[9].service",
-        "hickory-grove-christian:services.groups[0].rows[9].service"
-      ]
-    },
-    {
       "t": "Solo en el Options Program, para estudiantes con discapacidades del desarrollo. La matrícula 2026-27 es de $24,077 con la tarifa de comunidad y de $18,345 con la tarifa católica participante, en lugar de las tarifas estándar de $21,562 y $15,041. Los graduados reciben un Certificate of Achievement, y el Pathways Program extiende el apoyo dos años más allá de la escuela secundaria.",
       "of": "ddf2071f",
       "at": [
         "charlotte-catholic:services.groups[0].rows[8].detail"
-      ]
-    },
-    {
-      "t": "Dotados / avanzados",
-      "of": "2de5aed3",
-      "at": [
-        "charlotte-catholic:services.groups[0].rows[9].service",
-        "charlotte-country-day:services.groups[0].rows[9].service",
-        "cannon:services.groups[0].rows[10].service",
-        "davidson-day:services.groups[0].rows[10].service",
-        "hickory-grove-christian:services.groups[0].rows[10].service"
       ]
     },
     {
@@ -401,92 +1330,10 @@
       ]
     },
     {
-      "t": "Documentación de elegibilidad",
-      "of": "4702441c",
-      "at": [
-        "charlotte-catholic:services.groups[0].rows[10].service",
-        "charlotte-country-day:services.groups[0].rows[10].service",
-        "cannon:services.groups[0].rows[11].service",
-        "davidson-day:services.groups[0].rows[11].service",
-        "hickory-grove-christian:services.groups[0].rows[11].service"
-      ]
-    },
-    {
       "t": "Una evaluación psicoeducativa o neurológica con una antigüedad máxima de tres años y un diagnóstico DSM de un psicólogo, presentados con la solicitud del programa.",
       "of": "4638048e",
       "at": [
         "charlotte-catholic:services.groups[0].rows[10].detail"
-      ]
-    },
-    {
-      "t": "Terapias y servicios relacionados",
-      "of": "832d48e5",
-      "at": [
-        "charlotte-catholic:services.groups[1].name",
-        "charlotte-country-day:services.groups[1].name",
-        "cannon:services.groups[1].name",
-        "davidson-day:services.groups[1].name",
-        "hickory-grove-christian:services.groups[1].name"
-      ]
-    },
-    {
-      "t": "Terapia del habla y lenguaje",
-      "of": "b37d3705",
-      "at": [
-        "charlotte-catholic:services.groups[1].rows[0].service",
-        "charlotte-country-day:services.groups[1].rows[0].service",
-        "cannon:services.groups[1].rows[0].service",
-        "davidson-day:services.groups[1].rows[0].service",
-        "hickory-grove-christian:services.groups[1].rows[0].service"
-      ]
-    },
-    {
-      "t": "La escuela no la menciona.",
-      "of": "6bbf4ac9",
-      "at": [
-        "charlotte-catholic:services.groups[1].rows[0].detail",
-        "charlotte-catholic:services.groups[1].rows[1].detail",
-        "charlotte-catholic:services.groups[1].rows[2].detail",
-        "charlotte-country-day:services.groups[1].rows[2].detail",
-        "cannon:services.groups[1].rows[1].detail",
-        "cannon:services.groups[1].rows[2].detail",
-        "davidson-day:services.groups[1].rows[2].detail",
-        "hickory-grove-christian:services.groups[1].rows[0].detail",
-        "hickory-grove-christian:services.groups[1].rows[1].detail",
-        "hickory-grove-christian:services.groups[1].rows[2].detail"
-      ]
-    },
-    {
-      "t": "Terapia ocupacional",
-      "of": "e216f28e",
-      "at": [
-        "charlotte-catholic:services.groups[1].rows[1].service",
-        "charlotte-country-day:services.groups[1].rows[1].service",
-        "cannon:services.groups[1].rows[1].service",
-        "davidson-day:services.groups[1].rows[1].service",
-        "hickory-grove-christian:services.groups[1].rows[1].service"
-      ]
-    },
-    {
-      "t": "Fisioterapia",
-      "of": "2ab8c569",
-      "at": [
-        "charlotte-catholic:services.groups[1].rows[2].service",
-        "charlotte-country-day:services.groups[1].rows[2].service",
-        "cannon:services.groups[1].rows[2].service",
-        "davidson-day:services.groups[1].rows[2].service",
-        "hickory-grove-christian:services.groups[1].rows[2].service"
-      ]
-    },
-    {
-      "t": "Evaluación",
-      "of": "7f464e4f",
-      "at": [
-        "charlotte-catholic:services.groups[2].name",
-        "charlotte-country-day:services.groups[2].name",
-        "cannon:services.groups[2].name",
-        "davidson-day:services.groups[2].name",
-        "hickory-grove-christian:services.groups[2].name"
       ]
     },
     {
@@ -504,33 +1351,10 @@
       ]
     },
     {
-      "t": "Adaptaciones en las pruebas",
-      "of": "c0f1a794",
-      "at": [
-        "charlotte-catholic:services.groups[2].rows[1].service",
-        "charlotte-country-day:services.groups[2].rows[1].service",
-        "charlotte-country-day:testing.entries[5].title",
-        "cannon:services.groups[2].rows[1].service",
-        "davidson-day:services.groups[2].rows[1].service",
-        "hickory-grove-christian:services.groups[2].rows[0].service"
-      ]
-    },
-    {
       "t": "La Special Testing del SAT y del ACT se “administra directamente a través de Academic Achievement”. La escuela es centro nacional de examen del SAT, pero no del ACT.",
       "of": "6b7967fa",
       "at": [
         "charlotte-catholic:services.groups[2].rows[1].detail"
-      ]
-    },
-    {
-      "t": "Pruebas de ingreso",
-      "of": "3e1537ff",
-      "at": [
-        "charlotte-catholic:services.groups[2].rows[2].service",
-        "charlotte-country-day:services.groups[2].rows[2].service",
-        "cannon:services.groups[2].rows[2].service",
-        "davidson-day:services.groups[2].rows[2].service",
-        "hickory-grove-christian:services.groups[2].rows[1].service"
       ]
     },
     {
@@ -541,46 +1365,10 @@
       ]
     },
     {
-      "t": "Evaluación psicoeducativa",
-      "of": "69f00356",
-      "at": [
-        "charlotte-catholic:services.groups[2].rows[3].service",
-        "charlotte-catholic:testing.entries[1].title",
-        "charlotte-country-day:services.groups[2].rows[3].service",
-        "charlotte-country-day:testing.entries[3].title",
-        "cannon:services.groups[2].rows[3].service",
-        "davidson-day:services.groups[2].rows[3].service",
-        "davidson-day:testing.entries[2].title",
-        "hickory-grove-christian:services.groups[2].rows[2].service"
-      ]
-    },
-    {
       "t": "Se realiza fuera de la escuela. La escuela ofrece a las familias una lista de 12 evaluadores, pero no los respalda.",
       "of": "f54fc9ec",
       "at": [
         "charlotte-catholic:services.groups[2].rows[3].detail"
-      ]
-    },
-    {
-      "t": "Bienestar y salud",
-      "of": "92456e4a",
-      "at": [
-        "charlotte-catholic:services.groups[3].name",
-        "charlotte-country-day:services.groups[3].name",
-        "cannon:services.groups[3].name",
-        "davidson-day:services.groups[3].name",
-        "hickory-grove-christian:services.groups[3].name"
-      ]
-    },
-    {
-      "t": "Consejería y apoyo emocional",
-      "of": "0613b801",
-      "at": [
-        "charlotte-catholic:services.groups[3].rows[0].service",
-        "charlotte-country-day:services.groups[3].rows[0].service",
-        "cannon:services.groups[3].rows[0].service",
-        "davidson-day:services.groups[3].rows[0].service",
-        "hickory-grove-christian:services.groups[3].rows[0].service"
       ]
     },
     {
@@ -591,32 +1379,10 @@
       ]
     },
     {
-      "t": "Intervención emocional y conductual",
-      "of": "a9f79269",
-      "at": [
-        "charlotte-catholic:services.groups[3].rows[1].service",
-        "charlotte-country-day:services.groups[3].rows[1].service",
-        "cannon:services.groups[3].rows[1].service",
-        "davidson-day:services.groups[3].rows[2].service",
-        "hickory-grove-christian:services.groups[3].rows[1].service"
-      ]
-    },
-    {
       "t": "Un/a especialista en intervención en salud mental brinda “orientación a corto plazo en profundidad” a los estudiantes derivados por sus consejeros.",
       "of": "1fcc9f4c",
       "at": [
         "charlotte-catholic:services.groups[3].rows[1].detail"
-      ]
-    },
-    {
-      "t": "Recursos para crisis",
-      "of": "e074ef65",
-      "at": [
-        "charlotte-catholic:services.groups[3].rows[2].service",
-        "charlotte-country-day:services.groups[3].rows[2].service",
-        "cannon:services.groups[3].rows[2].service",
-        "davidson-day:services.groups[3].rows[3].service",
-        "hickory-grove-christian:services.groups[3].rows[2].service"
       ]
     },
     {
@@ -627,39 +1393,6 @@
       ]
     },
     {
-      "t": "Psicólogo/a escolar",
-      "of": "61585e81",
-      "at": [
-        "charlotte-catholic:services.groups[3].rows[3].service",
-        "charlotte-country-day:services.groups[3].rows[3].service",
-        "cannon:services.groups[3].rows[3].service",
-        "davidson-day:services.groups[3].rows[4].service",
-        "hickory-grove-christian:services.groups[3].rows[3].service"
-      ]
-    },
-    {
-      "t": "No se nombra a nadie.",
-      "of": "59c2d1bc",
-      "at": [
-        "charlotte-catholic:services.groups[3].rows[3].detail",
-        "cannon:services.groups[3].rows[3].detail",
-        "davidson-day:services.groups[3].rows[4].detail",
-        "hickory-grove-christian:services.groups[3].rows[3].detail",
-        "hickory-grove-christian:services.groups[3].rows[4].detail"
-      ]
-    },
-    {
-      "t": "Enfermero/a escolar",
-      "of": "cf02f710",
-      "at": [
-        "charlotte-catholic:services.groups[3].rows[4].service",
-        "charlotte-country-day:services.groups[3].rows[4].service",
-        "cannon:services.groups[3].rows[4].service",
-        "davidson-day:services.groups[3].rows[5].service",
-        "hickory-grove-christian:services.groups[3].rows[4].service"
-      ]
-    },
-    {
       "t": "Un/a enfermero/a principal, que dirige los servicios de salud estudiantil de las escuelas MACS, y dos miembros del personal de salud.",
       "of": "25ca0994",
       "at": [
@@ -667,72 +1400,10 @@
       ]
     },
     {
-      "t": "Idioma",
-      "of": "9a73db9b",
-      "at": [
-        "charlotte-catholic:services.groups[4].name",
-        "charlotte-country-day:services.groups[4].name",
-        "cannon:services.groups[4].name",
-        "davidson-day:services.groups[4].name",
-        "hickory-grove-christian:services.groups[4].name"
-      ]
-    },
-    {
-      "t": "ESL / apoyo en inglés",
-      "of": "ffd3df8c",
-      "at": [
-        "charlotte-catholic:services.groups[4].rows[0].service",
-        "charlotte-country-day:services.groups[4].rows[0].service",
-        "cannon:services.groups[4].rows[0].service",
-        "davidson-day:services.groups[4].rows[0].service",
-        "hickory-grove-christian:services.groups[4].rows[0].service"
-      ]
-    },
-    {
-      "t": "No se describe en las páginas de la escuela.",
-      "of": "8920b8b7",
-      "at": [
-        "charlotte-catholic:services.groups[4].rows[0].detail"
-      ]
-    },
-    {
       "t": "Las páginas de la escuela no incluyen terapia del habla y el lenguaje, ocupacional ni física. La terapia ocupacional y la física aparecen solo como términos en el glosario de Academic Achievement.",
       "of": "95e3407e",
       "at": [
         "charlotte-catholic:therapy.headline"
-      ]
-    },
-    {
-      "t": "Habla y lenguaje",
-      "of": "d9f2c22c",
-      "at": [
-        "charlotte-catholic:therapy.items[0].name",
-        "charlotte-country-day:therapy.items[0].name",
-        "cannon:therapy.items[0].name",
-        "davidson-day:therapy.items[0].name",
-        "hickory-grove-christian:therapy.items[0].name"
-      ]
-    },
-    {
-      "t": "Ocupacional",
-      "of": "a971a0b7",
-      "at": [
-        "charlotte-catholic:therapy.items[1].name",
-        "charlotte-country-day:therapy.items[1].name",
-        "cannon:therapy.items[1].name",
-        "davidson-day:therapy.items[1].name",
-        "hickory-grove-christian:therapy.items[1].name"
-      ]
-    },
-    {
-      "t": "Física",
-      "of": "d7c1ee80",
-      "at": [
-        "charlotte-catholic:therapy.items[2].name",
-        "charlotte-country-day:therapy.items[2].name",
-        "cannon:therapy.items[2].name",
-        "davidson-day:therapy.items[2].name",
-        "hickory-grove-christian:therapy.items[2].name"
       ]
     },
     {
@@ -1022,13 +1693,6 @@
       ]
     },
     {
-      "t": "¿Hay un psicólogo escolar?",
-      "of": "1f66e227",
-      "at": [
-        "charlotte-catholic:ask.questions[7]"
-      ]
-    },
-    {
       "t": "¿Hay un proceso de detección para un estudiante que tiene dificultades pero no tiene diagnóstico?",
       "of": "ca7c90fa",
       "at": [
@@ -1047,15 +1711,6 @@
       "of": "480f07ad",
       "at": [
         "charlotte-catholic:ask.questions[10]"
-      ]
-    },
-    {
-      "t": "¿Se ofrece algún apoyo en inglés (ESL)?",
-      "of": "4d801524",
-      "at": [
-        "charlotte-catholic:ask.questions[11]",
-        "cannon:ask.questions[7]",
-        "davidson-day:ask.questions[8]"
       ]
     },
     {
@@ -1126,15 +1781,6 @@
       "of": "372507eb",
       "at": [
         "charlotte-country-day:stats[2].note"
-      ]
-    },
-    {
-      "t": "consejeros escolares",
-      "of": "83d116a4",
-      "at": [
-        "charlotte-country-day:stats[3].label",
-        "cannon:stats[3].label",
-        "davidson-day:stats[3].label"
       ]
     },
     {
@@ -1673,14 +2319,6 @@
       ]
     },
     {
-      "t": "Consejero/a de Lower School",
-      "of": "cca1ced8",
-      "at": [
-        "charlotte-country-day:staff.people[29].role",
-        "davidson-day:staff.people[14].role"
-      ]
-    },
-    {
       "t": "Director/a de Orientación de Middle School",
       "of": "f407e15e",
       "at": [
@@ -1688,26 +2326,10 @@
       ]
     },
     {
-      "t": "Consejero/a de Middle School",
-      "of": "c1f784da",
-      "at": [
-        "charlotte-country-day:staff.people[31].role"
-      ]
-    },
-    {
       "t": "Director/a de Orientación de Upper School",
       "of": "ec9d7943",
       "at": [
         "charlotte-country-day:staff.people[32].role"
-      ]
-    },
-    {
-      "t": "Consejero/a de Upper School",
-      "of": "9b93583f",
-      "at": [
-        "charlotte-country-day:staff.people[33].role",
-        "cannon:staff.people[10].role",
-        "cannon:staff.people[11].role"
       ]
     },
     {
@@ -2312,13 +2934,6 @@
       ]
     },
     {
-      "t": "Especialista en aprendizaje de Lower School",
-      "of": "28342de9",
-      "at": [
-        "cannon:staff.people[0].role"
-      ]
-    },
-    {
       "t": "Especialista en intervención lectora de Lower School",
       "of": "b69d4dbd",
       "at": [
@@ -2330,13 +2945,6 @@
       "of": "8fef66e3",
       "at": [
         "cannon:staff.people[2].role"
-      ]
-    },
-    {
-      "t": "Especialista en aprendizaje de Upper School",
-      "of": "3464be0e",
-      "at": [
-        "cannon:staff.people[3].role"
       ]
     },
     {

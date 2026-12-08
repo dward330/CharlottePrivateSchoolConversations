@@ -1031,7 +1031,7 @@ export const providenceDay: CollegeSupportProgram = {
       },
       {
         label: 'Where it stops',
-        text: 'This is a **consultative** model. It is not a set program for students with learning differences. No LD track, resource room or accommodations course is published. On-site occupational therapy exists, but speech-language services are not published.',
+        text: 'This is a **consultative** model. It is not a set program for students with learning differences. No LD track, resource room or accommodations course is published. Speech-language and occupational therapy run on campus for Lower School students, paid to the provider.',
       },
     ],
     middle: [
@@ -1051,7 +1051,7 @@ export const providenceDay: CollegeSupportProgram = {
     flags: [
       {
         kind: 'verify',
-        text: 'The Upper School page (read 2026-12-03) names the counselors and learning specialists. The role wording (“successful learners and self-advocates”, “resource consultants”) came from the Student Services page, which the 2026 site rebuild removed with no replacement.',
+        text: 'The Upper School page (read 2026-12-03) names the counselors and learning specialists. The role wording (“successful learners and self-advocates”, “resource consultant”) is on the Student Services page, which the 2026 rebuild moved to /around-campus/student-services (re-read 2026-12-07).',
       },
       {
         kind: 'gap',
@@ -1061,6 +1061,7 @@ export const providenceDay: CollegeSupportProgram = {
     sources: [
       { label: 'providenceday.org — 2026–27 profile (Class of 2026 test scores, Class of 2027 quintiles, no-rank policy)', url: PROFILE_2627 },
       { label: 'Upper School — counselors and learning specialists (staff list)', url: 'https://www.providenceday.org/academics/upper-school' },
+      { label: 'Student Services — Learning Specialists and therapy', url: 'https://www.providenceday.org/around-campus/student-services' },
       { label: 'College Acceptances (breadth of destinations)', url: ACCEPTANCES },
     ],
   },
@@ -1101,7 +1102,7 @@ export const providenceDay: CollegeSupportProgram = {
       'Is every application read before submission, and do you have a stated Early Decision / Early Action strategy?',
       'What is your position on test-optional, and what share of last year’s class actually submitted scores?',
       'Five counselors share 179 seniors — does each student keep the same counselor from 9th grade to graduation?',
-      'How are testing accommodations documented for College Board and ACT, how many Upper School students hold them, and is occupational therapy billed directly to families?',
+      'How are testing accommodations documented for College Board and ACT, and how many Upper School students hold them?',
       'How many students are enrolled in the Entrepreneurial Studies Diploma, and has anyone completed it yet?',
       'Your profile names 30 AP courses, but AP German, AP Business with Personal Finance and AP Music Theory have no row in its May 2026 score table. Are all three running this year?',
       'Your 2026–27 profile lists French 8 and Latin 6, but the 2026–27 Course of Study does not. Are they offered this year?',

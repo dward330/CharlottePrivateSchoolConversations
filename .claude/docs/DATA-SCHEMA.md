@@ -7,7 +7,7 @@
 Every level and category of school data this app presents, derived from the code that
 defines it. This is the answer to "what do we hold on a school, and where does it live?"
 
-**13 schools × 14 research areas**, 604 ingested research documents.
+**13 schools × 14 research areas**, 606 ingested research documents.
 
 This file is **generated**. Adding a research area, a card, or a Compare row updates it
 on the next `npm run schema`; `npm run check:schema` fails the build if it has drifted,
@@ -60,7 +60,7 @@ exists yet and **the section does not render at all** for that school.
 | Admissions | `admissions` | — | — | — | 2 | 3 | 2 | 2 | 2 | — | — | 4 | 3 | 2 |
 | Course Offerings | `course-offerings` | 2 | 2 | 2 | 2 | 2 | 2 | 1 | 4 | 2 | 1 | 3 | 4 | 2 |
 | Global Exposure | `international-travel` | 2 | — | — | 2 | 2 | 2 | — | — | 2 | — | — | 7 | — |
-| Learning Support & Student Services | `learning-support` | 2 | — | 2 | — | 2 | — | — | — | 2 | — | 1 | — | — |
+| Learning Support & Student Services | `learning-support` | 2 | — | 2 | — | 2 | — | — | — | 2 | — | 1 | 2 | — |
 | Faith & Spiritual Life | `faith-spiritual-life` | — | 2 | 2 | 2 | — | — | — | 2 | — | — | 2 | — | 2 |
 | Student Clubs | `student-clubs` | 11 | 2 | 2 | 10 | 12 | 9 | 3 | 6 | 11 | 2 | 1 | 10 | 4 |
 | The Arts | `the-arts` | 9 | 2 | 1 | 9 | 9 | 7 | 2 | 8 | 7 | 1 | 3 | 8 | 2 |
@@ -105,7 +105,7 @@ research dossier folds in behind a structured card.
 
 | Card key | Label | Schools | Distinct subtopic phrasings |
 |---|---|--:|--:|
-| `redesign-research` | Learning Support Research (2026) | 5/13 | 2 |
+| `redesign-research` | Learning Support Research (2026) | 6/13 | 2 |
 
 ### Faith & Spiritual Life `faith-spiritual-life`
 
@@ -1125,7 +1125,7 @@ therapist the school names) render the same name / role / mailto row. The `email
 comes only from the school's own directory, never from a name pattern. A person on
 the Therapy card goes in `therapy.people`, not only in `therapy.note`.
 
-**Schools with data:** 5/13 — absent: `carmel-christian`, `charlotte-christian`, `charlotte-latin`, `charlotte-prep`, `covenant-day`, `gaston-day`, `providence-day`, `trinity-episcopal`
+**Schools with data:** 6/13 — absent: `carmel-christian`, `charlotte-christian`, `charlotte-latin`, `charlotte-prep`, `covenant-day`, `gaston-day`, `trinity-episcopal`
 
 <details><summary>Types defined in <code>learningSupport.ts</code> (14)</summary>
 

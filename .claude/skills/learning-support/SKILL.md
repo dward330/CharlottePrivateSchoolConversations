@@ -159,9 +159,9 @@ beside percentages**:
 **The bar is the thinnest shipped school, computed rather than remembered.** At run
 time, count the published service rows (any rendered code except `NS`; `EXCLUDED` is not
 rendered) in **every** file in `src/data/learningSupport/`, and take the **lowest**. Name
-that school in the verdict. Do not trust a number written here. As of 2026-10-25 the
-thinnest is Hickory Grove, 14 published of 23 rendered rows (+1 EXCLUDED), 9 staff; the
-richest is Charlotte Country Day, 18 of 24, 40 staff. So test 3 needs 7. The bar does not rise just because a richer
+that school in the verdict. Do not trust a number written here. As of 2026-12-07 the
+thinnest is Providence Day, 10 published of 24 rendered rows, 15 staff; the
+richest is Charlotte Country Day, 18 of 24, 40 staff. So test 3 needs 5. The bar does not rise just because a richer
 school ships, and it falls if a thinner one does.
 The verdict:
 
