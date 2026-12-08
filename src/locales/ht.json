@@ -157,13 +157,19 @@
       "academicSupport": "Sipò akademik",
       "testingEvaluation": "Tès ak evalyasyon",
       "therapy": "Terapi",
-      "wellnessHealth": "Byennèt ak sante"
+      "wellnessHealth": "Byennèt ak sante",
+      "keyDates": "Dat kle · antre {{cycle}}",
+      "applyCosts": "Konbyen sa koute pou aplike",
+      "admTesting": "Tès",
+      "visitReferences": "Vizit, entèvyou ak referans",
+      "priority": "Priyorite"
     },
     "qual": {
       "minimum": "Omwen",
       "range": "Ranje pibliye",
       "official": "Lis ofisyèl",
-      "scope": "Nòt sou pòte"
+      "scope": "Nòt sou pòte",
+      "school": "Sa lekòl la di"
     },
     "qualAria": "{{value}} — sa chif sa a konte pou {{school}}",
     "cupTipKind": "Sa li ye",
@@ -323,7 +329,12 @@
       "note_sample": "Lis nou an se yon echantiyon nan katalòg konplè lekòl la, kidonk yo ka ofri yon kalite kan menm si li pa parèt la a. Tcheke sit lekòl la pou lis aktyèl la.",
       "note_archive": "Dapre katalòg kan 2023 lekòl la, dènye a li pibliye ouvètman. Tcheke sit lekòl la pou lis aktyèl la.",
       "note_sportsOnly": "Òf ete lekòl sa a se kan espò pwòp antrenè li yo dirije."
-    }
+    },
+    "noTk": "Pa gen TK",
+    "noTkTip": "{{school}} pa gen klas TK oswa JK, kidonk ranje sa a pa aplike.",
+    "admKeyGap": "<gap>Pa endike</gap>: nou pa jwenn li sou paj piblik lekòl la, sa pa vle di li pa obligatwa. Dat yo se pou sik antre {{cycle}} la, sòf si yon frè make {{prior}}; yon dat ki pa gen ane se yon dat lekòl la enprime menm jan chak ane.",
+    "admKeyTerms": "<b>CAIS</b>: gwoup Charlotte Area Independent Schools, kote lekòl manm yo pataje tès kindergarten atravè yon sèl ekip sikològ. <b>ISEE</b>: yon tès antre lekòl prive komen pou klas 2–12.",
+    "footnoteNoTk": "“Pa gen TK” make yon ranje sou ane anvan kindergarten, pou yon lekòl kote klas ki pi piti a se kindergarten. TK oswa JK se ane anvan kindergarten; TK Charlotte Latin se pou timoun ki fèk gen senk an."
   },
   "school": {
     "allSchools": "← Tout lekòl",

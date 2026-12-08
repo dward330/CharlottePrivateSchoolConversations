@@ -169,7 +169,7 @@ function groupLabel(t: TFunction, group: NonNullable<ValueMetric['group']>): str
     // Admissions (plan `admissionscompare`). The cycle year is data, the
     // heading chrome, so a new cycle never touches the catalogs.
     case 'keyDates':
-      return t('compare.groups.keyDates', { cycle: ADMISSIONS_COMPARE_CYCLE })
+      return t('compare.groups.keyDates', { cycle: isolateFigures(ADMISSIONS_COMPARE_CYCLE) })
     case 'applyCosts':
       return t('compare.groups.applyCosts')
     case 'admTesting':
@@ -949,7 +949,10 @@ export function Compare({ topic, schools }: Props) {
         <p className="table-note">
           <Trans
             i18nKey="compare.admKeyGap"
-            values={{ cycle: ADMISSIONS_COMPARE_CYCLE, prior: priorCycle(ADMISSIONS_COMPARE_CYCLE) }}
+            values={{
+              cycle: isolateFigures(ADMISSIONS_COMPARE_CYCLE),
+              prior: isolateFigures(priorCycle(ADMISSIONS_COMPARE_CYCLE)),
+            }}
             components={{ b: <strong />, gap: <span className="mark-gap" /> }}
           />{' '}
           <Trans i18nKey="compare.admKeyTerms" components={{ b: <strong /> }} />

@@ -157,13 +157,19 @@
       "academicSupport": "Supporto accademico",
       "testingEvaluation": "Test e valutazione",
       "therapy": "Terapie",
-      "wellnessHealth": "Benessere e salute"
+      "wellnessHealth": "Benessere e salute",
+      "keyDates": "Date chiave · ammissione {{cycle}}",
+      "applyCosts": "Quanto costa fare domanda",
+      "admTesting": "Test",
+      "visitReferences": "Visita, colloquio e referenze",
+      "priority": "Priorità"
     },
     "qual": {
       "minimum": "Almeno",
       "range": "Intervallo pubblicato",
       "official": "Elenco ufficiale",
-      "scope": "Nota sull’ambito"
+      "scope": "Nota sull’ambito",
+      "school": "Che cosa dice la scuola"
     },
     "qualAria": "{{value}} — che cosa conta questa cifra per {{school}}",
     "cupTipKind": "Che cos’è",
@@ -323,7 +329,12 @@
       "note_sample": "Il nostro elenco è un campione del catalogo completo della scuola, quindi un tipo di campo può essere offerto anche se non compare qui. Consulta il sito della scuola per l’elenco attuale.",
       "note_archive": "In base al catalogo dei campi 2023 della scuola, il più recente pubblicato apertamente. Consulta il sito della scuola per l’elenco attuale.",
       "note_sportsOnly": "L’offerta estiva di questa scuola consiste in campi sportivi guidati dai suoi stessi allenatori."
-    }
+    },
+    "noTk": "Nessuna TK",
+    "noTkTip": "{{school}} non ha una classe TK o JK, quindi questa riga non si applica.",
+    "admKeyGap": "<gap>Non indicato</gap>: non trovato sulle pagine pubbliche della scuola, il che non significa che non sia richiesto. Le date si riferiscono al ciclo di ammissione {{cycle}}, salvo una quota contrassegnata {{prior}}; una data senza anno è una data che la scuola indica uguale ogni anno.",
+    "admKeyTerms": "<b>CAIS</b>: il gruppo Charlotte Area Independent Schools, le cui scuole membri condividono i test per il kindergarten tramite un unico gruppo di psicologi. <b>ISEE</b>: un test d’ingresso comune delle scuole private per le classi 2–12.",
+    "footnoteNoTk": "“Nessuna TK” indica una riga sull’anno prima del kindergarten, per una scuola la cui classe più giovane è il kindergarten. TK o JK è l’anno prima del kindergarten; la TK di Charlotte Latin è per bambini che hanno appena compiuto cinque anni."
   },
   "school": {
     "allSchools": "← Tutte le scuole",
