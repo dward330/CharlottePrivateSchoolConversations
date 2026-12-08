@@ -1,11 +1,11 @@
 ---
 name: pdlearning
 title: Add Providence Day School to Learning Support & Student Services
-status: english-done
+status: implemented
 phases: 2
 created: 2026-12-07
 branch: feat/pdlearning
-prs: []
+prs: [571]
 ---
 
 # Add Providence Day School to Learning Support & Student Services
