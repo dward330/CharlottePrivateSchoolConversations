@@ -1,7 +1,7 @@
 ---
 name: lscompare
 title: Put Learning Support & Student Services on Compare — sixteen rows in five groups for the six schools that hold the area, which are the default selection, with no fee amounts
-status: in-progress
+status: english-done
 phases: 2
 created: 2026-12-07
 branch: feat/lscompare
@@ -661,3 +661,4 @@ coding rule for "contracted, on campus, family pays the provider" is a card-data
   - R6 `audit:mobile` cannot see Compare — rejected: measured by hand (above).
 - **Pass 2** (fix diff `1f59147f..cc025402`): 1 found, 1 confirmed, 0 rejected, 1 fixed, 0 declined.
   - #1 the R2 fix left the Charlotte Catholic tooltip excluding a listed counselor with no rule in the row note — fixed: the `ls-counselors` note now reads "School counselors the school lists. A wellness, chaplaincy or mental-health intervention role is not counted." (the plan table's draft note is superseded), and the tooltip says it is "a mental-health role this row does not count".
+- **Pass 3** (fix diff `cc025402..39f398be`): 0 found. Review closed; nothing fixed after pass 3.
