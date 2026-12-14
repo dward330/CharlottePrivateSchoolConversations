@@ -1,11 +1,11 @@
 ---
 name: addschoolglanceccd
 title: Build the School at a Glance research area, with Charlotte Country Day first — seven data-driven cards above Latest News, in the table of contents' top group, off Compare, counted in the area floor
-status: english-done
+status: implemented
 phases: 2
 created: 2026-12-14
 branch: feat/addschoolglanceccd
-prs: []
+prs: [582]
 ---
 
 # School at a Glance research area — Charlotte Country Day first
