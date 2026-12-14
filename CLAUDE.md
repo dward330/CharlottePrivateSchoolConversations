@@ -395,6 +395,25 @@ that fits none of the eleven is a new card and needs approval and a Claude Desig
 See [`src/data/faithLife/README.md`](src/data/faithLife/README.md) and
 [`.claude/skills/faith-life/SKILL.md`](.claude/skills/faith-life/SKILL.md).
 
+### School at a Glance research area — `/school-at-a-glance`
+
+**School at a Glance** (slug `school-at-a-glance`) holds a school's basic facts: size, class
+size, the faculty, who stays, accreditation and leadership, finances and history. It was the
+top idea from `/research-area-ideas` on 2026-12-14. The user approved its design the same day:
+the design project page *School at a Glance Section*, drawn from Charlotte Country Day, the
+first school. It sits **after the Welcome Video and before Latest News** (user, 2026-12-14), the
+one research area above the news. `/school-at-a-glance` researches each school in Claude in
+Chrome, scores a go / no-go and hands off to `/plan`; its first run builds the area.
+
+**Standing approval (user, 2026-12-14): "you are full in your approval to add different or
+more data points you want to touch on. Don't just confirm to what the design has."** The design
+shows what Country Day publishes, not a template. Each school's section carries every basic fact
+that school publishes, and a new cell, tile or card is added without asking per school. A new
+card or cell shape is still drawn in the design project first (the UX-design standard below).
+The approval covers this area only.
+
+See [`.claude/skills/school-at-a-glance/SKILL.md`](.claude/skills/school-at-a-glance/SKILL.md).
+
 ### Re-checking a school's website — `/site-recheck`
 
 **A school's site can move or change under the app, and no build gate can see it.** Every

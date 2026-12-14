@@ -7,7 +7,7 @@
 > materially changed gets recorded here **in the same PR that changes it** — see
 > [Maintaining this index](#maintaining) at the bottom.
 
-**19 active** · 0 retired · Last updated **2026-12-14**
+**20 active** · 0 retired · Last updated **2026-12-14**
 
 ---
 
@@ -29,6 +29,7 @@
 | 🧩 | [`learning-support`](#learning-support) | The school's own live site → two research passes → go/no-go → Learning Support plan | ❌ Never | — |
 | 🎧 | [`learning-support-episode`](#learning-support-episode) | One school's Learning Support → podcast | ❌ Generates files | Single |
 | ✝️ | [`faith-life`](#faith-life) | A faith-based school's own site → two research passes → go/no-go → Faith & Spiritual Life plan | ❌ Never | — |
+| 🏛️ | [`school-at-a-glance`](#school-at-a-glance) | The school's own live site → every basic fact (size, faculty, who stays, governance, finances, history) → go/no-go → School at a Glance plan | ❌ Never | — |
 | 🏆 | [`wells-fargo-cup`](#wells-fargo-cup) | Official Cup tables → go/no-go → next school's Cup card plan | ❌ Never | — |
 | 📣 | [`cup-episode`](#cup-episode) | One Cup division → podcast | ❌ Generates files | Single |
 | 💡 | [`episode-ideas`](#episode-ideas) | What should the show cover next? → ranked, de-duplicated episode ideas | ❌ Never | — |
@@ -659,6 +660,69 @@ the skill fetches the school's pages itself, in two passes.
 **Deliberately cannot:** edit app code, use third-party or church-site evidence, shorten
 or comment on a belief statement, add or rename a card without approval, or add the area
 to a school that is not faith-based.
+
+---
+
+<a id="school-at-a-glance"></a>
+
+## 🏛️ `school-at-a-glance`
+
+**Research a school's basic facts from its own website (size, class size, faculty, who
+stays, accreditation and leadership, finances, history), decide whether they make a
+healthy School at a Glance section, and hand a GO to `/plan`. The first run builds the area.**
+
+`.claude/skills/school-at-a-glance/SKILL.md` · added 2026-12-14
+
+Picked from `/research-area-ideas` (2026-12-14, the top-ranked idea, 12 of 13 schools) and
+designed first: the design project page *School at a Glance Section*, drawn from Charlotte
+Country Day and approved by the user the same day. Like `faith-life` and `learning-support`,
+there is no deep-research prompt: the skill reads the school's pages itself.
+
+| Step | What it does |
+|---|---|
+| **0** | Asks which school, confirms it by name and city, and picks the mode: **first school** (no area yet; Charlotte Country Day, whose plan builds the area) or **next school**. |
+| **1** | Next-school mode: reads the live card registry, data rules and every shipped school's file. |
+| **2** | Reads the school's site **in Claude in Chrome**, against a checklist of nine themes that is a starting point, never the limit. |
+| **3** | Writes `Official Site Research.md`: every fact quoted with its page, figures stated two ways, not found, LEADs. |
+| **4** | Re-verifies every figure the cards would print. |
+| **5** | Scores the cards with counts and gives a **GO / NO-GO**. |
+| **6** | One round of questions: proceed, and which figure to print when the school states one two ways. Never "may I add this data point". |
+| **7** | Draws any new card, cell kind or tile shape in the design project first, as a school variant page, and byte-verifies it. |
+| **8** | Invokes `/plan` with the brief. The first-build brief also carries the area's own build list. |
+
+> **⭐ Standing approval: more data points, not the design's data points (user,
+> 2026-12-14).** "You are full in your approval to add different or more data points you
+> want to touch on. Don't just confirm to what the design has." The design shows what
+> Country Day publishes; it is not a template or a ceiling. The skill adds a cell, tile,
+> entry or card for whatever a school publishes, without asking per school, and reports
+> what it added. Design-first still applies to a new shape (Step 7). The approval covers
+> this area only.
+
+> **📍 Placement (user, 2026-12-14):** after the Welcome Video and before Latest News, the
+> one research area above the news. The first build owns the side rail, chips, card links,
+> `openFromHash` and page-view guard work that this takes.
+
+> **🔑 Most roster sites need Chrome.** Nine of thirteen (every Finalsite school) answer a
+> scripted fetch with a Cloudflare challenge, so fetch agents come back empty. Read
+> `textContent` (Country Day's enrollment sits in a hidden "By the Numbers" tab).
+> `charlottecatholic.org` is not allowed in the extension; its own PDFs fetch.
+
+> **🔒 Official live pages only.** Never a third-party site, an archived page or a search
+> snippet: a snippet gave Davidson Day 545 students and 13 per class against a live 565
+> and 14.
+
+> **🚫 No comparisons, no student names.** A school's own "largest endowment in NC" or
+> "first NC school to offer the IB" is printed without the comparison. A history milestone
+> that names a former student is left out.
+
+> **📏 GO bar:** enrollment or a ratio published, an accreditor named, four cards with a
+> published figure, and (once schools have shipped) 60% of the thinnest shipped school's
+> card count, counted every run. An unpublished fact is a dashed NOT STATED chip; a card
+> that would be all chips is omitted.
+
+**Deliberately cannot:** edit app code, use non-official or archived evidence, print a LEAD,
+name a student, compare schools, build a new shape undesigned, or limit a school to the
+design's cells.
 
 ---
 

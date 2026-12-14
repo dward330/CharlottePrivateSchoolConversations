@@ -1,0 +1,317 @@
+---
+name: school-at-a-glance
+description: >
+  Build a school's School at a Glance research area (slug `school-at-a-glance`) from the
+  school's OWN live website: how big it is, class size, the faculty, who stays, who
+  accredits and runs it, its finances and its history. Asks which school if not given and
+  refuses a school that is not in the app. Reads every page that carries basic facts (in
+  Claude in Chrome, since most roster sites block scripted fetches), records every fact a
+  parent could check, re-verifies what the cards would print, scores a go / no-go and
+  hands off to /plan. The first run (Charlotte Country Day) builds the area itself. The
+  user gave STANDING approval (2026-12-14) to add different or more data points per school:
+  the skill adds whatever the school publishes, never just the design's cells. Use when the
+  user types /school-at-a-glance, or asks to "add School at a Glance for <school>", "do the
+  glance section for <school>", "add the next school to School at a Glance". This skill
+  writes ONLY source-material, a design page when a new shape is needed, and the plan (via
+  /plan), never app code.
+---
+
+# /school-at-a-glance — from a school's own website to a School at a Glance plan
+
+The first facts a parent asks for: how big the school is, how big a class is, who
+teaches, how many families stay, who accredits and runs it, how it is funded, and where
+it came from. The flow is **read the school's own site → record every basic fact → fold
+and re-verify → score → go / no-go → design any new shape → `/plan` → `/implement`**.
+
+**The approved design** is the design project page
+[*School at a Glance Section*](https://claude.ai/artifact/D5AVGBQ3UNbK1AgznrDZcd#page-School-at-a-Glance-Section)
+(`project/School at a Glance Section.dc.html`, published and byte-verified 2026-12-14,
+Charlotte Country Day). The user approved it the same day: "I love the design."
+
+## ⭐ The standing approval: more data points, not the design's data points
+
+The user, 2026-12-14: **"you are full in your approval to add different or more data
+points you want to touch on. Don't just confirm to what the design has."**
+
+So the design shows what Country Day publishes. It is **not** a template every school must
+fit, and it is **not** a ceiling. For every school:
+
+- **Hunt for every basic fact the school publishes**, using the checklist in Step 2 as a
+  starting point, never as the limit. Cannon prints its acreage, Gaston Day its founding
+  year, Charlotte Prep its share of faculty with advanced degrees, Hickory Grove a MAP
+  percentile, Charlotte Christian its net assets and debt by year. Each of those goes in.
+- **Add a cell, a stat tile, an entry or a whole card** for a data point the design has no
+  slot for, **without asking the user per school.** Say in the report what was added and
+  why a parent would want it.
+- **Design-first still applies** (the user's own HARD rule in `CLAUDE.md`). A new cell in
+  an existing card is data, because the cards draw their cells from the data file. A
+  **new card, a new kind of cell or a new tile shape** is drawn first in the design project
+  (Step 7) and built to that design. The approval removes the question, not the design step.
+- The approval covers **this area only**.
+
+## ⭐ Placement (user, 2026-12-14)
+
+School at a Glance sits **after the Welcome Video and before Latest News**, above every
+other research area. It is the one research area above the news. The first build owns
+that work: the section, the side rail, the area chips, card deep links (`#school-at-a-glance/<card>`),
+`openFromHash` and the page-view guard must all still hold. A later school needs nothing
+for this.
+
+## Hard constraints
+
+- **This skill writes no app code.** Its outputs are research records under
+  `source-material/school-at-a-glance/<slug>/`, a design page when Step 7 needs one, and a
+  `/plan` handoff.
+- **Official school sources only.** The school's own domain, and documents its own site
+  links as its own (a profile PDF, an annual report, a handbook, a Google Doc). A school run
+  by a larger body (a diocese, a church) may count that body's page when the school's site
+  links to it; say so. Niche, GreatSchools, Private School Review, Wikipedia, press and
+  forums are never evidence. A search snippet is never evidence either: a snippet showed
+  Davidson Day at 545 students and 13 per class while its live page said 565 and 14.
+- **Live pages only.** A Wayback copy or a prior-year document is a LEAD. Record it as
+  LEAD and print nothing from it.
+- **NOT STATED is a finding.** A basic fact the school does not publish (class size,
+  faculty degrees, tenure, an annual report) is a dashed NOT STATED chip on the card,
+  never a blank, a guess or a figure from elsewhere. It also becomes an Ask the School
+  question.
+- **Copy every figure char-for-char,** with its page. Never round, total or convert. A
+  school's own typo inside a quote stays, or the figure is paraphrased without quotes.
+- **No comparisons with other schools.** A school page says what this school does. A
+  school's own "largest endowment among independent schools in NC" or "first NC school to
+  offer the IB" is printed without the comparison ("an $86.8 million endowment", "began
+  offering the IB in 1992").
+- **No student is named,** anywhere: research records, the plan, a commit, a reply. A
+  history timeline that names a former student (Country Day's 1976 milestone) is left out
+  or described by role only. Staff and trustees are adults in adult roles and may be named.
+- **No personal staff detail.** A leader's published bio is fine; a staff member's family,
+  home or personal email is never recorded.
+- **The site is rated E for everyone** (user, 2026-11-27). Handbooks hold policy sections
+  this area never carries.
+- **Do not restate another area's figures.** Tuition and financial aid totals live in
+  Financial Aid & Tuition, test scores and college lists in College Support, bus fares in
+  After School, course counts in Course Offerings. Link to the area instead. If a figure
+  must appear in both, it must match, and the plan registers it in
+  `scripts/data_dependents.json`.
+- **Research bookkeeping is dev-only.** What a search returned, what could not be read,
+  how a count was made: `verify` notes, never parent-facing text.
+- **Plain language** (8th–10th grade), American spelling, whole-number percentages as the
+  school prints them.
+
+## Step 0 — which school, and which mode
+
+1. **Ask which school** if the user did not say. If it is not in `src/data/schools.json`,
+   adding the school is `/add-school`'s job; say so and stop.
+2. **Confirm the school by name and city** on its own pages. Same-name schools exist in
+   other states (Trinity Episcopal in Richmond is a high school).
+3. **Pick the mode:**
+   - **First school**: no `src/data/schoolGlance*` module exists yet. The plan builds the
+     area. Charlotte Country Day is the first school (the design was drawn from it, from
+     pages read 2026-12-14). Re-read every page anyway.
+   - **Next school**: the area exists. Read its live contract in Step 1.
+4. If the school already holds the area, say so and ask whether this is a refresh. If
+   `.claude/plans/INDEX.md` already has a plan for it, say so.
+
+## Step 1 — read the live contract (next-school mode)
+
+Read these every run. Never list cards, fields or keys from memory.
+
+- The area's data module and README under `src/data/` (the card registry, the types and
+  the data rules the first plan wrote).
+- **Every shipped school's data file** for the area. Note each one's card count and cell
+  count; Step 5 needs them.
+- `src/locales/en.json` → `cards.school-at-a-glance.*` and the area's chrome keys.
+- `.claude/docs/DATA-SCHEMA.md` for the area's section and any Compare rows.
+- The design project page above, and any school variant page beside it.
+
+## Step 2 — read the school's site
+
+**Use Claude in Chrome.** Nine of thirteen roster sites (every Finalsite school) answer a
+scripted fetch with a Cloudflare challenge, so WebFetch and fetch agents come back empty.
+Load the Chrome tools in one `ToolSearch` call, open a new tab, and close it at the end.
+Three habits from the first read:
+
+- Read **`textContent`**, not `innerText`: "By the Numbers" tabs, accordions and pop-up
+  tiles hold their figures in hidden markup (Country Day's enrollment sits in a hidden tab).
+- Strip URLs and `?=&` from what a script returns; the extension blocks a result holding a
+  query string. Keep each batch to one or two pages; a four-site batch timed out.
+- `charlottecatholic.org` is not allowed in the extension. Read Charlotte Catholic's own
+  PDFs (handbook, profile), which its Student Handbook page links, by fetch.
+
+**Map the site first:** the main navigation, the footer, `/sitemap.xml`, the About section
+and its children, the admissions FAQ, each division page, the leadership or trustees page,
+the history page, the giving or annual report page, and any "Fast Facts", "At a Glance" or
+"By the Numbers" block (often on the homepage or About page). Follow the school's own links
+to its profile PDF, annual report and handbook.
+
+**The checklist: start here, never stop here.**
+
+| Theme | Look for |
+|---|---|
+| Size | total enrollment and its year; enrollment by division; grades served; coed or single-sex; day or boarding; ZIP codes, counties or countries families come from |
+| Class size | student-to-teacher or student-to-faculty ratio (and what it counts); average class size, by division if given; class size ranges; caps |
+| Faculty | faculty count (and whether staff are included); share with advanced degrees, by division; doctorates; average tenure or years of experience; faculty from abroad |
+| Who stays | re-enrollment or retention rate and its year; retention by division; alumni count; families with more than one generation |
+| Accreditation & governance | accrediting bodies; memberships (kept apart from accreditation); how it is governed (own board, church ministry, diocese); Head of School and start date; board size and chairs; advisory boards |
+| Finances | endowment and its date; annual fund raised; capital campaign goal and total; net assets, debt, revenue and spending mix if an annual report gives them; the annual report link |
+| History | founding date and founders; moves, campuses opened, mergers, name changes; first graduating class; heads of school; milestones the school marks itself |
+| Campus basics | acreage, number of campuses, address; not construction plans, which are news |
+| Other headline figures | any figure the school leads with on its own homepage or At a Glance block that no other area holds (an academic percentile, a languages-spoken count, faculty awards) |
+
+Anything else the school publishes about itself as a basic fact goes in too. When a theme
+is not found, write what was looked at. "Not found in this read" is not "not published":
+before recording NOT STATED, check the About section, the FAQ, every division page and the
+profile PDF.
+
+## Step 3 — the research records
+
+Write `source-material/school-at-a-glance/<slug>/<School> - School at a Glance - Official Site Research.md`:
+
+- a provenance header (who, when, how: "read in Claude in Chrome on <date>");
+- per theme, every fact as a quote copied char-for-char, with its page URL;
+- **"Stated two ways"**: every figure the school prints differently on two of its pages
+  (Charlotte Prep: 440, 425 and "around 400" students; Covenant Day: 1,030 and "more than
+  1,050"; Cannon: "a dozen" and "14" bus routes). The live page that is most current wins,
+  and the disagreement becomes an Ask the School question and a dev-only `verify` note;
+- **"Not found"** per theme, with the pages checked;
+- **LEADs** (prior-year documents, snippets, flipbooks that would not read), marked not
+  to be printed;
+- internal notes under `## Method`.
+
+If a gap is worth one more look (a handbook, the profile PDF, a flipbook), do one targeted
+pass and record it as `### Second pass <date>` under `## Method`.
+
+## Step 4 — re-verify what the cards would print
+
+Re-open each page behind a printed figure (enrollment, ratio, class size, faculty figures,
+re-enrollment, endowment, founding date, Head of School) and confirm it still reads the
+same. Record it under `## Method` as `### Re-verification <date> (/school-at-a-glance)`.
+If a value moved, the live page wins and the record says what changed.
+
+## Step 5 — score the coverage: the go / no-go
+
+Map the verified facts onto the cards. Print this table, **always with counts**:
+
+| Card | What this school can fill (verified only) | Status |
+|---|---|---|
+| Size & Class Size | figures: n; not stated: m | at standard / thin / omitted |
+| The Faculty | figures: n; not stated: m | … |
+| Families Who Stay | figures: n; not stated: m | … |
+| Accreditation & Leadership | accreditors: n; leaders with a published role: n | … |
+| The School's Finances | figures: n; not stated: m | … |
+| History | dated milestones: n | … |
+| *Added for this school* | each new cell, tile or card, with its figures | new |
+| Ask the School | one question per gap or conflict: n | — |
+
+**A card whose cells would all be NOT STATED is omitted**, never shipped as a row of
+chips. Its point moves to Ask the School.
+
+**GO** when all four hold:
+
+1. a total enrollment, or a student-to-teacher ratio, is published on a live page;
+2. at least one accrediting body is named on a live page;
+3. at least **four** cards hold at least one published figure or entry;
+4. **next-school mode only:** the school fills at least **60% of the thinnest shipped
+   school's card count**, rounded up. Count it from the data files every run; never carry
+   a number forward.
+
+**NO-GO** otherwise. Say which test failed, with counts. **Before a NO-GO, offer one deeper
+pass** (the profile PDF, the handbook, the annual report, every division page). A deep pass
+that confirms the gaps is a useful result. Never soften a no-go.
+
+## Step 6 — ask only what is the user's to decide (one round)
+
+- **Proceed?** Show the GO / NO-GO with the table, and list every data point added beyond
+  the design (no approval needed, but the user sees what is coming).
+- **Figures stated two ways** where neither page is clearly more current: which to print.
+- **First school only:** the open questions in Step 8's first-build list.
+
+Do not ask whether to add a data point. The user already said yes.
+
+## Step 7 — design any new shape
+
+If the school needs a **new card, a new kind of cell or a new tile shape** (not just more
+cells in an existing grid card):
+
+1. `list_files` on the design project (slug `61c27c59-5840-4642-8db0-3a225d662262`). If it
+   fails, stop and ask the user to reconnect the Claude artifacts connector.
+2. Read `project/School at a Glance Section.dc.html` (and the type's `SKILL.md` once per
+   session), copy it, and draw the school's section with the new shape, using the app's own
+   classes (`ls-grid`, `ls-cell`, `ls-entries`, `ls-code` and the dashed `data-tone="ns"`
+   chip) and this school's own figures. Never use another school's numbers as filler.
+3. Publish it as `project/School at a Glance Section - <School>.dc.html` with
+   `publish_files` (mode `patch`), add it to `project/compat.json` → `pages` by inserting
+   one entry into the raw file (keep `report` exactly as read), then `read_file` and
+   `npm run design:verify` both files. See `.claude/docs/design-sync.md`.
+4. Give the user the page's `#page-` link in the report.
+
+More cells in an existing card, more history entries or more Ask questions need no design
+step.
+
+## Step 8 — hand off to `/plan`
+
+Invoke the `plan` skill with a brief carrying everything a fresh window needs:
+
+- the slug, the research record and its re-verification date;
+- the coverage table, the GO verdict with its counts, and every data point added beyond
+  the design, with its source;
+- the drafted wording for the lead, the tiles and every card, each figure with its page;
+- the dev-only `verify` notes (figures stated two ways, what could not be read);
+- the LEADs, marked not to be printed;
+- the design page(s): the approved section page, and any variant from Step 7;
+- the user's decisions from Step 6, quoted with their date;
+- the hard constraints above.
+
+**Next-school plans must say:** two-phase (English first, then every locale in
+`PROSE_TRANSLATED`); Phase 1 writes the school's data file and registers it, ingests the
+research, adds the school's Compare cells if the area is on Compare, and adds no component
+or CSS unless Step 7 drew a new shape; Phase 2 splices the school into the work files and
+never re-extracts the topic, and re-captures the design project's section page (and
+*Home*, whose area counts move). Verification: `npx tsc -b`, `npm run build`, the
+plain-language check, a name check, real Chrome at 1280 light, 1280 dark and 390 with
+every card open, and `audit:mobile` for the school.
+
+**The first-build plan (Charlotte Country Day) must also cover:**
+
+- **The area itself:** topic slug `school-at-a-glance`, display name "School at a Glance",
+  the card registry (`size`, `faculty`, `stay`, `governance`, `finances`, `history`, `ask`,
+  titled as in the design), the types, and a data model where **a card's cells, tiles and
+  entries are lists in the data file**, so a school can carry more or different data
+  points without a component change. That is what makes the standing approval cheap.
+- **Placement:** after the Welcome Video and before Latest News (user, 2026-12-14), with
+  the side rail, area chips, card deep links, `openFromHash`, `check:cardlink` and the
+  page-view guard all still correct. `audit:cardlink` and `audit:pageviews` must pass.
+- **The NOT STATED chip** reused from Learning Support, and the `.sg-fig` figure style from
+  the design page.
+- **Chrome strings** in all ten locale catalogs (English-first, then Phase 2), card names
+  in `en.json`, `scripts/card_link_names.json` updated.
+- **Open decisions to put to the user at planning time:** whether the area counts toward
+  the `/add-school` floor (`FLOOR_EXCLUDED_AREAS`) while only one school holds it; and
+  whether and when it goes on Compare. The design band proposed five rows: enrollment,
+  student-to-faculty ratio, average class size, faculty with advanced degrees, year
+  founded. Compare rows are covered by the standing approval but need their own design
+  page (*Compare Schools - School at a Glance*) first, and would put a K–8 school's column
+  on Compare too (`COMPARE_K8_TOPICS`).
+- **DATA-SCHEMA.md** (`scripts/gen_data_schema.mjs`), the `ingest-source-material` rules,
+  `/add-school`'s coverage table and this skill's Step 1 paths, all updated to the area as
+  built.
+- The full design-first loop's last step: re-capture *School at a Glance Section* (and
+  *Home*, *Providence Day School*, *School Page (K-8)* if the page shape moved) from the
+  built app.
+
+`/plan` asks for the plan name and ends with the `/implement <name>` handoff. **Do not
+commit** the research records; `/implement` commits them on its branch.
+
+## Step 9 — `/implement`
+
+The normal flow, with its adversarial review at the end of Phase 1. **Never deploy**
+unless the user asks at that moment.
+
+## Deliberately cannot
+
+- Edit `src/**`, a locale catalog or any generated file.
+- Use a third-party page, a search snippet or an archived page as evidence.
+- Print a fact the research record marks LEAD or not found.
+- Name a student, or carry a staff member's personal detail.
+- Compare the school with another school on its own page.
+- Build a new card shape without drawing it in the design project first.
+- Limit a school to the design's cells: the user asked for more, not less.

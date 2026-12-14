@@ -73,7 +73,7 @@
 <div class="wrap">
   <p class="eyebrow">Charlotte Private School Conversations</p>
   <h1>Skills guide</h1>
-  <p class="lede">The nineteen custom skills in the repo, grouped by what each is for: building a change, keeping the shipped site true, adding coverage, making the podcast, and deciding what comes next. Each entry says when to run it, what it produces, and what it will not do.</p>
+  <p class="lede">The twenty custom skills in the repo, grouped by what each is for: building a change, keeping the shipped site true, adding coverage, making the podcast, and deciding what comes next. Each entry says when to run it, what it produces, and what it will not do.</p>
 
   <nav class="nav" aria-label="Groups">
     <a href="#build">Build workflow</a>
@@ -215,6 +215,15 @@
       </dl>
     </div>
     <div class="skill">
+      <div class="head"><span class="cmd">/school-at-a-glance &lt;school&gt;</span><span class="tag">writes no code</span></div>
+      <p class="job">Builds a school's School at a Glance area from its own website: size, class size, faculty, who stays, accreditation and leadership, finances and history. The first run, Charlotte Country Day, builds the area itself, placed after the Welcome Video and before Latest News.</p>
+      <dl>
+        <dt>Run it when</dt><dd>A school in the app lacks the area. You have given standing approval to add different or more data points for each school, so it adds what the school publishes without asking, and draws any new card shape in the design project first.</dd>
+        <dt>It produces</dt><dd>A source-material record read in Chrome, a go/no-go with counts, a design page when a new shape is needed, and a <code>/plan</code> handoff.</dd>
+        <dt>It never</dt><dd>Uses a third-party page, an archived page or a search snippet, names a student, compares the school with another, or limits a school to the design's cells.</dd>
+      </dl>
+    </div>
+    <div class="skill">
       <div class="head"><span class="cmd">/wells-fargo-cup &lt;school&gt;</span><span class="tag">writes no code</span></div>
       <p class="job">Adds the next school to the Sports area's Wells Fargo Cup card: re-verifies that school's rows in the shared ledger against the association's own published tables and builds its "where the points come from" list.</p>
       <dl>
@@ -302,5 +311,5 @@
     <li><strong>The site is rated E.</strong> A school's statement on human sexuality is never carried, anywhere.</li>
   </ul>
 
-  <p class="foot">The repo's own register is <code>.claude/SKILLS.md</code>, updated in the same PR as any skill change; it carries the per-step tables and the traps behind each rule. This page is a reading guide to it, current as of December 14, 2026, with nineteen skills registered. Its source is <code>.claude/docs/skills-guide.html</code>, and a standing rule republishes it with every skill change.</p>
+  <p class="foot">The repo's own register is <code>.claude/SKILLS.md</code>, updated in the same PR as any skill change; it carries the per-step tables and the traps behind each rule. This page is a reading guide to it, current as of December 14, 2026, with twenty skills registered. Its source is <code>.claude/docs/skills-guide.html</code>, and a standing rule republishes it with every skill change.</p>
 </div>
