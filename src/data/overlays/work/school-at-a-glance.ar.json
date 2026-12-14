@@ -1,0 +1,1269 @@
+{
+  "topic": "school-at-a-glance",
+  "lang": "ar",
+  "generated": "i18n_extract.mjs",
+  "note": "Translate each `text` into `t`. Leave `of` and `at` untouched — they are how the overlay is rebuilt and drift-checked.",
+  "strings": [
+    {
+      "text": "Charlotte Country Day is a junior kindergarten through grade 12 school that opened in 1941. It enrolled 1,745 students for 2026–27 and reports 8 students for every faculty member.",
+      "of": "211a544e",
+      "at": [
+        "charlotte-country-day:lead.strong"
+      ],
+      "t": "Charlotte Country Day مدرسة تمتدّ من Junior Kindergarten حتى الصف 12، وقد افتُتحت في 1941. سجّلت 1,745 طالبًا لعام 2026–27، وتذكر أن لديها 8 طلاب لكل عضو في هيئة التدريس."
+    },
+    {
+      "text": "Two bodies accredit it: the Southern Association of Colleges and Schools and the Southern Association of Independent Schools.",
+      "of": "6499e541",
+      "at": [
+        "charlotte-country-day:lead.muted"
+      ],
+      "t": "تعتمدها جهتان: Southern Association of Colleges and Schools وSouthern Association of Independent Schools."
+    },
+    {
+      "text": "students enrolled",
+      "of": "fa248fae",
+      "at": [
+        "charlotte-country-day:stats[0].label"
+      ],
+      "t": "طالبًا مسجّلًا"
+    },
+    {
+      "text": "2026–27, junior kindergarten through grade 12",
+      "of": "94a7310f",
+      "at": [
+        "charlotte-country-day:stats[0].note"
+      ],
+      "t": "2026–27، من Junior Kindergarten حتى الصف 12"
+    },
+    {
+      "text": "students per faculty member",
+      "of": "3ab68ac0",
+      "at": [
+        "charlotte-country-day:stats[1].label"
+      ],
+      "t": "طلاب لكل عضو في هيئة التدريس"
+    },
+    {
+      "text": "the school’s average; it publishes no class size",
+      "of": "f9a256a2",
+      "at": [
+        "charlotte-country-day:stats[1].note"
+      ],
+      "t": "متوسط المدرسة؛ ولا تنشر حجم الصفوف"
+    },
+    {
+      "text": "re-enrollment rate",
+      "of": "909ffcc7",
+      "at": [
+        "charlotte-country-day:stats[2].label"
+      ],
+      "t": "نسبة إعادة التسجيل"
+    },
+    {
+      "text": "students returning the next year; the school does not say which year",
+      "of": "976e68fb",
+      "at": [
+        "charlotte-country-day:stats[2].note"
+      ],
+      "t": "الطلاب العائدون في السنة التالية؛ ولا تذكر المدرسة أي سنة"
+    },
+    {
+      "text": "year founded",
+      "of": "c035c459",
+      "at": [
+        "charlotte-country-day:stats[3].label"
+      ],
+      "t": "سنة التأسيس"
+    },
+    {
+      "text": "opened September 22, 1941",
+      "of": "d11d63e8",
+      "at": [
+        "charlotte-country-day:stats[3].note"
+      ],
+      "t": "افتُتحت في 22 سبتمبر 1941"
+    },
+    {
+      "text": "Country Day enrolled 1,745 students for 2026–27, 536 of them in the Upper School. It reports 8 students for every faculty member, but it does not publish an average class size.",
+      "of": "66af0d19",
+      "at": [
+        "charlotte-country-day:size.headline"
+      ],
+      "t": "سجّلت Country Day لعام 2026–27 عدد 1,745 طالبًا، منهم 536 في Upper School. وتذكر أن لديها 8 طلاب لكل عضو في هيئة التدريس، لكنها لا تنشر متوسط حجم الصف."
+    },
+    {
+      "text": "Students enrolled",
+      "of": "f19866ce",
+      "at": [
+        "charlotte-country-day:size.cells[0].title"
+      ],
+      "t": "الطلاب المسجّلون"
+    },
+    {
+      "text": "“Students enrolled for 2026-27 school year,” in junior kindergarten through grade 12. Country Day calls itself an independent, coeducational school: boys and girls learn together.",
+      "of": "ca37b2f3",
+      "at": [
+        "charlotte-country-day:size.cells[0].text"
+      ],
+      "t": "«الطلاب المسجّلون للعام الدراسي 2026-27»، من Junior Kindergarten حتى الصف 12. وتصف Country Day نفسها بأنها مدرسة مستقلة مختلطة: يتعلّم فيها البنون والبنات معًا."
+    },
+    {
+      "text": "Upper School students",
+      "of": "91a4e95b",
+      "at": [
+        "charlotte-country-day:size.cells[1].title"
+      ],
+      "t": "طلاب Upper School"
+    },
+    {
+      "text": "Students in grades 9–12, from the school’s 2026–27 profile.",
+      "of": "29b6ed45",
+      "at": [
+        "charlotte-country-day:size.cells[1].text"
+      ],
+      "t": "الطلاب في الصفوف 9–12، من الملف التعريفي للمدرسة لعام 2026–27."
+    },
+    {
+      "text": "Lower and Middle School students",
+      "of": "8e673d7c",
+      "at": [
+        "charlotte-country-day:size.cells[2].title"
+      ],
+      "t": "طلاب Lower School وMiddle School"
+    },
+    {
+      "text": "The school does not give a count for grades JK–8.",
+      "of": "22eb08a0",
+      "at": [
+        "charlotte-country-day:size.cells[2].text"
+      ],
+      "t": "لا تذكر المدرسة عدد الطلاب في الصفوف JK–8."
+    },
+    {
+      "text": "Students per faculty member",
+      "of": "11c32160",
+      "at": [
+        "charlotte-country-day:size.cells[3].title"
+      ],
+      "t": "الطلاب لكل عضو في هيئة التدريس"
+    },
+    {
+      "text": "The school’s “Average student/faculty ratio.” It does not say which staff count as faculty, so this is not the same as class size.",
+      "of": "936ecc3c",
+      "at": [
+        "charlotte-country-day:size.cells[3].text"
+      ],
+      "t": "«متوسط نسبة الطلاب إلى هيئة التدريس» بحسب المدرسة. ولا تذكر المدرسة مَن يُحتسب من الموظفين ضمن هيئة التدريس، لذا فهذه النسبة ليست هي حجم الصف."
+    },
+    {
+      "text": "Students per faculty member, Upper School",
+      "of": "28213c1c",
+      "at": [
+        "charlotte-country-day:size.cells[4].title"
+      ],
+      "t": "الطلاب لكل عضو في هيئة التدريس، Upper School"
+    },
+    {
+      "text": "Grades 9–12 only, from the school’s 2026–27 profile.",
+      "of": "5e6062b0",
+      "at": [
+        "charlotte-country-day:size.cells[4].text"
+      ],
+      "t": "الصفوف 9–12 فقط، من الملف التعريفي للمدرسة لعام 2026–27."
+    },
+    {
+      "text": "Average class size",
+      "of": "5c99d281",
+      "at": [
+        "charlotte-country-day:size.cells[5].title"
+      ],
+      "t": "متوسط حجم الصف"
+    },
+    {
+      "text": "The school’s pages give no class size for any grade.",
+      "of": "7f609c17",
+      "at": [
+        "charlotte-country-day:size.cells[5].text"
+      ],
+      "t": "لا تذكر صفحات المدرسة حجم الصف لأي صف دراسي."
+    },
+    {
+      "text": "Where families live",
+      "of": "0d4252be",
+      "at": [
+        "charlotte-country-day:size.cells[6].title"
+      ],
+      "t": "أماكن سكن الأسر"
+    },
+    {
+      "text": "“Mecklenburg County ZIP codes represented, with families also coming from Union, Cabarrus, Iredell, Stanly, Gaston, and York counties.”",
+      "of": "1abae775",
+      "at": [
+        "charlotte-country-day:size.cells[6].text"
+      ],
+      "t": "«الرموز البريدية الممثَّلة في مقاطعة Mecklenburg، مع أسر تأتي أيضًا من مقاطعات Union وCabarrus وIredell وStanly وGaston وYork»."
+    },
+    {
+      "text": "Campuses",
+      "of": "efbdf904",
+      "at": [
+        "charlotte-country-day:size.cells[7].title"
+      ],
+      "t": "الحرم المدرسية"
+    },
+    {
+      "text": "117 acres",
+      "of": "1785003e",
+      "at": [
+        "charlotte-country-day:size.cells[7].value"
+      ],
+      "t": "117 فدانًا"
+    },
+    {
+      "text": "The Cannon Campus (grades JK–4 and 9–12) and the Bissell Campus (grades 5–8) are four miles apart in south Charlotte. Together they cover about 117 acres. Our Farm, a 330-acre outdoor learning lab near Weddington, is the third campus.",
+      "of": "54d6ea6c",
+      "at": [
+        "charlotte-country-day:size.cells[7].text"
+      ],
+      "t": "يقع Cannon Campus (الصفوف JK–4 و9–12) وBissell Campus (الصفوف 5–8) على بُعد أربعة أميال أحدهما عن الآخر في جنوب شارلوت. ويغطّيان معًا نحو 117 فدانًا. أما Our Farm، وهو مختبر للتعلّم في الهواء الطلق مساحته 330 فدانًا قرب Weddington، فهو الحرم الثالث."
+    },
+    {
+      "text": "Students of color",
+      "of": "bd607bcd",
+      "at": [
+        "charlotte-country-day:size.cells[8].title"
+      ],
+      "t": "الطلاب من ذوي البشرة الملوّنة"
+    },
+    {
+      "text": "From the school’s 2026–27 profile. Its diversity page gives the same figure.",
+      "of": "f99c40f8",
+      "at": [
+        "charlotte-country-day:size.cells[8].text"
+      ],
+      "t": "من الملف التعريفي للمدرسة لعام 2026–27. وتذكر صفحة التنوّع لديها الرقم نفسه."
+    },
+    {
+      "text": "International students",
+      "of": "67ddb06d",
+      "at": [
+        "charlotte-country-day:size.cells[9].title"
+      ],
+      "t": "الطلاب الدوليون"
+    },
+    {
+      "text": "From the school’s 2026–27 profile, which does not say how it counts them.",
+      "of": "db16073e",
+      "at": [
+        "charlotte-country-day:size.cells[9].text"
+      ],
+      "t": "من الملف التعريفي للمدرسة لعام 2026–27، الذي لا يذكر كيف تُحتسب أعدادهم."
+    },
+    {
+      "text": "Country Day has 350 full-time faculty and staff. In the Upper School, 82% of faculty hold advanced degrees. The school does not publish that figure for the Lower or Middle School, or how long teachers stay.",
+      "of": "77f5f202",
+      "at": [
+        "charlotte-country-day:faculty.headline"
+      ],
+      "t": "لدى Country Day ما مجموعه 350 من أعضاء هيئة التدريس والموظفين بدوام كامل. وفي Upper School، يحمل 82% من أعضاء هيئة التدريس شهادات عليا. ولا تنشر المدرسة هذا الرقم لـLower School أو Middle School، ولا المدة التي يبقاها المعلّمون."
+    },
+    {
+      "text": "Faculty and staff",
+      "of": "c7978ad0",
+      "at": [
+        "charlotte-country-day:faculty.cells[0].title"
+      ],
+      "t": "هيئة التدريس والموظفون"
+    },
+    {
+      "text": "“full-time faculty and staff.” The school does not give a separate count of teachers for the whole school.",
+      "of": "fab400f4",
+      "at": [
+        "charlotte-country-day:faculty.cells[0].text"
+      ],
+      "t": "«أعضاء هيئة التدريس والموظفون بدوام كامل». ولا تذكر المدرسة عددًا منفصلًا للمعلّمين في المدرسة كلها."
+    },
+    {
+      "text": "Upper School staff",
+      "of": "866b60d7",
+      "at": [
+        "charlotte-country-day:faculty.cells[1].title"
+      ],
+      "t": "موظفو Upper School"
+    },
+    {
+      "text": "“Administrative and teaching staff” in grades 9–12, from the school’s 2026–27 profile.",
+      "of": "b6797116",
+      "at": [
+        "charlotte-country-day:faculty.cells[1].text"
+      ],
+      "t": "«الموظفون الإداريون والتدريسيون» في الصفوف 9–12، من الملف التعريفي للمدرسة لعام 2026–27."
+    },
+    {
+      "text": "Advanced degrees, Upper School",
+      "of": "2e34519a",
+      "at": [
+        "charlotte-country-day:faculty.cells[2].title"
+      ],
+      "t": "الشهادات العليا، Upper School"
+    },
+    {
+      "text": "Share of Upper School faculty (grades 9–12) who hold advanced degrees, such as a master’s.",
+      "of": "47a4ba29",
+      "at": [
+        "charlotte-country-day:faculty.cells[2].text"
+      ],
+      "t": "نسبة أعضاء هيئة التدريس في Upper School (الصفوف 9–12) الذين يحملون شهادات عليا، مثل الماجستير."
+    },
+    {
+      "text": "Advanced degrees, Lower and Middle School",
+      "of": "ef00b22d",
+      "at": [
+        "charlotte-country-day:faculty.cells[3].title"
+      ],
+      "t": "الشهادات العليا، Lower School وMiddle School"
+    },
+    {
+      "text": "The school publishes this figure for the Upper School only.",
+      "of": "35771d05",
+      "at": [
+        "charlotte-country-day:faculty.cells[3].text"
+      ],
+      "t": "تنشر المدرسة هذا الرقم لـUpper School فقط."
+    },
+    {
+      "text": "Professional development, Upper School",
+      "of": "89cb8b43",
+      "at": [
+        "charlotte-country-day:faculty.cells[4].title"
+      ],
+      "t": "التطوير المهني، Upper School"
+    },
+    {
+      "text": "Share of Upper School faculty who take part in professional development each year.",
+      "of": "b5a84584",
+      "at": [
+        "charlotte-country-day:faculty.cells[4].text"
+      ],
+      "t": "نسبة أعضاء هيئة التدريس في Upper School الذين يشاركون في التطوير المهني كل سنة."
+    },
+    {
+      "text": "Faculty of color",
+      "of": "2bc7df37",
+      "at": [
+        "charlotte-country-day:faculty.cells[5].title"
+      ],
+      "t": "أعضاء هيئة التدريس من ذوي البشرة الملوّنة"
+    },
+    {
+      "text": "Faculty who identify as people of color, from the school’s diversity page.",
+      "of": "984c640d",
+      "at": [
+        "charlotte-country-day:faculty.cells[5].text"
+      ],
+      "t": "أعضاء هيئة التدريس الذين يعرّفون أنفسهم بأنهم من ذوي البشرة الملوّنة، من صفحة التنوّع في المدرسة."
+    },
+    {
+      "text": "How long teachers stay",
+      "of": "32fded25",
+      "at": [
+        "charlotte-country-day:faculty.cells[6].title"
+      ],
+      "t": "المدة التي يبقاها المعلّمون"
+    },
+    {
+      "text": "The school does not publish average years of teaching at Country Day.",
+      "of": "3e11fb93",
+      "at": [
+        "charlotte-country-day:faculty.cells[6].text"
+      ],
+      "t": "لا تنشر المدرسة متوسط سنوات التدريس في Country Day."
+    },
+    {
+      "text": "Upper School faculty distinctions.",
+      "of": "87da6072",
+      "at": [
+        "charlotte-country-day:faculty.note.strong"
+      ],
+      "t": "تميّزات أعضاء هيئة التدريس في Upper School."
+    },
+    {
+      "text": "The 2026–27 profile lists them. Some teachers are AP exam readers or National Board graders, and some are National Board Certified. Some are Klingenstein Fellows (a leadership program for independent school teachers). Others won Arts and Science or World Affairs Council grants.",
+      "of": "3daa2c87",
+      "at": [
+        "charlotte-country-day:faculty.note.text"
+      ],
+      "t": "يذكرها الملف التعريفي لعام 2026–27. فبعض المعلّمين مصحّحون لاختبارات AP أو مقيّمون لدى National Board، وبعضهم حاصلون على شهادة National Board. وبعضهم من Klingenstein Fellows (برنامج قيادي لمعلّمي المدارس المستقلة). وحصل آخرون على منح في الفنون والعلوم أو من World Affairs Council."
+    },
+    {
+      "text": "98% of students re-enroll, Country Day says. Its alumni network counts 8,027 people worldwide.",
+      "of": "33f59845",
+      "at": [
+        "charlotte-country-day:stay.headline"
+      ],
+      "t": "يعيد 98% من الطلاب التسجيل، بحسب Country Day. وتضمّ شبكة خرّيجيها 8,027 شخصًا حول العالم."
+    },
+    {
+      "text": "Re-enrollment rate",
+      "of": "523109e7",
+      "at": [
+        "charlotte-country-day:stay.cells[0].title"
+      ],
+      "t": "نسبة إعادة التسجيل"
+    },
+    {
+      "text": "The share of students who come back the next year. The school does not say which year the rate covers.",
+      "of": "5b513663",
+      "at": [
+        "charlotte-country-day:stay.cells[0].text"
+      ],
+      "t": "نسبة الطلاب الذين يعودون في السنة التالية. ولا تذكر المدرسة أي سنة تشملها هذه النسبة."
+    },
+    {
+      "text": "Alumni network",
+      "of": "d7478e99",
+      "at": [
+        "charlotte-country-day:stay.cells[1].title"
+      ],
+      "t": "شبكة الخرّيجين"
+    },
+    {
+      "text": "“Total number of alumni network worldwide.”",
+      "of": "bae65f9d",
+      "at": [
+        "charlotte-country-day:stay.cells[1].text"
+      ],
+      "t": "«العدد الإجمالي لشبكة الخرّيجين حول العالم»."
+    },
+    {
+      "text": "Re-enrollment by division",
+      "of": "261df4f7",
+      "at": [
+        "charlotte-country-day:stay.cells[2].title"
+      ],
+      "t": "إعادة التسجيل بحسب القسم"
+    },
+    {
+      "text": "The school gives one rate for the whole school.",
+      "of": "0cd664b9",
+      "at": [
+        "charlotte-country-day:stay.cells[2].text"
+      ],
+      "t": "تعطي المدرسة نسبة واحدة للمدرسة كلها."
+    },
+    {
+      "text": "Two outside bodies accredit Country Day. A Head of School runs it, and a Board of Trustees governs it.",
+      "of": "5d4ea51b",
+      "at": [
+        "charlotte-country-day:governance.headline"
+      ],
+      "t": "تعتمد Country Day جهتان خارجيتان. ويديرها رئيس للمدرسة (Head of School)، ويتولّى مجلس الأمناء الإشراف عليها."
+    },
+    {
+      "text": "Southern Association of Colleges and Schools",
+      "of": "256c3797",
+      "at": [
+        "charlotte-country-day:governance.groups[0].entries[0].title"
+      ],
+      "t": "Southern Association of Colleges and Schools"
+    },
+    {
+      "text": "A regional accrediting body that reviews schools against set standards.",
+      "of": "1491c2e8",
+      "at": [
+        "charlotte-country-day:governance.groups[0].entries[0].text"
+      ],
+      "t": "جهة اعتماد إقليمية تراجع المدارس وفق معايير محدّدة."
+    },
+    {
+      "text": "Southern Association of Independent Schools",
+      "of": "3616831c",
+      "at": [
+        "charlotte-country-day:governance.groups[0].entries[1].title"
+      ],
+      "t": "Southern Association of Independent Schools"
+    },
+    {
+      "text": "An accrediting body for independent schools in the South. An independent school is governed by its own board of trustees.",
+      "of": "3cba212a",
+      "at": [
+        "charlotte-country-day:governance.groups[0].entries[1].text"
+      ],
+      "t": "جهة اعتماد للمدارس المستقلة في الجنوب الأمريكي. والمدرسة المستقلة يديرها مجلس أمناء خاص بها."
+    },
+    {
+      "text": "National and state associations",
+      "of": "350ab67d",
+      "at": [
+        "charlotte-country-day:governance.groups[0].entries[2].title"
+      ],
+      "t": "جمعيات وطنية وعلى مستوى الولاية"
+    },
+    {
+      "text": "The school lists these among its “selected memberships.” Two are groups of independent schools: the National Association of Independent Schools and the North Carolina Association of Independent Schools. The others are the Council for Advancement and Support of Education (CASE), the College Board and the International Baccalaureate Diploma Program.",
+      "of": "ec7ac98e",
+      "at": [
+        "charlotte-country-day:governance.groups[0].entries[2].text"
+      ],
+      "t": "تذكر المدرسة هذه الجهات ضمن «عضويات مختارة». اثنتان منها رابطتان للمدارس المستقلة: National Association of Independent Schools وNorth Carolina Association of Independent Schools. والبقية هي Council for Advancement and Support of Education (CASE) وCollege Board وInternational Baccalaureate Diploma Program."
+    },
+    {
+      "text": "Membership is not accreditation.",
+      "of": "caab397e",
+      "at": [
+        "charlotte-country-day:governance.groups[0].entries[2].muted"
+      ],
+      "t": "العضوية ليست اعتمادًا."
+    },
+    {
+      "text": "Dr. Tara Christie Kinsey, Head of School",
+      "of": "0ed2fcfa",
+      "at": [
+        "charlotte-country-day:governance.groups[0].entries[3].title"
+      ],
+      "t": "Dr. Tara Christie Kinsey، رئيسة المدرسة"
+    },
+    {
+      "text": "She became Country Day’s 13th Head of School on July 1, 2025.",
+      "of": "4214562e",
+      "at": [
+        "charlotte-country-day:governance.groups[0].entries[3].text"
+      ],
+      "t": "أصبحت رئيسة المدرسة الـ13 في Country Day في 1 يوليو 2025."
+    },
+    {
+      "text": "Division heads",
+      "of": "f12f921d",
+      "at": [
+        "charlotte-country-day:governance.groups[0].entries[4].title"
+      ],
+      "t": "رؤساء الأقسام"
+    },
+    {
+      "text": "Nidhi McVicar leads the Upper School, Michael Rinehart the Middle School and Warren Sepkowitz the Lower School. Dr. Jeremy Moore is Assistant Head of School.",
+      "of": "e8d5e9fb",
+      "at": [
+        "charlotte-country-day:governance.groups[0].entries[4].text"
+      ],
+      "t": "تقود Nidhi McVicar قسم Upper School، ويقود Michael Rinehart قسم Middle School، ويقود Warren Sepkowitz قسم Lower School. ويشغل Dr. Jeremy Moore منصب مساعد رئيس المدرسة."
+    },
+    {
+      "text": "Board of Trustees, 2026–27",
+      "of": "2dc283a7",
+      "at": [
+        "charlotte-country-day:governance.groups[0].entries[5].title"
+      ],
+      "t": "مجلس الأمناء، 2026–27"
+    },
+    {
+      "text": "Co-chairs Dr. Lauren I. Browne and Ronald E. Eliasek, Jr. lead the board. The school lists every trustee by name. The Head of School serves on the board because of her role.",
+      "of": "8ace98c1",
+      "at": [
+        "charlotte-country-day:governance.groups[0].entries[5].text"
+      ],
+      "t": "يقود المجلسَ رئيساه المشاركان: Dr. Lauren I. Browne وRonald E. Eliasek, Jr. وتذكر المدرسة جميع الأمناء بأسمائهم. وتشغل رئيسة المدرسة مقعدًا في المجلس بحكم منصبها."
+    },
+    {
+      "text": "The school’s mission",
+      "of": "71e11ede",
+      "at": [
+        "charlotte-country-day:governance.groups[0].entries[6].title"
+      ],
+      "t": "رسالة المدرسة"
+    },
+    {
+      "text": "“Through excellence in education, Charlotte Country Day School develops the potential of each student by fostering intellectual curiosity, principled character, ethical leadership, and a responsibility to serve.”",
+      "of": "5b624b31",
+      "at": [
+        "charlotte-country-day:governance.groups[0].entries[6].text"
+      ],
+      "t": "«من خلال التميّز في التعليم، تنمّي Charlotte Country Day School إمكانات كل طالب بتعزيز الفضول الفكري، والشخصية القائمة على المبادئ، والقيادة الأخلاقية، والمسؤولية تجاه خدمة الآخرين»."
+    },
+    {
+      "text": "The Bold Visionary Plan",
+      "of": "4a207f50",
+      "at": [
+        "charlotte-country-day:governance.groups[0].entries[7].title",
+        "charlotte-country-day:history.groups[0].entries[18].title"
+      ],
+      "t": "Bold Visionary Plan"
+    },
+    {
+      "text": "In 2026 the Board of Trustees unanimously approved the Bold Visionary Plan. It rests on four strategic pillars and looks five to ten years ahead.",
+      "of": "6f2218df",
+      "at": [
+        "charlotte-country-day:governance.groups[0].entries[7].text"
+      ],
+      "t": "في 2026 وافق مجلس الأمناء بالإجماع على Bold Visionary Plan. وتقوم الخطة على أربع ركائز استراتيجية، وتنظر إلى المستقبل لمدة خمس إلى عشر سنوات."
+    },
+    {
+      "text": "Country Day reports an $86.8 million endowment as of June 30, 2026. It raised $3.1 million for its annual fund in 2025–26, and says tuition covers only 80–85% of the cost per student.",
+      "of": "576c1c6a",
+      "at": [
+        "charlotte-country-day:finances.headline"
+      ],
+      "t": "تذكر Country Day أن لديها وقفًا قيمته $86.8 مليون حتى 30 يونيو 2026. وجمعت $3.1 مليون لصندوقها السنوي في 2025–26، وتقول إن الرسوم الدراسية لا تغطّي إلا 80–85% من تكلفة الطالب الواحد."
+    },
+    {
+      "text": "Endowment",
+      "of": "c8b0b84c",
+      "at": [
+        "charlotte-country-day:finances.cells[0].title"
+      ],
+      "t": "الوقف"
+    },
+    {
+      "text": "$86.8 million",
+      "of": "d5aec543",
+      "at": [
+        "charlotte-country-day:finances.cells[0].value"
+      ],
+      "t": "$86.8 مليون"
+    },
+    {
+      "text": "An endowment is money the school invests and draws on each year. Figure “as of 6/30/26.”",
+      "of": "bfcc57e6",
+      "at": [
+        "charlotte-country-day:finances.cells[0].text"
+      ],
+      "t": "الوقف أموال تستثمرها المدرسة وتسحب منها كل سنة. والرقم «حتى 6/30/26»."
+    },
+    {
+      "text": "Annual fund, 2025–26",
+      "of": "e419fbdf",
+      "at": [
+        "charlotte-country-day:finances.cells[1].title"
+      ],
+      "t": "الصندوق السنوي، 2025–26"
+    },
+    {
+      "text": "$3.1 million",
+      "of": "d0b76489",
+      "at": [
+        "charlotte-country-day:finances.cells[1].value"
+      ],
+      "t": "$3.1 مليون"
+    },
+    {
+      "text": "Raised “for the Country Day Fund in 2025-26, our top fundraising priority.” An annual fund collects gifts each year toward the school’s day-to-day costs.",
+      "of": "195ef20f",
+      "at": [
+        "charlotte-country-day:finances.cells[1].text"
+      ],
+      "t": "جُمعت «لصالح Country Day Fund في 2025-26، وهو أولويتنا الأولى في جمع التبرعات». والصندوق السنوي يجمع التبرعات كل سنة لتغطية التكاليف اليومية للمدرسة."
+    },
+    {
+      "text": "Annual fund’s share of the budget",
+      "of": "a3aa5981",
+      "at": [
+        "charlotte-country-day:finances.cells[2].title"
+      ],
+      "t": "حصة الصندوق السنوي من الميزانية"
+    },
+    {
+      "text": "The share of the operating budget that comes from the Country Day Fund.",
+      "of": "9a12b0c1",
+      "at": [
+        "charlotte-country-day:finances.cells[2].text"
+      ],
+      "t": "حصة الميزانية التشغيلية التي تأتي من Country Day Fund."
+    },
+    {
+      "text": "What tuition covers",
+      "of": "651fc405",
+      "at": [
+        "charlotte-country-day:finances.cells[3].title"
+      ],
+      "t": "ما تغطّيه الرسوم الدراسية"
+    },
+    {
+      "text": "The school says “tuition covers only 80–85% of the cost per student each year.”",
+      "of": "0a57bff7",
+      "at": [
+        "charlotte-country-day:finances.cells[3].text"
+      ],
+      "t": "تقول المدرسة إن «الرسوم الدراسية لا تغطّي إلا 80–85% من تكلفة الطالب الواحد كل سنة»."
+    },
+    {
+      "text": "Average gift",
+      "of": "0ea6307e",
+      "at": [
+        "charlotte-country-day:finances.cells[4].title"
+      ],
+      "t": "متوسط التبرّع"
+    },
+    {
+      "text": "The average gift to the Country Day Fund.",
+      "of": "8190f7ec",
+      "at": [
+        "charlotte-country-day:finances.cells[4].text"
+      ],
+      "t": "متوسط التبرّع لـCountry Day Fund."
+    },
+    {
+      "text": "Endowment and scholarship funds",
+      "of": "a3486871",
+      "at": [
+        "charlotte-country-day:finances.cells[5].title"
+      ],
+      "t": "صناديق الوقف والمنح الدراسية"
+    },
+    {
+      "text": "The school has 78 “restricted and unrestricted endowment and scholarship funds.” A restricted fund can be spent only on the purpose its donor chose.",
+      "of": "32000944",
+      "at": [
+        "charlotte-country-day:finances.cells[5].text"
+      ],
+      "t": "لدى المدرسة 78 من «صناديق الوقف والمنح الدراسية المقيّدة وغير المقيّدة». والصندوق المقيّد لا يُصرف إلا على الغرض الذي اختاره المتبرّع."
+    },
+    {
+      "text": "Annual report",
+      "of": "4f248f4c",
+      "at": [
+        "charlotte-country-day:finances.cells[6].title"
+      ],
+      "t": "التقرير السنوي"
+    },
+    {
+      "text": "The school’s site does not publish an annual report with income, spending or debt. Financial aid totals are in Financial Aid & Tuition.",
+      "of": "54d49855",
+      "at": [
+        "charlotte-country-day:finances.cells[6].text"
+      ],
+      "t": "لا ينشر موقع المدرسة تقريرًا سنويًا يبيّن الإيرادات أو النفقات أو الديون. وإجماليات المساعدة المالية موجودة في المساعدات المالية والرسوم."
+    },
+    {
+      "text": "Country Day opened on September 22, 1941, with 18 students. These are the moves and firsts the school marks on its own timeline.",
+      "of": "a5dd7bd7",
+      "at": [
+        "charlotte-country-day:history.headline"
+      ],
+      "t": "افتُتحت Country Day في 22 سبتمبر 1941، وفيها 18 طالبًا. وهذه هي الانتقالات والإنجازات الأولى التي تذكرها المدرسة في خطّها الزمني."
+    },
+    {
+      "text": "The school opens",
+      "of": "98ab1ae9",
+      "at": [
+        "charlotte-country-day:history.groups[0].entries[0].title"
+      ],
+      "t": "افتتاح المدرسة"
+    },
+    {
+      "text": "Country Day opens on September 22, 1941, with 18 students in a home on Morehead St. Founding headmaster Dr. Thomas Burton leads it until 1945.",
+      "of": "fbbae3a1",
+      "at": [
+        "charlotte-country-day:history.groups[0].entries[0].text"
+      ],
+      "t": "تُفتتح Country Day في 22 سبتمبر 1941، وفيها 18 طالبًا، في منزل بشارع Morehead St. ويقودها المدير المؤسِّس Dr. Thomas Burton حتى 1945."
+    },
+    {
+      "text": "A financial aid commitment",
+      "of": "ddc95b86",
+      "at": [
+        "charlotte-country-day:history.groups[0].entries[1].title"
+      ],
+      "t": "التزام بالمساعدة المالية"
+    },
+    {
+      "text": "The school announces plans “to offer financial aid to at least 20 percent of its students.”",
+      "of": "17439d60",
+      "at": [
+        "charlotte-country-day:history.groups[0].entries[1].text"
+      ],
+      "t": "تعلن المدرسة خططًا «لتقديم المساعدة المالية إلى 20 بالمئة على الأقل من طلابها»."
+    },
+    {
+      "text": "French from preschool",
+      "of": "0d0ed34e",
+      "at": [
+        "charlotte-country-day:history.groups[0].entries[2].title"
+      ],
+      "t": "الفرنسية منذ مرحلة ما قبل المدرسة"
+    },
+    {
+      "text": "French is offered from preschool through grade nine.",
+      "of": "33c2cb6d",
+      "at": [
+        "charlotte-country-day:history.groups[0].entries[2].text"
+      ],
+      "t": "تُقدَّم الفرنسية من مرحلة ما قبل المدرسة حتى الصف التاسع."
+    },
+    {
+      "text": "The Cannon Campus opens",
+      "of": "e5def54b",
+      "at": [
+        "charlotte-country-day:history.groups[0].entries[3].title"
+      ],
+      "t": "افتتاح Cannon Campus"
+    },
+    {
+      "text": "The school moves to its current Cannon Campus on Carmel Road, with six buildings.",
+      "of": "d5c5b0da",
+      "at": [
+        "charlotte-country-day:history.groups[0].entries[3].text"
+      ],
+      "t": "تنتقل المدرسة إلى حرمها الحالي Cannon Campus على Carmel Road، ويضمّ ستة مبانٍ."
+    },
+    {
+      "text": "The first graduating class",
+      "of": "e8a70bbc",
+      "at": [
+        "charlotte-country-day:history.groups[0].entries[4].title"
+      ],
+      "t": "الدفعة الأولى من الخرّيجين"
+    },
+    {
+      "text": "Country Day graduates its first seniors, “a class of just 15 students.”",
+      "of": "ed8e0ba1",
+      "at": [
+        "charlotte-country-day:history.groups[0].entries[4].text"
+      ],
+      "t": "تخرّج Country Day أول طلاب السنة الأخيرة، «دفعة من 15 طالبًا فقط»."
+    },
+    {
+      "text": "The campus doubles",
+      "of": "007155d3",
+      "at": [
+        "charlotte-country-day:history.groups[0].entries[5].title"
+      ],
+      "t": "الحرم يتضاعف"
+    },
+    {
+      "text": "The school buys 30 more acres and adds buildings from 1972 to 1992.",
+      "of": "e4ddb404",
+      "at": [
+        "charlotte-country-day:history.groups[0].entries[5].text"
+      ],
+      "t": "تشتري المدرسة 30 فدانًا إضافيًا، وتضيف مباني من 1972 إلى 1992."
+    },
+    {
+      "text": "Merger with Carmel Academy",
+      "of": "8b6d6d01",
+      "at": [
+        "charlotte-country-day:history.groups[0].entries[6].title"
+      ],
+      "t": "الاندماج مع Carmel Academy"
+    },
+    {
+      "text": "The merger adds the Green Rea campus and its teachers to the Middle School.",
+      "of": "f2242096",
+      "at": [
+        "charlotte-country-day:history.groups[0].entries[6].text"
+      ],
+      "t": "يضيف الاندماج حرم Green Rea ومعلّميه إلى Middle School."
+    },
+    {
+      "text": "The Buccaneers",
+      "of": "1f6f296d",
+      "at": [
+        "charlotte-country-day:history.groups[0].entries[7].title"
+      ],
+      "t": "Buccaneers"
+    },
+    {
+      "text": "The school becomes the Buccaneers, in green and gold.",
+      "of": "642348b7",
+      "at": [
+        "charlotte-country-day:history.groups[0].entries[7].text"
+      ],
+      "t": "تتّخذ المدرسة اسم Buccaneers، باللونين الأخضر والذهبي."
+    },
+    {
+      "text": "Before- and after-school care begins",
+      "of": "2356c6ac",
+      "at": [
+        "charlotte-country-day:history.groups[0].entries[8].title"
+      ],
+      "t": "بدء الرعاية قبل الدوام المدرسي وبعده"
+    },
+    {
+      "text": "English as a Second Language",
+      "of": "8c465920",
+      "at": [
+        "charlotte-country-day:history.groups[0].entries[9].title"
+      ],
+      "t": "الإنجليزية لغةً ثانية"
+    },
+    {
+      "text": "The program draws 75 international students in its first two years.",
+      "of": "4d75463c",
+      "at": [
+        "charlotte-country-day:history.groups[0].entries[9].text"
+      ],
+      "t": "يستقطب البرنامج 75 طالبًا دوليًا في أول سنتين له."
+    },
+    {
+      "text": "Sports medicine on campus",
+      "of": "52644c9c",
+      "at": [
+        "charlotte-country-day:history.groups[0].entries[10].title"
+      ],
+      "t": "الطب الرياضي داخل الحرم"
+    },
+    {
+      "text": "The International Studies Program begins",
+      "of": "f408b401",
+      "at": [
+        "charlotte-country-day:history.groups[0].entries[11].title"
+      ],
+      "t": "بدء برنامج الدراسات الدولية"
+    },
+    {
+      "text": "The IB Diploma Program begins",
+      "of": "c5b99f65",
+      "at": [
+        "charlotte-country-day:history.groups[0].entries[12].title"
+      ],
+      "t": "بدء برنامج دبلوم IB"
+    },
+    {
+      "text": "Country Day starts offering the International Baccalaureate (IB) Diploma Program, a two-year course of study for grades 11 and 12.",
+      "of": "24424b6b",
+      "at": [
+        "charlotte-country-day:history.groups[0].entries[12].text"
+      ],
+      "t": "تبدأ Country Day تقديم International Baccalaureate (IB) Diploma Program، وهو برنامج دراسي مدته سنتان للصفين 11 و12."
+    },
+    {
+      "text": "A new Head of School",
+      "of": "807d7f57",
+      "at": [
+        "charlotte-country-day:history.groups[0].entries[13].title",
+        "charlotte-country-day:history.groups[0].entries[17].title"
+      ],
+      "t": "رئيس جديد للمدرسة"
+    },
+    {
+      "text": "Mark Reed becomes the 11th Head of School and serves until 2021. During his tenure the school raised $92.5 million over five years, added 72,000 square feet in five new buildings, and grew its endowment to more than $50 million.",
+      "of": "68be17e2",
+      "at": [
+        "charlotte-country-day:history.groups[0].entries[13].text"
+      ],
+      "t": "يصبح Mark Reed الرئيس الـ11 للمدرسة، ويبقى في منصبه حتى 2021. وخلال فترة رئاسته جمعت المدرسة $92.5 مليون على مدى خمس سنوات، وأضافت 72,000 قدم مربعة في خمسة مبانٍ جديدة، ونمّت وقفها إلى أكثر من $50 مليون."
+    },
+    {
+      "text": "Two new buildings",
+      "of": "f570defe",
+      "at": [
+        "charlotte-country-day:history.groups[0].entries[14].title"
+      ],
+      "t": "مبنيان جديدان"
+    },
+    {
+      "text": "The Purdy Center for Science and Mathematics and the Hance Lower School Learning Center open.",
+      "of": "b350960c",
+      "at": [
+        "charlotte-country-day:history.groups[0].entries[14].text"
+      ],
+      "t": "افتتاح Purdy Center for Science and Mathematics وHance Lower School Learning Center."
+    },
+    {
+      "text": "The Belk Upper School Learning Center opens",
+      "of": "8271bc6a",
+      "at": [
+        "charlotte-country-day:history.groups[0].entries[15].title"
+      ],
+      "t": "افتتاح Belk Upper School Learning Center"
+    },
+    {
+      "text": "Our Farm becomes an outdoor learning lab",
+      "of": "ae116e11",
+      "at": [
+        "charlotte-country-day:history.groups[0].entries[16].title"
+      ],
+      "t": "تتحوّل Our Farm إلى مختبر للتعلّم في الهواء الطلق"
+    },
+    {
+      "text": "Dr. Tara Christie Kinsey becomes the school’s 13th Head of School.",
+      "of": "ced709cb",
+      "at": [
+        "charlotte-country-day:history.groups[0].entries[17].text"
+      ],
+      "t": "تصبح Dr. Tara Christie Kinsey رئيسة المدرسة الـ13."
+    },
+    {
+      "text": "In its 85th year, the Board of Trustees approves a new plan for the next five to ten years.",
+      "of": "3abcdf66",
+      "at": [
+        "charlotte-country-day:history.groups[0].entries[18].text"
+      ],
+      "t": "في عامها الـ85، يوافق مجلس الأمناء على خطة جديدة للسنوات الخمس إلى العشر القادمة."
+    },
+    {
+      "text": "Heads of School",
+      "of": "33a0ddd7",
+      "at": [
+        "charlotte-country-day:history.groups[1].heading"
+      ],
+      "t": "رؤساء المدرسة"
+    },
+    {
+      "text": "Thomas C. Burton",
+      "of": "eecd9544",
+      "at": [
+        "charlotte-country-day:history.groups[1].entries[0].title"
+      ],
+      "t": "Thomas C. Burton"
+    },
+    {
+      "text": "Nar Warren Taylor",
+      "of": "0afa7c3c",
+      "at": [
+        "charlotte-country-day:history.groups[1].entries[1].title"
+      ],
+      "t": "Nar Warren Taylor"
+    },
+    {
+      "text": "Led a school of 56 students.",
+      "of": "9623094d",
+      "at": [
+        "charlotte-country-day:history.groups[1].entries[1].text"
+      ],
+      "t": "قاد مدرسة تضمّ 56 طالبًا."
+    },
+    {
+      "text": "Thomas Stapleton",
+      "of": "4f99eaaf",
+      "at": [
+        "charlotte-country-day:history.groups[1].entries[2].title"
+      ],
+      "t": "Thomas Stapleton"
+    },
+    {
+      "text": "Robert Booker",
+      "of": "ed03a92d",
+      "at": [
+        "charlotte-country-day:history.groups[1].entries[3].title"
+      ],
+      "t": "Robert Booker"
+    },
+    {
+      "text": "David Howe",
+      "of": "046f2e22",
+      "at": [
+        "charlotte-country-day:history.groups[1].entries[4].title"
+      ],
+      "t": "David Howe"
+    },
+    {
+      "text": "Emerson Johnson",
+      "of": "4abfd30b",
+      "at": [
+        "charlotte-country-day:history.groups[1].entries[5].title"
+      ],
+      "t": "Emerson Johnson"
+    },
+    {
+      "text": "William Pfeifer",
+      "of": "3a11b693",
+      "at": [
+        "charlotte-country-day:history.groups[1].entries[6].title"
+      ],
+      "t": "William Pfeifer"
+    },
+    {
+      "text": "Mark Hagerman",
+      "of": "d90edbcd",
+      "at": [
+        "charlotte-country-day:history.groups[1].entries[7].title"
+      ],
+      "t": "Mark Hagerman"
+    },
+    {
+      "text": "Interim Head of School.",
+      "of": "30d43352",
+      "at": [
+        "charlotte-country-day:history.groups[1].entries[7].text",
+        "charlotte-country-day:history.groups[1].entries[12].text",
+        "charlotte-country-day:history.groups[1].entries[14].text"
+      ],
+      "t": "رئيس مؤقت للمدرسة."
+    },
+    {
+      "text": "Horton Reed",
+      "of": "a0209ab1",
+      "at": [
+        "charlotte-country-day:history.groups[1].entries[8].title"
+      ],
+      "t": "Horton Reed"
+    },
+    {
+      "text": "Robert Johnston",
+      "of": "6adde460",
+      "at": [
+        "charlotte-country-day:history.groups[1].entries[9].title"
+      ],
+      "t": "Robert Johnston"
+    },
+    {
+      "text": "Margaret Gragg",
+      "of": "abe7ff78",
+      "at": [
+        "charlotte-country-day:history.groups[1].entries[10].title"
+      ],
+      "t": "Margaret Gragg"
+    },
+    {
+      "text": "Mark Reed",
+      "of": "9e754380",
+      "at": [
+        "charlotte-country-day:history.groups[1].entries[11].title"
+      ],
+      "t": "Mark Reed"
+    },
+    {
+      "text": "David Mancos",
+      "of": "910b6d60",
+      "at": [
+        "charlotte-country-day:history.groups[1].entries[12].title",
+        "charlotte-country-day:history.groups[1].entries[14].title"
+      ],
+      "t": "David Mancos"
+    },
+    {
+      "text": "Marcel Gauthier",
+      "of": "79f8eea2",
+      "at": [
+        "charlotte-country-day:history.groups[1].entries[13].title"
+      ],
+      "t": "Marcel Gauthier"
+    },
+    {
+      "text": "Dr. Tara Christie Kinsey",
+      "of": "c5421dd3",
+      "at": [
+        "charlotte-country-day:history.groups[1].entries[15].title"
+      ],
+      "t": "Dr. Tara Christie Kinsey"
+    },
+    {
+      "text": "Since July 1, 2025.",
+      "of": "d99b90d1",
+      "at": [
+        "charlotte-country-day:history.groups[1].entries[15].text"
+      ],
+      "t": "منذ 1 يوليو 2025."
+    },
+    {
+      "text": "Seal, motto and colors",
+      "of": "43081538",
+      "at": [
+        "charlotte-country-day:history.groups[2].heading"
+      ],
+      "t": "الشعار والعبارة الشعارية والألوان"
+    },
+    {
+      "text": "“Fortitudine Ac Pietate”",
+      "of": "27714411",
+      "at": [
+        "charlotte-country-day:history.groups[2].entries[0].title"
+      ],
+      "t": "“Fortitudine Ac Pietate”"
+    },
+    {
+      "text": "Latin for “With Courage and Reverence.”",
+      "of": "8736e93b",
+      "at": [
+        "charlotte-country-day:history.groups[2].entries[0].text"
+      ],
+      "t": "عبارة لاتينية تعني «بشجاعة وخشوع»."
+    },
+    {
+      "text": "Green and gold",
+      "of": "7dd94c2d",
+      "at": [
+        "charlotte-country-day:history.groups[2].entries[1].title"
+      ],
+      "t": "الأخضر والذهبي"
+    },
+    {
+      "text": "The mascot is the Buccaneer (Bucs).",
+      "of": "70ee674a",
+      "at": [
+        "charlotte-country-day:history.groups[2].entries[1].text"
+      ],
+      "t": "التميمة هي Buccaneer (Bucs)."
+    },
+    {
+      "text": "The acorn",
+      "of": "5c3fc315",
+      "at": [
+        "charlotte-country-day:history.groups[2].entries[2].title"
+      ],
+      "t": "ثمرة البلّوط"
+    },
+    {
+      "text": "The school seal, first adopted in 1960, has always kept an acorn. The school says it stands for the patience needed to reach goals over a long time.",
+      "of": "32f867c7",
+      "at": [
+        "charlotte-country-day:history.groups[2].entries[2].text"
+      ],
+      "t": "حافظ شعار المدرسة، الذي اعتُمد أول مرة في 1960، دائمًا على ثمرة البلّوط. وتقول المدرسة إنها ترمز إلى الصبر اللازم لبلوغ الأهداف على مدى طويل."
+    },
+    {
+      "text": "Questions the school’s own pages leave open, to bring to a tour or an admissions call.",
+      "of": "1efec13f",
+      "at": [
+        "charlotte-country-day:ask.headline"
+      ],
+      "t": "أسئلة تتركها صفحات المدرسة نفسها دون إجابة، لطرحها خلال زيارة للمدرسة أو في مكالمة مع مكتب القبول."
+    },
+    {
+      "text": "Who counts as faculty in the 8:1 ratio: classroom teachers only, or all teaching staff?",
+      "of": "6b369d87",
+      "at": [
+        "charlotte-country-day:ask.questions[0]"
+      ],
+      "t": "مَن يُحتسب ضمن هيئة التدريس في نسبة 8:1: معلّمو الصفوف فقط، أم جميع الموظفين التدريسيين؟"
+    },
+    {
+      "text": "What is the average class size in the Lower, Middle and Upper School?",
+      "of": "540a56ae",
+      "at": [
+        "charlotte-country-day:ask.questions[1]"
+      ],
+      "t": "ما متوسط حجم الصف في Lower School وMiddle School وUpper School؟"
+    },
+    {
+      "text": "How many students are in the Lower School and the Middle School?",
+      "of": "15880071",
+      "at": [
+        "charlotte-country-day:ask.questions[2]"
+      ],
+      "t": "كم عدد الطلاب في Lower School وفي Middle School؟"
+    },
+    {
+      "text": "What share of Lower and Middle School faculty hold advanced degrees?",
+      "of": "ce1ab383",
+      "at": [
+        "charlotte-country-day:ask.questions[3]"
+      ],
+      "t": "ما نسبة أعضاء هيئة التدريس في Lower School وMiddle School الذين يحملون شهادات عليا؟"
+    },
+    {
+      "text": "How many years has the average teacher taught at Country Day?",
+      "of": "2f9b1ca9",
+      "at": [
+        "charlotte-country-day:ask.questions[4]"
+      ],
+      "t": "كم سنة درّس المعلّم في المتوسط في Country Day؟"
+    },
+    {
+      "text": "Which year does the 98% re-enrollment rate cover, and is it the same in every division?",
+      "of": "9468b121",
+      "at": [
+        "charlotte-country-day:ask.questions[5]"
+      ],
+      "t": "أي سنة تشملها نسبة إعادة التسجيل البالغة 98%، وهل هي نفسها في كل قسم؟"
+    },
+    {
+      "text": "December 14, 2026",
+      "of": "89c1fb3d",
+      "at": [
+        "charlotte-country-day:ask.asOf"
+      ],
+      "t": "14 ديسمبر 2026"
+    }
+  ]
+}

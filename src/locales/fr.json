@@ -44,7 +44,8 @@
     "international-travel": "Ouverture internationale",
     "learning-support": "Soutien à l’apprentissage et services aux élèves",
     "faith-spiritual-life": "Foi et vie spirituelle",
-    "read-reviews": "Lire les avis"
+    "read-reviews": "Lire les avis",
+    "school-at-a-glance": "L’école en bref"
   },
   "metrics": {
     "admissions.redesign-research": "Dossier de recherche sur les admissions (2026)",
@@ -96,7 +97,8 @@
     "win-loss": "Bilans victoires-défaites",
     "international-travel.redesign-research": "Dossier de recherche sur l’ouverture internationale (2026)",
     "learning-support.redesign-research": "Recherche sur le soutien à l’apprentissage (2026)",
-    "faith-spiritual-life.redesign-research": "Recherche sur la foi et la vie spirituelle (2026)"
+    "faith-spiritual-life.redesign-research": "Recherche sur la foi et la vie spirituelle (2026)",
+    "school-at-a-glance.redesign-research": "Recherche sur l’école en bref (2026)"
   },
   "nav": {
     "brandName": "Charlotte School Insights",
@@ -743,7 +745,14 @@
     "faith-spiritual-life.service": "Service et missions",
     "faith-spiritual-life.staff": "Qui anime la vie spirituelle",
     "faith-spiritual-life.parents": "La vie de foi pour les parents",
-    "faith-spiritual-life.ask": "Questions à poser à l’école"
+    "faith-spiritual-life.ask": "Questions à poser à l’école",
+    "school-at-a-glance.size": "Élèves et campus",
+    "school-at-a-glance.faculty": "Le corps enseignant",
+    "school-at-a-glance.stay": "Les familles qui restent",
+    "school-at-a-glance.governance": "Accréditation et direction",
+    "school-at-a-glance.finances": "Les finances de l’école",
+    "school-at-a-glance.history": "Histoire",
+    "school-at-a-glance.ask": "Questions à poser à l’école"
   },
   "cardLabels": {
     "afternoonRhythm": "Le rythme de l’après-midi",
@@ -946,6 +955,28 @@
     "statementOfFaith": "Déclaration de croyances, dans les mots de l’école",
     "tenets": "Ce que l’école dit croire",
     "outcomes": "Ce que l’école espère que les élèves deviendront",
+    "asOf": "Recherche à jour au {{date}}."
+  },
+  "glance": {
+    "code": {
+      "accredited": "ACCRÉDITÉE",
+      "member": "MEMBRE",
+      "head": "DIRECTION",
+      "leader": "RESPONSABLE",
+      "board": "CONSEIL",
+      "mission": "MISSION",
+      "plan": "PLAN",
+      "motto": "DEVISE",
+      "colors": "COULEURS",
+      "seal": "SCEAU",
+      "notStated": "NON PRÉCISÉ"
+    },
+    "legend": {
+      "notStated": "absent du site de l’école, ce qui ne veut pas dire faux"
+    },
+    "entriesScroll_one": "{{count}} entrée. Faites défiler la liste pour la voir.",
+    "entriesScroll_many": "{{count}} d’entrées. Faites défiler la liste pour toutes les voir.",
+    "entriesScroll_other": "{{count}} entrées. Faites défiler la liste pour toutes les voir.",
     "asOf": "Recherche à jour au {{date}}."
   },
   "travel": {

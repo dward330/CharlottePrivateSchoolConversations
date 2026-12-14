@@ -1,0 +1,1269 @@
+{
+  "topic": "school-at-a-glance",
+  "lang": "ht",
+  "generated": "i18n_extract.mjs",
+  "note": "Translate each `text` into `t`. Leave `of` and `at` untouched — they are how the overlay is rebuilt and drift-checked.",
+  "strings": [
+    {
+      "text": "Charlotte Country Day is a junior kindergarten through grade 12 school that opened in 1941. It enrolled 1,745 students for 2026–27 and reports 8 students for every faculty member.",
+      "of": "211a544e",
+      "at": [
+        "charlotte-country-day:lead.strong"
+      ],
+      "t": "Charlotte Country Day se yon lekòl ki soti Junior Kindergarten rive nan 12yèm ane, epi li louvri an 1941. Li te enskri 1,745 elèv pou 2026–27, epi li di li gen 8 elèv pou chak pwofesè."
+    },
+    {
+      "text": "Two bodies accredit it: the Southern Association of Colleges and Schools and the Southern Association of Independent Schools.",
+      "of": "6499e541",
+      "at": [
+        "charlotte-country-day:lead.muted"
+      ],
+      "t": "De òganis akredite l: Southern Association of Colleges and Schools ak Southern Association of Independent Schools."
+    },
+    {
+      "text": "students enrolled",
+      "of": "fa248fae",
+      "at": [
+        "charlotte-country-day:stats[0].label"
+      ],
+      "t": "elèv ki enskri"
+    },
+    {
+      "text": "2026–27, junior kindergarten through grade 12",
+      "of": "94a7310f",
+      "at": [
+        "charlotte-country-day:stats[0].note"
+      ],
+      "t": "2026–27, depi Junior Kindergarten rive nan 12yèm ane"
+    },
+    {
+      "text": "students per faculty member",
+      "of": "3ab68ac0",
+      "at": [
+        "charlotte-country-day:stats[1].label"
+      ],
+      "t": "elèv pou chak pwofesè"
+    },
+    {
+      "text": "the school’s average; it publishes no class size",
+      "of": "f9a256a2",
+      "at": [
+        "charlotte-country-day:stats[1].note"
+      ],
+      "t": "mwayèn lekòl la; li pa pibliye gwosè klas yo"
+    },
+    {
+      "text": "re-enrollment rate",
+      "of": "909ffcc7",
+      "at": [
+        "charlotte-country-day:stats[2].label"
+      ],
+      "t": "to re-enskripsyon"
+    },
+    {
+      "text": "students returning the next year; the school does not say which year",
+      "of": "976e68fb",
+      "at": [
+        "charlotte-country-day:stats[2].note"
+      ],
+      "t": "elèv ki retounen ane apre a; lekòl la pa di ki ane"
+    },
+    {
+      "text": "year founded",
+      "of": "c035c459",
+      "at": [
+        "charlotte-country-day:stats[3].label"
+      ],
+      "t": "ane fondasyon"
+    },
+    {
+      "text": "opened September 22, 1941",
+      "of": "d11d63e8",
+      "at": [
+        "charlotte-country-day:stats[3].note"
+      ],
+      "t": "louvri 22 septanm 1941"
+    },
+    {
+      "text": "Country Day enrolled 1,745 students for 2026–27, 536 of them in the Upper School. It reports 8 students for every faculty member, but it does not publish an average class size.",
+      "of": "66af0d19",
+      "at": [
+        "charlotte-country-day:size.headline"
+      ],
+      "t": "Country Day te enskri 1,745 elèv pou 2026–27, 536 ladan yo nan Upper School. Li di li gen 8 elèv pou chak pwofesè, men li pa pibliye yon gwosè klas mwayen."
+    },
+    {
+      "text": "Students enrolled",
+      "of": "f19866ce",
+      "at": [
+        "charlotte-country-day:size.cells[0].title"
+      ],
+      "t": "Elèv ki enskri"
+    },
+    {
+      "text": "“Students enrolled for 2026-27 school year,” in junior kindergarten through grade 12. Country Day calls itself an independent, coeducational school: boys and girls learn together.",
+      "of": "ca37b2f3",
+      "at": [
+        "charlotte-country-day:size.cells[0].text"
+      ],
+      "t": "“Elèv ki enskri pou ane lekòl 2026-27 la,” depi Junior Kindergarten rive nan 12yèm ane. Country Day di li se yon lekòl endepandan ak miks: ti gason ak ti fi aprann ansanm."
+    },
+    {
+      "text": "Upper School students",
+      "of": "91a4e95b",
+      "at": [
+        "charlotte-country-day:size.cells[1].title"
+      ],
+      "t": "Elèv Upper School"
+    },
+    {
+      "text": "Students in grades 9–12, from the school’s 2026–27 profile.",
+      "of": "29b6ed45",
+      "at": [
+        "charlotte-country-day:size.cells[1].text"
+      ],
+      "t": "Elèv nan grad 9–12, dapre pwofil 2026–27 lekòl la."
+    },
+    {
+      "text": "Lower and Middle School students",
+      "of": "8e673d7c",
+      "at": [
+        "charlotte-country-day:size.cells[2].title"
+      ],
+      "t": "Elèv Lower School ak Middle School"
+    },
+    {
+      "text": "The school does not give a count for grades JK–8.",
+      "of": "22eb08a0",
+      "at": [
+        "charlotte-country-day:size.cells[2].text"
+      ],
+      "t": "Lekòl la pa bay yon kantite pou grad JK–8."
+    },
+    {
+      "text": "Students per faculty member",
+      "of": "11c32160",
+      "at": [
+        "charlotte-country-day:size.cells[3].title"
+      ],
+      "t": "Elèv pou chak pwofesè"
+    },
+    {
+      "text": "The school’s “Average student/faculty ratio.” It does not say which staff count as faculty, so this is not the same as class size.",
+      "of": "936ecc3c",
+      "at": [
+        "charlotte-country-day:size.cells[3].text"
+      ],
+      "t": "“Rapò mwayen elèv/pwofesè” lekòl la. Li pa di ki manm estaf li konte kòm pwofesè, kidonk sa pa menm bagay ak gwosè klas."
+    },
+    {
+      "text": "Students per faculty member, Upper School",
+      "of": "28213c1c",
+      "at": [
+        "charlotte-country-day:size.cells[4].title"
+      ],
+      "t": "Elèv pou chak pwofesè, Upper School"
+    },
+    {
+      "text": "Grades 9–12 only, from the school’s 2026–27 profile.",
+      "of": "5e6062b0",
+      "at": [
+        "charlotte-country-day:size.cells[4].text"
+      ],
+      "t": "Sèlman grad 9–12, dapre pwofil 2026–27 lekòl la."
+    },
+    {
+      "text": "Average class size",
+      "of": "5c99d281",
+      "at": [
+        "charlotte-country-day:size.cells[5].title"
+      ],
+      "t": "Gwosè klas mwayen"
+    },
+    {
+      "text": "The school’s pages give no class size for any grade.",
+      "of": "7f609c17",
+      "at": [
+        "charlotte-country-day:size.cells[5].text"
+      ],
+      "t": "Paj lekòl la pa bay gwosè klas pou okenn grad."
+    },
+    {
+      "text": "Where families live",
+      "of": "0d4252be",
+      "at": [
+        "charlotte-country-day:size.cells[6].title"
+      ],
+      "t": "Kote fanmi yo rete"
+    },
+    {
+      "text": "“Mecklenburg County ZIP codes represented, with families also coming from Union, Cabarrus, Iredell, Stanly, Gaston, and York counties.”",
+      "of": "1abae775",
+      "at": [
+        "charlotte-country-day:size.cells[6].text"
+      ],
+      "t": "“Kòd postal Mecklenburg County ki reprezante, ak fanmi ki soti tou nan konte Union, Cabarrus, Iredell, Stanly, Gaston ak York.”"
+    },
+    {
+      "text": "Campuses",
+      "of": "efbdf904",
+      "at": [
+        "charlotte-country-day:size.cells[7].title"
+      ],
+      "t": "Kanpis"
+    },
+    {
+      "text": "117 acres",
+      "of": "1785003e",
+      "at": [
+        "charlotte-country-day:size.cells[7].value"
+      ],
+      "t": "117 akr"
+    },
+    {
+      "text": "The Cannon Campus (grades JK–4 and 9–12) and the Bissell Campus (grades 5–8) are four miles apart in south Charlotte. Together they cover about 117 acres. Our Farm, a 330-acre outdoor learning lab near Weddington, is the third campus.",
+      "of": "54d6ea6c",
+      "at": [
+        "charlotte-country-day:size.cells[7].text"
+      ],
+      "t": "Cannon Campus (grad JK–4 ak 9–12) ak Bissell Campus (grad 5–8) se kat mil distans youn ak lòt nan sid Charlotte. Ansanm, yo kouvri anviwon 117 akr. Our Farm, yon laboratwa aprantisaj deyò ki gen 330 akr toupre Weddington, se twazyèm kanpis la."
+    },
+    {
+      "text": "Students of color",
+      "of": "bd607bcd",
+      "at": [
+        "charlotte-country-day:size.cells[8].title"
+      ],
+      "t": "Elèv ki pa blan (students of color)"
+    },
+    {
+      "text": "From the school’s 2026–27 profile. Its diversity page gives the same figure.",
+      "of": "f99c40f8",
+      "at": [
+        "charlotte-country-day:size.cells[8].text"
+      ],
+      "t": "Dapre pwofil 2026–27 lekòl la. Paj divèsite li bay menm chif la."
+    },
+    {
+      "text": "International students",
+      "of": "67ddb06d",
+      "at": [
+        "charlotte-country-day:size.cells[9].title"
+      ],
+      "t": "Elèv entènasyonal"
+    },
+    {
+      "text": "From the school’s 2026–27 profile, which does not say how it counts them.",
+      "of": "db16073e",
+      "at": [
+        "charlotte-country-day:size.cells[9].text"
+      ],
+      "t": "Dapre pwofil 2026–27 lekòl la, ki pa di kijan li konte yo."
+    },
+    {
+      "text": "Country Day has 350 full-time faculty and staff. In the Upper School, 82% of faculty hold advanced degrees. The school does not publish that figure for the Lower or Middle School, or how long teachers stay.",
+      "of": "77f5f202",
+      "at": [
+        "charlotte-country-day:faculty.headline"
+      ],
+      "t": "Country Day gen 350 pwofesè ak anplwaye aplentan. Nan Upper School, 82% pwofesè yo gen diplòm avanse. Lekòl la pa pibliye chif sa a pou Lower School oswa Middle School, ni konbyen tan pwofesè yo rete."
+    },
+    {
+      "text": "Faculty and staff",
+      "of": "c7978ad0",
+      "at": [
+        "charlotte-country-day:faculty.cells[0].title"
+      ],
+      "t": "Pwofesè ak anplwaye"
+    },
+    {
+      "text": "“full-time faculty and staff.” The school does not give a separate count of teachers for the whole school.",
+      "of": "fab400f4",
+      "at": [
+        "charlotte-country-day:faculty.cells[0].text"
+      ],
+      "t": "“pwofesè ak anplwaye aplentan.” Lekòl la pa bay yon kantite apa pou pwofesè nan tout lekòl la."
+    },
+    {
+      "text": "Upper School staff",
+      "of": "866b60d7",
+      "at": [
+        "charlotte-country-day:faculty.cells[1].title"
+      ],
+      "t": "Estaf Upper School"
+    },
+    {
+      "text": "“Administrative and teaching staff” in grades 9–12, from the school’s 2026–27 profile.",
+      "of": "b6797116",
+      "at": [
+        "charlotte-country-day:faculty.cells[1].text"
+      ],
+      "t": "“Estaf administratif ak estaf ansèyman” nan grad 9–12, dapre pwofil 2026–27 lekòl la."
+    },
+    {
+      "text": "Advanced degrees, Upper School",
+      "of": "2e34519a",
+      "at": [
+        "charlotte-country-day:faculty.cells[2].title"
+      ],
+      "t": "Diplòm avanse, Upper School"
+    },
+    {
+      "text": "Share of Upper School faculty (grades 9–12) who hold advanced degrees, such as a master’s.",
+      "of": "47a4ba29",
+      "at": [
+        "charlotte-country-day:faculty.cells[2].text"
+      ],
+      "t": "Pousantaj pwofesè Upper School (grad 9–12) ki gen diplòm avanse, tankou yon metriz."
+    },
+    {
+      "text": "Advanced degrees, Lower and Middle School",
+      "of": "ef00b22d",
+      "at": [
+        "charlotte-country-day:faculty.cells[3].title"
+      ],
+      "t": "Diplòm avanse, Lower School ak Middle School"
+    },
+    {
+      "text": "The school publishes this figure for the Upper School only.",
+      "of": "35771d05",
+      "at": [
+        "charlotte-country-day:faculty.cells[3].text"
+      ],
+      "t": "Lekòl la pibliye chif sa a pou Upper School sèlman."
+    },
+    {
+      "text": "Professional development, Upper School",
+      "of": "89cb8b43",
+      "at": [
+        "charlotte-country-day:faculty.cells[4].title"
+      ],
+      "t": "Fòmasyon pwofesyonèl, Upper School"
+    },
+    {
+      "text": "Share of Upper School faculty who take part in professional development each year.",
+      "of": "b5a84584",
+      "at": [
+        "charlotte-country-day:faculty.cells[4].text"
+      ],
+      "t": "Pousantaj pwofesè Upper School ki patisipe nan fòmasyon pwofesyonèl chak ane."
+    },
+    {
+      "text": "Faculty of color",
+      "of": "2bc7df37",
+      "at": [
+        "charlotte-country-day:faculty.cells[5].title"
+      ],
+      "t": "Pwofesè ki pa blan (faculty of color)"
+    },
+    {
+      "text": "Faculty who identify as people of color, from the school’s diversity page.",
+      "of": "984c640d",
+      "at": [
+        "charlotte-country-day:faculty.cells[5].text"
+      ],
+      "t": "Pwofesè ki idantifye tèt yo kòm moun ki pa blan (people of color), dapre paj divèsite lekòl la."
+    },
+    {
+      "text": "How long teachers stay",
+      "of": "32fded25",
+      "at": [
+        "charlotte-country-day:faculty.cells[6].title"
+      ],
+      "t": "Konbyen tan pwofesè yo rete"
+    },
+    {
+      "text": "The school does not publish average years of teaching at Country Day.",
+      "of": "3e11fb93",
+      "at": [
+        "charlotte-country-day:faculty.cells[6].text"
+      ],
+      "t": "Lekòl la pa pibliye mwayèn ane pwofesè yo anseye nan Country Day."
+    },
+    {
+      "text": "Upper School faculty distinctions.",
+      "of": "87da6072",
+      "at": [
+        "charlotte-country-day:faculty.note.strong"
+      ],
+      "t": "Distenksyon pwofesè Upper School yo."
+    },
+    {
+      "text": "The 2026–27 profile lists them. Some teachers are AP exam readers or National Board graders, and some are National Board Certified. Some are Klingenstein Fellows (a leadership program for independent school teachers). Others won Arts and Science or World Affairs Council grants.",
+      "of": "3daa2c87",
+      "at": [
+        "charlotte-country-day:faculty.note.text"
+      ],
+      "t": "Pwofil 2026–27 la bay lis yo. Gen pwofesè ki korektè egzamen AP oswa korektè National Board, epi gen kèk ki gen sètifikasyon National Board. Gen kèk ki se Klingenstein Fellows (yon pwogram lidèchip pou pwofesè lekòl endepandan). Lòt yo te genyen sibvansyon Arts and Science oswa World Affairs Council."
+    },
+    {
+      "text": "98% of students re-enroll, Country Day says. Its alumni network counts 8,027 people worldwide.",
+      "of": "33f59845",
+      "at": [
+        "charlotte-country-day:stay.headline"
+      ],
+      "t": "98% elèv yo re-enskri, Country Day di. Rezo ansyen elèv li konte 8,027 moun toupatou nan lemond."
+    },
+    {
+      "text": "Re-enrollment rate",
+      "of": "523109e7",
+      "at": [
+        "charlotte-country-day:stay.cells[0].title"
+      ],
+      "t": "To re-enskripsyon"
+    },
+    {
+      "text": "The share of students who come back the next year. The school does not say which year the rate covers.",
+      "of": "5b513663",
+      "at": [
+        "charlotte-country-day:stay.cells[0].text"
+      ],
+      "t": "Pousantaj elèv ki retounen ane apre a. Lekòl la pa di ki ane to a kouvri."
+    },
+    {
+      "text": "Alumni network",
+      "of": "d7478e99",
+      "at": [
+        "charlotte-country-day:stay.cells[1].title"
+      ],
+      "t": "Rezo ansyen elèv"
+    },
+    {
+      "text": "“Total number of alumni network worldwide.”",
+      "of": "bae65f9d",
+      "at": [
+        "charlotte-country-day:stay.cells[1].text"
+      ],
+      "t": "“Kantite total rezo ansyen elèv toupatou nan lemond.”"
+    },
+    {
+      "text": "Re-enrollment by division",
+      "of": "261df4f7",
+      "at": [
+        "charlotte-country-day:stay.cells[2].title"
+      ],
+      "t": "Re-enskripsyon pa divizyon"
+    },
+    {
+      "text": "The school gives one rate for the whole school.",
+      "of": "0cd664b9",
+      "at": [
+        "charlotte-country-day:stay.cells[2].text"
+      ],
+      "t": "Lekòl la bay yon sèl to pou tout lekòl la."
+    },
+    {
+      "text": "Two outside bodies accredit Country Day. A Head of School runs it, and a Board of Trustees governs it.",
+      "of": "5d4ea51b",
+      "at": [
+        "charlotte-country-day:governance.headline"
+      ],
+      "t": "De òganis deyò akredite Country Day. Yon Direktè Jeneral Lekòl dirije l, epi yon Konsèy Administrasyon gouvène l."
+    },
+    {
+      "text": "Southern Association of Colleges and Schools",
+      "of": "256c3797",
+      "at": [
+        "charlotte-country-day:governance.groups[0].entries[0].title"
+      ],
+      "t": "Southern Association of Colleges and Schools"
+    },
+    {
+      "text": "A regional accrediting body that reviews schools against set standards.",
+      "of": "1491c2e8",
+      "at": [
+        "charlotte-country-day:governance.groups[0].entries[0].text"
+      ],
+      "t": "Yon òganis akreditasyon rejyonal ki evalye lekòl yo dapre nòm ki fikse."
+    },
+    {
+      "text": "Southern Association of Independent Schools",
+      "of": "3616831c",
+      "at": [
+        "charlotte-country-day:governance.groups[0].entries[1].title"
+      ],
+      "t": "Southern Association of Independent Schools"
+    },
+    {
+      "text": "An accrediting body for independent schools in the South. An independent school is governed by its own board of trustees.",
+      "of": "3cba212a",
+      "at": [
+        "charlotte-country-day:governance.groups[0].entries[1].text"
+      ],
+      "t": "Yon òganis akreditasyon pou lekòl endepandan nan Sid peyi a. Yon lekòl endepandan gouvène pa pwòp konsèy administrasyon li."
+    },
+    {
+      "text": "National and state associations",
+      "of": "350ab67d",
+      "at": [
+        "charlotte-country-day:governance.groups[0].entries[2].title"
+      ],
+      "t": "Asosyasyon nasyonal ak asosyasyon eta"
+    },
+    {
+      "text": "The school lists these among its “selected memberships.” Two are groups of independent schools: the National Association of Independent Schools and the North Carolina Association of Independent Schools. The others are the Council for Advancement and Support of Education (CASE), the College Board and the International Baccalaureate Diploma Program.",
+      "of": "ec7ac98e",
+      "at": [
+        "charlotte-country-day:governance.groups[0].entries[2].text"
+      ],
+      "t": "Lekòl la mete yo pami “kèk nan manm li fè pati.” De ladan yo se gwoup lekòl endepandan: National Association of Independent Schools ak North Carolina Association of Independent Schools. Lòt yo se Council for Advancement and Support of Education (CASE), College Board ak International Baccalaureate Diploma Program."
+    },
+    {
+      "text": "Membership is not accreditation.",
+      "of": "caab397e",
+      "at": [
+        "charlotte-country-day:governance.groups[0].entries[2].muted"
+      ],
+      "t": "Fè pati yon asosyasyon pa vle di akreditasyon."
+    },
+    {
+      "text": "Dr. Tara Christie Kinsey, Head of School",
+      "of": "0ed2fcfa",
+      "at": [
+        "charlotte-country-day:governance.groups[0].entries[3].title"
+      ],
+      "t": "Dr. Tara Christie Kinsey, Direktè Jeneral Lekòl la"
+    },
+    {
+      "text": "She became Country Day’s 13th Head of School on July 1, 2025.",
+      "of": "4214562e",
+      "at": [
+        "charlotte-country-day:governance.groups[0].entries[3].text"
+      ],
+      "t": "Li te vin 13yèm Direktè Jeneral Lekòl Country Day 1ye jiyè 2025."
+    },
+    {
+      "text": "Division heads",
+      "of": "f12f921d",
+      "at": [
+        "charlotte-country-day:governance.groups[0].entries[4].title"
+      ],
+      "t": "Direktè divizyon yo"
+    },
+    {
+      "text": "Nidhi McVicar leads the Upper School, Michael Rinehart the Middle School and Warren Sepkowitz the Lower School. Dr. Jeremy Moore is Assistant Head of School.",
+      "of": "e8d5e9fb",
+      "at": [
+        "charlotte-country-day:governance.groups[0].entries[4].text"
+      ],
+      "t": "Nidhi McVicar dirije Upper School, Michael Rinehart dirije Middle School, epi Warren Sepkowitz dirije Lower School. Dr. Jeremy Moore se Asistan Direktè Jeneral Lekòl la."
+    },
+    {
+      "text": "Board of Trustees, 2026–27",
+      "of": "2dc283a7",
+      "at": [
+        "charlotte-country-day:governance.groups[0].entries[5].title"
+      ],
+      "t": "Konsèy Administrasyon, 2026–27"
+    },
+    {
+      "text": "Co-chairs Dr. Lauren I. Browne and Ronald E. Eliasek, Jr. lead the board. The school lists every trustee by name. The Head of School serves on the board because of her role.",
+      "of": "8ace98c1",
+      "at": [
+        "charlotte-country-day:governance.groups[0].entries[5].text"
+      ],
+      "t": "Ko-prezidan Dr. Lauren I. Browne ak Ronald E. Eliasek, Jr. dirije konsèy la. Lekòl la bay non chak manm konsèy la. Direktè Jeneral Lekòl la chita nan konsèy la akoz wòl li."
+    },
+    {
+      "text": "The school’s mission",
+      "of": "71e11ede",
+      "at": [
+        "charlotte-country-day:governance.groups[0].entries[6].title"
+      ],
+      "t": "Misyon lekòl la"
+    },
+    {
+      "text": "“Through excellence in education, Charlotte Country Day School develops the potential of each student by fostering intellectual curiosity, principled character, ethical leadership, and a responsibility to serve.”",
+      "of": "5b624b31",
+      "at": [
+        "charlotte-country-day:governance.groups[0].entries[6].text"
+      ],
+      "t": "“Atravè ekselans nan edikasyon, Charlotte Country Day School devlope potansyèl chak elèv lè li ankouraje kiryozite entelektyèl, yon karaktè ki gen prensip, yon lidèchip etik, ak yon responsablite pou sèvi.”"
+    },
+    {
+      "text": "The Bold Visionary Plan",
+      "of": "4a207f50",
+      "at": [
+        "charlotte-country-day:governance.groups[0].entries[7].title",
+        "charlotte-country-day:history.groups[0].entries[18].title"
+      ],
+      "t": "Bold Visionary Plan"
+    },
+    {
+      "text": "In 2026 the Board of Trustees unanimously approved the Bold Visionary Plan. It rests on four strategic pillars and looks five to ten years ahead.",
+      "of": "6f2218df",
+      "at": [
+        "charlotte-country-day:governance.groups[0].entries[7].text"
+      ],
+      "t": "An 2026, Konsèy Administrasyon an te apwouve Bold Visionary Plan la alinanimite. Li chita sou kat pilye estratejik epi li gade senk a dis ane devan."
+    },
+    {
+      "text": "Country Day reports an $86.8 million endowment as of June 30, 2026. It raised $3.1 million for its annual fund in 2025–26, and says tuition covers only 80–85% of the cost per student.",
+      "of": "576c1c6a",
+      "at": [
+        "charlotte-country-day:finances.headline"
+      ],
+      "t": "Country Day di li gen yon dotasyon $86.8 milyon depi 30 jen 2026. Li te ranmase $3.1 milyon pou fon anyèl li an 2025–26, epi li di frè eskolè yo kouvri sèlman 80–85% nan sa sa koute pou chak elèv."
+    },
+    {
+      "text": "Endowment",
+      "of": "c8b0b84c",
+      "at": [
+        "charlotte-country-day:finances.cells[0].title"
+      ],
+      "t": "Dotasyon"
+    },
+    {
+      "text": "$86.8 million",
+      "of": "d5aec543",
+      "at": [
+        "charlotte-country-day:finances.cells[0].value"
+      ],
+      "t": "$86.8 milyon"
+    },
+    {
+      "text": "An endowment is money the school invests and draws on each year. Figure “as of 6/30/26.”",
+      "of": "bfcc57e6",
+      "at": [
+        "charlotte-country-day:finances.cells[0].text"
+      ],
+      "t": "Yon dotasyon se lajan lekòl la envesti epi li tire ladan l chak ane. Chif la se “jan li te ye 6/30/26.”"
+    },
+    {
+      "text": "Annual fund, 2025–26",
+      "of": "e419fbdf",
+      "at": [
+        "charlotte-country-day:finances.cells[1].title"
+      ],
+      "t": "Fon anyèl, 2025–26"
+    },
+    {
+      "text": "$3.1 million",
+      "of": "d0b76489",
+      "at": [
+        "charlotte-country-day:finances.cells[1].value"
+      ],
+      "t": "$3.1 milyon"
+    },
+    {
+      "text": "Raised “for the Country Day Fund in 2025-26, our top fundraising priority.” An annual fund collects gifts each year toward the school’s day-to-day costs.",
+      "of": "195ef20f",
+      "at": [
+        "charlotte-country-day:finances.cells[1].text"
+      ],
+      "t": "Ranmase “pou Country Day Fund an 2025-26, premye priyorite nou nan ranmase lajan.” Yon fon anyèl ranmase don chak ane pou depans chak jou lekòl la."
+    },
+    {
+      "text": "Annual fund’s share of the budget",
+      "of": "a3aa5981",
+      "at": [
+        "charlotte-country-day:finances.cells[2].title"
+      ],
+      "t": "Pati fon anyèl la nan bidjè a"
+    },
+    {
+      "text": "The share of the operating budget that comes from the Country Day Fund.",
+      "of": "9a12b0c1",
+      "at": [
+        "charlotte-country-day:finances.cells[2].text"
+      ],
+      "t": "Pati nan bidjè fonksyònman an ki soti nan Country Day Fund."
+    },
+    {
+      "text": "What tuition covers",
+      "of": "651fc405",
+      "at": [
+        "charlotte-country-day:finances.cells[3].title"
+      ],
+      "t": "Sa frè eskolè yo kouvri"
+    },
+    {
+      "text": "The school says “tuition covers only 80–85% of the cost per student each year.”",
+      "of": "0a57bff7",
+      "at": [
+        "charlotte-country-day:finances.cells[3].text"
+      ],
+      "t": "Lekòl la di “frè eskolè yo kouvri sèlman 80–85% nan sa sa koute pou chak elèv chak ane.”"
+    },
+    {
+      "text": "Average gift",
+      "of": "0ea6307e",
+      "at": [
+        "charlotte-country-day:finances.cells[4].title"
+      ],
+      "t": "Don mwayen"
+    },
+    {
+      "text": "The average gift to the Country Day Fund.",
+      "of": "8190f7ec",
+      "at": [
+        "charlotte-country-day:finances.cells[4].text"
+      ],
+      "t": "Mwayèn don yo bay Country Day Fund."
+    },
+    {
+      "text": "Endowment and scholarship funds",
+      "of": "a3486871",
+      "at": [
+        "charlotte-country-day:finances.cells[5].title"
+      ],
+      "t": "Fon dotasyon ak fon bous"
+    },
+    {
+      "text": "The school has 78 “restricted and unrestricted endowment and scholarship funds.” A restricted fund can be spent only on the purpose its donor chose.",
+      "of": "32000944",
+      "at": [
+        "charlotte-country-day:finances.cells[5].text"
+      ],
+      "t": "Lekòl la gen 78 “fon dotasyon ak fon bous, ki gen restriksyon oswa ki pa gen restriksyon.” Yon fon ki gen restriksyon ka depanse sèlman pou objektif donatè a te chwazi."
+    },
+    {
+      "text": "Annual report",
+      "of": "4f248f4c",
+      "at": [
+        "charlotte-country-day:finances.cells[6].title"
+      ],
+      "t": "Rapò anyèl"
+    },
+    {
+      "text": "The school’s site does not publish an annual report with income, spending or debt. Financial aid totals are in Financial Aid & Tuition.",
+      "of": "54d49855",
+      "at": [
+        "charlotte-country-day:finances.cells[6].text"
+      ],
+      "t": "Sit lekòl la pa pibliye yon rapò anyèl ak revni, depans oswa dèt. Total èd finansye yo nan Èd Finansye ak Frè Eskolè."
+    },
+    {
+      "text": "Country Day opened on September 22, 1941, with 18 students. These are the moves and firsts the school marks on its own timeline.",
+      "of": "a5dd7bd7",
+      "at": [
+        "charlotte-country-day:history.headline"
+      ],
+      "t": "Country Day te louvri 22 septanm 1941, ak 18 elèv. Men demenajman ak premye fwa lekòl la make sou pwòp kwonoloji li."
+    },
+    {
+      "text": "The school opens",
+      "of": "98ab1ae9",
+      "at": [
+        "charlotte-country-day:history.groups[0].entries[0].title"
+      ],
+      "t": "Lekòl la louvri"
+    },
+    {
+      "text": "Country Day opens on September 22, 1941, with 18 students in a home on Morehead St. Founding headmaster Dr. Thomas Burton leads it until 1945.",
+      "of": "fbbae3a1",
+      "at": [
+        "charlotte-country-day:history.groups[0].entries[0].text"
+      ],
+      "t": "Country Day louvri 22 septanm 1941, ak 18 elèv nan yon kay sou Morehead St. Premye direktè fondatè a, Dr. Thomas Burton, dirije l jiska 1945."
+    },
+    {
+      "text": "A financial aid commitment",
+      "of": "ddc95b86",
+      "at": [
+        "charlotte-country-day:history.groups[0].entries[1].title"
+      ],
+      "t": "Yon angajman pou èd finansye"
+    },
+    {
+      "text": "The school announces plans “to offer financial aid to at least 20 percent of its students.”",
+      "of": "17439d60",
+      "at": [
+        "charlotte-country-day:history.groups[0].entries[1].text"
+      ],
+      "t": "Lekòl la anonse plan “pou ofri èd finansye bay omwen 20 pousan elèv li yo.”"
+    },
+    {
+      "text": "French from preschool",
+      "of": "0d0ed34e",
+      "at": [
+        "charlotte-country-day:history.groups[0].entries[2].title"
+      ],
+      "t": "Franse depi preskolè"
+    },
+    {
+      "text": "French is offered from preschool through grade nine.",
+      "of": "33c2cb6d",
+      "at": [
+        "charlotte-country-day:history.groups[0].entries[2].text"
+      ],
+      "t": "Yo ofri franse depi preskolè rive nan nevyèm ane."
+    },
+    {
+      "text": "The Cannon Campus opens",
+      "of": "e5def54b",
+      "at": [
+        "charlotte-country-day:history.groups[0].entries[3].title"
+      ],
+      "t": "Cannon Campus louvri"
+    },
+    {
+      "text": "The school moves to its current Cannon Campus on Carmel Road, with six buildings.",
+      "of": "d5c5b0da",
+      "at": [
+        "charlotte-country-day:history.groups[0].entries[3].text"
+      ],
+      "t": "Lekòl la deplase nan Cannon Campus kote li ye kounye a, sou Carmel Road, ak sis batiman."
+    },
+    {
+      "text": "The first graduating class",
+      "of": "e8a70bbc",
+      "at": [
+        "charlotte-country-day:history.groups[0].entries[4].title"
+      ],
+      "t": "Premye pwomosyon ki gradye"
+    },
+    {
+      "text": "Country Day graduates its first seniors, “a class of just 15 students.”",
+      "of": "ed8e0ba1",
+      "at": [
+        "charlotte-country-day:history.groups[0].entries[4].text"
+      ],
+      "t": "Country Day fè premye elèv dènye ane li yo gradye, “yon pwomosyon ki gen sèlman 15 elèv.”"
+    },
+    {
+      "text": "The campus doubles",
+      "of": "007155d3",
+      "at": [
+        "charlotte-country-day:history.groups[0].entries[5].title"
+      ],
+      "t": "Kanpis la double"
+    },
+    {
+      "text": "The school buys 30 more acres and adds buildings from 1972 to 1992.",
+      "of": "e4ddb404",
+      "at": [
+        "charlotte-country-day:history.groups[0].entries[5].text"
+      ],
+      "t": "Lekòl la achte 30 akr anplis epi li ajoute batiman soti 1972 rive 1992."
+    },
+    {
+      "text": "Merger with Carmel Academy",
+      "of": "8b6d6d01",
+      "at": [
+        "charlotte-country-day:history.groups[0].entries[6].title"
+      ],
+      "t": "Fizyon ak Carmel Academy"
+    },
+    {
+      "text": "The merger adds the Green Rea campus and its teachers to the Middle School.",
+      "of": "f2242096",
+      "at": [
+        "charlotte-country-day:history.groups[0].entries[6].text"
+      ],
+      "t": "Fizyon an ajoute kanpis Green Rea ak pwofesè li yo nan Middle School."
+    },
+    {
+      "text": "The Buccaneers",
+      "of": "1f6f296d",
+      "at": [
+        "charlotte-country-day:history.groups[0].entries[7].title"
+      ],
+      "t": "Buccaneers yo"
+    },
+    {
+      "text": "The school becomes the Buccaneers, in green and gold.",
+      "of": "642348b7",
+      "at": [
+        "charlotte-country-day:history.groups[0].entries[7].text"
+      ],
+      "t": "Lekòl la vin rele Buccaneers, an vèt ak lò."
+    },
+    {
+      "text": "Before- and after-school care begins",
+      "of": "2356c6ac",
+      "at": [
+        "charlotte-country-day:history.groups[0].entries[8].title"
+      ],
+      "t": "Gadri anvan ak apre lekòl kòmanse"
+    },
+    {
+      "text": "English as a Second Language",
+      "of": "8c465920",
+      "at": [
+        "charlotte-country-day:history.groups[0].entries[9].title"
+      ],
+      "t": "Angle kòm Dezyèm Lang"
+    },
+    {
+      "text": "The program draws 75 international students in its first two years.",
+      "of": "4d75463c",
+      "at": [
+        "charlotte-country-day:history.groups[0].entries[9].text"
+      ],
+      "t": "Pwogram nan atire 75 elèv entènasyonal nan de premye ane li yo."
+    },
+    {
+      "text": "Sports medicine on campus",
+      "of": "52644c9c",
+      "at": [
+        "charlotte-country-day:history.groups[0].entries[10].title"
+      ],
+      "t": "Medsin espò sou kanpis la"
+    },
+    {
+      "text": "The International Studies Program begins",
+      "of": "f408b401",
+      "at": [
+        "charlotte-country-day:history.groups[0].entries[11].title"
+      ],
+      "t": "Pwogram Etid Entènasyonal la kòmanse"
+    },
+    {
+      "text": "The IB Diploma Program begins",
+      "of": "c5b99f65",
+      "at": [
+        "charlotte-country-day:history.groups[0].entries[12].title"
+      ],
+      "t": "IB Diploma Program kòmanse"
+    },
+    {
+      "text": "Country Day starts offering the International Baccalaureate (IB) Diploma Program, a two-year course of study for grades 11 and 12.",
+      "of": "24424b6b",
+      "at": [
+        "charlotte-country-day:history.groups[0].entries[12].text"
+      ],
+      "t": "Country Day kòmanse ofri International Baccalaureate (IB) Diploma Program, yon pwogram etid de ane pou grad 11 ak 12."
+    },
+    {
+      "text": "A new Head of School",
+      "of": "807d7f57",
+      "at": [
+        "charlotte-country-day:history.groups[0].entries[13].title",
+        "charlotte-country-day:history.groups[0].entries[17].title"
+      ],
+      "t": "Yon nouvo Direktè Jeneral Lekòl"
+    },
+    {
+      "text": "Mark Reed becomes the 11th Head of School and serves until 2021. During his tenure the school raised $92.5 million over five years, added 72,000 square feet in five new buildings, and grew its endowment to more than $50 million.",
+      "of": "68be17e2",
+      "at": [
+        "charlotte-country-day:history.groups[0].entries[13].text"
+      ],
+      "t": "Mark Reed vin 11yèm Direktè Jeneral Lekòl la epi li sèvi jiska 2021. Pandan manda li, lekòl la te ranmase $92.5 milyon sou senk ane, li te ajoute 72,000 pye kare nan senk nouvo batiman, epi li te fè dotasyon an grandi plis pase $50 milyon."
+    },
+    {
+      "text": "Two new buildings",
+      "of": "f570defe",
+      "at": [
+        "charlotte-country-day:history.groups[0].entries[14].title"
+      ],
+      "t": "De nouvo batiman"
+    },
+    {
+      "text": "The Purdy Center for Science and Mathematics and the Hance Lower School Learning Center open.",
+      "of": "b350960c",
+      "at": [
+        "charlotte-country-day:history.groups[0].entries[14].text"
+      ],
+      "t": "Purdy Center for Science and Mathematics ak Hance Lower School Learning Center louvri."
+    },
+    {
+      "text": "The Belk Upper School Learning Center opens",
+      "of": "8271bc6a",
+      "at": [
+        "charlotte-country-day:history.groups[0].entries[15].title"
+      ],
+      "t": "Belk Upper School Learning Center louvri"
+    },
+    {
+      "text": "Our Farm becomes an outdoor learning lab",
+      "of": "ae116e11",
+      "at": [
+        "charlotte-country-day:history.groups[0].entries[16].title"
+      ],
+      "t": "Our Farm vin yon laboratwa aprantisaj deyò"
+    },
+    {
+      "text": "Dr. Tara Christie Kinsey becomes the school’s 13th Head of School.",
+      "of": "ced709cb",
+      "at": [
+        "charlotte-country-day:history.groups[0].entries[17].text"
+      ],
+      "t": "Dr. Tara Christie Kinsey vin 13yèm Direktè Jeneral Lekòl la."
+    },
+    {
+      "text": "In its 85th year, the Board of Trustees approves a new plan for the next five to ten years.",
+      "of": "3abcdf66",
+      "at": [
+        "charlotte-country-day:history.groups[0].entries[18].text"
+      ],
+      "t": "Nan 85yèm ane li, Konsèy Administrasyon an apwouve yon nouvo plan pou senk a dis ane k ap vini yo."
+    },
+    {
+      "text": "Heads of School",
+      "of": "33a0ddd7",
+      "at": [
+        "charlotte-country-day:history.groups[1].heading"
+      ],
+      "t": "Direktè Jeneral Lekòl yo"
+    },
+    {
+      "text": "Thomas C. Burton",
+      "of": "eecd9544",
+      "at": [
+        "charlotte-country-day:history.groups[1].entries[0].title"
+      ],
+      "t": "Thomas C. Burton"
+    },
+    {
+      "text": "Nar Warren Taylor",
+      "of": "0afa7c3c",
+      "at": [
+        "charlotte-country-day:history.groups[1].entries[1].title"
+      ],
+      "t": "Nar Warren Taylor"
+    },
+    {
+      "text": "Led a school of 56 students.",
+      "of": "9623094d",
+      "at": [
+        "charlotte-country-day:history.groups[1].entries[1].text"
+      ],
+      "t": "Li te dirije yon lekòl ki te gen 56 elèv."
+    },
+    {
+      "text": "Thomas Stapleton",
+      "of": "4f99eaaf",
+      "at": [
+        "charlotte-country-day:history.groups[1].entries[2].title"
+      ],
+      "t": "Thomas Stapleton"
+    },
+    {
+      "text": "Robert Booker",
+      "of": "ed03a92d",
+      "at": [
+        "charlotte-country-day:history.groups[1].entries[3].title"
+      ],
+      "t": "Robert Booker"
+    },
+    {
+      "text": "David Howe",
+      "of": "046f2e22",
+      "at": [
+        "charlotte-country-day:history.groups[1].entries[4].title"
+      ],
+      "t": "David Howe"
+    },
+    {
+      "text": "Emerson Johnson",
+      "of": "4abfd30b",
+      "at": [
+        "charlotte-country-day:history.groups[1].entries[5].title"
+      ],
+      "t": "Emerson Johnson"
+    },
+    {
+      "text": "William Pfeifer",
+      "of": "3a11b693",
+      "at": [
+        "charlotte-country-day:history.groups[1].entries[6].title"
+      ],
+      "t": "William Pfeifer"
+    },
+    {
+      "text": "Mark Hagerman",
+      "of": "d90edbcd",
+      "at": [
+        "charlotte-country-day:history.groups[1].entries[7].title"
+      ],
+      "t": "Mark Hagerman"
+    },
+    {
+      "text": "Interim Head of School.",
+      "of": "30d43352",
+      "at": [
+        "charlotte-country-day:history.groups[1].entries[7].text",
+        "charlotte-country-day:history.groups[1].entries[12].text",
+        "charlotte-country-day:history.groups[1].entries[14].text"
+      ],
+      "t": "Direktè Jeneral Lekòl pa enterim."
+    },
+    {
+      "text": "Horton Reed",
+      "of": "a0209ab1",
+      "at": [
+        "charlotte-country-day:history.groups[1].entries[8].title"
+      ],
+      "t": "Horton Reed"
+    },
+    {
+      "text": "Robert Johnston",
+      "of": "6adde460",
+      "at": [
+        "charlotte-country-day:history.groups[1].entries[9].title"
+      ],
+      "t": "Robert Johnston"
+    },
+    {
+      "text": "Margaret Gragg",
+      "of": "abe7ff78",
+      "at": [
+        "charlotte-country-day:history.groups[1].entries[10].title"
+      ],
+      "t": "Margaret Gragg"
+    },
+    {
+      "text": "Mark Reed",
+      "of": "9e754380",
+      "at": [
+        "charlotte-country-day:history.groups[1].entries[11].title"
+      ],
+      "t": "Mark Reed"
+    },
+    {
+      "text": "David Mancos",
+      "of": "910b6d60",
+      "at": [
+        "charlotte-country-day:history.groups[1].entries[12].title",
+        "charlotte-country-day:history.groups[1].entries[14].title"
+      ],
+      "t": "David Mancos"
+    },
+    {
+      "text": "Marcel Gauthier",
+      "of": "79f8eea2",
+      "at": [
+        "charlotte-country-day:history.groups[1].entries[13].title"
+      ],
+      "t": "Marcel Gauthier"
+    },
+    {
+      "text": "Dr. Tara Christie Kinsey",
+      "of": "c5421dd3",
+      "at": [
+        "charlotte-country-day:history.groups[1].entries[15].title"
+      ],
+      "t": "Dr. Tara Christie Kinsey"
+    },
+    {
+      "text": "Since July 1, 2025.",
+      "of": "d99b90d1",
+      "at": [
+        "charlotte-country-day:history.groups[1].entries[15].text"
+      ],
+      "t": "Depi 1ye jiyè 2025."
+    },
+    {
+      "text": "Seal, motto and colors",
+      "of": "43081538",
+      "at": [
+        "charlotte-country-day:history.groups[2].heading"
+      ],
+      "t": "Sele, deviz ak koulè"
+    },
+    {
+      "text": "“Fortitudine Ac Pietate”",
+      "of": "27714411",
+      "at": [
+        "charlotte-country-day:history.groups[2].entries[0].title"
+      ],
+      "t": "“Fortitudine Ac Pietate”"
+    },
+    {
+      "text": "Latin for “With Courage and Reverence.”",
+      "of": "8736e93b",
+      "at": [
+        "charlotte-country-day:history.groups[2].entries[0].text"
+      ],
+      "t": "An laten sa vle di “Avèk Kouraj ak Respè.”"
+    },
+    {
+      "text": "Green and gold",
+      "of": "7dd94c2d",
+      "at": [
+        "charlotte-country-day:history.groups[2].entries[1].title"
+      ],
+      "t": "Vèt ak lò"
+    },
+    {
+      "text": "The mascot is the Buccaneer (Bucs).",
+      "of": "70ee674a",
+      "at": [
+        "charlotte-country-day:history.groups[2].entries[1].text"
+      ],
+      "t": "Maskòt la se Buccaneer (Bucs)."
+    },
+    {
+      "text": "The acorn",
+      "of": "5c3fc315",
+      "at": [
+        "charlotte-country-day:history.groups[2].entries[2].title"
+      ],
+      "t": "Glan an"
+    },
+    {
+      "text": "The school seal, first adopted in 1960, has always kept an acorn. The school says it stands for the patience needed to reach goals over a long time.",
+      "of": "32f867c7",
+      "at": [
+        "charlotte-country-day:history.groups[2].entries[2].text"
+      ],
+      "t": "Sele lekòl la, ki te adopte premye fwa an 1960, toujou kenbe yon glan. Lekòl la di li reprezante pasyans ou bezwen pou rive nan objektif sou yon tan ki long."
+    },
+    {
+      "text": "Questions the school’s own pages leave open, to bring to a tour or an admissions call.",
+      "of": "1efec13f",
+      "at": [
+        "charlotte-country-day:ask.headline"
+      ],
+      "t": "Kesyon pwòp paj lekòl la kite san repons, pou w poze pandan yon vizit oswa yon apèl admisyon."
+    },
+    {
+      "text": "Who counts as faculty in the 8:1 ratio: classroom teachers only, or all teaching staff?",
+      "of": "6b369d87",
+      "at": [
+        "charlotte-country-day:ask.questions[0]"
+      ],
+      "t": "Kiyès ki konte kòm pwofesè nan rapò 8:1 la: sèlman pwofesè nan sal klas, oswa tout estaf ansèyman an?"
+    },
+    {
+      "text": "What is the average class size in the Lower, Middle and Upper School?",
+      "of": "540a56ae",
+      "at": [
+        "charlotte-country-day:ask.questions[1]"
+      ],
+      "t": "Ki gwosè klas mwayen nan Lower School, Middle School ak Upper School?"
+    },
+    {
+      "text": "How many students are in the Lower School and the Middle School?",
+      "of": "15880071",
+      "at": [
+        "charlotte-country-day:ask.questions[2]"
+      ],
+      "t": "Konbyen elèv ki nan Lower School ak nan Middle School?"
+    },
+    {
+      "text": "What share of Lower and Middle School faculty hold advanced degrees?",
+      "of": "ce1ab383",
+      "at": [
+        "charlotte-country-day:ask.questions[3]"
+      ],
+      "t": "Ki pousantaj pwofesè Lower School ak Middle School ki gen diplòm avanse?"
+    },
+    {
+      "text": "How many years has the average teacher taught at Country Day?",
+      "of": "2f9b1ca9",
+      "at": [
+        "charlotte-country-day:ask.questions[4]"
+      ],
+      "t": "Konbyen ane pwofesè mwayen an anseye nan Country Day?"
+    },
+    {
+      "text": "Which year does the 98% re-enrollment rate cover, and is it the same in every division?",
+      "of": "9468b121",
+      "at": [
+        "charlotte-country-day:ask.questions[5]"
+      ],
+      "t": "Ki ane to re-enskripsyon 98% la kouvri, epi èske li menm jan nan chak divizyon?"
+    },
+    {
+      "text": "December 14, 2026",
+      "of": "89c1fb3d",
+      "at": [
+        "charlotte-country-day:ask.asOf"
+      ],
+      "t": "14 desanm 2026"
+    }
+  ]
+}

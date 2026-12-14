@@ -1011,3 +1011,45 @@ parentheses where the findings were renumbered by severity.
 - `audit:daterender -- --all`: 7 English dates per locale, all School at a Glance text awaiting
   Phase 2. Nothing outside the area.
 - `design:verify` ✓ on every written design file. The design project is at `1797245750-5d3a`.
+
+### Phase 2 build, 2026-12-14
+
+The user approved the English ("The English page is approved") and asked for Phase 2 only.
+
+- **Chrome:** 25 keys per locale in all nine catalogs (`topics`, `metrics`, the seven `cards`,
+  the `glance` block), inserted where `en.json` holds them. `NOT STATED`, `Ask the School` and
+  `asOf` reuse `learning.code.NS`, `cards.faith-spiritual-life.ask` and `faith.asOf`. The glance
+  legend says "not the same as not true", so it was worded fresh rather than copied from
+  Learning Support's "not offered". Plural forms follow each catalog's existing
+  `learning.staffScroll_*` (es/fr/it add `_many`, ar all six). Key sets equal `en` in all nine.
+- **Prose:** `school-at-a-glance.<lang>.json` work files and overlays for all nine
+  `PROSE_TRANSLATED` locales, 157 strings each, applied by stamp. Details, keeps and soft spots
+  are in `src/data/overlays/NOTES.md` (*School at a Glance — Phase 2*).
+- **Fixed after the first pass:** seven locales left "Financial Aid & Tuition" in English (now
+  each catalog's own area name); fr and te left the `as of 6/30/26` quote in English; it and hi
+  kept two titles English that seven locales translated (`i18n:leaks`).
+- **Outside the plan's file list, one line:** `check:money` flagged the two `<Figure value=…>`
+  sites in `SchoolGlance.tsx` (Phase 1 code), which localize inside `Figure`. `SAFE_LINE` in
+  `scripts/check_money_render_paths.mjs` now names `<Figure value=`, the narrower fix than
+  allowlisting the generic `s.value` / `c.value`.
+- **No `sg-*` class is caps-tracked** beyond the shared `ls-*` rules, which already carry the
+  non-Latin `letter-spacing: 0` overrides, so no CSS changed. Phase 2 changed no shared CSS, so
+  the design project needs no re-capture.
+
+### Phase 2 verification, 2026-12-14
+
+- `npm run build` green with every chained gate (`check:live`, `check:runtime`, `check:dates`,
+  `check:moneytext`, …).
+- `check:chrome`, `check:fr`, `check:bidi`, `check:fa`, `check:hi`, `check:currency`,
+  `check:money`, `check:translations`, `check:hashes`: pass.
+- `check_figures.py --topic school-at-a-glance` and `check:sepdrift`: pass for all nine.
+- `check:digits`: 2 to review, both "grade nine" → `9` (es, fr), kept as deliberate.
+- `i18n:leaks`: nothing left in the area but `117 acres` in es/fr (same word, a keep).
+- Script scan: every work file holds its own script; Latin locales read side by side.
+- Hand spot-check (es and hi): lead, tiles, gap texts, mission, finances, history and questions.
+- Real Chrome, headless, every card open: es, hi, fa at 1280; fa, ar at 390. Seven cards,
+  translated headings, no English sentence, overflow 0; fa/ar year spans and `80–85%` in order
+  at 2× zoom.
+- `audit:daterender` (full sweep by itself, since Phase 1 changed render code): ✓ in all nine
+  locales. Phase 1's 7 English dates per locale, all in this area, are gone.
+- `audit:mobile` (full sweep): ✓, no broken card and 0 page overflow at 320/360/390.

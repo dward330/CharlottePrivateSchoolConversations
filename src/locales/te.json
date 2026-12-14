@@ -44,7 +44,8 @@
     "international-travel": "అంతర్జాతీయ అనుభవం",
     "learning-support": "అభ్యసన సహాయం, విద్యార్థి సేవలు",
     "faith-spiritual-life": "విశ్వాసం, ఆత్మీయ జీవితం",
-    "read-reviews": "రివ్యూలు చదవండి"
+    "read-reviews": "రివ్యూలు చదవండి",
+    "school-at-a-glance": "పాఠశాల ఒక చూపులో"
   },
   "metrics": {
     "admissions.redesign-research": "ప్రవేశాల పరిశోధన సంపుటి (2026)",
@@ -96,7 +97,8 @@
     "win-loss": "గెలుపు–ఓటమి రికార్డులు",
     "international-travel.redesign-research": "అంతర్జాతీయ అనుభవ పరిశోధన సంపుటి (2026)",
     "learning-support.redesign-research": "అభ్యసన సహాయంపై పరిశోధన (2026)",
-    "faith-spiritual-life.redesign-research": "విశ్వాసం, ఆత్మీయ జీవితంపై పరిశోధన (2026)"
+    "faith-spiritual-life.redesign-research": "విశ్వాసం, ఆత్మీయ జీవితంపై పరిశోధన (2026)",
+    "school-at-a-glance.redesign-research": "పాఠశాల ఒక చూపులో: పరిశోధన (2026)"
   },
   "nav": {
     "brandName": "Charlotte School Insights",
@@ -742,7 +744,14 @@
     "faith-spiritual-life.service": "సేవ, మిషన్లు",
     "faith-spiritual-life.staff": "ఆత్మీయ జీవితాన్ని ఎవరు నడిపిస్తారు",
     "faith-spiritual-life.parents": "తల్లిదండ్రుల కోసం విశ్వాస జీవితం",
-    "faith-spiritual-life.ask": "పాఠశాలను అడగండి"
+    "faith-spiritual-life.ask": "పాఠశాలను అడగండి",
+    "school-at-a-glance.size": "విద్యార్థులు, క్యాంపస్",
+    "school-at-a-glance.faculty": "అధ్యాపకులు",
+    "school-at-a-glance.stay": "కొనసాగే కుటుంబాలు",
+    "school-at-a-glance.governance": "గుర్తింపు, నాయకత్వం",
+    "school-at-a-glance.finances": "పాఠశాల ఆర్థిక స్థితి",
+    "school-at-a-glance.history": "చరిత్ర",
+    "school-at-a-glance.ask": "పాఠశాలను అడగండి"
   },
   "cardLabels": {
     "afternoonRhythm": "మధ్యాహ్నపు సాగు",
@@ -944,6 +953,27 @@
     "statementOfFaith": "విశ్వాస ప్రకటన, పాఠశాల సొంత మాటల్లో",
     "tenets": "పాఠశాల తాను నమ్ముతున్నట్లు చెప్పేవి",
     "outcomes": "విద్యార్థులు ఎలాంటి వ్యక్తులుగా ఎదగాలని పాఠశాల ఆశిస్తోంది",
+    "asOf": "పరిశోధన {{date}} నాటికి తాజాగా ఉంది."
+  },
+  "glance": {
+    "code": {
+      "accredited": "గుర్తింపు",
+      "member": "సభ్యత్వం",
+      "head": "అధిపతి",
+      "leader": "నాయకులు",
+      "board": "బోర్డు",
+      "mission": "లక్ష్యం",
+      "plan": "ప్రణాళిక",
+      "motto": "నినాదం",
+      "colors": "రంగులు",
+      "seal": "ముద్ర",
+      "notStated": "పేర్కొనలేదు"
+    },
+    "legend": {
+      "notStated": "పాఠశాల సైట్‌లో కనిపించలేదు, అంటే అది నిజం కాదని కాదు"
+    },
+    "entriesScroll_one": "{{count}} అంశం. దాన్ని చూడటానికి జాబితాను స్క్రోల్ చేయండి.",
+    "entriesScroll_other": "{{count}} అంశాలు. అన్నింటినీ చూడటానికి జాబితాను స్క్రోల్ చేయండి.",
     "asOf": "పరిశోధన {{date}} నాటికి తాజాగా ఉంది."
   },
   "travel": {

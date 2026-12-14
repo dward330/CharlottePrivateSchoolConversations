@@ -44,7 +44,8 @@
     "international-travel": "Experiencia internacional",
     "learning-support": "Apoyo al aprendizaje y servicios estudiantiles",
     "faith-spiritual-life": "Fe y vida espiritual",
-    "read-reviews": "Leer reseñas"
+    "read-reviews": "Leer reseñas",
+    "school-at-a-glance": "La escuela de un vistazo"
   },
   "metrics": {
     "admissions.redesign-research": "Informe de admisiones (2026)",
@@ -96,7 +97,8 @@
     "win-loss": "Récords de victorias y derrotas",
     "international-travel.redesign-research": "Informe de experiencia internacional (2026)",
     "learning-support.redesign-research": "Investigación sobre apoyo al aprendizaje (2026)",
-    "faith-spiritual-life.redesign-research": "Investigación sobre fe y vida espiritual (2026)"
+    "faith-spiritual-life.redesign-research": "Investigación sobre fe y vida espiritual (2026)",
+    "school-at-a-glance.redesign-research": "Investigación sobre la escuela de un vistazo (2026)"
   },
   "nav": {
     "brandName": "Charlotte School Insights",
@@ -742,7 +744,14 @@
     "faith-spiritual-life.service": "Servicio y misiones",
     "faith-spiritual-life.staff": "Quién dirige la vida espiritual",
     "faith-spiritual-life.parents": "Vida de fe para los padres",
-    "faith-spiritual-life.ask": "Pregunte a la escuela"
+    "faith-spiritual-life.ask": "Pregunte a la escuela",
+    "school-at-a-glance.size": "Estudiantes y campus",
+    "school-at-a-glance.faculty": "El profesorado",
+    "school-at-a-glance.stay": "Las familias que se quedan",
+    "school-at-a-glance.governance": "Acreditación y dirección",
+    "school-at-a-glance.finances": "Las finanzas de la escuela",
+    "school-at-a-glance.history": "Historia",
+    "school-at-a-glance.ask": "Pregunte a la escuela"
   },
   "cardLabels": {
     "afternoonRhythm": "El ritmo de la tarde",
@@ -946,6 +955,28 @@
     "statementOfFaith": "Declaración de creencias, en palabras de la propia escuela",
     "tenets": "Lo que la escuela dice que cree",
     "outcomes": "Quiénes espera la escuela que lleguen a ser sus alumnos",
+    "asOf": "Investigación actualizada al {{date}}."
+  },
+  "glance": {
+    "code": {
+      "accredited": "ACREDITADA",
+      "member": "MIEMBRO",
+      "head": "DIRECCIÓN",
+      "leader": "LÍDER",
+      "board": "CONSEJO",
+      "mission": "MISIÓN",
+      "plan": "PLAN",
+      "motto": "LEMA",
+      "colors": "COLORES",
+      "seal": "SELLO",
+      "notStated": "NO INDICADO"
+    },
+    "legend": {
+      "notStated": "no aparece en el sitio de la escuela, lo que no significa que no sea cierto"
+    },
+    "entriesScroll_one": "{{count}} entrada. Desplácese por la lista para verla.",
+    "entriesScroll_many": "{{count}} entradas. Desplácese por la lista para verlas todas.",
+    "entriesScroll_other": "{{count}} entradas. Desplácese por la lista para verlas todas.",
     "asOf": "Investigación actualizada al {{date}}."
   },
   "travel": {

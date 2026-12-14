@@ -48,7 +48,9 @@ const SUSPECT =
 // cell a few lines below is `localizeMoneyText(c.price)`, which this check does
 // still see. Matched structurally rather than by expression text so the next
 // composite key is not a fresh false positive.
-const SAFE_LINE = /localizeMoneyText|money\(|number\(|winPct|\skey=\{/
+// `<Figure value=…>` is SchoolGlance.tsx's figure renderer, which wraps its value in
+// localizeMoneyText() itself (the only `Figure` component in src/).
+const SAFE_LINE = /localizeMoneyText|money\(|number\(|winPct|\skey=\{|<Figure value=/
 const NOT_A_FIGURE = /\.length|\.map|\.filter|Boolean|=>|COMPONENT_GLYPH/
 
 /**
