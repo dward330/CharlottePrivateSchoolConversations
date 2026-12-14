@@ -155,7 +155,7 @@ on 2026-11-20.
 Captured from **Charlotte Country Day**, the only school holding the area (plan
 `addschoolglanceccd`, 2026-12-14), **unfolded** (`--cap 200000`) so every History entry
 and both scroll boxes show. Designed in the project first, then re-captured from the built
-app at `329a8dc5`: the Accreditation & Leadership and History cards scroll in place in
+app at `13476c7e`: the Accreditation & Leadership and History cards scroll in place in
 Learning Support's scroll box, in a window 30% shorter than its own; closed, six cards sit
 two to a row and Ask the School spans the row (user, at the English review).
 
@@ -528,7 +528,7 @@ npm run design:capture -- '--page' '/school/providence-day/' '--name' 'Course Of
 npm run design:capture -- '--page' '/school/charlotte-country-day/' '--name' 'International Travel Section Redesign' '--out' <out> '--refs' 'Charlotte Country Day (Global Exposure standard) + Providence Day'\''s credential card' '--sha' 'ff5ab214' '--area' 'international-travel' '--extra' 'providence-day:global-exposure/the-global-studies-diploma'
 
 # Learning Support Section Redesign
-npm run design:capture -- '--page' '/school/charlotte-country-day/' '--name' 'Learning Support Section Redesign' '--out' <out> '--refs' 'Charlotte Country Day (Learning Support depth reference)' '--sha' '261c6a46' '--area' 'learning-support'
+npm run design:capture -- '--page' '/school/charlotte-country-day/' '--name' 'Learning Support Section Redesign' '--out' <out> '--refs' 'Charlotte Country Day (Learning Support depth reference)' '--sha' '13476c7e' '--area' 'learning-support'
 
 # Clubs Section Redesign
 npm run design:capture -- '--page' '/school/providence-day/' '--name' 'Clubs Section Redesign' '--out' <out> '--refs' 'Providence Day, plus the K-8 Competitions & Student Leadership card from Charlotte Prep' '--sha' '321a70b7' '--area' 'student-clubs' '--extra' 'charlotte-prep:student-clubs/competitions-and-student-leadership'
@@ -565,7 +565,7 @@ npm run design:capture -- '--page' '/school/providence-day/' '--name' 'Summer Pr
 # then relabel each extra with what it shows (plans consistency4, consistency5)
 
 # School at a Glance Section (plan addschoolglanceccd; unfolded, so all of History and both scroll boxes show)
-npm run design:capture -- '--page' '/school/charlotte-country-day/' '--area' 'school-at-a-glance' '--name' 'School at a Glance Section' '--refs' 'Charlotte Country Day' '--sha' '329a8dc5' '--cap' '200000' '--out' <out>
+npm run design:capture -- '--page' '/school/charlotte-country-day/' '--area' 'school-at-a-glance' '--name' 'School at a Glance Section' '--refs' 'Charlotte Country Day' '--sha' '13476c7e' '--cap' '200000' '--out' <out>
 
 # Read Reviews Section (plan readreviews; the map iframe is captured as a labelled box)
 npm run design:capture -- '--page' '/school/providence-day/' '--name' 'Read Reviews Section' '--out' <out> '--refs' 'Providence Day' '--sha' '7bec6bae' '--area' 'read-reviews'
@@ -736,8 +736,8 @@ The same table is in the design project as `As Built - Index.md`.
 | Compare Schools - Admissions | designed 2026-12-08 (plan `admissionscompare`), then re-captured from the built app at `67712037` after Phase 2 (77,850 bytes; all nineteen rows and five group headings, nothing folded), with Home (Admissions second in the grid); both verified byte for byte; `app-css/` chunks unchanged · Home re-captured the same day from `c946a0ce`, once Admissions opened on the six default schools like College Support (user) |
 | Compare Schools - Financial Aid & Tuition, Compare Schools - Summer Programs, Compare Schools - After School | new 2026-12-06 (plan `k8compare`): designed first on captures of `92ca09d6` with the Trinity Episcopal and Charlotte Prep columns, the "Ends at grade 8" / "Starts at grade 9" cell and its footnote drawn in (the user accepted the look), then re-captured from the built app at `cd51b5ba` with every school selected, unfolded (`--cap 200000`), verified byte for byte |
 | School Page (K-8) | designed 2026-12-06 (plan `k8compare`) with the Compare buttons and stat tiles on After School, Summer Programs and Financial Aid & Tuition, then re-captured from the built app at `cd51b5ba` (53,931 bytes), verified byte for byte; `app-css/` chunks 2–4 re-written the same day for `.mark-span-na` |
-| School at a Glance Section | designed 2026-12-14 (plan `addschoolglanceccd`) and approved; the scroll boxes, two-up closed layout and shorter scroll windows designed at the English review; re-captured from the built app at `329a8dc5` (41,644 bytes, unfolded), with Home (15 areas); `app-css/` re-written as four 44 KB chunks; all verified byte for byte. Providence Day School and School Page (K-8) unchanged: neither school holds the area |
-| Learning Support Section Redesign | designed 2026-12-14 (plan `addschoolglanceccd`, user request): a legend on the Therapy & Related Services card for the codes its chips use; re-captured from the built app with that plan |
+| School at a Glance Section | designed 2026-12-14 (plan `addschoolglanceccd`) and approved; the scroll boxes, two-up closed layout and shorter scroll windows designed at the English review; re-captured from the built app at `329a8dc5` (41,644 bytes, unfolded), with Home (15 areas); `app-css/` re-written as four 44 KB chunks; all verified byte for byte. Providence Day School and School Page (K-8) unchanged: neither school holds the area. Designed again and re-captured at `13476c7e` (41,973 bytes): the first card retitled Students & Campus and the NOT STATED legend in every card with a gap |
+| Learning Support Section Redesign | designed 2026-12-14 (plan `addschoolglanceccd`, user request): a legend on the Therapy & Related Services card for the codes its chips use; re-captured from the built app at `13476c7e` (33,409 bytes), verified byte for byte |
 | Admissions Section - Covenant Day | new 2026-11-27 (plan `cdfaithlife`): designed first for the contact email links, re-captured at `9a256fde`, verified byte for byte |
 | `app-css/app-4.css` | re-written 2026-11-27 (36,652 → 37,172 bytes) for the email-link rules, verified byte for byte; chunks 1–3 unchanged |
 
