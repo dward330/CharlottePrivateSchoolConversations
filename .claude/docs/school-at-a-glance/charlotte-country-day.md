@@ -146,11 +146,12 @@ P14 "Country Day at a glance": "72 Sports teams played in grades 7-12" (Sports);
 
 ## Stated two ways
 
-1. **Total enrollment: 1,745 (P1, "for 2026-27 school year") vs 1,746 (P15, profile dated 2026-09-23).** Both name 2026–27. The live page wins over the school's PDF (standing rule, 2026-12-06): print **1,745**; dev-only `verify` note; Ask the School question.
-2. **Campuses: "Our two campuses" (P14) vs "Our three campuses" (P6).** P6 counts Our Farm; P14 does not. Not a disagreement about facts; the card says two campuses plus the farm.
+1. **Total enrollment: 1,745 (P1, "for 2026-27 school year") vs 1,746 (P15, profile dated 2026-09-23).** Both name 2026–27. The live page wins over the school's PDF (standing rule, 2026-12-06): print **1,745**; dev-only `verify` note. No Ask the School question: one student is too small a difference to send a parent to ask about (user, 2026-12-14).
+2. **Campuses: "Our two campuses" (P14) vs "Our three campuses" (P6).** P6 counts Our Farm; P14 does not. Not a disagreement about facts; the card follows P6 and calls Our Farm the third campus.
 3. **Affinity groups: "grades 1-12" (P14) vs "grades JK-12" (P11).** Not printed in this area.
 4. **Timeline post dates vs their own text:** "1950 Lower School Student Plays" says "Since 1954"; "1973 First Computer Purchase" says "In 1974". Neither is printed.
 5. **Ratios: 8:1 school-wide (P1) and 7:1 Upper School (P15).** Different scopes, not a conflict; both print with their scope.
+6. **Klein Aquatic Center and Harris Performance Gym: 2021 (P2 timeline) vs 2022 (the Sports card, whose research has October 2022 as better attested).** Found by `/implement`'s review (2026-12-14). Not printed in this area, so the page states one year; Sports covers the build.
 
 ## Not found (pages checked)
 
