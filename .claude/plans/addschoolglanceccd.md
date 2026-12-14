@@ -866,6 +866,16 @@ change was drawn in the design project first (`School at a Glance Section`, vers
   the first one as Decisions said: each card opens on its own ("I see it missing on the
   Families who stay card"). Four cards carry it for Country Day. Designed first (version
   `1797242011-1dff`). The `legendCard` lookup was removed.
+- **Outside this plan's scope, at the user's request (2026-12-14):** a scan of every card on
+  every school page for chips a legend explains, in a card with no legend of its own, found
+  one more case: Learning Support's *Therapy & Related Services* card at all six schools that
+  hold the area (IH · FEE, RF and NOT STATED chips, explained only on the Testing and Services
+  cards). Therapy now shows the legend for the codes it uses, under its intro note
+  (`LearningSupport.tsx`, the shared `LEGEND_ORDER`), and `CodeLegend` renders nothing when it
+  has no codes. The wording is the existing `learning.legend.*` keys, already in all ten
+  catalogs, so Phase 2 gains nothing. Designed first on *Learning Support Section Redesign*
+  (version `1797242349-a809`), which is re-captured with this plan. Recorded in
+  `src/data/learningSupport/README.md`.
 - The first card is retitled **"Students & Campus"** (was "Size & Class Size": "I dont like
   that we have size twice"). The key stays `size`; the link is
   `#school-at-a-glance/students-and-campus`. The old name never reached `main` or the live

@@ -96,6 +96,7 @@ function CodeChip({ code }: { code: LearningCode }) {
 /** The code key: each chip beside what it means (`learning.legend.<code>`). */
 function CodeLegend({ codes }: { codes: LearningCode[] }) {
   const { t } = useTranslation()
+  if (codes.length === 0) return null
   return (
     <div className="ls-legend">
       {codes.map((c) => (
@@ -254,11 +255,16 @@ function ServicesBody({ data }: { data: ServicesCard }) {
 
 function TherapyBody({ data, schoolName }: { data: TherapyCard; schoolName: string }) {
   const { t } = useTranslation()
+  /* The key for the codes this card's chips use (user, 2026-12-14): the card
+     opens on its own, so its chips must not depend on the Testing or Services
+     card's legend to be understood. */
+  const used = LEGEND_ORDER.filter((c) => data.items.some((it) => it.code === c))
   return (
     <div className="ls-body">
       <p className="text-muted ls-note ls-note-top">
         <RichText text={t('learning.relatedServicesNote')} />
       </p>
+      <CodeLegend codes={used} />
       <div className="ls-grid ls-grid-therapy">
         {data.items.map((it) => (
           <div key={it.name} className="ls-cell ls-therapy-cell">
@@ -277,11 +283,11 @@ function TherapyBody({ data, schoolName }: { data: TherapyCard; schoolName: stri
   )
 }
 
-/** Legend order for the testing card: only the codes its entries use. */
-const TESTING_LEGEND_ORDER: LearningCode[] = ['IH', 'IH_FEE', 'RF', 'REQUIRED', 'NS']
+/** Legend order for the Testing and Therapy cards: each shows only the codes it uses. */
+const LEGEND_ORDER: LearningCode[] = ['IH', 'IH_FEE', 'RF', 'REQUIRED', 'NS']
 
 function TestingBody({ data }: { data: TestingCard }) {
-  const used = TESTING_LEGEND_ORDER.filter((c) => data.entries.some((e) => e.code === c))
+  const used = LEGEND_ORDER.filter((c) => data.entries.some((e) => e.code === c))
   return (
     <div className="ls-body">
       <CodeLegend codes={used} />
