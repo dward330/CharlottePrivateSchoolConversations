@@ -130,10 +130,13 @@ export function topicsForSchool(schoolSlug: string): Topic[] {
 // `faithcompare` (2026-11-30), opening on the schools that hold it (see
 // COMPARE_HOLDER_DEFAULT_TOPICS below).
 // Learning Support & Student Services moved onto Compare 2026-12-07 (plan
-// `lscompare`), also opening on the schools that hold it. Read Reviews alone
-// stays deferred.
+// `lscompare`), also opening on the schools that hold it.
+// School at a Glance joined 2026-12-14 (plan `addschoolglanceccd`): its Compare
+// rows come later, in their own plan (user, 2026-12-14), so the area is off
+// Compare until then.
 export const COMPARE_DEFERRED_TOPICS: ReadonlySet<string> = new Set([
   'read-reviews',
+  'school-at-a-glance',
 ])
 
 /**

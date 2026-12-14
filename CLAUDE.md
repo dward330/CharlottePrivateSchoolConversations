@@ -397,23 +397,43 @@ See [`src/data/faithLife/README.md`](src/data/faithLife/README.md) and
 
 ### School at a Glance research area — `/school-at-a-glance`
 
-**School at a Glance** (slug `school-at-a-glance`) holds a school's basic facts: size, class
-size, the faculty, who stays, accreditation and leadership, finances and history. It was the
-top idea from `/research-area-ideas` on 2026-12-14. The user approved its design the same day:
-the design project page *School at a Glance Section*, drawn from Charlotte Country Day, the
-first school. It sits **after the Welcome Video and before Latest News** (user, 2026-12-14), the
-one research area above the news. The side rail and header chips list it the same way, in the top
-group between Welcome Video and Latest News, above the "Research areas" label (user, 2026-12-14). `/school-at-a-glance` researches each school in Claude in
-Chrome, scores a go / no-go and hands off to `/plan`; its first run builds the area.
+**School at a Glance** (slug `school-at-a-glance`) holds a school's basic facts in seven
+cards: students and campus, the faculty, the families who stay, accreditation and
+leadership, the school's finances, its history, and Ask the School. It was the top idea from
+`/research-area-ideas` on 2026-12-14, and the user approved its design the same day (the
+design project page *School at a Glance Section*). **Charlotte Country Day is the first
+school** (plan `addschoolglanceccd`). The data lives in `src/data/schoolGlance.ts` (registry
+`SCHOOL_GLANCE_CARDS`, the types, the overlay loader) and one file per school in
+`src/data/schoolGlance/<slug>.ts`; the cards render from `src/components/SchoolGlance.tsx`
+on the Learning Support `ls-*` classes, plus `.sg-fig` and `.sg-year`.
+
+It sits **after the Welcome Video and before Latest News** (user, 2026-12-14), the one
+research area above the news: `SchoolDetail.tsx` renders it through `renderTopic` between the
+two. The side rail and header chips list it the same way, in the top group between Welcome
+Video and Latest News, above the "Research areas" label. It is **off Compare**
+(`COMPARE_DEFERRED_TOPICS`) until its rows get their own plan, which first draws *Compare
+Schools - School at a Glance* (user, 2026-12-14). It is **counted in the `/add-school` area
+floor** (user, 2026-12-14, "Count it now"): every school, K–8 included, can publish its
+basic facts, and `/add-school` gives every new school the section. Read the floor from
+`npm run coverage:floor`, never from here.
+
+A basic fact the school's pages do not state is a NOT STATED cell, never a blank. Closed,
+the six content cards sit two to a row and Ask the School spans the row; a long Accreditation
+& Leadership or History card scrolls in place, in a window 30% shorter than Learning
+Support's staff list, and prints in full; related cells sit side by side (user, 2026-12-14).
+`/school-at-a-glance` researches each later school in Claude in Chrome, scores a go / no-go
+and hands off to `/plan`.
 
 **Standing approval (user, 2026-12-14): "you are full in your approval to add different or
 more data points you want to touch on. Don't just confirm to what the design has."** The design
 shows what Country Day publishes, not a template. Each school's section carries every basic fact
 that school publishes, and a new cell, tile or card is added without asking per school. A new
 card or cell shape is still drawn in the design project first (the UX-design standard below).
-The approval covers this area only.
+The approval covers this area only. `DATA-SCHEMA.md` lists every data point each school carries,
+card by card, so the next school can see what the others hold.
 
-See [`.claude/skills/school-at-a-glance/SKILL.md`](.claude/skills/school-at-a-glance/SKILL.md).
+See [`.claude/skills/school-at-a-glance/SKILL.md`](.claude/skills/school-at-a-glance/SKILL.md)
+and [`src/data/schoolGlance/README.md`](src/data/schoolGlance/README.md).
 
 ### Re-checking a school's website — `/site-recheck`
 

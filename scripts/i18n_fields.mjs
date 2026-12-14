@@ -990,6 +990,48 @@ export const PATH_OVERRIDES = new Map([
   ['staff.verify[]', false],
   ['parents.verify[]', false],
   ['ask.verify[]', false],
+
+  /* ---------------------------------------------- school at a glance -- */
+
+  // Charlotte Country Day first (2026-12-14, plan `addschoolglanceccd`).
+  // Path-scoped like the blocks above, and written for all seven cards so a
+  // later school's data needs no new entry. Cell `icon` and `status` are render
+  // codes (skipped by their leaf), and a cell `value` is a figure (skipped by
+  // its leaf; a worded one is promoted by WORDED_VALUES below). Year chips are
+  // figures authored once ('1941', '1941–45'); word chips are enum keys mapped
+  // to chrome (glance.code.*). Skipped, or the chip breaks.
+  ['governance.groups[].entries[].chip.year', false],
+  ['governance.groups[].entries[].chip.word', false],
+  ['history.groups[].entries[].chip.year', false],
+  ['history.groups[].entries[].chip.word', false],
+  // A group heading ('Heads of School') is per-school research prose, not
+  // chrome: one school may group its history differently.
+  ['governance.groups[].heading', true],
+  ['history.groups[].heading', true],
+  // Muted follow-ons and note paragraphs.
+  ['governance.groups[].entries[].muted', true],
+  ['history.groups[].entries[].muted', true],
+  ['size.note.strong', true],
+  ['size.note.muted', true],
+  ['faculty.note.strong', true],
+  ['faculty.note.muted', true],
+  ['stay.note.strong', true],
+  ['stay.note.muted', true],
+  ['governance.note.strong', true],
+  ['governance.note.muted', true],
+  ['finances.note.strong', true],
+  ['finances.note.muted', true],
+  ['history.note.strong', true],
+  ['history.note.muted', true],
+  // Research bookkeeping, rendered on the dev server only (`ask.verify[]` is
+  // above, shared with Faith & Spiritual Life).
+  ['size.verify[]', false],
+  ['faculty.verify[]', false],
+  ['stay.verify[]', false],
+  ['governance.verify[]', false],
+  ['finances.verify[]', false],
+  ['history.verify[]', false],
+
   // College Support's "Where the Class of … enrolled" block (plan `pdrevamp`).
   // `classLabel` fills the {{classLabel}} slot of the translated chrome heading
   // `sections.whereClassEnrolled`, so it must translate with it; `region` is a
@@ -1059,6 +1101,13 @@ export const WORDED_VALUES = new Map([
   // 'Weekly' on a Faith & Spiritual Life stat tile (plan `faithlife`) — a whole
   // word, never '4', '130', '12,556', '$300+' or 'K5–12'
   ['stats[].value', /^[A-Za-z]{4,}$/],
+  // A School at a Glance cell figure carrying a unit word ('117 acres',
+  // '$86.8 million'), plan `addschoolglanceccd` — never '1,745', '8:1', '98%' or
+  // '80–85%'. The translator moves the word and keeps the figure char-for-char.
+  ['size.cells[].value', /[A-Za-z]{2}/],
+  ['faculty.cells[].value', /[A-Za-z]{2}/],
+  ['stay.cells[].value', /[A-Za-z]{2}/],
+  ['finances.cells[].value', /[A-Za-z]{2}/],
 ])
 
 /**

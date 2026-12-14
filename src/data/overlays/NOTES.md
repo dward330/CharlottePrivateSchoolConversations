@@ -3730,3 +3730,55 @@ order, and every time pair (`8:05 … 8:45`, `8:05 … 8:30`) in RTL order at 12
 - **fa CCA gloss** mixes Latin and Persian inside one pair of parentheses, so the brackets
   take RTL direction and the line reads `CCA` → bracket → `Center for` in RTL order. It is
   correct bidi, but an LTR eye reads it as scrambled.
+
+## School at a Glance (`addschoolglanceccd`) — Phase 2, 2026-12-14
+
+New topic `school-at-a-glance`, Charlotte Country Day only: 157 strings (1,537 words) and 25
+chrome keys per locale, from a fresh extract. One translator per locale wrote a private
+stamp→translation map in its own folder, never the repo; the maps were applied centrally by
+`of`. A central script scan found no foreign script in any locale, and the four Latin locales
+were read side by side.
+
+**Translated whole:** the mission statement and every school quote (`as of 6/30/26` is
+translated around its kept digits in every locale; fr and te first left it in English and were
+brought into line). The motto `“Fortitudine Ac Pietate”` stays Latin, its gloss translated.
+
+**Kept as published in every locale:** the 16 Heads of School names, every person's name, the
+two accreditor names, and building, campus, program and county names (Cannon Campus, Our Farm,
+Purdy Center…, Country Day Fund, Bold Visionary Plan, Buccaneers). Most locales gloss "Head of
+School" and "Board of Trustees" once in parentheses. Upper/Middle/Lower School and Junior
+Kindergarten stay Latin where each locale's existing files keep them.
+
+**Units are never converted; the unit word follows the house rendering:** fa `جریب` and ar
+`فدّان` for "acre", as `sports.fa` / `sports.ar` (native-reviewed) already write `128-acre`.
+Strictly both are different units; the figure is the school's own and stays. `$86.8 million`
+keeps `$86.8` and translates the word (fr `millions`, which shipped fr also uses).
+
+**Cross-reference to another area uses that area's chrome name.** The annual-report cell
+points to Financial Aid & Tuition; seven locales first left the English name, now each says
+`topics.financial-aid-tuition` from its own catalog. Te reads "…ట్యూషన్ విభాగంలో" so the
+suffix does not fuse into a conjunct.
+
+**`i18n:leaks` triage.** Two titles it and hi first kept English were translated by the
+other seven (`Dr. Tara Christie Kinsey, Head of School`, `Board of Trustees, 2026–27`): now the
+consensus form with the English as a gloss. `117 acres` in es and fr is the same word: a KEEP.
+
+**`check:digits`:** 2 to review, both "grade nine" written `9` (es *grado 9*, fr *9e année*):
+deliberate, a KEEP. **`check:money`** flagged `<Figure value=…>` in `SchoolGlance.tsx`, which
+localizes inside `Figure`; `SAFE_LINE` now names it rather than allowlisting the generic
+`s.value` / `c.value`.
+
+**Browser (real Chrome, headless, every card open):** es, hi and fa at 1280; fa and ar at
+390. Seven cards, translated headings, no English sentence left, overflow 0. In fa and ar the
+year spans (`2025–26`, `2026–27`) and `80–85%` draw in order, checked at 2× zoom.
+
+**Soft spots for a native reviewer:**
+- **"Students / faculty of color":** fr *issus de la diversité* (titles) beside *personnes de
+  couleur* (text); ht *ki pa blan*; hi *अश्वेत…*; te *శ్వేతజాతీయేతర*; bn *অশ্বেতাঙ্গ*; fa
+  *رنگین‌پوست*; ar *ذوي البشرة الملوّنة*. A sensitive term in every locale.
+- **"Head of School":** es *director/a de la escuela*, fr *chef d’établissement* (Dr. Kinsey
+  *directrice*), ht *Direktè Jeneral Lekòl*, bn *স্কুলপ্রধান*, ar *رئيس/رئيسة المدرسة*; it, hi
+  and te keep `Head of School` in prose with a gloss on first use.
+- **fa ordinals** carry a digit gloss (`سیزدهمین (13مین)`), to keep the figure; the word alone
+  may read more naturally.
+- **es `junta directiva`** for Board of Trustees; *patronato* is the alternative.

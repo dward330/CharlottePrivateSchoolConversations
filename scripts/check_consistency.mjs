@@ -172,6 +172,7 @@ const DIRS = [
   'internationalTravel',
   'learningSupport',
   'faithLife',
+  'schoolGlance',
   'highSchoolPlacementPrograms',
 ]
 const data = {}

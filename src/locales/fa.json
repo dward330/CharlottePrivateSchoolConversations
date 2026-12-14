@@ -44,7 +44,8 @@
     "international-travel": "تجربهٔ جهانی",
     "learning-support": "پشتیبانی یادگیری و خدمات دانش‌آموزی",
     "faith-spiritual-life": "ایمان و زندگی روحانی",
-    "read-reviews": "خواندن نظرات"
+    "read-reviews": "خواندن نظرات",
+    "school-at-a-glance": "مدرسه در یک نگاه"
   },
   "metrics": {
     "admissions.redesign-research": "پروندهٔ پژوهش پذیرش (2026)",
@@ -96,7 +97,8 @@
     "win-loss": "کارنامهٔ برد–باخت",
     "international-travel.redesign-research": "پروندهٔ پژوهش تجربهٔ جهانی (2026)",
     "learning-support.redesign-research": "پژوهش پشتیبانی یادگیری (2026)",
-    "faith-spiritual-life.redesign-research": "پژوهش ایمان و زندگی روحانی (2026)"
+    "faith-spiritual-life.redesign-research": "پژوهش ایمان و زندگی روحانی (2026)",
+    "school-at-a-glance.redesign-research": "پژوهش مدرسه در یک نگاه (2026)"
   },
   "nav": {
     "brandName": "Charlotte School Insights",
@@ -742,7 +744,14 @@
     "faith-spiritual-life.service": "خدمت و بشارت",
     "faith-spiritual-life.staff": "چه کسانی زندگی روحانی را رهبری می‌کنند",
     "faith-spiritual-life.parents": "زندگی ایمانی برای والدین",
-    "faith-spiritual-life.ask": "از مدرسه بپرسید"
+    "faith-spiritual-life.ask": "از مدرسه بپرسید",
+    "school-at-a-glance.size": "دانش‌آموزان و پردیس",
+    "school-at-a-glance.faculty": "کادر آموزشی",
+    "school-at-a-glance.stay": "خانواده‌هایی که می‌مانند",
+    "school-at-a-glance.governance": "اعتباربخشی و رهبری",
+    "school-at-a-glance.finances": "امور مالی مدرسه",
+    "school-at-a-glance.history": "تاریخچه",
+    "school-at-a-glance.ask": "از مدرسه بپرسید"
   },
   "cardLabels": {
     "afternoonRhythm": "ریتم بعدازظهر",
@@ -944,6 +953,27 @@
     "statementOfFaith": "بیانیهٔ باورها، به بیان خود مدرسه",
     "tenets": "آنچه مدرسه می‌گوید به آن باور دارد",
     "outcomes": "مدرسه امیدوار است دانش‌آموزان چه کسانی شوند",
+    "asOf": "پژوهش به‌روز تا {{date}}."
+  },
+  "glance": {
+    "code": {
+      "accredited": "دارای اعتبارنامه",
+      "member": "عضو",
+      "head": "مدیر",
+      "leader": "رهبر",
+      "board": "هیئت امنا",
+      "mission": "مأموریت",
+      "plan": "برنامه",
+      "motto": "شعار",
+      "colors": "رنگ‌ها",
+      "seal": "مُهر",
+      "notStated": "ذکر نشده"
+    },
+    "legend": {
+      "notStated": "در سایت مدرسه یافت نشد، که به معنای نادرست بودن نیست"
+    },
+    "entriesScroll_one": "{{count}} مورد. برای دیدن آن، فهرست را پیمایش کنید.",
+    "entriesScroll_other": "{{count}} مورد. برای دیدن همه، فهرست را پیمایش کنید.",
     "asOf": "پژوهش به‌روز تا {{date}}."
   },
   "travel": {

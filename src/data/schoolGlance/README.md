@@ -1,0 +1,135 @@
+# School at a Glance — per-school data
+
+One file per school, `<slug>.ts`, exporting a `SchoolGlanceProgram` (types and the card
+registry are in [`../schoolGlance.ts`](../schoolGlance.ts)). Charlotte Country Day School
+was the first school (2026-12-14, plan `addschoolglanceccd`), built to the design project
+page *School at a Glance Section*, which the user approved the same day.
+
+The area answers a parent's first questions about a school: how big it is, how big a
+class is, who teaches, how many families stay, who accredits and runs it, how it is
+funded, and where it came from. It sits **after the Welcome Video and before Latest News**
+on the school page, the one research area above the news, and it heads the top group of
+both tables of contents (Welcome Video → School at a Glance → Latest News), above the
+"Research areas" label (user, 2026-12-14).
+
+It is **off Compare** (`COMPARE_DEFERRED_TOPICS` in `src/lib/manifest.ts`) until its rows
+get their own plan, which first draws *Compare Schools - School at a Glance* (user,
+2026-12-14). It is **counted in the `/add-school` area floor** (user, 2026-12-14, "Count it
+now"): every school can publish its basic facts, and every new school gets the section
+through `/add-school`.
+
+**Add a school with `/school-at-a-glance <school>`.** It reads the school's own pages in
+Claude in Chrome, scores a go / no-go and hands off to `/plan`.
+
+## Two gates
+
+The section renders on a school's page only when **both** exist:
+
+1. `source-material/school-at-a-glance/<slug>/*.md` — the research record (provenance,
+   source URLs, every quote). Without it the topic never reaches the school's page.
+2. This data file, registered in `PROGRAMS` in `../schoolGlance.ts`.
+
+## Standing approval: data points are data
+
+The user gave standing approval on 2026-12-14: "you are full in your approval to add
+different or more data points you want to touch on. Don't just confirm to what the design
+has." So a **cell, entry, group or question is data**, added per school without asking.
+Each school's section carries every basic fact that school publishes, never just the
+cells the design or another school shows.
+
+What still needs a drawing in the design project first: **a new card, a new cell kind, a
+new icon or a new tile shape.** The approval covers this area only.
+
+## Seven cards, fixed order
+
+| Key | Title | Shape |
+|---|---|---|
+| `size` | Students & Campus | grid |
+| `faculty` | The Faculty | grid |
+| `stay` | Families Who Stay | grid |
+| `governance` | Accreditation & Leadership | entries |
+| `finances` | The School’s Finances | grid |
+| `history` | History | entries |
+| `ask` | Ask the School | questions |
+
+Closed, the six content cards sit two to a row and Ask the School spans the row
+(`WIDE_GLANCE_CARDS`, user 2026-12-14); an open card always spans the row. A card a school
+has no data for is left off its file, and the page omits it. A card with zero items is
+never shipped empty.
+
+**A long entries card scrolls in place.** An Accreditation & Leadership or History card with
+more than six entries renders in Learning Support's scroll box (`ls-staff-scroll`), under a
+count caption ("39 entries. Scroll the list to see them all."), in a window 30% shorter than
+that box's own (`min(22.4rem, 49vh)`), and prints in full (user, 2026-12-14). A shorter
+one renders as a plain list.
+
+**Ask the School asks what a parent would ask on a tour**: class size, who teaches, who
+stays, enrollment by division. Administrative questions stay off it, even when the pages
+leave them open (an accreditation renewal date, whether an annual report is published, how
+a profile defines a term, a figure two pages give one apart): the user cut those four from
+Country Day's card (2026-12-14). A gap still shows as its NOT STATED cell.
+
+**Related cells sit side by side.** Order a grid card's cells so a figure sits next to the
+one it qualifies or splits: the annual fund's share of the budget right after the annual
+fund (user, 2026-12-14), the Upper School ratio after the school-wide one, a division's NOT
+STATED cell after the division figure that is published. Never trim a history or leadership
+list to keep a card short: a long one scrolls.
+
+- **Grid cards** hold `cells`. A cell is an icon, a title, then **exactly one of** a
+  `value` (the figure, authored once, char-for-char) or `status: 'notStated'` (the dashed
+  NOT STATED chip), then a line of `text`. An optional `note` paragraph follows the grid.
+- **Entries cards** hold `groups`, each an optional `heading` (research prose, not chrome:
+  one school may group its history differently) and a list of `entries`. An entry is a
+  chip, a title and optional `text` and `muted` lines. The chip is a year (`1941`,
+  `1941–45`, copied as the school prints it) or a word.
+- **Ask the School** holds `questions` and `asOf`, the date the research was checked.
+
+## Vocabularies
+
+- **Icons** (`GlanceIcon`): `users` (two heads), `chart` (a line chart), `monitor`, `pin`
+  (a map pin), `cap` (a graduation cap), `clock`, `refresh` (a circular arrow), `globe`,
+  `bars` (a bar chart), `bank` (columns), `heart`, `doc` (a document). A new icon is
+  drawn in the design project first.
+- **Word chips** (`GlanceWord`, rendered from chrome `glance.code.<word>`): `accredited`,
+  `member`, `head`, `leader`, `board`, `mission`, `plan`, `motto`, `colors`, `seal`.
+  `member` draws in the reference tone, every other word in the "on" tone. A new word is
+  a new chrome key in all ten locale catalogs.
+
+## The NOT STATED legend
+
+The legend ("NOT STATED — not found on the school's site — not the same as not true")
+renders at the top of **every card that holds a `notStated` cell** (user, 2026-12-14). Each
+card opens on its own, so a reader who opens only one card must never meet a chip with
+nothing explaining it. A card with no gap shows no legend. (The approved design drew it once,
+on the first card; that changed at the English review.)
+
+## Rules
+
+- **Only the school's own live pages are evidence.** No third-party page. A school PDF
+  counts, but when it disagrees with a live page, the live page wins (2026-12-06 rule); the
+  difference goes in a `verify` note, and in an Ask the School question only when it is big
+  enough to matter to a parent. Country Day's 1,745 against 1,746 students is not (user,
+  2026-12-14: "its only off by 1 person count").
+- **A gap is shown, never blank.** A basic fact the pages do not state is a `notStated`
+  cell. That is not the same claim as "not true".
+- **Figures are copied char-for-char**, authored once, never converted (`117 acres`,
+  `330-acre` stay).
+- **No cross-school comparisons.** "Largest among independent schools in NC", "first in
+  the area", "first NC school" are left out. The page says what this school does.
+- **No student is named**, now or as a former student. **No personal staff detail**: staff
+  and trustees are named in their work roles only, with no phone, email or family.
+- **No figure another area holds is restated** (aid totals, sports teams, performances,
+  after-school and summer programs, scholarships, course counts, affinity groups), except
+  the registered dependents in `scripts/data_dependents.json`. For Country Day those are
+  five figures College Support also prints: the 536 Upper School students, the 330-acre
+  farm, and the Upper School's 83 staff, 82% with advanced degrees and 100% in professional
+  development.
+- **Check the school's other cards first.** A fact another area also states (an opening
+  year, a campus figure) must agree with it or stay out of this area; the conflict goes
+  under *Stated two ways* in the research record.
+- **Design wording is a draft, not a source.** Every fact about the school that a card
+  prints traces to the research record. A plain definition of a general term (endowment,
+  annual fund) is the one exception.
+- **Research bookkeeping is dev-only**: it goes in a card's `verify` list, which renders on
+  the dev server alone, never in prose.
+- **Every card's `sources` lists the specific pages**, never a bare homepage.

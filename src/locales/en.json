@@ -51,7 +51,8 @@
     "international-travel": "Global Exposure",
     "learning-support": "Learning Support & Student Services",
     "faith-spiritual-life": "Faith & Spiritual Life",
-    "read-reviews": "Read Reviews"
+    "read-reviews": "Read Reviews",
+    "school-at-a-glance": "School at a Glance"
   },
   "metrics": {
     "admissions.redesign-research": "Admissions Research Dossier (2026)",
@@ -103,7 +104,8 @@
     "win-loss": "Win–Loss Records",
     "international-travel.redesign-research": "Global Exposure Research Dossier (2026)",
     "learning-support.redesign-research": "Learning Support Research (2026)",
-    "faith-spiritual-life.redesign-research": "Faith & Spiritual Life Research (2026)"
+    "faith-spiritual-life.redesign-research": "Faith & Spiritual Life Research (2026)",
+    "school-at-a-glance.redesign-research": "School at a Glance Research (2026)"
   },
   "nav": {
     "brandName": "Charlotte School Insights",
@@ -752,7 +754,14 @@
     "faith-spiritual-life.service": "Service & Missions",
     "faith-spiritual-life.staff": "Who Leads Spiritual Life",
     "faith-spiritual-life.parents": "Faith Life for Parents",
-    "faith-spiritual-life.ask": "Ask the School"
+    "faith-spiritual-life.ask": "Ask the School",
+    "school-at-a-glance.size": "Students & Campus",
+    "school-at-a-glance.faculty": "The Faculty",
+    "school-at-a-glance.stay": "Families Who Stay",
+    "school-at-a-glance.governance": "Accreditation & Leadership",
+    "school-at-a-glance.finances": "The School’s Finances",
+    "school-at-a-glance.history": "History",
+    "school-at-a-glance.ask": "Ask the School"
   },
   "cardLabels": {
     "afternoonRhythm": "The afternoon rhythm",
@@ -947,6 +956,27 @@
     "statementOfFaith": "Belief statement, in the school’s own words",
     "tenets": "What the school says it believes",
     "outcomes": "Who the school hopes students become",
+    "asOf": "Research current as of {{date}}."
+  },
+  "glance": {
+    "code": {
+      "accredited": "ACCREDITED",
+      "member": "MEMBER",
+      "head": "HEAD",
+      "leader": "LEADER",
+      "board": "BOARD",
+      "mission": "MISSION",
+      "plan": "PLAN",
+      "motto": "MOTTO",
+      "colors": "COLORS",
+      "seal": "SEAL",
+      "notStated": "NOT STATED"
+    },
+    "legend": {
+      "notStated": "not found on the school's site — not the same as not true"
+    },
+    "entriesScroll_one": "{{count}} entry. Scroll the list to see it.",
+    "entriesScroll_other": "{{count}} entries. Scroll the list to see them all.",
     "asOf": "Research current as of {{date}}."
   },
   "travel": {

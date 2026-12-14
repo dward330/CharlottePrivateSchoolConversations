@@ -125,8 +125,12 @@ export function render(entry, slugs) {
   const files = (f) => (f.includes('<slug>') && slugs.length ? slugs.map((s) => fill(f, s)).join(', ') : f)
   out.push('Typed restatements to check and edit by hand:')
   for (const r of entry.review) out.push(`  • ${files(r.file)} — ${r.field}. ${r.why}.`)
-  out.push('Computed from it (confirm they still look right):')
-  for (const a of entry.auto) out.push(`  • ${files(a.file)} — ${a.what}`)
+  // `auto` is optional: an entry with nothing computed from it may leave it off,
+  // and then the heading is left off too.
+  if (entry.auto?.length) {
+    out.push('Computed from it (confirm they still look right):')
+    for (const a of entry.auto) out.push(`  • ${files(a.file)} — ${a.what}`)
+  }
   out.push('Run:')
   for (const c of entry.commands) out.push(`  $ ${c}`)
   out.push('Registry: scripts/data_dependents.json (add any new derived consumer there in the same PR).')

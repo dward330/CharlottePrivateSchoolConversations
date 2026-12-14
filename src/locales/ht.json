@@ -44,7 +44,8 @@
     "international-travel": "Ouvèti sou Mond lan",
     "learning-support": "Sipò pou aprantisaj ak sèvis pou elèv",
     "faith-spiritual-life": "Lafwa ak lavi espirityèl",
-    "read-reviews": "Li kòmantè yo"
+    "read-reviews": "Li kòmantè yo",
+    "school-at-a-glance": "Yon koudèy sou lekòl la"
   },
   "metrics": {
     "admissions.redesign-research": "Dosye Rechèch Admisyon (2026)",
@@ -96,7 +97,8 @@
     "win-loss": "Dosye Viktwa–Defèt",
     "international-travel.redesign-research": "Dosye Rechèch Ouvèti sou Mond lan (2026)",
     "learning-support.redesign-research": "Rechèch sou sipò pou aprantisaj (2026)",
-    "faith-spiritual-life.redesign-research": "Rechèch sou lafwa ak lavi espirityèl (2026)"
+    "faith-spiritual-life.redesign-research": "Rechèch sou lafwa ak lavi espirityèl (2026)",
+    "school-at-a-glance.redesign-research": "Rechèch pou yon koudèy sou lekòl la (2026)"
   },
   "nav": {
     "brandName": "Charlotte School Insights",
@@ -746,7 +748,14 @@
     "faith-spiritual-life.service": "Sèvis ak misyon",
     "faith-spiritual-life.staff": "Kiyès ki dirije lavi espirityèl la",
     "faith-spiritual-life.parents": "Lavi lafwa pou paran yo",
-    "faith-spiritual-life.ask": "Kesyon pou poze lekòl la"
+    "faith-spiritual-life.ask": "Kesyon pou poze lekòl la",
+    "school-at-a-glance.size": "Elèv ak kanpis",
+    "school-at-a-glance.faculty": "Pwofesè yo",
+    "school-at-a-glance.stay": "Fanmi ki rete",
+    "school-at-a-glance.governance": "Akreditasyon ak direksyon",
+    "school-at-a-glance.finances": "Finans lekòl la",
+    "school-at-a-glance.history": "Istwa",
+    "school-at-a-glance.ask": "Kesyon pou poze lekòl la"
   },
   "cardLabels": {
     "afternoonRhythm": "Ritm aprèmidi a",
@@ -948,6 +957,27 @@
     "statementOfFaith": "Deklarasyon kwayans, nan pwòp mo lekòl la",
     "tenets": "Sa lekòl la di li kwè",
     "outcomes": "Ki moun lekòl la espere elèv yo vin ye",
+    "asOf": "Rechèch la ajou depi {{date}}."
+  },
+  "glance": {
+    "code": {
+      "accredited": "AKREDITE",
+      "member": "MANM",
+      "head": "DIREKTRIS",
+      "leader": "LIDÈ",
+      "board": "KONSÈY",
+      "mission": "MISYON",
+      "plan": "PLAN",
+      "motto": "DEVIZ",
+      "colors": "KOULÈ",
+      "seal": "SO",
+      "notStated": "PA ENDIKE"
+    },
+    "legend": {
+      "notStated": "pa sou sit lekòl la, sa pa vle di se pa vre"
+    },
+    "entriesScroll_one": "{{count}} antre. Fè lis la defile pou w wè l.",
+    "entriesScroll_other": "{{count}} antre. Fè lis la defile pou w wè yo tout.",
     "asOf": "Rechèch la ajou depi {{date}}."
   },
   "travel": {

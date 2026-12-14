@@ -44,7 +44,8 @@
     "international-travel": "वैश्विक अनुभव",
     "learning-support": "लर्निंग सपोर्ट और छात्र सेवाएँ",
     "faith-spiritual-life": "आस्था और आध्यात्मिक जीवन",
-    "read-reviews": "रिव्यू पढ़ें"
+    "read-reviews": "रिव्यू पढ़ें",
+    "school-at-a-glance": "स्कूल एक नज़र में"
   },
   "metrics": {
     "admissions.redesign-research": "प्रवेश पर शोध दस्तावेज़ (2026)",
@@ -96,7 +97,8 @@
     "win-loss": "जीत–हार रिकॉर्ड",
     "international-travel.redesign-research": "वैश्विक अनुभव पर शोध दस्तावेज़ (2026)",
     "learning-support.redesign-research": "लर्निंग सपोर्ट शोध (2026)",
-    "faith-spiritual-life.redesign-research": "आस्था और आध्यात्मिक जीवन शोध (2026)"
+    "faith-spiritual-life.redesign-research": "आस्था और आध्यात्मिक जीवन शोध (2026)",
+    "school-at-a-glance.redesign-research": "स्कूल एक नज़र में शोध (2026)"
   },
   "nav": {
     "brandName": "Charlotte School Insights",
@@ -746,7 +748,14 @@
     "faith-spiritual-life.service": "सेवा और मिशन",
     "faith-spiritual-life.staff": "आध्यात्मिक जीवन की अगुवाई कौन करता है",
     "faith-spiritual-life.parents": "अभिभावकों के लिए आस्था जीवन",
-    "faith-spiritual-life.ask": "स्कूल से पूछें"
+    "faith-spiritual-life.ask": "स्कूल से पूछें",
+    "school-at-a-glance.size": "छात्र और कैंपस",
+    "school-at-a-glance.faculty": "शिक्षक",
+    "school-at-a-glance.stay": "जो परिवार टिके रहते हैं",
+    "school-at-a-glance.governance": "मान्यता और नेतृत्व",
+    "school-at-a-glance.finances": "स्कूल की वित्तीय स्थिति",
+    "school-at-a-glance.history": "इतिहास",
+    "school-at-a-glance.ask": "स्कूल से पूछें"
   },
   "cardLabels": {
     "afternoonRhythm": "दोपहर की दिनचर्या",
@@ -948,6 +957,27 @@
     "statementOfFaith": "विश्वास-वक्तव्य, स्कूल के अपने शब्दों में",
     "tenets": "स्कूल किन बातों में विश्वास करने की बात कहता है",
     "outcomes": "स्कूल को उम्मीद है कि विद्यार्थी कैसे इंसान बनें",
+    "asOf": "शोध {{date}} तक अद्यतन।"
+  },
+  "glance": {
+    "code": {
+      "accredited": "मान्यता प्राप्त",
+      "member": "सदस्य",
+      "head": "प्रमुख",
+      "leader": "नेतृत्व",
+      "board": "बोर्ड",
+      "mission": "मिशन",
+      "plan": "योजना",
+      "motto": "आदर्श वाक्य",
+      "colors": "रंग",
+      "seal": "मुहर",
+      "notStated": "उल्लेख नहीं"
+    },
+    "legend": {
+      "notStated": "स्कूल की साइट पर नहीं मिला, इसका मतलब यह नहीं कि यह सच नहीं है"
+    },
+    "entriesScroll_one": "{{count}} प्रविष्टि। इसे देखने के लिए सूची स्क्रॉल करें।",
+    "entriesScroll_other": "{{count}} प्रविष्टियाँ। सभी को देखने के लिए सूची स्क्रॉल करें।",
     "asOf": "शोध {{date}} तक अद्यतन।"
   },
   "travel": {

@@ -65,6 +65,15 @@ const PATHS: Record<string, React.ReactNode> = {
       <path d="M6 9h12" />
     </>
   ),
+  // A building — from the School at a Glance design (plan `addschoolglanceccd`).
+  'school-at-a-glance': (
+    <>
+      <path d="M3 21h18" />
+      <path d="M5 21V10l7-5 7 5v11" />
+      <path d="M10 21v-5h4v5" />
+      <path d="M12 9v2" />
+    </>
+  ),
   // Lucide "message-square" — from the Read Reviews design (plan `readreviews`).
   'read-reviews': <path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z" />,
 }

@@ -118,6 +118,7 @@ const LOADERS = {
   'src/data/internationalTravel.ts': 'international-travel',
   'src/data/learningSupport.ts': 'learning-support',
   'src/data/faithLife.ts': 'faith-spiritual-life',
+  'src/data/schoolGlance.ts': 'school-at-a-glance',
 }
 
 /** Single-module accessors: path -> [export, page topic]. */

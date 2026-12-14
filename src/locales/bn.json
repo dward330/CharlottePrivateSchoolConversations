@@ -44,7 +44,8 @@
     "international-travel": "বৈশ্বিক অভিজ্ঞতা",
     "learning-support": "শেখায় সহায়তা ও শিক্ষার্থী সেবা",
     "faith-spiritual-life": "বিশ্বাস ও আধ্যাত্মিক জীবন",
-    "read-reviews": "রিভিউ পড়ুন"
+    "read-reviews": "রিভিউ পড়ুন",
+    "school-at-a-glance": "এক নজরে স্কুল"
   },
   "metrics": {
     "admissions.redesign-research": "ভর্তি বিষয়ক গবেষণা নথি (2026)",
@@ -96,7 +97,8 @@
     "win-loss": "জয়–পরাজয়ের রেকর্ড",
     "international-travel.redesign-research": "বৈশ্বিক অভিজ্ঞতা গবেষণা নথি (2026)",
     "learning-support.redesign-research": "শেখায় সহায়তা বিষয়ক গবেষণা (2026)",
-    "faith-spiritual-life.redesign-research": "বিশ্বাস ও আধ্যাত্মিক জীবন বিষয়ক গবেষণা (2026)"
+    "faith-spiritual-life.redesign-research": "বিশ্বাস ও আধ্যাত্মিক জীবন বিষয়ক গবেষণা (2026)",
+    "school-at-a-glance.redesign-research": "এক নজরে স্কুল বিষয়ক গবেষণা (2026)"
   },
   "nav": {
     "brandName": "Charlotte School Insights",
@@ -746,7 +748,14 @@
     "faith-spiritual-life.service": "সেবা ও মিশন",
     "faith-spiritual-life.staff": "আধ্যাত্মিক জীবনের নেতৃত্বে কারা",
     "faith-spiritual-life.parents": "অভিভাবকদের জন্য বিশ্বাসের জীবন",
-    "faith-spiritual-life.ask": "স্কুলকে জিজ্ঞাসা করুন"
+    "faith-spiritual-life.ask": "স্কুলকে জিজ্ঞাসা করুন",
+    "school-at-a-glance.size": "শিক্ষার্থী ও ক্যাম্পাস",
+    "school-at-a-glance.faculty": "শিক্ষকমণ্ডলী",
+    "school-at-a-glance.stay": "যে পরিবারগুলো থেকে যায়",
+    "school-at-a-glance.governance": "স্বীকৃতি ও নেতৃত্ব",
+    "school-at-a-glance.finances": "স্কুলের আর্থিক অবস্থা",
+    "school-at-a-glance.history": "ইতিহাস",
+    "school-at-a-glance.ask": "স্কুলকে জিজ্ঞাসা করুন"
   },
   "cardLabels": {
     "afternoonRhythm": "বিকেলের ছন্দ",
@@ -948,6 +957,27 @@
     "statementOfFaith": "বিশ্বাসের বিবৃতি, স্কুলের নিজের ভাষায়",
     "tenets": "স্কুল যা বিশ্বাস করে বলে জানায়",
     "outcomes": "স্কুল আশা করে শিক্ষার্থীরা যেমন মানুষ হয়ে উঠবে",
+    "asOf": "গবেষণা {{date}} পর্যন্ত হালনাগাদ।"
+  },
+  "glance": {
+    "code": {
+      "accredited": "স্বীকৃত",
+      "member": "সদস্য",
+      "head": "প্রধান",
+      "leader": "নেতৃত্ব",
+      "board": "বোর্ড",
+      "mission": "মিশন",
+      "plan": "পরিকল্পনা",
+      "motto": "মূলমন্ত্র",
+      "colors": "রং",
+      "seal": "সিল",
+      "notStated": "উল্লেখ নেই"
+    },
+    "legend": {
+      "notStated": "স্কুলের সাইটে পাওয়া যায়নি, এর মানে এই নয় যে তথ্যটি সত্য নয়"
+    },
+    "entriesScroll_one": "{{count}}টি এন্ট্রি। দেখতে তালিকাটি স্ক্রল করুন।",
+    "entriesScroll_other": "{{count}}টি এন্ট্রি। সবগুলো দেখতে তালিকাটি স্ক্রল করুন।",
     "asOf": "গবেষণা {{date}} পর্যন্ত হালনাগাদ।"
   },
   "travel": {

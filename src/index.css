@@ -7921,6 +7921,23 @@ a.cs-college-name:focus-visible {
 .ls-entry-title { font-family: var(--heading); font-weight: 600; font-size: 18px; line-height: 1.25; margin-bottom: 4px; }
 .ls-entry-text { font-size: 13.5px; line-height: 1.55; }
 
+/* School at a Glance (plan `addschoolglanceccd`): the figure in a grid cell and
+   the year chip, from the design project page "School at a Glance Section". The
+   rest of the area is the ls-* vocabulary above. */
+/* --ls-ink, not the design's --brand: the same color in light mode, and the
+   area's gold-on-dark ink in dark mode, where --brand (#00664A) is unreadable. */
+.sg-fig{font-family:'Barlow Condensed',var(--font-display,sans-serif);font-weight:600;font-size:30px;line-height:1.1;color:var(--ls-ink);margin:2px 0 6px}
+.sg-year{min-width:3.4em;text-align:center}
+/* A long Accreditation & Leadership or History card scrolls in Learning
+   Support's box (.ls-staff-scroll, which also handles focus, scroll shadows and
+   printing in full), in a window 30% shorter than that box's min(32rem, 70vh)
+   (user, 2026-12-14). Keyed on the card's data-card so the staff list keeps its
+   own height. */
+[data-card^='school-at-a-glance:'] .ls-staff-scroll{max-height:min(22.4rem,49vh)}
+/* This selector outranks .ls-staff-scroll's own print rule, so it repeats it:
+   a printed page shows every entry. */
+@media print { [data-card^='school-at-a-glance:'] .ls-staff-scroll{max-height:none} }
+
 /* Staff rows. */
 .ls-staff { display: flex; flex-direction: column; }
 .ls-staff-therapy { margin-top: 12px; }

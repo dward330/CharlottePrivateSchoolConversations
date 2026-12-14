@@ -73,7 +73,7 @@ choice, the design and the `/plan` to the user).
 
 **Assess a candidate school, then hand off to `/plan`.**
 
-`.claude/skills/add-school/SKILL.md` · added 2026-08-15 · updated 2026-12-14 (every new school also gets School at a Glance once that area exists, researched with `/school-at-a-glance`'s method; previously updated 2026-12-08) (every new high school, and a K–8 school that holds Admissions, owes its nineteen Admissions Compare cells in the brief, from its own pages, recorded in `source-material/admissions/_compare/` when it has no Admissions area; `check:admrows` fails the build until they exist; the rows are out of the floor; Admissions is the fifth `COMPARE_K8_TOPICS`; plan `admissionscompare`; 2026-12-06: a K–8 school is also a Compare column on Summer Programs, After School and Financial Aid & Tuition and owes those cells in the brief, never as gate criteria; a 9–12 school sets `hasLowerGrades: false`; plan `k8compare`; 2026-11-30: the eleven Faith & Spiritual Life Compare rows are out of the floor, and a K–8 faith school is a Compare column on that topic; plan `faithcompare`; earlier, 2026-11-25: brief carries the three Read Reviews links, says how each site is checked, and asks for each box's reviewer audience)
+`.claude/skills/add-school/SKILL.md` · added 2026-08-15 · updated 2026-12-14 (every new school also gets School at a Glance, built 2026-12-14 with Charlotte Country Day first, researched with `/school-at-a-glance`'s method; previously updated 2026-12-08) (every new high school, and a K–8 school that holds Admissions, owes its nineteen Admissions Compare cells in the brief, from its own pages, recorded in `source-material/admissions/_compare/` when it has no Admissions area; `check:admrows` fails the build until they exist; the rows are out of the floor; Admissions is the fifth `COMPARE_K8_TOPICS`; plan `admissionscompare`; 2026-12-06: a K–8 school is also a Compare column on Summer Programs, After School and Financial Aid & Tuition and owes those cells in the brief, never as gate criteria; a 9–12 school sets `hasLowerGrades: false`; plan `k8compare`; 2026-11-30: the eleven Faith & Spiritual Life Compare rows are out of the floor, and a K–8 faith school is a Compare column on that topic; plan `faithcompare`; earlier, 2026-11-25: brief carries the three Read Reviews links, says how each site is checked, and asks for each box's reviewer audience)
 
 Answers one question before any work starts: **can this school actually be populated
 against the schema the app already has?** A school with a thin public footprint yields a
@@ -218,7 +218,7 @@ and leave the index telling the truth about what shipped.
 
 **Keep the derived layers in sync with raw research.**
 
-`.claude/skills/ingest-source-material/SKILL.md` · added 2026-07-03 · updated 2026-12-04 ("design-project work" in place of "Claude Design MCP work", plan `designmove`; 2026-11-22: no student names)
+`.claude/skills/ingest-source-material/SKILL.md` · added 2026-07-03 · updated 2026-12-14 (the app-layer checklist lists School at a Glance among the full-substitution areas, catch-all `RULES` key, plan `addschoolglanceccd`; 2026-12-04: "design-project work" in place of "Claude Design MCP work", plan `designmove`; 2026-11-22: no student names)
 Ships with `build_docs.py`. *The oldest skill in the repo.*
 
 Regenerates the distilled notes in `.claude/docs/` and the manifest `src/data/schools.json`
@@ -669,9 +669,10 @@ to a school that is not faith-based.
 
 **Research a school's basic facts from its own website (size, class size, faculty, who
 stays, accreditation and leadership, finances, history), decide whether they make a
-healthy School at a Glance section, and hand a GO to `/plan`. The first run builds the area.**
+healthy School at a Glance section, and hand a GO to `/plan`. The area is built (Charlotte
+Country Day first), so each run adds one school.**
 
-`.claude/skills/school-at-a-glance/SKILL.md` · added 2026-12-14 · updated 2026-12-14 (every plan regenerates DATA-SCHEMA.md and checks the school and its extra data points appear in it; the first build teaches the generator to list each card's data points per school; earlier the same day: the table of contents lists it in the top group, between Welcome Video and Latest News)
+`.claude/skills/school-at-a-glance/SKILL.md` · added 2026-12-14 · updated 2026-12-14 (a *Layout and order* section from the user's review of the first build: six cards two to a row when closed, long Accreditation & Leadership and History cards scroll, so history and leadership lists are never trimmed, and related cells sit side by side; a figure stated two ways by a trivial margin stays a dev-only verify note, never an Ask question, and Ask the School carries only the questions a parent would ask on a tour, never administrative ones; from the first review: register every restated figure, check the school's other cards before printing a fact they also state, and treat design wording as a draft, never a source; the area is built, plan `addschoolglanceccd`: Step 0 is next-school mode only, Step 1 reads `src/data/schoolGlance.ts`, `src/data/schoolGlance/<slug>.ts`, its README and `en.json` `cards["school-at-a-glance.*"]` / `glance.*`, and the first-build list is marked done and kept as history; earlier the same day: every plan regenerates DATA-SCHEMA.md and checks the school and its extra data points appear in it; the first build teaches the generator to list each card's data points per school; earlier the same day: the table of contents lists it in the top group, between Welcome Video and Latest News)
 
 Picked from `/research-area-ideas` (2026-12-14, the top-ranked idea, 12 of 13 schools) and
 designed first: the design project page *School at a Glance Section*, drawn from Charlotte
@@ -680,15 +681,15 @@ there is no deep-research prompt: the skill reads the school's pages itself.
 
 | Step | What it does |
 |---|---|
-| **0** | Asks which school, confirms it by name and city, and picks the mode: **first school** (no area yet; Charlotte Country Day, whose plan builds the area) or **next school**. |
-| **1** | Next-school mode: reads the live card registry, data rules and every shipped school's file. |
+| **0** | Asks which school and confirms it by name and city. The area is built (Charlotte Country Day first, plan `addschoolglanceccd`), so every run is **next-school** mode. |
+| **1** | Reads the live contract: `src/data/schoolGlance.ts` (registry, types, icon and word vocabularies), the README, every shipped school's file and the `glance.*` chrome. |
 | **2** | Reads the school's site **in Claude in Chrome**, against a checklist of nine themes that is a starting point, never the limit. |
 | **3** | Writes `Official Site Research.md`: every fact quoted with its page, figures stated two ways, not found, LEADs. |
 | **4** | Re-verifies every figure the cards would print. |
 | **5** | Scores the cards with counts and gives a **GO / NO-GO**. |
 | **6** | One round of questions: proceed, and which figure to print when the school states one two ways. Never "may I add this data point". |
 | **7** | Draws any new card, cell kind or tile shape in the design project first, as a school variant page, and byte-verifies it. |
-| **8** | Invokes `/plan` with the brief. The first-build brief also carries the area's own build list. |
+| **8** | Invokes `/plan` with the brief. (The first-build list that built the area is kept in the skill as history.) |
 
 > **⭐ Standing approval: more data points, not the design's data points (user,
 > 2026-12-14).** "You are full in your approval to add different or more data points you
@@ -701,8 +702,18 @@ there is no deep-research prompt: the skill reads the school's pages itself.
 > **📍 Placement (user, 2026-12-14):** after the Welcome Video and before Latest News, the
 > one research area above the news. The side rail and header chips list it in the top group,
 > between Welcome Video and Latest News and above the "Research areas" label, so the list
-> matches the page (no new design drawing needed, user). The first build owns the side rail,
-> chips, card links, `openFromHash` and page-view guard work that this takes.
+> matches the page (no new design drawing needed, user). Built in plan `addschoolglanceccd`:
+> a later school needs nothing for this. Off Compare until its own plan; counted in the
+> `/add-school` area floor (user, 2026-12-14).
+
+> **📐 Layout and order (user, 2026-12-14).** Closed, the six content cards sit two to a
+> row and Ask the School spans it. An Accreditation & Leadership or History card with more
+> than six entries scrolls in place (a window 30% shorter than Learning Support's staff
+> list) and prints in full, so a plan **never trims** a school's history or leadership
+> list. Within a grid card, related cells sit side by side (the annual fund's share of the
+> budget right after the annual fund). Every card with a NOT STATED chip carries the
+> legend that explains it. The layout, scroll and legend rules are built in; the cell order
+> is drafted in each plan.
 
 > **🔑 Most roster sites need Chrome.** Nine of thirteen (every Finalsite school) answer a
 > scripted fetch with a Cloudflare challenge, so fetch agents come back empty. Read

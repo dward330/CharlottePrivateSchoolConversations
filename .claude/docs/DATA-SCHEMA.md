@@ -7,7 +7,7 @@
 Every level and category of school data this app presents, derived from the code that
 defines it. This is the answer to "what do we hold on a school, and where does it live?"
 
-**13 schools × 14 research areas**, 606 ingested research documents.
+**13 schools × 15 research areas**, 607 ingested research documents.
 
 This file is **generated**. Adding a research area, a card, or a Compare row updates it
 on the next `npm run schema`; `npm run check:schema` fails the build if it has drifted,
@@ -57,6 +57,7 @@ exists yet and **the section does not render at all** for that school.
 
 | Research area | Slug | Cannon | Carmel Christian | Charlotte Catholic High | Charlotte Christian | Charlotte Country Day | Charlotte Latin | Charlotte Preparatory | Covenant Day | Davidson Day | Gaston Day | Hickory Grove Christian | Providence Day | Trinity Episcopal |
 |---|---|--:|--:|--:|--:|--:|--:|--:|--:|--:|--:|--:|--:|--:|
+| School at a Glance | `school-at-a-glance` | — | — | — | — | 1 | — | — | — | — | — | — | — | — |
 | Admissions | `admissions` | — | — | — | 2 | 3 | 2 | 2 | 2 | — | — | 4 | 3 | 2 |
 | Course Offerings | `course-offerings` | 2 | 2 | 2 | 2 | 2 | 2 | 1 | 4 | 2 | 1 | 3 | 4 | 2 |
 | Global Exposure | `international-travel` | 2 | — | — | 2 | 2 | 2 | — | — | 2 | — | — | 7 | — |
@@ -82,6 +83,12 @@ its own card** — which is a UX change, and needs approval.
 Keys below are the ones live documents actually resolve to today, with the schools that
 have material for each. `redesign-research` / `in-depth-report` keys are where a whole
 research dossier folds in behind a structured card.
+
+### School at a Glance `school-at-a-glance`
+
+| Card key | Label | Schools | Distinct subtopic phrasings |
+|---|---|--:|--:|
+| `redesign-research` | School at a Glance Research (2026) | 1/13 | 1 |
 
 ### Admissions `admissions`
 
@@ -223,7 +230,7 @@ research dossier folds in behind a structured card.
 
 ## 3. Structured cards (typed layer)
 
-Six research areas render as **typed, interactive cards** rather than ingested prose.
+12 research areas render as **typed, interactive cards** rather than ingested prose.
 For these, the prose above folds onto one dossier key and the card registry below is what
 a parent actually sees. Each card is one optional field on the topic's root type: a school
 missing that field simply does not render the card.
@@ -1310,6 +1317,200 @@ only from the school's own directory. Trip prices and exact travel dates stay ou
 
 </details>
 
+### School at a Glance `school-at-a-glance`
+
+Root type `SchoolGlanceProgram` · registry `SCHOOL_GLANCE_CARDS` · `src/data/schoolGlance.ts` · per-school `src/data/schoolGlance/<slug>.ts`
+
+| Card key | Title | Parent question / kicker |
+|---|---|---|
+| `size` | Students & Campus | — |
+| `faculty` | The Faculty | — |
+| `stay` | Families Who Stay | — |
+| `governance` | Accreditation & Leadership | — |
+| `finances` | The School’s Finances | — |
+| `history` | History | — |
+| `ask` | Ask the School | — |
+
+**Every school can hold this area, and every new school gets it through `/add-school`.**
+It holds a school's basic facts: size and class size, the faculty, who stays,
+accreditation and leadership, finances and history. Only the school's own live pages
+are evidence; a school PDF counts, but when it disagrees with a live page, the live page
+wins. The section sits first on the school page, after the Welcome Video and before
+Latest News, and heads the top group of both tables of contents, above the "Research
+areas" label. It is **off Compare** (`COMPARE_DEFERRED_TOPICS`) until its rows get their
+own plan, and it is **counted in the `/add-school` area floor** (user, 2026-12-14).
+
+**Standing approval (user, 2026-12-14): cells, entries, groups and questions are data.**
+A school carries every basic fact it publishes, not just the cells the design or another
+school shows, with no per-school approval. A new card, cell kind, icon or tile shape is
+drawn in the design project first. Read the tables below to see what each school carries.
+
+**A gap is a `notStated` cell, never a blank.** It renders a dashed NOT STATED chip in
+place of the figure. A cell has exactly one of `value` or `status: 'notStated'`
+(`GlanceCell`). The NOT STATED legend renders at the top of every card that holds a gap
+(user, 2026-12-14): each card opens on its own, so no chip sits unexplained.
+
+**Layout and order (user, 2026-12-14).** Closed, the six content cards sit two to a row and
+Ask the School spans the row (`WIDE_GLANCE_CARDS`). An Accreditation & Leadership or History
+card with more than six entries scrolls in place under a count caption, in a window 30%
+shorter than Learning Support's staff list, and prints in full, so a school's history and
+leadership lists are carried whole, never trimmed. Within a grid card, related cells sit side
+by side (the annual fund's share of the budget right after the annual fund).
+
+**No cross-school comparisons, no student named, no personal staff detail, and no figure
+another area prints**, except the dependents registered in `scripts/data_dependents.json`
+(for Country Day, five figures College Support also prints: the 536 Upper School students,
+the 330-acre farm, and the Upper School's 83 staff, 82% with advanced degrees and 100% in
+professional development). Research bookkeeping goes in a card's `verify` list, dev server only.
+
+#### Data points per school
+
+Read from each school's own file. A grid cell shows ✓ for a published figure or "not
+stated" for a NOT STATED chip; an entry shows its chip and title; a headed group shows
+its entry count; — means the school does not carry that data point.
+
+**Stat tiles**
+
+| Data point | Charlotte Country Day |
+|---|:-:|
+| students enrolled | ✓ |
+| students per faculty member | ✓ |
+| re-enrollment rate | ✓ |
+| year founded | ✓ |
+
+**Students & Campus** `size`
+
+| Data point | Charlotte Country Day |
+|---|:-:|
+| Students enrolled | ✓ |
+| Upper School students | ✓ |
+| Lower and Middle School students | not stated |
+| Students per faculty member | ✓ |
+| Students per faculty member, Upper School | ✓ |
+| Average class size | not stated |
+| Where families live | ✓ |
+| Campuses | ✓ |
+| Students of color | ✓ |
+| International students | ✓ |
+
+**The Faculty** `faculty`
+
+| Data point | Charlotte Country Day |
+|---|:-:|
+| Faculty and staff | ✓ |
+| Upper School staff | ✓ |
+| Advanced degrees, Upper School | ✓ |
+| Advanced degrees, Lower and Middle School | not stated |
+| Professional development, Upper School | ✓ |
+| Faculty of color | ✓ |
+| How long teachers stay | not stated |
+| *Note paragraph* | ✓ |
+
+**Families Who Stay** `stay`
+
+| Data point | Charlotte Country Day |
+|---|:-:|
+| Re-enrollment rate | ✓ |
+| Alumni network | ✓ |
+| Re-enrollment by division | not stated |
+
+**Accreditation & Leadership** `governance`
+
+| Data point | Charlotte Country Day |
+|---|:-:|
+| ACCREDITED · Southern Association of Colleges and Schools | ✓ |
+| ACCREDITED · Southern Association of Independent Schools | ✓ |
+| MEMBER · National and state associations | ✓ |
+| HEAD · Dr. Tara Christie Kinsey, Head of School | ✓ |
+| LEADER · Division heads | ✓ |
+| BOARD · Board of Trustees, 2026–27 | ✓ |
+| MISSION · The school’s mission | ✓ |
+| PLAN · The Bold Visionary Plan | ✓ |
+
+**The School’s Finances** `finances`
+
+| Data point | Charlotte Country Day |
+|---|:-:|
+| Endowment | ✓ |
+| Annual fund, 2025–26 | ✓ |
+| Annual fund’s share of the budget | ✓ |
+| What tuition covers | ✓ |
+| Average gift | ✓ |
+| Endowment and scholarship funds | ✓ |
+| Annual report | not stated |
+
+**History** `history`
+
+| Data point | Charlotte Country Day |
+|---|:-:|
+| 1941 · The school opens | ✓ |
+| 1951 · A financial aid commitment | ✓ |
+| 1951 · French from preschool | ✓ |
+| 1960 · The Cannon Campus opens | ✓ |
+| 1962 · The first graduating class | ✓ |
+| 1968 · The campus doubles | ✓ |
+| 1980 · Merger with Carmel Academy | ✓ |
+| 1980 · The Buccaneers | ✓ |
+| 1980 · Before- and after-school care begins | ✓ |
+| 1982 · English as a Second Language | ✓ |
+| 1987 · Sports medicine on campus | ✓ |
+| 1988 · The International Studies Program begins | ✓ |
+| 1992 · The IB Diploma Program begins | ✓ |
+| 2009 · A new Head of School | ✓ |
+| 2018 · Two new buildings | ✓ |
+| 2020 · The Belk Upper School Learning Center opens | ✓ |
+| 2022 · Our Farm becomes an outdoor learning lab | ✓ |
+| 2025 · A new Head of School | ✓ |
+| 2026 · The Bold Visionary Plan | ✓ |
+| Group: Heads of School | 16 entries |
+| Group: Seal, motto and colors | 3 entries |
+
+**Ask the School** `ask`
+
+| Data point | Charlotte Country Day |
+|---|:-:|
+| Questions | 6 |
+
+**Schools with data:** 1/13 — absent: `cannon`, `carmel-christian`, `charlotte-catholic`, `charlotte-christian`, `charlotte-latin`, `charlotte-prep`, `covenant-day`, `davidson-day`, `gaston-day`, `hickory-grove-christian`, `providence-day`, `trinity-episcopal`
+
+<details><summary>Types defined in <code>schoolGlance.ts</code> (18)</summary>
+
+`GlanceLead` — `strong`, `muted?`
+
+`GlanceStat` — `value`, `label`, `note?`
+
+`GlanceNote` — `strong?`, `text?`, `muted?`
+
+`GlanceIcon` *(union)* — `users` \| `chart` \| `monitor` \| `pin` \| `cap` \| `clock` \| `refresh` \| `globe` \| `bars` \| `bank` \| `heart` \| `doc`
+
+`GlanceWord` *(union)* — `accredited` \| `member` \| `head` \| `leader` \| `board` \| `mission` \| `plan` \| `motto` \| `colors` \| `seal`
+
+`GlanceFigureCell` — `icon`, `title`, `value`, `status?`, `text`
+
+`GlanceGapCell` — `icon`, `title`, `value?`, `status`, `text`
+
+`GlanceCell` *(one of)* — `GlanceFigureCell` \| `GlanceGapCell`
+
+`GlanceYearChip` — `year`
+
+`GlanceWordChip` — `word`
+
+`GlanceChip` *(one of)* — `GlanceYearChip` \| `GlanceWordChip`
+
+`GlanceEntry` — `chip`, `title`, `text?`, `muted?`
+
+`GlanceGroup` — `heading?`, `entries`
+
+`GlanceGridCard` — `headline`, `cells`, `note?`, `sources`, `verify?`
+
+`GlanceEntriesCard` — `headline`, `groups`, `note?`, `sources`, `verify?`
+
+`GlanceAskCard` — `headline`, `questions`, `asOf`, `verify?`
+
+`SchoolGlanceProgram` — `colors`, `lead`, `stats`, `size?`, `faculty?`, `stay?`, `governance?`, `finances?`, `history?`, `ask?`
+
+</details>
+
 ## 4. Compare rows (quantitative layer)
 
 `VALUE_METRICS` powers both the Compare table and the stat tiles on a school page (a
@@ -1947,7 +2148,7 @@ counted as gaps in its coverage.
 **The flag is `hasHighSchool: false`** in `src/data/brands.ts`. It drives the
 Compare exclusion (`comparableSchools` in `src/lib/manifest.ts`) and, through it,
 the Compare topic list (`comparableTopics`, same file; it also drops the editorially
-deferred `COMPARE_DEFERRED_TOPICS`, today Read Reviews alone) — and nothing else
+deferred `COMPARE_DEFERRED_TOPICS`, today Read Reviews and School at a Glance) — and nothing else
 automatically. Every rule below is a research and authoring decision.
 
 **One widening:** on a topic in `COMPARE_K8_TOPICS` (Faith & Spiritual Life, plan
@@ -1976,13 +2177,18 @@ at grade 8", and its TK rows render "No TK" if it starts at kindergarten (`hasTk
 
 **K-8 schools today (2):** `trinity-episcopal`, `charlotte-prep`
 
+**Every school, K-8 included, gets School at a Glance through `/add-school`** (plan
+`addschoolglanceccd`, 2026-12-14). A school's size, faculty, accreditation, finances and
+history do not depend on the grades it serves, so the area counts toward a K-8 school's
+area floor like any other.
+
 ### What changes, and why
 
 | Layer | K-12 school | K-8 school |
 |---|---|---|
-| Research areas | up to 13 of 14, or 12 for a school that is not faith-based (only a faith-based school holds Faith & Spiritual Life) | **up to 13 of 14, or 12 if not faith-based** — the same ceiling, but College Support swaps for High School Placement |
+| Research areas | up to 14 of 15, or 13 for a school that is not faith-based (only a faith-based school holds Faith & Spiritual Life) | **up to 14 of 15, or 13 if not faith-based** — the same ceiling, but College Support swaps for High School Placement |
 | Compare page | a column | **excluded**, with five exceptions — no button, no column and no `metricValues.ts` rows on every topic but Faith & Spiritual Life, Summer Programs, After School, Financial Aid & Tuition and Admissions (`COMPARE_K8_TOPICS`), where a K-8 school that holds the area is a column with its own button and cells (plans `faithcompare`, `k8compare`, `admissionscompare`) |
-| Compare topics | every area it researches | an area held **only** by K-8 schools (today High School Placement) gets **no Compare topic pill and no home "What you can compare" cell** — derived by `comparableTopics` in `src/lib/manifest.ts`, never a hardcoded slug. Read Reviews is likewise off Compare for every school, but as an editorial deferral (`COMPARE_DEFERRED_TOPICS`; International Travel left the list when it joined Compare 2026-10-26, Faith & Spiritual Life on 2026-11-30, Learning Support on 2026-12-07), not a data absence. A K-8 school that holds Faith & Spiritual Life, Summer Programs, After School, Financial Aid & Tuition or Admissions **is** a column on that topic |
+| Compare topics | every area it researches | an area held **only** by K-8 schools (today High School Placement) gets **no Compare topic pill and no home "What you can compare" cell** — derived by `comparableTopics` in `src/lib/manifest.ts`, never a hardcoded slug. Read Reviews and School at a Glance are likewise off Compare for every school, but as an editorial deferral (`COMPARE_DEFERRED_TOPICS`; International Travel left the list when it joined Compare 2026-10-26, Faith & Spiritual Life on 2026-11-30, Learning Support on 2026-12-07), not a data absence. A K-8 school that holds Faith & Spiritual Life, Summer Programs, After School, Financial Aid & Tuition or Admissions **is** a column on that topic |
 | Sports cards | up to 8 | **up to 3** — the 5 college-bound ones do not apply |
 | College Support | 7 cards | **none** |
 | High School Placement | none | **up to 4 cards** |
@@ -2070,6 +2276,7 @@ sparser in the college-facing areas and no thinner anywhere else.
 | international-travel | — | 0/9 |
 | learning-support | — | 0/6 |
 | faith-spiritual-life | `chapel`, `classes`, `retreats`, `groups`, `beliefs`, `families`, `service`, `staff`, `parents`, `ask` | 10/11 |
+| school-at-a-glance | — | 0/7 |
 
 Read from `trinity-episcopal`'s own data files, so it tracks the real page rather than a
 plan. An area at 0 is not necessarily a failure — College Support is 0 by design.

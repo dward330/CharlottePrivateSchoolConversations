@@ -52,7 +52,8 @@
     "international-travel": "الانفتاح العالمي",
     "learning-support": "دعم التعلّم والخدمات الطلابية",
     "faith-spiritual-life": "الإيمان والحياة الروحية",
-    "read-reviews": "اقرأ المراجعات"
+    "read-reviews": "اقرأ المراجعات",
+    "school-at-a-glance": "المدرسة في لمحة"
   },
   "metrics": {
     "admissions.redesign-research": "ملف بحثي عن القبول (2026)",
@@ -104,7 +105,8 @@
     "win-loss": "سجلّات الفوز والخسارة",
     "international-travel.redesign-research": "ملف بحثي عن الانفتاح العالمي (2026)",
     "learning-support.redesign-research": "بحث دعم التعلّم (2026)",
-    "faith-spiritual-life.redesign-research": "ملف بحثي عن الإيمان والحياة الروحية (2026)"
+    "faith-spiritual-life.redesign-research": "ملف بحثي عن الإيمان والحياة الروحية (2026)",
+    "school-at-a-glance.redesign-research": "ملف بحثي عن المدرسة في لمحة (2026)"
   },
   "nav": {
     "brandName": "Charlotte School Insights",
@@ -834,7 +836,14 @@
     "faith-spiritual-life.service": "الخدمة والإرساليات",
     "faith-spiritual-life.staff": "من يقود الحياة الروحية",
     "faith-spiritual-life.parents": "حياة الإيمان لأولياء الأمور",
-    "faith-spiritual-life.ask": "اسأل المدرسة"
+    "faith-spiritual-life.ask": "اسأل المدرسة",
+    "school-at-a-glance.size": "الطلاب والحرم المدرسي",
+    "school-at-a-glance.faculty": "الهيئة التدريسية",
+    "school-at-a-glance.stay": "العائلات التي تبقى",
+    "school-at-a-glance.governance": "الاعتماد والقيادة",
+    "school-at-a-glance.finances": "الشؤون المالية للمدرسة",
+    "school-at-a-glance.history": "التاريخ",
+    "school-at-a-glance.ask": "اسأل المدرسة"
   },
   "cardLabels": {
     "afternoonRhythm": "إيقاع فترة بعد الظهر",
@@ -1060,6 +1069,31 @@
     "statementOfFaith": "بيان المعتقدات، بكلمات المدرسة نفسها",
     "tenets": "ما تقول المدرسة إنها تؤمن به",
     "outcomes": "مَن تأمل المدرسة أن يصبح طلابها",
+    "asOf": "البحث محدَّث حتى {{date}}."
+  },
+  "glance": {
+    "code": {
+      "accredited": "معتمَدة",
+      "member": "عضو",
+      "head": "رئيسة المدرسة",
+      "leader": "قيادة",
+      "board": "المجلس",
+      "mission": "الرسالة",
+      "plan": "الخطة",
+      "motto": "الشعار",
+      "colors": "الألوان",
+      "seal": "الختم",
+      "notStated": "غير مذكور"
+    },
+    "legend": {
+      "notStated": "لم يُعثر عليه في موقع المدرسة، وهذا لا يعني أنه غير صحيح"
+    },
+    "entriesScroll_zero": "{{count}} بند. مرّر القائمة لرؤية الجميع.",
+    "entriesScroll_one": "بند واحد. مرّر القائمة لرؤيته.",
+    "entriesScroll_two": "بندان. مرّر القائمة لرؤيتهما.",
+    "entriesScroll_few": "{{count}} بنود. مرّر القائمة لرؤيتها جميعًا.",
+    "entriesScroll_many": "{{count}} بندًا. مرّر القائمة لرؤيتها جميعًا.",
+    "entriesScroll_other": "{{count}} بند. مرّر القائمة لرؤيتها جميعًا.",
     "asOf": "البحث محدَّث حتى {{date}}."
   },
   "travel": {

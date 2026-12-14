@@ -44,7 +44,8 @@
     "international-travel": "Apertura internazionale",
     "learning-support": "Supporto all’apprendimento e servizi per gli studenti",
     "faith-spiritual-life": "Fede e vita spirituale",
-    "read-reviews": "Leggi le recensioni"
+    "read-reviews": "Leggi le recensioni",
+    "school-at-a-glance": "La scuola in breve"
   },
   "metrics": {
     "admissions.redesign-research": "Dossier di ricerca sulle ammissioni (2026)",
@@ -96,7 +97,8 @@
     "win-loss": "Bilancio vittorie–sconfitte",
     "international-travel.redesign-research": "Dossier di ricerca sull’apertura internazionale (2026)",
     "learning-support.redesign-research": "Ricerca sul supporto all’apprendimento (2026)",
-    "faith-spiritual-life.redesign-research": "Ricerca su fede e vita spirituale (2026)"
+    "faith-spiritual-life.redesign-research": "Ricerca su fede e vita spirituale (2026)",
+    "school-at-a-glance.redesign-research": "Ricerca sulla scuola in breve (2026)"
   },
   "nav": {
     "brandName": "Charlotte School Insights",
@@ -743,7 +745,14 @@
     "faith-spiritual-life.service": "Servizio e missioni",
     "faith-spiritual-life.staff": "Chi guida la vita spirituale",
     "faith-spiritual-life.parents": "La vita di fede per i genitori",
-    "faith-spiritual-life.ask": "Domande da fare alla scuola"
+    "faith-spiritual-life.ask": "Domande da fare alla scuola",
+    "school-at-a-glance.size": "Studenti e campus",
+    "school-at-a-glance.faculty": "Il corpo docente",
+    "school-at-a-glance.stay": "Le famiglie che restano",
+    "school-at-a-glance.governance": "Accreditamento e direzione",
+    "school-at-a-glance.finances": "Le finanze della scuola",
+    "school-at-a-glance.history": "Storia",
+    "school-at-a-glance.ask": "Domande da fare alla scuola"
   },
   "cardLabels": {
     "afternoonRhythm": "Il ritmo del pomeriggio",
@@ -946,6 +955,28 @@
     "statementOfFaith": "Dichiarazione delle convinzioni, con le parole della scuola",
     "tenets": "Ciò in cui la scuola dice di credere",
     "outcomes": "Chi la scuola spera che diventino gli studenti",
+    "asOf": "Ricerca aggiornata al {{date}}."
+  },
+  "glance": {
+    "code": {
+      "accredited": "ACCREDITATA",
+      "member": "MEMBRO",
+      "head": "DIREZIONE",
+      "leader": "RESPONSABILE",
+      "board": "CONSIGLIO",
+      "mission": "MISSIONE",
+      "plan": "PIANO",
+      "motto": "MOTTO",
+      "colors": "COLORI",
+      "seal": "SIGILLO",
+      "notStated": "NON INDICATO"
+    },
+    "legend": {
+      "notStated": "non presente sul sito della scuola, il che non significa che non sia vero"
+    },
+    "entriesScroll_one": "{{count}} voce. Scorri l’elenco per vederla.",
+    "entriesScroll_many": "{{count}} di voci. Scorri l’elenco per vederle tutte.",
+    "entriesScroll_other": "{{count}} voci. Scorri l’elenco per vederle tutte.",
     "asOf": "Ricerca aggiornata al {{date}}."
   },
   "travel": {

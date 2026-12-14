@@ -119,6 +119,25 @@ function unionValues(src, name) {
   return vals
 }
 
+/**
+ * Read a union of named types (`export type GlanceCell = GlanceFigureCell |
+ * GlanceGapCell`). Neither `unionValues` (quoted literals only) nor `typeFields`
+ * (object bodies only) reads one, so without this the type vanished from its
+ * area's type list (plan `addschoolglanceccd`). Returns null for anything else.
+ */
+function unionNames(src, name) {
+  const decl = `export type ${name} =`
+  const start = src.indexOf(decl)
+  if (start === -1) return null
+  const rest = src.slice(start + decl.length)
+  const end = rest.search(/\n(?:export |const |function |\/\*)/)
+  const body = (end === -1 ? rest : rest.slice(0, end)).trim()
+  if (!body || body.includes('{')) return null
+  const parts = body.split('|').map((p) => p.trim()).filter(Boolean)
+  if (parts.length < 2 || !parts.every((p) => /^[A-Z][A-Za-z0-9_]*$/.test(p))) return null
+  return parts
+}
+
 /** All `export type X =` names declared in a source file, in source order. */
 function exportedTypes(src) {
   return [...src.matchAll(/^export type ([A-Za-z0-9_]+)\s*=/gm)].map((m) => m[1])
@@ -249,6 +268,12 @@ const STRUCTURED = [
   // /add-school area floor (FLOOR_EXCLUDED_AREAS) and its rows out of the row
   // floor (FLOOR_EXCLUDED_TOPICS): only a faith-based school can hold it.
   { topic: 'faith-spiritual-life', file: 'faithLife.ts', reg: 'FAITH_LIFE_CARDS', root: 'FaithLifeProgram', dir: 'faithLife' },
+  // Added 2026-12-14 (plan `addschoolglanceccd`), Charlotte Country Day first.
+  // The first research area on the page, above Latest News. Off Compare
+  // (COMPARE_DEFERRED_TOPICS) until its rows get their own plan; counted in the
+  // /add-school area floor (user, 2026-12-14). Its per-school files import
+  // under Node (no glob), so §3 lists every data point each school carries.
+  { topic: 'school-at-a-glance', file: 'schoolGlance.ts', reg: 'SCHOOL_GLANCE_CARDS', root: 'SchoolGlanceProgram', dir: 'schoolGlance' },
 ]
 
 for (const s of STRUCTURED) {
@@ -400,7 +425,7 @@ if (fellthroughKeys.length) {
 // ---- 3. structured layer
 w('## 3. Structured cards (typed layer)')
 w()
-w('Six research areas render as **typed, interactive cards** rather than ingested prose.')
+w(`${STRUCTURED.length} research areas render as **typed, interactive cards** rather than ingested prose.`)
 w('For these, the prose above folds onto one dossier key and the card registry below is what')
 w('a parent actually sees. Each card is one optional field on the topic\'s root type: a school')
 w('missing that field simply does not render the card.')
@@ -979,6 +1004,104 @@ for (const s of STRUCTURED) {
     w('(season and year only), and a dated or third-hand document is a lead, never a fact.')
     w()
   }
+  if (s.topic === 'school-at-a-glance') {
+    // Standing rules from plan `addschoolglanceccd` (2026-12-14, Charlotte
+    // Country Day first). The full wording is in src/data/schoolGlance/README.md.
+    w('**Every school can hold this area, and every new school gets it through `/add-school`.**')
+    w('It holds a school\'s basic facts: size and class size, the faculty, who stays,')
+    w('accreditation and leadership, finances and history. Only the school\'s own live pages')
+    w('are evidence; a school PDF counts, but when it disagrees with a live page, the live page')
+    w('wins. The section sits first on the school page, after the Welcome Video and before')
+    w('Latest News, and heads the top group of both tables of contents, above the "Research')
+    w('areas" label. It is **off Compare** (`COMPARE_DEFERRED_TOPICS`) until its rows get their')
+    w('own plan, and it is **counted in the `/add-school` area floor** (user, 2026-12-14).')
+    w()
+    w('**Standing approval (user, 2026-12-14): cells, entries, groups and questions are data.**')
+    w('A school carries every basic fact it publishes, not just the cells the design or another')
+    w('school shows, with no per-school approval. A new card, cell kind, icon or tile shape is')
+    w('drawn in the design project first. Read the tables below to see what each school carries.')
+    w()
+    w('**A gap is a `notStated` cell, never a blank.** It renders a dashed NOT STATED chip in')
+    w('place of the figure. A cell has exactly one of `value` or `status: \'notStated\'`')
+    w('(`GlanceCell`). The NOT STATED legend renders at the top of every card that holds a gap')
+    w('(user, 2026-12-14): each card opens on its own, so no chip sits unexplained.')
+    w()
+    w('**Layout and order (user, 2026-12-14).** Closed, the six content cards sit two to a row and')
+    w('Ask the School spans the row (`WIDE_GLANCE_CARDS`). An Accreditation & Leadership or History')
+    w('card with more than six entries scrolls in place under a count caption, in a window 30%')
+    w('shorter than Learning Support\'s staff list, and prints in full, so a school\'s history and')
+    w('leadership lists are carried whole, never trimmed. Within a grid card, related cells sit side')
+    w('by side (the annual fund\'s share of the budget right after the annual fund).')
+    w()
+    w('**No cross-school comparisons, no student named, no personal staff detail, and no figure')
+    w('another area prints**, except the dependents registered in `scripts/data_dependents.json`')
+    w('(for Country Day, five figures College Support also prints: the 536 Upper School students,')
+    w('the 330-acre farm, and the Upper School\'s 83 staff, 82% with advanced degrees and 100% in')
+    w('professional development). Research bookkeeping goes in a card\'s `verify` list, dev server only.')
+    w()
+    // Every data point each school carries, read from the per-school files
+    // themselves (they import under Node: no glob), so a school added with
+    // more or different cells shows here with no generator change.
+    const progs = []
+    for (const slug of s.schools) {
+      const mod = await import(url(`../src/data/${s.dir}/${slug}.ts`).href)
+      const prog = Object.values(mod).find((v) => v && typeof v === 'object' && !Array.isArray(v))
+      if (prog) progs.push([slug, prog])
+    }
+    const nameOf = (slug) => (schools.find((x) => x.slug === slug)?.name ?? slug).replace(/ School$/, '')
+    const table = (rows) => {
+      w(`| Data point | ${progs.map(([sl]) => esc(nameOf(sl))).join(' | ')} |`)
+      w(`|---|${progs.map(() => ':-:').join('|')}|`)
+      for (const [label, by] of rows) w(`| ${esc(label)} | ${progs.map(([sl]) => by.get(sl) ?? '—').join(' | ')} |`)
+      w()
+    }
+    const rowsOf = () => {
+      const rows = new Map()
+      return [rows, (label, slug, mark) => {
+        if (!rows.has(label)) rows.set(label, new Map())
+        rows.get(label).set(slug, mark)
+      }]
+    }
+    w('#### Data points per school')
+    w()
+    w('Read from each school\'s own file. A grid cell shows ✓ for a published figure or "not')
+    w('stated" for a NOT STATED chip; an entry shows its chip and title; a headed group shows')
+    w('its entry count; — means the school does not carry that data point.')
+    w()
+    {
+      const [rows, add] = rowsOf()
+      for (const [slug, prog] of progs) for (const st of prog.stats ?? []) add(st.label, slug, '✓')
+      if (rows.size) {
+        w('**Stat tiles**')
+        w()
+        table(rows)
+      }
+    }
+    for (const c of s.cards) {
+      const [rows, add] = rowsOf()
+      for (const [slug, prog] of progs) {
+        const card = prog[c.key]
+        if (!card) continue
+        for (const cell of card.cells ?? []) add(cell.title, slug, cell.status === 'notStated' ? 'not stated' : '✓')
+        if (card.note) add('*Note paragraph*', slug, '✓')
+        for (const g of card.groups ?? []) {
+          if (g.heading) {
+            add(`Group: ${g.heading}`, slug, `${g.entries.length} entries`)
+            continue
+          }
+          for (const e of g.entries) {
+            const chip = 'year' in e.chip ? e.chip.year : e.chip.word.toUpperCase()
+            add(`${chip} · ${e.title}`, slug, '✓')
+          }
+        }
+        if (card.questions) add('Questions', slug, String(card.questions.length))
+      }
+      if (!rows.size) continue
+      w(`**${esc(c.title)}** \`${c.key}\``)
+      w()
+      table(rows)
+    }
+  }
   const missing = schools.map((x) => x.slug).filter((x) => !s.schools.includes(x))
   w(`**Schools with data:** ${s.schools.length}/${schools.length}` +
     (missing.length ? ` — absent: ${missing.map((m) => `\`${m}\``).join(', ')}` : ''))
@@ -989,6 +1112,12 @@ for (const s of STRUCTURED) {
     const vals = unionValues(s.src, tn)
     if (vals) {
       w(`\`${tn}\` *(union)* — ${vals.map((v) => `\`${esc(v)}\``).join(' \\| ')}`)
+      w()
+      continue
+    }
+    const names = unionNames(s.src, tn)
+    if (names) {
+      w(`\`${tn}\` *(one of)* — ${names.map((v) => `\`${v}\``).join(' \\| ')}`)
       w()
       continue
     }
@@ -1336,7 +1465,7 @@ w()
   w('**The flag is `hasHighSchool: false`** in `src/data/brands.ts`. It drives the')
   w('Compare exclusion (`comparableSchools` in `src/lib/manifest.ts`) and, through it,')
   w('the Compare topic list (`comparableTopics`, same file; it also drops the editorially')
-  w('deferred `COMPARE_DEFERRED_TOPICS`, today Read Reviews alone) — and nothing else')
+  w('deferred `COMPARE_DEFERRED_TOPICS`, today Read Reviews and School at a Glance) — and nothing else')
   w('automatically. Every rule below is a research and authoring decision.')
   w()
   w('**One widening:** on a topic in `COMPARE_K8_TOPICS` (Faith & Spiritual Life, plan')
@@ -1367,6 +1496,11 @@ w()
     ? `**K-8 schools today (${k8.length}):** ${k8.map((x) => `\`${x}\``).join(', ')}`
     : '**No K-8 school currently ships.**')
   w()
+  w('**Every school, K-8 included, gets School at a Glance through `/add-school`** (plan')
+  w('`addschoolglanceccd`, 2026-12-14). A school\'s size, faculty, accreditation, finances and')
+  w('history do not depend on the grades it serves, so the area counts toward a K-8 school\'s')
+  w('area floor like any other.')
+  w()
   w('### What changes, and why')
   w()
   // Card counts come from the live registries, so a renamed or added card
@@ -1378,7 +1512,7 @@ w()
   w('|---|---|---|')
   w(`| Research areas | up to ${topics.length - 1} of ${topics.length}, or ${topics.length - 2} for a school that is not faith-based (only a faith-based school holds Faith & Spiritual Life) | **up to ${topics.length - 1} of ${topics.length}, or ${topics.length - 2} if not faith-based** — the same ceiling, but College Support swaps for High School Placement |`)
   w('| Compare page | a column | **excluded**, with five exceptions — no button, no column and no `metricValues.ts` rows on every topic but Faith & Spiritual Life, Summer Programs, After School, Financial Aid & Tuition and Admissions (`COMPARE_K8_TOPICS`), where a K-8 school that holds the area is a column with its own button and cells (plans `faithcompare`, `k8compare`, `admissionscompare`) |')
-  w('| Compare topics | every area it researches | an area held **only** by K-8 schools (today High School Placement) gets **no Compare topic pill and no home "What you can compare" cell** — derived by `comparableTopics` in `src/lib/manifest.ts`, never a hardcoded slug. Read Reviews is likewise off Compare for every school, but as an editorial deferral (`COMPARE_DEFERRED_TOPICS`; International Travel left the list when it joined Compare 2026-10-26, Faith & Spiritual Life on 2026-11-30, Learning Support on 2026-12-07), not a data absence. A K-8 school that holds Faith & Spiritual Life, Summer Programs, After School, Financial Aid & Tuition or Admissions **is** a column on that topic |')
+  w('| Compare topics | every area it researches | an area held **only** by K-8 schools (today High School Placement) gets **no Compare topic pill and no home "What you can compare" cell** — derived by `comparableTopics` in `src/lib/manifest.ts`, never a hardcoded slug. Read Reviews and School at a Glance are likewise off Compare for every school, but as an editorial deferral (`COMPARE_DEFERRED_TOPICS`; International Travel left the list when it joined Compare 2026-10-26, Faith & Spiritual Life on 2026-11-30, Learning Support on 2026-12-07), not a data absence. A K-8 school that holds Faith & Spiritual Life, Summer Programs, After School, Financial Aid & Tuition or Admissions **is** a column on that topic |')
   w(`| Sports cards | up to ${sportsAll} | **up to ${sportsAll - K8_SPORTS_DROPPED.length}** — the ${K8_SPORTS_DROPPED.length} college-bound ones do not apply |`)
   w(`| College Support | ${nCards('college-support')} cards | **none** |`)
   w(`| High School Placement | none | **up to ${nCards('high-school-placement')} cards** |`)
