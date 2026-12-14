@@ -1323,7 +1323,7 @@ Root type `SchoolGlanceProgram` · registry `SCHOOL_GLANCE_CARDS` · `src/data/s
 
 | Card key | Title | Parent question / kicker |
 |---|---|---|
-| `size` | Size & Class Size | — |
+| `size` | Students & Campus | — |
 | `faculty` | The Faculty | — |
 | `stay` | Families Who Stay | — |
 | `governance` | Accreditation & Leadership | — |
@@ -1378,7 +1378,7 @@ its entry count; — means the school does not carry that data point.
 | re-enrollment rate | ✓ |
 | year founded | ✓ |
 
-**Size & Class Size** `size`
+**Students & Campus** `size`
 
 | Data point | Charlotte Country Day |
 |---|:-:|

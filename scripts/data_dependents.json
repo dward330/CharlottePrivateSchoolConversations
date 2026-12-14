@@ -162,7 +162,7 @@
       ],
       "auto": [],
       "review": [
-        { "file": "src/data/schoolGlance/<slug>.ts", "field": "the cells that restate College Support: Size & Class Size (Upper School students; Campuses, which names the farm acreage) and The Faculty (Upper School staff; Advanced degrees, Upper School; Professional development, Upper School)", "why": "School at a Glance prints the same figures (for Country Day: 536, the 330-acre farm, 83 staff, 82% and 100%), so they must match (plan addschoolglanceccd)" }
+        { "file": "src/data/schoolGlance/<slug>.ts", "field": "the cells that restate College Support: Students & Campus (Upper School students; Campuses, which names the farm acreage) and The Faculty (Upper School staff; Advanced degrees, Upper School; Professional development, Upper School)", "why": "School at a Glance prints the same figures (for Country Day: 536, the 330-acre farm, 83 staff, 82% and 100%), so they must match (plan addschoolglanceccd)" }
       ],
       "commands": [
         "npm run check:consistency -- --report"

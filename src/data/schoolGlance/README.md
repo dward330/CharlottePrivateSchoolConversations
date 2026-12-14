@@ -44,7 +44,7 @@ new icon or a new tile shape.** The approval covers this area only.
 
 | Key | Title | Shape |
 |---|---|---|
-| `size` | Size & Class Size | grid |
+| `size` | Students & Campus | grid |
 | `faculty` | The Faculty | grid |
 | `stay` | Families Who Stay | grid |
 | `governance` | Accreditation & Leadership | entries |

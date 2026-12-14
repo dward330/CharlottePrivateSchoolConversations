@@ -862,6 +862,12 @@ change was drawn in the design project first (`School at a Glance Section`, vers
   question ("its only off by 1 person count"), the profile's definition of an international
   student, the accreditation renewal dates, and whether the school publishes an annual report.
   Six remain. The 1,745 / 1,746 difference stays a dev-only `verify` note.
+- The first card is retitled **"Students & Campus"** (was "Size & Class Size": "I dont like
+  that we have size twice"). The key stays `size`; the link is
+  `#school-at-a-glance/students-and-campus`. The old name never reached `main` or the live
+  site, so the card-link snapshot was regenerated from `main`'s baseline and no
+  `cardLinkAliases.ts` entry was added. Designed first (design project version
+  `1797241904-f46a`).
 - "Save these updates that make sense for future schools to the skill": the layout and scroll
   rules, related cells side by side, trivial two-way figures as verify notes only, and Ask the
   School as tour questions only, are written into `/school-at-a-glance` (a new *Layout and

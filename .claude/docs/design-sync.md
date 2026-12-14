@@ -161,7 +161,7 @@ two to a row and Ask the School spans the row (user, at the English review).
 
 | Card (link name) | Kind | Held by | Captured from | Deep link |
 |---|---|--:|---|---|
-| `size-and-class-size` | grid | 1 | Charlotte Country Day | https://charlotteschoolinsights.com/school/charlotte-country-day/#school-at-a-glance/size-and-class-size |
+| `students-and-campus` | grid | 1 | Charlotte Country Day | https://charlotteschoolinsights.com/school/charlotte-country-day/#school-at-a-glance/students-and-campus |
 | `the-faculty` | grid, with a note | 1 | Charlotte Country Day | https://charlotteschoolinsights.com/school/charlotte-country-day/#school-at-a-glance/the-faculty |
 | `families-who-stay` | grid | 1 | Charlotte Country Day | https://charlotteschoolinsights.com/school/charlotte-country-day/#school-at-a-glance/families-who-stay |
 | `accreditation-and-leadership` | entries, scrolling | 1 | Charlotte Country Day | https://charlotteschoolinsights.com/school/charlotte-country-day/#school-at-a-glance/accreditation-and-leadership |

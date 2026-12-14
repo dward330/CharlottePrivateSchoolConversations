@@ -398,7 +398,7 @@ See [`src/data/faithLife/README.md`](src/data/faithLife/README.md) and
 ### School at a Glance research area — `/school-at-a-glance`
 
 **School at a Glance** (slug `school-at-a-glance`) holds a school's basic facts in seven
-cards: size and class size, the faculty, the families who stay, accreditation and
+cards: students and campus, the faculty, the families who stay, accreditation and
 leadership, the school's finances, its history, and Ask the School. It was the top idea from
 `/research-area-ideas` on 2026-12-14, and the user approved its design the same day (the
 design project page *School at a Glance Section*). **Charlotte Country Day is the first

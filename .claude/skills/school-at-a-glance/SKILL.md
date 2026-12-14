@@ -74,7 +74,7 @@ Settled while the user reviewed the first section. The first two are built into 
 component, so a later school gets them with no plan step; the third is how a plan drafts
 every grid card.
 
-- **Closed, the six content cards sit two to a row** (Size | Faculty, Families Who Stay |
+- **Closed, the six content cards sit two to a row** (Students & Campus | Faculty, Families Who Stay |
   Accreditation & Leadership, Finances | History) and **Ask the School spans the row**
   (`WIDE_GLANCE_CARDS`). An open card always spans the row, and a phone shows one column.
 - **A long entries card scrolls in place.** An Accreditation & Leadership or History card
@@ -242,7 +242,7 @@ Map the verified facts onto the cards. Print this table, **always with counts**:
 
 | Card | What this school can fill (verified only) | Status |
 |---|---|---|
-| Size & Class Size | figures: n; not stated: m | at standard / thin / omitted |
+| Students & Campus | figures: n; not stated: m | at standard / thin / omitted |
 | The Faculty | figures: n; not stated: m | … |
 | Families Who Stay | figures: n; not stated: m | … |
 | Accreditation & Leadership | accreditors: n; leaders with a published role: n | … |

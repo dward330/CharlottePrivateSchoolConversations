@@ -210,7 +210,9 @@ export type SchoolGlanceProgram = {
  * (`cards.school-at-a-glance.<key>`).
  */
 export const SCHOOL_GLANCE_CARDS = [
-  { key: 'size', title: 'Size & Class Size' },
+  // Retitled from "Size & Class Size" before it shipped (user, 2026-12-14), so it
+  // carries no former-name link alias.
+  { key: 'size', title: 'Students & Campus' },
   { key: 'faculty', title: 'The Faculty' },
   { key: 'stay', title: 'Families Who Stay' },
   { key: 'governance', title: 'Accreditation & Leadership' },
@@ -226,7 +228,7 @@ export type SchoolGlanceCardKey = (typeof SCHOOL_GLANCE_CARDS)[number]['key']
 
 /**
  * Cards that span the full grid row even when closed. Closed, the six content
- * cards sit two to a row (Size | Faculty, Families Who Stay | Accreditation &
+ * cards sit two to a row (Students & Campus | Faculty, Families Who Stay | Accreditation &
  * Leadership, Finances | History) and Ask the School spans the row, as it does
  * in Learning Support and Faith & Spiritual Life (user, 2026-12-14). An open
  * card always spans the row (`.note-card[open]`), and a phone shows one column.
