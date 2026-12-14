@@ -834,3 +834,89 @@ needed, say so explicitly in the reply and in this plan's *Implementation notes*
 - **History length** (about 21 milestones, 16 heads and 3 identity entries in one card).
   **Default:** ship it whole, since the card is closed by default. If the user finds it long at
   the English review, trim milestones there.
+
+## Implementation notes
+
+### Phase 1 build, 2026-12-14
+
+**Gates.** No approval outstanding. The design project answered `list_files` at version
+`1797237095-7ab6`, the version this plan names, so Step 2 was a read. Step 3's re-verification
+did not apply: the build day is the research day (2026-12-14). Open-question defaults applied:
+no DEV count on the top-group rail entry; History shipped whole (it now scrolls, below).
+
+**Changes the user asked for at the English review, while the build ran (2026-12-14).** Each UX
+change was drawn in the design project first (`School at a Glance Section`, versions
+`1797239867-a653` → `1797239950-7600`), then built, then re-captured:
+
+- *History* and *Accreditation & Leadership* scroll in place. An entries card with more than six
+  entries (`ENTRIES_SCROLL_MIN` in `SchoolGlance.tsx`) renders in Learning Support's own scroll
+  box (`ls-staff-scroll`) under a count caption, new chrome keys `glance.entriesScroll_one` /
+  `_other`. Its window is 30% shorter than that box's `min(32rem, 70vh)`:
+  `[data-card^='school-at-a-glance:'] .ls-staff-scroll { max-height: min(22.4rem, 49vh) }`, with
+  a print override, because the selector outranks `.ls-staff-scroll`'s own print rule.
+- Closed, six cards sit two to a row and Ask the School spans the row (`WIDE_GLANCE_CARDS` is
+  `{'ask'}`). Decisions said all seven were wide.
+- *The School's Finances*: "Annual fund’s share of the budget" moved to sit after "Annual fund,
+  2025–26".
+- *Ask the School*: four of the ten drafted questions removed: the 1,745 vs 1,746 enrollment
+  question ("its only off by 1 person count"), the profile's definition of an international
+  student, the accreditation renewal dates, and whether the school publishes an annual report.
+  Six remain. The 1,745 / 1,746 difference stays a dev-only `verify` note.
+- "Save these updates that make sense for future schools to the skill": the layout and scroll
+  rules, related cells side by side, trivial two-way figures as verify notes only, and Ask the
+  School as tour questions only, are written into `/school-at-a-glance` (a new *Layout and
+  order* section and Step 3), `src/data/schoolGlance/README.md`, the generated `DATA-SCHEMA.md`
+  (through `gen_data_schema.mjs`), `CLAUDE.md`, `.claude/SKILLS.md` and the Skills Guide.
+
+**Deviations from the steps, with reasons.**
+
+- `.sg-fig` uses `color: var(--ls-ink)`, not the design's `var(--brand)`. It is the same color in
+  light mode; in dark mode `--brand` (#00664A) rendered dark green on near-black, while
+  `--ls-ink` is the area's gold-on-dark ink that the stat tiles already use. Found in the Phase 1
+  browser check.
+- A cell `value` carrying a unit word (`117 acres`, `$86.8 million`, `$3.1 million`) is promoted to
+  prose by `WORDED_VALUES` in `i18n_fields.mjs` for the four grid cards, so Phase 2 translates
+  the word and keeps the figure. Such a value renders in `<bdi>` with automatic direction rather
+  than `dir="ltr"`, so a Farsi or Arabic unit word sits on the correct side of its number; a
+  pure figure keeps `dir="ltr"`.
+- `glanceTopic` / `researchTopics` are computed next to `covered`, not just before `return`,
+  because `initialKey` needs them before the hooks run.
+- `SchoolGlanceCardBody`'s `schoolName` is optional and unused (no card mails the school), kept
+  for parity with the other dispatchers.
+- Wording against the plan's draft, from the research record or the plain-language standard:
+  - Students enrolled: "Country Day calls itself an independent, coeducational school: boys and
+    girls learn together" (the site footer), not "a coeducational day school". "Day school" is
+    not in the record.
+  - "DEIB page" became "diversity page" (jargon).
+  - The 83 cell is titled "Upper School staff", with "Administrative and teaching staff" quoted in
+    its text.
+  - 1951 "French from preschool" (not "French from the start", which reads as since the founding).
+  - The acorn "stands for the patience needed to reach goals over a long time", the source's own
+    idea, not "patience and hard work".
+  - "The school becomes the Buccaneers": the source does not tie the mascot to the merger.
+  - Heads of School: interim terms carry "Interim Head of School."; Dr. Kinsey's chip is `2025–`
+    with "Since July 1, 2025."
+  - The memberships entry and the faculty-distinctions note were split into shorter sentences.
+    The faculty note now measures under grade 10. The memberships entry measures 10.5, all of it
+    from the five organization names, which stay as the school prints them. Both are under the
+    hook's floor of 12.
+  - `verify` notes were added for the "facultly" typo, the hidden Accreditation tab and the
+    honor-society memberships left to Student Clubs, the endowment comparison left out, the
+    missing participation rate, and the timeline entries left out.
+- `gen_data_schema.mjs` also renders a union of named types (`unionNames`: `GlanceCell`,
+  `GlanceChip`), which no reader handled before. §3's intro count is computed
+  (`${STRUCTURED.length}`) in place of the stale hard-coded "Six".
+- `ingest-source-material/SKILL.md` names no full-substitution area anywhere, so the area went
+  into a new paragraph in its §1 (unmatched subtopics), listing all four catch-all areas.
+- `data_dependents.json`: no College Support trigger entry existed, so a new `college-support`
+  entry names the glance cells that restate it.
+- Design re-capture: the section was captured unfolded (`--cap 200000`), so every History entry
+  and both scroll boxes show. The stylesheet had outgrown four 38 KB chunks; a fifth chunk would
+  have cut Read Reviews' phone rules off every page that links only `app-1` … `app-4`. So
+  `CSS_CHUNK_MAX` in `design_capture.mjs` went from 38 KB to 44 KB (the artifact takes 88 KB
+  files), and all four chunks were re-written.
+
+**Coverage floor** (`npm run coverage:floor`). Before: 12 research areas. The gate was ≥34/46
+Compare rows and ≥9/12 areas, from Davidson Day. After: 13 areas, School at a Glance not
+excluded. Country Day counts 12/13; every other school's count is unchanged. The derived gate is
+≥34/46 rows and ≥9/13 areas: Davidson Day stays the floor at 9, and the total grew by one.
