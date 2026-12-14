@@ -515,7 +515,7 @@ export function Compare({ topic, schools }: Props) {
   /* Compare leads with College Support (the topic the page opens on — see
      COMPARE_DEFAULT_TOPIC), so the leftmost pill is the one already active on
      arrival. Done HERE and not in TOPIC_ORDER: that array is the reading order
-     of a school DOSSIER, where Admissions leads deliberately, and reordering it
+     of a school DOSSIER, where School at a Glance and Admissions lead deliberately, and reordering it
      would move College Support to the top of all eleven school pages and of the
      home topic grid. */
   const compareTopics = [

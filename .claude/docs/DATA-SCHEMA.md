@@ -1359,8 +1359,9 @@ by side (the annual fund's share of the budget right after the annual fund).
 
 **No cross-school comparisons, no student named, no personal staff detail, and no figure
 another area prints**, except the dependents registered in `scripts/data_dependents.json`
-(Country Day's 536 Upper School students and 330-acre farm, which College Support also
-prints). Research bookkeeping goes in a card's `verify` list, dev server only.
+(for Country Day, five figures College Support also prints: the 536 Upper School students,
+the 330-acre farm, and the Upper School's 83 staff, 82% with advanced degrees and 100% in
+professional development). Research bookkeeping goes in a card's `verify` list, dev server only.
 
 #### Data points per school
 
@@ -1458,7 +1459,6 @@ its entry count; — means the school does not carry that data point.
 | 2009 · A new Head of School | ✓ |
 | 2018 · Two new buildings | ✓ |
 | 2020 · The Belk Upper School Learning Center opens | ✓ |
-| 2021 · Klein Aquatic Center and Harris Performance Gym open | ✓ |
 | 2022 · Our Farm becomes an outdoor learning lab | ✓ |
 | 2025 · A new Head of School | ✓ |
 | 2026 · The Bold Visionary Plan | ✓ |
@@ -2148,7 +2148,7 @@ counted as gaps in its coverage.
 **The flag is `hasHighSchool: false`** in `src/data/brands.ts`. It drives the
 Compare exclusion (`comparableSchools` in `src/lib/manifest.ts`) and, through it,
 the Compare topic list (`comparableTopics`, same file; it also drops the editorially
-deferred `COMPARE_DEFERRED_TOPICS`, today Read Reviews alone) — and nothing else
+deferred `COMPARE_DEFERRED_TOPICS`, today Read Reviews and School at a Glance) — and nothing else
 automatically. Every rule below is a research and authoring decision.
 
 **One widening:** on a topic in `COMPARE_K8_TOPICS` (Faith & Spiritual Life, plan
@@ -2188,7 +2188,7 @@ area floor like any other.
 |---|---|---|
 | Research areas | up to 14 of 15, or 13 for a school that is not faith-based (only a faith-based school holds Faith & Spiritual Life) | **up to 14 of 15, or 13 if not faith-based** — the same ceiling, but College Support swaps for High School Placement |
 | Compare page | a column | **excluded**, with five exceptions — no button, no column and no `metricValues.ts` rows on every topic but Faith & Spiritual Life, Summer Programs, After School, Financial Aid & Tuition and Admissions (`COMPARE_K8_TOPICS`), where a K-8 school that holds the area is a column with its own button and cells (plans `faithcompare`, `k8compare`, `admissionscompare`) |
-| Compare topics | every area it researches | an area held **only** by K-8 schools (today High School Placement) gets **no Compare topic pill and no home "What you can compare" cell** — derived by `comparableTopics` in `src/lib/manifest.ts`, never a hardcoded slug. Read Reviews is likewise off Compare for every school, but as an editorial deferral (`COMPARE_DEFERRED_TOPICS`; International Travel left the list when it joined Compare 2026-10-26, Faith & Spiritual Life on 2026-11-30, Learning Support on 2026-12-07), not a data absence. A K-8 school that holds Faith & Spiritual Life, Summer Programs, After School, Financial Aid & Tuition or Admissions **is** a column on that topic |
+| Compare topics | every area it researches | an area held **only** by K-8 schools (today High School Placement) gets **no Compare topic pill and no home "What you can compare" cell** — derived by `comparableTopics` in `src/lib/manifest.ts`, never a hardcoded slug. Read Reviews and School at a Glance are likewise off Compare for every school, but as an editorial deferral (`COMPARE_DEFERRED_TOPICS`; International Travel left the list when it joined Compare 2026-10-26, Faith & Spiritual Life on 2026-11-30, Learning Support on 2026-12-07), not a data absence. A K-8 school that holds Faith & Spiritual Life, Summer Programs, After School, Financial Aid & Tuition or Admissions **is** a column on that topic |
 | Sports cards | up to 8 | **up to 3** — the 5 college-bound ones do not apply |
 | College Support | 7 cards | **none** |
 | High School Placement | none | **up to 4 cards** |

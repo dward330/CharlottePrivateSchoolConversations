@@ -445,8 +445,8 @@ const TOPIC_LAST: string[] = ['read-reviews']
  *
  * Deliberately NOT `TOPIC_ORDER[0]`, which is where it used to come from. The
  * two orderings answer different questions: TOPIC_ORDER is the reading order of
- * a school dossier, where Admissions leads because it is the first thing a
- * prospective parent needs; the Compare landing wants the topic with the most
+ * a school dossier, where School at a Glance and then Admissions lead because
+ * they are the first things a prospective parent needs; the Compare landing wants the topic with the most
  * to compare.
  *
  * Admissions used to have ONE research-coverage row and no Compare value rows

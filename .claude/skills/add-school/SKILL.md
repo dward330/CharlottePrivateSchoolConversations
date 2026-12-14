@@ -632,10 +632,9 @@ The brief must carry, explicitly:
   `REVIEW_AUDIENCE` (who wrote its reviews, counted from the site's reviewer labels and
   recorded as `<site>: <audience>`). A link that cannot be confirmed is left out.
   See "Review links" in §5 of `DATA-SCHEMA.md`.
-- **Its School at a Glance section, once that area exists** (`school-at-a-glance` in §1 of
-  `DATA-SCHEMA.md`; designed 2026-12-14, first built for Charlotte Country Day). Before the
-  first build ships, skip this bullet. After it, **every new school gets the section, K–8
-  included.** Score it in the coverage table like any area, then tell `/plan` that
+- **Its School at a Glance section** (`school-at-a-glance` in §1 of `DATA-SCHEMA.md`; built
+  2026-12-14 with Charlotte Country Day first, plan `addschoolglanceccd`). **Every new school
+  gets the section, K–8 included,** and the area counts toward the area floor. Score it in the coverage table like any area, then tell `/plan` that
   `/implement` researches and builds it with
   [`/school-at-a-glance`](../school-at-a-glance/SKILL.md)'s method:
   - read the school's site in Claude in Chrome;

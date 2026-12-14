@@ -247,11 +247,11 @@ subtopic falls through to slugify. A new topic adds a new research-area section 
 school page, so it is a UX change by definition: get the user's approval on the topic and
 its card breakdown before wiring `TOPIC_ORDER` / `SECTION_ORDER`.
 
-**Full-substitution areas need no new rule per record.** Global Exposure, Learning Support,
-Faith & Spiritual Life and School at a Glance render every card from a typed data module
-(`src/data/<area>.ts` + `src/data/<dir>/<slug>.ts`), not from the ingested prose. Their
-`RULES` array is one catch-all, `{ match: /.*/, key: 'redesign-research', … }`, so any new
-record folds onto that key and never slugifies into a card. Ingesting a record for one of
+**Catch-all areas need no new rule per record.** Global Exposure, Learning Support, Faith &
+Spiritual Life, School at a Glance, Summer Programs and Read Reviews render their cards from
+a typed data module, not from the ingested prose. Each one's `RULES` array is a single
+catch-all, `{ match: /.*/, key: … }`, so any new record folds onto that key and never
+slugifies into a card. Ingesting a record for one of
 them updates the notes and the manifest; the cards change only when the data file does.
 (School at a Glance joined 2026-12-14, plan `addschoolglanceccd`.)
 

@@ -14,9 +14,10 @@
 // mascot, the 1950 and 1973 timeline posts whose dates disagree with their own
 // text, and every figure another area already prints (aid totals, sports
 // teams, performances, after-school programs, summer programs, scholarships,
-// course counts, affinity groups). Two figures College Support also prints are
-// restated here and must match it: the 536 Upper School enrollment and the
-// 330-acre farm (registered in scripts/data_dependents.json).
+// course counts, affinity groups). Five figures College Support also prints are
+// restated here and must match it: the 536 Upper School enrollment, the 330-acre
+// farm, and the Upper School's 83 staff, 82% with advanced degrees and 100% in
+// professional development (registered in scripts/data_dependents.json).
 //
 // One enrollment figure, 1,745: the live About page wins over the profile PDF's
 // 1,746 (standing rule, 2026-12-06). The difference is a dev-only verify note.
@@ -298,7 +299,7 @@ export const charlotteCountryDay: SchoolGlanceProgram = {
         icon: 'heart',
         title: 'Annual fund, 2025–26',
         value: '$3.1 million',
-        text: 'Raised “for the Country Day Fund in 2025-26, our top fundraising priority.” Families and alumni give to this fund each year.',
+        text: 'Raised “for the Country Day Fund in 2025-26, our top fundraising priority.” An annual fund is the money a school raises in gifts each year.',
       },
       {
         icon: 'bars',
@@ -328,7 +329,7 @@ export const charlotteCountryDay: SchoolGlanceProgram = {
         icon: 'doc',
         title: 'Annual report',
         status: 'notStated',
-        text: 'No annual report with income, spending or debt was found on the school’s site. Financial aid totals are in Financial Aid & Tuition.',
+        text: 'The school’s site does not publish an annual report with income, spending or debt. Financial aid totals are in Financial Aid & Tuition.',
       },
     ],
     sources: [ABOUT, SUPPORT, ENDOWMENT],
@@ -408,7 +409,6 @@ export const charlotteCountryDay: SchoolGlanceProgram = {
             text: 'The Purdy Center for Science and Mathematics and the Hance Lower School Learning Center open.',
           },
           { chip: { year: '2020' }, title: 'The Belk Upper School Learning Center opens' },
-          { chip: { year: '2021' }, title: 'Klein Aquatic Center and Harris Performance Gym open' },
           { chip: { year: '2022' }, title: 'Our Farm becomes an outdoor learning lab' },
           {
             chip: { year: '2025' },
@@ -467,6 +467,7 @@ export const charlotteCountryDay: SchoolGlanceProgram = {
     sources: [HISTORY, HEADS, PLAN, ABOUT],
     verify: [
       'Timeline entries naming a student or former student are left out. So are the 1959 mascot and the 1950 and 1973 posts, whose dates disagree with their own text.',
+      'Klein Aquatic Center and Harris Performance Gym: the school timeline dates them 2021, while the Sports card prints 2022 (its research has October 2022 as better attested). Left out of History so the page states one year; Sports covers the build.',
       'Heads of School: 13 heads plus three interim terms (two by the same person); chips copied as P3 prints them (both 1941–45 and 1950–1955 forms).',
     ],
   },

@@ -119,7 +119,9 @@ renders **once**, at the top of the first card in registry order that holds a
 - **No figure another area holds is restated** (aid totals, sports teams, performances,
   after-school and summer programs, scholarships, course counts, affinity groups), except
   the registered dependents in `scripts/data_dependents.json`. For Country Day those are
-  the 536 Upper School students and the 330-acre farm, which College Support also prints.
+  five figures College Support also prints: the 536 Upper School students, the 330-acre
+  farm, and the Upper School's 83 staff, 82% with advanced degrees and 100% in professional
+  development.
 - **Research bookkeeping is dev-only**: it goes in a card's `verify` list, which renders on
   the dev server alone, never in prose.
 - **Every card's `sources` lists the specific pages**, never a bare homepage.

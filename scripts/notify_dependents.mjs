@@ -126,7 +126,8 @@ export function render(entry, slugs) {
   out.push('Typed restatements to check and edit by hand:')
   for (const r of entry.review) out.push(`  • ${files(r.file)} — ${r.field}. ${r.why}.`)
   out.push('Computed from it (confirm they still look right):')
-  for (const a of entry.auto) out.push(`  • ${files(a.file)} — ${a.what}`)
+  // `auto` is optional: an entry with nothing computed from it may leave it off.
+  for (const a of entry.auto ?? []) out.push(`  • ${files(a.file)} — ${a.what}`)
   out.push('Run:')
   for (const c of entry.commands) out.push(`  $ ${c}`)
   out.push('Registry: scripts/data_dependents.json (add any new derived consumer there in the same PR).')

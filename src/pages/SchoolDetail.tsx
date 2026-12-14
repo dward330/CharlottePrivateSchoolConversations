@@ -1763,8 +1763,9 @@ export function SchoolDetail({ slug }: { slug: string }) {
         )}
 
         {/* School at a Glance: seven cards in the fixed order set by
-            SCHOOL_GLANCE_CARDS, every one full-row, as in the design. Titles
-            are constant chrome. */}
+            SCHOOL_GLANCE_CARDS. Closed, six sit two to a row and Ask the School
+            spans the row (WIDE_GLANCE_CARDS, user 2026-12-14). Titles are
+            constant chrome. */}
         {ready && t.slug === 'school-at-a-glance' && glance && (
           <div className="note-cards">
             {sgCards.map((card) => (
