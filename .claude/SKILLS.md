@@ -7,7 +7,7 @@
 > materially changed gets recorded here **in the same PR that changes it** — see
 > [Maintaining this index](#maintaining) at the bottom.
 
-**19 active** · 0 retired · Last updated **2026-12-08**
+**19 active** · 0 retired · Last updated **2026-12-14**
 
 ---
 
@@ -26,7 +26,7 @@
 | 🔄 | [`nc-admissions-refresh`](#nc-admissions-refresh) | Roll the Top 6 NC admit-rate card to the newest fall term | ❌ Never | — |
 | 🎙️ | [`admissions-episode`](#admissions-episode) | One school's admissions → podcast | ❌ Generates files | Single |
 | 🌍 | [`global-exposure`](#global-exposure) | Deep-research prompt → verified Global Exposure plan | ❌ Never | — |
-| 🧩 | [`learning-support`](#learning-support) | Deep-research prompt → go/no-go → Learning Support plan | ❌ Never | — |
+| 🧩 | [`learning-support`](#learning-support) | The school's own live site → two research passes → go/no-go → Learning Support plan | ❌ Never | — |
 | 🎧 | [`learning-support-episode`](#learning-support-episode) | One school's Learning Support → podcast | ❌ Generates files | Single |
 | ✝️ | [`faith-life`](#faith-life) | A faith-based school's own site → two research passes → go/no-go → Faith & Spiritual Life plan | ❌ Never | — |
 | 🏆 | [`wells-fargo-cup`](#wells-fargo-cup) | Official Cup tables → go/no-go → next school's Cup card plan | ❌ Never | — |
@@ -51,9 +51,9 @@
 Ten skills feed research **into** that road at any point:
 `nc-admissions-data` (admit rates), `nc-admissions-refresh` (the yearly roll of the admit-rate
 card to a new fall term, ending in a `/plan` handoff), `global-exposure` (a school's Global Exposure area,
-ending in a `/plan` handoff), `learning-support` (a school's Learning Support area, ending
-in a go/no-go and then a `/plan` handoff), `faith-life` (a faith-based school's Faith &
-Spiritual Life area, researched from the school's own site and ending the same way),
+ending in a `/plan` handoff), `learning-support` (a school's Learning Support area, researched from the school's own
+live site and ending in a go/no-go and then a `/plan` handoff), `faith-life` (a faith-based
+school's Faith & Spiritual Life area, researched the same way and ending the same way),
 `wells-fargo-cup` (the next school's Cup card,
 ending the same way), `athlete-commits` (a roster school's College Pipeline refresh, ending
 the same way), `consistency-self-scan` (a whole-app scan for self-contradictions, ending the
@@ -475,29 +475,45 @@ the Source URLs file has not verified.
 
 ## 🧩 `learning-support`
 
-**Get a school's Learning Support & Student Services research from Claude deep research,
+**Research a school's Learning Support & Student Services from its own live website,
 decide whether it is enough for a healthy section, and hand a GO to `/plan`.**
 
-`.claude/skills/learning-support/SKILL.md` · added 2026-10-21 · updated 2026-12-07 · supporting file:
-`prompt-template.md` (the deep-research prompt, with `{{PLACEHOLDERS}}`)
+`.claude/skills/learning-support/SKILL.md` · added 2026-10-21 · updated 2026-12-14 (the
+deep-research prompt and PDF are retired: the skill researches the school's live site
+itself in two passes, and only live pages count toward the go/no-go; user, 2026-12-14) ·
+supporting file: `research-brief.md` (the two research passes and their record format;
+it replaced `prompt-template.md`)
 
 First built with Hickory Grove Christian's section (plan `learningsupport`). **Charlotte
 Country Day is now the depth and fee-row reference** (since #368, replacing Cannon). Hickory
 Grove stays the reference only for 504/IEP glossary markers, which CCD lacks. Fill every
 field a school publishes; never match CCD's counts (40 staff, 6 Testing entries).
 
-| Step | Trigger | What it does |
-|---|---|---|
-| **1** | No PDF yet | Asks which school, fills the template, hands back the prompt in **one** copy-paste block. Writes nothing. |
-| **2** | The PDF is attached | Verifies every claim against the school's **own** live pages and PDFs (fee schedules rendered as images too), writes `Official Site Research.md`, scores the six cards and the services matrix, and gives a **GO / NO-GO** with counts. |
-| **3** | GO | Invokes `/plan` with the brief. |
-| **4** | — | The usual `/implement`. |
+**There is no deep-research PDF any more** (user, 2026-12-14). Every PDF fact had to be
+re-checked against the live site anyway, and the PDFs' mistakes cost a round of
+corrections each time. A PDF the user attaches anyway is read as a list of leads only.
+
+| Step | What it does |
+|---|---|
+| **0** | Asks which school. Checks the index for an earlier plan, abandoned ones included. Confirms the domain; a 403 means Chrome (ask the user to turn the extension on). |
+| **1** | Reads the live card registry, the data rules and every shipped school's file. |
+| **2** | **First pass**: a broad sweep of the school's own pages and PDFs (fee schedules rendered as images too, directory emails) into `Official Site Research.md`. |
+| **3** | **Second pass**: tries to close each gap and archive-only item from live pages, and appends verdicts and corrections. |
+| **4** | Maps the facts onto the six cards and the service rows. |
+| **5** | Scores the cards with counts and gives a **GO / NO-GO**. |
+| **6** | One round of questions: proceed, material that fits no card, the two colours. |
+| **7** | Invokes `/plan` with the brief. `/implement` follows as usual. |
 
 > **🔒 Official school sources only** (user rule, 2026-10-20). No third-party page is
 > evidence of a school service, and no state-funding or public-district content renders.
 
+> **⛔ Live pages decide; archives are leads** (user, 2026-10-26). Charlotte Latin's first
+> build was dropped because its detail came from removed pages read through Wayback. A
+> Wayback copy, removed page or superseded handbook is marked `ARCHIVE-ONLY` and never
+> counts toward the go/no-go.
+
 > **📏 The GO bar is computed at run time from the THINNEST shipped school** (Providence
-> Day today, 10 published rows): a named program page, ≥2 of 3 eligibility cells,
+> Day today, 10 published rows): a live program page, ≥2 of 3 eligibility cells,
 > ≥ half that school's published service rows, and a named staff member or a published
 > fee. Build to the richest school, gate on the thinnest. A deeper pass is offered
 > before any NO-GO.
@@ -517,8 +533,12 @@ field a school publishes; never match CCD's counts (40 staff, 6 Testing entries)
 > become "Educational Support Services". A 404 sends the skill to the site's own
 > navigation, never to a "not published" finding.
 
-**Deliberately cannot:** run the deep research itself, edit app code, use third-party
-evidence, or add a card without the user's approval.
+> **🔑 Some school sites need Chrome.** Several roster sites answer every scripted fetch
+> with a Cloudflare challenge (a 403), so those pages are read through the Claude in Chrome
+> extension.
+
+**Deliberately cannot:** count an archived or superseded page toward the go/no-go, edit app
+code, use third-party evidence, or add a card without the user's approval.
 
 ---
 
@@ -580,7 +600,8 @@ whether it is enough for a healthy section, and hand a GO to `/plan`.**
 `review-lessons.md` (what the first school's reviews caught)
 
 The repeatable version of Charlotte Christian's section (plan `faithlife`). Unlike
-`learning-support` and `global-exposure`, **there is no deep-research prompt and no PDF**:
+`global-exposure` (and, since 2026-12-14, like `learning-support`), **there is no
+deep-research prompt and no PDF**:
 the skill fetches the school's pages itself, in two passes.
 
 | Step | What it does |

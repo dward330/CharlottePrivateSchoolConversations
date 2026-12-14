@@ -276,9 +276,12 @@ and [`.claude/skills/nc-admissions-refresh/SKILL.md`](.claude/skills/nc-admissio
 
 **Learning Support & Student Services** (slug `learning-support`) is a six-card research
 area added 2026-10-20 from a Claude Design handoff, with **Hickory Grove Christian** as its
-first school. `/learning-support` builds it for another school in four steps: a
-deep-research prompt for the user to run in Claude deep research → the PDF is verified
-against the school's **own** pages and scored **GO / NO-GO** → `/plan` → `/implement`.
+first school. `/learning-support` builds it for another school: it researches the
+school's **own live** site in two passes, scores the result **GO / NO-GO**, then `/plan` →
+`/implement`. There is no deep-research prompt or PDF any more (user, 2026-12-14): every
+PDF fact had to be re-checked against the live site anyway. **Only live pages count toward
+the go/no-go**; a Wayback copy or superseded handbook is a lead (user, 2026-10-26, when
+Charlotte Latin's first build was dropped as not current).
 
 **Two references, split by job** (user decision 2026-10-25, in force since Charlotte
 Country Day shipped in #368; it replaces the Cannon split of 2026-10-24). **Charlotte
@@ -307,7 +310,7 @@ about how a learning need is identified, never admission**: entrance tests (ISEE
 go in the Services "Entrance testing" row. **Every person a card names gets their
 published email**, on Who You'll Work With and on the Therapy card (`therapy.people`)
 alike. Both are written into the generated `DATA-SCHEMA.md`, the area README and the
-deep-research prompt, so a new school picks them up.
+skill's research brief, so a new school picks them up.
 
 See [`.claude/skills/learning-support/SKILL.md`](.claude/skills/learning-support/SKILL.md)
 and [`src/data/learningSupport/README.md`](src/data/learningSupport/README.md).
