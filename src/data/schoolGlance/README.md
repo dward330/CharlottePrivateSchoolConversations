@@ -124,6 +124,11 @@ on the first card; that changed at the English review.)
   five figures College Support also prints: the 536 Upper School students, the 330-acre
   farm, and the Upper School's 83 staff, 82% with advanced degrees and 100% in professional
   development.
+- **Check the school's other cards first.** A fact another area also states (an opening
+  year, a campus figure) must agree with it or stay out of this area; the conflict goes
+  under *Stated two ways* in the research record.
+- **Design wording is a draft, not a source.** Every printed sentence traces to the
+  research record.
 - **Research bookkeeping is dev-only**: it goes in a card's `verify` list, which renders on
   the dev server alone, never in prose.
 - **Every card's `sources` lists the specific pages**, never a bare homepage.
