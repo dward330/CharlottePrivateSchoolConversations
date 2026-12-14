@@ -95,6 +95,7 @@ const REGISTRIES = [
   ['../src/data/internationalTravel.ts', 'INTERNATIONAL_TRAVEL_CARDS', 'international-travel'],
   ['../src/data/learningSupport.ts', 'LEARNING_SUPPORT_CARDS', 'learning-support'],
   ['../src/data/faithLife.ts', 'FAITH_LIFE_CARDS', 'faith-spiritual-life'],
+  ['../src/data/schoolGlance.ts', 'SCHOOL_GLANCE_CARDS', 'school-at-a-glance'],
   ['../src/data/clubsProgram.ts', 'CLUBS_CARDS', 'student-clubs'],
 ]
 

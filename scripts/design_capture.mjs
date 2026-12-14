@@ -879,6 +879,7 @@ if (!['dc', 'plain'].includes(FORMAT)) die(`--format must be dc or plain, not ${
 // still emits them, pointed at the artifact's #page- links. Names are the files
 // under project/.
 const AREA_FILES = {
+  'school-at-a-glance': 'School at a Glance Section.dc.html',
   'admissions': 'Admissions Section.dc.html',
   'course-offerings': 'Course Offerings Section.dc.html',
   'international-travel': 'International Travel Section Redesign.dc.html',

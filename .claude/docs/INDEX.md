@@ -125,6 +125,10 @@ Consolidated, cheap-to-read markdown distilled from the raw PDFs in `source-mate
 - [Providence Day School](read-reviews/providence-day.md) — 1 docs
 - [Trinity Episcopal School](read-reviews/trinity-episcopal.md) — 1 docs
 
+### School at a Glance (`school-at-a-glance/`)
+
+- [Charlotte Country Day School](school-at-a-glance/charlotte-country-day.md) — 1 docs
+
 ### Sports (`sports/`)
 
 - [Cannon School](sports/cannon.md) — 19 docs
@@ -190,4 +194,4 @@ Consolidated, cheap-to-read markdown distilled from the raw PDFs in `source-mate
 
 
 ## Data layer
-- `src/data/schools.json` — 606 documents across 14 topics and 13 schools.
+- `src/data/schools.json` — 607 documents across 15 topics and 13 schools.

@@ -69,6 +69,8 @@ export const TOPICS = {
   'learning-support': 'learningSupport',
   // Charlotte Christian (2026-11-26, plan `faithlife`). Registered from the start, same reason.
   'faith-spiritual-life': 'faithLife',
+  // Charlotte Country Day (2026-12-14, plan `addschoolglanceccd`). Registered from the start, same reason.
+  'school-at-a-glance': 'schoolGlance',
   'course-offerings': null,   // single module + accessor, see ACCESSORS
   'financial-aid-report': null,
   'metric-values': null,

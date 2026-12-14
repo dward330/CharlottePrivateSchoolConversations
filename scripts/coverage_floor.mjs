@@ -86,6 +86,11 @@ const FLOOR_EXCLUDED_KEYS = new Set(['cup-finish', 'cup-titles', 'cup-best'])
  * Faith & Spiritual Life (2026-11-26, plan `faithlife`) is left out for the
  * opposite reason: only a faith-based school can hold it, so a non-religious
  * candidate must not be marked down for lacking it.
+ *
+ * School at a Glance (2026-12-14, plan `addschoolglanceccd`) is deliberately
+ * NOT here: it is counted in the area floor (user, 2026-12-14, "Count it now").
+ * Every school can publish its basic facts, and every new school gets the
+ * section through /add-school.
  */
 const FLOOR_EXCLUDED_AREAS = new Set(['read-reviews', 'faith-spiritual-life'])
 const isFloorExcluded = (r) => FLOOR_EXCLUDED_TOPICS.has(r.topic) || FLOOR_EXCLUDED_KEYS.has(r.key)

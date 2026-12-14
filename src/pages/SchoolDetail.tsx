@@ -11,6 +11,7 @@ import {
   loadContentOverlay,
   type MetricGroup,
 } from '../lib/content.ts'
+import type { Topic } from '../lib/types.ts'
 import { SchoolBadge } from '../components/SchoolBadge.tsx'
 import { TopicGlyph } from '../components/TopicGlyph.tsx'
 import { ProseContent } from '../components/ProseContent.tsx'
@@ -177,6 +178,13 @@ import {
   WIDE_FAITH_CARDS,
 } from '../data/faithLife.ts'
 import { FaithLifeCardBody, FaithLifeLead, FaithLifeStatBand } from '../components/FaithLife.tsx'
+import {
+  schoolGlanceProgram,
+  loadSchoolGlanceOverlay,
+  SCHOOL_GLANCE_CARDS,
+  WIDE_GLANCE_CARDS,
+} from '../data/schoolGlance.ts'
+import { SchoolGlanceCardBody, SchoolGlanceLead, SchoolGlanceStatBand } from '../components/SchoolGlance.tsx'
 import { WelcomeVideo, ClassVideo, PlayIcon } from '../components/WelcomeVideo.tsx'
 import { LatestNews, NewspaperIcon } from '../components/LatestNews.tsx'
 import { newsSourceFor } from '../lib/news/sources.ts'
@@ -451,17 +459,28 @@ export function SchoolDetail({ slug }: { slug: string }) {
   /* Absent slug -> no chip, no rail item, no section (absence-of-data). */
   const newsSource = newsSourceFor(slug)
   const covered = school ? topicsForSchool(slug) : []
+  /* School at a Glance is the one research area placed ABOVE Latest News, and it
+     heads the top group of both tables of contents (Welcome Video → School at a
+     Glance → Latest News) rather than sitting under the "Research areas" label
+     (user, 2026-12-14, plan `addschoolglanceccd`). Every other area is
+     `researchTopics`. `covered` still holds both, so card deep links, the area
+     count and the research loader see every area. */
+  const glanceTopic = covered.find((t) => t.slug === 'school-at-a-glance')
+  const researchTopics = covered.filter((t) => t.slug !== 'school-at-a-glance')
 
   /* The page opens at the top, so the first table-of-contents entry that
      renders is the section the reader is already looking at — seed the
      selection to match it. The chain follows the render order in both tables of
-     contents (Welcome Video, Latest News, then the research areas), so the
-     seeded key always names a section that actually exists on this page. */
+     contents (Welcome Video, School at a Glance, Latest News, then the research
+     areas), so the seeded key always names a section that actually exists on
+     this page. */
   const initialKey = brand.welcomeVideoUrl
     ? 'welcome'
-    : newsSource
-      ? 'news'
-      : (covered[0]?.slug ?? null)
+    : glanceTopic
+      ? glanceTopic.slug
+      : newsSource
+        ? 'news'
+        : (researchTopics[0]?.slug ?? null)
 
   /* Seed from the synchronous cache so RE-VISITING a school (back button,
      language switch, navigating away and back) renders complete on the first
@@ -574,6 +593,7 @@ export function SchoolDetail({ slug }: { slug: string }) {
       loadInternationalTravelOverlay(lang),
       loadLearningSupportOverlay(lang),
       loadFaithLifeOverlay(lang),
+      loadSchoolGlanceOverlay(lang),
       /* The content overlay must be warmed BEFORE loadMetricGroups reads it —
          it resolves blocks synchronously off the cached index, so racing them
          would render English on first paint. */
@@ -592,8 +612,8 @@ export function SchoolDetail({ slug }: { slug: string }) {
          what `tsc -b` caught when Summer Programs made it nine. Admissions
          made it ten. High School Placement made it eleven. International
          Travel made it twelve. Learning Support made it thirteen. Faith &
-         Spiritual Life made it fourteen. */
-    ]).then(([, , , , , , , , , , , , , , ...entries]) => {
+         Spiritual Life made it fourteen. School at a Glance made it fifteen. */
+    ]).then(([, , , , , , , , , , , , , , , ...entries]) => {
       if (!alive) return
       setLoaded(Object.fromEntries(entries))
       setReady(true)
@@ -751,6 +771,1073 @@ export function SchoolDetail({ slug }: { slug: string }) {
       .filter((s) => s === slug || COMPARE_DEFAULT_SCHOOLS.includes(s))
   }
 
+  /* One research area's <section>. Moved out of the JSX unchanged (plan
+     `addschoolglanceccd`) so School at a Glance can render above Latest News
+     while every other area keeps its place below it. */
+  const renderTopic = (t: Topic) => {
+    const allGroups = loaded[t.slug] ?? []
+    /* Per-school overrides: some schools use a school-specific card
+       order for a topic. Other schools use allGroups as-is.
+
+       Cannon used to need an extra filter here, because its consolidated
+       Club Catalog card absorbs the named orgs from the Affinity,
+       Lower/Middle and Service sub-sections. The Student Clubs redesign
+       subsumes it: the prose loop is now narrowed to Academic Clubs and
+       the Catalog for EVERY school, which drops those keys anyway. */
+    let groups = allGroups
+    const schoolOrder = SCHOOL_SECTION_ORDER[slug]?.[t.slug]
+    if (schoolOrder) {
+      const rank = (k: string) => {
+        const i = schoolOrder.indexOf(k)
+        return i === -1 ? schoolOrder.length : i
+      }
+      groups = [...groups].sort(
+        (a, b) => rank(a.metric.key) - rank(b.metric.key),
+      )
+    }
+    const stats = valueMetricsForTopic(t.slug, lang).filter(
+      (vm) => !vm.compareOnly && vm.values[slug] != null,
+    )
+    /* Course Offerings is rendered from the structured curriculum layer
+       as one card per division, so its header count and card grid come
+       from `offerings` rather than the ingested metric groups. */
+    const offerings =
+      t.slug === 'course-offerings' ? courseOfferings(slug, lang) : undefined
+    /* English names behind the card link ids (`#<area>/<card>`). The
+       overlay translates divisions in place, so index i is the same
+       division in every locale. */
+    const offeringsEn =
+      t.slug === 'course-offerings' ? courseOfferings(slug, 'en') : undefined
+    const areaEn = topicLabel(enT, t.slug, t.name)
+    /* Sports is thirteen ingested sub-sections but eight consolidated
+       cards on the page (see data/sportsProgram.ts), so — like Course
+       Offerings — it replaces the metric-group loop rather than
+       swapping one card's body. Cards absent from a school's entry
+       (no pro alumni, no NIL posture) simply don't render. */
+    const sports = t.slug === 'sports' ? sportsProgram(slug, lang) : undefined
+    const sportsCards = sports
+      ? SPORTS_CARDS.filter((c) => sports[c.key] != null)
+      : []
+    /* The Arts is six ingested sub-sections but five consolidated cards
+       on the page (see data/artsProgram.ts) — same substitution as
+       Sports. A school with no theatre season and no awards history
+       simply omits 1b rather than rendering it empty.
+
+       A school whose structured entry has no cards at all must keep
+       rendering its ingested prose: an entry that is present but empty
+       is still truthy, and would otherwise suppress the prose and leave
+       the whole section blank. */
+    const artsEntry = t.slug === 'the-arts' ? artsProgram(slug, lang) : undefined
+    const artsCardList = artsEntry
+      ? ARTS_CARDS.filter((c) => artsEntry[c.key] != null)
+      : []
+    const arts = artsCardList.length > 0 ? artsEntry : undefined
+    const artsCards = artsCardList
+    /* Student Clubs differs from Sports and The Arts: the redesign
+       replaces only THREE of the five sub-sections (1a Affinity,
+       1b Service, 1c Honor Societies) while Academic & Competitive
+       Clubs and Club Catalog & Overview keep rendering from their own
+       structured layers below. So this is a merge, not a substitution —
+       the prose loop is filtered down to the two that remain, and the
+       area renders the Club Catalog first, then the 1a–1c cards, then
+       Academic & Competitive Clubs (user, 2026-11-07).
+
+       A school with no data for a card omits it entirely rather than
+       rendering it empty: Davidson Day publishes no affinity roster and
+       no honor-society record, so it shows 1b alone. */
+    const clubs = t.slug === 'student-clubs' ? clubsProgram(slug, lang) : undefined
+    const clubsCards = clubs
+      ? CLUBS_CARDS.filter((c) => clubs[c.key] != null)
+      : []
+    /* The two prose cards Student Clubs keeps: everything the redesign
+       replaced (affinity, service, honor-societies) plus the legacy
+       sub-sections it removed outright (Publications & Media, Signature
+       Programs & Traditions, Lower/Middle School Activities) drop out of
+       the prose loop. Only Academic & Competitive Clubs and the Club
+       Catalog survive, each with its own structured body. */
+    const clubsProseKeys = new Set(['academic-clubs', 'catalog'])
+    if (clubs) {
+      groups = groups.filter((g) => clubsProseKeys.has(g.metric.key))
+    }
+    /* College Support: a full substitution like Sports and The Arts —
+       the six consolidated cards replace ALL eight ingested prose
+       sub-sections (Academic Case, Application Support, Counseling
+       Engine, Fit & Rank, Institutional Leverage, Placement Outcomes,
+       Standing Out, In-Depth Report), which are the very topics the
+       redesign merged.
+
+       A school whose structured entry has no cards at all must keep
+       rendering its ingested prose: an entry that is present but empty
+       is still truthy, and would otherwise suppress the prose and leave
+       the whole section blank. */
+    const csEntry =
+      t.slug === 'college-support' ? collegeSupportProgram(slug, lang) : undefined
+    const csCardList = csEntry
+      ? COLLEGE_SUPPORT_CARDS.filter((c) => csEntry[c.key] != null)
+      : []
+    const collegeSupport = csCardList.length > 0 ? csEntry : undefined
+    const csCards = csCardList
+    /* High School Placement: the PreK-8 analogue of College Support,
+       and a full substitution in exactly the same way — the four
+       consolidated cards replace the ingested prose for the topic.
+
+       This branch is unreachable for every K-12 school, and by ABSENCE
+       rather than by a conditional: a school with no
+       source-material/high-school-placement/<slug>/ folder has no
+       documents for the topic, so `topicsForSchool()` never yields it
+       and `t.slug` is never this. That is the standing
+       absence-not-emptiness rule, and it is why no component anywhere
+       tests whether a school has a high school.
+
+       Same empty-entry guard as the areas above — an entry that is
+       present but empty is still truthy, and would otherwise suppress
+       the prose and leave the whole section blank. */
+    const hspEntry =
+      t.slug === 'high-school-placement'
+        ? highSchoolPlacementProgram(slug, lang)
+        : undefined
+    const hspCardList = hspEntry
+      ? hspCardsFor(hspEntry)
+      : []
+    const highSchoolPlacement = hspCardList.length > 0 ? hspEntry : undefined
+    const hspCards = hspCardList
+    /* After School: a full substitution like Sports, The Arts and
+       College Support — the four consolidated cards replace ALL five
+       ingested prose sub-sections (Program Overview, Program Details,
+       Enrichment & Activities, Extended Day / Aftercare, In-Depth
+       Report), which are the very topics the redesign merged.
+
+       Cards a school has no data for don't render: Davidson Day
+       publishes no rate of any kind, so it shows three cards rather than
+       an empty Cost Planner.
+
+       Same guard as the areas above — an entry that is present but empty
+       is still truthy, and would otherwise suppress the prose and leave
+       the whole section blank. */
+    const asEntry =
+      t.slug === 'after-school' ? afterSchoolProgram(slug, lang) : undefined
+    const asCardList = asEntry
+      ? AFTER_SCHOOL_CARDS.filter((c) => asEntry[c.key] != null)
+      : []
+    const afterSchool = asCardList.length > 0 ? asEntry : undefined
+    const asCards = asCardList
+    /* Summer Programs: a full substitution like the areas above — the
+       two cards replace the whole ingested prose for the topic, which
+       is one long research document per school folded onto a single
+       metric key by RULES['summer-programs'].
+
+       A school that runs no summer program has no source files, so
+       `topicsForSchool()` never yields the topic and this branch is
+       never reached — the section is absent from the page entirely
+       rather than rendering empty. A school that publishes camps but no
+       rates keeps its catalog and drops the Cost Planner.
+
+       Same guard as the areas above — an entry that is present but
+       empty is still truthy, and would otherwise suppress the prose and
+       leave the whole section blank. */
+    const suEntry =
+      t.slug === 'summer-programs' ? summerProgram(slug, lang) : undefined
+    const suCardList = suEntry
+      ? SUMMER_CARDS.filter((c) => suEntry[c.key] != null)
+      : []
+    const summer = suCardList.length > 0 ? suEntry : undefined
+    const suCards = suCardList
+    /* Admissions: a full substitution like the areas above — the one
+       Grade-by-Grade Application Guide card replaces the whole ingested
+       prose for the topic, which is one long research document per
+       school folded onto a single metric key by RULES['admissions'].
+
+       Ten of the eleven schools have no admissions research at all, so
+       `topicsForSchool()` never yields the topic for them and this
+       branch is never reached — the section is absent from their pages
+       entirely rather than rendering empty.
+
+       Same guard as the areas above — an entry that is present but
+       empty is still truthy, and would otherwise suppress the prose and
+       leave the whole section blank. */
+    const adEntry = t.slug === 'admissions' ? admissionsProgram(slug, lang) : undefined
+    const adCardList = adEntry
+      ? ADMISSIONS_CARDS.filter((c) => adEntry[c.key] != null)
+      : []
+    const admissions = adCardList.length > 0 ? adEntry : undefined
+    const adCards = adCardList
+    /* International Travel: a full substitution like Admissions and
+       Summer Programs — the structured cards replace the whole ingested
+       prose, folded onto a single metric key by
+       RULES['international-travel']. Only Providence Day, Charlotte
+       Country Day, Charlotte Latin, Cannon, Charlotte Christian and Davidson Day are researched; every other school has no source
+       files, so the topic
+       never reaches this branch for them. Same present-but-empty guard
+       as the areas above. */
+    const itEntry =
+      t.slug === 'international-travel' ? internationalTravelProgram(slug, lang) : undefined
+    const itCardList = itEntry
+      ? INTERNATIONAL_TRAVEL_CARDS.filter((c) => itEntry[c.key] != null)
+      : []
+    const travel = itCardList.length > 0 ? itEntry : undefined
+    const itCards = itCardList
+    /* Learning Support & Student Services: a full substitution like
+       International Travel — six structured cards replace the ingested
+       prose, folded onto one metric key by RULES['learning-support'].
+       Only Hickory Grove Christian is researched. Same present-but-empty
+       guard as the areas above. */
+    const lsEntry =
+      t.slug === 'learning-support' ? learningSupportProgram(slug, lang) : undefined
+    const lsCardList = lsEntry
+      ? LEARNING_SUPPORT_CARDS.filter((c) => lsEntry[c.key] != null)
+      : []
+    const learning = lsCardList.length > 0 ? lsEntry : undefined
+    const lsCards = lsCardList
+    /* Faith & Spiritual Life: the same full substitution — ten
+       structured cards replace the ingested prose, folded onto one
+       metric key by RULES['faith-spiritual-life'] (plan `faithlife`).
+       Only Charlotte Christian is researched. Same present-but-empty
+       guard as the areas above. */
+    const flEntry =
+      t.slug === 'faith-spiritual-life' ? faithLifeProgram(slug, lang) : undefined
+    const flCards = flEntry ? FAITH_LIFE_CARDS.filter((c) => flEntry[c.key] != null) : []
+    const faith = flCards.length > 0 ? flEntry : undefined
+    /* School at a Glance: the same full substitution — seven structured
+       cards replace the ingested prose, folded onto one metric key by
+       RULES['school-at-a-glance'] (plan `addschoolglanceccd`). Only Charlotte
+       Country Day is researched. Same present-but-empty guard as the areas
+       above. */
+    const sgEntry =
+      t.slug === 'school-at-a-glance' ? schoolGlanceProgram(slug, lang) : undefined
+    const sgCards = sgEntry ? SCHOOL_GLANCE_CARDS.filter((c) => sgEntry[c.key] != null) : []
+    const glance = sgCards.length > 0 ? sgEntry : undefined
+    /* All three areas share the `ls-section` look and take the school's
+       own two colors from their data file. */
+    const sectionColors = (learning ?? faith ?? glance)?.colors
+    /* Read Reviews: link boxes to review sites replace the ingested
+       link list, folded onto one metric key by RULES['read-reviews'].
+       No cards (plan `readreviews`). */
+    const reviews = t.slug === 'read-reviews' ? reviewLinks(slug) : []
+    const hasReviews = reviews.length > 0
+    const cardCount = offerings
+      ? offerings.divisions.length
+      : sports
+        ? sportsCards.length
+        : arts
+          ? artsCards.length
+          : collegeSupport
+            ? csCards.length
+            : highSchoolPlacement
+              ? hspCards.length
+              : afterSchool
+                ? asCards.length
+                : summer
+                  ? suCards.length
+                  : admissions
+                    ? adCards.length
+                    : travel
+                      ? itCards.length
+                      : learning
+                      ? lsCards.length
+                      : faith
+                      ? flCards.length
+                      : glance
+                      ? sgCards.length
+                      : clubs
+                      ? clubsCards.length + groups.length
+                      : groups.length
+    /* The prose cards this section renders: none where a structured
+       layer substitutes for the whole area, otherwise every group. */
+    const proseGroups =
+      (t.slug === 'course-offerings' && offerings) ||
+      (t.slug === 'sports' && sports) ||
+      (t.slug === 'the-arts' && arts) ||
+      (t.slug === 'college-support' && collegeSupport) ||
+      (t.slug === 'high-school-placement' && highSchoolPlacement) ||
+      (t.slug === 'after-school' && afterSchool) ||
+      (t.slug === 'summer-programs' && summer) ||
+      (t.slug === 'admissions' && admissions) ||
+      (t.slug === 'international-travel' && travel) ||
+      (t.slug === 'learning-support' && learning) ||
+      (t.slug === 'faith-spiritual-life' && faith) ||
+      (t.slug === 'school-at-a-glance' && glance) ||
+      (t.slug === 'read-reviews' && hasReviews)
+        ? []
+        : groups
+    /* Student Clubs leads with the Club Catalog & Overview card, ahead
+       of the 1a–1c structured cards; Academic & Competitive Clubs
+       follows them. Every other area renders its groups in order. */
+    const leadGroups = clubs ? proseGroups.filter((g) => g.metric.key === 'catalog') : []
+    const tailGroups = clubs ? proseGroups.filter((g) => g.metric.key !== 'catalog') : proseGroups
+    const renderGroup = (g: MetricGroup) => {
+      /* The Financial Aid deep-dive has a hand-structured report
+         behind it; it replaces the prose body and always claims
+         the full grid row rather than reflowing into columns.
+         It attaches to the deep-dive card only — the topic also
+         carries plain notes (tuition history, provenance) that
+         must keep rendering as prose. */
+      const report =
+        t.slug === 'financial-aid-tuition' &&
+        g.metric.key === 'in-depth-report'
+          ? financialAidReport(slug, lang)
+          : undefined
+      /* The Academic & Competitive Clubs card, where the school
+         has a structured entry, swaps its prose body for the
+         layered club-cluster rows and leads with the verdict as
+         its collapsed teaser. */
+      const clusters =
+        t.slug === 'student-clubs' &&
+        g.metric.key === 'academic-clubs'
+          ? clubClusters(slug, lang)
+          : undefined
+      /* The Club Catalog & Overview card, where the school has a
+         structured entry, swaps its prose body for the filterable
+         interest index and leads with the catalog verdict as its
+         collapsed teaser. */
+      const catalog =
+        t.slug === 'student-clubs' && g.metric.key === 'catalog'
+          ? clubCatalog(slug, lang)
+          : undefined
+      return (
+        <details
+          key={g.metric.key}
+          id={cardLinkId(areaEn, metricLabel(enT, g.metric.key, g.metric.label, t.slug))}
+          data-card={`${t.slug}:${g.metric.key}`}
+          className={`note-card${report || clusters || catalog ? ' note-card-report' : ''}`}
+        >
+          <summary>
+            <span className="note-card-head">
+              <span className="topic-title">{metricLabel(tr, g.metric.key, g.metric.label, t.slug)}</span>
+              <span className="topic-teaser">
+                {/* The report replaces the prose BODY, so the teaser
+                    must come from the report too — deriving it from
+                    the prose would show English under a Spanish card. */}
+                {localizeMoneyText(report
+                  ? `${report.title} · ${report.meta}`
+                  : clusters
+                  ? clusters.verdict
+                  : catalog
+                    ? catalog.verdict
+                    : proseSummary(
+                        g.sections[0]?.text ?? '',
+                        g.metric.label,
+                        t.slug,
+                        g.sections[0]?.subtopic,
+                      ) ||
+                      /* The stored preview is raw, unparsed text: it can carry both
+                         the research-gap framing the parser strips AND markdown
+                         syntax, which this plain-text span would render literally
+                         ("| Band | 2021–22 | | --- |"). Gate on the first, flatten
+                         the second. */
+                      (previewHasGapLanguage(g.sections[0]?.preview ?? '', t.slug)
+                        ? ''
+                        : flattenMarkdown(g.sections[0]?.preview ?? '')))}
+              </span>
+            </span>
+            <span className="plusmark"><PlusIcon /></span>
+          </summary>
+          <div className="note-card-body">
+            {report ? (
+              <FinancialAidReportCard report={report} />
+            ) : clusters ? (
+              <ClubClustersBody clusters={clusters} />
+            ) : catalog ? (
+              <ClubCatalogBody catalog={catalog} />
+            ) : (
+              /* A subtopic whose whole body is filtered out at parse
+                 time (the tuition-history provenance sections) would
+                 otherwise ship as a bare <h3> over empty space — the
+                 shape the no-empty-cards rule forbids. The heading is
+                 rendered here rather than inside ProseContent, so the
+                 emptiness has to be tested here too. */
+              g.sections
+                .filter(
+                  (s) =>
+                    !proseIsEmpty(
+                      s.text,
+                      metricLabel(tr, g.metric.key, g.metric.label, t.slug),
+                      t.slug,
+                      s.subtopic,
+                    ),
+                )
+                .map((s, i, kept) => (
+                <article key={i} className="section-text">
+                  {kept.length > 1 &&
+                    s.subtopic !== g.metric.label &&
+                    !/deep research/i.test(s.subtopic) && (
+                      <h3 className="section-sub">{s.subtopic}</h3>
+                    )}
+                  <ProseContent
+                    text={s.text}
+                    title={metricLabel(tr, g.metric.key, g.metric.label, t.slug)}
+                    topic={t.slug}
+                    subtopic={s.subtopic}
+                  />
+                </article>
+              ))
+            )}
+          </div>
+        </details>
+      )
+    }
+    return (
+      <section
+        key={t.slug}
+        id={`topic-${t.slug}`}
+        className={`topic-section${sectionColors ? ' ls-section' : ''}`}
+        /* Learning Support takes the school's own colours (the handoff's
+           navy + Vegas gold for Hickory Grove): --brand for ink and
+           fills, --ls-gold for rules and badges only. Faith &
+           Spiritual Life (plan `faithlife`) and School at a Glance (plan
+           `addschoolglanceccd`) share the look. */
+        style={
+          sectionColors
+            ? ({ '--brand': sectionColors.brand, '--ls-gold': sectionColors.gold } as React.CSSProperties)
+            : undefined
+        }
+      >
+        <div className="topic-section-head">
+          <span className="glyph"><TopicGlyph slug={t.slug} /></span>
+          <h2>{topicLabel(tr, t.slug, t.name)}</h2>
+          {/* Local-testing-only structure signal: how many cards this
+              research area holds ("5 topics", or "3 divisions" for
+              Course Offerings). It counts cards we built, not anything
+              about the school — a reader learns nothing from it and is
+              invited into the wrong comparison — so it NEVER ships to
+              the production site. `import.meta.env.DEV` is true only
+              under the `vite` dev server and false in every `vite
+              build`, including the pre-render pass (which drives the
+              built dist/). Do not remove the DEV guard, and do not
+              delete the `.topic-count` CSS rule or the `school.topics`
+              / `school.divisions` keys from the ten locale catalogs —
+              all are still live in dev. The `'…'` placeholder is part
+              of this affordance: it only reserves the count's slot
+              while notes load, so it goes with it. */}
+          {import.meta.env.DEV && !hasReviews && (
+            <span className="topic-count">
+              {!ready
+                ? '…'
+                : offerings
+                  ? tr('school.divisions', { count: cardCount })
+                  : tr('school.topics', { count: cardCount })}
+            </span>
+          )}
+          {/* Omitted for a PreK-8 school — it has no Compare columns
+              to open, so the button would lead to a page it is absent
+              from. Absence, not a disabled control. The exception is a
+              COMPARE_K8_TOPICS topic, where a PreK-8 school that holds
+              the area IS a column (Faith & Spiritual Life, plan
+              `faithcompare`; Summer Programs, After School and Financial
+              Aid & Tuition, plan `k8compare`). */}
+          {/* Also omitted for a topic deliberately kept off Compare
+              (COMPARE_DEFERRED_TOPICS) — the button would open a
+              Compare page that does not list it. */}
+          {(comparable || COMPARE_K8_TOPICS.has(t.slug)) && !COMPARE_DEFERRED_TOPICS.has(t.slug) && (
+            <a
+              className="btn"
+              href={toCompare(t.slug, compareSlugsFor(t.slug))}
+              onClick={(e) => { e.preventDefault(); navigate(toCompare(t.slug, compareSlugsFor(t.slug))) }}
+            >
+              {tr('school.compareOn', { topic: topicLabel(tr, t.slug, t.name) })} <ArrowIcon />
+            </a>
+          )}
+        </div>
+
+        {/* Renders nothing when this school × topic has no episode, so a
+            section without one keeps exactly the layout it had before
+            (the header's own margin-bottom is only zeroed when a strip
+            actually follows it — see .topic-section-head:has() in the CSS). */}
+        <PodcastDeepDive
+          variant="section"
+          school={slug}
+          schoolName={school.name}
+          area={t.slug}
+          topicLabel={topicLabel(tr, t.slug, t.name)}
+        />
+
+        {stats.length > 0 && (
+          <div className="stat-strip">
+            {stats.map((vm) => (
+              <div key={vm.key} className="stat-tile">
+                {/* localizeMoneyText, for the same reason the card bodies
+                    use it: these values are authored US-style ("$36,325",
+                    "$3.68M") and must render in the reader's convention.
+                    Without it the topic-header tiles showed "$3.68M" while
+                    the financial-aid report directly below them showed
+                    "3 683 971 $US" — one figure, one page, two shapes.
+                    This is the most visible element on every school page.
+                    Caught by the Providence Day French print-out. */}
+                <div className="stat-tile-val">{localizeMoneyText(String(vm.values[slug]))}</div>
+                {/* College Support tiles repeat Compare's second line — the
+                    acceptance window under a bucket fraction, the exam year
+                    under the AP rate — so the figure carries its span here
+                    too. Scoped to this area: other areas' `subs` (the
+                    annualized aftercare cost) were not asked for on tiles. */}
+                {t.slug === 'college-support' && vm.subs?.[slug] && (
+                  <div className="stat-tile-sub">{localizeMoneyText(vm.subs[slug])}</div>
+                )}
+                {/* A per-school basis line, where the value alone cannot say
+                    what it buys (Latin's after-school cost, plan consistency3
+                    LAT-13). Same face as the College Support sub line, set in
+                    Claude Design. Every tile without an entry is unchanged. */}
+                {vm.tileBasis?.[slug] && (
+                  <div className="stat-tile-sub">{localizeMoneyText(vm.tileBasis[slug])}</div>
+                )}
+                <div className="stat-tile-label">{vm.label}</div>
+              </div>
+            ))}
+          </div>
+        )}
+
+        {/* Admissions renders its 4-tile band from the topic's OWN data
+            rather than from VALUE_METRICS. The strip above and the
+            Compare table's Key Stats rows are the same array filtered by
+            topic (minus `compareOnly` rows), so adding rows there would
+            have shipped the Compare surface the user deferred for this
+            area (2026-08-30). Same classes, same position — visually
+            it is the band above. */}
+        {ready && t.slug === 'admissions' && admissions && (
+          <AdmissionsStatBand program={admissions} />
+        )}
+
+        {/* International Travel: the lead line, then its 4-tile band —
+            from the topic's own data, for the same Compare reason as
+            Admissions above. */}
+        {ready && t.slug === 'international-travel' && travel && (
+          <>
+            <InternationalTravelLead program={travel} />
+            <InternationalTravelStatBand program={travel} />
+          </>
+        )}
+
+        {/* Learning Support: the lead line, then its stat band — the
+            topic's own data, off Compare like the two areas above. */}
+        {ready && t.slug === 'learning-support' && learning && (
+          <>
+            <LearningSupportLead program={learning} />
+            <LearningSupportStatBand program={learning} />
+          </>
+        )}
+
+        {/* Faith & Spiritual Life: the lead line, then its stat band —
+            the topic's own data. The area is on Compare through its eleven
+            Key-stats rows (plan faithcompare), but this band reads the faith
+            module, not metricValues. */}
+        {ready && t.slug === 'faith-spiritual-life' && faith && (
+          <>
+            <FaithLifeLead program={faith} />
+            <FaithLifeStatBand program={faith} />
+          </>
+        )}
+
+        {/* School at a Glance: the lead line, then its stat band — the
+            topic's own data. The area is off Compare
+            (COMPARE_DEFERRED_TOPICS) until its rows get their own plan. */}
+        {ready && t.slug === 'school-at-a-glance' && glance && (
+          <>
+            <SchoolGlanceLead program={glance} />
+            <SchoolGlanceStatBand program={glance} />
+          </>
+        )}
+
+        {/* Read Reviews: the boxes and the map are the whole area. */}
+        {ready && t.slug === 'read-reviews' && hasReviews && (
+          <ReadReviews slug={slug} schoolName={school.name} />
+        )}
+
+        {!ready && <p className="loading">Loading research…</p>}
+        {/* "No readable notes" means the ingest produced no prose for
+            this area — NOT that the area is empty. A full-substitution
+            area renders structured cards with `groups` legitimately
+            empty, so the message must not fire there or it contradicts
+            the four cards directly beneath it. The other substituted
+            areas never hit this only because they also carry ingested
+            prose; High School Placement is the first that need not. */}
+        {ready && groups.length === 0 && !highSchoolPlacement && (
+          <p className="empty">{tr('tables.noReadableNotes')}</p>
+        )}
+
+        {/* Course Offerings is one research file per school but three
+            per-division cards on the page (Lower / Middle / Upper), so
+            it replaces the metric-group loop entirely rather than
+            swapping a single card's body. */}
+        {ready && t.slug === 'course-offerings' && offerings && (
+          <div className="note-cards">
+            {offerings.divisions.map((d, i) => {
+              const titleEn = offeringsEn?.divisions[i]?.title ?? d.title
+              return (
+              <details
+                key={d.title}
+                id={cardLinkId(areaEn, titleEn)}
+                data-card={`course-offerings:${linkName(titleEn)}`}
+                className="note-card note-card-report"
+              >
+                <summary>
+                  <span className="note-card-head">
+                    <span className="course-kicker">{d.grades}</span>
+                    <span className="topic-title">{d.title}</span>
+                    <span className="topic-teaser">{localizeMoneyText(d.teaser)}</span>
+                  </span>
+                  <span className="plusmark"><PlusIcon /></span>
+                </summary>
+                <div className="note-card-body">
+                  <CourseOfferingsBody division={d} />
+                </div>
+              </details>
+              )
+            })}
+          </div>
+        )}
+
+        {/* Sports: eight consolidated cards built from the structured
+            program layer, in the fixed 1a–1h order. A school missing a
+            card's data (no verified pro alumni, no NIL story) omits
+            that card rather than rendering it thin. */}
+        {ready && t.slug === 'sports' && sports && (
+          <div className="note-cards">
+            {sportsCards.map((card) => (
+              <details
+                key={card.key}
+                id={cardLinkId(areaEn, cardTitle(enT, 'sports', card.key, card.title))}
+                data-card={`sports:${card.key}`}
+                className="note-card note-card-report note-card-sports"
+              >
+                <summary>
+                  <span className="note-card-head">
+                    <span className="topic-title">{cardTitle(tr, 'sports', card.key, card.title)}</span>
+                    <span className="topic-teaser">
+                      {card.key === 'cup'
+                        ? wellsFargoCupHeadline(slug, tr)
+                        : localizeMoneyText(sports[card.key]!.headline)}
+                    </span>
+                  </span>
+                  <span className="plusmark"><PlusIcon /></span>
+                </summary>
+                <div className="note-card-body">
+                  <SportsCardBody slug={slug} program={sports} cardKey={card.key} />
+                </div>
+              </details>
+            ))}
+          </div>
+        )}
+
+        {/* The Arts: five consolidated cards built from the structured
+            program layer, in the fixed 1a–1e order. Card titles adapt
+            per school — a school outside the Blumey footprint gets
+            "Theatre & External Recognition" rather than a card naming
+            an award it does not compete for. */}
+        {ready && t.slug === 'the-arts' && arts && (
+          <div className="note-cards">
+            {artsCards.map((card) => (
+              <details
+                key={card.key}
+                id={cardLinkId(areaEn, cardTitle(enT, 'the-arts', card.key, artsCardTitle(slug, card), artsOverrideSlug(slug, card.key)))}
+                data-card={`the-arts:${card.key}`}
+                className="note-card note-card-report note-card-arts"
+              >
+                <summary>
+                  <span className="note-card-head">
+                    <span className="topic-title">
+                      {cardTitle(tr, 'the-arts', card.key, artsCardTitle(slug, card), artsOverrideSlug(slug, card.key))}
+                    </span>
+                    <span className="topic-teaser">
+                      {localizeMoneyText(arts[card.key]!.headline)}
+                    </span>
+                  </span>
+                  <span className="plusmark"><PlusIcon /></span>
+                </summary>
+                <div className="note-card-body">
+                  <ArtsCardBody program={arts} cardKey={card.key} />
+                </div>
+              </details>
+            ))}
+          </div>
+        )}
+
+        {/* College Support: six consolidated cards built from the
+            structured program layer, in the fixed order set by
+            COLLEGE_SUPPORT_CARDS. The design reference labels these
+            1a–1f for review only — the shipped cards show the topic
+            name alone, with no letter/number prefix.
+
+            A school with no data for a card omits it entirely rather
+            than rendering it with placeholder content. */}
+        {ready && t.slug === 'college-support' && collegeSupport && (
+          <div className="note-cards">
+            {csCards.map((card) => (
+              <details
+                key={card.key}
+                id={cardLinkId(areaEn, cardTitle(enT, 'college-support', card.key, card.title))}
+                data-card={`college-support:${card.key}`}
+                className="note-card note-card-report note-card-cs"
+              >
+                <summary>
+                  <span className="note-card-head">
+                    <span className="topic-title">{cardTitle(tr, 'college-support', card.key, card.title)}</span>
+                    <span className="topic-teaser">
+                      {localizeMoneyText(collegeSupport[card.key]!.headline)}
+                    </span>
+                  </span>
+                  <span className="plusmark"><PlusIcon /></span>
+                </summary>
+                <div className="note-card-body">
+                  <CollegeSupportCardBody
+                    program={collegeSupport}
+                    cardKey={card.key}
+                    hasLearningSupport={covered.some((c) => c.slug === 'learning-support')}
+                    schoolName={school.name}
+                  />
+                </div>
+              </details>
+            ))}
+          </div>
+        )}
+
+        {/* High School Placement: four consolidated cards built from
+            the structured program layer, in the fixed order set by
+            HIGH_SCHOOL_PLACEMENT_CARDS. Card titles carry no kicker
+            line, as everywhere in this app.
+
+            Renders only for a PreK-8 school, and only because such a
+            school is the only one with research for this topic — see
+            the assembly above. A school with no data for a card omits
+            it entirely rather than rendering it with placeholder
+            content. */}
+        {ready && t.slug === 'high-school-placement' && highSchoolPlacement && (
+          <div className="note-cards">
+            {hspCards.map((card) => (
+              <details
+                key={card.key}
+                id={cardLinkId(areaEn, cardTitle(enT, 'high-school-placement', card.key, card.title))}
+                data-card={`high-school-placement:${card.key}`}
+                className="note-card note-card-report note-card-hsp"
+              >
+                <summary>
+                  <span className="note-card-head">
+                    <span className="topic-title">
+                      {cardTitle(tr, 'high-school-placement', card.key, card.title)}
+                    </span>
+                    <span className="topic-teaser">
+                      {localizeMoneyText(highSchoolPlacement[card.key]!.headline)}
+                    </span>
+                  </span>
+                  <span className="plusmark"><PlusIcon /></span>
+                </summary>
+                <div className="note-card-body">
+                  <HighSchoolPlacementCardBody
+                    program={highSchoolPlacement}
+                    cardKey={card.key}
+                  />
+                </div>
+              </details>
+            ))}
+          </div>
+        )}
+
+        {/* The school's own video of where a graduating class is headed:
+            a coda BELOW the four-card grid, never a grid item, so it
+            takes no card's column width or collapse behaviour. Absent
+            field, nothing renders: a school without one ends at the grid. */}
+        {ready && t.slug === 'high-school-placement' && highSchoolPlacement?.classVideo && (
+          <ClassVideo
+            name={school.name}
+            url={highSchoolPlacement.classVideo.url}
+            classYear={highSchoolPlacement.classVideo.classYear}
+          />
+        )}
+
+        {/* After School: four consolidated cards built from the
+            structured program layer, in the fixed order set by
+            AFTER_SCHOOL_CARDS. The design reference labels these 1a–1d
+            for review only — the shipped cards show the topic name
+            alone, with no letter/number prefix.
+
+            A school with no data for a card omits it entirely rather
+            than rendering it with placeholder content: Davidson Day
+            publishes no rate of any kind, so its Cost Planner is absent
+            rather than empty. */}
+        {ready && t.slug === 'after-school' && afterSchool && (
+          <div className="note-cards">
+            {asCards.map((card) => (
+              <details
+                key={card.key}
+                id={cardLinkId(areaEn, cardTitle(enT, 'after-school', card.key, card.title))}
+                data-card={`after-school:${card.key}`}
+                className="note-card note-card-report note-card-as"
+              >
+                <summary>
+                  <span className="note-card-head">
+                    <span className="topic-title">{cardTitle(tr, 'after-school', card.key, card.title)}</span>
+                    <span className="topic-teaser">
+                      {localizeMoneyText(afterSchool[card.key]!.headline)}
+                    </span>
+                  </span>
+                  <span className="plusmark"><PlusIcon /></span>
+                </summary>
+                <div className="note-card-body">
+                  <AfterSchoolCardBody
+                    program={afterSchool}
+                    cardKey={card.key}
+                    hasSummer={covered.some((c) => c.slug === 'summer-programs')}
+                  />
+                </div>
+              </details>
+            ))}
+          </div>
+        )}
+
+        {/* Summer Programs: the photo band, then the two cards built
+            from the structured program layer in the fixed order set by
+            SUMMER_CARDS.
+
+            The band renders only where real, sourced photographs of the
+            school's summer exist, and nothing at all otherwise — see
+            the SummerPhotoBand docstring. It sits above the cards
+            because it is section-level context, not a card's content.
+
+            A school with camps but no published rates omits the Cost
+            Planner rather than rendering a planner that cannot total
+            anything. */}
+        {ready && t.slug === 'summer-programs' && summer && (
+          <>
+            {summer.photos && <SummerPhotoBand photos={summer.photos} />}
+            <div className="note-cards">
+              {suCards.map((card) => (
+                <details
+                  key={card.key}
+                  id={cardLinkId(areaEn, cardTitle(enT, 'summer-programs', card.key, card.title))}
+                  data-card={`summer-programs:${card.key}`}
+                  className="note-card note-card-report note-card-su"
+                >
+                  <summary>
+                    <span className="note-card-head">
+                      <span className="topic-title">{cardTitle(tr, 'summer-programs', card.key, card.title)}</span>
+                      <span className="topic-teaser">
+                        {localizeMoneyText(summer[card.key]!.headline)}
+                      </span>
+                    </span>
+                    <span className="plusmark"><PlusIcon /></span>
+                  </summary>
+                  <div className="note-card-body">
+                    <SummerProgramsCardBody
+                      program={summer}
+                      cardKey={card.key}
+                    />
+                  </div>
+                </details>
+              ))}
+            </div>
+          </>
+        )}
+
+        {/* Admissions: one card, in its own grid like Summer Programs
+            (Mechanism A). The substitution disjunction below empties
+            `groups` for this topic, so the shared grid that follows
+            renders nothing — the one-grid rule exists for Student Clubs,
+            which MERGES structured and prose cards, and does not apply
+            here. */}
+        {ready && t.slug === 'admissions' && admissions && (
+          <div className="note-cards">
+            {adCards.map((card) => (
+              <details
+                key={card.key}
+                id={cardLinkId(areaEn, cardTitle(enT, 'admissions', card.key, admissionsCardTitleFor(slug, card), admissionsOverrideSlug(slug, card.key)))}
+                data-card={`admissions:${card.key}`}
+                className="note-card note-card-report note-card-adm"
+              >
+                <summary>
+                  <span className="note-card-head">
+                    <span className="topic-title">
+                      {cardTitle(tr, 'admissions', card.key, admissionsCardTitleFor(slug, card), admissionsOverrideSlug(slug, card.key))}
+                    </span>
+                    <span className="topic-teaser">
+                      {localizeMoneyText(admissions[card.key]!.headline)}
+                    </span>
+                  </span>
+                  <span className="plusmark"><PlusIcon /></span>
+                </summary>
+                <div className="note-card-body">
+                  <AdmissionsCardBody
+                    program={admissions}
+                    cardKey={card.key}
+                    slug={slug}
+                  />
+                </div>
+              </details>
+            ))}
+          </div>
+        )}
+
+        {/* International Travel: seven cards in the fixed order set by
+            INTERNATIONAL_TRAVEL_CARDS, in their own grid like Admissions.
+            Where They Go and the Verdict span the full row even when
+            closed, as in the design; the rest sit two-up. Credential and
+            Network carry per-school titles (TITLE_OVERRIDES). */}
+        {ready && t.slug === 'international-travel' && travel && (
+          <div className="note-cards">
+            {itCards.map((card) => (
+              <details
+                key={card.key}
+                id={cardLinkId(areaEn, cardTitle(enT, 'international-travel', card.key, internationalTravelCardTitleFor(slug, card), travelOverrideSlug(slug, card.key)))}
+                data-card={`international-travel:${card.key}`}
+                className={`note-card note-card-report note-card-it${WIDE_TRAVEL_CARDS.has(card.key) ? ' note-card-wide' : ''}`}
+              >
+                <summary>
+                  <span className="note-card-head">
+                    <span className="topic-title">
+                      {cardTitle(tr, 'international-travel', card.key, internationalTravelCardTitleFor(slug, card), travelOverrideSlug(slug, card.key))}
+                    </span>
+                    <span className="topic-teaser">
+                      {localizeMoneyText(travel[card.key]!.headline)}
+                    </span>
+                  </span>
+                  <span className="plusmark"><PlusIcon /></span>
+                </summary>
+                <div className="note-card-body">
+                  <InternationalTravelCardBody
+                    program={travel}
+                    cardKey={card.key}
+                  />
+                </div>
+              </details>
+            ))}
+          </div>
+        )}
+
+        {/* Learning Support: six cards in the fixed order set by
+            LEARNING_SUPPORT_CARDS. Testing, Eligibility, Services and Ask
+            span the full row even when closed; Therapy and Staff sit
+            two-up. Titles are constant chrome. */}
+        {ready && t.slug === 'learning-support' && learning && (
+          <div className="note-cards">
+            {lsCards.map((card) => (
+              <details
+                key={card.key}
+                id={cardLinkId(areaEn, cardTitle(enT, 'learning-support', card.key, card.title))}
+                data-card={`learning-support:${card.key}`}
+                className={`note-card note-card-report note-card-ls${WIDE_LEARNING_CARDS.has(card.key) ? ' note-card-wide' : ''}`}
+              >
+                <summary>
+                  <span className="note-card-head">
+                    <span className="topic-title">
+                      {cardTitle(tr, 'learning-support', card.key, card.title)}
+                    </span>
+                    <span className="topic-teaser">
+                      {localizeMoneyText(learning[card.key]!.headline)}
+                    </span>
+                  </span>
+                  <span className="plusmark"><PlusIcon /></span>
+                </summary>
+                <div className="note-card-body">
+                  <LearningSupportCardBody program={learning} cardKey={card.key} schoolName={school.name} />
+                </div>
+              </details>
+            ))}
+          </div>
+        )}
+
+        {/* Faith & Spiritual Life: ten cards in the fixed order set by
+            FAITH_LIFE_CARDS. Service and Staff sit two-up; the rest
+            span the full row. Titles are constant chrome. */}
+        {ready && t.slug === 'faith-spiritual-life' && faith && (
+          <div className="note-cards">
+            {flCards.map((card) => (
+              <details
+                key={card.key}
+                id={cardLinkId(areaEn, cardTitle(enT, 'faith-spiritual-life', card.key, card.title))}
+                data-card={`faith-spiritual-life:${card.key}`}
+                className={`note-card note-card-report note-card-ls${WIDE_FAITH_CARDS.has(card.key) ? ' note-card-wide' : ''}`}
+              >
+                <summary>
+                  <span className="note-card-head">
+                    <span className="topic-title">
+                      {cardTitle(tr, 'faith-spiritual-life', card.key, card.title)}
+                    </span>
+                    <span className="topic-teaser">
+                      {localizeMoneyText(faith[card.key]!.headline)}
+                    </span>
+                  </span>
+                  <span className="plusmark"><PlusIcon /></span>
+                </summary>
+                <div className="note-card-body">
+                  <FaithLifeCardBody program={faith} cardKey={card.key} schoolName={school.name} />
+                </div>
+              </details>
+            ))}
+          </div>
+        )}
+
+        {/* School at a Glance: seven cards in the fixed order set by
+            SCHOOL_GLANCE_CARDS, every one full-row, as in the design. Titles
+            are constant chrome. */}
+        {ready && t.slug === 'school-at-a-glance' && glance && (
+          <div className="note-cards">
+            {sgCards.map((card) => (
+              <details
+                key={card.key}
+                id={cardLinkId(areaEn, cardTitle(enT, 'school-at-a-glance', card.key, card.title))}
+                data-card={`school-at-a-glance:${card.key}`}
+                className={`note-card note-card-report note-card-ls${WIDE_GLANCE_CARDS.has(card.key) ? ' note-card-wide' : ''}`}
+              >
+                <summary>
+                  <span className="note-card-head">
+                    <span className="topic-title">
+                      {cardTitle(tr, 'school-at-a-glance', card.key, card.title)}
+                    </span>
+                    <span className="topic-teaser">
+                      {localizeMoneyText(glance[card.key]!.headline)}
+                    </span>
+                  </span>
+                  <span className="plusmark"><PlusIcon /></span>
+                </summary>
+                <div className="note-card-body">
+                  <SchoolGlanceCardBody program={glance} cardKey={card.key} schoolName={school.name} />
+                </div>
+              </details>
+            ))}
+          </div>
+        )}
+
+        <div className="note-cards">
+          {/* Student Clubs: the Club Catalog & Overview card first,
+              then the three redesigned cards in the fixed 1a–1c order,
+              then Academic & Competitive Clubs. Cards a school has no
+              data for are absent from clubsCards and simply do not
+              render.
+
+              All of these render INSIDE the shared .note-cards grid
+              rather than in a grid of their own: two adjacent grids each
+              start their own rows, so the prose cards could not see the
+              structured cards' row heights and collided with the tallest
+              of them. One grid means all five cards flow as siblings. */}
+          {leadGroups.map(renderGroup)}
+          {ready &&
+            t.slug === 'student-clubs' &&
+            clubs &&
+            clubsCards.map((card) => (
+              <details
+                key={card.key}
+                id={cardLinkId(areaEn, cardTitle(enT, 'student-clubs', card.key, clubsCardTitle(slug, card), clubsOverrideSlug(slug, card.key)))}
+                data-card={`student-clubs:${card.key}`}
+                className="note-card note-card-report note-card-clubs"
+              >
+                <summary>
+                  <span className="note-card-head">
+                    <span className="topic-title">
+                      {cardTitle(tr, 'student-clubs', card.key, clubsCardTitle(slug, card), clubsOverrideSlug(slug, card.key))}
+                    </span>
+                    <span className="topic-teaser">
+                      {localizeMoneyText(clubs[card.key]!.headline)}
+                    </span>
+                  </span>
+                  <span className="plusmark"><PlusIcon /></span>
+                </summary>
+                <div className="note-card-body">
+                  <ClubsCardBody program={clubs} cardKey={card.key} />
+                </div>
+              </details>
+            ))}
+          {tailGroups.map(renderGroup)}
+        </div>
+      </section>
+    )
+  }
+
   return (
     <div className="page school-page" style={{ ['--brand' as string]: brand.color }}>
       <a className="back" href={toHome()} onClick={(e) => { e.preventDefault(); navigate(toHome()) }}>
@@ -807,6 +1894,20 @@ export function SchoolDetail({ slug }: { slug: string }) {
                 {tr('school.welcomeVideo')}
               </a>
             )}
+            {glanceTopic && (
+              <a
+                className={activeKey === glanceTopic.slug ? 'chip is-active' : 'chip'}
+                href={`#${areaLink(glanceTopic)}`}
+                onClick={(e) => {
+                  setActiveKey(glanceTopic.slug)
+                  scrollToTopic(e, glanceTopic.slug)
+                  showLink(areaLink(glanceTopic))
+                }}
+              >
+                <TopicGlyph slug={glanceTopic.slug} size={10} />
+                {topicLabel(tr, glanceTopic.slug, glanceTopic.name)}
+              </a>
+            )}
             {newsSource && (
               <a
                 className={activeKey === 'news' ? 'chip is-active' : 'chip'}
@@ -817,7 +1918,7 @@ export function SchoolDetail({ slug }: { slug: string }) {
                 {tr('news.tocLabel')}
               </a>
             )}
-            {covered.map((t) => (
+            {researchTopics.map((t) => (
               <a
                 key={t.slug}
                 className={t.slug === activeKey ? 'chip is-active' : 'chip'}
@@ -855,6 +1956,27 @@ export function SchoolDetail({ slug }: { slug: string }) {
               {tr('school.welcomeVideo')}
             </a>
           )}
+          {/* School at a Glance joins the top group, styled like Welcome Video
+              and Latest News, with no DEV document count (those two carry none;
+              the header total still counts its documents). */}
+          {glanceTopic && (
+            <a
+              className={
+                activeKey === glanceTopic.slug
+                  ? 'dossier-nav-welcome is-active'
+                  : 'dossier-nav-welcome'
+              }
+              href={`#${areaLink(glanceTopic)}`}
+              onClick={(e) => {
+                setActiveKey(glanceTopic.slug)
+                scrollToTopic(e, glanceTopic.slug)
+                showLink(areaLink(glanceTopic))
+              }}
+            >
+              <TopicGlyph slug={glanceTopic.slug} size={13} />
+              {topicLabel(tr, glanceTopic.slug, glanceTopic.name)}
+            </a>
+          )}
           {newsSource && (
             <a
               className={
@@ -868,7 +1990,7 @@ export function SchoolDetail({ slug }: { slug: string }) {
             </a>
           )}
           <div className="dossier-nav-label">{tr('school.researchAreas')}</div>
-          {covered.map((t) => (
+          {researchTopics.map((t) => (
             <a
               key={t.slug}
               className={t.slug === activeKey ? 'is-active' : undefined}
@@ -926,1016 +2048,10 @@ export function SchoolDetail({ slug }: { slug: string }) {
           {brand.welcomeVideoUrl && (
             <WelcomeVideo name={school.name} url={brand.welcomeVideoUrl} />
           )}
+          {/* The one research area above the news (user, 2026-12-14). */}
+          {glanceTopic && renderTopic(glanceTopic)}
           {newsSource && <LatestNews slug={slug} source={newsSource} />}
-          {covered.map((t) => {
-            const allGroups = loaded[t.slug] ?? []
-            /* Per-school overrides: some schools use a school-specific card
-               order for a topic. Other schools use allGroups as-is.
-
-               Cannon used to need an extra filter here, because its consolidated
-               Club Catalog card absorbs the named orgs from the Affinity,
-               Lower/Middle and Service sub-sections. The Student Clubs redesign
-               subsumes it: the prose loop is now narrowed to Academic Clubs and
-               the Catalog for EVERY school, which drops those keys anyway. */
-            let groups = allGroups
-            const schoolOrder = SCHOOL_SECTION_ORDER[slug]?.[t.slug]
-            if (schoolOrder) {
-              const rank = (k: string) => {
-                const i = schoolOrder.indexOf(k)
-                return i === -1 ? schoolOrder.length : i
-              }
-              groups = [...groups].sort(
-                (a, b) => rank(a.metric.key) - rank(b.metric.key),
-              )
-            }
-            const stats = valueMetricsForTopic(t.slug, lang).filter(
-              (vm) => !vm.compareOnly && vm.values[slug] != null,
-            )
-            /* Course Offerings is rendered from the structured curriculum layer
-               as one card per division, so its header count and card grid come
-               from `offerings` rather than the ingested metric groups. */
-            const offerings =
-              t.slug === 'course-offerings' ? courseOfferings(slug, lang) : undefined
-            /* English names behind the card link ids (`#<area>/<card>`). The
-               overlay translates divisions in place, so index i is the same
-               division in every locale. */
-            const offeringsEn =
-              t.slug === 'course-offerings' ? courseOfferings(slug, 'en') : undefined
-            const areaEn = topicLabel(enT, t.slug, t.name)
-            /* Sports is thirteen ingested sub-sections but eight consolidated
-               cards on the page (see data/sportsProgram.ts), so — like Course
-               Offerings — it replaces the metric-group loop rather than
-               swapping one card's body. Cards absent from a school's entry
-               (no pro alumni, no NIL posture) simply don't render. */
-            const sports = t.slug === 'sports' ? sportsProgram(slug, lang) : undefined
-            const sportsCards = sports
-              ? SPORTS_CARDS.filter((c) => sports[c.key] != null)
-              : []
-            /* The Arts is six ingested sub-sections but five consolidated cards
-               on the page (see data/artsProgram.ts) — same substitution as
-               Sports. A school with no theatre season and no awards history
-               simply omits 1b rather than rendering it empty.
-
-               A school whose structured entry has no cards at all must keep
-               rendering its ingested prose: an entry that is present but empty
-               is still truthy, and would otherwise suppress the prose and leave
-               the whole section blank. */
-            const artsEntry = t.slug === 'the-arts' ? artsProgram(slug, lang) : undefined
-            const artsCardList = artsEntry
-              ? ARTS_CARDS.filter((c) => artsEntry[c.key] != null)
-              : []
-            const arts = artsCardList.length > 0 ? artsEntry : undefined
-            const artsCards = artsCardList
-            /* Student Clubs differs from Sports and The Arts: the redesign
-               replaces only THREE of the five sub-sections (1a Affinity,
-               1b Service, 1c Honor Societies) while Academic & Competitive
-               Clubs and Club Catalog & Overview keep rendering from their own
-               structured layers below. So this is a merge, not a substitution —
-               the prose loop is filtered down to the two that remain, and the
-               area renders the Club Catalog first, then the 1a–1c cards, then
-               Academic & Competitive Clubs (user, 2026-11-07).
-
-               A school with no data for a card omits it entirely rather than
-               rendering it empty: Davidson Day publishes no affinity roster and
-               no honor-society record, so it shows 1b alone. */
-            const clubs = t.slug === 'student-clubs' ? clubsProgram(slug, lang) : undefined
-            const clubsCards = clubs
-              ? CLUBS_CARDS.filter((c) => clubs[c.key] != null)
-              : []
-            /* The two prose cards Student Clubs keeps: everything the redesign
-               replaced (affinity, service, honor-societies) plus the legacy
-               sub-sections it removed outright (Publications & Media, Signature
-               Programs & Traditions, Lower/Middle School Activities) drop out of
-               the prose loop. Only Academic & Competitive Clubs and the Club
-               Catalog survive, each with its own structured body. */
-            const clubsProseKeys = new Set(['academic-clubs', 'catalog'])
-            if (clubs) {
-              groups = groups.filter((g) => clubsProseKeys.has(g.metric.key))
-            }
-            /* College Support: a full substitution like Sports and The Arts —
-               the six consolidated cards replace ALL eight ingested prose
-               sub-sections (Academic Case, Application Support, Counseling
-               Engine, Fit & Rank, Institutional Leverage, Placement Outcomes,
-               Standing Out, In-Depth Report), which are the very topics the
-               redesign merged.
-
-               A school whose structured entry has no cards at all must keep
-               rendering its ingested prose: an entry that is present but empty
-               is still truthy, and would otherwise suppress the prose and leave
-               the whole section blank. */
-            const csEntry =
-              t.slug === 'college-support' ? collegeSupportProgram(slug, lang) : undefined
-            const csCardList = csEntry
-              ? COLLEGE_SUPPORT_CARDS.filter((c) => csEntry[c.key] != null)
-              : []
-            const collegeSupport = csCardList.length > 0 ? csEntry : undefined
-            const csCards = csCardList
-            /* High School Placement: the PreK-8 analogue of College Support,
-               and a full substitution in exactly the same way — the four
-               consolidated cards replace the ingested prose for the topic.
-
-               This branch is unreachable for every K-12 school, and by ABSENCE
-               rather than by a conditional: a school with no
-               source-material/high-school-placement/<slug>/ folder has no
-               documents for the topic, so `topicsForSchool()` never yields it
-               and `t.slug` is never this. That is the standing
-               absence-not-emptiness rule, and it is why no component anywhere
-               tests whether a school has a high school.
-
-               Same empty-entry guard as the areas above — an entry that is
-               present but empty is still truthy, and would otherwise suppress
-               the prose and leave the whole section blank. */
-            const hspEntry =
-              t.slug === 'high-school-placement'
-                ? highSchoolPlacementProgram(slug, lang)
-                : undefined
-            const hspCardList = hspEntry
-              ? hspCardsFor(hspEntry)
-              : []
-            const highSchoolPlacement = hspCardList.length > 0 ? hspEntry : undefined
-            const hspCards = hspCardList
-            /* After School: a full substitution like Sports, The Arts and
-               College Support — the four consolidated cards replace ALL five
-               ingested prose sub-sections (Program Overview, Program Details,
-               Enrichment & Activities, Extended Day / Aftercare, In-Depth
-               Report), which are the very topics the redesign merged.
-
-               Cards a school has no data for don't render: Davidson Day
-               publishes no rate of any kind, so it shows three cards rather than
-               an empty Cost Planner.
-
-               Same guard as the areas above — an entry that is present but empty
-               is still truthy, and would otherwise suppress the prose and leave
-               the whole section blank. */
-            const asEntry =
-              t.slug === 'after-school' ? afterSchoolProgram(slug, lang) : undefined
-            const asCardList = asEntry
-              ? AFTER_SCHOOL_CARDS.filter((c) => asEntry[c.key] != null)
-              : []
-            const afterSchool = asCardList.length > 0 ? asEntry : undefined
-            const asCards = asCardList
-            /* Summer Programs: a full substitution like the areas above — the
-               two cards replace the whole ingested prose for the topic, which
-               is one long research document per school folded onto a single
-               metric key by RULES['summer-programs'].
-
-               A school that runs no summer program has no source files, so
-               `topicsForSchool()` never yields the topic and this branch is
-               never reached — the section is absent from the page entirely
-               rather than rendering empty. A school that publishes camps but no
-               rates keeps its catalog and drops the Cost Planner.
-
-               Same guard as the areas above — an entry that is present but
-               empty is still truthy, and would otherwise suppress the prose and
-               leave the whole section blank. */
-            const suEntry =
-              t.slug === 'summer-programs' ? summerProgram(slug, lang) : undefined
-            const suCardList = suEntry
-              ? SUMMER_CARDS.filter((c) => suEntry[c.key] != null)
-              : []
-            const summer = suCardList.length > 0 ? suEntry : undefined
-            const suCards = suCardList
-            /* Admissions: a full substitution like the areas above — the one
-               Grade-by-Grade Application Guide card replaces the whole ingested
-               prose for the topic, which is one long research document per
-               school folded onto a single metric key by RULES['admissions'].
-
-               Ten of the eleven schools have no admissions research at all, so
-               `topicsForSchool()` never yields the topic for them and this
-               branch is never reached — the section is absent from their pages
-               entirely rather than rendering empty.
-
-               Same guard as the areas above — an entry that is present but
-               empty is still truthy, and would otherwise suppress the prose and
-               leave the whole section blank. */
-            const adEntry = t.slug === 'admissions' ? admissionsProgram(slug, lang) : undefined
-            const adCardList = adEntry
-              ? ADMISSIONS_CARDS.filter((c) => adEntry[c.key] != null)
-              : []
-            const admissions = adCardList.length > 0 ? adEntry : undefined
-            const adCards = adCardList
-            /* International Travel: a full substitution like Admissions and
-               Summer Programs — the structured cards replace the whole ingested
-               prose, folded onto a single metric key by
-               RULES['international-travel']. Only Providence Day, Charlotte
-               Country Day, Charlotte Latin, Cannon, Charlotte Christian and Davidson Day are researched; every other school has no source
-               files, so the topic
-               never reaches this branch for them. Same present-but-empty guard
-               as the areas above. */
-            const itEntry =
-              t.slug === 'international-travel' ? internationalTravelProgram(slug, lang) : undefined
-            const itCardList = itEntry
-              ? INTERNATIONAL_TRAVEL_CARDS.filter((c) => itEntry[c.key] != null)
-              : []
-            const travel = itCardList.length > 0 ? itEntry : undefined
-            const itCards = itCardList
-            /* Learning Support & Student Services: a full substitution like
-               International Travel — six structured cards replace the ingested
-               prose, folded onto one metric key by RULES['learning-support'].
-               Only Hickory Grove Christian is researched. Same present-but-empty
-               guard as the areas above. */
-            const lsEntry =
-              t.slug === 'learning-support' ? learningSupportProgram(slug, lang) : undefined
-            const lsCardList = lsEntry
-              ? LEARNING_SUPPORT_CARDS.filter((c) => lsEntry[c.key] != null)
-              : []
-            const learning = lsCardList.length > 0 ? lsEntry : undefined
-            const lsCards = lsCardList
-            /* Faith & Spiritual Life: the same full substitution — ten
-               structured cards replace the ingested prose, folded onto one
-               metric key by RULES['faith-spiritual-life'] (plan `faithlife`).
-               Only Charlotte Christian is researched. Same present-but-empty
-               guard as the areas above. */
-            const flEntry =
-              t.slug === 'faith-spiritual-life' ? faithLifeProgram(slug, lang) : undefined
-            const flCards = flEntry ? FAITH_LIFE_CARDS.filter((c) => flEntry[c.key] != null) : []
-            const faith = flCards.length > 0 ? flEntry : undefined
-            /* Both areas share the `ls-section` look and take the school's
-               own two colors from their data file. */
-            const sectionColors = (learning ?? faith)?.colors
-            /* Read Reviews: link boxes to review sites replace the ingested
-               link list, folded onto one metric key by RULES['read-reviews'].
-               No cards (plan `readreviews`). */
-            const reviews = t.slug === 'read-reviews' ? reviewLinks(slug) : []
-            const hasReviews = reviews.length > 0
-            const cardCount = offerings
-              ? offerings.divisions.length
-              : sports
-                ? sportsCards.length
-                : arts
-                  ? artsCards.length
-                  : collegeSupport
-                    ? csCards.length
-                    : highSchoolPlacement
-                      ? hspCards.length
-                      : afterSchool
-                        ? asCards.length
-                        : summer
-                          ? suCards.length
-                          : admissions
-                            ? adCards.length
-                            : travel
-                              ? itCards.length
-                              : learning
-                              ? lsCards.length
-                              : faith
-                              ? flCards.length
-                              : clubs
-                              ? clubsCards.length + groups.length
-                              : groups.length
-            /* The prose cards this section renders: none where a structured
-               layer substitutes for the whole area, otherwise every group. */
-            const proseGroups =
-              (t.slug === 'course-offerings' && offerings) ||
-              (t.slug === 'sports' && sports) ||
-              (t.slug === 'the-arts' && arts) ||
-              (t.slug === 'college-support' && collegeSupport) ||
-              (t.slug === 'high-school-placement' && highSchoolPlacement) ||
-              (t.slug === 'after-school' && afterSchool) ||
-              (t.slug === 'summer-programs' && summer) ||
-              (t.slug === 'admissions' && admissions) ||
-              (t.slug === 'international-travel' && travel) ||
-              (t.slug === 'learning-support' && learning) ||
-              (t.slug === 'faith-spiritual-life' && faith) ||
-              (t.slug === 'read-reviews' && hasReviews)
-                ? []
-                : groups
-            /* Student Clubs leads with the Club Catalog & Overview card, ahead
-               of the 1a–1c structured cards; Academic & Competitive Clubs
-               follows them. Every other area renders its groups in order. */
-            const leadGroups = clubs ? proseGroups.filter((g) => g.metric.key === 'catalog') : []
-            const tailGroups = clubs ? proseGroups.filter((g) => g.metric.key !== 'catalog') : proseGroups
-            const renderGroup = (g: MetricGroup) => {
-              /* The Financial Aid deep-dive has a hand-structured report
-                 behind it; it replaces the prose body and always claims
-                 the full grid row rather than reflowing into columns.
-                 It attaches to the deep-dive card only — the topic also
-                 carries plain notes (tuition history, provenance) that
-                 must keep rendering as prose. */
-              const report =
-                t.slug === 'financial-aid-tuition' &&
-                g.metric.key === 'in-depth-report'
-                  ? financialAidReport(slug, lang)
-                  : undefined
-              /* The Academic & Competitive Clubs card, where the school
-                 has a structured entry, swaps its prose body for the
-                 layered club-cluster rows and leads with the verdict as
-                 its collapsed teaser. */
-              const clusters =
-                t.slug === 'student-clubs' &&
-                g.metric.key === 'academic-clubs'
-                  ? clubClusters(slug, lang)
-                  : undefined
-              /* The Club Catalog & Overview card, where the school has a
-                 structured entry, swaps its prose body for the filterable
-                 interest index and leads with the catalog verdict as its
-                 collapsed teaser. */
-              const catalog =
-                t.slug === 'student-clubs' && g.metric.key === 'catalog'
-                  ? clubCatalog(slug, lang)
-                  : undefined
-              return (
-                <details
-                  key={g.metric.key}
-                  id={cardLinkId(areaEn, metricLabel(enT, g.metric.key, g.metric.label, t.slug))}
-                  data-card={`${t.slug}:${g.metric.key}`}
-                  className={`note-card${report || clusters || catalog ? ' note-card-report' : ''}`}
-                >
-                  <summary>
-                    <span className="note-card-head">
-                      <span className="topic-title">{metricLabel(tr, g.metric.key, g.metric.label, t.slug)}</span>
-                      <span className="topic-teaser">
-                        {/* The report replaces the prose BODY, so the teaser
-                            must come from the report too — deriving it from
-                            the prose would show English under a Spanish card. */}
-                        {localizeMoneyText(report
-                          ? `${report.title} · ${report.meta}`
-                          : clusters
-                          ? clusters.verdict
-                          : catalog
-                            ? catalog.verdict
-                            : proseSummary(
-                                g.sections[0]?.text ?? '',
-                                g.metric.label,
-                                t.slug,
-                                g.sections[0]?.subtopic,
-                              ) ||
-                              /* The stored preview is raw, unparsed text: it can carry both
-                                 the research-gap framing the parser strips AND markdown
-                                 syntax, which this plain-text span would render literally
-                                 ("| Band | 2021–22 | | --- |"). Gate on the first, flatten
-                                 the second. */
-                              (previewHasGapLanguage(g.sections[0]?.preview ?? '', t.slug)
-                                ? ''
-                                : flattenMarkdown(g.sections[0]?.preview ?? '')))}
-                      </span>
-                    </span>
-                    <span className="plusmark"><PlusIcon /></span>
-                  </summary>
-                  <div className="note-card-body">
-                    {report ? (
-                      <FinancialAidReportCard report={report} />
-                    ) : clusters ? (
-                      <ClubClustersBody clusters={clusters} />
-                    ) : catalog ? (
-                      <ClubCatalogBody catalog={catalog} />
-                    ) : (
-                      /* A subtopic whose whole body is filtered out at parse
-                         time (the tuition-history provenance sections) would
-                         otherwise ship as a bare <h3> over empty space — the
-                         shape the no-empty-cards rule forbids. The heading is
-                         rendered here rather than inside ProseContent, so the
-                         emptiness has to be tested here too. */
-                      g.sections
-                        .filter(
-                          (s) =>
-                            !proseIsEmpty(
-                              s.text,
-                              metricLabel(tr, g.metric.key, g.metric.label, t.slug),
-                              t.slug,
-                              s.subtopic,
-                            ),
-                        )
-                        .map((s, i, kept) => (
-                        <article key={i} className="section-text">
-                          {kept.length > 1 &&
-                            s.subtopic !== g.metric.label &&
-                            !/deep research/i.test(s.subtopic) && (
-                              <h3 className="section-sub">{s.subtopic}</h3>
-                            )}
-                          <ProseContent
-                            text={s.text}
-                            title={metricLabel(tr, g.metric.key, g.metric.label, t.slug)}
-                            topic={t.slug}
-                            subtopic={s.subtopic}
-                          />
-                        </article>
-                      ))
-                    )}
-                  </div>
-                </details>
-              )
-            }
-            return (
-              <section
-                key={t.slug}
-                id={`topic-${t.slug}`}
-                className={`topic-section${sectionColors ? ' ls-section' : ''}`}
-                /* Learning Support takes the school's own colours (the handoff's
-                   navy + Vegas gold for Hickory Grove): --brand for ink and
-                   fills, --ls-gold for rules and badges only. Faith &
-                   Spiritual Life shares the look (plan `faithlife`). */
-                style={
-                  sectionColors
-                    ? ({ '--brand': sectionColors.brand, '--ls-gold': sectionColors.gold } as React.CSSProperties)
-                    : undefined
-                }
-              >
-                <div className="topic-section-head">
-                  <span className="glyph"><TopicGlyph slug={t.slug} /></span>
-                  <h2>{topicLabel(tr, t.slug, t.name)}</h2>
-                  {/* Local-testing-only structure signal: how many cards this
-                      research area holds ("5 topics", or "3 divisions" for
-                      Course Offerings). It counts cards we built, not anything
-                      about the school — a reader learns nothing from it and is
-                      invited into the wrong comparison — so it NEVER ships to
-                      the production site. `import.meta.env.DEV` is true only
-                      under the `vite` dev server and false in every `vite
-                      build`, including the pre-render pass (which drives the
-                      built dist/). Do not remove the DEV guard, and do not
-                      delete the `.topic-count` CSS rule or the `school.topics`
-                      / `school.divisions` keys from the ten locale catalogs —
-                      all are still live in dev. The `'…'` placeholder is part
-                      of this affordance: it only reserves the count's slot
-                      while notes load, so it goes with it. */}
-                  {import.meta.env.DEV && !hasReviews && (
-                    <span className="topic-count">
-                      {!ready
-                        ? '…'
-                        : offerings
-                          ? tr('school.divisions', { count: cardCount })
-                          : tr('school.topics', { count: cardCount })}
-                    </span>
-                  )}
-                  {/* Omitted for a PreK-8 school — it has no Compare columns
-                      to open, so the button would lead to a page it is absent
-                      from. Absence, not a disabled control. The exception is a
-                      COMPARE_K8_TOPICS topic, where a PreK-8 school that holds
-                      the area IS a column (Faith & Spiritual Life, plan
-                      `faithcompare`; Summer Programs, After School and Financial
-                      Aid & Tuition, plan `k8compare`). */}
-                  {/* Also omitted for a topic deliberately kept off Compare
-                      (COMPARE_DEFERRED_TOPICS) — the button would open a
-                      Compare page that does not list it. */}
-                  {(comparable || COMPARE_K8_TOPICS.has(t.slug)) && !COMPARE_DEFERRED_TOPICS.has(t.slug) && (
-                    <a
-                      className="btn"
-                      href={toCompare(t.slug, compareSlugsFor(t.slug))}
-                      onClick={(e) => { e.preventDefault(); navigate(toCompare(t.slug, compareSlugsFor(t.slug))) }}
-                    >
-                      {tr('school.compareOn', { topic: topicLabel(tr, t.slug, t.name) })} <ArrowIcon />
-                    </a>
-                  )}
-                </div>
-
-                {/* Renders nothing when this school × topic has no episode, so a
-                    section without one keeps exactly the layout it had before
-                    (the header's own margin-bottom is only zeroed when a strip
-                    actually follows it — see .topic-section-head:has() in the CSS). */}
-                <PodcastDeepDive
-                  variant="section"
-                  school={slug}
-                  schoolName={school.name}
-                  area={t.slug}
-                  topicLabel={topicLabel(tr, t.slug, t.name)}
-                />
-
-                {stats.length > 0 && (
-                  <div className="stat-strip">
-                    {stats.map((vm) => (
-                      <div key={vm.key} className="stat-tile">
-                        {/* localizeMoneyText, for the same reason the card bodies
-                            use it: these values are authored US-style ("$36,325",
-                            "$3.68M") and must render in the reader's convention.
-                            Without it the topic-header tiles showed "$3.68M" while
-                            the financial-aid report directly below them showed
-                            "3 683 971 $US" — one figure, one page, two shapes.
-                            This is the most visible element on every school page.
-                            Caught by the Providence Day French print-out. */}
-                        <div className="stat-tile-val">{localizeMoneyText(String(vm.values[slug]))}</div>
-                        {/* College Support tiles repeat Compare's second line — the
-                            acceptance window under a bucket fraction, the exam year
-                            under the AP rate — so the figure carries its span here
-                            too. Scoped to this area: other areas' `subs` (the
-                            annualized aftercare cost) were not asked for on tiles. */}
-                        {t.slug === 'college-support' && vm.subs?.[slug] && (
-                          <div className="stat-tile-sub">{localizeMoneyText(vm.subs[slug])}</div>
-                        )}
-                        {/* A per-school basis line, where the value alone cannot say
-                            what it buys (Latin's after-school cost, plan consistency3
-                            LAT-13). Same face as the College Support sub line, set in
-                            Claude Design. Every tile without an entry is unchanged. */}
-                        {vm.tileBasis?.[slug] && (
-                          <div className="stat-tile-sub">{localizeMoneyText(vm.tileBasis[slug])}</div>
-                        )}
-                        <div className="stat-tile-label">{vm.label}</div>
-                      </div>
-                    ))}
-                  </div>
-                )}
-
-                {/* Admissions renders its 4-tile band from the topic's OWN data
-                    rather than from VALUE_METRICS. The strip above and the
-                    Compare table's Key Stats rows are the same array filtered by
-                    topic (minus `compareOnly` rows), so adding rows there would
-                    have shipped the Compare surface the user deferred for this
-                    area (2026-08-30). Same classes, same position — visually
-                    it is the band above. */}
-                {ready && t.slug === 'admissions' && admissions && (
-                  <AdmissionsStatBand program={admissions} />
-                )}
-
-                {/* International Travel: the lead line, then its 4-tile band —
-                    from the topic's own data, for the same Compare reason as
-                    Admissions above. */}
-                {ready && t.slug === 'international-travel' && travel && (
-                  <>
-                    <InternationalTravelLead program={travel} />
-                    <InternationalTravelStatBand program={travel} />
-                  </>
-                )}
-
-                {/* Learning Support: the lead line, then its stat band — the
-                    topic's own data, off Compare like the two areas above. */}
-                {ready && t.slug === 'learning-support' && learning && (
-                  <>
-                    <LearningSupportLead program={learning} />
-                    <LearningSupportStatBand program={learning} />
-                  </>
-                )}
-
-                {/* Faith & Spiritual Life: the lead line, then its stat band —
-                    the topic's own data. The area is on Compare through its eleven
-                    Key-stats rows (plan faithcompare), but this band reads the faith
-                    module, not metricValues. */}
-                {ready && t.slug === 'faith-spiritual-life' && faith && (
-                  <>
-                    <FaithLifeLead program={faith} />
-                    <FaithLifeStatBand program={faith} />
-                  </>
-                )}
-
-                {/* Read Reviews: the boxes and the map are the whole area. */}
-                {ready && t.slug === 'read-reviews' && hasReviews && (
-                  <ReadReviews slug={slug} schoolName={school.name} />
-                )}
-
-                {!ready && <p className="loading">Loading research…</p>}
-                {/* "No readable notes" means the ingest produced no prose for
-                    this area — NOT that the area is empty. A full-substitution
-                    area renders structured cards with `groups` legitimately
-                    empty, so the message must not fire there or it contradicts
-                    the four cards directly beneath it. The other substituted
-                    areas never hit this only because they also carry ingested
-                    prose; High School Placement is the first that need not. */}
-                {ready && groups.length === 0 && !highSchoolPlacement && (
-                  <p className="empty">{tr('tables.noReadableNotes')}</p>
-                )}
-
-                {/* Course Offerings is one research file per school but three
-                    per-division cards on the page (Lower / Middle / Upper), so
-                    it replaces the metric-group loop entirely rather than
-                    swapping a single card's body. */}
-                {ready && t.slug === 'course-offerings' && offerings && (
-                  <div className="note-cards">
-                    {offerings.divisions.map((d, i) => {
-                      const titleEn = offeringsEn?.divisions[i]?.title ?? d.title
-                      return (
-                      <details
-                        key={d.title}
-                        id={cardLinkId(areaEn, titleEn)}
-                        data-card={`course-offerings:${linkName(titleEn)}`}
-                        className="note-card note-card-report"
-                      >
-                        <summary>
-                          <span className="note-card-head">
-                            <span className="course-kicker">{d.grades}</span>
-                            <span className="topic-title">{d.title}</span>
-                            <span className="topic-teaser">{localizeMoneyText(d.teaser)}</span>
-                          </span>
-                          <span className="plusmark"><PlusIcon /></span>
-                        </summary>
-                        <div className="note-card-body">
-                          <CourseOfferingsBody division={d} />
-                        </div>
-                      </details>
-                      )
-                    })}
-                  </div>
-                )}
-
-                {/* Sports: eight consolidated cards built from the structured
-                    program layer, in the fixed 1a–1h order. A school missing a
-                    card's data (no verified pro alumni, no NIL story) omits
-                    that card rather than rendering it thin. */}
-                {ready && t.slug === 'sports' && sports && (
-                  <div className="note-cards">
-                    {sportsCards.map((card) => (
-                      <details
-                        key={card.key}
-                        id={cardLinkId(areaEn, cardTitle(enT, 'sports', card.key, card.title))}
-                        data-card={`sports:${card.key}`}
-                        className="note-card note-card-report note-card-sports"
-                      >
-                        <summary>
-                          <span className="note-card-head">
-                            <span className="topic-title">{cardTitle(tr, 'sports', card.key, card.title)}</span>
-                            <span className="topic-teaser">
-                              {card.key === 'cup'
-                                ? wellsFargoCupHeadline(slug, tr)
-                                : localizeMoneyText(sports[card.key]!.headline)}
-                            </span>
-                          </span>
-                          <span className="plusmark"><PlusIcon /></span>
-                        </summary>
-                        <div className="note-card-body">
-                          <SportsCardBody slug={slug} program={sports} cardKey={card.key} />
-                        </div>
-                      </details>
-                    ))}
-                  </div>
-                )}
-
-                {/* The Arts: five consolidated cards built from the structured
-                    program layer, in the fixed 1a–1e order. Card titles adapt
-                    per school — a school outside the Blumey footprint gets
-                    "Theatre & External Recognition" rather than a card naming
-                    an award it does not compete for. */}
-                {ready && t.slug === 'the-arts' && arts && (
-                  <div className="note-cards">
-                    {artsCards.map((card) => (
-                      <details
-                        key={card.key}
-                        id={cardLinkId(areaEn, cardTitle(enT, 'the-arts', card.key, artsCardTitle(slug, card), artsOverrideSlug(slug, card.key)))}
-                        data-card={`the-arts:${card.key}`}
-                        className="note-card note-card-report note-card-arts"
-                      >
-                        <summary>
-                          <span className="note-card-head">
-                            <span className="topic-title">
-                              {cardTitle(tr, 'the-arts', card.key, artsCardTitle(slug, card), artsOverrideSlug(slug, card.key))}
-                            </span>
-                            <span className="topic-teaser">
-                              {localizeMoneyText(arts[card.key]!.headline)}
-                            </span>
-                          </span>
-                          <span className="plusmark"><PlusIcon /></span>
-                        </summary>
-                        <div className="note-card-body">
-                          <ArtsCardBody program={arts} cardKey={card.key} />
-                        </div>
-                      </details>
-                    ))}
-                  </div>
-                )}
-
-                {/* College Support: six consolidated cards built from the
-                    structured program layer, in the fixed order set by
-                    COLLEGE_SUPPORT_CARDS. The design reference labels these
-                    1a–1f for review only — the shipped cards show the topic
-                    name alone, with no letter/number prefix.
-
-                    A school with no data for a card omits it entirely rather
-                    than rendering it with placeholder content. */}
-                {ready && t.slug === 'college-support' && collegeSupport && (
-                  <div className="note-cards">
-                    {csCards.map((card) => (
-                      <details
-                        key={card.key}
-                        id={cardLinkId(areaEn, cardTitle(enT, 'college-support', card.key, card.title))}
-                        data-card={`college-support:${card.key}`}
-                        className="note-card note-card-report note-card-cs"
-                      >
-                        <summary>
-                          <span className="note-card-head">
-                            <span className="topic-title">{cardTitle(tr, 'college-support', card.key, card.title)}</span>
-                            <span className="topic-teaser">
-                              {localizeMoneyText(collegeSupport[card.key]!.headline)}
-                            </span>
-                          </span>
-                          <span className="plusmark"><PlusIcon /></span>
-                        </summary>
-                        <div className="note-card-body">
-                          <CollegeSupportCardBody
-                            program={collegeSupport}
-                            cardKey={card.key}
-                            hasLearningSupport={covered.some((c) => c.slug === 'learning-support')}
-                            schoolName={school.name}
-                          />
-                        </div>
-                      </details>
-                    ))}
-                  </div>
-                )}
-
-                {/* High School Placement: four consolidated cards built from
-                    the structured program layer, in the fixed order set by
-                    HIGH_SCHOOL_PLACEMENT_CARDS. Card titles carry no kicker
-                    line, as everywhere in this app.
-
-                    Renders only for a PreK-8 school, and only because such a
-                    school is the only one with research for this topic — see
-                    the assembly above. A school with no data for a card omits
-                    it entirely rather than rendering it with placeholder
-                    content. */}
-                {ready && t.slug === 'high-school-placement' && highSchoolPlacement && (
-                  <div className="note-cards">
-                    {hspCards.map((card) => (
-                      <details
-                        key={card.key}
-                        id={cardLinkId(areaEn, cardTitle(enT, 'high-school-placement', card.key, card.title))}
-                        data-card={`high-school-placement:${card.key}`}
-                        className="note-card note-card-report note-card-hsp"
-                      >
-                        <summary>
-                          <span className="note-card-head">
-                            <span className="topic-title">
-                              {cardTitle(tr, 'high-school-placement', card.key, card.title)}
-                            </span>
-                            <span className="topic-teaser">
-                              {localizeMoneyText(highSchoolPlacement[card.key]!.headline)}
-                            </span>
-                          </span>
-                          <span className="plusmark"><PlusIcon /></span>
-                        </summary>
-                        <div className="note-card-body">
-                          <HighSchoolPlacementCardBody
-                            program={highSchoolPlacement}
-                            cardKey={card.key}
-                          />
-                        </div>
-                      </details>
-                    ))}
-                  </div>
-                )}
-
-                {/* The school's own video of where a graduating class is headed:
-                    a coda BELOW the four-card grid, never a grid item, so it
-                    takes no card's column width or collapse behaviour. Absent
-                    field, nothing renders: a school without one ends at the grid. */}
-                {ready && t.slug === 'high-school-placement' && highSchoolPlacement?.classVideo && (
-                  <ClassVideo
-                    name={school.name}
-                    url={highSchoolPlacement.classVideo.url}
-                    classYear={highSchoolPlacement.classVideo.classYear}
-                  />
-                )}
-
-                {/* After School: four consolidated cards built from the
-                    structured program layer, in the fixed order set by
-                    AFTER_SCHOOL_CARDS. The design reference labels these 1a–1d
-                    for review only — the shipped cards show the topic name
-                    alone, with no letter/number prefix.
-
-                    A school with no data for a card omits it entirely rather
-                    than rendering it with placeholder content: Davidson Day
-                    publishes no rate of any kind, so its Cost Planner is absent
-                    rather than empty. */}
-                {ready && t.slug === 'after-school' && afterSchool && (
-                  <div className="note-cards">
-                    {asCards.map((card) => (
-                      <details
-                        key={card.key}
-                        id={cardLinkId(areaEn, cardTitle(enT, 'after-school', card.key, card.title))}
-                        data-card={`after-school:${card.key}`}
-                        className="note-card note-card-report note-card-as"
-                      >
-                        <summary>
-                          <span className="note-card-head">
-                            <span className="topic-title">{cardTitle(tr, 'after-school', card.key, card.title)}</span>
-                            <span className="topic-teaser">
-                              {localizeMoneyText(afterSchool[card.key]!.headline)}
-                            </span>
-                          </span>
-                          <span className="plusmark"><PlusIcon /></span>
-                        </summary>
-                        <div className="note-card-body">
-                          <AfterSchoolCardBody
-                            program={afterSchool}
-                            cardKey={card.key}
-                            hasSummer={covered.some((c) => c.slug === 'summer-programs')}
-                          />
-                        </div>
-                      </details>
-                    ))}
-                  </div>
-                )}
-
-                {/* Summer Programs: the photo band, then the two cards built
-                    from the structured program layer in the fixed order set by
-                    SUMMER_CARDS.
-
-                    The band renders only where real, sourced photographs of the
-                    school's summer exist, and nothing at all otherwise — see
-                    the SummerPhotoBand docstring. It sits above the cards
-                    because it is section-level context, not a card's content.
-
-                    A school with camps but no published rates omits the Cost
-                    Planner rather than rendering a planner that cannot total
-                    anything. */}
-                {ready && t.slug === 'summer-programs' && summer && (
-                  <>
-                    {summer.photos && <SummerPhotoBand photos={summer.photos} />}
-                    <div className="note-cards">
-                      {suCards.map((card) => (
-                        <details
-                          key={card.key}
-                          id={cardLinkId(areaEn, cardTitle(enT, 'summer-programs', card.key, card.title))}
-                          data-card={`summer-programs:${card.key}`}
-                          className="note-card note-card-report note-card-su"
-                        >
-                          <summary>
-                            <span className="note-card-head">
-                              <span className="topic-title">{cardTitle(tr, 'summer-programs', card.key, card.title)}</span>
-                              <span className="topic-teaser">
-                                {localizeMoneyText(summer[card.key]!.headline)}
-                              </span>
-                            </span>
-                            <span className="plusmark"><PlusIcon /></span>
-                          </summary>
-                          <div className="note-card-body">
-                            <SummerProgramsCardBody
-                              program={summer}
-                              cardKey={card.key}
-                            />
-                          </div>
-                        </details>
-                      ))}
-                    </div>
-                  </>
-                )}
-
-                {/* Admissions: one card, in its own grid like Summer Programs
-                    (Mechanism A). The substitution disjunction below empties
-                    `groups` for this topic, so the shared grid that follows
-                    renders nothing — the one-grid rule exists for Student Clubs,
-                    which MERGES structured and prose cards, and does not apply
-                    here. */}
-                {ready && t.slug === 'admissions' && admissions && (
-                  <div className="note-cards">
-                    {adCards.map((card) => (
-                      <details
-                        key={card.key}
-                        id={cardLinkId(areaEn, cardTitle(enT, 'admissions', card.key, admissionsCardTitleFor(slug, card), admissionsOverrideSlug(slug, card.key)))}
-                        data-card={`admissions:${card.key}`}
-                        className="note-card note-card-report note-card-adm"
-                      >
-                        <summary>
-                          <span className="note-card-head">
-                            <span className="topic-title">
-                              {cardTitle(tr, 'admissions', card.key, admissionsCardTitleFor(slug, card), admissionsOverrideSlug(slug, card.key))}
-                            </span>
-                            <span className="topic-teaser">
-                              {localizeMoneyText(admissions[card.key]!.headline)}
-                            </span>
-                          </span>
-                          <span className="plusmark"><PlusIcon /></span>
-                        </summary>
-                        <div className="note-card-body">
-                          <AdmissionsCardBody
-                            program={admissions}
-                            cardKey={card.key}
-                            slug={slug}
-                          />
-                        </div>
-                      </details>
-                    ))}
-                  </div>
-                )}
-
-                {/* International Travel: seven cards in the fixed order set by
-                    INTERNATIONAL_TRAVEL_CARDS, in their own grid like Admissions.
-                    Where They Go and the Verdict span the full row even when
-                    closed, as in the design; the rest sit two-up. Credential and
-                    Network carry per-school titles (TITLE_OVERRIDES). */}
-                {ready && t.slug === 'international-travel' && travel && (
-                  <div className="note-cards">
-                    {itCards.map((card) => (
-                      <details
-                        key={card.key}
-                        id={cardLinkId(areaEn, cardTitle(enT, 'international-travel', card.key, internationalTravelCardTitleFor(slug, card), travelOverrideSlug(slug, card.key)))}
-                        data-card={`international-travel:${card.key}`}
-                        className={`note-card note-card-report note-card-it${WIDE_TRAVEL_CARDS.has(card.key) ? ' note-card-wide' : ''}`}
-                      >
-                        <summary>
-                          <span className="note-card-head">
-                            <span className="topic-title">
-                              {cardTitle(tr, 'international-travel', card.key, internationalTravelCardTitleFor(slug, card), travelOverrideSlug(slug, card.key))}
-                            </span>
-                            <span className="topic-teaser">
-                              {localizeMoneyText(travel[card.key]!.headline)}
-                            </span>
-                          </span>
-                          <span className="plusmark"><PlusIcon /></span>
-                        </summary>
-                        <div className="note-card-body">
-                          <InternationalTravelCardBody
-                            program={travel}
-                            cardKey={card.key}
-                          />
-                        </div>
-                      </details>
-                    ))}
-                  </div>
-                )}
-
-                {/* Learning Support: six cards in the fixed order set by
-                    LEARNING_SUPPORT_CARDS. Testing, Eligibility, Services and Ask
-                    span the full row even when closed; Therapy and Staff sit
-                    two-up. Titles are constant chrome. */}
-                {ready && t.slug === 'learning-support' && learning && (
-                  <div className="note-cards">
-                    {lsCards.map((card) => (
-                      <details
-                        key={card.key}
-                        id={cardLinkId(areaEn, cardTitle(enT, 'learning-support', card.key, card.title))}
-                        data-card={`learning-support:${card.key}`}
-                        className={`note-card note-card-report note-card-ls${WIDE_LEARNING_CARDS.has(card.key) ? ' note-card-wide' : ''}`}
-                      >
-                        <summary>
-                          <span className="note-card-head">
-                            <span className="topic-title">
-                              {cardTitle(tr, 'learning-support', card.key, card.title)}
-                            </span>
-                            <span className="topic-teaser">
-                              {localizeMoneyText(learning[card.key]!.headline)}
-                            </span>
-                          </span>
-                          <span className="plusmark"><PlusIcon /></span>
-                        </summary>
-                        <div className="note-card-body">
-                          <LearningSupportCardBody program={learning} cardKey={card.key} schoolName={school.name} />
-                        </div>
-                      </details>
-                    ))}
-                  </div>
-                )}
-
-                {/* Faith & Spiritual Life: ten cards in the fixed order set by
-                    FAITH_LIFE_CARDS. Service and Staff sit two-up; the rest
-                    span the full row. Titles are constant chrome. */}
-                {ready && t.slug === 'faith-spiritual-life' && faith && (
-                  <div className="note-cards">
-                    {flCards.map((card) => (
-                      <details
-                        key={card.key}
-                        id={cardLinkId(areaEn, cardTitle(enT, 'faith-spiritual-life', card.key, card.title))}
-                        data-card={`faith-spiritual-life:${card.key}`}
-                        className={`note-card note-card-report note-card-ls${WIDE_FAITH_CARDS.has(card.key) ? ' note-card-wide' : ''}`}
-                      >
-                        <summary>
-                          <span className="note-card-head">
-                            <span className="topic-title">
-                              {cardTitle(tr, 'faith-spiritual-life', card.key, card.title)}
-                            </span>
-                            <span className="topic-teaser">
-                              {localizeMoneyText(faith[card.key]!.headline)}
-                            </span>
-                          </span>
-                          <span className="plusmark"><PlusIcon /></span>
-                        </summary>
-                        <div className="note-card-body">
-                          <FaithLifeCardBody program={faith} cardKey={card.key} schoolName={school.name} />
-                        </div>
-                      </details>
-                    ))}
-                  </div>
-                )}
-
-                <div className="note-cards">
-                  {/* Student Clubs: the Club Catalog & Overview card first,
-                      then the three redesigned cards in the fixed 1a–1c order,
-                      then Academic & Competitive Clubs. Cards a school has no
-                      data for are absent from clubsCards and simply do not
-                      render.
-
-                      All of these render INSIDE the shared .note-cards grid
-                      rather than in a grid of their own: two adjacent grids each
-                      start their own rows, so the prose cards could not see the
-                      structured cards' row heights and collided with the tallest
-                      of them. One grid means all five cards flow as siblings. */}
-                  {leadGroups.map(renderGroup)}
-                  {ready &&
-                    t.slug === 'student-clubs' &&
-                    clubs &&
-                    clubsCards.map((card) => (
-                      <details
-                        key={card.key}
-                        id={cardLinkId(areaEn, cardTitle(enT, 'student-clubs', card.key, clubsCardTitle(slug, card), clubsOverrideSlug(slug, card.key)))}
-                        data-card={`student-clubs:${card.key}`}
-                        className="note-card note-card-report note-card-clubs"
-                      >
-                        <summary>
-                          <span className="note-card-head">
-                            <span className="topic-title">
-                              {cardTitle(tr, 'student-clubs', card.key, clubsCardTitle(slug, card), clubsOverrideSlug(slug, card.key))}
-                            </span>
-                            <span className="topic-teaser">
-                              {localizeMoneyText(clubs[card.key]!.headline)}
-                            </span>
-                          </span>
-                          <span className="plusmark"><PlusIcon /></span>
-                        </summary>
-                        <div className="note-card-body">
-                          <ClubsCardBody program={clubs} cardKey={card.key} />
-                        </div>
-                      </details>
-                    ))}
-                  {tailGroups.map(renderGroup)}
-                </div>
-              </section>
-            )
-          })}
+          {researchTopics.map(renderTopic)}
         </main>
       </div>
 

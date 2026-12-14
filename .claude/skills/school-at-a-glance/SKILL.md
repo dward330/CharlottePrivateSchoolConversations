@@ -7,7 +7,8 @@ description: >
   refuses a school that is not in the app. Reads every page that carries basic facts (in
   Claude in Chrome, since most roster sites block scripted fetches), records every fact a
   parent could check, re-verifies what the cards would print, scores a go / no-go and
-  hands off to /plan. The first run (Charlotte Country Day) builds the area itself. The
+  hands off to /plan. The area is built (Charlotte Country Day first, plan
+  addschoolglanceccd, 2026-12-14), so each run adds one school to it. The
   user gave STANDING approval (2026-12-14) to add different or more data points per school:
   the skill adds whatever the school publishes, never just the design's cells. Use when the
   user types /school-at-a-glance, or asks to "add School at a Glance for <school>", "do the
@@ -62,9 +63,38 @@ then the "Research areas" label and the other areas. It is never listed first un
 area everywhere else (card links, translations, meta descriptions, Compare). The user
 waived a new design drawing for this listing change ("no need to redraw design").
 
-The first build owns that work: the section, the side rail, the area chips, card deep links
-(`#school-at-a-glance/<card>`), `openFromHash` and the page-view guard must all still hold.
-A later school needs nothing for this.
+The first build did that work (plan `addschoolglanceccd`, 2026-12-14): the section renders
+through `renderTopic` in `src/pages/SchoolDetail.tsx` between `<WelcomeVideo>` and
+`<LatestNews>`, and both tables of contents list it from `glanceTopic`. A later school needs
+nothing for this.
+
+## ⭐ Layout and order (user, 2026-12-14, at Country Day's build)
+
+Settled while the user reviewed the first section. The first two are built into the
+component, so a later school gets them with no plan step; the third is how a plan drafts
+every grid card.
+
+- **Closed, the six content cards sit two to a row** (Size | Faculty, Families Who Stay |
+  Accreditation & Leadership, Finances | History) and **Ask the School spans the row**
+  (`WIDE_GLANCE_CARDS`). An open card always spans the row, and a phone shows one column.
+- **A long entries card scrolls in place.** An Accreditation & Leadership or History card
+  with more than six entries renders in Learning Support's scroll box under a count caption
+  ("39 entries. Scroll the list to see them all."), in a window 30% shorter than that box's
+  own, and prints in full. **So never trim a school's history, heads of school or leadership
+  list to keep a card short:** carry every milestone the school marks; the scroll handles
+  length.
+- **Related cells sit side by side.** Order each grid card's cells so a figure sits next to
+  the one it qualifies or splits: the annual fund's share of the budget right after the
+  annual fund (the user moved Country Day's), the Upper School ratio after the school-wide
+  ratio, a division's NOT STATED cell after the division figure that is published. Draft
+  the order in the plan; reordering cells is data, never a design step.
+- **Ask the School asks what a parent would ask on a tour.** Class size, who teaches, how
+  long teachers stay, who comes back, enrollment by division: questions about the child's
+  experience. Leave out administrative ones even when the pages leave them open: an
+  accreditation's renewal date, whether an annual report is published, how a profile
+  defines a term, a figure two pages give one apart. The user cut exactly those four from
+  Country Day's card (2026-12-14). A gap like an unpublished annual report still shows as
+  its NOT STATED cell.
 
 ## Hard constraints
 
@@ -112,11 +142,10 @@ A later school needs nothing for this.
    adding the school is `/add-school`'s job; say so and stop.
 2. **Confirm the school by name and city** on its own pages. Same-name schools exist in
    other states (Trinity Episcopal in Richmond is a high school).
-3. **Pick the mode:**
-   - **First school**: no `src/data/schoolGlance*` module exists yet. The plan builds the
-     area. Charlotte Country Day is the first school (the design was drawn from it, from
-     pages read 2026-12-14). Re-read every page anyway.
-   - **Next school**: the area exists. Read its live contract in Step 1.
+3. **The mode is next-school.** The area is built: `src/data/schoolGlance.ts` exists, with
+   Charlotte Country Day first (plan `addschoolglanceccd`, 2026-12-14). Read its live
+   contract in Step 1. (First-school mode, which built the area when no
+   `src/data/schoolGlance*` module existed, is kept in Step 8 as history.)
 4. **A brand-new school** comes through `/add-school`, whose plan brief carries this
    skill's method for the section (once the area exists). Run this skill on its own for a
    school already in the app.
@@ -127,11 +156,14 @@ A later school needs nothing for this.
 
 Read these every run. Never list cards, fields or keys from memory.
 
-- The area's data module and README under `src/data/` (the card registry, the types and
-  the data rules the first plan wrote).
-- **Every shipped school's data file** for the area. Note each one's card count and cell
-  count; Step 5 needs them.
-- `src/locales/en.json` → `cards.school-at-a-glance.*` and the area's chrome keys.
+- `src/data/schoolGlance.ts` (the card registry `SCHOOL_GLANCE_CARDS`, the types, the icon
+  and word vocabularies `GlanceIcon` / `GlanceWord`) and `src/data/schoolGlance/README.md`
+  (the data rules, the legend rule, the standing approval).
+- **Every shipped school's data file**, `src/data/schoolGlance/<slug>.ts`. Note each one's
+  card count and cell count; Step 5 needs them.
+- `src/locales/en.json` → `cards["school-at-a-glance.*"]` (card titles) and `glance.*` (word
+  chips `glance.code.*`, the NOT STATED legend, the as-of line). A new word chip or icon is a
+  design change, plus a chrome key in all ten catalogs.
 - `.claude/docs/DATA-SCHEMA.md` for the area's section and any Compare rows, **including the
   data points each shipped school carries in each card.** A data point another school already
   carries is a prompt to look for it here (and a sign of what the label should be).
@@ -185,7 +217,10 @@ Write `source-material/school-at-a-glance/<slug>/<School> - School at a Glance -
 - **"Stated two ways"**: every figure the school prints differently on two of its pages
   (Charlotte Prep: 440, 425 and "around 400" students; Covenant Day: 1,030 and "more than
   1,050"; Cannon: "a dozen" and "14" bus routes). The live page that is most current wins,
-  and the disagreement becomes an Ask the School question and a dev-only `verify` note;
+  and the disagreement becomes a dev-only `verify` note, plus an Ask the School question
+  **only when the gap would matter to a parent**. A trivial one stays a `verify` note alone
+  (user, 2026-12-14: Country Day's 1,745 against 1,746 students, "its only off by 1 person
+  count");
 - **"Not found"** per theme, with the pages checked;
 - **LEADs** (prior-year documents, snippets, flipbooks that would not read), marked not
   to be printed;
@@ -237,7 +272,7 @@ that confirms the gaps is a useful result. Never soften a no-go.
 - **Proceed?** Show the GO / NO-GO with the table, and list every data point added beyond
   the design (no approval needed, but the user sees what is coming).
 - **Figures stated two ways** where neither page is clearly more current: which to print.
-- **First school only:** the open questions in Step 8's first-build list.
+- *(First school only, done 2026-12-14: the open questions in Step 8's first-build list.)*
 
 Do not ask whether to add a data point. The user already said yes.
 
@@ -287,13 +322,18 @@ it (the review-bug rule in `CLAUDE.md`), and say so explicitly if it does not.
 **Next-school plans must say:** two-phase (English first, then every locale in
 `PROSE_TRANSLATED`); Phase 1 writes the school's data file and registers it, ingests the
 research, adds the school's Compare cells if the area is on Compare, and adds no component
-or CSS unless Step 7 drew a new shape; Phase 2 splices the school into the work files and
+or CSS unless Step 7 drew a new shape; each grid card's cells are drafted in the order the
+*Layout and order* section above sets (related figures side by side), and long history and
+leadership lists are carried whole (they scroll); Phase 2 splices the school into the work files and
 never re-extracts the topic, and re-captures the design project's section page (and
 *Home*, whose area counts move). Verification: `npx tsc -b`, `npm run build`, the
 plain-language check, a name check, real Chrome at 1280 light, 1280 dark and 390 with
 every card open, and `audit:mobile` for the school.
 
-**The first-build plan (Charlotte Country Day) must also cover:**
+**The first-build plan (Charlotte Country Day) had to cover the list below. DONE: plan
+`addschoolglanceccd` (2026-12-14) built all of it; the user decided the area counts toward
+the `/add-school` floor now and stays off Compare until its own plan. Kept as history, and
+as the checklist for anyone rebuilding the area.**
 
 - **The area itself:** topic slug `school-at-a-glance`, display name "School at a Glance",
   the card registry (`size`, `faculty`, `stay`, `governance`, `finances`, `history`, `ask`,

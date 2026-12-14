@@ -127,6 +127,17 @@ const RULES: Record<string, Rule[]> = {
       label: 'Faith & Spiritual Life Research (2026)',
     },
   ],
+  // School at a Glance renders as seven structured cards driven by
+  // data/schoolGlance.ts (plan `addschoolglanceccd`, 2026-12-14) — the same full
+  // substitution as Faith & Spiritual Life. Every slice of the research folds
+  // onto one key.
+  'school-at-a-glance': [
+    {
+      match: /.*/,
+      key: 'redesign-research',
+      label: 'School at a Glance Research (2026)',
+    },
+  ],
   // Read Reviews renders as link boxes driven by data/reviewSites.ts, never as
   // prose cards (plan `readreviews`, 2026-11-25) — the same full substitution
   // as Learning Support. Every slice of the research folds onto one key.
@@ -391,6 +402,11 @@ const RULES: Record<string, Rule[]> = {
 // listed fall to the end in manifest order (alphabetical). Edit this to reorder the
 // top-level sections without touching source-material folder names.
 const TOPIC_ORDER: string[] = [
+  // First (plan `addschoolglanceccd`, user 2026-12-14): School at a Glance sits
+  // after the Welcome Video and before Latest News, the one research area above
+  // the news, and it heads the top group of both tables of contents. Putting it
+  // first here keeps `covered` in page order.
+  'school-at-a-glance',
   'admissions',
   'course-offerings',
   // Placed directly after Course Offerings at the user's request (2026-10-11).

@@ -37,6 +37,7 @@ TOPIC_NAMES = {
     "learning-support": "Learning Support & Student Services",
     "read-reviews": "Read Reviews",
     "faith-spiritual-life": "Faith & Spiritual Life",
+    "school-at-a-glance": "School at a Glance",
 }
 SCHOOL_NAMES = {
     "cannon": "Cannon School",

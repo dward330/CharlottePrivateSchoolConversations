@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-07",
+  "generated": "2026-12-14",
   "description": "Charlotte private-school research manifest. Topics x schools x documents.",
   "schools": [
     {
@@ -95,6 +95,10 @@
     {
       "slug": "read-reviews",
       "name": "Read Reviews"
+    },
+    {
+      "slug": "school-at-a-glance",
+      "name": "School at a Glance"
     },
     {
       "slug": "sports",
@@ -562,6 +566,11 @@
     {
       "topic_slug": "read-reviews",
       "school_slug": "trinity-episcopal",
+      "doc_count": 1
+    },
+    {
+      "topic_slug": "school-at-a-glance",
+      "school_slug": "charlotte-country-day",
       "doc_count": 1
     },
     {
@@ -6879,6 +6888,16 @@
       "subtopic": "Second Pass Gap Research",
       "source_file": "source-material/faith-spiritual-life/trinity-episcopal/Trinity Episcopal School - Faith and Spiritual Life - Second Pass Gap Research.md",
       "note_file": ".claude/docs/faith-spiritual-life/trinity-episcopal.md",
+      "type": "md"
+    },
+    {
+      "school_slug": "charlotte-country-day",
+      "school": "Charlotte Country Day School",
+      "topic_slug": "school-at-a-glance",
+      "topic": "School at a Glance",
+      "subtopic": "Official Site Research",
+      "source_file": "source-material/school-at-a-glance/charlotte-country-day/Charlotte Country Day - School at a Glance - Official Site Research.md",
+      "note_file": ".claude/docs/school-at-a-glance/charlotte-country-day.md",
       "type": "md"
     }
   ]
