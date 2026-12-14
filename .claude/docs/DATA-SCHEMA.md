@@ -1347,8 +1347,8 @@ drawn in the design project first. Read the tables below to see what each school
 
 **A gap is a `notStated` cell, never a blank.** It renders a dashed NOT STATED chip in
 place of the figure. A cell has exactly one of `value` or `status: 'notStated'`
-(`GlanceCell`). The NOT STATED legend renders once, at the top of the first card in
-registry order that holds a gap.
+(`GlanceCell`). The NOT STATED legend renders at the top of every card that holds a gap
+(user, 2026-12-14): each card opens on its own, so no chip sits unexplained.
 
 **Layout and order (user, 2026-12-14).** Closed, the six content cards sit two to a row and
 Ask the School spans the row (`WIDE_GLANCE_CARDS`). An Accreditation & Leadership or History

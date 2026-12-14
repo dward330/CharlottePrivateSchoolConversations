@@ -98,8 +98,10 @@ list to keep a card short: a long one scrolls.
 ## The NOT STATED legend
 
 The legend ("NOT STATED — not found on the school's site — not the same as not true")
-renders **once**, at the top of the first card in registry order that holds a
-`notStated` cell. A school with no gap shows no legend.
+renders at the top of **every card that holds a `notStated` cell** (user, 2026-12-14). Each
+card opens on its own, so a reader who opens only one card must never meet a chip with
+nothing explaining it. A card with no gap shows no legend. (The approved design drew it once,
+on the first card; that changed at the English review.)
 
 ## Rules
 

@@ -83,6 +83,8 @@ every grid card.
   own, and prints in full. **So never trim a school's history, heads of school or leadership
   list to keep a card short:** carry every milestone the school marks; the scroll handles
   length.
+- **Every card with a NOT STATED chip carries the legend** that explains it. Built in: a card
+  shows it whenever one of its cells is a gap (the first design showed it once).
 - **Related cells sit side by side.** Order each grid card's cells so a figure sits next to
   the one it qualifies or splits: the annual fund's share of the budget right after the
   annual fund (the user moved Country Day's), the Upper School ratio after the school-wide

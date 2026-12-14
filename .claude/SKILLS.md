@@ -711,8 +711,9 @@ there is no deep-research prompt: the skill reads the school's pages itself.
 > than six entries scrolls in place (a window 30% shorter than Learning Support's staff
 > list) and prints in full, so a plan **never trims** a school's history or leadership
 > list. Within a grid card, related cells sit side by side (the annual fund's share of the
-> budget right after the annual fund). The first two are built in; the third is drafted
-> in each plan.
+> budget right after the annual fund). Every card with a NOT STATED chip carries the
+> legend that explains it. The layout, scroll and legend rules are built in; the cell order
+> is drafted in each plan.
 
 > **🔑 Most roster sites need Chrome.** Nine of thirteen (every Finalsite school) answer a
 > scripted fetch with a Cloudflare challenge, so fetch agents come back empty. Read

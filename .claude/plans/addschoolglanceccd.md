@@ -862,6 +862,10 @@ change was drawn in the design project first (`School at a Glance Section`, vers
   question ("its only off by 1 person count"), the profile's definition of an international
   student, the accreditation renewal dates, and whether the school publishes an annual report.
   Six remain. The 1,745 / 1,746 difference stays a dev-only `verify` note.
+- The NOT STATED legend renders at the top of **every** card that holds a gap, not once on
+  the first one as Decisions said: each card opens on its own ("I see it missing on the
+  Families who stay card"). Four cards carry it for Country Day. Designed first (version
+  `1797242011-1dff`). The `legendCard` lookup was removed.
 - The first card is retitled **"Students & Campus"** (was "Size & Class Size": "I dont like
   that we have size twice"). The key stays `size`; the link is
   `#school-at-a-glance/students-and-campus`. The old name never reached `main` or the live

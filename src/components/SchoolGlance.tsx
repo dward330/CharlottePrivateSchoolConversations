@@ -13,8 +13,9 @@
 // Three display rules are load-bearing:
 //  - A NOT STATED chip is ALWAYS rendered in place of a figure the school's
 //    pages do not state. A blank would read as "not true" or "zero".
-//  - The NOT STATED legend renders ONCE, at the top of the first card (in
-//    registry order) that holds a gap cell, as the design shows it.
+//  - The NOT STATED legend renders at the top of EVERY card that holds a gap
+//    cell (user, 2026-12-14): each card opens on its own, so a chip must never
+//    sit in a card with nothing explaining it.
 //  - `verify` notes are research bookkeeping: dev server only.
 //
 // Every cell, entry, group and question is data (the standing approval of
@@ -27,7 +28,6 @@ import { localizeMoneyText } from '../lib/format.ts'
 import { SHOW_TO_VERIFY } from '../lib/toVerify.ts'
 import { SourceRow } from './SourceRow.tsx'
 import {
-  SCHOOL_GLANCE_CARDS,
   type GlanceAskCard,
   type GlanceChip,
   type GlanceEntriesCard,
@@ -171,7 +171,7 @@ function NotStatedChip() {
   )
 }
 
-/** The legend for the NOT STATED chip, rendered once per section. */
+/** The legend for the NOT STATED chip, at the top of every card that holds one. */
 function Legend() {
   const { t } = useTranslation()
   return (
@@ -237,10 +237,10 @@ function StatStrip({ stats }: { stats: GlanceStat[] }) {
 /* ----------------------------------------------------------------- cards -- */
 
 /** Size, Faculty, Families Who Stay and Finances: a grid of figure cells. */
-function GridBody({ data, legend }: { data: GlanceGridCard; legend: boolean }) {
+function GridBody({ data }: { data: GlanceGridCard }) {
   return (
     <div className="ls-body">
-      {legend && <Legend />}
+      {data.cells.some((c) => c.status === 'notStated') && <Legend />}
       <div className="ls-grid ls-grid-eligibility">
         {data.cells.map((c, i) => (
           <div key={i} className="ls-cell">
@@ -351,19 +351,6 @@ export function SchoolGlanceStatBand({ program }: { program: SchoolGlanceProgram
 
 /* ------------------------------------------------------------- dispatcher -- */
 
-/** The cards drawn as a grid of figure cells: the only ones that can hold a gap. */
-const GRID_KEYS = ['size', 'faculty', 'stay', 'finances'] as const
-type GridKey = (typeof GRID_KEYS)[number]
-const isGridKey = (k: SchoolGlanceCardKey): k is GridKey =>
-  (GRID_KEYS as readonly SchoolGlanceCardKey[]).includes(k)
-
-/** The first card, in registry order, that holds a NOT STATED cell: it carries the legend. */
-function legendCard(program: SchoolGlanceProgram): SchoolGlanceCardKey | undefined {
-  return SCHOOL_GLANCE_CARDS.map((c) => c.key)
-    .filter(isGridKey)
-    .find((k) => program[k]?.cells.some((c) => c.status === 'notStated'))
-}
-
 /** Maps a card key to its body renderer — explicit dispatch, as elsewhere. */
 export function SchoolGlanceCardBody({
   program,
@@ -374,18 +361,17 @@ export function SchoolGlanceCardBody({
   /** Kept for parity with the other areas' dispatchers; no card mails the school. */
   schoolName?: string
 }) {
-  const legend = legendCard(program) === cardKey
   switch (cardKey) {
     case 'size':
-      return <GridBody data={program.size!} legend={legend} />
+      return <GridBody data={program.size!} />
     case 'faculty':
-      return <GridBody data={program.faculty!} legend={legend} />
+      return <GridBody data={program.faculty!} />
     case 'stay':
-      return <GridBody data={program.stay!} legend={legend} />
+      return <GridBody data={program.stay!} />
     case 'governance':
       return <EntriesBody data={program.governance!} />
     case 'finances':
-      return <GridBody data={program.finances!} legend={legend} />
+      return <GridBody data={program.finances!} />
     case 'history':
       return <EntriesBody data={program.history!} />
     case 'ask':
