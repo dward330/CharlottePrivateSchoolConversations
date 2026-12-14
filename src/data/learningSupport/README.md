@@ -24,8 +24,9 @@ The section renders on a school's page only when **both** exist:
   official school page or a PDF it links states. Third-party listings are not used.
 - **Every card that shows code chips carries their legend** (Services at a Glance, Testing
   & Evaluation, and Therapy & Related Services since 2026-12-14, user): each card opens on
-  its own, so its chips must not depend on another card's key. Testing and Therapy list only
-  the codes they use; the component does this, so a school's data needs nothing.
+  its own, so its chips must not depend on another card's key. Each card's legend lists only
+  the codes its own rows use, REQUIRED included; the component does this, so a school's data
+  needs nothing.
 - **A gap is shown, never blank.** An unmentioned service carries `code: 'NS'` and
   renders a dashed NOT STATED chip. A blank reads as "not offered", and that is a
   different claim, one the research cannot support.

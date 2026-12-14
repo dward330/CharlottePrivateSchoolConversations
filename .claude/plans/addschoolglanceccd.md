@@ -868,14 +868,18 @@ change was drawn in the design project first (`School at a Glance Section`, vers
   `1797242011-1dff`). The `legendCard` lookup was removed.
 - **Outside this plan's scope, at the user's request (2026-12-14):** a scan of every card on
   every school page for chips a legend explains, in a card with no legend of its own, found
-  one more case: Learning Support's *Therapy & Related Services* card at all six schools that
+  Learning Support's *Therapy & Related Services* card at all six schools that
   hold the area (IH · FEE, RF and NOT STATED chips, explained only on the Testing and Services
   cards). Therapy now shows the legend for the codes it uses, under its intro note
   (`LearningSupport.tsx`, the shared `LEGEND_ORDER`), and `CodeLegend` renders nothing when it
   has no codes. The wording is the existing `learning.legend.*` keys, already in all ten
   catalogs, so Phase 2 gains nothing. Designed first on *Learning Support Section Redesign*
   (version `1797242349-a809`), which is re-captured with this plan. Recorded in
-  `src/data/learningSupport/README.md`.
+  `src/data/learningSupport/README.md`. Review pass 2 then found a case the scan could not see
+  (it checked that a card had a legend, not that the legend covered every chip): *Services at
+  a Glance* used a fixed IH / IH · FEE / RF / NOT STATED key, so a REQUIRED row went
+  unexplained at Country Day and Charlotte Catholic. Its legend is now built from the codes
+  its rows use, like Testing and Therapy (designed first, version `1797243271-058a`).
 - The first card is retitled **"Students & Campus"** (was "Size & Class Size": "I dont like
   that we have size twice"). The key stays `size`; the link is
   `#school-at-a-glance/students-and-campus`. The old name never reached `main` or the live
@@ -927,7 +931,8 @@ change was drawn in the design project first (`School at a Glance Section`, vers
   `GlanceChip`), which no reader handled before. §3's intro count is computed
   (`${STRUCTURED.length}`) in place of the stale hard-coded "Six".
 - `ingest-source-material/SKILL.md` names no full-substitution area anywhere, so the area went
-  into a new paragraph in its §1 (unmatched subtopics), listing all four catch-all areas.
+  into a new paragraph in its §1 (unmatched subtopics), listing every catch-all area (seven,
+  Admissions among them, after the two review passes).
 - `data_dependents.json`: no College Support trigger entry existed, so a new `college-support`
   entry names the glance cells that restate it.
 - Design re-capture: the section was captured unfolded (`--cap 200000`), so every History entry

@@ -70,9 +70,9 @@ nothing for this.
 
 ## ⭐ Layout and order (user, 2026-12-14, at Country Day's build)
 
-Settled while the user reviewed the first section. The first two are built into the
-component, so a later school gets them with no plan step; the third is how a plan drafts
-every grid card.
+Settled while the user reviewed the first section. The two-up layout, the scroll box and
+the legend are built into the component, so a later school gets them with no plan step; the
+cell order and the Ask the School questions are drafted in each plan.
 
 - **Closed, the six content cards sit two to a row** (Students & Campus | Faculty, Families Who Stay |
   Accreditation & Leadership, Finances | History) and **Ask the School spans the row**
@@ -161,7 +161,7 @@ every grid card.
    contract in Step 1. (First-school mode, which built the area when no
    `src/data/schoolGlance*` module existed, is kept in Step 8 as history.)
 4. **A brand-new school** comes through `/add-school`, whose plan brief carries this
-   skill's method for the section (once the area exists). Run this skill on its own for a
+   skill's method for the section. Run this skill on its own for a
    school already in the app.
 5. If the school already holds the area, say so and ask whether this is a refresh. If
    `.claude/plans/INDEX.md` already has a plan for it, say so.

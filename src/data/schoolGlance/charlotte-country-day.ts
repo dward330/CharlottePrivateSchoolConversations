@@ -299,7 +299,7 @@ export const charlotteCountryDay: SchoolGlanceProgram = {
         icon: 'heart',
         title: 'Annual fund, 2025–26',
         value: '$3.1 million',
-        text: 'Raised “for the Country Day Fund in 2025-26, our top fundraising priority.” An annual fund is the money a school raises in gifts each year.',
+        text: 'Raised “for the Country Day Fund in 2025-26, our top fundraising priority.” An annual fund collects gifts each year toward the school’s day-to-day costs.',
       },
       {
         icon: 'bars',
