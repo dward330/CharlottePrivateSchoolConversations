@@ -632,6 +632,22 @@ The brief must carry, explicitly:
   `REVIEW_AUDIENCE` (who wrote its reviews, counted from the site's reviewer labels and
   recorded as `<site>: <audience>`). A link that cannot be confirmed is left out.
   See "Review links" in §5 of `DATA-SCHEMA.md`.
+- **Its School at a Glance section, once that area exists** (`school-at-a-glance` in §1 of
+  `DATA-SCHEMA.md`; designed 2026-12-14, first built for Charlotte Country Day). Before the
+  first build ships, skip this bullet. After it, **every new school gets the section, K–8
+  included.** Score it in the coverage table like any area, then tell `/plan` that
+  `/implement` researches and builds it with
+  [`/school-at-a-glance`](../school-at-a-glance/SKILL.md)'s method:
+  - read the school's site in Claude in Chrome;
+  - record every basic fact the school publishes, never just the design's cells (the user's
+    standing approval, 2026-12-14);
+  - show NOT STATED chips for gaps;
+  - apply that skill's GO bar;
+  - draw any new card shape in the design project first;
+  - regenerate `DATA-SCHEMA.md`.
+
+  Whether the area counts toward the floor is whatever its first build decided; read
+  `FLOOR_EXCLUDED_AREAS` in `scripts/coverage_floor.mjs`, never this line.
 
 Then make sure the plan `/plan` writes carries these, since they are the parts a fresh
 implementing window would otherwise get wrong:

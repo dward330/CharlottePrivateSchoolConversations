@@ -73,7 +73,7 @@ choice, the design and the `/plan` to the user).
 
 **Assess a candidate school, then hand off to `/plan`.**
 
-`.claude/skills/add-school/SKILL.md` · added 2026-08-15 · updated 2026-12-08 (every new high school, and a K–8 school that holds Admissions, owes its nineteen Admissions Compare cells in the brief, from its own pages, recorded in `source-material/admissions/_compare/` when it has no Admissions area; `check:admrows` fails the build until they exist; the rows are out of the floor; Admissions is the fifth `COMPARE_K8_TOPICS`; plan `admissionscompare`; 2026-12-06: a K–8 school is also a Compare column on Summer Programs, After School and Financial Aid & Tuition and owes those cells in the brief, never as gate criteria; a 9–12 school sets `hasLowerGrades: false`; plan `k8compare`; 2026-11-30: the eleven Faith & Spiritual Life Compare rows are out of the floor, and a K–8 faith school is a Compare column on that topic; plan `faithcompare`; earlier, 2026-11-25: brief carries the three Read Reviews links, says how each site is checked, and asks for each box's reviewer audience)
+`.claude/skills/add-school/SKILL.md` · added 2026-08-15 · updated 2026-12-14 (every new school also gets School at a Glance once that area exists, researched with `/school-at-a-glance`'s method; previously updated 2026-12-08) (every new high school, and a K–8 school that holds Admissions, owes its nineteen Admissions Compare cells in the brief, from its own pages, recorded in `source-material/admissions/_compare/` when it has no Admissions area; `check:admrows` fails the build until they exist; the rows are out of the floor; Admissions is the fifth `COMPARE_K8_TOPICS`; plan `admissionscompare`; 2026-12-06: a K–8 school is also a Compare column on Summer Programs, After School and Financial Aid & Tuition and owes those cells in the brief, never as gate criteria; a 9–12 school sets `hasLowerGrades: false`; plan `k8compare`; 2026-11-30: the eleven Faith & Spiritual Life Compare rows are out of the floor, and a K–8 faith school is a Compare column on that topic; plan `faithcompare`; earlier, 2026-11-25: brief carries the three Read Reviews links, says how each site is checked, and asks for each box's reviewer audience)
 
 Answers one question before any work starts: **can this school actually be populated
 against the schema the app already has?** A school with a thin public footprint yields a
@@ -671,7 +671,7 @@ to a school that is not faith-based.
 stays, accreditation and leadership, finances, history), decide whether they make a
 healthy School at a Glance section, and hand a GO to `/plan`. The first run builds the area.**
 
-`.claude/skills/school-at-a-glance/SKILL.md` · added 2026-12-14 · updated 2026-12-14 (the table of contents lists it in the top group, between Welcome Video and Latest News)
+`.claude/skills/school-at-a-glance/SKILL.md` · added 2026-12-14 · updated 2026-12-14 (every plan regenerates DATA-SCHEMA.md and checks the school and its extra data points appear in it; the first build teaches the generator to list each card's data points per school; earlier the same day: the table of contents lists it in the top group, between Welcome Video and Latest News)
 
 Picked from `/research-area-ideas` (2026-12-14, the top-ranked idea, 12 of 13 schools) and
 designed first: the design project page *School at a Glance Section*, drawn from Charlotte
@@ -716,6 +716,12 @@ there is no deep-research prompt: the skill reads the school's pages itself.
 > **🚫 No comparisons, no student names.** A school's own "largest endowment in NC" or
 > "first NC school to offer the IB" is printed without the comparison. A history milestone
 > that names a former student is left out.
+
+> **🗂️ The data schema stays current.** Every plan runs `npm run schema` and `check:schema`
+> and confirms the school and every data point added beyond the design appear in
+> `DATA-SCHEMA.md`. The first build makes the generator list each card's data points per
+> school, so `/add-school` and the next run can see what other schools carry. A review bug
+> triggers the schema-doc check.
 
 > **📏 GO bar:** enrollment or a ratio published, an accreditor named, four cards with a
 > published figure, and (once schools have shipped) 60% of the thinnest shipped school's

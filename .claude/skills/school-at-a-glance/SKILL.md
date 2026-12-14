@@ -117,7 +117,10 @@ A later school needs nothing for this.
      area. Charlotte Country Day is the first school (the design was drawn from it, from
      pages read 2026-12-14). Re-read every page anyway.
    - **Next school**: the area exists. Read its live contract in Step 1.
-4. If the school already holds the area, say so and ask whether this is a refresh. If
+4. **A brand-new school** comes through `/add-school`, whose plan brief carries this
+   skill's method for the section (once the area exists). Run this skill on its own for a
+   school already in the app.
+5. If the school already holds the area, say so and ask whether this is a refresh. If
    `.claude/plans/INDEX.md` already has a plan for it, say so.
 
 ## Step 1 — read the live contract (next-school mode)
@@ -129,7 +132,9 @@ Read these every run. Never list cards, fields or keys from memory.
 - **Every shipped school's data file** for the area. Note each one's card count and cell
   count; Step 5 needs them.
 - `src/locales/en.json` → `cards.school-at-a-glance.*` and the area's chrome keys.
-- `.claude/docs/DATA-SCHEMA.md` for the area's section and any Compare rows.
+- `.claude/docs/DATA-SCHEMA.md` for the area's section and any Compare rows, **including the
+  data points each shipped school carries in each card.** A data point another school already
+  carries is a prompt to look for it here (and a sign of what the label should be).
 - The design project page above, and any school variant page beside it.
 
 ## Step 2 — read the school's site
@@ -270,6 +275,15 @@ Invoke the `plan` skill with a brief carrying everything a fresh window needs:
 - the user's decisions from Step 6, quoted with their date;
 - the hard constraints above.
 
+**Every plan, first or next school, must keep the data schema current.** `DATA-SCHEMA.md`
+is generated, never hand-edited. The plan runs `npm run schema` after the data lands, then
+`npm run check:schema` (also inside `npm run build`), and checks that the regenerated doc
+shows the school in the area grid and **every data point added beyond the design** in the
+area's section. A data point missing from the doc means the generator does not read it: fix
+`scripts/gen_data_schema.mjs` in the same plan, never the doc. When the user's review of
+the new school finds a bug and the fix is verified, check whether the doc needs a rule for
+it (the review-bug rule in `CLAUDE.md`), and say so explicitly if it does not.
+
 **Next-school plans must say:** two-phase (English first, then every locale in
 `PROSE_TRANSLATED`); Phase 1 writes the school's data file and registers it, ingests the
 research, adds the school's Compare cells if the area is on Compare, and adds no component
@@ -303,9 +317,16 @@ every card open, and `audit:mobile` for the school.
   founded. Compare rows are covered by the standing approval but need their own design
   page (*Compare Schools - School at a Glance*) first, and would put a K–8 school's column
   on Compare too (`COMPARE_K8_TOPICS`).
-- **DATA-SCHEMA.md** (`scripts/gen_data_schema.mjs`), the `ingest-source-material` rules,
-  `/add-school`'s coverage table and this skill's Step 1 paths, all updated to the area as
-  built.
+- **DATA-SCHEMA.md**, through `scripts/gen_data_schema.mjs`: the area in the §1 grid and
+  §2–§3 card tables, its Compare rows in §4 if any, and its K–8 shape in §7. Because schools
+  carry different data points under the standing approval, the generator must list **each
+  card's data points per school** (label and which schools hold it, like the card-key
+  tables), not only the card keys. That list is what `/add-school` and this skill's Step 1
+  read to see what other schools carry. Then `npm run schema` and `npm run check:schema`.
+- The `ingest-source-material` rules and this skill's Step 1 paths, updated to the area as
+  built. `/add-school` already gives every new school this section once the area exists
+  (its Step 6 brief); the first build confirms that its coverage table reads the area from
+  `DATA-SCHEMA.md` and records the floor decision in `FLOOR_EXCLUDED_AREAS` if excluded.
 - The full design-first loop's last step: re-capture *School at a Glance Section* (and
   *Home*, *Providence Day School*, *School Page (K-8)* if the page shape moved) from the
   built app.
