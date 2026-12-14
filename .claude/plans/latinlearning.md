@@ -677,3 +677,22 @@ says "Every Learning Resources page on your website 404s and the tile links nowh
 second half is false today: the live tile opens a one-paragraph goal statement. That
 correction rests on the live site alone, so it is valid without this plan. It would retire
 one college-support translation stamp. Not made here.
+
+## Re-checked 2026-12-14 — still NO-GO
+
+`/learning-support Charlotte Latin School` was re-run on the school's live site, in two
+passes through Chrome (the method adopted that day, PR #577). The bar had dropped to 5
+published rows (thinnest shipped school: Providence Day, 10).
+
+- **Test 2 fails**: 1 of 3 eligibility cells. The live Learning Resources panel says who is
+  eligible ("students with diagnosed learning disabilities and/or attention issues"). No
+  live, current page says how a 504 or IEP is handled or what the program does not cover.
+- **Test 3 is borderline**: 3 firm rows (counseling, nurse, entrance testing), 6 at most.
+- New leads, none current: a 2019 news post naming the Director of Learning Resources and
+  Orton-Gillingham; unlinked 2021–22 parent-portal pages (counselors, nurses, a crisis guide);
+  the 2021–22 family handbook as a Google Doc; a June 2025 post on the Middle School
+  coordinator's retirement. The current handbook appears to be behind MyLatin.
+
+The user accepted the NO-GO (2026-12-14). The record is on `feat/latinlearning` as
+`Charlotte Latin - Learning Support - Live Site Re-check 2026-12-14.md`. Re-check when Latin
+puts its Learning Resources policy on a public page.
