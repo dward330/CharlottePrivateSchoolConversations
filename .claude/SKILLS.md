@@ -671,7 +671,7 @@ to a school that is not faith-based.
 stays, accreditation and leadership, finances, history), decide whether they make a
 healthy School at a Glance section, and hand a GO to `/plan`. The first run builds the area.**
 
-`.claude/skills/school-at-a-glance/SKILL.md` · added 2026-12-14
+`.claude/skills/school-at-a-glance/SKILL.md` · added 2026-12-14 · updated 2026-12-14 (the table of contents lists it in the top group, between Welcome Video and Latest News)
 
 Picked from `/research-area-ideas` (2026-12-14, the top-ranked idea, 12 of 13 schools) and
 designed first: the design project page *School at a Glance Section*, drawn from Charlotte
@@ -699,8 +699,10 @@ there is no deep-research prompt: the skill reads the school's pages itself.
 > this area only.
 
 > **📍 Placement (user, 2026-12-14):** after the Welcome Video and before Latest News, the
-> one research area above the news. The first build owns the side rail, chips, card links,
-> `openFromHash` and page-view guard work that this takes.
+> one research area above the news. The side rail and header chips list it in the top group,
+> between Welcome Video and Latest News and above the "Research areas" label, so the list
+> matches the page (no new design drawing needed, user). The first build owns the side rail,
+> chips, card links, `openFromHash` and page-view guard work that this takes.
 
 > **🔑 Most roster sites need Chrome.** Nine of thirteen (every Finalsite school) answer a
 > scripted fetch with a Cloudflare challenge, so fetch agents come back empty. Read
