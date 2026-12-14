@@ -344,8 +344,9 @@ Then say what happens if the user picks one, and **stop**:
   pursue it, and the area is then designed in the design project (the Claude artifact in `CLAUDE.md`) before it is built
   (the UX-design standard in `CLAUDE.md`).
 - The next step is `/plan`, with this report's block and URLs as the brief. Areas that
-  needed deep research (Global Exposure, Learning Support) each got their own skill and
-  deep-research prompt; say whether this one looks like that kind.
+  needed deep research each got their own skill: Global Exposure through a deep-research
+  prompt, Learning Support and Faith & Spiritual Life through two passes over the school's
+  own site; say whether this one looks like that kind.
 - The first school should be the one at **Strong** with the most published. Build to the
   richest school and gate on the thinnest.
 

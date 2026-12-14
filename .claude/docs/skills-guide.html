@@ -1,4 +1,5 @@
 <title>Charlotte Schools Skills Guide</title>
+<meta name="claude:search" content="A reading guide to the custom Claude skills in a school-research web app repo, grouped by purpose: building a change, keeping the site true, adding coverage, making the podcast and choosing what comes next. Each entry says when to run the skill, what it produces and what it refuses. A plain reference page, like a command handbook.">
 <meta name="claude:viewport-fit-sides" content="cover">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500;600&display=swap">
 <style>
@@ -197,11 +198,11 @@
     </div>
     <div class="skill">
       <div class="head"><span class="cmd">/learning-support &lt;school&gt;</span><span class="tag">writes no code</span></div>
-      <p class="job">Builds a school's Learning Support &amp; Student Services area in four steps: the deep-research prompt, then the PDF verified against the school's own pages and scored go/no-go, then <code>/plan</code>, then the usual <code>/implement</code>.</p>
+      <p class="job">Builds a school's Learning Support &amp; Student Services area from the school's own live website: two research passes, a go/no-go, then <code>/plan</code> and the usual <code>/implement</code>. There is no deep-research PDF any more.</p>
       <dl>
-        <dt>Run it when</dt><dd>A school in the app has no Learning Support area, or you have its research PDF.</dd>
-        <dt>It produces</dt><dd>Transcribed and verified records, a go/no-go against the thinnest shipped school, and a <code>/plan</code> handoff. Charlotte Country Day is the depth reference. The plan drafts the school's sixteen Compare cells, which the build requires.</dd>
-        <dt>It never</dt><dd>Uses a non-official page as evidence of a service, compares schools on the school page, puts a fee amount on Compare, or carries state-funding content. An unpublished service is a Not stated chip, never a blank.</dd>
+        <dt>Run it when</dt><dd>A school in the app has no Learning Support area. Turn on the Claude in Chrome extension first, since some school sites block scripted fetches.</dd>
+        <dt>It produces</dt><dd>One verified research record from the school's own pages, a go/no-go against the thinnest shipped school (counting only pages live today), and a <code>/plan</code> handoff. Charlotte Country Day is the depth reference. The plan drafts the school's sixteen Compare cells, which the build requires.</dd>
+        <dt>It never</dt><dd>Uses a non-official page as evidence of a service, counts an archived or removed page toward the go/no-go, compares schools on the school page, puts a fee amount on Compare, or carries state-funding content. An unpublished service is a Not stated chip, never a blank.</dd>
       </dl>
     </div>
     <div class="skill">
@@ -301,5 +302,5 @@
     <li><strong>The site is rated E.</strong> A school's statement on human sexuality is never carried, anywhere.</li>
   </ul>
 
-  <p class="foot">The repo's own register is <code>.claude/SKILLS.md</code>, updated in the same PR as any skill change; it carries the per-step tables and the traps behind each rule. This page is a reading guide to it, current as of December 8, 2026, with nineteen skills registered. Its source is <code>.claude/docs/skills-guide.html</code>, and a standing rule republishes it with every skill change.</p>
+  <p class="foot">The repo's own register is <code>.claude/SKILLS.md</code>, updated in the same PR as any skill change; it carries the per-step tables and the traps behind each rule. This page is a reading guide to it, current as of December 14, 2026, with nineteen skills registered. Its source is <code>.claude/docs/skills-guide.html</code>, and a standing rule republishes it with every skill change.</p>
 </div>

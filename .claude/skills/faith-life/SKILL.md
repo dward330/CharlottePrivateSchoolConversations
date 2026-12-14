@@ -24,7 +24,7 @@ The repeatable version of what built Charlotte Christian's section
 school's own site → fold and re-verify → score → go / no-go → pre-plan checks → `/plan` →
 `/implement`**.
 
-Unlike `/learning-support`, **there is no deep-research prompt and no PDF.** This skill
+Like `/learning-support` (since 2026-12-14), **there is no deep-research prompt and no PDF.** This skill
 does the research itself, by fetching the school's pages. That is how the first school
 was done, and it worked: two passes found about 150 checkable facts and 13 places where
 the school's own pages disagree.
