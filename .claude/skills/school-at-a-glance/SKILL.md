@@ -52,10 +52,19 @@ fit, and it is **not** a ceiling. For every school:
 ## ⭐ Placement (user, 2026-12-14)
 
 School at a Glance sits **after the Welcome Video and before Latest News**, above every
-other research area. It is the one research area above the news. The first build owns
-that work: the section, the side rail, the area chips, card deep links (`#school-at-a-glance/<card>`),
-`openFromHash` and the page-view guard must all still hold. A later school needs nothing
-for this.
+other research area. It is the one research area above the news.
+
+**The table of contents follows the page (user, 2026-12-14).** In both the side rail and the
+header chip row, School at a Glance joins the top group with its own icon, styled like the
+two entries around it, in page order: **Welcome Video → School at a Glance → Latest News**,
+then the "Research areas" label and the other areas. It is never listed first under
+"Research areas", because the list would then disagree with the page. It stays a research
+area everywhere else (card links, translations, meta descriptions, Compare). The user
+waived a new design drawing for this listing change ("no need to redraw design").
+
+The first build owns that work: the section, the side rail, the area chips, card deep links
+(`#school-at-a-glance/<card>`), `openFromHash` and the page-view guard must all still hold.
+A later school needs nothing for this.
 
 ## Hard constraints
 
@@ -277,9 +286,12 @@ every card open, and `audit:mobile` for the school.
   titled as in the design), the types, and a data model where **a card's cells, tiles and
   entries are lists in the data file**, so a school can carry more or different data
   points without a component change. That is what makes the standing approval cheap.
-- **Placement:** after the Welcome Video and before Latest News (user, 2026-12-14), with
-  the side rail, area chips, card deep links, `openFromHash`, `check:cardlink` and the
-  page-view guard all still correct. `audit:cardlink` and `audit:pageviews` must pass.
+- **Placement:** after the Welcome Video and before Latest News (user, 2026-12-14). In the
+  side rail and the header chips it joins the top group with its own icon, between Welcome
+  Video and Latest News, above the "Research areas" label (user, 2026-12-14; no new design
+  drawing needed for this). Card deep links, `openFromHash`, `check:cardlink`, the active
+  highlight while scrolling and the page-view guard must all still be correct.
+  `audit:cardlink` and `audit:pageviews` must pass.
 - **The NOT STATED chip** reused from Learning Support, and the `.sg-fig` figure style from
   the design page.
 - **Chrome strings** in all ten locale catalogs (English-first, then Phase 2), card names

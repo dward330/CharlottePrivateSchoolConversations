@@ -402,7 +402,8 @@ size, the faculty, who stays, accreditation and leadership, finances and history
 top idea from `/research-area-ideas` on 2026-12-14. The user approved its design the same day:
 the design project page *School at a Glance Section*, drawn from Charlotte Country Day, the
 first school. It sits **after the Welcome Video and before Latest News** (user, 2026-12-14), the
-one research area above the news. `/school-at-a-glance` researches each school in Claude in
+one research area above the news. The side rail and header chips list it the same way, in the top
+group between Welcome Video and Latest News, above the "Research areas" label (user, 2026-12-14). `/school-at-a-glance` researches each school in Claude in
 Chrome, scores a go / no-go and hands off to `/plan`; its first run builds the area.
 
 **Standing approval (user, 2026-12-14): "you are full in your approval to add different or
