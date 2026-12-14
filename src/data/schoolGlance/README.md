@@ -127,8 +127,9 @@ on the first card; that changed at the English review.)
 - **Check the school's other cards first.** A fact another area also states (an opening
   year, a campus figure) must agree with it or stay out of this area; the conflict goes
   under *Stated two ways* in the research record.
-- **Design wording is a draft, not a source.** Every printed sentence traces to the
-  research record.
+- **Design wording is a draft, not a source.** Every fact about the school that a card
+  prints traces to the research record. A plain definition of a general term (endowment,
+  annual fund) is the one exception.
 - **Research bookkeeping is dev-only**: it goes in a card's `verify` list, which renders on
   the dev server alone, never in prose.
 - **Every card's `sources` lists the specific pages**, never a bare homepage.

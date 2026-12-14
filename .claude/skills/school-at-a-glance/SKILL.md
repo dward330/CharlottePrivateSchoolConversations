@@ -115,8 +115,8 @@ cell order and the Ask the School questions are drafted in each plan.
   faculty degrees, tenure, an annual report) is a dashed NOT STATED chip on the card,
   never a blank, a guess or a figure from elsewhere. It becomes an Ask the School question
   only when a parent would ask it on a tour (class size, how long teachers stay); an
-  administrative gap (an annual report, an accreditation renewal date) stays a chip alone
-  (see *Layout and order*).
+  administrative gap (an annual report) stays a NOT STATED cell alone, and an administrative
+  question (an accreditation renewal date) is not asked at all (see *Layout and order*).
 - **Copy every figure char-for-char,** with its page. Never round, total or convert. A
   school's own typo inside a quote stays, or the figure is paraphrased without quotes.
 - **No comparisons with other schools.** A school page says what this school does. A
@@ -142,9 +142,12 @@ cell order and the Ask the School questions are drafted in each plan.
   it, and record the conflict under *Stated two ways*. Country Day's timeline dated its
   aquatic center and gym 2021 while its Sports card said 2022; the History entry was cut
   (2026-12-14).
-- **The design page's wording is a draft, not a source.** Every sentence a card prints must
-  trace to the research record. A line carried over from a design mock ("Families and
-  alumni give to this fund each year") is cut or rewritten from the record (2026-12-14).
+- **The design page's wording is a draft, not a source.** Every fact about the school that a
+  card prints must trace to the research record. A line carried over from a design mock
+  ("Families and alumni give to this fund each year") is cut or rewritten from the record
+  (2026-12-14). The one exception is a plain definition of a general term ("An endowment is
+  money the school invests and draws on each year"), which the plain-language standard asks
+  for and no record holds.
 - **Research bookkeeping is dev-only.** What a search returned, what could not be read,
   how a count was made: `verify` notes, never parent-facing text.
 - **Plain language** (8th–10th grade), American spelling, whole-number percentages as the

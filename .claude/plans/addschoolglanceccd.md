@@ -1,7 +1,7 @@
 ---
 name: addschoolglanceccd
 title: Build the School at a Glance research area, with Charlotte Country Day first — seven data-driven cards above Latest News, in the table of contents' top group, off Compare, counted in the area floor
-status: in-progress
+status: english-done
 phases: 2
 created: 2026-12-14
 branch: feat/addschoolglanceccd
@@ -945,3 +945,69 @@ change was drawn in the design project first (`School at a Glance Section`, vers
 Compare rows and ≥9/12 areas, from Davidson Day. After: 13 areas, School at a Glance not
 excluded. Country Day counts 12/13; every other school's count is unchanged. The derived gate is
 ≥34/46 rows and ≥9/13 areas: Davidson Day stays the floor at 9, and the total grew by one.
+
+### Adversarial review 2026-12-14
+
+Three passes, each a fresh agent; the developer picked every fix. Reviewer numbers in
+parentheses where the findings were renumbered by severity.
+
+- **Pass 1** (`c074163e`, the whole change): 12 found, 10 confirmed, 2 rejected, 10 fixed,
+  0 declined.
+  - #1 (R1) fixed: History's 2021 Klein Aquatic Center / Harris Performance Gym entry contradicted
+    Sports' 2022 on the same page; entry cut, conflict recorded.
+  - #2 (R2) fixed: the new `college-support` dependents entry crashed the notifier (no `auto`).
+  - #3 (R3) fixed: three more College Support figures (83, 82%, 100%) restated but unregistered.
+  - #4 (R4) fixed: DATA-SCHEMA §7 said Read Reviews was the only Compare-deferred topic.
+  - #5 (R5) fixed: an unsourced annual-fund sentence carried over from the design mock.
+  - #6 (R6) fixed: the annual-report gap text described our search.
+  - #7 (R7) fixed: the catch-all-area list was incomplete.
+  - #8 (R8) fixed: four stale comments.
+  - #9 (R9) fixed: two stale research-record lines.
+  - #10 (R12) fixed: future tense about the area in the add-school skill, SKILLS.md and the guide.
+  - R10 rejected: R8 report-only pairs, no conflict. R11 rejected: the push and index flip
+    belong to the English stop.
+- **Pass 2** (`c074163e..13476c7e`, the fixes plus the rename and the two legend changes the user
+  asked for): 8 found, 8 confirmed, 0 rejected, 7 fixed, 1 declined.
+  - #1 fixed: Services at a Glance's fixed legend left a REQUIRED row unexplained (Country Day,
+    Charlotte Catholic); now built from the rows.
+  - #2 fixed: the annual-fund definition was too broad for the page.
+  - #3, #5, #6, #7, #8 fixed: the skill lead-in, Admissions in the catch-all list, one future
+    tense, the index row title, the notifier's empty heading.
+  - #4 declined by the developer: the "39 entries" caption example (the page shows 38).
+- **Pass 3** (`13476c7e..7fb3f316`, the pass-2 fixes and the skill-lesson commits): 3 found,
+  2 confirmed, 1 rejected, 2 fixed, 0 declined.
+  - #1 fixed: the new "trace to the record" rule is limited to facts about the school, with
+    plain definitions excepted.
+  - #2 fixed: the accreditation-renewal example corrected.
+  - #3 rejected: the re-capture publish was queued until after the pass (done at `7fb3f316`).
+
+**Fixed, not re-reviewed:** pass 3 #1 and #2 (skill, README and Skills Guide wording only).
+**Open:** pass 2 #4, the "39 entries" caption example in the README and skill (declined).
+
+### Phase 1 verification, 2026-12-14
+
+- `npx tsc -b` clean; `npm run build` green with every chained gate, last at `7fb3f316`.
+- Extractor residual: 0 unclassified paths for the area. `check:metrics` exits 1 only on the
+  existing Sports subtopic, as on `main`.
+- `check:plain`: 0 flagged in the area. One passage above the grade-10 target (the memberships
+  entry, 10.5, from the five organization names), under the hook's 12.
+- Name check on every new and generated file: no student named, no phone, email or family.
+- `DATA-SCHEMA.md` shows Country Day for the area and every added data point.
+- Real Chrome (headless, never `networkidle`) at 1280 light, 1280 dark and 390, every card
+  open:
+  - order Welcome Video → School at a Glance → Latest News → Admissions;
+  - seven cards (two-up when closed, Ask the School across the row); four tiles;
+  - NOT STATED 2/2/1/1 with a legend in each of the four cards;
+  - History 19 + 16 + 3 = 38 entries in its scroll box, Accreditation & Leadership 8;
+  - six questions; no Compare button; no kicker; 0 overflow;
+  - the top group in the chips and the rail, and the active highlight on a card click;
+  - deep links and `#topic-` land; print shows every entry;
+  - Providence Day and Charlotte Prep unchanged.
+- Legend scan of every card on all 13 school pages: no chip without its legend.
+- `audit:cardlink` ✓, 870 links on 13 schools, 0 `pushState`.
+- `audit:pageviews` ✓. The same beacon method run on Country Day: 1 page-view, and 0 for the
+  School at a Glance chip, its rail entry, and opening or closing a glance card.
+- `audit:mobile` ✓ (full sweep, run twice); `audit:moneyrender -- --all` ✓.
+- `audit:daterender -- --all`: 7 English dates per locale, all School at a Glance text awaiting
+  Phase 2. Nothing outside the area.
+- `design:verify` ✓ on every written design file. The design project is at `1797245750-5d3a`.
