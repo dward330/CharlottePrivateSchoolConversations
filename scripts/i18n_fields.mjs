@@ -190,6 +190,7 @@ export const PROSE_KEYS = new Set([
  */
 export const SKIP_KEYS = new Map([
   ['url', 'link target'],
+  ['href', 'link target — an entry title links to the school own page'],
   ['sourceUrl', 'link target'],
   ['email', 'email address — a mailto target, copied char-for-char'],
   ['status', 'render code — priced / range / unpriced, mapped to a glyph'],
