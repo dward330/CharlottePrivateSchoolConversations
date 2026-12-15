@@ -1,7 +1,6 @@
-// Structured data for the "School at a Glance" research area — seven cards in a
-// fixed order: size and class size, the faculty, the families who stay,
-// accreditation and leadership, the school's finances, its history, and the
-// questions to ask on the tour. Every card is optional per school, and a card
+// Structured data for the "School at a Glance" research area — five cards in a
+// fixed order: size and class size, the faculty, accreditation and
+// leadership, the school's finances and its history. Every card is optional per school, and a card
 // with zero items is omitted.
 //
 // From the design project page "School at a Glance Section" (approved by the
@@ -134,6 +133,12 @@ export type GlanceChip = GlanceYearChip | GlanceWordChip
 export type GlanceEntry = {
   chip: GlanceChip
   title: string
+  /**
+   * The school's OWN page about this entry (a strategic plan, a mission page),
+   * when the card names something it does not explain. The title becomes the
+   * link (user, 2026-12-15). Never a third-party site.
+   */
+  href?: string
   text?: string
   muted?: string
 }
@@ -170,14 +175,6 @@ export type GlanceEntriesCard = {
   verify?: string[]
 }
 
-export type GlanceAskCard = {
-  headline: string
-  questions: string[]
-  /** "December 14, 2026" — the date the research was checked, as prose. */
-  asOf: string
-  verify?: string[]
-}
-
 /** One school's School at a Glance entry. */
 export type SchoolGlanceProgram = {
   /**
@@ -190,11 +187,9 @@ export type SchoolGlanceProgram = {
   stats: GlanceStat[]
   size?: GlanceGridCard
   faculty?: GlanceGridCard
-  stay?: GlanceGridCard
   governance?: GlanceEntriesCard
   finances?: GlanceGridCard
   history?: GlanceEntriesCard
-  ask?: GlanceAskCard
 }
 
 /**
@@ -208,26 +203,30 @@ export const SCHOOL_GLANCE_CARDS = [
   // carries no former-name link alias.
   { key: 'size', title: 'Students & Campus' },
   { key: 'faculty', title: 'The Faculty' },
-  { key: 'stay', title: 'Families Who Stay' },
+  // Families Who Stay was removed (user, 2026-12-15): its re-enrollment and
+  // alumni figures are stat tiles, so the card only repeated them.
   { key: 'governance', title: 'Accreditation & Leadership' },
   { key: 'finances', title: 'The School’s Finances' },
   { key: 'history', title: 'History' },
-  { key: 'ask', title: 'Ask the School' },
+  // Ask the School was removed (user, 2026-12-15): the section is about the
+  // school, and its gaps already show as NOT STATED cells.
 ] as const satisfies readonly {
-  key: 'size' | 'faculty' | 'stay' | 'governance' | 'finances' | 'history' | 'ask'
+  key: 'size' | 'faculty' | 'governance' | 'finances' | 'history'
   title: string
 }[]
 
 export type SchoolGlanceCardKey = (typeof SCHOOL_GLANCE_CARDS)[number]['key']
 
 /**
- * Cards that span the full grid row even when closed. Closed, the six content
- * cards sit two to a row (Students & Campus | Faculty, Families Who Stay | Accreditation &
- * Leadership, Finances | History) and Ask the School spans the row, as it does
- * in Learning Support and Faith & Spiritual Life (user, 2026-12-14). An open
- * card always spans the row (`.note-card[open]`), and a phone shows one column.
+ * Whether a card spans the full grid row when closed. Closed cards sit two to
+ * a row and the row never has a gap (user, 2026-12-15): when a school's card
+ * count is odd, its last card spans the row (History, for a school with all
+ * five). An open card always spans the row (`.note-card[open]`), and a phone
+ * shows one column.
  */
-export const WIDE_GLANCE_CARDS: ReadonlySet<SchoolGlanceCardKey> = new Set(['ask'])
+export function glanceCardIsWide(index: number, cardCount: number): boolean {
+  return cardCount % 2 === 1 && index === cardCount - 1
+}
 
 /* ------------------------------------------------------------ school data -- */
 

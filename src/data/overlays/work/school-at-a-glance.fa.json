@@ -45,28 +45,28 @@
       "t": "نرخ ثبت‌نام دوباره"
     },
     {
-      "text": "students returning the next year; the school does not say which year",
-      "of": "976e68fb",
+      "text": "students returning the next year",
+      "of": "2901d952",
       "at": [
         "charlotte-country-day:stats[2].note"
       ],
-      "t": "دانش‌آموزانی که سال بعد بازمی‌گردند؛ مدرسه نمی‌گوید مربوط به کدام سال است"
+      "t": "دانش‌آموزانی که سال بعد بازمی‌گردند"
     },
     {
-      "text": "year founded",
-      "of": "c035c459",
+      "text": "alumni worldwide",
+      "of": "d9ff4e60",
       "at": [
         "charlotte-country-day:stats[3].label"
       ],
-      "t": "سال تأسیس"
+      "t": "دانش‌آموختگان در سراسر جهان"
     },
     {
-      "text": "opened September 22, 1941",
-      "of": "d11d63e8",
+      "text": "the school’s count of its alumni network",
+      "of": "1eefcd26",
       "at": [
         "charlotte-country-day:stats[3].note"
       ],
-      "t": "افتتاح در 22 سپتامبر 1941"
+      "t": "شمار شبکهٔ دانش‌آموختگان به گفتهٔ خود مدرسه"
     },
     {
       "text": "Country Day enrolled 1,745 students for 2026–27, 536 of them in the Upper School. It reports 8 students for every faculty member, but it does not publish an average class size.",
@@ -85,12 +85,12 @@
       "t": "دانش‌آموزان ثبت‌نام‌شده"
     },
     {
-      "text": "“Students enrolled for 2026-27 school year,” in junior kindergarten through grade 12. Country Day calls itself an independent, coeducational school: boys and girls learn together.",
-      "of": "ca37b2f3",
+      "text": "“Students enrolled for 2026-27 school year,” in junior kindergarten through grade 12.",
+      "of": "eac226e4",
       "at": [
         "charlotte-country-day:size.cells[0].text"
       ],
-      "t": "«دانش‌آموزان ثبت‌نام‌شده برای سال تحصیلی 2026-27»، از Junior Kindergarten تا پایهٔ 12. Country Day خود را مدرسه‌ای مستقل و مختلط می‌نامد: دختران و پسران با هم درس می‌خوانند."
+      "t": "«دانش‌آموزان ثبت‌نام‌شده برای سال تحصیلی 2026-27»، از Junior Kindergarten تا پایهٔ 12."
     },
     {
       "text": "Upper School students",
@@ -221,12 +221,13 @@
       "t": "دانش‌آموزان رنگین‌پوست"
     },
     {
-      "text": "From the school’s 2026–27 profile. Its diversity page gives the same figure.",
-      "of": "f99c40f8",
+      "text": "From the school’s 2026–27 profile.",
+      "of": "6906fcb7",
       "at": [
-        "charlotte-country-day:size.cells[8].text"
+        "charlotte-country-day:size.cells[8].text",
+        "charlotte-country-day:size.cells[9].text"
       ],
-      "t": "از نمایهٔ 2026–27 مدرسه. صفحهٔ تنوع مدرسه هم همین رقم را می‌دهد."
+      "t": "از نمایهٔ 2026–27 مدرسه."
     },
     {
       "text": "International students",
@@ -237,12 +238,36 @@
       "t": "دانش‌آموزان بین‌المللی"
     },
     {
-      "text": "From the school’s 2026–27 profile, which does not say how it counts them.",
-      "of": "db16073e",
+      "text": "Re-enrollment rate",
+      "of": "523109e7",
       "at": [
-        "charlotte-country-day:size.cells[9].text"
+        "charlotte-country-day:size.cells[10].title"
       ],
-      "t": "از نمایهٔ 2026–27 مدرسه، که نمی‌گوید آنان را چگونه می‌شمارد."
+      "t": "نرخ ثبت‌نام دوباره"
+    },
+    {
+      "text": "The share of students who come back the next year.",
+      "of": "17530968",
+      "at": [
+        "charlotte-country-day:size.cells[10].text"
+      ],
+      "t": "سهم دانش‌آموزانی که سال بعد بازمی‌گردند."
+    },
+    {
+      "text": "Alumni network",
+      "of": "d7478e99",
+      "at": [
+        "charlotte-country-day:size.cells[11].title"
+      ],
+      "t": "شبکهٔ دانش‌آموختگان"
+    },
+    {
+      "text": "“Total number of alumni network worldwide.”",
+      "of": "bae65f9d",
+      "at": [
+        "charlotte-country-day:size.cells[11].text"
+      ],
+      "t": "«شمار کل شبکهٔ دانش‌آموختگان در سراسر جهان.»"
     },
     {
       "text": "Country Day has 350 full-time faculty and staff. In the Upper School, 82% of faculty hold advanced degrees. The school does not publish that figure for the Lower or Middle School, or how long teachers stay.",
@@ -379,62 +404,6 @@
         "charlotte-country-day:faculty.note.text"
       ],
       "t": "نمایهٔ 2026–27 آن‌ها را فهرست می‌کند. برخی معلمان مصحح آزمون‌های AP یا ارزیاب National Board هستند، و برخی گواهی National Board Certified دارند. برخی از Klingenstein Fellows هستند (یک برنامهٔ رهبری برای معلمان مدرسه‌های مستقل). برخی دیگر کمک‌هزینه‌های Arts and Science یا World Affairs Council گرفته‌اند."
-    },
-    {
-      "text": "98% of students re-enroll, Country Day says. Its alumni network counts 8,027 people worldwide.",
-      "of": "33f59845",
-      "at": [
-        "charlotte-country-day:stay.headline"
-      ],
-      "t": "به گفتهٔ Country Day، 98% دانش‌آموزان دوباره ثبت‌نام می‌کنند. شبکهٔ دانش‌آموختگان آن 8,027 نفر را در سراسر جهان می‌شمارد."
-    },
-    {
-      "text": "Re-enrollment rate",
-      "of": "523109e7",
-      "at": [
-        "charlotte-country-day:stay.cells[0].title"
-      ],
-      "t": "نرخ ثبت‌نام دوباره"
-    },
-    {
-      "text": "The share of students who come back the next year. The school does not say which year the rate covers.",
-      "of": "5b513663",
-      "at": [
-        "charlotte-country-day:stay.cells[0].text"
-      ],
-      "t": "سهم دانش‌آموزانی که سال بعد بازمی‌گردند. مدرسه نمی‌گوید این نرخ مربوط به کدام سال است."
-    },
-    {
-      "text": "Alumni network",
-      "of": "d7478e99",
-      "at": [
-        "charlotte-country-day:stay.cells[1].title"
-      ],
-      "t": "شبکهٔ دانش‌آموختگان"
-    },
-    {
-      "text": "“Total number of alumni network worldwide.”",
-      "of": "bae65f9d",
-      "at": [
-        "charlotte-country-day:stay.cells[1].text"
-      ],
-      "t": "«شمار کل شبکهٔ دانش‌آموختگان در سراسر جهان.»"
-    },
-    {
-      "text": "Re-enrollment by division",
-      "of": "261df4f7",
-      "at": [
-        "charlotte-country-day:stay.cells[2].title"
-      ],
-      "t": "ثبت‌نام دوباره به تفکیک بخش"
-    },
-    {
-      "text": "The school gives one rate for the whole school.",
-      "of": "0cd664b9",
-      "at": [
-        "charlotte-country-day:stay.cells[2].text"
-      ],
-      "t": "مدرسه یک نرخ برای کل مدرسه ارائه می‌کند."
     },
     {
       "text": "Two outside bodies accredit Country Day. A Head of School runs it, and a Board of Trustees governs it.",
@@ -1184,70 +1153,6 @@
         "charlotte-country-day:history.groups[2].entries[2].text"
       ],
       "t": "نشان مدرسه، که نخستین بار در 1960 برگزیده شد، همیشه یک بلوط داشته است. مدرسه می‌گوید بلوط نماد شکیبایی لازم برای رسیدن به هدف‌ها در درازمدت است."
-    },
-    {
-      "text": "Questions the school’s own pages leave open, to bring to a tour or an admissions call.",
-      "of": "1efec13f",
-      "at": [
-        "charlotte-country-day:ask.headline"
-      ],
-      "t": "پرسش‌هایی که صفحه‌های خود مدرسه بی‌پاسخ می‌گذارند، برای طرح در بازدید از مدرسه یا تماس با بخش پذیرش."
-    },
-    {
-      "text": "Who counts as faculty in the 8:1 ratio: classroom teachers only, or all teaching staff?",
-      "of": "6b369d87",
-      "at": [
-        "charlotte-country-day:ask.questions[0]"
-      ],
-      "t": "در نسبت 8:1 چه کسانی جزو هیئت آموزشی شمرده می‌شوند: فقط معلمان کلاس، یا همهٔ کارکنان آموزشی؟"
-    },
-    {
-      "text": "What is the average class size in the Lower, Middle and Upper School?",
-      "of": "540a56ae",
-      "at": [
-        "charlotte-country-day:ask.questions[1]"
-      ],
-      "t": "میانگین اندازهٔ کلاس در Lower School، Middle School و Upper School چقدر است؟"
-    },
-    {
-      "text": "How many students are in the Lower School and the Middle School?",
-      "of": "15880071",
-      "at": [
-        "charlotte-country-day:ask.questions[2]"
-      ],
-      "t": "Lower School و Middle School هر کدام چند دانش‌آموز دارند؟"
-    },
-    {
-      "text": "What share of Lower and Middle School faculty hold advanced degrees?",
-      "of": "ce1ab383",
-      "at": [
-        "charlotte-country-day:ask.questions[3]"
-      ],
-      "t": "چه سهمی از اعضای هیئت آموزشی Lower School و Middle School مدرک تحصیلات تکمیلی دارند؟"
-    },
-    {
-      "text": "How many years has the average teacher taught at Country Day?",
-      "of": "2f9b1ca9",
-      "at": [
-        "charlotte-country-day:ask.questions[4]"
-      ],
-      "t": "معلم میانگین چند سال در Country Day تدریس کرده است؟"
-    },
-    {
-      "text": "Which year does the 98% re-enrollment rate cover, and is it the same in every division?",
-      "of": "9468b121",
-      "at": [
-        "charlotte-country-day:ask.questions[5]"
-      ],
-      "t": "نرخ ثبت‌نام دوبارهٔ 98% مربوط به کدام سال است، و آیا در همهٔ بخش‌ها یکسان است؟"
-    },
-    {
-      "text": "December 14, 2026",
-      "of": "89c1fb3d",
-      "at": [
-        "charlotte-country-day:ask.asOf"
-      ],
-      "t": "14 دسامبر 2026"
     }
   ]
 }

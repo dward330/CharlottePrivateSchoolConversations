@@ -397,15 +397,16 @@ See [`src/data/faithLife/README.md`](src/data/faithLife/README.md) and
 
 ### School at a Glance research area — `/school-at-a-glance`
 
-**School at a Glance** (slug `school-at-a-glance`) holds a school's basic facts in seven
-cards: students and campus, the faculty, the families who stay, accreditation and
-leadership, the school's finances, its history, and Ask the School. It was the top idea from
+**School at a Glance** (slug `school-at-a-glance`) holds a school's basic facts in four
+stat tiles and five cards: students and campus, the faculty, accreditation and leadership,
+the school's finances, and its history (Families Who Stay and Ask the School were removed,
+user 2026-12-15). It was the top idea from
 `/research-area-ideas` on 2026-12-14, and the user approved its design the same day (the
 design project page *School at a Glance Section*). **Charlotte Country Day is the first
 school** (plan `addschoolglanceccd`). The data lives in `src/data/schoolGlance.ts` (registry
 `SCHOOL_GLANCE_CARDS`, the types, the overlay loader) and one file per school in
 `src/data/schoolGlance/<slug>.ts`; the cards render from `src/components/SchoolGlance.tsx`
-on the Learning Support `ls-*` classes, plus `.sg-fig` and `.sg-year`.
+on the Learning Support `ls-*` classes, plus `.sg-fig`, `.sg-year` and `.sg-entry-link`.
 
 It sits **after the Welcome Video and before Latest News** (user, 2026-12-14), the one
 research area above the news: `SchoolDetail.tsx` renders it through `renderTopic` between the
@@ -418,7 +419,7 @@ basic facts, and `/add-school` gives every new school the section. Read the floo
 `npm run coverage:floor`, never from here.
 
 A basic fact the school's pages do not state is a NOT STATED cell, never a blank. Closed,
-the six content cards sit two to a row and Ask the School spans the row; a long Accreditation
+the cards sit two to a row and an odd last card spans the row; a long Accreditation
 & Leadership or History card scrolls in place, in a window 30% shorter than Learning
 Support's staff list, and prints in full; related cells sit side by side (user, 2026-12-14).
 `/school-at-a-glance` researches each later school in Claude in Chrome, scores a go / no-go

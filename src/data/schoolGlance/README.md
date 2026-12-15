@@ -6,7 +6,7 @@ was the first school (2026-12-14, plan `addschoolglanceccd`), built to the desig
 page *School at a Glance Section*, which the user approved the same day.
 
 The area answers a parent's first questions about a school: how big it is, how big a
-class is, who teaches, how many families stay, who accredits and runs it, how it is
+class is, who teaches, how many families come back, who accredits and runs it, how it is
 funded, and where it came from. It sits **after the Welcome Video and before Latest News**
 on the school page, the one research area above the news, and it heads the top group of
 both tables of contents (Welcome Video → School at a Glance → Latest News), above the
@@ -40,22 +40,36 @@ cells the design or another school shows.
 What still needs a drawing in the design project first: **a new card, a new cell kind, a
 new icon or a new tile shape.** The approval covers this area only.
 
-## Seven cards, fixed order
+## Five cards, fixed order
 
 | Key | Title | Shape |
 |---|---|---|
 | `size` | Students & Campus | grid |
 | `faculty` | The Faculty | grid |
-| `stay` | Families Who Stay | grid |
 | `governance` | Accreditation & Leadership | entries |
 | `finances` | The School’s Finances | grid |
 | `history` | History | entries |
-| `ask` | Ask the School | questions |
 
-Closed, the six content cards sit two to a row and Ask the School spans the row
-(`WIDE_GLANCE_CARDS`, user 2026-12-14); an open card always spans the row. A card a school
-has no data for is left off its file, and the page omits it. A card with zero items is
-never shipped empty.
+Closed, the cards sit two to a row and the row never has a gap: when a school's card count
+is odd, its last card spans the row (`glanceCardIsWide`, user 2026-12-15); an open card
+always spans the row.
+
+**No Ask the School card** (removed 2026-12-15): the section holds facts about the school, and
+a gap shows as its NOT STATED cell. Learning Support and Faith & Spiritual Life keep theirs.
+
+**No Families Who Stay card** (removed 2026-12-15). A school's re-enrollment rate and alumni
+count are stat tiles and also a pair of cells at the end of Students & Campus; another "who
+stays" fact is a Students & Campus cell. Re-enrollment by division is not a data point.
+
+**Four tiles, never more**, in this order when published: total enrollment, the
+student-to-teacher ratio, the re-enrollment rate, the alumni count; a missing one is filled
+from the year founded, then average class size, then the share of faculty with advanced
+degrees. **Every tile is backed by a card cell that cites its page** (tiles carry no
+sources): Students & Campus for enrollment, ratio, re-enrollment, alumni and class size,
+History for the year founded, The Faculty for advanced degrees.
+
+A card a school has no data for is left off its file, and the page omits it. A card with
+zero items is never shipped empty.
 
 **No section lead.** The section opens on its heading and up to four stat tiles (`stats`),
 with no summary sentence above them (user, 2026-12-15): Country Day's lead restated what the
@@ -68,26 +82,27 @@ count caption ("39 entries. Scroll the list to see them all."), in a window 30% 
 that box's own (`min(22.4rem, 49vh)`), and prints in full (user, 2026-12-14). A shorter
 one renders as a plain list.
 
-**Ask the School asks what a parent would ask on a tour**: class size, who teaches, who
-stays, enrollment by division. Administrative questions stay off it, even when the pages
-leave them open (an accreditation renewal date, whether an annual report is published, how
-a profile defines a term, a figure two pages give one apart): the user cut those four from
-Country Day's card (2026-12-14). A gap still shows as its NOT STATED cell.
-
 **Related cells sit side by side.** Order a grid card's cells so a figure sits next to the
 one it qualifies or splits: the annual fund's share of the budget right after the annual
 fund (user, 2026-12-14), the Upper School ratio after the school-wide one, a division's NOT
 STATED cell after the division figure that is published. Never trim a history or leadership
 list to keep a card short: a long one scrolls.
 
+**A cell's text is one short line about the figure** (user, 2026-12-15): what it counts and
+where it comes from. No caveat about what the school does not say unless it changes how a
+parent reads the figure (8:1 "is not the same as class size" stays); no corroboration ("its
+diversity page gives the same figure"); no obvious self-description (coeducational; say
+single-sex only when it is).
+
 - **Grid cards** hold `cells`. A cell is an icon, a title, then **exactly one of** a
   `value` (the figure, authored once, char-for-char) or `status: 'notStated'` (the dashed
   NOT STATED chip), then a line of `text`. An optional `note` paragraph follows the grid.
 - **Entries cards** hold `groups`, each an optional `heading` (research prose, not chrome:
   one school may group its history differently) and a list of `entries`. An entry is a
-  chip, a title and optional `text` and `muted` lines. The chip is a year (`1941`,
+  chip, a title and optional `text` and `muted` lines, plus an optional `href`: the
+  school's own page about it (a strategic plan), which turns the title into a link
+  (user, 2026-12-15). Never a third-party site. The chip is a year (`1941`,
   `1941–45`, copied as the school prints it) or a word.
-- **Ask the School** holds `questions` and `asOf`, the date the research was checked.
 
 ## Vocabularies
 
@@ -112,8 +127,8 @@ on the first card; that changed at the English review.)
 
 - **Only the school's own live pages are evidence.** No third-party page. A school PDF
   counts, but when it disagrees with a live page, the live page wins (2026-12-06 rule); the
-  difference goes in a `verify` note, and in an Ask the School question only when it is big
-  enough to matter to a parent. Country Day's 1,745 against 1,746 students is not (user,
+  difference goes in a `verify` note, and the cell's text names both figures and their pages
+  only when it is big enough to matter to a parent. Country Day's 1,745 against 1,746 students is not (user,
   2026-12-14: "its only off by 1 person count").
 - **A gap is shown, never blank.** A basic fact the pages do not state is a `notStated`
   cell. That is not the same claim as "not true".

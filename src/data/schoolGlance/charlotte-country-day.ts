@@ -63,9 +63,9 @@ export const charlotteCountryDay: SchoolGlanceProgram = {
     {
       value: '98%',
       label: 're-enrollment rate',
-      note: 'students returning the next year; the school does not say which year',
+      note: 'students returning the next year',
     },
-    { value: '1941', label: 'year founded', note: 'opened September 22, 1941' },
+    { value: '8,027', label: 'alumni worldwide', note: 'the school’s count of its alumni network' },
   ],
 
   size: {
@@ -76,7 +76,7 @@ export const charlotteCountryDay: SchoolGlanceProgram = {
         icon: 'users',
         title: 'Students enrolled',
         value: '1,745',
-        text: '“Students enrolled for 2026-27 school year,” in junior kindergarten through grade 12. Country Day calls itself an independent, coeducational school: boys and girls learn together.',
+        text: '“Students enrolled for 2026-27 school year,” in junior kindergarten through grade 12.',
       },
       {
         icon: 'users',
@@ -124,13 +124,27 @@ export const charlotteCountryDay: SchoolGlanceProgram = {
         icon: 'users',
         title: 'Students of color',
         value: '22%',
-        text: 'From the school’s 2026–27 profile. Its diversity page gives the same figure.',
+        text: 'From the school’s 2026–27 profile.',
       },
       {
         icon: 'globe',
         title: 'International students',
         value: '16%',
-        text: 'From the school’s 2026–27 profile, which does not say how it counts them.',
+        text: 'From the school’s 2026–27 profile.',
+      },
+      // Who comes back: the two tile figures, kept here so they cite their
+      // page (user, 2026-12-15; Families Who Stay was removed).
+      {
+        icon: 'refresh',
+        title: 'Re-enrollment rate',
+        value: '98%',
+        text: 'The share of students who come back the next year.',
+      },
+      {
+        icon: 'globe',
+        title: 'Alumni network',
+        value: '8,027',
+        text: '“Total number of alumni network worldwide.”',
       },
     ],
     sources: [ABOUT, CAMPUSES, PROFILE, DEIB],
@@ -197,31 +211,6 @@ export const charlotteCountryDay: SchoolGlanceProgram = {
     ],
   },
 
-  stay: {
-    headline: '98% of students re-enroll, Country Day says. Its alumni network counts 8,027 people worldwide.',
-    cells: [
-      {
-        icon: 'refresh',
-        title: 'Re-enrollment rate',
-        value: '98%',
-        text: 'The share of students who come back the next year. The school does not say which year the rate covers.',
-      },
-      {
-        icon: 'globe',
-        title: 'Alumni network',
-        value: '8,027',
-        text: '“Total number of alumni network worldwide.”',
-      },
-      {
-        icon: 'bars',
-        title: 'Re-enrollment by division',
-        status: 'notStated',
-        text: 'The school gives one rate for the whole school.',
-      },
-    ],
-    sources: [ABOUT],
-  },
-
   governance: {
     headline:
       'Two outside bodies accredit Country Day. A Head of School runs it, and a Board of Trustees governs it.',
@@ -267,6 +256,7 @@ export const charlotteCountryDay: SchoolGlanceProgram = {
           {
             chip: { word: 'plan' },
             title: 'The Bold Visionary Plan',
+            href: PLAN.url,
             text: 'In 2026 the Board of Trustees unanimously approved the Bold Visionary Plan. It rests on four strategic pillars and looks five to ten years ahead.',
           },
         ],
@@ -412,6 +402,7 @@ export const charlotteCountryDay: SchoolGlanceProgram = {
           {
             chip: { year: '2026' },
             title: 'The Bold Visionary Plan',
+            href: PLAN.url,
             text: 'In its 85th year, the Board of Trustees approves a new plan for the next five to ten years.',
           },
         ],
@@ -464,18 +455,5 @@ export const charlotteCountryDay: SchoolGlanceProgram = {
       'Klein Aquatic Center and Harris Performance Gym: the school timeline dates them 2021, while the Sports card prints 2022 (its research has October 2022 as better attested). Left out of History so the page states one year; Sports covers the build.',
       'Heads of School: 13 heads plus three interim terms (two by the same person); chips copied as P3 prints them (both 1941–45 and 1950–1955 forms).',
     ],
-  },
-
-  ask: {
-    headline: 'Questions the school’s own pages leave open, to bring to a tour or an admissions call.',
-    questions: [
-      'Who counts as faculty in the 8:1 ratio: classroom teachers only, or all teaching staff?',
-      'What is the average class size in the Lower, Middle and Upper School?',
-      'How many students are in the Lower School and the Middle School?',
-      'What share of Lower and Middle School faculty hold advanced degrees?',
-      'How many years has the average teacher taught at Country Day?',
-      'Which year does the 98% re-enrollment rate cover, and is it the same in every division?',
-    ],
-    asOf: 'December 14, 2026',
   },
 }

@@ -45,28 +45,28 @@
       "t": "taux de réinscription"
     },
     {
-      "text": "students returning the next year; the school does not say which year",
-      "of": "976e68fb",
+      "text": "students returning the next year",
+      "of": "2901d952",
       "at": [
         "charlotte-country-day:stats[2].note"
       ],
-      "t": "élèves qui reviennent l’année suivante ; l’école ne précise pas de quelle année il s’agit"
+      "t": "élèves qui reviennent l’année suivante"
     },
     {
-      "text": "year founded",
-      "of": "c035c459",
+      "text": "alumni worldwide",
+      "of": "d9ff4e60",
       "at": [
         "charlotte-country-day:stats[3].label"
       ],
-      "t": "année de fondation"
+      "t": "anciens élèves dans le monde"
     },
     {
-      "text": "opened September 22, 1941",
-      "of": "d11d63e8",
+      "text": "the school’s count of its alumni network",
+      "of": "1eefcd26",
       "at": [
         "charlotte-country-day:stats[3].note"
       ],
-      "t": "ouverte le 22 septembre 1941"
+      "t": "le décompte, par l’école, de son réseau d’anciens élèves"
     },
     {
       "text": "Country Day enrolled 1,745 students for 2026–27, 536 of them in the Upper School. It reports 8 students for every faculty member, but it does not publish an average class size.",
@@ -85,12 +85,12 @@
       "t": "Élèves inscrits"
     },
     {
-      "text": "“Students enrolled for 2026-27 school year,” in junior kindergarten through grade 12. Country Day calls itself an independent, coeducational school: boys and girls learn together.",
-      "of": "ca37b2f3",
+      "text": "“Students enrolled for 2026-27 school year,” in junior kindergarten through grade 12.",
+      "of": "eac226e4",
       "at": [
         "charlotte-country-day:size.cells[0].text"
       ],
-      "t": "« Élèves inscrits pour l’année scolaire 2026-27 », du Junior Kindergarten à la 12e année. Country Day se présente comme une école indépendante et mixte : filles et garçons y apprennent ensemble."
+      "t": "« Élèves inscrits pour l’année scolaire 2026-27 », du Junior Kindergarten à la 12e année."
     },
     {
       "text": "Upper School students",
@@ -221,12 +221,13 @@
       "t": "Élèves issus de la diversité"
     },
     {
-      "text": "From the school’s 2026–27 profile. Its diversity page gives the same figure.",
-      "of": "f99c40f8",
+      "text": "From the school’s 2026–27 profile.",
+      "of": "6906fcb7",
       "at": [
-        "charlotte-country-day:size.cells[8].text"
+        "charlotte-country-day:size.cells[8].text",
+        "charlotte-country-day:size.cells[9].text"
       ],
-      "t": "D’après le profil 2026–27 de l’école. Sa page sur la diversité donne le même chiffre."
+      "t": "D’après le profil 2026–27 de l’école."
     },
     {
       "text": "International students",
@@ -237,12 +238,36 @@
       "t": "Élèves internationaux"
     },
     {
-      "text": "From the school’s 2026–27 profile, which does not say how it counts them.",
-      "of": "db16073e",
+      "text": "Re-enrollment rate",
+      "of": "523109e7",
       "at": [
-        "charlotte-country-day:size.cells[9].text"
+        "charlotte-country-day:size.cells[10].title"
       ],
-      "t": "D’après le profil 2026–27 de l’école, qui ne précise pas comment elle les compte."
+      "t": "Taux de réinscription"
+    },
+    {
+      "text": "The share of students who come back the next year.",
+      "of": "17530968",
+      "at": [
+        "charlotte-country-day:size.cells[10].text"
+      ],
+      "t": "La part des élèves qui reviennent l’année suivante."
+    },
+    {
+      "text": "Alumni network",
+      "of": "d7478e99",
+      "at": [
+        "charlotte-country-day:size.cells[11].title"
+      ],
+      "t": "Réseau d’anciens élèves"
+    },
+    {
+      "text": "“Total number of alumni network worldwide.”",
+      "of": "bae65f9d",
+      "at": [
+        "charlotte-country-day:size.cells[11].text"
+      ],
+      "t": "« Nombre total de membres du réseau d’anciens élèves dans le monde. »"
     },
     {
       "text": "Country Day has 350 full-time faculty and staff. In the Upper School, 82% of faculty hold advanced degrees. The school does not publish that figure for the Lower or Middle School, or how long teachers stay.",
@@ -379,62 +404,6 @@
         "charlotte-country-day:faculty.note.text"
       ],
       "t": "Le profil 2026–27 les énumère. Certains enseignants sont correcteurs des examens AP ou évaluateurs pour le National Board, et certains sont National Board Certified (certifiés par le National Board). Certains sont Klingenstein Fellows (un programme de leadership pour les enseignants des écoles indépendantes). D’autres ont obtenu des bourses Arts and Science ou du World Affairs Council."
-    },
-    {
-      "text": "98% of students re-enroll, Country Day says. Its alumni network counts 8,027 people worldwide.",
-      "of": "33f59845",
-      "at": [
-        "charlotte-country-day:stay.headline"
-      ],
-      "t": "98% des élèves se réinscrivent, selon Country Day. Son réseau d’anciens élèves compte 8,027 personnes dans le monde."
-    },
-    {
-      "text": "Re-enrollment rate",
-      "of": "523109e7",
-      "at": [
-        "charlotte-country-day:stay.cells[0].title"
-      ],
-      "t": "Taux de réinscription"
-    },
-    {
-      "text": "The share of students who come back the next year. The school does not say which year the rate covers.",
-      "of": "5b513663",
-      "at": [
-        "charlotte-country-day:stay.cells[0].text"
-      ],
-      "t": "La part des élèves qui reviennent l’année suivante. L’école ne précise pas quelle année ce taux concerne."
-    },
-    {
-      "text": "Alumni network",
-      "of": "d7478e99",
-      "at": [
-        "charlotte-country-day:stay.cells[1].title"
-      ],
-      "t": "Réseau d’anciens élèves"
-    },
-    {
-      "text": "“Total number of alumni network worldwide.”",
-      "of": "bae65f9d",
-      "at": [
-        "charlotte-country-day:stay.cells[1].text"
-      ],
-      "t": "« Nombre total de membres du réseau d’anciens élèves dans le monde. »"
-    },
-    {
-      "text": "Re-enrollment by division",
-      "of": "261df4f7",
-      "at": [
-        "charlotte-country-day:stay.cells[2].title"
-      ],
-      "t": "Réinscription par division"
-    },
-    {
-      "text": "The school gives one rate for the whole school.",
-      "of": "0cd664b9",
-      "at": [
-        "charlotte-country-day:stay.cells[2].text"
-      ],
-      "t": "L’école donne un seul taux pour l’ensemble de l’école."
     },
     {
       "text": "Two outside bodies accredit Country Day. A Head of School runs it, and a Board of Trustees governs it.",
@@ -1184,70 +1153,6 @@
         "charlotte-country-day:history.groups[2].entries[2].text"
       ],
       "t": "Le sceau de l’école, adopté pour la première fois en 1960, a toujours conservé un gland. L’école dit qu’il représente la patience nécessaire pour atteindre des objectifs sur une longue durée."
-    },
-    {
-      "text": "Questions the school’s own pages leave open, to bring to a tour or an admissions call.",
-      "of": "1efec13f",
-      "at": [
-        "charlotte-country-day:ask.headline"
-      ],
-      "t": "Les questions que les propres pages de l’école laissent ouvertes, à poser lors d’une visite ou d’un appel au service des admissions."
-    },
-    {
-      "text": "Who counts as faculty in the 8:1 ratio: classroom teachers only, or all teaching staff?",
-      "of": "6b369d87",
-      "at": [
-        "charlotte-country-day:ask.questions[0]"
-      ],
-      "t": "Qui compte comme enseignant dans le ratio de 8:1 : seulement les enseignants en classe, ou tout le personnel enseignant ?"
-    },
-    {
-      "text": "What is the average class size in the Lower, Middle and Upper School?",
-      "of": "540a56ae",
-      "at": [
-        "charlotte-country-day:ask.questions[1]"
-      ],
-      "t": "Quelle est la taille moyenne des classes au Lower School, au Middle School et au Upper School ?"
-    },
-    {
-      "text": "How many students are in the Lower School and the Middle School?",
-      "of": "15880071",
-      "at": [
-        "charlotte-country-day:ask.questions[2]"
-      ],
-      "t": "Combien d’élèves compte le Lower School, et combien le Middle School ?"
-    },
-    {
-      "text": "What share of Lower and Middle School faculty hold advanced degrees?",
-      "of": "ce1ab383",
-      "at": [
-        "charlotte-country-day:ask.questions[3]"
-      ],
-      "t": "Quelle part des enseignants du Lower School et du Middle School a un diplôme de troisième cycle ?"
-    },
-    {
-      "text": "How many years has the average teacher taught at Country Day?",
-      "of": "2f9b1ca9",
-      "at": [
-        "charlotte-country-day:ask.questions[4]"
-      ],
-      "t": "Depuis combien d’années l’enseignant moyen enseigne-t-il à Country Day ?"
-    },
-    {
-      "text": "Which year does the 98% re-enrollment rate cover, and is it the same in every division?",
-      "of": "9468b121",
-      "at": [
-        "charlotte-country-day:ask.questions[5]"
-      ],
-      "t": "Quelle année le taux de réinscription de 98% concerne-t-il, et est-il le même dans chaque division ?"
-    },
-    {
-      "text": "December 14, 2026",
-      "of": "89c1fb3d",
-      "at": [
-        "charlotte-country-day:ask.asOf"
-      ],
-      "t": "14 décembre 2026"
     }
   ]
 }
