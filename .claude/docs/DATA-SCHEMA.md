@@ -1325,7 +1325,6 @@ Root type `SchoolGlanceProgram` · registry `SCHOOL_GLANCE_CARDS` · `src/data/s
 |---|---|---|
 | `size` | Students & Campus | — |
 | `faculty` | The Faculty | — |
-| `stay` | Families Who Stay | — |
 | `governance` | Accreditation & Leadership | — |
 | `finances` | The School’s Finances | — |
 | `history` | History | — |
@@ -1376,7 +1375,7 @@ its entry count; — means the school does not carry that data point.
 | students enrolled | ✓ |
 | students per faculty member | ✓ |
 | re-enrollment rate | ✓ |
-| year founded | ✓ |
+| alumni worldwide | ✓ |
 
 **Students & Campus** `size`
 
@@ -1405,14 +1404,6 @@ its entry count; — means the school does not carry that data point.
 | Faculty of color | ✓ |
 | How long teachers stay | not stated |
 | *Note paragraph* | ✓ |
-
-**Families Who Stay** `stay`
-
-| Data point | Charlotte Country Day |
-|---|:-:|
-| Re-enrollment rate | ✓ |
-| Alumni network | ✓ |
-| Re-enrollment by division | not stated |
 
 **Accreditation & Leadership** `governance`
 
@@ -1505,7 +1496,7 @@ its entry count; — means the school does not carry that data point.
 
 `GlanceAskCard` — `headline`, `questions`, `asOf`, `verify?`
 
-`SchoolGlanceProgram` — `colors`, `stats`, `size?`, `faculty?`, `stay?`, `governance?`, `finances?`, `history?`, `ask?`
+`SchoolGlanceProgram` — `colors`, `stats`, `size?`, `faculty?`, `governance?`, `finances?`, `history?`, `ask?`
 
 </details>
 
@@ -2274,7 +2265,7 @@ sparser in the college-facing areas and no thinner anywhere else.
 | international-travel | — | 0/9 |
 | learning-support | — | 0/6 |
 | faith-spiritual-life | `chapel`, `classes`, `retreats`, `groups`, `beliefs`, `families`, `service`, `staff`, `parents`, `ask` | 10/11 |
-| school-at-a-glance | — | 0/7 |
+| school-at-a-glance | — | 0/6 |
 
 Read from `trinity-episcopal`'s own data files, so it tracks the real page rather than a
 plan. An area at 0 is not necessarily a failure — College Support is 0 by design.

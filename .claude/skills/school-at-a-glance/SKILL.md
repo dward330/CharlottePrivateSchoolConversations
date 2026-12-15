@@ -20,7 +20,7 @@ description: >
 # /school-at-a-glance — from a school's own website to a School at a Glance plan
 
 The first facts a parent asks for: how big the school is, how big a class is, who
-teaches, how many families stay, who accredits and runs it, how it is funded, and where
+teaches, how many families come back, who accredits and runs it, how it is funded, and where
 it came from. The flow is **read the school's own site → record every basic fact → fold
 and re-verify → score → go / no-go → design any new shape → `/plan` → `/implement`**.
 
@@ -79,9 +79,24 @@ cell order and the Ask the School questions are drafted in each plan.
   through grade 12 school that opened in 1941. It enrolled 1,745 students…") was removed
   because the tiles and the cards already say all of it. The data contract has no `lead`
   field, so never draft one in a plan. Put an overview fact in a tile or a card.
-- **Closed, the six content cards sit two to a row** (Students & Campus | Faculty, Families Who Stay |
-  Accreditation & Leadership, Finances | History) and **Ask the School spans the row**
-  (`WIDE_GLANCE_CARDS`). An open card always spans the row, and a phone shows one column.
+- **No Families Who Stay card (user, 2026-12-15).** It held Country Day's re-enrollment rate
+  and alumni count, and both are stat tiles, so the card only repeated them. The card is
+  gone from the registry. Re-enrollment and alumni figures go in the tile row. Any other
+  "who stays" fact a school publishes (families with more than one generation, say) is a
+  cell in Students & Campus. **Do not look for re-enrollment by division**: schools almost
+  never publish it, so it is no longer a data point or a NOT STATED cell.
+- **The tile row holds four tiles, never more** (it fits four at desktop width; the user
+  chose four over a fifth, narrower tile, 2026-12-15). Pick them in this order from what the
+  school publishes: total enrollment, the student-to-teacher ratio, the re-enrollment rate,
+  the alumni count. When one is not published, fill its place from the next headline
+  figure: the year founded, then average class size, then the share of faculty with
+  advanced degrees. A tile figure must also appear in its card (enrollment, ratio) or be a
+  tile only (re-enrollment, alumni); never a third place.
+- **Closed, the cards sit two to a row and every card pairs up** (user, 2026-12-15). With
+  all five content cards: Students & Campus | Faculty, Accreditation & Leadership |
+  Finances, History | Ask the School. Ask the School spans the row only when a school's
+  card count is odd (`glanceCardIsWide`), so a school missing a card still has no gap. An
+  open card always spans the row, and a phone shows one column.
 - **A long entries card scrolls in place.** An Accreditation & Leadership or History card
   with more than six entries renders in Learning Support's scroll box under a count caption
   ("39 entries. Scroll the list to see them all."), in a window 30% shorter than that box's
@@ -218,7 +233,7 @@ to its profile PDF, annual report and handbook.
 | Size | total enrollment and its year; enrollment by division; grades served; coed or single-sex; day or boarding; ZIP codes, counties or countries families come from |
 | Class size | student-to-teacher or student-to-faculty ratio (and what it counts); average class size, by division if given; class size ranges; caps |
 | Faculty | faculty count (and whether staff are included); share with advanced degrees, by division; doctorates; average tenure or years of experience; faculty from abroad |
-| Who stays | re-enrollment or retention rate and its year; retention by division; alumni count; families with more than one generation |
+| Who stays | re-enrollment or retention rate and its year (a tile); alumni count (a tile); families with more than one generation (a Students & Campus cell). Not re-enrollment by division (dropped 2026-12-15) |
 | Accreditation & governance | accrediting bodies; memberships (kept apart from accreditation); how it is governed (own board, church ministry, diocese); Head of School and start date; board size and chairs; advisory boards |
 | Finances | endowment and its date; annual fund raised; capital campaign goal and total; net assets, debt, revenue and spending mix if an annual report gives them; the annual report link |
 | History | founding date and founders; moves, campuses opened, mergers, name changes; first graduating class; heads of school; milestones the school marks itself |
@@ -264,9 +279,9 @@ Map the verified facts onto the cards. Print this table, **always with counts**:
 
 | Card | What this school can fill (verified only) | Status |
 |---|---|---|
+| Tile row | tiles: n of 4 (enrollment, ratio, re-enrollment, alumni, then fill-ins) | — |
 | Students & Campus | figures: n; not stated: m | at standard / thin / omitted |
 | The Faculty | figures: n; not stated: m | … |
-| Families Who Stay | figures: n; not stated: m | … |
 | Accreditation & Leadership | accreditors: n; leaders with a published role: n | … |
 | The School's Finances | figures: n; not stated: m | … |
 | History | dated milestones: n | … |
@@ -280,7 +295,8 @@ chips. Its point moves to Ask the School.
 
 1. a total enrollment, or a student-to-teacher ratio, is published on a live page;
 2. at least one accrediting body is named on a live page;
-3. at least **four** cards hold at least one published figure or entry;
+3. at least **three of the five** content cards hold at least one published figure or entry
+   (four of six before Families Who Stay was removed, 2026-12-15);
 4. **next-school mode only:** the school fills at least **60% of the thinnest shipped
    school's card count**, rounded up. Count it from the data files every run; never carry
    a number forward.
@@ -358,7 +374,7 @@ the `/add-school` floor now and stays off Compare until its own plan. Kept as hi
 as the checklist for anyone rebuilding the area.**
 
 - **The area itself:** topic slug `school-at-a-glance`, display name "School at a Glance",
-  the card registry (`size`, `faculty`, `stay`, `governance`, `finances`, `history`, `ask`,
+  the card registry (`size`, `faculty`, `stay` (removed 2026-12-15), `governance`, `finances`, `history`, `ask`,
   titled as in the design), the types, and a data model where **a card's cells, tiles and
   entries are lists in the data file**, so a school can carry more or different data
   points without a component change. That is what makes the standing approval cheap.

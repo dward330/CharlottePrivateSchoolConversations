@@ -6,7 +6,7 @@ was the first school (2026-12-14, plan `addschoolglanceccd`), built to the desig
 page *School at a Glance Section*, which the user approved the same day.
 
 The area answers a parent's first questions about a school: how big it is, how big a
-class is, who teaches, how many families stay, who accredits and runs it, how it is
+class is, who teaches, how many families come back, who accredits and runs it, how it is
 funded, and where it came from. It sits **after the Welcome Video and before Latest News**
 on the school page, the one research area above the news, and it heads the top group of
 both tables of contents (Welcome Video → School at a Glance → Latest News), above the
@@ -40,20 +40,29 @@ cells the design or another school shows.
 What still needs a drawing in the design project first: **a new card, a new cell kind, a
 new icon or a new tile shape.** The approval covers this area only.
 
-## Seven cards, fixed order
+## Six cards, fixed order
 
 | Key | Title | Shape |
 |---|---|---|
 | `size` | Students & Campus | grid |
 | `faculty` | The Faculty | grid |
-| `stay` | Families Who Stay | grid |
 | `governance` | Accreditation & Leadership | entries |
 | `finances` | The School’s Finances | grid |
 | `history` | History | entries |
 | `ask` | Ask the School | questions |
 
-Closed, the six content cards sit two to a row and Ask the School spans the row
-(`WIDE_GLANCE_CARDS`, user 2026-12-14); an open card always spans the row. A card a school
+Closed, the cards sit two to a row and every card pairs up: Ask the School sits beside
+History, and spans the row only when a school's card count is odd (`glanceCardIsWide`, user
+2026-12-15); an open card always spans the row.
+
+**No Families Who Stay card** (removed 2026-12-15). A school's re-enrollment rate and alumni
+count are stat tiles; another "who stays" fact is a Students & Campus cell. Re-enrollment by
+division is not a data point.
+
+**Four tiles, never more**, in this order when published: total enrollment, the
+student-to-teacher ratio, the re-enrollment rate, the alumni count; a missing one is filled
+from the year founded, then average class size, then the share of faculty with advanced
+degrees. A card a school
 has no data for is left off its file, and the page omits it. A card with zero items is
 never shipped empty.
 

@@ -1,5 +1,5 @@
-// Structured data for the "School at a Glance" research area — seven cards in a
-// fixed order: size and class size, the faculty, the families who stay,
+// Structured data for the "School at a Glance" research area — six cards in a
+// fixed order: size and class size, the faculty,
 // accreditation and leadership, the school's finances, its history, and the
 // questions to ask on the tour. Every card is optional per school, and a card
 // with zero items is omitted.
@@ -190,7 +190,6 @@ export type SchoolGlanceProgram = {
   stats: GlanceStat[]
   size?: GlanceGridCard
   faculty?: GlanceGridCard
-  stay?: GlanceGridCard
   governance?: GlanceEntriesCard
   finances?: GlanceGridCard
   history?: GlanceEntriesCard
@@ -208,26 +207,29 @@ export const SCHOOL_GLANCE_CARDS = [
   // carries no former-name link alias.
   { key: 'size', title: 'Students & Campus' },
   { key: 'faculty', title: 'The Faculty' },
-  { key: 'stay', title: 'Families Who Stay' },
+  // Families Who Stay was removed (user, 2026-12-15): its re-enrollment and
+  // alumni figures are stat tiles, so the card only repeated them.
   { key: 'governance', title: 'Accreditation & Leadership' },
   { key: 'finances', title: 'The School’s Finances' },
   { key: 'history', title: 'History' },
   { key: 'ask', title: 'Ask the School' },
 ] as const satisfies readonly {
-  key: 'size' | 'faculty' | 'stay' | 'governance' | 'finances' | 'history' | 'ask'
+  key: 'size' | 'faculty' | 'governance' | 'finances' | 'history' | 'ask'
   title: string
 }[]
 
 export type SchoolGlanceCardKey = (typeof SCHOOL_GLANCE_CARDS)[number]['key']
 
 /**
- * Cards that span the full grid row even when closed. Closed, the six content
- * cards sit two to a row (Students & Campus | Faculty, Families Who Stay | Accreditation &
- * Leadership, Finances | History) and Ask the School spans the row, as it does
- * in Learning Support and Faith & Spiritual Life (user, 2026-12-14). An open
- * card always spans the row (`.note-card[open]`), and a phone shows one column.
+ * Whether a card spans the full grid row when closed. Closed cards sit two to
+ * a row, and every card pairs up, so the row never has a gap (user,
+ * 2026-12-15): Ask the School sits beside History when a school's card count
+ * is even, and spans the row only when the count is odd. An open card always
+ * spans the row (`.note-card[open]`), and a phone shows one column.
  */
-export const WIDE_GLANCE_CARDS: ReadonlySet<SchoolGlanceCardKey> = new Set(['ask'])
+export function glanceCardIsWide(key: SchoolGlanceCardKey, cardCount: number): boolean {
+  return key === 'ask' && cardCount % 2 === 1
+}
 
 /* ------------------------------------------------------------ school data -- */
 

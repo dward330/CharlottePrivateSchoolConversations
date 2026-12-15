@@ -182,7 +182,7 @@ import {
   schoolGlanceProgram,
   loadSchoolGlanceOverlay,
   SCHOOL_GLANCE_CARDS,
-  WIDE_GLANCE_CARDS,
+  glanceCardIsWide,
 } from '../data/schoolGlance.ts'
 import { SchoolGlanceCardBody, SchoolGlanceStatBand } from '../components/SchoolGlance.tsx'
 import { WelcomeVideo, ClassVideo, PlayIcon } from '../components/WelcomeVideo.tsx'
@@ -1760,10 +1760,10 @@ export function SchoolDetail({ slug }: { slug: string }) {
           </div>
         )}
 
-        {/* School at a Glance: seven cards in the fixed order set by
-            SCHOOL_GLANCE_CARDS. Closed, six sit two to a row and Ask the School
-            spans the row (WIDE_GLANCE_CARDS, user 2026-12-14). Titles are
-            constant chrome. */}
+        {/* School at a Glance: up to six cards in the fixed order set by
+            SCHOOL_GLANCE_CARDS. Closed, they sit two to a row; Ask the School
+            spans the row only when the count is odd (glanceCardIsWide, user
+            2026-12-15). Titles are constant chrome. */}
         {ready && t.slug === 'school-at-a-glance' && glance && (
           <div className="note-cards">
             {sgCards.map((card) => (
@@ -1771,7 +1771,7 @@ export function SchoolDetail({ slug }: { slug: string }) {
                 key={card.key}
                 id={cardLinkId(areaEn, cardTitle(enT, 'school-at-a-glance', card.key, card.title))}
                 data-card={`school-at-a-glance:${card.key}`}
-                className={`note-card note-card-report note-card-ls${WIDE_GLANCE_CARDS.has(card.key) ? ' note-card-wide' : ''}`}
+                className={`note-card note-card-report note-card-ls${glanceCardIsWide(card.key, sgCards.length) ? ' note-card-wide' : ''}`}
               >
                 <summary>
                   <span className="note-card-head">

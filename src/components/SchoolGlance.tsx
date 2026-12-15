@@ -220,7 +220,7 @@ function StatStrip({ stats }: { stats: GlanceStat[] }) {
 
 /* ----------------------------------------------------------------- cards -- */
 
-/** Size, Faculty, Families Who Stay and Finances: a grid of figure cells. */
+/** Size, Faculty and Finances: a grid of figure cells. */
 function GridBody({ data }: { data: GlanceGridCard }) {
   return (
     <div className="ls-body">
@@ -345,8 +345,6 @@ export function SchoolGlanceCardBody({
       return <GridBody data={program.size!} />
     case 'faculty':
       return <GridBody data={program.faculty!} />
-    case 'stay':
-      return <GridBody data={program.stay!} />
     case 'governance':
       return <EntriesBody data={program.governance!} />
     case 'finances':

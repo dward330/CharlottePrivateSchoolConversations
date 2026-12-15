@@ -65,7 +65,7 @@ export const charlotteCountryDay: SchoolGlanceProgram = {
       label: 're-enrollment rate',
       note: 'students returning the next year; the school does not say which year',
     },
-    { value: '1941', label: 'year founded', note: 'opened September 22, 1941' },
+    { value: '8,027', label: 'alumni worldwide', note: 'the school’s count of its alumni network' },
   ],
 
   size: {
@@ -195,31 +195,6 @@ export const charlotteCountryDay: SchoolGlanceProgram = {
     verify: [
       'The Upper School page prints “82% Upper School facultly hold advanced degrees” (the school’s typo), so the cell paraphrases rather than quotes. The profile gives 82% too.',
     ],
-  },
-
-  stay: {
-    headline: '98% of students re-enroll, Country Day says. Its alumni network counts 8,027 people worldwide.',
-    cells: [
-      {
-        icon: 'refresh',
-        title: 'Re-enrollment rate',
-        value: '98%',
-        text: 'The share of students who come back the next year. The school does not say which year the rate covers.',
-      },
-      {
-        icon: 'globe',
-        title: 'Alumni network',
-        value: '8,027',
-        text: '“Total number of alumni network worldwide.”',
-      },
-      {
-        icon: 'bars',
-        title: 'Re-enrollment by division',
-        status: 'notStated',
-        text: 'The school gives one rate for the whole school.',
-      },
-    ],
-    sources: [ABOUT],
   },
 
   governance: {
@@ -474,7 +449,7 @@ export const charlotteCountryDay: SchoolGlanceProgram = {
       'How many students are in the Lower School and the Middle School?',
       'What share of Lower and Middle School faculty hold advanced degrees?',
       'How many years has the average teacher taught at Country Day?',
-      'Which year does the 98% re-enrollment rate cover, and is it the same in every division?',
+      'Which year does the 98% re-enrollment rate cover?',
     ],
     asOf: 'December 14, 2026',
   },
