@@ -7,7 +7,7 @@
 Every level and category of school data this app presents, derived from the code that
 defines it. This is the answer to "what do we hold on a school, and where does it live?"
 
-**13 schools × 15 research areas**, 607 ingested research documents.
+**13 schools × 15 research areas**, 608 ingested research documents.
 
 This file is **generated**. Adding a research area, a card, or a Compare row updates it
 on the next `npm run schema`; `npm run check:schema` fails the build if it has drifted,
@@ -57,7 +57,7 @@ exists yet and **the section does not render at all** for that school.
 
 | Research area | Slug | Cannon | Carmel Christian | Charlotte Catholic High | Charlotte Christian | Charlotte Country Day | Charlotte Latin | Charlotte Preparatory | Covenant Day | Davidson Day | Gaston Day | Hickory Grove Christian | Providence Day | Trinity Episcopal |
 |---|---|--:|--:|--:|--:|--:|--:|--:|--:|--:|--:|--:|--:|--:|
-| School at a Glance | `school-at-a-glance` | — | — | — | — | 1 | — | — | — | — | — | — | — | — |
+| School at a Glance | `school-at-a-glance` | — | — | — | — | 1 | 1 | — | — | — | — | — | — | — |
 | Admissions | `admissions` | — | — | — | 2 | 3 | 2 | 2 | 2 | — | — | 4 | 3 | 2 |
 | Course Offerings | `course-offerings` | 2 | 2 | 2 | 2 | 2 | 2 | 1 | 4 | 2 | 1 | 3 | 4 | 2 |
 | Global Exposure | `international-travel` | 2 | — | — | 2 | 2 | 2 | — | — | 2 | — | — | 7 | — |
@@ -88,7 +88,7 @@ research dossier folds in behind a structured card.
 
 | Card key | Label | Schools | Distinct subtopic phrasings |
 |---|---|--:|--:|
-| `redesign-research` | School at a Glance Research (2026) | 1/13 | 1 |
+| `redesign-research` | School at a Glance Research (2026) | 2/13 | 1 |
 
 ### Admissions `admissions`
 
@@ -1371,95 +1371,124 @@ its entry count; — means the school does not carry that data point.
 
 **Stat tiles**
 
-| Data point | Charlotte Country Day |
-|---|:-:|
-| students enrolled | ✓ |
-| students per faculty member | ✓ |
-| re-enrollment rate | ✓ |
-| alumni worldwide | ✓ |
+| Data point | Charlotte Country Day | Charlotte Latin |
+|---|:-:|:-:|
+| students enrolled | ✓ | ✓ |
+| students per faculty member | ✓ | — |
+| re-enrollment rate | ✓ | — |
+| alumni worldwide | ✓ | — |
+| students per teacher | — | ✓ |
+| year founded | — | ✓ |
+| alumni | — | ✓ |
 
 **Students & Campus** `size`
 
-| Data point | Charlotte Country Day |
-|---|:-:|
-| Students enrolled | ✓ |
-| Upper School students | ✓ |
-| Lower and Middle School students | not stated |
-| Students per faculty member | ✓ |
-| Students per faculty member, Upper School | ✓ |
-| Average class size | not stated |
-| Where families live | ✓ |
-| Campuses | ✓ |
-| Students of color | ✓ |
-| International students | ✓ |
-| Re-enrollment rate | ✓ |
-| Alumni network | ✓ |
+| Data point | Charlotte Country Day | Charlotte Latin |
+|---|:-:|:-:|
+| Students enrolled | ✓ | ✓ |
+| Upper School students | ✓ | ✓ |
+| Lower and Middle School students | not stated | not stated |
+| Students per faculty member | ✓ | — |
+| Students per faculty member, Upper School | ✓ | — |
+| Average class size | not stated | not stated |
+| Where families live | ✓ | — |
+| Campuses | ✓ | — |
+| Students of color | ✓ | — |
+| International students | ✓ | — |
+| Re-enrollment rate | ✓ | not stated |
+| Alumni network | ✓ | — |
+| Students per teacher | — | ✓ |
+| Grades served | — | ✓ |
+| Campus | — | ✓ |
+| Alumni | — | ✓ |
 
 **The Faculty** `faculty`
 
-| Data point | Charlotte Country Day |
-|---|:-:|
-| Faculty and staff | ✓ |
-| Upper School staff | ✓ |
-| Advanced degrees, Upper School | ✓ |
-| Advanced degrees, Lower and Middle School | not stated |
-| Professional development, Upper School | ✓ |
-| Faculty of color | ✓ |
-| How long teachers stay | not stated |
-| *Note paragraph* | ✓ |
+| Data point | Charlotte Country Day | Charlotte Latin |
+|---|:-:|:-:|
+| Faculty and staff | ✓ | — |
+| Upper School staff | ✓ | — |
+| Advanced degrees, Upper School | ✓ | ✓ |
+| Advanced degrees, Lower and Middle School | not stated | not stated |
+| Professional development, Upper School | ✓ | ✓ |
+| Faculty of color | ✓ | — |
+| How long teachers stay | not stated | not stated |
+| *Note paragraph* | ✓ | ✓ |
+| Faculty and staff, whole school | — | not stated |
+| Upper School faculty and staff | — | ✓ |
 
 **Accreditation & Leadership** `governance`
 
-| Data point | Charlotte Country Day |
-|---|:-:|
-| ACCREDITED · Southern Association of Colleges and Schools | ✓ |
-| ACCREDITED · Southern Association of Independent Schools | ✓ |
-| MEMBER · National and state associations | ✓ |
-| HEAD · Dr. Tara Christie Kinsey, Head of School | ✓ |
-| LEADER · Division heads | ✓ |
-| BOARD · Board of Trustees, 2026–27 | ✓ |
-| MISSION · The school’s mission | ✓ |
-| PLAN · The Bold Visionary Plan | ✓ |
+| Data point | Charlotte Country Day | Charlotte Latin |
+|---|:-:|:-:|
+| ACCREDITED · Southern Association of Colleges and Schools | ✓ | — |
+| ACCREDITED · Southern Association of Independent Schools | ✓ | ✓ |
+| MEMBER · National and state associations | ✓ | — |
+| HEAD · Dr. Tara Christie Kinsey, Head of School | ✓ | — |
+| LEADER · Division heads | ✓ | ✓ |
+| BOARD · Board of Trustees, 2026–27 | ✓ | ✓ |
+| MISSION · The school’s mission | ✓ | ✓ |
+| PLAN · The Bold Visionary Plan | ✓ | — |
+| HEAD · Chuck Baldecchi, Head of School | — | ✓ |
+| PLAN · Latin Leads: The Five Goals | — | ✓ |
 
 **The School’s Finances** `finances`
 
-| Data point | Charlotte Country Day |
-|---|:-:|
-| Endowment | ✓ |
-| Annual fund, 2025–26 | ✓ |
-| Annual fund’s share of the budget | ✓ |
-| What tuition covers | ✓ |
-| Average gift | ✓ |
-| Endowment and scholarship funds | ✓ |
-| Annual report | not stated |
+| Data point | Charlotte Country Day | Charlotte Latin |
+|---|:-:|:-:|
+| Endowment | ✓ | not stated |
+| Annual fund, 2025–26 | ✓ | — |
+| Annual fund’s share of the budget | ✓ | — |
+| What tuition covers | ✓ | ✓ |
+| Average gift | ✓ | — |
+| Endowment and scholarship funds | ✓ | — |
+| Annual report | not stated | — |
+| Total raised, 2025–26 | — | ✓ |
+| Latin Fund, 2025–26 | — | ✓ |
+| Operating support, 2025–26 | — | ✓ |
+| Gifts to the endowment, 2025–26 | — | ✓ |
+| Latin Fund donors | — | ✓ |
+| Parent participation | — | ✓ |
+| Alumni donors | — | ✓ |
+| Vision2020 campaign | — | ✓ |
+| Financial report | — | not stated |
 
 **History** `history`
 
-| Data point | Charlotte Country Day |
-|---|:-:|
-| 1941 · The school opens | ✓ |
-| 1951 · A financial aid commitment | ✓ |
-| 1951 · French from preschool | ✓ |
-| 1960 · The Cannon Campus opens | ✓ |
-| 1962 · The first graduating class | ✓ |
-| 1968 · The campus doubles | ✓ |
-| 1980 · Merger with Carmel Academy | ✓ |
-| 1980 · The Buccaneers | ✓ |
-| 1980 · Before- and after-school care begins | ✓ |
-| 1982 · English as a Second Language | ✓ |
-| 1987 · Sports medicine on campus | ✓ |
-| 1988 · The International Studies Program begins | ✓ |
-| 1992 · The IB Diploma Program begins | ✓ |
-| 2009 · A new Head of School | ✓ |
-| 2018 · Two new buildings | ✓ |
-| 2020 · The Belk Upper School Learning Center opens | ✓ |
-| 2022 · Our Farm becomes an outdoor learning lab | ✓ |
-| 2025 · A new Head of School | ✓ |
-| 2026 · The Bold Visionary Plan | ✓ |
-| Group: Heads of School | 16 entries |
-| Group: Seal, motto and colors | 3 entries |
+| Data point | Charlotte Country Day | Charlotte Latin |
+|---|:-:|:-:|
+| 1941 · The school opens | ✓ | — |
+| 1951 · A financial aid commitment | ✓ | — |
+| 1951 · French from preschool | ✓ | — |
+| 1960 · The Cannon Campus opens | ✓ | — |
+| 1962 · The first graduating class | ✓ | — |
+| 1968 · The campus doubles | ✓ | — |
+| 1980 · Merger with Carmel Academy | ✓ | — |
+| 1980 · The Buccaneers | ✓ | — |
+| 1980 · Before- and after-school care begins | ✓ | — |
+| 1982 · English as a Second Language | ✓ | — |
+| 1987 · Sports medicine on campus | ✓ | — |
+| 1988 · The International Studies Program begins | ✓ | — |
+| 1992 · The IB Diploma Program begins | ✓ | — |
+| 2009 · A new Head of School | ✓ | — |
+| 2018 · Two new buildings | ✓ | — |
+| 2020 · The Belk Upper School Learning Center opens | ✓ | — |
+| 2022 · Our Farm becomes an outdoor learning lab | ✓ | — |
+| 2025 · A new Head of School | ✓ | — |
+| 2026 · The Bold Visionary Plan | ✓ | — |
+| Group: Heads of School | 16 entries | 6 entries |
+| Group: Seal, motto and colors | 3 entries | — |
+| 1970 · The school opens | — | ✓ |
+| 1970 · The Hawks | — | ✓ |
+| 1986 · Thies Auditorium | — | ✓ |
+| 2019 · A new Head of School | — | ✓ |
+| 2021 · Vision2020 ends | — | ✓ |
+| 2021–22 · A new strategic plan | — | ✓ |
+| 2024 · Thies Auditorium renovated | — | ✓ |
+| Group: Board Chairs | — | 21 entries |
+| Group: Motto and core values | — | 1 entries |
 
-**Schools with data:** 1/13 — absent: `cannon`, `carmel-christian`, `charlotte-catholic`, `charlotte-christian`, `charlotte-latin`, `charlotte-prep`, `covenant-day`, `davidson-day`, `gaston-day`, `hickory-grove-christian`, `providence-day`, `trinity-episcopal`
+**Schools with data:** 2/13 — absent: `cannon`, `carmel-christian`, `charlotte-catholic`, `charlotte-christian`, `charlotte-prep`, `covenant-day`, `davidson-day`, `gaston-day`, `hickory-grove-christian`, `providence-day`, `trinity-episcopal`
 
 <details><summary>Types defined in <code>schoolGlance.ts</code> (16)</summary>
 

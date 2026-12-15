@@ -3,7 +3,8 @@
 One file per school, `<slug>.ts`, exporting a `SchoolGlanceProgram` (types and the card
 registry are in [`../schoolGlance.ts`](../schoolGlance.ts)). Charlotte Country Day School
 was the first school (2026-12-14, plan `addschoolglanceccd`), built to the design project
-page *School at a Glance Section*, which the user approved the same day.
+page *School at a Glance Section*, which the user approved the same day. Charlotte Latin
+School followed on 2026-12-15 (plan `addschoolglancelatin`), with no new card or cell shape.
 
 The area answers a parent's first questions about a school: how big it is, how big a
 class is, who teaches, how many families come back, who accredits and runs it, how it is

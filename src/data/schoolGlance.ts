@@ -231,7 +231,8 @@ export function glanceCardIsWide(index: number, cardCount: number): boolean {
 /* ------------------------------------------------------------ school data -- */
 
 /**
- * Per-school entries live in ./schoolGlance/<slug>.ts. Charlotte Country Day is
+ * Per-school entries live in ./schoolGlance/<slug>.ts. Charlotte Country Day
+ * (plan addschoolglanceccd) and Charlotte Latin (plan addschoolglancelatin) are
  * researched; every other school is ABSENT rather than present-and-empty, and
  * with no source-material folder the section never renders on its page.
  */
@@ -244,9 +245,11 @@ import {
   type OverlayFile,
 } from '../lib/localizeData.ts'
 import { charlotteCountryDay } from './schoolGlance/charlotte-country-day.ts'
+import { charlotteLatin } from './schoolGlance/charlotte-latin.ts'
 
 const PROGRAMS: Record<string, SchoolGlanceProgram> = {
   'charlotte-country-day': charlotteCountryDay,
+  'charlotte-latin': charlotteLatin,
 }
 
 /* ---------------------------------------------------------- translations -- */

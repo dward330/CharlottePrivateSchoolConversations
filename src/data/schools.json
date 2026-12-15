@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-14",
+  "generated": "2026-12-15",
   "description": "Charlotte private-school research manifest. Topics x schools x documents.",
   "schools": [
     {
@@ -571,6 +571,11 @@
     {
       "topic_slug": "school-at-a-glance",
       "school_slug": "charlotte-country-day",
+      "doc_count": 1
+    },
+    {
+      "topic_slug": "school-at-a-glance",
+      "school_slug": "charlotte-latin",
       "doc_count": 1
     },
     {
@@ -6898,6 +6903,16 @@
       "subtopic": "Official Site Research",
       "source_file": "source-material/school-at-a-glance/charlotte-country-day/Charlotte Country Day - School at a Glance - Official Site Research.md",
       "note_file": ".claude/docs/school-at-a-glance/charlotte-country-day.md",
+      "type": "md"
+    },
+    {
+      "school_slug": "charlotte-latin",
+      "school": "Charlotte Latin School",
+      "topic_slug": "school-at-a-glance",
+      "topic": "School at a Glance",
+      "subtopic": "Official Site Research",
+      "source_file": "source-material/school-at-a-glance/charlotte-latin/Charlotte Latin - School at a Glance - Official Site Research.md",
+      "note_file": ".claude/docs/school-at-a-glance/charlotte-latin.md",
       "type": "md"
     }
   ]

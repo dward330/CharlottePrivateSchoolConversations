@@ -146,6 +146,7 @@
       ],
       "review": [
         { "file": "src/data/collegeSupportPrograms/<slug>.ts", "field": "the Upper School enrollment, the farm acreage and the Upper School faculty figures (for Country Day: 536, the 330-acre farm, 83 teaching and administrative staff, 82% with advanced degrees, 100% in professional development)", "why": "both areas print these figures, so they must match (plan addschoolglanceccd)" },
+        { "file": "src/data/sportsPrograms/<slug>.ts", "field": "campus acreage (for Charlotte Latin: the 128-acre campus, in the Sports Offered intro and the facilities card)", "why": "School at a Glance's Campus cell prints the same figure (plan addschoolglancelatin)" },
         { "file": "src/data/overlays/school-at-a-glance.<lang>.json", "field": "changed, added or moved units", "why": "translation (Phase 2): inserts and removals shift `at` paths, so re-splice by stamp" }
       ],
       "commands": [
@@ -163,6 +164,20 @@
       "auto": [],
       "review": [
         { "file": "src/data/schoolGlance/<slug>.ts", "field": "the cells that restate College Support: Students & Campus (Upper School students; Campuses, which names the farm acreage) and The Faculty (Upper School staff; Advanced degrees, Upper School; Professional development, Upper School)", "why": "School at a Glance prints the same figures (for Country Day: 536, the 330-acre farm, 83 staff, 82% and 100%), so they must match (plan addschoolglanceccd)" }
+      ],
+      "commands": [
+        "npm run check:consistency -- --report"
+      ]
+    },
+    {
+      "id": "sports",
+      "title": "Sports cards (src/data/sportsPrograms)",
+      "triggers": [
+        "src/data/sportsPrograms/**"
+      ],
+      "auto": [],
+      "review": [
+        { "file": "src/data/schoolGlance/<slug>.ts", "field": "the Students & Campus Campus cell (for Charlotte Latin: 128 acres)", "why": "Sports prints the same campus acreage, so the two must match (plan addschoolglancelatin)" }
       ],
       "commands": [
         "npm run check:consistency -- --report"
