@@ -11,7 +11,8 @@ already transcribed in
 and its **2025–26 Gratitude Report** (an Issuu flipbook linked from the live Latin Fund page;
 its pages were read as the publisher's page images). The **strategic plan** lives on a
 Squarespace site that the school's own About page links as "Strategic Plan". Nothing here is
-from a third party. Figures are copied char-for-char. **No student is named in this record**:
+from a third party, except that the school's own **Form 990** (its federal tax return) was read
+through ProPublica's Nonprofit Explorer, added 2026-12-15 at the user's direction (P18). Figures are copied char-for-char. **No student is named in this record**:
 the homepage social feed, the news board, the Gratitude Report's "My Latin Story" pages and a
 memorial endowment carry student or former-student names, and none is recorded.
 
@@ -45,6 +46,11 @@ memorial endowment carry student or former-student names, and none is recorded.
   https://www.charlottelatin.org/about/school-news/news-details/~board/news/post/charlotte-latin-unveils-new-hawk-logo
 - **P16 — The Nest**: https://www.charlottelatin.org/student-life/nest
 - **P17 — Employment**: https://www.charlottelatin.org/about/employment
+- **P18 — Form 990, tax year 2024 (fiscal year July 1, 2024 – June 30, 2025)**, filed 2026-05-05,
+  Charlotte Latin Schools Inc, EIN 56-0944449, read on ProPublica Nonprofit Explorer:
+  https://projects.propublica.org/nonprofits/organizations/560944449/202631259349302363/full
+  (organization page: https://projects.propublica.org/nonprofits/organizations/560944449).
+  The user named this site a reputable source for the schools' tax filings (2026-12-15).
 - Also read, no basic facts found: Admissions (https://www.charlottelatin.org/admissions),
   Application Process, Academics, Lower School, Middle School, Upper School, Community,
   Belonging, and Global Education, Portrait of a Latin Leader, Meet Our Team, Leading
@@ -121,7 +127,24 @@ From the live pages:
 - Vision2020 (pop-up post): "Charlotte Latin’s largest capital campaign to date, Vision2020 ended in June 2021 with $31.8 million raised. Thanks to our Vision2020 donors, the Latin community now benefits from the Howard Levine Athletic Campus, the Inlustrate Orbem Building, the McIntosh Leadership Center, Hawks’ Club, and the Anderson-Middendorf Strength Center. In addition, Vision2020 allowed for greater access and affordability for our community, with investment in financial aid and a newly-created faculty investment fund." — P10
 - The Honor and Glory Campaign (pop-up post): "The Honor Glory Campaign was established to invest in our student-athletes, our coaches, and our facilities. … facility upgrades include field lighting, new turf fields, and two indoor/covered spaces for year-round use." — P10 (no goal or total published)
 - Thies Campaign (pop-up post): "Since 1986, Thies Auditorium has hosted big moments for every Latin family … Through the generosity of the Latin community, Thies underwent its first major renovation in Summer 2024, reopening for the 2024–25 school year reflecting Latin’s excellence." — P10 (the post's arts-endowment sentence names a former student: not carried)
-- Endowment value: **not found**. A financial report with revenue, spending, net assets or debt: **not found** (P13 reports gifts only). Annual fund's share of the budget: **not found**.
+- Endowment value: **not found on the school's site**; given by its Form 990 (below). A financial report with revenue, spending, net assets or debt: **not found on the school's site** (P13 reports gifts only). Annual fund's share of the budget: **not found**.
+
+From P18, the school's **Form 990 for the year ending June 30, 2025**, Schedule D, Part V "Endowment Funds" (columns: current year, prior year, two, three and four years back):
+
+- "1a Beginning of year balance" 54,459,035 · 47,450,820 · 41,902,202 · 45,854,864 · 36,973,414
+- "b Contributions" 2,220,856 · 2,418,867 · 2,122,147 · 3,331,442 · 290,100
+- "c Net investment earnings, gains, and losses" 6,138,692 · 5,793,404 · 4,159,526 · -5,886,604 · 10,083,102
+- "d Grants or scholarships" 613,310 · 693,300 · 670,200 · 435,975 · 386,700
+- "e Other expenditures for facilities and programs" 1,257,399 · 510,756 · 62,855 · 961,525 · 1,105,052
+- "g End of year balance" **60,947,874** · 54,459,035 · 47,450,820 · 41,902,202 · 45,854,864
+- Line 2: "Board designated or quasi-endowment 44.327 %" · "Permanent endowment 55.673 %" · "Term endowment 0 %"
+- Line 3a: endowment funds held by unrelated or related organizations: "No" · "No"
+
+Printed: the end-of-year balance, **$60,947,874 as of June 30, 2025**. The 990 runs a year behind the
+Gratitude Report: its endowment contributions (2,220,856) are for 2024–25, while the report's $700,959 is
+2025–26 gifts, so the two are different years and are not compared on the page. ProPublica's summary for
+the same filing gives revenue $64,437,871, expenses $56,664,705 and net assets $116,650,864; those were
+not read from the return itself and are not printed.
 
 ## History
 
@@ -182,6 +205,14 @@ Targeted at class size, the ratio, re-enrollment and accreditation: the site sea
 tab), the Employment page, The Nest, Campus Map, Meet Our Team and the homepage in full. It
 found the homepage strip (9:1 ratio, 1500 + students, 128 acres). Class size, re-enrollment
 and a named accreditor on an HTML page stayed not found.
+
+### Form 990 read 2026-12-15 (plan addschoolglancelatin, implement)
+
+At the user's direction, read the school's newest Form 990 on ProPublica in Claude in Chrome: the
+organization page → the fiscal year ending June 2025 → View Filing → the Schedule D frame, opened at
+its own URL (`/nonprofits/full_text/202631259349302363/IRS990ScheduleD`, which redirects to a signed
+copy titled "TY 2024 Form 990 Schedule D"; a scripted fetch of it returns 403). Part V was copied
+from that page's text. Its header reads "Submission: 2026-05-05 TIN: 56-0944449".
 
 ### Re-verification 2026-12-15 (/school-at-a-glance)
 

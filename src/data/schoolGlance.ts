@@ -17,7 +17,9 @@
 //  - ONLY THE SCHOOL'S OWN LIVE PAGES ARE EVIDENCE. No third-party page. A
 //    school PDF is a source too, but when it disagrees with a live page, the
 //    live page wins (2026-12-06 rule). Every card's `sources` lists the
-//    specific pages, never a bare homepage.
+//    specific pages, never a bare homepage. For a financial fact the site does
+//    not publish, the school's own Form 990, read on ProPublica Nonprofit
+//    Explorer, is the secondary source (user, 2026-12-15).
 //  - A GAP IS SHOWN, NEVER BLANK. A basic fact the school's pages do not state
 //    is a cell with `status: 'notStated'`, which renders a dashed NOT STATED
 //    chip in place of the figure. That is not the same claim as "not true".

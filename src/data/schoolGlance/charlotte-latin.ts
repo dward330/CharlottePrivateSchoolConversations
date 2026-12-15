@@ -7,7 +7,10 @@
 // 2025–26 Gratitude Report, an Issuu flipbook linked from the live Latin Fund
 // page. The strategic plan "Latin Leads" lives on the school's own
 // strategic-plan site on another domain (round-guppy-2m47.squarespace.com),
-// linked as "Strategic Plan" from the school's About page. The full record,
+// linked as "Strategic Plan" from the school's About page. One figure, the
+// endowment, is from the school's own Form 990 (federal tax return), read on
+// ProPublica Nonprofit Explorer: the secondary source for financials the
+// school's site does not publish (user, 2026-12-15). The full record,
 // every quote with its URL, the facts the school states two ways and the facts
 // it does not state are in
 // source-material/school-at-a-glance/charlotte-latin/
@@ -65,6 +68,10 @@ const PROFILE: Source = {
 const GRATITUDE: Source = {
   label: '2025–26 Gratitude Report',
   url: 'https://issuu.com/charlottelatinschool/docs/charlotte_latin_school_gratitude_report_2025_26',
+}
+const TAX: Source = {
+  label: 'Form 990 tax filing, year ending June 30, 2025 (ProPublica Nonprofit Explorer)',
+  url: 'https://projects.propublica.org/nonprofits/organizations/560944449/202631259349302363/full',
 }
 const PLAN: Source = {
   label: 'Latin Leads strategic plan',
@@ -251,7 +258,7 @@ export const charlotteLatin: SchoolGlanceProgram = {
 
   finances: {
     headline:
-      'Charlotte Latin raised $4,391,938 in gifts in 2025–26, including $2,804,607 for the Latin Fund. The school says tuition pays for only 83% of the cost of a Latin education. It does not publish the size of its endowment.',
+      'Charlotte Latin raised $4,391,938 in gifts in 2025–26, including $2,804,607 for the Latin Fund. The school says tuition pays for only 83% of the cost of a Latin education. Its federal tax filing puts its endowment at $60,947,874 on June 30, 2025.',
     cells: [
       {
         icon: 'heart',
@@ -280,8 +287,8 @@ export const charlotteLatin: SchoolGlanceProgram = {
       {
         icon: 'bank',
         title: 'Endowment',
-        status: 'notStated',
-        text: 'The school does not publish the size of its endowment, which it began in the 1980s.',
+        value: '$60,947,874',
+        text: 'Its size on June 30, 2025, from the school’s latest federal tax filing (Form 990). The school began its endowment in the 1980s.',
       },
       {
         icon: 'users',
@@ -317,11 +324,12 @@ export const charlotteLatin: SchoolGlanceProgram = {
         icon: 'doc',
         title: 'Financial report',
         status: 'notStated',
-        text: 'The school does not publish its income, spending or debt. Financial aid totals are in Financial Aid & Tuition.',
+        text: 'The school’s site posts no annual report of its income, spending or debt. Financial aid totals are in Financial Aid & Tuition.',
       },
     ],
-    sources: [GRATITUDE, LATINFUND, ENDOWED, CAPITAL],
+    sources: [GRATITUDE, LATINFUND, ENDOWED, CAPITAL, TAX],
     verify: [
+      'Endowment: Form 990 for tax year 2024 (July 2024 – June 2025, filed 2026-05-05), Schedule D, Part V, line 1g, read on ProPublica 2026-12-15. The school’s site gives no size. The 990 runs a year behind the Gratitude Report’s 2025–26 gifts, so the two are not compared.',
       'Gratitude Report (an Issuu flipbook) read from its page images: report pages 3, 8 and 9. The three parts sum to the total.',
       'The Honor and Glory and Thies campaigns publish no goal or total.',
     ],

@@ -131,6 +131,11 @@ on the first card; that changed at the English review.)
   difference goes in a `verify` note, and the cell's text names both figures and their pages
   only when it is big enough to matter to a parent. Country Day's 1,745 against 1,746 students is not (user,
   2026-12-14: "its only off by 1 person count").
+- **Financials: the live site first, the school's Form 990 second** (user, 2026-12-15).
+  When the site does not publish a financial fact, the school's own federal tax return,
+  read on ProPublica Nonprofit Explorer, may fill the cell, dated to its fiscal year and
+  cited to the filing. It never replaces a figure the site prints. Method: Step 2b of the
+  `/school-at-a-glance` skill. Charlotte Latin's endowment is the first.
 - **A gap is shown, never blank.** A basic fact the pages do not state is a `notStated`
   cell. That is not the same claim as "not true".
 - **Figures are copied char-for-char**, authored once, never converted (`117 acres`,

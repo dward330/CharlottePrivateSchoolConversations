@@ -418,7 +418,9 @@ floor** (user, 2026-12-14, "Count it now"): every school, K–8 included, can pu
 basic facts, and `/add-school` gives every new school the section. Read the floor from
 `npm run coverage:floor`, never from here.
 
-A basic fact the school's pages do not state is a NOT STATED cell, never a blank. Closed,
+A basic fact the school's pages do not state is a NOT STATED cell, never a blank. For a
+financial fact the site leaves out (an endowment, say), the school's own Form 990 on ProPublica
+Nonprofit Explorer is the secondary source, dated to its fiscal year (user, 2026-12-15). Closed,
 the cards sit two to a row and an odd last card spans the row; a long Accreditation
 & Leadership or History card scrolls in place, in a window 30% shorter than Learning
 Support's staff list, and prints in full; related cells sit side by side (user, 2026-12-14).

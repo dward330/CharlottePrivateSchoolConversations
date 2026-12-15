@@ -1436,7 +1436,7 @@ its entry count; — means the school does not carry that data point.
 
 | Data point | Charlotte Country Day | Charlotte Latin |
 |---|:-:|:-:|
-| Endowment | ✓ | not stated |
+| Endowment | ✓ | ✓ |
 | Annual fund, 2025–26 | ✓ | — |
 | Annual fund’s share of the budget | ✓ | — |
 | What tuition covers | ✓ | ✓ |
