@@ -288,7 +288,7 @@ asks the developer which confirmed findings to fix (`/implement` step 5b), fixes
 reports the count per pass (found, confirmed, fixed, declined, rejected) in the Phase 1
 hand-back. When anything was fixed, a second pass checks only the fixes and asks the same way,
 a third pass does the same for the second pass's fixes, and a fourth for the third pass's
-fixes, capped at four passes. It runs
+fixes and any change made after pass 3, capped at four passes. It runs
 before the user's wording review, not after Phase 2, because a defect caught in English is one
 fix, and caught after translation it is ten.
 

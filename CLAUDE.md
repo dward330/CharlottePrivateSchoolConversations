@@ -52,7 +52,7 @@ lost. That is the bar a plan is written to.
 spawns a fresh agent to try to prove the work wrong. `/implement` then checks the findings
 itself and asks you which to fix. A second pass checks those fixes and asks again, a third
 pass does the same for the second pass's fixes (user, 2026-12-07), and a fourth for the third
-pass's fixes (never a fifth; user, 2026-12-15). Phase 2 is
+pass's fixes and any change made after pass 3 (never a fifth; user, 2026-12-15). Phase 2 is
 not reviewed. A plan never needs to list this step.
 
 **Every plan that touches user-facing text is built English-first, in two phases.**

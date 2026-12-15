@@ -179,7 +179,7 @@ and leave the index telling the truth about what shipped.
 | 2 | **Gate** — approvals, design project reachable, open questions, staleness, staged research, source freshness |
 | 3 | Branch (never commit to `main`) |
 | 4 | 🇬🇧 **Build Phase 1 — English only** |
-| 5 | Verify Phase 1 · **5b** adversarial review (every plan; you pick which findings to fix), plus a second pass on the fixes and a third on the second pass's fixes (you pick again each time), capped at three |
+| 5 | Verify Phase 1 · **5b** adversarial review (every plan; you pick which findings to fix), plus a second pass on the fixes, a third on the second pass's fixes and a fourth on the third pass's fixes and any change made after pass 3 (you pick again each time), capped at four |
 | 6 | 🛑 **STOP** — hand the English back for review |
 | 7 | 🌍 Phase 2 — the other nine locales, *after* they confirm |
 | 8 | Commit and PR |
@@ -192,7 +192,8 @@ and leave the index telling the truth about what shipped.
 > **🔍 Every plan gets an adversarial review.** A fresh agent tries to prove the work wrong
 > before it comes back to you. You see the confirmed findings and choose which to fix; the rest
 > are recorded as declined. A second pass then checks the fixes and asks you again, a third pass
-> checks the second pass's fixes, a fourth checks the third pass's, and there is never a fifth. Phase 2 (translation) is not
+> checks the second pass's fixes, a fourth checks the third pass's fixes and anything you changed
+> after pass 3, and there is never a fifth. Phase 2 (translation) is not
 > reviewed.
 
 > **🎨 An approved UX change is designed in the design project first, and re-captured after.**

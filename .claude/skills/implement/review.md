@@ -88,7 +88,7 @@ anything the plan's *Out of scope* excludes, unless the diff made it worse.
 Use this mode when the brief names a **fix diff** and a **first-pass findings file**:
 `/implement` fixed the first-pass findings the developer picked and wants only those fixes
 checked. `/implement` uses this mode for pass 2 (on the pass-1 fixes), pass 3 (on the
-pass-2 fixes, given both findings files) and pass 4 (on the pass-3 fixes, given all three) and
+pass-2 fixes, given both findings files) and pass 4 (on the pass-3 fixes and any change made after pass 3, given all three) and
 caps the loop at four.
 
 - **Fix diff:** `{{FIX_DIFF}}`. Run it yourself. It is the only change in scope.

@@ -239,8 +239,9 @@ plus a before-dump if one was kept (otherwise "none"). Every other plan uses
 
 9. A pass-3 fix is new text too. addschoolglancelatin's pass-3 fixes, and a component change
    the user asked for after pass 3, would have shipped unread under a three-pass cap. So run a
-   fourth pass whenever pass 3 led to a fix, or the developer changed the work after pass 3,
-   under the same skip rules as pass 2. Otherwise, exactly as pass 3: mark every pass-3 finding
+   fourth pass whenever pass 3 led to a fix or the developer changed the work after pass 3.
+   **Skip it** only when nothing was fixed or changed after pass 3, when every change since
+   was a pure deletion, or when the developer says to skip it, and record which. Otherwise, exactly as pass 3: mark every pass-3 finding
    in its findings file; commit; re-dump into `pages-after-4` if dumps were made; spawn **one
    more fresh agent** on the same brief in its *second-pass* mode, given the diff since the
    commit pass 3 reviewed (`git diff <pass-3 reviewed commit>..HEAD`) and all three findings
@@ -251,7 +252,7 @@ plus a before-dump if one was kept (otherwise "none"). Every other plan uses
    fixes, which keeps it small. Fixes made after pass 4 are listed as **"fixed, not
    re-reviewed"**, and anything declined in any pass as **"open"**, in the hand-back
    (two-phase) or the final report and PR body (single-phase). For a closing-loop plan the
-   step 10 rescan is the backstop for anything the passes miss. Other plans have none, which
+   rescan in step 10 (*Rescan — closing-loop plans only*) is the backstop for anything the passes miss. Other plans have none, which
    is why those two lists must be reported.
 
 **After the passes**

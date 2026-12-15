@@ -538,16 +538,18 @@ added, so `src/locales/*.json` do not change.
 
 ### Adversarial review 2026-12-15
 
-Three passes (the cap). Pass 1 reviewed `f2603d0a`. Pass 2 reviewed `f2603d0a..7df3fc8f`: the
+Four passes (the cap, raised from three by the user on 2026-12-15, during this build). Pass 1 reviewed `f2603d0a`. Pass 2 reviewed `f2603d0a..7df3fc8f`: the
 pass-1 fixes plus the user-directed Form 990 endowment and the skill change. Pass 3 reviewed
 `7df3fc8f..67e2423c`: the pass-2 fixes plus the user-directed removal of the Financial report
-cell.
+cell. Pass 4 reviewed `67e2423c..2605e5d0`: the pass-3 fixes, the linked cell titles, the design
+records and the four-pass rule itself.
 
 | Pass | Found | Confirmed | Rejected | Fixed | Declined |
 |---|---|---|---|---|---|
 | 1 | 8 | 7 | 1 | 7 | 0 |
 | 2 | 4 | 4 | 0 | 3 | 1 |
 | 3 | 3 | 3 | 0 | 3 | 0 |
+| 4 | 7 | 7 | 0 | 7 | 0 |
 
 Pass 1:
 - R3 (must-fix): History's Thies entry named "graduations, concerts and plays", which the
@@ -572,7 +574,7 @@ Pass 2:
 - R3 (minor): "latest" in the 990 wording would go stale. Fixed.
 - R4 (minor): the plan's step text and Decision were stale. Fixed in the notes.
 
-Pass 3 (fixed, not re-reviewed):
+Pass 3 (each fix then read by pass 4):
 - R1 (should-fix): the skill's NOT STATED example said "an endowment", against its own 990
   rule. Fixed: "a re-enrollment rate".
 - R2 (should-fix): the design page still drew Country Day's removed cell. Fixed:
@@ -580,5 +582,19 @@ Pass 3 (fixed, not re-reviewed):
 - R3 (minor): the `NOTES.md` ledger example named the removed cell in the present tense.
   Fixed.
 
-**Also not re-reviewed:** the user-directed linked cell titles, which came after pass 3
-(`583f2c31` for the skill rule, `06b92d16` and `0dc1e563`).
+Pass 4 also read the user-directed linked cell titles (`583f2c31`, `06b92d16`, `0dc1e563`) and
+the four-pass rule (`2605e5d0`), and found both correct apart from the items below.
+
+Pass 4 (fixed, not re-reviewed):
+- R1 (should-fix): `SKILLS.md`'s `/implement` step table still said "capped at three". Fixed.
+- R2 (should-fix): the pass-4 trigger (a change after pass 3) contradicted its skip rule
+  ("nothing fixed"), and the short summaries left the trigger out. Fixed: pass 4 now skips
+  only when nothing was fixed or changed after pass 3, and CLAUDE.md, `SKILLS.md`, both briefs
+  and the plan and scan skills name the trigger.
+- R3 (should-fix): this record still said three passes. Fixed here.
+- R4 (minor): sub-step 10's "step 10 rescan" read as pointing at itself. Fixed.
+- R5 (minor): the `i18n_fields.mjs` and `index.css` comments said only an entry title links.
+  Fixed.
+- R6 (minor): the index row still said "No new shape". Fixed.
+- R7 (minor): the Skills Guide republish for the cap change was not recorded. Fixed: version
+  `1797318941-ab93` (the pass-4 fixes did not change the guide).
