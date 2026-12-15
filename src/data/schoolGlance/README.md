@@ -88,6 +88,12 @@ fund (user, 2026-12-14), the Upper School ratio after the school-wide one, a div
 STATED cell after the division figure that is published. Never trim a history or leadership
 list to keep a card short: a long one scrolls.
 
+**A cell's text is one short line about the figure** (user, 2026-12-15): what it counts and
+where it comes from. No caveat about what the school does not say unless it changes how a
+parent reads the figure (8:1 "is not the same as class size" stays); no corroboration ("its
+diversity page gives the same figure"); no obvious self-description (coeducational; say
+single-sex only when it is).
+
 - **Grid cards** hold `cells`. A cell is an icon, a title, then **exactly one of** a
   `value` (the figure, authored once, char-for-char) or `status: 'notStated'` (the dashed
   NOT STATED chip), then a line of `text`. An optional `note` paragraph follows the grid.

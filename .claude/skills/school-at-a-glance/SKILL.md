@@ -104,6 +104,17 @@ cell order is drafted in each plan.
   to-do list for the parent. A gap a parent would ask about already shows as its NOT STATED
   cell. Never draft questions for this area. (Learning Support and Faith & Spiritual Life
   keep their own Ask cards.)
+- **A cell's text is one short line about the figure** (user, 2026-12-15, trimming Country
+  Day's Students & Campus): what it counts and where it comes from ("From the school's
+  2026–27 profile."). Leave out:
+  - **caveats about what the school does not say** ("does not say which year", "does not say
+    how it counts them"). Keep one only when it changes how a parent reads the figure:
+    Country Day's 8:1 "is not the same as class size" stays. A missing fact a parent wants
+    is its own NOT STATED cell, never a hedge inside another cell;
+  - **corroboration** ("Its diversity page gives the same figure"). Two pages agreeing is
+    research, and it goes in the research record;
+  - **the obvious self-description** ("an independent, coeducational school: boys and girls
+    learn together"). Say coed or single-sex only when the school is single-sex.
 - **Closed, the cards sit two to a row and the row never has a gap** (user, 2026-12-15).
   With all five cards: Students & Campus | Faculty, Accreditation & Leadership | Finances,
   then History across the full row. When a school's card count is odd, its last card spans
@@ -236,7 +247,7 @@ to its profile PDF, annual report and handbook.
 
 | Theme | Look for |
 |---|---|
-| Size | total enrollment and its year; enrollment by division; grades served; coed or single-sex; day or boarding; ZIP codes, counties or countries families come from |
+| Size | total enrollment and its year; enrollment by division; grades served; single-sex (print only if so); day or boarding; ZIP codes, counties or countries families come from |
 | Class size | student-to-teacher or student-to-faculty ratio (and what it counts); average class size, by division if given; class size ranges; caps |
 | Faculty | faculty count (and whether staff are included); share with advanced degrees, by division; doctorates; average tenure or years of experience; faculty from abroad |
 | Who stays | re-enrollment or retention rate and its year; alumni count (each a tile AND a Students & Campus cell); families with more than one generation (a Students & Campus cell). Not re-enrollment by division (dropped 2026-12-15) |

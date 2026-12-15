@@ -76,7 +76,7 @@ export const charlotteCountryDay: SchoolGlanceProgram = {
         icon: 'users',
         title: 'Students enrolled',
         value: '1,745',
-        text: '“Students enrolled for 2026-27 school year,” in junior kindergarten through grade 12. Country Day calls itself an independent, coeducational school: boys and girls learn together.',
+        text: '“Students enrolled for 2026-27 school year,” in junior kindergarten through grade 12.',
       },
       {
         icon: 'users',
@@ -124,13 +124,13 @@ export const charlotteCountryDay: SchoolGlanceProgram = {
         icon: 'users',
         title: 'Students of color',
         value: '22%',
-        text: 'From the school’s 2026–27 profile. Its diversity page gives the same figure.',
+        text: 'From the school’s 2026–27 profile.',
       },
       {
         icon: 'globe',
         title: 'International students',
         value: '16%',
-        text: 'From the school’s 2026–27 profile, which does not say how it counts them.',
+        text: 'From the school’s 2026–27 profile.',
       },
       // Who comes back: the two tile figures, kept here so they cite their
       // page (user, 2026-12-15; Families Who Stay was removed).
@@ -138,7 +138,7 @@ export const charlotteCountryDay: SchoolGlanceProgram = {
         icon: 'refresh',
         title: 'Re-enrollment rate',
         value: '98%',
-        text: 'The share of students who come back the next year. The school does not say which year the rate covers.',
+        text: 'The share of students who come back the next year.',
       },
       {
         icon: 'globe',
