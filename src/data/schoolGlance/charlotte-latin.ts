@@ -288,7 +288,7 @@ export const charlotteLatin: SchoolGlanceProgram = {
         icon: 'bank',
         title: 'Endowment',
         value: '$60,947,874',
-        text: 'Its size on June 30, 2025, from the school’s latest federal tax filing (Form 990). The school began its endowment in the 1980s.',
+        text: 'Its size on June 30, 2025, from the school’s federal tax filing (Form 990). The school began its endowment in the 1980s.',
       },
       {
         icon: 'users',
@@ -319,12 +319,6 @@ export const charlotteLatin: SchoolGlanceProgram = {
         title: 'Vision2020 campaign',
         value: '$31.8 million',
         text: 'A capital campaign raises money for buildings and other long-term projects. Vision2020, the school’s largest, ended in June 2021. It paid for the Inlustrate Orbem Building and the Howard Levine Athletic Campus, among others, plus financial aid and a fund for faculty.',
-      },
-      {
-        icon: 'doc',
-        title: 'Financial report',
-        status: 'notStated',
-        text: 'The school’s site posts no annual report of its income, spending or debt. Financial aid totals are in Financial Aid & Tuition.',
       },
     ],
     sources: [GRATITUDE, LATINFUND, ENDOWED, CAPITAL, TAX],

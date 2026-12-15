@@ -74,8 +74,9 @@ matching the research record, and then in all nine prose locales.
   `2024–26`, from the Gratitude Report's "2024–26 Chair". The Board Chairs list's open-ended
   "2024 -" is superseded by the page's own slate.
 - **No 1980s History entry.** Year chips are never translated, so a `1980s` chip would show
-  English "1980s" in every locale. The Endowment NOT STATED cell carries "which it began in
-  the 1980s" in translatable prose instead.
+  English "1980s" in every locale. The Endowment cell carries "began its endowment in the
+  1980s" in translatable prose instead. (The cell was NOT STATED when this plan was written.
+  It now prints the Form 990 figure: see *Implementation notes*.)
 - **"Thies Auditorium" entry, not "opens".** The source says "Since 1986, Thies Auditorium has
   hosted…", which dates its use, not an opening.
 - **No MEMBER chip for NAIS.** The board "endorses and subscribes to" NAIS's Principles of Good
@@ -490,6 +491,26 @@ added, so `src/locales/*.json` do not change.
   unchanged: Davidson Day, 34/46 rows, 9/13 areas.
 - **Plan Step 13 vs `/implement`:** the PR is opened after the user's review of the English,
   per `/implement` step 6, not at the end of Phase 1.
+- **Review rewordings (pass 1, user-picked):** three cells changed from the draft in Step 5:
+  - Grades served now reads "It grows most at TK, kindergarten, grade 6 and grade 9, and takes
+    applications for every grade." The school "naturally expand[s]" at those grades.
+  - The board entry now reads "The school lists every trustee by name." The page's 19 are
+    the trustee list alone, without the officers or ex-officio members.
+  - Thies Auditorium now reads "It has hosted big moments for Latin families since 1986." The
+    record's quote does not name graduations, concerts or plays.
+
+  Pass 2 dropped "latest" from the Endowment cell's "federal tax filing", since the date
+  dates it. The step text above keeps the draft wording as the record of what was planned.
+- **"Financial report" cell removed, both schools (user, 2026-12-15).** At the user's request
+  the Finances card no longer carries a cell about whether a school posts an annual report:
+  Latin's "Financial report" and Country Day's "Annual report" (its last Finances cell) were
+  removed, and the skill (checklist row, NOT STATED examples), README, `SKILLS.md` and the
+  Skills Guide say so (artifact version `1797317883-b97e`). Removing Country Day's cell
+  orphaned its two overlay units (stamps `4f248f4c`, `54d49855`), and `check:live` failed in
+  all nine locales. They were deleted from the nine overlays and nine work files, which is a
+  deletion with no translation (143 → 141 units each). `check:runtime` and `check:live` pass.
+  Both schools' Finances cards now have no NOT STATED cell, so neither shows the legend.
+  Latin's chips read 3 / 3 / 0 / 0 / 0.
 - **Browser check (Step 11):** run in headless Chrome at 1280 light, 1280 dark and 390, all
   items passing. The DOM counts one more NOT STATED chip per card than there are gap cells,
   because each legend draws a sample chip.

@@ -58,6 +58,10 @@ always spans the row.
 **No Ask the School card** (removed 2026-12-15): the section holds facts about the school, and
 a gap shows as its NOT STATED cell. Learning Support and Faith & Spiritual Life keep theirs.
 
+**No Financial report cell** (removed 2026-12-15, user). The School's Finances card never
+carries a cell, figure or NOT STATED, about whether a school publishes an annual report.
+Country Day's "Annual report" and Latin's "Financial report" cells were removed.
+
 **No Families Who Stay card** (removed 2026-12-15). A school's re-enrollment rate and alumni
 count are stat tiles and also a pair of cells at the end of Students & Campus; another "who
 stays" fact is a Students & Campus cell. Re-enrollment by division is not a data point.

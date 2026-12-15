@@ -1333,7 +1333,9 @@ Root type `SchoolGlanceProgram` · registry `SCHOOL_GLANCE_CARDS` · `src/data/s
 It holds a school's basic facts: size and class size, the faculty, who stays,
 accreditation and leadership, finances and history. Only the school's own live pages
 are evidence; a school PDF counts, but when it disagrees with a live page, the live page
-wins. The section sits first on the school page, after the Welcome Video and before
+wins. For a financial fact the site does not publish (an endowment, say), the school's own
+Form 990 on ProPublica Nonprofit Explorer is the secondary source, dated to its fiscal year
+(user, 2026-12-15; Step 2b of `/school-at-a-glance`). The section sits first on the school page, after the Welcome Video and before
 Latest News, and heads the top group of both tables of contents, above the "Research
 areas" label. It is **off Compare** (`COMPARE_DEFERRED_TOPICS`) until its rows get their
 own plan, and it is **counted in the `/add-school` area floor** (user, 2026-12-14).
@@ -1443,7 +1445,6 @@ its entry count; — means the school does not carry that data point.
 | What tuition covers | ✓ | ✓ |
 | Average gift | ✓ | — |
 | Endowment and scholarship funds | ✓ | — |
-| Annual report | not stated | — |
 | Total raised, 2025–26 | — | ✓ |
 | Latin Fund, 2025–26 | — | ✓ |
 | Operating support, 2025–26 | — | ✓ |
@@ -1452,7 +1453,6 @@ its entry count; — means the school does not carry that data point.
 | Parent participation | — | ✓ |
 | Alumni donors | — | ✓ |
 | Vision2020 campaign | — | ✓ |
-| Financial report | — | not stated |
 
 **History** `history`
 

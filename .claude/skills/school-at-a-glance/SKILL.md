@@ -161,11 +161,10 @@ cell order is drafted in each plan.
 - **Live pages only.** A Wayback copy or a prior-year document is a LEAD. Record it as
   LEAD and print nothing from it.
 - **NOT STATED is a finding.** A basic fact the school does not publish (class size,
-  faculty degrees, tenure, an annual report) is a dashed NOT STATED chip on the card,
+  faculty degrees, tenure, an endowment) is a dashed NOT STATED chip on the card,
   never a blank, a guess or a figure from elsewhere. The cell is the whole treatment: there
   is no Ask the School card to send it to (removed 2026-12-15). Record only gaps a parent
-  would care about (class size, division enrollment, how long teachers stay, an annual
-  report); an administrative detail the pages leave open (an accreditation's renewal date)
+  would care about (class size, division enrollment, how long teachers stay); an administrative detail the pages leave open (an accreditation's renewal date)
   gets no cell.
 - **Copy every figure char-for-char,** with its page. Never round, total or convert. A
   school's own typo inside a quote stays, or the figure is paraphrased without quotes.
@@ -265,7 +264,7 @@ to its profile PDF, annual report and handbook.
 | Faculty | faculty count (and whether staff are included); share with advanced degrees, by division; doctorates; average tenure or years of experience; faculty from abroad |
 | Who stays | re-enrollment or retention rate and its year; alumni count (each a tile AND a Students & Campus cell); families with more than one generation (a Students & Campus cell). Not re-enrollment by division (dropped 2026-12-15) |
 | Accreditation & governance | accrediting bodies; memberships (kept apart from accreditation); how it is governed (own board, church ministry, diocese); Head of School and start date; board size and chairs; advisory boards |
-| Finances | endowment and its date; annual fund raised; capital campaign goal and total; net assets, debt, revenue and spending mix if an annual report gives them; the annual report link. What the site leaves out, look up in the school's Form 990 (Step 2b) |
+| Finances | endowment and its date; annual fund raised; capital campaign goal and total; net assets, debt, revenue and spending mix if an annual report gives them. **No "Financial report" or "Annual report" cell** (removed 2026-12-15, user): never record whether the school posts an annual report as a data point, or a NOT STATED cell for one. What the site leaves out, look up in the school's Form 990 (Step 2b) |
 | History | founding date and founders; moves, campuses opened, mergers, name changes; first graduating class; heads of school; milestones the school marks itself |
 | Campus basics | acreage, number of campuses, address; not construction plans, which are news |
 | Other headline figures | any figure the school leads with on its own homepage or At a Glance block that no other area holds (an academic percentile, a languages-spoken count, faculty awards) |
@@ -298,7 +297,7 @@ site is the primary source and this is the secondary one (user, 2026-12-15), so 
 
 Record it in the research record as its own source: the filing URL, the fiscal year, the
 filing date and the schedule, part and line. Copy every figure char-for-char. The card
-prints the figure with its date ("on June 30, 2025, from the school's latest federal tax
+prints the figure with its date ("on June 30, 2025, from the school's federal tax
 filing (Form 990)"), because a 990 runs a year or more behind. A 990 figure and a
 school-page figure from different years are never compared on the page. Charlotte Latin's
 endowment ($60,947,874, June 30, 2025) was the first one (plan `addschoolglancelatin`).
