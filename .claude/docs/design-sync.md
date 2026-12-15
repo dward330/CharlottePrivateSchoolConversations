@@ -152,22 +152,25 @@ on 2026-11-20.
 
 ### School at a Glance
 
-Captured from **Charlotte Country Day**, the only school holding the area (plan
-`addschoolglanceccd`, 2026-12-14), **unfolded** (`--cap 200000`) so every History entry
-and both scroll boxes show. Designed in the project first, then re-captured from the built
-app at `7fb3f316`: the Accreditation & Leadership and History cards scroll in place in
-Learning Support's scroll box, in a window 30% shorter than its own; closed, six cards sit
-two to a row and Ask the School spans the row (user, at the English review).
+Captured from **Charlotte Country Day** (plan `addschoolglanceccd`, 2026-12-14) and, since plan
+`addschoolglancelatin` (2026-12-15), from **Charlotte Latin** on its own variant page, both
+**unfolded** (`--cap 200000`) so every History entry and both scroll boxes show. The
+Accreditation & Leadership and History cards scroll in place in Learning Support's scroll box,
+in a window 30% shorter than its own, once a card holds more than six entries (Latin's
+Accreditation & Leadership holds six, so it is a plain list); closed, the five cards sit two to
+a row and History spans the last row. A grid cell's title may link a named plan or campaign
+(Latin's Vision2020).
 
 | Card (link name) | Kind | Held by | Captured from | Deep link |
 |---|---|--:|---|---|
-| `students-and-campus` | grid | 1 | Charlotte Country Day | https://charlotteschoolinsights.com/school/charlotte-country-day/#school-at-a-glance/students-and-campus |
-| `the-faculty` | grid, with a note | 1 | Charlotte Country Day | https://charlotteschoolinsights.com/school/charlotte-country-day/#school-at-a-glance/the-faculty |
-| `families-who-stay` | grid | 1 | Charlotte Country Day | https://charlotteschoolinsights.com/school/charlotte-country-day/#school-at-a-glance/families-who-stay |
-| `accreditation-and-leadership` | entries, scrolling | 1 | Charlotte Country Day | https://charlotteschoolinsights.com/school/charlotte-country-day/#school-at-a-glance/accreditation-and-leadership |
-| `the-schools-finances` | grid | 1 | Charlotte Country Day | https://charlotteschoolinsights.com/school/charlotte-country-day/#school-at-a-glance/the-schools-finances |
-| `history` | entries in three groups, scrolling | 1 | Charlotte Country Day | https://charlotteschoolinsights.com/school/charlotte-country-day/#school-at-a-glance/history |
-| `ask-the-school` | questions | 1 | Charlotte Country Day | https://charlotteschoolinsights.com/school/charlotte-country-day/#school-at-a-glance/ask-the-school |
+| `students-and-campus` | grid | 2 | Charlotte Country Day, Charlotte Latin | https://charlotteschoolinsights.com/school/charlotte-latin/#school-at-a-glance/students-and-campus |
+| `the-faculty` | grid, with a note | 2 | Charlotte Country Day, Charlotte Latin | https://charlotteschoolinsights.com/school/charlotte-latin/#school-at-a-glance/the-faculty |
+| `accreditation-and-leadership` | entries (scrolling past six) | 2 | Charlotte Country Day, Charlotte Latin | https://charlotteschoolinsights.com/school/charlotte-country-day/#school-at-a-glance/accreditation-and-leadership |
+| `the-schools-finances` | grid, a linked cell title | 2 | Charlotte Country Day, Charlotte Latin | https://charlotteschoolinsights.com/school/charlotte-latin/#school-at-a-glance/the-schools-finances |
+| `history` | entries in groups, scrolling | 2 | Charlotte Country Day, Charlotte Latin | https://charlotteschoolinsights.com/school/charlotte-latin/#school-at-a-glance/history |
+
+Families Who Stay and Ask the School were removed (user, 2026-12-15); their links resolve to
+the area through the card-link fallback.
 
 ### Admissions
 
@@ -565,7 +568,10 @@ npm run design:capture -- '--page' '/school/providence-day/' '--name' 'Summer Pr
 # then relabel each extra with what it shows (plans consistency4, consistency5)
 
 # School at a Glance Section (plan addschoolglanceccd; unfolded, so all of History and both scroll boxes show)
-npm run design:capture -- '--page' '/school/charlotte-country-day/' '--area' 'school-at-a-glance' '--name' 'School at a Glance Section' '--refs' 'Charlotte Country Day' '--sha' '36139407' '--cap' '200000' '--out' <out>
+npm run design:capture -- '--page' '/school/charlotte-country-day/' '--area' 'school-at-a-glance' '--name' 'School at a Glance Section' '--refs' 'Charlotte Country Day' '--sha' '06b92d16' '--cap' '200000' '--out' <out>
+
+# School at a Glance Section - Charlotte Latin (plan addschoolglancelatin; the linked grid-cell title)
+npm run design:capture -- '--page' '/school/charlotte-latin/' '--area' 'school-at-a-glance' '--name' 'School at a Glance Section - Charlotte Latin' '--refs' 'Charlotte Latin' '--sha' '06b92d16' '--cap' '200000' '--out' <out>
 
 # Read Reviews Section (plan readreviews; the map iframe is captured as a labelled box)
 npm run design:capture -- '--page' '/school/providence-day/' '--name' 'Read Reviews Section' '--out' <out> '--refs' 'Providence Day' '--sha' '7bec6bae' '--area' 'read-reviews'
@@ -736,7 +742,8 @@ The same table is in the design project as `As Built - Index.md`.
 | Compare Schools - Admissions | designed 2026-12-08 (plan `admissionscompare`), then re-captured from the built app at `67712037` after Phase 2 (77,850 bytes; all nineteen rows and five group headings, nothing folded), with Home (Admissions second in the grid); both verified byte for byte; `app-css/` chunks unchanged · Home re-captured the same day from `c946a0ce`, once Admissions opened on the six default schools like College Support (user) |
 | Compare Schools - Financial Aid & Tuition, Compare Schools - Summer Programs, Compare Schools - After School | new 2026-12-06 (plan `k8compare`): designed first on captures of `92ca09d6` with the Trinity Episcopal and Charlotte Prep columns, the "Ends at grade 8" / "Starts at grade 9" cell and its footnote drawn in (the user accepted the look), then re-captured from the built app at `cd51b5ba` with every school selected, unfolded (`--cap 200000`), verified byte for byte |
 | School Page (K-8) | designed 2026-12-06 (plan `k8compare`) with the Compare buttons and stat tiles on After School, Summer Programs and Financial Aid & Tuition, then re-captured from the built app at `cd51b5ba` (53,931 bytes), verified byte for byte; `app-css/` chunks 2–4 re-written the same day for `.mark-span-na` |
-| School at a Glance Section | designed 2026-12-14 (plan `addschoolglanceccd`) and approved; the scroll boxes, two-up closed layout and shorter scroll windows designed at the English review; re-captured from the built app at `329a8dc5` (41,644 bytes, unfolded), with Home (15 areas); `app-css/` re-written as four 44 KB chunks; all verified byte for byte. Providence Day School and School Page (K-8) unchanged: neither school holds the area. Designed again and re-captured at `13476c7e` (41,973 bytes): the first card retitled Students & Campus and the NOT STATED legend in every card with a gap; re-captured after the review at `7fb3f316` (41,989 bytes); the section lead removed (user, 2026-12-15), edited out of the page first, then re-captured at `e5acdc5f` (41,602 bytes) and verified byte for byte; the same day (plan-free review session, user 2026-12-15) drawn again without Families Who Stay and Ask the School, with the alumni tile and the linked Bold Visionary Plan, then re-captured at `36139407` (38,903 bytes, five cards) with `app-css/app-4.css` (21,454 bytes, adds `.sg-entry-link`), both verified byte for byte |
+| School at a Glance Section - Charlotte Latin | added 2026-12-15 (plan `addschoolglancelatin`): a school variant page. The linked grid-cell title (Latin's "Vision2020 campaign", and the "Vision2020 ends" entry) was drawn on it first, from a capture at `67e2423c`, then built and re-captured at `06b92d16` (35,774 bytes, unfolded), with its `compat.json` page entry; verified byte for byte. After Phase 2, *Home* was re-captured at `00cc6293` (Charlotte Latin 12 research areas, 595 source documents) and verified byte for byte; both Glance pages re-captured byte-identical, so they were not re-written; `As Built - Index.md` gained this page's row and a refresh note. |
+| School at a Glance Section | re-captured 2026-12-15 at `06b92d16` (38,069 bytes, plan `addschoolglancelatin`): Country Day's "Annual report" cell removed (user); verified byte for byte. Earlier: designed 2026-12-14 (plan `addschoolglanceccd`) and approved; the scroll boxes, two-up closed layout and shorter scroll windows designed at the English review; re-captured from the built app at `329a8dc5` (41,644 bytes, unfolded), with Home (15 areas); `app-css/` re-written as four 44 KB chunks; all verified byte for byte. Providence Day School and School Page (K-8) unchanged: neither school holds the area. Designed again and re-captured at `13476c7e` (41,973 bytes): the first card retitled Students & Campus and the NOT STATED legend in every card with a gap; re-captured after the review at `7fb3f316` (41,989 bytes); the section lead removed (user, 2026-12-15), edited out of the page first, then re-captured at `e5acdc5f` (41,602 bytes) and verified byte for byte; the same day (plan-free review session, user 2026-12-15) drawn again without Families Who Stay and Ask the School, with the alumni tile and the linked Bold Visionary Plan, then re-captured at `36139407` (38,903 bytes, five cards) with `app-css/app-4.css` (21,454 bytes, adds `.sg-entry-link`), both verified byte for byte |
 | Learning Support Section Redesign | designed 2026-12-14 (plan `addschoolglanceccd`, user request): a legend on the Therapy & Related Services card for the codes its chips use; re-captured from the built app at `13476c7e` (33,409 bytes), verified byte for byte; designed again for the Services at a Glance legend (the codes its rows use, REQUIRED included) and re-captured at `7fb3f316` (33,519 bytes) |
 | Admissions Section - Covenant Day | new 2026-11-27 (plan `cdfaithlife`): designed first for the contact email links, re-captured at `9a256fde`, verified byte for byte |
 | `app-css/app-4.css` | re-written 2026-11-27 (36,652 → 37,172 bytes) for the email-link rules, verified byte for byte; chunks 1–3 unchanged |

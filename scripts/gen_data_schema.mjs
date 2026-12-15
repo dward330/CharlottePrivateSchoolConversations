@@ -1011,7 +1011,9 @@ for (const s of STRUCTURED) {
     w('It holds a school\'s basic facts: size and class size, the faculty, who stays,')
     w('accreditation and leadership, finances and history. Only the school\'s own live pages')
     w('are evidence; a school PDF counts, but when it disagrees with a live page, the live page')
-    w('wins. The section sits first on the school page, after the Welcome Video and before')
+    w('wins. For a financial fact the site does not publish (an endowment, say), the school\'s own')
+    w('Form 990 on ProPublica Nonprofit Explorer is the secondary source, dated to its fiscal year')
+    w('(user, 2026-12-15; Step 2b of `/school-at-a-glance`). The section sits first on the school page, after the Welcome Video and before')
     w('Latest News, and heads the top group of both tables of contents, above the "Research')
     w('areas" label. It is **off Compare** (`COMPARE_DEFERRED_TOPICS`) until its rows get their')
     w('own plan, and it is **counted in the `/add-school` area floor** (user, 2026-12-14).')
@@ -1039,7 +1041,8 @@ for (const s of STRUCTURED) {
     w('another area prints**, except the dependents registered in `scripts/data_dependents.json`')
     w('(for Country Day, five figures College Support also prints: the 536 Upper School students,')
     w('the 330-acre farm, and the Upper School\'s 83 staff, 82% with advanced degrees and 100% in')
-    w('professional development). Research bookkeeping goes in a card\'s `verify` list, dev server only.')
+    w('professional development; for Charlotte Latin, the 128-acre campus Sports also prints).')
+    w('Research bookkeeping goes in a card\'s `verify` list, dev server only.')
     w()
     // Every data point each school carries, read from the per-school files
     // themselves (they import under Node: no glob), so a school added with

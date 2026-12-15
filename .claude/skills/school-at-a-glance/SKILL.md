@@ -117,10 +117,13 @@ cell order is drafted in each plan.
     learn together"). Say coed or single-sex only when the school is single-sex.
   The same goes for a tile's small print: it says what the figure is ("students returning
   the next year"), never what the school left out.
-- **Link a named thing the card does not explain** (user, 2026-12-15). When an entry in
-  Accreditation & Leadership or History names a plan, a program or a document the school
-  explains on its own page (Country Day's Bold Visionary Plan), give the entry `href` with
-  that page, and its title becomes the link, in every card that names it. Only the school's
+- **Link a named thing the card does not explain** (user, 2026-12-15). When an entry or a
+  grid cell names a plan, a vision, a capital campaign, a program or a document the school
+  explains on its own live page (Country Day's Bold Visionary Plan, Latin's Vision2020
+  campaign), give the entry or cell `href` with that page, and its title becomes the link,
+  in every card that names it, Finances cells included. Record each page's URL in the
+  research record, and when the school's page opens the item in a pop-up with no URL of its
+  own (Latin's Capital Gifts posts), link the page that holds it. Only the school's
   own pages: never an accreditor's, a church's or any third-party site. The page also goes
   in the card's `sources`. A title that needs no explanation gets no link.
 - **Closed, the cards sit two to a row and the row never has a gap** (user, 2026-12-15).
@@ -153,14 +156,18 @@ cell order is drafted in each plan.
   links to it; say so. Niche, GreatSchools, Private School Review, Wikipedia, press and
   forums are never evidence. A search snippet is never evidence either: a snippet showed
   Davidson Day at 545 students and 13 per class while its live page said 565 and 14.
+- **Financials: the school's live site first, its Form 990 second** (user, 2026-12-15).
+  When the site does not publish a financial fact (endowment, revenue, spending, net
+  assets), read the school's own federal tax return on ProPublica Nonprofit Explorer
+  (Step 2b). It is the school's own filing, so it counts as evidence for The School's
+  Finances only. The live site always wins where both give a figure; the 990 fills a gap.
 - **Live pages only.** A Wayback copy or a prior-year document is a LEAD. Record it as
   LEAD and print nothing from it.
 - **NOT STATED is a finding.** A basic fact the school does not publish (class size,
-  faculty degrees, tenure, an annual report) is a dashed NOT STATED chip on the card,
+  faculty degrees, tenure, a re-enrollment rate) is a dashed NOT STATED chip on the card,
   never a blank, a guess or a figure from elsewhere. The cell is the whole treatment: there
   is no Ask the School card to send it to (removed 2026-12-15). Record only gaps a parent
-  would care about (class size, division enrollment, how long teachers stay, an annual
-  report); an administrative detail the pages leave open (an accreditation's renewal date)
+  would care about (class size, division enrollment, how long teachers stay); an administrative detail the pages leave open (an accreditation's renewal date)
   gets no cell.
 - **Copy every figure char-for-char,** with its page. Never round, total or convert. A
   school's own typo inside a quote stays, or the figure is paraphrased without quotes.
@@ -260,7 +267,7 @@ to its profile PDF, annual report and handbook.
 | Faculty | faculty count (and whether staff are included); share with advanced degrees, by division; doctorates; average tenure or years of experience; faculty from abroad |
 | Who stays | re-enrollment or retention rate and its year; alumni count (each a tile AND a Students & Campus cell); families with more than one generation (a Students & Campus cell). Not re-enrollment by division (dropped 2026-12-15) |
 | Accreditation & governance | accrediting bodies; memberships (kept apart from accreditation); how it is governed (own board, church ministry, diocese); Head of School and start date; board size and chairs; advisory boards |
-| Finances | endowment and its date; annual fund raised; capital campaign goal and total; net assets, debt, revenue and spending mix if an annual report gives them; the annual report link |
+| Finances | endowment and its date; annual fund raised; capital campaign goal and total; net assets, debt, revenue and spending mix if an annual report gives them. **No "Financial report" or "Annual report" cell** (removed 2026-12-15, user): never record whether the school posts an annual report as a data point, or a NOT STATED cell for one. What the site leaves out, look up in the school's Form 990 (Step 2b) |
 | History | founding date and founders; moves, campuses opened, mergers, name changes; first graduating class; heads of school; milestones the school marks itself |
 | Campus basics | acreage, number of campuses, address; not construction plans, which are news |
 | Other headline figures | any figure the school leads with on its own homepage or At a Glance block that no other area holds (an academic percentile, a languages-spoken count, faculty awards) |
@@ -269,6 +276,34 @@ Anything else the school publishes about itself as a basic fact goes in too. Whe
 is not found, write what was looked at. "Not found in this read" is not "not published":
 before recording NOT STATED, check the About section, the FAQ, every division page and the
 profile PDF.
+
+## Step 2b — financials the site does not publish: the Form 990
+
+Run this for any Finances fact the school's site leaves out, most often the endowment. The
+site is the primary source and this is the secondary one (user, 2026-12-15), so never let a
+990 figure replace one the school's live pages print. In Claude in Chrome:
+
+1. Find the school on **ProPublica Nonprofit Explorer**: the search box at the top right, or
+   `https://projects.propublica.org/nonprofits/search?q=<school name>`. A "Just a moment…"
+   screen clears by itself; never click through a challenge. **Match the name AND the
+   city**: "Providence Day School" also returns Providence Country Day in Rhode Island. The
+   organization page is `/nonprofits/organizations/<EIN without the dash>`.
+2. Take the **latest fiscal year** and its **View Filing** button beside the 990.
+3. Each schedule renders in a cross-origin frame, so neither the filing page's text nor a
+   `fetch()` (403) reaches it. Navigate the tab to the frame's own URL,
+   `/nonprofits/full_text/<object id>/IRS990ScheduleD` (or `IRS990` for Part I), and read
+   that page. Its title names the tax year: "TY 2024" is the fiscal year ending June 2025.
+4. **Endowment: Schedule D, Part V, line 1g, column (a)**, the end-of-year balance. Lines
+   2a–2c split it into board-designated, permanent and term endowment, and columns (b)–(e)
+   give four earlier years. Revenue and expenses are in Part I of the 990 itself (lines 12
+   and 18): read them there, never from ProPublica's summary panel.
+
+Record it in the research record as its own source: the filing URL, the fiscal year, the
+filing date and the schedule, part and line. Copy every figure char-for-char. The card
+prints the figure with its date ("on June 30, 2025, from the school's federal tax
+filing (Form 990)"), because a 990 runs a year or more behind. A 990 figure and a
+school-page figure from different years are never compared on the page. Charlotte Latin's
+endowment ($60,947,874, June 30, 2025) was the first one (plan `addschoolglancelatin`).
 
 ## Step 3 — the research records
 
@@ -446,7 +481,9 @@ unless the user asks at that moment.
 ## Deliberately cannot
 
 - Edit `src/**`, a locale catalog or any generated file.
-- Use a third-party page, a search snippet or an archived page as evidence.
+- Use a third-party page, a search snippet or an archived page as evidence. The one
+  exception is the school's own Form 990 read on ProPublica, for financials its site does
+  not publish (Step 2b).
 - Print a fact the research record marks LEAD or not found.
 - Name a student, or carry a staff member's personal detail.
 - Compare the school with another school on its own page.

@@ -309,12 +309,6 @@ export const charlotteCountryDay: SchoolGlanceProgram = {
         value: '78',
         text: 'The school has 78 “restricted and unrestricted endowment and scholarship funds.” A restricted fund can be spent only on the purpose its donor chose.',
       },
-      {
-        icon: 'doc',
-        title: 'Annual report',
-        status: 'notStated',
-        text: 'The school’s site does not publish an annual report with income, spending or debt. Financial aid totals are in Financial Aid & Tuition.',
-      },
     ],
     sources: [ABOUT, SUPPORT, ENDOWMENT],
     verify: [

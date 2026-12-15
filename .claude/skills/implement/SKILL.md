@@ -234,18 +234,30 @@ plus a before-dump if one was kept (otherwise "none"). Every other plan uses
    fresh agent** on the same brief in its *second-pass* mode, given the pass-2 fix diff
    (`git diff <pass-2 fixes commit>..HEAD`) and both findings files; then verify, ask and fix
    as in sub-steps 4–6.
-9. **Stop at three passes. There is never a fourth.** An adversarial reviewer is told to assume
+
+**Pass 4, on the pass-3 fixes** (user, 2026-12-15)
+
+9. A pass-3 fix is new text too. addschoolglancelatin's pass-3 fixes, and a component change
+   the user asked for after pass 3, would have shipped unread under a three-pass cap. So run a
+   fourth pass whenever pass 3 led to a fix or the developer changed the work after pass 3.
+   **Skip it** only when nothing was fixed or changed after pass 3, when every change since
+   was a pure deletion, or when the developer says to skip it, and record which. Otherwise, exactly as pass 3: mark every pass-3 finding
+   in its findings file; commit; re-dump into `pages-after-4` if dumps were made; spawn **one
+   more fresh agent** on the same brief in its *second-pass* mode, given the diff since the
+   commit pass 3 reviewed (`git diff <pass-3 reviewed commit>..HEAD`) and all three findings
+   files; then verify, ask and fix as in sub-steps 4–6.
+10. **Stop at four passes. There is never a fifth.** An adversarial reviewer is told to assume
    something is wrong, so "loop until it comes back empty" can fail to converge, drifting into
    wording preferences and re-raised rejections. Each later pass reads only the previous pass's
-   fixes, which keeps it small. Fixes made after pass 3 are listed as **"fixed, not
+   fixes, which keeps it small. Fixes made after pass 4 are listed as **"fixed, not
    re-reviewed"**, and anything declined in any pass as **"open"**, in the hand-back
    (two-phase) or the final report and PR body (single-phase). For a closing-loop plan the
-   step 10 rescan is the backstop for anything the passes miss. Other plans have none, which
+   rescan in step 10 (*Rescan — closing-loop plans only*) is the backstop for anything the passes miss. Other plans have none, which
    is why those two lists must be reported.
 
 **After the passes**
 
-10. **Record** under the plan's `## Implementation notes` → `### Adversarial review <date>`:
+11. **Record** under the plan's `## Implementation notes` → `### Adversarial review <date>`:
    the counts per pass (found, confirmed, rejected, fixed, declined) and one line per finding
    with its outcome (fixed / declined by developer / rejected: reason). Never write a student's
    name there; give the file and line and `[name withheld]`. Commit it. The same counts go in
@@ -277,7 +289,7 @@ Then report, and make the ask concrete:
 >
 > Review: pass 1 — <found> found, <confirmed> confirmed, <fixed> fixed, <declined> declined,
 > <rejected> rejected (or "skipped by developer"); pass 2 — <same, or which skip rule applied>;
-> pass 3 — <same, or which skip rule applied>.
+> pass 3 — <same, or which skip rule applied>; pass 4 — <same, or which skip rule applied>.
 > Fixed, not re-reviewed: <list, when any>. Open: <declined findings, when any>.
 >
 > Nothing is translated yet. Once you're happy with the English wording, say the word and

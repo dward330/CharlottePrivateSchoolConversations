@@ -17,7 +17,9 @@
 //  - ONLY THE SCHOOL'S OWN LIVE PAGES ARE EVIDENCE. No third-party page. A
 //    school PDF is a source too, but when it disagrees with a live page, the
 //    live page wins (2026-12-06 rule). Every card's `sources` lists the
-//    specific pages, never a bare homepage.
+//    specific pages, never a bare homepage. For a financial fact the site does
+//    not publish, the school's own Form 990, read on ProPublica Nonprofit
+//    Explorer, is the secondary source (user, 2026-12-15).
 //  - A GAP IS SHOWN, NEVER BLANK. A basic fact the school's pages do not state
 //    is a cell with `status: 'notStated'`, which renders a dashed NOT STATED
 //    chip in place of the figure. That is not the same claim as "not true".
@@ -96,6 +98,12 @@ export type GlanceWord =
 export type GlanceFigureCell = {
   icon: GlanceIcon
   title: string
+  /**
+   * The school's OWN live page about what the title names (a plan, a vision,
+   * a capital campaign). The title becomes the link (user, 2026-12-15), as on
+   * an entry. Never a third-party site.
+   */
+  href?: string
   value: string
   status?: never
   text: string
@@ -108,6 +116,8 @@ export type GlanceFigureCell = {
 export type GlanceGapCell = {
   icon: GlanceIcon
   title: string
+  /** As on a figure cell: the school's own page about what the title names. */
+  href?: string
   value?: never
   status: 'notStated'
   text: string
@@ -231,7 +241,8 @@ export function glanceCardIsWide(index: number, cardCount: number): boolean {
 /* ------------------------------------------------------------ school data -- */
 
 /**
- * Per-school entries live in ./schoolGlance/<slug>.ts. Charlotte Country Day is
+ * Per-school entries live in ./schoolGlance/<slug>.ts. Charlotte Country Day
+ * (plan addschoolglanceccd) and Charlotte Latin (plan addschoolglancelatin) are
  * researched; every other school is ABSENT rather than present-and-empty, and
  * with no source-material folder the section never renders on its page.
  */
@@ -244,9 +255,11 @@ import {
   type OverlayFile,
 } from '../lib/localizeData.ts'
 import { charlotteCountryDay } from './schoolGlance/charlotte-country-day.ts'
+import { charlotteLatin } from './schoolGlance/charlotte-latin.ts'
 
 const PROGRAMS: Record<string, SchoolGlanceProgram> = {
   'charlotte-country-day': charlotteCountryDay,
+  'charlotte-latin': charlotteLatin,
 }
 
 /* ---------------------------------------------------------- translations -- */

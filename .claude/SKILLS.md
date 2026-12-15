@@ -7,7 +7,7 @@
 > materially changed gets recorded here **in the same PR that changes it** — see
 > [Maintaining this index](#maintaining) at the bottom.
 
-**20 active** · 0 retired · Last updated **2026-12-14**
+**20 active** · 0 retired · Last updated **2026-12-15**
 
 ---
 
@@ -129,7 +129,7 @@ not the vetted record.
 
 **Research a change and write a durable implementation plan.**
 
-`.claude/skills/plan/SKILL.md` · added 2026-08-02 · updated 2026-12-04 (the design project is the Claude artifact it moved to; the design step checks it with `list_files` and re-captures through `publish_files`, plan `designmove`; 2026-11-23: every plan gets `/implement`'s adversarial review, so a plan never lists a review step; `closing_loop:` only selects the consistency brief and the rescan; 2026-11-21: approved UX changes get a Claude Design step before the build and a re-capture after; consistency rounds carry the closing loop)
+`.claude/skills/plan/SKILL.md` · added 2026-08-02 · updated 2026-12-15 (the review note says four passes at most, matching `/implement`; 2026-12-04: the design project is the Claude artifact it moved to; the design step checks it with `list_files` and re-captures through `publish_files`, plan `designmove`; 2026-11-23: every plan gets `/implement`'s adversarial review, so a plan never lists a review step; `closing_loop:` only selects the consistency brief and the rescan; 2026-11-21: approved UX changes get a Claude Design step before the build and a re-capture after; consistency rounds carry the closing loop)
 Ships with `plan-template.md`.
 
 Produces one self-contained document at `.claude/plans/<name>.md` that a **fresh Claude
@@ -165,7 +165,7 @@ the plan is not done.
 
 **Execute a documented plan: build, verify, PR, close the loop.**
 
-`.claude/skills/implement/SKILL.md` · added 2026-08-02 · updated 2026-12-07 (a third review pass on the second pass's fixes, capped at three, user request after consistency8's pass-2 fix shipped unread; 2026-12-04: the design gate checks the design project's artifact with `list_files`, asks to reconnect the Claude artifacts connector if it fails, and re-captures through `publish_files`, plan `designmove`; 2026-11-23: adversarial review for every plan, developer picks the fixes; new general brief `review.md`, plan implreview; 2026-11-22: a capped second review pass on the fixes; 2026-11-21: source-freshness and Claude Design gates; closing-loop review and rescan; 2026-11-05: Phase 2 runs `check:digits`)
+`.claude/skills/implement/SKILL.md` · added 2026-08-02 · updated 2026-12-15 (a fourth review pass on the third pass's fixes, capped at four, user request after addschoolglancelatin's pass-3 fixes and a post-pass-3 component change would have shipped unread; 2026-12-07: a third review pass on the second pass's fixes, capped at three, user request after consistency8's pass-2 fix shipped unread; 2026-12-04: the design gate checks the design project's artifact with `list_files`, asks to reconnect the Claude artifacts connector if it fails, and re-captures through `publish_files`, plan `designmove`; 2026-11-23: adversarial review for every plan, developer picks the fixes; new general brief `review.md`, plan implreview; 2026-11-22: a capped second review pass on the fixes; 2026-11-21: source-freshness and Claude Design gates; closing-loop review and rescan; 2026-11-05: Phase 2 runs `check:digits`)
 Ships with `review.md` (the general adversarial reviewer's brief for step 5b, with a second-pass mode; closing-loop plans use `consistency-self-scan`'s brief instead).
 
 The plan is the spec. This skill's job is to execute it faithfully, verify it honestly,
@@ -179,7 +179,7 @@ and leave the index telling the truth about what shipped.
 | 2 | **Gate** — approvals, design project reachable, open questions, staleness, staged research, source freshness |
 | 3 | Branch (never commit to `main`) |
 | 4 | 🇬🇧 **Build Phase 1 — English only** |
-| 5 | Verify Phase 1 · **5b** adversarial review (every plan; you pick which findings to fix), plus a second pass on the fixes and a third on the second pass's fixes (you pick again each time), capped at three |
+| 5 | Verify Phase 1 · **5b** adversarial review (every plan; you pick which findings to fix), plus a second pass on the fixes, a third on the second pass's fixes and a fourth on the third pass's fixes and any change made after pass 3 (you pick again each time), capped at four |
 | 6 | 🛑 **STOP** — hand the English back for review |
 | 7 | 🌍 Phase 2 — the other nine locales, *after* they confirm |
 | 8 | Commit and PR |
@@ -192,7 +192,8 @@ and leave the index telling the truth about what shipped.
 > **🔍 Every plan gets an adversarial review.** A fresh agent tries to prove the work wrong
 > before it comes back to you. You see the confirmed findings and choose which to fix; the rest
 > are recorded as declined. A second pass then checks the fixes and asks you again, a third pass
-> checks the second pass's fixes, and there is never a fourth. Phase 2 (translation) is not
+> checks the second pass's fixes, a fourth checks the third pass's fixes and anything you changed
+> after pass 3, and there is never a fifth. Phase 2 (translation) is not
 > reviewed.
 
 > **🎨 An approved UX change is designed in the design project first, and re-captured after.**
@@ -672,7 +673,7 @@ stays, accreditation and leadership, finances, history), decide whether they mak
 healthy School at a Glance section, and hand a GO to `/plan`. The area is built (Charlotte
 Country Day first), so each run adds one school.**
 
-`.claude/skills/school-at-a-glance/SKILL.md` · added 2026-12-14 · updated 2026-12-15 (an entry naming a plan or document the school explains on its own page links to it, school pages only; earlier the same day, a cell's text is one short line about the figure: no caveat about what the school does not say unless it changes how the figure reads, no corroboration, coed only when single-sex; earlier the same day, Ask the School removed: the section holds facts about the school, a gap shows as its NOT STATED cell, a figure stated two ways that matters to a parent names both pages in the cell's text, and an odd card count makes the last card span the row; earlier the same day, Families Who Stay removed: re-enrollment and alumni count are stat tiles and Students & Campus cells, every tile is backed by a card cell that cites its page, the tile row holds four tiles in a set order with fill-ins, re-enrollment by division is no longer researched, the cards pair up with Ask the School beside History, and the GO test needs three of the five content cards; earlier the same day, no section lead: the section opens on its heading and stat tiles, since Country Day's summary sentence restated the tiles and cards, and the data contract has no `lead` field; earlier, 2026-12-14: a *Layout and order* section from the user's review of the first build: six cards two to a row when closed, long Accreditation & Leadership and History cards scroll, so history and leadership lists are never trimmed, and related cells sit side by side; a figure stated two ways by a trivial margin stays a dev-only verify note, never an Ask question, and Ask the School carries only the questions a parent would ask on a tour, never administrative ones; from the first review: register every restated figure, check the school's other cards before printing a fact they also state, and treat design wording as a draft, never a source; the area is built, plan `addschoolglanceccd`: Step 0 is next-school mode only, Step 1 reads `src/data/schoolGlance.ts`, `src/data/schoolGlance/<slug>.ts`, its README and `en.json` `cards["school-at-a-glance.*"]` / `glance.*`, and the first-build list is marked done and kept as history; earlier the same day: every plan regenerates DATA-SCHEMA.md and checks the school and its extra data points appear in it; the first build teaches the generator to list each card's data points per school; earlier the same day: the table of contents lists it in the top group, between Welcome Video and Latest News)
+`.claude/skills/school-at-a-glance/SKILL.md` · added 2026-12-14 · updated 2026-12-15 (a grid cell, Finances included, links its title to the school's own page when it names a plan, vision or capital campaign, as entries already did: Latin's Vision2020 campaign; earlier the same day, no "Financial report" / "Annual report" cell in The School's Finances, removed from Country Day and Charlotte Latin at the user's request; earlier the same day, Step 2b: for a financial fact the site does not publish, such as the endowment, the school's own Form 990 on ProPublica Nonprofit Explorer is the secondary source, read through each schedule's own frame URL, dated to its fiscal year; the live site stays primary, plan `addschoolglancelatin`; earlier the same day, an entry naming a plan or document the school explains on its own page links to it, school pages only; earlier the same day, a cell's text is one short line about the figure: no caveat about what the school does not say unless it changes how the figure reads, no corroboration, coed only when single-sex; earlier the same day, Ask the School removed: the section holds facts about the school, a gap shows as its NOT STATED cell, a figure stated two ways that matters to a parent names both pages in the cell's text, and an odd card count makes the last card span the row; earlier the same day, Families Who Stay removed: re-enrollment and alumni count are stat tiles and Students & Campus cells, every tile is backed by a card cell that cites its page, the tile row holds four tiles in a set order with fill-ins, re-enrollment by division is no longer researched, the cards pair up with Ask the School beside History, and the GO test needs three of the five content cards; earlier the same day, no section lead: the section opens on its heading and stat tiles, since Country Day's summary sentence restated the tiles and cards, and the data contract has no `lead` field; earlier, 2026-12-14: a *Layout and order* section from the user's review of the first build: six cards two to a row when closed, long Accreditation & Leadership and History cards scroll, so history and leadership lists are never trimmed, and related cells sit side by side; a figure stated two ways by a trivial margin stays a dev-only verify note, never an Ask question, and Ask the School carries only the questions a parent would ask on a tour, never administrative ones; from the first review: register every restated figure, check the school's other cards before printing a fact they also state, and treat design wording as a draft, never a source; the area is built, plan `addschoolglanceccd`: Step 0 is next-school mode only, Step 1 reads `src/data/schoolGlance.ts`, `src/data/schoolGlance/<slug>.ts`, its README and `en.json` `cards["school-at-a-glance.*"]` / `glance.*`, and the first-build list is marked done and kept as history; earlier the same day: every plan regenerates DATA-SCHEMA.md and checks the school and its extra data points appear in it; the first build teaches the generator to list each card's data points per school; earlier the same day: the table of contents lists it in the top group, between Welcome Video and Latest News)
 
 Picked from `/research-area-ideas` (2026-12-14, the top-ranked idea, 12 of 13 schools) and
 designed first: the design project page *School at a Glance Section*, drawn from Charlotte
@@ -684,12 +685,20 @@ there is no deep-research prompt: the skill reads the school's pages itself.
 | **0** | Asks which school and confirms it by name and city. The area is built (Charlotte Country Day first, plan `addschoolglanceccd`), so every run is **next-school** mode. |
 | **1** | Reads the live contract: `src/data/schoolGlance.ts` (registry, types, icon and word vocabularies), the README, every shipped school's file and the `glance.*` chrome. |
 | **2** | Reads the school's site **in Claude in Chrome**, against a checklist of nine themes that is a starting point, never the limit. |
+| **2b** | For a financial fact the site leaves out (most often the endowment), reads the school's own **Form 990** on ProPublica Nonprofit Explorer: latest fiscal year → View Filing → the schedule's own frame URL. Endowment is Schedule D, Part V, line 1g. |
 | **3** | Writes `Official Site Research.md`: every fact quoted with its page, figures stated two ways, not found, LEADs. |
 | **4** | Re-verifies every figure the cards would print. |
 | **5** | Scores the cards with counts and gives a **GO / NO-GO**. |
 | **6** | One round of questions: proceed, and which figure to print when the school states one two ways. Never "may I add this data point". |
 | **7** | Draws any new card, cell kind or tile shape in the design project first, as a school variant page, and byte-verifies it. |
 | **8** | Invokes `/plan` with the brief. (The first-build list that built the area is kept in the skill as history.) |
+
+> **💵 Financials: the live site first, the Form 990 second (user, 2026-12-15).** The
+> school's own tax return, read on ProPublica Nonprofit Explorer, fills a financial gap the
+> site leaves; it never replaces a figure the site prints. Two traps: the filing page holds
+> each schedule in a cross-origin frame (its text and `fetch()` both come back empty or 403,
+> so navigate to the frame URL), and a name search returns same-name schools elsewhere, so
+> match the city. Charlotte Latin's endowment was the first.
 
 > **⭐ Standing approval: more data points, not the design's data points (user,
 > 2026-12-14).** "You are full in your approval to add different or more data points you
@@ -947,7 +956,7 @@ a current student without a documented commitment, claim a scholarship, or deplo
 **Scan every school page for places where the app contradicts itself through its own data,
 diagnose each conflict against the live source, and hand the worklist to `/plan`.**
 
-`.claude/skills/consistency-self-scan/SKILL.md` · added 2026-11-21 · updated 2026-12-07 (the gate it feeds is now R1–R7 and R9–R16, with R15 short-week day labels and R16 win-% bars against their cells, plan consistency8); 2026-12-06 (the K–8 sweep group checks the K–8 schools' Compare cells and stat tiles on Faith, Summer, After School and Financial Aid, plan `k8compare`; 2026-11-23: the developer picks which review findings to fix, and review.md learns "declined" and the student-name rule, plan implreview; eight sweep groups, the brief's student-name rule, plan scangroups); 2026-11-22 (settled S11–S14 and rule R12, plan consistency5; review.md second-pass mode; 2026-11-21: settled ledger; the closing loop) · supporting files: `review.md` (the adversarial reviewer's brief, used by `/implement` step 5b, with a second-pass mode for the fixes),
+`.claude/skills/consistency-self-scan/SKILL.md` · added 2026-11-21 · updated 2026-12-15 (the review loop it relies on is capped at four passes; 2026-12-07: the gate it feeds is now R1–R7 and R9–R16, with R15 short-week day labels and R16 win-% bars against their cells, plan consistency8); 2026-12-06 (the K–8 sweep group checks the K–8 schools' Compare cells and stat tiles on Faith, Summer, After School and Financial Aid, plan `k8compare`; 2026-11-23: the developer picks which review findings to fix, and review.md learns "declined" and the student-name rule, plan implreview; eight sweep groups, the brief's student-name rule, plan scangroups); 2026-11-22 (settled S11–S14 and rule R12, plan consistency5; review.md second-pass mode; 2026-11-21: settled ledger; the closing loop) · supporting files: `review.md` (the adversarial reviewer's brief, used by `/implement` step 5b, with a second-pass mode for the fixes),
 `brief.md` (the sweep agents' brief, filled per run), `dump_pages.py` (page-text dump of
 `dist/school/*`, copied from `consistency-data/`), `settled.md` (the permanent ledger of settled
 rulings, rule ideas turned down and R8 groups triaged as not a conflict; agents never report
@@ -974,7 +983,7 @@ school slug.
 | **4** | Up to eight `general-purpose` sweep agents in parallel, one per school group (eight school groups since plan `scangroups`), each on the filled `brief.md`: ten sweep classes, A/B/C/D, live re-check, R8 triage. |
 | **5** | Greps every quoted value back into the dumps and data files, merges cross-school causes into X rows, checks each new finding's class at schools outside the group that raised it, and records each sweep's time, writes `.claude/plans/<name>-data/` (agent files, `r8.txt`, `findings.md`), and names candidate new `check:consistency` rules. |
 | **6** | Reports the tally, sharpest examples, approvals and decisions, then offers `/plan <name>`, which is two-phase whenever English prose or chrome changes and carries `closing_loop: consistency-self-scan`. A declined plan is marked *Held off* in `findings.md`. |
-| **Loop** | `/implement` runs an **adversarial review** at the end of Phase 1 (one fresh agent on `review.md`, given the diff and page dumps but not the implementer's summary). You pick which of its confirmed findings to fix. When that leads to fixes, a **second pass** checks only those fixes and you pick again, then a **third pass** checks the second pass's fixes, and the loop is **capped at three** because an adversarial reviewer rarely returns empty. A **rescan** follows the merge. Clean ends the loop; otherwise it reports how many findings the round's own fixes caused and offers the next round or a hold-off. |
+| **Loop** | `/implement` runs an **adversarial review** at the end of Phase 1 (one fresh agent on `review.md`, given the diff and page dumps but not the implementer's summary). You pick which of its confirmed findings to fix. When that leads to fixes, a **second pass** checks only those fixes and you pick again, then a **third pass** checks the second pass's fixes and a **fourth** the third's, and the loop is **capped at four** because an adversarial reviewer rarely returns empty. A **rescan** follows the merge. Clean ends the loop; otherwise it reports how many findings the round's own fixes caused and offers the next round or a hold-off. |
 
 > **⚠️ A fix lands in one card and misses the second.** Round 2's biggest group was "not
 > published" in one card while another card on the same page published it. A rescan greps every

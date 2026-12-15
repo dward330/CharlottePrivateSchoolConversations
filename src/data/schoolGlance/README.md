@@ -3,7 +3,8 @@
 One file per school, `<slug>.ts`, exporting a `SchoolGlanceProgram` (types and the card
 registry are in [`../schoolGlance.ts`](../schoolGlance.ts)). Charlotte Country Day School
 was the first school (2026-12-14, plan `addschoolglanceccd`), built to the design project
-page *School at a Glance Section*, which the user approved the same day.
+page *School at a Glance Section*, which the user approved the same day. Charlotte Latin
+School followed on 2026-12-15 (plan `addschoolglancelatin`), with no new card or cell shape.
 
 The area answers a parent's first questions about a school: how big it is, how big a
 class is, who teaches, how many families come back, who accredits and runs it, how it is
@@ -57,6 +58,10 @@ always spans the row.
 **No Ask the School card** (removed 2026-12-15): the section holds facts about the school, and
 a gap shows as its NOT STATED cell. Learning Support and Faith & Spiritual Life keep theirs.
 
+**No Financial report cell** (removed 2026-12-15, user). The School's Finances card never
+carries a cell, figure or NOT STATED, about whether a school publishes an annual report.
+Country Day's "Annual report" and Latin's "Financial report" cells were removed.
+
 **No Families Who Stay card** (removed 2026-12-15). A school's re-enrollment rate and alumni
 count are stat tiles and also a pair of cells at the end of Students & Campus; another "who
 stays" fact is a Students & Campus cell. Re-enrollment by division is not a data point.
@@ -97,6 +102,9 @@ single-sex only when it is).
 - **Grid cards** hold `cells`. A cell is an icon, a title, then **exactly one of** a
   `value` (the figure, authored once, char-for-char) or `status: 'notStated'` (the dashed
   NOT STATED chip), then a line of `text`. An optional `note` paragraph follows the grid.
+  A cell takes an optional `href` too: when its title names a plan, a vision or a capital
+  campaign the school explains on its own live page, the title becomes a link to that page
+  (user, 2026-12-15; Latin's "Vision2020 campaign").
 - **Entries cards** hold `groups`, each an optional `heading` (research prose, not chrome:
   one school may group its history differently) and a list of `entries`. An entry is a
   chip, a title and optional `text` and `muted` lines, plus an optional `href`: the
@@ -130,6 +138,11 @@ on the first card; that changed at the English review.)
   difference goes in a `verify` note, and the cell's text names both figures and their pages
   only when it is big enough to matter to a parent. Country Day's 1,745 against 1,746 students is not (user,
   2026-12-14: "its only off by 1 person count").
+- **Financials: the live site first, the school's Form 990 second** (user, 2026-12-15).
+  When the site does not publish a financial fact, the school's own federal tax return,
+  read on ProPublica Nonprofit Explorer, may fill the cell, dated to its fiscal year and
+  cited to the filing. It never replaces a figure the site prints. Method: Step 2b of the
+  `/school-at-a-glance` skill. Charlotte Latin's endowment is the first.
 - **A gap is shown, never blank.** A basic fact the pages do not state is a `notStated`
   cell. That is not the same claim as "not true".
 - **Figures are copied char-for-char**, authored once, never converted (`117 acres`,
@@ -143,7 +156,7 @@ on the first card; that changed at the English review.)
   the registered dependents in `scripts/data_dependents.json`. For Country Day those are
   five figures College Support also prints: the 536 Upper School students, the 330-acre
   farm, and the Upper School's 83 staff, 82% with advanced degrees and 100% in professional
-  development.
+  development. For Charlotte Latin it is the 128-acre campus, which Sports also prints.
 - **Check the school's other cards first.** A fact another area also states (an opening
   year, a campus figure) must agree with it or stay out of this area; the conflict goes
   under *Stated two ways* in the research record.

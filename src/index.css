@@ -7919,7 +7919,7 @@ a.cs-college-name:focus-visible {
 .ls-entry > .ls-code { flex: none; margin-top: 3px; }
 .ls-entry-main { flex: 1 1 260px; min-width: 0; }
 .ls-entry-title { font-family: var(--heading); font-weight: 600; font-size: 18px; line-height: 1.25; margin-bottom: 4px; }
-/* School at a Glance: an entry title that links to the school's own page (user, 2026-12-15). */
+/* School at a Glance: an entry or grid-cell title that links to the school's own page (user, 2026-12-15). */
 .sg-entry-link { color: var(--ls-ink); text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 3px; }
 .sg-entry-link:hover { text-decoration-thickness: 2px; }
 .sg-entry-link::after { content: "\00a0\2197" / ""; font-size: 11px; }
