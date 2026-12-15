@@ -1,7 +1,7 @@
 ---
 name: addschoolglancelatin
 title: Add Charlotte Latin School to School at a Glance (four tiles, five cards), English first
-status: english-done
+status: implemented
 phases: 2
 created: 2026-12-15
 branch: feat/addschoolglancelatin
@@ -535,6 +535,48 @@ added, so `src/locales/*.json` do not change.
 - **Browser check (Step 11):** run in headless Chrome at 1280 light, 1280 dark and 390, all
   items passing. The DOM counts one more NOT STATED chip per card than there are gap cells,
   because each legend draws a sample chip.
+
+### Phase 2 — 2026-12-15
+
+- **The user approved the English** and asked for Phase 2 in a fresh window ("deploy when
+  finished"). Phase 2 is not reviewed (`/implement` step 5b).
+- **Splice (P2-1):** `i18n_splice_work.mjs --topic school-at-a-glance`, per locale: 141 kept,
+  105 added (997 words), 0 dropped.
+- **Translate (P2-2):** one translator per locale, each in its own scratch folder, wrote a
+  stamp→translation map for the 77 prose units; the maps and the 28 kept units (27 name-only
+  Heads of School and Board Chairs titles, and `TK–12`) were applied centrally by `of`. Forms
+  fixed in the brief so the nine agree: the motto as `Honor Above All (<translation>)`, the
+  team title as `Hawks (<word>)`, the core values translated. Bare "Latin" became "Charlotte
+  Latin" wherever it could read as the language (all but te and ar).
+- **Caught at apply:** te, fa and hi first wrote Grades served as "most new students join
+  at…", the overclaim pass 1 removed from the English (R1). All three now say student numbers
+  grow most at those grades.
+- **Overlays (P2-3)** rebuilt for all nine. **NOTES.md (P2-4):** a dated *Charlotte Latin
+  added* paragraph with the keeps and soft spots.
+- **Design project (P2-5):** *Home* moved (Latin 12 areas, 595 source documents), so it was
+  re-captured at `00cc6293`, published and verified byte for byte. Both Glance pages
+  re-captured byte-identical to the project's copies, so they were not re-written. The
+  project's `As Built - Index.md` had no row for the Latin page from Phase 1; it gained one
+  and a refresh note. `design-sync.md`'s School at a Glance coverage table still listed one
+  school and the two removed cards; it now lists the five cards, both schools.
+- **Checks:** `npm run build` green (all chained gates, `check:live` and `check:runtime` across
+  9 locales included); `check:digits` 945 units, 0 to review; `check_figures.py` and
+  `check:sepdrift` clean ×9; `check:dates` 0; `i18n:leaks` only `128 acres` in es and fr, a
+  KEEP. A script scan found each locale in its own script (bn's danda only).
+  `check_work_integrity.mjs` is clean at HEAD but cannot compare across a splice (with
+  `--base HEAD~1` it counts 141 → 246 strings as a violation in every locale); the script scan
+  and a read of the four Latin-script locales stood in for it. Hand spot-check in es and hi.
+- **Browser (headless Chrome, every card open):** es, hi, fa at 1280; fa and ar at 390. Five
+  cards, 0 overflow, no English sentence, `2024–26` / `2021–22` in order in RTL.
+  `audit:daterender` and `audit:mobile` (en, plus ar, fa, te) ran scoped with
+  `--since 22a6a6f5`, the end of Phase 1: the branch's own scope is the full sweep because
+  of Phase 1's component change, which Phase 1 already swept for mobile; Phase 2 changed
+  only Latin's overlays. Both passed.
+- **Found, not fixed (pre-existing, outside scope):** in fa and ar the period after "Jr."
+  renders on the far side of the name ("Frank R. Thies, Jr.", "Edward J. Fox, Jr.", "Arch N.
+  McIntosh, Jr.", and Country Day's shipped "Ronald E. Eliasek, Jr."). A bidi-neutral period
+  at the edge of a Latin-script run takes the paragraph's RTL direction. The fix is render
+  code (isolating Latin-script names), which this plan excludes; offered as a follow-up.
 
 ### Adversarial review 2026-12-15
 

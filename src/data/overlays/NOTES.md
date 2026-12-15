@@ -3782,3 +3782,48 @@ year spans (`2025–26`, `2026–27`) and `80–85%` draw in order, checked at 2
 - **fa ordinals** carry a digit gloss (`سیزدهمین (13مین)`), to keep the figure; the word alone
   may read more naturally.
 - **es `junta directiva`** for Board of Trustees; *patronato* is the alternative.
+
+### Charlotte Latin added (`addschoolglancelatin`) — Phase 2, 2026-12-15
+
+Spliced into the existing work files with `i18n_splice_work.mjs --topic school-at-a-glance`:
+141 kept, **105 added (997 words)**, 0 dropped per locale. One translator per locale wrote a
+stamp→translation map in its own scratch folder, applied centrally by `of`.
+
+**Kept as published, identical in every locale (28 per locale):** the 6 Heads of School and
+21 Board Chairs (name-only entry titles) and the grade value `TK–12`. Two more titles are kept
+whole: `Latin Leads: The Five Goals` (the plan's name, a link) and `Thies Auditorium`. Inside
+prose every locale keeps Latin Fund, Vision2020, The Nest, Gratitude Report, Form 990,
+Inlustrate Orbem Building, Howard Levine Athletic Campus, Providence Road, Latin Leader, Honor
+Code, Principles of Good Practice and NAIS, each with a translated gloss where it helps.
+
+**Prescribed forms, so the nine agree:** the motto is `Honor Above All (<translation>)`; the
+team title is `Hawks (<the word for hawks>)`, and "red-tailed hawks" in its text is the bird;
+the six core values are translated (they are not quoted). `Latin Fund, 2025–26` carries a
+gloss (es *fondo anual*, fr *Le Latin Fund*…) so the title is not English.
+
+**Bare "Latin" for the school** became "Charlotte Latin" in es, fr, it, ht, bn, hi and fa,
+where it would read as the Latin language. te and ar keep bare `Latin`, as their existing
+sports and travel files do: it reads as a proper name in their scripts.
+
+**Grades served:** te, fa and hi first wrote "most new students join at TK, kindergarten,
+grade 6 and grade 9", the overclaim the English review removed (pass 1, R1). All three now
+say student numbers *grow* most at those grades, like the other six.
+
+**Checks:** `check:digits` 945 units, 0 to review; `check_figures.py` and `check:sepdrift`
+clean in all nine; `check:dates` 0; `i18n:leaks` shows only `128 acres` in es and fr, the same
+word, a KEEP like `117 acres`. bn's only Devanagari-block character is the danda (U+0964).
+`check_work_integrity.mjs` cannot compare across a splice (it counts 141 → 246 as a
+violation with `--base HEAD~1`); at HEAD it is clean, and the script scan above plus a read of
+the four Latin-script locales stood in for it.
+
+**Soft spots for a native reviewer:**
+- **Hawks:** fr glosses the team *faucons* (falcons) but names the bird *buses à queue
+  rousse*; it *falchi* vs *poiane codarossa*; ar *الصقور*; fa *سارگپه* (the exact species,
+  where *شاهین* is the familiar word).
+- **"Acting Headmaster":** es *Director en funciones* and ar *مدير بالنيابة* are masculine;
+  the English title is too.
+- **bn `সহ-সভাপতি`** now covers both Country Day's co-chairs and Latin's vice chair;
+  *যুগ্ম সভাপতি* would separate them.
+- **"civility" in the mission:** it *senso civico*, ht *sivilite*, fa *ادب اجتماعی*.
+- **ar "the 1980s"** is `في ثمانينيات القرن العشرين (عقد 1980)`, to keep the digits; a
+  simpler form may read better.
