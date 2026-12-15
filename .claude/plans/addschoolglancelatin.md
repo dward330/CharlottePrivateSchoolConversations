@@ -85,7 +85,9 @@ matching the research record, and then in all nine prose locales.
 - **The design project is not redrawn.** Adding a school to an existing area is data (CLAUDE.md:
   adding a school needs no UX approval), and every cell, entry, group, icon and word chip below
   exists. Phase 2 re-captures *Home*, whose area counts move (Step P2-5). The *School at a
-  Glance Section* page shows Country Day, so it does not change.
+  Glance Section* page shows Country Day, so it does not change. (Superseded during the build:
+  Country Day lost a cell and cells gained links, so both Glance pages were re-captured in
+  Phase 1. See *Implementation notes*.)
 - **Pronouns:** never use one for a named person. Use the name or the role.
 
 ## Approvals needed
@@ -392,8 +394,9 @@ added, so `src/locales/*.json` do not change.
    `61c27c59-5840-4642-8db0-3a225d662262`); if that fails, stop and ask the user to reconnect
    the Claude artifacts connector. Re-capture *Home* if its area counts moved, per
    `.claude/docs/design-sync.md` (`design:capture` → `publish_files` → `design:verify`). If the
-   project holds a Charlotte Latin school page, re-capture it too. *School at a Glance
-   Section* shows Country Day and does not change. Run `design:verify` on it and say so.
+   project holds a Charlotte Latin school page, re-capture it too. Both Glance pages were
+   re-captured in Phase 1 at `06b92d16`; re-capture them again only if the build changed
+   them since. Run `design:verify` on each and say so.
 
 6. **Commit, push, flip the index row** to *Implemented*.
 
@@ -511,6 +514,24 @@ added, so `src/locales/*.json` do not change.
   deletion with no translation (143 → 141 units each). `check:runtime` and `check:live` pass.
   Both schools' Finances cards now have no NOT STATED cell, so neither shows the legend.
   Latin's chips read 3 / 3 / 0 / 0 / 0.
+- **Linked cell titles (user, 2026-12-15).** "When you talk about a plan/vision/capital
+  campaign and you have a live web link on the school's website to more information on it,
+  turn the name we display into a clickable hyperlink." This applies to both schools and the
+  skill. A grid cell now takes an optional `href`, as entries did (`GlanceFigureCell` /
+  `GlanceGapCell` in `schoolGlance.ts`; `SchoolGlance.tsx` renders the title as
+  `sg-entry-link`), and `href` was already a skipped translation field. Latin's "Vision2020
+  campaign" cell and "Vision2020 ends" entry link to Capital Gifts: the Vision2020 tile
+  there opens a pop-up with no URL of its own. Country Day has nothing new to link: both of
+  its Bold Visionary Plan mentions were already links, and it prints no other named plan or
+  campaign. Design first: the new variant page *School at a Glance Section - Charlotte Latin*
+  was captured at `67e2423c`, and the links were drawn on it and published before the build.
+  After the build, it and *School at a Glance Section* (Country Day, which also drops the
+  "Annual report" cell, pass-3 #2) were re-captured at `06b92d16` and verified byte for
+  byte, with the `compat.json` page entry. The skill, README, `SKILLS.md` and the Skills Guide
+  (artifact version `1797318381-4b16`) state the rule. `audit:mobile` ran the full sweep,
+  because the component changed, and passed. The date and money audits were skipped: the
+  change wraps an existing title in a link, and its text still goes through
+  `localizeMoneyText`.
 - **Browser check (Step 11):** run in headless Chrome at 1280 light, 1280 dark and 390, all
   items passing. The DOM counts one more NOT STATED chip per card than there are gap cells,
   because each legend draws a sample chip.
