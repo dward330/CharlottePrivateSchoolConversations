@@ -57,6 +57,11 @@ Closed, the six content cards sit two to a row and Ask the School spans the row
 has no data for is left off its file, and the page omits it. A card with zero items is
 never shipped empty.
 
+**No section lead.** The section opens on its heading and up to four stat tiles (`stats`),
+with no summary sentence above them (user, 2026-12-15): Country Day's lead restated what the
+tiles and cards already said. `SchoolGlanceProgram` has no `lead` field; an overview fact
+goes in a tile or a card.
+
 **A long entries card scrolls in place.** An Accreditation & Leadership or History card with
 more than six entries renders in Learning Support's scroll box (`ls-staff-scroll`), under a
 count caption ("39 entries. Scroll the list to see them all."), in a window 30% shorter than

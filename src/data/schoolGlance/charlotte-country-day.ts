@@ -57,12 +57,6 @@ const PROFILE = src(
 
 export const charlotteCountryDay: SchoolGlanceProgram = {
   colors: { brand: '#00664A', gold: '#FFC757' },
-  lead: {
-    strong:
-      'Charlotte Country Day is a junior kindergarten through grade 12 school that opened in 1941. It enrolled 1,745 students for 2026–27 and reports 8 students for every faculty member.',
-    muted:
-      'Two bodies accredit it: the Southern Association of Colleges and Schools and the Southern Association of Independent Schools.',
-  },
   stats: [
     { value: '1,745', label: 'students enrolled', note: '2026–27, junior kindergarten through grade 12' },
     { value: '8:1', label: 'students per faculty member', note: 'the school’s average; it publishes no class size' },

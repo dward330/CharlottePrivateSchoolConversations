@@ -74,6 +74,11 @@ Settled while the user reviewed the first section. The two-up layout, the scroll
 the legend are built into the component, so a later school gets them with no plan step; the
 cell order and the Ask the School questions are drafted in each plan.
 
+- **No section lead (user, 2026-12-15).** The section opens on its heading and the stat
+  tiles, with no summary sentence above them. Country Day's lead ("…a junior kindergarten
+  through grade 12 school that opened in 1941. It enrolled 1,745 students…") was removed
+  because the tiles and the cards already say all of it. The data contract has no `lead`
+  field, so never draft one in a plan. Put an overview fact in a tile or a card.
 - **Closed, the six content cards sit two to a row** (Students & Campus | Faculty, Families Who Stay |
   Accreditation & Leadership, Finances | History) and **Ask the School spans the row**
   (`WIDE_GLANCE_CARDS`). An open card always spans the row, and a phone shows one column.
@@ -320,7 +325,7 @@ Invoke the `plan` skill with a brief carrying everything a fresh window needs:
 - the slug, the research record and its re-verification date;
 - the coverage table, the GO verdict with its counts, and every data point added beyond
   the design, with its source;
-- the drafted wording for the lead, the tiles and every card, each figure with its page;
+- the drafted wording for the tiles and every card (no section lead), each figure with its page;
 - the dev-only `verify` notes (figures stated two ways, what could not be read);
 - the LEADs, marked not to be printed;
 - the design page(s): the approved section page, and any variant from Step 7;

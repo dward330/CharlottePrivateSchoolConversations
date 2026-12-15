@@ -43,12 +43,6 @@ import type { Source } from '../components/SourceRow.tsx'
 
 /* ------------------------------------------------------------------ types -- */
 
-/** A bold lead sentence with an optional muted follow-on. */
-export type GlanceLead = {
-  strong: string
-  muted?: string
-}
-
 /** One stat tile. `note` is the small line under the label. */
 export type GlanceStat = {
   value: string
@@ -191,7 +185,7 @@ export type SchoolGlanceProgram = {
    * (the second accent) for rules and badges only.
    */
   colors: { brand: string; gold: string }
-  lead: GlanceLead
+  // No section lead (user, 2026-12-15): it restated the tiles and cards.
   /** ≤4 tiles; the strip renders nothing when empty. */
   stats: GlanceStat[]
   size?: GlanceGridCard
