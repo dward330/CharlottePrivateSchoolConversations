@@ -1,7 +1,7 @@
 ---
 name: addschoolglancelatin
 title: Add Charlotte Latin School to School at a Glance (four tiles, five cards), English first
-status: in-progress
+status: english-done
 phases: 2
 created: 2026-12-15
 branch: feat/addschoolglancelatin
@@ -535,3 +535,50 @@ added, so `src/locales/*.json` do not change.
 - **Browser check (Step 11):** run in headless Chrome at 1280 light, 1280 dark and 390, all
   items passing. The DOM counts one more NOT STATED chip per card than there are gap cells,
   because each legend draws a sample chip.
+
+### Adversarial review 2026-12-15
+
+Three passes (the cap). Pass 1 reviewed `f2603d0a`. Pass 2 reviewed `f2603d0a..7df3fc8f`: the
+pass-1 fixes plus the user-directed Form 990 endowment and the skill change. Pass 3 reviewed
+`7df3fc8f..67e2423c`: the pass-2 fixes plus the user-directed removal of the Financial report
+cell.
+
+| Pass | Found | Confirmed | Rejected | Fixed | Declined |
+|---|---|---|---|---|---|
+| 1 | 8 | 7 | 1 | 7 | 0 |
+| 2 | 4 | 4 | 0 | 3 | 1 |
+| 3 | 3 | 3 | 0 | 3 | 0 |
+
+Pass 1:
+- R3 (must-fix): History's Thies entry named "graduations, concerts and plays", which the
+  record does not hold. Fixed: "big moments for Latin families".
+- R1 (should-fix): Grades served overclaimed "Most new students join…". Fixed.
+- R2 (should-fix): "all 19 trustees" read as the board's size. Fixed: "every trustee".
+- R5 (should-fix): Implementation notes were missing. Fixed.
+- R4 (minor): the Providence Road address was not in this area's record. Fixed: the address
+  was added from the profile.
+- R6 (minor): the schema generator and the README named only Country Day's dependents.
+  Fixed.
+- R7 (minor): Arts restates the enrollment and was not registered. Fixed: a review item was
+  added.
+- R8: rejected. Each school's cell title follows its own published wording, so unifying the
+  titles would misstate one school.
+
+Pass 2:
+- R1 (should-fix): the schema doc lacked the Form 990 rule. Fixed.
+- R2 (should-fix): the skill says a 990 fills revenue and spending, while Latin's Financial
+  report cell stayed NOT STATED. Declined by the developer, and then moot: the user removed
+  that cell.
+- R3 (minor): "latest" in the 990 wording would go stale. Fixed.
+- R4 (minor): the plan's step text and Decision were stale. Fixed in the notes.
+
+Pass 3 (fixed, not re-reviewed):
+- R1 (should-fix): the skill's NOT STATED example said "an endowment", against its own 990
+  rule. Fixed: "a re-enrollment rate".
+- R2 (should-fix): the design page still drew Country Day's removed cell. Fixed:
+  re-captured at `06b92d16`.
+- R3 (minor): the `NOTES.md` ledger example named the removed cell in the present tense.
+  Fixed.
+
+**Also not re-reviewed:** the user-directed linked cell titles, which came after pass 3
+(`583f2c31` for the skill rule, `06b92d16` and `0dc1e563`).
