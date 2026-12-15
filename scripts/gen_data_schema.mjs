@@ -1039,7 +1039,8 @@ for (const s of STRUCTURED) {
     w('another area prints**, except the dependents registered in `scripts/data_dependents.json`')
     w('(for Country Day, five figures College Support also prints: the 536 Upper School students,')
     w('the 330-acre farm, and the Upper School\'s 83 staff, 82% with advanced degrees and 100% in')
-    w('professional development). Research bookkeeping goes in a card\'s `verify` list, dev server only.')
+    w('professional development; for Charlotte Latin, the 128-acre campus Sports also prints).')
+    w('Research bookkeeping goes in a card\'s `verify` list, dev server only.')
     w()
     // Every data point each school carries, read from the per-school files
     // themselves (they import under Node: no glob), so a school added with

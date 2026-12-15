@@ -1361,7 +1361,8 @@ by side (the annual fund's share of the budget right after the annual fund).
 another area prints**, except the dependents registered in `scripts/data_dependents.json`
 (for Country Day, five figures College Support also prints: the 536 Upper School students,
 the 330-acre farm, and the Upper School's 83 staff, 82% with advanced degrees and 100% in
-professional development). Research bookkeeping goes in a card's `verify` list, dev server only.
+professional development; for Charlotte Latin, the 128-acre campus Sports also prints).
+Research bookkeeping goes in a card's `verify` list, dev server only.
 
 #### Data points per school
 

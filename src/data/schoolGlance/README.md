@@ -149,7 +149,7 @@ on the first card; that changed at the English review.)
   the registered dependents in `scripts/data_dependents.json`. For Country Day those are
   five figures College Support also prints: the 536 Upper School students, the 330-acre
   farm, and the Upper School's 83 staff, 82% with advanced degrees and 100% in professional
-  development.
+  development. For Charlotte Latin it is the 128-acre campus, which Sports also prints.
 - **Check the school's other cards first.** A fact another area also states (an opening
   year, a campus figure) must agree with it or stay out of this area; the conflict goes
   under *Stated two ways* in the research record.

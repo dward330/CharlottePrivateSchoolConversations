@@ -125,7 +125,7 @@ export const charlotteLatin: SchoolGlanceProgram = {
         icon: 'users',
         title: 'Grades served',
         value: 'TK–12',
-        text: 'A non-sectarian day school from transitional kindergarten through grade 12. Most new students join in TK, kindergarten, grade 6 or grade 9.',
+        text: 'A non-sectarian day school from transitional kindergarten through grade 12. It grows most at TK, kindergarten, grade 6 and grade 9, and takes applications for every grade.',
       },
       {
         icon: 'pin',
@@ -232,7 +232,7 @@ export const charlotteLatin: SchoolGlanceProgram = {
           {
             chip: { word: 'board' },
             title: 'Board of Trustees, 2026–27',
-            text: 'John Comly chairs the board, with Ed McMahan as vice chair. The trustees are volunteers. They set the school’s policies, oversee its strategic plan and are responsible for its annual budget. The school lists all 19 trustees by name. The board follows the Principles of Good Practice of the National Association of Independent Schools (NAIS).',
+            text: 'John Comly chairs the board, with Ed McMahan as vice chair. The trustees are volunteers. They set the school’s policies, oversee its strategic plan and are responsible for its annual budget. The school lists every trustee by name. The board follows the Principles of Good Practice of the National Association of Independent Schools (NAIS).',
           },
           {
             chip: { word: 'mission' },
@@ -354,7 +354,7 @@ export const charlotteLatin: SchoolGlanceProgram = {
           {
             chip: { year: '1986' },
             title: 'Thies Auditorium',
-            text: 'It has hosted graduations, concerts and plays since 1986.',
+            text: 'It has hosted big moments for Latin families since 1986.',
           },
           {
             chip: { year: '2019' },

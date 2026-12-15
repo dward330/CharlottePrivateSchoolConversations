@@ -455,3 +455,41 @@ added, so `src/locales/*.json` do not change.
 
 - None open. If the build day's re-verification (Step 2) finds a moved figure, the live page
   wins, and the change goes in *Implementation notes*.
+
+## Implementation notes
+
+### Phase 1 — 2026-12-15
+
+- **Freshness gate (Step 2):** the build day was the research day (2026-12-15), so no
+  re-fetch was needed.
+- **Ingest (Step 3):** clean. One new manifest entry was added in place with no reorder.
+  The only unmatched subtopic `check:metrics` reports (a Sports podcast episode) was already
+  on `main`. Country Day's note changed only its rebuild date, so it was reverted.
+- **`colors.gold` (Step 4):** `#9BDDFF`, the light blue that charlottelatin.org paints on its
+  decorative rules (`.top-border .animate-border`) and its buttons, read from the homepage's
+  computed styles in Claude in Chrome. The site's other accent, a gold `#F5A92A`, marks its
+  section kickers. Legible in light and dark (Step 11). Recorded in the data file's header.
+- **Deviation: `ABOUT` is cited.** The plan lists the About Latin source but gives it to no
+  card, and `tsc -b` rejects an unused constant. About Latin is the page that says "grades
+  TK through 12", so it joins Students & Campus's sources instead of being dropped.
+- **Deviation: the endowment is printed (user, 2026-12-15).** Mid-build, the user named
+  ProPublica Nonprofit Explorer a reputable source for the schools' tax filings and asked
+  for Latin's endowment ("add it now"). The Endowment cell went from NOT STATED to
+  **$60,947,874** (June 30, 2025; Form 990 for tax year 2024, Schedule D, Part V, line 1g,
+  filed 2026-05-05), cited to the filing. The Finances headline now ends on the endowment.
+  The Financial report cell now says the school's *site* posts no annual report. Finances'
+  NOT STATED cells drop from 2 to 1, so the chips read 3 / 3 / 0 / 1 / 0. The research
+  record has the full Part V table and a Method entry.
+- **Skill change (user, 2026-12-15):** "Schools live website is primary source and this will
+  be secondary source." `/school-at-a-glance` gains Step 2b (reading a school's 990 on
+  ProPublica), a hard-constraint line and an exception under *Deliberately cannot*. The same
+  rule went into the README, the contract comment in `schoolGlance.ts` and CLAUDE.md.
+  `SKILLS.md` and `.claude/docs/skills-guide.html` were updated, and the Skills Guide
+  artifact was republished (version `1797317405-22c7`).
+- **Coverage floor (Step 9):** Charlotte Latin went from 10/13 to 11/13 areas. The floor is
+  unchanged: Davidson Day, 34/46 rows, 9/13 areas.
+- **Plan Step 13 vs `/implement`:** the PR is opened after the user's review of the English,
+  per `/implement` step 6, not at the end of Phase 1.
+- **Browser check (Step 11):** run in headless Chrome at 1280 light, 1280 dark and 390, all
+  items passing. The DOM counts one more NOT STATED chip per card than there are gap cells,
+  because each legend draws a sample chip.

@@ -147,6 +147,7 @@
       "review": [
         { "file": "src/data/collegeSupportPrograms/<slug>.ts", "field": "the Upper School enrollment, the farm acreage and the Upper School faculty figures (for Country Day: 536, the 330-acre farm, 83 teaching and administrative staff, 82% with advanced degrees, 100% in professional development)", "why": "both areas print these figures, so they must match (plan addschoolglanceccd)" },
         { "file": "src/data/sportsPrograms/<slug>.ts", "field": "campus acreage (for Charlotte Latin: the 128-acre campus, in the Sports Offered intro and the facilities card)", "why": "School at a Glance's Campus cell prints the same figure (plan addschoolglancelatin)" },
+        { "file": "src/data/artsPrograms/<slug>.ts", "field": "the school's enrollment where the Arts card restates it (for Charlotte Latin: \"1,500+ students\" on the ladder stat and \"a 1,500-student school\")", "why": "School at a Glance prints the enrollment (1,555 for Latin); the Arts figure must stay consistent with it (plan addschoolglancelatin, review)" },
         { "file": "src/data/overlays/school-at-a-glance.<lang>.json", "field": "changed, added or moved units", "why": "translation (Phase 2): inserts and removals shift `at` paths, so re-splice by stamp" }
       ],
       "commands": [

@@ -73,6 +73,7 @@ memorial endowment carry student or former-student names, and none is recorded.
 
 - "128 Acres" · "1500 + Students" — P1 stat strip
 - "Charlotte Latin is an accredited, independent, coeducational, non-sectarian, college-preparatory day school serving more than 1,500 students in transitional kindergarten through the twelfth grade." — P1 (closing statement)
+- "9502 Providence Road, Charlotte, NC 28226" — P12 (the profile's address line; also in `source-material/college-support/charlotte-latin/Charlotte Latin - College Support - School Profile 2026-2027.md`)
 - "1,555 Total enrollment" · "589 Upper School enrollment" · "151 2026–27 senior class members" · "Grades served: TK–Grade 12" — P12 Fast Facts (the senior class belongs to College Support)
 - "Charlotte Latin School is a college preparatory school that serves students in grades TK through 12." — P2
 - "Charlotte Latin School is an independent, coeducational, TK-12 day school on a 128-acre campus in Charlotte, NC." — P4
