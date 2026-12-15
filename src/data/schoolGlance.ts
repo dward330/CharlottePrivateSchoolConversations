@@ -1,7 +1,6 @@
-// Structured data for the "School at a Glance" research area — six cards in a
-// fixed order: size and class size, the faculty,
-// accreditation and leadership, the school's finances, its history, and the
-// questions to ask on the tour. Every card is optional per school, and a card
+// Structured data for the "School at a Glance" research area — five cards in a
+// fixed order: size and class size, the faculty, accreditation and
+// leadership, the school's finances and its history. Every card is optional per school, and a card
 // with zero items is omitted.
 //
 // From the design project page "School at a Glance Section" (approved by the
@@ -170,14 +169,6 @@ export type GlanceEntriesCard = {
   verify?: string[]
 }
 
-export type GlanceAskCard = {
-  headline: string
-  questions: string[]
-  /** "December 14, 2026" — the date the research was checked, as prose. */
-  asOf: string
-  verify?: string[]
-}
-
 /** One school's School at a Glance entry. */
 export type SchoolGlanceProgram = {
   /**
@@ -193,7 +184,6 @@ export type SchoolGlanceProgram = {
   governance?: GlanceEntriesCard
   finances?: GlanceGridCard
   history?: GlanceEntriesCard
-  ask?: GlanceAskCard
 }
 
 /**
@@ -212,9 +202,10 @@ export const SCHOOL_GLANCE_CARDS = [
   { key: 'governance', title: 'Accreditation & Leadership' },
   { key: 'finances', title: 'The School’s Finances' },
   { key: 'history', title: 'History' },
-  { key: 'ask', title: 'Ask the School' },
+  // Ask the School was removed (user, 2026-12-15): the section is about the
+  // school, and its gaps already show as NOT STATED cells.
 ] as const satisfies readonly {
-  key: 'size' | 'faculty' | 'governance' | 'finances' | 'history' | 'ask'
+  key: 'size' | 'faculty' | 'governance' | 'finances' | 'history'
   title: string
 }[]
 
@@ -222,13 +213,13 @@ export type SchoolGlanceCardKey = (typeof SCHOOL_GLANCE_CARDS)[number]['key']
 
 /**
  * Whether a card spans the full grid row when closed. Closed cards sit two to
- * a row, and every card pairs up, so the row never has a gap (user,
- * 2026-12-15): Ask the School sits beside History when a school's card count
- * is even, and spans the row only when the count is odd. An open card always
- * spans the row (`.note-card[open]`), and a phone shows one column.
+ * a row and the row never has a gap (user, 2026-12-15): when a school's card
+ * count is odd, its last card spans the row (History, for a school with all
+ * five). An open card always spans the row (`.note-card[open]`), and a phone
+ * shows one column.
  */
-export function glanceCardIsWide(key: SchoolGlanceCardKey, cardCount: number): boolean {
-  return key === 'ask' && cardCount % 2 === 1
+export function glanceCardIsWide(index: number, cardCount: number): boolean {
+  return cardCount % 2 === 1 && index === cardCount - 1
 }
 
 /* ------------------------------------------------------------ school data -- */

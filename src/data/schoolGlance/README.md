@@ -40,7 +40,7 @@ cells the design or another school shows.
 What still needs a drawing in the design project first: **a new card, a new cell kind, a
 new icon or a new tile shape.** The approval covers this area only.
 
-## Six cards, fixed order
+## Five cards, fixed order
 
 | Key | Title | Shape |
 |---|---|---|
@@ -49,11 +49,13 @@ new icon or a new tile shape.** The approval covers this area only.
 | `governance` | Accreditation & Leadership | entries |
 | `finances` | The School’s Finances | grid |
 | `history` | History | entries |
-| `ask` | Ask the School | questions |
 
-Closed, the cards sit two to a row and every card pairs up: Ask the School sits beside
-History, and spans the row only when a school's card count is odd (`glanceCardIsWide`, user
-2026-12-15); an open card always spans the row.
+Closed, the cards sit two to a row and the row never has a gap: when a school's card count
+is odd, its last card spans the row (`glanceCardIsWide`, user 2026-12-15); an open card
+always spans the row.
+
+**No Ask the School card** (removed 2026-12-15): the section holds facts about the school, and
+a gap shows as its NOT STATED cell. Learning Support and Faith & Spiritual Life keep theirs.
 
 **No Families Who Stay card** (removed 2026-12-15). A school's re-enrollment rate and alumni
 count are stat tiles and also a pair of cells at the end of Students & Campus; another "who
@@ -80,12 +82,6 @@ count caption ("39 entries. Scroll the list to see them all."), in a window 30% 
 that box's own (`min(22.4rem, 49vh)`), and prints in full (user, 2026-12-14). A shorter
 one renders as a plain list.
 
-**Ask the School asks what a parent would ask on a tour**: class size, who teaches, who
-stays, enrollment by division. Administrative questions stay off it, even when the pages
-leave them open (an accreditation renewal date, whether an annual report is published, how
-a profile defines a term, a figure two pages give one apart): the user cut those four from
-Country Day's card (2026-12-14). A gap still shows as its NOT STATED cell.
-
 **Related cells sit side by side.** Order a grid card's cells so a figure sits next to the
 one it qualifies or splits: the annual fund's share of the budget right after the annual
 fund (user, 2026-12-14), the Upper School ratio after the school-wide one, a division's NOT
@@ -99,7 +95,6 @@ list to keep a card short: a long one scrolls.
   one school may group its history differently) and a list of `entries`. An entry is a
   chip, a title and optional `text` and `muted` lines. The chip is a year (`1941`,
   `1941–45`, copied as the school prints it) or a word.
-- **Ask the School** holds `questions` and `asOf`, the date the research was checked.
 
 ## Vocabularies
 
@@ -124,8 +119,8 @@ on the first card; that changed at the English review.)
 
 - **Only the school's own live pages are evidence.** No third-party page. A school PDF
   counts, but when it disagrees with a live page, the live page wins (2026-12-06 rule); the
-  difference goes in a `verify` note, and in an Ask the School question only when it is big
-  enough to matter to a parent. Country Day's 1,745 against 1,746 students is not (user,
+  difference goes in a `verify` note, and the cell's text names both figures and their pages
+  only when it is big enough to matter to a parent. Country Day's 1,745 against 1,746 students is not (user,
   2026-12-14: "its only off by 1 person count").
 - **A gap is shown, never blank.** A basic fact the pages do not state is a `notStated`
   cell. That is not the same claim as "not true".

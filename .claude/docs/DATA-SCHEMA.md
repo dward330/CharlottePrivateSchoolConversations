@@ -1328,7 +1328,6 @@ Root type `SchoolGlanceProgram` · registry `SCHOOL_GLANCE_CARDS` · `src/data/s
 | `governance` | Accreditation & Leadership | — |
 | `finances` | The School’s Finances | — |
 | `history` | History | — |
-| `ask` | Ask the School | — |
 
 **Every school can hold this area, and every new school gets it through `/add-school`.**
 It holds a school's basic facts: size and class size, the faculty, who stays,
@@ -1349,8 +1348,10 @@ place of the figure. A cell has exactly one of `value` or `status: 'notStated'`
 (`GlanceCell`). The NOT STATED legend renders at the top of every card that holds a gap
 (user, 2026-12-14): each card opens on its own, so no chip sits unexplained.
 
-**Layout and order (user, 2026-12-14).** Closed, the six content cards sit two to a row and
-Ask the School spans the row (`WIDE_GLANCE_CARDS`). An Accreditation & Leadership or History
+**Layout and order (user, 2026-12-14, revised 2026-12-15).** The section opens on four stat
+tiles (no lead sentence), each backed by a card cell that cites its page. Five cards: there is
+no Families Who Stay and no Ask the School card. Closed, the cards sit two to a row, and when a
+school's card count is odd its last card spans the row (`glanceCardIsWide`). An Accreditation & Leadership or History
 card with more than six entries scrolls in place under a count caption, in a window 30%
 shorter than Learning Support's staff list, and prints in full, so a school's history and
 leadership lists are carried whole, never trimmed. Within a grid card, related cells sit side
@@ -1458,15 +1459,9 @@ its entry count; — means the school does not carry that data point.
 | Group: Heads of School | 16 entries |
 | Group: Seal, motto and colors | 3 entries |
 
-**Ask the School** `ask`
-
-| Data point | Charlotte Country Day |
-|---|:-:|
-| Questions | 6 |
-
 **Schools with data:** 1/13 — absent: `cannon`, `carmel-christian`, `charlotte-catholic`, `charlotte-christian`, `charlotte-latin`, `charlotte-prep`, `covenant-day`, `davidson-day`, `gaston-day`, `hickory-grove-christian`, `providence-day`, `trinity-episcopal`
 
-<details><summary>Types defined in <code>schoolGlance.ts</code> (17)</summary>
+<details><summary>Types defined in <code>schoolGlance.ts</code> (16)</summary>
 
 `GlanceStat` — `value`, `label`, `note?`
 
@@ -1496,9 +1491,7 @@ its entry count; — means the school does not carry that data point.
 
 `GlanceEntriesCard` — `headline`, `groups`, `note?`, `sources`, `verify?`
 
-`GlanceAskCard` — `headline`, `questions`, `asOf`, `verify?`
-
-`SchoolGlanceProgram` — `colors`, `stats`, `size?`, `faculty?`, `governance?`, `finances?`, `history?`, `ask?`
+`SchoolGlanceProgram` — `colors`, `stats`, `size?`, `faculty?`, `governance?`, `finances?`, `history?`
 
 </details>
 
@@ -2267,7 +2260,7 @@ sparser in the college-facing areas and no thinner anywhere else.
 | international-travel | — | 0/9 |
 | learning-support | — | 0/6 |
 | faith-spiritual-life | `chapel`, `classes`, `retreats`, `groups`, `beliefs`, `families`, `service`, `staff`, `parents`, `ask` | 10/11 |
-| school-at-a-glance | — | 0/6 |
+| school-at-a-glance | — | 0/5 |
 
 Read from `trinity-episcopal`'s own data files, so it tracks the real page rather than a
 plan. An area at 0 is not necessarily a failure — College Support is 0 by design.

@@ -454,17 +454,4 @@ export const charlotteCountryDay: SchoolGlanceProgram = {
       'Heads of School: 13 heads plus three interim terms (two by the same person); chips copied as P3 prints them (both 1941–45 and 1950–1955 forms).',
     ],
   },
-
-  ask: {
-    headline: 'Questions the school’s own pages leave open, to bring to a tour or an admissions call.',
-    questions: [
-      'Who counts as faculty in the 8:1 ratio: classroom teachers only, or all teaching staff?',
-      'What is the average class size in the Lower, Middle and Upper School?',
-      'How many students are in the Lower School and the Middle School?',
-      'What share of Lower and Middle School faculty hold advanced degrees?',
-      'How many years has the average teacher taught at Country Day?',
-      'Which year does the 98% re-enrollment rate cover?',
-    ],
-    asOf: 'December 14, 2026',
-  },
 }

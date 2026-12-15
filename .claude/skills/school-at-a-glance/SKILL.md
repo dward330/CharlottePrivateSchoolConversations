@@ -72,7 +72,7 @@ nothing for this.
 
 Settled while the user reviewed the first section. The two-up layout, the scroll box and
 the legend are built into the component, so a later school gets them with no plan step; the
-cell order and the Ask the School questions are drafted in each plan.
+cell order is drafted in each plan.
 
 - **No section lead (user, 2026-12-15).** The section opens on its heading and the stat
   tiles, with no summary sentence above them. Country Day's lead ("…a junior kindergarten
@@ -99,11 +99,16 @@ cell order and the Ask the School questions are drafted in each plan.
   Faculty. The figure is copied char-for-char in both places, and the card's `sources`
   must include the page it came from. Keep the card's closed summary to its own lead
   figures; do not list every tile in it.
-- **Closed, the cards sit two to a row and every card pairs up** (user, 2026-12-15). With
-  all five content cards: Students & Campus | Faculty, Accreditation & Leadership |
-  Finances, History | Ask the School. Ask the School spans the row only when a school's
-  card count is odd (`glanceCardIsWide`), so a school missing a card still has no gap. An
-  open card always spans the row, and a phone shows one column.
+- **No Ask the School card (user, 2026-12-15):** "Not needed in a section that is suppose
+  to be about just the school at a glance." The section holds facts about the school, not a
+  to-do list for the parent. A gap a parent would ask about already shows as its NOT STATED
+  cell. Never draft questions for this area. (Learning Support and Faith & Spiritual Life
+  keep their own Ask cards.)
+- **Closed, the cards sit two to a row and the row never has a gap** (user, 2026-12-15).
+  With all five cards: Students & Campus | Faculty, Accreditation & Leadership | Finances,
+  then History across the full row. When a school's card count is odd, its last card spans
+  the row (`glanceCardIsWide`); when it is even, every card pairs up. An open card always
+  spans the row, and a phone shows one column.
 - **A long entries card scrolls in place.** An Accreditation & Leadership or History card
   with more than six entries renders in Learning Support's scroll box under a count caption
   ("39 entries. Scroll the list to see them all."), in a window 30% shorter than that box's
@@ -117,13 +122,6 @@ cell order and the Ask the School questions are drafted in each plan.
   annual fund (the user moved Country Day's), the Upper School ratio after the school-wide
   ratio, a division's NOT STATED cell after the division figure that is published. Draft
   the order in the plan; reordering cells is data, never a design step.
-- **Ask the School asks what a parent would ask on a tour.** Class size, who teaches, how
-  long teachers stay, who comes back, enrollment by division: questions about the child's
-  experience. Leave out administrative ones even when the pages leave them open: an
-  accreditation's renewal date, whether an annual report is published, how a profile
-  defines a term, a figure two pages give one apart. The user cut exactly those four from
-  Country Day's card (2026-12-14). A gap like an unpublished annual report still shows as
-  its NOT STATED cell.
 
 ## Hard constraints
 
@@ -140,10 +138,11 @@ cell order and the Ask the School questions are drafted in each plan.
   LEAD and print nothing from it.
 - **NOT STATED is a finding.** A basic fact the school does not publish (class size,
   faculty degrees, tenure, an annual report) is a dashed NOT STATED chip on the card,
-  never a blank, a guess or a figure from elsewhere. It becomes an Ask the School question
-  only when a parent would ask it on a tour (class size, how long teachers stay); an
-  administrative gap (an annual report) stays a NOT STATED cell alone, and an administrative
-  question (an accreditation renewal date) is not asked at all (see *Layout and order*).
+  never a blank, a guess or a figure from elsewhere. The cell is the whole treatment: there
+  is no Ask the School card to send it to (removed 2026-12-15). Record only gaps a parent
+  would care about (class size, division enrollment, how long teachers stay, an annual
+  report); an administrative detail the pages leave open (an accreditation's renewal date)
+  gets no cell.
 - **Copy every figure char-for-char,** with its page. Never round, total or convert. A
   school's own typo inside a quote stays, or the figure is paraphrased without quotes.
 - **No comparisons with other schools.** A school page says what this school does. A
@@ -261,8 +260,10 @@ Write `source-material/school-at-a-glance/<slug>/<School> - School at a Glance -
 - **"Stated two ways"**: every figure the school prints differently on two of its pages
   (Charlotte Prep: 440, 425 and "around 400" students; Covenant Day: 1,030 and "more than
   1,050"; Cannon: "a dozen" and "14" bus routes). The live page that is most current wins,
-  and the disagreement becomes a dev-only `verify` note, plus an Ask the School question
-  **only when the gap would matter to a parent**. A trivial one stays a `verify` note alone
+  and the disagreement becomes a dev-only `verify` note. **Only when the gap would matter to
+  a parent**, the cell's text also says what the school prints on each page ("The About page
+  says 440 students; the admissions page says 425"), which is a fact about the school, not
+  about our research. A trivial one stays a `verify` note alone
   (user, 2026-12-14: Country Day's 1,745 against 1,746 students, "its only off by 1 person
   count");
 - **"Not found"** per theme, with the pages checked;
@@ -293,10 +294,9 @@ Map the verified facts onto the cards. Print this table, **always with counts**:
 | The School's Finances | figures: n; not stated: m | … |
 | History | dated milestones: n | … |
 | *Added for this school* | each new cell, tile or card, with its figures | new |
-| Ask the School | one question per gap or conflict: n | — |
 
 **A card whose cells would all be NOT STATED is omitted**, never shipped as a row of
-chips. Its point moves to Ask the School.
+chips. Its gaps are reported to the user in Step 5, not printed.
 
 **GO** when all four hold:
 
@@ -338,7 +338,7 @@ cells in an existing grid card):
    `npm run design:verify` both files. See `.claude/docs/design-sync.md`.
 4. Give the user the page's `#page-` link in the report.
 
-More cells in an existing card, more history entries or more Ask questions need no design
+More cells in an existing card or more history entries need no design
 step.
 
 ## Step 8 — hand off to `/plan`
@@ -381,7 +381,7 @@ the `/add-school` floor now and stays off Compare until its own plan. Kept as hi
 as the checklist for anyone rebuilding the area.**
 
 - **The area itself:** topic slug `school-at-a-glance`, display name "School at a Glance",
-  the card registry (`size`, `faculty`, `stay` (removed 2026-12-15), `governance`, `finances`, `history`, `ask`,
+  the card registry (`size`, `faculty`, `stay` (removed 2026-12-15), `governance`, `finances`, `history`, `ask` (removed 2026-12-15),
   titled as in the design), the types, and a data model where **a card's cells, tiles and
   entries are lists in the data file**, so a school can carry more or different data
   points without a component change. That is what makes the standing approval cheap.

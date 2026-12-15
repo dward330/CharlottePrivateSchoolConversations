@@ -28,7 +28,6 @@ import { localizeMoneyText } from '../lib/format.ts'
 import { SHOW_TO_VERIFY } from '../lib/toVerify.ts'
 import { SourceRow } from './SourceRow.tsx'
 import {
-  type GlanceAskCard,
   type GlanceChip,
   type GlanceEntriesCard,
   type GlanceGridCard,
@@ -306,21 +305,6 @@ function EntriesBody({ data }: { data: GlanceEntriesCard }) {
   )
 }
 
-function AskBody({ data }: { data: GlanceAskCard }) {
-  const { t } = useTranslation()
-  return (
-    <div className="ls-body">
-      <ol className="ls-questions">
-        {data.questions.map((q) => (
-          <li key={q}>{localizeMoneyText(q)}</li>
-        ))}
-      </ol>
-      <p className="text-muted ls-asof">{t('glance.asOf', { date: data.asOf })}</p>
-      <VerifyNotes notes={data.verify} />
-    </div>
-  )
-}
-
 /* -------------------------------------------------- section-level pieces -- */
 
 /** The stat band, from the topic's OWN data (never VALUE_METRICS → Compare). */
@@ -351,7 +335,5 @@ export function SchoolGlanceCardBody({
       return <GridBody data={program.finances!} />
     case 'history':
       return <EntriesBody data={program.history!} />
-    case 'ask':
-      return <AskBody data={program.ask!} />
   }
 }

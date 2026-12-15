@@ -1760,18 +1760,18 @@ export function SchoolDetail({ slug }: { slug: string }) {
           </div>
         )}
 
-        {/* School at a Glance: up to six cards in the fixed order set by
-            SCHOOL_GLANCE_CARDS. Closed, they sit two to a row; Ask the School
-            spans the row only when the count is odd (glanceCardIsWide, user
+        {/* School at a Glance: up to five cards in the fixed order set by
+            SCHOOL_GLANCE_CARDS. Closed, they sit two to a row; when the count
+            is odd the last card spans the row (glanceCardIsWide, user
             2026-12-15). Titles are constant chrome. */}
         {ready && t.slug === 'school-at-a-glance' && glance && (
           <div className="note-cards">
-            {sgCards.map((card) => (
+            {sgCards.map((card, i) => (
               <details
                 key={card.key}
                 id={cardLinkId(areaEn, cardTitle(enT, 'school-at-a-glance', card.key, card.title))}
                 data-card={`school-at-a-glance:${card.key}`}
-                className={`note-card note-card-report note-card-ls${glanceCardIsWide(card.key, sgCards.length) ? ' note-card-wide' : ''}`}
+                className={`note-card note-card-report note-card-ls${glanceCardIsWide(i, sgCards.length) ? ' note-card-wide' : ''}`}
               >
                 <summary>
                   <span className="note-card-head">
