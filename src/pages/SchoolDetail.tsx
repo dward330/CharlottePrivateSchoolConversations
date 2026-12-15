@@ -184,7 +184,7 @@ import {
   SCHOOL_GLANCE_CARDS,
   WIDE_GLANCE_CARDS,
 } from '../data/schoolGlance.ts'
-import { SchoolGlanceCardBody, SchoolGlanceLead, SchoolGlanceStatBand } from '../components/SchoolGlance.tsx'
+import { SchoolGlanceCardBody, SchoolGlanceStatBand } from '../components/SchoolGlance.tsx'
 import { WelcomeVideo, ClassVideo, PlayIcon } from '../components/WelcomeVideo.tsx'
 import { LatestNews, NewspaperIcon } from '../components/LatestNews.tsx'
 import { newsSourceFor } from '../lib/news/sources.ts'
@@ -1325,14 +1325,12 @@ export function SchoolDetail({ slug }: { slug: string }) {
           </>
         )}
 
-        {/* School at a Glance: the lead line, then its stat band — the
-            topic's own data. The area is off Compare
-            (COMPARE_DEFERRED_TOPICS) until its rows get their own plan. */}
+        {/* School at a Glance: its stat band, the topic's own data. No lead
+            line (user, 2026-12-15): it restated the tiles and the cards. The
+            area is off Compare (COMPARE_DEFERRED_TOPICS) until its rows get
+            their own plan. */}
         {ready && t.slug === 'school-at-a-glance' && glance && (
-          <>
-            <SchoolGlanceLead program={glance} />
-            <SchoolGlanceStatBand program={glance} />
-          </>
+          <SchoolGlanceStatBand program={glance} />
         )}
 
         {/* Read Reviews: the boxes and the map are the whole area. */}

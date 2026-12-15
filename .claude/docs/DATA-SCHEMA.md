@@ -1473,9 +1473,7 @@ its entry count; — means the school does not carry that data point.
 
 **Schools with data:** 1/13 — absent: `cannon`, `carmel-christian`, `charlotte-catholic`, `charlotte-christian`, `charlotte-latin`, `charlotte-prep`, `covenant-day`, `davidson-day`, `gaston-day`, `hickory-grove-christian`, `providence-day`, `trinity-episcopal`
 
-<details><summary>Types defined in <code>schoolGlance.ts</code> (18)</summary>
-
-`GlanceLead` — `strong`, `muted?`
+<details><summary>Types defined in <code>schoolGlance.ts</code> (17)</summary>
 
 `GlanceStat` — `value`, `label`, `note?`
 
@@ -1507,7 +1505,7 @@ its entry count; — means the school does not carry that data point.
 
 `GlanceAskCard` — `headline`, `questions`, `asOf`, `verify?`
 
-`SchoolGlanceProgram` — `colors`, `lead`, `stats`, `size?`, `faculty?`, `stay?`, `governance?`, `finances?`, `history?`, `ask?`
+`SchoolGlanceProgram` — `colors`, `stats`, `size?`, `faculty?`, `stay?`, `governance?`, `finances?`, `history?`, `ask?`
 
 </details>
 

@@ -1,4 +1,4 @@
-// The "School at a Glance" research area — the section lead, its stat strip,
+// The "School at a Glance" research area — its stat strip,
 // and the expanded bodies of the seven cards (see data/schoolGlance.ts for the
 // data and the card contract).
 //
@@ -33,7 +33,6 @@ import {
   type GlanceEntriesCard,
   type GlanceGridCard,
   type GlanceIcon,
-  type GlanceLead,
   type GlanceNote,
   type GlanceStat,
   type SchoolGlanceCardKey,
@@ -127,21 +126,6 @@ function CellIcon({ icon }: { icon: GlanceIcon }) {
  */
 function Figure({ value }: { value: string }) {
   return <bdi dir={/\p{L}/u.test(value) ? undefined : 'ltr'}>{localizeMoneyText(value)}</bdi>
-}
-
-/** Bold lead sentence + muted follow-on, as one paragraph. */
-function Lead({ lead, className }: { lead: GlanceLead; className: string }) {
-  return (
-    <p className={className}>
-      <strong>{localizeMoneyText(lead.strong)}</strong>
-      {lead.muted && (
-        <>
-          {' '}
-          <span className="text-muted">{localizeMoneyText(lead.muted)}</span>
-        </>
-      )}
-    </p>
-  )
 }
 
 /** A note paragraph: optional bold opener, plain text, muted follow-on. */
@@ -338,11 +322,6 @@ function AskBody({ data }: { data: GlanceAskCard }) {
 }
 
 /* -------------------------------------------------- section-level pieces -- */
-
-/** The section's lead line, rendered under the topic head by SchoolDetail. */
-export function SchoolGlanceLead({ program }: { program: SchoolGlanceProgram }) {
-  return <Lead lead={program.lead} className="ls-section-lead" />
-}
 
 /** The stat band, from the topic's OWN data (never VALUE_METRICS → Compare). */
 export function SchoolGlanceStatBand({ program }: { program: SchoolGlanceProgram }) {
