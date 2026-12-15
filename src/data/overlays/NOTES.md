@@ -3755,7 +3755,7 @@ Strictly both are different units; the figure is the school's own and stays. `$8
 keeps `$86.8` and translates the word (fr `millions`, which shipped fr also uses).
 
 **Cross-reference to another area uses that area's chrome name.** The annual-report cell
-points to Financial Aid & Tuition; seven locales first left the English name, now each says
+(Country Day's, removed 2026-12-15) pointed to Financial Aid & Tuition; seven locales first left the English name, now each says
 `topics.financial-aid-tuition` from its own catalog. Te reads "…ట్యూషన్ విభాగంలో" so the
 suffix does not fuse into a conjunct.
 

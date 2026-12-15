@@ -117,10 +117,13 @@ cell order is drafted in each plan.
     learn together"). Say coed or single-sex only when the school is single-sex.
   The same goes for a tile's small print: it says what the figure is ("students returning
   the next year"), never what the school left out.
-- **Link a named thing the card does not explain** (user, 2026-12-15). When an entry in
-  Accreditation & Leadership or History names a plan, a program or a document the school
-  explains on its own page (Country Day's Bold Visionary Plan), give the entry `href` with
-  that page, and its title becomes the link, in every card that names it. Only the school's
+- **Link a named thing the card does not explain** (user, 2026-12-15). When an entry or a
+  grid cell names a plan, a vision, a capital campaign, a program or a document the school
+  explains on its own live page (Country Day's Bold Visionary Plan, Latin's Vision2020
+  campaign), give the entry or cell `href` with that page, and its title becomes the link,
+  in every card that names it, Finances cells included. Record each page's URL in the
+  research record, and when the school's page opens the item in a pop-up with no URL of its
+  own (Latin's Capital Gifts posts), link the page that holds it. Only the school's
   own pages: never an accreditor's, a church's or any third-party site. The page also goes
   in the card's `sources`. A title that needs no explanation gets no link.
 - **Closed, the cards sit two to a row and the row never has a gap** (user, 2026-12-15).
@@ -161,7 +164,7 @@ cell order is drafted in each plan.
 - **Live pages only.** A Wayback copy or a prior-year document is a LEAD. Record it as
   LEAD and print nothing from it.
 - **NOT STATED is a finding.** A basic fact the school does not publish (class size,
-  faculty degrees, tenure, an endowment) is a dashed NOT STATED chip on the card,
+  faculty degrees, tenure, a re-enrollment rate) is a dashed NOT STATED chip on the card,
   never a blank, a guess or a figure from elsewhere. The cell is the whole treatment: there
   is no Ask the School card to send it to (removed 2026-12-15). Record only gaps a parent
   would care about (class size, division enrollment, how long teachers stay); an administrative detail the pages leave open (an accreditation's renewal date)
