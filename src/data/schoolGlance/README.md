@@ -99,7 +99,9 @@ single-sex only when it is).
   NOT STATED chip), then a line of `text`. An optional `note` paragraph follows the grid.
 - **Entries cards** hold `groups`, each an optional `heading` (research prose, not chrome:
   one school may group its history differently) and a list of `entries`. An entry is a
-  chip, a title and optional `text` and `muted` lines. The chip is a year (`1941`,
+  chip, a title and optional `text` and `muted` lines, plus an optional `href`: the
+  school's own page about it (a strategic plan), which turns the title into a link
+  (user, 2026-12-15). Never a third-party site. The chip is a year (`1941`,
   `1941–45`, copied as the school prints it) or a word.
 
 ## Vocabularies

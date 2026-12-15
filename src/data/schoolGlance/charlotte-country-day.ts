@@ -256,6 +256,7 @@ export const charlotteCountryDay: SchoolGlanceProgram = {
           {
             chip: { word: 'plan' },
             title: 'The Bold Visionary Plan',
+            href: PLAN.url,
             text: 'In 2026 the Board of Trustees unanimously approved the Bold Visionary Plan. It rests on four strategic pillars and looks five to ten years ahead.',
           },
         ],
@@ -401,6 +402,7 @@ export const charlotteCountryDay: SchoolGlanceProgram = {
           {
             chip: { year: '2026' },
             title: 'The Bold Visionary Plan',
+            href: PLAN.url,
             text: 'In its 85th year, the Board of Trustees approves a new plan for the next five to ten years.',
           },
         ],

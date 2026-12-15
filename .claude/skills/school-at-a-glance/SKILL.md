@@ -117,6 +117,12 @@ cell order is drafted in each plan.
     learn together"). Say coed or single-sex only when the school is single-sex.
   The same goes for a tile's small print: it says what the figure is ("students returning
   the next year"), never what the school left out.
+- **Link a named thing the card does not explain** (user, 2026-12-15). When an entry in
+  Accreditation & Leadership or History names a plan, a program or a document the school
+  explains on its own page (Country Day's Bold Visionary Plan), give the entry `href` with
+  that page, and its title becomes the link, in every card that names it. Only the school's
+  own pages: never an accreditor's, a church's or any third-party site. The page also goes
+  in the card's `sources`. A title that needs no explanation gets no link.
 - **Closed, the cards sit two to a row and the row never has a gap** (user, 2026-12-15).
   With all five cards: Students & Campus | Faculty, Accreditation & Leadership | Finances,
   then History across the full row. When a school's card count is odd, its last card spans

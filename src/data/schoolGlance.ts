@@ -133,6 +133,12 @@ export type GlanceChip = GlanceYearChip | GlanceWordChip
 export type GlanceEntry = {
   chip: GlanceChip
   title: string
+  /**
+   * The school's OWN page about this entry (a strategic plan, a mission page),
+   * when the card names something it does not explain. The title becomes the
+   * link (user, 2026-12-15). Never a third-party site.
+   */
+  href?: string
   text?: string
   muted?: string
 }

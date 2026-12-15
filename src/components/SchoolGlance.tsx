@@ -5,8 +5,9 @@
 // Built to the design project page "School at a Glance Section" (approved by
 // the user 2026-12-14, plan `addschoolglanceccd`, Charlotte Country Day first).
 // It REUSES the Learning Support classes (`ls-*`) so the areas keep one look;
-// the only classes of its own are `sg-fig` (the figure in a grid cell) and
-// `sg-year` (the year chip). A long entries card scrolls in place in Learning
+// the only classes of its own are `sg-fig` (the figure in a grid cell),
+// `sg-year` (the year chip) and `sg-entry-link` (an entry title linking to the
+// school's own page). A long entries card scrolls in place in Learning
 // Support's own scroll box (`ls-staff-scroll`, user 2026-12-14). Never use an
 // `ad-` prefix, which EasyList hides.
 //
@@ -279,7 +280,15 @@ function EntriesBody({ data }: { data: GlanceEntriesCard }) {
                 <div key={i} className="ls-entry">
                   <Chip chip={e.chip} />
                   <div className="ls-entry-main">
-                    <div className="ls-entry-title">{localizeMoneyText(e.title)}</div>
+                    <div className="ls-entry-title">
+                      {e.href ? (
+                        <a className="sg-entry-link" href={e.href} target="_blank" rel="noopener noreferrer">
+                          {localizeMoneyText(e.title)}
+                        </a>
+                      ) : (
+                        localizeMoneyText(e.title)
+                      )}
+                    </div>
                     {(e.text || e.muted) && (
                       <div className="ls-entry-text">
                         {e.text && localizeMoneyText(e.text)}

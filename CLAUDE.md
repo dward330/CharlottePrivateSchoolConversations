@@ -406,7 +406,7 @@ design project page *School at a Glance Section*). **Charlotte Country Day is th
 school** (plan `addschoolglanceccd`). The data lives in `src/data/schoolGlance.ts` (registry
 `SCHOOL_GLANCE_CARDS`, the types, the overlay loader) and one file per school in
 `src/data/schoolGlance/<slug>.ts`; the cards render from `src/components/SchoolGlance.tsx`
-on the Learning Support `ls-*` classes, plus `.sg-fig` and `.sg-year`.
+on the Learning Support `ls-*` classes, plus `.sg-fig`, `.sg-year` and `.sg-entry-link`.
 
 It sits **after the Welcome Video and before Latest News** (user, 2026-12-14), the one
 research area above the news: `SchoolDetail.tsx` renders it through `renderTopic` between the

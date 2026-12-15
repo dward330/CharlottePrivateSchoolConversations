@@ -1483,7 +1483,7 @@ its entry count; — means the school does not carry that data point.
 
 `GlanceChip` *(one of)* — `GlanceYearChip` \| `GlanceWordChip`
 
-`GlanceEntry` — `chip`, `title`, `text?`, `muted?`
+`GlanceEntry` — `chip`, `title`, `href?`, `text?`, `muted?`
 
 `GlanceGroup` — `heading?`, `entries`
 
