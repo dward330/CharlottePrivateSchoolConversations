@@ -115,6 +115,8 @@ cell order is drafted in each plan.
     research, and it goes in the research record;
   - **the obvious self-description** ("an independent, coeducational school: boys and girls
     learn together"). Say coed or single-sex only when the school is single-sex.
+  The same goes for a tile's small print: it says what the figure is ("students returning
+  the next year"), never what the school left out.
 - **Closed, the cards sit two to a row and the row never has a gap** (user, 2026-12-15).
   With all five cards: Students & Campus | Faculty, Accreditation & Leadership | Finances,
   then History across the full row. When a school's card count is odd, its last card spans

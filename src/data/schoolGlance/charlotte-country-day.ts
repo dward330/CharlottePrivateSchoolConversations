@@ -63,7 +63,7 @@ export const charlotteCountryDay: SchoolGlanceProgram = {
     {
       value: '98%',
       label: 're-enrollment rate',
-      note: 'students returning the next year; the school does not say which year',
+      note: 'students returning the next year',
     },
     { value: '8,027', label: 'alumni worldwide', note: 'the school’s count of its alumni network' },
   ],
