@@ -56,15 +56,18 @@ History, and spans the row only when a school's card count is odd (`glanceCardIs
 2026-12-15); an open card always spans the row.
 
 **No Families Who Stay card** (removed 2026-12-15). A school's re-enrollment rate and alumni
-count are stat tiles; another "who stays" fact is a Students & Campus cell. Re-enrollment by
-division is not a data point.
+count are stat tiles and also a pair of cells at the end of Students & Campus; another "who
+stays" fact is a Students & Campus cell. Re-enrollment by division is not a data point.
 
 **Four tiles, never more**, in this order when published: total enrollment, the
 student-to-teacher ratio, the re-enrollment rate, the alumni count; a missing one is filled
 from the year founded, then average class size, then the share of faculty with advanced
-degrees. A card a school
-has no data for is left off its file, and the page omits it. A card with zero items is
-never shipped empty.
+degrees. **Every tile is backed by a card cell that cites its page** (tiles carry no
+sources): Students & Campus for enrollment, ratio, re-enrollment, alumni and class size,
+History for the year founded, The Faculty for advanced degrees.
+
+A card a school has no data for is left off its file, and the page omits it. A card with
+zero items is never shipped empty.
 
 **No section lead.** The section opens on its heading and up to four stat tiles (`stats`),
 with no summary sentence above them (user, 2026-12-15): Country Day's lead restated what the

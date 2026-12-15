@@ -81,17 +81,24 @@ cell order and the Ask the School questions are drafted in each plan.
   field, so never draft one in a plan. Put an overview fact in a tile or a card.
 - **No Families Who Stay card (user, 2026-12-15).** It held Country Day's re-enrollment rate
   and alumni count, and both are stat tiles, so the card only repeated them. The card is
-  gone from the registry. Re-enrollment and alumni figures go in the tile row. Any other
-  "who stays" fact a school publishes (families with more than one generation, say) is a
-  cell in Students & Campus. **Do not look for re-enrollment by division**: schools almost
+  gone from the registry. Re-enrollment and alumni figures go in the tile row **and** as a
+  pair of cells at the end of Students & Campus, which cites their page. Any other "who
+  stays" fact a school publishes (families with more than one generation, say) is a cell
+  there too. **Do not look for re-enrollment by division**: schools almost
   never publish it, so it is no longer a data point or a NOT STATED cell.
 - **The tile row holds four tiles, never more** (it fits four at desktop width; the user
   chose four over a fifth, narrower tile, 2026-12-15). Pick them in this order from what the
   school publishes: total enrollment, the student-to-teacher ratio, the re-enrollment rate,
   the alumni count. When one is not published, fill its place from the next headline
   figure: the year founded, then average class size, then the share of faculty with
-  advanced degrees. A tile figure must also appear in its card (enrollment, ratio) or be a
-  tile only (re-enrollment, alumni); never a third place.
+  advanced degrees.
+- **Every tile is backed by a card cell that cites its page** (user, 2026-12-15). Tiles
+  carry no sources, so a figure that lived only in a tile had no "Show sources" link.
+  Enrollment, ratio, re-enrollment, alumni and class size are Students & Campus cells; a
+  year-founded tile is backed by History's first entry; an advanced-degrees tile by The
+  Faculty. The figure is copied char-for-char in both places, and the card's `sources`
+  must include the page it came from. Keep the card's closed summary to its own lead
+  figures; do not list every tile in it.
 - **Closed, the cards sit two to a row and every card pairs up** (user, 2026-12-15). With
   all five content cards: Students & Campus | Faculty, Accreditation & Leadership |
   Finances, History | Ask the School. Ask the School spans the row only when a school's
@@ -233,7 +240,7 @@ to its profile PDF, annual report and handbook.
 | Size | total enrollment and its year; enrollment by division; grades served; coed or single-sex; day or boarding; ZIP codes, counties or countries families come from |
 | Class size | student-to-teacher or student-to-faculty ratio (and what it counts); average class size, by division if given; class size ranges; caps |
 | Faculty | faculty count (and whether staff are included); share with advanced degrees, by division; doctorates; average tenure or years of experience; faculty from abroad |
-| Who stays | re-enrollment or retention rate and its year (a tile); alumni count (a tile); families with more than one generation (a Students & Campus cell). Not re-enrollment by division (dropped 2026-12-15) |
+| Who stays | re-enrollment or retention rate and its year; alumni count (each a tile AND a Students & Campus cell); families with more than one generation (a Students & Campus cell). Not re-enrollment by division (dropped 2026-12-15) |
 | Accreditation & governance | accrediting bodies; memberships (kept apart from accreditation); how it is governed (own board, church ministry, diocese); Head of School and start date; board size and chairs; advisory boards |
 | Finances | endowment and its date; annual fund raised; capital campaign goal and total; net assets, debt, revenue and spending mix if an annual report gives them; the annual report link |
 | History | founding date and founders; moves, campuses opened, mergers, name changes; first graduating class; heads of school; milestones the school marks itself |

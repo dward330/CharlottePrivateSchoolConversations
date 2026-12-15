@@ -132,6 +132,20 @@ export const charlotteCountryDay: SchoolGlanceProgram = {
         value: '16%',
         text: 'From the school’s 2026–27 profile, which does not say how it counts them.',
       },
+      // Who comes back: the two tile figures, kept here so they cite their
+      // page (user, 2026-12-15; Families Who Stay was removed).
+      {
+        icon: 'refresh',
+        title: 'Re-enrollment rate',
+        value: '98%',
+        text: 'The share of students who come back the next year. The school does not say which year the rate covers.',
+      },
+      {
+        icon: 'globe',
+        title: 'Alumni network',
+        value: '8,027',
+        text: '“Total number of alumni network worldwide.”',
+      },
     ],
     sources: [ABOUT, CAMPUSES, PROFILE, DEIB],
     verify: [

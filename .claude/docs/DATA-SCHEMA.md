@@ -1391,6 +1391,8 @@ its entry count; — means the school does not carry that data point.
 | Campuses | ✓ |
 | Students of color | ✓ |
 | International students | ✓ |
+| Re-enrollment rate | ✓ |
+| Alumni network | ✓ |
 
 **The Faculty** `faculty`
 
