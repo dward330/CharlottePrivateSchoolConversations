@@ -102,6 +102,9 @@ single-sex only when it is).
 - **Grid cards** hold `cells`. A cell is an icon, a title, then **exactly one of** a
   `value` (the figure, authored once, char-for-char) or `status: 'notStated'` (the dashed
   NOT STATED chip), then a line of `text`. An optional `note` paragraph follows the grid.
+  A cell takes an optional `href` too: when its title names a plan, a vision or a capital
+  campaign the school explains on its own live page, the title becomes a link to that page
+  (user, 2026-12-15; Latin's "Vision2020 campaign").
 - **Entries cards** hold `groups`, each an optional `heading` (research prose, not chrome:
   one school may group its history differently) and a list of `entries`. An entry is a
   chip, a title and optional `text` and `muted` lines, plus an optional `href`: the

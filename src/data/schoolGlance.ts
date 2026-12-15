@@ -98,6 +98,12 @@ export type GlanceWord =
 export type GlanceFigureCell = {
   icon: GlanceIcon
   title: string
+  /**
+   * The school's OWN live page about what the title names (a plan, a vision,
+   * a capital campaign). The title becomes the link (user, 2026-12-15), as on
+   * an entry. Never a third-party site.
+   */
+  href?: string
   value: string
   status?: never
   text: string
@@ -110,6 +116,8 @@ export type GlanceFigureCell = {
 export type GlanceGapCell = {
   icon: GlanceIcon
   title: string
+  /** As on a figure cell: the school's own page about what the title names. */
+  href?: string
   value?: never
   status: 'notStated'
   text: string

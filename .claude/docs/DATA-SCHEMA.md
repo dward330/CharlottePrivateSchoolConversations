@@ -1501,9 +1501,9 @@ its entry count; — means the school does not carry that data point.
 
 `GlanceWord` *(union)* — `accredited` \| `member` \| `head` \| `leader` \| `board` \| `mission` \| `plan` \| `motto` \| `colors` \| `seal`
 
-`GlanceFigureCell` — `icon`, `title`, `value`, `status?`, `text`
+`GlanceFigureCell` — `icon`, `title`, `href?`, `value`, `status?`, `text`
 
-`GlanceGapCell` — `icon`, `title`, `value?`, `status`, `text`
+`GlanceGapCell` — `icon`, `title`, `href?`, `value?`, `status`, `text`
 
 `GlanceCell` *(one of)* — `GlanceFigureCell` \| `GlanceGapCell`
 

@@ -226,6 +226,13 @@ its own URL (`/nonprofits/full_text/202631259349302363/IRS990ScheduleD`, which r
 copy titled "TY 2024 Form 990 Schedule D"; a scripted fetch of it returns 403). Part V was copied
 from that page's text. Its header reads "Submission: 2026-05-05 TIN: 56-0944449".
 
+### Vision2020 link checked 2026-12-15 (plan addschoolglancelatin, implement)
+
+The Capital Gifts page (P10) still holds the Vision2020 post. Its tile, like the Honor and Glory
+and Thies tiles, links to `#` and opens a pop-up, so the post has no URL of its own. The cards
+link "Vision2020 campaign" and "Vision2020 ends" to P10 itself (user, 2026-12-15: a named plan,
+vision or capital campaign links to the school's own live page about it).
+
 ### Re-verification 2026-12-15 (/school-at-a-glance)
 
 Re-opened P1, P3, P4, P5, P6, P8 and P9 and matched each printed string: "9:1 Student/Teacher

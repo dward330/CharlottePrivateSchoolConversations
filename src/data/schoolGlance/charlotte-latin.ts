@@ -317,6 +317,7 @@ export const charlotteLatin: SchoolGlanceProgram = {
       {
         icon: 'bank',
         title: 'Vision2020 campaign',
+        href: CAPITAL.url,
         value: '$31.8 million',
         text: 'A capital campaign raises money for buildings and other long-term projects. Vision2020, the school’s largest, ended in June 2021. It paid for the Inlustrate Orbem Building and the Howard Levine Athletic Campus, among others, plus financial aid and a fund for faculty.',
       },
@@ -358,6 +359,7 @@ export const charlotteLatin: SchoolGlanceProgram = {
           {
             chip: { year: '2021' },
             title: 'Vision2020 ends',
+            href: CAPITAL.url,
             text: 'The capital campaign closes in June with $31.8 million raised.',
           },
           {

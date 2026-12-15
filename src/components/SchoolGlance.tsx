@@ -232,7 +232,15 @@ function GridBody({ data }: { data: GlanceGridCard }) {
               <span className="ls-icon">
                 <CellIcon icon={c.icon} />
               </span>
-              <span className="ls-cell-title">{localizeMoneyText(c.title)}</span>
+              <span className="ls-cell-title">
+                {c.href ? (
+                  <a className="sg-entry-link" href={c.href} target="_blank" rel="noopener noreferrer">
+                    {localizeMoneyText(c.title)}
+                  </a>
+                ) : (
+                  localizeMoneyText(c.title)
+                )}
+              </span>
             </div>
             <div className="sg-fig">{c.status === 'notStated' ? <NotStatedChip /> : <Figure value={c.value} />}</div>
             <p className="ls-cell-text">{localizeMoneyText(c.text)}</p>
