@@ -5,7 +5,7 @@ status: implemented
 phases: 2
 created: 2026-12-15
 branch: feat/addschoolglancelatin
-prs: []
+prs: [585]
 ---
 
 # Add Charlotte Latin School to School at a Glance
