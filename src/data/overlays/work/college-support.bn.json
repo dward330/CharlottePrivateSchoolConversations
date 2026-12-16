@@ -8218,12 +8218,12 @@
       "t": "Cannon দুটি পরীক্ষা ও দুটি GPA — চারটিরই শীর্ষ-10% ও মধ্যবর্তী-50% পরিসর প্রকাশ করে, যা সত্যিই কাজের একটি চিত্র দেয়, তবে তা পার্সেন্টাইলের আকারে নয়।"
     },
     {
-      "text": "The most informative figure is the unweighted middle 50% of 3.76–3.94: the median Cannon student sits in the A-minus range before any weighting.",
-      "of": "3d52e969",
+      "text": "The most informative figure is the unweighted middle 50%: before any weighting, the middle half of the class has a GPA from 3.56 to 3.93.",
+      "of": "02f5b69c",
       "at": [
         "cannon:wholeClass.subhead"
       ],
-      "t": "সবচেয়ে তথ্যবহুল সংখ্যাটি হলো আনওয়েটেড মধ্যবর্তী 50%: 3.76–3.94 — অর্থাৎ কোনো ওয়েটিংয়ের আগেই Cannon-এর মধ্যমমানের শিক্ষার্থী আছেন A-মাইনাসের ঘরে।"
+      "t": "সবচেয়ে তথ্যবহুল সংখ্যাটি হলো আনওয়েটেড মধ্যবর্তী 50%: কোনো ওয়েটিংয়ের আগে ব্যাচের মাঝের অর্ধেক শিক্ষার্থীর GPA 3.56 থেকে 3.93।"
     },
     {
       "text": "— Class of 2026 · number of testers not published",
@@ -8324,20 +8324,20 @@
       "t": "আনওয়েটেড · মধ্যবর্তী 50%"
     },
     {
-      "text": "A− range before weighting",
-      "of": "2d6cb28a",
+      "text": "the middle of the class, before weighting",
+      "of": "d75ac26a",
       "at": [
         "cannon:wholeClass.quintiles[3].detail"
       ],
-      "t": "ওয়েটিংয়ের আগে A−-এর ঘর"
+      "t": "ব্যাচের মাঝের অংশ, ওয়েটিংয়ের আগে"
     },
     {
-      "text": "These are bands, not a quintile table (a split of the class into fifths). The school publishes no full quintile or decile breakdown, no median GPA and no count of students in each band. The weighted top is modest because of two limits: the 1.0-quality-point cap and the AP/AT maximum in each grade. Publishing these limits counts in Cannon’s favor. But readers used to schools that add more weight will need that context. As printed, the weighted top-10% band (from 4.08) begins below the top of the middle 50% (4.11). The profile does not explain the overlap.",
-      "of": "d66d4324",
+      "text": "These are bands, not a quintile table (a split of the class into fifths). The school publishes no full quintile or decile breakdown, no median GPA and no count of students in each band. The weighted top is modest because of two limits: the 1.0-quality-point cap and the AP/AT maximum in each grade. Publishing these limits counts in Cannon’s favor. But readers used to schools that add more weight will need that context.",
+      "of": "a4dfe118",
       "at": [
         "cannon:wholeClass.gpaNote"
       ],
-      "t": "এগুলো পরিসর, quintile তালিকা (ব্যাচকে পাঁচ ভাগে ভাগ করা) নয়। স্কুল পূর্ণ কোনো quintile বা decile বিভাজন, মধ্যক GPA, কিংবা প্রতিটি পরিসরে কতজন শিক্ষার্থী, তা প্রকাশ করে না। ওয়েটেড সর্বোচ্চ সীমাটি মাঝারি হওয়ার কারণ দুটি সীমা: 1.0 quality point-এর সীমা এবং প্রতি গ্রেডে AP/AT-র সর্বোচ্চ সংখ্যা। এই সীমাগুলো প্রকাশ করা Cannon-এর পক্ষে যায়। তবে যেসব পাঠক বেশি ওয়েট যোগ করা স্কুলে অভ্যস্ত, তাঁদের এই প্রেক্ষাপট জানা দরকার। ছাপা অবস্থায়, ওয়েটেড শীর্ষ-10% পরিসর (4.08 থেকে) মধ্যবর্তী 50%-এর ওপরের প্রান্তের (4.11) নিচে শুরু হয়। প্রোফাইল এই অধিক্রমণের ব্যাখ্যা দেয় না।"
+      "t": "এগুলো পরিসর, quintile তালিকা (ব্যাচকে পাঁচ ভাগে ভাগ করা) নয়। স্কুল পূর্ণ কোনো quintile বা decile বিভাজন, মধ্যক GPA, কিংবা প্রতিটি পরিসরে কতজন শিক্ষার্থী, তা প্রকাশ করে না। ওয়েটেড সর্বোচ্চ সীমাটি মাঝারি হওয়ার কারণ দুটি সীমা: 1.0 quality point-এর সীমা এবং প্রতি গ্রেডে AP/AT-র সর্বোচ্চ সংখ্যা। এই সীমাগুলো প্রকাশ করা Cannon-এর পক্ষে যায়। তবে যেসব পাঠক বেশি ওয়েট যোগ করা স্কুলে অভ্যস্ত, তাঁদের এই প্রেক্ষাপট জানা দরকার।"
     },
     {
       "text": "Two named Upper School learning-support staff",
@@ -8442,6 +8442,14 @@
         "cannon:wholeClass.middle[2].text"
       ],
       "t": "আন্তর্জাতিক বিশ্ববিদ্যালয়: St Andrews, Edinburgh, Aberdeen (2023-এ একটি নিশ্চিত ভর্তি), Manchester, King’s College London ও Trinity College Dublin। আরও আছে University College Dublin, The American University of Paris, McGill, Toronto, Montreal ও Western। সার্ভিস অ্যাকাডেমি ও সামরিক প্রতিষ্ঠান: Air Force, Naval ও Coast Guard অ্যাকাডেমি, The Citadel ও VMI। কারিগরি প্রতিষ্ঠান: Caltech, Rose-Hulman, Stevens, Colorado School of Mines, RPI, WPI, Illinois Tech, RIT ও Embry-Riddle। HBCU (ঐতিহাসিকভাবে কৃষ্ণাঙ্গ কলেজ ও বিশ্ববিদ্যালয়): Alabama A&M, Clark Atlanta, Elizabeth City State, Howard, NC A&T ও NC Central। আরও আছে South Carolina State, Southern University and A&M, Spelman, West Virginia State ও Winston-Salem State।"
+    },
+    {
+      "text": "GPA bands (re-read 2026-12-16): the school replaced the September 2026 profile with revision R9 (created 2026-12-09), now linked from the live College Representatives and College Counseling Resources pages. R9 changed every Class of 2026 GPA band (September: weighted 4.08–4.28 / 3.93–4.11, unweighted 3.85–4.0 / 3.76–3.94), which removed the weighted top-10% overlap the card used to note. Test bands, AP statistics, course counts, the load ceiling and the 218-name 2024–2026 list are unchanged. The old asset URL still serves the September file.",
+      "of": "27a2a792",
+      "at": [
+        "cannon:wholeClass.flags[0].text"
+      ],
+      "t": "GPA পরিসর (2026-12-16-এ আবার পড়া): স্কুল সেপ্টেম্বর 2026-এর প্রোফাইলের জায়গায় সংশোধিত সংস্করণ R9 (তৈরি 2026-12-09) দিয়েছে, যার লিংক এখন সক্রিয় College Representatives ও College Counseling Resources পাতায়। R9 2026 ব্যাচের প্রতিটি GPA পরিসর বদলেছে (সেপ্টেম্বর: ওয়েটেড 4.08–4.28 / 3.93–4.11, আনওয়েটেড 3.85–4.0 / 3.76–3.94), ফলে কার্ডে উল্লেখ করা ওয়েটেড শীর্ষ-10% অধিক্রমণটি আর নেই। পরীক্ষার পরিসর, AP পরিসংখ্যান, কোর্সের সংখ্যা, কোর্স-লোডের সীমা এবং 2024–2026-এর 218 নামের তালিকা অপরিবর্তিত। পুরোনো ফাইলের URL এখনো সেপ্টেম্বরের ফাইলটিই দেখায়।"
     },
     {
       "text": "A stable program that is honest by design. Students keep the same counselor for all four years. It also has a published course-load ceiling, real research defences and a genuine list of where graduates enrolled.",
@@ -8604,18 +8612,10 @@
       "t": "আপনাদের 2024–25 প্রোফাইল test-optional নীতির কারণে Class of 2025-এর পরীক্ষার স্কোর জানাতে চায়নি, অথচ 2025–26 প্রোফাইল সেই একই ব্যাচের স্কোর প্রকাশ করেছে। কী বদলাল?"
     },
     {
-      "text": "As printed, the Class of 2026 weighted top-10% band (4.08–4.28) overlaps the middle 50% (3.93–4.11). How is the top 10% defined?",
-      "of": "1891b25c",
-      "at": [
-        "cannon:verdict.checklist[6]"
-      ],
-      "t": "ছাপা অবস্থায়, Class of 2026-এর ওয়েটেড শীর্ষ-10% পরিসর (4.08–4.28) মধ্যবর্তী 50%-এর (3.93–4.11) সঙ্গে অধিক্রমণ করে। শীর্ষ 10%-এর সংজ্ঞা কী?"
-    },
-    {
       "text": "What does the student-facing counseling curriculum look like grade by grade — how many one-on-one meetings, and when do essays start?",
       "of": "0eab99f5",
       "at": [
-        "cannon:verdict.checklist[7]"
+        "cannon:verdict.checklist[6]"
       ],
       "t": "শিক্ষার্থীমুখী কাউন্সেলিং পাঠক্রমটি শ্রেণি ধরে ধরে কেমন — কতগুলো এক-এক বৈঠক হয়, আর প্রবন্ধের কাজ কখন শুরু হয়?"
     },
@@ -8623,7 +8623,7 @@
       "text": "The profile gives the Class of 2027 one AP/AT course in 10th grade, and the 2026–27 catalog allows two. Which limit applies to today’s sophomores?",
       "of": "ec8f96c2",
       "at": [
-        "cannon:verdict.checklist[8]"
+        "cannon:verdict.checklist[7]"
       ],
       "t": "প্রোফাইল Class of 2027-কে গ্রেড 10-এ একটি AP/AT কোর্স দেয়, আর 2026–27 ক্যাটালগ দুটির অনুমতি দেয়। এখনকার sophomore-দের জন্য কোন সীমাটি খাটে?"
     },
