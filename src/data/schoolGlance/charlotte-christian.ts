@@ -113,12 +113,6 @@ export const charlotteChristian: SchoolGlanceProgram = {
       },
       {
         icon: 'chart',
-        title: 'Enrollment, 2022–23',
-        value: '1,183',
-        text: 'Total enrollment in 2022–23. It was 1,239 in 2023–24 and 1,278 in 2024–25, from the school’s annual report.',
-      },
-      {
-        icon: 'chart',
         title: 'Students per teacher',
         status: 'notStated',
         text: 'The school gives no student-to-teacher ratio.',
@@ -277,7 +271,7 @@ export const charlotteChristian: SchoolGlanceProgram = {
 
   finances: {
     headline:
-      'Charlotte Christian’s annual report puts its net assets at $63.6 million and its debt at $18.6 million on June 30, 2025. Its federal tax filing puts the endowment at $1,217,140. Tuition brought in 92.1% of 2024–25 operating revenue.',
+      'Charlotte Christian’s annual report puts its net assets at $63.6 million on June 30, 2025. Its federal tax filing puts the endowment at $1,217,140. Tuition brought in 92.1% of 2024–25 operating revenue.',
     cells: [
       {
         icon: 'bank',
@@ -290,12 +284,6 @@ export const charlotteChristian: SchoolGlanceProgram = {
         title: 'Net assets',
         value: '$63.6 million',
         text: 'What the school owns minus what it owes, on June 30, 2025, from its annual report. It was $43.1 million in 2022–23.',
-      },
-      {
-        icon: 'bars',
-        title: 'Total debt',
-        value: '$18.6 million',
-        text: 'Debt still owed on June 30, 2025, down from $19.7 million in 2022–23. In December 2019 the school took out a $20 million long-term loan at an average rate of 2.7%.',
       },
       {
         icon: 'doc',
@@ -348,6 +336,7 @@ export const charlotteChristian: SchoolGlanceProgram = {
       'Endowment: Form 990 for tax year 2024 (July 2024 – June 2025), Schedule D, Part V, line 1g, column (a), read on ProPublica 2026-12-16. ProPublica shows no submission date (PDF stamp 2026072824435547). The site gives no size. Board-designated 56.490%, permanent 43.510% (not printed).',
       'Net assets: the annual report’s $63.6 million agrees with the same year’s 990 ($63,603,101), which Financial Aid’s prose prints. Revenue and expenses stay there.',
       'The annual report’s Financial Assistance contributions row belongs to Financial Aid & Tuition; not printed.',
+      'Total debt ($18.6 million on June 30, 2025, from the annual report) is left out: the user’s call, 2026-12-16, as it may read more negatively than intended.',
       'Percentages are printed with the report’s decimal (user, 2026-12-16).',
     ],
   },

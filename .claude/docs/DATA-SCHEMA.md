@@ -1401,7 +1401,6 @@ its entry count; — means the school does not carry that data point.
 | Lower School students | ✓ | — | — | ✓ |
 | Middle School students | ✓ | — | — | ✓ |
 | Upper School students | ✓ | ✓ | ✓ | ✓ |
-| Enrollment, 2022–23 | ✓ | — | — | — |
 | Students per teacher | not stated | — | ✓ | ✓ |
 | Class size | ✓ | — | — | — |
 | Grades served | ✓ | — | ✓ | ✓ |
@@ -1479,7 +1478,6 @@ its entry count; — means the school does not carry that data point.
 |---|:-:|:-:|:-:|:-:|
 | Endowment | ✓ | ✓ | ✓ | ✓ |
 | Net assets | ✓ | — | — | — |
-| Total debt | ✓ | — | — | — |
 | Tuition’s share of revenue | ✓ | — | — | — |
 | Gifts’ share of revenue | ✓ | — | — | — |
 | Salaries and benefits | ✓ | — | — | — |
