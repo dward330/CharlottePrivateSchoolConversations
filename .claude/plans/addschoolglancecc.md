@@ -5,7 +5,7 @@ status: implemented
 phases: 2
 created: 2026-12-16
 branch: feat/addschoolglancecc
-prs: []
+prs: [588]
 ---
 
 # Add Charlotte Christian School to School at a Glance
