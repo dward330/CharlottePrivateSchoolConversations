@@ -1,11 +1,11 @@
 ---
 name: rtlpunct
 title: Keep an English text's own punctuation beside it in fa/ar ("Jr.", "p.m.", whole-English strings, English quotes)
-status: in-progress
+status: implemented
 phases: 1
 created: 2026-12-16
 branch: fix/rtlpunct
-prs: []
+prs: [586]
 ---
 
 # Keep an English text's own punctuation beside it in fa and ar
