@@ -669,9 +669,10 @@ school) and `the-arts` (the changed venue strings).
 - **Coverage floor (Step 10):** Davidson Day 9/13 → **10/13** areas (34/46 Compare rows
   unchanged, 73%). The script's derived `/add-school` bar is now ">= 34/46 Compare rows and
   >= 10/13 research areas" (it was ">= 9/13"). `check:cardlink`: ok, no update needed.
-- **`check:live` is red in Phase 1, as expected.** It names exactly the three Arts stamps
-  Step 8 changed (`1ace0f9e`, `169aa37d`, `9e0f293f`) in all nine locales; Phase 2
-  re-splices them. Every gate after it in the build chain was run on its own and passed:
+- **`check:live` is red in Phase 1, as expected.** It names exactly the Arts stamps this
+  plan changed, in all nine locales: the three Step 8 venue strings (`1ace0f9e`, `169aa37d`,
+  `9e0f293f`) and the two the review's pass 1 fixed (`10d1c0b1`, `d1f75dd2`: the ladder
+  headline and the Lower School art-studio row). Phase 2 re-splices all five. Every gate after it in the build chain was run on its own and passed:
   `check:chrome`, `check:runtime`, `check:moneytext` (10,461 strings), `check:dates`,
   `check:spans`, `check:news`, `check:photos`, `check:cardlink`. The gates before it passed
   inside the build (`check:schema`, `check:spelling` 0, `check:cup`, `check:consistency`
