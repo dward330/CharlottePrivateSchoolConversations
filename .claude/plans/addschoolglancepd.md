@@ -1,11 +1,11 @@
 ---
 name: addschoolglancepd
 title: Add Providence Day School to School at a Glance (four tiles, five cards), English first
-status: english-done
+status: implemented
 phases: 2
 created: 2026-12-16
 branch: feat/addschoolglancepd
-prs: []
+prs: [587]
 ---
 
 # Add Providence Day School to School at a Glance
