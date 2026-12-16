@@ -5,7 +5,7 @@ status: implemented
 phases: 2
 created: 2026-12-16
 branch: feat/addschoolglancedd
-prs: []
+prs: [593]
 ---
 
 # Add Davidson Day School to School at a Glance
