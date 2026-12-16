@@ -1,7 +1,7 @@
 ---
 name: addschoolglancecc
 title: Add Charlotte Christian School to School at a Glance (four tiles, five cards) and fix three cross-area disagreements, English first
-status: in-progress
+status: english-done
 phases: 2
 created: 2026-12-16
 branch: feat/addschoolglancecc
