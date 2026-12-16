@@ -10,6 +10,7 @@
       "at": [
         "providence-day:stats[0].label",
         "charlotte-latin:stats[0].label",
+        "charlotte-christian:stats[0].label",
         "charlotte-country-day:stats[0].label"
       ],
       "t": "طالبًا مسجّلًا"
@@ -87,6 +88,7 @@
       "at": [
         "providence-day:size.cells[0].title",
         "charlotte-latin:size.cells[0].title",
+        "charlotte-christian:size.cells[0].title",
         "charlotte-country-day:size.cells[0].title"
       ],
       "t": "الطلاب المسجّلون"
@@ -103,7 +105,8 @@
       "text": "Lower School students",
       "of": "86fca4b2",
       "at": [
-        "providence-day:size.cells[1].title"
+        "providence-day:size.cells[1].title",
+        "charlotte-christian:size.cells[1].title"
       ],
       "t": "طلاب Lower School"
     },
@@ -119,7 +122,8 @@
       "text": "Middle School students",
       "of": "edc51b4c",
       "at": [
-        "providence-day:size.cells[2].title"
+        "providence-day:size.cells[2].title",
+        "charlotte-christian:size.cells[2].title"
       ],
       "t": "طلاب Middle School"
     },
@@ -137,6 +141,7 @@
       "at": [
         "providence-day:size.cells[3].title",
         "charlotte-latin:size.cells[1].title",
+        "charlotte-christian:size.cells[3].title",
         "charlotte-country-day:size.cells[1].title"
       ],
       "t": "طلاب Upper School"
@@ -154,7 +159,8 @@
       "of": "75982a90",
       "at": [
         "providence-day:size.cells[4].title",
-        "charlotte-latin:size.cells[3].title"
+        "charlotte-latin:size.cells[3].title",
+        "charlotte-christian:size.cells[4].title"
       ],
       "t": "الطلاب لكل معلّم"
     },
@@ -203,7 +209,8 @@
       "of": "f6b3267e",
       "at": [
         "providence-day:size.cells[7].title",
-        "charlotte-latin:size.cells[5].title"
+        "charlotte-latin:size.cells[5].title",
+        "charlotte-christian:size.cells[6].title"
       ],
       "t": "الصفوف الدراسية"
     },
@@ -229,7 +236,8 @@
       "of": "d83f45a0",
       "at": [
         "providence-day:size.cells[8].title",
-        "charlotte-latin:size.cells[6].title"
+        "charlotte-latin:size.cells[6].title",
+        "charlotte-christian:size.cells[7].title"
       ],
       "t": "الحرم المدرسي"
     },
@@ -466,6 +474,7 @@
       "at": [
         "providence-day:faculty.cells[8].title",
         "charlotte-latin:faculty.cells[5].title",
+        "charlotte-christian:faculty.cells[3].title",
         "charlotte-country-day:faculty.cells[6].title"
       ],
       "t": "المدة التي يبقاها المعلّمون"
@@ -508,6 +517,7 @@
       "at": [
         "providence-day:governance.groups[0].entries[0].title",
         "charlotte-latin:governance.groups[0].entries[0].title",
+        "charlotte-christian:governance.groups[0].entries[0].title",
         "charlotte-country-day:governance.groups[0].entries[1].title"
       ],
       "t": "Southern Association of Independent Schools"
@@ -516,7 +526,8 @@
       "text": "An accrediting body for independent schools in the South (SAIS).",
       "of": "67a0023b",
       "at": [
-        "providence-day:governance.groups[0].entries[0].text"
+        "providence-day:governance.groups[0].entries[0].text",
+        "charlotte-christian:governance.groups[0].entries[0].text"
       ],
       "t": "جهة اعتماد للمدارس المستقلة في الجنوب الأمريكي (SAIS)."
     },
@@ -525,6 +536,7 @@
       "of": "256c3797",
       "at": [
         "providence-day:governance.groups[0].entries[1].title",
+        "charlotte-christian:governance.groups[0].entries[1].title",
         "charlotte-country-day:governance.groups[0].entries[0].title"
       ],
       "t": "Southern Association of Colleges and Schools"
@@ -644,6 +656,7 @@
       "at": [
         "providence-day:governance.groups[0].entries[8].title",
         "charlotte-latin:governance.groups[0].entries[4].title",
+        "charlotte-christian:governance.groups[0].entries[8].title",
         "charlotte-country-day:governance.groups[0].entries[6].title"
       ],
       "t": "رسالة المدرسة"
@@ -686,6 +699,7 @@
       "at": [
         "providence-day:finances.cells[0].title",
         "charlotte-latin:finances.cells[4].title",
+        "charlotte-christian:finances.cells[0].title",
         "charlotte-country-day:finances.cells[0].title"
       ],
       "t": "الوقف"
@@ -694,7 +708,8 @@
       "text": "An endowment is money the school invests and draws on each year. This is its size on June 30, 2025, from the school’s federal tax filing (Form 990).",
       "of": "b32cb71e",
       "at": [
-        "providence-day:finances.cells[0].text"
+        "providence-day:finances.cells[0].text",
+        "charlotte-christian:finances.cells[0].text"
       ],
       "t": "الوقف أموال تستثمرها المدرسة وتسحب منها كل سنة. وهذا حجمه في 30 يونيو 2025، من الإقرار الضريبي الفيدرالي للمدرسة (Form 990)."
     },
@@ -834,6 +849,7 @@
       "at": [
         "providence-day:history.groups[0].entries[0].title",
         "charlotte-latin:history.groups[0].entries[0].title",
+        "charlotte-christian:history.groups[0].entries[0].title",
         "charlotte-country-day:history.groups[0].entries[0].title"
       ],
       "t": "افتتاح المدرسة"
@@ -933,6 +949,7 @@
         "providence-day:history.groups[0].entries[6].title",
         "providence-day:history.groups[0].entries[13].title",
         "charlotte-latin:history.groups[0].entries[3].title",
+        "charlotte-christian:history.groups[0].entries[8].title",
         "charlotte-country-day:history.groups[0].entries[13].title",
         "charlotte-country-day:history.groups[0].entries[17].title"
       ],
@@ -1062,7 +1079,8 @@
       "text": "year founded",
       "of": "c035c459",
       "at": [
-        "charlotte-latin:stats[2].label"
+        "charlotte-latin:stats[2].label",
+        "charlotte-christian:stats[2].label"
       ],
       "t": "سنة التأسيس"
     },
@@ -1884,9 +1902,915 @@
       "text": "2026–27, junior kindergarten through grade 12",
       "of": "94a7310f",
       "at": [
+        "charlotte-christian:stats[0].note",
         "charlotte-country-day:stats[0].note"
       ],
       "t": "2026–27، من Junior Kindergarten حتى الصف 12"
+    },
+    {
+      "text": "retention",
+      "of": "26067391",
+      "at": [
+        "charlotte-christian:stats[1].label"
+      ],
+      "t": "بقاء الطلاب"
+    },
+    {
+      "text": "the school’s retention rate for 2024–25",
+      "of": "76274fdf",
+      "at": [
+        "charlotte-christian:stats[1].note"
+      ],
+      "t": "نسبة بقاء الطلاب في المدرسة لعام 2024–25"
+    },
+    {
+      "text": "opened as Calvary Christian Day School",
+      "of": "00a627a7",
+      "at": [
+        "charlotte-christian:stats[2].note"
+      ],
+      "t": "افتُتحت باسم Calvary Christian Day School"
+    },
+    {
+      "text": "students per class",
+      "of": "2ceaf96e",
+      "at": [
+        "charlotte-christian:stats[3].label"
+      ],
+      "t": "طالبًا في الصف"
+    },
+    {
+      "text": "the range of class sizes, JK–12",
+      "of": "3667a5ff",
+      "at": [
+        "charlotte-christian:stats[3].note"
+      ],
+      "t": "نطاق أحجام الصفوف، JK–12"
+    },
+    {
+      "text": "Charlotte Christian enrolled 1,334 students for 2026–27, from junior kindergarten through grade 12. Most classes have 18 to 24 students, and its retention rate was 95% in 2024–25.",
+      "of": "4c6c2d58",
+      "at": [
+        "charlotte-christian:size.headline"
+      ],
+      "t": "سجّلت Charlotte Christian لعام 2026–27 عدد 1,334 طالبًا، من Junior Kindergarten حتى الصف 12. وفي معظم الصفوف من 18 إلى 24 طالبًا، وبلغت نسبة بقاء الطلاب 95% في 2024–25."
+    },
+    {
+      "text": "Total enrollment through Aug. 31, 2026, from the school’s 2026–27 profile.",
+      "of": "2690360f",
+      "at": [
+        "charlotte-christian:size.cells[0].text"
+      ],
+      "t": "إجمالي الطلاب المسجّلين حتى 31 أغسطس 2026، من الملف التعريفي للمدرسة لعام 2026–27."
+    },
+    {
+      "text": "Students in grades JK–4.",
+      "of": "597d120e",
+      "at": [
+        "charlotte-christian:size.cells[1].text"
+      ],
+      "t": "الطلاب في الصفوف JK–4."
+    },
+    {
+      "text": "Students in grades 5–8.",
+      "of": "f599bafa",
+      "at": [
+        "charlotte-christian:size.cells[2].text"
+      ],
+      "t": "الطلاب في الصفوف 5–8."
+    },
+    {
+      "text": "Students in grades 9–12.",
+      "of": "539773cb",
+      "at": [
+        "charlotte-christian:size.cells[3].text"
+      ],
+      "t": "الطلاب في الصفوف 9–12."
+    },
+    {
+      "text": "The school gives no student-to-teacher ratio.",
+      "of": "b5a63446",
+      "at": [
+        "charlotte-christian:size.cells[4].text"
+      ],
+      "t": "لا تذكر المدرسة نسبة الطلاب إلى المعلّمين."
+    },
+    {
+      "text": "Class size",
+      "of": "0953fee4",
+      "at": [
+        "charlotte-christian:size.cells[5].title"
+      ],
+      "t": "حجم الصف"
+    },
+    {
+      "text": "Students per class, JK–12. Upper School AP and honors classes may have as few as five.",
+      "of": "794c1a43",
+      "at": [
+        "charlotte-christian:size.cells[5].text"
+      ],
+      "t": "عدد الطلاب في الصف، JK–12. وقد يقلّ العدد في صفوف AP وصفوف الشرف في Upper School إلى خمسة طلاب فقط."
+    },
+    {
+      "text": "JK–12",
+      "of": "12658e2c",
+      "at": [
+        "charlotte-christian:size.cells[6].value"
+      ],
+      "t": "JK–12"
+    },
+    {
+      "text": "A Christ-centered, college-prep, independent, non-denominational school.",
+      "of": "431797cf",
+      "at": [
+        "charlotte-christian:size.cells[6].text"
+      ],
+      "t": "مدرسة مستقلة تُعِدّ للجامعة، تتمحور حول المسيح، وغير تابعة لطائفة بعينها."
+    },
+    {
+      "text": "50+ acres",
+      "of": "a2171fdf",
+      "at": [
+        "charlotte-christian:size.cells[7].value"
+      ],
+      "t": "50+ فدّانًا"
+    },
+    {
+      "text": "One campus at 7301 Sardis Road in Charlotte.",
+      "of": "25e47ff1",
+      "at": [
+        "charlotte-christian:size.cells[7].text"
+      ],
+      "t": "حرم واحد في 7301 Sardis Road في Charlotte."
+    },
+    {
+      "text": "Churches",
+      "of": "06e41b62",
+      "at": [
+        "charlotte-christian:size.cells[8].title"
+      ],
+      "t": "الكنائس"
+    },
+    {
+      "text": "Families belong to more than 130 different Christian churches.",
+      "of": "00ccfc4c",
+      "at": [
+        "charlotte-christian:size.cells[8].text"
+      ],
+      "t": "تنتمي الأسر إلى أكثر من 130 كنيسة مسيحية مختلفة."
+    },
+    {
+      "text": "Retention rate",
+      "of": "822e4d49",
+      "at": [
+        "charlotte-christian:size.cells[9].title"
+      ],
+      "t": "نسبة بقاء الطلاب"
+    },
+    {
+      "text": "The school’s retention rate for 2024–25, from its annual report. It was 94% in 2022–23 and 96% in 2023–24.",
+      "of": "831f318f",
+      "at": [
+        "charlotte-christian:size.cells[9].text"
+      ],
+      "t": "نسبة بقاء الطلاب في المدرسة لعام 2024–25، من تقريرها السنوي. وكانت 94% في 2022–23 و96% في 2023–24."
+    },
+    {
+      "text": "Two adults in the youngest classes.",
+      "of": "8ea44014",
+      "at": [
+        "charlotte-christian:size.note.strong"
+      ],
+      "t": "شخصان بالغان في صفوف الصغار."
+    },
+    {
+      "text": "Every JK through grade 4 class has a full-time teacher and a teacher’s assistant.",
+      "of": "8228b0bd",
+      "at": [
+        "charlotte-christian:size.note.text"
+      ],
+      "t": "في كل صف من JK حتى الصف 4 معلّم بدوام كامل ومساعد معلّم."
+    },
+    {
+      "text": "Charlotte Christian has more than 200 employees. Of its faculty, 56% have or are working toward an advanced degree, and teachers stay an average of 10 years. The school does not say how many of its employees teach.",
+      "of": "7406e1ed",
+      "at": [
+        "charlotte-christian:faculty.headline"
+      ],
+      "t": "لدى Charlotte Christian أكثر من 200 موظف. ويحمل 56% من أعضاء هيئة التدريس شهادات عليا أو يعملون للحصول عليها، ويبقى المعلّمون في المتوسط 10 سنوات. ولا تذكر المدرسة عدد المعلّمين بين موظفيها."
+    },
+    {
+      "text": "Employees",
+      "of": "367e6eb6",
+      "at": [
+        "charlotte-christian:faculty.cells[0].title"
+      ],
+      "t": "الموظفون"
+    },
+    {
+      "text": "Faculty and staff together, from the Head of School’s page.",
+      "of": "eaa97075",
+      "at": [
+        "charlotte-christian:faculty.cells[0].text"
+      ],
+      "t": "هيئة التدريس والموظفون معًا، من صفحة رئيس المدرسة."
+    },
+    {
+      "text": "Teachers",
+      "of": "02e37232",
+      "at": [
+        "charlotte-christian:faculty.cells[1].title"
+      ],
+      "t": "المعلّمون"
+    },
+    {
+      "text": "The school does not say how many of its employees teach.",
+      "of": "3a9e742f",
+      "at": [
+        "charlotte-christian:faculty.cells[1].text"
+      ],
+      "t": "لا تذكر المدرسة عدد المعلّمين بين موظفيها."
+    },
+    {
+      "text": "Advanced degrees",
+      "of": "8779483a",
+      "at": [
+        "charlotte-christian:faculty.cells[2].title"
+      ],
+      "t": "الشهادات العليا"
+    },
+    {
+      "text": "Faculty who have or are working toward a master’s or Ph.D.",
+      "of": "05da1918",
+      "at": [
+        "charlotte-christian:faculty.cells[2].text"
+      ],
+      "t": "أعضاء هيئة التدريس الذين يحملون الماجستير أو الدكتوراه (Ph.D.) أو يعملون للحصول عليها."
+    },
+    {
+      "text": "10 years",
+      "of": "4d44a35a",
+      "at": [
+        "charlotte-christian:faculty.cells[3].value"
+      ],
+      "t": "10 سنوات"
+    },
+    {
+      "text": "Average faculty tenure, from the admissions FAQ.",
+      "of": "88a27ba4",
+      "at": [
+        "charlotte-christian:faculty.cells[3].text"
+      ],
+      "t": "متوسط مدة بقاء أعضاء هيئة التدريس، من الأسئلة الشائعة لقسم القبول."
+    },
+    {
+      "text": "Support for teachers.",
+      "of": "80020014",
+      "at": [
+        "charlotte-christian:faculty.note.strong"
+      ],
+      "t": "دعم المعلّمين."
+    },
+    {
+      "text": "The school lists professional development, a mentoring program and help toward an advanced degree among its staff benefits.",
+      "of": "c6788543",
+      "at": [
+        "charlotte-christian:faculty.note.text"
+      ],
+      "t": "تذكر المدرسة ضمن مزايا موظفيها التطويرَ المهني، وبرنامجًا للإرشاد، ومساعدةً للحصول على شهادة عليا."
+    },
+    {
+      "text": "The Southern Association of Independent Schools, the Southern Association of Colleges and Schools and the North Carolina Department of Public Instruction accredit Charlotte Christian. Barry Giller has led it since June 2010, and a Board of Trustees governs it.",
+      "of": "5f5e9c99",
+      "at": [
+        "charlotte-christian:governance.headline"
+      ],
+      "t": "تعتمد مدرسةَ Charlotte Christian كلٌّ من Southern Association of Independent Schools وSouthern Association of Colleges and Schools وNorth Carolina Department of Public Instruction. وقيادتها بيد Barry Giller منذ يونيو 2010، ويتولّى مجلس الأمناء الإشراف عليها."
+    },
+    {
+      "text": "A regional accrediting body (SACS), through its division Cognia. The school first earned it in 1982.",
+      "of": "4f581300",
+      "at": [
+        "charlotte-christian:governance.groups[0].entries[1].text"
+      ],
+      "t": "جهة اعتماد إقليمية (SACS)، عبر قسمها Cognia. وحصلت عليه المدرسة أول مرة في 1982."
+    },
+    {
+      "text": "North Carolina Department of Public Instruction",
+      "of": "e35a6177",
+      "at": [
+        "charlotte-christian:governance.groups[0].entries[2].title"
+      ],
+      "t": "North Carolina Department of Public Instruction"
+    },
+    {
+      "text": "The state’s education agency (NCDPI) also accredits the school.",
+      "of": "b18fa25d",
+      "at": [
+        "charlotte-christian:governance.groups[0].entries[2].text"
+      ],
+      "t": "وتعتمد المدرسةَ أيضًا هيئةُ التعليم في الولاية (NCDPI)."
+    },
+    {
+      "text": "Associations",
+      "of": "68eb9c5d",
+      "at": [
+        "charlotte-christian:governance.groups[0].entries[3].title"
+      ],
+      "t": "الجمعيات"
+    },
+    {
+      "text": "CESA, which serves Christian schools and reviews each member’s leadership, academics and programs; NCAIS; CAIS; and the NCISAA. It also belongs to NACCAP, SACAC and NACAC, three college admission groups.",
+      "of": "6aa06091",
+      "at": [
+        "charlotte-christian:governance.groups[0].entries[3].text"
+      ],
+      "t": "CESA، التي تخدم المدارس المسيحية وتراجع قيادة كل عضو فيها وبرامجه الأكاديمية وغيرها؛ وNCAIS؛ وCAIS؛ وNCISAA. والمدرسة أيضًا عضو في NACCAP وSACAC وNACAC، وهي ثلاث جمعيات للقبول الجامعي."
+    },
+    {
+      "text": "Barry Giller, Head of School",
+      "of": "dbaa36ff",
+      "at": [
+        "charlotte-christian:governance.groups[0].entries[4].title"
+      ],
+      "t": "Barry Giller، رئيس المدرسة"
+    },
+    {
+      "text": "Head of School since June 2010. Also president of the North Carolina Independent Schools Athletic Association.",
+      "of": "1ca582de",
+      "at": [
+        "charlotte-christian:governance.groups[0].entries[4].text"
+      ],
+      "t": "رئيس المدرسة منذ يونيو 2010. وهو أيضًا رئيس North Carolina Independent Schools Athletic Association."
+    },
+    {
+      "text": "Associate Heads of School",
+      "of": "ac774139",
+      "at": [
+        "charlotte-christian:governance.groups[0].entries[5].title"
+      ],
+      "t": "مساعدا رئيس المدرسة (Associate Heads of School)"
+    },
+    {
+      "text": "Dr. Theresa Kasay and Shonn Brown.",
+      "of": "53a0fb6b",
+      "at": [
+        "charlotte-christian:governance.groups[0].entries[5].text"
+      ],
+      "t": "Dr. Theresa Kasay وShonn Brown."
+    },
+    {
+      "text": "Division principals",
+      "of": "324f7045",
+      "at": [
+        "charlotte-christian:governance.groups[0].entries[6].title"
+      ],
+      "t": "مديرو الأقسام"
+    },
+    {
+      "text": "Brandon Henderson leads the Lower School, Danielle Record the Middle School and Dr. Phil Masters the Upper School.",
+      "of": "5249a537",
+      "at": [
+        "charlotte-christian:governance.groups[0].entries[6].text"
+      ],
+      "t": "إدارة الأقسام: Brandon Henderson لـLower School، وDanielle Record لـMiddle School، وDr. Phil Masters لـUpper School."
+    },
+    {
+      "text": "Board of Trustees",
+      "of": "0a77d3d5",
+      "at": [
+        "charlotte-christian:governance.groups[0].entries[7].title"
+      ],
+      "t": "مجلس الأمناء"
+    },
+    {
+      "text": "Mark Collins chairs the board, with Clint Maddox as chair-elect, Pier Scott as chaplain, Robert McLean as treasurer and Leslie Kincheloe as secretary. The school lists every trustee by name. The board meets seven times a year and hires the head of school. The school is independent and non-denominational.",
+      "of": "b3fb0245",
+      "at": [
+        "charlotte-christian:governance.groups[0].entries[7].text"
+      ],
+      "t": "رئاسة المجلس لـMark Collins، والرئيس المنتخب القادم Clint Maddox، والقسّ Pier Scott، وأمانة الصندوق لـRobert McLean، وأمانة السرّ لـLeslie Kincheloe. وتذكر المدرسة جميع الأمناء بأسمائهم. ويجتمع المجلس سبع مرات في السنة، ويعيّن رئيس المدرسة. والمدرسة مستقلة وغير تابعة لطائفة بعينها."
+    },
+    {
+      "text": "“Charlotte Christian School is a Christ-centered, college preparatory school, equipping and developing students to effectively integrate Biblical truth and learning into their daily lives and to impact the culture for Christ.”",
+      "of": "aed901a1",
+      "at": [
+        "charlotte-christian:governance.groups[0].entries[8].text"
+      ],
+      "t": "«Charlotte Christian School مدرسة تتمحور حول المسيح وتُعِدّ طلابها للجامعة، تجهّزهم وتنمّيهم ليدمجوا الحقيقة الكتابية والتعلّم في حياتهم اليومية بفاعلية، وليؤثّروا في الثقافة من أجل المسيح»."
+    },
+    {
+      "text": "The Master Campus Plan",
+      "of": "b2c315c2",
+      "at": [
+        "charlotte-christian:governance.groups[0].entries[9].title"
+      ],
+      "t": "Master Campus Plan (الخطة الرئيسية للحرم)"
+    },
+    {
+      "text": "It adds outdoor athletic facilities, a new athletic center and new middle and upper school buildings. The athletic center is its last building.",
+      "of": "0f4c6297",
+      "at": [
+        "charlotte-christian:governance.groups[0].entries[9].text"
+      ],
+      "t": "تضيف الخطة مرافق رياضية خارجية، ومركزًا رياضيًا جديدًا، ومبنيين جديدين لـMiddle School وUpper School. والمركز الرياضي هو آخر مبانيها."
+    },
+    {
+      "text": "Charlotte Christian’s annual report puts its net assets at $63.6 million on June 30, 2025. Its federal tax filing puts the endowment at $1,217,140. Tuition brought in 92.1% of 2024–25 operating revenue.",
+      "of": "a7695dcb",
+      "at": [
+        "charlotte-christian:finances.headline"
+      ],
+      "t": "يذكر التقرير السنوي لـCharlotte Christian أن صافي أصولها بلغ $63.6 مليون في 30 يونيو 2025. ويذكر إقرارها الضريبي الفيدرالي أن وقفها بلغ $1,217,140. وجاءت 92.1% من إيرادات التشغيل لعام 2024–25 من الرسوم الدراسية."
+    },
+    {
+      "text": "Net assets",
+      "of": "1c1e4da1",
+      "at": [
+        "charlotte-christian:finances.cells[1].title"
+      ],
+      "t": "صافي الأصول"
+    },
+    {
+      "text": "$63.6 million",
+      "of": "1ba2e86c",
+      "at": [
+        "charlotte-christian:finances.cells[1].value"
+      ],
+      "t": "$63.6 مليون"
+    },
+    {
+      "text": "What the school owns minus what it owes, on June 30, 2025, from its annual report. It was $43.1 million in 2022–23.",
+      "of": "c456fc01",
+      "at": [
+        "charlotte-christian:finances.cells[1].text"
+      ],
+      "t": "ما تملكه المدرسة مطروحًا منه ما عليها، في 30 يونيو 2025، من تقريرها السنوي. وكان $43.1 مليون في 2022–23."
+    },
+    {
+      "text": "Tuition’s share of revenue",
+      "of": "25cbc7e1",
+      "at": [
+        "charlotte-christian:finances.cells[2].title"
+      ],
+      "t": "حصة الرسوم الدراسية من الإيرادات"
+    },
+    {
+      "text": "Net tuition’s share of 2024–25 operating revenue, from the annual report.",
+      "of": "4592f6db",
+      "at": [
+        "charlotte-christian:finances.cells[2].text"
+      ],
+      "t": "حصة صافي الرسوم الدراسية من إيرادات التشغيل لعام 2024–25، من التقرير السنوي."
+    },
+    {
+      "text": "Gifts’ share of revenue",
+      "of": "934325e9",
+      "at": [
+        "charlotte-christian:finances.cells[3].title"
+      ],
+      "t": "حصة التبرّعات من الإيرادات"
+    },
+    {
+      "text": "Gifts’ share of 2024–25 operating revenue.",
+      "of": "8ec804fc",
+      "at": [
+        "charlotte-christian:finances.cells[3].text"
+      ],
+      "t": "حصة التبرّعات من إيرادات التشغيل لعام 2024–25."
+    },
+    {
+      "text": "Salaries and benefits",
+      "of": "d1939632",
+      "at": [
+        "charlotte-christian:finances.cells[4].title"
+      ],
+      "t": "الرواتب والمزايا"
+    },
+    {
+      "text": "Their share of 2024–25 operating spending. Buildings and operations took 24.4%.",
+      "of": "d099e9e0",
+      "at": [
+        "charlotte-christian:finances.cells[4].text"
+      ],
+      "t": "حصتها من نفقات التشغيل لعام 2024–25. وذهبت 24.4% إلى المباني والتشغيل."
+    },
+    {
+      "text": "Annual Fund, 2024–25",
+      "of": "f6b0b75f",
+      "at": [
+        "charlotte-christian:finances.cells[5].title"
+      ],
+      "t": "الصندوق السنوي (Annual Fund)، 2024–25"
+    },
+    {
+      "text": "Gifts to the yearly fund for day-to-day needs, from the annual report.",
+      "of": "9e0d611c",
+      "at": [
+        "charlotte-christian:finances.cells[5].text"
+      ],
+      "t": "تبرّعات للصندوق السنوي لتغطية الاحتياجات اليومية، من التقرير السنوي."
+    },
+    {
+      "text": "Annual Fund goal",
+      "of": "bce23ee8",
+      "at": [
+        "charlotte-christian:finances.cells[6].title"
+      ],
+      "t": "هدف الصندوق السنوي (Annual Fund)"
+    },
+    {
+      "text": "The school’s goal for this year’s Annual Fund.",
+      "of": "ea8d877b",
+      "at": [
+        "charlotte-christian:finances.cells[6].text"
+      ],
+      "t": "هدف المدرسة للصندوق السنوي (Annual Fund) هذا العام."
+    },
+    {
+      "text": "Capital gifts, 2024–25",
+      "of": "ca10d1cc",
+      "at": [
+        "charlotte-christian:finances.cells[7].title"
+      ],
+      "t": "التبرّعات الرأسمالية، 2024–25"
+    },
+    {
+      "text": "Gifts for buildings and campus projects, from the annual report.",
+      "of": "98ff4b34",
+      "at": [
+        "charlotte-christian:finances.cells[7].text"
+      ],
+      "t": "تبرّعات للمباني ومشاريع الحرم، من التقرير السنوي."
+    },
+    {
+      "text": "Giving Day",
+      "of": "5c2046d5",
+      "at": [
+        "charlotte-christian:finances.cells[8].title"
+      ],
+      "t": "Giving Day (يوم العطاء)"
+    },
+    {
+      "text": "Raised from 181 donors on March 11, 2025, for an added Lower School classroom, a renovated workroom and a new bookroom. Seven Giving Days have raised close to $500,000.",
+      "of": "c6fc34da",
+      "at": [
+        "charlotte-christian:finances.cells[8].text"
+      ],
+      "t": "جُمعت من 181 متبرّعًا في 11 مارس 2025، لفصل دراسي إضافي في Lower School، وتجديد غرفة عمل، وغرفة كتب جديدة. وجمعت سبعة أيام من Giving Day ما يقارب $500,000."
+    },
+    {
+      "text": "An outside firm audits the school’s finances every year and reports to the board of trustees.",
+      "of": "7830d16f",
+      "at": [
+        "charlotte-christian:finances.note.text"
+      ],
+      "t": "تدقّق شركة خارجية حسابات المدرسة كل سنة، وترفع تقريرها إلى مجلس الأمناء."
+    },
+    {
+      "text": "Charlotte Christian opened in 1950 as Calvary Christian Day School, moved to Sardis Road in 1972 and took its present name in 1976. New Middle and Upper School buildings opened in 2022 and 2023.",
+      "of": "6751124d",
+      "at": [
+        "charlotte-christian:history.headline"
+      ],
+      "t": "افتُتحت Charlotte Christian في 1950 باسم Calvary Christian Day School، وانتقلت إلى Sardis Road في 1972، وحملت اسمها الحالي في 1976. وافتُتح المبنيان الجديدان لـMiddle School وUpper School في 2022 و2023."
+    },
+    {
+      "text": "Calvary Christian Day School opens for kindergarten through grade 6.",
+      "of": "bfd53482",
+      "at": [
+        "charlotte-christian:history.groups[0].entries[0].text"
+      ],
+      "t": "تُفتتح Calvary Christian Day School من روضة الأطفال حتى الصف 6."
+    },
+    {
+      "text": "Christian High School is founded",
+      "of": "e2c98c7d",
+      "at": [
+        "charlotte-christian:history.groups[0].entries[1].title"
+      ],
+      "t": "تأسيس Christian High School"
+    },
+    {
+      "text": "A group of local businessmen organizes a Christian high school.",
+      "of": "d727dadf",
+      "at": [
+        "charlotte-christian:history.groups[0].entries[1].text"
+      ],
+      "t": "مجموعة من رجال الأعمال المحليين تنظّم مدرسة ثانوية مسيحية."
+    },
+    {
+      "text": "The first graduating class",
+      "of": "e8a70bbc",
+      "at": [
+        "charlotte-christian:history.groups[0].entries[2].title",
+        "charlotte-country-day:history.groups[0].entries[4].title"
+      ],
+      "t": "الدفعة الأولى من الخرّيجين"
+    },
+    {
+      "text": "Christian High School graduates its first class, seven seniors.",
+      "of": "3ef8ff98",
+      "at": [
+        "charlotte-christian:history.groups[0].entries[2].text"
+      ],
+      "t": "تخرّج Christian High School دفعتها الأولى: سبعة طلاب في السنة الأخيرة."
+    },
+    {
+      "text": "The two schools merge",
+      "of": "bbd49b27",
+      "at": [
+        "charlotte-christian:history.groups[0].entries[3].title"
+      ],
+      "t": "اندماج المدرستين"
+    },
+    {
+      "text": "They become Christian School Association of Charlotte, Inc., one school from kindergarten through grade 12.",
+      "of": "a6009068",
+      "at": [
+        "charlotte-christian:history.groups[0].entries[3].text"
+      ],
+      "t": "تصبحان Christian School Association of Charlotte, Inc.، مدرسة واحدة من روضة الأطفال حتى الصف 12."
+    },
+    {
+      "text": "The move to Sardis Road",
+      "of": "a4180506",
+      "at": [
+        "charlotte-christian:history.groups[0].entries[4].title"
+      ],
+      "t": "الانتقال إلى Sardis Road"
+    },
+    {
+      "text": "The school moves to its present campus.",
+      "of": "7ba91b47",
+      "at": [
+        "charlotte-christian:history.groups[0].entries[4].text"
+      ],
+      "t": "تنتقل المدرسة إلى حرمها الحالي."
+    },
+    {
+      "text": "A new name",
+      "of": "e926f885",
+      "at": [
+        "charlotte-christian:history.groups[0].entries[5].title"
+      ],
+      "t": "اسم جديد"
+    },
+    {
+      "text": "The school is renamed Charlotte Christian School.",
+      "of": "e09311c7",
+      "at": [
+        "charlotte-christian:history.groups[0].entries[5].text"
+      ],
+      "t": "يتغيّر اسم المدرسة إلى Charlotte Christian School."
+    },
+    {
+      "text": "SACS accreditation",
+      "of": "cbc6f619",
+      "at": [
+        "charlotte-christian:history.groups[0].entries[6].title"
+      ],
+      "t": "اعتماد SACS"
+    },
+    {
+      "text": "The school earns accreditation from the Southern Association of Colleges and Schools.",
+      "of": "c6e0a040",
+      "at": [
+        "charlotte-christian:history.groups[0].entries[6].text"
+      ],
+      "t": "تحصل المدرسة على الاعتماد من Southern Association of Colleges and Schools."
+    },
+    {
+      "text": "The Early Education Building",
+      "of": "b9170d6f",
+      "at": [
+        "charlotte-christian:history.groups[0].entries[7].title"
+      ],
+      "t": "Early Education Building (مبنى التعليم المبكر)"
+    },
+    {
+      "text": "A building for the youngest students opens.",
+      "of": "9878f62d",
+      "at": [
+        "charlotte-christian:history.groups[0].entries[7].text"
+      ],
+      "t": "يُفتتح مبنى لأصغر الطلاب."
+    },
+    {
+      "text": "Barry Giller becomes Head of School in June.",
+      "of": "8b21c516",
+      "at": [
+        "charlotte-christian:history.groups[0].entries[8].text"
+      ],
+      "t": "يصبح Barry Giller رئيسًا للمدرسة في يونيو."
+    },
+    {
+      "text": "Warner Field House and the Guy Gym",
+      "of": "3a0e66e4",
+      "at": [
+        "charlotte-christian:history.groups[0].entries[9].title"
+      ],
+      "t": "Warner Field House وGuy Gym"
+    },
+    {
+      "text": "Work begins in May on a 7,800-square-foot field house and a larger gym.",
+      "of": "4c68a6b4",
+      "at": [
+        "charlotte-christian:history.groups[0].entries[9].text"
+      ],
+      "t": "يبدأ العمل في مايو على مبنى رياضي (field house) مساحته 7,800 قدم مربعة وصالة رياضية أكبر."
+    },
+    {
+      "text": "All-inclusive dining",
+      "of": "fe1d2dc4",
+      "at": [
+        "charlotte-christian:history.groups[0].entries[10].title"
+      ],
+      "t": "وجبات شاملة"
+    },
+    {
+      "text": "Lunch for every student becomes part of tuition.",
+      "of": "653a9d8e",
+      "at": [
+        "charlotte-christian:history.groups[0].entries[10].text"
+      ],
+      "t": "يصبح غداء كل طالب جزءًا من الرسوم الدراسية."
+    },
+    {
+      "text": "The Hendrick Center for Arts and Science",
+      "of": "93bd9bcd",
+      "at": [
+        "charlotte-christian:history.groups[0].entries[11].title"
+      ],
+      "t": "Hendrick Center for Arts and Science"
+    },
+    {
+      "text": "It opens for the 2014–15 school year.",
+      "of": "4c757cb4",
+      "at": [
+        "charlotte-christian:history.groups[0].entries[11].text"
+      ],
+      "t": "يُفتتح للعام الدراسي 2014–15."
+    },
+    {
+      "text": "A new media center, field and track",
+      "of": "1ecc69b7",
+      "at": [
+        "charlotte-christian:history.groups[0].entries[12].title"
+      ],
+      "t": "مركز وسائط جديد، وملعب ومضمار"
+    },
+    {
+      "text": "The renovated Bryte Little Efird Media Center opens, and the athletic field and track are rebuilt.",
+      "of": "b53d8219",
+      "at": [
+        "charlotte-christian:history.groups[0].entries[12].text"
+      ],
+      "t": "يُفتتح Bryte Little Efird Media Center بعد تجديده، ويُعاد بناء الملعب الرياضي والمضمار."
+    },
+    {
+      "text": "The Center for Worship and Performing Arts",
+      "of": "b000f9b6",
+      "at": [
+        "charlotte-christian:history.groups[0].entries[13].title"
+      ],
+      "t": "Center for Worship and Performing Arts"
+    },
+    {
+      "text": "It opens in the fall as Phase 1 of the Master Campus Plan.",
+      "of": "de66cf36",
+      "at": [
+        "charlotte-christian:history.groups[0].entries[13].text"
+      ],
+      "t": "يُفتتح في الخريف بوصفه المرحلة 1 من Master Campus Plan."
+    },
+    {
+      "text": "The Middle School Building",
+      "of": "1c274d25",
+      "at": [
+        "charlotte-christian:history.groups[0].entries[14].title"
+      ],
+      "t": "Middle School Building (مبنى Middle School)"
+    },
+    {
+      "text": "It opens in August and doubles the middle school’s space.",
+      "of": "94a1cdd2",
+      "at": [
+        "charlotte-christian:history.groups[0].entries[14].text"
+      ],
+      "t": "يُفتتح في أغسطس، ويضاعف مساحة Middle School."
+    },
+    {
+      "text": "A new athletic complex",
+      "of": "92ec9cae",
+      "at": [
+        "charlotte-christian:history.groups[0].entries[15].title"
+      ],
+      "t": "مجمّع رياضي جديد"
+    },
+    {
+      "text": "In November, Phase 2 of the Master Campus Plan opens the Harvick Field House, Guy Field and eight tennis courts.",
+      "of": "d656ac41",
+      "at": [
+        "charlotte-christian:history.groups[0].entries[15].text"
+      ],
+      "t": "في نوفمبر، تفتتح المرحلة 2 من Master Campus Plan كلًّا من Harvick Field House وGuy Field وثمانية ملاعب تنس."
+    },
+    {
+      "text": "Apple Distinguished School",
+      "of": "89feb901",
+      "at": [
+        "charlotte-christian:history.groups[0].entries[16].title"
+      ],
+      "t": "Apple Distinguished School"
+    },
+    {
+      "text": "Apple recognizes the school for how it uses Apple products in teaching.",
+      "of": "d2ba546b",
+      "at": [
+        "charlotte-christian:history.groups[0].entries[16].text"
+      ],
+      "t": "تكرّم Apple المدرسة على طريقة استخدامها منتجات Apple في التدريس."
+    },
+    {
+      "text": "The Upper School Building",
+      "of": "6ced3acc",
+      "at": [
+        "charlotte-christian:history.groups[0].entries[17].title"
+      ],
+      "t": "Upper School Building (مبنى Upper School)"
+    },
+    {
+      "text": "It opens in August, with 15 classrooms and four science labs.",
+      "of": "32aee666",
+      "at": [
+        "charlotte-christian:history.groups[0].entries[17].text"
+      ],
+      "t": "يُفتتح في أغسطس، وفيه 15 فصلًا دراسيًا وأربعة مختبرات للعلوم."
+    },
+    {
+      "text": "A renovated dining hall",
+      "of": "8765d5bc",
+      "at": [
+        "charlotte-christian:history.groups[0].entries[18].title"
+      ],
+      "t": "قاعة طعام مجدّدة"
+    },
+    {
+      "text": "It opens in August, with the Campus Cup coffee shop.",
+      "of": "1eb43ecf",
+      "at": [
+        "charlotte-christian:history.groups[0].entries[18].text"
+      ],
+      "t": "تُفتتح في أغسطس، ومعها مقهى Campus Cup."
+    },
+    {
+      "text": "The Efird Administration Building",
+      "of": "9c8d6d82",
+      "at": [
+        "charlotte-christian:history.groups[0].entries[19].title"
+      ],
+      "t": "Efird Administration Building (المبنى الإداري)"
+    },
+    {
+      "text": "Its renovated third floor opens in August.",
+      "of": "350bbd1f",
+      "at": [
+        "charlotte-christian:history.groups[0].entries[19].text"
+      ],
+      "t": "يُفتتح طابقه الثالث بعد تجديده في أغسطس."
+    },
+    {
+      "text": "The 75th year",
+      "of": "2bc476d1",
+      "at": [
+        "charlotte-christian:history.groups[0].entries[20].title"
+      ],
+      "t": "السنة الـ75"
+    },
+    {
+      "text": "The school begins its 75th year with its largest enrollment, more than 1,300 students.",
+      "of": "55a108a1",
+      "at": [
+        "charlotte-christian:history.groups[0].entries[20].text"
+      ],
+      "t": "تبدأ المدرسة سنتها الـ75 بأكبر عدد من الطلاب في تاريخها، أكثر من 1,300 طالب."
+    },
+    {
+      "text": "The Saleh Athletic Center",
+      "of": "05495b68",
+      "at": [
+        "charlotte-christian:history.groups[0].entries[21].title"
+      ],
+      "t": "Saleh Athletic Center (المركز الرياضي)"
+    },
+    {
+      "text": "The last building in the Master Campus Plan is due to open in January 2027, with a gym for all school events and chapels.",
+      "of": "69613035",
+      "at": [
+        "charlotte-christian:history.groups[0].entries[21].text"
+      ],
+      "t": "من المقرّر أن يُفتتح آخر مبنى في Master Campus Plan في يناير 2027، وفيه صالة رياضية لكل فعاليات المدرسة وصلوات الكنيسة المدرسية (chapel)."
     },
     {
       "text": "students per faculty member",
@@ -2425,14 +3349,6 @@
         "charlotte-country-day:history.groups[0].entries[3].text"
       ],
       "t": "تنتقل المدرسة إلى حرمها الحالي Cannon Campus على Carmel Road، ويضمّ ستة مبانٍ."
-    },
-    {
-      "text": "The first graduating class",
-      "of": "e8a70bbc",
-      "at": [
-        "charlotte-country-day:history.groups[0].entries[4].title"
-      ],
-      "t": "الدفعة الأولى من الخرّيجين"
     },
     {
       "text": "Country Day graduates its first seniors, “a class of just 15 students.”",

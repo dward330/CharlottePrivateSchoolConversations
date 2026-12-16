@@ -8,6 +8,7 @@
       "at": [
         "providence-day:stats[0].label",
         "charlotte-latin:stats[0].label",
+        "charlotte-christian:stats[0].label",
         "charlotte-country-day:stats[0].label"
       ]
     },
@@ -76,6 +77,7 @@
       "at": [
         "providence-day:size.cells[0].title",
         "charlotte-latin:size.cells[0].title",
+        "charlotte-christian:size.cells[0].title",
         "charlotte-country-day:size.cells[0].title"
       ]
     },
@@ -90,7 +92,8 @@
       "t": "Elèv Lower School",
       "of": "86fca4b2",
       "at": [
-        "providence-day:size.cells[1].title"
+        "providence-day:size.cells[1].title",
+        "charlotte-christian:size.cells[1].title"
       ]
     },
     {
@@ -104,7 +107,8 @@
       "t": "Elèv Middle School",
       "of": "edc51b4c",
       "at": [
-        "providence-day:size.cells[2].title"
+        "providence-day:size.cells[2].title",
+        "charlotte-christian:size.cells[2].title"
       ]
     },
     {
@@ -120,6 +124,7 @@
       "at": [
         "providence-day:size.cells[3].title",
         "charlotte-latin:size.cells[1].title",
+        "charlotte-christian:size.cells[3].title",
         "charlotte-country-day:size.cells[1].title"
       ]
     },
@@ -135,7 +140,8 @@
       "of": "75982a90",
       "at": [
         "providence-day:size.cells[4].title",
-        "charlotte-latin:size.cells[3].title"
+        "charlotte-latin:size.cells[3].title",
+        "charlotte-christian:size.cells[4].title"
       ]
     },
     {
@@ -178,7 +184,8 @@
       "of": "f6b3267e",
       "at": [
         "providence-day:size.cells[7].title",
-        "charlotte-latin:size.cells[5].title"
+        "charlotte-latin:size.cells[5].title",
+        "charlotte-christian:size.cells[6].title"
       ]
     },
     {
@@ -201,7 +208,8 @@
       "of": "d83f45a0",
       "at": [
         "providence-day:size.cells[8].title",
-        "charlotte-latin:size.cells[6].title"
+        "charlotte-latin:size.cells[6].title",
+        "charlotte-christian:size.cells[7].title"
       ]
     },
     {
@@ -410,6 +418,7 @@
       "at": [
         "providence-day:faculty.cells[8].title",
         "charlotte-latin:faculty.cells[5].title",
+        "charlotte-christian:faculty.cells[3].title",
         "charlotte-country-day:faculty.cells[6].title"
       ]
     },
@@ -447,6 +456,7 @@
       "at": [
         "providence-day:governance.groups[0].entries[0].title",
         "charlotte-latin:governance.groups[0].entries[0].title",
+        "charlotte-christian:governance.groups[0].entries[0].title",
         "charlotte-country-day:governance.groups[0].entries[1].title"
       ]
     },
@@ -454,7 +464,8 @@
       "t": "Yon òganis akreditasyon pou lekòl endepandan nan Sid peyi a (SAIS).",
       "of": "67a0023b",
       "at": [
-        "providence-day:governance.groups[0].entries[0].text"
+        "providence-day:governance.groups[0].entries[0].text",
+        "charlotte-christian:governance.groups[0].entries[0].text"
       ]
     },
     {
@@ -462,6 +473,7 @@
       "of": "256c3797",
       "at": [
         "providence-day:governance.groups[0].entries[1].title",
+        "charlotte-christian:governance.groups[0].entries[1].title",
         "charlotte-country-day:governance.groups[0].entries[0].title"
       ]
     },
@@ -567,6 +579,7 @@
       "at": [
         "providence-day:governance.groups[0].entries[8].title",
         "charlotte-latin:governance.groups[0].entries[4].title",
+        "charlotte-christian:governance.groups[0].entries[8].title",
         "charlotte-country-day:governance.groups[0].entries[6].title"
       ]
     },
@@ -604,6 +617,7 @@
       "at": [
         "providence-day:finances.cells[0].title",
         "charlotte-latin:finances.cells[4].title",
+        "charlotte-christian:finances.cells[0].title",
         "charlotte-country-day:finances.cells[0].title"
       ]
     },
@@ -611,7 +625,8 @@
       "t": "Yon dotasyon se lajan lekòl la envesti epi li tire ladan l chak ane. Sa se valè li 30 jen 2025, dapre deklarasyon taks federal lekòl la (Form 990).",
       "of": "b32cb71e",
       "at": [
-        "providence-day:finances.cells[0].text"
+        "providence-day:finances.cells[0].text",
+        "charlotte-christian:finances.cells[0].text"
       ]
     },
     {
@@ -734,6 +749,7 @@
       "at": [
         "providence-day:history.groups[0].entries[0].title",
         "charlotte-latin:history.groups[0].entries[0].title",
+        "charlotte-christian:history.groups[0].entries[0].title",
         "charlotte-country-day:history.groups[0].entries[0].title"
       ]
     },
@@ -821,6 +837,7 @@
         "providence-day:history.groups[0].entries[6].title",
         "providence-day:history.groups[0].entries[13].title",
         "charlotte-latin:history.groups[0].entries[3].title",
+        "charlotte-christian:history.groups[0].entries[8].title",
         "charlotte-country-day:history.groups[0].entries[13].title",
         "charlotte-country-day:history.groups[0].entries[17].title"
       ]
@@ -934,7 +951,8 @@
       "t": "ane lekòl la te fonde",
       "of": "c035c459",
       "at": [
-        "charlotte-latin:stats[2].label"
+        "charlotte-latin:stats[2].label",
+        "charlotte-christian:stats[2].label"
       ]
     },
     {
@@ -1654,7 +1672,800 @@
       "t": "2026–27, depi Junior Kindergarten rive nan 12yèm ane",
       "of": "94a7310f",
       "at": [
+        "charlotte-christian:stats[0].note",
         "charlotte-country-day:stats[0].note"
+      ]
+    },
+    {
+      "t": "retansyon",
+      "of": "26067391",
+      "at": [
+        "charlotte-christian:stats[1].label"
+      ]
+    },
+    {
+      "t": "to retansyon lekòl la pou 2024–25",
+      "of": "76274fdf",
+      "at": [
+        "charlotte-christian:stats[1].note"
+      ]
+    },
+    {
+      "t": "te louvri sou non Calvary Christian Day School",
+      "of": "00a627a7",
+      "at": [
+        "charlotte-christian:stats[2].note"
+      ]
+    },
+    {
+      "t": "elèv pou chak klas",
+      "of": "2ceaf96e",
+      "at": [
+        "charlotte-christian:stats[3].label"
+      ]
+    },
+    {
+      "t": "gwosè klas yo, JK–12",
+      "of": "3667a5ff",
+      "at": [
+        "charlotte-christian:stats[3].note"
+      ]
+    },
+    {
+      "t": "Charlotte Christian te enskri 1,334 elèv pou 2026–27, depi Junior Kindergarten rive nan 12yèm ane. Pifò klas gen 18 a 24 elèv, epi to retansyon li te 95% an 2024–25.",
+      "of": "4c6c2d58",
+      "at": [
+        "charlotte-christian:size.headline"
+      ]
+    },
+    {
+      "t": "Total enskripsyon jiska 31 out 2026, dapre pwofil 2026–27 lekòl la.",
+      "of": "2690360f",
+      "at": [
+        "charlotte-christian:size.cells[0].text"
+      ]
+    },
+    {
+      "t": "Elèv nan grad JK–4.",
+      "of": "597d120e",
+      "at": [
+        "charlotte-christian:size.cells[1].text"
+      ]
+    },
+    {
+      "t": "Elèv nan grad 5–8.",
+      "of": "f599bafa",
+      "at": [
+        "charlotte-christian:size.cells[2].text"
+      ]
+    },
+    {
+      "t": "Elèv nan grad 9–12.",
+      "of": "539773cb",
+      "at": [
+        "charlotte-christian:size.cells[3].text"
+      ]
+    },
+    {
+      "t": "Lekòl la pa bay rapò elèv/pwofesè.",
+      "of": "b5a63446",
+      "at": [
+        "charlotte-christian:size.cells[4].text"
+      ]
+    },
+    {
+      "t": "Gwosè klas",
+      "of": "0953fee4",
+      "at": [
+        "charlotte-christian:size.cells[5].title"
+      ]
+    },
+    {
+      "t": "Elèv pou chak klas, JK–12. Klas AP ak klas honors nan Upper School ka gen sèlman senk elèv.",
+      "of": "794c1a43",
+      "at": [
+        "charlotte-christian:size.cells[5].text"
+      ]
+    },
+    {
+      "t": "JK–12",
+      "of": "12658e2c",
+      "at": [
+        "charlotte-christian:size.cells[6].value"
+      ]
+    },
+    {
+      "t": "Yon lekòl endepandan kretyen, ki santre sou Kris, ki prepare elèv pou kolèj, epi ki pa mache ak okenn denominasyon.",
+      "of": "431797cf",
+      "at": [
+        "charlotte-christian:size.cells[6].text"
+      ]
+    },
+    {
+      "t": "50+ akr",
+      "of": "a2171fdf",
+      "at": [
+        "charlotte-christian:size.cells[7].value"
+      ]
+    },
+    {
+      "t": "Yon sèl kanpis nan 7301 Sardis Road, nan Charlotte.",
+      "of": "25e47ff1",
+      "at": [
+        "charlotte-christian:size.cells[7].text"
+      ]
+    },
+    {
+      "t": "Legliz",
+      "of": "06e41b62",
+      "at": [
+        "charlotte-christian:size.cells[8].title"
+      ]
+    },
+    {
+      "t": "Fanmi yo fè pati plis pase 130 legliz kretyen diferan.",
+      "of": "00ccfc4c",
+      "at": [
+        "charlotte-christian:size.cells[8].text"
+      ]
+    },
+    {
+      "t": "To retansyon",
+      "of": "822e4d49",
+      "at": [
+        "charlotte-christian:size.cells[9].title"
+      ]
+    },
+    {
+      "t": "To retansyon lekòl la pou 2024–25, dapre rapò anyèl li. Li te 94% an 2022–23 ak 96% an 2023–24.",
+      "of": "831f318f",
+      "at": [
+        "charlotte-christian:size.cells[9].text"
+      ]
+    },
+    {
+      "t": "De granmoun nan klas pi piti yo.",
+      "of": "8ea44014",
+      "at": [
+        "charlotte-christian:size.note.strong"
+      ]
+    },
+    {
+      "t": "Chak klas depi JK rive nan 4yèm ane gen yon pwofesè aplentan ak yon asistan pwofesè.",
+      "of": "8228b0bd",
+      "at": [
+        "charlotte-christian:size.note.text"
+      ]
+    },
+    {
+      "t": "Charlotte Christian gen plis pase 200 anplwaye. Nan pwofesè li yo, 56% gen oswa ap travay pou yon diplòm avanse, epi pwofesè yo rete 10 ane an mwayèn. Lekòl la pa di konbyen nan anplwaye li yo ki anseye.",
+      "of": "7406e1ed",
+      "at": [
+        "charlotte-christian:faculty.headline"
+      ]
+    },
+    {
+      "t": "Anplwaye",
+      "of": "367e6eb6",
+      "at": [
+        "charlotte-christian:faculty.cells[0].title"
+      ]
+    },
+    {
+      "t": "Pwofesè ak anplwaye ansanm, dapre paj Direktè Jeneral Lekòl la.",
+      "of": "eaa97075",
+      "at": [
+        "charlotte-christian:faculty.cells[0].text"
+      ]
+    },
+    {
+      "t": "Pwofesè",
+      "of": "02e37232",
+      "at": [
+        "charlotte-christian:faculty.cells[1].title"
+      ]
+    },
+    {
+      "t": "Lekòl la pa di konbyen nan anplwaye li yo ki anseye.",
+      "of": "3a9e742f",
+      "at": [
+        "charlotte-christian:faculty.cells[1].text"
+      ]
+    },
+    {
+      "t": "Diplòm avanse",
+      "of": "8779483a",
+      "at": [
+        "charlotte-christian:faculty.cells[2].title"
+      ]
+    },
+    {
+      "t": "Pwofesè ki gen oswa ki ap travay pou yon metriz oswa yon Ph.D.",
+      "of": "05da1918",
+      "at": [
+        "charlotte-christian:faculty.cells[2].text"
+      ]
+    },
+    {
+      "t": "10 ane",
+      "of": "4d44a35a",
+      "at": [
+        "charlotte-christian:faculty.cells[3].value"
+      ]
+    },
+    {
+      "t": "Konbyen tan pwofesè yo rete an mwayèn, dapre FAQ (kesyon yo poze souvan) admisyon an.",
+      "of": "88a27ba4",
+      "at": [
+        "charlotte-christian:faculty.cells[3].text"
+      ]
+    },
+    {
+      "t": "Sipò pou pwofesè yo.",
+      "of": "80020014",
+      "at": [
+        "charlotte-christian:faculty.note.strong"
+      ]
+    },
+    {
+      "t": "Pami avantaj li bay anplwaye li yo, lekòl la mete fòmasyon pwofesyonèl, yon pwogram mantora ak èd pou yon diplòm avanse.",
+      "of": "c6788543",
+      "at": [
+        "charlotte-christian:faculty.note.text"
+      ]
+    },
+    {
+      "t": "Southern Association of Independent Schools, Southern Association of Colleges and Schools ak North Carolina Department of Public Instruction akredite Charlotte Christian. Barry Giller dirije l depi jen 2010, epi yon Konsèy Administrasyon gouvène l.",
+      "of": "5f5e9c99",
+      "at": [
+        "charlotte-christian:governance.headline"
+      ]
+    },
+    {
+      "t": "Yon òganis akreditasyon rejyonal (SACS), atravè divizyon li Cognia. Lekòl la te resevwa l premye fwa an 1982.",
+      "of": "4f581300",
+      "at": [
+        "charlotte-christian:governance.groups[0].entries[1].text"
+      ]
+    },
+    {
+      "t": "North Carolina Department of Public Instruction",
+      "of": "e35a6177",
+      "at": [
+        "charlotte-christian:governance.groups[0].entries[2].title"
+      ]
+    },
+    {
+      "t": "Ajans edikasyon eta a (NCDPI) akredite lekòl la tou.",
+      "of": "b18fa25d",
+      "at": [
+        "charlotte-christian:governance.groups[0].entries[2].text"
+      ]
+    },
+    {
+      "t": "Asosyasyon",
+      "of": "68eb9c5d",
+      "at": [
+        "charlotte-christian:governance.groups[0].entries[3].title"
+      ]
+    },
+    {
+      "t": "CESA, ki sèvi lekòl kretyen epi ki evalye lidèchip, akademik ak pwogram chak manm; NCAIS; CAIS; ak NCISAA. Lekòl la fè pati NACCAP, SACAC ak NACAC tou, twa gwoup admisyon nan kolèj.",
+      "of": "6aa06091",
+      "at": [
+        "charlotte-christian:governance.groups[0].entries[3].text"
+      ]
+    },
+    {
+      "t": "Barry Giller, Direktè Jeneral Lekòl la",
+      "of": "dbaa36ff",
+      "at": [
+        "charlotte-christian:governance.groups[0].entries[4].title"
+      ]
+    },
+    {
+      "t": "Direktè Jeneral Lekòl la depi jen 2010. Li se prezidan North Carolina Independent Schools Athletic Association tou.",
+      "of": "1ca582de",
+      "at": [
+        "charlotte-christian:governance.groups[0].entries[4].text"
+      ]
+    },
+    {
+      "t": "Direktè Jeneral Lekòl Asosye yo",
+      "of": "ac774139",
+      "at": [
+        "charlotte-christian:governance.groups[0].entries[5].title"
+      ]
+    },
+    {
+      "t": "Dr. Theresa Kasay ak Shonn Brown.",
+      "of": "53a0fb6b",
+      "at": [
+        "charlotte-christian:governance.groups[0].entries[5].text"
+      ]
+    },
+    {
+      "t": "Direktè divizyon yo",
+      "of": "324f7045",
+      "at": [
+        "charlotte-christian:governance.groups[0].entries[6].title"
+      ]
+    },
+    {
+      "t": "Brandon Henderson dirije Lower School, Danielle Record dirije Middle School, epi Dr. Phil Masters dirije Upper School.",
+      "of": "5249a537",
+      "at": [
+        "charlotte-christian:governance.groups[0].entries[6].text"
+      ]
+    },
+    {
+      "t": "Konsèy Administrasyon",
+      "of": "0a77d3d5",
+      "at": [
+        "charlotte-christian:governance.groups[0].entries[7].title"
+      ]
+    },
+    {
+      "t": "Mark Collins se prezidan konsèy la, Clint Maddox se pwochen prezidan, Pier Scott se omonye, Robert McLean se trezorye, epi Leslie Kincheloe se sekretè. Lekòl la bay non chak manm konsèy la. Konsèy la reyini sèt fwa pa ane epi li anboche Direktè Jeneral Lekòl la. Lekòl la endepandan epi li pa mache ak okenn denominasyon.",
+      "of": "b3fb0245",
+      "at": [
+        "charlotte-christian:governance.groups[0].entries[7].text"
+      ]
+    },
+    {
+      "t": "“Charlotte Christian School se yon lekòl preparatwa pou kolèj ki santre sou Kris, ki ekipe ak devlope elèv yo pou yo mete verite Biblik la ak sa yo aprann nan lavi chak jou yo yon fason efikas, epi pou yo gen enpak sou kilti a pou Kris.”",
+      "of": "aed901a1",
+      "at": [
+        "charlotte-christian:governance.groups[0].entries[8].text"
+      ]
+    },
+    {
+      "t": "Master Campus Plan (plan jeneral kanpis la)",
+      "of": "b2c315c2",
+      "at": [
+        "charlotte-christian:governance.groups[0].entries[9].title"
+      ]
+    },
+    {
+      "t": "Li ajoute enstalasyon espò deyò, yon nouvo sant espò ak nouvo batiman pou Middle School ak Upper School. Sant espò a se dènye batiman li.",
+      "of": "0f4c6297",
+      "at": [
+        "charlotte-christian:governance.groups[0].entries[9].text"
+      ]
+    },
+    {
+      "t": "Rapò anyèl Charlotte Christian mete avwa nèt li a $63.6 milyon nan dat 30 jen 2025. Deklarasyon taks federal li mete dotasyon li a $1,217,140. Frè eskolè yo te pote 92.1% nan revni fonksyònman 2024–25.",
+      "of": "a7695dcb",
+      "at": [
+        "charlotte-christian:finances.headline"
+      ]
+    },
+    {
+      "t": "Avwa nèt",
+      "of": "1c1e4da1",
+      "at": [
+        "charlotte-christian:finances.cells[1].title"
+      ]
+    },
+    {
+      "t": "$63.6 milyon",
+      "of": "1ba2e86c",
+      "at": [
+        "charlotte-christian:finances.cells[1].value"
+      ]
+    },
+    {
+      "t": "Sa lekòl la posede mwens sa li dwe, nan dat 30 jen 2025, dapre rapò anyèl li. Li te $43.1 milyon an 2022–23.",
+      "of": "c456fc01",
+      "at": [
+        "charlotte-christian:finances.cells[1].text"
+      ]
+    },
+    {
+      "t": "Pati frè eskolè yo nan revni",
+      "of": "25cbc7e1",
+      "at": [
+        "charlotte-christian:finances.cells[2].title"
+      ]
+    },
+    {
+      "t": "Pati frè eskolè nèt yo nan revni fonksyònman 2024–25, dapre rapò anyèl la.",
+      "of": "4592f6db",
+      "at": [
+        "charlotte-christian:finances.cells[2].text"
+      ]
+    },
+    {
+      "t": "Pati don yo nan revni",
+      "of": "934325e9",
+      "at": [
+        "charlotte-christian:finances.cells[3].title"
+      ]
+    },
+    {
+      "t": "Pati don yo nan revni fonksyònman 2024–25.",
+      "of": "8ec804fc",
+      "at": [
+        "charlotte-christian:finances.cells[3].text"
+      ]
+    },
+    {
+      "t": "Salè ak avantaj",
+      "of": "d1939632",
+      "at": [
+        "charlotte-christian:finances.cells[4].title"
+      ]
+    },
+    {
+      "t": "Pati yo nan depans fonksyònman 2024–25. Batiman ak operasyon te pran 24.4%.",
+      "of": "d099e9e0",
+      "at": [
+        "charlotte-christian:finances.cells[4].text"
+      ]
+    },
+    {
+      "t": "Annual Fund (fon anyèl), 2024–25",
+      "of": "f6b0b75f",
+      "at": [
+        "charlotte-christian:finances.cells[5].title"
+      ]
+    },
+    {
+      "t": "Don pou fon anyèl la, pou bezwen chak jou lekòl la, dapre rapò anyèl la.",
+      "of": "9e0d611c",
+      "at": [
+        "charlotte-christian:finances.cells[5].text"
+      ]
+    },
+    {
+      "t": "Objektif Annual Fund la",
+      "of": "bce23ee8",
+      "at": [
+        "charlotte-christian:finances.cells[6].title"
+      ]
+    },
+    {
+      "t": "Objektif lekòl la pou Annual Fund ane sa a.",
+      "of": "ea8d877b",
+      "at": [
+        "charlotte-christian:finances.cells[6].text"
+      ]
+    },
+    {
+      "t": "Don kapital, 2024–25",
+      "of": "ca10d1cc",
+      "at": [
+        "charlotte-christian:finances.cells[7].title"
+      ]
+    },
+    {
+      "t": "Don pou batiman ak pwojè sou kanpis la, dapre rapò anyèl la.",
+      "of": "98ff4b34",
+      "at": [
+        "charlotte-christian:finances.cells[7].text"
+      ]
+    },
+    {
+      "t": "Giving Day (jounen don)",
+      "of": "5c2046d5",
+      "at": [
+        "charlotte-christian:finances.cells[8].title"
+      ]
+    },
+    {
+      "t": "Ranmase nan men 181 donatè 11 mas 2025, pou yon sal klas anplis nan Lower School, yon sal travay renove ak yon nouvo sal liv. Sèt Giving Day te ranmase prèske $500,000.",
+      "of": "c6fc34da",
+      "at": [
+        "charlotte-christian:finances.cells[8].text"
+      ]
+    },
+    {
+      "t": "Yon konpayi deyò fè odit finans lekòl la chak ane epi li fè rapò bay Konsèy Administrasyon an.",
+      "of": "7830d16f",
+      "at": [
+        "charlotte-christian:finances.note.text"
+      ]
+    },
+    {
+      "t": "Charlotte Christian te louvri an 1950 sou non Calvary Christian Day School, li te deplase sou Sardis Road an 1972 epi li te pran non li genyen kounye a an 1976. Nouvo batiman Middle School ak Upper School te louvri an 2022 ak 2023.",
+      "of": "6751124d",
+      "at": [
+        "charlotte-christian:history.headline"
+      ]
+    },
+    {
+      "t": "Calvary Christian Day School louvri pou kindergarten rive nan 6yèm ane.",
+      "of": "bfd53482",
+      "at": [
+        "charlotte-christian:history.groups[0].entries[0].text"
+      ]
+    },
+    {
+      "t": "Yo fonde Christian High School",
+      "of": "e2c98c7d",
+      "at": [
+        "charlotte-christian:history.groups[0].entries[1].title"
+      ]
+    },
+    {
+      "t": "Yon gwoup biznisman lokal òganize yon lekòl segondè kretyen.",
+      "of": "d727dadf",
+      "at": [
+        "charlotte-christian:history.groups[0].entries[1].text"
+      ]
+    },
+    {
+      "t": "Premye pwomosyon ki gradye",
+      "of": "e8a70bbc",
+      "at": [
+        "charlotte-christian:history.groups[0].entries[2].title",
+        "charlotte-country-day:history.groups[0].entries[4].title"
+      ]
+    },
+    {
+      "t": "Christian High School fè premye pwomosyon li gradye: sèt elèv dènye ane.",
+      "of": "3ef8ff98",
+      "at": [
+        "charlotte-christian:history.groups[0].entries[2].text"
+      ]
+    },
+    {
+      "t": "De lekòl yo fizyone",
+      "of": "bbd49b27",
+      "at": [
+        "charlotte-christian:history.groups[0].entries[3].title"
+      ]
+    },
+    {
+      "t": "Yo vin Christian School Association of Charlotte, Inc., yon sèl lekòl depi kindergarten rive nan 12yèm ane.",
+      "of": "a6009068",
+      "at": [
+        "charlotte-christian:history.groups[0].entries[3].text"
+      ]
+    },
+    {
+      "t": "Demenajman sou Sardis Road",
+      "of": "a4180506",
+      "at": [
+        "charlotte-christian:history.groups[0].entries[4].title"
+      ]
+    },
+    {
+      "t": "Lekòl la deplase nan kanpis kote li ye kounye a.",
+      "of": "7ba91b47",
+      "at": [
+        "charlotte-christian:history.groups[0].entries[4].text"
+      ]
+    },
+    {
+      "t": "Yon nouvo non",
+      "of": "e926f885",
+      "at": [
+        "charlotte-christian:history.groups[0].entries[5].title"
+      ]
+    },
+    {
+      "t": "Lekòl la pran non Charlotte Christian School.",
+      "of": "e09311c7",
+      "at": [
+        "charlotte-christian:history.groups[0].entries[5].text"
+      ]
+    },
+    {
+      "t": "Akreditasyon SACS",
+      "of": "cbc6f619",
+      "at": [
+        "charlotte-christian:history.groups[0].entries[6].title"
+      ]
+    },
+    {
+      "t": "Lekòl la resevwa akreditasyon Southern Association of Colleges and Schools.",
+      "of": "c6e0a040",
+      "at": [
+        "charlotte-christian:history.groups[0].entries[6].text"
+      ]
+    },
+    {
+      "t": "Early Education Building (batiman edikasyon timoun piti)",
+      "of": "b9170d6f",
+      "at": [
+        "charlotte-christian:history.groups[0].entries[7].title"
+      ]
+    },
+    {
+      "t": "Yon batiman pou pi piti elèv yo louvri.",
+      "of": "9878f62d",
+      "at": [
+        "charlotte-christian:history.groups[0].entries[7].text"
+      ]
+    },
+    {
+      "t": "Barry Giller vin Direktè Jeneral Lekòl la an jen.",
+      "of": "8b21c516",
+      "at": [
+        "charlotte-christian:history.groups[0].entries[8].text"
+      ]
+    },
+    {
+      "t": "Warner Field House ak Guy Gym",
+      "of": "3a0e66e4",
+      "at": [
+        "charlotte-christian:history.groups[0].entries[9].title"
+      ]
+    },
+    {
+      "t": "An me, travay kòmanse sou yon field house (batiman espò) 7,800 pye kare ak yon jimnaz ki pi gran.",
+      "of": "4c68a6b4",
+      "at": [
+        "charlotte-christian:history.groups[0].entries[9].text"
+      ]
+    },
+    {
+      "t": "Manje enkli pou tout moun",
+      "of": "fe1d2dc4",
+      "at": [
+        "charlotte-christian:history.groups[0].entries[10].title"
+      ]
+    },
+    {
+      "t": "Manje midi pou chak elèv vin fè pati frè eskolè yo.",
+      "of": "653a9d8e",
+      "at": [
+        "charlotte-christian:history.groups[0].entries[10].text"
+      ]
+    },
+    {
+      "t": "Hendrick Center for Arts and Science",
+      "of": "93bd9bcd",
+      "at": [
+        "charlotte-christian:history.groups[0].entries[11].title"
+      ]
+    },
+    {
+      "t": "Li louvri pou ane lekòl 2014–15 la.",
+      "of": "4c757cb4",
+      "at": [
+        "charlotte-christian:history.groups[0].entries[11].text"
+      ]
+    },
+    {
+      "t": "Yon nouvo sant medya, teren ak pis",
+      "of": "1ecc69b7",
+      "at": [
+        "charlotte-christian:history.groups[0].entries[12].title"
+      ]
+    },
+    {
+      "t": "Bryte Little Efird Media Center renove a louvri, epi yo rebati teren espò a ak pis kous la.",
+      "of": "b53d8219",
+      "at": [
+        "charlotte-christian:history.groups[0].entries[12].text"
+      ]
+    },
+    {
+      "t": "Center for Worship and Performing Arts",
+      "of": "b000f9b6",
+      "at": [
+        "charlotte-christian:history.groups[0].entries[13].title"
+      ]
+    },
+    {
+      "t": "Li louvri nan otòn kòm Faz 1 Master Campus Plan la.",
+      "of": "de66cf36",
+      "at": [
+        "charlotte-christian:history.groups[0].entries[13].text"
+      ]
+    },
+    {
+      "t": "Middle School Building (batiman Middle School la)",
+      "of": "1c274d25",
+      "at": [
+        "charlotte-christian:history.groups[0].entries[14].title"
+      ]
+    },
+    {
+      "t": "Li louvri an out epi li double espas Middle School la.",
+      "of": "94a1cdd2",
+      "at": [
+        "charlotte-christian:history.groups[0].entries[14].text"
+      ]
+    },
+    {
+      "t": "Yon nouvo konplèks espò",
+      "of": "92ec9cae",
+      "at": [
+        "charlotte-christian:history.groups[0].entries[15].title"
+      ]
+    },
+    {
+      "t": "An novanm, Faz 2 Master Campus Plan la louvri Harvick Field House, Guy Field ak uit teren tenis.",
+      "of": "d656ac41",
+      "at": [
+        "charlotte-christian:history.groups[0].entries[15].text"
+      ]
+    },
+    {
+      "t": "Apple Distinguished School",
+      "of": "89feb901",
+      "at": [
+        "charlotte-christian:history.groups[0].entries[16].title"
+      ]
+    },
+    {
+      "t": "Apple rekonèt lekòl la pou fason li itilize pwodui Apple nan ansèyman.",
+      "of": "d2ba546b",
+      "at": [
+        "charlotte-christian:history.groups[0].entries[16].text"
+      ]
+    },
+    {
+      "t": "Upper School Building (batiman Upper School la)",
+      "of": "6ced3acc",
+      "at": [
+        "charlotte-christian:history.groups[0].entries[17].title"
+      ]
+    },
+    {
+      "t": "Li louvri an out, ak 15 sal klas ak kat laboratwa syans.",
+      "of": "32aee666",
+      "at": [
+        "charlotte-christian:history.groups[0].entries[17].text"
+      ]
+    },
+    {
+      "t": "Yon kafeterya renove",
+      "of": "8765d5bc",
+      "at": [
+        "charlotte-christian:history.groups[0].entries[18].title"
+      ]
+    },
+    {
+      "t": "Li louvri an out, ak kafe Campus Cup la.",
+      "of": "1eb43ecf",
+      "at": [
+        "charlotte-christian:history.groups[0].entries[18].text"
+      ]
+    },
+    {
+      "t": "Efird Administration Building",
+      "of": "9c8d6d82",
+      "at": [
+        "charlotte-christian:history.groups[0].entries[19].title"
+      ]
+    },
+    {
+      "t": "Twazyèm etaj renove li a louvri an out.",
+      "of": "350bbd1f",
+      "at": [
+        "charlotte-christian:history.groups[0].entries[19].text"
+      ]
+    },
+    {
+      "t": "75yèm ane a",
+      "of": "2bc476d1",
+      "at": [
+        "charlotte-christian:history.groups[0].entries[20].title"
+      ]
+    },
+    {
+      "t": "Lekòl la kòmanse 75yèm ane li ak pi gwo enskripsyon li te janm genyen, plis pase 1,300 elèv.",
+      "of": "55a108a1",
+      "at": [
+        "charlotte-christian:history.groups[0].entries[20].text"
+      ]
+    },
+    {
+      "t": "Saleh Athletic Center",
+      "of": "05495b68",
+      "at": [
+        "charlotte-christian:history.groups[0].entries[21].title"
+      ]
+    },
+    {
+      "t": "Dènye batiman Master Campus Plan la dwe louvri an janvye 2027, ak yon jimnaz pou tout aktivite lekòl la ak chapèl yo.",
+      "of": "69613035",
+      "at": [
+        "charlotte-christian:history.groups[0].entries[21].text"
       ]
     },
     {
@@ -2126,13 +2937,6 @@
       "of": "d5c5b0da",
       "at": [
         "charlotte-country-day:history.groups[0].entries[3].text"
-      ]
-    },
-    {
-      "t": "Premye pwomosyon ki gradye",
-      "of": "e8a70bbc",
-      "at": [
-        "charlotte-country-day:history.groups[0].entries[4].title"
       ]
     },
     {
