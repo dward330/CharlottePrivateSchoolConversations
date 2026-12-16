@@ -453,3 +453,21 @@ en/fa/ar.
   trailing-whitespace strip); both are now built from `format.ts`'s `BIDI_MARKS`.
 - #2 (R2) minor, **fixed**: the Providence Day 428 is stated as excluding Latest News (439
   with it, and those links follow the live feed).
+
+**Pass 4** (on the pass-3 fixes, `bc630aa7..549a053f`; the last pass): 1 found, 1 confirmed,
+0 rejected, 1 fixed, 0 declined.
+
+- #1 (R1) minor, **fixed, not re-reviewed**: the audit's trailing-whitespace strip reuses
+  `BIDI_MARKS`'s class body, which assumes a single `[…]` class. It now exits 2 if
+  `BIDI_MARKS` changes shape, like its `ABBREVIATION_PERIOD` and `GUILLEMET_EDGE` guards.
+  Final `check:bidi` and full `audit:rtlpunct` sweep after it: clean in fa and ar.
+
+**Totals:** 12 found, 12 confirmed, 0 rejected, 12 fixed, 0 declined. Fixed, not
+re-reviewed: pass 4 #1. Open: none.
+
+### Suggestions kept out of the diff
+
+- `check:bidi` could join `npm run build` (fast, Node-only); left out per the plan's default.
+- A link-and-element parity check (fa/ar against a fix-off control, as run for pass 1) would
+  catch a lookup broken by render-time marks, which a glyph audit cannot see. It was run by
+  hand here, not committed.

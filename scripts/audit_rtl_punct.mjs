@@ -116,8 +116,15 @@ if (!guillemetTail) {
   console.error('✗ GUILLEMET_EDGE in src/lib/format.ts no longer ends in `[…]»$`; update this audit')
   process.exit(2)
 }
+// BIDI_MARKS must stay one bracket class: the trailing-whitespace strip in the page
+// reuses its body (`[\s<body>]+$`), which an alternation would silently break.
+const marks = live('BIDI_MARKS')
+if (!/^\[[^\]]*\]$/.test(marks)) {
+  console.error('✗ BIDI_MARKS in src/lib/format.ts is no longer a single […] class; update this audit')
+  process.exit(2)
+}
 const PATTERNS = {
-  marks: live('BIDI_MARKS'),
+  marks,
   guillemet: `«([^»]*[A-Za-z][^»]*?)(${guillemetTail}+)»`,
   arabic: live('ARABIC_SCRIPT'),
   abbr: abbr.slice(0, -LOOKAHEAD.length),
