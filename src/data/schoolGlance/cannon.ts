@@ -297,7 +297,7 @@ export const cannon: SchoolGlanceProgram = {
       'SAIS is named only in the 2026–27 profile PDF; the homepage says “accredited” and About “nationally accredited” (user accepted naming SAIS, 2026-12-16, as for Charlotte Latin).',
       'The Nixon story carries no date; Leadership & Boards still lists her as Head of Lower School only. The story is the newer page.',
       'The 2025–26 Gratitude Report lists that year’s leaders and board; Leadership & Boards is current.',
-      'Krista Johns: Leadership & Boards lists her as Director of Arts; The Arts card, from older research, says she directs Visual Art (director since 2022). The live page wins here; the Arts line is left for /site-recheck.',
+      'Krista Johns: Leadership & Boards lists her as Director of Arts; The Arts card now gives the same title (fixed 2026-12-16, branch fix/cannon-arts-profile-urls) and keeps 2022 with her earlier Visual Art Director role.',
       'College Support also prints SAIS and the six memberships.',
       'History’s 1984 first accreditation names no body.',
     ],

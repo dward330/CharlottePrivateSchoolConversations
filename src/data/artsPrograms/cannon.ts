@@ -357,7 +357,7 @@ export const cannon: ArtsProgram = {
       },
       {
         label: 'Choice-based art is teacher-originated and 15 years deep',
-        text: 'TAB was piloted in the Lower School in 2011 by the teacher who now directs visual art, then adopted upward once it worked. The catalog itself, not just the marketing, describes Studio-2D and 3D as choice-based classrooms.',
+        text: 'TAB was piloted in the Lower School in 2011 by the teacher who is now Director of Arts, then adopted upward once it worked. The catalog itself, not just the marketing, describes Studio-2D and 3D as choice-based classrooms.',
       },
       {
         label: 'A design-engineering track inside the arts',
