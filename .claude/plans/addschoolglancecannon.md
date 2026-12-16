@@ -5,7 +5,7 @@ status: implemented
 phases: 2
 created: 2026-12-16
 branch: feat/addschoolglancecannon
-prs: []
+prs: [591]
 ---
 
 # Add Cannon School to School at a Glance
