@@ -589,3 +589,15 @@ added, so `src/locales/*.json` do not change.
   - `#school-at-a-glance/history` opens in view.
   - Country Day's and Latin's sections are unchanged (4 tiles, same chips and captions).
 - **`audit:mobile` (Step 11), default scope:** three pages at 320, 360 and 390 px, 0 broken, 0 overflow.
+- **Plan Context correction (review #9):** the Context says no Sports card dates the Mosack
+  Athletic Center. Sports prints "53,000 sq ft, 2001" (`sportsPrograms/providence-day.ts`
+  ~575). That agrees with History, which puts the center in the 1998–2003 Tomorrow Begins
+  Today campaign, so nothing on the page conflicts.
+- **`schools.json` trailing newline:** `build_docs.py` writes the manifest without one, and
+  `main` has one. Restored by hand after each ingest (review #8).
+- **Outside the plan's scope (review #1, the user's pick):** Providence Day's Financial Aid
+  report said, in a rendered box and its sources line, that Schedule D of the 990 "could not be
+  retrieved". The new Finances card prints the Schedule D endowment. Both places are deleted.
+  The box's one changed unit was re-spliced in all nine locales: each translation's matching
+  last sentence was trimmed, with no new prose, and the nine `financial-aid-report` overlays
+  were rebuilt. `check:live` is green; `check:digits` shows 9 units and 0 to review.

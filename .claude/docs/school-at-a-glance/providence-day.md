@@ -227,7 +227,8 @@ trustee's children's class years, which this record leaves out as family detail.
 - **January 2018** — P17: Levine Academic Center: "The doors opened for classes in January
  2018." (made possible by the Charging Forward Campaign)
 - **2023-24** — P17: "Opened in 2023-24, Brewster Field is a lighted multi-purpose artificial
- turf field".
+ turf field that provides space for athletic practices and games and serves as a versatile
+ space during the school day."
 - **2024** — P21: "Providence Day’s Class of 2024 held their 50th Commencement".
 - **2025–26** — P17: "Auerbach Hall is home to PD’s youngest learners, its enrichment
  program, nurses station, and administrative offices. … Doors opened for classes in the
@@ -242,7 +243,9 @@ trustee's children's class years, which this record leaves out as family detail.
 
 - **Total enrollment.** P25 (2026–27 profile): 2,060. P22: "approximately 2,000". P19: "more
  than 1,900". P23 (Teaching Fellows job page): "approximately 1,829". The division Fast Facts
- (800 + 508 + 753) agree with the profile's dated figure. **Print 2,060**; the rest are
+ (800 + 508 + 753) add to 2,061, one more than the profile's dated figure (corrected
+ 2026-12-16, plan addschoolglancepd review: this line first said they agree). **Print
+ 2,060**; the rest are
  rounded or on a job page, a dev-only `verify` note.
 - **Upper School students.** P25: 754. P11: 753. One student. **Print 753**: the live page
  wins over the PDF (user rule 2026-12-06). College Support names 754 only in dev-only
@@ -315,6 +318,15 @@ secretary), P7 (101 master's, 15 Ph.Ds, $55 million by 2030), P17 ($27.8 million
 million, $15.5 million, $2.35 million, January 2018, 2023-24, 2025–26), P16 ("more than forty
 endowed funds"), P19 (founded 1970 with 12 families; more than $40 million), P3 (mission).
 Every figure read the same. The profile link (P24) still resolves to the P25 asset.
+
+### Re-verification 2026-12-16 (plan addschoolglancepd, implement)
+
+The adversarial review of the build found the Brewster Field quote above cut short before
+the words the History entry uses. Re-read P17 (Capital Giving) in Claude in Chrome the same
+day: "Opened in 2023-24, Brewster Field is a lighted multi-purpose artificial turf field
+that provides space for athletic practices and games and serves as a versatile space during
+the school day." The quote above now carries it whole. The same read confirmed Auerbach
+Hall's "Doors opened for classes in the 2025–26 academic year."
 
 
 ---

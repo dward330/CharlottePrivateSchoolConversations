@@ -79,6 +79,9 @@ const COMMENCEMENT = src(
   '/pd-communications/news-media/post/~board/news-media/post/pds-50th-commencement-celebrates-the-class-of-2024-and-head-of-upper-school',
 )
 const FELLOWS = src('Teaching Fellows', '/academics/teaching-fellows')
+const EMPLOYMENT = src('Employment', '/about/employment')
+const GIVE = src('Give to PD', '/community-impact/give-to-pd')
+const ANNUAL_FUND = src('Annual Fund', '/community-impact/give-to-pd/annual-fund')
 const GUIDANCE = src('College Guidance (links the profile)', '/the-pd-difference/college-guidance')
 const PROFILE: Source = {
   label: '2026–27 school profile (PDF)',
@@ -181,9 +184,9 @@ export const providenceDay: SchoolGlanceProgram = {
         text: '“More than 4,000 alumni,” from the school’s alumni page. Every graduate and former student belongs to the Alumni Association.',
       },
     ],
-    sources: [PROFILE, GUIDANCE, HOME, ADMISSIONS, LOWER, MIDDLE, UPPER, BELONGING, ALUMNI],
+    sources: [PROFILE, GUIDANCE, HOME, ADMISSIONS, LOWER, MIDDLE, UPPER, BELONGING, ALUMNI, EMPLOYMENT],
     verify: [
-      'Enrollment: the 2026–27 profile’s 2,060 agrees with the division Fast Facts (800, 508, 753). The Employment page says “approximately 2,000”, Donor Recognition “more than 1,900” and the Teaching Fellows job page “approximately 1,829”.',
+      'Enrollment: the 2026–27 profile says 2,060; the division Fast Facts (800, 508, 753) add to 2,061, one more. One student, so not parent-facing. The Employment page says “approximately 2,000”, Donor Recognition “more than 1,900” and the Teaching Fellows job page “approximately 1,829”.',
       'Upper School: the live Upper School page says 753; the 2026–27 profile says 754. The live page wins (2026-12-06 rule).',
       'Students of color: 38% on the belonging and Lower School pages; 39% in the 2026–27 profile. The live pages win.',
       'Countries: 73 on the homepage and admissions page (and in Global Exposure); 72 on the belonging page.',
@@ -287,12 +290,12 @@ export const providenceDay: SchoolGlanceProgram = {
           {
             chip: { word: 'head' },
             title: 'Dr. Glyn Cowlishaw, Head of School',
-            text: 'Head of School since 2011. He retires at the end of the 2026–27 school year.',
+            text: 'Head of School since 2011. Retires at the end of the 2026–27 school year.',
           },
           {
             chip: { word: 'leader' },
             title: 'Dr. Michael Magno, incoming Head of School',
-            text: 'Associate Head of School since 2024. He becomes Head of School in June 2027. He joined the faculty in 2002 as a Middle School science teacher.',
+            text: 'Associate Head of School since 2024. Becomes Head of School in June 2027. Joined the faculty in 2002 as a Middle School science teacher.',
           },
           {
             chip: { word: 'leader' },
@@ -380,7 +383,7 @@ export const providenceDay: SchoolGlanceProgram = {
         text: 'What donors who have each given $100,000 or more over their lifetimes have given together.',
       },
     ],
-    sources: [TAX, FRAMEWORK, ENDOWMENT, CAPITAL, DONORS],
+    sources: [TAX, FRAMEWORK, ENDOWMENT, GIVE, ANNUAL_FUND, CAPITAL, DONORS],
     verify: [
       'Endowment: Form 990 for tax year 2024 (July 2024 – June 2025, submitted 2026-05-06), Schedule D, Part V, line 1g, column (a), read on ProPublica 2026-12-16. The site gives no size. Not compared with the $55 million goal.',
       'Revenue, expenses and net assets from the same 990 are printed by Financial Aid & Tuition; not restated here.',
@@ -402,21 +405,25 @@ export const providenceDay: SchoolGlanceProgram = {
           {
             chip: { year: '1987' },
             title: 'Soaring to the Future',
+            href: CAPITAL.url,
             text: 'This campaign pays for the McMahon Fine Arts Center, which opens in 1990.',
           },
           {
             chip: { year: '1995–1997' },
             title: 'The Campaign for Providence Day School',
+            href: CAPITAL.url,
             text: 'It raises $4.2 million to build the Dickson-Hemby Technology Center, with science and computer labs and a 125-seat lecture hall.',
           },
           {
             chip: { year: '1998–2003' },
             title: 'Tomorrow Begins Today',
+            href: CAPITAL.url,
             text: 'It raises $15.5 million for the Thompson-Jones Library, the Mosack Athletic Center, the endowment and the Annual Fund.',
           },
           {
             chip: { year: '2005' },
             title: 'Building the Foundations for Life',
+            href: CAPITAL.url,
             text: 'It raises $2.35 million to improve the Brinkley Family Dining Hall and the McMahon Fine Arts Center.',
           },
           {
