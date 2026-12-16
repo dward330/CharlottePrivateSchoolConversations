@@ -208,7 +208,8 @@ exact $3,164,588. The AP count needs no parent-facing change, only a corrected d
   school total is printed, so there is nothing for a parent to see disagree.
 - **These fixes are data corrections inside existing cards.** They re-use existing fields and
   add no card, row or chrome key, so no UX approval is needed. They add prose units to
-  translate in Phase 2 (two in Sports, one in College Support).
+  translate in Phase 2 (two in Sports; two in College Support, the scholarship line and its new
+  verify flag, which College Support's extractor treats as prose).
 
 ## Approvals needed
 
@@ -636,11 +637,13 @@ added, so `src/locales/*.json` do not change.
    files, applied by stamp.
 
 3b. **Re-splice the Step 10 units.** Two Sports units (the `offered.subhead` and the
-    Baseball `seasonDetail` text) and one College Support unit (the 2026 scholarship line)
-    changed, so their stamps moved.
+    Baseball `seasonDetail` text) changed, and in College Support the 2026 scholarship line
+    changed and its new `verify` flag was added (College Support's work files carry verify
+    flags), so three stamps moved and one unit is new.
     - Run `node scripts/i18n_splice_work.mjs --topic sports --lang <code>` and
-      `--topic college-support` for each locale. Expect 2 and 1 changed or added units, 0
-      dropped beyond the replaced stamps.
+      `--topic college-support` for each locale. Expect 2 and 2 changed or added units, 0
+      dropped beyond the replaced stamps. Translate the new verify flag fully; the other
+      three are minimal edits.
     - Edit each existing translation minimally: the count becomes 46 (spelled as the locale's
       current translation spells the old 42, word or numeral) and "on the school’s own list"
       is added; the scholarship line takes `$3,164,588` char-for-char and "college and

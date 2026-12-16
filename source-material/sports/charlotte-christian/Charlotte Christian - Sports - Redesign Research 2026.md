@@ -46,8 +46,9 @@ Girls 1990, 1991, 1993 (3) · Dance Girls 2015, 2016 (2) · Football Boys 1992, 
 (https://www.charlottechristian.com/about/mission-history): "has earned 44 team state athletic
 championships". So the school states 42 and 44, and itemizes 46. The list includes the 2025
 softball and track titles and the 2026 baseball title, so it is the most recently updated of
-the three; the 42 sentence was not updated when those were added. Recommendation in plan
-`addschoolglancecc`: print the school's itemized 46, attributed to its list.
+the three. Neither sentence matches the list, and adding those three titles to either does
+not reach 46 (45 and 47), so their counts are not just a missed update. Recommendation in
+plan `addschoolglancecc`: print the school's itemized 46, attributed to its list.
 
 | Sport | Titles | Most recent |
 |---|---|---|

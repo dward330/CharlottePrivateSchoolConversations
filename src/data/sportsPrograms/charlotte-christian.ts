@@ -35,9 +35,9 @@ export const charlotteChristian: SportsProgram = {
       { value: '80%+', label: 'of grades 7–12 participate' },
       // 46 = the Knights Accolades list, year by year (baseball 18, football 9,
       // basketball 7, track 4, softball 3, cross country 3, dance 2). The same
-      // page's sentence says 42 and Mission & History says 44; neither was
-      // updated for the 2025 and 2026 titles (re-read 2026-12-16, plan
-      // addschoolglancecc).
+      // page's sentence says 42 and Mission & History says 44; neither matches
+      // the itemized list, which is the only one a parent can check title by
+      // title (re-read 2026-12-16, plan addschoolglancecc).
       { value: '46', label: 'state titles in 7 sports' },
     ],
     seasons: [

@@ -663,7 +663,7 @@ them for present-day offerings.
 | Grade range | JK–12 | S9, S7 |
 | Upper School departments | 13–14 TOC entries; **11 top-level** counting Fine Arts as one department with four sub-areas (English, Math, Science, Social Studies, World Languages, Biblical Studies, Technology & Innovation, Fine Arts, Personal Development, PE & Life Skills, Journalism & Media Studies) | S1 p.2 |
 | Upper School courses catalogued | ~135 unique titles (6 are cross-listed in two departments) | S1 |
-| AP courses — school's own AP roster | **21 AP course lines**, independently corroborated by the Admissions FAQ's "21 Advanced Placement and college-level courses (500 level)" | S1, S9 |
+| AP courses — school's own AP roster | **21 AP course lines**. The Admissions FAQ's "21 Advanced Placement and college-level courses (500 level)" is a different count (the profile's 20 AP + Calculus III; see below), not a corroboration | S1, S9 |
 | AP courses — distinct AP titles with descriptions | 20 | S1 |
 | Honors courses (distinct titles) | 35+ | S1 |
 | Combined AP + Honors marketing figure | "more than 45 Advanced Placement and honors classes" | S5 |
@@ -679,8 +679,8 @@ absent from the AP roster; (c) **AP Calculus AB/BC** is one roster line but two 
 courses (AB = 1 credit single-blocked, BC = 2 credits double-blocked).
 
 **The school's two published totals, re-read 2026-12-16 (plan `addschoolglancecc`).** The
-"corroborated by the Admissions FAQ" note in the Metrics table is a coincidence of numbers,
-not the same count. Two live pages give a combined AP and college-level figure, on
+FAQ's 21 matches the guide's AP roster by coincidence of numbers, not as the same count (the
+Metrics table row above says so). Two live pages give a combined AP and college-level figure, on
 different bases:
 
 - Admissions FAQs (https://www.charlottechristian.com/admissions/faqs): "Charlotte Christian
@@ -693,7 +693,9 @@ different bases:
 
 So the school's 21 and 22 both count AP plus Calculus III, from the profile and the guide
 respectively. The app's Compare value, `21 AP`, is the guide's AP roster alone, which neither
-page states, and is correct as labelled. Nothing in the app prints 22 or the FAQ's 21.
+page states, and is correct as labelled. The app prints neither school total. College
+Support's checklist asks about "22 AP courses", its own count of distinct AP titles across
+the guide and the profile, which is not the school's 22.
 Read in Claude in Chrome (the site challenges scripted fetches).
 
 **Alternate-year rotations.** AP Biology, AP Chemistry, Environmental Science Honors, Computer

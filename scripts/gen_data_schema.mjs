@@ -1047,7 +1047,9 @@ for (const s of STRUCTURED) {
     w('Exposure, and the $55 million endowment goal and Charging Forward\'s more than $27.8 million')
     w('from Financial Aid & Tuition; for Charlotte Christian, three opening dates in History: the')
     w('Center for Worship and Performing Arts\' Fall 2017 from The Arts, and the November 2022')
-    w('athletic complex and the Saleh Athletic Center from Sports).')
+    w('athletic complex and the Saleh Athletic Center from Sports; the more than 130 churches and')
+    w('"independent and non-denominational" from Faith & Spiritual Life; and net assets of $63.6')
+    w('million, matching the 990\'s $63,603,101 in Financial Aid & Tuition\'s deep-dive prose).')
     w('Research bookkeeping goes in a card\'s `verify` list, dev server only.')
     w()
     // Every data point each school carries, read from the per-school files

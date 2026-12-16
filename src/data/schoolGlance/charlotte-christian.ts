@@ -27,8 +27,10 @@
 // scripts/data_dependents.json): the Center for Worship and Performing Arts'
 // Fall 2017 opening (The Arts); the November 2022 opening of the Harvick Field
 // House, Guy Field and the tennis courts, and the Saleh Athletic Center
-// (Sports); and the net assets, which match the same year's Form 990 that
-// Financial Aid & Tuition's prose prints.
+// (Sports); the more than 130 churches families belong to, and "independent
+// and non-denominational" (Faith & Spiritual Life prints both); and the net
+// assets, which match the same year's Form 990 that Financial Aid & Tuition's
+// prose prints.
 //
 // `colors` are the pair Charlotte Christian's Faith & Spiritual Life section
 // already uses, royal blue #1e40af (the badge color in src/data/brands.ts) and
@@ -85,7 +87,7 @@ export const charlotteChristian: SchoolGlanceProgram = {
 
   size: {
     headline:
-      'Charlotte Christian enrolled 1,334 students for 2026–27, from junior kindergarten through grade 12. Classes range from 18 to 24 students, and its retention rate was 95% in 2024–25.',
+      'Charlotte Christian enrolled 1,334 students for 2026–27, from junior kindergarten through grade 12. Most classes have 18 to 24 students, and its retention rate was 95% in 2024–25.',
     cells: [
       {
         icon: 'users',
@@ -127,7 +129,7 @@ export const charlotteChristian: SchoolGlanceProgram = {
         icon: 'users',
         title: 'Grades served',
         value: 'JK–12',
-        text: 'A Christ-centered, non-denominational, college-prep day school.',
+        text: 'A Christ-centered, college-prep, independent, non-denominational school.',
       },
       {
         icon: 'pin',
@@ -325,7 +327,7 @@ export const charlotteChristian: SchoolGlanceProgram = {
         icon: 'heart',
         title: 'Giving Day',
         value: '$95,450',
-        text: 'Raised from 181 donors on March 11, 2025, for a new Lower School classroom, workroom and bookroom. Seven Giving Days have raised close to $500,000.',
+        text: 'Raised from 181 donors on March 11, 2025, for an added Lower School classroom, a renovated workroom and a new bookroom. Seven Giving Days have raised close to $500,000.',
       },
     ],
     note: {
@@ -405,7 +407,7 @@ export const charlotteChristian: SchoolGlanceProgram = {
           {
             chip: { year: '2014' },
             title: 'The Hendrick Center for Arts and Science',
-            text: 'It opens for the 2014–15 school year, with space for every grade level.',
+            text: 'It opens for the 2014–15 school year.',
           },
           {
             chip: { year: '2015' },
@@ -458,7 +460,7 @@ export const charlotteChristian: SchoolGlanceProgram = {
             chip: { year: '2027' },
             title: 'The Saleh Athletic Center',
             href: CAMPUS_PLAN.url,
-            text: 'The last building in the Master Campus Plan is due to open in January 2027, with the school’s main gym.',
+            text: 'The last building in the Master Campus Plan is due to open in January 2027, with a gym that seats more than 1,100.',
           },
         ],
       },

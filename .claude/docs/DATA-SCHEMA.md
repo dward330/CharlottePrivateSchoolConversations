@@ -1369,7 +1369,9 @@ Support, 73 countries of origin and the Global Studies Diploma's first year, 200
 Exposure, and the $55 million endowment goal and Charging Forward's more than $27.8 million
 from Financial Aid & Tuition; for Charlotte Christian, three opening dates in History: the
 Center for Worship and Performing Arts' Fall 2017 from The Arts, and the November 2022
-athletic complex and the Saleh Athletic Center from Sports).
+athletic complex and the Saleh Athletic Center from Sports; the more than 130 churches and
+"independent and non-denominational" from Faith & Spiritual Life; and net assets of $63.6
+million, matching the 990's $63,603,101 in Financial Aid & Tuition's deep-dive prose).
 Research bookkeeping goes in a card's `verify` list, dev server only.
 
 #### Data points per school

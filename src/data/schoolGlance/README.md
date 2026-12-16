@@ -165,8 +165,10 @@ on the first card; that changed at the English review.)
   (Financial Aid & Tuition). For Charlotte Christian there are three opening dates in
   History: the Center for Worship and Performing Arts, Fall 2017 (The Arts), and the
   November 2022 athletic complex (Harvick Field House, Guy Field and the tennis courts) and
-  the Saleh Athletic Center (Sports). Its net assets ($63.6 million) match the same year's
-  Form 990 ($63,603,101), which Financial Aid & Tuition's prose prints.
+  the Saleh Athletic Center (Sports). It also restates two facts Faith & Spiritual Life
+  prints: families from more than 130 different Christian churches, and that the school is
+  independent and non-denominational. Its net assets ($63.6 million) match the same year's
+  Form 990 ($63,603,101), which Financial Aid & Tuition's deep-dive prose prints.
 - **Check the school's other cards first.** A fact another area also states (an opening
   year, a campus figure) must agree with it or stay out of this area; the conflict goes
   under *Stated two ways* in the research record.
