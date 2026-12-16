@@ -3895,3 +3895,53 @@ as a violation, as Latin's did).
 - **"Countries of origin":** bn *মূল দেশ* and te *స్వదేశాలు* are a little loose.
 - **"carport":** es *cochera*, ht *garaj machin* (a closed garage, not an open shelter).
 - **"Commencement":** ht *Seremoni Gradyasyon*, es *50.ª*.
+
+### Charlotte Christian added (`addschoolglancecc`) — Phase 2, 2026-12-16
+
+Spliced into the existing work files with `i18n_splice_work.mjs --topic school-at-a-glance`:
+343 kept, **112 added (1,081 words)**, 0 dropped per locale. One translator per locale wrote a
+stamp→translation map in its own scratch folder, applied centrally by `of`. A central scan found
+every English figure in every translation, no foreign script and no bidi mark.
+
+**Kept as published (3 in every locale):** `JK–12`, `North Carolina Department of Public
+Instruction` (an entry title, as the other accreditor titles) and `Apple Distinguished School`.
+es and fr also keep `50+ acres` (the same word, a KEEP like `117 acres`) and fr `Associations`.
+Building-only titles drop "The" and keep the English name, some with a gloss. Inside prose every
+locale keeps the people's names, the buildings, Calvary Christian Day School, Christian High
+School, Christian School Association of Charlotte, Inc., Master Campus Plan, Annual Fund, Giving
+Day and Campus Cup (glossed where it helps), and the eleven acronyms. hi and bn reuse the
+mission quote and "non-denominational" from their shipped Faith & Spiritual Life files.
+
+**"retention" is new to the area,** and every locale keeps it apart from the house word for
+re-enrollment (es *retención*, fr *fidélisation*, it *permanenza*, ht *retansyon*, bn *ধরে রাখার
+হার*, te *నిలుపుదల*, hi *बने रहने की दर*, fa *ماندگاری*, ar *بقاء الطلاب*), because it is a
+different figure.
+
+**Sports and College Support re-splice:** the two Sports units (46 titles) and the changed
+scholarship line were minimal edits of the shipped translation; 46 follows the old 42's form
+(a word in the subhead, a numeral in the baseball text). The new College Support verify flag was
+translated whole (dev-only).
+
+**Caught at the checks:** fa and ar wrote the Baseball "18th" as a word only, which shipped that
+way before this plan (`check:digits`: 2 to review); both now carry the digit gloss, fa
+`هجدهمین (18مین)` as the house ordinals, ar `الثامن عشر (18)`. `i18n:leaks` found it alone
+keeping `Giving Day` bare where eight glossed it; now `Giving Day (giornata delle donazioni)`. it
+first wrote Leslie Kincheloe's role feminine (*segretaria*), inferring from the first name; now
+neutral *alla segreteria*, as es *en la secretaría*.
+
+**Checks:** `check_figures.py` and `check:sepdrift` clean in all nine; `check:digits` 1,044 units,
+0 to review; `check:dates` 0; `check:fr`, `check:fa`, `check:hi`, `check:bidi` pass.
+`check_work_integrity.mjs` is clean at HEAD (across the splice it counts 343 → 455 and the
+replaced Sports stamps as violations, as Latin's and Providence Day's did).
+
+**Soft spots for a native reviewer:**
+- **"retention" / "Retention rate"** on a stat tile, in every locale (above).
+- **The mission quote:** "impact the culture for Christ" and "equipping and developing" (es
+  *cristocéntrica*, fr *influencent la culture pour le Christ*, ar *الحقيقة الكتابية*).
+- **"chair-elect" and "chaplain":** fr *président désigné*, it *presidente designato*, ar
+  *الرئيس المنتخب القادم* and *القسّ*, fa *کشیش هیئت (chaplain)*, hi *पादरी (chaplain)*.
+- **"field house":** glossed in several locales beside the word for gym (it *palestra coperta*
+  beside *palestra*), which may blur the two buildings.
+- **"college and university scholarships":** es *becas de colleges y universidades* keeps the
+  loanword.
+- **fa d656ac41:** a list of Latin building names joined with Persian commas.

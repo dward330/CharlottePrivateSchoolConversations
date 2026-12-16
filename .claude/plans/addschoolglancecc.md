@@ -1,7 +1,7 @@
 ---
 name: addschoolglancecc
 title: Add Charlotte Christian School to School at a Glance (four tiles, five cards) and fix three cross-area disagreements, English first
-status: english-done
+status: implemented
 phases: 2
 created: 2026-12-16
 branch: feat/addschoolglancecc
@@ -857,3 +857,45 @@ Pass 4:
 Suggestion outside the plan, not in the diff: the Sports facilities note says no Charlotte
 Christian venue's seating is published, but Capital Giving publishes the Saleh gym's "over
 1,100". A Sports data fix for a later plan, or for `/site-recheck`.
+
+### Phase 2 (2026-12-16)
+
+- **Splice (P2-1, P2-3b):** `school-at-a-glance` 343 kept, 112 added (1,081 words), 0 dropped
+  per locale. Sports: 2 replaced (`7f50bed2` → `8e6c652c`, `28b0f304` → `167f194e`). College
+  Support: 1 replaced (`8c9d7af9` → `03237818`) and 1 new, the verify flag `b86279d0`. That
+  matches Step 3b exactly.
+- **Translation (P2-2):** one translator per locale, each in its own scratch folder, wrote a
+  stamp→translation map for the 116 units. The maps were applied centrally by `of`. The Step 3b
+  units are minimal edits of the shipped text; 46 follows the old 42's word or numeral form.
+  A central scan found every English figure in every translation, no foreign script and no bidi
+  mark.
+- **Fixed at the checks:**
+  - fa and ar wrote the Baseball "18th" as a word with no digit, which was already shipped
+    (`check:digits`: 2 to review). Both now carry the house digit gloss, so the count is 0.
+  - `i18n:leaks`: it kept `Giving Day` bare where eight locales glossed it; now glossed.
+  - it inferred Leslie Kincheloe's role as feminine from the first name; it is now neutral.
+- **Overlays** rebuilt for the three topics in all nine locales. **NOTES.md (P2-4):** a dated
+  *Charlotte Christian added* paragraph.
+- **Design project (P2-5):** `list_files` worked. `app-css/` is unchanged (all four chunk hashes
+  match). *Home* was re-captured at `b97b177f` (Charlotte Christian 13 research areas, 597
+  source documents), published and verified byte for byte. `As Built - Index.md` gained a
+  refresh note. `design-sync.md`'s coverage table now lists four schools, with a new Index row.
+- **Checks:**
+  - `npm run build` is green across every chained gate (`check:live`, `check:runtime`,
+    `check:dates` and `check:moneytext` included). `check:live` is green again now that Step 3b
+    has resolved the four units.
+  - `check_figures.py` (all three topics) and `check:sepdrift` are clean in all nine locales.
+  - `check:digits`: 1,044 units, 0 to review, with `18 - 24`, `92.1%`, `46` and `3,164,588`
+    intact everywhere.
+  - `check:fr`, `check:fa`, `check:hi`, `check:bidi`, `check:currency`, `check:money` and
+    `check:spans` pass.
+  - `i18n:leaks` shows only keeps in this area: `50+ acres` in es and fr, and fr `Associations`.
+  - `check_work_integrity.mjs` is clean at HEAD. Across the splice it counts the planned growth
+    and the replaced stamps as violations, as Latin's and Providence Day's did.
+  - Hand spot-check in es and hi.
+- **Browser (headless Chrome, every card open):**
+  - Glance at es, hi and fa (1280 px), and fa and ar (390 px): five translated cards, 0 overflow
+    and no verify text. 14–15 year spans per page, 0 drawn out of order in fa and ar. The only
+    English is kept names inside translated prose.
+  - Sports and College Support in es, hi, fa, ar and fr: no English left from the changed units.
+  - `audit:daterender` and `audit:mobile` at default scope (no render-code change) pass.
