@@ -667,3 +667,15 @@ added, so `src/locales/*.json` do not change.
   spans drawn out of order in fa and ar. The only English in non-Latin locales is kept names, the
   acronym list and the Leadership Team job titles kept with a native gloss.
   `audit:daterender` and `audit:mobile` at default scope pass (no render-code change).
+
+### Follow-up: both open items fixed (2026-12-16, branch `fix/cannon-arts-profile-urls`)
+
+- **The Arts, Krista Johns.** The footnote and the verdict now give her current title, Director of
+  Arts (live Leadership & Boards page, re-read in Chrome), and keep 2022 with her earlier Visual Art
+  Director role (the "Artistic Visionaries" story, about 2023). The Glance verify note records the fix.
+- **College Support and Clubs profile URL.** Correction to the note above: the old asset URL did
+  not open R9; it still serves the September edition. The school's live pages link R9 at a new
+  asset, so both cards now cite R9. R9 changed every Class of 2026 GPA band, so the GPA card took
+  R9's bands (user-approved), its subhead was reworded, and the overlap note and Ask question
+  (untrue in R9) were removed. Everything else the cards cite was compared and is unchanged.
+- English reviewed by the user, then translated into all nine locales.
