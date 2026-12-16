@@ -414,8 +414,9 @@ out of `npm run build`.
   After School, Summer) compare `stripBidiMarks()` text; the High School Placement highlighter
   matches with marks allowed between characters. Verified: all 26 fa/ar school pages match a
   fix-off control build exactly (every link href, every element-class count); Providence Day
-  carries the same links in en, fa and ar again (428 outbound `http` links each, with "Washington
-  University in St. Louis" linked); a `St.` search on Trinity finds 6 names, 6 highlights,
+  carries the same links in en, fa and ar again (428 outbound `http` links each, Latest News
+  excluded since its links follow the live feed, with "Washington University in St. Louis"
+  linked); a `St.` search on Trinity finds 6 names, 6 highlights,
   5 notes in en, fa and ar alike.
 - #2 (R2) should-fix, **fixed**: this Implementation notes section.
 - #3 (R3) minor, **fixed**: the audit reads its patterns from `format.ts`.
@@ -434,10 +435,21 @@ out of `npm run build`.
   `st. j` (Cannon), `st. b` (Charlotte Latin), `jr. e` (Providence Day), `jr. h` (Trinity):
   1 highlight each in en, fa and ar.
 - #2 (R2) minor, **fixed**: the audit's guillemet check is built from `format.ts`'s
-  `GUILLEMET_EDGE` too, so no pattern in it is copied.
+  `GUILLEMET_EDGE` too (and, after pass 3, its bidi-mark set from `BIDI_MARKS`), so no
+  pattern in it is copied.
 - #3 (R3) minor, **fixed**: the lost-link figures are stated as measured (ar across 12
   schools, plus Providence Day in fa) here and in `NOTES.md`, which now says "college and
   high-school links".
 - #4 (R4) minor, **fixed**: the Providence Day 428 is named as outbound `http` links.
 - #5 (R5) minor, **fixed** (memory, outside the repo): `browser-audit-scope-judgment.md` lists
   `audit:rtlpunct` with the other scoped audits.
+
+**Pass 3** (on the pass-2 fixes, `f39b479b..bc630aa7`): 2 found, 2 confirmed, 0 rejected,
+2 fixed, 0 declined. The reviewer re-ran the highlight check with two cases of its own
+(Charlotte Christian Summer `jr. s`, Providence Day Course Offerings `u.s. h`): 1/1/1 in
+en/fa/ar.
+
+- #1 (R1) minor, **fixed**: the audit still hand-copied the bidi-mark set (`MARKS` and a
+  trailing-whitespace strip); both are now built from `format.ts`'s `BIDI_MARKS`.
+- #2 (R2) minor, **fixed**: the Providence Day 428 is stated as excluding Latest News (439
+  with it, and those links follow the live feed).

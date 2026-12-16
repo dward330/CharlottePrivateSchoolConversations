@@ -117,6 +117,7 @@ if (!guillemetTail) {
   process.exit(2)
 }
 const PATTERNS = {
+  marks: live('BIDI_MARKS'),
   guillemet: `«([^»]*[A-Za-z][^»]*?)(${guillemetTail}+)»`,
   arabic: live('ARABIC_SCRIPT'),
   abbr: abbr.slice(0, -LOOKAHEAD.length),
@@ -139,7 +140,9 @@ const harvest = (rootSel = 'body') => page.evaluate(([P, rootSel]) => {
   const ARABIC = new RegExp(P.arabic)
   const ADDRESS = new RegExp(P.address)
   const LATIN = /[A-Za-z]/
-  const MARKS = /[\u200E\u200F\u2066-\u2069]/g
+  const MARKS = new RegExp(P.marks, 'g')
+  // The same set as a class body, for the trailing-whitespace strip below.
+  const TRAILING_WS = new RegExp(`[\\s${P.marks.slice(1, -1)}]+$`)
   const chainOf = (el) => {
     const chain = []
     while (el && chain.length < 4) {
@@ -239,7 +242,7 @@ const harvest = (rootSel = 'body') => page.evaluate(([P, rootSel]) => {
       if (!nodes.length) continue
       if (tail) {
         const t = nodes[nodes.length - 1]
-        const s = t.nodeValue.replace(/[\s\u200E\u200F\u2066-\u2069]+$/, '')
+        const s = t.nodeValue.replace(TRAILING_WS, '')
         const lastChar = lastAlnum(s)
         if (lastChar < s.length - 1 && lastChar >= 0) {
           const z = box(t, lastChar), p = box(t, s.length - 1)
