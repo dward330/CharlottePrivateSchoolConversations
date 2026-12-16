@@ -28,12 +28,17 @@ export const charlotteChristian: SportsProgram = {
     headline:
       '22 sports and more than 50 teams, with over 80% of students in grades 7–12 playing.',
     subhead:
-      'Forty-two state championships across seven different sports — a record concentrated heavily in baseball and football.',
+      'Forty-six state championships across seven different sports on the school’s own list — a record concentrated heavily in baseball and football.',
     stats: [
       { value: '22', label: 'sports for boys and girls' },
       { value: '50+', label: 'teams across V · JV · MS' },
       { value: '80%+', label: 'of grades 7–12 participate' },
-      { value: '42', label: 'state titles in 7 sports' },
+      // 46 = the Knights Accolades list, year by year (baseball 18, football 9,
+      // basketball 7, track 4, softball 3, cross country 3, dance 2). The same
+      // page's sentence says 42 and Mission & History says 44; neither was
+      // updated for the 2025 and 2026 titles (re-read 2026-12-16, plan
+      // addschoolglancecc).
+      { value: '46', label: 'state titles in 7 sports' },
     ],
     seasons: [
       {
@@ -193,7 +198,7 @@ export const charlotteChristian: SportsProgram = {
     seasonDetail: [
       {
         program: 'Baseball',
-        text: 'The 2026 NCISAA 4A championship over Metrolina Christian was the program’s 18th state title, and the school counts 42 team state crowns in all. Head coach Reid Fronk is a 2004 Charlotte Christian graduate who played in the Tampa Bay Rays organization.',
+        text: 'The 2026 NCISAA 4A championship over Metrolina Christian was the program’s 18th state title, and the school lists 46 team state titles in all. Head coach Reid Fronk is a 2004 Charlotte Christian graduate who played in the Tampa Bay Rays organization.',
       },
       {
         program: 'Football',

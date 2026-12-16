@@ -1045,7 +1045,9 @@ for (const s of STRUCTURED) {
     w('Providence Day, five figures: 68% of Upper School teachers with advanced degrees from College')
     w('Support, 73 countries of origin and the Global Studies Diploma\'s first year, 2007, from Global')
     w('Exposure, and the $55 million endowment goal and Charging Forward\'s more than $27.8 million')
-    w('from Financial Aid & Tuition).')
+    w('from Financial Aid & Tuition; for Charlotte Christian, three opening dates in History: the')
+    w('Center for Worship and Performing Arts\' Fall 2017 from The Arts, and the November 2022')
+    w('athletic complex and the Saleh Athletic Center from Sports).')
     w('Research bookkeeping goes in a card\'s `verify` list, dev server only.')
     w()
     // Every data point each school carries, read from the per-school files
