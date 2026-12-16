@@ -2373,7 +2373,11 @@ table.compare thead th.corner { z-index: 4; }
   box-shadow: 0 6px 12px -8px rgb(0 0 0 / 0.18);
 }
 .compare-pin-inner.on { visibility: visible; }
-.compare-pin-table { table-layout: fixed; min-width: 0; }
+/* `table.` is needed: a bare class (0,1,0) lost to `table.compare { min-width:
+   max-content }` (0,1,1). Chrome and Safari size a fixed-layout table's
+   max-content sanely, but Firefox makes it ~17.9 million px, which pushed every
+   school name in the pinned copy off-screen and left only the corner. */
+table.compare-pin-table { table-layout: fixed; min-width: 0; }
 table.compare-pin-table thead th { position: static; }   /* keep .corner's left-sticky only */
 .compare-pin-table .corner { position: sticky; inset-inline-start: 0; }
 /* Phones: a compact pinned row. The full header (40px badge + a name wrapping to
