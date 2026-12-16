@@ -44,7 +44,7 @@ carry both.
   `WORDED_VALUES`) promotes any `size|faculty|finances.cells[].value` with two letters in a
   row (`/[A-Za-z]{2}/`) to prose. So `None`, `15 acres`, `38,000 square feet`,
   `Age 2–grade 12` and the counties value reach the translators; `565`, `8:1`, `14`, `12`,
-  `184`, `30`, `920` and `$12,756,183` stay figures. Stat-tile values here are all figures.
+  `184`, `30` and `$12,756,183` stay figures. Stat-tile values here are all figures.
 - **Research record** (written 2026-12-16 by `/school-at-a-glance`, uncommitted):
   `source-material/school-at-a-glance/davidson-day/Davidson Day School - School at a Glance - Official Site Research.md`.
   Facts K1–K58 and sources S1–S31, every quote with its URL, *Stated two ways*, *Not found*,
@@ -113,10 +113,12 @@ carry both.
   never printed (it shares a sentence with the superseded 545).
 - **The Arts: "Fix it in this plan"** (user, 2026-12-16). See Step 8.
 - **Enrollment is 565** (S1, S17). The welcome letter's 545 is out of date; `verify` note.
-- **About 920 graduates prints as a cell, not a tile** (Claude's call, reported to the user
-  2026-12-16 without objection). It is a teacher's spoken, approximate figure on the school's
-  own news page, and the only one published. The tiles use the year founded and average class
-  size instead (the skill's fill-in order: founded year, then class size).
+- **No graduates or alumni count is printed** (user, 2026-12-16, during the build: "its
+  unclear what it is referring to and time period"). The only figure is a teacher's spoken,
+  approximate "920" at the March 2025 25th-anniversary celebration. It was first drafted as a
+  Students & Campus cell; it is removed, with no NOT STATED cell in its place, and a `verify`
+  note says not to add it back. The tiles use the year founded and average class size (the
+  skill's fill-in order: founded year, then class size).
 - **History's 2024 entry carries the 2A Wells Fargo Cup and seven titles** (Claude's call,
   same report). It matches the ledger and Sports, and is registered as a dependent.
 - **The typo in the 2024 slide ("champsionships") is not copied**: the entry paraphrases.
@@ -256,15 +258,17 @@ school's data points (2026-12-14), and decided the four open questions on 2026-1
      9. `pin` "Gateway Campus", `href` GATEWAY, `38,000 square feet`: "A second campus across the street at 131 Davidson Gateway Drive, expected in fall 2028. It will hold Upper School labs and the Diploma Distinctions program."
      10. `pin` "Where families live" `Mecklenburg and Iredell`: "Families come from towns in these two counties, from the Head of School’s welcome letter."
      11. `refresh` "Re-enrollment rate" notStated: "The school does not publish how many students return each year."
-     12. `globe` "Graduates" `920`: "About 920 graduates by March 2025, as a longtime teacher counted them at the school’s 25th-anniversary celebration."
+
+     (A twelfth cell, "Graduates" `920`, was removed at the user's request, 2026-12-16; see
+     *Decisions*.)
 
      Sources: ABOUT, PROFILE, COUNSELING, CAMPUSES, GATEWAY, ACADEMICS, EARLY_CHILDHOOD,
-     WELCOME, ANNIVERSARY.
+     WELCOME.
      `verify`:
      - "Enrollment: the About page and the 2026–27 profile say 565; the Head of School's welcome letter (not in the site's menus) says 545. The live page wins."
      - "Ratio: four live pages say 8:1; the 2026–27 profile prints “6:1 STUDENT-FACULTY RATIO” with no division named (user, 2026-12-16: 8:1 only)."
      - "Average class size 14 (About) and 12 (profile, Upper School) are different scopes, not a conflict."
-     - "Graduates: a second-grade teacher's “approximate number” at the March 2025 celebration (news page). No other alumni count is published."
+     - "No alumni or graduate count is carried (user, 2026-12-16). The only figure, a teacher's “approximate number” of 920 graduates at the March 2025 25th-anniversary celebration (news page), was removed as unclear in what it counts and over what period. Do not add it back."
      - "Upper School students (184) is also printed by College Support; the fifteen acres and 565 by Sports."
      - "Gateway Campus: S4 says “approximately 38,000 square feet”."
      If `Mecklenburg and Iredell` overflows its cell at 390 in Step 11, shorten the value to
@@ -359,7 +363,7 @@ school's data points (2026-12-14), and decided the four open questions on 2026-1
      `grep -n -i -E "acclaim|armour|jetton|yates|gordon|gateway|2007|2008|2011|three-peat|wells fargo" src/data/*/davidson-day.ts src/data/*Programs/davidson-day.ts`
      and confirm no rendered card dates it differently (expected: Sports agrees; The Arts
      agrees after Step 8).
-   - **Copy every figure char-for-char**: `565`, `184`, `8:1`, `14`, `12`, `30`, `920`,
+   - **Copy every figure char-for-char**: `565`, `184`, `8:1`, `14`, `12`, `30`,
      `15 acres`, `38,000 square feet`, `$12,756,183`, `2007–2008`, `2025–26`.
    - **Plain language** (grade 8–10). The plain-language hook runs on each edit; fix what it
      flags rather than allowlisting.
@@ -438,7 +442,7 @@ school's data points (2026-12-14), and decided the four open questions on 2026-1
     - The regenerated `.claude/docs/DATA-SCHEMA.md` must show Davidson Day in the area row of §1
       and a sixth column in every per-card table. It must also list the data points first carried
       here: Average class size (a figure, not NOT STATED), Average class size, Upper School;
-      Gateway Campus; Graduates; Teaching faculty, Upper School; Davidson Day Fund; the
+      Gateway Campus; Teaching faculty, Upper School; Davidson Day Fund; the
       Assistant division heads entry; Moving Forward, Together; Red, white and navy. If one is
       missing, fix `scripts/gen_data_schema.mjs`, never the doc.
     - `npm run check:cardlink`: card titles are shared chrome; run `-- --update` only if asked.
@@ -507,7 +511,7 @@ school) and `the-arts` (the changed venue strings).
 2. **Translate** the added units. Follow `.claude/docs/prose-translation-architecture.md` and
    the *School at a Glance* sections of `src/data/overlays/NOTES.md` (from ~line 3766, with the
    later schools' *added* paragraphs). Specific to this school:
-   - **Figures are char-for-char:** `565`, `184`, `8:1`, `14`, `12`, `30`, `920`,
+   - **Figures are char-for-char:** `565`, `184`, `8:1`, `14`, `12`, `30`,
      `$12,756,183`, `1999`, `2007–2008`, `2025–26`, `131`, `750`, `412`. For `15 acres`,
      `38,000 square feet`, `Age 2–grade 12` translate the words and keep the figure; never
      convert a unit (acres and square feet stay); never regroup (`check:sepdrift`).

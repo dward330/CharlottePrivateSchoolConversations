@@ -155,7 +155,8 @@ emails are not recorded.
 - **K22 — Graduates.** S27 (25th-anniversary celebration, Saturday, March 29th [2025]): a
   second-grade teacher said: "The number 920. That’s the number of – approximate number of –
   kids that we’ve got to see graduate Davidson Day." The school publishes no alumni count
-  elsewhere.
+  elsewhere. **Not printed** (user, 2026-12-16: unclear what it counts and over what
+  period).
 - **K23 — First graduating class.** S1 Fast Facts: "First Graduating Class 2009". S17: "In
   Spring 2009, Davidson Day School graduated its first class of 10 students." Slide 2009:
   "Davidson Day graduated its first senior class of ten students."
@@ -417,9 +418,15 @@ past 26 years, thousands of people … have chosen to support the students of Da
    "a dedicated space for performances and community gatherings"; Yates Gymnasium), English
    and nine locales.
 
-Taken on Claude's judgment and reported to the user without objection: the ~920 graduates
-(K22) print as a Students & Campus cell, not a tile; the 2024 History entry carries the 2A
-Wells Fargo Cup and seven titles (K52), which match the Cup ledger and Sports.
+Taken on Claude's judgment and reported to the user without objection: the 2024 History
+entry carries the 2A Wells Fargo Cup and seven titles (K52), which match the Cup ledger and
+Sports.
+
+5. **Graduates: removed** (user, 2026-12-16, at the English review: "its unclear what it is
+   referring to and time period"). The ~920 graduates (K22) had been drafted as a Students &
+   Campus cell on Claude's judgment. It is **not printed**: a teacher's spoken, approximate
+   figure that does not say what it counts or as of when. No alumni or graduate count is
+   carried for Davidson Day, and there is no NOT STATED cell for one. Do not add it back.
 
 ### Re-verification 2026-12-16 (/school-at-a-glance)
 

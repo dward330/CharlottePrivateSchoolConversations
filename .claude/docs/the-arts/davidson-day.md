@@ -1,5 +1,5 @@
 # Davidson Day School — The Arts
-> Distilled from 7 source document(s) in `source-material/the-arts/davidson-day/`. Auto-extracted full text, lightly cleaned. Rebuilt 2026-11-22.
+> Distilled from 7 source document(s) in `source-material/the-arts/davidson-day/`. Auto-extracted full text, lightly cleaned. Rebuilt 2026-12-16.
 **Documents:** Arts Redesign Deep Research, Blumey Verification 2026, Deep Research, Music and Band Web Check 2026, Performing Arts, Program Overview, Visual Arts
 
 
@@ -547,6 +547,26 @@ left out on purpose.
 
 2025: five finalists (Prince Charming, Cinderella, Prince Erudite, Snow White, Betany). This supersedes "no individual nomination was found" above.
 
+### Venue re-check 2026-12-16 (plan addschoolglancedd)
+
+Read in Claude in Chrome on 2026-12-16 (a same-origin fetch inside a davidsonday.org tab,
+parsed for text). The school's Our Campuses page now names its performance venue:
+
+- https://www.davidsonday.org/about/our-campuses — "Yates Gymnasium is home to Patriot
+ athletics, while Gordon Theater serves as a dedicated space for performances and community
+ gatherings."
+- The Our History page's 2008 image slide (https://www.davidsonday.org/about/our-history):
+ "Davidson Day's gym and auditorium opened for student use."
+- https://www.davidsonday.org/student-life/arts/performing-arts (HTTP 200) describes theater,
+ music and dance and says students perform "on stage", but names no venue and gives no
+ seat count or stage details.
+
+This supersedes "There is NO named arts facility or named performance venue published" under
+*Named arts facility — explicit finding* and item 1 of *Gaps / Could Not Verify*, and the
+first tour question's "No arts venue is named anywhere". The catalog photographs (a musical
+on a built set in a gymnasium, a keyboard recital in the art studio) are unchanged and still
+true. The Arts card now names Gordon Theater (user, 2026-12-16).
+
 
 ---
 
@@ -824,6 +844,8 @@ Student news: "Davidson Day Sophomore Wins International Journalism Award" (davi
 - https://www.blumenthalarts.org/news/detail/blumenthal-performing-arts-announces-2023-blumey-awards-nominees
 - https://www.davidsoncommunityplayers.org/shows/matilda-jr
 - https://www.davidsonday.org/about/news-media/news
+- https://www.davidsonday.org/about/our-campuses
+- https://www.davidsonday.org/about/our-history
 - https://www.davidsonday.org/news-detail?pk=931114
 - https://www.davidsonday.org/student-life/arts
 - https://www.davidsonday.org/student-life/arts/music-and-band

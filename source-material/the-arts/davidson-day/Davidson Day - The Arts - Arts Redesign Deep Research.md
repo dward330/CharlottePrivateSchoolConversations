@@ -535,3 +535,23 @@ left out on purpose.
 - https://www.blumenthalarts.org/assets/doc/2024-Blumey-All-Nominees-and-Finalists-c0f5a7ba22.pdf
 
 2025: five finalists (Prince Charming, Cinderella, Prince Erudite, Snow White, Betany). This supersedes "no individual nomination was found" above.
+
+### Venue re-check 2026-12-16 (plan addschoolglancedd)
+
+Read in Claude in Chrome on 2026-12-16 (a same-origin fetch inside a davidsonday.org tab,
+parsed for text). The school's Our Campuses page now names its performance venue:
+
+- https://www.davidsonday.org/about/our-campuses — "Yates Gymnasium is home to Patriot
+  athletics, while Gordon Theater serves as a dedicated space for performances and community
+  gatherings."
+- The Our History page's 2008 image slide (https://www.davidsonday.org/about/our-history):
+  "Davidson Day's gym and auditorium opened for student use."
+- https://www.davidsonday.org/student-life/arts/performing-arts (HTTP 200) describes theater,
+  music and dance and says students perform "on stage", but names no venue and gives no
+  seat count or stage details.
+
+This supersedes "There is NO named arts facility or named performance venue published" under
+*Named arts facility — explicit finding* and item 1 of *Gaps / Could Not Verify*, and the
+first tour question's "No arts venue is named anywhere". The catalog photographs (a musical
+on a built set in a gymnasium, a keyboard recital in the art studio) are unchanged and still
+true. The Arts card now names Gordon Theater (user, 2026-12-16).

@@ -32,8 +32,12 @@
 //     parent expecting a traditional ladder — but its honors ladder says plainly
 //     that the rungs above campus are unpublished.
 //
-//  4. No arts facility is named anywhere, and catalog photos suggest the musical
-//     is staged in a gymnasium and recitals inside the art studio. No photo slot
+//  4. The school's Our Campuses page now names Gordon Theater as "a dedicated
+//     space for performances and community gatherings" (read 2026-12-16, plan
+//     addschoolglancedd; earlier research found no venue named). Catalog photos
+//     still show a musical staged in a gymnasium and a recital inside the art
+//     studio. School at a Glance's History restates the 2008 gym and auditorium
+//     (today Yates Gymnasium and Gordon Theater). No photo slot
 //     is filled: the only real images available are full catalog PAGES on Issuu's
 //     CDN, not clean photographs, so the design's photo figures are omitted
 //     rather than filled with a page scan.
@@ -41,6 +45,7 @@
 import type { ArtsProgram } from '../artsProgram.ts'
 
 const DD_ARTS = 'https://www.davidsonday.org/student-life/arts'
+const DD_CAMPUSES = 'https://www.davidsonday.org/about/our-campuses'
 const DD_CATALOG =
   'https://issuu.com/davidsondayschool/docs/2026-2027_upper_school_course_catalog'
 const DD_PROFILE =
@@ -98,7 +103,7 @@ export const davidsonDay: ArtsProgram = {
       },
       {
         label: 'The performance venue',
-        text: 'No theater, auditorium or arts-center name is published anywhere for the Jetton Street campus. Two catalog photographs point toward shared, multi-use space. One shows a musical staged on a built set in what appears to be a gymnasium (a basketball net and gym wall are visible). The other shows a keyboard recital held inside the art studio itself. Treat "is there a real theater?" as an open tour question.',
+        text: 'The school names Gordon Theater as its space for performances and community events. Yates Gymnasium is the home of its sports teams. One catalog photo shows a musical on a built set in a gym, with a basketball net and gym wall in view. Another shows a keyboard recital in the art studio.',
       },
       {
         label: 'The art studio',
@@ -113,6 +118,7 @@ export const davidsonDay: ArtsProgram = {
       { label: 'davidsonday.org — Arts', url: DD_ARTS },
       { label: '2026-27 Upper School Course Catalog', url: DD_CATALOG },
       { label: 'School Profile 2026–27 (Short Play Showcase)', url: DD_PROFILE },
+      { label: 'davidsonday.org — Our Campuses', url: DD_CAMPUSES },
     ],
   },
 
@@ -139,7 +145,7 @@ export const davidsonDay: ArtsProgram = {
     whoRunsIt:
       'No theatre director, musical director or drama teacher is named in any source, and the catalog does not link courses to teachers. The missing names stand out, because the school earned a Best Overall Direction nomination in 2023. Blumenthal credits that nomination to the school, not to a person. The Theatre Performance Ensemble is a select company. New students must audition, most class time is rehearsal, and there are after-school calls before performances. There is NO stagecraft or technical theatre course in the 2026-27 catalog. The nearest offering, Film Studies & Production, is video editing, not stage tech. Students clearly build large, multi-level scenery, and a Davidson Day student once won a scholarship for non-performing theater work. So backstage work exists in some form. Whether it happens through a class, a club or a crew is unpublished.',
     venueNote:
-      'Where performances happen is genuinely unclear — no venue is named, and the available photographic evidence suggests a gymnasium for the musical and the art studio for recitals.',
+      'The school names Gordon Theater as its performance space. Catalog photographs also show a musical staged in a gymnasium and a recital in the art studio.',
     ledgerTitle: 'The Blumey ledger — every year found',
     ledger: [
       {
@@ -198,6 +204,7 @@ export const davidsonDay: ArtsProgram = {
         url: 'https://www.blumenthalarts.org/education/student-programs/scholarships/gordon-hay-scholarship',
       },
       { label: '2026-27 Upper School Course Catalog', url: DD_CATALOG },
+      { label: 'davidsonday.org — Our Campuses', url: DD_CAMPUSES },
     ],
   },
 
@@ -334,7 +341,7 @@ export const davidsonDay: ArtsProgram = {
       },
     ],
     ask: [
-      'Where do performances actually happen? No arts venue is named anywhere, and catalog photos appear to show a musical staged in the gym and a recital inside the art studio. Ask to stand in the space — is there a dedicated theater with fixed seating, stage lighting and a booth? What is the seat count?',
+      'Ask to see Gordon Theater. How many seats does it have, and does it have stage lighting and a booth? Which shows are staged there and which in the gym?',
       'Who teaches the arts, and who directed Big Fish — and are they returning? Not one arts faculty name is published, and in a program this small one departure changes everything.',
       'Is there any concert band, orchestra or chorus, in any division at any level? The Upper School catalog shows only Contemporary Ensemble. If my child plays violin or flute, or sings classically, what do they join in grades 9–12?',
       'Who builds the sets, and is there any tech-theater pathway? The productions involve substantial constructed scenery and a student once won a scholarship for non-performing theater work, yet there is no stagecraft course.',
