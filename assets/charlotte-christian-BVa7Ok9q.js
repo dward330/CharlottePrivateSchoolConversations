@@ -944,7 +944,23 @@ groundbreaking, and **two confirmed Gatorade POY winners**.`},{subtopic:`1. Spor
  https://www.charlottechristian.com/athletics/knights-accolades
 - Head of School **Barry Giller is president of the NCISAA Board of Directors**.
  https://www.charlottechristian.com/about/leadership
-- Full season/level catalog: https://www.charlottechristian.com/athletics/teams`},{subtopic:`2. Winning Record — 42 state titles in seven sports`,source_file:null,preview:`The school says "42 team state crowns in seven different sports". The years it lists beneath that sentence total 46, as the table below shows. | Sport | Titles | Most recent | |---|---|---| | Baseball | 18 | 2026 | | Football | 9 | 2020 | | Basketball | 7 | B 2001 · G 2004 | | Track & Field | 4 | B 2025 | | Softball |…`,text:`The school says "42 team state crowns in seven different sports". The years it lists beneath that sentence total 46, as the table below shows.
+- Full season/level catalog: https://www.charlottechristian.com/athletics/teams`},{subtopic:`2. Winning Record — 42 state titles in seven sports`,source_file:null,preview:'The school says "42 team state crowns in seven different sports". The years it lists beneath that sentence total 46, as the table below shows. Re-read 2026-12-16 (plan `addschoolglancecc`), in Claude in Chrome. The live Knights Accolades page (https://www.charlottechristian.com/athletics/knights-accolades) still…',text:`The school says "42 team state crowns in seven different sports". The years it lists beneath that sentence total 46, as the table below shows.
+
+**Re-read 2026-12-16 (plan \`addschoolglancecc\`), in Claude in Chrome.** The live Knights
+Accolades page (https://www.charlottechristian.com/athletics/knights-accolades) still reads:
+"The school has compiled 42 team state crowns in seven different sports. … Below is a complete
+list of state championship teams", and its list still totals **46**: Baseball (Boys) 1991,
+1999, 2000, 2002, 2003, 2004, 2005, 2006, 2007, 2009, 2012, 2013, 2014, 2015, 2019, 2021, 2022,
+2026 (18) · Basketball Boys 1992, 1997, 2001; Girls 2000, 2002, 2003, 2004 (7) · Cross Country
+Girls 1990, 1991, 1993 (3) · Dance Girls 2015, 2016 (2) · Football Boys 1992, 2008, 2012, 2013,
+2014, 2017, 2018, 2019, 2020 (9) · Softball Girls 2021, 2022, 2025 (3) · Track and Field Boys
+2001, 2025; Girls 2001, 2002 (4). A third school figure is on Mission & History
+(https://www.charlottechristian.com/about/mission-history): "has earned 44 team state athletic
+championships". So the school states 42 and 44, and itemizes 46. The list includes the 2025
+softball and track titles and the 2026 baseball title, so it is the most recently updated of
+the three. Neither sentence matches the list, and adding those three titles to either does
+not reach 46 (45 and 47), so their counts are not just a missed update. Recommendation in
+plan \`addschoolglancecc\`: print the school's itemized 46, attributed to its list.
 
 | Sport | Titles | Most recent |
 |---|---|---|
@@ -1027,9 +1043,9 @@ https://www.highschoolot.com/story/every-nc-gatorade-player-of-the-year-all-spor
 - Legacy: **Jason Estep** (football 2007–2022) — **138–42, 8 state titles**, 96 college
  athletes; **the stadium field is now Estep Field**. **Greg Simmons** built the 17-title
  baseball dynasty and died January 2023; the baseball field bears his name.
- https://www.thecharlotteweekly.com/southcltweekly/charlotte-christian-to-name-football-field-after-former-coach/article_bdab2408-a6c3-11ef-b59a-67b14218a3fb.html`},{subtopic:`6. Facilities & Athlete Care`,source_file:null,preview:`| Venue | Specs | |---|---| | Saleh Athletic Center | 53,000+ sq ft, groundbreaking Nov 12, 2025 — gym, performance center, wrestling room, Hall of Honor | | Estep Field | stadium field, renamed 2025; synthetic turf and track resurfaced 2015 | | Lamb/Johnson Gymnasium | the gym where Stephen Curry played; his No. 20…`,text:`| Venue | Specs |
+ https://www.thecharlotteweekly.com/southcltweekly/charlotte-christian-to-name-football-field-after-former-coach/article_bdab2408-a6c3-11ef-b59a-67b14218a3fb.html`},{subtopic:`6. Facilities & Athlete Care`,source_file:null,preview:`| Venue | Specs | |---|---| | Saleh Athletic Center | 53,000+ sq ft, groundbreaking Nov 12, 2025 — gym, performance center, wrestling room, Hall of Honor; gym seating over 1,100 (Capital Giving page) | | Estep Field | stadium field, renamed 2025; synthetic turf and track resurfaced 2015 | | Lamb/Johnson Gymnasium |…`,text:`| Venue | Specs |
 |---|---|
-| **Saleh Athletic Center** | **53,000+ sq ft**, groundbreaking **Nov 12, 2025** — gym, performance center, wrestling room, Hall of Honor |
+| **Saleh Athletic Center** | **53,000+ sq ft**, groundbreaking **Nov 12, 2025** — gym, performance center, wrestling room, Hall of Honor; gym seating **over 1,100** (Capital Giving page) |
 | Estep Field | stadium field, renamed 2025; synthetic turf and track resurfaced 2015 |
 | Lamb/Johnson Gymnasium | **the gym where Stephen Curry played**; his No. 20 on the north wall |
 | Guy Gymnasium | 2012 expansion, **2,400 sq ft** added, double-court |
@@ -1040,6 +1056,7 @@ https://www.highschoolot.com/story/every-nc-gatorade-player-of-the-year-all-spor
 | CCS Swim Center · Greg Simmons Baseball Field · Softball Field · Hitting & Pitching Facility | on campus |
 
 https://www.charlottechristian.com/athletics/athletic-facilities ·
+https://www.charlottechristian.com/support-christian/capital-giving ·
 https://www.wcnc.com/article/news/education/charlotte-christian-new-athletic-center-in-november/275-6a07c866-093e-450d-9470-8e09ff33da03
 
 ### Photos used in the app
@@ -1074,10 +1091,11 @@ here. But **no named Charlotte Christian NIL deal is publicly disclosed**.
 
 The school's national profile is **alumni-driven — Stephen Curry above all** — which the app
 carries on card 1d. **Card 1g is omitted** rather than implying a current national team
-standing the evidence does not support.`},{subtopic:`GAPS / UNCONFIRMED`,source_file:null,preview:`- Class of 2026 commitments are unpublished; all pipeline figures are floors. - Season records for 2023-24 across baseball, softball, girls basketball and track not surfaced. - Head coaches for ~15 sports are not published by the school. - Seating capacities not published for Estep Field, Lamb/Johnson or Guy Gym. -…`,text:`- Class of 2026 commitments are unpublished; all pipeline figures are floors.
+standing the evidence does not support.`},{subtopic:`GAPS / UNCONFIRMED`,source_file:null,preview:`- Class of 2026 commitments are unpublished; all pipeline figures are floors. - Season records for 2023-24 across baseball, softball, girls basketball and track not surfaced. - Head coaches for ~15 sports are not published by the school. - Seating capacities not published for Estep Field, Lamb/Johnson or Guy Gym. The…`,text:`- Class of 2026 commitments are unpublished; all pipeline figures are floors.
 - Season records for 2023-24 across baseball, softball, girls basketball and track not surfaced.
 - Head coaches for ~15 sports are not published by the school.
-- Seating capacities not published for Estep Field, Lamb/Johnson or Guy Gym.
+- Seating capacities not published for Estep Field, Lamb/Johnson or Guy Gym. The Saleh
+ Athletic Center gym is the one venue with a published figure (over 1,100, Capital Giving).
 - Saleh Athletic Center cost and completion date could not be extracted (sources rate-limited).
 - Matt Carroll is listed as a boys basketball assistant on MaxPreps; whether this is the
  former NBA guard is unverified.

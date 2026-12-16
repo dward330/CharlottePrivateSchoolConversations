@@ -92,7 +92,31 @@ plan (harmonize the "Where Graduates Go" window to a 2023 floor).
 
 2. **No Class of 2026 acceptance list exists.** The school's current graduating-class document
  is "Celebrating the Class of 2025"; the Class of 2026 has not been published as a graduating
- class. No Class of 2026 acceptance list is available — the window cannot be extended forward.`},{subtopic:`Decision`,source_file:null,preview:"No window change. Christian stays `2023–2025`. The `colleges` array, `buckets`, `stats`, `collegesTotal` and `metricValues.ts` rows are unchanged. The existing `caveat` already explains this is a three-year acceptance list (asterisk = Class of 2025 enrollment only) and reads correctly under the harmonized framing.…",text:"**No window change.** Christian stays `2023–2025`. The `colleges` array, `buckets`, `stats`,\n`collegesTotal` and `metricValues.ts` rows are unchanged. The existing `caveat` already\nexplains this is a three-year acceptance list (asterisk = Class of 2025 enrollment only) and\nreads correctly under the harmonized framing. This school required verification only, per the\nplan."},{subtopic:`Note carried to PR body (out of scope here)`,source_file:null,preview:"Charlotte Christian's `collegeSupportPrograms/charlotte-christian.ts` `year` field is one of the seven known English strings that ship untranslated in all non-English locales (documented in CLAUDE.md). This plan does not widen `i18n_fields.mjs`, and adds no new prose to that skipped field path. Recorded so it is not…",text:"Charlotte Christian's `collegeSupportPrograms/charlotte-christian.ts` `year` field is one of\nthe seven known English strings that ship untranslated in all non-English locales (documented\nin CLAUDE.md). This plan does **not** widen `i18n_fields.mjs`, and adds no new prose to that\nskipped field path. Recorded so it is not re-discovered as a new bug.\n\n---"},{subtopic:`Application Support`,source_file:`Charlotte Christian - College Support - Application Support.pdf`,preview:`CHARLOTTE CHRISTIAN 4 · Application Support College Support Analysis SEGMENT 4 OF 7 Hands-On Support: The Application Itself Essays, letters, review, scholarships, financial-aid navigation, and internship experience. Essays and the Writing Center During senior year, college counselors “walk alongside” students as they…`,text:`CHARLOTTE CHRISTIAN
+ class. No Class of 2026 acceptance list is available — the window cannot be extended forward.
+
+3. **Update, 2026-12-16 (plan \`addschoolglancecc\`): the Class of 2026 document is now
+ published, and the school's pages give two scholarship totals for that class.** Read in
+ Claude in Chrome (the site challenges scripted fetches); the PDF with \`pdftotext -layout\`.
+ - **"Celebrating Seniors 2026"** (8 pages, created 2026-06-05), linked from the live
+ College Counseling page and the Upper School page:
+ https://resources.finalsite.net/images/v1780683834/charlotte/rq9d9rffc8nnpwdia6gn/CelebratingSeniors2026.pdf
+ — "**$3,164,588** in College and University Scholarships (through 5/18/26)". (The
+ document lists graduates by name; none is recorded here.)
+ - **Upper School page** (https://www.charlottechristian.com/academics/upper-school): "The
+ senior class of 2026 was awarded more than $3 million in scholarships and awards."
+ - **2026–27 profile**: "Over $3 million in scholarships offered to the class of 2026 based on
+ outstanding academic achievement."
+ - **Admissions FAQs** (https://www.charlottechristian.com/admissions/faqs): "The senior class
+ of 2026 was awarded more than $6.4 million in scholarships and awards."
+ - **Diagnosis:** the FAQ's $6.4 million is the **Class of 2025** total ("Celebrating the Class
+ of 2025": "$6,400,00 in College and University Scholarships (through 5/19/25)", recorded in
+ \`Charlotte Christian - College Support - Redesign Research 2026.md\`) with the class year
+ changed and the figure not. Three school sources, one of them a dated document for that
+ class, agree on about $3 million for 2026. The app's two lines are both right as written
+ ("Over $3M … Class of 2026", "$6.4M … Class of 2025"). The exact 2026 figure is now
+ $3,164,588.
+ - The Class of 2026 acceptance list is **not** in this document (it lists honors and
+ graduates, not colleges by acceptance). The window decision above is unchanged.`},{subtopic:`Decision`,source_file:null,preview:"No window change. Christian stays `2023–2025`. The `colleges` array, `buckets`, `stats`, `collegesTotal` and `metricValues.ts` rows are unchanged. The existing `caveat` already explains this is a three-year acceptance list (asterisk = Class of 2025 enrollment only) and reads correctly under the harmonized framing.…",text:"**No window change.** Christian stays `2023–2025`. The `colleges` array, `buckets`, `stats`,\n`collegesTotal` and `metricValues.ts` rows are unchanged. The existing `caveat` already\nexplains this is a three-year acceptance list (asterisk = Class of 2025 enrollment only) and\nreads correctly under the harmonized framing. This school required verification only, per the\nplan."},{subtopic:`Note carried to PR body (out of scope here)`,source_file:null,preview:"Charlotte Christian's `collegeSupportPrograms/charlotte-christian.ts` `year` field is one of the seven known English strings that ship untranslated in all non-English locales (documented in CLAUDE.md). This plan does not widen `i18n_fields.mjs`, and adds no new prose to that skipped field path. Recorded so it is not…",text:"Charlotte Christian's `collegeSupportPrograms/charlotte-christian.ts` `year` field is one of\nthe seven known English strings that ship untranslated in all non-English locales (documented\nin CLAUDE.md). This plan does **not** widen `i18n_fields.mjs`, and adds no new prose to that\nskipped field path. Recorded so it is not re-discovered as a new bug.\n\n---"},{subtopic:`Application Support`,source_file:`Charlotte Christian - College Support - Application Support.pdf`,preview:`CHARLOTTE CHRISTIAN 4 · Application Support College Support Analysis SEGMENT 4 OF 7 Hands-On Support: The Application Itself Essays, letters, review, scholarships, financial-aid navigation, and internship experience. Essays and the Writing Center During senior year, college counselors “walk alongside” students as they…`,text:`CHARLOTTE CHRISTIAN
 4 · Application Support
 College Support Analysis
 SEGMENT 4 OF 7
