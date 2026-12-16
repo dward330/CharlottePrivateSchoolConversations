@@ -955,3 +955,15 @@ left out on purpose.
 - https://www.blumenthalarts.org/assets/doc/2024-Blumey-All-Nominees-and-Finalists-c0f5a7ba22.pdf
 
 2026, Mean Girls School Edition: five finalists and no nominee.
+
+### Re-verification 2026-12-16 (Krista Johns's title)
+
+Read in Claude in Chrome on 2026-12-16.
+- https://www.cannonschool.org/about/leadership-and-boards (HTTP 200): the Leadership Team
+  lists "Krista Johns Director of Arts". This is her current title.
+- https://www.cannonschool.org/artistic-visionaries (live): "Mrs. Johns, who began at Cannon as
+  the Lower School Art Teacher in 2007 and, in 2022, accepted the position of Visual Art
+  Director." The story also says "Throughout her 16 years at Cannon", so it dates from about
+  2023. The 2022 date belongs to the Visual Art Director role.
+- The Arts card now gives her current title and keeps 2022 with the Visual Art Director role.
+  School at a Glance prints the same current title.
