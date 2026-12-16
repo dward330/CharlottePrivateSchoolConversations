@@ -335,3 +335,87 @@ Single-phase: it adds no user-facing text.
 
 - Should `check:bidi` join `npm run build`? It is fast and Node-only. **Default:** leave it
   out, as it is today. Mention it in the report as a suggestion.
+
+## Implementation notes
+
+Built 2026-12-16 on `fix/rtlpunct`. Open question applied at its default: `check:bidi` stays
+out of `npm run build`.
+
+### Deviations from the plan
+
+- **Guillemets joined shapes C and B.** The plan excluded `«…»` unless the census found them
+  misdrawn. The first census found 11 Latin-content guillemet spans in fa with inner
+  punctuation drawn on the far side (`«SOLD OUT!»`, `«A minimum of 20 hours … grade level.»`).
+  So shape C isolates a guillemet span **only when punctuation sits at its inner edge**
+  (`GUILLEMET_EDGE`): a plain `«Blue»` already mirrors correctly and stays byte-identical.
+  A whole-English string wrapped in guillemets (`«Registration for 2026-2027 is now full.»`)
+  has no Arabic letter, so C never runs on it; `«` joined shape B's leading class and `»` its
+  trailing class for that case.
+- **Shape C skips a span holding a URL or an email** (`ADDRESS`), the same guard as A and B,
+  because an autolink would take the PDI into its href.
+- **`check:bidi` runs the live function, not a copy.** It copies the regexes (Section 0
+  asserts each equals `format.ts`'s) but reads `tokenAt()` and `keepLatinPunctuation()` out of
+  `format.ts`, strips their type annotations and runs them. Only the regexes can drift, and
+  Section 0 catches that.
+- **`audit:rtlpunct` reads its patterns from `format.ts` at startup** rather than copying them
+  (review pass 1, R3). Each mark is compared with the letter or digit beside it **on the same
+  line**: the first run reported a wrapped quote whose closing mark sat on the line below.
+- **`stripBidiMarks()` was added to `format.ts`** and used where a rendered string is a lookup
+  key or a search target (review pass 1, R1; below).
+
+### Step results
+
+- **Step 1 overlay re-scan.** Every abbreviation-shaped token ending in `.` before Farsi or
+  Arabic text was either covered (fa 229: `p.m.` 162, `a.m.` 47, `Jr.` 6, `D.C.` 5, …; ar 89)
+  or a full word or acronym before the RTL sentence's own full stop (`School.`, `AP.`,
+  `honors.`, `II.`). Two looked like abbreviations and are not: `5:00 pm.` and `Love INC.`,
+  where the period ends the Farsi sentence. Nothing was added to the list.
+- **Step 3 negative tests** (both files restored and confirmed with `cmp` each time):
+  (a) `ABBREVIATION_PERIOD` changed in `format.ts` only: exit 1, only
+  `BAD mirror matches ABBREVIATION_PERIOD in src/lib/format.ts` printed.
+  (b) changed in both copies: exit 1, exactly the three abbreviation-in-Arabic-script rows
+  (`Jr. in Farsi`, `a.m. and p.m.`, `D.C.`). The whole-English `Jr.`/`p.m.` rows still pass,
+  correctly, because shape B adds the same trailing LRM.
+  (c) the pass-A statement deleted from the live function body: the same three rows.
+  (d) `isolateFigures()` no longer calling it: only `BAD isolateFigures() ends in
+  keepLatinPunctuation()`.
+- **Step 4/5 census.** A control build with the fix switched off found **495 misdrawn marks
+  across 87 render sites in fa**, all three shapes. With the fix, one render site was left: the
+  topic stat-tile label in `SchoolDetail.tsx` (`“Ivy Plus”`, 22 in fa, 33 in ar), which printed
+  `vm.label` raw. It now goes through `isolateFigures()` (labels hold no money). Final full
+  sweep: 0 in fa and 0 in ar.
+- **Step 6 string comparisons.** Literal comparisons were clean: no `===`/`includes`/
+  `startsWith` against a literal in a changed shape (`GAP_VALUES`, `dayLabel()` slugs, `'All'`,
+  `minutesOf`, `linkName()`, the alias maps); `prose.ts` parses `src/content`, which the leaf
+  transform never touches; `localizeUnits()`'s `/wk.` is outside pass A (lookbehind on `/`).
+  **What the grep missed was keyed lookups** (review pass 1, R1): a rendered name used as a map
+  key. See the review section.
+- **Verification.** `check:bidi` passes; `tsc -b` clean; `npm run build` passes. Real Chrome,
+  glyph order, fa and ar: `FrankR.Thies,Jr.`, `EdwardJ.Fox,Jr.`, `ArchN.McIntosh,Jr.`
+  (Latin History), `RonaldE.Eliasek,Jr.` (Country Day), `“LakeNormalHighSchool”` (Trinity
+  High School Placement), `4 p.m.` reads right to left with its period on `p.m.`. en and es
+  pages (Latin, Prep, Christian, Cannon) carry 0 LRM, LRI or PDI. No `href` holds a mark in
+  fa or ar (448 on Latin, 137 on Prep). `audit:daterender` and `audit:mobile` in fa and ar,
+  default scope (both widened to the full sweep by themselves): clean. Copying
+  `Frank R. Thies, Jr.` from a fa page copies an invisible LRM with it; accepted, not stripped.
+
+### Adversarial review 2026-12-16
+
+**Pass 1** (commit reviewed `9ec6e7b9`): 4 found, 4 confirmed, 0 rejected, 4 fixed, 0 declined.
+
+- #1 (R1) must-fix, **fixed**: the LRM after `St.`, `Jr.`, `A.C.` or a whole-English name's
+  last `.` sat inside names used as lookup keys, so fa/ar lost 31 college and high-school links
+  and 25 rank labels across 13 schools, and 5 Trinity placement notes; name search missed too.
+  `normName()` (`collegeRankings.ts`, shared by rankings, `collegeUrls.ts`, `highSchools.ts`
+  and memberships) now strips the bidi marks; the High School Placement notes lookup and the
+  six search filters (High School Placement, College Support, Sports roster, Course Offerings,
+  After School, Summer) compare `stripBidiMarks()` text; the High School Placement highlighter
+  matches with marks allowed between characters. Verified: all 26 fa/ar school pages match a
+  fix-off control build exactly (every link href, every element-class count); Providence Day
+  fa/ar back to 428 links; a `St.` search on Trinity finds 6 names, 6 highlights, 5 notes in
+  en, fa and ar alike.
+- #2 (R2) should-fix, **fixed**: this Implementation notes section.
+- #3 (R3) minor, **fixed**: the audit reads its patterns from `format.ts`.
+- #4 (R4) minor, **fixed**: `audit:rtlpunct` added to the two `CLAUDE.md` audit lists.
+- Not a finding: a Covenant Day ar heading the reviewer could not attribute; its text holds
+  none of the three shapes.

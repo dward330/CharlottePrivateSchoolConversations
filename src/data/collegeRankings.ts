@@ -473,6 +473,10 @@ export const COLLEGE_RANKINGS: Record<string, string> = {
  */
 export function normName(s: string): string {
   return s
+    // Render-time bidi marks: in fa and ar the leaf transform puts an LRM after
+    // "St." and "Jr." (format.ts keepLatinPunctuation(), plan rtlpunct), and the
+    // lookup must still find "St. Olaf". Same set as format.ts stripBidiMarks().
+    .replace(/[\u200E\u200F\u2066-\u2069]/g, '')
     .toLowerCase()
     .replace(/['’]/g, '')
     .replace(/\band\b/g, '&')

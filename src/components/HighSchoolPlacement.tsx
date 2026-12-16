@@ -35,7 +35,7 @@
 
 import { useEffect, useMemo, useRef, useState } from 'react'
 import { useTranslation } from 'react-i18next'
-import { localizeMoneyText } from '../lib/format.ts'
+import { localizeMoneyText, stripBidiMarks } from '../lib/format.ts'
 import { visibleFlags } from '../lib/toVerify.ts'
 import type {
   CsFlag,
@@ -219,18 +219,23 @@ function Stats({ stats }: { stats: HspStat[] }) {
  */
 function Marked({ text, query }: { text: string; query: string }) {
   if (!query) return <>{text}</>
-  const needle = query.toLowerCase()
-  const hay = text.toLowerCase()
+  /* In fa and ar a name can hold render-time bidi marks ("St.<LRM> Olaf"), so
+     the query matches with any of them between its characters (plan rtlpunct). */
+  const needle = new RegExp(
+    [...query].map((ch) => ch.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')).join('[\u200E\u200F\u2066-\u2069]*'),
+    'gi',
+  )
   const out: React.ReactNode[] = []
   let i = 0
-  for (let at = hay.indexOf(needle); at !== -1; at = hay.indexOf(needle, i)) {
+  for (const m of text.matchAll(needle)) {
+    const at = m.index
     if (at > i) out.push(text.slice(i, at))
     out.push(
       <mark key={at} className="hsp-mark">
-        {text.slice(at, at + query.length)}
+        {m[0]}
       </mark>,
     )
-    i = at + query.length
+    i = at + m[0].length
   }
   if (i < text.length) out.push(text.slice(i))
   return <>{out}</>
@@ -667,7 +672,7 @@ export function DestinationsBody({
       .filter((c) => filter === ALL || c.key === filter)
       .map((c) =>
         needle
-          ? { ...c, schools: c.schools.filter((s) => s.name.toLowerCase().includes(needle)) }
+          ? { ...c, schools: c.schools.filter((s) => stripBidiMarks(s.name).toLowerCase().includes(needle)) }
           : c,
       )
       .filter((c) => c.schools.length > 0)
@@ -857,13 +862,13 @@ function CategoryBlock({
           counts ? (
             <div key={s.name} className="hsp-count-row">
               <span className="hsp-count">{counts.get(s.name)}</span>
-              <DestinationChip dest={s} note={cat.notes?.[s.name]} query={query} />
+              <DestinationChip dest={s} note={cat.notes?.[stripBidiMarks(s.name)]} query={query} />
             </div>
           ) : (
             <DestinationChip
               key={s.name}
               dest={s}
-              note={cat.notes?.[s.name]}
+              note={cat.notes?.[stripBidiMarks(s.name)]}
               query={query}
             />
           ),

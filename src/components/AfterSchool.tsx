@@ -25,7 +25,7 @@
 // school publishes nothing at all the card says so in a PUBLICATION GAP flag.
 
 import { useMemo, useState } from 'react'
-import { money, localizeMoneyText } from '../lib/format.ts'
+import { money, localizeMoneyText, stripBidiMarks } from '../lib/format.ts'
 import { visibleFlags } from '../lib/toVerify.ts'
 import { useTranslation } from 'react-i18next'
 import { SourceRow } from './SourceRow.tsx'
@@ -615,8 +615,8 @@ function EnrichmentCatalog({ data }: { data: DayInside }) {
       const gradeOk = grade === 'All' || c.grades.includes(grade)
       const qOk =
         q === '' ||
-        c.name.toLowerCase().includes(q) ||
-        c.desc.toLowerCase().includes(q)
+        stripBidiMarks(c.name).toLowerCase().includes(q) ||
+        stripBidiMarks(c.desc).toLowerCase().includes(q)
       return dayOk && gradeOk && qOk
     })
   }, [data.classes, day, grade, query])

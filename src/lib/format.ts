@@ -173,6 +173,21 @@ const LEADING_NEUTRAL =
 const ADDRESS =
   /:\/\/|www\.|@/
 
+/** Every bidi mark the render layer adds (LRM, RLM, LRI, RLI, FSI, PDI). */
+const BIDI_MARKS =
+  /[\u200E\u200F\u2066-\u2069]/g
+
+/**
+ * `text` without its render-time bidi marks, for matching rather than display.
+ * In fa and ar the leaf transform puts marks inside data strings ("St.<LRM> Louis"
+ * after keepLatinPunctuation()), so a search box or a name-keyed lookup must compare
+ * the text, not the marks. collegeRankings.ts's normName() strips the same set
+ * itself, because that module must stay loadable under plain Node.
+ */
+export function stripBidiMarks(text: string): string {
+  return text.replace(BIDI_MARKS, '')
+}
+
 /** The whitespace-delimited token that holds position `at` in `text`. */
 function tokenAt(text: string, at: number): string {
   const start = text.slice(0, at).search(/\S*$/)

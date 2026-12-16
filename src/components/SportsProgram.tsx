@@ -12,7 +12,7 @@
 // silently guessed at.
 
 import { useEffect, useMemo, useRef, useState } from 'react'
-import { number, winPct, localizeMoneyText, isolateFigures, keepSeasonsWhole } from '../lib/format.ts'
+import { number, winPct, localizeMoneyText, isolateFigures, keepSeasonsWhole, stripBidiMarks } from '../lib/format.ts'
 import { SHOW_TO_VERIFY } from '../lib/toVerify.ts'
 import type { PipelineCounts } from '../lib/pipeline.ts'
 import { assetUrl } from '../lib/asset.ts'
@@ -892,7 +892,7 @@ export function CollegePipelineBody({
         .filter((r) => {
           if (filter === 'p4' && r.level !== 'P4') return false
           if (filter === 'd1' && r.level !== 'P4' && r.level !== 'D1') return false
-          if (q && ![r.name, r.sport, r.college, r.conf].some((t) => t.toLowerCase().includes(q)))
+          if (q && ![r.name, r.sport, r.college, r.conf].some((t) => stripBidiMarks(t).toLowerCase().includes(q)))
             return false
           return true
         })

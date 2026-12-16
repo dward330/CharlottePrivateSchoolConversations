@@ -24,7 +24,7 @@ import { useEffect, useMemo, useRef, useState } from 'react'
 import type { Course, Division } from '../data/courseOfferings.ts'
 import { useTranslation } from 'react-i18next'
 import { SourceRowRaw } from './SourceRow.tsx'
-import { localizeMoneyText } from '../lib/format.ts'
+import { localizeMoneyText, stripBidiMarks } from '../lib/format.ts'
 
 /** AP, Post-AP, and IB read as the advanced track and take the filled tag. */
 function isAdvancedTag(tag: string): boolean {
@@ -152,8 +152,8 @@ export function CourseOfferingsBody({ division }: { division: Division }) {
   const shown = q
     ? base.filter(
         (c) =>
-          c.title.toLowerCase().includes(needle) ||
-          c.description.toLowerCase().includes(needle),
+          stripBidiMarks(c.title).toLowerCase().includes(needle) ||
+          stripBidiMarks(c.description).toLowerCase().includes(needle),
       )
     : base
 

@@ -28,8 +28,8 @@
  *      right of the text (the guillemets themselves mirror correctly either way).
  * Each mark is compared with the letter or digit next to it ON THE SAME LINE: a
  * long quote wraps, and a glyph on the line above says nothing.
- * The patterns are format.ts's, copied (format.ts cannot be imported under Node);
- * check:bidi holds its own copy to format.ts.
+ * The patterns are read out of format.ts at startup, never copied, so the audit
+ * cannot drift from the function it checks.
  *
  * A "paragraph" for shape B is the text's nearest ancestor that is not a plain
  * inline (a block, a table cell, an inline-block chip, a flex item), because that is
@@ -89,13 +89,33 @@ try {
   process.exit(2)
 }
 
-// Copied from keepLatinPunctuation() in src/lib/format.ts, without the "not yet
+// Read from src/lib/format.ts at startup, never copied, so the audit measures exactly
+// the shapes keepLatinPunctuation() fixes. format.ts cannot be imported under Node
+// (it pulls in i18n.ts), so each `const NAME =\n  /source/flags` is parsed out of it,
+// the way check:bidi's Section 0 does. The abbreviation pattern loses its "not yet
 // followed by an LRM" lookahead: here a fixed period is MEASURED, not skipped.
+const FORMAT_SRC = readFileSync(join(ROOT, 'src/lib/format.ts'), 'utf8')
+const live = (name) => {
+  const m = FORMAT_SRC.match(new RegExp(`\\nconst ${name} =\\n\\s*\\/(.*)\\/[a-z]*\\n`))
+  if (!m) {
+    console.error(`✗ could not read ${name} from src/lib/format.ts`)
+    process.exit(2)
+  }
+  return m[1]
+}
+const LOOKAHEAD = '(?!' + String.fromCharCode(92) + 'u200E)'
+const abbr = live('ABBREVIATION_PERIOD')
+if (!abbr.endsWith(LOOKAHEAD)) {
+  console.error('✗ ABBREVIATION_PERIOD in src/lib/format.ts no longer ends in its LRM lookahead; update this audit')
+  process.exit(2)
+}
 const PATTERNS = {
-  arabic: '[\\u0600-\\u06FF\\u0750-\\u077F\\uFB50-\\uFDFF\\uFE70-\\uFEFF]',
-  abbr: '(?<![A-Za-z0-9.@/_-])(?:Jr|Sr|St|Dr|Mr|Mrs|Ms|Blvd|Ave|Rd|Inc|Co|Ltd|Mt|Assoc|Prof|Rev|vs|etc|wk|lbs?|(?:[A-Za-z]{1,2}\\.)+[A-Za-z]{1,2})\\.',
-  quote: '"[^"]*"|“[^”]*”',
-  address: ':\\/\\/|www\\.|@',
+  arabic: live('ARABIC_SCRIPT'),
+  abbr: abbr.slice(0, -LOOKAHEAD.length),
+  quote: live('QUOTED_SPAN'),
+  address: live('ADDRESS'),
+  trailing: live('TRAILING_NEUTRALS'),
+  leading: live('LEADING_NEUTRAL'),
 }
 
 const slugs = JSON.parse(readFileSync(join(ROOT, 'src/data/schools.json'), 'utf8')).schools.map((s) => s.slug)
@@ -177,7 +197,9 @@ const harvest = (rootSel = 'body') => page.evaluate(([P, rootSel]) => {
       // C: an English quote's opening mark left of its first letter, closing mark
       // right of its last.
       for (const m of v.matchAll(new RegExp(P.quote, 'g'))) {
-        if (!LATIN.test(m[0]) || ARABIC.test(m[0]) || ADDRESS.test(m[0])) continue
+        // A guillemet pair mirrors in RTL, so its marks' sides prove nothing; its inner
+        // punctuation is checked in the loop below.
+        if (m[0][0] === '«' || !LATIN.test(m[0]) || ARABIC.test(m[0]) || ADDRESS.test(m[0])) continue
         const first = m.index + m[0].search(ALNUM)
         const last = m.index + lastAlnum(m[0])
         const open = box(n, m.index), close = box(n, m.index + m[0].length - 1)
@@ -199,8 +221,8 @@ const harvest = (rootSel = 'body') => page.evaluate(([P, rootSel]) => {
       seenParas.add(para)
       const text = para.textContent.replace(MARKS, '').trim()
       if (!LATIN.test(text) || ARABIC.test(text)) continue
-      const tail = /[.,;:!?"'”’»…]+$/.test(text) && !ADDRESS.test(text.slice(text.search(/\S*$/)))
-      const head = /^["'“‘«(]/.test(text)
+      const tail = new RegExp(P.trailing).test(text) && !ADDRESS.test(text.slice(text.search(/\S*$/)))
+      const head = new RegExp(P.leading).test(text)
       if (!tail && !head) continue
       // The paragraph's own text nodes, in order, skipping those in nested paragraphs.
       const nodes = []

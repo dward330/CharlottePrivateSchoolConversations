@@ -3347,6 +3347,11 @@ That is why the abbreviation rule is a closed list, not "every period after a La
 letter". A sentence ending on an abbreviation (`… ساعت 4:00 p.m.`) keeps its one period
 with the abbreviation.
 
+**A rendered string used as a key or a search target must have its marks stripped.** In fa
+and ar a name can read `St.<LRM> Louis`, so `normName()` (college and high-school lookups)
+and the search filters compare `stripBidiMarks()` text. Without that, fa/ar lost 31 college
+links and 25 rank labels during the build. A new name-keyed lookup does the same.
+
 `npm run audit:rtlpunct` measures every fa/ar page by glyph position. Before the fix it
 found 495 misdrawn marks across 87 render sites in fa. After it, the one site left was the
 topic stat-tile label (`“Ivy Plus”`), which printed raw and now goes through
