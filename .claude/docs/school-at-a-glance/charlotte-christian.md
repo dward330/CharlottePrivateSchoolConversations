@@ -209,8 +209,8 @@ Academics, Diversity & Belonging, Alumni, Junior Kindergarten & Kindergarten, ho
  56.490 % · 2b permanent endowment 43.510 %. The ProPublica PDF file name carries the stamp
  `2026072824435547`; the page gives no submission date.
 - C18 Part I summary (ProPublica panel, not printed here): revenue $45,642,308, expenses
- $29,643,189, net assets $63,603,101. These are the figures Financial Aid & Tuition already
- prints; they agree with the annual report's $63.6 million.
+ $29,643,189, net assets $63,603,101. These figures are recorded in Financial Aid & Tuition's
+ research (not shown on the page); they agree with the annual report's $63.6 million.
 
 ## History
 
@@ -322,7 +322,7 @@ From C1 unless marked.
  Schedule D").
 - Facts already printed by another area and therefore restated only where they must match:
  442 Upper School students (College Support); net assets $63.6 million (Financial Aid &
- Tuition prints $63,603,101 from the same year's 990); the Center for Worship and
+ Tuition's research records $63,603,101 from the same year's 990, not shown on the page); the Center for Worship and
  Performing Arts, Fall 2017 (The Arts); Harvick Field House and Guy Field, November 2022,
  and the Saleh Athletic Center (Sports).
 - Left out on purpose: AP and honors counts, scholarship totals, state championship counts,
