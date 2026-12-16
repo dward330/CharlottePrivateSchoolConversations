@@ -1,7 +1,7 @@
 ---
 name: addschoolglancecannon
 title: Add Cannon School to School at a Glance (four tiles, five cards), English first
-status: in-progress
+status: english-done
 phases: 2
 created: 2026-12-16
 branch: feat/addschoolglancecannon
@@ -559,3 +559,72 @@ added, so `src/locales/*.json` do not change.
 
 - None open. If the build day's re-verification (Step 2) finds a moved figure, the live page
   wins and the change goes in *Implementation notes*.
+
+## Implementation notes
+
+### Phase 1 — English (2026-12-16)
+
+- **Freshness gate (Step 2):** not needed; the build ran on the plan's date. K4, K12 and
+  K17 were re-read live during review pass 1 (record: `### Re-verification 2026-12-16 (plan
+  addschoolglancecannon, implement)`).
+- **Ingest (Step 3):** manifest order came back unchanged; its trailing newline was dropped
+  by the build both times and restored. Country Day's and Latin's date-only note changes were
+  reverted. `check:metrics` shows no new School at a Glance subtopic; its one unmatched
+  subtopic, `sports :: "Podcast Episode 33 Saleh Athletic Center"` (Charlotte Christian),
+  came in with #589 on `main` and is not this plan's.
+- **Colors (Step 4):** kept `{ brand: '#87212e', gold: '#e39e25' }`. Read in Claude in Chrome:
+  cannonschool.org's headings, fast-fact figures and Search button are rgb(135, 33, 46); the
+  theme CSS's gold rgb(227, 158, 37) is on the yellow callout cards, the utility-nav hover and
+  a button style. Legible in light and dark at 1280 and 390.
+- **Coverage floor (Step 8):** before, Cannon 44/46 rows (95%), **10/13** areas; after, 44/46,
+  **11/13**. Davidson Day stays the floor at 34/46 (73%), 9/13.
+- **Schema (Step 8):** every data point Step 8 lists is in `DATA-SCHEMA.md`. One correction to
+  the plan: "Students of color" is not unique to Cannon (Country Day and Providence Day
+  carry it); the doc shows that correctly.
+- **Wording changed from Step 5 at review (pass 1, developer's picks):**
+  - Total giving: "Annual giving, campaign gifts, endowment gifts, corporate partnerships and
+    other giving." (was "Gifts to the yearly fund, the building campaign, the endowment and
+    corporate partners.", which read as gifts *to* the partners and dropped "other").
+  - A Flourishing Future: "The original goal of the campaign…" (K11 says "original").
+  - History 2008: "the track and field is modernized" (K3 "modernizes"; was "rebuilt").
+  - Two `verify` notes added: Krista Johns's two titles (Governance) and the basis of "the
+    first with the title Head of School" (History).
+- **Checks:** `npx tsc -b` clean; `npm run build` green both times (every chained gate,
+  `check:schema`, `check:cardlink`, `check:live`, `check:moneytext` on 10,415 strings,
+  `check:consistency` R1–R7/R9–R16 clean); `check:plain` 0 flagged in the new file (145
+  units); `check:spelling` 0; `check:consistency -- --report` R8 adds only different-year
+  history counts and the 13:1 ratio under "students" (no conflict on 1,057, 421, 65, 2014 or
+  1969); dependents notifier test 8/8, and every new and widened item prints (the four
+  non-Glance entries checked by simulated hook edits); student-name check clean (only staff,
+  trustees, past heads, the namesake and donor-family or building names).
+- **Browser (Step 9):** installed Chrome, headless, against `vite preview`, every card open,
+  1280 light, 1280 dark and 390. All items pass: Welcome Video → School at a Glance → Latest
+  News in page, chips and rail; four tiles; five cards two-up with History spanning (one
+  column at 390); NOT STATED 3/2/0/0/0, legend on the first two only; "9 entries" and "32
+  entries" scroll boxes; the Cannon Fund, A Flourishing Future, Building Bright Futures,
+  2014 and 2025 links open cannonschool.org; `35.5%`, `$18,020,542`, `1050`,
+  `nearly 18,000-sq. ft.` render as written; no verify text; 0 overflow and 0 clipped; the
+  `#school-at-a-glance/history` deep link opens History in view; the other four schools
+  still render five cards and their tiles.
+- **`audit:mobile`** (default scope, 5 Glance pages × 320/360/390): 0 broken, 0 overflow.
+
+### Adversarial review 2026-12-16
+
+- **Pass 1:** 8 found, 7 confirmed, 1 rejected, 7 fixed, 0 declined.
+  - R1 Total giving wording — fixed.
+  - R2 Krista Johns's two titles (Glance "Director of Arts" from the live Leadership page;
+    The Arts card "directs Visual Art" from older research) — fixed in scope (verify note,
+    record entry). The Arts card line is left open for `/site-recheck` (outside this plan).
+  - R3 "Academic Resource Centers in all three divisions" had no record quote — fixed (K17
+    re-read live; quote added; card was right).
+  - R4 $697,338 not traced to the Cannon Fund in the record — fixed (K12 re-read live;
+    sentence added; card was right).
+  - R5 "original" goal — fixed.
+  - R6 floor results not in Implementation notes — rejected: they are recorded here, when the
+    review closes; not a build defect.
+  - R7 track "rebuilt" → "modernized" — fixed.
+  - R8 Gossage title inference — fixed (verify note).
+- **Pass 2** (on `e3abb5be..6e2ee0aa`): 0 found. All fixes confirmed right, no second place.
+- **Pass 3 / pass 4:** skipped (pass 2 led to no fix; nothing changed after it).
+- **Fixed, not re-reviewed:** none. **Open:** the Arts card's Krista Johns line (outside
+  scope; for `/site-recheck`).
