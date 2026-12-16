@@ -25,7 +25,7 @@
 // school publishes nothing at all the card says so in a PUBLICATION GAP flag.
 
 import { useMemo, useState } from 'react'
-import { money, localizeMoneyText } from '../lib/format.ts'
+import { money, localizeMoneyText, stripBidiMarks, findMatches } from '../lib/format.ts'
 import { visibleFlags } from '../lib/toVerify.ts'
 import { useTranslation } from 'react-i18next'
 import { SourceRow } from './SourceRow.tsx'
@@ -581,20 +581,17 @@ export function CostBody({ data }: { data: Cost }) {
  */
 function highlight(text: string, q: string): React.ReactNode {
   if (!q) return text
-  const lower = text.toLowerCase()
-  const ql = q.toLowerCase()
   const parts: React.ReactNode[] = []
   let i = 0
-  let idx = lower.indexOf(ql, i)
-  while (idx !== -1) {
+  // findMatches(), not indexOf: a match may span a bidi mark in fa/ar (plan rtlpunct).
+  for (const [idx, end] of findMatches(text, q)) {
     if (idx > i) parts.push(text.slice(i, idx))
     parts.push(
       <mark key={idx} className="as-mark">
-        {text.slice(idx, idx + q.length)}
+        {text.slice(idx, end)}
       </mark>,
     )
-    i = idx + q.length
-    idx = lower.indexOf(ql, i)
+    i = end
   }
   if (parts.length === 0) return text
   if (i < text.length) parts.push(text.slice(i))
@@ -615,8 +612,8 @@ function EnrichmentCatalog({ data }: { data: DayInside }) {
       const gradeOk = grade === 'All' || c.grades.includes(grade)
       const qOk =
         q === '' ||
-        c.name.toLowerCase().includes(q) ||
-        c.desc.toLowerCase().includes(q)
+        stripBidiMarks(c.name).toLowerCase().includes(q) ||
+        stripBidiMarks(c.desc).toLowerCase().includes(q)
       return dayOk && gradeOk && qOk
     })
   }, [data.classes, day, grade, query])

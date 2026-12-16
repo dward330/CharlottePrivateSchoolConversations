@@ -193,7 +193,7 @@ import { useScrollEdges } from '../lib/useScrollEdges.ts'
 import { scrollToSection } from '../lib/scrollToSection.ts'
 import { topicLabel, metricLabel, cardTitle } from '../lib/labels.ts'
 import { areaOfCardId, cardLinkId, linkName, openFromHash, showLinkInUrl } from '../lib/cardLink.ts'
-import { localizeMoneyText } from '../lib/format.ts'
+import { isolateFigures, localizeMoneyText } from '../lib/format.ts'
 import { ReadReviews } from '../components/ReadReviews.tsx'
 import { reviewLinks } from '../data/reviewSites.ts'
 import { pipelineCounts } from '../lib/pipeline.ts'
@@ -1278,7 +1278,10 @@ export function SchoolDetail({ slug }: { slug: string }) {
                 {vm.tileBasis?.[slug] && (
                   <div className="stat-tile-sub">{localizeMoneyText(vm.tileBasis[slug])}</div>
                 )}
-                <div className="stat-tile-label">{vm.label}</div>
+                {/* Through isolateFigures() like every other data string, so a
+                    quoted English label (“Ivy Plus” in fa/ar) keeps its marks
+                    beside its text in RTL (plan rtlpunct). No-op elsewhere. */}
+                <div className="stat-tile-label">{isolateFigures(vm.label)}</div>
               </div>
             ))}
           </div>

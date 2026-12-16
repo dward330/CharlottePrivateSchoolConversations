@@ -125,7 +125,7 @@ function stripIsolate(s: string): string {
  */
 export function isolateFigures(text: string): string {
   if (!isRtl()) return text
-  return text.replace(
+  return keepLatinPunctuation(text.replace(
     // Any numeric range joined by en-dash/hyphen, spaced or not: years
     // ("2025–26"), grade bands ("10–12", "3 - 5"), scales ("93–100"), clock
     // times ("9:30–11:00"), chained dates and percent ranges ("74–100%",
@@ -137,7 +137,147 @@ export function isolateFigures(text: string): string {
     // "1,000+"). All anchored on digits so bare punctuation never matches.
     /(?<![A-Za-z\d.,:/_$≈⁦\-–])\d+(?:[.,:]\d+)*(?:\s?[–-]\s?\d+(?:[.,:]\d+)*)+%?|\d+(?:\.\d+)?%|\d+(?:\s*\/\s*\d+)+|\d+(?:,\d{3})*(?:\.\d+)?\+/g,
     (m) => `${LRI}${m}${PDI}`,
-  )
+  ))
+}
+
+/** U+200E LEFT-TO-RIGHT MARK: an invisible strong-L character. */
+const LRM = '\u200E'
+
+/* The regexes keepLatinPunctuation() uses. scripts/check_rtl_bidi.mjs copies each
+   one character for character, and its Section 0 fails if a copy differs. */
+
+/** An Arabic-script letter (Arabic, Farsi). Its presence marks RTL text. */
+const ARABIC_SCRIPT =
+  /[\u0600-\u06FF\u0750-\u077F\uFB50-\uFDFF\uFE70-\uFEFF]/
+
+/** Shape C: a straight-, curly- or guillemet-quoted span. */
+const QUOTED_SPAN =
+  /"[^"]*"|“[^”]*”|«[^»]*»/g
+
+/** A guillemet span is isolated only when a neutral sits at its inner edge. */
+const GUILLEMET_EDGE =
+  /^«["'“‘(]|[.,;:!?"'”’…]»$/
+
+/** Shape A: the final period of an English abbreviation, not yet followed by an LRM. */
+const ABBREVIATION_PERIOD =
+  /(?<![A-Za-z0-9.@/_-])(?:Jr|Sr|St|Dr|Mr|Mrs|Ms|Blvd|Ave|Rd|Inc|Co|Ltd|Mt|Assoc|Prof|Rev|vs|etc|wk|lbs?|(?:[A-Za-z]{1,2}\.)+[A-Za-z]{1,2})\.(?!\u200E)/g
+
+/** Shape B: the neutral run that ends, or the mark that opens, a whole-English string. */
+const TRAILING_NEUTRALS =
+  /[.,;:!?"'”’»…]+$/
+const LEADING_NEUTRAL =
+  /^["'“‘«(]/
+
+/** A web address or an email. An autolink takes everything up to whitespace
+    (`\S+`), so a mark touching one would end up inside its href. */
+const ADDRESS =
+  /:\/\/|www\.|@/
+
+/** Every bidi mark the render layer adds (LRM, RLM, LRI, RLI, FSI, PDI). */
+const BIDI_MARKS =
+  /[\u200E\u200F\u2066-\u2069]/g
+
+/**
+ * `text` without its render-time bidi marks, for matching rather than display.
+ * In fa and ar the leaf transform puts marks inside data strings ("St.<LRM> Louis"
+ * after keepLatinPunctuation()), so a search box or a name-keyed lookup must compare
+ * the text, not the marks. collegeRankings.ts's normName() strips the same set
+ * itself, because that module must stay loadable under plain Node.
+ */
+export function stripBidiMarks(text: string): string {
+  return text.replace(BIDI_MARKS, '')
+}
+
+/**
+ * Where `query` occurs in `text`, case-insensitively, as [start, end) offsets.
+ * Every search highlighter uses this rather than indexOf: in fa and ar a match can
+ * span a render-time bidi mark ("St.<LRM> Olaf" for the query "st. o"), so any of
+ * them may sit between the query's characters (plan rtlpunct). The offsets are into
+ * `text` itself, marks included, so a highlight slices the rendered string.
+ */
+export function findMatches(text: string, query: string): [number, number][] {
+  if (!query) return []
+  const pattern = [...query]
+    .map((ch) => ch.replace(/[.*+?^${}()|[\]\\]/g, '\\$&'))
+    .join(`${BIDI_MARKS.source}*`)
+  return [...text.matchAll(new RegExp(pattern, 'gi'))].map((m) => [m.index, m.index + m[0].length])
+}
+
+/** The whitespace-delimited token that holds position `at` in `text`. */
+function tokenAt(text: string, at: number): string {
+  const start = text.slice(0, at).search(/\S*$/)
+  const end = at + (text.slice(at).search(/\s|$/))
+  return text.slice(start, end)
+}
+
+/**
+ * Keep an English text's own punctuation beside it in an RTL paragraph.
+ *
+ * WHY THIS EXISTS. ".", ",", '"', "“" and "”" are bidi-NEUTRAL, like the "–" and "%"
+ * above. A neutral between an English letter and RTL text (or the end of an RTL
+ * paragraph) takes the paragraph's direction, so it draws on the far (left) side of
+ * the whole English run. Found on Charlotte Latin's School at a Glance cards (plan
+ * addschoolglancelatin, 2026-12-15). Measured by glyph x-position in Chrome,
+ * 2026-12-16 (plan rtlpunct), with Latin characters printed left to right:
+ *
+ *     "Frank R. Thies, Jr."          ->  ".FrankR.ThiesJr"
+ *     "… 4:00 p.m." in Farsi         ->  ".p.m"
+ *     "تقول “Lake Normal High School”" ->  the curly quotes face the wrong way
+ *
+ * Three shapes are fixed, each closed and narrow:
+ *   A. An abbreviation's final period (a closed word list, or dotted segments of
+ *      1–2 letters: "p.m.", "D.C.", "Ph.D.") gets an LRM after it.
+ *   B. A string with a Latin letter and no Arabic-script letter gets an LRM after a
+ *      trailing neutral run and before a leading quote or bracket. On an RTL page,
+ *      every mark in such a string belongs to the English. Guillemets count
+ *      here: «Registration for 2026-2027 is now full.» on its own drew its "."
+ *      on the far side (audit:rtlpunct).
+ *   C. A quoted span with Latin content, inside Arabic-script text, is isolated
+ *      (LRI…PDI) with its quote marks. An isolate, because curly quotes need the
+ *      whole span laid out left to right to face the right way. A guillemet span
+ *      is isolated only when punctuation sits at its inner edge («SOLD OUT!»):
+ *      guillemets mirror correctly in RTL, so «Blue» already draws right, but the
+ *      "!" drew on the far side of "SOLD OUT" (found by audit:rtlpunct, 11 spans
+ *      in fa). Isolated, it draws «SOLD OUT!», as «Blue» does.
+ *
+ * WHY AN LRM WORKS HERE when the money comment above says it is "not sufficient".
+ * Money is a "$"-digit cluster positioned as a unit; an LRM beside it does not move
+ * the unit. Here a single neutral sits after an English letter. With a strong-L
+ * character on both sides it resolves left-to-right (bidi rule N1), whatever comes
+ * before. An isolate around "Jr." alone measured WORSE: the isolate is itself a
+ * neutral, and it jumped in front of the name ("Jr.MasanoriToguchi").
+ *
+ * WHAT IT LEAVES ALONE. The period after a full English word ("… Middle School. …")
+ * is the Farsi or Arabic sentence's own full stop, and the left side is correct. Most
+ * periods in the corpus are that shape, which is why shape A is a closed list and
+ * not "every period after a Latin letter". A plain guillemet span («Blue») is not
+ * touched. No mark is ever put touching a URL or an email.
+ *
+ * Idempotent: it can run twice on one string (the leaf transform, then
+ * localizeMoneyText() in a component), and never adds a mark beside one already
+ * there. Called at the end of isolateFigures(), so every RTL render path gets it.
+ * No-op outside RTL. Overlays store no bidi characters: the marks exist only here.
+ */
+export function keepLatinPunctuation(text: string): string {
+  if (!isRtl()) return text
+  let out = text
+  const hasArabic = ARABIC_SCRIPT.test(out)
+  // C, then A, then B.
+  if (hasArabic) {
+    out = out.replace(QUOTED_SPAN, (span, at: number, whole: string) =>
+      whole[at - 1] === LRI || !/[A-Za-z]/.test(span) || ARABIC_SCRIPT.test(span) || ADDRESS.test(span)
+        || (span[0] === '«' && !GUILLEMET_EDGE.test(span))
+        ? span
+        : `${LRI}${span}${PDI}`)
+  }
+  out = out.replace(ABBREVIATION_PERIOD, (m, at: number, whole: string) =>
+    ADDRESS.test(tokenAt(whole, at)) ? m : `${m}${LRM}`)
+  if (!hasArabic && /[A-Za-z]/.test(out)) {
+    const lastToken = out.slice(out.search(/\S*$/))
+    if (TRAILING_NEUTRALS.test(out) && !ADDRESS.test(lastToken)) out = `${out}${LRM}`
+    if (LEADING_NEUTRAL.test(out)) out = `${LRM}${out}`
+  }
+  return out
 }
 
 /** A word joiner after each season's dash, so `2025–26` never wraps at the dash.

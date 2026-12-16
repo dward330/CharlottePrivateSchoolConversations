@@ -18,7 +18,7 @@
 // card never renders. Nothing here fills a gap with placeholder content.
 
 import { useMemo, useState } from 'react'
-import { localizeMoneyText } from '../lib/format.ts'
+import { localizeMoneyText, stripBidiMarks } from '../lib/format.ts'
 import { SHOW_TO_VERIFY, visibleFlags } from '../lib/toVerify.ts'
 import { schoolInquiryMailto } from '../lib/contact.ts'
 import type {
@@ -589,7 +589,7 @@ function CollegeList({ data }: { data: Outcomes }) {
     return data.colleges.filter(
       (c) =>
         (filter === 'all' || c.cats.includes(filter)) &&
-        (q === '' || c.name.toLowerCase().includes(q)),
+        (q === '' || stripBidiMarks(c.name).toLowerCase().includes(q)),
     )
   }, [data.colleges, filter, query])
 

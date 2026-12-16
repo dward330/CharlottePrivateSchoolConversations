@@ -3327,6 +3327,38 @@ clock times and phone numbers, spread over about 50 render sites that print data
 The `1 تا 2`-style rewording done before this still reads correctly. A future fa/ar
 range no longer needs rewording.
 
+## English punctuation kept beside its English, at render (`rtlpunct`) — 2026-12-16
+
+In fa and ar, a `.`, `,` or quote mark that belongs to English text drew on the far side
+of it: `Frank R. Thies, Jr.` as `.Frank R. Thies, Jr`, `4:00 p.m.` as `.4:00 p.m`, and
+curly quotes faced the wrong way. Same family as the ranges above: those marks are
+bidi-neutral.
+
+**Overlays still store no bidi marks.** `keepLatinPunctuation()` (`src/lib/format.ts`),
+called at the end of `isolateFigures()`, adds them at render: an LRM after an
+abbreviation's period (`Jr.`, `p.m.`, `D.C.`) and at the edges of a whole-English string,
+and an isolate around an English quote in Farsi or Arabic text (a guillemet span only
+when punctuation sits inside it, `«SOLD OUT!»`). **Never hand-add an LRM or an isolate to
+a translation**: the render layer does it, and a stored one would be doubled.
+
+**The Farsi or Arabic full stop after an English word is correct and left alone**
+(`… در Middle School. بر اساس …`): it ends the RTL sentence, so its place is on the left.
+That is why the abbreviation rule is a closed list, not "every period after a Latin
+letter". A sentence ending on an abbreviation (`… ساعت 4:00 p.m.`) keeps its one period
+with the abbreviation.
+
+**A rendered string used as a key or a search target must have its marks stripped.** In fa
+and ar a name can read `St.<LRM> Louis`, so `normName()` (college and high-school lookups)
+and the search filters compare `stripBidiMarks()` text; the search highlighters match
+through the marks with `findMatches()`. Without that, ar lost 31 college and high-school
+links and 25 rank labels during the build. A new name-keyed lookup or highlighter does the
+same.
+
+`npm run audit:rtlpunct` measures every fa/ar page by glyph position. Before the fix it
+found 495 misdrawn marks across 87 render sites in fa. After it, the one site left was the
+topic stat-tile label (`“Ivy Plus”`), which printed raw and now goes through
+`isolateFigures()`.
+
 ## Consensus leaks at `--min 6` (`fix/locale-leaks`) — 2026-11-02
 
 This takes up the measured follow-up above. It started from 574 `(string, locale)` pairs over

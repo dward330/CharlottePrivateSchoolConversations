@@ -24,7 +24,7 @@ import { useEffect, useMemo, useRef, useState } from 'react'
 import type { Course, Division } from '../data/courseOfferings.ts'
 import { useTranslation } from 'react-i18next'
 import { SourceRowRaw } from './SourceRow.tsx'
-import { localizeMoneyText } from '../lib/format.ts'
+import { findMatches, localizeMoneyText, stripBidiMarks } from '../lib/format.ts'
 
 /** AP, Post-AP, and IB read as the advanced track and take the filled tag. */
 function isAdvancedTag(tag: string): boolean {
@@ -50,15 +50,12 @@ type ListedCourse = Course & { dept: string }
 function highlightSegments(text: string, query: string): { t: string; hl: boolean }[] {
   if (!query) return [{ t: text, hl: false }]
   const segs: { t: string; hl: boolean }[] = []
-  const hay = text.toLowerCase()
-  const needle = query.toLowerCase()
   let from = 0
-  for (;;) {
-    const at = hay.indexOf(needle, from)
-    if (at === -1) break
+  // findMatches(), not indexOf: a match may span a bidi mark in fa/ar (plan rtlpunct).
+  for (const [at, end] of findMatches(text, query)) {
     if (at > from) segs.push({ t: text.slice(from, at), hl: false })
-    segs.push({ t: text.slice(at, at + needle.length), hl: true })
-    from = at + needle.length
+    segs.push({ t: text.slice(at, end), hl: true })
+    from = end
   }
   if (from < text.length) segs.push({ t: text.slice(from), hl: false })
   return segs
@@ -152,8 +149,8 @@ export function CourseOfferingsBody({ division }: { division: Division }) {
   const shown = q
     ? base.filter(
         (c) =>
-          c.title.toLowerCase().includes(needle) ||
-          c.description.toLowerCase().includes(needle),
+          stripBidiMarks(c.title).toLowerCase().includes(needle) ||
+          stripBidiMarks(c.description).toLowerCase().includes(needle),
       )
     : base
 
