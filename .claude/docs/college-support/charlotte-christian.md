@@ -1,5 +1,5 @@
 # Charlotte Christian School — College Support
-> Distilled from 13 source document(s) in `source-material/college-support/charlotte-christian/`. Auto-extracted full text, lightly cleaned. Rebuilt 2026-12-03.
+> Distilled from 13 source document(s) in `source-material/college-support/charlotte-christian/`. Auto-extracted full text, lightly cleaned. Rebuilt 2026-12-16.
 **Documents:** Academic Case, Acceptances Window 2023-2026, Application Support, Counseling Engine, Fit and Rank, Institutional Leverage, NotebookLM Prompt, Outcomes, Redesign Research 2026, School Profile 2026-2027, Standing Out, Deep Research, UNC System Admissions
 
 
@@ -120,6 +120,30 @@ plan (harmonize the "Where Graduates Go" window to a 2023 floor).
 2. **No Class of 2026 acceptance list exists.** The school's current graduating-class document
  is "Celebrating the Class of 2025"; the Class of 2026 has not been published as a graduating
  class. No Class of 2026 acceptance list is available — the window cannot be extended forward.
+
+3. **Update, 2026-12-16 (plan `addschoolglancecc`): the Class of 2026 document is now
+ published, and the school's pages give two scholarship totals for that class.** Read in
+ Claude in Chrome (the site challenges scripted fetches); the PDF with `pdftotext -layout`.
+ - **"Celebrating Seniors 2026"** (8 pages, created 2026-06-05), linked from the live
+ College Counseling page and the Upper School page:
+ https://resources.finalsite.net/images/v1780683834/charlotte/rq9d9rffc8nnpwdia6gn/CelebratingSeniors2026.pdf
+ — "**$3,164,588** in College and University Scholarships (through 5/18/26)". (The
+ document lists graduates by name; none is recorded here.)
+ - **Upper School page** (https://www.charlottechristian.com/academics/upper-school): "The
+ senior class of 2026 was awarded more than $3 million in scholarships and awards."
+ - **2026–27 profile**: "Over $3 million in scholarships offered to the class of 2026 based on
+ outstanding academic achievement."
+ - **Admissions FAQs** (https://www.charlottechristian.com/admissions/faqs): "The senior class
+ of 2026 was awarded more than $6.4 million in scholarships and awards."
+ - **Diagnosis:** the FAQ's $6.4 million is the **Class of 2025** total ("Celebrating the Class
+ of 2025": "$6,400,00 in College and University Scholarships (through 5/19/25)", recorded in
+ `Charlotte Christian - College Support - Redesign Research 2026.md`) with the class year
+ changed and the figure not. Three school sources, one of them a dated document for that
+ class, agree on about $3 million for 2026. The app's two lines are both right as written
+ ("Over $3M … Class of 2026", "$6.4M … Class of 2025"). The exact 2026 figure is now
+ $3,164,588.
+ - The Class of 2026 acceptance list is **not** in this document (it lists honors and
+ graduates, not colleges by acceptance). The window decision above is unchanged.
 
 ## Decision
 
@@ -2342,12 +2366,14 @@ dashboard reproduced in all nine Fall 2017 – Fall 2025 columns.
 - https://resources.finalsite.net/images/v1733328662/charlotte/jofw4plqiufw25b4fvch/CollegeChecklist.pdf
 - https://resources.finalsite.net/images/v1749220148/charlotte/gzwsvqljdhd0npdfzcmb/CelebratingSeniors2025.pdf
 - https://resources.finalsite.net/images/v1776695347/charlotte/xbyo0rgcgfcg1lcxp9cz/CounselingBrochure2023-24.pdf
+- https://resources.finalsite.net/images/v1780683834/charlotte/rq9d9rffc8nnpwdia6gn/CelebratingSeniors2026.pdf
 - https://www.charlottechristian.com/academics/college-counseling
 - https://www.charlottechristian.com/academics/college-counseling/countdown-to-college
 - https://www.charlottechristian.com/academics/curriculum
 - https://www.charlottechristian.com/academics/seniorclass
 - https://www.charlottechristian.com/academics/student-counseling
 - https://www.charlottechristian.com/academics/upper-school
+- https://www.charlottechristian.com/admissions/faqs
 - https://www.charlottechristian.com/cf_forms/view.cfm?formID=95
 - https://www.charlottechristian.com/fs/resource-manager/view/7cd4f071-d452-48a0-a804-bbdf185c0e7b
 - https://www.charlottechristian.com/fs/resource-manager/view/f2a08f94-0860-459b-9fc3-e59cfa5ebbca

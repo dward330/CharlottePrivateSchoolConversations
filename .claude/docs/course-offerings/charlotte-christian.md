@@ -1,5 +1,5 @@
 # Charlotte Christian School — Course Offerings
-> Distilled from 2 source document(s) in `source-material/course-offerings/charlotte-christian/`. Auto-extracted full text, lightly cleaned. Rebuilt 2026-11-20.
+> Distilled from 2 source document(s) in `source-material/course-offerings/charlotte-christian/`. Auto-extracted full text, lightly cleaned. Rebuilt 2026-12-16.
 **Documents:** Curriculum Guide Full Descriptions 2026-2027, Curriculum Guide
 
 
@@ -678,6 +678,24 @@ description anywhere in the 49-page guide; (b) **AP Spanish Literature** has a f
 absent from the AP roster; (c) **AP Calculus AB/BC** is one roster line but two separately described
 courses (AB = 1 credit single-blocked, BC = 2 credits double-blocked).
 
+**The school's two published totals, re-read 2026-12-16 (plan `addschoolglancecc`).** The
+"corroborated by the Admissions FAQ" note in the Metrics table is a coincidence of numbers,
+not the same count. Two live pages give a combined AP and college-level figure, on
+different bases:
+
+- Admissions FAQs (https://www.charlottechristian.com/admissions/faqs): "Charlotte Christian
+ School is pleased to offer 21 Advanced Placement and college-level courses." That matches
+ the **2026–27 profile**, which lists 20 AP courses plus Calculus III (college level): no AP
+ Music Theory, no AP Spanish Literature.
+- Mission & History (https://www.charlottechristian.com/about/mission-history): "Charlotte
+ Christian now offers 22 Advanced Placement and college level classes". That matches the
+ **guide's 21-line AP roster plus Calculus III**.
+
+So the school's 21 and 22 both count AP plus Calculus III, from the profile and the guide
+respectively. The app's Compare value, `21 AP`, is the guide's AP roster alone, which neither
+page states, and is correct as labelled. Nothing in the app prints 22 or the FAQ's 21.
+Read in Claude in Chrome (the site challenges scripted fetches).
+
 **Alternate-year rotations.** AP Biology, AP Chemistry, Environmental Science Honors, Computer
 Science I, Engineering II Honors, Architectural Design, Digital Design & Animation II, and
 Refereeing: Basketball II run on alternate-year rotations, so not all appear in any single year.
@@ -972,6 +990,7 @@ and Spiritual Life and Meaning Week.
 - https://resources.finalsite.net/images/v1769627723/charlotte/charlotte/charlotte/charlotte/charlotte/charlotte/zfkrvos5nbatuumajvz4/2026-27USCourseCurriculumGuidedocx.pdf
 - https://resources.finalsite.net/images/v1770735608/charlotte/charlotte/charlotte/charlotte/rk96mckaorfhblnnj0ke/AcademicConservatory.pdf
 - https://resources.finalsite.net/images/v1773163759/charlotte/vo0qupxeeyux545r0nqs/LSCurriculumBrochure.pdf
+- https://www.charlottechristian.com/about/mission-history
 - https://www.charlottechristian.com/academics/curriculum
 - https://www.charlottechristian.com/academics/lower-school
 - https://www.charlottechristian.com/academics/middle-school
