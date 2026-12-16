@@ -1,7 +1,7 @@
 ---
 name: addschoolglancedd
 title: Add Davidson Day School to School at a Glance (four tiles, five cards) and fix The Arts' venue text, English first
-status: english-done
+status: implemented
 phases: 2
 created: 2026-12-16
 branch: feat/addschoolglancedd
@@ -697,6 +697,41 @@ school) and `the-arts` (the changed venue strings).
 - **`audit:mobile`** (default scope: 6 pages, the Glance areas and Davidson Day's changed
   Arts and Sports cards, 320/360/390): 0 broken, 0 page overflow. Three Sports tables scroll
   sideways inside their own boxes (by design).
+
+### Phase 2 — 2026-12-16
+
+- **The user approved the English** and asked for Phase 2 in a fresh window. Phase 2 is not
+  reviewed (`/implement` step 5b).
+- **Splice (P2-1):** `school-at-a-glance` 573 kept, 80 added (973 words), 0 dropped per locale.
+  `the-arts` 1,193 kept, 5 added, 5 dropped: exactly the five stamps Phase 1 named
+  (`d1f75dd2` → `63326994`, `10d1c0b1` → `369d8429`, `1ace0f9e` → `6c00f2a9`, `169aa37d` →
+  `bd812366`, `9e0f293f` → `f3cbc524`).
+- **Translate (P2-2):** one translator per locale, each in its own scratch folder, wrote a
+  stamp→translation map for the 85 units; the maps were applied centrally by `of` after a scan
+  (stamp set, every English digit run present, no added digit, no bidi mark, own script only).
+  The Arts units are minimal edits of the shipped translations.
+- **Caught at apply:** ar wrote "25th-anniversary" as a word only; it now carries the digit gloss
+  `(25)`, as the house ordinals do.
+- **Overlays (P2-3)** rebuilt for both topics in all nine locales. **NOTES.md (P2-4):** a dated
+  *Davidson Day added* paragraph with the keeps, the Arts stamps, the catch and soft spots.
+- **Design project (P2-5):** `list_files` worked. The project has no Davidson Day school page and
+  no Davidson Day Arts view (`Arts Section Redesign` shows Providence Day). `app-css/` is
+  unchanged (all four chunk hashes match). *Home* was re-captured at `6cb25d91` (Davidson Day 11
+  research areas, 599 source documents) and verified byte for byte. `As Built - Index.md` gained
+  a refresh note; `design-sync.md`'s coverage now lists six schools.
+- **Checks:** `npm run build` green across every chained gate; `check:live` is green again now
+  that the five Arts stamps resolve. `check_figures.py` (both topics) and `check:sepdrift` clean
+  in all nine; `check:digits` 765 units, 0 to review (`8:1`, `2007–2008`, `2025–26`,
+  `$12,756,183` intact). `check:fr`, `check:fa`, `check:hi`, `check:bidi`, `check:currency`,
+  `check:money`, `check:spans` pass. `i18n:leaks` shows only keeps in the new units: `15 acres`
+  in es and fr, `Davidson Day Fund` bare in fa and ar (as their Latin Fund); its Arts flags are
+  on units this plan did not touch. `check_work_integrity.mjs` counts the splice growth and the
+  replaced Arts stamps as violations, as every earlier splice did; the central script scan stood
+  in for it. Hand spot-check in es and hi.
+- **Browser (headless Chrome, every Glance and Arts card open):** all nine locales (es, hi, fa,
+  fr, it, te at 1280; fa, ar, bn, ht at 390): five translated cards, 0 overflow, no verify text,
+  no bare `None`, The Arts' venue text translated, 0 of 10 year spans out of order in fa and ar.
+  `audit:daterender` and `audit:mobile` at default scope (no render-code change) pass.
 
 ### Adversarial review 2026-12-16
 

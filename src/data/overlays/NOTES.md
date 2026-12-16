@@ -4000,3 +4000,64 @@ fr, it and te at 1280; fa, ar, bn and ht at 390): five cards, 0 overflow, no ver
   *کلاس‌ها*); **"hub stops"** es *paradas principales*, ar *محطة تجمّع رئيسية*.
 - **Gender:** Mike Drew and Dr. Regina Nixon take the gender the English gives ("He", "She");
   the earlier heads' notes use "the first person to…" in es, it and ht.
+
+### Davidson Day added (`addschoolglancedd`) — Phase 2, 2026-12-16
+
+Spliced into the existing work files with `i18n_splice_work.mjs --topic school-at-a-glance`:
+573 kept, **80 added (973 words)**, 0 dropped per locale. One translator per locale wrote a
+stamp→translation map in its own scratch folder, applied centrally by `of` after a scan for every
+English figure, no added figure, no bidi mark and no foreign script.
+
+**Kept as published (in every locale):** `Gateway Campus` (a cell and an entry title) and
+`Davidson Day School` (an entry title). es and fr also keep `15 acres` (the same word, a KEEP like
+`117 acres`); fa and ar keep `Davidson Day Fund` bare, as their Latin Fund and Cannon Fund titles
+(the other seven gloss it, so `i18n:leaks` flags fa and ar: a KEEP). bn, te and hi drop "The" from
+`The 2A Wells Fargo Cup`, leaving the bare name. Inside prose every locale keeps the people's
+names, every street, building, campus, company and fund name, Acclaim Academy of Davidson, The
+Alexander Dawson School, Berwick Academy, Gould Academy, Diploma Distinctions, Normy the Eagle and
+the eleven acronyms, and the county names in `Mecklenburg and Iredell` (te writes
+`Mecklenburg, Iredell కౌంటీలు`).
+
+**Prescribed forms:** the CORE values are translated with the English word in parentheses, so the
+acronym still reads (es `Valentía (Courage)`; fr drops the gloss on `Courage`, the same word); the
+mission is translated whole as a quote; the team is `Patriots (<word>)`, Latin's Hawks pattern; the
+strategic plan `Moving Forward, Together` and its three pillars keep their English names with a
+gloss. `None` in the Endowment cell is the plain word for none (es *Ninguno*, fr *Aucun*, it, hi
+*कोई नहीं*, bn *নেই*, fa *هیچ*…). No staff member's role takes a gender from a first name: es, fr
+and it write roles as functions (*dirección de…*, *direction des…*, *si occupa della tesoreria*),
+te, hi and it keep the English titles with a gloss, ar uses role noun phrases; only Andrew R.
+Bishop is masculine, as the English says.
+
+**The Arts:** the five rewritten venue strings (`63326994`, `369d8429`, `6c00f2a9`, `bd812366`,
+`f3cbc524`, replacing `d1f75dd2`, `10d1c0b1`, `1ace0f9e`, `169aa37d`, `9e0f293f`) are minimal edits
+of the shipped translations; `Gordon Theater` and `Yates Gymnasium` stay English.
+
+**Caught at apply:** ar first wrote "25th-anniversary" as a word only, dropping the digit run; it
+now carries the house gloss `الخامسة والعشرين (25)`, as `الثامن عشر (18)`. fa uses
+`بیست‌وپنجمین (25مین)`.
+
+**Checks:** `check_figures.py` (both topics) and `check:sepdrift` clean in all nine; `check:digits`
+765 units, 0 to review; `check:live` green again (the five Arts stamps resolve); `check:runtime`,
+`check:dates`, `check:fr`, `check:fa`, `check:hi`, `check:bidi`, `check:currency`, `check:money`
+and `check:spans` pass. `check_work_integrity.mjs` counts the splice growth (573 → 653) and the
+replaced Arts stamps as violations, as every earlier splice did. Real Chrome (headless), every
+Glance and Arts card open, in all nine locales (es, hi, fa, fr, it, te at 1280; fa, ar, bn, ht at
+390): five cards, 0 overflow, no verify text, no bare `None`, 0 of 10 year spans drawn out of order
+in fa and ar.
+
+**Soft spots for a native reviewer:**
+- **"Ownership" and "Resilience" in CORE:** es and it *Responsabilidad / Responsabilità* (close to
+  Latin's "Personal Responsibility"); hi *लचीलापन* reads as "flexibility" (*दृढ़ता* is the
+  alternative); ht *Kenbe Fèm* chosen over French-leaning *Rezilyans*; te and bn write both as
+  phrases.
+- **fa `هیچ`** alone in the Endowment figure cell may read abrupt; *ندارد* is the alternative.
+- **"immediate past chair":** fa *رئیس پیشین* and hi *पूर्व अध्यक्ष (immediate past chair)* lose
+  "immediate" in the word itself; es *ocupó la presidencia inmediatamente anterior* may read stiff.
+- **"Chief of Staff":** te *ముఖ్య సిబ్బంది అధికారి*, hi *मुख्य स्टाफ़ अधिकारी*, ar *(رئاسة الموظفين)*
+  may read stiff or loose.
+- **"pre-kindergarten":** es and ht keep the English word, matching their kept `kindergarten`;
+  fr *prématernelle (pre-kindergarten)*; *prekínder* may read better in es.
+- **"About page":** es, it and ht keep `About` as the page's name; fr *la page « About »*; ar
+  *صفحة «من نحن»*.
+- **ht gym:** *jimnaz* in Glance (its file's word) beside *jimnazyòm* in the Arts strings (that
+  file's word).
