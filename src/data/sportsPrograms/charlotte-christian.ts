@@ -555,7 +555,7 @@ export const charlotteChristian: SportsProgram = {
       },
     ],
     careNote:
-      'The hybrid model is the thing to ask about on a tour: two trainers employed by the school, plus an Atrium-provided third. Seating capacities are not published for any Charlotte Christian venue.',
+      'The hybrid model is the thing to ask about on a tour: two trainers employed by the school, plus an Atrium-provided third. The school gives a seating figure for one venue only: the Saleh Athletic Center’s gym will seat over 1,100.',
     sources: [
       {
         label: 'charlottechristian.com — Athletic Facilities',
@@ -564,6 +564,10 @@ export const charlotteChristian: SportsProgram = {
       {
         label: 'charlottechristian.com — Athletic Performance',
         url: 'https://www.charlottechristian.com/athletics/athletic-performance',
+      },
+      {
+        label: 'charlottechristian.com — Capital Giving (the Saleh gym’s seating)',
+        url: 'https://www.charlottechristian.com/support-christian/capital-giving',
       },
       {
         label: 'WCNC — Saleh Athletic Center groundbreaking',

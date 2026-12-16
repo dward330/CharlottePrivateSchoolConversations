@@ -148,7 +148,7 @@ https://www.highschoolot.com/story/every-nc-gatorade-player-of-the-year-all-spor
 
 | Venue | Specs |
 |---|---|
-| **Saleh Athletic Center** | **53,000+ sq ft**, groundbreaking **Nov 12, 2025** — gym, performance center, wrestling room, Hall of Honor |
+| **Saleh Athletic Center** | **53,000+ sq ft**, groundbreaking **Nov 12, 2025** — gym, performance center, wrestling room, Hall of Honor; gym seating **over 1,100** (Capital Giving page) |
 | Estep Field | stadium field, renamed 2025; synthetic turf and track resurfaced 2015 |
 | Lamb/Johnson Gymnasium | **the gym where Stephen Curry played**; his No. 20 on the north wall |
 | Guy Gymnasium | 2012 expansion, **2,400 sq ft** added, double-court |
@@ -159,6 +159,7 @@ https://www.highschoolot.com/story/every-nc-gatorade-player-of-the-year-all-spor
 | CCS Swim Center · Greg Simmons Baseball Field · Softball Field · Hitting & Pitching Facility | on campus |
 
 https://www.charlottechristian.com/athletics/athletic-facilities ·
+https://www.charlottechristian.com/support-christian/capital-giving ·
 https://www.wcnc.com/article/news/education/charlotte-christian-new-athletic-center-in-november/275-6a07c866-093e-450d-9470-8e09ff33da03
 
 ### Photos used in the app
@@ -203,7 +204,8 @@ standing the evidence does not support.
 - Class of 2026 commitments are unpublished; all pipeline figures are floors.
 - Season records for 2023-24 across baseball, softball, girls basketball and track not surfaced.
 - Head coaches for ~15 sports are not published by the school.
-- Seating capacities not published for Estep Field, Lamb/Johnson or Guy Gym.
+- Seating capacities not published for Estep Field, Lamb/Johnson or Guy Gym. The Saleh
+  Athletic Center gym is the one venue with a published figure (over 1,100, Capital Giving).
 - Saleh Athletic Center cost and completion date could not be extracted (sources rate-limited).
 - Matt Carroll is listed as a boys basketball assistant on MaxPreps; whether this is the
   former NBA guard is unverified.
@@ -305,3 +307,14 @@ Charlotte Christian tied Cary Academy for second behind Christ School in 2026. T
 names neither girls cross country (Durham Academy) nor boys swimming (Cary Academy), though the
 school fields both sports, and it groups boys cross country and boys track as "both boys
 distance titles". Providence Day's record (same HighSchoolOT story) lists all of them.
+
+### Re-verification 2026-12-16 (Saleh gym seating, follow-up to plan addschoolglancecc)
+
+The facilities card said "Seating capacities are not published for any Charlotte Christian
+venue." The school's Capital Giving page
+(https://www.charlottechristian.com/support-christian/capital-giving, read in Claude in Chrome
+2026-12-16 for the School at a Glance research) describes the Saleh Athletic Center as "close to
+53,000 square feet" with a "gym with seating capacity of over 1,100 for all school events and
+chapels". That is a primary source, so the card now gives that one figure and keeps the rest of
+the note. Podcast Episode 33's record had flagged the same contradiction from a secondary source.
+No seating figure was found for Estep Field, Lamb/Johnson Gymnasium or Guy Gymnasium.
