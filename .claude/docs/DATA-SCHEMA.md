@@ -1372,6 +1372,9 @@ Center for Worship and Performing Arts' Fall 2017 from The Arts, and the Novembe
 athletic complex and the Saleh Athletic Center from Sports; the more than 130 churches and
 "independent and non-denominational" from Faith & Spiritual Life; and net assets of $63.6
 million, matching the 990's $63,603,101 in Financial Aid & Tuition's deep-dive prose).
+**No debt figure, ever** (user, 2026-12-16): no total debt, loan, bond, refinancing,
+interest rate or 990 liabilities, for any school, as it may read more negatively than
+intended. A `verify` note records it was left out. Net assets stay.
 Research bookkeeping goes in a card's `verify` list, dev server only.
 
 #### Data points per school

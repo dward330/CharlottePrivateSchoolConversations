@@ -1050,6 +1050,9 @@ for (const s of STRUCTURED) {
     w('athletic complex and the Saleh Athletic Center from Sports; the more than 130 churches and')
     w('"independent and non-denominational" from Faith & Spiritual Life; and net assets of $63.6')
     w('million, matching the 990\'s $63,603,101 in Financial Aid & Tuition\'s deep-dive prose).')
+    w('**No debt figure, ever** (user, 2026-12-16): no total debt, loan, bond, refinancing,')
+    w('interest rate or 990 liabilities, for any school, as it may read more negatively than')
+    w('intended. A `verify` note records it was left out. Net assets stay.')
     w('Research bookkeeping goes in a card\'s `verify` list, dev server only.')
     w()
     // Every data point each school carries, read from the per-school files

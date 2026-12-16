@@ -151,6 +151,10 @@ on the first card; that changed at the English review.)
   `330-acre` stay).
 - **No cross-school comparisons.** "Largest among independent schools in NC", "first in
   the area", "first NC school" are left out. The page says what this school does.
+- **No debt figure, ever** (user, 2026-12-16, every school): no total debt, loan, bond,
+  refinancing, interest rate or 990 liabilities on any card, tile or headline, because it may
+  read more negatively than intended. A `verify` note records the figure was left out on
+  purpose. Net assets stay.
 - **No student is named**, now or as a former student. **No personal staff detail**: staff
   and trustees are named in their work roles only, with no phone, email or family.
 - **No figure another area holds is restated** (aid totals, sports teams, performances,

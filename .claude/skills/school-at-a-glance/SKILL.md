@@ -40,7 +40,8 @@ fit, and it is **not** a ceiling. For every school:
 - **Hunt for every basic fact the school publishes**, using the checklist in Step 2 as a
   starting point, never as the limit. Cannon prints its acreage, Gaston Day its founding
   year, Charlotte Prep its share of faculty with advanced degrees, Hickory Grove a MAP
-  percentile, Charlotte Christian its net assets and debt by year. Each of those goes in.
+  percentile, Charlotte Christian its net assets by year. Each of those goes in (but never
+  debt; see *Hard constraints*).
 - **Add a cell, a stat tile, an entry or a whole card** for a data point the design has no
   slot for, **without asking the user per school.** Say in the report what was added and
   why a parent would want it.
@@ -161,6 +162,12 @@ cell order is drafted in each plan.
   assets), read the school's own federal tax return on ProPublica Nonprofit Explorer
   (Step 2b). It is the school's own filing, so it counts as evidence for The School's
   Finances only. The live site always wins where both give a figure; the 990 fills a gap.
+- **Never carry a school's debt** (user, 2026-12-16, standing rule for every school: "it may
+  come off more negative than anticipated to the viewers"). No debt cell, tile, headline
+  clause or History entry: no total debt, loans, bonds, refinancing or interest rate, and
+  not the 990’s liabilities. Record the figure in the research record, and add a dev-only
+  `verify` note saying it was left out on purpose, so a later re-check does not add it back.
+  Net assets stay: they are what a school owns minus what it owes, not a debt figure.
 - **Live pages only.** A Wayback copy or a prior-year document is a LEAD. Record it as
   LEAD and print nothing from it.
 - **NOT STATED is a finding.** A basic fact the school does not publish (class size,
@@ -267,7 +274,7 @@ to its profile PDF, annual report and handbook.
 | Faculty | faculty count (and whether staff are included); share with advanced degrees, by division; doctorates; average tenure or years of experience; faculty from abroad |
 | Who stays | re-enrollment or retention rate and its year; alumni count (each a tile AND a Students & Campus cell); families with more than one generation (a Students & Campus cell). Not re-enrollment by division (dropped 2026-12-15) |
 | Accreditation & governance | accrediting bodies; memberships (kept apart from accreditation); how it is governed (own board, church ministry, diocese); Head of School and start date; board size and chairs; advisory boards |
-| Finances | endowment and its date; annual fund raised; capital campaign goal and total; net assets, debt, revenue and spending mix if an annual report gives them. **No "Financial report" or "Annual report" cell** (removed 2026-12-15, user): never record whether the school posts an annual report as a data point, or a NOT STATED cell for one. What the site leaves out, look up in the school's Form 990 (Step 2b) |
+| Finances | endowment and its date; annual fund raised; capital campaign goal and total; net assets, revenue and spending mix if an annual report gives them (never debt: *Hard constraints*). **No "Financial report" or "Annual report" cell** (removed 2026-12-15, user): never record whether the school posts an annual report as a data point, or a NOT STATED cell for one. What the site leaves out, look up in the school's Form 990 (Step 2b) |
 | History | founding date and founders; moves, campuses opened, mergers, name changes; first graduating class; heads of school; milestones the school marks itself |
 | Campus basics | acreage, number of campuses, address; not construction plans, which are news |
 | Other headline figures | any figure the school leads with on its own homepage or At a Glance block that no other area holds (an academic percentile, a languages-spoken count, faculty awards) |
