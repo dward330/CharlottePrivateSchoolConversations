@@ -532,3 +532,60 @@ added, so `src/locales/*.json` do not change.
 
 - None open. If the build day's re-verification (Step 2) finds a moved figure, the live page
   wins and the change goes in *Implementation notes*.
+
+## Implementation notes
+
+### Phase 1 (2026-12-16)
+
+- **Freshness gate (Step 2) not run:** the build day is the plan's own date, 2026-12-16, so
+  every value was read the same day.
+- **Ingest (Step 3):** three expected outputs, a small `schools.json` diff with no reorder.
+  Country Day's and Latin's notes changed only their "Rebuilt" date and were reverted.
+  `check:metrics`: no new unmatched subtopic (its one unmatched row is Charlotte Christian
+  Sports, already on `main`).
+- **Deviation, `colors` (Step 4):** the plan fixed `brand` at `#be123c` (`brands.ts`) and asked
+  for `gold` from the live site. The site paints neither that crimson nor a gold. Its accents
+  are its `:root` `--primary-color` navy `#002855` (headings, banner backgrounds) and
+  `--secondary-color` red `#a83338` (page titles, button tiles), read in Claude in Chrome on
+  2026-12-16. Navy as `gold` would vanish in dark mode, where the section's ink is mixed from
+  `gold`, and `#a83338` beside `#be123c` would be two near-identical reds. Country Day's
+  precedent is to reuse the pair its Learning Support section already uses, and Providence
+  Day's Learning Support uses exactly the site pair. So the file ships
+  `{ brand: '#002855', gold: '#a83338' }`, with the reason in its header comment. Browser
+  check: ink 14.8:1 (light) and 14.4:1 (dark); the red rule is 5.9:1 in light and 2.7:1 in
+  dark (a decorative rule), and the chips and figures read clearly in both.
+- **Wording (Step 5):** one change, forced by the plain-language hook. The Strategic
+  Framework entry's 36-word sentence became "It sets goals in six areas. They are leading
+  the education field; …". Everything else is the plan's draft.
+- **Every source constant is cited** by at least one card; none was dropped.
+- **`$27.8 million+` and `$40 million+` kept as values.** `check:moneytext` (10,242 strings,
+  10 locales) and the browser render them cleanly, so the plan's fallback was not needed.
+- **Schema (Step 8):** every listed data point is in `DATA-SCHEMA.md`. Two expectations did
+  not match the generator's format and are not gaps: this section has no "Schools with
+  data" line (the `3/13` shows in its `redesign-research` row), and a note shows as the
+  generic `*Note paragraph*` row (as Latin's Nest note does). Added beyond the plan: the
+  generator's hardcoded dependents paragraph for this area now names Providence Day's five
+  restated figures, matching the README.
+- **Dependents (Step 7):** the README and the data file's header say **five** restated
+  figures (68%, 73, 2007, $55 million, $27.8 million). The plan's Step 6 did not give a
+  count. `npm run dependents` prints the two new School at a Glance review items, and a
+  simulated hook edit on each new trigger prints the `international-travel` and
+  `financial-aid-tuition` entries. `notify_dependents.test.mjs`: 8/8 pass.
+- **Coverage floor (Step 9):** Providence Day 11/13 → 12/13 areas (46/46 rows unchanged).
+  Davidson Day stays the floor at 34/46 rows (73%), 9/13 areas. `check:cardlink`: ok, no
+  update needed.
+- **Checks (Step 10):**
+  - `tsc -b` clean and `npm run build` green.
+  - `check:plain`: the new file has 0 flagged and 0 passages above grade 10.
+  - `check:spelling`: 0 British forms. `check:consistency`: R1–R7 and R9–R16 clean.
+  - R8: no conflict on 73, 68%, $55 million or $27.8 million.
+  - Student-name check over the data file, the content JSON, the docs note, the record and the schema doc: clean. Every name is an adult in an adult role.
+- **Browser (headless installed Chrome, `vite preview`), 1280 light, 1280 dark and 390, every card open:**
+  - Order: Welcome → School at a Glance → Latest News, the same in the rail.
+  - Four tiles. Five cards two-up when closed, with History across the last row.
+  - NOT STATED chips 1 / 3 / 0 / 2 / 0, with the legend on the first, second and fourth cards only.
+  - "10 entries" and "14 entries" scroll boxes; all three links point to their pages.
+  - No verify text in production; 0 overflow; 0 clipped.
+  - `#school-at-a-glance/history` opens in view.
+  - Country Day's and Latin's sections are unchanged (4 tiles, same chips and captions).
+- **`audit:mobile` (Step 11), default scope:** three pages at 320, 360 and 390 px, 0 broken, 0 overflow.

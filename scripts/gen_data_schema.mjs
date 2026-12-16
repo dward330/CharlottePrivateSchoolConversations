@@ -1041,7 +1041,11 @@ for (const s of STRUCTURED) {
     w('another area prints**, except the dependents registered in `scripts/data_dependents.json`')
     w('(for Country Day, five figures College Support also prints: the 536 Upper School students,')
     w('the 330-acre farm, and the Upper School\'s 83 staff, 82% with advanced degrees and 100% in')
-    w('professional development; for Charlotte Latin, the 128-acre campus Sports also prints).')
+    w('professional development; for Charlotte Latin, the 128-acre campus Sports also prints; for')
+    w('Providence Day, five figures: 68% of Upper School teachers with advanced degrees from College')
+    w('Support, 73 countries of origin and the Global Studies Diploma\'s first year, 2007, from Global')
+    w('Exposure, and the $55 million endowment goal and Charging Forward\'s more than $27.8 million')
+    w('from Financial Aid & Tuition).')
     w('Research bookkeeping goes in a card\'s `verify` list, dev server only.')
     w()
     // Every data point each school carries, read from the per-school files
