@@ -6,6 +6,7 @@
       "t": "नामांकित छात्र",
       "of": "fa248fae",
       "at": [
+        "providence-day:stats[0].label",
         "charlotte-latin:stats[0].label",
         "charlotte-country-day:stats[0].label"
       ]
@@ -14,6 +15,7 @@
       "t": "2026–27, transitional kindergarten से कक्षा 12 तक",
       "of": "c8a95170",
       "at": [
+        "providence-day:stats[0].note",
         "charlotte-latin:stats[0].note"
       ]
     },
@@ -21,7 +23,904 @@
       "t": "हर शिक्षक पर छात्र",
       "of": "c0458070",
       "at": [
+        "providence-day:stats[1].label",
         "charlotte-latin:stats[1].label"
+      ]
+    },
+    {
+      "t": "स्कूल का छात्र-शिक्षक अनुपात",
+      "of": "e84084eb",
+      "at": [
+        "providence-day:stats[1].note"
+      ]
+    },
+    {
+      "t": "दोबारा नामांकन",
+      "of": "9599dc47",
+      "at": [
+        "providence-day:stats[2].label"
+      ]
+    },
+    {
+      "t": "हर साल दोबारा नामांकन कराने वाले छात्र",
+      "of": "f9c1b9f7",
+      "at": [
+        "providence-day:stats[2].note"
+      ]
+    },
+    {
+      "t": "पूर्व छात्र",
+      "of": "28a723a3",
+      "at": [
+        "providence-day:stats[3].label",
+        "charlotte-latin:stats[3].label"
+      ]
+    },
+    {
+      "t": "स्कूल के दुनिया भर के पूर्व छात्र नेटवर्क में",
+      "of": "83526c9e",
+      "at": [
+        "providence-day:stats[3].note"
+      ]
+    },
+    {
+      "t": "2026–27 के लिए Providence Day में transitional kindergarten से कक्षा 12 तक 2,060 छात्र नामांकित हुए। स्कूल के अनुसार हर शिक्षक पर 8 छात्र हैं, और Lower School की कक्षाओं में औसतन 16-22 छात्र होते हैं।",
+      "of": "3a09a1de",
+      "at": [
+        "providence-day:size.headline"
+      ]
+    },
+    {
+      "t": "नामांकित छात्र",
+      "of": "f19866ce",
+      "at": [
+        "providence-day:size.cells[0].title",
+        "charlotte-latin:size.cells[0].title",
+        "charlotte-country-day:size.cells[0].title"
+      ]
+    },
+    {
+      "t": "2026–27 का कुल नामांकन, स्कूल के profile से।",
+      "of": "aa862b42",
+      "at": [
+        "providence-day:size.cells[0].text"
+      ]
+    },
+    {
+      "t": "Lower School के छात्र",
+      "of": "86fca4b2",
+      "at": [
+        "providence-day:size.cells[1].title"
+      ]
+    },
+    {
+      "t": "कक्षा TK–5 के छात्र, Lower School पेज से।",
+      "of": "33421a2e",
+      "at": [
+        "providence-day:size.cells[1].text"
+      ]
+    },
+    {
+      "t": "Middle School के छात्र",
+      "of": "edc51b4c",
+      "at": [
+        "providence-day:size.cells[2].title"
+      ]
+    },
+    {
+      "t": "कक्षा 6–8 के छात्र, Middle School पेज से।",
+      "of": "f08d7a5a",
+      "at": [
+        "providence-day:size.cells[2].text"
+      ]
+    },
+    {
+      "t": "Upper School के छात्र",
+      "of": "91a4e95b",
+      "at": [
+        "providence-day:size.cells[3].title",
+        "charlotte-latin:size.cells[1].title",
+        "charlotte-country-day:size.cells[1].title"
+      ]
+    },
+    {
+      "t": "कक्षा 9–12 के छात्र, Upper School पेज से।",
+      "of": "f3ce3213",
+      "at": [
+        "providence-day:size.cells[3].text"
+      ]
+    },
+    {
+      "t": "हर शिक्षक पर छात्र",
+      "of": "75982a90",
+      "at": [
+        "providence-day:size.cells[4].title",
+        "charlotte-latin:size.cells[3].title"
+      ]
+    },
+    {
+      "t": "स्कूल का “छात्र-शिक्षक अनुपात।” यह कक्षा के आकार जैसा नहीं है।",
+      "of": "1c84c316",
+      "at": [
+        "providence-day:size.cells[4].text"
+      ]
+    },
+    {
+      "t": "कक्षा का औसत आकार, Lower School",
+      "of": "71d49fba",
+      "at": [
+        "providence-day:size.cells[5].title"
+      ]
+    },
+    {
+      "t": "कक्षा TK–5 में हर कक्षा के औसत छात्र।",
+      "of": "55d54b47",
+      "at": [
+        "providence-day:size.cells[5].text"
+      ]
+    },
+    {
+      "t": "कक्षा का औसत आकार, Middle School और Upper School",
+      "of": "7915fb2b",
+      "at": [
+        "providence-day:size.cells[6].title"
+      ]
+    },
+    {
+      "t": "स्कूल कक्षा 6–12 के लिए कक्षा का आकार नहीं बताता।",
+      "of": "4f503e79",
+      "at": [
+        "providence-day:size.cells[6].text"
+      ]
+    },
+    {
+      "t": "पढ़ाई जाने वाली कक्षाएँ",
+      "of": "f6b3267e",
+      "at": [
+        "providence-day:size.cells[7].title",
+        "charlotte-latin:size.cells[5].title"
+      ]
+    },
+    {
+      "t": "TK–12",
+      "of": "0ebb0ed6",
+      "at": [
+        "providence-day:size.cells[7].value",
+        "charlotte-latin:size.cells[5].value"
+      ]
+    },
+    {
+      "t": "transitional kindergarten से कक्षा 12 तक का एक स्वतंत्र, ग़ैर-सांप्रदायिक डे स्कूल।",
+      "of": "57f9ff80",
+      "at": [
+        "providence-day:size.cells[7].text"
+      ]
+    },
+    {
+      "t": "कैंपस",
+      "of": "d83f45a0",
+      "at": [
+        "providence-day:size.cells[8].title",
+        "charlotte-latin:size.cells[6].title"
+      ]
+    },
+    {
+      "t": "45 एकड़",
+      "of": "93e02284",
+      "at": [
+        "providence-day:size.cells[8].value"
+      ]
+    },
+    {
+      "t": "दक्षिण-पूर्व Charlotte में 5800 Sardis Road पर एक कैंपस।",
+      "of": "35f08c63",
+      "at": [
+        "providence-day:size.cells[8].text"
+      ]
+    },
+    {
+      "t": "अश्वेत और अन्य जातीय समूहों के छात्र",
+      "of": "bd607bcd",
+      "at": [
+        "providence-day:size.cells[9].title",
+        "charlotte-country-day:size.cells[8].title"
+      ]
+    },
+    {
+      "t": "उन छात्रों का हिस्सा जो ख़ुद को person of color (अश्वेत या अन्य जातीय समूह) मानते हैं।",
+      "of": "4c60bb21",
+      "at": [
+        "providence-day:size.cells[9].text"
+      ]
+    },
+    {
+      "t": "मूल देश",
+      "of": "b3917148",
+      "at": [
+        "providence-day:size.cells[10].title"
+      ]
+    },
+    {
+      "t": "स्कूल के परिवारों के मूल देश।",
+      "of": "03e30a67",
+      "at": [
+        "providence-day:size.cells[10].text"
+      ]
+    },
+    {
+      "t": "दोबारा नामांकन की दर",
+      "of": "523109e7",
+      "at": [
+        "providence-day:size.cells[11].title",
+        "charlotte-latin:size.cells[7].title",
+        "charlotte-country-day:size.cells[10].title"
+      ]
+    },
+    {
+      "t": "स्कूल की सालाना दोबारा नामांकन की दर।",
+      "of": "99af02ab",
+      "at": [
+        "providence-day:size.cells[11].text"
+      ]
+    },
+    {
+      "t": "पूर्व छात्र",
+      "of": "556de8c3",
+      "at": [
+        "providence-day:size.cells[12].title",
+        "charlotte-latin:size.cells[8].title"
+      ]
+    },
+    {
+      "t": "“4,000 से ज़्यादा पूर्व छात्र,” स्कूल के पूर्व छात्र पेज से। हर स्नातक और पूर्व छात्र Alumni Association (पूर्व छात्र संघ) का सदस्य है।",
+      "of": "859c2278",
+      "at": [
+        "providence-day:size.cells[12].text"
+      ]
+    },
+    {
+      "t": "Lower School में 109 शिक्षक हैं और Middle School में 65। Upper School में 68% शिक्षकों के पास उच्च डिग्रियाँ हैं। स्कूल Upper School के शिक्षकों की गिनती प्रकाशित नहीं करता, और न यह बताता है कि शिक्षक कितने समय तक टिकते हैं।",
+      "of": "f70a6123",
+      "at": [
+        "providence-day:faculty.headline"
+      ]
+    },
+    {
+      "t": "Lower School के शिक्षक",
+      "of": "e2bead82",
+      "at": [
+        "providence-day:faculty.cells[0].title"
+      ]
+    },
+    {
+      "t": "कक्षा TK–5 के शिक्षक, Lower School पेज से।",
+      "of": "e47ad83c",
+      "at": [
+        "providence-day:faculty.cells[0].text"
+      ]
+    },
+    {
+      "t": "Middle School के शिक्षक",
+      "of": "c4fde484",
+      "at": [
+        "providence-day:faculty.cells[1].title"
+      ]
+    },
+    {
+      "t": "कक्षा 6–8 के शिक्षक, Middle School पेज से।",
+      "of": "94a5c764",
+      "at": [
+        "providence-day:faculty.cells[1].text"
+      ]
+    },
+    {
+      "t": "Upper School के शिक्षक",
+      "of": "877c55a9",
+      "at": [
+        "providence-day:faculty.cells[2].title"
+      ]
+    },
+    {
+      "t": "स्कूल कक्षा 9–12 के शिक्षकों की गिनती नहीं देता।",
+      "of": "1cdda125",
+      "at": [
+        "providence-day:faculty.cells[2].text"
+      ]
+    },
+    {
+      "t": "उच्च डिग्रियाँ, Upper School",
+      "of": "2e34519a",
+      "at": [
+        "providence-day:faculty.cells[3].title",
+        "charlotte-latin:faculty.cells[2].title",
+        "charlotte-country-day:faculty.cells[2].title"
+      ]
+    },
+    {
+      "t": "Upper School के उन शिक्षकों का हिस्सा जिनके पास उच्च डिग्री है, जैसे मास्टर्स।",
+      "of": "90a6fae5",
+      "at": [
+        "providence-day:faculty.cells[3].text"
+      ]
+    },
+    {
+      "t": "उच्च डिग्रियाँ, Lower School और Middle School",
+      "of": "ef00b22d",
+      "at": [
+        "providence-day:faculty.cells[4].title",
+        "charlotte-latin:faculty.cells[3].title",
+        "charlotte-country-day:faculty.cells[3].title"
+      ]
+    },
+    {
+      "t": "स्कूल यह आँकड़ा केवल Upper School के लिए प्रकाशित करता है।",
+      "of": "35771d05",
+      "at": [
+        "providence-day:faculty.cells[4].text",
+        "charlotte-latin:faculty.cells[3].text",
+        "charlotte-country-day:faculty.cells[3].text"
+      ]
+    },
+    {
+      "t": "मास्टर्स डिग्रियाँ",
+      "of": "6812037e",
+      "at": [
+        "providence-day:faculty.cells[5].title"
+      ]
+    },
+    {
+      "t": "सभी शिक्षकों के पास कुल मास्टर्स डिग्रियाँ, स्कूल के strategic framework (रणनीतिक ढाँचे) से।",
+      "of": "6d110592",
+      "at": [
+        "providence-day:faculty.cells[5].text"
+      ]
+    },
+    {
+      "t": "डॉक्टरेट डिग्रियाँ",
+      "of": "3452574f",
+      "at": [
+        "providence-day:faculty.cells[6].title"
+      ]
+    },
+    {
+      "t": "सभी शिक्षकों के पास कुल डॉक्टरेट डिग्रियाँ (Ph.D.), स्कूल के strategic framework (रणनीतिक ढाँचे) से।",
+      "of": "da4a3421",
+      "at": [
+        "providence-day:faculty.cells[6].text"
+      ]
+    },
+    {
+      "t": "अश्वेत और अन्य जातीय समूहों के शिक्षक",
+      "of": "2bc7df37",
+      "at": [
+        "providence-day:faculty.cells[7].title",
+        "charlotte-country-day:faculty.cells[5].title"
+      ]
+    },
+    {
+      "t": "उन शिक्षकों का हिस्सा जो ख़ुद को person of color (अश्वेत या अन्य जातीय समूह) मानते हैं।",
+      "of": "e0c445c3",
+      "at": [
+        "providence-day:faculty.cells[7].text"
+      ]
+    },
+    {
+      "t": "शिक्षक कितने समय तक टिकते हैं",
+      "of": "32fded25",
+      "at": [
+        "providence-day:faculty.cells[8].title",
+        "charlotte-latin:faculty.cells[5].title",
+        "charlotte-country-day:faculty.cells[6].title"
+      ]
+    },
+    {
+      "t": "स्कूल यह प्रकाशित नहीं करता कि शिक्षक PD में कितने साल टिकते हैं।",
+      "of": "fc584e19",
+      "at": [
+        "providence-day:faculty.cells[8].text"
+      ]
+    },
+    {
+      "t": "Teaching Fellows (शिक्षण फ़ेलो).",
+      "of": "1a361740",
+      "at": [
+        "providence-day:faculty.note.strong"
+      ]
+    },
+    {
+      "t": "स्कूल हाल ही में कॉलेज से स्नातक हुए लोगों को Teaching Fellows के रूप में रखता है। यह अगस्त से जून तक का एक साल का, पूर्णकालिक पद है। हर फ़ेलो एक शैक्षणिक विभाग और कार्यक्रम के निदेशक के साथ काम करता है।",
+      "of": "f5a2215e",
+      "at": [
+        "providence-day:faculty.note.text"
+      ]
+    },
+    {
+      "t": "Southern Association of Independent Schools और Southern Association of Colleges and Schools, Providence Day को मान्यता देते हैं। 2011 से स्कूल का नेतृत्व Dr. Glyn Cowlishaw के हाथ में है, और एक Board of Trustees इसका संचालन देखता है।",
+      "of": "59f7965d",
+      "at": [
+        "providence-day:governance.headline"
+      ]
+    },
+    {
+      "t": "Southern Association of Independent Schools",
+      "of": "3616831c",
+      "at": [
+        "providence-day:governance.groups[0].entries[0].title",
+        "charlotte-latin:governance.groups[0].entries[0].title",
+        "charlotte-country-day:governance.groups[0].entries[1].title"
+      ]
+    },
+    {
+      "t": "दक्षिणी अमेरिका के स्वतंत्र स्कूलों के लिए एक मान्यता संस्था (SAIS)।",
+      "of": "67a0023b",
+      "at": [
+        "providence-day:governance.groups[0].entries[0].text"
+      ]
+    },
+    {
+      "t": "Southern Association of Colleges and Schools",
+      "of": "256c3797",
+      "at": [
+        "providence-day:governance.groups[0].entries[1].title",
+        "charlotte-country-day:governance.groups[0].entries[0].title"
+      ]
+    },
+    {
+      "t": "स्कूलों और कॉलेजों के लिए एक क्षेत्रीय मान्यता संस्था (SACS)।",
+      "of": "1a5d772c",
+      "at": [
+        "providence-day:governance.groups[0].entries[1].text"
+      ]
+    },
+    {
+      "t": "राष्ट्रीय और राज्य स्तर के संघ",
+      "of": "350ab67d",
+      "at": [
+        "providence-day:governance.groups[0].entries[2].title",
+        "charlotte-country-day:governance.groups[0].entries[2].title"
+      ]
+    },
+    {
+      "t": "NAIS, NCAIS, SAIS, ERB, NACAC, SACAC, ACCIS और College Board। स्कूल Global Online Academy का भी सदस्य है, जो ऑनलाइन कोर्स का एक नेटवर्क है।",
+      "of": "745abad1",
+      "at": [
+        "providence-day:governance.groups[0].entries[2].text"
+      ]
+    },
+    {
+      "t": "Dr. Glyn Cowlishaw, स्कूल प्रमुख (Head of School)",
+      "of": "a4192c53",
+      "at": [
+        "providence-day:governance.groups[0].entries[3].title"
+      ]
+    },
+    {
+      "t": "2011 से Head of School। 2026–27 स्कूल वर्ष के अंत में सेवानिवृत्ति।",
+      "of": "9d084614",
+      "at": [
+        "providence-day:governance.groups[0].entries[3].text"
+      ]
+    },
+    {
+      "t": "Dr. Michael Magno, आने वाले स्कूल प्रमुख (Head of School)",
+      "of": "52f1460b",
+      "at": [
+        "providence-day:governance.groups[0].entries[4].title"
+      ]
+    },
+    {
+      "t": "2024 से Associate Head of School (उप-प्रमुख)। जून 2027 से Head of School। 2002 में Middle School में विज्ञान शिक्षक के रूप में स्कूल से जुड़े।",
+      "of": "6792c33a",
+      "at": [
+        "providence-day:governance.groups[0].entries[4].text"
+      ]
+    },
+    {
+      "t": "डिवीज़न प्रमुख",
+      "of": "f12f921d",
+      "at": [
+        "providence-day:governance.groups[0].entries[5].title",
+        "charlotte-latin:governance.groups[0].entries[2].title",
+        "charlotte-country-day:governance.groups[0].entries[4].title"
+      ]
+    },
+    {
+      "t": "Lower School का नेतृत्व Erin Harper के पास है, Middle School का Lee Tappy के पास और Upper School का Tosha Arriola के पास।",
+      "of": "13971c65",
+      "at": [
+        "providence-day:governance.groups[0].entries[5].text"
+      ]
+    },
+    {
+      "t": "ट्रस्टी बोर्ड (Board of Trustees), 2026–27",
+      "of": "2dc283a7",
+      "at": [
+        "providence-day:governance.groups[0].entries[6].title",
+        "charlotte-latin:governance.groups[0].entries[3].title",
+        "charlotte-country-day:governance.groups[0].entries[5].title"
+      ]
+    },
+    {
+      "t": "बोर्ड के अध्यक्ष James J. Ratchford, III हैं। उपाध्यक्ष Collin Ricks हैं, कोषाध्यक्ष Tareq Amin और सचिव Edward Henegar। स्कूल हर ट्रस्टी का नाम देता है। बोर्ड धन-संग्रह की चार प्राथमिकताएँ तय करता है: Annual Fund (वार्षिक कोष), एंडोमेंट, पूँजीगत परियोजनाएँ और नियोजित दान (planned giving)।",
+      "of": "d9812621",
+      "at": [
+        "providence-day:governance.groups[0].entries[6].text"
+      ]
+    },
+    {
+      "t": "पूर्व छात्र संघ (Alumni Association)",
+      "of": "54f33b28",
+      "at": [
+        "providence-day:governance.groups[0].entries[7].title"
+      ]
+    },
+    {
+      "t": "हर स्नातक और पूर्व छात्र इसका सदस्य है। Marcus Hughes ’05 इसके पूर्व छात्र बोर्ड (Board of Alumni) के अध्यक्ष हैं।",
+      "of": "4c5b5d96",
+      "at": [
+        "providence-day:governance.groups[0].entries[7].text"
+      ]
+    },
+    {
+      "t": "स्कूल का मिशन",
+      "of": "71e11ede",
+      "at": [
+        "providence-day:governance.groups[0].entries[8].title",
+        "charlotte-latin:governance.groups[0].entries[4].title",
+        "charlotte-country-day:governance.groups[0].entries[6].title"
+      ]
+    },
+    {
+      "t": "“Providence Day School का उद्देश्य अपने छात्रों में सीखने के प्रति लगन, व्यक्तिगत ईमानदारी के प्रति प्रतिबद्धता और सामाजिक ज़िम्मेदारी की भावना जगाना है।”",
+      "of": "6ca98f96",
+      "at": [
+        "providence-day:governance.groups[0].entries[8].text"
+      ]
+    },
+    {
+      "t": "रणनीतिक ढाँचा (Strategic Framework)",
+      "of": "22e3a236",
+      "at": [
+        "providence-day:governance.groups[0].entries[9].title"
+      ]
+    },
+    {
+      "t": "स्कूल की रणनीतिक योजना, जिसे स्कूल “2030 & Beyond” भी कहता है। यह छह क्षेत्रों में लक्ष्य तय करती है। ये हैं: शिक्षा के क्षेत्र में अगुवाई; समानता, समावेश और अपनापन; स्वास्थ्य और भलाई; शिक्षक और कर्मचारी; कैंपस; और भविष्य के लिए संसाधन।",
+      "of": "e799305b",
+      "at": [
+        "providence-day:governance.groups[0].entries[9].text"
+      ]
+    },
+    {
+      "t": "Providence Day के संघीय कर रिटर्न के अनुसार 30 जून 2025 को उसका एंडोमेंट $28,668,134 था। स्कूल का लक्ष्य 2030 तक इसे $55 मिलियन तक बढ़ाना है। उसके Charging Forward अभियान ने $27.8 मिलियन से ज़्यादा जुटाए।",
+      "of": "9f7fb068",
+      "at": [
+        "providence-day:finances.headline"
+      ]
+    },
+    {
+      "t": "एंडोमेंट",
+      "of": "c8b0b84c",
+      "at": [
+        "providence-day:finances.cells[0].title",
+        "charlotte-latin:finances.cells[4].title",
+        "charlotte-country-day:finances.cells[0].title"
+      ]
+    },
+    {
+      "t": "एंडोमेंट वह पैसा है जिसे स्कूल निवेश करता है और जिसमें से हर साल ख़र्च के लिए राशि निकालता है। यह 30 जून 2025 को इसका आकार है, स्कूल के संघीय कर रिटर्न (Form 990) से।",
+      "of": "b32cb71e",
+      "at": [
+        "providence-day:finances.cells[0].text"
+      ]
+    },
+    {
+      "t": "एंडोमेंट का लक्ष्य",
+      "of": "22077b6f",
+      "at": [
+        "providence-day:finances.cells[1].title"
+      ]
+    },
+    {
+      "t": "$55 मिलियन",
+      "of": "21a19315",
+      "at": [
+        "providence-day:finances.cells[1].value"
+      ]
+    },
+    {
+      "t": "स्कूल का strategic framework (रणनीतिक ढाँचा) 2030 तक $55 मिलियन का लक्ष्य तय करता है।",
+      "of": "f67193aa",
+      "at": [
+        "providence-day:finances.cells[1].text"
+      ]
+    },
+    {
+      "t": "एंडोमेंट कोष",
+      "of": "dd414335",
+      "at": [
+        "providence-day:finances.cells[2].title"
+      ]
+    },
+    {
+      "t": "“चालीस से ज़्यादा एंडोमेंट कोष” पढ़ाई, छात्र पुरस्कारों और कर्मचारियों के प्रशिक्षण में मदद करते हैं।",
+      "of": "b4d9f30c",
+      "at": [
+        "providence-day:finances.cells[2].text"
+      ]
+    },
+    {
+      "t": "वार्षिक कोष में जुटाई गई राशि",
+      "of": "ffde46df",
+      "at": [
+        "providence-day:finances.cells[3].title"
+      ]
+    },
+    {
+      "t": "Annual Fund (वार्षिक कोष) हर साल के बजट का एक हिस्सा पूरा करता है। स्कूल यह प्रकाशित नहीं करता कि इसमें कितना पैसा जुटता है।",
+      "of": "6c7d2432",
+      "at": [
+        "providence-day:finances.cells[3].text"
+      ]
+    },
+    {
+      "t": "ट्यूशन कितना ख़र्च पूरा करती है",
+      "of": "651fc405",
+      "at": [
+        "providence-day:finances.cells[4].title",
+        "charlotte-latin:finances.cells[8].title",
+        "charlotte-country-day:finances.cells[3].title"
+      ]
+    },
+    {
+      "t": "स्कूल यह नहीं बताता कि ट्यूशन उसके ख़र्च का कितना हिस्सा पूरा करती है।",
+      "of": "cd9b1c8a",
+      "at": [
+        "providence-day:finances.cells[4].text"
+      ]
+    },
+    {
+      "t": "Charging Forward अभियान",
+      "of": "6c3fbde7",
+      "at": [
+        "providence-day:finances.cells[5].title"
+      ]
+    },
+    {
+      "t": "$27.8 मिलियन+",
+      "of": "e51169df",
+      "at": [
+        "providence-day:finances.cells[5].value"
+      ]
+    },
+    {
+      "t": "पूँजी अभियान (capital campaign) इमारतों और दूसरी लंबी अवधि की परियोजनाओं के लिए पैसा जुटाता है। यह अभियान 2013 से 2018 तक चला। इससे DeMayo Gateway Center, Levine Academic Center और एक पार्किंग डेक बने, और एंडोमेंट दोगुना हुआ।",
+      "of": "76bcb431",
+      "at": [
+        "providence-day:finances.cells[5].text"
+      ]
+    },
+    {
+      "t": "Cornerstone Society",
+      "of": "beb76137",
+      "at": [
+        "providence-day:finances.cells[6].title"
+      ]
+    },
+    {
+      "t": "$40 मिलियन+",
+      "of": "d03d3b8c",
+      "at": [
+        "providence-day:finances.cells[6].value"
+      ]
+    },
+    {
+      "t": "उन दानदाताओं का कुल दान जिन्होंने अपने जीवन भर में $100,000 या उससे ज़्यादा दिया है।",
+      "of": "f4c85c8a",
+      "at": [
+        "providence-day:finances.cells[6].text"
+      ]
+    },
+    {
+      "t": "Providence Day 1970 में खुला, जब 12 संस्थापकों ने इसे सिर्फ़ 30 दिनों में शुरू किया। 1987 से चले पूँजी अभियानों से इसके कला केंद्र, पुस्तकालय, खेल केंद्र और नई इमारतों का ख़र्च पूरा हुआ।",
+      "of": "b3704bce",
+      "at": [
+        "providence-day:history.headline"
+      ]
+    },
+    {
+      "t": "स्कूल खुलता है",
+      "of": "98ab1ae9",
+      "at": [
+        "providence-day:history.groups[0].entries[0].title",
+        "charlotte-latin:history.groups[0].entries[0].title",
+        "charlotte-country-day:history.groups[0].entries[0].title"
+      ]
+    },
+    {
+      "t": "बारह संस्थापक सिर्फ़ 30 दिनों में एक विचार को चालू स्कूल में बदल देते हैं। अभिभावक कक्षाएँ रंगते हैं, घास काटते हैं, दोपहर का खाना परोसते हैं और एक कारपोर्ट को कक्षा में बदल देते हैं।",
+      "of": "8dce2f5f",
+      "at": [
+        "providence-day:history.groups[0].entries[0].text"
+      ]
+    },
+    {
+      "t": "Soaring to the Future",
+      "of": "de948b01",
+      "at": [
+        "providence-day:history.groups[0].entries[1].title"
+      ]
+    },
+    {
+      "t": "यह अभियान McMahon Fine Arts Center का ख़र्च उठाता है, जो 1990 में खुलता है।",
+      "of": "fd357062",
+      "at": [
+        "providence-day:history.groups[0].entries[1].text"
+      ]
+    },
+    {
+      "t": "The Campaign for Providence Day School",
+      "of": "b34d8f2c",
+      "at": [
+        "providence-day:history.groups[0].entries[2].title"
+      ]
+    },
+    {
+      "t": "यह Dickson-Hemby Technology Center बनाने के लिए $4.2 मिलियन जुटाता है, जिसमें विज्ञान और कंप्यूटर लैब और 125 सीटों वाला एक लेक्चर हॉल है।",
+      "of": "73581568",
+      "at": [
+        "providence-day:history.groups[0].entries[2].text"
+      ]
+    },
+    {
+      "t": "Tomorrow Begins Today",
+      "of": "f13b3fc5",
+      "at": [
+        "providence-day:history.groups[0].entries[3].title"
+      ]
+    },
+    {
+      "t": "यह Thompson-Jones Library, Mosack Athletic Center, एंडोमेंट और Annual Fund (वार्षिक कोष) के लिए $15.5 मिलियन जुटाता है।",
+      "of": "601c1dab",
+      "at": [
+        "providence-day:history.groups[0].entries[3].text"
+      ]
+    },
+    {
+      "t": "Building the Foundations for Life",
+      "of": "43c08c3f",
+      "at": [
+        "providence-day:history.groups[0].entries[4].title"
+      ]
+    },
+    {
+      "t": "यह Brinkley Family Dining Hall और McMahon Fine Arts Center को बेहतर बनाने के लिए $2.35 मिलियन जुटाता है।",
+      "of": "b6249e05",
+      "at": [
+        "providence-day:history.groups[0].entries[4].text"
+      ]
+    },
+    {
+      "t": "Global Studies Diploma (वैश्विक अध्ययन डिप्लोमा)",
+      "of": "8c7895a4",
+      "at": [
+        "providence-day:history.groups[0].entries[5].title"
+      ]
+    },
+    {
+      "t": "स्कूल वैश्विक अध्ययन में एक दूसरा डिप्लोमा देना शुरू करता है।",
+      "of": "1349de3a",
+      "at": [
+        "providence-day:history.groups[0].entries[5].text"
+      ]
+    },
+    {
+      "t": "एक नए Head of School",
+      "of": "807d7f57",
+      "at": [
+        "providence-day:history.groups[0].entries[6].title",
+        "providence-day:history.groups[0].entries[13].title",
+        "charlotte-latin:history.groups[0].entries[3].title",
+        "charlotte-country-day:history.groups[0].entries[13].title",
+        "charlotte-country-day:history.groups[0].entries[17].title"
+      ]
+    },
+    {
+      "t": "Dr. Glyn Cowlishaw को Head of School नियुक्त किया जाता है।",
+      "of": "4b7306a5",
+      "at": [
+        "providence-day:history.groups[0].entries[6].text"
+      ]
+    },
+    {
+      "t": "Charging Forward",
+      "of": "f3f4316b",
+      "at": [
+        "providence-day:history.groups[0].entries[7].title"
+      ]
+    },
+    {
+      "t": "अभियान दिसंबर 2018 में $27.8 मिलियन से ज़्यादा जुटाकर पूरा होता है।",
+      "of": "b3a8c3b4",
+      "at": [
+        "providence-day:history.groups[0].entries[7].text"
+      ]
+    },
+    {
+      "t": "Levine Academic Center खुलता है",
+      "of": "edcd0aca",
+      "at": [
+        "providence-day:history.groups[0].entries[8].title"
+      ]
+    },
+    {
+      "t": "वहाँ कक्षाएँ जनवरी 2018 में शुरू होती हैं।",
+      "of": "6e28ff6a",
+      "at": [
+        "providence-day:history.groups[0].entries[8].text"
+      ]
+    },
+    {
+      "t": "Brewster Field खुलता है",
+      "of": "45fd5654",
+      "at": [
+        "providence-day:history.groups[0].entries[9].title"
+      ]
+    },
+    {
+      "t": "रोशनी वाला एक टर्फ़ मैदान, अभ्यास, मैचों और स्कूल के दिन के उपयोग के लिए।",
+      "of": "2d060c03",
+      "at": [
+        "providence-day:history.groups[0].entries[9].text"
+      ]
+    },
+    {
+      "t": "50वाँ दीक्षांत समारोह",
+      "of": "61235e14",
+      "at": [
+        "providence-day:history.groups[0].entries[10].title"
+      ]
+    },
+    {
+      "t": "2024 का बैच स्कूल का 50वाँ दीक्षांत समारोह मनाता है।",
+      "of": "5276424c",
+      "at": [
+        "providence-day:history.groups[0].entries[10].text"
+      ]
+    },
+    {
+      "t": "Auerbach Hall खुलता है",
+      "of": "e4f8fc98",
+      "at": [
+        "providence-day:history.groups[0].entries[11].title"
+      ]
+    },
+    {
+      "t": "सबसे छोटे छात्रों के लिए एक इमारत, जिसमें संवर्धन (enrichment) कार्यक्रम, नर्स का कक्ष और दफ़्तर हैं।",
+      "of": "15f5a0fc",
+      "at": [
+        "providence-day:history.groups[0].entries[11].text"
+      ]
+    },
+    {
+      "t": "अगले Head of School के नाम की घोषणा",
+      "of": "a172c833",
+      "at": [
+        "providence-day:history.groups[0].entries[12].title"
+      ]
+    },
+    {
+      "t": "जनवरी में Board of Trustees, Dr. Cowlishaw के बाद पद संभालने के लिए Dr. Michael Magno का नाम घोषित करता है।",
+      "of": "71592d71",
+      "at": [
+        "providence-day:history.groups[0].entries[12].text"
+      ]
+    },
+    {
+      "t": "Dr. Cowlishaw 2026–27 स्कूल वर्ष के बाद सेवानिवृत्त होते हैं, और जून में Dr. Magno, Head of School बनते हैं।",
+      "of": "e34cd6a9",
+      "at": [
+        "providence-day:history.groups[0].entries[13].text"
       ]
     },
     {
@@ -46,13 +945,6 @@
       ]
     },
     {
-      "t": "पूर्व छात्र",
-      "of": "28a723a3",
-      "at": [
-        "charlotte-latin:stats[3].label"
-      ]
-    },
-    {
       "t": "पूरे देश में",
       "of": "5eaa0c39",
       "at": [
@@ -67,26 +959,10 @@
       ]
     },
     {
-      "t": "नामांकित छात्र",
-      "of": "f19866ce",
-      "at": [
-        "charlotte-latin:size.cells[0].title",
-        "charlotte-country-day:size.cells[0].title"
-      ]
-    },
-    {
       "t": "2026–27 का कुल नामांकन, स्कूल के Upper School profile से।",
       "of": "4796edf0",
       "at": [
         "charlotte-latin:size.cells[0].text"
-      ]
-    },
-    {
-      "t": "Upper School के छात्र",
-      "of": "91a4e95b",
-      "at": [
-        "charlotte-latin:size.cells[1].title",
-        "charlotte-country-day:size.cells[1].title"
       ]
     },
     {
@@ -109,13 +985,6 @@
       "of": "463dbd4e",
       "at": [
         "charlotte-latin:size.cells[2].text"
-      ]
-    },
-    {
-      "t": "हर शिक्षक पर छात्र",
-      "of": "75982a90",
-      "at": [
-        "charlotte-latin:size.cells[3].title"
       ]
     },
     {
@@ -142,31 +1011,10 @@
       ]
     },
     {
-      "t": "पढ़ाई जाने वाली कक्षाएँ",
-      "of": "f6b3267e",
-      "at": [
-        "charlotte-latin:size.cells[5].title"
-      ]
-    },
-    {
-      "t": "TK–12",
-      "of": "0ebb0ed6",
-      "at": [
-        "charlotte-latin:size.cells[5].value"
-      ]
-    },
-    {
       "t": "transitional kindergarten से कक्षा 12 तक का एक ग़ैर-सांप्रदायिक डे स्कूल। छात्रों की संख्या सबसे ज़्यादा TK, kindergarten, कक्षा 6 और कक्षा 9 में बढ़ती है, और स्कूल हर कक्षा के लिए आवेदन लेता है।",
       "of": "c98a327a",
       "at": [
         "charlotte-latin:size.cells[5].text"
-      ]
-    },
-    {
-      "t": "कैंपस",
-      "of": "d83f45a0",
-      "at": [
-        "charlotte-latin:size.cells[6].title"
       ]
     },
     {
@@ -184,25 +1032,10 @@
       ]
     },
     {
-      "t": "दोबारा नामांकन की दर",
-      "of": "523109e7",
-      "at": [
-        "charlotte-latin:size.cells[7].title",
-        "charlotte-country-day:size.cells[10].title"
-      ]
-    },
-    {
       "t": "स्कूल यह प्रकाशित नहीं करता कि हर साल कितने छात्र लौटते हैं।",
       "of": "807be422",
       "at": [
         "charlotte-latin:size.cells[7].text"
-      ]
-    },
-    {
-      "t": "पूर्व छात्र",
-      "of": "556de8c3",
-      "at": [
-        "charlotte-latin:size.cells[8].title"
       ]
     },
     {
@@ -248,34 +1081,10 @@
       ]
     },
     {
-      "t": "उच्च डिग्रियाँ, Upper School",
-      "of": "2e34519a",
-      "at": [
-        "charlotte-latin:faculty.cells[2].title",
-        "charlotte-country-day:faculty.cells[2].title"
-      ]
-    },
-    {
       "t": "Upper School के उन शिक्षकों का हिस्सा जिनके पास उच्च डिग्री है, जैसे मास्टर्स।",
       "of": "68e3fe4f",
       "at": [
         "charlotte-latin:faculty.cells[2].text"
-      ]
-    },
-    {
-      "t": "उच्च डिग्रियाँ, Lower School और Middle School",
-      "of": "ef00b22d",
-      "at": [
-        "charlotte-latin:faculty.cells[3].title",
-        "charlotte-country-day:faculty.cells[3].title"
-      ]
-    },
-    {
-      "t": "स्कूल यह आँकड़ा केवल Upper School के लिए प्रकाशित करता है।",
-      "of": "35771d05",
-      "at": [
-        "charlotte-latin:faculty.cells[3].text",
-        "charlotte-country-day:faculty.cells[3].text"
       ]
     },
     {
@@ -291,14 +1100,6 @@
       "of": "352f1ff9",
       "at": [
         "charlotte-latin:faculty.cells[4].text"
-      ]
-    },
-    {
-      "t": "शिक्षक कितने समय तक टिकते हैं",
-      "of": "32fded25",
-      "at": [
-        "charlotte-latin:faculty.cells[5].title",
-        "charlotte-country-day:faculty.cells[6].title"
       ]
     },
     {
@@ -330,14 +1131,6 @@
       ]
     },
     {
-      "t": "Southern Association of Independent Schools",
-      "of": "3616831c",
-      "at": [
-        "charlotte-latin:governance.groups[0].entries[0].title",
-        "charlotte-country-day:governance.groups[0].entries[1].title"
-      ]
-    },
-    {
       "t": "दक्षिणी अमेरिका के स्वतंत्र स्कूलों के लिए एक मान्यता संस्था। स्वतंत्र स्कूल का संचालन उसका अपना बोर्ड ऑफ़ ट्रस्टीज़ करता है।",
       "of": "3cba212a",
       "at": [
@@ -360,14 +1153,6 @@
       ]
     },
     {
-      "t": "डिवीज़न प्रमुख",
-      "of": "f12f921d",
-      "at": [
-        "charlotte-latin:governance.groups[0].entries[2].title",
-        "charlotte-country-day:governance.groups[0].entries[4].title"
-      ]
-    },
-    {
       "t": "Lower School का नेतृत्व Casey Martin के पास है, Middle School का Louisa Polos के पास और Upper School का Tracey Vanneste के पास। Sonja Taylor उप-प्रमुख (Associate Head of School) हैं, और Greg Miles मुख्य वित्त और संचालन अधिकारी (Chief Financial and Operations Officer) हैं।",
       "of": "05ba92da",
       "at": [
@@ -375,26 +1160,10 @@
       ]
     },
     {
-      "t": "ट्रस्टी बोर्ड (Board of Trustees), 2026–27",
-      "of": "2dc283a7",
-      "at": [
-        "charlotte-latin:governance.groups[0].entries[3].title",
-        "charlotte-country-day:governance.groups[0].entries[5].title"
-      ]
-    },
-    {
       "t": "बोर्ड के अध्यक्ष John Comly हैं, और उपाध्यक्ष Ed McMahan हैं। ट्रस्टी स्वयंसेवक हैं। वे स्कूल की नीतियाँ तय करते हैं, उसकी रणनीतिक योजना की निगरानी करते हैं और उसके सालाना बजट के लिए ज़िम्मेदार हैं। स्कूल हर ट्रस्टी का नाम देता है। बोर्ड National Association of Independent Schools (NAIS) के Principles of Good Practice (अच्छे आचरण के सिद्धांत) का पालन करता है।",
       "of": "5b39f7f7",
       "at": [
         "charlotte-latin:governance.groups[0].entries[3].text"
-      ]
-    },
-    {
-      "t": "स्कूल का मिशन",
-      "of": "71e11ede",
-      "at": [
-        "charlotte-latin:governance.groups[0].entries[4].title",
-        "charlotte-country-day:governance.groups[0].entries[6].title"
       ]
     },
     {
@@ -482,14 +1251,6 @@
       ]
     },
     {
-      "t": "एंडोमेंट",
-      "of": "c8b0b84c",
-      "at": [
-        "charlotte-latin:finances.cells[4].title",
-        "charlotte-country-day:finances.cells[0].title"
-      ]
-    },
-    {
       "t": "30 जून 2025 को इसका आकार, स्कूल के संघीय कर रिटर्न (Form 990) से। स्कूल ने अपना एंडोमेंट 1980 के दशक में शुरू किया।",
       "of": "73264c24",
       "at": [
@@ -539,14 +1300,6 @@
       ]
     },
     {
-      "t": "ट्यूशन कितना ख़र्च पूरा करती है",
-      "of": "651fc405",
-      "at": [
-        "charlotte-latin:finances.cells[8].title",
-        "charlotte-country-day:finances.cells[3].title"
-      ]
-    },
-    {
       "t": "स्कूल कहता है कि “ट्यूशन Charlotte Latin की शिक्षा की लागत का केवल 83% पूरा करती है।” बाक़ी अंतर दान से पूरा होता है।",
       "of": "a56d665f",
       "at": [
@@ -582,14 +1335,6 @@
       ]
     },
     {
-      "t": "स्कूल खुलता है",
-      "of": "98ab1ae9",
-      "at": [
-        "charlotte-latin:history.groups[0].entries[0].title",
-        "charlotte-country-day:history.groups[0].entries[0].title"
-      ]
-    },
-    {
       "t": "Frank R. Thies, Jr. के नेतृत्व में तेरह संस्थापक ट्रस्टी एक ऐसा स्कूल शुरू करते हैं जहाँ “शैक्षणिक उत्कृष्टता को बढ़ावा मिलता है, नेतृत्व को निखारा जाता है, उदार कलाओं (liberal arts) को महत्व दिया जाता है, और phonics पर आधारित पढ़ना सिखाना ज़रूरी है।”",
       "of": "f52f4cd4",
       "at": [
@@ -622,15 +1367,6 @@
       "of": "c5a3c903",
       "at": [
         "charlotte-latin:history.groups[0].entries[2].text"
-      ]
-    },
-    {
-      "t": "एक नए Head of School",
-      "of": "807d7f57",
-      "at": [
-        "charlotte-latin:history.groups[0].entries[3].title",
-        "charlotte-country-day:history.groups[0].entries[13].title",
-        "charlotte-country-day:history.groups[0].entries[17].title"
       ]
     },
     {
@@ -1055,13 +1791,6 @@
       ]
     },
     {
-      "t": "अश्वेत और अन्य जातीय समूहों के छात्र",
-      "of": "bd607bcd",
-      "at": [
-        "charlotte-country-day:size.cells[8].title"
-      ]
-    },
-    {
       "t": "स्कूल के 2026–27 profile से।",
       "of": "6906fcb7",
       "at": [
@@ -1147,13 +1876,6 @@
       ]
     },
     {
-      "t": "अश्वेत और अन्य जातीय समूहों के शिक्षक",
-      "of": "2bc7df37",
-      "at": [
-        "charlotte-country-day:faculty.cells[5].title"
-      ]
-    },
-    {
       "t": "वे शिक्षक जो ख़ुद को people of color (अश्वेत और अन्य जातीय समूह) मानते हैं, स्कूल के विविधता पेज से।",
       "of": "984c640d",
       "at": [
@@ -1189,24 +1911,10 @@
       ]
     },
     {
-      "t": "Southern Association of Colleges and Schools",
-      "of": "256c3797",
-      "at": [
-        "charlotte-country-day:governance.groups[0].entries[0].title"
-      ]
-    },
-    {
       "t": "एक क्षेत्रीय मान्यता संस्था, जो तय मानकों के आधार पर स्कूलों की जाँच करती है।",
       "of": "1491c2e8",
       "at": [
         "charlotte-country-day:governance.groups[0].entries[0].text"
-      ]
-    },
-    {
-      "t": "राष्ट्रीय और राज्य स्तर के संघ",
-      "of": "350ab67d",
-      "at": [
-        "charlotte-country-day:governance.groups[0].entries[2].title"
       ]
     },
     {

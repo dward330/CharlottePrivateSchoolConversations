@@ -6,6 +6,7 @@
       "t": "చేరిన విద్యార్థులు",
       "of": "fa248fae",
       "at": [
+        "providence-day:stats[0].label",
         "charlotte-latin:stats[0].label",
         "charlotte-country-day:stats[0].label"
       ]
@@ -14,6 +15,7 @@
       "t": "2026–27, ట్రాన్సిషనల్ కిండర్‌గార్టెన్ నుంచి 12వ తరగతి వరకు",
       "of": "c8a95170",
       "at": [
+        "providence-day:stats[0].note",
         "charlotte-latin:stats[0].note"
       ]
     },
@@ -21,7 +23,904 @@
       "t": "ఒక్కో ఉపాధ్యాయుడికి విద్యార్థులు",
       "of": "c0458070",
       "at": [
+        "providence-day:stats[1].label",
         "charlotte-latin:stats[1].label"
+      ]
+    },
+    {
+      "t": "పాఠశాల విద్యార్థి-ఉపాధ్యాయ నిష్పత్తి",
+      "of": "e84084eb",
+      "at": [
+        "providence-day:stats[1].note"
+      ]
+    },
+    {
+      "t": "తిరిగి చేరిక",
+      "of": "9599dc47",
+      "at": [
+        "providence-day:stats[2].label"
+      ]
+    },
+    {
+      "t": "ప్రతి సంవత్సరం తిరిగి చేరే విద్యార్థులు",
+      "of": "f9c1b9f7",
+      "at": [
+        "providence-day:stats[2].note"
+      ]
+    },
+    {
+      "t": "పూర్వ విద్యార్థులు",
+      "of": "28a723a3",
+      "at": [
+        "providence-day:stats[3].label",
+        "charlotte-latin:stats[3].label"
+      ]
+    },
+    {
+      "t": "పాఠశాల ప్రపంచవ్యాప్త పూర్వ విద్యార్థుల నెట్‌వర్క్‌లో",
+      "of": "83526c9e",
+      "at": [
+        "providence-day:stats[3].note"
+      ]
+    },
+    {
+      "t": "2026–27 కోసం Providence Dayలో ట్రాన్సిషనల్ కిండర్‌గార్టెన్ నుంచి 12వ తరగతి వరకు 2,060 మంది విద్యార్థులు చేరారు. ప్రతి ఉపాధ్యాయుడికి 8 మంది విద్యార్థులు ఉన్నారని పాఠశాల చెబుతుంది. Lower School తరగతుల్లో సగటున 16-22 మంది విద్యార్థులు ఉంటారు.",
+      "of": "3a09a1de",
+      "at": [
+        "providence-day:size.headline"
+      ]
+    },
+    {
+      "t": "చేరిన విద్యార్థులు",
+      "of": "f19866ce",
+      "at": [
+        "providence-day:size.cells[0].title",
+        "charlotte-latin:size.cells[0].title",
+        "charlotte-country-day:size.cells[0].title"
+      ]
+    },
+    {
+      "t": "2026–27 మొత్తం నమోదు, పాఠశాల ప్రొఫైల్ నుంచి.",
+      "of": "aa862b42",
+      "at": [
+        "providence-day:size.cells[0].text"
+      ]
+    },
+    {
+      "t": "Lower School విద్యార్థులు",
+      "of": "86fca4b2",
+      "at": [
+        "providence-day:size.cells[1].title"
+      ]
+    },
+    {
+      "t": "TK–5 తరగతుల విద్యార్థులు, Lower School పేజీ నుంచి.",
+      "of": "33421a2e",
+      "at": [
+        "providence-day:size.cells[1].text"
+      ]
+    },
+    {
+      "t": "Middle School విద్యార్థులు",
+      "of": "edc51b4c",
+      "at": [
+        "providence-day:size.cells[2].title"
+      ]
+    },
+    {
+      "t": "6–8 తరగతుల విద్యార్థులు, Middle School పేజీ నుంచి.",
+      "of": "f08d7a5a",
+      "at": [
+        "providence-day:size.cells[2].text"
+      ]
+    },
+    {
+      "t": "Upper School విద్యార్థులు",
+      "of": "91a4e95b",
+      "at": [
+        "providence-day:size.cells[3].title",
+        "charlotte-latin:size.cells[1].title",
+        "charlotte-country-day:size.cells[1].title"
+      ]
+    },
+    {
+      "t": "9–12 తరగతుల విద్యార్థులు, Upper School పేజీ నుంచి.",
+      "of": "f3ce3213",
+      "at": [
+        "providence-day:size.cells[3].text"
+      ]
+    },
+    {
+      "t": "ఒక్కో ఉపాధ్యాయుడికి విద్యార్థులు",
+      "of": "75982a90",
+      "at": [
+        "providence-day:size.cells[4].title",
+        "charlotte-latin:size.cells[3].title"
+      ]
+    },
+    {
+      "t": "పాఠశాల చెప్పే “విద్యార్థి-ఉపాధ్యాయ నిష్పత్తి.” ఇది తరగతి పరిమాణంతో సమానం కాదు.",
+      "of": "1c84c316",
+      "at": [
+        "providence-day:size.cells[4].text"
+      ]
+    },
+    {
+      "t": "సగటు తరగతి పరిమాణం, Lower School",
+      "of": "71d49fba",
+      "at": [
+        "providence-day:size.cells[5].title"
+      ]
+    },
+    {
+      "t": "TK–5 తరగతుల్లో ఒక్కో తరగతికి సగటు విద్యార్థులు.",
+      "of": "55d54b47",
+      "at": [
+        "providence-day:size.cells[5].text"
+      ]
+    },
+    {
+      "t": "సగటు తరగతి పరిమాణం, Middle School, Upper School",
+      "of": "7915fb2b",
+      "at": [
+        "providence-day:size.cells[6].title"
+      ]
+    },
+    {
+      "t": "6–12 తరగతులకు పాఠశాల తరగతి పరిమాణాన్ని ఇవ్వదు.",
+      "of": "4f503e79",
+      "at": [
+        "providence-day:size.cells[6].text"
+      ]
+    },
+    {
+      "t": "బోధించే తరగతులు",
+      "of": "f6b3267e",
+      "at": [
+        "providence-day:size.cells[7].title",
+        "charlotte-latin:size.cells[5].title"
+      ]
+    },
+    {
+      "t": "TK–12",
+      "of": "0ebb0ed6",
+      "at": [
+        "providence-day:size.cells[7].value",
+        "charlotte-latin:size.cells[5].value"
+      ]
+    },
+    {
+      "t": "ట్రాన్సిషనల్ కిండర్‌గార్టెన్ నుంచి 12వ తరగతి వరకు ఉన్న, ఏ మతానికీ చెందని (nonsectarian) స్వతంత్ర డే స్కూల్.",
+      "of": "57f9ff80",
+      "at": [
+        "providence-day:size.cells[7].text"
+      ]
+    },
+    {
+      "t": "క్యాంపస్",
+      "of": "d83f45a0",
+      "at": [
+        "providence-day:size.cells[8].title",
+        "charlotte-latin:size.cells[6].title"
+      ]
+    },
+    {
+      "t": "45 ఎకరాలు",
+      "of": "93e02284",
+      "at": [
+        "providence-day:size.cells[8].value"
+      ]
+    },
+    {
+      "t": "ఆగ్నేయ Charlotteలో, 5800 Sardis Road వద్ద ఒకే క్యాంపస్.",
+      "of": "35f08c63",
+      "at": [
+        "providence-day:size.cells[8].text"
+      ]
+    },
+    {
+      "t": "శ్వేతజాతీయేతర విద్యార్థులు (students of color)",
+      "of": "bd607bcd",
+      "at": [
+        "providence-day:size.cells[9].title",
+        "charlotte-country-day:size.cells[8].title"
+      ]
+    },
+    {
+      "t": "తమను తాము శ్వేతజాతీయేతరులుగా (person of color) గుర్తించుకునే విద్యార్థుల శాతం.",
+      "of": "4c60bb21",
+      "at": [
+        "providence-day:size.cells[9].text"
+      ]
+    },
+    {
+      "t": "స్వదేశాలు",
+      "of": "b3917148",
+      "at": [
+        "providence-day:size.cells[10].title"
+      ]
+    },
+    {
+      "t": "పాఠశాల కుటుంబాలు వచ్చిన దేశాలు.",
+      "of": "03e30a67",
+      "at": [
+        "providence-day:size.cells[10].text"
+      ]
+    },
+    {
+      "t": "తిరిగి చేరే రేటు",
+      "of": "523109e7",
+      "at": [
+        "providence-day:size.cells[11].title",
+        "charlotte-latin:size.cells[7].title",
+        "charlotte-country-day:size.cells[10].title"
+      ]
+    },
+    {
+      "t": "పాఠశాల వార్షిక తిరిగి చేరే రేటు.",
+      "of": "99af02ab",
+      "at": [
+        "providence-day:size.cells[11].text"
+      ]
+    },
+    {
+      "t": "పూర్వ విద్యార్థులు",
+      "of": "556de8c3",
+      "at": [
+        "providence-day:size.cells[12].title",
+        "charlotte-latin:size.cells[8].title"
+      ]
+    },
+    {
+      "t": "“4,000 మందికి పైగా పూర్వ విద్యార్థులు,” పాఠశాల పూర్వ విద్యార్థుల పేజీ నుంచి. ప్రతి గ్రాడ్యుయేట్, ప్రతి మాజీ విద్యార్థి పూర్వ విద్యార్థుల సంఘంలో (Alumni Association) సభ్యులు.",
+      "of": "859c2278",
+      "at": [
+        "providence-day:size.cells[12].text"
+      ]
+    },
+    {
+      "t": "Lower Schoolలో 109 మంది అధ్యాపకులు, Middle Schoolలో 65 మంది ఉన్నారు. Upper Schoolలో 68% ఉపాధ్యాయులకు ఉన్నత డిగ్రీలు ఉన్నాయి. Upper School అధ్యాపకుల సంఖ్యను, ఉపాధ్యాయులు ఎంత కాలం ఉంటారో పాఠశాల ప్రచురించదు.",
+      "of": "f70a6123",
+      "at": [
+        "providence-day:faculty.headline"
+      ]
+    },
+    {
+      "t": "Lower School అధ్యాపకులు",
+      "of": "e2bead82",
+      "at": [
+        "providence-day:faculty.cells[0].title"
+      ]
+    },
+    {
+      "t": "TK–5 తరగతుల అధ్యాపకులు, Lower School పేజీ నుంచి.",
+      "of": "e47ad83c",
+      "at": [
+        "providence-day:faculty.cells[0].text"
+      ]
+    },
+    {
+      "t": "Middle School అధ్యాపకులు",
+      "of": "c4fde484",
+      "at": [
+        "providence-day:faculty.cells[1].title"
+      ]
+    },
+    {
+      "t": "6–8 తరగతుల అధ్యాపకులు, Middle School పేజీ నుంచి.",
+      "of": "94a5c764",
+      "at": [
+        "providence-day:faculty.cells[1].text"
+      ]
+    },
+    {
+      "t": "Upper School అధ్యాపకులు",
+      "of": "877c55a9",
+      "at": [
+        "providence-day:faculty.cells[2].title"
+      ]
+    },
+    {
+      "t": "9–12 తరగతుల అధ్యాపకుల సంఖ్యను పాఠశాల ఇవ్వదు.",
+      "of": "1cdda125",
+      "at": [
+        "providence-day:faculty.cells[2].text"
+      ]
+    },
+    {
+      "t": "ఉన్నత డిగ్రీలు, Upper School",
+      "of": "2e34519a",
+      "at": [
+        "providence-day:faculty.cells[3].title",
+        "charlotte-latin:faculty.cells[2].title",
+        "charlotte-country-day:faculty.cells[2].title"
+      ]
+    },
+    {
+      "t": "మాస్టర్స్ వంటి ఉన్నత డిగ్రీలు ఉన్న Upper School ఉపాధ్యాయుల శాతం.",
+      "of": "90a6fae5",
+      "at": [
+        "providence-day:faculty.cells[3].text"
+      ]
+    },
+    {
+      "t": "ఉన్నత డిగ్రీలు, Lower School, Middle School",
+      "of": "ef00b22d",
+      "at": [
+        "providence-day:faculty.cells[4].title",
+        "charlotte-latin:faculty.cells[3].title",
+        "charlotte-country-day:faculty.cells[3].title"
+      ]
+    },
+    {
+      "t": "పాఠశాల ఈ సంఖ్యను Upper Schoolకు మాత్రమే ప్రచురిస్తుంది.",
+      "of": "35771d05",
+      "at": [
+        "providence-day:faculty.cells[4].text",
+        "charlotte-latin:faculty.cells[3].text",
+        "charlotte-country-day:faculty.cells[3].text"
+      ]
+    },
+    {
+      "t": "మాస్టర్స్ డిగ్రీలు",
+      "of": "6812037e",
+      "at": [
+        "providence-day:faculty.cells[5].title"
+      ]
+    },
+    {
+      "t": "అధ్యాపకులందరికీ కలిపి ఉన్న మాస్టర్స్ డిగ్రీలు, పాఠశాల వ్యూహాత్మక ప్రణాళిక (Strategic Framework) నుంచి.",
+      "of": "6d110592",
+      "at": [
+        "providence-day:faculty.cells[5].text"
+      ]
+    },
+    {
+      "t": "డాక్టరేట్లు",
+      "of": "3452574f",
+      "at": [
+        "providence-day:faculty.cells[6].title"
+      ]
+    },
+    {
+      "t": "అధ్యాపకులందరికీ కలిపి ఉన్న డాక్టరేట్లు (Ph.D.లు), పాఠశాల వ్యూహాత్మక ప్రణాళిక (Strategic Framework) నుంచి.",
+      "of": "da4a3421",
+      "at": [
+        "providence-day:faculty.cells[6].text"
+      ]
+    },
+    {
+      "t": "శ్వేతజాతీయేతర అధ్యాపకులు (faculty of color)",
+      "of": "2bc7df37",
+      "at": [
+        "providence-day:faculty.cells[7].title",
+        "charlotte-country-day:faculty.cells[5].title"
+      ]
+    },
+    {
+      "t": "తమను తాము శ్వేతజాతీయేతరులుగా (person of color) గుర్తించుకునే అధ్యాపకుల శాతం.",
+      "of": "e0c445c3",
+      "at": [
+        "providence-day:faculty.cells[7].text"
+      ]
+    },
+    {
+      "t": "ఉపాధ్యాయులు ఎంత కాలం ఉంటారు",
+      "of": "32fded25",
+      "at": [
+        "providence-day:faculty.cells[8].title",
+        "charlotte-latin:faculty.cells[5].title",
+        "charlotte-country-day:faculty.cells[6].title"
+      ]
+    },
+    {
+      "t": "ఉపాధ్యాయులు PDలో ఎన్ని సంవత్సరాలు ఉంటారో పాఠశాల ప్రచురించదు.",
+      "of": "fc584e19",
+      "at": [
+        "providence-day:faculty.cells[8].text"
+      ]
+    },
+    {
+      "t": "Teaching Fellows (బోధనా ఫెలోలు).",
+      "of": "1a361740",
+      "at": [
+        "providence-day:faculty.note.strong"
+      ]
+    },
+    {
+      "t": "పాఠశాల ఇటీవలే కాలేజీ పూర్తి చేసిన గ్రాడ్యుయేట్లను Teaching Fellowsగా నియమిస్తుంది. ఇది ఆగస్టు నుంచి జూన్ వరకు ఉండే ఏడాది పాటు పూర్తి సమయ పదవి. ప్రతి ఫెలో ఒక విద్యా విభాగంతో, ఆ కార్యక్రమ డైరెక్టర్‌తో కలిసి పనిచేస్తారు.",
+      "of": "f5a2215e",
+      "at": [
+        "providence-day:faculty.note.text"
+      ]
+    },
+    {
+      "t": "Southern Association of Independent Schools, Southern Association of Colleges and Schools, Providence Dayకి గుర్తింపు (accreditation) ఇస్తాయి. Dr. Glyn Cowlishaw 2011 నుంచి పాఠశాలకు నాయకత్వం వహిస్తున్నారు, Board of Trustees దీని పాలన చూస్తుంది.",
+      "of": "59f7965d",
+      "at": [
+        "providence-day:governance.headline"
+      ]
+    },
+    {
+      "t": "Southern Association of Independent Schools",
+      "of": "3616831c",
+      "at": [
+        "providence-day:governance.groups[0].entries[0].title",
+        "charlotte-latin:governance.groups[0].entries[0].title",
+        "charlotte-country-day:governance.groups[0].entries[1].title"
+      ]
+    },
+    {
+      "t": "దక్షిణ ప్రాంతంలోని స్వతంత్ర పాఠశాలల కోసం ఒక గుర్తింపు సంస్థ (SAIS).",
+      "of": "67a0023b",
+      "at": [
+        "providence-day:governance.groups[0].entries[0].text"
+      ]
+    },
+    {
+      "t": "Southern Association of Colleges and Schools",
+      "of": "256c3797",
+      "at": [
+        "providence-day:governance.groups[0].entries[1].title",
+        "charlotte-country-day:governance.groups[0].entries[0].title"
+      ]
+    },
+    {
+      "t": "పాఠశాలలు, కళాశాలల కోసం ఒక ప్రాంతీయ గుర్తింపు సంస్థ (SACS).",
+      "of": "1a5d772c",
+      "at": [
+        "providence-day:governance.groups[0].entries[1].text"
+      ]
+    },
+    {
+      "t": "జాతీయ, రాష్ట్ర సంఘాలు",
+      "of": "350ab67d",
+      "at": [
+        "providence-day:governance.groups[0].entries[2].title",
+        "charlotte-country-day:governance.groups[0].entries[2].title"
+      ]
+    },
+    {
+      "t": "NAIS, NCAIS, SAIS, ERB, NACAC, SACAC, ACCIS, College Board. పాఠశాల Global Online Academy అనే ఆన్‌లైన్ కోర్సుల నెట్‌వర్క్‌లో కూడా సభ్యత్వం కలిగి ఉంది.",
+      "of": "745abad1",
+      "at": [
+        "providence-day:governance.groups[0].entries[2].text"
+      ]
+    },
+    {
+      "t": "Dr. Glyn Cowlishaw, పాఠశాల అధిపతి (Head of School)",
+      "of": "a4192c53",
+      "at": [
+        "providence-day:governance.groups[0].entries[3].title"
+      ]
+    },
+    {
+      "t": "2011 నుంచి Head of School. 2026–27 విద్యా సంవత్సరం చివరలో పదవీ విరమణ చేస్తారు.",
+      "of": "9d084614",
+      "at": [
+        "providence-day:governance.groups[0].entries[3].text"
+      ]
+    },
+    {
+      "t": "Dr. Michael Magno, రాబోయే పాఠశాల అధిపతి (Head of School)",
+      "of": "52f1460b",
+      "at": [
+        "providence-day:governance.groups[0].entries[4].title"
+      ]
+    },
+    {
+      "t": "2024 నుంచి Associate Head of School (సహ పాఠశాల అధిపతి). జూన్ 2027లో Head of Schoolగా బాధ్యతలు చేపడతారు. 2002లో Middle School సైన్స్ ఉపాధ్యాయులుగా అధ్యాపక బృందంలో చేరారు.",
+      "of": "6792c33a",
+      "at": [
+        "providence-day:governance.groups[0].entries[4].text"
+      ]
+    },
+    {
+      "t": "విభాగాల అధిపతులు",
+      "of": "f12f921d",
+      "at": [
+        "providence-day:governance.groups[0].entries[5].title",
+        "charlotte-latin:governance.groups[0].entries[2].title",
+        "charlotte-country-day:governance.groups[0].entries[4].title"
+      ]
+    },
+    {
+      "t": "Erin Harper Lower Schoolకు, Lee Tappy Middle Schoolకు, Tosha Arriola Upper Schoolకు నాయకత్వం వహిస్తారు.",
+      "of": "13971c65",
+      "at": [
+        "providence-day:governance.groups[0].entries[5].text"
+      ]
+    },
+    {
+      "t": "ధర్మకర్తల మండలి (Board of Trustees), 2026–27",
+      "of": "2dc283a7",
+      "at": [
+        "providence-day:governance.groups[0].entries[6].title",
+        "charlotte-latin:governance.groups[0].entries[3].title",
+        "charlotte-country-day:governance.groups[0].entries[5].title"
+      ]
+    },
+    {
+      "t": "James J. Ratchford, III బోర్డుకు అధ్యక్షత వహిస్తారు. Collin Ricks ఉపాధ్యక్షులు, Tareq Amin కోశాధికారి, Edward Henegar కార్యదర్శి. పాఠశాల ప్రతి ట్రస్టీని పేరుతో జాబితా చేస్తుంది. బోర్డు నాలుగు నిధుల సేకరణ ప్రాధాన్యాలను నిర్ణయిస్తుంది: Annual Fund (వార్షిక నిధి), ఎండోమెంట్, మూలధన ప్రాజెక్టులు, ప్రణాళికాబద్ధ విరాళాలు (planned giving).",
+      "of": "d9812621",
+      "at": [
+        "providence-day:governance.groups[0].entries[6].text"
+      ]
+    },
+    {
+      "t": "పూర్వ విద్యార్థుల సంఘం (Alumni Association)",
+      "of": "54f33b28",
+      "at": [
+        "providence-day:governance.groups[0].entries[7].title"
+      ]
+    },
+    {
+      "t": "ప్రతి గ్రాడ్యుయేట్, ప్రతి మాజీ విద్యార్థి ఇందులో సభ్యులు. Marcus Hughes ’05 దీని పూర్వ విద్యార్థుల బోర్డు (Board of Alumni) అధ్యక్షులు.",
+      "of": "4c5b5d96",
+      "at": [
+        "providence-day:governance.groups[0].entries[7].text"
+      ]
+    },
+    {
+      "t": "పాఠశాల లక్ష్యం (mission)",
+      "of": "71e11ede",
+      "at": [
+        "providence-day:governance.groups[0].entries[8].title",
+        "charlotte-latin:governance.groups[0].entries[4].title",
+        "charlotte-country-day:governance.groups[0].entries[6].title"
+      ]
+    },
+    {
+      "t": "“Providence Day School తన విద్యార్థుల్లో నేర్చుకోవాలనే తపనను, వ్యక్తిగత నిజాయితీ పట్ల నిబద్ధతను, సామాజిక బాధ్యత భావనను ప్రేరేపించడానికే ఉంది.”",
+      "of": "6ca98f96",
+      "at": [
+        "providence-day:governance.groups[0].entries[8].text"
+      ]
+    },
+    {
+      "t": "వ్యూహాత్మక ప్రణాళిక (Strategic Framework)",
+      "of": "22e3a236",
+      "at": [
+        "providence-day:governance.groups[0].entries[9].title"
+      ]
+    },
+    {
+      "t": "పాఠశాల వ్యూహాత్మక ప్రణాళిక. పాఠశాల దీన్ని “2030 & Beyond” అని కూడా పిలుస్తుంది. ఇది ఆరు రంగాల్లో లక్ష్యాలను నిర్దేశిస్తుంది. అవి: విద్యా రంగంలో ముందుండటం; సమానత్వం, సమ్మిళితం, అనుబంధం; ఆరోగ్యం, శ్రేయస్సు; అధ్యాపకులు, సిబ్బంది; క్యాంపస్; భవిష్యత్తు కోసం వనరులు.",
+      "of": "e799305b",
+      "at": [
+        "providence-day:governance.groups[0].entries[9].text"
+      ]
+    },
+    {
+      "t": "Providence Day ఫెడరల్ పన్ను దాఖలు ప్రకారం జూన్ 30, 2025 నాటికి దాని ఎండోమెంట్ $28,668,134. 2030 నాటికి దాన్ని $55 మిలియన్‌కు పెంచాలని పాఠశాల లక్ష్యంగా పెట్టుకుంది. దాని Charging Forward నిధుల సేకరణ ప్రచారం $27.8 మిలియన్‌కు పైగా సేకరించింది.",
+      "of": "9f7fb068",
+      "at": [
+        "providence-day:finances.headline"
+      ]
+    },
+    {
+      "t": "ఎండోమెంట్",
+      "of": "c8b0b84c",
+      "at": [
+        "providence-day:finances.cells[0].title",
+        "charlotte-latin:finances.cells[4].title",
+        "charlotte-country-day:finances.cells[0].title"
+      ]
+    },
+    {
+      "t": "ఎండోమెంట్ అంటే పాఠశాల పెట్టుబడి పెట్టి, ప్రతి సంవత్సరం దాని నుంచి వాడుకునే డబ్బు. జూన్ 30, 2025 నాటికి దాని పరిమాణం ఇది, పాఠశాల ఫెడరల్ పన్ను దాఖలు (Form 990) నుంచి.",
+      "of": "b32cb71e",
+      "at": [
+        "providence-day:finances.cells[0].text"
+      ]
+    },
+    {
+      "t": "ఎండోమెంట్ లక్ష్యం",
+      "of": "22077b6f",
+      "at": [
+        "providence-day:finances.cells[1].title"
+      ]
+    },
+    {
+      "t": "$55 మిలియన్",
+      "of": "21a19315",
+      "at": [
+        "providence-day:finances.cells[1].value"
+      ]
+    },
+    {
+      "t": "పాఠశాల వ్యూహాత్మక ప్రణాళిక (Strategic Framework) 2030 నాటికి $55 మిలియన్ లక్ష్యాన్ని నిర్దేశిస్తుంది.",
+      "of": "f67193aa",
+      "at": [
+        "providence-day:finances.cells[1].text"
+      ]
+    },
+    {
+      "t": "ఎండోమెంట్ నిధులు",
+      "of": "dd414335",
+      "at": [
+        "providence-day:finances.cells[2].title"
+      ]
+    },
+    {
+      "t": "“నలభైకి పైగా ఎండోమెంట్ నిధులు” బోధనకు, విద్యార్థుల పురస్కారాలకు, సిబ్బంది శిక్షణకు తోడ్పడతాయి.",
+      "of": "b4d9f30c",
+      "at": [
+        "providence-day:finances.cells[2].text"
+      ]
+    },
+    {
+      "t": "వార్షిక నిధి సేకరణ",
+      "of": "ffde46df",
+      "at": [
+        "providence-day:finances.cells[3].title"
+      ]
+    },
+    {
+      "t": "Annual Fund (వార్షిక నిధి) ప్రతి సంవత్సరం బడ్జెట్‌లో కొంత భాగాన్ని భరిస్తుంది. అది ఎంత సేకరిస్తుందో పాఠశాల ప్రచురించదు.",
+      "of": "6c7d2432",
+      "at": [
+        "providence-day:finances.cells[3].text"
+      ]
+    },
+    {
+      "t": "ట్యూషన్ ఏమి భరిస్తుంది",
+      "of": "651fc405",
+      "at": [
+        "providence-day:finances.cells[4].title",
+        "charlotte-latin:finances.cells[8].title",
+        "charlotte-country-day:finances.cells[3].title"
+      ]
+    },
+    {
+      "t": "పాఠశాల ఖర్చుల్లో ట్యూషన్ ఎంత వాటా భరిస్తుందో పాఠశాల చెప్పదు.",
+      "of": "cd9b1c8a",
+      "at": [
+        "providence-day:finances.cells[4].text"
+      ]
+    },
+    {
+      "t": "Charging Forward నిధుల సేకరణ ప్రచారం",
+      "of": "6c3fbde7",
+      "at": [
+        "providence-day:finances.cells[5].title"
+      ]
+    },
+    {
+      "t": "$27.8 మిలియన్+",
+      "of": "e51169df",
+      "at": [
+        "providence-day:finances.cells[5].value"
+      ]
+    },
+    {
+      "t": "మూలధన నిధుల సేకరణ ప్రచారం (capital campaign) భవనాలు, ఇతర దీర్ఘకాలిక ప్రాజెక్టుల కోసం డబ్బు సేకరిస్తుంది. ఈ ప్రచారం 2013 నుంచి 2018 వరకు సాగింది. దీనితో DeMayo Gateway Center, Levine Academic Center, ఒక పార్కింగ్ భవనం నిర్మించారు. ఎండోమెంట్ కూడా రెట్టింపు అయింది.",
+      "of": "76bcb431",
+      "at": [
+        "providence-day:finances.cells[5].text"
+      ]
+    },
+    {
+      "t": "Cornerstone Society",
+      "of": "beb76137",
+      "at": [
+        "providence-day:finances.cells[6].title"
+      ]
+    },
+    {
+      "t": "$40 మిలియన్+",
+      "of": "d03d3b8c",
+      "at": [
+        "providence-day:finances.cells[6].value"
+      ]
+    },
+    {
+      "t": "తమ జీవితకాలంలో ఒక్కొక్కరు $100,000 లేదా అంతకంటే ఎక్కువ ఇచ్చిన దాతలు అందరూ కలిసి ఇచ్చిన మొత్తం.",
+      "of": "f4c85c8a",
+      "at": [
+        "providence-day:finances.cells[6].text"
+      ]
+    },
+    {
+      "t": "Providence Day 1970లో ప్రారంభమైంది. అప్పుడు 12 మంది వ్యవస్థాపకులు కేవలం 30 రోజుల్లో దీన్ని ప్రారంభించారు. 1987 నుంచి జరిగిన మూలధన నిధుల సేకరణ ప్రచారాలు దాని కళల కేంద్రం, గ్రంథాలయం, క్రీడా కేంద్రం, కొత్త భవనాలకు నిధులు అందించాయి.",
+      "of": "b3704bce",
+      "at": [
+        "providence-day:history.headline"
+      ]
+    },
+    {
+      "t": "పాఠశాల ప్రారంభం",
+      "of": "98ab1ae9",
+      "at": [
+        "providence-day:history.groups[0].entries[0].title",
+        "charlotte-latin:history.groups[0].entries[0].title",
+        "charlotte-country-day:history.groups[0].entries[0].title"
+      ]
+    },
+    {
+      "t": "పన్నెండు మంది వ్యవస్థాపకులు ఒక ఆలోచన నుంచి కేవలం 30 రోజుల్లో పాఠశాలను తెరుస్తారు. తల్లిదండ్రులు తరగతి గదులకు రంగులు వేస్తారు, పచ్చిక కోస్తారు, భోజనం వడ్డిస్తారు, ఒక కార్‌పోర్ట్‌ను తరగతి గదిగా మారుస్తారు.",
+      "of": "8dce2f5f",
+      "at": [
+        "providence-day:history.groups[0].entries[0].text"
+      ]
+    },
+    {
+      "t": "Soaring to the Future",
+      "of": "de948b01",
+      "at": [
+        "providence-day:history.groups[0].entries[1].title"
+      ]
+    },
+    {
+      "t": "ఈ ప్రచారం McMahon Fine Arts Centerకు నిధులు అందిస్తుంది. అది 1990లో ప్రారంభమవుతుంది.",
+      "of": "fd357062",
+      "at": [
+        "providence-day:history.groups[0].entries[1].text"
+      ]
+    },
+    {
+      "t": "The Campaign for Providence Day School",
+      "of": "b34d8f2c",
+      "at": [
+        "providence-day:history.groups[0].entries[2].title"
+      ]
+    },
+    {
+      "t": "Dickson-Hemby Technology Center నిర్మాణం కోసం ఇది $4.2 మిలియన్ సేకరిస్తుంది. అందులో సైన్స్, కంప్యూటర్ ల్యాబ్‌లు, 125 సీట్ల ఉపన్యాస హాలు ఉన్నాయి.",
+      "of": "73581568",
+      "at": [
+        "providence-day:history.groups[0].entries[2].text"
+      ]
+    },
+    {
+      "t": "Tomorrow Begins Today",
+      "of": "f13b3fc5",
+      "at": [
+        "providence-day:history.groups[0].entries[3].title"
+      ]
+    },
+    {
+      "t": "Thompson-Jones Library, Mosack Athletic Center, ఎండోమెంట్, Annual Fund కోసం ఇది $15.5 మిలియన్ సేకరిస్తుంది.",
+      "of": "601c1dab",
+      "at": [
+        "providence-day:history.groups[0].entries[3].text"
+      ]
+    },
+    {
+      "t": "Building the Foundations for Life",
+      "of": "43c08c3f",
+      "at": [
+        "providence-day:history.groups[0].entries[4].title"
+      ]
+    },
+    {
+      "t": "Brinkley Family Dining Hall, McMahon Fine Arts Center మెరుగుదల కోసం ఇది $2.35 మిలియన్ సేకరిస్తుంది.",
+      "of": "b6249e05",
+      "at": [
+        "providence-day:history.groups[0].entries[4].text"
+      ]
+    },
+    {
+      "t": "గ్లోబల్ స్టడీస్ డిప్లొమా (Global Studies Diploma)",
+      "of": "8c7895a4",
+      "at": [
+        "providence-day:history.groups[0].entries[5].title"
+      ]
+    },
+    {
+      "t": "పాఠశాల గ్లోబల్ స్టడీస్‌లో రెండో డిప్లొమాను అందించడం ప్రారంభిస్తుంది.",
+      "of": "1349de3a",
+      "at": [
+        "providence-day:history.groups[0].entries[5].text"
+      ]
+    },
+    {
+      "t": "కొత్త Head of School",
+      "of": "807d7f57",
+      "at": [
+        "providence-day:history.groups[0].entries[6].title",
+        "providence-day:history.groups[0].entries[13].title",
+        "charlotte-latin:history.groups[0].entries[3].title",
+        "charlotte-country-day:history.groups[0].entries[13].title",
+        "charlotte-country-day:history.groups[0].entries[17].title"
+      ]
+    },
+    {
+      "t": "Dr. Glyn Cowlishaw Head of Schoolగా బాధ్యతలు చేపడతారు.",
+      "of": "4b7306a5",
+      "at": [
+        "providence-day:history.groups[0].entries[6].text"
+      ]
+    },
+    {
+      "t": "Charging Forward",
+      "of": "f3f4316b",
+      "at": [
+        "providence-day:history.groups[0].entries[7].title"
+      ]
+    },
+    {
+      "t": "$27.8 మిలియన్‌కు పైగా సేకరణతో ఈ ప్రచారం డిసెంబర్ 2018లో ముగుస్తుంది.",
+      "of": "b3a8c3b4",
+      "at": [
+        "providence-day:history.groups[0].entries[7].text"
+      ]
+    },
+    {
+      "t": "Levine Academic Center ప్రారంభం",
+      "of": "edcd0aca",
+      "at": [
+        "providence-day:history.groups[0].entries[8].title"
+      ]
+    },
+    {
+      "t": "జనవరి 2018లో అక్కడ తరగతులు ప్రారంభమవుతాయి.",
+      "of": "6e28ff6a",
+      "at": [
+        "providence-day:history.groups[0].entries[8].text"
+      ]
+    },
+    {
+      "t": "Brewster Field ప్రారంభం",
+      "of": "45fd5654",
+      "at": [
+        "providence-day:history.groups[0].entries[9].title"
+      ]
+    },
+    {
+      "t": "ప్రాక్టీస్, ఆటలు, పాఠశాల రోజు వినియోగం కోసం లైట్లు ఉన్న టర్ఫ్ మైదానం.",
+      "of": "2d060c03",
+      "at": [
+        "providence-day:history.groups[0].entries[9].text"
+      ]
+    },
+    {
+      "t": "50వ స్నాతకోత్సవం (Commencement)",
+      "of": "61235e14",
+      "at": [
+        "providence-day:history.groups[0].entries[10].title"
+      ]
+    },
+    {
+      "t": "Class of 2024 పాఠశాల 50వ స్నాతకోత్సవాన్ని (Commencement) జరుపుకుంటుంది.",
+      "of": "5276424c",
+      "at": [
+        "providence-day:history.groups[0].entries[10].text"
+      ]
+    },
+    {
+      "t": "Auerbach Hall ప్రారంభం",
+      "of": "e4f8fc98",
+      "at": [
+        "providence-day:history.groups[0].entries[11].title"
+      ]
+    },
+    {
+      "t": "అతి చిన్న విద్యార్థుల కోసం ఒక భవనం. ఇందులో ఎన్‌రిచ్‌మెంట్ కార్యక్రమం, నర్సుల కేంద్రం, కార్యాలయాలు ఉన్నాయి.",
+      "of": "15f5a0fc",
+      "at": [
+        "providence-day:history.groups[0].entries[11].text"
+      ]
+    },
+    {
+      "t": "తదుపరి Head of School ప్రకటన",
+      "of": "a172c833",
+      "at": [
+        "providence-day:history.groups[0].entries[12].title"
+      ]
+    },
+    {
+      "t": "జనవరిలో, Dr. Cowlishaw తర్వాత బాధ్యతలు చేపట్టేందుకు Board of Trustees Dr. Michael Magnoను ఎంపిక చేస్తుంది.",
+      "of": "71592d71",
+      "at": [
+        "providence-day:history.groups[0].entries[12].text"
+      ]
+    },
+    {
+      "t": "2026–27 విద్యా సంవత్సరం తర్వాత Dr. Cowlishaw పదవీ విరమణ చేస్తారు, Dr. Magno జూన్‌లో Head of Schoolగా బాధ్యతలు చేపడతారు.",
+      "of": "e34cd6a9",
+      "at": [
+        "providence-day:history.groups[0].entries[13].text"
       ]
     },
     {
@@ -46,13 +945,6 @@
       ]
     },
     {
-      "t": "పూర్వ విద్యార్థులు",
-      "of": "28a723a3",
-      "at": [
-        "charlotte-latin:stats[3].label"
-      ]
-    },
-    {
       "t": "దేశవ్యాప్తంగా",
       "of": "5eaa0c39",
       "at": [
@@ -67,26 +959,10 @@
       ]
     },
     {
-      "t": "చేరిన విద్యార్థులు",
-      "of": "f19866ce",
-      "at": [
-        "charlotte-latin:size.cells[0].title",
-        "charlotte-country-day:size.cells[0].title"
-      ]
-    },
-    {
       "t": "2026–27 మొత్తం నమోదు, పాఠశాల Upper School ప్రొఫైల్ నుంచి.",
       "of": "4796edf0",
       "at": [
         "charlotte-latin:size.cells[0].text"
-      ]
-    },
-    {
-      "t": "Upper School విద్యార్థులు",
-      "of": "91a4e95b",
-      "at": [
-        "charlotte-latin:size.cells[1].title",
-        "charlotte-country-day:size.cells[1].title"
       ]
     },
     {
@@ -109,13 +985,6 @@
       "of": "463dbd4e",
       "at": [
         "charlotte-latin:size.cells[2].text"
-      ]
-    },
-    {
-      "t": "ఒక్కో ఉపాధ్యాయుడికి విద్యార్థులు",
-      "of": "75982a90",
-      "at": [
-        "charlotte-latin:size.cells[3].title"
       ]
     },
     {
@@ -142,31 +1011,10 @@
       ]
     },
     {
-      "t": "బోధించే తరగతులు",
-      "of": "f6b3267e",
-      "at": [
-        "charlotte-latin:size.cells[5].title"
-      ]
-    },
-    {
-      "t": "TK–12",
-      "of": "0ebb0ed6",
-      "at": [
-        "charlotte-latin:size.cells[5].value"
-      ]
-    },
-    {
       "t": "ట్రాన్సిషనల్ కిండర్‌గార్టెన్ నుంచి 12వ తరగతి వరకు ఉన్న, ఏ మతానికీ చెందని (non-sectarian) డే స్కూల్. విద్యార్థుల సంఖ్య ఎక్కువగా పెరిగేది TK, కిండర్‌గార్టెన్, 6వ తరగతి, 9వ తరగతిలోనే. ప్రతి తరగతికీ దరఖాస్తులు స్వీకరిస్తుంది.",
       "of": "c98a327a",
       "at": [
         "charlotte-latin:size.cells[5].text"
-      ]
-    },
-    {
-      "t": "క్యాంపస్",
-      "of": "d83f45a0",
-      "at": [
-        "charlotte-latin:size.cells[6].title"
       ]
     },
     {
@@ -184,25 +1032,10 @@
       ]
     },
     {
-      "t": "తిరిగి చేరే రేటు",
-      "of": "523109e7",
-      "at": [
-        "charlotte-latin:size.cells[7].title",
-        "charlotte-country-day:size.cells[10].title"
-      ]
-    },
-    {
       "t": "ప్రతి సంవత్సరం ఎంత మంది విద్యార్థులు తిరిగి వస్తారో పాఠశాల ప్రచురించదు.",
       "of": "807be422",
       "at": [
         "charlotte-latin:size.cells[7].text"
-      ]
-    },
-    {
-      "t": "పూర్వ విద్యార్థులు",
-      "of": "556de8c3",
-      "at": [
-        "charlotte-latin:size.cells[8].title"
       ]
     },
     {
@@ -248,34 +1081,10 @@
       ]
     },
     {
-      "t": "ఉన్నత డిగ్రీలు, Upper School",
-      "of": "2e34519a",
-      "at": [
-        "charlotte-latin:faculty.cells[2].title",
-        "charlotte-country-day:faculty.cells[2].title"
-      ]
-    },
-    {
       "t": "మాస్టర్స్ వంటి ఉన్నత డిగ్రీలు ఉన్న Upper School అధ్యాపకుల శాతం.",
       "of": "68e3fe4f",
       "at": [
         "charlotte-latin:faculty.cells[2].text"
-      ]
-    },
-    {
-      "t": "ఉన్నత డిగ్రీలు, Lower School, Middle School",
-      "of": "ef00b22d",
-      "at": [
-        "charlotte-latin:faculty.cells[3].title",
-        "charlotte-country-day:faculty.cells[3].title"
-      ]
-    },
-    {
-      "t": "పాఠశాల ఈ సంఖ్యను Upper Schoolకు మాత్రమే ప్రచురిస్తుంది.",
-      "of": "35771d05",
-      "at": [
-        "charlotte-latin:faculty.cells[3].text",
-        "charlotte-country-day:faculty.cells[3].text"
       ]
     },
     {
@@ -291,14 +1100,6 @@
       "of": "352f1ff9",
       "at": [
         "charlotte-latin:faculty.cells[4].text"
-      ]
-    },
-    {
-      "t": "ఉపాధ్యాయులు ఎంత కాలం ఉంటారు",
-      "of": "32fded25",
-      "at": [
-        "charlotte-latin:faculty.cells[5].title",
-        "charlotte-country-day:faculty.cells[6].title"
       ]
     },
     {
@@ -330,14 +1131,6 @@
       ]
     },
     {
-      "t": "Southern Association of Independent Schools",
-      "of": "3616831c",
-      "at": [
-        "charlotte-latin:governance.groups[0].entries[0].title",
-        "charlotte-country-day:governance.groups[0].entries[1].title"
-      ]
-    },
-    {
       "t": "దక్షిణ ప్రాంతంలోని స్వతంత్ర పాఠశాలల కోసం ఒక గుర్తింపు సంస్థ. స్వతంత్ర పాఠశాలను దాని సొంత ధర్మకర్తల మండలి (board of trustees) పాలిస్తుంది.",
       "of": "3cba212a",
       "at": [
@@ -360,14 +1153,6 @@
       ]
     },
     {
-      "t": "విభాగాల అధిపతులు",
-      "of": "f12f921d",
-      "at": [
-        "charlotte-latin:governance.groups[0].entries[2].title",
-        "charlotte-country-day:governance.groups[0].entries[4].title"
-      ]
-    },
-    {
       "t": "Casey Martin Lower Schoolకు, Louisa Polos Middle Schoolకు, Tracey Vanneste Upper Schoolకు నాయకత్వం వహిస్తారు. Sonja Taylor Associate Head of School (సహ పాఠశాల అధిపతి), Greg Miles Chief Financial and Operations Officer (ముఖ్య ఆర్థిక, నిర్వహణ అధికారి).",
       "of": "05ba92da",
       "at": [
@@ -375,26 +1160,10 @@
       ]
     },
     {
-      "t": "ధర్మకర్తల మండలి (Board of Trustees), 2026–27",
-      "of": "2dc283a7",
-      "at": [
-        "charlotte-latin:governance.groups[0].entries[3].title",
-        "charlotte-country-day:governance.groups[0].entries[5].title"
-      ]
-    },
-    {
       "t": "John Comly బోర్డుకు అధ్యక్షత వహిస్తారు, Ed McMahan ఉపాధ్యక్షులు. ట్రస్టీలు స్వచ్ఛంద సేవకులు. వారు పాఠశాల విధానాలను నిర్ణయిస్తారు, దాని వ్యూహాత్మక ప్రణాళికను పర్యవేక్షిస్తారు, దాని వార్షిక బడ్జెట్‌కు బాధ్యత వహిస్తారు. పాఠశాల ప్రతి ట్రస్టీని పేరుతో జాబితా చేస్తుంది. బోర్డు National Association of Independent Schools (NAIS) నిర్దేశించిన Principles of Good Practice (మంచి పద్ధతుల సూత్రాలు)ను పాటిస్తుంది.",
       "of": "5b39f7f7",
       "at": [
         "charlotte-latin:governance.groups[0].entries[3].text"
-      ]
-    },
-    {
-      "t": "పాఠశాల లక్ష్యం (mission)",
-      "of": "71e11ede",
-      "at": [
-        "charlotte-latin:governance.groups[0].entries[4].title",
-        "charlotte-country-day:governance.groups[0].entries[6].title"
       ]
     },
     {
@@ -482,14 +1251,6 @@
       ]
     },
     {
-      "t": "ఎండోమెంట్",
-      "of": "c8b0b84c",
-      "at": [
-        "charlotte-latin:finances.cells[4].title",
-        "charlotte-country-day:finances.cells[0].title"
-      ]
-    },
-    {
       "t": "జూన్ 30, 2025 నాటికి దాని పరిమాణం, పాఠశాల ఫెడరల్ పన్ను దాఖలు (Form 990) నుంచి. పాఠశాల 1980లలో తన ఎండోమెంట్‌ను ప్రారంభించింది.",
       "of": "73264c24",
       "at": [
@@ -539,14 +1300,6 @@
       ]
     },
     {
-      "t": "ట్యూషన్ ఏమి భరిస్తుంది",
-      "of": "651fc405",
-      "at": [
-        "charlotte-latin:finances.cells[8].title",
-        "charlotte-country-day:finances.cells[3].title"
-      ]
-    },
-    {
       "t": "“Charlotte Latin విద్య ఖర్చులో ట్యూషన్ కేవలం 83% మాత్రమే భరిస్తుంది” అని పాఠశాల చెబుతుంది. ఆ లోటును విరాళాలు పూరిస్తాయి.",
       "of": "a56d665f",
       "at": [
@@ -582,14 +1335,6 @@
       ]
     },
     {
-      "t": "పాఠశాల ప్రారంభం",
-      "of": "98ab1ae9",
-      "at": [
-        "charlotte-latin:history.groups[0].entries[0].title",
-        "charlotte-country-day:history.groups[0].entries[0].title"
-      ]
-    },
-    {
       "t": "Frank R. Thies, Jr. నేతృత్వంలో పదమూడు మంది వ్యవస్థాపక ట్రస్టీలు “విద్యా శ్రేష్ఠతను ప్రోత్సహించే, నాయకత్వాన్ని పెంపొందించే, లిబరల్ ఆర్ట్స్‌కు విలువ ఇచ్చే, ఫోనిక్స్ ఆధారిత పఠనం తప్పనిసరి అయిన” పాఠశాలను ప్రారంభిస్తారు.",
       "of": "f52f4cd4",
       "at": [
@@ -622,15 +1367,6 @@
       "of": "c5a3c903",
       "at": [
         "charlotte-latin:history.groups[0].entries[2].text"
-      ]
-    },
-    {
-      "t": "కొత్త Head of School",
-      "of": "807d7f57",
-      "at": [
-        "charlotte-latin:history.groups[0].entries[3].title",
-        "charlotte-country-day:history.groups[0].entries[13].title",
-        "charlotte-country-day:history.groups[0].entries[17].title"
       ]
     },
     {
@@ -1055,13 +1791,6 @@
       ]
     },
     {
-      "t": "శ్వేతజాతీయేతర విద్యార్థులు (students of color)",
-      "of": "bd607bcd",
-      "at": [
-        "charlotte-country-day:size.cells[8].title"
-      ]
-    },
-    {
       "t": "పాఠశాల 2026–27 ప్రొఫైల్ నుంచి.",
       "of": "6906fcb7",
       "at": [
@@ -1147,13 +1876,6 @@
       ]
     },
     {
-      "t": "శ్వేతజాతీయేతర అధ్యాపకులు (faculty of color)",
-      "of": "2bc7df37",
-      "at": [
-        "charlotte-country-day:faculty.cells[5].title"
-      ]
-    },
-    {
       "t": "తమను తాము శ్వేతజాతీయేతరులుగా (people of color) గుర్తించుకునే అధ్యాపకులు, పాఠశాల వైవిధ్యం పేజీ నుంచి.",
       "of": "984c640d",
       "at": [
@@ -1189,24 +1911,10 @@
       ]
     },
     {
-      "t": "Southern Association of Colleges and Schools",
-      "of": "256c3797",
-      "at": [
-        "charlotte-country-day:governance.groups[0].entries[0].title"
-      ]
-    },
-    {
       "t": "నిర్ణీత ప్రమాణాల ఆధారంగా పాఠశాలలను సమీక్షించే ఒక ప్రాంతీయ గుర్తింపు సంస్థ.",
       "of": "1491c2e8",
       "at": [
         "charlotte-country-day:governance.groups[0].entries[0].text"
-      ]
-    },
-    {
-      "t": "జాతీయ, రాష్ట్ర సంఘాలు",
-      "of": "350ab67d",
-      "at": [
-        "charlotte-country-day:governance.groups[0].entries[2].title"
       ]
     },
     {

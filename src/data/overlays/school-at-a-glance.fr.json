@@ -6,6 +6,7 @@
       "t": "élèves inscrits",
       "of": "fa248fae",
       "at": [
+        "providence-day:stats[0].label",
         "charlotte-latin:stats[0].label",
         "charlotte-country-day:stats[0].label"
       ]
@@ -14,6 +15,7 @@
       "t": "2026–27, du Transitional Kindergarten à la 12e année",
       "of": "c8a95170",
       "at": [
+        "providence-day:stats[0].note",
         "charlotte-latin:stats[0].note"
       ]
     },
@@ -21,7 +23,904 @@
       "t": "élèves par enseignant",
       "of": "c0458070",
       "at": [
+        "providence-day:stats[1].label",
         "charlotte-latin:stats[1].label"
+      ]
+    },
+    {
+      "t": "le ratio élèves/enseignant de l’école",
+      "of": "e84084eb",
+      "at": [
+        "providence-day:stats[1].note"
+      ]
+    },
+    {
+      "t": "réinscription",
+      "of": "9599dc47",
+      "at": [
+        "providence-day:stats[2].label"
+      ]
+    },
+    {
+      "t": "élèves qui se réinscrivent chaque année",
+      "of": "f9c1b9f7",
+      "at": [
+        "providence-day:stats[2].note"
+      ]
+    },
+    {
+      "t": "anciens élèves",
+      "of": "28a723a3",
+      "at": [
+        "providence-day:stats[3].label",
+        "charlotte-latin:stats[3].label"
+      ]
+    },
+    {
+      "t": "dans le réseau mondial d’anciens élèves de l’école",
+      "of": "83526c9e",
+      "at": [
+        "providence-day:stats[3].note"
+      ]
+    },
+    {
+      "t": "Providence Day compte 2,060 élèves inscrits pour 2026–27, du Transitional Kindergarten à la 12e année. L’école annonce 8 élèves par enseignant, et les classes du Lower School comptent en moyenne 16-22 élèves.",
+      "of": "3a09a1de",
+      "at": [
+        "providence-day:size.headline"
+      ]
+    },
+    {
+      "t": "Élèves inscrits",
+      "of": "f19866ce",
+      "at": [
+        "providence-day:size.cells[0].title",
+        "charlotte-latin:size.cells[0].title",
+        "charlotte-country-day:size.cells[0].title"
+      ]
+    },
+    {
+      "t": "Effectif total pour 2026–27, d’après le profil de l’école.",
+      "of": "aa862b42",
+      "at": [
+        "providence-day:size.cells[0].text"
+      ]
+    },
+    {
+      "t": "Élèves du Lower School",
+      "of": "86fca4b2",
+      "at": [
+        "providence-day:size.cells[1].title"
+      ]
+    },
+    {
+      "t": "Élèves des niveaux TK–5, d’après la page du Lower School.",
+      "of": "33421a2e",
+      "at": [
+        "providence-day:size.cells[1].text"
+      ]
+    },
+    {
+      "t": "Élèves du Middle School",
+      "of": "edc51b4c",
+      "at": [
+        "providence-day:size.cells[2].title"
+      ]
+    },
+    {
+      "t": "Élèves des niveaux 6–8, d’après la page du Middle School.",
+      "of": "f08d7a5a",
+      "at": [
+        "providence-day:size.cells[2].text"
+      ]
+    },
+    {
+      "t": "Élèves du Upper School",
+      "of": "91a4e95b",
+      "at": [
+        "providence-day:size.cells[3].title",
+        "charlotte-latin:size.cells[1].title",
+        "charlotte-country-day:size.cells[1].title"
+      ]
+    },
+    {
+      "t": "Élèves des niveaux 9–12, d’après la page du Upper School.",
+      "of": "f3ce3213",
+      "at": [
+        "providence-day:size.cells[3].text"
+      ]
+    },
+    {
+      "t": "Élèves par enseignant",
+      "of": "75982a90",
+      "at": [
+        "providence-day:size.cells[4].title",
+        "charlotte-latin:size.cells[3].title"
+      ]
+    },
+    {
+      "t": "Le « Student to Teacher Ratio » (ratio élèves/enseignant) de l’école. Ce n’est pas la même chose que la taille des classes.",
+      "of": "1c84c316",
+      "at": [
+        "providence-day:size.cells[4].text"
+      ]
+    },
+    {
+      "t": "Taille moyenne des classes, Lower School",
+      "of": "71d49fba",
+      "at": [
+        "providence-day:size.cells[5].title"
+      ]
+    },
+    {
+      "t": "Nombre moyen d’élèves par classe dans les niveaux TK–5.",
+      "of": "55d54b47",
+      "at": [
+        "providence-day:size.cells[5].text"
+      ]
+    },
+    {
+      "t": "Taille moyenne des classes, Middle School et Upper School",
+      "of": "7915fb2b",
+      "at": [
+        "providence-day:size.cells[6].title"
+      ]
+    },
+    {
+      "t": "L’école ne donne pas de taille des classes pour les niveaux 6–12.",
+      "of": "4f503e79",
+      "at": [
+        "providence-day:size.cells[6].text"
+      ]
+    },
+    {
+      "t": "Niveaux proposés",
+      "of": "f6b3267e",
+      "at": [
+        "providence-day:size.cells[7].title",
+        "charlotte-latin:size.cells[5].title"
+      ]
+    },
+    {
+      "t": "TK–12",
+      "of": "0ebb0ed6",
+      "at": [
+        "providence-day:size.cells[7].value",
+        "charlotte-latin:size.cells[5].value"
+      ]
+    },
+    {
+      "t": "Un externat indépendant et non confessionnel, du Transitional Kindergarten à la 12e année.",
+      "of": "57f9ff80",
+      "at": [
+        "providence-day:size.cells[7].text"
+      ]
+    },
+    {
+      "t": "Le campus",
+      "of": "d83f45a0",
+      "at": [
+        "providence-day:size.cells[8].title",
+        "charlotte-latin:size.cells[6].title"
+      ]
+    },
+    {
+      "t": "45 acres",
+      "of": "93e02284",
+      "at": [
+        "providence-day:size.cells[8].value"
+      ]
+    },
+    {
+      "t": "Un campus unique dans le sud-est de Charlotte, au 5800 Sardis Road.",
+      "of": "35f08c63",
+      "at": [
+        "providence-day:size.cells[8].text"
+      ]
+    },
+    {
+      "t": "Élèves issus de la diversité",
+      "of": "bd607bcd",
+      "at": [
+        "providence-day:size.cells[9].title",
+        "charlotte-country-day:size.cells[8].title"
+      ]
+    },
+    {
+      "t": "Part des élèves qui se déclarent personnes de couleur.",
+      "of": "4c60bb21",
+      "at": [
+        "providence-day:size.cells[9].text"
+      ]
+    },
+    {
+      "t": "Pays d’origine",
+      "of": "b3917148",
+      "at": [
+        "providence-day:size.cells[10].title"
+      ]
+    },
+    {
+      "t": "Pays d’origine des familles de l’école.",
+      "of": "03e30a67",
+      "at": [
+        "providence-day:size.cells[10].text"
+      ]
+    },
+    {
+      "t": "Taux de réinscription",
+      "of": "523109e7",
+      "at": [
+        "providence-day:size.cells[11].title",
+        "charlotte-latin:size.cells[7].title",
+        "charlotte-country-day:size.cells[10].title"
+      ]
+    },
+    {
+      "t": "Le taux annuel de réinscription de l’école.",
+      "of": "99af02ab",
+      "at": [
+        "providence-day:size.cells[11].text"
+      ]
+    },
+    {
+      "t": "Anciens élèves",
+      "of": "556de8c3",
+      "at": [
+        "providence-day:size.cells[12].title",
+        "charlotte-latin:size.cells[8].title"
+      ]
+    },
+    {
+      "t": "« Plus de 4,000 anciens élèves », d’après la page de l’école consacrée aux anciens élèves. Chaque diplômé et chaque ancien élève fait partie de l’Alumni Association (association des anciens élèves).",
+      "of": "859c2278",
+      "at": [
+        "providence-day:size.cells[12].text"
+      ]
+    },
+    {
+      "t": "Le Lower School compte 109 enseignants et le Middle School 65. Au Upper School, 68% des enseignants ont un diplôme de troisième cycle. L’école ne publie ni l’effectif des enseignants du Upper School, ni combien de temps les enseignants restent.",
+      "of": "f70a6123",
+      "at": [
+        "providence-day:faculty.headline"
+      ]
+    },
+    {
+      "t": "Enseignants du Lower School",
+      "of": "e2bead82",
+      "at": [
+        "providence-day:faculty.cells[0].title"
+      ]
+    },
+    {
+      "t": "Enseignants des niveaux TK–5, d’après la page du Lower School.",
+      "of": "e47ad83c",
+      "at": [
+        "providence-day:faculty.cells[0].text"
+      ]
+    },
+    {
+      "t": "Enseignants du Middle School",
+      "of": "c4fde484",
+      "at": [
+        "providence-day:faculty.cells[1].title"
+      ]
+    },
+    {
+      "t": "Enseignants des niveaux 6–8, d’après la page du Middle School.",
+      "of": "94a5c764",
+      "at": [
+        "providence-day:faculty.cells[1].text"
+      ]
+    },
+    {
+      "t": "Enseignants du Upper School",
+      "of": "877c55a9",
+      "at": [
+        "providence-day:faculty.cells[2].title"
+      ]
+    },
+    {
+      "t": "L’école ne donne pas d’effectif des enseignants pour les niveaux 9–12.",
+      "of": "1cdda125",
+      "at": [
+        "providence-day:faculty.cells[2].text"
+      ]
+    },
+    {
+      "t": "Diplômes de troisième cycle, Upper School",
+      "of": "2e34519a",
+      "at": [
+        "providence-day:faculty.cells[3].title",
+        "charlotte-latin:faculty.cells[2].title",
+        "charlotte-country-day:faculty.cells[2].title"
+      ]
+    },
+    {
+      "t": "Part des enseignants du Upper School titulaires d’un diplôme de troisième cycle, comme un master.",
+      "of": "90a6fae5",
+      "at": [
+        "providence-day:faculty.cells[3].text"
+      ]
+    },
+    {
+      "t": "Diplômes de troisième cycle, Lower School et Middle School",
+      "of": "ef00b22d",
+      "at": [
+        "providence-day:faculty.cells[4].title",
+        "charlotte-latin:faculty.cells[3].title",
+        "charlotte-country-day:faculty.cells[3].title"
+      ]
+    },
+    {
+      "t": "L’école publie ce chiffre pour le Upper School uniquement.",
+      "of": "35771d05",
+      "at": [
+        "providence-day:faculty.cells[4].text",
+        "charlotte-latin:faculty.cells[3].text",
+        "charlotte-country-day:faculty.cells[3].text"
+      ]
+    },
+    {
+      "t": "Masters",
+      "of": "6812037e",
+      "at": [
+        "providence-day:faculty.cells[5].title"
+      ]
+    },
+    {
+      "t": "Masters détenus par l’ensemble des enseignants, d’après le cadre stratégique (Strategic Framework) de l’école.",
+      "of": "6d110592",
+      "at": [
+        "providence-day:faculty.cells[5].text"
+      ]
+    },
+    {
+      "t": "Doctorats",
+      "of": "3452574f",
+      "at": [
+        "providence-day:faculty.cells[6].title"
+      ]
+    },
+    {
+      "t": "Doctorats (Ph.D.) détenus par l’ensemble des enseignants, d’après le cadre stratégique (Strategic Framework) de l’école.",
+      "of": "da4a3421",
+      "at": [
+        "providence-day:faculty.cells[6].text"
+      ]
+    },
+    {
+      "t": "Enseignants issus de la diversité",
+      "of": "2bc7df37",
+      "at": [
+        "providence-day:faculty.cells[7].title",
+        "charlotte-country-day:faculty.cells[5].title"
+      ]
+    },
+    {
+      "t": "Part des enseignants qui se déclarent personnes de couleur.",
+      "of": "e0c445c3",
+      "at": [
+        "providence-day:faculty.cells[7].text"
+      ]
+    },
+    {
+      "t": "Combien de temps les enseignants restent",
+      "of": "32fded25",
+      "at": [
+        "providence-day:faculty.cells[8].title",
+        "charlotte-latin:faculty.cells[5].title",
+        "charlotte-country-day:faculty.cells[6].title"
+      ]
+    },
+    {
+      "t": "L’école ne publie pas combien d’années les enseignants restent à PD.",
+      "of": "fc584e19",
+      "at": [
+        "providence-day:faculty.cells[8].text"
+      ]
+    },
+    {
+      "t": "Teaching Fellows (jeunes enseignants stagiaires).",
+      "of": "1a361740",
+      "at": [
+        "providence-day:faculty.note.strong"
+      ]
+    },
+    {
+      "t": "L’école recrute de jeunes diplômés de l’université comme Teaching Fellows, un poste à temps plein d’un an, d’août à juin. Chaque Teaching Fellow travaille avec un département d’enseignement et le directeur du programme.",
+      "of": "f5a2215e",
+      "at": [
+        "providence-day:faculty.note.text"
+      ]
+    },
+    {
+      "t": "La Southern Association of Independent Schools et la Southern Association of Colleges and Schools accréditent Providence Day. Dr. Glyn Cowlishaw dirige l’école depuis 2011, et un conseil d’administration (Board of Trustees) la gouverne.",
+      "of": "59f7965d",
+      "at": [
+        "providence-day:governance.headline"
+      ]
+    },
+    {
+      "t": "Southern Association of Independent Schools",
+      "of": "3616831c",
+      "at": [
+        "providence-day:governance.groups[0].entries[0].title",
+        "charlotte-latin:governance.groups[0].entries[0].title",
+        "charlotte-country-day:governance.groups[0].entries[1].title"
+      ]
+    },
+    {
+      "t": "Un organisme d’accréditation pour les écoles indépendantes du Sud des États-Unis (SAIS).",
+      "of": "67a0023b",
+      "at": [
+        "providence-day:governance.groups[0].entries[0].text"
+      ]
+    },
+    {
+      "t": "Southern Association of Colleges and Schools",
+      "of": "256c3797",
+      "at": [
+        "providence-day:governance.groups[0].entries[1].title",
+        "charlotte-country-day:governance.groups[0].entries[0].title"
+      ]
+    },
+    {
+      "t": "Un organisme régional d’accréditation pour les écoles et les universités (SACS).",
+      "of": "1a5d772c",
+      "at": [
+        "providence-day:governance.groups[0].entries[1].text"
+      ]
+    },
+    {
+      "t": "Associations nationales et de l’État",
+      "of": "350ab67d",
+      "at": [
+        "providence-day:governance.groups[0].entries[2].title",
+        "charlotte-country-day:governance.groups[0].entries[2].title"
+      ]
+    },
+    {
+      "t": "NAIS, NCAIS, SAIS, ERB, NACAC, SACAC, ACCIS et le College Board. L’école est aussi membre de Global Online Academy, un réseau de cours en ligne.",
+      "of": "745abad1",
+      "at": [
+        "providence-day:governance.groups[0].entries[2].text"
+      ]
+    },
+    {
+      "t": "Dr. Glyn Cowlishaw, chef d’établissement (Head of School)",
+      "of": "a4192c53",
+      "at": [
+        "providence-day:governance.groups[0].entries[3].title"
+      ]
+    },
+    {
+      "t": "Chef d’établissement depuis 2011. Prend sa retraite à la fin de l’année scolaire 2026–27.",
+      "of": "9d084614",
+      "at": [
+        "providence-day:governance.groups[0].entries[3].text"
+      ]
+    },
+    {
+      "t": "Dr. Michael Magno, futur chef d’établissement",
+      "of": "52f1460b",
+      "at": [
+        "providence-day:governance.groups[0].entries[4].title"
+      ]
+    },
+    {
+      "t": "Chef d’établissement adjoint (Associate Head of School) depuis 2024. Devient chef d’établissement en juin 2027. A rejoint le corps enseignant en 2002 comme professeur de sciences au Middle School.",
+      "of": "6792c33a",
+      "at": [
+        "providence-day:governance.groups[0].entries[4].text"
+      ]
+    },
+    {
+      "t": "Directeurs de division",
+      "of": "f12f921d",
+      "at": [
+        "providence-day:governance.groups[0].entries[5].title",
+        "charlotte-latin:governance.groups[0].entries[2].title",
+        "charlotte-country-day:governance.groups[0].entries[4].title"
+      ]
+    },
+    {
+      "t": "Erin Harper dirige le Lower School, Lee Tappy le Middle School et Tosha Arriola le Upper School.",
+      "of": "13971c65",
+      "at": [
+        "providence-day:governance.groups[0].entries[5].text"
+      ]
+    },
+    {
+      "t": "Conseil d’administration, 2026–27",
+      "of": "2dc283a7",
+      "at": [
+        "providence-day:governance.groups[0].entries[6].title",
+        "charlotte-latin:governance.groups[0].entries[3].title",
+        "charlotte-country-day:governance.groups[0].entries[5].title"
+      ]
+    },
+    {
+      "t": "James J. Ratchford, III préside le conseil, avec Collin Ricks à la vice-présidence, Tareq Amin comme trésorier et Edward Henegar comme secrétaire. L’école cite chaque administrateur par son nom. Le conseil fixe quatre priorités de collecte de fonds : l’Annual Fund, le fonds de dotation, les projets d’investissement et les dons planifiés.",
+      "of": "d9812621",
+      "at": [
+        "providence-day:governance.groups[0].entries[6].text"
+      ]
+    },
+    {
+      "t": "Alumni Association (association des anciens élèves)",
+      "of": "54f33b28",
+      "at": [
+        "providence-day:governance.groups[0].entries[7].title"
+      ]
+    },
+    {
+      "t": "Chaque diplômé et chaque ancien élève en est membre. Marcus Hughes ’05 préside son conseil des anciens élèves (Board of Alumni).",
+      "of": "4c5b5d96",
+      "at": [
+        "providence-day:governance.groups[0].entries[7].text"
+      ]
+    },
+    {
+      "t": "La mission de l’école",
+      "of": "71e11ede",
+      "at": [
+        "providence-day:governance.groups[0].entries[8].title",
+        "charlotte-latin:governance.groups[0].entries[4].title",
+        "charlotte-country-day:governance.groups[0].entries[6].title"
+      ]
+    },
+    {
+      "t": "« Providence Day School existe pour inspirer à ses élèves la passion d’apprendre, un engagement envers l’intégrité personnelle et un sens de la responsabilité sociale. »",
+      "of": "6ca98f96",
+      "at": [
+        "providence-day:governance.groups[0].entries[8].text"
+      ]
+    },
+    {
+      "t": "Le cadre stratégique (Strategic Framework)",
+      "of": "22e3a236",
+      "at": [
+        "providence-day:governance.groups[0].entries[9].title"
+      ]
+    },
+    {
+      "t": "Le plan stratégique de l’école, qu’elle appelle aussi “2030 & Beyond”. Il fixe des objectifs dans six domaines : être à la pointe du monde de l’éducation ; l’équité, l’inclusion et l’appartenance ; la santé et le bien-être ; les enseignants et le personnel ; le campus ; et les ressources pour l’avenir.",
+      "of": "e799305b",
+      "at": [
+        "providence-day:governance.groups[0].entries[9].text"
+      ]
+    },
+    {
+      "t": "D’après la déclaration fiscale fédérale de Providence Day, son fonds de dotation s’élevait à $28,668,134 au 30 juin 2025. L’école vise à le porter à $55 millions d’ici 2030. Sa campagne Charging Forward a collecté plus de $27.8 millions.",
+      "of": "9f7fb068",
+      "at": [
+        "providence-day:finances.headline"
+      ]
+    },
+    {
+      "t": "Fonds de dotation",
+      "of": "c8b0b84c",
+      "at": [
+        "providence-day:finances.cells[0].title",
+        "charlotte-latin:finances.cells[4].title",
+        "charlotte-country-day:finances.cells[0].title"
+      ]
+    },
+    {
+      "t": "Un fonds de dotation est de l’argent que l’école investit et dans lequel elle puise chaque année. Voici son montant au 30 juin 2025, d’après la déclaration fiscale fédérale de l’école (Form 990).",
+      "of": "b32cb71e",
+      "at": [
+        "providence-day:finances.cells[0].text"
+      ]
+    },
+    {
+      "t": "Objectif du fonds de dotation",
+      "of": "22077b6f",
+      "at": [
+        "providence-day:finances.cells[1].title"
+      ]
+    },
+    {
+      "t": "$55 millions",
+      "of": "21a19315",
+      "at": [
+        "providence-day:finances.cells[1].value"
+      ]
+    },
+    {
+      "t": "Le cadre stratégique de l’école fixe un objectif de $55 millions d’ici 2030.",
+      "of": "f67193aa",
+      "at": [
+        "providence-day:finances.cells[1].text"
+      ]
+    },
+    {
+      "t": "Fonds dotés",
+      "of": "dd414335",
+      "at": [
+        "providence-day:finances.cells[2].title"
+      ]
+    },
+    {
+      "t": "« Plus de quarante fonds dotés » financent l’enseignement, les prix décernés aux élèves et la formation du personnel.",
+      "of": "b4d9f30c",
+      "at": [
+        "providence-day:finances.cells[2].text"
+      ]
+    },
+    {
+      "t": "Montant collecté par l’Annual Fund",
+      "of": "ffde46df",
+      "at": [
+        "providence-day:finances.cells[3].title"
+      ]
+    },
+    {
+      "t": "L’Annual Fund (fonds annuel) finance une partie du budget de chaque année. L’école ne publie pas combien il collecte.",
+      "of": "6c7d2432",
+      "at": [
+        "providence-day:finances.cells[3].text"
+      ]
+    },
+    {
+      "t": "Ce que couvrent les frais de scolarité",
+      "of": "651fc405",
+      "at": [
+        "providence-day:finances.cells[4].title",
+        "charlotte-latin:finances.cells[8].title",
+        "charlotte-country-day:finances.cells[3].title"
+      ]
+    },
+    {
+      "t": "L’école ne dit pas quelle part de ses coûts les frais de scolarité couvrent.",
+      "of": "cd9b1c8a",
+      "at": [
+        "providence-day:finances.cells[4].text"
+      ]
+    },
+    {
+      "t": "Campagne Charging Forward",
+      "of": "6c3fbde7",
+      "at": [
+        "providence-day:finances.cells[5].title"
+      ]
+    },
+    {
+      "t": "$27.8 millions+",
+      "of": "e51169df",
+      "at": [
+        "providence-day:finances.cells[5].value"
+      ]
+    },
+    {
+      "t": "Une campagne d’investissement (capital campaign) collecte des fonds pour des bâtiments et d’autres projets à long terme. Celle-ci s’est déroulée de 2013 à 2018. Elle a permis de construire le DeMayo Gateway Center, le Levine Academic Center et un parking à étages, et a doublé le fonds de dotation.",
+      "of": "76bcb431",
+      "at": [
+        "providence-day:finances.cells[5].text"
+      ]
+    },
+    {
+      "t": "Cornerstone Society",
+      "of": "beb76137",
+      "at": [
+        "providence-day:finances.cells[6].title"
+      ]
+    },
+    {
+      "t": "$40 millions+",
+      "of": "d03d3b8c",
+      "at": [
+        "providence-day:finances.cells[6].value"
+      ]
+    },
+    {
+      "t": "Le total donné par les donateurs qui ont chacun donné $100,000 ou plus au cours de leur vie.",
+      "of": "f4c85c8a",
+      "at": [
+        "providence-day:finances.cells[6].text"
+      ]
+    },
+    {
+      "t": "Providence Day a ouvert ses portes en 1970, lorsque 12 fondateurs l’ont créée en seulement 30 jours. Depuis 1987, des campagnes d’investissement ont financé son centre des arts, sa bibliothèque, son centre sportif et des bâtiments plus récents.",
+      "of": "b3704bce",
+      "at": [
+        "providence-day:history.headline"
+      ]
+    },
+    {
+      "t": "L’école ouvre ses portes",
+      "of": "98ab1ae9",
+      "at": [
+        "providence-day:history.groups[0].entries[0].title",
+        "charlotte-latin:history.groups[0].entries[0].title",
+        "charlotte-country-day:history.groups[0].entries[0].title"
+      ]
+    },
+    {
+      "t": "Douze fondateurs passent d’une idée à une école ouverte en seulement 30 jours. Des parents peignent les salles de classe, tondent la pelouse, servent le déjeuner et transforment un abri de voiture en salle de classe.",
+      "of": "8dce2f5f",
+      "at": [
+        "providence-day:history.groups[0].entries[0].text"
+      ]
+    },
+    {
+      "t": "Soaring to the Future",
+      "of": "de948b01",
+      "at": [
+        "providence-day:history.groups[0].entries[1].title"
+      ]
+    },
+    {
+      "t": "Cette campagne finance le McMahon Fine Arts Center, qui ouvre en 1990.",
+      "of": "fd357062",
+      "at": [
+        "providence-day:history.groups[0].entries[1].text"
+      ]
+    },
+    {
+      "t": "The Campaign for Providence Day School",
+      "of": "b34d8f2c",
+      "at": [
+        "providence-day:history.groups[0].entries[2].title"
+      ]
+    },
+    {
+      "t": "Elle collecte $4.2 millions pour construire le Dickson-Hemby Technology Center, avec des laboratoires de sciences et d’informatique et un amphithéâtre de 125 places.",
+      "of": "73581568",
+      "at": [
+        "providence-day:history.groups[0].entries[2].text"
+      ]
+    },
+    {
+      "t": "Tomorrow Begins Today",
+      "of": "f13b3fc5",
+      "at": [
+        "providence-day:history.groups[0].entries[3].title"
+      ]
+    },
+    {
+      "t": "Elle collecte $15.5 millions pour la Thompson-Jones Library, le Mosack Athletic Center, le fonds de dotation et l’Annual Fund.",
+      "of": "601c1dab",
+      "at": [
+        "providence-day:history.groups[0].entries[3].text"
+      ]
+    },
+    {
+      "t": "Building the Foundations for Life",
+      "of": "43c08c3f",
+      "at": [
+        "providence-day:history.groups[0].entries[4].title"
+      ]
+    },
+    {
+      "t": "Elle collecte $2.35 millions pour améliorer la Brinkley Family Dining Hall et le McMahon Fine Arts Center.",
+      "of": "b6249e05",
+      "at": [
+        "providence-day:history.groups[0].entries[4].text"
+      ]
+    },
+    {
+      "t": "Le Global Studies Diploma (diplôme d’études internationales)",
+      "of": "8c7895a4",
+      "at": [
+        "providence-day:history.groups[0].entries[5].title"
+      ]
+    },
+    {
+      "t": "L’école commence à proposer un second diplôme, en études internationales.",
+      "of": "1349de3a",
+      "at": [
+        "providence-day:history.groups[0].entries[5].text"
+      ]
+    },
+    {
+      "t": "Un nouveau chef d’établissement",
+      "of": "807d7f57",
+      "at": [
+        "providence-day:history.groups[0].entries[6].title",
+        "providence-day:history.groups[0].entries[13].title",
+        "charlotte-latin:history.groups[0].entries[3].title",
+        "charlotte-country-day:history.groups[0].entries[13].title",
+        "charlotte-country-day:history.groups[0].entries[17].title"
+      ]
+    },
+    {
+      "t": "Dr. Glyn Cowlishaw devient chef d’établissement.",
+      "of": "4b7306a5",
+      "at": [
+        "providence-day:history.groups[0].entries[6].text"
+      ]
+    },
+    {
+      "t": "Charging Forward",
+      "of": "f3f4316b",
+      "at": [
+        "providence-day:history.groups[0].entries[7].title"
+      ]
+    },
+    {
+      "t": "La campagne se termine en décembre 2018, avec plus de $27.8 millions collectés.",
+      "of": "b3a8c3b4",
+      "at": [
+        "providence-day:history.groups[0].entries[7].text"
+      ]
+    },
+    {
+      "t": "Ouverture du Levine Academic Center",
+      "of": "edcd0aca",
+      "at": [
+        "providence-day:history.groups[0].entries[8].title"
+      ]
+    },
+    {
+      "t": "Les cours y commencent en janvier 2018.",
+      "of": "6e28ff6a",
+      "at": [
+        "providence-day:history.groups[0].entries[8].text"
+      ]
+    },
+    {
+      "t": "Ouverture du Brewster Field",
+      "of": "45fd5654",
+      "at": [
+        "providence-day:history.groups[0].entries[9].title"
+      ]
+    },
+    {
+      "t": "Un terrain synthétique éclairé pour les entraînements, les matchs et l’usage pendant la journée scolaire.",
+      "of": "2d060c03",
+      "at": [
+        "providence-day:history.groups[0].entries[9].text"
+      ]
+    },
+    {
+      "t": "La 50e remise des diplômes",
+      "of": "61235e14",
+      "at": [
+        "providence-day:history.groups[0].entries[10].title"
+      ]
+    },
+    {
+      "t": "La promotion 2024 célèbre la 50e remise des diplômes de l’école.",
+      "of": "5276424c",
+      "at": [
+        "providence-day:history.groups[0].entries[10].text"
+      ]
+    },
+    {
+      "t": "Ouverture d’Auerbach Hall",
+      "of": "e4f8fc98",
+      "at": [
+        "providence-day:history.groups[0].entries[11].title"
+      ]
+    },
+    {
+      "t": "Un bâtiment pour les plus jeunes élèves, avec le programme d’enrichissement, l’infirmerie et des bureaux.",
+      "of": "15f5a0fc",
+      "at": [
+        "providence-day:history.groups[0].entries[11].text"
+      ]
+    },
+    {
+      "t": "Le prochain chef d’établissement est nommé",
+      "of": "a172c833",
+      "at": [
+        "providence-day:history.groups[0].entries[12].title"
+      ]
+    },
+    {
+      "t": "En janvier, le conseil d’administration nomme Dr. Michael Magno pour succéder à Dr. Cowlishaw.",
+      "of": "71592d71",
+      "at": [
+        "providence-day:history.groups[0].entries[12].text"
+      ]
+    },
+    {
+      "t": "Dr. Cowlishaw prend sa retraite après l’année scolaire 2026–27, et Dr. Magno devient chef d’établissement en juin.",
+      "of": "e34cd6a9",
+      "at": [
+        "providence-day:history.groups[0].entries[13].text"
       ]
     },
     {
@@ -46,13 +945,6 @@
       ]
     },
     {
-      "t": "anciens élèves",
-      "of": "28a723a3",
-      "at": [
-        "charlotte-latin:stats[3].label"
-      ]
-    },
-    {
       "t": "dans tout le pays",
       "of": "5eaa0c39",
       "at": [
@@ -67,26 +959,10 @@
       ]
     },
     {
-      "t": "Élèves inscrits",
-      "of": "f19866ce",
-      "at": [
-        "charlotte-latin:size.cells[0].title",
-        "charlotte-country-day:size.cells[0].title"
-      ]
-    },
-    {
       "t": "Effectif total pour 2026–27, d’après le profil du Upper School de l’école.",
       "of": "4796edf0",
       "at": [
         "charlotte-latin:size.cells[0].text"
-      ]
-    },
-    {
-      "t": "Élèves du Upper School",
-      "of": "91a4e95b",
-      "at": [
-        "charlotte-latin:size.cells[1].title",
-        "charlotte-country-day:size.cells[1].title"
       ]
     },
     {
@@ -109,13 +985,6 @@
       "of": "463dbd4e",
       "at": [
         "charlotte-latin:size.cells[2].text"
-      ]
-    },
-    {
-      "t": "Élèves par enseignant",
-      "of": "75982a90",
-      "at": [
-        "charlotte-latin:size.cells[3].title"
       ]
     },
     {
@@ -142,31 +1011,10 @@
       ]
     },
     {
-      "t": "Niveaux proposés",
-      "of": "f6b3267e",
-      "at": [
-        "charlotte-latin:size.cells[5].title"
-      ]
-    },
-    {
-      "t": "TK–12",
-      "of": "0ebb0ed6",
-      "at": [
-        "charlotte-latin:size.cells[5].value"
-      ]
-    },
-    {
       "t": "Un externat non confessionnel, du Transitional Kindergarten à la 12e année. Ses effectifs augmentent surtout en TK, en Kindergarten, en 6e année et en 9e année, et l’école accepte des candidatures pour tous les niveaux.",
       "of": "c98a327a",
       "at": [
         "charlotte-latin:size.cells[5].text"
-      ]
-    },
-    {
-      "t": "Le campus",
-      "of": "d83f45a0",
-      "at": [
-        "charlotte-latin:size.cells[6].title"
       ]
     },
     {
@@ -184,25 +1032,10 @@
       ]
     },
     {
-      "t": "Taux de réinscription",
-      "of": "523109e7",
-      "at": [
-        "charlotte-latin:size.cells[7].title",
-        "charlotte-country-day:size.cells[10].title"
-      ]
-    },
-    {
       "t": "L’école ne publie pas combien d’élèves reviennent chaque année.",
       "of": "807be422",
       "at": [
         "charlotte-latin:size.cells[7].text"
-      ]
-    },
-    {
-      "t": "Anciens élèves",
-      "of": "556de8c3",
-      "at": [
-        "charlotte-latin:size.cells[8].title"
       ]
     },
     {
@@ -248,34 +1081,10 @@
       ]
     },
     {
-      "t": "Diplômes de troisième cycle, Upper School",
-      "of": "2e34519a",
-      "at": [
-        "charlotte-latin:faculty.cells[2].title",
-        "charlotte-country-day:faculty.cells[2].title"
-      ]
-    },
-    {
       "t": "Part des enseignants du Upper School titulaires d’un diplôme de troisième cycle, comme un master.",
       "of": "68e3fe4f",
       "at": [
         "charlotte-latin:faculty.cells[2].text"
-      ]
-    },
-    {
-      "t": "Diplômes de troisième cycle, Lower School et Middle School",
-      "of": "ef00b22d",
-      "at": [
-        "charlotte-latin:faculty.cells[3].title",
-        "charlotte-country-day:faculty.cells[3].title"
-      ]
-    },
-    {
-      "t": "L’école publie ce chiffre pour le Upper School uniquement.",
-      "of": "35771d05",
-      "at": [
-        "charlotte-latin:faculty.cells[3].text",
-        "charlotte-country-day:faculty.cells[3].text"
       ]
     },
     {
@@ -291,14 +1100,6 @@
       "of": "352f1ff9",
       "at": [
         "charlotte-latin:faculty.cells[4].text"
-      ]
-    },
-    {
-      "t": "Combien de temps les enseignants restent",
-      "of": "32fded25",
-      "at": [
-        "charlotte-latin:faculty.cells[5].title",
-        "charlotte-country-day:faculty.cells[6].title"
       ]
     },
     {
@@ -330,14 +1131,6 @@
       ]
     },
     {
-      "t": "Southern Association of Independent Schools",
-      "of": "3616831c",
-      "at": [
-        "charlotte-latin:governance.groups[0].entries[0].title",
-        "charlotte-country-day:governance.groups[0].entries[1].title"
-      ]
-    },
-    {
       "t": "Un organisme d’accréditation pour les écoles indépendantes du Sud des États-Unis. Une école indépendante est gouvernée par son propre conseil d’administration.",
       "of": "3cba212a",
       "at": [
@@ -360,14 +1153,6 @@
       ]
     },
     {
-      "t": "Directeurs de division",
-      "of": "f12f921d",
-      "at": [
-        "charlotte-latin:governance.groups[0].entries[2].title",
-        "charlotte-country-day:governance.groups[0].entries[4].title"
-      ]
-    },
-    {
       "t": "Casey Martin dirige le Lower School, Louisa Polos le Middle School et Tracey Vanneste le Upper School. Sonja Taylor occupe la direction adjointe de l’école (Associate Head of School), et Greg Miles est responsable des finances et des opérations (Chief Financial and Operations Officer).",
       "of": "05ba92da",
       "at": [
@@ -375,26 +1160,10 @@
       ]
     },
     {
-      "t": "Conseil d’administration, 2026–27",
-      "of": "2dc283a7",
-      "at": [
-        "charlotte-latin:governance.groups[0].entries[3].title",
-        "charlotte-country-day:governance.groups[0].entries[5].title"
-      ]
-    },
-    {
       "t": "John Comly préside le conseil, avec Ed McMahan à la vice-présidence. Les administrateurs sont bénévoles. Ils fixent les politiques de l’école, supervisent son plan stratégique et sont responsables de son budget annuel. L’école cite chaque administrateur par son nom. Le conseil suit les Principles of Good Practice (principes de bonnes pratiques) de la National Association of Independent Schools (NAIS).",
       "of": "5b39f7f7",
       "at": [
         "charlotte-latin:governance.groups[0].entries[3].text"
-      ]
-    },
-    {
-      "t": "La mission de l’école",
-      "of": "71e11ede",
-      "at": [
-        "charlotte-latin:governance.groups[0].entries[4].title",
-        "charlotte-country-day:governance.groups[0].entries[6].title"
       ]
     },
     {
@@ -482,14 +1251,6 @@
       ]
     },
     {
-      "t": "Fonds de dotation",
-      "of": "c8b0b84c",
-      "at": [
-        "charlotte-latin:finances.cells[4].title",
-        "charlotte-country-day:finances.cells[0].title"
-      ]
-    },
-    {
       "t": "Son montant au 30 juin 2025, d’après la déclaration fiscale fédérale de l’école (Form 990). L’école a créé son fonds de dotation dans les années 1980.",
       "of": "73264c24",
       "at": [
@@ -539,14 +1300,6 @@
       ]
     },
     {
-      "t": "Ce que couvrent les frais de scolarité",
-      "of": "651fc405",
-      "at": [
-        "charlotte-latin:finances.cells[8].title",
-        "charlotte-country-day:finances.cells[3].title"
-      ]
-    },
-    {
       "t": "L’école indique que « les frais de scolarité ne couvrent que 83% du coût d’une éducation à Charlotte Latin ». Les dons comblent l’écart.",
       "of": "a56d665f",
       "at": [
@@ -582,14 +1335,6 @@
       ]
     },
     {
-      "t": "L’école ouvre ses portes",
-      "of": "98ab1ae9",
-      "at": [
-        "charlotte-latin:history.groups[0].entries[0].title",
-        "charlotte-country-day:history.groups[0].entries[0].title"
-      ]
-    },
-    {
       "t": "Treize administrateurs fondateurs, menés par Frank R. Thies, Jr., créent une école où « l’excellence académique est encouragée, le leadership est cultivé, les arts libéraux sont valorisés et la lecture par la méthode syllabique est essentielle ».",
       "of": "f52f4cd4",
       "at": [
@@ -622,15 +1367,6 @@
       "of": "c5a3c903",
       "at": [
         "charlotte-latin:history.groups[0].entries[2].text"
-      ]
-    },
-    {
-      "t": "Un nouveau chef d’établissement",
-      "of": "807d7f57",
-      "at": [
-        "charlotte-latin:history.groups[0].entries[3].title",
-        "charlotte-country-day:history.groups[0].entries[13].title",
-        "charlotte-country-day:history.groups[0].entries[17].title"
       ]
     },
     {
@@ -1055,13 +1791,6 @@
       ]
     },
     {
-      "t": "Élèves issus de la diversité",
-      "of": "bd607bcd",
-      "at": [
-        "charlotte-country-day:size.cells[8].title"
-      ]
-    },
-    {
       "t": "D’après le profil 2026–27 de l’école.",
       "of": "6906fcb7",
       "at": [
@@ -1147,13 +1876,6 @@
       ]
     },
     {
-      "t": "Enseignants issus de la diversité",
-      "of": "2bc7df37",
-      "at": [
-        "charlotte-country-day:faculty.cells[5].title"
-      ]
-    },
-    {
       "t": "Enseignants qui se déclarent personnes de couleur, d’après la page de l’école sur la diversité.",
       "of": "984c640d",
       "at": [
@@ -1189,24 +1911,10 @@
       ]
     },
     {
-      "t": "Southern Association of Colleges and Schools",
-      "of": "256c3797",
-      "at": [
-        "charlotte-country-day:governance.groups[0].entries[0].title"
-      ]
-    },
-    {
       "t": "Un organisme régional d’accréditation qui évalue les écoles selon des normes établies.",
       "of": "1491c2e8",
       "at": [
         "charlotte-country-day:governance.groups[0].entries[0].text"
-      ]
-    },
-    {
-      "t": "Associations nationales et de l’État",
-      "of": "350ab67d",
-      "at": [
-        "charlotte-country-day:governance.groups[0].entries[2].title"
       ]
     },
     {
