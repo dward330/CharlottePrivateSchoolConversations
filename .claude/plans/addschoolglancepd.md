@@ -1,7 +1,7 @@
 ---
 name: addschoolglancepd
 title: Add Providence Day School to School at a Glance (four tiles, five cards), English first
-status: in-progress
+status: english-done
 phases: 2
 created: 2026-12-16
 branch: feat/addschoolglancepd
@@ -601,3 +601,31 @@ added, so `src/locales/*.json` do not change.
   The box's one changed unit was re-spliced in all nine locales: each translation's matching
   last sentence was trimmed, with no new prose, and the nine `financial-aid-report` overlays
   were rebuilt. `check:live` is green; `check:digits` shows 9 units and 0 to review.
+
+### Adversarial review 2026-12-16
+
+| Pass | Found | Confirmed | Rejected | Fixed | Declined |
+|---|--:|--:|--:|--:|--:|
+| 1 (commit `49f5650a`) | 10 | 9 | 1 | 9 | 0 |
+| 2 (fix diff `49f5650a..a778d315`) | 1 | 0 | 1 | 0 | 0 |
+| 3 | skipped: pass 2 led to no fix | | | | |
+| 4 | skipped: nothing fixed or changed after pass 3 | | | | |
+
+Pass 1 (numbered by severity; the reviewer's number in brackets):
+
+- #1 (R1) must-fix, **fixed**. Financial Aid said, in a rendered box and its sources line, that Schedule D of the 990 "could not be retrieved", while the new Finances card prints the Schedule D endowment. Both places are deleted, and the one changed unit is trimmed to match in all nine locales. This was outside the plan's scope; the user picked it.
+- #2 (R3) should-fix, **fixed**. Three "He …" sentences broke the plan's no-pronoun Decision. They now use the role ("Retires …", "Becomes Head of School …", "Joined the faculty …"). The plan's draft in Step 5 kept them.
+- #3 (R4) should-fix, **fixed**. The record's Brewster Field quote stopped before "practices … school day". It was re-read live (P17) and completed, with a re-verification note.
+- #4 (R5) should-fix, **fixed**. The four older campaigns now link to Capital Giving, per the skill's rule to link every named campaign.
+- #5 (R2) should-fix, **fixed**. The verify note and the record said the division Fast Facts "agree" with 2,060, but 800 + 508 + 753 = 2,061. Both now say "one more". The Decisions line above that says they agree is superseded by this.
+- #6 (R6) minor, **fixed**. `EMPLOYMENT` (P22, the source of "nonsectarian") added to Students & Campus.
+- #7 (R7) minor, **fixed**. `GIVE` (P14) and `ANNUAL_FUND` (P15) added to the Finances sources.
+- #8 (R8) minor, **fixed**. The `schools.json` trailing newline is restored.
+- #9 (R9) minor, **fixed** (in the notes). The plan's Context was wrong: Sports dates Mosack 2001.
+- R10, **rejected**. Flipping the INDEX row is `/implement`'s own stop step.
+
+Pass 2:
+
+- R1, **rejected**. It found the plan's draft text (Decisions, Step 5) still holds the pre-fix wording. The plan keeps its draft as written, and this record is where the fixes are stated.
+
+Fixed, not re-reviewed: none. Open: none.
