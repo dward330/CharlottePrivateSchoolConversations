@@ -65,6 +65,51 @@ const numberLocale = (l) => (FIGURE_SAFE.includes(l.slice(0, 2)) ? 'en-US' : l)
 const ISOLATE_FIGURES =
   /(?<![A-Za-z\d.,:/_$≈⁦\-–])\d+(?:[.,:]\d+)*(?:\s?[–-]\s?\d+(?:[.,:]\d+)*)+%?|\d+(?:\.\d+)?%|\d+(?:\s*\/\s*\d+)+|\d+(?:,\d{3})*(?:\.\d+)?\+/g
 
+// keepLatinPunctuation() (plan rtlpunct, 2026-12-16): an English text's own
+// punctuation ("Jr.", "p.m.", a whole-English string, an English quote) kept beside
+// it in fa/ar. Each regex is copied character for character from src/lib/format.ts
+// and Section 0 fails if a copy differs. The FUNCTION BODY is not copied: Section 0
+// reads it out of format.ts, strips its type annotations and runs it with these
+// regexes, so the logic tested here is the live logic.
+const LRM = '\u200E'
+const LATIN_PUNCT_REGEXES = {
+  ARABIC_SCRIPT:
+  /[\u0600-\u06FF\u0750-\u077F\uFB50-\uFDFF\uFE70-\uFEFF]/,
+  QUOTED_SPAN:
+  /"[^"]*"|“[^”]*”|«[^»]*»/g,
+  GUILLEMET_EDGE:
+  /^«["'“‘(]|[.,;:!?"'”’…]»$/,
+  ABBREVIATION_PERIOD:
+  /(?<![A-Za-z0-9.@/_-])(?:Jr|Sr|St|Dr|Mr|Mrs|Ms|Blvd|Ave|Rd|Inc|Co|Ltd|Mt|Assoc|Prof|Rev|vs|etc|wk|lbs?|(?:[A-Za-z]{1,2}\.)+[A-Za-z]{1,2})\.(?!\u200E)/g,
+  TRAILING_NEUTRALS:
+  /[.,;:!?"'”’»…]+$/,
+  LEADING_NEUTRAL:
+  /^["'“‘«(]/,
+  ADDRESS:
+  /:\/\/|www\.|@/,
+}
+
+const FORMAT_SRC = readFileSync(new URL('../src/lib/format.ts', import.meta.url), 'utf8')
+
+/** The source of `function <name>(` in format.ts, through its closing brace at column 0. */
+function liveFunction(name) {
+  const at = FORMAT_SRC.search(new RegExp(`\\n(?:export )?function ${name}\\(`))
+  if (at === -1) return undefined
+  const end = FORMAT_SRC.indexOf('\n}\n', at)
+  return FORMAT_SRC.slice(at + 1, end + 2)
+}
+
+/** The live keepLatinPunctuation(), run with the mirrored regexes and a fixed direction. */
+function makeKeepLatin(rtl) {
+  const strip = (fn) => fn.replace(/^export /, '').replace(/: (?:string|number|boolean)\b/g, '')
+  const body = `${strip(liveFunction('tokenAt'))}\n${strip(liveFunction('keepLatinPunctuation'))}\nreturn keepLatinPunctuation`
+  const names = Object.keys(LATIN_PUNCT_REGEXES)
+  // eslint-disable-next-line no-new-func
+  return new Function('LRI', 'PDI', 'LRM', 'isRtl', ...names, body)(
+    LRI, PDI, LRM, () => rtl, ...names.map((n) => LATIN_PUNCT_REGEXES[n]),
+  )
+}
+
 function makeFormatter(lang, rtl) {
   const number = (n, fd) =>
     new Intl.NumberFormat(numberLocale(lang), fd === undefined
@@ -101,7 +146,8 @@ function makeFormatter(lang, rtl) {
     return isolate(out)
   }
 
-  const isolateNeutral = (t) => (rtl ? t.replace(ISOLATE_FIGURES, (m) => `${LRI}${m}${PDI}`) : t)
+  const keepLatin = makeKeepLatin(rtl)
+  const isolateNeutral = (t) => (rtl ? keepLatin(t.replace(ISOLATE_FIGURES, (m) => `${LRI}${m}${PDI}`)) : t)
 
   const localizeMoneyText = (text) => {
     if (!text.includes('$')) return isolateNeutral(text)
@@ -178,13 +224,27 @@ let bad = 0
 
 // ── 0. The mirror above must be the live regex ───────────────────────────────
 {
-  const src = readFileSync(new URL('../src/lib/format.ts', import.meta.url), 'utf8')
+  const src = FORMAT_SRC
   const fn = src.slice(src.indexOf('export function isolateFigures('))
   const live = fn.match(/\n\s*\/(\(\?<!.*)\/g,\n/)?.[1]
   const ok = live === ISOLATE_FIGURES.source
   if (!ok) bad++
   console.log(`${ok ? 'ok ' : 'BAD'}  mirror matches isolateFigures() in src/lib/format.ts`)
   if (!ok) console.log(`       live   ${live}\n       mirror ${ISOLATE_FIGURES.source}`)
+}
+{
+  // isolateFigures() must hand its result to keepLatinPunctuation(), or no RTL
+  // render path gets the fix and every row below still passes.
+  const ok = /\n {2}return keepLatinPunctuation\(text\.replace\(/.test(liveFunction('isolateFigures') ?? '')
+  if (!ok) bad++
+  console.log(`${ok ? 'ok ' : 'BAD'}  isolateFigures() ends in keepLatinPunctuation()`)
+}
+for (const [name, mirror] of Object.entries(LATIN_PUNCT_REGEXES)) {
+  const m = FORMAT_SRC.match(new RegExp(`\\nconst ${name} =\\n\\s*\\/(.*)\\/([a-z]*)\\n`))
+  const ok = !!m && m[1] === mirror.source && m[2] === mirror.flags
+  if (!ok) bad++
+  console.log(`${ok ? 'ok ' : 'BAD'}  mirror matches ${name} in src/lib/format.ts`)
+  if (!ok) console.log(`       live   ${m ? `/${m[1]}/${m[2]}` : '(not found)'}\n       mirror ${mirror}`)
 }
 
 
@@ -255,6 +315,62 @@ if (/[٠-٩۰-۹]/.test(arDigitCheck)) {
   bad++
 }
 
+// ── 3b. English punctuation stays beside its English (plan rtlpunct) ─────────
+// Each row: input, the exact RTL output, what it is. LTR must return the input
+// byte for byte. Marks are spelled out so a failure prints readably.
+const M = (s) => s.replaceAll('{LRM}', LRM).replaceAll('{LRI}', LRI).replaceAll('{PDI}', PDI)
+const PUNCT_CASES = [
+  ['مدیر: Masanori Toguchi Jr.، از', 'مدیر: Masanori Toguchi Jr.{LRM}، از', 'abbreviation: Jr. in Farsi'],
+  ['Frank R. Thies, Jr.', 'Frank R. Thies, Jr.{LRM}', 'abbreviation: whole-English name'],
+  ['4:00 p.m.', '4:00 p.m.{LRM}', 'abbreviation: p.m. at the end'],
+  ['8:00 a.m.–12:00 p.m. متن', '8:00 a.m.{LRM}–12:00 p.m.{LRM} متن', 'abbreviation: a.m. and p.m.'],
+  ['سفر Washington D.C. یعنی', 'سفر Washington D.C.{LRM} یعنی', 'abbreviation: D.C.'],
+  ['در Middle School. بر اساس', 'در Middle School. بر اساس', 'Farsi full stop untouched'],
+  ['Lower School.', 'Lower School.{LRM}', 'whole-English: trailing period'],
+  ['"Inward. Outward. Forward."', '{LRM}"Inward. Outward. Forward."{LRM}', 'whole-English: quoted motto'],
+  ['تقول “Lake Normal High School” في', 'تقول {LRI}“Lake Normal High School”{PDI} في', 'quote: curly'],
+  ['و "Ensembles may perform." هر دو', 'و {LRI}"Ensembles may perform."{PDI} هر دو', 'quote: straight'],
+  ['تقول "مدرسة" و "Blue"', 'تقول "مدرسة" و {LRI}"Blue"{PDI}', 'quote: Arabic span skipped, pairing kept'],
+  ['«Blue» متن', '«Blue» متن', 'guillemets: plain span untouched'],
+  ['«Registration for 2026-2027 is now full.»', '{LRM}«Registration for 2026-2027 is now full.»{LRM}', 'whole-English: guillemet span'],
+  ['(26–28 مارس، «SOLD OUT!»)، تولیدی', '(26–28 مارس، {LRI}«SOLD OUT!»{PDI})، تولیدی', 'guillemets: inner "!" isolated'],
+  ['نوشته: «Registration is now full.»', 'نوشته: {LRI}«Registration is now full.»{PDI}', 'guillemets: inner "." isolated'],
+  ['finance@hgchristian.org.', 'finance@hgchristian.org.', 'email: no mark'],
+  ['ببینید https://example.org/a.b.', 'ببینید https://example.org/a.b.', 'URL: no mark'],
+  ['ببینید https://x.org/?n=Jr. متن', 'ببینید https://x.org/?n=Jr. متن', 'URL query: no mark'],
+  ['see https://example.org/page.', 'see https://example.org/page.', 'whole-English URL: no mark'],
+  ['example.co.uk. متن', 'example.co.uk. متن', 'domain: no mark'],
+  ['Upper School', 'Upper School', 'plain English: untouched'],
+]
+const rtlKeep = makeKeepLatin(true)
+const ltrKeep = makeKeepLatin(false)
+console.log('\nRTL — English punctuation stays beside its English')
+for (const [input, want, what] of PUNCT_CASES) {
+  const out = rtlKeep(input)
+  const twice = rtlKeep(out)
+  const ok = out === M(want)
+  const idem = twice === out
+  const ltr = ltrKeep(input) === input
+  if (!ok) bad++
+  if (!idem) bad++
+  if (!ltr) bad++
+  console.log(`  ${ok ? 'ok ' : 'BAD'}  ${what.padEnd(40)} ${JSON.stringify(out)}`)
+  if (!ok) console.log(`       want ${JSON.stringify(M(want))}`)
+  if (!idem) console.log(`  BAD  ${what}: a second run changed it to ${JSON.stringify(twice)}`)
+  if (!ltr) console.log(`  BAD  ${what}: LTR did not return the input unchanged`)
+}
+// Through the whole RTL figure path (isolate first, then keepLatinPunctuation),
+// twice, as a leaf transform followed by localizeMoneyText() does it.
+{
+  const once = fa.localizeMoneyText('TK/K Fly By Open House — 9:30–11:00 a.m.')
+  const twice = fa.localizeMoneyText(once)
+  const want = `TK/K Fly By Open House — ${LRI}9:30–11:00${PDI} a.m.${LRM}`
+  const ok = once === want && twice === once
+  if (!ok) bad++
+  console.log(`  ${ok ? 'ok ' : 'BAD'}  ${'full path, run twice'.padEnd(40)} ${JSON.stringify(twice)}`)
+  if (!ok) console.log(`       want ${JSON.stringify(want)}`)
+}
+
 // ── 3. LTR locales must be BYTE-IDENTICAL to no-isolate output ───────────────
 // This is the regression that matters: the fix lives in the shared money path,
 // and six locales already ship through it.
@@ -264,7 +380,11 @@ for (const lang of ['en', 'es', 'fr', 'ht', 'te', 'bn']) {
   let dirty = 0
   for (const [input] of [...NEUTRAL_CASES, ...SAFE_CASES]) {
     const out = f.localizeMoneyText(`text ${input} text`)
-    if (out.includes(LRI) || out.includes(PDI)) dirty++
+    if (out.includes(LRI) || out.includes(PDI) || out.includes(LRM)) dirty++
+  }
+  for (const [input] of PUNCT_CASES) {
+    const out = f.localizeMoneyText(input)
+    if (out !== input) dirty++
   }
   if (dirty) bad++
   console.log(`  ${dirty ? 'BAD' : 'ok '}  ${lang.padEnd(4)} ${dirty} isolate(s) leaked`)

@@ -1498,6 +1498,12 @@ a gate.
   opens every card at 320/360/390px and fails on page overflow or clipped content. By
   default it visits only the cards the branch changed since `main`, through their deep
   links, and falls back to the full sweep on any render-code change; `-- --all` forces it.
+- **An RTL bidi check is a glyph-position check: `npm run audit:rtlpunct`** (needs
+  `npm run build && npx vite preview`, plan `rtlpunct`). In fa and ar it measures where an
+  English abbreviation's period (`Jr.`, `p.m.`), the edge marks of a whole-English string
+  and an English quote's marks actually draw, and fails on any drawn on the wrong side. A
+  finding is a render site that prints data text without `isolateFigures()`: route it
+  through, never add a mark to data. Scoped like `audit:mobile`; `-- --all` forces the sweep.
 - **The browser audits run at their default scope unless render code changed** (user,
   2026-12-07). `audit:daterender`, `audit:moneyrender` and `audit:mobile` already cover the
   branch's changed cards, and they switch to the full sweep by themselves on a render-code
