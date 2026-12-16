@@ -39,6 +39,30 @@ plan (harmonize the "Where Graduates Go" window to a 2023 floor).
    is "Celebrating the Class of 2025"; the Class of 2026 has not been published as a graduating
    class. No Class of 2026 acceptance list is available — the window cannot be extended forward.
 
+3. **Update, 2026-12-16 (plan `addschoolglancecc`): the Class of 2026 document is now
+   published, and the school's pages give two scholarship totals for that class.** Read in
+   Claude in Chrome (the site challenges scripted fetches); the PDF with `pdftotext -layout`.
+   - **"Celebrating Seniors 2026"** (8 pages, created 2026-06-05), linked from the live
+     College Counseling page and the Upper School page:
+     https://resources.finalsite.net/images/v1780683834/charlotte/rq9d9rffc8nnpwdia6gn/CelebratingSeniors2026.pdf
+     — "**$3,164,588** in College and University Scholarships (through 5/18/26)". (The
+     document lists graduates by name; none is recorded here.)
+   - **Upper School page** (https://www.charlottechristian.com/academics/upper-school): "The
+     senior class of 2026 was awarded more than $3 million in scholarships and awards."
+   - **2026–27 profile**: "Over $3 million in scholarships offered to the class of 2026 based on
+     outstanding academic achievement."
+   - **Admissions FAQs** (https://www.charlottechristian.com/admissions/faqs): "The senior class
+     of 2026 was awarded more than $6.4 million in scholarships and awards."
+   - **Diagnosis:** the FAQ's $6.4 million is the **Class of 2025** total ("Celebrating the Class
+     of 2025": "$6,400,00 in College and University Scholarships (through 5/19/25)", recorded in
+     `Charlotte Christian - College Support - Redesign Research 2026.md`) with the class year
+     changed and the figure not. Three school sources, one of them a dated document for that
+     class, agree on about $3 million for 2026. The app's two lines are both right as written
+     ("Over $3M … Class of 2026", "$6.4M … Class of 2025"). The exact 2026 figure is now
+     $3,164,588.
+   - The Class of 2026 acceptance list is **not** in this document (it lists honors and
+     graduates, not colleges by acceptance). The window decision above is unchanged.
+
 ## Decision
 
 **No window change.** Christian stays `2023–2025`. The `colleges` array, `buckets`, `stats`,
