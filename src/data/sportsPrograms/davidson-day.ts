@@ -102,7 +102,7 @@ export const davidsonDay: SportsProgram = {
       { label: 'davidsonday.org — Patriot Teams', url: 'https://www.davidsonday.org/athletics/patriot-teams' },
       { label: 'School Profile 2026–27 (athlete count, SouthLake partnership)', url: PROFILE },
       { label: 'davidsonday.org — Athletics', url: ATHLETICS },
-      { label: 'davidsonday.org — Our Campus', url: 'https://www.davidsonday.org/about/our-campus' },
+      { label: 'davidsonday.org — Our Campuses', url: 'https://www.davidsonday.org/about/our-campuses' },
     ],
   },
 

@@ -6,8 +6,9 @@ was the first school (2026-12-14, plan `addschoolglanceccd`), built to the desig
 page *School at a Glance Section*, which the user approved the same day. Charlotte Latin
 School followed on 2026-12-15 (plan `addschoolglancelatin`), with no new card or cell shape,
 Providence Day School on 2026-12-16 (plan `addschoolglancepd`), likewise, Charlotte
-Christian School the same day (plan `addschoolglancecc`), likewise, and Cannon School the
-same day (plan `addschoolglancecannon`), likewise.
+Christian School the same day (plan `addschoolglancecc`), likewise, Cannon School the
+same day (plan `addschoolglancecannon`), likewise, and Davidson Day School the same day
+(plan `addschoolglancedd`), likewise.
 
 The area answers a parent's first questions about a school: how big it is, how big a
 class is, who teaches, how many families come back, who accredits and runs it, how it is
@@ -145,7 +146,9 @@ on the first card; that changed at the English review.)
   When the site does not publish a financial fact, the school's own federal tax return,
   read on ProPublica Nonprofit Explorer, may fill the cell, dated to its fiscal year and
   cited to the filing. It never replaces a figure the site prints. Method: Step 2b of the
-  `/school-at-a-glance` skill. Charlotte Latin's endowment is the first.
+  `/school-at-a-glance` skill. Charlotte Latin's endowment is the first. Davidson Day's
+  Endowment cell is the first whose value is `None`: its 990 answers "No" on Part IV, line 10
+  (no endowment held) and leaves Schedule D, Part V blank (user, 2026-12-16).
 - **A gap is shown, never blank.** A basic fact the pages do not state is a `notStated`
   cell. That is not the same claim as "not true".
 - **Figures are copied char-for-char**, authored once, never converted (`117 acres`,
@@ -177,7 +180,12 @@ on the first card; that changed at the English review.)
   page). For Cannon there are four: the 421 Upper School students and the SAIS accreditation
   with its ACCIS, CSEE, NAIS, NCAIS, NACAC and SACAC memberships (College Support), the
   Cindric Performing Arts Center's 2014 opening (The Arts), and the 65-acre campus (Summer
-  Programs).
+  Programs). For Davidson Day there are four: the 184 Upper School students and the SACS and
+  SAIS accreditation with its NAIS, NCAIS, NCISAA, ERB, College Board, NACAC, SACAC and ACCIS
+  memberships (College Support), the fifteen-acre campus and the 565 enrollment (Sports),
+  History's 2024 NCISAA 2A Wells Fargo Cup and seven state titles (the Cup ledger in
+  `src/data/wellsFargoCup.ts` and Sports), and History's 2008 gym and auditorium, today Yates
+  Gymnasium and Gordon Theater (The Arts).
 - **Check the school's other cards first.** A fact another area also states (an opening
   year, a campus figure) must agree with it or stay out of this area; the conflict goes
   under *Stated two ways* in the research record.
