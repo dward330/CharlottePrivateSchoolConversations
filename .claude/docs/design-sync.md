@@ -82,9 +82,10 @@ What a capture does (`scripts/design_capture.mjs` has the full rules):
   - **Big writes do.** The whole Providence Day page, 80,941 bytes, wrote and verified in
     one call, against the 40 KB that was the largest proven before.
 
-  The capture warns, and exits 1, above `ONE_FILE_PROVEN`: **88,586 bytes**, the largest
+  The capture warns, and exits 1, above `ONE_FILE_PROVEN`: **97,279 bytes**, the largest
   file written to the artifact (with `publish_files`, from disk) and verified byte for byte,
-  Providence Day on 2026-12-04. It was 83,159 under Claude Design, whose write API took
+  Providence Day on 2026-12-16 (plan `addschoolglancepd`, with its School at a Glance
+  section; 88,586 on 2026-12-04 before it). It was 83,159 under Claude Design, whose write API took
   inline data through the model. The
   40 KB figure is now only the trimming threshold. `--format plain` still splits over the
   cap into standalone `<name> (k of N).dc.html` files.
@@ -159,15 +160,17 @@ Accreditation & Leadership and History cards scroll in place in Learning Support
 in a window 30% shorter than its own, once a card holds more than six entries (Latin's
 Accreditation & Leadership holds six, so it is a plain list); closed, the five cards sit two to
 a row and History spans the last row. A grid cell's title may link a named plan or campaign
-(Latin's Vision2020).
+(Latin's Vision2020). Providence Day (plan `addschoolglancepd`, 2026-12-16) is the third
+school; it uses only existing cells, entries and chips, so it has no variant page and shows in
+the project on the *Providence Day School* page (cards closed).
 
 | Card (link name) | Kind | Held by | Captured from | Deep link |
 |---|---|--:|---|---|
-| `students-and-campus` | grid | 2 | Charlotte Country Day, Charlotte Latin | https://charlotteschoolinsights.com/school/charlotte-latin/#school-at-a-glance/students-and-campus |
-| `the-faculty` | grid, with a note | 2 | Charlotte Country Day, Charlotte Latin | https://charlotteschoolinsights.com/school/charlotte-latin/#school-at-a-glance/the-faculty |
-| `accreditation-and-leadership` | entries (scrolling past six) | 2 | Charlotte Country Day, Charlotte Latin | https://charlotteschoolinsights.com/school/charlotte-country-day/#school-at-a-glance/accreditation-and-leadership |
-| `the-schools-finances` | grid, a linked cell title | 2 | Charlotte Country Day, Charlotte Latin | https://charlotteschoolinsights.com/school/charlotte-latin/#school-at-a-glance/the-schools-finances |
-| `history` | entries in groups, scrolling | 2 | Charlotte Country Day, Charlotte Latin | https://charlotteschoolinsights.com/school/charlotte-latin/#school-at-a-glance/history |
+| `students-and-campus` | grid | 3 | Charlotte Country Day, Charlotte Latin | https://charlotteschoolinsights.com/school/charlotte-latin/#school-at-a-glance/students-and-campus |
+| `the-faculty` | grid, with a note | 3 | Charlotte Country Day, Charlotte Latin | https://charlotteschoolinsights.com/school/charlotte-latin/#school-at-a-glance/the-faculty |
+| `accreditation-and-leadership` | entries (scrolling past six) | 3 | Charlotte Country Day, Charlotte Latin | https://charlotteschoolinsights.com/school/charlotte-country-day/#school-at-a-glance/accreditation-and-leadership |
+| `the-schools-finances` | grid, a linked cell title | 3 | Charlotte Country Day, Charlotte Latin | https://charlotteschoolinsights.com/school/charlotte-latin/#school-at-a-glance/the-schools-finances |
+| `history` | entries in groups, scrolling | 3 | Charlotte Country Day, Charlotte Latin | https://charlotteschoolinsights.com/school/charlotte-latin/#school-at-a-glance/history |
 
 Families Who Stay and Ask the School were removed (user, 2026-12-15); their links resolve to
 the area through the card-link fallback.
@@ -728,6 +731,7 @@ The same table is in the design project as `As Built - Index.md`.
 | File | Status |
 |---|---|
 | Home, Compare Schools, Admissions Checklist, Providence Day School | captured, replaced (archive copies in `archive/2026-11 pre-designsync/`) |
+| Home, Providence Day School | re-captured 2026-12-16 at `129bb493` (plan `addschoolglancepd`, after Phase 2): Home shows Providence Day at 13 research areas and 596 source documents (19,763 bytes); the Providence Day page, cards closed, now holds the School at a Glance section (97,279 bytes, the new largest verified write); both verified byte for byte. `app-css/` unchanged (all four chunk hashes match); `As Built - Index.md` gained a refresh note |
 | International Travel, Learning Support, Clubs, Arts, Sports, College Support, High School Placement, After School, Financial Aid & Tuition | captured, replaced (archive copies in `archive/2026-11 pre-designsync/`) |
 | School Page (K-8), Shared Components, Admissions Section, Course Offerings Section, Summer Programs Section | captured, new |
 | Sports Compare Matrix, Depth Chips Redesign, Academic Clubs Expand Options, Club Catalog Expand Options, Podcast Deep Dive Options | decision records, untouched |
