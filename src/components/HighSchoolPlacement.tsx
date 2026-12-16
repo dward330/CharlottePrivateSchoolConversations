@@ -35,7 +35,7 @@
 
 import { useEffect, useMemo, useRef, useState } from 'react'
 import { useTranslation } from 'react-i18next'
-import { localizeMoneyText, stripBidiMarks } from '../lib/format.ts'
+import { findMatches, localizeMoneyText, stripBidiMarks } from '../lib/format.ts'
 import { visibleFlags } from '../lib/toVerify.ts'
 import type {
   CsFlag,
@@ -219,23 +219,18 @@ function Stats({ stats }: { stats: HspStat[] }) {
  */
 function Marked({ text, query }: { text: string; query: string }) {
   if (!query) return <>{text}</>
-  /* In fa and ar a name can hold render-time bidi marks ("St.<LRM> Olaf"), so
-     the query matches with any of them between its characters (plan rtlpunct). */
-  const needle = new RegExp(
-    [...query].map((ch) => ch.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')).join('[\u200E\u200F\u2066-\u2069]*'),
-    'gi',
-  )
+  /* findMatches(), not indexOf: in fa and ar a name can hold render-time bidi
+     marks ("St.<LRM> Olaf"), and a match may span one (plan rtlpunct). */
   const out: React.ReactNode[] = []
   let i = 0
-  for (const m of text.matchAll(needle)) {
-    const at = m.index
+  for (const [at, end] of findMatches(text, query)) {
     if (at > i) out.push(text.slice(i, at))
     out.push(
       <mark key={at} className="hsp-mark">
-        {m[0]}
+        {text.slice(at, end)}
       </mark>,
     )
-    i = at + m[0].length
+    i = end
   }
   if (i < text.length) out.push(text.slice(i))
   return <>{out}</>

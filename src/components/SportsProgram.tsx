@@ -12,7 +12,7 @@
 // silently guessed at.
 
 import { useEffect, useMemo, useRef, useState } from 'react'
-import { number, winPct, localizeMoneyText, isolateFigures, keepSeasonsWhole, stripBidiMarks } from '../lib/format.ts'
+import { number, winPct, localizeMoneyText, isolateFigures, keepSeasonsWhole, stripBidiMarks, findMatches } from '../lib/format.ts'
 import { SHOW_TO_VERIFY } from '../lib/toVerify.ts'
 import type { PipelineCounts } from '../lib/pipeline.ts'
 import { assetUrl } from '../lib/asset.ts'
@@ -761,12 +761,13 @@ const LEVEL_TABS: { key: 'all' | 'd1' | 'p4'; labelKey: string }[] = [
   { key: 'p4', labelKey: 'cardLabels.filterP4' },
 ]
 
-/** Splits a field around the search hit so the match can be highlighted. */
+/** Splits a field around the search hit so the match can be highlighted.
+    findMatches() lets the hit span a bidi mark in fa/ar (plan rtlpunct). */
 function split(text: string, q: string) {
-  if (!q) return { pre: text, hit: '', suf: '' }
-  const i = text.toLowerCase().indexOf(q)
-  if (i < 0) return { pre: text, hit: '', suf: '' }
-  return { pre: text.slice(0, i), hit: text.slice(i, i + q.length), suf: text.slice(i + q.length) }
+  const [first] = findMatches(text, q)
+  if (!first) return { pre: text, hit: '', suf: '' }
+  const [i, end] = first
+  return { pre: text.slice(0, i), hit: text.slice(i, end), suf: text.slice(end) }
 }
 
 /** A roster cell with the matched characters marked. */

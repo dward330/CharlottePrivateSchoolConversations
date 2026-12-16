@@ -109,7 +109,15 @@ if (!abbr.endsWith(LOOKAHEAD)) {
   console.error('✗ ABBREVIATION_PERIOD in src/lib/format.ts no longer ends in its LRM lookahead; update this audit')
   process.exit(2)
 }
+// GUILLEMET_EDGE is `^«<lead class>|<trail class>»$`; the guillemet check below needs
+// its trailing class, the punctuation format.ts isolates a «…» span for.
+const guillemetTail = live('GUILLEMET_EDGE').match(/\|(\[[^\]]*\])»\$$/)?.[1]
+if (!guillemetTail) {
+  console.error('✗ GUILLEMET_EDGE in src/lib/format.ts no longer ends in `[…]»$`; update this audit')
+  process.exit(2)
+}
 const PATTERNS = {
+  guillemet: `«([^»]*[A-Za-z][^»]*?)(${guillemetTail}+)»`,
   arabic: live('ARABIC_SCRIPT'),
   abbr: abbr.slice(0, -LOOKAHEAD.length),
   quote: live('QUOTED_SPAN'),
@@ -209,7 +217,7 @@ const harvest = (rootSel = 'body') => page.evaluate(([P, rootSel]) => {
         else if (sameLine(close, z) && close.left < z.right - 1) push(out, n, 'C', 'closing quote drawn left of its text')
       }
       // C, guillemets: the inner trailing punctuation sits right of the text.
-      for (const m of v.matchAll(/«([^»]*[A-Za-z][^»]*?)([.,;:!?"'”’…]+)»/g)) {
+      for (const m of v.matchAll(new RegExp(P.guillemet, 'g'))) {
         if (ARABIC.test(m[1]) || ADDRESS.test(m[1])) continue
         const p = box(n, m.index + 1 + m[1].length)
         const z = box(n, m.index + 1 + lastAlnum(m[1]))

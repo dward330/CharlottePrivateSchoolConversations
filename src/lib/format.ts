@@ -188,6 +188,21 @@ export function stripBidiMarks(text: string): string {
   return text.replace(BIDI_MARKS, '')
 }
 
+/**
+ * Where `query` occurs in `text`, case-insensitively, as [start, end) offsets.
+ * Every search highlighter uses this rather than indexOf: in fa and ar a match can
+ * span a render-time bidi mark ("St.<LRM> Olaf" for the query "st. o"), so any of
+ * them may sit between the query's characters (plan rtlpunct). The offsets are into
+ * `text` itself, marks included, so a highlight slices the rendered string.
+ */
+export function findMatches(text: string, query: string): [number, number][] {
+  if (!query) return []
+  const pattern = [...query]
+    .map((ch) => ch.replace(/[.*+?^${}()|[\]\\]/g, '\\$&'))
+    .join(`${BIDI_MARKS.source}*`)
+  return [...text.matchAll(new RegExp(pattern, 'gi'))].map((m) => [m.index, m.index + m[0].length])
+}
+
 /** The whitespace-delimited token that holds position `at` in `text`. */
 function tokenAt(text: string, at: number): string {
   const start = text.slice(0, at).search(/\S*$/)

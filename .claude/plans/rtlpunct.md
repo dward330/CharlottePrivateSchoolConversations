@@ -404,18 +404,40 @@ out of `npm run build`.
 **Pass 1** (commit reviewed `9ec6e7b9`): 4 found, 4 confirmed, 0 rejected, 4 fixed, 0 declined.
 
 - #1 (R1) must-fix, **fixed**: the LRM after `St.`, `Jr.`, `A.C.` or a whole-English name's
-  last `.` sat inside names used as lookup keys, so fa/ar lost 31 college and high-school links
-  and 25 rank labels across 13 schools, and 5 Trinity placement notes; name search missed too.
+  last `.` sat inside names used as lookup keys. Against en, ar lost 31 college and
+  high-school links and 25 rank labels across the 12 schools other than Providence Day, and
+  Providence Day lost 7 links and 3 rank labels in fa; Trinity lost 5 placement notes in ar.
+  Name search missed too.
   `normName()` (`collegeRankings.ts`, shared by rankings, `collegeUrls.ts`, `highSchools.ts`
   and memberships) now strips the bidi marks; the High School Placement notes lookup and the
   six search filters (High School Placement, College Support, Sports roster, Course Offerings,
   After School, Summer) compare `stripBidiMarks()` text; the High School Placement highlighter
   matches with marks allowed between characters. Verified: all 26 fa/ar school pages match a
   fix-off control build exactly (every link href, every element-class count); Providence Day
-  fa/ar back to 428 links; a `St.` search on Trinity finds 6 names, 6 highlights, 5 notes in
-  en, fa and ar alike.
+  carries the same links in en, fa and ar again (428 outbound `http` links each, with "Washington
+  University in St. Louis" linked); a `St.` search on Trinity finds 6 names, 6 highlights,
+  5 notes in en, fa and ar alike.
 - #2 (R2) should-fix, **fixed**: this Implementation notes section.
 - #3 (R3) minor, **fixed**: the audit reads its patterns from `format.ts`.
 - #4 (R4) minor, **fixed**: `audit:rtlpunct` added to the two `CLAUDE.md` audit lists.
 - Not a finding: a Covenant Day ar heading the reviewer could not attribute; its text holds
   none of the three shapes.
+
+**Pass 2** (on the pass-1 fixes, `9ec6e7b9..f39b479b`): 5 found, 5 confirmed, 0 rejected,
+5 fixed, 0 declined.
+
+- #1 (R1) should-fix, **fixed**: four of the five search highlighters (Sports roster,
+  Course Offerings, After School, Summer) still found the match with `indexOf` on the marked
+  text, so in fa/ar a query spanning a mark (`st. j`, `jr. e`) kept the row but painted no
+  highlight. `findMatches()` in `format.ts` (match offsets, any bidi mark allowed between the
+  query's characters) now drives all five, High School Placement's included. Verified with
+  `st. j` (Cannon), `st. b` (Charlotte Latin), `jr. e` (Providence Day), `jr. h` (Trinity):
+  1 highlight each in en, fa and ar.
+- #2 (R2) minor, **fixed**: the audit's guillemet check is built from `format.ts`'s
+  `GUILLEMET_EDGE` too, so no pattern in it is copied.
+- #3 (R3) minor, **fixed**: the lost-link figures are stated as measured (ar across 12
+  schools, plus Providence Day in fa) here and in `NOTES.md`, which now says "college and
+  high-school links".
+- #4 (R4) minor, **fixed**: the Providence Day 428 is named as outbound `http` links.
+- #5 (R5) minor, **fixed** (memory, outside the repo): `browser-audit-scope-judgment.md` lists
+  `audit:rtlpunct` with the other scoped audits.
