@@ -3859,3 +3859,39 @@ the four Latin-script locales stood in for it.
 - **"civility" in the mission:** it *senso civico*, ht *sivilite*, fa *ادب اجتماعی*.
 - **ar "the 1980s"** is `في ثمانينيات القرن العشرين (عقد 1980)`, to keep the digits; a
   simpler form may read better.
+
+### Providence Day added (`addschoolglancepd`) — Phase 2, 2026-12-16
+
+Spliced into the existing work files with `i18n_splice_work.mjs --topic school-at-a-glance`:
+246 kept, **97 added (1,087 words)**, 0 dropped per locale. One translator per locale wrote a
+stamp→translation map for the 91 prose units in its own scratch folder, applied centrally by
+`of`.
+
+**Kept as published, identical in every locale (6 per locale):** the campaign and society
+titles `Soaring to the Future`, `The Campaign for Providence Day School`, `Tomorrow Begins
+Today`, `Building the Foundations for Life`, `Charging Forward` and `Cornerstone Society`.
+`Charging Forward Campaign` takes each locale's word for campaign around the kept name. Inside
+prose every locale keeps the people's names, every building name, Teaching Fellows (glossed),
+Global Studies Diploma, Global Online Academy, Annual Fund, Alumni Association (glossed in
+most), the two Southern Association names, the eight acronyms and `“2030 & Beyond”`. `TK–12`,
+`16-22`, `2,060` and `$28,668,134` are char-for-char; `45 acres`, `$55 million`,
+`$27.8 million+` and `$40 million+` translate the word only (fa `45 جریب (acre)` and ar
+`فدّانًا`, as Country Day's and Latin's acres).
+
+**Caught at the checks:** bn, fa and it first glossed "Class of 2024" with the English, which
+printed `2024` twice (`check:digits`, 3 to review); the gloss was dropped and the count is 0.
+
+**Checks:** `check_figures.py` and `check:sepdrift` clean in all nine; `check:digits` 882
+units, 0 to review; `check:dates` 0; `i18n:leaks` shows only `45 acres` in es and fr (the
+same word, a KEEP like `117 acres` and `128 acres`) and es `Campus`, a shared unit already
+shipped. `check_work_integrity.mjs` is clean at HEAD (across the splice it counts 246 → 343
+as a violation, as Latin's did).
+
+**Soft spots for a native reviewer:**
+- **"Head of School" gender:** es *director*, it *Nominato il prossimo Head of School*, and ar
+  verbs are masculine where the language allows no neutral form. The translators used the
+  role or a noun phrase wherever they could.
+- **"Master's degrees" as a cell title:** it *Master*, fr *Masters*, both short.
+- **"Countries of origin":** bn *মূল দেশ* and te *స్వదేశాలు* are a little loose.
+- **"carport":** es *cochera*, ht *garaj machin* (a closed garage, not an open shelter).
+- **"Commencement":** ht *Seremoni Gradyasyon*, es *50.ª*.

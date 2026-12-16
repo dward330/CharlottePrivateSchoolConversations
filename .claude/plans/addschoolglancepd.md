@@ -602,6 +602,44 @@ added, so `src/locales/*.json` do not change.
   last sentence was trimmed, with no new prose, and the nine `financial-aid-report` overlays
   were rebuilt. `check:live` is green; `check:digits` shows 9 units and 0 to review.
 
+### Phase 2 (2026-12-16)
+
+- **The user approved the English** and asked for Phase 2 in a fresh window. Phase 2 is not
+  reviewed (`/implement` step 5b).
+- **Splice (P2-1):** `i18n_splice_work.mjs --topic school-at-a-glance`, per locale: 246 kept,
+  97 added (1,087 words), 0 dropped.
+- **Translate (P2-2):** one translator per locale, each in its own scratch folder, wrote a
+  stamp→translation map for the 91 prose units; the maps and 6 kept units (the five campaign
+  titles in History and `Cornerstone Society`) were applied centrally by `of`. A central scan
+  found every English figure in every translation, no foreign script and no bidi mark.
+- **Caught at the checks:** bn, fa and it glossed "Class of 2024" with the English, printing
+  `2024` twice (`check:digits`: 3 to review). The gloss was dropped; now 0.
+- **Overlays (P2-3)** rebuilt for all nine. **NOTES.md (P2-4):** a dated *Providence Day added*
+  paragraph with the keeps, the catch and the soft spots.
+- **Design project (P2-5):** CSS unchanged (all four `app-css/` chunk hashes match). *Home*
+  (Providence Day 13 research areas, 596 source documents) and the *Providence Day School*
+  page (cards closed, now with the section) re-captured at `129bb493`, published and verified
+  byte for byte. Neither Glance page changes: Providence Day uses only existing shapes.
+  `As Built - Index.md` gained a refresh note; `design-sync.md`'s coverage table lists three
+  schools, with a new Index row.
+- **Deviation:** the *Providence Day School* page now captures at 97,279 bytes, over the
+  88,586-byte `ONE_FILE_PROVEN`, so `design:capture` exited 1. That figure is the largest
+  write verified so far, not a limit (`publish_files` sends from disk). The page was published
+  and verified byte for byte, so `ONE_FILE_PROVEN` in `scripts/design_capture.mjs` and its
+  line in `design-sync.md` now say 97,279. That is a one-constant script change outside the
+  plan's file list.
+- **Checks:** `npm run build` green (all chained gates, `check:live` and `check:runtime` across
+  9 locales included); `check_figures.py` and `check:sepdrift` clean ×9; `check:digits` 882
+  units, 0 to review (`16-22` intact everywhere); `check:dates` 0; `i18n:leaks` only `45 acres`
+  in es and fr and es `Campus` (KEEPs). `check_work_integrity.mjs` clean at HEAD (across the
+  splice it counts 246 → 343 as a violation, as Latin's did). Hand spot-check in es and hi; the
+  four Latin-script locales read side by side.
+- **Browser (headless Chrome, every card open):** es, hi, fa at 1280; fa and ar at 390. Five
+  cards with translated headings, 0 overflow, no English sentence (only kept names inside
+  translated prose). `1995–1997`, `2013–2018`, `2023–24` and `2026–27` draw in order in fa and
+  ar. `audit:daterender` and `audit:mobile` at default scope (3 pages, no render-code change):
+  both pass.
+
 ### Adversarial review 2026-12-16
 
 | Pass | Found | Confirmed | Rejected | Fixed | Declined |
