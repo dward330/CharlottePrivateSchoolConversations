@@ -7,7 +7,7 @@
 Every level and category of school data this app presents, derived from the code that
 defines it. This is the answer to "what do we hold on a school, and where does it live?"
 
-**13 schools × 15 research areas**, 610 ingested research documents.
+**13 schools × 15 research areas**, 611 ingested research documents.
 
 This file is **generated**. Adding a research area, a card, or a Compare row updates it
 on the next `npm run schema`; `npm run check:schema` fails the build if it has drifted,
@@ -57,7 +57,7 @@ exists yet and **the section does not render at all** for that school.
 
 | Research area | Slug | Cannon | Carmel Christian | Charlotte Catholic High | Charlotte Christian | Charlotte Country Day | Charlotte Latin | Charlotte Preparatory | Covenant Day | Davidson Day | Gaston Day | Hickory Grove Christian | Providence Day | Trinity Episcopal |
 |---|---|--:|--:|--:|--:|--:|--:|--:|--:|--:|--:|--:|--:|--:|
-| School at a Glance | `school-at-a-glance` | — | — | — | 1 | 1 | 1 | — | — | — | — | — | 1 | — |
+| School at a Glance | `school-at-a-glance` | 1 | — | — | 1 | 1 | 1 | — | — | — | — | — | 1 | — |
 | Admissions | `admissions` | — | — | — | 2 | 3 | 2 | 2 | 2 | — | — | 4 | 3 | 2 |
 | Course Offerings | `course-offerings` | 2 | 2 | 2 | 2 | 2 | 2 | 1 | 4 | 2 | 1 | 3 | 4 | 2 |
 | Global Exposure | `international-travel` | 2 | — | — | 2 | 2 | 2 | — | — | 2 | — | — | 7 | — |
@@ -88,7 +88,7 @@ research dossier folds in behind a structured card.
 
 | Card key | Label | Schools | Distinct subtopic phrasings |
 |---|---|--:|--:|
-| `redesign-research` | School at a Glance Research (2026) | 4/13 | 1 |
+| `redesign-research` | School at a Glance Research (2026) | 5/13 | 1 |
 
 ### Admissions `admissions`
 
@@ -1372,7 +1372,10 @@ Center for Worship and Performing Arts' Fall 2017 from The Arts, and the Novembe
 athletic complex and the Saleh Athletic Center from Sports; the more than 130 churches and
 "independent and non-denominational" from Faith & Spiritual Life; and net assets of $63.6
 million, matching the 990's $63,603,101 recorded in Financial Aid & Tuition's research,
-which is not shown on the page).
+which is not shown on the page; for Cannon, four: the 421 Upper School students and the SAIS
+accreditation with its ACCIS, CSEE, NAIS, NCAIS, NACAC and SACAC memberships from College
+Support, the Cindric Performing Arts Center's 2014 opening from The Arts, and the 65-acre
+campus from Summer Programs).
 **No debt figure, ever** (user, 2026-12-16): no total debt, loan, bond, refinancing,
 interest rate or 990 liabilities, for any school, as it may read more negatively than
 intended. A `verify` note records it was left out. Net assets stay.
@@ -1386,202 +1389,241 @@ its entry count; — means the school does not carry that data point.
 
 **Stat tiles**
 
-| Data point | Charlotte Christian | Charlotte Country Day | Charlotte Latin | Providence Day |
-|---|:-:|:-:|:-:|:-:|
-| students enrolled | ✓ | ✓ | ✓ | ✓ |
-| retention | ✓ | — | — | — |
-| year founded | ✓ | — | ✓ | — |
-| students per class | ✓ | — | — | — |
-| students per faculty member | — | ✓ | — | — |
-| re-enrollment rate | — | ✓ | — | — |
-| alumni worldwide | — | ✓ | — | — |
-| students per teacher | — | — | ✓ | ✓ |
-| alumni | — | — | ✓ | ✓ |
-| re-enrollment | — | — | — | ✓ |
+| Data point | Cannon | Charlotte Christian | Charlotte Country Day | Charlotte Latin | Providence Day |
+|---|:-:|:-:|:-:|:-:|:-:|
+| students enrolled | ✓ | ✓ | ✓ | ✓ | ✓ |
+| students per instructor | ✓ | — | — | — | — |
+| alumni | ✓ | — | — | ✓ | ✓ |
+| year founded | ✓ | ✓ | — | ✓ | — |
+| retention | — | ✓ | — | — | — |
+| students per class | — | ✓ | — | — | — |
+| students per faculty member | — | — | ✓ | — | — |
+| re-enrollment rate | — | — | ✓ | — | — |
+| alumni worldwide | — | — | ✓ | — | — |
+| students per teacher | — | — | — | ✓ | ✓ |
+| re-enrollment | — | — | — | — | ✓ |
 
 **Students & Campus** `size`
 
-| Data point | Charlotte Christian | Charlotte Country Day | Charlotte Latin | Providence Day |
-|---|:-:|:-:|:-:|:-:|
-| Students enrolled | ✓ | ✓ | ✓ | ✓ |
-| Lower School students | ✓ | — | — | ✓ |
-| Middle School students | ✓ | — | — | ✓ |
-| Upper School students | ✓ | ✓ | ✓ | ✓ |
-| Students per teacher | not stated | — | ✓ | ✓ |
-| Class size | ✓ | — | — | — |
-| Grades served | ✓ | — | ✓ | ✓ |
-| Campus | ✓ | — | ✓ | ✓ |
-| Churches | ✓ | — | — | — |
-| Retention rate | ✓ | — | — | — |
-| *Note paragraph* | ✓ | — | — | — |
-| Lower and Middle School students | — | not stated | not stated | — |
-| Students per faculty member | — | ✓ | — | — |
-| Students per faculty member, Upper School | — | ✓ | — | — |
-| Average class size | — | not stated | not stated | — |
-| Where families live | — | ✓ | — | — |
-| Campuses | — | ✓ | — | — |
-| Students of color | — | ✓ | — | ✓ |
-| International students | — | ✓ | — | — |
-| Re-enrollment rate | — | ✓ | not stated | ✓ |
-| Alumni network | — | ✓ | — | — |
-| Alumni | — | — | ✓ | ✓ |
-| Average class size, Lower School | — | — | — | ✓ |
-| Average class size, Middle and Upper School | — | — | — | not stated |
-| Countries of origin | — | — | — | ✓ |
+| Data point | Cannon | Charlotte Christian | Charlotte Country Day | Charlotte Latin | Providence Day |
+|---|:-:|:-:|:-:|:-:|:-:|
+| Students enrolled | ✓ | ✓ | ✓ | ✓ | ✓ |
+| Upper School students | ✓ | ✓ | ✓ | ✓ | ✓ |
+| Lower and Middle School students | not stated | — | not stated | not stated | — |
+| Students per instructor | ✓ | — | — | — | — |
+| Average class size | not stated | — | not stated | not stated | — |
+| Grades served | ✓ | ✓ | — | ✓ | ✓ |
+| Campus | ✓ | ✓ | — | ✓ | ✓ |
+| ZIP codes | ✓ | — | — | — | — |
+| Students of color | ✓ | — | ✓ | — | ✓ |
+| Bus routes | ✓ | — | — | — | — |
+| Re-enrollment rate | not stated | — | ✓ | not stated | ✓ |
+| Alumni | ✓ | — | — | ✓ | ✓ |
+| *Note paragraph* | ✓ | ✓ | — | — | — |
+| Lower School students | — | ✓ | — | — | ✓ |
+| Middle School students | — | ✓ | — | — | ✓ |
+| Students per teacher | — | not stated | — | ✓ | ✓ |
+| Class size | — | ✓ | — | — | — |
+| Churches | — | ✓ | — | — | — |
+| Retention rate | — | ✓ | — | — | — |
+| Students per faculty member | — | — | ✓ | — | — |
+| Students per faculty member, Upper School | — | — | ✓ | — | — |
+| Where families live | — | — | ✓ | — | — |
+| Campuses | — | — | ✓ | — | — |
+| International students | — | — | ✓ | — | — |
+| Alumni network | — | — | ✓ | — | — |
+| Average class size, Lower School | — | — | — | — | ✓ |
+| Average class size, Middle and Upper School | — | — | — | — | not stated |
+| Countries of origin | — | — | — | — | ✓ |
 
 **The Faculty** `faculty`
 
-| Data point | Charlotte Christian | Charlotte Country Day | Charlotte Latin | Providence Day |
-|---|:-:|:-:|:-:|:-:|
-| Employees | ✓ | — | — | — |
-| Teachers | not stated | — | — | — |
-| Advanced degrees | ✓ | — | — | — |
-| How long teachers stay | ✓ | not stated | not stated | not stated |
-| *Note paragraph* | ✓ | ✓ | ✓ | ✓ |
-| Faculty and staff | — | ✓ | — | — |
-| Upper School staff | — | ✓ | — | — |
-| Advanced degrees, Upper School | — | ✓ | ✓ | ✓ |
-| Advanced degrees, Lower and Middle School | — | not stated | not stated | not stated |
-| Professional development, Upper School | — | ✓ | ✓ | — |
-| Faculty of color | — | ✓ | — | ✓ |
-| Faculty and staff, whole school | — | — | not stated | — |
-| Upper School faculty and staff | — | — | ✓ | — |
-| Lower School faculty | — | — | — | ✓ |
-| Middle School faculty | — | — | — | ✓ |
-| Upper School faculty | — | — | — | not stated |
-| Master’s degrees | — | — | — | ✓ |
-| Doctorates | — | — | — | ✓ |
+| Data point | Cannon | Charlotte Christian | Charlotte Country Day | Charlotte Latin | Providence Day |
+|---|:-:|:-:|:-:|:-:|:-:|
+| Advanced degrees | ✓ | ✓ | — | — | — |
+| Full-time faculty, Upper School | ✓ | — | — | — | — |
+| Advanced degrees, Upper School | ✓ | — | ✓ | ✓ | ✓ |
+| Teachers | not stated | not stated | — | — | — |
+| How long teachers stay | not stated | ✓ | not stated | not stated | not stated |
+| *Note paragraph* | ✓ | ✓ | ✓ | ✓ | ✓ |
+| Employees | — | ✓ | — | — | — |
+| Faculty and staff | — | — | ✓ | — | — |
+| Upper School staff | — | — | ✓ | — | — |
+| Advanced degrees, Lower and Middle School | — | — | not stated | not stated | not stated |
+| Professional development, Upper School | — | — | ✓ | ✓ | — |
+| Faculty of color | — | — | ✓ | — | ✓ |
+| Faculty and staff, whole school | — | — | — | not stated | — |
+| Upper School faculty and staff | — | — | — | ✓ | — |
+| Lower School faculty | — | — | — | — | ✓ |
+| Middle School faculty | — | — | — | — | ✓ |
+| Upper School faculty | — | — | — | — | not stated |
+| Master’s degrees | — | — | — | — | ✓ |
+| Doctorates | — | — | — | — | ✓ |
 
 **Accreditation & Leadership** `governance`
 
-| Data point | Charlotte Christian | Charlotte Country Day | Charlotte Latin | Providence Day |
-|---|:-:|:-:|:-:|:-:|
-| ACCREDITED · Southern Association of Independent Schools | ✓ | ✓ | ✓ | ✓ |
-| ACCREDITED · Southern Association of Colleges and Schools | ✓ | ✓ | — | ✓ |
-| ACCREDITED · North Carolina Department of Public Instruction | ✓ | — | — | — |
-| MEMBER · Associations | ✓ | — | — | — |
-| HEAD · Barry Giller, Head of School | ✓ | — | — | — |
-| LEADER · Associate Heads of School | ✓ | — | — | — |
-| LEADER · Division principals | ✓ | — | — | — |
-| BOARD · Board of Trustees | ✓ | — | — | — |
-| MISSION · The school’s mission | ✓ | ✓ | ✓ | ✓ |
-| PLAN · The Master Campus Plan | ✓ | — | — | — |
-| MEMBER · National and state associations | — | ✓ | — | ✓ |
-| HEAD · Dr. Tara Christie Kinsey, Head of School | — | ✓ | — | — |
-| LEADER · Division heads | — | ✓ | ✓ | ✓ |
-| BOARD · Board of Trustees, 2026–27 | — | ✓ | ✓ | ✓ |
-| PLAN · The Bold Visionary Plan | — | ✓ | — | — |
-| HEAD · Chuck Baldecchi, Head of School | — | — | ✓ | — |
-| PLAN · Latin Leads: The Five Goals | — | — | ✓ | — |
-| HEAD · Dr. Glyn Cowlishaw, Head of School | — | — | — | ✓ |
-| LEADER · Dr. Michael Magno, incoming Head of School | — | — | — | ✓ |
-| BOARD · Alumni Association | — | — | — | ✓ |
-| PLAN · The Strategic Framework | — | — | — | ✓ |
+| Data point | Cannon | Charlotte Christian | Charlotte Country Day | Charlotte Latin | Providence Day |
+|---|:-:|:-:|:-:|:-:|:-:|
+| ACCREDITED · Southern Association of Independent Schools | ✓ | ✓ | ✓ | ✓ | ✓ |
+| MEMBER · Associations | ✓ | ✓ | — | — | — |
+| HEAD · Mike Drew, Head of School | ✓ | — | — | — | — |
+| LEADER · Dr. Regina Nixon, Assistant Head of School | ✓ | — | — | — | — |
+| LEADER · Division heads | ✓ | — | ✓ | ✓ | ✓ |
+| LEADER · Leadership Team | ✓ | — | — | — | — |
+| BOARD · Board of Trustees | ✓ | ✓ | — | — | — |
+| MISSION · The school’s mission | ✓ | ✓ | ✓ | ✓ | ✓ |
+| MISSION · The school’s vision | ✓ | — | — | — | — |
+| ACCREDITED · Southern Association of Colleges and Schools | — | ✓ | ✓ | — | ✓ |
+| ACCREDITED · North Carolina Department of Public Instruction | — | ✓ | — | — | — |
+| HEAD · Barry Giller, Head of School | — | ✓ | — | — | — |
+| LEADER · Associate Heads of School | — | ✓ | — | — | — |
+| LEADER · Division principals | — | ✓ | — | — | — |
+| PLAN · The Master Campus Plan | — | ✓ | — | — | — |
+| MEMBER · National and state associations | — | — | ✓ | — | ✓ |
+| HEAD · Dr. Tara Christie Kinsey, Head of School | — | — | ✓ | — | — |
+| BOARD · Board of Trustees, 2026–27 | — | — | ✓ | ✓ | ✓ |
+| PLAN · The Bold Visionary Plan | — | — | ✓ | — | — |
+| HEAD · Chuck Baldecchi, Head of School | — | — | — | ✓ | — |
+| PLAN · Latin Leads: The Five Goals | — | — | — | ✓ | — |
+| HEAD · Dr. Glyn Cowlishaw, Head of School | — | — | — | — | ✓ |
+| LEADER · Dr. Michael Magno, incoming Head of School | — | — | — | — | ✓ |
+| BOARD · Alumni Association | — | — | — | — | ✓ |
+| PLAN · The Strategic Framework | — | — | — | — | ✓ |
 
 **The School’s Finances** `finances`
 
-| Data point | Charlotte Christian | Charlotte Country Day | Charlotte Latin | Providence Day |
-|---|:-:|:-:|:-:|:-:|
-| Endowment | ✓ | ✓ | ✓ | ✓ |
-| Net assets | ✓ | — | — | — |
-| Tuition’s share of revenue | ✓ | — | — | — |
-| Gifts’ share of revenue | ✓ | — | — | — |
-| Salaries and benefits | ✓ | — | — | — |
-| Annual Fund, 2024–25 | ✓ | — | — | — |
-| Annual Fund goal | ✓ | — | — | — |
-| Capital gifts, 2024–25 | ✓ | — | — | — |
-| Giving Day | ✓ | — | — | — |
-| *Note paragraph* | ✓ | — | — | — |
-| Annual fund, 2025–26 | — | ✓ | — | — |
-| Annual fund’s share of the budget | — | ✓ | — | — |
-| What tuition covers | — | ✓ | ✓ | not stated |
-| Average gift | — | ✓ | — | — |
-| Endowment and scholarship funds | — | ✓ | — | — |
-| Total raised, 2025–26 | — | — | ✓ | — |
-| Latin Fund, 2025–26 | — | — | ✓ | — |
-| Operating support, 2025–26 | — | — | ✓ | — |
-| Gifts to the endowment, 2025–26 | — | — | ✓ | — |
-| Latin Fund donors | — | — | ✓ | — |
-| Parent participation | — | — | ✓ | — |
-| Alumni donors | — | — | ✓ | — |
-| Vision2020 campaign | — | — | ✓ | — |
-| Endowment goal | — | — | — | ✓ |
-| Endowed funds | — | — | — | ✓ |
-| Annual fund raised | — | — | — | not stated |
-| Charging Forward Campaign | — | — | — | ✓ |
-| Cornerstone Society | — | — | — | ✓ |
+| Data point | Cannon | Charlotte Christian | Charlotte Country Day | Charlotte Latin | Providence Day |
+|---|:-:|:-:|:-:|:-:|:-:|
+| Endowment | ✓ | ✓ | ✓ | ✓ | ✓ |
+| Net assets | ✓ | ✓ | — | — | — |
+| Total giving, 2025–26 | ✓ | — | — | — | — |
+| Cannon Fund, 2025–26 | ✓ | — | — | — | — |
+| Unrestricted gifts | ✓ | — | — | — | — |
+| Families who gave | ✓ | — | — | — | — |
+| Board giving | ✓ | — | — | — | — |
+| A Flourishing Future | ✓ | — | — | — | — |
+| Building Bright Futures | ✓ | — | — | — | — |
+| *Note paragraph* | ✓ | ✓ | — | — | — |
+| Tuition’s share of revenue | — | ✓ | — | — | — |
+| Gifts’ share of revenue | — | ✓ | — | — | — |
+| Salaries and benefits | — | ✓ | — | — | — |
+| Annual Fund, 2024–25 | — | ✓ | — | — | — |
+| Annual Fund goal | — | ✓ | — | — | — |
+| Capital gifts, 2024–25 | — | ✓ | — | — | — |
+| Giving Day | — | ✓ | — | — | — |
+| Annual fund, 2025–26 | — | — | ✓ | — | — |
+| Annual fund’s share of the budget | — | — | ✓ | — | — |
+| What tuition covers | — | — | ✓ | ✓ | not stated |
+| Average gift | — | — | ✓ | — | — |
+| Endowment and scholarship funds | — | — | ✓ | — | — |
+| Total raised, 2025–26 | — | — | — | ✓ | — |
+| Latin Fund, 2025–26 | — | — | — | ✓ | — |
+| Operating support, 2025–26 | — | — | — | ✓ | — |
+| Gifts to the endowment, 2025–26 | — | — | — | ✓ | — |
+| Latin Fund donors | — | — | — | ✓ | — |
+| Parent participation | — | — | — | ✓ | — |
+| Alumni donors | — | — | — | ✓ | — |
+| Vision2020 campaign | — | — | — | ✓ | — |
+| Endowment goal | — | — | — | — | ✓ |
+| Endowed funds | — | — | — | — | ✓ |
+| Annual fund raised | — | — | — | — | not stated |
+| Charging Forward Campaign | — | — | — | — | ✓ |
+| Cornerstone Society | — | — | — | — | ✓ |
 
 **History** `history`
 
-| Data point | Charlotte Christian | Charlotte Country Day | Charlotte Latin | Providence Day |
-|---|:-:|:-:|:-:|:-:|
-| 1950 · The school opens | ✓ | — | — | — |
-| 1960 · Christian High School is founded | ✓ | — | — | — |
-| 1964 · The first graduating class | ✓ | — | — | — |
-| 1969 · The two schools merge | ✓ | — | — | — |
-| 1972 · The move to Sardis Road | ✓ | — | — | — |
-| 1976 · A new name | ✓ | — | — | — |
-| 1982 · SACS accreditation | ✓ | — | — | — |
-| 1997 · The Early Education Building | ✓ | — | — | — |
-| 2010 · A new Head of School | ✓ | — | — | — |
-| 2012 · Warner Field House and the Guy Gym | ✓ | — | — | — |
-| 2013–14 · All-inclusive dining | ✓ | — | — | — |
-| 2014 · The Hendrick Center for Arts and Science | ✓ | — | — | — |
-| 2015 · A new media center, field and track | ✓ | — | — | — |
-| 2017 · The Center for Worship and Performing Arts | ✓ | — | — | — |
-| 2022 · The Middle School Building | ✓ | — | — | — |
-| 2022 · A new athletic complex | ✓ | — | — | — |
-| 2022–2026 · Apple Distinguished School | ✓ | — | — | — |
-| 2023 · The Upper School Building | ✓ | — | — | — |
-| 2024 · A renovated dining hall | ✓ | — | — | — |
-| 2025 · The Efird Administration Building | ✓ | — | — | — |
-| 2026 · The 75th year | ✓ | — | — | — |
-| 2027 · The Saleh Athletic Center | ✓ | — | — | — |
-| 1941 · The school opens | — | ✓ | — | — |
-| 1951 · A financial aid commitment | — | ✓ | — | — |
-| 1951 · French from preschool | — | ✓ | — | — |
-| 1960 · The Cannon Campus opens | — | ✓ | — | — |
-| 1962 · The first graduating class | — | ✓ | — | — |
-| 1968 · The campus doubles | — | ✓ | — | — |
-| 1980 · Merger with Carmel Academy | — | ✓ | — | — |
-| 1980 · The Buccaneers | — | ✓ | — | — |
-| 1980 · Before- and after-school care begins | — | ✓ | — | — |
-| 1982 · English as a Second Language | — | ✓ | — | — |
-| 1987 · Sports medicine on campus | — | ✓ | — | — |
-| 1988 · The International Studies Program begins | — | ✓ | — | — |
-| 1992 · The IB Diploma Program begins | — | ✓ | — | — |
-| 2009 · A new Head of School | — | ✓ | — | — |
-| 2018 · Two new buildings | — | ✓ | — | — |
-| 2020 · The Belk Upper School Learning Center opens | — | ✓ | — | — |
-| 2022 · Our Farm becomes an outdoor learning lab | — | ✓ | — | — |
-| 2025 · A new Head of School | — | ✓ | — | — |
-| 2026 · The Bold Visionary Plan | — | ✓ | — | — |
-| Group: Heads of School | — | 16 entries | 6 entries | — |
-| Group: Seal, motto and colors | — | 3 entries | — | — |
-| 1970 · The school opens | — | — | ✓ | ✓ |
-| 1970 · The Hawks | — | — | ✓ | — |
-| 1986 · Thies Auditorium | — | — | ✓ | — |
-| 2019 · A new Head of School | — | — | ✓ | — |
-| 2021 · Vision2020 ends | — | — | ✓ | — |
-| 2021–22 · A new strategic plan | — | — | ✓ | — |
-| 2024 · Thies Auditorium renovated | — | — | ✓ | — |
-| Group: Board Chairs | — | — | 21 entries | — |
-| Group: Motto and core values | — | — | 1 entries | — |
-| 1987 · Soaring to the Future | — | — | — | ✓ |
-| 1995–1997 · The Campaign for Providence Day School | — | — | — | ✓ |
-| 1998–2003 · Tomorrow Begins Today | — | — | — | ✓ |
-| 2005 · Building the Foundations for Life | — | — | — | ✓ |
-| 2007 · The Global Studies Diploma | — | — | — | ✓ |
-| 2011 · A new Head of School | — | — | — | ✓ |
-| 2013–2018 · Charging Forward | — | — | — | ✓ |
-| 2018 · The Levine Academic Center opens | — | — | — | ✓ |
-| 2023–24 · Brewster Field opens | — | — | — | ✓ |
-| 2024 · The 50th Commencement | — | — | — | ✓ |
-| 2025–26 · Auerbach Hall opens | — | — | — | ✓ |
-| 2026 · The next Head of School is named | — | — | — | ✓ |
-| 2027 · A new Head of School | — | — | — | ✓ |
+| Data point | Cannon | Charlotte Christian | Charlotte Country Day | Charlotte Latin | Providence Day |
+|---|:-:|:-:|:-:|:-:|:-:|
+| 1969 · Cabarrus Academy opens | ✓ | — | — | — | — |
+| 1972 · The first graduating class | ✓ | — | — | — | — |
+| 1975 · The Upper School closes | ✓ | — | — | — | — |
+| 1976 · Kindergarten is added | ✓ | — | — | — | — |
+| 1984 · First accreditation | ✓ | — | — | — | — |
+| 1986 · The Middle School closes | ✓ | — | — | — | — |
+| 1994 · The move to Poplar Tent Road | ✓ | — | — | — | — |
+| 1997 · The upper grades return | ✓ | — | — | — | — |
+| 1998 · A new name | ✓ | — | — | — | — |
+| 2002 · The first Cannon School graduates | ✓ | — | — | — | — |
+| 2005 · The Outback | ✓ | — | — | — | — |
+| 2007 · Adaptive Expertise | ✓ | — | — | — | — |
+| 2008 · An Upper School addition | ✓ | — | — | — | — |
+| 2011 · A new front entrance | ✓ | — | — | — | — |
+| 2014 · Building Bright Futures | ✓ | — | — | — | — |
+| 2015 · Randy Marion Field and a bigger dining hall | ✓ | — | — | — | — |
+| 2018 · The Mill | ✓ | — | — | — | — |
+| 2019 · Fifty years | ✓ | — | — | — | — |
+| 2019 · Hill Grimmett Multipurpose Athletic Center | ✓ | — | — | — | — |
+| 2024 · 1050 students | ✓ | — | — | — | — |
+| 2024 · The Texas Grace Audio Lab | ✓ | — | — | — | — |
+| 2025 · Breaking ground | ✓ | — | — | — | — |
+| 2026 · The Upper School expansion opens | ✓ | — | — | — | — |
+| Group: Heads of School | 8 entries | — | 16 entries | 6 entries | — |
+| Group: Motto and core values | 1 entries | — | — | 1 entries | — |
+| 1950 · The school opens | — | ✓ | — | — | — |
+| 1960 · Christian High School is founded | — | ✓ | — | — | — |
+| 1964 · The first graduating class | — | ✓ | — | — | — |
+| 1969 · The two schools merge | — | ✓ | — | — | — |
+| 1972 · The move to Sardis Road | — | ✓ | — | — | — |
+| 1976 · A new name | — | ✓ | — | — | — |
+| 1982 · SACS accreditation | — | ✓ | — | — | — |
+| 1997 · The Early Education Building | — | ✓ | — | — | — |
+| 2010 · A new Head of School | — | ✓ | — | — | — |
+| 2012 · Warner Field House and the Guy Gym | — | ✓ | — | — | — |
+| 2013–14 · All-inclusive dining | — | ✓ | — | — | — |
+| 2014 · The Hendrick Center for Arts and Science | — | ✓ | — | — | — |
+| 2015 · A new media center, field and track | — | ✓ | — | — | — |
+| 2017 · The Center for Worship and Performing Arts | — | ✓ | — | — | — |
+| 2022 · The Middle School Building | — | ✓ | — | — | — |
+| 2022 · A new athletic complex | — | ✓ | — | — | — |
+| 2022–2026 · Apple Distinguished School | — | ✓ | — | — | — |
+| 2023 · The Upper School Building | — | ✓ | — | — | — |
+| 2024 · A renovated dining hall | — | ✓ | — | — | — |
+| 2025 · The Efird Administration Building | — | ✓ | — | — | — |
+| 2026 · The 75th year | — | ✓ | — | — | — |
+| 2027 · The Saleh Athletic Center | — | ✓ | — | — | — |
+| 1941 · The school opens | — | — | ✓ | — | — |
+| 1951 · A financial aid commitment | — | — | ✓ | — | — |
+| 1951 · French from preschool | — | — | ✓ | — | — |
+| 1960 · The Cannon Campus opens | — | — | ✓ | — | — |
+| 1962 · The first graduating class | — | — | ✓ | — | — |
+| 1968 · The campus doubles | — | — | ✓ | — | — |
+| 1980 · Merger with Carmel Academy | — | — | ✓ | — | — |
+| 1980 · The Buccaneers | — | — | ✓ | — | — |
+| 1980 · Before- and after-school care begins | — | — | ✓ | — | — |
+| 1982 · English as a Second Language | — | — | ✓ | — | — |
+| 1987 · Sports medicine on campus | — | — | ✓ | — | — |
+| 1988 · The International Studies Program begins | — | — | ✓ | — | — |
+| 1992 · The IB Diploma Program begins | — | — | ✓ | — | — |
+| 2009 · A new Head of School | — | — | ✓ | — | — |
+| 2018 · Two new buildings | — | — | ✓ | — | — |
+| 2020 · The Belk Upper School Learning Center opens | — | — | ✓ | — | — |
+| 2022 · Our Farm becomes an outdoor learning lab | — | — | ✓ | — | — |
+| 2025 · A new Head of School | — | — | ✓ | — | — |
+| 2026 · The Bold Visionary Plan | — | — | ✓ | — | — |
+| Group: Seal, motto and colors | — | — | 3 entries | — | — |
+| 1970 · The school opens | — | — | — | ✓ | ✓ |
+| 1970 · The Hawks | — | — | — | ✓ | — |
+| 1986 · Thies Auditorium | — | — | — | ✓ | — |
+| 2019 · A new Head of School | — | — | — | ✓ | — |
+| 2021 · Vision2020 ends | — | — | — | ✓ | — |
+| 2021–22 · A new strategic plan | — | — | — | ✓ | — |
+| 2024 · Thies Auditorium renovated | — | — | — | ✓ | — |
+| Group: Board Chairs | — | — | — | 21 entries | — |
+| 1987 · Soaring to the Future | — | — | — | — | ✓ |
+| 1995–1997 · The Campaign for Providence Day School | — | — | — | — | ✓ |
+| 1998–2003 · Tomorrow Begins Today | — | — | — | — | ✓ |
+| 2005 · Building the Foundations for Life | — | — | — | — | ✓ |
+| 2007 · The Global Studies Diploma | — | — | — | — | ✓ |
+| 2011 · A new Head of School | — | — | — | — | ✓ |
+| 2013–2018 · Charging Forward | — | — | — | — | ✓ |
+| 2018 · The Levine Academic Center opens | — | — | — | — | ✓ |
+| 2023–24 · Brewster Field opens | — | — | — | — | ✓ |
+| 2024 · The 50th Commencement | — | — | — | — | ✓ |
+| 2025–26 · Auerbach Hall opens | — | — | — | — | ✓ |
+| 2026 · The next Head of School is named | — | — | — | — | ✓ |
+| 2027 · A new Head of School | — | — | — | — | ✓ |
 
-**Schools with data:** 4/13 — absent: `cannon`, `carmel-christian`, `charlotte-catholic`, `charlotte-prep`, `covenant-day`, `davidson-day`, `gaston-day`, `hickory-grove-christian`, `trinity-episcopal`
+**Schools with data:** 5/13 — absent: `carmel-christian`, `charlotte-catholic`, `charlotte-prep`, `covenant-day`, `davidson-day`, `gaston-day`, `hickory-grove-christian`, `trinity-episcopal`
 
 <details><summary>Types defined in <code>schoolGlance.ts</code> (16)</summary>
 
