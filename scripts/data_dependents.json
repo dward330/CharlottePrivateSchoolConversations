@@ -64,7 +64,8 @@
       ],
       "review": [
         { "file": "src/data/metricValues.ts", "field": "the eleven faith-* Compare rows: values, subs and quals for the school", "why": "typed restatements of the faith cards (plan faithcompare); check:faithrows ties the four requirement rows to the families rows' NOT STATED status" },
-        { "file": "src/data/overlays/metric-values.<lang>.json", "field": "changed faith-* units", "why": "translation (Phase 2): re-splice by stamp" }
+        { "file": "src/data/overlays/metric-values.<lang>.json", "field": "changed faith-* units", "why": "translation (Phase 2): re-splice by stamp" },
+        { "file": "src/data/schoolGlance/<slug>.ts", "field": "the Students & Campus Churches and Grades served cells and the Board of Trustees entry (for Charlotte Christian: more than 130 different Christian churches; independent and non-denominational)", "why": "School at a Glance restates the church count and the school's independence, which Faith & Spiritual Life also prints (plan addschoolglancecc)" }
       ],
       "commands": [
         "npm run check:faithrows"
@@ -146,10 +147,11 @@
       ],
       "review": [
         { "file": "src/data/collegeSupportPrograms/<slug>.ts", "field": "the Upper School enrollment, the farm acreage and the Upper School faculty figures (for Country Day: 536, the 330-acre farm, 83 teaching and administrative staff, 82% with advanced degrees, 100% in professional development; for Providence Day: 68% of Upper School teachers with advanced degrees)", "why": "both areas print these figures, so they must match (plans addschoolglanceccd, addschoolglancepd)" },
-        { "file": "src/data/sportsPrograms/<slug>.ts", "field": "campus acreage (for Charlotte Latin: the 128-acre campus, in the Sports Offered intro and the facilities card)", "why": "School at a Glance's Campus cell prints the same figure (plan addschoolglancelatin)" },
-        { "file": "src/data/artsPrograms/<slug>.ts", "field": "the school's enrollment where the Arts card restates it (for Charlotte Latin: \"1,500+ students\" on the ladder stat and \"a 1,500-student school\")", "why": "School at a Glance prints the enrollment (1,555 for Latin); the Arts figure must stay consistent with it (plan addschoolglancelatin, review)" },
+        { "file": "src/data/sportsPrograms/<slug>.ts", "field": "campus acreage (for Charlotte Latin: the 128-acre campus, in the Sports Offered intro and the facilities card) and the opening dates History restates (for Charlotte Christian: Harvick Field House, Guy Field and the eight tennis courts opened Nov 2022, and the Saleh Athletic Center, which History dates)", "why": "School at a Glance's Campus cell prints the same figure, and its History dates the same buildings (plans addschoolglancelatin, addschoolglancecc)" },
+        { "file": "src/data/artsPrograms/<slug>.ts", "field": "the school's enrollment where the Arts card restates it (for Charlotte Latin: \"1,500+ students\" on the ladder stat and \"a 1,500-student school\") and any opening year History restates (for Charlotte Christian: the Center for Worship and Performing Arts, Fall 2017)", "why": "School at a Glance prints the enrollment (1,555 for Latin) and History dates arts buildings; the Arts figures must stay consistent with them (plans addschoolglancelatin, addschoolglancecc)" },
         { "file": "src/data/internationalTravel/<slug>.ts", "field": "countries of family origin and the Global Studies Diploma's first year (for Providence Day: 73 and 2007)", "why": "School at a Glance's Countries of origin cell and History print the same figures (plan addschoolglancepd)" },
-        { "file": "src/data/financialAidReports.ts", "field": "the endowment goal and capital-campaign totals (for Providence Day: $55M by 2030, more than $27.8 million for Charging Forward), and any line about the endowment or the Form 990 (for Providence Day: never again say Schedule D \"could not be retrieved\"; the Finances card prints its endowment)", "why": "School at a Glance's Finances card prints the same figures and reads the endowment from Schedule D of the school's Form 990 (plan addschoolglancepd)" },
+        { "file": "src/data/faithLife/<slug>.ts", "field": "the church count and the school's independence (for Charlotte Christian: more than 130 different Christian churches; independent and non-denominational)", "why": "School at a Glance's Churches cell, Grades served cell and Board of Trustees entry restate them (plan addschoolglancecc)" },
+        { "file": "src/data/financialAidReports.ts", "field": "the endowment goal and capital-campaign totals (for Providence Day: $55M by 2030, more than $27.8 million for Charging Forward), and any line about the endowment or the Form 990 (for Providence Day: never again say Schedule D \"could not be retrieved\"; the Finances card prints its endowment; for Charlotte Christian: the endowment from Schedule D; the net assets, $63.6 million, agree with the 990's $63,603,101, recorded only in Financial Aid & Tuition's research, src/content/financial-aid-tuition/charlotte-christian.json, which is not shown on the page)", "why": "School at a Glance's Finances card prints the same figures and reads the endowment from Schedule D of the school's Form 990 (plans addschoolglancepd, addschoolglancecc)" },
         { "file": "src/data/overlays/school-at-a-glance.<lang>.json", "field": "changed, added or moved units", "why": "translation (Phase 2): inserts and removals shift `at` paths, so re-splice by stamp" }
       ],
       "commands": [
@@ -180,7 +182,7 @@
       ],
       "auto": [],
       "review": [
-        { "file": "src/data/schoolGlance/<slug>.ts", "field": "the Students & Campus Campus cell (for Charlotte Latin: 128 acres)", "why": "Sports prints the same campus acreage, so the two must match (plan addschoolglancelatin)" }
+        { "file": "src/data/schoolGlance/<slug>.ts", "field": "the Students & Campus Campus cell (for Charlotte Latin: 128 acres) and the History entries that date sports buildings (for Charlotte Christian: the 2022 athletic complex, opened in November, and the 2027 Saleh Athletic Center)", "why": "Sports prints the same campus acreage and building dates, so the two must match (plans addschoolglancelatin, addschoolglancecc)" }
       ],
       "commands": [
         "npm run check:consistency -- --report"
@@ -208,7 +210,21 @@
       ],
       "auto": [],
       "review": [
-        { "file": "src/data/schoolGlance/<slug>.ts", "field": "the Finances card's Endowment goal and Charging Forward Campaign cells and the Charging Forward History entry (for Providence Day: $55 million by 2030; more than $27.8 million)", "why": "Financial Aid & Tuition prints the same endowment goal and campaign total, so the two must match (plan addschoolglancepd)" }
+        { "file": "src/data/schoolGlance/<slug>.ts", "field": "the Finances card's Endowment goal and Charging Forward Campaign cells and the Charging Forward History entry (for Providence Day: $55 million by 2030; more than $27.8 million), and the Endowment and Net assets cells (for Charlotte Christian: $1,217,140 from Schedule D; $63.6 million, matching the 990's $63,603,101)", "why": "Financial Aid & Tuition prints the same endowment goal and campaign total, and its research records the 990's net assets, so the figures must match (plans addschoolglancepd, addschoolglancecc)" }
+      ],
+      "commands": [
+        "npm run check:consistency -- --report"
+      ]
+    },
+    {
+      "id": "the-arts",
+      "title": "The Arts (src/data/artsPrograms/<slug>.ts)",
+      "triggers": [
+        "src/data/artsPrograms/**"
+      ],
+      "auto": [],
+      "review": [
+        { "file": "src/data/schoolGlance/<slug>.ts", "field": "History entries that date an arts building (for Charlotte Christian: the Center for Worship and Performing Arts, Fall 2017)", "why": "School at a Glance's History restates the opening year (plan addschoolglancecc)" }
       ],
       "commands": [
         "npm run check:consistency -- --report"

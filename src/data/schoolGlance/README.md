@@ -5,7 +5,8 @@ registry are in [`../schoolGlance.ts`](../schoolGlance.ts)). Charlotte Country D
 was the first school (2026-12-14, plan `addschoolglanceccd`), built to the design project
 page *School at a Glance Section*, which the user approved the same day. Charlotte Latin
 School followed on 2026-12-15 (plan `addschoolglancelatin`), with no new card or cell shape,
-and Providence Day School on 2026-12-16 (plan `addschoolglancepd`), likewise.
+Providence Day School on 2026-12-16 (plan `addschoolglancepd`), likewise, and Charlotte
+Christian School the same day (plan `addschoolglancecc`), likewise.
 
 The area answers a parent's first questions about a school: how big it is, how big a
 class is, who teaches, how many families come back, who accredits and runs it, how it is
@@ -150,6 +151,10 @@ on the first card; that changed at the English review.)
   `330-acre` stay).
 - **No cross-school comparisons.** "Largest among independent schools in NC", "first in
   the area", "first NC school" are left out. The page says what this school does.
+- **No debt figure, ever** (user, 2026-12-16, every school): no total debt, loan, bond,
+  refinancing, interest rate or 990 liabilities on any card, tile or headline, because it may
+  read more negatively than intended. A `verify` note records the figure was left out on
+  purpose. Net assets stay.
 - **No student is named**, now or as a former student. **No personal staff detail**: staff
   and trustees are named in their work roles only, with no phone, email or family.
 - **No figure another area holds is restated** (aid totals, sports teams, performances,
@@ -161,7 +166,14 @@ on the first card; that changed at the English review.)
   Providence Day there are five: 68% of Upper School teachers with advanced degrees (College
   Support), 73 countries of origin and the Global Studies Diploma's first year, 2007 (Global
   Exposure), and the $55 million endowment goal and Charging Forward's more than $27.8 million
-  (Financial Aid & Tuition).
+  (Financial Aid & Tuition). For Charlotte Christian there are three opening dates in
+  History: the Center for Worship and Performing Arts, Fall 2017 (The Arts), and the
+  November 2022 athletic complex (Harvick Field House, Guy Field and the tennis courts) and
+  the Saleh Athletic Center (Sports). It also restates two facts Faith & Spiritual Life
+  prints: families from more than 130 different Christian churches, and that the school is
+  independent and non-denominational. Its net assets ($63.6 million) match the same year's
+  Form 990 ($63,603,101), recorded in Financial Aid & Tuition's research (not shown on the
+  page).
 - **Check the school's other cards first.** A fact another area also states (an opening
   year, a campus figure) must agree with it or stay out of this area; the conflict goes
   under *Stated two ways* in the research record.

@@ -10,6 +10,7 @@
       "at": [
         "providence-day:stats[0].label",
         "charlotte-latin:stats[0].label",
+        "charlotte-christian:stats[0].label",
         "charlotte-country-day:stats[0].label"
       ],
       "t": "elèv ki enskri"
@@ -87,6 +88,7 @@
       "at": [
         "providence-day:size.cells[0].title",
         "charlotte-latin:size.cells[0].title",
+        "charlotte-christian:size.cells[0].title",
         "charlotte-country-day:size.cells[0].title"
       ],
       "t": "Elèv ki enskri"
@@ -103,7 +105,8 @@
       "text": "Lower School students",
       "of": "86fca4b2",
       "at": [
-        "providence-day:size.cells[1].title"
+        "providence-day:size.cells[1].title",
+        "charlotte-christian:size.cells[1].title"
       ],
       "t": "Elèv Lower School"
     },
@@ -119,7 +122,8 @@
       "text": "Middle School students",
       "of": "edc51b4c",
       "at": [
-        "providence-day:size.cells[2].title"
+        "providence-day:size.cells[2].title",
+        "charlotte-christian:size.cells[2].title"
       ],
       "t": "Elèv Middle School"
     },
@@ -137,6 +141,7 @@
       "at": [
         "providence-day:size.cells[3].title",
         "charlotte-latin:size.cells[1].title",
+        "charlotte-christian:size.cells[3].title",
         "charlotte-country-day:size.cells[1].title"
       ],
       "t": "Elèv Upper School"
@@ -154,7 +159,8 @@
       "of": "75982a90",
       "at": [
         "providence-day:size.cells[4].title",
-        "charlotte-latin:size.cells[3].title"
+        "charlotte-latin:size.cells[3].title",
+        "charlotte-christian:size.cells[4].title"
       ],
       "t": "Elèv pou chak pwofesè"
     },
@@ -203,7 +209,8 @@
       "of": "f6b3267e",
       "at": [
         "providence-day:size.cells[7].title",
-        "charlotte-latin:size.cells[5].title"
+        "charlotte-latin:size.cells[5].title",
+        "charlotte-christian:size.cells[6].title"
       ],
       "t": "Grad lekòl la kouvri"
     },
@@ -229,7 +236,8 @@
       "of": "d83f45a0",
       "at": [
         "providence-day:size.cells[8].title",
-        "charlotte-latin:size.cells[6].title"
+        "charlotte-latin:size.cells[6].title",
+        "charlotte-christian:size.cells[7].title"
       ],
       "t": "Kanpis"
     },
@@ -466,6 +474,7 @@
       "at": [
         "providence-day:faculty.cells[8].title",
         "charlotte-latin:faculty.cells[5].title",
+        "charlotte-christian:faculty.cells[3].title",
         "charlotte-country-day:faculty.cells[6].title"
       ],
       "t": "Konbyen tan pwofesè yo rete"
@@ -508,6 +517,7 @@
       "at": [
         "providence-day:governance.groups[0].entries[0].title",
         "charlotte-latin:governance.groups[0].entries[0].title",
+        "charlotte-christian:governance.groups[0].entries[0].title",
         "charlotte-country-day:governance.groups[0].entries[1].title"
       ],
       "t": "Southern Association of Independent Schools"
@@ -516,7 +526,8 @@
       "text": "An accrediting body for independent schools in the South (SAIS).",
       "of": "67a0023b",
       "at": [
-        "providence-day:governance.groups[0].entries[0].text"
+        "providence-day:governance.groups[0].entries[0].text",
+        "charlotte-christian:governance.groups[0].entries[0].text"
       ],
       "t": "Yon òganis akreditasyon pou lekòl endepandan nan Sid peyi a (SAIS)."
     },
@@ -525,6 +536,7 @@
       "of": "256c3797",
       "at": [
         "providence-day:governance.groups[0].entries[1].title",
+        "charlotte-christian:governance.groups[0].entries[1].title",
         "charlotte-country-day:governance.groups[0].entries[0].title"
       ],
       "t": "Southern Association of Colleges and Schools"
@@ -644,6 +656,7 @@
       "at": [
         "providence-day:governance.groups[0].entries[8].title",
         "charlotte-latin:governance.groups[0].entries[4].title",
+        "charlotte-christian:governance.groups[0].entries[8].title",
         "charlotte-country-day:governance.groups[0].entries[6].title"
       ],
       "t": "Misyon lekòl la"
@@ -686,6 +699,7 @@
       "at": [
         "providence-day:finances.cells[0].title",
         "charlotte-latin:finances.cells[4].title",
+        "charlotte-christian:finances.cells[0].title",
         "charlotte-country-day:finances.cells[0].title"
       ],
       "t": "Dotasyon"
@@ -694,7 +708,8 @@
       "text": "An endowment is money the school invests and draws on each year. This is its size on June 30, 2025, from the school’s federal tax filing (Form 990).",
       "of": "b32cb71e",
       "at": [
-        "providence-day:finances.cells[0].text"
+        "providence-day:finances.cells[0].text",
+        "charlotte-christian:finances.cells[0].text"
       ],
       "t": "Yon dotasyon se lajan lekòl la envesti epi li tire ladan l chak ane. Sa se valè li 30 jen 2025, dapre deklarasyon taks federal lekòl la (Form 990)."
     },
@@ -834,6 +849,7 @@
       "at": [
         "providence-day:history.groups[0].entries[0].title",
         "charlotte-latin:history.groups[0].entries[0].title",
+        "charlotte-christian:history.groups[0].entries[0].title",
         "charlotte-country-day:history.groups[0].entries[0].title"
       ],
       "t": "Lekòl la louvri"
@@ -933,6 +949,7 @@
         "providence-day:history.groups[0].entries[6].title",
         "providence-day:history.groups[0].entries[13].title",
         "charlotte-latin:history.groups[0].entries[3].title",
+        "charlotte-christian:history.groups[0].entries[8].title",
         "charlotte-country-day:history.groups[0].entries[13].title",
         "charlotte-country-day:history.groups[0].entries[17].title"
       ],
@@ -1062,7 +1079,8 @@
       "text": "year founded",
       "of": "c035c459",
       "at": [
-        "charlotte-latin:stats[2].label"
+        "charlotte-latin:stats[2].label",
+        "charlotte-christian:stats[2].label"
       ],
       "t": "ane lekòl la te fonde"
     },
@@ -1884,9 +1902,915 @@
       "text": "2026–27, junior kindergarten through grade 12",
       "of": "94a7310f",
       "at": [
+        "charlotte-christian:stats[0].note",
         "charlotte-country-day:stats[0].note"
       ],
       "t": "2026–27, depi Junior Kindergarten rive nan 12yèm ane"
+    },
+    {
+      "text": "retention",
+      "of": "26067391",
+      "at": [
+        "charlotte-christian:stats[1].label"
+      ],
+      "t": "retansyon"
+    },
+    {
+      "text": "the school’s retention rate for 2024–25",
+      "of": "76274fdf",
+      "at": [
+        "charlotte-christian:stats[1].note"
+      ],
+      "t": "to retansyon lekòl la pou 2024–25"
+    },
+    {
+      "text": "opened as Calvary Christian Day School",
+      "of": "00a627a7",
+      "at": [
+        "charlotte-christian:stats[2].note"
+      ],
+      "t": "te louvri sou non Calvary Christian Day School"
+    },
+    {
+      "text": "students per class",
+      "of": "2ceaf96e",
+      "at": [
+        "charlotte-christian:stats[3].label"
+      ],
+      "t": "elèv pou chak klas"
+    },
+    {
+      "text": "the range of class sizes, JK–12",
+      "of": "3667a5ff",
+      "at": [
+        "charlotte-christian:stats[3].note"
+      ],
+      "t": "gwosè klas yo, JK–12"
+    },
+    {
+      "text": "Charlotte Christian enrolled 1,334 students for 2026–27, from junior kindergarten through grade 12. Most classes have 18 to 24 students, and its retention rate was 95% in 2024–25.",
+      "of": "4c6c2d58",
+      "at": [
+        "charlotte-christian:size.headline"
+      ],
+      "t": "Charlotte Christian te enskri 1,334 elèv pou 2026–27, depi Junior Kindergarten rive nan 12yèm ane. Pifò klas gen 18 a 24 elèv, epi to retansyon li te 95% an 2024–25."
+    },
+    {
+      "text": "Total enrollment through Aug. 31, 2026, from the school’s 2026–27 profile.",
+      "of": "2690360f",
+      "at": [
+        "charlotte-christian:size.cells[0].text"
+      ],
+      "t": "Total enskripsyon jiska 31 out 2026, dapre pwofil 2026–27 lekòl la."
+    },
+    {
+      "text": "Students in grades JK–4.",
+      "of": "597d120e",
+      "at": [
+        "charlotte-christian:size.cells[1].text"
+      ],
+      "t": "Elèv nan grad JK–4."
+    },
+    {
+      "text": "Students in grades 5–8.",
+      "of": "f599bafa",
+      "at": [
+        "charlotte-christian:size.cells[2].text"
+      ],
+      "t": "Elèv nan grad 5–8."
+    },
+    {
+      "text": "Students in grades 9–12.",
+      "of": "539773cb",
+      "at": [
+        "charlotte-christian:size.cells[3].text"
+      ],
+      "t": "Elèv nan grad 9–12."
+    },
+    {
+      "text": "The school gives no student-to-teacher ratio.",
+      "of": "b5a63446",
+      "at": [
+        "charlotte-christian:size.cells[4].text"
+      ],
+      "t": "Lekòl la pa bay rapò elèv/pwofesè."
+    },
+    {
+      "text": "Class size",
+      "of": "0953fee4",
+      "at": [
+        "charlotte-christian:size.cells[5].title"
+      ],
+      "t": "Gwosè klas"
+    },
+    {
+      "text": "Students per class, JK–12. Upper School AP and honors classes may have as few as five.",
+      "of": "794c1a43",
+      "at": [
+        "charlotte-christian:size.cells[5].text"
+      ],
+      "t": "Elèv pou chak klas, JK–12. Klas AP ak klas honors nan Upper School ka gen sèlman senk elèv."
+    },
+    {
+      "text": "JK–12",
+      "of": "12658e2c",
+      "at": [
+        "charlotte-christian:size.cells[6].value"
+      ],
+      "t": "JK–12"
+    },
+    {
+      "text": "A Christ-centered, college-prep, independent, non-denominational school.",
+      "of": "431797cf",
+      "at": [
+        "charlotte-christian:size.cells[6].text"
+      ],
+      "t": "Yon lekòl endepandan kretyen, ki santre sou Kris, ki prepare elèv pou kolèj, epi ki pa mache ak okenn denominasyon."
+    },
+    {
+      "text": "50+ acres",
+      "of": "a2171fdf",
+      "at": [
+        "charlotte-christian:size.cells[7].value"
+      ],
+      "t": "50+ akr"
+    },
+    {
+      "text": "One campus at 7301 Sardis Road in Charlotte.",
+      "of": "25e47ff1",
+      "at": [
+        "charlotte-christian:size.cells[7].text"
+      ],
+      "t": "Yon sèl kanpis nan 7301 Sardis Road, nan Charlotte."
+    },
+    {
+      "text": "Churches",
+      "of": "06e41b62",
+      "at": [
+        "charlotte-christian:size.cells[8].title"
+      ],
+      "t": "Legliz"
+    },
+    {
+      "text": "Families belong to more than 130 different Christian churches.",
+      "of": "00ccfc4c",
+      "at": [
+        "charlotte-christian:size.cells[8].text"
+      ],
+      "t": "Fanmi yo fè pati plis pase 130 legliz kretyen diferan."
+    },
+    {
+      "text": "Retention rate",
+      "of": "822e4d49",
+      "at": [
+        "charlotte-christian:size.cells[9].title"
+      ],
+      "t": "To retansyon"
+    },
+    {
+      "text": "The school’s retention rate for 2024–25, from its annual report. It was 94% in 2022–23 and 96% in 2023–24.",
+      "of": "831f318f",
+      "at": [
+        "charlotte-christian:size.cells[9].text"
+      ],
+      "t": "To retansyon lekòl la pou 2024–25, dapre rapò anyèl li. Li te 94% an 2022–23 ak 96% an 2023–24."
+    },
+    {
+      "text": "Two adults in the youngest classes.",
+      "of": "8ea44014",
+      "at": [
+        "charlotte-christian:size.note.strong"
+      ],
+      "t": "De granmoun nan klas pi piti yo."
+    },
+    {
+      "text": "Every JK through grade 4 class has a full-time teacher and a teacher’s assistant.",
+      "of": "8228b0bd",
+      "at": [
+        "charlotte-christian:size.note.text"
+      ],
+      "t": "Chak klas depi JK rive nan 4yèm ane gen yon pwofesè aplentan ak yon asistan pwofesè."
+    },
+    {
+      "text": "Charlotte Christian has more than 200 employees. Of its faculty, 56% have or are working toward an advanced degree, and teachers stay an average of 10 years. The school does not say how many of its employees teach.",
+      "of": "7406e1ed",
+      "at": [
+        "charlotte-christian:faculty.headline"
+      ],
+      "t": "Charlotte Christian gen plis pase 200 anplwaye. Nan pwofesè li yo, 56% gen oswa ap travay pou yon diplòm avanse, epi pwofesè yo rete 10 ane an mwayèn. Lekòl la pa di konbyen nan anplwaye li yo ki anseye."
+    },
+    {
+      "text": "Employees",
+      "of": "367e6eb6",
+      "at": [
+        "charlotte-christian:faculty.cells[0].title"
+      ],
+      "t": "Anplwaye"
+    },
+    {
+      "text": "Faculty and staff together, from the Head of School’s page.",
+      "of": "eaa97075",
+      "at": [
+        "charlotte-christian:faculty.cells[0].text"
+      ],
+      "t": "Pwofesè ak anplwaye ansanm, dapre paj Direktè Jeneral Lekòl la."
+    },
+    {
+      "text": "Teachers",
+      "of": "02e37232",
+      "at": [
+        "charlotte-christian:faculty.cells[1].title"
+      ],
+      "t": "Pwofesè"
+    },
+    {
+      "text": "The school does not say how many of its employees teach.",
+      "of": "3a9e742f",
+      "at": [
+        "charlotte-christian:faculty.cells[1].text"
+      ],
+      "t": "Lekòl la pa di konbyen nan anplwaye li yo ki anseye."
+    },
+    {
+      "text": "Advanced degrees",
+      "of": "8779483a",
+      "at": [
+        "charlotte-christian:faculty.cells[2].title"
+      ],
+      "t": "Diplòm avanse"
+    },
+    {
+      "text": "Faculty who have or are working toward a master’s or Ph.D.",
+      "of": "05da1918",
+      "at": [
+        "charlotte-christian:faculty.cells[2].text"
+      ],
+      "t": "Pwofesè ki gen oswa ki ap travay pou yon metriz oswa yon Ph.D."
+    },
+    {
+      "text": "10 years",
+      "of": "4d44a35a",
+      "at": [
+        "charlotte-christian:faculty.cells[3].value"
+      ],
+      "t": "10 ane"
+    },
+    {
+      "text": "Average faculty tenure, from the admissions FAQ.",
+      "of": "88a27ba4",
+      "at": [
+        "charlotte-christian:faculty.cells[3].text"
+      ],
+      "t": "Konbyen tan pwofesè yo rete an mwayèn, dapre FAQ (kesyon yo poze souvan) admisyon an."
+    },
+    {
+      "text": "Support for teachers.",
+      "of": "80020014",
+      "at": [
+        "charlotte-christian:faculty.note.strong"
+      ],
+      "t": "Sipò pou pwofesè yo."
+    },
+    {
+      "text": "The school lists professional development, a mentoring program and help toward an advanced degree among its staff benefits.",
+      "of": "c6788543",
+      "at": [
+        "charlotte-christian:faculty.note.text"
+      ],
+      "t": "Pami avantaj li bay anplwaye li yo, lekòl la mete fòmasyon pwofesyonèl, yon pwogram mantora ak èd pou yon diplòm avanse."
+    },
+    {
+      "text": "The Southern Association of Independent Schools, the Southern Association of Colleges and Schools and the North Carolina Department of Public Instruction accredit Charlotte Christian. Barry Giller has led it since June 2010, and a Board of Trustees governs it.",
+      "of": "5f5e9c99",
+      "at": [
+        "charlotte-christian:governance.headline"
+      ],
+      "t": "Southern Association of Independent Schools, Southern Association of Colleges and Schools ak North Carolina Department of Public Instruction akredite Charlotte Christian. Barry Giller dirije l depi jen 2010, epi yon Konsèy Administrasyon gouvène l."
+    },
+    {
+      "text": "A regional accrediting body (SACS), through its division Cognia. The school first earned it in 1982.",
+      "of": "4f581300",
+      "at": [
+        "charlotte-christian:governance.groups[0].entries[1].text"
+      ],
+      "t": "Yon òganis akreditasyon rejyonal (SACS), atravè divizyon li Cognia. Lekòl la te resevwa l premye fwa an 1982."
+    },
+    {
+      "text": "North Carolina Department of Public Instruction",
+      "of": "e35a6177",
+      "at": [
+        "charlotte-christian:governance.groups[0].entries[2].title"
+      ],
+      "t": "North Carolina Department of Public Instruction"
+    },
+    {
+      "text": "The state’s education agency (NCDPI) also accredits the school.",
+      "of": "b18fa25d",
+      "at": [
+        "charlotte-christian:governance.groups[0].entries[2].text"
+      ],
+      "t": "Ajans edikasyon eta a (NCDPI) akredite lekòl la tou."
+    },
+    {
+      "text": "Associations",
+      "of": "68eb9c5d",
+      "at": [
+        "charlotte-christian:governance.groups[0].entries[3].title"
+      ],
+      "t": "Asosyasyon"
+    },
+    {
+      "text": "CESA, which serves Christian schools and reviews each member’s leadership, academics and programs; NCAIS; CAIS; and the NCISAA. It also belongs to NACCAP, SACAC and NACAC, three college admission groups.",
+      "of": "6aa06091",
+      "at": [
+        "charlotte-christian:governance.groups[0].entries[3].text"
+      ],
+      "t": "CESA, ki sèvi lekòl kretyen epi ki evalye lidèchip, akademik ak pwogram chak manm; NCAIS; CAIS; ak NCISAA. Lekòl la fè pati NACCAP, SACAC ak NACAC tou, twa gwoup admisyon nan kolèj."
+    },
+    {
+      "text": "Barry Giller, Head of School",
+      "of": "dbaa36ff",
+      "at": [
+        "charlotte-christian:governance.groups[0].entries[4].title"
+      ],
+      "t": "Barry Giller, Direktè Jeneral Lekòl la"
+    },
+    {
+      "text": "Head of School since June 2010. Also president of the North Carolina Independent Schools Athletic Association.",
+      "of": "1ca582de",
+      "at": [
+        "charlotte-christian:governance.groups[0].entries[4].text"
+      ],
+      "t": "Direktè Jeneral Lekòl la depi jen 2010. Li se prezidan North Carolina Independent Schools Athletic Association tou."
+    },
+    {
+      "text": "Associate Heads of School",
+      "of": "ac774139",
+      "at": [
+        "charlotte-christian:governance.groups[0].entries[5].title"
+      ],
+      "t": "Direktè Jeneral Lekòl Asosye yo"
+    },
+    {
+      "text": "Dr. Theresa Kasay and Shonn Brown.",
+      "of": "53a0fb6b",
+      "at": [
+        "charlotte-christian:governance.groups[0].entries[5].text"
+      ],
+      "t": "Dr. Theresa Kasay ak Shonn Brown."
+    },
+    {
+      "text": "Division principals",
+      "of": "324f7045",
+      "at": [
+        "charlotte-christian:governance.groups[0].entries[6].title"
+      ],
+      "t": "Direktè divizyon yo"
+    },
+    {
+      "text": "Brandon Henderson leads the Lower School, Danielle Record the Middle School and Dr. Phil Masters the Upper School.",
+      "of": "5249a537",
+      "at": [
+        "charlotte-christian:governance.groups[0].entries[6].text"
+      ],
+      "t": "Brandon Henderson dirije Lower School, Danielle Record dirije Middle School, epi Dr. Phil Masters dirije Upper School."
+    },
+    {
+      "text": "Board of Trustees",
+      "of": "0a77d3d5",
+      "at": [
+        "charlotte-christian:governance.groups[0].entries[7].title"
+      ],
+      "t": "Konsèy Administrasyon"
+    },
+    {
+      "text": "Mark Collins chairs the board, with Clint Maddox as chair-elect, Pier Scott as chaplain, Robert McLean as treasurer and Leslie Kincheloe as secretary. The school lists every trustee by name. The board meets seven times a year and hires the head of school. The school is independent and non-denominational.",
+      "of": "b3fb0245",
+      "at": [
+        "charlotte-christian:governance.groups[0].entries[7].text"
+      ],
+      "t": "Mark Collins se prezidan konsèy la, Clint Maddox se pwochen prezidan, Pier Scott se omonye, Robert McLean se trezorye, epi Leslie Kincheloe se sekretè. Lekòl la bay non chak manm konsèy la. Konsèy la reyini sèt fwa pa ane epi li anboche Direktè Jeneral Lekòl la. Lekòl la endepandan epi li pa mache ak okenn denominasyon."
+    },
+    {
+      "text": "“Charlotte Christian School is a Christ-centered, college preparatory school, equipping and developing students to effectively integrate Biblical truth and learning into their daily lives and to impact the culture for Christ.”",
+      "of": "aed901a1",
+      "at": [
+        "charlotte-christian:governance.groups[0].entries[8].text"
+      ],
+      "t": "“Charlotte Christian School se yon lekòl preparatwa pou kolèj ki santre sou Kris, ki ekipe ak devlope elèv yo pou yo mete verite Biblik la ak sa yo aprann nan lavi chak jou yo yon fason efikas, epi pou yo gen enpak sou kilti a pou Kris.”"
+    },
+    {
+      "text": "The Master Campus Plan",
+      "of": "b2c315c2",
+      "at": [
+        "charlotte-christian:governance.groups[0].entries[9].title"
+      ],
+      "t": "Master Campus Plan (plan jeneral kanpis la)"
+    },
+    {
+      "text": "It adds outdoor athletic facilities, a new athletic center and new middle and upper school buildings. The athletic center is its last building.",
+      "of": "0f4c6297",
+      "at": [
+        "charlotte-christian:governance.groups[0].entries[9].text"
+      ],
+      "t": "Li ajoute enstalasyon espò deyò, yon nouvo sant espò ak nouvo batiman pou Middle School ak Upper School. Sant espò a se dènye batiman li."
+    },
+    {
+      "text": "Charlotte Christian’s annual report puts its net assets at $63.6 million on June 30, 2025. Its federal tax filing puts the endowment at $1,217,140. Tuition brought in 92.1% of 2024–25 operating revenue.",
+      "of": "a7695dcb",
+      "at": [
+        "charlotte-christian:finances.headline"
+      ],
+      "t": "Rapò anyèl Charlotte Christian mete avwa nèt li a $63.6 milyon nan dat 30 jen 2025. Deklarasyon taks federal li mete dotasyon li a $1,217,140. Frè eskolè yo te pote 92.1% nan revni fonksyònman 2024–25."
+    },
+    {
+      "text": "Net assets",
+      "of": "1c1e4da1",
+      "at": [
+        "charlotte-christian:finances.cells[1].title"
+      ],
+      "t": "Avwa nèt"
+    },
+    {
+      "text": "$63.6 million",
+      "of": "1ba2e86c",
+      "at": [
+        "charlotte-christian:finances.cells[1].value"
+      ],
+      "t": "$63.6 milyon"
+    },
+    {
+      "text": "What the school owns minus what it owes, on June 30, 2025, from its annual report. It was $43.1 million in 2022–23.",
+      "of": "c456fc01",
+      "at": [
+        "charlotte-christian:finances.cells[1].text"
+      ],
+      "t": "Sa lekòl la posede mwens sa li dwe, nan dat 30 jen 2025, dapre rapò anyèl li. Li te $43.1 milyon an 2022–23."
+    },
+    {
+      "text": "Tuition’s share of revenue",
+      "of": "25cbc7e1",
+      "at": [
+        "charlotte-christian:finances.cells[2].title"
+      ],
+      "t": "Pati frè eskolè yo nan revni"
+    },
+    {
+      "text": "Net tuition’s share of 2024–25 operating revenue, from the annual report.",
+      "of": "4592f6db",
+      "at": [
+        "charlotte-christian:finances.cells[2].text"
+      ],
+      "t": "Pati frè eskolè nèt yo nan revni fonksyònman 2024–25, dapre rapò anyèl la."
+    },
+    {
+      "text": "Gifts’ share of revenue",
+      "of": "934325e9",
+      "at": [
+        "charlotte-christian:finances.cells[3].title"
+      ],
+      "t": "Pati don yo nan revni"
+    },
+    {
+      "text": "Gifts’ share of 2024–25 operating revenue.",
+      "of": "8ec804fc",
+      "at": [
+        "charlotte-christian:finances.cells[3].text"
+      ],
+      "t": "Pati don yo nan revni fonksyònman 2024–25."
+    },
+    {
+      "text": "Salaries and benefits",
+      "of": "d1939632",
+      "at": [
+        "charlotte-christian:finances.cells[4].title"
+      ],
+      "t": "Salè ak avantaj"
+    },
+    {
+      "text": "Their share of 2024–25 operating spending. Buildings and operations took 24.4%.",
+      "of": "d099e9e0",
+      "at": [
+        "charlotte-christian:finances.cells[4].text"
+      ],
+      "t": "Pati yo nan depans fonksyònman 2024–25. Batiman ak operasyon te pran 24.4%."
+    },
+    {
+      "text": "Annual Fund, 2024–25",
+      "of": "f6b0b75f",
+      "at": [
+        "charlotte-christian:finances.cells[5].title"
+      ],
+      "t": "Annual Fund (fon anyèl), 2024–25"
+    },
+    {
+      "text": "Gifts to the yearly fund for day-to-day needs, from the annual report.",
+      "of": "9e0d611c",
+      "at": [
+        "charlotte-christian:finances.cells[5].text"
+      ],
+      "t": "Don pou fon anyèl la, pou bezwen chak jou lekòl la, dapre rapò anyèl la."
+    },
+    {
+      "text": "Annual Fund goal",
+      "of": "bce23ee8",
+      "at": [
+        "charlotte-christian:finances.cells[6].title"
+      ],
+      "t": "Objektif Annual Fund la"
+    },
+    {
+      "text": "The school’s goal for this year’s Annual Fund.",
+      "of": "ea8d877b",
+      "at": [
+        "charlotte-christian:finances.cells[6].text"
+      ],
+      "t": "Objektif lekòl la pou Annual Fund ane sa a."
+    },
+    {
+      "text": "Capital gifts, 2024–25",
+      "of": "ca10d1cc",
+      "at": [
+        "charlotte-christian:finances.cells[7].title"
+      ],
+      "t": "Don kapital, 2024–25"
+    },
+    {
+      "text": "Gifts for buildings and campus projects, from the annual report.",
+      "of": "98ff4b34",
+      "at": [
+        "charlotte-christian:finances.cells[7].text"
+      ],
+      "t": "Don pou batiman ak pwojè sou kanpis la, dapre rapò anyèl la."
+    },
+    {
+      "text": "Giving Day",
+      "of": "5c2046d5",
+      "at": [
+        "charlotte-christian:finances.cells[8].title"
+      ],
+      "t": "Giving Day (jounen don)"
+    },
+    {
+      "text": "Raised from 181 donors on March 11, 2025, for an added Lower School classroom, a renovated workroom and a new bookroom. Seven Giving Days have raised close to $500,000.",
+      "of": "c6fc34da",
+      "at": [
+        "charlotte-christian:finances.cells[8].text"
+      ],
+      "t": "Ranmase nan men 181 donatè 11 mas 2025, pou yon sal klas anplis nan Lower School, yon sal travay renove ak yon nouvo sal liv. Sèt Giving Day te ranmase prèske $500,000."
+    },
+    {
+      "text": "An outside firm audits the school’s finances every year and reports to the board of trustees.",
+      "of": "7830d16f",
+      "at": [
+        "charlotte-christian:finances.note.text"
+      ],
+      "t": "Yon konpayi deyò fè odit finans lekòl la chak ane epi li fè rapò bay Konsèy Administrasyon an."
+    },
+    {
+      "text": "Charlotte Christian opened in 1950 as Calvary Christian Day School, moved to Sardis Road in 1972 and took its present name in 1976. New Middle and Upper School buildings opened in 2022 and 2023.",
+      "of": "6751124d",
+      "at": [
+        "charlotte-christian:history.headline"
+      ],
+      "t": "Charlotte Christian te louvri an 1950 sou non Calvary Christian Day School, li te deplase sou Sardis Road an 1972 epi li te pran non li genyen kounye a an 1976. Nouvo batiman Middle School ak Upper School te louvri an 2022 ak 2023."
+    },
+    {
+      "text": "Calvary Christian Day School opens for kindergarten through grade 6.",
+      "of": "bfd53482",
+      "at": [
+        "charlotte-christian:history.groups[0].entries[0].text"
+      ],
+      "t": "Calvary Christian Day School louvri pou kindergarten rive nan 6yèm ane."
+    },
+    {
+      "text": "Christian High School is founded",
+      "of": "e2c98c7d",
+      "at": [
+        "charlotte-christian:history.groups[0].entries[1].title"
+      ],
+      "t": "Yo fonde Christian High School"
+    },
+    {
+      "text": "A group of local businessmen organizes a Christian high school.",
+      "of": "d727dadf",
+      "at": [
+        "charlotte-christian:history.groups[0].entries[1].text"
+      ],
+      "t": "Yon gwoup biznisman lokal òganize yon lekòl segondè kretyen."
+    },
+    {
+      "text": "The first graduating class",
+      "of": "e8a70bbc",
+      "at": [
+        "charlotte-christian:history.groups[0].entries[2].title",
+        "charlotte-country-day:history.groups[0].entries[4].title"
+      ],
+      "t": "Premye pwomosyon ki gradye"
+    },
+    {
+      "text": "Christian High School graduates its first class, seven seniors.",
+      "of": "3ef8ff98",
+      "at": [
+        "charlotte-christian:history.groups[0].entries[2].text"
+      ],
+      "t": "Christian High School fè premye pwomosyon li gradye: sèt elèv dènye ane."
+    },
+    {
+      "text": "The two schools merge",
+      "of": "bbd49b27",
+      "at": [
+        "charlotte-christian:history.groups[0].entries[3].title"
+      ],
+      "t": "De lekòl yo fizyone"
+    },
+    {
+      "text": "They become Christian School Association of Charlotte, Inc., one school from kindergarten through grade 12.",
+      "of": "a6009068",
+      "at": [
+        "charlotte-christian:history.groups[0].entries[3].text"
+      ],
+      "t": "Yo vin Christian School Association of Charlotte, Inc., yon sèl lekòl depi kindergarten rive nan 12yèm ane."
+    },
+    {
+      "text": "The move to Sardis Road",
+      "of": "a4180506",
+      "at": [
+        "charlotte-christian:history.groups[0].entries[4].title"
+      ],
+      "t": "Demenajman sou Sardis Road"
+    },
+    {
+      "text": "The school moves to its present campus.",
+      "of": "7ba91b47",
+      "at": [
+        "charlotte-christian:history.groups[0].entries[4].text"
+      ],
+      "t": "Lekòl la deplase nan kanpis kote li ye kounye a."
+    },
+    {
+      "text": "A new name",
+      "of": "e926f885",
+      "at": [
+        "charlotte-christian:history.groups[0].entries[5].title"
+      ],
+      "t": "Yon nouvo non"
+    },
+    {
+      "text": "The school is renamed Charlotte Christian School.",
+      "of": "e09311c7",
+      "at": [
+        "charlotte-christian:history.groups[0].entries[5].text"
+      ],
+      "t": "Lekòl la pran non Charlotte Christian School."
+    },
+    {
+      "text": "SACS accreditation",
+      "of": "cbc6f619",
+      "at": [
+        "charlotte-christian:history.groups[0].entries[6].title"
+      ],
+      "t": "Akreditasyon SACS"
+    },
+    {
+      "text": "The school earns accreditation from the Southern Association of Colleges and Schools.",
+      "of": "c6e0a040",
+      "at": [
+        "charlotte-christian:history.groups[0].entries[6].text"
+      ],
+      "t": "Lekòl la resevwa akreditasyon Southern Association of Colleges and Schools."
+    },
+    {
+      "text": "The Early Education Building",
+      "of": "b9170d6f",
+      "at": [
+        "charlotte-christian:history.groups[0].entries[7].title"
+      ],
+      "t": "Early Education Building (batiman edikasyon timoun piti)"
+    },
+    {
+      "text": "A building for the youngest students opens.",
+      "of": "9878f62d",
+      "at": [
+        "charlotte-christian:history.groups[0].entries[7].text"
+      ],
+      "t": "Yon batiman pou pi piti elèv yo louvri."
+    },
+    {
+      "text": "Barry Giller becomes Head of School in June.",
+      "of": "8b21c516",
+      "at": [
+        "charlotte-christian:history.groups[0].entries[8].text"
+      ],
+      "t": "Barry Giller vin Direktè Jeneral Lekòl la an jen."
+    },
+    {
+      "text": "Warner Field House and the Guy Gym",
+      "of": "3a0e66e4",
+      "at": [
+        "charlotte-christian:history.groups[0].entries[9].title"
+      ],
+      "t": "Warner Field House ak Guy Gym"
+    },
+    {
+      "text": "Work begins in May on a 7,800-square-foot field house and a larger gym.",
+      "of": "4c68a6b4",
+      "at": [
+        "charlotte-christian:history.groups[0].entries[9].text"
+      ],
+      "t": "An me, travay kòmanse sou yon field house (batiman espò) 7,800 pye kare ak yon jimnaz ki pi gran."
+    },
+    {
+      "text": "All-inclusive dining",
+      "of": "fe1d2dc4",
+      "at": [
+        "charlotte-christian:history.groups[0].entries[10].title"
+      ],
+      "t": "Manje enkli pou tout moun"
+    },
+    {
+      "text": "Lunch for every student becomes part of tuition.",
+      "of": "653a9d8e",
+      "at": [
+        "charlotte-christian:history.groups[0].entries[10].text"
+      ],
+      "t": "Manje midi pou chak elèv vin fè pati frè eskolè yo."
+    },
+    {
+      "text": "The Hendrick Center for Arts and Science",
+      "of": "93bd9bcd",
+      "at": [
+        "charlotte-christian:history.groups[0].entries[11].title"
+      ],
+      "t": "Hendrick Center for Arts and Science"
+    },
+    {
+      "text": "It opens for the 2014–15 school year.",
+      "of": "4c757cb4",
+      "at": [
+        "charlotte-christian:history.groups[0].entries[11].text"
+      ],
+      "t": "Li louvri pou ane lekòl 2014–15 la."
+    },
+    {
+      "text": "A new media center, field and track",
+      "of": "1ecc69b7",
+      "at": [
+        "charlotte-christian:history.groups[0].entries[12].title"
+      ],
+      "t": "Yon nouvo sant medya, teren ak pis"
+    },
+    {
+      "text": "The renovated Bryte Little Efird Media Center opens, and the athletic field and track are rebuilt.",
+      "of": "b53d8219",
+      "at": [
+        "charlotte-christian:history.groups[0].entries[12].text"
+      ],
+      "t": "Bryte Little Efird Media Center renove a louvri, epi yo rebati teren espò a ak pis kous la."
+    },
+    {
+      "text": "The Center for Worship and Performing Arts",
+      "of": "b000f9b6",
+      "at": [
+        "charlotte-christian:history.groups[0].entries[13].title"
+      ],
+      "t": "Center for Worship and Performing Arts"
+    },
+    {
+      "text": "It opens in the fall as Phase 1 of the Master Campus Plan.",
+      "of": "de66cf36",
+      "at": [
+        "charlotte-christian:history.groups[0].entries[13].text"
+      ],
+      "t": "Li louvri nan otòn kòm Faz 1 Master Campus Plan la."
+    },
+    {
+      "text": "The Middle School Building",
+      "of": "1c274d25",
+      "at": [
+        "charlotte-christian:history.groups[0].entries[14].title"
+      ],
+      "t": "Middle School Building (batiman Middle School la)"
+    },
+    {
+      "text": "It opens in August and doubles the middle school’s space.",
+      "of": "94a1cdd2",
+      "at": [
+        "charlotte-christian:history.groups[0].entries[14].text"
+      ],
+      "t": "Li louvri an out epi li double espas Middle School la."
+    },
+    {
+      "text": "A new athletic complex",
+      "of": "92ec9cae",
+      "at": [
+        "charlotte-christian:history.groups[0].entries[15].title"
+      ],
+      "t": "Yon nouvo konplèks espò"
+    },
+    {
+      "text": "In November, Phase 2 of the Master Campus Plan opens the Harvick Field House, Guy Field and eight tennis courts.",
+      "of": "d656ac41",
+      "at": [
+        "charlotte-christian:history.groups[0].entries[15].text"
+      ],
+      "t": "An novanm, Faz 2 Master Campus Plan la louvri Harvick Field House, Guy Field ak uit teren tenis."
+    },
+    {
+      "text": "Apple Distinguished School",
+      "of": "89feb901",
+      "at": [
+        "charlotte-christian:history.groups[0].entries[16].title"
+      ],
+      "t": "Apple Distinguished School"
+    },
+    {
+      "text": "Apple recognizes the school for how it uses Apple products in teaching.",
+      "of": "d2ba546b",
+      "at": [
+        "charlotte-christian:history.groups[0].entries[16].text"
+      ],
+      "t": "Apple rekonèt lekòl la pou fason li itilize pwodui Apple nan ansèyman."
+    },
+    {
+      "text": "The Upper School Building",
+      "of": "6ced3acc",
+      "at": [
+        "charlotte-christian:history.groups[0].entries[17].title"
+      ],
+      "t": "Upper School Building (batiman Upper School la)"
+    },
+    {
+      "text": "It opens in August, with 15 classrooms and four science labs.",
+      "of": "32aee666",
+      "at": [
+        "charlotte-christian:history.groups[0].entries[17].text"
+      ],
+      "t": "Li louvri an out, ak 15 sal klas ak kat laboratwa syans."
+    },
+    {
+      "text": "A renovated dining hall",
+      "of": "8765d5bc",
+      "at": [
+        "charlotte-christian:history.groups[0].entries[18].title"
+      ],
+      "t": "Yon kafeterya renove"
+    },
+    {
+      "text": "It opens in August, with the Campus Cup coffee shop.",
+      "of": "1eb43ecf",
+      "at": [
+        "charlotte-christian:history.groups[0].entries[18].text"
+      ],
+      "t": "Li louvri an out, ak kafe Campus Cup la."
+    },
+    {
+      "text": "The Efird Administration Building",
+      "of": "9c8d6d82",
+      "at": [
+        "charlotte-christian:history.groups[0].entries[19].title"
+      ],
+      "t": "Efird Administration Building"
+    },
+    {
+      "text": "Its renovated third floor opens in August.",
+      "of": "350bbd1f",
+      "at": [
+        "charlotte-christian:history.groups[0].entries[19].text"
+      ],
+      "t": "Twazyèm etaj renove li a louvri an out."
+    },
+    {
+      "text": "The 75th year",
+      "of": "2bc476d1",
+      "at": [
+        "charlotte-christian:history.groups[0].entries[20].title"
+      ],
+      "t": "75yèm ane a"
+    },
+    {
+      "text": "The school begins its 75th year with its largest enrollment, more than 1,300 students.",
+      "of": "55a108a1",
+      "at": [
+        "charlotte-christian:history.groups[0].entries[20].text"
+      ],
+      "t": "Lekòl la kòmanse 75yèm ane li ak pi gwo enskripsyon li te janm genyen, plis pase 1,300 elèv."
+    },
+    {
+      "text": "The Saleh Athletic Center",
+      "of": "05495b68",
+      "at": [
+        "charlotte-christian:history.groups[0].entries[21].title"
+      ],
+      "t": "Saleh Athletic Center"
+    },
+    {
+      "text": "The last building in the Master Campus Plan is due to open in January 2027, with a gym for all school events and chapels.",
+      "of": "69613035",
+      "at": [
+        "charlotte-christian:history.groups[0].entries[21].text"
+      ],
+      "t": "Dènye batiman Master Campus Plan la dwe louvri an janvye 2027, ak yon jimnaz pou tout aktivite lekòl la ak chapèl yo."
     },
     {
       "text": "students per faculty member",
@@ -2425,14 +3349,6 @@
         "charlotte-country-day:history.groups[0].entries[3].text"
       ],
       "t": "Lekòl la deplase nan Cannon Campus kote li ye kounye a, sou Carmel Road, ak sis batiman."
-    },
-    {
-      "text": "The first graduating class",
-      "of": "e8a70bbc",
-      "at": [
-        "charlotte-country-day:history.groups[0].entries[4].title"
-      ],
-      "t": "Premye pwomosyon ki gradye"
     },
     {
       "text": "Country Day graduates its first seniors, “a class of just 15 students.”",

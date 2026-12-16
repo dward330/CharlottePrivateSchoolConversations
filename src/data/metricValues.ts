@@ -288,7 +288,7 @@ export const VALUE_METRICS: ValueMetric[] = [
     compareAs: 'sum',
     values: {
       cannon: '14 AP + 13 AT', // 2026-27 catalog count; the 2026-27 profile gives the same 27 split 15 AP + 12 AT
-      'charlotte-christian': '21 AP', // the guide's own AP roster, corroborated by the admissions FAQ
+      'charlotte-christian': '21 AP', // the guide's 21-line AP roster. The admissions FAQ's “21 … AP and college-level courses” is the profile's 20 AP + Calculus III, and Mission & History's “22” is this roster + Calculus III (re-read 2026-12-16)
       'charlotte-catholic': '26 AP', // 26 AP + 43 Honors + 18 Advanced = 87 advanced entries, counted from the 2026-2027 guide; AP entry is competitive and requires a per-course application
       'charlotte-country-day': '23 AP + 18 IB', // plus the IB core (Theory of Knowledge, Extended Essay, CAS)
       'charlotte-latin': '24 AP subjects', // the 2026–27 Upper School Profile; the course-offerings page lists 23 AP courses

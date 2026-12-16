@@ -162,15 +162,17 @@ Accreditation & Leadership holds six, so it is a plain list); closed, the five c
 a row and History spans the last row. A grid cell's title may link a named plan or campaign
 (Latin's Vision2020). Providence Day (plan `addschoolglancepd`, 2026-12-16) is the third
 school; it uses only existing cells, entries and chips, so it has no variant page and shows in
-the project on the *Providence Day School* page (cards closed).
+the project on the *Providence Day School* page (cards closed). Charlotte Christian (plan `addschoolglancecc`,
+2026-12-16) is the fourth; it too uses only existing shapes, and the project has no Charlotte
+Christian page.
 
 | Card (link name) | Kind | Held by | Captured from | Deep link |
 |---|---|--:|---|---|
-| `students-and-campus` | grid | 3 | Charlotte Country Day, Charlotte Latin | https://charlotteschoolinsights.com/school/charlotte-latin/#school-at-a-glance/students-and-campus |
-| `the-faculty` | grid, with a note | 3 | Charlotte Country Day, Charlotte Latin | https://charlotteschoolinsights.com/school/charlotte-latin/#school-at-a-glance/the-faculty |
-| `accreditation-and-leadership` | entries (scrolling past six) | 3 | Charlotte Country Day, Charlotte Latin | https://charlotteschoolinsights.com/school/charlotte-country-day/#school-at-a-glance/accreditation-and-leadership |
-| `the-schools-finances` | grid, a linked cell title | 3 | Charlotte Country Day, Charlotte Latin | https://charlotteschoolinsights.com/school/charlotte-latin/#school-at-a-glance/the-schools-finances |
-| `history` | entries in groups, scrolling | 3 | Charlotte Country Day, Charlotte Latin | https://charlotteschoolinsights.com/school/charlotte-latin/#school-at-a-glance/history |
+| `students-and-campus` | grid | 4 | Charlotte Country Day, Charlotte Latin | https://charlotteschoolinsights.com/school/charlotte-latin/#school-at-a-glance/students-and-campus |
+| `the-faculty` | grid, with a note | 4 | Charlotte Country Day, Charlotte Latin | https://charlotteschoolinsights.com/school/charlotte-latin/#school-at-a-glance/the-faculty |
+| `accreditation-and-leadership` | entries (scrolling past six) | 4 | Charlotte Country Day, Charlotte Latin | https://charlotteschoolinsights.com/school/charlotte-country-day/#school-at-a-glance/accreditation-and-leadership |
+| `the-schools-finances` | grid, a linked cell title | 4 | Charlotte Country Day, Charlotte Latin | https://charlotteschoolinsights.com/school/charlotte-latin/#school-at-a-glance/the-schools-finances |
+| `history` | entries in groups, scrolling | 4 | Charlotte Country Day, Charlotte Latin | https://charlotteschoolinsights.com/school/charlotte-latin/#school-at-a-glance/history |
 
 Families Who Stay and Ask the School were removed (user, 2026-12-15); their links resolve to
 the area through the card-link fallback.
@@ -732,6 +734,7 @@ The same table is in the design project as `As Built - Index.md`.
 |---|---|
 | Home, Compare Schools, Admissions Checklist, Providence Day School | captured, replaced (archive copies in `archive/2026-11 pre-designsync/`) |
 | Home, Providence Day School | re-captured 2026-12-16 at `129bb493` (plan `addschoolglancepd`, after Phase 2): Home shows Providence Day at 13 research areas and 596 source documents (19,763 bytes); the Providence Day page, cards closed, now holds the School at a Glance section (97,279 bytes, the new largest verified write); both verified byte for byte. `app-css/` unchanged (all four chunk hashes match); `As Built - Index.md` gained a refresh note |
+| Home | re-captured 2026-12-16 at `b97b177f` (plan `addschoolglancecc`, after Phase 2): Home shows Charlotte Christian at 13 research areas and 597 source documents (19,763 bytes), verified byte for byte. `app-css/` unchanged (all four chunk hashes match); no Glance page changes (Charlotte Christian uses only existing shapes, and the project has no Charlotte Christian page); `As Built - Index.md` gained a refresh note |
 | International Travel, Learning Support, Clubs, Arts, Sports, College Support, High School Placement, After School, Financial Aid & Tuition | captured, replaced (archive copies in `archive/2026-11 pre-designsync/`) |
 | School Page (K-8), Shared Components, Admissions Section, Course Offerings Section, Summer Programs Section | captured, new |
 | Sports Compare Matrix, Depth Chips Redesign, Academic Clubs Expand Options, Club Catalog Expand Options, Podcast Deep Dive Options | decision records, untouched |

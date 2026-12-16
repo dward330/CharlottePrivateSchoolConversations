@@ -8,6 +8,7 @@
       "at": [
         "providence-day:stats[0].label",
         "charlotte-latin:stats[0].label",
+        "charlotte-christian:stats[0].label",
         "charlotte-country-day:stats[0].label"
       ]
     },
@@ -76,6 +77,7 @@
       "at": [
         "providence-day:size.cells[0].title",
         "charlotte-latin:size.cells[0].title",
+        "charlotte-christian:size.cells[0].title",
         "charlotte-country-day:size.cells[0].title"
       ]
     },
@@ -90,7 +92,8 @@
       "t": "Estudiantes de Lower School",
       "of": "86fca4b2",
       "at": [
-        "providence-day:size.cells[1].title"
+        "providence-day:size.cells[1].title",
+        "charlotte-christian:size.cells[1].title"
       ]
     },
     {
@@ -104,7 +107,8 @@
       "t": "Estudiantes de Middle School",
       "of": "edc51b4c",
       "at": [
-        "providence-day:size.cells[2].title"
+        "providence-day:size.cells[2].title",
+        "charlotte-christian:size.cells[2].title"
       ]
     },
     {
@@ -120,6 +124,7 @@
       "at": [
         "providence-day:size.cells[3].title",
         "charlotte-latin:size.cells[1].title",
+        "charlotte-christian:size.cells[3].title",
         "charlotte-country-day:size.cells[1].title"
       ]
     },
@@ -135,7 +140,8 @@
       "of": "75982a90",
       "at": [
         "providence-day:size.cells[4].title",
-        "charlotte-latin:size.cells[3].title"
+        "charlotte-latin:size.cells[3].title",
+        "charlotte-christian:size.cells[4].title"
       ]
     },
     {
@@ -178,7 +184,8 @@
       "of": "f6b3267e",
       "at": [
         "providence-day:size.cells[7].title",
-        "charlotte-latin:size.cells[5].title"
+        "charlotte-latin:size.cells[5].title",
+        "charlotte-christian:size.cells[6].title"
       ]
     },
     {
@@ -201,7 +208,8 @@
       "of": "d83f45a0",
       "at": [
         "providence-day:size.cells[8].title",
-        "charlotte-latin:size.cells[6].title"
+        "charlotte-latin:size.cells[6].title",
+        "charlotte-christian:size.cells[7].title"
       ]
     },
     {
@@ -410,6 +418,7 @@
       "at": [
         "providence-day:faculty.cells[8].title",
         "charlotte-latin:faculty.cells[5].title",
+        "charlotte-christian:faculty.cells[3].title",
         "charlotte-country-day:faculty.cells[6].title"
       ]
     },
@@ -447,6 +456,7 @@
       "at": [
         "providence-day:governance.groups[0].entries[0].title",
         "charlotte-latin:governance.groups[0].entries[0].title",
+        "charlotte-christian:governance.groups[0].entries[0].title",
         "charlotte-country-day:governance.groups[0].entries[1].title"
       ]
     },
@@ -454,7 +464,8 @@
       "t": "Un organismo de acreditación para escuelas independientes del Sur (SAIS).",
       "of": "67a0023b",
       "at": [
-        "providence-day:governance.groups[0].entries[0].text"
+        "providence-day:governance.groups[0].entries[0].text",
+        "charlotte-christian:governance.groups[0].entries[0].text"
       ]
     },
     {
@@ -462,6 +473,7 @@
       "of": "256c3797",
       "at": [
         "providence-day:governance.groups[0].entries[1].title",
+        "charlotte-christian:governance.groups[0].entries[1].title",
         "charlotte-country-day:governance.groups[0].entries[0].title"
       ]
     },
@@ -567,6 +579,7 @@
       "at": [
         "providence-day:governance.groups[0].entries[8].title",
         "charlotte-latin:governance.groups[0].entries[4].title",
+        "charlotte-christian:governance.groups[0].entries[8].title",
         "charlotte-country-day:governance.groups[0].entries[6].title"
       ]
     },
@@ -604,6 +617,7 @@
       "at": [
         "providence-day:finances.cells[0].title",
         "charlotte-latin:finances.cells[4].title",
+        "charlotte-christian:finances.cells[0].title",
         "charlotte-country-day:finances.cells[0].title"
       ]
     },
@@ -611,7 +625,8 @@
       "t": "Un fondo dotado es dinero que la escuela invierte y del que retira una parte cada año. Este es su tamaño al 30 de junio de 2025, según la declaración de impuestos federal de la escuela (Form 990).",
       "of": "b32cb71e",
       "at": [
-        "providence-day:finances.cells[0].text"
+        "providence-day:finances.cells[0].text",
+        "charlotte-christian:finances.cells[0].text"
       ]
     },
     {
@@ -734,6 +749,7 @@
       "at": [
         "providence-day:history.groups[0].entries[0].title",
         "charlotte-latin:history.groups[0].entries[0].title",
+        "charlotte-christian:history.groups[0].entries[0].title",
         "charlotte-country-day:history.groups[0].entries[0].title"
       ]
     },
@@ -821,6 +837,7 @@
         "providence-day:history.groups[0].entries[6].title",
         "providence-day:history.groups[0].entries[13].title",
         "charlotte-latin:history.groups[0].entries[3].title",
+        "charlotte-christian:history.groups[0].entries[8].title",
         "charlotte-country-day:history.groups[0].entries[13].title",
         "charlotte-country-day:history.groups[0].entries[17].title"
       ]
@@ -934,7 +951,8 @@
       "t": "año de fundación",
       "of": "c035c459",
       "at": [
-        "charlotte-latin:stats[2].label"
+        "charlotte-latin:stats[2].label",
+        "charlotte-christian:stats[2].label"
       ]
     },
     {
@@ -1654,7 +1672,800 @@
       "t": "2026–27, desde junior kindergarten hasta el grado 12",
       "of": "94a7310f",
       "at": [
+        "charlotte-christian:stats[0].note",
         "charlotte-country-day:stats[0].note"
+      ]
+    },
+    {
+      "t": "retención",
+      "of": "26067391",
+      "at": [
+        "charlotte-christian:stats[1].label"
+      ]
+    },
+    {
+      "t": "la tasa de retención de la escuela en 2024–25",
+      "of": "76274fdf",
+      "at": [
+        "charlotte-christian:stats[1].note"
+      ]
+    },
+    {
+      "t": "abrió como Calvary Christian Day School",
+      "of": "00a627a7",
+      "at": [
+        "charlotte-christian:stats[2].note"
+      ]
+    },
+    {
+      "t": "estudiantes por clase",
+      "of": "2ceaf96e",
+      "at": [
+        "charlotte-christian:stats[3].label"
+      ]
+    },
+    {
+      "t": "el rango del tamaño de las clases, JK–12",
+      "of": "3667a5ff",
+      "at": [
+        "charlotte-christian:stats[3].note"
+      ]
+    },
+    {
+      "t": "Charlotte Christian inscribió a 1,334 estudiantes para 2026–27, desde junior kindergarten hasta el grado 12. La mayoría de las clases tienen de 18 a 24 estudiantes, y su tasa de retención fue del 95% en 2024–25.",
+      "of": "4c6c2d58",
+      "at": [
+        "charlotte-christian:size.headline"
+      ]
+    },
+    {
+      "t": "Inscripción total hasta el 31 de agosto de 2026, según el perfil 2026–27 de la escuela.",
+      "of": "2690360f",
+      "at": [
+        "charlotte-christian:size.cells[0].text"
+      ]
+    },
+    {
+      "t": "Estudiantes de los grados JK–4.",
+      "of": "597d120e",
+      "at": [
+        "charlotte-christian:size.cells[1].text"
+      ]
+    },
+    {
+      "t": "Estudiantes de los grados 5–8.",
+      "of": "f599bafa",
+      "at": [
+        "charlotte-christian:size.cells[2].text"
+      ]
+    },
+    {
+      "t": "Estudiantes de los grados 9–12.",
+      "of": "539773cb",
+      "at": [
+        "charlotte-christian:size.cells[3].text"
+      ]
+    },
+    {
+      "t": "La escuela no da una proporción de estudiantes por docente.",
+      "of": "b5a63446",
+      "at": [
+        "charlotte-christian:size.cells[4].text"
+      ]
+    },
+    {
+      "t": "Tamaño de las clases",
+      "of": "0953fee4",
+      "at": [
+        "charlotte-christian:size.cells[5].title"
+      ]
+    },
+    {
+      "t": "Estudiantes por clase, JK–12. Las clases AP y de honores de Upper School pueden tener solo cinco.",
+      "of": "794c1a43",
+      "at": [
+        "charlotte-christian:size.cells[5].text"
+      ]
+    },
+    {
+      "t": "JK–12",
+      "of": "12658e2c",
+      "at": [
+        "charlotte-christian:size.cells[6].value"
+      ]
+    },
+    {
+      "t": "Una escuela independiente, cristocéntrica, preparatoria para la universidad y no confesional.",
+      "of": "431797cf",
+      "at": [
+        "charlotte-christian:size.cells[6].text"
+      ]
+    },
+    {
+      "t": "50+ acres",
+      "of": "a2171fdf",
+      "at": [
+        "charlotte-christian:size.cells[7].value"
+      ]
+    },
+    {
+      "t": "Un solo campus en 7301 Sardis Road, en Charlotte.",
+      "of": "25e47ff1",
+      "at": [
+        "charlotte-christian:size.cells[7].text"
+      ]
+    },
+    {
+      "t": "Iglesias",
+      "of": "06e41b62",
+      "at": [
+        "charlotte-christian:size.cells[8].title"
+      ]
+    },
+    {
+      "t": "Las familias pertenecen a más de 130 iglesias cristianas distintas.",
+      "of": "00ccfc4c",
+      "at": [
+        "charlotte-christian:size.cells[8].text"
+      ]
+    },
+    {
+      "t": "Tasa de retención",
+      "of": "822e4d49",
+      "at": [
+        "charlotte-christian:size.cells[9].title"
+      ]
+    },
+    {
+      "t": "La tasa de retención de la escuela en 2024–25, según su informe anual. Fue del 94% en 2022–23 y del 96% en 2023–24.",
+      "of": "831f318f",
+      "at": [
+        "charlotte-christian:size.cells[9].text"
+      ]
+    },
+    {
+      "t": "Dos adultos en las clases de los más pequeños.",
+      "of": "8ea44014",
+      "at": [
+        "charlotte-christian:size.note.strong"
+      ]
+    },
+    {
+      "t": "Cada clase, desde JK hasta el grado 4, tiene un docente a tiempo completo y un asistente de docente.",
+      "of": "8228b0bd",
+      "at": [
+        "charlotte-christian:size.note.text"
+      ]
+    },
+    {
+      "t": "Charlotte Christian tiene más de 200 empleados. De sus docentes, el 56% tiene un posgrado o está estudiando uno, y los docentes se quedan en promedio 10 años. La escuela no dice cuántos de sus empleados enseñan.",
+      "of": "7406e1ed",
+      "at": [
+        "charlotte-christian:faculty.headline"
+      ]
+    },
+    {
+      "t": "Empleados",
+      "of": "367e6eb6",
+      "at": [
+        "charlotte-christian:faculty.cells[0].title"
+      ]
+    },
+    {
+      "t": "Docentes y personal en conjunto, según la página del director de la escuela (Head of School).",
+      "of": "eaa97075",
+      "at": [
+        "charlotte-christian:faculty.cells[0].text"
+      ]
+    },
+    {
+      "t": "Docentes",
+      "of": "02e37232",
+      "at": [
+        "charlotte-christian:faculty.cells[1].title"
+      ]
+    },
+    {
+      "t": "La escuela no dice cuántos de sus empleados enseñan.",
+      "of": "3a9e742f",
+      "at": [
+        "charlotte-christian:faculty.cells[1].text"
+      ]
+    },
+    {
+      "t": "Posgrados",
+      "of": "8779483a",
+      "at": [
+        "charlotte-christian:faculty.cells[2].title"
+      ]
+    },
+    {
+      "t": "Docentes que tienen o están estudiando una maestría o un Ph.D.",
+      "of": "05da1918",
+      "at": [
+        "charlotte-christian:faculty.cells[2].text"
+      ]
+    },
+    {
+      "t": "10 años",
+      "of": "4d44a35a",
+      "at": [
+        "charlotte-christian:faculty.cells[3].value"
+      ]
+    },
+    {
+      "t": "Permanencia promedio de los docentes, según las preguntas frecuentes de admisiones.",
+      "of": "88a27ba4",
+      "at": [
+        "charlotte-christian:faculty.cells[3].text"
+      ]
+    },
+    {
+      "t": "Apoyo a los docentes.",
+      "of": "80020014",
+      "at": [
+        "charlotte-christian:faculty.note.strong"
+      ]
+    },
+    {
+      "t": "La escuela incluye entre los beneficios de su personal la formación profesional, un programa de mentoría y ayuda para obtener un posgrado.",
+      "of": "c6788543",
+      "at": [
+        "charlotte-christian:faculty.note.text"
+      ]
+    },
+    {
+      "t": "La Southern Association of Independent Schools, la Southern Association of Colleges and Schools y el North Carolina Department of Public Instruction acreditan a Charlotte Christian. Barry Giller la dirige desde junio de 2010, y la gobierna una junta directiva (Board of Trustees).",
+      "of": "5f5e9c99",
+      "at": [
+        "charlotte-christian:governance.headline"
+      ]
+    },
+    {
+      "t": "Un organismo de acreditación regional (SACS), a través de su división Cognia. La escuela la obtuvo por primera vez en 1982.",
+      "of": "4f581300",
+      "at": [
+        "charlotte-christian:governance.groups[0].entries[1].text"
+      ]
+    },
+    {
+      "t": "North Carolina Department of Public Instruction",
+      "of": "e35a6177",
+      "at": [
+        "charlotte-christian:governance.groups[0].entries[2].title"
+      ]
+    },
+    {
+      "t": "La agencia de educación del estado (NCDPI) también acredita a la escuela.",
+      "of": "b18fa25d",
+      "at": [
+        "charlotte-christian:governance.groups[0].entries[2].text"
+      ]
+    },
+    {
+      "t": "Asociaciones",
+      "of": "68eb9c5d",
+      "at": [
+        "charlotte-christian:governance.groups[0].entries[3].title"
+      ]
+    },
+    {
+      "t": "CESA, que atiende a escuelas cristianas y evalúa el liderazgo, la parte académica y los programas de cada miembro; NCAIS; CAIS; y la NCISAA. También pertenece a NACCAP, SACAC y NACAC, tres grupos de admisión universitaria.",
+      "of": "6aa06091",
+      "at": [
+        "charlotte-christian:governance.groups[0].entries[3].text"
+      ]
+    },
+    {
+      "t": "Barry Giller, director de la escuela",
+      "of": "dbaa36ff",
+      "at": [
+        "charlotte-christian:governance.groups[0].entries[4].title"
+      ]
+    },
+    {
+      "t": "Director de la escuela (Head of School) desde junio de 2010. También es presidente de la North Carolina Independent Schools Athletic Association.",
+      "of": "1ca582de",
+      "at": [
+        "charlotte-christian:governance.groups[0].entries[4].text"
+      ]
+    },
+    {
+      "t": "Subdirectores de la escuela (Associate Heads of School)",
+      "of": "ac774139",
+      "at": [
+        "charlotte-christian:governance.groups[0].entries[5].title"
+      ]
+    },
+    {
+      "t": "Dr. Theresa Kasay y Shonn Brown.",
+      "of": "53a0fb6b",
+      "at": [
+        "charlotte-christian:governance.groups[0].entries[5].text"
+      ]
+    },
+    {
+      "t": "Directores de división",
+      "of": "324f7045",
+      "at": [
+        "charlotte-christian:governance.groups[0].entries[6].title"
+      ]
+    },
+    {
+      "t": "Brandon Henderson dirige Lower School, Danielle Record dirige Middle School y Dr. Phil Masters dirige Upper School.",
+      "of": "5249a537",
+      "at": [
+        "charlotte-christian:governance.groups[0].entries[6].text"
+      ]
+    },
+    {
+      "t": "Junta directiva",
+      "of": "0a77d3d5",
+      "at": [
+        "charlotte-christian:governance.groups[0].entries[7].title"
+      ]
+    },
+    {
+      "t": "Mark Collins preside la junta, con Clint Maddox como presidente electo, Pier Scott como capellán, Robert McLean como tesorero y Leslie Kincheloe en la secretaría. La escuela publica el nombre de cada miembro de la junta. La junta se reúne siete veces al año y contrata al director de la escuela. La escuela es independiente y no confesional.",
+      "of": "b3fb0245",
+      "at": [
+        "charlotte-christian:governance.groups[0].entries[7].text"
+      ]
+    },
+    {
+      "t": "“Charlotte Christian School es una escuela cristocéntrica y preparatoria para la universidad, que prepara y forma a los estudiantes para integrar con eficacia la verdad bíblica y el aprendizaje en su vida diaria y para influir en la cultura para Cristo”.",
+      "of": "aed901a1",
+      "at": [
+        "charlotte-christian:governance.groups[0].entries[8].text"
+      ]
+    },
+    {
+      "t": "El Master Campus Plan (plan maestro del campus)",
+      "of": "b2c315c2",
+      "at": [
+        "charlotte-christian:governance.groups[0].entries[9].title"
+      ]
+    },
+    {
+      "t": "Añade instalaciones deportivas al aire libre, un nuevo centro deportivo y nuevos edificios de Middle School y Upper School. El centro deportivo es su último edificio.",
+      "of": "0f4c6297",
+      "at": [
+        "charlotte-christian:governance.groups[0].entries[9].text"
+      ]
+    },
+    {
+      "t": "El informe anual de Charlotte Christian sitúa su patrimonio neto en $63.6 millones al 30 de junio de 2025. Su declaración de impuestos federal sitúa el fondo dotado (endowment) en $1,217,140. La matrícula aportó el 92.1% de los ingresos operativos de 2024–25.",
+      "of": "a7695dcb",
+      "at": [
+        "charlotte-christian:finances.headline"
+      ]
+    },
+    {
+      "t": "Patrimonio neto",
+      "of": "1c1e4da1",
+      "at": [
+        "charlotte-christian:finances.cells[1].title"
+      ]
+    },
+    {
+      "t": "$63.6 millones",
+      "of": "1ba2e86c",
+      "at": [
+        "charlotte-christian:finances.cells[1].value"
+      ]
+    },
+    {
+      "t": "Lo que la escuela posee menos lo que debe, al 30 de junio de 2025, según su informe anual. Era de $43.1 millones en 2022–23.",
+      "of": "c456fc01",
+      "at": [
+        "charlotte-christian:finances.cells[1].text"
+      ]
+    },
+    {
+      "t": "Parte de los ingresos que aporta la matrícula",
+      "of": "25cbc7e1",
+      "at": [
+        "charlotte-christian:finances.cells[2].title"
+      ]
+    },
+    {
+      "t": "La parte de los ingresos operativos de 2024–25 que aporta la matrícula neta, según el informe anual.",
+      "of": "4592f6db",
+      "at": [
+        "charlotte-christian:finances.cells[2].text"
+      ]
+    },
+    {
+      "t": "Parte de los ingresos que aportan las donaciones",
+      "of": "934325e9",
+      "at": [
+        "charlotte-christian:finances.cells[3].title"
+      ]
+    },
+    {
+      "t": "La parte de los ingresos operativos de 2024–25 que aportan las donaciones.",
+      "of": "8ec804fc",
+      "at": [
+        "charlotte-christian:finances.cells[3].text"
+      ]
+    },
+    {
+      "t": "Salarios y beneficios",
+      "of": "d1939632",
+      "at": [
+        "charlotte-christian:finances.cells[4].title"
+      ]
+    },
+    {
+      "t": "Su parte del gasto operativo de 2024–25. Los edificios y las operaciones se llevaron el 24.4%.",
+      "of": "d099e9e0",
+      "at": [
+        "charlotte-christian:finances.cells[4].text"
+      ]
+    },
+    {
+      "t": "Annual Fund (fondo anual), 2024–25",
+      "of": "f6b0b75f",
+      "at": [
+        "charlotte-christian:finances.cells[5].title"
+      ]
+    },
+    {
+      "t": "Donaciones al fondo de cada año para las necesidades diarias, según el informe anual.",
+      "of": "9e0d611c",
+      "at": [
+        "charlotte-christian:finances.cells[5].text"
+      ]
+    },
+    {
+      "t": "Meta del Annual Fund",
+      "of": "bce23ee8",
+      "at": [
+        "charlotte-christian:finances.cells[6].title"
+      ]
+    },
+    {
+      "t": "La meta de la escuela para el Annual Fund de este año.",
+      "of": "ea8d877b",
+      "at": [
+        "charlotte-christian:finances.cells[6].text"
+      ]
+    },
+    {
+      "t": "Donaciones de capital, 2024–25",
+      "of": "ca10d1cc",
+      "at": [
+        "charlotte-christian:finances.cells[7].title"
+      ]
+    },
+    {
+      "t": "Donaciones para edificios y proyectos del campus, según el informe anual.",
+      "of": "98ff4b34",
+      "at": [
+        "charlotte-christian:finances.cells[7].text"
+      ]
+    },
+    {
+      "t": "Giving Day (día de donaciones)",
+      "of": "5c2046d5",
+      "at": [
+        "charlotte-christian:finances.cells[8].title"
+      ]
+    },
+    {
+      "t": "Recaudado de 181 donantes el 11 de marzo de 2025, para un aula adicional de Lower School, una sala de trabajo renovada y un nuevo depósito de libros. Siete Giving Days han recaudado cerca de $500,000.",
+      "of": "c6fc34da",
+      "at": [
+        "charlotte-christian:finances.cells[8].text"
+      ]
+    },
+    {
+      "t": "Una firma externa audita las finanzas de la escuela cada año e informa a la junta directiva.",
+      "of": "7830d16f",
+      "at": [
+        "charlotte-christian:finances.note.text"
+      ]
+    },
+    {
+      "t": "Charlotte Christian abrió en 1950 como Calvary Christian Day School, se mudó a Sardis Road en 1972 y adoptó su nombre actual en 1976. Los nuevos edificios de Middle School y Upper School abrieron en 2022 y 2023.",
+      "of": "6751124d",
+      "at": [
+        "charlotte-christian:history.headline"
+      ]
+    },
+    {
+      "t": "Calvary Christian Day School abre, desde kindergarten hasta el grado 6.",
+      "of": "bfd53482",
+      "at": [
+        "charlotte-christian:history.groups[0].entries[0].text"
+      ]
+    },
+    {
+      "t": "Se funda Christian High School",
+      "of": "e2c98c7d",
+      "at": [
+        "charlotte-christian:history.groups[0].entries[1].title"
+      ]
+    },
+    {
+      "t": "Un grupo de empresarios locales organiza una escuela secundaria cristiana.",
+      "of": "d727dadf",
+      "at": [
+        "charlotte-christian:history.groups[0].entries[1].text"
+      ]
+    },
+    {
+      "t": "La primera promoción",
+      "of": "e8a70bbc",
+      "at": [
+        "charlotte-christian:history.groups[0].entries[2].title",
+        "charlotte-country-day:history.groups[0].entries[4].title"
+      ]
+    },
+    {
+      "t": "Christian High School gradúa a su primera promoción, siete estudiantes de último año.",
+      "of": "3ef8ff98",
+      "at": [
+        "charlotte-christian:history.groups[0].entries[2].text"
+      ]
+    },
+    {
+      "t": "Las dos escuelas se fusionan",
+      "of": "bbd49b27",
+      "at": [
+        "charlotte-christian:history.groups[0].entries[3].title"
+      ]
+    },
+    {
+      "t": "Pasan a ser Christian School Association of Charlotte, Inc., una sola escuela desde kindergarten hasta el grado 12.",
+      "of": "a6009068",
+      "at": [
+        "charlotte-christian:history.groups[0].entries[3].text"
+      ]
+    },
+    {
+      "t": "La mudanza a Sardis Road",
+      "of": "a4180506",
+      "at": [
+        "charlotte-christian:history.groups[0].entries[4].title"
+      ]
+    },
+    {
+      "t": "La escuela se muda a su campus actual.",
+      "of": "7ba91b47",
+      "at": [
+        "charlotte-christian:history.groups[0].entries[4].text"
+      ]
+    },
+    {
+      "t": "Un nuevo nombre",
+      "of": "e926f885",
+      "at": [
+        "charlotte-christian:history.groups[0].entries[5].title"
+      ]
+    },
+    {
+      "t": "La escuela pasa a llamarse Charlotte Christian School.",
+      "of": "e09311c7",
+      "at": [
+        "charlotte-christian:history.groups[0].entries[5].text"
+      ]
+    },
+    {
+      "t": "Acreditación de SACS",
+      "of": "cbc6f619",
+      "at": [
+        "charlotte-christian:history.groups[0].entries[6].title"
+      ]
+    },
+    {
+      "t": "La escuela obtiene la acreditación de la Southern Association of Colleges and Schools.",
+      "of": "c6e0a040",
+      "at": [
+        "charlotte-christian:history.groups[0].entries[6].text"
+      ]
+    },
+    {
+      "t": "El Early Education Building (edificio de educación temprana)",
+      "of": "b9170d6f",
+      "at": [
+        "charlotte-christian:history.groups[0].entries[7].title"
+      ]
+    },
+    {
+      "t": "Abre un edificio para los estudiantes más pequeños.",
+      "of": "9878f62d",
+      "at": [
+        "charlotte-christian:history.groups[0].entries[7].text"
+      ]
+    },
+    {
+      "t": "Barry Giller se convierte en director de la escuela en junio.",
+      "of": "8b21c516",
+      "at": [
+        "charlotte-christian:history.groups[0].entries[8].text"
+      ]
+    },
+    {
+      "t": "Warner Field House y el Guy Gym",
+      "of": "3a0e66e4",
+      "at": [
+        "charlotte-christian:history.groups[0].entries[9].title"
+      ]
+    },
+    {
+      "t": "En mayo empiezan las obras de un pabellón deportivo de 7,800 pies cuadrados y de un gimnasio más grande.",
+      "of": "4c68a6b4",
+      "at": [
+        "charlotte-christian:history.groups[0].entries[9].text"
+      ]
+    },
+    {
+      "t": "Comedor con todo incluido",
+      "of": "fe1d2dc4",
+      "at": [
+        "charlotte-christian:history.groups[0].entries[10].title"
+      ]
+    },
+    {
+      "t": "El almuerzo de todos los estudiantes pasa a estar incluido en la matrícula.",
+      "of": "653a9d8e",
+      "at": [
+        "charlotte-christian:history.groups[0].entries[10].text"
+      ]
+    },
+    {
+      "t": "El Hendrick Center for Arts and Science",
+      "of": "93bd9bcd",
+      "at": [
+        "charlotte-christian:history.groups[0].entries[11].title"
+      ]
+    },
+    {
+      "t": "Abre para el año escolar 2014–15.",
+      "of": "4c757cb4",
+      "at": [
+        "charlotte-christian:history.groups[0].entries[11].text"
+      ]
+    },
+    {
+      "t": "Un nuevo centro de medios, campo y pista",
+      "of": "1ecc69b7",
+      "at": [
+        "charlotte-christian:history.groups[0].entries[12].title"
+      ]
+    },
+    {
+      "t": "Abre el renovado Bryte Little Efird Media Center, y se reconstruyen el campo deportivo y la pista.",
+      "of": "b53d8219",
+      "at": [
+        "charlotte-christian:history.groups[0].entries[12].text"
+      ]
+    },
+    {
+      "t": "El Center for Worship and Performing Arts",
+      "of": "b000f9b6",
+      "at": [
+        "charlotte-christian:history.groups[0].entries[13].title"
+      ]
+    },
+    {
+      "t": "Abre en otoño como la Fase 1 del Master Campus Plan.",
+      "of": "de66cf36",
+      "at": [
+        "charlotte-christian:history.groups[0].entries[13].text"
+      ]
+    },
+    {
+      "t": "El Middle School Building (edificio de Middle School)",
+      "of": "1c274d25",
+      "at": [
+        "charlotte-christian:history.groups[0].entries[14].title"
+      ]
+    },
+    {
+      "t": "Abre en agosto y duplica el espacio de Middle School.",
+      "of": "94a1cdd2",
+      "at": [
+        "charlotte-christian:history.groups[0].entries[14].text"
+      ]
+    },
+    {
+      "t": "Un nuevo complejo deportivo",
+      "of": "92ec9cae",
+      "at": [
+        "charlotte-christian:history.groups[0].entries[15].title"
+      ]
+    },
+    {
+      "t": "En noviembre, la Fase 2 del Master Campus Plan abre el Harvick Field House, el Guy Field y ocho canchas de tenis.",
+      "of": "d656ac41",
+      "at": [
+        "charlotte-christian:history.groups[0].entries[15].text"
+      ]
+    },
+    {
+      "t": "Apple Distinguished School",
+      "of": "89feb901",
+      "at": [
+        "charlotte-christian:history.groups[0].entries[16].title"
+      ]
+    },
+    {
+      "t": "Apple reconoce a la escuela por cómo usa los productos de Apple en la enseñanza.",
+      "of": "d2ba546b",
+      "at": [
+        "charlotte-christian:history.groups[0].entries[16].text"
+      ]
+    },
+    {
+      "t": "El Upper School Building (edificio de Upper School)",
+      "of": "6ced3acc",
+      "at": [
+        "charlotte-christian:history.groups[0].entries[17].title"
+      ]
+    },
+    {
+      "t": "Abre en agosto, con 15 aulas y cuatro laboratorios de ciencias.",
+      "of": "32aee666",
+      "at": [
+        "charlotte-christian:history.groups[0].entries[17].text"
+      ]
+    },
+    {
+      "t": "Un comedor renovado",
+      "of": "8765d5bc",
+      "at": [
+        "charlotte-christian:history.groups[0].entries[18].title"
+      ]
+    },
+    {
+      "t": "Abre en agosto, con la cafetería Campus Cup.",
+      "of": "1eb43ecf",
+      "at": [
+        "charlotte-christian:history.groups[0].entries[18].text"
+      ]
+    },
+    {
+      "t": "El Efird Administration Building (edificio de administración)",
+      "of": "9c8d6d82",
+      "at": [
+        "charlotte-christian:history.groups[0].entries[19].title"
+      ]
+    },
+    {
+      "t": "Su tercer piso renovado abre en agosto.",
+      "of": "350bbd1f",
+      "at": [
+        "charlotte-christian:history.groups[0].entries[19].text"
+      ]
+    },
+    {
+      "t": "El 75.º año",
+      "of": "2bc476d1",
+      "at": [
+        "charlotte-christian:history.groups[0].entries[20].title"
+      ]
+    },
+    {
+      "t": "La escuela comienza su 75.º año con la mayor inscripción de su historia, más de 1,300 estudiantes.",
+      "of": "55a108a1",
+      "at": [
+        "charlotte-christian:history.groups[0].entries[20].text"
+      ]
+    },
+    {
+      "t": "El Saleh Athletic Center",
+      "of": "05495b68",
+      "at": [
+        "charlotte-christian:history.groups[0].entries[21].title"
+      ]
+    },
+    {
+      "t": "El último edificio del Master Campus Plan debe abrir en enero de 2027, con un gimnasio para todos los eventos y capillas de la escuela.",
+      "of": "69613035",
+      "at": [
+        "charlotte-christian:history.groups[0].entries[21].text"
       ]
     },
     {
@@ -2126,13 +2937,6 @@
       "of": "d5c5b0da",
       "at": [
         "charlotte-country-day:history.groups[0].entries[3].text"
-      ]
-    },
-    {
-      "t": "La primera promoción",
-      "of": "e8a70bbc",
-      "at": [
-        "charlotte-country-day:history.groups[0].entries[4].title"
       ]
     },
     {

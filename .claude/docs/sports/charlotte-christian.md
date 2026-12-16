@@ -1,5 +1,5 @@
 # Charlotte Christian School — Sports
-> Distilled from 20 source document(s) in `source-material/sports/charlotte-christian/`. Auto-extracted full text, lightly cleaned. Rebuilt 2026-12-07.
+> Distilled from 20 source document(s) in `source-material/sports/charlotte-christian/`. Auto-extracted full text, lightly cleaned. Rebuilt 2026-12-16.
 **Documents:** 247Sports Recruiting Rankings, Awards and Honors, Championships, Coaches, Pedigree and Continuity, College Commitments 2024-2026, College Commitments Class of 2027, D1 Matriculation, Facilities and Infrastructure, NIL Landscape, National Profile, Podcast Episode 33 Saleh Athletic Center, Power 4 Offers, Professional Athletes, Redesign Research 2026, Sports Medicine and Performance, Sports Offered, Top 100 Recruiting Rankings, Varsity Roster Cross-Reference 2026, Wells Fargo Cup Standings 2020-2026, Win-Loss Records
 
 
@@ -1223,6 +1223,22 @@ groundbreaking, and **two confirmed Gatorade POY winners**.
 
 The school says "42 team state crowns in seven different sports". The years it lists beneath that sentence total 46, as the table below shows.
 
+**Re-read 2026-12-16 (plan `addschoolglancecc`), in Claude in Chrome.** The live Knights
+Accolades page (https://www.charlottechristian.com/athletics/knights-accolades) still reads:
+"The school has compiled 42 team state crowns in seven different sports. … Below is a complete
+list of state championship teams", and its list still totals **46**: Baseball (Boys) 1991,
+1999, 2000, 2002, 2003, 2004, 2005, 2006, 2007, 2009, 2012, 2013, 2014, 2015, 2019, 2021, 2022,
+2026 (18) · Basketball Boys 1992, 1997, 2001; Girls 2000, 2002, 2003, 2004 (7) · Cross Country
+Girls 1990, 1991, 1993 (3) · Dance Girls 2015, 2016 (2) · Football Boys 1992, 2008, 2012, 2013,
+2014, 2017, 2018, 2019, 2020 (9) · Softball Girls 2021, 2022, 2025 (3) · Track and Field Boys
+2001, 2025; Girls 2001, 2002 (4). A third school figure is on Mission & History
+(https://www.charlottechristian.com/about/mission-history): "has earned 44 team state athletic
+championships". So the school states 42 and 44, and itemizes 46. The list includes the 2025
+softball and track titles and the 2026 baseball title, so it is the most recently updated of
+the three. Neither sentence matches the list, and adding those three titles to either does
+not reach 46 (45 and 47), so their counts are not just a missed update. Recommendation in
+plan `addschoolglancecc`: print the school's itemized 46, attributed to its list.
+
 | Sport | Titles | Most recent |
 |---|---|---|
 | Baseball | **18** | **2026** |
@@ -2070,6 +2086,7 @@ Compiled June 17, 2026. Sources cited inline and listed at end of each document.
 - https://sports.yahoo.com/national-signing-day-where-charlotte-111500448.html
 - https://www.charlottechristian.com/about/leadership
 - https://www.charlottechristian.com/about/master-campus-plan
+- https://www.charlottechristian.com/about/mission-history
 - https://www.charlottechristian.com/academics/upper-school
 - https://www.charlottechristian.com/athletics/athletic-facilities
 - https://www.charlottechristian.com/athletics/athletic-performance

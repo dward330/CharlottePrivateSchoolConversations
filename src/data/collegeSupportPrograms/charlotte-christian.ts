@@ -621,17 +621,23 @@ export const charlotteChristian: CollegeSupportProgram = {
     colleges,
     collegesTotal: '249 institutions · **bold** = a Class of 2025 or 2026 graduate enrolled',
     scholarships: [
-      'Over $3M in academic scholarships offered · Class of 2026',
+      '$3,164,588 in college and university scholarships · Class of 2026',
       '$6.4M scholarships · Class of 2025',
       '$13,875,968 across the Classes of 2023–25',
       'SMU Hunt Leadership Scholars Program',
       '~90 individually named awards published',
       'Athletic awards at Florida State, Wake Forest, Kentucky',
     ],
-    flags: [],
+    flags: [
+      {
+        kind: 'verify',
+        text: 'Class of 2026 scholarships: Celebrating Seniors 2026 says $3,164,588 (through 5/18/26); the Upper School page “more than $3 million”; the profile “Over $3 million”. The admissions FAQ says “more than $6.4 million”, which is the Class of 2025 total with the year changed (re-read 2026-12-16).',
+      },
+    ],
     sources: [
       { label: '2026–27 Academic & Student Profile (the 2024–26 acceptance list, Class of 2026 enrollment, matriculation split, scholarships)', url: PROFILE_2627 },
       { label: 'College & Career Planning brochure (the 2023–25 acceptance list, Class of 2025 enrollment, Classes of 2023–25 scholarship total, Christian-college share)', url: CCS },
+      { label: 'Celebrating Seniors 2026 (PDF; the Class of 2026 scholarship total, through 5/18/26)', url: 'https://resources.finalsite.net/images/v1780683834/charlotte/rq9d9rffc8nnpwdia6gn/CelebratingSeniors2026.pdf' },
       { label: 'U.S. News 2027 rankings (tier scoring)', url: 'https://www.usnews.com/best-colleges/rankings/national-universities' },
     ],
   },

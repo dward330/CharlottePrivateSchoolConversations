@@ -10,6 +10,7 @@
       "at": [
         "providence-day:stats[0].label",
         "charlotte-latin:stats[0].label",
+        "charlotte-christian:stats[0].label",
         "charlotte-country-day:stats[0].label"
       ],
       "t": "ভর্তি হওয়া শিক্ষার্থী"
@@ -87,6 +88,7 @@
       "at": [
         "providence-day:size.cells[0].title",
         "charlotte-latin:size.cells[0].title",
+        "charlotte-christian:size.cells[0].title",
         "charlotte-country-day:size.cells[0].title"
       ],
       "t": "ভর্তি হওয়া শিক্ষার্থী"
@@ -103,7 +105,8 @@
       "text": "Lower School students",
       "of": "86fca4b2",
       "at": [
-        "providence-day:size.cells[1].title"
+        "providence-day:size.cells[1].title",
+        "charlotte-christian:size.cells[1].title"
       ],
       "t": "Lower School-এর শিক্ষার্থী"
     },
@@ -119,7 +122,8 @@
       "text": "Middle School students",
       "of": "edc51b4c",
       "at": [
-        "providence-day:size.cells[2].title"
+        "providence-day:size.cells[2].title",
+        "charlotte-christian:size.cells[2].title"
       ],
       "t": "Middle School-এর শিক্ষার্থী"
     },
@@ -137,6 +141,7 @@
       "at": [
         "providence-day:size.cells[3].title",
         "charlotte-latin:size.cells[1].title",
+        "charlotte-christian:size.cells[3].title",
         "charlotte-country-day:size.cells[1].title"
       ],
       "t": "Upper School-এর শিক্ষার্থী"
@@ -154,7 +159,8 @@
       "of": "75982a90",
       "at": [
         "providence-day:size.cells[4].title",
-        "charlotte-latin:size.cells[3].title"
+        "charlotte-latin:size.cells[3].title",
+        "charlotte-christian:size.cells[4].title"
       ],
       "t": "প্রতি শিক্ষকের বিপরীতে শিক্ষার্থী"
     },
@@ -203,7 +209,8 @@
       "of": "f6b3267e",
       "at": [
         "providence-day:size.cells[7].title",
-        "charlotte-latin:size.cells[5].title"
+        "charlotte-latin:size.cells[5].title",
+        "charlotte-christian:size.cells[6].title"
       ],
       "t": "যে গ্রেডগুলো আছে"
     },
@@ -229,7 +236,8 @@
       "of": "d83f45a0",
       "at": [
         "providence-day:size.cells[8].title",
-        "charlotte-latin:size.cells[6].title"
+        "charlotte-latin:size.cells[6].title",
+        "charlotte-christian:size.cells[7].title"
       ],
       "t": "ক্যাম্পাস"
     },
@@ -466,6 +474,7 @@
       "at": [
         "providence-day:faculty.cells[8].title",
         "charlotte-latin:faculty.cells[5].title",
+        "charlotte-christian:faculty.cells[3].title",
         "charlotte-country-day:faculty.cells[6].title"
       ],
       "t": "শিক্ষকেরা কত বছর থাকেন"
@@ -508,6 +517,7 @@
       "at": [
         "providence-day:governance.groups[0].entries[0].title",
         "charlotte-latin:governance.groups[0].entries[0].title",
+        "charlotte-christian:governance.groups[0].entries[0].title",
         "charlotte-country-day:governance.groups[0].entries[1].title"
       ],
       "t": "Southern Association of Independent Schools"
@@ -516,7 +526,8 @@
       "text": "An accrediting body for independent schools in the South (SAIS).",
       "of": "67a0023b",
       "at": [
-        "providence-day:governance.groups[0].entries[0].text"
+        "providence-day:governance.groups[0].entries[0].text",
+        "charlotte-christian:governance.groups[0].entries[0].text"
       ],
       "t": "দক্ষিণাঞ্চলের স্বাধীন স্কুলগুলোর একটি স্বীকৃতিদাতা সংস্থা (SAIS)।"
     },
@@ -525,6 +536,7 @@
       "of": "256c3797",
       "at": [
         "providence-day:governance.groups[0].entries[1].title",
+        "charlotte-christian:governance.groups[0].entries[1].title",
         "charlotte-country-day:governance.groups[0].entries[0].title"
       ],
       "t": "Southern Association of Colleges and Schools"
@@ -644,6 +656,7 @@
       "at": [
         "providence-day:governance.groups[0].entries[8].title",
         "charlotte-latin:governance.groups[0].entries[4].title",
+        "charlotte-christian:governance.groups[0].entries[8].title",
         "charlotte-country-day:governance.groups[0].entries[6].title"
       ],
       "t": "স্কুলের লক্ষ্য"
@@ -686,6 +699,7 @@
       "at": [
         "providence-day:finances.cells[0].title",
         "charlotte-latin:finances.cells[4].title",
+        "charlotte-christian:finances.cells[0].title",
         "charlotte-country-day:finances.cells[0].title"
       ],
       "t": "এনডাওমেন্ট"
@@ -694,7 +708,8 @@
       "text": "An endowment is money the school invests and draws on each year. This is its size on June 30, 2025, from the school’s federal tax filing (Form 990).",
       "of": "b32cb71e",
       "at": [
-        "providence-day:finances.cells[0].text"
+        "providence-day:finances.cells[0].text",
+        "charlotte-christian:finances.cells[0].text"
       ],
       "t": "এনডাওমেন্ট হলো এমন টাকা, যা স্কুল বিনিয়োগ করে এবং প্রতি বছর সেখান থেকে খরচ করে। এটি 30 জুন 2025-এ এর আকার, স্কুলের ফেডারেল কর-বিবরণী (Form 990) থেকে।"
     },
@@ -834,6 +849,7 @@
       "at": [
         "providence-day:history.groups[0].entries[0].title",
         "charlotte-latin:history.groups[0].entries[0].title",
+        "charlotte-christian:history.groups[0].entries[0].title",
         "charlotte-country-day:history.groups[0].entries[0].title"
       ],
       "t": "স্কুল চালু হয়"
@@ -933,6 +949,7 @@
         "providence-day:history.groups[0].entries[6].title",
         "providence-day:history.groups[0].entries[13].title",
         "charlotte-latin:history.groups[0].entries[3].title",
+        "charlotte-christian:history.groups[0].entries[8].title",
         "charlotte-country-day:history.groups[0].entries[13].title",
         "charlotte-country-day:history.groups[0].entries[17].title"
       ],
@@ -1062,7 +1079,8 @@
       "text": "year founded",
       "of": "c035c459",
       "at": [
-        "charlotte-latin:stats[2].label"
+        "charlotte-latin:stats[2].label",
+        "charlotte-christian:stats[2].label"
       ],
       "t": "প্রতিষ্ঠার বছর"
     },
@@ -1884,9 +1902,915 @@
       "text": "2026–27, junior kindergarten through grade 12",
       "of": "94a7310f",
       "at": [
+        "charlotte-christian:stats[0].note",
         "charlotte-country-day:stats[0].note"
       ],
       "t": "2026–27, Junior Kindergarten থেকে গ্রেড 12 পর্যন্ত"
+    },
+    {
+      "text": "retention",
+      "of": "26067391",
+      "at": [
+        "charlotte-christian:stats[1].label"
+      ],
+      "t": "ধরে রাখার হার"
+    },
+    {
+      "text": "the school’s retention rate for 2024–25",
+      "of": "76274fdf",
+      "at": [
+        "charlotte-christian:stats[1].note"
+      ],
+      "t": "2024–25-এ স্কুলের শিক্ষার্থী ধরে রাখার হার"
+    },
+    {
+      "text": "opened as Calvary Christian Day School",
+      "of": "00a627a7",
+      "at": [
+        "charlotte-christian:stats[2].note"
+      ],
+      "t": "Calvary Christian Day School নামে চালু হয়"
+    },
+    {
+      "text": "students per class",
+      "of": "2ceaf96e",
+      "at": [
+        "charlotte-christian:stats[3].label"
+      ],
+      "t": "প্রতি ক্লাসে শিক্ষার্থী"
+    },
+    {
+      "text": "the range of class sizes, JK–12",
+      "of": "3667a5ff",
+      "at": [
+        "charlotte-christian:stats[3].note"
+      ],
+      "t": "ক্লাসের আকারের পরিসর, JK–12"
+    },
+    {
+      "text": "Charlotte Christian enrolled 1,334 students for 2026–27, from junior kindergarten through grade 12. Most classes have 18 to 24 students, and its retention rate was 95% in 2024–25.",
+      "of": "4c6c2d58",
+      "at": [
+        "charlotte-christian:size.headline"
+      ],
+      "t": "2026–27-এ Charlotte Christian-এ Junior Kindergarten থেকে গ্রেড 12 পর্যন্ত 1,334 জন শিক্ষার্থী ভর্তি হয়েছে। বেশির ভাগ ক্লাসে 18 থেকে 24 জন শিক্ষার্থী থাকে, আর 2024–25-এ স্কুলের শিক্ষার্থী ধরে রাখার হার ছিল 95%।"
+    },
+    {
+      "text": "Total enrollment through Aug. 31, 2026, from the school’s 2026–27 profile.",
+      "of": "2690360f",
+      "at": [
+        "charlotte-christian:size.cells[0].text"
+      ],
+      "t": "31 আগস্ট 2026 পর্যন্ত মোট ভর্তি, স্কুলের 2026–27 প্রোফাইল থেকে।"
+    },
+    {
+      "text": "Students in grades JK–4.",
+      "of": "597d120e",
+      "at": [
+        "charlotte-christian:size.cells[1].text"
+      ],
+      "t": "গ্রেড JK–4-এর শিক্ষার্থী।"
+    },
+    {
+      "text": "Students in grades 5–8.",
+      "of": "f599bafa",
+      "at": [
+        "charlotte-christian:size.cells[2].text"
+      ],
+      "t": "গ্রেড 5–8-এর শিক্ষার্থী।"
+    },
+    {
+      "text": "Students in grades 9–12.",
+      "of": "539773cb",
+      "at": [
+        "charlotte-christian:size.cells[3].text"
+      ],
+      "t": "গ্রেড 9–12-এর শিক্ষার্থী।"
+    },
+    {
+      "text": "The school gives no student-to-teacher ratio.",
+      "of": "b5a63446",
+      "at": [
+        "charlotte-christian:size.cells[4].text"
+      ],
+      "t": "শিক্ষার্থী-শিক্ষক অনুপাত স্কুল দেয় না।"
+    },
+    {
+      "text": "Class size",
+      "of": "0953fee4",
+      "at": [
+        "charlotte-christian:size.cells[5].title"
+      ],
+      "t": "ক্লাসের আকার"
+    },
+    {
+      "text": "Students per class, JK–12. Upper School AP and honors classes may have as few as five.",
+      "of": "794c1a43",
+      "at": [
+        "charlotte-christian:size.cells[5].text"
+      ],
+      "t": "প্রতি ক্লাসে শিক্ষার্থী, JK–12। Upper School-এর AP ও অনার্স ক্লাসে শিক্ষার্থী মাত্র পাঁচজনও হতে পারে।"
+    },
+    {
+      "text": "JK–12",
+      "of": "12658e2c",
+      "at": [
+        "charlotte-christian:size.cells[6].value"
+      ],
+      "t": "JK–12"
+    },
+    {
+      "text": "A Christ-centered, college-prep, independent, non-denominational school.",
+      "of": "431797cf",
+      "at": [
+        "charlotte-christian:size.cells[6].text"
+      ],
+      "t": "একটি খ্রিস্টকেন্দ্রিক, কলেজ-প্রস্তুতিমূলক, স্বাধীন স্কুল, যা কোনো নির্দিষ্ট খ্রিস্টীয় সম্প্রদায়ের (ডিনোমিনেশন) অধীন নয়।"
+    },
+    {
+      "text": "50+ acres",
+      "of": "a2171fdf",
+      "at": [
+        "charlotte-christian:size.cells[7].value"
+      ],
+      "t": "50+ একর"
+    },
+    {
+      "text": "One campus at 7301 Sardis Road in Charlotte.",
+      "of": "25e47ff1",
+      "at": [
+        "charlotte-christian:size.cells[7].text"
+      ],
+      "t": "Charlotte-এ একটিই ক্যাম্পাস, 7301 Sardis Road-এ।"
+    },
+    {
+      "text": "Churches",
+      "of": "06e41b62",
+      "at": [
+        "charlotte-christian:size.cells[8].title"
+      ],
+      "t": "চার্চ"
+    },
+    {
+      "text": "Families belong to more than 130 different Christian churches.",
+      "of": "00ccfc4c",
+      "at": [
+        "charlotte-christian:size.cells[8].text"
+      ],
+      "t": "পরিবারগুলো 130টিরও বেশি ভিন্ন ভিন্ন খ্রিস্টান চার্চের সদস্য।"
+    },
+    {
+      "text": "Retention rate",
+      "of": "822e4d49",
+      "at": [
+        "charlotte-christian:size.cells[9].title"
+      ],
+      "t": "শিক্ষার্থী ধরে রাখার হার"
+    },
+    {
+      "text": "The school’s retention rate for 2024–25, from its annual report. It was 94% in 2022–23 and 96% in 2023–24.",
+      "of": "831f318f",
+      "at": [
+        "charlotte-christian:size.cells[9].text"
+      ],
+      "t": "2024–25-এ স্কুলের শিক্ষার্থী ধরে রাখার হার, স্কুলের বার্ষিক প্রতিবেদন থেকে। 2022–23-এ এটি ছিল 94% এবং 2023–24-এ 96%।"
+    },
+    {
+      "text": "Two adults in the youngest classes.",
+      "of": "8ea44014",
+      "at": [
+        "charlotte-christian:size.note.strong"
+      ],
+      "t": "সবচেয়ে ছোটদের ক্লাসে দুজন প্রাপ্তবয়স্ক।"
+    },
+    {
+      "text": "Every JK through grade 4 class has a full-time teacher and a teacher’s assistant.",
+      "of": "8228b0bd",
+      "at": [
+        "charlotte-christian:size.note.text"
+      ],
+      "t": "JK থেকে গ্রেড 4 পর্যন্ত প্রতিটি ক্লাসে একজন পূর্ণকালীন শিক্ষক ও একজন শিক্ষক-সহকারী আছেন।"
+    },
+    {
+      "text": "Charlotte Christian has more than 200 employees. Of its faculty, 56% have or are working toward an advanced degree, and teachers stay an average of 10 years. The school does not say how many of its employees teach.",
+      "of": "7406e1ed",
+      "at": [
+        "charlotte-christian:faculty.headline"
+      ],
+      "t": "Charlotte Christian-এ 200-এর বেশি কর্মী আছেন। এর শিক্ষকদের 56%-এর উচ্চতর ডিগ্রি আছে বা তাঁরা উচ্চতর ডিগ্রির জন্য পড়ছেন, আর শিক্ষকেরা গড়ে 10 বছর থাকেন। কর্মীদের মধ্যে কতজন পড়ান, স্কুল তা বলে না।"
+    },
+    {
+      "text": "Employees",
+      "of": "367e6eb6",
+      "at": [
+        "charlotte-christian:faculty.cells[0].title"
+      ],
+      "t": "কর্মী"
+    },
+    {
+      "text": "Faculty and staff together, from the Head of School’s page.",
+      "of": "eaa97075",
+      "at": [
+        "charlotte-christian:faculty.cells[0].text"
+      ],
+      "t": "শিক্ষক ও কর্মী মিলিয়ে, স্কুলপ্রধানের পাতা থেকে।"
+    },
+    {
+      "text": "Teachers",
+      "of": "02e37232",
+      "at": [
+        "charlotte-christian:faculty.cells[1].title"
+      ],
+      "t": "শিক্ষক"
+    },
+    {
+      "text": "The school does not say how many of its employees teach.",
+      "of": "3a9e742f",
+      "at": [
+        "charlotte-christian:faculty.cells[1].text"
+      ],
+      "t": "কর্মীদের মধ্যে কতজন পড়ান, স্কুল তা বলে না।"
+    },
+    {
+      "text": "Advanced degrees",
+      "of": "8779483a",
+      "at": [
+        "charlotte-christian:faculty.cells[2].title"
+      ],
+      "t": "উচ্চতর ডিগ্রি"
+    },
+    {
+      "text": "Faculty who have or are working toward a master’s or Ph.D.",
+      "of": "05da1918",
+      "at": [
+        "charlotte-christian:faculty.cells[2].text"
+      ],
+      "t": "যে শিক্ষকদের মাস্টার্স বা Ph.D. ডিগ্রি আছে, কিংবা যাঁরা তার জন্য পড়ছেন।"
+    },
+    {
+      "text": "10 years",
+      "of": "4d44a35a",
+      "at": [
+        "charlotte-christian:faculty.cells[3].value"
+      ],
+      "t": "10 বছর"
+    },
+    {
+      "text": "Average faculty tenure, from the admissions FAQ.",
+      "of": "88a27ba4",
+      "at": [
+        "charlotte-christian:faculty.cells[3].text"
+      ],
+      "t": "শিক্ষকেরা গড়ে কত বছর থাকেন, ভর্তি-বিষয়ক FAQ (প্রায়ই জিজ্ঞাসিত প্রশ্ন) থেকে।"
+    },
+    {
+      "text": "Support for teachers.",
+      "of": "80020014",
+      "at": [
+        "charlotte-christian:faculty.note.strong"
+      ],
+      "t": "শিক্ষকদের জন্য সহায়তা।"
+    },
+    {
+      "text": "The school lists professional development, a mentoring program and help toward an advanced degree among its staff benefits.",
+      "of": "c6788543",
+      "at": [
+        "charlotte-christian:faculty.note.text"
+      ],
+      "t": "কর্মীদের সুবিধার মধ্যে স্কুল পেশাগত উন্নয়ন, একটি মেন্টরিং (পরামর্শদান) কর্মসূচি এবং উচ্চতর ডিগ্রির জন্য সহায়তার কথা বলে।"
+    },
+    {
+      "text": "The Southern Association of Independent Schools, the Southern Association of Colleges and Schools and the North Carolina Department of Public Instruction accredit Charlotte Christian. Barry Giller has led it since June 2010, and a Board of Trustees governs it.",
+      "of": "5f5e9c99",
+      "at": [
+        "charlotte-christian:governance.headline"
+      ],
+      "t": "Southern Association of Independent Schools, Southern Association of Colleges and Schools এবং North Carolina Department of Public Instruction Charlotte Christian-কে স্বীকৃতি দেয়। Barry Giller জুন 2010 থেকে স্কুলের নেতৃত্ব দিচ্ছেন, আর একে পরিচালনা করে একটি ট্রাস্টি বোর্ড (Board of Trustees)।"
+    },
+    {
+      "text": "A regional accrediting body (SACS), through its division Cognia. The school first earned it in 1982.",
+      "of": "4f581300",
+      "at": [
+        "charlotte-christian:governance.groups[0].entries[1].text"
+      ],
+      "t": "একটি আঞ্চলিক স্বীকৃতিদাতা সংস্থা (SACS), এর বিভাগ Cognia-র মাধ্যমে। স্কুল প্রথম এই স্বীকৃতি পায় 1982 সালে।"
+    },
+    {
+      "text": "North Carolina Department of Public Instruction",
+      "of": "e35a6177",
+      "at": [
+        "charlotte-christian:governance.groups[0].entries[2].title"
+      ],
+      "t": "North Carolina Department of Public Instruction"
+    },
+    {
+      "text": "The state’s education agency (NCDPI) also accredits the school.",
+      "of": "b18fa25d",
+      "at": [
+        "charlotte-christian:governance.groups[0].entries[2].text"
+      ],
+      "t": "অঙ্গরাজ্যের শিক্ষা সংস্থা (NCDPI)-ও স্কুলটিকে স্বীকৃতি দেয়।"
+    },
+    {
+      "text": "Associations",
+      "of": "68eb9c5d",
+      "at": [
+        "charlotte-christian:governance.groups[0].entries[3].title"
+      ],
+      "t": "সংগঠন"
+    },
+    {
+      "text": "CESA, which serves Christian schools and reviews each member’s leadership, academics and programs; NCAIS; CAIS; and the NCISAA. It also belongs to NACCAP, SACAC and NACAC, three college admission groups.",
+      "of": "6aa06091",
+      "at": [
+        "charlotte-christian:governance.groups[0].entries[3].text"
+      ],
+      "t": "CESA, যা খ্রিস্টান স্কুলগুলোকে সেবা দেয় এবং প্রত্যেক সদস্য স্কুলের নেতৃত্ব, পড়াশোনা ও কর্মসূচি যাচাই করে; NCAIS; CAIS; এবং NCISAA। স্কুলটি NACCAP, SACAC ও NACAC-এরও সদস্য, যা কলেজে ভর্তি-বিষয়ক তিনটি সংগঠন।"
+    },
+    {
+      "text": "Barry Giller, Head of School",
+      "of": "dbaa36ff",
+      "at": [
+        "charlotte-christian:governance.groups[0].entries[4].title"
+      ],
+      "t": "Barry Giller, স্কুলপ্রধান"
+    },
+    {
+      "text": "Head of School since June 2010. Also president of the North Carolina Independent Schools Athletic Association.",
+      "of": "1ca582de",
+      "at": [
+        "charlotte-christian:governance.groups[0].entries[4].text"
+      ],
+      "t": "জুন 2010 থেকে স্কুলপ্রধান। North Carolina Independent Schools Athletic Association-এরও সভাপতি।"
+    },
+    {
+      "text": "Associate Heads of School",
+      "of": "ac774139",
+      "at": [
+        "charlotte-christian:governance.groups[0].entries[5].title"
+      ],
+      "t": "সহযোগী স্কুলপ্রধানেরা (Associate Heads of School)"
+    },
+    {
+      "text": "Dr. Theresa Kasay and Shonn Brown.",
+      "of": "53a0fb6b",
+      "at": [
+        "charlotte-christian:governance.groups[0].entries[5].text"
+      ],
+      "t": "Dr. Theresa Kasay ও Shonn Brown।"
+    },
+    {
+      "text": "Division principals",
+      "of": "324f7045",
+      "at": [
+        "charlotte-christian:governance.groups[0].entries[6].title"
+      ],
+      "t": "ডিভিশনের অধ্যক্ষেরা"
+    },
+    {
+      "text": "Brandon Henderson leads the Lower School, Danielle Record the Middle School and Dr. Phil Masters the Upper School.",
+      "of": "5249a537",
+      "at": [
+        "charlotte-christian:governance.groups[0].entries[6].text"
+      ],
+      "t": "Brandon Henderson Lower School-এর নেতৃত্ব দেন, Danielle Record Middle School-এর এবং Dr. Phil Masters Upper School-এর।"
+    },
+    {
+      "text": "Board of Trustees",
+      "of": "0a77d3d5",
+      "at": [
+        "charlotte-christian:governance.groups[0].entries[7].title"
+      ],
+      "t": "ট্রাস্টি বোর্ড"
+    },
+    {
+      "text": "Mark Collins chairs the board, with Clint Maddox as chair-elect, Pier Scott as chaplain, Robert McLean as treasurer and Leslie Kincheloe as secretary. The school lists every trustee by name. The board meets seven times a year and hires the head of school. The school is independent and non-denominational.",
+      "of": "b3fb0245",
+      "at": [
+        "charlotte-christian:governance.groups[0].entries[7].text"
+      ],
+      "t": "Mark Collins বোর্ডের সভাপতি; Clint Maddox মনোনীত পরবর্তী সভাপতি, Pier Scott চ্যাপলিন, Robert McLean কোষাধ্যক্ষ এবং Leslie Kincheloe সচিব। স্কুল প্রত্যেক ট্রাস্টির নাম তালিকায় দেয়। বোর্ড বছরে সাতবার বৈঠক করে এবং স্কুলপ্রধান নিয়োগ দেয়। স্কুলটি স্বাধীন এবং কোনো নির্দিষ্ট খ্রিস্টীয় সম্প্রদায়ের (ডিনোমিনেশন) অধীন নয়।"
+    },
+    {
+      "text": "“Charlotte Christian School is a Christ-centered, college preparatory school, equipping and developing students to effectively integrate Biblical truth and learning into their daily lives and to impact the culture for Christ.”",
+      "of": "aed901a1",
+      "at": [
+        "charlotte-christian:governance.groups[0].entries[8].text"
+      ],
+      "t": "“Charlotte Christian School একটি খ্রিস্টকেন্দ্রিক, কলেজ-প্রস্তুতিমূলক স্কুল, যা শিক্ষার্থীদের এমনভাবে প্রস্তুত করে ও গড়ে তোলে, যেন তারা বাইবেলের সত্য ও বিদ্যাশিক্ষাকে তাদের দৈনন্দিন জীবনে কার্যকরভাবে একীভূত করতে পারে এবং খ্রিস্টের জন্য সংস্কৃতিতে প্রভাব ফেলতে পারে।”"
+    },
+    {
+      "text": "The Master Campus Plan",
+      "of": "b2c315c2",
+      "at": [
+        "charlotte-christian:governance.groups[0].entries[9].title"
+      ],
+      "t": "Master Campus Plan (ক্যাম্পাসের মহাপরিকল্পনা)"
+    },
+    {
+      "text": "It adds outdoor athletic facilities, a new athletic center and new middle and upper school buildings. The athletic center is its last building.",
+      "of": "0f4c6297",
+      "at": [
+        "charlotte-christian:governance.groups[0].entries[9].text"
+      ],
+      "t": "এটি বাইরের খেলার সুযোগ-সুবিধা, একটি নতুন অ্যাথলেটিক সেন্টার এবং Middle School ও Upper School-এর নতুন ভবন যোগ করে। অ্যাথলেটিক সেন্টারটিই এর শেষ ভবন।"
+    },
+    {
+      "text": "Charlotte Christian’s annual report puts its net assets at $63.6 million on June 30, 2025. Its federal tax filing puts the endowment at $1,217,140. Tuition brought in 92.1% of 2024–25 operating revenue.",
+      "of": "a7695dcb",
+      "at": [
+        "charlotte-christian:finances.headline"
+      ],
+      "t": "Charlotte Christian-এর বার্ষিক প্রতিবেদন অনুযায়ী 30 জুন 2025-এ এর নিট সম্পদ ছিল $63.6 মিলিয়ন। এর ফেডারেল কর-বিবরণী অনুযায়ী এনডাওমেন্ট $1,217,140। 2024–25-এর পরিচালন আয়ের 92.1% এসেছে টিউশন থেকে।"
+    },
+    {
+      "text": "Net assets",
+      "of": "1c1e4da1",
+      "at": [
+        "charlotte-christian:finances.cells[1].title"
+      ],
+      "t": "নিট সম্পদ"
+    },
+    {
+      "text": "$63.6 million",
+      "of": "1ba2e86c",
+      "at": [
+        "charlotte-christian:finances.cells[1].value"
+      ],
+      "t": "$63.6 মিলিয়ন"
+    },
+    {
+      "text": "What the school owns minus what it owes, on June 30, 2025, from its annual report. It was $43.1 million in 2022–23.",
+      "of": "c456fc01",
+      "at": [
+        "charlotte-christian:finances.cells[1].text"
+      ],
+      "t": "স্কুলের যা আছে, তা থেকে তার দায় বাদ দিলে যা থাকে, 30 জুন 2025-এ, স্কুলের বার্ষিক প্রতিবেদন থেকে। 2022–23-এ এটি ছিল $43.1 মিলিয়ন।"
+    },
+    {
+      "text": "Tuition’s share of revenue",
+      "of": "25cbc7e1",
+      "at": [
+        "charlotte-christian:finances.cells[2].title"
+      ],
+      "t": "আয়ে টিউশনের অংশ"
+    },
+    {
+      "text": "Net tuition’s share of 2024–25 operating revenue, from the annual report.",
+      "of": "4592f6db",
+      "at": [
+        "charlotte-christian:finances.cells[2].text"
+      ],
+      "t": "2024–25-এর পরিচালন আয়ে নিট টিউশনের অংশ, বার্ষিক প্রতিবেদন থেকে।"
+    },
+    {
+      "text": "Gifts’ share of revenue",
+      "of": "934325e9",
+      "at": [
+        "charlotte-christian:finances.cells[3].title"
+      ],
+      "t": "আয়ে অনুদানের অংশ"
+    },
+    {
+      "text": "Gifts’ share of 2024–25 operating revenue.",
+      "of": "8ec804fc",
+      "at": [
+        "charlotte-christian:finances.cells[3].text"
+      ],
+      "t": "2024–25-এর পরিচালন আয়ে অনুদানের অংশ।"
+    },
+    {
+      "text": "Salaries and benefits",
+      "of": "d1939632",
+      "at": [
+        "charlotte-christian:finances.cells[4].title"
+      ],
+      "t": "বেতন ও সুবিধা"
+    },
+    {
+      "text": "Their share of 2024–25 operating spending. Buildings and operations took 24.4%.",
+      "of": "d099e9e0",
+      "at": [
+        "charlotte-christian:finances.cells[4].text"
+      ],
+      "t": "2024–25-এর পরিচালন খরচে এগুলোর অংশ। ভবন ও পরিচালনায় গেছে 24.4%।"
+    },
+    {
+      "text": "Annual Fund, 2024–25",
+      "of": "f6b0b75f",
+      "at": [
+        "charlotte-christian:finances.cells[5].title"
+      ],
+      "t": "Annual Fund (বার্ষিক তহবিল), 2024–25"
+    },
+    {
+      "text": "Gifts to the yearly fund for day-to-day needs, from the annual report.",
+      "of": "9e0d611c",
+      "at": [
+        "charlotte-christian:finances.cells[5].text"
+      ],
+      "t": "দৈনন্দিন প্রয়োজনের জন্য বার্ষিক তহবিলে দেওয়া অনুদান, বার্ষিক প্রতিবেদন থেকে।"
+    },
+    {
+      "text": "Annual Fund goal",
+      "of": "bce23ee8",
+      "at": [
+        "charlotte-christian:finances.cells[6].title"
+      ],
+      "t": "Annual Fund-এর লক্ষ্য"
+    },
+    {
+      "text": "The school’s goal for this year’s Annual Fund.",
+      "of": "ea8d877b",
+      "at": [
+        "charlotte-christian:finances.cells[6].text"
+      ],
+      "t": "এ বছরের Annual Fund-এর জন্য স্কুলের লক্ষ্য।"
+    },
+    {
+      "text": "Capital gifts, 2024–25",
+      "of": "ca10d1cc",
+      "at": [
+        "charlotte-christian:finances.cells[7].title"
+      ],
+      "t": "মূলধনী অনুদান, 2024–25"
+    },
+    {
+      "text": "Gifts for buildings and campus projects, from the annual report.",
+      "of": "98ff4b34",
+      "at": [
+        "charlotte-christian:finances.cells[7].text"
+      ],
+      "t": "ভবন ও ক্যাম্পাসের প্রকল্পের জন্য অনুদান, বার্ষিক প্রতিবেদন থেকে।"
+    },
+    {
+      "text": "Giving Day",
+      "of": "5c2046d5",
+      "at": [
+        "charlotte-christian:finances.cells[8].title"
+      ],
+      "t": "Giving Day (দানের দিন)"
+    },
+    {
+      "text": "Raised from 181 donors on March 11, 2025, for an added Lower School classroom, a renovated workroom and a new bookroom. Seven Giving Days have raised close to $500,000.",
+      "of": "c6fc34da",
+      "at": [
+        "charlotte-christian:finances.cells[8].text"
+      ],
+      "t": "11 মার্চ 2025-এ 181 জন দাতার কাছ থেকে সংগৃহীত, Lower School-এর একটি বাড়তি ক্লাসরুম, একটি সংস্কার করা ওয়ার্করুম ও একটি নতুন বইঘরের জন্য। সাতটি Giving Day মিলিয়ে প্রায় $500,000 উঠেছে।"
+    },
+    {
+      "text": "An outside firm audits the school’s finances every year and reports to the board of trustees.",
+      "of": "7830d16f",
+      "at": [
+        "charlotte-christian:finances.note.text"
+      ],
+      "t": "বাইরের একটি প্রতিষ্ঠান প্রতি বছর স্কুলের আর্থিক হিসাব নিরীক্ষা (অডিট) করে এবং ট্রাস্টি বোর্ডের কাছে প্রতিবেদন দেয়।"
+    },
+    {
+      "text": "Charlotte Christian opened in 1950 as Calvary Christian Day School, moved to Sardis Road in 1972 and took its present name in 1976. New Middle and Upper School buildings opened in 2022 and 2023.",
+      "of": "6751124d",
+      "at": [
+        "charlotte-christian:history.headline"
+      ],
+      "t": "Charlotte Christian চালু হয় 1950 সালে, Calvary Christian Day School নামে। 1972 সালে স্কুলটি Sardis Road-এ চলে আসে এবং 1976 সালে বর্তমান নাম নেয়। Middle School ও Upper School-এর নতুন ভবন চালু হয় 2022 ও 2023 সালে।"
+    },
+    {
+      "text": "Calvary Christian Day School opens for kindergarten through grade 6.",
+      "of": "bfd53482",
+      "at": [
+        "charlotte-christian:history.groups[0].entries[0].text"
+      ],
+      "t": "Calvary Christian Day School চালু হয়, কিন্ডারগার্টেন থেকে গ্রেড 6 পর্যন্ত।"
+    },
+    {
+      "text": "Christian High School is founded",
+      "of": "e2c98c7d",
+      "at": [
+        "charlotte-christian:history.groups[0].entries[1].title"
+      ],
+      "t": "Christian High School প্রতিষ্ঠিত হয়"
+    },
+    {
+      "text": "A group of local businessmen organizes a Christian high school.",
+      "of": "d727dadf",
+      "at": [
+        "charlotte-christian:history.groups[0].entries[1].text"
+      ],
+      "t": "স্থানীয় একদল ব্যবসায়ী একটি খ্রিস্টান হাই স্কুল গড়ে তোলেন।"
+    },
+    {
+      "text": "The first graduating class",
+      "of": "e8a70bbc",
+      "at": [
+        "charlotte-christian:history.groups[0].entries[2].title",
+        "charlotte-country-day:history.groups[0].entries[4].title"
+      ],
+      "t": "প্রথম স্নাতক ব্যাচ"
+    },
+    {
+      "text": "Christian High School graduates its first class, seven seniors.",
+      "of": "3ef8ff98",
+      "at": [
+        "charlotte-christian:history.groups[0].entries[2].text"
+      ],
+      "t": "Christian High School থেকে প্রথম ব্যাচ স্নাতক হয়: সাতজন সিনিয়র।"
+    },
+    {
+      "text": "The two schools merge",
+      "of": "bbd49b27",
+      "at": [
+        "charlotte-christian:history.groups[0].entries[3].title"
+      ],
+      "t": "দুটি স্কুল একীভূত হয়"
+    },
+    {
+      "text": "They become Christian School Association of Charlotte, Inc., one school from kindergarten through grade 12.",
+      "of": "a6009068",
+      "at": [
+        "charlotte-christian:history.groups[0].entries[3].text"
+      ],
+      "t": "দুটি মিলে হয় Christian School Association of Charlotte, Inc., কিন্ডারগার্টেন থেকে গ্রেড 12 পর্যন্ত একটি স্কুল।"
+    },
+    {
+      "text": "The move to Sardis Road",
+      "of": "a4180506",
+      "at": [
+        "charlotte-christian:history.groups[0].entries[4].title"
+      ],
+      "t": "Sardis Road-এ স্থানান্তর"
+    },
+    {
+      "text": "The school moves to its present campus.",
+      "of": "7ba91b47",
+      "at": [
+        "charlotte-christian:history.groups[0].entries[4].text"
+      ],
+      "t": "স্কুল তার বর্তমান ক্যাম্পাসে চলে আসে।"
+    },
+    {
+      "text": "A new name",
+      "of": "e926f885",
+      "at": [
+        "charlotte-christian:history.groups[0].entries[5].title"
+      ],
+      "t": "নতুন নাম"
+    },
+    {
+      "text": "The school is renamed Charlotte Christian School.",
+      "of": "e09311c7",
+      "at": [
+        "charlotte-christian:history.groups[0].entries[5].text"
+      ],
+      "t": "স্কুলের নতুন নাম হয় Charlotte Christian School।"
+    },
+    {
+      "text": "SACS accreditation",
+      "of": "cbc6f619",
+      "at": [
+        "charlotte-christian:history.groups[0].entries[6].title"
+      ],
+      "t": "SACS-এর স্বীকৃতি"
+    },
+    {
+      "text": "The school earns accreditation from the Southern Association of Colleges and Schools.",
+      "of": "c6e0a040",
+      "at": [
+        "charlotte-christian:history.groups[0].entries[6].text"
+      ],
+      "t": "স্কুল Southern Association of Colleges and Schools-এর স্বীকৃতি পায়।"
+    },
+    {
+      "text": "The Early Education Building",
+      "of": "b9170d6f",
+      "at": [
+        "charlotte-christian:history.groups[0].entries[7].title"
+      ],
+      "t": "Early Education Building (প্রারম্ভিক শিক্ষা ভবন)"
+    },
+    {
+      "text": "A building for the youngest students opens.",
+      "of": "9878f62d",
+      "at": [
+        "charlotte-christian:history.groups[0].entries[7].text"
+      ],
+      "t": "সবচেয়ে ছোট শিক্ষার্থীদের জন্য একটি ভবন চালু হয়।"
+    },
+    {
+      "text": "Barry Giller becomes Head of School in June.",
+      "of": "8b21c516",
+      "at": [
+        "charlotte-christian:history.groups[0].entries[8].text"
+      ],
+      "t": "জুনে Barry Giller স্কুলপ্রধান হন।"
+    },
+    {
+      "text": "Warner Field House and the Guy Gym",
+      "of": "3a0e66e4",
+      "at": [
+        "charlotte-christian:history.groups[0].entries[9].title"
+      ],
+      "t": "Warner Field House ও Guy Gym"
+    },
+    {
+      "text": "Work begins in May on a 7,800-square-foot field house and a larger gym.",
+      "of": "4c68a6b4",
+      "at": [
+        "charlotte-christian:history.groups[0].entries[9].text"
+      ],
+      "t": "মে মাসে 7,800 বর্গফুটের একটি ফিল্ড হাউস ও আরও বড় একটি জিমের কাজ শুরু হয়।"
+    },
+    {
+      "text": "All-inclusive dining",
+      "of": "fe1d2dc4",
+      "at": [
+        "charlotte-christian:history.groups[0].entries[10].title"
+      ],
+      "t": "সবার জন্য খাবার, টিউশনের মধ্যেই"
+    },
+    {
+      "text": "Lunch for every student becomes part of tuition.",
+      "of": "653a9d8e",
+      "at": [
+        "charlotte-christian:history.groups[0].entries[10].text"
+      ],
+      "t": "প্রত্যেক শিক্ষার্থীর দুপুরের খাবার টিউশনের অংশ হয়ে যায়।"
+    },
+    {
+      "text": "The Hendrick Center for Arts and Science",
+      "of": "93bd9bcd",
+      "at": [
+        "charlotte-christian:history.groups[0].entries[11].title"
+      ],
+      "t": "Hendrick Center for Arts and Science"
+    },
+    {
+      "text": "It opens for the 2014–15 school year.",
+      "of": "4c757cb4",
+      "at": [
+        "charlotte-christian:history.groups[0].entries[11].text"
+      ],
+      "t": "এটি 2014–15 শিক্ষাবর্ষে চালু হয়।"
+    },
+    {
+      "text": "A new media center, field and track",
+      "of": "1ecc69b7",
+      "at": [
+        "charlotte-christian:history.groups[0].entries[12].title"
+      ],
+      "t": "নতুন মিডিয়া সেন্টার, মাঠ ও ট্র্যাক"
+    },
+    {
+      "text": "The renovated Bryte Little Efird Media Center opens, and the athletic field and track are rebuilt.",
+      "of": "b53d8219",
+      "at": [
+        "charlotte-christian:history.groups[0].entries[12].text"
+      ],
+      "t": "সংস্কার করা Bryte Little Efird Media Center চালু হয়, আর খেলার মাঠ ও ট্র্যাক নতুন করে তৈরি হয়।"
+    },
+    {
+      "text": "The Center for Worship and Performing Arts",
+      "of": "b000f9b6",
+      "at": [
+        "charlotte-christian:history.groups[0].entries[13].title"
+      ],
+      "t": "Center for Worship and Performing Arts"
+    },
+    {
+      "text": "It opens in the fall as Phase 1 of the Master Campus Plan.",
+      "of": "de66cf36",
+      "at": [
+        "charlotte-christian:history.groups[0].entries[13].text"
+      ],
+      "t": "Master Campus Plan-এর পর্ব 1 হিসেবে এটি শরতে চালু হয়।"
+    },
+    {
+      "text": "The Middle School Building",
+      "of": "1c274d25",
+      "at": [
+        "charlotte-christian:history.groups[0].entries[14].title"
+      ],
+      "t": "Middle School Building"
+    },
+    {
+      "text": "It opens in August and doubles the middle school’s space.",
+      "of": "94a1cdd2",
+      "at": [
+        "charlotte-christian:history.groups[0].entries[14].text"
+      ],
+      "t": "এটি আগস্টে চালু হয় এবং Middle School-এর জায়গা দ্বিগুণ করে।"
+    },
+    {
+      "text": "A new athletic complex",
+      "of": "92ec9cae",
+      "at": [
+        "charlotte-christian:history.groups[0].entries[15].title"
+      ],
+      "t": "নতুন অ্যাথলেটিক কমপ্লেক্স"
+    },
+    {
+      "text": "In November, Phase 2 of the Master Campus Plan opens the Harvick Field House, Guy Field and eight tennis courts.",
+      "of": "d656ac41",
+      "at": [
+        "charlotte-christian:history.groups[0].entries[15].text"
+      ],
+      "t": "নভেম্বরে Master Campus Plan-এর পর্ব 2-এ চালু হয় Harvick Field House, Guy Field ও আটটি টেনিস কোর্ট।"
+    },
+    {
+      "text": "Apple Distinguished School",
+      "of": "89feb901",
+      "at": [
+        "charlotte-christian:history.groups[0].entries[16].title"
+      ],
+      "t": "Apple Distinguished School"
+    },
+    {
+      "text": "Apple recognizes the school for how it uses Apple products in teaching.",
+      "of": "d2ba546b",
+      "at": [
+        "charlotte-christian:history.groups[0].entries[16].text"
+      ],
+      "t": "শিক্ষাদানে Apple-এর পণ্য কীভাবে ব্যবহার করা হয়, তার জন্য Apple স্কুলটিকে স্বীকৃতি দেয়।"
+    },
+    {
+      "text": "The Upper School Building",
+      "of": "6ced3acc",
+      "at": [
+        "charlotte-christian:history.groups[0].entries[17].title"
+      ],
+      "t": "Upper School Building"
+    },
+    {
+      "text": "It opens in August, with 15 classrooms and four science labs.",
+      "of": "32aee666",
+      "at": [
+        "charlotte-christian:history.groups[0].entries[17].text"
+      ],
+      "t": "এটি আগস্টে চালু হয়, 15টি ক্লাসরুম ও চারটি বিজ্ঞান ল্যাব নিয়ে।"
+    },
+    {
+      "text": "A renovated dining hall",
+      "of": "8765d5bc",
+      "at": [
+        "charlotte-christian:history.groups[0].entries[18].title"
+      ],
+      "t": "সংস্কার করা ডাইনিং হল"
+    },
+    {
+      "text": "It opens in August, with the Campus Cup coffee shop.",
+      "of": "1eb43ecf",
+      "at": [
+        "charlotte-christian:history.groups[0].entries[18].text"
+      ],
+      "t": "এটি আগস্টে চালু হয়, Campus Cup কফি শপসহ।"
+    },
+    {
+      "text": "The Efird Administration Building",
+      "of": "9c8d6d82",
+      "at": [
+        "charlotte-christian:history.groups[0].entries[19].title"
+      ],
+      "t": "Efird Administration Building"
+    },
+    {
+      "text": "Its renovated third floor opens in August.",
+      "of": "350bbd1f",
+      "at": [
+        "charlotte-christian:history.groups[0].entries[19].text"
+      ],
+      "t": "এর সংস্কার করা তৃতীয় তলা আগস্টে চালু হয়।"
+    },
+    {
+      "text": "The 75th year",
+      "of": "2bc476d1",
+      "at": [
+        "charlotte-christian:history.groups[0].entries[20].title"
+      ],
+      "t": "75তম বছর"
+    },
+    {
+      "text": "The school begins its 75th year with its largest enrollment, more than 1,300 students.",
+      "of": "55a108a1",
+      "at": [
+        "charlotte-christian:history.groups[0].entries[20].text"
+      ],
+      "t": "স্কুল তার 75তম বছর শুরু করে এযাবৎকালের সবচেয়ে বেশি শিক্ষার্থী নিয়ে: 1,300-এর বেশি।"
+    },
+    {
+      "text": "The Saleh Athletic Center",
+      "of": "05495b68",
+      "at": [
+        "charlotte-christian:history.groups[0].entries[21].title"
+      ],
+      "t": "Saleh Athletic Center"
+    },
+    {
+      "text": "The last building in the Master Campus Plan is due to open in January 2027, with a gym for all school events and chapels.",
+      "of": "69613035",
+      "at": [
+        "charlotte-christian:history.groups[0].entries[21].text"
+      ],
+      "t": "Master Campus Plan-এর শেষ ভবনটি জানুয়ারি 2027-এ চালু হওয়ার কথা। এতে স্কুলের সব অনুষ্ঠান ও চ্যাপেলের জন্য একটি জিম থাকবে।"
     },
     {
       "text": "students per faculty member",
@@ -2425,14 +3349,6 @@
         "charlotte-country-day:history.groups[0].entries[3].text"
       ],
       "t": "স্কুল Carmel Road-এ তার বর্তমান Cannon Campus-এ চলে আসে, ছয়টি ভবন নিয়ে।"
-    },
-    {
-      "text": "The first graduating class",
-      "of": "e8a70bbc",
-      "at": [
-        "charlotte-country-day:history.groups[0].entries[4].title"
-      ],
-      "t": "প্রথম স্নাতক ব্যাচ"
     },
     {
       "text": "Country Day graduates its first seniors, “a class of just 15 students.”",
