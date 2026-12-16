@@ -529,3 +529,36 @@ itself publishes no addresses.
 
 - The 2026–27 profile (URL above, HTTP 200), read as images: the load ceiling is labeled "Maximum AP/AT Courses for the Class of 2027", and Design Thinking is marked "courses available to the Classes of 2027 and 2028".
 - The 2026–27 catalog (URL above, HTTP 200): "Sophomores can enroll in no more than two AP/AT courses." For Advanced Topics in Mathematics and Calculus: "There is no corresponding AP exam". For Business and Entrepreneurship with Personal Finance: "Students may elect to take the AP Business and Personal Finance exam in May."
+
+### Re-verification 2026-12-16 (revision R9 replaces the September edition)
+
+- **The live links moved to a new file.** The "Information for College Representatives" page
+  and the "College Counseling Resources" page's "View Cannon's Student Profile" button now open
+  https://resources.finalsite.net/images/v1796851491/cannonschoolorg/teszeousb1hhjiwgiz50/2026-2027_Student_Profile_R8_.pdf
+  (HTTP 200, 4,938,138 bytes; PDF title `2026-2027_Student_Profile_R9`, created 2026-12-09,
+  4 pages, with a text layer; read with `pdftotext -layout`, page 3 read as an image). See
+  `source-material/school-at-a-glance/cannon/Cannon School - School at a Glance - Official Site Research.md` (K19, K20).
+- The September URL above still answers HTTP 200 with the same file transcribed here
+  (11,632,446 bytes, md5 `4fdd3da08d81c017551ce67d914e8ab4`). It is no longer linked from the
+  school's pages, so the app's College Support and Clubs citations now point to R9.
+- **Changed in R9:**
+  - Enrollment (JrK–Grade 12): "1,055" (September: 1,057).
+  - GPA distribution, Class of 2026 (footnote unchanged: "*GPAs for transfer students are not
+    included in the class distribution."):
+
+    | Band | Weighted | Unweighted |
+    |---|---|---|
+    | Top 10% | 4.22-4.28 | 3.98-4.0 |
+    | Mid-50% | 3.72-4.09 | 3.56-3.93 |
+
+    The September edition's overlap (weighted top-10% floor 4.08 below the mid-50% ceiling
+    4.11) is gone: R9's top-10% floor (4.22) sits above its mid-50% ceiling (4.09).
+- **Unchanged in R9:** mission, core values, SAIS and the six memberships, the National Honor
+  Society chapter (2025), Enrollment (Grades 9-12) 421, Students of Color 35.5%, 46 ZIP codes,
+  "$3,000,000 in Financial Aid Awarded to 24% of Students", 105 graduating seniors, 98% / 2%,
+  the Class of 2027 maximums (0 / 1 / 5* / 6*), 59 full-time Upper School faculty and 83%, the
+  counseling roster and CEEB 340879, the GPA weighting and policies, AP statistics (195 · 446 ·
+  90.16%), ACT 33-36 / 25-31, SAT 1510-1560 / 1290-1410, the 27 / 15 / 12 course counts, the
+  page 3 course table (Advanced Topics: American Language and Composition; Advanced Topics:
+  Design Thinking for Entrepreneurship, marked for the Classes of 2027 and 2028), and the
+  2024-2026 acceptance list (218 names; compared name by name).

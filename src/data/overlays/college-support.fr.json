@@ -7232,8 +7232,8 @@
       ]
     },
     {
-      "t": "Le chiffre le plus instructif est la fourchette médiane à 50% non pondérée de 3.76–3.94 : l’élève médian de Cannon se situe dans la zone du A-moins avant toute pondération.",
-      "of": "3d52e969",
+      "t": "Le chiffre le plus instructif est la fourchette médiane à 50% non pondérée : avant toute pondération, la moitié centrale de la promotion a un GPA de 3.56 à 3.93.",
+      "of": "02f5b69c",
       "at": [
         "cannon:wholeClass.subhead"
       ]
@@ -7325,15 +7325,15 @@
       ]
     },
     {
-      "t": "zone du A− avant pondération",
-      "of": "2d6cb28a",
+      "t": "le milieu de la promotion, avant pondération",
+      "of": "d75ac26a",
       "at": [
         "cannon:wholeClass.quintiles[3].detail"
       ]
     },
     {
-      "t": "Il s’agit de tranches, et non d’un tableau de quintiles (une répartition de la promotion en cinquièmes). L’école ne publie aucune répartition complète par quintile ou décile, aucun GPA médian, ni aucun effectif d’élèves par tranche. Le haut de l’échelle pondérée est modeste à cause de deux limites : le plafond de 1.0 point de qualité et le maximum AP/AT de chaque niveau. Publier ces limites joue en faveur de Cannon. Mais les lecteurs habitués à des écoles qui pondèrent davantage auront besoin de ce contexte. Telle qu’imprimée, la tranche pondérée des 10% supérieurs (à partir de 4.08) commence sous le haut des 50% centraux (4.11). Le profil n’explique pas ce chevauchement.",
-      "of": "d66d4324",
+      "t": "Il s’agit de tranches, et non d’un tableau de quintiles (une répartition de la promotion en cinquièmes). L’école ne publie aucune répartition complète par quintile ou décile, aucun GPA médian, ni aucun effectif d’élèves par tranche. Le haut de l’échelle pondérée est modeste à cause de deux limites : le plafond de 1.0 point de qualité et le maximum AP/AT de chaque niveau. Publier ces limites joue en faveur de Cannon. Mais les lecteurs habitués à des écoles qui pondèrent davantage auront besoin de ce contexte.",
+      "of": "a4dfe118",
       "at": [
         "cannon:wholeClass.gpaNote"
       ]
@@ -7427,6 +7427,13 @@
       "of": "7c114d71",
       "at": [
         "cannon:wholeClass.middle[2].text"
+      ]
+    },
+    {
+      "t": "Tranches de GPA (relues le 2026-12-16) : l’école a remplacé le profil de septembre 2026 par la révision R9 (créée le 2026-12-09), désormais liée depuis les pages en ligne College Representatives et College Counseling Resources. R9 a modifié chaque tranche de GPA de la promotion 2026 (septembre : pondéré 4.08–4.28 / 3.93–4.11, non pondéré 3.85–4.0 / 3.76–3.94), ce qui a supprimé le chevauchement des 10% supérieurs pondérés que la carte signalait. Les tranches des tests, les statistiques AP, le nombre de cours, le plafond de charge et la liste de 218 noms de 2024–2026 sont inchangés. L’ancienne URL du fichier sert toujours le fichier de septembre.",
+      "of": "27a2a792",
+      "at": [
+        "cannon:wholeClass.flags[0].text"
       ]
     },
     {
@@ -7570,24 +7577,17 @@
       ]
     },
     {
-      "t": "Telle qu’imprimée, la tranche pondérée des 10% supérieurs de la promotion 2026 (4.08–4.28) chevauche la fourchette médiane à 50% (3.93–4.11). Comment les 10% supérieurs sont-ils définis ?",
-      "of": "1891b25c",
-      "at": [
-        "cannon:verdict.checklist[6]"
-      ]
-    },
-    {
       "t": "À quoi ressemble le programme d’accompagnement destiné aux élèves, niveau par niveau — combien d’entretiens individuels, et à quel moment commencent les essais de candidature ?",
       "of": "0eab99f5",
       "at": [
-        "cannon:verdict.checklist[7]"
+        "cannon:verdict.checklist[6]"
       ]
     },
     {
       "t": "Le profil accorde à la promotion 2027 un cours AP/AT en 10e année, et le catalogue 2026–27 en autorise deux. Quelle limite s’applique aux élèves de deuxième année d’aujourd’hui ?",
       "of": "ec8f96c2",
       "at": [
-        "cannon:verdict.checklist[8]"
+        "cannon:verdict.checklist[7]"
       ]
     },
     {

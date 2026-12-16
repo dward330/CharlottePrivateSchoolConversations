@@ -8218,12 +8218,12 @@
       "t": "Cannon pubblica una fascia del top-10% e una fascia del middle-50% per entrambi i test ed entrambe le GPA — una forma davvero utile, riportata in un formato che non è a percentili."
     },
     {
-      "text": "The most informative figure is the unweighted middle 50% of 3.76–3.94: the median Cannon student sits in the A-minus range before any weighting.",
-      "of": "3d52e969",
+      "text": "The most informative figure is the unweighted middle 50%: before any weighting, the middle half of the class has a GPA from 3.56 to 3.93.",
+      "of": "02f5b69c",
       "at": [
         "cannon:wholeClass.subhead"
       ],
-      "t": "La cifra più informativa è il middle 50% non ponderato di 3.76–3.94: lo studente mediano di Cannon si colloca nella fascia dell'A-minus prima di qualsiasi ponderazione."
+      "t": "La cifra più informativa è il middle 50% non ponderato: prima di qualsiasi ponderazione, la metà centrale della classe ha una GPA da 3.56 a 3.93."
     },
     {
       "text": "— Class of 2026 · number of testers not published",
@@ -8324,20 +8324,20 @@
       "t": "Non ponderata · mid 50%"
     },
     {
-      "text": "A− range before weighting",
-      "of": "2d6cb28a",
+      "text": "the middle of the class, before weighting",
+      "of": "d75ac26a",
       "at": [
         "cannon:wholeClass.quintiles[3].detail"
       ],
-      "t": "fascia A− prima della ponderazione"
+      "t": "il centro della classe, prima della ponderazione"
     },
     {
-      "text": "These are bands, not a quintile table (a split of the class into fifths). The school publishes no full quintile or decile breakdown, no median GPA and no count of students in each band. The weighted top is modest because of two limits: the 1.0-quality-point cap and the AP/AT maximum in each grade. Publishing these limits counts in Cannon’s favor. But readers used to schools that add more weight will need that context. As printed, the weighted top-10% band (from 4.08) begins below the top of the middle 50% (4.11). The profile does not explain the overlap.",
-      "of": "d66d4324",
+      "text": "These are bands, not a quintile table (a split of the class into fifths). The school publishes no full quintile or decile breakdown, no median GPA and no count of students in each band. The weighted top is modest because of two limits: the 1.0-quality-point cap and the AP/AT maximum in each grade. Publishing these limits counts in Cannon’s favor. But readers used to schools that add more weight will need that context.",
+      "of": "a4dfe118",
       "at": [
         "cannon:wholeClass.gpaNote"
       ],
-      "t": "Queste sono fasce, non una tabella dei quintili (una suddivisione della classe in quinti). La scuola non pubblica alcuna suddivisione completa per quintile o decile, alcuna GPA mediana né alcun conteggio di studenti per fascia. Il tetto ponderato è modesto a causa di due limiti: il cap di 1.0 quality point e il massimo di corsi AP/AT in ciascun anno. Pubblicare questi limiti va a favore di Cannon. Ma i lettori abituati a scuole che aggiungono più peso avranno bisogno di quel contesto. Così come stampata, la fascia ponderata del top 10% (da 4.08) inizia sotto il limite superiore del middle 50% (4.11). Il profilo non spiega la sovrapposizione."
+      "t": "Queste sono fasce, non una tabella dei quintili (una suddivisione della classe in quinti). La scuola non pubblica alcuna suddivisione completa per quintile o decile, alcuna GPA mediana né alcun conteggio di studenti per fascia. Il tetto ponderato è modesto a causa di due limiti: il cap di 1.0 quality point e il massimo di corsi AP/AT in ciascun anno. Pubblicare questi limiti va a favore di Cannon. Ma i lettori abituati a scuole che aggiungono più peso avranno bisogno di quel contesto."
     },
     {
       "text": "Two named Upper School learning-support staff",
@@ -8442,6 +8442,14 @@
         "cannon:wholeClass.middle[2].text"
       ],
       "t": "Università internazionali: St Andrews, Edinburgh, Aberdeen (un'iscrizione confermata del 2023), Manchester, King’s College London e Trinity College Dublin. Inoltre University College Dublin, The American University of Paris, McGill, Toronto, Montreal e Western. Accademie militari e forze armate: le accademie di Air Force, Navy e Coast Guard, The Citadel e VMI. Istituti tecnici: Caltech, Rose-Hulman, Stevens, Colorado School of Mines, RPI, WPI, Illinois Tech, RIT ed Embry-Riddle. HBCU (college e università storicamente afroamericani): Alabama A&M, Clark Atlanta, Elizabeth City State, Howard, NC A&T e NC Central. Inoltre South Carolina State, Southern University and A&M, Spelman, West Virginia State e Winston-Salem State."
+    },
+    {
+      "text": "GPA bands (re-read 2026-12-16): the school replaced the September 2026 profile with revision R9 (created 2026-12-09), now linked from the live College Representatives and College Counseling Resources pages. R9 changed every Class of 2026 GPA band (September: weighted 4.08–4.28 / 3.93–4.11, unweighted 3.85–4.0 / 3.76–3.94), which removed the weighted top-10% overlap the card used to note. Test bands, AP statistics, course counts, the load ceiling and the 218-name 2024–2026 list are unchanged. The old asset URL still serves the September file.",
+      "of": "27a2a792",
+      "at": [
+        "cannon:wholeClass.flags[0].text"
+      ],
+      "t": "Fasce di GPA (rilette il 2026-12-16): la scuola ha sostituito il profilo di settembre 2026 con la revisione R9 (creata il 2026-12-09), ora collegata dalle pagine attive College Representatives e College Counseling Resources. R9 ha cambiato ogni fascia di GPA della Class of 2026 (settembre: ponderata 4.08–4.28 / 3.93–4.11, non ponderata 3.85–4.0 / 3.76–3.94), eliminando la sovrapposizione del top 10% ponderato che la scheda segnalava. Le fasce dei test, le statistiche AP, il numero di corsi, il limite di carico e l'elenco di 218 nomi del 2024–2026 sono invariati. Il vecchio URL del file serve ancora il file di settembre."
     },
     {
       "text": "A stable program that is honest by design. Students keep the same counselor for all four years. It also has a published course-load ceiling, real research defences and a genuine list of where graduates enrolled.",
@@ -8604,18 +8612,10 @@
       "t": "Il vostro profilo 2024–25 ha rifiutato di riportare i punteggi dei test della Class of 2025 in base al principio test-optional, poi il profilo 2025–26 li ha pubblicati per quella stessa classe. Cosa è cambiato?"
     },
     {
-      "text": "As printed, the Class of 2026 weighted top-10% band (4.08–4.28) overlaps the middle 50% (3.93–4.11). How is the top 10% defined?",
-      "of": "1891b25c",
-      "at": [
-        "cannon:verdict.checklist[6]"
-      ],
-      "t": "Così come stampata, la fascia ponderata del top 10% della Class of 2026 (4.08–4.28) si sovrappone al middle 50% (3.93–4.11). Come è definito il top 10%?"
-    },
-    {
       "text": "What does the student-facing counseling curriculum look like grade by grade — how many one-on-one meetings, and when do essays start?",
       "of": "0eab99f5",
       "at": [
-        "cannon:verdict.checklist[7]"
+        "cannon:verdict.checklist[6]"
       ],
       "t": "Com'è il percorso di orientamento rivolto agli studenti anno per anno — quanti incontri individuali, e quando iniziano i saggi?"
     },
@@ -8623,7 +8623,7 @@
       "text": "The profile gives the Class of 2027 one AP/AT course in 10th grade, and the 2026–27 catalog allows two. Which limit applies to today’s sophomores?",
       "of": "ec8f96c2",
       "at": [
-        "cannon:verdict.checklist[8]"
+        "cannon:verdict.checklist[7]"
       ],
       "t": "Il profilo indica per la Class of 2027 un corso AP/AT in 10th grade, e il catalogo 2026–27 ne consente due. Quale limite si applica agli attuali studenti del secondo anno?"
     },

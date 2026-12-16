@@ -7232,8 +7232,8 @@
       ]
     },
     {
-      "t": "La cifra más informativa es el 50% central sin ponderar, de 3.76 a 3.94: el estudiante mediano de Cannon se sitúa en la franja del sobresaliente bajo antes de cualquier ponderación.",
-      "of": "3d52e969",
+      "t": "La cifra más informativa es el 50% central sin ponderar: antes de cualquier ponderación, la mitad central de la promoción tiene un promedio de 3.56 a 3.93.",
+      "of": "02f5b69c",
       "at": [
         "cannon:wholeClass.subhead"
       ]
@@ -7325,15 +7325,15 @@
       ]
     },
     {
-      "t": "franja del sobresaliente bajo antes de ponderar",
-      "of": "2d6cb28a",
+      "t": "el centro de la promoción, antes de ponderar",
+      "of": "d75ac26a",
       "at": [
         "cannon:wholeClass.quintiles[3].detail"
       ]
     },
     {
-      "t": "Son franjas, no una tabla de quintiles (una división de la promoción en quintos). El colegio no publica ningún desglose completo por quintiles o deciles, ni la mediana del promedio, ni el número de estudiantes de cada franja. El techo ponderado es modesto por dos límites: el tope de 1.0 punto de calidad y el máximo de AP/AT de cada curso. Publicar estos límites es un punto a favor de Cannon. Pero quien esté acostumbrado a colegios que ponderan más necesitará ese contexto. Tal como está impresa, la franja ponderada del 10% superior (desde 4.08) empieza por debajo del extremo superior del 50% central (4.11). El profile no explica el solapamiento.",
-      "of": "d66d4324",
+      "t": "Son franjas, no una tabla de quintiles (una división de la promoción en quintos). El colegio no publica ningún desglose completo por quintiles o deciles, ni la mediana del promedio, ni el número de estudiantes de cada franja. El techo ponderado es modesto por dos límites: el tope de 1.0 punto de calidad y el máximo de AP/AT de cada curso. Publicar estos límites es un punto a favor de Cannon. Pero quien esté acostumbrado a colegios que ponderan más necesitará ese contexto.",
+      "of": "a4dfe118",
       "at": [
         "cannon:wholeClass.gpaNote"
       ]
@@ -7427,6 +7427,13 @@
       "of": "7c114d71",
       "at": [
         "cannon:wholeClass.middle[2].text"
+      ]
+    },
+    {
+      "t": "Franjas de GPA (releídas el 2026-12-16): la escuela sustituyó el perfil de septiembre de 2026 por la revisión R9 (creada el 2026-12-09), ahora enlazada desde las páginas en vivo College Representatives y College Counseling Resources. R9 cambió todas las franjas de GPA de la promoción de 2026 (septiembre: ponderado 4.08–4.28 / 3.93–4.11, sin ponderar 3.85–4.0 / 3.76–3.94), lo que eliminó el solapamiento del 10% superior ponderado que señalaba la tarjeta. Las franjas de las pruebas, las estadísticas AP, el número de cursos, el límite de carga y la lista de 218 nombres de 2024–2026 no cambian. La URL antigua del archivo sigue sirviendo el archivo de septiembre.",
+      "of": "27a2a792",
+      "at": [
+        "cannon:wholeClass.flags[0].text"
       ]
     },
     {
@@ -7570,24 +7577,17 @@
       ]
     },
     {
-      "t": "Tal como está impresa, la franja ponderada del 10% superior de la promoción de 2026 (4.08–4.28) se solapa con el 50% central (3.93–4.11). ¿Cómo se define el 10% superior?",
-      "of": "1891b25c",
-      "at": [
-        "cannon:verdict.checklist[6]"
-      ]
-    },
-    {
       "t": "¿Cómo es el plan de orientación dirigido a los estudiantes curso por curso — cuántas reuniones individuales, y cuándo empiezan los ensayos?",
       "of": "0eab99f5",
       "at": [
-        "cannon:verdict.checklist[7]"
+        "cannon:verdict.checklist[6]"
       ]
     },
     {
       "t": "El profile fija para la promoción de 2027 una asignatura AP/AT en 10.º grado, y el catálogo de 2026–27 permite dos. ¿Qué límite se aplica a los actuales estudiantes de segundo año?",
       "of": "ec8f96c2",
       "at": [
-        "cannon:verdict.checklist[8]"
+        "cannon:verdict.checklist[7]"
       ]
     },
     {

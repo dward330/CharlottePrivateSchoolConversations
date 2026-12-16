@@ -392,7 +392,7 @@ const colleges = [
 ]
 
 const PROFILE_2627 =
-  'https://resources.finalsite.net/images/v1791909516/cannonschoolorg/i5lqf0krxcb4uejss6ul/Cannon_2526_Profile.pdf'
+  'https://resources.finalsite.net/images/v1796851491/cannonschoolorg/teszeousb1hhjiwgiz50/2026-2027_Student_Profile_R8_.pdf'
 const PROFILE_2425 =
   'https://resources.finalsite.net/images/v1727105974/cannonschoolorg/q6vdhpxfxelejegmx4n8/2024-2025_StudentProfile_87212e_webemail.pdf'
 const COUNSELING = 'https://www.cannonschool.org/academics/college-counseling'
@@ -749,7 +749,7 @@ export const cannon: CollegeSupportProgram = {
     headline:
       'Cannon publishes a top-10% band and a middle-50% band for both tests and both GPAs — a genuinely useful shape, reported in a format that is not percentiles.',
     subhead:
-      'The most informative figure is the unweighted middle 50% of 3.76–3.94: the median Cannon student sits in the A-minus range before any weighting.',
+      'The most informative figure is the unweighted middle 50%: before any weighting, the middle half of the class has a GPA from 3.56 to 3.93.',
     scoreTables: [
       {
         title: 'SAT score percentiles',
@@ -769,13 +769,13 @@ export const cannon: CollegeSupportProgram = {
     gpaTitle: 'GPA distribution',
     gpaHint: '— Class of 2026, cumulative through grade 11 · transfers excluded',
     quintiles: [
-      { label: 'Weighted · top 10%', gpa: '4.08–4.28', detail: 'a modest ceiling, by design' },
-      { label: 'Weighted · mid 50%', gpa: '3.93–4.11', detail: 'the middle of the class' },
-      { label: 'Unweighted · top 10%', gpa: '3.85–4.0', detail: 'A-range' },
-      { label: 'Unweighted · mid 50%', gpa: '3.76–3.94', detail: 'A− range before weighting' },
+      { label: 'Weighted · top 10%', gpa: '4.22–4.28', detail: 'a modest ceiling, by design' },
+      { label: 'Weighted · mid 50%', gpa: '3.72–4.09', detail: 'the middle of the class' },
+      { label: 'Unweighted · top 10%', gpa: '3.98–4.0', detail: 'A-range' },
+      { label: 'Unweighted · mid 50%', gpa: '3.56–3.93', detail: 'the middle of the class, before weighting' },
     ],
     gpaNote:
-      'These are bands, not a quintile table (a split of the class into fifths). The school publishes no full quintile or decile breakdown, no median GPA and no count of students in each band. The weighted top is modest because of two limits: the 1.0-quality-point cap and the AP/AT maximum in each grade. Publishing these limits counts in Cannon’s favor. But readers used to schools that add more weight will need that context. As printed, the weighted top-10% band (from 4.08) begins below the top of the middle 50% (4.11). The profile does not explain the overlap.',
+      'These are bands, not a quintile table (a split of the class into fifths). The school publishes no full quintile or decile breakdown, no median GPA and no count of students in each band. The weighted top is modest because of two limits: the 1.0-quality-point cap and the AP/AT maximum in each grade. Publishing these limits counts in Cannon’s favor. But readers used to schools that add more weight will need that context.',
     support: [
       {
         label: 'Two named Upper School learning-support staff',
@@ -808,7 +808,12 @@ export const cannon: CollegeSupportProgram = {
         text: 'International universities: St Andrews, Edinburgh, Aberdeen (a confirmed 2023 enrollment), Manchester, King’s College London and Trinity College Dublin. Also University College Dublin, The American University of Paris, McGill, Toronto, Montreal and Western. Service academies and the military: the Air Force, Naval and Coast Guard academies, The Citadel and VMI. Technical institutes: Caltech, Rose-Hulman, Stevens, Colorado School of Mines, RPI, WPI, Illinois Tech, RIT and Embry-Riddle. HBCUs (historically Black colleges and universities): Alabama A&M, Clark Atlanta, Elizabeth City State, Howard, NC A&T and NC Central. Also South Carolina State, Southern University and A&M, Spelman, West Virginia State and Winston-Salem State.',
       },
     ],
-    flags: [],
+    flags: [
+      {
+        kind: 'verify',
+        text: 'GPA bands (re-read 2026-12-16): the school replaced the September 2026 profile with revision R9 (created 2026-12-09), now linked from the live College Representatives and College Counseling Resources pages. R9 changed every Class of 2026 GPA band (September: weighted 4.08–4.28 / 3.93–4.11, unweighted 3.85–4.0 / 3.76–3.94), which removed the weighted top-10% overlap the card used to note. Test bands, AP statistics, course counts, the load ceiling and the 218-name 2024–2026 list are unchanged. The old asset URL still serves the September file.',
+      },
+    ],
     sources: [
       { label: 'cannonschool.org — 2026–27 School Profile (testing distribution, GPA bands)', url: PROFILE_2627 },
       { label: '2024–25 School Profile (the year test scores were withheld)', url: PROFILE_2425 },
@@ -854,7 +859,6 @@ export const cannon: CollegeSupportProgram = {
       'AP exams are optional here. What share of students in AP and AT courses actually sit the exam, what share scored 4 or 5 rather than just 3+ — and does the 90.16% count students or exams?',
       'What were the total merit-scholarship offers for the last graduating class? No dollar figure is published anywhere.',
       'Your 2024–25 profile declined to report Class of 2025 test scores on test-optional principle, then the 2025–26 profile published them for that same class. What changed?',
-      'As printed, the Class of 2026 weighted top-10% band (4.08–4.28) overlaps the middle 50% (3.93–4.11). How is the top 10% defined?',
       'What does the student-facing counseling curriculum look like grade by grade — how many one-on-one meetings, and when do essays start?',
       'The profile gives the Class of 2027 one AP/AT course in 10th grade, and the 2026–27 catalog allows two. Which limit applies to today’s sophomores?',
     ],

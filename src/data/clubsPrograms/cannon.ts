@@ -43,7 +43,7 @@ const WINTERM = 'https://www.cannonschool.org/academics/upper-school/winterm'
 const MS_STUDENT_LIFE =
   'https://www.cannonschool.org/cannon-life/student-life/middle-school-student-life'
 const PROFILE_2627 =
-  'https://resources.finalsite.net/images/v1791909516/cannonschoolorg/i5lqf0krxcb4uejss6ul/Cannon_2526_Profile.pdf'
+  'https://resources.finalsite.net/images/v1796851491/cannonschoolorg/teszeousb1hhjiwgiz50/2026-2027_Student_Profile_R8_.pdf'
 
 export const cannon: ClubsProgram = {
   affinity: {
