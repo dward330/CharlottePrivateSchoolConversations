@@ -1,7 +1,7 @@
 ---
 name: addschoolglancedd
 title: Add Davidson Day School to School at a Glance (four tiles, five cards) and fix The Arts' venue text, English first
-status: in-progress
+status: english-done
 phases: 2
 created: 2026-12-16
 branch: feat/addschoolglancedd
@@ -697,3 +697,29 @@ school) and `the-arts` (the changed venue strings).
 - **`audit:mobile`** (default scope: 6 pages, the Glance areas and Davidson Day's changed
   Arts and Sports cards, 320/360/390): 0 broken, 0 page overflow. Three Sports tables scroll
   sideways inside their own boxes (by design).
+
+### Adversarial review 2026-12-16
+
+- **Pass 1** (commit reviewed `4c66919a`): 9 found, 7 confirmed, 2 rejected, 7 fixed, 0
+  declined.
+  - #1 (R1) must-fix, The Arts ladder headline still said "no named arts facility": fixed.
+  - #2 (R3) must-fix, Step 10 expected "Red, white and navy" by name in `DATA-SCHEMA.md`:
+    fixed by recording the deviation above (the generator prints headed groups as a count).
+  - #3 (R2) should-fix, The Arts Lower School row said the art studio "is the only arts room
+    the school names publicly": fixed ("the Lower School’s own arts room").
+  - #4 (R5) should-fix, McAlister's Early Childhood title was not quoted in the record:
+    fixed (S13 quote in K27, re-ingested).
+  - #5 (R6) minor, Haversack "is building" against construction from early 2027: fixed ("is
+    paying to build and outfit").
+  - #6 (R7) minor, the endowment definition said "a school": fixed ("the school").
+  - #7 (R8) minor, the SACS entry text started with "(SACS)": fixed (Providence Day's
+    wording plus the profile citation).
+  - R4 rejected: Implementation notes are written after the review; they now cover it.
+  - R9 rejected: Sports' 2019–20 Cup is not a contradiction, and a 2020 History entry has no
+    source on the school's History page.
+- **Pass 2** (fix diff `4c66919a..9f9beae5`): 1 found, 1 confirmed, 0 rejected, 1 fixed, 0
+  declined. #1 minor, the Freshness note claimed two readings were recorded in a section
+  that lacked them: fixed (S5 line added; performing-arts reading pointed to the Arts record).
+- **Pass 3** (fix diff `9f9beae5..c1c99366`): 0 found.
+- **Pass 4:** skipped, because nothing was fixed or changed after pass 3.
+- Fixed, not re-reviewed: none. Open: none.
