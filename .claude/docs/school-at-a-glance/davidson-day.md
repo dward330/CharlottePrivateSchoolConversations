@@ -454,8 +454,15 @@ Claude in Chrome for the build (same-origin fetch, parsed text):
  to break ground on Gateway Campus in late November or early December 2026, with
  construction beginning in earnest in early 2027." The card prints the 2027 start and the
  fall 2028 opening, not the dated groundbreaking.
+- S5 (https://www.davidsonday.org/about/leadership): the team list still reads "… Head of
+ Middle and Upper School Tia Hill Director of College Counseling Chuck LaRusso Director of
+ Learning Services Liz McAlister Head of Lower School Jeremy Randazza Director of Facilities
+ Chris Turner Director of Athletics Board of Trustees …". Unchanged.
 - S13 (https://www.davidsonday.org/academics/early-childhood): "Head of Early Childhood &
  Lower School Liz McAlister" (added to K27).
+- The performing-arts page (https://www.davidsonday.org/student-life/arts/performing-arts)
+ was read for The Arts' venue fix; that reading is in the Arts record's Method entry
+ (`Venue re-check 2026-12-16 (plan addschoolglancedd)`), not here.
 - https://www.davidsonday.org/about/our-campus (Sports' old citation): HTTP 404, not a
  redirect. Sports now cites S3.
 - Colors: davidsonday.org paints rgb(6, 32, 66) on its section headings (h2.fsElementTitle)
@@ -511,3 +518,4 @@ search). S17 re-downloaded: byte-identical (SHA-1 above). All read the same.
 - https://www.davidsonday.org/p/~board/all-school-news/post/davidson-day-announces-new-mission-statement-and-core-values
 - https://www.davidsonday.org/p/~board/all-school-news/post/davidson-day-hosts-25th-anniversary-celebration
 - https://www.davidsonday.org/p/~board/all-school-news/post/davidson-day-welcomes-new-head-of-school
+- https://www.davidsonday.org/student-life/arts/performing-arts

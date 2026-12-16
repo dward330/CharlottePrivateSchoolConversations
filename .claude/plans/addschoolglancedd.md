@@ -628,8 +628,10 @@ school) and `the-arts` (the changed venue strings).
   The pages the build relied on were still read in Claude in Chrome the same day: Our
   Campuses (Gordon Theater, Yates Gymnasium), Gateway Campus (groundbreaking still "late
   November or early December 2026", construction "in earnest in early 2027"), Our Leadership,
-  Early Childhood and the performing-arts page. Recorded under the record's new
-  `### Re-verification 2026-12-16 (plan addschoolglancedd, implement)`.
+  Early Childhood and the performing-arts page. The first four are recorded under the
+  School at a Glance record's new `### Re-verification 2026-12-16 (plan addschoolglancedd,
+  implement)`; the performing-arts page is in the Arts record's `### Venue re-check
+  2026-12-16 (plan addschoolglancedd)`.
 - **Colors (Step 4):** the Learning Support pair stays. davidsonday.org paints `#062042` on
   its section headings (`h2.fsElementTitle`) and `#C41A3B` on its search and solid primary
   buttons. Checked legible at 1280 light and dark.
