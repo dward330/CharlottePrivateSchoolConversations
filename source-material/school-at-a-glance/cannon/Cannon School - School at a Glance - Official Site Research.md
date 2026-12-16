@@ -234,7 +234,8 @@ page `/site-map-cannon` was used.
   (secondary source for finances only). Not printed.
 - K12 (Aug 3 2026): "During the 2025–2026 school year, the Cannon community invested
   $1,429,056 in the school through annual giving, campaign support, endowment gifts,
-  corporate partnerships, and other philanthropic initiatives." · "This year, donors
+  corporate partnerships, and other philanthropic initiatives." · "One of the most impactful
+  ways our community supports Cannon each year is through the Cannon Fund. This year, donors
   contributed $697,338, including $620,267 in unrestricted support, reaching 95% of our
   $650,000 goal." · "Half of all current families supported the Cannon Fund, with 51% making
   a gift to the school in some capacity. Cannon's Board of Trustees once again achieved 100%
@@ -251,7 +252,9 @@ page `/site-map-cannon` was used.
   School". The campaign launched Feb 18 2025 (K18).
 - K17: "The Upper School project broke ground in June 2025 and was completed in August 2026,
   remaining on schedule and on budget throughout construction." Ribbon cutting "on Friday,
-  August 21".
+  August 21". Also K17: "The project also includes dedicated Academic Resource Centers (ARCs)
+  in the Lower, Middle, and Upper Schools, providing comprehensive academic support for
+  students from Junior Kindergarten through Grade 12."
 - K16: "Built in 2014 and fully funded by gifts from more than 400 families as part of the
   $7.4 million Building Bright Futures Campaign, the 11,486 square-foot Cindric Performing
   Arts Center (CPAC)". (The 11,486 sq ft is The Arts' figure; not restated.)
@@ -355,6 +358,11 @@ Other dated milestones on the school's own pages:
   faculty. Different bases, both printed with their basis.
 - **Dr. Regina Nixon's role.** K4 "Head of Lower School"; K6 adds "Assistant Head of School".
   K6 is the newer announcement; print both roles.
+- **Krista Johns's title.** K4 (Leadership & Boards, live) "Krista Johns Director of Arts". The
+  Arts area's research (`source-material/the-arts/cannon/Cannon - The Arts - Arts Redesign Deep Research.md`)
+  records her as "Visual Art Director" since 2022, and the Arts card says she "directs Visual
+  Art". The live page wins here; the Arts line is left for `/site-recheck` (outside plan
+  `addschoolglancecannon`).
 - **Gratitude Report leadership list.** K13 lists the 2025–26 board and leaders (Heads of
   Upper and Middle School then: Fabio Hurtado, Carla Moyer; secretary Adam Wittwer). K4 is
   current for 2026–27 and wins.
@@ -442,3 +450,12 @@ and a full-time assistant"; K15 "established in 2012"; K14 "gifts of $50,000 or 
 School"; K23 "Established in 2020"; K5 "more than 2,000 alumni". The Gratitude Report page's
 headings carry only giving-level ranges, no totals. K12, K17 and K25 were read once, the same
 day.
+
+### Re-verification 2026-12-16 (plan addschoolglancecannon, implement)
+
+Read again in Claude in Chrome during the implementation's review (pass 1), same day:
+K17 carries the sentence on Academic Resource Centers in the Lower, Middle and Upper Schools
+(added above under *Finances*); K12 names the Cannon Fund in the sentence before "$697,338"
+(added above); K4 still lists "Krista Johns Director of Arts". The homepage's computed colors
+were also read: headings and fast-fact figures rgb(135, 33, 46) (#87212e); the theme CSS's
+gold rgb(227, 158, 37) (#e39e25) on the yellow callout cards and the utility-nav hover.

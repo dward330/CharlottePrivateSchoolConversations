@@ -297,6 +297,7 @@ export const cannon: SchoolGlanceProgram = {
       'SAIS is named only in the 2026–27 profile PDF; the homepage says “accredited” and About “nationally accredited” (user accepted naming SAIS, 2026-12-16, as for Charlotte Latin).',
       'The Nixon story carries no date; Leadership & Boards still lists her as Head of Lower School only. The story is the newer page.',
       'The 2025–26 Gratitude Report lists that year’s leaders and board; Leadership & Boards is current.',
+      'Krista Johns: Leadership & Boards lists her as Director of Arts; The Arts card, from older research, says she directs Visual Art (director since 2022). The live page wins here; the Arts line is left for /site-recheck.',
       'College Support also prints SAIS and the six memberships.',
       'History’s 1984 first accreditation names no body.',
     ],
@@ -322,7 +323,7 @@ export const cannon: SchoolGlanceProgram = {
         icon: 'heart',
         title: 'Total giving, 2025–26',
         value: '$1,429,056',
-        text: 'Gifts to the yearly fund, the building campaign, the endowment and corporate partners.',
+        text: 'Annual giving, campaign gifts, endowment gifts, corporate partnerships and other giving.',
       },
       {
         icon: 'heart',
@@ -354,7 +355,7 @@ export const cannon: SchoolGlanceProgram = {
         title: 'A Flourishing Future',
         href: FLOURISHING.url,
         value: '$4.3 million',
-        text: 'The goal of the campaign for the Upper School expansion. Gifts passed it by January 9, 2026.',
+        text: 'The original goal of the campaign for the Upper School expansion. Gifts passed it by January 9, 2026.',
       },
       {
         icon: 'bank',
@@ -443,7 +444,7 @@ export const cannon: SchoolGlanceProgram = {
           {
             chip: { year: '2008' },
             title: 'An Upper School addition',
-            text: 'A nearly 18,000-sq. ft. addition brings eighteen classrooms and three science labs, and the track and field is rebuilt. Cannon joins the CISAA athletic conference and adopts “Go Beyond” as its motto.',
+            text: 'A nearly 18,000-sq. ft. addition brings eighteen classrooms and three science labs, and the track and field is modernized. Cannon joins the CISAA athletic conference and adopts “Go Beyond” as its motto.',
           },
           { chip: { year: '2011' }, title: 'A new front entrance' },
           {
@@ -526,6 +527,7 @@ export const cannon: SchoolGlanceProgram = {
       'The 990 gives 1968 as the year of formation; History’s narrative has parents meeting in 1968. The school opened in 1969.',
       'History’s narrative names one founding parent; the card says “local parents”.',
       'Left out as minor: a 2010 reading garden, the Legacy Society (2012), the Distinguished Alumni Awards (2020).',
+      'Matthew Gossage as “the first with the title Head of School”: History calls the first five heads “Headmaster” and Gossage the “sixth Head of School”; the page does not say the title changed.',
       'The Cindric Performing Arts Center’s 2014 opening is also printed by The Arts.',
     ],
   },
