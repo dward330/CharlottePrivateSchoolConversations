@@ -1,7 +1,7 @@
 ---
 name: addschoolglancecannon
 title: Add Cannon School to School at a Glance (four tiles, five cards), English first
-status: english-done
+status: implemented
 phases: 2
 created: 2026-12-16
 branch: feat/addschoolglancecannon
@@ -628,3 +628,42 @@ added, so `src/locales/*.json` do not change.
 - **Pass 3 / pass 4:** skipped (pass 2 led to no fix; nothing changed after it).
 - **Fixed, not re-reviewed:** none. **Open:** the Arts card's Krista Johns line (outside
   scope; for `/site-recheck`).
+
+### Phase 2 (2026-12-16)
+
+- **English approved** by the user before Phase 2 ran (fresh window).
+- **Splice (P2-1):** `school-at-a-glance` 455 kept, 118 added (1,128 words), 0 dropped per
+  locale. None of Cannon's verify notes is extracted, so all 118 units are parent-facing.
+- **Translation (P2-2):** one translator per locale, each in its own scratch folder, wrote a
+  stamp→translation map with its own self-check. The maps were checked centrally (every English
+  figure present, no added figure, no bidi mark, no foreign script) and applied by `of`.
+- **Fixed at the checks:**
+  - `i18n:leaks`: fr and it had left `Cannon Fund, 2025–26` bare; now each uses its own `Latin
+    Fund, 2025–26` form (fr `Le Cannon Fund`, it with *fondo annuale*). te and it had kept `The
+    Texas Grace Audio Lab` whole; now te glosses it and it writes *Il*. fa and ar keep the Fund
+    title bare with the Arabic comma, as their Latin Fund title does.
+  - bn wrote উদযাপন without the ZWNJ its shipped file uses; aligned.
+  - Keeps: `Adaptive Expertise` (bare in six locales, the school's named philosophy) and es/fr
+    `65 acres` (the same word, like `117 acres`).
+- **Overlays (P2-3)** rebuilt in all nine locales (573 entries each). **NOTES.md (P2-4):** a dated
+  *Cannon added* paragraph.
+- **Design project (P2-5):** `list_files` worked. *Home* re-captured at `8c00b9c7` (Cannon 12
+  research areas, 598 source documents) and verified byte for byte. `app-css/app-1.css` was one
+  rule behind the app (`table.compare-pin-table`, from #590, not this plan), so it was re-written
+  and verified too; chunks 2–4 match. The project has no Cannon school page, and its *Financial
+  Aid & Tuition* file shows only that unchanged area. `As Built - Index.md` gained a refresh note;
+  `design-sync.md`'s coverage table now lists five schools, with a new log row.
+- **Checks:**
+  - `npm run build` green across every chained gate (`check:live`, `check:runtime`,
+    `check:dates`, `check:moneytext` included).
+  - `check_figures.py` and `check:sepdrift` clean in all nine; `check:digits` 1,062 units, 0 to
+    review.
+  - `check:fr`, `check:fa`, `check:hi`, `check:bidi`, `check:currency`, `check:money`,
+    `check:spans` pass; `i18n:leaks` shows only the keeps above in this area.
+  - `check_work_integrity.mjs` clean at HEAD.
+  - Hand spot-check in es and hi.
+- **Browser (installed Chrome, headless, every card open):** all nine locales (es, hi, fa, fr, it,
+  te at 1280; fa, ar, bn, ht at 390): five cards, 0 overflow, no verify text, 0 of 8–11 year
+  spans drawn out of order in fa and ar. The only English in non-Latin locales is kept names, the
+  acronym list and the Leadership Team job titles kept with a native gloss.
+  `audit:daterender` and `audit:mobile` at default scope pass (no render-code change).
