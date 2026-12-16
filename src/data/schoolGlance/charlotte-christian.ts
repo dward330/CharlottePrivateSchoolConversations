@@ -27,10 +27,10 @@
 // scripts/data_dependents.json): the Center for Worship and Performing Arts'
 // Fall 2017 opening (The Arts); the November 2022 opening of the Harvick Field
 // House, Guy Field and the tennis courts, and the Saleh Athletic Center
-// (Sports); the more than 130 churches families belong to, and "independent
-// and non-denominational" (Faith & Spiritual Life prints both); and the net
-// assets, which match the same year's Form 990 that Financial Aid & Tuition's
-// prose prints.
+// (Sports); and the more than 130 churches families belong to, and
+// "independent and non-denominational" (Faith & Spiritual Life prints both).
+// The net assets agree with the same year's Form 990 ($63,603,101), which is
+// recorded in Financial Aid & Tuition's research but not shown on the page.
 //
 // `colors` are the pair Charlotte Christian's Faith & Spiritual Life section
 // already uses, royal blue #1e40af (the badge color in src/data/brands.ts) and
@@ -336,7 +336,7 @@ export const charlotteChristian: SchoolGlanceProgram = {
     sources: [TAX, REPORT, REPORT_PAGE, ENDOWMENT, ANNUAL_FUND, GIVING_DAY],
     verify: [
       'Endowment: Form 990 for tax year 2024 (July 2024 – June 2025), Schedule D, Part V, line 1g, column (a), read on ProPublica 2026-12-16. ProPublica shows no submission date (PDF stamp 2026072824435547). The site gives no size. Board-designated 56.490%, permanent 43.510% (not printed).',
-      'Net assets: the annual report’s $63.6 million agrees with the same year’s 990 ($63,603,101), which Financial Aid’s prose prints. Revenue and expenses stay there.',
+      'Net assets: the annual report’s $63.6 million agrees with the same year’s 990 ($63,603,101), recorded in Financial Aid & Tuition’s research (not shown on the page). Revenue and expenses are left to that area.',
       'The annual report’s Financial Assistance contributions row belongs to Financial Aid & Tuition; not printed.',
       'Total debt ($18.6 million on June 30, 2025, from the annual report) is left out: the user’s call, 2026-12-16, as it may read more negatively than intended.',
       'Percentages are printed with the report’s decimal (user, 2026-12-16).',
@@ -460,7 +460,7 @@ export const charlotteChristian: SchoolGlanceProgram = {
             chip: { year: '2027' },
             title: 'The Saleh Athletic Center',
             href: CAMPUS_PLAN.url,
-            text: 'The last building in the Master Campus Plan is due to open in January 2027, with a gym that seats more than 1,100.',
+            text: 'The last building in the Master Campus Plan is due to open in January 2027, with a gym for all school events and chapels.',
           },
         ],
       },

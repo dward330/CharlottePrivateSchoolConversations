@@ -172,7 +172,8 @@ on the first card; that changed at the English review.)
   the Saleh Athletic Center (Sports). It also restates two facts Faith & Spiritual Life
   prints: families from more than 130 different Christian churches, and that the school is
   independent and non-denominational. Its net assets ($63.6 million) match the same year's
-  Form 990 ($63,603,101), which Financial Aid & Tuition's deep-dive prose prints.
+  Form 990 ($63,603,101), recorded in Financial Aid & Tuition's research (not shown on the
+  page).
 - **Check the school's other cards first.** A fact another area also states (an opening
   year, a campus figure) must agree with it or stay out of this area; the conflict goes
   under *Stated two ways* in the research record.

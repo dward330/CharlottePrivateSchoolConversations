@@ -711,7 +711,7 @@ added, so `src/locales/*.json` do not change.
 ### Phase 2 — Locales
 
 - [ ] `npm run build` green (`check:live`, `check:runtime`, `check:dates`, `check:moneytext`)
-- [ ] Step 3b: the Sports and College Support overlays resolve the three changed units in all
+- [ ] Step 3b: the Sports and College Support overlays resolve the four changed or added units in all
       nine locales (`check:live` green; `check:digits` shows 46 and `3,164,588` in each)
 - [ ] `python3 scripts/check_figures.py --topic school-at-a-glance` (per its usage) and
       `npm run check:sepdrift -- --lang <code>` for all nine
