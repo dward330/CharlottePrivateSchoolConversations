@@ -310,10 +310,14 @@ From C1 unless marked.
   View Filing; the Schedule D frame was opened at its own URL ("TY 2024 Form 990
   Schedule D").
 - Facts already printed by another area and therefore restated only where they must match:
-  442 Upper School students (College Support); net assets $63.6 million (Financial Aid &
-  Tuition's research records $63,603,101 from the same year's 990, not shown on the page); the Center for Worship and
-  Performing Arts, Fall 2017 (The Arts); Harvick Field House and Guy Field, November 2022,
-  and the Saleh Athletic Center (Sports).
+  the Center for Worship and Performing Arts, Fall 2017 (The Arts); Harvick Field House and
+  Guy Field, November 2022, and the Saleh Athletic Center (Sports); families from more than
+  130 different Christian churches, and "independent and non-denominational" (Faith &
+  Spiritual Life).
+- Checked against another area's records but not printed there: 442 Upper School students
+  (College Support names it only in a dev-only verify flag); net assets $63.6 million, which
+  agree with the same year's 990 ($63,603,101), recorded in Financial Aid & Tuition's
+  research and not shown on the page.
 - Left out on purpose: AP and honors counts, scholarship totals, state championship counts,
   sports and arts details, tuition and aid, the Financial Assistance contributions row (the
   aid area prints it), the 990's revenue and expenses, the core values (Faith & Spiritual

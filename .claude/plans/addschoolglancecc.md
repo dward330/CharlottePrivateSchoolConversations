@@ -739,3 +739,121 @@ added, so `src/locales/*.json` do not change.
 
 - None open. If the build day's re-verification (Step 2) finds a moved figure, the live page
   wins and the change goes in *Implementation notes*.
+
+## Implementation notes
+
+### Phase 1 (2026-12-16)
+
+- **Freshness gate (Step 2) not run:** the build day is the plan's own date, 2026-12-16, so
+  every value was read the same day.
+- **Ingest (Step 3):** the four topics were ingested one by one. `schools.json` came back
+  reordered (about 7,600 lines), so HEAD's order was restored, keeping its trailing newline. The
+  real change is 15 lines: one new matrix row and one new document. Every other school's
+  regenerated note changed only its date and was reverted. The Sports, College Support
+  and Course Offerings content files gained only their new paragraphs. `check:metrics`
+  found no new unmatched subtopic (its one row, Charlotte Christian Sports "Podcast Episode
+  33 Saleh Athletic Center", is already on `main`).
+- **Colors (Step 4):** kept the Faith & Spiritual Life pair, `{ brand: '#1e40af', gold:
+  '#60a5fa' }`. charlottechristian.com paints one blue, `rgb(0, 50, 160)` (#0032a0), on its
+  headings, its Visit / Inquire / Apply buttons and its division tiles, and no second
+  accent. Read from the homepage's computed styles in Claude in Chrome. The reason is in the
+  file's header. Browser: figures 7.8:1 (light) and 8.4:1 (dark), word chips 8.2:1 and 6.7:1.
+- **Every source constant is cited** by at least one card; none was dropped.
+- **Deviation, College Support source label (Step 10):** the plan gave "charlottechristian.com
+  — Celebrating Seniors 2026 (PDF)". The card's other sources carry no domain prefix and say
+  what each source backs, so the new one reads "Celebrating Seniors 2026 (PDF; the Class of
+  2026 scholarship total, through 5/18/26)".
+- **Coverage floor (Step 9):** Charlotte Christian 10/13 → 11/13 areas, 41/46 Compare rows
+  unchanged. Davidson Day stays the floor at 34/46 rows (73%), 9/13 areas. `check:cardlink`:
+  ok, no update needed.
+- **`check:live` is red in Phase 1, as expected.** It names exactly the three stamps Step 10
+  changed, in all nine locales: Sports `7f50bed2` (subhead) and `28b0f304` (baseball text),
+  and College Support `8c9d7af9` (the 2026 scholarship line). The new verify flag has no
+  overlay entry yet, so it is not reported. Phase 2 Step 3b re-splices all four. Every gate
+  after `check:live` in the build chain was run on its own and passed: `check:chrome`,
+  `check:runtime`, `check:moneytext`, `check:dates`, `check:spans`, `check:news`,
+  `check:photos` and `check:cardlink`. The gates before it also passed, including
+  `check:schema`, `check:spelling` (0), `check:cup` and `check:consistency` (R1–R7, R9–R16
+  clean). This is the same precedent as `cannoncup`, `carmelchristiancup` and `ccaid`.
+- **Checks:** `tsc -b` is clean. `check:plain` is 0 flagged and 0 above grade 10 in the
+  new file; the Sports and College Support files are clean. R8 shows no new conflict (1334 vs
+  "more than 1,300" agree; the AP 22 vs 21 pair is the one this plan reviewed). Student-name
+  check on the data file, content JSON, docs note, record, the three edited records' new
+  paragraphs and the schema doc: clean, only adults in staff and trustee roles.
+  `notify_dependents.test.mjs` 8/8, and simulated hook edits print every new and widened item.
+- **Browser (installed Chrome, headless, `vite preview`), 1280 light, 1280 dark and 390,
+  every card open:**
+  - Order: Welcome → School at a Glance → Latest News.
+  - Four tiles: `1,334` · `95%` · `1950` · `18 - 24`. Five cards, two-up when closed, with
+    History across the last row.
+  - NOT STATED chips 1 / 1 / 0 / 0 / 0, with the legend on the first two cards only.
+  - "10 entries" and "22 entries" scroll boxes. The Master Campus Plan, CWPA, Apple and
+    Saleh entries link to their pages.
+  - No verify text in production; 0 overflow.
+  - `#school-at-a-glance/history` lands and opens.
+  - Country Day's, Latin's and Providence Day's tiles and card counts are unchanged.
+  - Step 10: the subhead and tile read 46, the baseball text says 46, and the scholarship
+    list shows `$3,164,588` beside the 2025 line. The verify flag is absent in production.
+- **`audit:mobile` (default scope):** 4 pages at 320, 360 and 390 px, 0 broken, 0 overflow.
+- **User changes at the English review (2026-12-16), after pass 1 began:**
+  - Removed the Students & Campus "Enrollment, 2022–23" cell (the yearly trend). The current
+    1,334 already gives enrollment. Students & Campus now has 10 cells.
+  - Removed the Finances "Total debt" cell, because it "may come off more negative than
+    anticipated to the viewers". The headline no longer names the debt, and the $20 million
+    loan sentence went with the cell. A dev-only verify note records the omission. Finances
+    now has 9 cells.
+  - Made it a **standing rule for every school** (user: "yes"): the `school-at-a-glance`
+    skill never carries a school's debt. It is in the skill's Hard constraints and Step 2
+    table, the area README, `gen_data_schema.mjs` → `DATA-SCHEMA.md`, `SKILLS.md` and the
+    Skills Guide (source updated and republished to its artifact). No other shipped school
+    carried a debt figure.
+- **Wording changed from the plan's draft at review** (all listed under the review below):
+  - Hendrick Center: "It opens for the 2014–15 school year."
+  - Grades served: "A Christ-centered, college-prep, independent, non-denominational school."
+  - Saleh: "…due to open in January 2027, with a gym for all school events and chapels."
+  - Giving Day: "for an added Lower School classroom, a renovated workroom and a new bookroom".
+  - Students & Campus headline: "Most classes have 18 to 24 students".
+  - Restated from Faith & Spiritual Life and now registered: the more than 130 churches and
+    "independent and non-denominational".
+
+### Adversarial review 2026-12-16
+
+Four passes. Each was a fresh agent on `.claude/skills/implement/review.md`, and passes 2–4
+were in second-pass mode.
+
+| Pass | Scope | Found | Confirmed | Rejected | Fixed | Declined |
+|---|---|---|---|---|---|---|
+| 1 | `main...bd492a80` | 10 | 9 | 1 | 9 | 0 |
+| 2 | `bd492a80..0d7a53f4` (pass-1 fixes + the user's two cell removals) | 4 | 3 | 1 | 3 | 0 |
+| 3 | `0d7a53f4..f7d8e70e` (pass-2 fixes + the no-debt skill rule) | 1 | 1 | 0 | 1 | 0 |
+| 4 | `f7d8e70e..94954ba9` (pass-3 fix) | 1 | 1 | 0 | 1 | 0 |
+
+Pass 1:
+- R1 fixed: the Hendrick Center entry's "with space for every grade level" had no source; dropped.
+- R2 fixed: the Sports `//` comment and the Sports record blamed the 2025–26 titles for the 42 and 44. The arithmetic rules that out (45 and 47). They now say neither matches the itemized list. 46 is unchanged.
+- R3 fixed: the Faith & Spiritual Life restatements (130+ churches; "independent and non-denominational") are now in the header comment, both dependents entries, the README and the generator.
+- R4 rejected: "the plan has no Implementation notes". They are written at the review's closing step by design (this section).
+- R5 fixed: the Giving Day workroom was renovated, not new.
+- R6 fixed: two Course Offerings record lines ("Nothing in the app prints 22", and the Metrics row's "corroborated"); re-ingested.
+- R7 fixed: Phase 2 Step 3b expects 2 College Support units (the verify flag is extracted as prose).
+- R8 fixed: "day school" and "main gym" had no source and now use the school's own words.
+- R9 fixed: the dependents, README and generator wording on net assets is aligned.
+- R10 fixed: the headline now reads "Most classes have 18 to 24 students".
+
+Pass 2:
+- R1 fixed (must-fix): History's Saleh seating ("more than 1,100") sat beside the Sports note "Seating capacities are not published for any Charlotte Christian venue". The seating figure is dropped from History. The Sports note itself is out of date (the school's Capital Giving page publishes the 1,100); that is outside this plan's scope.
+- R2 fixed: four places said Financial Aid "prints" the 990's $63,603,101. It is only in unrendered research.
+- R3 fixed: the Phase 2 checklist count (four units).
+- R4 rejected: the plan body still shows the drafted cells. The plan body is the record of intent; changes are recorded here.
+
+Pass 3:
+- R1 fixed: the research record still said Financial Aid "prints" the 990 figures (two lines); re-ingested.
+
+Pass 4:
+- R1 fixed, **not re-reviewed** (no fifth pass): the net-assets item sat under the record's "Facts already printed by another area" list. Fixed in the same move: 442 Upper School students was moved to a new "checked but not printed there" line, and the two Faith & Spiritual Life restatements were added to the printed list. Research-only (Method is not exported to the content JSON); re-ingested, the note changed and the content JSON did not.
+
+**Fixed, not re-reviewed:** pass-4 R1 (the research record's Method list). **Open:** none.
+
+Suggestion outside the plan, not in the diff: the Sports facilities note says no Charlotte
+Christian venue's seating is published, but Capital Giving publishes the Saleh gym's "over
+1,100". A Sports data fix for a later plan, or for `/site-recheck`.
