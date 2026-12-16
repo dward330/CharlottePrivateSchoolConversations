@@ -263,7 +263,7 @@ export const davidsonDay: SchoolGlanceProgram = {
           {
             chip: { word: 'accredited' },
             title: 'Southern Association of Colleges and Schools',
-            text: '(SACS), named in the school’s 2026–27 profile.',
+            text: 'A regional accrediting body for schools and colleges (SACS), named in the school’s 2026–27 profile.',
           },
           {
             chip: { word: 'accredited' },
@@ -350,7 +350,7 @@ export const davidsonDay: SchoolGlanceProgram = {
         icon: 'bank',
         title: 'Endowment',
         value: 'None',
-        text: 'An endowment is money a school invests and draws on each year. The school reports none on its federal tax filing (Form 990) for the year ending June 30, 2025.',
+        text: 'An endowment is money the school invests and draws on each year. The school reports none on its federal tax filing (Form 990) for the year ending June 30, 2025.',
       },
       {
         icon: 'bank',
@@ -368,7 +368,7 @@ export const davidsonDay: SchoolGlanceProgram = {
     ],
     note: {
       strong: 'A second campus at no building cost.',
-      text: 'Haversack Corporation, a company owned by a Davidson Day family, is building and outfitting Gateway Campus. The school pays no construction costs.',
+      text: 'Haversack Corporation, a company owned by a Davidson Day family, is paying to build and outfit Gateway Campus. The school pays no construction costs.',
     },
     sources: [TAX, FUND, GATEWAY, NEW_CAMPUS],
     verify: [

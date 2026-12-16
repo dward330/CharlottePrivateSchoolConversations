@@ -619,3 +619,78 @@ school) and `the-arts` (the changed venue strings).
 
 - None open. If the build day's re-verification (Step 2) finds a moved figure, the live page
   wins and the change goes in *Implementation notes*.
+
+## Implementation notes
+
+### Phase 1 — English (2026-12-16)
+
+- **Freshness (Step 2):** the build day is the plan's date, so the re-check was not needed.
+  The pages the build relied on were still read in Claude in Chrome the same day: Our
+  Campuses (Gordon Theater, Yates Gymnasium), Gateway Campus (groundbreaking still "late
+  November or early December 2026", construction "in earnest in early 2027"), Our Leadership,
+  Early Childhood and the performing-arts page. Recorded under the record's new
+  `### Re-verification 2026-12-16 (plan addschoolglancedd, implement)`.
+- **Colors (Step 4):** the Learning Support pair stays. davidsonday.org paints `#062042` on
+  its section headings (`h2.fsElementTitle`) and `#C41A3B` on its search and solid primary
+  buttons. Checked legible at 1280 light and dark.
+- **Graduates cell removed (user, 2026-12-16, during the build).** The `920` graduates cell
+  and its `ANNIVERSARY` source constant were removed at the user's request ("its unclear what
+  it is referring to and time period"), with no NOT STATED cell in its place; a `verify` note
+  says not to add it back. The plan's *Decisions* and Step 5 were updated to match. Students &
+  Campus has 11 cells.
+- **Deviations from Step 5, each small:**
+  - `EARLY_CHILDHOOD` is also cited by Accreditation & Leadership: the Early Childhood page is
+    where "Head of Early Childhood & Lower School Liz McAlister" is printed (the Leadership
+    page says "Head of Lower School"). A `verify` note gives both; the quote is in record K27.
+  - The 2028 History entry adds "Construction is planned to begin in early 2027." (the page's
+    own wording on the build day). The dated groundbreaking is left out; a `verify` note
+    records it.
+  - The Gateway `verify` note names both pages' wording ("approximately 38,000" vs "38,000").
+- **Step 8 (The Arts):** the performing-arts page names no venue and gives no seat count, so
+  the rewrite cites Our Campuses only (added to the enrichment and theatre cards' sources).
+  The venue row was reworded once more to pass the plain-language rule (grade 12.9 → clean).
+  The research record keeps its older "NOT FOUND" sections as history; its new Method entry
+  supersedes them. The ingest left `src/content/the-arts/davidson-day.json` unchanged (the
+  Method entry is not part of the content slice); only the docs note changed.
+- **Ingest:** both ingests reordered `schools.json`; HEAD's order was restored (+15 lines,
+  the one new matrix row and document). Date-only rewrites of other schools' notes were
+  reverted. So was a regenerated `the-arts/gaston-day.md` that picked up a committed but
+  never-ingested 2026-12-07 re-verification: outside this plan, and it changes no rendered
+  content. It will land on the next Arts ingest.
+- **Step 9 (Sports URL):** `https://www.davidsonday.org/about/our-campus` returns HTTP 404
+  (not a redirect), so Sports now cites `/about/our-campuses`. The Sports research record
+  still quotes the old URL as it read it then.
+- **Step 10 (schema):** `DATA-SCHEMA.md` shows Davidson Day's column and every listed data
+  point except one by name: the generator prints a **headed** History group as a count
+  ("Group: Colors and mascot · 1 entries"), the same way it prints Country Day's "Seal,
+  motto and colors". The plan's expectation that "Red, white and navy" appears by name was
+  wrong for that shape. The generator was not changed, because listing headed-group entries
+  would also expand Cannon's eight heads, Latin's 21 board chairs and Country Day's 16 heads.
+- **Coverage floor (Step 10):** Davidson Day 9/13 → **10/13** areas (34/46 Compare rows
+  unchanged, 73%). The script's derived `/add-school` bar is now ">= 34/46 Compare rows and
+  >= 10/13 research areas" (it was ">= 9/13"). `check:cardlink`: ok, no update needed.
+- **`check:live` is red in Phase 1, as expected.** It names exactly the three Arts stamps
+  Step 8 changed (`1ace0f9e`, `169aa37d`, `9e0f293f`) in all nine locales; Phase 2
+  re-splices them. Every gate after it in the build chain was run on its own and passed:
+  `check:chrome`, `check:runtime`, `check:moneytext` (10,461 strings), `check:dates`,
+  `check:spans`, `check:news`, `check:photos`, `check:cardlink`. The gates before it passed
+  inside the build (`check:schema`, `check:spelling` 0, `check:cup`, `check:consistency`
+  R1–R7 and R9–R16 clean). Same precedent as `addschoolglancecc`.
+- **Checks:** `tsc -b` clean. `check:plain` 0 flagged in both changed files. R8 shows no new
+  conflict (565 agrees with Sports; 518 is verify-only). `check:metrics`: no new unmatched
+  subtopic. The notifier tests pass (8/8) and `npm run dependents` prints the new
+  `wells-fargo-cup` entry and every widened item. Student-name check on the data file,
+  content JSON, docs note, record and schema doc: only staff, trustees and institutions.
+- **Browser (Step 11, headless installed Chrome, every card open, 1280 light/dark and 390):**
+  Welcome Video → School at a Glance → Latest News in the page and the rail; tiles 565 · 8:1
+  · 1999 · 14; five cards two-up closed with History across the last row (one column at
+  390); NOT STATED 2 / 3 / 0 / 1 / 0 with the legend on the three grid cards only; "10
+  entries" and "17 entries" scroll boxes; all ten links go to the school's pages; `None`,
+  `$12,756,183`, `38,000 square feet` and `Mecklenburg and Iredell` stay inside their cells
+  (the counties wrap to two lines at 1280, no overflow); 0 horizontal overflow; no verify
+  text; `#school-at-a-glance/history` opens History in view; The Arts shows the Gordon
+  Theater text and no "no venue" sentence; the other five schools' tiles and card counts are
+  unchanged.
+- **`audit:mobile`** (default scope: 6 pages, the Glance areas and Davidson Day's changed
+  Arts and Sports cards, 320/360/390): 0 broken, 0 page overflow. Three Sports tables scroll
+  sideways inside their own boxes (by design).

@@ -203,6 +203,9 @@ emails are not recorded.
  of Staff · Andrew Griffith, Head of Middle and Upper School · Tia Hill, Director of College
  Counseling · Chuck LaRusso, Director of Learning Services · Liz McAlister, Head of Lower
  School · Jeremy Randazza, Director of Facilities · Chris Turner, Director of Athletics.
+ S13 (Early Childhood, https://www.davidsonday.org/academics/early-childhood, read
+ 2026-12-16 in Claude in Chrome): "Head of Early Childhood & Lower School Liz McAlister". So
+ she leads Early Childhood and the Lower School; S5 gives the shorter "Head of Lower School".
 - **K28 — Assistant division heads.** S25, beginning July 1, 2026: Jeff Haddock, Assistant
  Head of Middle School ("nine years of experience in education", from The Meadows School,
  Las Vegas); Luke Diamond, Assistant Head of Upper School ("more than 25 years of experience
@@ -439,6 +442,25 @@ Sports.
  figure that does not say what it counts or as of when. No alumni or graduate count is
  carried for Davidson Day, and there is no NOT STATED cell for one. Do not add it back.
 
+### Re-verification 2026-12-16 (plan addschoolglancedd, implement)
+
+Same day as the research, so the plan's Step 2 freshness re-check was not needed. Read in
+Claude in Chrome for the build (same-origin fetch, parsed text):
+
+- S3 (https://www.davidsonday.org/about/our-campuses): "Yates Gymnasium is home to Patriot
+ athletics, while Gordon Theater serves as a dedicated space for performances and community
+ gatherings." Unchanged.
+- S4 (https://www.davidsonday.org/about/our-campuses/gateway-campus): still "Haversack plans
+ to break ground on Gateway Campus in late November or early December 2026, with
+ construction beginning in earnest in early 2027." The card prints the 2027 start and the
+ fall 2028 opening, not the dated groundbreaking.
+- S13 (https://www.davidsonday.org/academics/early-childhood): "Head of Early Childhood &
+ Lower School Liz McAlister" (added to K27).
+- https://www.davidsonday.org/about/our-campus (Sports' old citation): HTTP 404, not a
+ redirect. Sports now cites S3.
+- Colors: davidsonday.org paints rgb(6, 32, 66) on its section headings (h2.fsElementTitle)
+ and rgb(196, 26, 59) on its search buttons and solid primary buttons.
+
 ### Re-verification 2026-12-16 (/school-at-a-glance)
 
 Re-opened the same day and checked against each page's parsed text: S1 (565 students
@@ -464,6 +486,7 @@ search). S17 re-downloaded: byte-identical (SHA-1 above). All read the same.
 - https://www.davidsonday.org/about/head-of-school
 - https://www.davidsonday.org/about/leadership
 - https://www.davidsonday.org/about/mission-and-core-values
+- https://www.davidsonday.org/about/our-campus
 - https://www.davidsonday.org/about/our-campuses
 - https://www.davidsonday.org/about/our-campuses/gateway-campus
 - https://www.davidsonday.org/about/our-history

@@ -54,7 +54,7 @@ const DD_PROFILE =
 export const davidsonDay: ArtsProgram = {
   ladder: {
     headline:
-      'A small, accessible arts program — a complete visual ladder to AP Studio Art, but one performing music ensemble and no named arts facility.',
+      'A small, accessible arts program — a complete visual ladder to AP Studio Art, but one performing music ensemble.',
     subhead:
       'Arts run from Early Childhood through grade 12. Only one fine-arts credit is required to graduate, and theater participation can satisfy the PE credit instead.',
     stats: [
@@ -71,7 +71,7 @@ export const davidsonDay: ArtsProgram = {
         grades: 'Early Childhood–4',
         items: [
           'Visual arts begin in Early Childhood classrooms and extend through graduation',
-          'The Lower School Art Studio — ceramics, painting, multimedia — is the only arts room the school names publicly',
+          'The Lower School Art Studio — ceramics, painting, multimedia — is the Lower School’s own arts room',
           'Art is also integrated into regular classroom activities',
         ],
       },
