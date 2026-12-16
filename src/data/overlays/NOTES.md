@@ -3945,3 +3945,58 @@ replaced Sports stamps as violations, as Latin's and Providence Day's did).
 - **"college and university scholarships":** es *becas de colleges y universidades* keeps the
   loanword.
 - **fa d656ac41:** a list of Latin building names joined with Persian commas.
+
+### Cannon added (`addschoolglancecannon`) — Phase 2, 2026-12-16
+
+Spliced into the existing work files with `i18n_splice_work.mjs --topic school-at-a-glance`:
+455 kept, **118 added (1,128 words)**, 0 dropped per locale. None of Cannon's verify notes is
+extracted, so every unit is parent-facing. One translator per locale wrote a stamp→translation
+map in its own scratch folder, applied centrally by `of` after a scan for every English figure,
+no added figure, no bidi mark and no foreign script.
+
+**Kept as published (in every locale):** the eight Heads of School (name-only titles), `JrK–12`,
+`The Mill` and `The Outback` (the "The" is part of each name, like Latin's `The Nest`) and
+`Building Bright Futures` (fa alone adds a gloss). `Adaptive Expertise`, the school's named
+philosophy, is bare in six locales and glossed in ht, fa and ar; its entry text explains it, so
+`i18n:leaks` flagging it is a KEEP. Inside prose every locale keeps the people's names, every
+building, campaign and fund name, Cabarrus Academy, The Bolles School, Academic Resource Centers
+(glossed) and the eight acronyms. hi, te, it and ar keep the Leadership Team's English job titles
+with a native gloss after each, so no title takes a gender from a first name; es and fr write each
+role as a function (*dirección de…*, *direction des…*); bn and ht translate them whole.
+
+**Prescribed forms:** the motto is `Go Beyond (<translation>)`, the pattern of Latin's `Honor
+Above All`; the mission and vision are translated whole as quotes. Acres keep the house words
+(fa `65 جریب (acre)`, ar `65 فدّانًا`); es and fr keep `65 acres`, the same word, a KEEP like
+`117 acres`. `1050` stays without a comma, as the school prints it.
+
+**Caught at the checks (`i18n:leaks`):** fr and it left `Cannon Fund, 2025–26` bare where five
+locales glossed it; now fr `Le Cannon Fund, 2025–26` and it `Cannon Fund (fondo annuale),
+2025–26`, the forms each uses for `Latin Fund, 2025–26` (fa and ar keep it bare with the Arabic
+comma, as their Latin Fund title does). te and it kept `The Texas Grace Audio Lab` whole where
+seven dropped the article or glossed it; now te `Texas Grace Audio Lab (ఆడియో ల్యాబ్)` and it
+`Il Texas Grace Audio Lab`. bn first wrote উদযাপন without the ZWNJ its shipped file uses; now
+উদ্‌যাপন.
+
+**Checks:** `check_figures.py` and `check:sepdrift` clean in all nine; `check:digits` 1,062 units,
+0 to review (`35.5%`, `13:1`, `1050` and `1998–99` intact everywhere); `check:runtime`,
+`check:dates`, `check:fr`, `check:fa`, `check:hi`, `check:bidi`, `check:currency`, `check:money`
+and `check:spans` pass. Real Chrome (headless), every card open, in all nine locales (es, hi, fa,
+fr, it and te at 1280; fa, ar, bn and ht at 390): five cards, 0 overflow, no verify text, and 0 of
+8–11 year spans drawn out of order in fa and ar.
+
+**Soft spots for a native reviewer:**
+- **"instructor" in "students per instructor":** es *instructor*, fa *مدرس*, ar *مدرّس* and te
+  *బోధకుడు* keep Cannon's own word apart from the house word for teacher; bn, ht, it and fr use
+  the teacher word, which loses the difference. hi writes *शिक्षक (instructor)*.
+- **The vision quote,** "wholehearted and adaptive contributors": every locale paraphrases it
+  ("people who contribute wholeheartedly and know how to adapt").
+- **The motto gloss:** bn *সীমা ছাড়িয়ে যাও* is the informal তুমি form (*আরও এগিয়ে চলো* is the
+  alternative); ar *انطلق إلى ما هو أبعد*; ht *Ale Pi Lwen*.
+- **"Chief Advancement Officer":** hi *मुख्य उन्नति अधिकारी* may read stiff; ht *Direktè
+  Devlopman ak Ranmase Lajan* and te's gloss name fundraising outright.
+- **ht French drift:** *estidyo*, *konsepsyon*, *renovasyon*, *agrandisman*, *patenarya ak
+  antrepriz*: common Kreyòl, but French-leaning.
+- **"homerooms"** became the plain word for classes (es *Los grupos*, it *Le classi*, fa
+  *کلاس‌ها*); **"hub stops"** es *paradas principales*, ar *محطة تجمّع رئيسية*.
+- **Gender:** Mike Drew and Dr. Regina Nixon take the gender the English gives ("He", "She");
+  the earlier heads' notes use "the first person to…" in es, it and ht.
