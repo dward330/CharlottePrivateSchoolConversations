@@ -12,7 +12,8 @@
         "charlotte-latin:stats[0].label",
         "charlotte-christian:stats[0].label",
         "charlotte-country-day:stats[0].label",
-        "cannon:stats[0].label"
+        "cannon:stats[0].label",
+        "davidson-day:stats[0].label"
       ],
       "t": "طالبًا مسجّلًا"
     },
@@ -30,7 +31,8 @@
       "of": "c0458070",
       "at": [
         "providence-day:stats[1].label",
-        "charlotte-latin:stats[1].label"
+        "charlotte-latin:stats[1].label",
+        "davidson-day:stats[1].label"
       ],
       "t": "طلاب لكل معلّم"
     },
@@ -38,7 +40,8 @@
       "text": "the school’s student-to-teacher ratio",
       "of": "e84084eb",
       "at": [
-        "providence-day:stats[1].note"
+        "providence-day:stats[1].note",
+        "davidson-day:stats[1].note"
       ],
       "t": "نسبة الطلاب إلى المعلّمين في المدرسة"
     },
@@ -92,7 +95,8 @@
         "charlotte-latin:size.cells[0].title",
         "charlotte-christian:size.cells[0].title",
         "charlotte-country-day:size.cells[0].title",
-        "cannon:size.cells[0].title"
+        "cannon:size.cells[0].title",
+        "davidson-day:size.cells[0].title"
       ],
       "t": "الطلاب المسجّلون"
     },
@@ -146,7 +150,8 @@
         "charlotte-latin:size.cells[1].title",
         "charlotte-christian:size.cells[3].title",
         "charlotte-country-day:size.cells[1].title",
-        "cannon:size.cells[1].title"
+        "cannon:size.cells[1].title",
+        "davidson-day:size.cells[1].title"
       ],
       "t": "طلاب Upper School"
     },
@@ -164,7 +169,8 @@
       "at": [
         "providence-day:size.cells[4].title",
         "charlotte-latin:size.cells[3].title",
-        "charlotte-christian:size.cells[4].title"
+        "charlotte-christian:size.cells[4].title",
+        "davidson-day:size.cells[3].title"
       ],
       "t": "الطلاب لكل معلّم"
     },
@@ -215,7 +221,8 @@
         "providence-day:size.cells[7].title",
         "charlotte-latin:size.cells[5].title",
         "charlotte-christian:size.cells[6].title",
-        "cannon:size.cells[5].title"
+        "cannon:size.cells[5].title",
+        "davidson-day:size.cells[6].title"
       ],
       "t": "الصفوف الدراسية"
     },
@@ -243,7 +250,8 @@
         "providence-day:size.cells[8].title",
         "charlotte-latin:size.cells[6].title",
         "charlotte-christian:size.cells[7].title",
-        "cannon:size.cells[6].title"
+        "cannon:size.cells[6].title",
+        "davidson-day:size.cells[7].title"
       ],
       "t": "الحرم المدرسي"
     },
@@ -304,7 +312,8 @@
         "providence-day:size.cells[11].title",
         "charlotte-latin:size.cells[7].title",
         "charlotte-country-day:size.cells[10].title",
-        "cannon:size.cells[10].title"
+        "cannon:size.cells[10].title",
+        "davidson-day:size.cells[10].title"
       ],
       "t": "نسبة إعادة التسجيل"
     },
@@ -486,7 +495,8 @@
         "charlotte-latin:faculty.cells[5].title",
         "charlotte-christian:faculty.cells[3].title",
         "charlotte-country-day:faculty.cells[6].title",
-        "cannon:faculty.cells[4].title"
+        "cannon:faculty.cells[4].title",
+        "davidson-day:faculty.cells[3].title"
       ],
       "t": "المدة التي يبقاها المعلّمون"
     },
@@ -530,7 +540,8 @@
         "charlotte-latin:governance.groups[0].entries[0].title",
         "charlotte-christian:governance.groups[0].entries[0].title",
         "charlotte-country-day:governance.groups[0].entries[1].title",
-        "cannon:governance.groups[0].entries[0].title"
+        "cannon:governance.groups[0].entries[0].title",
+        "davidson-day:governance.groups[0].entries[1].title"
       ],
       "t": "Southern Association of Independent Schools"
     },
@@ -549,7 +560,8 @@
       "at": [
         "providence-day:governance.groups[0].entries[1].title",
         "charlotte-christian:governance.groups[0].entries[1].title",
-        "charlotte-country-day:governance.groups[0].entries[0].title"
+        "charlotte-country-day:governance.groups[0].entries[0].title",
+        "davidson-day:governance.groups[0].entries[0].title"
       ],
       "t": "Southern Association of Colleges and Schools"
     },
@@ -617,7 +629,8 @@
         "providence-day:governance.groups[0].entries[5].title",
         "charlotte-latin:governance.groups[0].entries[2].title",
         "charlotte-country-day:governance.groups[0].entries[4].title",
-        "cannon:governance.groups[0].entries[4].title"
+        "cannon:governance.groups[0].entries[4].title",
+        "davidson-day:governance.groups[0].entries[4].title"
       ],
       "t": "رؤساء الأقسام"
     },
@@ -671,7 +684,8 @@
         "charlotte-latin:governance.groups[0].entries[4].title",
         "charlotte-christian:governance.groups[0].entries[8].title",
         "charlotte-country-day:governance.groups[0].entries[6].title",
-        "cannon:governance.groups[0].entries[7].title"
+        "cannon:governance.groups[0].entries[7].title",
+        "davidson-day:governance.groups[0].entries[8].title"
       ],
       "t": "رسالة المدرسة"
     },
@@ -715,7 +729,8 @@
         "charlotte-latin:finances.cells[4].title",
         "charlotte-christian:finances.cells[0].title",
         "charlotte-country-day:finances.cells[0].title",
-        "cannon:finances.cells[0].title"
+        "cannon:finances.cells[0].title",
+        "davidson-day:finances.cells[0].title"
       ],
       "t": "الوقف"
     },
@@ -1097,7 +1112,8 @@
       "at": [
         "charlotte-latin:stats[2].label",
         "charlotte-christian:stats[2].label",
-        "cannon:stats[3].label"
+        "cannon:stats[3].label",
+        "davidson-day:stats[2].label"
       ],
       "t": "سنة التأسيس"
     },
@@ -1137,7 +1153,8 @@
       "text": "Students in grades 9–12, from the 2026–27 profile.",
       "of": "fa30d231",
       "at": [
-        "charlotte-latin:size.cells[1].text"
+        "charlotte-latin:size.cells[1].text",
+        "davidson-day:size.cells[1].text"
       ],
       "t": "الطلاب في الصفوف 9–12، من الملف التعريفي لعام 2026–27."
     },
@@ -1147,7 +1164,8 @@
       "at": [
         "charlotte-latin:size.cells[2].title",
         "charlotte-country-day:size.cells[2].title",
-        "cannon:size.cells[2].title"
+        "cannon:size.cells[2].title",
+        "davidson-day:size.cells[2].title"
       ],
       "t": "طلاب Lower School وMiddle School"
     },
@@ -1173,7 +1191,8 @@
       "at": [
         "charlotte-latin:size.cells[4].title",
         "charlotte-country-day:size.cells[5].title",
-        "cannon:size.cells[4].title"
+        "cannon:size.cells[4].title",
+        "davidson-day:size.cells[4].title"
       ],
       "t": "متوسط حجم الصف"
     },
@@ -1215,7 +1234,8 @@
       "of": "807be422",
       "at": [
         "charlotte-latin:size.cells[7].text",
-        "cannon:size.cells[10].text"
+        "cannon:size.cells[10].text",
+        "davidson-day:size.cells[10].text"
       ],
       "t": "لا تنشر المدرسة عدد الطلاب الذين يعودون كل سنة."
     },
@@ -2142,7 +2162,8 @@
       "of": "02e37232",
       "at": [
         "charlotte-christian:faculty.cells[1].title",
-        "cannon:faculty.cells[3].title"
+        "cannon:faculty.cells[3].title",
+        "davidson-day:faculty.cells[1].title"
       ],
       "t": "المعلّمون"
     },
@@ -2159,7 +2180,8 @@
       "of": "8779483a",
       "at": [
         "charlotte-christian:faculty.cells[2].title",
-        "cannon:faculty.cells[0].title"
+        "cannon:faculty.cells[0].title",
+        "davidson-day:faculty.cells[2].title"
       ],
       "t": "الشهادات العليا"
     },
@@ -2240,7 +2262,8 @@
       "of": "68eb9c5d",
       "at": [
         "charlotte-christian:governance.groups[0].entries[3].title",
-        "cannon:governance.groups[0].entries[1].title"
+        "cannon:governance.groups[0].entries[1].title",
+        "davidson-day:governance.groups[0].entries[2].title"
       ],
       "t": "الجمعيات"
     },
@@ -2305,7 +2328,8 @@
       "of": "0a77d3d5",
       "at": [
         "charlotte-christian:governance.groups[0].entries[7].title",
-        "cannon:governance.groups[0].entries[6].title"
+        "cannon:governance.groups[0].entries[6].title",
+        "davidson-day:governance.groups[0].entries[7].title"
       ],
       "t": "مجلس الأمناء"
     },
@@ -2354,7 +2378,8 @@
       "of": "1c1e4da1",
       "at": [
         "charlotte-christian:finances.cells[1].title",
-        "cannon:finances.cells[1].title"
+        "cannon:finances.cells[1].title",
+        "davidson-day:finances.cells[1].title"
       ],
       "t": "صافي الأصول"
     },
@@ -2581,7 +2606,8 @@
       "of": "e926f885",
       "at": [
         "charlotte-christian:history.groups[0].entries[5].title",
-        "cannon:history.groups[0].entries[8].title"
+        "cannon:history.groups[0].entries[8].title",
+        "davidson-day:history.groups[0].entries[1].title"
       ],
       "t": "اسم جديد"
     },
@@ -2958,7 +2984,8 @@
       "text": "Where families live",
       "of": "0d4252be",
       "at": [
-        "charlotte-country-day:size.cells[6].title"
+        "charlotte-country-day:size.cells[6].title",
+        "davidson-day:size.cells[9].title"
       ],
       "t": "أماكن سكن الأسر"
     },
@@ -3972,7 +3999,8 @@
       "text": "The school does not say how many teachers it has across all grades.",
       "of": "699f0658",
       "at": [
-        "cannon:faculty.cells[3].text"
+        "cannon:faculty.cells[3].text",
+        "davidson-day:faculty.cells[1].text"
       ],
       "t": "لا تذكر المدرسة عدد معلّميها في جميع الصفوف."
     },
@@ -3980,7 +4008,8 @@
       "text": "The school does not give average tenure or years of experience.",
       "of": "fa4c0083",
       "at": [
-        "cannon:faculty.cells[4].text"
+        "cannon:faculty.cells[4].text",
+        "davidson-day:faculty.cells[3].text"
       ],
       "t": "لا تذكر المدرسة متوسط مدة بقاء المعلّمين ولا سنوات خبرتهم."
     },
@@ -4068,7 +4097,8 @@
       "text": "Leadership Team",
       "of": "b39c1b0b",
       "at": [
-        "cannon:governance.groups[0].entries[5].title"
+        "cannon:governance.groups[0].entries[5].title",
+        "davidson-day:governance.groups[0].entries[6].title"
       ],
       "t": "فريق القيادة"
     },
@@ -4124,7 +4154,8 @@
       "text": "What the school owns minus what it owes, on June 30, 2025, from the same filing.",
       "of": "2e2aa161",
       "at": [
-        "cannon:finances.cells[1].text"
+        "cannon:finances.cells[1].text",
+        "davidson-day:finances.cells[1].text"
       ],
       "t": "ما تملكه المدرسة مطروحًا منه ما عليها، في 30 يونيو 2025، من الإقرار نفسه."
     },
@@ -4696,6 +4727,648 @@
         "cannon:history.groups[2].entries[0].text"
       ],
       "t": "اعتُمدت في 2008. وتقوم العبارة الشعارية على رسالة المدرسة وست قيم أساسية: الشجاعة، والنزاهة، والشغف، والاحترام، والعمل الجماعي، واللطف."
+    },
+    {
+      "text": "age 2 through grade 12",
+      "of": "6a9f8bdf",
+      "at": [
+        "davidson-day:stats[0].note"
+      ],
+      "t": "من سن 2 حتى الصف 12"
+    },
+    {
+      "text": "opened as Acclaim Academy of Davidson",
+      "of": "2c7f2587",
+      "at": [
+        "davidson-day:stats[2].note"
+      ],
+      "t": "افتُتحت باسم Acclaim Academy of Davidson"
+    },
+    {
+      "text": "average class size",
+      "of": "4bee83e1",
+      "at": [
+        "davidson-day:stats[3].label"
+      ],
+      "t": "متوسط حجم الصف"
+    },
+    {
+      "text": "students in a typical class",
+      "of": "c01bcd4f",
+      "at": [
+        "davidson-day:stats[3].note"
+      ],
+      "t": "طالبًا في الصف المعتاد"
+    },
+    {
+      "text": "Davidson Day enrolls 565 students, from age 2 through grade 12, on a 15-acre campus in Davidson. It has 8 students per teacher, and its average class has 14.",
+      "of": "9d483f15",
+      "at": [
+        "davidson-day:size.headline"
+      ],
+      "t": "يبلغ عدد الطلاب المسجّلين في Davidson Day ما مجموعه 565 طالبًا، من سن 2 حتى الصف 12، في حرم مساحته 15 فدّانًا في Davidson. ولديها 8 طلاب لكل معلّم، ويضمّ الصف في المتوسط 14 طالبًا."
+    },
+    {
+      "text": "Age 2 through grade 12, from the school’s About page and its 2026–27 profile.",
+      "of": "ca6e9660",
+      "at": [
+        "davidson-day:size.cells[0].text"
+      ],
+      "t": "من سن 2 حتى الصف 12، من صفحة «من نحن» في موقع المدرسة ومن ملفها التعريفي لعام 2026–27."
+    },
+    {
+      "text": "The school does not give enrollment below grade 9.",
+      "of": "51bdd544",
+      "at": [
+        "davidson-day:size.cells[2].text"
+      ],
+      "t": "لا تذكر المدرسة عدد الطلاب المسجّلين في الصفوف دون الصف 9."
+    },
+    {
+      "text": "The school’s student-to-teacher ratio, from its About page. This is not the same as class size.",
+      "of": "b63b5cba",
+      "at": [
+        "davidson-day:size.cells[3].text"
+      ],
+      "t": "نسبة الطلاب إلى المعلّمين في المدرسة، من صفحة «من نحن». وهي ليست هي حجم الصف."
+    },
+    {
+      "text": "From the school’s About page.",
+      "of": "ae4dbf0c",
+      "at": [
+        "davidson-day:size.cells[4].text"
+      ],
+      "t": "من صفحة «من نحن» في موقع المدرسة."
+    },
+    {
+      "text": "Average class size, Upper School",
+      "of": "cf4f0f59",
+      "at": [
+        "davidson-day:size.cells[5].title"
+      ],
+      "t": "متوسط حجم الصف، Upper School"
+    },
+    {
+      "text": "From the 2026–27 profile.",
+      "of": "5bf2fc53",
+      "at": [
+        "davidson-day:size.cells[5].text"
+      ],
+      "t": "من الملف التعريفي لعام 2026–27."
+    },
+    {
+      "text": "Age 2–grade 12",
+      "of": "dd1bee59",
+      "at": [
+        "davidson-day:size.cells[6].value"
+      ],
+      "t": "من سن 2 حتى الصف 12"
+    },
+    {
+      "text": "Early Childhood, Lower, Middle and Upper School.",
+      "of": "712d96a7",
+      "at": [
+        "davidson-day:size.cells[6].text"
+      ],
+      "t": "Early Childhood وLower School وMiddle School وUpper School."
+    },
+    {
+      "text": "15 acres",
+      "of": "9dafa44d",
+      "at": [
+        "davidson-day:size.cells[7].value"
+      ],
+      "t": "15 فدّانًا"
+    },
+    {
+      "text": "One campus at 750 Jetton Street in Davidson, its home since 2007. Eight acres are fields, playgrounds and woods by Lake Davidson.",
+      "of": "51c06028",
+      "at": [
+        "davidson-day:size.cells[7].text"
+      ],
+      "t": "حرم واحد في 750 Jetton Street في Davidson، وهو مقرّ المدرسة منذ 2007. ومن مساحته ثمانية فدادين من الملاعب وساحات اللعب والغابات قرب Lake Davidson."
+    },
+    {
+      "text": "Gateway Campus",
+      "of": "bc6ab76e",
+      "at": [
+        "davidson-day:size.cells[8].title",
+        "davidson-day:history.groups[0].entries[15].title"
+      ],
+      "t": "Gateway Campus"
+    },
+    {
+      "text": "38,000 square feet",
+      "of": "ed2c025b",
+      "at": [
+        "davidson-day:size.cells[8].value"
+      ],
+      "t": "38,000 قدم مربعة"
+    },
+    {
+      "text": "A second campus across the street at 131 Davidson Gateway Drive, expected in fall 2028. It will hold Upper School labs and the Diploma Distinctions program.",
+      "of": "2e4bd453",
+      "at": [
+        "davidson-day:size.cells[8].text"
+      ],
+      "t": "حرم ثانٍ على الجانب المقابل من الشارع في 131 Davidson Gateway Drive، ومن المتوقّع افتتاحه في خريف 2028. وسيضمّ مختبرات Upper School وبرنامج Diploma Distinctions."
+    },
+    {
+      "text": "Mecklenburg and Iredell",
+      "of": "b5fc19fe",
+      "at": [
+        "davidson-day:size.cells[9].value"
+      ],
+      "t": "Mecklenburg وIredell"
+    },
+    {
+      "text": "Families come from towns in these two counties, from the Head of School’s welcome letter.",
+      "of": "710864f2",
+      "at": [
+        "davidson-day:size.cells[9].text"
+      ],
+      "t": "تأتي الأسر من بلدات في هاتين المقاطعتين، بحسب رسالة الترحيب من رئيس المدرسة."
+    },
+    {
+      "text": "The Upper School has 30 teachers. The school does not say how many teach in all, or how many hold advanced degrees.",
+      "of": "80b1b8b4",
+      "at": [
+        "davidson-day:faculty.headline"
+      ],
+      "t": "لدى Upper School ما مجموعه 30 معلّمًا. ولا تذكر المدرسة عدد المعلّمين فيها كلها، ولا عدد من يحملون منهم شهادات عليا."
+    },
+    {
+      "text": "Teaching faculty, Upper School",
+      "of": "c99cd4b6",
+      "at": [
+        "davidson-day:faculty.cells[0].title"
+      ],
+      "t": "المعلّمون في Upper School"
+    },
+    {
+      "text": "Upper School teachers, from the 2026–27 profile.",
+      "of": "d7d53e50",
+      "at": [
+        "davidson-day:faculty.cells[0].text"
+      ],
+      "t": "معلّمو Upper School، من الملف التعريفي لعام 2026–27."
+    },
+    {
+      "text": "The school does not give the share of teachers with an advanced degree.",
+      "of": "02bf2fca",
+      "at": [
+        "davidson-day:faculty.cells[2].text"
+      ],
+      "t": "لا تذكر المدرسة نسبة المعلّمين الذين يحملون شهادة عليا."
+    },
+    {
+      "text": "Teachers’ credentials.",
+      "of": "462bb69f",
+      "at": [
+        "davidson-day:faculty.note.strong"
+      ],
+      "t": "مؤهّلات المعلّمين."
+    },
+    {
+      "text": "Some teachers are certified in gifted education or hold National Board Certification. Some have been named Outstanding Teachers of the Year, and some hold or are working toward master’s degrees and PhDs.",
+      "of": "e1f5d366",
+      "at": [
+        "davidson-day:faculty.note.text"
+      ],
+      "t": "بعض المعلّمين حاصلون على شهادة في تعليم الموهوبين أو على National Board Certification (شهادة National Board). وحصل بعضهم على لقب المعلّم المتميّز للعام، وبعضهم يحملون الماجستير والدكتوراه أو يعملون للحصول عليهما."
+    },
+    {
+      "text": "SACS and SAIS accredit Davidson Day. Andrew R. Bishop has led it since July 2024, and a volunteer Board of Trustees governs it.",
+      "of": "34b5148e",
+      "at": [
+        "davidson-day:governance.headline"
+      ],
+      "t": "تعتمد مدرسةَ Davidson Day كلٌّ من SACS وSAIS. ويقودها Andrew R. Bishop منذ يوليو 2024، ويتولّى مجلس أمناء من المتطوّعين الإشراف عليها."
+    },
+    {
+      "text": "A regional accrediting body for schools and colleges (SACS), named in the school’s 2026–27 profile.",
+      "of": "bb22e574",
+      "at": [
+        "davidson-day:governance.groups[0].entries[0].text"
+      ],
+      "t": "جهة اعتماد إقليمية للمدارس والكليات (SACS)، مذكورة في الملف التعريفي للمدرسة لعام 2026–27."
+    },
+    {
+      "text": "An accrediting body for independent schools in the South (SAIS), named in the 2026–27 profile.",
+      "of": "26c15035",
+      "at": [
+        "davidson-day:governance.groups[0].entries[1].text"
+      ],
+      "t": "جهة اعتماد للمدارس المستقلة في الجنوب الأمريكي (SAIS)، مذكورة في الملف التعريفي لعام 2026–27."
+    },
+    {
+      "text": "NAIS, NCAIS, NCISAA, ERB, College Board, NACAC, SACAC and ACCIS, as listed in its 2026–27 profile.",
+      "of": "5a29666b",
+      "at": [
+        "davidson-day:governance.groups[0].entries[2].text"
+      ],
+      "t": "NAIS وNCAIS وNCISAA وERB وCollege Board وNACAC وSACAC وACCIS، كما يذكرها ملفها التعريفي لعام 2026–27."
+    },
+    {
+      "text": "Andrew R. Bishop, Head of School",
+      "of": "4f74f7b4",
+      "at": [
+        "davidson-day:governance.groups[0].entries[3].title"
+      ],
+      "t": "Andrew R. Bishop، رئيس المدرسة"
+    },
+    {
+      "text": "Head of School since July 1, 2024. The board chose him unanimously after a seven-month search. He held leadership roles at The Alexander Dawson School, Berwick Academy and Gould Academy.",
+      "of": "ac2bc030",
+      "at": [
+        "davidson-day:governance.groups[0].entries[3].text"
+      ],
+      "t": "رئيس المدرسة منذ 1 يوليو 2024. اختاره المجلس بالإجماع بعد بحث استمرّ سبعة أشهر. وشغل مناصب قيادية في The Alexander Dawson School وBerwick Academy وGould Academy."
+    },
+    {
+      "text": "Liz McAlister leads Early Childhood and the Lower School. Andrew Griffith leads the Middle and Upper School.",
+      "of": "52f8f601",
+      "at": [
+        "davidson-day:governance.groups[0].entries[4].text"
+      ],
+      "t": "قيادة Early Childhood وLower School لـLiz McAlister، وقيادة Middle School وUpper School لـAndrew Griffith."
+    },
+    {
+      "text": "Assistant division heads",
+      "of": "ede7185d",
+      "at": [
+        "davidson-day:governance.groups[0].entries[5].title"
+      ],
+      "t": "مساعدو رؤساء الأقسام"
+    },
+    {
+      "text": "Jeff Haddock, Assistant Head of Middle School, and Luke Diamond, Assistant Head of Upper School, began on July 1, 2026.",
+      "of": "cc1537e6",
+      "at": [
+        "davidson-day:governance.groups[0].entries[5].text"
+      ],
+      "t": "بدأ في 1 يوليو 2026 عملُ كلٍّ من Jeff Haddock في منصب Assistant Head of Middle School (مساعد رئيس Middle School)، وLuke Diamond في منصب Assistant Head of Upper School (مساعد رئيس Upper School)."
+    },
+    {
+      "text": "Trent Brown, Director of Enrollment Management · Susan Cangianelli, Director of Human Resources · Megan Gray, Chief of Staff · Tia Hill, Director of College Counseling · Chuck LaRusso, Director of Learning Services · Jeremy Randazza, Director of Facilities · Chris Turner, Director of Athletics · Michael Smith, Director of Donor and Alumni Relations.",
+      "of": "81995675",
+      "at": [
+        "davidson-day:governance.groups[0].entries[6].text"
+      ],
+      "t": "Trent Brown، Director of Enrollment Management (إدارة التسجيل) · Susan Cangianelli، Director of Human Resources (الموارد البشرية) · Megan Gray، Chief of Staff (رئاسة الموظفين) · Tia Hill، Director of College Counseling (الإرشاد الجامعي) · Chuck LaRusso، Director of Learning Services (خدمات التعلّم) · Jeremy Randazza، Director of Facilities (المرافق) · Chris Turner، Director of Athletics (الرياضة) · Michael Smith، Director of Donor and Alumni Relations (العلاقات مع المتبرّعين والخرّيجين)."
+    },
+    {
+      "text": "A volunteer board of parents, alumni and community members governs the school. Paul Thompson chairs it, Melissa Nelson Tate is the immediate past chair and Mike Sass is treasurer. The school lists every trustee by name.",
+      "of": "ec790a1c",
+      "at": [
+        "davidson-day:governance.groups[0].entries[7].text"
+      ],
+      "t": "يتولّى مجلس من المتطوّعين، من أولياء الأمور والخرّيجين وأفراد المجتمع، الإشراف على المدرسة. رئاسة المجلس لـPaul Thompson، والرئاسة السابقة المباشرة لـMelissa Nelson Tate، وأمانة الصندوق لـMike Sass. وتذكر المدرسة جميع الأمناء بأسمائهم."
+    },
+    {
+      "text": "“Together, we empower students to embrace challenge, live with character, and lead with purpose.” Announced in 2025 with four CORE values: Courage, Ownership, Resilience and Empathy.",
+      "of": "8df70e8f",
+      "at": [
+        "davidson-day:governance.groups[0].entries[8].text"
+      ],
+      "t": "«معًا، نمكّن الطلاب من أن يُقبِلوا على التحدّي، ويتحلّوا بالخُلق القويم، ويقودوا بهدف واضح». أُعلنت في 2025 مع أربع قيم CORE: الشجاعة (Courage)، وتحمّل المسؤولية (Ownership)، والصمود (Resilience)، والتعاطف (Empathy)."
+    },
+    {
+      "text": "Moving Forward, Together",
+      "of": "1f8a7f7c",
+      "at": [
+        "davidson-day:governance.groups[0].entries[9].title",
+        "davidson-day:history.groups[0].entries[13].title"
+      ],
+      "t": "Moving Forward, Together (نمضي قُدُمًا، معًا)"
+    },
+    {
+      "text": "The school’s five-year strategic plan, written during 2025–26. Its three pillars are Learning with Purpose, Growing with Character and Investing for the Future.",
+      "of": "46a60007",
+      "at": [
+        "davidson-day:governance.groups[0].entries[9].text"
+      ],
+      "t": "الخطة الاستراتيجية الخمسية للمدرسة، التي كُتبت خلال 2025–26. وركائزها الثلاث هي: Learning with Purpose (التعلّم بهدف)، وGrowing with Character (النموّ بالخُلق القويم)، وInvesting for the Future (الاستثمار من أجل المستقبل)."
+    },
+    {
+      "text": "Davidson Day’s net assets were $12,756,183 on June 30, 2025, from its federal tax filing. The same filing reports no endowment.",
+      "of": "f44d479a",
+      "at": [
+        "davidson-day:finances.headline"
+      ],
+      "t": "يذكر الإقرار الضريبي الفيدرالي لـDavidson Day أن صافي أصولها بلغ $12,756,183 في 30 يونيو 2025. ولا يذكر الإقرار نفسه أي وقف."
+    },
+    {
+      "text": "None",
+      "of": "304ff7fb",
+      "at": [
+        "davidson-day:finances.cells[0].value"
+      ],
+      "t": "لا يوجد"
+    },
+    {
+      "text": "An endowment is money the school invests and draws on each year. The school reports none on its federal tax filing (Form 990) for the year ending June 30, 2025.",
+      "of": "8633ed84",
+      "at": [
+        "davidson-day:finances.cells[0].text"
+      ],
+      "t": "الوقف أموال تستثمرها المدرسة وتسحب منها كل سنة. ولا تذكر المدرسة أي وقف في إقرارها الضريبي الفيدرالي (Form 990) للسنة المنتهية في 30 يونيو 2025."
+    },
+    {
+      "text": "Davidson Day Fund",
+      "of": "cf0b7f7c",
+      "at": [
+        "davidson-day:finances.cells[2].title"
+      ],
+      "t": "Davidson Day Fund"
+    },
+    {
+      "text": "The school’s annual fund, which supports daily operations and programs. The school does not say how much it raises.",
+      "of": "1ff5458b",
+      "at": [
+        "davidson-day:finances.cells[2].text"
+      ],
+      "t": "الصندوق السنوي للمدرسة، الذي يدعم العمليات اليومية والبرامج. ولا تذكر المدرسة مقدار ما يجمعه."
+    },
+    {
+      "text": "A second campus at no building cost.",
+      "of": "d0a899e2",
+      "at": [
+        "davidson-day:finances.note.strong"
+      ],
+      "t": "حرم ثانٍ دون أي تكلفة بناء على المدرسة."
+    },
+    {
+      "text": "Haversack Corporation, a company owned by a Davidson Day family, is paying to build and outfit Gateway Campus. The school pays no construction costs.",
+      "of": "0a318150",
+      "at": [
+        "davidson-day:finances.note.text"
+      ],
+      "t": "تتحمّل Haversack Corporation، وهي شركة تملكها إحدى أسر Davidson Day، تكلفة بناء Gateway Campus وتجهيزه. ولا تدفع المدرسة أي تكاليف للبناء."
+    },
+    {
+      "text": "Davidson Day opened in 1999 as Acclaim Academy of Davidson, took its present name in 2001 and moved to Jetton Street in 2007. A second campus is expected in fall 2028.",
+      "of": "95083697",
+      "at": [
+        "davidson-day:history.headline"
+      ],
+      "t": "افتُتحت Davidson Day في 1999 باسم Acclaim Academy of Davidson، وحملت اسمها الحالي في 2001، وانتقلت إلى Jetton Street في 2007. ومن المتوقّع افتتاح حرم ثانٍ في خريف 2028."
+    },
+    {
+      "text": "Acclaim Academy of Davidson opens",
+      "of": "6fb315c1",
+      "at": [
+        "davidson-day:history.groups[0].entries[0].title"
+      ],
+      "t": "افتتاح Acclaim Academy of Davidson"
+    },
+    {
+      "text": "On August 16, 1999, 54 students and ten teachers begin classes at 412 Armour Street, in a converted factory. Lake Norman families founded the school.",
+      "of": "ac861548",
+      "at": [
+        "davidson-day:history.groups[0].entries[0].text"
+      ],
+      "t": "في 16 أغسطس 1999، يبدأ 54 طالبًا وعشرة معلّمين الدراسة في 412 Armour Street، في مبنى مصنع جرى تحويله. وقد أسّست المدرسةَ أسرٌ من Lake Norman."
+    },
+    {
+      "text": "The board approves the name Davidson Day School, and the school is incorporated.",
+      "of": "a1c6040a",
+      "at": [
+        "davidson-day:history.groups[0].entries[1].text"
+      ],
+      "t": "يوافق المجلس على اسم Davidson Day School، وتُسجَّل المدرسة رسميًا كيانًا قانونيًا."
+    },
+    {
+      "text": "Davidson Day School",
+      "of": "761d70b7",
+      "at": [
+        "davidson-day:history.groups[0].entries[2].title"
+      ],
+      "t": "Davidson Day School"
+    },
+    {
+      "text": "Acclaim Academy is officially renamed. Ninety-five students are enrolled, from pre-kindergarten through eighth grade.",
+      "of": "585e4e59",
+      "at": [
+        "davidson-day:history.groups[0].entries[2].text"
+      ],
+      "t": "يتغيّر اسم Acclaim Academy رسميًا. ويبلغ عدد الطلاب المسجّلين خمسة وتسعين طالبًا، من مرحلة ما قبل الروضة حتى الصف الثامن."
+    },
+    {
+      "text": "The Upper School opens",
+      "of": "fd7ac44d",
+      "at": [
+        "davidson-day:history.groups[0].entries[3].title"
+      ],
+      "t": "افتتاح Upper School"
+    },
+    {
+      "text": "Its first ninth-grade class begins.",
+      "of": "64d1d8fc",
+      "at": [
+        "davidson-day:history.groups[0].entries[3].text"
+      ],
+      "t": "تبدأ الدراسة لأول دفعة من طلاب الصف التاسع فيها."
+    },
+    {
+      "text": "Breaking ground on Jetton Street",
+      "of": "d7500a27",
+      "at": [
+        "davidson-day:history.groups[0].entries[4].title"
+      ],
+      "t": "بدء البناء في Jetton Street"
+    },
+    {
+      "text": "Work starts on the new campus at 750 Jetton Street.",
+      "of": "ef5d0890",
+      "at": [
+        "davidson-day:history.groups[0].entries[4].text"
+      ],
+      "t": "يبدأ العمل في الحرم الجديد في 750 Jetton Street."
+    },
+    {
+      "text": "The move to Jetton Street",
+      "of": "1fa8885d",
+      "at": [
+        "davidson-day:history.groups[0].entries[5].title"
+      ],
+      "t": "الانتقال إلى Jetton Street"
+    },
+    {
+      "text": "The new campus opens for 2007–2008 with 330 students, from pre-kindergarten through 11th grade.",
+      "of": "9525ff13",
+      "at": [
+        "davidson-day:history.groups[0].entries[5].text"
+      ],
+      "t": "يُفتتح الحرم الجديد للعام 2007–2008، ويضمّ 330 طالبًا، من مرحلة ما قبل الروضة حتى الصف 11."
+    },
+    {
+      "text": "A gym and an auditorium",
+      "of": "9919a7ac",
+      "at": [
+        "davidson-day:history.groups[0].entries[6].title"
+      ],
+      "t": "صالة رياضية وقاعة عروض"
+    },
+    {
+      "text": "They open for student use. Today they are Yates Gymnasium and Gordon Theater.",
+      "of": "a34156b2",
+      "at": [
+        "davidson-day:history.groups[0].entries[6].text"
+      ],
+      "t": "تُفتتحان لاستخدام الطلاب. واسمهما اليوم Yates Gymnasium وGordon Theater."
+    },
+    {
+      "text": "The first graduates",
+      "of": "24e67038",
+      "at": [
+        "davidson-day:history.groups[0].entries[7].title"
+      ],
+      "t": "أول الخرّيجين"
+    },
+    {
+      "text": "Ten seniors graduate.",
+      "of": "4e9bf80c",
+      "at": [
+        "davidson-day:history.groups[0].entries[7].text"
+      ],
+      "t": "يتخرّج عشرة طلاب من السنة الأخيرة."
+    },
+    {
+      "text": "The first team state championship",
+      "of": "c9536db7",
+      "at": [
+        "davidson-day:history.groups[0].entries[8].title"
+      ],
+      "t": "أول بطولة ولاية لفريق"
+    },
+    {
+      "text": "Girls’ varsity soccer wins it, then the next two state titles.",
+      "of": "f470c709",
+      "at": [
+        "davidson-day:history.groups[0].entries[8].text"
+      ],
+      "t": "يفوز بها الفريق الأول لكرة قدم الإناث، ثم يفوز بلقبي الولاية التاليين."
+    },
+    {
+      "text": "Learning from home",
+      "of": "6dfd97c8",
+      "at": [
+        "davidson-day:history.groups[0].entries[9].title"
+      ],
+      "t": "التعلّم من المنزل"
+    },
+    {
+      "text": "In March the school moves to virtual learning for COVID-19. Classes return to campus in August.",
+      "of": "cf6a2ee9",
+      "at": [
+        "davidson-day:history.groups[0].entries[9].text"
+      ],
+      "t": "في مارس، تنتقل المدرسة إلى التعلّم الافتراضي بسبب COVID-19. وتعود الدروس إلى الحرم في أغسطس."
+    },
+    {
+      "text": "The 2A Wells Fargo Cup",
+      "of": "9f3a3edf",
+      "at": [
+        "davidson-day:history.groups[0].entries[10].title"
+      ],
+      "t": "كأس Wells Fargo لفئة 2A"
+    },
+    {
+      "text": "The school wins the NCISAA 2A Wells Fargo Cup and seven state championships.",
+      "of": "fab0e9c3",
+      "at": [
+        "davidson-day:history.groups[0].entries[10].text"
+      ],
+      "t": "تفوز المدرسة بكأس Wells Fargo لفئة 2A لدى NCISAA وبسبع بطولات ولاية."
+    },
+    {
+      "text": "Andrew R. Bishop arrives",
+      "of": "2edadfad",
+      "at": [
+        "davidson-day:history.groups[0].entries[11].title"
+      ],
+      "t": "وصول Andrew R. Bishop"
+    },
+    {
+      "text": "He begins on July 1, in the school’s 25th-anniversary year.",
+      "of": "6a3b0321",
+      "at": [
+        "davidson-day:history.groups[0].entries[11].text"
+      ],
+      "t": "يبدأ عمله في 1 يوليو، في العام الذي تحتفل فيه المدرسة بذكراها الخامسة والعشرين (25)."
+    },
+    {
+      "text": "A new mission and CORE values",
+      "of": "46b3479e",
+      "at": [
+        "davidson-day:history.groups[0].entries[12].title"
+      ],
+      "t": "رسالة جديدة وقيم CORE"
+    },
+    {
+      "text": "Courage, Ownership, Resilience and Empathy.",
+      "of": "c8841c16",
+      "at": [
+        "davidson-day:history.groups[0].entries[12].text"
+      ],
+      "t": "الشجاعة (Courage)، وتحمّل المسؤولية (Ownership)، والصمود (Resilience)، والتعاطف (Empathy)."
+    },
+    {
+      "text": "The school community writes a five-year strategic plan.",
+      "of": "dc6e1993",
+      "at": [
+        "davidson-day:history.groups[0].entries[13].text"
+      ],
+      "t": "يكتب مجتمع المدرسة خطة استراتيجية خمسية."
+    },
+    {
+      "text": "A new leadership structure",
+      "of": "3401db38",
+      "at": [
+        "davidson-day:history.groups[0].entries[14].title"
+      ],
+      "t": "هيكل قيادي جديد"
+    },
+    {
+      "text": "The Middle and Upper School come under one head, with two new assistant heads and the school’s first Director of Donor and Alumni Relations.",
+      "of": "d8728fba",
+      "at": [
+        "davidson-day:history.groups[0].entries[14].text"
+      ],
+      "t": "يصبح Middle School وUpper School تحت رئاسة واحدة، مع مساعدَين جديدَين للرئاسة، وأول مدير لعلاقات المتبرّعين والخرّيجين (Director of Donor and Alumni Relations) في المدرسة."
+    },
+    {
+      "text": "A second campus is expected to open in the fall, across the street at 131 Davidson Gateway Drive. Construction is planned to begin in early 2027.",
+      "of": "dccde6fc",
+      "at": [
+        "davidson-day:history.groups[0].entries[15].text"
+      ],
+      "t": "من المتوقّع أن يُفتتح حرم ثانٍ في الخريف، على الجانب المقابل من الشارع في 131 Davidson Gateway Drive. ومن المقرّر أن يبدأ البناء في أوائل 2027."
+    },
+    {
+      "text": "Colors and mascot",
+      "of": "5623a23f",
+      "at": [
+        "davidson-day:history.groups[1].heading"
+      ],
+      "t": "الألوان والتميمة"
+    },
+    {
+      "text": "Red, white and navy",
+      "of": "3ed87b04",
+      "at": [
+        "davidson-day:history.groups[1].entries[0].title"
+      ],
+      "t": "الأحمر والأبيض والكحلي"
+    },
+    {
+      "text": "The teams are the Patriots, and the mascot is Normy the Eagle.",
+      "of": "27f8172c",
+      "at": [
+        "davidson-day:history.groups[1].entries[0].text"
+      ],
+      "t": "تحمل الفِرق اسم Patriots (الوطنيون)، والتميمة هي Normy the Eagle."
     }
   ]
 }
