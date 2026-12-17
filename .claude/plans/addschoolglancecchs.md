@@ -5,7 +5,7 @@ status: implemented
 phases: 2
 created: 2026-12-17
 branch: feat/addschoolglancecchs
-prs: []
+prs: [594]
 ---
 
 # Add Charlotte Catholic High School to School at a Glance
