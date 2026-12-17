@@ -573,6 +573,8 @@ added, so `src/locales/*.json` do not change. One topic: `school-at-a-glance`.
 
 ### Phase 1 (2026-12-17)
 
+- **English approved by the user on 2026-12-17** ("Looks good"), after reviewing phone-width
+  screenshots of the four tiles and all five cards opened. Phase 2 may start.
 - **Freshness gate (Step 2) not run:** the build day is the plan's date, 2026-12-17. The live
   pages were still read in Claude in Chrome for the wording below. That read is recorded under
   `### Re-verification 2026-12-17 (plan addschoolglancecchs, implement)` in the research record.
