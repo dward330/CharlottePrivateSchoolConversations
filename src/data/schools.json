@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-16",
+  "generated": "2026-12-17",
   "description": "Charlotte private-school research manifest. Topics x schools x documents.",
   "schools": [
     {
@@ -571,6 +571,11 @@
     {
       "topic_slug": "school-at-a-glance",
       "school_slug": "cannon",
+      "doc_count": 1
+    },
+    {
+      "topic_slug": "school-at-a-glance",
+      "school_slug": "charlotte-catholic",
       "doc_count": 1
     },
     {
@@ -6923,6 +6928,16 @@
       "subtopic": "Official Site Research",
       "source_file": "source-material/school-at-a-glance/cannon/Cannon School - School at a Glance - Official Site Research.md",
       "note_file": ".claude/docs/school-at-a-glance/cannon.md",
+      "type": "md"
+    },
+    {
+      "school_slug": "charlotte-catholic",
+      "school": "Charlotte Catholic High School",
+      "topic_slug": "school-at-a-glance",
+      "topic": "School at a Glance",
+      "subtopic": "Official Site Research",
+      "source_file": "source-material/school-at-a-glance/charlotte-catholic/Charlotte Catholic - School at a Glance - Official Site Research.md",
+      "note_file": ".claude/docs/school-at-a-glance/charlotte-catholic.md",
       "type": "md"
     },
     {
