@@ -9,6 +9,7 @@
         "providence-day:stats[0].label",
         "charlotte-latin:stats[0].label",
         "charlotte-christian:stats[0].label",
+        "charlotte-catholic:stats[0].label",
         "charlotte-country-day:stats[0].label",
         "cannon:stats[0].label",
         "davidson-day:stats[0].label"
@@ -59,6 +60,7 @@
       "at": [
         "providence-day:stats[3].label",
         "charlotte-latin:stats[3].label",
+        "charlotte-catholic:stats[2].label",
         "cannon:stats[2].label"
       ]
     },
@@ -83,6 +85,7 @@
         "providence-day:size.cells[0].title",
         "charlotte-latin:size.cells[0].title",
         "charlotte-christian:size.cells[0].title",
+        "charlotte-catholic:size.cells[0].title",
         "charlotte-country-day:size.cells[0].title",
         "cannon:size.cells[0].title",
         "davidson-day:size.cells[0].title"
@@ -196,6 +199,7 @@
         "providence-day:size.cells[7].title",
         "charlotte-latin:size.cells[5].title",
         "charlotte-christian:size.cells[6].title",
+        "charlotte-catholic:size.cells[4].title",
         "cannon:size.cells[5].title",
         "davidson-day:size.cells[6].title"
       ]
@@ -276,6 +280,7 @@
       "at": [
         "providence-day:size.cells[11].title",
         "charlotte-latin:size.cells[7].title",
+        "charlotte-catholic:size.cells[7].title",
         "charlotte-country-day:size.cells[10].title",
         "cannon:size.cells[10].title",
         "davidson-day:size.cells[10].title"
@@ -294,6 +299,7 @@
       "at": [
         "providence-day:size.cells[12].title",
         "charlotte-latin:size.cells[8].title",
+        "charlotte-catholic:size.cells[8].title",
         "cannon:size.cells[11].title"
       ]
     },
@@ -438,6 +444,7 @@
         "providence-day:faculty.cells[8].title",
         "charlotte-latin:faculty.cells[5].title",
         "charlotte-christian:faculty.cells[3].title",
+        "charlotte-catholic:faculty.cells[3].title",
         "charlotte-country-day:faculty.cells[6].title",
         "cannon:faculty.cells[4].title",
         "davidson-day:faculty.cells[3].title"
@@ -606,6 +613,7 @@
         "providence-day:governance.groups[0].entries[8].title",
         "charlotte-latin:governance.groups[0].entries[4].title",
         "charlotte-christian:governance.groups[0].entries[8].title",
+        "charlotte-catholic:governance.groups[0].entries[8].title",
         "charlotte-country-day:governance.groups[0].entries[6].title",
         "cannon:governance.groups[0].entries[7].title",
         "davidson-day:governance.groups[0].entries[8].title"
@@ -646,6 +654,7 @@
         "providence-day:finances.cells[0].title",
         "charlotte-latin:finances.cells[4].title",
         "charlotte-christian:finances.cells[0].title",
+        "charlotte-catholic:finances.cells[7].title",
         "charlotte-country-day:finances.cells[0].title",
         "cannon:finances.cells[0].title",
         "davidson-day:finances.cells[0].title"
@@ -1053,6 +1062,7 @@
       "of": "5c99d281",
       "at": [
         "charlotte-latin:size.cells[4].title",
+        "charlotte-catholic:size.cells[2].title",
         "charlotte-country-day:size.cells[5].title",
         "cannon:size.cells[4].title",
         "davidson-day:size.cells[4].title"
@@ -1092,6 +1102,7 @@
       "of": "807be422",
       "at": [
         "charlotte-latin:size.cells[7].text",
+        "charlotte-catholic:size.cells[7].text",
         "cannon:size.cells[10].text",
         "davidson-day:size.cells[10].text"
       ]
@@ -1905,6 +1916,7 @@
       "of": "02e37232",
       "at": [
         "charlotte-christian:faculty.cells[1].title",
+        "charlotte-catholic:faculty.cells[2].title",
         "cannon:faculty.cells[3].title",
         "davidson-day:faculty.cells[1].title"
       ]
@@ -1921,6 +1933,7 @@
       "of": "8779483a",
       "at": [
         "charlotte-christian:faculty.cells[2].title",
+        "charlotte-catholic:faculty.cells[1].title",
         "cannon:faculty.cells[0].title",
         "davidson-day:faculty.cells[2].title"
       ]
@@ -2524,10 +2537,801 @@
       ]
     },
     {
+      "t": "গ্রেড 9–12, স্কুলের 2025 সালের তহবিল সংগ্রহ অভিযানের পুস্তিকা থেকে",
+      "of": "f7256d3c",
+      "at": [
+        "charlotte-catholic:stats[0].note"
+      ]
+    },
+    {
       "t": "প্রতি শিক্ষকের বিপরীতে শিক্ষার্থী",
       "of": "3ab68ac0",
       "at": [
+        "charlotte-catholic:stats[1].label",
         "charlotte-country-day:stats[1].label"
+      ]
+    },
+    {
+      "t": "2025 সালের একই অভিযান-পুস্তিকা থেকে",
+      "of": "2f66a871",
+      "at": [
+        "charlotte-catholic:stats[1].note"
+      ]
+    },
+    {
+      "t": "স্কুলের স্নাতক",
+      "of": "c8c8ef22",
+      "at": [
+        "charlotte-catholic:stats[2].note"
+      ]
+    },
+    {
+      "t": "যে বছর এর শিকড়ের সূচনা",
+      "of": "19719036",
+      "at": [
+        "charlotte-catholic:stats[3].label"
+      ]
+    },
+    {
+      "t": "1955 সালে নাম হয় Charlotte Catholic High School",
+      "of": "3fd5cd98",
+      "at": [
+        "charlotte-catholic:stats[3].note"
+      ]
+    },
+    {
+      "t": "Charlotte Catholic গ্রেড 9–12-এর একটি ক্যাথলিক হাই স্কুল। স্কুলের 2025 সালের তহবিল সংগ্রহ অভিযানের পুস্তিকা অনুযায়ী এখানে 1270 জন শিক্ষার্থী আছে, আর প্রতি একজন শিক্ষকের বিপরীতে 14 জন শিক্ষার্থী।",
+      "of": "6ee8c86a",
+      "at": [
+        "charlotte-catholic:size.headline"
+      ]
+    },
+    {
+      "t": "গ্রেড 9–12-এর শিক্ষার্থী, স্কুলের 2025 সালের তহবিল সংগ্রহ অভিযানের পুস্তিকা থেকে।",
+      "of": "b9bbc519",
+      "at": [
+        "charlotte-catholic:size.cells[0].text"
+      ]
+    },
+    {
+      "t": "প্রতি শিক্ষকের বিপরীতে শিক্ষার্থী",
+      "of": "11c32160",
+      "at": [
+        "charlotte-catholic:size.cells[1].title",
+        "charlotte-country-day:size.cells[3].title"
+      ]
+    },
+    {
+      "t": "2025 সালের একই পুস্তিকা থেকে। এটি ক্লাসের আকারের সমান নয়।",
+      "of": "d3708b10",
+      "at": [
+        "charlotte-catholic:size.cells[1].text"
+      ]
+    },
+    {
+      "t": "স্কুল তার ক্লাসের আকার প্রকাশ করে না।",
+      "of": "91a00f2f",
+      "at": [
+        "charlotte-catholic:size.cells[2].text"
+      ]
+    },
+    {
+      "t": "সিনিয়র",
+      "of": "81c35572",
+      "at": [
+        "charlotte-catholic:size.cells[3].title"
+      ]
+    },
+    {
+      "t": "2027 সালের ব্যাচের শিক্ষার্থী, স্কুলের 2026–27 প্রোফাইল থেকে।",
+      "of": "e39eefe7",
+      "at": [
+        "charlotte-catholic:size.cells[3].text"
+      ]
+    },
+    {
+      "t": "Diocese of Charlotte-এর Mecklenburg Area Catholic Schools (MACS) ব্যবস্থার একটি ক্যাথলিক হাই স্কুল।",
+      "of": "fe40373c",
+      "at": [
+        "charlotte-catholic:size.cells[4].text"
+      ]
+    },
+    {
+      "t": "এই ক্যাম্পাসে যে সাল থেকে",
+      "of": "44a8ed5f",
+      "at": [
+        "charlotte-catholic:size.cells[5].title"
+      ]
+    },
+    {
+      "t": "Charlotte-এ, 7702 Pineville-Matthews Road (Highway 51)-এ।",
+      "of": "97f58ead",
+      "at": [
+        "charlotte-catholic:size.cells[5].text"
+      ]
+    },
+    {
+      "t": "প্রত্যেক শিক্ষার্থীর জন্য একটি ল্যাপটপ",
+      "of": "faf4cf4f",
+      "at": [
+        "charlotte-catholic:size.cells[6].title"
+      ]
+    },
+    {
+      "t": "প্রতিদিনের কাজের জন্য প্রত্যেক শিক্ষার্থী স্কুলের একটি MacBook Air পায়।",
+      "of": "5b6a61c0",
+      "at": [
+        "charlotte-catholic:size.cells[6].text"
+      ]
+    },
+    {
+      "t": "স্কুল বলে, এর স্নাতকের সংখ্যা 10,000-এর বেশি।",
+      "of": "32548e22",
+      "at": [
+        "charlotte-catholic:size.cells[8].text"
+      ]
+    },
+    {
+      "t": "স্কুলের 2025 সালের তহবিল সংগ্রহ অভিযানের পুস্তিকা অনুযায়ী এখানে 142 জন শিক্ষক ও কর্মী আছেন, আর এর 64% শিক্ষকের উচ্চতর ডিগ্রি আছে।",
+      "of": "ec919222",
+      "at": [
+        "charlotte-catholic:faculty.headline"
+      ]
+    },
+    {
+      "t": "শিক্ষক ও কর্মী",
+      "of": "c7978ad0",
+      "at": [
+        "charlotte-catholic:faculty.cells[0].title",
+        "charlotte-country-day:faculty.cells[0].title"
+      ]
+    },
+    {
+      "t": "শিক্ষক ও কর্মী মিলিয়ে, স্কুলের 2025 সালের তহবিল সংগ্রহ অভিযানের পুস্তিকা থেকে।",
+      "of": "eb68f717",
+      "at": [
+        "charlotte-catholic:faculty.cells[0].text"
+      ]
+    },
+    {
+      "t": "যত শতাংশ শিক্ষকের উচ্চতর ডিগ্রি আছে, একই পুস্তিকা থেকে।",
+      "of": "0ad9ee61",
+      "at": [
+        "charlotte-catholic:faculty.cells[1].text"
+      ]
+    },
+    {
+      "t": "কর্মীদের মধ্যে কতজন পড়ান, স্কুল তা বলে না।",
+      "of": "a1c2ba06",
+      "at": [
+        "charlotte-catholic:faculty.cells[2].text"
+      ]
+    },
+    {
+      "t": "শিক্ষকেরা গড়ে কত বছর থাকেন বা তাঁদের কত বছরের অভিজ্ঞতা, স্কুল তা দেয় না।",
+      "of": "fa4c0083",
+      "at": [
+        "charlotte-catholic:faculty.cells[3].text",
+        "cannon:faculty.cells[4].text",
+        "davidson-day:faculty.cells[3].text"
+      ]
+    },
+    {
+      "t": "নতুন শিক্ষকদের জন্য সহায়তা।",
+      "of": "3488ac2e",
+      "at": [
+        "charlotte-catholic:faculty.note.strong"
+      ]
+    },
+    {
+      "t": "নতুন শিক্ষকদের জন্য স্কুল একটি মেন্টর (পরামর্শদাতা) কর্মসূচি চালু করেছে।",
+      "of": "b3861159",
+      "at": [
+        "charlotte-catholic:faculty.note.text"
+      ]
+    },
+    {
+      "t": "The Catholic University of America-র Lumen Accreditation স্কুলটিকে স্বীকৃতি দেয়। Mecklenburg Area Catholic Schools ব্যবস্থার মধ্যে স্কুলটির নেতৃত্ব দেন একজন প্রেসিডেন্ট (President) ও একজন অধ্যক্ষ (Principal)।",
+      "of": "38d41a7b",
+      "at": [
+        "charlotte-catholic:governance.headline"
+      ]
+    },
+    {
+      "t": "Lumen Accreditation",
+      "of": "de8a037c",
+      "at": [
+        "charlotte-catholic:governance.groups[0].entries[0].title"
+      ]
+    },
+    {
+      "t": "The Catholic University of America থেকে। স্কুল তার ওয়েবসাইটের প্রতিটি পাতায় এর সিলমোহর দেখায় এবং নিজেকে “সম্পূর্ণ স্বীকৃত” বলে।",
+      "of": "1dc63aad",
+      "at": [
+        "charlotte-catholic:governance.groups[0].entries[0].text"
+      ]
+    },
+    {
+      "t": "Michael Seeley, প্রেসিডেন্ট",
+      "of": "be1e84b3",
+      "at": [
+        "charlotte-catholic:governance.groups[0].entries[1].title",
+        "charlotte-catholic:history.groups[0].entries[19].title"
+      ]
+    },
+    {
+      "t": "2026 থেকে প্রেসিডেন্ট। এর আগে তিনি Indiana-র Lafayette Catholic School System-এর নেতৃত্ব দেন, আর University of Notre Dame, Phillips Exeter Academy ও Culver Academies-এ নেতৃত্বের পদে ছিলেন।",
+      "of": "0b47d40e",
+      "at": [
+        "charlotte-catholic:governance.groups[0].entries[1].text"
+      ]
+    },
+    {
+      "t": "Kurt Telford, অধ্যক্ষ",
+      "of": "5f4129eb",
+      "at": [
+        "charlotte-catholic:governance.groups[0].entries[2].title"
+      ]
+    },
+    {
+      "t": "2014 থেকে এই স্কুলের একজন প্রশাসক, আর 1993 থেকে একজন স্কুল-অধ্যক্ষ।",
+      "of": "d018169c",
+      "at": [
+        "charlotte-catholic:governance.groups[0].entries[2].text"
+      ]
+    },
+    {
+      "t": "সহকারী অধ্যক্ষ ও ডিন",
+      "of": "931dc25e",
+      "at": [
+        "charlotte-catholic:governance.groups[0].entries[3].title"
+      ]
+    },
+    {
+      "t": "Dr. Alicia Reid ও Steven Knight সহকারী অধ্যক্ষ। Sarah Danser ও Gary Hoilett শিক্ষার্থী-বিষয়ক ডিন।",
+      "of": "a100f505",
+      "at": [
+        "charlotte-catholic:governance.groups[0].entries[3].text"
+      ]
+    },
+    {
+      "t": "নেতৃত্ব দল",
+      "of": "336fceeb",
+      "at": [
+        "charlotte-catholic:governance.groups[0].entries[4].title"
+      ]
+    },
+    {
+      "t": "Rev. Chukwunonso Nnebe-Agumadu, চ্যাপলিন · Sally McArdle, উন্নয়ন ও তহবিল সংগ্রহ পরিচালক · Kevin Christmas, ক্রীড়া পরিচালক · Stephanie Hogg, ব্যবসায়িক কার্যক্রম পরিচালক · Beth Acitelli, তথ্যপ্রযুক্তি পরিচালক।",
+      "of": "7fad91c8",
+      "at": [
+        "charlotte-catholic:governance.groups[0].entries[4].text"
+      ]
+    },
+    {
+      "t": "Advisory Council (উপদেষ্টা পরিষদ)",
+      "of": "f598dcc1",
+      "at": [
+        "charlotte-catholic:governance.groups[0].entries[5].title"
+      ]
+    },
+    {
+      "t": "2022–23-এ গঠিত স্বেচ্ছাসেবীদের একটি দল, যা স্কুলের নেতাদের পরিকল্পনা করতে ও লক্ষ্যে পৌঁছাতে সাহায্য করে। এর বর্তমান সদস্যদের নিয়োগ দিয়েছেন অধ্যক্ষ, ধর্মপ্রদেশের (diocese) Catholic Schools Office-এর অনুমোদন নিয়ে। 2025–26-এ এর দুজন সভাপতি, 13 জন সদস্য ও ছয়টি কমিটি ছিল।",
+      "of": "7a33a395",
+      "at": [
+        "charlotte-catholic:governance.groups[0].entries[5].text"
+      ]
+    },
+    {
+      "t": "Mecklenburg Area Catholic Schools",
+      "of": "450ce4bb",
+      "at": [
+        "charlotte-catholic:governance.groups[0].entries[6].title"
+      ]
+    },
+    {
+      "t": "Charlotte Catholic নয়টি MACS স্কুলের একটি। MACS-এর নেতৃত্ব দেন ক্যাথলিক স্কুলসমূহের সুপারিনটেনডেন্ট, আর ভর্তির কাজ দেখে MACS অফিস।",
+      "of": "a04aa1c4",
+      "at": [
+        "charlotte-catholic:governance.groups[0].entries[6].text"
+      ]
+    },
+    {
+      "t": "CCHS Foundation",
+      "of": "4ab1ccef",
+      "at": [
+        "charlotte-catholic:governance.groups[0].entries[7].title"
+      ]
+    },
+    {
+      "t": "1974 সালে অভিভাবক ও সমর্থকদের হাতে শুরু হওয়া একটি অলাভজনক প্রতিষ্ঠান, বার্ষিক তহবিল থেকে আলাদা। এটি টিউশন সহায়তা, বৃত্তি ও শিক্ষকদের জন্য দীর্ঘমেয়াদি অনুদান তদারক করে।",
+      "of": "f76b2d65",
+      "at": [
+        "charlotte-catholic:governance.groups[0].entries[7].text"
+      ]
+    },
+    {
+      "t": "“সমাজে প্রোথিত Charlotte Catholic High School মন, দেহ ও আত্মার ক্যাথলিক শিক্ষার মধ্য দিয়ে খ্রিস্টে ঐক্যবদ্ধ, সদ্গুণসম্পন্ন সেবক-নেতা গড়ে তোলে।”",
+      "of": "757d2108",
+      "at": [
+        "charlotte-catholic:governance.groups[0].entries[8].text"
+      ]
+    },
+    {
+      "t": "স্কুলের রূপকল্প",
+      "of": "abc9d818",
+      "at": [
+        "charlotte-catholic:governance.groups[0].entries[9].title",
+        "cannon:governance.groups[0].entries[8].title"
+      ]
+    },
+    {
+      "t": "“Charlotte Catholic High School স্বীকৃতি পাবে খ্রিস্টকেন্দ্রিক শিক্ষাগত উৎকর্ষের ঐতিহ্যের জন্য, এবং প্রাপ্তবয়স্ক হয়ে ওঠার পথে শিক্ষার্থীদের পাশে থাকার সামগ্রিক দৃষ্টিভঙ্গির জন্য; এটি গড়ে তুলবে প্রজন্মের পর প্রজন্ম প্রাক্তন শিক্ষার্থী, যারা বিশ্বাসকে ধরে রাখে, দৃঢ় প্রত্যয় নিয়ে নেতৃত্ব দেয় এবং দয়া ও ভালোবাসা নিয়ে চার্চ ও বৃহত্তর সমাজের সেবা করে।”",
+      "of": "9b7995e7",
+      "at": [
+        "charlotte-catholic:governance.groups[0].entries[9].text"
+      ]
+    },
+    {
+      "t": "Strategic Framework (কৌশলগত কাঠামো)",
+      "of": "68ee3c01",
+      "at": [
+        "charlotte-catholic:governance.groups[0].entries[10].title"
+      ]
+    },
+    {
+      "t": "স্কুলের সাতটি অগ্রাধিকার, এর ক্যাথলিক পরিচয় ও পড়াশোনা থেকে শুরু করে ভর্তি, অনুদান, কর্মী, নেতৃত্ব ও স্থাপনা পর্যন্ত।",
+      "of": "8f65fc9f",
+      "at": [
+        "charlotte-catholic:governance.groups[0].entries[10].text"
+      ]
+    },
+    {
+      "t": "ক্যাম্পাস সম্প্রসারণ ও সংস্কারের জন্য $10.5 মিলিয়নের একটি তহবিল সংগ্রহ অভিযান চলে 30 জুন 2026 পর্যন্ত। স্কুল এনডাওমেন্টের কোনো মোট অঙ্ক প্রকাশ করে না।",
+      "of": "a6966fa8",
+      "at": [
+        "charlotte-catholic:finances.headline"
+      ]
+    },
+    {
+      "t": "Grounded in Tradition, Focused on the Future (ঐতিহ্যে প্রোথিত, ভবিষ্যতে দৃষ্টি)",
+      "of": "929b78f2",
+      "at": [
+        "charlotte-catholic:finances.cells[0].title"
+      ]
+    },
+    {
+      "t": "$10.5 মিলিয়ন",
+      "of": "3cef558b",
+      "at": [
+        "charlotte-catholic:finances.cells[0].value"
+      ]
+    },
+    {
+      "t": "ক্যাম্পাস সম্প্রসারণ ও সংস্কারের জন্য স্কুলের ক্যাপিটাল ক্যাম্পেইন (বড় তহবিল সংগ্রহ অভিযান), 32 বছরে এর তৃতীয়। এটি চলে 30 জুন 2026 পর্যন্ত।",
+      "of": "525d759b",
+      "at": [
+        "charlotte-catholic:finances.cells[0].text"
+      ]
+    },
+    {
+      "t": "এ পর্যন্ত সংগ্রহ",
+      "of": "f01e7758",
+      "at": [
+        "charlotte-catholic:finances.cells[1].title"
+      ]
+    },
+    {
+      "t": "$5 মিলিয়নের কাছাকাছি",
+      "of": "7f735776",
+      "at": [
+        "charlotte-catholic:finances.cells[1].value"
+      ]
+    },
+    {
+      "t": "মোট $10.5 মিলিয়নের লক্ষ্যে, Advisory Council-এর 2025–26 প্রতিবেদন থেকে। স্কুল চূড়ান্ত মোট অঙ্ক প্রকাশ করেনি।",
+      "of": "8d11f029",
+      "at": [
+        "charlotte-catholic:finances.cells[1].text"
+      ]
+    },
+    {
+      "t": "অভিযানের লক্ষ্য",
+      "of": "ab57ea02",
+      "at": [
+        "charlotte-catholic:finances.cells[2].title"
+      ]
+    },
+    {
+      "t": "$8.5 মিলিয়ন",
+      "of": "73eaed3c",
+      "at": [
+        "charlotte-catholic:finances.cells[2].value"
+      ]
+    },
+    {
+      "t": "MACS-এর ক্যাপিটাল ফি (ভবন ও অবকাঠামোর জন্য ফি) থেকে $2 মিলিয়নের একটি অংশ মিলিয়ে মোট দাঁড়ায় $10.5 মিলিয়ন, 2025 সালের তহবিল সংগ্রহ অভিযানের পুস্তিকা থেকে।",
+      "of": "73b4597a",
+      "at": [
+        "charlotte-catholic:finances.cells[2].text"
+      ]
+    },
+    {
+      "t": "প্রথম ধাপ",
+      "of": "a4bd7c9e",
+      "at": [
+        "charlotte-catholic:finances.cells[3].title"
+      ]
+    },
+    {
+      "t": "$6.8 মিলিয়ন",
+      "of": "8c508c89",
+      "at": [
+        "charlotte-catholic:finances.cells[3].value"
+      ]
+    },
+    {
+      "t": "মাঠের জন্য টার্ফ, সংস্কার করা একটি Student Life Center, এবং Computer, Technology and Engineering Innovation Center-এর জন্য 2024 সালে কেনা একটি ভবনের সংস্কার।",
+      "of": "15ef8811",
+      "at": [
+        "charlotte-catholic:finances.cells[3].text"
+      ]
+    },
+    {
+      "t": "দ্বিতীয় ধাপ",
+      "of": "a3f222c2",
+      "at": [
+        "charlotte-catholic:finances.cells[4].title"
+      ]
+    },
+    {
+      "t": "$3.7 মিলিয়ন",
+      "of": "a8263177",
+      "at": [
+        "charlotte-catholic:finances.cells[4].value"
+      ]
+    },
+    {
+      "t": "একটি নতুন ফিল্ড হাউসের (খেলাধুলার ভবন) আনুমানিক খরচ।",
+      "of": "327298e1",
+      "at": [
+        "charlotte-catholic:finances.cells[4].text"
+      ]
+    },
+    {
+      "t": "বার্ষিক তহবিল",
+      "of": "c30d169d",
+      "at": [
+        "charlotte-catholic:finances.cells[5].title"
+      ]
+    },
+    {
+      "t": "$267,000-এর সামান্য কম",
+      "of": "84f27142",
+      "at": [
+        "charlotte-catholic:finances.cells[5].value"
+      ]
+    },
+    {
+      "t": "$275,000 লক্ষ্যের বিপরীতে সংগৃহীত, Advisory Council-এর 2025–26 প্রতিবেদন থেকে। বার্ষিক তহবিল চলতি বছরে শিক্ষার্থী ও শিক্ষকদের সহায়তা করে।",
+      "of": "000f527a",
+      "at": [
+        "charlotte-catholic:finances.cells[5].text"
+      ]
+    },
+    {
+      "t": "গালা",
+      "of": "a279c25e",
+      "at": [
+        "charlotte-catholic:finances.cells[6].title"
+      ]
+    },
+    {
+      "t": "$230,000-এর বেশি",
+      "of": "f26baa78",
+      "at": [
+        "charlotte-catholic:finances.cells[6].value"
+      ]
+    },
+    {
+      "t": "বার্ষিক অনুদানের জন্য স্কুলের গালা অনুষ্ঠানে সংগৃহীত, একই প্রতিবেদন থেকে।",
+      "of": "28ac7e39",
+      "at": [
+        "charlotte-catholic:finances.cells[6].text"
+      ]
+    },
+    {
+      "t": "এনডাওমেন্ট হলো এমন টাকা, যা স্কুল বিনিয়োগ করে এবং প্রতি বছর সেখান থেকে খরচ করে। স্কুলের এনডাওমেন্ট তহবিল পরিচালনা করে Diocese of Charlotte Foundation, আর স্কুল কোনো মোট অঙ্ক প্রকাশ করে না।",
+      "of": "2e8078d8",
+      "at": [
+        "charlotte-catholic:finances.cells[7].text"
+      ]
+    },
+    {
+      "t": "Charlotte Catholic-এর শিকড় 1887 সাল পর্যন্ত বিস্তৃত। 1955 সালে স্কুলটি এই নাম নেয় এবং 1995 সালে Pineville-Matthews Road-এর ক্যাম্পাসে চলে আসে।",
+      "of": "24155a7a",
+      "at": [
+        "charlotte-catholic:history.headline"
+      ]
+    },
+    {
+      "t": "St. Mary’s Seminary",
+      "of": "c1af81f7",
+      "at": [
+        "charlotte-catholic:history.groups[0].entries[0].title"
+      ]
+    },
+    {
+      "t": "Sisters of Mercy-র নেতৃত্বে, St. Peter’s Catholic Church-এর পাশে, Charlotte শহরের কেন্দ্রে ক্যাথলিক শিক্ষা শুরু হয়। এর প্রসার থেকে পরে গড়ে ওঠে O’Donoghue School।",
+      "of": "cb3aa48d",
+      "at": [
+        "charlotte-catholic:history.groups[0].entries[0].text"
+      ]
+    },
+    {
+      "t": "Charlotte Catholic High School",
+      "of": "4220129a",
+      "at": [
+        "charlotte-catholic:history.groups[0].entries[1].title"
+      ]
+    },
+    {
+      "t": "গ্রেড 9–12 চলে যায় Park Road-এর একটি নতুন ক্যাম্পাসে, যেখানে আজ Holy Trinity Catholic Middle School। Sisters of Mercy এর নাম দেন Charlotte Catholic High School।",
+      "of": "8d25f9fd",
+      "at": [
+        "charlotte-catholic:history.groups[0].entries[1].text"
+      ]
+    },
+    {
+      "t": "Our Lady of Mercy",
+      "of": "b55159d8",
+      "at": [
+        "charlotte-catholic:history.groups[0].entries[2].title"
+      ]
+    },
+    {
+      "t": "শুধু মেয়েদের একটি স্কুল চালু হয়।",
+      "of": "2f8811de",
+      "at": [
+        "charlotte-catholic:history.groups[0].entries[2].text"
+      ]
+    },
+    {
+      "t": "আবার এক স্কুল",
+      "of": "74584ae9",
+      "at": [
+        "charlotte-catholic:history.groups[0].entries[3].title"
+      ]
+    },
+    {
+      "t": "ছেলেদের ও মেয়েদের স্কুল আবার এক হয়ে Charlotte Catholic High School হয়, Sisters of Mercy-র নেতৃত্বে।",
+      "of": "65457a74",
+      "at": [
+        "charlotte-catholic:history.groups[0].entries[3].text"
+      ]
+    },
+    {
+      "t": "CCHS Foundation",
+      "of": "54894114",
+      "at": [
+        "charlotte-catholic:history.groups[0].entries[4].title"
+      ]
+    },
+    {
+      "t": "অভিভাবক ও সমর্থকেরা এটি শুরু করেন এমন এক সময়ে, যখন টাকার অভাবে স্কুলটি হয়তো খোলা রাখা যেত না।",
+      "of": "cf31086a",
+      "at": [
+        "charlotte-catholic:history.groups[0].entries[4].text"
+      ]
+    },
+    {
+      "t": "Sister Paulette Williams, RSM",
+      "of": "086bf633",
+      "at": [
+        "charlotte-catholic:history.groups[0].entries[5].title"
+      ]
+    },
+    {
+      "t": "20 বছর ধরে অধ্যক্ষ।",
+      "of": "15e34658",
+      "at": [
+        "charlotte-catholic:history.groups[0].entries[5].text"
+      ]
+    },
+    {
+      "t": "Alumni Association (প্রাক্তন শিক্ষার্থী সমিতি)",
+      "of": "f257e751",
+      "at": [
+        "charlotte-catholic:history.groups[0].entries[6].title"
+      ]
+    },
+    {
+      "t": "তখন থেকে এটি স্কুলের জন্য $300,000-এর বেশি সংগ্রহ করেছে।",
+      "of": "2141f39e",
+      "at": [
+        "charlotte-catholic:history.groups[0].entries[6].text"
+      ]
+    },
+    {
+      "t": "MACS",
+      "of": "8b3621c1",
+      "at": [
+        "charlotte-catholic:history.groups[0].entries[7].title"
+      ]
+    },
+    {
+      "t": "Charlotte এলাকার ক্যাথলিক স্কুলগুলো মিলে একটি ব্যবস্থা গড়ে তোলে: Mecklenburg Area Catholic Schools। প্রতিটি স্কুল-পরিবারের জন্য বার্ষিক একটি ক্যাপিটাল ফি চালু হয়।",
+      "of": "7bd90bdd",
+      "at": [
+        "charlotte-catholic:history.groups[0].entries[7].text"
+      ]
+    },
+    {
+      "t": "Building Faith through Education (শিক্ষার মধ্য দিয়ে বিশ্বাস গড়া)",
+      "of": "af4e96f6",
+      "at": [
+        "charlotte-catholic:history.groups[0].entries[8].title"
+      ]
+    },
+    {
+      "t": "Highway 51-এ একটি নতুন হাই স্কুলের খরচ জোগাতে সাহায্য করার জন্য একটি তহবিল সংগ্রহ অভিযান।",
+      "of": "01e70cfc",
+      "at": [
+        "charlotte-catholic:history.groups[0].entries[8].text"
+      ]
+    },
+    {
+      "t": "Pineville-Matthews Road",
+      "of": "1ef2e437",
+      "at": [
+        "charlotte-catholic:history.groups[0].entries[9].title"
+      ]
+    },
+    {
+      "t": "স্কুল Highway 51-এ একটি নতুন, আরও বড় ক্যাম্পাসে চলে যায়।",
+      "of": "59af6a18",
+      "at": [
+        "charlotte-catholic:history.groups[0].entries[9].text"
+      ]
+    },
+    {
+      "t": "ষোলোটি ক্লাসরুম ও একটি চ্যাপেল",
+      "of": "291ada82",
+      "at": [
+        "charlotte-catholic:history.groups[0].entries[10].title"
+      ]
+    },
+    {
+      "t": "ক্যাম্পাসে যোগ হয়।",
+      "of": "8e963f84",
+      "at": [
+        "charlotte-catholic:history.groups[0].entries[10].text"
+      ]
+    },
+    {
+      "t": "একটি পার্কিং ভবন",
+      "of": "8da8dcad",
+      "at": [
+        "charlotte-catholic:history.groups[0].entries[11].title"
+      ]
+    },
+    {
+      "t": "ক্যাম্পাসে নির্মিত হয়।",
+      "of": "feac4449",
+      "at": [
+        "charlotte-catholic:history.groups[0].entries[11].text"
+      ]
+    },
+    {
+      "t": "স্টেডিয়ামের উন্নয়ন",
+      "of": "d37b48cd",
+      "at": [
+        "charlotte-catholic:history.groups[0].entries[12].title"
+      ]
+    },
+    {
+      "t": "Teacher Impact Fund",
+      "of": "92da4913",
+      "at": [
+        "charlotte-catholic:history.groups[0].entries[13].title"
+      ]
+    },
+    {
+      "t": "শিক্ষকদের ধরে রাখা ও পুরস্কৃত করায় সাহায্য করতে চালু হয়।",
+      "of": "96eec1fe",
+      "at": [
+        "charlotte-catholic:history.groups[0].entries[13].text"
+      ]
+    },
+    {
+      "t": "CCHS Annual Fund (বার্ষিক তহবিল)",
+      "of": "340ac9ad",
+      "at": [
+        "charlotte-catholic:history.groups[0].entries[14].title"
+      ]
+    },
+    {
+      "t": "স্কুল নিজেই বার্ষিক অনুদান সংগ্রহ শুরু করে। এর পুরোটাই স্কুলে থাকে।",
+      "of": "5311f74a",
+      "at": [
+        "charlotte-catholic:history.groups[0].entries[14].text"
+      ]
+    },
+    {
+      "t": "MACS Fine Arts Center",
+      "of": "d7c909e4",
+      "at": [
+        "charlotte-catholic:history.groups[0].entries[15].title"
+      ]
+    },
+    {
+      "t": "ক্যাম্পাসে আনুষ্ঠানিকভাবে উৎসর্গ করা হয়, সঙ্গে 650 আসনের একটি মিলনায়তন।",
+      "of": "3e7a6f1a",
+      "at": [
+        "charlotte-catholic:history.groups[0].entries[15].text"
+      ]
+    },
+    {
+      "t": "Advisory Council (উপদেষ্টা পরিষদ)",
+      "of": "55e2447c",
+      "at": [
+        "charlotte-catholic:history.groups[0].entries[16].title"
+      ]
+    },
+    {
+      "t": "স্কুলের নেতাদের পরিকল্পনায় সাহায্য করতে গঠিত হয়।",
+      "of": "1e6f2297",
+      "at": [
+        "charlotte-catholic:history.groups[0].entries[16].text"
+      ]
+    },
+    {
+      "t": "প্রকৌশল ও প্রযুক্তির জন্য একটি ভবন",
+      "of": "1277b3ed",
+      "at": [
+        "charlotte-catholic:history.groups[0].entries[17].title"
+      ]
+    },
+    {
+      "t": "স্কুল তার Computer, Technology and Engineering Innovation Center-এর জন্য একটি ভবন কেনে।",
+      "of": "8cc83d4a",
+      "at": [
+        "charlotte-catholic:history.groups[0].entries[17].text"
+      ]
+    },
+    {
+      "t": "St. Augustine Scholars Program",
+      "of": "f7a37904",
+      "at": [
+        "charlotte-catholic:history.groups[0].entries[18].title"
+      ]
+    },
+    {
+      "t": "বিশ্বাস, মহান গ্রন্থাবলি ও ক্যাথলিক বুদ্ধিবৃত্তিক ঐতিহ্য নিয়ে চার বছরের একটি কর্মসূচি শুরু হয়, নবম শ্রেণির প্রথম ব্যাচ দিয়ে।",
+      "of": "6144c386",
+      "at": [
+        "charlotte-catholic:history.groups[0].entries[18].text"
+      ]
+    },
+    {
+      "t": "তিনি স্কুলের প্রেসিডেন্ট হন।",
+      "of": "3f118ebd",
+      "at": [
+        "charlotte-catholic:history.groups[0].entries[19].text"
+      ]
+    },
+    {
+      "t": "ক্যাম্পাস সংস্কার",
+      "of": "3ef34c05",
+      "at": [
+        "charlotte-catholic:history.groups[0].entries[20].title"
+      ]
+    },
+    {
+      "t": "আগের লাইব্রেরি ও মিডিয়া সেন্টার Student Life Center হিসেবে আবার খোলে, অভিযানের ক্যাম্পাস-কাজের অংশ হিসেবে।",
+      "of": "ab2aa6ac",
+      "at": [
+        "charlotte-catholic:history.groups[0].entries[20].text"
       ]
     },
     {
@@ -2592,13 +3396,6 @@
       "of": "22eb08a0",
       "at": [
         "charlotte-country-day:size.cells[2].text"
-      ]
-    },
-    {
-      "t": "প্রতি শিক্ষকের বিপরীতে শিক্ষার্থী",
-      "of": "11c32160",
-      "at": [
-        "charlotte-country-day:size.cells[3].title"
       ]
     },
     {
@@ -2700,13 +3497,6 @@
       "of": "77f5f202",
       "at": [
         "charlotte-country-day:faculty.headline"
-      ]
-    },
-    {
-      "t": "শিক্ষক ও কর্মী",
-      "of": "c7978ad0",
-      "at": [
-        "charlotte-country-day:faculty.cells[0].title"
       ]
     },
     {
@@ -3520,14 +4310,6 @@
       ]
     },
     {
-      "t": "শিক্ষকেরা গড়ে কত বছর থাকেন বা তাঁদের কত বছরের অভিজ্ঞতা, স্কুল তা দেয় না।",
-      "of": "fa4c0083",
-      "at": [
-        "cannon:faculty.cells[4].text",
-        "davidson-day:faculty.cells[3].text"
-      ]
-    },
-    {
       "t": "শিক্ষকদের জন্য তহবিল।",
       "of": "918c7bab",
       "at": [
@@ -3624,13 +4406,6 @@
       "of": "f0a6aa8c",
       "at": [
         "cannon:governance.groups[0].entries[7].text"
-      ]
-    },
-    {
-      "t": "স্কুলের রূপকল্প",
-      "of": "abc9d818",
-      "at": [
-        "cannon:governance.groups[0].entries[8].title"
       ]
     },
     {

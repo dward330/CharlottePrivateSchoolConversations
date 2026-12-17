@@ -11,6 +11,7 @@
         "providence-day:stats[0].label",
         "charlotte-latin:stats[0].label",
         "charlotte-christian:stats[0].label",
+        "charlotte-catholic:stats[0].label",
         "charlotte-country-day:stats[0].label",
         "cannon:stats[0].label",
         "davidson-day:stats[0].label"
@@ -67,6 +68,7 @@
       "at": [
         "providence-day:stats[3].label",
         "charlotte-latin:stats[3].label",
+        "charlotte-catholic:stats[2].label",
         "cannon:stats[2].label"
       ],
       "t": "పూర్వ విద్యార్థులు"
@@ -94,6 +96,7 @@
         "providence-day:size.cells[0].title",
         "charlotte-latin:size.cells[0].title",
         "charlotte-christian:size.cells[0].title",
+        "charlotte-catholic:size.cells[0].title",
         "charlotte-country-day:size.cells[0].title",
         "cannon:size.cells[0].title",
         "davidson-day:size.cells[0].title"
@@ -221,6 +224,7 @@
         "providence-day:size.cells[7].title",
         "charlotte-latin:size.cells[5].title",
         "charlotte-christian:size.cells[6].title",
+        "charlotte-catholic:size.cells[4].title",
         "cannon:size.cells[5].title",
         "davidson-day:size.cells[6].title"
       ],
@@ -311,6 +315,7 @@
       "at": [
         "providence-day:size.cells[11].title",
         "charlotte-latin:size.cells[7].title",
+        "charlotte-catholic:size.cells[7].title",
         "charlotte-country-day:size.cells[10].title",
         "cannon:size.cells[10].title",
         "davidson-day:size.cells[10].title"
@@ -331,6 +336,7 @@
       "at": [
         "providence-day:size.cells[12].title",
         "charlotte-latin:size.cells[8].title",
+        "charlotte-catholic:size.cells[8].title",
         "cannon:size.cells[11].title"
       ],
       "t": "పూర్వ విద్యార్థులు"
@@ -494,6 +500,7 @@
         "providence-day:faculty.cells[8].title",
         "charlotte-latin:faculty.cells[5].title",
         "charlotte-christian:faculty.cells[3].title",
+        "charlotte-catholic:faculty.cells[3].title",
         "charlotte-country-day:faculty.cells[6].title",
         "cannon:faculty.cells[4].title",
         "davidson-day:faculty.cells[3].title"
@@ -683,6 +690,7 @@
         "providence-day:governance.groups[0].entries[8].title",
         "charlotte-latin:governance.groups[0].entries[4].title",
         "charlotte-christian:governance.groups[0].entries[8].title",
+        "charlotte-catholic:governance.groups[0].entries[8].title",
         "charlotte-country-day:governance.groups[0].entries[6].title",
         "cannon:governance.groups[0].entries[7].title",
         "davidson-day:governance.groups[0].entries[8].title"
@@ -728,6 +736,7 @@
         "providence-day:finances.cells[0].title",
         "charlotte-latin:finances.cells[4].title",
         "charlotte-christian:finances.cells[0].title",
+        "charlotte-catholic:finances.cells[7].title",
         "charlotte-country-day:finances.cells[0].title",
         "cannon:finances.cells[0].title",
         "davidson-day:finances.cells[0].title"
@@ -1190,6 +1199,7 @@
       "of": "5c99d281",
       "at": [
         "charlotte-latin:size.cells[4].title",
+        "charlotte-catholic:size.cells[2].title",
         "charlotte-country-day:size.cells[5].title",
         "cannon:size.cells[4].title",
         "davidson-day:size.cells[4].title"
@@ -1234,6 +1244,7 @@
       "of": "807be422",
       "at": [
         "charlotte-latin:size.cells[7].text",
+        "charlotte-catholic:size.cells[7].text",
         "cannon:size.cells[10].text",
         "davidson-day:size.cells[10].text"
       ],
@@ -2162,6 +2173,7 @@
       "of": "02e37232",
       "at": [
         "charlotte-christian:faculty.cells[1].title",
+        "charlotte-catholic:faculty.cells[2].title",
         "cannon:faculty.cells[3].title",
         "davidson-day:faculty.cells[1].title"
       ],
@@ -2180,6 +2192,7 @@
       "of": "8779483a",
       "at": [
         "charlotte-christian:faculty.cells[2].title",
+        "charlotte-catholic:faculty.cells[1].title",
         "cannon:faculty.cells[0].title",
         "davidson-day:faculty.cells[2].title"
       ],
@@ -2868,12 +2881,915 @@
       "t": "Master Campus Planలోని చివరి భవనం జనవరి 2027లో ప్రారంభం కావాల్సి ఉంది. అందులో పాఠశాల కార్యక్రమాలన్నింటి కోసం, చాపెల్ సమావేశాల కోసం ఒక జిమ్ ఉంటుంది."
     },
     {
+      "text": "grades 9–12, from the school’s 2025 campaign booklet",
+      "of": "f7256d3c",
+      "at": [
+        "charlotte-catholic:stats[0].note"
+      ],
+      "t": "9–12 తరగతులు, పాఠశాల 2025 నిధుల సేకరణ ప్రచార బుక్‌లెట్ నుంచి"
+    },
+    {
       "text": "students per faculty member",
       "of": "3ab68ac0",
       "at": [
+        "charlotte-catholic:stats[1].label",
         "charlotte-country-day:stats[1].label"
       ],
       "t": "ఒక్కో అధ్యాపకుడికి విద్యార్థులు"
+    },
+    {
+      "text": "from the same 2025 campaign booklet",
+      "of": "2f66a871",
+      "at": [
+        "charlotte-catholic:stats[1].note"
+      ],
+      "t": "అదే 2025 ప్రచార బుక్‌లెట్ నుంచి"
+    },
+    {
+      "text": "the school’s graduates",
+      "of": "c8c8ef22",
+      "at": [
+        "charlotte-catholic:stats[2].note"
+      ],
+      "t": "పాఠశాల గ్రాడ్యుయేట్లు"
+    },
+    {
+      "text": "year its roots began",
+      "of": "19719036",
+      "at": [
+        "charlotte-catholic:stats[3].label"
+      ],
+      "t": "దాని మూలాలు మొదలైన సంవత్సరం"
+    },
+    {
+      "text": "named Charlotte Catholic High School in 1955",
+      "of": "3fd5cd98",
+      "at": [
+        "charlotte-catholic:stats[3].note"
+      ],
+      "t": "1955లో Charlotte Catholic High School అనే పేరు వచ్చింది"
+    },
+    {
+      "text": "Charlotte Catholic is a Catholic high school for grades 9–12. Its 2025 capital campaign booklet counts 1270 students and 14 students per faculty member.",
+      "of": "6ee8c86a",
+      "at": [
+        "charlotte-catholic:size.headline"
+      ],
+      "t": "Charlotte Catholic 9–12 తరగతుల కోసం ఉన్న ఒక కాథలిక్ హైస్కూల్. దాని 2025 మూలధన నిధుల సేకరణ ప్రచార బుక్‌లెట్ ప్రకారం 1270 మంది విద్యార్థులు ఉన్నారు, ఒక్కో అధ్యాపకుడికి 14 మంది విద్యార్థులు ఉన్నారు."
+    },
+    {
+      "text": "Students in grades 9–12, from the school’s 2025 capital campaign booklet.",
+      "of": "b9bbc519",
+      "at": [
+        "charlotte-catholic:size.cells[0].text"
+      ],
+      "t": "9–12 తరగతుల విద్యార్థులు, పాఠశాల 2025 మూలధన నిధుల సేకరణ ప్రచార బుక్‌లెట్ నుంచి."
+    },
+    {
+      "text": "Students per faculty member",
+      "of": "11c32160",
+      "at": [
+        "charlotte-catholic:size.cells[1].title",
+        "charlotte-country-day:size.cells[3].title"
+      ],
+      "t": "ఒక్కో అధ్యాపకుడికి విద్యార్థులు"
+    },
+    {
+      "text": "From the same 2025 booklet. This is not the same as class size.",
+      "of": "d3708b10",
+      "at": [
+        "charlotte-catholic:size.cells[1].text"
+      ],
+      "t": "అదే 2025 బుక్‌లెట్ నుంచి. ఇది తరగతి పరిమాణంతో సమానం కాదు."
+    },
+    {
+      "text": "The school does not publish its class sizes.",
+      "of": "91a00f2f",
+      "at": [
+        "charlotte-catholic:size.cells[2].text"
+      ],
+      "t": "పాఠశాల తన తరగతి పరిమాణాలను ప్రచురించదు."
+    },
+    {
+      "text": "Seniors",
+      "of": "81c35572",
+      "at": [
+        "charlotte-catholic:size.cells[3].title"
+      ],
+      "t": "సీనియర్లు"
+    },
+    {
+      "text": "Students in the Class of 2027, from the school’s 2026–27 profile.",
+      "of": "e39eefe7",
+      "at": [
+        "charlotte-catholic:size.cells[3].text"
+      ],
+      "t": "Class of 2027లోని విద్యార్థులు, పాఠశాల 2026–27 ప్రొఫైల్ నుంచి."
+    },
+    {
+      "text": "A Catholic high school in the Mecklenburg Area Catholic Schools (MACS) system of the Diocese of Charlotte.",
+      "of": "fe40373c",
+      "at": [
+        "charlotte-catholic:size.cells[4].text"
+      ],
+      "t": "Diocese of Charlotteకు చెందిన Mecklenburg Area Catholic Schools (MACS) వ్యవస్థలోని ఒక కాథలిక్ హైస్కూల్."
+    },
+    {
+      "text": "On this campus since",
+      "of": "44a8ed5f",
+      "at": [
+        "charlotte-catholic:size.cells[5].title"
+      ],
+      "t": "ఈ క్యాంపస్‌లో ఎప్పటి నుంచి"
+    },
+    {
+      "text": "At 7702 Pineville-Matthews Road (Highway 51) in Charlotte.",
+      "of": "97f58ead",
+      "at": [
+        "charlotte-catholic:size.cells[5].text"
+      ],
+      "t": "Charlotteలో 7702 Pineville-Matthews Road (Highway 51) వద్ద."
+    },
+    {
+      "text": "A laptop for every student",
+      "of": "faf4cf4f",
+      "at": [
+        "charlotte-catholic:size.cells[6].title"
+      ],
+      "t": "ప్రతి విద్యార్థికి ఒక ల్యాప్‌టాప్"
+    },
+    {
+      "text": "Each student gets a school MacBook Air for daily work.",
+      "of": "5b6a61c0",
+      "at": [
+        "charlotte-catholic:size.cells[6].text"
+      ],
+      "t": "రోజువారీ పనుల కోసం పాఠశాల ప్రతి విద్యార్థికి ఒక MacBook Air ఇస్తుంది."
+    },
+    {
+      "text": "The school says it has more than 10,000 graduates.",
+      "of": "32548e22",
+      "at": [
+        "charlotte-catholic:size.cells[8].text"
+      ],
+      "t": "తనకు 10,000 మందికి పైగా గ్రాడ్యుయేట్లు ఉన్నారని పాఠశాల చెబుతుంది."
+    },
+    {
+      "text": "The school counts 142 faculty and staff, and 64% of its faculty hold an advanced degree, from its 2025 capital campaign booklet.",
+      "of": "ec919222",
+      "at": [
+        "charlotte-catholic:faculty.headline"
+      ],
+      "t": "పాఠశాల 2025 మూలధన నిధుల సేకరణ ప్రచార బుక్‌లెట్ ప్రకారం, దానికి 142 మంది అధ్యాపకులు, సిబ్బంది ఉన్నారు. దాని అధ్యాపకుల్లో 64% మందికి ఉన్నత డిగ్రీ ఉంది."
+    },
+    {
+      "text": "Faculty and staff",
+      "of": "c7978ad0",
+      "at": [
+        "charlotte-catholic:faculty.cells[0].title",
+        "charlotte-country-day:faculty.cells[0].title"
+      ],
+      "t": "అధ్యాపకులు, సిబ్బంది"
+    },
+    {
+      "text": "Teachers and staff together, from the school’s 2025 capital campaign booklet.",
+      "of": "eb68f717",
+      "at": [
+        "charlotte-catholic:faculty.cells[0].text"
+      ],
+      "t": "ఉపాధ్యాయులు, సిబ్బంది కలిపి, పాఠశాల 2025 మూలధన నిధుల సేకరణ ప్రచార బుక్‌లెట్ నుంచి."
+    },
+    {
+      "text": "Share of faculty with an advanced degree, from the same booklet.",
+      "of": "0ad9ee61",
+      "at": [
+        "charlotte-catholic:faculty.cells[1].text"
+      ],
+      "t": "ఉన్నత డిగ్రీ ఉన్న అధ్యాపకుల శాతం, అదే బుక్‌లెట్ నుంచి."
+    },
+    {
+      "text": "The school does not say how many of its staff teach.",
+      "of": "a1c2ba06",
+      "at": [
+        "charlotte-catholic:faculty.cells[2].text"
+      ],
+      "t": "తన సిబ్బందిలో ఎంత మంది బోధిస్తారో పాఠశాల చెప్పదు."
+    },
+    {
+      "text": "The school does not give average tenure or years of experience.",
+      "of": "fa4c0083",
+      "at": [
+        "charlotte-catholic:faculty.cells[3].text",
+        "cannon:faculty.cells[4].text",
+        "davidson-day:faculty.cells[3].text"
+      ],
+      "t": "అధ్యాపకులు పాఠశాలలో ఉండే సగటు కాలాన్ని గానీ, వారి అనుభవ సంవత్సరాలను గానీ పాఠశాల ఇవ్వదు."
+    },
+    {
+      "text": "Support for new teachers.",
+      "of": "3488ac2e",
+      "at": [
+        "charlotte-catholic:faculty.note.strong"
+      ],
+      "t": "కొత్త ఉపాధ్యాయులకు మద్దతు."
+    },
+    {
+      "text": "The school has set up a mentor program for new teachers.",
+      "of": "b3861159",
+      "at": [
+        "charlotte-catholic:faculty.note.text"
+      ],
+      "t": "పాఠశాల కొత్త ఉపాధ్యాయుల కోసం ఒక మార్గదర్శక (mentor) కార్యక్రమాన్ని ఏర్పాటు చేసింది."
+    },
+    {
+      "text": "Lumen Accreditation, from The Catholic University of America, accredits the school. A president and a principal lead it, within the Mecklenburg Area Catholic Schools system.",
+      "of": "38d41a7b",
+      "at": [
+        "charlotte-catholic:governance.headline"
+      ],
+      "t": "The Catholic University of America అందించే Lumen Accreditation పాఠశాలకు గుర్తింపు (accreditation) ఇస్తుంది. Mecklenburg Area Catholic Schools వ్యవస్థలో, ఒక అధ్యక్షులు (president), ఒక ప్రిన్సిపల్ దీనికి నాయకత్వం వహిస్తారు."
+    },
+    {
+      "text": "Lumen Accreditation",
+      "of": "de8a037c",
+      "at": [
+        "charlotte-catholic:governance.groups[0].entries[0].title"
+      ],
+      "t": "Lumen Accreditation"
+    },
+    {
+      "text": "From The Catholic University of America. The school shows its seal on every page of its website and calls itself “fully accredited.”",
+      "of": "1dc63aad",
+      "at": [
+        "charlotte-catholic:governance.groups[0].entries[0].text"
+      ],
+      "t": "The Catholic University of America నుంచి. పాఠశాల తన వెబ్‌సైట్‌లోని ప్రతి పేజీలో దీని ముద్రను చూపుతుంది, తనను తాను “పూర్తిగా గుర్తింపు పొందిన” పాఠశాలగా చెప్పుకుంటుంది."
+    },
+    {
+      "text": "Michael Seeley, President",
+      "of": "be1e84b3",
+      "at": [
+        "charlotte-catholic:governance.groups[0].entries[1].title",
+        "charlotte-catholic:history.groups[0].entries[19].title"
+      ],
+      "t": "Michael Seeley, అధ్యక్షులు (President)"
+    },
+    {
+      "text": "President since 2026. He led the Lafayette Catholic School System in Indiana and held leadership roles at the University of Notre Dame, Phillips Exeter Academy and Culver Academies.",
+      "of": "0b47d40e",
+      "at": [
+        "charlotte-catholic:governance.groups[0].entries[1].text"
+      ],
+      "t": "2026 నుంచి అధ్యక్షులు (President). ఇంతకుముందు ఆయన Indianaలోని Lafayette Catholic School Systemకు నాయకత్వం వహించారు. University of Notre Dame, Phillips Exeter Academy, Culver Academiesలో నాయకత్వ పదవుల్లో పనిచేశారు."
+    },
+    {
+      "text": "Kurt Telford, Principal",
+      "of": "5f4129eb",
+      "at": [
+        "charlotte-catholic:governance.groups[0].entries[2].title"
+      ],
+      "t": "Kurt Telford, ప్రిన్సిపల్ (Principal)"
+    },
+    {
+      "text": "An administrator at the school since 2014, and a school principal since 1993.",
+      "of": "d018169c",
+      "at": [
+        "charlotte-catholic:governance.groups[0].entries[2].text"
+      ],
+      "t": "2014 నుంచి ఈ పాఠశాలలో పరిపాలనాధికారి (administrator). 1993 నుంచి ప్రిన్సిపల్‌గా పనిచేస్తున్నారు."
+    },
+    {
+      "text": "Assistant principals and deans",
+      "of": "931dc25e",
+      "at": [
+        "charlotte-catholic:governance.groups[0].entries[3].title"
+      ],
+      "t": "సహాయ ప్రిన్సిపాళ్లు, డీన్లు"
+    },
+    {
+      "text": "Dr. Alicia Reid and Steven Knight are assistant principals. Sarah Danser and Gary Hoilett are deans of students.",
+      "of": "a100f505",
+      "at": [
+        "charlotte-catholic:governance.groups[0].entries[3].text"
+      ],
+      "t": "Dr. Alicia Reid, Steven Knight, Assistant Principals (సహాయ ప్రిన్సిపాళ్లు). Sarah Danser, Gary Hoilett, Deans of Students (విద్యార్థుల డీన్లు)."
+    },
+    {
+      "text": "Leadership team",
+      "of": "336fceeb",
+      "at": [
+        "charlotte-catholic:governance.groups[0].entries[4].title"
+      ],
+      "t": "నాయకత్వ బృందం"
+    },
+    {
+      "text": "Rev. Chukwunonso Nnebe-Agumadu, Chaplain · Sally McArdle, Director of Advancement · Kevin Christmas, Athletic Director · Stephanie Hogg, Director of Business Operations · Beth Acitelli, Director of Information Technology.",
+      "of": "7fad91c8",
+      "at": [
+        "charlotte-catholic:governance.groups[0].entries[4].text"
+      ],
+      "t": "Rev. Chukwunonso Nnebe-Agumadu, Chaplain (చాప్లిన్) · Sally McArdle, Director of Advancement (అభివృద్ధి, నిధుల సేకరణ డైరెక్టర్) · Kevin Christmas, Athletic Director (క్రీడల డైరెక్టర్) · Stephanie Hogg, Director of Business Operations (వ్యాపార నిర్వహణ డైరెక్టర్) · Beth Acitelli, Director of Information Technology (సమాచార సాంకేతికత డైరెక్టర్)."
+    },
+    {
+      "text": "Advisory Council",
+      "of": "f598dcc1",
+      "at": [
+        "charlotte-catholic:governance.groups[0].entries[5].title"
+      ],
+      "t": "Advisory Council (సలహా మండలి)"
+    },
+    {
+      "text": "Formed in 2022–23, a volunteer group that helps school leaders plan and reach their goals. The principal appointed its current members, with the approval of the diocese’s Catholic Schools Office. In 2025–26 it had two chairs, 13 members and six committees.",
+      "of": "7a33a395",
+      "at": [
+        "charlotte-catholic:governance.groups[0].entries[5].text"
+      ],
+      "t": "2022–23లో ఏర్పడిన ఈ స్వచ్ఛంద బృందం, పాఠశాల నాయకులు ప్రణాళికలు వేసుకోవడానికి, తమ లక్ష్యాలను చేరుకోవడానికి సహాయపడుతుంది. డయోసిస్ Catholic Schools Office ఆమోదంతో ప్రిన్సిపల్ దీని ప్రస్తుత సభ్యులను నియమించారు. 2025–26లో దీనికి ఇద్దరు అధ్యక్షులు, 13 మంది సభ్యులు, ఆరు కమిటీలు ఉన్నాయి."
+    },
+    {
+      "text": "Mecklenburg Area Catholic Schools",
+      "of": "450ce4bb",
+      "at": [
+        "charlotte-catholic:governance.groups[0].entries[6].title"
+      ],
+      "t": "Mecklenburg Area Catholic Schools"
+    },
+    {
+      "text": "Charlotte Catholic is one of nine MACS schools. The Superintendent of Catholic Schools leads MACS, and the MACS office handles admissions.",
+      "of": "a04aa1c4",
+      "at": [
+        "charlotte-catholic:governance.groups[0].entries[6].text"
+      ],
+      "t": "Charlotte Catholic తొమ్మిది MACS పాఠశాలల్లో ఒకటి. Superintendent of Catholic Schools (కాథలిక్ పాఠశాలల పర్యవేక్షణాధికారి) MACSకు నాయకత్వం వహిస్తారు. ప్రవేశాలను MACS కార్యాలయం నిర్వహిస్తుంది."
+    },
+    {
+      "text": "CCHS Foundation",
+      "of": "4ab1ccef",
+      "at": [
+        "charlotte-catholic:governance.groups[0].entries[7].title"
+      ],
+      "t": "CCHS Foundation"
+    },
+    {
+      "text": "A nonprofit started by parents and supporters in 1974, separate from the annual fund. It oversees long-term gifts for tuition aid, scholarships and teachers.",
+      "of": "f76b2d65",
+      "at": [
+        "charlotte-catholic:governance.groups[0].entries[7].text"
+      ],
+      "t": "1974లో తల్లిదండ్రులు, మద్దతుదారులు ప్రారంభించిన లాభాపేక్ష లేని సంస్థ. ఇది వార్షిక నిధి (annual fund) నుంచి వేరు. ట్యూషన్ సహాయం, స్కాలర్‌షిప్‌లు, ఉపాధ్యాయుల కోసం వచ్చే దీర్ఘకాలిక విరాళాలను ఇది పర్యవేక్షిస్తుంది."
+    },
+    {
+      "text": "“Grounded in community, Charlotte Catholic High School forms virtuous servant leaders, united in Christ, through a Catholic education of the mind, body, and soul.”",
+      "of": "757d2108",
+      "at": [
+        "charlotte-catholic:governance.groups[0].entries[8].text"
+      ],
+      "t": "“సమాజంలో వేళ్లూనుకుని, Charlotte Catholic High School మనస్సు, శరీరం, ఆత్మలకు అందించే కాథలిక్ విద్య ద్వారా, క్రీస్తులో ఐక్యమైన సద్గుణశీలులైన సేవక నాయకులను తీర్చిదిద్దుతుంది.”"
+    },
+    {
+      "text": "The school’s vision",
+      "of": "abc9d818",
+      "at": [
+        "charlotte-catholic:governance.groups[0].entries[9].title",
+        "cannon:governance.groups[0].entries[8].title"
+      ],
+      "t": "పాఠశాల దార్శనికత (vision)"
+    },
+    {
+      "text": "“Charlotte Catholic High School will be recognized for its tradition of Christ-centered academic excellence and holistic approach to supporting students along their journey to adulthood; creating generations of alumni who uphold faith, lead with conviction, and serve the Church and greater community with charity.”",
+      "of": "9b7995e7",
+      "at": [
+        "charlotte-catholic:governance.groups[0].entries[9].text"
+      ],
+      "t": "“Charlotte Catholic High School క్రీస్తు కేంద్రిత విద్యా శ్రేష్ఠత సంప్రదాయానికి, యుక్తవయస్సు వైపు సాగే ప్రయాణంలో విద్యార్థులకు అండగా నిలిచే సమగ్ర విధానానికి గుర్తింపు పొందుతుంది; విశ్వాసాన్ని నిలబెట్టే, దృఢ నమ్మకంతో నాయకత్వం వహించే, శ్రీసభకు, విశాల సమాజానికి ప్రేమతో సేవ చేసే పూర్వ విద్యార్థుల తరాలను తీర్చిదిద్దుతుంది.”"
+    },
+    {
+      "text": "Strategic Framework",
+      "of": "68ee3c01",
+      "at": [
+        "charlotte-catholic:governance.groups[0].entries[10].title"
+      ],
+      "t": "Strategic Framework (వ్యూహాత్మక ప్రణాళిక)"
+    },
+    {
+      "text": "The school’s seven priorities, from its Catholic identity and academics to enrollment, giving, staff, leadership and facilities.",
+      "of": "8f65fc9f",
+      "at": [
+        "charlotte-catholic:governance.groups[0].entries[10].text"
+      ],
+      "t": "పాఠశాల ఏడు ప్రాధాన్యాలు. అవి దాని కాథలిక్ గుర్తింపు, విద్య నుంచి నమోదు, విరాళాలు, సిబ్బంది, నాయకత్వం, సౌకర్యాల వరకు ఉంటాయి."
+    },
+    {
+      "text": "A $10.5 million campaign to expand and renovate the campus ran until June 30, 2026. The school publishes no endowment total.",
+      "of": "a6966fa8",
+      "at": [
+        "charlotte-catholic:finances.headline"
+      ],
+      "t": "క్యాంపస్‌ను విస్తరించి, పునరుద్ధరించేందుకు చేపట్టిన $10.5 మిలియన్ నిధుల సేకరణ ప్రచారం జూన్ 30, 2026 వరకు సాగింది. పాఠశాల తన ఎండోమెంట్ మొత్తాన్ని ప్రచురించదు."
+    },
+    {
+      "text": "Grounded in Tradition, Focused on the Future",
+      "of": "929b78f2",
+      "at": [
+        "charlotte-catholic:finances.cells[0].title"
+      ],
+      "t": "Grounded in Tradition, Focused on the Future (సంప్రదాయంలో వేళ్లూనుకుని, భవిష్యత్తుపై దృష్టితో)"
+    },
+    {
+      "text": "$10.5 million",
+      "of": "3cef558b",
+      "at": [
+        "charlotte-catholic:finances.cells[0].value"
+      ],
+      "t": "$10.5 మిలియన్"
+    },
+    {
+      "text": "The school’s capital campaign to expand and renovate its campus, its third in 32 years. It ran until June 30, 2026.",
+      "of": "525d759b",
+      "at": [
+        "charlotte-catholic:finances.cells[0].text"
+      ],
+      "t": "క్యాంపస్‌ను విస్తరించి, పునరుద్ధరించేందుకు పాఠశాల చేపట్టిన మూలధన నిధుల సేకరణ ప్రచారం (capital campaign). 32 సంవత్సరాల్లో ఇది మూడోది. ఇది జూన్ 30, 2026 వరకు సాగింది."
+    },
+    {
+      "text": "Raised so far",
+      "of": "f01e7758",
+      "at": [
+        "charlotte-catholic:finances.cells[1].title"
+      ],
+      "t": "ఇప్పటివరకు సేకరించినది"
+    },
+    {
+      "text": "Approaching $5 million",
+      "of": "7f735776",
+      "at": [
+        "charlotte-catholic:finances.cells[1].value"
+      ],
+      "t": "$5 మిలియన్‌కు చేరువలో"
+    },
+    {
+      "text": "Toward the $10.5 million total, from the Advisory Council’s 2025–26 report. The school has posted no final total.",
+      "of": "8d11f029",
+      "at": [
+        "charlotte-catholic:finances.cells[1].text"
+      ],
+      "t": "మొత్తం $10.5 మిలియన్ లక్ష్యం దిశగా, Advisory Council 2025–26 నివేదిక నుంచి. పాఠశాల తుది మొత్తాన్ని ప్రకటించలేదు."
+    },
+    {
+      "text": "Campaign goal",
+      "of": "ab57ea02",
+      "at": [
+        "charlotte-catholic:finances.cells[2].title"
+      ],
+      "t": "ప్రచార లక్ష్యం"
+    },
+    {
+      "text": "$8.5 million",
+      "of": "73eaed3c",
+      "at": [
+        "charlotte-catholic:finances.cells[2].value"
+      ],
+      "t": "$8.5 మిలియన్"
+    },
+    {
+      "text": "A $2 million share of the MACS capital fee brings the total to $10.5 million, from the 2025 capital campaign booklet.",
+      "of": "73b4597a",
+      "at": [
+        "charlotte-catholic:finances.cells[2].text"
+      ],
+      "t": "MACS మూలధన రుసుము (capital fee)లో $2 మిలియన్ వాటా కలిపితే మొత్తం $10.5 మిలియన్ అవుతుంది, 2025 మూలధన నిధుల సేకరణ ప్రచార బుక్‌లెట్ నుంచి."
+    },
+    {
+      "text": "First phase",
+      "of": "a4bd7c9e",
+      "at": [
+        "charlotte-catholic:finances.cells[3].title"
+      ],
+      "t": "మొదటి దశ"
+    },
+    {
+      "text": "$6.8 million",
+      "of": "8c508c89",
+      "at": [
+        "charlotte-catholic:finances.cells[3].value"
+      ],
+      "t": "$6.8 మిలియన్"
+    },
+    {
+      "text": "Turf for the field, a renovated Student Life Center, and renovating a building bought in 2024 for a Computer, Technology and Engineering Innovation Center.",
+      "of": "15ef8811",
+      "at": [
+        "charlotte-catholic:finances.cells[3].text"
+      ],
+      "t": "మైదానానికి టర్ఫ్, పునరుద్ధరించిన Student Life Center, 2024లో కొన్న ఒక భవనాన్ని Computer, Technology and Engineering Innovation Center కోసం పునరుద్ధరించడం."
+    },
+    {
+      "text": "Second phase",
+      "of": "a3f222c2",
+      "at": [
+        "charlotte-catholic:finances.cells[4].title"
+      ],
+      "t": "రెండో దశ"
+    },
+    {
+      "text": "$3.7 million",
+      "of": "a8263177",
+      "at": [
+        "charlotte-catholic:finances.cells[4].value"
+      ],
+      "t": "$3.7 మిలియన్"
+    },
+    {
+      "text": "The estimated cost of a new field house.",
+      "of": "327298e1",
+      "at": [
+        "charlotte-catholic:finances.cells[4].text"
+      ],
+      "t": "కొత్త ఫీల్డ్ హౌస్ అంచనా వ్యయం."
+    },
+    {
+      "text": "Annual fund",
+      "of": "c30d169d",
+      "at": [
+        "charlotte-catholic:finances.cells[5].title"
+      ],
+      "t": "వార్షిక నిధి"
+    },
+    {
+      "text": "Just under $267,000",
+      "of": "84f27142",
+      "at": [
+        "charlotte-catholic:finances.cells[5].value"
+      ],
+      "t": "$267,000 కంటే కొంచెం తక్కువ"
+    },
+    {
+      "text": "Raised toward a $275,000 goal, from the Advisory Council’s 2025–26 report. The annual fund supports students and teachers in the current year.",
+      "of": "000f527a",
+      "at": [
+        "charlotte-catholic:finances.cells[5].text"
+      ],
+      "t": "$275,000 లక్ష్యం దిశగా సేకరించినది, Advisory Council 2025–26 నివేదిక నుంచి. వార్షిక నిధి ప్రస్తుత సంవత్సరంలో విద్యార్థులకు, ఉపాధ్యాయులకు తోడ్పడుతుంది."
+    },
+    {
+      "text": "Gala",
+      "of": "a279c25e",
+      "at": [
+        "charlotte-catholic:finances.cells[6].title"
+      ],
+      "t": "Gala (నిధుల సేకరణ వేడుక)"
+    },
+    {
+      "text": "More than $230,000",
+      "of": "f26baa78",
+      "at": [
+        "charlotte-catholic:finances.cells[6].value"
+      ],
+      "t": "$230,000కు పైగా"
+    },
+    {
+      "text": "Raised at the school’s Gala for annual giving, from the same report.",
+      "of": "28ac7e39",
+      "at": [
+        "charlotte-catholic:finances.cells[6].text"
+      ],
+      "t": "వార్షిక విరాళాల కోసం పాఠశాల నిర్వహించిన Galaలో సేకరించినది, అదే నివేదిక నుంచి."
+    },
+    {
+      "text": "An endowment is money a school invests and draws on each year. The Diocese of Charlotte Foundation manages the school’s endowment funds, and the school publishes no total.",
+      "of": "2e8078d8",
+      "at": [
+        "charlotte-catholic:finances.cells[7].text"
+      ],
+      "t": "ఎండోమెంట్ అంటే పాఠశాల పెట్టుబడి పెట్టి, ప్రతి సంవత్సరం దాని నుంచి వాడుకునే డబ్బు. పాఠశాల ఎండోమెంట్ నిధులను Diocese of Charlotte Foundation నిర్వహిస్తుంది. పాఠశాల వాటి మొత్తాన్ని ప్రచురించదు."
+    },
+    {
+      "text": "Charlotte Catholic traces its roots to 1887. It took its name in 1955 and moved to its campus on Pineville-Matthews Road in 1995.",
+      "of": "24155a7a",
+      "at": [
+        "charlotte-catholic:history.headline"
+      ],
+      "t": "Charlotte Catholic మూలాలు 1887 నాటివి. 1955లో దానికి ఈ పేరు వచ్చింది, 1995లో Pineville-Matthews Roadలోని క్యాంపస్‌కు మారింది."
+    },
+    {
+      "text": "St. Mary’s Seminary",
+      "of": "c1af81f7",
+      "at": [
+        "charlotte-catholic:history.groups[0].entries[0].title"
+      ],
+      "t": "St. Mary’s Seminary"
+    },
+    {
+      "text": "Catholic schooling begins in uptown Charlotte, beside St. Peter’s Catholic Church, led by the Sisters of Mercy. Its growth later led to the O’Donoghue School.",
+      "of": "cb3aa48d",
+      "at": [
+        "charlotte-catholic:history.groups[0].entries[0].text"
+      ],
+      "t": "Sisters of Mercy (కరుణా సోదరీమణులు) నేతృత్వంలో, Charlotte నగర కేంద్రంలో St. Peter’s Catholic Church పక్కన కాథలిక్ విద్య ప్రారంభమవుతుంది. దాని ఎదుగుదల తర్వాత O’Donoghue Schoolకు దారితీసింది."
+    },
+    {
+      "text": "Charlotte Catholic High School",
+      "of": "4220129a",
+      "at": [
+        "charlotte-catholic:history.groups[0].entries[1].title"
+      ],
+      "t": "Charlotte Catholic High School"
+    },
+    {
+      "text": "Grades 9–12 move to a new campus on Park Road, today Holy Trinity Catholic Middle School. The Sisters of Mercy name it Charlotte Catholic High School.",
+      "of": "8d25f9fd",
+      "at": [
+        "charlotte-catholic:history.groups[0].entries[1].text"
+      ],
+      "t": "9–12 తరగతులు Park Roadలోని కొత్త క్యాంపస్‌కు మారతాయి; అది నేడు Holy Trinity Catholic Middle School. Sisters of Mercy దానికి Charlotte Catholic High School అని పేరు పెడతారు."
+    },
+    {
+      "text": "Our Lady of Mercy",
+      "of": "b55159d8",
+      "at": [
+        "charlotte-catholic:history.groups[0].entries[2].title"
+      ],
+      "t": "Our Lady of Mercy"
+    },
+    {
+      "text": "An all-girls school opens.",
+      "of": "2f8811de",
+      "at": [
+        "charlotte-catholic:history.groups[0].entries[2].text"
+      ],
+      "t": "బాలికల కోసం ఒక పాఠశాల ప్రారంభమవుతుంది."
+    },
+    {
+      "text": "One school again",
+      "of": "74584ae9",
+      "at": [
+        "charlotte-catholic:history.groups[0].entries[3].title"
+      ],
+      "t": "మళ్లీ ఒకే పాఠశాల"
+    },
+    {
+      "text": "The boys’ and girls’ schools join again as Charlotte Catholic High School, led by the Sisters of Mercy.",
+      "of": "65457a74",
+      "at": [
+        "charlotte-catholic:history.groups[0].entries[3].text"
+      ],
+      "t": "బాలుర, బాలికల పాఠశాలలు Sisters of Mercy నేతృత్వంలో Charlotte Catholic High Schoolగా మళ్లీ కలుస్తాయి."
+    },
+    {
+      "text": "The CCHS Foundation",
+      "of": "54894114",
+      "at": [
+        "charlotte-catholic:history.groups[0].entries[4].title"
+      ],
+      "t": "CCHS Foundation"
+    },
+    {
+      "text": "Parents and supporters start it at a time when the school might not have stayed open for lack of money.",
+      "of": "cf31086a",
+      "at": [
+        "charlotte-catholic:history.groups[0].entries[4].text"
+      ],
+      "t": "డబ్బు లేక పాఠశాల మూతపడే పరిస్థితి ఉన్న సమయంలో తల్లిదండ్రులు, మద్దతుదారులు దీన్ని ప్రారంభిస్తారు."
+    },
+    {
+      "text": "Sister Paulette Williams, RSM",
+      "of": "086bf633",
+      "at": [
+        "charlotte-catholic:history.groups[0].entries[5].title"
+      ],
+      "t": "Sister Paulette Williams, RSM"
+    },
+    {
+      "text": "Principal for 20 years.",
+      "of": "15e34658",
+      "at": [
+        "charlotte-catholic:history.groups[0].entries[5].text"
+      ],
+      "t": "20 సంవత్సరాలు ప్రిన్సిపల్."
+    },
+    {
+      "text": "The Alumni Association",
+      "of": "f257e751",
+      "at": [
+        "charlotte-catholic:history.groups[0].entries[6].title"
+      ],
+      "t": "పూర్వ విద్యార్థుల సంఘం (Alumni Association)"
+    },
+    {
+      "text": "Since then it has raised more than $300,000 for the school.",
+      "of": "2141f39e",
+      "at": [
+        "charlotte-catholic:history.groups[0].entries[6].text"
+      ],
+      "t": "అప్పటి నుంచి ఇది పాఠశాల కోసం $300,000కు పైగా సేకరించింది."
+    },
+    {
+      "text": "MACS",
+      "of": "8b3621c1",
+      "at": [
+        "charlotte-catholic:history.groups[0].entries[7].title"
+      ],
+      "t": "MACS"
+    },
+    {
+      "text": "The Charlotte-area Catholic schools join into one system, the Mecklenburg Area Catholic Schools. A yearly capital fee for each school family begins.",
+      "of": "7bd90bdd",
+      "at": [
+        "charlotte-catholic:history.groups[0].entries[7].text"
+      ],
+      "t": "Charlotte ప్రాంత కాథలిక్ పాఠశాలలు Mecklenburg Area Catholic Schools అనే ఒకే వ్యవస్థగా కలుస్తాయి. ప్రతి పాఠశాల కుటుంబం చెల్లించే వార్షిక మూలధన రుసుము (capital fee) ప్రారంభమవుతుంది."
+    },
+    {
+      "text": "Building Faith through Education",
+      "of": "af4e96f6",
+      "at": [
+        "charlotte-catholic:history.groups[0].entries[8].title"
+      ],
+      "t": "Building Faith through Education (విద్య ద్వారా విశ్వాస నిర్మాణం)"
+    },
+    {
+      "text": "A campaign to help pay for a new high school on Highway 51.",
+      "of": "01e70cfc",
+      "at": [
+        "charlotte-catholic:history.groups[0].entries[8].text"
+      ],
+      "t": "Highway 51పై కొత్త హైస్కూల్ నిర్మాణానికి నిధులు అందించేందుకు ఒక ప్రచారం."
+    },
+    {
+      "text": "Pineville-Matthews Road",
+      "of": "1ef2e437",
+      "at": [
+        "charlotte-catholic:history.groups[0].entries[9].title"
+      ],
+      "t": "Pineville-Matthews Road"
+    },
+    {
+      "text": "The school moves to a new, larger campus on Highway 51.",
+      "of": "59af6a18",
+      "at": [
+        "charlotte-catholic:history.groups[0].entries[9].text"
+      ],
+      "t": "పాఠశాల Highway 51పై ఉన్న కొత్త, పెద్ద క్యాంపస్‌కు మారుతుంది."
+    },
+    {
+      "text": "Sixteen classrooms and a chapel",
+      "of": "291ada82",
+      "at": [
+        "charlotte-catholic:history.groups[0].entries[10].title"
+      ],
+      "t": "పదహారు తరగతి గదులు, ఒక చాపెల్"
+    },
+    {
+      "text": "Added to the campus.",
+      "of": "8e963f84",
+      "at": [
+        "charlotte-catholic:history.groups[0].entries[10].text"
+      ],
+      "t": "క్యాంపస్‌కు జోడించారు."
+    },
+    {
+      "text": "A parking deck",
+      "of": "8da8dcad",
+      "at": [
+        "charlotte-catholic:history.groups[0].entries[11].title"
+      ],
+      "t": "ఒక పార్కింగ్ భవనం"
+    },
+    {
+      "text": "Built on campus.",
+      "of": "feac4449",
+      "at": [
+        "charlotte-catholic:history.groups[0].entries[11].text"
+      ],
+      "t": "క్యాంపస్‌లో నిర్మించారు."
+    },
+    {
+      "text": "Stadium improvements",
+      "of": "d37b48cd",
+      "at": [
+        "charlotte-catholic:history.groups[0].entries[12].title"
+      ],
+      "t": "స్టేడియం మెరుగుదలలు"
+    },
+    {
+      "text": "The Teacher Impact Fund",
+      "of": "92da4913",
+      "at": [
+        "charlotte-catholic:history.groups[0].entries[13].title"
+      ],
+      "t": "Teacher Impact Fund (ఉపాధ్యాయుల కోసం నిధి)"
+    },
+    {
+      "text": "Started to help keep and reward teachers.",
+      "of": "96eec1fe",
+      "at": [
+        "charlotte-catholic:history.groups[0].entries[13].text"
+      ],
+      "t": "ఉపాధ్యాయులను నిలుపుకోవడానికి, వారికి ప్రతిఫలం ఇవ్వడానికి దీన్ని ప్రారంభించారు."
+    },
+    {
+      "text": "The CCHS Annual Fund",
+      "of": "340ac9ad",
+      "at": [
+        "charlotte-catholic:history.groups[0].entries[14].title"
+      ],
+      "t": "CCHS Annual Fund (వార్షిక నిధి)"
+    },
+    {
+      "text": "The school begins raising its own annual gifts. All of it stays at the school.",
+      "of": "5311f74a",
+      "at": [
+        "charlotte-catholic:history.groups[0].entries[14].text"
+      ],
+      "t": "పాఠశాల తన సొంత వార్షిక విరాళాలను సేకరించడం ప్రారంభిస్తుంది. ఆ మొత్తం అంతా పాఠశాలలోనే ఉంటుంది."
+    },
+    {
+      "text": "MACS Fine Arts Center",
+      "of": "d7c909e4",
+      "at": [
+        "charlotte-catholic:history.groups[0].entries[15].title"
+      ],
+      "t": "MACS Fine Arts Center"
+    },
+    {
+      "text": "Dedicated on the campus, with a 650-seat auditorium.",
+      "of": "3e7a6f1a",
+      "at": [
+        "charlotte-catholic:history.groups[0].entries[15].text"
+      ],
+      "t": "క్యాంపస్‌లో దీన్ని ప్రారంభిస్తారు. ఇందులో 650 సీట్ల ఆడిటోరియం ఉంది."
+    },
+    {
+      "text": "The Advisory Council",
+      "of": "55e2447c",
+      "at": [
+        "charlotte-catholic:history.groups[0].entries[16].title"
+      ],
+      "t": "Advisory Council (సలహా మండలి)"
+    },
+    {
+      "text": "Formed to help school leaders plan.",
+      "of": "1e6f2297",
+      "at": [
+        "charlotte-catholic:history.groups[0].entries[16].text"
+      ],
+      "t": "పాఠశాల నాయకులు ప్రణాళికలు వేసుకోవడానికి సహాయపడేందుకు ఏర్పాటైంది."
+    },
+    {
+      "text": "A building for engineering and technology",
+      "of": "1277b3ed",
+      "at": [
+        "charlotte-catholic:history.groups[0].entries[17].title"
+      ],
+      "t": "ఇంజనీరింగ్, టెక్నాలజీ కోసం ఒక భవనం"
+    },
+    {
+      "text": "The school buys a building for its Computer, Technology and Engineering Innovation Center.",
+      "of": "8cc83d4a",
+      "at": [
+        "charlotte-catholic:history.groups[0].entries[17].text"
+      ],
+      "t": "తన Computer, Technology and Engineering Innovation Center కోసం పాఠశాల ఒక భవనాన్ని కొంటుంది."
+    },
+    {
+      "text": "St. Augustine Scholars Program",
+      "of": "f7a37904",
+      "at": [
+        "charlotte-catholic:history.groups[0].entries[18].title"
+      ],
+      "t": "St. Augustine Scholars Program"
+    },
+    {
+      "text": "A four-year program in faith, great books and the Catholic intellectual tradition begins with its first ninth-grade class.",
+      "of": "6144c386",
+      "at": [
+        "charlotte-catholic:history.groups[0].entries[18].text"
+      ],
+      "t": "విశ్వాసం, గొప్ప పుస్తకాలు (great books), కాథలిక్ మేధో సంప్రదాయంపై నాలుగేళ్ల కార్యక్రమం దాని మొదటి తొమ్మిదో తరగతి బ్యాచ్‌తో ప్రారంభమవుతుంది."
+    },
+    {
+      "text": "He becomes the school’s President.",
+      "of": "3f118ebd",
+      "at": [
+        "charlotte-catholic:history.groups[0].entries[19].text"
+      ],
+      "t": "ఆయన పాఠశాల అధ్యక్షులుగా (President) బాధ్యతలు చేపడతారు."
+    },
+    {
+      "text": "Campus renovation",
+      "of": "3ef34c05",
+      "at": [
+        "charlotte-catholic:history.groups[0].entries[20].title"
+      ],
+      "t": "క్యాంపస్ పునరుద్ధరణ"
+    },
+    {
+      "text": "The former library and media center reopens as the Student Life Center, part of the campaign’s campus work.",
+      "of": "ab2aa6ac",
+      "at": [
+        "charlotte-catholic:history.groups[0].entries[20].text"
+      ],
+      "t": "పూర్వపు గ్రంథాలయం, మీడియా కేంద్రం Student Life Centerగా మళ్లీ తెరుచుకుంటుంది. ఇది ప్రచారంలో భాగమైన క్యాంపస్ పనుల్లో ఒకటి."
     },
     {
       "text": "the school’s average; it publishes no class size",
@@ -2947,14 +3863,6 @@
         "charlotte-country-day:size.cells[2].text"
       ],
       "t": "JK–8 తరగతుల విద్యార్థుల సంఖ్యను పాఠశాల ఇవ్వదు."
-    },
-    {
-      "text": "Students per faculty member",
-      "of": "11c32160",
-      "at": [
-        "charlotte-country-day:size.cells[3].title"
-      ],
-      "t": "ఒక్కో అధ్యాపకుడికి విద్యార్థులు"
     },
     {
       "text": "The school’s “Average student/faculty ratio.” It does not say which staff count as faculty, so this is not the same as class size.",
@@ -3070,14 +3978,6 @@
         "charlotte-country-day:faculty.headline"
       ],
       "t": "Country Dayలో 350 మంది పూర్తి సమయ అధ్యాపకులు, సిబ్బంది ఉన్నారు. Upper Schoolలో 82% అధ్యాపకులకు ఉన్నత డిగ్రీలు ఉన్నాయి. Lower School లేదా Middle School కోసం ఆ సంఖ్యను, ఉపాధ్యాయులు ఎంత కాలం ఉంటారో పాఠశాల ప్రచురించదు."
-    },
-    {
-      "text": "Faculty and staff",
-      "of": "c7978ad0",
-      "at": [
-        "charlotte-country-day:faculty.cells[0].title"
-      ],
-      "t": "అధ్యాపకులు, సిబ్బంది"
     },
     {
       "text": "“full-time faculty and staff.” The school does not give a separate count of teachers for the whole school.",
@@ -4005,15 +4905,6 @@
       "t": "అన్ని తరగతులకు కలిపి ఎంత మంది ఉపాధ్యాయులు ఉన్నారో పాఠశాల చెప్పదు."
     },
     {
-      "text": "The school does not give average tenure or years of experience.",
-      "of": "fa4c0083",
-      "at": [
-        "cannon:faculty.cells[4].text",
-        "davidson-day:faculty.cells[3].text"
-      ],
-      "t": "అధ్యాపకులు పాఠశాలలో ఉండే సగటు కాలాన్ని గానీ, వారి అనుభవ సంవత్సరాలను గానీ పాఠశాల ఇవ్వదు."
-    },
-    {
       "text": "Funds for teachers.",
       "of": "918c7bab",
       "at": [
@@ -4125,14 +5016,6 @@
         "cannon:governance.groups[0].entries[7].text"
       ],
       "t": "“Cannon School అభ్యసనానికి కేంద్రంగా ఉండే అనుబంధాలను పెంపొందిస్తుంది, నేర్చుకునేవారిని ఎదుగుదల ప్రయాణంలో భాగస్వాములను చేస్తుంది.”"
-    },
-    {
-      "text": "The school’s vision",
-      "of": "abc9d818",
-      "at": [
-        "cannon:governance.groups[0].entries[8].title"
-      ],
-      "t": "పాఠశాల దార్శనికత (vision)"
     },
     {
       "text": "“Cannon School envisions a world of wholehearted and adaptive contributors.”",

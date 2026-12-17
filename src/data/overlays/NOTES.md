@@ -4061,3 +4061,61 @@ in fa and ar.
   *صفحة «من نحن»*.
 - **ht gym:** *jimnaz* in Glance (its file's word) beside *jimnazyòm* in the Arts strings (that
   file's word).
+
+### Charlotte Catholic added (`addschoolglancecchs`) — Phase 2, 2026-12-17
+
+Spliced into the existing work files with `i18n_splice_work.mjs --topic school-at-a-glance`:
+653 kept, **108 added (1,102 words)**, 0 dropped per locale. One translator per locale wrote a
+stamp→translation map in its own scratch folder, applied centrally by `of` after a scan for every
+English figure, no added figure, no bidi mark, no foreign script and a mission identical to the
+locale's Faith & Spiritual Life wording.
+
+**Kept as published (11 in every locale):** `Lumen Accreditation`, `Mecklenburg Area Catholic
+Schools`, `MACS`, `CCHS Foundation` (both the governance entry and the history entry, whose "The"
+every locale drops), `St. Mary’s Seminary`, `Charlotte Catholic High School`, `Our Lady of Mercy`,
+`Sister Paulette Williams, RSM`, `Pineville-Matthews Road`, `MACS Fine Arts Center` and
+`St. Augustine Scholars Program`. es, ht, fr and it also keep `Gala`, the same word in each, so
+`i18n:leaks` flagging it is a KEEP. Inside prose every locale keeps the people's names, Rev. and
+Dr., the Diocese of Charlotte and its Foundation, the Catholic Schools Office, the Sisters of Mercy,
+the church, street, building and program names, MacBook Air and every institution in the
+President's bio, glossed on first use where it helps.
+
+**Prescribed forms:** the mission is the locale's Faith & Spiritual Life quote, byte for byte, so
+the two areas agree; the vision is translated whole as a quote. `Strategic Framework` and the two
+campaign names (`Grounded in Tradition, Focused on the Future`, `Building Faith through
+Education`) keep the English with a gloss, as the plan asks. Note that the earlier campaign
+titles (`Charging Forward`, `Building Bright Futures`) stay bare in es, bn and ar; the gloss here is
+deliberate, not drift. `Teacher Impact Fund` and `CCHS Annual Fund` drop "The" and take a gloss
+(bn keeps the Impact Fund bare). The Advisory Council is glossed after the native word (es *consejo
+asesor*, hi *सलाहकार परिषद*, fa *شورای مشورتی*, ar *المجلس الاستشاري*). Word numbers stay words
+("nine", "seven", "Sixteen", "four-year"), so no digit is added. "650-seat" is `650` + the house
+seat phrase (te `650 సీట్ల`, bn `650 আসনের`), as each locale's `125-seat`.
+
+**Gender:** only Michael Seeley takes a gender, as the English gives it ("He"). The Principal, the
+assistant principals, the deans and the Leadership Team are written as functions (es *dirección*,
+*subdirección*; fr *chef d’établissement*, *direction des…*; it *figura del Principal*), as nouns
+that carry no gender (bn, ht, fa, te), or as the English title with a native gloss (hi, te, it, ar).
+ar's *مدير المدرسة* for Principal is the generic masculine noun, with no gendered verb.
+
+**Caught at the hand spot-check (es):** "Approaching $5 million" first read *Cerca de* ("about"),
+now *Casi $5 millones*; "year its roots began" *año de sus orígenes*; "Toward the $10.5 million
+total" *Hacia el total…* (was the stiff *Para el total…*).
+
+**Checks:** `check_figures.py` and `check:sepdrift` clean in all nine; `check:digits` 972 units,
+0 to review; `check:runtime`, `check:dates`, `check:fr`, `check:fa`, `check:hi`, `check:bidi`,
+`check:currency`, `check:money` and `check:spans` pass; `i18n:leaks` shows only `Gala` in this
+area.
+
+**Soft spots for a native reviewer:**
+- **"Principal" beside "President":** fr *chef d’établissement* is the word other schools use for
+  Head of School; hi *अध्यक्ष (President)* can read as a board chair; ht *Direktè Lekòl* sits close
+  to *Direktè Jeneral Lekòl*.
+- **"charity" in the vision:** te *ప్రేమ* (love), bn *দয়া ও ভালোবাসা*, hi *प्रेम-भाव*; "uphold
+  faith" fr *gardent la foi*, it *custodiscono la fede*.
+- **"great books":** fr *grands livres*, fa *کتاب‌های بزرگ*, te *గొప్ప పుస్తకాలు*, each with the
+  English as a gloss; a literary-canon phrase may read better.
+- **"Gala":** fa *جشن خیریه* and ar *الحفل الخيري* say "charity celebration".
+- **"Dedicated on the campus":** te and hi read as an opening (*ప్రారంభిస్తారు*, *लोकार्पण*), bn
+  *উৎসর্গ* as a consecration; the English means both.
+- **"deans of students":** es *decanos* and ht *dwayen* read as university words.
+- **ar "Chaplain"** is *المرشد الروحي* (a function), where Charlotte Christian's file has *القسّ*.
