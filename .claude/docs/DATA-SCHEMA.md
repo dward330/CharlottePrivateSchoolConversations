@@ -1405,13 +1405,11 @@ its entry count; — means the school does not carry that data point.
 
 | Data point | Cannon | Charlotte Catholic High | Charlotte Christian | Charlotte Country Day | Charlotte Latin | Davidson Day | Providence Day |
 |---|:-:|:-:|:-:|:-:|:-:|:-:|:-:|
-| students enrolled | ✓ | — | ✓ | ✓ | ✓ | ✓ | ✓ |
+| students enrolled | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
 | students per instructor | ✓ | — | — | — | — | — | — |
-| alumni | ✓ | — | — | — | ✓ | — | ✓ |
+| alumni | ✓ | ✓ | — | — | ✓ | — | ✓ |
 | year founded | ✓ | — | ✓ | — | ✓ | ✓ | — |
-| students | — | ✓ | — | — | — | — | — |
 | students per faculty member | — | ✓ | — | ✓ | — | — | — |
-| graduates | — | ✓ | — | — | — | — | — |
 | year its roots began | — | ✓ | — | — | — | — | — |
 | retention | — | — | ✓ | — | — | — | — |
 | students per class | — | — | ✓ | — | — | — | — |
@@ -1425,7 +1423,7 @@ its entry count; — means the school does not carry that data point.
 
 | Data point | Cannon | Charlotte Catholic High | Charlotte Christian | Charlotte Country Day | Charlotte Latin | Davidson Day | Providence Day |
 |---|:-:|:-:|:-:|:-:|:-:|:-:|:-:|
-| Students enrolled | ✓ | — | ✓ | ✓ | ✓ | ✓ | ✓ |
+| Students enrolled | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
 | Upper School students | ✓ | — | ✓ | ✓ | ✓ | ✓ | ✓ |
 | Lower and Middle School students | not stated | — | — | not stated | not stated | not stated | — |
 | Students per instructor | ✓ | — | — | — | — | — | — |
@@ -1436,14 +1434,12 @@ its entry count; — means the school does not carry that data point.
 | Students of color | ✓ | — | — | ✓ | — | — | ✓ |
 | Bus routes | ✓ | — | — | — | — | — | — |
 | Re-enrollment rate | not stated | not stated | — | ✓ | not stated | not stated | ✓ |
-| Alumni | ✓ | — | — | — | ✓ | — | ✓ |
+| Alumni | ✓ | ✓ | — | — | ✓ | — | ✓ |
 | *Note paragraph* | ✓ | — | ✓ | — | — | — | — |
-| Students | — | ✓ | — | — | — | — | — |
 | Students per faculty member | — | ✓ | — | ✓ | — | — | — |
 | Seniors | — | ✓ | — | — | — | — | — |
 | On this campus since | — | ✓ | — | — | — | — | — |
 | A laptop for every student | — | ✓ | — | — | — | — | — |
-| Graduates | — | ✓ | — | — | — | — | — |
 | Lower School students | — | — | ✓ | — | — | — | ✓ |
 | Middle School students | — | — | ✓ | — | — | — | ✓ |
 | Students per teacher | — | — | not stated | — | ✓ | ✓ | ✓ |

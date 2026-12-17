@@ -313,7 +313,9 @@ the record above does not quote:
 - S6: "All funds raised through the CCHS Annual Fund will remain at the school."
 - S7: "to fund a $10.5 million campus expansion and renovation"; the 1994 campaign was "to help
   pay for the construction of a new high school on Highway 51". No final campaign total posted.
-- S11: "The CCHS Foundation priorities are Need-Based Tuition Assistance, Post-Graduate Merit
+- S11: "Separate from the Annual Fund, The CCHS Foundation focuses on the oversight of long-term
+  gifts which support the sustainability of Catholic education for generations to come." and
+  "The CCHS Foundation priorities are Need-Based Tuition Assistance, Post-Graduate Merit
   Scholarships, Teacher Impact Fund, and other CCHS Strategic Priorities."
 - S19: "every student having a school issued MacBook Air to complete daily assignments …".
 - S20, StrategicFramework1.pdf

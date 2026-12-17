@@ -568,3 +568,53 @@ added, so `src/locales/*.json` do not change. One topic: `school-at-a-glance`.
 
 - None open. If the build day's re-verification (Step 2) finds a moved figure, the live page
   wins and the change goes in *Implementation notes*.
+
+## Implementation notes
+
+### Phase 1 (2026-12-17)
+
+- **Freshness gate (Step 2) not run:** the build day is the plan's date, 2026-12-17. The live
+  pages were still read in Claude in Chrome for the wording below. That read is recorded under
+  `### Re-verification 2026-12-17 (plan addschoolglancecchs, implement)` in the research record.
+  All 19 cited charlottecatholic.org pages answered 200, and no final campaign total was posted.
+- **Colors (Step 4):** kept `{ brand: '#3a759e', gold: '#d7102a' }`. The site paints
+  rgb(215, 16, 42) on its headings, buttons, nav links and search form. Its `#75b2dd` is in
+  hover and button-block rules only (Branding record). **Contrast is the roster's lowest in
+  light mode:** figures and links measure 4.45:1 and chips 4.16:1 on the card background, just
+  under the 4.5 AA line for small text. Dark mode is 4.26 / 3.96, close to Davidson Day
+  (4.11 / 3.82) and Providence Day (4.14 / 3.81). Legible, and the same pair Learning Support
+  ships; reported to the user, not changed.
+- **`coverage:floor` (Step 8):** before, Charlotte Catholic 36/46 rows and **8/13** areas.
+  After, **9/13**. The printed bar is unchanged at ">= 34/46 Compare rows and >= 10/13
+  research areas".
+- **Wording that differs from Step 5**, each from the live page read 2026-12-17:
+  - Advisory Council: "a volunteer group that helps school leaders plan and reach their goals"
+    ("assists the CCHS administration with the identification, planning, and execution of …
+    goals"). "The principal appointed its current members", not "appoints" ("The current board
+    was appointed by Mr. Telford, with approval from the CSO").
+  - CCHS Foundation: "A nonprofit started by parents and supporters in 1974, separate from the
+    annual fund" ("a group of dedicated parents and supporters"; "Separate from the Annual
+    Fund, The CCHS Foundation focuses on the oversight of long-term gifts").
+  - Seeley: "held leadership roles" ("leadership positions at the University of Notre Dame,
+    Phillips Exeter Academy, and Culver Academies").
+  - Lumen entry: "From The Catholic University of America. The school shows its seal on every
+    page of its website …", to avoid repeating the headline.
+  - Campaign cell: "to expand and renovate its campus" ("a $10.5 million campus expansion and
+    renovation").
+  - Raised so far: "Toward the $10.5 million total". The council report measures "approaching
+    $5 million" against $10.5 million, while the booklet's Campaign Goal is $8.5 million. A
+    `verify` note records that the page does not say whether the $2 million MACS share is
+    inside it.
+  - First phase: "and renovating a building bought in 2024" (the booklet: "renovating the
+    recently acquired … Center purchased in 2024").
+  - 1994 History entry: "… a new high school on Highway 51" (Capital Campaign page).
+  - Faculty note: "a mentor program for new teachers" ("Established mentor program for new
+    faculty members"); the plan's "in their first years" is not in the source.
+  - Annual fund `href` uses a new FUND constant, and History cites a new FAC_LEADERSHIP
+    constant, as Step 5 asked; both pages are live.
+- **Review pass-1 fixes (user-picked) changed three of Step 5's texts:** the tiles read
+  `students enrolled` and `alumni`, and the cells `Students enrolled` and `Alumni` (the shared
+  names six and three schools use, so DATA-SCHEMA.md lines them up). The 14:1 tile note
+  reads "from the same 2025 campaign booklet". The assistant principal is "Dr. Alicia Reid", as
+  Learning Support prints her on the same page.
+- **Student names:** none. Only adults in adult roles are named.

@@ -103,15 +103,15 @@ export const charlotteCatholic: SchoolGlanceProgram = {
   stats: [
     {
       value: '1270',
-      label: 'students',
+      label: 'students enrolled',
       note: 'grades 9–12, from the school’s 2025 campaign booklet',
     },
     {
       value: '14:1',
       label: 'students per faculty member',
-      note: 'the school’s student-to-faculty ratio',
+      note: 'from the same 2025 campaign booklet',
     },
-    { value: '10,000+', label: 'graduates', note: 'the school’s alumni' },
+    { value: '10,000+', label: 'alumni', note: 'the school’s graduates' },
     {
       value: '1887',
       label: 'year its roots began',
@@ -125,7 +125,7 @@ export const charlotteCatholic: SchoolGlanceProgram = {
     cells: [
       {
         icon: 'users',
-        title: 'Students',
+        title: 'Students enrolled',
         value: '1270',
         text: 'Students in grades 9–12, from the school’s 2025 capital campaign booklet.',
       },
@@ -173,7 +173,7 @@ export const charlotteCatholic: SchoolGlanceProgram = {
       },
       {
         icon: 'globe',
-        title: 'Graduates',
+        title: 'Alumni',
         value: '10,000+',
         text: 'The school says it has more than 10,000 graduates.',
       },
@@ -182,7 +182,7 @@ export const charlotteCatholic: SchoolGlanceProgram = {
     verify: [
       '1270 students, 14:1, 142 and 64% are only in the 2025 capital campaign Case Statement (Issuu, embedded on the live campaign page; dated by its own “138 years of Catholic Education” and “Class of 2025”). User, 2026-12-17: “Use them, dated.” No live page gives enrollment or a ratio (212 of 213 site pages searched).',
       'The case statement prints “1270” with no comma; copied as printed.',
-      'The older “~1,171 students” in two project records has no traceable source and is not used.',
+      'An older enrollment figure of about eleven hundred (“~1,171”) in two project records has no traceable source and is not used.',
       '336 seniors is also printed by College Support.',
       'No acreage is published; no cell, by choice.',
     ],
@@ -253,7 +253,7 @@ export const charlotteCatholic: SchoolGlanceProgram = {
           {
             chip: { word: 'leader' },
             title: 'Assistant principals and deans',
-            text: 'Dr. Alicia H. Reid and Steven Knight are assistant principals. Sarah Danser and Gary Hoilett are deans of students.',
+            text: 'Dr. Alicia Reid and Steven Knight are assistant principals. Sarah Danser and Gary Hoilett are deans of students.',
           },
           {
             chip: { word: 'leader' },
@@ -317,7 +317,7 @@ export const charlotteCatholic: SchoolGlanceProgram = {
       'Seeley: “previous experience includes roles as the President of the Lafayette Catholic School System (IN), and leadership positions at the University of Notre Dame, Phillips Exeter Academy, and Culver Academies.” Telford: “has served the role of Principal at various schools since 1993.” (Leadership, read 2026-12-17.)',
       'Advisory Council: “assists the CCHS administration with the identification, planning, and execution of … goals”; “The current board was appointed by Mr. Telford, with approval from the CSO”. 13 members besides the two chairs, two CSO representatives, the Principal, the Chaplain, the Advancement Director and two faculty representatives.',
       'MACS (nine schools, the Superintendent) is from discovermacs.org, the school system Charlotte Catholic belongs to, which the school’s footer and Admissions page link; MACS runs the school’s admissions.',
-      'CCHS Foundation priorities: “Need-Based Tuition Assistance, Post-Graduate Merit Scholarships, Teacher Impact Fund, and other CCHS Strategic Priorities” (news post, Nov 11 2026).',
+      'CCHS Foundation: “Separate from the Annual Fund, The CCHS Foundation focuses on the oversight of long-term gifts …”; its priorities are “Need-Based Tuition Assistance, Post-Graduate Merit Scholarships, Teacher Impact Fund, and other CCHS Strategic Priorities” (news post, Nov 11 2026).',
       'Strategic Framework priorities (StrategicFramework1.pdf): Live the Mission; an Excellent Catholic Education; Optimal Enrollment; Engage the Community and Inspire Philanthropic Support; Talented Administrators, Faculty and Staff; Lead Purposefully and Strategically; Exceptional Facilities.',
       'Staff bios carry spouses, children, parishes and class years; none is carried. The Alumni Association board and campaign volunteers are not named (class years).',
       'Faith & Spiritual Life also prints the mission and the Advisory Council’s appointment.',
@@ -326,14 +326,14 @@ export const charlotteCatholic: SchoolGlanceProgram = {
 
   finances: {
     headline:
-      'A $10.5 million campaign to expand and renovate the campus was set to end on June 30, 2026. The school publishes no endowment total.',
+      'A $10.5 million campaign to expand and renovate the campus ran until June 30, 2026. The school publishes no endowment total.',
     cells: [
       {
         icon: 'bank',
         title: 'Grounded in Tradition, Focused on the Future',
         href: CAMPAIGN.url,
         value: '$10.5 million',
-        text: 'The school’s capital campaign to expand and renovate its campus, its third in 32 years. It was set to end on June 30, 2026.',
+        text: 'The school’s capital campaign to expand and renovate its campus, its third in 32 years. It ran until June 30, 2026.',
       },
       {
         icon: 'bank',
