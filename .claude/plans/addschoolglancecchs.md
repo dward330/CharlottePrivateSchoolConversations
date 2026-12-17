@@ -1,7 +1,7 @@
 ---
 name: addschoolglancecchs
 title: Add Charlotte Catholic High School to School at a Glance (four tiles, five cards), English first
-status: in-progress
+status: english-done
 phases: 2
 created: 2026-12-17
 branch: feat/addschoolglancecchs
@@ -626,3 +626,28 @@ added, so `src/locales/*.json` do not change. One topic: `school-at-a-glance`.
   in installed Chrome, headless, showed the new tile labels, NOT STATED cells 2/2/0/1/0, 0px
   overflow and no clipped cell at 1280 light, 1280 dark and 390, with no `verify` text.
 - **Student names:** none. Only adults in adult roles are named.
+
+### Adversarial review 2026-12-17
+
+| Pass | Scope | Found | Confirmed | Rejected | Fixed | Declined |
+|---|---|---|---|---|---|---|
+| 1 | the whole Phase 1 change (`8fe3bf6e`) | 7 | 7 | 0 | 7 | 0 |
+| 2 | pass-1 fixes (`8fe3bf6e..4ba773ef`) | 4 | 4 | 0 | 4 | 0 |
+| 3 | pass-2 fixes (`4ba773ef..49837fae`) | 2 | 2 | 0 | 2 | 0 |
+| 4 | pass-3 fixes (`49837fae..d526c082`) | 0 | 0 | 0 | 0 | 0 |
+
+- Pass 1 #1 (should-fix), no Implementation notes (floor before/after, wording changes): fixed.
+- Pass 1 #2 (should-fix), "separate from the annual fund" unquoted in the record: fixed (S11 quote added; card unchanged).
+- Pass 1 #3 (minor), "was set to end" vs the plan's "ran until": fixed.
+- Pass 1 #4 (minor), 14:1 tile not dated to the 2025 booklet: fixed.
+- Pass 1 #5 (minor), R8 pair 1270 vs 1171 from a verify note: fixed.
+- Pass 1 #6 (minor), tile and cell labels off the shared names (students enrolled, alumni): fixed.
+- Pass 1 #7 (minor), assistant principal's name written two ways on one page: fixed (matches Learning Support).
+- Pass 2 #1 (minor), "Approaching $5 million" could read as the final total: fixed ("The school has posted no final total.").
+- Pass 2 #2 (minor), verify note rounded 1,171 wrongly: fixed.
+- Pass 2 #3 (minor), plan's Phase 2 RTL note used the old name form: fixed.
+- Pass 2 #4 (minor), Phase 1 Verification boxes unticked: fixed.
+- Pass 3 #1 (minor), pass-2 fixes not in the notes: fixed.
+- Pass 3 #2 (minor), browser and mobile checks predated the label changes: fixed (both re-run on the current build, passing).
+
+Fixed, not re-reviewed: none. Open: none.
