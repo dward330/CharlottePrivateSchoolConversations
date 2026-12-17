@@ -617,4 +617,12 @@ added, so `src/locales/*.json` do not change. One topic: `school-at-a-glance`.
   names six and three schools use, so DATA-SCHEMA.md lines them up). The 14:1 tile note
   reads "from the same 2025 campaign booklet". The assistant principal is "Dr. Alicia Reid", as
   Learning Support prints her on the same page.
+- **Review pass-2 fixes (user-picked):** the Raised so far cell adds "The school has posted no
+  final total.", so "Approaching $5 million" is not read as the closing figure now that the
+  campaign is in the past tense. The size verify note drops its rounded "about eleven hundred".
+  The Phase 2 RTL note names `Dr. Alicia Reid`, and the Phase 1 Verification boxes are ticked.
+- **Checks re-run after the review fixes** (pass-3 finding): `audit:mobile` at default scope
+  passed again on the current build (no broken card, no page overflow), and the Step 9 check
+  in installed Chrome, headless, showed the new tile labels, NOT STATED cells 2/2/0/1/0, 0px
+  overflow and no clipped cell at 1280 light, 1280 dark and 390, with no `verify` text.
 - **Student names:** none. Only adults in adult roles are named.
