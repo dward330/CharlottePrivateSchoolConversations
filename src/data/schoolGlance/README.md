@@ -7,8 +7,9 @@ page *School at a Glance Section*, which the user approved the same day. Charlot
 School followed on 2026-12-15 (plan `addschoolglancelatin`), with no new card or cell shape,
 Providence Day School on 2026-12-16 (plan `addschoolglancepd`), likewise, Charlotte
 Christian School the same day (plan `addschoolglancecc`), likewise, Cannon School the
-same day (plan `addschoolglancecannon`), likewise, and Davidson Day School the same day
-(plan `addschoolglancedd`), likewise.
+same day (plan `addschoolglancecannon`), likewise, Davidson Day School the same day
+(plan `addschoolglancedd`), likewise, and Charlotte Catholic High School on 2026-12-17 (plan
+`addschoolglancecchs`), likewise.
 
 The area answers a parent's first questions about a school: how big it is, how big a
 class is, who teaches, how many families come back, who accredits and runs it, how it is
@@ -185,7 +186,16 @@ on the first card; that changed at the English review.)
   memberships (College Support), the fifteen-acre campus and the 565 enrollment (Sports),
   History's 2024 NCISAA 2A Wells Fargo Cup and seven state titles (the Cup ledger in
   `src/data/wellsFargoCup.ts` and Sports), and History's 2008 gym and auditorium, today Yates
-  Gymnasium and Gordon Theater (The Arts).
+  Gymnasium and Gordon Theater (The Arts). For Charlotte Catholic there are three: the 336 seniors in the
+  Class of 2027 (College Support), History's 2022 MACS Fine Arts Center with its 650 seats (The
+  Arts and Sports), and four facts Faith & Spiritual Life prints: the mission quote, the 1992
+  start of MACS, the Advisory Council's appointment with the Catholic Schools Office's approval,
+  and the Diocese of Charlotte Foundation's management of the school's endowment funds.
+  Charlotte Catholic is the first school whose enrollment, ratio and faculty figures come from a
+  capital campaign booklet, its 2025 Case Statement, printed with the year (user, 2026-12-17:
+  "Use them, dated"), and the first with no Form 990 of its own: it is a diocesan school, so its
+  Endowment cell is NOT STATED and the CCHS Foundation's separate filing is not used (user,
+  2026-12-17).
 - **Check the school's other cards first.** A fact another area also states (an opening
   year, a campus figure) must agree with it or stay out of this area; the conflict goes
   under *Stated two ways* in the research record.
