@@ -9,6 +9,7 @@
         "providence-day:stats[0].label",
         "charlotte-latin:stats[0].label",
         "charlotte-christian:stats[0].label",
+        "charlotte-catholic:stats[0].label",
         "charlotte-country-day:stats[0].label",
         "cannon:stats[0].label",
         "davidson-day:stats[0].label"
@@ -59,6 +60,7 @@
       "at": [
         "providence-day:stats[3].label",
         "charlotte-latin:stats[3].label",
+        "charlotte-catholic:stats[2].label",
         "cannon:stats[2].label"
       ]
     },
@@ -83,6 +85,7 @@
         "providence-day:size.cells[0].title",
         "charlotte-latin:size.cells[0].title",
         "charlotte-christian:size.cells[0].title",
+        "charlotte-catholic:size.cells[0].title",
         "charlotte-country-day:size.cells[0].title",
         "cannon:size.cells[0].title",
         "davidson-day:size.cells[0].title"
@@ -196,6 +199,7 @@
         "providence-day:size.cells[7].title",
         "charlotte-latin:size.cells[5].title",
         "charlotte-christian:size.cells[6].title",
+        "charlotte-catholic:size.cells[4].title",
         "cannon:size.cells[5].title",
         "davidson-day:size.cells[6].title"
       ]
@@ -276,6 +280,7 @@
       "at": [
         "providence-day:size.cells[11].title",
         "charlotte-latin:size.cells[7].title",
+        "charlotte-catholic:size.cells[7].title",
         "charlotte-country-day:size.cells[10].title",
         "cannon:size.cells[10].title",
         "davidson-day:size.cells[10].title"
@@ -294,6 +299,7 @@
       "at": [
         "providence-day:size.cells[12].title",
         "charlotte-latin:size.cells[8].title",
+        "charlotte-catholic:size.cells[8].title",
         "cannon:size.cells[11].title"
       ]
     },
@@ -438,6 +444,7 @@
         "providence-day:faculty.cells[8].title",
         "charlotte-latin:faculty.cells[5].title",
         "charlotte-christian:faculty.cells[3].title",
+        "charlotte-catholic:faculty.cells[3].title",
         "charlotte-country-day:faculty.cells[6].title",
         "cannon:faculty.cells[4].title",
         "davidson-day:faculty.cells[3].title"
@@ -606,6 +613,7 @@
         "providence-day:governance.groups[0].entries[8].title",
         "charlotte-latin:governance.groups[0].entries[4].title",
         "charlotte-christian:governance.groups[0].entries[8].title",
+        "charlotte-catholic:governance.groups[0].entries[8].title",
         "charlotte-country-day:governance.groups[0].entries[6].title",
         "cannon:governance.groups[0].entries[7].title",
         "davidson-day:governance.groups[0].entries[8].title"
@@ -646,6 +654,7 @@
         "providence-day:finances.cells[0].title",
         "charlotte-latin:finances.cells[4].title",
         "charlotte-christian:finances.cells[0].title",
+        "charlotte-catholic:finances.cells[7].title",
         "charlotte-country-day:finances.cells[0].title",
         "cannon:finances.cells[0].title",
         "davidson-day:finances.cells[0].title"
@@ -1053,6 +1062,7 @@
       "of": "5c99d281",
       "at": [
         "charlotte-latin:size.cells[4].title",
+        "charlotte-catholic:size.cells[2].title",
         "charlotte-country-day:size.cells[5].title",
         "cannon:size.cells[4].title",
         "davidson-day:size.cells[4].title"
@@ -1092,6 +1102,7 @@
       "of": "807be422",
       "at": [
         "charlotte-latin:size.cells[7].text",
+        "charlotte-catholic:size.cells[7].text",
         "cannon:size.cells[10].text",
         "davidson-day:size.cells[10].text"
       ]
@@ -1905,6 +1916,7 @@
       "of": "02e37232",
       "at": [
         "charlotte-christian:faculty.cells[1].title",
+        "charlotte-catholic:faculty.cells[2].title",
         "cannon:faculty.cells[3].title",
         "davidson-day:faculty.cells[1].title"
       ]
@@ -1921,6 +1933,7 @@
       "of": "8779483a",
       "at": [
         "charlotte-christian:faculty.cells[2].title",
+        "charlotte-catholic:faculty.cells[1].title",
         "cannon:faculty.cells[0].title",
         "davidson-day:faculty.cells[2].title"
       ]
@@ -2524,10 +2537,801 @@
       ]
     },
     {
+      "t": "الصفوف 9–12، من كتيّب حملة المدرسة لعام 2025",
+      "of": "f7256d3c",
+      "at": [
+        "charlotte-catholic:stats[0].note"
+      ]
+    },
+    {
       "t": "طلاب لكل عضو في هيئة التدريس",
       "of": "3ab68ac0",
       "at": [
+        "charlotte-catholic:stats[1].label",
         "charlotte-country-day:stats[1].label"
+      ]
+    },
+    {
+      "t": "من كتيّب الحملة نفسه لعام 2025",
+      "of": "2f66a871",
+      "at": [
+        "charlotte-catholic:stats[1].note"
+      ]
+    },
+    {
+      "t": "خرّيجو المدرسة",
+      "of": "c8c8ef22",
+      "at": [
+        "charlotte-catholic:stats[2].note"
+      ]
+    },
+    {
+      "t": "سنة بداية جذورها",
+      "of": "19719036",
+      "at": [
+        "charlotte-catholic:stats[3].label"
+      ]
+    },
+    {
+      "t": "حملت اسم Charlotte Catholic High School في 1955",
+      "of": "3fd5cd98",
+      "at": [
+        "charlotte-catholic:stats[3].note"
+      ]
+    },
+    {
+      "t": "Charlotte Catholic مدرسة ثانوية كاثوليكية للصفوف 9–12. ويذكر كتيّب حملتها الرأسمالية لعام 2025 أن فيها 1270 طالبًا، و14 طالبًا لكل عضو في هيئة التدريس.",
+      "of": "6ee8c86a",
+      "at": [
+        "charlotte-catholic:size.headline"
+      ]
+    },
+    {
+      "t": "الطلاب في الصفوف 9–12، من كتيّب الحملة الرأسمالية للمدرسة لعام 2025.",
+      "of": "b9bbc519",
+      "at": [
+        "charlotte-catholic:size.cells[0].text"
+      ]
+    },
+    {
+      "t": "الطلاب لكل عضو في هيئة التدريس",
+      "of": "11c32160",
+      "at": [
+        "charlotte-catholic:size.cells[1].title",
+        "charlotte-country-day:size.cells[3].title"
+      ]
+    },
+    {
+      "t": "من كتيّب 2025 نفسه. وهذه النسبة ليست هي حجم الصف.",
+      "of": "d3708b10",
+      "at": [
+        "charlotte-catholic:size.cells[1].text"
+      ]
+    },
+    {
+      "t": "لا تنشر المدرسة أحجام صفوفها.",
+      "of": "91a00f2f",
+      "at": [
+        "charlotte-catholic:size.cells[2].text"
+      ]
+    },
+    {
+      "t": "طلاب السنة الأخيرة",
+      "of": "81c35572",
+      "at": [
+        "charlotte-catholic:size.cells[3].title"
+      ]
+    },
+    {
+      "t": "طلاب دفعة 2027، من الملف التعريفي للمدرسة لعام 2026–27.",
+      "of": "e39eefe7",
+      "at": [
+        "charlotte-catholic:size.cells[3].text"
+      ]
+    },
+    {
+      "t": "مدرسة ثانوية كاثوليكية ضمن منظومة Mecklenburg Area Catholic Schools (MACS) التابعة لـDiocese of Charlotte (أبرشية شارلوت).",
+      "of": "fe40373c",
+      "at": [
+        "charlotte-catholic:size.cells[4].text"
+      ]
+    },
+    {
+      "t": "في هذا الحرم منذ",
+      "of": "44a8ed5f",
+      "at": [
+        "charlotte-catholic:size.cells[5].title"
+      ]
+    },
+    {
+      "t": "في 7702 Pineville-Matthews Road (Highway 51) في Charlotte.",
+      "of": "97f58ead",
+      "at": [
+        "charlotte-catholic:size.cells[5].text"
+      ]
+    },
+    {
+      "t": "حاسوب محمول لكل طالب",
+      "of": "faf4cf4f",
+      "at": [
+        "charlotte-catholic:size.cells[6].title"
+      ]
+    },
+    {
+      "t": "يحصل كل طالب على جهاز MacBook Air من المدرسة لعمله اليومي.",
+      "of": "5b6a61c0",
+      "at": [
+        "charlotte-catholic:size.cells[6].text"
+      ]
+    },
+    {
+      "t": "تقول المدرسة إن لديها أكثر من 10,000 خرّيج.",
+      "of": "32548e22",
+      "at": [
+        "charlotte-catholic:size.cells[8].text"
+      ]
+    },
+    {
+      "t": "تذكر المدرسة أن لديها 142 من أعضاء هيئة التدريس والموظفين، وأن 64% من أعضاء هيئة التدريس يحملون شهادة عليا، بحسب كتيّب حملتها الرأسمالية لعام 2025.",
+      "of": "ec919222",
+      "at": [
+        "charlotte-catholic:faculty.headline"
+      ]
+    },
+    {
+      "t": "هيئة التدريس والموظفون",
+      "of": "c7978ad0",
+      "at": [
+        "charlotte-catholic:faculty.cells[0].title",
+        "charlotte-country-day:faculty.cells[0].title"
+      ]
+    },
+    {
+      "t": "المعلّمون والموظفون معًا، من كتيّب الحملة الرأسمالية للمدرسة لعام 2025.",
+      "of": "eb68f717",
+      "at": [
+        "charlotte-catholic:faculty.cells[0].text"
+      ]
+    },
+    {
+      "t": "نسبة أعضاء هيئة التدريس الذين يحملون شهادة عليا، من الكتيّب نفسه.",
+      "of": "0ad9ee61",
+      "at": [
+        "charlotte-catholic:faculty.cells[1].text"
+      ]
+    },
+    {
+      "t": "لا تذكر المدرسة عدد المعلّمين بين موظفيها.",
+      "of": "a1c2ba06",
+      "at": [
+        "charlotte-catholic:faculty.cells[2].text"
+      ]
+    },
+    {
+      "t": "لا تذكر المدرسة متوسط مدة بقاء المعلّمين ولا سنوات خبرتهم.",
+      "of": "fa4c0083",
+      "at": [
+        "charlotte-catholic:faculty.cells[3].text",
+        "cannon:faculty.cells[4].text",
+        "davidson-day:faculty.cells[3].text"
+      ]
+    },
+    {
+      "t": "دعم المعلّمين الجدد.",
+      "of": "3488ac2e",
+      "at": [
+        "charlotte-catholic:faculty.note.strong"
+      ]
+    },
+    {
+      "t": "أنشأت المدرسة برنامجًا لإرشاد المعلّمين الجدد.",
+      "of": "b3861159",
+      "at": [
+        "charlotte-catholic:faculty.note.text"
+      ]
+    },
+    {
+      "t": "تعتمد المدرسةَ Lumen Accreditation، التابعة لـThe Catholic University of America. ويقودها رئيس (President) ومدير (Principal)، ضمن منظومة Mecklenburg Area Catholic Schools.",
+      "of": "38d41a7b",
+      "at": [
+        "charlotte-catholic:governance.headline"
+      ]
+    },
+    {
+      "t": "Lumen Accreditation",
+      "of": "de8a037c",
+      "at": [
+        "charlotte-catholic:governance.groups[0].entries[0].title"
+      ]
+    },
+    {
+      "t": "من The Catholic University of America. وتعرض المدرسة ختم الاعتماد في كل صفحة من موقعها الإلكتروني، وتصف نفسها بأنها «معتمدة بالكامل».",
+      "of": "1dc63aad",
+      "at": [
+        "charlotte-catholic:governance.groups[0].entries[0].text"
+      ]
+    },
+    {
+      "t": "Michael Seeley، رئيس المدرسة (President)",
+      "of": "be1e84b3",
+      "at": [
+        "charlotte-catholic:governance.groups[0].entries[1].title",
+        "charlotte-catholic:history.groups[0].entries[19].title"
+      ]
+    },
+    {
+      "t": "رئيس المدرسة منذ 2026. قاد Lafayette Catholic School System في Indiana، وشغل مناصب قيادية في University of Notre Dame وPhillips Exeter Academy وCulver Academies.",
+      "of": "0b47d40e",
+      "at": [
+        "charlotte-catholic:governance.groups[0].entries[1].text"
+      ]
+    },
+    {
+      "t": "Kurt Telford، مدير المدرسة (Principal)",
+      "of": "5f4129eb",
+      "at": [
+        "charlotte-catholic:governance.groups[0].entries[2].title"
+      ]
+    },
+    {
+      "t": "ضمن إدارة المدرسة منذ 2014، وفي منصب مدير مدرسة منذ 1993.",
+      "of": "d018169c",
+      "at": [
+        "charlotte-catholic:governance.groups[0].entries[2].text"
+      ]
+    },
+    {
+      "t": "مساعدو المدير والعمداء",
+      "of": "931dc25e",
+      "at": [
+        "charlotte-catholic:governance.groups[0].entries[3].title"
+      ]
+    },
+    {
+      "t": "منصب مساعد المدير (Assistant Principal): Dr. Alicia Reid وSteven Knight. ومنصب عميد شؤون الطلاب (Dean of Students): Sarah Danser وGary Hoilett.",
+      "of": "a100f505",
+      "at": [
+        "charlotte-catholic:governance.groups[0].entries[3].text"
+      ]
+    },
+    {
+      "t": "فريق القيادة",
+      "of": "336fceeb",
+      "at": [
+        "charlotte-catholic:governance.groups[0].entries[4].title"
+      ]
+    },
+    {
+      "t": "Rev. Chukwunonso Nnebe-Agumadu، Chaplain (المرشد الروحي) · Sally McArdle، Director of Advancement (التطوير وجمع التبرّعات) · Kevin Christmas، Athletic Director (الرياضة) · Stephanie Hogg، Director of Business Operations (العمليات المالية والإدارية) · Beth Acitelli، Director of Information Technology (تقنية المعلومات).",
+      "of": "7fad91c8",
+      "at": [
+        "charlotte-catholic:governance.groups[0].entries[4].text"
+      ]
+    },
+    {
+      "t": "المجلس الاستشاري (Advisory Council)",
+      "of": "f598dcc1",
+      "at": [
+        "charlotte-catholic:governance.groups[0].entries[5].title"
+      ]
+    },
+    {
+      "t": "تأسّس في 2022–23، وهو مجموعة من المتطوّعين تساعد قيادة المدرسة على التخطيط وبلوغ أهدافها. وجاء تعيين أعضائه الحاليين من مدير المدرسة (Principal)، بموافقة Catholic Schools Office (مكتب المدارس الكاثوليكية) التابع للأبرشية. وفي 2025–26 كان له رئيسان، و13 عضوًا، وست لجان.",
+      "of": "7a33a395",
+      "at": [
+        "charlotte-catholic:governance.groups[0].entries[5].text"
+      ]
+    },
+    {
+      "t": "Mecklenburg Area Catholic Schools",
+      "of": "450ce4bb",
+      "at": [
+        "charlotte-catholic:governance.groups[0].entries[6].title"
+      ]
+    },
+    {
+      "t": "Charlotte Catholic واحدة من تسع مدارس ضمن MACS. ويقود MACS المشرف العام على المدارس الكاثوليكية (Superintendent of Catholic Schools)، ويتولّى مكتب MACS شؤون القبول.",
+      "of": "a04aa1c4",
+      "at": [
+        "charlotte-catholic:governance.groups[0].entries[6].text"
+      ]
+    },
+    {
+      "t": "CCHS Foundation",
+      "of": "4ab1ccef",
+      "at": [
+        "charlotte-catholic:governance.groups[0].entries[7].title"
+      ]
+    },
+    {
+      "t": "منظمة غير ربحية أسّسها أولياء الأمور والداعمون في 1974، وهي منفصلة عن الصندوق السنوي. وتشرف على التبرّعات طويلة الأمد المخصّصة للمساعدة في الرسوم الدراسية والمنح الدراسية ودعم المعلّمين.",
+      "of": "f76b2d65",
+      "at": [
+        "charlotte-catholic:governance.groups[0].entries[7].text"
+      ]
+    },
+    {
+      "t": "«متجذّرةً في الجماعة، تُنشئ Charlotte Catholic High School قادةً فاضلين يخدمون غيرهم، متّحدين في المسيح، من خلال تعليم كاثوليكي للعقل والجسد والروح».",
+      "of": "757d2108",
+      "at": [
+        "charlotte-catholic:governance.groups[0].entries[8].text"
+      ]
+    },
+    {
+      "t": "رؤية المدرسة",
+      "of": "abc9d818",
+      "at": [
+        "charlotte-catholic:governance.groups[0].entries[9].title",
+        "cannon:governance.groups[0].entries[8].title"
+      ]
+    },
+    {
+      "t": "«ستُعرَف Charlotte Catholic High School بتقليدها في التميّز الأكاديمي المتمحور حول المسيح، وبنهجها الشامل في دعم الطلاب خلال رحلتهم نحو سنّ الرشد؛ فتُخرّج أجيالًا من الخرّيجين يتمسّكون بالإيمان، ويقودون بقناعة، ويخدمون الكنيسة والمجتمع الأوسع بمحبّة».",
+      "of": "9b7995e7",
+      "at": [
+        "charlotte-catholic:governance.groups[0].entries[9].text"
+      ]
+    },
+    {
+      "t": "Strategic Framework (الإطار الاستراتيجي)",
+      "of": "68ee3c01",
+      "at": [
+        "charlotte-catholic:governance.groups[0].entries[10].title"
+      ]
+    },
+    {
+      "t": "أولويات المدرسة السبع، من هويتها الكاثوليكية وبرامجها الأكاديمية إلى التسجيل، والتبرّعات، والموظفين، والقيادة، والمرافق.",
+      "of": "8f65fc9f",
+      "at": [
+        "charlotte-catholic:governance.groups[0].entries[10].text"
+      ]
+    },
+    {
+      "t": "استمرّت حملة بقيمة $10.5 مليون لتوسعة الحرم وتجديده حتى 30 يونيو 2026. ولا تنشر المدرسة أي إجمالي لوقفها.",
+      "of": "a6966fa8",
+      "at": [
+        "charlotte-catholic:finances.headline"
+      ]
+    },
+    {
+      "t": "Grounded in Tradition, Focused on the Future (متجذّرون في التقاليد، متطلّعون إلى المستقبل)",
+      "of": "929b78f2",
+      "at": [
+        "charlotte-catholic:finances.cells[0].title"
+      ]
+    },
+    {
+      "t": "$10.5 مليون",
+      "of": "3cef558b",
+      "at": [
+        "charlotte-catholic:finances.cells[0].value"
+      ]
+    },
+    {
+      "t": "الحملة الرأسمالية للمدرسة لتوسعة حرمها وتجديده، وهي الثالثة خلال 32 عامًا. واستمرّت حتى 30 يونيو 2026.",
+      "of": "525d759b",
+      "at": [
+        "charlotte-catholic:finances.cells[0].text"
+      ]
+    },
+    {
+      "t": "ما جُمع حتى الآن",
+      "of": "f01e7758",
+      "at": [
+        "charlotte-catholic:finances.cells[1].title"
+      ]
+    },
+    {
+      "t": "يقترب من $5 مليون",
+      "of": "7f735776",
+      "at": [
+        "charlotte-catholic:finances.cells[1].value"
+      ]
+    },
+    {
+      "t": "من إجمالي $10.5 مليون، بحسب تقرير المجلس الاستشاري لعام 2025–26. ولم تنشر المدرسة أي إجمالي نهائي.",
+      "of": "8d11f029",
+      "at": [
+        "charlotte-catholic:finances.cells[1].text"
+      ]
+    },
+    {
+      "t": "هدف الحملة",
+      "of": "ab57ea02",
+      "at": [
+        "charlotte-catholic:finances.cells[2].title"
+      ]
+    },
+    {
+      "t": "$8.5 مليون",
+      "of": "73eaed3c",
+      "at": [
+        "charlotte-catholic:finances.cells[2].value"
+      ]
+    },
+    {
+      "t": "وبإضافة حصة قدرها $2 مليون من الرسم الرأسمالي لـMACS يصل الإجمالي إلى $10.5 مليون، بحسب كتيّب الحملة الرأسمالية لعام 2025.",
+      "of": "73b4597a",
+      "at": [
+        "charlotte-catholic:finances.cells[2].text"
+      ]
+    },
+    {
+      "t": "المرحلة الأولى",
+      "of": "a4bd7c9e",
+      "at": [
+        "charlotte-catholic:finances.cells[3].title"
+      ]
+    },
+    {
+      "t": "$6.8 مليون",
+      "of": "8c508c89",
+      "at": [
+        "charlotte-catholic:finances.cells[3].value"
+      ]
+    },
+    {
+      "t": "عشب صناعي للملعب، وتجديد Student Life Center (مركز الحياة الطلابية)، وتجديد مبنى اشترته المدرسة في 2024 ليكون Computer, Technology and Engineering Innovation Center (مركز الابتكار في الحاسوب والتكنولوجيا والهندسة).",
+      "of": "15ef8811",
+      "at": [
+        "charlotte-catholic:finances.cells[3].text"
+      ]
+    },
+    {
+      "t": "المرحلة الثانية",
+      "of": "a3f222c2",
+      "at": [
+        "charlotte-catholic:finances.cells[4].title"
+      ]
+    },
+    {
+      "t": "$3.7 مليون",
+      "of": "a8263177",
+      "at": [
+        "charlotte-catholic:finances.cells[4].value"
+      ]
+    },
+    {
+      "t": "التكلفة التقديرية لمبنى رياضي جديد (field house).",
+      "of": "327298e1",
+      "at": [
+        "charlotte-catholic:finances.cells[4].text"
+      ]
+    },
+    {
+      "t": "الصندوق السنوي",
+      "of": "c30d169d",
+      "at": [
+        "charlotte-catholic:finances.cells[5].title"
+      ]
+    },
+    {
+      "t": "أقل بقليل من $267,000",
+      "of": "84f27142",
+      "at": [
+        "charlotte-catholic:finances.cells[5].value"
+      ]
+    },
+    {
+      "t": "جُمعت نحو هدف قدره $275,000، بحسب تقرير المجلس الاستشاري لعام 2025–26. ويدعم الصندوق السنوي الطلاب والمعلّمين في العام الجاري.",
+      "of": "000f527a",
+      "at": [
+        "charlotte-catholic:finances.cells[5].text"
+      ]
+    },
+    {
+      "t": "الحفل الخيري (Gala)",
+      "of": "a279c25e",
+      "at": [
+        "charlotte-catholic:finances.cells[6].title"
+      ]
+    },
+    {
+      "t": "أكثر من $230,000",
+      "of": "f26baa78",
+      "at": [
+        "charlotte-catholic:finances.cells[6].value"
+      ]
+    },
+    {
+      "t": "جُمعت في الحفل الخيري (Gala) للمدرسة لصالح التبرّعات السنوية، بحسب التقرير نفسه.",
+      "of": "28ac7e39",
+      "at": [
+        "charlotte-catholic:finances.cells[6].text"
+      ]
+    },
+    {
+      "t": "الوقف أموال تستثمرها المدرسة وتسحب منها كل سنة. وتدير Diocese of Charlotte Foundation (مؤسسة أبرشية شارلوت) صناديق الوقف الخاصة بالمدرسة، ولا تنشر المدرسة أي إجمالي.",
+      "of": "2e8078d8",
+      "at": [
+        "charlotte-catholic:finances.cells[7].text"
+      ]
+    },
+    {
+      "t": "تعود جذور Charlotte Catholic إلى 1887. وحملت اسمها في 1955، وانتقلت إلى حرمها على Pineville-Matthews Road في 1995.",
+      "of": "24155a7a",
+      "at": [
+        "charlotte-catholic:history.headline"
+      ]
+    },
+    {
+      "t": "St. Mary’s Seminary",
+      "of": "c1af81f7",
+      "at": [
+        "charlotte-catholic:history.groups[0].entries[0].title"
+      ]
+    },
+    {
+      "t": "يبدأ التعليم الكاثوليكي في وسط مدينة Charlotte، بجوار St. Peter’s Catholic Church، بقيادة Sisters of Mercy (راهبات الرحمة). وأدّى نموّه لاحقًا إلى إنشاء O’Donoghue School.",
+      "of": "cb3aa48d",
+      "at": [
+        "charlotte-catholic:history.groups[0].entries[0].text"
+      ]
+    },
+    {
+      "t": "Charlotte Catholic High School",
+      "of": "4220129a",
+      "at": [
+        "charlotte-catholic:history.groups[0].entries[1].title"
+      ]
+    },
+    {
+      "t": "تنتقل الصفوف 9–12 إلى حرم جديد على Park Road، هو اليوم Holy Trinity Catholic Middle School. وتسمّيها Sisters of Mercy باسم Charlotte Catholic High School.",
+      "of": "8d25f9fd",
+      "at": [
+        "charlotte-catholic:history.groups[0].entries[1].text"
+      ]
+    },
+    {
+      "t": "Our Lady of Mercy",
+      "of": "b55159d8",
+      "at": [
+        "charlotte-catholic:history.groups[0].entries[2].title"
+      ]
+    },
+    {
+      "t": "تُفتتح مدرسة للبنات فقط.",
+      "of": "2f8811de",
+      "at": [
+        "charlotte-catholic:history.groups[0].entries[2].text"
+      ]
+    },
+    {
+      "t": "مدرسة واحدة من جديد",
+      "of": "74584ae9",
+      "at": [
+        "charlotte-catholic:history.groups[0].entries[3].title"
+      ]
+    },
+    {
+      "t": "تندمج مدرستا البنين والبنات من جديد باسم Charlotte Catholic High School، بقيادة Sisters of Mercy.",
+      "of": "65457a74",
+      "at": [
+        "charlotte-catholic:history.groups[0].entries[3].text"
+      ]
+    },
+    {
+      "t": "CCHS Foundation",
+      "of": "54894114",
+      "at": [
+        "charlotte-catholic:history.groups[0].entries[4].title"
+      ]
+    },
+    {
+      "t": "يؤسّسها أولياء الأمور والداعمون في وقت كان فيه بقاء المدرسة مفتوحةً غير مضمون لنقص المال.",
+      "of": "cf31086a",
+      "at": [
+        "charlotte-catholic:history.groups[0].entries[4].text"
+      ]
+    },
+    {
+      "t": "Sister Paulette Williams, RSM",
+      "of": "086bf633",
+      "at": [
+        "charlotte-catholic:history.groups[0].entries[5].title"
+      ]
+    },
+    {
+      "t": "مديرة المدرسة لمدة 20 عامًا.",
+      "of": "15e34658",
+      "at": [
+        "charlotte-catholic:history.groups[0].entries[5].text"
+      ]
+    },
+    {
+      "t": "رابطة الخرّيجين",
+      "of": "f257e751",
+      "at": [
+        "charlotte-catholic:history.groups[0].entries[6].title"
+      ]
+    },
+    {
+      "t": "جمعت منذ ذلك الحين أكثر من $300,000 للمدرسة.",
+      "of": "2141f39e",
+      "at": [
+        "charlotte-catholic:history.groups[0].entries[6].text"
+      ]
+    },
+    {
+      "t": "MACS",
+      "of": "8b3621c1",
+      "at": [
+        "charlotte-catholic:history.groups[0].entries[7].title"
+      ]
+    },
+    {
+      "t": "تتّحد المدارس الكاثوليكية في منطقة Charlotte في منظومة واحدة، هي Mecklenburg Area Catholic Schools. ويبدأ العمل برسم رأسمالي سنوي على كل أسرة في المدرسة.",
+      "of": "7bd90bdd",
+      "at": [
+        "charlotte-catholic:history.groups[0].entries[7].text"
+      ]
+    },
+    {
+      "t": "Building Faith through Education (بناء الإيمان من خلال التعليم)",
+      "of": "af4e96f6",
+      "at": [
+        "charlotte-catholic:history.groups[0].entries[8].title"
+      ]
+    },
+    {
+      "t": "حملة للمساعدة في تمويل مدرسة ثانوية جديدة على Highway 51.",
+      "of": "01e70cfc",
+      "at": [
+        "charlotte-catholic:history.groups[0].entries[8].text"
+      ]
+    },
+    {
+      "t": "Pineville-Matthews Road",
+      "of": "1ef2e437",
+      "at": [
+        "charlotte-catholic:history.groups[0].entries[9].title"
+      ]
+    },
+    {
+      "t": "تنتقل المدرسة إلى حرم جديد أكبر على Highway 51.",
+      "of": "59af6a18",
+      "at": [
+        "charlotte-catholic:history.groups[0].entries[9].text"
+      ]
+    },
+    {
+      "t": "ستة عشر فصلًا دراسيًا وكنيسة صغيرة (chapel)",
+      "of": "291ada82",
+      "at": [
+        "charlotte-catholic:history.groups[0].entries[10].title"
+      ]
+    },
+    {
+      "t": "أُضيفت إلى الحرم.",
+      "of": "8e963f84",
+      "at": [
+        "charlotte-catholic:history.groups[0].entries[10].text"
+      ]
+    },
+    {
+      "t": "مرأب للسيارات متعدّد الطوابق",
+      "of": "8da8dcad",
+      "at": [
+        "charlotte-catholic:history.groups[0].entries[11].title"
+      ]
+    },
+    {
+      "t": "بُني في الحرم.",
+      "of": "feac4449",
+      "at": [
+        "charlotte-catholic:history.groups[0].entries[11].text"
+      ]
+    },
+    {
+      "t": "تحسينات الاستاد",
+      "of": "d37b48cd",
+      "at": [
+        "charlotte-catholic:history.groups[0].entries[12].title"
+      ]
+    },
+    {
+      "t": "Teacher Impact Fund (صندوق دعم المعلّمين)",
+      "of": "92da4913",
+      "at": [
+        "charlotte-catholic:history.groups[0].entries[13].title"
+      ]
+    },
+    {
+      "t": "أُنشئ للمساعدة في الإبقاء على المعلّمين ومكافأتهم.",
+      "of": "96eec1fe",
+      "at": [
+        "charlotte-catholic:history.groups[0].entries[13].text"
+      ]
+    },
+    {
+      "t": "CCHS Annual Fund (الصندوق السنوي)",
+      "of": "340ac9ad",
+      "at": [
+        "charlotte-catholic:history.groups[0].entries[14].title"
+      ]
+    },
+    {
+      "t": "تبدأ المدرسة جمع تبرّعاتها السنوية بنفسها. ويبقى كل ما يُجمع في المدرسة.",
+      "of": "5311f74a",
+      "at": [
+        "charlotte-catholic:history.groups[0].entries[14].text"
+      ]
+    },
+    {
+      "t": "MACS Fine Arts Center",
+      "of": "d7c909e4",
+      "at": [
+        "charlotte-catholic:history.groups[0].entries[15].title"
+      ]
+    },
+    {
+      "t": "يُدشَّن في الحرم، وفيه قاعة عروض من 650 مقعدًا.",
+      "of": "3e7a6f1a",
+      "at": [
+        "charlotte-catholic:history.groups[0].entries[15].text"
+      ]
+    },
+    {
+      "t": "المجلس الاستشاري (Advisory Council)",
+      "of": "55e2447c",
+      "at": [
+        "charlotte-catholic:history.groups[0].entries[16].title"
+      ]
+    },
+    {
+      "t": "تأسّس لمساعدة قيادة المدرسة على التخطيط.",
+      "of": "1e6f2297",
+      "at": [
+        "charlotte-catholic:history.groups[0].entries[16].text"
+      ]
+    },
+    {
+      "t": "مبنى للهندسة والتكنولوجيا",
+      "of": "1277b3ed",
+      "at": [
+        "charlotte-catholic:history.groups[0].entries[17].title"
+      ]
+    },
+    {
+      "t": "تشتري المدرسة مبنى لـComputer, Technology and Engineering Innovation Center.",
+      "of": "8cc83d4a",
+      "at": [
+        "charlotte-catholic:history.groups[0].entries[17].text"
+      ]
+    },
+    {
+      "t": "St. Augustine Scholars Program",
+      "of": "f7a37904",
+      "at": [
+        "charlotte-catholic:history.groups[0].entries[18].title"
+      ]
+    },
+    {
+      "t": "يبدأ برنامج مدته أربع سنوات في الإيمان والكتب العظيمة والتقليد الفكري الكاثوليكي، مع أول دفعة له من طلاب الصف التاسع.",
+      "of": "6144c386",
+      "at": [
+        "charlotte-catholic:history.groups[0].entries[18].text"
+      ]
+    },
+    {
+      "t": "يصبح رئيسًا للمدرسة (President).",
+      "of": "3f118ebd",
+      "at": [
+        "charlotte-catholic:history.groups[0].entries[19].text"
+      ]
+    },
+    {
+      "t": "تجديد الحرم",
+      "of": "3ef34c05",
+      "at": [
+        "charlotte-catholic:history.groups[0].entries[20].title"
+      ]
+    },
+    {
+      "t": "يُعاد افتتاح المكتبة ومركز الوسائط السابق باسم Student Life Center، ضمن أعمال الحملة في الحرم.",
+      "of": "ab2aa6ac",
+      "at": [
+        "charlotte-catholic:history.groups[0].entries[20].text"
       ]
     },
     {
@@ -2592,13 +3396,6 @@
       "of": "22eb08a0",
       "at": [
         "charlotte-country-day:size.cells[2].text"
-      ]
-    },
-    {
-      "t": "الطلاب لكل عضو في هيئة التدريس",
-      "of": "11c32160",
-      "at": [
-        "charlotte-country-day:size.cells[3].title"
       ]
     },
     {
@@ -2700,13 +3497,6 @@
       "of": "77f5f202",
       "at": [
         "charlotte-country-day:faculty.headline"
-      ]
-    },
-    {
-      "t": "هيئة التدريس والموظفون",
-      "of": "c7978ad0",
-      "at": [
-        "charlotte-country-day:faculty.cells[0].title"
       ]
     },
     {
@@ -3520,14 +4310,6 @@
       ]
     },
     {
-      "t": "لا تذكر المدرسة متوسط مدة بقاء المعلّمين ولا سنوات خبرتهم.",
-      "of": "fa4c0083",
-      "at": [
-        "cannon:faculty.cells[4].text",
-        "davidson-day:faculty.cells[3].text"
-      ]
-    },
-    {
       "t": "صناديق لدعم المعلّمين.",
       "of": "918c7bab",
       "at": [
@@ -3624,13 +4406,6 @@
       "of": "f0a6aa8c",
       "at": [
         "cannon:governance.groups[0].entries[7].text"
-      ]
-    },
-    {
-      "t": "رؤية المدرسة",
-      "of": "abc9d818",
-      "at": [
-        "cannon:governance.groups[0].entries[8].title"
       ]
     },
     {

@@ -11,6 +11,7 @@
         "providence-day:stats[0].label",
         "charlotte-latin:stats[0].label",
         "charlotte-christian:stats[0].label",
+        "charlotte-catholic:stats[0].label",
         "charlotte-country-day:stats[0].label",
         "cannon:stats[0].label",
         "davidson-day:stats[0].label"
@@ -67,6 +68,7 @@
       "at": [
         "providence-day:stats[3].label",
         "charlotte-latin:stats[3].label",
+        "charlotte-catholic:stats[2].label",
         "cannon:stats[2].label"
       ],
       "t": "exalumnos"
@@ -94,6 +96,7 @@
         "providence-day:size.cells[0].title",
         "charlotte-latin:size.cells[0].title",
         "charlotte-christian:size.cells[0].title",
+        "charlotte-catholic:size.cells[0].title",
         "charlotte-country-day:size.cells[0].title",
         "cannon:size.cells[0].title",
         "davidson-day:size.cells[0].title"
@@ -221,6 +224,7 @@
         "providence-day:size.cells[7].title",
         "charlotte-latin:size.cells[5].title",
         "charlotte-christian:size.cells[6].title",
+        "charlotte-catholic:size.cells[4].title",
         "cannon:size.cells[5].title",
         "davidson-day:size.cells[6].title"
       ],
@@ -311,6 +315,7 @@
       "at": [
         "providence-day:size.cells[11].title",
         "charlotte-latin:size.cells[7].title",
+        "charlotte-catholic:size.cells[7].title",
         "charlotte-country-day:size.cells[10].title",
         "cannon:size.cells[10].title",
         "davidson-day:size.cells[10].title"
@@ -331,6 +336,7 @@
       "at": [
         "providence-day:size.cells[12].title",
         "charlotte-latin:size.cells[8].title",
+        "charlotte-catholic:size.cells[8].title",
         "cannon:size.cells[11].title"
       ],
       "t": "Exalumnos"
@@ -494,6 +500,7 @@
         "providence-day:faculty.cells[8].title",
         "charlotte-latin:faculty.cells[5].title",
         "charlotte-christian:faculty.cells[3].title",
+        "charlotte-catholic:faculty.cells[3].title",
         "charlotte-country-day:faculty.cells[6].title",
         "cannon:faculty.cells[4].title",
         "davidson-day:faculty.cells[3].title"
@@ -683,6 +690,7 @@
         "providence-day:governance.groups[0].entries[8].title",
         "charlotte-latin:governance.groups[0].entries[4].title",
         "charlotte-christian:governance.groups[0].entries[8].title",
+        "charlotte-catholic:governance.groups[0].entries[8].title",
         "charlotte-country-day:governance.groups[0].entries[6].title",
         "cannon:governance.groups[0].entries[7].title",
         "davidson-day:governance.groups[0].entries[8].title"
@@ -728,6 +736,7 @@
         "providence-day:finances.cells[0].title",
         "charlotte-latin:finances.cells[4].title",
         "charlotte-christian:finances.cells[0].title",
+        "charlotte-catholic:finances.cells[7].title",
         "charlotte-country-day:finances.cells[0].title",
         "cannon:finances.cells[0].title",
         "davidson-day:finances.cells[0].title"
@@ -1190,6 +1199,7 @@
       "of": "5c99d281",
       "at": [
         "charlotte-latin:size.cells[4].title",
+        "charlotte-catholic:size.cells[2].title",
         "charlotte-country-day:size.cells[5].title",
         "cannon:size.cells[4].title",
         "davidson-day:size.cells[4].title"
@@ -1234,6 +1244,7 @@
       "of": "807be422",
       "at": [
         "charlotte-latin:size.cells[7].text",
+        "charlotte-catholic:size.cells[7].text",
         "cannon:size.cells[10].text",
         "davidson-day:size.cells[10].text"
       ],
@@ -2162,6 +2173,7 @@
       "of": "02e37232",
       "at": [
         "charlotte-christian:faculty.cells[1].title",
+        "charlotte-catholic:faculty.cells[2].title",
         "cannon:faculty.cells[3].title",
         "davidson-day:faculty.cells[1].title"
       ],
@@ -2180,6 +2192,7 @@
       "of": "8779483a",
       "at": [
         "charlotte-christian:faculty.cells[2].title",
+        "charlotte-catholic:faculty.cells[1].title",
         "cannon:faculty.cells[0].title",
         "davidson-day:faculty.cells[2].title"
       ],
@@ -2868,12 +2881,915 @@
       "t": "El último edificio del Master Campus Plan debe abrir en enero de 2027, con un gimnasio para todos los eventos y capillas de la escuela."
     },
     {
+      "text": "grades 9–12, from the school’s 2025 campaign booklet",
+      "of": "f7256d3c",
+      "at": [
+        "charlotte-catholic:stats[0].note"
+      ],
+      "t": "grados 9–12, según el folleto de la campaña de 2025 de la escuela"
+    },
+    {
       "text": "students per faculty member",
       "of": "3ab68ac0",
       "at": [
+        "charlotte-catholic:stats[1].label",
         "charlotte-country-day:stats[1].label"
       ],
       "t": "estudiantes por docente"
+    },
+    {
+      "text": "from the same 2025 campaign booklet",
+      "of": "2f66a871",
+      "at": [
+        "charlotte-catholic:stats[1].note"
+      ],
+      "t": "según el mismo folleto de la campaña de 2025"
+    },
+    {
+      "text": "the school’s graduates",
+      "of": "c8c8ef22",
+      "at": [
+        "charlotte-catholic:stats[2].note"
+      ],
+      "t": "graduados de la escuela"
+    },
+    {
+      "text": "year its roots began",
+      "of": "19719036",
+      "at": [
+        "charlotte-catholic:stats[3].label"
+      ],
+      "t": "año de sus orígenes"
+    },
+    {
+      "text": "named Charlotte Catholic High School in 1955",
+      "of": "3fd5cd98",
+      "at": [
+        "charlotte-catholic:stats[3].note"
+      ],
+      "t": "recibió el nombre Charlotte Catholic High School en 1955"
+    },
+    {
+      "text": "Charlotte Catholic is a Catholic high school for grades 9–12. Its 2025 capital campaign booklet counts 1270 students and 14 students per faculty member.",
+      "of": "6ee8c86a",
+      "at": [
+        "charlotte-catholic:size.headline"
+      ],
+      "t": "Charlotte Catholic es una escuela secundaria católica para los grados 9–12. El folleto de su campaña de capital de 2025 cuenta 1270 estudiantes y 14 estudiantes por docente."
+    },
+    {
+      "text": "Students in grades 9–12, from the school’s 2025 capital campaign booklet.",
+      "of": "b9bbc519",
+      "at": [
+        "charlotte-catholic:size.cells[0].text"
+      ],
+      "t": "Estudiantes de los grados 9–12, según el folleto de la campaña de capital de 2025 de la escuela."
+    },
+    {
+      "text": "Students per faculty member",
+      "of": "11c32160",
+      "at": [
+        "charlotte-catholic:size.cells[1].title",
+        "charlotte-country-day:size.cells[3].title"
+      ],
+      "t": "Estudiantes por docente"
+    },
+    {
+      "text": "From the same 2025 booklet. This is not the same as class size.",
+      "of": "d3708b10",
+      "at": [
+        "charlotte-catholic:size.cells[1].text"
+      ],
+      "t": "Según el mismo folleto de 2025. No es lo mismo que el tamaño de las clases."
+    },
+    {
+      "text": "The school does not publish its class sizes.",
+      "of": "91a00f2f",
+      "at": [
+        "charlotte-catholic:size.cells[2].text"
+      ],
+      "t": "La escuela no publica el tamaño de sus clases."
+    },
+    {
+      "text": "Seniors",
+      "of": "81c35572",
+      "at": [
+        "charlotte-catholic:size.cells[3].title"
+      ],
+      "t": "Estudiantes de último año"
+    },
+    {
+      "text": "Students in the Class of 2027, from the school’s 2026–27 profile.",
+      "of": "e39eefe7",
+      "at": [
+        "charlotte-catholic:size.cells[3].text"
+      ],
+      "t": "Estudiantes de la promoción de 2027, según el perfil 2026–27 de la escuela."
+    },
+    {
+      "text": "A Catholic high school in the Mecklenburg Area Catholic Schools (MACS) system of the Diocese of Charlotte.",
+      "of": "fe40373c",
+      "at": [
+        "charlotte-catholic:size.cells[4].text"
+      ],
+      "t": "Una escuela secundaria católica del sistema Mecklenburg Area Catholic Schools (MACS) de la Diocese of Charlotte."
+    },
+    {
+      "text": "On this campus since",
+      "of": "44a8ed5f",
+      "at": [
+        "charlotte-catholic:size.cells[5].title"
+      ],
+      "t": "En este campus desde"
+    },
+    {
+      "text": "At 7702 Pineville-Matthews Road (Highway 51) in Charlotte.",
+      "of": "97f58ead",
+      "at": [
+        "charlotte-catholic:size.cells[5].text"
+      ],
+      "t": "En 7702 Pineville-Matthews Road (Highway 51), en Charlotte."
+    },
+    {
+      "text": "A laptop for every student",
+      "of": "faf4cf4f",
+      "at": [
+        "charlotte-catholic:size.cells[6].title"
+      ],
+      "t": "Una computadora portátil para cada estudiante"
+    },
+    {
+      "text": "Each student gets a school MacBook Air for daily work.",
+      "of": "5b6a61c0",
+      "at": [
+        "charlotte-catholic:size.cells[6].text"
+      ],
+      "t": "Cada estudiante recibe una MacBook Air de la escuela para su trabajo diario."
+    },
+    {
+      "text": "The school says it has more than 10,000 graduates.",
+      "of": "32548e22",
+      "at": [
+        "charlotte-catholic:size.cells[8].text"
+      ],
+      "t": "La escuela dice que tiene más de 10,000 graduados."
+    },
+    {
+      "text": "The school counts 142 faculty and staff, and 64% of its faculty hold an advanced degree, from its 2025 capital campaign booklet.",
+      "of": "ec919222",
+      "at": [
+        "charlotte-catholic:faculty.headline"
+      ],
+      "t": "La escuela cuenta 142 docentes y miembros del personal, y el 64% de sus docentes tiene un posgrado, según el folleto de su campaña de capital de 2025."
+    },
+    {
+      "text": "Faculty and staff",
+      "of": "c7978ad0",
+      "at": [
+        "charlotte-catholic:faculty.cells[0].title",
+        "charlotte-country-day:faculty.cells[0].title"
+      ],
+      "t": "Docentes y personal"
+    },
+    {
+      "text": "Teachers and staff together, from the school’s 2025 capital campaign booklet.",
+      "of": "eb68f717",
+      "at": [
+        "charlotte-catholic:faculty.cells[0].text"
+      ],
+      "t": "Docentes y personal en conjunto, según el folleto de la campaña de capital de 2025 de la escuela."
+    },
+    {
+      "text": "Share of faculty with an advanced degree, from the same booklet.",
+      "of": "0ad9ee61",
+      "at": [
+        "charlotte-catholic:faculty.cells[1].text"
+      ],
+      "t": "Porcentaje de docentes con un posgrado, según el mismo folleto."
+    },
+    {
+      "text": "The school does not say how many of its staff teach.",
+      "of": "a1c2ba06",
+      "at": [
+        "charlotte-catholic:faculty.cells[2].text"
+      ],
+      "t": "La escuela no dice cuántos miembros de su personal enseñan."
+    },
+    {
+      "text": "The school does not give average tenure or years of experience.",
+      "of": "fa4c0083",
+      "at": [
+        "charlotte-catholic:faculty.cells[3].text",
+        "cannon:faculty.cells[4].text",
+        "davidson-day:faculty.cells[3].text"
+      ],
+      "t": "La escuela no da la permanencia promedio de los docentes ni sus años de experiencia."
+    },
+    {
+      "text": "Support for new teachers.",
+      "of": "3488ac2e",
+      "at": [
+        "charlotte-catholic:faculty.note.strong"
+      ],
+      "t": "Apoyo para los docentes nuevos."
+    },
+    {
+      "text": "The school has set up a mentor program for new teachers.",
+      "of": "b3861159",
+      "at": [
+        "charlotte-catholic:faculty.note.text"
+      ],
+      "t": "La escuela ha creado un programa de mentoría para los docentes nuevos."
+    },
+    {
+      "text": "Lumen Accreditation, from The Catholic University of America, accredits the school. A president and a principal lead it, within the Mecklenburg Area Catholic Schools system.",
+      "of": "38d41a7b",
+      "at": [
+        "charlotte-catholic:governance.headline"
+      ],
+      "t": "Lumen Accreditation, de The Catholic University of America, acredita a la escuela. La dirigen una presidencia (President) y una dirección (Principal), dentro del sistema Mecklenburg Area Catholic Schools."
+    },
+    {
+      "text": "Lumen Accreditation",
+      "of": "de8a037c",
+      "at": [
+        "charlotte-catholic:governance.groups[0].entries[0].title"
+      ],
+      "t": "Lumen Accreditation"
+    },
+    {
+      "text": "From The Catholic University of America. The school shows its seal on every page of its website and calls itself “fully accredited.”",
+      "of": "1dc63aad",
+      "at": [
+        "charlotte-catholic:governance.groups[0].entries[0].text"
+      ],
+      "t": "De The Catholic University of America. La escuela muestra su sello en todas las páginas de su sitio web y dice estar “plenamente acreditada”."
+    },
+    {
+      "text": "Michael Seeley, President",
+      "of": "be1e84b3",
+      "at": [
+        "charlotte-catholic:governance.groups[0].entries[1].title",
+        "charlotte-catholic:history.groups[0].entries[19].title"
+      ],
+      "t": "Michael Seeley, presidente"
+    },
+    {
+      "text": "President since 2026. He led the Lafayette Catholic School System in Indiana and held leadership roles at the University of Notre Dame, Phillips Exeter Academy and Culver Academies.",
+      "of": "0b47d40e",
+      "at": [
+        "charlotte-catholic:governance.groups[0].entries[1].text"
+      ],
+      "t": "Presidente desde 2026. Dirigió el Lafayette Catholic School System en Indiana y ocupó cargos de liderazgo en la University of Notre Dame, Phillips Exeter Academy y Culver Academies."
+    },
+    {
+      "text": "Kurt Telford, Principal",
+      "of": "5f4129eb",
+      "at": [
+        "charlotte-catholic:governance.groups[0].entries[2].title"
+      ],
+      "t": "Kurt Telford, Principal (dirección de la escuela)"
+    },
+    {
+      "text": "An administrator at the school since 2014, and a school principal since 1993.",
+      "of": "d018169c",
+      "at": [
+        "charlotte-catholic:governance.groups[0].entries[2].text"
+      ],
+      "t": "En la administración de la escuela desde 2014, y en la dirección de escuelas (principal) desde 1993."
+    },
+    {
+      "text": "Assistant principals and deans",
+      "of": "931dc25e",
+      "at": [
+        "charlotte-catholic:governance.groups[0].entries[3].title"
+      ],
+      "t": "Subdirectores y decanos de estudiantes"
+    },
+    {
+      "text": "Dr. Alicia Reid and Steven Knight are assistant principals. Sarah Danser and Gary Hoilett are deans of students.",
+      "of": "a100f505",
+      "at": [
+        "charlotte-catholic:governance.groups[0].entries[3].text"
+      ],
+      "t": "Dr. Alicia Reid y Steven Knight ocupan la subdirección (assistant principals). Sarah Danser y Gary Hoilett están a cargo de la vida estudiantil (deans of students)."
+    },
+    {
+      "text": "Leadership team",
+      "of": "336fceeb",
+      "at": [
+        "charlotte-catholic:governance.groups[0].entries[4].title"
+      ],
+      "t": "Equipo de liderazgo"
+    },
+    {
+      "text": "Rev. Chukwunonso Nnebe-Agumadu, Chaplain · Sally McArdle, Director of Advancement · Kevin Christmas, Athletic Director · Stephanie Hogg, Director of Business Operations · Beth Acitelli, Director of Information Technology.",
+      "of": "7fad91c8",
+      "at": [
+        "charlotte-catholic:governance.groups[0].entries[4].text"
+      ],
+      "t": "Rev. Chukwunonso Nnebe-Agumadu, capellanía · Sally McArdle, dirección de desarrollo institucional · Kevin Christmas, dirección deportiva · Stephanie Hogg, dirección de operaciones administrativas · Beth Acitelli, dirección de tecnologías de la información."
+    },
+    {
+      "text": "Advisory Council",
+      "of": "f598dcc1",
+      "at": [
+        "charlotte-catholic:governance.groups[0].entries[5].title"
+      ],
+      "t": "Consejo asesor (Advisory Council)"
+    },
+    {
+      "text": "Formed in 2022–23, a volunteer group that helps school leaders plan and reach their goals. The principal appointed its current members, with the approval of the diocese’s Catholic Schools Office. In 2025–26 it had two chairs, 13 members and six committees.",
+      "of": "7a33a395",
+      "at": [
+        "charlotte-catholic:governance.groups[0].entries[5].text"
+      ],
+      "t": "Creado en 2022–23, es un grupo de voluntarios que ayuda a los líderes de la escuela a planificar y alcanzar sus metas. La dirección de la escuela (principal) nombró a sus miembros actuales, con la aprobación de la Catholic Schools Office (oficina de escuelas católicas) de la diócesis. En 2025–26 tenía dos copresidencias, 13 miembros y seis comités."
+    },
+    {
+      "text": "Mecklenburg Area Catholic Schools",
+      "of": "450ce4bb",
+      "at": [
+        "charlotte-catholic:governance.groups[0].entries[6].title"
+      ],
+      "t": "Mecklenburg Area Catholic Schools"
+    },
+    {
+      "text": "Charlotte Catholic is one of nine MACS schools. The Superintendent of Catholic Schools leads MACS, and the MACS office handles admissions.",
+      "of": "a04aa1c4",
+      "at": [
+        "charlotte-catholic:governance.groups[0].entries[6].text"
+      ],
+      "t": "Charlotte Catholic es una de las nueve escuelas de MACS. MACS está a cargo de la superintendencia de escuelas católicas (Superintendent of Catholic Schools), y la oficina de MACS se encarga de las admisiones."
+    },
+    {
+      "text": "CCHS Foundation",
+      "of": "4ab1ccef",
+      "at": [
+        "charlotte-catholic:governance.groups[0].entries[7].title"
+      ],
+      "t": "CCHS Foundation"
+    },
+    {
+      "text": "A nonprofit started by parents and supporters in 1974, separate from the annual fund. It oversees long-term gifts for tuition aid, scholarships and teachers.",
+      "of": "f76b2d65",
+      "at": [
+        "charlotte-catholic:governance.groups[0].entries[7].text"
+      ],
+      "t": "Una organización sin fines de lucro creada por padres y simpatizantes en 1974, separada del fondo anual. Supervisa donaciones a largo plazo para ayuda con la matrícula, becas y docentes."
+    },
+    {
+      "text": "“Grounded in community, Charlotte Catholic High School forms virtuous servant leaders, united in Christ, through a Catholic education of the mind, body, and soul.”",
+      "of": "757d2108",
+      "at": [
+        "charlotte-catholic:governance.groups[0].entries[8].text"
+      ],
+      "t": "“Arraigada en la comunidad, Charlotte Catholic High School forma líderes servidores virtuosos, unidos en Cristo, por medio de una educación católica de la mente, el cuerpo y el alma”."
+    },
+    {
+      "text": "The school’s vision",
+      "of": "abc9d818",
+      "at": [
+        "charlotte-catholic:governance.groups[0].entries[9].title",
+        "cannon:governance.groups[0].entries[8].title"
+      ],
+      "t": "La visión de la escuela"
+    },
+    {
+      "text": "“Charlotte Catholic High School will be recognized for its tradition of Christ-centered academic excellence and holistic approach to supporting students along their journey to adulthood; creating generations of alumni who uphold faith, lead with conviction, and serve the Church and greater community with charity.”",
+      "of": "9b7995e7",
+      "at": [
+        "charlotte-catholic:governance.groups[0].entries[9].text"
+      ],
+      "t": "“Charlotte Catholic High School será reconocida por su tradición de excelencia académica centrada en Cristo y por su enfoque integral para acompañar a los estudiantes en su camino hacia la edad adulta; formando generaciones de exalumnos que mantienen la fe, lideran con convicción y sirven con caridad a la Iglesia y a la comunidad en general”."
+    },
+    {
+      "text": "Strategic Framework",
+      "of": "68ee3c01",
+      "at": [
+        "charlotte-catholic:governance.groups[0].entries[10].title"
+      ],
+      "t": "Strategic Framework (marco estratégico)"
+    },
+    {
+      "text": "The school’s seven priorities, from its Catholic identity and academics to enrollment, giving, staff, leadership and facilities.",
+      "of": "8f65fc9f",
+      "at": [
+        "charlotte-catholic:governance.groups[0].entries[10].text"
+      ],
+      "t": "Las siete prioridades de la escuela, desde su identidad católica y la parte académica hasta la inscripción, las donaciones, el personal, el liderazgo y las instalaciones."
+    },
+    {
+      "text": "A $10.5 million campaign to expand and renovate the campus ran until June 30, 2026. The school publishes no endowment total.",
+      "of": "a6966fa8",
+      "at": [
+        "charlotte-catholic:finances.headline"
+      ],
+      "t": "Una campaña de $10.5 millones para ampliar y renovar el campus se realizó hasta el 30 de junio de 2026. La escuela no publica el total de su fondo dotado (endowment)."
+    },
+    {
+      "text": "Grounded in Tradition, Focused on the Future",
+      "of": "929b78f2",
+      "at": [
+        "charlotte-catholic:finances.cells[0].title"
+      ],
+      "t": "Grounded in Tradition, Focused on the Future (Arraigados en la tradición, enfocados en el futuro)"
+    },
+    {
+      "text": "$10.5 million",
+      "of": "3cef558b",
+      "at": [
+        "charlotte-catholic:finances.cells[0].value"
+      ],
+      "t": "$10.5 millones"
+    },
+    {
+      "text": "The school’s capital campaign to expand and renovate its campus, its third in 32 years. It ran until June 30, 2026.",
+      "of": "525d759b",
+      "at": [
+        "charlotte-catholic:finances.cells[0].text"
+      ],
+      "t": "La campaña de capital de la escuela para ampliar y renovar su campus, la tercera en 32 años. Se realizó hasta el 30 de junio de 2026."
+    },
+    {
+      "text": "Raised so far",
+      "of": "f01e7758",
+      "at": [
+        "charlotte-catholic:finances.cells[1].title"
+      ],
+      "t": "Recaudado hasta ahora"
+    },
+    {
+      "text": "Approaching $5 million",
+      "of": "7f735776",
+      "at": [
+        "charlotte-catholic:finances.cells[1].value"
+      ],
+      "t": "Casi $5 millones"
+    },
+    {
+      "text": "Toward the $10.5 million total, from the Advisory Council’s 2025–26 report. The school has posted no final total.",
+      "of": "8d11f029",
+      "at": [
+        "charlotte-catholic:finances.cells[1].text"
+      ],
+      "t": "Hacia el total de $10.5 millones, según el informe 2025–26 del consejo asesor. La escuela no ha publicado un total final."
+    },
+    {
+      "text": "Campaign goal",
+      "of": "ab57ea02",
+      "at": [
+        "charlotte-catholic:finances.cells[2].title"
+      ],
+      "t": "Meta de la campaña"
+    },
+    {
+      "text": "$8.5 million",
+      "of": "73eaed3c",
+      "at": [
+        "charlotte-catholic:finances.cells[2].value"
+      ],
+      "t": "$8.5 millones"
+    },
+    {
+      "text": "A $2 million share of the MACS capital fee brings the total to $10.5 million, from the 2025 capital campaign booklet.",
+      "of": "73b4597a",
+      "at": [
+        "charlotte-catholic:finances.cells[2].text"
+      ],
+      "t": "Una parte de $2 millones de la cuota de capital de MACS eleva el total a $10.5 millones, según el folleto de la campaña de capital de 2025."
+    },
+    {
+      "text": "First phase",
+      "of": "a4bd7c9e",
+      "at": [
+        "charlotte-catholic:finances.cells[3].title"
+      ],
+      "t": "Primera fase"
+    },
+    {
+      "text": "$6.8 million",
+      "of": "8c508c89",
+      "at": [
+        "charlotte-catholic:finances.cells[3].value"
+      ],
+      "t": "$6.8 millones"
+    },
+    {
+      "text": "Turf for the field, a renovated Student Life Center, and renovating a building bought in 2024 for a Computer, Technology and Engineering Innovation Center.",
+      "of": "15ef8811",
+      "at": [
+        "charlotte-catholic:finances.cells[3].text"
+      ],
+      "t": "Césped artificial para el campo, un Student Life Center renovado y la renovación de un edificio comprado en 2024 para un Computer, Technology and Engineering Innovation Center (centro de innovación en computación, tecnología e ingeniería)."
+    },
+    {
+      "text": "Second phase",
+      "of": "a3f222c2",
+      "at": [
+        "charlotte-catholic:finances.cells[4].title"
+      ],
+      "t": "Segunda fase"
+    },
+    {
+      "text": "$3.7 million",
+      "of": "a8263177",
+      "at": [
+        "charlotte-catholic:finances.cells[4].value"
+      ],
+      "t": "$3.7 millones"
+    },
+    {
+      "text": "The estimated cost of a new field house.",
+      "of": "327298e1",
+      "at": [
+        "charlotte-catholic:finances.cells[4].text"
+      ],
+      "t": "El costo estimado de un nuevo pabellón deportivo (field house)."
+    },
+    {
+      "text": "Annual fund",
+      "of": "c30d169d",
+      "at": [
+        "charlotte-catholic:finances.cells[5].title"
+      ],
+      "t": "Fondo anual"
+    },
+    {
+      "text": "Just under $267,000",
+      "of": "84f27142",
+      "at": [
+        "charlotte-catholic:finances.cells[5].value"
+      ],
+      "t": "Poco menos de $267,000"
+    },
+    {
+      "text": "Raised toward a $275,000 goal, from the Advisory Council’s 2025–26 report. The annual fund supports students and teachers in the current year.",
+      "of": "000f527a",
+      "at": [
+        "charlotte-catholic:finances.cells[5].text"
+      ],
+      "t": "Recaudado para una meta de $275,000, según el informe 2025–26 del consejo asesor. El fondo anual apoya a los estudiantes y docentes del año en curso."
+    },
+    {
+      "text": "Gala",
+      "of": "a279c25e",
+      "at": [
+        "charlotte-catholic:finances.cells[6].title"
+      ],
+      "t": "Gala"
+    },
+    {
+      "text": "More than $230,000",
+      "of": "f26baa78",
+      "at": [
+        "charlotte-catholic:finances.cells[6].value"
+      ],
+      "t": "Más de $230,000"
+    },
+    {
+      "text": "Raised at the school’s Gala for annual giving, from the same report.",
+      "of": "28ac7e39",
+      "at": [
+        "charlotte-catholic:finances.cells[6].text"
+      ],
+      "t": "Recaudado en la Gala de la escuela para las donaciones anuales, según el mismo informe."
+    },
+    {
+      "text": "An endowment is money a school invests and draws on each year. The Diocese of Charlotte Foundation manages the school’s endowment funds, and the school publishes no total.",
+      "of": "2e8078d8",
+      "at": [
+        "charlotte-catholic:finances.cells[7].text"
+      ],
+      "t": "Un fondo dotado es dinero que una escuela invierte y del que retira una parte cada año. La Diocese of Charlotte Foundation administra los fondos dotados de la escuela, y la escuela no publica el total."
+    },
+    {
+      "text": "Charlotte Catholic traces its roots to 1887. It took its name in 1955 and moved to its campus on Pineville-Matthews Road in 1995.",
+      "of": "24155a7a",
+      "at": [
+        "charlotte-catholic:history.headline"
+      ],
+      "t": "Los orígenes de Charlotte Catholic se remontan a 1887. Tomó su nombre en 1955 y se trasladó a su campus de Pineville-Matthews Road en 1995."
+    },
+    {
+      "text": "St. Mary’s Seminary",
+      "of": "c1af81f7",
+      "at": [
+        "charlotte-catholic:history.groups[0].entries[0].title"
+      ],
+      "t": "St. Mary’s Seminary"
+    },
+    {
+      "text": "Catholic schooling begins in uptown Charlotte, beside St. Peter’s Catholic Church, led by the Sisters of Mercy. Its growth later led to the O’Donoghue School.",
+      "of": "cb3aa48d",
+      "at": [
+        "charlotte-catholic:history.groups[0].entries[0].text"
+      ],
+      "t": "La educación católica comienza en el centro de Charlotte (uptown), junto a St. Peter’s Catholic Church, a cargo de las Sisters of Mercy (Hermanas de la Misericordia). Su crecimiento dio lugar más tarde a la O’Donoghue School."
+    },
+    {
+      "text": "Charlotte Catholic High School",
+      "of": "4220129a",
+      "at": [
+        "charlotte-catholic:history.groups[0].entries[1].title"
+      ],
+      "t": "Charlotte Catholic High School"
+    },
+    {
+      "text": "Grades 9–12 move to a new campus on Park Road, today Holy Trinity Catholic Middle School. The Sisters of Mercy name it Charlotte Catholic High School.",
+      "of": "8d25f9fd",
+      "at": [
+        "charlotte-catholic:history.groups[0].entries[1].text"
+      ],
+      "t": "Los grados 9–12 se trasladan a un nuevo campus en Park Road, hoy Holy Trinity Catholic Middle School. Las Sisters of Mercy le dan el nombre de Charlotte Catholic High School."
+    },
+    {
+      "text": "Our Lady of Mercy",
+      "of": "b55159d8",
+      "at": [
+        "charlotte-catholic:history.groups[0].entries[2].title"
+      ],
+      "t": "Our Lady of Mercy"
+    },
+    {
+      "text": "An all-girls school opens.",
+      "of": "2f8811de",
+      "at": [
+        "charlotte-catholic:history.groups[0].entries[2].text"
+      ],
+      "t": "Abre una escuela solo para niñas."
+    },
+    {
+      "text": "One school again",
+      "of": "74584ae9",
+      "at": [
+        "charlotte-catholic:history.groups[0].entries[3].title"
+      ],
+      "t": "De nuevo una sola escuela"
+    },
+    {
+      "text": "The boys’ and girls’ schools join again as Charlotte Catholic High School, led by the Sisters of Mercy.",
+      "of": "65457a74",
+      "at": [
+        "charlotte-catholic:history.groups[0].entries[3].text"
+      ],
+      "t": "Las escuelas de varones y de niñas vuelven a unirse como Charlotte Catholic High School, dirigida por las Sisters of Mercy."
+    },
+    {
+      "text": "The CCHS Foundation",
+      "of": "54894114",
+      "at": [
+        "charlotte-catholic:history.groups[0].entries[4].title"
+      ],
+      "t": "CCHS Foundation"
+    },
+    {
+      "text": "Parents and supporters start it at a time when the school might not have stayed open for lack of money.",
+      "of": "cf31086a",
+      "at": [
+        "charlotte-catholic:history.groups[0].entries[4].text"
+      ],
+      "t": "Padres y simpatizantes la crean en un momento en que la escuela podría haber cerrado por falta de dinero."
+    },
+    {
+      "text": "Sister Paulette Williams, RSM",
+      "of": "086bf633",
+      "at": [
+        "charlotte-catholic:history.groups[0].entries[5].title"
+      ],
+      "t": "Sister Paulette Williams, RSM"
+    },
+    {
+      "text": "Principal for 20 years.",
+      "of": "15e34658",
+      "at": [
+        "charlotte-catholic:history.groups[0].entries[5].text"
+      ],
+      "t": "Directora (principal) durante 20 años."
+    },
+    {
+      "text": "The Alumni Association",
+      "of": "f257e751",
+      "at": [
+        "charlotte-catholic:history.groups[0].entries[6].title"
+      ],
+      "t": "Asociación de exalumnos"
+    },
+    {
+      "text": "Since then it has raised more than $300,000 for the school.",
+      "of": "2141f39e",
+      "at": [
+        "charlotte-catholic:history.groups[0].entries[6].text"
+      ],
+      "t": "Desde entonces ha recaudado más de $300,000 para la escuela."
+    },
+    {
+      "text": "MACS",
+      "of": "8b3621c1",
+      "at": [
+        "charlotte-catholic:history.groups[0].entries[7].title"
+      ],
+      "t": "MACS"
+    },
+    {
+      "text": "The Charlotte-area Catholic schools join into one system, the Mecklenburg Area Catholic Schools. A yearly capital fee for each school family begins.",
+      "of": "7bd90bdd",
+      "at": [
+        "charlotte-catholic:history.groups[0].entries[7].text"
+      ],
+      "t": "Las escuelas católicas del área de Charlotte se unen en un solo sistema, Mecklenburg Area Catholic Schools. Comienza una cuota de capital anual para cada familia de la escuela."
+    },
+    {
+      "text": "Building Faith through Education",
+      "of": "af4e96f6",
+      "at": [
+        "charlotte-catholic:history.groups[0].entries[8].title"
+      ],
+      "t": "Building Faith through Education (Construir la fe a través de la educación)"
+    },
+    {
+      "text": "A campaign to help pay for a new high school on Highway 51.",
+      "of": "01e70cfc",
+      "at": [
+        "charlotte-catholic:history.groups[0].entries[8].text"
+      ],
+      "t": "Una campaña para ayudar a pagar una nueva escuela secundaria en Highway 51."
+    },
+    {
+      "text": "Pineville-Matthews Road",
+      "of": "1ef2e437",
+      "at": [
+        "charlotte-catholic:history.groups[0].entries[9].title"
+      ],
+      "t": "Pineville-Matthews Road"
+    },
+    {
+      "text": "The school moves to a new, larger campus on Highway 51.",
+      "of": "59af6a18",
+      "at": [
+        "charlotte-catholic:history.groups[0].entries[9].text"
+      ],
+      "t": "La escuela se traslada a un campus nuevo y más grande en Highway 51."
+    },
+    {
+      "text": "Sixteen classrooms and a chapel",
+      "of": "291ada82",
+      "at": [
+        "charlotte-catholic:history.groups[0].entries[10].title"
+      ],
+      "t": "Dieciséis aulas y una capilla"
+    },
+    {
+      "text": "Added to the campus.",
+      "of": "8e963f84",
+      "at": [
+        "charlotte-catholic:history.groups[0].entries[10].text"
+      ],
+      "t": "Se añaden al campus."
+    },
+    {
+      "text": "A parking deck",
+      "of": "8da8dcad",
+      "at": [
+        "charlotte-catholic:history.groups[0].entries[11].title"
+      ],
+      "t": "Un estacionamiento de varios pisos"
+    },
+    {
+      "text": "Built on campus.",
+      "of": "feac4449",
+      "at": [
+        "charlotte-catholic:history.groups[0].entries[11].text"
+      ],
+      "t": "Se construye en el campus."
+    },
+    {
+      "text": "Stadium improvements",
+      "of": "d37b48cd",
+      "at": [
+        "charlotte-catholic:history.groups[0].entries[12].title"
+      ],
+      "t": "Mejoras en el estadio"
+    },
+    {
+      "text": "The Teacher Impact Fund",
+      "of": "92da4913",
+      "at": [
+        "charlotte-catholic:history.groups[0].entries[13].title"
+      ],
+      "t": "Teacher Impact Fund (fondo para docentes)"
+    },
+    {
+      "text": "Started to help keep and reward teachers.",
+      "of": "96eec1fe",
+      "at": [
+        "charlotte-catholic:history.groups[0].entries[13].text"
+      ],
+      "t": "Se crea para ayudar a retener y recompensar a los docentes."
+    },
+    {
+      "text": "The CCHS Annual Fund",
+      "of": "340ac9ad",
+      "at": [
+        "charlotte-catholic:history.groups[0].entries[14].title"
+      ],
+      "t": "CCHS Annual Fund (fondo anual)"
+    },
+    {
+      "text": "The school begins raising its own annual gifts. All of it stays at the school.",
+      "of": "5311f74a",
+      "at": [
+        "charlotte-catholic:history.groups[0].entries[14].text"
+      ],
+      "t": "La escuela empieza a recaudar sus propias donaciones anuales. Todo lo recaudado se queda en la escuela."
+    },
+    {
+      "text": "MACS Fine Arts Center",
+      "of": "d7c909e4",
+      "at": [
+        "charlotte-catholic:history.groups[0].entries[15].title"
+      ],
+      "t": "MACS Fine Arts Center"
+    },
+    {
+      "text": "Dedicated on the campus, with a 650-seat auditorium.",
+      "of": "3e7a6f1a",
+      "at": [
+        "charlotte-catholic:history.groups[0].entries[15].text"
+      ],
+      "t": "Se inaugura en el campus, con un auditorio de 650 asientos."
+    },
+    {
+      "text": "The Advisory Council",
+      "of": "55e2447c",
+      "at": [
+        "charlotte-catholic:history.groups[0].entries[16].title"
+      ],
+      "t": "Consejo asesor (Advisory Council)"
+    },
+    {
+      "text": "Formed to help school leaders plan.",
+      "of": "1e6f2297",
+      "at": [
+        "charlotte-catholic:history.groups[0].entries[16].text"
+      ],
+      "t": "Se crea para ayudar a los líderes de la escuela a planificar."
+    },
+    {
+      "text": "A building for engineering and technology",
+      "of": "1277b3ed",
+      "at": [
+        "charlotte-catholic:history.groups[0].entries[17].title"
+      ],
+      "t": "Un edificio para ingeniería y tecnología"
+    },
+    {
+      "text": "The school buys a building for its Computer, Technology and Engineering Innovation Center.",
+      "of": "8cc83d4a",
+      "at": [
+        "charlotte-catholic:history.groups[0].entries[17].text"
+      ],
+      "t": "La escuela compra un edificio para su Computer, Technology and Engineering Innovation Center."
+    },
+    {
+      "text": "St. Augustine Scholars Program",
+      "of": "f7a37904",
+      "at": [
+        "charlotte-catholic:history.groups[0].entries[18].title"
+      ],
+      "t": "St. Augustine Scholars Program"
+    },
+    {
+      "text": "A four-year program in faith, great books and the Catholic intellectual tradition begins with its first ninth-grade class.",
+      "of": "6144c386",
+      "at": [
+        "charlotte-catholic:history.groups[0].entries[18].text"
+      ],
+      "t": "Un programa de cuatro años sobre la fe, los grandes libros y la tradición intelectual católica comienza con su primera clase de noveno grado."
+    },
+    {
+      "text": "He becomes the school’s President.",
+      "of": "3f118ebd",
+      "at": [
+        "charlotte-catholic:history.groups[0].entries[19].text"
+      ],
+      "t": "Se convierte en el presidente de la escuela."
+    },
+    {
+      "text": "Campus renovation",
+      "of": "3ef34c05",
+      "at": [
+        "charlotte-catholic:history.groups[0].entries[20].title"
+      ],
+      "t": "Renovación del campus"
+    },
+    {
+      "text": "The former library and media center reopens as the Student Life Center, part of the campaign’s campus work.",
+      "of": "ab2aa6ac",
+      "at": [
+        "charlotte-catholic:history.groups[0].entries[20].text"
+      ],
+      "t": "La antigua biblioteca y centro de medios reabre como el Student Life Center, como parte de las obras de la campaña en el campus."
     },
     {
       "text": "the school’s average; it publishes no class size",
@@ -2947,14 +3863,6 @@
         "charlotte-country-day:size.cells[2].text"
       ],
       "t": "La escuela no da una cifra para los grados JK–8."
-    },
-    {
-      "text": "Students per faculty member",
-      "of": "11c32160",
-      "at": [
-        "charlotte-country-day:size.cells[3].title"
-      ],
-      "t": "Estudiantes por docente"
     },
     {
       "text": "The school’s “Average student/faculty ratio.” It does not say which staff count as faculty, so this is not the same as class size.",
@@ -3070,14 +3978,6 @@
         "charlotte-country-day:faculty.headline"
       ],
       "t": "Country Day tiene 350 docentes y empleados a tiempo completo. En Upper School, el 82% de los docentes tiene un posgrado. La escuela no publica esa cifra para Lower School ni Middle School, ni cuánto tiempo se quedan los docentes."
-    },
-    {
-      "text": "Faculty and staff",
-      "of": "c7978ad0",
-      "at": [
-        "charlotte-country-day:faculty.cells[0].title"
-      ],
-      "t": "Docentes y personal"
     },
     {
       "text": "“full-time faculty and staff.” The school does not give a separate count of teachers for the whole school.",
@@ -4005,15 +4905,6 @@
       "t": "La escuela no dice cuántos docentes tiene en todos los grados."
     },
     {
-      "text": "The school does not give average tenure or years of experience.",
-      "of": "fa4c0083",
-      "at": [
-        "cannon:faculty.cells[4].text",
-        "davidson-day:faculty.cells[3].text"
-      ],
-      "t": "La escuela no da la permanencia promedio de los docentes ni sus años de experiencia."
-    },
-    {
       "text": "Funds for teachers.",
       "of": "918c7bab",
       "at": [
@@ -4125,14 +5016,6 @@
         "cannon:governance.groups[0].entries[7].text"
       ],
       "t": "“Cannon School cultiva las relaciones que están en el centro del aprendizaje e involucra a quien aprende en un camino de crecimiento”."
-    },
-    {
-      "text": "The school’s vision",
-      "of": "abc9d818",
-      "at": [
-        "cannon:governance.groups[0].entries[8].title"
-      ],
-      "t": "La visión de la escuela"
     },
     {
       "text": "“Cannon School envisions a world of wholehearted and adaptive contributors.”",

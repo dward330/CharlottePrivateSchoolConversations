@@ -11,6 +11,7 @@
         "providence-day:stats[0].label",
         "charlotte-latin:stats[0].label",
         "charlotte-christian:stats[0].label",
+        "charlotte-catholic:stats[0].label",
         "charlotte-country-day:stats[0].label",
         "cannon:stats[0].label",
         "davidson-day:stats[0].label"
@@ -67,6 +68,7 @@
       "at": [
         "providence-day:stats[3].label",
         "charlotte-latin:stats[3].label",
+        "charlotte-catholic:stats[2].label",
         "cannon:stats[2].label"
       ],
       "t": "पूर्व छात्र"
@@ -94,6 +96,7 @@
         "providence-day:size.cells[0].title",
         "charlotte-latin:size.cells[0].title",
         "charlotte-christian:size.cells[0].title",
+        "charlotte-catholic:size.cells[0].title",
         "charlotte-country-day:size.cells[0].title",
         "cannon:size.cells[0].title",
         "davidson-day:size.cells[0].title"
@@ -221,6 +224,7 @@
         "providence-day:size.cells[7].title",
         "charlotte-latin:size.cells[5].title",
         "charlotte-christian:size.cells[6].title",
+        "charlotte-catholic:size.cells[4].title",
         "cannon:size.cells[5].title",
         "davidson-day:size.cells[6].title"
       ],
@@ -311,6 +315,7 @@
       "at": [
         "providence-day:size.cells[11].title",
         "charlotte-latin:size.cells[7].title",
+        "charlotte-catholic:size.cells[7].title",
         "charlotte-country-day:size.cells[10].title",
         "cannon:size.cells[10].title",
         "davidson-day:size.cells[10].title"
@@ -331,6 +336,7 @@
       "at": [
         "providence-day:size.cells[12].title",
         "charlotte-latin:size.cells[8].title",
+        "charlotte-catholic:size.cells[8].title",
         "cannon:size.cells[11].title"
       ],
       "t": "पूर्व छात्र"
@@ -494,6 +500,7 @@
         "providence-day:faculty.cells[8].title",
         "charlotte-latin:faculty.cells[5].title",
         "charlotte-christian:faculty.cells[3].title",
+        "charlotte-catholic:faculty.cells[3].title",
         "charlotte-country-day:faculty.cells[6].title",
         "cannon:faculty.cells[4].title",
         "davidson-day:faculty.cells[3].title"
@@ -683,6 +690,7 @@
         "providence-day:governance.groups[0].entries[8].title",
         "charlotte-latin:governance.groups[0].entries[4].title",
         "charlotte-christian:governance.groups[0].entries[8].title",
+        "charlotte-catholic:governance.groups[0].entries[8].title",
         "charlotte-country-day:governance.groups[0].entries[6].title",
         "cannon:governance.groups[0].entries[7].title",
         "davidson-day:governance.groups[0].entries[8].title"
@@ -728,6 +736,7 @@
         "providence-day:finances.cells[0].title",
         "charlotte-latin:finances.cells[4].title",
         "charlotte-christian:finances.cells[0].title",
+        "charlotte-catholic:finances.cells[7].title",
         "charlotte-country-day:finances.cells[0].title",
         "cannon:finances.cells[0].title",
         "davidson-day:finances.cells[0].title"
@@ -1190,6 +1199,7 @@
       "of": "5c99d281",
       "at": [
         "charlotte-latin:size.cells[4].title",
+        "charlotte-catholic:size.cells[2].title",
         "charlotte-country-day:size.cells[5].title",
         "cannon:size.cells[4].title",
         "davidson-day:size.cells[4].title"
@@ -1234,6 +1244,7 @@
       "of": "807be422",
       "at": [
         "charlotte-latin:size.cells[7].text",
+        "charlotte-catholic:size.cells[7].text",
         "cannon:size.cells[10].text",
         "davidson-day:size.cells[10].text"
       ],
@@ -2162,6 +2173,7 @@
       "of": "02e37232",
       "at": [
         "charlotte-christian:faculty.cells[1].title",
+        "charlotte-catholic:faculty.cells[2].title",
         "cannon:faculty.cells[3].title",
         "davidson-day:faculty.cells[1].title"
       ],
@@ -2180,6 +2192,7 @@
       "of": "8779483a",
       "at": [
         "charlotte-christian:faculty.cells[2].title",
+        "charlotte-catholic:faculty.cells[1].title",
         "cannon:faculty.cells[0].title",
         "davidson-day:faculty.cells[2].title"
       ],
@@ -2868,12 +2881,915 @@
       "t": "Master Campus Plan की आख़िरी इमारत जनवरी 2027 में खुलने वाली है, जिसमें स्कूल के सभी आयोजनों और चैपल के लिए एक जिम होगा।"
     },
     {
+      "text": "grades 9–12, from the school’s 2025 campaign booklet",
+      "of": "f7256d3c",
+      "at": [
+        "charlotte-catholic:stats[0].note"
+      ],
+      "t": "कक्षा 9–12, स्कूल की 2025 की अभियान पुस्तिका से"
+    },
+    {
       "text": "students per faculty member",
       "of": "3ab68ac0",
       "at": [
+        "charlotte-catholic:stats[1].label",
         "charlotte-country-day:stats[1].label"
       ],
       "t": "हर शिक्षक पर छात्र"
+    },
+    {
+      "text": "from the same 2025 campaign booklet",
+      "of": "2f66a871",
+      "at": [
+        "charlotte-catholic:stats[1].note"
+      ],
+      "t": "उसी 2025 की अभियान पुस्तिका से"
+    },
+    {
+      "text": "the school’s graduates",
+      "of": "c8c8ef22",
+      "at": [
+        "charlotte-catholic:stats[2].note"
+      ],
+      "t": "स्कूल के स्नातक"
+    },
+    {
+      "text": "year its roots began",
+      "of": "19719036",
+      "at": [
+        "charlotte-catholic:stats[3].label"
+      ],
+      "t": "जिस साल इसकी नींव पड़ी"
+    },
+    {
+      "text": "named Charlotte Catholic High School in 1955",
+      "of": "3fd5cd98",
+      "at": [
+        "charlotte-catholic:stats[3].note"
+      ],
+      "t": "1955 में Charlotte Catholic High School नाम मिला"
+    },
+    {
+      "text": "Charlotte Catholic is a Catholic high school for grades 9–12. Its 2025 capital campaign booklet counts 1270 students and 14 students per faculty member.",
+      "of": "6ee8c86a",
+      "at": [
+        "charlotte-catholic:size.headline"
+      ],
+      "t": "Charlotte Catholic, कक्षा 9–12 के लिए एक कैथोलिक हाई स्कूल है। इसकी 2025 की पूँजी अभियान पुस्तिका में 1270 छात्र और हर शिक्षक पर 14 छात्र गिने गए हैं।"
+    },
+    {
+      "text": "Students in grades 9–12, from the school’s 2025 capital campaign booklet.",
+      "of": "b9bbc519",
+      "at": [
+        "charlotte-catholic:size.cells[0].text"
+      ],
+      "t": "कक्षा 9–12 के छात्र, स्कूल की 2025 की पूँजी अभियान पुस्तिका से।"
+    },
+    {
+      "text": "Students per faculty member",
+      "of": "11c32160",
+      "at": [
+        "charlotte-catholic:size.cells[1].title",
+        "charlotte-country-day:size.cells[3].title"
+      ],
+      "t": "हर शिक्षक पर छात्र"
+    },
+    {
+      "text": "From the same 2025 booklet. This is not the same as class size.",
+      "of": "d3708b10",
+      "at": [
+        "charlotte-catholic:size.cells[1].text"
+      ],
+      "t": "उसी 2025 की पुस्तिका से। यह कक्षा के आकार जैसा नहीं है।"
+    },
+    {
+      "text": "The school does not publish its class sizes.",
+      "of": "91a00f2f",
+      "at": [
+        "charlotte-catholic:size.cells[2].text"
+      ],
+      "t": "स्कूल अपनी कक्षाओं का आकार प्रकाशित नहीं करता।"
+    },
+    {
+      "text": "Seniors",
+      "of": "81c35572",
+      "at": [
+        "charlotte-catholic:size.cells[3].title"
+      ],
+      "t": "सीनियर छात्र"
+    },
+    {
+      "text": "Students in the Class of 2027, from the school’s 2026–27 profile.",
+      "of": "e39eefe7",
+      "at": [
+        "charlotte-catholic:size.cells[3].text"
+      ],
+      "t": "2027 में स्नातक होने वाले बैच के छात्र, स्कूल के 2026–27 profile से।"
+    },
+    {
+      "text": "A Catholic high school in the Mecklenburg Area Catholic Schools (MACS) system of the Diocese of Charlotte.",
+      "of": "fe40373c",
+      "at": [
+        "charlotte-catholic:size.cells[4].text"
+      ],
+      "t": "Diocese of Charlotte की Mecklenburg Area Catholic Schools (MACS) प्रणाली का एक कैथोलिक हाई स्कूल।"
+    },
+    {
+      "text": "On this campus since",
+      "of": "44a8ed5f",
+      "at": [
+        "charlotte-catholic:size.cells[5].title"
+      ],
+      "t": "इस कैंपस पर आने का साल"
+    },
+    {
+      "text": "At 7702 Pineville-Matthews Road (Highway 51) in Charlotte.",
+      "of": "97f58ead",
+      "at": [
+        "charlotte-catholic:size.cells[5].text"
+      ],
+      "t": "Charlotte में 7702 Pineville-Matthews Road (Highway 51) पर।"
+    },
+    {
+      "text": "A laptop for every student",
+      "of": "faf4cf4f",
+      "at": [
+        "charlotte-catholic:size.cells[6].title"
+      ],
+      "t": "हर छात्र के लिए एक लैपटॉप"
+    },
+    {
+      "text": "Each student gets a school MacBook Air for daily work.",
+      "of": "5b6a61c0",
+      "at": [
+        "charlotte-catholic:size.cells[6].text"
+      ],
+      "t": "हर छात्र को रोज़ के काम के लिए स्कूल का एक MacBook Air मिलता है।"
+    },
+    {
+      "text": "The school says it has more than 10,000 graduates.",
+      "of": "32548e22",
+      "at": [
+        "charlotte-catholic:size.cells[8].text"
+      ],
+      "t": "स्कूल के अनुसार उसके 10,000 से ज़्यादा स्नातक हैं।"
+    },
+    {
+      "text": "The school counts 142 faculty and staff, and 64% of its faculty hold an advanced degree, from its 2025 capital campaign booklet.",
+      "of": "ec919222",
+      "at": [
+        "charlotte-catholic:faculty.headline"
+      ],
+      "t": "स्कूल की 2025 की पूँजी अभियान पुस्तिका के अनुसार, स्कूल में 142 शिक्षक और कर्मचारी हैं, और 64% शिक्षकों के पास उच्च डिग्री है।"
+    },
+    {
+      "text": "Faculty and staff",
+      "of": "c7978ad0",
+      "at": [
+        "charlotte-catholic:faculty.cells[0].title",
+        "charlotte-country-day:faculty.cells[0].title"
+      ],
+      "t": "शिक्षक और कर्मचारी"
+    },
+    {
+      "text": "Teachers and staff together, from the school’s 2025 capital campaign booklet.",
+      "of": "eb68f717",
+      "at": [
+        "charlotte-catholic:faculty.cells[0].text"
+      ],
+      "t": "शिक्षक और कर्मचारी मिलाकर, स्कूल की 2025 की पूँजी अभियान पुस्तिका से।"
+    },
+    {
+      "text": "Share of faculty with an advanced degree, from the same booklet.",
+      "of": "0ad9ee61",
+      "at": [
+        "charlotte-catholic:faculty.cells[1].text"
+      ],
+      "t": "उच्च डिग्री वाले शिक्षकों का हिस्सा, उसी पुस्तिका से।"
+    },
+    {
+      "text": "The school does not say how many of its staff teach.",
+      "of": "a1c2ba06",
+      "at": [
+        "charlotte-catholic:faculty.cells[2].text"
+      ],
+      "t": "स्कूल यह नहीं बताता कि उसके कितने कर्मचारी पढ़ाते हैं।"
+    },
+    {
+      "text": "The school does not give average tenure or years of experience.",
+      "of": "fa4c0083",
+      "at": [
+        "charlotte-catholic:faculty.cells[3].text",
+        "cannon:faculty.cells[4].text",
+        "davidson-day:faculty.cells[3].text"
+      ],
+      "t": "स्कूल शिक्षकों का औसत कार्यकाल या अनुभव के साल नहीं बताता।"
+    },
+    {
+      "text": "Support for new teachers.",
+      "of": "3488ac2e",
+      "at": [
+        "charlotte-catholic:faculty.note.strong"
+      ],
+      "t": "नए शिक्षकों के लिए सहायता।"
+    },
+    {
+      "text": "The school has set up a mentor program for new teachers.",
+      "of": "b3861159",
+      "at": [
+        "charlotte-catholic:faculty.note.text"
+      ],
+      "t": "स्कूल ने नए शिक्षकों के लिए एक मेंटरिंग (मार्गदर्शन) कार्यक्रम शुरू किया है।"
+    },
+    {
+      "text": "Lumen Accreditation, from The Catholic University of America, accredits the school. A president and a principal lead it, within the Mecklenburg Area Catholic Schools system.",
+      "of": "38d41a7b",
+      "at": [
+        "charlotte-catholic:governance.headline"
+      ],
+      "t": "The Catholic University of America की Lumen Accreditation स्कूल को मान्यता देती है। Mecklenburg Area Catholic Schools प्रणाली के भीतर, एक अध्यक्ष (President) और एक प्रिंसिपल (Principal) इसका नेतृत्व करते हैं।"
+    },
+    {
+      "text": "Lumen Accreditation",
+      "of": "de8a037c",
+      "at": [
+        "charlotte-catholic:governance.groups[0].entries[0].title"
+      ],
+      "t": "Lumen Accreditation"
+    },
+    {
+      "text": "From The Catholic University of America. The school shows its seal on every page of its website and calls itself “fully accredited.”",
+      "of": "1dc63aad",
+      "at": [
+        "charlotte-catholic:governance.groups[0].entries[0].text"
+      ],
+      "t": "The Catholic University of America से। स्कूल अपनी वेबसाइट के हर पेज पर इसकी मुहर दिखाता है और ख़ुद को “पूरी तरह मान्यता प्राप्त” कहता है।"
+    },
+    {
+      "text": "Michael Seeley, President",
+      "of": "be1e84b3",
+      "at": [
+        "charlotte-catholic:governance.groups[0].entries[1].title",
+        "charlotte-catholic:history.groups[0].entries[19].title"
+      ],
+      "t": "Michael Seeley, अध्यक्ष (President)"
+    },
+    {
+      "text": "President since 2026. He led the Lafayette Catholic School System in Indiana and held leadership roles at the University of Notre Dame, Phillips Exeter Academy and Culver Academies.",
+      "of": "0b47d40e",
+      "at": [
+        "charlotte-catholic:governance.groups[0].entries[1].text"
+      ],
+      "t": "2026 से अध्यक्ष। वे Indiana में Lafayette Catholic School System का नेतृत्व कर चुके हैं, और University of Notre Dame, Phillips Exeter Academy और Culver Academies में नेतृत्व के पदों पर रहे हैं।"
+    },
+    {
+      "text": "Kurt Telford, Principal",
+      "of": "5f4129eb",
+      "at": [
+        "charlotte-catholic:governance.groups[0].entries[2].title"
+      ],
+      "t": "Kurt Telford, प्रिंसिपल (Principal)"
+    },
+    {
+      "text": "An administrator at the school since 2014, and a school principal since 1993.",
+      "of": "d018169c",
+      "at": [
+        "charlotte-catholic:governance.groups[0].entries[2].text"
+      ],
+      "t": "2014 से स्कूल में प्रशासक, और 1993 से स्कूल प्रिंसिपल।"
+    },
+    {
+      "text": "Assistant principals and deans",
+      "of": "931dc25e",
+      "at": [
+        "charlotte-catholic:governance.groups[0].entries[3].title"
+      ],
+      "t": "सहायक प्रिंसिपल और डीन"
+    },
+    {
+      "text": "Dr. Alicia Reid and Steven Knight are assistant principals. Sarah Danser and Gary Hoilett are deans of students.",
+      "of": "a100f505",
+      "at": [
+        "charlotte-catholic:governance.groups[0].entries[3].text"
+      ],
+      "t": "Dr. Alicia Reid और Steven Knight सहायक प्रिंसिपल (assistant principals) हैं। Sarah Danser और Gary Hoilett छात्रों के डीन (deans of students) हैं।"
+    },
+    {
+      "text": "Leadership team",
+      "of": "336fceeb",
+      "at": [
+        "charlotte-catholic:governance.groups[0].entries[4].title"
+      ],
+      "t": "नेतृत्व टीम"
+    },
+    {
+      "text": "Rev. Chukwunonso Nnebe-Agumadu, Chaplain · Sally McArdle, Director of Advancement · Kevin Christmas, Athletic Director · Stephanie Hogg, Director of Business Operations · Beth Acitelli, Director of Information Technology.",
+      "of": "7fad91c8",
+      "at": [
+        "charlotte-catholic:governance.groups[0].entries[4].text"
+      ],
+      "t": "Rev. Chukwunonso Nnebe-Agumadu, पादरी (Chaplain) · Sally McArdle, उन्नति निदेशक (Director of Advancement) · Kevin Christmas, खेल निदेशक (Athletic Director) · Stephanie Hogg, व्यवसाय संचालन निदेशक (Director of Business Operations) · Beth Acitelli, सूचना प्रौद्योगिकी निदेशक (Director of Information Technology)।"
+    },
+    {
+      "text": "Advisory Council",
+      "of": "f598dcc1",
+      "at": [
+        "charlotte-catholic:governance.groups[0].entries[5].title"
+      ],
+      "t": "सलाहकार परिषद (Advisory Council)"
+    },
+    {
+      "text": "Formed in 2022–23, a volunteer group that helps school leaders plan and reach their goals. The principal appointed its current members, with the approval of the diocese’s Catholic Schools Office. In 2025–26 it had two chairs, 13 members and six committees.",
+      "of": "7a33a395",
+      "at": [
+        "charlotte-catholic:governance.groups[0].entries[5].text"
+      ],
+      "t": "2022–23 में बना एक स्वयंसेवी समूह, जो स्कूल के नेतृत्व को योजना बनाने और अपने लक्ष्य पाने में मदद करता है। इसके मौजूदा सदस्यों को प्रिंसिपल ने नियुक्त किया, धर्मप्रांत (diocese) के Catholic Schools Office की मंज़ूरी से। 2025–26 में इसके दो अध्यक्ष, 13 सदस्य और छह समितियाँ थीं।"
+    },
+    {
+      "text": "Mecklenburg Area Catholic Schools",
+      "of": "450ce4bb",
+      "at": [
+        "charlotte-catholic:governance.groups[0].entries[6].title"
+      ],
+      "t": "Mecklenburg Area Catholic Schools"
+    },
+    {
+      "text": "Charlotte Catholic is one of nine MACS schools. The Superintendent of Catholic Schools leads MACS, and the MACS office handles admissions.",
+      "of": "a04aa1c4",
+      "at": [
+        "charlotte-catholic:governance.groups[0].entries[6].text"
+      ],
+      "t": "Charlotte Catholic, MACS के नौ स्कूलों में से एक है। MACS का नेतृत्व कैथोलिक स्कूलों के अधीक्षक (Superintendent of Catholic Schools) करते हैं, और दाख़िले MACS का कार्यालय सँभालता है।"
+    },
+    {
+      "text": "CCHS Foundation",
+      "of": "4ab1ccef",
+      "at": [
+        "charlotte-catholic:governance.groups[0].entries[7].title"
+      ],
+      "t": "CCHS Foundation"
+    },
+    {
+      "text": "A nonprofit started by parents and supporters in 1974, separate from the annual fund. It oversees long-term gifts for tuition aid, scholarships and teachers.",
+      "of": "f76b2d65",
+      "at": [
+        "charlotte-catholic:governance.groups[0].entries[7].text"
+      ],
+      "t": "1974 में अभिभावकों और समर्थकों द्वारा शुरू की गई एक गैर-लाभकारी संस्था, जो वार्षिक कोष से अलग है। यह ट्यूशन सहायता, छात्रवृत्तियों और शिक्षकों के लिए लंबी अवधि के दानों की देखरेख करती है।"
+    },
+    {
+      "text": "“Grounded in community, Charlotte Catholic High School forms virtuous servant leaders, united in Christ, through a Catholic education of the mind, body, and soul.”",
+      "of": "757d2108",
+      "at": [
+        "charlotte-catholic:governance.groups[0].entries[8].text"
+      ],
+      "t": "“समुदाय में जड़ें जमाए हुए, Charlotte Catholic High School मन, शरीर और आत्मा की कैथोलिक शिक्षा के ज़रिए, मसीह में एकजुट, सद्गुणी सेवक-नेता तैयार करता है।”"
+    },
+    {
+      "text": "The school’s vision",
+      "of": "abc9d818",
+      "at": [
+        "charlotte-catholic:governance.groups[0].entries[9].title",
+        "cannon:governance.groups[0].entries[8].title"
+      ],
+      "t": "स्कूल का विज़न"
+    },
+    {
+      "text": "“Charlotte Catholic High School will be recognized for its tradition of Christ-centered academic excellence and holistic approach to supporting students along their journey to adulthood; creating generations of alumni who uphold faith, lead with conviction, and serve the Church and greater community with charity.”",
+      "of": "9b7995e7",
+      "at": [
+        "charlotte-catholic:governance.groups[0].entries[9].text"
+      ],
+      "t": "“Charlotte Catholic High School मसीह-केंद्रित शैक्षणिक उत्कृष्टता की अपनी परंपरा के लिए, और वयस्कता की ओर उनकी यात्रा में छात्रों का साथ देने के अपने समग्र दृष्टिकोण के लिए जाना जाएगा; और पूर्व छात्रों की ऐसी पीढ़ियाँ तैयार करेगा जो आस्था को थामे रखें, दृढ़ विश्वास के साथ नेतृत्व करें, और प्रेम-भाव से चर्च और व्यापक समुदाय की सेवा करें।”"
+    },
+    {
+      "text": "Strategic Framework",
+      "of": "68ee3c01",
+      "at": [
+        "charlotte-catholic:governance.groups[0].entries[10].title"
+      ],
+      "t": "Strategic Framework (रणनीतिक ढाँचा)"
+    },
+    {
+      "text": "The school’s seven priorities, from its Catholic identity and academics to enrollment, giving, staff, leadership and facilities.",
+      "of": "8f65fc9f",
+      "at": [
+        "charlotte-catholic:governance.groups[0].entries[10].text"
+      ],
+      "t": "स्कूल की सात प्राथमिकताएँ, उसकी कैथोलिक पहचान और पढ़ाई से लेकर नामांकन, दान, कर्मचारियों, नेतृत्व और सुविधाओं तक।"
+    },
+    {
+      "text": "A $10.5 million campaign to expand and renovate the campus ran until June 30, 2026. The school publishes no endowment total.",
+      "of": "a6966fa8",
+      "at": [
+        "charlotte-catholic:finances.headline"
+      ],
+      "t": "कैंपस के विस्तार और नवीनीकरण के लिए $10.5 मिलियन का एक अभियान 30 जून 2026 तक चला। स्कूल एंडोमेंट की कुल राशि प्रकाशित नहीं करता।"
+    },
+    {
+      "text": "Grounded in Tradition, Focused on the Future",
+      "of": "929b78f2",
+      "at": [
+        "charlotte-catholic:finances.cells[0].title"
+      ],
+      "t": "Grounded in Tradition, Focused on the Future (परंपरा में जड़ें, भविष्य पर नज़र)"
+    },
+    {
+      "text": "$10.5 million",
+      "of": "3cef558b",
+      "at": [
+        "charlotte-catholic:finances.cells[0].value"
+      ],
+      "t": "$10.5 मिलियन"
+    },
+    {
+      "text": "The school’s capital campaign to expand and renovate its campus, its third in 32 years. It ran until June 30, 2026.",
+      "of": "525d759b",
+      "at": [
+        "charlotte-catholic:finances.cells[0].text"
+      ],
+      "t": "कैंपस के विस्तार और नवीनीकरण के लिए स्कूल का पूँजी अभियान, 32 साल में उसका तीसरा। यह 30 जून 2026 तक चला।"
+    },
+    {
+      "text": "Raised so far",
+      "of": "f01e7758",
+      "at": [
+        "charlotte-catholic:finances.cells[1].title"
+      ],
+      "t": "अब तक जुटाई गई राशि"
+    },
+    {
+      "text": "Approaching $5 million",
+      "of": "7f735776",
+      "at": [
+        "charlotte-catholic:finances.cells[1].value"
+      ],
+      "t": "$5 मिलियन के क़रीब"
+    },
+    {
+      "text": "Toward the $10.5 million total, from the Advisory Council’s 2025–26 report. The school has posted no final total.",
+      "of": "8d11f029",
+      "at": [
+        "charlotte-catholic:finances.cells[1].text"
+      ],
+      "t": "कुल $10.5 मिलियन की ओर, Advisory Council (सलाहकार परिषद) की 2025–26 की रिपोर्ट से। स्कूल ने कोई अंतिम कुल राशि प्रकाशित नहीं की है।"
+    },
+    {
+      "text": "Campaign goal",
+      "of": "ab57ea02",
+      "at": [
+        "charlotte-catholic:finances.cells[2].title"
+      ],
+      "t": "अभियान का लक्ष्य"
+    },
+    {
+      "text": "$8.5 million",
+      "of": "73eaed3c",
+      "at": [
+        "charlotte-catholic:finances.cells[2].value"
+      ],
+      "t": "$8.5 मिलियन"
+    },
+    {
+      "text": "A $2 million share of the MACS capital fee brings the total to $10.5 million, from the 2025 capital campaign booklet.",
+      "of": "73b4597a",
+      "at": [
+        "charlotte-catholic:finances.cells[2].text"
+      ],
+      "t": "MACS पूँजी शुल्क से मिलने वाला $2 मिलियन का हिस्सा कुल राशि को $10.5 मिलियन तक पहुँचाता है, 2025 की पूँजी अभियान पुस्तिका से।"
+    },
+    {
+      "text": "First phase",
+      "of": "a4bd7c9e",
+      "at": [
+        "charlotte-catholic:finances.cells[3].title"
+      ],
+      "t": "पहला चरण"
+    },
+    {
+      "text": "$6.8 million",
+      "of": "8c508c89",
+      "at": [
+        "charlotte-catholic:finances.cells[3].value"
+      ],
+      "t": "$6.8 मिलियन"
+    },
+    {
+      "text": "Turf for the field, a renovated Student Life Center, and renovating a building bought in 2024 for a Computer, Technology and Engineering Innovation Center.",
+      "of": "15ef8811",
+      "at": [
+        "charlotte-catholic:finances.cells[3].text"
+      ],
+      "t": "मैदान के लिए टर्फ़, नवीनीकृत Student Life Center, और 2024 में ख़रीदी गई एक इमारत का नवीनीकरण, ताकि उसमें Computer, Technology and Engineering Innovation Center बने।"
+    },
+    {
+      "text": "Second phase",
+      "of": "a3f222c2",
+      "at": [
+        "charlotte-catholic:finances.cells[4].title"
+      ],
+      "t": "दूसरा चरण"
+    },
+    {
+      "text": "$3.7 million",
+      "of": "a8263177",
+      "at": [
+        "charlotte-catholic:finances.cells[4].value"
+      ],
+      "t": "$3.7 मिलियन"
+    },
+    {
+      "text": "The estimated cost of a new field house.",
+      "of": "327298e1",
+      "at": [
+        "charlotte-catholic:finances.cells[4].text"
+      ],
+      "t": "एक नए field house (इनडोर खेल भवन) की अनुमानित लागत।"
+    },
+    {
+      "text": "Annual fund",
+      "of": "c30d169d",
+      "at": [
+        "charlotte-catholic:finances.cells[5].title"
+      ],
+      "t": "वार्षिक कोष"
+    },
+    {
+      "text": "Just under $267,000",
+      "of": "84f27142",
+      "at": [
+        "charlotte-catholic:finances.cells[5].value"
+      ],
+      "t": "$267,000 से थोड़ा कम"
+    },
+    {
+      "text": "Raised toward a $275,000 goal, from the Advisory Council’s 2025–26 report. The annual fund supports students and teachers in the current year.",
+      "of": "000f527a",
+      "at": [
+        "charlotte-catholic:finances.cells[5].text"
+      ],
+      "t": "$275,000 के लक्ष्य की ओर जुटाई गई राशि, Advisory Council (सलाहकार परिषद) की 2025–26 की रिपोर्ट से। वार्षिक कोष मौजूदा साल में छात्रों और शिक्षकों की मदद करता है।"
+    },
+    {
+      "text": "Gala",
+      "of": "a279c25e",
+      "at": [
+        "charlotte-catholic:finances.cells[6].title"
+      ],
+      "t": "गाला (Gala)"
+    },
+    {
+      "text": "More than $230,000",
+      "of": "f26baa78",
+      "at": [
+        "charlotte-catholic:finances.cells[6].value"
+      ],
+      "t": "$230,000 से ज़्यादा"
+    },
+    {
+      "text": "Raised at the school’s Gala for annual giving, from the same report.",
+      "of": "28ac7e39",
+      "at": [
+        "charlotte-catholic:finances.cells[6].text"
+      ],
+      "t": "सालाना दान के लिए स्कूल के Gala (गाला) में जुटाई गई राशि, उसी रिपोर्ट से।"
+    },
+    {
+      "text": "An endowment is money a school invests and draws on each year. The Diocese of Charlotte Foundation manages the school’s endowment funds, and the school publishes no total.",
+      "of": "2e8078d8",
+      "at": [
+        "charlotte-catholic:finances.cells[7].text"
+      ],
+      "t": "एंडोमेंट वह पैसा है जिसे स्कूल निवेश करता है और जिसमें से हर साल ख़र्च के लिए राशि निकालता है। Diocese of Charlotte Foundation स्कूल के एंडोमेंट कोषों का प्रबंधन करती है, और स्कूल कुल राशि प्रकाशित नहीं करता।"
+    },
+    {
+      "text": "Charlotte Catholic traces its roots to 1887. It took its name in 1955 and moved to its campus on Pineville-Matthews Road in 1995.",
+      "of": "24155a7a",
+      "at": [
+        "charlotte-catholic:history.headline"
+      ],
+      "t": "Charlotte Catholic की जड़ें 1887 तक जाती हैं। इसे 1955 में यह नाम मिला, और 1995 में यह Pineville-Matthews Road के कैंपस पर आया।"
+    },
+    {
+      "text": "St. Mary’s Seminary",
+      "of": "c1af81f7",
+      "at": [
+        "charlotte-catholic:history.groups[0].entries[0].title"
+      ],
+      "t": "St. Mary’s Seminary"
+    },
+    {
+      "text": "Catholic schooling begins in uptown Charlotte, beside St. Peter’s Catholic Church, led by the Sisters of Mercy. Its growth later led to the O’Donoghue School.",
+      "of": "cb3aa48d",
+      "at": [
+        "charlotte-catholic:history.groups[0].entries[0].text"
+      ],
+      "t": "Charlotte के अपटाउन (शहर के केंद्र) में, St. Peter’s Catholic Church के पास, Sisters of Mercy के नेतृत्व में कैथोलिक स्कूली शिक्षा शुरू होती है। आगे चलकर इसके विकास से O’Donoghue School बना।"
+    },
+    {
+      "text": "Charlotte Catholic High School",
+      "of": "4220129a",
+      "at": [
+        "charlotte-catholic:history.groups[0].entries[1].title"
+      ],
+      "t": "Charlotte Catholic High School"
+    },
+    {
+      "text": "Grades 9–12 move to a new campus on Park Road, today Holy Trinity Catholic Middle School. The Sisters of Mercy name it Charlotte Catholic High School.",
+      "of": "8d25f9fd",
+      "at": [
+        "charlotte-catholic:history.groups[0].entries[1].text"
+      ],
+      "t": "कक्षा 9–12, Park Road पर एक नए कैंपस में जाती हैं, जहाँ आज Holy Trinity Catholic Middle School है। Sisters of Mercy इसे Charlotte Catholic High School नाम देती हैं।"
+    },
+    {
+      "text": "Our Lady of Mercy",
+      "of": "b55159d8",
+      "at": [
+        "charlotte-catholic:history.groups[0].entries[2].title"
+      ],
+      "t": "Our Lady of Mercy"
+    },
+    {
+      "text": "An all-girls school opens.",
+      "of": "2f8811de",
+      "at": [
+        "charlotte-catholic:history.groups[0].entries[2].text"
+      ],
+      "t": "लड़कियों का एक स्कूल खुलता है।"
+    },
+    {
+      "text": "One school again",
+      "of": "74584ae9",
+      "at": [
+        "charlotte-catholic:history.groups[0].entries[3].title"
+      ],
+      "t": "फिर से एक स्कूल"
+    },
+    {
+      "text": "The boys’ and girls’ schools join again as Charlotte Catholic High School, led by the Sisters of Mercy.",
+      "of": "65457a74",
+      "at": [
+        "charlotte-catholic:history.groups[0].entries[3].text"
+      ],
+      "t": "लड़कों और लड़कियों के स्कूल फिर से जुड़कर Charlotte Catholic High School बनते हैं, Sisters of Mercy के नेतृत्व में।"
+    },
+    {
+      "text": "The CCHS Foundation",
+      "of": "54894114",
+      "at": [
+        "charlotte-catholic:history.groups[0].entries[4].title"
+      ],
+      "t": "CCHS Foundation"
+    },
+    {
+      "text": "Parents and supporters start it at a time when the school might not have stayed open for lack of money.",
+      "of": "cf31086a",
+      "at": [
+        "charlotte-catholic:history.groups[0].entries[4].text"
+      ],
+      "t": "अभिभावक और समर्थक इसे ऐसे समय शुरू करते हैं, जब पैसे की कमी से स्कूल के बंद हो जाने का ख़तरा था।"
+    },
+    {
+      "text": "Sister Paulette Williams, RSM",
+      "of": "086bf633",
+      "at": [
+        "charlotte-catholic:history.groups[0].entries[5].title"
+      ],
+      "t": "Sister Paulette Williams, RSM"
+    },
+    {
+      "text": "Principal for 20 years.",
+      "of": "15e34658",
+      "at": [
+        "charlotte-catholic:history.groups[0].entries[5].text"
+      ],
+      "t": "20 साल तक प्रिंसिपल।"
+    },
+    {
+      "text": "The Alumni Association",
+      "of": "f257e751",
+      "at": [
+        "charlotte-catholic:history.groups[0].entries[6].title"
+      ],
+      "t": "पूर्व छात्र संघ (Alumni Association)"
+    },
+    {
+      "text": "Since then it has raised more than $300,000 for the school.",
+      "of": "2141f39e",
+      "at": [
+        "charlotte-catholic:history.groups[0].entries[6].text"
+      ],
+      "t": "तब से इसने स्कूल के लिए $300,000 से ज़्यादा जुटाए हैं।"
+    },
+    {
+      "text": "MACS",
+      "of": "8b3621c1",
+      "at": [
+        "charlotte-catholic:history.groups[0].entries[7].title"
+      ],
+      "t": "MACS"
+    },
+    {
+      "text": "The Charlotte-area Catholic schools join into one system, the Mecklenburg Area Catholic Schools. A yearly capital fee for each school family begins.",
+      "of": "7bd90bdd",
+      "at": [
+        "charlotte-catholic:history.groups[0].entries[7].text"
+      ],
+      "t": "Charlotte क्षेत्र के कैथोलिक स्कूल मिलकर एक प्रणाली बनते हैं, Mecklenburg Area Catholic Schools। हर स्कूल परिवार के लिए एक सालाना पूँजी शुल्क शुरू होता है।"
+    },
+    {
+      "text": "Building Faith through Education",
+      "of": "af4e96f6",
+      "at": [
+        "charlotte-catholic:history.groups[0].entries[8].title"
+      ],
+      "t": "Building Faith through Education (शिक्षा के ज़रिए आस्था का निर्माण)"
+    },
+    {
+      "text": "A campaign to help pay for a new high school on Highway 51.",
+      "of": "01e70cfc",
+      "at": [
+        "charlotte-catholic:history.groups[0].entries[8].text"
+      ],
+      "t": "Highway 51 पर एक नए हाई स्कूल का ख़र्च उठाने में मदद के लिए एक अभियान।"
+    },
+    {
+      "text": "Pineville-Matthews Road",
+      "of": "1ef2e437",
+      "at": [
+        "charlotte-catholic:history.groups[0].entries[9].title"
+      ],
+      "t": "Pineville-Matthews Road"
+    },
+    {
+      "text": "The school moves to a new, larger campus on Highway 51.",
+      "of": "59af6a18",
+      "at": [
+        "charlotte-catholic:history.groups[0].entries[9].text"
+      ],
+      "t": "स्कूल Highway 51 पर एक नए, बड़े कैंपस में चला जाता है।"
+    },
+    {
+      "text": "Sixteen classrooms and a chapel",
+      "of": "291ada82",
+      "at": [
+        "charlotte-catholic:history.groups[0].entries[10].title"
+      ],
+      "t": "सोलह कक्षाएँ और एक चैपल"
+    },
+    {
+      "text": "Added to the campus.",
+      "of": "8e963f84",
+      "at": [
+        "charlotte-catholic:history.groups[0].entries[10].text"
+      ],
+      "t": "कैंपस में जोड़े गए।"
+    },
+    {
+      "text": "A parking deck",
+      "of": "8da8dcad",
+      "at": [
+        "charlotte-catholic:history.groups[0].entries[11].title"
+      ],
+      "t": "एक पार्किंग डेक"
+    },
+    {
+      "text": "Built on campus.",
+      "of": "feac4449",
+      "at": [
+        "charlotte-catholic:history.groups[0].entries[11].text"
+      ],
+      "t": "कैंपस पर बना।"
+    },
+    {
+      "text": "Stadium improvements",
+      "of": "d37b48cd",
+      "at": [
+        "charlotte-catholic:history.groups[0].entries[12].title"
+      ],
+      "t": "स्टेडियम में सुधार"
+    },
+    {
+      "text": "The Teacher Impact Fund",
+      "of": "92da4913",
+      "at": [
+        "charlotte-catholic:history.groups[0].entries[13].title"
+      ],
+      "t": "Teacher Impact Fund (शिक्षक सहायता कोष)"
+    },
+    {
+      "text": "Started to help keep and reward teachers.",
+      "of": "96eec1fe",
+      "at": [
+        "charlotte-catholic:history.groups[0].entries[13].text"
+      ],
+      "t": "शिक्षकों को बनाए रखने और पुरस्कृत करने में मदद के लिए शुरू हुआ।"
+    },
+    {
+      "text": "The CCHS Annual Fund",
+      "of": "340ac9ad",
+      "at": [
+        "charlotte-catholic:history.groups[0].entries[14].title"
+      ],
+      "t": "CCHS Annual Fund (वार्षिक कोष)"
+    },
+    {
+      "text": "The school begins raising its own annual gifts. All of it stays at the school.",
+      "of": "5311f74a",
+      "at": [
+        "charlotte-catholic:history.groups[0].entries[14].text"
+      ],
+      "t": "स्कूल अपने सालाना दान ख़ुद जुटाना शुरू करता है। यह पूरी राशि स्कूल में ही रहती है।"
+    },
+    {
+      "text": "MACS Fine Arts Center",
+      "of": "d7c909e4",
+      "at": [
+        "charlotte-catholic:history.groups[0].entries[15].title"
+      ],
+      "t": "MACS Fine Arts Center"
+    },
+    {
+      "text": "Dedicated on the campus, with a 650-seat auditorium.",
+      "of": "3e7a6f1a",
+      "at": [
+        "charlotte-catholic:history.groups[0].entries[15].text"
+      ],
+      "t": "कैंपस पर इसका लोकार्पण होता है, और इसमें 650 सीटों वाला एक सभागार है।"
+    },
+    {
+      "text": "The Advisory Council",
+      "of": "55e2447c",
+      "at": [
+        "charlotte-catholic:history.groups[0].entries[16].title"
+      ],
+      "t": "सलाहकार परिषद (Advisory Council)"
+    },
+    {
+      "text": "Formed to help school leaders plan.",
+      "of": "1e6f2297",
+      "at": [
+        "charlotte-catholic:history.groups[0].entries[16].text"
+      ],
+      "t": "स्कूल के नेतृत्व को योजना बनाने में मदद के लिए बनी।"
+    },
+    {
+      "text": "A building for engineering and technology",
+      "of": "1277b3ed",
+      "at": [
+        "charlotte-catholic:history.groups[0].entries[17].title"
+      ],
+      "t": "इंजीनियरिंग और टेक्नोलॉजी के लिए एक इमारत"
+    },
+    {
+      "text": "The school buys a building for its Computer, Technology and Engineering Innovation Center.",
+      "of": "8cc83d4a",
+      "at": [
+        "charlotte-catholic:history.groups[0].entries[17].text"
+      ],
+      "t": "स्कूल अपने Computer, Technology and Engineering Innovation Center के लिए एक इमारत ख़रीदता है।"
+    },
+    {
+      "text": "St. Augustine Scholars Program",
+      "of": "f7a37904",
+      "at": [
+        "charlotte-catholic:history.groups[0].entries[18].title"
+      ],
+      "t": "St. Augustine Scholars Program"
+    },
+    {
+      "text": "A four-year program in faith, great books and the Catholic intellectual tradition begins with its first ninth-grade class.",
+      "of": "6144c386",
+      "at": [
+        "charlotte-catholic:history.groups[0].entries[18].text"
+      ],
+      "t": "आस्था, महान पुस्तकों और कैथोलिक बौद्धिक परंपरा पर चार साल का एक कार्यक्रम, अपनी पहली नौवीं कक्षा के साथ शुरू होता है।"
+    },
+    {
+      "text": "He becomes the school’s President.",
+      "of": "3f118ebd",
+      "at": [
+        "charlotte-catholic:history.groups[0].entries[19].text"
+      ],
+      "t": "वे स्कूल के अध्यक्ष (President) बनते हैं।"
+    },
+    {
+      "text": "Campus renovation",
+      "of": "3ef34c05",
+      "at": [
+        "charlotte-catholic:history.groups[0].entries[20].title"
+      ],
+      "t": "कैंपस का नवीनीकरण"
+    },
+    {
+      "text": "The former library and media center reopens as the Student Life Center, part of the campaign’s campus work.",
+      "of": "ab2aa6ac",
+      "at": [
+        "charlotte-catholic:history.groups[0].entries[20].text"
+      ],
+      "t": "पुराना पुस्तकालय और मीडिया सेंटर, Student Life Center के रूप में फिर से खुलता है। यह अभियान के कैंपस कार्य का हिस्सा है।"
     },
     {
       "text": "the school’s average; it publishes no class size",
@@ -2947,14 +3863,6 @@
         "charlotte-country-day:size.cells[2].text"
       ],
       "t": "स्कूल कक्षा JK–8 के छात्रों की गिनती नहीं देता।"
-    },
-    {
-      "text": "Students per faculty member",
-      "of": "11c32160",
-      "at": [
-        "charlotte-country-day:size.cells[3].title"
-      ],
-      "t": "हर शिक्षक पर छात्र"
     },
     {
       "text": "The school’s “Average student/faculty ratio.” It does not say which staff count as faculty, so this is not the same as class size.",
@@ -3070,14 +3978,6 @@
         "charlotte-country-day:faculty.headline"
       ],
       "t": "Country Day में 350 पूर्णकालिक शिक्षक और कर्मचारी हैं। Upper School में 82% शिक्षकों के पास उच्च डिग्रियाँ हैं। स्कूल यह आँकड़ा Lower School या Middle School के लिए प्रकाशित नहीं करता, और न यह बताता है कि शिक्षक कितने समय तक टिकते हैं।"
-    },
-    {
-      "text": "Faculty and staff",
-      "of": "c7978ad0",
-      "at": [
-        "charlotte-country-day:faculty.cells[0].title"
-      ],
-      "t": "शिक्षक और कर्मचारी"
     },
     {
       "text": "“full-time faculty and staff.” The school does not give a separate count of teachers for the whole school.",
@@ -4005,15 +4905,6 @@
       "t": "स्कूल यह नहीं बताता कि सभी कक्षाओं में उसके कितने शिक्षक हैं।"
     },
     {
-      "text": "The school does not give average tenure or years of experience.",
-      "of": "fa4c0083",
-      "at": [
-        "cannon:faculty.cells[4].text",
-        "davidson-day:faculty.cells[3].text"
-      ],
-      "t": "स्कूल शिक्षकों का औसत कार्यकाल या अनुभव के साल नहीं बताता।"
-    },
-    {
       "text": "Funds for teachers.",
       "of": "918c7bab",
       "at": [
@@ -4125,14 +5016,6 @@
         "cannon:governance.groups[0].entries[7].text"
       ],
       "t": "“Cannon School सीखने के केंद्र में रिश्तों को पोषित करता है, और सीखने वाले को विकास की यात्रा में जोड़ता है।”"
-    },
-    {
-      "text": "The school’s vision",
-      "of": "abc9d818",
-      "at": [
-        "cannon:governance.groups[0].entries[8].title"
-      ],
-      "t": "स्कूल का विज़न"
     },
     {
       "text": "“Cannon School envisions a world of wholehearted and adaptive contributors.”",
