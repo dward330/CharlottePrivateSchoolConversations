@@ -483,7 +483,7 @@ added, so `src/locales/*.json` do not change. One topic: `school-at-a-glance`.
      two areas agree.
    - **Area names in prose** use that locale's `topics.<slug>` (memory: *Phase 2 translator
      brief gaps*).
-   - **RTL:** the periods in `Dr. Alicia H. Reid`, `Rev.` and `St.` are handled at render by
+   - **RTL:** the periods in `Dr. Alicia Reid`, `Rev.` and `St.` are handled at render by
      `keepLatinPunctuation()`; never add a bidi mark to data.
    - **Parallel translators** each get their own scratch directory.
 
@@ -526,17 +526,17 @@ added, so `src/locales/*.json` do not change. One topic: `school-at-a-glance`.
 
 ### Phase 1 — English
 
-- [ ] `npx tsc -b` clean
-- [ ] `npm run build` green (every chained gate, `check:schema`, `check:cardlink`, `check:live`, `check:moneytext` included)
-- [ ] `npm run check:metrics`: no new unmatched subtopic
-- [ ] `npm run check:plain`: 0 flagged in the new file; `npm run check:spelling` passes
-- [ ] `npm run check:consistency` passes; `-- --report` shows no new conflict on the shared facts
-- [ ] `DATA-SCHEMA.md` lists Charlotte Catholic and every data point in Step 8
-- [ ] `npm run dependents` prints the widened items; the notifier tests pass
-- [ ] Student-name check on every new and generated file: clean
-- [ ] Browser check (Step 9), every item
-- [ ] `npm run audit:mobile` (default scope) passes
-- [ ] `npm run coverage:floor` before and after, recorded
+- [x] `npx tsc -b` clean
+- [x] `npm run build` green (every chained gate, `check:schema`, `check:cardlink`, `check:live`, `check:moneytext` included)
+- [x] `npm run check:metrics`: no new unmatched subtopic
+- [x] `npm run check:plain`: 0 flagged in the new file; `npm run check:spelling` passes
+- [x] `npm run check:consistency` passes; `-- --report` shows no new conflict on the shared facts
+- [x] `DATA-SCHEMA.md` lists Charlotte Catholic and every data point in Step 8
+- [x] `npm run dependents` prints the widened items; the notifier tests pass
+- [x] Student-name check on every new and generated file: clean
+- [x] Browser check (Step 9), every item
+- [x] `npm run audit:mobile` (default scope) passes
+- [x] `npm run coverage:floor` before and after, recorded
 
 ### Phase 2 — Locales
 

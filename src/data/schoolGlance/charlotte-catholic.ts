@@ -182,7 +182,7 @@ export const charlotteCatholic: SchoolGlanceProgram = {
     verify: [
       '1270 students, 14:1, 142 and 64% are only in the 2025 capital campaign Case Statement (Issuu, embedded on the live campaign page; dated by its own “138 years of Catholic Education” and “Class of 2025”). User, 2026-12-17: “Use them, dated.” No live page gives enrollment or a ratio (212 of 213 site pages searched).',
       'The case statement prints “1270” with no comma; copied as printed.',
-      'An older enrollment figure of about eleven hundred (“~1,171”) in two project records has no traceable source and is not used.',
+      'An older enrollment figure (“~1,171”) in two project records has no traceable source and is not used.',
       '336 seniors is also printed by College Support.',
       'No acreage is published; no cell, by choice.',
     ],
@@ -339,7 +339,7 @@ export const charlotteCatholic: SchoolGlanceProgram = {
         icon: 'bank',
         title: 'Raised so far',
         value: 'Approaching $5 million',
-        text: 'Toward the $10.5 million total, from the Advisory Council’s 2025–26 report.',
+        text: 'Toward the $10.5 million total, from the Advisory Council’s 2025–26 report. The school has posted no final total.',
       },
       {
         icon: 'bank',
