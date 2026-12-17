@@ -1,7 +1,7 @@
 ---
 name: addschoolglancecchs
 title: Add Charlotte Catholic High School to School at a Glance (four tiles, five cards), English first
-status: english-done
+status: implemented
 phases: 2
 created: 2026-12-17
 branch: feat/addschoolglancecchs
@@ -540,18 +540,18 @@ added, so `src/locales/*.json` do not change. One topic: `school-at-a-glance`.
 
 ### Phase 2 — Locales
 
-- [ ] `npm run build` green (`check:live`, `check:runtime`, `check:dates`, `check:moneytext`)
-- [ ] `python3 scripts/check_figures.py --topic school-at-a-glance` (per its usage), and
+- [x] `npm run build` green (`check:live`, `check:runtime`, `check:dates`, `check:moneytext`)
+- [x] `python3 scripts/check_figures.py --topic school-at-a-glance` (per its usage), and
       `npm run check:sepdrift -- --lang <code>` for all nine
-- [ ] `npm run check:digits`: review every finding (`14:1`, `1:1`, `1980–2000`, `2001–03`, the dollar amounts survive everywhere)
-- [ ] `npm run i18n:leaks -- --lang <code>`: nothing left in the topic but documented keeps
-- [ ] A script scan that each work file holds its own script; `check_work_integrity.mjs` at HEAD
-- [ ] The mission reads the same as Faith & Spiritual Life's in each locale
-- [ ] Hand spot-check in es and hi
-- [ ] Real Chrome, every card open: es, hi, fa at 1280; fa and ar at 390. Year spans read in
+- [x] `npm run check:digits`: review every finding (`14:1`, `1:1`, `1980–2000`, `2001–03`, the dollar amounts survive everywhere)
+- [x] `npm run i18n:leaks -- --lang <code>`: nothing left in the topic but documented keeps
+- [x] A script scan that each work file holds its own script; `check_work_integrity.mjs` at HEAD
+- [x] The mission reads the same as Faith & Spiritual Life's in each locale
+- [x] Hand spot-check in es and hi
+- [x] Real Chrome, every card open: es, hi, fa at 1280; fa and ar at 390. Year spans read in
       order in RTL, the worded money values are translated, no English sentence remains, 0
       overflow
-- [ ] `npm run audit:daterender` and `npm run audit:mobile` at default scope
+- [x] `npm run audit:daterender` and `npm run audit:mobile` at default scope
 
 ## Risks
 
@@ -653,3 +653,40 @@ added, so `src/locales/*.json` do not change. One topic: `school-at-a-glance`.
 - Pass 3 #2 (minor), browser and mobile checks predated the label changes: fixed (both re-run on the current build, passing).
 
 Fixed, not re-reviewed: none. Open: none.
+
+### Phase 2 (2026-12-17)
+
+- **English approved** by the user ("Looks good"); Phase 2 ran in the same window at the user's
+  request, after the context was condensed.
+- **Splice (P2-1):** `school-at-a-glance` 653 kept, 108 added (1,102 words), 0 dropped per locale.
+- **Translation (P2-2):** one translator per locale, each in its own scratch folder, wrote a
+  stamp→translation map with its own self-check. The maps were checked centrally (every English
+  figure present, no added figure, no bidi mark, no foreign script, length ratio, and the mission
+  equal to the locale's Faith & Spiritual Life wording) and applied by `of`. Every translator's
+  token check first read `650-seat` as `650-`; the digits were intact, and the central check strips
+  the trailing hyphen.
+- **Fixed at the hand spot-check (es):** *Casi $5 millones* (was *Cerca de*, "about"), *año de sus
+  orígenes*, *Hacia el total…* (was the stiff *Para el total…*). hi read clean.
+- **Keeps:** 11 name-only titles in every locale, plus `Gala` in es, ht, fr and it (the same word);
+  `i18n:leaks` flags only `Gala` in this area. The two campaign names carry a gloss as the plan
+  asks, where es, bn and ar keep earlier campaign titles bare; recorded in NOTES.md as deliberate.
+- **Overlays (P2-3)** rebuilt in all nine locales (761 entries each). **NOTES.md (P2-4):** a dated
+  *Charlotte Catholic added* paragraph with keeps, gender handling and soft spots.
+- **Design project (P2-5):** `list_files` worked. *Home* re-captured at `fa5df8f7` (Charlotte
+  Catholic 11 research areas, 600 source documents) and verified byte for byte; `app-css/`
+  unchanged (all four chunk hashes match). The project has no Charlotte Catholic school page.
+  `As Built - Index.md` gained a refresh note (verified byte for byte); `design-sync.md`'s coverage
+  paragraph names the seventh school, its card table says 7, and its Index has a new row.
+- **Checks:**
+  - `npm run build` green across every chained gate (`check:live`, `check:runtime`,
+    `check:dates`, `check:moneytext` included).
+  - `check_figures.py` and `check:sepdrift` clean in all nine; `check:digits` 972 units, 0 to
+    review.
+  - `check:runtime`, `check:fr`, `check:fa`, `check:hi`, `check:bidi`, `check:currency`,
+    `check:money` and `check:spans` pass.
+  - `check_work_integrity.mjs` clean at HEAD; the four Latin-script locales read by hand.
+- **Browser (installed Chrome, headless, every card open):** all nine locales (es, hi, fa, fr, it,
+  te at 1280; fa, ar, bn, ht at 390): five cards with translated titles, 0 overflow, no verify
+  text, 0 of 10 year spans drawn out of order in fa and ar. The only English left is kept names
+  and the glossed campaign title. `audit:daterender` and `audit:mobile` at default scope pass (no
+  render-code change).
