@@ -1,7 +1,7 @@
 ---
 name: cmadmissions
 title: Add the Admissions research area for Carmel Christian School (K · 1–5 · 6–12)
-status: in-progress
+status: english-done
 phases: 2
 created: 2026-12-18
 branch: feat/cmadmissions
@@ -495,3 +495,21 @@ needed re-verifying.
   So every band's records step names both, and the cross-band Records row is one `all` cell.
 - **Records checklist rows** are due "With the file". The Feb 2 / Mar 2 dates are the
   cutoffs for the first round of decisions, not records deadlines (review finding 3).
+
+### Adversarial review 2026-12-18
+
+| Pass | Reviewed | Found | Confirmed | Rejected | Fixed | Declined |
+|---|---|---|---|---|---|---|
+| 1 | `27c800bb` (Phase 1) | 5 | 5 | 0 | 5 | 0 |
+| 2 | `27c800bb..e48e2dc7` (pass-1 fixes) | 1 | 1 | 0 | 1 | 0 |
+| 3 | `e48e2dc7..e7b1c76b` (pass-2 fix) | 0 | 0 | 0 | 0 | 0 |
+| 4 | skipped: pass 3 fixed nothing, and nothing changed after it | — | — | — | — | — |
+
+- P1 #1 (must-fix), the title key missing from nine catalogs and Phase 2 saying no catalog changes: **fixed**. Phase 2 step 7 added, plus an Implementation note.
+- P1 #2 (should-fix), records split by band against the school's single requirement list: **fixed**. Every band names both items, and the Records row is one `all` cell.
+- P1 #3 (should-fix), records checklist rows due on the files-complete-by cutoffs: **fixed**. They are now due "With the file".
+- P1 #4 (minor), deviations not recorded: **fixed** by the Implementation notes above.
+- P1 #5 (minor), two phrases beyond the school's wording: **fixed**. The shadow step no longer says who arranges the visit, and the interview tags read "scheduled for you".
+- P2 #1 (minor), the unified-records deviation not recorded: **fixed** by a bullet above.
+
+Fixed, not re-reviewed: none. Open: none.
