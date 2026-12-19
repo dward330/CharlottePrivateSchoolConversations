@@ -21,6 +21,7 @@
         "charlotte-christian:guide.cycle",
         "charlotte-country-day:guide.cycle",
         "covenant-day:guide.cycle",
+        "carmel-christian:guide.cycle",
         "hickory-grove-christian:guide.cycle",
         "trinity-episcopal:guide.cycle",
         "charlotte-prep:guide.cycle"
@@ -143,7 +144,8 @@
       "at": [
         "providence-day:guide.stats[1].label",
         "charlotte-christian:guide.stats[1].label",
-        "charlotte-country-day:guide.stats[1].label"
+        "charlotte-country-day:guide.stats[1].label",
+        "carmel-christian:guide.stats[1].label"
       ],
       "t": "1–12 শ্রেণির আবেদনের সময়সীমা"
     },
@@ -877,7 +879,9 @@
         "providence-day:guide.bands[1].label",
         "providence-day:guide.bands[1].title",
         "covenant-day:guide.bands[1].label",
-        "covenant-day:guide.bands[1].title"
+        "covenant-day:guide.bands[1].title",
+        "carmel-christian:guide.bands[1].label",
+        "carmel-christian:guide.bands[1].title"
       ],
       "t": "1–5 শ্রেণি"
     },
@@ -1213,7 +1217,9 @@
       "of": "327ac2eb",
       "at": [
         "providence-day:guide.bands[2].label",
-        "providence-day:guide.bands[2].title"
+        "providence-day:guide.bands[2].title",
+        "carmel-christian:guide.bands[2].label",
+        "carmel-christian:guide.bands[2].title"
       ],
       "t": "6–12 শ্রেণি"
     },
@@ -1376,6 +1382,7 @@
         "charlotte-christian:guide.aid.title",
         "charlotte-country-day:guide.aid.title",
         "covenant-day:guide.aid.title",
+        "carmel-christian:guide.aid.title",
         "hickory-grove-christian:guide.aid.title",
         "trinity-episcopal:guide.aid.title",
         "charlotte-prep:guide.aid.title"
@@ -1399,6 +1406,7 @@
         "charlotte-christian:guide.aid.button",
         "charlotte-country-day:guide.aid.button",
         "covenant-day:guide.aid.button",
+        "carmel-christian:guide.aid.button",
         "hickory-grove-christian:guide.aid.button",
         "trinity-episcopal:guide.aid.button",
         "charlotte-prep:guide.aid.button"
@@ -1414,6 +1422,7 @@
         "charlotte-christian:guide.comparison.kicker",
         "charlotte-country-day:guide.comparison.kicker",
         "covenant-day:guide.comparison.kicker",
+        "carmel-christian:guide.comparison.kicker",
         "hickory-grove-christian:guide.comparison.kicker",
         "trinity-episcopal:guide.comparison.kicker",
         "charlotte-prep:guide.comparison.kicker"
@@ -1429,6 +1438,7 @@
         "charlotte-christian:guide.comparison.title",
         "charlotte-country-day:guide.comparison.title",
         "covenant-day:guide.comparison.title",
+        "carmel-christian:guide.comparison.title",
         "hickory-grove-christian:guide.comparison.title",
         "trinity-episcopal:guide.comparison.title",
         "charlotte-prep:guide.comparison.title"
@@ -1565,6 +1575,7 @@
         "charlotte-christian:guide.contacts.kicker",
         "charlotte-country-day:guide.contacts.kicker",
         "covenant-day:guide.contacts.kicker",
+        "carmel-christian:guide.contacts.kicker",
         "hickory-grove-christian:guide.contacts.kicker",
         "trinity-episcopal:guide.contacts.kicker",
         "charlotte-prep:guide.contacts.kicker"
@@ -1581,6 +1592,7 @@
         "charlotte-christian:guide.contacts.title",
         "charlotte-country-day:guide.contacts.title",
         "covenant-day:guide.contacts.title",
+        "carmel-christian:guide.contacts.title",
         "hickory-grove-christian:guide.contacts.title",
         "charlotte-prep:guide.contacts.title"
       ],
@@ -1683,6 +1695,7 @@
         "charlotte-christian:guide.checklist.aidPanel.kicker",
         "charlotte-country-day:guide.checklist.aidPanel.kicker",
         "covenant-day:guide.checklist.aidPanel.kicker",
+        "carmel-christian:guide.checklist.aidPanel.kicker",
         "hickory-grove-christian:guide.checklist.aidPanel.kicker",
         "trinity-episcopal:guide.checklist.aidPanel.kicker",
         "charlotte-prep:guide.checklist.aidPanel.kicker"
@@ -1714,6 +1727,7 @@
         "charlotte-christian:guide.checklist.contactPanel.kicker",
         "charlotte-country-day:guide.checklist.contactPanel.kicker",
         "covenant-day:guide.checklist.contactPanel.kicker",
+        "carmel-christian:guide.checklist.contactPanel.kicker",
         "hickory-grove-christian:guide.checklist.contactPanel.kicker",
         "charlotte-prep:guide.checklist.contactPanel.kicker"
       ],
@@ -1940,7 +1954,10 @@
       "at": [
         "charlotte-latin:guide.bands[0].steps[3].tag",
         "charlotte-christian:guide.bands[0].steps[6].tag",
-        "charlotte-christian:guide.bands[1].steps[6].tag"
+        "charlotte-christian:guide.bands[1].steps[6].tag",
+        "carmel-christian:guide.bands[0].steps[5].tag",
+        "carmel-christian:guide.bands[1].steps[5].tag",
+        "carmel-christian:guide.bands[2].steps[5].tag"
       ],
       "t": "আপনার জন্য নির্ধারিত"
     },
@@ -1965,7 +1982,8 @@
       "of": "848c8620",
       "at": [
         "charlotte-latin:guide.bands[0].steps[4].tag",
-        "charlotte-latin:guide.bands[1].steps[3].tag"
+        "charlotte-latin:guide.bands[1].steps[3].tag",
+        "carmel-christian:guide.bands[2].steps[6].tag"
       ],
       "t": "আবশ্যিক"
     },
@@ -2915,7 +2933,8 @@
         "charlotte-latin:guide.comparison.rows[7].label",
         "charlotte-christian:guide.comparison.rows[10].label",
         "charlotte-country-day:guide.comparison.rows[8].label",
-        "covenant-day:guide.comparison.rows[9].label"
+        "covenant-day:guide.comparison.rows[9].label",
+        "carmel-christian:guide.comparison.rows[7].label"
       ],
       "t": "প্রতিটি স্তরেই অপরিবর্তিত"
     },
@@ -4319,7 +4338,9 @@
       "text": "—",
       "of": "113ed003",
       "at": [
-        "charlotte-christian:guide.comparison.rows[5].cells.g1"
+        "charlotte-christian:guide.comparison.rows[5].cells.g1",
+        "carmel-christian:guide.comparison.rows[2].cells.g15",
+        "carmel-christian:guide.comparison.rows[2].cells.g612"
       ],
       "t": "—"
     },
@@ -5615,7 +5636,8 @@
       "text": "One online application.",
       "of": "ba45f126",
       "at": [
-        "covenant-day:guide.rules[0].title"
+        "covenant-day:guide.rules[0].title",
+        "carmel-christian:guide.rules[0].title"
       ],
       "t": "একটিই অনলাইন আবেদন।"
     },
@@ -6654,6 +6676,1253 @@
       "t": "তারিখগুলো 2027–28 প্রবেশ চক্রের, যেভাবে covenantday.org-এ প্রকাশিত এবং সেপ্টেম্বর 2026-এ সংগৃহীত — মূল তারিখের ক্যালেন্ডার, ছয়টি ভর্তি ধাপ এবং আবেদনের পাতা, যেগুলো পরস্পরের সঙ্গে মেলে। চক্রের তারিখ বছরে বছরে বদলায় — পদক্ষেপ নেওয়ার আগে সরাসরি ক্যালেন্ডারে যাচাই করুন। Charlotte School Compare সংকলিত; Covenant Day School-এর সঙ্গে সংযুক্ত নয়।"
     },
     {
+      "text": "Pick your child's entry point and the guide personalizes: the steps in order, the 2027–28 deadlines, and the campus visit for that band. You also get a printable checklist to take with you. Kindergarten runs on its own, earlier calendar. From grade 6, a day on campus and a student interview with the principal are required.",
+      "of": "cdba9dac",
+      "at": [
+        "carmel-christian:guide.headline"
+      ],
+      "t": "আপনার সন্তানের ভর্তির স্তরটি বেছে নিন, আর নির্দেশিকাটি সেই অনুযায়ী সাজিয়ে নেবে: ধাপগুলো ক্রম অনুসারে, 2027–28 সালের সময়সীমা এবং ওই স্তরের ক্যাম্পাস পরিদর্শন। সঙ্গে নিয়ে যাওয়ার মতো একটি ছাপযোগ্য চেকলিস্টও পাবেন। Kindergarten-এর নিজস্ব, আরও আগের একটি ক্যালেন্ডার আছে। শ্রেণি 6 থেকে ক্যাম্পাসে একটি দিন কাটানো এবং প্রধান শিক্ষকের সঙ্গে শিক্ষার্থীর একটি সাক্ষাৎকার আবশ্যিক।"
+    },
+    {
+      "text": "Jan 6, 2027",
+      "of": "262c520d",
+      "at": [
+        "carmel-christian:guide.stats[0].value",
+        "carmel-christian:guide.bands[0].deadlines[1].value",
+        "carmel-christian:guide.bands[0].checklistRows[2].due",
+        "carmel-christian:guide.comparison.rows[0].cells.k"
+      ],
+      "t": "6 জানুয়ারি 2027"
+    },
+    {
+      "text": "Kindergarten application deadline — four weeks ahead of grades 1–12",
+      "of": "1fdc631f",
+      "at": [
+        "carmel-christian:guide.stats[0].label"
+      ],
+      "t": "Kindergarten আবেদনের সময়সীমা — শ্রেণি 1–12-এর চেয়ে চার সপ্তাহ আগে"
+    },
+    {
+      "text": "Feb 3, 2027",
+      "of": "8130a6ba",
+      "at": [
+        "carmel-christian:guide.stats[1].value",
+        "carmel-christian:guide.bands[1].deadlines[0].value",
+        "carmel-christian:guide.bands[1].checklistRows[1].due",
+        "carmel-christian:guide.bands[2].deadlines[0].value",
+        "carmel-christian:guide.bands[2].checklistRows[1].due",
+        "carmel-christian:guide.comparison.rows[0].cells.g15",
+        "carmel-christian:guide.comparison.rows[0].cells.g612"
+      ],
+      "t": "3 ফেব্রুয়ারি 2027"
+    },
+    {
+      "text": "$250",
+      "of": "a98d0546",
+      "at": [
+        "carmel-christian:guide.stats[2].value"
+      ],
+      "t": "$250"
+    },
+    {
+      "text": "application fee — non-refundable, on-campus testing included",
+      "of": "6b7ac3ec",
+      "at": [
+        "carmel-christian:guide.stats[2].label"
+      ],
+      "t": "আবেদন ফি — অফেরতযোগ্য, ক্যাম্পাসে পরীক্ষাসহ"
+    },
+    {
+      "text": "Apply online with the fee. The application system then emails your pastor and teacher for their recommendations.",
+      "of": "ae5f68ed",
+      "at": [
+        "carmel-christian:guide.rules[0].text"
+      ],
+      "t": "ফি দিয়ে অনলাইনে আবেদন করুন। এরপর আবেদন ব্যবস্থাটি সুপারিশের জন্য আপনার যাজক ও শিক্ষককে ইমেল পাঠায়।"
+    },
+    {
+      "text": "Deadlines first, then rolling admission.",
+      "of": "83d4ad87",
+      "at": [
+        "carmel-christian:guide.rules[1].title"
+      ],
+      "t": "আগে সময়সীমা, তারপর চলমান ভর্তি।"
+    },
+    {
+      "text": "Every date below is the 2027–28 cycle. After the deadlines the school still accepts applications on a continuing basis, as space allows.",
+      "of": "3d5cab19",
+      "at": [
+        "carmel-christian:guide.rules[1].text"
+      ],
+      "t": "নিচের প্রতিটি তারিখ 2027–28 চক্রের। সময়সীমার পরেও আসন থাকা সাপেক্ষে স্কুল চলমান ভিত্তিতে আবেদন গ্রহণ করে।"
+    },
+    {
+      "text": "Every band follows the same main steps. First: tour the school → apply online with the $250 fee → send academic records. Next: pastor and teacher recommendations → the on-campus assessment → a formal interview with both parents. Last: the band’s campus visit → the decision by email → the $500 enrollment fee. What changes between bands is the deadline, the decision date and the campus visit. Grades 6–12 also add a student interview.",
+      "of": "2a775661",
+      "at": [
+        "carmel-christian:guide.spineNote"
+      ],
+      "t": "প্রতিটি স্তর একই মূল ধাপগুলো অনুসরণ করে। প্রথমে: স্কুল ঘুরে দেখুন → $250 ফি দিয়ে অনলাইনে আবেদন করুন → শিক্ষাগত নথি পাঠান। এরপর: যাজক ও শিক্ষকের সুপারিশ → ক্যাম্পাসে মূল্যায়ন → বাবা-মা দুজনের সঙ্গে একটি আনুষ্ঠানিক সাক্ষাৎকার। শেষে: স্তরের ক্যাম্পাস পরিদর্শন → ইমেলে সিদ্ধান্ত → $500 ভর্তি ফি। স্তরভেদে বদলায় সময়সীমা, সিদ্ধান্তের তারিখ ও ক্যাম্পাস পরিদর্শন। শ্রেণি 6–12-এ শিক্ষার্থীর একটি সাক্ষাৎকারও যোগ হয়।"
+    },
+    {
+      "text": "Kindergarten",
+      "of": "68541d89",
+      "at": [
+        "carmel-christian:guide.bands[0].label",
+        "carmel-christian:guide.bands[0].title",
+        "trinity-episcopal:guide.bands[0].label",
+        "trinity-episcopal:guide.bands[0].title"
+      ],
+      "t": "Kindergarten"
+    },
+    {
+      "text": "Kindergarten Experience · earliest deadline",
+      "of": "013699ad",
+      "at": [
+        "carmel-christian:guide.bands[0].sublabel"
+      ],
+      "t": "Kindergarten Experience · সবচেয়ে আগের সময়সীমা"
+    },
+    {
+      "text": "Dec 2, 2026",
+      "of": "ad2d8ea3",
+      "at": [
+        "carmel-christian:guide.bands[0].deadlines[0].value"
+      ],
+      "t": "2 ডিসেম্বর 2026"
+    },
+    {
+      "text": "early application — $100 off the application fee",
+      "of": "c9dd0e31",
+      "at": [
+        "carmel-christian:guide.bands[0].deadlines[0].label"
+      ],
+      "t": "আগাম আবেদন — আবেদন ফি থেকে $100 ছাড়"
+    },
+    {
+      "text": "application deadline",
+      "of": "57b98cb3",
+      "at": [
+        "carmel-christian:guide.bands[0].deadlines[1].label",
+        "carmel-christian:guide.bands[1].deadlines[0].label",
+        "carmel-christian:guide.bands[2].deadlines[0].label"
+      ],
+      "t": "আবেদনের সময়সীমা"
+    },
+    {
+      "text": "Jan 9, 2027",
+      "of": "76f81f28",
+      "at": [
+        "carmel-christian:guide.bands[0].deadlines[2].value",
+        "carmel-christian:guide.bands[0].checklistRows[7].due"
+      ],
+      "t": "9 জানুয়ারি 2027"
+    },
+    {
+      "text": "Kindergarten Experience — a Saturday morning on campus",
+      "of": "a74daa7d",
+      "at": [
+        "carmel-christian:guide.bands[0].deadlines[2].label"
+      ],
+      "t": "Kindergarten Experience — ক্যাম্পাসে একটি শনিবারের সকাল"
+    },
+    {
+      "text": "Feb 23, 2027",
+      "of": "885cdbcc",
+      "at": [
+        "carmel-christian:guide.bands[0].deadlines[3].value"
+      ],
+      "t": "23 ফেব্রুয়ারি 2027"
+    },
+    {
+      "text": "decisions begin — for files complete by Feb 2, 2027",
+      "of": "1b8ca1df",
+      "at": [
+        "carmel-christian:guide.bands[0].deadlines[3].label"
+      ],
+      "t": "সিদ্ধান্ত জানানো শুরু — 2 ফেব্রুয়ারি 2027-এর মধ্যে সম্পূর্ণ ফাইলের জন্য"
+    },
+    {
+      "text": "Tour the school",
+      "of": "e12dcc74",
+      "at": [
+        "carmel-christian:guide.bands[0].steps[0].title",
+        "carmel-christian:guide.bands[0].checklistRows[0].action",
+        "carmel-christian:guide.bands[1].steps[0].title",
+        "carmel-christian:guide.bands[1].checklistRows[0].action",
+        "carmel-christian:guide.bands[2].steps[0].title",
+        "carmel-christian:guide.bands[2].checklistRows[0].action"
+      ],
+      "t": "স্কুল ঘুরে দেখুন"
+    },
+    {
+      "text": "before applying",
+      "of": "1130444e",
+      "at": [
+        "carmel-christian:guide.bands[0].steps[0].tag",
+        "carmel-christian:guide.bands[1].steps[0].tag",
+        "carmel-christian:guide.bands[2].steps[0].tag",
+        "hickory-grove-christian:guide.bands[0].steps[1].tag"
+      ],
+      "t": "আবেদনের আগে"
+    },
+    {
+      "text": "Tours for grades K–12 are offered on campus **throughout the week**, and you book one through the school’s website. This cycle’s two open houses were held on **Oct 16, 2026 at 9:30 a.m.** and **Nov 17, 2026 at 6:30 p.m.**, in the Student Center Auditorium.",
+      "of": "ec5f56c1",
+      "at": [
+        "carmel-christian:guide.bands[0].steps[0].detail",
+        "carmel-christian:guide.bands[1].steps[0].detail",
+        "carmel-christian:guide.bands[2].steps[0].detail"
+      ],
+      "t": "K–12 শ্রেণির জন্য ক্যাম্পাস ঘুরে দেখার সুযোগ থাকে **সপ্তাহজুড়ে**, এবং স্কুলের ওয়েবসাইট থেকে আপনি তা বুক করেন। এই চক্রের দুটি ওপেন হাউস হয়েছিল **16 অক্টোবর 2026, 9:30 a.m.**-এ এবং **17 নভেম্বর 2026, 6:30 p.m.**-এ, Student Center Auditorium-এ।"
+    },
+    {
+      "text": "Apply online and pay the $250 fee",
+      "of": "67e79861",
+      "at": [
+        "carmel-christian:guide.bands[0].steps[1].title",
+        "carmel-christian:guide.bands[1].steps[1].title",
+        "carmel-christian:guide.bands[2].steps[1].title"
+      ],
+      "t": "অনলাইনে আবেদন করুন ও $250 ফি দিন"
+    },
+    {
+      "text": "by Jan 6",
+      "of": "a2369b3b",
+      "at": [
+        "carmel-christian:guide.bands[0].steps[1].tag"
+      ],
+      "t": "6 জানুয়ারির মধ্যে"
+    },
+    {
+      "text": "Every application is submitted online with a **non-refundable $250 application fee**, which includes on-campus admissions testing. The Kindergarten deadline is **January 6, 2027**. Applications sent by the early deadline, **December 2, 2026**, received **$100 off the fee**. Your child **must be five by July 31st** of the school year. Openings are limited each year, so the school says the date you apply **can affect your child’s chance of admission**. If you applied to Carmel before, contact the Admissions Office before you apply again.",
+      "of": "68769cf2",
+      "at": [
+        "carmel-christian:guide.bands[0].steps[1].detail"
+      ],
+      "t": "প্রতিটি আবেদন অনলাইনে জমা দিতে হয়, সঙ্গে **$250 অফেরতযোগ্য আবেদন ফি**, যার মধ্যে ক্যাম্পাসে ভর্তি পরীক্ষাও অন্তর্ভুক্ত। Kindergarten-এর সময়সীমা **6 জানুয়ারি 2027**। আগাম সময়সীমা **2 ডিসেম্বর 2026**-এর মধ্যে পাঠানো আবেদনগুলো **ফি থেকে $100 ছাড়** পেয়েছিল। **স্কুলবর্ষের 31 জুলাইয়ের মধ্যে আপনার সন্তানের বয়স পাঁচ হতে হবে**। প্রতি বছর আসন সীমিত, তাই স্কুল বলে আপনি কোন তারিখে আবেদন করছেন তা **আপনার সন্তানের ভর্তির সম্ভাবনাকে প্রভাবিত করতে পারে**। আপনি যদি আগে Carmel-এ আবেদন করে থাকেন, আবার আবেদনের আগে ভর্তি দপ্তরের সঙ্গে যোগাযোগ করুন।"
+    },
+    {
+      "text": "Send academic records and the birth certificate",
+      "of": "53d88420",
+      "at": [
+        "carmel-christian:guide.bands[0].steps[2].title"
+      ],
+      "t": "শিক্ষাগত নথি ও জন্মসনদ পাঠান"
+    },
+    {
+      "text": "with the file",
+      "of": "32df3f8c",
+      "at": [
+        "carmel-christian:guide.bands[0].steps[2].tag",
+        "carmel-christian:guide.bands[1].steps[2].tag",
+        "carmel-christian:guide.bands[2].steps[2].tag"
+      ],
+      "t": "ফাইলের সঙ্গে"
+    },
+    {
+      "text": "Official copies of your child’s records are required, **including the first quarter of the 2026–27 school year**. Send report cards, transcripts, standardized testing, any earlier academic or developmental testing, and a **birth certificate**.",
+      "of": "daba4516",
+      "at": [
+        "carmel-christian:guide.bands[0].steps[2].detail",
+        "carmel-christian:guide.bands[1].steps[2].detail",
+        "carmel-christian:guide.bands[2].steps[2].detail"
+      ],
+      "t": "আপনার সন্তানের নথির অফিসিয়াল কপি আবশ্যিক, **2026–27 স্কুলবর্ষের প্রথম কোয়ার্টারসহ**। রিপোর্ট কার্ড, ট্রান্সক্রিপ্ট, প্রমিত পরীক্ষার ফল, আগের যেকোনো শিক্ষাগত বা বিকাশগত পরীক্ষার ফল এবং একটি **জন্মসনদ** পাঠান।"
+    },
+    {
+      "text": "Pastor and teacher recommendations",
+      "of": "fdc2d5fb",
+      "at": [
+        "carmel-christian:guide.bands[0].steps[3].title",
+        "carmel-christian:guide.bands[1].steps[3].title",
+        "carmel-christian:guide.bands[2].steps[3].title"
+      ],
+      "t": "যাজক ও শিক্ষকের সুপারিশ"
+    },
+    {
+      "text": "sent for you",
+      "of": "51315da3",
+      "at": [
+        "carmel-christian:guide.bands[0].steps[3].tag",
+        "carmel-christian:guide.bands[1].steps[3].tag",
+        "carmel-christian:guide.bands[2].steps[3].tag"
+      ],
+      "t": "আপনার হয়ে পাঠানো হয়"
+    },
+    {
+      "text": "Recommendations from **your family’s pastor** and **your child’s teacher(s)** are required. You enter their email addresses in the application, and the system **sends the requests and collects the replies** for you. The school does not say how many teacher recommendations it needs.",
+      "of": "a2a5ff2a",
+      "at": [
+        "carmel-christian:guide.bands[0].steps[3].detail",
+        "carmel-christian:guide.bands[1].steps[3].detail",
+        "carmel-christian:guide.bands[2].steps[3].detail"
+      ],
+      "t": "**আপনার পরিবারের যাজক** এবং **আপনার সন্তানের শিক্ষক(দের)** সুপারিশ আবশ্যিক। আবেদনে আপনি তাঁদের ইমেল ঠিকানা লেখেন, আর ব্যবস্থাটি আপনার হয়ে **অনুরোধ পাঠায় ও উত্তর সংগ্রহ করে**। কতজন শিক্ষকের সুপারিশ লাগবে, স্কুল তা বলে না।"
+    },
+    {
+      "text": "The on-campus assessment",
+      "of": "fa99cf31",
+      "at": [
+        "carmel-christian:guide.bands[0].steps[4].title",
+        "carmel-christian:guide.bands[1].steps[4].title",
+        "carmel-christian:guide.bands[2].steps[4].title"
+      ],
+      "t": "ক্যাম্পাসে মূল্যায়ন"
+    },
+    {
+      "text": "scheduled by the office",
+      "of": "58b1f56e",
+      "at": [
+        "carmel-christian:guide.bands[0].steps[4].tag",
+        "carmel-christian:guide.bands[1].steps[4].tag",
+        "carmel-christian:guide.bands[2].steps[4].tag"
+      ],
+      "t": "দপ্তর সময় ঠিক করে"
+    },
+    {
+      "text": "Every applicant is **educationally assessed** on campus. The **Admissions Office schedules** the testing, and it costs **nothing extra**, since the application fee covers it. The school does not name the test it uses.",
+      "of": "f28bf2ba",
+      "at": [
+        "carmel-christian:guide.bands[0].steps[4].detail",
+        "carmel-christian:guide.bands[1].steps[4].detail",
+        "carmel-christian:guide.bands[2].steps[4].detail"
+      ],
+      "t": "প্রত্যেক আবেদনকারীর ক্যাম্পাসে **শিক্ষাগত মূল্যায়ন** হয়। **ভর্তি দপ্তর পরীক্ষার সময় ঠিক করে**, এবং এর জন্য **বাড়তি কোনো খরচ নেই**, কারণ আবেদন ফি-তেই তা ধরা আছে। স্কুল কোন পরীক্ষা ব্যবহার করে, তার নাম বলে না।"
+    },
+    {
+      "text": "Interview with both parents",
+      "of": "0262c626",
+      "at": [
+        "carmel-christian:guide.bands[0].steps[5].title",
+        "carmel-christian:guide.bands[1].steps[5].title"
+      ],
+      "t": "বাবা-মা দুজনের সঙ্গে সাক্ষাৎকার"
+    },
+    {
+      "text": "The school schedules **a formal interview with both parents**. In its words: \"Carmel serves families who are Christ-followers. The primary purpose of this interview is for the parents to share their personal story of their faith in Jesus.\"",
+      "of": "0d91e52d",
+      "at": [
+        "carmel-christian:guide.bands[0].steps[5].detail",
+        "carmel-christian:guide.bands[1].steps[5].detail"
+      ],
+      "t": "স্কুল **বাবা-মা দুজনের সঙ্গে একটি আনুষ্ঠানিক সাক্ষাৎকার** নির্ধারণ করে। স্কুলের ভাষায়: \"Carmel খ্রিষ্টের অনুসারী পরিবারগুলোর সেবা করে। এই সাক্ষাৎকারের মূল উদ্দেশ্য হলো বাবা-মা যেন যিশুর প্রতি তাঁদের বিশ্বাসের ব্যক্তিগত গল্প জানাতে পারেন।\""
+    },
+    {
+      "text": "The Kindergarten Experience",
+      "of": "868e587c",
+      "at": [
+        "carmel-christian:guide.bands[0].steps[6].title"
+      ],
+      "t": "Kindergarten Experience"
+    },
+    {
+      "text": "Jan 9",
+      "of": "aa22a4c9",
+      "at": [
+        "carmel-christian:guide.bands[0].steps[6].tag"
+      ],
+      "t": "9 জানুয়ারি"
+    },
+    {
+      "text": "Kindergarten applicants spend **a Saturday morning on campus** as part of admissions. This cycle it is **Saturday, January 9, 2027**.",
+      "of": "667d50e4",
+      "at": [
+        "carmel-christian:guide.bands[0].steps[6].detail"
+      ],
+      "t": "ভর্তি প্রক্রিয়ার অংশ হিসেবে Kindergarten আবেদনকারীরা **ক্যাম্পাসে একটি শনিবারের সকাল** কাটায়। এই চক্রে তা **শনিবার, 9 জানুয়ারি 2027**।"
+    },
+    {
+      "text": "The decision, by email",
+      "of": "114472ff",
+      "at": [
+        "carmel-christian:guide.bands[0].steps[7].title",
+        "carmel-christian:guide.bands[1].steps[7].title",
+        "carmel-christian:guide.bands[2].steps[7].title"
+      ],
+      "t": "সিদ্ধান্ত, ইমেলে"
+    },
+    {
+      "text": "from Feb 23",
+      "of": "5cf6c9c7",
+      "at": [
+        "carmel-christian:guide.bands[0].steps[7].tag"
+      ],
+      "t": "23 ফেব্রুয়ারি থেকে"
+    },
+    {
+      "text": "Once every step is done, the **Admissions Committee** makes a final review and emails the family its decision. Kindergarten decisions **begin February 23, 2027**, for applicants whose files are **complete by February 2, 2027**. No time of day is published.",
+      "of": "955b866d",
+      "at": [
+        "carmel-christian:guide.bands[0].steps[7].detail"
+      ],
+      "t": "সব ধাপ শেষ হলে **ভর্তি কমিটি** চূড়ান্ত পর্যালোচনা করে এবং পরিবারকে ইমেলে সিদ্ধান্ত জানায়। Kindergarten-এর সিদ্ধান্ত জানানো **শুরু হয় 23 ফেব্রুয়ারি 2027**, সেই আবেদনকারীদের জন্য যাদের ফাইল **2 ফেব্রুয়ারি 2027-এর মধ্যে সম্পূর্ণ**। দিনের কোন সময়ে জানানো হয়, তা প্রকাশ করা হয়নি।"
+    },
+    {
+      "text": "Enroll and pay the enrollment fee",
+      "of": "765b712f",
+      "at": [
+        "carmel-christian:guide.bands[0].steps[8].title",
+        "carmel-christian:guide.bands[1].steps[8].title",
+        "carmel-christian:guide.bands[2].steps[8].title"
+      ],
+      "t": "ভর্তি নিশ্চিত করুন ও ভর্তি ফি দিন"
+    },
+    {
+      "text": "at enrollment",
+      "of": "84e97f78",
+      "at": [
+        "carmel-christian:guide.bands[0].steps[8].tag",
+        "carmel-christian:guide.bands[1].steps[8].tag",
+        "carmel-christian:guide.bands[2].steps[8].tag"
+      ],
+      "t": "ভর্তির সময়"
+    },
+    {
+      "text": "On the school’s **2026–27 fee schedule**, Kindergarten has a **non-refundable $500 Enrollment Fee**, paid in full at enrollment. The school updates its fees **each February** for the next school year, so check the 2027–28 amount then. No due date for enrolling after a decision is published.",
+      "of": "ce824821",
+      "at": [
+        "carmel-christian:guide.bands[0].steps[8].detail"
+      ],
+      "t": "স্কুলের **2026–27 ফি তালিকা** অনুযায়ী Kindergarten-এর জন্য **$500 অফেরতযোগ্য ভর্তি ফি (Enrollment Fee)** আছে, যা ভর্তির সময় পুরোটা দিতে হয়। স্কুল **প্রতি ফেব্রুয়ারিতে** পরের স্কুলবর্ষের ফি হালনাগাদ করে, তাই তখন 2027–28-এর অঙ্কটি দেখে নিন। সিদ্ধান্তের পর ভর্তি নিশ্চিত করার কোনো শেষ তারিখ প্রকাশ করা হয়নি।"
+    },
+    {
+      "text": "Your deadline is Jan 6, 2027.",
+      "of": "d34e1d32",
+      "at": [
+        "carmel-christian:guide.bands[0].checklistCallout.lead"
+      ],
+      "t": "আপনার সময়সীমা 6 জানুয়ারি 2027।"
+    },
+    {
+      "text": "Decisions begin Feb 23, 2027, for files complete by Feb 2, 2027. Kindergarten openings are limited, and the school says the date you apply can affect admission. After the deadline, applications are still accepted on a continuing basis, as space allows.",
+      "of": "e751c99a",
+      "at": [
+        "carmel-christian:guide.bands[0].checklistCallout.text"
+      ],
+      "t": "2 ফেব্রুয়ারি 2027-এর মধ্যে সম্পূর্ণ ফাইলের জন্য সিদ্ধান্ত জানানো শুরু হয় 23 ফেব্রুয়ারি 2027। Kindergarten-এ আসন সীমিত, এবং স্কুল বলে আপনি কোন তারিখে আবেদন করছেন তা ভর্তিকে প্রভাবিত করতে পারে। সময়সীমার পরেও আসন থাকা সাপেক্ষে চলমান ভিত্তিতে আবেদন গ্রহণ করা হয়।"
+    },
+    {
+      "text": "Tours run throughout the week; book one on the school’s website.",
+      "of": "85be6ede",
+      "at": [
+        "carmel-christian:guide.bands[0].checklistRows[0].detail",
+        "carmel-christian:guide.bands[1].checklistRows[0].detail",
+        "carmel-christian:guide.bands[2].checklistRows[0].detail"
+      ],
+      "t": "সপ্তাহজুড়ে ক্যাম্পাস ঘুরে দেখার সুযোগ থাকে; স্কুলের ওয়েবসাইটে বুক করুন।"
+    },
+    {
+      "text": "Before applying",
+      "of": "4537836e",
+      "at": [
+        "carmel-christian:guide.bands[0].checklistRows[0].due",
+        "carmel-christian:guide.bands[0].checklistRows[1].due",
+        "carmel-christian:guide.bands[1].checklistRows[0].due",
+        "carmel-christian:guide.bands[2].checklistRows[0].due",
+        "hickory-grove-christian:guide.bands[0].checklistRows[1].due"
+      ],
+      "t": "আবেদনের আগে"
+    },
+    {
+      "text": "Check the age cutoff",
+      "of": "ae08c220",
+      "at": [
+        "carmel-christian:guide.bands[0].checklistRows[1].action"
+      ],
+      "t": "বয়সের সীমা যাচাই করুন"
+    },
+    {
+      "text": "Your child must be five by July 31st of the school year.",
+      "of": "35bc1721",
+      "at": [
+        "carmel-christian:guide.bands[0].checklistRows[1].detail"
+      ],
+      "t": "স্কুলবর্ষের 31 জুলাইয়ের মধ্যে আপনার সন্তানের বয়স পাঁচ হতে হবে।"
+    },
+    {
+      "text": "Apply online and pay the $250 application fee",
+      "of": "0f272457",
+      "at": [
+        "carmel-christian:guide.bands[0].checklistRows[2].action",
+        "carmel-christian:guide.bands[1].checklistRows[1].action",
+        "carmel-christian:guide.bands[2].checklistRows[1].action"
+      ],
+      "t": "অনলাইনে আবেদন করুন ও $250 আবেদন ফি দিন"
+    },
+    {
+      "text": "Non-refundable; covers on-campus testing. The $100 early discount ended Dec 2, 2026.",
+      "of": "cdce7ac3",
+      "at": [
+        "carmel-christian:guide.bands[0].checklistRows[2].detail"
+      ],
+      "t": "অফেরতযোগ্য; ক্যাম্পাসে পরীক্ষার খরচ এতেই ধরা। $100 আগাম ছাড় শেষ হয়েছে 2 ডিসেম্বর 2026-এ।"
+    },
+    {
+      "text": "Send official records and the birth certificate",
+      "of": "d96443b6",
+      "at": [
+        "carmel-christian:guide.bands[0].checklistRows[3].action"
+      ],
+      "t": "অফিসিয়াল নথি ও জন্মসনদ পাঠান"
+    },
+    {
+      "text": "Include the first quarter of 2026–27. Decisions begin Feb 23 for files complete by Feb 2, 2027.",
+      "of": "e0cb841d",
+      "at": [
+        "carmel-christian:guide.bands[0].checklistRows[3].detail"
+      ],
+      "t": "2026–27-এর প্রথম কোয়ার্টার অন্তর্ভুক্ত করুন। 2 ফেব্রুয়ারি 2027-এর মধ্যে সম্পূর্ণ ফাইলের জন্য সিদ্ধান্ত জানানো শুরু হয় 23 ফেব্রুয়ারি।"
+    },
+    {
+      "text": "With the file",
+      "of": "7b9abe2c",
+      "at": [
+        "carmel-christian:guide.bands[0].checklistRows[3].due",
+        "carmel-christian:guide.bands[1].checklistRows[2].due",
+        "carmel-christian:guide.bands[2].checklistRows[2].due"
+      ],
+      "t": "ফাইলের সঙ্গে"
+    },
+    {
+      "text": "Enter your pastor’s and teacher’s email addresses",
+      "of": "39866c96",
+      "at": [
+        "carmel-christian:guide.bands[0].checklistRows[4].action",
+        "carmel-christian:guide.bands[1].checklistRows[3].action",
+        "carmel-christian:guide.bands[2].checklistRows[3].action"
+      ],
+      "t": "আপনার যাজক ও শিক্ষকের ইমেল ঠিকানা লিখুন"
+    },
+    {
+      "text": "The application system sends each recommendation request and collects the reply.",
+      "of": "cf166afa",
+      "at": [
+        "carmel-christian:guide.bands[0].checklistRows[4].detail",
+        "carmel-christian:guide.bands[1].checklistRows[3].detail",
+        "carmel-christian:guide.bands[2].checklistRows[3].detail"
+      ],
+      "t": "আবেদন ব্যবস্থাটি প্রতিটি সুপারিশের অনুরোধ পাঠায় এবং উত্তর সংগ্রহ করে।"
+    },
+    {
+      "text": "With the application",
+      "of": "72b1bf58",
+      "at": [
+        "carmel-christian:guide.bands[0].checklistRows[4].due",
+        "carmel-christian:guide.bands[1].checklistRows[3].due",
+        "carmel-christian:guide.bands[2].checklistRows[3].due",
+        "hickory-grove-christian:guide.bands[0].checklistRows[3].due",
+        "hickory-grove-christian:guide.bands[1].checklistRows[2].due",
+        "hickory-grove-christian:guide.bands[2].checklistRows[2].due",
+        "hickory-grove-christian:guide.bands[3].checklistRows[2].due",
+        "hickory-grove-christian:guide.bands[4].checklistRows[1].due",
+        "hickory-grove-christian:guide.bands[4].checklistRows[2].due",
+        "hickory-grove-christian:guide.bands[4].checklistRows[3].due"
+      ],
+      "t": "আবেদনের সঙ্গে"
+    },
+    {
+      "text": "Complete the on-campus assessment",
+      "of": "ddeeae2a",
+      "at": [
+        "carmel-christian:guide.bands[0].checklistRows[5].action",
+        "carmel-christian:guide.bands[1].checklistRows[4].action",
+        "carmel-christian:guide.bands[2].checklistRows[4].action"
+      ],
+      "t": "ক্যাম্পাসে মূল্যায়ন সম্পন্ন করুন"
+    },
+    {
+      "text": "Scheduled by the Admissions Office, at no extra charge.",
+      "of": "4519a34c",
+      "at": [
+        "carmel-christian:guide.bands[0].checklistRows[5].detail",
+        "carmel-christian:guide.bands[1].checklistRows[4].detail",
+        "carmel-christian:guide.bands[2].checklistRows[4].detail"
+      ],
+      "t": "ভর্তি দপ্তর সময় ঠিক করে, বাড়তি কোনো খরচ ছাড়াই।"
+    },
+    {
+      "text": "When scheduled",
+      "of": "3949e452",
+      "at": [
+        "carmel-christian:guide.bands[0].checklistRows[5].due",
+        "carmel-christian:guide.bands[0].checklistRows[6].due",
+        "carmel-christian:guide.bands[1].checklistRows[4].due",
+        "carmel-christian:guide.bands[1].checklistRows[5].due",
+        "carmel-christian:guide.bands[2].checklistRows[4].due",
+        "carmel-christian:guide.bands[2].checklistRows[5].due",
+        "carmel-christian:guide.bands[2].checklistRows[6].due",
+        "carmel-christian:guide.bands[2].checklistRows[7].due"
+      ],
+      "t": "নির্ধারিত সময়ে"
+    },
+    {
+      "text": "Attend the interview with both parents",
+      "of": "bc104043",
+      "at": [
+        "carmel-christian:guide.bands[0].checklistRows[6].action",
+        "carmel-christian:guide.bands[1].checklistRows[5].action",
+        "carmel-christian:guide.bands[2].checklistRows[5].action"
+      ],
+      "t": "বাবা-মা দুজনে সাক্ষাৎকারে অংশ নিন"
+    },
+    {
+      "text": "A chance for parents to share their personal story of their faith in Jesus.",
+      "of": "2027d9ef",
+      "at": [
+        "carmel-christian:guide.bands[0].checklistRows[6].detail",
+        "carmel-christian:guide.bands[1].checklistRows[5].detail",
+        "carmel-christian:guide.bands[2].checklistRows[5].detail"
+      ],
+      "t": "বাবা-মায়ের জন্য যিশুর প্রতি তাঁদের বিশ্বাসের ব্যক্তিগত গল্প জানানোর একটি সুযোগ।"
+    },
+    {
+      "text": "Bring your child to the Kindergarten Experience",
+      "of": "a37f6f02",
+      "at": [
+        "carmel-christian:guide.bands[0].checklistRows[7].action"
+      ],
+      "t": "আপনার সন্তানকে Kindergarten Experience-এ নিয়ে আসুন"
+    },
+    {
+      "text": "A Saturday morning on campus.",
+      "of": "161a41f1",
+      "at": [
+        "carmel-christian:guide.bands[0].checklistRows[7].detail"
+      ],
+      "t": "ক্যাম্পাসে একটি শনিবারের সকাল।"
+    },
+    {
+      "text": "Watch for the decision email",
+      "of": "372b331a",
+      "at": [
+        "carmel-christian:guide.bands[0].checklistRows[8].action",
+        "carmel-christian:guide.bands[1].checklistRows[7].action",
+        "carmel-christian:guide.bands[2].checklistRows[8].action",
+        "trinity-episcopal:guide.bands[0].checklistRows[7].action",
+        "trinity-episcopal:guide.bands[1].checklistRows[7].action",
+        "charlotte-prep:guide.bands[0].checklistRows[5].action",
+        "charlotte-prep:guide.bands[1].checklistRows[5].action"
+      ],
+      "t": "সিদ্ধান্তের ইমেইলের অপেক্ষায় থাকুন"
+    },
+    {
+      "text": "For files complete by Feb 2, 2027.",
+      "of": "5a273061",
+      "at": [
+        "carmel-christian:guide.bands[0].checklistRows[8].detail"
+      ],
+      "t": "2 ফেব্রুয়ারি 2027-এর মধ্যে সম্পূর্ণ ফাইলের জন্য।"
+    },
+    {
+      "text": "From Feb 23, 2027",
+      "of": "c92311a2",
+      "at": [
+        "carmel-christian:guide.bands[0].checklistRows[8].due"
+      ],
+      "t": "23 ফেব্রুয়ারি 2027 থেকে"
+    },
+    {
+      "text": "Enroll and pay the $500 Enrollment Fee",
+      "of": "471a6900",
+      "at": [
+        "carmel-christian:guide.bands[0].checklistRows[9].action"
+      ],
+      "t": "ভর্তি নিশ্চিত করুন ও $500 ভর্তি ফি দিন"
+    },
+    {
+      "text": "Non-refundable, on the 2026–27 fee schedule; fees are updated each February.",
+      "of": "a9084eac",
+      "at": [
+        "carmel-christian:guide.bands[0].checklistRows[9].detail",
+        "carmel-christian:guide.bands[1].checklistRows[8].detail",
+        "carmel-christian:guide.bands[2].checklistRows[9].detail"
+      ],
+      "t": "অফেরতযোগ্য, 2026–27 ফি তালিকা অনুযায়ী; প্রতি ফেব্রুয়ারিতে ফি হালনাগাদ হয়।"
+    },
+    {
+      "text": "At enrollment",
+      "of": "d5a0a318",
+      "at": [
+        "carmel-christian:guide.bands[0].checklistRows[9].due",
+        "carmel-christian:guide.bands[1].checklistRows[8].due",
+        "carmel-christian:guide.bands[2].checklistRows[9].due"
+      ],
+      "t": "ভর্তির সময়"
+    },
+    {
+      "text": "Shadow visit on request",
+      "of": "970cb70e",
+      "at": [
+        "carmel-christian:guide.bands[1].sublabel"
+      ],
+      "t": "অনুরোধে ছায়া-পরিদর্শন"
+    },
+    {
+      "text": "Feb 5, 2027",
+      "of": "39361ea8",
+      "at": [
+        "carmel-christian:guide.bands[1].deadlines[1].value",
+        "carmel-christian:guide.bands[2].deadlines[1].value"
+      ],
+      "t": "5 ফেব্রুয়ারি 2027"
+    },
+    {
+      "text": "financial aid application deadline",
+      "of": "114922e8",
+      "at": [
+        "carmel-christian:guide.bands[1].deadlines[1].label",
+        "carmel-christian:guide.bands[2].deadlines[1].label"
+      ],
+      "t": "আর্থিক সহায়তা আবেদনের সময়সীমা"
+    },
+    {
+      "text": "Mar 16, 2027",
+      "of": "a5b06367",
+      "at": [
+        "carmel-christian:guide.bands[1].deadlines[2].value",
+        "carmel-christian:guide.bands[2].deadlines[2].value"
+      ],
+      "t": "16 মার্চ 2027"
+    },
+    {
+      "text": "decisions begin — for files complete by Mar 2, 2027",
+      "of": "d59eb5d6",
+      "at": [
+        "carmel-christian:guide.bands[1].deadlines[2].label",
+        "carmel-christian:guide.bands[2].deadlines[2].label"
+      ],
+      "t": "সিদ্ধান্ত জানানো শুরু — 2 মার্চ 2027-এর মধ্যে সম্পূর্ণ ফাইলের জন্য"
+    },
+    {
+      "text": "by Feb 3",
+      "of": "9ee97468",
+      "at": [
+        "carmel-christian:guide.bands[1].steps[1].tag",
+        "carmel-christian:guide.bands[2].steps[1].tag"
+      ],
+      "t": "3 ফেব্রুয়ারির মধ্যে"
+    },
+    {
+      "text": "Every application is submitted online with a **non-refundable $250 application fee**, which includes on-campus admissions testing. The deadline for grades 1–12 is **February 3, 2027**. If you applied to Carmel before, contact the Admissions Office before you apply again.",
+      "of": "0e98a444",
+      "at": [
+        "carmel-christian:guide.bands[1].steps[1].detail"
+      ],
+      "t": "প্রতিটি আবেদন অনলাইনে জমা দিতে হয়, সঙ্গে **$250 অফেরতযোগ্য আবেদন ফি**, যার মধ্যে ক্যাম্পাসে ভর্তি পরীক্ষাও অন্তর্ভুক্ত। শ্রেণি 1–12-এর সময়সীমা **3 ফেব্রুয়ারি 2027**। আপনি যদি আগে Carmel-এ আবেদন করে থাকেন, আবার আবেদনের আগে ভর্তি দপ্তরের সঙ্গে যোগাযোগ করুন।"
+    },
+    {
+      "text": "Send official academic records",
+      "of": "e3cd9f21",
+      "at": [
+        "carmel-christian:guide.bands[1].steps[2].title",
+        "carmel-christian:guide.bands[1].checklistRows[2].action",
+        "carmel-christian:guide.bands[2].steps[2].title",
+        "carmel-christian:guide.bands[2].checklistRows[2].action"
+      ],
+      "t": "অফিসিয়াল শিক্ষাগত নথি পাঠান"
+    },
+    {
+      "text": "A shadow visit, if you ask for one",
+      "of": "9817a285",
+      "at": [
+        "carmel-christian:guide.bands[1].steps[6].title"
+      ],
+      "t": "চাইলে একটি ছায়া-পরিদর্শন"
+    },
+    {
+      "text": "optional",
+      "of": "49c5d8f9",
+      "at": [
+        "carmel-christian:guide.bands[1].steps[6].tag"
+      ],
+      "t": "ঐচ্ছিক"
+    },
+    {
+      "text": "Students applying for grades 1–5 **may request a shadow visit**. It is **not required** in this band.",
+      "of": "2217d190",
+      "at": [
+        "carmel-christian:guide.bands[1].steps[6].detail"
+      ],
+      "t": "শ্রেণি 1–5-এর আবেদনকারীরা **ছায়া-পরিদর্শনের অনুরোধ করতে পারে**। এই স্তরে এটি **আবশ্যিক নয়**।"
+    },
+    {
+      "text": "from Mar 16",
+      "of": "96c996a4",
+      "at": [
+        "carmel-christian:guide.bands[1].steps[7].tag",
+        "carmel-christian:guide.bands[2].steps[7].tag"
+      ],
+      "t": "16 মার্চ থেকে"
+    },
+    {
+      "text": "Once every step is done, the **Admissions Committee** makes a final review and emails the family its decision. Decisions for grades 1–12 **begin March 16, 2027**, for applicants whose files are **complete by March 2, 2027**. No time of day is published.",
+      "of": "4368f929",
+      "at": [
+        "carmel-christian:guide.bands[1].steps[7].detail",
+        "carmel-christian:guide.bands[2].steps[7].detail"
+      ],
+      "t": "সব ধাপ শেষ হলে **ভর্তি কমিটি** চূড়ান্ত পর্যালোচনা করে এবং পরিবারকে ইমেলে সিদ্ধান্ত জানায়। শ্রেণি 1–12-এর সিদ্ধান্ত জানানো **শুরু হয় 16 মার্চ 2027**, সেই আবেদনকারীদের জন্য যাদের ফাইল **2 মার্চ 2027-এর মধ্যে সম্পূর্ণ**। দিনের কোন সময়ে জানানো হয়, তা প্রকাশ করা হয়নি।"
+    },
+    {
+      "text": "On the school’s **2026–27 fee schedule**, grades 1–5 carry a **non-refundable $500 fee**, paid in full at enrollment. The schedule calls it a Re-enrollment Fee. The school updates its fees **each February** for the next school year, so check the 2027–28 amount then. No due date for enrolling after a decision is published.",
+      "of": "ed4a86c8",
+      "at": [
+        "carmel-christian:guide.bands[1].steps[8].detail"
+      ],
+      "t": "স্কুলের **2026–27 ফি তালিকা** অনুযায়ী শ্রেণি 1–5-এর জন্য **$500 অফেরতযোগ্য ফি** আছে, যা ভর্তির সময় পুরোটা দিতে হয়। তালিকায় একে Re-enrollment Fee (পুনঃভর্তি ফি) বলা হয়েছে। স্কুল **প্রতি ফেব্রুয়ারিতে** পরের স্কুলবর্ষের ফি হালনাগাদ করে, তাই তখন 2027–28-এর অঙ্কটি দেখে নিন। সিদ্ধান্তের পর ভর্তি নিশ্চিত করার কোনো শেষ তারিখ প্রকাশ করা হয়নি।"
+    },
+    {
+      "text": "Your deadline is Feb 3, 2027.",
+      "of": "09549fe7",
+      "at": [
+        "carmel-christian:guide.bands[1].checklistCallout.lead",
+        "carmel-christian:guide.bands[2].checklistCallout.lead"
+      ],
+      "t": "আপনার সময়সীমা 3 ফেব্রুয়ারি 2027।"
+    },
+    {
+      "text": "Decisions begin Mar 16, 2027, for files complete by Mar 2, 2027. Records must include the first quarter of the 2026–27 school year. After the deadline, applications are still accepted on a continuing basis, as space allows.",
+      "of": "debc3386",
+      "at": [
+        "carmel-christian:guide.bands[1].checklistCallout.text"
+      ],
+      "t": "2 মার্চ 2027-এর মধ্যে সম্পূর্ণ ফাইলের জন্য সিদ্ধান্ত জানানো শুরু হয় 16 মার্চ 2027। নথিতে 2026–27 স্কুলবর্ষের প্রথম কোয়ার্টার থাকতে হবে। সময়সীমার পরেও আসন থাকা সাপেক্ষে চলমান ভিত্তিতে আবেদন গ্রহণ করা হয়।"
+    },
+    {
+      "text": "Non-refundable; covers on-campus testing.",
+      "of": "2d3ab6fb",
+      "at": [
+        "carmel-christian:guide.bands[1].checklistRows[1].detail"
+      ],
+      "t": "অফেরতযোগ্য; ক্যাম্পাসে পরীক্ষার খরচ এতেই ধরা।"
+    },
+    {
+      "text": "Include the first quarter of 2026–27 and a birth certificate. Decisions begin Mar 16 for files complete by Mar 2, 2027.",
+      "of": "f4f580ab",
+      "at": [
+        "carmel-christian:guide.bands[1].checklistRows[2].detail",
+        "carmel-christian:guide.bands[2].checklistRows[2].detail"
+      ],
+      "t": "2026–27-এর প্রথম কোয়ার্টার ও একটি জন্মসনদ অন্তর্ভুক্ত করুন। 2 মার্চ 2027-এর মধ্যে সম্পূর্ণ ফাইলের জন্য সিদ্ধান্ত জানানো শুরু হয় 16 মার্চ।"
+    },
+    {
+      "text": "Request a shadow visit, if you want one",
+      "of": "a2203dae",
+      "at": [
+        "carmel-christian:guide.bands[1].checklistRows[6].action"
+      ],
+      "t": "চাইলে ছায়া-পরিদর্শনের অনুরোধ করুন"
+    },
+    {
+      "text": "Optional for grades 1–5.",
+      "of": "5e087339",
+      "at": [
+        "carmel-christian:guide.bands[1].checklistRows[6].detail"
+      ],
+      "t": "শ্রেণি 1–5-এর জন্য ঐচ্ছিক।"
+    },
+    {
+      "text": "Optional",
+      "of": "fdd15019",
+      "at": [
+        "carmel-christian:guide.bands[1].checklistRows[6].due"
+      ],
+      "t": "ঐচ্ছিক"
+    },
+    {
+      "text": "For files complete by Mar 2, 2027.",
+      "of": "8437d612",
+      "at": [
+        "carmel-christian:guide.bands[1].checklistRows[7].detail",
+        "carmel-christian:guide.bands[2].checklistRows[8].detail"
+      ],
+      "t": "2 মার্চ 2027-এর মধ্যে সম্পূর্ণ ফাইলের জন্য।"
+    },
+    {
+      "text": "From Mar 16, 2027",
+      "of": "74478c1d",
+      "at": [
+        "carmel-christian:guide.bands[1].checklistRows[7].due",
+        "carmel-christian:guide.bands[2].checklistRows[8].due"
+      ],
+      "t": "16 মার্চ 2027 থেকে"
+    },
+    {
+      "text": "Enroll and pay the $500 fee",
+      "of": "39df9660",
+      "at": [
+        "carmel-christian:guide.bands[1].checklistRows[8].action",
+        "carmel-christian:guide.bands[2].checklistRows[9].action"
+      ],
+      "t": "ভর্তি নিশ্চিত করুন ও $500 ফি দিন"
+    },
+    {
+      "text": "Required campus day + student interview",
+      "of": "7211ef2a",
+      "at": [
+        "carmel-christian:guide.bands[2].sublabel"
+      ],
+      "t": "আবশ্যিক ক্যাম্পাস দিবস + শিক্ষার্থীর সাক্ষাৎকার"
+    },
+    {
+      "text": "Every application is submitted online with a **non-refundable $250 application fee**, which includes on-campus admissions testing. The deadline for grades 1–12 is **February 3, 2027**. If you applied to Carmel before, contact the Admissions Office before you apply again. International students in grades 9–12 apply through the school’s separate **International Student Program**, which has its own procedures.",
+      "of": "528c27df",
+      "at": [
+        "carmel-christian:guide.bands[2].steps[1].detail"
+      ],
+      "t": "প্রতিটি আবেদন অনলাইনে জমা দিতে হয়, সঙ্গে **$250 অফেরতযোগ্য আবেদন ফি**, যার মধ্যে ক্যাম্পাসে ভর্তি পরীক্ষাও অন্তর্ভুক্ত। শ্রেণি 1–12-এর সময়সীমা **3 ফেব্রুয়ারি 2027**। আপনি যদি আগে Carmel-এ আবেদন করে থাকেন, আবার আবেদনের আগে ভর্তি দপ্তরের সঙ্গে যোগাযোগ করুন। শ্রেণি 9–12-এর আন্তর্জাতিক শিক্ষার্থীরা স্কুলের আলাদা **International Student Program**-এর মাধ্যমে আবেদন করে, যার নিজস্ব প্রক্রিয়া আছে।"
+    },
+    {
+      "text": "Parent interview and a student interview",
+      "of": "ee6c0e1c",
+      "at": [
+        "carmel-christian:guide.bands[2].steps[5].title"
+      ],
+      "t": "অভিভাবকের সাক্ষাৎকার ও শিক্ষার্থীর সাক্ষাৎকার"
+    },
+    {
+      "text": "The school schedules **a formal interview with both parents**. In its words: \"Carmel serves families who are Christ-followers. The primary purpose of this interview is for the parents to share their personal story of their faith in Jesus.\" Applicants for grades 6–12 also have **a brief interview with the principal**.",
+      "of": "ff0b6b5d",
+      "at": [
+        "carmel-christian:guide.bands[2].steps[5].detail"
+      ],
+      "t": "স্কুল **বাবা-মা দুজনের সঙ্গে একটি আনুষ্ঠানিক সাক্ষাৎকার** নির্ধারণ করে। স্কুলের ভাষায়: \"Carmel খ্রিষ্টের অনুসারী পরিবারগুলোর সেবা করে। এই সাক্ষাৎকারের মূল উদ্দেশ্য হলো বাবা-মা যেন যিশুর প্রতি তাঁদের বিশ্বাসের ব্যক্তিগত গল্প জানাতে পারেন।\" শ্রেণি 6–12-এর আবেদনকারীদের **প্রধান শিক্ষকের সঙ্গে একটি সংক্ষিপ্ত সাক্ষাৎকারও** হয়।"
+    },
+    {
+      "text": "A required day on campus",
+      "of": "8d9562bd",
+      "at": [
+        "carmel-christian:guide.bands[2].steps[6].title"
+      ],
+      "t": "ক্যাম্পাসে একটি আবশ্যিক দিন"
+    },
+    {
+      "text": "Applicants for grades 6–12 **spend a day on campus** to get \"a taste of student life at Carmel Christian.\" The school says: \"This visit is a requirement for 6th-12th grade students.\"",
+      "of": "e8265271",
+      "at": [
+        "carmel-christian:guide.bands[2].steps[6].detail"
+      ],
+      "t": "শ্রেণি 6–12-এর আবেদনকারীরা \"Carmel Christian-এর শিক্ষার্থী জীবনের একটু স্বাদ\" পেতে **ক্যাম্পাসে একটি দিন কাটায়**। স্কুল বলে: \"এই পরিদর্শন 6-12 শ্রেণির শিক্ষার্থীদের জন্য আবশ্যিক।\""
+    },
+    {
+      "text": "On the school’s **2026–27 fee schedule**, grades 6–12 carry a **non-refundable $500 fee**, paid in full at enrollment. The schedule calls it a Re-enrollment Fee. The school updates its fees **each February** for the next school year, so check the 2027–28 amount then. No due date for enrolling after a decision is published.",
+      "of": "b8dabcb1",
+      "at": [
+        "carmel-christian:guide.bands[2].steps[8].detail"
+      ],
+      "t": "স্কুলের **2026–27 ফি তালিকা** অনুযায়ী শ্রেণি 6–12-এর জন্য **$500 অফেরতযোগ্য ফি** আছে, যা ভর্তির সময় পুরোটা দিতে হয়। তালিকায় একে Re-enrollment Fee (পুনঃভর্তি ফি) বলা হয়েছে। স্কুল **প্রতি ফেব্রুয়ারিতে** পরের স্কুলবর্ষের ফি হালনাগাদ করে, তাই তখন 2027–28-এর অঙ্কটি দেখে নিন। সিদ্ধান্তের পর ভর্তি নিশ্চিত করার কোনো শেষ তারিখ প্রকাশ করা হয়নি।"
+    },
+    {
+      "text": "Decisions begin Mar 16, 2027, for files complete by Mar 2, 2027. The day on campus is required in this band, and your child also meets briefly with the principal. After the deadline, applications are still accepted on a continuing basis, as space allows.",
+      "of": "af682bf6",
+      "at": [
+        "carmel-christian:guide.bands[2].checklistCallout.text"
+      ],
+      "t": "2 মার্চ 2027-এর মধ্যে সম্পূর্ণ ফাইলের জন্য সিদ্ধান্ত জানানো শুরু হয় 16 মার্চ 2027। এই স্তরে ক্যাম্পাসে দিনটি আবশ্যিক, এবং আপনার সন্তান প্রধান শিক্ষকের সঙ্গেও সংক্ষিপ্ত সাক্ষাৎ করে। সময়সীমার পরেও আসন থাকা সাপেক্ষে চলমান ভিত্তিতে আবেদন গ্রহণ করা হয়।"
+    },
+    {
+      "text": "Non-refundable; covers on-campus testing. International students in grades 9–12 apply through a separate program.",
+      "of": "6ef560a4",
+      "at": [
+        "carmel-christian:guide.bands[2].checklistRows[1].detail"
+      ],
+      "t": "অফেরতযোগ্য; ক্যাম্পাসে পরীক্ষার খরচ এতেই ধরা। শ্রেণি 9–12-এর আন্তর্জাতিক শিক্ষার্থীরা আলাদা একটি প্রোগ্রামের মাধ্যমে আবেদন করে।"
+    },
+    {
+      "text": "Student interview with the principal",
+      "of": "00fbea30",
+      "at": [
+        "carmel-christian:guide.bands[2].checklistRows[6].action"
+      ],
+      "t": "প্রধান শিক্ষকের সঙ্গে শিক্ষার্থীর সাক্ষাৎকার"
+    },
+    {
+      "text": "A brief interview, required for grades 6–12.",
+      "of": "c9521221",
+      "at": [
+        "carmel-christian:guide.bands[2].checklistRows[6].detail"
+      ],
+      "t": "একটি সংক্ষিপ্ত সাক্ষাৎকার, শ্রেণি 6–12-এর জন্য আবশ্যিক।"
+    },
+    {
+      "text": "Spend the required day on campus",
+      "of": "a7f724d9",
+      "at": [
+        "carmel-christian:guide.bands[2].checklistRows[7].action"
+      ],
+      "t": "ক্যাম্পাসে আবশ্যিক দিনটি কাটান"
+    },
+    {
+      "text": "A taste of student life; required for grades 6–12.",
+      "of": "6eae221c",
+      "at": [
+        "carmel-christian:guide.bands[2].checklistRows[7].detail"
+      ],
+      "t": "শিক্ষার্থী জীবনের একটু স্বাদ; শ্রেণি 6–12-এর জন্য আবশ্যিক।"
+    },
+    {
+      "text": "Tuition assistance is awarded each year to families who show **verified financial need**. Apply through **FACTS**, the school’s tuition management company. Aid applications are **due February 5, 2027**, two days after the grades 1–12 application deadline. The **Carmel Christian Financial Aid Committee** decides every award.",
+      "of": "2e2e8f84",
+      "at": [
+        "carmel-christian:guide.aid.text"
+      ],
+      "t": "**যাচাইকৃত আর্থিক প্রয়োজন** দেখাতে পারা পরিবারগুলোকে প্রতি বছর টিউশন সহায়তা দেওয়া হয়। স্কুলের টিউশন ব্যবস্থাপনা প্রতিষ্ঠান **FACTS**-এর মাধ্যমে আবেদন করুন। সহায়তার আবেদন **জমার শেষ তারিখ 5 ফেব্রুয়ারি 2027**, শ্রেণি 1–12-এর আবেদনের সময়সীমার দুই দিন পরে। প্রতিটি সহায়তার সিদ্ধান্ত নেয় **Carmel Christian Financial Aid Committee**।"
+    },
+    {
+      "text": "Application deadline",
+      "of": "25e476d3",
+      "at": [
+        "carmel-christian:guide.comparison.rows[0].label"
+      ],
+      "t": "আবেদনের সময়সীমা"
+    },
+    {
+      "text": "Early application",
+      "of": "e6a1727a",
+      "at": [
+        "carmel-christian:guide.comparison.rows[1].label"
+      ],
+      "t": "আগাম আবেদন"
+    },
+    {
+      "text": "Dec 2, 2026 — $100 off the application fee",
+      "of": "1698b42e",
+      "at": [
+        "carmel-christian:guide.comparison.rows[1].cells.k"
+      ],
+      "t": "2 ডিসেম্বর 2026 — আবেদন ফি থেকে $100 ছাড়"
+    },
+    {
+      "text": "None published",
+      "of": "de8a893d",
+      "at": [
+        "carmel-christian:guide.comparison.rows[1].cells.g15",
+        "carmel-christian:guide.comparison.rows[1].cells.g612"
+      ],
+      "t": "কিছুই প্রকাশিত নয়"
+    },
+    {
+      "text": "Age cutoff",
+      "of": "111418a1",
+      "at": [
+        "carmel-christian:guide.comparison.rows[2].label"
+      ],
+      "t": "বয়সের সীমা"
+    },
+    {
+      "text": "Five by July 31st of the school year",
+      "of": "df401f9e",
+      "at": [
+        "carmel-christian:guide.comparison.rows[2].cells.k"
+      ],
+      "t": "স্কুলবর্ষের 31 জুলাইয়ের মধ্যে বয়স পাঁচ"
+    },
+    {
+      "text": "Records",
+      "of": "593ef94d",
+      "at": [
+        "carmel-christian:guide.comparison.rows[3].label"
+      ],
+      "t": "নথি"
+    },
+    {
+      "text": "Official records, including the first quarter of 2026–27, and a birth certificate",
+      "of": "26e644e7",
+      "at": [
+        "carmel-christian:guide.comparison.rows[3].cells.all"
+      ],
+      "t": "অফিসিয়াল নথি, 2026–27-এর প্রথম কোয়ার্টারসহ, এবং একটি জন্মসনদ"
+    },
+    {
+      "text": "Campus visit",
+      "of": "60b548cb",
+      "at": [
+        "carmel-christian:guide.comparison.rows[4].label"
+      ],
+      "t": "ক্যাম্পাস পরিদর্শন"
+    },
+    {
+      "text": "Kindergarten Experience — Saturday, Jan 9, 2027",
+      "of": "b0a5c385",
+      "at": [
+        "carmel-christian:guide.comparison.rows[4].cells.k"
+      ],
+      "t": "Kindergarten Experience — শনিবার, 9 জানুয়ারি 2027"
+    },
+    {
+      "text": "Shadow visit — optional, on request",
+      "of": "32389936",
+      "at": [
+        "carmel-christian:guide.comparison.rows[4].cells.g15"
+      ],
+      "t": "ছায়া-পরিদর্শন — ঐচ্ছিক, অনুরোধে"
+    },
+    {
+      "text": "A day on campus — required",
+      "of": "076ba731",
+      "at": [
+        "carmel-christian:guide.comparison.rows[4].cells.g612"
+      ],
+      "t": "ক্যাম্পাসে একটি দিন — আবশ্যিক"
+    },
+    {
+      "text": "Interviews",
+      "of": "47d728c5",
+      "at": [
+        "carmel-christian:guide.comparison.rows[5].label"
+      ],
+      "t": "সাক্ষাৎকার"
+    },
+    {
+      "text": "Both parents",
+      "of": "066e97ef",
+      "at": [
+        "carmel-christian:guide.comparison.rows[5].cells.k",
+        "carmel-christian:guide.comparison.rows[5].cells.g15"
+      ],
+      "t": "বাবা-মা দুজনেই"
+    },
+    {
+      "text": "Both parents + a brief student interview with the principal",
+      "of": "352440d6",
+      "at": [
+        "carmel-christian:guide.comparison.rows[5].cells.g612"
+      ],
+      "t": "বাবা-মা দুজনেই + প্রধান শিক্ষকের সঙ্গে শিক্ষার্থীর একটি সংক্ষিপ্ত সাক্ষাৎকার"
+    },
+    {
+      "text": "Decisions begin",
+      "of": "9e3745d5",
+      "at": [
+        "carmel-christian:guide.comparison.rows[6].label"
+      ],
+      "t": "সিদ্ধান্ত জানানো শুরু"
+    },
+    {
+      "text": "Feb 23, 2027 — files complete by Feb 2, 2027",
+      "of": "d2808615",
+      "at": [
+        "carmel-christian:guide.comparison.rows[6].cells.k"
+      ],
+      "t": "23 ফেব্রুয়ারি 2027 — 2 ফেব্রুয়ারি 2027-এর মধ্যে সম্পূর্ণ ফাইল"
+    },
+    {
+      "text": "Mar 16, 2027 — files complete by Mar 2, 2027",
+      "of": "e4791673",
+      "at": [
+        "carmel-christian:guide.comparison.rows[6].cells.g15",
+        "carmel-christian:guide.comparison.rows[6].cells.g612"
+      ],
+      "t": "16 মার্চ 2027 — 2 মার্চ 2027-এর মধ্যে সম্পূর্ণ ফাইল"
+    },
+    {
+      "text": "A non-refundable $250 application fee that includes on-campus testing · pastor and teacher recommendations, requested by the application system · an on-campus assessment the school schedules and does not name · a formal interview with both parents about their faith in Jesus · a decision by email after the Admissions Committee’s final review · a non-refundable $500 fee at enrollment on the 2026–27 fee schedule · applications accepted on a continuing basis after the deadlines, as space allows",
+      "of": "e3da018d",
+      "at": [
+        "carmel-christian:guide.comparison.rows[7].cells.all"
+      ],
+      "t": "$250 অফেরতযোগ্য আবেদন ফি, যার মধ্যে ক্যাম্পাসে পরীক্ষা অন্তর্ভুক্ত · যাজক ও শিক্ষকের সুপারিশ, যার অনুরোধ আবেদন ব্যবস্থাই পাঠায় · ক্যাম্পাসে একটি মূল্যায়ন, যার সময় স্কুল ঠিক করে এবং যার নাম বলে না · যিশুর প্রতি বিশ্বাস নিয়ে বাবা-মা দুজনের সঙ্গে একটি আনুষ্ঠানিক সাক্ষাৎকার · ভর্তি কমিটির চূড়ান্ত পর্যালোচনার পর ইমেলে সিদ্ধান্ত · 2026–27 ফি তালিকা অনুযায়ী ভর্তির সময় $500 অফেরতযোগ্য ফি · সময়সীমার পরেও আসন থাকা সাপেক্ষে চলমান ভিত্তিতে আবেদন গ্রহণ"
+    },
+    {
+      "text": "1145 Pineville-Matthews Road, Matthews, NC 28105 · admissions 704-849-9723, option 2 · admissions@carmelchristian.org",
+      "of": "7ace64ab",
+      "at": [
+        "carmel-christian:guide.contacts.address"
+      ],
+      "t": "1145 Pineville-Matthews Road, Matthews, NC 28105 · ভর্তি 704-849-9723, অপশন 2 · admissions@carmelchristian.org"
+    },
+    {
+      "text": "704-849-9723, option 2 · admissions@carmelchristian.org",
+      "of": "076beaaf",
+      "at": [
+        "carmel-christian:guide.contacts.people[0].detail"
+      ],
+      "t": "704-849-9723, অপশন 2 · admissions@carmelchristian.org"
+    },
+    {
+      "text": "Director of Admissions",
+      "of": "7693bd9c",
+      "at": [
+        "carmel-christian:guide.contacts.people[1].detail"
+      ],
+      "t": "ভর্তি পরিচালক"
+    },
+    {
+      "text": "Admissions Assistant",
+      "of": "a76bd20f",
+      "at": [
+        "carmel-christian:guide.contacts.people[2].detail",
+        "carmel-christian:guide.contacts.people[3].detail",
+        "carmel-christian:guide.contacts.people[4].detail"
+      ],
+      "t": "ভর্তি সহকারী"
+    },
+    {
+      "text": "Apply: the online application at carmelchristian.org · it sends your pastor and teacher recommendation requests for you",
+      "of": "bc45f7ca",
+      "at": [
+        "carmel-christian:guide.checklist.portalNote"
+      ],
+      "t": "আবেদন: carmelchristian.org-এর অনলাইন আবেদন · এটি আপনার হয়ে যাজক ও শিক্ষকের কাছে সুপারিশের অনুরোধ পাঠায়"
+    },
+    {
+      "text": "Apply for tuition assistance through FACTS, the school’s tuition management company.",
+      "of": "f359ec9d",
+      "at": [
+        "carmel-christian:guide.checklist.aidPanel.items[0]"
+      ],
+      "t": "স্কুলের টিউশন ব্যবস্থাপনা প্রতিষ্ঠান FACTS-এর মাধ্যমে টিউশন সহায়তার জন্য আবেদন করুন।"
+    },
+    {
+      "text": "Aid applications are due February 5, 2027.",
+      "of": "c08009c2",
+      "at": [
+        "carmel-christian:guide.checklist.aidPanel.items[1]"
+      ],
+      "t": "সহায়তার আবেদন জমার শেষ তারিখ 5 ফেব্রুয়ারি 2027।"
+    },
+    {
+      "text": "Aid goes to families who show verified financial need, and the Carmel Christian Financial Aid Committee decides every award.",
+      "of": "0f4622fe",
+      "at": [
+        "carmel-christian:guide.checklist.aidPanel.items[2]"
+      ],
+      "t": "যাচাইকৃত আর্থিক প্রয়োজন দেখাতে পারা পরিবারগুলো সহায়তা পায়, এবং প্রতিটি সহায়তার সিদ্ধান্ত নেয় Carmel Christian Financial Aid Committee।"
+    },
+    {
+      "text": "Admissions — 704-849-9723, option 2 · admissions@carmelchristian.org",
+      "of": "933cf663",
+      "at": [
+        "carmel-christian:guide.checklist.contactPanel.lines[0]"
+      ],
+      "t": "ভর্তি — 704-849-9723, অপশন 2 · admissions@carmelchristian.org"
+    },
+    {
+      "text": "1145 Pineville-Matthews Road, Matthews, NC 28105",
+      "of": "1629a5a2",
+      "at": [
+        "carmel-christian:guide.checklist.contactPanel.lines[1]"
+      ],
+      "t": "1145 Pineville-Matthews Road, Matthews, NC 28105"
+    },
+    {
+      "text": "Debbie Blankenburg, Director of Admissions",
+      "of": "8703816a",
+      "at": [
+        "carmel-christian:guide.checklist.contactPanel.lines[2]"
+      ],
+      "t": "Debbie Blankenburg, ভর্তি পরিচালক"
+    },
+    {
+      "text": "Dates are the 2027–28 entry cycle as published on carmelchristian.org, retrieved December 18, 2026, from the school’s admissions process page and its 2027–2028 Admissions Calendar. The $500 enrollment fee is from the 2026–27 fee schedule; the school updates its fees each February. Cycle dates shift year to year, so check the live site before acting. Compiled by Charlotte School Compare; not affiliated with Carmel Christian School.",
+      "of": "7b796669",
+      "at": [
+        "carmel-christian:guide.checklist.disclaimer"
+      ],
+      "t": "তারিখগুলো 2027–28 ভর্তি চক্রের, যেমনটি carmelchristian.org-এ প্রকাশিত; 18 ডিসেম্বর 2026-এ স্কুলের ভর্তি প্রক্রিয়ার পাতা এবং এর 2027–2028 Admissions Calendar থেকে সংগৃহীত। $500 ভর্তি ফি 2026–27 ফি তালিকা থেকে নেওয়া; স্কুল প্রতি ফেব্রুয়ারিতে ফি হালনাগাদ করে। চক্রের তারিখ বছরে বছরে বদলায়, তাই পদক্ষেপ নেওয়ার আগে সরাসরি সাইটে যাচাই করুন। Charlotte School Compare কর্তৃক সংকলিত; Carmel Christian School-এর সঙ্গে সংযুক্ত নয়।"
+    },
+    {
       "text": "Pick your child's entry point and the guide personalizes: the full application sequence in order, the 2027–28 application windows, and the forms and testing for that band. You also get a printable checklist to take with you. Every domestic applicant follows the same main steps. But the priority window opens two weeks early for church members, Early Education Center families and current-student siblings. The F-1 international process is separate from start to finish.",
       "of": "4f823b92",
       "at": [
@@ -6829,14 +8098,6 @@
         "hickory-grove-christian:guide.bands[0].steps[1].title"
       ],
       "t": "আপনার সন্তান কোন শ্রেণির জন্য যোগ্য তা যাচাই করুন"
-    },
-    {
-      "text": "before applying",
-      "of": "1130444e",
-      "at": [
-        "hickory-grove-christian:guide.bands[0].steps[1].tag"
-      ],
-      "t": "আবেদনের আগে"
     },
     {
       "text": "The two youngest grades are split by birthday. A child turning five **by October 16** of the school year applied for is eligible for **Kindergarten (K5)**. A child turning five **on or before April 16** is eligible for **Transitional Kindergarten (TK)**. The school describes TK as a bridge between preschool and kindergarten that gives a child time to build the basic skills kindergarten expects. The birthday is not the whole decision; see the readiness screening below. TK is the earliest K–12 entry point. Younger children are enrolled through the **Early Education Center** office, not through this process.",
@@ -7025,14 +8286,6 @@
       "t": "K5-এর জন্য 16 অক্টোবর-এর মধ্যে পাঁচ বছর; TK-এর জন্য 16 এপ্রিল বা তার আগে পাঁচ বছর। যাচাইয়েও প্রস্তুতি বিবেচনায় আসে।"
     },
     {
-      "text": "Before applying",
-      "of": "4537836e",
-      "at": [
-        "hickory-grove-christian:guide.bands[0].checklistRows[1].due"
-      ],
-      "t": "আবেদনের আগে"
-    },
-    {
       "text": "Apply in the FACTS portal for your campus and pay the application fee",
       "of": "b5ed2dfd",
       "at": [
@@ -7078,20 +8331,6 @@
         "hickory-grove-christian:guide.bands[3].checklistRows[2].detail"
       ],
       "t": "দুটোই আবেদনের সঙ্গেই যায়।"
-    },
-    {
-      "text": "With the application",
-      "of": "72b1bf58",
-      "at": [
-        "hickory-grove-christian:guide.bands[0].checklistRows[3].due",
-        "hickory-grove-christian:guide.bands[1].checklistRows[2].due",
-        "hickory-grove-christian:guide.bands[2].checklistRows[2].due",
-        "hickory-grove-christian:guide.bands[3].checklistRows[2].due",
-        "hickory-grove-christian:guide.bands[4].checklistRows[1].due",
-        "hickory-grove-christian:guide.bands[4].checklistRows[2].due",
-        "hickory-grove-christian:guide.bands[4].checklistRows[3].due"
-      ],
-      "t": "আবেদনের সঙ্গে"
     },
     {
       "text": "Complete the Information form",
@@ -8695,15 +9934,6 @@
       "t": "দুই স্তরেই মূল ধাপগুলো একই: পরিদর্শন → FACTS-এর মাধ্যমে ফি সহ আবেদন → সুপারিশপত্র ও ট্রান্সক্রিপ্ট → পরীক্ষা → ক্যাম্পাসে একটি দিন বা পর্যবেক্ষণ পর্ব → সিদ্ধান্ত। যা বদলায় তা হলো সময়সূচি, আপনার সন্তান কোন পরীক্ষা দেবে, আর কে তা নেবে। ফল যা-ই হোক, প্রক্রিয়া সম্পূর্ণ করা প্রতিটি পরিবারকেই ভর্তি দলের সঙ্গে একটি Follow-Up Conference-এ আমন্ত্রণ জানানো হয়।"
     },
     {
-      "text": "Kindergarten",
-      "of": "68541d89",
-      "at": [
-        "trinity-episcopal:guide.bands[0].label",
-        "trinity-episcopal:guide.bands[0].title"
-      ],
-      "t": "Kindergarten"
-    },
-    {
       "text": "Earlier calendar · WPPSI-IV through CAIS",
       "of": "bdaa2404",
       "at": [
@@ -9016,17 +10246,6 @@
         "trinity-episcopal:guide.bands[1].checklistRows[6].due"
       ],
       "t": "নভেম্বর 2026 থেকে"
-    },
-    {
-      "text": "Watch for the decision email",
-      "of": "372b331a",
-      "at": [
-        "trinity-episcopal:guide.bands[0].checklistRows[7].action",
-        "trinity-episcopal:guide.bands[1].checklistRows[7].action",
-        "charlotte-prep:guide.bands[0].checklistRows[5].action",
-        "charlotte-prep:guide.bands[1].checklistRows[5].action"
-      ],
-      "t": "সিদ্ধান্তের ইমেইলের অপেক্ষায় থাকুন"
     },
     {
       "text": "Emailed Friday, February 26, 2027.",
