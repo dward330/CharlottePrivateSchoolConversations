@@ -39,6 +39,11 @@
  *   VITE_NEW_FLAGS_FIXTURE=1 npx vite           # http://localhost:5173
  *   npm run audit:newcontent -- --fixture
  * --langs en,ar,hi (default) picks the locales; Phase 2 adds more.
+ * A locale whose catalog has no `newFlag` key yet renders the English label
+ * (i18next falls back); that is printed as "awaiting translation", not failed,
+ * so an English-first Phase 1 runs clean. --require-translations makes it a
+ * finding: Phase 2 runs with it. A key that IS in the catalog must render
+ * exactly as written there.
  *
  * Exit 0 clean · 1 findings · 2 bad usage or the server is unreachable.
  */
@@ -65,7 +70,14 @@ const DAY = 86_400_000
 const manifest = JSON.parse(readFileSync(join(ROOT, 'src/data/schools.json'), 'utf8'))
 const catalog = (lang) => JSON.parse(readFileSync(join(ROOT, `src/locales/${lang}.json`), 'utf8'))
 const EN = catalog('en')
-const label = (lang, key) => catalog(lang).newFlag?.[key] ?? EN.newFlag[key]
+const REQUIRE_TRANSLATIONS = args.includes('--require-translations')
+const untranslated = new Set()
+const label = (lang, key) => {
+  const own = catalog(lang).newFlag?.[key]
+  if (own !== undefined || lang === 'en') return own ?? EN.newFlag[key]
+  untranslated.add(`${lang} newFlag.${key}`)
+  return EN.newFlag[key]
+}
 const areaHref = (slug) =>
   '#' + linkName(EN.topics?.[slug] ?? manifest.topics.find((t) => t.slug === slug)?.name ?? slug)
 
@@ -396,6 +408,11 @@ for (const tg of targets) {
 }
 await browser.close()
 
+if (untranslated.size) {
+  const msg = `newFlag key(s) not in the catalog, rendered in English: ${[...untranslated].sort().join(', ')}`
+  if (REQUIRE_TRANSLATIONS) { findings.push(msg); console.log(`\n✗ ${msg}`) }
+  else console.log(`\nAwaiting translation (Phase 2): ${[...untranslated].sort().join(', ')}`)
+}
 if (notes.length) console.log(`\n${notes.length} note(s): a side-list row changes shape with its tag in a non-English locale (no layout shift).`)
 console.log(`\n${findings.length ? `✗ ${findings.length} finding(s)` : '✓ clean'} — screenshots in ${SHOTS}`)
 process.exit(findings.length ? 1 : 0)

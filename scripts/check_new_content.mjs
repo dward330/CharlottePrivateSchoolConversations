@@ -13,7 +13,10 @@
  *     COMPARE_DEFERRED_TOPICS, or held by no school with a high school);
  *   - a `card` key that is not one of that area's cards (the §2 prose keys and
  *     §3 structured keys of .claude/docs/DATA-SCHEMA.md; for course-offerings,
- *     linkName() of the school's division titles);
+ *     linkName() of the school's division titles). NOT CHECKED: whether the
+ *     named school renders that card. A key the area has but the school does
+ *     not passes and simply shows nothing; `npm run audit:newcontent` fails it
+ *     ("registry card … is not on the page") when that school is a target;
  *   - a duplicate entry;
  *   - an isNewAt() boundary self-test, or the dev fixture leaking outside the
  *     dev server.

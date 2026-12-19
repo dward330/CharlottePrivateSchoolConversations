@@ -52,7 +52,7 @@ export const NEW_CONTENT: readonly NewContentEntry[] = [
   // Faith & Spiritual Life
   { kind: 'area', school: 'charlotte-christian', area: 'faith-spiritual-life', addedOn: '2026-11-27' }, // 4920f9b2 #537
   { kind: 'area', school: 'hickory-grove-christian', area: 'faith-spiritual-life', addedOn: '2026-11-27' }, // 6c51fcbb #539
-  { kind: 'area', school: 'covenant-day', area: 'faith-spiritual-life', addedOn: '2026-11-28' }, // 255feaaf
+  { kind: 'area', school: 'covenant-day', area: 'faith-spiritual-life', addedOn: '2026-11-28' }, // 255feaaf #541
   { kind: 'area', school: 'carmel-christian', area: 'faith-spiritual-life', addedOn: '2026-11-29' }, // bf22cb23 #544
   { kind: 'area', school: 'charlotte-catholic', area: 'faith-spiritual-life', addedOn: '2026-11-30' }, // 30b7ff8d #545
   { kind: 'area', school: 'trinity-episcopal', area: 'faith-spiritual-life', addedOn: '2026-11-30' }, // b46b3aa2 #546
@@ -66,7 +66,7 @@ export const NEW_CONTENT: readonly NewContentEntry[] = [
   { kind: 'area', school: 'charlotte-country-day', area: 'school-at-a-glance', addedOn: '2026-12-14' }, // bcb186db #582
   { kind: 'area', school: 'charlotte-latin', area: 'school-at-a-glance', addedOn: '2026-12-15' }, // 8afd78d5 #585
   { kind: 'area', school: 'providence-day', area: 'school-at-a-glance', addedOn: '2026-12-16' }, // f87f977c #587
-  { kind: 'area', school: 'charlotte-christian', area: 'school-at-a-glance', addedOn: '2026-12-16' }, // baceb5b5
+  { kind: 'area', school: 'charlotte-christian', area: 'school-at-a-glance', addedOn: '2026-12-16' }, // baceb5b5 #588
   { kind: 'area', school: 'cannon', area: 'school-at-a-glance', addedOn: '2026-12-16' }, // aaa9b570 #591
   { kind: 'area', school: 'davidson-day', area: 'school-at-a-glance', addedOn: '2026-12-16' }, // 7c824332 #593
   { kind: 'area', school: 'charlotte-catholic', area: 'school-at-a-glance', addedOn: '2026-12-17' }, // 5c8d316e #594

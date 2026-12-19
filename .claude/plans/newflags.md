@@ -215,14 +215,14 @@ Script: `/private/tmp/claude-501/s/856574150333/scratchpad/newflags_retro.mjs` (
 not committed).
 
 **Findings in short:** no new school; no new card in an area a school already had (every
-new card arrived with its area); 25 new school × area pairs; 2 new Compare cells.
+new card arrived with its area); 28 new school × area pairs; 2 new Compare cells.
 
 | # | Kind | Item | School | addedOn (UTC) | Expires (start of) | Commit |
 |---|---|---|---|---|---|---|
 | 1 | area | Read Reviews | all 13 schools (13 entries) | 2026-11-26 | 2026-12-26 | `fd22a339` #527 |
 | 2 | area | Faith & Spiritual Life | Charlotte Christian | 2026-11-27 | 2026-12-27 | `4920f9b2` #537 |
 | 3 | area | Faith & Spiritual Life | Hickory Grove Christian | 2026-11-27 | 2026-12-27 | `6c51fcbb` #539 |
-| 4 | area | Faith & Spiritual Life | Covenant Day | 2026-11-28 | 2026-12-28 | `255feaaf` |
+| 4 | area | Faith & Spiritual Life | Covenant Day | 2026-11-28 | 2026-12-28 | `255feaaf` #541 |
 | 5 | area | Faith & Spiritual Life | Carmel Christian | 2026-11-29 | 2026-12-29 | `bf22cb23` #544 |
 | 6 | area | Faith & Spiritual Life | Charlotte Catholic | 2026-11-30 | 2026-12-30 | `30b7ff8d` #545 |
 | 7 | area | Faith & Spiritual Life | Trinity Episcopal | 2026-11-30 | 2026-12-30 | `b46b3aa2` #546 |
@@ -232,7 +232,7 @@ new card arrived with its area); 25 new school × area pairs; 2 new Compare cell
 | 11 | area | School at a Glance | Charlotte Country Day | 2026-12-14 | 2027-01-13 | `bcb186db` #582 |
 | 12 | area | School at a Glance | Charlotte Latin | 2026-12-15 | 2027-01-14 | `8afd78d5` #585 |
 | 13 | area | School at a Glance | Providence Day | 2026-12-16 | 2027-01-15 | `f87f977c` #587 |
-| 14 | area | School at a Glance | Charlotte Christian | 2026-12-16 | 2027-01-15 | `baceb5b5` |
+| 14 | area | School at a Glance | Charlotte Christian | 2026-12-16 | 2027-01-15 | `baceb5b5` #588 |
 | 15 | area | School at a Glance | Cannon | 2026-12-16 | 2027-01-15 | `aaa9b570` #591 |
 | 16 | area | School at a Glance | Davidson Day | 2026-12-16 | 2027-01-15 | `7c824332` #593 |
 | 17 | area | School at a Glance | Charlotte Catholic | 2026-12-17 | 2027-01-16 | `5c8d316e` #594 |
@@ -438,12 +438,16 @@ UI chrome only: the `newFlag` group in the nine catalogs in `TRANSLATED`
 `fr.json`, `fa.json`, `it.json`, `hi.json`, `ar.json`. No prose overlay is involved
 (`PROSE_TRANSLATED` is untouched).
 
+0. **Guard (review pass 1, #3):** `check:chrome` does NOT list missing `newFlag` keys (it
+   audits skipped prose fields, not new catalog keys), so before and after translating, run
+   `node -e "for (const l of ['es','bn','ht','te','fr','fa','it','hi','ar']) { const c = require('./src/locales/' + l + '.json'); if (!c.newFlag?.new || !c.newFlag?.newSchool) { console.log('missing', l); process.exitCode = 1 } }"`
+   and run every `audit:newcontent` below with `--require-translations`.
 1. **Translate `newFlag.new` and `newFlag.newSchool`** in each of the nine files. A badge
    form, short (it sits in a 9.5–11px tab), and a gender form that reads correctly on its
    own (fr `Nouveau` / `Nouvelle école`, es `Nuevo` / `Nuevo colegio`, it `Nuovo` /
    `Nuova scuola`). Register per each locale's rollout doc in `.claude/docs/`
    (`prose-translation-*.md`; Hindi standard मानक हिन्दी, Kreyòl not drifting to French).
-2. **Re-run `npm run audit:newcontent`** in `es`, `fr`, `bn`, `te`, `hi`, `fa`, `ar`: the
+2. **Re-run `npm run audit:newcontent -- --require-translations --langs es,fr,bn,te,hi,fa,ar`**: the
    translated tab must stay inside its chip and must not wrap. In `bn`, `hi` and `te`,
    check whether any vowel mark draws outside the fill at `line-height: 1`; if one does,
    add `line-height: 1.25` for that script to the `.nf-tab`/`.nf-tag` reset rule and
@@ -501,7 +505,8 @@ UI chrome only: the `newFlag` group in the nine catalogs in `TRANSLATED`
 
 ### Phase 2 — Locales
 
-- [ ] `npm run check:chrome` — no key awaiting translation in any of the ten catalogs.
+- [ ] The step 0 `node -e` catalog check exits 0 (`check:chrome` cannot see these keys;
+      review pass 1, #3).
 - [ ] `npm run audit:newcontent` in the seven locales listed in Phase 2 step 2 — pass.
 - [ ] Hand spot-check in `es` and `hi` (the standing pair) in a real browser, plus `ar`
       for the mirrored tab.
@@ -553,6 +558,11 @@ UI chrome only: the `newFlag` group in the nine catalogs in `TRANSLATED`
   in the audit, and no English row changes today (Providence Day's two-line Learning
   Support row is 61px either way). The audit prints the non-English cases as notes. Raised with the user at the
   English review.
+- **Step 8's note about `check:chrome` was wrong** (review pass 1, #3): it lists skipped
+  prose fields that promise a chrome key, not new catalog keys, so it says nothing about
+  `newFlag`. Phase 2 now carries its own catalog check (step 0) and runs the audit with
+  `--require-translations`; in Phase 1 the audit prints the nine locales' two keys as
+  "awaiting translation".
 - **The fixture audit ran on port 5183**: 5173 was the developer's own dev server, without
   the fixture. `--base` takes any port.
 

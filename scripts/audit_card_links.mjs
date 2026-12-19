@@ -244,7 +244,12 @@ async function probe(c, path, targetId, toggle = false) {
         atBottom: window.scrollY + innerHeight >= document.documentElement.scrollHeight - 2,
         /* The table of contents must select the area the link landed in. */
         area: (el?.closest('.topic-section') ?? el)?.querySelector('.topic-section-head h2')?.textContent.trim() ?? null,
-        chip: [...document.querySelectorAll('.chip.is-active')].map((c) => c.textContent.trim()).join(' | '),
+        /* A NEW flag (plan newflags) is real text inside the chip; compare the label alone. */
+        chip: [...document.querySelectorAll('.chip.is-active')].map((c) => {
+          const k = c.cloneNode(true)
+          k.querySelectorAll('.nf-tab').forEach((n) => n.remove())
+          return k.textContent.trim()
+        }).join(' | '),
         href: location.href,
         /* What a phone's share sheet shares (src/lib/canonicalHash.ts). */
         canonical: (document.querySelector('link[rel="canonical"]')?.getAttribute('href') ?? ''),
