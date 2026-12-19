@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-17",
+  "generated": "2026-12-18",
   "description": "Charlotte private-school research manifest. Topics x schools x documents.",
   "schools": [
     {
@@ -118,6 +118,11 @@
     }
   ],
   "matrix": [
+    {
+      "topic_slug": "admissions",
+      "school_slug": "carmel-christian",
+      "doc_count": 1
+    },
     {
       "topic_slug": "admissions",
       "school_slug": "charlotte-christian",
@@ -860,6 +865,16 @@
     }
   ],
   "documents": [
+    {
+      "school_slug": "carmel-christian",
+      "school": "Carmel Christian School",
+      "topic_slug": "admissions",
+      "topic": "Admissions",
+      "subtopic": "Grade-by-Grade Application Plans",
+      "source_file": "source-material/admissions/carmel-christian/Carmel Christian - Admissions - Grade-by-Grade Application Plans.md",
+      "note_file": ".claude/docs/admissions/carmel-christian.md",
+      "type": "md"
+    },
     {
       "school_slug": "charlotte-christian",
       "school": "Charlotte Christian School",
