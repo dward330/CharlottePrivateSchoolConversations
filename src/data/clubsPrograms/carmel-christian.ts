@@ -24,7 +24,7 @@ import type { ClubsProgram } from '../clubsProgram.ts'
 
 const HANDBOOK = 'https://carmelchristian.org/pdf/carmel_parent/Family%20Handbook-Final.pdf'
 const GRAD_REQS =
-  'https://www.carmelchristian.org/ourpages/auto/2024/8/28/37308823/HS_Graduation_Requirements_26_27.pdf'
+  'https://www.carmelchristian.org/ourpages/auto/2024/8/28/37308823/HS_Graduation_Requirements_27-28.pdf'
 const TIMOTHY =
   'https://www.carmelchristian.org/apps/pages/?type=d&uREC_ID=503058&pREC_ID=970730'
 
@@ -76,7 +76,7 @@ export const carmelChristian: ClubsProgram = {
     sources: [
       { label: 'carmelchristian.org — The Timothy Project', url: TIMOTHY },
       { label: 'carmelchristian.org — Family Handbook (2021–22)', url: HANDBOOK },
-      { label: 'carmelchristian.org — 2026–27 Graduation Requirements (PDF)', url: GRAD_REQS },
+      { label: 'carmelchristian.org — 2027–28 Graduation Requirements (PDF)', url: GRAD_REQS },
     ],
   },
 

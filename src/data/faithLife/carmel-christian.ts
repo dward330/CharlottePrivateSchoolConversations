@@ -65,7 +65,7 @@ const GRANDPARENTS = page('Grandparent Association', 503056, 1121930)
 const ALUMNI_PARENTS = page('Alumni Parents', 487072, 1167871)
 const SUMMER = page('2026 Summer Adventures', 487146, 1106980)
 const CALENDAR = page('Calendar (the school’s 2026–27 calendar)', 502022)
-const GRAD_REQS = doc('2026–27 High School Graduation Requirements (PDF)', '/ourpages/auto/2024/8/28/37308823/HS_Graduation_Requirements_26_27.pdf')
+const GRAD_REQS = doc('2027–28 High School Graduation Requirements (PDF)', '/ourpages/auto/2024/8/28/37308823/HS_Graduation_Requirements_27-28.pdf')
 const MS_GUIDE = doc('2026–27 Middle School Electives Guide (PDF)', '/ourpages/auto/2026/5/11/61488797/2026-2027%20MS%20Electives%20Course%20Guide2.pdf')
 const TUITION = doc('2026–27 Tuition and Enrollment Fees (PDF)', '/pdf/2026-2027%20Tuition%20and%20Enrollment%20Fees_web.pdf')
 const SERVICE_FORM = doc('High School Service Hours Form (PDF)', '/pdf/Service-Hours-Form-4.pdf')
@@ -197,8 +197,8 @@ export const carmelChristian: FaithLifeProgram = {
     },
     sources: [ES_BIBLE, MS_BIBLE, MS_ELECTIVES, MS_GUIDE, HS_BIBLE, HS_ELECTIVES, GRAD_REQS],
     verify: [
-      'HS course by year: the 2026-27 Graduation Requirements grid puts Biblical Foundations (Freshman), Apologetics (Sophomore), Introduction to Worldviews (Junior) and Understanding the Culture (Senior) under "Bible (4)", with "Biblical Studies 4" of "27 Credits*". One credit per course is an INFERENCE; not printed. On Ask the School with the late-joiner rule.',
-      'Conflict: the older "High School Courses and Electives" page (u487133/p935891), still linked from Guidance and pointing to the 2024-2025 book, names "Old Testament", "New Testament", "Understanding the Faith & Culture" and "Understanding the Times", and "TOTAL: 26 Credits". The card follows the current Bible page and the 2026-27 PDF.',
+      'HS course by year: the 2027-28 Graduation Requirements grid (unchanged from 2026-27, whose PDF now 404s; re-checked 2026-12-19) puts Biblical Foundations (Freshman), Apologetics (Sophomore), Introduction to Worldviews (Junior) and Understanding the Culture (Senior) under "Bible (4)", with "Biblical Studies 4" of "27 Credits*". One credit per course is an INFERENCE; not printed. On Ask the School with the late-joiner rule.',
+      'Conflict: the older "High School Courses and Electives" page (u487133/p935891), still linked from Guidance and pointing to the 2024-2025 book, names "Old Testament", "New Testament", "Understanding the Faith & Culture" and "Understanding the Times", and "TOTAL: 26 Credits". The card follows the current Bible page and the 2027-28 PDF.',
       'Conflict: Christian Leadership is "(6th & 7th grades)" on the current Electives page (u587932) and the 2026-27 MS guide, but "(7th & 8th grades)" on the older Curriculum - Middle School page (u487132/p935888). The card prints 6–7; the conflict is on Ask the School. Start Here’s FAQ also lists "Christian Leadership" as a high school elective; the 2026-27 HS electives page has none by that name.',
       'The HS electives pages give no grade limits; the 9–12 band is the division, not a published eligibility rule.',
       'No page names a Bible translation or a curriculum publisher ("Understanding the Times Series" is named as a series only).',
