@@ -380,6 +380,21 @@ Bucket effect, before `/implement`'s own recount: the Ivy count rises from 1 (Pr
 Universities, Top-75 Liberal Arts, Power Four and HBCU all move too; recount them with the
 app's own bucket lists, never by hand from this note.
 
+## Method
+
+### Re-verification 2026-12-19 (plan carmelrefresh, implement): the 2025–26 profile
+
+The Course Offerings record's source S4, "High School Profile 2025-2026.pdf" on Google Drive
+(https://drive.google.com/file/d/1WWkiHYPy9PVPCAMgzsNr1yV6TdsovRNE/view), opened in Claude in
+Chrome 2026-12-19 and read by eye. "ACADEMICS & HONORS … ADVANCED PLACEMENT": "145 students took
+AP exams in May 2025 with 94 percent receiving at least one score of 3 or higher". Scholars with
+Distinction: 23 · Scholars with Honors: 11 · Scholars: 20 · Total students recognized: 54 · AP
+Capstone Seminar & Research Certificate: 1 · AP Capstone Diploma: 8. "CLASS OF 2025 … MIDDLE 50%:
+SAT (1600 scale) 1040 – 1240 · ACT 17-26 · GPA 3.06 - 4.33 (Weighted), 3.0 - 3.80 (Unweighted)".
+"*26 Total Credits", "* Beginning with the class of 2027, students will need a minimum of 27
+credits." Impact Week "a one week intensive in February". Used on the AP card's year-by-year item
+(May 2025: 145 students, 94%).
+
 
 ---
 
@@ -734,6 +749,7 @@ dashboard reproduced in all nine Fall 2017 – Fall 2025 columns.
 - https://carmelchristian.org/pdf/2022-23_Carmel_Christian_High_School_Profile__.pdf
 - https://carmelchristian.org/pdf/College_tips_and_Information_for_HS_Students.pdf
 - https://carmelchristian.org/pdf/High_School_Profile_24-25.pdf
+- https://drive.google.com/file/d/1WWkiHYPy9PVPCAMgzsNr1yV6TdsovRNE/view
 - https://insight.northcarolina.edu/t/Public/views/db_freshmen/AppliedAdmittedEnrolled?:embed=y&:isGuestRedirectFromVizportal=y
 - https://www.carmelchristian.org/apps/news/show_news.jsp?REC_ID=896723&id=0
 - https://www.carmelchristian.org/apps/pages/index.jsp?uREC_ID=587939&type=d&termREC_ID=&pREC_ID=1133088

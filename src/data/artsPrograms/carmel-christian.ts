@@ -152,9 +152,15 @@ export const carmelChristian: ArtsProgram = {
     season: [
       {
         season: 'Fall',
+        kind: 'Musical theater camp (5th grade)',
+        detail:
+          '2026-27: Spotlight on Stage, a three-week after-school musical-theater camp for 5th graders (Oct 26 – Nov 12, 2026).',
+      },
+      {
+        season: 'Fall',
         kind: 'Musical (junior edition)',
         detail:
-          '2026-27: Spotlight on Stage, a three-week after-school musical-theater camp for 5th graders (Oct 26 – Nov 12, 2026). 2025-26: Disney\'s High School Musical, Jr. (Nov 14–15, 2025). The fall slot skews to a junior-edition musical drawing across the divisions.',
+          '2025-26: Disney\'s High School Musical, Jr. (Nov 14–15, 2025). The fall slot skews to a junior-edition musical drawing across the divisions.',
       },
       {
         season: 'Spring',
@@ -296,7 +302,7 @@ export const carmelChristian: ArtsProgram = {
       },
     ],
     footnote:
-      'High School gallery or exhibit events beyond the Middle School Art Festival are not published. The high school has a National Art Honor Society chapter. Students enter the Southeastern Regional Art Festival and the ACSI Regional Arts Festival. No Scholastic Art Awards results are published. The Honors and AP studio courses appear only in the Course Offerings guide; the arts page does not confirm them.',
+      'High School gallery or exhibit events beyond the Middle School Art Festival are not published. Students enter the Southeastern Regional Art Festival and the ACSI Regional Arts Festival. No Scholastic Art Awards results are published. The Honors and AP studio courses appear only in the Course Offerings guide; the arts page does not confirm them.',
     sources: [
       { label: 'carmelchristian.org — Elementary (K–5) Arts', url: CC_ELEM },
       { label: 'carmelchristian.org — Middle School (6–8) Arts', url: CC_MS },
@@ -308,7 +314,7 @@ export const carmelChristian: ArtsProgram = {
 
   verdict: {
     headline:
-      'A theatre program with two verified Blumey wins, in 2024 and 2026, alongside growing festival results in music and the visual arts.',
+      'A theatre program with two verified Blumey wins, in 2024 and 2026, alongside festival results in music and the visual arts.',
     subhead:
       'The 2026 Best Actress win and its Jimmy Awards advancement are the real, verified headline; the open questions are about the undocumented venue, director and honors circuits.',
     holdsUp: [

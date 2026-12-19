@@ -566,6 +566,21 @@ team the school counts that the site lists elsewhere (cheer, or co-ed middle sch
 College Pipeline counts named commitments per class from the commitments records. It is not
 merged into that ledger.
 
+### Re-verification 2026-12-19 (plan carmelrefresh, implement): the profile's girls golf titles
+
+The profile lists "Varsity Women's Golf '19 DII Ind., Team, '18 DII Team". Checked in Claude in
+Chrome against the NCISAA's own results (adversarial review finding, pass 1):
+
+- **2018–19** (https://archives.ncisaa.org/index.php?sport=20&years=2018-2019), "TEAM FINISH …
+ Div. II": "1 Carmel Christian 501", "2 Cape Fear Academy 523". **A Division II team title**, in
+ the fall 2018 season. It is before the card's 2019–26 window, like the 2018 basketball title,
+ so the matrix does not add it.
+- **2019–20** (https://archives.ncisaa.org/index.php?sport=20&years=2019-2020), "DIVISION II TEAM
+ RESULTS": "1 The O'Neal School +44 … 476", "2 Carmel Christian +48 … 480". **Runner-up, not a
+ team title.** A Carmel golfer won the Division II individual title (-3, 141); an individual
+ title is not a team title. **The profile's "'19 … Team" over-claims.** The card's "Five recent
+ NCISAA titles" stands.
+
 
 ---
 
@@ -853,6 +868,8 @@ Within the six Cup seasons the brackets give Carmel Christian three team state t
 - https://archives.ncisaa.org/index.php?sport=16&years=2018-2019
 - https://archives.ncisaa.org/index.php?sport=16&years=2024-2025
 - https://archives.ncisaa.org/index.php?sport=17&years=2025-2026
+- https://archives.ncisaa.org/index.php?sport=20&years=2018-2019
+- https://archives.ncisaa.org/index.php?sport=20&years=2019-2020
 - https://archives.ncisaa.org/index.php?sport=8&years=2019-2020
 - https://archives.ncisaa.org/index.php?sport=8&years=2020-2021
 - https://archives.ncisaa.org/index.php?sport=8&years=2021-2022

@@ -625,6 +625,14 @@ Phase 1 built 2026-12-19 on `fix/carmelrefresh`. Deviations from the steps, each
   `.claude/docs/the-arts/gaston-day.md` gained consistency10 Method notes that were committed
   but never ingested. Date-only rebuild noise in other notes was reverted, and `schools.json`
   kept `main`'s document order.
+- **The Southeast Regional festival result went into a new "Regional festivals" enrichment item**
+  on the ladder card, not into `music.ladder[2]`. "Fine Arts" does not say which arts the result
+  covers, so it sits with the K–12 festivals rather than under music. `music.ladder[2]` carries
+  Carowinds, ACSI and the Ovation Invitational.
+- **Music sources.** The After School card cites the Music Lessons page, the Music Lesson
+  Descriptions page (which names each instrument's instructor) and the Music Policies PDF. The
+  Music Teachers bios page is not cited: the card uses only the instructors' names, which the
+  descriptions page carries.
 - **Browser audits ran scoped.** `src/locales/en.json` (one new day key) would have forced a full
   sweep that cannot find anything for a day label, so scope was computed with that line held
   out (the built site kept it). Money: clean. Mobile: clean. Date: 13–14 English dates per

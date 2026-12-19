@@ -447,17 +447,18 @@ export const carmelChristian: CollegeSupportProgram = {
         text: 'In May 2026, **71 students** earned AP Scholar awards: **32** with Distinction, **14** with Honors and **25** as AP Scholars. In AP Capstone, **7** students earned the Diploma and **2** the Seminar and Research Certificate.',
       },
       {
-        label: 'Two profiles, two years',
-        text: 'In May 2024, **142 students** took AP exams and **94%** scored 3+ on at least one. In May 2026, it was **143** students and **96%**. Both figures count students, not exams.',
+        label: 'Three profiles, three years',
+        text: 'In May 2024, **142 students** took AP exams and **94%** scored 3+ on at least one. In May 2025, it was **145** students and **94%**. In May 2026, it was **143** students and **96%**. The figures count students, not exams.',
       },
       {
         label: 'A Platinum Honor Roll school in 2023',
         text: 'The College Board named Carmel a **Platinum** AP School Honor Roll school, its top tier, in 2023. That year **80% of seniors** sat an AP exam and **73%** scored 3+. **19%** sat five or more, across **14 AP courses** and **21 sections** taught by **12 teachers**.',
       },
     ],
-    // No multi-year AP ledger: the school publishes a single-year AP snapshot,
-    // not the five-year series a merit ledger charts. Left empty per the type's
-    // own "omit the ledger by leaving `merit` empty" contract.
+    // No multi-year AP ledger: the school's profiles give three single-year AP
+    // snapshots (May 2024, 2025, 2026; shown in the depth item above), not the
+    // five-year series a merit ledger charts. Left empty per the type's own
+    // "omit the ledger by leaving `merit` empty" contract.
     merit: [],
     trustTitle: 'How the grade is framed',
     trust: [
@@ -473,12 +474,13 @@ export const carmelChristian: CollegeSupportProgram = {
       },
       {
         kind: 'gap',
-        text: 'The school publishes AP Scholar and AP Capstone counts for 2024 and 2026. The 2026–27 profile lists National Merit recognition with no counts or years, so this card shows no merit record.',
+        text: 'The school publishes AP Scholar and AP Capstone counts in its yearly profiles. The 2024–25 profile gave National Merit counts for 2023 and 2024; the 2025–26 and 2026–27 profiles list National Merit recognition with no counts or years. One year of counts is not a record, so this card shows no merit record.',
       },
     ],
     sources: [
       { label: 'carmelchristian.org — 2026–27 High School Profile (May 2026 AP results, AP Scholars, AP Capstone, weighting, rank policy)', url: SCHOOL_PROFILE },
       { label: 'carmelchristian.org — 2024–25 High School Profile (May 2024 AP results)', url: 'https://carmelchristian.org/pdf/High_School_Profile_24-25.pdf' },
+      { label: 'Carmel Christian — 2025–26 High School Profile (May 2025 AP results; Google Drive copy)', url: 'https://drive.google.com/file/d/1WWkiHYPy9PVPCAMgzsNr1yV6TdsovRNE/view' },
       { label: 'carmelchristian.org — AP School Honor Roll (Platinum; participation and score percentages; course/section/teacher counts)', url: AP_HONOR_ROLL },
     ],
   },
@@ -699,7 +701,7 @@ export const carmelChristian: CollegeSupportProgram = {
     middle: [
       {
         label: 'The list matches a broad class',
-        text: 'The acceptance lists run from Yale, Princeton, Penn and Duke through NC public universities (Chapel Hill, NC State, UNC Charlotte, App State, East Carolina). It also includes Christian colleges, community colleges and trade schools (NASCAR Technical Institute). That is the spread of a broad class, not an all-elite one.',
+        text: 'The acceptance lists run from Yale, Princeton, Penn and Duke through NC public universities (Chapel Hill, NC State, UNC Charlotte, App State, East Carolina). They also include Christian colleges, community colleges and trade schools (NASCAR Technical Institute). That is the spread of a broad class, not an all-elite one.',
       },
       {
         label: 'When direction changes',

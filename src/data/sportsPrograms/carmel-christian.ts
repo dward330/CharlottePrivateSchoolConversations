@@ -33,7 +33,7 @@ export const carmelChristian: SportsProgram = {
       // The 2026-27 High School Profile says "30 MS, JV, and Varsity athletic teams"; its basis is not
       // stated, and the live team list could not be re-read on 2026-12-19 (plan carmelrefresh), so 29 stays.
       { value: '29', label: 'teams across V · JV · MS' },
-      { value: '4A', label: 'NCISAA (was 3A through ~2019)' },
+      { value: '4A', label: 'NCISAA (was 2A in 2018 and 3A in 2019)' },
       { value: 'Cougars', label: 'Matthews, NC' },
     ],
     seasons: [
