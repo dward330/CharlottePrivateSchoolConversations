@@ -112,7 +112,7 @@ ls src/data/admissionsPrograms/<slug>.ts     # exists → refresh mode
   record should not exist (`check:admrows` fails on it); if one does, say so.
 - **`--all`** runs the sweep in the *`--all` mode* section, for every school.
 
-Say which mode and why ("Cannon has no guide in `src/data/admissionsPrograms/`, so this is
+Say which mode and why ("Davidson Day has no guide in `src/data/admissionsPrograms/`, so this is
 build mode"). Do not ask which mode.
 
 Then read `.claude/plans/INDEX.md`. If a plan that refreshes or builds this school's

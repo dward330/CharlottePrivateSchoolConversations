@@ -95,7 +95,7 @@ const VISIT_DETAIL =
   'Book a **campus tour** through the school’s website. Or come to the **Open House on Saturday, January 9, 2027**, from 10:00 a.m. to 12:00 p.m. The school says the program runs **a full two hours**, which can be hard for small children. Children who apply are **invited to campus later** for their own visit, planned for their age. The school holds open houses twice a year, and only the January date is posted.'
 
 const CHECKLIST_DETAIL =
-  'Once the Admission Office receives and processes your application, a **custom applicant checklist** appears in the **Application Portal**. It lists what your child still needs to do. The school says it "may include" the items in the next three steps.'
+  'After the Admission Office gets your application, a **custom checklist** for your child appears in the **Application Portal**. The school says it "may include" a **Student Questionnaire** and an evaluation. It may also list school records, teacher recommendations, a Visit Day, a Dean Meeting or a writing sample.'
 
 const EVALUATION_DETAIL =
   'Your checklist may include a **Readiness Evaluation** or an **Entrance Evaluation**. Entrance testing results count in the decision. The school does not name the test, say which grades take which, or publish a testing fee.'
@@ -104,7 +104,7 @@ const RECORDS_DETAIL =
   'Your checklist may include **school records** and **teacher recommendations**. Both count in the decision. The school does not say how many recommendations it needs.'
 
 const VISIT_DAY_DETAIL =
-  'Your checklist may also include a **Visit Day**, a **Dean Meeting** and a **writing sample**. A **student interview** is part of the decision too, along with academic records, teacher recommendations, entrance testing results and writing samples. The school does not say whether the Visit Day is required, or for which grades.'
+  'Your checklist may also include a **Visit Day**, a **Dean Meeting** and a **writing sample**. The school does not say whether the Visit Day is required, or for which grades. Separately, a **student interview** is one of the things the decision rests on, along with academic records, teacher recommendations, entrance testing results and writing samples.'
 
 const MATERIALS_DETAIL =
   'Supplemental application materials are **due February 15**. Your child’s file goes to the **Admission Committee** only when the **whole application process is complete**.'
@@ -147,7 +147,7 @@ export const cannon: AdmissionsProgram = {
     ],
 
     spineNote:
-      'Both bands follow the same steps. First: visit → apply online with the $95 fee by January 15 → your checklist appears in the Application Portal. Next: a readiness or entrance evaluation → school records and teacher recommendations → the Visit Day, Dean Meeting, writing sample and interview your checklist may include. Last: supplemental materials by February 15 → decision letters on March 1 → the enrollment contract by March 15. Only the Junior Kindergarten and Kindergarten age requirement differs.',
+      'Both bands follow the same steps. First: visit → apply online with the $95 fee by January 15 → your checklist appears in the Application Portal. Next: a readiness or entrance evaluation → school records and teacher recommendations → the Visit Day, Dean Meeting and writing sample your checklist may include, plus a student interview. Last: supplemental materials by February 15 → decision letters on March 1 → the enrollment contract by March 15. Only the Junior Kindergarten and Kindergarten age requirement differs.',
 
     bands: [
       {
@@ -169,7 +169,7 @@ export const cannon: AdmissionsProgram = {
           { title: 'Watch for your custom checklist', tag: 'after processing', tagKind: 'outline', detail: CHECKLIST_DETAIL },
           { title: 'A readiness or entrance evaluation', tag: 'if on your checklist', tagKind: 'outline', detail: EVALUATION_DETAIL },
           { title: 'School records and teacher recommendations', tag: 'if on your checklist', tagKind: 'outline', detail: RECORDS_DETAIL },
-          { title: 'Visit Day, Dean Meeting, writing sample and interview', tag: 'if on your checklist', tagKind: 'outline', detail: VISIT_DAY_DETAIL },
+          { title: 'Visit Day, Dean Meeting and writing sample', tag: 'if on your checklist', tagKind: 'outline', detail: VISIT_DAY_DETAIL },
           { title: 'Finish your file', tag: 'by Feb 15', tagKind: 'accent', detail: MATERIALS_DETAIL },
           { title: 'First-round decision letters', tag: 'Mar 1', tagKind: 'accent', detail: DECISION_DETAIL },
           { title: 'Sign the enrollment contract and pay the deposit', tag: 'by Mar 15', tagKind: 'accent', detail: CONTRACT_DETAIL },
@@ -184,9 +184,10 @@ export const cannon: AdmissionsProgram = {
           { action: 'Check the age requirement', detail: 'JrK: 4 by the first day of school. K: 5 by the first day of school. Able to use the bathroom independently.', due: 'Before applying' },
           { action: 'Apply online and pay the $95 application fee', detail: 'Non-refundable. On time for first-round decisions.', due: 'Jan 15, 2027' },
           { action: 'Open your custom checklist', detail: 'It appears in the Application Portal once your application is processed.', due: 'After processing' },
+          { action: 'Complete the Student Questionnaire', detail: 'If your checklist includes one.', due: 'If on your checklist' },
           { action: 'Complete the readiness or entrance evaluation', detail: 'If your checklist includes one. The school does not name the test.', due: 'If on your checklist' },
           { action: 'Send school records and teacher recommendations', detail: 'If your checklist includes them.', due: 'If on your checklist' },
-          { action: 'Visit Day, Dean Meeting, writing sample and student interview', detail: 'Whichever your checklist includes.', due: 'If on your checklist' },
+          { action: 'Visit Day, Dean Meeting and writing sample', detail: 'Whichever your checklist includes. A student interview also counts in the decision.', due: 'If on your checklist' },
           { action: 'Send supplemental materials', detail: 'The file goes to the Admission Committee only when it is complete.', due: 'Feb 15' },
           { action: 'Watch for the decision letter', detail: 'First round, for applications received by January 15.', due: 'Mar 1' },
           { action: 'Submit the enrollment contract online and pay the deposit', detail: '$2,000, or $650 if you applied for aid (2026–27 figures).', due: 'Mar 15' },
@@ -211,7 +212,7 @@ export const cannon: AdmissionsProgram = {
           { title: 'Watch for your custom checklist', tag: 'after processing', tagKind: 'outline', detail: CHECKLIST_DETAIL },
           { title: 'A readiness or entrance evaluation', tag: 'if on your checklist', tagKind: 'outline', detail: EVALUATION_DETAIL },
           { title: 'School records and teacher recommendations', tag: 'if on your checklist', tagKind: 'outline', detail: RECORDS_DETAIL },
-          { title: 'Visit Day, Dean Meeting, writing sample and interview', tag: 'if on your checklist', tagKind: 'outline', detail: VISIT_DAY_DETAIL },
+          { title: 'Visit Day, Dean Meeting and writing sample', tag: 'if on your checklist', tagKind: 'outline', detail: VISIT_DAY_DETAIL },
           { title: 'Finish your file', tag: 'by Feb 15', tagKind: 'accent', detail: MATERIALS_DETAIL },
           { title: 'First-round decision letters', tag: 'Mar 1', tagKind: 'accent', detail: DECISION_DETAIL },
           { title: 'Sign the enrollment contract and pay the deposit', tag: 'by Mar 15', tagKind: 'accent', detail: CONTRACT_DETAIL },
@@ -225,9 +226,10 @@ export const cannon: AdmissionsProgram = {
           { action: 'Visit the school', detail: 'A campus tour, or the Open House on Saturday, January 9, 2027, from 10:00 a.m. to 12:00 p.m.', due: 'Before applying' },
           { action: 'Apply online and pay the $95 application fee', detail: 'Non-refundable. On time for first-round decisions.', due: 'Jan 15, 2027' },
           { action: 'Open your custom checklist', detail: 'It appears in the Application Portal once your application is processed.', due: 'After processing' },
+          { action: 'Complete the Student Questionnaire', detail: 'If your checklist includes one.', due: 'If on your checklist' },
           { action: 'Complete the readiness or entrance evaluation', detail: 'If your checklist includes one. The school does not name the test.', due: 'If on your checklist' },
           { action: 'Send school records and teacher recommendations', detail: 'If your checklist includes them.', due: 'If on your checklist' },
-          { action: 'Visit Day, Dean Meeting, writing sample and student interview', detail: 'Whichever your checklist includes.', due: 'If on your checklist' },
+          { action: 'Visit Day, Dean Meeting and writing sample', detail: 'Whichever your checklist includes. A student interview also counts in the decision.', due: 'If on your checklist' },
           { action: 'Send supplemental materials', detail: 'The file goes to the Admission Committee only when it is complete.', due: 'Feb 15' },
           { action: 'Watch for the decision letter', detail: 'First round, for applications received by January 15.', due: 'Mar 1' },
           { action: 'Submit the enrollment contract online and pay the deposit', detail: '$2,000, or $650 if you applied for aid (2026–27 figures).', due: 'Mar 15' },

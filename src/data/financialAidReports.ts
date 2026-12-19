@@ -398,7 +398,7 @@ const COUNTRY_DAY: FinancialAidReport = {
 
 const CANNON: FinancialAidReport = {
   title: 'Tuition & Financial Aid — Deep Dive Report',
-  meta: '2026–27 school year · figures as of 23 Jul 2026',
+  meta: '2026–27 school year · figures as of 23 Jul 2026; aid deadline and aid-offer month 19 Dec 2026',
   framing: [
     {
       icon: 'info',
@@ -498,9 +498,9 @@ const CANNON: FinancialAidReport = {
             'First-round **admission** decisions for applications received by 15 Jan — aid decisions are decided separately',
         },
         {
-          when: 'Not published',
+          when: 'March',
           detail:
-            'When an aid decision reaches a family, or whether it arrives before, with or after the admission decision',
+            'First-round **aid offers** are made in March for applications in by the deadline. No exact date is published, and the school does not say whether aid arrives before, with or after the admission decision',
           emphasis: true,
         },
         {
@@ -520,11 +520,11 @@ const CANNON: FinancialAidReport = {
         },
         {
           tag: 'NOT PUBLISHED',
-          body: 'No process to appeal or ask for a second look · no policy for a mid-year change in a family\'s situation · no release date for aid decisions. **Hazard:** the total awarded appears only in the Student Profile, a document written for college admissions offices. A family reading the financial aid page top to bottom would never see it.',
+          body: 'No process to appeal or ask for a second look · no policy for a mid-year change in a family\'s situation · no exact release date for aid decisions (only that first-round offers come in March). **Hazard:** the total awarded appears only in the Student Profile, a document written for college admissions offices. A family reading the financial aid page top to bottom would never see it.',
         },
       ],
       source:
-        'cannonschool.org — [Financial Aid](https://www.cannonschool.org/admission/financial-aid); [Financial Aid FAQs](https://www.cannonschool.org/admission/financial-aid/financial-aid-faqs); [Apply to Cannon](https://www.cannonschool.org/admission/application-procedures), retrieved 23 Jul 2026',
+        'cannonschool.org — [Financial Aid](https://www.cannonschool.org/admission/financial-aid); [Financial Aid FAQs](https://www.cannonschool.org/admission/financial-aid/financial-aid-faqs); [Apply to Cannon](https://www.cannonschool.org/admission/application-procedures), retrieved 23 Jul 2026 · the 15 Jan 2027 deadline from [Financial Aid](https://www.cannonschool.org/admission/financial-aid) and the March aid offers from the [Admission Timeline](https://www.cannonschool.org/timeline), retrieved 19 Dec 2026',
     },
     {
       id: 'fa-merit',

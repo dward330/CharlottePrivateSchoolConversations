@@ -514,3 +514,21 @@ script.
   manifest restored to HEAD order, leaving one matrix row and one document added.
 - **Card link:** `/school/cannon/#admissions/grade-by-grade-application-guide-jrk-k-1-12`
   opens the card (checked in headless Chrome).
+- **Negative test (step 8):** with the guide's `$95` changed to `$96`, `check:admrows` exited 1
+  with two Cannon findings (`adm-app-fee`, `adm-testing-fee`: amount "$95" is not in
+  `src/data/admissionsPrograms/cannon.ts`). Restored byte for byte (`cmp`), it passed again
+  (220 cells). The check reads the guide.
+- **Learning Support's Entrance testing row, handed on (review finding R4).** Cannon's
+  Learning Support card codes Entrance testing `IH` (in-house, included) and its
+  `ls-entrance-testing` Compare cell reads `Included`. This record found no page saying the
+  evaluation is the school's own and no published testing fee. Every school with the area
+  codes that row `IH`, including Country Day, whose families book a CAIS psychologist, so the
+  row reads as "part of admissions" across the area. A Cannon-only recode would break that.
+  Left as is and offered as a separate Learning Support task (user picked the fix,
+  2026-12-19); not changed in this PR.
+- **Financial Aid card, beyond the one row (review finding R2, user 2026-12-19).** The card's
+  "Not published" timeline row said when aid decisions arrive was unpublished, while the
+  Timeline page says first-round aid offers are made in March. The row is now `March`, with
+  the exact date and the order against the admission decision still stated as unpublished,
+  and the NOT PUBLISHED box reads "no exact release date". This goes past the plan's *Out of
+  scope* line on the card, at the user's call.
