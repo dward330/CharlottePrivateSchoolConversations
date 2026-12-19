@@ -1,7 +1,7 @@
 ---
 name: cannonadmissions
 title: Add the Admissions research area for Cannon School (JrK/K · 1–12)
-status: english-done
+status: implemented
 phases: 2
 created: 2026-12-19
 branch: feat/cannonadmissions
@@ -585,3 +585,48 @@ translation in all nine locales in the `the-arts` overlays; Phase 2 can reuse it
 reads the same across topics.
 
 Fixed, not re-reviewed: none. Open: none.
+
+### Phase 2, 2026-12-19
+
+English approved by the user. Phase 2 only; Phase 1 was not rebuilt.
+
+- **Residual:** `i18n_extract.mjs --report --residual` clean; `g112` resolved.
+- **Splice:** `i18n_splice_work.mjs` per locale and topic: admissions 1,282 kept / 101 added /
+  0 dropped; financial-aid-report 992 / 6 / 5; metric-values 1,676 / 9 / 12. 116 new units per
+  locale. The dropped units' shipped translations were kept aside and matched to their
+  replacements by field path, so the 13 reworded units started from them.
+- **Translation:** nine parallel translators, each writing only an `of → t` map in a private
+  scratch folder; one script applied them, asserting every stamp, matching English and a
+  previously empty `t`. `March` (`c0846390`) reuses the `the-arts` rendering in each locale.
+  Five units per locale stay identical to the English, all pure figures or identifiers (`$95`,
+  `JrK / Kindergarten`, the address and contact lines).
+- **Staff titles, one correction after translation.** The es, fr and it translators chose
+  feminine titles for two Associate Directors (and fr for the Admission Assistant) from their
+  first names. Cannon's pages state no one's gender, and a name is no evidence of it, so these
+  were changed to each language's generic title (`Director asociado`, `Directeur associé`,
+  `Assistant des admissions`, `Direttore associato`), as ar, ht and the others already used.
+- **Corpus alignment (step 5), measured, not self-reported:** in all nine locales "Visit Day"
+  stays English in 5/5 Cannon units (corpus 17/17), "Associate Director" is translated in 2/2
+  (corpus 4/4), and "Dean Meeting", with no prior rendering, stays English like Visit Day.
+- **Step 6:** `admissions.guide@cannon` added to the nine catalogs from each locale's Carmel
+  title, band span changed only; committed alone (`3bf8d449`) so the audits could be scoped
+  past it.
+- **Checks:** `check:runtime` all 9 resolve; `check:live` all 9 resolve (it stopped Phase 1 at
+  17 stale entries per locale); `check:digits` 0 of 1,044 units to review; `check:dates`,
+  `check:money`, `check:currency`, `check:fr`, `check:chrome` pass; `check:sepdrift` 0 drift in
+  all 9; `i18n:leaks` flags no new unit in any locale; `npm run build` exit 0.
+- **`check_work_integrity.mjs`** reports 3 count-change violations per locale (admissions
+  1282 → 1383, financial-aid-report 998 → 999, metric-values 1688 → 1685) and skips those
+  files' language scan, as it did for Carmel. A hand scan of the 116 new units per locale stood
+  in: own script only in bn/hi/te/fa/ar (bn's only Devanagari is the shared danda U+0964), no
+  Persian-only letters in `ar`, no Arabic ي/ك in `fa`, Latin only in identifiers, the school's
+  domain and te's bracketed "(Admission Committee)" gloss; nothing beyond `→` in the Latin
+  locales.
+- **Browser audits** scoped with `--since 3bf8d449`: Cannon's Admissions and Financial Aid
+  areas, Compare (Admissions, Financial Aid), Cannon's checklists. `audit:daterender` clean in
+  all 9 locales, `audit:moneyrender` clean in es and fr.
+- **Spot-check** in headless Chrome, es / hi / fa: the translated title renders; the aid
+  card's `15 Jan 2027` row, `March` row and NOT PUBLISHED box render translated; fa is RTL with
+  isolates intact; no English probe from the new units on the school page or Compare. The one
+  English hit in hi ("Director of Enrollment Management") is the School at a Glance
+  leadership card's deliberate bracketed gloss, not this plan's.
