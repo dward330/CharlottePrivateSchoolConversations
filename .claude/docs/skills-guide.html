@@ -73,7 +73,7 @@
 <div class="wrap">
   <p class="eyebrow">Charlotte Private School Conversations</p>
   <h1>Skills guide</h1>
-  <p class="lede">The twenty custom skills in the repo, grouped by what each is for: building a change, keeping the shipped site true, adding coverage, making the podcast, and deciding what comes next. Each entry says when to run it, what it produces, and what it will not do.</p>
+  <p class="lede">The twenty-one custom skills in the repo, grouped by what each is for: building a change, keeping the shipped site true, adding coverage, making the podcast, and deciding what comes next. Each entry says when to run it, what it produces, and what it will not do.</p>
 
   <nav class="nav" aria-label="Groups">
     <a href="#build">Build workflow</a>
@@ -126,6 +126,15 @@
         <dt>Run it when</dt><dd>Source links look broken, a Latest News section shows its error state, or you suspect a redesign. <code>/site-recheck --links-only</code> sweeps every school's citations and names the ones due a full pass; run it quarterly.</dd>
         <dt>It produces</dt><dd>Dated records in source-material, a per-fact decision from you on anything the school no longer publishes (keep year-tagged, or remove), and a two-phase <code>/plan</code> brief.</dd>
         <dt>It never</dt><dd>Edits app code, repoints a URL itself, touches the news relay Worker, or picks between a school's own disagreeing pages.</dd>
+      </dl>
+    </div>
+    <div class="skill">
+      <div class="head"><span class="cmd">/admissions-refresh &lt;school&gt;</span><span class="tag chrome">needs Chrome</span><span class="tag">writes no code</span></div>
+      <p class="job">Checks one school's admissions data against its own live admissions pages: the entry cycle, every deadline and step, testing, fees, aid timing, contacts, and the school's nineteen Compare cells. For a school with no Admissions section it researches the whole guide instead and scores a go / no-go against the thinnest guide already shipped.</p>
+      <dl>
+        <dt>Run it when</dt><dd>A school may have posted new dates or a new entry cycle, or <code>/admissions-episode</code> found differences you want in the app. Each fall, <code>/admissions-refresh --all</code> shows which schools have moved to the next cycle. Run it on a school with no Admissions section to see whether one can be built.</dd>
+        <dt>It produces</dt><dd>Dated records in source-material and a two-phase refresh plan; or, for a school with no section, a go / no-go with counts and, on a go, a build plan.</dd>
+        <dt>It never</dt><dd>Edits app code, decides a cycle roll or a dropped fact for you, or deploys.</dd>
       </dl>
     </div>
     <div class="skill">
@@ -250,7 +259,7 @@
       <div class="head"><span class="cmd">/admissions-episode &lt;school&gt;</span><span class="tag">generates files</span></div>
       <p class="job">An episode on how to apply to one school, built from the live values on its admissions pages.</p>
       <dl>
-        <dt>Run it when</dt><dd>You want an admissions episode. Run it fresh each time; the freshness check is the point. Bring the transcript back and it is checked for facts and for sound.</dd>
+        <dt>Run it when</dt><dd>You want an admissions episode. Run it fresh each time; the freshness check is the point. If it finds differences you want in the app, it hands them to <code>/admissions-refresh</code>. Bring the transcript back and it is checked for facts and for sound.</dd>
         <dt>It never</dt><dd>Edits app code or research data.</dd>
       </dl>
     </div>
@@ -311,5 +320,5 @@
     <li><strong>The site is rated E.</strong> A school's statement on human sexuality is never carried, anywhere.</li>
   </ul>
 
-  <p class="foot">The repo's own register is <code>.claude/SKILLS.md</code>, updated in the same PR as any skill change; it carries the per-step tables and the traps behind each rule. This page is a reading guide to it, current as of December 16, 2026, with twenty skills registered. Its source is <code>.claude/docs/skills-guide.html</code>, and a standing rule republishes it with every skill change.</p>
+  <p class="foot">The repo's own register is <code>.claude/SKILLS.md</code>, updated in the same PR as any skill change; it carries the per-step tables and the traps behind each rule. This page is a reading guide to it, current as of December 18, 2026, with twenty-one skills registered. Its source is <code>.claude/docs/skills-guide.html</code>, and a standing rule republishes it with every skill change.</p>
 </div>

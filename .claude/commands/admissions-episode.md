@@ -158,9 +158,12 @@ FRESHNESS CHECK — Providence Day School, against providenceday.org, 2026-09-06
 - **When nothing changed, say so**: `FRESHNESS CHECK — no differences found; the app's data
   matches the school's live site as of <date>.` Silence is indistinguishable from the check
   not having run.
-- **Never auto-apply.** Ask. If the user says yes, that is a **separate branch and PR**
-  following the data-provenance standard: new `source-material/admissions/<school>/*.md`
-  with source URLs, then the data edit.
+- **Never auto-apply.** Ask. If the user says yes, run `/admissions-refresh <slug>`
+  (`.claude/skills/admissions-refresh/SKILL.md`), giving it this run's differences as leads
+  to confirm. It re-checks them in Chrome, writes the dated
+  `source-material/admissions/<school>/*.md` records with their source URLs, and hands the
+  data edit to `/plan`, so the change still lands on a separate branch and PR under the
+  data-provenance standard.
 
 If the generator reported **jargon with no glossary entry**, surface that too — a term the
 school uses that

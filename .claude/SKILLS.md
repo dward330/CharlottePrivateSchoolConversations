@@ -7,7 +7,7 @@
 > materially changed gets recorded here **in the same PR that changes it** — see
 > [Maintaining this index](#maintaining) at the bottom.
 
-**20 active** · 0 retired · Last updated **2026-12-16**
+**21 active** · 0 retired · Last updated **2026-12-18**
 
 ---
 
@@ -25,6 +25,7 @@
 | 🎓 | [`nc-admissions-data`](#nc-admissions-data) | Government admit rates per school | ✅ Data only | — |
 | 🔄 | [`nc-admissions-refresh`](#nc-admissions-refresh) | Roll the Top 6 NC admit-rate card to the newest fall term | ❌ Never | — |
 | 🎙️ | [`admissions-episode`](#admissions-episode) | One school's admissions → podcast | ❌ Generates files | Single |
+| 🗓️ | [`admissions-refresh`](#admissions-refresh) | One school's admissions (or all 13) → live-site check → refresh plan; no section yet → go/no-go → build plan | ❌ Never | — |
 | 🌍 | [`global-exposure`](#global-exposure) | Deep-research prompt → verified Global Exposure plan | ❌ Never | — |
 | 🧩 | [`learning-support`](#learning-support) | The school's own live site → two research passes → go/no-go → Learning Support plan | ❌ Never | — |
 | 🎧 | [`learning-support-episode`](#learning-support-episode) | One school's Learning Support → podcast | ❌ Generates files | Single |
@@ -49,17 +50,21 @@
                                                         single time
 ```
 
-Ten skills feed research **into** that road at any point:
+Twelve skills feed research **into** that road at any point:
 `nc-admissions-data` (admit rates), `nc-admissions-refresh` (the yearly roll of the admit-rate
 card to a new fall term, ending in a `/plan` handoff), `global-exposure` (a school's Global Exposure area,
 ending in a `/plan` handoff), `learning-support` (a school's Learning Support area, researched from the school's own
 live site and ending in a go/no-go and then a `/plan` handoff), `faith-life` (a faith-based
 school's Faith & Spiritual Life area, researched the same way and ending the same way),
-`wells-fargo-cup` (the next school's Cup card,
+`school-at-a-glance` (a school's basic facts, researched from its own live site and ending
+in a go/no-go and then a `/plan` handoff), `wells-fargo-cup` (the next school's Cup card,
 ending the same way), `athlete-commits` (a roster school's College Pipeline refresh, ending
 the same way), `consistency-self-scan` (a whole-app scan for self-contradictions, ending the
 same way), `site-recheck` (one school's own website against everything the app cites and
-says about it, ending the same way) and `ingest-source-material` (everything else).
+says about it, ending the same way), `admissions-refresh` (one school's admissions dates,
+steps and Compare cells against its own live admissions pages, or a go/no-go and a build
+plan for a school with no Admissions section, ending the same way) and
+`ingest-source-material` (everything else).
 Six stand alone: `add-school-news`, `admissions-episode`, `learning-support-episode`,
 `cup-episode`, `episode-ideas` (which suggests episodes and routes each to the skill
 that makes it) and `research-area-ideas` (which suggests new research areas and leaves the
@@ -394,7 +399,7 @@ the Top 6, or deploy.
 
 **Turn one school's admissions process into a podcast episode.**
 
-`.claude/commands/admissions-episode.md` · added 2026-09-06 · updated 2026-12-04 ·
+`.claude/commands/admissions-episode.md` · added 2026-09-06 · updated 2026-12-18 ·
 supporting doc: `.claude/docs/episode-craft.md`
 *A slash command rather than a skill directory — the only one so far.*
 
@@ -405,6 +410,7 @@ School Conversations* that walks a parent through **how to actually apply** to o
 2. 🛑 **No-data gate** — no Admissions research area means *stop*, write nothing
 3. Checks the app's data against the school's **own live admissions site**
 4. Hands back the PDF + prompt + NotebookLM steps
+5. Asks whether to update the app; a yes hands the differences to `/admissions-refresh`
 
 > **🔁 Run it once per school, every time. The freshness check is the point.**
 
@@ -421,6 +427,65 @@ School Conversations* that walks a parent through **how to actually apply** to o
 > **⚠️ NotebookLM drops hedges and conditionals.** A correct PDF does **not** mean a correct
 > episode — diff the episode's *claims* against the PDF, and regenerate **all** schools
 > after touching `PROMPT_TEMPLATE`.
+
+---
+
+<a id="admissions-refresh"></a>
+
+## 🗓️ `admissions-refresh`
+
+**Check one school's Admissions data against its own live admissions pages and hand the
+refresh to `/plan`; for a school with no Admissions section, score a go / no-go and hand
+`/plan` a build brief instead.**
+
+`.claude/skills/admissions-refresh/SKILL.md` · added 2026-12-18
+
+The Admissions-only form of `site-recheck`, distilled from three refreshes done by hand:
+`covenantadmissions` (#324), `hickorygroverefresh` (#326) and `latinnotify` (#470).
+Admissions dates are the facts a parent acts on, so they get their own pass rather than
+waiting for a whole-site re-check. The user asked for it on 2026-12-18, and for the build
+mode the same day.
+
+**Use it when** a school may have posted new dates or a new entry cycle:
+`/admissions-refresh <school>`, "are <school>'s admissions dates still right", "has <school>
+posted next year's deadlines". Run `/admissions-refresh --all` each fall to see which schools
+have moved to the next cycle. Run it on a school with no Admissions section to find out
+whether one can be built. `/admissions-episode` hands off here when its freshness check finds
+differences and the user wants the app updated.
+
+| Step | What it does |
+|---|---|
+| **0** | Tells the developer to **turn on Claude in Chrome**; tools, one tab and 2.5 s pacing as in `site-recheck`. Opens every accordion, reads `textContent`, reads stat tiles from the rendered DOM. |
+| **1** | Asks which school; refuses one not in `schools.json`. **Picks the mode from the repo**: a guide in `src/data/admissionsPrograms/` means refresh mode, anything else means build mode. |
+| **2** | Reads the guide, the school's nineteen `adm-*` Compare cells, `ADMISSIONS_COMPARE_CYCLE`, the school's records, its Financial Aid report block and the `admissions` entry in `data_dependents.json`. |
+| **3** | The **admissions page census**: every cited URL plus the pages the school's own navigation leads to, classed live / redirected / moved / reduced / gone. |
+| **4** | **Every field against its page**: cycle, deadlines, steps, checklist rows, testing, fees, aid, stats, contacts and the Compare-only facts. CHANGED / NEW / DROPPED / DISAGREEING, and the Compare cells that move. |
+| **5** | **The cycle question.** When the school has posted the next cycle, stops and asks: wait, roll this school now, or roll Compare for every school, each with its consequence. |
+| **6** | The **dropped-fact walk**, as in `site-recheck`: keep year-tagged or remove, per fact. |
+| **7** | Writes a dated `Live-Site Refresh` record, or updates a Compare-only school's `_compare/` record in place. |
+| **8** | Reports, then invokes `/plan` as `<short slug>admrefresh` with a two-phase brief (append, never insert; splice by stamp; Compare follows the guide). With no differences, says so in one line and stops. |
+| **B1–B8** | **Build mode**: computes the bar from the thinnest shipped guide (published deadline tiles plus steps, 60%, rounded up), researches the whole guide, scores GO / NO-GO with counts, and on a GO writes the Grade-by-Grade record and hands `/plan` a build brief named `<short slug>admissions` with the full wiring list. |
+
+> **🛑 A new entry cycle is the user's call, every time.** `check:admrows` ties the guide,
+> its Compare cells and `ADMISSIONS_COMPARE_CYCLE` together, so rolling one school moves its
+> Compare cells and leaves the Compare heading over mixed cycles. The skill puts that to the
+> user and never decides it.
+
+> **⚠️ `check:admrows` reads the guide's raw text, comments included.** An old date left
+> in a comment passes the gate while the cell is wrong. Never keep an old or superseded date
+> in a comment to keep the gate green.
+
+> **🔒 A Compare-only school's record stays in `_compare/`.** A new
+> `source-material/admissions/<slug>/` folder would give the school an Admissions section on
+> the next ingest with no guide behind it. Build mode writes that folder only on a GO.
+
+> **⚠️ A missing year is inferred, never published.** An inferred year goes in the guide's
+> header comment and the record, never on the card (`latinnotify`).
+
+**Deliberately cannot:** edit app code, run the ingest, decide a cycle roll or a dropped fact
+for the user, pick between a school's own disagreeing pages, use a third-party page or a
+Wayback copy as evidence, add a field no shipped guide has, research a school the app does
+not cover, or deploy.
 
 ---
 
