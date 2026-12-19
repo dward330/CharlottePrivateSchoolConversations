@@ -24,6 +24,7 @@
         "covenant-day:guide.cycle",
         "carmel-christian:guide.cycle",
         "hickory-grove-christian:guide.cycle",
+        "gaston-day:guide.cycle",
         "trinity-episcopal:guide.cycle",
         "charlotte-prep:guide.cycle"
       ],
@@ -1393,6 +1394,7 @@
         "covenant-day:guide.aid.title",
         "carmel-christian:guide.aid.title",
         "hickory-grove-christian:guide.aid.title",
+        "gaston-day:guide.aid.title",
         "trinity-episcopal:guide.aid.title",
         "charlotte-prep:guide.aid.title"
       ],
@@ -1418,6 +1420,7 @@
         "covenant-day:guide.aid.button",
         "carmel-christian:guide.aid.button",
         "hickory-grove-christian:guide.aid.button",
+        "gaston-day:guide.aid.button",
         "trinity-episcopal:guide.aid.button",
         "charlotte-prep:guide.aid.button"
       ],
@@ -1435,6 +1438,7 @@
         "covenant-day:guide.comparison.kicker",
         "carmel-christian:guide.comparison.kicker",
         "hickory-grove-christian:guide.comparison.kicker",
+        "gaston-day:guide.comparison.kicker",
         "trinity-episcopal:guide.comparison.kicker",
         "charlotte-prep:guide.comparison.kicker"
       ],
@@ -1452,6 +1456,7 @@
         "covenant-day:guide.comparison.title",
         "carmel-christian:guide.comparison.title",
         "hickory-grove-christian:guide.comparison.title",
+        "gaston-day:guide.comparison.title",
         "trinity-episcopal:guide.comparison.title",
         "charlotte-prep:guide.comparison.title"
       ],
@@ -1590,6 +1595,7 @@
         "covenant-day:guide.contacts.kicker",
         "carmel-christian:guide.contacts.kicker",
         "hickory-grove-christian:guide.contacts.kicker",
+        "gaston-day:guide.contacts.kicker",
         "trinity-episcopal:guide.contacts.kicker",
         "charlotte-prep:guide.contacts.kicker"
       ],
@@ -1607,6 +1613,7 @@
         "covenant-day:guide.contacts.title",
         "carmel-christian:guide.contacts.title",
         "hickory-grove-christian:guide.contacts.title",
+        "gaston-day:guide.contacts.title",
         "charlotte-prep:guide.contacts.title"
       ],
       "t": "प्रवेश कार्यालय"
@@ -1711,6 +1718,7 @@
         "covenant-day:guide.checklist.aidPanel.kicker",
         "carmel-christian:guide.checklist.aidPanel.kicker",
         "hickory-grove-christian:guide.checklist.aidPanel.kicker",
+        "gaston-day:guide.checklist.aidPanel.kicker",
         "trinity-episcopal:guide.checklist.aidPanel.kicker",
         "charlotte-prep:guide.checklist.aidPanel.kicker"
       ],
@@ -1743,6 +1751,7 @@
         "covenant-day:guide.checklist.contactPanel.kicker",
         "carmel-christian:guide.checklist.contactPanel.kicker",
         "hickory-grove-christian:guide.checklist.contactPanel.kicker",
+        "gaston-day:guide.checklist.contactPanel.kicker",
         "charlotte-prep:guide.checklist.contactPanel.kicker"
       ],
       "t": "प्रश्न — प्रवेश कार्यालय"
@@ -2035,7 +2044,8 @@
         "charlotte-latin:guide.bands[0].steps[6].title",
         "charlotte-latin:guide.bands[1].steps[5].title",
         "charlotte-latin:guide.bands[2].steps[6].title",
-        "charlotte-latin:guide.bands[3].steps[6].title"
+        "charlotte-latin:guide.bands[3].steps[6].title",
+        "gaston-day:guide.comparison.rows[1].label"
       ],
       "t": "निर्णय"
     },
@@ -3624,7 +3634,15 @@
         "hickory-grove-christian:guide.bands[3].checklistRows[7].due",
         "hickory-grove-christian:guide.bands[3].checklistRows[8].due",
         "hickory-grove-christian:guide.bands[3].checklistRows[9].due",
-        "hickory-grove-christian:guide.bands[3].checklistRows[10].due"
+        "hickory-grove-christian:guide.bands[3].checklistRows[10].due",
+        "gaston-day:guide.bands[0].checklistRows[3].due",
+        "gaston-day:guide.bands[1].checklistRows[3].due",
+        "gaston-day:guide.bands[1].checklistRows[4].due",
+        "gaston-day:guide.bands[2].checklistRows[2].due",
+        "gaston-day:guide.bands[2].checklistRows[3].due",
+        "gaston-day:guide.bands[3].checklistRows[2].due",
+        "gaston-day:guide.bands[3].checklistRows[3].due",
+        "gaston-day:guide.bands[3].checklistRows[4].due"
       ],
       "t": "आवेदन के बाद"
     },
@@ -5325,7 +5343,8 @@
       "text": "Entrance test",
       "of": "d2dbb321",
       "at": [
-        "charlotte-country-day:guide.comparison.rows[1].label"
+        "charlotte-country-day:guide.comparison.rows[1].label",
+        "gaston-day:guide.comparison.rows[6].label"
       ],
       "t": "प्रवेश परीक्षा"
     },
@@ -5759,7 +5778,12 @@
         "cannon:guide.bands[0].checklistRows[8].due",
         "cannon:guide.bands[1].deadlines[1].value",
         "cannon:guide.bands[1].checklistRows[7].due",
-        "cannon:guide.comparison.rows[1].cells.all"
+        "cannon:guide.comparison.rows[1].cells.all",
+        "gaston-day:guide.stats[1].value",
+        "gaston-day:guide.bands[0].deadlines[0].value",
+        "gaston-day:guide.bands[1].deadlines[0].value",
+        "gaston-day:guide.bands[2].deadlines[0].value",
+        "gaston-day:guide.bands[3].deadlines[0].value"
       ],
       "t": "15 फ़रवरी"
     },
@@ -6047,7 +6071,9 @@
         "carmel-christian:guide.bands[0].checklistRows[1].due",
         "carmel-christian:guide.bands[1].checklistRows[0].due",
         "carmel-christian:guide.bands[2].checklistRows[0].due",
-        "hickory-grove-christian:guide.bands[0].checklistRows[1].due"
+        "hickory-grove-christian:guide.bands[0].checklistRows[1].due",
+        "gaston-day:guide.bands[0].checklistRows[1].due",
+        "gaston-day:guide.bands[1].checklistRows[1].due"
       ],
       "t": "आवेदन से पहले"
     },
@@ -6055,7 +6081,9 @@
       "text": "Check the age requirement",
       "of": "e867e128",
       "at": [
-        "cannon:guide.bands[0].checklistRows[1].action"
+        "cannon:guide.bands[0].checklistRows[1].action",
+        "gaston-day:guide.bands[0].checklistRows[1].action",
+        "gaston-day:guide.bands[1].checklistRows[1].action"
       ],
       "t": "उम्र की शर्त जाँचें"
     },
@@ -6213,7 +6241,11 @@
       "of": "a82f7f12",
       "at": [
         "cannon:guide.bands[0].checklistRows[9].action",
-        "cannon:guide.bands[1].checklistRows[8].action"
+        "cannon:guide.bands[1].checklistRows[8].action",
+        "gaston-day:guide.bands[0].checklistRows[5].action",
+        "gaston-day:guide.bands[1].checklistRows[7].action",
+        "gaston-day:guide.bands[2].checklistRows[5].action",
+        "gaston-day:guide.bands[3].checklistRows[6].action"
       ],
       "t": "निर्णय-पत्र पर नज़र रखें"
     },
@@ -6290,7 +6322,8 @@
       "of": "25e476d3",
       "at": [
         "cannon:guide.comparison.rows[0].label",
-        "carmel-christian:guide.comparison.rows[0].label"
+        "carmel-christian:guide.comparison.rows[0].label",
+        "gaston-day:guide.comparison.rows[0].label"
       ],
       "t": "आवेदन की अंतिम तिथि"
     },
@@ -6346,7 +6379,8 @@
       "text": "Age requirement",
       "of": "7e98538f",
       "at": [
-        "cannon:guide.comparison.rows[4].label"
+        "cannon:guide.comparison.rows[4].label",
+        "gaston-day:guide.comparison.rows[2].label"
       ],
       "t": "उम्र की शर्त"
     },
@@ -6362,7 +6396,9 @@
       "text": "None stated",
       "of": "0800c0a2",
       "at": [
-        "cannon:guide.comparison.rows[4].cells.g112"
+        "cannon:guide.comparison.rows[4].cells.g112",
+        "gaston-day:guide.comparison.rows[2].cells.ms",
+        "gaston-day:guide.comparison.rows[2].cells.us"
       ],
       "t": "कोई नहीं बताई गई"
     },
@@ -6729,7 +6765,15 @@
         "hickory-grove-christian:guide.bands[0].steps[3].tag",
         "hickory-grove-christian:guide.bands[1].steps[2].tag",
         "hickory-grove-christian:guide.bands[2].steps[2].tag",
-        "hickory-grove-christian:guide.bands[3].steps[2].tag"
+        "hickory-grove-christian:guide.bands[3].steps[2].tag",
+        "gaston-day:guide.bands[0].steps[2].tag",
+        "gaston-day:guide.bands[1].steps[2].tag",
+        "gaston-day:guide.bands[1].steps[3].tag",
+        "gaston-day:guide.bands[2].steps[2].tag",
+        "gaston-day:guide.bands[2].steps[3].tag",
+        "gaston-day:guide.bands[3].steps[2].tag",
+        "gaston-day:guide.bands[3].steps[3].tag",
+        "gaston-day:guide.bands[3].steps[4].tag"
       ],
       "t": "आवेदन के बाद"
     },
@@ -9385,7 +9429,12 @@
         "hickory-grove-christian:guide.bands[0].checklistRows[9].due",
         "hickory-grove-christian:guide.bands[1].checklistRows[10].due",
         "hickory-grove-christian:guide.bands[2].checklistRows[13].due",
-        "hickory-grove-christian:guide.bands[3].checklistRows[14].due"
+        "hickory-grove-christian:guide.bands[3].checklistRows[14].due",
+        "gaston-day:guide.stats[0].value",
+        "gaston-day:guide.bands[0].deadlines[2].value",
+        "gaston-day:guide.bands[1].deadlines[2].value",
+        "gaston-day:guide.bands[2].deadlines[2].value",
+        "gaston-day:guide.bands[3].deadlines[2].value"
       ],
       "t": "निरंतर"
     },
@@ -10780,6 +10829,1190 @@
       "t": "तारीख़ें 2027–28 के प्रवेश चक्र की हैं, जैसी hgchristian.org पर प्रकाशित हैं, और इन्हें 4 नवंबर 2026 को लाइव साइट से दोबारा जाँचा गया, साथ ही नए परिवारों की दोनों प्रवेश चेकलिस्ट भी, जिनका संशोधन 11/17/25 को हुआ। आवेदन शुल्क 2 नवंबर 2026 से 31 मई 2027 तक $300 और 1 जून 2027 से $550 है। चक्र की तारीख़ें हर साल बदलती हैं — कुछ भी करने से पहले लाइव साइट से मिलान करें। Charlotte School Compare द्वारा संकलित; Hickory Grove Christian School से संबद्ध नहीं।"
     },
     {
+      "text": "Pick your child's entry point and the guide personalizes: the steps in order, what each division asks for, and a printable checklist to take with you. Gaston Day reviews applications on a rolling basis while space lasts, and recommends applying by February 15.",
+      "of": "a448a508",
+      "at": [
+        "gaston-day:guide.headline"
+      ],
+      "t": "अपने बच्चे का प्रवेश स्तर चुनिए और यह गाइड उसी के अनुसार ढल जाएगी: क्रम से चरण, हर स्तर में क्या माँगा जाता है, और एक प्रिंट करने योग्य चेकलिस्ट जिसे आप अपने साथ ले जा सकते हैं। Gaston Day जगह रहने तक आवेदनों की निरंतर समीक्षा करता है, और 15 फ़रवरी तक आवेदन करने की सलाह देता है।"
+    },
+    {
+      "text": "applications reviewed while space lasts, every grade",
+      "of": "af4a4da7",
+      "at": [
+        "gaston-day:guide.stats[0].label"
+      ],
+      "t": "जगह रहने तक आवेदनों की समीक्षा, हर कक्षा में"
+    },
+    {
+      "text": "recommended date to apply — not a cutoff",
+      "of": "9f446708",
+      "at": [
+        "gaston-day:guide.stats[1].label",
+        "gaston-day:guide.bands[0].deadlines[0].label",
+        "gaston-day:guide.bands[1].deadlines[0].label",
+        "gaston-day:guide.bands[2].deadlines[0].label",
+        "gaston-day:guide.bands[3].deadlines[0].label"
+      ],
+      "t": "आवेदन की सुझाई गई तारीख़ — अंतिम सीमा नहीं"
+    },
+    {
+      "text": "$75",
+      "of": "5e78617b",
+      "at": [
+        "gaston-day:guide.stats[2].value",
+        "gaston-day:guide.bands[0].deadlines[1].value",
+        "gaston-day:guide.bands[1].deadlines[1].value",
+        "gaston-day:guide.bands[2].deadlines[1].value",
+        "gaston-day:guide.bands[3].deadlines[1].value",
+        "gaston-day:guide.comparison.rows[7].cells.all"
+      ],
+      "t": "$75"
+    },
+    {
+      "text": "application fee, every division",
+      "of": "63cb41d3",
+      "at": [
+        "gaston-day:guide.stats[2].label",
+        "gaston-day:guide.bands[0].deadlines[1].label",
+        "gaston-day:guide.bands[1].deadlines[1].label",
+        "gaston-day:guide.bands[2].deadlines[1].label",
+        "gaston-day:guide.bands[3].deadlines[1].label"
+      ],
+      "t": "आवेदन शुल्क, हर स्तर पर"
+    },
+    {
+      "text": "Rolling review, with a recommended date.",
+      "of": "f897b4f0",
+      "at": [
+        "gaston-day:guide.rules[0].title"
+      ],
+      "t": "निरंतर समीक्षा, एक सुझाई गई तारीख़ के साथ।"
+    },
+    {
+      "text": "Gaston Day reviews applications throughout the year, while space lasts. It recommends applying by February 15. That is a suggested date, not a cutoff.",
+      "of": "ee542683",
+      "at": [
+        "gaston-day:guide.rules[0].text"
+      ],
+      "t": "Gaston Day पूरे साल, जगह रहने तक, आवेदनों की समीक्षा करता है। स्कूल 15 फ़रवरी तक आवेदन करने की सलाह देता है। यह एक सुझाई गई तारीख़ है, अंतिम सीमा नहीं।"
+    },
+    {
+      "text": "Only a complete file is reviewed.",
+      "of": "2dc63568",
+      "at": [
+        "gaston-day:guide.rules[1].title"
+      ],
+      "t": "सिर्फ़ पूरी फ़ाइल की समीक्षा होती है।"
+    },
+    {
+      "text": "The Admissions Committee reviews a file once it is complete, and the decision is sent by mail. The school does not publish a decision date.",
+      "of": "24a271d1",
+      "at": [
+        "gaston-day:guide.rules[1].text"
+      ],
+      "t": "फ़ाइल पूरी होने पर प्रवेश समिति उसकी समीक्षा करती है, और निर्णय डाक से भेजा जाता है। स्कूल निर्णय की कोई तारीख़ प्रकाशित नहीं करता।"
+    },
+    {
+      "text": "A family can visit or meet the admissions team at any time. Every division then starts the same way: apply online with the $75 fee, ideally by February 15. From Kindergarten up, teacher forms and records requests then go out from your Admissions portal. Early School sends a teacher form only for a child in daycare or another school, and has no records request. What changes is the screening. Preschool, Pre-K and Kindergarten have a readiness assessment. Grades 1–4 spend a full day at school, and Grades 5–12 part of a day. Upper School also sends a test score. Every division ends with the Admissions Committee’s review and a decision by mail.",
+      "of": "ab6c2682",
+      "at": [
+        "gaston-day:guide.spineNote"
+      ],
+      "t": "परिवार किसी भी समय स्कूल देखने आ सकता है या प्रवेश टीम से मिल सकता है। इसके बाद हर स्तर की शुरुआत एक जैसी होती है: $75 शुल्क के साथ ऑनलाइन आवेदन करें, बेहतर हो कि 15 फ़रवरी तक। किंडरगार्टन और उससे ऊपर, शिक्षक फ़ॉर्म और रिकॉर्ड के अनुरोध फिर आपके एडमिशन पोर्टल से भेजे जाते हैं। Early School शिक्षक फ़ॉर्म सिर्फ़ उसी बच्चे के लिए भेजता है जो डेकेयर या किसी दूसरे स्कूल में है, और इसमें रिकॉर्ड का कोई अनुरोध नहीं होता। जो बदलता है वह है जाँच। Preschool, Pre-K और किंडरगार्टन में तैयारी मूल्यांकन होता है। कक्षा 1–4 के बच्चे स्कूल में पूरा दिन बिताते हैं, और कक्षा 5–12 के बच्चे दिन का कुछ हिस्सा। Upper School के लिए एक टेस्ट स्कोर भी भेजना होता है। हर स्तर का अंत प्रवेश समिति की समीक्षा और डाक से भेजे गए निर्णय से होता है।"
+    },
+    {
+      "text": "Early School",
+      "of": "d0a93a68",
+      "at": [
+        "gaston-day:guide.bands[0].label"
+      ],
+      "t": "Early School"
+    },
+    {
+      "text": "Preschool & Pre-K · readiness assessment",
+      "of": "c8a238a2",
+      "at": [
+        "gaston-day:guide.bands[0].sublabel"
+      ],
+      "t": "Preschool और Pre-K · तैयारी मूल्यांकन"
+    },
+    {
+      "text": "Early School: Preschool and Pre-K",
+      "of": "ad21efb3",
+      "at": [
+        "gaston-day:guide.bands[0].title"
+      ],
+      "t": "Early School: Preschool और Pre-K"
+    },
+    {
+      "text": "applications reviewed while space lasts",
+      "of": "2d2b3b45",
+      "at": [
+        "gaston-day:guide.bands[0].deadlines[2].label",
+        "gaston-day:guide.bands[1].deadlines[2].label",
+        "gaston-day:guide.bands[2].deadlines[2].label",
+        "gaston-day:guide.bands[3].deadlines[2].label"
+      ],
+      "t": "जगह रहने तक आवेदनों की समीक्षा"
+    },
+    {
+      "text": "Aug 15",
+      "of": "f2edfac6",
+      "at": [
+        "gaston-day:guide.bands[0].deadlines[3].value",
+        "gaston-day:guide.bands[1].deadlines[3].value"
+      ],
+      "t": "15 अगस्त"
+    },
+    {
+      "text": "age cutoff: 3 for Preschool, 4 for Pre-K",
+      "of": "72ddb3f8",
+      "at": [
+        "gaston-day:guide.bands[0].deadlines[3].label"
+      ],
+      "t": "उम्र की सीमा: Preschool के लिए 3, Pre-K के लिए 4"
+    },
+    {
+      "text": "Visit or meet the admissions team",
+      "of": "efa58384",
+      "at": [
+        "gaston-day:guide.bands[0].steps[0].title",
+        "gaston-day:guide.bands[0].checklistRows[0].action",
+        "gaston-day:guide.bands[1].steps[0].title",
+        "gaston-day:guide.bands[1].checklistRows[0].action",
+        "gaston-day:guide.bands[2].steps[0].title",
+        "gaston-day:guide.bands[2].checklistRows[0].action",
+        "gaston-day:guide.bands[3].steps[0].title",
+        "gaston-day:guide.bands[3].checklistRows[0].action"
+      ],
+      "t": "स्कूल देखने आएँ या प्रवेश टीम से मिलें"
+    },
+    {
+      "text": "any time",
+      "of": "aef94486",
+      "at": [
+        "gaston-day:guide.bands[0].steps[0].tag",
+        "gaston-day:guide.bands[1].steps[0].tag",
+        "gaston-day:guide.bands[2].steps[0].tag",
+        "gaston-day:guide.bands[3].steps[0].tag"
+      ],
+      "t": "किसी भी समय"
+    },
+    {
+      "text": "Book a **one-on-one campus tour**, a **phone call** or a **Zoom meeting** with the admissions team through the school’s website. The school suggests visiting **while school is in session**. A visit includes a **campus tour** and a chance to **watch classes and teachers**. No upcoming open-house date is posted.",
+      "of": "98755038",
+      "at": [
+        "gaston-day:guide.bands[0].steps[0].detail",
+        "gaston-day:guide.bands[1].steps[0].detail",
+        "gaston-day:guide.bands[2].steps[0].detail",
+        "gaston-day:guide.bands[3].steps[0].detail"
+      ],
+      "t": "स्कूल की वेबसाइट से प्रवेश टीम के साथ **अकेले आपके लिए कैंपस टूर**, **फ़ोन कॉल** या **Zoom मीटिंग** बुक करें। स्कूल का सुझाव है कि आप **स्कूल चलने के दिनों में** आएँ। विज़िट में **कैंपस टूर** और **कक्षाओं और शिक्षकों को देखने** का मौका शामिल है। आने वाले किसी ओपन हाउस की तारीख़ प्रकाशित नहीं है।"
+    },
+    {
+      "text": "Apply online and pay the $75 fee",
+      "of": "4b48cc8e",
+      "at": [
+        "gaston-day:guide.bands[0].steps[1].title",
+        "gaston-day:guide.bands[1].steps[1].title",
+        "gaston-day:guide.bands[2].steps[1].title",
+        "gaston-day:guide.bands[3].steps[1].title"
+      ],
+      "t": "ऑनलाइन आवेदन करें और $75 शुल्क चुकाएँ"
+    },
+    {
+      "text": "Feb 15 recommended",
+      "of": "fd6a00fb",
+      "at": [
+        "gaston-day:guide.bands[0].steps[1].tag",
+        "gaston-day:guide.bands[1].steps[1].tag",
+        "gaston-day:guide.bands[2].steps[1].tag",
+        "gaston-day:guide.bands[3].steps[1].tag"
+      ],
+      "t": "15 फ़रवरी तक, सुझाया गया"
+    },
+    {
+      "text": "Submit the **online application** with the **$75 application fee**. The school reviews applications **on a rolling basis**, while space lasts, and **recommends applying by February 15**. Preschool children should be **3 years old by August 15** of the year they start. Pre-K children should be **4 years old by August 15**.",
+      "of": "fde8a629",
+      "at": [
+        "gaston-day:guide.bands[0].steps[1].detail"
+      ],
+      "t": "**ऑनलाइन आवेदन** के साथ **$75 आवेदन शुल्क** जमा करें। स्कूल जगह रहने तक आवेदनों की **निरंतर आधार पर** समीक्षा करता है, और **15 फ़रवरी तक आवेदन करने की सलाह देता है**। जिस साल बच्चा शुरू करे, उस साल Preschool के बच्चे की उम्र **15 अगस्त तक 3 वर्ष** होनी चाहिए। Pre-K के बच्चे की उम्र **15 अगस्त तक 4 वर्ष** होनी चाहिए।"
+    },
+    {
+      "text": "Teacher recommendation form, if your child is in care now",
+      "of": "1889f94e",
+      "at": [
+        "gaston-day:guide.bands[0].steps[2].title"
+      ],
+      "t": "शिक्षक सिफ़ारिश फ़ॉर्म, अगर आपका बच्चा अभी कहीं देखरेख में है"
+    },
+    {
+      "text": "This form is needed **only if your child is in daycare or another school** now. After you apply, you can **email it to your child’s teacher** from your **Admissions portal**.",
+      "of": "18e0a7e8",
+      "at": [
+        "gaston-day:guide.bands[0].steps[2].detail"
+      ],
+      "t": "यह फ़ॉर्म **सिर्फ़ तभी चाहिए जब आपका बच्चा अभी डेकेयर या किसी दूसरे स्कूल में हो**। आवेदन करने के बाद, आप अपने **एडमिशन पोर्टल** से **इसे अपने बच्चे के शिक्षक को ईमेल कर सकते हैं**।"
+    },
+    {
+      "text": "An on-campus readiness assessment",
+      "of": "ad5afe93",
+      "at": [
+        "gaston-day:guide.bands[0].steps[3].title"
+      ],
+      "t": "कैंपस पर तैयारी मूल्यांकन"
+    },
+    {
+      "text": "scheduled by the school",
+      "of": "d1be3fea",
+      "at": [
+        "gaston-day:guide.bands[0].steps[3].tag",
+        "gaston-day:guide.bands[1].steps[4].tag",
+        "gaston-day:guide.bands[2].steps[4].tag",
+        "gaston-day:guide.bands[3].steps[5].tag"
+      ],
+      "t": "स्कूल तय करता है"
+    },
+    {
+      "text": "The school **contacts you to schedule** an on-campus assessment of your child’s **readiness for Preschool or Pre-K**. It is a **one-on-one, interactive evaluation** with one of the **Lower School administrators**.",
+      "of": "0d3ade60",
+      "at": [
+        "gaston-day:guide.bands[0].steps[3].detail"
+      ],
+      "t": "स्कूल **समय तय करने के लिए आपसे संपर्क करता है**, ताकि कैंपस पर आपके बच्चे की **Preschool या Pre-K के लिए तैयारी** का मूल्यांकन हो सके। यह **Lower School के किसी प्रशासक** के साथ **अकेले में होने वाला, बातचीत भरा मूल्यांकन** है।"
+    },
+    {
+      "text": "Admissions Committee review and decision",
+      "of": "aeeb854b",
+      "at": [
+        "gaston-day:guide.bands[0].steps[4].title",
+        "gaston-day:guide.bands[1].steps[5].title",
+        "gaston-day:guide.bands[2].steps[5].title",
+        "gaston-day:guide.bands[3].steps[6].title"
+      ],
+      "t": "प्रवेश समिति की समीक्षा और निर्णय"
+    },
+    {
+      "text": "by mail",
+      "of": "9438e1e3",
+      "at": [
+        "gaston-day:guide.bands[0].steps[4].tag",
+        "gaston-day:guide.bands[1].steps[5].tag",
+        "gaston-day:guide.bands[2].steps[5].tag",
+        "gaston-day:guide.bands[3].steps[6].tag"
+      ],
+      "t": "डाक से"
+    },
+    {
+      "text": "Once your child’s file is **complete**, the **Admissions Committee** reviews it. The decision is **sent by mail**. The school does not publish a decision date.",
+      "of": "975db68e",
+      "at": [
+        "gaston-day:guide.bands[0].steps[4].detail",
+        "gaston-day:guide.bands[1].steps[5].detail",
+        "gaston-day:guide.bands[2].steps[5].detail",
+        "gaston-day:guide.bands[3].steps[6].detail"
+      ],
+      "t": "आपके बच्चे की फ़ाइल **पूरी** होने पर **प्रवेश समिति** उसकी समीक्षा करती है। निर्णय **डाक से भेजा जाता है**। स्कूल निर्णय की कोई तारीख़ प्रकाशित नहीं करता।"
+    },
+    {
+      "text": "The teacher form is only for children in care",
+      "of": "4759c70c",
+      "at": [
+        "gaston-day:guide.bands[0].watchOuts[0].kicker"
+      ],
+      "t": "शिक्षक फ़ॉर्म सिर्फ़ देखरेख में रहने वाले बच्चों के लिए है"
+    },
+    {
+      "text": "If your child is **not in daycare or another school** now, there is **no teacher recommendation form** to send.",
+      "of": "1e6da7e3",
+      "at": [
+        "gaston-day:guide.bands[0].watchOuts[0].text"
+      ],
+      "t": "अगर आपका बच्चा अभी **डेकेयर या किसी दूसरे स्कूल में नहीं है**, तो भेजने के लिए **कोई शिक्षक सिफ़ारिश फ़ॉर्म नहीं** है।"
+    },
+    {
+      "text": "No financial aid for Preschool or Pre-K",
+      "of": "33eb8257",
+      "at": [
+        "gaston-day:guide.bands[0].watchOuts[1].kicker"
+      ],
+      "t": "Preschool या Pre-K के लिए वित्तीय सहायता नहीं"
+    },
+    {
+      "text": "Gaston Day’s **financial aid** covers **Kindergarten through Grade 12**. It is **not offered for Preschool or Pre-K**, half day or full day.",
+      "of": "7150cf29",
+      "at": [
+        "gaston-day:guide.bands[0].watchOuts[1].text"
+      ],
+      "t": "Gaston Day की **वित्तीय सहायता** **किंडरगार्टन से कक्षा 12 तक** मिलती है। यह **Preschool या Pre-K के लिए नहीं मिलती**, चाहे आधा दिन हो या पूरा दिन।"
+    },
+    {
+      "text": "Apply by Feb 15, the recommended date.",
+      "of": "05fef1b1",
+      "at": [
+        "gaston-day:guide.bands[0].checklistCallout.lead",
+        "gaston-day:guide.bands[1].checklistCallout.lead",
+        "gaston-day:guide.bands[2].checklistCallout.lead",
+        "gaston-day:guide.bands[3].checklistCallout.lead"
+      ],
+      "t": "15 फ़रवरी तक आवेदन करें, यही सुझाई गई तारीख़ है।"
+    },
+    {
+      "text": "Review is rolling while space lasts. Preschool children should be 3, and Pre-K children 4, by Aug 15 of the year they start. The decision comes by mail.",
+      "of": "d25df4df",
+      "at": [
+        "gaston-day:guide.bands[0].checklistCallout.text"
+      ],
+      "t": "जगह रहने तक समीक्षा निरंतर चलती है। जिस साल बच्चा शुरू करे, उस साल 15 अगस्त तक Preschool के बच्चे की उम्र 3 और Pre-K के बच्चे की उम्र 4 होनी चाहिए। निर्णय डाक से आता है।"
+    },
+    {
+      "text": "A one-on-one campus tour, phone call or Zoom meeting. Best while school is in session.",
+      "of": "fb72d71d",
+      "at": [
+        "gaston-day:guide.bands[0].checklistRows[0].detail",
+        "gaston-day:guide.bands[1].checklistRows[0].detail",
+        "gaston-day:guide.bands[2].checklistRows[0].detail",
+        "gaston-day:guide.bands[3].checklistRows[0].detail"
+      ],
+      "t": "अकेले आपके लिए कैंपस टूर, फ़ोन कॉल या Zoom मीटिंग। स्कूल चलने के दिनों में आना सबसे अच्छा है।"
+    },
+    {
+      "text": "Any time",
+      "of": "fec295a6",
+      "at": [
+        "gaston-day:guide.bands[0].checklistRows[0].due",
+        "gaston-day:guide.bands[1].checklistRows[0].due",
+        "gaston-day:guide.bands[2].checklistRows[0].due",
+        "gaston-day:guide.bands[3].checklistRows[0].due"
+      ],
+      "t": "किसी भी समय"
+    },
+    {
+      "text": "Preschool: 3 by August 15. Pre-K: 4 by August 15, of the year your child starts.",
+      "of": "09522c69",
+      "at": [
+        "gaston-day:guide.bands[0].checklistRows[1].detail"
+      ],
+      "t": "Preschool: 15 अगस्त तक 3 वर्ष। Pre-K: 15 अगस्त तक 4 वर्ष, उस साल जिसमें आपका बच्चा शुरू करे।"
+    },
+    {
+      "text": "Apply online and pay the $75 application fee",
+      "of": "7d8f6ba4",
+      "at": [
+        "gaston-day:guide.bands[0].checklistRows[2].action",
+        "gaston-day:guide.bands[1].checklistRows[2].action",
+        "gaston-day:guide.bands[2].checklistRows[1].action",
+        "gaston-day:guide.bands[3].checklistRows[1].action"
+      ],
+      "t": "ऑनलाइन आवेदन करें और $75 आवेदन शुल्क चुकाएँ"
+    },
+    {
+      "text": "Reviewed on a rolling basis while space lasts.",
+      "of": "9e81a1e7",
+      "at": [
+        "gaston-day:guide.bands[0].checklistRows[2].detail",
+        "gaston-day:guide.bands[1].checklistRows[2].detail",
+        "gaston-day:guide.bands[2].checklistRows[1].detail",
+        "gaston-day:guide.bands[3].checklistRows[1].detail"
+      ],
+      "t": "जगह रहने तक निरंतर आधार पर समीक्षा।"
+    },
+    {
+      "text": "Feb 15 (recommended)",
+      "of": "501afd7e",
+      "at": [
+        "gaston-day:guide.bands[0].checklistRows[2].due",
+        "gaston-day:guide.bands[1].checklistRows[2].due",
+        "gaston-day:guide.bands[2].checklistRows[1].due",
+        "gaston-day:guide.bands[3].checklistRows[1].due"
+      ],
+      "t": "15 फ़रवरी (सुझाई गई)"
+    },
+    {
+      "text": "Send the teacher recommendation form",
+      "of": "94046071",
+      "at": [
+        "gaston-day:guide.bands[0].checklistRows[3].action",
+        "gaston-day:guide.bands[1].checklistRows[3].action"
+      ],
+      "t": "शिक्षक सिफ़ारिश फ़ॉर्म भेजें"
+    },
+    {
+      "text": "Only if your child is in daycare or another school. Email it from your Admissions portal.",
+      "of": "fc8215a5",
+      "at": [
+        "gaston-day:guide.bands[0].checklistRows[3].detail"
+      ],
+      "t": "सिर्फ़ तब, जब आपका बच्चा डेकेयर या किसी दूसरे स्कूल में हो। इसे अपने एडमिशन पोर्टल से ईमेल करें।"
+    },
+    {
+      "text": "Bring your child for the readiness assessment",
+      "of": "93424216",
+      "at": [
+        "gaston-day:guide.bands[0].checklistRows[4].action"
+      ],
+      "t": "तैयारी मूल्यांकन के लिए अपने बच्चे को लाएँ"
+    },
+    {
+      "text": "One-on-one with a Lower School administrator, on campus. The school contacts you to schedule it.",
+      "of": "d2b0f1cb",
+      "at": [
+        "gaston-day:guide.bands[0].checklistRows[4].detail"
+      ],
+      "t": "Lower School के किसी प्रशासक के साथ अकेले में, कैंपस पर। समय तय करने के लिए स्कूल आपसे संपर्क करता है।"
+    },
+    {
+      "text": "Scheduled by the school",
+      "of": "8ab4d28a",
+      "at": [
+        "gaston-day:guide.bands[0].checklistRows[4].due",
+        "gaston-day:guide.bands[1].checklistRows[5].due",
+        "gaston-day:guide.bands[1].checklistRows[6].due",
+        "gaston-day:guide.bands[2].checklistRows[4].due",
+        "gaston-day:guide.bands[3].checklistRows[5].due"
+      ],
+      "t": "स्कूल तय करता है"
+    },
+    {
+      "text": "Sent by mail once the Admissions Committee reviews the complete file.",
+      "of": "ddbc9403",
+      "at": [
+        "gaston-day:guide.bands[0].checklistRows[5].detail",
+        "gaston-day:guide.bands[1].checklistRows[7].detail",
+        "gaston-day:guide.bands[2].checklistRows[5].detail",
+        "gaston-day:guide.bands[3].checklistRows[6].detail"
+      ],
+      "t": "प्रवेश समिति के पूरी फ़ाइल की समीक्षा करने के बाद डाक से भेजा जाता है।"
+    },
+    {
+      "text": "By mail",
+      "of": "1d541f83",
+      "at": [
+        "gaston-day:guide.bands[0].checklistRows[5].due",
+        "gaston-day:guide.bands[1].checklistRows[7].due",
+        "gaston-day:guide.bands[2].deadlines[3].value",
+        "gaston-day:guide.bands[2].checklistRows[5].due",
+        "gaston-day:guide.bands[3].deadlines[3].value",
+        "gaston-day:guide.bands[3].checklistRows[6].due"
+      ],
+      "t": "डाक से"
+    },
+    {
+      "text": "Lower School",
+      "of": "0921a0ca",
+      "at": [
+        "gaston-day:guide.bands[1].label"
+      ],
+      "t": "Lower School"
+    },
+    {
+      "text": "K–4 · readiness or full day",
+      "of": "e2a9d85c",
+      "at": [
+        "gaston-day:guide.bands[1].sublabel"
+      ],
+      "t": "K–4 · तैयारी मूल्यांकन या पूरा दिन"
+    },
+    {
+      "text": "Lower School: Kindergarten – Grade 4",
+      "of": "b582de36",
+      "at": [
+        "gaston-day:guide.bands[1].title"
+      ],
+      "t": "Lower School: किंडरगार्टन – कक्षा 4"
+    },
+    {
+      "text": "age cutoff: 5 for Kindergarten",
+      "of": "80c42373",
+      "at": [
+        "gaston-day:guide.bands[1].deadlines[3].label"
+      ],
+      "t": "उम्र की सीमा: किंडरगार्टन के लिए 5"
+    },
+    {
+      "text": "Submit the **online application** with the **$75 application fee**. The school reviews applications **on a rolling basis**, while space lasts, and **recommends applying by February 15**. Kindergarten children should be **5 years old by August 15** of the year they start.",
+      "of": "55df455d",
+      "at": [
+        "gaston-day:guide.bands[1].steps[1].detail"
+      ],
+      "t": "**ऑनलाइन आवेदन** के साथ **$75 आवेदन शुल्क** जमा करें। स्कूल जगह रहने तक आवेदनों की **निरंतर आधार पर** समीक्षा करता है, और **15 फ़रवरी तक आवेदन करने की सलाह देता है**। जिस साल बच्चा शुरू करे, उस साल किंडरगार्टन के बच्चे की उम्र **15 अगस्त तक 5 वर्ष** होनी चाहिए।"
+    },
+    {
+      "text": "Teacher recommendation form",
+      "of": "2834aa76",
+      "at": [
+        "gaston-day:guide.bands[1].steps[2].title"
+      ],
+      "t": "शिक्षक सिफ़ारिश फ़ॉर्म"
+    },
+    {
+      "text": "After you apply, you can **email the form to your child’s teacher** from your **Admissions portal**.",
+      "of": "957bc109",
+      "at": [
+        "gaston-day:guide.bands[1].steps[2].detail"
+      ],
+      "t": "आवेदन करने के बाद, आप अपने **एडमिशन पोर्टल** से **यह फ़ॉर्म अपने बच्चे के शिक्षक को ईमेल कर सकते हैं**।"
+    },
+    {
+      "text": "School records",
+      "of": "e26c829b",
+      "at": [
+        "gaston-day:guide.bands[1].steps[3].title",
+        "gaston-day:guide.bands[2].steps[3].title",
+        "gaston-day:guide.bands[3].steps[3].title",
+        "gaston-day:guide.comparison.rows[4].label"
+      ],
+      "t": "स्कूल रिकॉर्ड"
+    },
+    {
+      "text": "Gaston Day needs **all of your child’s school records**: classes and grades, standardized test scores, immunizations and any disciplinary reports. You can make the request in your **Admissions portal**, or ask the school official to email the records to Gaston Day.",
+      "of": "18da78c2",
+      "at": [
+        "gaston-day:guide.bands[1].steps[3].detail",
+        "gaston-day:guide.bands[2].steps[3].detail",
+        "gaston-day:guide.bands[3].steps[3].detail"
+      ],
+      "t": "Gaston Day को **आपके बच्चे के सभी स्कूल रिकॉर्ड** चाहिए: विषय और ग्रेड, मानकीकृत टेस्ट के स्कोर, टीकाकरण और अनुशासन से जुड़ी कोई भी रिपोर्ट। आप यह अनुरोध अपने **एडमिशन पोर्टल** से कर सकते हैं, या स्कूल के संबंधित अधिकारी से रिकॉर्ड Gaston Day को ईमेल करने के लिए कह सकते हैं।"
+    },
+    {
+      "text": "A readiness assessment or a day at school",
+      "of": "384b6db9",
+      "at": [
+        "gaston-day:guide.bands[1].steps[4].title"
+      ],
+      "t": "तैयारी मूल्यांकन या स्कूल में एक दिन"
+    },
+    {
+      "text": "**Kindergarten:** the school contacts you to schedule an on-campus **readiness assessment**. It is a **one-on-one, interactive evaluation** with one of the **Lower School administrators**. **Grades 1–4:** your child spends **a full day at school**, attending class, meeting students and talking with teachers. An **admissions assessment** is part of that day.",
+      "of": "c804cf40",
+      "at": [
+        "gaston-day:guide.bands[1].steps[4].detail"
+      ],
+      "t": "**किंडरगार्टन:** स्कूल कैंपस पर **तैयारी मूल्यांकन** का समय तय करने के लिए आपसे संपर्क करता है। यह **Lower School के किसी प्रशासक** के साथ **अकेले में होने वाला, बातचीत भरा मूल्यांकन** है। **कक्षा 1–4:** आपका बच्चा **स्कूल में पूरा दिन** बिताता है, कक्षा में बैठता है, विद्यार्थियों से मिलता है और शिक्षकों से बात करता है। उस दिन में एक **प्रवेश मूल्यांकन** भी शामिल है।"
+    },
+    {
+      "text": "Kindergarten and Grades 1–4 are screened differently",
+      "of": "11601069",
+      "at": [
+        "gaston-day:guide.bands[1].watchOuts[0].kicker"
+      ],
+      "t": "किंडरगार्टन और कक्षा 1–4 की जाँच अलग-अलग तरह से होती है"
+    },
+    {
+      "text": "A Kindergarten applicant has a **one-on-one readiness assessment**. A child entering **Grades 1–4** spends **a full day at school** instead, with an **admissions assessment** as part of the day.",
+      "of": "57631145",
+      "at": [
+        "gaston-day:guide.bands[1].watchOuts[0].text"
+      ],
+      "t": "किंडरगार्टन के आवेदक का **अकेले में तैयारी मूल्यांकन** होता है। **कक्षा 1–4** में आने वाला बच्चा इसकी जगह **स्कूल में पूरा दिन** बिताता है, और उसी दिन एक **प्रवेश मूल्यांकन** होता है।"
+    },
+    {
+      "text": "Review is rolling while space lasts. Kindergarten children should be 5 by Aug 15 of the year they start. Kindergarten has a readiness assessment; Grades 1–4 spend a full day at school. The decision comes by mail.",
+      "of": "a371fa30",
+      "at": [
+        "gaston-day:guide.bands[1].checklistCallout.text"
+      ],
+      "t": "जगह रहने तक समीक्षा निरंतर चलती है। जिस साल बच्चा शुरू करे, उस साल 15 अगस्त तक किंडरगार्टन के बच्चे की उम्र 5 होनी चाहिए। किंडरगार्टन में तैयारी मूल्यांकन होता है; कक्षा 1–4 के बच्चे स्कूल में पूरा दिन बिताते हैं। निर्णय डाक से आता है।"
+    },
+    {
+      "text": "Kindergarten: 5 by August 15 of the year your child starts.",
+      "of": "045e81d7",
+      "at": [
+        "gaston-day:guide.bands[1].checklistRows[1].detail"
+      ],
+      "t": "किंडरगार्टन: 15 अगस्त तक 5 वर्ष, उस साल जिसमें आपका बच्चा शुरू करे।"
+    },
+    {
+      "text": "Email it to your child’s teacher from your Admissions portal.",
+      "of": "431c10db",
+      "at": [
+        "gaston-day:guide.bands[1].checklistRows[3].detail"
+      ],
+      "t": "इसे अपने एडमिशन पोर्टल से अपने बच्चे के शिक्षक को ईमेल करें।"
+    },
+    {
+      "text": "Request your child’s school records",
+      "of": "968b9e83",
+      "at": [
+        "gaston-day:guide.bands[1].checklistRows[4].action",
+        "gaston-day:guide.bands[2].checklistRows[3].action",
+        "gaston-day:guide.bands[3].checklistRows[3].action"
+      ],
+      "t": "अपने बच्चे के स्कूल रिकॉर्ड का अनुरोध करें"
+    },
+    {
+      "text": "Classes and grades, test scores, immunizations and any disciplinary reports.",
+      "of": "7665583d",
+      "at": [
+        "gaston-day:guide.bands[1].checklistRows[4].detail",
+        "gaston-day:guide.bands[2].checklistRows[3].detail",
+        "gaston-day:guide.bands[3].checklistRows[3].detail"
+      ],
+      "t": "विषय और ग्रेड, टेस्ट स्कोर, टीकाकरण और अनुशासन से जुड़ी कोई भी रिपोर्ट।"
+    },
+    {
+      "text": "Kindergarten: the readiness assessment",
+      "of": "0993d908",
+      "at": [
+        "gaston-day:guide.bands[1].checklistRows[5].action"
+      ],
+      "t": "किंडरगार्टन: तैयारी मूल्यांकन"
+    },
+    {
+      "text": "One-on-one with a Lower School administrator, on campus.",
+      "of": "f3facb7d",
+      "at": [
+        "gaston-day:guide.bands[1].checklistRows[5].detail"
+      ],
+      "t": "Lower School के किसी प्रशासक के साथ अकेले में, कैंपस पर।"
+    },
+    {
+      "text": "Grades 1–4: a full day at school",
+      "of": "53581f42",
+      "at": [
+        "gaston-day:guide.bands[1].checklistRows[6].action"
+      ],
+      "t": "कक्षा 1–4: स्कूल में पूरा दिन"
+    },
+    {
+      "text": "Class, students and teachers, with an admissions assessment during the day.",
+      "of": "af611ac6",
+      "at": [
+        "gaston-day:guide.bands[1].checklistRows[6].detail"
+      ],
+      "t": "कक्षा, विद्यार्थी और शिक्षक, और दिन के दौरान एक प्रवेश मूल्यांकन।"
+    },
+    {
+      "text": "Middle School",
+      "of": "15441234",
+      "at": [
+        "gaston-day:guide.bands[2].label"
+      ],
+      "t": "Middle School"
+    },
+    {
+      "text": "Grades 5–8 · part of a day",
+      "of": "d5dfc4db",
+      "at": [
+        "gaston-day:guide.bands[2].sublabel"
+      ],
+      "t": "कक्षा 5–8 · दिन का कुछ हिस्सा"
+    },
+    {
+      "text": "Middle School: Grades 5–8",
+      "of": "aa29d12e",
+      "at": [
+        "gaston-day:guide.bands[2].title"
+      ],
+      "t": "Middle School: कक्षा 5–8"
+    },
+    {
+      "text": "decision letter — no date published",
+      "of": "c08acf5a",
+      "at": [
+        "gaston-day:guide.bands[2].deadlines[3].label",
+        "gaston-day:guide.bands[3].deadlines[3].label"
+      ],
+      "t": "निर्णय-पत्र — कोई तारीख़ प्रकाशित नहीं"
+    },
+    {
+      "text": "Submit the **online application** with the **$75 application fee**. The school reviews applications **on a rolling basis**, while space lasts, and **recommends applying by February 15**.",
+      "of": "75f84c31",
+      "at": [
+        "gaston-day:guide.bands[2].steps[1].detail",
+        "gaston-day:guide.bands[3].steps[1].detail"
+      ],
+      "t": "**ऑनलाइन आवेदन** के साथ **$75 आवेदन शुल्क** जमा करें। स्कूल जगह रहने तक आवेदनों की **निरंतर आधार पर** समीक्षा करता है, और **15 फ़रवरी तक आवेदन करने की सलाह देता है**।"
+    },
+    {
+      "text": "English and math teacher recommendation forms",
+      "of": "76a7c4f6",
+      "at": [
+        "gaston-day:guide.bands[2].steps[2].title",
+        "gaston-day:guide.bands[3].steps[2].title"
+      ],
+      "t": "अंग्रेज़ी और गणित के शिक्षकों के सिफ़ारिश फ़ॉर्म"
+    },
+    {
+      "text": "After you apply, you can **email the forms to your child’s current English and math teachers** from your **Admissions portal**.",
+      "of": "bf238d6f",
+      "at": [
+        "gaston-day:guide.bands[2].steps[2].detail",
+        "gaston-day:guide.bands[3].steps[2].detail"
+      ],
+      "t": "आवेदन करने के बाद, आप अपने **एडमिशन पोर्टल** से **ये फ़ॉर्म अपने बच्चे के मौजूदा अंग्रेज़ी और गणित शिक्षकों को ईमेल कर सकते हैं**।"
+    },
+    {
+      "text": "Part of a day at school",
+      "of": "d3a4ff0f",
+      "at": [
+        "gaston-day:guide.bands[2].steps[4].title",
+        "gaston-day:guide.bands[2].checklistRows[4].action",
+        "gaston-day:guide.bands[3].steps[5].title",
+        "gaston-day:guide.bands[3].checklistRows[5].action",
+        "gaston-day:guide.comparison.rows[5].cells.us"
+      ],
+      "t": "स्कूल में दिन का कुछ हिस्सा"
+    },
+    {
+      "text": "Your child spends **part of a day at school**, attending class, meeting students and talking with teachers. During the visit, your child does some **grade-level work**, which helps the school find the right placement. The school makes **special arrangements for families who are moving** and cannot schedule a visit. No entrance test is named for Middle School.",
+      "of": "c5cfa56f",
+      "at": [
+        "gaston-day:guide.bands[2].steps[4].detail"
+      ],
+      "t": "आपका बच्चा **स्कूल में दिन का कुछ हिस्सा** बिताता है, कक्षा में बैठता है, विद्यार्थियों से मिलता है और शिक्षकों से बात करता है। विज़िट के दौरान आपका बच्चा **अपनी कक्षा के स्तर का कुछ काम** करता है, जिससे स्कूल को सही कक्षा-स्थान तय करने में मदद मिलती है। स्कूल **दूसरी जगह से आ रहे उन परिवारों के लिए विशेष व्यवस्था** करता है जो विज़िट तय नहीं कर सकते। Middle School के लिए किसी प्रवेश परीक्षा का नाम नहीं बताया गया है।"
+    },
+    {
+      "text": "Merit scholarships for admitted students",
+      "of": "cb9b36ae",
+      "at": [
+        "gaston-day:guide.bands[2].watchOuts[0].kicker",
+        "gaston-day:guide.bands[3].watchOuts[0].kicker"
+      ],
+      "t": "प्रवेश पाए विद्यार्थियों के लिए मेरिट छात्रवृत्ति"
+    },
+    {
+      "text": "**Every admitted applicant in grades 5–11** is reviewed by the **Scholarship Committee** for merit scholarships. Students who are nominated may be asked to send **extra materials** and to come to campus for an **interview**.",
+      "of": "bb27790f",
+      "at": [
+        "gaston-day:guide.bands[2].watchOuts[0].text",
+        "gaston-day:guide.bands[3].watchOuts[0].text"
+      ],
+      "t": "**कक्षा 5–11 में प्रवेश पाए हर आवेदक** पर **छात्रवृत्ति समिति** मेरिट छात्रवृत्ति के लिए विचार करती है। जिन विद्यार्थियों को नामित किया जाता है, उनसे **अतिरिक्त सामग्री** भेजने और **इंटरव्यू** के लिए कैंपस आने को कहा जा सकता है।"
+    },
+    {
+      "text": "Review is rolling while space lasts. Two teacher forms (English and math), school records and part of a day at school complete the file. The decision comes by mail.",
+      "of": "67be1a0c",
+      "at": [
+        "gaston-day:guide.bands[2].checklistCallout.text"
+      ],
+      "t": "जगह रहने तक समीक्षा निरंतर चलती है। दो शिक्षक फ़ॉर्म (अंग्रेज़ी और गणित), स्कूल रिकॉर्ड और स्कूल में दिन का कुछ हिस्सा फ़ाइल पूरी करते हैं। निर्णय डाक से आता है।"
+    },
+    {
+      "text": "Send the English and math teacher forms",
+      "of": "8c0cd24c",
+      "at": [
+        "gaston-day:guide.bands[2].checklistRows[2].action",
+        "gaston-day:guide.bands[3].checklistRows[2].action"
+      ],
+      "t": "अंग्रेज़ी और गणित के शिक्षक फ़ॉर्म भेजें"
+    },
+    {
+      "text": "Email them to your child’s current teachers from your Admissions portal.",
+      "of": "e0b948b2",
+      "at": [
+        "gaston-day:guide.bands[2].checklistRows[2].detail",
+        "gaston-day:guide.bands[3].checklistRows[2].detail"
+      ],
+      "t": "इन्हें अपने एडमिशन पोर्टल से अपने बच्चे के मौजूदा शिक्षकों को ईमेल करें।"
+    },
+    {
+      "text": "Class, students and teachers, plus some grade-level work for placement.",
+      "of": "c9432312",
+      "at": [
+        "gaston-day:guide.bands[2].checklistRows[4].detail"
+      ],
+      "t": "कक्षा, विद्यार्थी और शिक्षक, साथ में सही कक्षा-स्थान के लिए कक्षा के स्तर का कुछ काम।"
+    },
+    {
+      "text": "Upper School",
+      "of": "bfabeb69",
+      "at": [
+        "gaston-day:guide.bands[3].label"
+      ],
+      "t": "Upper School"
+    },
+    {
+      "text": "Grades 9–12 · test score · part of a day",
+      "of": "9c6e5eeb",
+      "at": [
+        "gaston-day:guide.bands[3].sublabel"
+      ],
+      "t": "कक्षा 9–12 · टेस्ट स्कोर · दिन का कुछ हिस्सा"
+    },
+    {
+      "text": "Upper School: Grades 9–12",
+      "of": "1df68dd2",
+      "at": [
+        "gaston-day:guide.bands[3].title"
+      ],
+      "t": "Upper School: कक्षा 9–12"
+    },
+    {
+      "text": "A standardized test score",
+      "of": "858d69fb",
+      "at": [
+        "gaston-day:guide.bands[3].steps[4].title"
+      ],
+      "t": "एक मानकीकृत टेस्ट का स्कोर"
+    },
+    {
+      "text": "Send a score from **one standardized test**. The school accepts the **ISEE, PSAT, SAT, PACT, ACT or SSAT**.",
+      "of": "6031937e",
+      "at": [
+        "gaston-day:guide.bands[3].steps[4].detail"
+      ],
+      "t": "**एक मानकीकृत टेस्ट** का स्कोर भेजें। स्कूल **ISEE, PSAT, SAT, PACT, ACT या SSAT** स्वीकार करता है।"
+    },
+    {
+      "text": "Your child spends **part of a day at school**, attending class, meeting students and talking with teachers. The school does not describe a separate admission interview.",
+      "of": "82d2b52a",
+      "at": [
+        "gaston-day:guide.bands[3].steps[5].detail"
+      ],
+      "t": "आपका बच्चा **स्कूल में दिन का कुछ हिस्सा** बिताता है, कक्षा में बैठता है, विद्यार्थियों से मिलता है और शिक्षकों से बात करता है। स्कूल किसी अलग प्रवेश इंटरव्यू का ज़िक्र नहीं करता।"
+    },
+    {
+      "text": "International students apply through a partner",
+      "of": "32d2d335",
+      "at": [
+        "gaston-day:guide.bands[3].watchOuts[1].kicker"
+      ],
+      "t": "अंतरराष्ट्रीय विद्यार्थी एक साझेदार के ज़रिए आवेदन करते हैं"
+    },
+    {
+      "text": "International students apply to Gaston Day through the school’s **exclusive agency partner, ABC Education Group**.",
+      "of": "df67fa34",
+      "at": [
+        "gaston-day:guide.bands[3].watchOuts[1].text"
+      ],
+      "t": "अंतरराष्ट्रीय विद्यार्थी स्कूल के **एकमात्र एजेंसी साझेदार, ABC Education Group** के ज़रिए Gaston Day में आवेदन करते हैं।"
+    },
+    {
+      "text": "Review is rolling while space lasts. Two teacher forms (English and math), school records, one test score and part of a day at school complete the file. The decision comes by mail.",
+      "of": "b061384e",
+      "at": [
+        "gaston-day:guide.bands[3].checklistCallout.text"
+      ],
+      "t": "जगह रहने तक समीक्षा निरंतर चलती है। दो शिक्षक फ़ॉर्म (अंग्रेज़ी और गणित), स्कूल रिकॉर्ड, एक टेस्ट स्कोर और स्कूल में दिन का कुछ हिस्सा फ़ाइल पूरी करते हैं। निर्णय डाक से आता है।"
+    },
+    {
+      "text": "Send one standardized test score",
+      "of": "32b663a8",
+      "at": [
+        "gaston-day:guide.bands[3].checklistRows[4].action"
+      ],
+      "t": "एक मानकीकृत टेस्ट का स्कोर भेजें"
+    },
+    {
+      "text": "ISEE, PSAT, SAT, PACT, ACT or SSAT.",
+      "of": "c3852bc3",
+      "at": [
+        "gaston-day:guide.bands[3].checklistRows[4].detail"
+      ],
+      "t": "ISEE, PSAT, SAT, PACT, ACT या SSAT।"
+    },
+    {
+      "text": "Class, students and teachers.",
+      "of": "ae8e3685",
+      "at": [
+        "gaston-day:guide.bands[3].checklistRows[5].detail"
+      ],
+      "t": "कक्षा, विद्यार्थी और शिक्षक।"
+    },
+    {
+      "text": "Gaston Day handles aid applications through **Clarity**, which charges a **$65 application fee**. The admission and aid processes **can run at the same time**. The aid deadline is **rolling**, but funds may become **limited or unavailable toward the start of the new school year (August)**. Aid of **up to 80%** is offered for **Kindergarten through Grade 12**, not for Preschool or Pre-K.",
+      "of": "ea85aac3",
+      "at": [
+        "gaston-day:guide.aid.text"
+      ],
+      "t": "Gaston Day सहायता के आवेदन **Clarity** के ज़रिए लेता है, जो **$65 आवेदन शुल्क** लेता है। प्रवेश और सहायता की प्रक्रियाएँ **एक साथ चल सकती हैं**। सहायता की अंतिम तिथि **निरंतर** है, लेकिन राशि **नए स्कूल वर्ष की शुरुआत (अगस्त) के आसपास सीमित हो सकती है या ख़त्म हो सकती है**। **80% तक** की सहायता **किंडरगार्टन से कक्षा 12 तक** दी जाती है, Preschool या Pre-K के लिए नहीं।"
+    },
+    {
+      "text": "Rolling, while space lasts · Feb 15 recommended",
+      "of": "00ec212d",
+      "at": [
+        "gaston-day:guide.comparison.rows[0].cells.all"
+      ],
+      "t": "निरंतर, जगह रहने तक · 15 फ़रवरी सुझाई गई तारीख़"
+    },
+    {
+      "text": "By mail, after the Admissions Committee reviews a complete file · no date published",
+      "of": "09ae2e34",
+      "at": [
+        "gaston-day:guide.comparison.rows[1].cells.all"
+      ],
+      "t": "डाक से, प्रवेश समिति के पूरी फ़ाइल की समीक्षा करने के बाद · कोई तारीख़ प्रकाशित नहीं"
+    },
+    {
+      "text": "Preschool: 3 by Aug 15 · Pre-K: 4 by Aug 15",
+      "of": "7b6a14dd",
+      "at": [
+        "gaston-day:guide.comparison.rows[2].cells.pspk"
+      ],
+      "t": "Preschool: 15 अगस्त तक 3 · Pre-K: 15 अगस्त तक 4"
+    },
+    {
+      "text": "Kindergarten: 5 by Aug 15 · Grades 1–4: none stated",
+      "of": "a3644618",
+      "at": [
+        "gaston-day:guide.comparison.rows[2].cells.ls"
+      ],
+      "t": "किंडरगार्टन: 15 अगस्त तक 5 · कक्षा 1–4: उल्लेख नहीं"
+    },
+    {
+      "text": "Teacher recommendations",
+      "of": "946ea439",
+      "at": [
+        "gaston-day:guide.comparison.rows[3].label",
+        "charlotte-prep:guide.bands[0].steps[2].title"
+      ],
+      "t": "शिक्षक की सिफ़ारिशें"
+    },
+    {
+      "text": "One form, only if your child is in daycare or another school",
+      "of": "3494fb5b",
+      "at": [
+        "gaston-day:guide.comparison.rows[3].cells.pspk"
+      ],
+      "t": "एक फ़ॉर्म, सिर्फ़ तब जब आपका बच्चा डेकेयर या किसी दूसरे स्कूल में हो"
+    },
+    {
+      "text": "One teacher form",
+      "of": "6f8c9d1d",
+      "at": [
+        "gaston-day:guide.comparison.rows[3].cells.ls"
+      ],
+      "t": "एक शिक्षक फ़ॉर्म"
+    },
+    {
+      "text": "English and math teachers",
+      "of": "d6d17d6b",
+      "at": [
+        "gaston-day:guide.comparison.rows[3].cells.ms",
+        "gaston-day:guide.comparison.rows[3].cells.us"
+      ],
+      "t": "अंग्रेज़ी और गणित के शिक्षक"
+    },
+    {
+      "text": "Not listed",
+      "of": "49da925b",
+      "at": [
+        "gaston-day:guide.comparison.rows[4].cells.pspk"
+      ],
+      "t": "सूची में नहीं"
+    },
+    {
+      "text": "Grades, test scores, immunizations and any disciplinary reports",
+      "of": "8020c93c",
+      "at": [
+        "gaston-day:guide.comparison.rows[4].cells.ls",
+        "gaston-day:guide.comparison.rows[4].cells.ms",
+        "gaston-day:guide.comparison.rows[4].cells.us"
+      ],
+      "t": "ग्रेड, टेस्ट स्कोर, टीकाकरण और अनुशासन से जुड़ी कोई भी रिपोर्ट"
+    },
+    {
+      "text": "Screening and visit",
+      "of": "444b6f11",
+      "at": [
+        "gaston-day:guide.comparison.rows[5].label"
+      ],
+      "t": "जाँच और विज़िट"
+    },
+    {
+      "text": "One-on-one readiness assessment",
+      "of": "5d2f35f8",
+      "at": [
+        "gaston-day:guide.comparison.rows[5].cells.pspk"
+      ],
+      "t": "अकेले में तैयारी मूल्यांकन"
+    },
+    {
+      "text": "Kindergarten: one-on-one readiness assessment · Grades 1–4: a full day at school with an admissions assessment",
+      "of": "68022e09",
+      "at": [
+        "gaston-day:guide.comparison.rows[5].cells.ls"
+      ],
+      "t": "किंडरगार्टन: अकेले में तैयारी मूल्यांकन · कक्षा 1–4: प्रवेश मूल्यांकन के साथ स्कूल में पूरा दिन"
+    },
+    {
+      "text": "Part of a day at school, with grade-level work",
+      "of": "741717f8",
+      "at": [
+        "gaston-day:guide.comparison.rows[5].cells.ms"
+      ],
+      "t": "स्कूल में दिन का कुछ हिस्सा, कक्षा के स्तर के काम के साथ"
+    },
+    {
+      "text": "No named test · one-on-one readiness assessment",
+      "of": "151a0d97",
+      "at": [
+        "gaston-day:guide.comparison.rows[6].cells.pspk"
+      ],
+      "t": "किसी टेस्ट का नाम नहीं · अकेले में तैयारी मूल्यांकन"
+    },
+    {
+      "text": "No named test · readiness assessment (K) or admissions assessment (Grades 1–4)",
+      "of": "64b3c5be",
+      "at": [
+        "gaston-day:guide.comparison.rows[6].cells.ls"
+      ],
+      "t": "किसी टेस्ट का नाम नहीं · तैयारी मूल्यांकन (K) या प्रवेश मूल्यांकन (कक्षा 1–4)"
+    },
+    {
+      "text": "None named",
+      "of": "d33aecfa",
+      "at": [
+        "gaston-day:guide.comparison.rows[6].cells.ms"
+      ],
+      "t": "किसी का नाम नहीं"
+    },
+    {
+      "text": "A score from the ISEE, PSAT, SAT, PACT, ACT or SSAT",
+      "of": "4055b749",
+      "at": [
+        "gaston-day:guide.comparison.rows[6].cells.us"
+      ],
+      "t": "ISEE, PSAT, SAT, PACT, ACT या SSAT में से किसी एक का स्कोर"
+    },
+    {
+      "text": "Application fee",
+      "of": "b01f638d",
+      "at": [
+        "gaston-day:guide.comparison.rows[7].label"
+      ],
+      "t": "आवेदन शुल्क"
+    },
+    {
+      "text": "Testing fee",
+      "of": "50d33e3f",
+      "at": [
+        "gaston-day:guide.comparison.rows[8].label"
+      ],
+      "t": "टेस्टिंग शुल्क"
+    },
+    {
+      "text": "Not stated",
+      "of": "c8c2d3e5",
+      "at": [
+        "gaston-day:guide.comparison.rows[8].cells.all"
+      ],
+      "t": "उल्लेख नहीं"
+    },
+    {
+      "text": "New-student deposit",
+      "of": "7102aa3d",
+      "at": [
+        "gaston-day:guide.comparison.rows[9].label"
+      ],
+      "t": "नए विद्यार्थी की जमा राशि"
+    },
+    {
+      "text": "Not stated · the 2026–2027 schedule lists only re-enrolling deposits, such as $1,150 for K–4",
+      "of": "e2c19bfb",
+      "at": [
+        "gaston-day:guide.comparison.rows[9].cells.all"
+      ],
+      "t": "उल्लेख नहीं · 2026–2027 की सूची में सिर्फ़ दोबारा नामांकन कराने वालों की जमा राशियाँ हैं, जैसे K–4 के लिए $1,150"
+    },
+    {
+      "text": "Financial aid",
+      "of": "d9077902",
+      "at": [
+        "gaston-day:guide.comparison.rows[10].label"
+      ],
+      "t": "वित्तीय सहायता"
+    },
+    {
+      "text": "Rolling, through Clarity ($65 fee) · up to 80%, Kindergarten through Grade 12 only",
+      "of": "ffc6fe06",
+      "at": [
+        "gaston-day:guide.comparison.rows[10].cells.all"
+      ],
+      "t": "निरंतर, Clarity के ज़रिए ($65 शुल्क) · 80% तक, सिर्फ़ किंडरगार्टन से कक्षा 12 तक"
+    },
+    {
+      "text": "2001 Gaston Day School Rd., Gastonia, NC 28056 · 704-864-7744 ext. 414",
+      "of": "59e5bff0",
+      "at": [
+        "gaston-day:guide.contacts.address"
+      ],
+      "t": "2001 Gaston Day School Rd., Gastonia, NC 28056 · 704-864-7744 एक्स्ट. 414"
+    },
+    {
+      "text": "Director of Admissions · knapp@gastonday.org · 704-864-7744 ext. 414",
+      "of": "fd7b8bcb",
+      "at": [
+        "gaston-day:guide.contacts.people[0].detail"
+      ],
+      "t": "प्रवेश निदेशक · knapp@gastonday.org · 704-864-7744 एक्स्ट. 414"
+    },
+    {
+      "text": "Associate Director of Admissions · sgibson@gastonday.org · 704-864-7744 ext. 412",
+      "of": "ced94d80",
+      "at": [
+        "gaston-day:guide.contacts.people[1].detail"
+      ],
+      "t": "सह प्रवेश निदेशक · sgibson@gastonday.org · 704-864-7744 एक्स्ट. 412"
+    },
+    {
+      "text": "Apply: the online application at gastonday.org · teacher forms (and, from Kindergarten up, records requests) then go out from your Admissions portal",
+      "of": "786f722d",
+      "at": [
+        "gaston-day:guide.checklist.portalNote"
+      ],
+      "t": "आवेदन: gastonday.org पर ऑनलाइन आवेदन · फिर शिक्षक फ़ॉर्म (और, किंडरगार्टन और उससे ऊपर, रिकॉर्ड के अनुरोध) आपके एडमिशन पोर्टल से भेजे जाते हैं"
+    },
+    {
+      "text": "Apply for financial aid through Clarity, which charges a $65 application fee.",
+      "of": "98f6dda2",
+      "at": [
+        "gaston-day:guide.checklist.aidPanel.items[0]"
+      ],
+      "t": "Clarity के ज़रिए वित्तीय सहायता के लिए आवेदन करें, जो $65 आवेदन शुल्क लेता है।"
+    },
+    {
+      "text": "The aid deadline is rolling, but funds may run short toward the start of the school year (August).",
+      "of": "a20d65d1",
+      "at": [
+        "gaston-day:guide.checklist.aidPanel.items[1]"
+      ],
+      "t": "सहायता की अंतिम तिथि निरंतर है, लेकिन स्कूल वर्ष की शुरुआत (अगस्त) के आसपास राशि कम पड़ सकती है।"
+    },
+    {
+      "text": "Aid of up to 80% is offered for Kindergarten through Grade 12, not for Preschool or Pre-K.",
+      "of": "cba7c0ad",
+      "at": [
+        "gaston-day:guide.checklist.aidPanel.items[2]"
+      ],
+      "t": "80% तक की सहायता किंडरगार्टन से कक्षा 12 तक दी जाती है, Preschool या Pre-K के लिए नहीं।"
+    },
+    {
+      "text": "Kevin Napp, Director of Admissions — 704-864-7744 ext. 414 · knapp@gastonday.org",
+      "of": "134253c4",
+      "at": [
+        "gaston-day:guide.checklist.contactPanel.lines[0]"
+      ],
+      "t": "Kevin Napp, प्रवेश निदेशक — 704-864-7744 एक्स्ट. 414 · knapp@gastonday.org"
+    },
+    {
+      "text": "Susan Gibson, Associate Director of Admissions — 704-864-7744 ext. 412 · sgibson@gastonday.org",
+      "of": "2a771f7d",
+      "at": [
+        "gaston-day:guide.checklist.contactPanel.lines[1]"
+      ],
+      "t": "Susan Gibson, सह प्रवेश निदेशक — 704-864-7744 एक्स्ट. 412 · sgibson@gastonday.org"
+    },
+    {
+      "text": "2001 Gaston Day School Rd., Gastonia, NC 28056",
+      "of": "b9e45ab2",
+      "at": [
+        "gaston-day:guide.checklist.contactPanel.lines[2]"
+      ],
+      "t": "2001 Gaston Day School Rd., Gastonia, NC 28056"
+    },
+    {
+      "text": "This is the 2027–28 entry cycle as published on gastonday.org, retrieved December 19, 2026, from the school’s admission, events, visit, cost and financial aid, scholarships and international pages and its 2026–2027 fee schedule. Gaston Day reviews applications on a rolling basis and recommends applying by February 15; it publishes no dated deadline. Check the live site before acting. Compiled by Charlotte School Compare; not affiliated with Gaston Day School.",
+      "of": "96136270",
+      "at": [
+        "gaston-day:guide.checklist.disclaimer"
+      ],
+      "t": "यह 2027–28 प्रवेश चक्र है, जैसा gastonday.org पर प्रकाशित है; इसे 19 दिसंबर 2026 को स्कूल के प्रवेश, कार्यक्रम, विज़िट, लागत और वित्तीय सहायता, छात्रवृत्ति और अंतरराष्ट्रीय पेजों और उसकी 2026–2027 शुल्क सूची से लिया गया। Gaston Day आवेदनों की निरंतर आधार पर समीक्षा करता है और 15 फ़रवरी तक आवेदन करने की सलाह देता है; वह कोई तय अंतिम तिथि प्रकाशित नहीं करता। कोई कदम उठाने से पहले लाइव साइट जाँच लें। Charlotte School Compare द्वारा संकलित; Gaston Day School से कोई संबंध नहीं।"
+    },
+    {
       "text": "Pick your child's entry point and the guide personalizes: the steps in order, the 2027–28 deadlines, and the testing for that band — plus a printable checklist to take with you. The calendar breaks once, at Kindergarten→1; the test changes twice more inside the Grades 1–8 band.",
       "of": "dba916a3",
       "at": [
@@ -11828,14 +13061,6 @@
         "charlotte-prep:guide.bands[0].steps[1].detail"
       ],
       "t": "**FACTS प्रवेश पोर्टल** में आवेदन शुरू कीजिए; **$100 आवेदन शुल्क** वापस नहीं होता। 2 जनवरी **प्राथमिकता** अंतिम तिथि है — कक्षा 1–8 से दो सप्ताह पहले।"
-    },
-    {
-      "text": "Teacher recommendations",
-      "of": "946ea439",
-      "at": [
-        "charlotte-prep:guide.bands[0].steps[2].title"
-      ],
-      "t": "शिक्षक की सिफ़ारिशें"
     },
     {
       "text": "Enter your child’s current teacher’s email in the portal and the recommendation form goes to them online. The school does not state how many recommendations it needs.",

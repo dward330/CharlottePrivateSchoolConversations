@@ -21,6 +21,7 @@
         "covenant-day:guide.cycle",
         "carmel-christian:guide.cycle",
         "hickory-grove-christian:guide.cycle",
+        "gaston-day:guide.cycle",
         "trinity-episcopal:guide.cycle",
         "charlotte-prep:guide.cycle"
       ]
@@ -1278,6 +1279,7 @@
         "covenant-day:guide.aid.title",
         "carmel-christian:guide.aid.title",
         "hickory-grove-christian:guide.aid.title",
+        "gaston-day:guide.aid.title",
         "trinity-episcopal:guide.aid.title",
         "charlotte-prep:guide.aid.title"
       ]
@@ -1301,6 +1303,7 @@
         "covenant-day:guide.aid.button",
         "carmel-christian:guide.aid.button",
         "hickory-grove-christian:guide.aid.button",
+        "gaston-day:guide.aid.button",
         "trinity-episcopal:guide.aid.button",
         "charlotte-prep:guide.aid.button"
       ]
@@ -1317,6 +1320,7 @@
         "covenant-day:guide.comparison.kicker",
         "carmel-christian:guide.comparison.kicker",
         "hickory-grove-christian:guide.comparison.kicker",
+        "gaston-day:guide.comparison.kicker",
         "trinity-episcopal:guide.comparison.kicker",
         "charlotte-prep:guide.comparison.kicker"
       ]
@@ -1333,6 +1337,7 @@
         "covenant-day:guide.comparison.title",
         "carmel-christian:guide.comparison.title",
         "hickory-grove-christian:guide.comparison.title",
+        "gaston-day:guide.comparison.title",
         "trinity-episcopal:guide.comparison.title",
         "charlotte-prep:guide.comparison.title"
       ]
@@ -1456,6 +1461,7 @@
         "covenant-day:guide.contacts.kicker",
         "carmel-christian:guide.contacts.kicker",
         "hickory-grove-christian:guide.contacts.kicker",
+        "gaston-day:guide.contacts.kicker",
         "trinity-episcopal:guide.contacts.kicker",
         "charlotte-prep:guide.contacts.kicker"
       ]
@@ -1472,6 +1478,7 @@
         "covenant-day:guide.contacts.title",
         "carmel-christian:guide.contacts.title",
         "hickory-grove-christian:guide.contacts.title",
+        "gaston-day:guide.contacts.title",
         "charlotte-prep:guide.contacts.title"
       ]
     },
@@ -1564,6 +1571,7 @@
         "covenant-day:guide.checklist.aidPanel.kicker",
         "carmel-christian:guide.checklist.aidPanel.kicker",
         "hickory-grove-christian:guide.checklist.aidPanel.kicker",
+        "gaston-day:guide.checklist.aidPanel.kicker",
         "trinity-episcopal:guide.checklist.aidPanel.kicker",
         "charlotte-prep:guide.checklist.aidPanel.kicker"
       ]
@@ -1593,6 +1601,7 @@
         "covenant-day:guide.checklist.contactPanel.kicker",
         "carmel-christian:guide.checklist.contactPanel.kicker",
         "hickory-grove-christian:guide.checklist.contactPanel.kicker",
+        "gaston-day:guide.checklist.contactPanel.kicker",
         "charlotte-prep:guide.checklist.contactPanel.kicker"
       ]
     },
@@ -1852,7 +1861,8 @@
         "charlotte-latin:guide.bands[0].steps[6].title",
         "charlotte-latin:guide.bands[1].steps[5].title",
         "charlotte-latin:guide.bands[2].steps[6].title",
-        "charlotte-latin:guide.bands[3].steps[6].title"
+        "charlotte-latin:guide.bands[3].steps[6].title",
+        "gaston-day:guide.comparison.rows[1].label"
       ]
     },
     {
@@ -3263,7 +3273,15 @@
         "hickory-grove-christian:guide.bands[3].checklistRows[7].due",
         "hickory-grove-christian:guide.bands[3].checklistRows[8].due",
         "hickory-grove-christian:guide.bands[3].checklistRows[9].due",
-        "hickory-grove-christian:guide.bands[3].checklistRows[10].due"
+        "hickory-grove-christian:guide.bands[3].checklistRows[10].due",
+        "gaston-day:guide.bands[0].checklistRows[3].due",
+        "gaston-day:guide.bands[1].checklistRows[3].due",
+        "gaston-day:guide.bands[1].checklistRows[4].due",
+        "gaston-day:guide.bands[2].checklistRows[2].due",
+        "gaston-day:guide.bands[2].checklistRows[3].due",
+        "gaston-day:guide.bands[3].checklistRows[2].due",
+        "gaston-day:guide.bands[3].checklistRows[3].due",
+        "gaston-day:guide.bands[3].checklistRows[4].due"
       ]
     },
     {
@@ -4764,7 +4782,8 @@
       "t": "Tès antre",
       "of": "d2dbb321",
       "at": [
-        "charlotte-country-day:guide.comparison.rows[1].label"
+        "charlotte-country-day:guide.comparison.rows[1].label",
+        "gaston-day:guide.comparison.rows[6].label"
       ]
     },
     {
@@ -5146,7 +5165,12 @@
         "cannon:guide.bands[0].checklistRows[8].due",
         "cannon:guide.bands[1].deadlines[1].value",
         "cannon:guide.bands[1].checklistRows[7].due",
-        "cannon:guide.comparison.rows[1].cells.all"
+        "cannon:guide.comparison.rows[1].cells.all",
+        "gaston-day:guide.stats[1].value",
+        "gaston-day:guide.bands[0].deadlines[0].value",
+        "gaston-day:guide.bands[1].deadlines[0].value",
+        "gaston-day:guide.bands[2].deadlines[0].value",
+        "gaston-day:guide.bands[3].deadlines[0].value"
       ]
     },
     {
@@ -5404,14 +5428,18 @@
         "carmel-christian:guide.bands[0].checklistRows[1].due",
         "carmel-christian:guide.bands[1].checklistRows[0].due",
         "carmel-christian:guide.bands[2].checklistRows[0].due",
-        "hickory-grove-christian:guide.bands[0].checklistRows[1].due"
+        "hickory-grove-christian:guide.bands[0].checklistRows[1].due",
+        "gaston-day:guide.bands[0].checklistRows[1].due",
+        "gaston-day:guide.bands[1].checklistRows[1].due"
       ]
     },
     {
       "t": "Verifye kondisyon laj la",
       "of": "e867e128",
       "at": [
-        "cannon:guide.bands[0].checklistRows[1].action"
+        "cannon:guide.bands[0].checklistRows[1].action",
+        "gaston-day:guide.bands[0].checklistRows[1].action",
+        "gaston-day:guide.bands[1].checklistRows[1].action"
       ]
     },
     {
@@ -5552,7 +5580,11 @@
       "of": "a82f7f12",
       "at": [
         "cannon:guide.bands[0].checklistRows[9].action",
-        "cannon:guide.bands[1].checklistRows[8].action"
+        "cannon:guide.bands[1].checklistRows[8].action",
+        "gaston-day:guide.bands[0].checklistRows[5].action",
+        "gaston-day:guide.bands[1].checklistRows[7].action",
+        "gaston-day:guide.bands[2].checklistRows[5].action",
+        "gaston-day:guide.bands[3].checklistRows[6].action"
       ]
     },
     {
@@ -5620,7 +5652,8 @@
       "of": "25e476d3",
       "at": [
         "cannon:guide.comparison.rows[0].label",
-        "carmel-christian:guide.comparison.rows[0].label"
+        "carmel-christian:guide.comparison.rows[0].label",
+        "gaston-day:guide.comparison.rows[0].label"
       ]
     },
     {
@@ -5669,7 +5702,8 @@
       "t": "Kondisyon laj",
       "of": "7e98538f",
       "at": [
-        "cannon:guide.comparison.rows[4].label"
+        "cannon:guide.comparison.rows[4].label",
+        "gaston-day:guide.comparison.rows[2].label"
       ]
     },
     {
@@ -5683,7 +5717,9 @@
       "t": "Okenn pa endike",
       "of": "0800c0a2",
       "at": [
-        "cannon:guide.comparison.rows[4].cells.g112"
+        "cannon:guide.comparison.rows[4].cells.g112",
+        "gaston-day:guide.comparison.rows[2].cells.ms",
+        "gaston-day:guide.comparison.rows[2].cells.us"
       ]
     },
     {
@@ -6006,7 +6042,15 @@
         "hickory-grove-christian:guide.bands[0].steps[3].tag",
         "hickory-grove-christian:guide.bands[1].steps[2].tag",
         "hickory-grove-christian:guide.bands[2].steps[2].tag",
-        "hickory-grove-christian:guide.bands[3].steps[2].tag"
+        "hickory-grove-christian:guide.bands[3].steps[2].tag",
+        "gaston-day:guide.bands[0].steps[2].tag",
+        "gaston-day:guide.bands[1].steps[2].tag",
+        "gaston-day:guide.bands[1].steps[3].tag",
+        "gaston-day:guide.bands[2].steps[2].tag",
+        "gaston-day:guide.bands[2].steps[3].tag",
+        "gaston-day:guide.bands[3].steps[2].tag",
+        "gaston-day:guide.bands[3].steps[3].tag",
+        "gaston-day:guide.bands[3].steps[4].tag"
       ]
     },
     {
@@ -8358,7 +8402,12 @@
         "hickory-grove-christian:guide.bands[0].checklistRows[9].due",
         "hickory-grove-christian:guide.bands[1].checklistRows[10].due",
         "hickory-grove-christian:guide.bands[2].checklistRows[13].due",
-        "hickory-grove-christian:guide.bands[3].checklistRows[14].due"
+        "hickory-grove-christian:guide.bands[3].checklistRows[14].due",
+        "gaston-day:guide.stats[0].value",
+        "gaston-day:guide.bands[0].deadlines[2].value",
+        "gaston-day:guide.bands[1].deadlines[2].value",
+        "gaston-day:guide.bands[2].deadlines[2].value",
+        "gaston-day:guide.bands[3].deadlines[2].value"
       ]
     },
     {
@@ -9584,6 +9633,1055 @@
       ]
     },
     {
+      "t": "Chwazi nivo kote pitit ou ap antre a epi gid la ap adapte tèt li: etap yo nan lòd, sa chak divizyon mande, ak yon lis kontwòl ou ka enprime pou pote avè w. Gaston Day egzamine aplikasyon yo youn apre lòt pandan gen plas toujou, epi li rekòmande pou w aplike anvan 15 fevriye.",
+      "of": "a448a508",
+      "at": [
+        "gaston-day:guide.headline"
+      ]
+    },
+    {
+      "t": "yo egzamine aplikasyon yo pandan gen plas toujou, nan tout klas",
+      "of": "af4a4da7",
+      "at": [
+        "gaston-day:guide.stats[0].label"
+      ]
+    },
+    {
+      "t": "dat yo rekòmande pou aplike — se pa yon dat limit",
+      "of": "9f446708",
+      "at": [
+        "gaston-day:guide.stats[1].label",
+        "gaston-day:guide.bands[0].deadlines[0].label",
+        "gaston-day:guide.bands[1].deadlines[0].label",
+        "gaston-day:guide.bands[2].deadlines[0].label",
+        "gaston-day:guide.bands[3].deadlines[0].label"
+      ]
+    },
+    {
+      "t": "$75",
+      "of": "5e78617b",
+      "at": [
+        "gaston-day:guide.stats[2].value",
+        "gaston-day:guide.bands[0].deadlines[1].value",
+        "gaston-day:guide.bands[1].deadlines[1].value",
+        "gaston-day:guide.bands[2].deadlines[1].value",
+        "gaston-day:guide.bands[3].deadlines[1].value",
+        "gaston-day:guide.comparison.rows[7].cells.all"
+      ]
+    },
+    {
+      "t": "frè aplikasyon, nan tout divizyon",
+      "of": "63cb41d3",
+      "at": [
+        "gaston-day:guide.stats[2].label",
+        "gaston-day:guide.bands[0].deadlines[1].label",
+        "gaston-day:guide.bands[1].deadlines[1].label",
+        "gaston-day:guide.bands[2].deadlines[1].label",
+        "gaston-day:guide.bands[3].deadlines[1].label"
+      ]
+    },
+    {
+      "t": "Revizyon kontinyèl, ak yon dat yo rekòmande.",
+      "of": "f897b4f0",
+      "at": [
+        "gaston-day:guide.rules[0].title"
+      ]
+    },
+    {
+      "t": "Gaston Day egzamine aplikasyon yo pandan tout ane a, pandan gen plas toujou. Li rekòmande pou w aplike anvan 15 fevriye. Se yon dat yo sijere, se pa yon dat limit.",
+      "of": "ee542683",
+      "at": [
+        "gaston-day:guide.rules[0].text"
+      ]
+    },
+    {
+      "t": "Se sèlman yon dosye konplè yo egzamine.",
+      "of": "2dc63568",
+      "at": [
+        "gaston-day:guide.rules[1].title"
+      ]
+    },
+    {
+      "t": "Komite Admisyon an egzamine yon dosye lè l fin konplè, epi yo voye desizyon an pa lapòs. Lekòl la pa pibliye okenn dat pou desizyon an.",
+      "of": "24a271d1",
+      "at": [
+        "gaston-day:guide.rules[1].text"
+      ]
+    },
+    {
+      "t": "Yon fanmi ka vizite oswa rankontre ekip admisyon an nenpòt ki lè. Apre sa, tout divizyon yo kòmanse menm jan: aplike sou entènèt ak frè $75 la, pi bon toujou anvan 15 fevriye. Depi Kindergarten monte, fòm pwofesè yo ak demann dosye yo soti nan pòtay Admisyon ou. Early School voye yon fòm pwofesè sèlman pou yon timoun ki nan gadri oswa nan yon lòt lekòl, epi li pa gen demann dosye. Sa k chanje se evalyasyon an. Preschool, Pre-K ak Kindergarten gen yon evalyasyon preparasyon. Klas 1–4 pase yon jounen konplè nan lekòl la, epi klas 5–12 pase yon pati nan yon jounen. Upper School voye yon nòt tès tou. Tout divizyon yo fini ak revizyon Komite Admisyon an ak yon desizyon pa lapòs.",
+      "of": "ab6c2682",
+      "at": [
+        "gaston-day:guide.spineNote"
+      ]
+    },
+    {
+      "t": "Early School",
+      "of": "d0a93a68",
+      "at": [
+        "gaston-day:guide.bands[0].label"
+      ]
+    },
+    {
+      "t": "Preschool ak Pre-K · evalyasyon preparasyon",
+      "of": "c8a238a2",
+      "at": [
+        "gaston-day:guide.bands[0].sublabel"
+      ]
+    },
+    {
+      "t": "Early School: Preschool ak Pre-K",
+      "of": "ad21efb3",
+      "at": [
+        "gaston-day:guide.bands[0].title"
+      ]
+    },
+    {
+      "t": "yo egzamine aplikasyon yo pandan gen plas toujou",
+      "of": "2d2b3b45",
+      "at": [
+        "gaston-day:guide.bands[0].deadlines[2].label",
+        "gaston-day:guide.bands[1].deadlines[2].label",
+        "gaston-day:guide.bands[2].deadlines[2].label",
+        "gaston-day:guide.bands[3].deadlines[2].label"
+      ]
+    },
+    {
+      "t": "15 out",
+      "of": "f2edfac6",
+      "at": [
+        "gaston-day:guide.bands[0].deadlines[3].value",
+        "gaston-day:guide.bands[1].deadlines[3].value"
+      ]
+    },
+    {
+      "t": "limit laj: 3 an pou Preschool, 4 an pou Pre-K",
+      "of": "72ddb3f8",
+      "at": [
+        "gaston-day:guide.bands[0].deadlines[3].label"
+      ]
+    },
+    {
+      "t": "Vizite oswa rankontre ekip admisyon an",
+      "of": "efa58384",
+      "at": [
+        "gaston-day:guide.bands[0].steps[0].title",
+        "gaston-day:guide.bands[0].checklistRows[0].action",
+        "gaston-day:guide.bands[1].steps[0].title",
+        "gaston-day:guide.bands[1].checklistRows[0].action",
+        "gaston-day:guide.bands[2].steps[0].title",
+        "gaston-day:guide.bands[2].checklistRows[0].action",
+        "gaston-day:guide.bands[3].steps[0].title",
+        "gaston-day:guide.bands[3].checklistRows[0].action"
+      ]
+    },
+    {
+      "t": "nenpòt ki lè",
+      "of": "aef94486",
+      "at": [
+        "gaston-day:guide.bands[0].steps[0].tag",
+        "gaston-day:guide.bands[1].steps[0].tag",
+        "gaston-day:guide.bands[2].steps[0].tag",
+        "gaston-day:guide.bands[3].steps[0].tag"
+      ]
+    },
+    {
+      "t": "Rezève yon **vizit kanpis youn ak youn**, yon **apèl telefòn** oswa yon **reyinyon Zoom** ak ekip admisyon an sou sit entènèt lekòl la. Lekòl la sijere pou w vizite **pandan lekòl ap fonksyone**. Yon vizit gen ladan l yon **vizit kanpis la** ak yon chans pou w **gade klas yo ak pwofesè yo**. Pa gen okenn dat jounen pòt ouvri ki afiche pou kounye a.",
+      "of": "98755038",
+      "at": [
+        "gaston-day:guide.bands[0].steps[0].detail",
+        "gaston-day:guide.bands[1].steps[0].detail",
+        "gaston-day:guide.bands[2].steps[0].detail",
+        "gaston-day:guide.bands[3].steps[0].detail"
+      ]
+    },
+    {
+      "t": "Aplike sou entènèt epi peye frè $75 la",
+      "of": "4b48cc8e",
+      "at": [
+        "gaston-day:guide.bands[0].steps[1].title",
+        "gaston-day:guide.bands[1].steps[1].title",
+        "gaston-day:guide.bands[2].steps[1].title",
+        "gaston-day:guide.bands[3].steps[1].title"
+      ]
+    },
+    {
+      "t": "15 fevriye rekòmande",
+      "of": "fd6a00fb",
+      "at": [
+        "gaston-day:guide.bands[0].steps[1].tag",
+        "gaston-day:guide.bands[1].steps[1].tag",
+        "gaston-day:guide.bands[2].steps[1].tag",
+        "gaston-day:guide.bands[3].steps[1].tag"
+      ]
+    },
+    {
+      "t": "Soumèt **aplikasyon sou entènèt la** ak **frè aplikasyon $75 la**. Lekòl la egzamine aplikasyon yo **youn apre lòt**, pandan gen plas toujou, epi li **rekòmande pou w aplike anvan 15 fevriye**. Timoun Preschool yo ta dwe gen **3 an anvan 15 out** nan ane yo kòmanse a. Timoun Pre-K yo ta dwe gen **4 an anvan 15 out**.",
+      "of": "fde8a629",
+      "at": [
+        "gaston-day:guide.bands[0].steps[1].detail"
+      ]
+    },
+    {
+      "t": "Fòm rekòmandasyon pwofesè, si pitit ou nan gadri kounye a",
+      "of": "1889f94e",
+      "at": [
+        "gaston-day:guide.bands[0].steps[2].title"
+      ]
+    },
+    {
+      "t": "Ou bezwen fòm sa a **sèlman si pitit ou nan gadri oswa nan yon lòt lekòl** kounye a. Apre w fin aplike, ou ka **voye l pa imèl bay pwofesè pitit ou a** depi nan **pòtay Admisyon** ou.",
+      "of": "18e0a7e8",
+      "at": [
+        "gaston-day:guide.bands[0].steps[2].detail"
+      ]
+    },
+    {
+      "t": "Yon evalyasyon preparasyon sou kanpis la",
+      "of": "ad5afe93",
+      "at": [
+        "gaston-day:guide.bands[0].steps[3].title"
+      ]
+    },
+    {
+      "t": "lekòl la fikse l",
+      "of": "d1be3fea",
+      "at": [
+        "gaston-day:guide.bands[0].steps[3].tag",
+        "gaston-day:guide.bands[1].steps[4].tag",
+        "gaston-day:guide.bands[2].steps[4].tag",
+        "gaston-day:guide.bands[3].steps[5].tag"
+      ]
+    },
+    {
+      "t": "Lekòl la **kontakte w pou fikse** yon evalyasyon sou kanpis la pou wè si pitit ou **pare pou Preschool oswa Pre-K**. Se yon **evalyasyon youn ak youn, ak aktivite**, avèk youn nan **administratè Lower School yo**.",
+      "of": "0d3ade60",
+      "at": [
+        "gaston-day:guide.bands[0].steps[3].detail"
+      ]
+    },
+    {
+      "t": "Revizyon ak desizyon Komite Admisyon an",
+      "of": "aeeb854b",
+      "at": [
+        "gaston-day:guide.bands[0].steps[4].title",
+        "gaston-day:guide.bands[1].steps[5].title",
+        "gaston-day:guide.bands[2].steps[5].title",
+        "gaston-day:guide.bands[3].steps[6].title"
+      ]
+    },
+    {
+      "t": "pa lapòs",
+      "of": "9438e1e3",
+      "at": [
+        "gaston-day:guide.bands[0].steps[4].tag",
+        "gaston-day:guide.bands[1].steps[5].tag",
+        "gaston-day:guide.bands[2].steps[5].tag",
+        "gaston-day:guide.bands[3].steps[6].tag"
+      ]
+    },
+    {
+      "t": "Lè dosye pitit ou a **konplè**, **Komite Admisyon an** egzamine l. Yo **voye desizyon an pa lapòs**. Lekòl la pa pibliye okenn dat pou desizyon an.",
+      "of": "975db68e",
+      "at": [
+        "gaston-day:guide.bands[0].steps[4].detail",
+        "gaston-day:guide.bands[1].steps[5].detail",
+        "gaston-day:guide.bands[2].steps[5].detail",
+        "gaston-day:guide.bands[3].steps[6].detail"
+      ]
+    },
+    {
+      "t": "Fòm pwofesè a se sèlman pou timoun ki nan gadri",
+      "of": "4759c70c",
+      "at": [
+        "gaston-day:guide.bands[0].watchOuts[0].kicker"
+      ]
+    },
+    {
+      "t": "Si pitit ou **pa nan gadri ni nan yon lòt lekòl** kounye a, pa gen **okenn fòm rekòmandasyon pwofesè** pou w voye.",
+      "of": "1e6da7e3",
+      "at": [
+        "gaston-day:guide.bands[0].watchOuts[0].text"
+      ]
+    },
+    {
+      "t": "Pa gen èd finansye pou Preschool ni Pre-K",
+      "of": "33eb8257",
+      "at": [
+        "gaston-day:guide.bands[0].watchOuts[1].kicker"
+      ]
+    },
+    {
+      "t": "**Èd finansye** Gaston Day kouvri **Kindergarten rive klas 12**. Yo **pa ofri l pou Preschool ni Pre-K**, ni mwatye jounen ni jounen konplè.",
+      "of": "7150cf29",
+      "at": [
+        "gaston-day:guide.bands[0].watchOuts[1].text"
+      ]
+    },
+    {
+      "t": "Aplike anvan 15 fevriye, dat yo rekòmande a.",
+      "of": "05fef1b1",
+      "at": [
+        "gaston-day:guide.bands[0].checklistCallout.lead",
+        "gaston-day:guide.bands[1].checklistCallout.lead",
+        "gaston-day:guide.bands[2].checklistCallout.lead",
+        "gaston-day:guide.bands[3].checklistCallout.lead"
+      ]
+    },
+    {
+      "t": "Revizyon an kontinyèl pandan gen plas toujou. Timoun Preschool yo ta dwe gen 3 an, epi timoun Pre-K yo 4 an, anvan 15 out nan ane yo kòmanse a. Desizyon an vini pa lapòs.",
+      "of": "d25df4df",
+      "at": [
+        "gaston-day:guide.bands[0].checklistCallout.text"
+      ]
+    },
+    {
+      "t": "Yon vizit kanpis youn ak youn, yon apèl telefòn oswa yon reyinyon Zoom. Pi bon pandan lekòl ap fonksyone.",
+      "of": "fb72d71d",
+      "at": [
+        "gaston-day:guide.bands[0].checklistRows[0].detail",
+        "gaston-day:guide.bands[1].checklistRows[0].detail",
+        "gaston-day:guide.bands[2].checklistRows[0].detail",
+        "gaston-day:guide.bands[3].checklistRows[0].detail"
+      ]
+    },
+    {
+      "t": "Nenpòt ki lè",
+      "of": "fec295a6",
+      "at": [
+        "gaston-day:guide.bands[0].checklistRows[0].due",
+        "gaston-day:guide.bands[1].checklistRows[0].due",
+        "gaston-day:guide.bands[2].checklistRows[0].due",
+        "gaston-day:guide.bands[3].checklistRows[0].due"
+      ]
+    },
+    {
+      "t": "Preschool: 3 an anvan 15 out. Pre-K: 4 an anvan 15 out, nan ane pitit ou kòmanse a.",
+      "of": "09522c69",
+      "at": [
+        "gaston-day:guide.bands[0].checklistRows[1].detail"
+      ]
+    },
+    {
+      "t": "Aplike sou entènèt epi peye frè aplikasyon $75 la",
+      "of": "7d8f6ba4",
+      "at": [
+        "gaston-day:guide.bands[0].checklistRows[2].action",
+        "gaston-day:guide.bands[1].checklistRows[2].action",
+        "gaston-day:guide.bands[2].checklistRows[1].action",
+        "gaston-day:guide.bands[3].checklistRows[1].action"
+      ]
+    },
+    {
+      "t": "Yo egzamine l youn apre lòt pandan gen plas toujou.",
+      "of": "9e81a1e7",
+      "at": [
+        "gaston-day:guide.bands[0].checklistRows[2].detail",
+        "gaston-day:guide.bands[1].checklistRows[2].detail",
+        "gaston-day:guide.bands[2].checklistRows[1].detail",
+        "gaston-day:guide.bands[3].checklistRows[1].detail"
+      ]
+    },
+    {
+      "t": "15 fevriye (rekòmande)",
+      "of": "501afd7e",
+      "at": [
+        "gaston-day:guide.bands[0].checklistRows[2].due",
+        "gaston-day:guide.bands[1].checklistRows[2].due",
+        "gaston-day:guide.bands[2].checklistRows[1].due",
+        "gaston-day:guide.bands[3].checklistRows[1].due"
+      ]
+    },
+    {
+      "t": "Voye fòm rekòmandasyon pwofesè a",
+      "of": "94046071",
+      "at": [
+        "gaston-day:guide.bands[0].checklistRows[3].action",
+        "gaston-day:guide.bands[1].checklistRows[3].action"
+      ]
+    },
+    {
+      "t": "Sèlman si pitit ou nan gadri oswa nan yon lòt lekòl. Voye l pa imèl depi nan pòtay Admisyon ou.",
+      "of": "fc8215a5",
+      "at": [
+        "gaston-day:guide.bands[0].checklistRows[3].detail"
+      ]
+    },
+    {
+      "t": "Mennen pitit ou pou evalyasyon preparasyon an",
+      "of": "93424216",
+      "at": [
+        "gaston-day:guide.bands[0].checklistRows[4].action"
+      ]
+    },
+    {
+      "t": "Youn ak youn ak yon administratè Lower School, sou kanpis la. Lekòl la kontakte w pou fikse l.",
+      "of": "d2b0f1cb",
+      "at": [
+        "gaston-day:guide.bands[0].checklistRows[4].detail"
+      ]
+    },
+    {
+      "t": "Lekòl la fikse l",
+      "of": "8ab4d28a",
+      "at": [
+        "gaston-day:guide.bands[0].checklistRows[4].due",
+        "gaston-day:guide.bands[1].checklistRows[5].due",
+        "gaston-day:guide.bands[1].checklistRows[6].due",
+        "gaston-day:guide.bands[2].checklistRows[4].due",
+        "gaston-day:guide.bands[3].checklistRows[5].due"
+      ]
+    },
+    {
+      "t": "Yo voye l pa lapòs lè Komite Admisyon an fin egzamine dosye konplè a.",
+      "of": "ddbc9403",
+      "at": [
+        "gaston-day:guide.bands[0].checklistRows[5].detail",
+        "gaston-day:guide.bands[1].checklistRows[7].detail",
+        "gaston-day:guide.bands[2].checklistRows[5].detail",
+        "gaston-day:guide.bands[3].checklistRows[6].detail"
+      ]
+    },
+    {
+      "t": "Pa lapòs",
+      "of": "1d541f83",
+      "at": [
+        "gaston-day:guide.bands[0].checklistRows[5].due",
+        "gaston-day:guide.bands[1].checklistRows[7].due",
+        "gaston-day:guide.bands[2].deadlines[3].value",
+        "gaston-day:guide.bands[2].checklistRows[5].due",
+        "gaston-day:guide.bands[3].deadlines[3].value",
+        "gaston-day:guide.bands[3].checklistRows[6].due"
+      ]
+    },
+    {
+      "t": "Lower School",
+      "of": "0921a0ca",
+      "at": [
+        "gaston-day:guide.bands[1].label"
+      ]
+    },
+    {
+      "t": "K–4 · evalyasyon preparasyon oswa yon jounen konplè",
+      "of": "e2a9d85c",
+      "at": [
+        "gaston-day:guide.bands[1].sublabel"
+      ]
+    },
+    {
+      "t": "Lower School: Kindergarten – klas 4",
+      "of": "b582de36",
+      "at": [
+        "gaston-day:guide.bands[1].title"
+      ]
+    },
+    {
+      "t": "limit laj: 5 an pou Kindergarten",
+      "of": "80c42373",
+      "at": [
+        "gaston-day:guide.bands[1].deadlines[3].label"
+      ]
+    },
+    {
+      "t": "Soumèt **aplikasyon sou entènèt la** ak **frè aplikasyon $75 la**. Lekòl la egzamine aplikasyon yo **youn apre lòt**, pandan gen plas toujou, epi li **rekòmande pou w aplike anvan 15 fevriye**. Timoun Kindergarten yo ta dwe gen **5 an anvan 15 out** nan ane yo kòmanse a.",
+      "of": "55df455d",
+      "at": [
+        "gaston-day:guide.bands[1].steps[1].detail"
+      ]
+    },
+    {
+      "t": "Fòm rekòmandasyon pwofesè",
+      "of": "2834aa76",
+      "at": [
+        "gaston-day:guide.bands[1].steps[2].title"
+      ]
+    },
+    {
+      "t": "Apre w fin aplike, ou ka **voye fòm nan pa imèl bay pwofesè pitit ou a** depi nan **pòtay Admisyon** ou.",
+      "of": "957bc109",
+      "at": [
+        "gaston-day:guide.bands[1].steps[2].detail"
+      ]
+    },
+    {
+      "t": "Dosye lekòl",
+      "of": "e26c829b",
+      "at": [
+        "gaston-day:guide.bands[1].steps[3].title",
+        "gaston-day:guide.bands[2].steps[3].title",
+        "gaston-day:guide.bands[3].steps[3].title",
+        "gaston-day:guide.comparison.rows[4].label"
+      ]
+    },
+    {
+      "t": "Gaston Day bezwen **tout dosye lekòl pitit ou a**: kou ak nòt, nòt tès estandadize, vaksen ak nenpòt rapò disiplinè. Ou ka fè demann lan nan **pòtay Admisyon** ou, oswa mande responsab lekòl la pou l voye dosye yo pa imèl bay Gaston Day.",
+      "of": "18da78c2",
+      "at": [
+        "gaston-day:guide.bands[1].steps[3].detail",
+        "gaston-day:guide.bands[2].steps[3].detail",
+        "gaston-day:guide.bands[3].steps[3].detail"
+      ]
+    },
+    {
+      "t": "Yon evalyasyon preparasyon oswa yon jounen nan lekòl la",
+      "of": "384b6db9",
+      "at": [
+        "gaston-day:guide.bands[1].steps[4].title"
+      ]
+    },
+    {
+      "t": "**Kindergarten:** lekòl la kontakte w pou fikse yon **evalyasyon preparasyon** sou kanpis la. Se yon **evalyasyon youn ak youn, ak aktivite**, avèk youn nan **administratè Lower School yo**. **Klas 1–4:** pitit ou pase **yon jounen konplè nan lekòl la**, li ale nan klas, li rankontre elèv epi li pale ak pwofesè. Yon **evalyasyon admisyon** fè pati jounen sa a.",
+      "of": "c804cf40",
+      "at": [
+        "gaston-day:guide.bands[1].steps[4].detail"
+      ]
+    },
+    {
+      "t": "Yo evalye Kindergarten ak klas 1–4 yon fason diferan",
+      "of": "11601069",
+      "at": [
+        "gaston-day:guide.bands[1].watchOuts[0].kicker"
+      ]
+    },
+    {
+      "t": "Yon timoun k ap aplike pou Kindergarten gen yon **evalyasyon preparasyon youn ak youn**. Yon timoun k ap antre nan **klas 1–4** pase **yon jounen konplè nan lekòl la** olye sa, ak yon **evalyasyon admisyon** ki fè pati jounen an.",
+      "of": "57631145",
+      "at": [
+        "gaston-day:guide.bands[1].watchOuts[0].text"
+      ]
+    },
+    {
+      "t": "Revizyon an kontinyèl pandan gen plas toujou. Timoun Kindergarten yo ta dwe gen 5 an anvan 15 out nan ane yo kòmanse a. Kindergarten gen yon evalyasyon preparasyon; klas 1–4 pase yon jounen konplè nan lekòl la. Desizyon an vini pa lapòs.",
+      "of": "a371fa30",
+      "at": [
+        "gaston-day:guide.bands[1].checklistCallout.text"
+      ]
+    },
+    {
+      "t": "Kindergarten: 5 an anvan 15 out nan ane pitit ou kòmanse a.",
+      "of": "045e81d7",
+      "at": [
+        "gaston-day:guide.bands[1].checklistRows[1].detail"
+      ]
+    },
+    {
+      "t": "Voye l pa imèl bay pwofesè pitit ou a depi nan pòtay Admisyon ou.",
+      "of": "431c10db",
+      "at": [
+        "gaston-day:guide.bands[1].checklistRows[3].detail"
+      ]
+    },
+    {
+      "t": "Mande dosye lekòl pitit ou a",
+      "of": "968b9e83",
+      "at": [
+        "gaston-day:guide.bands[1].checklistRows[4].action",
+        "gaston-day:guide.bands[2].checklistRows[3].action",
+        "gaston-day:guide.bands[3].checklistRows[3].action"
+      ]
+    },
+    {
+      "t": "Kou ak nòt, nòt tès, vaksen ak nenpòt rapò disiplinè.",
+      "of": "7665583d",
+      "at": [
+        "gaston-day:guide.bands[1].checklistRows[4].detail",
+        "gaston-day:guide.bands[2].checklistRows[3].detail",
+        "gaston-day:guide.bands[3].checklistRows[3].detail"
+      ]
+    },
+    {
+      "t": "Kindergarten: evalyasyon preparasyon an",
+      "of": "0993d908",
+      "at": [
+        "gaston-day:guide.bands[1].checklistRows[5].action"
+      ]
+    },
+    {
+      "t": "Youn ak youn ak yon administratè Lower School, sou kanpis la.",
+      "of": "f3facb7d",
+      "at": [
+        "gaston-day:guide.bands[1].checklistRows[5].detail"
+      ]
+    },
+    {
+      "t": "Klas 1–4: yon jounen konplè nan lekòl la",
+      "of": "53581f42",
+      "at": [
+        "gaston-day:guide.bands[1].checklistRows[6].action"
+      ]
+    },
+    {
+      "t": "Klas, elèv ak pwofesè, ak yon evalyasyon admisyon pandan jounen an.",
+      "of": "af611ac6",
+      "at": [
+        "gaston-day:guide.bands[1].checklistRows[6].detail"
+      ]
+    },
+    {
+      "t": "Middle School",
+      "of": "15441234",
+      "at": [
+        "gaston-day:guide.bands[2].label"
+      ]
+    },
+    {
+      "t": "Klas 5–8 · yon pati nan yon jounen",
+      "of": "d5dfc4db",
+      "at": [
+        "gaston-day:guide.bands[2].sublabel"
+      ]
+    },
+    {
+      "t": "Middle School: klas 5–8",
+      "of": "aa29d12e",
+      "at": [
+        "gaston-day:guide.bands[2].title"
+      ]
+    },
+    {
+      "t": "lèt desizyon — pa gen dat ki pibliye",
+      "of": "c08acf5a",
+      "at": [
+        "gaston-day:guide.bands[2].deadlines[3].label",
+        "gaston-day:guide.bands[3].deadlines[3].label"
+      ]
+    },
+    {
+      "t": "Soumèt **aplikasyon sou entènèt la** ak **frè aplikasyon $75 la**. Lekòl la egzamine aplikasyon yo **youn apre lòt**, pandan gen plas toujou, epi li **rekòmande pou w aplike anvan 15 fevriye**.",
+      "of": "75f84c31",
+      "at": [
+        "gaston-day:guide.bands[2].steps[1].detail",
+        "gaston-day:guide.bands[3].steps[1].detail"
+      ]
+    },
+    {
+      "t": "Fòm rekòmandasyon pwofesè anglè ak matematik",
+      "of": "76a7c4f6",
+      "at": [
+        "gaston-day:guide.bands[2].steps[2].title",
+        "gaston-day:guide.bands[3].steps[2].title"
+      ]
+    },
+    {
+      "t": "Apre w fin aplike, ou ka **voye fòm yo pa imèl bay pwofesè anglè ak matematik pitit ou a genyen kounye a** depi nan **pòtay Admisyon** ou.",
+      "of": "bf238d6f",
+      "at": [
+        "gaston-day:guide.bands[2].steps[2].detail",
+        "gaston-day:guide.bands[3].steps[2].detail"
+      ]
+    },
+    {
+      "t": "Yon pati nan yon jounen nan lekòl la",
+      "of": "d3a4ff0f",
+      "at": [
+        "gaston-day:guide.bands[2].steps[4].title",
+        "gaston-day:guide.bands[2].checklistRows[4].action",
+        "gaston-day:guide.bands[3].steps[5].title",
+        "gaston-day:guide.bands[3].checklistRows[5].action",
+        "gaston-day:guide.comparison.rows[5].cells.us"
+      ]
+    },
+    {
+      "t": "Pitit ou pase **yon pati nan yon jounen nan lekòl la**, li ale nan klas, li rankontre elèv epi li pale ak pwofesè. Pandan vizit la, pitit ou fè kèk **travay nivo klas li**, sa ki ede lekòl la jwenn bon plasman an. Lekòl la fè **aranjman espesyal pou fanmi k ap demenaje** ki pa ka fikse yon vizit. Pa gen okenn tès antre ki nonmen pou Middle School.",
+      "of": "c5cfa56f",
+      "at": [
+        "gaston-day:guide.bands[2].steps[4].detail"
+      ]
+    },
+    {
+      "t": "Bous merit pou elèv yo admèt",
+      "of": "cb9b36ae",
+      "at": [
+        "gaston-day:guide.bands[2].watchOuts[0].kicker",
+        "gaston-day:guide.bands[3].watchOuts[0].kicker"
+      ]
+    },
+    {
+      "t": "**Chak aplikan yo admèt nan klas 5–11** pase devan **Komite Bous la** pou bous merit. Elèv yo nominen ka gen pou voye **dokiman anplis** epi vini sou kanpis la pou yon **entèvyou**.",
+      "of": "bb27790f",
+      "at": [
+        "gaston-day:guide.bands[2].watchOuts[0].text",
+        "gaston-day:guide.bands[3].watchOuts[0].text"
+      ]
+    },
+    {
+      "t": "Revizyon an kontinyèl pandan gen plas toujou. De fòm pwofesè (anglè ak matematik), dosye lekòl yo ak yon pati nan yon jounen nan lekòl la konplete dosye a. Desizyon an vini pa lapòs.",
+      "of": "67be1a0c",
+      "at": [
+        "gaston-day:guide.bands[2].checklistCallout.text"
+      ]
+    },
+    {
+      "t": "Voye fòm pwofesè anglè ak matematik yo",
+      "of": "8c0cd24c",
+      "at": [
+        "gaston-day:guide.bands[2].checklistRows[2].action",
+        "gaston-day:guide.bands[3].checklistRows[2].action"
+      ]
+    },
+    {
+      "t": "Voye yo pa imèl bay pwofesè pitit ou a genyen kounye a depi nan pòtay Admisyon ou.",
+      "of": "e0b948b2",
+      "at": [
+        "gaston-day:guide.bands[2].checklistRows[2].detail",
+        "gaston-day:guide.bands[3].checklistRows[2].detail"
+      ]
+    },
+    {
+      "t": "Klas, elèv ak pwofesè, plis kèk travay nivo klas li pou plasman.",
+      "of": "c9432312",
+      "at": [
+        "gaston-day:guide.bands[2].checklistRows[4].detail"
+      ]
+    },
+    {
+      "t": "Upper School",
+      "of": "bfabeb69",
+      "at": [
+        "gaston-day:guide.bands[3].label"
+      ]
+    },
+    {
+      "t": "Klas 9–12 · nòt tès · yon pati nan yon jounen",
+      "of": "9c6e5eeb",
+      "at": [
+        "gaston-day:guide.bands[3].sublabel"
+      ]
+    },
+    {
+      "t": "Upper School: klas 9–12",
+      "of": "1df68dd2",
+      "at": [
+        "gaston-day:guide.bands[3].title"
+      ]
+    },
+    {
+      "t": "Yon nòt tès estandadize",
+      "of": "858d69fb",
+      "at": [
+        "gaston-day:guide.bands[3].steps[4].title"
+      ]
+    },
+    {
+      "t": "Voye nòt **yon tès estandadize**. Lekòl la aksepte **ISEE, PSAT, SAT, PACT, ACT oswa SSAT**.",
+      "of": "6031937e",
+      "at": [
+        "gaston-day:guide.bands[3].steps[4].detail"
+      ]
+    },
+    {
+      "t": "Pitit ou pase **yon pati nan yon jounen nan lekòl la**, li ale nan klas, li rankontre elèv epi li pale ak pwofesè. Lekòl la pa dekri okenn entèvyou admisyon apa.",
+      "of": "82d2b52a",
+      "at": [
+        "gaston-day:guide.bands[3].steps[5].detail"
+      ]
+    },
+    {
+      "t": "Elèv entènasyonal aplike atravè yon patnè",
+      "of": "32d2d335",
+      "at": [
+        "gaston-day:guide.bands[3].watchOuts[1].kicker"
+      ]
+    },
+    {
+      "t": "Elèv entènasyonal aplike nan Gaston Day atravè **sèl ajans patnè lekòl la, ABC Education Group**.",
+      "of": "df67fa34",
+      "at": [
+        "gaston-day:guide.bands[3].watchOuts[1].text"
+      ]
+    },
+    {
+      "t": "Revizyon an kontinyèl pandan gen plas toujou. De fòm pwofesè (anglè ak matematik), dosye lekòl yo, yon nòt tès ak yon pati nan yon jounen nan lekòl la konplete dosye a. Desizyon an vini pa lapòs.",
+      "of": "b061384e",
+      "at": [
+        "gaston-day:guide.bands[3].checklistCallout.text"
+      ]
+    },
+    {
+      "t": "Voye yon nòt tès estandadize",
+      "of": "32b663a8",
+      "at": [
+        "gaston-day:guide.bands[3].checklistRows[4].action"
+      ]
+    },
+    {
+      "t": "ISEE, PSAT, SAT, PACT, ACT oswa SSAT.",
+      "of": "c3852bc3",
+      "at": [
+        "gaston-day:guide.bands[3].checklistRows[4].detail"
+      ]
+    },
+    {
+      "t": "Klas, elèv ak pwofesè.",
+      "of": "ae8e3685",
+      "at": [
+        "gaston-day:guide.bands[3].checklistRows[5].detail"
+      ]
+    },
+    {
+      "t": "Gaston Day jere aplikasyon pou èd yo atravè **Clarity**, ki mande yon **frè aplikasyon $65**. Pwosesis admisyon an ak pwosesis èd la **ka fèt an menm tan**. Dat limit pou èd la **kontinyèl**, men lajan an ka vin **limite oswa pa disponib ankò lè nouvo ane lekòl la ap pre pou kòmanse (out)**. Yo ofri èd **jiska 80%** pou **Kindergarten rive klas 12**, pa pou Preschool ni Pre-K.",
+      "of": "ea85aac3",
+      "at": [
+        "gaston-day:guide.aid.text"
+      ]
+    },
+    {
+      "t": "Kontinyèl, pandan gen plas toujou · 15 fevriye rekòmande",
+      "of": "00ec212d",
+      "at": [
+        "gaston-day:guide.comparison.rows[0].cells.all"
+      ]
+    },
+    {
+      "t": "Pa lapòs, apre Komite Admisyon an fin egzamine yon dosye konplè · pa gen dat ki pibliye",
+      "of": "09ae2e34",
+      "at": [
+        "gaston-day:guide.comparison.rows[1].cells.all"
+      ]
+    },
+    {
+      "t": "Preschool: 3 an anvan 15 out · Pre-K: 4 an anvan 15 out",
+      "of": "7b6a14dd",
+      "at": [
+        "gaston-day:guide.comparison.rows[2].cells.pspk"
+      ]
+    },
+    {
+      "t": "Kindergarten: 5 an anvan 15 out · Klas 1–4: okenn pa endike",
+      "of": "a3644618",
+      "at": [
+        "gaston-day:guide.comparison.rows[2].cells.ls"
+      ]
+    },
+    {
+      "t": "Rekòmandasyon pwofesè",
+      "of": "946ea439",
+      "at": [
+        "gaston-day:guide.comparison.rows[3].label",
+        "charlotte-prep:guide.bands[0].steps[2].title"
+      ]
+    },
+    {
+      "t": "Yon fòm, sèlman si pitit ou nan gadri oswa nan yon lòt lekòl",
+      "of": "3494fb5b",
+      "at": [
+        "gaston-day:guide.comparison.rows[3].cells.pspk"
+      ]
+    },
+    {
+      "t": "Yon fòm pwofesè",
+      "of": "6f8c9d1d",
+      "at": [
+        "gaston-day:guide.comparison.rows[3].cells.ls"
+      ]
+    },
+    {
+      "t": "Pwofesè anglè ak matematik",
+      "of": "d6d17d6b",
+      "at": [
+        "gaston-day:guide.comparison.rows[3].cells.ms",
+        "gaston-day:guide.comparison.rows[3].cells.us"
+      ]
+    },
+    {
+      "t": "Pa nan lis la",
+      "of": "49da925b",
+      "at": [
+        "gaston-day:guide.comparison.rows[4].cells.pspk"
+      ]
+    },
+    {
+      "t": "Nòt, nòt tès, vaksen ak nenpòt rapò disiplinè",
+      "of": "8020c93c",
+      "at": [
+        "gaston-day:guide.comparison.rows[4].cells.ls",
+        "gaston-day:guide.comparison.rows[4].cells.ms",
+        "gaston-day:guide.comparison.rows[4].cells.us"
+      ]
+    },
+    {
+      "t": "Evalyasyon ak vizit",
+      "of": "444b6f11",
+      "at": [
+        "gaston-day:guide.comparison.rows[5].label"
+      ]
+    },
+    {
+      "t": "Evalyasyon preparasyon youn ak youn",
+      "of": "5d2f35f8",
+      "at": [
+        "gaston-day:guide.comparison.rows[5].cells.pspk"
+      ]
+    },
+    {
+      "t": "Kindergarten: evalyasyon preparasyon youn ak youn · Klas 1–4: yon jounen konplè nan lekòl la ak yon evalyasyon admisyon",
+      "of": "68022e09",
+      "at": [
+        "gaston-day:guide.comparison.rows[5].cells.ls"
+      ]
+    },
+    {
+      "t": "Yon pati nan yon jounen nan lekòl la, ak travay nivo klas li",
+      "of": "741717f8",
+      "at": [
+        "gaston-day:guide.comparison.rows[5].cells.ms"
+      ]
+    },
+    {
+      "t": "Pa gen tès ki nonmen · evalyasyon preparasyon youn ak youn",
+      "of": "151a0d97",
+      "at": [
+        "gaston-day:guide.comparison.rows[6].cells.pspk"
+      ]
+    },
+    {
+      "t": "Pa gen tès ki nonmen · evalyasyon preparasyon (K) oswa evalyasyon admisyon (klas 1–4)",
+      "of": "64b3c5be",
+      "at": [
+        "gaston-day:guide.comparison.rows[6].cells.ls"
+      ]
+    },
+    {
+      "t": "Pa gen tès ki nonmen",
+      "of": "d33aecfa",
+      "at": [
+        "gaston-day:guide.comparison.rows[6].cells.ms"
+      ]
+    },
+    {
+      "t": "Yon nòt ISEE, PSAT, SAT, PACT, ACT oswa SSAT",
+      "of": "4055b749",
+      "at": [
+        "gaston-day:guide.comparison.rows[6].cells.us"
+      ]
+    },
+    {
+      "t": "Frè aplikasyon",
+      "of": "b01f638d",
+      "at": [
+        "gaston-day:guide.comparison.rows[7].label"
+      ]
+    },
+    {
+      "t": "Frè tès",
+      "of": "50d33e3f",
+      "at": [
+        "gaston-day:guide.comparison.rows[8].label"
+      ]
+    },
+    {
+      "t": "Pa endike",
+      "of": "c8c2d3e5",
+      "at": [
+        "gaston-day:guide.comparison.rows[8].cells.all"
+      ]
+    },
+    {
+      "t": "Depo pou nouvo elèv",
+      "of": "7102aa3d",
+      "at": [
+        "gaston-day:guide.comparison.rows[9].label"
+      ]
+    },
+    {
+      "t": "Pa endike · lis frè 2026–2027 la bay sèlman depo pou elèv k ap reenskri, tankou $1,150 pou K–4",
+      "of": "e2c19bfb",
+      "at": [
+        "gaston-day:guide.comparison.rows[9].cells.all"
+      ]
+    },
+    {
+      "t": "Èd finansye",
+      "of": "d9077902",
+      "at": [
+        "gaston-day:guide.comparison.rows[10].label"
+      ]
+    },
+    {
+      "t": "Kontinyèl, atravè Clarity (frè $65) · jiska 80%, sèlman Kindergarten rive klas 12",
+      "of": "ffc6fe06",
+      "at": [
+        "gaston-day:guide.comparison.rows[10].cells.all"
+      ]
+    },
+    {
+      "t": "2001 Gaston Day School Rd., Gastonia, NC 28056 · 704-864-7744 ekst. 414",
+      "of": "59e5bff0",
+      "at": [
+        "gaston-day:guide.contacts.address"
+      ]
+    },
+    {
+      "t": "Direktè Admisyon · knapp@gastonday.org · 704-864-7744 ekst. 414",
+      "of": "fd7b8bcb",
+      "at": [
+        "gaston-day:guide.contacts.people[0].detail"
+      ]
+    },
+    {
+      "t": "Direktè Asosye Admisyon · sgibson@gastonday.org · 704-864-7744 ekst. 412",
+      "of": "ced94d80",
+      "at": [
+        "gaston-day:guide.contacts.people[1].detail"
+      ]
+    },
+    {
+      "t": "Aplike: aplikasyon sou entènèt la sou gastonday.org · apre sa, fòm pwofesè yo (epi, depi Kindergarten monte, demann dosye yo) soti nan pòtay Admisyon ou",
+      "of": "786f722d",
+      "at": [
+        "gaston-day:guide.checklist.portalNote"
+      ]
+    },
+    {
+      "t": "Mande èd finansye atravè Clarity, ki mande yon frè aplikasyon $65.",
+      "of": "98f6dda2",
+      "at": [
+        "gaston-day:guide.checklist.aidPanel.items[0]"
+      ]
+    },
+    {
+      "t": "Dat limit pou èd la kontinyèl, men lajan an ka vin manke lè ane lekòl la ap pre pou kòmanse (out).",
+      "of": "a20d65d1",
+      "at": [
+        "gaston-day:guide.checklist.aidPanel.items[1]"
+      ]
+    },
+    {
+      "t": "Yo ofri èd jiska 80% pou Kindergarten rive klas 12, pa pou Preschool ni Pre-K.",
+      "of": "cba7c0ad",
+      "at": [
+        "gaston-day:guide.checklist.aidPanel.items[2]"
+      ]
+    },
+    {
+      "t": "Kevin Napp, Direktè Admisyon — 704-864-7744 ekst. 414 · knapp@gastonday.org",
+      "of": "134253c4",
+      "at": [
+        "gaston-day:guide.checklist.contactPanel.lines[0]"
+      ]
+    },
+    {
+      "t": "Susan Gibson, Direktè Asosye Admisyon — 704-864-7744 ekst. 412 · sgibson@gastonday.org",
+      "of": "2a771f7d",
+      "at": [
+        "gaston-day:guide.checklist.contactPanel.lines[1]"
+      ]
+    },
+    {
+      "t": "2001 Gaston Day School Rd., Gastonia, NC 28056",
+      "of": "b9e45ab2",
+      "at": [
+        "gaston-day:guide.checklist.contactPanel.lines[2]"
+      ]
+    },
+    {
+      "t": "Sa a se sik antre 2027–28 la, jan yo pibliye l sou gastonday.org, nou pran l 19 desanm 2026, nan paj admisyon, evènman, vizit, frè ak èd finansye, bous ak elèv entènasyonal lekòl la, ak nan lis frè 2026–2027 li a. Gaston Day egzamine aplikasyon yo youn apre lòt epi li rekòmande pou w aplike anvan 15 fevriye; li pa pibliye okenn dat limit fiks. Verifye sit la an dirèk anvan w aji. Charlotte School Compare konpile enfòmasyon sa yo; nou pa afilye ak Gaston Day School.",
+      "of": "96136270",
+      "at": [
+        "gaston-day:guide.checklist.disclaimer"
+      ]
+    },
+    {
       "t": "Chwazi pwen antre pitit ou a e gid la pèsonalize: etap yo nan lòd, dat limit 2027–28 yo, ak tès pou bann sa a — plis yon lis verifikasyon ou ka enprime pou pote avè w. Kalandriye a kase yon fwa, nan Kindergarten→1; tès la chanje de fwa ankò anndan bann Ane 1–8 la.",
       "of": "dba916a3",
       "at": [
@@ -10505,13 +11603,6 @@
       "of": "8867e9c4",
       "at": [
         "charlotte-prep:guide.bands[0].steps[1].detail"
-      ]
-    },
-    {
-      "t": "Rekòmandasyon pwofesè",
-      "of": "946ea439",
-      "at": [
-        "charlotte-prep:guide.bands[0].steps[2].title"
       ]
     },
     {
