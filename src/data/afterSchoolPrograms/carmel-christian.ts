@@ -10,9 +10,12 @@
 // Two structural facts shape the cards. First, the afternoon splits by division:
 // Young Cougars Club (YCC) is the K afternoon program running 1:15–3:00, and
 // After School / After YCC runs 3:00–6:00 for grades 1–8 (and for YCC children
-// after 3:00). Second, the 2026-27 enrichment and music-lesson list is NOT YET
-// PUBLISHED ("coming August 2026"), so the enrichment catalog is empty and the
-// gap is stated rather than filled.
+// after 3:00). Second, enrichment classes (K-5) and private music lessons (K-12)
+// sit inside Extended Day. Their list was not yet published when the card was
+// built; it is now (read 2026-12-19, plan carmelrefresh), and the catalog below
+// carries the Spring 2027 classes and the four instruments. Music shows only the
+// per-lesson rate: the school's 2026-27 price sheet prints last year's semester
+// dates and two yearly totals that do not match its lesson counts.
 //
 // Not published, and rendered as gaps rather than guessed: registration fee,
 // sibling discount, and any annual dollar total (the handbook bills monthly over
@@ -227,14 +230,75 @@ export const carmelChristian: AfterSchoolProgram = {
     catalogTitle: 'Enrichment & music lessons',
     catalogEstimated: false,
     catalogIntro:
-      'Extended Day offers Enrichment Classes and Music Enrichment Lessons within the program. But the **2026-2027 offerings are not yet published**. The school lists them as “coming August 2026,” so there are no class names, days, grades or fees to show yet.',
-    dayFilters: [],
-    gradeFilters: [],
-    classes: [],
+      'Enrichment classes are for kindergarten to grade 5, in 8-week sessions taught by outside programs. Spring 2027 runs January 25 to March 22, and registration opens January 6. A child does not need to be enrolled in After School to join. Private music lessons are for kindergarten to grade 12, at **$42 a lesson**, with a one-semester commitment. Spring 2027 music registration is closed.',
+    dayFilters: ['All', 'Mon', 'Tue', 'Wed', 'Thu'],
+    gradeFilters: ['All', 'K', '1', '2', '3', '4', '5', '6', '7', '8', '9', '10', '11', '12'],
+    classes: [
+      {
+        name: 'KidCreate Studio Art Class',
+        desc: 'Art and hands-on S.T.E.A.M. projects, taught by KidCreate Studio instructors. Kindergarten meets 1:30–2:30 during YCC; grades 1–5 meet 3:30–4:30.',
+        day: 'Mon',
+        grades: ['K', '1', '2', '3', '4', '5'],
+        gradeLabel: 'K–5',
+        fee: '$225 / 8 weeks',
+      },
+      {
+        name: 'Chess Club',
+        desc: 'Chess lessons, games and tournaments for all levels: 25 minutes of teaching and 35 minutes of play. Run by the Charlotte Chess Center & Scholastic Academy, 3:30–4:30.',
+        day: 'Wed',
+        grades: ['1', '2', '3', '4', '5'],
+        gradeLabel: '1–5',
+        fee: '$210 / 8 weeks',
+      },
+      {
+        name: 'Limelight Kids',
+        desc: 'Theater games and acting exercises that end with a short play. Kindergarten meets 1:30–2:30; grades 1–5 meet 3:30–4:30.',
+        day: 'Thu',
+        grades: ['K', '1', '2', '3', '4', '5'],
+        gradeLabel: 'K–5',
+        fee: '$240 / 8 weeks',
+      },
+      {
+        name: 'Guitar',
+        desc: 'A private lesson of about 30 minutes, at recess or after school, with Kelly Hudson. Students play in a spring recital.',
+        day: 'Mon–Thu',
+        days: ['Mon', 'Tue', 'Wed', 'Thu'],
+        grades: ['K', '1', '2', '3', '4', '5', '6', '7', '8', '9', '10', '11', '12'],
+        gradeLabel: 'K–12',
+        fee: '$42 / lesson',
+      },
+      {
+        name: 'Piano',
+        desc: 'A private lesson of about 30 minutes, at recess or after school, with Micki Burns. Students play in a spring recital.',
+        day: 'Mon–Thu',
+        days: ['Mon', 'Tue', 'Wed', 'Thu'],
+        grades: ['K', '1', '2', '3', '4', '5', '6', '7', '8', '9', '10', '11', '12'],
+        gradeLabel: 'K–12',
+        fee: '$42 / lesson',
+      },
+      {
+        name: 'Beginner Ukulele',
+        desc: 'A private lesson of about 30 minutes, at recess or after school, with Kelly Hudson. Students play in a spring recital.',
+        day: 'Mon–Thu',
+        days: ['Mon', 'Tue', 'Wed', 'Thu'],
+        grades: ['K', '1', '2', '3', '4', '5', '6', '7', '8', '9', '10', '11', '12'],
+        gradeLabel: 'K–12',
+        fee: '$42 / lesson',
+      },
+      {
+        name: 'Voice',
+        desc: 'A private lesson of about 30 minutes, at recess or after school, with Kelly Hudson. Students sing in a spring recital.',
+        day: 'Mon–Thu',
+        days: ['Mon', 'Tue', 'Wed', 'Thu'],
+        grades: ['K', '1', '2', '3', '4', '5', '6', '7', '8', '9', '10', '11', '12'],
+        gradeLabel: 'K–12',
+        fee: '$42 / lesson',
+      },
+    ],
     flags: [
       {
         kind: 'gap',
-        text: 'The **2026-2027 enrichment and music-lesson list is not yet published** (“coming August 2026”). No class names, instructors, days, grade bands or per-class fees are available for the coming year.',
+        text: 'Only the per-lesson music rate is shown. The school’s 2026–27 music price sheet still prints last year’s semester dates, and two of its yearly totals do not match its lesson counts. Confirm the semester total with the Extended Day office.',
       },
       {
         kind: 'gap',
@@ -250,6 +314,34 @@ export const carmelChristian: AfterSchoolProgram = {
         label: 'carmelchristian.org — After School Care (homework, Middle School space)',
         url: 'https://carmelchristian.org/apps/pages/index.jsp?uREC_ID=487137&type=d&pREC_ID=1082888',
       },
+      {
+        label: 'carmelchristian.org — Enrichment Classes (Spring 2027 schedule)',
+        url: 'https://carmelchristian.org/apps/pages/index.jsp?uREC_ID=562903&type=d',
+      },
+      {
+        label: 'carmelchristian.org — Enrichment Class Descriptions, Grades 1-5',
+        url: 'https://carmelchristian.org/apps/pages/index.jsp?uREC_ID=562903&type=d&pREC_ID=1082874',
+      },
+      {
+        label: 'carmelchristian.org — Enrichment Class Descriptions, Kindergarten',
+        url: 'https://carmelchristian.org/apps/pages/index.jsp?uREC_ID=562903&type=d&pREC_ID=1082875',
+      },
+      {
+        label: 'carmelchristian.org — Enrichment Policies & Procedures 2026-27 (PDF)',
+        url: 'https://www.carmelchristian.org/pdf/Enrichment%20Policies%20_%20Procedures%2026-27%20.pdf',
+      },
+      {
+        label: 'carmelchristian.org — Music Lessons',
+        url: 'https://carmelchristian.org/apps/pages/index.jsp?uREC_ID=562904&type=d&pREC_ID=1082889',
+      },
+      {
+        label: 'carmelchristian.org — Music Lesson Descriptions (instruments and instructors)',
+        url: 'https://carmelchristian.org/apps/pages/index.jsp?uREC_ID=487144&type=d&pREC_ID=935913',
+      },
+      {
+        label: 'carmelchristian.org — Music Policies & Procedures 2026-27 (PDF: $42 a lesson)',
+        url: 'https://www.carmelchristian.org/pdf/Music%20Policies%20_%20Procedures%2026-27.pdf',
+      },
     ],
   },
 
@@ -257,7 +349,7 @@ export const carmelChristian: AfterSchoolProgram = {
     headline:
       'A single K–8 program that covers the whole work day — 7:30 a.m. to 6:00 p.m. — with fully published, plainly priced rates and a genuinely structured kindergarten afternoon.',
     subhead:
-      'The open questions are capacity (the year is already “full”), the missing enrichment list, and the unpublished registration fee and sibling discount — exactly what a visit answers.',
+      'The open questions are capacity (the year is already “full”) and the unpublished registration fee and sibling discount — exactly what a visit answers.',
     strengths: [
       '**Whole-work-day coverage in one program** — before care from 7:30 a.m. and After School to 6:00 p.m., spanning kindergarten through grade 8 without a division gap.',
       '**Fully published, readable pricing** — every session has a 5-day, 3-day and drop-in rate in the handbook, so a family can compute its exact monthly cost before applying.',
@@ -268,7 +360,7 @@ export const carmelChristian: AfterSchoolProgram = {
     ],
     watchouts: [
       '**The 2026-2027 year is already listed as full.** A family applying now may face a waitlist rather than open enrollment.',
-      '**The enrichment and music-lesson list is not published** for 2026-27 — promised “August 2026,” so families cannot yet see what classes or instruments are offered, on what days, or at what cost.',
+      '**Music semester totals need checking** — the school’s 2026–27 music price sheet prints last year’s semester dates, and two of its yearly totals do not match its lesson counts.',
       '**No registration fee or sibling discount is published**, so the true cost for a multi-child family cannot be computed from the handbook alone.',
       '**No annual dollar total is stated** — only monthly rates billed over 9 months, so the year figure must be derived.',
       '**Only 5-day and 3-day contracts are offered**, with no 2- or 4-day rate; anything in between goes through the flat drop-in rate.',
@@ -277,7 +369,7 @@ export const carmelChristian: AfterSchoolProgram = {
     ],
     checklist: [
       'Is the 2026-2027 program truly full, and is there a waitlist? How far down are we, and when do spots typically open?',
-      'When will the 2026-27 enrichment and music-lesson list be posted, and what classes and instruments are planned?',
+      'Which enrichment classes are planned for fall 2027, and is there a waitlist for music lessons?',
       'Is there a registration fee for Extended Day, and is it per child or per family?',
       'Is there any sibling discount across the Before School, YCC and After School rates?',
       'How many months is Extended Day billed — is it exactly 9, and are there any months (December, June) that are prorated?',

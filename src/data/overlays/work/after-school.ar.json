@@ -4709,7 +4709,8 @@
       "text": "1–5",
       "of": "a49e9c78",
       "at": [
-        "cannon:dayInside.classes[24].gradeLabel"
+        "cannon:dayInside.classes[24].gradeLabel",
+        "carmel-christian:dayInside.classes[1].gradeLabel"
       ],
       "t": "1–5"
     },
@@ -6263,20 +6264,89 @@
       "t": "حصص الإثراء ودروس الموسيقى"
     },
     {
-      "text": "Extended Day offers Enrichment Classes and Music Enrichment Lessons within the program. But the **2026-2027 offerings are not yet published**. The school lists them as “coming August 2026,” so there are no class names, days, grades or fees to show yet.",
-      "of": "0d0b28d3",
+      "text": "Enrichment classes are for kindergarten to grade 5, in 8-week sessions taught by outside programs. Spring 2027 runs January 25 to March 22, and registration opens January 6. A child does not need to be enrolled in After School to join. Private music lessons are for kindergarten to grade 12, at **$42 a lesson**, with a one-semester commitment. Spring 2027 music registration is closed.",
+      "of": "88bae027",
       "at": [
         "carmel-christian:dayInside.catalogIntro"
       ],
-      "t": "يقدّم اليوم الممتد حصص إثراء (Enrichment Classes) ودروس إثراء موسيقي (Music Enrichment Lessons) ضمن البرنامج. لكن **عروض عام 2026-2027 لم تُنشَر بعد**. إذ تدرجها المدرسة على أنها “تصدر في أغسطس 2026”، فلا توجد بعدُ أسماء حصص أو أيام أو صفوف أو رسوم لعرضها."
+      "t": "حصص الإثراء مخصّصة للصفوف من الروضة حتى الصف 5، في دورات مدّتها 8 أسابيع تقدّمها برامج خارجية. يمتدّ فصل ربيع 2027 من 25 يناير إلى 22 مارس، ويُفتح التسجيل في 6 يناير. ولا يلزم أن يكون الطفل مسجّلًا في After School للانضمام. أما دروس الموسيقى الخاصة فمخصّصة للصفوف من الروضة حتى الصف 12، بسعر **$42 للدرس الواحد**، مع التزام لمدة فصل دراسي واحد. وقد أُغلق تسجيل الموسيقى لربيع 2027."
     },
     {
-      "text": "The **2026-2027 enrichment and music-lesson list is not yet published** (“coming August 2026”). No class names, instructors, days, grade bands or per-class fees are available for the coming year.",
-      "of": "96cf3a2b",
+      "text": "Art and hands-on S.T.E.A.M. projects, taught by KidCreate Studio instructors. Kindergarten meets 1:30–2:30 during YCC; grades 1–5 meet 3:30–4:30.",
+      "of": "e5c18772",
+      "at": [
+        "carmel-christian:dayInside.classes[0].desc"
+      ],
+      "t": "فنّ ومشاريع S.T.E.A.M. عملية، يدرّسها مدرّبو KidCreate Studio. تلتقي الروضة 1:30–2:30 خلال YCC؛ وتلتقي الصفوف 1–5 في 3:30–4:30."
+    },
+    {
+      "text": "K–5",
+      "of": "6392dcaa",
+      "at": [
+        "carmel-christian:dayInside.classes[0].gradeLabel",
+        "carmel-christian:dayInside.classes[2].gradeLabel"
+      ],
+      "t": "K–5"
+    },
+    {
+      "text": "Chess lessons, games and tournaments for all levels: 25 minutes of teaching and 35 minutes of play. Run by the Charlotte Chess Center & Scholastic Academy, 3:30–4:30.",
+      "of": "55319e63",
+      "at": [
+        "carmel-christian:dayInside.classes[1].desc"
+      ],
+      "t": "دروس شطرنج ومباريات وبطولات لجميع المستويات: 25 دقيقة من التعليم و35 دقيقة من اللعب. يديرها Charlotte Chess Center & Scholastic Academy، في 3:30–4:30."
+    },
+    {
+      "text": "Theater games and acting exercises that end with a short play. Kindergarten meets 1:30–2:30; grades 1–5 meet 3:30–4:30.",
+      "of": "25f11849",
+      "at": [
+        "carmel-christian:dayInside.classes[2].desc"
+      ],
+      "t": "ألعاب مسرحية وتمارين تمثيل تنتهي بمسرحية قصيرة. تلتقي الروضة 1:30–2:30؛ وتلتقي الصفوف 1–5 في 3:30–4:30."
+    },
+    {
+      "text": "A private lesson of about 30 minutes, at recess or after school, with Kelly Hudson. Students play in a spring recital.",
+      "of": "b702ea91",
+      "at": [
+        "carmel-christian:dayInside.classes[3].desc",
+        "carmel-christian:dayInside.classes[5].desc"
+      ],
+      "t": "درس خاص مدّته نحو 30 دقيقة، في وقت الاستراحة أو بعد المدرسة، مع Kelly Hudson. ويعزف الطلاب في حفل ربيعي."
+    },
+    {
+      "text": "K–12",
+      "of": "e0278c04",
+      "at": [
+        "carmel-christian:dayInside.classes[3].gradeLabel",
+        "carmel-christian:dayInside.classes[4].gradeLabel",
+        "carmel-christian:dayInside.classes[5].gradeLabel",
+        "carmel-christian:dayInside.classes[6].gradeLabel"
+      ],
+      "t": "K–12"
+    },
+    {
+      "text": "A private lesson of about 30 minutes, at recess or after school, with Micki Burns. Students play in a spring recital.",
+      "of": "59c29b2a",
+      "at": [
+        "carmel-christian:dayInside.classes[4].desc"
+      ],
+      "t": "درس خاص مدّته نحو 30 دقيقة، في وقت الاستراحة أو بعد المدرسة، مع Micki Burns. ويعزف الطلاب في حفل ربيعي."
+    },
+    {
+      "text": "A private lesson of about 30 minutes, at recess or after school, with Kelly Hudson. Students sing in a spring recital.",
+      "of": "d55a79ee",
+      "at": [
+        "carmel-christian:dayInside.classes[6].desc"
+      ],
+      "t": "درس خاص مدّته نحو 30 دقيقة، في وقت الاستراحة أو بعد المدرسة، مع Kelly Hudson. ويغنّي الطلاب في حفل ربيعي."
+    },
+    {
+      "text": "Only the per-lesson music rate is shown. The school’s 2026–27 music price sheet still prints last year’s semester dates, and two of its yearly totals do not match its lesson counts. Confirm the semester total with the Extended Day office.",
+      "of": "6dc9fb67",
       "at": [
         "carmel-christian:dayInside.flags[0].text"
       ],
-      "t": "**قائمة الإثراء ودروس الموسيقى لعام 2026-2027 لم تُنشَر بعد** (“coming August 2026”). ولا تتوفّر أسماء حصص أو مدرّبون أو أيام أو نطاقات صفوف أو رسوم لكل حصة للعام المقبل."
+      "t": "يُعرض سعر درس الموسيقى الواحد فقط. فما زالت قائمة أسعار الموسيقى لدى المدرسة لعام 2026–27 تطبع تواريخ فصول العام الماضي، واثنان من مجاميعها السنوية لا يتطابقان مع أعداد دروسها. تأكّدوا من مجموع الفصل الدراسي لدى مكتب Extended Day."
     },
     {
       "text": "No staff-to-child ratio or group size is published for YCC or After School care, and no hour-by-hour schedule is given for the grades 1–8 afternoon beyond “homework space.”",
@@ -6295,12 +6365,12 @@
       "t": "برنامج واحد للصفوف K–8 يغطّي يوم العمل بأكمله — من 7:30 صباحاً حتى 6:00 مساءً — بأسعار منشورة كاملة وواضحة، وفترة مسائية منظّمة فعلاً لأطفال الروضة."
     },
     {
-      "text": "The open questions are capacity (the year is already “full”), the missing enrichment list, and the unpublished registration fee and sibling discount — exactly what a visit answers.",
-      "of": "018f2ce1",
+      "text": "The open questions are capacity (the year is already “full”) and the unpublished registration fee and sibling discount — exactly what a visit answers.",
+      "of": "431c8ae1",
       "at": [
         "carmel-christian:verdict.subhead"
       ],
-      "t": "الأسئلة المفتوحة هي السعة (العام ممتلئ “full” بالفعل)، وقائمة الإثراء المفقودة، ورسم التسجيل غير المنشور وخصم الأشقّاء — وهي بالضبط ما تجيب عنه الزيارة."
+      "t": "الأسئلة المفتوحة هي السعة (العام ممتلئ “full” بالفعل)، ورسم التسجيل غير المنشور وخصم الأشقّاء — وهي بالضبط ما تجيب عنه الزيارة."
     },
     {
       "text": "**Whole-work-day coverage in one program** — before care from 7:30 a.m. and After School to 6:00 p.m., spanning kindergarten through grade 8 without a division gap.",
@@ -6359,12 +6429,12 @@
       "t": "**عام 2026-2027 مُدرَج بالفعل على أنه ممتلئ.** فالعائلة المتقدّمة الآن قد تواجه قائمة انتظار بدلاً من تسجيل مفتوح."
     },
     {
-      "text": "**The enrichment and music-lesson list is not published** for 2026-27 — promised “August 2026,” so families cannot yet see what classes or instruments are offered, on what days, or at what cost.",
-      "of": "21f743d0",
+      "text": "**Music semester totals need checking** — the school’s 2026–27 music price sheet prints last year’s semester dates, and two of its yearly totals do not match its lesson counts.",
+      "of": "59c5e30f",
       "at": [
         "carmel-christian:verdict.watchouts[1]"
       ],
-      "t": "**قائمة الإثراء ودروس الموسيقى غير منشورة** لعام 2026-27 — وُعِد بها “أغسطس 2026”، فلا تستطيع العائلات بعدُ الاطّلاع على الحصص أو الآلات المقدَّمة، ولا في أي أيام، ولا بأي تكلفة."
+      "t": "**مجاميع فصول الموسيقى تحتاج إلى تحقّق** — فقائمة أسعار الموسيقى لدى المدرسة لعام 2026–27 تطبع تواريخ فصول العام الماضي، واثنان من مجاميعها السنوية لا يتطابقان مع أعداد دروسها."
     },
     {
       "text": "**No registration fee or sibling discount is published**, so the true cost for a multi-child family cannot be computed from the handbook alone.",
@@ -6415,12 +6485,12 @@
       "t": "هل برنامج 2026-2027 ممتلئ فعلاً، وهل توجد قائمة انتظار؟ إلى أي مدى نحن في القائمة، ومتى تُفتح الأماكن عادةً؟"
     },
     {
-      "text": "When will the 2026-27 enrichment and music-lesson list be posted, and what classes and instruments are planned?",
-      "of": "64d73bbf",
+      "text": "Which enrichment classes are planned for fall 2027, and is there a waitlist for music lessons?",
+      "of": "b9964991",
       "at": [
         "carmel-christian:verdict.checklist[1]"
       ],
-      "t": "متى ستُنشَر قائمة الإثراء ودروس الموسيقى لعام 2026-27، وما الحصص والآلات المخطّط لها؟"
+      "t": "ما حصص الإثراء المخطّط لها لخريف 2027، وهل توجد قائمة انتظار لدروس الموسيقى؟"
     },
     {
       "text": "Is there a registration fee for Extended Day, and is it per child or per family?",

@@ -2448,9 +2448,9 @@
         "davidson-day:divisions[2].departments[8].courses[3].tag",
         "carmel-christian:divisions[0].departments[1].courses[12].tag",
         "carmel-christian:divisions[0].departments[1].courses[13].tag",
+        "carmel-christian:divisions[0].departments[2].courses[12].tag",
+        "carmel-christian:divisions[0].departments[2].courses[13].tag",
         "carmel-christian:divisions[0].departments[2].courses[14].tag",
-        "carmel-christian:divisions[0].departments[2].courses[15].tag",
-        "carmel-christian:divisions[0].departments[2].courses[16].tag",
         "carmel-christian:divisions[0].departments[3].courses[11].tag",
         "carmel-christian:divisions[0].departments[3].courses[12].tag",
         "carmel-christian:divisions[0].departments[4].courses[6].tag",
@@ -2458,7 +2458,7 @@
         "carmel-christian:divisions[0].departments[4].courses[8].tag",
         "carmel-christian:divisions[0].departments[4].courses[10].tag",
         "carmel-christian:divisions[0].departments[4].courses[11].tag",
-        "carmel-christian:divisions[0].departments[5].courses[5].tag",
+        "carmel-christian:divisions[0].departments[5].courses[4].tag",
         "carmel-christian:divisions[0].departments[7].courses[5].tag",
         "carmel-christian:divisions[0].departments[8].courses[0].tag",
         "carmel-christian:divisions[0].departments[8].courses[1].tag",
@@ -2903,8 +2903,6 @@
         "charlotte-country-day:divisions[2].departments[1].courses[1].title",
         "covenant-day:divisions[0].departments[1].courses[1].title",
         "davidson-day:divisions[2].departments[1].courses[2].title",
-        "carmel-christian:divisions[0].departments[2].courses[5].title",
-        "carmel-christian:divisions[0].departments[2].courses[6].title",
         "gaston-day:divisions[1].departments[1].courses[1].title",
         "trinity-episcopal:divisions[1].departments[0].courses[7].title"
       ]
@@ -2953,9 +2951,6 @@
         "charlotte-catholic:divisions[0].departments[2].courses[5].title",
         "charlotte-country-day:divisions[2].departments[1].courses[3].title",
         "davidson-day:divisions[2].departments[1].courses[4].title",
-        "carmel-christian:divisions[0].departments[2].courses[7].title",
-        "carmel-christian:divisions[0].departments[2].courses[8].title",
-        "carmel-christian:divisions[0].departments[2].courses[9].title",
         "gaston-day:divisions[1].departments[1].courses[2].title"
       ]
     },
@@ -3088,7 +3083,7 @@
         "charlotte-country-day:divisions[2].departments[1].courses[13].title",
         "covenant-day:divisions[0].departments[1].courses[10].title",
         "davidson-day:divisions[2].departments[1].courses[9].title",
-        "carmel-christian:divisions[0].departments[2].courses[15].title"
+        "carmel-christian:divisions[0].departments[2].courses[13].title"
       ]
     },
     {
@@ -3123,7 +3118,7 @@
         "charlotte-country-day:divisions[2].departments[1].courses[11].title",
         "covenant-day:divisions[0].departments[1].courses[12].title",
         "davidson-day:divisions[2].departments[1].courses[12].title",
-        "carmel-christian:divisions[0].departments[2].courses[16].title"
+        "carmel-christian:divisions[0].departments[2].courses[14].title"
       ]
     },
     {
@@ -4664,9 +4659,8 @@
         "carmel-christian:divisions[0].departments[1].courses[8].tag",
         "carmel-christian:divisions[0].departments[1].courses[11].tag",
         "carmel-christian:divisions[0].departments[2].courses[4].tag",
-        "carmel-christian:divisions[0].departments[2].courses[6].tag",
-        "carmel-christian:divisions[0].departments[2].courses[9].tag",
-        "carmel-christian:divisions[0].departments[2].courses[13].tag",
+        "carmel-christian:divisions[0].departments[2].courses[7].tag",
+        "carmel-christian:divisions[0].departments[2].courses[11].tag",
         "carmel-christian:divisions[0].departments[3].courses[1].tag",
         "carmel-christian:divisions[0].departments[3].courses[3].tag",
         "carmel-christian:divisions[0].departments[3].courses[6].tag",
@@ -4675,9 +4669,9 @@
         "carmel-christian:divisions[0].departments[4].courses[1].tag",
         "carmel-christian:divisions[0].departments[4].courses[3].tag",
         "carmel-christian:divisions[0].departments[4].courses[5].tag",
+        "carmel-christian:divisions[0].departments[4].courses[13].tag",
         "carmel-christian:divisions[0].departments[5].courses[2].tag",
         "carmel-christian:divisions[0].departments[5].courses[3].tag",
-        "carmel-christian:divisions[0].departments[5].courses[4].tag",
         "carmel-christian:divisions[0].departments[7].courses[2].tag",
         "carmel-christian:divisions[0].departments[7].courses[3].tag",
         "carmel-christian:divisions[0].departments[7].courses[9].tag",
@@ -6163,7 +6157,7 @@
       "at": [
         "charlotte-latin:divisions[2].departments[3].courses[13].description",
         "covenant-day:divisions[0].departments[1].courses[12].description",
-        "carmel-christian:divisions[0].departments[2].courses[16].description"
+        "carmel-christian:divisions[0].departments[2].courses[14].description"
       ]
     },
     {
@@ -9974,7 +9968,8 @@
       "of": "a1435e7b",
       "at": [
         "charlotte-catholic:divisions[0].departments[1].courses[9].title",
-        "carmel-christian:divisions[0].departments[4].courses[12].title"
+        "carmel-christian:divisions[0].departments[4].courses[12].title",
+        "carmel-christian:divisions[0].departments[4].courses[13].title"
       ]
     },
     {
@@ -12179,8 +12174,7 @@
       "t": "Honors Spanish IV",
       "of": "2d15eb33",
       "at": [
-        "charlotte-catholic:divisions[0].departments[10].courses[25].title",
-        "carmel-christian:divisions[0].departments[5].courses[4].title"
+        "charlotte-catholic:divisions[0].departments[10].courses[25].title"
       ]
     },
     {
@@ -16586,7 +16580,7 @@
       "of": "cf28429f",
       "at": [
         "covenant-day:divisions[0].departments[1].courses[10].description",
-        "carmel-christian:divisions[0].departments[2].courses[15].description"
+        "carmel-christian:divisions[0].departments[2].courses[13].description"
       ]
     },
     {
@@ -16935,8 +16929,7 @@
       "t": "honors स्तर पर चौथे वर्ष का Spanish।",
       "of": "1a545c25",
       "at": [
-        "covenant-day:divisions[0].departments[5].courses[3].description",
-        "carmel-christian:divisions[0].departments[5].courses[4].description"
+        "covenant-day:divisions[0].departments[5].courses[3].description"
       ]
     },
     {
@@ -17311,7 +17304,8 @@
       "t": "Intro to Engineering",
       "of": "ee1a97f1",
       "at": [
-        "covenant-day:divisions[0].departments[7].courses[3].title"
+        "covenant-day:divisions[0].departments[7].courses[3].title",
+        "carmel-christian:divisions[0].departments[3].courses[9].title"
       ]
     },
     {
@@ -18258,7 +18252,10 @@
       "t": "Math 3",
       "of": "41b1766a",
       "at": [
-        "davidson-day:divisions[1].departments[0].courses[7].title"
+        "davidson-day:divisions[1].departments[0].courses[7].title",
+        "carmel-christian:divisions[0].departments[2].courses[5].title",
+        "carmel-christian:divisions[0].departments[2].courses[6].title",
+        "carmel-christian:divisions[0].departments[2].courses[7].title"
       ]
     },
     {
@@ -18452,7 +18449,7 @@
         "davidson-day:divisions[2].departments[4].courses[0].tag",
         "davidson-day:divisions[2].departments[4].courses[6].tag",
         "carmel-christian:divisions[0].departments[5].courses[0].tag",
-        "carmel-christian:divisions[0].departments[5].courses[6].tag",
+        "carmel-christian:divisions[0].departments[5].courses[5].tag",
         "carmel-christian:divisions[0].departments[6].courses[0].tag",
         "carmel-christian:divisions[0].departments[6].courses[1].tag",
         "carmel-christian:divisions[0].departments[6].courses[2].tag",
@@ -18564,7 +18561,7 @@
       "of": "747f14c1",
       "at": [
         "davidson-day:divisions[2].departments[1].courses[7].title",
-        "carmel-christian:divisions[0].departments[2].courses[14].title"
+        "carmel-christian:divisions[0].departments[2].courses[12].title"
       ]
     },
     {
@@ -19352,8 +19349,8 @@
       ]
     },
     {
-      "t": "9 विभागों में 92 कोर्स प्रविष्टियाँ (69 अलग-अलग शीर्षक) — जिनमें 16 Advanced Placement कोर्स शामिल हैं — स्कूल की 2026-27 Course Description Guide से।",
-      "of": "f6c874a8",
+      "t": "9 विभागों में 90 कोर्स प्रविष्टियाँ (67 अलग-अलग शीर्षक) — जिनमें 16 Advanced Placement कोर्स शामिल हैं — स्कूल की 2027-28 Course Description Guide से।",
+      "of": "21a1fa24",
       "at": [
         "carmel-christian:divisions[0].teaser"
       ]
@@ -19433,8 +19430,8 @@
         "carmel-christian:divisions[0].departments[1].courses[9].tag",
         "carmel-christian:divisions[0].departments[2].courses[0].tag",
         "carmel-christian:divisions[0].departments[2].courses[2].tag",
-        "carmel-christian:divisions[0].departments[2].courses[7].tag",
-        "carmel-christian:divisions[0].departments[2].courses[10].tag"
+        "carmel-christian:divisions[0].departments[2].courses[5].tag",
+        "carmel-christian:divisions[0].departments[2].courses[8].tag"
       ]
     },
     {
@@ -19454,10 +19451,9 @@
         "carmel-christian:divisions[0].departments[1].courses[10].tag",
         "carmel-christian:divisions[0].departments[2].courses[1].tag",
         "carmel-christian:divisions[0].departments[2].courses[3].tag",
-        "carmel-christian:divisions[0].departments[2].courses[5].tag",
-        "carmel-christian:divisions[0].departments[2].courses[8].tag",
-        "carmel-christian:divisions[0].departments[2].courses[11].tag",
-        "carmel-christian:divisions[0].departments[2].courses[12].tag",
+        "carmel-christian:divisions[0].departments[2].courses[6].tag",
+        "carmel-christian:divisions[0].departments[2].courses[9].tag",
+        "carmel-christian:divisions[0].departments[2].courses[10].tag",
         "carmel-christian:divisions[0].departments[3].courses[0].tag",
         "carmel-christian:divisions[0].departments[3].courses[2].tag",
         "carmel-christian:divisions[0].departments[3].courses[4].tag",
@@ -19599,89 +19595,75 @@
       ]
     },
     {
-      "t": "geometry का मानक ट्रैक।",
-      "of": "945af815",
+      "t": "Math 3 का Pathways ट्रैक।",
+      "of": "9d1e5736",
       "at": [
         "carmel-christian:divisions[0].departments[2].courses[5].description"
       ]
     },
     {
-      "t": "geometry का honors ट्रैक।",
-      "of": "c83202e1",
+      "t": "Math 3 का मानक ट्रैक।",
+      "of": "c500b164",
       "at": [
         "carmel-christian:divisions[0].departments[2].courses[6].description"
       ]
     },
     {
-      "t": "दूसरे-वर्ष के algebra का Pathways ट्रैक।",
-      "of": "8da03c4b",
+      "t": "Math 3 का honors ट्रैक।",
+      "of": "2722a4f0",
       "at": [
         "carmel-christian:divisions[0].departments[2].courses[7].description"
       ]
     },
     {
-      "t": "दूसरे-वर्ष के algebra का मानक ट्रैक।",
-      "of": "8dc78499",
+      "t": "Math 4",
+      "of": "3cb16e8b",
+      "at": [
+        "carmel-christian:divisions[0].departments[2].courses[8].title",
+        "carmel-christian:divisions[0].departments[2].courses[9].title"
+      ]
+    },
+    {
+      "t": "Math 4 का Pathways ट्रैक।",
+      "of": "7f1be965",
       "at": [
         "carmel-christian:divisions[0].departments[2].courses[8].description"
       ]
     },
     {
-      "t": "दूसरे-वर्ष के algebra का honors ट्रैक।",
-      "of": "334ab015",
+      "t": "Math 4 का मानक ट्रैक।",
+      "of": "46f4b217",
       "at": [
         "carmel-christian:divisions[0].departments[2].courses[9].description"
-      ]
-    },
-    {
-      "t": "Math 4 (Algebra III & Trigonometry)",
-      "of": "3c10bc28",
-      "at": [
-        "carmel-christian:divisions[0].departments[2].courses[10].title",
-        "carmel-christian:divisions[0].departments[2].courses[11].title"
-      ]
-    },
-    {
-      "t": "Math 4 का Pathways ट्रैक, जिसमें Algebra III और trigonometry शामिल हैं।",
-      "of": "69cc7c1d",
-      "at": [
-        "carmel-christian:divisions[0].departments[2].courses[10].description"
-      ]
-    },
-    {
-      "t": "Math 4 का मानक ट्रैक, जिसमें Algebra III और trigonometry शामिल हैं।",
-      "of": "eaf94127",
-      "at": [
-        "carmel-christian:divisions[0].departments[2].courses[11].description"
       ]
     },
     {
       "t": "Probability & Statistics",
       "of": "18dbfb05",
       "at": [
-        "carmel-christian:divisions[0].departments[2].courses[12].title",
-        "carmel-christian:divisions[0].departments[2].courses[13].title"
+        "carmel-christian:divisions[0].departments[2].courses[10].title",
+        "carmel-christian:divisions[0].departments[2].courses[11].title"
       ]
     },
     {
       "t": "probability और statistics का मानक ट्रैक।",
       "of": "571bdc7e",
       "at": [
-        "carmel-christian:divisions[0].departments[2].courses[12].description"
+        "carmel-christian:divisions[0].departments[2].courses[10].description"
       ]
     },
     {
       "t": "probability और statistics का honors ट्रैक।",
       "of": "e46f2e9a",
       "at": [
-        "carmel-christian:divisions[0].departments[2].courses[13].description"
+        "carmel-christian:divisions[0].departments[2].courses[11].description"
       ]
     },
     {
       "t": "College-स्तरीय precalculus।",
       "of": "2444457a",
       "at": [
-        "carmel-christian:divisions[0].departments[2].courses[14].description"
+        "carmel-christian:divisions[0].departments[2].courses[12].description"
       ]
     },
     {
@@ -19720,8 +19702,8 @@
       ]
     },
     {
-      "t": "Forensic science।",
-      "of": "a1067834",
+      "t": "Forensic science। एक साल छोड़कर पढ़ाया जाता है।",
+      "of": "015df395",
       "at": [
         "carmel-christian:divisions[0].departments[3].courses[4].description"
       ]
@@ -19770,15 +19752,8 @@
       ]
     },
     {
-      "t": "Intro to Engineering & Robotics",
-      "of": "2d16cd78",
-      "at": [
-        "carmel-christian:divisions[0].departments[3].courses[9].title"
-      ]
-    },
-    {
-      "t": "परिचयात्मक engineering और robotics।",
-      "of": "e305086c",
+      "t": "परिचयात्मक engineering। एक साल छोड़कर पढ़ाया जाता है।",
+      "of": "ade449bf",
       "at": [
         "carmel-christian:divisions[0].departments[3].courses[9].description"
       ]
@@ -19906,6 +19881,13 @@
       ]
     },
     {
+      "t": "personal finance का honors ट्रैक।",
+      "of": "3caf8ce3",
+      "at": [
+        "carmel-christian:divisions[0].departments[4].courses[13].description"
+      ]
+    },
+    {
       "t": "दूसरे-वर्ष के Spanish का मानक ट्रैक।",
       "of": "8d578eb5",
       "at": [
@@ -19930,28 +19912,28 @@
       "t": "AP Spanish",
       "of": "849a5d8c",
       "at": [
-        "carmel-christian:divisions[0].departments[5].courses[5].title"
+        "carmel-christian:divisions[0].departments[5].courses[4].title"
       ]
     },
     {
       "t": "कॉलेज-स्तर की Spanish।",
       "of": "bc7b6a51",
       "at": [
-        "carmel-christian:divisions[0].departments[5].courses[5].description"
+        "carmel-christian:divisions[0].departments[5].courses[4].description"
       ]
     },
     {
       "t": "World Language (Online)",
       "of": "eddfae63",
       "at": [
-        "carmel-christian:divisions[0].departments[5].courses[6].title"
+        "carmel-christian:divisions[0].departments[5].courses[5].title"
       ]
     },
     {
       "t": "एक ऑनलाइन विश्व-भाषा विकल्प।",
       "of": "de88952b",
       "at": [
-        "carmel-christian:divisions[0].departments[5].courses[6].description"
+        "carmel-christian:divisions[0].departments[5].courses[5].description"
       ]
     },
     {
@@ -20039,8 +20021,8 @@
       ]
     },
     {
-      "t": "Wired for Wonder: A Creative Arts Journey",
-      "of": "460008be",
+      "t": "Arts Appreciation: Wired for Wonder",
+      "of": "d9da5ebb",
       "at": [
         "carmel-christian:divisions[0].departments[7].courses[4].title"
       ]
@@ -20174,15 +20156,15 @@
       ]
     },
     {
-      "t": "Business Capstone",
-      "of": "08bdcfb4",
+      "t": "Honors Business Capstone",
+      "of": "2556ee27",
       "at": [
         "carmel-christian:divisions[0].departments[8].courses[3].title"
       ]
     },
     {
-      "t": "business capstone का एक कोर्स।",
-      "of": "e28b101a",
+      "t": "honors business capstone का एक कोर्स।",
+      "of": "e0d02c55",
       "at": [
         "carmel-christian:divisions[0].departments[8].courses[3].description"
       ]

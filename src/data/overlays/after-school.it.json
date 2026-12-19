@@ -4134,7 +4134,8 @@
       "t": "1–5",
       "of": "a49e9c78",
       "at": [
-        "cannon:dayInside.classes[24].gradeLabel"
+        "cannon:dayInside.classes[24].gradeLabel",
+        "carmel-christian:dayInside.classes[1].gradeLabel"
       ]
     },
     {
@@ -5494,15 +5495,76 @@
       ]
     },
     {
-      "t": "L’Extended Day offre Enrichment Classes e Music Enrichment Lessons all’interno del programma. Ma **l’offerta 2026-2027 non è ancora pubblicata**. La scuola le indica come “in arrivo ad agosto 2026”, quindi non ci sono ancora nomi di corsi, giorni, classi o costi da mostrare.",
-      "of": "0d0b28d3",
+      "t": "I corsi di arricchimento sono per le classi dall’asilo alla 5ª, in sessioni di 8 settimane tenute da programmi esterni. La primavera 2027 va dal 25 gennaio al 22 marzo, e le iscrizioni aprono il 6 gennaio. Per partecipare non è necessario che il bambino sia iscritto all’After School. Le lezioni private di musica sono per le classi dall’asilo alla 12ª, a **$42 a lezione**, con un impegno di un semestre. Le iscrizioni alla musica per la primavera 2027 sono chiuse.",
+      "of": "88bae027",
       "at": [
         "carmel-christian:dayInside.catalogIntro"
       ]
     },
     {
-      "t": "**L’elenco 2026-2027 dei corsi di arricchimento e delle lezioni di musica non è ancora pubblicato** (“coming August 2026”). Non sono disponibili nomi di corsi, insegnanti, giorni, fasce di classe o costi per corso per il prossimo anno.",
-      "of": "96cf3a2b",
+      "t": "Arte e progetti pratici S.T.E.A.M., tenuti dagli insegnanti di KidCreate Studio. L’asilo si incontra 1:30–2:30 durante il YCC; le classi 1–5 si incontrano 3:30–4:30.",
+      "of": "e5c18772",
+      "at": [
+        "carmel-christian:dayInside.classes[0].desc"
+      ]
+    },
+    {
+      "t": "K–5",
+      "of": "6392dcaa",
+      "at": [
+        "carmel-christian:dayInside.classes[0].gradeLabel",
+        "carmel-christian:dayInside.classes[2].gradeLabel"
+      ]
+    },
+    {
+      "t": "Lezioni di scacchi, partite e tornei per tutti i livelli: 25 minuti di insegnamento e 35 minuti di gioco. Organizzato dal Charlotte Chess Center & Scholastic Academy, 3:30–4:30.",
+      "of": "55319e63",
+      "at": [
+        "carmel-christian:dayInside.classes[1].desc"
+      ]
+    },
+    {
+      "t": "Giochi teatrali ed esercizi di recitazione che si concludono con un breve spettacolo. L’asilo si incontra 1:30–2:30; le classi 1–5 si incontrano 3:30–4:30.",
+      "of": "25f11849",
+      "at": [
+        "carmel-christian:dayInside.classes[2].desc"
+      ]
+    },
+    {
+      "t": "Una lezione privata di circa 30 minuti, durante la ricreazione o dopo la scuola, con Kelly Hudson. Gli studenti suonano in un saggio di primavera.",
+      "of": "b702ea91",
+      "at": [
+        "carmel-christian:dayInside.classes[3].desc",
+        "carmel-christian:dayInside.classes[5].desc"
+      ]
+    },
+    {
+      "t": "K–12",
+      "of": "e0278c04",
+      "at": [
+        "carmel-christian:dayInside.classes[3].gradeLabel",
+        "carmel-christian:dayInside.classes[4].gradeLabel",
+        "carmel-christian:dayInside.classes[5].gradeLabel",
+        "carmel-christian:dayInside.classes[6].gradeLabel"
+      ]
+    },
+    {
+      "t": "Una lezione privata di circa 30 minuti, durante la ricreazione o dopo la scuola, con Micki Burns. Gli studenti suonano in un saggio di primavera.",
+      "of": "59c29b2a",
+      "at": [
+        "carmel-christian:dayInside.classes[4].desc"
+      ]
+    },
+    {
+      "t": "Una lezione privata di circa 30 minuti, durante la ricreazione o dopo la scuola, con Kelly Hudson. Gli studenti cantano in un saggio di primavera.",
+      "of": "d55a79ee",
+      "at": [
+        "carmel-christian:dayInside.classes[6].desc"
+      ]
+    },
+    {
+      "t": "È indicata solo la tariffa per lezione di musica. Il listino prezzi della musica 2026–27 della scuola riporta ancora le date dei semestri dell’anno scorso, e due dei suoi totali annuali non corrispondono al numero di lezioni. Confermate il totale del semestre con l’ufficio dell’Extended Day.",
+      "of": "6dc9fb67",
       "at": [
         "carmel-christian:dayInside.flags[0].text"
       ]
@@ -5522,8 +5584,8 @@
       ]
     },
     {
-      "t": "Le questioni aperte sono la capienza (l’anno è già “full”), l’elenco mancante dell’arricchimento e la quota di iscrizione e lo sconto per fratelli non pubblicati — esattamente ciò a cui una visita risponde.",
-      "of": "018f2ce1",
+      "t": "Le questioni aperte sono la capienza (l’anno è già “full”) e la quota di iscrizione e lo sconto per fratelli non pubblicati — esattamente ciò a cui una visita risponde.",
+      "of": "431c8ae1",
       "at": [
         "carmel-christian:verdict.subhead"
       ]
@@ -5578,8 +5640,8 @@
       ]
     },
     {
-      "t": "**L’elenco dei corsi di arricchimento e delle lezioni di musica non è pubblicato** per il 2026-27 — promesso per “agosto 2026”, quindi le famiglie non possono ancora vedere quali corsi o strumenti sono offerti, in quali giorni o a quale costo.",
-      "of": "21f743d0",
+      "t": "**I totali semestrali della musica vanno verificati** — il listino prezzi della musica 2026–27 della scuola riporta le date dei semestri dell’anno scorso, e due dei suoi totali annuali non corrispondono al numero di lezioni.",
+      "of": "59c5e30f",
       "at": [
         "carmel-christian:verdict.watchouts[1]"
       ]
@@ -5627,8 +5689,8 @@
       ]
     },
     {
-      "t": "Quando sarà pubblicato l’elenco 2026-27 dei corsi di arricchimento e delle lezioni di musica, e quali corsi e strumenti sono previsti?",
-      "of": "64d73bbf",
+      "t": "Quali corsi di arricchimento sono previsti per l’autunno 2027, e c’è una lista d’attesa per le lezioni di musica?",
+      "of": "b9964991",
       "at": [
         "carmel-christian:verdict.checklist[1]"
       ]

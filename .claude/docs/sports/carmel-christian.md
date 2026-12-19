@@ -1,5 +1,5 @@
 # Carmel Christian School — Sports
-> Distilled from 6 source document(s) in `source-material/sports/carmel-christian/`. Auto-extracted full text, lightly cleaned. Rebuilt 2026-12-07.
+> Distilled from 6 source document(s) in `source-material/sports/carmel-christian/`. Auto-extracted full text, lightly cleaned. Rebuilt 2026-12-19.
 **Documents:** 247Sports Recruiting Rankings, College Commitments 2024-2026, College Commitments Class of 2027, Redesign Research 2026, Varsity Roster Cross-Reference 2026, Wells Fargo Cup Standings 2020-2026
 
 
@@ -512,6 +512,75 @@ now reads 27–5 (MaxPreps), and its bar reads 75–21 (.781). The 24–7 is fro
 Win-Loss Records PDF, citing HighSchoolOT's 2025 bracket; the two sources disagree, and by the
 user's ruling MaxPreps wins. Nothing on this school's card changes.
 
+### Re-verification 2026-12-19 (plan carmelrefresh): the profile's titles against the NCISAA archive
+
+The 2026–27 High School Profile
+(https://www.carmelchristian.org/pdf/Carmel%20Christian%20School%20High%20School%20Profile%2026-27.pdf,
+image-only, read by eye; full record in
+`source-material/college-support/carmel-christian/Carmel Christian - College Support - High School Profile 2026-27.md`)
+prints an "ATHLETICS" block:
+
+- "30 MS, JV, and Varsity athletic teams" · "393 Student Athletes" · "6 NCISAA All State
+ Athletes" · "8 Student-Athletes signed for collegiate athletic"
+- "NCISAA State Champions: Varsity Men's Soccer '20 4A · Varsity Women's Golf '19 DII Ind.,
+ Team, '18 DII Team · Varsity Men's Basketball '22 4A, '19 3A, '18 2A · Varsity Men's Tennis
+ '25 DI, '19 DII, '18, '17 '16 2A · Varsity Swimming '20 DII Ind."
+- "NCISAA Finalists: Varsity Men's Basketball '25, '23, '21 4A · Varsity Men's Soccer '22, '21,
+ '19 4A · Varsity Baseball '19 3A · Varsity Women's Soccer '26"
+- Seasons: "FALL: Men's Soccer, Coed Cross Country, Women's Volleyball, Women's Tennis, Women's
+ Golf · WINTER: Cheer, Swimming, Men's Basketball, Women's Varsity Basketball · SPRING: Men's
+ Golf, Men's Baseball, Men's Tennis, Women's Soccer"
+
+A school's title list can over-claim, so two claims that touch the card were checked in the
+user's Claude in Chrome against the association's own brackets (screenshots read, 2026-12-19):
+
+1. **2019 boys tennis, Division II — Carmel Christian won.**
+ https://archives.ncisaa.org/index.php?sport=16&years=2018-2019, "Div. II": #1 Carmel
+ Christian School (14-2, first-round bye) beat #8 Carolina Day School 5-0 (quarterfinal, May 10,
+ 2019), #4 Asheville School 5-0 (semifinal, May 14) and **#2 Cape Fear Academy 5-1 in the final,
+ May 18, 2019, at Bert Lain Tennis Center, Salem Academy.** The champion slot reads "#1 Carmel
+ Christian School (17-2)". That season the NCISAA ran boys tennis in three divisions (Div. I,
+ II, III); Div. I was won by Charlotte Country Day. **The card's record headline ("Four recent
+ NCISAA titles …") and its 2019–26 matrix leave this title out.**
+2. **2018 boys basketball, 2A — Carmel Christian won, in 2A, not 3A.**
+ https://archives.ncisaa.org/index.php?sport=13&years=2017-2018, "BOYS BASKETBALL 2A": #2 Carmel
+ Christian School (seeded at 21-4) holds the champion slot, "74-72 (2OT) #2 Carmel Christian
+ School (24-4)", against **#1 Gaston Day School in the final, Feb. 24, 2018, at Forsyth Country
+ Day School.** Its earlier wins in the bracket are 71-57 and 92-80. The per-round path and the
+ season record are not typed here: the slot records do not add up to one win per round, and a
+ bracket record can be pre-final. Carmel does not appear in the 3A bracket that season. **The card's note "Back-to-back 3A in 2018 & 2019" is
+ wrong about 2018**: it was 2A in 2018, then 3A in 2019 (the 2019 3A title is already sourced on
+ the card through the 2018–19 bracket).
+
+Not checked, and outside the card's 2019–26 window or not team titles: tennis '18, '17, '16 2A;
+girls golf '19 DII individual and team, '18 DII team; swimming '20 DII individual. The golf
+team titles would need the NCISAA golf scoreboards (`ncisaa.shotstat.com`, unreachable in
+earlier passes). Individual titles are not team titles and do not go in the title count.
+
+**Team count.** The profile says 30 teams; the card's tile says 29, counted from the athletics
+site's team list. `/implement` recounts from the live athletics pages (this record's S1/S2) and
+either keeps 29 with the count basis noted or moves to the school's 30. The two may differ by one
+team the school counts that the site lists elsewhere (cheer, or co-ed middle school golf).
+
+**Signees.** "8 Student-Athletes signed for collegiate athletic" carries no class year; the
+College Pipeline counts named commitments per class from the commitments records. It is not
+merged into that ledger.
+
+### Re-verification 2026-12-19 (plan carmelrefresh, implement): the profile's girls golf titles
+
+The profile lists "Varsity Women's Golf '19 DII Ind., Team, '18 DII Team". Checked in Claude in
+Chrome against the NCISAA's own results (adversarial review finding, pass 1):
+
+- **2018–19** (https://archives.ncisaa.org/index.php?sport=20&years=2018-2019), "TEAM FINISH …
+ Div. II": "1 Carmel Christian 501", "2 Cape Fear Academy 523". **A Division II team title**, in
+ the fall 2018 season. It is before the card's 2019–26 window, like the 2018 basketball title,
+ so the matrix does not add it.
+- **2019–20** (https://archives.ncisaa.org/index.php?sport=20&years=2019-2020), "DIVISION II TEAM
+ RESULTS": "1 The O'Neal School +44 … 476", "2 Carmel Christian +48 … 480". **Runner-up, not a
+ team title.** A Carmel golfer won the Division II individual title (-3, 141); an individual
+ title is not a team title. **The profile's "'19 … Team" over-claims.** The card's "Five recent
+ NCISAA titles" stands.
+
 
 ---
 
@@ -796,8 +865,11 @@ Within the six Cup seasons the brackets give Carmel Christian three team state t
 - https://archives.ncisaa.org/index.php?sport=13&years=2021-2022
 - https://archives.ncisaa.org/index.php?sport=13&years=2022-2023
 - https://archives.ncisaa.org/index.php?sport=13&years=2024-2025
+- https://archives.ncisaa.org/index.php?sport=16&years=2018-2019
 - https://archives.ncisaa.org/index.php?sport=16&years=2024-2025
 - https://archives.ncisaa.org/index.php?sport=17&years=2025-2026
+- https://archives.ncisaa.org/index.php?sport=20&years=2018-2019
+- https://archives.ncisaa.org/index.php?sport=20&years=2019-2020
 - https://archives.ncisaa.org/index.php?sport=8&years=2019-2020
 - https://archives.ncisaa.org/index.php?sport=8&years=2020-2021
 - https://archives.ncisaa.org/index.php?sport=8&years=2021-2022
@@ -822,6 +894,7 @@ Within the six Cup seasons the brackets give Carmel Christian three team state t
 - https://uncabulldogs.com/sports/mens-basketball/roster
 - https://www.carmelchristian.org/`
 - https://www.carmelchristian.org/apps/news/show_news.jsp?REC_ID=1030111&id=0
+- https://www.carmelchristian.org/pdf/Carmel%20Christian%20School%20High%20School%20Profile%2026-27.pdf
 - https://www.carmelchristianathletics.org/cougar-athletics-celebrate-national-signing-day/
 - https://www.carmelchristianathletics.org/inside-athletics/
 - https://www.carmelchristianathletics.org/inside-athletics/next-steps/

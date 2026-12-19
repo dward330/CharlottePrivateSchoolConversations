@@ -20,9 +20,12 @@
 //
 //  2. The signature result is a real, independently confirmed WIN: [name withheld],
 //     Best Actress, "Footloose," 2026 Blumey Awards (WFAE). She advances to the
-//     Jimmy Awards. Only that one row carries `win: true`; the other five 2026
-//     placements are finalists/nominees, and every 2024 row is a nomination or
-//     finalist placement.
+//     Jimmy Awards. The other five 2026 placements are finalists/nominees.
+//     CORRECTED 2026-12-19 (plan carmelrefresh): 2024 was a win too. Blumenthal's
+//     own winners release (May 27, 2024) gives Best Supporting Actor to Carmel
+//     Christian, as Vlad in "Anastasia"; the 2026-27 High School Profile lists it.
+//     The ledger had read the nominees-and-finalists PDF only, which shows no
+//     winners. So two rows carry `win: true`, 2024 and 2026.
 //
 // Facility names, director names, orchestra, a cappella and Tri-M are all NOT
 // PUBLISHED, so the fields that would carry them are omitted rather than invented
@@ -40,7 +43,7 @@ const CC_MS =
   'https://carmelchristian.org/apps/pages/index.jsp?uREC_ID=487087&type=d'
 const CC_HS =
   'https://carmelchristian.org/apps/pages/index.jsp?uREC_ID=487088&type=d'
-const CC_GUIDE_HS = 'https://www.calameo.com/read/003203619b939a7cb178b'
+const CC_GUIDE_HS = 'https://www.calameo.com/read/0032036193f3204704d93' // the 2027-28 guide (plan carmelrefresh)
 const CC_GUIDE_ES = 'https://www.carmelchristian.org/academics-elementary'
 const CC_PRODUCTIONS =
   'https://carmelchristian.org/apps/pages/index.jsp?uREC_ID=487089&type=d'
@@ -54,6 +57,16 @@ const BLUMEY_2026 =
   'https://www.blumenthalarts.org/news/detail/blumenthal-arts-announces-nominees-finalists-for-2026-blumey-awards'
 const WFAE_2026 =
   'https://www.wfae.org/arts-culture/2026-05-18/blumey-awards-winners-announced'
+const BLUMEY_2024_WINNERS =
+  'https://www.blumenthalarts.org/news/detail/blumenthal-arts-announces-11th-annual-blumey-awards-winners'
+const CC_PROFILE_2627 =
+  'https://www.carmelchristian.org/pdf/Carmel%20Christian%20School%20High%20School%20Profile%2026-27.pdf'
+const CC_MAIN_STAGE =
+  'https://carmelchristian.org/apps/pages/index.jsp?uREC_ID=615425&type=d&pREC_ID=1180684'
+const CC_AUDITIONS =
+  'https://carmelchristian.org/apps/pages/index.jsp?uREC_ID=638160&type=d&pREC_ID=1216062'
+const CC_AWARDS =
+  'https://carmelchristian.org/apps/pages/index.jsp?uREC_ID=615425&type=d&pREC_ID=1183723'
 
 export const carmelChristian: ArtsProgram = {
   ladder: {
@@ -94,11 +107,11 @@ export const carmelChristian: ArtsProgram = {
         grades: '9–12',
         items: [
           // VERIFY (plan consistency5, CAR-U4 and 5b): high school Choir, Technical Theater, Creative
-          // Writing and Journalism are on the arts page and not in the 2026–27 guide. Pick neither.
+          // Writing and Journalism are on the arts page and not in the 2027–28 guide. Pick neither.
           'Symphonic Band · Ignite Band (HS Praise Band, audition-based)',
           'Theatre',
           'Visual Arts · Digital Photography · Yearbook',
-          'On the arts page but not in the 2026–27 course guide: Choir, Technical Theater and Design, Creative Writing and Journalism',
+          'On the arts page but not in the 2027–28 course guide: Choir, Technical Theater and Design, Creative Writing and Journalism',
         ],
       },
     ],
@@ -112,6 +125,10 @@ export const carmelChristian: ArtsProgram = {
         label: 'Festival calendar',
         text: 'The Middle School program lists a Spring Play Competition (the NCTC one-act circuit), a Shakespeare Play Festival, an Honor Band event and an annual Art Festival as recurring fixtures.',
       },
+      {
+        label: 'Regional festivals',
+        text: 'Middle and high school students compete at the ACSI Regional Arts Festival. At the 2026 Southeast Regional Fine Arts Festival, the school earned 1 Best of Show, 11 Platinum, 10 Gold and 1 Silver. Elementary students take part in Youth Art Month.',
+      },
     ],
     sources: [
       { label: 'carmelchristian.org — Arts hub', url: CC_ARTS },
@@ -120,7 +137,9 @@ export const carmelChristian: ArtsProgram = {
       { label: 'Middle School (6–8) Arts', url: CC_MS },
       { label: 'High School (9–12) Arts', url: CC_HS },
       { label: '2026-27 Elementary Course Description Guide', url: CC_GUIDE_ES },
-      { label: '2026-2027 High School Course Description Guide', url: CC_GUIDE_HS },
+      { label: '2027-2028 High School Course Description Guide', url: CC_GUIDE_HS },
+      { label: 'carmelchristian.org — Awards and Achievements', url: CC_AWARDS },
+      { label: 'carmelchristian.org — 2026–27 High School Profile (arts awards)', url: CC_PROFILE_2627 },
     ],
   },
 
@@ -128,9 +147,15 @@ export const carmelChristian: ArtsProgram = {
     headline:
       'A K–12 production season topped by a 2026 Blumey Best Actress win — a student in "Footloose" — that advanced to the national Jimmy Awards.',
     subhead:
-      'The Blumeys are Blumenthal Performing Arts’ regional high-school musical-theater awards. Carmel Christian converted a finalist run into an outright win in 2026 and placed in six categories that year.',
+      'The Blumeys are Blumenthal Performing Arts’ regional high-school musical-theater awards. Carmel Christian won Best Supporting Actor in 2024 and Best Actress in 2026, and placed in six categories in 2026.',
     seasonTitle: 'The season rhythm — a K–12 slate each year',
     season: [
+      {
+        season: 'Fall camp',
+        kind: 'Musical theater camp (5th grade)',
+        detail:
+          '2026-27: Spotlight on Stage, a three-week after-school musical-theater camp for 5th graders (Oct 26 – Nov 12, 2026).',
+      },
       {
         season: 'Fall',
         kind: 'Musical (junior edition)',
@@ -141,7 +166,13 @@ export const carmelChristian: ArtsProgram = {
         season: 'Spring',
         kind: 'Musical (Upper School)',
         detail:
-          '2025-26: Footloose — The Musical (Mar 26–28, 2026, "SOLD OUT!"), the production that took the 2026 Blumey Best Actress win. 2024-25 ran three shows across divisions: Seussical KIDS (5th grade), Disney\'s The Lion King Jr. (Middle School) and Oklahoma! (High School).',
+          '2026-27: Finding Neverland (Feb 18–20, 2027). Tickets go on sale about two weeks before opening night. 2025-26: Footloose — The Musical (Mar 26–28, 2026, "SOLD OUT!"), the production that took the 2026 Blumey Best Actress win. 2024-25 ran three shows across divisions: Seussical KIDS (5th grade), Disney\'s The Lion King Jr. (Middle School) and Oklahoma! (High School).',
+      },
+      {
+        season: 'Late spring',
+        kind: 'Musical (Middle School)',
+        detail:
+          '2026-27: Finding Nemo Jr. (Apr 30 – May 1, 2027). Auditions were held in November 2026.',
       },
     ],
     venueNote:
@@ -165,7 +196,8 @@ export const carmelChristian: ArtsProgram = {
         year: '2024',
         show: 'Anastasia',
         result:
-          'Five finalists, no win: Best Actor (as Dmitry) · Best Actress (as Lily) · Best Supporting Actor (as Vlad) · Best Supporting Actress (as Dowager Empress) · Best Featured Performer (as Ballet Lead). Vlad and Ballet Lead were also top-six nominees.',
+          'Best Supporting Actor WIN (as Vlad). Plus four more finalists: Best Actor (as Dmitry) · Best Actress (as Lily) · Best Supporting Actress (as Dowager Empress) · Best Featured Performer (as Ballet Lead). Ballet Lead was also a top-six nominee.',
+        win: true,
       },
       {
         year: '2023',
@@ -189,6 +221,9 @@ export const carmelChristian: ArtsProgram = {
       { label: 'Blumenthal Arts — 2026 Blumey nominees & finalists', url: BLUMEY_2026 },
       { label: 'Blumenthal Arts — 2025 Blumey all nominees & finalists (PDF)', url: 'https://www.blumenthalarts.org/assets/doc/2025-Blumey-All-Nominees-and-Finalists-9b848e893a.pdf' },
       { label: 'Blumenthal Arts — 2024 Blumey nominees & finalists (PDF)', url: BLUMEY_2024 },
+      { label: 'Blumenthal Arts — 2024 Blumey Awards winners', url: BLUMEY_2024_WINNERS },
+      { label: 'carmelchristian.org — Main Stage Productions (2026-27 season)', url: CC_MAIN_STAGE },
+      { label: 'carmelchristian.org — Arts Auditions (2026-27)', url: CC_AUDITIONS },
       { label: 'Blumenthal Arts — 2023 Blumey nominees & finalists (PDF)', url: 'https://www.blumenthalarts.org/assets/doc/2023-Blumey-Nominees-and-Finalists-dc56d4a6fb.pdf' },
       { label: 'WFAE — 2026 Blumey Awards winners announced', url: WFAE_2026 },
     ],
@@ -214,12 +249,12 @@ export const carmelChristian: ArtsProgram = {
       },
     ],
     boardNote:
-      'The arts page lists a High School Choir; the 2026–27 Course Description Guide does not. Ignite Band is the High School praise team. The band is audition-based: a video submission followed by an in-person round by invitation. No orchestra, a cappella group or Tri-M / music honor society is published.',
+      'The arts page lists a High School Choir; the 2027–28 Course Description Guide does not. Ignite Band is the High School praise team. The band is audition-based: a video submission followed by an in-person round by invitation. No orchestra, a cappella group or Tri-M / music honor society is published.',
     ladderTitle: 'The honors ladder — what is published',
     ladder: [
       {
         label: 'Join an ensemble',
-        text: 'choir runs from grade 5 and band from Middle School, with Christmas and Spring Concerts on the Middle School calendar. The arts page carries both through High School. The 2026–27 course guide lists band there, but no choir.',
+        text: 'choir runs from grade 5 and band from Middle School, with Christmas and Spring Concerts on the Middle School calendar. The arts page carries both through High School. The 2027–28 course guide lists band there, but no choir.',
       },
       {
         label: 'Audition up',
@@ -227,30 +262,30 @@ export const carmelChristian: ArtsProgram = {
       },
       {
         label: 'Get selected beyond campus',
-        text: 'the Middle School program lists an "Honor Band" event; no all-state, adjudication or festival result is published, and a mentioned "Carowinds Festival of Music" could not be confirmed.',
+        text: 'middle and high school band and choir go to the Carowinds Festival of Music, where the band earned an "Excellent" award in 2026. Students also compete at the ACSI Regional Arts Festival, and the middle school band goes to the Honors Band Ovation Invitational.',
       },
     ],
     ladderNote:
-      'No music honor society (e.g. Tri-M) and no per-year selection or superior-rating counts are published. The honors picture beyond the Middle School Honor Band event is not documented.',
+      'No music honor society (e.g. Tri-M) and no all-state selection counts are published.',
     sources: [
       { label: 'carmelchristian.org — Middle School (6–8) Arts', url: CC_MS },
       { label: 'carmelchristian.org — High School (9–12) Arts', url: CC_HS },
-      { label: '2026-2027 High School Course Description Guide', url: CC_GUIDE_HS },
+      { label: '2027-2028 High School Course Description Guide', url: CC_GUIDE_HS },
     ],
   },
 
   visual: {
     headline:
-      'A studio track that widens in High School to digital photography and yearbook. The arts page also names creative writing and journalism, which the 2026–27 course guide does not list.',
+      'A studio track that widens in High School to digital photography and yearbook. The arts page also names creative writing and journalism, which the 2027–28 course guide does not list.',
     subhead:
       'The arts page names no leveled studio sequence, but the Course Offerings guide does: a path from Art I/II up to AP 2-D Art & Design.',
     mediaTitle: 'Studio & media',
     media: [
       { name: 'Visual Arts', detail: 'the core studio strand, K–12' },
       { name: 'Digital Photography', detail: 'a discrete High School course' },
-      { name: 'Yearbook', detail: 'publication design' },
-      { name: 'Creative Writing', detail: 'on the arts page, not in the 2026–27 course guide' },
-      { name: 'Journalism', detail: 'on the arts page, not in the 2026–27 course guide' },
+      { name: 'Yearbook', detail: 'publication design; an All-North Carolina award from the NC Scholastic Media Association (2024, 2025) and a Walsworth Gallery of Excellence induction (2026)' },
+      { name: 'Creative Writing', detail: 'on the arts page, not in the 2027–28 course guide' },
+      { name: 'Journalism', detail: 'on the arts page, not in the 2027–28 course guide' },
     ],
     path: [
       { name: 'Art I / II' },
@@ -267,18 +302,19 @@ export const carmelChristian: ArtsProgram = {
       },
     ],
     footnote:
-      'High School gallery or exhibit events beyond the Middle School Art Festival are not published. No external visual-arts recognition (Scholastic or otherwise) turned up either. The Honors and AP studio courses appear only in the Course Offerings guide; the arts page does not confirm them.',
+      'High School gallery or exhibit events beyond the Middle School Art Festival are not published. Students enter the Southeastern Regional Art Festival and the ACSI Regional Arts Festival. No Scholastic Art Awards results are published. The Honors and AP studio courses appear only in the Course Offerings guide; the arts page does not confirm them.',
     sources: [
       { label: 'carmelchristian.org — Elementary (K–5) Arts', url: CC_ELEM },
       { label: 'carmelchristian.org — Middle School (6–8) Arts', url: CC_MS },
       { label: 'carmelchristian.org — High School (9–12) Arts', url: CC_HS },
-      { label: '2026-2027 High School Course Description Guide', url: CC_GUIDE_HS },
+      { label: '2027-2028 High School Course Description Guide', url: CC_GUIDE_HS },
+      { label: 'carmelchristian.org — 2026–27 High School Profile (yearbook and festival awards)', url: CC_PROFILE_2627 },
     ],
   },
 
   verdict: {
     headline:
-      'A theatre program with a genuine, recently converted Blumey win, sitting on a lean music and visual-arts footprint.',
+      'A theatre program with two verified Blumey wins, in 2024 and 2026, alongside 2026 festival awards in music and at a regional fine arts festival.',
     subhead:
       'The 2026 Best Actress win and its Jimmy Awards advancement are the real, verified headline; the open questions are about the undocumented venue, director and honors circuits.',
     holdsUp: [
@@ -288,7 +324,7 @@ export const carmelChristian: ArtsProgram = {
       },
       {
         label: 'The record around the win',
-        text: 'the 2026 "Footloose" run placed in six categories (actress, actor, both supporting, featured performer and choreography). "Oklahoma!" had five finalists in 2025. "Anastasia" had five in 2024, two of them top-six nominees. "Mary Poppins" had three in 2023.',
+        text: 'the 2026 "Footloose" run placed in six categories (actress, actor, both supporting, featured performer and choreography). "Oklahoma!" had five finalists in 2025. "Anastasia" won Best Supporting Actor in 2024 and had four more finalists. "Mary Poppins" had three in 2023.',
       },
       {
         label: 'A studio path that reaches AP',
@@ -296,7 +332,7 @@ export const carmelChristian: ArtsProgram = {
       },
       {
         label: 'A faith-based theatre circuit',
-        text: 'Middle School students attend the Christians in Theatre Arts (CITA) Conference and enter the NCTC Spring Play Competition — an early on-ramp to competitive and community theatre.',
+        text: 'Middle School students attend the Christians in Theatre Arts (CITA) Conference and enter the NCTC Spring Play Competition — an early on-ramp to competitive and community theatre. At the NCTC High School Play Festival, the high school’s production of “The Amazing Lemonade Girl” won awards for student direction and ensemble acting. The school gives no year.',
       },
     ],
     ask: [
@@ -310,7 +346,7 @@ export const carmelChristian: ArtsProgram = {
     ],
     sources: [
       { label: 'carmelchristian.org — Arts pages', url: CC_ARTS },
-      { label: 'Carmel Christian — 2026-2027 High School Course Description Guide', url: 'https://www.calameo.com/read/003203619b939a7cb178b' },
+      { label: 'Carmel Christian — 2027-2028 High School Course Description Guide', url: CC_GUIDE_HS },
       { label: 'WFAE — 2026 Blumey Awards winners announced', url: WFAE_2026 },
       { label: 'Verdict synthesized by the researcher from the sources cited on cards 1a–1d' },
     ],

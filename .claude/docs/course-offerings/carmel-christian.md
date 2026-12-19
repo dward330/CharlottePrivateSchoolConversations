@@ -1,5 +1,5 @@
 # Carmel Christian School — Course Offerings
-> Distilled from 2 source document(s) in `source-material/course-offerings/carmel-christian/`. Auto-extracted full text, lightly cleaned. Rebuilt 2026-12-06.
+> Distilled from 2 source document(s) in `source-material/course-offerings/carmel-christian/`. Auto-extracted full text, lightly cleaned. Rebuilt 2026-12-19.
 **Documents:** Curriculum Guide, Elementary Curriculum Guide
 
 
@@ -257,6 +257,104 @@ School") now prints only "COUGAR COMMUNITY TIME (6th grade-REQUIRED)" and a link
 so the academic core (Bible, Language Arts, Math, Spanish, Science, Social Studies) stays on the
 2024–25 guide.
 
+### Re-verification 2026-12-19 (plan carmelrefresh): the 2027–28 guide
+
+Read in the user's Claude in Chrome at the user's request. The user decided (2026-12-19) that
+the card moves to the 2027–28 guide, because the school's live pages now link only that year.
+
+**What the High School Curriculum page links now**
+(https://www.carmelchristian.org/apps/pages/index.jsp?uREC_ID=587939&type=d&termREC_ID=&pREC_ID=1133088):
+"Click here to view or print the high school course descriptions in a book format for the
+2027-2028 school year", which links https://www.calameo.com/read/0032036193f3204704d93. It also
+links "2027-2028 Graduation Requirements"
+(https://www.carmelchristian.org/ourpages/auto/2024/8/28/37308823/HS_Graduation_Requirements_27-28.pdf,
+text layer, created 2026-12-10) and the 2026 High School Profile. The page text still says "Carmel
+Christian School offers 16 Advanced Placement courses and dual-enrollment elective offerings".
+
+- S3 above (`HS_Graduation_Requirements_26_27.pdf`) now returns **404**.
+- S5 above (the 2026–27 flipbook, `003203619b939a7cb178b`) still answers 200 but is no longer
+ linked from the school's pages.
+
+**The guide:** Calaméo title "27 28 HS Course Description", cover "2027-2028 high school COURSE
+DESCRIPTION GUIDE", 24 pages, page assets in a folder dated 2026-12-11. Its page images return
+403 to a script, so every page was read on screen (zoomed). Footers read "CCS HIGH SCHOOL 2027
+-2028 | Course Description Guide", except the Portrait of a Graduate page and the back cover,
+which still say 2026-2027 (reused pages).
+
+**Graduation requirements (pages 3 and the PDF):** 27 credits: Biblical Studies 4, English 4,
+Mathematics 4, Science 3 or 4, Social Studies 3 or 4, World Language 2 ("at least 2 credits of
+the same world language"), Electives 4, Arts 1, Health & PE 1; "Students must take a fourth
+credit of either Science or Social Studies." Other: "Mission Trip (local, stateside or abroad)",
+"Impact Week (each year that you attend CCS)", "20 service hours (per year that you attend CCS)",
+"Competency score per NC state requirement". Unchanged from 2026–27.
+
+**Course list, one entry per level, counted the consistency5 way** (a grid name with level
+bullets counts as Standard plus those levels; Pathways bullets count):
+
+| department | entries | courses (P = Pathways, S = Standard, H = Honors) |
+|---|---|---|
+| Bible | 4 | Biblical Foundations · Apologetics · Introduction to Worldviews · Understanding the Culture |
+| English | 14 | Genres and Themes (P,S,H) · American Literature (P,S,H) · British Literature (P,S,H) · World Literature (P,S,H) · AP Language & Composition · AP Literature & Composition |
+| Mathematics | 15 | Math 1 (P,S) · Math 2 (P,S,H) · Math 3 (P,S,H) · Math 4 (P,S) · Probability & Statistics (S,H) · AP Precalculus · AP Calculus AB · AP Statistics |
+| Science | 13 | Biology (S,H) · Chemistry (S,H) · Forensics · Human Anatomy & Physiology (S,H) · Conceptual Physics · Honors Physics · Intro to Engineering · Honors Engineering II · AP Biology · AP Environmental Science |
+| Social Studies | 14 | World History (S,H) · AP World History: Modern · US Government & Economics (S,H) · AP US Government & Politics · US History (S,H) · AP US History · Cultural Geography · AP Human Geography · AP Psychology · Personal Finance (S,H) |
+| World Languages | 6 | Spanish I · Spanish II (S,H) · Honors Spanish III · AP Spanish · World Language (Online) |
+| Health & Fitness | 3 | Health and Physical Education · Team Sports and Weight Training (Men) · Team Sports and Athletic Conditioning (Women) |
+| Arts | 12 | Art I · Art II · Honors Art III · Honors Art IV · Arts Appreciation: Wired for Wonder · AP 2-D Art & Design · Symphonic Band · Ignite Praise Band · Theatrical Studies · Honors Acting Studio · Digital Photography I · Yearbook |
+| Electives | 9 | AP Seminar · AP Research · Entrepreneurship and Marketing · Honors Business Capstone · Educational Internship · Public Speaking and Debate · Computer Science & AI · World Missions: History, Culture, and Future Impact · Honors Christian Thought |
+
+**Totals: 90 entries (was 92), 16 AP courses (unchanged), 9 departments (unchanged).** Distinct
+titles: recount in `/implement` by the same rule as the 69 of 2026–27.
+
+**Against the 2026–27 guide:**
+
+- Math: **Geometry (S,H) and Algebra II (P,S,H) are gone.** The sequence is now Math 1 → Math 2 →
+ Math 3 → Math 4. Math 3 is new ("the integrated study of algebraic concepts … polynomial and
+ rational expressions, logarithms and inverse functions, trigonometry, geometry, and
+ statistics"), with Pathways and Honors ("Honors Math 3 … continues the study of Integrated
+ Math 3 topics"). Math 4 is no longer titled "[Algebra III & Trigonometry]". Math 2 now reads
+ "Math 2 builds upon the foundation of Math 1 … It integrates Algebra, Geometry, and
+ Statistics". Net −2.
+- Social Studies: **Honors Personal Finance is new**. Net +1. Personal Finance now sits under
+ Social Studies only (2026–27 also printed it under Business).
+- World Languages: **Honors Spanish IV is gone**. Net −1. The grid marks Honors Spanish III
+ "(Optional)" for juniors; freshmen may take Honors Spanish II after "a written and an oral
+ assessment".
+- Renamed: "Intro to Engineering & Robotics" → **"Intro to Engineering"** ("design and
+ engineering … 3D computer modeling and produce precise 3D printed prototypes"); "Wired for
+ Wonder: A Creative Arts Journey" → **"Arts Appreciation: Wired for Wonder"**; "Business
+ Capstone" → **"Honors Business Capstone"** (it runs the "Cougar Investment Fund"; prerequisite
+ Personal Finance or Entrepreneurship/Marketing).
+- Alternating years: Forensics and Intro to Engineering: "NOTE: This course will be offered
+ alternating years." The grid stars both and italicizes AP US History in the senior column.
+- "Engineering courses can count only as a fourth science." Conceptual Physics, Honors Physics
+ and Intro to Engineering require Math 2; Honors Engineering II requires AP Precalculus ("May
+ be taken concurrently").
+- AP courses: each says "All students are required to take the … exam in May" and "Fee
+ required", except AP 2-D Art & Design (portfolio). AP Seminar and AP Research: "This is an
+ elective course and does not count as an English credit requirement." "Students who complete
+ both AP Seminar and AP Research and meet additional requirements are eligible for the AP
+ Capstone Diploma from the College Board."
+- Placement into Honors or AP "is contingent upon the following criteria: assessment data,
+ grades, level of current course, and teacher recommendation" (each department).
+- Arts notes: Ignite Praise Band "Audition required"; Honors Acting Studio "Audition required",
+ prerequisite Theatrical Studies, with mandatory "Summer Camp Week, Windy Gap, NCTC/SETC
+ Festivals and the Wingate Shakespeare Recitation Competition"; Yearbook "Application
+ Required"; Digital Photography I needs "a Canon Mirrorless or a Canon DSLR camera".
+- World Language (Online): "French, German, Latin, Mandarin, and American Sign Language".
+- **Dual enrollment** (page 22): "Dual Enrollment is a CCS program that allows eligible junior and
+ senior students to enroll in college-level courses while also receiving high school academic
+ credit. CCS achieves this through an agreement with two Christian Universities, Grand Canyon
+ University and Liberty University. This program expands our elective course offerings in areas
+ such as: Digital Art, Business, Christian Studies, Criminal Justice, Education, Medical Field,
+ and Technology." The subject areas are new.
+- Bible, English, Science (other than the rename), Health & Fitness and Arts (other than the
+ rename) are unchanged.
+
+**Profile cross-check:** the 2026–27 High School Profile's course columns still print the
+2026–27 math titles (Math 1, Math 2, Algebra II, Math IV), Spanish I/II and Honors Spanish
+II/III/IV. It predates the 2027–28 guide and does not override it.
+
 
 ---
 
@@ -349,10 +447,13 @@ Carolina history through Reconstruction (Gr 4) → early American history 1400s�
 - https://carmelchristian.org/apps/pages/index.jsp?uREC_ID=487132&type=d&pREC_ID=935888`
 - https://carmelchristian.org/apps/pages/index.jsp?uREC_ID=487133&type=d&pREC_ID=935891
 - https://drive.google.com/file/d/1WWkiHYPy9PVPCAMgzsNr1yV6TdsovRNE/view
+- https://www.calameo.com/read/0032036193f3204704d93
 - https://www.calameo.com/read/00320361962a97fb5020d`
 - https://www.calameo.com/read/003203619b939a7cb178b
 - https://www.carmelchristian.org/apps/pages/index.jsp?uREC_ID=587932&type=d
 - https://www.carmelchristian.org/apps/pages/index.jsp?uREC_ID=587938&type=d
 - https://www.carmelchristian.org/apps/pages/index.jsp?uREC_ID=587939&type=d&pREC_ID=1133088
+- https://www.carmelchristian.org/apps/pages/index.jsp?uREC_ID=587939&type=d&termREC_ID=&pREC_ID=1133088
 - https://www.carmelchristian.org/ourpages/auto/2024/8/28/37308823/HS_Graduation_Requirements_26_27.pdf
+- https://www.carmelchristian.org/ourpages/auto/2024/8/28/37308823/HS_Graduation_Requirements_27-28.pdf
 - https://www.carmelchristian.org/ourpages/auto/2026/5/11/61488797/2026-2027%20MS%20Electives%20Course%20Guide2.pdf

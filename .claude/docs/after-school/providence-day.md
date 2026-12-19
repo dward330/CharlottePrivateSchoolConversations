@@ -1,5 +1,5 @@
 # Providence Day School — After School
-> Distilled from 7 source document(s) in `source-material/after-school/providence-day/`. Auto-extracted full text, lightly cleaned. Rebuilt 2026-12-03.
+> Distilled from 7 source document(s) in `source-material/after-school/providence-day/`. Auto-extracted full text, lightly cleaned. Rebuilt 2026-12-19.
 **Documents:** Deep Research, Enrichment Classes Fall 2026, Extended Day and Clubhouse Pages 2026-12, Extended Day and Clubhouse, Pricing, Program Overview, Redesign Research 2026
 
 
@@ -522,6 +522,19 @@ brittany.lipman@providenceday.org.
 - The fee sheet is the same Google Doc the earlier Pricing record cites; its figures were
  re-read from a fresh export on 2026-12-03.
 
+### Re-verification 2026-12-07 (plan consistency10, self-scan)
+
+- Fee sheet re-exported today as plain text
+ (<https://docs.google.com/document/d/1_5u6M_MQtSRbLpKPYFjKqSXZB2pAV3McqIaD2TFhJWE/export?format=txt>,
+ HTTP 200). It opens "EXTENDED DAY SCHEDULE AND MONTHLY FEES", "Annual Registration Fee: $80",
+ "Late Fee: $1/minute after 6pm", "No drop-in option. Adjustment Rate: $30/hour (unexpected
+ circumstances)", and the same 40 monthly rates as the table above. It gives no Activity Day
+ fee, no number of billing months and no sibling discount.
+- The Extended Day page itself answered a scripted fetch with HTTP 403 today (Cloudflare), so its
+ Activity Day wording rests on the 2026-12-03 browser read above.
+- Used for the After School verdict's "Fully published prices" line against the same card's
+ unpublished Activity Day fee and billing months (consistency10, PD-Z1).
+
 
 ---
 
@@ -999,6 +1012,7 @@ Providence Day rebuilt its website in late 2026. Every URL below was probed in a
 
 - https://docs.google.com/document/d/1_5u6M_MQtSRbLpKPYFjKqSXZB2pAV3McqIaD2TFhJWE
 - https://docs.google.com/document/d/1_5u6M_MQtSRbLpKPYFjKqSXZB2pAV3McqIaD2TFhJWE/export?format=txt
+- https://docs.google.com/document/d/1_5u6M_MQtSRbLpKPYFjKqSXZB2pAV3McqIaD2TFhJWE/export?format=txt>
 - https://docs.google.com/document/d/1_5u6M_MQtSRbLpKPYFjKqSXZB2pAV3McqIaD2TFhJWE>
 - https://summer.providenceday.org/
 - https://summer.providenceday.org/dates-rates

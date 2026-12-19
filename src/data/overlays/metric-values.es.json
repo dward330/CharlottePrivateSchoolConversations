@@ -59,8 +59,8 @@
       ]
     },
     {
-      "t": "92",
-      "of": "0dfe9bf2",
+      "t": "90",
+      "of": "0bfe98cc",
       "at": [
         "providence-day:[0].values.carmel-christian"
       ]
@@ -130,8 +130,8 @@
       ]
     },
     {
-      "t": "Recuento a partir de la Course Description Guide de high school 2026–27, una entrada por nivel de curso, igual que se cuentan Covenant Day y Hickory Grove. Una materia impartida en los niveles Pathways, Standard y Honors cuenta tres veces, así que las 92 entradas proceden de 69 títulos distintos.",
-      "of": "2f462173",
+      "t": "Recuento a partir de la Course Description Guide de high school 2027–28, una entrada por nivel de curso, igual que se cuentan Covenant Day y Hickory Grove. Una materia impartida en los niveles Pathways, Standard y Honors cuenta tres veces, así que las 90 entradas proceden de 67 títulos distintos.",
+      "of": "30ae512b",
       "at": [
         "providence-day:[0].quals.carmel-christian.text"
       ]
@@ -402,8 +402,8 @@
       ]
     },
     {
-      "t": "1060–1260",
-      "of": "d74e118a",
+      "t": "1050–1340",
+      "of": "41a2ef8e",
       "at": [
         "providence-day:[3].values.carmel-christian"
       ]
@@ -452,21 +452,15 @@
         "providence-day:[3].subs.covenant-day",
         "providence-day:[3].subs.hickory-grove-christian",
         "providence-day:[3].subs.cannon",
+        "providence-day:[3].subs.carmel-christian",
         "providence-day:[3].subs.charlotte-christian",
         "providence-day:[4].subs.providence-day",
         "providence-day:[4].subs.charlotte-latin",
         "providence-day:[4].subs.covenant-day",
         "providence-day:[4].subs.hickory-grove-christian",
         "providence-day:[4].subs.cannon",
+        "providence-day:[4].subs.carmel-christian",
         "providence-day:[4].subs.charlotte-christian"
-      ]
-    },
-    {
-      "t": "(Promoción de 2024)",
-      "of": "20030265",
-      "at": [
-        "providence-day:[3].subs.carmel-christian",
-        "providence-day:[4].subs.carmel-christian"
       ]
     },
     {
@@ -568,8 +562,8 @@
       ]
     },
     {
-      "t": "22–30",
-      "of": "7008eb69",
+      "t": "18–27",
+      "of": "268f390e",
       "at": [
         "providence-day:[4].values.carmel-christian"
       ]
@@ -626,8 +620,8 @@
       ]
     },
     {
-      "t": "Porcentaje de exámenes AP con puntuación de 3 o superior, en el último año declarado. Davidson Day y Hickory Grove Christian no publican una tasa de aprobados por examen. Gaston Day declara un porcentaje de estudiantes, y Carmel Christian, un porcentaje de alumnos de último año, así que esos dos no son directamente comparables con las cifras por examen. El profile de Cannon presenta su cifra como un porcentaje de estudiantes, pero también da un número de exámenes, así que no se sabe con certeza cuál es su base.",
-      "of": "21428b6c",
+      "t": "Porcentaje de exámenes AP con puntuación de 3 o superior, en el último año declarado. Davidson Day y Hickory Grove Christian no publican una tasa de aprobados por examen. Gaston Day y Carmel Christian declaran un porcentaje de estudiantes, así que esos dos no son directamente comparables con las cifras por examen. El profile de Cannon presenta su cifra como un porcentaje de estudiantes, pero también da un número de exámenes, así que no se sabe con certeza cuál es su base.",
+      "of": "db0ad007",
       "at": [
         "providence-day:[5].note"
       ]
@@ -654,6 +648,7 @@
       "at": [
         "providence-day:[5].values.charlotte-country-day",
         "providence-day:[5].values.covenant-day",
+        "providence-day:[5].values.carmel-christian",
         "providence-day:[15].values.cannon",
         "providence-day:[15].values.charlotte-christian"
       ]
@@ -663,13 +658,6 @@
       "of": "decf5375",
       "at": [
         "providence-day:[5].values.charlotte-latin"
-      ]
-    },
-    {
-      "t": "73%",
-      "of": "2dc5384e",
-      "at": [
-        "providence-day:[5].values.carmel-christian"
       ]
     },
     {
@@ -698,19 +686,13 @@
         "providence-day:[5].subs.charlotte-country-day",
         "providence-day:[5].subs.charlotte-latin",
         "providence-day:[5].subs.covenant-day",
+        "providence-day:[5].subs.carmel-christian",
         "providence-day:[5].subs.providence-day",
         "providence-day:[6].subs.charlotte-catholic",
         "providence-day:[6].subs.charlotte-country-day",
         "providence-day:[6].subs.charlotte-latin",
         "providence-day:[6].subs.covenant-day",
         "providence-day:[6].subs.providence-day"
-      ]
-    },
-    {
-      "t": "(2023)",
-      "of": "4c84a959",
-      "at": [
-        "providence-day:[5].subs.carmel-christian"
       ]
     },
     {
@@ -770,8 +752,8 @@
       ]
     },
     {
-      "t": "Porcentaje de alumnos de último año con puntuación de 3 o superior en al menos un examen AP, según el AP School Honor Roll (Platinum). El año no se indica en el artículo del colegio; sus metadatos lo sitúan en los exámenes de 2023.",
-      "of": "9aac7a39",
+      "t": "Porcentaje de los 143 estudiantes que presentaron exámenes AP en mayo de 2026 con puntuación de 3 o superior en al menos uno, según el High School Profile 2026–27 del colegio. Cuenta estudiantes, no exámenes.",
+      "of": "3e6de0fa",
       "at": [
         "providence-day:[5].quals.carmel-christian.text"
       ]
@@ -1007,10 +989,11 @@
       ]
     },
     {
-      "t": "1 / 8",
-      "of": "84166ad1",
+      "t": "6 / 8",
+      "of": "25dfbfd4",
       "at": [
-        "providence-day:[7].values.carmel-christian"
+        "providence-day:[7].values.carmel-christian",
+        "providence-day:[18].subs.covenant-day"
       ]
     },
     {
@@ -1091,8 +1074,8 @@
       ]
     },
     {
-      "t": "Una de las ocho universidades de la Ivy League (Princeton) aparece en la lista de admisiones acumulada del colegio.",
-      "of": "53a03d4c",
+      "t": "Seis de las ocho universidades de la Ivy League (Brown, Cornell, Dartmouth, Penn, Princeton y Yale) aparecen en las listas de admisiones del colegio: su página de College Acceptances y su profile 2026–27.",
+      "of": "8c3e1843",
       "at": [
         "providence-day:[7].quals.carmel-christian.text"
       ]
@@ -1162,16 +1145,10 @@
       ]
     },
     {
-      "t": "2 / 17",
-      "of": "b8bce4dc",
-      "at": [
-        "providence-day:[8].values.carmel-christian"
-      ]
-    },
-    {
       "t": "8 / 17",
       "of": "50395612",
       "at": [
+        "providence-day:[8].values.carmel-christian",
         "providence-day:[8].values.davidson-day"
       ]
     },
@@ -1253,8 +1230,8 @@
       ]
     },
     {
-      "t": "Dos de los diecisiete centros “Ivy Plus” (Princeton, Duke) aparecen en la lista de admisiones.",
-      "of": "c8904fbe",
+      "t": "Ocho de los diecisiete centros “Ivy Plus” (seis de la Ivy League, Duke y Johns Hopkins) aparecen en las listas de admisiones.",
+      "of": "ab24058d",
       "at": [
         "providence-day:[8].quals.carmel-christian.text"
       ]
@@ -1318,8 +1295,8 @@
       ]
     },
     {
-      "t": "30 / 75",
-      "of": "afc0b7e9",
+      "t": "39 / 75",
+      "of": "6b82e66c",
       "at": [
         "providence-day:[9].values.carmel-christian"
       ]
@@ -1409,8 +1386,8 @@
       ]
     },
     {
-      "t": "Recuento de las Top-75 universidades nacionales de US News que figuran en la lista de admisiones acumulada del colegio, que no indica ningún periodo. Varias instituciones se sitúan cerca del corte de la clasificación del año en curso.",
-      "of": "82974820",
+      "t": "Recuento de las Top-75 universidades nacionales de US News que figuran en las listas de admisiones del colegio (su página de College Acceptances y su profile 2026–27), que no indican ningún periodo. Varias instituciones se sitúan cerca del corte de la clasificación del año en curso.",
+      "of": "ced2e46c",
       "at": [
         "providence-day:[9].quals.carmel-christian.text"
       ]
@@ -1479,8 +1456,8 @@
       ]
     },
     {
-      "t": "11 / 75",
-      "of": "e8902c96",
+      "t": "12 / 75",
+      "of": "a33c520d",
       "at": [
         "providence-day:[10].values.carmel-christian"
       ]
@@ -1577,8 +1554,8 @@
       ]
     },
     {
-      "t": "Top-75 liberal arts colleges de US News que figuran en la lista de admisiones acumulada; un par se sitúan cerca del corte de la clasificación.",
-      "of": "1aaa66bf",
+      "t": "Top-75 liberal arts colleges de US News que figuran en las listas de admisiones; un par se sitúan cerca del corte de la clasificación.",
+      "of": "7324424b",
       "at": [
         "providence-day:[10].quals.carmel-christian.text"
       ]
@@ -1642,8 +1619,8 @@
       ]
     },
     {
-      "t": "44 / 68",
-      "of": "4e85d04e",
+      "t": "45 / 68",
+      "of": "e9ecd167",
       "at": [
         "providence-day:[11].values.carmel-christian"
       ]
@@ -1733,8 +1710,8 @@
       ]
     },
     {
-      "t": "Miembros de la Power Four (de 68, incluida Notre Dame) que figuran en la lista de admisiones acumulada. La lista no indica ningún periodo y no señala ninguna matriculación.",
-      "of": "2f109512",
+      "t": "Miembros de la Power Four (de 68, incluida Notre Dame) que figuran en las listas de admisiones. Ninguna de las dos listas indica un periodo ni señala dónde se matricularon los estudiantes.",
+      "of": "4d14619e",
       "at": [
         "providence-day:[11].quals.carmel-christian.text"
       ]
@@ -1791,8 +1768,8 @@
       ]
     },
     {
-      "t": "8 / 107",
-      "of": "6f35d04c",
+      "t": "9 / 107",
+      "of": "e8f64137",
       "at": [
         "providence-day:[12].values.carmel-christian"
       ]
@@ -1883,8 +1860,8 @@
       ]
     },
     {
-      "t": "Historically Black colleges and universities que figuran en la lista de admisiones.",
-      "of": "c7e59bc6",
+      "t": "Historically Black colleges and universities que figuran en las listas de admisiones.",
+      "of": "181d3a39",
       "at": [
         "providence-day:[12].quals.carmel-christian.text"
       ]
@@ -2569,13 +2546,6 @@
       "at": [
         "providence-day:[18].subs.charlotte-country-day",
         "providence-day:[18].subs.charlotte-latin"
-      ]
-    },
-    {
-      "t": "6 / 8",
-      "of": "25dfbfd4",
-      "at": [
-        "providence-day:[18].subs.covenant-day"
       ]
     },
     {
@@ -4537,8 +4507,8 @@
       ]
     },
     {
-      "t": "La página de artes nombra tres conjuntos de high school: Symphonic Band, Choir e Ignite Band. La Course Description Guide 2026–27 incluye las dos bandas, pero ningún coro.",
-      "of": "e1e533be",
+      "t": "La página de artes nombra tres conjuntos de high school: Symphonic Band, Choir e Ignite Band. La Course Description Guide 2027–28 incluye las dos bandas, pero ningún coro.",
+      "of": "42401cd6",
       "at": [
         "providence-day:[32].quals.carmel-christian.text"
       ]
