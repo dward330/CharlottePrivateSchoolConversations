@@ -20,6 +20,8 @@
  *     fails until its sixteen cells exist;
  *   - no cell is null, and every cell has a `quals` tooltip;
  *   - `group`: none for rows 1–3, then GROUPS in order, each contiguous;
+ *   - ADM (plan `lsentrance`) is on every school's Entrance testing row and on no
+ *     other row, therapy item or testing entry;
  *   - CODE LINK: for rows 4–16, the cell equals the vocabulary word (VOCAB) for
  *     the code of the `services` row it restates (SERVICE, with Hickory Grove's
  *     own service names). A missing linked row is a finding;
@@ -77,6 +79,7 @@ const VOCAB = {
   REQUIRED: 'Family provides',
   NS: NOT_STATED,
   EXCLUDED: 'Not offered',
+  ADM: 'Part of admissions',
 }
 
 // Row → the `services` row name it restates. A school listed in OWN_NAMES
@@ -142,6 +145,18 @@ for (const k of UNGROUPED) expectedGroup[k] = undefined
 for (const [g, keys] of GROUPS) for (const k of keys) expectedGroup[k] = g
 
 const serviceRows = (p) => (p.services?.groups ?? []).flatMap((g) => g.rows)
+
+// ADM ("a step in applying") belongs to the Entrance testing row alone (plan
+// `lsentrance`): no other service, therapy item or testing entry may carry it,
+// and every school's Entrance testing row carries it.
+for (const [s, p] of Object.entries(programs)) {
+  for (const r of serviceRows(p)) {
+    if (r.code === 'ADM' && r.service !== 'Entrance testing') findings.push(`${s}: services row "${r.service}" is coded ADM — ADM is for the Entrance testing row only`)
+    if (r.service === 'Entrance testing' && r.code !== 'ADM') findings.push(`${s}: the Entrance testing row is coded ${r.code} — it must be ADM (a step in applying)`)
+  }
+  for (const i of p.therapy?.items ?? []) if (i.code === 'ADM') findings.push(`${s}: therapy item "${i.name ?? i.title ?? '?'}" is coded ADM — ADM is for the Entrance testing row only`)
+  for (const e of p.testing?.entries ?? []) if (e.code === 'ADM') findings.push(`${s}: testing entry "${e.title ?? e.name ?? '?'}" is coded ADM — ADM is for the Entrance testing row only`)
+}
 const anyFee = (p) =>
   serviceRows(p).some((r) => r.code === 'IH_FEE') ||
   (p.therapy?.items ?? []).some((i) => i.code === 'IH_FEE') ||

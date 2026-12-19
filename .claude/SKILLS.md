@@ -7,7 +7,7 @@
 > materially changed gets recorded here **in the same PR that changes it** — see
 > [Maintaining this index](#maintaining) at the bottom.
 
-**21 active** · 0 retired · Last updated **2026-12-18**
+**21 active** · 0 retired · Last updated **2026-12-19**
 
 ---
 
@@ -545,7 +545,9 @@ the Source URLs file has not verified.
 **Research a school's Learning Support & Student Services from its own live website,
 decide whether it is enough for a healthy section, and hand a GO to `/plan`.**
 
-`.claude/skills/learning-support/SKILL.md` · added 2026-10-21 · updated 2026-12-14 (the
+`.claude/skills/learning-support/SKILL.md` · added 2026-10-21 · updated 2026-12-19 (the
+research brief says the Services "Entrance testing" row is always coded `ADM`, the
+ADMISSIONS chip, plan `lsentrance`) · 2026-12-14 (the
 deep-research prompt and PDF are retired: the skill researches the school's live site
 itself in two passes, and only live pages count toward the go/no-go; user, 2026-12-14) ·
 supporting file: `research-brief.md` (the two research passes and their record format;

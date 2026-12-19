@@ -44,8 +44,11 @@ export type LearningStat = { value: string; label: string; note?: string }
  *  REQUIRED  something the family must supply (documentation)
  *  NS        not found on the school's pages — NOT the same as not offered
  *  EXCLUDED  the school says it does not provide this; never rendered in 1b
+ *  ADM       a step in applying to the school, not a learning-support service. Used on
+ *            the Services "Entrance testing" row only, for every school (plan `lsentrance`):
+ *            no school's pages say its own staff give the test at no extra cost
  */
-export type LearningCode = 'IH' | 'IH_FEE' | 'RF' | 'REQUIRED' | 'NS' | 'EXCLUDED'
+export type LearningCode = 'IH' | 'IH_FEE' | 'RF' | 'REQUIRED' | 'NS' | 'EXCLUDED' | 'ADM'
 
 /** The need filter's values. Labels are chrome (`learning.need.<id>`). */
 export const LEARNING_NEEDS = ['read', 'attn', 'math', 'speech', 'motor', 'social', 'gifted'] as const

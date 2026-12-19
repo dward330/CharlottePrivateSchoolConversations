@@ -153,7 +153,7 @@
     "startsAtGrade9": "Empieza en grado 9",
     "startsAtGrade9Tip": "{{school}} empieza en el grado 9, así que esta fila no se aplica.",
     "footnoteDivisions": "“Termina en grado 8” y “Empieza en grado 9” marcan una fila que no se aplica a los grados de una escuela.",
-    "lsKeyCodes": "<b>Incluido</b>: de la escuela, incluido en la matrícula · <b>Costo adicional</b>: de la escuela, con costo además de la matrícula (los montos están en la página de cada escuela) · <b>Derivación externa</b>: la escuela remite a las familias a otro lugar · <b>La familia lo aporta</b>: la familia lo proporciona · <gap>No indicado</gap>: no aparece en las páginas públicas de la escuela, lo que no significa que no se ofrezca.",
+    "lsKeyCodes": "<b>Incluido</b>: de la escuela, incluido en la matrícula · <b>Costo adicional</b>: de la escuela, con costo además de la matrícula (los montos están en la página de cada escuela) · <b>Derivación externa</b>: la escuela remite a las familias a otro lugar · <b>La familia lo aporta</b>: la familia lo proporciona · <b>Parte de la admisión</b>: un paso de la solicitud, no un servicio de apoyo · <gap>No indicado</gap>: no aparece en las páginas públicas de la escuela, lo que no significa que no se ofrezca.",
     "lsKeyTint": "En las filas que mezclan <b>Incluido</b> y <b>Costo adicional</b>, el sombreado marca las escuelas donde el servicio viene con la matrícula. Muestra el costo, no la calidad del programa.",
     "groups": {
       "academicSupport": "Apoyo académico",
@@ -916,14 +916,16 @@
       "RF": "DERIVACIÓN",
       "REQUIRED": "REQUERIDO",
       "NS": "NO INDICADO",
-      "EXCLUDED": "EXCLUIDO"
+      "EXCLUDED": "EXCLUIDO",
+      "ADM": "ADMISIONES"
     },
     "legend": {
       "IH": "personal de la escuela",
       "IH_FEE": "de la escuela, con costo además de la matrícula",
       "RF": "solo derivación",
       "REQUIRED": "la familia lo aporta",
-      "NS": "no aparece en el sitio de la escuela, lo que no significa que no se ofrezca"
+      "NS": "no aparece en el sitio de la escuela, lo que no significa que no se ofrezca",
+      "ADM": "un paso para solicitar la admisión en la escuela, no un servicio de apoyo al aprendizaje"
     },
     "tally": "{{published}} publicados · {{notStated}} no indicados",
     "relatedServicesNote": "En la ley de educación especial ([[idea|IDEA]]), la terapia del habla, la terapia ocupacional, la fisioterapia y la consejería se llaman “servicios relacionados”.",

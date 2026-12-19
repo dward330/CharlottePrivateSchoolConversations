@@ -239,7 +239,7 @@ export const cannon: LearningSupportProgram = {
           },
           {
             service: 'Entrance testing',
-            code: 'IH',
+            code: 'ADM',
             detail: 'The admissions checklist “may include” an Entrance Evaluation and a Readiness Evaluation.',
             needs: [],
           },

@@ -269,7 +269,7 @@ export const charlotteCatholic: LearningSupportProgram = {
           },
           {
             service: 'Entrance testing',
-            code: 'IH',
+            code: 'ADM',
             detail: 'Course placement for 9th graders uses High School Placement Test results, with middle school grades and records.',
             needs: [],
           },
