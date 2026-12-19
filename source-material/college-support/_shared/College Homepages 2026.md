@@ -720,10 +720,12 @@
 | The University of Tennessee, Knoxville | https://www.utk.edu | 200 |
 | The University of Tennessee-Knoxville | https://www.utk.edu | 200 |
 | The University of Texas | https://www.utexas.edu | 200 |
+| The University of Texas at Austin | https://www.utexas.edu | 200, title "The University of Texas at Austin" (2026-12-19, plan carmelrefresh) |
 | The University of Texas at Dallas | https://www.utdallas.edu | 200 |
 | The University of Virginia's College at Wise | https://www.uvawise.edu | 200 OK; Wise, VA branch campus with its own distinct site |
 | The University of the South | https://www.sewanee.edu | 200 via redirect to new.sewanee.edu |
 | Thomas Jefferson University | https://www.jefferson.edu | 200 |
+| Toccoa Falls College | https://utf.edu | 200 in Chrome, 2026-12-19: tfc.edu redirects to utf.edu, "University of Toccoa Falls" (the college's new name), North Georgia. Scripted fetches get a Cloudflare challenge (403). Added for Carmel Christian, plan carmelrefresh |
 | Tougaloo College | https://www.tougaloo.edu | 200 |
 | Towson University | https://www.towson.edu | 200 |
 | Transylvania University | https://www.transy.edu | 200 |
@@ -978,6 +980,7 @@
 | University of Wisconsin | https://www.wisc.edu | 200 (flagship UW-Madison; "University of Wisconsin" with no campus commonly refers to Madison) |
 | University of Wisconsin (Madison) | https://www.wisc.edu | 200 |
 | University of Wisconsin (Superior) | https://uwsuper.edu | 200 via redirect from www.uwsuper.edu |
+| University of Wisconsin - La Crosse | https://www.uwlax.edu | 200, title "University of Wisconsin-La Crosse" (2026-12-19, plan carmelrefresh) |
 | University of Wisconsin-Madison | https://www.wisc.edu | 200 |
 | University of Wyoming | https://www.uwyo.edu | 200 |
 | University of York | https://www.york.ac.uk | 200 |

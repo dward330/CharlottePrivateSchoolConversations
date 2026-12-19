@@ -29,6 +29,9 @@ export const carmelChristian: SportsProgram = {
       'Boys’ basketball, boys’ and girls’ soccer, girls’ volleyball and baseball carry a JV and Middle School ladder. There is no football, lacrosse or track on the current offered list.',
     stats: [
       { value: '9', label: 'distinct varsity sports' },
+      // 29 = the level entries in `seasons` below (co-ed cross country and swimming count once per level).
+      // The 2026-27 High School Profile says "30 MS, JV, and Varsity athletic teams"; its basis is not
+      // stated, and the live team list could not be re-read on 2026-12-19 (plan carmelrefresh), so 29 stays.
       { value: '29', label: 'teams across V · JV · MS' },
       { value: '4A', label: 'NCISAA (was 3A through ~2019)' },
       { value: 'Cougars', label: 'Matthews, NC' },
@@ -103,7 +106,7 @@ export const carmelChristian: SportsProgram = {
   /* ----------------------------------------------------------- 1c record -- */
   record: {
     headline:
-      'Four recent NCISAA titles — two in boys basketball (2019 3A, 2022 4A), one in boys soccer (2020 4A) and one in boys tennis (2025 4A) — behind a string of deep finals runs.',
+      'Five recent NCISAA titles — two in boys basketball (2019 3A, 2022 4A), one in boys soccer (2020 4A) and two in boys tennis (2019 Division II, 2025 4A) — behind a string of deep finals runs.',
     subhead:
       '"State" = NCISAA (the private-school association); Carmel does not compete in the public-school NCHSAA.',
     matrixTitle: 'State-title matrix, 2019–26',
@@ -119,7 +122,7 @@ export const carmelChristian: SportsProgram = {
           { result: 'STATE', record: '26–3' },
           { result: 'RUNNER-UP', record: '28–4' },
         ],
-        note: 'Back-to-back 3A in 2018 & 2019; 4A champion 2022; runner-up 2021, 2023 & 2025',
+        note: '2A champion 2018 and 3A champion 2019; 4A champion 2022; runner-up 2021, 2023 & 2025',
       },
       {
         program: 'Boys Soccer',
@@ -142,11 +145,11 @@ export const carmelChristian: SportsProgram = {
       {
         program: 'Boys Tennis',
         cells: [
-          { result: 'NONE' },
+          { result: 'STATE', record: '17–2' },
           { result: 'NONE' },
           { result: 'STATE', record: '17–0' },
         ],
-        note: '4A champion 2025, beating Charlotte Latin 5–1 in the final',
+        note: 'Division II champion 2019, beating Cape Fear Academy 5–1 (the middle of three divisions that year); 4A champion 2025, beating Charlotte Latin 5–1 in the final',
       },
     ],
     didNotWin:
@@ -197,9 +200,11 @@ export const carmelChristian: SportsProgram = {
         label: 'HighSchoolOT — 2026 girls soccer 4A final (0–2 to Providence Day)',
         url: 'https://www.highschoolot.com/story/providence-day-shuts-out-carmel-christian-for-third-straight-ncisaa-4a-girls-soccer-championship/22359052/',
       },
+      { label: 'NCISAA boys basketball bracket, 2017–18 (2A)', url: `${ARCHIVE}13&years=2017-2018` },
       { label: 'NCISAA boys basketball bracket, 2018–19', url: `${ARCHIVE}13&years=2018-2019` },
       { label: 'NCISAA boys basketball bracket, 2020–21', url: `${ARCHIVE}13&years=2020-2021` },
       { label: 'NCISAA boys basketball bracket, 2024–25', url: `${ARCHIVE}13&years=2024-2025` },
+      { label: 'NCISAA boys tennis bracket, 2018–19 (Division II)', url: `${ARCHIVE}16&years=2018-2019` },
       { label: 'NCISAA boys tennis bracket, 2024–25', url: `${ARCHIVE}16&years=2024-2025` },
       { label: 'NCISAA girls soccer bracket, 2025–26', url: `${ARCHIVE}17&years=2025-2026` },
       { label: 'MaxPreps — Carmel Christian boys basketball, 2025–26', url: 'https://www.maxpreps.com/nc/matthews/carmel-christian-cougars/basketball/25-26/schedule/' },

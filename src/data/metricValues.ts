@@ -238,7 +238,7 @@ export const VALUE_METRICS: ValueMetric[] = [
       'charlotte-country-day': '117', // line-by-line count of the Total Index of Courses by Department (p.8), re-read 2026-11-20; 119 had counted two sub-headings
       'charlotte-latin': '122', // 136 live posts on the Upper School course-offerings page minus 14 department intros (re-counted 2026-11-20)
       'covenant-day': '89', // level-qualified entries: 86 on the 9 /academics/high-school tiles + 3 only in the Aug 2026 profile (plan consistency4, COV-T4)
-      'carmel-christian': '92', // the 2026-27 HS Course Description Guide, 9 depts, one entry per level = 92 rows; 69 distinct titles, 16 AP (plan consistency5, 5b)
+      'carmel-christian': '90', // the 2027-28 HS Course Description Guide, 9 depts, one entry per level = 90 rows; 67 distinct titles, 16 AP (plan carmelrefresh)
       'davidson-day': '86', // 86 catalog courses (recounted 2026-11-20, plan consistency DD-2); 66 on the 2026-27 offerings grid
       'hickory-grove-christian': '112', // real courses in the 2026-2027 Course Selection Catalog; 117 distinct title strings, 5 of them spelling variants
       'gaston-day': '46', // counted from the Academic Profile 2025-2026 curriculum table — the school publishes no separate course catalog
@@ -268,7 +268,7 @@ export const VALUE_METRICS: ValueMetric[] = [
       },
       'carmel-christian': {
         kind: 'scope',
-        text: 'Counted from the 2026–27 high school Course Description Guide, one entry per course level, as Covenant Day and Hickory Grove are counted. A subject taught at Pathways, Standard and Honors counts three times, so the 92 entries come from 69 distinct titles.',
+        text: 'Counted from the 2027–28 high school Course Description Guide, one entry per course level, as Covenant Day and Hickory Grove are counted. A subject taught at Pathways, Standard and Honors counts three times, so the 90 entries come from 67 distinct titles.',
       },
       'hickory-grove-christian': {
         kind: 'scope',
@@ -293,7 +293,7 @@ export const VALUE_METRICS: ValueMetric[] = [
       'charlotte-country-day': '23 AP + 18 IB', // plus the IB core (Theory of Knowledge, Extended Essay, CAS)
       'charlotte-latin': '24 AP subjects', // the 2026–27 Upper School Profile; the course-offerings page lists 23 AP courses
       'covenant-day': '17 AP', // AP-tagged courses on the /academics/high-school department tiles; the 2026-27 Profile matrix listed 15
-      'carmel-christian': '16 AP', // 16 AP courses in the 2026-27 guide, and the landing page says 16 (the older profile said 15)
+      'carmel-christian': '16 AP', // 16 AP courses in the 2027-28 guide, the landing page and the 2026-27 profile all say 16
       'davidson-day': '26 AP', // the catalog's explicit AP list (p.11)
       'hickory-grove-christian': '17 AP', // the 2026-2027 catalog's Advanced Placement section, counted title by title
       'gaston-day': '10 AP', // counted from the profile's own course table; PSR says 9 and omits Chemistry, which the profile marks (H)(AP)
@@ -383,7 +383,7 @@ export const VALUE_METRICS: ValueMetric[] = [
       'covenant-day': '1263',
       'hickory-grove-christian': '1090',
       cannon: '1290–1410',
-      'carmel-christian': '1060–1260',
+      'carmel-christian': '1050–1340',
       'charlotte-catholic': '1070–1320',
       'charlotte-christian': '1120–1320',
       'charlotte-country-day': '1170–1400',
@@ -396,7 +396,7 @@ export const VALUE_METRICS: ValueMetric[] = [
       'covenant-day': '(Class of 2026)',
       'hickory-grove-christian': '(Class of 2026)',
       cannon: '(Class of 2026)',
-      'carmel-christian': '(Class of 2024)',
+      'carmel-christian': '(Class of 2026)',
       'charlotte-catholic': '(Class of 2027)',
       'charlotte-christian': '(Class of 2026)',
       'charlotte-country-day': '(Class of 2027)',
@@ -409,7 +409,7 @@ export const VALUE_METRICS: ValueMetric[] = [
       'covenant-day': { median: null, mean: '1263', mid50: null },
       'hickory-grove-christian': { median: '1090', mean: '1066', mid50: null },
       cannon: { median: null, mean: null, mid50: '1290–1410' },
-      'carmel-christian': { median: null, mean: null, mid50: '1060–1260' },
+      'carmel-christian': { median: null, mean: null, mid50: '1050–1340' },
       'charlotte-catholic': { median: null, mean: null, mid50: '1070–1320' },
       'charlotte-christian': { median: null, mean: null, mid50: '1120–1320' },
       'charlotte-country-day': { median: null, mean: null, mid50: '1170–1400' },
@@ -444,7 +444,7 @@ export const VALUE_METRICS: ValueMetric[] = [
       'covenant-day': '26',
       'hickory-grove-christian': '20.5',
       cannon: '25–31',
-      'carmel-christian': '22–30',
+      'carmel-christian': '18–27',
       'charlotte-catholic': '20–27',
       'charlotte-christian': '21–29',
       'charlotte-country-day': '26–31',
@@ -457,7 +457,7 @@ export const VALUE_METRICS: ValueMetric[] = [
       'covenant-day': '(Class of 2026)',
       'hickory-grove-christian': '(Class of 2026)',
       cannon: '(Class of 2026)',
-      'carmel-christian': '(Class of 2024)',
+      'carmel-christian': '(Class of 2026)',
       'charlotte-catholic': '(Class of 2027)',
       'charlotte-christian': '(Class of 2026)',
       'charlotte-country-day': '(Class of 2027)',
@@ -470,7 +470,7 @@ export const VALUE_METRICS: ValueMetric[] = [
       'covenant-day': { median: null, mean: '26', mid50: null },
       'hickory-grove-christian': { median: null, mean: '20.5', mid50: null },
       cannon: { median: null, mean: null, mid50: '25–31' },
-      'carmel-christian': { median: null, mean: null, mid50: '22–30' },
+      'carmel-christian': { median: null, mean: null, mid50: '18–27' },
       'charlotte-catholic': { median: null, mean: null, mid50: '20–27' },
       'charlotte-christian': { median: null, mean: null, mid50: '21–29' },
       'charlotte-country-day': { median: null, mean: null, mid50: '26–31' },
@@ -492,7 +492,7 @@ export const VALUE_METRICS: ValueMetric[] = [
     topic: 'college-support',
     key: 'ap-performance',
     label: 'AP scoring 3+',
-    note: 'Share of AP exams scoring 3 or higher, most recent reported year. Davidson Day & Hickory Grove Christian do not publish a per-exam pass rate. Gaston Day reports a share of students and Carmel Christian a share of seniors, so those two do not compare directly with the per-exam figures. Cannon’s profile labels its figure a share of students but also gives an exam count, so its basis is not certain.',
+    note: 'Share of AP exams scoring 3 or higher, most recent reported year. Davidson Day & Hickory Grove Christian do not publish a per-exam pass rate. Gaston Day and Carmel Christian report a share of students, so those two do not compare directly with the per-exam figures. Cannon’s profile labels its figure a share of students but also gives an exam count, so its basis is not certain.',
     values: {
       cannon: '90%', // 90.16% labelled "Students with Scores 3+", May 2026 (446 exams, 195 students); whether it counts students or exams is not stated
       'charlotte-christian': '94%', // 2026: 94% of 435 exams (2026–27 profile; no pass count printed)
@@ -500,7 +500,7 @@ export const VALUE_METRICS: ValueMetric[] = [
       'charlotte-country-day': '96%', // 2026 overall 96%, 589 exams (CCD - College Support - School Profile 2026-2027.md)
       'charlotte-latin': '92%', // 2026: 766 of 833 exams (91.96%), 308 students, mean 4.10
       'covenant-day': '96%', // 2026: 96% of 401 exams scored 3+; 5-yr series 84/93/92/96/96
-      'carmel-christian': '73%', // seniors scoring 3+ on ≥1 AP exam; Platinum AP Honor Roll (2023, to verify)
+      'carmel-christian': '96%', // May 2026: 96% of 143 AP students scored 3+ on at least one exam (2026-27 profile; plan carmelrefresh)
       'davidson-day': null, // pass rate not published
       'hickory-grove-christian': null, // only overlapping "students who earned a 3/4/5 on ≥1 exam" published — no per-exam pass rate
       'gaston-day': '95%', // % of AP students scoring 3+, 2025; all AP students are required to sit the exam. Five-year series: 72/76/86/89/95
@@ -515,7 +515,7 @@ export const VALUE_METRICS: ValueMetric[] = [
       'charlotte-country-day': '(2026)',
       'charlotte-latin': '(2026)',
       'covenant-day': '(2026)',
-      'carmel-christian': '(2023)',
+      'carmel-christian': '(2026)',
       'gaston-day': '(2025)',
       'providence-day': '(2026)',
     },
@@ -533,7 +533,7 @@ export const VALUE_METRICS: ValueMetric[] = [
       'providence-day': { kind: 'scope', text: '93% of AP exams scored 3 or higher in May 2026, across 1,282 exams. A score of 3+ is the level most colleges treat as a passing result.' },
       'carmel-christian': {
         kind: 'scope',
-        text: 'Share of seniors scoring 3 or higher on at least one AP exam, from the AP School Honor Roll (Platinum). The year is not stated on the school’s article; its metadata places it at the 2023 exams.',
+        text: 'Share of the 143 students who took AP exams in May 2026 who scored 3 or higher on at least one, from the school’s 2026–27 High School Profile. It counts students, not exams.',
       },
     },
   },
@@ -549,7 +549,7 @@ export const VALUE_METRICS: ValueMetric[] = [
       'charlotte-country-day': '87%', // 2026 overall 4-or-5, 589 exams (CCD - College Support - School Profile 2026-2027.md)
       'charlotte-latin': '75%', // COUNTED from the profile's per-subject table: (366+259)/833 = 75.03% (School Profile 2026-2027.md)
       'covenant-day': '78%', // 2026: "78% were a 4 or 5", 401 exams (Covenant Day School - College Support - Academic Case.md)
-      'carmel-christian': null, // only seniors with at least one 3+
+      'carmel-christian': null, // only the share of students with at least one 3+ is published
       'davidson-day': null, // "% of exams scoring 4 or 5: NOT PUBLISHED"
       'hickory-grove-christian': null, // only overlapping student counts (14 earned a 5, 38 a 4 on ≥1 exam) — no per-exam rate
       'gaston-day': null, // only "% of AP students scoring 3+"
@@ -587,7 +587,7 @@ export const VALUE_METRICS: ValueMetric[] = [
       'charlotte-country-day': '8 / 8', // buckets, collegeSupportPrograms/charlotte-country-day.ts
       'charlotte-latin': '7 / 8', // buckets, collegeSupportPrograms/charlotte-latin.ts
       'covenant-day': '2 / 8', // Dartmouth, Penn — both bold (matriculated) on the 2023-2026 list
-      'carmel-christian': '1 / 8', // Princeton only
+      'carmel-christian': '6 / 8', // Brown, Cornell, Dartmouth, Penn, Princeton, Yale — acceptance page + 2026-27 profile, merged (plan carmelrefresh)
       'davidson-day': '3 / 8', // buckets, collegeSupportPrograms/davidson-day.ts
       'hickory-grove-christian': '0 / 8', // no Ivy on the 2023 + 2025–2026 lists
       'gaston-day': '2 / 8', // Yale, Dartmouth — 2019-2025 acceptance list
@@ -612,7 +612,7 @@ export const VALUE_METRICS: ValueMetric[] = [
       'providence-day': { kind: 'scope', text: '8 of the 8 Ivy League universities appear on Providence Day’s published acceptance list, matched against the 2027 U.S. News tables — not a figure the school reports itself.' },
       'carmel-christian': {
         kind: 'scope',
-        text: 'One of the eight Ivy League universities (Princeton) appears on the school’s cumulative acceptance list.',
+        text: 'Six of the eight Ivy League universities (Brown, Cornell, Dartmouth, Penn, Princeton and Yale) appear on the school’s acceptance lists: its College Acceptances page and its 2026–27 profile.',
       },
       'hickory-grove-christian': {
         kind: 'scope',
@@ -637,7 +637,7 @@ export const VALUE_METRICS: ValueMetric[] = [
       'charlotte-country-day': '17 / 17', // buckets, collegeSupportPrograms/charlotte-country-day.ts
       'charlotte-latin': '14 / 17', // buckets, collegeSupportPrograms/charlotte-latin.ts
       'covenant-day': '3 / 17', // Dartmouth, Penn + Duke, all bold (matriculated)
-      'carmel-christian': '2 / 17', // Princeton, Duke
+      'carmel-christian': '8 / 17', // the six Ivies plus Duke and Johns Hopkins
       'davidson-day': '8 / 17', // buckets, collegeSupportPrograms/davidson-day.ts
       'hickory-grove-christian': '0 / 17', // no Ivy Plus on the 2023 + 2025–2026 lists
       'gaston-day': '6 / 17', // adds Stanford, Duke, Johns Hopkins, Georgetown
@@ -662,7 +662,7 @@ export const VALUE_METRICS: ValueMetric[] = [
       'providence-day': { kind: 'scope', text: '17 of the 17 “Ivy Plus” institutions appear on Providence Day’s published acceptance list, matched against the 2027 U.S. News tables — not a figure the school reports itself.' },
       'carmel-christian': {
         kind: 'scope',
-        text: 'Two of the seventeen “Ivy Plus” schools (Princeton, Duke) appear on the acceptance list.',
+        text: 'Eight of the seventeen “Ivy Plus” schools (six Ivies, Duke and Johns Hopkins) appear on the acceptance lists.',
       },
       'hickory-grove-christian': {
         kind: 'scope',
@@ -687,7 +687,7 @@ export const VALUE_METRICS: ValueMetric[] = [
       'charlotte-country-day': '75 / 75', // buckets, collegeSupportPrograms/charlotte-country-day.ts
       'charlotte-latin': '73 / 75', // buckets, collegeSupportPrograms/charlotte-latin.ts
       'covenant-day': '36 / 75', // worked classification in the Redesign Research 2026 dossier
-      'carmel-christian': '30 / 75', // counted from the cats list in collegeSupportPrograms/carmel-christian.ts; the dossier's "~25-29" was a pre-ingest estimate
+      'carmel-christian': '39 / 75', // counted from the cats list in collegeSupportPrograms/carmel-christian.ts (acceptance page + 2026-27 profile, merged; plan carmelrefresh)
       'davidson-day': '53 / 75', // buckets, collegeSupportPrograms/davidson-day.ts
       'hickory-grove-christian': '27 / 75', // buckets, collegeSupportPrograms/hickory-grove-christian.ts (2023 + 2025–2026 lists)
       'gaston-day': '59 / 75', // scored against the 2027 US News National Universities table, 2019-2025 list
@@ -712,7 +712,7 @@ export const VALUE_METRICS: ValueMetric[] = [
       'providence-day': { kind: 'scope', text: '75 of the top 75 National Universities appear on Providence Day’s published acceptance list, matched against the 2027 U.S. News tables — not a figure the school reports itself.' },
       'carmel-christian': {
         kind: 'minimum',
-        text: 'A count of US News Top-75 National Universities named on the school’s cumulative acceptance list, which states no year window. Several schools sit near the current-year ranking cut.',
+        text: 'A count of US News Top-75 National Universities named on the school’s acceptance lists (its College Acceptances page and its 2026–27 profile), which state no year window. Several schools sit near the current-year ranking cut.',
       },
       'hickory-grove-christian': {
         kind: 'scope',
@@ -737,7 +737,7 @@ export const VALUE_METRICS: ValueMetric[] = [
       'charlotte-country-day': '50 / 75', // buckets, collegeSupportPrograms/charlotte-country-day.ts
       'charlotte-latin': '48 / 75', // buckets, collegeSupportPrograms/charlotte-latin.ts
       'covenant-day': '10 / 75', // USAFA #11 through Bard #72: also Davidson, Furman, Gettysburg, Macalester, Rhodes, Richmond, Sewanee, Wofford
-      'carmel-christian': '11 / 75', // counted from the cats list; the dossier enumerates all ten, so the earlier 7 undercounted
+      'carmel-christian': '12 / 75', // counted from the cats list; Spelman added from the 2026-27 profile (plan carmelrefresh)
       'davidson-day': '31 / 75', // buckets, collegeSupportPrograms/davidson-day.ts
       'hickory-grove-christian': '9 / 75', // buckets, collegeSupportPrograms/hickory-grove-christian.ts (2023 + 2025–2026 lists)
       'gaston-day': '24 / 75', // scored against the 2027 US News National Liberal Arts table, 2019-2025 list
@@ -762,7 +762,7 @@ export const VALUE_METRICS: ValueMetric[] = [
       'providence-day': { kind: 'scope', text: '51 of the top 75 Liberal Arts Colleges appear on Providence Day’s published acceptance list, matched against the 2027 U.S. News tables — not a figure the school reports itself.' },
       'carmel-christian': {
         kind: 'minimum',
-        text: 'US News Top-75 Liberal Arts Colleges named on the cumulative acceptance list; a couple sit near the ranking cut.',
+        text: 'US News Top-75 Liberal Arts Colleges named on the acceptance lists; a couple sit near the ranking cut.',
       },
       'hickory-grove-christian': {
         kind: 'scope',
@@ -787,7 +787,7 @@ export const VALUE_METRICS: ValueMetric[] = [
       'charlotte-country-day': '64 / 68', // buckets, collegeSupportPrograms/charlotte-country-day.ts
       'charlotte-latin': '62 / 68', // buckets, collegeSupportPrograms/charlotte-latin.ts
       'covenant-day': '46 / 68', // ACC 14 · SEC 12 · Big Ten 11 · Big 12 9 (worked in the dossier)
-      'carmel-christian': '44 / 68', // distinct Power Four members in the cats list (45 rows, but Alabama appears twice — bare and as Tuscaloosa — and the list deliberately preserves the school's verbatim duplicates)
+      'carmel-christian': '45 / 68', // distinct Power Four members in the cats list (46 rows; UT Austin added from the 2026-27 profile; but Alabama appears twice — bare and as Tuscaloosa — and the list deliberately preserves the school's verbatim duplicates)
       'davidson-day': '47 / 68', // buckets, collegeSupportPrograms/davidson-day.ts
       'hickory-grove-christian': '28 / 68', // buckets, collegeSupportPrograms/hickory-grove-christian.ts (2023 + 2025–2026 lists; UConn excluded — Big East)
       'gaston-day': '43 / 68', // against the 68-member Power Four roster in _shared/
@@ -812,7 +812,7 @@ export const VALUE_METRICS: ValueMetric[] = [
       'providence-day': { kind: 'scope', text: '66 of the 68 Power Four universities appear on Providence Day’s published acceptance list. The Power Four are the ACC, Big Ten, Big 12 and SEC, plus Notre Dame. Matched against the 2027 U.S. News tables; not a figure the school reports itself.' },
       'carmel-christian': {
         kind: 'scope',
-        text: 'Power Four members (of 68, including Notre Dame) named on the cumulative acceptance list. The list states no year window and marks no matriculations.',
+        text: 'Power Four members (of 68, including Notre Dame) named on the acceptance lists. Neither list states a year window or marks where students enrolled.',
       },
       'hickory-grove-christian': {
         kind: 'scope',
@@ -837,7 +837,7 @@ export const VALUE_METRICS: ValueMetric[] = [
       'charlotte-country-day': '20 / 107', // buckets, collegeSupportPrograms/charlotte-country-day.ts
       'charlotte-latin': '10 / 107', // buckets, collegeSupportPrograms/charlotte-latin.ts
       'covenant-day': '3 / 107', // Fayetteville State, Johnson C. Smith, NC A&T (NC A&T bold/matriculated)
-      'carmel-christian': '8 / 107', // Hampton, Howard, NC A&T, NC Central, Norfolk State, SC State, WSSU, FAMU
+      'carmel-christian': '9 / 107', // Hampton, Howard, NC A&T, NC Central, Norfolk State, SC State, WSSU, FAMU, Spelman (2026-27 profile)
       'davidson-day': '5 / 107', // buckets, collegeSupportPrograms/davidson-day.ts
       'hickory-grove-christian': '23 / 107', // buckets, collegeSupportPrograms/hickory-grove-christian.ts (2023 + 2025–2026 lists)
       'gaston-day': '5 / 107', // Hampton, NC A&T, NC Central, Winston-Salem State, Tougaloo
@@ -862,7 +862,7 @@ export const VALUE_METRICS: ValueMetric[] = [
       'providence-day': { kind: 'scope', text: '15 of the 107 Historically Black Colleges & Universities appear on Providence Day’s published acceptance list, matched against the 2027 U.S. News tables — not a figure the school reports itself.' },
       'carmel-christian': {
         kind: 'scope',
-        text: 'Historically Black colleges and universities named on the acceptance list.',
+        text: 'Historically Black colleges and universities named on the acceptance lists.',
       },
       'hickory-grove-christian': {
         kind: 'scope',
@@ -1761,7 +1761,7 @@ export const VALUE_METRICS: ValueMetric[] = [
       'charlotte-country-day': '8 ensembles', // 8 vocal/instrumental groups
       'charlotte-latin': '3 ensembles', // Band, Orchestra, Concert Choir, each "Grades 5-12" on /the-arts/performing; re-read 2026-11-22 (plan consistency4 LAT-T8)
       'covenant-day': '9 ensembles', // Children's Choir, MS Band/Choir/Worship, Symphonic Band, HS Choir/Worship/A Cappella + gr.5 intro
-      'carmel-christian': '3', // Symphonic Band, Choir, Ignite Band, per the arts page; the 2026-27 guide lists no HS choir (named in the qual)
+      'carmel-christian': '3', // Symphonic Band, Choir, Ignite Band, per the arts page; the 2027-28 guide lists no HS choir (named in the qual)
       'davidson-day': '2 ensembles', // Contemporary Ensemble + the auditioned Theatre Performance Ensemble, 2026-27 catalog (plan consistency4, DD-T5)
       'hickory-grove-christian': '3 ensembles', // HS: Concert Band, Chapel Band, High School Choir (no orchestra); Jazz Band dropped 2026-11-10 — not on the live site or the 2026–27 catalog
       'gaston-day': '3 ensembles', // Upper School: Band, Concert Choir, Vocal Performance Ensemble (the high-school basis; the MS Instrumental Ensemble and Chorus are named in the qual)
@@ -1791,7 +1791,7 @@ export const VALUE_METRICS: ValueMetric[] = [
       },
       'carmel-christian': {
         kind: 'scope',
-        text: 'The arts page names three high school ensembles: Symphonic Band, Choir and Ignite Band. The 2026–27 Course Description Guide lists the two bands, but no choir.',
+        text: 'The arts page names three high school ensembles: Symphonic Band, Choir and Ignite Band. The 2027–28 Course Description Guide lists the two bands, but no choir.',
       },
       'charlotte-country-day': {
         kind: 'scope',

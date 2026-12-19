@@ -6536,14 +6536,15 @@ const CARMEL_CHRISTIAN: CourseOfferings = {
     {
       title: 'High School Courses',
       grades: 'GRADES 9 – 12',
-      // Rebuilt 2026-11-22 (plan consistency5, step 5b) from the 2026-27 guide, read in Chrome and saved
-      // in the research record. One entry per level. Geometry, Math 1 and Math 4 are counted as
-      // Standard plus the bulleted level, like the guide's other paired courses: the count's only judgment.
+      // Rebuilt 2026-11-22 (plan consistency5, step 5b) from the 2026-27 guide; moved to the 2027-28
+      // guide 2026-12-19 (plan carmelrefresh, user decision), read page by page in Chrome and saved in
+      // the research record. One entry per level. Math 1 and Math 4 are counted as Standard plus the
+      // bulleted Pathways level, like the guide's other paired courses: the count's only judgment.
       // Descriptions come from the guide's titles only.
       teaser:
-        '92 course entries (69 distinct titles) across 9 departments — including 16 Advanced Placement courses — from the school’s 2026-27 Course Description Guide.',
-      source: 'Carmel Christian 2026-2027 High School Course Description Guide',
-      sourceUrl: 'https://www.calameo.com/read/003203619b939a7cb178b',
+        '90 course entries (67 distinct titles) across 9 departments — including 16 Advanced Placement courses — from the school’s 2027-28 Course Description Guide.',
+      source: 'Carmel Christian 2027-2028 High School Course Description Guide',
+      sourceUrl: 'https://www.calameo.com/read/0032036193f3204704d93',
       departments: [
         {
           name: 'Bible',
@@ -6582,13 +6583,11 @@ const CARMEL_CHRISTIAN: CourseOfferings = {
             { title: 'Math 2', tag: 'Pathways', description: 'The Pathways track of Math 2.' },
             { title: 'Math 2', tag: 'Standard', description: 'The standard track of Math 2.' },
             { title: 'Math 2', tag: 'Honors', description: 'The honors track of Math 2.' },
-            { title: 'Geometry', tag: 'Standard', description: 'The standard track of geometry.' },
-            { title: 'Geometry', tag: 'Honors', description: 'The honors track of geometry.' },
-            { title: 'Algebra II', tag: 'Pathways', description: 'The Pathways track of second-year algebra.' },
-            { title: 'Algebra II', tag: 'Standard', description: 'The standard track of second-year algebra.' },
-            { title: 'Algebra II', tag: 'Honors', description: 'The honors track of second-year algebra.' },
-            { title: 'Math 4 (Algebra III & Trigonometry)', tag: 'Pathways', description: 'The Pathways track of Math 4, which covers Algebra III and trigonometry.' },
-            { title: 'Math 4 (Algebra III & Trigonometry)', tag: 'Standard', description: 'The standard track of Math 4, which covers Algebra III and trigonometry.' },
+            { title: 'Math 3', tag: 'Pathways', description: 'The Pathways track of Math 3.' },
+            { title: 'Math 3', tag: 'Standard', description: 'The standard track of Math 3.' },
+            { title: 'Math 3', tag: 'Honors', description: 'The honors track of Math 3.' },
+            { title: 'Math 4', tag: 'Pathways', description: 'The Pathways track of Math 4.' },
+            { title: 'Math 4', tag: 'Standard', description: 'The standard track of Math 4.' },
             { title: 'Probability & Statistics', tag: 'Standard', description: 'The standard track of probability and statistics.' },
             { title: 'Probability & Statistics', tag: 'Honors', description: 'The honors track of probability and statistics.' },
             { title: 'AP Precalculus', tag: 'AP', description: 'College-level precalculus.' },
@@ -6603,12 +6602,12 @@ const CARMEL_CHRISTIAN: CourseOfferings = {
             { title: 'Biology', tag: 'Honors', description: 'The honors track of biology.' },
             { title: 'Chemistry', tag: 'Standard', description: 'The standard track of chemistry.' },
             { title: 'Chemistry', tag: 'Honors', description: 'The honors track of chemistry.' },
-            { title: 'Forensics', tag: 'Standard', description: 'Forensic science.' },
+            { title: 'Forensics', tag: 'Standard', description: 'Forensic science. Offered in alternating years.' },
             { title: 'Human Anatomy & Physiology', tag: 'Standard', description: 'The standard track of anatomy and physiology.' },
             { title: 'Human Anatomy & Physiology', tag: 'Honors', description: 'The honors track of anatomy and physiology.' },
             { title: 'Conceptual Physics', tag: 'Standard', description: 'Conceptual physics.' },
             { title: 'Honors Physics', tag: 'Honors', description: 'Honors physics.' },
-            { title: 'Intro to Engineering & Robotics', tag: 'Standard', description: 'Introductory engineering and robotics.' },
+            { title: 'Intro to Engineering', tag: 'Standard', description: 'Introductory engineering. Offered in alternating years.' },
             { title: 'Honors Engineering II', tag: 'Honors', description: 'The second-level honors engineering course.' },
             { title: 'AP Biology', tag: 'AP', description: 'College-level biology.' },
             { title: 'AP Environmental Science', tag: 'AP', description: 'College-level environmental science.' },
@@ -6630,6 +6629,7 @@ const CARMEL_CHRISTIAN: CourseOfferings = {
             { title: 'AP Human Geography', tag: 'AP', description: 'College-level human geography.' },
             { title: 'AP Psychology', tag: 'AP', description: 'College-level psychology.' },
             { title: 'Personal Finance', tag: 'Standard', description: 'A personal-finance course.' },
+            { title: 'Personal Finance', tag: 'Honors', description: 'The honors track of personal finance.' },
           ],
         },
         {
@@ -6639,7 +6639,6 @@ const CARMEL_CHRISTIAN: CourseOfferings = {
             { title: 'Spanish II', tag: 'Standard', description: 'The standard track of second-year Spanish.' },
             { title: 'Spanish II', tag: 'Honors', description: 'The honors track of second-year Spanish.' },
             { title: 'Honors Spanish III', tag: 'Honors', description: 'The honors track of third-year Spanish.' },
-            { title: 'Honors Spanish IV', tag: 'Honors', description: 'Fourth-year Spanish at honors level.' },
             { title: 'AP Spanish', tag: 'AP', description: 'College-level Spanish.' },
             { title: 'World Language (Online)', tag: 'Gr 9–12', description: 'An online world-language option.' },
           ],
@@ -6659,7 +6658,7 @@ const CARMEL_CHRISTIAN: CourseOfferings = {
             { title: 'Art II', tag: 'Gr 9–12', description: 'The second-level studio-art course.' },
             { title: 'Honors Art III', tag: 'Honors', description: 'Third-level honors studio art.' },
             { title: 'Honors Art IV', tag: 'Honors', description: 'Fourth-level honors studio art.' },
-            { title: 'Wired for Wonder: A Creative Arts Journey', tag: 'Gr 9–12', description: 'A creative-arts course.' },
+            { title: 'Arts Appreciation: Wired for Wonder', tag: 'Gr 9–12', description: 'A creative-arts course.' },
             { title: 'AP 2-D Art & Design', tag: 'AP', description: 'The AP 2-D art and design portfolio.' },
             { title: 'Symphonic Band', tag: 'Gr 9–12', description: 'The concert band as a credit course.' },
             { title: 'Ignite Praise Band', tag: 'Gr 9–12', description: 'The school praise band as a credit course.' },
@@ -6675,7 +6674,7 @@ const CARMEL_CHRISTIAN: CourseOfferings = {
             { title: 'AP Seminar', tag: 'AP', description: 'The AP Seminar course.' },
             { title: 'AP Research', tag: 'AP', description: 'The AP Research course.' },
             { title: 'Entrepreneurship and Marketing', tag: 'Business', description: 'A business elective in entrepreneurship and marketing.' },
-            { title: 'Business Capstone', tag: 'Business', description: 'A business capstone course.' },
+            { title: 'Honors Business Capstone', tag: 'Business', description: 'An honors business capstone course.' },
             { title: 'Educational Internship', tag: 'Gr 9–12', description: 'An educational internship.' },
             { title: 'Public Speaking and Debate', tag: 'Gr 9–12', description: 'A public-speaking and debate elective.' },
             { title: 'Computer Science & AI', tag: 'Gr 9–12', description: 'An elective in computer science and artificial intelligence.' },

@@ -259,6 +259,19 @@ honor bands"; Ignite Praise Band "Audition required".
 
 The landing page (u615425) is unchanged apart from the new Auditions tab.
 
+### Re-verification 2026-12-19 (plan carmelrefresh, implement): the 2024 Blumey win
+
+The 2026–27 profile lists "Blumey 'Best Supporting Actor' Award – '24". The card's 2024 ledger
+row said "Five finalists, no win", because it was built from Blumenthal's nominees-and-finalists
+PDF, which lists no winners. Blumenthal's own winners release, "Blumenthal Arts Announces 11th
+Annual Blumey Awards Winners" (dated May 27, 2024;
+https://www.blumenthalarts.org/news/detail/blumenthal-arts-announces-11th-annual-blumey-awards-winners),
+read in Claude in Chrome 2026-12-19, lists under "Best Supporting Actor": "Carmel Christian
+School – [name withheld] as Vlad – Anastasia". **2024 was a win.** The card now shows two wins
+(2024 Best Supporting Actor, 2026 Best Actress). The other profile Blumey lines already match the
+ledger: the '25 "Top 6 Best Actor nomination" (Best Actor finalist, Oklahoma!) and the '26 "Top 6
+Best Choreography Execution nomination" (one of the six 2026 placements).
+
 
 ---
 
@@ -311,6 +324,7 @@ with the Class of 2031"
 - https://www.blumenthalarts.org/assets/doc/2024-Blumey-Nominees-and-Finalists-6435d5b18b.pdf
 - https://www.blumenthalarts.org/assets/doc/2025-Blumey-All-Nominees-and-Finalists-9b848e893a.pdf
 - https://www.blumenthalarts.org/news/detail/2026blumeyawardsnominees
+- https://www.blumenthalarts.org/news/detail/blumenthal-arts-announces-11th-annual-blumey-awards-winners
 - https://www.blumenthalarts.org/news/detail/blumenthal-arts-announces-nominees-finalists-for-2026-blumey-awards
 - https://www.carmelchristian.org/pdf/Carmel%20Christian%20School%20High%20School%20Profile%2026-27.pdf
 - https://www.wfae.org/arts-culture/2026-05-18/blumey-awards-winners-announced

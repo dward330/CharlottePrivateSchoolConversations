@@ -16,10 +16,15 @@
 // School Profile "could not be relocated (every filename variant 404s)", so
 // SAT/ACT/GPA came from a Google cache of the 2022-23 profile (Class of 2022),
 // flagged TO VERIFY. That was wrong: the profile IS published. It was found by
-// listing the domain's archived URLs rather than guessing filenames, and the
-// figures on these cards are now Class of 2024 from the live document. See
-// source-material/college-support/carmel-christian/Carmel Christian - College
-// Support - High School Profile 2024-25.md.
+// listing the domain's archived URLs rather than guessing filenames.
+//
+// 2026-12-19 (plan carmelrefresh): the cards now use the 2026-27 High School
+// Profile (image-only PDF, linked from the HS Curriculum page): Class of 2026
+// SAT/ACT/GPA ranges, May 2026 AP results, AP Scholar and Capstone counts, and
+// a 172-college list merged into the acceptance list below (merge, never
+// replace). See source-material/college-support/carmel-christian/Carmel
+// Christian - College Support - High School Profile 2026-27.md. The 2024-25
+// record stays as the history of the Class of 2024 figures.
 //
 // The acceptance list carries NO time window, NO counts and NO matriculation
 // markings — it is a cumulative acceptance list, so `enrolling` is set on NO
@@ -35,16 +40,20 @@ const AP_HONOR_ROLL =
   'https://www.carmelchristian.org/apps/news/show_news.jsp?REC_ID=896723&id=0'
 const COLLEGE_TIPS =
   'https://carmelchristian.org/pdf/College_tips_and_Information_for_HS_Students.pdf'
-// The CURRENT-year School Profile. A prior pass recorded this as unrelocatable
-// ("404s under every filename variant"); it is published, and was found by listing
-// the domain's archived URLs rather than guessing filenames. The school rotates the
-// filename yearly and serves the same PDF from a second path
-// (/pdf/2024-2025/High%20School%20Profile%2024-25.pdf).
+// The CURRENT-year School Profile (2026-27, image-only PDF), linked from the High
+// School Curriculum page as "2026 High School Profile". The school rotates the
+// filename yearly; the 2024-25 one was /pdf/High_School_Profile_24-25.pdf.
 const SCHOOL_PROFILE =
-  'https://carmelchristian.org/pdf/High_School_Profile_24-25.pdf'
+  'https://www.carmelchristian.org/pdf/Carmel%20Christian%20School%20High%20School%20Profile%2026-27.pdf'
 
 /* The College Acceptances list, transcribed verbatim from the live page (S1):
    a cumulative acceptance list with no window, no counts and no markings.
+   2026-12-19 (plan carmelrefresh): merged with the 2026-27 High School Profile's
+   172-college list, which also has no window, counts or markings. 16 colleges
+   were added; nothing was removed. Three shipped rows were renamed to the campus
+   the profile names (Colorado Boulder, Maryland College Park, Wisconsin-Madison),
+   in the spelling the rank and URL masters resolve. The profile's "Spelman
+   University" is stored as Spelman College, its real name.
    Because nothing is marked as matriculating, `enrolling` is set on NO entry.
    Entries carry only { name, cats } — the US News rank label is NOT stored
    here; it resolves at render from the single-source master
@@ -72,11 +81,13 @@ const colleges = [
   { name: 'Boston University', cats: ['nu75'] },
   { name: 'Brevard College', cats: [] },
   { name: 'Brock University', cats: [] },
+  { name: 'Brown University', cats: ['ivy', 'ivyplus', 'nu75'] },
   { name: 'Brunswick Community College', cats: [] },
   { name: 'Butler University', cats: [] },
   { name: 'California Baptist University', cats: [] },
   { name: 'Campbell University', cats: [] },
   { name: 'Cape Breton University', cats: [] },
+  { name: 'Cape Fear Community College', cats: [] },
   { name: 'Carson-Newman University', cats: [] },
   { name: 'Catawba University', cats: [] },
   { name: 'Cedarville University', cats: [] },
@@ -92,7 +103,9 @@ const colleges = [
   { name: 'Columbia College Chicago', cats: [] },
   { name: 'Columbia International University', cats: [] },
   { name: 'Concord University', cats: [] },
+  { name: 'Cornell University', cats: ['ivy', 'ivyplus', 'nu75'] },
   { name: 'Covenant College', cats: [] },
+  { name: 'Dartmouth College', cats: ['ivy', 'ivyplus', 'nu75'] },
   { name: 'Davidson College', cats: ['lac75'] },
   { name: 'DePaul University', cats: [] },
   { name: 'Drexel University', cats: [] },
@@ -106,6 +119,7 @@ const colleges = [
   { name: 'Flagler College', cats: [] },
   { name: 'Florida Agricultural and Mechanical', cats: ['hbcu'] },
   { name: 'Florida Institute of Technology', cats: [] },
+  { name: 'Florida International University', cats: [] },
   { name: 'Florida State University', cats: ['nu75', 'p4'] },
   { name: 'Fordham University', cats: [] },
   { name: 'Francis Marion University', cats: [] },
@@ -125,6 +139,7 @@ const colleges = [
   { name: 'Indiana University at Bloomington', cats: ['nu75', 'p4'] },
   { name: 'Iowa State University', cats: ['p4'] },
   { name: 'James Madison University', cats: [] },
+  { name: 'Johns Hopkins University', cats: ['ivyplus', 'nu75'] },
   { name: 'Juniata College', cats: [] },
   { name: 'Kansas State University', cats: ['p4'] },
   { name: 'Lee University', cats: [] },
@@ -154,6 +169,7 @@ const colleges = [
   { name: 'North Carolina State University', cats: ['nu75', 'p4'] },
   { name: 'North Carolina Wesleyan College', cats: [] },
   { name: 'North Greenville University', cats: [] },
+  { name: 'Northeastern University', cats: ['nu75'] },
   { name: 'Norwich University', cats: [] },
   { name: 'Old Dominion University', cats: [] },
   { name: 'Pace University-New York City', cats: [] },
@@ -173,17 +189,20 @@ const colleges = [
   { name: 'Randolph-Macon College', cats: [] },
   { name: 'Regent University', cats: [] },
   { name: 'Rhodes College', cats: ['lac75'] },
+  { name: 'Rice University', cats: ['nu75'] },
   { name: 'Ringling College of Art & Design', cats: [] },
   { name: 'Roanoke College', cats: [] },
   { name: 'Robert Morris University', cats: [] },
   { name: 'Rollins College', cats: [] },
   { name: 'Rutgers University', cats: ['nu75', 'p4'] },
   { name: "Saint Mary's College (Indiana)", cats: [] },
+  { name: 'Salem College', cats: [] },
   { name: 'Samford University', cats: [] },
   { name: 'Savannah College of Art & Design', cats: [] },
   { name: 'Sewanee: The University of the South', cats: ['lac75'] },
   { name: 'South Carolina State University', cats: ['hbcu'] },
   { name: "St. John's University-Queens Campus", cats: [] },
+  { name: 'Spelman College', cats: ['lac75', 'hbcu'] },
   { name: 'Stetson University', cats: [] },
   { name: 'Syracuse University', cats: ['nu75', 'p4'] },
   { name: 'Temple University', cats: [] },
@@ -194,6 +213,7 @@ const colleges = [
   { name: 'The Citadel (The Military College)', cats: [] },
   { name: 'The George Washington University', cats: ['nu75'] },
   { name: "The King's College", cats: [] },
+  { name: 'The New School', cats: [] },
   { name: 'The Ohio State University', cats: ['nu75', 'p4'] },
   { name: 'The Pennsylvania State University', cats: ['nu75', 'p4'] },
   { name: 'The Savannah College of Art & Design (SCAD)', cats: [] },
@@ -205,13 +225,15 @@ const colleges = [
   { name: 'The University of Oklahoma', cats: ['p4'] },
   { name: 'The University of Southern Mississippi', cats: [] },
   { name: 'The University of Tampa', cats: [] },
+  { name: 'The University of Texas at Austin', cats: ['nu75', 'p4'] },
+  { name: 'Toccoa Falls College', cats: [] },
   { name: 'Trinity College', cats: ['lac75'] },
   { name: 'Tulane University', cats: ['nu75'] },
   { name: 'United States Marine Corps', cats: [] },
   { name: 'University of Arizona', cats: ['p4'] },
   { name: 'University of California-Irvine', cats: ['nu75'] },
   { name: 'University of Cincinnati', cats: ['p4'] },
-  { name: 'University of Colorado', cats: ['p4'] },
+  { name: 'University of Colorado Boulder', cats: ['p4'] },
   { name: 'University of Denver', cats: [] },
   { name: 'University of Florida', cats: ['nu75', 'p4'] },
   { name: 'University of Georgia', cats: ['nu75', 'p4'] },
@@ -220,7 +242,7 @@ const colleges = [
   { name: 'University of Illinois at Urbana-Champaign', cats: ['nu75', 'p4'] },
   { name: 'University of Kansas', cats: ['p4'] },
   { name: 'University of Mary Washington', cats: [] },
-  { name: 'University of Maryland', cats: ['nu75', 'p4'] },
+  { name: 'University of Maryland, College Park', cats: ['nu75', 'p4'] },
   { name: 'University of Miami', cats: ['nu75', 'p4'] },
   { name: 'University of Mississippi', cats: ['p4'] },
   { name: 'University of Missouri', cats: ['p4'] },
@@ -232,6 +254,7 @@ const colleges = [
   { name: 'University of North Carolina Greensboro', cats: [] },
   { name: 'University of North Carolina School of the Arts', cats: [] },
   { name: 'University of North Carolina Wilmington', cats: [] },
+  { name: 'University of Pennsylvania', cats: ['ivy', 'ivyplus', 'nu75'] },
   { name: 'University of Pittsburgh', cats: ['nu75', 'p4'] },
   { name: 'University of Redlands', cats: [] },
   { name: 'University of Richmond', cats: ['lac75'] },
@@ -245,7 +268,8 @@ const colleges = [
   { name: 'University of Utah', cats: ['p4'] },
   { name: 'University of Vermont', cats: [] },
   { name: 'University of Virginia', cats: ['nu75', 'p4'] },
-  { name: 'University of Wisconsin', cats: ['nu75', 'p4'] },
+  { name: 'University of Wisconsin - La Crosse', cats: [] },
+  { name: 'University of Wisconsin-Madison', cats: ['nu75', 'p4'] },
   { name: 'University of York', cats: [] },
   { name: 'Utah Valley University', cats: [] },
   { name: 'Vanderbilt University', cats: ['nu75', 'p4'] },
@@ -269,6 +293,7 @@ const colleges = [
   { name: 'Winthrop University', cats: [] },
   { name: 'Wofford College', cats: ['lac75'] },
   { name: 'Xavier University', cats: [] },
+  { name: 'Yale University', cats: ['ivy', 'ivyplus', 'nu75'] },
 ]
 
 export const carmelChristian: CollegeSupportProgram = {
@@ -406,28 +431,28 @@ export const carmelChristian: CollegeSupportProgram = {
   /* ------------------------------------------------------- transcript ------ */
   transcript: {
     headline:
-      '73% of seniors scored a 3 or higher on at least one AP exam, and 80% took at least one. That is enough for the College Board’s Platinum AP School Honor Roll, its top tier.',
+      'In May 2026, 143 students took AP exams and 96% scored a 3 or higher on at least one. The school offers 16 AP courses.',
     subhead:
-      'A broad-participation AP program: in 2023, 14 AP courses across 21 sections taught by 12 teachers, with 19% of seniors sitting five or more exams.',
+      '71 students earned AP Scholar awards, 32 of them with Distinction. Seven earned the AP Capstone Diploma.',
     stats: [
-      { value: 'Platinum', label: 'AP School Honor Roll — the College Board’s top distinction' },
-      { value: '73%', label: 'of seniors scored 3+ on at least one AP exam' },
-      { value: '80%', label: 'of seniors sat at least one AP exam · 19% sat five or more' },
-      { value: '14 / 21', label: 'AP courses / sections in 2023, taught by 12 teachers' },
+      { value: '96%', label: 'of AP students scored 3+ on at least one exam · May 2026' },
+      { value: '143', label: 'students took AP exams in May 2026' },
+      { value: '71', label: 'AP Scholar awards · 32 with Distinction, 14 with Honors' },
+      { value: '16', label: 'AP courses in the 2027–28 course guide' },
     ],
-    depthTitle: 'What the AP recognition rests on',
+    depthTitle: 'What the AP record rests on',
     depth: [
       {
-        label: 'Breadth over a narrow elite',
-        text: 'Platinum goes to schools where a large share of seniors both take AP exams and score well on them. Here **80% sat an exam and 73% scored 3+**. So the award rests on the whole class, not a handful of stars.',
+        label: 'AP Scholars and AP Capstone',
+        text: 'In May 2026, **71 students** earned AP Scholar awards: **32** with Distinction, **14** with Honors and **25** as AP Scholars. In AP Capstone, **7** students earned the Diploma and **2** the Seminar and Research Certificate.',
       },
       {
-        label: 'Depth in the tail',
-        text: '**19% of seniors sat five or more AP exams** — a meaningful group carrying a heavy AP load, not just one or two courses.',
+        label: 'Two profiles, two years',
+        text: 'In May 2024, **142 students** took AP exams and **94%** scored 3+ on at least one. In May 2026, it was **143** students and **96%**. Both figures count students, not exams.',
       },
       {
-        label: 'Staffing',
-        text: '**In 2023, 21 sections across 14 AP courses, taught by 12 teachers** — the program is spread across a real faculty rather than concentrated in one or two rooms.',
+        label: 'A Platinum Honor Roll school in 2023',
+        text: 'The College Board named Carmel a **Platinum** AP School Honor Roll school, its top tier, in 2023. That year **80% of seniors** sat an AP exam and **73%** scored 3+. **19%** sat five or more, across **14 AP courses** and **21 sections** taught by **12 teachers**.',
       },
     ],
     // No multi-year AP ledger: the school publishes a single-year AP snapshot,
@@ -438,22 +463,23 @@ export const carmelChristian: CollegeSupportProgram = {
     trust: [
       {
         label: 'Weighted, and does not rank',
-        text: 'The 2024–25 profile reports a weighted-GPA range (**3.67–4.50**) against an unweighted range (**3.29–3.81**) and states the school does not rank students — the range stands in for a rank.',
+        text: 'The 2026–27 profile reports a weighted-GPA range (**3.20–4.18**) against an unweighted range (**3.14–3.86**) for the Class of 2026. Honors courses add **0.5** and AP courses **1.0** to a grade. The school does not rank students, so the range stands in for a rank.',
       },
     ],
     flags: [
       {
         kind: 'verify',
-        text: 'The AP School Honor Roll post states no year. Its metadata (2024-02-12) plus the phrase “last year’s AP exams” points to the 2023 exams — treated as 2023 here, TO VERIFY. Separately, a 94%-of-exams-scoring-3+ figure surfaced in Course Offerings research (May 2025, 145 students); it measures a different denominator (exams, not seniors) and is not conflated with the 73% here.',
+        text: 'The AP School Honor Roll post states no year. Its metadata (2024-02-12) plus the phrase “last year’s AP exams” points to the 2023 exams — treated as 2023 here, TO VERIFY. The card now leads with the 2026–27 profile’s May 2026 figures (a share of the 143 AP students, not of seniors), so the 73% appears only as the dated 2023 Honor Roll item.',
       },
       {
         kind: 'gap',
-        text: 'No yearly record of National Merit / College Board honors is published. There are no Semifinalist, Finalist or Commended counts by year, so this card shows no merit record. The College Planning Timeline mentions National Merit only through the PSAT/NMSQT.',
+        text: 'The school publishes AP Scholar and AP Capstone counts for 2024 and 2026. The 2026–27 profile lists National Merit recognition with no counts or years, so this card shows no merit record.',
       },
     ],
     sources: [
+      { label: 'carmelchristian.org — 2026–27 High School Profile (May 2026 AP results, AP Scholars, AP Capstone, weighting, rank policy)', url: SCHOOL_PROFILE },
+      { label: 'carmelchristian.org — 2024–25 High School Profile (May 2024 AP results)', url: 'https://carmelchristian.org/pdf/High_School_Profile_24-25.pdf' },
       { label: 'carmelchristian.org — AP School Honor Roll (Platinum; participation and score percentages; course/section/teacher counts)', url: AP_HONOR_ROLL },
-      { label: 'carmelchristian.org — 2024–25 High School Profile (weighting, rank policy)', url: SCHOOL_PROFILE },
     ],
   },
 
@@ -555,29 +581,29 @@ export const carmelChristian: CollegeSupportProgram = {
   /* --------------------------------------------------------- outcomes ------ */
   outcomes: {
     headline:
-      '214 colleges appear on the school’s College Acceptances list. Princeton and Duke lead it, with a deep bench of NC public and Christian colleges.',
+      '230 colleges appear on the school’s acceptance lists. Yale, Princeton, Penn and Duke lead them, with a deep bench of NC public and Christian colleges.',
     subhead:
-      'The page gives no time window, no counts and no markings showing where students enrolled. So it reads as an acceptance list built up over time. Here it is scored against the current U.S. News tiers.',
+      'The school lists colleges on its College Acceptances page and in its 2026–27 High School Profile. Neither gives a time window, counts or markings showing where students enrolled. So together they read as acceptances built up over time. Here they are scored against the current U.S. News tiers.',
     stats: [
-      { value: '214', label: 'colleges on the acceptance list (217 entries; the list repeats three)' },
-      { value: '1 of 8', label: 'Ivy League — Princeton' },
-      { value: '30', label: 'Top-75 National Universities on the list' },
-      { value: '8', label: 'HBCUs on the list' },
+      { value: '230', label: 'colleges on the acceptance lists (233 entries; three colleges appear under two names)' },
+      { value: '6 of 8', label: 'Ivy League — Brown, Cornell, Dartmouth, Penn, Princeton, Yale' },
+      { value: '39', label: 'Top-75 National Universities on the lists' },
+      { value: '9', label: 'HBCUs on the lists' },
     ],
     buckets: [
-      { tier: 'Ivy League', count: '1 / 8', note: '— Princeton' },
-      { tier: '“Ivy Plus”', count: '2 / 17', note: '— adds Duke' },
-      { tier: 'Top-75 National Universities', count: '30 / 75' },
-      { tier: 'Top-75 Liberal Arts', count: '11 / 75', note: '— incl. Davidson, Washington & Lee, Furman, Rhodes, Sewanee, Richmond, Trinity, Wofford, Agnes Scott, Centre' }, // plain-ok: centre
-      { tier: 'Power Four', count: '44 / 68' },
-      { tier: 'HBCUs', count: '8 / 107', note: '— incl. Hampton, Howard, NC A&T, Florida A&M' },
+      { tier: 'Ivy League', count: '6 / 8', note: '— Brown, Cornell, Dartmouth, Penn, Princeton, Yale' },
+      { tier: '“Ivy Plus”', count: '8 / 17', note: '— adds Duke and Johns Hopkins' },
+      { tier: 'Top-75 National Universities', count: '39 / 75' },
+      { tier: 'Top-75 Liberal Arts', count: '12 / 75', note: '— incl. Davidson, Washington & Lee, Furman, Rhodes, Sewanee, Richmond, Trinity, Wofford, Agnes Scott, Centre, Spelman' }, // plain-ok: centre
+      { tier: 'Power Four', count: '45 / 68' },
+      { tier: 'HBCUs', count: '9 / 107', note: '— incl. Hampton, Howard, Spelman, NC A&T, Florida A&M' },
     ],
     collegesTitle: 'Every named acceptance',
     colleges,
-    collegesTotal: '214 colleges (217 entries; the list repeats three) · no time window, counts or enrollment markings published',
+    collegesTotal: '230 colleges (233 entries; three colleges appear under two names) · no time window, counts or enrollment markings published',
     scholarships: [
       'No scholarship dollar totals published',
-      'No per-class acceptance counts — the list is a single cumulative window',
+      'No per-class acceptance counts — neither list gives a year window',
       'No enrollment markings — acceptances only',
     ],
     scholarshipsNote:
@@ -585,11 +611,12 @@ export const carmelChristian: CollegeSupportProgram = {
     flags: [
       {
         kind: 'verify',
-        text: 'The “Xavier University” entry is ambiguous between Xavier (OH) and Xavier of Louisiana (an HBCU); it is left uncategorized pending confirmation, so the HBCU bucket count of 8 excludes it. Bucket membership near the Top-75 line (e.g. Agnes Scott, Hampden-Sydney) should be re-confirmed against the live U.S. News edition at ingest.',
+        text: 'The “Xavier University” entry is ambiguous between Xavier (OH) and Xavier of Louisiana (an HBCU); it is left uncategorized pending confirmation, so the HBCU bucket count of 9 excludes it. Bucket membership near the Top-75 line (e.g. Agnes Scott, Hampden-Sydney) should be re-confirmed against the live U.S. News edition at ingest.',
       },
     ],
     sources: [
       { label: 'carmelchristian.org — College Acceptances (full named list; no window, counts or markings)', url: ACCEPTANCES },
+      { label: 'carmelchristian.org — 2026–27 High School Profile (172-college acceptance list; no window, counts or markings)', url: SCHOOL_PROFILE },
       { label: 'U.S. News 2027 rankings (tier scoring)', url: 'https://www.usnews.com/best-colleges/rankings/national-universities' },
     ],
   },
@@ -606,8 +633,8 @@ export const carmelChristian: CollegeSupportProgram = {
         hint: 'what your child brings',
         glyph: '◆',
         items: [
-          '**Platinum AP School Honor Roll** — the College Board’s top tier, earned on broad participation (80% of seniors sat an exam, 73% scored 3+) rather than a narrow elite.',
-          '**A heavy-load group exists** — 19% of seniors sat five or more AP exams, across a 14-course / 21-section program in 2023.',
+          '**A strong AP record** — in May 2026, 96% of the 143 AP students scored 3+ on at least one exam, and 71 earned AP Scholar awards. The school was a Platinum AP School Honor Roll school in 2023.',
+          '**A heavy-load group exists** — 32 students earned AP Scholar with Distinction in 2026. In 2023, 19% of seniors sat five or more AP exams.',
           '**A sequenced plan** — the published four-year timeline runs Strong Start → Involvement & Service → Testing & Research → Essays & Applications. So a student works toward the application from 9th grade. It is not thrown together in the fall of senior year.',
         ],
       },
@@ -625,6 +652,7 @@ export const carmelChristian: CollegeSupportProgram = {
     ],
     flags: [],
     sources: [
+      { label: 'carmelchristian.org — 2026–27 High School Profile (AP results)', url: SCHOOL_PROFILE },
       { label: 'carmelchristian.org — AP School Honor Roll (Platinum recognition)', url: AP_HONOR_ROLL },
       { label: 'carmelchristian.org — College Tips and Information for HS Students (timeline, panel)', url: COLLEGE_TIPS },
       { label: 'carmelchristian.org — Guidance staff (NACCAP certification)', url: GUIDANCE_STAFF },
@@ -634,34 +662,34 @@ export const carmelChristian: CollegeSupportProgram = {
   /* -------------------------------------------------------- wholeClass ----- */
   wholeClass: {
     headline:
-      'The 2024–25 profile publishes Class of 2024 test and GPA data as ranges, not distributions — a middle 50% for SAT, ACT and GPA, and nothing behind it.',
+      'The 2026–27 profile publishes Class of 2026 test and GPA data as ranges, not distributions — a middle 50% for SAT, ACT and GPA, and nothing behind it.',
     subhead:
       'The school does not rank, so the weighted range stands in for class position. But it publishes no percentiles, quintiles or counts of test-takers. So the shape of the class behind these ranges cannot be worked out.',
     scoreTables: [
       {
         title: 'SAT & ACT middle-50% ranges',
-        hint: '— Class of 2024',
+        hint: '— Class of 2026',
         noPercentiles: true,
         rows: [
-          { label: 'SAT total (middle 50%)', values: ['1060–1260'] },
-          { label: 'ACT composite (middle 50%)', values: ['22–30'] },
+          { label: 'SAT total (middle 50%)', values: ['1050–1340'] },
+          { label: 'ACT composite (middle 50%)', values: ['18–27'] },
         ],
         note: 'Ranges only — the profile publishes the middle 50%, not percentiles or tester counts.',
       },
       {
         title: 'GPA ranges',
-        hint: '— Class of 2024',
+        hint: '— Class of 2026',
         noPercentiles: true,
         rows: [
-          { label: 'Weighted GPA', values: ['3.67–4.50'] },
-          { label: 'Unweighted GPA', values: ['3.29–3.81'] },
+          { label: 'Weighted GPA', values: ['3.20–4.18'] },
+          { label: 'Unweighted GPA', values: ['3.14–3.86'] },
         ],
-        note: 'Ranges, not a quintile distribution — the school does not rank, and no GPA quantiles are published.',
+        note: 'Ranges, not a quintile distribution — the school does not rank, and no GPA quantiles are published. The Class of 2026 is the first class on the new weighting (honors +0.5, AP +1.0), so its weighted range does not compare with earlier classes.',
       },
     ],
     quintiles: [],
     gpaNote:
-      'No GPA distribution or quintile table is published — the weighted/unweighted ranges above (Class of 2024) are the entire GPA disclosure the research located.',
+      'No GPA distribution or quintile table is published — the weighted and unweighted ranges above (Class of 2026) are all the GPA data the school publishes.',
     support: [
       {
         label: 'Personal counseling on staff',
@@ -671,7 +699,7 @@ export const carmelChristian: CollegeSupportProgram = {
     middle: [
       {
         label: 'The list matches a broad class',
-        text: 'The acceptance list runs from Princeton and Duke through NC public universities (Chapel Hill, NC State, UNC Charlotte, App State, East Carolina). It also includes Christian colleges, community colleges and trade schools (NASCAR Technical Institute). That is the spread of a broad class, not an all-elite one.',
+        text: 'The acceptance lists run from Yale, Princeton, Penn and Duke through NC public universities (Chapel Hill, NC State, UNC Charlotte, App State, East Carolina). It also includes Christian colleges, community colleges and trade schools (NASCAR Technical Institute). That is the spread of a broad class, not an all-elite one.',
       },
       {
         label: 'When direction changes',
@@ -685,7 +713,7 @@ export const carmelChristian: CollegeSupportProgram = {
       },
     ],
     sources: [
-      { label: 'carmelchristian.org — 2024–25 High School Profile (SAT/ACT/GPA ranges, rank policy)', url: SCHOOL_PROFILE },
+      { label: 'carmelchristian.org — 2026–27 High School Profile (SAT/ACT/GPA ranges, rank policy)', url: SCHOOL_PROFILE },
       { label: 'carmelchristian.org — College Acceptances (breadth of destinations)', url: ACCEPTANCES },
     ],
   },
@@ -693,13 +721,13 @@ export const carmelChristian: CollegeSupportProgram = {
   /* ---------------------------------------------------------- verdict ------ */
   verdict: {
     headline:
-      'A well-documented, sequenced counseling program and a broad-participation AP record — with the current-year quantitative profile the one real hole a visit should close.',
+      'A well-documented, sequenced counseling program and a strong AP record — with enrollment data behind the acceptance list the one real hole a visit should close.',
     subhead:
-      'The process disclosure is unusually complete; the outcomes and test data are thinner, and the latest profile could not be located.',
+      'The process disclosure is unusually complete; the outcomes and test data are thinner.',
     points: [
       {
-        label: 'The AP story is broad, not narrow',
-        text: 'Platinum AP School Honor Roll earned on whole-class participation — 80% of seniors sat an exam and 73% scored 3+, with 19% sitting five or more.',
+        label: 'The AP record is broad',
+        text: 'In May 2026, 96% of the 143 students who took AP exams scored 3+ on at least one, and 71 earned AP Scholar awards. The school was also a Platinum AP School Honor Roll school in 2023.',
       },
       {
         label: 'The counseling program is fully published',
@@ -711,16 +739,16 @@ export const carmelChristian: CollegeSupportProgram = {
       },
       {
         label: 'Outcomes show breadth',
-        text: '214 named colleges, led by Princeton and Duke, deep in NC public universities and Christian colleges. But the list does not mark enrollments, so it shows acceptances, not where students enrolled.',
+        text: '230 named colleges, led by Yale, Princeton, Penn and Duke, deep in NC public universities and Christian colleges. But the lists do not mark enrollments, so they show acceptances, not where students enrolled.',
       },
       {
-        label: 'The weighting changes with the Class of 2026',
-        text: 'The profile states that from the Class of 2026, honors courses carry **+0.5** and AP courses **+1.0**. That is down from the **+1** and **+2** quality points behind the GPA ranges above. So the Class of 2024 range above is not on the same scale as a current student’s weighted GPA.',
+        label: 'The Class of 2026 is on a new GPA weighting',
+        text: 'From the Class of 2026, honors courses carry **+0.5** and AP courses **+1.0**, down from **+1** and **+2** before. The Class of 2026 ranges above are on the new scale, so they do not compare with older classes’ ranges.',
       },
     ],
     checklist: [
       'How many seniors does the college counselor carry at peak season, and how large is the senior class?',
-      'Can we see the current-year School Profile — what are this year’s SAT/ACT and GPA figures, and how many students test?',
+      'The profile gives score ranges only. How many seniors submit SAT or ACT scores, and how many apply test-optional?',
       'Which AP courses actually run next year, and how are students placed into them?',
       'The acceptance list marks no enrollments. Where did last year’s class actually enroll, and in what numbers at each college?',
       'How are testing accommodations documented for the College Board and ACT, and what learning-support is available beyond personal counseling?',

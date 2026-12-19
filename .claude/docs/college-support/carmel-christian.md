@@ -342,20 +342,23 @@ University
 Compared after normalizing case, "The", "&"/"and" and punctuation. **Merge, never replace**
 (standing rule): the shipped list keeps every entry; these are added.
 
-**Not on the shipped list (19):** Brown University · Cape Fear Community College · Cornell
+**Not on the shipped list (16):** Brown University · Cape Fear Community College · Cornell
 University · Dartmouth College · Florida International University · Johns Hopkins University
-· Northeastern University · Rice University · Saint Mary's College · Salem College · Spelman
-(printed "Spelman University") · St. John's University - Queens Campus · The King's College ·
-The New School · The University of Texas at Austin · Toccoa Falls College · University of
-Pennsylvania · University of Wisconsin- La Crosse · Yale University.
+· Northeastern University · Rice University · Salem College · Spelman (printed "Spelman
+University") · The New School · The University of Texas at Austin · Toccoa Falls College ·
+University of Pennsylvania · University of Wisconsin- La Crosse · Yale University.
+(Saint Mary's College, St. John's University - Queens Campus and The King's College are already
+shipped; see the correction above.)
 
 **The College Acceptances page, re-read 2026-12-19** (in Claude in Chrome,
 https://carmelchristian.org/apps/pages/index.jsp?uREC_ID=487269&type=d, the list the app was
-built from): 215 lines. Compared name by name with the shipped 214, it adds **three** colleges:
-Saint Mary’s College · St. John’s University - Queens Campus · The King’s College (all three are
-also on the profile). It prints The Citadel as "The Citadel, The Military College of" (cut
-off). Every other difference is spacing ("Purchase College- SUNY", "University of St. Andrews-
-Scotland") or two names run onto one line. The page does **not** list Brown, Cornell, Dartmouth,
+built from): 215 lines. It has **not changed**: every name matches a shipped row, allowing for
+spacing ("Purchase College- SUNY", "University of St. Andrews- Scotland"), two names run onto one
+line, and the cut-off "The Citadel, The Military College of". *Correction (2026-12-19, implement):
+a first comparison reported three additions here (Saint Mary’s College, St. John’s University -
+Queens Campus, The King’s College). They were already shipped, as "Saint Mary's College
+(Indiana)", "St. John's University-Queens Campus" and "The King's College", written with double
+quotes in the data file, which the name extraction missed.* The page does **not** list Brown, Cornell, Dartmouth,
 Penn, Yale, Johns Hopkins, Rice, Northeastern, Spelman or UT Austin; those come from the profile
 only.
 
