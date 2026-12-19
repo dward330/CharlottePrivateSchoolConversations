@@ -292,6 +292,11 @@ const TITLE_OVERRIDES: Record<string, Partial<Record<AdmissionsCardKey, string>>
   'charlotte-prep': {
     guide: 'Grade-by-Grade Application Guide — Early School & K · 1–8',
   },
+  // Carmel Christian is K–12 with no TK or JK grade ("Applications for Grades
+  // K-12"), so the shared title's "TK/K" would name a grade it does not have.
+  'carmel-christian': {
+    guide: 'Grade-by-Grade Application Guide — K · 1–5 · 6–12',
+  },
 }
 
 /**
@@ -337,17 +342,20 @@ import { covenantDay } from './admissionsPrograms/covenant-day.ts'
 import { hickoryGroveChristian } from './admissionsPrograms/hickory-grove-christian.ts'
 import { trinityEpiscopal } from './admissionsPrograms/trinity-episcopal.ts'
 import { charlottePrep } from './admissionsPrograms/charlotte-prep.ts'
+import { carmelChristian } from './admissionsPrograms/carmel-christian.ts'
 
 /**
- * SEVEN schools, not twelve. **The other five are deliberately absent.**
+ * NINE schools, not thirteen. **The other four are deliberately absent.**
  *
- * Nobody has researched their admissions processes — the topic infrastructure
- * is school-agnostic, but the data ships for Providence Day, Charlotte Country
- * Day, Charlotte Christian, Charlotte Latin, Covenant Day, Hickory Grove
- * Christian and Trinity Episcopal only. With no
- * source files under `source-material/admissions/<school>/`, the topic has no `doc_count` for
- * those schools, so `topicsForSchool()` never yields it and the Admissions
- * section does not render on their pages at all.
+ * The topic infrastructure is school-agnostic, but a guide ships for Providence
+ * Day, Charlotte Country Day, Charlotte Christian, Charlotte Latin, Covenant
+ * Day, Hickory Grove Christian, Trinity Episcopal, Charlotte Prep and Carmel
+ * Christian only. The other four (Cannon, Charlotte Catholic, Davidson Day and
+ * Gaston Day) hold Admissions Compare cells from a live-page record under
+ * `source-material/admissions/_compare/`, whose `_` prefix keeps the ingest out
+ * of it. With no source files under `source-material/admissions/<school>/`, the
+ * topic has no `doc_count` for those schools, so `topicsForSchool()` never
+ * yields it and the Admissions section does not render on their pages at all.
  *
  * Adding a stub entry here would be actively wrong: an entry that exists but is
  * empty is still truthy, which is exactly the failure the card-list guard in
@@ -363,6 +371,7 @@ const PROGRAMS: Record<string, AdmissionsProgram> = {
   'hickory-grove-christian': hickoryGroveChristian,
   'trinity-episcopal': trinityEpiscopal,
   'charlotte-prep': charlottePrep,
+  'carmel-christian': carmelChristian,
 }
 
 /* ---------------------------------------------------------- translations -- */

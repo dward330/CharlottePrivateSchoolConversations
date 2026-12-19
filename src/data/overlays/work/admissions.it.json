@@ -21,6 +21,7 @@
         "charlotte-christian:guide.cycle",
         "charlotte-country-day:guide.cycle",
         "covenant-day:guide.cycle",
+        "carmel-christian:guide.cycle",
         "hickory-grove-christian:guide.cycle",
         "trinity-episcopal:guide.cycle",
         "charlotte-prep:guide.cycle"
@@ -143,7 +144,8 @@
       "at": [
         "providence-day:guide.stats[1].label",
         "charlotte-christian:guide.stats[1].label",
-        "charlotte-country-day:guide.stats[1].label"
+        "charlotte-country-day:guide.stats[1].label",
+        "carmel-christian:guide.stats[1].label"
       ],
       "t": "scadenza della domanda per le classi 1–12"
     },
@@ -877,7 +879,9 @@
         "providence-day:guide.bands[1].label",
         "providence-day:guide.bands[1].title",
         "covenant-day:guide.bands[1].label",
-        "covenant-day:guide.bands[1].title"
+        "covenant-day:guide.bands[1].title",
+        "carmel-christian:guide.bands[1].label",
+        "carmel-christian:guide.bands[1].title"
       ],
       "t": "Classi 1–5"
     },
@@ -1213,7 +1217,9 @@
       "of": "327ac2eb",
       "at": [
         "providence-day:guide.bands[2].label",
-        "providence-day:guide.bands[2].title"
+        "providence-day:guide.bands[2].title",
+        "carmel-christian:guide.bands[2].label",
+        "carmel-christian:guide.bands[2].title"
       ],
       "t": "Classi 6–12"
     },
@@ -1376,6 +1382,7 @@
         "charlotte-christian:guide.aid.title",
         "charlotte-country-day:guide.aid.title",
         "covenant-day:guide.aid.title",
+        "carmel-christian:guide.aid.title",
         "hickory-grove-christian:guide.aid.title",
         "trinity-episcopal:guide.aid.title",
         "charlotte-prep:guide.aid.title"
@@ -1399,6 +1406,7 @@
         "charlotte-christian:guide.aid.button",
         "charlotte-country-day:guide.aid.button",
         "covenant-day:guide.aid.button",
+        "carmel-christian:guide.aid.button",
         "hickory-grove-christian:guide.aid.button",
         "trinity-episcopal:guide.aid.button",
         "charlotte-prep:guide.aid.button"
@@ -1414,6 +1422,7 @@
         "charlotte-christian:guide.comparison.kicker",
         "charlotte-country-day:guide.comparison.kicker",
         "covenant-day:guide.comparison.kicker",
+        "carmel-christian:guide.comparison.kicker",
         "hickory-grove-christian:guide.comparison.kicker",
         "trinity-episcopal:guide.comparison.kicker",
         "charlotte-prep:guide.comparison.kicker"
@@ -1429,6 +1438,7 @@
         "charlotte-christian:guide.comparison.title",
         "charlotte-country-day:guide.comparison.title",
         "covenant-day:guide.comparison.title",
+        "carmel-christian:guide.comparison.title",
         "hickory-grove-christian:guide.comparison.title",
         "trinity-episcopal:guide.comparison.title",
         "charlotte-prep:guide.comparison.title"
@@ -1565,6 +1575,7 @@
         "charlotte-christian:guide.contacts.kicker",
         "charlotte-country-day:guide.contacts.kicker",
         "covenant-day:guide.contacts.kicker",
+        "carmel-christian:guide.contacts.kicker",
         "hickory-grove-christian:guide.contacts.kicker",
         "trinity-episcopal:guide.contacts.kicker",
         "charlotte-prep:guide.contacts.kicker"
@@ -1581,6 +1592,7 @@
         "charlotte-christian:guide.contacts.title",
         "charlotte-country-day:guide.contacts.title",
         "covenant-day:guide.contacts.title",
+        "carmel-christian:guide.contacts.title",
         "hickory-grove-christian:guide.contacts.title",
         "charlotte-prep:guide.contacts.title"
       ],
@@ -1683,6 +1695,7 @@
         "charlotte-christian:guide.checklist.aidPanel.kicker",
         "charlotte-country-day:guide.checklist.aidPanel.kicker",
         "covenant-day:guide.checklist.aidPanel.kicker",
+        "carmel-christian:guide.checklist.aidPanel.kicker",
         "hickory-grove-christian:guide.checklist.aidPanel.kicker",
         "trinity-episcopal:guide.checklist.aidPanel.kicker",
         "charlotte-prep:guide.checklist.aidPanel.kicker"
@@ -1714,6 +1727,7 @@
         "charlotte-christian:guide.checklist.contactPanel.kicker",
         "charlotte-country-day:guide.checklist.contactPanel.kicker",
         "covenant-day:guide.checklist.contactPanel.kicker",
+        "carmel-christian:guide.checklist.contactPanel.kicker",
         "hickory-grove-christian:guide.checklist.contactPanel.kicker",
         "charlotte-prep:guide.checklist.contactPanel.kicker"
       ],
@@ -1940,7 +1954,10 @@
       "at": [
         "charlotte-latin:guide.bands[0].steps[3].tag",
         "charlotte-christian:guide.bands[0].steps[6].tag",
-        "charlotte-christian:guide.bands[1].steps[6].tag"
+        "charlotte-christian:guide.bands[1].steps[6].tag",
+        "carmel-christian:guide.bands[0].steps[5].tag",
+        "carmel-christian:guide.bands[1].steps[5].tag",
+        "carmel-christian:guide.bands[2].steps[5].tag"
       ],
       "t": "fissata per te"
     },
@@ -1965,7 +1982,8 @@
       "of": "848c8620",
       "at": [
         "charlotte-latin:guide.bands[0].steps[4].tag",
-        "charlotte-latin:guide.bands[1].steps[3].tag"
+        "charlotte-latin:guide.bands[1].steps[3].tag",
+        "carmel-christian:guide.bands[2].steps[6].tag"
       ],
       "t": "obbligatorio"
     },
@@ -2915,7 +2933,8 @@
         "charlotte-latin:guide.comparison.rows[7].label",
         "charlotte-christian:guide.comparison.rows[10].label",
         "charlotte-country-day:guide.comparison.rows[8].label",
-        "covenant-day:guide.comparison.rows[9].label"
+        "covenant-day:guide.comparison.rows[9].label",
+        "carmel-christian:guide.comparison.rows[7].label"
       ],
       "t": "Costante in ogni livello"
     },
@@ -4319,7 +4338,9 @@
       "text": "—",
       "of": "113ed003",
       "at": [
-        "charlotte-christian:guide.comparison.rows[5].cells.g1"
+        "charlotte-christian:guide.comparison.rows[5].cells.g1",
+        "carmel-christian:guide.comparison.rows[2].cells.g15",
+        "carmel-christian:guide.comparison.rows[2].cells.g612"
       ],
       "t": "—"
     },
@@ -5615,7 +5636,8 @@
       "text": "One online application.",
       "of": "ba45f126",
       "at": [
-        "covenant-day:guide.rules[0].title"
+        "covenant-day:guide.rules[0].title",
+        "carmel-christian:guide.rules[0].title"
       ],
       "t": "Un'unica domanda online."
     },
@@ -6654,6 +6676,1253 @@
       "t": "Le date si riferiscono al ciclo di ingresso 2027–28 così come pubblicate su covenantday.org e consultate nel settembre 2026: il calendario delle date principali, i sei passaggi di ammissione e la pagina della domanda, che concordano tra loro. Le date del ciclo cambiano di anno in anno — verificatele sul calendario online prima di agire. Raccolto da Charlotte School Compare; non affiliato a Covenant Day School."
     },
     {
+      "text": "Pick your child's entry point and the guide personalizes: the steps in order, the 2027–28 deadlines, and the campus visit for that band. You also get a printable checklist to take with you. Kindergarten runs on its own, earlier calendar. From grade 6, a day on campus and a student interview with the principal are required.",
+      "of": "cdba9dac",
+      "at": [
+        "carmel-christian:guide.headline"
+      ],
+      "t": "Scegli il livello di ingresso di tuo figlio e la guida si personalizza: i passaggi in ordine, le scadenze del 2027–28 e la visita al campus prevista per quel livello. Avrai anche una check-list stampabile da portare con te. Il Kindergarten segue un calendario proprio, più anticipato. Dalla classe 6 in su sono obbligatori una giornata al campus e un colloquio dello studente con il preside."
+    },
+    {
+      "text": "Jan 6, 2027",
+      "of": "262c520d",
+      "at": [
+        "carmel-christian:guide.stats[0].value",
+        "carmel-christian:guide.bands[0].deadlines[1].value",
+        "carmel-christian:guide.bands[0].checklistRows[2].due",
+        "carmel-christian:guide.comparison.rows[0].cells.k"
+      ],
+      "t": "6 gennaio 2027"
+    },
+    {
+      "text": "Kindergarten application deadline — four weeks ahead of grades 1–12",
+      "of": "1fdc631f",
+      "at": [
+        "carmel-christian:guide.stats[0].label"
+      ],
+      "t": "scadenza della domanda per il Kindergarten — quattro settimane prima delle classi 1–12"
+    },
+    {
+      "text": "Feb 3, 2027",
+      "of": "8130a6ba",
+      "at": [
+        "carmel-christian:guide.stats[1].value",
+        "carmel-christian:guide.bands[1].deadlines[0].value",
+        "carmel-christian:guide.bands[1].checklistRows[1].due",
+        "carmel-christian:guide.bands[2].deadlines[0].value",
+        "carmel-christian:guide.bands[2].checklistRows[1].due",
+        "carmel-christian:guide.comparison.rows[0].cells.g15",
+        "carmel-christian:guide.comparison.rows[0].cells.g612"
+      ],
+      "t": "3 febbraio 2027"
+    },
+    {
+      "text": "$250",
+      "of": "a98d0546",
+      "at": [
+        "carmel-christian:guide.stats[2].value"
+      ],
+      "t": "$250"
+    },
+    {
+      "text": "application fee — non-refundable, on-campus testing included",
+      "of": "6b7ac3ec",
+      "at": [
+        "carmel-christian:guide.stats[2].label"
+      ],
+      "t": "quota di domanda — non rimborsabile, prove al campus incluse"
+    },
+    {
+      "text": "Apply online with the fee. The application system then emails your pastor and teacher for their recommendations.",
+      "of": "ae5f68ed",
+      "at": [
+        "carmel-christian:guide.rules[0].text"
+      ],
+      "t": "Fai domanda online e paga la quota. Il sistema delle domande invia poi un'e-mail al tuo pastore e all'insegnante per chiedere le loro raccomandazioni."
+    },
+    {
+      "text": "Deadlines first, then rolling admission.",
+      "of": "83d4ad87",
+      "at": [
+        "carmel-christian:guide.rules[1].title"
+      ],
+      "t": "Prima le scadenze, poi l'ammissione continua."
+    },
+    {
+      "text": "Every date below is the 2027–28 cycle. After the deadlines the school still accepts applications on a continuing basis, as space allows.",
+      "of": "3d5cab19",
+      "at": [
+        "carmel-christian:guide.rules[1].text"
+      ],
+      "t": "Tutte le date qui sotto si riferiscono al ciclo 2027–28. Dopo le scadenze la scuola continua ad accettare domande in modo continuativo, finché ci sono posti."
+    },
+    {
+      "text": "Every band follows the same main steps. First: tour the school → apply online with the $250 fee → send academic records. Next: pastor and teacher recommendations → the on-campus assessment → a formal interview with both parents. Last: the band’s campus visit → the decision by email → the $500 enrollment fee. What changes between bands is the deadline, the decision date and the campus visit. Grades 6–12 also add a student interview.",
+      "of": "2a775661",
+      "at": [
+        "carmel-christian:guide.spineNote"
+      ],
+      "t": "Ogni livello segue gli stessi passaggi principali. Prima: visitare la scuola → presentare la domanda online con la quota di $250 → inviare i documenti scolastici. Poi: raccomandazioni del pastore e dell'insegnante → la valutazione al campus → un colloquio formale con entrambi i genitori. Infine: la visita al campus prevista per il livello → la decisione via e-mail → la quota di iscrizione di $500. Tra un livello e l'altro cambiano la scadenza, la data della decisione e la visita al campus. Le classi 6–12 aggiungono anche un colloquio con lo studente."
+    },
+    {
+      "text": "Kindergarten",
+      "of": "68541d89",
+      "at": [
+        "carmel-christian:guide.bands[0].label",
+        "carmel-christian:guide.bands[0].title",
+        "trinity-episcopal:guide.bands[0].label",
+        "trinity-episcopal:guide.bands[0].title"
+      ],
+      "t": "Kindergarten"
+    },
+    {
+      "text": "Kindergarten Experience · earliest deadline",
+      "of": "013699ad",
+      "at": [
+        "carmel-christian:guide.bands[0].sublabel"
+      ],
+      "t": "Kindergarten Experience · scadenza più anticipata"
+    },
+    {
+      "text": "Dec 2, 2026",
+      "of": "ad2d8ea3",
+      "at": [
+        "carmel-christian:guide.bands[0].deadlines[0].value"
+      ],
+      "t": "2 dicembre 2026"
+    },
+    {
+      "text": "early application — $100 off the application fee",
+      "of": "c9dd0e31",
+      "at": [
+        "carmel-christian:guide.bands[0].deadlines[0].label"
+      ],
+      "t": "domanda anticipata — $100 di sconto sulla quota di domanda"
+    },
+    {
+      "text": "application deadline",
+      "of": "57b98cb3",
+      "at": [
+        "carmel-christian:guide.bands[0].deadlines[1].label",
+        "carmel-christian:guide.bands[1].deadlines[0].label",
+        "carmel-christian:guide.bands[2].deadlines[0].label"
+      ],
+      "t": "scadenza della domanda"
+    },
+    {
+      "text": "Jan 9, 2027",
+      "of": "76f81f28",
+      "at": [
+        "carmel-christian:guide.bands[0].deadlines[2].value",
+        "carmel-christian:guide.bands[0].checklistRows[7].due"
+      ],
+      "t": "9 gennaio 2027"
+    },
+    {
+      "text": "Kindergarten Experience — a Saturday morning on campus",
+      "of": "a74daa7d",
+      "at": [
+        "carmel-christian:guide.bands[0].deadlines[2].label"
+      ],
+      "t": "Kindergarten Experience — un sabato mattina al campus"
+    },
+    {
+      "text": "Feb 23, 2027",
+      "of": "885cdbcc",
+      "at": [
+        "carmel-christian:guide.bands[0].deadlines[3].value"
+      ],
+      "t": "23 febbraio 2027"
+    },
+    {
+      "text": "decisions begin — for files complete by Feb 2, 2027",
+      "of": "1b8ca1df",
+      "at": [
+        "carmel-christian:guide.bands[0].deadlines[3].label"
+      ],
+      "t": "inizio delle decisioni — per fascicoli completi entro il 2 febbraio 2027"
+    },
+    {
+      "text": "Tour the school",
+      "of": "e12dcc74",
+      "at": [
+        "carmel-christian:guide.bands[0].steps[0].title",
+        "carmel-christian:guide.bands[0].checklistRows[0].action",
+        "carmel-christian:guide.bands[1].steps[0].title",
+        "carmel-christian:guide.bands[1].checklistRows[0].action",
+        "carmel-christian:guide.bands[2].steps[0].title",
+        "carmel-christian:guide.bands[2].checklistRows[0].action"
+      ],
+      "t": "Visitare la scuola"
+    },
+    {
+      "text": "before applying",
+      "of": "1130444e",
+      "at": [
+        "carmel-christian:guide.bands[0].steps[0].tag",
+        "carmel-christian:guide.bands[1].steps[0].tag",
+        "carmel-christian:guide.bands[2].steps[0].tag",
+        "hickory-grove-christian:guide.bands[0].steps[1].tag"
+      ],
+      "t": "prima di fare domanda"
+    },
+    {
+      "text": "Tours for grades K–12 are offered on campus **throughout the week**, and you book one through the school’s website. This cycle’s two open houses were held on **Oct 16, 2026 at 9:30 a.m.** and **Nov 17, 2026 at 6:30 p.m.**, in the Student Center Auditorium.",
+      "of": "ec5f56c1",
+      "at": [
+        "carmel-christian:guide.bands[0].steps[0].detail",
+        "carmel-christian:guide.bands[1].steps[0].detail",
+        "carmel-christian:guide.bands[2].steps[0].detail"
+      ],
+      "t": "Le visite per le classi K–12 si tengono al campus **durante tutta la settimana** e si prenotano dal sito web della scuola. I due open day di questo ciclo si sono svolti il **16 ottobre 2026 alle 9:30 a.m.** e il **17 novembre 2026 alle 6:30 p.m.**, nello Student Center Auditorium."
+    },
+    {
+      "text": "Apply online and pay the $250 fee",
+      "of": "67e79861",
+      "at": [
+        "carmel-christian:guide.bands[0].steps[1].title",
+        "carmel-christian:guide.bands[1].steps[1].title",
+        "carmel-christian:guide.bands[2].steps[1].title"
+      ],
+      "t": "Presentare la domanda online e pagare la quota di $250"
+    },
+    {
+      "text": "by Jan 6",
+      "of": "a2369b3b",
+      "at": [
+        "carmel-christian:guide.bands[0].steps[1].tag"
+      ],
+      "t": "entro il 6 gennaio"
+    },
+    {
+      "text": "Every application is submitted online with a **non-refundable $250 application fee**, which includes on-campus admissions testing. The Kindergarten deadline is **January 6, 2027**. Applications sent by the early deadline, **December 2, 2026**, received **$100 off the fee**. Your child **must be five by July 31st** of the school year. Openings are limited each year, so the school says the date you apply **can affect your child’s chance of admission**. If you applied to Carmel before, contact the Admissions Office before you apply again.",
+      "of": "68769cf2",
+      "at": [
+        "carmel-christian:guide.bands[0].steps[1].detail"
+      ],
+      "t": "Ogni domanda si presenta online con una **quota di domanda non rimborsabile di $250**, che include le prove di ammissione al campus. La scadenza per il Kindergarten è il **6 gennaio 2027**. Le domande inviate entro la scadenza anticipata, il **2 dicembre 2026**, hanno ricevuto **$100 di sconto sulla quota**. Tuo figlio **deve aver compiuto cinque anni entro il 31 luglio** dell'anno scolastico. I posti sono limitati ogni anno, quindi la scuola dice che la data in cui presenti la domanda **può influire sulle possibilità di ammissione di tuo figlio**. Se hai già fatto domanda a Carmel in passato, contatta l'ufficio ammissioni prima di presentarla di nuovo."
+    },
+    {
+      "text": "Send academic records and the birth certificate",
+      "of": "53d88420",
+      "at": [
+        "carmel-christian:guide.bands[0].steps[2].title"
+      ],
+      "t": "Inviare i documenti scolastici e il certificato di nascita"
+    },
+    {
+      "text": "with the file",
+      "of": "32df3f8c",
+      "at": [
+        "carmel-christian:guide.bands[0].steps[2].tag",
+        "carmel-christian:guide.bands[1].steps[2].tag",
+        "carmel-christian:guide.bands[2].steps[2].tag"
+      ],
+      "t": "con il fascicolo"
+    },
+    {
+      "text": "Official copies of your child’s records are required, **including the first quarter of the 2026–27 school year**. Send report cards, transcripts, standardized testing, any earlier academic or developmental testing, and a **birth certificate**.",
+      "of": "daba4516",
+      "at": [
+        "carmel-christian:guide.bands[0].steps[2].detail",
+        "carmel-christian:guide.bands[1].steps[2].detail",
+        "carmel-christian:guide.bands[2].steps[2].detail"
+      ],
+      "t": "Sono richieste copie ufficiali dei documenti di tuo figlio, **compreso il primo trimestre dell'anno scolastico 2026–27**. Invia pagelle, certificati scolastici, test standardizzati, eventuali valutazioni scolastiche o dello sviluppo precedenti e un **certificato di nascita**."
+    },
+    {
+      "text": "Pastor and teacher recommendations",
+      "of": "fdc2d5fb",
+      "at": [
+        "carmel-christian:guide.bands[0].steps[3].title",
+        "carmel-christian:guide.bands[1].steps[3].title",
+        "carmel-christian:guide.bands[2].steps[3].title"
+      ],
+      "t": "Raccomandazioni del pastore e dell'insegnante"
+    },
+    {
+      "text": "sent for you",
+      "of": "51315da3",
+      "at": [
+        "carmel-christian:guide.bands[0].steps[3].tag",
+        "carmel-christian:guide.bands[1].steps[3].tag",
+        "carmel-christian:guide.bands[2].steps[3].tag"
+      ],
+      "t": "inviate per te"
+    },
+    {
+      "text": "Recommendations from **your family’s pastor** and **your child’s teacher(s)** are required. You enter their email addresses in the application, and the system **sends the requests and collects the replies** for you. The school does not say how many teacher recommendations it needs.",
+      "of": "a2a5ff2a",
+      "at": [
+        "carmel-christian:guide.bands[0].steps[3].detail",
+        "carmel-christian:guide.bands[1].steps[3].detail",
+        "carmel-christian:guide.bands[2].steps[3].detail"
+      ],
+      "t": "Sono richieste le raccomandazioni del **pastore della tua famiglia** e **dell'insegnante (o degli insegnanti) di tuo figlio**. Inserisci i loro indirizzi e-mail nella domanda e il sistema **invia le richieste e raccoglie le risposte** per te. La scuola non dice quante raccomandazioni degli insegnanti servono."
+    },
+    {
+      "text": "The on-campus assessment",
+      "of": "fa99cf31",
+      "at": [
+        "carmel-christian:guide.bands[0].steps[4].title",
+        "carmel-christian:guide.bands[1].steps[4].title",
+        "carmel-christian:guide.bands[2].steps[4].title"
+      ],
+      "t": "La valutazione al campus"
+    },
+    {
+      "text": "scheduled by the office",
+      "of": "58b1f56e",
+      "at": [
+        "carmel-christian:guide.bands[0].steps[4].tag",
+        "carmel-christian:guide.bands[1].steps[4].tag",
+        "carmel-christian:guide.bands[2].steps[4].tag"
+      ],
+      "t": "fissata dall'ufficio"
+    },
+    {
+      "text": "Every applicant is **educationally assessed** on campus. The **Admissions Office schedules** the testing, and it costs **nothing extra**, since the application fee covers it. The school does not name the test it uses.",
+      "of": "f28bf2ba",
+      "at": [
+        "carmel-christian:guide.bands[0].steps[4].detail",
+        "carmel-christian:guide.bands[1].steps[4].detail",
+        "carmel-christian:guide.bands[2].steps[4].detail"
+      ],
+      "t": "Ogni candidato **sostiene una valutazione scolastica** al campus. È **l'ufficio ammissioni a fissare** le prove, che **non costano nulla in più**, perché sono coperte dalla quota di domanda. La scuola non indica quale test utilizza."
+    },
+    {
+      "text": "Interview with both parents",
+      "of": "0262c626",
+      "at": [
+        "carmel-christian:guide.bands[0].steps[5].title",
+        "carmel-christian:guide.bands[1].steps[5].title"
+      ],
+      "t": "Colloquio con entrambi i genitori"
+    },
+    {
+      "text": "The school schedules **a formal interview with both parents**. In its words: \"Carmel serves families who are Christ-followers. The primary purpose of this interview is for the parents to share their personal story of their faith in Jesus.\"",
+      "of": "0d91e52d",
+      "at": [
+        "carmel-christian:guide.bands[0].steps[5].detail",
+        "carmel-christian:guide.bands[1].steps[5].detail"
+      ],
+      "t": "La scuola fissa **un colloquio formale con entrambi i genitori**. Con le sue parole: \"Carmel accoglie famiglie che seguono Cristo. Lo scopo principale di questo colloquio è che i genitori raccontino la loro storia personale di fede in Gesù.\""
+    },
+    {
+      "text": "The Kindergarten Experience",
+      "of": "868e587c",
+      "at": [
+        "carmel-christian:guide.bands[0].steps[6].title"
+      ],
+      "t": "La Kindergarten Experience"
+    },
+    {
+      "text": "Jan 9",
+      "of": "aa22a4c9",
+      "at": [
+        "carmel-christian:guide.bands[0].steps[6].tag"
+      ],
+      "t": "9 gennaio"
+    },
+    {
+      "text": "Kindergarten applicants spend **a Saturday morning on campus** as part of admissions. This cycle it is **Saturday, January 9, 2027**.",
+      "of": "667d50e4",
+      "at": [
+        "carmel-christian:guide.bands[0].steps[6].detail"
+      ],
+      "t": "I candidati al Kindergarten trascorrono **un sabato mattina al campus** come parte dell'ammissione. In questo ciclo è **sabato 9 gennaio 2027**."
+    },
+    {
+      "text": "The decision, by email",
+      "of": "114472ff",
+      "at": [
+        "carmel-christian:guide.bands[0].steps[7].title",
+        "carmel-christian:guide.bands[1].steps[7].title",
+        "carmel-christian:guide.bands[2].steps[7].title"
+      ],
+      "t": "La decisione, via e-mail"
+    },
+    {
+      "text": "from Feb 23",
+      "of": "5cf6c9c7",
+      "at": [
+        "carmel-christian:guide.bands[0].steps[7].tag"
+      ],
+      "t": "dal 23 febbraio"
+    },
+    {
+      "text": "Once every step is done, the **Admissions Committee** makes a final review and emails the family its decision. Kindergarten decisions **begin February 23, 2027**, for applicants whose files are **complete by February 2, 2027**. No time of day is published.",
+      "of": "955b866d",
+      "at": [
+        "carmel-christian:guide.bands[0].steps[7].detail"
+      ],
+      "t": "Una volta completati tutti i passaggi, la **Commissione Ammissioni** fa un esame finale e comunica la decisione alla famiglia via e-mail. Le decisioni per il Kindergarten **iniziano il 23 febbraio 2027**, per i candidati con il fascicolo **completo entro il 2 febbraio 2027**. Non è pubblicato alcun orario."
+    },
+    {
+      "text": "Enroll and pay the enrollment fee",
+      "of": "765b712f",
+      "at": [
+        "carmel-christian:guide.bands[0].steps[8].title",
+        "carmel-christian:guide.bands[1].steps[8].title",
+        "carmel-christian:guide.bands[2].steps[8].title"
+      ],
+      "t": "Iscriversi e pagare la quota di iscrizione"
+    },
+    {
+      "text": "at enrollment",
+      "of": "84e97f78",
+      "at": [
+        "carmel-christian:guide.bands[0].steps[8].tag",
+        "carmel-christian:guide.bands[1].steps[8].tag",
+        "carmel-christian:guide.bands[2].steps[8].tag"
+      ],
+      "t": "all'iscrizione"
+    },
+    {
+      "text": "On the school’s **2026–27 fee schedule**, Kindergarten has a **non-refundable $500 Enrollment Fee**, paid in full at enrollment. The school updates its fees **each February** for the next school year, so check the 2027–28 amount then. No due date for enrolling after a decision is published.",
+      "of": "ce824821",
+      "at": [
+        "carmel-christian:guide.bands[0].steps[8].detail"
+      ],
+      "t": "Nel **tariffario 2026–27** della scuola, il Kindergarten prevede una **quota di iscrizione (Enrollment Fee) non rimborsabile di $500**, da pagare per intero all'iscrizione. La scuola aggiorna le sue quote **ogni febbraio** per l'anno scolastico successivo, quindi verifica allora l'importo del 2027–28. Non è pubblicata alcuna scadenza per iscriversi dopo la decisione."
+    },
+    {
+      "text": "Your deadline is Jan 6, 2027.",
+      "of": "d34e1d32",
+      "at": [
+        "carmel-christian:guide.bands[0].checklistCallout.lead"
+      ],
+      "t": "La tua scadenza è il 6 gennaio 2027."
+    },
+    {
+      "text": "Decisions begin Feb 23, 2027, for files complete by Feb 2, 2027. Kindergarten openings are limited, and the school says the date you apply can affect admission. After the deadline, applications are still accepted on a continuing basis, as space allows.",
+      "of": "e751c99a",
+      "at": [
+        "carmel-christian:guide.bands[0].checklistCallout.text"
+      ],
+      "t": "Le decisioni iniziano il 23 febbraio 2027, per i fascicoli completi entro il 2 febbraio 2027. I posti in Kindergarten sono limitati, e la scuola dice che la data in cui presenti la domanda può influire sull'ammissione. Dopo la scadenza, le domande vengono ancora accettate in modo continuativo, finché ci sono posti."
+    },
+    {
+      "text": "Tours run throughout the week; book one on the school’s website.",
+      "of": "85be6ede",
+      "at": [
+        "carmel-christian:guide.bands[0].checklistRows[0].detail",
+        "carmel-christian:guide.bands[1].checklistRows[0].detail",
+        "carmel-christian:guide.bands[2].checklistRows[0].detail"
+      ],
+      "t": "Le visite si tengono durante tutta la settimana; prenotane una dal sito web della scuola."
+    },
+    {
+      "text": "Before applying",
+      "of": "4537836e",
+      "at": [
+        "carmel-christian:guide.bands[0].checklistRows[0].due",
+        "carmel-christian:guide.bands[0].checklistRows[1].due",
+        "carmel-christian:guide.bands[1].checklistRows[0].due",
+        "carmel-christian:guide.bands[2].checklistRows[0].due",
+        "hickory-grove-christian:guide.bands[0].checklistRows[1].due"
+      ],
+      "t": "Prima di fare domanda"
+    },
+    {
+      "text": "Check the age cutoff",
+      "of": "ae08c220",
+      "at": [
+        "carmel-christian:guide.bands[0].checklistRows[1].action"
+      ],
+      "t": "Verificare il limite di età"
+    },
+    {
+      "text": "Your child must be five by July 31st of the school year.",
+      "of": "35bc1721",
+      "at": [
+        "carmel-christian:guide.bands[0].checklistRows[1].detail"
+      ],
+      "t": "Tuo figlio deve aver compiuto cinque anni entro il 31 luglio dell'anno scolastico."
+    },
+    {
+      "text": "Apply online and pay the $250 application fee",
+      "of": "0f272457",
+      "at": [
+        "carmel-christian:guide.bands[0].checklistRows[2].action",
+        "carmel-christian:guide.bands[1].checklistRows[1].action",
+        "carmel-christian:guide.bands[2].checklistRows[1].action"
+      ],
+      "t": "Presentare la domanda online e pagare la quota di domanda di $250"
+    },
+    {
+      "text": "Non-refundable; covers on-campus testing. The $100 early discount ended Dec 2, 2026.",
+      "of": "cdce7ac3",
+      "at": [
+        "carmel-christian:guide.bands[0].checklistRows[2].detail"
+      ],
+      "t": "Non rimborsabile; copre le prove al campus. Lo sconto anticipato di $100 è terminato il 2 dicembre 2026."
+    },
+    {
+      "text": "Send official records and the birth certificate",
+      "of": "d96443b6",
+      "at": [
+        "carmel-christian:guide.bands[0].checklistRows[3].action"
+      ],
+      "t": "Inviare i documenti ufficiali e il certificato di nascita"
+    },
+    {
+      "text": "Include the first quarter of 2026–27. Decisions begin Feb 23 for files complete by Feb 2, 2027.",
+      "of": "e0cb841d",
+      "at": [
+        "carmel-christian:guide.bands[0].checklistRows[3].detail"
+      ],
+      "t": "Includi il primo trimestre del 2026–27. Le decisioni iniziano il 23 febbraio per i fascicoli completi entro il 2 febbraio 2027."
+    },
+    {
+      "text": "With the file",
+      "of": "7b9abe2c",
+      "at": [
+        "carmel-christian:guide.bands[0].checklistRows[3].due",
+        "carmel-christian:guide.bands[1].checklistRows[2].due",
+        "carmel-christian:guide.bands[2].checklistRows[2].due"
+      ],
+      "t": "Con il fascicolo"
+    },
+    {
+      "text": "Enter your pastor’s and teacher’s email addresses",
+      "of": "39866c96",
+      "at": [
+        "carmel-christian:guide.bands[0].checklistRows[4].action",
+        "carmel-christian:guide.bands[1].checklistRows[3].action",
+        "carmel-christian:guide.bands[2].checklistRows[3].action"
+      ],
+      "t": "Inserire gli indirizzi e-mail del pastore e dell'insegnante"
+    },
+    {
+      "text": "The application system sends each recommendation request and collects the reply.",
+      "of": "cf166afa",
+      "at": [
+        "carmel-christian:guide.bands[0].checklistRows[4].detail",
+        "carmel-christian:guide.bands[1].checklistRows[3].detail",
+        "carmel-christian:guide.bands[2].checklistRows[3].detail"
+      ],
+      "t": "Il sistema delle domande invia ogni richiesta di raccomandazione e ne raccoglie la risposta."
+    },
+    {
+      "text": "With the application",
+      "of": "72b1bf58",
+      "at": [
+        "carmel-christian:guide.bands[0].checklistRows[4].due",
+        "carmel-christian:guide.bands[1].checklistRows[3].due",
+        "carmel-christian:guide.bands[2].checklistRows[3].due",
+        "hickory-grove-christian:guide.bands[0].checklistRows[3].due",
+        "hickory-grove-christian:guide.bands[1].checklistRows[2].due",
+        "hickory-grove-christian:guide.bands[2].checklistRows[2].due",
+        "hickory-grove-christian:guide.bands[3].checklistRows[2].due",
+        "hickory-grove-christian:guide.bands[4].checklistRows[1].due",
+        "hickory-grove-christian:guide.bands[4].checklistRows[2].due",
+        "hickory-grove-christian:guide.bands[4].checklistRows[3].due"
+      ],
+      "t": "Insieme alla domanda"
+    },
+    {
+      "text": "Complete the on-campus assessment",
+      "of": "ddeeae2a",
+      "at": [
+        "carmel-christian:guide.bands[0].checklistRows[5].action",
+        "carmel-christian:guide.bands[1].checklistRows[4].action",
+        "carmel-christian:guide.bands[2].checklistRows[4].action"
+      ],
+      "t": "Sostenere la valutazione al campus"
+    },
+    {
+      "text": "Scheduled by the Admissions Office, at no extra charge.",
+      "of": "4519a34c",
+      "at": [
+        "carmel-christian:guide.bands[0].checklistRows[5].detail",
+        "carmel-christian:guide.bands[1].checklistRows[4].detail",
+        "carmel-christian:guide.bands[2].checklistRows[4].detail"
+      ],
+      "t": "Fissata dall'ufficio ammissioni, senza costi aggiuntivi."
+    },
+    {
+      "text": "When scheduled",
+      "of": "3949e452",
+      "at": [
+        "carmel-christian:guide.bands[0].checklistRows[5].due",
+        "carmel-christian:guide.bands[0].checklistRows[6].due",
+        "carmel-christian:guide.bands[1].checklistRows[4].due",
+        "carmel-christian:guide.bands[1].checklistRows[5].due",
+        "carmel-christian:guide.bands[2].checklistRows[4].due",
+        "carmel-christian:guide.bands[2].checklistRows[5].due",
+        "carmel-christian:guide.bands[2].checklistRows[6].due",
+        "carmel-christian:guide.bands[2].checklistRows[7].due"
+      ],
+      "t": "Quando fissato"
+    },
+    {
+      "text": "Attend the interview with both parents",
+      "of": "bc104043",
+      "at": [
+        "carmel-christian:guide.bands[0].checklistRows[6].action",
+        "carmel-christian:guide.bands[1].checklistRows[5].action",
+        "carmel-christian:guide.bands[2].checklistRows[5].action"
+      ],
+      "t": "Partecipare al colloquio con entrambi i genitori"
+    },
+    {
+      "text": "A chance for parents to share their personal story of their faith in Jesus.",
+      "of": "2027d9ef",
+      "at": [
+        "carmel-christian:guide.bands[0].checklistRows[6].detail",
+        "carmel-christian:guide.bands[1].checklistRows[5].detail",
+        "carmel-christian:guide.bands[2].checklistRows[5].detail"
+      ],
+      "t": "Un'occasione per i genitori di raccontare la loro storia personale di fede in Gesù."
+    },
+    {
+      "text": "Bring your child to the Kindergarten Experience",
+      "of": "a37f6f02",
+      "at": [
+        "carmel-christian:guide.bands[0].checklistRows[7].action"
+      ],
+      "t": "Portare tuo figlio alla Kindergarten Experience"
+    },
+    {
+      "text": "A Saturday morning on campus.",
+      "of": "161a41f1",
+      "at": [
+        "carmel-christian:guide.bands[0].checklistRows[7].detail"
+      ],
+      "t": "Un sabato mattina al campus."
+    },
+    {
+      "text": "Watch for the decision email",
+      "of": "372b331a",
+      "at": [
+        "carmel-christian:guide.bands[0].checklistRows[8].action",
+        "carmel-christian:guide.bands[1].checklistRows[7].action",
+        "carmel-christian:guide.bands[2].checklistRows[8].action",
+        "trinity-episcopal:guide.bands[0].checklistRows[7].action",
+        "trinity-episcopal:guide.bands[1].checklistRows[7].action",
+        "charlotte-prep:guide.bands[0].checklistRows[5].action",
+        "charlotte-prep:guide.bands[1].checklistRows[5].action"
+      ],
+      "t": "Attendere l’email con la decisione"
+    },
+    {
+      "text": "For files complete by Feb 2, 2027.",
+      "of": "5a273061",
+      "at": [
+        "carmel-christian:guide.bands[0].checklistRows[8].detail"
+      ],
+      "t": "Per i fascicoli completi entro il 2 febbraio 2027."
+    },
+    {
+      "text": "From Feb 23, 2027",
+      "of": "c92311a2",
+      "at": [
+        "carmel-christian:guide.bands[0].checklistRows[8].due"
+      ],
+      "t": "Dal 23 febbraio 2027"
+    },
+    {
+      "text": "Enroll and pay the $500 Enrollment Fee",
+      "of": "471a6900",
+      "at": [
+        "carmel-christian:guide.bands[0].checklistRows[9].action"
+      ],
+      "t": "Iscriversi e pagare la quota di iscrizione (Enrollment Fee) di $500"
+    },
+    {
+      "text": "Non-refundable, on the 2026–27 fee schedule; fees are updated each February.",
+      "of": "a9084eac",
+      "at": [
+        "carmel-christian:guide.bands[0].checklistRows[9].detail",
+        "carmel-christian:guide.bands[1].checklistRows[8].detail",
+        "carmel-christian:guide.bands[2].checklistRows[9].detail"
+      ],
+      "t": "Non rimborsabile, secondo il tariffario 2026–27; le quote vengono aggiornate ogni febbraio."
+    },
+    {
+      "text": "At enrollment",
+      "of": "d5a0a318",
+      "at": [
+        "carmel-christian:guide.bands[0].checklistRows[9].due",
+        "carmel-christian:guide.bands[1].checklistRows[8].due",
+        "carmel-christian:guide.bands[2].checklistRows[9].due"
+      ],
+      "t": "All'iscrizione"
+    },
+    {
+      "text": "Shadow visit on request",
+      "of": "970cb70e",
+      "at": [
+        "carmel-christian:guide.bands[1].sublabel"
+      ],
+      "t": "Visita di affiancamento su richiesta"
+    },
+    {
+      "text": "Feb 5, 2027",
+      "of": "39361ea8",
+      "at": [
+        "carmel-christian:guide.bands[1].deadlines[1].value",
+        "carmel-christian:guide.bands[2].deadlines[1].value"
+      ],
+      "t": "5 febbraio 2027"
+    },
+    {
+      "text": "financial aid application deadline",
+      "of": "114922e8",
+      "at": [
+        "carmel-christian:guide.bands[1].deadlines[1].label",
+        "carmel-christian:guide.bands[2].deadlines[1].label"
+      ],
+      "t": "scadenza della domanda di aiuto finanziario"
+    },
+    {
+      "text": "Mar 16, 2027",
+      "of": "a5b06367",
+      "at": [
+        "carmel-christian:guide.bands[1].deadlines[2].value",
+        "carmel-christian:guide.bands[2].deadlines[2].value"
+      ],
+      "t": "16 marzo 2027"
+    },
+    {
+      "text": "decisions begin — for files complete by Mar 2, 2027",
+      "of": "d59eb5d6",
+      "at": [
+        "carmel-christian:guide.bands[1].deadlines[2].label",
+        "carmel-christian:guide.bands[2].deadlines[2].label"
+      ],
+      "t": "inizio delle decisioni — per fascicoli completi entro il 2 marzo 2027"
+    },
+    {
+      "text": "by Feb 3",
+      "of": "9ee97468",
+      "at": [
+        "carmel-christian:guide.bands[1].steps[1].tag",
+        "carmel-christian:guide.bands[2].steps[1].tag"
+      ],
+      "t": "entro il 3 febbraio"
+    },
+    {
+      "text": "Every application is submitted online with a **non-refundable $250 application fee**, which includes on-campus admissions testing. The deadline for grades 1–12 is **February 3, 2027**. If you applied to Carmel before, contact the Admissions Office before you apply again.",
+      "of": "0e98a444",
+      "at": [
+        "carmel-christian:guide.bands[1].steps[1].detail"
+      ],
+      "t": "Ogni domanda si presenta online con una **quota di domanda non rimborsabile di $250**, che include le prove di ammissione al campus. La scadenza per le classi 1–12 è il **3 febbraio 2027**. Se hai già fatto domanda a Carmel in passato, contatta l'ufficio ammissioni prima di presentarla di nuovo."
+    },
+    {
+      "text": "Send official academic records",
+      "of": "e3cd9f21",
+      "at": [
+        "carmel-christian:guide.bands[1].steps[2].title",
+        "carmel-christian:guide.bands[1].checklistRows[2].action",
+        "carmel-christian:guide.bands[2].steps[2].title",
+        "carmel-christian:guide.bands[2].checklistRows[2].action"
+      ],
+      "t": "Inviare i documenti scolastici ufficiali"
+    },
+    {
+      "text": "A shadow visit, if you ask for one",
+      "of": "9817a285",
+      "at": [
+        "carmel-christian:guide.bands[1].steps[6].title"
+      ],
+      "t": "Una visita di affiancamento, se la richiedi"
+    },
+    {
+      "text": "optional",
+      "of": "49c5d8f9",
+      "at": [
+        "carmel-christian:guide.bands[1].steps[6].tag"
+      ],
+      "t": "facoltativa"
+    },
+    {
+      "text": "Students applying for grades 1–5 **may request a shadow visit**. It is **not required** in this band.",
+      "of": "2217d190",
+      "at": [
+        "carmel-christian:guide.bands[1].steps[6].detail"
+      ],
+      "t": "Gli studenti che fanno domanda per le classi 1–5 **possono richiedere una visita di affiancamento**. In questo livello **non è obbligatoria**."
+    },
+    {
+      "text": "from Mar 16",
+      "of": "96c996a4",
+      "at": [
+        "carmel-christian:guide.bands[1].steps[7].tag",
+        "carmel-christian:guide.bands[2].steps[7].tag"
+      ],
+      "t": "dal 16 marzo"
+    },
+    {
+      "text": "Once every step is done, the **Admissions Committee** makes a final review and emails the family its decision. Decisions for grades 1–12 **begin March 16, 2027**, for applicants whose files are **complete by March 2, 2027**. No time of day is published.",
+      "of": "4368f929",
+      "at": [
+        "carmel-christian:guide.bands[1].steps[7].detail",
+        "carmel-christian:guide.bands[2].steps[7].detail"
+      ],
+      "t": "Una volta completati tutti i passaggi, la **Commissione Ammissioni** fa un esame finale e comunica la decisione alla famiglia via e-mail. Le decisioni per le classi 1–12 **iniziano il 16 marzo 2027**, per i candidati con il fascicolo **completo entro il 2 marzo 2027**. Non è pubblicato alcun orario."
+    },
+    {
+      "text": "On the school’s **2026–27 fee schedule**, grades 1–5 carry a **non-refundable $500 fee**, paid in full at enrollment. The schedule calls it a Re-enrollment Fee. The school updates its fees **each February** for the next school year, so check the 2027–28 amount then. No due date for enrolling after a decision is published.",
+      "of": "ed4a86c8",
+      "at": [
+        "carmel-christian:guide.bands[1].steps[8].detail"
+      ],
+      "t": "Nel **tariffario 2026–27** della scuola, le classi 1–5 prevedono una **quota non rimborsabile di $500**, da pagare per intero all'iscrizione. Nel tariffario si chiama Re-enrollment Fee. La scuola aggiorna le sue quote **ogni febbraio** per l'anno scolastico successivo, quindi verifica allora l'importo del 2027–28. Non è pubblicata alcuna scadenza per iscriversi dopo la decisione."
+    },
+    {
+      "text": "Your deadline is Feb 3, 2027.",
+      "of": "09549fe7",
+      "at": [
+        "carmel-christian:guide.bands[1].checklistCallout.lead",
+        "carmel-christian:guide.bands[2].checklistCallout.lead"
+      ],
+      "t": "La tua scadenza è il 3 febbraio 2027."
+    },
+    {
+      "text": "Decisions begin Mar 16, 2027, for files complete by Mar 2, 2027. Records must include the first quarter of the 2026–27 school year. After the deadline, applications are still accepted on a continuing basis, as space allows.",
+      "of": "debc3386",
+      "at": [
+        "carmel-christian:guide.bands[1].checklistCallout.text"
+      ],
+      "t": "Le decisioni iniziano il 16 marzo 2027, per i fascicoli completi entro il 2 marzo 2027. I documenti devono includere il primo trimestre dell'anno scolastico 2026–27. Dopo la scadenza, le domande vengono ancora accettate in modo continuativo, finché ci sono posti."
+    },
+    {
+      "text": "Non-refundable; covers on-campus testing.",
+      "of": "2d3ab6fb",
+      "at": [
+        "carmel-christian:guide.bands[1].checklistRows[1].detail"
+      ],
+      "t": "Non rimborsabile; copre le prove al campus."
+    },
+    {
+      "text": "Include the first quarter of 2026–27 and a birth certificate. Decisions begin Mar 16 for files complete by Mar 2, 2027.",
+      "of": "f4f580ab",
+      "at": [
+        "carmel-christian:guide.bands[1].checklistRows[2].detail",
+        "carmel-christian:guide.bands[2].checklistRows[2].detail"
+      ],
+      "t": "Includi il primo trimestre del 2026–27 e un certificato di nascita. Le decisioni iniziano il 16 marzo per i fascicoli completi entro il 2 marzo 2027."
+    },
+    {
+      "text": "Request a shadow visit, if you want one",
+      "of": "a2203dae",
+      "at": [
+        "carmel-christian:guide.bands[1].checklistRows[6].action"
+      ],
+      "t": "Richiedere una visita di affiancamento, se lo desideri"
+    },
+    {
+      "text": "Optional for grades 1–5.",
+      "of": "5e087339",
+      "at": [
+        "carmel-christian:guide.bands[1].checklistRows[6].detail"
+      ],
+      "t": "Facoltativa per le classi 1–5."
+    },
+    {
+      "text": "Optional",
+      "of": "fdd15019",
+      "at": [
+        "carmel-christian:guide.bands[1].checklistRows[6].due"
+      ],
+      "t": "Facoltativo"
+    },
+    {
+      "text": "For files complete by Mar 2, 2027.",
+      "of": "8437d612",
+      "at": [
+        "carmel-christian:guide.bands[1].checklistRows[7].detail",
+        "carmel-christian:guide.bands[2].checklistRows[8].detail"
+      ],
+      "t": "Per i fascicoli completi entro il 2 marzo 2027."
+    },
+    {
+      "text": "From Mar 16, 2027",
+      "of": "74478c1d",
+      "at": [
+        "carmel-christian:guide.bands[1].checklistRows[7].due",
+        "carmel-christian:guide.bands[2].checklistRows[8].due"
+      ],
+      "t": "Dal 16 marzo 2027"
+    },
+    {
+      "text": "Enroll and pay the $500 fee",
+      "of": "39df9660",
+      "at": [
+        "carmel-christian:guide.bands[1].checklistRows[8].action",
+        "carmel-christian:guide.bands[2].checklistRows[9].action"
+      ],
+      "t": "Iscriversi e pagare la quota di $500"
+    },
+    {
+      "text": "Required campus day + student interview",
+      "of": "7211ef2a",
+      "at": [
+        "carmel-christian:guide.bands[2].sublabel"
+      ],
+      "t": "Giornata al campus obbligatoria + colloquio con lo studente"
+    },
+    {
+      "text": "Every application is submitted online with a **non-refundable $250 application fee**, which includes on-campus admissions testing. The deadline for grades 1–12 is **February 3, 2027**. If you applied to Carmel before, contact the Admissions Office before you apply again. International students in grades 9–12 apply through the school’s separate **International Student Program**, which has its own procedures.",
+      "of": "528c27df",
+      "at": [
+        "carmel-christian:guide.bands[2].steps[1].detail"
+      ],
+      "t": "Ogni domanda si presenta online con una **quota di domanda non rimborsabile di $250**, che include le prove di ammissione al campus. La scadenza per le classi 1–12 è il **3 febbraio 2027**. Se hai già fatto domanda a Carmel in passato, contatta l'ufficio ammissioni prima di presentarla di nuovo. Gli studenti internazionali delle classi 9–12 fanno domanda tramite l'**International Student Program**, un programma separato della scuola con procedure proprie."
+    },
+    {
+      "text": "Parent interview and a student interview",
+      "of": "ee6c0e1c",
+      "at": [
+        "carmel-christian:guide.bands[2].steps[5].title"
+      ],
+      "t": "Colloquio con i genitori e colloquio con lo studente"
+    },
+    {
+      "text": "The school schedules **a formal interview with both parents**. In its words: \"Carmel serves families who are Christ-followers. The primary purpose of this interview is for the parents to share their personal story of their faith in Jesus.\" Applicants for grades 6–12 also have **a brief interview with the principal**.",
+      "of": "ff0b6b5d",
+      "at": [
+        "carmel-christian:guide.bands[2].steps[5].detail"
+      ],
+      "t": "La scuola fissa **un colloquio formale con entrambi i genitori**. Con le sue parole: \"Carmel accoglie famiglie che seguono Cristo. Lo scopo principale di questo colloquio è che i genitori raccontino la loro storia personale di fede in Gesù.\" I candidati alle classi 6–12 hanno anche **un breve colloquio con il preside**."
+    },
+    {
+      "text": "A required day on campus",
+      "of": "8d9562bd",
+      "at": [
+        "carmel-christian:guide.bands[2].steps[6].title"
+      ],
+      "t": "Una giornata al campus obbligatoria"
+    },
+    {
+      "text": "Applicants for grades 6–12 **spend a day on campus** to get \"a taste of student life at Carmel Christian.\" The school says: \"This visit is a requirement for 6th-12th grade students.\"",
+      "of": "e8265271",
+      "at": [
+        "carmel-christian:guide.bands[2].steps[6].detail"
+      ],
+      "t": "I candidati alle classi 6–12 **trascorrono una giornata al campus** per avere \"un assaggio della vita da studente a Carmel Christian\". La scuola dice: \"Questa visita è obbligatoria per gli studenti dalla 6ª alla 12ª classe.\""
+    },
+    {
+      "text": "On the school’s **2026–27 fee schedule**, grades 6–12 carry a **non-refundable $500 fee**, paid in full at enrollment. The schedule calls it a Re-enrollment Fee. The school updates its fees **each February** for the next school year, so check the 2027–28 amount then. No due date for enrolling after a decision is published.",
+      "of": "b8dabcb1",
+      "at": [
+        "carmel-christian:guide.bands[2].steps[8].detail"
+      ],
+      "t": "Nel **tariffario 2026–27** della scuola, le classi 6–12 prevedono una **quota non rimborsabile di $500**, da pagare per intero all'iscrizione. Nel tariffario si chiama Re-enrollment Fee. La scuola aggiorna le sue quote **ogni febbraio** per l'anno scolastico successivo, quindi verifica allora l'importo del 2027–28. Non è pubblicata alcuna scadenza per iscriversi dopo la decisione."
+    },
+    {
+      "text": "Decisions begin Mar 16, 2027, for files complete by Mar 2, 2027. The day on campus is required in this band, and your child also meets briefly with the principal. After the deadline, applications are still accepted on a continuing basis, as space allows.",
+      "of": "af682bf6",
+      "at": [
+        "carmel-christian:guide.bands[2].checklistCallout.text"
+      ],
+      "t": "Le decisioni iniziano il 16 marzo 2027, per i fascicoli completi entro il 2 marzo 2027. In questo livello la giornata al campus è obbligatoria, e tuo figlio fa anche un breve incontro con il preside. Dopo la scadenza, le domande vengono ancora accettate in modo continuativo, finché ci sono posti."
+    },
+    {
+      "text": "Non-refundable; covers on-campus testing. International students in grades 9–12 apply through a separate program.",
+      "of": "6ef560a4",
+      "at": [
+        "carmel-christian:guide.bands[2].checklistRows[1].detail"
+      ],
+      "t": "Non rimborsabile; copre le prove al campus. Gli studenti internazionali delle classi 9–12 fanno domanda tramite un programma separato."
+    },
+    {
+      "text": "Student interview with the principal",
+      "of": "00fbea30",
+      "at": [
+        "carmel-christian:guide.bands[2].checklistRows[6].action"
+      ],
+      "t": "Colloquio dello studente con il preside"
+    },
+    {
+      "text": "A brief interview, required for grades 6–12.",
+      "of": "c9521221",
+      "at": [
+        "carmel-christian:guide.bands[2].checklistRows[6].detail"
+      ],
+      "t": "Un breve colloquio, obbligatorio per le classi 6–12."
+    },
+    {
+      "text": "Spend the required day on campus",
+      "of": "a7f724d9",
+      "at": [
+        "carmel-christian:guide.bands[2].checklistRows[7].action"
+      ],
+      "t": "Trascorrere la giornata al campus obbligatoria"
+    },
+    {
+      "text": "A taste of student life; required for grades 6–12.",
+      "of": "6eae221c",
+      "at": [
+        "carmel-christian:guide.bands[2].checklistRows[7].detail"
+      ],
+      "t": "Un assaggio della vita da studente; obbligatoria per le classi 6–12."
+    },
+    {
+      "text": "Tuition assistance is awarded each year to families who show **verified financial need**. Apply through **FACTS**, the school’s tuition management company. Aid applications are **due February 5, 2027**, two days after the grades 1–12 application deadline. The **Carmel Christian Financial Aid Committee** decides every award.",
+      "of": "2e2e8f84",
+      "at": [
+        "carmel-christian:guide.aid.text"
+      ],
+      "t": "L'assistenza alla retta viene assegnata ogni anno alle famiglie che dimostrano un **bisogno economico verificato**. La domanda si presenta tramite **FACTS**, la società che gestisce le rette per la scuola. Le domande di aiuto **scadono il 5 febbraio 2027**, due giorni dopo la scadenza della domanda per le classi 1–12. È la **Carmel Christian Financial Aid Committee** (commissione per gli aiuti finanziari) a decidere ogni assegnazione."
+    },
+    {
+      "text": "Application deadline",
+      "of": "25e476d3",
+      "at": [
+        "carmel-christian:guide.comparison.rows[0].label"
+      ],
+      "t": "Scadenza della domanda"
+    },
+    {
+      "text": "Early application",
+      "of": "e6a1727a",
+      "at": [
+        "carmel-christian:guide.comparison.rows[1].label"
+      ],
+      "t": "Domanda anticipata"
+    },
+    {
+      "text": "Dec 2, 2026 — $100 off the application fee",
+      "of": "1698b42e",
+      "at": [
+        "carmel-christian:guide.comparison.rows[1].cells.k"
+      ],
+      "t": "2 dicembre 2026 — $100 di sconto sulla quota di domanda"
+    },
+    {
+      "text": "None published",
+      "of": "de8a893d",
+      "at": [
+        "carmel-christian:guide.comparison.rows[1].cells.g15",
+        "carmel-christian:guide.comparison.rows[1].cells.g612"
+      ],
+      "t": "Nessuna pubblicata"
+    },
+    {
+      "text": "Age cutoff",
+      "of": "111418a1",
+      "at": [
+        "carmel-christian:guide.comparison.rows[2].label"
+      ],
+      "t": "Limite di età"
+    },
+    {
+      "text": "Five by July 31st of the school year",
+      "of": "df401f9e",
+      "at": [
+        "carmel-christian:guide.comparison.rows[2].cells.k"
+      ],
+      "t": "Cinque anni compiuti entro il 31 luglio dell'anno scolastico"
+    },
+    {
+      "text": "Records",
+      "of": "593ef94d",
+      "at": [
+        "carmel-christian:guide.comparison.rows[3].label"
+      ],
+      "t": "Documenti"
+    },
+    {
+      "text": "Official records, including the first quarter of 2026–27, and a birth certificate",
+      "of": "26e644e7",
+      "at": [
+        "carmel-christian:guide.comparison.rows[3].cells.all"
+      ],
+      "t": "Documenti ufficiali, compreso il primo trimestre del 2026–27, e un certificato di nascita"
+    },
+    {
+      "text": "Campus visit",
+      "of": "60b548cb",
+      "at": [
+        "carmel-christian:guide.comparison.rows[4].label"
+      ],
+      "t": "Visita al campus"
+    },
+    {
+      "text": "Kindergarten Experience — Saturday, Jan 9, 2027",
+      "of": "b0a5c385",
+      "at": [
+        "carmel-christian:guide.comparison.rows[4].cells.k"
+      ],
+      "t": "Kindergarten Experience — sabato 9 gennaio 2027"
+    },
+    {
+      "text": "Shadow visit — optional, on request",
+      "of": "32389936",
+      "at": [
+        "carmel-christian:guide.comparison.rows[4].cells.g15"
+      ],
+      "t": "Visita di affiancamento — facoltativa, su richiesta"
+    },
+    {
+      "text": "A day on campus — required",
+      "of": "076ba731",
+      "at": [
+        "carmel-christian:guide.comparison.rows[4].cells.g612"
+      ],
+      "t": "Una giornata al campus — obbligatoria"
+    },
+    {
+      "text": "Interviews",
+      "of": "47d728c5",
+      "at": [
+        "carmel-christian:guide.comparison.rows[5].label"
+      ],
+      "t": "Colloqui"
+    },
+    {
+      "text": "Both parents",
+      "of": "066e97ef",
+      "at": [
+        "carmel-christian:guide.comparison.rows[5].cells.k",
+        "carmel-christian:guide.comparison.rows[5].cells.g15"
+      ],
+      "t": "Entrambi i genitori"
+    },
+    {
+      "text": "Both parents + a brief student interview with the principal",
+      "of": "352440d6",
+      "at": [
+        "carmel-christian:guide.comparison.rows[5].cells.g612"
+      ],
+      "t": "Entrambi i genitori + un breve colloquio dello studente con il preside"
+    },
+    {
+      "text": "Decisions begin",
+      "of": "9e3745d5",
+      "at": [
+        "carmel-christian:guide.comparison.rows[6].label"
+      ],
+      "t": "Inizio delle decisioni"
+    },
+    {
+      "text": "Feb 23, 2027 — files complete by Feb 2, 2027",
+      "of": "d2808615",
+      "at": [
+        "carmel-christian:guide.comparison.rows[6].cells.k"
+      ],
+      "t": "23 febbraio 2027 — fascicoli completi entro il 2 febbraio 2027"
+    },
+    {
+      "text": "Mar 16, 2027 — files complete by Mar 2, 2027",
+      "of": "e4791673",
+      "at": [
+        "carmel-christian:guide.comparison.rows[6].cells.g15",
+        "carmel-christian:guide.comparison.rows[6].cells.g612"
+      ],
+      "t": "16 marzo 2027 — fascicoli completi entro il 2 marzo 2027"
+    },
+    {
+      "text": "A non-refundable $250 application fee that includes on-campus testing · pastor and teacher recommendations, requested by the application system · an on-campus assessment the school schedules and does not name · a formal interview with both parents about their faith in Jesus · a decision by email after the Admissions Committee’s final review · a non-refundable $500 fee at enrollment on the 2026–27 fee schedule · applications accepted on a continuing basis after the deadlines, as space allows",
+      "of": "e3da018d",
+      "at": [
+        "carmel-christian:guide.comparison.rows[7].cells.all"
+      ],
+      "t": "Una quota di domanda non rimborsabile di $250 che include le prove al campus · raccomandazioni del pastore e dell'insegnante, richieste dal sistema delle domande · una valutazione al campus fissata dalla scuola, che non ne indica il nome · un colloquio formale con entrambi i genitori sulla loro fede in Gesù · una decisione via e-mail dopo l'esame finale della Commissione Ammissioni · una quota non rimborsabile di $500 all'iscrizione, secondo il tariffario 2026–27 · domande accettate in modo continuativo dopo le scadenze, finché ci sono posti"
+    },
+    {
+      "text": "1145 Pineville-Matthews Road, Matthews, NC 28105 · admissions 704-849-9723, option 2 · admissions@carmelchristian.org",
+      "of": "7ace64ab",
+      "at": [
+        "carmel-christian:guide.contacts.address"
+      ],
+      "t": "1145 Pineville-Matthews Road, Matthews, NC 28105 · ammissioni 704-849-9723, opzione 2 · admissions@carmelchristian.org"
+    },
+    {
+      "text": "704-849-9723, option 2 · admissions@carmelchristian.org",
+      "of": "076beaaf",
+      "at": [
+        "carmel-christian:guide.contacts.people[0].detail"
+      ],
+      "t": "704-849-9723, opzione 2 · admissions@carmelchristian.org"
+    },
+    {
+      "text": "Director of Admissions",
+      "of": "7693bd9c",
+      "at": [
+        "carmel-christian:guide.contacts.people[1].detail"
+      ],
+      "t": "Direttrice delle Ammissioni"
+    },
+    {
+      "text": "Admissions Assistant",
+      "of": "a76bd20f",
+      "at": [
+        "carmel-christian:guide.contacts.people[2].detail",
+        "carmel-christian:guide.contacts.people[3].detail",
+        "carmel-christian:guide.contacts.people[4].detail"
+      ],
+      "t": "Assistente alle ammissioni"
+    },
+    {
+      "text": "Apply: the online application at carmelchristian.org · it sends your pastor and teacher recommendation requests for you",
+      "of": "bc45f7ca",
+      "at": [
+        "carmel-christian:guide.checklist.portalNote"
+      ],
+      "t": "Domanda: la domanda online su carmelchristian.org · invia per te le richieste di raccomandazione al pastore e all'insegnante"
+    },
+    {
+      "text": "Apply for tuition assistance through FACTS, the school’s tuition management company.",
+      "of": "f359ec9d",
+      "at": [
+        "carmel-christian:guide.checklist.aidPanel.items[0]"
+      ],
+      "t": "Fai domanda di assistenza alla retta tramite FACTS, la società che gestisce le rette per la scuola."
+    },
+    {
+      "text": "Aid applications are due February 5, 2027.",
+      "of": "c08009c2",
+      "at": [
+        "carmel-christian:guide.checklist.aidPanel.items[1]"
+      ],
+      "t": "Le domande di aiuto scadono il 5 febbraio 2027."
+    },
+    {
+      "text": "Aid goes to families who show verified financial need, and the Carmel Christian Financial Aid Committee decides every award.",
+      "of": "0f4622fe",
+      "at": [
+        "carmel-christian:guide.checklist.aidPanel.items[2]"
+      ],
+      "t": "L'aiuto va alle famiglie che dimostrano un bisogno economico verificato, e la Carmel Christian Financial Aid Committee decide ogni assegnazione."
+    },
+    {
+      "text": "Admissions — 704-849-9723, option 2 · admissions@carmelchristian.org",
+      "of": "933cf663",
+      "at": [
+        "carmel-christian:guide.checklist.contactPanel.lines[0]"
+      ],
+      "t": "Ammissioni — 704-849-9723, opzione 2 · admissions@carmelchristian.org"
+    },
+    {
+      "text": "1145 Pineville-Matthews Road, Matthews, NC 28105",
+      "of": "1629a5a2",
+      "at": [
+        "carmel-christian:guide.checklist.contactPanel.lines[1]"
+      ],
+      "t": "1145 Pineville-Matthews Road, Matthews, NC 28105"
+    },
+    {
+      "text": "Debbie Blankenburg, Director of Admissions",
+      "of": "8703816a",
+      "at": [
+        "carmel-christian:guide.checklist.contactPanel.lines[2]"
+      ],
+      "t": "Debbie Blankenburg, Direttrice delle Ammissioni"
+    },
+    {
+      "text": "Dates are the 2027–28 entry cycle as published on carmelchristian.org, retrieved December 18, 2026, from the school’s admissions process page and its 2027–2028 Admissions Calendar. The $500 enrollment fee is from the 2026–27 fee schedule; the school updates its fees each February. Cycle dates shift year to year, so check the live site before acting. Compiled by Charlotte School Compare; not affiliated with Carmel Christian School.",
+      "of": "7b796669",
+      "at": [
+        "carmel-christian:guide.checklist.disclaimer"
+      ],
+      "t": "Le date si riferiscono al ciclo di ammissione 2027–28 come pubblicato su carmelchristian.org, consultato il 18 dicembre 2026, dalla pagina della procedura di ammissione della scuola e dal suo Admissions Calendar 2027–2028. La quota di iscrizione di $500 proviene dal tariffario 2026–27; la scuola aggiorna le sue quote ogni febbraio. Le date del ciclo cambiano di anno in anno, quindi verificale sul sito aggiornato prima di agire. Compilato da Charlotte School Compare; non affiliato a Carmel Christian School."
+    },
+    {
       "text": "Pick your child's entry point and the guide personalizes: the full application sequence in order, the 2027–28 application windows, and the forms and testing for that band. You also get a printable checklist to take with you. Every domestic applicant follows the same main steps. But the priority window opens two weeks early for church members, Early Education Center families and current-student siblings. The F-1 international process is separate from start to finish.",
       "of": "4f823b92",
       "at": [
@@ -6829,14 +8098,6 @@
         "hickory-grove-christian:guide.bands[0].steps[1].title"
       ],
       "t": "Verifica per quale classe tuo figlio è idoneo"
-    },
-    {
-      "text": "before applying",
-      "of": "1130444e",
-      "at": [
-        "hickory-grove-christian:guide.bands[0].steps[1].tag"
-      ],
-      "t": "prima di fare domanda"
     },
     {
       "text": "The two youngest grades are split by birthday. A child turning five **by October 16** of the school year applied for is eligible for **Kindergarten (K5)**. A child turning five **on or before April 16** is eligible for **Transitional Kindergarten (TK)**. The school describes TK as a bridge between preschool and kindergarten that gives a child time to build the basic skills kindergarten expects. The birthday is not the whole decision; see the readiness screening below. TK is the earliest K–12 entry point. Younger children are enrolled through the **Early Education Center** office, not through this process.",
@@ -7025,14 +8286,6 @@
       "t": "Cinque anni entro il 16 ottobre per il K5; cinque anni entro il 16 aprile per il TK. Anche lo screening valuta la prontezza."
     },
     {
-      "text": "Before applying",
-      "of": "4537836e",
-      "at": [
-        "hickory-grove-christian:guide.bands[0].checklistRows[1].due"
-      ],
-      "t": "Prima di fare domanda"
-    },
-    {
       "text": "Apply in the FACTS portal for your campus and pay the application fee",
       "of": "b5ed2dfd",
       "at": [
@@ -7078,20 +8331,6 @@
         "hickory-grove-christian:guide.bands[3].checklistRows[2].detail"
       ],
       "t": "Entrambi vanno inviati insieme alla domanda stessa."
-    },
-    {
-      "text": "With the application",
-      "of": "72b1bf58",
-      "at": [
-        "hickory-grove-christian:guide.bands[0].checklistRows[3].due",
-        "hickory-grove-christian:guide.bands[1].checklistRows[2].due",
-        "hickory-grove-christian:guide.bands[2].checklistRows[2].due",
-        "hickory-grove-christian:guide.bands[3].checklistRows[2].due",
-        "hickory-grove-christian:guide.bands[4].checklistRows[1].due",
-        "hickory-grove-christian:guide.bands[4].checklistRows[2].due",
-        "hickory-grove-christian:guide.bands[4].checklistRows[3].due"
-      ],
-      "t": "Insieme alla domanda"
     },
     {
       "text": "Complete the Information form",
@@ -8695,15 +9934,6 @@
       "t": "Entrambi i livelli seguono gli stessi passaggi principali: visita → domanda tramite FACTS con la quota → lettere di raccomandazione e certificati scolastici → prova → una giornata di visita o una sessione di osservazione → decisione. Ciò che cambia è il calendario, quale prova sostiene tuo figlio e chi la somministra. Ogni famiglia che completa il processo viene invitata a una Follow-Up Conference con il team ammissioni, qualunque sia l’esito."
     },
     {
-      "text": "Kindergarten",
-      "of": "68541d89",
-      "at": [
-        "trinity-episcopal:guide.bands[0].label",
-        "trinity-episcopal:guide.bands[0].title"
-      ],
-      "t": "Kindergarten"
-    },
-    {
       "text": "Earlier calendar · WPPSI-IV through CAIS",
       "of": "bdaa2404",
       "at": [
@@ -9016,17 +10246,6 @@
         "trinity-episcopal:guide.bands[1].checklistRows[6].due"
       ],
       "t": "Da novembre 2026"
-    },
-    {
-      "text": "Watch for the decision email",
-      "of": "372b331a",
-      "at": [
-        "trinity-episcopal:guide.bands[0].checklistRows[7].action",
-        "trinity-episcopal:guide.bands[1].checklistRows[7].action",
-        "charlotte-prep:guide.bands[0].checklistRows[5].action",
-        "charlotte-prep:guide.bands[1].checklistRows[5].action"
-      ],
-      "t": "Attendere l’email con la decisione"
     },
     {
       "text": "Emailed Friday, February 26, 2027.",

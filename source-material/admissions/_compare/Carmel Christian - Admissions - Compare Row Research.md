@@ -62,6 +62,18 @@
 - The decision cell gives the date decisions *begin* for files completed by 3/2/2027; the school sends decisions by email after its committee review.
 - 2026-12-08 (follow-up): added eight grade-split rows (TK, K and 6th grade) from the same calendar PDF and Admissions Process page; no new fetch needed. No TK/JK grade found: the admissions page reports "1,124 students enrolled K-12" and the calendar covers "Grades K-12" only.
 
+### Re-verification 2026-12-18 (/admissions-refresh)
+
+- Every quote in the two cell tables above was re-read in Claude in Chrome against the live
+  Admissions Process, Start Here and Tuition & Financial Aid pages. All are unchanged. The
+  calendar PDF's bytes were fetched in Chrome and match a fresh local copy (SHA-256
+  3632bf0d49c5b143…, Last-Modified 9 Jul 2026); its text is unchanged. No cell moves.
+- Build mode scored GO, and the user chose to proceed (2026-12-18). The full guide research
+  is in `source-material/admissions/carmel-christian/Carmel Christian - Admissions -
+  Grade-by-Grade Application Plans.md`. Once that guide ships (plan `cmadmissions`), this
+  record is superseded: `check:admrows` reads the guide before `COMPARE_ONLY`. Keep this
+  file; do not delete it.
+
 ## Tooltip sources (2026-12-08)
 
 - Decisions arrive by email after committee review. https://www.carmelchristian.org/apps/pages/index.jsp?uREC_ID=487079&type=d — "Upon completion of the above process and final evaluation by the Admissions Committee, the family will be notified by email of the admission decision."

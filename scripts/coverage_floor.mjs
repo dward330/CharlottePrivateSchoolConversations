@@ -61,10 +61,11 @@ function readManifest() {
  * The AREA still counts toward the area floor (it is not in
  * FLOOR_EXCLUDED_AREAS).
  *
- * Admissions joined 2026-12-08 (plan `admissionscompare`): five of 13 schools
- * hold no Admissions area (their nineteen cells come from short live-page
- * records), and Davidson Day, the floor school, has Not stated deadlines. The
- * AREA still counts toward the area floor.
+ * Admissions joined 2026-12-08 (plan `admissionscompare`): four of 13 schools
+ * hold no Admissions area (five until Carmel Christian's guide, plan
+ * `cmadmissions`); their nineteen cells come from short live-page records.
+ * Davidson Day, the floor school, has Not stated deadlines. The AREA still
+ * counts toward the area floor.
  */
 const FLOOR_EXCLUDED_TOPICS = new Set(['international-travel', 'faith-spiritual-life', 'learning-support', 'admissions'])
 
