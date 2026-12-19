@@ -5,7 +5,7 @@ status: implemented
 phases: 2
 created: 2026-12-19
 branch: fix/carmelrefresh
-prs: []
+prs: [602]
 ---
 
 # Refresh Carmel Christian from its live site
