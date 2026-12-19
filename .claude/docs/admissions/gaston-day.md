@@ -214,6 +214,22 @@ public on a first come basis." That is last cycle's re-enrollment date for curre
 It may be cited for the existing `adm-priority` Compare cell, but it is not a new-applicant
 deadline and goes on no tile.
 
+Page 2 of the same PDF (read in Chrome's PDF viewer on 2026-12-19, plan
+`gastondayadmissions`, implement), headed "GASTON DAY SCHOOL / SCHEDULE OF TUITION AND FEES /
+2026-2027":
+
+> RE-ENROLLING STUDENTS - DEPOSITS:
+>
+> | Grade Level | RE-ENROLLED BY February 13, 2026 | AFTER February 13, 2026 |
+> |---|---|---|
+> | K - Fourth | $1,150 | $1,250 |
+> | Fifth - Eighth | $1,150 | $1,250 |
+> | Ninth – Twelfth | $1,150 | $1,250 |
+
+The same "Deposits are due February 13, 2026 … all places will be opened to the public on a
+first come basis" paragraph follows. These are **re-enrolling** deposits for 2026–2027. No
+deposit for a newly admitted student is stated on either page.
+
 ## Financial aid — runs on its own clock
 
 Source: https://www.gastonday.org/cost-and-financial-aid/
@@ -318,6 +334,13 @@ dated deadline exists. **User call 2026-12-19: proceed.**
 - 2026-12-19: a "chat with a representative" popup on /events/ was left unanswered.
 - The fee PDF has no text layer in Chrome's viewer (`get_page_text` found none), so its
  deposit lines were read from the rendered page.
+
+### Re-verification 2026-12-19 (plan gastondayadmissions, implement)
+
+- Page 2 of the 2026-2027 fee PDF read in Claude in Chrome: the K–Fourth re-enrolling
+ deposit is $1,150 by February 13, 2026 ($1,250 after), as the `adm-deposit` qual states.
+ Fifth–Eighth and Ninth–Twelfth carry the same two figures. Quote added under *Fees*. Every
+ other value was read the same day, so no further re-check was due.
 
 
 ---

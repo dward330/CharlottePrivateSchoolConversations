@@ -75,6 +75,13 @@
 //     ABC Education Group (https://www.gastonday.org/international/).
 // The Kimbrell awards' tuition amounts are deliberately not on this card.
 //
+// STEPS: every band opens with a visit step (one-on-one tour, phone call or
+// Zoom, from https://www.gastonday.org/visit/ and the admission page's FAQ) and
+// closes with the Admissions Committee's review and a decision by mail (FAQ).
+// The school's own steps sit between them: 3, 4, 4 and 5, so 24 in all. The
+// visit step says no upcoming open-house date is posted (the only one on the
+// school calendar, October 13, 2026, has passed).
+//
 // THE UPPER SCHOOL VISIT: the page reads "spend a partial at the school", with
 // "day" missing. The card restates it as part of a day and never quotes it.
 //
@@ -107,6 +114,20 @@ const ROLLING_TILE = { value: 'Rolling', label: 'applications reviewed while spa
 const BY_MAIL_TILE = { value: 'By mail', label: 'decision letter — no date published' }
 
 const APPLY_TAG = 'Feb 15 recommended'
+
+const VISIT_STEP = {
+  title: 'Visit or meet the admissions team',
+  tag: 'before applying',
+  tagKind: 'outline' as const,
+  detail:
+    'Book a **one-on-one campus tour**, a **phone call** or a **Zoom meeting** with the admissions team through the school’s website. The school suggests visiting **while school is in session**. A visit includes a **campus tour** and a chance to **watch classes and teachers**. No upcoming open-house date is posted.',
+}
+
+const VISIT_ROW = {
+  action: 'Visit or meet the admissions team',
+  detail: 'A one-on-one campus tour, phone call or Zoom meeting. Best while school is in session.',
+  due: 'Before applying',
+}
 
 const APPLY_DETAIL =
   'Submit the **online application** with the **$75 application fee**. The school reviews applications **on a rolling basis**, while space lasts, and **recommends applying by February 15**.'
@@ -175,7 +196,7 @@ export const gastonDay: AdmissionsProgram = {
     ],
 
     spineNote:
-      'Every division starts the same way: apply online with the $75 fee, ideally by February 15. Teacher forms and records requests then go out from your Admissions portal. What changes is the screening. Preschool, Pre-K and Kindergarten have a readiness assessment. Grades 1–4 spend a full day at school, and Grades 5–12 part of a day. Upper School also sends a test score. Every division ends with the Admissions Committee’s review and a decision by mail.',
+      'Every division starts the same way: visit or meet the admissions team, then apply online with the $75 fee, ideally by February 15. From Kindergarten up, teacher forms and records requests then go out from your Admissions portal. Early School sends a teacher form only for a child in daycare or another school, and has no records request. What changes is the screening. Preschool, Pre-K and Kindergarten have a readiness assessment. Grades 1–4 spend a full day at school, and Grades 5–12 part of a day. Upper School also sends a test score. Every division ends with the Admissions Committee’s review and a decision by mail.',
 
     bands: [
       {
@@ -191,6 +212,7 @@ export const gastonDay: AdmissionsProgram = {
           { value: 'Aug 15', label: 'age cutoff: 3 for Preschool, 4 for Pre-K' },
         ],
         steps: [
+          VISIT_STEP,
           {
             title: 'Apply online and pay the $75 fee',
             tag: APPLY_TAG,
@@ -228,6 +250,7 @@ export const gastonDay: AdmissionsProgram = {
           text: 'Review is rolling while space lasts. Preschool children should be 3, and Pre-K children 4, by Aug 15 of the year they start. The decision comes by mail.',
         },
         checklistRows: [
+          VISIT_ROW,
           {
             action: 'Check the age requirement',
             detail: 'Preschool: 3 by August 15. Pre-K: 4 by August 15, of the year your child starts.',
@@ -260,6 +283,7 @@ export const gastonDay: AdmissionsProgram = {
           { value: 'Aug 15', label: 'age cutoff: 5 for Kindergarten' },
         ],
         steps: [
+          VISIT_STEP,
           {
             title: 'Apply online and pay the $75 fee',
             tag: APPLY_TAG,
@@ -294,6 +318,7 @@ export const gastonDay: AdmissionsProgram = {
           text: 'Review is rolling while space lasts. Kindergarten children should be 5 by Aug 15 of the year they start. Kindergarten has a readiness assessment; Grades 1–4 spend a full day at school. The decision comes by mail.',
         },
         checklistRows: [
+          VISIT_ROW,
           {
             action: 'Check the age requirement',
             detail: 'Kindergarten: 5 by August 15 of the year your child starts.',
@@ -327,6 +352,7 @@ export const gastonDay: AdmissionsProgram = {
         title: 'Middle School: Grades 5–8',
         deadlines: [RECOMMENDED_TILE, FEE_TILE, ROLLING_TILE, BY_MAIL_TILE],
         steps: [
+          VISIT_STEP,
           { title: 'Apply online and pay the $75 fee', tag: APPLY_TAG, tagKind: 'outline', detail: APPLY_DETAIL },
           {
             title: 'English and math teacher recommendation forms',
@@ -350,6 +376,7 @@ export const gastonDay: AdmissionsProgram = {
           text: 'Review is rolling while space lasts. Two teacher forms (English and math), school records and part of a day at school complete the file. The decision comes by mail.',
         },
         checklistRows: [
+          VISIT_ROW,
           APPLY_ROW,
           {
             action: 'Send the English and math teacher forms',
@@ -373,6 +400,7 @@ export const gastonDay: AdmissionsProgram = {
         title: 'Upper School: Grades 9–12',
         deadlines: [RECOMMENDED_TILE, FEE_TILE, ROLLING_TILE, BY_MAIL_TILE],
         steps: [
+          VISIT_STEP,
           { title: 'Apply online and pay the $75 fee', tag: APPLY_TAG, tagKind: 'outline', detail: APPLY_DETAIL },
           {
             title: 'English and math teacher recommendation forms',
@@ -393,7 +421,7 @@ export const gastonDay: AdmissionsProgram = {
             tag: 'scheduled by the school',
             tagKind: 'outline',
             detail:
-              'Your child spends **part of a day at school**, attending class, meeting students and talking with teachers. The school does not describe a separate interview.',
+              'Your child spends **part of a day at school**, attending class, meeting students and talking with teachers. The school does not describe a separate admission interview.',
           },
           DECISION_STEP,
         ],
@@ -409,6 +437,7 @@ export const gastonDay: AdmissionsProgram = {
           text: 'Review is rolling while space lasts. Two teacher forms (English and math), school records, one test score and part of a day at school complete the file. The decision comes by mail.',
         },
         checklistRows: [
+          VISIT_ROW,
           APPLY_ROW,
           {
             action: 'Send the English and math teacher forms',
@@ -482,16 +511,18 @@ export const gastonDay: AdmissionsProgram = {
         {
           label: 'Entrance test',
           cells: {
-            pspk: 'Not stated',
-            ls: 'Not stated',
-            ms: 'Not stated',
+            pspk: 'None named',
+            ls: 'None named',
+            ms: 'None named',
             us: 'A score from the ISEE, PSAT, SAT, PACT, ACT or SSAT',
           },
         },
+        { label: 'Application fee', cells: { all: '$75' } },
+        { label: 'Testing fee', cells: { all: 'Not stated' } },
         {
-          label: 'Fees and deposit',
+          label: 'New-student deposit',
           cells: {
-            all: '$75 application fee · no testing fee published · no new-student deposit published (the 2026–2027 schedule lists only re-enrolling deposits, such as $1,150 for K–4)',
+            all: 'Not stated · the 2026–2027 schedule lists only re-enrolling deposits, such as $1,150 for K–4',
           },
         },
         {
@@ -537,7 +568,7 @@ export const gastonDay: AdmissionsProgram = {
         ],
       },
       disclaimer:
-        'This is the 2027–28 entry cycle as published on gastonday.org, retrieved December 19, 2026, from the school’s admission, events, visit and cost and financial aid pages. Gaston Day reviews applications on a rolling basis and recommends applying by February 15; it publishes no dated deadline. Check the live site before acting. Compiled by Charlotte School Compare; not affiliated with Gaston Day School.',
+        'This is the 2027–28 entry cycle as published on gastonday.org, retrieved December 19, 2026, from the school’s admission, events, visit, cost and financial aid, scholarships and international pages and its 2026–2027 fee schedule. Gaston Day reviews applications on a rolling basis and recommends applying by February 15; it publishes no dated deadline. Check the live site before acting. Compiled by Charlotte School Compare; not affiliated with Gaston Day School.',
     },
 
     sources: [
