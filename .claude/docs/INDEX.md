@@ -14,6 +14,7 @@ Consolidated, cheap-to-read markdown distilled from the raw PDFs in `source-mate
 - [Charlotte Latin School](admissions/charlotte-latin.md) — 2 docs
 - [Charlotte Preparatory School](admissions/charlotte-prep.md) — 2 docs
 - [Covenant Day School](admissions/covenant-day.md) — 2 docs
+- [Gaston Day School](admissions/gaston-day.md) — 1 docs
 - [Hickory Grove Christian School](admissions/hickory-grove-christian.md) — 4 docs
 - [Providence Day School](admissions/providence-day.md) — 3 docs
 - [Trinity Episcopal School](admissions/trinity-episcopal.md) — 2 docs
@@ -36,7 +37,7 @@ Consolidated, cheap-to-read markdown distilled from the raw PDFs in `source-mate
 ### College Support (`college-support/`)
 
 - [Cannon School](college-support/cannon.md) — 12 docs
-- [Carmel Christian School](college-support/carmel-christian.md) — 3 docs
+- [Carmel Christian School](college-support/carmel-christian.md) — 4 docs
 - [Charlotte Catholic High School](college-support/charlotte-catholic.md) — 3 docs
 - [Charlotte Christian School](college-support/charlotte-christian.md) — 13 docs
 - [Charlotte Country Day School](college-support/charlotte-country-day.md) — 11 docs
@@ -202,4 +203,4 @@ Consolidated, cheap-to-read markdown distilled from the raw PDFs in `source-mate
 
 
 ## Data layer
-- `src/data/schools.json` — 615 documents across 15 topics and 13 schools.
+- `src/data/schools.json` — 617 documents across 15 topics and 13 schools.
