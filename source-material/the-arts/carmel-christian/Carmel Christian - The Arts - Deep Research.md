@@ -167,3 +167,83 @@ that site. Roles only: no student is named.
 2023: https://www.blumenthalarts.org/assets/doc/2023-Blumey-Nominees-and-Finalists-dc56d4a6fb.pdf. The "~2022-23" year for Singin' in the Rain above is wrong: that year's show was Mary
 Poppins, so the pair's year is not published. Two performers placed in three straight years:
 George Banks, Dmitry and Curly McLain (2023–25), and Lily, Laurey Williams and Ariel Moore (2024–26).
+
+### Re-verification 2026-12-19 (plan carmelrefresh): 2026–27 season, festivals, auditions
+
+Read in the user's Claude in Chrome at the user's request, with the 2026–27 High School
+Profile (image-only PDF, read by eye; see
+`source-material/college-support/carmel-christian/Carmel Christian - College Support - High School Profile 2026-27.md`).
+**Names:** the Awards and Achievements page names two students (a Blumey nominee and a play
+festival award winner). They are withheld here; only the award and the role are recorded.
+
+**Resolves the TO VERIFY on Carowinds and music adjudication.** The 2026–27 High School
+Profile (https://www.carmelchristian.org/pdf/Carmel%20Christian%20School%20High%20School%20Profile%2026-27.pdf),
+"ARTS" block, prints the following.
+
+Programs: "HS NCTC" · "Blumey Awards" · "Honor Band" · "Mainstage theatrical performances &
+Arts concerts" · "Visual Arts/Music Programs Grades K-12" · "Carowinds Festival of Music (MS/HS
+Band & Choir)" · "Southeastern Regional Art Festival".
+
+"Recent Awards & Recognitions":
+- NC Scholastic Media Association's All-North Carolina Award — Journeys Yearbook '24, '25
+- Walsworth 'Gallery of Excellence' Induction — Journeys Yearbook — '26
+- Carowinds Festival of Music 'Excellent' Band Award – 26'
+- 3 Blumey Award Nominations – '24
+- Blumey 'Best Supporting Actor' Award – '24
+- Blumey 'Top 6 Best Actor' nomination – '25
+- Blumey 'Top 6 Best Choreography Execution' nomination – '26
+- Blumey 'Best Actress' Award – '26
+- Southeast Regional Fine Arts Festival – '26: 1 Best of Show, 11 Platinum, 10 Gold, 1 Silver
+
+**Check against the Blumey ledger already on the card before printing.** "Best Supporting
+Actor '24" and "Top 6 Best Choreography Execution nomination '26" are school claims; the card's
+Blumey ledger was built from Blumenthal's own nominee and finalist PDFs (see the consistency4
+entries above). Print a Blumey result only where Blumenthal's list confirms it; otherwise record
+it as the school's claim.
+
+Awards and Achievements page
+(https://carmelchristian.org/apps/pages/index.jsp?uREC_ID=615425&type=d&pREC_ID=1183723),
+headings as printed: "Yearbook: NCSMA All North Carolina Distinction and Individual Honors (HS)"
+· a named student "Named Top Six Blumey Awards Finalist for Best Actor (HS)" · "ACSI Regional
+Arts Festival (HS)" · "National Arts Honor Society (HS)" · "Carowinds Festival of Music (HS)" ·
+"Yearbook Awards (HS)" · "Honors Band Ovation Invitational (MS)" · "ACSI Regional Arts Festival
+(MS)" · "Youth Art Month (ES)" · "NCTC High School Play Festival, students presented 'The
+Amazing Lemonade Girl' inspired by Alex's Lemonade Stand Foundation": Excellence in Student
+Direction (a named student) and, for the cast, Excellence in Ensemble Acting. The page dates
+none of these.
+
+**2026–27 season** — Main Stage Productions
+(https://carmelchristian.org/apps/pages/index.jsp?uREC_ID=615425&type=d&pREC_ID=1180684),
+"2026-2027 Season":
+- High School Production: **FINDING NEVERLAND**, "Thursday, Feb. 18 • Friday, Feb. 19 •
+  Saturday, Feb. 20" (2027).
+- Middle School Production: **FINDING NEMO JR.**, "Friday, April 30 • Saturday, May 1" (2027).
+- "Tickets go on sale approximately 2-weeks prior to opening night."
+- The page's photo caption still reads "OKLAHOMA! - 2025 High School Musical".
+
+**Arts Auditions (2026-2027)** — a new tab, https://carmelchristian.org/apps/pages/index.jsp?uREC_ID=638160&type=d&pREC_ID=1216062.
+"Whether your child is interested in the High School Musical, the Middle School Musical, or our
+5th Grade Musical Camp …". Arts and athletics: "Students participating in the arts or athletics
+are expected to attend all required practices, rehearsals, performances, and games." A student
+in both "notify both the Athletic Director and the Arts Director prior to auditions or tryouts …
+If scheduling conflicts cannot be resolved, the student may be asked to choose one activity."
+- High School (p1216060): "2026-2027 High School Musical", Finding Neverland, "Performance
+  Dates: February 18–20, 2027". Required parent meeting Thursday, August 20, 2026, 5:30 p.m.
+  (virtual), required "for all parents and students who are planning to participate as actors or
+  crew members". Auditions Friday, September 18, 2026, 3:30–9:00 p.m.: "Prepare 16–32 bars of a
+  musical theatre-style song of your choice", with an accompaniment track submitted in advance;
+  cold readings from the script; callbacks by invitation.
+- Middle School (p1216061): "Middle School Musical 2027", Finding Nemo Jr., "Performance Dates:
+  April 30–May 1, 2027". Required parent meeting Monday, November 2, 2026, 5:30 pm. Auditions
+  Friday, November 20, 2026, 3:30 pm-7:00 pm.
+- Elementary (p1216063): "Spotlight on Stage (5th graders)", "5th Grade Musical Camp", "Camp
+  Dates: October 26 - November 12" (2026): "a three-week, fun and engaging musical theatre camp
+  where students build confidence, develop performance skills, and experience the joy of musical
+  theatre in a Christ-centered environment … after school". Sign-up "by September 28".
+
+Course-guide notes (2027–28 guide, see the Course Offerings record): Honors Acting Studio
+requires an audition and lists "Summer Camp Week, Windy Gap, NCTC/SETC Festivals and the
+Wingate Shakespeare Recitation Competition"; Symphonic Band students "may also participate in
+honor bands"; Ignite Praise Band "Audition required".
+
+The landing page (u615425) is unchanged apart from the new Auditions tab.
