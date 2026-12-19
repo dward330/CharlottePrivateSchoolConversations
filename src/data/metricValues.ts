@@ -4044,7 +4044,7 @@ export const VALUE_METRICS: ValueMetric[] = [
     topic: 'learning-support',
     key: 'ls-entrance-testing',
     label: 'Entrance testing',
-    note: 'Tests the school gives applicants. This is about admission, not about finding a learning need.',
+    note: 'Tests the school asks applicants to take. This is about admission, not about finding a learning need.',
     group: 'testingEvaluation',
     compareOnly: true,
     textValues: true,

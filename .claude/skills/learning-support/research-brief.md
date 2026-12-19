@@ -146,7 +146,9 @@ corrections list):
       psychoeducational evaluations; what documentation families bring; how a family asks
       for support and who decides; testing accommodations (school exams, College Board,
       ACT). Record entrance or placement tests (ISEE, readiness visits) separately: they
-      go on the Services "Entrance testing" row.
+      go on the Services "Entrance testing" row, which is always coded `ADM` (the
+      ADMISSIONS chip, "a step in applying to the school"; plan `lsentrance`). Record
+      which tests and grades the pages name, not who gives them.
    6. **People** (Who You'll Work With): every named learning-support and
       student-services staff member, in the school's order, with the exact title and the
       **published email** and directory id; the program's leader; counseling staff; any
