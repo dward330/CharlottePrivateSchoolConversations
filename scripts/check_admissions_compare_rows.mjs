@@ -3,12 +3,12 @@
  * check:admrows — the Admissions Compare rows (plan `admissionscompare`,
  * 2026-12-08) keep their shape and agree with the sources they restate.
  *
- * Every cell is typed in src/data/metricValues.ts. For the ten schools with an
+ * Every cell is typed in src/data/metricValues.ts. For the eleven schools with an
  * Admissions guide it restates src/data/admissionsPrograms/<slug>.ts; for the
- * three with no Admissions area it restates the live-page record in
+ * two with no Admissions area it restates the live-page record in
  * source-material/admissions/_compare/<School> - Admissions - Compare Row
  * Research.md. That folder's `_` prefix keeps the ingest pipeline out of it, so
- * those three never grow an Admissions section. A refreshed guide, a new entry
+ * those two never grow an Admissions section. A refreshed guide, a new entry
  * cycle or a fourteenth school would leave the cells silently stale; this check
  * fails the build until Compare follows.
  *
@@ -49,15 +49,15 @@ import path from 'node:path'
 const TOPIC = 'admissions'
 const GUIDE_DIR = 'src/data/admissionsPrograms'
 const COMPARE_DIR = 'source-material/admissions/_compare'
-// The three schools with Compare cells but no Admissions area: slug → the
+// The two schools with Compare cells but no Admissions area: slug → the
 // school name their _compare/ record is filed under. Carmel Christian left this
-// list when its guide shipped (plan `cmadmissions`), and Cannon left it when its
-// guide shipped (plan `cannonadmissions`); their _compare/ records stay in the
+// list when its guide shipped (plan `cmadmissions`), Cannon left it when its
+// guide shipped (plan `cannonadmissions`), and Gaston Day left it when its guide
+// shipped (plan `gastondayadmissions`); their _compare/ records stay in the
 // repo as history.
 const COMPARE_ONLY = {
   'charlotte-catholic': 'Charlotte Catholic',
   'davidson-day': 'Davidson Day',
-  'gaston-day': 'Gaston Day',
 }
 
 const GROUPS = [

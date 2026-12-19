@@ -129,7 +129,7 @@ The eleven Faith & Spiritual Life Compare rows (2026-11-30, plan `faithcompare`)
 excluded by `FLOOR_EXCLUDED_TOPICS` too, because only a faith-based school can hold them.
 So are the sixteen Learning Support rows (2026-12-07, plan `lscompare`): only 6 of 13
 schools hold that area. So are the nineteen Admissions rows (2026-12-08, plan
-`admissionscompare`): three of 13 schools hold no Admissions area. Each area itself still
+`admissionscompare`): two of 13 schools hold no Admissions area. Each area itself still
 counts toward the area floor. **A new high school still owes its nineteen Admissions
 cells**, from its own pages (recorded in `source-material/admissions/_compare/` when it has
 no Admissions area), and so does a K–8 school that holds the Admissions area; a K–8 school

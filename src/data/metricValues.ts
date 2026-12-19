@@ -4437,8 +4437,8 @@ export const VALUE_METRICS: ValueMetric[] = [
   },
   // ---- Admissions (plan `admissionscompare`, design approved 2026-12-08) ----
   // Nineteen rows in five groups, every one for all 13 roster schools. Cells
-  // restate src/data/admissionsPrograms/<slug>.ts for the ten guide schools and
-  // source-material/admissions/_compare/ for the other three, and `check:admrows`
+  // restate src/data/admissionsPrograms/<slug>.ts for the eleven guide schools and
+  // source-material/admissions/_compare/ for the other two, and `check:admrows`
   // holds every date and fee to them. A null cell is structural: it renders from
   // `needsDivisions` + BRANDS ("Ends at grade 8", "Starts at grade 9", "No TK").
   // Every other cell carries a `school` qual. Roll the cycle with
