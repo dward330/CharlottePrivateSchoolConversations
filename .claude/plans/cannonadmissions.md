@@ -5,7 +5,7 @@ status: implemented
 phases: 2
 created: 2026-12-19
 branch: feat/cannonadmissions
-prs: []
+prs: [599]
 ---
 
 # Add the Admissions research area for Cannon School
