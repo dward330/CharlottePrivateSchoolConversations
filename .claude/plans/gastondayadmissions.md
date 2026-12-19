@@ -518,3 +518,61 @@ script.
   the shipped guides end with a decision step (most do), since it is a published fact. Record
   the choice.
 - **The `watchOuts` set:** defaults in *Decisions*. The user can trim at the English review.
+
+## Implementation notes
+
+### Phase 1 build, 2026-12-19
+
+- **Source freshness:** every value was read on 2026-12-19, the build date, so no re-check was
+  due beyond step 3. **Step 3:** page 2 of the fee PDF, read in Chrome, gives the K–Fourth
+  re-enrolling deposit `$1,150` by February 13, 2026 (`$1,250` after); Fifth–Eighth and
+  Ninth–Twelfth carry the same figures. Quoted under the record's *Fees*, with a
+  `### Re-verification 2026-12-19 (plan gastondayadmissions, implement)` entry.
+- **Steps: 24, not 16.** Open question 1 resolved as its default: every band closes with
+  "Admissions Committee review and decision" (by mail, no date), a fact from the FAQ, as most
+  shipped guides end on a decision step. After review pass 1 (finding R2, developer's pick)
+  every band also opens with "Visit or meet the admissions team" (one-on-one tour, phone call
+  or Zoom; best while school is in session; no upcoming open-house date posted), from the
+  Visit page and the FAQ. Its tag and checklist due date read "any time" (pass 2), since the
+  FAQ encourages a visit any time and makes it no requirement. So 3 + 4 + 4 + 5 school steps plus 2 per band = 24.
+- **Watch-outs:** the plan's defaults (2 / 1 / 1 / 2). The reviewed guides mostly ship `[]`
+  by the user's decision on earlier schools; these are offered for trimming at the English
+  review.
+- **Comparison table:** the plan's six `{ all }` rows (deadline, decision, application fee,
+  testing fee, new-student deposit, aid) plus five per-band rows. The first build merged the
+  three fee rows; review pass 1 (R4) split them back. Entrance test: Middle School reads
+  `None named`, matching Compare's `adm-test-6`; Early and Lower School read "No named test"
+  plus their readiness or admissions assessment (passes 1 and 2), matching Compare's
+  `adm-test-tk` / `adm-test-k` ("One-on-one screening").
+- **Phone form:** the house hyphen form, as in Charlotte Prep's guide: `704-864-7744 ext.
+  414` / `ext. 412`, digits kept. `704.898.8050` appears only in the `// VERIFY` dev note.
+- **`check:admrows`** passed on the first run with Gaston Day off `COMPARE_ONLY` (220 cells);
+  no cell needed changing for it. **Negative test:** `$75` → `$76` in the guide gave exit 1
+  with two `adm-app-fee gaston-day` findings; restored byte for byte (`cmp`), it passed again.
+- **Compare subs changed (review pass 1, R8, developer's call, outside the plan's scope):**
+  Gaston Day's four `adm-deadline-*` subs now read "recommended date Feb 15" instead of
+  "priority date Feb 15", to match the guide's "recommended, not a cutoff". These were
+  translated, so **`npm run build` stops at `check:live` in Phase 1, by design:** 3 stale
+  stamps per locale in `metric-values` (two subs share one string) until Phase 2 re-translates
+  them. Every gate before it passed, and every gate after it (`check:chrome`,
+  `check:runtime`, `check:moneytext`, `check:dates`, `check:spans`, `check:news`,
+  `check:photos`, `check:cardlink`, `check:newcontent`) passed on its own. **Phase 2 must
+  splice and translate `metric-values` too**, not only `admissions`.
+- **Ingest:** both runs re-stamped the nine other schools' admissions notes with a date only
+  and reordered `schools.json`; the notes were reverted and the manifest kept in HEAD order
+  plus one document and one matrix row. The first run came before step 3 edited the record,
+  so it was re-run after review pass 1 (R1). `.claude/docs/INDEX.md` also picked up Carmel's
+  college-support count (3 → 4 docs), which #602 had left stale.
+- **Commits split for audit scope:** the `en.json` title key (`f2c92b32`) and the
+  `newContent.ts` entry (`bc025d9b`). `audit:mobile --since bc025d9b` covered the eleven
+  Admissions areas, Compare and the checklists: no broken card and no page overflow at any
+  width; Gaston Day's comparison table scrolls inside its card (+219px).
+- **Browser check** (headless Chrome, `vite preview`): four band buttons, each swapping tiles,
+  steps and watch-outs; Lower School shows both screening paths; Early School's conditional
+  teacher form; the title; `{ all }` rows span four columns; seven sources link; the card link
+  `#admissions/grade-by-grade-application-guide-preschool-pre-k-k-4-5-8-9-12` opens the card;
+  all four `?band=` checklists render with aid and contact panels; a print PDF of the Lower
+  School sheet; Compare shows the nineteen cells with tooltips; no page errors, no overflow.
+- **Coverage floor:** Gaston Day 9/13 areas (8/13 before).
+- **Left alone:** Cannon's `NEW_CONTENT` comment still says "date and sha/PR set at merge"
+  though #599 merged; not this plan's.

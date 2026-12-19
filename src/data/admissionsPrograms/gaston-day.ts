@@ -78,7 +78,9 @@
 // STEPS: every band opens with a visit step (one-on-one tour, phone call or
 // Zoom, from https://www.gastonday.org/visit/ and the admission page's FAQ) and
 // closes with the Admissions Committee's review and a decision by mail (FAQ).
-// The school's own steps sit between them: 3, 4, 4 and 5, so 24 in all. The
+// The school's own steps sit between them: 3, 4, 4 and 5 (16), plus two per
+// band, so 24 in all. The visit is tagged "any time": the FAQ encourages a visit
+// "any time", best while school is in session, and makes it no requirement. The
 // visit step says no upcoming open-house date is posted (the only one on the
 // school calendar, October 13, 2026, has passed).
 //
@@ -117,7 +119,7 @@ const APPLY_TAG = 'Feb 15 recommended'
 
 const VISIT_STEP = {
   title: 'Visit or meet the admissions team',
-  tag: 'before applying',
+  tag: 'any time',
   tagKind: 'outline' as const,
   detail:
     'Book a **one-on-one campus tour**, a **phone call** or a **Zoom meeting** with the admissions team through the school’s website. The school suggests visiting **while school is in session**. A visit includes a **campus tour** and a chance to **watch classes and teachers**. No upcoming open-house date is posted.',
@@ -126,7 +128,7 @@ const VISIT_STEP = {
 const VISIT_ROW = {
   action: 'Visit or meet the admissions team',
   detail: 'A one-on-one campus tour, phone call or Zoom meeting. Best while school is in session.',
-  due: 'Before applying',
+  due: 'Any time',
 }
 
 const APPLY_DETAIL =
@@ -196,7 +198,7 @@ export const gastonDay: AdmissionsProgram = {
     ],
 
     spineNote:
-      'Every division starts the same way: visit or meet the admissions team, then apply online with the $75 fee, ideally by February 15. From Kindergarten up, teacher forms and records requests then go out from your Admissions portal. Early School sends a teacher form only for a child in daycare or another school, and has no records request. What changes is the screening. Preschool, Pre-K and Kindergarten have a readiness assessment. Grades 1–4 spend a full day at school, and Grades 5–12 part of a day. Upper School also sends a test score. Every division ends with the Admissions Committee’s review and a decision by mail.',
+      'A family can visit or meet the admissions team at any time. Every division then starts the same way: apply online with the $75 fee, ideally by February 15. From Kindergarten up, teacher forms and records requests then go out from your Admissions portal. Early School sends a teacher form only for a child in daycare or another school, and has no records request. What changes is the screening. Preschool, Pre-K and Kindergarten have a readiness assessment. Grades 1–4 spend a full day at school, and Grades 5–12 part of a day. Upper School also sends a test score. Every division ends with the Admissions Committee’s review and a decision by mail.',
 
     bands: [
       {
@@ -511,8 +513,8 @@ export const gastonDay: AdmissionsProgram = {
         {
           label: 'Entrance test',
           cells: {
-            pspk: 'None named',
-            ls: 'None named',
+            pspk: 'No named test · one-on-one readiness assessment',
+            ls: 'No named test · readiness assessment (K) or admissions assessment (Grades 1–4)',
             ms: 'None named',
             us: 'A score from the ISEE, PSAT, SAT, PACT, ACT or SSAT',
           },
@@ -550,7 +552,7 @@ export const gastonDay: AdmissionsProgram = {
 
     checklist: {
       portalNote:
-        'Apply: the online application at gastonday.org · teacher forms and records requests then go out from your Admissions portal',
+        'Apply: the online application at gastonday.org · teacher forms (and, from Kindergarten up, records requests) then go out from your Admissions portal',
       aidPanel: {
         kicker: 'In parallel — the financial aid clock',
         items: [
