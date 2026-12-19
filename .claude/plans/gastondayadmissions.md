@@ -1,11 +1,11 @@
 ---
 name: gastondayadmissions
 title: Add the Admissions research area for Gaston Day School (Preschool/Pre-K · K–4 · 5–8 · 9–12)
-status: english-done
+status: implemented
 phases: 2
 created: 2026-12-19
 branch: feat/gastondayadmissions
-prs: []
+prs: [603]
 ---
 
 # Add the Admissions research area for Gaston Day School
