@@ -398,7 +398,7 @@ const COUNTRY_DAY: FinancialAidReport = {
 
 const CANNON: FinancialAidReport = {
   title: 'Tuition & Financial Aid — Deep Dive Report',
-  meta: '2026–27 school year · figures as of 23 Jul 2026',
+  meta: '2026–27 school year · figures as of 23 Jul 2026; aid deadline and aid-offer month 19 Dec 2026',
   framing: [
     {
       icon: 'info',
@@ -489,8 +489,8 @@ const CANNON: FinancialAidReport = {
       confidence: 90,
       timeline: [
         {
-          when: '15 Feb 2026',
-          detail: 'Single deadline for the 2026–27 year — application via **Clarity**',
+          when: '15 Jan 2027',
+          detail: 'Single deadline for the 2027–28 year — application via **Clarity**',
         },
         {
           when: '1 Mar',
@@ -498,9 +498,9 @@ const CANNON: FinancialAidReport = {
             'First-round **admission** decisions for applications received by 15 Jan — aid decisions are decided separately',
         },
         {
-          when: 'Not published',
+          when: 'March',
           detail:
-            'When an aid decision reaches a family, or whether it arrives before, with or after the admission decision',
+            'First-round **aid offers** are made in March for applications in by the deadline. No exact date is published, and the school does not say whether aid arrives before, with or after the admission decision',
           emphasis: true,
         },
         {
@@ -520,11 +520,11 @@ const CANNON: FinancialAidReport = {
         },
         {
           tag: 'NOT PUBLISHED',
-          body: 'No process to appeal or ask for a second look · no policy for a mid-year change in a family\'s situation · no release date for aid decisions. **Hazard:** the total awarded appears only in the Student Profile, a document written for college admissions offices. A family reading the financial aid page top to bottom would never see it.',
+          body: 'No process to appeal or ask for a second look · no policy for a mid-year change in a family\'s situation · no exact release date for aid decisions (only that first-round offers come in March). **Hazard:** the total awarded appears only in the Student Profile, a document written for college admissions offices. A family reading the financial aid page top to bottom would never see it.',
         },
       ],
       source:
-        'cannonschool.org — [Financial Aid](https://www.cannonschool.org/admission/financial-aid); [Financial Aid FAQs](https://www.cannonschool.org/admission/financial-aid/financial-aid-faqs); [Apply to Cannon](https://www.cannonschool.org/admission/application-procedures), retrieved 23 Jul 2026',
+        'cannonschool.org — [Financial Aid](https://www.cannonschool.org/admission/financial-aid); [Financial Aid FAQs](https://www.cannonschool.org/admission/financial-aid/financial-aid-faqs); [Apply to Cannon](https://www.cannonschool.org/admission/application-procedures), retrieved 23 Jul 2026 · the 15 Jan 2027 deadline from [Financial Aid](https://www.cannonschool.org/admission/financial-aid) and the March aid offers from the [Admission Timeline](https://www.cannonschool.org/timeline), retrieved 19 Dec 2026',
     },
     {
       id: 'fa-merit',
@@ -642,7 +642,7 @@ const CANNON: FinancialAidReport = {
     },
   ],
   sources:
-    'cannonschool.org — [Tuition & Affordability](https://www.cannonschool.org/admission/tuition-and-fees), [Financial Aid](https://www.cannonschool.org/admission/financial-aid), [Financial Aid FAQs](https://www.cannonschool.org/admission/financial-aid/financial-aid-faqs), [Admission FAQs](https://www.cannonschool.org/admission/admission-faqs), [Apply to Cannon](https://www.cannonschool.org/admission/application-procedures), [Transportation](https://www.cannonschool.org/cannon-life/transportation) (all 23 Jul 2026) · [Non-Tuition Fees and Expenses 2026–27](https://resources.finalsite.net/images/v1769013407/cannonschoolorg/b5mo6ysxt5kn7i3xfxi4/AllSchool26-27Non-TuitionFeesExpenses.pdf) and [2024–25](https://resources.finalsite.net/images/v1705528025/cannonschoolorg/nisncbajgzs0ptdrj7qn/AllSchool24-25Non-TuitionFeesExpenses.pdf) editions (PDF) · [Student Profiles 2024–25](https://resources.finalsite.net/images/v1727105974/cannonschoolorg/q6vdhpxfxelejegmx4n8/2024-2025_StudentProfile_87212e_webemail.pdf) & [2025–26](https://web.archive.org/web/20260313013811/https://resources.finalsite.net/images/v1757349467/cannonschoolorg/i5lqf0krxcb4uejss6ul/Cannon_2526_Profile.pdf) · [Gratitude Report 2024–25](https://web.archive.org/web/20260717015803/https://www.cannonschool.org/support-cannon/gratitude-report) · [IRS Form 990](https://projects.propublica.org/nonprofits/organizations/560935064), EIN 56-0935064, via ProPublica · NC State Education Assistance Authority reports · Clarity Tuition help documentation. Third-party aggregators (figures from ~$10,900 to ~$30,700) checked and excluded. The school did not commission, review or approve this report.',
+    'cannonschool.org — [Tuition & Affordability](https://www.cannonschool.org/admission/tuition-and-fees), [Financial Aid](https://www.cannonschool.org/admission/financial-aid), [Financial Aid FAQs](https://www.cannonschool.org/admission/financial-aid/financial-aid-faqs), [Admission FAQs](https://www.cannonschool.org/admission/admission-faqs), [Apply to Cannon](https://www.cannonschool.org/admission/application-procedures), [Transportation](https://www.cannonschool.org/cannon-life/transportation) (all 23 Jul 2026; Financial Aid re-read 19 Dec 2026) · [Admission Timeline](https://www.cannonschool.org/timeline) (19 Dec 2026) · [Non-Tuition Fees and Expenses 2026–27](https://resources.finalsite.net/images/v1769013407/cannonschoolorg/b5mo6ysxt5kn7i3xfxi4/AllSchool26-27Non-TuitionFeesExpenses.pdf) and [2024–25](https://resources.finalsite.net/images/v1705528025/cannonschoolorg/nisncbajgzs0ptdrj7qn/AllSchool24-25Non-TuitionFeesExpenses.pdf) editions (PDF) · [Student Profiles 2024–25](https://resources.finalsite.net/images/v1727105974/cannonschoolorg/q6vdhpxfxelejegmx4n8/2024-2025_StudentProfile_87212e_webemail.pdf) & [2025–26](https://web.archive.org/web/20260313013811/https://resources.finalsite.net/images/v1757349467/cannonschoolorg/i5lqf0krxcb4uejss6ul/Cannon_2526_Profile.pdf) · [Gratitude Report 2024–25](https://web.archive.org/web/20260717015803/https://www.cannonschool.org/support-cannon/gratitude-report) · [IRS Form 990](https://projects.propublica.org/nonprofits/organizations/560935064), EIN 56-0935064, via ProPublica · NC State Education Assistance Authority reports · Clarity Tuition help documentation. Third-party aggregators (figures from ~$10,900 to ~$30,700) checked and excluded. The school did not commission, review or approve this report.',
 }
 
 const CHARLOTTE_CHRISTIAN: FinancialAidReport = {

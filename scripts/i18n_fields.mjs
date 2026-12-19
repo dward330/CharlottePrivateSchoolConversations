@@ -762,6 +762,8 @@ export const PATH_OVERRIDES = new Map([
   // Charlotte Prep's first band, Early School & K (`esk`); its second reuses
   // Trinity's `g18`. Same reason as above: unregistered means unextracted.
   ['comparison.rows[].cells.esk', true],
+  // Cannon's second band, Grades 1-12 (`g112`); its first reuses `jkk`.
+  ['comparison.rows[].cells.g112', true],
 
   /* ------------------------------------------- high school placement -- */
 

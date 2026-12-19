@@ -17,6 +17,7 @@
         "charlotte-latin:guide.cycle",
         "charlotte-christian:guide.cycle",
         "charlotte-country-day:guide.cycle",
+        "cannon:guide.cycle",
         "covenant-day:guide.cycle",
         "carmel-christian:guide.cycle",
         "hickory-grove-christian:guide.cycle",
@@ -114,6 +115,11 @@
         "charlotte-country-day:guide.bands[2].checklistRows[3].due",
         "charlotte-country-day:guide.comparison.rows[0].cells.g14",
         "charlotte-country-day:guide.comparison.rows[0].cells.g512",
+        "cannon:guide.stats[0].value",
+        "cannon:guide.bands[0].deadlines[0].value",
+        "cannon:guide.bands[0].checklistRows[2].due",
+        "cannon:guide.bands[1].deadlines[0].value",
+        "cannon:guide.bands[1].checklistRows[1].due",
         "covenant-day:guide.stats[1].value",
         "covenant-day:guide.bands[1].deadlines[0].value",
         "covenant-day:guide.bands[1].checklistRows[1].due",
@@ -929,6 +935,8 @@
         "charlotte-country-day:guide.bands[0].steps[4].tag",
         "charlotte-country-day:guide.bands[1].steps[3].tag",
         "charlotte-country-day:guide.bands[2].steps[3].tag",
+        "cannon:guide.bands[0].steps[1].tag",
+        "cannon:guide.bands[1].steps[1].tag",
         "covenant-day:guide.bands[1].steps[1].tag",
         "covenant-day:guide.bands[2].steps[1].tag",
         "trinity-episcopal:guide.bands[1].steps[1].tag",
@@ -1266,6 +1274,7 @@
         "charlotte-latin:guide.aid.title",
         "charlotte-christian:guide.aid.title",
         "charlotte-country-day:guide.aid.title",
+        "cannon:guide.aid.title",
         "covenant-day:guide.aid.title",
         "carmel-christian:guide.aid.title",
         "hickory-grove-christian:guide.aid.title",
@@ -1288,6 +1297,7 @@
         "charlotte-latin:guide.aid.button",
         "charlotte-christian:guide.aid.button",
         "charlotte-country-day:guide.aid.button",
+        "cannon:guide.aid.button",
         "covenant-day:guide.aid.button",
         "carmel-christian:guide.aid.button",
         "hickory-grove-christian:guide.aid.button",
@@ -1303,6 +1313,7 @@
         "charlotte-latin:guide.comparison.kicker",
         "charlotte-christian:guide.comparison.kicker",
         "charlotte-country-day:guide.comparison.kicker",
+        "cannon:guide.comparison.kicker",
         "covenant-day:guide.comparison.kicker",
         "carmel-christian:guide.comparison.kicker",
         "hickory-grove-christian:guide.comparison.kicker",
@@ -1318,6 +1329,7 @@
         "charlotte-latin:guide.comparison.title",
         "charlotte-christian:guide.comparison.title",
         "charlotte-country-day:guide.comparison.title",
+        "cannon:guide.comparison.title",
         "covenant-day:guide.comparison.title",
         "carmel-christian:guide.comparison.title",
         "hickory-grove-christian:guide.comparison.title",
@@ -1440,6 +1452,7 @@
         "charlotte-latin:guide.contacts.kicker",
         "charlotte-christian:guide.contacts.kicker",
         "charlotte-country-day:guide.contacts.kicker",
+        "cannon:guide.contacts.kicker",
         "covenant-day:guide.contacts.kicker",
         "carmel-christian:guide.contacts.kicker",
         "hickory-grove-christian:guide.contacts.kicker",
@@ -1547,6 +1560,7 @@
         "charlotte-latin:guide.checklist.aidPanel.kicker",
         "charlotte-christian:guide.checklist.aidPanel.kicker",
         "charlotte-country-day:guide.checklist.aidPanel.kicker",
+        "cannon:guide.checklist.aidPanel.kicker",
         "covenant-day:guide.checklist.aidPanel.kicker",
         "carmel-christian:guide.checklist.aidPanel.kicker",
         "hickory-grove-christian:guide.checklist.aidPanel.kicker",
@@ -5011,6 +5025,838 @@
       ]
     },
     {
+      "t": "अपने बच्चे का प्रवेश स्तर चुनिए और यह गाइड उसी के अनुसार ढल जाएगी: क्रम से चरण, 2027–28 की समय-सीमाएँ और एक प्रिंट करने योग्य चेकलिस्ट जिसे आप अपने साथ ले जा सकते हैं। Cannon हर कक्षा के लिए एक ही कैलेंडर चलाता है, और पहले राउंड के आवेदन 15 जनवरी 2027 तक देने हैं। Junior Kindergarten और Kindergarten के लिए उम्र की एक शर्त भी है।",
+      "of": "6e957ed6",
+      "at": [
+        "cannon:guide.headline"
+      ]
+    },
+    {
+      "t": "पहले राउंड के निर्णयों के लिए आवेदन की अंतिम तिथि, हर कक्षा",
+      "of": "d4281b50",
+      "at": [
+        "cannon:guide.stats[0].label"
+      ]
+    },
+    {
+      "t": "1 मार्च",
+      "of": "e8ed8f20",
+      "at": [
+        "cannon:guide.stats[1].value",
+        "cannon:guide.bands[0].deadlines[2].value",
+        "cannon:guide.bands[0].steps[7].tag",
+        "cannon:guide.bands[0].checklistRows[9].due",
+        "cannon:guide.bands[1].deadlines[2].value",
+        "cannon:guide.bands[1].steps[7].tag",
+        "cannon:guide.bands[1].checklistRows[8].due"
+      ]
+    },
+    {
+      "t": "पहले राउंड के निर्णय-पत्र डाक से भेजे जाते हैं",
+      "of": "96b3780b",
+      "at": [
+        "cannon:guide.stats[1].label",
+        "cannon:guide.bands[0].deadlines[2].label",
+        "cannon:guide.bands[1].deadlines[2].label"
+      ]
+    },
+    {
+      "t": "$95",
+      "of": "e286a8d1",
+      "at": [
+        "cannon:guide.stats[2].value"
+      ]
+    },
+    {
+      "t": "आवेदन शुल्क — वापस नहीं होता",
+      "of": "c5beb2ab",
+      "at": [
+        "cannon:guide.stats[2].label"
+      ]
+    },
+    {
+      "t": "हर कक्षा के लिए एक ही कैलेंडर।",
+      "of": "bd76da22",
+      "at": [
+        "cannon:guide.rules[0].title"
+      ]
+    },
+    {
+      "t": "नीचे दी गई हर तारीख़ 2027–28 चक्र की है, और Junior Kindergarten से कक्षा 12 तक एक जैसी है। केवल Junior Kindergarten और Kindergarten की उम्र की शर्त अलग है।",
+      "of": "376b3304",
+      "at": [
+        "cannon:guide.rules[0].text"
+      ]
+    },
+    {
+      "t": "15 जनवरी के बाद, निरंतर प्रवेश।",
+      "of": "0eba39a9",
+      "at": [
+        "cannon:guide.rules[1].title"
+      ]
+    },
+    {
+      "t": "15 जनवरी के बाद मिले आवेदनों पर 16 मार्च से निरंतर आधार पर काम होता है, जगह होने पर। 16 मार्च के बाद आवेदन करने से पहले, प्रवेश कार्यालय से संपर्क करके पुष्टि करें कि जगह खाली है।",
+      "of": "6473e720",
+      "at": [
+        "cannon:guide.rules[1].text"
+      ]
+    },
+    {
+      "t": "दोनों स्तर एक जैसे चरणों पर चलते हैं। पहले: स्कूल देखने जाएँ → 15 जनवरी तक $95 शुल्क के साथ ऑनलाइन आवेदन करें → आपकी चेकलिस्ट Application Portal में दिखती है। फिर: तैयारी या प्रवेश मूल्यांकन → स्कूल रिकॉर्ड और शिक्षकों की सिफ़ारिशें → Visit Day, Dean Meeting और लेखन का नमूना, जो आपकी चेकलिस्ट में शामिल हो सकते हैं, साथ में छात्र का इंटरव्यू। अंत में: 15 फ़रवरी तक अतिरिक्त सामग्री → 1 मार्च को निर्णय-पत्र → 15 मार्च तक नामांकन अनुबंध। केवल Junior Kindergarten और Kindergarten की उम्र की शर्त अलग है।",
+      "of": "8bf8d9f1",
+      "at": [
+        "cannon:guide.spineNote"
+      ]
+    },
+    {
+      "t": "JrK / Kindergarten",
+      "of": "426c168d",
+      "at": [
+        "cannon:guide.bands[0].label"
+      ]
+    },
+    {
+      "t": "वही कैलेंडर · उम्र की शर्त",
+      "of": "04563a76",
+      "at": [
+        "cannon:guide.bands[0].sublabel"
+      ]
+    },
+    {
+      "t": "Junior Kindergarten और Kindergarten",
+      "of": "cf2cb82b",
+      "at": [
+        "cannon:guide.bands[0].title"
+      ]
+    },
+    {
+      "t": "पहले राउंड के निर्णयों के लिए आवेदन की अंतिम तिथि",
+      "of": "36387f94",
+      "at": [
+        "cannon:guide.bands[0].deadlines[0].label",
+        "cannon:guide.bands[1].deadlines[0].label"
+      ]
+    },
+    {
+      "t": "15 फ़रवरी",
+      "of": "e34cede0",
+      "at": [
+        "cannon:guide.bands[0].deadlines[1].value",
+        "cannon:guide.bands[0].checklistRows[8].due",
+        "cannon:guide.bands[1].deadlines[1].value",
+        "cannon:guide.bands[1].checklistRows[7].due",
+        "cannon:guide.comparison.rows[1].cells.all"
+      ]
+    },
+    {
+      "t": "अतिरिक्त आवेदन सामग्री जमा करने की तिथि",
+      "of": "5156bec5",
+      "at": [
+        "cannon:guide.bands[0].deadlines[1].label",
+        "cannon:guide.bands[1].deadlines[1].label"
+      ]
+    },
+    {
+      "t": "15 मार्च",
+      "of": "c2f83e0f",
+      "at": [
+        "cannon:guide.bands[0].deadlines[3].value",
+        "cannon:guide.bands[0].checklistRows[10].due",
+        "cannon:guide.bands[1].deadlines[3].value",
+        "cannon:guide.bands[1].checklistRows[9].due"
+      ]
+    },
+    {
+      "t": "नए छात्र का नामांकन अनुबंध ऑनलाइन जमा करने की तिथि",
+      "of": "77a3f2c4",
+      "at": [
+        "cannon:guide.bands[0].deadlines[3].label",
+        "cannon:guide.bands[1].deadlines[3].label"
+      ]
+    },
+    {
+      "t": "स्कूल देखने जाएँ",
+      "of": "4a0e8169",
+      "at": [
+        "cannon:guide.bands[0].steps[0].title",
+        "cannon:guide.bands[0].checklistRows[0].action",
+        "cannon:guide.bands[1].steps[0].title",
+        "cannon:guide.bands[1].checklistRows[0].action"
+      ]
+    },
+    {
+      "t": "आवेदन से पहले",
+      "of": "1130444e",
+      "at": [
+        "cannon:guide.bands[0].steps[0].tag",
+        "cannon:guide.bands[1].steps[0].tag",
+        "carmel-christian:guide.bands[0].steps[0].tag",
+        "carmel-christian:guide.bands[1].steps[0].tag",
+        "carmel-christian:guide.bands[2].steps[0].tag",
+        "hickory-grove-christian:guide.bands[0].steps[1].tag"
+      ]
+    },
+    {
+      "t": "स्कूल की वेबसाइट से **कैंपस भ्रमण** बुक कीजिए। या **शनिवार, 9 जनवरी 2027 के Open House** में आइए, जो सुबह 10:00 से दोपहर 12:00 बजे तक है। स्कूल कहता है कि यह कार्यक्रम **पूरे दो घंटे** चलता है, जो छोटे बच्चों के लिए मुश्किल हो सकता है। आवेदन करने वाले बच्चों को **बाद में कैंपस पर बुलाया जाता है**, उनकी उम्र के हिसाब से तय की गई अपनी अलग विज़िट के लिए। स्कूल साल में दो बार Open House रखता है, और केवल जनवरी की तारीख़ प्रकाशित है।",
+      "of": "a989631a",
+      "at": [
+        "cannon:guide.bands[0].steps[0].detail",
+        "cannon:guide.bands[1].steps[0].detail"
+      ]
+    },
+    {
+      "t": "ऑनलाइन आवेदन करें और $95 शुल्क दें",
+      "of": "09e3c258",
+      "at": [
+        "cannon:guide.bands[0].steps[1].title",
+        "cannon:guide.bands[1].steps[1].title"
+      ]
+    },
+    {
+      "t": "**ऑनलाइन आवेदन** के साथ **$95 का वापस न होने वाला आवेदन शुल्क** जमा कीजिए। **पहले राउंड के निर्णयों** में शामिल होने के लिए **15 जनवरी 2027** तक आवेदन कीजिए। उसके बाद स्कूल **16 मार्च से** आवेदन आते ही उनकी समीक्षा करता है, अगर जगह हो। Junior Kindergarten के छात्रों की उम्र **स्कूल के पहले दिन तक 4 साल** और Kindergarten के छात्रों की **स्कूल के पहले दिन तक 5 साल** होनी चाहिए। नामांकन से पहले बच्चों को **खुद से शौचालय का इस्तेमाल** करना आना चाहिए।",
+      "of": "87f1f475",
+      "at": [
+        "cannon:guide.bands[0].steps[1].detail"
+      ]
+    },
+    {
+      "t": "अपनी व्यक्तिगत चेकलिस्ट पर नज़र रखें",
+      "of": "027be72d",
+      "at": [
+        "cannon:guide.bands[0].steps[2].title",
+        "cannon:guide.bands[1].steps[2].title"
+      ]
+    },
+    {
+      "t": "आवेदन पर काम होने के बाद",
+      "of": "c17f1988",
+      "at": [
+        "cannon:guide.bands[0].steps[2].tag",
+        "cannon:guide.bands[1].steps[2].tag"
+      ]
+    },
+    {
+      "t": "प्रवेश कार्यालय को आपका आवेदन मिलने के बाद, आपके बच्चे के लिए एक **व्यक्तिगत चेकलिस्ट** **Application Portal** में दिखती है। स्कूल कहता है कि इसमें एक **Student Questionnaire** और एक मूल्यांकन “शामिल हो सकते हैं”। इसमें स्कूल रिकॉर्ड, शिक्षकों की सिफ़ारिशें, एक Visit Day, एक Dean Meeting या लेखन का नमूना भी हो सकता है।",
+      "of": "b77ac2ac",
+      "at": [
+        "cannon:guide.bands[0].steps[2].detail",
+        "cannon:guide.bands[1].steps[2].detail"
+      ]
+    },
+    {
+      "t": "तैयारी या प्रवेश मूल्यांकन",
+      "of": "6cb0c901",
+      "at": [
+        "cannon:guide.bands[0].steps[3].title",
+        "cannon:guide.bands[1].steps[3].title"
+      ]
+    },
+    {
+      "t": "अगर आपकी चेकलिस्ट में हो",
+      "of": "cb3f26be",
+      "at": [
+        "cannon:guide.bands[0].steps[3].tag",
+        "cannon:guide.bands[0].steps[4].tag",
+        "cannon:guide.bands[0].steps[5].tag",
+        "cannon:guide.bands[1].steps[3].tag",
+        "cannon:guide.bands[1].steps[4].tag",
+        "cannon:guide.bands[1].steps[5].tag"
+      ]
+    },
+    {
+      "t": "आपकी चेकलिस्ट में एक **तैयारी मूल्यांकन (Readiness Evaluation)** या एक **प्रवेश मूल्यांकन (Entrance Evaluation)** शामिल हो सकता है। प्रवेश टेस्ट के नतीजे निर्णय में गिने जाते हैं। स्कूल न तो टेस्ट का नाम बताता है, न यह कि कौन-सी कक्षा कौन-सा मूल्यांकन देती है, और न ही कोई टेस्ट शुल्क प्रकाशित करता है।",
+      "of": "142a3767",
+      "at": [
+        "cannon:guide.bands[0].steps[3].detail",
+        "cannon:guide.bands[1].steps[3].detail"
+      ]
+    },
+    {
+      "t": "स्कूल रिकॉर्ड और शिक्षकों की सिफ़ारिशें",
+      "of": "c5193d18",
+      "at": [
+        "cannon:guide.bands[0].steps[4].title",
+        "cannon:guide.bands[1].steps[4].title"
+      ]
+    },
+    {
+      "t": "आपकी चेकलिस्ट में **स्कूल रिकॉर्ड** और **शिक्षकों की सिफ़ारिशें** शामिल हो सकती हैं। दोनों निर्णय में गिनी जाती हैं। स्कूल यह नहीं बताता कि उसे कितनी सिफ़ारिशें चाहिए।",
+      "of": "46087b29",
+      "at": [
+        "cannon:guide.bands[0].steps[4].detail",
+        "cannon:guide.bands[1].steps[4].detail"
+      ]
+    },
+    {
+      "t": "Visit Day, Dean Meeting और लेखन का नमूना",
+      "of": "52749368",
+      "at": [
+        "cannon:guide.bands[0].steps[5].title",
+        "cannon:guide.bands[0].checklistRows[7].action",
+        "cannon:guide.bands[1].steps[5].title",
+        "cannon:guide.bands[1].checklistRows[6].action"
+      ]
+    },
+    {
+      "t": "आपकी चेकलिस्ट में एक **Visit Day**, एक **Dean Meeting** और एक **लेखन का नमूना** भी शामिल हो सकता है। स्कूल यह नहीं बताता कि Visit Day अनिवार्य है या नहीं, या किन कक्षाओं के लिए है। इसके अलावा, निर्णय जिन बातों पर टिका है उनमें एक **छात्र का इंटरव्यू** भी है, साथ में शैक्षणिक रिकॉर्ड, शिक्षकों की सिफ़ारिशें, प्रवेश टेस्ट के नतीजे और लेखन के नमूने।",
+      "of": "33160b58",
+      "at": [
+        "cannon:guide.bands[0].steps[5].detail",
+        "cannon:guide.bands[1].steps[5].detail"
+      ]
+    },
+    {
+      "t": "अपनी फ़ाइल पूरी करें",
+      "of": "151349fd",
+      "at": [
+        "cannon:guide.bands[0].steps[6].title",
+        "cannon:guide.bands[1].steps[6].title"
+      ]
+    },
+    {
+      "t": "15 फ़रवरी तक",
+      "of": "0a877b61",
+      "at": [
+        "cannon:guide.bands[0].steps[6].tag",
+        "cannon:guide.bands[1].steps[6].tag"
+      ]
+    },
+    {
+      "t": "अतिरिक्त आवेदन सामग्री **15 फ़रवरी तक** देनी है। आपके बच्चे की फ़ाइल **प्रवेश समिति** के पास तभी जाती है जब **पूरी आवेदन प्रक्रिया पूरी** हो जाती है।",
+      "of": "9a508f7e",
+      "at": [
+        "cannon:guide.bands[0].steps[6].detail",
+        "cannon:guide.bands[1].steps[6].detail"
+      ]
+    },
+    {
+      "t": "पहले राउंड के निर्णय-पत्र",
+      "of": "f44758eb",
+      "at": [
+        "cannon:guide.bands[0].steps[7].title",
+        "cannon:guide.bands[1].steps[7].title"
+      ]
+    },
+    {
+      "t": "प्रवेश निर्णय-पत्रों का पहला राउंड **1 मार्च को डाक से भेजा जाता है**। इसमें 15 जनवरी तक मिले आवेदन शामिल होते हैं।",
+      "of": "9a71eeff",
+      "at": [
+        "cannon:guide.bands[0].steps[7].detail",
+        "cannon:guide.bands[1].steps[7].detail"
+      ]
+    },
+    {
+      "t": "नामांकन अनुबंध पर हस्ताक्षर करें और जमा राशि दें",
+      "of": "61a5785b",
+      "at": [
+        "cannon:guide.bands[0].steps[8].title",
+        "cannon:guide.bands[1].steps[8].title"
+      ]
+    },
+    {
+      "t": "15 मार्च तक",
+      "of": "23eb991e",
+      "at": [
+        "cannon:guide.bands[0].steps[8].tag",
+        "cannon:guide.bands[1].steps[8].tag"
+      ]
+    },
+    {
+      "t": "नए छात्रों के **नामांकन अनुबंध 15 मार्च तक** ऑनलाइन जमा करने हैं। स्कूल के **2026–27** ट्यूशन पेज के अनुसार, जगह पक्की करने के लिए प्रवेश मिलने पर **$2,000 की वापस न होने वाली ट्यूशन जमा राशि** देनी होती है, और यह ट्यूशन में गिनी जाती है। वित्तीय सहायता के लिए आवेदन करने वाले परिवार इसकी जगह **$650** जमा करते हैं। 2027–28 के आँकड़े अभी प्रकाशित नहीं हैं।",
+      "of": "47e42efc",
+      "at": [
+        "cannon:guide.bands[0].steps[8].detail",
+        "cannon:guide.bands[1].steps[8].detail"
+      ]
+    },
+    {
+      "t": "आपकी अंतिम तिथि 15 जनवरी 2027 है।",
+      "of": "b4c47498",
+      "at": [
+        "cannon:guide.bands[0].checklistCallout.lead",
+        "cannon:guide.bands[1].checklistCallout.lead"
+      ]
+    },
+    {
+      "t": "स्कूल के पहले दिन तक Junior Kindergarten के छात्रों की उम्र 4 और Kindergarten के छात्रों की 5 साल होनी चाहिए। अतिरिक्त सामग्री 15 फ़रवरी तक देनी है, निर्णय-पत्र 1 मार्च को डाक से भेजे जाते हैं, और नामांकन अनुबंध 15 मार्च तक जमा करना है। 15 जनवरी के बाद, आवेदन 16 मार्च से निरंतर आधार पर लिए जाते हैं, जगह होने पर।",
+      "of": "f7eb2df9",
+      "at": [
+        "cannon:guide.bands[0].checklistCallout.text"
+      ]
+    },
+    {
+      "t": "कैंपस भ्रमण, या शनिवार, 9 जनवरी 2027 को सुबह 10:00 से दोपहर 12:00 बजे तक का Open House।",
+      "of": "cc605991",
+      "at": [
+        "cannon:guide.bands[0].checklistRows[0].detail",
+        "cannon:guide.bands[1].checklistRows[0].detail"
+      ]
+    },
+    {
+      "t": "आवेदन से पहले",
+      "of": "4537836e",
+      "at": [
+        "cannon:guide.bands[0].checklistRows[0].due",
+        "cannon:guide.bands[0].checklistRows[1].due",
+        "cannon:guide.bands[1].checklistRows[0].due",
+        "carmel-christian:guide.bands[0].checklistRows[0].due",
+        "carmel-christian:guide.bands[0].checklistRows[1].due",
+        "carmel-christian:guide.bands[1].checklistRows[0].due",
+        "carmel-christian:guide.bands[2].checklistRows[0].due",
+        "hickory-grove-christian:guide.bands[0].checklistRows[1].due"
+      ]
+    },
+    {
+      "t": "उम्र की शर्त जाँचें",
+      "of": "e867e128",
+      "at": [
+        "cannon:guide.bands[0].checklistRows[1].action"
+      ]
+    },
+    {
+      "t": "JrK: स्कूल के पहले दिन तक 4 साल। K: स्कूल के पहले दिन तक 5 साल। खुद से शौचालय का इस्तेमाल कर सके।",
+      "of": "d88ef17e",
+      "at": [
+        "cannon:guide.bands[0].checklistRows[1].detail"
+      ]
+    },
+    {
+      "t": "ऑनलाइन आवेदन करें और $95 आवेदन शुल्क दें",
+      "of": "69a740da",
+      "at": [
+        "cannon:guide.bands[0].checklistRows[2].action",
+        "cannon:guide.bands[1].checklistRows[1].action"
+      ]
+    },
+    {
+      "t": "वापस नहीं होता। पहले राउंड के निर्णयों के लिए समय पर।",
+      "of": "892d5422",
+      "at": [
+        "cannon:guide.bands[0].checklistRows[2].detail",
+        "cannon:guide.bands[1].checklistRows[1].detail"
+      ]
+    },
+    {
+      "t": "अपनी व्यक्तिगत चेकलिस्ट खोलें",
+      "of": "efd870a3",
+      "at": [
+        "cannon:guide.bands[0].checklistRows[3].action",
+        "cannon:guide.bands[1].checklistRows[2].action"
+      ]
+    },
+    {
+      "t": "आवेदन पर काम होने के बाद यह Application Portal में दिखती है।",
+      "of": "68357876",
+      "at": [
+        "cannon:guide.bands[0].checklistRows[3].detail",
+        "cannon:guide.bands[1].checklistRows[2].detail"
+      ]
+    },
+    {
+      "t": "आवेदन पर काम होने के बाद",
+      "of": "960f02a8",
+      "at": [
+        "cannon:guide.bands[0].checklistRows[3].due",
+        "cannon:guide.bands[1].checklistRows[2].due"
+      ]
+    },
+    {
+      "t": "Student Questionnaire पूरी करें",
+      "of": "56184cff",
+      "at": [
+        "cannon:guide.bands[0].checklistRows[4].action",
+        "cannon:guide.bands[1].checklistRows[3].action"
+      ]
+    },
+    {
+      "t": "अगर आपकी चेकलिस्ट में यह शामिल है।",
+      "of": "fc264da8",
+      "at": [
+        "cannon:guide.bands[0].checklistRows[4].detail",
+        "cannon:guide.bands[1].checklistRows[3].detail"
+      ]
+    },
+    {
+      "t": "अगर आपकी चेकलिस्ट में हो",
+      "of": "d0e7dede",
+      "at": [
+        "cannon:guide.bands[0].checklistRows[4].due",
+        "cannon:guide.bands[0].checklistRows[5].due",
+        "cannon:guide.bands[0].checklistRows[6].due",
+        "cannon:guide.bands[0].checklistRows[7].due",
+        "cannon:guide.bands[1].checklistRows[3].due",
+        "cannon:guide.bands[1].checklistRows[4].due",
+        "cannon:guide.bands[1].checklistRows[5].due",
+        "cannon:guide.bands[1].checklistRows[6].due"
+      ]
+    },
+    {
+      "t": "तैयारी या प्रवेश मूल्यांकन पूरा करें",
+      "of": "4b23553a",
+      "at": [
+        "cannon:guide.bands[0].checklistRows[5].action",
+        "cannon:guide.bands[1].checklistRows[4].action"
+      ]
+    },
+    {
+      "t": "अगर आपकी चेकलिस्ट में यह शामिल है। स्कूल टेस्ट का नाम नहीं बताता।",
+      "of": "baeff66f",
+      "at": [
+        "cannon:guide.bands[0].checklistRows[5].detail",
+        "cannon:guide.bands[1].checklistRows[4].detail"
+      ]
+    },
+    {
+      "t": "स्कूल रिकॉर्ड और शिक्षकों की सिफ़ारिशें भेजें",
+      "of": "e35f4e30",
+      "at": [
+        "cannon:guide.bands[0].checklistRows[6].action",
+        "cannon:guide.bands[1].checklistRows[5].action"
+      ]
+    },
+    {
+      "t": "अगर आपकी चेकलिस्ट में ये शामिल हैं।",
+      "of": "0fc84182",
+      "at": [
+        "cannon:guide.bands[0].checklistRows[6].detail",
+        "cannon:guide.bands[1].checklistRows[5].detail"
+      ]
+    },
+    {
+      "t": "आपकी चेकलिस्ट में इनमें से जो भी शामिल हो। छात्र का इंटरव्यू भी निर्णय में गिना जाता है।",
+      "of": "f412dc0a",
+      "at": [
+        "cannon:guide.bands[0].checklistRows[7].detail",
+        "cannon:guide.bands[1].checklistRows[6].detail"
+      ]
+    },
+    {
+      "t": "अतिरिक्त सामग्री भेजें",
+      "of": "342de3c9",
+      "at": [
+        "cannon:guide.bands[0].checklistRows[8].action",
+        "cannon:guide.bands[1].checklistRows[7].action"
+      ]
+    },
+    {
+      "t": "फ़ाइल प्रवेश समिति के पास तभी जाती है जब वह पूरी हो।",
+      "of": "d877c084",
+      "at": [
+        "cannon:guide.bands[0].checklistRows[8].detail",
+        "cannon:guide.bands[1].checklistRows[7].detail"
+      ]
+    },
+    {
+      "t": "निर्णय-पत्र पर नज़र रखें",
+      "of": "a82f7f12",
+      "at": [
+        "cannon:guide.bands[0].checklistRows[9].action",
+        "cannon:guide.bands[1].checklistRows[8].action"
+      ]
+    },
+    {
+      "t": "पहला राउंड, 15 जनवरी तक मिले आवेदनों के लिए।",
+      "of": "9a1ef601",
+      "at": [
+        "cannon:guide.bands[0].checklistRows[9].detail",
+        "cannon:guide.bands[1].checklistRows[8].detail"
+      ]
+    },
+    {
+      "t": "नामांकन अनुबंध ऑनलाइन जमा करें और जमा राशि दें",
+      "of": "0a4410c9",
+      "at": [
+        "cannon:guide.bands[0].checklistRows[10].action",
+        "cannon:guide.bands[1].checklistRows[9].action"
+      ]
+    },
+    {
+      "t": "$2,000, या $650 अगर आपने सहायता के लिए आवेदन किया है (2026–27 के आँकड़े)।",
+      "of": "79c928af",
+      "at": [
+        "cannon:guide.bands[0].checklistRows[10].detail",
+        "cannon:guide.bands[1].checklistRows[9].detail"
+      ]
+    },
+    {
+      "t": "कक्षा 1–12",
+      "of": "b43288a4",
+      "at": [
+        "cannon:guide.bands[1].label",
+        "cannon:guide.bands[1].title"
+      ]
+    },
+    {
+      "t": "वही कैलेंडर · उम्र की कोई शर्त नहीं",
+      "of": "a5a031d4",
+      "at": [
+        "cannon:guide.bands[1].sublabel"
+      ]
+    },
+    {
+      "t": "**ऑनलाइन आवेदन** के साथ **$95 का वापस न होने वाला आवेदन शुल्क** जमा कीजिए। **पहले राउंड के निर्णयों** में शामिल होने के लिए **15 जनवरी 2027** तक आवेदन कीजिए। उसके बाद स्कूल **16 मार्च से** आवेदन आते ही उनकी समीक्षा करता है, अगर जगह हो।",
+      "of": "4a6bda3a",
+      "at": [
+        "cannon:guide.bands[1].steps[1].detail"
+      ]
+    },
+    {
+      "t": "अतिरिक्त सामग्री 15 फ़रवरी तक देनी है, निर्णय-पत्र 1 मार्च को डाक से भेजे जाते हैं, और नामांकन अनुबंध 15 मार्च तक जमा करना है। 15 जनवरी के बाद, आवेदन 16 मार्च से निरंतर आधार पर लिए जाते हैं, जगह होने पर।",
+      "of": "48cd3ff3",
+      "at": [
+        "cannon:guide.bands[1].checklistCallout.text"
+      ]
+    },
+    {
+      "t": "Cannon सहायता के हर आवेदन पर **Clarity Tuition** के ज़रिए काम करता है। सहायता के आवेदन **15 जनवरी 2027 तक** देने हैं, यानी उसी दिन जिस दिन पहले राउंड के प्रवेश की अंतिम तिथि है। समय पर आवेदन करने वाला परिवार **सहायता के प्रस्तावों के पहले राउंड में आता है, जो मार्च में दिए जाते हैं**। प्रवेश के निर्णय सहायता के आवेदनों से **पूरी तरह अलग** लिए जाते हैं, और परिवारों को **हर साल दोबारा आवेदन** करना होता है।",
+      "of": "1da0d865",
+      "at": [
+        "cannon:guide.aid.text"
+      ]
+    },
+    {
+      "t": "आवेदन की अंतिम तिथि",
+      "of": "25e476d3",
+      "at": [
+        "cannon:guide.comparison.rows[0].label",
+        "carmel-christian:guide.comparison.rows[0].label"
+      ]
+    },
+    {
+      "t": "पहले राउंड के निर्णयों के लिए 15 जनवरी 2027 · 16 मार्च से निरंतर, जगह होने पर",
+      "of": "5bca0004",
+      "at": [
+        "cannon:guide.comparison.rows[0].cells.all"
+      ]
+    },
+    {
+      "t": "अतिरिक्त सामग्री",
+      "of": "d3a7d721",
+      "at": [
+        "cannon:guide.comparison.rows[1].label"
+      ]
+    },
+    {
+      "t": "निर्णय-पत्र",
+      "of": "14edc10e",
+      "at": [
+        "cannon:guide.comparison.rows[2].label"
+      ]
+    },
+    {
+      "t": "1 मार्च, पहला राउंड",
+      "of": "f379a41e",
+      "at": [
+        "cannon:guide.comparison.rows[2].cells.all"
+      ]
+    },
+    {
+      "t": "नामांकन अनुबंध",
+      "of": "53e9a0b1",
+      "at": [
+        "cannon:guide.comparison.rows[3].label"
+      ]
+    },
+    {
+      "t": "15 मार्च, ऑनलाइन",
+      "of": "fb9ec01c",
+      "at": [
+        "cannon:guide.comparison.rows[3].cells.all"
+      ]
+    },
+    {
+      "t": "उम्र की शर्त",
+      "of": "7e98538f",
+      "at": [
+        "cannon:guide.comparison.rows[4].label"
+      ]
+    },
+    {
+      "t": "JrK: स्कूल के पहले दिन तक 4 साल · K: स्कूल के पहले दिन तक 5 साल · खुद से शौचालय का इस्तेमाल कर सके",
+      "of": "a536e27a",
+      "at": [
+        "cannon:guide.comparison.rows[4].cells.jkk"
+      ]
+    },
+    {
+      "t": "कोई नहीं बताई गई",
+      "of": "0800c0a2",
+      "at": [
+        "cannon:guide.comparison.rows[4].cells.g112"
+      ]
+    },
+    {
+      "t": "मूल्यांकन",
+      "of": "dc44d47f",
+      "at": [
+        "cannon:guide.comparison.rows[5].label"
+      ]
+    },
+    {
+      "t": "तैयारी या प्रवेश मूल्यांकन, अगर आपकी चेकलिस्ट में शामिल हो · टेस्ट का नाम नहीं बताया गया",
+      "of": "8db1d314",
+      "at": [
+        "cannon:guide.comparison.rows[5].cells.all"
+      ]
+    },
+    {
+      "t": "रिकॉर्ड और सिफ़ारिशें",
+      "of": "cda31678",
+      "at": [
+        "cannon:guide.comparison.rows[6].label"
+      ]
+    },
+    {
+      "t": "स्कूल रिकॉर्ड और शिक्षकों की सिफ़ारिशें · सिफ़ारिशों की संख्या नहीं बताई गई",
+      "of": "6dfc20f1",
+      "at": [
+        "cannon:guide.comparison.rows[6].cells.all"
+      ]
+    },
+    {
+      "t": "विज़िट और इंटरव्यू",
+      "of": "45250412",
+      "at": [
+        "cannon:guide.comparison.rows[7].label"
+      ]
+    },
+    {
+      "t": "Visit Day, Dean Meeting और लेखन का नमूना, अगर आपकी चेकलिस्ट में हों · छात्र का इंटरव्यू",
+      "of": "f39d0e55",
+      "at": [
+        "cannon:guide.comparison.rows[7].cells.all"
+      ]
+    },
+    {
+      "t": "शुल्क",
+      "of": "3461c070",
+      "at": [
+        "cannon:guide.comparison.rows[8].label"
+      ]
+    },
+    {
+      "t": "$95 आवेदन शुल्क, वापस नहीं होता · कोई टेस्ट शुल्क प्रकाशित नहीं · $2,000 जमा राशि, या सहायता के आवेदकों के लिए $650 (2026–27)",
+      "of": "934cb879",
+      "at": [
+        "cannon:guide.comparison.rows[8].cells.all"
+      ]
+    },
+    {
+      "t": "प्रवेश कार्यालय",
+      "of": "633dde83",
+      "at": [
+        "cannon:guide.contacts.title",
+        "trinity-episcopal:guide.contacts.title"
+      ]
+    },
+    {
+      "t": "5801 Poplar Tent Road, Concord, NC 28027 · admission@cannonschool.org · 704-721-7199",
+      "of": "c6f7a769",
+      "at": [
+        "cannon:guide.contacts.address"
+      ]
+    },
+    {
+      "t": "704-721-7199 · admission@cannonschool.org",
+      "of": "98fb3fa1",
+      "at": [
+        "cannon:guide.contacts.people[0].detail"
+      ]
+    },
+    {
+      "t": "नामांकन प्रबंधन निदेशक · wdiskin@cannonschool.org · 704-721-7164",
+      "of": "9d36eb5e",
+      "at": [
+        "cannon:guide.contacts.people[1].detail"
+      ]
+    },
+    {
+      "t": "सह प्रवेश निदेशक · mgarvey@cannonschool.org",
+      "of": "bd584ae6",
+      "at": [
+        "cannon:guide.contacts.people[2].detail"
+      ]
+    },
+    {
+      "t": "सह प्रवेश निदेशक",
+      "of": "e5b6e74d",
+      "at": [
+        "cannon:guide.contacts.people[3].detail"
+      ]
+    },
+    {
+      "t": "प्रवेश सहायक · sedwards@cannonschool.org · 704-721-7199",
+      "of": "41152a37",
+      "at": [
+        "cannon:guide.contacts.people[4].detail"
+      ]
+    },
+    {
+      "t": "आवेदन: cannonschool.org पर ऑनलाइन आवेदन · उसके बाद आपकी व्यक्तिगत चेकलिस्ट Application Portal में दिखती है",
+      "of": "48f3a959",
+      "at": [
+        "cannon:guide.checklist.portalNote"
+      ]
+    },
+    {
+      "t": "Clarity Tuition के ज़रिए वित्तीय सहायता के लिए आवेदन करें।",
+      "of": "fc806862",
+      "at": [
+        "cannon:guide.checklist.aidPanel.items[0]"
+      ]
+    },
+    {
+      "t": "मार्च में सहायता के प्रस्तावों के पहले राउंड के लिए, सहायता के आवेदन 15 जनवरी 2027 तक देने हैं।",
+      "of": "71b70559",
+      "at": [
+        "cannon:guide.checklist.aidPanel.items[1]"
+      ]
+    },
+    {
+      "t": "प्रवेश के निर्णय सहायता से अलग लिए जाते हैं, और परिवारों को हर साल दोबारा आवेदन करना होता है।",
+      "of": "b85c4de4",
+      "at": [
+        "cannon:guide.checklist.aidPanel.items[2]"
+      ]
+    },
+    {
+      "t": "प्रश्न — प्रवेश कार्यालय",
+      "of": "aa6a3b71",
+      "at": [
+        "cannon:guide.checklist.contactPanel.kicker",
+        "trinity-episcopal:guide.checklist.contactPanel.kicker"
+      ]
+    },
+    {
+      "t": "प्रवेश — 704-721-7199 · admission@cannonschool.org",
+      "of": "3a272e4c",
+      "at": [
+        "cannon:guide.checklist.contactPanel.lines[0]"
+      ]
+    },
+    {
+      "t": "5801 Poplar Tent Road, Concord, NC 28027",
+      "of": "3479406c",
+      "at": [
+        "cannon:guide.checklist.contactPanel.lines[1]"
+      ]
+    },
+    {
+      "t": "Bill Diskin, नामांकन प्रबंधन निदेशक",
+      "of": "d5727820",
+      "at": [
+        "cannon:guide.checklist.contactPanel.lines[2]"
+      ]
+    },
+    {
+      "t": "तारीख़ें 2027–28 प्रवेश चक्र की हैं, जैसी cannonschool.org पर प्रकाशित हैं; इन्हें 19 दिसंबर 2026 को स्कूल के आवेदन प्रक्रिया पेज, प्रवेश टाइमलाइन और प्रवेश कैलेंडर से लिया गया। $2,000 और $650 की जमा राशियाँ 2026–27 के ट्यूशन पेज से हैं। चक्र की तारीख़ें हर साल बदलती हैं, इसलिए कुछ भी करने से पहले लाइव साइट पर जाँच लें। Charlotte School Compare द्वारा संकलित; Cannon School से कोई संबंध नहीं।",
+      "of": "a596caf8",
+      "at": [
+        "cannon:guide.checklist.disclaimer"
+      ]
+    },
+    {
       "t": "अपने बच्चे का प्रवेश स्तर चुनिए और यह गाइड उसी के हिसाब से ढल जाएगी: प्रकाशित छह चरण क्रम में, 2027–28 की समय-सीमाएँ, और उस स्तर की जाँच परीक्षा। साथ में आपको एक प्रिंट करने लायक चेकलिस्ट भी मिलती है। हर आवेदक एक ही मुख्य चरणों पर चलता है। लेकिन समय-सीमा Kindergarten→1 पर बदलती है, और परीक्षा कक्षा 1–5 के भीतर ही दो बार बदलती है।",
       "of": "2a3e83a6",
       "at": [
@@ -6110,16 +6956,6 @@
       ]
     },
     {
-      "t": "आवेदन से पहले",
-      "of": "1130444e",
-      "at": [
-        "carmel-christian:guide.bands[0].steps[0].tag",
-        "carmel-christian:guide.bands[1].steps[0].tag",
-        "carmel-christian:guide.bands[2].steps[0].tag",
-        "hickory-grove-christian:guide.bands[0].steps[1].tag"
-      ]
-    },
-    {
       "t": "कक्षा K–12 के लिए कैंपस भ्रमण **पूरे हफ़्ते** होते हैं, और आप स्कूल की वेबसाइट से एक भ्रमण बुक करते हैं। इस चक्र के दो ओपन हाउस **16 अक्टूबर 2026 को सुबह 9:30 बजे** और **17 नवंबर 2026 को शाम 6:30 बजे** Student Center Auditorium में हुए थे।",
       "of": "ec5f56c1",
       "at": [
@@ -6336,17 +7172,6 @@
         "carmel-christian:guide.bands[0].checklistRows[0].detail",
         "carmel-christian:guide.bands[1].checklistRows[0].detail",
         "carmel-christian:guide.bands[2].checklistRows[0].detail"
-      ]
-    },
-    {
-      "t": "आवेदन से पहले",
-      "of": "4537836e",
-      "at": [
-        "carmel-christian:guide.bands[0].checklistRows[0].due",
-        "carmel-christian:guide.bands[0].checklistRows[1].due",
-        "carmel-christian:guide.bands[1].checklistRows[0].due",
-        "carmel-christian:guide.bands[2].checklistRows[0].due",
-        "hickory-grove-christian:guide.bands[0].checklistRows[1].due"
       ]
     },
     {
@@ -6831,13 +7656,6 @@
       "of": "2e2e8f84",
       "at": [
         "carmel-christian:guide.aid.text"
-      ]
-    },
-    {
-      "t": "आवेदन की अंतिम तिथि",
-      "of": "25e476d3",
-      "at": [
-        "carmel-christian:guide.comparison.rows[0].label"
       ]
     },
     {
@@ -9461,13 +10279,6 @@
       ]
     },
     {
-      "t": "प्रवेश कार्यालय",
-      "of": "633dde83",
-      "at": [
-        "trinity-episcopal:guide.contacts.title"
-      ]
-    },
-    {
       "t": "750 East 9th Street, Charlotte, NC 28202 · प्रवेश 980-207-5898 · admissions@tescharlotte.org",
       "of": "f350efff",
       "at": [
@@ -9535,13 +10346,6 @@
       "of": "69b31737",
       "at": [
         "trinity-episcopal:guide.checklist.aidPanel.items[3]"
-      ]
-    },
-    {
-      "t": "प्रश्न — प्रवेश कार्यालय",
-      "of": "aa6a3b71",
-      "at": [
-        "trinity-episcopal:guide.checklist.contactPanel.kicker"
       ]
     },
     {

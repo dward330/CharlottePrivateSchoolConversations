@@ -17,6 +17,7 @@
         "charlotte-latin:guide.cycle",
         "charlotte-christian:guide.cycle",
         "charlotte-country-day:guide.cycle",
+        "cannon:guide.cycle",
         "covenant-day:guide.cycle",
         "carmel-christian:guide.cycle",
         "hickory-grove-christian:guide.cycle",
@@ -114,6 +115,11 @@
         "charlotte-country-day:guide.bands[2].checklistRows[3].due",
         "charlotte-country-day:guide.comparison.rows[0].cells.g14",
         "charlotte-country-day:guide.comparison.rows[0].cells.g512",
+        "cannon:guide.stats[0].value",
+        "cannon:guide.bands[0].deadlines[0].value",
+        "cannon:guide.bands[0].checklistRows[2].due",
+        "cannon:guide.bands[1].deadlines[0].value",
+        "cannon:guide.bands[1].checklistRows[1].due",
         "covenant-day:guide.stats[1].value",
         "covenant-day:guide.bands[1].deadlines[0].value",
         "covenant-day:guide.bands[1].checklistRows[1].due",
@@ -929,6 +935,8 @@
         "charlotte-country-day:guide.bands[0].steps[4].tag",
         "charlotte-country-day:guide.bands[1].steps[3].tag",
         "charlotte-country-day:guide.bands[2].steps[3].tag",
+        "cannon:guide.bands[0].steps[1].tag",
+        "cannon:guide.bands[1].steps[1].tag",
         "covenant-day:guide.bands[1].steps[1].tag",
         "covenant-day:guide.bands[2].steps[1].tag",
         "trinity-episcopal:guide.bands[1].steps[1].tag",
@@ -1266,6 +1274,7 @@
         "charlotte-latin:guide.aid.title",
         "charlotte-christian:guide.aid.title",
         "charlotte-country-day:guide.aid.title",
+        "cannon:guide.aid.title",
         "covenant-day:guide.aid.title",
         "carmel-christian:guide.aid.title",
         "hickory-grove-christian:guide.aid.title",
@@ -1288,6 +1297,7 @@
         "charlotte-latin:guide.aid.button",
         "charlotte-christian:guide.aid.button",
         "charlotte-country-day:guide.aid.button",
+        "cannon:guide.aid.button",
         "covenant-day:guide.aid.button",
         "carmel-christian:guide.aid.button",
         "hickory-grove-christian:guide.aid.button",
@@ -1303,6 +1313,7 @@
         "charlotte-latin:guide.comparison.kicker",
         "charlotte-christian:guide.comparison.kicker",
         "charlotte-country-day:guide.comparison.kicker",
+        "cannon:guide.comparison.kicker",
         "covenant-day:guide.comparison.kicker",
         "carmel-christian:guide.comparison.kicker",
         "hickory-grove-christian:guide.comparison.kicker",
@@ -1318,6 +1329,7 @@
         "charlotte-latin:guide.comparison.title",
         "charlotte-christian:guide.comparison.title",
         "charlotte-country-day:guide.comparison.title",
+        "cannon:guide.comparison.title",
         "covenant-day:guide.comparison.title",
         "carmel-christian:guide.comparison.title",
         "hickory-grove-christian:guide.comparison.title",
@@ -1440,6 +1452,7 @@
         "charlotte-latin:guide.contacts.kicker",
         "charlotte-christian:guide.contacts.kicker",
         "charlotte-country-day:guide.contacts.kicker",
+        "cannon:guide.contacts.kicker",
         "covenant-day:guide.contacts.kicker",
         "carmel-christian:guide.contacts.kicker",
         "hickory-grove-christian:guide.contacts.kicker",
@@ -1547,6 +1560,7 @@
         "charlotte-latin:guide.checklist.aidPanel.kicker",
         "charlotte-christian:guide.checklist.aidPanel.kicker",
         "charlotte-country-day:guide.checklist.aidPanel.kicker",
+        "cannon:guide.checklist.aidPanel.kicker",
         "covenant-day:guide.checklist.aidPanel.kicker",
         "carmel-christian:guide.checklist.aidPanel.kicker",
         "hickory-grove-christian:guide.checklist.aidPanel.kicker",
@@ -5011,6 +5025,838 @@
       ]
     },
     {
+      "t": "Choisissez le niveau d’entrée de votre enfant et le guide s’adapte : les étapes dans l’ordre, les échéances 2027–28 et une check-list imprimable à emporter. Cannon applique un seul calendrier pour tous les niveaux, avec des candidatures du premier tour à déposer avant le 15 janvier 2027. Le Junior Kindergarten et la Kindergarten ajoutent une condition d’âge.",
+      "of": "6e957ed6",
+      "at": [
+        "cannon:guide.headline"
+      ]
+    },
+    {
+      "t": "date limite de candidature pour les décisions du premier tour, tous niveaux",
+      "of": "d4281b50",
+      "at": [
+        "cannon:guide.stats[0].label"
+      ]
+    },
+    {
+      "t": "1er mars",
+      "of": "e8ed8f20",
+      "at": [
+        "cannon:guide.stats[1].value",
+        "cannon:guide.bands[0].deadlines[2].value",
+        "cannon:guide.bands[0].steps[7].tag",
+        "cannon:guide.bands[0].checklistRows[9].due",
+        "cannon:guide.bands[1].deadlines[2].value",
+        "cannon:guide.bands[1].steps[7].tag",
+        "cannon:guide.bands[1].checklistRows[8].due"
+      ]
+    },
+    {
+      "t": "envoi par courrier des lettres de décision du premier tour",
+      "of": "96b3780b",
+      "at": [
+        "cannon:guide.stats[1].label",
+        "cannon:guide.bands[0].deadlines[2].label",
+        "cannon:guide.bands[1].deadlines[2].label"
+      ]
+    },
+    {
+      "t": "$95",
+      "of": "e286a8d1",
+      "at": [
+        "cannon:guide.stats[2].value"
+      ]
+    },
+    {
+      "t": "frais de candidature — non remboursables",
+      "of": "c5beb2ab",
+      "at": [
+        "cannon:guide.stats[2].label"
+      ]
+    },
+    {
+      "t": "Un seul calendrier pour tous les niveaux.",
+      "of": "bd76da22",
+      "at": [
+        "cannon:guide.rules[0].title"
+      ]
+    },
+    {
+      "t": "Toutes les dates ci-dessous correspondent au cycle 2027–28, et elles sont les mêmes du Junior Kindergarten au niveau 12. Seule la condition d’âge pour le Junior Kindergarten et la Kindergarten diffère.",
+      "of": "376b3304",
+      "at": [
+        "cannon:guide.rules[0].text"
+      ]
+    },
+    {
+      "t": "Après le 15 janvier, admission continue.",
+      "of": "0eba39a9",
+      "at": [
+        "cannon:guide.rules[1].title"
+      ]
+    },
+    {
+      "t": "Les candidatures reçues après le 15 janvier sont traitées au fil de l’eau à partir du 16 mars, dans la limite des places disponibles. Avant de candidater après le 16 mars, contactez le bureau des admissions pour confirmer qu’une place est libre.",
+      "of": "6473e720",
+      "at": [
+        "cannon:guide.rules[1].text"
+      ]
+    },
+    {
+      "t": "Les deux niveaux suivent les mêmes étapes. D’abord : visiter → candidater en ligne avec les frais de $95 avant le 15 janvier → votre check-list apparaît dans l’Application Portal. Ensuite : une évaluation de maturité scolaire ou une évaluation d’entrée → le dossier scolaire et les recommandations d’enseignants → le Visit Day, le Dean Meeting et l’exemple de rédaction que votre check-list peut inclure, ainsi qu’un entretien avec l’élève. Enfin : les pièces complémentaires avant le 15 février → les lettres de décision le 1er mars → le contrat d’inscription avant le 15 mars. Seule la condition d’âge du Junior Kindergarten et de la Kindergarten diffère.",
+      "of": "8bf8d9f1",
+      "at": [
+        "cannon:guide.spineNote"
+      ]
+    },
+    {
+      "t": "JrK / Kindergarten",
+      "of": "426c168d",
+      "at": [
+        "cannon:guide.bands[0].label"
+      ]
+    },
+    {
+      "t": "Même calendrier · condition d’âge",
+      "of": "04563a76",
+      "at": [
+        "cannon:guide.bands[0].sublabel"
+      ]
+    },
+    {
+      "t": "Junior Kindergarten et Kindergarten",
+      "of": "cf2cb82b",
+      "at": [
+        "cannon:guide.bands[0].title"
+      ]
+    },
+    {
+      "t": "date limite de candidature pour les décisions du premier tour",
+      "of": "36387f94",
+      "at": [
+        "cannon:guide.bands[0].deadlines[0].label",
+        "cannon:guide.bands[1].deadlines[0].label"
+      ]
+    },
+    {
+      "t": "15 février",
+      "of": "e34cede0",
+      "at": [
+        "cannon:guide.bands[0].deadlines[1].value",
+        "cannon:guide.bands[0].checklistRows[8].due",
+        "cannon:guide.bands[1].deadlines[1].value",
+        "cannon:guide.bands[1].checklistRows[7].due",
+        "cannon:guide.comparison.rows[1].cells.all"
+      ]
+    },
+    {
+      "t": "date limite des pièces complémentaires du dossier",
+      "of": "5156bec5",
+      "at": [
+        "cannon:guide.bands[0].deadlines[1].label",
+        "cannon:guide.bands[1].deadlines[1].label"
+      ]
+    },
+    {
+      "t": "15 mars",
+      "of": "c2f83e0f",
+      "at": [
+        "cannon:guide.bands[0].deadlines[3].value",
+        "cannon:guide.bands[0].checklistRows[10].due",
+        "cannon:guide.bands[1].deadlines[3].value",
+        "cannon:guide.bands[1].checklistRows[9].due"
+      ]
+    },
+    {
+      "t": "date limite du contrat d’inscription des nouveaux élèves, en ligne",
+      "of": "77a3f2c4",
+      "at": [
+        "cannon:guide.bands[0].deadlines[3].label",
+        "cannon:guide.bands[1].deadlines[3].label"
+      ]
+    },
+    {
+      "t": "Visiter l’école",
+      "of": "4a0e8169",
+      "at": [
+        "cannon:guide.bands[0].steps[0].title",
+        "cannon:guide.bands[0].checklistRows[0].action",
+        "cannon:guide.bands[1].steps[0].title",
+        "cannon:guide.bands[1].checklistRows[0].action"
+      ]
+    },
+    {
+      "t": "avant de candidater",
+      "of": "1130444e",
+      "at": [
+        "cannon:guide.bands[0].steps[0].tag",
+        "cannon:guide.bands[1].steps[0].tag",
+        "carmel-christian:guide.bands[0].steps[0].tag",
+        "carmel-christian:guide.bands[1].steps[0].tag",
+        "carmel-christian:guide.bands[2].steps[0].tag",
+        "hickory-grove-christian:guide.bands[0].steps[1].tag"
+      ]
+    },
+    {
+      "t": "Réservez une **visite du campus** sur le site web de l’école. Ou venez aux **portes ouvertes du samedi 9 janvier 2027**, de 10:00 a.m. à 12:00 p.m. L’école indique que le programme dure **deux heures entières**, ce qui peut être difficile pour les jeunes enfants. Les enfants qui candidatent sont **invités plus tard sur le campus** pour leur propre visite, adaptée à leur âge. L’école organise des portes ouvertes deux fois par an, et seule la date de janvier est publiée.",
+      "of": "a989631a",
+      "at": [
+        "cannon:guide.bands[0].steps[0].detail",
+        "cannon:guide.bands[1].steps[0].detail"
+      ]
+    },
+    {
+      "t": "Candidater en ligne et régler les frais de $95",
+      "of": "09e3c258",
+      "at": [
+        "cannon:guide.bands[0].steps[1].title",
+        "cannon:guide.bands[1].steps[1].title"
+      ]
+    },
+    {
+      "t": "Déposez la **candidature en ligne** avec les **frais de candidature non remboursables de $95**. Candidatez avant le **15 janvier 2027** pour faire partie des **décisions du premier tour**. Ensuite, l’école examine les candidatures au fur et à mesure de leur arrivée, **à partir du 16 mars**, dans la limite des places disponibles. Les élèves de Junior Kindergarten doivent avoir **4 ans le premier jour d’école**, et ceux de Kindergarten **5 ans le premier jour d’école**. Les enfants doivent être **propres et autonomes aux toilettes** avant leur inscription.",
+      "of": "87f1f475",
+      "at": [
+        "cannon:guide.bands[0].steps[1].detail"
+      ]
+    },
+    {
+      "t": "Guetter votre check-list personnalisée",
+      "of": "027be72d",
+      "at": [
+        "cannon:guide.bands[0].steps[2].title",
+        "cannon:guide.bands[1].steps[2].title"
+      ]
+    },
+    {
+      "t": "après traitement",
+      "of": "c17f1988",
+      "at": [
+        "cannon:guide.bands[0].steps[2].tag",
+        "cannon:guide.bands[1].steps[2].tag"
+      ]
+    },
+    {
+      "t": "Une fois votre candidature reçue par le bureau des admissions, une **check-list personnalisée** pour votre enfant apparaît dans l’**Application Portal**. L’école indique qu’elle « peut inclure » un **Student Questionnaire** et une évaluation. Elle peut aussi mentionner le dossier scolaire, des recommandations d’enseignants, un Visit Day, un Dean Meeting ou un exemple de rédaction.",
+      "of": "b77ac2ac",
+      "at": [
+        "cannon:guide.bands[0].steps[2].detail",
+        "cannon:guide.bands[1].steps[2].detail"
+      ]
+    },
+    {
+      "t": "Une évaluation de maturité scolaire ou une évaluation d’entrée",
+      "of": "6cb0c901",
+      "at": [
+        "cannon:guide.bands[0].steps[3].title",
+        "cannon:guide.bands[1].steps[3].title"
+      ]
+    },
+    {
+      "t": "si elle figure sur votre check-list",
+      "of": "cb3f26be",
+      "at": [
+        "cannon:guide.bands[0].steps[3].tag",
+        "cannon:guide.bands[0].steps[4].tag",
+        "cannon:guide.bands[0].steps[5].tag",
+        "cannon:guide.bands[1].steps[3].tag",
+        "cannon:guide.bands[1].steps[4].tag",
+        "cannon:guide.bands[1].steps[5].tag"
+      ]
+    },
+    {
+      "t": "Votre check-list peut inclure une **évaluation de maturité scolaire (Readiness Evaluation)** ou une **évaluation d’entrée (Entrance Evaluation)**. Les résultats des tests d’entrée comptent dans la décision. L’école ne précise pas quel test elle utilise, ni quels niveaux passent lequel, et ne publie pas de frais de test.",
+      "of": "142a3767",
+      "at": [
+        "cannon:guide.bands[0].steps[3].detail",
+        "cannon:guide.bands[1].steps[3].detail"
+      ]
+    },
+    {
+      "t": "Dossier scolaire et recommandations d’enseignants",
+      "of": "c5193d18",
+      "at": [
+        "cannon:guide.bands[0].steps[4].title",
+        "cannon:guide.bands[1].steps[4].title"
+      ]
+    },
+    {
+      "t": "Votre check-list peut inclure le **dossier scolaire** et des **recommandations d’enseignants**. Les deux comptent dans la décision. L’école n’indique pas combien de recommandations elle demande.",
+      "of": "46087b29",
+      "at": [
+        "cannon:guide.bands[0].steps[4].detail",
+        "cannon:guide.bands[1].steps[4].detail"
+      ]
+    },
+    {
+      "t": "Visit Day, Dean Meeting et exemple de rédaction",
+      "of": "52749368",
+      "at": [
+        "cannon:guide.bands[0].steps[5].title",
+        "cannon:guide.bands[0].checklistRows[7].action",
+        "cannon:guide.bands[1].steps[5].title",
+        "cannon:guide.bands[1].checklistRows[6].action"
+      ]
+    },
+    {
+      "t": "Votre check-list peut aussi inclure un **Visit Day**, un **Dean Meeting** et un **exemple de rédaction**. L’école ne dit pas si le Visit Day est obligatoire, ni pour quels niveaux. Par ailleurs, un **entretien avec l’élève** fait partie des éléments sur lesquels repose la décision, avec le dossier scolaire, les recommandations d’enseignants, les résultats des tests d’entrée et les exemples de rédaction.",
+      "of": "33160b58",
+      "at": [
+        "cannon:guide.bands[0].steps[5].detail",
+        "cannon:guide.bands[1].steps[5].detail"
+      ]
+    },
+    {
+      "t": "Compléter votre dossier",
+      "of": "151349fd",
+      "at": [
+        "cannon:guide.bands[0].steps[6].title",
+        "cannon:guide.bands[1].steps[6].title"
+      ]
+    },
+    {
+      "t": "avant le 15 février",
+      "of": "0a877b61",
+      "at": [
+        "cannon:guide.bands[0].steps[6].tag",
+        "cannon:guide.bands[1].steps[6].tag"
+      ]
+    },
+    {
+      "t": "Les pièces complémentaires du dossier sont **à remettre avant le 15 février**. Le dossier de votre enfant n’est transmis au **comité d’admission** qu’une fois **l’ensemble de la procédure de candidature terminé**.",
+      "of": "9a508f7e",
+      "at": [
+        "cannon:guide.bands[0].steps[6].detail",
+        "cannon:guide.bands[1].steps[6].detail"
+      ]
+    },
+    {
+      "t": "Lettres de décision du premier tour",
+      "of": "f44758eb",
+      "at": [
+        "cannon:guide.bands[0].steps[7].title",
+        "cannon:guide.bands[1].steps[7].title"
+      ]
+    },
+    {
+      "t": "Les lettres de décision d’admission du premier tour sont **envoyées par courrier le 1er mars**. Elles concernent les candidatures reçues avant le 15 janvier.",
+      "of": "9a71eeff",
+      "at": [
+        "cannon:guide.bands[0].steps[7].detail",
+        "cannon:guide.bands[1].steps[7].detail"
+      ]
+    },
+    {
+      "t": "Signer le contrat d’inscription et verser l’acompte",
+      "of": "61a5785b",
+      "at": [
+        "cannon:guide.bands[0].steps[8].title",
+        "cannon:guide.bands[1].steps[8].title"
+      ]
+    },
+    {
+      "t": "avant le 15 mars",
+      "of": "23eb991e",
+      "at": [
+        "cannon:guide.bands[0].steps[8].tag",
+        "cannon:guide.bands[1].steps[8].tag"
+      ]
+    },
+    {
+      "t": "Les **contrats d’inscription des nouveaux élèves sont à remettre avant le 15 mars**, en ligne. Selon la page des frais de scolarité **2026–27** de l’école, un **acompte de scolarité non remboursable de $2,000** est exigé à l’acceptation pour réserver une place, et il est déduit des frais de scolarité. Les familles qui demandent une aide financière versent plutôt un acompte de **$650**. Les montants 2027–28 ne sont pas encore publiés.",
+      "of": "47e42efc",
+      "at": [
+        "cannon:guide.bands[0].steps[8].detail",
+        "cannon:guide.bands[1].steps[8].detail"
+      ]
+    },
+    {
+      "t": "Votre date limite est le 15 janvier 2027.",
+      "of": "b4c47498",
+      "at": [
+        "cannon:guide.bands[0].checklistCallout.lead",
+        "cannon:guide.bands[1].checklistCallout.lead"
+      ]
+    },
+    {
+      "t": "Les élèves de Junior Kindergarten doivent avoir 4 ans, et ceux de Kindergarten 5 ans, le premier jour d’école. Les pièces complémentaires sont à remettre avant le 15 février, les lettres de décision sont envoyées le 1er mars, et le contrat d’inscription est dû avant le 15 mars. Après le 15 janvier, les candidatures sont examinées au fil de l’eau à partir du 16 mars, dans la limite des places disponibles.",
+      "of": "f7eb2df9",
+      "at": [
+        "cannon:guide.bands[0].checklistCallout.text"
+      ]
+    },
+    {
+      "t": "Une visite du campus, ou les portes ouvertes du samedi 9 janvier 2027, de 10:00 a.m. à 12:00 p.m.",
+      "of": "cc605991",
+      "at": [
+        "cannon:guide.bands[0].checklistRows[0].detail",
+        "cannon:guide.bands[1].checklistRows[0].detail"
+      ]
+    },
+    {
+      "t": "Avant de candidater",
+      "of": "4537836e",
+      "at": [
+        "cannon:guide.bands[0].checklistRows[0].due",
+        "cannon:guide.bands[0].checklistRows[1].due",
+        "cannon:guide.bands[1].checklistRows[0].due",
+        "carmel-christian:guide.bands[0].checklistRows[0].due",
+        "carmel-christian:guide.bands[0].checklistRows[1].due",
+        "carmel-christian:guide.bands[1].checklistRows[0].due",
+        "carmel-christian:guide.bands[2].checklistRows[0].due",
+        "hickory-grove-christian:guide.bands[0].checklistRows[1].due"
+      ]
+    },
+    {
+      "t": "Vérifier la condition d’âge",
+      "of": "e867e128",
+      "at": [
+        "cannon:guide.bands[0].checklistRows[1].action"
+      ]
+    },
+    {
+      "t": "JrK : 4 ans le premier jour d’école. K : 5 ans le premier jour d’école. Propre et autonome aux toilettes.",
+      "of": "d88ef17e",
+      "at": [
+        "cannon:guide.bands[0].checklistRows[1].detail"
+      ]
+    },
+    {
+      "t": "Candidater en ligne et régler les frais de candidature de $95",
+      "of": "69a740da",
+      "at": [
+        "cannon:guide.bands[0].checklistRows[2].action",
+        "cannon:guide.bands[1].checklistRows[1].action"
+      ]
+    },
+    {
+      "t": "Non remboursables. À temps pour les décisions du premier tour.",
+      "of": "892d5422",
+      "at": [
+        "cannon:guide.bands[0].checklistRows[2].detail",
+        "cannon:guide.bands[1].checklistRows[1].detail"
+      ]
+    },
+    {
+      "t": "Ouvrir votre check-list personnalisée",
+      "of": "efd870a3",
+      "at": [
+        "cannon:guide.bands[0].checklistRows[3].action",
+        "cannon:guide.bands[1].checklistRows[2].action"
+      ]
+    },
+    {
+      "t": "Elle apparaît dans l’Application Portal une fois votre candidature traitée.",
+      "of": "68357876",
+      "at": [
+        "cannon:guide.bands[0].checklistRows[3].detail",
+        "cannon:guide.bands[1].checklistRows[2].detail"
+      ]
+    },
+    {
+      "t": "Après traitement",
+      "of": "960f02a8",
+      "at": [
+        "cannon:guide.bands[0].checklistRows[3].due",
+        "cannon:guide.bands[1].checklistRows[2].due"
+      ]
+    },
+    {
+      "t": "Remplir le Student Questionnaire",
+      "of": "56184cff",
+      "at": [
+        "cannon:guide.bands[0].checklistRows[4].action",
+        "cannon:guide.bands[1].checklistRows[3].action"
+      ]
+    },
+    {
+      "t": "Si votre check-list en comprend un.",
+      "of": "fc264da8",
+      "at": [
+        "cannon:guide.bands[0].checklistRows[4].detail",
+        "cannon:guide.bands[1].checklistRows[3].detail"
+      ]
+    },
+    {
+      "t": "Si elle figure sur votre check-list",
+      "of": "d0e7dede",
+      "at": [
+        "cannon:guide.bands[0].checklistRows[4].due",
+        "cannon:guide.bands[0].checklistRows[5].due",
+        "cannon:guide.bands[0].checklistRows[6].due",
+        "cannon:guide.bands[0].checklistRows[7].due",
+        "cannon:guide.bands[1].checklistRows[3].due",
+        "cannon:guide.bands[1].checklistRows[4].due",
+        "cannon:guide.bands[1].checklistRows[5].due",
+        "cannon:guide.bands[1].checklistRows[6].due"
+      ]
+    },
+    {
+      "t": "Passer l’évaluation de maturité scolaire ou l’évaluation d’entrée",
+      "of": "4b23553a",
+      "at": [
+        "cannon:guide.bands[0].checklistRows[5].action",
+        "cannon:guide.bands[1].checklistRows[4].action"
+      ]
+    },
+    {
+      "t": "Si votre check-list en comprend une. L’école ne précise pas quel test elle utilise.",
+      "of": "baeff66f",
+      "at": [
+        "cannon:guide.bands[0].checklistRows[5].detail",
+        "cannon:guide.bands[1].checklistRows[4].detail"
+      ]
+    },
+    {
+      "t": "Envoyer le dossier scolaire et les recommandations d’enseignants",
+      "of": "e35f4e30",
+      "at": [
+        "cannon:guide.bands[0].checklistRows[6].action",
+        "cannon:guide.bands[1].checklistRows[5].action"
+      ]
+    },
+    {
+      "t": "Si votre check-list les comprend.",
+      "of": "0fc84182",
+      "at": [
+        "cannon:guide.bands[0].checklistRows[6].detail",
+        "cannon:guide.bands[1].checklistRows[5].detail"
+      ]
+    },
+    {
+      "t": "Ceux que votre check-list comprend. Un entretien avec l’élève compte aussi dans la décision.",
+      "of": "f412dc0a",
+      "at": [
+        "cannon:guide.bands[0].checklistRows[7].detail",
+        "cannon:guide.bands[1].checklistRows[6].detail"
+      ]
+    },
+    {
+      "t": "Envoyer les pièces complémentaires",
+      "of": "342de3c9",
+      "at": [
+        "cannon:guide.bands[0].checklistRows[8].action",
+        "cannon:guide.bands[1].checklistRows[7].action"
+      ]
+    },
+    {
+      "t": "Le dossier n’est transmis au comité d’admission qu’une fois complet.",
+      "of": "d877c084",
+      "at": [
+        "cannon:guide.bands[0].checklistRows[8].detail",
+        "cannon:guide.bands[1].checklistRows[7].detail"
+      ]
+    },
+    {
+      "t": "Guetter la lettre de décision",
+      "of": "a82f7f12",
+      "at": [
+        "cannon:guide.bands[0].checklistRows[9].action",
+        "cannon:guide.bands[1].checklistRows[8].action"
+      ]
+    },
+    {
+      "t": "Premier tour, pour les candidatures reçues avant le 15 janvier.",
+      "of": "9a1ef601",
+      "at": [
+        "cannon:guide.bands[0].checklistRows[9].detail",
+        "cannon:guide.bands[1].checklistRows[8].detail"
+      ]
+    },
+    {
+      "t": "Déposer le contrat d’inscription en ligne et verser l’acompte",
+      "of": "0a4410c9",
+      "at": [
+        "cannon:guide.bands[0].checklistRows[10].action",
+        "cannon:guide.bands[1].checklistRows[9].action"
+      ]
+    },
+    {
+      "t": "$2,000, ou $650 si vous avez demandé une aide (montants 2026–27).",
+      "of": "79c928af",
+      "at": [
+        "cannon:guide.bands[0].checklistRows[10].detail",
+        "cannon:guide.bands[1].checklistRows[9].detail"
+      ]
+    },
+    {
+      "t": "Niveaux 1–12",
+      "of": "b43288a4",
+      "at": [
+        "cannon:guide.bands[1].label",
+        "cannon:guide.bands[1].title"
+      ]
+    },
+    {
+      "t": "Même calendrier · pas de condition d’âge",
+      "of": "a5a031d4",
+      "at": [
+        "cannon:guide.bands[1].sublabel"
+      ]
+    },
+    {
+      "t": "Déposez la **candidature en ligne** avec les **frais de candidature non remboursables de $95**. Candidatez avant le **15 janvier 2027** pour faire partie des **décisions du premier tour**. Ensuite, l’école examine les candidatures au fur et à mesure de leur arrivée, **à partir du 16 mars**, dans la limite des places disponibles.",
+      "of": "4a6bda3a",
+      "at": [
+        "cannon:guide.bands[1].steps[1].detail"
+      ]
+    },
+    {
+      "t": "Les pièces complémentaires sont à remettre avant le 15 février, les lettres de décision sont envoyées le 1er mars, et le contrat d’inscription est dû avant le 15 mars. Après le 15 janvier, les candidatures sont examinées au fil de l’eau à partir du 16 mars, dans la limite des places disponibles.",
+      "of": "48cd3ff3",
+      "at": [
+        "cannon:guide.bands[1].checklistCallout.text"
+      ]
+    },
+    {
+      "t": "Cannon traite toutes les demandes d’aide via **Clarity Tuition**. Les demandes d’aide sont **à déposer avant le 15 janvier 2027**, le même jour que la date limite d’admission du premier tour. Une demande déposée à temps place la famille dans le **premier tour des offres d’aide, faites en mars**. Les décisions d’admission sont prises **de façon totalement séparée** des demandes d’aide, et les familles **refont leur demande chaque année**.",
+      "of": "1da0d865",
+      "at": [
+        "cannon:guide.aid.text"
+      ]
+    },
+    {
+      "t": "Date limite de candidature",
+      "of": "25e476d3",
+      "at": [
+        "cannon:guide.comparison.rows[0].label",
+        "carmel-christian:guide.comparison.rows[0].label"
+      ]
+    },
+    {
+      "t": "15 janvier 2027 pour les décisions du premier tour · au fil de l’eau à partir du 16 mars, dans la limite des places disponibles",
+      "of": "5bca0004",
+      "at": [
+        "cannon:guide.comparison.rows[0].cells.all"
+      ]
+    },
+    {
+      "t": "Pièces complémentaires",
+      "of": "d3a7d721",
+      "at": [
+        "cannon:guide.comparison.rows[1].label"
+      ]
+    },
+    {
+      "t": "Lettres de décision",
+      "of": "14edc10e",
+      "at": [
+        "cannon:guide.comparison.rows[2].label"
+      ]
+    },
+    {
+      "t": "1er mars, premier tour",
+      "of": "f379a41e",
+      "at": [
+        "cannon:guide.comparison.rows[2].cells.all"
+      ]
+    },
+    {
+      "t": "Contrat d’inscription",
+      "of": "53e9a0b1",
+      "at": [
+        "cannon:guide.comparison.rows[3].label"
+      ]
+    },
+    {
+      "t": "15 mars, en ligne",
+      "of": "fb9ec01c",
+      "at": [
+        "cannon:guide.comparison.rows[3].cells.all"
+      ]
+    },
+    {
+      "t": "Condition d’âge",
+      "of": "7e98538f",
+      "at": [
+        "cannon:guide.comparison.rows[4].label"
+      ]
+    },
+    {
+      "t": "JrK : 4 ans le premier jour d’école · K : 5 ans le premier jour d’école · propre et autonome aux toilettes",
+      "of": "a536e27a",
+      "at": [
+        "cannon:guide.comparison.rows[4].cells.jkk"
+      ]
+    },
+    {
+      "t": "Aucune indiquée",
+      "of": "0800c0a2",
+      "at": [
+        "cannon:guide.comparison.rows[4].cells.g112"
+      ]
+    },
+    {
+      "t": "Évaluation",
+      "of": "dc44d47f",
+      "at": [
+        "cannon:guide.comparison.rows[5].label"
+      ]
+    },
+    {
+      "t": "Une évaluation de maturité scolaire ou une évaluation d’entrée, si votre check-list en comprend une · le test n’est pas précisé",
+      "of": "8db1d314",
+      "at": [
+        "cannon:guide.comparison.rows[5].cells.all"
+      ]
+    },
+    {
+      "t": "Dossier et recommandations",
+      "of": "cda31678",
+      "at": [
+        "cannon:guide.comparison.rows[6].label"
+      ]
+    },
+    {
+      "t": "Dossier scolaire et recommandations d’enseignants · nombre de recommandations non précisé",
+      "of": "6dfc20f1",
+      "at": [
+        "cannon:guide.comparison.rows[6].cells.all"
+      ]
+    },
+    {
+      "t": "Visite et entretien",
+      "of": "45250412",
+      "at": [
+        "cannon:guide.comparison.rows[7].label"
+      ]
+    },
+    {
+      "t": "Visit Day, Dean Meeting et exemple de rédaction, s’ils figurent sur votre check-list · un entretien avec l’élève",
+      "of": "f39d0e55",
+      "at": [
+        "cannon:guide.comparison.rows[7].cells.all"
+      ]
+    },
+    {
+      "t": "Frais",
+      "of": "3461c070",
+      "at": [
+        "cannon:guide.comparison.rows[8].label"
+      ]
+    },
+    {
+      "t": "Frais de candidature de $95, non remboursables · aucuns frais de test publiés · acompte de $2,000, ou de $650 pour les familles demandant une aide (2026–27)",
+      "of": "934cb879",
+      "at": [
+        "cannon:guide.comparison.rows[8].cells.all"
+      ]
+    },
+    {
+      "t": "Le bureau des admissions",
+      "of": "633dde83",
+      "at": [
+        "cannon:guide.contacts.title",
+        "trinity-episcopal:guide.contacts.title"
+      ]
+    },
+    {
+      "t": "5801 Poplar Tent Road, Concord, NC 28027 · admission@cannonschool.org · 704-721-7199",
+      "of": "c6f7a769",
+      "at": [
+        "cannon:guide.contacts.address"
+      ]
+    },
+    {
+      "t": "704-721-7199 · admission@cannonschool.org",
+      "of": "98fb3fa1",
+      "at": [
+        "cannon:guide.contacts.people[0].detail"
+      ]
+    },
+    {
+      "t": "Directeur de la gestion des inscriptions · wdiskin@cannonschool.org · 704-721-7164",
+      "of": "9d36eb5e",
+      "at": [
+        "cannon:guide.contacts.people[1].detail"
+      ]
+    },
+    {
+      "t": "Directeur associé des admissions · mgarvey@cannonschool.org",
+      "of": "bd584ae6",
+      "at": [
+        "cannon:guide.contacts.people[2].detail"
+      ]
+    },
+    {
+      "t": "Directeur associé des admissions",
+      "of": "e5b6e74d",
+      "at": [
+        "cannon:guide.contacts.people[3].detail"
+      ]
+    },
+    {
+      "t": "Assistant des admissions · sedwards@cannonschool.org · 704-721-7199",
+      "of": "41152a37",
+      "at": [
+        "cannon:guide.contacts.people[4].detail"
+      ]
+    },
+    {
+      "t": "Candidater : le dossier en ligne sur cannonschool.org · votre check-list personnalisée apparaît ensuite dans l’Application Portal",
+      "of": "48f3a959",
+      "at": [
+        "cannon:guide.checklist.portalNote"
+      ]
+    },
+    {
+      "t": "Demandez une aide financière via Clarity Tuition.",
+      "of": "fc806862",
+      "at": [
+        "cannon:guide.checklist.aidPanel.items[0]"
+      ]
+    },
+    {
+      "t": "Les demandes d’aide sont à déposer avant le 15 janvier 2027, pour le premier tour des offres d’aide en mars.",
+      "of": "71b70559",
+      "at": [
+        "cannon:guide.checklist.aidPanel.items[1]"
+      ]
+    },
+    {
+      "t": "Les décisions d’admission sont prises séparément de l’aide, et les familles refont leur demande chaque année.",
+      "of": "b85c4de4",
+      "at": [
+        "cannon:guide.checklist.aidPanel.items[2]"
+      ]
+    },
+    {
+      "t": "Questions — bureau des admissions",
+      "of": "aa6a3b71",
+      "at": [
+        "cannon:guide.checklist.contactPanel.kicker",
+        "trinity-episcopal:guide.checklist.contactPanel.kicker"
+      ]
+    },
+    {
+      "t": "Admissions — 704-721-7199 · admission@cannonschool.org",
+      "of": "3a272e4c",
+      "at": [
+        "cannon:guide.checklist.contactPanel.lines[0]"
+      ]
+    },
+    {
+      "t": "5801 Poplar Tent Road, Concord, NC 28027",
+      "of": "3479406c",
+      "at": [
+        "cannon:guide.checklist.contactPanel.lines[1]"
+      ]
+    },
+    {
+      "t": "Bill Diskin, directeur de la gestion des inscriptions",
+      "of": "d5727820",
+      "at": [
+        "cannon:guide.checklist.contactPanel.lines[2]"
+      ]
+    },
+    {
+      "t": "Les dates correspondent au cycle d’entrée 2027–28 tel que publié sur cannonschool.org, consulté le 19 décembre 2026, d’après la page des procédures de candidature, le calendrier d’admission et l’agenda des admissions de l’école. Les acomptes de $2,000 et de $650 proviennent de la page des frais de scolarité 2026–27. Les dates changent d’une année à l’autre : vérifiez-les sur le site en direct avant d’agir. Compilé par Charlotte School Compare ; sans lien avec Cannon School.",
+      "of": "a596caf8",
+      "at": [
+        "cannon:guide.checklist.disclaimer"
+      ]
+    },
+    {
       "t": "Choisissez le niveau d'entrée de votre enfant et le guide s'adapte : les six étapes publiées dans l'ordre, les dates limites 2027–28 et l'évaluation propre à ce niveau. Vous obtenez aussi une liste de contrôle imprimable à emporter. Tous les candidats suivent les mêmes grandes étapes. Mais la date limite change entre la maternelle et le grade 1, et le test change deux fois à l'intérieur des grades 1–5.",
       "of": "2a3e83a6",
       "at": [
@@ -6110,16 +6956,6 @@
       ]
     },
     {
-      "t": "avant de candidater",
-      "of": "1130444e",
-      "at": [
-        "carmel-christian:guide.bands[0].steps[0].tag",
-        "carmel-christian:guide.bands[1].steps[0].tag",
-        "carmel-christian:guide.bands[2].steps[0].tag",
-        "hickory-grove-christian:guide.bands[0].steps[1].tag"
-      ]
-    },
-    {
       "t": "Des visites pour les niveaux K–12 sont proposées sur le campus **tout au long de la semaine**, et vous en réservez une sur le site web de l’école. Les deux journées portes ouvertes de ce cycle ont eu lieu **le 16 octobre 2026 à 9:30 a.m.** et **le 17 novembre 2026 à 6:30 p.m.**, dans l’auditorium du Student Center.",
       "of": "ec5f56c1",
       "at": [
@@ -6336,17 +7172,6 @@
         "carmel-christian:guide.bands[0].checklistRows[0].detail",
         "carmel-christian:guide.bands[1].checklistRows[0].detail",
         "carmel-christian:guide.bands[2].checklistRows[0].detail"
-      ]
-    },
-    {
-      "t": "Avant de candidater",
-      "of": "4537836e",
-      "at": [
-        "carmel-christian:guide.bands[0].checklistRows[0].due",
-        "carmel-christian:guide.bands[0].checklistRows[1].due",
-        "carmel-christian:guide.bands[1].checklistRows[0].due",
-        "carmel-christian:guide.bands[2].checklistRows[0].due",
-        "hickory-grove-christian:guide.bands[0].checklistRows[1].due"
       ]
     },
     {
@@ -6831,13 +7656,6 @@
       "of": "2e2e8f84",
       "at": [
         "carmel-christian:guide.aid.text"
-      ]
-    },
-    {
-      "t": "Date limite de candidature",
-      "of": "25e476d3",
-      "at": [
-        "carmel-christian:guide.comparison.rows[0].label"
       ]
     },
     {
@@ -9461,13 +10279,6 @@
       ]
     },
     {
-      "t": "Le bureau des admissions",
-      "of": "633dde83",
-      "at": [
-        "trinity-episcopal:guide.contacts.title"
-      ]
-    },
-    {
       "t": "750 East 9th Street, Charlotte, NC 28202 · admissions 980-207-5898 · admissions@tescharlotte.org",
       "of": "f350efff",
       "at": [
@@ -9535,13 +10346,6 @@
       "of": "69b31737",
       "at": [
         "trinity-episcopal:guide.checklist.aidPanel.items[3]"
-      ]
-    },
-    {
-      "t": "Questions — bureau des admissions",
-      "of": "aa6a3b71",
-      "at": [
-        "trinity-episcopal:guide.checklist.contactPanel.kicker"
       ]
     },
     {

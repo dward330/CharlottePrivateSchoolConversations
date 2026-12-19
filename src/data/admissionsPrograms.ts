@@ -297,6 +297,12 @@ const TITLE_OVERRIDES: Record<string, Partial<Record<AdmissionsCardKey, string>>
   'carmel-christian': {
     guide: 'Grade-by-Grade Application Guide — K · 1–5 · 6–12',
   },
+  // Cannon is JrK–12 and publishes ONE calendar and one applicant checklist for
+  // every grade; the only grade-specific rule is the JrK/K age cutoff. So it
+  // ships two bands, and calls the grade before K "Junior Kindergarten (JrK)".
+  cannon: {
+    guide: 'Grade-by-Grade Application Guide — JrK/K · 1–12',
+  },
 }
 
 /**
@@ -343,15 +349,16 @@ import { hickoryGroveChristian } from './admissionsPrograms/hickory-grove-christ
 import { trinityEpiscopal } from './admissionsPrograms/trinity-episcopal.ts'
 import { charlottePrep } from './admissionsPrograms/charlotte-prep.ts'
 import { carmelChristian } from './admissionsPrograms/carmel-christian.ts'
+import { cannon } from './admissionsPrograms/cannon.ts'
 
 /**
- * NINE schools, not thirteen. **The other four are deliberately absent.**
+ * TEN schools, not thirteen. **The other three are deliberately absent.**
  *
  * The topic infrastructure is school-agnostic, but a guide ships for Providence
  * Day, Charlotte Country Day, Charlotte Christian, Charlotte Latin, Covenant
- * Day, Hickory Grove Christian, Trinity Episcopal, Charlotte Prep and Carmel
- * Christian only. The other four (Cannon, Charlotte Catholic, Davidson Day and
- * Gaston Day) hold Admissions Compare cells from a live-page record under
+ * Day, Hickory Grove Christian, Trinity Episcopal, Charlotte Prep, Carmel
+ * Christian and Cannon only. The other three (Charlotte Catholic, Davidson Day
+ * and Gaston Day) hold Admissions Compare cells from a live-page record under
  * `source-material/admissions/_compare/`, whose `_` prefix keeps the ingest out
  * of it. With no source files under `source-material/admissions/<school>/`, the
  * topic has no `doc_count` for those schools, so `topicsForSchool()` never
@@ -372,6 +379,7 @@ const PROGRAMS: Record<string, AdmissionsProgram> = {
   'trinity-episcopal': trinityEpiscopal,
   'charlotte-prep': charlottePrep,
   'carmel-christian': carmelChristian,
+  cannon,
 }
 
 /* ---------------------------------------------------------- translations -- */

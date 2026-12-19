@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-18",
+  "generated": "2026-12-19",
   "description": "Charlotte private-school research manifest. Topics x schools x documents.",
   "schools": [
     {
@@ -118,6 +118,11 @@
     }
   ],
   "matrix": [
+    {
+      "topic_slug": "admissions",
+      "school_slug": "cannon",
+      "doc_count": 1
+    },
     {
       "topic_slug": "admissions",
       "school_slug": "carmel-christian",
@@ -7003,6 +7008,16 @@
       "subtopic": "Official Site Research",
       "source_file": "source-material/school-at-a-glance/providence-day/Providence Day - School at a Glance - Official Site Research.md",
       "note_file": ".claude/docs/school-at-a-glance/providence-day.md",
+      "type": "md"
+    },
+    {
+      "school_slug": "cannon",
+      "school": "Cannon School",
+      "topic_slug": "admissions",
+      "topic": "Admissions",
+      "subtopic": "Grade-by-Grade Application Plans",
+      "source_file": "source-material/admissions/cannon/Cannon - Admissions - Grade-by-Grade Application Plans.md",
+      "note_file": ".claude/docs/admissions/cannon.md",
       "type": "md"
     }
   ]

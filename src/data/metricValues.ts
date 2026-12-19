@@ -4437,8 +4437,8 @@ export const VALUE_METRICS: ValueMetric[] = [
   },
   // ---- Admissions (plan `admissionscompare`, design approved 2026-12-08) ----
   // Nineteen rows in five groups, every one for all 13 roster schools. Cells
-  // restate src/data/admissionsPrograms/<slug>.ts for the nine guide schools and
-  // source-material/admissions/_compare/ for the other four, and `check:admrows`
+  // restate src/data/admissionsPrograms/<slug>.ts for the ten guide schools and
+  // source-material/admissions/_compare/ for the other three, and `check:admrows`
   // holds every date and fee to them. A null cell is structural: it renders from
   // `needsDivisions` + BRANDS ("Ends at grade 8", "Starts at grade 9", "No TK").
   // Every other cell carries a `school` qual. Roll the cycle with
@@ -4454,7 +4454,7 @@ export const VALUE_METRICS: ValueMetric[] = [
     textValues: true,
     noLead: true,
     values: {
-      cannon: 'Jan 15',
+      cannon: 'Jan 15, 2027',
       'carmel-christian': null,
       'charlotte-catholic': null,
       'charlotte-christian': 'Jan 2, 2027',
@@ -4483,7 +4483,7 @@ export const VALUE_METRICS: ValueMetric[] = [
     quals: {
       cannon: {
         kind: 'school',
-        text: 'Cannon prints January 15 as its first-round date every year, with no year attached, for every grade including Junior Kindergarten. Later applications are reviewed on a rolling basis from March 16, “space permitting.”',
+        text: 'Cannon’s admission calendar gives January 15, 2027 as the first-round date for every grade, Junior Kindergarten included. Later applications are reviewed on a rolling basis from March 16, “space permitting.”',
       },
       'charlotte-christian': {
         kind: 'school',
@@ -4609,7 +4609,7 @@ export const VALUE_METRICS: ValueMetric[] = [
     textValues: true,
     noLead: true,
     values: {
-      cannon: 'Jan 15',
+      cannon: 'Jan 15, 2027',
       'carmel-christian': 'Jan 6, 2027',
       'charlotte-catholic': null,
       'charlotte-christian': 'Jan 2, 2027',
@@ -4634,7 +4634,7 @@ export const VALUE_METRICS: ValueMetric[] = [
     quals: {
       cannon: {
         kind: 'school',
-        text: 'January 15 is the first-round date for every grade, printed the same each year. Supplemental application materials are due February 15, and later applications roll from March 16.',
+        text: 'January 15, 2027 is the first-round date for every grade. Supplemental application materials are due February 15, and later applications roll from March 16.',
       },
       'carmel-christian': {
         kind: 'school',
@@ -4778,7 +4778,7 @@ export const VALUE_METRICS: ValueMetric[] = [
     textValues: true,
     noLead: true,
     values: {
-      cannon: 'Jan 15',
+      cannon: 'Jan 15, 2027',
       'carmel-christian': 'Feb 3, 2027',
       'charlotte-catholic': null,
       'charlotte-christian': 'Jan 15, 2027',
@@ -4802,7 +4802,7 @@ export const VALUE_METRICS: ValueMetric[] = [
     quals: {
       cannon: {
         kind: 'school',
-        text: 'Applications received by January 15, a date Cannon prints the same every year, are part of first-round decisions. Later ones are processed on a rolling basis beginning March 16.',
+        text: 'Applications received by January 15, 2027 are part of first-round decisions. Later ones are processed on a rolling basis beginning March 16.',
       },
       'carmel-christian': {
         kind: 'school',
@@ -4945,7 +4945,7 @@ export const VALUE_METRICS: ValueMetric[] = [
     textValues: true,
     noLead: true,
     values: {
-      cannon: 'Jan 15',
+      cannon: 'Jan 15, 2027',
       'carmel-christian': 'Feb 3, 2027',
       'charlotte-catholic': 'End of Feb 2027',
       'charlotte-christian': 'Jan 15, 2027',
@@ -4969,7 +4969,7 @@ export const VALUE_METRICS: ValueMetric[] = [
     quals: {
       cannon: {
         kind: 'school',
-        text: 'January 15 is the first-round date, printed the same each year for every grade. Applications after it are processed on a rolling basis beginning March 16, “space permitting.”',
+        text: 'January 15, 2027 is the first-round date for every grade. Applications after it are processed on a rolling basis beginning March 16, “space permitting.”',
       },
       'carmel-christian': {
         kind: 'school',
@@ -5366,7 +5366,7 @@ export const VALUE_METRICS: ValueMetric[] = [
     textValues: true,
     noLead: true,
     values: {
-      cannon: 'Readiness evaluation',
+      cannon: 'Not stated',
       'carmel-christian': null,
       'charlotte-catholic': null,
       'charlotte-christian': 'WPPSI-IV',
@@ -5381,7 +5381,7 @@ export const VALUE_METRICS: ValueMetric[] = [
       'trinity-episcopal': null,
     },
     subs: {
-      cannon: 'Junior Kindergarten, age 4',
+      cannon: 'JrK, age 4 · readiness or entrance evaluation',
       'charlotte-christian': 'given by a CAIS psychologist',
       'charlotte-country-day': 'given by a CAIS psychologist',
       'charlotte-latin': 'given by a CAIS psychologist',
@@ -5395,7 +5395,7 @@ export const VALUE_METRICS: ValueMetric[] = [
     quals: {
       cannon: {
         kind: 'school',
-        text: 'Cannon gives its own readiness evaluation and does not name a published test. Junior Kindergarten applicants must be 4 years old by the first day of school.',
+        text: 'The applicant’s checklist “may include” a readiness evaluation or an entrance evaluation, and Cannon does not name the test. Junior Kindergarten applicants must be 4 years old by the first day of school.',
       },
       'charlotte-christian': {
         kind: 'school',
@@ -5446,7 +5446,7 @@ export const VALUE_METRICS: ValueMetric[] = [
     textValues: true,
     noLead: true,
     values: {
-      cannon: 'Readiness evaluation',
+      cannon: 'Not stated',
       'carmel-christian': 'School’s own test',
       'charlotte-catholic': null,
       'charlotte-christian': 'WPPSI-IV',
@@ -5461,6 +5461,7 @@ export const VALUE_METRICS: ValueMetric[] = [
       'trinity-episcopal': 'WPPSI-IV',
     },
     subs: {
+      cannon: 'readiness or entrance evaluation',
       'carmel-christian': 'plus a Kindergarten Experience day',
       'charlotte-christian': 'given by a CAIS psychologist',
       'charlotte-country-day': 'given by a CAIS psychologist',
@@ -5475,7 +5476,7 @@ export const VALUE_METRICS: ValueMetric[] = [
     quals: {
       cannon: {
         kind: 'school',
-        text: 'The applicant’s checklist “may include” a readiness evaluation given by the school. Cannon does not name the test it uses.',
+        text: 'The applicant’s checklist “may include” a readiness evaluation or an entrance evaluation. Cannon does not name the test or say which grades take which.',
       },
       'carmel-christian': {
         kind: 'school',
@@ -5534,7 +5535,7 @@ export const VALUE_METRICS: ValueMetric[] = [
     textValues: true,
     noLead: true,
     values: {
-      cannon: 'School’s own evaluation',
+      cannon: 'Not stated',
       'carmel-christian': 'School’s own test',
       'charlotte-catholic': null,
       'charlotte-christian': 'ISEE',
@@ -5549,6 +5550,7 @@ export const VALUE_METRICS: ValueMetric[] = [
       'trinity-episcopal': 'ISEE',
     },
     subs: {
+      cannon: 'readiness or entrance evaluation',
       'carmel-christian': 'taken on campus',
       'charlotte-country-day': 'the school hosts an ISEE day, Feb 6, 2027',
       'covenant-day': 'plus a math and English check at the shadow visit',
@@ -5558,7 +5560,7 @@ export const VALUE_METRICS: ValueMetric[] = [
     quals: {
       cannon: {
         kind: 'school',
-        text: 'Cannon gives its own entrance evaluation and names no outside test such as the ISEE. Records, teacher recommendations, test results, writing samples and an interview form the basis of the decision.',
+        text: 'The applicant’s checklist “may include” a readiness evaluation or an entrance evaluation. Cannon does not name the test or say which grades take which.',
       },
       'carmel-christian': {
         kind: 'school',
@@ -5617,7 +5619,7 @@ export const VALUE_METRICS: ValueMetric[] = [
     textValues: true,
     noLead: true,
     values: {
-      cannon: 'School’s own evaluation',
+      cannon: 'Not stated',
       'carmel-christian': 'School’s own test',
       'charlotte-catholic': 'None',
       'charlotte-christian': 'ISEE',
@@ -5632,6 +5634,7 @@ export const VALUE_METRICS: ValueMetric[] = [
       'trinity-episcopal': null,
     },
     subs: {
+      cannon: 'readiness or entrance evaluation',
       'carmel-christian': 'taken on campus',
       'charlotte-catholic': 'send recent test scores',
       'gaston-day': 'ISEE, SSAT, PSAT, SAT, ACT or PACT',
@@ -5640,7 +5643,7 @@ export const VALUE_METRICS: ValueMetric[] = [
     quals: {
       cannon: {
         kind: 'school',
-        text: 'The school’s own entrance testing counts alongside academic records, teacher recommendations, writing samples and a student interview. No outside test such as the ISEE or SSAT is named.',
+        text: 'Entrance testing results count alongside academic records, teacher recommendations, writing samples and a student interview. Cannon does not name the test or say which grades take which.',
       },
       'carmel-christian': {
         kind: 'school',

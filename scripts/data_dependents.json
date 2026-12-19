@@ -119,7 +119,7 @@
     },
     {
       "id": "admissions",
-      "title": "Admissions guides (src/data/admissionsPrograms) and the four _compare/ live-page records",
+      "title": "Admissions guides (src/data/admissionsPrograms) and the three _compare/ live-page records",
       "triggers": [
         "src/data/admissionsPrograms/**",
         "source-material/admissions/**"
@@ -128,7 +128,8 @@
       "review": [
         { "file": "src/data/metricValues.ts", "field": "the nineteen adm-* Compare rows: values, subs and quals for the school", "why": "typed restatements of the guide or the _compare/ record (plan admissionscompare); check:admrows ties every date and fee to its source and the structural cells to BRANDS" },
         { "file": "src/data/metricValues.ts", "field": "ADMISSIONS_COMPARE_CYCLE", "why": "a new entry cycle rolls this constant and every adm-* date together" },
-        { "file": "src/data/overlays/metric-values.<lang>.json", "field": "changed adm-* units", "why": "translation (Phase 2): re-splice by stamp" }
+        { "file": "src/data/overlays/metric-values.<lang>.json", "field": "changed adm-* units", "why": "translation (Phase 2): re-splice by stamp" },
+        { "file": "src/data/financialAidReports.ts", "field": "the school's fa-engine timeline: the aid application deadline and when aid offers are made (for Cannon: 15 Jan 2027 and March)", "why": "the guide's aid strip and the Financial Aid card state the same aid dates; Cannon's card kept a past year's deadline until plan cannonadmissions" }
       ],
       "commands": [
         "npm run check:admrows"
