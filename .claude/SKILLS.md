@@ -50,13 +50,14 @@
                                                         single time
 ```
 
-Eleven skills feed research **into** that road at any point:
+Twelve skills feed research **into** that road at any point:
 `nc-admissions-data` (admit rates), `nc-admissions-refresh` (the yearly roll of the admit-rate
 card to a new fall term, ending in a `/plan` handoff), `global-exposure` (a school's Global Exposure area,
 ending in a `/plan` handoff), `learning-support` (a school's Learning Support area, researched from the school's own
 live site and ending in a go/no-go and then a `/plan` handoff), `faith-life` (a faith-based
 school's Faith & Spiritual Life area, researched the same way and ending the same way),
-`wells-fargo-cup` (the next school's Cup card,
+`school-at-a-glance` (a school's basic facts, researched from its own live site and ending
+in a go/no-go and then a `/plan` handoff), `wells-fargo-cup` (the next school's Cup card,
 ending the same way), `athlete-commits` (a roster school's College Pipeline refresh, ending
 the same way), `consistency-self-scan` (a whole-app scan for self-contradictions, ending the
 same way), `site-recheck` (one school's own website against everything the app cites and
@@ -409,6 +410,7 @@ School Conversations* that walks a parent through **how to actually apply** to o
 2. 🛑 **No-data gate** — no Admissions research area means *stop*, write nothing
 3. Checks the app's data against the school's **own live admissions site**
 4. Hands back the PDF + prompt + NotebookLM steps
+5. Asks whether to update the app; a yes hands the differences to `/admissions-refresh`
 
 > **🔁 Run it once per school, every time. The freshness check is the point.**
 
@@ -469,8 +471,9 @@ differences and the user wants the app updated.
 > Compare cells and leaves the Compare heading over mixed cycles. The skill puts that to the
 > user and never decides it.
 
-> **⚠️ `check:admrows` reads the guide's raw text, comments included.** A date parked in a
-> comment passes the gate while the cell is wrong. Never park one there.
+> **⚠️ `check:admrows` reads the guide's raw text, comments included.** An old date left
+> in a comment passes the gate while the cell is wrong. Never keep an old or superseded date
+> in a comment to keep the gate green.
 
 > **🔒 A Compare-only school's record stays in `_compare/`.** A new
 > `source-material/admissions/<slug>/` folder would give the school an Admissions section on

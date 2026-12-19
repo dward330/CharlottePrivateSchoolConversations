@@ -128,8 +128,7 @@ Before touching the site, read:
   date), `bands[].steps`, `bands[].checklistRows`, `aid`, `comparison.rows`, `contacts`,
   `checklist`, `sources`.
 - **The school's nineteen `adm-*` Compare cells**, with their subs and quals, in
-  `src/data/metricValues.ts` (from the comment `// ---- Admissions (plan
-  admissionscompare …`). The row keys and their groups are listed in `GROUPS` at the top of
+  `src/data/metricValues.ts` (from the comment ``// ---- Admissions (plan `admissionscompare`, …``). The row keys and their groups are listed in `GROUPS` at the top of
   `scripts/check_admissions_compare_rows.mjs`.
 - **`ADMISSIONS_COMPARE_CYCLE`** in `src/data/metricValues.ts` (today `'2027–28'`), which
   heads the Key dates group on Compare.
@@ -169,7 +168,7 @@ carry:
 
 - the entry `cycle`;
 - every `bands[].deadlines[].value` and its label;
-- every `bands[].steps[]` (title, text, `tag` date chip);
+- every `bands[].steps[]` (`title`, `detail`, the `tag` date chip);
 - every `bands[].checklistRows[].due`;
 - every `comparison.rows[].cells` date;
 - assessments: the test name per band (WPPSI-IV, WISC-V, ISEE, SSAT, CAIS, the school's
@@ -177,10 +176,17 @@ carry:
 - fees: application, testing, enrollment deposit, aid-platform fee;
 - the aid deadline and process in `aid`, and `checklist.aidPanel`;
 - `stats` tiles;
-- `contacts.people` (name, role, email, phone) and `contacts.address`;
+- `contacts.people` (each `{ name, detail }`; the `detail` holds the role, email and
+  phone) and `contacts.address`;
+- the prose that restates dates: the guide's `headline`, `rules[].text`, every band's
+  `watchOuts[].text` and `checklistCallout.lead` / `.text` ("Your deadline is Jan 2.");
 - the Compare-only facts: the 9th-grade visit, interview and reference requirements, and
   sibling or legacy priority;
 - anything the app marks not published that the school now publishes. That is a real find.
+
+**For every CHANGED date or fee, grep the whole guide file for the old value.** A date
+restated in a watch-out, a callout or a rule is easy to miss, and `latinnotify` had to edit
+the watch-outs too. Each hit is a place the brief must list.
 
 Class each finding:
 
@@ -320,6 +326,11 @@ The **thinnest** guide is the one with the fewest published tiles plus steps. Th
 CLAUDE.md rule: mirror the richest school, never the newest). Print the counts for every
 guide. Never carry a number forward from an earlier run.
 
+Note which kind of school the thinnest guide is. On 2026-12-18 it was a two-band K–8 guide
+(Charlotte Prep and Trinity Episcopal, 8 tiles + 12 steps each, so the bar was 12), and that
+bar applies to a K–12 candidate too. Say so in the verdict. Whether a K–12 school should
+meet a K–12 bar is the user's call, not this skill's.
+
 **B2 — Read the school's `_compare/` record**, if it has one, as leads only. Its URLs are
 where to start.
 
@@ -382,6 +393,12 @@ to the area:
   rows render "Ends at grade 8";
 - the school's area count rises by one (`npm run coverage:floor`). Admissions rows are
   outside the row floor;
+- every place that states how many schools hold a guide or are Compare-only, all of which
+  go stale: the comment above `PROGRAMS` in `src/data/admissionsPrograms.ts`, the header
+  and `COMPARE_ONLY` comments in `scripts/check_admissions_compare_rows.mjs`, the
+  `admissions` entry's title in `scripts/data_dependents.json`, the Admissions comment in
+  `scripts/coverage_floor.mjs`, and the Admissions-rows sentence in `CLAUDE.md` (grep each
+  for "five" and the guide count before editing);
 - `npm run schema`, then `npm run check:schema`;
 - two phases: English first, then splice the school into the admissions work files for the
   nine prose locales, never re-extracting.
@@ -431,8 +448,10 @@ now be due. It does not refresh the `_compare/` records' dates; a full run per s
 > **A school's calendar may title the cycle by the year families apply.** The cycle label is
 > the entry year.
 
-> **`check:admrows` reads the guide's raw text, comments included.** A date in a comment
-> satisfies the gate. Never park a date in a comment.
+> **`check:admrows` reads the guide's raw text, comments included.** An old date left in a
+> comment satisfies the gate while the cell is wrong. Never keep an old or superseded date in
+> a comment to keep the gate green. (An inferred year in the header comment is fine: it is
+> the current cycle's.)
 
 > **A Compare-only school's record goes in `_compare/`.** A new
 > `source-material/admissions/<slug>/` folder would create an Admissions section with no
