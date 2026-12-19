@@ -622,3 +622,48 @@ Pass 3: no findings. The checklist pages it could not see were checked in the br
 portal note and the "Any time" visit row render on the Early and Upper School sheets.
 
 Fixed, not re-reviewed: none. Open: none.
+
+### Phase 2, 2026-12-19
+
+English approved by the user. Phase 2 only; Phase 1 was not rebuilt.
+
+- **Residual:** `i18n_extract.mjs --report --residual` clean; `pspk` resolved.
+- **Splice:** `i18n_splice_work.mjs` per locale: admissions 1,383 kept / 134 added / 0
+  dropped; metric-values 1,678 / 3 / 3 (the three reworded `adm-deadline-*` sub strings; four
+  subs, two sharing one string). 137 new units per locale. The dropped units' shipped
+  translations ("priority date") were given to the translators, who changed only that wording.
+- **Translation:** nine parallel translators, each writing only an `of → t` map in a private
+  scratch folder; one script applied them, asserting every stamp, matching English, a
+  previously empty `t`, the `**` count and every English digit run.
+- **"Preschool", one correction after translation.** es, ar, ht, fa, hi and te translated or
+  transliterated "Preschool". Measured in the corpus, every locale keeps it in English as a
+  grade name (23 of 26 units; only the generic "Preschool Teacher" phrase translates), and the
+  guide title's span keeps it too, so all 13 Gaston Day units now read `Preschool` in all nine
+  locales, beside `Pre-K`.
+- **Corpus alignment (step 5), measured:** "Early School" and "Upper School" stay English in
+  every locale (4/4 and 7/7 shipped units), and the division names stay English as band labels
+  and titles, as Charlotte Latin's do. Staff titles take each language's generic form
+  (es `Director asociado de Admisiones`, fr `Directeur associé des admissions`, it `Direttore
+  associato delle ammissioni`, ar `مدير مشارك للقبول`); no gender is read from a first name.
+  "None named" (Middle School test cell) reuses the wording Compare already shows for the same
+  cell in each locale.
+- **Step 6:** `admissions.guide@gaston-day` added to the nine catalogs from each locale's
+  Cannon title, with only the band span changed. The span stays Latin, as the other schools'
+  spans do. Committed alone (`66592bc5`) so the audits could be scoped past it.
+- **Checks:** `check:runtime` and `check:live` resolve in all 9 (`check:live` had stopped
+  Phase 1 at 3 stale stamps per locale); `check:digits` 0 of 1,233 units to review;
+  `check:dates`, `check:money`, `check:currency`, `check:fr`, `check:chrome` pass;
+  `check:sepdrift` 0 drift in all 9; `i18n:leaks` flags none of the 137 new units in any
+  locale; `npm run build` exit 0.
+- **`check_work_integrity.mjs`** reports the admissions count change (1,383 → 1,517) and the
+  reworded metric-values units as violations per locale, and skips those files' language
+  scan, as it did for Carmel and Cannon. A hand scan of the new units stood in: own script
+  only in bn/te/hi/fa/ar, with Latin only in words the English carries (bn adds its house
+  `Clarity-এর` suffix form); no Persian-only letters in `ar`, no Arabic ي/ك in `fa`, no
+  Devanagari beyond the danda in `bn`; no English sentence in the Latin locales.
+- **Browser audits** scoped with `--since 66592bc5`: Gaston Day's Admissions area, Compare
+  (Admissions) and the five checklists. `audit:daterender` clean in all 9 locales,
+  `audit:moneyrender` clean in es and fr.
+- **Spot-check** in headless Chrome, es / hi / fa: the translated title renders; no English
+  probe from the new units on the school page, the Preschool/Pre-K checklist or Compare; the
+  old "priority date" string appears nowhere; fa renders RTL.
