@@ -1,7 +1,7 @@
 ---
 name: lsentrance
 title: Learning Support "Entrance testing" row — an ADMISSIONS chip instead of "in-house, included"
-status: in-progress
+status: english-done
 phases: 2
 created: 2026-12-19
 branch: feat/lsentrance
@@ -136,3 +136,31 @@ gate after it in `npm run build` is run on its own. No PR opens before Phase 2.
   date or money.
 - **Skill brief** (review pass 1, #2): `research-brief.md` names `ADM`; SKILLS.md and the Skills
   Guide (source and artifact) updated in the same PR.
+- **Design re-capture:** both files re-captured from the built app at `f40f57f3` (Learning
+  Support Section Redesign 33,683 bytes; Compare Schools - Learning Support 40,848 bytes),
+  written to the project (version `1797694118-aa2a`) and verified byte for byte with
+  `design:verify`; the four `app-css/` chunks were unchanged.
+
+### Adversarial review 2026-12-19
+
+| Pass | Found | Confirmed | Rejected | Fixed | Declined |
+|---|---|---|---|---|---|
+| 1 (whole branch, `38d3cb01`) | 3 | 2 | 1 | 2 | 0 |
+| 2 (`38d3cb01..f40f57f3`) | 2 | 1 | 1 | 1 | 0 |
+| 3 (`f40f57f3..2ff60d53`) | 0 | 0 | 0 | 0 | 0 |
+| 4 | skipped: pass 3 fixed nothing and nothing changed after it | | | | |
+
+Pass 1:
+- #1 (R1) raised to should-fix, fixed: the Compare note "Tests the school gives applicants"
+  implied the school administers the tests; now "Tests the school asks applicants to take".
+- #2 (R2) minor, fixed: the `/learning-support` research brief names `ADM` for the row;
+  SKILLS.md and the Skills Guide updated.
+- R3 rejected: a missing Entrance testing row is already a CODE LINK finding.
+
+Pass 2:
+- #1 (R1) set to should-fix, fixed: the plan now records the reworded note, its dropped stamp
+  and the Phase 1 `check:live` state.
+- R2 rejected: the design re-capture was already made from the fixed build and queued for after
+  the pass (done above).
+
+Fixed, not re-reviewed: none. Open: none.
