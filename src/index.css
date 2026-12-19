@@ -790,8 +790,6 @@ main { flex: 1; }
 .chip.nf-tabbed { position: relative; }
 /* Active wins: "you are here" keeps the school color; the blue tab stays. */
 .chip.nf-tabbed:not(.is-active) { border-color: var(--nf-line); color: var(--text); }
-/* Hover still answers like any chip: the school color. */
-.chip.nf-tabbed:not(.is-active):hover { border-color: var(--brand); }
 .note-card.nf-tabbed,
 .school-card.nf-tabbed,
 .school-card.nf-tabbed:hover { border-color: var(--nf-line); }

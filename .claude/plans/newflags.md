@@ -449,7 +449,9 @@ UI chrome only: the `newFlag` group in the nine catalogs in `TRANSLATED`
    (`prose-translation-*.md`; Hindi standard मानक हिन्दी, Kreyòl not drifting to French).
 2. **Re-run `npm run audit:newcontent -- --require-translations --langs es,fr,bn,te,hi,fa,ar`**,
    and the same with `--fixture` against `VITE_NEW_FLAGS_FIXTURE=1 npx vite` (it is the only
-   run that renders "New school", the longest label): the
+   run that renders "New school", the longest label). The fixture run defaults to
+   `localhost:5173`; if that port is taken (often by the developer's own dev server, without
+   the fixture), pass `--base` with the port Vite prints: the
    translated tab must stay inside its chip and must not wrap. In `bn`, `hi` and `te`,
    check whether any vowel mark draws outside the fill at `line-height: 1`; if one does,
    add `line-height: 1.25` for that script to the `.nf-tab`/`.nf-tag` reset rule and
@@ -519,7 +521,7 @@ UI chrome only: the `newFlag` group in the nine catalogs in `TRANSLATED`
 
 | Risk | Mitigation |
 |---|---|
-| Someone forgets to add an entry for a future addition, so it is never flagged | `check:newcontent` prints paste-able suggestions on every build; §6 of `DATA-SCHEMA.md` and `CLAUDE.md` state the rule |
+| Someone forgets to add an entry for a future addition, so it is never flagged | `check:newcontent` prints paste-able suggestions for schools, areas and Compare cells on every build (never for a card: a card entry is added by hand); §6 of `DATA-SCHEMA.md` and `CLAUDE.md` state the rule |
 | A visitor's clock is wrong, so a flag shows early or late | Accepted: the cost is one badge; no data depends on it |
 | A raw `var(--accent-700)` creeps back into a flag rule and turns school-colored inside `.ls-section` | The audit's color assertion inside an `.ls-section` card fails |
 | The header row change shifts layout or flips Charlotte Catholic's row count | Column gap untouched; `check:vitals` in Verification |
@@ -568,11 +570,13 @@ UI chrome only: the `newFlag` group in the nine catalogs in `TRANSLATED`
   keys it renders: without `--fixture` no school card is flagged, so only `newFlag.new`
   shows; "New school" (the longest label) renders only in a `--fixture` run, which Phase 2
   step 2 therefore includes (review pass 2, #3).
-- **A flagged chip still answers hover with the school color** (review pass 1, #4; not
-  drawn in the design, which shows no hover state): `.chip.nf-tabbed:not(.is-active)` would
-  otherwise outrank `.chip:hover` and freeze the border at `--nf-line`, so
-  `.chip.nf-tabbed:not(.is-active):hover { border-color: var(--brand) }` restores it. The
-  design re-capture was re-run after this rule (review pass 2, #1).
+- **A flagged chip keeps its `--nf-line` border on hover, as the design draws it.** Review
+  pass 1 (#4) read this as a lost hover state and added
+  `.chip.nf-tabbed:not(.is-active):hover { border-color: var(--brand) }`. Pass 3 (#1) found
+  that the design does draw it: its `.chip.nf-tabbed` rule follows `.chip:hover` at equal
+  specificity, and it pins `.school-card.nf-tabbed:hover` to `--nf-line` too. The user chose
+  to match the design (2026-12-19), so the rule was removed and the design CSS re-captured
+  a third time.
 - **The fixture audit ran on port 5183**: 5173 was the developer's own dev server, without
   the fixture. `--base` takes any port.
 
@@ -601,5 +605,6 @@ UI chrome only: the `newFlag` group in the nine catalogs in `TRANSLATED`
   (full sweep, fa and ar): clean.
 - Design project: `app-css/app-1…4.css` re-captured and updated in the artifact (version
   `1797682987-977d`), each verified byte for byte with `design:verify`; re-captured again
-  after the review-pass-1 hover rule (version `1797684886-f20a`, review pass 2, #1), all
-  four verified byte for byte.
+  after the review-pass-1 hover rule (version `1797684886-f20a`, review pass 2, #1), and a
+  third time once that rule was removed to match the design (version `1797685566-e765`,
+  review pass 3, #1; byte-identical to the first capture). All verified byte for byte.

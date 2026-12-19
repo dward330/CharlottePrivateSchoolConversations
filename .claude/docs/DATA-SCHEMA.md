@@ -2337,7 +2337,8 @@ suppress every flag, so no static page or design file carries one.
 Entries today: 30. `npm run check:newcontent` (in the build) fails on a bad
 date, an unknown school, an area the school does not hold, a card key that is not
 that area's, a Compare cell that does not exist, or a duplicate; it lists expired
-entries as safe to delete and suggests entries for additions that have none.
+entries as safe to delete and suggests school, area and Compare-cell entries for
+additions that have none (never a card entry: add those by hand).
 
 | Kind | School | Area | Card | addedOn |
 |---|---|---|---|---|
