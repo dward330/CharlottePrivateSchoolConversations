@@ -1,11 +1,11 @@
 ---
 name: admissionsrefresh
 title: New skill /admissions-refresh — refresh one school's Admissions data (or sweep all 13) against its own live admissions pages, or build the Admissions section for a school that has none, then hand off to /plan
-status: in-progress
+status: implemented
 phases: 1
 created: 2026-12-18
 branch: feat/admissionsrefresh
-prs: []
+prs: [595]
 ---
 
 # New skill `/admissions-refresh`
