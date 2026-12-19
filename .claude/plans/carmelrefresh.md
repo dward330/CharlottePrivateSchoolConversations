@@ -1,7 +1,7 @@
 ---
 name: carmelrefresh
 title: Refresh Carmel Christian from its live site — the 2026–27 High School Profile (Class of 2026 scores, May 2026 AP, 19 more colleges), the 2027–28 course guide, the newly published enrichment and music lessons, the 2026–27 arts season and festival results, and two NCISAA title corrections
-status: in-progress
+status: english-done
 phases: 2
 created: 2026-12-19
 branch: fix/carmelrefresh
@@ -637,3 +637,35 @@ Phase 1 built 2026-12-19 on `fix/carmelrefresh`. Deviations from the steps, each
   sweep that cannot find anything for a day label, so scope was computed with that line held
   out (the built site kept it). Money: clean. Mobile: clean. Date: 13–14 English dates per
   locale, all in the new Carmel strings awaiting Phase 2.
+
+### Adversarial review 2026-12-19
+
+| Pass | Found | Confirmed | Rejected | Fixed | Declined |
+|---|---|---|---|---|---|
+| 1 (full) | 12 | 11 | 1 | 11 | 0 |
+| 2 (pass-1 fixes) | 5 | 5 | 0 | 5 | 0 |
+| 3 (pass-2 fixes) | 0 | 0 | 0 | 0 | 0 |
+| 4 | skipped: nothing fixed or changed after pass 3 | | | | |
+
+Pass 1 (reviewer number → outcome):
+- R1 girls golf '19 team title unchecked → fixed (checked in the NCISAA archive: the 2018–19 Div. II team title is real but before the window; 2019–20 was runner-up, so the profile over-claims; "Five recent titles" stands; recorded in the Sports record).
+- R2 NAHS chapter stated in Arts but absent from Clubs → fixed (sentence removed). The Clubs card's gaps against the profile (NAHS, DECA, HOSA) are a follow-up outside this plan.
+- R3 May 2025 AP figure missing → fixed (145 students, 94%, from the 2025–26 profile opened in Chrome; source added).
+- R4 National Merit flag implied no counts ever → fixed.
+- R5 "growing festival results" unsupported → fixed.
+- R7 one festival under two names → rejected: both are the school's own wording, and nothing shows they are one event.
+- R8 two undocumented deviations → fixed (notes above).
+- R9 INDEX said 19 colleges → fixed (16).
+- R10 stale merit code comment → fixed.
+- R11 grammar → fixed.
+- R12 Sports tile "was 3A through ~2019" → fixed ("was 2A in 2018 and 3A in 2019").
+- R13 5th-grade camp under the junior-edition row → fixed (own Fall row).
+
+Pass 2:
+- R1 Arts verdict claimed visual-arts festival results → fixed ("2026 festival awards in music and at a regional fine arts festival").
+- R2 the 2025–26 profile's National Merit wording was not in the record → fixed (quote added to the profile record).
+- R3 flag said "One year of counts" beside two years → fixed.
+- R4 duplicate React keys among season rows (raised to should-fix) → fixed (Fall camp, Fall, Spring, Late spring, in date order).
+- R5 Sports prose "3A to 4A around 2019" → fixed ("moved up to NCISAA 4A in 2020–21").
+
+Open (declined): none. Fixed, not re-reviewed: none.
