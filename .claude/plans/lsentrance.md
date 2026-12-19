@@ -5,7 +5,7 @@ status: implemented
 phases: 2
 created: 2026-12-19
 branch: feat/lsentrance
-prs: []
+prs: [600]
 ---
 
 # Learning Support "Entrance testing" row — an ADMISSIONS chip
