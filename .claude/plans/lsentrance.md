@@ -84,7 +84,9 @@ UX change (new chip, legend line and Compare key wording): approved by the user 
    "· <b>Part of admissions</b>: a step in applying, not a support service".
 5. The six data files: Entrance testing `code: 'ADM'`.
 6. `metricValues.ts`: `ls-entrance-testing` values → `Part of admissions` ×6; the row `note`
-   unchanged.
+   reworded to "Tests the school asks applicants to take. This is about admission, not about
+   finding a learning need." (review pass 1, #1: "gives applicants" implied the school
+   administers the tests).
 7. `check_ls_compare_rows.mjs`: `VOCAB.ADM = 'Part of admissions'`; assert that `ADM` appears
    only on the Entrance testing service row.
 8. README, `gen_data_schema.mjs` (then `npm run schema`), `gen_learning_episode.mjs` code map.
@@ -95,9 +97,13 @@ UX change (new chip, legend line and Compare key wording): approved by the user 
 ### Phase 2 — Every other locale
 
 The three chrome keys (`learning.code.ADM`, `learning.legend.ADM`, `compare.lsKeyCodes`) go
-into the nine other catalogs; the six `Part of admissions` Compare values go into the
-`metric-values` overlays by splice (one new unit), dropping the old `Included` unit only where it
-is no longer used (it still is, on other rows).
+into the nine other catalogs. Two `metric-values` units go into the overlays by splice: the six
+`Part of admissions` values (one unit) and the reworded row note, which replaces the old note's
+unit (stamp `e9c3f64c`, dropped). Start the note from its previous translation and change only
+what changed. The old `Included` unit stays: other rows still use it.
+
+Until Phase 2 lands, `check:live` fails in all nine locales on the old note's stamp, and every
+gate after it in `npm run build` is run on its own. No PR opens before Phase 2.
 
 ## Verification
 
@@ -109,3 +115,24 @@ is no longer used (it still is, on other rows).
 - Phase 2: `check:runtime`, `check:live`, `check:chrome`, `i18n:leaks`, spot-check es / hi / fa.
 
 ## Implementation notes
+
+### Phase 1 build, 2026-12-19
+
+- **Design first:** both design files edited in the project (version `1797693206-52b3`), then
+  built to them.
+- **Compare note reworded** (review pass 1, #1): "Tests the school gives applicants" →
+  "Tests the school asks applicants to take". So `npm run build` stops at `check:live` in
+  Phase 1: the old note's nine translations (stamp `e9c3f64c`) no longer match live English.
+  Every gate after it (`check:chrome`, `check:runtime`, `check:moneytext`, `check:dates`,
+  `check:spans`, `check:news`, `check:photos`, `check:cardlink`, `check:newcontent`) was run
+  on its own and passed. Phase 2 re-translates the note.
+- **Negative test:** in a copy of the data folder (`LS_DIR`), Cannon's Testing accommodations
+  coded `ADM` and its Entrance testing coded `IH` gave four findings (both new rule messages and
+  both CODE LINK mismatches), exit 1; the real data passes (16 rows × 6 schools).
+- **Browser:** Country Day, Cannon and Hickory Grove show the plain ADMISSIONS chip and its
+  legend line; Compare shows `Part of admissions` ×6 with no tint and the key line.
+  `audit:mobile` (full sweep, forced by the component and CSS change): no broken card, no page
+  overflow. `audit:daterender` and `audit:moneyrender` were not run: a chip label holds no
+  date or money.
+- **Skill brief** (review pass 1, #2): `research-brief.md` names `ADM`; SKILLS.md and the Skills
+  Guide (source and artifact) updated in the same PR.
