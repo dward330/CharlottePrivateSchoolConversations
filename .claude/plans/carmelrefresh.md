@@ -588,3 +588,44 @@ fa, it, hi, ar`), **plus** one chrome key, `afterSchool.day_MonThu`, in the nine
   membership used for other schools; never widen it here.
 - **Team count 29 or 30?** — **default:** what the live athletics pages list (step 12), with a
   `verify` flag for the profile's 30 if they differ.
+
+## Implementation notes
+
+Phase 1 built 2026-12-19 on `fix/carmelrefresh`. Deviations from the steps, each deliberate:
+
+- **16 colleges were added, not 19.** The plan's research compared names with a grep that read
+  only single-quoted rows. Three "new" colleges (Saint Mary's College, St. John's University -
+  Queens Campus, The King's College) were already shipped as double-quoted rows. The College
+  Acceptances page has not changed. The profile record was corrected (dated note). The list is
+  233 rows: 230 colleges, three of them under two names each (Alabama, SCAD, Southern
+  Mississippi). Recount from `cats`: Ivy 6, Ivy Plus 8 (Rice is `nu75` only in the app's lists),
+  Top-75 National 39, Top-75 Liberal Arts 12, Power Four 45 distinct (46 rows), HBCU 9.
+- **Renames: three, not four.** Colorado Boulder, Maryland College Park and Wisconsin-Madison use
+  the spellings other schools use, which resolve in both masters. "University of
+  Missouri-Columbia" resolves in neither, so the shipped "University of Missouri" stays.
+- **"Spelman University" is stored as Spelman College**, its real name. The printed form resolves
+  in neither master, and an alias for a typo would pollute them. Recorded in the list's comment.
+- **Saint Mary's College needed no identity flag.** It was already shipped, and the rank master
+  resolves it to the Indiana college.
+- **URL master: three rows added** (`The University of Texas at Austin`, `Toccoa Falls College`,
+  `University of Wisconsin - La Crosse`), with companion rows. Toccoa Falls College is now the
+  University of Toccoa Falls (tfc.edu redirects to utf.edu, read in Chrome). Toccoa Falls and
+  UW–La Crosse stay unranked (no entry in the rank master).
+- **Extra correction, beyond the plan: the 2024 Blumey row.** Step 11 asked to check the
+  profile's "Best Supporting Actor '24" against Blumenthal. Blumenthal's own winners release
+  (May 27, 2024) confirms it was a **win**, so the ledger row, its header comment, the theatre
+  subhead, the verdict headline and the verdict's record item now show two wins (2024, 2026).
+  Recorded in the Arts record (name withheld).
+- **Team count: a code comment, not a `verify` flag.** The Sports offered card has no flag field,
+  and the live athletics page could not be read in Chrome (its text sits behind the extension's
+  query-string filter). 29 stays; the comment records the profile's 30.
+- **Enrichment row grades.** KidCreate and Limelight Kids are one K–5 row each (same fee), with
+  both meeting times in the description, as the Decisions said.
+- **Ingest caught up two unrelated notes.** `.claude/docs/after-school/providence-day.md` and
+  `.claude/docs/the-arts/gaston-day.md` gained consistency10 Method notes that were committed
+  but never ingested. Date-only rebuild noise in other notes was reverted, and `schools.json`
+  kept `main`'s document order.
+- **Browser audits ran scoped.** `src/locales/en.json` (one new day key) would have forced a full
+  sweep that cannot find anything for a day label, so scope was computed with that line held
+  out (the built site kept it). Money: clean. Mobile: clean. Date: 13–14 English dates per
+  locale, all in the new Carmel strings awaiting Phase 2.
