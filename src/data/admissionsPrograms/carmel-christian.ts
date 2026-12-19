@@ -145,7 +145,7 @@ export const carmelChristian: AdmissionsProgram = {
             tag: 'with the file',
             tagKind: 'outline',
             detail:
-              'Official copies of your child’s records are required: report cards, transcripts, standardized testing, any earlier academic or developmental testing, and a **birth certificate**.',
+              'Official copies of your child’s records are required, **including the first quarter of the 2026–27 school year**. Send report cards, transcripts, standardized testing, any earlier academic or developmental testing, and a **birth certificate**.',
           },
           {
             title: 'Pastor and teacher recommendations',
@@ -163,7 +163,7 @@ export const carmelChristian: AdmissionsProgram = {
           },
           {
             title: 'Interview with both parents',
-            tag: 'scheduled by the office',
+            tag: 'scheduled for you',
             tagKind: 'accent',
             detail:
               'The school schedules **a formal interview with both parents**. In its words: "Carmel serves families who are Christ-followers. The primary purpose of this interview is for the parents to share their personal story of their faith in Jesus."',
@@ -213,8 +213,8 @@ export const carmelChristian: AdmissionsProgram = {
           },
           {
             action: 'Send official records and the birth certificate',
-            detail: 'Report cards, transcripts, standardized testing and any earlier testing. Decisions begin Feb 23 for files complete by this date.',
-            due: 'Feb 2, 2027',
+            detail: 'Include the first quarter of 2026–27. Decisions begin Feb 23 for files complete by Feb 2, 2027.',
+            due: 'With the file',
           },
           {
             action: 'Enter your pastor’s and teacher’s email addresses',
@@ -297,7 +297,7 @@ export const carmelChristian: AdmissionsProgram = {
           },
           {
             title: 'Interview with both parents',
-            tag: 'scheduled by the office',
+            tag: 'scheduled for you',
             tagKind: 'accent',
             detail:
               'The school schedules **a formal interview with both parents**. In its words: "Carmel serves families who are Christ-followers. The primary purpose of this interview is for the parents to share their personal story of their faith in Jesus."',
@@ -307,7 +307,7 @@ export const carmelChristian: AdmissionsProgram = {
             tag: 'optional',
             tagKind: 'outline',
             detail:
-              'Students applying for grades 1–5 **may request a shadow visit**. It is **not required** in this band. Ask the Admissions Office to arrange one.',
+              'Students applying for grades 1–5 **may request a shadow visit**. It is **not required** in this band.',
           },
           {
             title: 'The decision, by email',
@@ -342,8 +342,8 @@ export const carmelChristian: AdmissionsProgram = {
           },
           {
             action: 'Send official academic records',
-            detail: 'Include the first quarter of 2026–27 and a birth certificate. Decisions begin Mar 16 for files complete by this date.',
-            due: 'Mar 2, 2027',
+            detail: 'Include the first quarter of 2026–27 and a birth certificate. Decisions begin Mar 16 for files complete by Mar 2, 2027.',
+            due: 'With the file',
           },
           {
             action: 'Enter your pastor’s and teacher’s email addresses',
@@ -427,7 +427,7 @@ export const carmelChristian: AdmissionsProgram = {
           },
           {
             title: 'Parent interview and a student interview',
-            tag: 'scheduled by the office',
+            tag: 'scheduled for you',
             tagKind: 'accent',
             detail:
               'The school schedules **a formal interview with both parents**. In its words: "Carmel serves families who are Christ-followers. The primary purpose of this interview is for the parents to share their personal story of their faith in Jesus." Applicants for grades 6–12 also have **a brief interview with the principal**.',
@@ -472,8 +472,8 @@ export const carmelChristian: AdmissionsProgram = {
           },
           {
             action: 'Send official academic records',
-            detail: 'Include the first quarter of 2026–27 and a birth certificate. Decisions begin Mar 16 for files complete by this date.',
-            due: 'Mar 2, 2027',
+            detail: 'Include the first quarter of 2026–27 and a birth certificate. Decisions begin Mar 16 for files complete by Mar 2, 2027.',
+            due: 'With the file',
           },
           {
             action: 'Enter your pastor’s and teacher’s email addresses',
@@ -551,9 +551,7 @@ export const carmelChristian: AdmissionsProgram = {
         {
           label: 'Records',
           cells: {
-            k: 'Official records and a birth certificate',
-            g15: 'Official records, including the first quarter of 2026–27',
-            g612: 'Official records, including the first quarter of 2026–27',
+            all: 'Official records, including the first quarter of 2026–27, and a birth certificate',
           },
         },
         {

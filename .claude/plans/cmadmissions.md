@@ -349,8 +349,9 @@ review of the English.**
 ### Phase 2 — Every other locale
 
 Research prose goes into the **overlay layer**: `PROSE_TRANSLATED` in `src/lib/i18n.ts` (es,
-bn, ht, te, fr, fa, it, hi, ar). No chrome key is added, so the `src/locales/*.json`
-catalogs need no change.
+bn, ht, te, fr, fa, it, hi, ar). **One chrome key is also added** (corrected at implement;
+see Implementation notes): the school-scoped card title
+`cards.admissions.guide@carmel-christian`, which Phase 1 put in `en.json` only.
 
 The mechanism is in `.claude/docs/prose-translation-architecture.md`, and each locale has a
 rollout doc for register.
@@ -370,7 +371,13 @@ rollout doc for register.
    changed in step 6, re-spliced by stamp. If no cell changed, there is nothing to do.
 6. **Check the shipped corpus** for how each locale rendered admissions job titles and
    `shadow`. A translator's self-report is not evidence (Hickory Grove lesson).
-7. Run the Phase 2 checks, then commit into the same PR.
+7. **Add `"admissions.guide@carmel-christian"` to the nine other `src/locales/*.json`
+   catalogs** (`TRANSLATED`), beside each one's `admissions.guide@trinity-episcopal`. Take
+   that locale's existing translated title and change only the band span to `K · 1–5 ·
+   6–12`. Without it the title renders the English literal in nine locales, and no check
+   catches it (`check:chrome` does not audit `cards.*`; memory
+   `title-overrides-need-catalog-keys`).
+8. Run the Phase 2 checks, then commit into the same PR.
 
 ## Files touched
 
@@ -380,6 +387,8 @@ rollout doc for register.
 | `source-material/admissions/_compare/Carmel Christian - Admissions - Compare Row Research.md` | edit, staged: re-verification entry |
 | `src/data/admissionsPrograms/carmel-christian.ts` | new: the guide |
 | `src/data/admissionsPrograms.ts` | import, `PROGRAMS`, stale comment, `TITLE_OVERRIDES` |
+| `src/locales/en.json` | `cards.admissions.guide@carmel-christian` (Phase 1) |
+| `src/locales/<9>.json` | the same key, translated (Phase 2) |
 | `scripts/i18n_fields.mjs` | register `comparison.rows[].cells.k` |
 | `scripts/check_admissions_compare_rows.mjs` | remove from `COMPARE_ONLY`; counts in comments |
 | `scripts/data_dependents.json`, `scripts/coverage_floor.mjs`, `src/data/metricValues.ts` (comment), `CLAUDE.md` | count wording |
@@ -454,3 +463,31 @@ rollout doc for register.
 - **Whether to mention the International program:** default is one sentence in a rule or
   the 6–12 band saying it is a separate program for grades 9–12 with its own procedures,
   with no fees or details.
+
+## Implementation notes
+
+Phase 1 built on 2026-12-18, the day the plan and its research were written, so no source
+needed re-verifying.
+
+### Deviations from the plan
+
+- **Step 5 was already done.** `comparison.rows[].cells.k` has been registered in
+  `PATH_OVERRIDES` since Trinity Episcopal (`scripts/i18n_fields.mjs`, the Trinity block).
+  *Context* was wrong to say `k` was not registered, and so is the *Out of scope* item about
+  fixing Trinity's band-key registration. Nothing was changed.
+- **Three stat tiles, not four.** The suggested "3 bands" tile was left out. A standing
+  decision removed band-count tiles from every guide (user, 2026-08-31, PR #259; see the
+  header of `hickory-grove-christian.ts`). The strip is Jan 6, 2027 · Feb 3, 2027 · $250,
+  the same three-tile shape as the other guides.
+- **A chrome key the plan missed.** A `TITLE_OVERRIDES` entry routes the heading through the
+  school-scoped key `cards.admissions.guide@carmel-christian`. Phase 1 added it to `en.json`.
+  Phase 2 step 7 now adds it to the nine other catalogs; the plan had said no catalog changes.
+- **The card link** is `#admissions/grade-by-grade-application-guide-k-1-5-6-12`, as
+  `check:cardlink -- --update` recorded it. The plan had guessed a different slug.
+- **No Compare cell changed.** `check:admrows` passed against the guide on its first run.
+  A negative test (the guide's `$100` changed to `$101`) produced three findings, which
+  proves the check now reads the guide rather than the `_compare/` record.
+- **International** is one sentence in the Grades 6–12 apply step and its checklist row.
+  **`watchOuts` is `[]`** in every band, annotated in the header. Both are the plan's defaults.
+- **Records checklist rows** are due "With the file". The Feb 2 / Mar 2 dates are the
+  cutoffs for the first round of decisions, not records deadlines (review finding 3).
