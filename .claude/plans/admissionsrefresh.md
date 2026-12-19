@@ -433,7 +433,8 @@ Single-phase — adds no user-facing text.
   of them restate dates. The skill also tells the run to grep the whole guide for every old
   date or fee it changes.
 - **Build mode's wiring list (B8) gained the places that state how many schools hold a
-  guide or are Compare-only.** The Context section above leaves them out, and they go stale
+  guide or are Compare-only.** The Context section above names only the `PROGRAMS` comment;
+  the other four are new. All five go stale
   when a school gains a guide:
   - the comment above `PROGRAMS` in `src/data/admissionsPrograms.ts` (it already said
     "SEVEN" with eight guides shipped);
@@ -442,11 +443,13 @@ Single-phase — adds no user-facing text.
   - the Admissions comment in `scripts/coverage_floor.mjs`;
   - the Admissions-rows sentence in `CLAUDE.md`.
 - **B1 notes that the thinnest guide is K–8.** On 2026-12-18 it was the two-band K–8 guides:
-  Charlotte Prep and Trinity Episcopal, 8 tiles + 12 steps each, for a bar of 12. Counted
+  Charlotte Prep and Trinity Episcopal, 8 tiles + 12 steps = 20 each, so the bar
+  (60%, rounded up) was 12. Counted
   with tsx. No guide uses `unpublished: true`, so every tile counts. Whether a K–12
   candidate should meet a K–12 bar is left to the user.
 - **Collateral fixes the user picked:**
-  - SKILLS.md's main-road list gained `school-at-a-glance`, which was missing before this
+  - SKILLS.md's list of skills that feed the main road gained
+    `school-at-a-glance`, which was missing before this
     plan, and now says "Twelve".
   - The `admissions-episode` entry in SKILLS.md and in the Skills Guide names the hand-off
     to `/admissions-refresh`.
@@ -465,7 +468,7 @@ Single-phase — adds no user-facing text.
 - R6, note that the thinnest guide is K–8: fixed.
 - R7, `admissions-episode` entries lacked the hand-off: fixed. The artifact was updated.
 - R8, partly fixed:
-  - `school-at-a-glance` added to the main road: fixed.
+  - `school-at-a-glance` added to the list of skills that feed the main road: fixed.
   - The "duplicate" `/episode-ideas` in the Skills Guide: rejected. The second entry is a
     deliberate pointer to the first.
 
@@ -476,3 +479,10 @@ All three were in the plan or the review notes, not the skill.
 - R2, the pass-1 outcome note wrongly said two guides use `unpublished: true`: corrected in
   the findings file and kept out of these notes.
 - R3, the plan's Context lacked the places that state the counts: fixed in these notes.
+
+**Pass 3** (fix diff `40e2c088..26d0c131`): 3 found, 3 confirmed, 0 rejected, 3 fixed.
+
+- R1, the note said Context leaves out all five count-stating places when it names the
+  `PROGRAMS` comment: fixed.
+- R2, "main-road list" should have been the list of skills that feed the road: fixed.
+- R3, the bar arithmetic read as the step count: fixed here and in SKILL.md B1.

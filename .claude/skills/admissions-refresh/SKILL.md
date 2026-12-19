@@ -327,7 +327,8 @@ CLAUDE.md rule: mirror the richest school, never the newest). Print the counts f
 guide. Never carry a number forward from an earlier run.
 
 Note which kind of school the thinnest guide is. On 2026-12-18 it was a two-band K–8 guide
-(Charlotte Prep and Trinity Episcopal, 8 tiles + 12 steps each, so the bar was 12), and that
+(Charlotte Prep and Trinity Episcopal, 8 tiles + 12 steps = 20 each, so the bar, 60%
+rounded up, was 12), and that
 bar applies to a K–12 candidate too. Say so in the verdict. Whether a K–12 school should
 meet a K–12 bar is the user's call, not this skill's.
 
