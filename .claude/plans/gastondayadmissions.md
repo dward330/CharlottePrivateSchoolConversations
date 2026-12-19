@@ -1,7 +1,7 @@
 ---
 name: gastondayadmissions
 title: Add the Admissions research area for Gaston Day School (Preschool/Pre-K · K–4 · 5–8 · 9–12)
-status: in-progress
+status: english-done
 phases: 2
 created: 2026-12-19
 branch: feat/gastondayadmissions
@@ -576,3 +576,49 @@ script.
 - **Coverage floor:** Gaston Day 9/13 areas (8/13 before).
 - **Left alone:** Cannon's `NEW_CONTENT` comment still says "date and sha/PR set at merge"
   though #599 merged; not this plan's.
+
+### Adversarial review 2026-12-19
+
+Three passes, each by a fresh agent on `.claude/skills/implement/review.md`. Reviewed commit
+`06d0313b` (pass 1), then each pass's fix diff.
+
+| Pass | Found | Confirmed | Rejected | Fixed | Declined |
+|---|---|---|---|---|---|
+| 1 (whole branch) | 8 | 8 | 0 | 8 | 0 |
+| 2 (`06d0313b..59533347`) | 5 | 5 | 0 | 5 | 0 |
+| 3 (`59533347..bb4dca39`) | 0 | 0 | 0 | 0 | 0 |
+| 4 | skipped: pass 3 found nothing and nothing changed after it | | | | |
+
+Pass 1:
+- #1 (R1) should-fix, fixed: the generated note and content chunk predated step 3's page-2
+  quote; the ingest was re-run.
+- #2 (R2) should-fix, fixed: no visit step; every band now opens with "Visit or meet the
+  admissions team", with a checklist row.
+- #3 (R3) should-fix, fixed: the Entrance test cells (Early, Lower, Middle) contradicted the
+  assessment row above; see pass 2 #1 for the final wording.
+- #4 (R4) should-fix, fixed: the three fee rows the first build merged were split back, and the
+  added decision step is recorded above.
+- #5 (R5) minor, fixed: "a separate admission interview", so it no longer clashes with the
+  merit watch-out's interview.
+- #6 (R6) minor, fixed: the spine note says Early School sends a teacher form only for a child
+  in care and has no records request.
+- #7 (R7) minor, fixed: the disclaimer names the scholarships and international pages and the
+  fee schedule.
+- #8 (R8) minor, fixed (developer's call, outside the plan's scope): Gaston Day's four Compare
+  `adm-deadline-*` subs read "recommended date Feb 15"; see the `check:live` note above.
+
+Pass 2:
+- #1 (R1) should-fix, fixed: Early and Lower School's Entrance test read "No named test" with
+  their assessment, matching Compare's `adm-test-tk` / `adm-test-k`.
+- #2 (R2) minor, fixed: the checklist portal note says records requests go out from
+  Kindergarten up.
+- #3 (R3) minor, fixed: the visit is tagged "any time", and the spine note no longer makes it
+  the first required step.
+- #4 (R4) minor, fixed: the `_compare/` record's deadline rows say "recommended", with a dated
+  Method entry.
+- #5 (R5) minor, fixed: the header comment's step arithmetic.
+
+Pass 3: no findings. The checklist pages it could not see were checked in the browser: the
+portal note and the "Any time" visit row render on the Early and Upper School sheets.
+
+Fixed, not re-reviewed: none. Open: none.
