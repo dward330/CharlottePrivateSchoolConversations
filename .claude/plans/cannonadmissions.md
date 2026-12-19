@@ -374,9 +374,10 @@ script.
 3. **Translate** the new units. Leave as-is: identifiers (`Clarity Tuition`, `JrK` where the
    corpus keeps grade codes, emails, phones) and figures copied char-for-char (`$95`,
    `$2,000`, `$650`, every date's digits). Dates translate per locale (`check:dates`). For
-   the aid-card units (the `meta` line, `fa-engine` timeline rows 1 and 3, row 3's `March`
-   label, the NOT PUBLISHED box) and the eight Compare cells, start from the unit's previous
-   translation and change only what changed.
+   the five reworded aid-card units (the `meta` line, `fa-engine` timeline row 1's `when`
+   and `detail`, row 3's `detail`, the NOT PUBLISHED box) and the eight Compare cells, start
+   from the unit's previous translation and change only what changed. Row 3's `when`,
+   `March`, is a **new** unit with no previous translation: translate it fresh.
 4. **Rebuild** the overlays for the three topics.
 5. **Check the shipped corpus** for how each locale renders admissions job titles, "Visit
    Day" and "Dean Meeting". A translator's self-report is not evidence (Hickory Grove lesson).
@@ -460,7 +461,8 @@ script.
       past the catalog commit, as `cmadmissions` did, if one title key widens them to a full
       sweep).
 - [ ] Browser spot-check in `es` and `hi`, plus one RTL locale (`fa` or `ar`): the Cannon
-      card, the aid-card row and Compare's Cannon cells.
+      card; the aid card's `meta` line, `fa-engine` timeline rows 1 and 3 and its NOT
+      PUBLISHED box; and Compare's Cannon cells.
 
 ## Risks
 
@@ -495,10 +497,11 @@ script.
   as the gap chip with the sub beneath.
 - **`npm run build` stops at `check:live` in Phase 1, by design.** Unlike Carmel, this plan
   rewords English that is already translated: the four deadline quals, the four test cells
-  and, after review pass 1, five Financial Aid card units (the `meta` line, timeline rows 1
-  and 3 with row 3's new `March` label, and the NOT PUBLISHED box). Their nine locales'
+  and, after review pass 1, five Financial Aid card units (the `meta` line, timeline row 1's
+  `when` and `detail`, row 3's `detail` and the NOT PUBLISHED box). Their nine locales'
   stamps no longer match, so `check:live` reports 17 unresolvable entries per locale (12 in
-  `metric-values`, 5 in `financial-aid-report`) until Phase 2 re-translates them (they render English
+  `metric-values`, 5 in `financial-aid-report`) until Phase 2 re-translates them. Row 3's
+  new `when` label, `March`, has no translation yet and is not among the 17 (they render English
   meanwhile, which is the Phase 1 state). Every gate before it in the chain passed, and every
   gate after it (`check:chrome`, `check:runtime`, `check:moneytext`, `check:dates`,
   `check:spans`, `check:news`, `check:photos`, `check:cardlink`, `check:newcontent`) was run
