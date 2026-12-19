@@ -1,7 +1,7 @@
 ---
 name: cmadmissions
 title: Add the Admissions research area for Carmel Christian School (K · 1–5 · 6–12)
-status: english-done
+status: implemented
 phases: 2
 created: 2026-12-18
 branch: feat/cmadmissions
@@ -513,3 +513,34 @@ needed re-verifying.
 - P2 #1 (minor), the unified-records deviation not recorded: **fixed** by a bullet above.
 
 Fixed, not re-reviewed: none. Open: none.
+
+### Phase 2, 2026-12-19
+
+English approved by the user. Phase 2 only; Phase 1 was not rebuilt.
+
+- **Splice:** `i18n_splice_work.mjs --topic admissions` per locale: 1,146 kept, 136 added, 0
+  dropped. No other topic had new units, so step 5 (metric-values) was a no-op.
+- **Translation:** nine parallel translators, each in a private scratch folder, each writing
+  only an `of → t` map; one central script applied them, asserting all 136 stamps, matching
+  English and previously empty `t`. Two corpus-alignment edits after review: `fa` and `ar` flip
+  the spine-note `→` to `←` (the shipped corpus does in 19–20 of 25 units), and `fa` uses «»
+  for translated quotes (47 of 55 shipped units). Elsewhere the school's quotes are translated
+  inside straight quotes; `ar` keeps them in English, its corpus's other form.
+- **Step 7:** `cards.admissions.guide@carmel-christian` added to the nine catalogs from each
+  locale's Trinity title, band span changed only.
+- **Checks:** `--residual` clean; `check:runtime` all 9 resolve; `check:live`, `check:dates`,
+  `check:money`, `check:currency`, `check:fr` pass; `check:sepdrift` 0 drift in all 9;
+  `check:digits` 0 of 1,224 units to review; `npm run build` exit 0. `i18n:leaks`: only `fr`'s
+  three contact lines, which are correct as written ("option", "admissions" are French words,
+  and `fr` keeps the other schools' contact lines the same way).
+- **`check_work_integrity.mjs`** reports a violation per locale, `1146 → 1282 strings`: it
+  treats any count change against HEAD as mutation and then skips that file's language scan.
+  So a hand scan of the 136 new units per locale stood in for it: own script only in
+  bn/hi/te/fa/ar (Bangla's danda U+0964 excluded), no Persian-only letters in `ar`, no non-Latin
+  text in the Latin locales.
+- **Browser audits** ran scoped with `--since a7d530bc` (the catalog commit). Adding one title
+  key to the catalogs widens them to a 558-page full sweep, and that key carries no date or
+  money. Scope: Carmel's guide card, Compare (Admissions), Carmel's three checklists.
+  `audit:daterender` and `audit:moneyrender` clean in all 9 locales.
+- **Spot-check:** es, hi and fa in headless Chrome. The translated title renders, the card text
+  has no English hits, and the fa card reads right to left with arrows, dates and contacts intact.
