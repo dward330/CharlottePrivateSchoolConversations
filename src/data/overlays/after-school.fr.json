@@ -4134,7 +4134,8 @@
       "t": "1–5",
       "of": "a49e9c78",
       "at": [
-        "cannon:dayInside.classes[24].gradeLabel"
+        "cannon:dayInside.classes[24].gradeLabel",
+        "carmel-christian:dayInside.classes[1].gradeLabel"
       ]
     },
     {
@@ -5494,15 +5495,76 @@
       ]
     },
     {
-      "t": "L'Extended Day propose des Enrichment Classes et des Music Enrichment Lessons au sein du programme. Mais l'**offre 2026-2027 n'est pas encore publiée**. L'école les annonce comme « à venir en août 2026 » : il n'y a donc encore aucun nom de cours, jour, niveau ou tarif à afficher.",
-      "of": "0d0b28d3",
+      "t": "Les cours d'enrichissement s'adressent aux élèves de la maternelle à la 5e année, en sessions de 8 semaines animées par des intervenants extérieurs. La session du printemps 2027 se déroule du 25 janvier au 22 mars, et les inscriptions ouvrent le 6 janvier. Un enfant n'a pas besoin d'être inscrit à l'After School pour y participer. Les cours de musique particuliers s'adressent aux élèves de la maternelle à la 12e année, à **$42 le cours**, avec un engagement d'un semestre. Les inscriptions en musique du printemps 2027 sont closes.",
+      "of": "88bae027",
       "at": [
         "carmel-christian:dayInside.catalogIntro"
       ]
     },
     {
-      "t": "La **liste d'enrichissement et de cours de musique 2026-2027 n'est pas encore publiée** (« coming August 2026 »). Aucun nom de cours, intervenant, jour, tranche de niveaux ou tarif par cours n'est disponible pour l'année à venir.",
-      "of": "96cf3a2b",
+      "t": "Art et projets S.T.E.A.M. pratiques, animés par des intervenants de KidCreate Studio. La maternelle : 1:30–2:30, pendant le YCC ; les 1re à 5e années : 3:30–4:30.",
+      "of": "e5c18772",
+      "at": [
+        "carmel-christian:dayInside.classes[0].desc"
+      ]
+    },
+    {
+      "t": "K–5",
+      "of": "6392dcaa",
+      "at": [
+        "carmel-christian:dayInside.classes[0].gradeLabel",
+        "carmel-christian:dayInside.classes[2].gradeLabel"
+      ]
+    },
+    {
+      "t": "Cours d'échecs, parties et tournois pour tous les niveaux : 25 minutes d'enseignement et 35 minutes de jeu. Animé par le Charlotte Chess Center & Scholastic Academy, 3:30–4:30.",
+      "of": "55319e63",
+      "at": [
+        "carmel-christian:dayInside.classes[1].desc"
+      ]
+    },
+    {
+      "t": "Jeux de théâtre et exercices d'interprétation qui se terminent par une courte pièce. La maternelle : 1:30–2:30 ; les 1re à 5e années : 3:30–4:30.",
+      "of": "25f11849",
+      "at": [
+        "carmel-christian:dayInside.classes[2].desc"
+      ]
+    },
+    {
+      "t": "Un cours particulier d'environ 30 minutes, pendant la récréation ou après les cours, avec Kelly Hudson. Les élèves jouent lors d'un récital de printemps.",
+      "of": "b702ea91",
+      "at": [
+        "carmel-christian:dayInside.classes[3].desc",
+        "carmel-christian:dayInside.classes[5].desc"
+      ]
+    },
+    {
+      "t": "K–12",
+      "of": "e0278c04",
+      "at": [
+        "carmel-christian:dayInside.classes[3].gradeLabel",
+        "carmel-christian:dayInside.classes[4].gradeLabel",
+        "carmel-christian:dayInside.classes[5].gradeLabel",
+        "carmel-christian:dayInside.classes[6].gradeLabel"
+      ]
+    },
+    {
+      "t": "Un cours particulier d'environ 30 minutes, pendant la récréation ou après les cours, avec Micki Burns. Les élèves jouent lors d'un récital de printemps.",
+      "of": "59c29b2a",
+      "at": [
+        "carmel-christian:dayInside.classes[4].desc"
+      ]
+    },
+    {
+      "t": "Un cours particulier d'environ 30 minutes, pendant la récréation ou après les cours, avec Kelly Hudson. Les élèves chantent lors d'un récital de printemps.",
+      "of": "d55a79ee",
+      "at": [
+        "carmel-christian:dayInside.classes[6].desc"
+      ]
+    },
+    {
+      "t": "Seul le tarif de musique par cours est indiqué. La grille tarifaire de musique 2026–27 de l'école affiche encore les dates de semestre de l'an dernier, et deux de ses totaux annuels ne correspondent pas à son nombre de cours. Vérifiez le total du semestre auprès du bureau de l'Extended Day.",
+      "of": "6dc9fb67",
       "at": [
         "carmel-christian:dayInside.flags[0].text"
       ]
@@ -5522,8 +5584,8 @@
       ]
     },
     {
-      "t": "Les questions ouvertes sont la capacité (l'année est déjà « full »), la liste d'enrichissement manquante, ainsi que les frais d'inscription et la réduction fratrie non publiés — exactement ce qu'une visite permet d'éclaircir.",
-      "of": "018f2ce1",
+      "t": "Les questions ouvertes sont la capacité (l'année est déjà « full ») ainsi que les frais d'inscription et la réduction fratrie non publiés — exactement ce qu'une visite permet d'éclaircir.",
+      "of": "431c8ae1",
       "at": [
         "carmel-christian:verdict.subhead"
       ]
@@ -5578,8 +5640,8 @@
       ]
     },
     {
-      "t": "**La liste d'enrichissement et de cours de musique n'est pas publiée** pour 2026-27 — promise pour « août 2026 », donc les familles ne peuvent pas encore voir quels cours ou instruments sont proposés, quels jours, ni à quel coût.",
-      "of": "21f743d0",
+      "t": "**Les totaux semestriels de musique sont à vérifier** — la grille tarifaire de musique 2026–27 de l'école affiche les dates de semestre de l'an dernier, et deux de ses totaux annuels ne correspondent pas à son nombre de cours.",
+      "of": "59c5e30f",
       "at": [
         "carmel-christian:verdict.watchouts[1]"
       ]
@@ -5627,8 +5689,8 @@
       ]
     },
     {
-      "t": "Quand la liste d'enrichissement et de cours de musique 2026-27 sera-t-elle publiée, et quels cours et instruments sont prévus ?",
-      "of": "64d73bbf",
+      "t": "Quels cours d'enrichissement sont prévus pour l'automne 2027, et y a-t-il une liste d'attente pour les cours de musique ?",
+      "of": "b9964991",
       "at": [
         "carmel-christian:verdict.checklist[1]"
       ]

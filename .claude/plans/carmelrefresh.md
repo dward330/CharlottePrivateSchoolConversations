@@ -1,7 +1,7 @@
 ---
 name: carmelrefresh
 title: Refresh Carmel Christian from its live site — the 2026–27 High School Profile (Class of 2026 scores, May 2026 AP, 19 more colleges), the 2027–28 course guide, the newly published enrichment and music lessons, the 2026–27 arts season and festival results, and two NCISAA title corrections
-status: english-done
+status: implemented
 phases: 2
 created: 2026-12-19
 branch: fix/carmelrefresh
@@ -669,3 +669,37 @@ Pass 2:
 - R5 Sports prose "3A to 4A around 2019" → fixed ("moved up to NCISAA 4A in 2020–21").
 
 Open (declined): none. Fixed, not re-reviewed: none.
+
+### Phase 2 (2026-12-19)
+
+The user approved the English. Scope came from a fresh extract of every topic: only the six
+touched topics changed (after-school, college-support, course-offerings, metric-values, sports,
+the-arts). Each topic gained new units and retired the ones they replaced, and some units only
+moved path: 120 new units per locale (13 / 49 / 13 / 17 / 5 / 23), with 112 retired. The only
+change outside a `carmel-christian` path is the shared AP-row note in `metric-values`
+(`providence-day:[5].note`), which names Carmel. The work files were spliced by stamp: 0
+surviving translations changed and 0 duplicate `at` paths in the 54 rebuilt overlays.
+Faith & Spiritual Life and Student Clubs did not change.
+
+- Nine translators ran in parallel, each in its own scratch folder with its locale hardcoded.
+  Their output was merged and checked centrally: digits match the English, no native digits,
+  no stored bidi marks, and each locale's new units are in its own language (stopword and
+  Persian-letter scan, since `check:work` cannot tell fa from ar or the Latin locales apart).
+- Hand fixes after the merge: hi `AP Scholar` label translated, and the HBCU bucket note
+  matched to its sibling's form; hi "guide" written `गाइड`. it month abbreviations in three
+  season rows lost their dots, to match the card's existing `14–15 nov 2025`. es and it
+  `— incl.` HBCU note translated, the one genuine new `i18n:leaks` flag.
+- `afterSchool.day_MonThu` was added to the nine catalogs by text insertion, never a JSON
+  re-serialize.
+- `check:work` exits with violations by design here: it assumes a translate-only pass. Every
+  violation is a unit-count change in a touched file, or the sports label whose English
+  changed in place (`offered.stats[2].label`). None is wrong-language prose.
+- Browser check in headless Chrome, every card open, es / hi / fa: the five areas render
+  translated. Figures are intact (`1050–1340`, `18–27`, `3.20–4.18`, `143`, `96%`, `42 US$`),
+  and fa ranges read low to high. The Mon–Thu chip reads `Lun–Jue` / `सोम–गुरु` /
+  `دوشنبه تا پنجشنبه`.
+- Left as they are, both outside this plan: the music fee `$42 / lesson` keeps "lesson" in
+  English in every locale. `fee` is a money field the extractor skips, the same as other
+  schools' `$25/class`. Also, an older hi Summer Programs unit on `main` keeps
+  `(9 a.m.–12 p.m., Mon–Thu)` in English.
+

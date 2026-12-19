@@ -4709,7 +4709,8 @@
       "text": "1–5",
       "of": "a49e9c78",
       "at": [
-        "cannon:dayInside.classes[24].gradeLabel"
+        "cannon:dayInside.classes[24].gradeLabel",
+        "carmel-christian:dayInside.classes[1].gradeLabel"
       ],
       "t": "1–5"
     },
@@ -6263,20 +6264,89 @@
       "t": "Leson anrichisman ak mizik"
     },
     {
-      "text": "Extended Day offers Enrichment Classes and Music Enrichment Lessons within the program. But the **2026-2027 offerings are not yet published**. The school lists them as “coming August 2026,” so there are no class names, days, grades or fees to show yet.",
-      "of": "0d0b28d3",
+      "text": "Enrichment classes are for kindergarten to grade 5, in 8-week sessions taught by outside programs. Spring 2027 runs January 25 to March 22, and registration opens January 6. A child does not need to be enrolled in After School to join. Private music lessons are for kindergarten to grade 12, at **$42 a lesson**, with a one-semester commitment. Spring 2027 music registration is closed.",
+      "of": "88bae027",
       "at": [
         "carmel-christian:dayInside.catalogIntro"
       ],
-      "t": "Extended Day ofri Enrichment Classes ak Music Enrichment Lessons anndan pwogram nan. Men **òf 2026-2027 yo poko pibliye**. Lekòl la make yo kòm “coming August 2026,” kidonk pa gen okenn non klas, jou, klas nivo oswa frè pou montre pou kounye a."
+      "t": "Klas anrichisman yo se pou kindergarten rive klas 5, nan sesyon 8 semèn ke pwogram deyò anseye. Prentan 2027 mache 25 janvye rive 22 mas, epi enskripsyon ouvri 6 janvye. Yon timoun pa bezwen enskri nan Aprè Lekòl pou l patisipe. Leson mizik prive yo se pou kindergarten rive klas 12, a **$42 pa leson**, ak yon angajman pou yon semès. Enskripsyon mizik prentan 2027 la fèmen."
     },
     {
-      "text": "The **2026-2027 enrichment and music-lesson list is not yet published** (“coming August 2026”). No class names, instructors, days, grade bands or per-class fees are available for the coming year.",
-      "of": "96cf3a2b",
+      "text": "Art and hands-on S.T.E.A.M. projects, taught by KidCreate Studio instructors. Kindergarten meets 1:30–2:30 during YCC; grades 1–5 meet 3:30–4:30.",
+      "of": "e5c18772",
+      "at": [
+        "carmel-christian:dayInside.classes[0].desc"
+      ],
+      "t": "Atizay ak pwojè S.T.E.A.M. pratik, ke pwofesè KidCreate Studio anseye. Kindergarten rankontre 1:30–2:30 pandan YCC; klas 1–5 rankontre 3:30–4:30."
+    },
+    {
+      "text": "K–5",
+      "of": "6392dcaa",
+      "at": [
+        "carmel-christian:dayInside.classes[0].gradeLabel",
+        "carmel-christian:dayInside.classes[2].gradeLabel"
+      ],
+      "t": "K–5"
+    },
+    {
+      "text": "Chess lessons, games and tournaments for all levels: 25 minutes of teaching and 35 minutes of play. Run by the Charlotte Chess Center & Scholastic Academy, 3:30–4:30.",
+      "of": "55319e63",
+      "at": [
+        "carmel-christian:dayInside.classes[1].desc"
+      ],
+      "t": "Leson echèk, jwèt ak tounwa pou tout nivo: 25 minit ansèyman ak 35 minit jwe. Se Charlotte Chess Center & Scholastic Academy ki mennen l, 3:30–4:30."
+    },
+    {
+      "text": "Theater games and acting exercises that end with a short play. Kindergarten meets 1:30–2:30; grades 1–5 meet 3:30–4:30.",
+      "of": "25f11849",
+      "at": [
+        "carmel-christian:dayInside.classes[2].desc"
+      ],
+      "t": "Jwèt teyat ak egzèsis jwe wòl ki fini ak yon ti pyès teyat. Kindergarten rankontre 1:30–2:30; klas 1–5 rankontre 3:30–4:30."
+    },
+    {
+      "text": "A private lesson of about 30 minutes, at recess or after school, with Kelly Hudson. Students play in a spring recital.",
+      "of": "b702ea91",
+      "at": [
+        "carmel-christian:dayInside.classes[3].desc",
+        "carmel-christian:dayInside.classes[5].desc"
+      ],
+      "t": "Yon leson prive anviwon 30 minit, pandan rekreyasyon oswa apre lekòl, ak Kelly Hudson. Elèv yo jwe nan yon resital prentan."
+    },
+    {
+      "text": "K–12",
+      "of": "e0278c04",
+      "at": [
+        "carmel-christian:dayInside.classes[3].gradeLabel",
+        "carmel-christian:dayInside.classes[4].gradeLabel",
+        "carmel-christian:dayInside.classes[5].gradeLabel",
+        "carmel-christian:dayInside.classes[6].gradeLabel"
+      ],
+      "t": "K–12"
+    },
+    {
+      "text": "A private lesson of about 30 minutes, at recess or after school, with Micki Burns. Students play in a spring recital.",
+      "of": "59c29b2a",
+      "at": [
+        "carmel-christian:dayInside.classes[4].desc"
+      ],
+      "t": "Yon leson prive anviwon 30 minit, pandan rekreyasyon oswa apre lekòl, ak Micki Burns. Elèv yo jwe nan yon resital prentan."
+    },
+    {
+      "text": "A private lesson of about 30 minutes, at recess or after school, with Kelly Hudson. Students sing in a spring recital.",
+      "of": "d55a79ee",
+      "at": [
+        "carmel-christian:dayInside.classes[6].desc"
+      ],
+      "t": "Yon leson prive anviwon 30 minit, pandan rekreyasyon oswa apre lekòl, ak Kelly Hudson. Elèv yo chante nan yon resital prentan."
+    },
+    {
+      "text": "Only the per-lesson music rate is shown. The school’s 2026–27 music price sheet still prints last year’s semester dates, and two of its yearly totals do not match its lesson counts. Confirm the semester total with the Extended Day office.",
+      "of": "6dc9fb67",
       "at": [
         "carmel-christian:dayInside.flags[0].text"
       ],
-      "t": "**Lis anrichisman ak leson mizik 2026-2027 la poko pibliye** (“coming August 2026”). Pa gen okenn non klas, pwofesè, jou, ban nivo klas oswa frè pa klas ki disponib pou ane k ap vini an."
+      "t": "Se sèlman pri mizik pa leson an ki parèt. Fèy pri mizik 2026–27 lekòl la toujou enprime dat semès ane pase yo, epi de nan total anyèl li yo pa koresponn ak kantite leson li yo. Konfime total semès la ak biwo Extended Day a."
     },
     {
       "text": "No staff-to-child ratio or group size is published for YCC or After School care, and no hour-by-hour schedule is given for the grades 1–8 afternoon beyond “homework space.”",
@@ -6295,12 +6365,12 @@
       "t": "Yon sèl pwogram K–8 ki kouvri tout jounen travay la — 7:30 a.m. rive 6:00 p.m. — ak tarif ki byen pibliye, ki gen pri klè, ansanm ak yon apremidi matènèl ki vrèman estriktire."
     },
     {
-      "text": "The open questions are capacity (the year is already “full”), the missing enrichment list, and the unpublished registration fee and sibling discount — exactly what a visit answers.",
-      "of": "018f2ce1",
+      "text": "The open questions are capacity (the year is already “full”) and the unpublished registration fee and sibling discount — exactly what a visit answers.",
+      "of": "431c8ae1",
       "at": [
         "carmel-christian:verdict.subhead"
       ],
-      "t": "Kesyon ki rete louvri yo se kapasite (ane a deja “full”), lis anrichisman ki manke a, ak frè enskripsyon ak rabè frè/sè ki pa pibliye yo — egzakteman sa yon vizit reponn."
+      "t": "Kesyon ki rete louvri yo se kapasite (ane a deja “full”) ak frè enskripsyon ak rabè frè/sè ki pa pibliye yo — egzakteman sa yon vizit reponn."
     },
     {
       "text": "**Whole-work-day coverage in one program** — before care from 7:30 a.m. and After School to 6:00 p.m., spanning kindergarten through grade 8 without a division gap.",
@@ -6359,12 +6429,12 @@
       "t": "**Ane 2026-2027 la deja make kòm full.** Yon fanmi ki aplike kounye a ka jwenn yon lis datant olye yon enskripsyon louvri."
     },
     {
-      "text": "**The enrichment and music-lesson list is not published** for 2026-27 — promised “August 2026,” so families cannot yet see what classes or instruments are offered, on what days, or at what cost.",
-      "of": "21f743d0",
+      "text": "**Music semester totals need checking** — the school’s 2026–27 music price sheet prints last year’s semester dates, and two of its yearly totals do not match its lesson counts.",
+      "of": "59c5e30f",
       "at": [
         "carmel-christian:verdict.watchouts[1]"
       ],
-      "t": "**Lis anrichisman ak leson mizik la pa pibliye** pou 2026-27 — pwomèt “August 2026,” kidonk fanmi yo poko ka wè ki klas oswa enstriman yo ofri, ki jou, oswa a ki pri."
+      "t": "**Total semès mizik yo bezwen verifye** — fèy pri mizik 2026–27 lekòl la enprime dat semès ane pase yo, epi de nan total anyèl li yo pa koresponn ak kantite leson li yo."
     },
     {
       "text": "**No registration fee or sibling discount is published**, so the true cost for a multi-child family cannot be computed from the handbook alone.",
@@ -6415,12 +6485,12 @@
       "t": "Èske pwogram 2026-2027 la vrèman plen, epi èske gen yon lis datant? Ki kote nou ye sou li, epi kilè plas yo abitye louvri?"
     },
     {
-      "text": "When will the 2026-27 enrichment and music-lesson list be posted, and what classes and instruments are planned?",
-      "of": "64d73bbf",
+      "text": "Which enrichment classes are planned for fall 2027, and is there a waitlist for music lessons?",
+      "of": "b9964991",
       "at": [
         "carmel-christian:verdict.checklist[1]"
       ],
-      "t": "Kilè lis anrichisman ak leson mizik 2026-27 la ap afiche, epi ki klas ak enstriman yo planifye?"
+      "t": "Ki klas anrichisman yo planifye pou otòn 2027, epi èske gen yon lis datant pou leson mizik?"
     },
     {
       "text": "Is there a registration fee for Extended Day, and is it per child or per family?",

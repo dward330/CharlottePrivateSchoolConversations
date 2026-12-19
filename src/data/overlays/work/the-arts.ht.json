@@ -313,7 +313,7 @@
         "charlotte-latin:theatre.season[0].season",
         "charlotte-country-day:theatre.season[0].season",
         "cannon:theatre.season[0].season",
-        "carmel-christian:theatre.season[0].season"
+        "carmel-christian:theatre.season[1].season"
       ],
       "t": "Otòn"
     },
@@ -344,7 +344,7 @@
         "charlotte-christian:visual.exhibits[0].when",
         "charlotte-country-day:theatre.season[2].season",
         "covenant-day:visual.exhibits[1].when",
-        "carmel-christian:theatre.season[1].season",
+        "carmel-christian:theatre.season[2].season",
         "gaston-day:theatre.season[1].season"
       ],
       "t": "Prentan"
@@ -6807,12 +6807,12 @@
       "t": "Visual Arts · Digital Photography · Yearbook"
     },
     {
-      "text": "On the arts page but not in the 2026–27 course guide: Choir, Technical Theater and Design, Creative Writing and Journalism",
-      "of": "031ea7a1",
+      "text": "On the arts page but not in the 2027–28 course guide: Choir, Technical Theater and Design, Creative Writing and Journalism",
+      "of": "b9a7eb6d",
       "at": [
         "carmel-christian:ladder.divisions[2].items[3]"
       ],
-      "t": "Sou paj atizay la men pa nan gid kou 2026–27 la: Choir, Technical Theater and Design, Creative Writing ak Journalism"
+      "t": "Sou paj atizay la men pa nan gid kou 2027–28 la: Choir, Technical Theater and Design, Creative Writing ak Journalism"
     },
     {
       "text": "Christians in Theatre Arts (CITA)",
@@ -6847,6 +6847,22 @@
       "t": "Pwogram Middle School la liste yon Spring Play Competition (sikwi yon-akt NCTC la), yon Shakespeare Play Festival, yon evènman Honor Band ak yon Art Festival anyèl kòm evènman rekiran."
     },
     {
+      "text": "Regional festivals",
+      "of": "e1c1e8e1",
+      "at": [
+        "carmel-christian:ladder.enrichment[2].label"
+      ],
+      "t": "Festival rejyonal"
+    },
+    {
+      "text": "Middle and high school students compete at the ACSI Regional Arts Festival. At the 2026 Southeast Regional Fine Arts Festival, the school earned 1 Best of Show, 11 Platinum, 10 Gold and 1 Silver. Elementary students take part in Youth Art Month.",
+      "of": "f7b6cb12",
+      "at": [
+        "carmel-christian:ladder.enrichment[2].text"
+      ],
+      "t": "Elèv middle school ak lekòl segondè yo konpetisyone nan ACSI Regional Arts Festival. Nan Southeast Regional Fine Arts Festival 2026 la, lekòl la te genyen 1 Best of Show, 11 Platinum, 10 Gold ak 1 Silver. Elèv elemantè yo patisipe nan Youth Art Month."
+    },
+    {
       "text": "A K–12 production season topped by a 2026 Blumey Best Actress win — a student in \"Footloose\" — that advanced to the national Jimmy Awards.",
       "of": "269411f8",
       "at": [
@@ -6855,12 +6871,12 @@
       "t": "Yon sezon pwodiksyon K–12 mete an tèt pa yon viktwa Blumey Best Actress 2026 — yon elèv nan \"Footloose\" — ki te avanse nan Jimmy Awards nasyonal yo."
     },
     {
-      "text": "The Blumeys are Blumenthal Performing Arts’ regional high-school musical-theater awards. Carmel Christian converted a finalist run into an outright win in 2026 and placed in six categories that year.",
-      "of": "4a635d39",
+      "text": "The Blumeys are Blumenthal Performing Arts’ regional high-school musical-theater awards. Carmel Christian won Best Supporting Actor in 2024 and Best Actress in 2026, and placed in six categories in 2026.",
+      "of": "df8b0ee8",
       "at": [
         "carmel-christian:theatre.subhead"
       ],
-      "t": "Blumeys yo se prim teyat-mizikal lekòl segondè rejyonal Blumenthal Performing Arts yo. Carmel Christian konvèti yon kous finalis nan yon viktwa nèt an 2026 epi li plase nan sis kategori ane sa a."
+      "t": "Blumeys yo se prim teyat-mizikal lekòl segondè rejyonal Blumenthal Performing Arts yo. Carmel Christian te genyen Best Supporting Actor an 2024 ak Best Actress an 2026, epi li plase nan sis kategori an 2026."
     },
     {
       "text": "The season rhythm — a K–12 slate each year",
@@ -6871,10 +6887,34 @@
       "t": "Ritm sezon an — yon seri K–12 chak ane"
     },
     {
+      "text": "Fall camp",
+      "of": "8f02a29d",
+      "at": [
+        "carmel-christian:theatre.season[0].season"
+      ],
+      "t": "Kan otòn"
+    },
+    {
+      "text": "Musical theater camp (5th grade)",
+      "of": "1793b276",
+      "at": [
+        "carmel-christian:theatre.season[0].kind"
+      ],
+      "t": "Kan teyat mizikal (5yèm ane)"
+    },
+    {
+      "text": "2026-27: Spotlight on Stage, a three-week after-school musical-theater camp for 5th graders (Oct 26 – Nov 12, 2026).",
+      "of": "5f8f4188",
+      "at": [
+        "carmel-christian:theatre.season[0].detail"
+      ],
+      "t": "2026-27: Spotlight on Stage, yon kan teyat mizikal apre lekòl twa semèn pou elèv 5yèm ane (26 oktòb – 12 novanm 2026)."
+    },
+    {
       "text": "Musical (junior edition)",
       "of": "0ecd51e5",
       "at": [
-        "carmel-christian:theatre.season[0].kind"
+        "carmel-christian:theatre.season[1].kind"
       ],
       "t": "Mizikal (edisyon jinyò)"
     },
@@ -6882,7 +6922,7 @@
       "text": "2025-26: Disney's High School Musical, Jr. (Nov 14–15, 2025). The fall slot skews to a junior-edition musical drawing across the divisions.",
       "of": "acf38cad",
       "at": [
-        "carmel-christian:theatre.season[0].detail"
+        "carmel-christian:theatre.season[1].detail"
       ],
       "t": "2025-26: Disney's High School Musical, Jr. (14–15 novanm 2025). Plas otòn nan panche vè yon mizikal edisyon-jinyò ki rale atravè divizyon yo."
     },
@@ -6890,17 +6930,41 @@
       "text": "Musical (Upper School)",
       "of": "060b12d4",
       "at": [
-        "carmel-christian:theatre.season[1].kind"
+        "carmel-christian:theatre.season[2].kind"
       ],
       "t": "Mizikal (Upper School)"
     },
     {
-      "text": "2025-26: Footloose — The Musical (Mar 26–28, 2026, \"SOLD OUT!\"), the production that took the 2026 Blumey Best Actress win. 2024-25 ran three shows across divisions: Seussical KIDS (5th grade), Disney's The Lion King Jr. (Middle School) and Oklahoma! (High School).",
-      "of": "8ddd2b42",
+      "text": "2026-27: Finding Neverland (Feb 18–20, 2027). Tickets go on sale about two weeks before opening night. 2025-26: Footloose — The Musical (Mar 26–28, 2026, \"SOLD OUT!\"), the production that took the 2026 Blumey Best Actress win. 2024-25 ran three shows across divisions: Seussical KIDS (5th grade), Disney's The Lion King Jr. (Middle School) and Oklahoma! (High School).",
+      "of": "0302b1bd",
       "at": [
-        "carmel-christian:theatre.season[1].detail"
+        "carmel-christian:theatre.season[2].detail"
       ],
-      "t": "2025-26: Footloose — The Musical (26–28 mas 2026, \"SOLD OUT!\"), pwodiksyon ki te pran viktwa Blumey Best Actress 2026 la. 2024-25 te mache twa spektak atravè divizyon yo: Seussical KIDS (5yèm klas), Disney's The Lion King Jr. (Middle School) ak Oklahoma! (High School)."
+      "t": "2026-27: Finding Neverland (18–20 fevriye 2027). Tikè yo kòmanse vann anviwon de semèn anvan premye swa a. 2025-26: Footloose — The Musical (26–28 mas 2026, \"SOLD OUT!\"), pwodiksyon ki te genyen Blumey Best Actress 2026 la. 2024-25 te gen twa spektak atravè divizyon yo: Seussical KIDS (5yèm ane), Disney's The Lion King Jr. (Middle School) ak Oklahoma! (High School)."
+    },
+    {
+      "text": "Late spring",
+      "of": "aa1b328a",
+      "at": [
+        "carmel-christian:theatre.season[3].season"
+      ],
+      "t": "Fen prentan"
+    },
+    {
+      "text": "Musical (Middle School)",
+      "of": "400b19cb",
+      "at": [
+        "carmel-christian:theatre.season[3].kind"
+      ],
+      "t": "Mizikal (Middle School)"
+    },
+    {
+      "text": "2026-27: Finding Nemo Jr. (Apr 30 – May 1, 2027). Auditions were held in November 2026.",
+      "of": "56ebe191",
+      "at": [
+        "carmel-christian:theatre.season[3].detail"
+      ],
+      "t": "2026-27: Finding Nemo Jr. (30 avril – 1ye me 2027). Odisyon yo te fèt nan mwa novanm 2026."
     },
     {
       "text": "The director and the venue are not published. The arts menu has a \"Main Stage\" label but no room name. The Footloose \"SOLD OUT!\" note suggests a hall with a fixed number of seats, but the hall is not named anywhere.",
@@ -6936,12 +7000,12 @@
       "t": "Senk finalis: Best Actor (kòm Curly McLain) · Best Actress (kòm Laurey Williams) · Best Supporting Actor (kòm Ali Hakim) · Best Supporting Actress (kòm Ado Annie Carnes) · Best Featured Performer (kòm Gertie Cummings)."
     },
     {
-      "text": "Five finalists, no win: Best Actor (as Dmitry) · Best Actress (as Lily) · Best Supporting Actor (as Vlad) · Best Supporting Actress (as Dowager Empress) · Best Featured Performer (as Ballet Lead). Vlad and Ballet Lead were also top-six nominees.",
-      "of": "bf7c3708",
+      "text": "Best Supporting Actor WIN (as Vlad). Plus four more finalists: Best Actor (as Dmitry) · Best Actress (as Lily) · Best Supporting Actress (as Dowager Empress) · Best Featured Performer (as Ballet Lead). Ballet Lead was also a top-six nominee.",
+      "of": "ab3437ff",
       "at": [
         "carmel-christian:theatre.ledger[2].result"
       ],
-      "t": "Senk finalis, pa gen viktwa: Best Actor (kòm Dmitry) · Best Actress (kòm Lily) · Best Supporting Actor (kòm Vlad) · Best Supporting Actress (kòm Dowager Empress) · Best Featured Performer (kòm Ballet Lead). Vlad ak Ballet Lead te gen nominasyon nan pi wo sis yo tou."
+      "t": "VIKTWA Best Supporting Actor (kòm Vlad). Plis kat lòt finalis: Best Actor (kòm Dmitry) · Best Actress (kòm Lily) · Best Supporting Actress (kòm Dowager Empress) · Best Featured Performer (kòm Ballet Lead). Ballet Lead te gen nominasyon nan pi wo sis yo tou."
     },
     {
       "text": "Three finalists: Best Supporting Actor (as George Banks) · Best Supporting Actress (as Winifred Banks) · Best Featured Performer (as Miss Andrew).",
@@ -7000,12 +7064,12 @@
       "t": "Adorasyon Middle School"
     },
     {
-      "text": "The arts page lists a High School Choir; the 2026–27 Course Description Guide does not. Ignite Band is the High School praise team. The band is audition-based: a video submission followed by an in-person round by invitation. No orchestra, a cappella group or Tri-M / music honor society is published.",
-      "of": "ef0f0816",
+      "text": "The arts page lists a High School Choir; the 2027–28 Course Description Guide does not. Ignite Band is the High School praise team. The band is audition-based: a video submission followed by an in-person round by invitation. No orchestra, a cappella group or Tri-M / music honor society is published.",
+      "of": "51f3bc56",
       "at": [
         "carmel-christian:music.boardNote"
       ],
-      "t": "Paj atizay la liste yon High School Choir; Course Description Guide 2026–27 la pa liste l. Ignite Band se ekip louwanj High School la. Gwoup la baze sou odisyon: yon soumisyon videyo swiv pa yon wonn an pèsòn pa envitasyon. Pa gen okenn òkès, gwoup a cappella oswa Tri-M / sosyete onè mizik ki pibliye."
+      "t": "Paj atizay la liste yon High School Choir; Course Description Guide 2027–28 la pa liste l. Ignite Band se ekip louwanj High School la. Gwoup la baze sou odisyon: yon soumisyon videyo swiv pa yon wonn an pèsòn pa envitasyon. Pa gen okenn òkès, gwoup a cappella oswa Tri-M / sosyete onè mizik ki pibliye."
     },
     {
       "text": "The honors ladder — what is published",
@@ -7017,12 +7081,12 @@
       "t": "Nechèl onè a — sa ki pibliye"
     },
     {
-      "text": "choir runs from grade 5 and band from Middle School, with Christmas and Spring Concerts on the Middle School calendar. The arts page carries both through High School. The 2026–27 course guide lists band there, but no choir.",
-      "of": "8fda8037",
+      "text": "choir runs from grade 5 and band from Middle School, with Christmas and Spring Concerts on the Middle School calendar. The arts page carries both through High School. The 2027–28 course guide lists band there, but no choir.",
+      "of": "4514feaf",
       "at": [
         "carmel-christian:music.ladder[0].text"
       ],
-      "t": "choir mache depi klas 5 epi band depi Middle School, ak Konsè Nwèl ak Prentan sou kalandriye Middle School la. Paj atizay la montre tou de rive nan High School. Gid kou 2026–27 la liste band nan nivo sa a, men li pa liste choir."
+      "t": "choir mache depi klas 5 epi band depi Middle School, ak Konsè Nwèl ak Prentan sou kalandriye Middle School la. Paj atizay la montre tou de rive nan High School. Gid kou 2027–28 la liste band nan nivo sa a, men li pa liste choir."
     },
     {
       "text": "Ignite Band (HS Praise Band) holds an audition — a video round followed by an in-person round by invitation.",
@@ -7033,28 +7097,28 @@
       "t": "Ignite Band (HS Praise Band) fè yon odisyon — yon wonn videyo swiv pa yon wonn an pèsòn pa envitasyon."
     },
     {
-      "text": "the Middle School program lists an \"Honor Band\" event; no all-state, adjudication or festival result is published, and a mentioned \"Carowinds Festival of Music\" could not be confirmed.",
-      "of": "74fe56d1",
+      "text": "middle and high school band and choir go to the Carowinds Festival of Music, where the band earned an \"Excellent\" award in 2026. Students also compete at the ACSI Regional Arts Festival, and the middle school band goes to the Honors Band Ovation Invitational.",
+      "of": "20355294",
       "at": [
         "carmel-christian:music.ladder[2].text"
       ],
-      "t": "pwogram Middle School la liste yon evènman \"Honor Band\"; pa gen okenn rezilta all-state, jijman oswa festival ki pibliye, epi yon \"Carowinds Festival of Music\" ki mansyone pa t ka konfime."
+      "t": "band ak choir middle school ak lekòl segondè yo ale nan Carowinds Festival of Music, kote band lan te genyen yon prim \"Excellent\" an 2026. Elèv yo konpetisyone tou nan ACSI Regional Arts Festival, epi band middle school la ale nan Honors Band Ovation Invitational."
     },
     {
-      "text": "No music honor society (e.g. Tri-M) and no per-year selection or superior-rating counts are published. The honors picture beyond the Middle School Honor Band event is not documented.",
-      "of": "e4b12ba7",
+      "text": "No music honor society (e.g. Tri-M) and no all-state selection counts are published.",
+      "of": "03e533f8",
       "at": [
         "carmel-christian:music.ladderNote"
       ],
-      "t": "Pa gen okenn sosyete onè mizik (pa egzanp Tri-M) ak pa gen okenn kont seleksyon oswa nòt siperyè pa ane ki pibliye. Foto onè a depase evènman Honor Band Middle School la pa dokimante."
+      "t": "Pa gen okenn sosyete onè mizik (pa egzanp Tri-M) ak pa gen okenn kont seleksyon all-state ki pibliye."
     },
     {
-      "text": "A studio track that widens in High School to digital photography and yearbook. The arts page also names creative writing and journalism, which the 2026–27 course guide does not list.",
-      "of": "1420e354",
+      "text": "A studio track that widens in High School to digital photography and yearbook. The arts page also names creative writing and journalism, which the 2027–28 course guide does not list.",
+      "of": "13a67f00",
       "at": [
         "carmel-christian:visual.headline"
       ],
-      "t": "Yon pist studio ki elaji nan High School pou rive nan fotografi dijital ak yearbook. Paj atizay la nonmen ekri kreyatif ak jounalis tou, men gid kou 2026–27 la pa liste yo."
+      "t": "Yon pist studio ki elaji nan High School pou rive nan fotografi dijital ak yearbook. Paj atizay la nonmen ekri kreyatif ak jounalis tou, men gid kou 2027–28 la pa liste yo."
     },
     {
       "text": "The arts page names no leveled studio sequence, but the Course Offerings guide does: a path from Art I/II up to AP 2-D Art & Design.",
@@ -7090,21 +7154,21 @@
       "t": "yon kou High School distenk"
     },
     {
-      "text": "publication design",
-      "of": "a4e1d4c5",
+      "text": "publication design; an All-North Carolina award from the NC Scholastic Media Association (2024, 2025) and a Walsworth Gallery of Excellence induction (2026)",
+      "of": "8862fa1e",
       "at": [
         "carmel-christian:visual.media[2].detail"
       ],
-      "t": "design piblikasyon"
+      "t": "design piblikasyon; yon prim All-North Carolina NC Scholastic Media Association (2024, 2025) ak yon antre nan Walsworth Gallery of Excellence (2026)"
     },
     {
-      "text": "on the arts page, not in the 2026–27 course guide",
-      "of": "20c08f46",
+      "text": "on the arts page, not in the 2027–28 course guide",
+      "of": "00e49482",
       "at": [
         "carmel-christian:visual.media[3].detail",
         "carmel-christian:visual.media[4].detail"
       ],
-      "t": "sou paj atizay la, pa nan gid kou 2026–27 la"
+      "t": "sou paj atizay la, pa nan gid kou 2027–28 la"
     },
     {
       "text": "This sequence comes from the Course Offerings guide, not the arts page — the two disagree, and the arts page names no leveled sequence at all. Graphic design as a separate course is not published.",
@@ -7123,20 +7187,20 @@
       "t": "sèl evènman ekspozisyon ki gen non sou kalandriye atizay la"
     },
     {
-      "text": "High School gallery or exhibit events beyond the Middle School Art Festival are not published. No external visual-arts recognition (Scholastic or otherwise) turned up either. The Honors and AP studio courses appear only in the Course Offerings guide; the arts page does not confirm them.",
-      "of": "28d41ad0",
+      "text": "High School gallery or exhibit events beyond the Middle School Art Festival are not published. Students enter the Southeastern Regional Art Festival and the ACSI Regional Arts Festival. No Scholastic Art Awards results are published. The Honors and AP studio courses appear only in the Course Offerings guide; the arts page does not confirm them.",
+      "of": "a0a3c427",
       "at": [
         "carmel-christian:visual.footnote"
       ],
-      "t": "Evènman galri oswa ekspozisyon High School pi lwen pase Art Festival Middle School la pa pibliye. Pa gen okenn rekonesans atizay vizyèl ekstèn (Scholastic oswa lòt) ki parèt nonplis. Kou studio Honors ak AP yo parèt sèlman nan gid Course Offerings la; paj atizay la pa konfime yo."
+      "t": "Evènman galri oswa ekspozisyon High School pi lwen pase Art Festival Middle School la pa pibliye. Elèv yo patisipe nan Southeastern Regional Art Festival ak ACSI Regional Arts Festival. Pa gen okenn rezilta Scholastic Art Awards ki pibliye. Kou studio Honors ak AP yo parèt sèlman nan gid Kou yo Ofri a; paj atizay la pa konfime yo."
     },
     {
-      "text": "A theatre program with a genuine, recently converted Blumey win, sitting on a lean music and visual-arts footprint.",
-      "of": "53d5e56f",
+      "text": "A theatre program with two verified Blumey wins, in 2024 and 2026, alongside 2026 festival awards in music and at a regional fine arts festival.",
+      "of": "78ba1f2e",
       "at": [
         "carmel-christian:verdict.headline"
       ],
-      "t": "Yon pwogram teyat ak yon vrè viktwa Blumey ki fèk konvèti, ki chita sou yon anpreyent mizik ak atizay vizyèl ki mens."
+      "t": "Yon pwogram teyat ak de viktwa Blumey ki verifye, an 2024 ak 2026, ansanm ak prim festival 2026 nan mizik ak nan yon festival atizay rejyonal."
     },
     {
       "text": "The 2026 Best Actress win and its Jimmy Awards advancement are the real, verified headline; the open questions are about the undocumented venue, director and honors circuits.",
@@ -7171,12 +7235,12 @@
       "t": "Dosye ki antoure viktwa a"
     },
     {
-      "text": "the 2026 \"Footloose\" run placed in six categories (actress, actor, both supporting, featured performer and choreography). \"Oklahoma!\" had five finalists in 2025. \"Anastasia\" had five in 2024, two of them top-six nominees. \"Mary Poppins\" had three in 2023.",
-      "of": "7a9c6fca",
+      "text": "the 2026 \"Footloose\" run placed in six categories (actress, actor, both supporting, featured performer and choreography). \"Oklahoma!\" had five finalists in 2025. \"Anastasia\" won Best Supporting Actor in 2024 and had four more finalists. \"Mary Poppins\" had three in 2023.",
+      "of": "97c81994",
       "at": [
         "carmel-christian:verdict.holdsUp[1].text"
       ],
-      "t": "kous \"Footloose\" 2026 la plase nan sis kategori (aktris, aktè, tou de sipò, featured performer ak koreyografi). \"Oklahoma!\" te gen senk finalis an 2025. \"Anastasia\" te gen senk an 2024, de ladan yo ak nominasyon nan pi wo sis yo. \"Mary Poppins\" te gen twa an 2023."
+      "t": "kous \"Footloose\" 2026 la plase nan sis kategori (aktris, aktè, tou de sipò, featured performer ak koreyografi). \"Oklahoma!\" te gen senk finalis an 2025. \"Anastasia\" te genyen Best Supporting Actor an 2024 epi li te gen kat lòt finalis. \"Mary Poppins\" te gen twa an 2023."
     },
     {
       "text": "A studio path that reaches AP",
@@ -7204,12 +7268,12 @@
       "t": "Yon sikwi teyat ki baze sou lafwa"
     },
     {
-      "text": "Middle School students attend the Christians in Theatre Arts (CITA) Conference and enter the NCTC Spring Play Competition — an early on-ramp to competitive and community theatre.",
-      "of": "a0a6cf22",
+      "text": "Middle School students attend the Christians in Theatre Arts (CITA) Conference and enter the NCTC Spring Play Competition — an early on-ramp to competitive and community theatre. At the NCTC High School Play Festival, the high school’s production of “The Amazing Lemonade Girl” won awards for student direction and ensemble acting. The school gives no year.",
+      "of": "c95e5433",
       "at": [
         "carmel-christian:verdict.holdsUp[3].text"
       ],
-      "t": "Elèv Middle School yo asiste Konferans Christians in Theatre Arts (CITA) a epi yo antre nan NCTC Spring Play Competition — yon premye antre nan teyat konpetitif ak kominotè."
+      "t": "Elèv Middle School yo asiste Konferans Christians in Theatre Arts (CITA) a epi yo antre nan NCTC Spring Play Competition — yon premye antre nan teyat konpetitif ak kominotè. Nan NCTC High School Play Festival, pwodiksyon lekòl segondè a, “The Amazing Lemonade Girl”, te genyen prim pou direksyon elèv ak jwe an ansanm. Lekòl la pa bay okenn ane."
     },
     {
       "text": "Where do productions like \"Footloose\" actually stage — what is the venue, and how many seats? The site names a \"Main Stage\" but no room.",

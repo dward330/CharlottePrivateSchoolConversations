@@ -313,7 +313,7 @@
         "charlotte-latin:theatre.season[0].season",
         "charlotte-country-day:theatre.season[0].season",
         "cannon:theatre.season[0].season",
-        "carmel-christian:theatre.season[0].season"
+        "carmel-christian:theatre.season[1].season"
       ],
       "t": "Otoño"
     },
@@ -344,7 +344,7 @@
         "charlotte-christian:visual.exhibits[0].when",
         "charlotte-country-day:theatre.season[2].season",
         "covenant-day:visual.exhibits[1].when",
-        "carmel-christian:theatre.season[1].season",
+        "carmel-christian:theatre.season[2].season",
         "gaston-day:theatre.season[1].season"
       ],
       "t": "Primavera"
@@ -6807,12 +6807,12 @@
       "t": "Visual Arts · Digital Photography · Yearbook"
     },
     {
-      "text": "On the arts page but not in the 2026–27 course guide: Choir, Technical Theater and Design, Creative Writing and Journalism",
-      "of": "031ea7a1",
+      "text": "On the arts page but not in the 2027–28 course guide: Choir, Technical Theater and Design, Creative Writing and Journalism",
+      "of": "b9a7eb6d",
       "at": [
         "carmel-christian:ladder.divisions[2].items[3]"
       ],
-      "t": "En la página de artes pero no en la guía de cursos 2026–27: Choir, Technical Theater and Design, Creative Writing y Journalism"
+      "t": "En la página de artes pero no en la guía de cursos 2027–28: Choir, Technical Theater and Design, Creative Writing y Journalism"
     },
     {
       "text": "Christians in Theatre Arts (CITA)",
@@ -6847,6 +6847,22 @@
       "t": "El programa de Middle School incluye una Spring Play Competition (el circuito de un acto de la NCTC), un Shakespeare Play Festival, un evento de Honor Band y un Art Festival anual como eventos recurrentes."
     },
     {
+      "text": "Regional festivals",
+      "of": "e1c1e8e1",
+      "at": [
+        "carmel-christian:ladder.enrichment[2].label"
+      ],
+      "t": "Festivales regionales"
+    },
+    {
+      "text": "Middle and high school students compete at the ACSI Regional Arts Festival. At the 2026 Southeast Regional Fine Arts Festival, the school earned 1 Best of Show, 11 Platinum, 10 Gold and 1 Silver. Elementary students take part in Youth Art Month.",
+      "of": "f7b6cb12",
+      "at": [
+        "carmel-christian:ladder.enrichment[2].text"
+      ],
+      "t": "Los estudiantes de middle y high school compiten en el ACSI Regional Arts Festival. En el Southeast Regional Fine Arts Festival de 2026, la escuela obtuvo 1 Best of Show, 11 Platinum, 10 Gold y 1 Silver. Los estudiantes de primaria participan en el Youth Art Month."
+    },
+    {
       "text": "A K–12 production season topped by a 2026 Blumey Best Actress win — a student in \"Footloose\" — that advanced to the national Jimmy Awards.",
       "of": "269411f8",
       "at": [
@@ -6855,12 +6871,12 @@
       "t": "Una temporada de producciones K–12 coronada por una victoria de Blumey Best Actress de 2026 — una estudiante en \"Footloose\" — que avanzó a los Jimmy Awards nacionales."
     },
     {
-      "text": "The Blumeys are Blumenthal Performing Arts’ regional high-school musical-theater awards. Carmel Christian converted a finalist run into an outright win in 2026 and placed in six categories that year.",
-      "of": "4a635d39",
+      "text": "The Blumeys are Blumenthal Performing Arts’ regional high-school musical-theater awards. Carmel Christian won Best Supporting Actor in 2024 and Best Actress in 2026, and placed in six categories in 2026.",
+      "of": "df8b0ee8",
       "at": [
         "carmel-christian:theatre.subhead"
       ],
-      "t": "Los Blumeys son los premios regionales de teatro musical de secundaria de Blumenthal Performing Arts. Carmel Christian convirtió una racha de finalista en una victoria absoluta en 2026 y se clasificó en seis categorías ese año."
+      "t": "Los Blumeys son los premios regionales de teatro musical de secundaria de Blumenthal Performing Arts. Carmel Christian ganó Best Supporting Actor en 2024 y Best Actress en 2026, y se clasificó en seis categorías en 2026."
     },
     {
       "text": "The season rhythm — a K–12 slate each year",
@@ -6871,10 +6887,34 @@
       "t": "El ritmo de la temporada — una gama K–12 cada año"
     },
     {
+      "text": "Fall camp",
+      "of": "8f02a29d",
+      "at": [
+        "carmel-christian:theatre.season[0].season"
+      ],
+      "t": "Campamento de otoño"
+    },
+    {
+      "text": "Musical theater camp (5th grade)",
+      "of": "1793b276",
+      "at": [
+        "carmel-christian:theatre.season[0].kind"
+      ],
+      "t": "Campamento de teatro musical (5.º grado)"
+    },
+    {
+      "text": "2026-27: Spotlight on Stage, a three-week after-school musical-theater camp for 5th graders (Oct 26 – Nov 12, 2026).",
+      "of": "5f8f4188",
+      "at": [
+        "carmel-christian:theatre.season[0].detail"
+      ],
+      "t": "2026-27: Spotlight on Stage, un campamento de teatro musical de tres semanas después de clases para alumnos de 5.º grado (26 de oct – 12 de nov de 2026)."
+    },
+    {
       "text": "Musical (junior edition)",
       "of": "0ecd51e5",
       "at": [
-        "carmel-christian:theatre.season[0].kind"
+        "carmel-christian:theatre.season[1].kind"
       ],
       "t": "Musical (edición junior)"
     },
@@ -6882,7 +6922,7 @@
       "text": "2025-26: Disney's High School Musical, Jr. (Nov 14–15, 2025). The fall slot skews to a junior-edition musical drawing across the divisions.",
       "of": "acf38cad",
       "at": [
-        "carmel-christian:theatre.season[0].detail"
+        "carmel-christian:theatre.season[1].detail"
       ],
       "t": "2025-26: Disney's High School Musical, Jr. (14–15 de nov de 2025). El espacio de otoño se inclina hacia un musical de edición junior que abarca las divisiones."
     },
@@ -6890,17 +6930,41 @@
       "text": "Musical (Upper School)",
       "of": "060b12d4",
       "at": [
-        "carmel-christian:theatre.season[1].kind"
+        "carmel-christian:theatre.season[2].kind"
       ],
       "t": "Musical (Upper School)"
     },
     {
-      "text": "2025-26: Footloose — The Musical (Mar 26–28, 2026, \"SOLD OUT!\"), the production that took the 2026 Blumey Best Actress win. 2024-25 ran three shows across divisions: Seussical KIDS (5th grade), Disney's The Lion King Jr. (Middle School) and Oklahoma! (High School).",
-      "of": "8ddd2b42",
+      "text": "2026-27: Finding Neverland (Feb 18–20, 2027). Tickets go on sale about two weeks before opening night. 2025-26: Footloose — The Musical (Mar 26–28, 2026, \"SOLD OUT!\"), the production that took the 2026 Blumey Best Actress win. 2024-25 ran three shows across divisions: Seussical KIDS (5th grade), Disney's The Lion King Jr. (Middle School) and Oklahoma! (High School).",
+      "of": "0302b1bd",
       "at": [
-        "carmel-christian:theatre.season[1].detail"
+        "carmel-christian:theatre.season[2].detail"
       ],
-      "t": "2025-26: Footloose — The Musical (26–28 de marzo de 2026, \"SOLD OUT!\"), la producción que se llevó la victoria de Blumey Best Actress de 2026. 2024-25 tuvo tres funciones a través de las divisiones: Seussical KIDS (5.º grado), Disney's The Lion King Jr. (Middle School) y Oklahoma! (High School)."
+      "t": "2026-27: Finding Neverland (18–20 de feb de 2027). Las entradas salen a la venta unas dos semanas antes del estreno. 2025-26: Footloose — The Musical (26–28 de mar de 2026, \"SOLD OUT!\"), la producción que ganó el Blumey a Best Actress de 2026. En 2024-25 hubo tres montajes entre las divisiones: Seussical KIDS (5.º grado), Disney's The Lion King Jr. (Middle School) y Oklahoma! (High School)."
+    },
+    {
+      "text": "Late spring",
+      "of": "aa1b328a",
+      "at": [
+        "carmel-christian:theatre.season[3].season"
+      ],
+      "t": "Final de la primavera"
+    },
+    {
+      "text": "Musical (Middle School)",
+      "of": "400b19cb",
+      "at": [
+        "carmel-christian:theatre.season[3].kind"
+      ],
+      "t": "Musical (Middle School)"
+    },
+    {
+      "text": "2026-27: Finding Nemo Jr. (Apr 30 – May 1, 2027). Auditions were held in November 2026.",
+      "of": "56ebe191",
+      "at": [
+        "carmel-christian:theatre.season[3].detail"
+      ],
+      "t": "2026-27: Finding Nemo Jr. (30 de abr – 1 de may de 2027). Las audiciones se celebraron en noviembre de 2026."
     },
     {
       "text": "The director and the venue are not published. The arts menu has a \"Main Stage\" label but no room name. The Footloose \"SOLD OUT!\" note suggests a hall with a fixed number of seats, but the hall is not named anywhere.",
@@ -6936,12 +7000,12 @@
       "t": "Cinco finalistas: Best Actor (como Curly McLain) · Best Actress (como Laurey Williams) · Best Supporting Actor (como Ali Hakim) · Best Supporting Actress (como Ado Annie Carnes) · Best Featured Performer (como Gertie Cummings)."
     },
     {
-      "text": "Five finalists, no win: Best Actor (as Dmitry) · Best Actress (as Lily) · Best Supporting Actor (as Vlad) · Best Supporting Actress (as Dowager Empress) · Best Featured Performer (as Ballet Lead). Vlad and Ballet Lead were also top-six nominees.",
-      "of": "bf7c3708",
+      "text": "Best Supporting Actor WIN (as Vlad). Plus four more finalists: Best Actor (as Dmitry) · Best Actress (as Lily) · Best Supporting Actress (as Dowager Empress) · Best Featured Performer (as Ballet Lead). Ballet Lead was also a top-six nominee.",
+      "of": "ab3437ff",
       "at": [
         "carmel-christian:theatre.ledger[2].result"
       ],
-      "t": "Cinco finalistas, sin victoria: Best Actor (como Dmitry) · Best Actress (como Lily) · Best Supporting Actor (como Vlad) · Best Supporting Actress (como Dowager Empress) · Best Featured Performer (como Ballet Lead). Vlad y Ballet Lead también recibieron nominaciones entre las seis primeras."
+      "t": "VICTORIA en Best Supporting Actor (como Vlad). Además, cuatro finalistas más: Best Actor (como Dmitry) · Best Actress (como Lily) · Best Supporting Actress (como Dowager Empress) · Best Featured Performer (como Ballet Lead). Ballet Lead también recibió una nominación entre las seis primeras."
     },
     {
       "text": "Three finalists: Best Supporting Actor (as George Banks) · Best Supporting Actress (as Winifred Banks) · Best Featured Performer (as Miss Andrew).",
@@ -7000,12 +7064,12 @@
       "t": "Adoración de Middle School"
     },
     {
-      "text": "The arts page lists a High School Choir; the 2026–27 Course Description Guide does not. Ignite Band is the High School praise team. The band is audition-based: a video submission followed by an in-person round by invitation. No orchestra, a cappella group or Tri-M / music honor society is published.",
-      "of": "ef0f0816",
+      "text": "The arts page lists a High School Choir; the 2027–28 Course Description Guide does not. Ignite Band is the High School praise team. The band is audition-based: a video submission followed by an in-person round by invitation. No orchestra, a cappella group or Tri-M / music honor society is published.",
+      "of": "51f3bc56",
       "at": [
         "carmel-christian:music.boardNote"
       ],
-      "t": "La página de artes incluye un High School Choir; la Course Description Guide 2026–27 no. Ignite Band es el equipo de alabanza de High School. La banda es con audición: una entrega de video seguida de una ronda presencial por invitación. No se publica ninguna orquesta, grupo a cappella ni sociedad de honor musical Tri-M."
+      "t": "La página de artes incluye un High School Choir; la Course Description Guide 2027–28 no. Ignite Band es el equipo de alabanza de High School. La banda es con audición: una entrega de video seguida de una ronda presencial por invitación. No se publica ninguna orquesta, grupo a cappella ni sociedad de honor musical Tri-M."
     },
     {
       "text": "The honors ladder — what is published",
@@ -7017,12 +7081,12 @@
       "t": "La escala de honores — lo que se publica"
     },
     {
-      "text": "choir runs from grade 5 and band from Middle School, with Christmas and Spring Concerts on the Middle School calendar. The arts page carries both through High School. The 2026–27 course guide lists band there, but no choir.",
-      "of": "8fda8037",
+      "text": "choir runs from grade 5 and band from Middle School, with Christmas and Spring Concerts on the Middle School calendar. The arts page carries both through High School. The 2027–28 course guide lists band there, but no choir.",
+      "of": "4514feaf",
       "at": [
         "carmel-christian:music.ladder[0].text"
       ],
-      "t": "el coro va desde el grado 5 y la banda desde la Middle School, con conciertos de Navidad y de primavera en el calendario de Middle School. La página de artes mantiene ambos hasta la High School. La guía de cursos 2026–27 incluye allí la banda, pero ningún coro."
+      "t": "el coro va desde el grado 5 y la banda desde la Middle School, con conciertos de Navidad y de primavera en el calendario de Middle School. La página de artes mantiene ambos hasta la High School. La guía de cursos 2027–28 incluye allí la banda, pero ningún coro."
     },
     {
       "text": "Ignite Band (HS Praise Band) holds an audition — a video round followed by an in-person round by invitation.",
@@ -7033,28 +7097,28 @@
       "t": "Ignite Band (HS Praise Band) realiza una audición — una ronda de video seguida de una ronda presencial por invitación."
     },
     {
-      "text": "the Middle School program lists an \"Honor Band\" event; no all-state, adjudication or festival result is published, and a mentioned \"Carowinds Festival of Music\" could not be confirmed.",
-      "of": "74fe56d1",
+      "text": "middle and high school band and choir go to the Carowinds Festival of Music, where the band earned an \"Excellent\" award in 2026. Students also compete at the ACSI Regional Arts Festival, and the middle school band goes to the Honors Band Ovation Invitational.",
+      "of": "20355294",
       "at": [
         "carmel-christian:music.ladder[2].text"
       ],
-      "t": "el programa de Middle School incluye un evento de \"Honor Band\"; no se publica ningún resultado de all-state, adjudicación ni festival, y un mencionado \"Carowinds Festival of Music\" no se pudo confirmar."
+      "t": "la banda y el coro de middle y high school van al Carowinds Festival of Music, donde la banda obtuvo un reconocimiento \"Excellent\" en 2026. Los estudiantes también compiten en el ACSI Regional Arts Festival, y la banda de middle school va al Honors Band Ovation Invitational."
     },
     {
-      "text": "No music honor society (e.g. Tri-M) and no per-year selection or superior-rating counts are published. The honors picture beyond the Middle School Honor Band event is not documented.",
-      "of": "e4b12ba7",
+      "text": "No music honor society (e.g. Tri-M) and no all-state selection counts are published.",
+      "of": "03e533f8",
       "at": [
         "carmel-christian:music.ladderNote"
       ],
-      "t": "No se publica ninguna sociedad de honor musical (p. ej. Tri-M) ni conteos de selección por año o de calificaciones superiores. El panorama de honores más allá del evento de Honor Band de Middle School no está documentado."
+      "t": "No se publica ninguna sociedad de honor musical (p. ej. Tri-M) ni conteos de selecciones all-state."
     },
     {
-      "text": "A studio track that widens in High School to digital photography and yearbook. The arts page also names creative writing and journalism, which the 2026–27 course guide does not list.",
-      "of": "1420e354",
+      "text": "A studio track that widens in High School to digital photography and yearbook. The arts page also names creative writing and journalism, which the 2027–28 course guide does not list.",
+      "of": "13a67f00",
       "at": [
         "carmel-christian:visual.headline"
       ],
-      "t": "Una vía de estudio que se amplía en la High School a fotografía digital y anuario. La página de artes también nombra escritura creativa y periodismo, que la guía de cursos 2026–27 no incluye."
+      "t": "Una vía de estudio que se amplía en la High School a fotografía digital y anuario. La página de artes también nombra escritura creativa y periodismo, que la guía de cursos 2027–28 no incluye."
     },
     {
       "text": "The arts page names no leveled studio sequence, but the Course Offerings guide does: a path from Art I/II up to AP 2-D Art & Design.",
@@ -7090,21 +7154,21 @@
       "t": "un curso discreto de High School"
     },
     {
-      "text": "publication design",
-      "of": "a4e1d4c5",
+      "text": "publication design; an All-North Carolina award from the NC Scholastic Media Association (2024, 2025) and a Walsworth Gallery of Excellence induction (2026)",
+      "of": "8862fa1e",
       "at": [
         "carmel-christian:visual.media[2].detail"
       ],
-      "t": "diseño de publicaciones"
+      "t": "diseño de publicaciones; un premio All-North Carolina de la NC Scholastic Media Association (2024, 2025) y una inclusión en la Walsworth Gallery of Excellence (2026)"
     },
     {
-      "text": "on the arts page, not in the 2026–27 course guide",
-      "of": "20c08f46",
+      "text": "on the arts page, not in the 2027–28 course guide",
+      "of": "00e49482",
       "at": [
         "carmel-christian:visual.media[3].detail",
         "carmel-christian:visual.media[4].detail"
       ],
-      "t": "en la página de artes, no en la guía de cursos 2026–27"
+      "t": "en la página de artes, no en la guía de cursos 2027–28"
     },
     {
       "text": "This sequence comes from the Course Offerings guide, not the arts page — the two disagree, and the arts page names no leveled sequence at all. Graphic design as a separate course is not published.",
@@ -7123,20 +7187,20 @@
       "t": "el único evento de exhibición nombrado en el calendario de artes"
     },
     {
-      "text": "High School gallery or exhibit events beyond the Middle School Art Festival are not published. No external visual-arts recognition (Scholastic or otherwise) turned up either. The Honors and AP studio courses appear only in the Course Offerings guide; the arts page does not confirm them.",
-      "of": "28d41ad0",
+      "text": "High School gallery or exhibit events beyond the Middle School Art Festival are not published. Students enter the Southeastern Regional Art Festival and the ACSI Regional Arts Festival. No Scholastic Art Awards results are published. The Honors and AP studio courses appear only in the Course Offerings guide; the arts page does not confirm them.",
+      "of": "a0a3c427",
       "at": [
         "carmel-christian:visual.footnote"
       ],
-      "t": "Los eventos de galería o exhibición de High School más allá del Art Festival de Middle School no se publican. Tampoco surgió ningún reconocimiento externo de artes visuales (Scholastic u otro). Los cursos Honors y AP de estudio aparecen solo en la guía de Course Offerings; la página de artes no los confirma."
+      "t": "Los eventos de galería o exhibición de High School más allá del Art Festival de Middle School no se publican. Los estudiantes participan en el Southeastern Regional Art Festival y en el ACSI Regional Arts Festival. No se publican resultados de los Scholastic Art Awards. Los cursos Honors y AP de estudio aparecen solo en la guía de Oferta académica; la página de artes no los confirma."
     },
     {
-      "text": "A theatre program with a genuine, recently converted Blumey win, sitting on a lean music and visual-arts footprint.",
-      "of": "53d5e56f",
+      "text": "A theatre program with two verified Blumey wins, in 2024 and 2026, alongside 2026 festival awards in music and at a regional fine arts festival.",
+      "of": "78ba1f2e",
       "at": [
         "carmel-christian:verdict.headline"
       ],
-      "t": "Un programa de teatro con una victoria de Blumey genuina y recientemente convertida, apoyado sobre una huella modesta de música y artes visuales."
+      "t": "Un programa de teatro con dos victorias verificadas en los Blumey, en 2024 y 2026, junto con premios de 2026 en festivales de música y en un festival regional de bellas artes."
     },
     {
       "text": "The 2026 Best Actress win and its Jimmy Awards advancement are the real, verified headline; the open questions are about the undocumented venue, director and honors circuits.",
@@ -7171,12 +7235,12 @@
       "t": "El historial en torno a la victoria"
     },
     {
-      "text": "the 2026 \"Footloose\" run placed in six categories (actress, actor, both supporting, featured performer and choreography). \"Oklahoma!\" had five finalists in 2025. \"Anastasia\" had five in 2024, two of them top-six nominees. \"Mary Poppins\" had three in 2023.",
-      "of": "7a9c6fca",
+      "text": "the 2026 \"Footloose\" run placed in six categories (actress, actor, both supporting, featured performer and choreography). \"Oklahoma!\" had five finalists in 2025. \"Anastasia\" won Best Supporting Actor in 2024 and had four more finalists. \"Mary Poppins\" had three in 2023.",
+      "of": "97c81994",
       "at": [
         "carmel-christian:verdict.holdsUp[1].text"
       ],
-      "t": "la campaña de \"Footloose\" de 2026 se clasificó en seis categorías (actriz, actor, ambos de reparto, featured performer y coreografía). \"Oklahoma!\" tuvo cinco finalistas en 2025. \"Anastasia\" tuvo cinco en 2024, dos de ellos nominados entre los seis primeros. \"Mary Poppins\" tuvo tres en 2023."
+      "t": "la campaña de \"Footloose\" de 2026 se clasificó en seis categorías (actriz, actor, ambos de reparto, featured performer y coreografía). \"Oklahoma!\" tuvo cinco finalistas en 2025. \"Anastasia\" ganó Best Supporting Actor en 2024 y tuvo cuatro finalistas más. \"Mary Poppins\" tuvo tres en 2023."
     },
     {
       "text": "A studio path that reaches AP",
@@ -7204,12 +7268,12 @@
       "t": "Un circuito de teatro de base religiosa"
     },
     {
-      "text": "Middle School students attend the Christians in Theatre Arts (CITA) Conference and enter the NCTC Spring Play Competition — an early on-ramp to competitive and community theatre.",
-      "of": "a0a6cf22",
+      "text": "Middle School students attend the Christians in Theatre Arts (CITA) Conference and enter the NCTC Spring Play Competition — an early on-ramp to competitive and community theatre. At the NCTC High School Play Festival, the high school’s production of “The Amazing Lemonade Girl” won awards for student direction and ensemble acting. The school gives no year.",
+      "of": "c95e5433",
       "at": [
         "carmel-christian:verdict.holdsUp[3].text"
       ],
-      "t": "Los estudiantes de Middle School asisten a la Christians in Theatre Arts (CITA) Conference y participan en la NCTC Spring Play Competition — una vía temprana de acceso al teatro competitivo y comunitario."
+      "t": "Los estudiantes de Middle School asisten a la Christians in Theatre Arts (CITA) Conference y participan en la NCTC Spring Play Competition — una vía temprana de acceso al teatro competitivo y comunitario. En el NCTC High School Play Festival, la producción de high school de “The Amazing Lemonade Girl” ganó premios de dirección estudiantil y actuación de conjunto. La escuela no indica el año."
     },
     {
       "text": "Where do productions like \"Footloose\" actually stage — what is the venue, and how many seats? The site names a \"Main Stage\" but no room.",
