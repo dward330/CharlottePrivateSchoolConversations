@@ -489,5 +489,9 @@ needed re-verifying.
   proves the check now reads the guide rather than the `_compare/` record.
 - **International** is one sentence in the Grades 6–12 apply step and its checklist row.
   **`watchOuts` is `[]`** in every band, annotated in the header. Both are the plan's defaults.
+- **Records are the same in every band** (review finding 2). Step 3 split them: a birth
+  certificate for K, "the first quarter of 2026-2027" for grades 1–12. But the school
+  publishes one requirement list for every applicant, and it limits neither item by grade.
+  So every band's records step names both, and the cross-band Records row is one `all` cell.
 - **Records checklist rows** are due "With the file". The Feb 2 / Mar 2 dates are the
   cutoffs for the first round of decisions, not records deadlines (review finding 3).
