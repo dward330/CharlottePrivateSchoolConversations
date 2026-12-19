@@ -464,6 +464,21 @@ against itself. It never edits app code, never touches the relay Worker and neve
 
 See [`.claude/skills/site-recheck/SKILL.md`](.claude/skills/site-recheck/SKILL.md).
 
+### Refreshing a school's admissions — `/admissions-refresh`
+
+`/admissions-refresh <school>` checks one school's Admissions data against its own live
+admissions pages in Claude in Chrome: the entry cycle, deadlines, steps, testing, fees,
+visits, aid timing, contacts and the school's nineteen `adm-*` Compare cells. `--all` is a
+light fall sweep of every school's cycle and deadline dates that names which schools need a
+full run. A school with no guide in `src/data/admissionsPrograms/` gets **build mode**
+instead: a go / no-go against the thinnest shipped guide, then a build plan. **A new entry
+cycle is always put to the user**, because `check:admrows` ties the guide, its Compare cells
+and `ADMISSIONS_COMPARE_CYCLE` together, so one school cannot roll without its cells. A
+Compare-only school is refreshed in its `_compare/` record, never a new
+`source-material/admissions/<slug>/` folder (that would create the section). It writes only
+source-material and the plan, and never deploys. See
+[`.claude/skills/admissions-refresh/SKILL.md`](.claude/skills/admissions-refresh/SKILL.md).
+
 ## Student-name standard (required)
 
 **⛔ Never expose the name of a student who is not an athlete (HARD rule, user 2026-11-22:
