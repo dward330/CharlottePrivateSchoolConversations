@@ -122,6 +122,12 @@ async function main() {
   try {
     const page = await browser.newPage()
 
+    // NEW flags (plan newflags) are date-driven and decided in the browser.
+    // A static file must never carry one: a page served months after this
+    // build, or a crawler snippet, would show a stale NEW. src/lib/newContent.ts
+    // returns false for every lookup while this global is set.
+    await page.addInitScript(() => { window.__cscHideNewFlags = true })
+
     // Third-party video embeds are blocked for the snapshot. The prerenderer
     // captures the app's OWN markup — a lazily-loaded <iframe> to YouTube or
     // Vimeo contributes nothing to it, and the crawler that reads these files

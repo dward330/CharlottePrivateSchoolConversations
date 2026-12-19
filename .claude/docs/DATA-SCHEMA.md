@@ -2321,6 +2321,58 @@ Sites: Niche, GreatSchools, SchoolDigger. Today: 39 links across 13 schools, 13 
   not change the label; a SchoolDigger page with no reviews says "parents" (user,
   2026-11-25). `check:reviewlinks` fails on a link with no audience or an unrecorded one.
 
+### New-content flags
+
+`src/data/newContent.ts` · `NEW_CONTENT` · lookups in `src/lib/newContent.ts` · rendered by `src/components/NewFlag.tsx`
+
+A NEW flag marks what was added recently in four places: a research area on a school
+page (a tab on its header chip and a tag in the side contents list), a card inside an
+area, a school card on the home page ("New school") and a cell in the home page's
+"What you can compare" grid. Every card of a new area is flagged with it (user,
+2026-12-19). Each flag shows for 30 days from its entry's `addedOn`, the UTC
+date of the merge commit on `main` (day 1), and disappears in the visitor's browser
+from 00:00 UTC on day 31 with no redeploy. The pre-render and the design capture
+suppress every flag, so no static page or design file carries one.
+
+Entries today: 30. `npm run check:newcontent` (in the build) fails on a bad
+date, an unknown school, an area the school does not hold, a card key that is not
+that area's, a Compare cell that does not exist, or a duplicate; it lists expired
+entries as safe to delete and suggests school, area and Compare-cell entries for
+additions that have none (never a card entry: add those by hand).
+
+| Kind | School | Area | Card | addedOn |
+|---|---|---|---|---|
+| area | `cannon` | `read-reviews` | — | 2026-11-26 |
+| area | `carmel-christian` | `read-reviews` | — | 2026-11-26 |
+| area | `charlotte-catholic` | `read-reviews` | — | 2026-11-26 |
+| area | `charlotte-christian` | `read-reviews` | — | 2026-11-26 |
+| area | `charlotte-country-day` | `read-reviews` | — | 2026-11-26 |
+| area | `charlotte-latin` | `read-reviews` | — | 2026-11-26 |
+| area | `charlotte-prep` | `read-reviews` | — | 2026-11-26 |
+| area | `covenant-day` | `read-reviews` | — | 2026-11-26 |
+| area | `davidson-day` | `read-reviews` | — | 2026-11-26 |
+| area | `gaston-day` | `read-reviews` | — | 2026-11-26 |
+| area | `hickory-grove-christian` | `read-reviews` | — | 2026-11-26 |
+| area | `providence-day` | `read-reviews` | — | 2026-11-26 |
+| area | `trinity-episcopal` | `read-reviews` | — | 2026-11-26 |
+| area | `charlotte-christian` | `faith-spiritual-life` | — | 2026-11-27 |
+| area | `hickory-grove-christian` | `faith-spiritual-life` | — | 2026-11-27 |
+| area | `covenant-day` | `faith-spiritual-life` | — | 2026-11-28 |
+| area | `carmel-christian` | `faith-spiritual-life` | — | 2026-11-29 |
+| area | `charlotte-catholic` | `faith-spiritual-life` | — | 2026-11-30 |
+| area | `trinity-episcopal` | `faith-spiritual-life` | — | 2026-11-30 |
+| compare | — | `faith-spiritual-life` | — | 2026-12-01 |
+| area | `providence-day` | `learning-support` | — | 2026-12-08 |
+| compare | — | `learning-support` | — | 2026-12-08 |
+| area | `charlotte-country-day` | `school-at-a-glance` | — | 2026-12-14 |
+| area | `charlotte-latin` | `school-at-a-glance` | — | 2026-12-15 |
+| area | `providence-day` | `school-at-a-glance` | — | 2026-12-16 |
+| area | `charlotte-christian` | `school-at-a-glance` | — | 2026-12-16 |
+| area | `cannon` | `school-at-a-glance` | — | 2026-12-16 |
+| area | `davidson-day` | `school-at-a-glance` | — | 2026-12-16 |
+| area | `charlotte-catholic` | `school-at-a-glance` | — | 2026-12-17 |
+| area | `carmel-christian` | `admissions` | — | 2026-12-19 |
+
 ## 6. Adding to the schema
 
 What to touch when the data grows. The UX-approval gate in `CLAUDE.md` applies to
@@ -2337,6 +2389,7 @@ everything in the second column that adds a card, section, row, or research area
 | A **structured card** | the topic's root type + `*_CARDS` registry | **yes** — new card |
 | A **school's structured data** | `src/data/<dir>/<slug>.ts` | no — backfilling an existing card |
 | A school's **review links** (Read Reviews) | `REVIEW_LINKS`, `REVIEW_AUDIENCE` (and `SCHOOL_MAPS`) in `src/data/reviewSites.ts`, plus `source-material/read-reviews/<school>/` recording each link and its reviewer roles, checked by name and city (Niche and SchoolDigger in a browser, GreatSchools by fetch) | no — every new school needs them; `npm run check:reviewlinks` |
+| A **school**, a **research area for a school**, a **card** in an area the school already has, or a **Compare cell** — its NEW flag | a `NEW_CONTENT` entry in `src/data/newContent.ts` dated the UTC date of the merge (cards of a new area need none: they are flagged with it) | no — `npm run check:newcontent` suggests missing school, area and Compare-cell entries on every build (never a card entry: add those by hand) |
 | A school's **acceptance list** (College Support) | `outcomes.colleges` (name + cats only); ranks resolve from the master `src/data/collegeRankings.ts` | no — but every ranked college needs a row in the master (see §3, `npm run check:ranks`) |
 
 After any of these, run `npm run schema` to refresh this doc (and `npm run check:metrics`,

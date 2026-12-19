@@ -195,6 +195,8 @@ import { topicLabel, metricLabel, cardTitle } from '../lib/labels.ts'
 import { areaOfCardId, cardLinkId, linkName, openFromHash, showLinkInUrl } from '../lib/cardLink.ts'
 import { isolateFigures, localizeMoneyText } from '../lib/format.ts'
 import { ReadReviews } from '../components/ReadReviews.tsx'
+import { NewFlag } from '../components/NewFlag.tsx'
+import { isAreaNew, isCardNew } from '../lib/newContent.ts'
 import { reviewLinks } from '../data/reviewSites.ts'
 import { pipelineCounts } from '../lib/pipeline.ts'
 
@@ -636,6 +638,11 @@ export function SchoolDetail({ slug }: { slug: string }) {
      table-of-contents chips use it as their href and write it to the URL. */
   const areaLink = (t: { slug: string; name: string }) =>
     linkName(topicLabel(enT, t.slug, t.name))
+  /* NEW flags (plan `newflags`): decided in the browser at render time from
+     src/data/newContent.ts, never baked into the pre-rendered page. `card` is
+     the part after the colon in the card's `data-card`. */
+  const cardNew = (area: string, card: string) => isCardNew(slug, area, card)
+  const nfClass = (area: string, card: string) => (cardNew(area, card) ? ' nf-tabbed' : '')
   useEffect(() => {
     if (!ready) return
     const areas = covered.map((t) => ({ slug: t.slug, link: areaLink(t) }))
@@ -1098,9 +1105,10 @@ export function SchoolDetail({ slug }: { slug: string }) {
           key={g.metric.key}
           id={cardLinkId(areaEn, metricLabel(enT, g.metric.key, g.metric.label, t.slug))}
           data-card={`${t.slug}:${g.metric.key}`}
-          className={`note-card${report || clusters || catalog ? ' note-card-report' : ''}`}
+          className={`note-card${report || clusters || catalog ? ' note-card-report' : ''}${nfClass(t.slug, g.metric.key)}`}
         >
           <summary>
+            {cardNew(t.slug, g.metric.key) && <NewFlag variant="card" />}
             <span className="note-card-head">
               <span className="topic-title">{metricLabel(tr, g.metric.key, g.metric.label, t.slug)}</span>
               <span className="topic-teaser">
@@ -1366,9 +1374,10 @@ export function SchoolDetail({ slug }: { slug: string }) {
                 key={d.title}
                 id={cardLinkId(areaEn, titleEn)}
                 data-card={`course-offerings:${linkName(titleEn)}`}
-                className="note-card note-card-report"
+                className={`note-card note-card-report${nfClass('course-offerings', linkName(titleEn))}`}
               >
                 <summary>
+                  {cardNew('course-offerings', linkName(titleEn)) && <NewFlag variant="card" />}
                   <span className="note-card-head">
                     <span className="course-kicker">{d.grades}</span>
                     <span className="topic-title">{d.title}</span>
@@ -1396,9 +1405,10 @@ export function SchoolDetail({ slug }: { slug: string }) {
                 key={card.key}
                 id={cardLinkId(areaEn, cardTitle(enT, 'sports', card.key, card.title))}
                 data-card={`sports:${card.key}`}
-                className="note-card note-card-report note-card-sports"
+                className={`note-card note-card-report note-card-sports${nfClass('sports', card.key)}`}
               >
                 <summary>
+                  {cardNew('sports', card.key) && <NewFlag variant="card" />}
                   <span className="note-card-head">
                     <span className="topic-title">{cardTitle(tr, 'sports', card.key, card.title)}</span>
                     <span className="topic-teaser">
@@ -1429,9 +1439,10 @@ export function SchoolDetail({ slug }: { slug: string }) {
                 key={card.key}
                 id={cardLinkId(areaEn, cardTitle(enT, 'the-arts', card.key, artsCardTitle(slug, card), artsOverrideSlug(slug, card.key)))}
                 data-card={`the-arts:${card.key}`}
-                className="note-card note-card-report note-card-arts"
+                className={`note-card note-card-report note-card-arts${nfClass('the-arts', card.key)}`}
               >
                 <summary>
+                  {cardNew('the-arts', card.key) && <NewFlag variant="card" />}
                   <span className="note-card-head">
                     <span className="topic-title">
                       {cardTitle(tr, 'the-arts', card.key, artsCardTitle(slug, card), artsOverrideSlug(slug, card.key))}
@@ -1465,9 +1476,10 @@ export function SchoolDetail({ slug }: { slug: string }) {
                 key={card.key}
                 id={cardLinkId(areaEn, cardTitle(enT, 'college-support', card.key, card.title))}
                 data-card={`college-support:${card.key}`}
-                className="note-card note-card-report note-card-cs"
+                className={`note-card note-card-report note-card-cs${nfClass('college-support', card.key)}`}
               >
                 <summary>
+                  {cardNew('college-support', card.key) && <NewFlag variant="card" />}
                   <span className="note-card-head">
                     <span className="topic-title">{cardTitle(tr, 'college-support', card.key, card.title)}</span>
                     <span className="topic-teaser">
@@ -1506,9 +1518,10 @@ export function SchoolDetail({ slug }: { slug: string }) {
                 key={card.key}
                 id={cardLinkId(areaEn, cardTitle(enT, 'high-school-placement', card.key, card.title))}
                 data-card={`high-school-placement:${card.key}`}
-                className="note-card note-card-report note-card-hsp"
+                className={`note-card note-card-report note-card-hsp${nfClass('high-school-placement', card.key)}`}
               >
                 <summary>
+                  {cardNew('high-school-placement', card.key) && <NewFlag variant="card" />}
                   <span className="note-card-head">
                     <span className="topic-title">
                       {cardTitle(tr, 'high-school-placement', card.key, card.title)}
@@ -1559,9 +1572,10 @@ export function SchoolDetail({ slug }: { slug: string }) {
                 key={card.key}
                 id={cardLinkId(areaEn, cardTitle(enT, 'after-school', card.key, card.title))}
                 data-card={`after-school:${card.key}`}
-                className="note-card note-card-report note-card-as"
+                className={`note-card note-card-report note-card-as${nfClass('after-school', card.key)}`}
               >
                 <summary>
+                  {cardNew('after-school', card.key) && <NewFlag variant="card" />}
                   <span className="note-card-head">
                     <span className="topic-title">{cardTitle(tr, 'after-school', card.key, card.title)}</span>
                     <span className="topic-teaser">
@@ -1603,9 +1617,10 @@ export function SchoolDetail({ slug }: { slug: string }) {
                   key={card.key}
                   id={cardLinkId(areaEn, cardTitle(enT, 'summer-programs', card.key, card.title))}
                   data-card={`summer-programs:${card.key}`}
-                  className="note-card note-card-report note-card-su"
+                  className={`note-card note-card-report note-card-su${nfClass('summer-programs', card.key)}`}
                 >
                   <summary>
+                    {cardNew('summer-programs', card.key) && <NewFlag variant="card" />}
                     <span className="note-card-head">
                       <span className="topic-title">{cardTitle(tr, 'summer-programs', card.key, card.title)}</span>
                       <span className="topic-teaser">
@@ -1639,9 +1654,10 @@ export function SchoolDetail({ slug }: { slug: string }) {
                 key={card.key}
                 id={cardLinkId(areaEn, cardTitle(enT, 'admissions', card.key, admissionsCardTitleFor(slug, card), admissionsOverrideSlug(slug, card.key)))}
                 data-card={`admissions:${card.key}`}
-                className="note-card note-card-report note-card-adm"
+                className={`note-card note-card-report note-card-adm${nfClass('admissions', card.key)}`}
               >
                 <summary>
+                  {cardNew('admissions', card.key) && <NewFlag variant="card" />}
                   <span className="note-card-head">
                     <span className="topic-title">
                       {cardTitle(tr, 'admissions', card.key, admissionsCardTitleFor(slug, card), admissionsOverrideSlug(slug, card.key))}
@@ -1676,9 +1692,10 @@ export function SchoolDetail({ slug }: { slug: string }) {
                 key={card.key}
                 id={cardLinkId(areaEn, cardTitle(enT, 'international-travel', card.key, internationalTravelCardTitleFor(slug, card), travelOverrideSlug(slug, card.key)))}
                 data-card={`international-travel:${card.key}`}
-                className={`note-card note-card-report note-card-it${WIDE_TRAVEL_CARDS.has(card.key) ? ' note-card-wide' : ''}`}
+                className={`note-card note-card-report note-card-it${WIDE_TRAVEL_CARDS.has(card.key) ? ' note-card-wide' : ''}${nfClass('international-travel', card.key)}`}
               >
                 <summary>
+                  {cardNew('international-travel', card.key) && <NewFlag variant="card" />}
                   <span className="note-card-head">
                     <span className="topic-title">
                       {cardTitle(tr, 'international-travel', card.key, internationalTravelCardTitleFor(slug, card), travelOverrideSlug(slug, card.key))}
@@ -1711,9 +1728,10 @@ export function SchoolDetail({ slug }: { slug: string }) {
                 key={card.key}
                 id={cardLinkId(areaEn, cardTitle(enT, 'learning-support', card.key, card.title))}
                 data-card={`learning-support:${card.key}`}
-                className={`note-card note-card-report note-card-ls${WIDE_LEARNING_CARDS.has(card.key) ? ' note-card-wide' : ''}`}
+                className={`note-card note-card-report note-card-ls${WIDE_LEARNING_CARDS.has(card.key) ? ' note-card-wide' : ''}${nfClass('learning-support', card.key)}`}
               >
                 <summary>
+                  {cardNew('learning-support', card.key) && <NewFlag variant="card" />}
                   <span className="note-card-head">
                     <span className="topic-title">
                       {cardTitle(tr, 'learning-support', card.key, card.title)}
@@ -1742,9 +1760,10 @@ export function SchoolDetail({ slug }: { slug: string }) {
                 key={card.key}
                 id={cardLinkId(areaEn, cardTitle(enT, 'faith-spiritual-life', card.key, card.title))}
                 data-card={`faith-spiritual-life:${card.key}`}
-                className={`note-card note-card-report note-card-ls${WIDE_FAITH_CARDS.has(card.key) ? ' note-card-wide' : ''}`}
+                className={`note-card note-card-report note-card-ls${WIDE_FAITH_CARDS.has(card.key) ? ' note-card-wide' : ''}${nfClass('faith-spiritual-life', card.key)}`}
               >
                 <summary>
+                  {cardNew('faith-spiritual-life', card.key) && <NewFlag variant="card" />}
                   <span className="note-card-head">
                     <span className="topic-title">
                       {cardTitle(tr, 'faith-spiritual-life', card.key, card.title)}
@@ -1774,9 +1793,10 @@ export function SchoolDetail({ slug }: { slug: string }) {
                 key={card.key}
                 id={cardLinkId(areaEn, cardTitle(enT, 'school-at-a-glance', card.key, card.title))}
                 data-card={`school-at-a-glance:${card.key}`}
-                className={`note-card note-card-report note-card-ls${glanceCardIsWide(i, sgCards.length) ? ' note-card-wide' : ''}`}
+                className={`note-card note-card-report note-card-ls${glanceCardIsWide(i, sgCards.length) ? ' note-card-wide' : ''}${nfClass('school-at-a-glance', card.key)}`}
               >
                 <summary>
+                  {cardNew('school-at-a-glance', card.key) && <NewFlag variant="card" />}
                   <span className="note-card-head">
                     <span className="topic-title">
                       {cardTitle(tr, 'school-at-a-glance', card.key, card.title)}
@@ -1816,9 +1836,10 @@ export function SchoolDetail({ slug }: { slug: string }) {
                 key={card.key}
                 id={cardLinkId(areaEn, cardTitle(enT, 'student-clubs', card.key, clubsCardTitle(slug, card), clubsOverrideSlug(slug, card.key)))}
                 data-card={`student-clubs:${card.key}`}
-                className="note-card note-card-report note-card-clubs"
+                className={`note-card note-card-report note-card-clubs${nfClass('student-clubs', card.key)}`}
               >
                 <summary>
+                  {cardNew('student-clubs', card.key) && <NewFlag variant="card" />}
                   <span className="note-card-head">
                     <span className="topic-title">
                       {cardTitle(tr, 'student-clubs', card.key, clubsCardTitle(slug, card), clubsOverrideSlug(slug, card.key))}
@@ -1898,7 +1919,7 @@ export function SchoolDetail({ slug }: { slug: string }) {
             )}
             {glanceTopic && (
               <a
-                className={activeKey === glanceTopic.slug ? 'chip is-active' : 'chip'}
+                className={`${activeKey === glanceTopic.slug ? 'chip is-active' : 'chip'}${isAreaNew(slug, glanceTopic.slug) ? ' nf-tabbed' : ''}`}
                 href={`#${areaLink(glanceTopic)}`}
                 onClick={(e) => {
                   setActiveKey(glanceTopic.slug)
@@ -1906,6 +1927,7 @@ export function SchoolDetail({ slug }: { slug: string }) {
                   showLink(areaLink(glanceTopic))
                 }}
               >
+                {isAreaNew(slug, glanceTopic.slug) && <NewFlag variant="chip" />}
                 <TopicGlyph slug={glanceTopic.slug} size={10} />
                 {topicLabel(tr, glanceTopic.slug, glanceTopic.name)}
               </a>
@@ -1923,7 +1945,7 @@ export function SchoolDetail({ slug }: { slug: string }) {
             {researchTopics.map((t) => (
               <a
                 key={t.slug}
-                className={t.slug === activeKey ? 'chip is-active' : 'chip'}
+                className={`${t.slug === activeKey ? 'chip is-active' : 'chip'}${isAreaNew(slug, t.slug) ? ' nf-tabbed' : ''}`}
                 href={`#${areaLink(t)}`}
                 onClick={(e) => {
                   setActiveKey(t.slug)
@@ -1931,6 +1953,7 @@ export function SchoolDetail({ slug }: { slug: string }) {
                   showLink(areaLink(t))
                 }}
               >
+                {isAreaNew(slug, t.slug) && <NewFlag variant="chip" />}
                 {topicLabel(tr, t.slug, t.name)}
               </a>
             ))}
@@ -1977,6 +2000,7 @@ export function SchoolDetail({ slug }: { slug: string }) {
             >
               <TopicGlyph slug={glanceTopic.slug} size={13} />
               {topicLabel(tr, glanceTopic.slug, glanceTopic.name)}
+              {isAreaNew(slug, glanceTopic.slug) && <NewFlag variant="tag" />}
             </a>
           )}
           {newsSource && (
@@ -2004,6 +2028,7 @@ export function SchoolDetail({ slug }: { slug: string }) {
               }}
             >
               {topicLabel(tr, t.slug, t.name)}
+              {isAreaNew(slug, t.slug) && <NewFlag variant="tag" />}
               {/* Local-testing-only research-coverage signal: how many source
                   documents were distilled into this area. It is an internal
                   corpus statistic, not information about the school — a reader
