@@ -478,3 +478,39 @@ script.
   "readiness or entrance evaluation"): the default is in *Decisions*. The user can correct it
   at the English review.
 - **The `watchOuts` choice:** default `[]`, annotated, matching the shipped endpoint.
+
+## Implementation notes
+
+### Phase 1 build, 2026-12-19
+
+- **Source freshness:** every value was read on 2026-12-19, the build date, so no re-check
+  was due.
+- **Test cells: `Not stated`, not `Not named`.** `GAP_VALUES` (`src/data/metricValues.ts`)
+  holds only `Not stated` and `None published`, so `Not named` would render as an ordinary
+  value rather than the dashed NOT STATED chip. Per the plan's fallback, the four
+  `adm-test-*` cells are `Not stated`; the sub carries "readiness or entrance evaluation"
+  (`adm-test-tk`: "JrK, age 4 · readiness or entrance evaluation"). Subs were added to
+  `-k`, `-6` and `-9`, which had none for Cannon. Verified in the browser: the four cells draw
+  as the gap chip with the sub beneath.
+- **`npm run build` stops at `check:live` in Phase 1, by design.** Unlike Carmel, this plan
+  rewords English that is already translated: the four deadline quals, the four test cells
+  and the aid-card row. Their nine locales' stamps no longer match, so `check:live` reports
+  14 unresolvable entries per locale until Phase 2 re-translates them (they render English
+  meanwhile, which is the Phase 1 state). Every gate before it in the chain passed, and every
+  gate after it (`check:chrome`, `check:runtime`, `check:moneytext`, `check:dates`,
+  `check:spans`, `check:news`, `check:photos`, `check:cardlink`, `check:newcontent`) was run
+  on its own and passed, as did `check:consistency`, `check:spelling` and `check:quals`.
+- **Comparison table, Age requirement row:** the Grades 1–12 cell reads `None stated`.
+- **Steps share their text between bands** through module constants (`VISIT_DETAIL` and so
+  on), and both bands use one `DEADLINES` array, since Cannon publishes one calendar. Only
+  step 2 differs: the JrK/K band adds the age and bathroom rules.
+- **Commits split for audit scope.** The `en.json` title key and the `newContent.ts` entry
+  each force `audit:scope` to a full sweep, though neither can change a page beyond Cannon's
+  Admissions card. They sit in their own commits (`e9abaf15`, `8b960566`), and
+  `audit:mobile` ran with `--since 8b960566`: no broken card, no page overflow; Cannon's
+  comparison table scrolls inside its card (+130px), as Carmel's and Country Day's do.
+- **Ingest:** the run re-stamped the nine other schools' admissions notes with a new
+  "Rebuilt" date and reordered `schools.json`. The date-only notes were reverted and the
+  manifest restored to HEAD order, leaving one matrix row and one document added.
+- **Card link:** `/school/cannon/#admissions/grade-by-grade-application-guide-jrk-k-1-12`
+  opens the card (checked in headless Chrome).
