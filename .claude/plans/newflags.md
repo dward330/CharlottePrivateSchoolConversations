@@ -5,7 +5,7 @@ status: implemented
 phases: 2
 created: 2026-12-19
 branch: feat/newflags
-prs: []
+prs: [598]
 ---
 
 # "New" flags that expire on their own
