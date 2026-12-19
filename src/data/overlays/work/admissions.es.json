@@ -24,6 +24,7 @@
         "covenant-day:guide.cycle",
         "carmel-christian:guide.cycle",
         "hickory-grove-christian:guide.cycle",
+        "gaston-day:guide.cycle",
         "trinity-episcopal:guide.cycle",
         "charlotte-prep:guide.cycle"
       ],
@@ -1393,6 +1394,7 @@
         "covenant-day:guide.aid.title",
         "carmel-christian:guide.aid.title",
         "hickory-grove-christian:guide.aid.title",
+        "gaston-day:guide.aid.title",
         "trinity-episcopal:guide.aid.title",
         "charlotte-prep:guide.aid.title"
       ],
@@ -1418,6 +1420,7 @@
         "covenant-day:guide.aid.button",
         "carmel-christian:guide.aid.button",
         "hickory-grove-christian:guide.aid.button",
+        "gaston-day:guide.aid.button",
         "trinity-episcopal:guide.aid.button",
         "charlotte-prep:guide.aid.button"
       ],
@@ -1435,6 +1438,7 @@
         "covenant-day:guide.comparison.kicker",
         "carmel-christian:guide.comparison.kicker",
         "hickory-grove-christian:guide.comparison.kicker",
+        "gaston-day:guide.comparison.kicker",
         "trinity-episcopal:guide.comparison.kicker",
         "charlotte-prep:guide.comparison.kicker"
       ],
@@ -1452,6 +1456,7 @@
         "covenant-day:guide.comparison.title",
         "carmel-christian:guide.comparison.title",
         "hickory-grove-christian:guide.comparison.title",
+        "gaston-day:guide.comparison.title",
         "trinity-episcopal:guide.comparison.title",
         "charlotte-prep:guide.comparison.title"
       ],
@@ -1590,6 +1595,7 @@
         "covenant-day:guide.contacts.kicker",
         "carmel-christian:guide.contacts.kicker",
         "hickory-grove-christian:guide.contacts.kicker",
+        "gaston-day:guide.contacts.kicker",
         "trinity-episcopal:guide.contacts.kicker",
         "charlotte-prep:guide.contacts.kicker"
       ],
@@ -1607,6 +1613,7 @@
         "covenant-day:guide.contacts.title",
         "carmel-christian:guide.contacts.title",
         "hickory-grove-christian:guide.contacts.title",
+        "gaston-day:guide.contacts.title",
         "charlotte-prep:guide.contacts.title"
       ],
       "t": "La oficina de admisiones"
@@ -1711,6 +1718,7 @@
         "covenant-day:guide.checklist.aidPanel.kicker",
         "carmel-christian:guide.checklist.aidPanel.kicker",
         "hickory-grove-christian:guide.checklist.aidPanel.kicker",
+        "gaston-day:guide.checklist.aidPanel.kicker",
         "trinity-episcopal:guide.checklist.aidPanel.kicker",
         "charlotte-prep:guide.checklist.aidPanel.kicker"
       ],
@@ -1743,6 +1751,7 @@
         "covenant-day:guide.checklist.contactPanel.kicker",
         "carmel-christian:guide.checklist.contactPanel.kicker",
         "hickory-grove-christian:guide.checklist.contactPanel.kicker",
+        "gaston-day:guide.checklist.contactPanel.kicker",
         "charlotte-prep:guide.checklist.contactPanel.kicker"
       ],
       "t": "Preguntas: oficina de admisiones"
@@ -2035,7 +2044,8 @@
         "charlotte-latin:guide.bands[0].steps[6].title",
         "charlotte-latin:guide.bands[1].steps[5].title",
         "charlotte-latin:guide.bands[2].steps[6].title",
-        "charlotte-latin:guide.bands[3].steps[6].title"
+        "charlotte-latin:guide.bands[3].steps[6].title",
+        "gaston-day:guide.comparison.rows[1].label"
       ],
       "t": "Decisión"
     },
@@ -3624,7 +3634,15 @@
         "hickory-grove-christian:guide.bands[3].checklistRows[7].due",
         "hickory-grove-christian:guide.bands[3].checklistRows[8].due",
         "hickory-grove-christian:guide.bands[3].checklistRows[9].due",
-        "hickory-grove-christian:guide.bands[3].checklistRows[10].due"
+        "hickory-grove-christian:guide.bands[3].checklistRows[10].due",
+        "gaston-day:guide.bands[0].checklistRows[3].due",
+        "gaston-day:guide.bands[1].checklistRows[3].due",
+        "gaston-day:guide.bands[1].checklistRows[4].due",
+        "gaston-day:guide.bands[2].checklistRows[2].due",
+        "gaston-day:guide.bands[2].checklistRows[3].due",
+        "gaston-day:guide.bands[3].checklistRows[2].due",
+        "gaston-day:guide.bands[3].checklistRows[3].due",
+        "gaston-day:guide.bands[3].checklistRows[4].due"
       ],
       "t": "Tras solicitar"
     },
@@ -5325,7 +5343,8 @@
       "text": "Entrance test",
       "of": "d2dbb321",
       "at": [
-        "charlotte-country-day:guide.comparison.rows[1].label"
+        "charlotte-country-day:guide.comparison.rows[1].label",
+        "gaston-day:guide.comparison.rows[6].label"
       ],
       "t": "Prueba de ingreso"
     },
@@ -5759,7 +5778,12 @@
         "cannon:guide.bands[0].checklistRows[8].due",
         "cannon:guide.bands[1].deadlines[1].value",
         "cannon:guide.bands[1].checklistRows[7].due",
-        "cannon:guide.comparison.rows[1].cells.all"
+        "cannon:guide.comparison.rows[1].cells.all",
+        "gaston-day:guide.stats[1].value",
+        "gaston-day:guide.bands[0].deadlines[0].value",
+        "gaston-day:guide.bands[1].deadlines[0].value",
+        "gaston-day:guide.bands[2].deadlines[0].value",
+        "gaston-day:guide.bands[3].deadlines[0].value"
       ],
       "t": "15 de febrero"
     },
@@ -6047,7 +6071,9 @@
         "carmel-christian:guide.bands[0].checklistRows[1].due",
         "carmel-christian:guide.bands[1].checklistRows[0].due",
         "carmel-christian:guide.bands[2].checklistRows[0].due",
-        "hickory-grove-christian:guide.bands[0].checklistRows[1].due"
+        "hickory-grove-christian:guide.bands[0].checklistRows[1].due",
+        "gaston-day:guide.bands[0].checklistRows[1].due",
+        "gaston-day:guide.bands[1].checklistRows[1].due"
       ],
       "t": "Antes de solicitar"
     },
@@ -6055,7 +6081,9 @@
       "text": "Check the age requirement",
       "of": "e867e128",
       "at": [
-        "cannon:guide.bands[0].checklistRows[1].action"
+        "cannon:guide.bands[0].checklistRows[1].action",
+        "gaston-day:guide.bands[0].checklistRows[1].action",
+        "gaston-day:guide.bands[1].checklistRows[1].action"
       ],
       "t": "Comprobar el requisito de edad"
     },
@@ -6213,7 +6241,11 @@
       "of": "a82f7f12",
       "at": [
         "cannon:guide.bands[0].checklistRows[9].action",
-        "cannon:guide.bands[1].checklistRows[8].action"
+        "cannon:guide.bands[1].checklistRows[8].action",
+        "gaston-day:guide.bands[0].checklistRows[5].action",
+        "gaston-day:guide.bands[1].checklistRows[7].action",
+        "gaston-day:guide.bands[2].checklistRows[5].action",
+        "gaston-day:guide.bands[3].checklistRows[6].action"
       ],
       "t": "Estar atento a la carta de decisión"
     },
@@ -6290,7 +6322,8 @@
       "of": "25e476d3",
       "at": [
         "cannon:guide.comparison.rows[0].label",
-        "carmel-christian:guide.comparison.rows[0].label"
+        "carmel-christian:guide.comparison.rows[0].label",
+        "gaston-day:guide.comparison.rows[0].label"
       ],
       "t": "Plazo de solicitud"
     },
@@ -6346,7 +6379,8 @@
       "text": "Age requirement",
       "of": "7e98538f",
       "at": [
-        "cannon:guide.comparison.rows[4].label"
+        "cannon:guide.comparison.rows[4].label",
+        "gaston-day:guide.comparison.rows[2].label"
       ],
       "t": "Requisito de edad"
     },
@@ -6362,7 +6396,9 @@
       "text": "None stated",
       "of": "0800c0a2",
       "at": [
-        "cannon:guide.comparison.rows[4].cells.g112"
+        "cannon:guide.comparison.rows[4].cells.g112",
+        "gaston-day:guide.comparison.rows[2].cells.ms",
+        "gaston-day:guide.comparison.rows[2].cells.us"
       ],
       "t": "Ninguno indicado"
     },
@@ -6729,7 +6765,15 @@
         "hickory-grove-christian:guide.bands[0].steps[3].tag",
         "hickory-grove-christian:guide.bands[1].steps[2].tag",
         "hickory-grove-christian:guide.bands[2].steps[2].tag",
-        "hickory-grove-christian:guide.bands[3].steps[2].tag"
+        "hickory-grove-christian:guide.bands[3].steps[2].tag",
+        "gaston-day:guide.bands[0].steps[2].tag",
+        "gaston-day:guide.bands[1].steps[2].tag",
+        "gaston-day:guide.bands[1].steps[3].tag",
+        "gaston-day:guide.bands[2].steps[2].tag",
+        "gaston-day:guide.bands[2].steps[3].tag",
+        "gaston-day:guide.bands[3].steps[2].tag",
+        "gaston-day:guide.bands[3].steps[3].tag",
+        "gaston-day:guide.bands[3].steps[4].tag"
       ],
       "t": "después de solicitar"
     },
@@ -9385,7 +9429,12 @@
         "hickory-grove-christian:guide.bands[0].checklistRows[9].due",
         "hickory-grove-christian:guide.bands[1].checklistRows[10].due",
         "hickory-grove-christian:guide.bands[2].checklistRows[13].due",
-        "hickory-grove-christian:guide.bands[3].checklistRows[14].due"
+        "hickory-grove-christian:guide.bands[3].checklistRows[14].due",
+        "gaston-day:guide.stats[0].value",
+        "gaston-day:guide.bands[0].deadlines[2].value",
+        "gaston-day:guide.bands[1].deadlines[2].value",
+        "gaston-day:guide.bands[2].deadlines[2].value",
+        "gaston-day:guide.bands[3].deadlines[2].value"
       ],
       "t": "Continua"
     },
@@ -10780,6 +10829,1190 @@
       "t": "Las fechas corresponden al ciclo de ingreso 2027–28 tal como se publican en hgchristian.org, verificadas de nuevo en el sitio en vivo el 4 de noviembre de 2026, junto con las dos listas de verificación de admisión para familias nuevas revisadas el 11/17/25. La cuota de solicitud es de $300 del 2 de noviembre de 2026 al 31 de mayo de 2027, y de $550 a partir del 1 de junio de 2027. Las fechas del ciclo cambian de un año a otro: verifíquelas en el sitio en vivo antes de actuar. Elaborado por Charlotte School Compare; sin afiliación con Hickory Grove Christian School."
     },
     {
+      "text": "Pick your child's entry point and the guide personalizes: the steps in order, what each division asks for, and a printable checklist to take with you. Gaston Day reviews applications on a rolling basis while space lasts, and recommends applying by February 15.",
+      "of": "a448a508",
+      "at": [
+        "gaston-day:guide.headline"
+      ],
+      "t": "Elija el punto de entrada de su hijo y la guía se personaliza: los pasos en orden, lo que pide cada división y una lista imprimible para llevar con usted. Gaston Day revisa las solicitudes de forma continua mientras haya plazas, y recomienda presentar la solicitud antes del 15 de febrero."
+    },
+    {
+      "text": "applications reviewed while space lasts, every grade",
+      "of": "af4a4da7",
+      "at": [
+        "gaston-day:guide.stats[0].label"
+      ],
+      "t": "solicitudes revisadas mientras haya plazas, en todos los grados"
+    },
+    {
+      "text": "recommended date to apply — not a cutoff",
+      "of": "9f446708",
+      "at": [
+        "gaston-day:guide.stats[1].label",
+        "gaston-day:guide.bands[0].deadlines[0].label",
+        "gaston-day:guide.bands[1].deadlines[0].label",
+        "gaston-day:guide.bands[2].deadlines[0].label",
+        "gaston-day:guide.bands[3].deadlines[0].label"
+      ],
+      "t": "fecha recomendada para solicitar — no es una fecha límite"
+    },
+    {
+      "text": "$75",
+      "of": "5e78617b",
+      "at": [
+        "gaston-day:guide.stats[2].value",
+        "gaston-day:guide.bands[0].deadlines[1].value",
+        "gaston-day:guide.bands[1].deadlines[1].value",
+        "gaston-day:guide.bands[2].deadlines[1].value",
+        "gaston-day:guide.bands[3].deadlines[1].value",
+        "gaston-day:guide.comparison.rows[7].cells.all"
+      ],
+      "t": "$75"
+    },
+    {
+      "text": "application fee, every division",
+      "of": "63cb41d3",
+      "at": [
+        "gaston-day:guide.stats[2].label",
+        "gaston-day:guide.bands[0].deadlines[1].label",
+        "gaston-day:guide.bands[1].deadlines[1].label",
+        "gaston-day:guide.bands[2].deadlines[1].label",
+        "gaston-day:guide.bands[3].deadlines[1].label"
+      ],
+      "t": "cuota de solicitud, en todas las divisiones"
+    },
+    {
+      "text": "Rolling review, with a recommended date.",
+      "of": "f897b4f0",
+      "at": [
+        "gaston-day:guide.rules[0].title"
+      ],
+      "t": "Revisión continua, con una fecha recomendada."
+    },
+    {
+      "text": "Gaston Day reviews applications throughout the year, while space lasts. It recommends applying by February 15. That is a suggested date, not a cutoff.",
+      "of": "ee542683",
+      "at": [
+        "gaston-day:guide.rules[0].text"
+      ],
+      "t": "Gaston Day revisa las solicitudes durante todo el año, mientras haya plazas. Recomienda presentar la solicitud antes del 15 de febrero. Es una fecha sugerida, no una fecha límite."
+    },
+    {
+      "text": "Only a complete file is reviewed.",
+      "of": "2dc63568",
+      "at": [
+        "gaston-day:guide.rules[1].title"
+      ],
+      "t": "Solo se revisa un expediente completo."
+    },
+    {
+      "text": "The Admissions Committee reviews a file once it is complete, and the decision is sent by mail. The school does not publish a decision date.",
+      "of": "24a271d1",
+      "at": [
+        "gaston-day:guide.rules[1].text"
+      ],
+      "t": "El Comité de Admisiones revisa un expediente una vez que está completo, y la decisión se envía por correo postal. La escuela no publica una fecha de decisión."
+    },
+    {
+      "text": "A family can visit or meet the admissions team at any time. Every division then starts the same way: apply online with the $75 fee, ideally by February 15. From Kindergarten up, teacher forms and records requests then go out from your Admissions portal. Early School sends a teacher form only for a child in daycare or another school, and has no records request. What changes is the screening. Preschool, Pre-K and Kindergarten have a readiness assessment. Grades 1–4 spend a full day at school, and Grades 5–12 part of a day. Upper School also sends a test score. Every division ends with the Admissions Committee’s review and a decision by mail.",
+      "of": "ab6c2682",
+      "at": [
+        "gaston-day:guide.spineNote"
+      ],
+      "t": "Una familia puede visitar la escuela o reunirse con el equipo de admisiones en cualquier momento. Después, todas las divisiones empiezan igual: solicitar en línea con la cuota de $75, idealmente antes del 15 de febrero. Desde Kindergarten en adelante, los formularios de los docentes y las solicitudes de expedientes se envían luego desde su portal de admisiones. Early School envía un formulario del docente solo para un niño que está en una guardería o en otra escuela, y no tiene solicitud de expedientes. Lo que cambia es la evaluación. Preschool, Pre-K y Kindergarten tienen una evaluación de preparación. Los grados 1–4 pasan un día completo en la escuela, y los grados 5–12, parte de un día. Upper School también envía el resultado de una prueba. Todas las divisiones terminan con la revisión del Comité de Admisiones y una decisión por correo postal."
+    },
+    {
+      "text": "Early School",
+      "of": "d0a93a68",
+      "at": [
+        "gaston-day:guide.bands[0].label"
+      ],
+      "t": "Early School"
+    },
+    {
+      "text": "Preschool & Pre-K · readiness assessment",
+      "of": "c8a238a2",
+      "at": [
+        "gaston-day:guide.bands[0].sublabel"
+      ],
+      "t": "Preschool y Pre-K · evaluación de preparación"
+    },
+    {
+      "text": "Early School: Preschool and Pre-K",
+      "of": "ad21efb3",
+      "at": [
+        "gaston-day:guide.bands[0].title"
+      ],
+      "t": "Early School: Preschool y Pre-K"
+    },
+    {
+      "text": "applications reviewed while space lasts",
+      "of": "2d2b3b45",
+      "at": [
+        "gaston-day:guide.bands[0].deadlines[2].label",
+        "gaston-day:guide.bands[1].deadlines[2].label",
+        "gaston-day:guide.bands[2].deadlines[2].label",
+        "gaston-day:guide.bands[3].deadlines[2].label"
+      ],
+      "t": "solicitudes revisadas mientras haya plazas"
+    },
+    {
+      "text": "Aug 15",
+      "of": "f2edfac6",
+      "at": [
+        "gaston-day:guide.bands[0].deadlines[3].value",
+        "gaston-day:guide.bands[1].deadlines[3].value"
+      ],
+      "t": "15 ago"
+    },
+    {
+      "text": "age cutoff: 3 for Preschool, 4 for Pre-K",
+      "of": "72ddb3f8",
+      "at": [
+        "gaston-day:guide.bands[0].deadlines[3].label"
+      ],
+      "t": "fecha de corte por edad: 3 años para Preschool, 4 para Pre-K"
+    },
+    {
+      "text": "Visit or meet the admissions team",
+      "of": "efa58384",
+      "at": [
+        "gaston-day:guide.bands[0].steps[0].title",
+        "gaston-day:guide.bands[0].checklistRows[0].action",
+        "gaston-day:guide.bands[1].steps[0].title",
+        "gaston-day:guide.bands[1].checklistRows[0].action",
+        "gaston-day:guide.bands[2].steps[0].title",
+        "gaston-day:guide.bands[2].checklistRows[0].action",
+        "gaston-day:guide.bands[3].steps[0].title",
+        "gaston-day:guide.bands[3].checklistRows[0].action"
+      ],
+      "t": "Visitar la escuela o reunirse con el equipo de admisiones"
+    },
+    {
+      "text": "any time",
+      "of": "aef94486",
+      "at": [
+        "gaston-day:guide.bands[0].steps[0].tag",
+        "gaston-day:guide.bands[1].steps[0].tag",
+        "gaston-day:guide.bands[2].steps[0].tag",
+        "gaston-day:guide.bands[3].steps[0].tag"
+      ],
+      "t": "en cualquier momento"
+    },
+    {
+      "text": "Book a **one-on-one campus tour**, a **phone call** or a **Zoom meeting** with the admissions team through the school’s website. The school suggests visiting **while school is in session**. A visit includes a **campus tour** and a chance to **watch classes and teachers**. No upcoming open-house date is posted.",
+      "of": "98755038",
+      "at": [
+        "gaston-day:guide.bands[0].steps[0].detail",
+        "gaston-day:guide.bands[1].steps[0].detail",
+        "gaston-day:guide.bands[2].steps[0].detail",
+        "gaston-day:guide.bands[3].steps[0].detail"
+      ],
+      "t": "Reserve un **recorrido individual por el campus**, una **llamada telefónica** o una **reunión por Zoom** con el equipo de admisiones a través del sitio web de la escuela. La escuela sugiere visitarla **mientras hay clases**. Una visita incluye un **recorrido por el campus** y la oportunidad de **observar las clases y a los docentes**. No hay publicada ninguna fecha próxima de jornada de puertas abiertas."
+    },
+    {
+      "text": "Apply online and pay the $75 fee",
+      "of": "4b48cc8e",
+      "at": [
+        "gaston-day:guide.bands[0].steps[1].title",
+        "gaston-day:guide.bands[1].steps[1].title",
+        "gaston-day:guide.bands[2].steps[1].title",
+        "gaston-day:guide.bands[3].steps[1].title"
+      ],
+      "t": "Solicitar en línea y pagar la cuota de $75"
+    },
+    {
+      "text": "Feb 15 recommended",
+      "of": "fd6a00fb",
+      "at": [
+        "gaston-day:guide.bands[0].steps[1].tag",
+        "gaston-day:guide.bands[1].steps[1].tag",
+        "gaston-day:guide.bands[2].steps[1].tag",
+        "gaston-day:guide.bands[3].steps[1].tag"
+      ],
+      "t": "15 feb recomendado"
+    },
+    {
+      "text": "Submit the **online application** with the **$75 application fee**. The school reviews applications **on a rolling basis**, while space lasts, and **recommends applying by February 15**. Preschool children should be **3 years old by August 15** of the year they start. Pre-K children should be **4 years old by August 15**.",
+      "of": "fde8a629",
+      "at": [
+        "gaston-day:guide.bands[0].steps[1].detail"
+      ],
+      "t": "Presente la **solicitud en línea** con la **cuota de solicitud de $75**. La escuela revisa las solicitudes **de forma continua**, mientras haya plazas, y **recomienda presentar la solicitud antes del 15 de febrero**. Los niños de Preschool deben tener **3 años cumplidos antes del 15 de agosto** del año en que empiezan. Los niños de Pre-K deben tener **4 años cumplidos antes del 15 de agosto**."
+    },
+    {
+      "text": "Teacher recommendation form, if your child is in care now",
+      "of": "1889f94e",
+      "at": [
+        "gaston-day:guide.bands[0].steps[2].title"
+      ],
+      "t": "Formulario de recomendación del docente, si su hijo está ahora en una guardería o escuela"
+    },
+    {
+      "text": "This form is needed **only if your child is in daycare or another school** now. After you apply, you can **email it to your child’s teacher** from your **Admissions portal**.",
+      "of": "18e0a7e8",
+      "at": [
+        "gaston-day:guide.bands[0].steps[2].detail"
+      ],
+      "t": "Este formulario solo es necesario **si su hijo está ahora en una guardería o en otra escuela**. Después de solicitar, puede **enviarlo por correo electrónico al docente de su hijo** desde su **portal de admisiones**."
+    },
+    {
+      "text": "An on-campus readiness assessment",
+      "of": "ad5afe93",
+      "at": [
+        "gaston-day:guide.bands[0].steps[3].title"
+      ],
+      "t": "Una evaluación de preparación en el campus"
+    },
+    {
+      "text": "scheduled by the school",
+      "of": "d1be3fea",
+      "at": [
+        "gaston-day:guide.bands[0].steps[3].tag",
+        "gaston-day:guide.bands[1].steps[4].tag",
+        "gaston-day:guide.bands[2].steps[4].tag",
+        "gaston-day:guide.bands[3].steps[5].tag"
+      ],
+      "t": "lo programa la escuela"
+    },
+    {
+      "text": "The school **contacts you to schedule** an on-campus assessment of your child’s **readiness for Preschool or Pre-K**. It is a **one-on-one, interactive evaluation** with one of the **Lower School administrators**.",
+      "of": "0d3ade60",
+      "at": [
+        "gaston-day:guide.bands[0].steps[3].detail"
+      ],
+      "t": "La escuela **se comunica con usted para programar** una evaluación en el campus de la **preparación de su hijo para Preschool o Pre-K**. Es una **evaluación individual e interactiva** con uno de los **administradores de Lower School**."
+    },
+    {
+      "text": "Admissions Committee review and decision",
+      "of": "aeeb854b",
+      "at": [
+        "gaston-day:guide.bands[0].steps[4].title",
+        "gaston-day:guide.bands[1].steps[5].title",
+        "gaston-day:guide.bands[2].steps[5].title",
+        "gaston-day:guide.bands[3].steps[6].title"
+      ],
+      "t": "Revisión y decisión del Comité de Admisiones"
+    },
+    {
+      "text": "by mail",
+      "of": "9438e1e3",
+      "at": [
+        "gaston-day:guide.bands[0].steps[4].tag",
+        "gaston-day:guide.bands[1].steps[5].tag",
+        "gaston-day:guide.bands[2].steps[5].tag",
+        "gaston-day:guide.bands[3].steps[6].tag"
+      ],
+      "t": "por correo postal"
+    },
+    {
+      "text": "Once your child’s file is **complete**, the **Admissions Committee** reviews it. The decision is **sent by mail**. The school does not publish a decision date.",
+      "of": "975db68e",
+      "at": [
+        "gaston-day:guide.bands[0].steps[4].detail",
+        "gaston-day:guide.bands[1].steps[5].detail",
+        "gaston-day:guide.bands[2].steps[5].detail",
+        "gaston-day:guide.bands[3].steps[6].detail"
+      ],
+      "t": "Cuando el expediente de su hijo está **completo**, el **Comité de Admisiones** lo revisa. La decisión se **envía por correo postal**. La escuela no publica una fecha de decisión."
+    },
+    {
+      "text": "The teacher form is only for children in care",
+      "of": "4759c70c",
+      "at": [
+        "gaston-day:guide.bands[0].watchOuts[0].kicker"
+      ],
+      "t": "El formulario del docente es solo para niños en guardería o escuela"
+    },
+    {
+      "text": "If your child is **not in daycare or another school** now, there is **no teacher recommendation form** to send.",
+      "of": "1e6da7e3",
+      "at": [
+        "gaston-day:guide.bands[0].watchOuts[0].text"
+      ],
+      "t": "Si su hijo **no está ahora en una guardería ni en otra escuela**, no hay **ningún formulario de recomendación del docente** que enviar."
+    },
+    {
+      "text": "No financial aid for Preschool or Pre-K",
+      "of": "33eb8257",
+      "at": [
+        "gaston-day:guide.bands[0].watchOuts[1].kicker"
+      ],
+      "t": "No hay ayuda financiera para Preschool ni Pre-K"
+    },
+    {
+      "text": "Gaston Day’s **financial aid** covers **Kindergarten through Grade 12**. It is **not offered for Preschool or Pre-K**, half day or full day.",
+      "of": "7150cf29",
+      "at": [
+        "gaston-day:guide.bands[0].watchOuts[1].text"
+      ],
+      "t": "La **ayuda financiera** de Gaston Day cubre **desde Kindergarten hasta el grado 12**. **No se ofrece para Preschool ni Pre-K**, ni de medio día ni de día completo."
+    },
+    {
+      "text": "Apply by Feb 15, the recommended date.",
+      "of": "05fef1b1",
+      "at": [
+        "gaston-day:guide.bands[0].checklistCallout.lead",
+        "gaston-day:guide.bands[1].checklistCallout.lead",
+        "gaston-day:guide.bands[2].checklistCallout.lead",
+        "gaston-day:guide.bands[3].checklistCallout.lead"
+      ],
+      "t": "Solicite antes del 15 de febrero, la fecha recomendada."
+    },
+    {
+      "text": "Review is rolling while space lasts. Preschool children should be 3, and Pre-K children 4, by Aug 15 of the year they start. The decision comes by mail.",
+      "of": "d25df4df",
+      "at": [
+        "gaston-day:guide.bands[0].checklistCallout.text"
+      ],
+      "t": "La revisión es continua mientras haya plazas. Los niños de Preschool deben tener 3 años, y los de Pre-K 4, antes del 15 de agosto del año en que empiezan. La decisión llega por correo postal."
+    },
+    {
+      "text": "A one-on-one campus tour, phone call or Zoom meeting. Best while school is in session.",
+      "of": "fb72d71d",
+      "at": [
+        "gaston-day:guide.bands[0].checklistRows[0].detail",
+        "gaston-day:guide.bands[1].checklistRows[0].detail",
+        "gaston-day:guide.bands[2].checklistRows[0].detail",
+        "gaston-day:guide.bands[3].checklistRows[0].detail"
+      ],
+      "t": "Un recorrido individual por el campus, una llamada telefónica o una reunión por Zoom. Mejor mientras hay clases."
+    },
+    {
+      "text": "Any time",
+      "of": "fec295a6",
+      "at": [
+        "gaston-day:guide.bands[0].checklistRows[0].due",
+        "gaston-day:guide.bands[1].checklistRows[0].due",
+        "gaston-day:guide.bands[2].checklistRows[0].due",
+        "gaston-day:guide.bands[3].checklistRows[0].due"
+      ],
+      "t": "En cualquier momento"
+    },
+    {
+      "text": "Preschool: 3 by August 15. Pre-K: 4 by August 15, of the year your child starts.",
+      "of": "09522c69",
+      "at": [
+        "gaston-day:guide.bands[0].checklistRows[1].detail"
+      ],
+      "t": "Preschool: 3 años antes del 15 de agosto. Pre-K: 4 años antes del 15 de agosto, del año en que su hijo empieza."
+    },
+    {
+      "text": "Apply online and pay the $75 application fee",
+      "of": "7d8f6ba4",
+      "at": [
+        "gaston-day:guide.bands[0].checklistRows[2].action",
+        "gaston-day:guide.bands[1].checklistRows[2].action",
+        "gaston-day:guide.bands[2].checklistRows[1].action",
+        "gaston-day:guide.bands[3].checklistRows[1].action"
+      ],
+      "t": "Solicitar en línea y pagar la cuota de solicitud de $75"
+    },
+    {
+      "text": "Reviewed on a rolling basis while space lasts.",
+      "of": "9e81a1e7",
+      "at": [
+        "gaston-day:guide.bands[0].checklistRows[2].detail",
+        "gaston-day:guide.bands[1].checklistRows[2].detail",
+        "gaston-day:guide.bands[2].checklistRows[1].detail",
+        "gaston-day:guide.bands[3].checklistRows[1].detail"
+      ],
+      "t": "Se revisa de forma continua mientras haya plazas."
+    },
+    {
+      "text": "Feb 15 (recommended)",
+      "of": "501afd7e",
+      "at": [
+        "gaston-day:guide.bands[0].checklistRows[2].due",
+        "gaston-day:guide.bands[1].checklistRows[2].due",
+        "gaston-day:guide.bands[2].checklistRows[1].due",
+        "gaston-day:guide.bands[3].checklistRows[1].due"
+      ],
+      "t": "15 feb (recomendado)"
+    },
+    {
+      "text": "Send the teacher recommendation form",
+      "of": "94046071",
+      "at": [
+        "gaston-day:guide.bands[0].checklistRows[3].action",
+        "gaston-day:guide.bands[1].checklistRows[3].action"
+      ],
+      "t": "Enviar el formulario de recomendación del docente"
+    },
+    {
+      "text": "Only if your child is in daycare or another school. Email it from your Admissions portal.",
+      "of": "fc8215a5",
+      "at": [
+        "gaston-day:guide.bands[0].checklistRows[3].detail"
+      ],
+      "t": "Solo si su hijo está en una guardería o en otra escuela. Envíelo por correo electrónico desde su portal de admisiones."
+    },
+    {
+      "text": "Bring your child for the readiness assessment",
+      "of": "93424216",
+      "at": [
+        "gaston-day:guide.bands[0].checklistRows[4].action"
+      ],
+      "t": "Llevar a su hijo a la evaluación de preparación"
+    },
+    {
+      "text": "One-on-one with a Lower School administrator, on campus. The school contacts you to schedule it.",
+      "of": "d2b0f1cb",
+      "at": [
+        "gaston-day:guide.bands[0].checklistRows[4].detail"
+      ],
+      "t": "Individual, con un administrador de Lower School, en el campus. La escuela se comunica con usted para programarla."
+    },
+    {
+      "text": "Scheduled by the school",
+      "of": "8ab4d28a",
+      "at": [
+        "gaston-day:guide.bands[0].checklistRows[4].due",
+        "gaston-day:guide.bands[1].checklistRows[5].due",
+        "gaston-day:guide.bands[1].checklistRows[6].due",
+        "gaston-day:guide.bands[2].checklistRows[4].due",
+        "gaston-day:guide.bands[3].checklistRows[5].due"
+      ],
+      "t": "Lo programa la escuela"
+    },
+    {
+      "text": "Sent by mail once the Admissions Committee reviews the complete file.",
+      "of": "ddbc9403",
+      "at": [
+        "gaston-day:guide.bands[0].checklistRows[5].detail",
+        "gaston-day:guide.bands[1].checklistRows[7].detail",
+        "gaston-day:guide.bands[2].checklistRows[5].detail",
+        "gaston-day:guide.bands[3].checklistRows[6].detail"
+      ],
+      "t": "Se envía por correo postal cuando el Comité de Admisiones revisa el expediente completo."
+    },
+    {
+      "text": "By mail",
+      "of": "1d541f83",
+      "at": [
+        "gaston-day:guide.bands[0].checklistRows[5].due",
+        "gaston-day:guide.bands[1].checklistRows[7].due",
+        "gaston-day:guide.bands[2].deadlines[3].value",
+        "gaston-day:guide.bands[2].checklistRows[5].due",
+        "gaston-day:guide.bands[3].deadlines[3].value",
+        "gaston-day:guide.bands[3].checklistRows[6].due"
+      ],
+      "t": "Por correo postal"
+    },
+    {
+      "text": "Lower School",
+      "of": "0921a0ca",
+      "at": [
+        "gaston-day:guide.bands[1].label"
+      ],
+      "t": "Lower School"
+    },
+    {
+      "text": "K–4 · readiness or full day",
+      "of": "e2a9d85c",
+      "at": [
+        "gaston-day:guide.bands[1].sublabel"
+      ],
+      "t": "K–4 · preparación o día completo"
+    },
+    {
+      "text": "Lower School: Kindergarten – Grade 4",
+      "of": "b582de36",
+      "at": [
+        "gaston-day:guide.bands[1].title"
+      ],
+      "t": "Lower School: Kindergarten – grado 4"
+    },
+    {
+      "text": "age cutoff: 5 for Kindergarten",
+      "of": "80c42373",
+      "at": [
+        "gaston-day:guide.bands[1].deadlines[3].label"
+      ],
+      "t": "fecha de corte por edad: 5 años para Kindergarten"
+    },
+    {
+      "text": "Submit the **online application** with the **$75 application fee**. The school reviews applications **on a rolling basis**, while space lasts, and **recommends applying by February 15**. Kindergarten children should be **5 years old by August 15** of the year they start.",
+      "of": "55df455d",
+      "at": [
+        "gaston-day:guide.bands[1].steps[1].detail"
+      ],
+      "t": "Presente la **solicitud en línea** con la **cuota de solicitud de $75**. La escuela revisa las solicitudes **de forma continua**, mientras haya plazas, y **recomienda presentar la solicitud antes del 15 de febrero**. Los niños de Kindergarten deben tener **5 años cumplidos antes del 15 de agosto** del año en que empiezan."
+    },
+    {
+      "text": "Teacher recommendation form",
+      "of": "2834aa76",
+      "at": [
+        "gaston-day:guide.bands[1].steps[2].title"
+      ],
+      "t": "Formulario de recomendación del docente"
+    },
+    {
+      "text": "After you apply, you can **email the form to your child’s teacher** from your **Admissions portal**.",
+      "of": "957bc109",
+      "at": [
+        "gaston-day:guide.bands[1].steps[2].detail"
+      ],
+      "t": "Después de solicitar, puede **enviar el formulario por correo electrónico al docente de su hijo** desde su **portal de admisiones**."
+    },
+    {
+      "text": "School records",
+      "of": "e26c829b",
+      "at": [
+        "gaston-day:guide.bands[1].steps[3].title",
+        "gaston-day:guide.bands[2].steps[3].title",
+        "gaston-day:guide.bands[3].steps[3].title",
+        "gaston-day:guide.comparison.rows[4].label"
+      ],
+      "t": "Expedientes escolares"
+    },
+    {
+      "text": "Gaston Day needs **all of your child’s school records**: classes and grades, standardized test scores, immunizations and any disciplinary reports. You can make the request in your **Admissions portal**, or ask the school official to email the records to Gaston Day.",
+      "of": "18da78c2",
+      "at": [
+        "gaston-day:guide.bands[1].steps[3].detail",
+        "gaston-day:guide.bands[2].steps[3].detail",
+        "gaston-day:guide.bands[3].steps[3].detail"
+      ],
+      "t": "Gaston Day necesita **todos los expedientes escolares de su hijo**: clases y calificaciones, resultados de pruebas estandarizadas, vacunas y cualquier informe disciplinario. Puede hacer la solicitud en su **portal de admisiones**, o pedir al responsable de la escuela que envíe los expedientes por correo electrónico a Gaston Day."
+    },
+    {
+      "text": "A readiness assessment or a day at school",
+      "of": "384b6db9",
+      "at": [
+        "gaston-day:guide.bands[1].steps[4].title"
+      ],
+      "t": "Una evaluación de preparación o un día en la escuela"
+    },
+    {
+      "text": "**Kindergarten:** the school contacts you to schedule an on-campus **readiness assessment**. It is a **one-on-one, interactive evaluation** with one of the **Lower School administrators**. **Grades 1–4:** your child spends **a full day at school**, attending class, meeting students and talking with teachers. An **admissions assessment** is part of that day.",
+      "of": "c804cf40",
+      "at": [
+        "gaston-day:guide.bands[1].steps[4].detail"
+      ],
+      "t": "**Kindergarten:** la escuela se comunica con usted para programar una **evaluación de preparación** en el campus. Es una **evaluación individual e interactiva** con uno de los **administradores de Lower School**. **Grados 1–4:** su hijo pasa **un día completo en la escuela**: asiste a clase, conoce a otros estudiantes y habla con los docentes. Una **evaluación de admisión** forma parte de ese día."
+    },
+    {
+      "text": "Kindergarten and Grades 1–4 are screened differently",
+      "of": "11601069",
+      "at": [
+        "gaston-day:guide.bands[1].watchOuts[0].kicker"
+      ],
+      "t": "Kindergarten y los grados 1–4 se evalúan de forma distinta"
+    },
+    {
+      "text": "A Kindergarten applicant has a **one-on-one readiness assessment**. A child entering **Grades 1–4** spends **a full day at school** instead, with an **admissions assessment** as part of the day.",
+      "of": "57631145",
+      "at": [
+        "gaston-day:guide.bands[1].watchOuts[0].text"
+      ],
+      "t": "Un aspirante a Kindergarten tiene una **evaluación de preparación individual**. Un niño que entra en los **grados 1–4** pasa en cambio **un día completo en la escuela**, con una **evaluación de admisión** como parte del día."
+    },
+    {
+      "text": "Review is rolling while space lasts. Kindergarten children should be 5 by Aug 15 of the year they start. Kindergarten has a readiness assessment; Grades 1–4 spend a full day at school. The decision comes by mail.",
+      "of": "a371fa30",
+      "at": [
+        "gaston-day:guide.bands[1].checklistCallout.text"
+      ],
+      "t": "La revisión es continua mientras haya plazas. Los niños de Kindergarten deben tener 5 años antes del 15 de agosto del año en que empiezan. Kindergarten tiene una evaluación de preparación; los grados 1–4 pasan un día completo en la escuela. La decisión llega por correo postal."
+    },
+    {
+      "text": "Kindergarten: 5 by August 15 of the year your child starts.",
+      "of": "045e81d7",
+      "at": [
+        "gaston-day:guide.bands[1].checklistRows[1].detail"
+      ],
+      "t": "Kindergarten: 5 años antes del 15 de agosto del año en que su hijo empieza."
+    },
+    {
+      "text": "Email it to your child’s teacher from your Admissions portal.",
+      "of": "431c10db",
+      "at": [
+        "gaston-day:guide.bands[1].checklistRows[3].detail"
+      ],
+      "t": "Envíelo por correo electrónico al docente de su hijo desde su portal de admisiones."
+    },
+    {
+      "text": "Request your child’s school records",
+      "of": "968b9e83",
+      "at": [
+        "gaston-day:guide.bands[1].checklistRows[4].action",
+        "gaston-day:guide.bands[2].checklistRows[3].action",
+        "gaston-day:guide.bands[3].checklistRows[3].action"
+      ],
+      "t": "Solicitar los expedientes escolares de su hijo"
+    },
+    {
+      "text": "Classes and grades, test scores, immunizations and any disciplinary reports.",
+      "of": "7665583d",
+      "at": [
+        "gaston-day:guide.bands[1].checklistRows[4].detail",
+        "gaston-day:guide.bands[2].checklistRows[3].detail",
+        "gaston-day:guide.bands[3].checklistRows[3].detail"
+      ],
+      "t": "Clases y calificaciones, resultados de pruebas, vacunas y cualquier informe disciplinario."
+    },
+    {
+      "text": "Kindergarten: the readiness assessment",
+      "of": "0993d908",
+      "at": [
+        "gaston-day:guide.bands[1].checklistRows[5].action"
+      ],
+      "t": "Kindergarten: la evaluación de preparación"
+    },
+    {
+      "text": "One-on-one with a Lower School administrator, on campus.",
+      "of": "f3facb7d",
+      "at": [
+        "gaston-day:guide.bands[1].checklistRows[5].detail"
+      ],
+      "t": "Individual, con un administrador de Lower School, en el campus."
+    },
+    {
+      "text": "Grades 1–4: a full day at school",
+      "of": "53581f42",
+      "at": [
+        "gaston-day:guide.bands[1].checklistRows[6].action"
+      ],
+      "t": "Grados 1–4: un día completo en la escuela"
+    },
+    {
+      "text": "Class, students and teachers, with an admissions assessment during the day.",
+      "of": "af611ac6",
+      "at": [
+        "gaston-day:guide.bands[1].checklistRows[6].detail"
+      ],
+      "t": "Clase, estudiantes y docentes, con una evaluación de admisión durante el día."
+    },
+    {
+      "text": "Middle School",
+      "of": "15441234",
+      "at": [
+        "gaston-day:guide.bands[2].label"
+      ],
+      "t": "Middle School"
+    },
+    {
+      "text": "Grades 5–8 · part of a day",
+      "of": "d5dfc4db",
+      "at": [
+        "gaston-day:guide.bands[2].sublabel"
+      ],
+      "t": "Grados 5–8 · parte de un día"
+    },
+    {
+      "text": "Middle School: Grades 5–8",
+      "of": "aa29d12e",
+      "at": [
+        "gaston-day:guide.bands[2].title"
+      ],
+      "t": "Middle School: grados 5–8"
+    },
+    {
+      "text": "decision letter — no date published",
+      "of": "c08acf5a",
+      "at": [
+        "gaston-day:guide.bands[2].deadlines[3].label",
+        "gaston-day:guide.bands[3].deadlines[3].label"
+      ],
+      "t": "carta de decisión — sin fecha publicada"
+    },
+    {
+      "text": "Submit the **online application** with the **$75 application fee**. The school reviews applications **on a rolling basis**, while space lasts, and **recommends applying by February 15**.",
+      "of": "75f84c31",
+      "at": [
+        "gaston-day:guide.bands[2].steps[1].detail",
+        "gaston-day:guide.bands[3].steps[1].detail"
+      ],
+      "t": "Presente la **solicitud en línea** con la **cuota de solicitud de $75**. La escuela revisa las solicitudes **de forma continua**, mientras haya plazas, y **recomienda presentar la solicitud antes del 15 de febrero**."
+    },
+    {
+      "text": "English and math teacher recommendation forms",
+      "of": "76a7c4f6",
+      "at": [
+        "gaston-day:guide.bands[2].steps[2].title",
+        "gaston-day:guide.bands[3].steps[2].title"
+      ],
+      "t": "Formularios de recomendación de los docentes de Inglés y Matemáticas"
+    },
+    {
+      "text": "After you apply, you can **email the forms to your child’s current English and math teachers** from your **Admissions portal**.",
+      "of": "bf238d6f",
+      "at": [
+        "gaston-day:guide.bands[2].steps[2].detail",
+        "gaston-day:guide.bands[3].steps[2].detail"
+      ],
+      "t": "Después de solicitar, puede **enviar los formularios por correo electrónico a los docentes actuales de Inglés y Matemáticas de su hijo** desde su **portal de admisiones**."
+    },
+    {
+      "text": "Part of a day at school",
+      "of": "d3a4ff0f",
+      "at": [
+        "gaston-day:guide.bands[2].steps[4].title",
+        "gaston-day:guide.bands[2].checklistRows[4].action",
+        "gaston-day:guide.bands[3].steps[5].title",
+        "gaston-day:guide.bands[3].checklistRows[5].action",
+        "gaston-day:guide.comparison.rows[5].cells.us"
+      ],
+      "t": "Parte de un día en la escuela"
+    },
+    {
+      "text": "Your child spends **part of a day at school**, attending class, meeting students and talking with teachers. During the visit, your child does some **grade-level work**, which helps the school find the right placement. The school makes **special arrangements for families who are moving** and cannot schedule a visit. No entrance test is named for Middle School.",
+      "of": "c5cfa56f",
+      "at": [
+        "gaston-day:guide.bands[2].steps[4].detail"
+      ],
+      "t": "Su hijo pasa **parte de un día en la escuela**: asiste a clase, conoce a otros estudiantes y habla con los docentes. Durante la visita, su hijo hace algunos **trabajos de su nivel de grado**, lo que ayuda a la escuela a encontrar la ubicación adecuada. La escuela hace **arreglos especiales para las familias que se mudan** y no pueden programar una visita. No se nombra ninguna prueba de ingreso para Middle School."
+    },
+    {
+      "text": "Merit scholarships for admitted students",
+      "of": "cb9b36ae",
+      "at": [
+        "gaston-day:guide.bands[2].watchOuts[0].kicker",
+        "gaston-day:guide.bands[3].watchOuts[0].kicker"
+      ],
+      "t": "Becas por mérito para estudiantes admitidos"
+    },
+    {
+      "text": "**Every admitted applicant in grades 5–11** is reviewed by the **Scholarship Committee** for merit scholarships. Students who are nominated may be asked to send **extra materials** and to come to campus for an **interview**.",
+      "of": "bb27790f",
+      "at": [
+        "gaston-day:guide.bands[2].watchOuts[0].text",
+        "gaston-day:guide.bands[3].watchOuts[0].text"
+      ],
+      "t": "El **Comité de Becas** revisa a **todos los aspirantes admitidos en los grados 5–11** para las becas por mérito. A los estudiantes nominados se les puede pedir que envíen **materiales adicionales** y que vengan al campus para una **entrevista**."
+    },
+    {
+      "text": "Review is rolling while space lasts. Two teacher forms (English and math), school records and part of a day at school complete the file. The decision comes by mail.",
+      "of": "67be1a0c",
+      "at": [
+        "gaston-day:guide.bands[2].checklistCallout.text"
+      ],
+      "t": "La revisión es continua mientras haya plazas. Dos formularios de docentes (Inglés y Matemáticas), los expedientes escolares y parte de un día en la escuela completan el expediente. La decisión llega por correo postal."
+    },
+    {
+      "text": "Send the English and math teacher forms",
+      "of": "8c0cd24c",
+      "at": [
+        "gaston-day:guide.bands[2].checklistRows[2].action",
+        "gaston-day:guide.bands[3].checklistRows[2].action"
+      ],
+      "t": "Enviar los formularios de los docentes de Inglés y Matemáticas"
+    },
+    {
+      "text": "Email them to your child’s current teachers from your Admissions portal.",
+      "of": "e0b948b2",
+      "at": [
+        "gaston-day:guide.bands[2].checklistRows[2].detail",
+        "gaston-day:guide.bands[3].checklistRows[2].detail"
+      ],
+      "t": "Envíelos por correo electrónico a los docentes actuales de su hijo desde su portal de admisiones."
+    },
+    {
+      "text": "Class, students and teachers, plus some grade-level work for placement.",
+      "of": "c9432312",
+      "at": [
+        "gaston-day:guide.bands[2].checklistRows[4].detail"
+      ],
+      "t": "Clase, estudiantes y docentes, más algunos trabajos de su nivel de grado para la ubicación."
+    },
+    {
+      "text": "Upper School",
+      "of": "bfabeb69",
+      "at": [
+        "gaston-day:guide.bands[3].label"
+      ],
+      "t": "Upper School"
+    },
+    {
+      "text": "Grades 9–12 · test score · part of a day",
+      "of": "9c6e5eeb",
+      "at": [
+        "gaston-day:guide.bands[3].sublabel"
+      ],
+      "t": "Grados 9–12 · resultado de prueba · parte de un día"
+    },
+    {
+      "text": "Upper School: Grades 9–12",
+      "of": "1df68dd2",
+      "at": [
+        "gaston-day:guide.bands[3].title"
+      ],
+      "t": "Upper School: grados 9–12"
+    },
+    {
+      "text": "A standardized test score",
+      "of": "858d69fb",
+      "at": [
+        "gaston-day:guide.bands[3].steps[4].title"
+      ],
+      "t": "El resultado de una prueba estandarizada"
+    },
+    {
+      "text": "Send a score from **one standardized test**. The school accepts the **ISEE, PSAT, SAT, PACT, ACT or SSAT**.",
+      "of": "6031937e",
+      "at": [
+        "gaston-day:guide.bands[3].steps[4].detail"
+      ],
+      "t": "Envíe el resultado de **una prueba estandarizada**. La escuela acepta el **ISEE, PSAT, SAT, PACT, ACT o SSAT**."
+    },
+    {
+      "text": "Your child spends **part of a day at school**, attending class, meeting students and talking with teachers. The school does not describe a separate admission interview.",
+      "of": "82d2b52a",
+      "at": [
+        "gaston-day:guide.bands[3].steps[5].detail"
+      ],
+      "t": "Su hijo pasa **parte de un día en la escuela**: asiste a clase, conoce a otros estudiantes y habla con los docentes. La escuela no describe una entrevista de admisión aparte."
+    },
+    {
+      "text": "International students apply through a partner",
+      "of": "32d2d335",
+      "at": [
+        "gaston-day:guide.bands[3].watchOuts[1].kicker"
+      ],
+      "t": "Los estudiantes internacionales solicitan a través de un socio"
+    },
+    {
+      "text": "International students apply to Gaston Day through the school’s **exclusive agency partner, ABC Education Group**.",
+      "of": "df67fa34",
+      "at": [
+        "gaston-day:guide.bands[3].watchOuts[1].text"
+      ],
+      "t": "Los estudiantes internacionales solicitan su ingreso en Gaston Day a través del **socio exclusivo de la escuela, la agencia ABC Education Group**."
+    },
+    {
+      "text": "Review is rolling while space lasts. Two teacher forms (English and math), school records, one test score and part of a day at school complete the file. The decision comes by mail.",
+      "of": "b061384e",
+      "at": [
+        "gaston-day:guide.bands[3].checklistCallout.text"
+      ],
+      "t": "La revisión es continua mientras haya plazas. Dos formularios de docentes (Inglés y Matemáticas), los expedientes escolares, el resultado de una prueba y parte de un día en la escuela completan el expediente. La decisión llega por correo postal."
+    },
+    {
+      "text": "Send one standardized test score",
+      "of": "32b663a8",
+      "at": [
+        "gaston-day:guide.bands[3].checklistRows[4].action"
+      ],
+      "t": "Enviar el resultado de una prueba estandarizada"
+    },
+    {
+      "text": "ISEE, PSAT, SAT, PACT, ACT or SSAT.",
+      "of": "c3852bc3",
+      "at": [
+        "gaston-day:guide.bands[3].checklistRows[4].detail"
+      ],
+      "t": "ISEE, PSAT, SAT, PACT, ACT o SSAT."
+    },
+    {
+      "text": "Class, students and teachers.",
+      "of": "ae8e3685",
+      "at": [
+        "gaston-day:guide.bands[3].checklistRows[5].detail"
+      ],
+      "t": "Clase, estudiantes y docentes."
+    },
+    {
+      "text": "Gaston Day handles aid applications through **Clarity**, which charges a **$65 application fee**. The admission and aid processes **can run at the same time**. The aid deadline is **rolling**, but funds may become **limited or unavailable toward the start of the new school year (August)**. Aid of **up to 80%** is offered for **Kindergarten through Grade 12**, not for Preschool or Pre-K.",
+      "of": "ea85aac3",
+      "at": [
+        "gaston-day:guide.aid.text"
+      ],
+      "t": "Gaston Day gestiona las solicitudes de ayuda a través de **Clarity**, que cobra una **cuota de solicitud de $65**. Los procesos de admisión y de ayuda **pueden hacerse al mismo tiempo**. El plazo de la ayuda es **continuo**, pero los fondos pueden ser **limitados o no estar disponibles hacia el inicio del nuevo año escolar (agosto)**. Se ofrece ayuda de **hasta el 80%** **desde Kindergarten hasta el grado 12**, no para Preschool ni Pre-K."
+    },
+    {
+      "text": "Rolling, while space lasts · Feb 15 recommended",
+      "of": "00ec212d",
+      "at": [
+        "gaston-day:guide.comparison.rows[0].cells.all"
+      ],
+      "t": "Continua, mientras haya plazas · 15 feb recomendado"
+    },
+    {
+      "text": "By mail, after the Admissions Committee reviews a complete file · no date published",
+      "of": "09ae2e34",
+      "at": [
+        "gaston-day:guide.comparison.rows[1].cells.all"
+      ],
+      "t": "Por correo postal, después de que el Comité de Admisiones revisa un expediente completo · sin fecha publicada"
+    },
+    {
+      "text": "Preschool: 3 by Aug 15 · Pre-K: 4 by Aug 15",
+      "of": "7b6a14dd",
+      "at": [
+        "gaston-day:guide.comparison.rows[2].cells.pspk"
+      ],
+      "t": "Preschool: 3 años antes del 15 ago · Pre-K: 4 años antes del 15 ago"
+    },
+    {
+      "text": "Kindergarten: 5 by Aug 15 · Grades 1–4: none stated",
+      "of": "a3644618",
+      "at": [
+        "gaston-day:guide.comparison.rows[2].cells.ls"
+      ],
+      "t": "Kindergarten: 5 años antes del 15 ago · grados 1–4: no se indica"
+    },
+    {
+      "text": "Teacher recommendations",
+      "of": "946ea439",
+      "at": [
+        "gaston-day:guide.comparison.rows[3].label",
+        "charlotte-prep:guide.bands[0].steps[2].title"
+      ],
+      "t": "Recomendaciones de docentes"
+    },
+    {
+      "text": "One form, only if your child is in daycare or another school",
+      "of": "3494fb5b",
+      "at": [
+        "gaston-day:guide.comparison.rows[3].cells.pspk"
+      ],
+      "t": "Un formulario, solo si su hijo está en una guardería o en otra escuela"
+    },
+    {
+      "text": "One teacher form",
+      "of": "6f8c9d1d",
+      "at": [
+        "gaston-day:guide.comparison.rows[3].cells.ls"
+      ],
+      "t": "Un formulario del docente"
+    },
+    {
+      "text": "English and math teachers",
+      "of": "d6d17d6b",
+      "at": [
+        "gaston-day:guide.comparison.rows[3].cells.ms",
+        "gaston-day:guide.comparison.rows[3].cells.us"
+      ],
+      "t": "Docentes de Inglés y Matemáticas"
+    },
+    {
+      "text": "Not listed",
+      "of": "49da925b",
+      "at": [
+        "gaston-day:guide.comparison.rows[4].cells.pspk"
+      ],
+      "t": "No figura"
+    },
+    {
+      "text": "Grades, test scores, immunizations and any disciplinary reports",
+      "of": "8020c93c",
+      "at": [
+        "gaston-day:guide.comparison.rows[4].cells.ls",
+        "gaston-day:guide.comparison.rows[4].cells.ms",
+        "gaston-day:guide.comparison.rows[4].cells.us"
+      ],
+      "t": "Calificaciones, resultados de pruebas, vacunas y cualquier informe disciplinario"
+    },
+    {
+      "text": "Screening and visit",
+      "of": "444b6f11",
+      "at": [
+        "gaston-day:guide.comparison.rows[5].label"
+      ],
+      "t": "Evaluación y visita"
+    },
+    {
+      "text": "One-on-one readiness assessment",
+      "of": "5d2f35f8",
+      "at": [
+        "gaston-day:guide.comparison.rows[5].cells.pspk"
+      ],
+      "t": "Evaluación de preparación individual"
+    },
+    {
+      "text": "Kindergarten: one-on-one readiness assessment · Grades 1–4: a full day at school with an admissions assessment",
+      "of": "68022e09",
+      "at": [
+        "gaston-day:guide.comparison.rows[5].cells.ls"
+      ],
+      "t": "Kindergarten: evaluación de preparación individual · grados 1–4: un día completo en la escuela con una evaluación de admisión"
+    },
+    {
+      "text": "Part of a day at school, with grade-level work",
+      "of": "741717f8",
+      "at": [
+        "gaston-day:guide.comparison.rows[5].cells.ms"
+      ],
+      "t": "Parte de un día en la escuela, con trabajos de su nivel de grado"
+    },
+    {
+      "text": "No named test · one-on-one readiness assessment",
+      "of": "151a0d97",
+      "at": [
+        "gaston-day:guide.comparison.rows[6].cells.pspk"
+      ],
+      "t": "Ninguna prueba nombrada · evaluación de preparación individual"
+    },
+    {
+      "text": "No named test · readiness assessment (K) or admissions assessment (Grades 1–4)",
+      "of": "64b3c5be",
+      "at": [
+        "gaston-day:guide.comparison.rows[6].cells.ls"
+      ],
+      "t": "Ninguna prueba nombrada · evaluación de preparación (K) o evaluación de admisión (grados 1–4)"
+    },
+    {
+      "text": "None named",
+      "of": "d33aecfa",
+      "at": [
+        "gaston-day:guide.comparison.rows[6].cells.ms"
+      ],
+      "t": "No se nombra ninguna"
+    },
+    {
+      "text": "A score from the ISEE, PSAT, SAT, PACT, ACT or SSAT",
+      "of": "4055b749",
+      "at": [
+        "gaston-day:guide.comparison.rows[6].cells.us"
+      ],
+      "t": "El resultado del ISEE, PSAT, SAT, PACT, ACT o SSAT"
+    },
+    {
+      "text": "Application fee",
+      "of": "b01f638d",
+      "at": [
+        "gaston-day:guide.comparison.rows[7].label"
+      ],
+      "t": "Cuota de solicitud"
+    },
+    {
+      "text": "Testing fee",
+      "of": "50d33e3f",
+      "at": [
+        "gaston-day:guide.comparison.rows[8].label"
+      ],
+      "t": "Cuota de las pruebas"
+    },
+    {
+      "text": "Not stated",
+      "of": "c8c2d3e5",
+      "at": [
+        "gaston-day:guide.comparison.rows[8].cells.all"
+      ],
+      "t": "No indicado"
+    },
+    {
+      "text": "New-student deposit",
+      "of": "7102aa3d",
+      "at": [
+        "gaston-day:guide.comparison.rows[9].label"
+      ],
+      "t": "Depósito para estudiantes nuevos"
+    },
+    {
+      "text": "Not stated · the 2026–2027 schedule lists only re-enrolling deposits, such as $1,150 for K–4",
+      "of": "e2c19bfb",
+      "at": [
+        "gaston-day:guide.comparison.rows[9].cells.all"
+      ],
+      "t": "No indicado · el calendario de cuotas 2026–2027 solo incluye depósitos de rematriculación, como $1,150 para K–4"
+    },
+    {
+      "text": "Financial aid",
+      "of": "d9077902",
+      "at": [
+        "gaston-day:guide.comparison.rows[10].label"
+      ],
+      "t": "Ayuda financiera"
+    },
+    {
+      "text": "Rolling, through Clarity ($65 fee) · up to 80%, Kindergarten through Grade 12 only",
+      "of": "ffc6fe06",
+      "at": [
+        "gaston-day:guide.comparison.rows[10].cells.all"
+      ],
+      "t": "Continua, a través de Clarity (cuota de $65) · hasta el 80%, solo desde Kindergarten hasta el grado 12"
+    },
+    {
+      "text": "2001 Gaston Day School Rd., Gastonia, NC 28056 · 704-864-7744 ext. 414",
+      "of": "59e5bff0",
+      "at": [
+        "gaston-day:guide.contacts.address"
+      ],
+      "t": "2001 Gaston Day School Rd., Gastonia, NC 28056 · 704-864-7744 ext. 414"
+    },
+    {
+      "text": "Director of Admissions · knapp@gastonday.org · 704-864-7744 ext. 414",
+      "of": "fd7b8bcb",
+      "at": [
+        "gaston-day:guide.contacts.people[0].detail"
+      ],
+      "t": "Director de Admisiones · knapp@gastonday.org · 704-864-7744 ext. 414"
+    },
+    {
+      "text": "Associate Director of Admissions · sgibson@gastonday.org · 704-864-7744 ext. 412",
+      "of": "ced94d80",
+      "at": [
+        "gaston-day:guide.contacts.people[1].detail"
+      ],
+      "t": "Director asociado de Admisiones · sgibson@gastonday.org · 704-864-7744 ext. 412"
+    },
+    {
+      "text": "Apply: the online application at gastonday.org · teacher forms (and, from Kindergarten up, records requests) then go out from your Admissions portal",
+      "of": "786f722d",
+      "at": [
+        "gaston-day:guide.checklist.portalNote"
+      ],
+      "t": "Solicitar: la solicitud en línea en gastonday.org · los formularios de los docentes (y, desde Kindergarten en adelante, las solicitudes de expedientes) se envían luego desde su portal de admisiones"
+    },
+    {
+      "text": "Apply for financial aid through Clarity, which charges a $65 application fee.",
+      "of": "98f6dda2",
+      "at": [
+        "gaston-day:guide.checklist.aidPanel.items[0]"
+      ],
+      "t": "Solicite la ayuda financiera a través de Clarity, que cobra una cuota de solicitud de $65."
+    },
+    {
+      "text": "The aid deadline is rolling, but funds may run short toward the start of the school year (August).",
+      "of": "a20d65d1",
+      "at": [
+        "gaston-day:guide.checklist.aidPanel.items[1]"
+      ],
+      "t": "El plazo de la ayuda es continuo, pero los fondos pueden escasear hacia el inicio del año escolar (agosto)."
+    },
+    {
+      "text": "Aid of up to 80% is offered for Kindergarten through Grade 12, not for Preschool or Pre-K.",
+      "of": "cba7c0ad",
+      "at": [
+        "gaston-day:guide.checklist.aidPanel.items[2]"
+      ],
+      "t": "Se ofrece ayuda de hasta el 80% desde Kindergarten hasta el grado 12, no para Preschool ni Pre-K."
+    },
+    {
+      "text": "Kevin Napp, Director of Admissions — 704-864-7744 ext. 414 · knapp@gastonday.org",
+      "of": "134253c4",
+      "at": [
+        "gaston-day:guide.checklist.contactPanel.lines[0]"
+      ],
+      "t": "Kevin Napp, Director de Admisiones — 704-864-7744 ext. 414 · knapp@gastonday.org"
+    },
+    {
+      "text": "Susan Gibson, Associate Director of Admissions — 704-864-7744 ext. 412 · sgibson@gastonday.org",
+      "of": "2a771f7d",
+      "at": [
+        "gaston-day:guide.checklist.contactPanel.lines[1]"
+      ],
+      "t": "Susan Gibson, Director asociado de Admisiones — 704-864-7744 ext. 412 · sgibson@gastonday.org"
+    },
+    {
+      "text": "2001 Gaston Day School Rd., Gastonia, NC 28056",
+      "of": "b9e45ab2",
+      "at": [
+        "gaston-day:guide.checklist.contactPanel.lines[2]"
+      ],
+      "t": "2001 Gaston Day School Rd., Gastonia, NC 28056"
+    },
+    {
+      "text": "This is the 2027–28 entry cycle as published on gastonday.org, retrieved December 19, 2026, from the school’s admission, events, visit, cost and financial aid, scholarships and international pages and its 2026–2027 fee schedule. Gaston Day reviews applications on a rolling basis and recommends applying by February 15; it publishes no dated deadline. Check the live site before acting. Compiled by Charlotte School Compare; not affiliated with Gaston Day School.",
+      "of": "96136270",
+      "at": [
+        "gaston-day:guide.checklist.disclaimer"
+      ],
+      "t": "Este es el ciclo de ingreso 2027–28 según se publica en gastonday.org, consultado el 19 de diciembre de 2026, en las páginas de admisión, eventos, visitas, costos y ayuda financiera, becas y estudiantes internacionales de la escuela, y en su calendario de cuotas 2026–2027. Gaston Day revisa las solicitudes de forma continua y recomienda presentar la solicitud antes del 15 de febrero; no publica ninguna fecha límite. Verifique el sitio en vivo antes de actuar. Compilado por Charlotte School Compare; sin afiliación con Gaston Day School."
+    },
+    {
       "text": "Pick your child's entry point and the guide personalizes: the steps in order, the 2027–28 deadlines, and the testing for that band — plus a printable checklist to take with you. The calendar breaks once, at Kindergarten→1; the test changes twice more inside the Grades 1–8 band.",
       "of": "dba916a3",
       "at": [
@@ -11828,14 +13061,6 @@
         "charlotte-prep:guide.bands[0].steps[1].detail"
       ],
       "t": "Inicie la solicitud en el **portal de admisiones de FACTS**; la **cuota de solicitud de $100** no es reembolsable. El 2 de enero es la fecha límite **prioritaria**: dos semanas antes que los grados 1–8."
-    },
-    {
-      "text": "Teacher recommendations",
-      "of": "946ea439",
-      "at": [
-        "charlotte-prep:guide.bands[0].steps[2].title"
-      ],
-      "t": "Recomendaciones de docentes"
     },
     {
       "text": "Enter your child’s current teacher’s email in the portal and the recommendation form goes to them online. The school does not state how many recommendations it needs.",

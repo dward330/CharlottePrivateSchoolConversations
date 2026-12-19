@@ -4437,8 +4437,8 @@ export const VALUE_METRICS: ValueMetric[] = [
   },
   // ---- Admissions (plan `admissionscompare`, design approved 2026-12-08) ----
   // Nineteen rows in five groups, every one for all 13 roster schools. Cells
-  // restate src/data/admissionsPrograms/<slug>.ts for the ten guide schools and
-  // source-material/admissions/_compare/ for the other three, and `check:admrows`
+  // restate src/data/admissionsPrograms/<slug>.ts for the eleven guide schools and
+  // source-material/admissions/_compare/ for the other two, and `check:admrows`
   // holds every date and fee to them. A null cell is structural: it renders from
   // `needsDivisions` + BRANDS ("Ends at grade 8", "Starts at grade 9", "No TK").
   // Every other cell carries a `school` qual. Roll the cycle with
@@ -4476,7 +4476,7 @@ export const VALUE_METRICS: ValueMetric[] = [
       'charlotte-prep': 'TK; priority deadline',
       'covenant-day': 'JK; priority deadline',
       'davidson-day': 'Junior Kindergarten',
-      'gaston-day': 'Pre-K; priority date Feb 15',
+      'gaston-day': 'Pre-K; recommended date Feb 15',
       'hickory-grove-christian': 'TK; opens to the public Nov 16, 2026',
       'providence-day': 'TK; same date as K',
     },
@@ -4628,7 +4628,7 @@ export const VALUE_METRICS: ValueMetric[] = [
       'carmel-christian': 'early deadline Dec 2, 2026, with $100 off the fee',
       'charlotte-prep': 'priority deadline; later applications still possible',
       'covenant-day': 'priority deadline',
-      'gaston-day': 'priority date Feb 15, every grade',
+      'gaston-day': 'recommended date Feb 15, every grade',
       'hickory-grove-christian': 'opens to the public Nov 16, 2026',
     },
     quals: {
@@ -4796,7 +4796,7 @@ export const VALUE_METRICS: ValueMetric[] = [
       cannon: 'first round; rolling after',
       'charlotte-prep': 'priority deadline',
       'covenant-day': 'priority deadline; rolling after',
-      'gaston-day': 'priority date Feb 15',
+      'gaston-day': 'recommended date Feb 15',
       'hickory-grove-christian': 'opens to the public Nov 16, 2026',
     },
     quals: {
@@ -4963,7 +4963,7 @@ export const VALUE_METRICS: ValueMetric[] = [
       cannon: 'first round; rolling after',
       'charlotte-catholic': 'priority round for all MACS schools; rolling after',
       'covenant-day': 'priority deadline; rolling after',
-      'gaston-day': 'priority date Feb 15',
+      'gaston-day': 'recommended date Feb 15',
       'hickory-grove-christian': 'opens to the public Nov 16, 2026',
     },
     quals: {

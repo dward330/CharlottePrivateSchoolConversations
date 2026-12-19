@@ -21,6 +21,7 @@
         "covenant-day:guide.cycle",
         "carmel-christian:guide.cycle",
         "hickory-grove-christian:guide.cycle",
+        "gaston-day:guide.cycle",
         "trinity-episcopal:guide.cycle",
         "charlotte-prep:guide.cycle"
       ]
@@ -1278,6 +1279,7 @@
         "covenant-day:guide.aid.title",
         "carmel-christian:guide.aid.title",
         "hickory-grove-christian:guide.aid.title",
+        "gaston-day:guide.aid.title",
         "trinity-episcopal:guide.aid.title",
         "charlotte-prep:guide.aid.title"
       ]
@@ -1301,6 +1303,7 @@
         "covenant-day:guide.aid.button",
         "carmel-christian:guide.aid.button",
         "hickory-grove-christian:guide.aid.button",
+        "gaston-day:guide.aid.button",
         "trinity-episcopal:guide.aid.button",
         "charlotte-prep:guide.aid.button"
       ]
@@ -1317,6 +1320,7 @@
         "covenant-day:guide.comparison.kicker",
         "carmel-christian:guide.comparison.kicker",
         "hickory-grove-christian:guide.comparison.kicker",
+        "gaston-day:guide.comparison.kicker",
         "trinity-episcopal:guide.comparison.kicker",
         "charlotte-prep:guide.comparison.kicker"
       ]
@@ -1333,6 +1337,7 @@
         "covenant-day:guide.comparison.title",
         "carmel-christian:guide.comparison.title",
         "hickory-grove-christian:guide.comparison.title",
+        "gaston-day:guide.comparison.title",
         "trinity-episcopal:guide.comparison.title",
         "charlotte-prep:guide.comparison.title"
       ]
@@ -1456,6 +1461,7 @@
         "covenant-day:guide.contacts.kicker",
         "carmel-christian:guide.contacts.kicker",
         "hickory-grove-christian:guide.contacts.kicker",
+        "gaston-day:guide.contacts.kicker",
         "trinity-episcopal:guide.contacts.kicker",
         "charlotte-prep:guide.contacts.kicker"
       ]
@@ -1472,6 +1478,7 @@
         "covenant-day:guide.contacts.title",
         "carmel-christian:guide.contacts.title",
         "hickory-grove-christian:guide.contacts.title",
+        "gaston-day:guide.contacts.title",
         "charlotte-prep:guide.contacts.title"
       ]
     },
@@ -1564,6 +1571,7 @@
         "covenant-day:guide.checklist.aidPanel.kicker",
         "carmel-christian:guide.checklist.aidPanel.kicker",
         "hickory-grove-christian:guide.checklist.aidPanel.kicker",
+        "gaston-day:guide.checklist.aidPanel.kicker",
         "trinity-episcopal:guide.checklist.aidPanel.kicker",
         "charlotte-prep:guide.checklist.aidPanel.kicker"
       ]
@@ -1593,6 +1601,7 @@
         "covenant-day:guide.checklist.contactPanel.kicker",
         "carmel-christian:guide.checklist.contactPanel.kicker",
         "hickory-grove-christian:guide.checklist.contactPanel.kicker",
+        "gaston-day:guide.checklist.contactPanel.kicker",
         "charlotte-prep:guide.checklist.contactPanel.kicker"
       ]
     },
@@ -1852,7 +1861,8 @@
         "charlotte-latin:guide.bands[0].steps[6].title",
         "charlotte-latin:guide.bands[1].steps[5].title",
         "charlotte-latin:guide.bands[2].steps[6].title",
-        "charlotte-latin:guide.bands[3].steps[6].title"
+        "charlotte-latin:guide.bands[3].steps[6].title",
+        "gaston-day:guide.comparison.rows[1].label"
       ]
     },
     {
@@ -3263,7 +3273,15 @@
         "hickory-grove-christian:guide.bands[3].checklistRows[7].due",
         "hickory-grove-christian:guide.bands[3].checklistRows[8].due",
         "hickory-grove-christian:guide.bands[3].checklistRows[9].due",
-        "hickory-grove-christian:guide.bands[3].checklistRows[10].due"
+        "hickory-grove-christian:guide.bands[3].checklistRows[10].due",
+        "gaston-day:guide.bands[0].checklistRows[3].due",
+        "gaston-day:guide.bands[1].checklistRows[3].due",
+        "gaston-day:guide.bands[1].checklistRows[4].due",
+        "gaston-day:guide.bands[2].checklistRows[2].due",
+        "gaston-day:guide.bands[2].checklistRows[3].due",
+        "gaston-day:guide.bands[3].checklistRows[2].due",
+        "gaston-day:guide.bands[3].checklistRows[3].due",
+        "gaston-day:guide.bands[3].checklistRows[4].due"
       ]
     },
     {
@@ -4764,7 +4782,8 @@
       "t": "Prova d'ingresso",
       "of": "d2dbb321",
       "at": [
-        "charlotte-country-day:guide.comparison.rows[1].label"
+        "charlotte-country-day:guide.comparison.rows[1].label",
+        "gaston-day:guide.comparison.rows[6].label"
       ]
     },
     {
@@ -5146,7 +5165,12 @@
         "cannon:guide.bands[0].checklistRows[8].due",
         "cannon:guide.bands[1].deadlines[1].value",
         "cannon:guide.bands[1].checklistRows[7].due",
-        "cannon:guide.comparison.rows[1].cells.all"
+        "cannon:guide.comparison.rows[1].cells.all",
+        "gaston-day:guide.stats[1].value",
+        "gaston-day:guide.bands[0].deadlines[0].value",
+        "gaston-day:guide.bands[1].deadlines[0].value",
+        "gaston-day:guide.bands[2].deadlines[0].value",
+        "gaston-day:guide.bands[3].deadlines[0].value"
       ]
     },
     {
@@ -5404,14 +5428,18 @@
         "carmel-christian:guide.bands[0].checklistRows[1].due",
         "carmel-christian:guide.bands[1].checklistRows[0].due",
         "carmel-christian:guide.bands[2].checklistRows[0].due",
-        "hickory-grove-christian:guide.bands[0].checklistRows[1].due"
+        "hickory-grove-christian:guide.bands[0].checklistRows[1].due",
+        "gaston-day:guide.bands[0].checklistRows[1].due",
+        "gaston-day:guide.bands[1].checklistRows[1].due"
       ]
     },
     {
       "t": "Verificare il requisito di età",
       "of": "e867e128",
       "at": [
-        "cannon:guide.bands[0].checklistRows[1].action"
+        "cannon:guide.bands[0].checklistRows[1].action",
+        "gaston-day:guide.bands[0].checklistRows[1].action",
+        "gaston-day:guide.bands[1].checklistRows[1].action"
       ]
     },
     {
@@ -5552,7 +5580,11 @@
       "of": "a82f7f12",
       "at": [
         "cannon:guide.bands[0].checklistRows[9].action",
-        "cannon:guide.bands[1].checklistRows[8].action"
+        "cannon:guide.bands[1].checklistRows[8].action",
+        "gaston-day:guide.bands[0].checklistRows[5].action",
+        "gaston-day:guide.bands[1].checklistRows[7].action",
+        "gaston-day:guide.bands[2].checklistRows[5].action",
+        "gaston-day:guide.bands[3].checklistRows[6].action"
       ]
     },
     {
@@ -5620,7 +5652,8 @@
       "of": "25e476d3",
       "at": [
         "cannon:guide.comparison.rows[0].label",
-        "carmel-christian:guide.comparison.rows[0].label"
+        "carmel-christian:guide.comparison.rows[0].label",
+        "gaston-day:guide.comparison.rows[0].label"
       ]
     },
     {
@@ -5669,7 +5702,8 @@
       "t": "Requisito di età",
       "of": "7e98538f",
       "at": [
-        "cannon:guide.comparison.rows[4].label"
+        "cannon:guide.comparison.rows[4].label",
+        "gaston-day:guide.comparison.rows[2].label"
       ]
     },
     {
@@ -5683,7 +5717,9 @@
       "t": "Nessuno indicato",
       "of": "0800c0a2",
       "at": [
-        "cannon:guide.comparison.rows[4].cells.g112"
+        "cannon:guide.comparison.rows[4].cells.g112",
+        "gaston-day:guide.comparison.rows[2].cells.ms",
+        "gaston-day:guide.comparison.rows[2].cells.us"
       ]
     },
     {
@@ -6006,7 +6042,15 @@
         "hickory-grove-christian:guide.bands[0].steps[3].tag",
         "hickory-grove-christian:guide.bands[1].steps[2].tag",
         "hickory-grove-christian:guide.bands[2].steps[2].tag",
-        "hickory-grove-christian:guide.bands[3].steps[2].tag"
+        "hickory-grove-christian:guide.bands[3].steps[2].tag",
+        "gaston-day:guide.bands[0].steps[2].tag",
+        "gaston-day:guide.bands[1].steps[2].tag",
+        "gaston-day:guide.bands[1].steps[3].tag",
+        "gaston-day:guide.bands[2].steps[2].tag",
+        "gaston-day:guide.bands[2].steps[3].tag",
+        "gaston-day:guide.bands[3].steps[2].tag",
+        "gaston-day:guide.bands[3].steps[3].tag",
+        "gaston-day:guide.bands[3].steps[4].tag"
       ]
     },
     {
@@ -8358,7 +8402,12 @@
         "hickory-grove-christian:guide.bands[0].checklistRows[9].due",
         "hickory-grove-christian:guide.bands[1].checklistRows[10].due",
         "hickory-grove-christian:guide.bands[2].checklistRows[13].due",
-        "hickory-grove-christian:guide.bands[3].checklistRows[14].due"
+        "hickory-grove-christian:guide.bands[3].checklistRows[14].due",
+        "gaston-day:guide.stats[0].value",
+        "gaston-day:guide.bands[0].deadlines[2].value",
+        "gaston-day:guide.bands[1].deadlines[2].value",
+        "gaston-day:guide.bands[2].deadlines[2].value",
+        "gaston-day:guide.bands[3].deadlines[2].value"
       ]
     },
     {
@@ -9584,6 +9633,1055 @@
       ]
     },
     {
+      "t": "Scegli il punto di ingresso di tuo figlio e la guida si adatta: i passaggi in ordine, cosa chiede ogni divisione e una check-list stampabile da portare con te. Gaston Day valuta le domande su base continua finché ci sono posti, e consiglia di presentare la domanda entro il 15 febbraio.",
+      "of": "a448a508",
+      "at": [
+        "gaston-day:guide.headline"
+      ]
+    },
+    {
+      "t": "domande valutate finché ci sono posti, per ogni classe",
+      "of": "af4a4da7",
+      "at": [
+        "gaston-day:guide.stats[0].label"
+      ]
+    },
+    {
+      "t": "data consigliata per la domanda — non è una scadenza",
+      "of": "9f446708",
+      "at": [
+        "gaston-day:guide.stats[1].label",
+        "gaston-day:guide.bands[0].deadlines[0].label",
+        "gaston-day:guide.bands[1].deadlines[0].label",
+        "gaston-day:guide.bands[2].deadlines[0].label",
+        "gaston-day:guide.bands[3].deadlines[0].label"
+      ]
+    },
+    {
+      "t": "$75",
+      "of": "5e78617b",
+      "at": [
+        "gaston-day:guide.stats[2].value",
+        "gaston-day:guide.bands[0].deadlines[1].value",
+        "gaston-day:guide.bands[1].deadlines[1].value",
+        "gaston-day:guide.bands[2].deadlines[1].value",
+        "gaston-day:guide.bands[3].deadlines[1].value",
+        "gaston-day:guide.comparison.rows[7].cells.all"
+      ]
+    },
+    {
+      "t": "quota per la domanda, per ogni divisione",
+      "of": "63cb41d3",
+      "at": [
+        "gaston-day:guide.stats[2].label",
+        "gaston-day:guide.bands[0].deadlines[1].label",
+        "gaston-day:guide.bands[1].deadlines[1].label",
+        "gaston-day:guide.bands[2].deadlines[1].label",
+        "gaston-day:guide.bands[3].deadlines[1].label"
+      ]
+    },
+    {
+      "t": "Valutazione continua, con una data consigliata.",
+      "of": "f897b4f0",
+      "at": [
+        "gaston-day:guide.rules[0].title"
+      ]
+    },
+    {
+      "t": "Gaston Day valuta le domande durante tutto l’anno, finché ci sono posti. Consiglia di presentare la domanda entro il 15 febbraio. È una data suggerita, non una scadenza.",
+      "of": "ee542683",
+      "at": [
+        "gaston-day:guide.rules[0].text"
+      ]
+    },
+    {
+      "t": "Si valuta solo un fascicolo completo.",
+      "of": "2dc63568",
+      "at": [
+        "gaston-day:guide.rules[1].title"
+      ]
+    },
+    {
+      "t": "La Commissione Ammissioni valuta un fascicolo una volta completo, e la decisione viene inviata per posta. La scuola non pubblica una data per la decisione.",
+      "of": "24a271d1",
+      "at": [
+        "gaston-day:guide.rules[1].text"
+      ]
+    },
+    {
+      "t": "Una famiglia può visitare la scuola o incontrare il team delle ammissioni in qualsiasi momento. Poi ogni divisione inizia allo stesso modo: si presenta la domanda online con la quota di $75, possibilmente entro il 15 febbraio. Dal Kindergarten in su, i moduli per gli insegnanti e le richieste dei documenti scolastici partono poi dal tuo portale ammissioni. La Early School invia un modulo per l’insegnante solo per un bambino che frequenta un asilo nido o un’altra scuola, e non prevede una richiesta di documenti. Ciò che cambia è la selezione. Preschool, Pre-K e Kindergarten prevedono una valutazione di prontezza. Le classi 1–4 trascorrono un’intera giornata a scuola, e le classi 5–12 una parte della giornata. La Upper School invia anche il punteggio di un test. Ogni divisione si conclude con la valutazione della Commissione Ammissioni e una decisione per posta.",
+      "of": "ab6c2682",
+      "at": [
+        "gaston-day:guide.spineNote"
+      ]
+    },
+    {
+      "t": "Early School",
+      "of": "d0a93a68",
+      "at": [
+        "gaston-day:guide.bands[0].label"
+      ]
+    },
+    {
+      "t": "Preschool e Pre-K · valutazione di prontezza",
+      "of": "c8a238a2",
+      "at": [
+        "gaston-day:guide.bands[0].sublabel"
+      ]
+    },
+    {
+      "t": "Early School: Preschool e Pre-K",
+      "of": "ad21efb3",
+      "at": [
+        "gaston-day:guide.bands[0].title"
+      ]
+    },
+    {
+      "t": "domande valutate finché ci sono posti",
+      "of": "2d2b3b45",
+      "at": [
+        "gaston-day:guide.bands[0].deadlines[2].label",
+        "gaston-day:guide.bands[1].deadlines[2].label",
+        "gaston-day:guide.bands[2].deadlines[2].label",
+        "gaston-day:guide.bands[3].deadlines[2].label"
+      ]
+    },
+    {
+      "t": "15 agosto",
+      "of": "f2edfac6",
+      "at": [
+        "gaston-day:guide.bands[0].deadlines[3].value",
+        "gaston-day:guide.bands[1].deadlines[3].value"
+      ]
+    },
+    {
+      "t": "limite di età: 3 anni per la Preschool, 4 per il Pre-K",
+      "of": "72ddb3f8",
+      "at": [
+        "gaston-day:guide.bands[0].deadlines[3].label"
+      ]
+    },
+    {
+      "t": "Visitare la scuola o incontrare il team delle ammissioni",
+      "of": "efa58384",
+      "at": [
+        "gaston-day:guide.bands[0].steps[0].title",
+        "gaston-day:guide.bands[0].checklistRows[0].action",
+        "gaston-day:guide.bands[1].steps[0].title",
+        "gaston-day:guide.bands[1].checklistRows[0].action",
+        "gaston-day:guide.bands[2].steps[0].title",
+        "gaston-day:guide.bands[2].checklistRows[0].action",
+        "gaston-day:guide.bands[3].steps[0].title",
+        "gaston-day:guide.bands[3].checklistRows[0].action"
+      ]
+    },
+    {
+      "t": "in qualsiasi momento",
+      "of": "aef94486",
+      "at": [
+        "gaston-day:guide.bands[0].steps[0].tag",
+        "gaston-day:guide.bands[1].steps[0].tag",
+        "gaston-day:guide.bands[2].steps[0].tag",
+        "gaston-day:guide.bands[3].steps[0].tag"
+      ]
+    },
+    {
+      "t": "Prenota una **visita individuale del campus**, una **telefonata** o un **incontro su Zoom** con il team delle ammissioni tramite il sito web della scuola. La scuola suggerisce di visitarla **durante le lezioni**. Una visita include un **giro del campus** e la possibilità di **osservare classi e insegnanti**. Non è indicata alcuna data per un prossimo open day.",
+      "of": "98755038",
+      "at": [
+        "gaston-day:guide.bands[0].steps[0].detail",
+        "gaston-day:guide.bands[1].steps[0].detail",
+        "gaston-day:guide.bands[2].steps[0].detail",
+        "gaston-day:guide.bands[3].steps[0].detail"
+      ]
+    },
+    {
+      "t": "Presentare la domanda online e pagare la quota di $75",
+      "of": "4b48cc8e",
+      "at": [
+        "gaston-day:guide.bands[0].steps[1].title",
+        "gaston-day:guide.bands[1].steps[1].title",
+        "gaston-day:guide.bands[2].steps[1].title",
+        "gaston-day:guide.bands[3].steps[1].title"
+      ]
+    },
+    {
+      "t": "consigliato entro il 15 febbraio",
+      "of": "fd6a00fb",
+      "at": [
+        "gaston-day:guide.bands[0].steps[1].tag",
+        "gaston-day:guide.bands[1].steps[1].tag",
+        "gaston-day:guide.bands[2].steps[1].tag",
+        "gaston-day:guide.bands[3].steps[1].tag"
+      ]
+    },
+    {
+      "t": "Invia la **domanda online** con la **quota per la domanda di $75**. La scuola valuta le domande **su base continua**, finché ci sono posti, e **consiglia di presentarle entro il 15 febbraio**. I bambini della Preschool devono avere **3 anni entro il 15 agosto** dell’anno in cui iniziano. I bambini del Pre-K devono avere **4 anni entro il 15 agosto**.",
+      "of": "fde8a629",
+      "at": [
+        "gaston-day:guide.bands[0].steps[1].detail"
+      ]
+    },
+    {
+      "t": "Modulo di raccomandazione dell’insegnante, se tuo figlio frequenta già un servizio",
+      "of": "1889f94e",
+      "at": [
+        "gaston-day:guide.bands[0].steps[2].title"
+      ]
+    },
+    {
+      "t": "Questo modulo serve **solo se tuo figlio frequenta ora un asilo nido o un’altra scuola**. Dopo aver presentato la domanda, puoi **inviarlo via e-mail all’insegnante di tuo figlio** dal tuo **portale ammissioni**.",
+      "of": "18e0a7e8",
+      "at": [
+        "gaston-day:guide.bands[0].steps[2].detail"
+      ]
+    },
+    {
+      "t": "Una valutazione di prontezza nel campus",
+      "of": "ad5afe93",
+      "at": [
+        "gaston-day:guide.bands[0].steps[3].title"
+      ]
+    },
+    {
+      "t": "fissata dalla scuola",
+      "of": "d1be3fea",
+      "at": [
+        "gaston-day:guide.bands[0].steps[3].tag",
+        "gaston-day:guide.bands[1].steps[4].tag",
+        "gaston-day:guide.bands[2].steps[4].tag",
+        "gaston-day:guide.bands[3].steps[5].tag"
+      ]
+    },
+    {
+      "t": "La scuola **ti contatta per fissare** nel campus una valutazione della **prontezza di tuo figlio per la Preschool o il Pre-K**. È una **valutazione individuale e interattiva** con uno degli **amministratori della Lower School**.",
+      "of": "0d3ade60",
+      "at": [
+        "gaston-day:guide.bands[0].steps[3].detail"
+      ]
+    },
+    {
+      "t": "Valutazione e decisione della Commissione Ammissioni",
+      "of": "aeeb854b",
+      "at": [
+        "gaston-day:guide.bands[0].steps[4].title",
+        "gaston-day:guide.bands[1].steps[5].title",
+        "gaston-day:guide.bands[2].steps[5].title",
+        "gaston-day:guide.bands[3].steps[6].title"
+      ]
+    },
+    {
+      "t": "per posta",
+      "of": "9438e1e3",
+      "at": [
+        "gaston-day:guide.bands[0].steps[4].tag",
+        "gaston-day:guide.bands[1].steps[5].tag",
+        "gaston-day:guide.bands[2].steps[5].tag",
+        "gaston-day:guide.bands[3].steps[6].tag"
+      ]
+    },
+    {
+      "t": "Quando il fascicolo di tuo figlio è **completo**, la **Commissione Ammissioni** lo valuta. La decisione viene **inviata per posta**. La scuola non pubblica una data per la decisione.",
+      "of": "975db68e",
+      "at": [
+        "gaston-day:guide.bands[0].steps[4].detail",
+        "gaston-day:guide.bands[1].steps[5].detail",
+        "gaston-day:guide.bands[2].steps[5].detail",
+        "gaston-day:guide.bands[3].steps[6].detail"
+      ]
+    },
+    {
+      "t": "Il modulo per l’insegnante serve solo per i bambini che frequentano già un servizio",
+      "of": "4759c70c",
+      "at": [
+        "gaston-day:guide.bands[0].watchOuts[0].kicker"
+      ]
+    },
+    {
+      "t": "Se tuo figlio **non frequenta ora un asilo nido o un’altra scuola**, non c’è **alcun modulo di raccomandazione dell’insegnante** da inviare.",
+      "of": "1e6da7e3",
+      "at": [
+        "gaston-day:guide.bands[0].watchOuts[0].text"
+      ]
+    },
+    {
+      "t": "Nessun aiuto finanziario per Preschool o Pre-K",
+      "of": "33eb8257",
+      "at": [
+        "gaston-day:guide.bands[0].watchOuts[1].kicker"
+      ]
+    },
+    {
+      "t": "Gli **aiuti finanziari** di Gaston Day coprono **dal Kindergarten alla classe 12**. **Non sono offerti per Preschool o Pre-K**, né a mezza giornata né a giornata intera.",
+      "of": "7150cf29",
+      "at": [
+        "gaston-day:guide.bands[0].watchOuts[1].text"
+      ]
+    },
+    {
+      "t": "Presenta la domanda entro il 15 febbraio, la data consigliata.",
+      "of": "05fef1b1",
+      "at": [
+        "gaston-day:guide.bands[0].checklistCallout.lead",
+        "gaston-day:guide.bands[1].checklistCallout.lead",
+        "gaston-day:guide.bands[2].checklistCallout.lead",
+        "gaston-day:guide.bands[3].checklistCallout.lead"
+      ]
+    },
+    {
+      "t": "La valutazione è continua finché ci sono posti. I bambini della Preschool devono avere 3 anni, e quelli del Pre-K 4 anni, entro il 15 agosto dell’anno in cui iniziano. La decisione arriva per posta.",
+      "of": "d25df4df",
+      "at": [
+        "gaston-day:guide.bands[0].checklistCallout.text"
+      ]
+    },
+    {
+      "t": "Una visita individuale del campus, una telefonata o un incontro su Zoom. Meglio durante le lezioni.",
+      "of": "fb72d71d",
+      "at": [
+        "gaston-day:guide.bands[0].checklistRows[0].detail",
+        "gaston-day:guide.bands[1].checklistRows[0].detail",
+        "gaston-day:guide.bands[2].checklistRows[0].detail",
+        "gaston-day:guide.bands[3].checklistRows[0].detail"
+      ]
+    },
+    {
+      "t": "In qualsiasi momento",
+      "of": "fec295a6",
+      "at": [
+        "gaston-day:guide.bands[0].checklistRows[0].due",
+        "gaston-day:guide.bands[1].checklistRows[0].due",
+        "gaston-day:guide.bands[2].checklistRows[0].due",
+        "gaston-day:guide.bands[3].checklistRows[0].due"
+      ]
+    },
+    {
+      "t": "Preschool: 3 anni entro il 15 agosto. Pre-K: 4 anni entro il 15 agosto, dell’anno in cui tuo figlio inizia.",
+      "of": "09522c69",
+      "at": [
+        "gaston-day:guide.bands[0].checklistRows[1].detail"
+      ]
+    },
+    {
+      "t": "Presentare la domanda online e pagare la quota per la domanda di $75",
+      "of": "7d8f6ba4",
+      "at": [
+        "gaston-day:guide.bands[0].checklistRows[2].action",
+        "gaston-day:guide.bands[1].checklistRows[2].action",
+        "gaston-day:guide.bands[2].checklistRows[1].action",
+        "gaston-day:guide.bands[3].checklistRows[1].action"
+      ]
+    },
+    {
+      "t": "Valutata su base continua finché ci sono posti.",
+      "of": "9e81a1e7",
+      "at": [
+        "gaston-day:guide.bands[0].checklistRows[2].detail",
+        "gaston-day:guide.bands[1].checklistRows[2].detail",
+        "gaston-day:guide.bands[2].checklistRows[1].detail",
+        "gaston-day:guide.bands[3].checklistRows[1].detail"
+      ]
+    },
+    {
+      "t": "15 febbraio (consigliato)",
+      "of": "501afd7e",
+      "at": [
+        "gaston-day:guide.bands[0].checklistRows[2].due",
+        "gaston-day:guide.bands[1].checklistRows[2].due",
+        "gaston-day:guide.bands[2].checklistRows[1].due",
+        "gaston-day:guide.bands[3].checklistRows[1].due"
+      ]
+    },
+    {
+      "t": "Inviare il modulo di raccomandazione dell’insegnante",
+      "of": "94046071",
+      "at": [
+        "gaston-day:guide.bands[0].checklistRows[3].action",
+        "gaston-day:guide.bands[1].checklistRows[3].action"
+      ]
+    },
+    {
+      "t": "Solo se tuo figlio frequenta un asilo nido o un’altra scuola. Invialo via e-mail dal tuo portale ammissioni.",
+      "of": "fc8215a5",
+      "at": [
+        "gaston-day:guide.bands[0].checklistRows[3].detail"
+      ]
+    },
+    {
+      "t": "Portare tuo figlio alla valutazione di prontezza",
+      "of": "93424216",
+      "at": [
+        "gaston-day:guide.bands[0].checklistRows[4].action"
+      ]
+    },
+    {
+      "t": "Individuale, con un amministratore della Lower School, nel campus. La scuola ti contatta per fissarla.",
+      "of": "d2b0f1cb",
+      "at": [
+        "gaston-day:guide.bands[0].checklistRows[4].detail"
+      ]
+    },
+    {
+      "t": "Fissata dalla scuola",
+      "of": "8ab4d28a",
+      "at": [
+        "gaston-day:guide.bands[0].checklistRows[4].due",
+        "gaston-day:guide.bands[1].checklistRows[5].due",
+        "gaston-day:guide.bands[1].checklistRows[6].due",
+        "gaston-day:guide.bands[2].checklistRows[4].due",
+        "gaston-day:guide.bands[3].checklistRows[5].due"
+      ]
+    },
+    {
+      "t": "Inviata per posta dopo che la Commissione Ammissioni ha valutato il fascicolo completo.",
+      "of": "ddbc9403",
+      "at": [
+        "gaston-day:guide.bands[0].checklistRows[5].detail",
+        "gaston-day:guide.bands[1].checklistRows[7].detail",
+        "gaston-day:guide.bands[2].checklistRows[5].detail",
+        "gaston-day:guide.bands[3].checklistRows[6].detail"
+      ]
+    },
+    {
+      "t": "Per posta",
+      "of": "1d541f83",
+      "at": [
+        "gaston-day:guide.bands[0].checklistRows[5].due",
+        "gaston-day:guide.bands[1].checklistRows[7].due",
+        "gaston-day:guide.bands[2].deadlines[3].value",
+        "gaston-day:guide.bands[2].checklistRows[5].due",
+        "gaston-day:guide.bands[3].deadlines[3].value",
+        "gaston-day:guide.bands[3].checklistRows[6].due"
+      ]
+    },
+    {
+      "t": "Lower School",
+      "of": "0921a0ca",
+      "at": [
+        "gaston-day:guide.bands[1].label"
+      ]
+    },
+    {
+      "t": "K–4 · prontezza o giornata intera",
+      "of": "e2a9d85c",
+      "at": [
+        "gaston-day:guide.bands[1].sublabel"
+      ]
+    },
+    {
+      "t": "Lower School: dal Kindergarten alla classe 4",
+      "of": "b582de36",
+      "at": [
+        "gaston-day:guide.bands[1].title"
+      ]
+    },
+    {
+      "t": "limite di età: 5 anni per il Kindergarten",
+      "of": "80c42373",
+      "at": [
+        "gaston-day:guide.bands[1].deadlines[3].label"
+      ]
+    },
+    {
+      "t": "Invia la **domanda online** con la **quota per la domanda di $75**. La scuola valuta le domande **su base continua**, finché ci sono posti, e **consiglia di presentarle entro il 15 febbraio**. I bambini del Kindergarten devono avere **5 anni entro il 15 agosto** dell’anno in cui iniziano.",
+      "of": "55df455d",
+      "at": [
+        "gaston-day:guide.bands[1].steps[1].detail"
+      ]
+    },
+    {
+      "t": "Modulo di raccomandazione dell’insegnante",
+      "of": "2834aa76",
+      "at": [
+        "gaston-day:guide.bands[1].steps[2].title"
+      ]
+    },
+    {
+      "t": "Dopo aver presentato la domanda, puoi **inviare il modulo via e-mail all’insegnante di tuo figlio** dal tuo **portale ammissioni**.",
+      "of": "957bc109",
+      "at": [
+        "gaston-day:guide.bands[1].steps[2].detail"
+      ]
+    },
+    {
+      "t": "Documenti scolastici",
+      "of": "e26c829b",
+      "at": [
+        "gaston-day:guide.bands[1].steps[3].title",
+        "gaston-day:guide.bands[2].steps[3].title",
+        "gaston-day:guide.bands[3].steps[3].title",
+        "gaston-day:guide.comparison.rows[4].label"
+      ]
+    },
+    {
+      "t": "Gaston Day ha bisogno di **tutti i documenti scolastici di tuo figlio**: materie e voti, punteggi dei test standardizzati, vaccinazioni ed eventuali rapporti disciplinari. Puoi fare la richiesta dal tuo **portale ammissioni**, oppure chiedere al responsabile della scuola di inviare i documenti a Gaston Day via e-mail.",
+      "of": "18da78c2",
+      "at": [
+        "gaston-day:guide.bands[1].steps[3].detail",
+        "gaston-day:guide.bands[2].steps[3].detail",
+        "gaston-day:guide.bands[3].steps[3].detail"
+      ]
+    },
+    {
+      "t": "Una valutazione di prontezza o una giornata a scuola",
+      "of": "384b6db9",
+      "at": [
+        "gaston-day:guide.bands[1].steps[4].title"
+      ]
+    },
+    {
+      "t": "**Kindergarten:** la scuola ti contatta per fissare nel campus una **valutazione di prontezza**. È una **valutazione individuale e interattiva** con uno degli **amministratori della Lower School**. **Classi 1–4:** tuo figlio trascorre **un’intera giornata a scuola**, segue le lezioni, conosce gli studenti e parla con gli insegnanti. Una **valutazione di ammissione** fa parte di quella giornata.",
+      "of": "c804cf40",
+      "at": [
+        "gaston-day:guide.bands[1].steps[4].detail"
+      ]
+    },
+    {
+      "t": "Kindergarten e classi 1–4 seguono una selezione diversa",
+      "of": "11601069",
+      "at": [
+        "gaston-day:guide.bands[1].watchOuts[0].kicker"
+      ]
+    },
+    {
+      "t": "Un candidato al Kindergarten ha una **valutazione di prontezza individuale**. Un bambino che entra nelle **classi 1–4** trascorre invece **un’intera giornata a scuola**, con una **valutazione di ammissione** nel corso della giornata.",
+      "of": "57631145",
+      "at": [
+        "gaston-day:guide.bands[1].watchOuts[0].text"
+      ]
+    },
+    {
+      "t": "La valutazione è continua finché ci sono posti. I bambini del Kindergarten devono avere 5 anni entro il 15 agosto dell’anno in cui iniziano. Il Kindergarten prevede una valutazione di prontezza; le classi 1–4 trascorrono un’intera giornata a scuola. La decisione arriva per posta.",
+      "of": "a371fa30",
+      "at": [
+        "gaston-day:guide.bands[1].checklistCallout.text"
+      ]
+    },
+    {
+      "t": "Kindergarten: 5 anni entro il 15 agosto dell’anno in cui tuo figlio inizia.",
+      "of": "045e81d7",
+      "at": [
+        "gaston-day:guide.bands[1].checklistRows[1].detail"
+      ]
+    },
+    {
+      "t": "Invialo via e-mail all’insegnante di tuo figlio dal tuo portale ammissioni.",
+      "of": "431c10db",
+      "at": [
+        "gaston-day:guide.bands[1].checklistRows[3].detail"
+      ]
+    },
+    {
+      "t": "Richiedere i documenti scolastici di tuo figlio",
+      "of": "968b9e83",
+      "at": [
+        "gaston-day:guide.bands[1].checklistRows[4].action",
+        "gaston-day:guide.bands[2].checklistRows[3].action",
+        "gaston-day:guide.bands[3].checklistRows[3].action"
+      ]
+    },
+    {
+      "t": "Materie e voti, punteggi dei test, vaccinazioni ed eventuali rapporti disciplinari.",
+      "of": "7665583d",
+      "at": [
+        "gaston-day:guide.bands[1].checklistRows[4].detail",
+        "gaston-day:guide.bands[2].checklistRows[3].detail",
+        "gaston-day:guide.bands[3].checklistRows[3].detail"
+      ]
+    },
+    {
+      "t": "Kindergarten: la valutazione di prontezza",
+      "of": "0993d908",
+      "at": [
+        "gaston-day:guide.bands[1].checklistRows[5].action"
+      ]
+    },
+    {
+      "t": "Individuale, con un amministratore della Lower School, nel campus.",
+      "of": "f3facb7d",
+      "at": [
+        "gaston-day:guide.bands[1].checklistRows[5].detail"
+      ]
+    },
+    {
+      "t": "Classi 1–4: un’intera giornata a scuola",
+      "of": "53581f42",
+      "at": [
+        "gaston-day:guide.bands[1].checklistRows[6].action"
+      ]
+    },
+    {
+      "t": "Lezioni, studenti e insegnanti, con una valutazione di ammissione durante la giornata.",
+      "of": "af611ac6",
+      "at": [
+        "gaston-day:guide.bands[1].checklistRows[6].detail"
+      ]
+    },
+    {
+      "t": "Middle School",
+      "of": "15441234",
+      "at": [
+        "gaston-day:guide.bands[2].label"
+      ]
+    },
+    {
+      "t": "Classi 5–8 · parte di una giornata",
+      "of": "d5dfc4db",
+      "at": [
+        "gaston-day:guide.bands[2].sublabel"
+      ]
+    },
+    {
+      "t": "Middle School: classi 5–8",
+      "of": "aa29d12e",
+      "at": [
+        "gaston-day:guide.bands[2].title"
+      ]
+    },
+    {
+      "t": "lettera con la decisione — nessuna data pubblicata",
+      "of": "c08acf5a",
+      "at": [
+        "gaston-day:guide.bands[2].deadlines[3].label",
+        "gaston-day:guide.bands[3].deadlines[3].label"
+      ]
+    },
+    {
+      "t": "Invia la **domanda online** con la **quota per la domanda di $75**. La scuola valuta le domande **su base continua**, finché ci sono posti, e **consiglia di presentarle entro il 15 febbraio**.",
+      "of": "75f84c31",
+      "at": [
+        "gaston-day:guide.bands[2].steps[1].detail",
+        "gaston-day:guide.bands[3].steps[1].detail"
+      ]
+    },
+    {
+      "t": "Moduli di raccomandazione degli insegnanti di inglese e matematica",
+      "of": "76a7c4f6",
+      "at": [
+        "gaston-day:guide.bands[2].steps[2].title",
+        "gaston-day:guide.bands[3].steps[2].title"
+      ]
+    },
+    {
+      "t": "Dopo aver presentato la domanda, puoi **inviare i moduli via e-mail agli attuali insegnanti di inglese e matematica di tuo figlio** dal tuo **portale ammissioni**.",
+      "of": "bf238d6f",
+      "at": [
+        "gaston-day:guide.bands[2].steps[2].detail",
+        "gaston-day:guide.bands[3].steps[2].detail"
+      ]
+    },
+    {
+      "t": "Parte di una giornata a scuola",
+      "of": "d3a4ff0f",
+      "at": [
+        "gaston-day:guide.bands[2].steps[4].title",
+        "gaston-day:guide.bands[2].checklistRows[4].action",
+        "gaston-day:guide.bands[3].steps[5].title",
+        "gaston-day:guide.bands[3].checklistRows[5].action",
+        "gaston-day:guide.comparison.rows[5].cells.us"
+      ]
+    },
+    {
+      "t": "Tuo figlio trascorre **parte di una giornata a scuola**, segue le lezioni, conosce gli studenti e parla con gli insegnanti. Durante la visita svolge alcuni **compiti adatti alla sua classe**, che aiutano la scuola a trovare la collocazione giusta. La scuola prevede **soluzioni particolari per le famiglie che si trasferiscono** e non possono fissare una visita. Per la Middle School non è indicato alcun test d’ingresso.",
+      "of": "c5cfa56f",
+      "at": [
+        "gaston-day:guide.bands[2].steps[4].detail"
+      ]
+    },
+    {
+      "t": "Borse di merito per gli studenti ammessi",
+      "of": "cb9b36ae",
+      "at": [
+        "gaston-day:guide.bands[2].watchOuts[0].kicker",
+        "gaston-day:guide.bands[3].watchOuts[0].kicker"
+      ]
+    },
+    {
+      "t": "**Ogni candidato ammesso nelle classi 5–11** viene valutato dalla **Commissione Borse di Studio** per le borse di merito. Agli studenti segnalati può essere chiesto di inviare **materiale aggiuntivo** e di venire nel campus per un **colloquio**.",
+      "of": "bb27790f",
+      "at": [
+        "gaston-day:guide.bands[2].watchOuts[0].text",
+        "gaston-day:guide.bands[3].watchOuts[0].text"
+      ]
+    },
+    {
+      "t": "La valutazione è continua finché ci sono posti. Due moduli degli insegnanti (inglese e matematica), i documenti scolastici e parte di una giornata a scuola completano il fascicolo. La decisione arriva per posta.",
+      "of": "67be1a0c",
+      "at": [
+        "gaston-day:guide.bands[2].checklistCallout.text"
+      ]
+    },
+    {
+      "t": "Inviare i moduli degli insegnanti di inglese e matematica",
+      "of": "8c0cd24c",
+      "at": [
+        "gaston-day:guide.bands[2].checklistRows[2].action",
+        "gaston-day:guide.bands[3].checklistRows[2].action"
+      ]
+    },
+    {
+      "t": "Inviali via e-mail agli attuali insegnanti di tuo figlio dal tuo portale ammissioni.",
+      "of": "e0b948b2",
+      "at": [
+        "gaston-day:guide.bands[2].checklistRows[2].detail",
+        "gaston-day:guide.bands[3].checklistRows[2].detail"
+      ]
+    },
+    {
+      "t": "Lezioni, studenti e insegnanti, più alcuni compiti adatti alla classe per la collocazione.",
+      "of": "c9432312",
+      "at": [
+        "gaston-day:guide.bands[2].checklistRows[4].detail"
+      ]
+    },
+    {
+      "t": "Upper School",
+      "of": "bfabeb69",
+      "at": [
+        "gaston-day:guide.bands[3].label"
+      ]
+    },
+    {
+      "t": "Classi 9–12 · punteggio di un test · parte di una giornata",
+      "of": "9c6e5eeb",
+      "at": [
+        "gaston-day:guide.bands[3].sublabel"
+      ]
+    },
+    {
+      "t": "Upper School: classi 9–12",
+      "of": "1df68dd2",
+      "at": [
+        "gaston-day:guide.bands[3].title"
+      ]
+    },
+    {
+      "t": "Il punteggio di un test standardizzato",
+      "of": "858d69fb",
+      "at": [
+        "gaston-day:guide.bands[3].steps[4].title"
+      ]
+    },
+    {
+      "t": "Invia il punteggio di **un test standardizzato**. La scuola accetta **ISEE, PSAT, SAT, PACT, ACT o SSAT**.",
+      "of": "6031937e",
+      "at": [
+        "gaston-day:guide.bands[3].steps[4].detail"
+      ]
+    },
+    {
+      "t": "Tuo figlio trascorre **parte di una giornata a scuola**, segue le lezioni, conosce gli studenti e parla con gli insegnanti. La scuola non descrive un colloquio di ammissione separato.",
+      "of": "82d2b52a",
+      "at": [
+        "gaston-day:guide.bands[3].steps[5].detail"
+      ]
+    },
+    {
+      "t": "Gli studenti internazionali fanno domanda tramite un partner",
+      "of": "32d2d335",
+      "at": [
+        "gaston-day:guide.bands[3].watchOuts[1].kicker"
+      ]
+    },
+    {
+      "t": "Gli studenti internazionali fanno domanda a Gaston Day tramite il **partner esclusivo della scuola, l’agenzia ABC Education Group**.",
+      "of": "df67fa34",
+      "at": [
+        "gaston-day:guide.bands[3].watchOuts[1].text"
+      ]
+    },
+    {
+      "t": "La valutazione è continua finché ci sono posti. Due moduli degli insegnanti (inglese e matematica), i documenti scolastici, il punteggio di un test e parte di una giornata a scuola completano il fascicolo. La decisione arriva per posta.",
+      "of": "b061384e",
+      "at": [
+        "gaston-day:guide.bands[3].checklistCallout.text"
+      ]
+    },
+    {
+      "t": "Inviare il punteggio di un test standardizzato",
+      "of": "32b663a8",
+      "at": [
+        "gaston-day:guide.bands[3].checklistRows[4].action"
+      ]
+    },
+    {
+      "t": "ISEE, PSAT, SAT, PACT, ACT o SSAT.",
+      "of": "c3852bc3",
+      "at": [
+        "gaston-day:guide.bands[3].checklistRows[4].detail"
+      ]
+    },
+    {
+      "t": "Lezioni, studenti e insegnanti.",
+      "of": "ae8e3685",
+      "at": [
+        "gaston-day:guide.bands[3].checklistRows[5].detail"
+      ]
+    },
+    {
+      "t": "Gaston Day gestisce le domande di aiuto tramite **Clarity**, che applica una **quota per la domanda di $65**. Le procedure di ammissione e di aiuto **possono svolgersi in parallelo**. La scadenza per gli aiuti è **continua**, ma i fondi possono diventare **limitati o non disponibili verso l’inizio del nuovo anno scolastico (agosto)**. Sono offerti aiuti **fino all’80%** **dal Kindergarten alla classe 12**, non per Preschool o Pre-K.",
+      "of": "ea85aac3",
+      "at": [
+        "gaston-day:guide.aid.text"
+      ]
+    },
+    {
+      "t": "Continua, finché ci sono posti · consigliato entro il 15 febbraio",
+      "of": "00ec212d",
+      "at": [
+        "gaston-day:guide.comparison.rows[0].cells.all"
+      ]
+    },
+    {
+      "t": "Per posta, dopo che la Commissione Ammissioni ha valutato un fascicolo completo · nessuna data pubblicata",
+      "of": "09ae2e34",
+      "at": [
+        "gaston-day:guide.comparison.rows[1].cells.all"
+      ]
+    },
+    {
+      "t": "Preschool: 3 anni entro il 15 agosto · Pre-K: 4 anni entro il 15 agosto",
+      "of": "7b6a14dd",
+      "at": [
+        "gaston-day:guide.comparison.rows[2].cells.pspk"
+      ]
+    },
+    {
+      "t": "Kindergarten: 5 anni entro il 15 agosto · Classi 1–4: nessuno indicato",
+      "of": "a3644618",
+      "at": [
+        "gaston-day:guide.comparison.rows[2].cells.ls"
+      ]
+    },
+    {
+      "t": "Raccomandazioni degli insegnanti",
+      "of": "946ea439",
+      "at": [
+        "gaston-day:guide.comparison.rows[3].label",
+        "charlotte-prep:guide.bands[0].steps[2].title"
+      ]
+    },
+    {
+      "t": "Un modulo, solo se tuo figlio frequenta un asilo nido o un’altra scuola",
+      "of": "3494fb5b",
+      "at": [
+        "gaston-day:guide.comparison.rows[3].cells.pspk"
+      ]
+    },
+    {
+      "t": "Un modulo dell’insegnante",
+      "of": "6f8c9d1d",
+      "at": [
+        "gaston-day:guide.comparison.rows[3].cells.ls"
+      ]
+    },
+    {
+      "t": "Insegnanti di inglese e matematica",
+      "of": "d6d17d6b",
+      "at": [
+        "gaston-day:guide.comparison.rows[3].cells.ms",
+        "gaston-day:guide.comparison.rows[3].cells.us"
+      ]
+    },
+    {
+      "t": "Non elencati",
+      "of": "49da925b",
+      "at": [
+        "gaston-day:guide.comparison.rows[4].cells.pspk"
+      ]
+    },
+    {
+      "t": "Voti, punteggi dei test, vaccinazioni ed eventuali rapporti disciplinari",
+      "of": "8020c93c",
+      "at": [
+        "gaston-day:guide.comparison.rows[4].cells.ls",
+        "gaston-day:guide.comparison.rows[4].cells.ms",
+        "gaston-day:guide.comparison.rows[4].cells.us"
+      ]
+    },
+    {
+      "t": "Selezione e visita",
+      "of": "444b6f11",
+      "at": [
+        "gaston-day:guide.comparison.rows[5].label"
+      ]
+    },
+    {
+      "t": "Valutazione di prontezza individuale",
+      "of": "5d2f35f8",
+      "at": [
+        "gaston-day:guide.comparison.rows[5].cells.pspk"
+      ]
+    },
+    {
+      "t": "Kindergarten: valutazione di prontezza individuale · Classi 1–4: un’intera giornata a scuola con una valutazione di ammissione",
+      "of": "68022e09",
+      "at": [
+        "gaston-day:guide.comparison.rows[5].cells.ls"
+      ]
+    },
+    {
+      "t": "Parte di una giornata a scuola, con compiti adatti alla classe",
+      "of": "741717f8",
+      "at": [
+        "gaston-day:guide.comparison.rows[5].cells.ms"
+      ]
+    },
+    {
+      "t": "Nessun test indicato · valutazione di prontezza individuale",
+      "of": "151a0d97",
+      "at": [
+        "gaston-day:guide.comparison.rows[6].cells.pspk"
+      ]
+    },
+    {
+      "t": "Nessun test indicato · valutazione di prontezza (K) o valutazione di ammissione (classi 1–4)",
+      "of": "64b3c5be",
+      "at": [
+        "gaston-day:guide.comparison.rows[6].cells.ls"
+      ]
+    },
+    {
+      "t": "Nessuno indicato",
+      "of": "d33aecfa",
+      "at": [
+        "gaston-day:guide.comparison.rows[6].cells.ms"
+      ]
+    },
+    {
+      "t": "Un punteggio di ISEE, PSAT, SAT, PACT, ACT o SSAT",
+      "of": "4055b749",
+      "at": [
+        "gaston-day:guide.comparison.rows[6].cells.us"
+      ]
+    },
+    {
+      "t": "Quota per la domanda",
+      "of": "b01f638d",
+      "at": [
+        "gaston-day:guide.comparison.rows[7].label"
+      ]
+    },
+    {
+      "t": "Quota per il test",
+      "of": "50d33e3f",
+      "at": [
+        "gaston-day:guide.comparison.rows[8].label"
+      ]
+    },
+    {
+      "t": "Non indicato",
+      "of": "c8c2d3e5",
+      "at": [
+        "gaston-day:guide.comparison.rows[8].cells.all"
+      ]
+    },
+    {
+      "t": "Caparra per i nuovi studenti",
+      "of": "7102aa3d",
+      "at": [
+        "gaston-day:guide.comparison.rows[9].label"
+      ]
+    },
+    {
+      "t": "Non indicata · il tariffario 2026–2027 elenca solo le caparre per chi rinnova l’iscrizione, come $1,150 per K–4",
+      "of": "e2c19bfb",
+      "at": [
+        "gaston-day:guide.comparison.rows[9].cells.all"
+      ]
+    },
+    {
+      "t": "Aiuti finanziari",
+      "of": "d9077902",
+      "at": [
+        "gaston-day:guide.comparison.rows[10].label"
+      ]
+    },
+    {
+      "t": "Continua, tramite Clarity (quota di $65) · fino all’80%, solo dal Kindergarten alla classe 12",
+      "of": "ffc6fe06",
+      "at": [
+        "gaston-day:guide.comparison.rows[10].cells.all"
+      ]
+    },
+    {
+      "t": "2001 Gaston Day School Rd., Gastonia, NC 28056 · 704-864-7744 int. 414",
+      "of": "59e5bff0",
+      "at": [
+        "gaston-day:guide.contacts.address"
+      ]
+    },
+    {
+      "t": "Direttore delle ammissioni · knapp@gastonday.org · 704-864-7744 int. 414",
+      "of": "fd7b8bcb",
+      "at": [
+        "gaston-day:guide.contacts.people[0].detail"
+      ]
+    },
+    {
+      "t": "Direttore associato delle ammissioni · sgibson@gastonday.org · 704-864-7744 int. 412",
+      "of": "ced94d80",
+      "at": [
+        "gaston-day:guide.contacts.people[1].detail"
+      ]
+    },
+    {
+      "t": "Domanda: la domanda online su gastonday.org · i moduli per gli insegnanti (e, dal Kindergarten in su, le richieste dei documenti scolastici) partono poi dal tuo portale ammissioni",
+      "of": "786f722d",
+      "at": [
+        "gaston-day:guide.checklist.portalNote"
+      ]
+    },
+    {
+      "t": "Fai domanda di aiuto finanziario tramite Clarity, che applica una quota per la domanda di $65.",
+      "of": "98f6dda2",
+      "at": [
+        "gaston-day:guide.checklist.aidPanel.items[0]"
+      ]
+    },
+    {
+      "t": "La scadenza per gli aiuti è continua, ma i fondi possono scarseggiare verso l’inizio dell’anno scolastico (agosto).",
+      "of": "a20d65d1",
+      "at": [
+        "gaston-day:guide.checklist.aidPanel.items[1]"
+      ]
+    },
+    {
+      "t": "Sono offerti aiuti fino all’80% dal Kindergarten alla classe 12, non per Preschool o Pre-K.",
+      "of": "cba7c0ad",
+      "at": [
+        "gaston-day:guide.checklist.aidPanel.items[2]"
+      ]
+    },
+    {
+      "t": "Kevin Napp, Direttore delle ammissioni — 704-864-7744 int. 414 · knapp@gastonday.org",
+      "of": "134253c4",
+      "at": [
+        "gaston-day:guide.checklist.contactPanel.lines[0]"
+      ]
+    },
+    {
+      "t": "Susan Gibson, Direttore associato delle ammissioni — 704-864-7744 int. 412 · sgibson@gastonday.org",
+      "of": "2a771f7d",
+      "at": [
+        "gaston-day:guide.checklist.contactPanel.lines[1]"
+      ]
+    },
+    {
+      "t": "2001 Gaston Day School Rd., Gastonia, NC 28056",
+      "of": "b9e45ab2",
+      "at": [
+        "gaston-day:guide.checklist.contactPanel.lines[2]"
+      ]
+    },
+    {
+      "t": "Questo è il ciclo di ingresso 2027–28 come pubblicato su gastonday.org, consultato il 19 dicembre 2026, dalle pagine della scuola su ammissione, eventi, visite, costi e aiuti finanziari, borse di studio e studenti internazionali e dal suo tariffario 2026–2027. Gaston Day valuta le domande su base continua e consiglia di presentarle entro il 15 febbraio; non pubblica alcuna scadenza con data. Verifica sul sito aggiornato prima di agire. Compilato da Charlotte School Compare; non affiliato a Gaston Day School.",
+      "of": "96136270",
+      "at": [
+        "gaston-day:guide.checklist.disclaimer"
+      ]
+    },
+    {
       "t": "Scegli il livello di ingresso di tuo figlio e la guida si personalizza: i passaggi in ordine, le scadenze del 2027–28 e le prove previste per quel livello — più una lista di controllo stampabile da portare con te. Il calendario si spezza una volta sola, al passaggio Kindergarten→classe 1; la prova cambia altre due volte all’interno del livello classi 1–8.",
       "of": "dba916a3",
       "at": [
@@ -10505,13 +11603,6 @@
       "of": "8867e9c4",
       "at": [
         "charlotte-prep:guide.bands[0].steps[1].detail"
-      ]
-    },
-    {
-      "t": "Raccomandazioni degli insegnanti",
-      "of": "946ea439",
-      "at": [
-        "charlotte-prep:guide.bands[0].steps[2].title"
       ]
     },
     {

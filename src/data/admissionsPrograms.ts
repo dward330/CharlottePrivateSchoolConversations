@@ -303,6 +303,13 @@ const TITLE_OVERRIDES: Record<string, Partial<Record<AdmissionsCardKey, string>>
   cannon: {
     guide: 'Grade-by-Grade Application Guide — JrK/K · 1–12',
   },
+  // Gaston Day is Preschool–12 and its admission page has one process tab per
+  // division: Early School (Preschool and Pre-K), Lower School K–4, Middle School
+  // 5–8 and Upper School 9–12. The process changes at each, so the four bands
+  // are the school's own divisions, and its youngest grades are not "TK/K".
+  'gaston-day': {
+    guide: 'Grade-by-Grade Application Guide — Preschool/Pre-K · K–4 · 5–8 · 9–12',
+  },
 }
 
 /**
@@ -350,15 +357,16 @@ import { trinityEpiscopal } from './admissionsPrograms/trinity-episcopal.ts'
 import { charlottePrep } from './admissionsPrograms/charlotte-prep.ts'
 import { carmelChristian } from './admissionsPrograms/carmel-christian.ts'
 import { cannon } from './admissionsPrograms/cannon.ts'
+import { gastonDay } from './admissionsPrograms/gaston-day.ts'
 
 /**
- * TEN schools, not thirteen. **The other three are deliberately absent.**
+ * ELEVEN schools, not thirteen. **The other two are deliberately absent.**
  *
  * The topic infrastructure is school-agnostic, but a guide ships for Providence
  * Day, Charlotte Country Day, Charlotte Christian, Charlotte Latin, Covenant
  * Day, Hickory Grove Christian, Trinity Episcopal, Charlotte Prep, Carmel
- * Christian and Cannon only. The other three (Charlotte Catholic, Davidson Day
- * and Gaston Day) hold Admissions Compare cells from a live-page record under
+ * Christian, Cannon and Gaston Day only. The other two (Charlotte Catholic and
+ * Davidson Day) hold Admissions Compare cells from a live-page record under
  * `source-material/admissions/_compare/`, whose `_` prefix keeps the ingest out
  * of it. With no source files under `source-material/admissions/<school>/`, the
  * topic has no `doc_count` for those schools, so `topicsForSchool()` never
@@ -380,6 +388,7 @@ const PROGRAMS: Record<string, AdmissionsProgram> = {
   'charlotte-prep': charlottePrep,
   'carmel-christian': carmelChristian,
   cannon,
+  'gaston-day': gastonDay,
 }
 
 /* ---------------------------------------------------------- translations -- */

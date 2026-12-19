@@ -24,6 +24,7 @@
         "covenant-day:guide.cycle",
         "carmel-christian:guide.cycle",
         "hickory-grove-christian:guide.cycle",
+        "gaston-day:guide.cycle",
         "trinity-episcopal:guide.cycle",
         "charlotte-prep:guide.cycle"
       ],
@@ -1393,6 +1394,7 @@
         "covenant-day:guide.aid.title",
         "carmel-christian:guide.aid.title",
         "hickory-grove-christian:guide.aid.title",
+        "gaston-day:guide.aid.title",
         "trinity-episcopal:guide.aid.title",
         "charlotte-prep:guide.aid.title"
       ],
@@ -1418,6 +1420,7 @@
         "covenant-day:guide.aid.button",
         "carmel-christian:guide.aid.button",
         "hickory-grove-christian:guide.aid.button",
+        "gaston-day:guide.aid.button",
         "trinity-episcopal:guide.aid.button",
         "charlotte-prep:guide.aid.button"
       ],
@@ -1435,6 +1438,7 @@
         "covenant-day:guide.comparison.kicker",
         "carmel-christian:guide.comparison.kicker",
         "hickory-grove-christian:guide.comparison.kicker",
+        "gaston-day:guide.comparison.kicker",
         "trinity-episcopal:guide.comparison.kicker",
         "charlotte-prep:guide.comparison.kicker"
       ],
@@ -1452,6 +1456,7 @@
         "covenant-day:guide.comparison.title",
         "carmel-christian:guide.comparison.title",
         "hickory-grove-christian:guide.comparison.title",
+        "gaston-day:guide.comparison.title",
         "trinity-episcopal:guide.comparison.title",
         "charlotte-prep:guide.comparison.title"
       ],
@@ -1590,6 +1595,7 @@
         "covenant-day:guide.contacts.kicker",
         "carmel-christian:guide.contacts.kicker",
         "hickory-grove-christian:guide.contacts.kicker",
+        "gaston-day:guide.contacts.kicker",
         "trinity-episcopal:guide.contacts.kicker",
         "charlotte-prep:guide.contacts.kicker"
       ],
@@ -1607,6 +1613,7 @@
         "covenant-day:guide.contacts.title",
         "carmel-christian:guide.contacts.title",
         "hickory-grove-christian:guide.contacts.title",
+        "gaston-day:guide.contacts.title",
         "charlotte-prep:guide.contacts.title"
       ],
       "t": "ప్రవేశాల కార్యాలయం"
@@ -1711,6 +1718,7 @@
         "covenant-day:guide.checklist.aidPanel.kicker",
         "carmel-christian:guide.checklist.aidPanel.kicker",
         "hickory-grove-christian:guide.checklist.aidPanel.kicker",
+        "gaston-day:guide.checklist.aidPanel.kicker",
         "trinity-episcopal:guide.checklist.aidPanel.kicker",
         "charlotte-prep:guide.checklist.aidPanel.kicker"
       ],
@@ -1743,6 +1751,7 @@
         "covenant-day:guide.checklist.contactPanel.kicker",
         "carmel-christian:guide.checklist.contactPanel.kicker",
         "hickory-grove-christian:guide.checklist.contactPanel.kicker",
+        "gaston-day:guide.checklist.contactPanel.kicker",
         "charlotte-prep:guide.checklist.contactPanel.kicker"
       ],
       "t": "ప్రశ్నలు — ప్రవేశాల కార్యాలయం"
@@ -2035,7 +2044,8 @@
         "charlotte-latin:guide.bands[0].steps[6].title",
         "charlotte-latin:guide.bands[1].steps[5].title",
         "charlotte-latin:guide.bands[2].steps[6].title",
-        "charlotte-latin:guide.bands[3].steps[6].title"
+        "charlotte-latin:guide.bands[3].steps[6].title",
+        "gaston-day:guide.comparison.rows[1].label"
       ],
       "t": "నిర్ణయం"
     },
@@ -3624,7 +3634,15 @@
         "hickory-grove-christian:guide.bands[3].checklistRows[7].due",
         "hickory-grove-christian:guide.bands[3].checklistRows[8].due",
         "hickory-grove-christian:guide.bands[3].checklistRows[9].due",
-        "hickory-grove-christian:guide.bands[3].checklistRows[10].due"
+        "hickory-grove-christian:guide.bands[3].checklistRows[10].due",
+        "gaston-day:guide.bands[0].checklistRows[3].due",
+        "gaston-day:guide.bands[1].checklistRows[3].due",
+        "gaston-day:guide.bands[1].checklistRows[4].due",
+        "gaston-day:guide.bands[2].checklistRows[2].due",
+        "gaston-day:guide.bands[2].checklistRows[3].due",
+        "gaston-day:guide.bands[3].checklistRows[2].due",
+        "gaston-day:guide.bands[3].checklistRows[3].due",
+        "gaston-day:guide.bands[3].checklistRows[4].due"
       ],
       "t": "దరఖాస్తు తర్వాత"
     },
@@ -5325,7 +5343,8 @@
       "text": "Entrance test",
       "of": "d2dbb321",
       "at": [
-        "charlotte-country-day:guide.comparison.rows[1].label"
+        "charlotte-country-day:guide.comparison.rows[1].label",
+        "gaston-day:guide.comparison.rows[6].label"
       ],
       "t": "ప్రవేశ పరీక్ష"
     },
@@ -5759,7 +5778,12 @@
         "cannon:guide.bands[0].checklistRows[8].due",
         "cannon:guide.bands[1].deadlines[1].value",
         "cannon:guide.bands[1].checklistRows[7].due",
-        "cannon:guide.comparison.rows[1].cells.all"
+        "cannon:guide.comparison.rows[1].cells.all",
+        "gaston-day:guide.stats[1].value",
+        "gaston-day:guide.bands[0].deadlines[0].value",
+        "gaston-day:guide.bands[1].deadlines[0].value",
+        "gaston-day:guide.bands[2].deadlines[0].value",
+        "gaston-day:guide.bands[3].deadlines[0].value"
       ],
       "t": "ఫిబ్రవరి 15"
     },
@@ -6047,7 +6071,9 @@
         "carmel-christian:guide.bands[0].checklistRows[1].due",
         "carmel-christian:guide.bands[1].checklistRows[0].due",
         "carmel-christian:guide.bands[2].checklistRows[0].due",
-        "hickory-grove-christian:guide.bands[0].checklistRows[1].due"
+        "hickory-grove-christian:guide.bands[0].checklistRows[1].due",
+        "gaston-day:guide.bands[0].checklistRows[1].due",
+        "gaston-day:guide.bands[1].checklistRows[1].due"
       ],
       "t": "దరఖాస్తు చేసే ముందు"
     },
@@ -6055,7 +6081,9 @@
       "text": "Check the age requirement",
       "of": "e867e128",
       "at": [
-        "cannon:guide.bands[0].checklistRows[1].action"
+        "cannon:guide.bands[0].checklistRows[1].action",
+        "gaston-day:guide.bands[0].checklistRows[1].action",
+        "gaston-day:guide.bands[1].checklistRows[1].action"
       ],
       "t": "వయస్సు నిబంధనను సరిచూసుకోండి"
     },
@@ -6213,7 +6241,11 @@
       "of": "a82f7f12",
       "at": [
         "cannon:guide.bands[0].checklistRows[9].action",
-        "cannon:guide.bands[1].checklistRows[8].action"
+        "cannon:guide.bands[1].checklistRows[8].action",
+        "gaston-day:guide.bands[0].checklistRows[5].action",
+        "gaston-day:guide.bands[1].checklistRows[7].action",
+        "gaston-day:guide.bands[2].checklistRows[5].action",
+        "gaston-day:guide.bands[3].checklistRows[6].action"
       ],
       "t": "నిర్ణయ లేఖ కోసం ఎదురుచూడండి"
     },
@@ -6290,7 +6322,8 @@
       "of": "25e476d3",
       "at": [
         "cannon:guide.comparison.rows[0].label",
-        "carmel-christian:guide.comparison.rows[0].label"
+        "carmel-christian:guide.comparison.rows[0].label",
+        "gaston-day:guide.comparison.rows[0].label"
       ],
       "t": "దరఖాస్తు గడువు"
     },
@@ -6346,7 +6379,8 @@
       "text": "Age requirement",
       "of": "7e98538f",
       "at": [
-        "cannon:guide.comparison.rows[4].label"
+        "cannon:guide.comparison.rows[4].label",
+        "gaston-day:guide.comparison.rows[2].label"
       ],
       "t": "వయస్సు నిబంధన"
     },
@@ -6362,7 +6396,9 @@
       "text": "None stated",
       "of": "0800c0a2",
       "at": [
-        "cannon:guide.comparison.rows[4].cells.g112"
+        "cannon:guide.comparison.rows[4].cells.g112",
+        "gaston-day:guide.comparison.rows[2].cells.ms",
+        "gaston-day:guide.comparison.rows[2].cells.us"
       ],
       "t": "ఏదీ పేర్కొనలేదు"
     },
@@ -6729,7 +6765,15 @@
         "hickory-grove-christian:guide.bands[0].steps[3].tag",
         "hickory-grove-christian:guide.bands[1].steps[2].tag",
         "hickory-grove-christian:guide.bands[2].steps[2].tag",
-        "hickory-grove-christian:guide.bands[3].steps[2].tag"
+        "hickory-grove-christian:guide.bands[3].steps[2].tag",
+        "gaston-day:guide.bands[0].steps[2].tag",
+        "gaston-day:guide.bands[1].steps[2].tag",
+        "gaston-day:guide.bands[1].steps[3].tag",
+        "gaston-day:guide.bands[2].steps[2].tag",
+        "gaston-day:guide.bands[2].steps[3].tag",
+        "gaston-day:guide.bands[3].steps[2].tag",
+        "gaston-day:guide.bands[3].steps[3].tag",
+        "gaston-day:guide.bands[3].steps[4].tag"
       ],
       "t": "దరఖాస్తు తర్వాత"
     },
@@ -9385,7 +9429,12 @@
         "hickory-grove-christian:guide.bands[0].checklistRows[9].due",
         "hickory-grove-christian:guide.bands[1].checklistRows[10].due",
         "hickory-grove-christian:guide.bands[2].checklistRows[13].due",
-        "hickory-grove-christian:guide.bands[3].checklistRows[14].due"
+        "hickory-grove-christian:guide.bands[3].checklistRows[14].due",
+        "gaston-day:guide.stats[0].value",
+        "gaston-day:guide.bands[0].deadlines[2].value",
+        "gaston-day:guide.bands[1].deadlines[2].value",
+        "gaston-day:guide.bands[2].deadlines[2].value",
+        "gaston-day:guide.bands[3].deadlines[2].value"
       ],
       "t": "నిరంతరం"
     },
@@ -10780,6 +10829,1190 @@
       "t": "తేదీలు hgchristian.org లో ప్రచురించిన 2027–28 ప్రవేశ చక్రానికి చెందినవి, నవంబర్ 4, 2026 న ప్రత్యక్ష సైట్‌తో మళ్లీ సరిచూశారు, 11/17/25 న సవరించిన కొత్త కుటుంబాల రెండు ప్రవేశ చెక్‌లిస్ట్‌లతో పాటు. దరఖాస్తు రుసుము నవంబర్ 2, 2026 నుంచి మే 31, 2027 వరకు $300, జూన్ 1, 2027 నుంచి $550. చక్రం తేదీలు ఏటా మారుతాయి — ఏదైనా చేసే ముందు ప్రత్యక్ష సైట్‌తో సరిచూసుకోండి. Charlotte School Compare సంకలనం చేసింది; Hickory Grove Christian School తో అనుబంధం లేదు."
     },
     {
+      "text": "Pick your child's entry point and the guide personalizes: the steps in order, what each division asks for, and a printable checklist to take with you. Gaston Day reviews applications on a rolling basis while space lasts, and recommends applying by February 15.",
+      "of": "a448a508",
+      "at": [
+        "gaston-day:guide.headline"
+      ],
+      "t": "మీ పిల్లల ప్రవేశ స్థాయిని ఎంచుకోండి, మార్గదర్శి దానికి తగినట్లు మారుతుంది: దశలు వరుసక్రమంలో, ప్రతి విభాగం ఏమి అడుగుతుందో, వెంట తీసుకువెళ్లేందుకు ముద్రించదగిన చెక్‌లిస్ట్. Gaston Day ఖాళీలు ఉన్నంత వరకు దరఖాస్తులను నిరంతర ప్రాతిపదికన పరిశీలిస్తుంది, ఫిబ్రవరి 15 లోపు దరఖాస్తు చేయమని సిఫారసు చేస్తుంది."
+    },
+    {
+      "text": "applications reviewed while space lasts, every grade",
+      "of": "af4a4da7",
+      "at": [
+        "gaston-day:guide.stats[0].label"
+      ],
+      "t": "ఖాళీలు ఉన్నంత వరకు దరఖాస్తుల పరిశీలన, అన్ని తరగతులకూ"
+    },
+    {
+      "text": "recommended date to apply — not a cutoff",
+      "of": "9f446708",
+      "at": [
+        "gaston-day:guide.stats[1].label",
+        "gaston-day:guide.bands[0].deadlines[0].label",
+        "gaston-day:guide.bands[1].deadlines[0].label",
+        "gaston-day:guide.bands[2].deadlines[0].label",
+        "gaston-day:guide.bands[3].deadlines[0].label"
+      ],
+      "t": "దరఖాస్తుకు సిఫారసు చేసిన తేదీ — చివరి గడువు కాదు"
+    },
+    {
+      "text": "$75",
+      "of": "5e78617b",
+      "at": [
+        "gaston-day:guide.stats[2].value",
+        "gaston-day:guide.bands[0].deadlines[1].value",
+        "gaston-day:guide.bands[1].deadlines[1].value",
+        "gaston-day:guide.bands[2].deadlines[1].value",
+        "gaston-day:guide.bands[3].deadlines[1].value",
+        "gaston-day:guide.comparison.rows[7].cells.all"
+      ],
+      "t": "$75"
+    },
+    {
+      "text": "application fee, every division",
+      "of": "63cb41d3",
+      "at": [
+        "gaston-day:guide.stats[2].label",
+        "gaston-day:guide.bands[0].deadlines[1].label",
+        "gaston-day:guide.bands[1].deadlines[1].label",
+        "gaston-day:guide.bands[2].deadlines[1].label",
+        "gaston-day:guide.bands[3].deadlines[1].label"
+      ],
+      "t": "దరఖాస్తు రుసుము, అన్ని విభాగాలకూ"
+    },
+    {
+      "text": "Rolling review, with a recommended date.",
+      "of": "f897b4f0",
+      "at": [
+        "gaston-day:guide.rules[0].title"
+      ],
+      "t": "నిరంతర సమీక్ష, సిఫారసు చేసిన తేదీతో."
+    },
+    {
+      "text": "Gaston Day reviews applications throughout the year, while space lasts. It recommends applying by February 15. That is a suggested date, not a cutoff.",
+      "of": "ee542683",
+      "at": [
+        "gaston-day:guide.rules[0].text"
+      ],
+      "t": "Gaston Day ఖాళీలు ఉన్నంత వరకు ఏడాది పొడవునా దరఖాస్తులను పరిశీలిస్తుంది. ఫిబ్రవరి 15 లోపు దరఖాస్తు చేయమని సిఫారసు చేస్తుంది. అది సూచించిన తేదీ మాత్రమే, చివరి గడువు కాదు."
+    },
+    {
+      "text": "Only a complete file is reviewed.",
+      "of": "2dc63568",
+      "at": [
+        "gaston-day:guide.rules[1].title"
+      ],
+      "t": "పూర్తయిన ఫైలును మాత్రమే పరిశీలిస్తారు."
+    },
+    {
+      "text": "The Admissions Committee reviews a file once it is complete, and the decision is sent by mail. The school does not publish a decision date.",
+      "of": "24a271d1",
+      "at": [
+        "gaston-day:guide.rules[1].text"
+      ],
+      "t": "ఫైలు పూర్తయ్యాక ప్రవేశాల కమిటీ దాన్ని పరిశీలిస్తుంది, నిర్ణయాన్ని తపాలాలో పంపుతారు. పాఠశాల నిర్ణయ తేదీని ప్రచురించదు."
+    },
+    {
+      "text": "A family can visit or meet the admissions team at any time. Every division then starts the same way: apply online with the $75 fee, ideally by February 15. From Kindergarten up, teacher forms and records requests then go out from your Admissions portal. Early School sends a teacher form only for a child in daycare or another school, and has no records request. What changes is the screening. Preschool, Pre-K and Kindergarten have a readiness assessment. Grades 1–4 spend a full day at school, and Grades 5–12 part of a day. Upper School also sends a test score. Every division ends with the Admissions Committee’s review and a decision by mail.",
+      "of": "ab6c2682",
+      "at": [
+        "gaston-day:guide.spineNote"
+      ],
+      "t": "కుటుంబం ఎప్పుడైనా పాఠశాలను సందర్శించవచ్చు లేదా ప్రవేశాల బృందాన్ని కలవవచ్చు. ఆ తర్వాత ప్రతి విభాగం ఒకేలా మొదలవుతుంది: $75 రుసుముతో ఆన్‌లైన్‌లో దరఖాస్తు చేయండి, వీలైతే ఫిబ్రవరి 15 లోపు. Kindergarten నుంచి పై తరగతులకు, ఉపాధ్యాయుల ఫారాలు, రికార్డుల అభ్యర్థనలు ఆ తర్వాత మీ ప్రవేశాల పోర్టల్ నుంచి వెళ్తాయి. Early School డేకేర్‌లో లేదా మరో పాఠశాలలో ఉన్న పిల్లలకు మాత్రమే ఉపాధ్యాయుల ఫారం పంపుతుంది, రికార్డుల అభ్యర్థన ఉండదు. మారేది పరిశీలన విధానం. Preschool, Pre-K, Kindergarten కు సంసిద్ధత మూల్యాంకనం ఉంటుంది. 1–4 తరగతుల పిల్లలు పాఠశాలలో ఒక రోజంతా గడుపుతారు, 5–12 తరగతుల పిల్లలు రోజులో కొంత భాగం. Upper School ఒక పరీక్ష స్కోరు కూడా అడుగుతుంది. ప్రతి విభాగం ప్రవేశాల కమిటీ పరిశీలనతో, తపాలాలో వచ్చే నిర్ణయంతో ముగుస్తుంది."
+    },
+    {
+      "text": "Early School",
+      "of": "d0a93a68",
+      "at": [
+        "gaston-day:guide.bands[0].label"
+      ],
+      "t": "Early School"
+    },
+    {
+      "text": "Preschool & Pre-K · readiness assessment",
+      "of": "c8a238a2",
+      "at": [
+        "gaston-day:guide.bands[0].sublabel"
+      ],
+      "t": "Preschool & Pre-K · సంసిద్ధత మూల్యాంకనం"
+    },
+    {
+      "text": "Early School: Preschool and Pre-K",
+      "of": "ad21efb3",
+      "at": [
+        "gaston-day:guide.bands[0].title"
+      ],
+      "t": "Early School: Preschool మరియు Pre-K"
+    },
+    {
+      "text": "applications reviewed while space lasts",
+      "of": "2d2b3b45",
+      "at": [
+        "gaston-day:guide.bands[0].deadlines[2].label",
+        "gaston-day:guide.bands[1].deadlines[2].label",
+        "gaston-day:guide.bands[2].deadlines[2].label",
+        "gaston-day:guide.bands[3].deadlines[2].label"
+      ],
+      "t": "ఖాళీలు ఉన్నంత వరకు దరఖాస్తుల పరిశీలన"
+    },
+    {
+      "text": "Aug 15",
+      "of": "f2edfac6",
+      "at": [
+        "gaston-day:guide.bands[0].deadlines[3].value",
+        "gaston-day:guide.bands[1].deadlines[3].value"
+      ],
+      "t": "ఆగస్టు 15"
+    },
+    {
+      "text": "age cutoff: 3 for Preschool, 4 for Pre-K",
+      "of": "72ddb3f8",
+      "at": [
+        "gaston-day:guide.bands[0].deadlines[3].label"
+      ],
+      "t": "వయస్సు గడువు: Preschool కు 3, Pre-K కు 4"
+    },
+    {
+      "text": "Visit or meet the admissions team",
+      "of": "efa58384",
+      "at": [
+        "gaston-day:guide.bands[0].steps[0].title",
+        "gaston-day:guide.bands[0].checklistRows[0].action",
+        "gaston-day:guide.bands[1].steps[0].title",
+        "gaston-day:guide.bands[1].checklistRows[0].action",
+        "gaston-day:guide.bands[2].steps[0].title",
+        "gaston-day:guide.bands[2].checklistRows[0].action",
+        "gaston-day:guide.bands[3].steps[0].title",
+        "gaston-day:guide.bands[3].checklistRows[0].action"
+      ],
+      "t": "సందర్శించండి లేదా ప్రవేశాల బృందాన్ని కలవండి"
+    },
+    {
+      "text": "any time",
+      "of": "aef94486",
+      "at": [
+        "gaston-day:guide.bands[0].steps[0].tag",
+        "gaston-day:guide.bands[1].steps[0].tag",
+        "gaston-day:guide.bands[2].steps[0].tag",
+        "gaston-day:guide.bands[3].steps[0].tag"
+      ],
+      "t": "ఎప్పుడైనా"
+    },
+    {
+      "text": "Book a **one-on-one campus tour**, a **phone call** or a **Zoom meeting** with the admissions team through the school’s website. The school suggests visiting **while school is in session**. A visit includes a **campus tour** and a chance to **watch classes and teachers**. No upcoming open-house date is posted.",
+      "of": "98755038",
+      "at": [
+        "gaston-day:guide.bands[0].steps[0].detail",
+        "gaston-day:guide.bands[1].steps[0].detail",
+        "gaston-day:guide.bands[2].steps[0].detail",
+        "gaston-day:guide.bands[3].steps[0].detail"
+      ],
+      "t": "పాఠశాల వెబ్‌సైట్ ద్వారా ప్రవేశాల బృందంతో **ఒకరికొకరు క్యాంపస్ సందర్శన**, **ఫోన్ కాల్** లేదా **Zoom సమావేశం** బుక్ చేసుకోండి. **పాఠశాల జరుగుతున్న రోజుల్లో** సందర్శించమని పాఠశాల సూచిస్తుంది. సందర్శనలో **క్యాంపస్ పర్యటన**, **తరగతులను, ఉపాధ్యాయులను గమనించే** అవకాశం ఉంటాయి. రాబోయే ఓపెన్ హౌస్ తేదీ ఏదీ ప్రకటించలేదు."
+    },
+    {
+      "text": "Apply online and pay the $75 fee",
+      "of": "4b48cc8e",
+      "at": [
+        "gaston-day:guide.bands[0].steps[1].title",
+        "gaston-day:guide.bands[1].steps[1].title",
+        "gaston-day:guide.bands[2].steps[1].title",
+        "gaston-day:guide.bands[3].steps[1].title"
+      ],
+      "t": "ఆన్‌లైన్‌లో దరఖాస్తు చేసి $75 రుసుము చెల్లించండి"
+    },
+    {
+      "text": "Feb 15 recommended",
+      "of": "fd6a00fb",
+      "at": [
+        "gaston-day:guide.bands[0].steps[1].tag",
+        "gaston-day:guide.bands[1].steps[1].tag",
+        "gaston-day:guide.bands[2].steps[1].tag",
+        "gaston-day:guide.bands[3].steps[1].tag"
+      ],
+      "t": "ఫిబ్రవరి 15 సిఫారసు"
+    },
+    {
+      "text": "Submit the **online application** with the **$75 application fee**. The school reviews applications **on a rolling basis**, while space lasts, and **recommends applying by February 15**. Preschool children should be **3 years old by August 15** of the year they start. Pre-K children should be **4 years old by August 15**.",
+      "of": "fde8a629",
+      "at": [
+        "gaston-day:guide.bands[0].steps[1].detail"
+      ],
+      "t": "**$75 దరఖాస్తు రుసుము**తో **ఆన్‌లైన్ దరఖాస్తు**ను సమర్పించండి. ఖాళీలు ఉన్నంత వరకు పాఠశాల దరఖాస్తులను **నిరంతర ప్రాతిపదికన** పరిశీలిస్తుంది, **ఫిబ్రవరి 15 లోపు దరఖాస్తు చేయమని సిఫారసు చేస్తుంది**. Preschool పిల్లలకు, వారు చేరే సంవత్సరం **ఆగస్టు 15 నాటికి 3 ఏళ్లు నిండి ఉండాలి**. Pre-K పిల్లలకు **ఆగస్టు 15 నాటికి 4 ఏళ్లు నిండి ఉండాలి**."
+    },
+    {
+      "text": "Teacher recommendation form, if your child is in care now",
+      "of": "1889f94e",
+      "at": [
+        "gaston-day:guide.bands[0].steps[2].title"
+      ],
+      "t": "ఉపాధ్యాయుల సిఫారసు ఫారం, మీ పిల్లలు ఇప్పుడు ఎక్కడైనా సంరక్షణలో ఉంటే"
+    },
+    {
+      "text": "This form is needed **only if your child is in daycare or another school** now. After you apply, you can **email it to your child’s teacher** from your **Admissions portal**.",
+      "of": "18e0a7e8",
+      "at": [
+        "gaston-day:guide.bands[0].steps[2].detail"
+      ],
+      "t": "మీ పిల్లలు ఇప్పుడు **డేకేర్‌లో లేదా మరో పాఠశాలలో ఉంటేనే** ఈ ఫారం అవసరం. దరఖాస్తు చేసిన తర్వాత, మీ **ప్రవేశాల పోర్టల్** నుంచి **దాన్ని మీ పిల్లల ఉపాధ్యాయులకు ఈమెయిల్ చేయవచ్చు**."
+    },
+    {
+      "text": "An on-campus readiness assessment",
+      "of": "ad5afe93",
+      "at": [
+        "gaston-day:guide.bands[0].steps[3].title"
+      ],
+      "t": "క్యాంపస్‌లో సంసిద్ధత మూల్యాంకనం"
+    },
+    {
+      "text": "scheduled by the school",
+      "of": "d1be3fea",
+      "at": [
+        "gaston-day:guide.bands[0].steps[3].tag",
+        "gaston-day:guide.bands[1].steps[4].tag",
+        "gaston-day:guide.bands[2].steps[4].tag",
+        "gaston-day:guide.bands[3].steps[5].tag"
+      ],
+      "t": "పాఠశాల నిర్ణయిస్తుంది"
+    },
+    {
+      "text": "The school **contacts you to schedule** an on-campus assessment of your child’s **readiness for Preschool or Pre-K**. It is a **one-on-one, interactive evaluation** with one of the **Lower School administrators**.",
+      "of": "0d3ade60",
+      "at": [
+        "gaston-day:guide.bands[0].steps[3].detail"
+      ],
+      "t": "మీ పిల్లల **Preschool లేదా Pre-K సంసిద్ధత**ను క్యాంపస్‌లో అంచనా వేయడానికి **సమయం నిర్ణయించేందుకు పాఠశాల మిమ్మల్ని సంప్రదిస్తుంది**. ఇది **Lower School నిర్వాహకుల్లో** ఒకరితో జరిగే **ఒకరికొకరు, సంభాషణాత్మక మూల్యాంకనం**."
+    },
+    {
+      "text": "Admissions Committee review and decision",
+      "of": "aeeb854b",
+      "at": [
+        "gaston-day:guide.bands[0].steps[4].title",
+        "gaston-day:guide.bands[1].steps[5].title",
+        "gaston-day:guide.bands[2].steps[5].title",
+        "gaston-day:guide.bands[3].steps[6].title"
+      ],
+      "t": "ప్రవేశాల కమిటీ పరిశీలన మరియు నిర్ణయం"
+    },
+    {
+      "text": "by mail",
+      "of": "9438e1e3",
+      "at": [
+        "gaston-day:guide.bands[0].steps[4].tag",
+        "gaston-day:guide.bands[1].steps[5].tag",
+        "gaston-day:guide.bands[2].steps[5].tag",
+        "gaston-day:guide.bands[3].steps[6].tag"
+      ],
+      "t": "తపాలాలో"
+    },
+    {
+      "text": "Once your child’s file is **complete**, the **Admissions Committee** reviews it. The decision is **sent by mail**. The school does not publish a decision date.",
+      "of": "975db68e",
+      "at": [
+        "gaston-day:guide.bands[0].steps[4].detail",
+        "gaston-day:guide.bands[1].steps[5].detail",
+        "gaston-day:guide.bands[2].steps[5].detail",
+        "gaston-day:guide.bands[3].steps[6].detail"
+      ],
+      "t": "మీ పిల్లల ఫైలు **పూర్తయ్యాక**, **ప్రవేశాల కమిటీ** దాన్ని పరిశీలిస్తుంది. నిర్ణయాన్ని **తపాలాలో పంపుతారు**. పాఠశాల నిర్ణయ తేదీని ప్రచురించదు."
+    },
+    {
+      "text": "The teacher form is only for children in care",
+      "of": "4759c70c",
+      "at": [
+        "gaston-day:guide.bands[0].watchOuts[0].kicker"
+      ],
+      "t": "ఉపాధ్యాయుల ఫారం సంరక్షణలో ఉన్న పిల్లలకు మాత్రమే"
+    },
+    {
+      "text": "If your child is **not in daycare or another school** now, there is **no teacher recommendation form** to send.",
+      "of": "1e6da7e3",
+      "at": [
+        "gaston-day:guide.bands[0].watchOuts[0].text"
+      ],
+      "t": "మీ పిల్లలు ఇప్పుడు **డేకేర్‌లో గానీ మరో పాఠశాలలో గానీ లేకపోతే**, పంపాల్సిన **ఉపాధ్యాయుల సిఫారసు ఫారం ఏదీ లేదు**."
+    },
+    {
+      "text": "No financial aid for Preschool or Pre-K",
+      "of": "33eb8257",
+      "at": [
+        "gaston-day:guide.bands[0].watchOuts[1].kicker"
+      ],
+      "t": "Preschool లేదా Pre-K కు ఆర్థిక సహాయం లేదు"
+    },
+    {
+      "text": "Gaston Day’s **financial aid** covers **Kindergarten through Grade 12**. It is **not offered for Preschool or Pre-K**, half day or full day.",
+      "of": "7150cf29",
+      "at": [
+        "gaston-day:guide.bands[0].watchOuts[1].text"
+      ],
+      "t": "Gaston Day **ఆర్థిక సహాయం** **Kindergarten నుంచి 12వ తరగతి వరకు** వర్తిస్తుంది. **Preschool లేదా Pre-K కు ఇది ఇవ్వరు**, సగం రోజు అయినా పూర్తి రోజు అయినా."
+    },
+    {
+      "text": "Apply by Feb 15, the recommended date.",
+      "of": "05fef1b1",
+      "at": [
+        "gaston-day:guide.bands[0].checklistCallout.lead",
+        "gaston-day:guide.bands[1].checklistCallout.lead",
+        "gaston-day:guide.bands[2].checklistCallout.lead",
+        "gaston-day:guide.bands[3].checklistCallout.lead"
+      ],
+      "t": "సిఫారసు చేసిన తేదీ ఫిబ్రవరి 15 లోపు దరఖాస్తు చేయండి."
+    },
+    {
+      "text": "Review is rolling while space lasts. Preschool children should be 3, and Pre-K children 4, by Aug 15 of the year they start. The decision comes by mail.",
+      "of": "d25df4df",
+      "at": [
+        "gaston-day:guide.bands[0].checklistCallout.text"
+      ],
+      "t": "ఖాళీలు ఉన్నంత వరకు పరిశీలన నిరంతరంగా జరుగుతుంది. చేరే సంవత్సరం ఆగస్టు 15 నాటికి Preschool పిల్లలకు 3 ఏళ్లు, Pre-K పిల్లలకు 4 ఏళ్లు నిండి ఉండాలి. నిర్ణయం తపాలాలో వస్తుంది."
+    },
+    {
+      "text": "A one-on-one campus tour, phone call or Zoom meeting. Best while school is in session.",
+      "of": "fb72d71d",
+      "at": [
+        "gaston-day:guide.bands[0].checklistRows[0].detail",
+        "gaston-day:guide.bands[1].checklistRows[0].detail",
+        "gaston-day:guide.bands[2].checklistRows[0].detail",
+        "gaston-day:guide.bands[3].checklistRows[0].detail"
+      ],
+      "t": "ఒకరికొకరు క్యాంపస్ సందర్శన, ఫోన్ కాల్ లేదా Zoom సమావేశం. పాఠశాల జరుగుతున్న రోజుల్లో అయితే మేలు."
+    },
+    {
+      "text": "Any time",
+      "of": "fec295a6",
+      "at": [
+        "gaston-day:guide.bands[0].checklistRows[0].due",
+        "gaston-day:guide.bands[1].checklistRows[0].due",
+        "gaston-day:guide.bands[2].checklistRows[0].due",
+        "gaston-day:guide.bands[3].checklistRows[0].due"
+      ],
+      "t": "ఎప్పుడైనా"
+    },
+    {
+      "text": "Preschool: 3 by August 15. Pre-K: 4 by August 15, of the year your child starts.",
+      "of": "09522c69",
+      "at": [
+        "gaston-day:guide.bands[0].checklistRows[1].detail"
+      ],
+      "t": "Preschool: ఆగస్టు 15 నాటికి 3 ఏళ్లు. Pre-K: ఆగస్టు 15 నాటికి 4 ఏళ్లు, మీ పిల్లలు చేరే సంవత్సరంలో."
+    },
+    {
+      "text": "Apply online and pay the $75 application fee",
+      "of": "7d8f6ba4",
+      "at": [
+        "gaston-day:guide.bands[0].checklistRows[2].action",
+        "gaston-day:guide.bands[1].checklistRows[2].action",
+        "gaston-day:guide.bands[2].checklistRows[1].action",
+        "gaston-day:guide.bands[3].checklistRows[1].action"
+      ],
+      "t": "ఆన్‌లైన్‌లో దరఖాస్తు చేసి $75 దరఖాస్తు రుసుము చెల్లించండి"
+    },
+    {
+      "text": "Reviewed on a rolling basis while space lasts.",
+      "of": "9e81a1e7",
+      "at": [
+        "gaston-day:guide.bands[0].checklistRows[2].detail",
+        "gaston-day:guide.bands[1].checklistRows[2].detail",
+        "gaston-day:guide.bands[2].checklistRows[1].detail",
+        "gaston-day:guide.bands[3].checklistRows[1].detail"
+      ],
+      "t": "ఖాళీలు ఉన్నంత వరకు నిరంతర ప్రాతిపదికన పరిశీలిస్తారు."
+    },
+    {
+      "text": "Feb 15 (recommended)",
+      "of": "501afd7e",
+      "at": [
+        "gaston-day:guide.bands[0].checklistRows[2].due",
+        "gaston-day:guide.bands[1].checklistRows[2].due",
+        "gaston-day:guide.bands[2].checklistRows[1].due",
+        "gaston-day:guide.bands[3].checklistRows[1].due"
+      ],
+      "t": "ఫిబ్రవరి 15 (సిఫారసు)"
+    },
+    {
+      "text": "Send the teacher recommendation form",
+      "of": "94046071",
+      "at": [
+        "gaston-day:guide.bands[0].checklistRows[3].action",
+        "gaston-day:guide.bands[1].checklistRows[3].action"
+      ],
+      "t": "ఉపాధ్యాయుల సిఫారసు ఫారం పంపండి"
+    },
+    {
+      "text": "Only if your child is in daycare or another school. Email it from your Admissions portal.",
+      "of": "fc8215a5",
+      "at": [
+        "gaston-day:guide.bands[0].checklistRows[3].detail"
+      ],
+      "t": "మీ పిల్లలు డేకేర్‌లో లేదా మరో పాఠశాలలో ఉంటేనే. మీ ప్రవేశాల పోర్టల్ నుంచి దాన్ని ఈమెయిల్ చేయండి."
+    },
+    {
+      "text": "Bring your child for the readiness assessment",
+      "of": "93424216",
+      "at": [
+        "gaston-day:guide.bands[0].checklistRows[4].action"
+      ],
+      "t": "సంసిద్ధత మూల్యాంకనానికి మీ పిల్లలను తీసుకురండి"
+    },
+    {
+      "text": "One-on-one with a Lower School administrator, on campus. The school contacts you to schedule it.",
+      "of": "d2b0f1cb",
+      "at": [
+        "gaston-day:guide.bands[0].checklistRows[4].detail"
+      ],
+      "t": "ఒక Lower School నిర్వాహకులతో ఒకరికొకరు, క్యాంపస్‌లో. సమయం నిర్ణయించేందుకు పాఠశాల మిమ్మల్ని సంప్రదిస్తుంది."
+    },
+    {
+      "text": "Scheduled by the school",
+      "of": "8ab4d28a",
+      "at": [
+        "gaston-day:guide.bands[0].checklistRows[4].due",
+        "gaston-day:guide.bands[1].checklistRows[5].due",
+        "gaston-day:guide.bands[1].checklistRows[6].due",
+        "gaston-day:guide.bands[2].checklistRows[4].due",
+        "gaston-day:guide.bands[3].checklistRows[5].due"
+      ],
+      "t": "పాఠశాల నిర్ణయిస్తుంది"
+    },
+    {
+      "text": "Sent by mail once the Admissions Committee reviews the complete file.",
+      "of": "ddbc9403",
+      "at": [
+        "gaston-day:guide.bands[0].checklistRows[5].detail",
+        "gaston-day:guide.bands[1].checklistRows[7].detail",
+        "gaston-day:guide.bands[2].checklistRows[5].detail",
+        "gaston-day:guide.bands[3].checklistRows[6].detail"
+      ],
+      "t": "ప్రవేశాల కమిటీ పూర్తయిన ఫైలును పరిశీలించాక తపాలాలో పంపుతారు."
+    },
+    {
+      "text": "By mail",
+      "of": "1d541f83",
+      "at": [
+        "gaston-day:guide.bands[0].checklistRows[5].due",
+        "gaston-day:guide.bands[1].checklistRows[7].due",
+        "gaston-day:guide.bands[2].deadlines[3].value",
+        "gaston-day:guide.bands[2].checklistRows[5].due",
+        "gaston-day:guide.bands[3].deadlines[3].value",
+        "gaston-day:guide.bands[3].checklistRows[6].due"
+      ],
+      "t": "తపాలాలో"
+    },
+    {
+      "text": "Lower School",
+      "of": "0921a0ca",
+      "at": [
+        "gaston-day:guide.bands[1].label"
+      ],
+      "t": "Lower School"
+    },
+    {
+      "text": "K–4 · readiness or full day",
+      "of": "e2a9d85c",
+      "at": [
+        "gaston-day:guide.bands[1].sublabel"
+      ],
+      "t": "K–4 · సంసిద్ధత లేదా పూర్తి రోజు"
+    },
+    {
+      "text": "Lower School: Kindergarten – Grade 4",
+      "of": "b582de36",
+      "at": [
+        "gaston-day:guide.bands[1].title"
+      ],
+      "t": "Lower School: Kindergarten – 4వ తరగతి"
+    },
+    {
+      "text": "age cutoff: 5 for Kindergarten",
+      "of": "80c42373",
+      "at": [
+        "gaston-day:guide.bands[1].deadlines[3].label"
+      ],
+      "t": "వయస్సు గడువు: Kindergarten కు 5"
+    },
+    {
+      "text": "Submit the **online application** with the **$75 application fee**. The school reviews applications **on a rolling basis**, while space lasts, and **recommends applying by February 15**. Kindergarten children should be **5 years old by August 15** of the year they start.",
+      "of": "55df455d",
+      "at": [
+        "gaston-day:guide.bands[1].steps[1].detail"
+      ],
+      "t": "**$75 దరఖాస్తు రుసుము**తో **ఆన్‌లైన్ దరఖాస్తు**ను సమర్పించండి. ఖాళీలు ఉన్నంత వరకు పాఠశాల దరఖాస్తులను **నిరంతర ప్రాతిపదికన** పరిశీలిస్తుంది, **ఫిబ్రవరి 15 లోపు దరఖాస్తు చేయమని సిఫారసు చేస్తుంది**. Kindergarten పిల్లలకు, వారు చేరే సంవత్సరం **ఆగస్టు 15 నాటికి 5 ఏళ్లు నిండి ఉండాలి**."
+    },
+    {
+      "text": "Teacher recommendation form",
+      "of": "2834aa76",
+      "at": [
+        "gaston-day:guide.bands[1].steps[2].title"
+      ],
+      "t": "ఉపాధ్యాయుల సిఫారసు ఫారం"
+    },
+    {
+      "text": "After you apply, you can **email the form to your child’s teacher** from your **Admissions portal**.",
+      "of": "957bc109",
+      "at": [
+        "gaston-day:guide.bands[1].steps[2].detail"
+      ],
+      "t": "దరఖాస్తు చేసిన తర్వాత, మీ **ప్రవేశాల పోర్టల్** నుంచి **ఫారాన్ని మీ పిల్లల ఉపాధ్యాయులకు ఈమెయిల్ చేయవచ్చు**."
+    },
+    {
+      "text": "School records",
+      "of": "e26c829b",
+      "at": [
+        "gaston-day:guide.bands[1].steps[3].title",
+        "gaston-day:guide.bands[2].steps[3].title",
+        "gaston-day:guide.bands[3].steps[3].title",
+        "gaston-day:guide.comparison.rows[4].label"
+      ],
+      "t": "పాఠశాల రికార్డులు"
+    },
+    {
+      "text": "Gaston Day needs **all of your child’s school records**: classes and grades, standardized test scores, immunizations and any disciplinary reports. You can make the request in your **Admissions portal**, or ask the school official to email the records to Gaston Day.",
+      "of": "18da78c2",
+      "at": [
+        "gaston-day:guide.bands[1].steps[3].detail",
+        "gaston-day:guide.bands[2].steps[3].detail",
+        "gaston-day:guide.bands[3].steps[3].detail"
+      ],
+      "t": "Gaston Day కు **మీ పిల్లల పాఠశాల రికార్డులన్నీ** కావాలి: తరగతులు, గ్రేడ్‌లు, ప్రామాణిక పరీక్షల స్కోర్లు, టీకాలు, ఏవైనా క్రమశిక్షణ నివేదికలు. మీ **ప్రవేశాల పోర్టల్**లో అభ్యర్థించవచ్చు, లేదా రికార్డులను Gaston Day కు ఈమెయిల్ చేయమని ఆ పాఠశాల అధికారిని అడగవచ్చు."
+    },
+    {
+      "text": "A readiness assessment or a day at school",
+      "of": "384b6db9",
+      "at": [
+        "gaston-day:guide.bands[1].steps[4].title"
+      ],
+      "t": "సంసిద్ధత మూల్యాంకనం లేదా పాఠశాలలో ఒక రోజు"
+    },
+    {
+      "text": "**Kindergarten:** the school contacts you to schedule an on-campus **readiness assessment**. It is a **one-on-one, interactive evaluation** with one of the **Lower School administrators**. **Grades 1–4:** your child spends **a full day at school**, attending class, meeting students and talking with teachers. An **admissions assessment** is part of that day.",
+      "of": "c804cf40",
+      "at": [
+        "gaston-day:guide.bands[1].steps[4].detail"
+      ],
+      "t": "**Kindergarten:** క్యాంపస్‌లో **సంసిద్ధత మూల్యాంకనం** కోసం సమయం నిర్ణయించేందుకు పాఠశాల మిమ్మల్ని సంప్రదిస్తుంది. ఇది **Lower School నిర్వాహకుల్లో** ఒకరితో జరిగే **ఒకరికొకరు, సంభాషణాత్మక మూల్యాంకనం**. **1–4 తరగతులు:** మీ పిల్లలు **పాఠశాలలో ఒక రోజంతా** గడుపుతారు, తరగతికి హాజరై, విద్యార్థులను కలిసి, ఉపాధ్యాయులతో మాట్లాడతారు. ఆ రోజులో ఒక **ప్రవేశ మూల్యాంకనం** కూడా ఉంటుంది."
+    },
+    {
+      "text": "Kindergarten and Grades 1–4 are screened differently",
+      "of": "11601069",
+      "at": [
+        "gaston-day:guide.bands[1].watchOuts[0].kicker"
+      ],
+      "t": "Kindergarten, 1–4 తరగతుల పరిశీలన వేర్వేరుగా ఉంటుంది"
+    },
+    {
+      "text": "A Kindergarten applicant has a **one-on-one readiness assessment**. A child entering **Grades 1–4** spends **a full day at school** instead, with an **admissions assessment** as part of the day.",
+      "of": "57631145",
+      "at": [
+        "gaston-day:guide.bands[1].watchOuts[0].text"
+      ],
+      "t": "Kindergarten దరఖాస్తుదారులకు **ఒకరికొకరు సంసిద్ధత మూల్యాంకనం** ఉంటుంది. **1–4 తరగతుల్లో** చేరే పిల్లలు దానికి బదులు **పాఠశాలలో ఒక రోజంతా** గడుపుతారు, ఆ రోజులో భాగంగా ఒక **ప్రవేశ మూల్యాంకనం** ఉంటుంది."
+    },
+    {
+      "text": "Review is rolling while space lasts. Kindergarten children should be 5 by Aug 15 of the year they start. Kindergarten has a readiness assessment; Grades 1–4 spend a full day at school. The decision comes by mail.",
+      "of": "a371fa30",
+      "at": [
+        "gaston-day:guide.bands[1].checklistCallout.text"
+      ],
+      "t": "ఖాళీలు ఉన్నంత వరకు పరిశీలన నిరంతరంగా జరుగుతుంది. చేరే సంవత్సరం ఆగస్టు 15 నాటికి Kindergarten పిల్లలకు 5 ఏళ్లు నిండి ఉండాలి. Kindergarten కు సంసిద్ధత మూల్యాంకనం ఉంటుంది; 1–4 తరగతుల పిల్లలు పాఠశాలలో ఒక రోజంతా గడుపుతారు. నిర్ణయం తపాలాలో వస్తుంది."
+    },
+    {
+      "text": "Kindergarten: 5 by August 15 of the year your child starts.",
+      "of": "045e81d7",
+      "at": [
+        "gaston-day:guide.bands[1].checklistRows[1].detail"
+      ],
+      "t": "Kindergarten: మీ పిల్లలు చేరే సంవత్సరం ఆగస్టు 15 నాటికి 5 ఏళ్లు."
+    },
+    {
+      "text": "Email it to your child’s teacher from your Admissions portal.",
+      "of": "431c10db",
+      "at": [
+        "gaston-day:guide.bands[1].checklistRows[3].detail"
+      ],
+      "t": "మీ ప్రవేశాల పోర్టల్ నుంచి దాన్ని మీ పిల్లల ఉపాధ్యాయులకు ఈమెయిల్ చేయండి."
+    },
+    {
+      "text": "Request your child’s school records",
+      "of": "968b9e83",
+      "at": [
+        "gaston-day:guide.bands[1].checklistRows[4].action",
+        "gaston-day:guide.bands[2].checklistRows[3].action",
+        "gaston-day:guide.bands[3].checklistRows[3].action"
+      ],
+      "t": "మీ పిల్లల పాఠశాల రికార్డులను అభ్యర్థించండి"
+    },
+    {
+      "text": "Classes and grades, test scores, immunizations and any disciplinary reports.",
+      "of": "7665583d",
+      "at": [
+        "gaston-day:guide.bands[1].checklistRows[4].detail",
+        "gaston-day:guide.bands[2].checklistRows[3].detail",
+        "gaston-day:guide.bands[3].checklistRows[3].detail"
+      ],
+      "t": "తరగతులు, గ్రేడ్‌లు, పరీక్షల స్కోర్లు, టీకాలు, ఏవైనా క్రమశిక్షణ నివేదికలు."
+    },
+    {
+      "text": "Kindergarten: the readiness assessment",
+      "of": "0993d908",
+      "at": [
+        "gaston-day:guide.bands[1].checklistRows[5].action"
+      ],
+      "t": "Kindergarten: సంసిద్ధత మూల్యాంకనం"
+    },
+    {
+      "text": "One-on-one with a Lower School administrator, on campus.",
+      "of": "f3facb7d",
+      "at": [
+        "gaston-day:guide.bands[1].checklistRows[5].detail"
+      ],
+      "t": "ఒక Lower School నిర్వాహకులతో ఒకరికొకరు, క్యాంపస్‌లో."
+    },
+    {
+      "text": "Grades 1–4: a full day at school",
+      "of": "53581f42",
+      "at": [
+        "gaston-day:guide.bands[1].checklistRows[6].action"
+      ],
+      "t": "1–4 తరగతులు: పాఠశాలలో ఒక రోజంతా"
+    },
+    {
+      "text": "Class, students and teachers, with an admissions assessment during the day.",
+      "of": "af611ac6",
+      "at": [
+        "gaston-day:guide.bands[1].checklistRows[6].detail"
+      ],
+      "t": "తరగతి, విద్యార్థులు, ఉపాధ్యాయులు, ఆ రోజులో ఒక ప్రవేశ మూల్యాంకనంతో."
+    },
+    {
+      "text": "Middle School",
+      "of": "15441234",
+      "at": [
+        "gaston-day:guide.bands[2].label"
+      ],
+      "t": "Middle School"
+    },
+    {
+      "text": "Grades 5–8 · part of a day",
+      "of": "d5dfc4db",
+      "at": [
+        "gaston-day:guide.bands[2].sublabel"
+      ],
+      "t": "తరగతులు 5–8 · రోజులో కొంత భాగం"
+    },
+    {
+      "text": "Middle School: Grades 5–8",
+      "of": "aa29d12e",
+      "at": [
+        "gaston-day:guide.bands[2].title"
+      ],
+      "t": "Middle School: తరగతులు 5–8"
+    },
+    {
+      "text": "decision letter — no date published",
+      "of": "c08acf5a",
+      "at": [
+        "gaston-day:guide.bands[2].deadlines[3].label",
+        "gaston-day:guide.bands[3].deadlines[3].label"
+      ],
+      "t": "నిర్ణయ లేఖ — తేదీ ప్రచురించలేదు"
+    },
+    {
+      "text": "Submit the **online application** with the **$75 application fee**. The school reviews applications **on a rolling basis**, while space lasts, and **recommends applying by February 15**.",
+      "of": "75f84c31",
+      "at": [
+        "gaston-day:guide.bands[2].steps[1].detail",
+        "gaston-day:guide.bands[3].steps[1].detail"
+      ],
+      "t": "**$75 దరఖాస్తు రుసుము**తో **ఆన్‌లైన్ దరఖాస్తు**ను సమర్పించండి. ఖాళీలు ఉన్నంత వరకు పాఠశాల దరఖాస్తులను **నిరంతర ప్రాతిపదికన** పరిశీలిస్తుంది, **ఫిబ్రవరి 15 లోపు దరఖాస్తు చేయమని సిఫారసు చేస్తుంది**."
+    },
+    {
+      "text": "English and math teacher recommendation forms",
+      "of": "76a7c4f6",
+      "at": [
+        "gaston-day:guide.bands[2].steps[2].title",
+        "gaston-day:guide.bands[3].steps[2].title"
+      ],
+      "t": "ఇంగ్లిష్, గణిత ఉపాధ్యాయుల సిఫారసు ఫారాలు"
+    },
+    {
+      "text": "After you apply, you can **email the forms to your child’s current English and math teachers** from your **Admissions portal**.",
+      "of": "bf238d6f",
+      "at": [
+        "gaston-day:guide.bands[2].steps[2].detail",
+        "gaston-day:guide.bands[3].steps[2].detail"
+      ],
+      "t": "దరఖాస్తు చేసిన తర్వాత, మీ **ప్రవేశాల పోర్టల్** నుంచి **ఫారాలను మీ పిల్లల ప్రస్తుత ఇంగ్లిష్, గణిత ఉపాధ్యాయులకు ఈమెయిల్ చేయవచ్చు**."
+    },
+    {
+      "text": "Part of a day at school",
+      "of": "d3a4ff0f",
+      "at": [
+        "gaston-day:guide.bands[2].steps[4].title",
+        "gaston-day:guide.bands[2].checklistRows[4].action",
+        "gaston-day:guide.bands[3].steps[5].title",
+        "gaston-day:guide.bands[3].checklistRows[5].action",
+        "gaston-day:guide.comparison.rows[5].cells.us"
+      ],
+      "t": "పాఠశాలలో రోజులో కొంత భాగం"
+    },
+    {
+      "text": "Your child spends **part of a day at school**, attending class, meeting students and talking with teachers. During the visit, your child does some **grade-level work**, which helps the school find the right placement. The school makes **special arrangements for families who are moving** and cannot schedule a visit. No entrance test is named for Middle School.",
+      "of": "c5cfa56f",
+      "at": [
+        "gaston-day:guide.bands[2].steps[4].detail"
+      ],
+      "t": "మీ పిల్లలు **పాఠశాలలో రోజులో కొంత భాగం** గడుపుతారు, తరగతికి హాజరై, విద్యార్థులను కలిసి, ఉపాధ్యాయులతో మాట్లాడతారు. సందర్శన సమయంలో మీ పిల్లలు కొంత **తరగతి స్థాయి పని** చేస్తారు, ఇది సరైన తరగతి స్థానాన్ని నిర్ణయించడానికి పాఠశాలకు సహాయపడుతుంది. సందర్శనకు సమయం కుదరని **వేరే ఊరి నుంచి మారుతున్న కుటుంబాలకు పాఠశాల ప్రత్యేక ఏర్పాట్లు** చేస్తుంది. Middle School కు ఏ ప్రవేశ పరీక్ష పేరూ చెప్పలేదు."
+    },
+    {
+      "text": "Merit scholarships for admitted students",
+      "of": "cb9b36ae",
+      "at": [
+        "gaston-day:guide.bands[2].watchOuts[0].kicker",
+        "gaston-day:guide.bands[3].watchOuts[0].kicker"
+      ],
+      "t": "ప్రవేశం పొందిన విద్యార్థులకు మెరిట్ స్కాలర్‌షిప్‌లు"
+    },
+    {
+      "text": "**Every admitted applicant in grades 5–11** is reviewed by the **Scholarship Committee** for merit scholarships. Students who are nominated may be asked to send **extra materials** and to come to campus for an **interview**.",
+      "of": "bb27790f",
+      "at": [
+        "gaston-day:guide.bands[2].watchOuts[0].text",
+        "gaston-day:guide.bands[3].watchOuts[0].text"
+      ],
+      "t": "**5–11 తరగతుల్లో ప్రవేశం పొందిన ప్రతి దరఖాస్తుదారుని** మెరిట్ స్కాలర్‌షిప్‌ల కోసం **స్కాలర్‌షిప్ కమిటీ** పరిశీలిస్తుంది. నామినేట్ అయిన విద్యార్థులను **అదనపు పత్రాలు** పంపమని, **ఇంటర్వ్యూ** కోసం క్యాంపస్‌కు రమ్మని అడగవచ్చు."
+    },
+    {
+      "text": "Review is rolling while space lasts. Two teacher forms (English and math), school records and part of a day at school complete the file. The decision comes by mail.",
+      "of": "67be1a0c",
+      "at": [
+        "gaston-day:guide.bands[2].checklistCallout.text"
+      ],
+      "t": "ఖాళీలు ఉన్నంత వరకు పరిశీలన నిరంతరంగా జరుగుతుంది. రెండు ఉపాధ్యాయుల ఫారాలు (ఇంగ్లిష్, గణితం), పాఠశాల రికార్డులు, పాఠశాలలో రోజులో కొంత భాగం — ఇవి ఫైలును పూర్తి చేస్తాయి. నిర్ణయం తపాలాలో వస్తుంది."
+    },
+    {
+      "text": "Send the English and math teacher forms",
+      "of": "8c0cd24c",
+      "at": [
+        "gaston-day:guide.bands[2].checklistRows[2].action",
+        "gaston-day:guide.bands[3].checklistRows[2].action"
+      ],
+      "t": "ఇంగ్లిష్, గణిత ఉపాధ్యాయుల ఫారాలు పంపండి"
+    },
+    {
+      "text": "Email them to your child’s current teachers from your Admissions portal.",
+      "of": "e0b948b2",
+      "at": [
+        "gaston-day:guide.bands[2].checklistRows[2].detail",
+        "gaston-day:guide.bands[3].checklistRows[2].detail"
+      ],
+      "t": "మీ ప్రవేశాల పోర్టల్ నుంచి వాటిని మీ పిల్లల ప్రస్తుత ఉపాధ్యాయులకు ఈమెయిల్ చేయండి."
+    },
+    {
+      "text": "Class, students and teachers, plus some grade-level work for placement.",
+      "of": "c9432312",
+      "at": [
+        "gaston-day:guide.bands[2].checklistRows[4].detail"
+      ],
+      "t": "తరగతి, విద్యార్థులు, ఉపాధ్యాయులు, దానితో పాటు తరగతి స్థానం కోసం కొంత తరగతి స్థాయి పని."
+    },
+    {
+      "text": "Upper School",
+      "of": "bfabeb69",
+      "at": [
+        "gaston-day:guide.bands[3].label"
+      ],
+      "t": "Upper School"
+    },
+    {
+      "text": "Grades 9–12 · test score · part of a day",
+      "of": "9c6e5eeb",
+      "at": [
+        "gaston-day:guide.bands[3].sublabel"
+      ],
+      "t": "తరగతులు 9–12 · పరీక్ష స్కోరు · రోజులో కొంత భాగం"
+    },
+    {
+      "text": "Upper School: Grades 9–12",
+      "of": "1df68dd2",
+      "at": [
+        "gaston-day:guide.bands[3].title"
+      ],
+      "t": "Upper School: తరగతులు 9–12"
+    },
+    {
+      "text": "A standardized test score",
+      "of": "858d69fb",
+      "at": [
+        "gaston-day:guide.bands[3].steps[4].title"
+      ],
+      "t": "ప్రామాణిక పరీక్ష స్కోరు"
+    },
+    {
+      "text": "Send a score from **one standardized test**. The school accepts the **ISEE, PSAT, SAT, PACT, ACT or SSAT**.",
+      "of": "6031937e",
+      "at": [
+        "gaston-day:guide.bands[3].steps[4].detail"
+      ],
+      "t": "**ఒక ప్రామాణిక పరీక్ష** స్కోరు పంపండి. పాఠశాల **ISEE, PSAT, SAT, PACT, ACT లేదా SSAT** ను అంగీకరిస్తుంది."
+    },
+    {
+      "text": "Your child spends **part of a day at school**, attending class, meeting students and talking with teachers. The school does not describe a separate admission interview.",
+      "of": "82d2b52a",
+      "at": [
+        "gaston-day:guide.bands[3].steps[5].detail"
+      ],
+      "t": "మీ పిల్లలు **పాఠశాలలో రోజులో కొంత భాగం** గడుపుతారు, తరగతికి హాజరై, విద్యార్థులను కలిసి, ఉపాధ్యాయులతో మాట్లాడతారు. వేరుగా ప్రవేశ ఇంటర్వ్యూ ఉంటుందని పాఠశాల చెప్పలేదు."
+    },
+    {
+      "text": "International students apply through a partner",
+      "of": "32d2d335",
+      "at": [
+        "gaston-day:guide.bands[3].watchOuts[1].kicker"
+      ],
+      "t": "అంతర్జాతీయ విద్యార్థులు ఒక భాగస్వామి ద్వారా దరఖాస్తు చేస్తారు"
+    },
+    {
+      "text": "International students apply to Gaston Day through the school’s **exclusive agency partner, ABC Education Group**.",
+      "of": "df67fa34",
+      "at": [
+        "gaston-day:guide.bands[3].watchOuts[1].text"
+      ],
+      "t": "అంతర్జాతీయ విద్యార్థులు పాఠశాల **ప్రత్యేక ఏజెన్సీ భాగస్వామి ABC Education Group** ద్వారా Gaston Day కు దరఖాస్తు చేస్తారు."
+    },
+    {
+      "text": "Review is rolling while space lasts. Two teacher forms (English and math), school records, one test score and part of a day at school complete the file. The decision comes by mail.",
+      "of": "b061384e",
+      "at": [
+        "gaston-day:guide.bands[3].checklistCallout.text"
+      ],
+      "t": "ఖాళీలు ఉన్నంత వరకు పరిశీలన నిరంతరంగా జరుగుతుంది. రెండు ఉపాధ్యాయుల ఫారాలు (ఇంగ్లిష్, గణితం), పాఠశాల రికార్డులు, ఒక పరీక్ష స్కోరు, పాఠశాలలో రోజులో కొంత భాగం — ఇవి ఫైలును పూర్తి చేస్తాయి. నిర్ణయం తపాలాలో వస్తుంది."
+    },
+    {
+      "text": "Send one standardized test score",
+      "of": "32b663a8",
+      "at": [
+        "gaston-day:guide.bands[3].checklistRows[4].action"
+      ],
+      "t": "ఒక ప్రామాణిక పరీక్ష స్కోరు పంపండి"
+    },
+    {
+      "text": "ISEE, PSAT, SAT, PACT, ACT or SSAT.",
+      "of": "c3852bc3",
+      "at": [
+        "gaston-day:guide.bands[3].checklistRows[4].detail"
+      ],
+      "t": "ISEE, PSAT, SAT, PACT, ACT లేదా SSAT."
+    },
+    {
+      "text": "Class, students and teachers.",
+      "of": "ae8e3685",
+      "at": [
+        "gaston-day:guide.bands[3].checklistRows[5].detail"
+      ],
+      "t": "తరగతి, విద్యార్థులు, ఉపాధ్యాయులు."
+    },
+    {
+      "text": "Gaston Day handles aid applications through **Clarity**, which charges a **$65 application fee**. The admission and aid processes **can run at the same time**. The aid deadline is **rolling**, but funds may become **limited or unavailable toward the start of the new school year (August)**. Aid of **up to 80%** is offered for **Kindergarten through Grade 12**, not for Preschool or Pre-K.",
+      "of": "ea85aac3",
+      "at": [
+        "gaston-day:guide.aid.text"
+      ],
+      "t": "Gaston Day సహాయ దరఖాస్తులను **Clarity** ద్వారా నిర్వహిస్తుంది, దానికి **$65 దరఖాస్తు రుసుము** ఉంటుంది. ప్రవేశ, సహాయ ప్రక్రియలు **ఒకే సమయంలో జరగవచ్చు**. సహాయ గడువు **నిరంతరం**, కానీ **కొత్త విద్యా సంవత్సరం ప్రారంభానికి (ఆగస్టు) దగ్గరపడే కొద్దీ నిధులు తక్కువ కావచ్చు లేదా అందుబాటులో లేకపోవచ్చు**. **80% వరకు** సహాయం **Kindergarten నుంచి 12వ తరగతి వరకు** ఇస్తారు, Preschool లేదా Pre-K కు ఇవ్వరు."
+    },
+    {
+      "text": "Rolling, while space lasts · Feb 15 recommended",
+      "of": "00ec212d",
+      "at": [
+        "gaston-day:guide.comparison.rows[0].cells.all"
+      ],
+      "t": "నిరంతరం, ఖాళీలు ఉన్నంత వరకు · ఫిబ్రవరి 15 సిఫారసు"
+    },
+    {
+      "text": "By mail, after the Admissions Committee reviews a complete file · no date published",
+      "of": "09ae2e34",
+      "at": [
+        "gaston-day:guide.comparison.rows[1].cells.all"
+      ],
+      "t": "ప్రవేశాల కమిటీ పూర్తయిన ఫైలును పరిశీలించాక, తపాలాలో · తేదీ ప్రచురించలేదు"
+    },
+    {
+      "text": "Preschool: 3 by Aug 15 · Pre-K: 4 by Aug 15",
+      "of": "7b6a14dd",
+      "at": [
+        "gaston-day:guide.comparison.rows[2].cells.pspk"
+      ],
+      "t": "Preschool: ఆగస్టు 15 నాటికి 3 · Pre-K: ఆగస్టు 15 నాటికి 4"
+    },
+    {
+      "text": "Kindergarten: 5 by Aug 15 · Grades 1–4: none stated",
+      "of": "a3644618",
+      "at": [
+        "gaston-day:guide.comparison.rows[2].cells.ls"
+      ],
+      "t": "Kindergarten: ఆగస్టు 15 నాటికి 5 · 1–4 తరగతులు: పేర్కొనలేదు"
+    },
+    {
+      "text": "Teacher recommendations",
+      "of": "946ea439",
+      "at": [
+        "gaston-day:guide.comparison.rows[3].label",
+        "charlotte-prep:guide.bands[0].steps[2].title"
+      ],
+      "t": "ఉపాధ్యాయ సిఫారసులు"
+    },
+    {
+      "text": "One form, only if your child is in daycare or another school",
+      "of": "3494fb5b",
+      "at": [
+        "gaston-day:guide.comparison.rows[3].cells.pspk"
+      ],
+      "t": "ఒక ఫారం, మీ పిల్లలు డేకేర్‌లో లేదా మరో పాఠశాలలో ఉంటేనే"
+    },
+    {
+      "text": "One teacher form",
+      "of": "6f8c9d1d",
+      "at": [
+        "gaston-day:guide.comparison.rows[3].cells.ls"
+      ],
+      "t": "ఒక ఉపాధ్యాయుల ఫారం"
+    },
+    {
+      "text": "English and math teachers",
+      "of": "d6d17d6b",
+      "at": [
+        "gaston-day:guide.comparison.rows[3].cells.ms",
+        "gaston-day:guide.comparison.rows[3].cells.us"
+      ],
+      "t": "ఇంగ్లిష్, గణిత ఉపాధ్యాయులు"
+    },
+    {
+      "text": "Not listed",
+      "of": "49da925b",
+      "at": [
+        "gaston-day:guide.comparison.rows[4].cells.pspk"
+      ],
+      "t": "జాబితాలో లేదు"
+    },
+    {
+      "text": "Grades, test scores, immunizations and any disciplinary reports",
+      "of": "8020c93c",
+      "at": [
+        "gaston-day:guide.comparison.rows[4].cells.ls",
+        "gaston-day:guide.comparison.rows[4].cells.ms",
+        "gaston-day:guide.comparison.rows[4].cells.us"
+      ],
+      "t": "గ్రేడ్‌లు, పరీక్షల స్కోర్లు, టీకాలు, ఏవైనా క్రమశిక్షణ నివేదికలు"
+    },
+    {
+      "text": "Screening and visit",
+      "of": "444b6f11",
+      "at": [
+        "gaston-day:guide.comparison.rows[5].label"
+      ],
+      "t": "పరిశీలన మరియు సందర్శన"
+    },
+    {
+      "text": "One-on-one readiness assessment",
+      "of": "5d2f35f8",
+      "at": [
+        "gaston-day:guide.comparison.rows[5].cells.pspk"
+      ],
+      "t": "ఒకరికొకరు సంసిద్ధత మూల్యాంకనం"
+    },
+    {
+      "text": "Kindergarten: one-on-one readiness assessment · Grades 1–4: a full day at school with an admissions assessment",
+      "of": "68022e09",
+      "at": [
+        "gaston-day:guide.comparison.rows[5].cells.ls"
+      ],
+      "t": "Kindergarten: ఒకరికొకరు సంసిద్ధత మూల్యాంకనం · 1–4 తరగతులు: ప్రవేశ మూల్యాంకనంతో పాఠశాలలో ఒక రోజంతా"
+    },
+    {
+      "text": "Part of a day at school, with grade-level work",
+      "of": "741717f8",
+      "at": [
+        "gaston-day:guide.comparison.rows[5].cells.ms"
+      ],
+      "t": "తరగతి స్థాయి పనితో, పాఠశాలలో రోజులో కొంత భాగం"
+    },
+    {
+      "text": "No named test · one-on-one readiness assessment",
+      "of": "151a0d97",
+      "at": [
+        "gaston-day:guide.comparison.rows[6].cells.pspk"
+      ],
+      "t": "పేరున్న పరీక్ష లేదు · ఒకరికొకరు సంసిద్ధత మూల్యాంకనం"
+    },
+    {
+      "text": "No named test · readiness assessment (K) or admissions assessment (Grades 1–4)",
+      "of": "64b3c5be",
+      "at": [
+        "gaston-day:guide.comparison.rows[6].cells.ls"
+      ],
+      "t": "పేరున్న పరీక్ష లేదు · సంసిద్ధత మూల్యాంకనం (K) లేదా ప్రవేశ మూల్యాంకనం (1–4 తరగతులు)"
+    },
+    {
+      "text": "None named",
+      "of": "d33aecfa",
+      "at": [
+        "gaston-day:guide.comparison.rows[6].cells.ms"
+      ],
+      "t": "పేరు చెప్పలేదు"
+    },
+    {
+      "text": "A score from the ISEE, PSAT, SAT, PACT, ACT or SSAT",
+      "of": "4055b749",
+      "at": [
+        "gaston-day:guide.comparison.rows[6].cells.us"
+      ],
+      "t": "ISEE, PSAT, SAT, PACT, ACT లేదా SSAT లో ఒక స్కోరు"
+    },
+    {
+      "text": "Application fee",
+      "of": "b01f638d",
+      "at": [
+        "gaston-day:guide.comparison.rows[7].label"
+      ],
+      "t": "దరఖాస్తు రుసుము"
+    },
+    {
+      "text": "Testing fee",
+      "of": "50d33e3f",
+      "at": [
+        "gaston-day:guide.comparison.rows[8].label"
+      ],
+      "t": "పరీక్ష రుసుము"
+    },
+    {
+      "text": "Not stated",
+      "of": "c8c2d3e5",
+      "at": [
+        "gaston-day:guide.comparison.rows[8].cells.all"
+      ],
+      "t": "పేర్కొనలేదు"
+    },
+    {
+      "text": "New-student deposit",
+      "of": "7102aa3d",
+      "at": [
+        "gaston-day:guide.comparison.rows[9].label"
+      ],
+      "t": "కొత్త విద్యార్థి డిపాజిట్"
+    },
+    {
+      "text": "Not stated · the 2026–2027 schedule lists only re-enrolling deposits, such as $1,150 for K–4",
+      "of": "e2c19bfb",
+      "at": [
+        "gaston-day:guide.comparison.rows[9].cells.all"
+      ],
+      "t": "పేర్కొనలేదు · 2026–2027 జాబితాలో మళ్లీ నమోదు చేసుకునేవారి డిపాజిట్లు మాత్రమే ఉన్నాయి, ఉదాహరణకు K–4 కు $1,150"
+    },
+    {
+      "text": "Financial aid",
+      "of": "d9077902",
+      "at": [
+        "gaston-day:guide.comparison.rows[10].label"
+      ],
+      "t": "ఆర్థిక సహాయం"
+    },
+    {
+      "text": "Rolling, through Clarity ($65 fee) · up to 80%, Kindergarten through Grade 12 only",
+      "of": "ffc6fe06",
+      "at": [
+        "gaston-day:guide.comparison.rows[10].cells.all"
+      ],
+      "t": "నిరంతరం, Clarity ద్వారా ($65 రుసుము) · 80% వరకు, Kindergarten నుంచి 12వ తరగతి వరకు మాత్రమే"
+    },
+    {
+      "text": "2001 Gaston Day School Rd., Gastonia, NC 28056 · 704-864-7744 ext. 414",
+      "of": "59e5bff0",
+      "at": [
+        "gaston-day:guide.contacts.address"
+      ],
+      "t": "2001 Gaston Day School Rd., Gastonia, NC 28056 · 704-864-7744 ext. 414"
+    },
+    {
+      "text": "Director of Admissions · knapp@gastonday.org · 704-864-7744 ext. 414",
+      "of": "fd7b8bcb",
+      "at": [
+        "gaston-day:guide.contacts.people[0].detail"
+      ],
+      "t": "ప్రవేశాల డైరెక్టర్ · knapp@gastonday.org · 704-864-7744 ext. 414"
+    },
+    {
+      "text": "Associate Director of Admissions · sgibson@gastonday.org · 704-864-7744 ext. 412",
+      "of": "ced94d80",
+      "at": [
+        "gaston-day:guide.contacts.people[1].detail"
+      ],
+      "t": "ప్రవేశాల అసోసియేట్ డైరెక్టర్ · sgibson@gastonday.org · 704-864-7744 ext. 412"
+    },
+    {
+      "text": "Apply: the online application at gastonday.org · teacher forms (and, from Kindergarten up, records requests) then go out from your Admissions portal",
+      "of": "786f722d",
+      "at": [
+        "gaston-day:guide.checklist.portalNote"
+      ],
+      "t": "దరఖాస్తు: gastonday.org లో ఆన్‌లైన్ దరఖాస్తు · ఆ తర్వాత ఉపాధ్యాయుల ఫారాలు (Kindergarten నుంచి పై తరగతులకు, రికార్డుల అభ్యర్థనలు కూడా) మీ ప్రవేశాల పోర్టల్ నుంచి వెళ్తాయి"
+    },
+    {
+      "text": "Apply for financial aid through Clarity, which charges a $65 application fee.",
+      "of": "98f6dda2",
+      "at": [
+        "gaston-day:guide.checklist.aidPanel.items[0]"
+      ],
+      "t": "Clarity ద్వారా ఆర్థిక సహాయానికి దరఖాస్తు చేయండి, దానికి $65 దరఖాస్తు రుసుము ఉంటుంది."
+    },
+    {
+      "text": "The aid deadline is rolling, but funds may run short toward the start of the school year (August).",
+      "of": "a20d65d1",
+      "at": [
+        "gaston-day:guide.checklist.aidPanel.items[1]"
+      ],
+      "t": "సహాయ గడువు నిరంతరం, కానీ విద్యా సంవత్సరం ప్రారంభానికి (ఆగస్టు) దగ్గరపడే కొద్దీ నిధులు తగ్గిపోవచ్చు."
+    },
+    {
+      "text": "Aid of up to 80% is offered for Kindergarten through Grade 12, not for Preschool or Pre-K.",
+      "of": "cba7c0ad",
+      "at": [
+        "gaston-day:guide.checklist.aidPanel.items[2]"
+      ],
+      "t": "80% వరకు సహాయం Kindergarten నుంచి 12వ తరగతి వరకు ఇస్తారు, Preschool లేదా Pre-K కు ఇవ్వరు."
+    },
+    {
+      "text": "Kevin Napp, Director of Admissions — 704-864-7744 ext. 414 · knapp@gastonday.org",
+      "of": "134253c4",
+      "at": [
+        "gaston-day:guide.checklist.contactPanel.lines[0]"
+      ],
+      "t": "Kevin Napp, ప్రవేశాల డైరెక్టర్ — 704-864-7744 ext. 414 · knapp@gastonday.org"
+    },
+    {
+      "text": "Susan Gibson, Associate Director of Admissions — 704-864-7744 ext. 412 · sgibson@gastonday.org",
+      "of": "2a771f7d",
+      "at": [
+        "gaston-day:guide.checklist.contactPanel.lines[1]"
+      ],
+      "t": "Susan Gibson, ప్రవేశాల అసోసియేట్ డైరెక్టర్ — 704-864-7744 ext. 412 · sgibson@gastonday.org"
+    },
+    {
+      "text": "2001 Gaston Day School Rd., Gastonia, NC 28056",
+      "of": "b9e45ab2",
+      "at": [
+        "gaston-day:guide.checklist.contactPanel.lines[2]"
+      ],
+      "t": "2001 Gaston Day School Rd., Gastonia, NC 28056"
+    },
+    {
+      "text": "This is the 2027–28 entry cycle as published on gastonday.org, retrieved December 19, 2026, from the school’s admission, events, visit, cost and financial aid, scholarships and international pages and its 2026–2027 fee schedule. Gaston Day reviews applications on a rolling basis and recommends applying by February 15; it publishes no dated deadline. Check the live site before acting. Compiled by Charlotte School Compare; not affiliated with Gaston Day School.",
+      "of": "96136270",
+      "at": [
+        "gaston-day:guide.checklist.disclaimer"
+      ],
+      "t": "ఇది gastonday.org లో ప్రచురించిన 2027–28 ప్రవేశ చక్రం, డిసెంబర్ 19, 2026న పాఠశాల ప్రవేశ, కార్యక్రమాల, సందర్శన, ఖర్చు మరియు ఆర్థిక సహాయ, స్కాలర్‌షిప్‌ల, అంతర్జాతీయ పేజీల నుంచి, దాని 2026–2027 రుసుముల జాబితా నుంచి సేకరించబడింది. Gaston Day దరఖాస్తులను నిరంతర ప్రాతిపదికన పరిశీలిస్తుంది, ఫిబ్రవరి 15 లోపు దరఖాస్తు చేయమని సిఫారసు చేస్తుంది; తేదీతో కూడిన గడువు ఏదీ ప్రచురించదు. చర్య తీసుకునే ముందు ప్రస్తుత సైట్‌ను సరిచూసుకోండి. Charlotte School Compare సంకలనం చేసింది; Gaston Day School తో అనుబంధం లేదు."
+    },
+    {
       "text": "Pick your child's entry point and the guide personalizes: the steps in order, the 2027–28 deadlines, and the testing for that band — plus a printable checklist to take with you. The calendar breaks once, at Kindergarten→1; the test changes twice more inside the Grades 1–8 band.",
       "of": "dba916a3",
       "at": [
@@ -11828,14 +13061,6 @@
         "charlotte-prep:guide.bands[0].steps[1].detail"
       ],
       "t": "**FACTS admissions పోర్టల్**‌లో దరఖాస్తు ప్రారంభించండి; **$100 దరఖాస్తు రుసుము** తిరిగి ఇవ్వబడదు. జనవరి 2 **ప్రాధాన్య** గడువు — 1–8 తరగతుల కంటే రెండు వారాలు ముందు."
-    },
-    {
-      "text": "Teacher recommendations",
-      "of": "946ea439",
-      "at": [
-        "charlotte-prep:guide.bands[0].steps[2].title"
-      ],
-      "t": "ఉపాధ్యాయ సిఫారసులు"
     },
     {
       "text": "Enter your child’s current teacher’s email in the portal and the recommendation form goes to them online. The school does not state how many recommendations it needs.",
