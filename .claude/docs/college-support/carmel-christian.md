@@ -392,8 +392,11 @@ Distinction: 23 · Scholars with Honors: 11 · Scholars: 20 · Total students re
 Capstone Seminar & Research Certificate: 1 · AP Capstone Diploma: 8. "CLASS OF 2025 … MIDDLE 50%:
 SAT (1600 scale) 1040 – 1240 · ACT 17-26 · GPA 3.06 - 4.33 (Weighted), 3.0 - 3.80 (Unweighted)".
 "*26 Total Credits", "* Beginning with the class of 2027, students will need a minimum of 27
-credits." Impact Week "a one week intensive in February". Used on the AP card's year-by-year item
-(May 2025: 145 students, 94%).
+credits." Impact Week "a one week intensive in February". "NATIONAL MERIT SCHOLARSHIP": "CCS
+earns regular recognition from the NMSC including the following: NMS Winners, NMS Finalists, NMS
+Commended and NMS Special Scholarships." (no counts and no years, the same wording as the 2026–27
+profile). Used on the AP card's year-by-year item (May 2025: 145 students, 94%) and its National
+Merit gap flag.
 
 
 ---

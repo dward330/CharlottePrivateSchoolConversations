@@ -68,7 +68,7 @@ export const carmelChristian: SportsProgram = {
       },
     ],
     footnote:
-      'Middle School boys basketball splits into "Blue & Gold" squads to widen participation, and golf runs a co-ed Middle School team in spring. Carmel moved up from NCISAA 3A to 4A around 2019.',
+      'Middle School boys basketball splits into "Blue & Gold" squads to widen participation, and golf runs a co-ed Middle School team in spring. Carmel moved up to NCISAA 4A in 2020–21.',
     sources: [
       { label: 'carmelchristianathletics.org — Inside Athletics', url: INSIDE },
       { label: 'carmelchristian.org — Athletics 101', url: 'https://carmelchristian.org/athletics101' },

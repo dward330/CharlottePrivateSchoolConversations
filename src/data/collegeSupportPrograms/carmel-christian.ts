@@ -474,7 +474,7 @@ export const carmelChristian: CollegeSupportProgram = {
       },
       {
         kind: 'gap',
-        text: 'The school publishes AP Scholar and AP Capstone counts in its yearly profiles. The 2024–25 profile gave National Merit counts for 2023 and 2024; the 2025–26 and 2026–27 profiles list National Merit recognition with no counts or years. One year of counts is not a record, so this card shows no merit record.',
+        text: 'The school publishes AP Scholar and AP Capstone counts in its yearly profiles. The 2024–25 profile gave National Merit counts for 2023 and 2024; the 2025–26 and 2026–27 profiles list National Merit recognition with no counts or years. One profile’s counts are not a record, so this card shows no merit record.',
       },
     ],
     sources: [

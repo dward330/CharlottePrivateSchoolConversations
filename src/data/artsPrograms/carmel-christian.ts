@@ -151,7 +151,7 @@ export const carmelChristian: ArtsProgram = {
     seasonTitle: 'The season rhythm — a K–12 slate each year',
     season: [
       {
-        season: 'Fall',
+        season: 'Fall camp',
         kind: 'Musical theater camp (5th grade)',
         detail:
           '2026-27: Spotlight on Stage, a three-week after-school musical-theater camp for 5th graders (Oct 26 – Nov 12, 2026).',
@@ -164,15 +164,15 @@ export const carmelChristian: ArtsProgram = {
       },
       {
         season: 'Spring',
-        kind: 'Musical (Middle School)',
-        detail:
-          '2026-27: Finding Nemo Jr. (Apr 30 – May 1, 2027). Auditions were held in November 2026.',
-      },
-      {
-        season: 'Spring',
         kind: 'Musical (Upper School)',
         detail:
           '2026-27: Finding Neverland (Feb 18–20, 2027). Tickets go on sale about two weeks before opening night. 2025-26: Footloose — The Musical (Mar 26–28, 2026, "SOLD OUT!"), the production that took the 2026 Blumey Best Actress win. 2024-25 ran three shows across divisions: Seussical KIDS (5th grade), Disney\'s The Lion King Jr. (Middle School) and Oklahoma! (High School).',
+      },
+      {
+        season: 'Late spring',
+        kind: 'Musical (Middle School)',
+        detail:
+          '2026-27: Finding Nemo Jr. (Apr 30 – May 1, 2027). Auditions were held in November 2026.',
       },
     ],
     venueNote:
@@ -314,7 +314,7 @@ export const carmelChristian: ArtsProgram = {
 
   verdict: {
     headline:
-      'A theatre program with two verified Blumey wins, in 2024 and 2026, alongside festival results in music and the visual arts.',
+      'A theatre program with two verified Blumey wins, in 2024 and 2026, alongside 2026 festival awards in music and at a regional fine arts festival.',
     subhead:
       'The 2026 Best Actress win and its Jimmy Awards advancement are the real, verified headline; the open questions are about the undocumented venue, director and honors circuits.',
     holdsUp: [
