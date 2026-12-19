@@ -486,3 +486,6 @@ All three were in the plan or the review notes, not the skill.
   `PROGRAMS` comment: fixed.
 - R2, "main-road list" should have been the list of skills that feed the road: fixed.
 - R3, the bar arithmetic read as the step count: fixed here and in SKILL.md B1.
+
+**Pass 4** (fix diff `26d0c131..855f042b`): no findings. Nothing is fixed but not
+re-reviewed, and nothing is open.
