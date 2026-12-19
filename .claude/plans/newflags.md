@@ -1,7 +1,7 @@
 ---
 name: newflags
 title: "New" flags on new research areas, cards, schools and Compare sections, expiring 30 days after they ship
-status: in-progress
+status: english-done
 phases: 2
 created: 2026-12-19
 branch: feat/newflags
@@ -608,3 +608,31 @@ UI chrome only: the `newFlag` group in the nine catalogs in `TRANSLATED`
   after the review-pass-1 hover rule (version `1797684886-f20a`, review pass 2, #1), and a
   third time once that rule was removed to match the design (version `1797685566-e765`,
   review pass 3, #1; byte-identical to the first capture). All verified byte for byte.
+
+### Adversarial review 2026-12-19
+
+Four passes (`/implement` step 5b); pass 1 reviewed `503cbc3d`.
+
+| Pass | Found | Confirmed | Rejected | Fixed | Declined |
+|---|--:|--:|--:|--:|--:|
+| 1 (full) | 7 | 7 | 0 | 7 | 0 |
+| 2 (pass-1 fixes, `503cbc3d..3c84d729`) | 4 | 4 | 0 | 4 | 0 |
+| 3 (pass-2 fixes, `3c84d729..5d898709`) | 3 | 3 | 0 | 3 | 0 |
+| 4 (pass-3 fixes, `5d898709..a7d8d57e`) | 0 | 0 | 0 | 0 | 0 |
+
+- P1 #1 (must-fix) fixed: `audit:cardlink` compared the active chip's full text ("NewAdmissions") with the area heading; it now reads the label without the `.nf-tab`. Carmel Christian 69/69.
+- P1 #2 (must-fix) fixed: 25 → 28 school × area pairs in this plan and INDEX.md (the registry was right).
+- P1 #3 (should-fix) fixed: `check:chrome` cannot see the `newFlag` keys; Phase 2 step 0 catalog check, `--require-translations` on the audit.
+- P1 #4 (minor) fixed, then reverted at P3 #1: a hover rule for flagged chips, which the design does not want.
+- P1 #5 (minor) fixed: DATA-SCHEMA §6 row says the check never suggests a card entry.
+- P1 #6 (minor) fixed: `#541`, `#588` on two registry comments and the table.
+- P1 #7 (minor) fixed: the check's header says it does not verify that the named school renders the card.
+- P2 #1 (must-fix) fixed: design `app-css` re-captured after P1 #4's CSS change.
+- P2 #2 (minor) fixed: hover deviation recorded (later rewritten by P3 #1).
+- P2 #3 (minor) fixed: "New school" is only rendered by a `--fixture` run; Phase 2 runs it with `--require-translations`.
+- P2 #4 (minor) fixed: CLAUDE.md and the registry header say school, area and Compare-cell suggestions only.
+- P3 #1 (should-fix) fixed by matching the design (user's choice): the design keeps a flagged chip's `--nf-line` border on hover, so the P1 #4 rule was removed and the design CSS re-captured (`1797685566-e765`).
+- P3 #2 (minor) fixed: DATA-SCHEMA §5 and the Risks row narrowed the same way.
+- P3 #3 (minor) fixed: the Phase 2 fixture run passes `--base` when 5173 is taken.
+
+Fixed, not re-reviewed: none. Open: none.
