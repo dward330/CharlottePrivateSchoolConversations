@@ -237,7 +237,7 @@ export const davidsonDay: LearningSupportProgram = {
           },
           {
             service: 'Entrance testing',
-            code: 'IH',
+            code: 'ADM',
             detail: 'The Gesell Readiness Assessment (Junior Kindergarten–1st Grade), a reading assessment plus the at-home ISEE (2nd–4th Grade), and the ISEE (5th–12th Grade).',
             needs: [],
           },

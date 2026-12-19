@@ -1149,6 +1149,12 @@ Services "Entrance testing" row, never on this card. When a school publishes not
 on identification, the card says so with `NS` entries rather than filling up with
 admission tests.
 
+**The Services "Entrance testing" row is always `ADM`** (plan `lsentrance`, 2026-12-19):
+the chip ADMISSIONS, "a step in applying to the school, not a learning-support service",
+`Part of admissions` on Compare. No school's pages say its own staff give the entrance
+test at no extra cost, so `IH` is never used there. `ADM` goes on that row only, for every
+school, and `check:lsrows` fails on any other placement.
+
 **Every person a card names gets their published email.** Who You'll Work With
 (`staff.people`) and the Therapy card (`therapy.people`, for a pathologist or
 therapist the school names) render the same name / role / mailto row. The `email`
@@ -1167,7 +1173,8 @@ offers every high school. Its sixteen `ls-*` rows are `compareOnly` and sit unde
 headings (Key stats, then the `group` values `academicSupport`, `testingEvaluation`,
 `therapy`, `wellnessHealth`). Every cell restates a card: a service row is the card
 code as a word (IH `Included`, IH_FEE `Extra fee`, RF `Referred out`, REQUIRED
-`Family provides`, NS `Not stated`, EXCLUDED `Not offered`), Named staff is
+`Family provides`, NS `Not stated`, EXCLUDED `Not offered`, ADM `Part of
+admissions`), Named staff is
 `staff.people.length`, School counselors is the `/counselors/i` stat tile, and the fee
 row is `Yes` iff any service, therapy item or testing entry is IH_FEE. **No fee amount
 ever reaches a Compare cell, sub-line or tooltip**: amounts stay on the school page.
@@ -1185,7 +1192,7 @@ area's "this school only" rule governs the school page, which never compares.
 
 `LearningStat` — `value`
 
-`LearningCode` *(union)* — `IH` \| `IH_FEE` \| `RF` \| `REQUIRED` \| `NS` \| `EXCLUDED`
+`LearningCode` *(union)* — `IH` \| `IH_FEE` \| `RF` \| `REQUIRED` \| `NS` \| `EXCLUDED` \| `ADM`
 
 `EligibilityCard` — `headline`, `intro?`, `eligible`, `plan`, `scope`, `note?`, `sources`
 

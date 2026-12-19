@@ -260,6 +260,8 @@ const CODE = {
   IH_FEE: 'Offered by the school, at an extra cost',
   RF: 'Through an outside provider',
   REQUIRED: 'Required',
+  // Only the Services "Entrance testing" row, which never reaches an episode.
+  ADM: 'Part of applying to the school',
 }
 const NEED = {
   read: 'Reading',

@@ -274,7 +274,7 @@ export const charlotteCountryDay: LearningSupportProgram = {
           },
           {
             service: 'Entrance testing',
-            code: 'IH',
+            code: 'ADM',
             detail: 'A psychologist’s standardized screening for younger applicants, the ISEE for grades 5–12, and the TOEFL for international applicants.',
             needs: [],
           },

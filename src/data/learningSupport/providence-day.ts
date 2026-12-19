@@ -203,7 +203,7 @@ export const providenceDay: LearningSupportProgram = {
           },
           {
             service: 'Entrance testing',
-            code: 'IH',
+            code: 'ADM',
             detail: 'TK and K: the WPPSI-IV and a School Readiness Screening. Rising 1st grade: the WPPSI-IV. Grades 2–4: the WISC-V. Grade 5 and grades 6–12: the ISEE. International applicants whose primary language is not English also send TOEFL scores.',
             needs: [],
           },

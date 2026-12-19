@@ -4050,12 +4050,12 @@ export const VALUE_METRICS: ValueMetric[] = [
     textValues: true,
     compareAs: 'included',
     values: {
-      cannon: 'Included',
-      'charlotte-catholic': 'Included',
-      'charlotte-country-day': 'Included',
-      'davidson-day': 'Included',
-      'hickory-grove-christian': 'Included',
-      'providence-day': 'Included',
+      cannon: 'Part of admissions',
+      'charlotte-catholic': 'Part of admissions',
+      'charlotte-country-day': 'Part of admissions',
+      'davidson-day': 'Part of admissions',
+      'hickory-grove-christian': 'Part of admissions',
+      'providence-day': 'Part of admissions',
     },
     subs: {
       'charlotte-catholic': 'High School Placement Test',

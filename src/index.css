@@ -7928,7 +7928,8 @@ a.cs-college-name:focus-visible {
 .ls-therapy-cell { display: flex; flex-direction: column; gap: 6px; padding: 12px 14px; }
 .ls-therapy-name { font-family: var(--heading); font-weight: 600; font-size: 17px; }
 
-/* Delivery-code chips. NOT STATED is always drawn — dashed, never blank. */
+/* Delivery-code chips. NOT STATED is always drawn — dashed, never blank.
+   ADMISSIONS (tone 'adm') is the plain chip below, with no tone rule (plan lsentrance). */
 .ls-code {
   display: inline-block;
   font-family: var(--heading);

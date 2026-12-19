@@ -68,6 +68,14 @@ The section renders on a school's page only when **both** exist:
   "Entrance testing" row, never as Testing entries. When the school publishes nothing on
   identification, the card says so with NOT STATED entries rather than filling up with
   admission tests.
+- **The Services "Entrance testing" row is always coded `ADM`** (plan `lsentrance`,
+  2026-12-19): the chip ADMISSIONS, "a step in applying to the school, not a
+  learning-support service", and `Part of admissions` on Compare. It was `IH`, which claimed
+  the school's own staff give the test at no extra cost, and no school's pages say that: the
+  ISEE is a national test its publisher runs and bills, and Country Day's younger applicants
+  book a psychologist directly. `ADM` goes on that row only, for every school;
+  `check:lsrows` fails on any other placement. The detail line still names the school's
+  tests in its own words.
 - **A person named on the Therapy card goes in `therapy.people`, never only in prose**
   (user rule, 2026-10-25). It renders the same name / role / mailto row as Who You'll
   Work With, under the same `email` rule above, so look up each therapist's or
@@ -91,7 +99,7 @@ area. Every cell restates a card in this folder:
 
 - a service row is the card's `code` as a word: IH `Included`, IH_FEE `Extra fee`, RF
   `Referred out`, REQUIRED `Family provides`, NS `Not stated` (the dashed chip), EXCLUDED
-  `Not offered`;
+  `Not offered`, ADM `Part of admissions` (Entrance testing only);
 - Named staff is `staff.people.length`, and School counselors is the stats tile whose label
   says "counselors" (`Not stated` without one);
 - the fee row is `Yes` when any service, therapy item or testing entry is IH_FEE, otherwise

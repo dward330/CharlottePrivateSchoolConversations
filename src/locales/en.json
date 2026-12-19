@@ -163,7 +163,7 @@
     "noTkTip": "{{school}} has no TK or JK grade, so this row does not apply.",
     "footnoteDivisions": "“Ends at grade 8” and “Starts at grade 9” mark a row that does not apply to a school’s grades.",
     "footnoteNoTk": "“No TK” marks a row about the year before kindergarten, for a school whose youngest grade is kindergarten. TK or JK is the year before kindergarten; Charlotte Latin’s TK is for children who are newly five.",
-    "lsKeyCodes": "<b>Included</b>: in-house, part of tuition · <b>Extra fee</b>: in-house, billed beyond tuition (amounts are on each school’s page) · <b>Referred out</b>: the school points families elsewhere · <b>Family provides</b>: the family supplies it · <gap>Not stated</gap>: not found on the school’s public pages, which is not the same as not offered.",
+    "lsKeyCodes": "<b>Included</b>: in-house, part of tuition · <b>Extra fee</b>: in-house, billed beyond tuition (amounts are on each school’s page) · <b>Referred out</b>: the school points families elsewhere · <b>Family provides</b>: the family supplies it · <b>Part of admissions</b>: a step in applying, not a support service · <gap>Not stated</gap>: not found on the school’s public pages, which is not the same as not offered.",
     "admKeyGap": "<gap>Not stated</gap>: not found on the school’s public pages, which is not the same as not required. Dates are the {{cycle}} entry cycle unless a fee is marked {{prior}}; a date with no year is one the school prints the same every year.",
     "admKeyTerms": "<b>CAIS</b>: the Charlotte Area Independent Schools group, whose member schools share kindergarten testing through one set of psychologists. <b>ISEE</b>: a common private-school entrance test for grades 2–12.",
     "lsKeyTint": "On rows that mix <b>Included</b> and <b>Extra fee</b>, the tint marks the schools where the service comes with tuition. It shows cost, not program quality.",
@@ -917,14 +917,16 @@
       "RF": "RF",
       "REQUIRED": "REQUIRED",
       "NS": "NOT STATED",
-      "EXCLUDED": "EXCLUDED"
+      "EXCLUDED": "EXCLUDED",
+      "ADM": "ADMISSIONS"
     },
     "legend": {
       "IH": "in-house staff",
       "IH_FEE": "in-house, billed beyond tuition",
       "RF": "referral only",
       "REQUIRED": "the family supplies it",
-      "NS": "not found on the school's site — not the same as not offered"
+      "NS": "not found on the school's site — not the same as not offered",
+      "ADM": "a step in applying to the school, not a learning-support service"
     },
     "tally": "{{published}} published · {{notStated}} not stated",
     "relatedServicesNote": "In special-education law ([[idea|IDEA]]), speech, OT, PT and counseling are called “related services.”",

@@ -222,7 +222,7 @@ export const hickoryGroveChristian: LearningSupportProgram = {
           },
           {
             service: 'Entrance testing',
-            code: 'IH',
+            code: 'ADM',
             detail: 'Scheduled through the Student Services office once admissions has every required form.',
             needs: [],
           },

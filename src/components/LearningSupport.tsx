@@ -85,7 +85,15 @@ function Lead({ lead, className = 'ls-lead' }: { lead: LearningLead; className?:
 function CodeChip({ code }: { code: LearningCode }) {
   const { t } = useTranslation()
   const tone =
-    code === 'NS' ? 'ns' : code === 'IH_FEE' ? 'fee' : code === 'RF' || code === 'EXCLUDED' ? 'ref' : 'on'
+    code === 'NS'
+      ? 'ns'
+      : code === 'IH_FEE'
+        ? 'fee'
+        : code === 'RF' || code === 'EXCLUDED'
+          ? 'ref'
+          : code === 'ADM'
+            ? 'adm'
+            : 'on'
   return (
     <span className="ls-code" data-tone={tone}>
       {t(`learning.code.${code}`)}
@@ -98,7 +106,7 @@ function CodeChip({ code }: { code: LearningCode }) {
  * Each card's legend lists only the codes its own rows use, so no chip on it is
  * ever left unexplained (user, 2026-12-14).
  */
-const LEGEND_ORDER: LearningCode[] = ['IH', 'IH_FEE', 'RF', 'REQUIRED', 'NS']
+const LEGEND_ORDER: LearningCode[] = ['IH', 'IH_FEE', 'RF', 'REQUIRED', 'NS', 'ADM']
 
 /** The code key: each chip beside what it means (`learning.legend.<code>`). */
 function CodeLegend({ codes }: { codes: LearningCode[] }) {
