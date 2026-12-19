@@ -418,3 +418,61 @@ Single-phase — adds no user-facing text.
 
 - Whether `--all` should also refresh the five `_compare/` records' dates, not just report
   them. **Default:** report only; a full run per school does the refresh.
+
+## Implementation notes
+
+**Deviations from the plan, all from the adversarial review:**
+
+- **The comment-date rule is narrower than the Steps say.** Step 2's Traps bullet (above)
+  says "never park a date in a comment". The skill and SKILLS.md now say **never keep an
+  old or superseded date in a comment to keep `check:admrows` green**. The broad wording
+  contradicted the skill's own rule, which puts an inferred current-cycle year in the guide's
+  header comment (`latinnotify`).
+- **Step 4 checks more fields than the plan listed:** the guide's `headline`,
+  `rules[].text`, each band's `watchOuts[].text` and `checklistCallout.lead` / `.text`. All
+  of them restate dates. The skill also tells the run to grep the whole guide for every old
+  date or fee it changes.
+- **Build mode's wiring list (B8) gained the places that state how many schools hold a
+  guide or are Compare-only.** The Context section above leaves them out, and they go stale
+  when a school gains a guide:
+  - the comment above `PROGRAMS` in `src/data/admissionsPrograms.ts` (it already said
+    "SEVEN" with eight guides shipped);
+  - the header and `COMPARE_ONLY` comments in `scripts/check_admissions_compare_rows.mjs`;
+  - the `admissions` entry title in `scripts/data_dependents.json`;
+  - the Admissions comment in `scripts/coverage_floor.mjs`;
+  - the Admissions-rows sentence in `CLAUDE.md`.
+- **B1 notes that the thinnest guide is K–8.** On 2026-12-18 it was the two-band K–8 guides:
+  Charlotte Prep and Trinity Episcopal, 8 tiles + 12 steps each, for a bar of 12. Counted
+  with tsx. No guide uses `unpublished: true`, so every tile counts. Whether a K–12
+  candidate should meet a K–12 bar is left to the user.
+- **Collateral fixes the user picked:**
+  - SKILLS.md's main-road list gained `school-at-a-glance`, which was missing before this
+    plan, and now says "Twelve".
+  - The `admissions-episode` entry in SKILLS.md and in the Skills Guide names the hand-off
+    to `/admissions-refresh`.
+- **`PROGRAMS` was at line 357, not ~332.** The skill cites no line number.
+
+### Adversarial review 2026-12-18
+
+**Pass 1** (commit reviewed `1d5c1e63`): 8 found, 8 confirmed, 0 rejected; 7 fixed in full,
+1 in part (R8).
+
+- R1, Step 4 missed the date-bearing guide fields: fixed.
+- R2, the comment-date trap contradicted the inferred-year rule: fixed.
+- R3, B8 missed the places that state the counts: fixed.
+- R4, wrong field names (`detail`, `{name, detail}`): fixed.
+- R5, the Step 2 grep anchor lacked backticks: fixed.
+- R6, note that the thinnest guide is K–8: fixed.
+- R7, `admissions-episode` entries lacked the hand-off: fixed. The artifact was updated.
+- R8, partly fixed:
+  - `school-at-a-glance` added to the main road: fixed.
+  - The "duplicate" `/episode-ideas` in the Skills Guide: rejected. The second entry is a
+    deliberate pointer to the first.
+
+**Pass 2** (fix diff `1d5c1e63..40e2c088`): 3 found, 3 confirmed, 0 rejected, 3 fixed.
+All three were in the plan or the review notes, not the skill.
+
+- R1, the plan kept the broad comment-date wording: fixed in these notes.
+- R2, the pass-1 outcome note wrongly said two guides use `unpublished: true`: corrected in
+  the findings file and kept out of these notes.
+- R3, the plan's Context lacked the places that state the counts: fixed in these notes.
