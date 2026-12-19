@@ -153,7 +153,7 @@
     "startsAtGrade9": "Inizia in classe 9",
     "startsAtGrade9Tip": "{{school}} inizia in classe 9, quindi questa riga non si applica.",
     "footnoteDivisions": "“Termina in classe 8” e “Inizia in classe 9” indicano una riga che non si applica alle classi di una scuola.",
-    "lsKeyCodes": "<b>Incluso</b>: della scuola, compreso nella retta · <b>A pagamento</b>: della scuola, a pagamento oltre la retta (gli importi sono sulla pagina di ogni scuola) · <b>Invio esterno</b>: la scuola indirizza le famiglie altrove · <b>Lo fornisce la famiglia</b>: è la famiglia a procurarlo · <gap>Non indicato</gap>: non presente sulle pagine pubbliche della scuola, il che non significa che non sia offerto.",
+    "lsKeyCodes": "<b>Incluso</b>: della scuola, compreso nella retta · <b>A pagamento</b>: della scuola, a pagamento oltre la retta (gli importi sono sulla pagina di ogni scuola) · <b>Invio esterno</b>: la scuola indirizza le famiglie altrove · <b>Lo fornisce la famiglia</b>: è la famiglia a procurarlo · <b>Parte dell’ammissione</b>: un passaggio della domanda, non un servizio di supporto · <gap>Non indicato</gap>: non presente sulle pagine pubbliche della scuola, il che non significa che non sia offerto.",
     "lsKeyTint": "Nelle righe che combinano <b>Incluso</b> e <b>A pagamento</b>, il colore evidenzia le scuole in cui il servizio è compreso nella retta. Indica il costo, non la qualità del programma.",
     "groups": {
       "academicSupport": "Supporto accademico",
@@ -916,14 +916,16 @@
       "RF": "INVIO ESTERNO",
       "REQUIRED": "RICHIESTO",
       "NS": "NON INDICATO",
-      "EXCLUDED": "ESCLUSO"
+      "EXCLUDED": "ESCLUSO",
+      "ADM": "AMMISSIONI"
     },
     "legend": {
       "IH": "personale della scuola",
       "IH_FEE": "della scuola, a pagamento oltre la retta",
       "RF": "solo invio esterno",
       "REQUIRED": "lo fornisce la famiglia",
-      "NS": "non presente sul sito della scuola, il che non significa che non sia offerto"
+      "NS": "non presente sul sito della scuola, il che non significa che non sia offerto",
+      "ADM": "un passaggio della domanda di ammissione alla scuola, non un servizio di supporto all’apprendimento"
     },
     "tally": "{{published}} pubblicati · {{notStated}} non indicati",
     "relatedServicesNote": "Nella legge sull’educazione speciale ([[idea|IDEA]]), logopedia, terapia occupazionale, fisioterapia e consulenza sono chiamate “servizi correlati”.",

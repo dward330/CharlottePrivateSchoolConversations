@@ -8559,12 +8559,6 @@
         "providence-day:[72].values.providence-day",
         "providence-day:[73].values.charlotte-catholic",
         "providence-day:[73].values.davidson-day",
-        "providence-day:[74].values.cannon",
-        "providence-day:[74].values.charlotte-catholic",
-        "providence-day:[74].values.charlotte-country-day",
-        "providence-day:[74].values.davidson-day",
-        "providence-day:[74].values.hickory-grove-christian",
-        "providence-day:[74].values.providence-day",
         "providence-day:[75].values.cannon",
         "providence-day:[75].values.charlotte-catholic",
         "providence-day:[75].values.charlotte-country-day",
@@ -9016,10 +9010,22 @@
       ]
     },
     {
-      "t": "वे टेस्ट जो स्कूल आवेदकों से करवाता है। यह प्रवेश के बारे में है, सीखने की ज़रूरत पहचानने के बारे में नहीं।",
-      "of": "e9c3f64c",
+      "t": "वे टेस्ट जो स्कूल आवेदकों से देने को कहता है। यह प्रवेश के बारे में है, सीखने की ज़रूरत पहचानने के बारे में नहीं।",
+      "of": "95f21272",
       "at": [
         "providence-day:[74].note"
+      ]
+    },
+    {
+      "t": "प्रवेश का हिस्सा",
+      "of": "3dac43f5",
+      "at": [
+        "providence-day:[74].values.cannon",
+        "providence-day:[74].values.charlotte-catholic",
+        "providence-day:[74].values.charlotte-country-day",
+        "providence-day:[74].values.davidson-day",
+        "providence-day:[74].values.hickory-grove-christian",
+        "providence-day:[74].values.providence-day"
       ]
     },
     {

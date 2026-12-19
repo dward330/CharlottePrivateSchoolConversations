@@ -1,7 +1,7 @@
 ---
 name: lsentrance
 title: Learning Support "Entrance testing" row — an ADMISSIONS chip instead of "in-house, included"
-status: english-done
+status: implemented
 phases: 2
 created: 2026-12-19
 branch: feat/lsentrance
@@ -164,3 +164,22 @@ Pass 2:
   the pass (done above).
 
 Fixed, not re-reviewed: none. Open: none.
+
+### Phase 2, 2026-12-19
+
+English approved by the user ("looks good"). Phase 1 was not rebuilt.
+
+- **Splice:** `metric-values` per locale: 1,684 kept, 2 added (`3dac43f5` "Part of admissions",
+  `95f21272` the reworded note), 1 dropped (`e9c3f64c`, the old note). The note started from its
+  previous translation, with only its first sentence changed.
+- **Chrome:** `learning.code.ADM`, `learning.legend.ADM` and the new segment of
+  `compare.lsKeyCodes` added to the nine catalogs, worded from each locale's own renderings of
+  "Admissions" (`topics.admissions`) and the existing legend and key lines; fr keeps its
+  ` : ` spacing.
+- **Checks:** `check:live` and `check:runtime` resolve in all 9 (`check:live` was red in Phase 1
+  by design); `check:chrome`, `check:dates`, `check:fr`, `check:lsrows` pass; `check:digits`
+  0 of 18 units to review; `i18n:leaks` flags none of the new strings in any locale;
+  `npm run build` exit 0.
+- **Spot-check** (headless Chrome, Cannon's Services card and Compare): es ADMISIONES /
+  Parte de la admisión, hi प्रवेश / प्रवेश का हिस्सा, fa پذیرش / بخشی از پذیرش (RTL); the legend
+  and the note translated, no English left from these strings.

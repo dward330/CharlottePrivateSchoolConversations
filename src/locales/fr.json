@@ -153,7 +153,7 @@
     "startsAtGrade9": "Commence en 9e année",
     "startsAtGrade9Tip": "{{school}} commence en 9e année : cette ligne ne s’applique donc pas.",
     "footnoteDivisions": "« S’arrête en 8e année » et « Commence en 9e année » signalent une ligne qui ne s’applique pas aux niveaux d’une école.",
-    "lsKeyCodes": "<b>Inclus</b> : en interne, compris dans la scolarité · <b>Payant</b> : en interne, facturé en plus de la scolarité (les montants figurent sur la page de chaque école) · <b>Orientation externe</b> : l’école oriente les familles ailleurs · <b>Fourni par la famille</b> : la famille le fournit · <gap>Non précisé</gap> : introuvable sur les pages publiques de l’école, ce qui ne veut pas dire non proposé.",
+    "lsKeyCodes": "<b>Inclus</b> : en interne, compris dans la scolarité · <b>Payant</b> : en interne, facturé en plus de la scolarité (les montants figurent sur la page de chaque école) · <b>Orientation externe</b> : l’école oriente les familles ailleurs · <b>Fourni par la famille</b> : la famille le fournit · <b>Fait partie de l’admission</b> : une étape de la candidature, pas un service de soutien · <gap>Non précisé</gap> : introuvable sur les pages publiques de l’école, ce qui ne veut pas dire non proposé.",
     "lsKeyTint": "Sur les lignes qui mêlent <b>Inclus</b> et <b>Payant</b>, la teinte signale les écoles où le service est compris dans la scolarité. Elle indique le coût, pas la qualité du programme.",
     "groups": {
       "academicSupport": "Soutien scolaire",
@@ -916,14 +916,16 @@
       "RF": "ORIENTATION",
       "REQUIRED": "REQUIS",
       "NS": "NON PRÉCISÉ",
-      "EXCLUDED": "EXCLU"
+      "EXCLUDED": "EXCLU",
+      "ADM": "ADMISSIONS"
     },
     "legend": {
       "IH": "personnel de l’école",
       "IH_FEE": "par l’école, facturé en plus de la scolarité",
       "RF": "orientation uniquement",
       "REQUIRED": "fourni par la famille",
-      "NS": "absent du site de l’école, ce qui ne veut pas dire non proposé"
+      "NS": "absent du site de l’école, ce qui ne veut pas dire non proposé",
+      "ADM": "une étape de la candidature à l’école, pas un service de soutien à l’apprentissage"
     },
     "tally": "{{published}} publiés · {{notStated}} non précisés",
     "relatedServicesNote": "Dans la loi sur l’éducation spécialisée ([[idea|IDEA]]), l’orthophonie, l’ergothérapie, la kinésithérapie et l’accompagnement psychologique sont appelés « services associés ».",

@@ -8559,12 +8559,6 @@
         "providence-day:[72].values.providence-day",
         "providence-day:[73].values.charlotte-catholic",
         "providence-day:[73].values.davidson-day",
-        "providence-day:[74].values.cannon",
-        "providence-day:[74].values.charlotte-catholic",
-        "providence-day:[74].values.charlotte-country-day",
-        "providence-day:[74].values.davidson-day",
-        "providence-day:[74].values.hickory-grove-christian",
-        "providence-day:[74].values.providence-day",
         "providence-day:[75].values.cannon",
         "providence-day:[75].values.charlotte-catholic",
         "providence-day:[75].values.charlotte-country-day",
@@ -9016,10 +9010,22 @@
       ]
     },
     {
-      "t": "పాఠశాల దరఖాస్తుదారులకు పెట్టే పరీక్షలు. ఇది ప్రవేశం గురించి, అభ్యసన అవసరాన్ని గుర్తించడం గురించి కాదు.",
-      "of": "e9c3f64c",
+      "t": "పాఠశాల దరఖాస్తుదారులను రాయమని అడిగే పరీక్షలు. ఇది ప్రవేశం గురించి, అభ్యసన అవసరాన్ని గుర్తించడం గురించి కాదు.",
+      "of": "95f21272",
       "at": [
         "providence-day:[74].note"
+      ]
+    },
+    {
+      "t": "ప్రవేశ ప్రక్రియలో భాగం",
+      "of": "3dac43f5",
+      "at": [
+        "providence-day:[74].values.cannon",
+        "providence-day:[74].values.charlotte-catholic",
+        "providence-day:[74].values.charlotte-country-day",
+        "providence-day:[74].values.davidson-day",
+        "providence-day:[74].values.hickory-grove-christian",
+        "providence-day:[74].values.providence-day"
       ]
     },
     {
