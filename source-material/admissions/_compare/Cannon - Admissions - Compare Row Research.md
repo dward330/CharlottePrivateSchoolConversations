@@ -75,3 +75,13 @@ Notes on the cells:
   opened the Junior Kindergarten page, which has no admissions, assessment or deadline
   text. No grade-specific deadline, decision date or test name for JrK, K or 6th grade
   appears on any Cannon page read. The single calendar is applied to every grade.
+
+### Re-verification 2026-12-19 (/admissions-refresh)
+
+- Build mode. Every cell above was re-read in Claude in Chrome against today's pages and is
+  unchanged. The Request Information page's Admission Calendar now prints the year: "Jan 15
+  2027 … Enrollment applications due for first round decisions", which fixes the cycle as
+  2027–28.
+- This record is superseded by `source-material/admissions/cannon/Cannon - Admissions -
+  Grade-by-Grade Application Plans.md` once Cannon's guide ships (plan `cannonadmissions`).
+  From then on `check:admrows` reads the guide, not this record. This record is kept.
