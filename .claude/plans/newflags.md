@@ -1,7 +1,7 @@
 ---
 name: newflags
 title: "New" flags on new research areas, cards, schools and Compare sections, expiring 30 days after they ship
-status: english-done
+status: implemented
 phases: 2
 created: 2026-12-19
 branch: feat/newflags
@@ -636,3 +636,32 @@ Four passes (`/implement` step 5b); pass 1 reviewed `503cbc3d`.
 - P3 #3 (minor) fixed: the Phase 2 fixture run passes `--base` when 5173 is taken.
 
 Fixed, not re-reviewed: none. Open: none.
+
+### Phase 2 — locales (2026-12-19)
+
+The `newFlag` group was added to the nine catalogs. Spanish uses `Nueva escuela`, not the
+plan's example `Nuevo colegio`, because the home page, where the label sits, says
+`escuela`. Telugu uses `పాఠశాల`, the word its catalog uses most (95 to 13).
+
+| | `new` | `newSchool` |
+|---|---|---|
+| es | Nuevo | Nueva escuela |
+| fr | Nouveau | Nouvelle école |
+| it | Nuovo | Nuova scuola |
+| ht | Nouvo | Nouvo lekòl |
+| bn | নতুন | নতুন স্কুল |
+| te | కొత్త | కొత్త పాఠశాల |
+| hi | नया | नया स्कूल |
+| fa | جدید | مدرسهٔ جدید |
+| ar | جديد | مدرسة جديدة |
+
+- Step 0 catalog check: exits 0.
+- `npm run build`: passes.
+- `audit:newcontent --require-translations --langs es,fr,bn,te,hi,fa,ar`: clean, 48 views
+  on preview (14 notes: a side-list row changes shape with its tag, no layout shift). With
+  `--fixture` (dev server on 5190, since 5173 was taken): clean, 16 views, "New school"
+  included.
+- Indic vowel marks at `line-height: 1`, from zoomed (5×) element shots in hi, bn and te:
+  every mark stays inside the fill, so no line-height rule was added.
+- Spot-check (es, hi, ar): es `NUEVO` on Compare cells; hi tabs on chips; ar tabs mirror
+  to the right edge in light, and in dark at 390px.
