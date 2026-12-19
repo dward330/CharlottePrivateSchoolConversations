@@ -489,8 +489,8 @@ const CANNON: FinancialAidReport = {
       confidence: 90,
       timeline: [
         {
-          when: '15 Feb 2026',
-          detail: 'Single deadline for the 2026–27 year — application via **Clarity**',
+          when: '15 Jan 2027',
+          detail: 'Single deadline for the 2027–28 year — application via **Clarity**',
         },
         {
           when: '1 Mar',
