@@ -58,6 +58,11 @@ Notes:
 - None of the pages that loaded gave a decision-release date, a testing fee, a new-student enrollment deposit, an Upper School interview, or a sibling or legacy priority.
 - 2026-12-08 (follow-up): re-fetched https://www.gastonday.org/gdsadmission/ for the grade-split rows (TK/Pre-K, K, 6). The school calls the year before kindergarten Pre-Kindergarten (Pre-K). No decision date is published for any division. The Middle School section names no entrance test.
 
+### Re-verification 2026-12-19 (/admissions-refresh)
+
+- Every cell above was re-read in Claude in Chrome on 2026-12-19 and is unchanged: $75 application fee; rolling review with the undated "by February 15" recommendation; notification by mail with no date; the 1-on-1 readiness assessment for Pre-K and K; no Middle School test; ISEE, PSAT, SAT, PACT, ACT or SSAT for 9–12; the 9–12 partial shadow day; English and math teacher forms; no testing fee, new-student deposit, Upper School interview or sibling/legacy priority stated; the 2026-2027 fee schedule's February 13, 2026 re-enrollment hold. https://www.gastonday.org/events/ is now headed "27-28 Applications Open".
+- This record is superseded by `source-material/admissions/gaston-day/Gaston Day - Admissions - Grade-by-Grade Application Plans.md` once the Admissions guide ships (build plan `gastondayadmissions`). It is kept, not deleted.
+
 ## Tooltip sources (2026-12-08)
 
 - Rolling review wording. https://www.gastonday.org/gdsadmission/ — "We consider applications for admission to Gaston Day on a rolling basis, depending on available space."
