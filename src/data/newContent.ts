@@ -23,7 +23,8 @@
  *     that card's `data-card` attribute.
  *   - `show: false` records a deliberate "do not flag".
  *   - Expired entries render nothing; `npm run check:newcontent` lists them as
- *     safe to delete, and suggests entries for additions that have none.
+ *     safe to delete, and suggests school, area and Compare-cell entries for
+ *     additions that have none (never a card entry: add those by hand).
  *   - No prose here: the flag's label is chrome (`newFlag.*` in the locales).
  */
 

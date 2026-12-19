@@ -447,7 +447,9 @@ UI chrome only: the `newFlag` group in the nine catalogs in `TRANSLATED`
    own (fr `Nouveau` / `Nouvelle école`, es `Nuevo` / `Nuevo colegio`, it `Nuovo` /
    `Nuova scuola`). Register per each locale's rollout doc in `.claude/docs/`
    (`prose-translation-*.md`; Hindi standard मानक हिन्दी, Kreyòl not drifting to French).
-2. **Re-run `npm run audit:newcontent -- --require-translations --langs es,fr,bn,te,hi,fa,ar`**: the
+2. **Re-run `npm run audit:newcontent -- --require-translations --langs es,fr,bn,te,hi,fa,ar`**,
+   and the same with `--fixture` against `VITE_NEW_FLAGS_FIXTURE=1 npx vite` (it is the only
+   run that renders "New school", the longest label): the
    translated tab must stay inside its chip and must not wrap. In `bn`, `hi` and `te`,
    check whether any vowel mark draws outside the fill at `line-height: 1`; if one does,
    add `line-height: 1.25` for that script to the `.nf-tab`/`.nf-tag` reset rule and
@@ -507,7 +509,8 @@ UI chrome only: the `newFlag` group in the nine catalogs in `TRANSLATED`
 
 - [ ] The step 0 `node -e` catalog check exits 0 (`check:chrome` cannot see these keys;
       review pass 1, #3).
-- [ ] `npm run audit:newcontent` in the seven locales listed in Phase 2 step 2 — pass.
+- [ ] `npm run audit:newcontent -- --require-translations` (and `--fixture`) in the seven
+      locales listed in Phase 2 step 2 — pass.
 - [ ] Hand spot-check in `es` and `hi` (the standing pair) in a real browser, plus `ar`
       for the mirrored tab.
 - [ ] `npm run build` — succeeds.
@@ -561,8 +564,15 @@ UI chrome only: the `newFlag` group in the nine catalogs in `TRANSLATED`
 - **Step 8's note about `check:chrome` was wrong** (review pass 1, #3): it lists skipped
   prose fields that promise a chrome key, not new catalog keys, so it says nothing about
   `newFlag`. Phase 2 now carries its own catalog check (step 0) and runs the audit with
-  `--require-translations`; in Phase 1 the audit prints the nine locales' two keys as
-  "awaiting translation".
+  `--require-translations`. In Phase 1 the audit prints "awaiting translation" only for the
+  keys it renders: without `--fixture` no school card is flagged, so only `newFlag.new`
+  shows; "New school" (the longest label) renders only in a `--fixture` run, which Phase 2
+  step 2 therefore includes (review pass 2, #3).
+- **A flagged chip still answers hover with the school color** (review pass 1, #4; not
+  drawn in the design, which shows no hover state): `.chip.nf-tabbed:not(.is-active)` would
+  otherwise outrank `.chip:hover` and freeze the border at `--nf-line`, so
+  `.chip.nf-tabbed:not(.is-active):hover { border-color: var(--brand) }` restores it. The
+  design re-capture was re-run after this rule (review pass 2, #1).
 - **The fixture audit ran on port 5183**: 5173 was the developer's own dev server, without
   the fixture. `--base` takes any port.
 
@@ -590,4 +600,6 @@ UI chrome only: the `newFlag` group in the nine catalogs in `TRANSLATED`
   card and no page overflow at 320/360/390, with today's flags live. `audit:rtlpunct`
   (full sweep, fa and ar): clean.
 - Design project: `app-css/app-1…4.css` re-captured and updated in the artifact (version
-  `1797682987-977d`), each verified byte for byte with `design:verify`.
+  `1797682987-977d`), each verified byte for byte with `design:verify`; re-captured again
+  after the review-pass-1 hover rule (version `1797684886-f20a`, review pass 2, #1), all
+  four verified byte for byte.

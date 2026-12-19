@@ -1454,7 +1454,7 @@ Each was set after a real defect.
   static page or design file carries one. **When a plan adds a school, an area for a
   school, a card to an area the school already has, or a Compare cell, it adds the entry
   in the same PR.** `npm run check:newcontent` (in the build) validates entries and
-  suggests missing ones; `npm run audit:newcontent` checks day 1 / day 31 in a browser.
+  suggests missing school, area and Compare-cell entries (never a card entry); `npm run audit:newcontent` checks day 1 / day 31 in a browser.
 
 ## Plain-language standard (required)
 
