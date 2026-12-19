@@ -5,7 +5,7 @@ status: implemented
 phases: 2
 created: 2026-12-18
 branch: feat/cmadmissions
-prs: []
+prs: [597]
 ---
 
 # Add the Admissions research area for Carmel Christian School
