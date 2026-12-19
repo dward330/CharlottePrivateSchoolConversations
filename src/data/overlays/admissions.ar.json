@@ -17,6 +17,7 @@
         "charlotte-latin:guide.cycle",
         "charlotte-christian:guide.cycle",
         "charlotte-country-day:guide.cycle",
+        "cannon:guide.cycle",
         "covenant-day:guide.cycle",
         "carmel-christian:guide.cycle",
         "hickory-grove-christian:guide.cycle",
@@ -114,6 +115,11 @@
         "charlotte-country-day:guide.bands[2].checklistRows[3].due",
         "charlotte-country-day:guide.comparison.rows[0].cells.g14",
         "charlotte-country-day:guide.comparison.rows[0].cells.g512",
+        "cannon:guide.stats[0].value",
+        "cannon:guide.bands[0].deadlines[0].value",
+        "cannon:guide.bands[0].checklistRows[2].due",
+        "cannon:guide.bands[1].deadlines[0].value",
+        "cannon:guide.bands[1].checklistRows[1].due",
         "covenant-day:guide.stats[1].value",
         "covenant-day:guide.bands[1].deadlines[0].value",
         "covenant-day:guide.bands[1].checklistRows[1].due",
@@ -929,6 +935,8 @@
         "charlotte-country-day:guide.bands[0].steps[4].tag",
         "charlotte-country-day:guide.bands[1].steps[3].tag",
         "charlotte-country-day:guide.bands[2].steps[3].tag",
+        "cannon:guide.bands[0].steps[1].tag",
+        "cannon:guide.bands[1].steps[1].tag",
         "covenant-day:guide.bands[1].steps[1].tag",
         "covenant-day:guide.bands[2].steps[1].tag",
         "trinity-episcopal:guide.bands[1].steps[1].tag",
@@ -1266,6 +1274,7 @@
         "charlotte-latin:guide.aid.title",
         "charlotte-christian:guide.aid.title",
         "charlotte-country-day:guide.aid.title",
+        "cannon:guide.aid.title",
         "covenant-day:guide.aid.title",
         "carmel-christian:guide.aid.title",
         "hickory-grove-christian:guide.aid.title",
@@ -1288,6 +1297,7 @@
         "charlotte-latin:guide.aid.button",
         "charlotte-christian:guide.aid.button",
         "charlotte-country-day:guide.aid.button",
+        "cannon:guide.aid.button",
         "covenant-day:guide.aid.button",
         "carmel-christian:guide.aid.button",
         "hickory-grove-christian:guide.aid.button",
@@ -1303,6 +1313,7 @@
         "charlotte-latin:guide.comparison.kicker",
         "charlotte-christian:guide.comparison.kicker",
         "charlotte-country-day:guide.comparison.kicker",
+        "cannon:guide.comparison.kicker",
         "covenant-day:guide.comparison.kicker",
         "carmel-christian:guide.comparison.kicker",
         "hickory-grove-christian:guide.comparison.kicker",
@@ -1318,6 +1329,7 @@
         "charlotte-latin:guide.comparison.title",
         "charlotte-christian:guide.comparison.title",
         "charlotte-country-day:guide.comparison.title",
+        "cannon:guide.comparison.title",
         "covenant-day:guide.comparison.title",
         "carmel-christian:guide.comparison.title",
         "hickory-grove-christian:guide.comparison.title",
@@ -1440,6 +1452,7 @@
         "charlotte-latin:guide.contacts.kicker",
         "charlotte-christian:guide.contacts.kicker",
         "charlotte-country-day:guide.contacts.kicker",
+        "cannon:guide.contacts.kicker",
         "covenant-day:guide.contacts.kicker",
         "carmel-christian:guide.contacts.kicker",
         "hickory-grove-christian:guide.contacts.kicker",
@@ -1547,6 +1560,7 @@
         "charlotte-latin:guide.checklist.aidPanel.kicker",
         "charlotte-christian:guide.checklist.aidPanel.kicker",
         "charlotte-country-day:guide.checklist.aidPanel.kicker",
+        "cannon:guide.checklist.aidPanel.kicker",
         "covenant-day:guide.checklist.aidPanel.kicker",
         "carmel-christian:guide.checklist.aidPanel.kicker",
         "hickory-grove-christian:guide.checklist.aidPanel.kicker",
@@ -5011,6 +5025,838 @@
       ]
     },
     {
+      "t": "اختر صف الالتحاق المناسب لطفلك فيتكيّف الدليل معه: الخطوات بالترتيب، ومواعيد 2027–28 النهائية، وقائمة مراجعة قابلة للطباعة تأخذها معك. وتعتمد Cannon تقويمًا واحدًا لجميع الصفوف، ويحلّ موعد طلبات الجولة الأولى في 15 يناير 2027. ويُضاف شرط العمر إلى Junior Kindergarten وKindergarten.",
+      "of": "6e957ed6",
+      "at": [
+        "cannon:guide.headline"
+      ]
+    },
+    {
+      "t": "الموعد النهائي للطلب لقرارات الجولة الأولى، لجميع الصفوف",
+      "of": "d4281b50",
+      "at": [
+        "cannon:guide.stats[0].label"
+      ]
+    },
+    {
+      "t": "1 مارس",
+      "of": "e8ed8f20",
+      "at": [
+        "cannon:guide.stats[1].value",
+        "cannon:guide.bands[0].deadlines[2].value",
+        "cannon:guide.bands[0].steps[7].tag",
+        "cannon:guide.bands[0].checklistRows[9].due",
+        "cannon:guide.bands[1].deadlines[2].value",
+        "cannon:guide.bands[1].steps[7].tag",
+        "cannon:guide.bands[1].checklistRows[8].due"
+      ]
+    },
+    {
+      "t": "إرسال خطابات قرارات الجولة الأولى بالبريد",
+      "of": "96b3780b",
+      "at": [
+        "cannon:guide.stats[1].label",
+        "cannon:guide.bands[0].deadlines[2].label",
+        "cannon:guide.bands[1].deadlines[2].label"
+      ]
+    },
+    {
+      "t": "$95",
+      "of": "e286a8d1",
+      "at": [
+        "cannon:guide.stats[2].value"
+      ]
+    },
+    {
+      "t": "رسم الطلب — غير قابل للاسترداد",
+      "of": "c5beb2ab",
+      "at": [
+        "cannon:guide.stats[2].label"
+      ]
+    },
+    {
+      "t": "تقويم واحد لجميع الصفوف.",
+      "of": "bd76da22",
+      "at": [
+        "cannon:guide.rules[0].title"
+      ]
+    },
+    {
+      "t": "كل تاريخ أدناه يخص دورة 2027–28، وهو نفسه من Junior Kindergarten حتى الصف 12. ولا يختلف إلا شرط العمر لـ Junior Kindergarten وKindergarten.",
+      "of": "376b3304",
+      "at": [
+        "cannon:guide.rules[0].text"
+      ]
+    },
+    {
+      "t": "بعد 15 يناير، قبول مستمر.",
+      "of": "0eba39a9",
+      "at": [
+        "cannon:guide.rules[1].title"
+      ]
+    },
+    {
+      "t": "تُعالَج الطلبات الواردة بعد 15 يناير بشكل مستمر ابتداءً من 16 مارس، حسب توفّر الأماكن. وقبل أن تقدّم طلبك بعد 16 مارس، تواصل مع مكتب القبول لتتأكّد من وجود مكان شاغر.",
+      "of": "6473e720",
+      "at": [
+        "cannon:guide.rules[1].text"
+      ]
+    },
+    {
+      "t": "يتبع المستويان الخطوات نفسها. أولًا: الزيارة ← التقديم إلكترونيًا مع رسم $95 بحلول 15 يناير ← تظهر قائمتك في بوابة التقديم. ثم: تقييم للجاهزية أو تقييم للقبول ← السجلات المدرسية وتوصيات المعلّمين ← Visit Day وDean Meeting ونموذج الكتابة التي قد تتضمّنها قائمتك، إضافة إلى مقابلة الطالب. وأخيرًا: المستندات التكميلية بحلول 15 فبراير ← خطابات القرار في 1 مارس ← عقد التسجيل بحلول 15 مارس. ولا يختلف إلا شرط العمر لـ Junior Kindergarten وKindergarten.",
+      "of": "8bf8d9f1",
+      "at": [
+        "cannon:guide.spineNote"
+      ]
+    },
+    {
+      "t": "JrK / Kindergarten",
+      "of": "426c168d",
+      "at": [
+        "cannon:guide.bands[0].label"
+      ]
+    },
+    {
+      "t": "التقويم نفسه · شرط العمر",
+      "of": "04563a76",
+      "at": [
+        "cannon:guide.bands[0].sublabel"
+      ]
+    },
+    {
+      "t": "Junior Kindergarten و Kindergarten",
+      "of": "cf2cb82b",
+      "at": [
+        "cannon:guide.bands[0].title"
+      ]
+    },
+    {
+      "t": "الموعد النهائي للطلب لقرارات الجولة الأولى",
+      "of": "36387f94",
+      "at": [
+        "cannon:guide.bands[0].deadlines[0].label",
+        "cannon:guide.bands[1].deadlines[0].label"
+      ]
+    },
+    {
+      "t": "15 فبراير",
+      "of": "e34cede0",
+      "at": [
+        "cannon:guide.bands[0].deadlines[1].value",
+        "cannon:guide.bands[0].checklistRows[8].due",
+        "cannon:guide.bands[1].deadlines[1].value",
+        "cannon:guide.bands[1].checklistRows[7].due",
+        "cannon:guide.comparison.rows[1].cells.all"
+      ]
+    },
+    {
+      "t": "الموعد النهائي لمستندات الطلب التكميلية",
+      "of": "5156bec5",
+      "at": [
+        "cannon:guide.bands[0].deadlines[1].label",
+        "cannon:guide.bands[1].deadlines[1].label"
+      ]
+    },
+    {
+      "t": "15 مارس",
+      "of": "c2f83e0f",
+      "at": [
+        "cannon:guide.bands[0].deadlines[3].value",
+        "cannon:guide.bands[0].checklistRows[10].due",
+        "cannon:guide.bands[1].deadlines[3].value",
+        "cannon:guide.bands[1].checklistRows[9].due"
+      ]
+    },
+    {
+      "t": "الموعد النهائي لعقد تسجيل الطالب الجديد، إلكترونيًا",
+      "of": "77a3f2c4",
+      "at": [
+        "cannon:guide.bands[0].deadlines[3].label",
+        "cannon:guide.bands[1].deadlines[3].label"
+      ]
+    },
+    {
+      "t": "زُر المدرسة",
+      "of": "4a0e8169",
+      "at": [
+        "cannon:guide.bands[0].steps[0].title",
+        "cannon:guide.bands[0].checklistRows[0].action",
+        "cannon:guide.bands[1].steps[0].title",
+        "cannon:guide.bands[1].checklistRows[0].action"
+      ]
+    },
+    {
+      "t": "قبل التقديم",
+      "of": "1130444e",
+      "at": [
+        "cannon:guide.bands[0].steps[0].tag",
+        "cannon:guide.bands[1].steps[0].tag",
+        "carmel-christian:guide.bands[0].steps[0].tag",
+        "carmel-christian:guide.bands[1].steps[0].tag",
+        "carmel-christian:guide.bands[2].steps[0].tag",
+        "hickory-grove-christian:guide.bands[0].steps[1].tag"
+      ]
+    },
+    {
+      "t": "احجز **جولة في الحرم** عبر موقع المدرسة. أو احضر **اليوم المفتوح يوم السبت 9 يناير 2027**، من 10:00 صباحًا إلى 12:00 ظهرًا. وتقول المدرسة إن البرنامج يستمر **ساعتين كاملتين**، وقد يكون ذلك صعبًا على الأطفال الصغار. ويُدعى الأطفال المتقدّمون **إلى الحرم لاحقًا** في زيارة خاصة بهم، مصمَّمة لأعمارهم. وتقيم المدرسة يومين مفتوحين في السنة، ولم يُنشر سوى موعد يناير.",
+      "of": "a989631a",
+      "at": [
+        "cannon:guide.bands[0].steps[0].detail",
+        "cannon:guide.bands[1].steps[0].detail"
+      ]
+    },
+    {
+      "t": "قدّم الطلب إلكترونيًا وادفع رسم $95",
+      "of": "09e3c258",
+      "at": [
+        "cannon:guide.bands[0].steps[1].title",
+        "cannon:guide.bands[1].steps[1].title"
+      ]
+    },
+    {
+      "t": "قدّم **الطلب الإلكتروني** مع **رسم الطلب البالغ $95 غير القابل للاسترداد**. قدّم بحلول **15 يناير 2027** لتدخل ضمن **قرارات الجولة الأولى**. وبعد ذلك، تراجع المدرسة الطلبات فور وصولها، **ابتداءً من 16 مارس**، إذا توفّرت أماكن. ويجب أن يكون طلاب Junior Kindergarten قد **أتمّوا 4 سنوات بحلول أول يوم دراسي**، وطلاب Kindergarten **5 سنوات بحلول أول يوم دراسي**. ويجب أن يكون الأطفال قادرين على **استخدام الحمّام باستقلالية** قبل الالتحاق.",
+      "of": "87f1f475",
+      "at": [
+        "cannon:guide.bands[0].steps[1].detail"
+      ]
+    },
+    {
+      "t": "ترقّب قائمتك المخصّصة",
+      "of": "027be72d",
+      "at": [
+        "cannon:guide.bands[0].steps[2].title",
+        "cannon:guide.bands[1].steps[2].title"
+      ]
+    },
+    {
+      "t": "بعد المعالجة",
+      "of": "c17f1988",
+      "at": [
+        "cannon:guide.bands[0].steps[2].tag",
+        "cannon:guide.bands[1].steps[2].tag"
+      ]
+    },
+    {
+      "t": "بعد أن يتسلّم مكتب القبول طلبك، تظهر **قائمة مخصّصة** لطفلك في **بوابة التقديم**. وتقول المدرسة إنها «قد تتضمّن» **Student Questionnaire** وتقييمًا. وقد تتضمّن أيضًا السجلات المدرسية، وتوصيات المعلّمين، وVisit Day، وDean Meeting، أو نموذج كتابة.",
+      "of": "b77ac2ac",
+      "at": [
+        "cannon:guide.bands[0].steps[2].detail",
+        "cannon:guide.bands[1].steps[2].detail"
+      ]
+    },
+    {
+      "t": "تقييم للجاهزية أو تقييم للقبول",
+      "of": "6cb0c901",
+      "at": [
+        "cannon:guide.bands[0].steps[3].title",
+        "cannon:guide.bands[1].steps[3].title"
+      ]
+    },
+    {
+      "t": "إن كان في قائمتك",
+      "of": "cb3f26be",
+      "at": [
+        "cannon:guide.bands[0].steps[3].tag",
+        "cannon:guide.bands[0].steps[4].tag",
+        "cannon:guide.bands[0].steps[5].tag",
+        "cannon:guide.bands[1].steps[3].tag",
+        "cannon:guide.bands[1].steps[4].tag",
+        "cannon:guide.bands[1].steps[5].tag"
+      ]
+    },
+    {
+      "t": "قد تتضمّن قائمتك **تقييمًا للجاهزية** أو **تقييمًا للقبول**. وتُحتسب نتائج اختبار القبول في القرار. ولا تذكر المدرسة اسم الاختبار، ولا أيّ الصفوف تخضع لأيّ تقييم، ولا تنشر رسمًا للاختبار.",
+      "of": "142a3767",
+      "at": [
+        "cannon:guide.bands[0].steps[3].detail",
+        "cannon:guide.bands[1].steps[3].detail"
+      ]
+    },
+    {
+      "t": "السجلات المدرسية وتوصيات المعلّمين",
+      "of": "c5193d18",
+      "at": [
+        "cannon:guide.bands[0].steps[4].title",
+        "cannon:guide.bands[1].steps[4].title"
+      ]
+    },
+    {
+      "t": "قد تتضمّن قائمتك **السجلات المدرسية** و**توصيات المعلّمين**. وكلاهما يُحتسب في القرار. ولا تذكر المدرسة عدد التوصيات المطلوبة.",
+      "of": "46087b29",
+      "at": [
+        "cannon:guide.bands[0].steps[4].detail",
+        "cannon:guide.bands[1].steps[4].detail"
+      ]
+    },
+    {
+      "t": "Visit Day وDean Meeting ونموذج الكتابة",
+      "of": "52749368",
+      "at": [
+        "cannon:guide.bands[0].steps[5].title",
+        "cannon:guide.bands[0].checklistRows[7].action",
+        "cannon:guide.bands[1].steps[5].title",
+        "cannon:guide.bands[1].checklistRows[6].action"
+      ]
+    },
+    {
+      "t": "قد تتضمّن قائمتك أيضًا **Visit Day** و**Dean Meeting** و**نموذج كتابة**. ولا تذكر المدرسة هل Visit Day إلزامي، ولا لأيّ الصفوف. وبشكل منفصل، تُعدّ **مقابلة الطالب** من الأمور التي يستند إليها القرار، إلى جانب السجلات الأكاديمية وتوصيات المعلّمين ونتائج اختبار القبول ونماذج الكتابة.",
+      "of": "33160b58",
+      "at": [
+        "cannon:guide.bands[0].steps[5].detail",
+        "cannon:guide.bands[1].steps[5].detail"
+      ]
+    },
+    {
+      "t": "أكمِل ملفك",
+      "of": "151349fd",
+      "at": [
+        "cannon:guide.bands[0].steps[6].title",
+        "cannon:guide.bands[1].steps[6].title"
+      ]
+    },
+    {
+      "t": "بحلول 15 فبراير",
+      "of": "0a877b61",
+      "at": [
+        "cannon:guide.bands[0].steps[6].tag",
+        "cannon:guide.bands[1].steps[6].tag"
+      ]
+    },
+    {
+      "t": "الموعد النهائي لمستندات الطلب التكميلية هو **15 فبراير**. ولا يُحال ملف طفلك إلى **لجنة القبول** إلا بعد **اكتمال إجراءات التقديم كلها**.",
+      "of": "9a508f7e",
+      "at": [
+        "cannon:guide.bands[0].steps[6].detail",
+        "cannon:guide.bands[1].steps[6].detail"
+      ]
+    },
+    {
+      "t": "خطابات قرارات الجولة الأولى",
+      "of": "f44758eb",
+      "at": [
+        "cannon:guide.bands[0].steps[7].title",
+        "cannon:guide.bands[1].steps[7].title"
+      ]
+    },
+    {
+      "t": "تُرسَل الجولة الأولى من خطابات قرارات القبول **بالبريد في 1 مارس**. وهي تشمل الطلبات الواردة بحلول 15 يناير.",
+      "of": "9a71eeff",
+      "at": [
+        "cannon:guide.bands[0].steps[7].detail",
+        "cannon:guide.bands[1].steps[7].detail"
+      ]
+    },
+    {
+      "t": "وقّع عقد التسجيل وادفع الدفعة المقدّمة",
+      "of": "61a5785b",
+      "at": [
+        "cannon:guide.bands[0].steps[8].title",
+        "cannon:guide.bands[1].steps[8].title"
+      ]
+    },
+    {
+      "t": "بحلول 15 مارس",
+      "of": "23eb991e",
+      "at": [
+        "cannon:guide.bands[0].steps[8].tag",
+        "cannon:guide.bands[1].steps[8].tag"
+      ]
+    },
+    {
+      "t": "الموعد النهائي لـ**عقود تسجيل الطلاب الجدد هو 15 مارس**، وتُقدَّم إلكترونيًا. وبحسب صفحة الرسوم الدراسية للمدرسة لعام **2026–27**، تُطلب عند القبول **دفعة مقدّمة غير قابلة للاسترداد قدرها $2,000** لحجز المكان، وتُخصم من الرسوم الدراسية. أما الأسر التي تتقدّم بطلب مساعدة مالية فتدفع دفعة قدرها **$650** بدلًا منها. ولم تُنشر أرقام 2027–28 بعد.",
+      "of": "47e42efc",
+      "at": [
+        "cannon:guide.bands[0].steps[8].detail",
+        "cannon:guide.bands[1].steps[8].detail"
+      ]
+    },
+    {
+      "t": "موعدك النهائي هو 15 يناير 2027.",
+      "of": "b4c47498",
+      "at": [
+        "cannon:guide.bands[0].checklistCallout.lead",
+        "cannon:guide.bands[1].checklistCallout.lead"
+      ]
+    },
+    {
+      "t": "يجب أن يكون طلاب Junior Kindergarten قد أتمّوا 4 سنوات، وطلاب Kindergarten 5 سنوات، بحلول أول يوم دراسي. والموعد النهائي للمستندات التكميلية 15 فبراير، وتُرسَل خطابات القرار بالبريد في 1 مارس، والموعد النهائي لعقد التسجيل 15 مارس. وبعد 15 يناير، تُراجَع الطلبات بشكل مستمر ابتداءً من 16 مارس، حسب توفّر الأماكن.",
+      "of": "f7eb2df9",
+      "at": [
+        "cannon:guide.bands[0].checklistCallout.text"
+      ]
+    },
+    {
+      "t": "جولة في الحرم، أو اليوم المفتوح يوم السبت 9 يناير 2027، من 10:00 صباحًا إلى 12:00 ظهرًا.",
+      "of": "cc605991",
+      "at": [
+        "cannon:guide.bands[0].checklistRows[0].detail",
+        "cannon:guide.bands[1].checklistRows[0].detail"
+      ]
+    },
+    {
+      "t": "قبل التقديم",
+      "of": "4537836e",
+      "at": [
+        "cannon:guide.bands[0].checklistRows[0].due",
+        "cannon:guide.bands[0].checklistRows[1].due",
+        "cannon:guide.bands[1].checklistRows[0].due",
+        "carmel-christian:guide.bands[0].checklistRows[0].due",
+        "carmel-christian:guide.bands[0].checklistRows[1].due",
+        "carmel-christian:guide.bands[1].checklistRows[0].due",
+        "carmel-christian:guide.bands[2].checklistRows[0].due",
+        "hickory-grove-christian:guide.bands[0].checklistRows[1].due"
+      ]
+    },
+    {
+      "t": "تحقّق من شرط العمر",
+      "of": "e867e128",
+      "at": [
+        "cannon:guide.bands[0].checklistRows[1].action"
+      ]
+    },
+    {
+      "t": "JrK: 4 سنوات بحلول أول يوم دراسي. K: 5 سنوات بحلول أول يوم دراسي. القدرة على استخدام الحمّام باستقلالية.",
+      "of": "d88ef17e",
+      "at": [
+        "cannon:guide.bands[0].checklistRows[1].detail"
+      ]
+    },
+    {
+      "t": "قدّم الطلب إلكترونيًا وادفع رسم الطلب البالغ $95",
+      "of": "69a740da",
+      "at": [
+        "cannon:guide.bands[0].checklistRows[2].action",
+        "cannon:guide.bands[1].checklistRows[1].action"
+      ]
+    },
+    {
+      "t": "غير قابل للاسترداد. في الموعد لقرارات الجولة الأولى.",
+      "of": "892d5422",
+      "at": [
+        "cannon:guide.bands[0].checklistRows[2].detail",
+        "cannon:guide.bands[1].checklistRows[1].detail"
+      ]
+    },
+    {
+      "t": "افتح قائمتك المخصّصة",
+      "of": "efd870a3",
+      "at": [
+        "cannon:guide.bands[0].checklistRows[3].action",
+        "cannon:guide.bands[1].checklistRows[2].action"
+      ]
+    },
+    {
+      "t": "تظهر في بوابة التقديم بعد معالجة طلبك.",
+      "of": "68357876",
+      "at": [
+        "cannon:guide.bands[0].checklistRows[3].detail",
+        "cannon:guide.bands[1].checklistRows[2].detail"
+      ]
+    },
+    {
+      "t": "بعد المعالجة",
+      "of": "960f02a8",
+      "at": [
+        "cannon:guide.bands[0].checklistRows[3].due",
+        "cannon:guide.bands[1].checklistRows[2].due"
+      ]
+    },
+    {
+      "t": "عبّئ Student Questionnaire",
+      "of": "56184cff",
+      "at": [
+        "cannon:guide.bands[0].checklistRows[4].action",
+        "cannon:guide.bands[1].checklistRows[3].action"
+      ]
+    },
+    {
+      "t": "إن كانت قائمتك تتضمّنه.",
+      "of": "fc264da8",
+      "at": [
+        "cannon:guide.bands[0].checklistRows[4].detail",
+        "cannon:guide.bands[1].checklistRows[3].detail"
+      ]
+    },
+    {
+      "t": "إن كان في قائمتك",
+      "of": "d0e7dede",
+      "at": [
+        "cannon:guide.bands[0].checklistRows[4].due",
+        "cannon:guide.bands[0].checklistRows[5].due",
+        "cannon:guide.bands[0].checklistRows[6].due",
+        "cannon:guide.bands[0].checklistRows[7].due",
+        "cannon:guide.bands[1].checklistRows[3].due",
+        "cannon:guide.bands[1].checklistRows[4].due",
+        "cannon:guide.bands[1].checklistRows[5].due",
+        "cannon:guide.bands[1].checklistRows[6].due"
+      ]
+    },
+    {
+      "t": "أكمِل تقييم الجاهزية أو تقييم القبول",
+      "of": "4b23553a",
+      "at": [
+        "cannon:guide.bands[0].checklistRows[5].action",
+        "cannon:guide.bands[1].checklistRows[4].action"
+      ]
+    },
+    {
+      "t": "إن كانت قائمتك تتضمّنه. ولا تذكر المدرسة اسم الاختبار.",
+      "of": "baeff66f",
+      "at": [
+        "cannon:guide.bands[0].checklistRows[5].detail",
+        "cannon:guide.bands[1].checklistRows[4].detail"
+      ]
+    },
+    {
+      "t": "أرسل السجلات المدرسية وتوصيات المعلّمين",
+      "of": "e35f4e30",
+      "at": [
+        "cannon:guide.bands[0].checklistRows[6].action",
+        "cannon:guide.bands[1].checklistRows[5].action"
+      ]
+    },
+    {
+      "t": "إن كانت قائمتك تتضمّنها.",
+      "of": "0fc84182",
+      "at": [
+        "cannon:guide.bands[0].checklistRows[6].detail",
+        "cannon:guide.bands[1].checklistRows[5].detail"
+      ]
+    },
+    {
+      "t": "أيّها تتضمّن قائمتك. وتُحتسب مقابلة الطالب أيضًا في القرار.",
+      "of": "f412dc0a",
+      "at": [
+        "cannon:guide.bands[0].checklistRows[7].detail",
+        "cannon:guide.bands[1].checklistRows[6].detail"
+      ]
+    },
+    {
+      "t": "أرسل المستندات التكميلية",
+      "of": "342de3c9",
+      "at": [
+        "cannon:guide.bands[0].checklistRows[8].action",
+        "cannon:guide.bands[1].checklistRows[7].action"
+      ]
+    },
+    {
+      "t": "لا يُحال الملف إلى لجنة القبول إلا بعد اكتماله.",
+      "of": "d877c084",
+      "at": [
+        "cannon:guide.bands[0].checklistRows[8].detail",
+        "cannon:guide.bands[1].checklistRows[7].detail"
+      ]
+    },
+    {
+      "t": "ترقّب خطاب القرار",
+      "of": "a82f7f12",
+      "at": [
+        "cannon:guide.bands[0].checklistRows[9].action",
+        "cannon:guide.bands[1].checklistRows[8].action"
+      ]
+    },
+    {
+      "t": "الجولة الأولى، للطلبات الواردة بحلول 15 يناير.",
+      "of": "9a1ef601",
+      "at": [
+        "cannon:guide.bands[0].checklistRows[9].detail",
+        "cannon:guide.bands[1].checklistRows[8].detail"
+      ]
+    },
+    {
+      "t": "قدّم عقد التسجيل إلكترونيًا وادفع الدفعة المقدّمة",
+      "of": "0a4410c9",
+      "at": [
+        "cannon:guide.bands[0].checklistRows[10].action",
+        "cannon:guide.bands[1].checklistRows[9].action"
+      ]
+    },
+    {
+      "t": "$2,000، أو $650 إن كنت قد تقدّمت بطلب مساعدة (أرقام 2026–27).",
+      "of": "79c928af",
+      "at": [
+        "cannon:guide.bands[0].checklistRows[10].detail",
+        "cannon:guide.bands[1].checklistRows[9].detail"
+      ]
+    },
+    {
+      "t": "الصفوف 1–12",
+      "of": "b43288a4",
+      "at": [
+        "cannon:guide.bands[1].label",
+        "cannon:guide.bands[1].title"
+      ]
+    },
+    {
+      "t": "التقويم نفسه · بلا شرط عمر",
+      "of": "a5a031d4",
+      "at": [
+        "cannon:guide.bands[1].sublabel"
+      ]
+    },
+    {
+      "t": "قدّم **الطلب الإلكتروني** مع **رسم الطلب البالغ $95 غير القابل للاسترداد**. قدّم بحلول **15 يناير 2027** لتدخل ضمن **قرارات الجولة الأولى**. وبعد ذلك، تراجع المدرسة الطلبات فور وصولها، **ابتداءً من 16 مارس**، إذا توفّرت أماكن.",
+      "of": "4a6bda3a",
+      "at": [
+        "cannon:guide.bands[1].steps[1].detail"
+      ]
+    },
+    {
+      "t": "الموعد النهائي للمستندات التكميلية 15 فبراير، وتُرسَل خطابات القرار بالبريد في 1 مارس، والموعد النهائي لعقد التسجيل 15 مارس. وبعد 15 يناير، تُراجَع الطلبات بشكل مستمر ابتداءً من 16 مارس، حسب توفّر الأماكن.",
+      "of": "48cd3ff3",
+      "at": [
+        "cannon:guide.bands[1].checklistCallout.text"
+      ]
+    },
+    {
+      "t": "تعالج Cannon جميع طلبات المساعدة عبر **Clarity Tuition**. والموعد النهائي لطلبات المساعدة هو **15 يناير 2027**، وهو يوم الموعد النهائي للقبول في الجولة الأولى نفسه. والتقديم في الموعد يضع الأسرة في **الجولة الأولى من عروض المساعدة، التي تصدر في مارس**. وتُتّخذ قرارات القبول **بشكل منفصل تمامًا** عن طلبات المساعدة، و**تعيد الأسر التقديم كل عام**.",
+      "of": "1da0d865",
+      "at": [
+        "cannon:guide.aid.text"
+      ]
+    },
+    {
+      "t": "الموعد النهائي للطلب",
+      "of": "25e476d3",
+      "at": [
+        "cannon:guide.comparison.rows[0].label",
+        "carmel-christian:guide.comparison.rows[0].label"
+      ]
+    },
+    {
+      "t": "15 يناير 2027 لقرارات الجولة الأولى · مراجعة مستمرة ابتداءً من 16 مارس، حسب توفّر الأماكن",
+      "of": "5bca0004",
+      "at": [
+        "cannon:guide.comparison.rows[0].cells.all"
+      ]
+    },
+    {
+      "t": "المستندات التكميلية",
+      "of": "d3a7d721",
+      "at": [
+        "cannon:guide.comparison.rows[1].label"
+      ]
+    },
+    {
+      "t": "خطابات القرار",
+      "of": "14edc10e",
+      "at": [
+        "cannon:guide.comparison.rows[2].label"
+      ]
+    },
+    {
+      "t": "1 مارس، الجولة الأولى",
+      "of": "f379a41e",
+      "at": [
+        "cannon:guide.comparison.rows[2].cells.all"
+      ]
+    },
+    {
+      "t": "عقد التسجيل",
+      "of": "53e9a0b1",
+      "at": [
+        "cannon:guide.comparison.rows[3].label"
+      ]
+    },
+    {
+      "t": "15 مارس، إلكترونيًا",
+      "of": "fb9ec01c",
+      "at": [
+        "cannon:guide.comparison.rows[3].cells.all"
+      ]
+    },
+    {
+      "t": "شرط العمر",
+      "of": "7e98538f",
+      "at": [
+        "cannon:guide.comparison.rows[4].label"
+      ]
+    },
+    {
+      "t": "JrK: 4 سنوات بحلول أول يوم دراسي · K: 5 سنوات بحلول أول يوم دراسي · القدرة على استخدام الحمّام باستقلالية",
+      "of": "a536e27a",
+      "at": [
+        "cannon:guide.comparison.rows[4].cells.jkk"
+      ]
+    },
+    {
+      "t": "لا شيء مذكور",
+      "of": "0800c0a2",
+      "at": [
+        "cannon:guide.comparison.rows[4].cells.g112"
+      ]
+    },
+    {
+      "t": "التقييم",
+      "of": "dc44d47f",
+      "at": [
+        "cannon:guide.comparison.rows[5].label"
+      ]
+    },
+    {
+      "t": "تقييم للجاهزية أو تقييم للقبول، إن كانت قائمتك تتضمّنه · لا يُذكر اسم الاختبار",
+      "of": "8db1d314",
+      "at": [
+        "cannon:guide.comparison.rows[5].cells.all"
+      ]
+    },
+    {
+      "t": "السجلات والتوصيات",
+      "of": "cda31678",
+      "at": [
+        "cannon:guide.comparison.rows[6].label"
+      ]
+    },
+    {
+      "t": "السجلات المدرسية وتوصيات المعلّمين · عدد التوصيات غير مذكور",
+      "of": "6dfc20f1",
+      "at": [
+        "cannon:guide.comparison.rows[6].cells.all"
+      ]
+    },
+    {
+      "t": "الزيارة والمقابلة",
+      "of": "45250412",
+      "at": [
+        "cannon:guide.comparison.rows[7].label"
+      ]
+    },
+    {
+      "t": "Visit Day وDean Meeting ونموذج الكتابة، إن كانت في قائمتك · مقابلة الطالب",
+      "of": "f39d0e55",
+      "at": [
+        "cannon:guide.comparison.rows[7].cells.all"
+      ]
+    },
+    {
+      "t": "الرسوم",
+      "of": "3461c070",
+      "at": [
+        "cannon:guide.comparison.rows[8].label"
+      ]
+    },
+    {
+      "t": "رسم طلب $95، غير قابل للاسترداد · لا رسم اختبار منشور · دفعة مقدّمة $2,000، أو $650 لمتقدّمي المساعدة (2026–27)",
+      "of": "934cb879",
+      "at": [
+        "cannon:guide.comparison.rows[8].cells.all"
+      ]
+    },
+    {
+      "t": "مكتب القبول",
+      "of": "633dde83",
+      "at": [
+        "cannon:guide.contacts.title",
+        "trinity-episcopal:guide.contacts.title"
+      ]
+    },
+    {
+      "t": "5801 Poplar Tent Road, Concord, NC 28027 · admission@cannonschool.org · 704-721-7199",
+      "of": "c6f7a769",
+      "at": [
+        "cannon:guide.contacts.address"
+      ]
+    },
+    {
+      "t": "704-721-7199 · admission@cannonschool.org",
+      "of": "98fb3fa1",
+      "at": [
+        "cannon:guide.contacts.people[0].detail"
+      ]
+    },
+    {
+      "t": "مدير إدارة التسجيل · wdiskin@cannonschool.org · 704-721-7164",
+      "of": "9d36eb5e",
+      "at": [
+        "cannon:guide.contacts.people[1].detail"
+      ]
+    },
+    {
+      "t": "مدير مشارك للقبول · mgarvey@cannonschool.org",
+      "of": "bd584ae6",
+      "at": [
+        "cannon:guide.contacts.people[2].detail"
+      ]
+    },
+    {
+      "t": "مدير مشارك للقبول",
+      "of": "e5b6e74d",
+      "at": [
+        "cannon:guide.contacts.people[3].detail"
+      ]
+    },
+    {
+      "t": "مساعد القبول · sedwards@cannonschool.org · 704-721-7199",
+      "of": "41152a37",
+      "at": [
+        "cannon:guide.contacts.people[4].detail"
+      ]
+    },
+    {
+      "t": "التقديم: الطلب الإلكتروني على cannonschool.org · ثم تظهر قائمتك المخصّصة في بوابة التقديم",
+      "of": "48f3a959",
+      "at": [
+        "cannon:guide.checklist.portalNote"
+      ]
+    },
+    {
+      "t": "قدّم طلب المساعدة المالية عبر Clarity Tuition.",
+      "of": "fc806862",
+      "at": [
+        "cannon:guide.checklist.aidPanel.items[0]"
+      ]
+    },
+    {
+      "t": "الموعد النهائي لطلبات المساعدة هو 15 يناير 2027، للجولة الأولى من عروض المساعدة في مارس.",
+      "of": "71b70559",
+      "at": [
+        "cannon:guide.checklist.aidPanel.items[1]"
+      ]
+    },
+    {
+      "t": "تُتّخذ قرارات القبول بشكل منفصل عن المساعدة، وتعيد الأسر التقديم كل عام.",
+      "of": "b85c4de4",
+      "at": [
+        "cannon:guide.checklist.aidPanel.items[2]"
+      ]
+    },
+    {
+      "t": "الاستفسارات — مكتب القبول",
+      "of": "aa6a3b71",
+      "at": [
+        "cannon:guide.checklist.contactPanel.kicker",
+        "trinity-episcopal:guide.checklist.contactPanel.kicker"
+      ]
+    },
+    {
+      "t": "القبول — 704-721-7199 · admission@cannonschool.org",
+      "of": "3a272e4c",
+      "at": [
+        "cannon:guide.checklist.contactPanel.lines[0]"
+      ]
+    },
+    {
+      "t": "5801 Poplar Tent Road, Concord, NC 28027",
+      "of": "3479406c",
+      "at": [
+        "cannon:guide.checklist.contactPanel.lines[1]"
+      ]
+    },
+    {
+      "t": "Bill Diskin، مدير إدارة التسجيل",
+      "of": "d5727820",
+      "at": [
+        "cannon:guide.checklist.contactPanel.lines[2]"
+      ]
+    },
+    {
+      "t": "التواريخ تخصّ دورة الالتحاق 2027–28 كما هي منشورة على cannonschool.org، وقد استُرجعت في 19 ديسمبر 2026 من صفحة إجراءات التقديم في المدرسة، والجدول الزمني للقبول، وتقويم القبول. ومبلغا الدفعة المقدّمة $2,000 و$650 مأخوذان من صفحة الرسوم الدراسية لعام 2026–27. وتتغيّر مواعيد الدورة من سنة إلى أخرى، لذا تحقّق منها على الموقع المباشر قبل اتخاذ أي إجراء. أعدّته Charlotte School Compare؛ وهو غير تابع لـ Cannon School.",
+      "of": "a596caf8",
+      "at": [
+        "cannon:guide.checklist.disclaimer"
+      ]
+    },
+    {
       "t": "اختر مرحلة التحاق طفلك ليتكيّف الدليل معها: الخطوات الست المنشورة بالترتيب، ومواعيد 2027–28، والاختبار الخاص بتلك المرحلة. وستحصل أيضًا على قائمة تحقّق قابلة للطباعة تأخذها معك. يتبع كل المتقدمين الخطوات الرئيسية نفسها. لكن الموعد النهائي يتغيّر عند Kindergarten→1، ويتغيّر الاختبار مرتين داخل الصفوف 1–5.",
       "of": "2a3e83a6",
       "at": [
@@ -6110,16 +6956,6 @@
       ]
     },
     {
-      "t": "قبل التقديم",
-      "of": "1130444e",
-      "at": [
-        "carmel-christian:guide.bands[0].steps[0].tag",
-        "carmel-christian:guide.bands[1].steps[0].tag",
-        "carmel-christian:guide.bands[2].steps[0].tag",
-        "hickory-grove-christian:guide.bands[0].steps[1].tag"
-      ]
-    },
-    {
       "t": "تُتاح الجولات للصفوف K–12 في الحرم المدرسي **طوال أيام الأسبوع**، وتحجز جولتك عبر موقع المدرسة الإلكتروني. وأُقيم اليومان المفتوحان لهذه الدورة في **16 أكتوبر 2026 الساعة 9:30 a.m.** و**17 نوفمبر 2026 الساعة 6:30 p.m.**، في Student Center Auditorium.",
       "of": "ec5f56c1",
       "at": [
@@ -6336,17 +7172,6 @@
         "carmel-christian:guide.bands[0].checklistRows[0].detail",
         "carmel-christian:guide.bands[1].checklistRows[0].detail",
         "carmel-christian:guide.bands[2].checklistRows[0].detail"
-      ]
-    },
-    {
-      "t": "قبل التقديم",
-      "of": "4537836e",
-      "at": [
-        "carmel-christian:guide.bands[0].checklistRows[0].due",
-        "carmel-christian:guide.bands[0].checklistRows[1].due",
-        "carmel-christian:guide.bands[1].checklistRows[0].due",
-        "carmel-christian:guide.bands[2].checklistRows[0].due",
-        "hickory-grove-christian:guide.bands[0].checklistRows[1].due"
       ]
     },
     {
@@ -6831,13 +7656,6 @@
       "of": "2e2e8f84",
       "at": [
         "carmel-christian:guide.aid.text"
-      ]
-    },
-    {
-      "t": "الموعد النهائي للطلب",
-      "of": "25e476d3",
-      "at": [
-        "carmel-christian:guide.comparison.rows[0].label"
       ]
     },
     {
@@ -9461,13 +10279,6 @@
       ]
     },
     {
-      "t": "مكتب القبول",
-      "of": "633dde83",
-      "at": [
-        "trinity-episcopal:guide.contacts.title"
-      ]
-    },
-    {
       "t": "750 East 9th Street, Charlotte, NC 28202 · القبول 980-207-5898 · admissions@tescharlotte.org",
       "of": "f350efff",
       "at": [
@@ -9535,13 +10346,6 @@
       "of": "69b31737",
       "at": [
         "trinity-episcopal:guide.checklist.aidPanel.items[3]"
-      ]
-    },
-    {
-      "t": "الاستفسارات — مكتب القبول",
-      "of": "aa6a3b71",
-      "at": [
-        "trinity-episcopal:guide.checklist.contactPanel.kicker"
       ]
     },
     {

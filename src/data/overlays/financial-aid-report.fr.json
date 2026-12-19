@@ -3719,8 +3719,8 @@
       ]
     },
     {
-      "t": "année scolaire 2026–27 · chiffres au 23 juil. 2026",
-      "of": "a311c291",
+      "t": "année scolaire 2026–27 · chiffres au 23 juil. 2026 ; date limite de l’aide et mois des offres d’aide au 19 déc. 2026",
+      "of": "98eea496",
       "at": [
         "cannon:meta"
       ]
@@ -3873,15 +3873,15 @@
       ]
     },
     {
-      "t": "15 fév. 2026",
-      "of": "2af40f40",
+      "t": "15 janv. 2027",
+      "of": "2f9326c7",
       "at": [
         "cannon:sections[2].timeline[0].when"
       ]
     },
     {
-      "t": "Date limite unique pour l’année 2026–27 — dossier via **Clarity**",
-      "of": "cbd72486",
+      "t": "Date limite unique pour l’année 2027–28 — dossier via **Clarity**",
+      "of": "02477ec6",
       "at": [
         "cannon:sections[2].timeline[0].detail"
       ]
@@ -3901,19 +3901,15 @@
       ]
     },
     {
-      "t": "Non publié",
-      "of": "d945d814",
+      "t": "Mars",
+      "of": "c0846390",
       "at": [
-        "cannon:sections[2].timeline[2].when",
-        "covenant-day:sections[3].stats[1].value",
-        "carmel-christian:sections[3].stats[1].value",
-        "hickory-grove-christian:sections[2].stats[1].value",
-        "gaston-day:sections[3].stats[2].value"
+        "cannon:sections[2].timeline[2].when"
       ]
     },
     {
-      "t": "Le moment où une décision d’aide parvient à une famille, ou si elle arrive avant, avec ou après la décision d’admission",
-      "of": "a9bba2f5",
+      "t": "Les **offres d’aide** du premier tour sont faites en mars pour les demandes déposées avant la date limite. Aucune date exacte n’est publiée, et l’école ne dit pas si l’aide arrive avant, avec ou après la décision d’admission",
+      "of": "c736bf5f",
       "at": [
         "cannon:sections[2].timeline[2].detail"
       ]
@@ -3940,8 +3936,8 @@
       ]
     },
     {
-      "t": "Aucune procédure de recours ou de réexamen · aucune politique en cas de changement de situation de la famille en cours d’année · aucune date de communication des décisions d’aide. **Piège :** le montant total attribué n’apparaît que dans le Student Profile, un document rédigé à l’intention des services d’admission des universités. Une famille qui lirait la page de l’aide financière de bout en bout ne le verrait jamais.",
-      "of": "a80890f8",
+      "t": "Aucune procédure de recours ou de réexamen · aucune politique en cas de changement de situation de la famille en cours d’année · aucune date exacte de communication des décisions d’aide (seulement que les offres du premier tour arrivent en mars). **Piège :** le montant total attribué n’apparaît que dans le Student Profile, un document rédigé à l’intention des services d’admission des universités. Une famille qui lirait la page de l’aide financière de bout en bout ne le verrait jamais.",
+      "of": "8f0d5c01",
       "at": [
         "cannon:sections[2].boxes[2].body"
       ]
@@ -4471,6 +4467,16 @@
         "covenant-day:sections[3].stats[0].label",
         "carmel-christian:sections[3].stats[0].label",
         "hickory-grove-christian:sections[2].stats[0].label"
+      ]
+    },
+    {
+      "t": "Non publié",
+      "of": "d945d814",
+      "at": [
+        "covenant-day:sections[3].stats[1].value",
+        "carmel-christian:sections[3].stats[1].value",
+        "hickory-grove-christian:sections[2].stats[1].value",
+        "gaston-day:sections[3].stats[2].value"
       ]
     },
     {

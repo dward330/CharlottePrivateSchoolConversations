@@ -7311,6 +7311,10 @@
         "providence-day:[92].values.davidson-day",
         "providence-day:[92].values.gaston-day",
         "providence-day:[92].values.trinity-episcopal",
+        "providence-day:[93].values.cannon",
+        "providence-day:[94].values.cannon",
+        "providence-day:[95].values.cannon",
+        "providence-day:[96].values.cannon",
         "providence-day:[97].values.charlotte-catholic",
         "providence-day:[97].values.charlotte-country-day",
         "providence-day:[98].values.charlotte-catholic",
@@ -9663,13 +9667,25 @@
       ]
     },
     {
-      "t": "15 gennaio",
-      "of": "c09d273c",
+      "t": "15 gennaio 2027",
+      "of": "b1671085",
       "at": [
         "providence-day:[82].values.cannon",
         "providence-day:[84].values.cannon",
         "providence-day:[86].values.cannon",
-        "providence-day:[88].values.cannon"
+        "providence-day:[86].values.charlotte-christian",
+        "providence-day:[86].values.charlotte-country-day",
+        "providence-day:[86].values.charlotte-latin",
+        "providence-day:[86].values.charlotte-prep",
+        "providence-day:[86].values.covenant-day",
+        "providence-day:[86].values.providence-day",
+        "providence-day:[86].values.trinity-episcopal",
+        "providence-day:[88].values.cannon",
+        "providence-day:[88].values.charlotte-christian",
+        "providence-day:[88].values.charlotte-country-day",
+        "providence-day:[88].values.charlotte-latin",
+        "providence-day:[88].values.covenant-day",
+        "providence-day:[88].values.providence-day"
       ]
     },
     {
@@ -9774,8 +9790,8 @@
       ]
     },
     {
-      "t": "Cannon indica il 15 gennaio come data del primo turno ogni anno, senza anno, per tutte le classi, Junior Kindergarten compreso. Le domande successive sono esaminate su base continua dal 16 marzo, “se c’è posto.”",
-      "of": "3e40f81d",
+      "t": "Il calendario delle ammissioni di Cannon indica il 15 gennaio 2027 come data del primo turno per tutte le classi, Junior Kindergarten compreso. Le domande successive sono esaminate su base continua dal 16 marzo, “se c’è posto.”",
+      "of": "576b256d",
       "at": [
         "providence-day:[82].quals.cannon.text"
       ]
@@ -10086,8 +10102,8 @@
       ]
     },
     {
-      "t": "Il 15 gennaio è la data del primo turno per tutte le classi, indicata uguale ogni anno. I documenti integrativi della domanda vanno presentati entro il 15 febbraio, e le domande successive sono esaminate su base continua dal 16 marzo.",
-      "of": "233a7756",
+      "t": "Il 15 gennaio 2027 è la data del primo turno per tutte le classi. I documenti integrativi della domanda vanno presentati entro il 15 febbraio, e le domande successive sono esaminate su base continua dal 16 marzo.",
+      "of": "31173294",
       "at": [
         "providence-day:[84].quals.cannon.text"
       ]
@@ -10297,24 +10313,6 @@
       ]
     },
     {
-      "t": "15 gennaio 2027",
-      "of": "b1671085",
-      "at": [
-        "providence-day:[86].values.charlotte-christian",
-        "providence-day:[86].values.charlotte-country-day",
-        "providence-day:[86].values.charlotte-latin",
-        "providence-day:[86].values.charlotte-prep",
-        "providence-day:[86].values.covenant-day",
-        "providence-day:[86].values.providence-day",
-        "providence-day:[86].values.trinity-episcopal",
-        "providence-day:[88].values.charlotte-christian",
-        "providence-day:[88].values.charlotte-country-day",
-        "providence-day:[88].values.charlotte-latin",
-        "providence-day:[88].values.covenant-day",
-        "providence-day:[88].values.providence-day"
-      ]
-    },
-    {
       "t": "primo turno; poi su base continua",
       "of": "1d56cbcd",
       "at": [
@@ -10339,8 +10337,8 @@
       ]
     },
     {
-      "t": "Le domande ricevute entro il 15 gennaio, data che Cannon indica uguale ogni anno, rientrano nelle decisioni del primo turno. Quelle successive sono trattate su base continua a partire dal 16 marzo.",
-      "of": "c2032c46",
+      "t": "Le domande ricevute entro il 15 gennaio 2027 rientrano nelle decisioni del primo turno. Quelle successive sono trattate su base continua a partire dal 16 marzo.",
+      "of": "a39ea8fe",
       "at": [
         "providence-day:[86].quals.cannon.text"
       ]
@@ -10580,8 +10578,8 @@
       ]
     },
     {
-      "t": "Il 15 gennaio è la data del primo turno, indicata uguale ogni anno per tutte le classi. Le domande successive sono trattate su base continua a partire dal 16 marzo, “se c’è posto.”",
-      "of": "04e63d47",
+      "t": "Il 15 gennaio 2027 è la data del primo turno per tutte le classi. Le domande successive sono trattate su base continua a partire dal 16 marzo, “se c’è posto.”",
+      "of": "f59611dd",
       "at": [
         "providence-day:[88].quals.cannon.text"
       ]
@@ -11279,14 +11277,6 @@
       ]
     },
     {
-      "t": "Valutazione della preparazione",
-      "of": "c6f2b6a7",
-      "at": [
-        "providence-day:[93].values.cannon",
-        "providence-day:[94].values.cannon"
-      ]
-    },
-    {
       "t": "WPPSI-IV",
       "of": "8a5b93ae",
       "at": [
@@ -11335,8 +11325,8 @@
       ]
     },
     {
-      "t": "Junior Kindergarten, 4 anni",
-      "of": "064fa89f",
+      "t": "JrK, 4 anni · valutazione della preparazione o d’ingresso",
+      "of": "3040714d",
       "at": [
         "providence-day:[93].subs.cannon"
       ]
@@ -11395,8 +11385,8 @@
       ]
     },
     {
-      "t": "Cannon svolge una propria valutazione della preparazione e non indica un test pubblicato. I candidati al Junior Kindergarten devono avere 4 anni entro il primo giorno di scuola.",
-      "of": "e353fa63",
+      "t": "L’elenco delle attività del candidato “può includere” una valutazione della preparazione o una valutazione d’ingresso, e Cannon non indica il nome del test. I candidati al Junior Kindergarten devono avere 4 anni entro il primo giorno di scuola.",
+      "of": "3656af9d",
       "at": [
         "providence-day:[93].quals.cannon.text"
       ]
@@ -11488,6 +11478,15 @@
       ]
     },
     {
+      "t": "valutazione della preparazione o d’ingresso",
+      "of": "42981eb4",
+      "at": [
+        "providence-day:[94].subs.cannon",
+        "providence-day:[95].subs.cannon",
+        "providence-day:[96].subs.cannon"
+      ]
+    },
+    {
       "t": "più una giornata Kindergarten Experience",
       "of": "e7d285d0",
       "at": [
@@ -11502,10 +11501,11 @@
       ]
     },
     {
-      "t": "L’elenco delle attività del candidato “può includere” una valutazione della preparazione svolta dalla scuola. Cannon non indica il test che usa.",
-      "of": "69cdd9f6",
+      "t": "L’elenco delle attività del candidato “può includere” una valutazione della preparazione o una valutazione d’ingresso. Cannon non indica il nome del test né dice quali classi sostengono quale valutazione.",
+      "of": "dd1efd6f",
       "at": [
-        "providence-day:[94].quals.cannon.text"
+        "providence-day:[94].quals.cannon.text",
+        "providence-day:[95].quals.cannon.text"
       ]
     },
     {
@@ -11600,14 +11600,6 @@
       ]
     },
     {
-      "t": "Valutazione della scuola",
-      "of": "dfd94715",
-      "at": [
-        "providence-day:[95].values.cannon",
-        "providence-day:[96].values.cannon"
-      ]
-    },
-    {
       "t": "ISEE",
       "of": "eac03f6f",
       "at": [
@@ -11676,13 +11668,6 @@
       "of": "e74c2f75",
       "at": [
         "providence-day:[95].subs.hickory-grove-christian"
-      ]
-    },
-    {
-      "t": "Cannon svolge una propria valutazione d’ingresso e non indica alcun test esterno come l’ISEE. Documenti scolastici, referenze degli insegnanti, risultati dei test, elaborati scritti e un colloquio sono la base della decisione.",
-      "of": "abfd467a",
-      "at": [
-        "providence-day:[95].quals.cannon.text"
       ]
     },
     {
@@ -11805,8 +11790,8 @@
       ]
     },
     {
-      "t": "I test d’ingresso della scuola contano insieme a documenti scolastici, referenze degli insegnanti, elaborati scritti e un colloquio con lo studente. Non viene indicato alcun test esterno come l’ISEE o lo SSAT.",
-      "of": "35cc65f9",
+      "t": "I risultati delle prove d’ingresso contano insieme a documenti scolastici, referenze degli insegnanti, elaborati scritti e un colloquio con lo studente. Cannon non indica il nome del test né dice quali classi sostengono quale valutazione.",
+      "of": "48a1a01a",
       "at": [
         "providence-day:[96].quals.cannon.text"
       ]

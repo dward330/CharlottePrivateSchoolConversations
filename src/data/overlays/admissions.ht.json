@@ -17,6 +17,7 @@
         "charlotte-latin:guide.cycle",
         "charlotte-christian:guide.cycle",
         "charlotte-country-day:guide.cycle",
+        "cannon:guide.cycle",
         "covenant-day:guide.cycle",
         "carmel-christian:guide.cycle",
         "hickory-grove-christian:guide.cycle",
@@ -114,6 +115,11 @@
         "charlotte-country-day:guide.bands[2].checklistRows[3].due",
         "charlotte-country-day:guide.comparison.rows[0].cells.g14",
         "charlotte-country-day:guide.comparison.rows[0].cells.g512",
+        "cannon:guide.stats[0].value",
+        "cannon:guide.bands[0].deadlines[0].value",
+        "cannon:guide.bands[0].checklistRows[2].due",
+        "cannon:guide.bands[1].deadlines[0].value",
+        "cannon:guide.bands[1].checklistRows[1].due",
         "covenant-day:guide.stats[1].value",
         "covenant-day:guide.bands[1].deadlines[0].value",
         "covenant-day:guide.bands[1].checklistRows[1].due",
@@ -929,6 +935,8 @@
         "charlotte-country-day:guide.bands[0].steps[4].tag",
         "charlotte-country-day:guide.bands[1].steps[3].tag",
         "charlotte-country-day:guide.bands[2].steps[3].tag",
+        "cannon:guide.bands[0].steps[1].tag",
+        "cannon:guide.bands[1].steps[1].tag",
         "covenant-day:guide.bands[1].steps[1].tag",
         "covenant-day:guide.bands[2].steps[1].tag",
         "trinity-episcopal:guide.bands[1].steps[1].tag",
@@ -1266,6 +1274,7 @@
         "charlotte-latin:guide.aid.title",
         "charlotte-christian:guide.aid.title",
         "charlotte-country-day:guide.aid.title",
+        "cannon:guide.aid.title",
         "covenant-day:guide.aid.title",
         "carmel-christian:guide.aid.title",
         "hickory-grove-christian:guide.aid.title",
@@ -1288,6 +1297,7 @@
         "charlotte-latin:guide.aid.button",
         "charlotte-christian:guide.aid.button",
         "charlotte-country-day:guide.aid.button",
+        "cannon:guide.aid.button",
         "covenant-day:guide.aid.button",
         "carmel-christian:guide.aid.button",
         "hickory-grove-christian:guide.aid.button",
@@ -1303,6 +1313,7 @@
         "charlotte-latin:guide.comparison.kicker",
         "charlotte-christian:guide.comparison.kicker",
         "charlotte-country-day:guide.comparison.kicker",
+        "cannon:guide.comparison.kicker",
         "covenant-day:guide.comparison.kicker",
         "carmel-christian:guide.comparison.kicker",
         "hickory-grove-christian:guide.comparison.kicker",
@@ -1318,6 +1329,7 @@
         "charlotte-latin:guide.comparison.title",
         "charlotte-christian:guide.comparison.title",
         "charlotte-country-day:guide.comparison.title",
+        "cannon:guide.comparison.title",
         "covenant-day:guide.comparison.title",
         "carmel-christian:guide.comparison.title",
         "hickory-grove-christian:guide.comparison.title",
@@ -1440,6 +1452,7 @@
         "charlotte-latin:guide.contacts.kicker",
         "charlotte-christian:guide.contacts.kicker",
         "charlotte-country-day:guide.contacts.kicker",
+        "cannon:guide.contacts.kicker",
         "covenant-day:guide.contacts.kicker",
         "carmel-christian:guide.contacts.kicker",
         "hickory-grove-christian:guide.contacts.kicker",
@@ -1547,6 +1560,7 @@
         "charlotte-latin:guide.checklist.aidPanel.kicker",
         "charlotte-christian:guide.checklist.aidPanel.kicker",
         "charlotte-country-day:guide.checklist.aidPanel.kicker",
+        "cannon:guide.checklist.aidPanel.kicker",
         "covenant-day:guide.checklist.aidPanel.kicker",
         "carmel-christian:guide.checklist.aidPanel.kicker",
         "hickory-grove-christian:guide.checklist.aidPanel.kicker",
@@ -5011,6 +5025,838 @@
       ]
     },
     {
+      "t": "Chwazi nivo kote pitit ou ap antre a epi gid la ap adapte tèt li: etap yo nan lòd, dat limit 2027–28 yo, ak yon lis kontwòl ou ka enprime pou pote avè w. Cannon gen yon sèl kalandriye pou tout klas, epi aplikasyon premye tou yo dwe rive 15 janvye 2027. Pou Junior Kindergarten ak Kindergarten, gen yon kondisyon laj anplis.",
+      "of": "6e957ed6",
+      "at": [
+        "cannon:guide.headline"
+      ]
+    },
+    {
+      "t": "dat limit aplikasyon pou desizyon premye tou yo, tout klas",
+      "of": "d4281b50",
+      "at": [
+        "cannon:guide.stats[0].label"
+      ]
+    },
+    {
+      "t": "1ye mas",
+      "of": "e8ed8f20",
+      "at": [
+        "cannon:guide.stats[1].value",
+        "cannon:guide.bands[0].deadlines[2].value",
+        "cannon:guide.bands[0].steps[7].tag",
+        "cannon:guide.bands[0].checklistRows[9].due",
+        "cannon:guide.bands[1].deadlines[2].value",
+        "cannon:guide.bands[1].steps[7].tag",
+        "cannon:guide.bands[1].checklistRows[8].due"
+      ]
+    },
+    {
+      "t": "yo voye lèt desizyon premye tou yo",
+      "of": "96b3780b",
+      "at": [
+        "cannon:guide.stats[1].label",
+        "cannon:guide.bands[0].deadlines[2].label",
+        "cannon:guide.bands[1].deadlines[2].label"
+      ]
+    },
+    {
+      "t": "$95",
+      "of": "e286a8d1",
+      "at": [
+        "cannon:guide.stats[2].value"
+      ]
+    },
+    {
+      "t": "frè aplikasyon — pa ranbousab",
+      "of": "c5beb2ab",
+      "at": [
+        "cannon:guide.stats[2].label"
+      ]
+    },
+    {
+      "t": "Yon sèl kalandriye pou tout klas.",
+      "of": "bd76da22",
+      "at": [
+        "cannon:guide.rules[0].title"
+      ]
+    },
+    {
+      "t": "Tout dat ki anba a se pou sik 2027–28 la, epi yo menm jan depi Junior Kindergarten rive nan klas 12. Se sèlman kondisyon laj pou Junior Kindergarten ak Kindergarten ki diferan.",
+      "of": "376b3304",
+      "at": [
+        "cannon:guide.rules[0].text"
+      ]
+    },
+    {
+      "t": "Apre 15 janvye, admisyon kontinyèl.",
+      "of": "0eba39a9",
+      "at": [
+        "cannon:guide.rules[1].title"
+      ]
+    },
+    {
+      "t": "Yo trete aplikasyon ki rive apre 15 janvye yo youn apre lòt apati 16 mas, si gen plas. Anvan ou aplike apre 16 mas, kontakte biwo admisyon an pou konfime gen yon plas ki louvri.",
+      "of": "6473e720",
+      "at": [
+        "cannon:guide.rules[1].text"
+      ]
+    },
+    {
+      "t": "Tou de nivo yo swiv menm etap yo. Premye: vizite → aplike sou entènèt ak frè $95 la anvan 15 janvye → lis kontwòl ou parèt nan Application Portal la. Apre: yon evalyasyon preparasyon oswa yon evalyasyon antre → dosye lekòl ak rekòmandasyon pwofesè → Visit Day, Dean Meeting ak echantiyon ekriti lis kontwòl ou ka gen ladan l, plis yon entèvyou ak elèv la. Dènye: dokiman siplemantè anvan 15 fevriye → lèt desizyon 1ye mas → kontra enskripsyon an anvan 15 mas. Se sèlman kondisyon laj pou Junior Kindergarten ak Kindergarten ki diferan.",
+      "of": "8bf8d9f1",
+      "at": [
+        "cannon:guide.spineNote"
+      ]
+    },
+    {
+      "t": "JrK / Kindergarten",
+      "of": "426c168d",
+      "at": [
+        "cannon:guide.bands[0].label"
+      ]
+    },
+    {
+      "t": "Menm kalandriye · kondisyon laj",
+      "of": "04563a76",
+      "at": [
+        "cannon:guide.bands[0].sublabel"
+      ]
+    },
+    {
+      "t": "Junior Kindergarten ak Kindergarten",
+      "of": "cf2cb82b",
+      "at": [
+        "cannon:guide.bands[0].title"
+      ]
+    },
+    {
+      "t": "dat limit aplikasyon pou desizyon premye tou yo",
+      "of": "36387f94",
+      "at": [
+        "cannon:guide.bands[0].deadlines[0].label",
+        "cannon:guide.bands[1].deadlines[0].label"
+      ]
+    },
+    {
+      "t": "15 fev.",
+      "of": "e34cede0",
+      "at": [
+        "cannon:guide.bands[0].deadlines[1].value",
+        "cannon:guide.bands[0].checklistRows[8].due",
+        "cannon:guide.bands[1].deadlines[1].value",
+        "cannon:guide.bands[1].checklistRows[7].due",
+        "cannon:guide.comparison.rows[1].cells.all"
+      ]
+    },
+    {
+      "t": "dokiman siplemantè aplikasyon an dwe rive",
+      "of": "5156bec5",
+      "at": [
+        "cannon:guide.bands[0].deadlines[1].label",
+        "cannon:guide.bands[1].deadlines[1].label"
+      ]
+    },
+    {
+      "t": "15 mas",
+      "of": "c2f83e0f",
+      "at": [
+        "cannon:guide.bands[0].deadlines[3].value",
+        "cannon:guide.bands[0].checklistRows[10].due",
+        "cannon:guide.bands[1].deadlines[3].value",
+        "cannon:guide.bands[1].checklistRows[9].due"
+      ]
+    },
+    {
+      "t": "kontra enskripsyon nouvo elèv la dwe rive, sou entènèt",
+      "of": "77a3f2c4",
+      "at": [
+        "cannon:guide.bands[0].deadlines[3].label",
+        "cannon:guide.bands[1].deadlines[3].label"
+      ]
+    },
+    {
+      "t": "Vizite lekòl la",
+      "of": "4a0e8169",
+      "at": [
+        "cannon:guide.bands[0].steps[0].title",
+        "cannon:guide.bands[0].checklistRows[0].action",
+        "cannon:guide.bands[1].steps[0].title",
+        "cannon:guide.bands[1].checklistRows[0].action"
+      ]
+    },
+    {
+      "t": "anvan w aplike",
+      "of": "1130444e",
+      "at": [
+        "cannon:guide.bands[0].steps[0].tag",
+        "cannon:guide.bands[1].steps[0].tag",
+        "carmel-christian:guide.bands[0].steps[0].tag",
+        "carmel-christian:guide.bands[1].steps[0].tag",
+        "carmel-christian:guide.bands[2].steps[0].tag",
+        "hickory-grove-christian:guide.bands[0].steps[1].tag"
+      ]
+    },
+    {
+      "t": "Rezève yon **vizit sou kanpis la** sou sit entènèt lekòl la. Oswa vini nan **Open House la samdi 9 janvye 2027**, soti 10:00 a.m. rive 12:00 p.m. Lekòl la di pwogram nan dire **de èdtan konplè**, sa ki ka difisil pou timoun piti. Timoun ki aplike yo **ap resevwa envitasyon pou vin sou kanpis la pita** pou pwòp vizit pa yo, ki planifye selon laj yo. Lekòl la fè jounen pòt ouvè de fwa pa ane, epi se sèlman dat janvye a ki pibliye.",
+      "of": "a989631a",
+      "at": [
+        "cannon:guide.bands[0].steps[0].detail",
+        "cannon:guide.bands[1].steps[0].detail"
+      ]
+    },
+    {
+      "t": "Aplike sou entènèt epi peye frè $95 la",
+      "of": "09e3c258",
+      "at": [
+        "cannon:guide.bands[0].steps[1].title",
+        "cannon:guide.bands[1].steps[1].title"
+      ]
+    },
+    {
+      "t": "Soumèt **aplikasyon sou entènèt la** ak **frè aplikasyon $95 ki pa ranbousab la**. Aplike anvan **15 janvye 2027** pou w fè pati **desizyon premye tou yo**. Apre sa, lekòl la revize aplikasyon yo youn apre lòt jan yo rive, **apati 16 mas**, si gen plas. Elèv Junior Kindergarten yo dwe gen **4 an anvan premye jou lekòl la**, epi elèv Kindergarten yo **5 an anvan premye jou lekòl la**. Timoun yo dwe kapab **ale nan twalèt poukont yo** anvan yo enskri.",
+      "of": "87f1f475",
+      "at": [
+        "cannon:guide.bands[0].steps[1].detail"
+      ]
+    },
+    {
+      "t": "Veye lis kontwòl pèsonalize ou a",
+      "of": "027be72d",
+      "at": [
+        "cannon:guide.bands[0].steps[2].title",
+        "cannon:guide.bands[1].steps[2].title"
+      ]
+    },
+    {
+      "t": "apre tretman",
+      "of": "c17f1988",
+      "at": [
+        "cannon:guide.bands[0].steps[2].tag",
+        "cannon:guide.bands[1].steps[2].tag"
+      ]
+    },
+    {
+      "t": "Apre biwo admisyon an resevwa aplikasyon ou, yon **lis kontwòl pèsonalize** pou pitit ou parèt nan **Application Portal la**. Lekòl la di li \"ka gen ladan l\" yon **Student Questionnaire** ak yon evalyasyon. Li ka mande tou dosye lekòl, rekòmandasyon pwofesè, yon Visit Day, yon Dean Meeting oswa yon echantiyon ekriti.",
+      "of": "b77ac2ac",
+      "at": [
+        "cannon:guide.bands[0].steps[2].detail",
+        "cannon:guide.bands[1].steps[2].detail"
+      ]
+    },
+    {
+      "t": "Yon evalyasyon preparasyon oswa yon evalyasyon antre",
+      "of": "6cb0c901",
+      "at": [
+        "cannon:guide.bands[0].steps[3].title",
+        "cannon:guide.bands[1].steps[3].title"
+      ]
+    },
+    {
+      "t": "si li nan lis kontwòl ou",
+      "of": "cb3f26be",
+      "at": [
+        "cannon:guide.bands[0].steps[3].tag",
+        "cannon:guide.bands[0].steps[4].tag",
+        "cannon:guide.bands[0].steps[5].tag",
+        "cannon:guide.bands[1].steps[3].tag",
+        "cannon:guide.bands[1].steps[4].tag",
+        "cannon:guide.bands[1].steps[5].tag"
+      ]
+    },
+    {
+      "t": "Lis kontwòl ou ka gen ladan l yon **Readiness Evaluation** (evalyasyon preparasyon) oswa yon **Entrance Evaluation** (evalyasyon antre). Rezilta tès antre yo konte nan desizyon an. Lekòl la pa nonmen tès la, li pa di ki klas pase kiyès, epi li pa pibliye okenn frè tès.",
+      "of": "142a3767",
+      "at": [
+        "cannon:guide.bands[0].steps[3].detail",
+        "cannon:guide.bands[1].steps[3].detail"
+      ]
+    },
+    {
+      "t": "Dosye lekòl ak rekòmandasyon pwofesè",
+      "of": "c5193d18",
+      "at": [
+        "cannon:guide.bands[0].steps[4].title",
+        "cannon:guide.bands[1].steps[4].title"
+      ]
+    },
+    {
+      "t": "Lis kontwòl ou ka gen ladan l **dosye lekòl** ak **rekòmandasyon pwofesè**. Tou de konte nan desizyon an. Lekòl la pa di konbyen rekòmandasyon li bezwen.",
+      "of": "46087b29",
+      "at": [
+        "cannon:guide.bands[0].steps[4].detail",
+        "cannon:guide.bands[1].steps[4].detail"
+      ]
+    },
+    {
+      "t": "Visit Day, Dean Meeting ak echantiyon ekriti",
+      "of": "52749368",
+      "at": [
+        "cannon:guide.bands[0].steps[5].title",
+        "cannon:guide.bands[0].checklistRows[7].action",
+        "cannon:guide.bands[1].steps[5].title",
+        "cannon:guide.bands[1].checklistRows[6].action"
+      ]
+    },
+    {
+      "t": "Lis kontwòl ou ka gen ladan l tou yon **Visit Day**, yon **Dean Meeting** ak yon **echantiyon ekriti**. Lekòl la pa di si Visit Day la obligatwa, ni pou ki klas. Apa sa, yon **entèvyou ak elèv la** se youn nan bagay desizyon an baze sou yo, ansanm ak dosye akademik, rekòmandasyon pwofesè, rezilta tès antre ak echantiyon ekriti.",
+      "of": "33160b58",
+      "at": [
+        "cannon:guide.bands[0].steps[5].detail",
+        "cannon:guide.bands[1].steps[5].detail"
+      ]
+    },
+    {
+      "t": "Konplete dosye ou",
+      "of": "151349fd",
+      "at": [
+        "cannon:guide.bands[0].steps[6].title",
+        "cannon:guide.bands[1].steps[6].title"
+      ]
+    },
+    {
+      "t": "anvan 15 fev.",
+      "of": "0a877b61",
+      "at": [
+        "cannon:guide.bands[0].steps[6].tag",
+        "cannon:guide.bands[1].steps[6].tag"
+      ]
+    },
+    {
+      "t": "Dokiman siplemantè aplikasyon an **dwe rive 15 fevriye**. Dosye pitit ou a ale devan **Komite Admisyon an** sèlman lè **tout pwosesis aplikasyon an fini**.",
+      "of": "9a508f7e",
+      "at": [
+        "cannon:guide.bands[0].steps[6].detail",
+        "cannon:guide.bands[1].steps[6].detail"
+      ]
+    },
+    {
+      "t": "Lèt desizyon premye tou yo",
+      "of": "f44758eb",
+      "at": [
+        "cannon:guide.bands[0].steps[7].title",
+        "cannon:guide.bands[1].steps[7].title"
+      ]
+    },
+    {
+      "t": "Yo **voye premye tou lèt desizyon admisyon yo 1ye mas**. Li kouvri aplikasyon ki rive anvan 15 janvye yo.",
+      "of": "9a71eeff",
+      "at": [
+        "cannon:guide.bands[0].steps[7].detail",
+        "cannon:guide.bands[1].steps[7].detail"
+      ]
+    },
+    {
+      "t": "Siyen kontra enskripsyon an epi peye depo a",
+      "of": "61a5785b",
+      "at": [
+        "cannon:guide.bands[0].steps[8].title",
+        "cannon:guide.bands[1].steps[8].title"
+      ]
+    },
+    {
+      "t": "anvan 15 mas",
+      "of": "23eb991e",
+      "at": [
+        "cannon:guide.bands[0].steps[8].tag",
+        "cannon:guide.bands[1].steps[8].tag"
+      ]
+    },
+    {
+      "t": "**Kontra enskripsyon nouvo elèv yo dwe rive 15 mas**, sou entènèt. Sou paj frè eskolè **2026–27** lekòl la, yo mande yon **depo frè eskolè $2,000 ki pa ranbousab** depi yo aksepte pitit ou, pou rezève plas li, epi yo dedwi l sou frè eskolè a. Fanmi k ap mande èd finansye peye yon depo **$650** pito. Chif 2027–28 yo poko pibliye.",
+      "of": "47e42efc",
+      "at": [
+        "cannon:guide.bands[0].steps[8].detail",
+        "cannon:guide.bands[1].steps[8].detail"
+      ]
+    },
+    {
+      "t": "Dat limit ou se 15 jan. 2027.",
+      "of": "b4c47498",
+      "at": [
+        "cannon:guide.bands[0].checklistCallout.lead",
+        "cannon:guide.bands[1].checklistCallout.lead"
+      ]
+    },
+    {
+      "t": "Elèv Junior Kindergarten yo dwe gen 4 an, epi elèv Kindergarten yo 5 an, anvan premye jou lekòl la. Dokiman siplemantè yo dwe rive 15 fev., yo voye lèt desizyon yo 1ye mas, epi kontra enskripsyon an dwe rive 15 mas. Apre 15 jan., yo trete aplikasyon yo youn apre lòt apati 16 mas, si gen plas.",
+      "of": "f7eb2df9",
+      "at": [
+        "cannon:guide.bands[0].checklistCallout.text"
+      ]
+    },
+    {
+      "t": "Yon vizit sou kanpis la, oswa Open House la samdi 9 janvye 2027, soti 10:00 a.m. rive 12:00 p.m.",
+      "of": "cc605991",
+      "at": [
+        "cannon:guide.bands[0].checklistRows[0].detail",
+        "cannon:guide.bands[1].checklistRows[0].detail"
+      ]
+    },
+    {
+      "t": "Anvan w aplike",
+      "of": "4537836e",
+      "at": [
+        "cannon:guide.bands[0].checklistRows[0].due",
+        "cannon:guide.bands[0].checklistRows[1].due",
+        "cannon:guide.bands[1].checklistRows[0].due",
+        "carmel-christian:guide.bands[0].checklistRows[0].due",
+        "carmel-christian:guide.bands[0].checklistRows[1].due",
+        "carmel-christian:guide.bands[1].checklistRows[0].due",
+        "carmel-christian:guide.bands[2].checklistRows[0].due",
+        "hickory-grove-christian:guide.bands[0].checklistRows[1].due"
+      ]
+    },
+    {
+      "t": "Verifye kondisyon laj la",
+      "of": "e867e128",
+      "at": [
+        "cannon:guide.bands[0].checklistRows[1].action"
+      ]
+    },
+    {
+      "t": "JrK: 4 an anvan premye jou lekòl la. K: 5 an anvan premye jou lekòl la. Kapab ale nan twalèt poukont li.",
+      "of": "d88ef17e",
+      "at": [
+        "cannon:guide.bands[0].checklistRows[1].detail"
+      ]
+    },
+    {
+      "t": "Aplike sou entènèt epi peye frè aplikasyon $95 la",
+      "of": "69a740da",
+      "at": [
+        "cannon:guide.bands[0].checklistRows[2].action",
+        "cannon:guide.bands[1].checklistRows[1].action"
+      ]
+    },
+    {
+      "t": "Pa ranbousab. Alè pou desizyon premye tou yo.",
+      "of": "892d5422",
+      "at": [
+        "cannon:guide.bands[0].checklistRows[2].detail",
+        "cannon:guide.bands[1].checklistRows[1].detail"
+      ]
+    },
+    {
+      "t": "Louvri lis kontwòl pèsonalize ou a",
+      "of": "efd870a3",
+      "at": [
+        "cannon:guide.bands[0].checklistRows[3].action",
+        "cannon:guide.bands[1].checklistRows[2].action"
+      ]
+    },
+    {
+      "t": "Li parèt nan Application Portal la depi yo fin trete aplikasyon ou.",
+      "of": "68357876",
+      "at": [
+        "cannon:guide.bands[0].checklistRows[3].detail",
+        "cannon:guide.bands[1].checklistRows[2].detail"
+      ]
+    },
+    {
+      "t": "Apre tretman",
+      "of": "960f02a8",
+      "at": [
+        "cannon:guide.bands[0].checklistRows[3].due",
+        "cannon:guide.bands[1].checklistRows[2].due"
+      ]
+    },
+    {
+      "t": "Ranpli Student Questionnaire a",
+      "of": "56184cff",
+      "at": [
+        "cannon:guide.bands[0].checklistRows[4].action",
+        "cannon:guide.bands[1].checklistRows[3].action"
+      ]
+    },
+    {
+      "t": "Si lis kontwòl ou gen youn.",
+      "of": "fc264da8",
+      "at": [
+        "cannon:guide.bands[0].checklistRows[4].detail",
+        "cannon:guide.bands[1].checklistRows[3].detail"
+      ]
+    },
+    {
+      "t": "Si li nan lis kontwòl ou",
+      "of": "d0e7dede",
+      "at": [
+        "cannon:guide.bands[0].checklistRows[4].due",
+        "cannon:guide.bands[0].checklistRows[5].due",
+        "cannon:guide.bands[0].checklistRows[6].due",
+        "cannon:guide.bands[0].checklistRows[7].due",
+        "cannon:guide.bands[1].checklistRows[3].due",
+        "cannon:guide.bands[1].checklistRows[4].due",
+        "cannon:guide.bands[1].checklistRows[5].due",
+        "cannon:guide.bands[1].checklistRows[6].due"
+      ]
+    },
+    {
+      "t": "Fè evalyasyon preparasyon an oswa evalyasyon antre a",
+      "of": "4b23553a",
+      "at": [
+        "cannon:guide.bands[0].checklistRows[5].action",
+        "cannon:guide.bands[1].checklistRows[4].action"
+      ]
+    },
+    {
+      "t": "Si lis kontwòl ou gen youn. Lekòl la pa nonmen tès la.",
+      "of": "baeff66f",
+      "at": [
+        "cannon:guide.bands[0].checklistRows[5].detail",
+        "cannon:guide.bands[1].checklistRows[4].detail"
+      ]
+    },
+    {
+      "t": "Voye dosye lekòl ak rekòmandasyon pwofesè yo",
+      "of": "e35f4e30",
+      "at": [
+        "cannon:guide.bands[0].checklistRows[6].action",
+        "cannon:guide.bands[1].checklistRows[5].action"
+      ]
+    },
+    {
+      "t": "Si lis kontwòl ou gen yo ladan l.",
+      "of": "0fc84182",
+      "at": [
+        "cannon:guide.bands[0].checklistRows[6].detail",
+        "cannon:guide.bands[1].checklistRows[5].detail"
+      ]
+    },
+    {
+      "t": "Sa lis kontwòl ou gen ladan l. Yon entèvyou ak elèv la konte tou nan desizyon an.",
+      "of": "f412dc0a",
+      "at": [
+        "cannon:guide.bands[0].checklistRows[7].detail",
+        "cannon:guide.bands[1].checklistRows[6].detail"
+      ]
+    },
+    {
+      "t": "Voye dokiman siplemantè yo",
+      "of": "342de3c9",
+      "at": [
+        "cannon:guide.bands[0].checklistRows[8].action",
+        "cannon:guide.bands[1].checklistRows[7].action"
+      ]
+    },
+    {
+      "t": "Dosye a ale devan Komite Admisyon an sèlman lè li konplè.",
+      "of": "d877c084",
+      "at": [
+        "cannon:guide.bands[0].checklistRows[8].detail",
+        "cannon:guide.bands[1].checklistRows[7].detail"
+      ]
+    },
+    {
+      "t": "Veye lèt desizyon an",
+      "of": "a82f7f12",
+      "at": [
+        "cannon:guide.bands[0].checklistRows[9].action",
+        "cannon:guide.bands[1].checklistRows[8].action"
+      ]
+    },
+    {
+      "t": "Premye tou, pou aplikasyon ki rive anvan 15 janvye.",
+      "of": "9a1ef601",
+      "at": [
+        "cannon:guide.bands[0].checklistRows[9].detail",
+        "cannon:guide.bands[1].checklistRows[8].detail"
+      ]
+    },
+    {
+      "t": "Soumèt kontra enskripsyon an sou entènèt epi peye depo a",
+      "of": "0a4410c9",
+      "at": [
+        "cannon:guide.bands[0].checklistRows[10].action",
+        "cannon:guide.bands[1].checklistRows[9].action"
+      ]
+    },
+    {
+      "t": "$2,000, oswa $650 si ou te mande èd (chif 2026–27).",
+      "of": "79c928af",
+      "at": [
+        "cannon:guide.bands[0].checklistRows[10].detail",
+        "cannon:guide.bands[1].checklistRows[9].detail"
+      ]
+    },
+    {
+      "t": "Klas 1–12",
+      "of": "b43288a4",
+      "at": [
+        "cannon:guide.bands[1].label",
+        "cannon:guide.bands[1].title"
+      ]
+    },
+    {
+      "t": "Menm kalandriye · pa gen règ laj",
+      "of": "a5a031d4",
+      "at": [
+        "cannon:guide.bands[1].sublabel"
+      ]
+    },
+    {
+      "t": "Soumèt **aplikasyon sou entènèt la** ak **frè aplikasyon $95 ki pa ranbousab la**. Aplike anvan **15 janvye 2027** pou w fè pati **desizyon premye tou yo**. Apre sa, lekòl la revize aplikasyon yo youn apre lòt jan yo rive, **apati 16 mas**, si gen plas.",
+      "of": "4a6bda3a",
+      "at": [
+        "cannon:guide.bands[1].steps[1].detail"
+      ]
+    },
+    {
+      "t": "Dokiman siplemantè yo dwe rive 15 fev., yo voye lèt desizyon yo 1ye mas, epi kontra enskripsyon an dwe rive 15 mas. Apre 15 jan., yo trete aplikasyon yo youn apre lòt apati 16 mas, si gen plas.",
+      "of": "48cd3ff3",
+      "at": [
+        "cannon:guide.bands[1].checklistCallout.text"
+      ]
+    },
+    {
+      "t": "Cannon trete tout aplikasyon èd atravè **Clarity Tuition**. Aplikasyon èd yo **dwe rive 15 janvye 2027**, menm jou ak dat limit admisyon premye tou a. Lè yon fanmi aplike alè, li fè pati **premye tou òf èd yo, ki fèt nan mwa mas**. Yo pran desizyon admisyon yo **totalman apa** de aplikasyon èd yo, epi fanmi yo **aplike ankò chak ane**.",
+      "of": "1da0d865",
+      "at": [
+        "cannon:guide.aid.text"
+      ]
+    },
+    {
+      "t": "Dat limit aplikasyon",
+      "of": "25e476d3",
+      "at": [
+        "cannon:guide.comparison.rows[0].label",
+        "carmel-christian:guide.comparison.rows[0].label"
+      ]
+    },
+    {
+      "t": "15 jan. 2027 pou desizyon premye tou yo · kontinyèl apati 16 mas, si gen plas",
+      "of": "5bca0004",
+      "at": [
+        "cannon:guide.comparison.rows[0].cells.all"
+      ]
+    },
+    {
+      "t": "Dokiman siplemantè",
+      "of": "d3a7d721",
+      "at": [
+        "cannon:guide.comparison.rows[1].label"
+      ]
+    },
+    {
+      "t": "Lèt desizyon",
+      "of": "14edc10e",
+      "at": [
+        "cannon:guide.comparison.rows[2].label"
+      ]
+    },
+    {
+      "t": "1ye mas, premye tou",
+      "of": "f379a41e",
+      "at": [
+        "cannon:guide.comparison.rows[2].cells.all"
+      ]
+    },
+    {
+      "t": "Kontra enskripsyon",
+      "of": "53e9a0b1",
+      "at": [
+        "cannon:guide.comparison.rows[3].label"
+      ]
+    },
+    {
+      "t": "15 mas, sou entènèt",
+      "of": "fb9ec01c",
+      "at": [
+        "cannon:guide.comparison.rows[3].cells.all"
+      ]
+    },
+    {
+      "t": "Kondisyon laj",
+      "of": "7e98538f",
+      "at": [
+        "cannon:guide.comparison.rows[4].label"
+      ]
+    },
+    {
+      "t": "JrK: 4 an anvan premye jou lekòl la · K: 5 an anvan premye jou lekòl la · kapab ale nan twalèt poukont li",
+      "of": "a536e27a",
+      "at": [
+        "cannon:guide.comparison.rows[4].cells.jkk"
+      ]
+    },
+    {
+      "t": "Okenn pa endike",
+      "of": "0800c0a2",
+      "at": [
+        "cannon:guide.comparison.rows[4].cells.g112"
+      ]
+    },
+    {
+      "t": "Evalyasyon",
+      "of": "dc44d47f",
+      "at": [
+        "cannon:guide.comparison.rows[5].label"
+      ]
+    },
+    {
+      "t": "Yon evalyasyon preparasyon oswa yon evalyasyon antre, si lis kontwòl ou gen youn · tès la pa nonmen",
+      "of": "8db1d314",
+      "at": [
+        "cannon:guide.comparison.rows[5].cells.all"
+      ]
+    },
+    {
+      "t": "Dosye ak rekòmandasyon",
+      "of": "cda31678",
+      "at": [
+        "cannon:guide.comparison.rows[6].label"
+      ]
+    },
+    {
+      "t": "Dosye lekòl ak rekòmandasyon pwofesè · kantite rekòmandasyon yo pa endike",
+      "of": "6dfc20f1",
+      "at": [
+        "cannon:guide.comparison.rows[6].cells.all"
+      ]
+    },
+    {
+      "t": "Vizit ak entèvyou",
+      "of": "45250412",
+      "at": [
+        "cannon:guide.comparison.rows[7].label"
+      ]
+    },
+    {
+      "t": "Visit Day, Dean Meeting ak echantiyon ekriti, si yo nan lis kontwòl ou · yon entèvyou ak elèv la",
+      "of": "f39d0e55",
+      "at": [
+        "cannon:guide.comparison.rows[7].cells.all"
+      ]
+    },
+    {
+      "t": "Frè",
+      "of": "3461c070",
+      "at": [
+        "cannon:guide.comparison.rows[8].label"
+      ]
+    },
+    {
+      "t": "Frè aplikasyon $95, pa ranbousab · pa gen frè tès ki pibliye · depo $2,000, oswa $650 pou moun k ap mande èd (2026–27)",
+      "of": "934cb879",
+      "at": [
+        "cannon:guide.comparison.rows[8].cells.all"
+      ]
+    },
+    {
+      "t": "Biwo admisyon an",
+      "of": "633dde83",
+      "at": [
+        "cannon:guide.contacts.title",
+        "trinity-episcopal:guide.contacts.title"
+      ]
+    },
+    {
+      "t": "5801 Poplar Tent Road, Concord, NC 28027 · admission@cannonschool.org · 704-721-7199",
+      "of": "c6f7a769",
+      "at": [
+        "cannon:guide.contacts.address"
+      ]
+    },
+    {
+      "t": "704-721-7199 · admission@cannonschool.org",
+      "of": "98fb3fa1",
+      "at": [
+        "cannon:guide.contacts.people[0].detail"
+      ]
+    },
+    {
+      "t": "Direktè Jesyon Enskripsyon · wdiskin@cannonschool.org · 704-721-7164",
+      "of": "9d36eb5e",
+      "at": [
+        "cannon:guide.contacts.people[1].detail"
+      ]
+    },
+    {
+      "t": "Direktè Asosye Admisyon · mgarvey@cannonschool.org",
+      "of": "bd584ae6",
+      "at": [
+        "cannon:guide.contacts.people[2].detail"
+      ]
+    },
+    {
+      "t": "Direktè Asosye Admisyon",
+      "of": "e5b6e74d",
+      "at": [
+        "cannon:guide.contacts.people[3].detail"
+      ]
+    },
+    {
+      "t": "Asistan Admisyon · sedwards@cannonschool.org · 704-721-7199",
+      "of": "41152a37",
+      "at": [
+        "cannon:guide.contacts.people[4].detail"
+      ]
+    },
+    {
+      "t": "Aplike: aplikasyon sou entènèt la sou cannonschool.org · apre sa, lis kontwòl pèsonalize ou a parèt nan Application Portal la",
+      "of": "48f3a959",
+      "at": [
+        "cannon:guide.checklist.portalNote"
+      ]
+    },
+    {
+      "t": "Mande èd finansye atravè Clarity Tuition.",
+      "of": "fc806862",
+      "at": [
+        "cannon:guide.checklist.aidPanel.items[0]"
+      ]
+    },
+    {
+      "t": "Aplikasyon èd yo dwe rive 15 janvye 2027, pou premye tou òf èd yo nan mwa mas.",
+      "of": "71b70559",
+      "at": [
+        "cannon:guide.checklist.aidPanel.items[1]"
+      ]
+    },
+    {
+      "t": "Yo pran desizyon admisyon yo apa de èd la, epi fanmi yo aplike ankò chak ane.",
+      "of": "b85c4de4",
+      "at": [
+        "cannon:guide.checklist.aidPanel.items[2]"
+      ]
+    },
+    {
+      "t": "Kesyon — biwo admisyon",
+      "of": "aa6a3b71",
+      "at": [
+        "cannon:guide.checklist.contactPanel.kicker",
+        "trinity-episcopal:guide.checklist.contactPanel.kicker"
+      ]
+    },
+    {
+      "t": "Admisyon — 704-721-7199 · admission@cannonschool.org",
+      "of": "3a272e4c",
+      "at": [
+        "cannon:guide.checklist.contactPanel.lines[0]"
+      ]
+    },
+    {
+      "t": "5801 Poplar Tent Road, Concord, NC 28027",
+      "of": "3479406c",
+      "at": [
+        "cannon:guide.checklist.contactPanel.lines[1]"
+      ]
+    },
+    {
+      "t": "Bill Diskin, Direktè Jesyon Enskripsyon",
+      "of": "d5727820",
+      "at": [
+        "cannon:guide.checklist.contactPanel.lines[2]"
+      ]
+    },
+    {
+      "t": "Dat yo se pou sik antre 2027–28 la jan yo pibliye sou cannonschool.org (nou pran yo 19 desanm 2026), sou paj pwosedi aplikasyon lekòl la, orè admisyon an ak kalandriye admisyon an. Depo $2,000 ak $650 yo soti nan paj frè eskolè 2026–27 la. Dat sik yo chanje chak ane, kidonk verifye sit la an dirèk anvan w aji. Se Charlotte School Compare ki rasanble enfòmasyon sa yo; nou pa afilye ak Cannon School.",
+      "of": "a596caf8",
+      "at": [
+        "cannon:guide.checklist.disclaimer"
+      ]
+    },
+    {
       "t": "Chwazi nivo kote pitit ou a ap antre epi gid la ap adapte tèt li: sis etap ki pibliye yo nan lòd, dat limit 2027–28 yo, ak tès la pou nivo sa a. Ou jwenn tou yon lis kontwòl ou ka enprime pou pote avè w. Tout moun k ap aplike swiv menm etap prensipal yo. Men dat limit la chanje ant Kindergarten→1, epi tès la chanje de fwa anndan ane 1–5 yo.",
       "of": "2a3e83a6",
       "at": [
@@ -6110,16 +6956,6 @@
       ]
     },
     {
-      "t": "anvan w aplike",
-      "of": "1130444e",
-      "at": [
-        "carmel-christian:guide.bands[0].steps[0].tag",
-        "carmel-christian:guide.bands[1].steps[0].tag",
-        "carmel-christian:guide.bands[2].steps[0].tag",
-        "hickory-grove-christian:guide.bands[0].steps[1].tag"
-      ]
-    },
-    {
       "t": "Gen vizit pou klas K–12 sou kanpis la **pandan tout semèn nan**, epi ou rezève youn sou sit entènèt lekòl la. De jounen pòt ouvè sik sa a te fèt **16 oktòb 2026 a 9:30 a.m.** ak **17 novanm 2026 a 6:30 p.m.**, nan Student Center Auditorium.",
       "of": "ec5f56c1",
       "at": [
@@ -6336,17 +7172,6 @@
         "carmel-christian:guide.bands[0].checklistRows[0].detail",
         "carmel-christian:guide.bands[1].checklistRows[0].detail",
         "carmel-christian:guide.bands[2].checklistRows[0].detail"
-      ]
-    },
-    {
-      "t": "Anvan w aplike",
-      "of": "4537836e",
-      "at": [
-        "carmel-christian:guide.bands[0].checklistRows[0].due",
-        "carmel-christian:guide.bands[0].checklistRows[1].due",
-        "carmel-christian:guide.bands[1].checklistRows[0].due",
-        "carmel-christian:guide.bands[2].checklistRows[0].due",
-        "hickory-grove-christian:guide.bands[0].checklistRows[1].due"
       ]
     },
     {
@@ -6831,13 +7656,6 @@
       "of": "2e2e8f84",
       "at": [
         "carmel-christian:guide.aid.text"
-      ]
-    },
-    {
-      "t": "Dat limit aplikasyon",
-      "of": "25e476d3",
-      "at": [
-        "carmel-christian:guide.comparison.rows[0].label"
       ]
     },
     {
@@ -9461,13 +10279,6 @@
       ]
     },
     {
-      "t": "Biwo admisyon an",
-      "of": "633dde83",
-      "at": [
-        "trinity-episcopal:guide.contacts.title"
-      ]
-    },
-    {
       "t": "750 East 9th Street, Charlotte, NC 28202 · admisyon 980-207-5898 · admissions@tescharlotte.org",
       "of": "f350efff",
       "at": [
@@ -9535,13 +10346,6 @@
       "of": "69b31737",
       "at": [
         "trinity-episcopal:guide.checklist.aidPanel.items[3]"
-      ]
-    },
-    {
-      "t": "Kesyon — biwo admisyon",
-      "of": "aa6a3b71",
-      "at": [
-        "trinity-episcopal:guide.checklist.contactPanel.kicker"
       ]
     },
     {
