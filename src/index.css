@@ -79,6 +79,14 @@
   --accent-700: #416180;
   --accent-800: #2c455d;
   --accent-900: #1d2d3d;
+  /* NEW flags (plan newflags) use these three aliases, never the ramp directly.
+     A custom property's var() resolves where it is declared and descendants
+     inherit the resolved value, so `.ls-section`'s local re-point of
+     --accent-700 / --accent-900 to the school color cannot reach them: a flag
+     stays site blue inside Learning Support, Faith and School at a Glance. */
+  --nf-fill: var(--accent-800);
+  --nf-line: var(--accent-700);
+  --nf-on-fill: #fff;
   /* Sports depth chips (V / JV / MS): three filled hues at equal weight, so no
      level reads as unavailable. Claude Design `Depth Chips Redesign.dc.html`, 2c. */
   --depth-v-bg: #2c455d;
@@ -132,6 +140,7 @@
     --accent-700: #b9cee2;
     --accent-800: #c9d9e9;
     --accent-900: #dce7f2;
+    --nf-on-fill: #161819;
     --depth-v-bg: #9fbbd7;
     --depth-v-fg: #161819;
     --depth-jv-bg: #7cc2b8;
@@ -159,6 +168,7 @@
   --accent-700: #b9cee2;
   --accent-800: #c9d9e9;
   --accent-900: #dce7f2;
+  --nf-on-fill: #161819;
   --depth-v-bg: #9fbbd7;
   --depth-v-fg: #161819;
   --depth-jv-bg: #7cc2b8;
@@ -681,6 +691,7 @@ main { flex: 1; }
   grid-template-columns: repeat(3, 1fr);
 }
 .topic-cell {
+  position: relative;
   display: flex;
   flex-direction: column;
   gap: 6px;
@@ -735,6 +746,65 @@ main { flex: 1; }
 .school-card-body { display: flex; flex-direction: column; gap: 2px; min-width: 0; }
 .school-card-name { font-family: var(--heading); font-weight: 600; font-size: 20px; line-height: 1.15; }
 .school-card-meta { color: var(--muted); font-size: 12.5px; }
+
+/* --------------------------------------- New-content flags (plan newflags) */
+/* From the design page "New Research Area Flag Options". Boxes get a NEW tab
+   on their top edge (.nf-tab); rows in the side contents list get a small
+   filled tag after the title (.nf-tag). Site blue through the --nf-* aliases
+   only. Logical properties, so fa/ar mirror the tab to the right edge. The
+   flags render client-side only (src/lib/newContent.ts), so they are absolute
+   and never move anything. */
+.nf-tab {
+  position: absolute;
+  top: -8px;
+  inset-inline-start: 8px;
+  font-family: var(--heading);
+  font-weight: 600;
+  font-size: 9.5px;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  line-height: 1;
+  padding: 2px 5px;
+  background: var(--nf-fill);
+  color: var(--nf-on-fill);
+  white-space: nowrap;
+}
+.nf-tab.nf-tab-card { top: -9px; inset-inline-start: 19px; font-size: 11px; padding: 3px 7px; }
+/* Compare cells share hairlines and have no border of their own, so the tab
+   hangs down from the cell's top line, lined up with the cell's padding. */
+.nf-tab.nf-tab-cell { top: 0; inset-inline-start: clamp(16px, 2.5vw, 22px); font-size: 11px; padding: 3px 7px; }
+.nf-tag {
+  font-family: var(--heading);
+  font-weight: 600;
+  font-size: 10.5px;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  line-height: 1.35;
+  padding: 1px 5px;
+  background: var(--nf-fill);
+  color: var(--nf-on-fill);
+  flex: none;
+  white-space: nowrap;
+}
+.dossier-nav .nf-tag { margin-inline-start: auto; }
+.chip.nf-tabbed { position: relative; }
+/* Active wins: "you are here" keeps the school color; the blue tab stays. */
+.chip.nf-tabbed:not(.is-active) { border-color: var(--nf-line); color: var(--text); }
+.note-card.nf-tabbed,
+.school-card.nf-tabbed,
+.school-card.nf-tabbed:hover { border-color: var(--nf-line); }
+.topic-cell.nf-tabbed { outline: 1px solid var(--nf-line); outline-offset: -1px; }
+.topic-cell.nf-tabbed:focus-visible { outline: 2px solid var(--accent); outline-offset: -2px; }
+/* A printed dossier is a reference copy: no NEW. */
+@media print {
+  .nf-tab,
+  .nf-tag { display: none; }
+  .chip.nf-tabbed:not(.is-active),
+  .note-card.nf-tabbed,
+  .school-card.nf-tabbed { border-color: var(--border); }
+  .chip.nf-tabbed:not(.is-active) { color: var(--muted); }
+  .topic-cell.nf-tabbed { outline: none; }
+}
 
 /* --------------------------------------------- school detail ("dossier") */
 
@@ -824,8 +894,14 @@ main { flex: 1; }
    The margin here is 12px, not 2px. Re-measure with
    `npm run check:vitals -- --route /school/charlotte-catholic/ --runs 5` if the
    chip labels, the body face, or the header's width budget change — a longer
-   translated label can reopen it. See .claude/plans/ccwrap.md. */
-.school-header-topics { display: flex; flex-wrap: wrap; gap: 6px; }
+   translated label can reopen it. See .claude/plans/ccwrap.md.
+
+   The 9px ROW gap and the 7px top padding are for the NEW tab (plan newflags):
+   it stands 7px above its chip, so a second-row tab needs 9px to clear the chip
+   above, and the padding is constant (not only when a chip is flagged) because
+   the flag paints client-side and a conditional pad would shift the page. The
+   6px COLUMN gap above is unchanged. */
+.school-header-topics { display: flex; flex-wrap: wrap; gap: 9px 6px; padding-top: 7px; }
 
 .dossier-layout {
   display: grid;
@@ -6656,7 +6732,9 @@ a.cs-college-name:focus-visible {
 :root:is([lang='bn'], [lang='te'], [lang='fa'], [lang='hi'], [lang='ar']) .mark-gap,
 :root:is([lang='bn'], [lang='te'], [lang='fa'], [lang='hi'], [lang='ar']) .mark-span-na,
 :root:is([lang='bn'], [lang='te'], [lang='fa'], [lang='hi'], [lang='ar']) .lang-row-label,
-:root:is([lang='bn'], [lang='te'], [lang='fa'], [lang='hi'], [lang='ar']) .lang-soon {
+:root:is([lang='bn'], [lang='te'], [lang='fa'], [lang='hi'], [lang='ar']) .lang-soon,
+:root:is([lang='bn'], [lang='te'], [lang='fa'], [lang='hi'], [lang='ar']) .nf-tab,
+:root:is([lang='bn'], [lang='te'], [lang='fa'], [lang='hi'], [lang='ar']) .nf-tag {
   letter-spacing: 0;
 }
 

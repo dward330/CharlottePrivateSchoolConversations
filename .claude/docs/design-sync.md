@@ -430,6 +430,7 @@ it is not unbuilt work.
 | `Club Catalog Expand Options.dc.html` | decision record | 1a / 1b / 1c; app shipped 1b | leave |
 | `Podcast Deep Dive Options.dc.html` | decision record | 1a–1d; app shipped 1b with 1d's multi-episode wording | leave |
 | `Canvas.dc.html` | leave | 206-byte empty canvas | leave |
+| `New Research Area Flag Options.dc.html` | spec record | The four NEW flags (area chip + side tag, card, school card, Compare cell), light and dark; built 2026-12-19 (plan `newflags`) with the app's `--nf-*` aliases. Its flagged items are stand-ins: what is new comes from `src/data/newContent.ts`. Page captures run with every flag suppressed (`__cscHideNewFlags` in `design_capture.mjs`), so no captured file carries a NEW that expires; this file stays the flag's reference, and the shipped `.nf-*` rules reach the project through the `app-css` chunks (all four refreshed 2026-12-19, artifact version `1797682987-977d`, verified byte for byte) | leave |
 
 **Missing (no current file):** the Admissions section, Course Offerings (K–12), Summer
 Programs, the K–8 school page, Latest News, Welcome Video and the language picker (handoff

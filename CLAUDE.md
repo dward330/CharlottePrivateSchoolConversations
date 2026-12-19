@@ -1444,6 +1444,17 @@ Each was set after a real defect.
   and `theater` are both fine. The map and the kept names live in
   `scripts/plain_language.json`; the hook flags new British forms and
   `npm run check:spelling` fails the build on any.
+- **NEW flags expire on their own** (plan `newflags`, 2026-12-19). A NEW tab marks a new
+  research area (header chip and side contents list), a new card, a new school card on the
+  home page ("New school") and a new "What you can compare" cell. Every card of a new area
+  is flagged with it. One registry, `src/data/newContent.ts`, holds each entry with
+  `addedOn`, the UTC date of the merge on `main`; each flag shows for `NEW_FLAG_DAYS = 30`
+  (`src/lib/newContent.ts`) and is gone from 00:00 UTC on day 31, decided in the browser
+  with no redeploy. The prerender and the design capture set `__cscHideNewFlags`, so no
+  static page or design file carries one. **When a plan adds a school, an area for a
+  school, a card to an area the school already has, or a Compare cell, it adds the entry
+  in the same PR.** `npm run check:newcontent` (in the build) validates entries and
+  suggests missing ones; `npm run audit:newcontent` checks day 1 / day 31 in a browser.
 
 ## Plain-language standard (required)
 

@@ -1429,6 +1429,38 @@ for (const s of STANDALONE) {
   w()
 }
 
+// New-content flags (plan `newflags`): the NEW tabs on school pages and the home
+// page. Lists every registry entry with no live/expired status, so this doc
+// stays deterministic; `npm run check:newcontent` reports which are live.
+{
+  const { NEW_CONTENT } = await import('../src/data/newContent.ts')
+  const { NEW_FLAG_DAYS } = await import('../src/lib/newContent.ts')
+  w('### New-content flags')
+  w()
+  w('`src/data/newContent.ts` · `NEW_CONTENT` · lookups in `src/lib/newContent.ts` · rendered by `src/components/NewFlag.tsx`')
+  w()
+  w('A NEW flag marks what was added recently in four places: a research area on a school')
+  w('page (a tab on its header chip and a tag in the side contents list), a card inside an')
+  w('area, a school card on the home page ("New school") and a cell in the home page\'s')
+  w('"What you can compare" grid. Every card of a new area is flagged with it (user,')
+  w(`2026-12-19). Each flag shows for ${NEW_FLAG_DAYS} days from its entry's \`addedOn\`, the UTC`)
+  w('date of the merge commit on `main` (day 1), and disappears in the visitor\'s browser')
+  w('from 00:00 UTC on day 31 with no redeploy. The pre-render and the design capture')
+  w('suppress every flag, so no static page or design file carries one.')
+  w()
+  w(`Entries today: ${NEW_CONTENT.length}. \`npm run check:newcontent\` (in the build) fails on a bad`)
+  w('date, an unknown school, an area the school does not hold, a card key that is not')
+  w('that area\'s, a Compare cell that does not exist, or a duplicate; it lists expired')
+  w('entries as safe to delete and suggests entries for additions that have none.')
+  w()
+  w('| Kind | School | Area | Card | addedOn |')
+  w('|---|---|---|---|---|')
+  for (const e of NEW_CONTENT) {
+    w(`| ${e.kind}${e.show === false ? ' (not shown)' : ''} | ${e.school ? '`' + e.school + '`' : '—'} | ${e.area ? '`' + e.area + '`' : '—'} | ${e.card ? '`' + e.card + '`' : '—'} | ${e.addedOn} |`)
+  }
+  w()
+}
+
 // ---- 6. how to extend
 w('## 6. Adding to the schema')
 w()
@@ -1446,6 +1478,7 @@ w('| A **Compare row** | `VALUE_METRICS` in `src/data/metricValues.ts` | **yes**
 w('| A **structured card** | the topic\'s root type + `*_CARDS` registry | **yes** — new card |')
 w('| A **school\'s structured data** | `src/data/<dir>/<slug>.ts` | no — backfilling an existing card |')
 w('| A school\'s **review links** (Read Reviews) | `REVIEW_LINKS`, `REVIEW_AUDIENCE` (and `SCHOOL_MAPS`) in `src/data/reviewSites.ts`, plus `source-material/read-reviews/<school>/` recording each link and its reviewer roles, checked by name and city (Niche and SchoolDigger in a browser, GreatSchools by fetch) | no — every new school needs them; `npm run check:reviewlinks` |')
+w('| A **school**, a **research area for a school**, a **card** in an area the school already has, or a **Compare cell** — its NEW flag | a `NEW_CONTENT` entry in `src/data/newContent.ts` dated the UTC date of the merge (cards of a new area need none: they are flagged with it) | no — `npm run check:newcontent` suggests missing entries on every build |')
 w('| A school\'s **acceptance list** (College Support) | `outcomes.colleges` (name + cats only); ranks resolve from the master `src/data/collegeRankings.ts` | no — but every ranked college needs a row in the master (see §3, `npm run check:ranks`) |')
 w()
 w('After any of these, run `npm run schema` to refresh this doc (and `npm run check:metrics`,')

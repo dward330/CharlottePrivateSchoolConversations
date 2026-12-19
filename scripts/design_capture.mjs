@@ -306,6 +306,9 @@ async function newPage(browser, { width = 1280, theme = 'light' } = {}) {
   // Never log page-views from a capture.
   await ctx.route(/cloudflareinsights\.com/, (r) => r.abort())
   await ctx.addInitScript((t) => { try { localStorage.setItem('cs-theme', t) } catch {} }, theme)
+  // NEW flags (plan newflags) expire after 30 days; a design file must never
+  // freeze one. "New Research Area Flag Options" is the flag's reference page.
+  await ctx.addInitScript(() => { window.__cscHideNewFlags = true })
   return { ctx, page: await ctx.newPage() }
 }
 

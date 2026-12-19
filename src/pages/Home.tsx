@@ -13,6 +13,8 @@ import {
   compareDefaultSlugsFor,
 } from '../lib/manifest.ts'
 import { SchoolBadge } from '../components/SchoolBadge.tsx'
+import { NewFlag } from '../components/NewFlag.tsx'
+import { isCompareNew, isSchoolNew } from '../lib/newContent.ts'
 import { TopicGlyph } from '../components/TopicGlyph.tsx'
 import { toSchool, toCompare, useNavigate } from '../lib/router.ts'
 import { COMPARE_DEFAULT_TOPIC, COMPARE_DEFAULT_SCHOOLS } from '../lib/metrics.ts'
@@ -108,7 +110,7 @@ export function Home() {
             return (
               <a
                 key={s.slug}
-                className="school-card"
+                className={isSchoolNew(s.slug) ? 'school-card nf-tabbed' : 'school-card'}
                 href={toSchool(s.slug)}
                 onClick={(e) => {
                   e.preventDefault()
@@ -116,6 +118,7 @@ export function Home() {
                 }}
                 style={{ ['--brand' as string]: brandOf(s.slug).color }}
               >
+                {isSchoolNew(s.slug) && <NewFlag variant="card" school />}
                 <div className="school-card-head">
                   <SchoolBadge slug={s.slug} name={s.name} size={44} />
                   <div className="school-card-body">
@@ -147,13 +150,14 @@ export function Home() {
           {homeTopics.map((topic) => (
             <a
               key={topic.slug}
-              className="topic-cell"
+              className={isCompareNew(topic.slug) ? 'topic-cell nf-tabbed' : 'topic-cell'}
               href={toCompare(topic.slug, cellSlugs(topic.slug))}
               onClick={(e) => {
                 e.preventDefault()
                 navigate(toCompare(topic.slug, cellSlugs(topic.slug)))
               }}
             >
+              {isCompareNew(topic.slug) && <NewFlag variant="cell" />}
               <span className="topic-cell-icon"><TopicGlyph slug={topic.slug} size={20} /></span>
               <span className="topic-name">{topicLabel(t, topic.slug, topic.name)}</span>
               <span className="topic-cta">{t('home.compareAll')}</span>
