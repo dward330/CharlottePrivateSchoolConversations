@@ -1,7 +1,7 @@
 ---
 name: cannonadmissions
 title: Add the Admissions research area for Cannon School (JrK/K · 1–12)
-status: in-progress
+status: english-done
 phases: 2
 created: 2026-12-19
 branch: feat/cannonadmissions
@@ -538,3 +538,50 @@ script.
   the exact date and the order against the admission decision still stated as unpublished,
   and the NOT PUBLISHED box reads "no exact release date". This goes past the plan's *Out of
   scope* line on the card, at the user's call.
+
+### Adversarial review 2026-12-19
+
+Four passes, each by a fresh agent on `.claude/skills/implement/review.md`. Reviewed commit
+`8cb6e04d` (pass 1), then each pass's fix diff.
+
+| Pass | Found | Confirmed | Rejected | Fixed | Declined |
+|---|---|---|---|---|---|
+| 1 (whole branch) | 7 | 7 | 0 | 7 | 0 |
+| 2 (`8cb6e04d..3bc00ca5`) | 2 | 2 | 0 | 2 | 0 |
+| 3 (`3bc00ca5..ef2ba8f3`) | 2 | 2 | 0 | 2 | 0 |
+| 4 (`ef2ba8f3..95c3eaf4`) | 0 | 0 | 0 | 0 | 0 |
+
+Pass 1:
+- #1 (R1) should-fix, fixed: the checklist left out the Student Questionnaire and put the
+  student interview on it (Cannon lists the interview as a decision criterion). Step 3 now
+  names the questionnaire, a checklist row was added in both bands, and step 6, its row and
+  the spineNote treat the interview as a decision factor.
+- #2 (R2) should-fix, fixed (user's call, past the plan's scope): the aid card's "Not
+  published" timing row became `March`, first-round aid offers; the NOT PUBLISHED box now
+  says "no exact release date".
+- #3 (R3) should-fix, fixed: the aid card's `meta` line and `fa-engine` source line carry the
+  19 Dec 2026 re-read.
+- #4 (R4) minor, fixed as suggested: Learning Support's Entrance testing `IH` / `Included`
+  recorded above and handed to a separate Learning Support task; no data changed.
+- #5 (R5) minor, fixed: `data_dependents.json` lists the aid card's aid dates under Admissions.
+- #6 (R6) minor, fixed: the `/admissions-refresh` mode example now names Davidson Day. A
+  one-word example swap, not a material skill change, so SKILLS.md and the Skills Guide are
+  unchanged.
+- #7 (R7) minor, fixed: the step-8 negative test recorded above.
+
+Pass 2:
+- #1 (R1) minor, fixed: these notes, Phase 2 step 3 and Files touched gave 14 stale entries
+  and one aid-card row; now 17 and the aid-card units.
+- #2 (R2) minor, fixed: the card's footer sources line adds "Financial Aid re-read 19 Dec
+  2026" and the Admission Timeline (19 Dec 2026).
+
+Pass 3:
+- #1 (R1) minor, fixed: the Phase 2 browser spot-check names every changed aid-card unit.
+- #2 (R2) minor, fixed: `March` is a new unit, not a reworded one; the five reworded units are
+  `meta`, row 1 `when` and `detail`, row 3 `detail` and the NOT PUBLISHED box.
+
+Pass 4: no findings. Its reviewer noted that `March` (hash `c0846390`) already has a
+translation in all nine locales in the `the-arts` overlays; Phase 2 can reuse it so the month
+reads the same across topics.
+
+Fixed, not re-reviewed: none. Open: none.
