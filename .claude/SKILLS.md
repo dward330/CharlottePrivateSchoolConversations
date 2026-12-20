@@ -879,7 +879,7 @@ Cup for <school>", "add the next school to the Cup card".
 transcribe its full priced camp slate from its own live pages and brochure, check its summer
 fits the builder's shape, and hand a GO to `/plan`.**
 
-`.claude/skills/summer-schedule-builder/SKILL.md` · added 2026-12-20
+`.claude/skills/summer-schedule-builder/SKILL.md` · added 2026-12-20 · updated 2026-12-20
 
 The card (plan `schedulebuilder`, PR #606, Providence Day first) lets a parent set a rising
 grade, pick real camps session by session, and see the plan by week and by month with a
@@ -895,7 +895,7 @@ builder for <school>", "which schools could get the schedule builder".
 | Step | What it does |
 |---|---|
 | **1** | Asks which school; surveys every summer module by script; stops on a school not in the app, without a Catalog and Cost Planner, or that already has the builder. |
-| **2** | Reads the summer site, session pages, rates, lunch and terms pages, and (after asking) the current brochure and camp planner PDFs, in Claude in Chrome. |
+| **2** | Reads the summer site, session pages, rates, lunch and terms pages, and (after asking) the brochure and camp planner PDFs, in Claude in Chrome. Builds on the coming summer if it is posted, else on the newest season the school has published, up to two summers old (user, 2026-12-20). |
 | **3** | Transcribes **every** priced row: sessions with the block per session, rising grades, price, (G)/(B), NEW, audition, multi-week runs; cross-checks each against the live session pages. |
 | **4** | Checks the shape: week-long sessions, one price per row, rising grades, weekly Before/After/combined care, the lunch rule, one registration fee, one camp-day frame. |
 | **5** | Reports **GO / NO-GO** with counts: GO needs every priced row complete, every session's camp days, the five rates, and no shape gap. |
@@ -910,6 +910,12 @@ builder for <school>", "which schools could get the schedule builder".
 > **⚠️ Brochure traps.** Session marks may be glyphs or text, placed by x-coordinate and
 > verified on a rendered page; multi-week camps hide in merged cells; NEW may be colour only;
 > names can lose commas; a short week can drop a Monday, so sessions carry explicit dates.
+
+> **📅 Which season.** The coming summer if its brochure is posted, and then the whole
+> summer area moves to it. If not, the newest published season, no more than two summers
+> before the current one (with 2027 current, 2026 or 2025; never 2024). A builder on a past
+> season names it in its subhead and a `stale` flag, and the Catalog and Cost Planner sit on
+> the same season.
 
 > **🔒 Live page beats PDF unless the user says otherwise.** Providence Day's brochure-first
 > exception was the user's call for that school only.

@@ -4,7 +4,8 @@ description: >
   Add the Summer Programs area's third card, The Summer Schedule Builder, to another school.
   Asks which school if not given and refuses a school that is not in the app, has no Summer
   Programs Catalog and Cost Planner, or already has the builder. Reads the school's own LIVE
-  summer pages and its current camp brochure in Claude in Chrome, checks that the school's
+  summer pages and its camp brochure in Claude in Chrome (the coming summer's, or the newest
+  season the school has published if that is no more than two years old), checks that the school's
   summer fits the builder's shape (week-long sessions, one price per camp row, rising grades,
   weekly Before/After Care, a lunch rule, one registration fee), scores how much of the full
   priced catalog it could fill with the builder fields (sessions, hours, grades, price), and
@@ -51,10 +52,20 @@ the reasoning behind every rule below, and its Phase 2 notes hold the translatio
   `source-material/summer-programs/<slug>/` and a `/plan` handoff. It edits no component,
   engine, check, locale or overlay.
 - **Only the school's own pages and documents are evidence**: its summer site, its session or
-  camp pages, its current brochure and camp planner PDFs. A third-party camp listing is not.
-- **Only the current season counts.** If next summer's brochure is posted, build on it and
-  refresh the whole summer area to it (Providence Day moved 2026 → 2027 in Part A of the
-  plan). A past season's brochure is a lead, never the build.
+  camp pages, its brochures and camp planner PDFs. A third-party camp listing is not.
+- **Build on the coming summer if it is posted, else on the newest season, up to two years
+  old** (user, 2026-12-20). The current season is the coming summer: in December 2026 that
+  is 2027. If its brochure is posted, build on it and refresh the whole summer area to it
+  (Providence Day moved 2026 → 2027 in Part A of the plan). If it is not posted yet, build on
+  the newest season the school has published, as long as it is **no more than two summers
+  before the current one**: with 2027 current, 2026 or 2025 qualifies and 2024 does not. An
+  older season is a lead, never the build. A season the school has since taken down still
+  counts through the record already in `source-material/`, which was read from the school's
+  own pages at the time; the new record says so.
+- **A builder on a past season says so, everywhere a parent reads it.** The subhead and a
+  `stale` flag name the season and say the school has not posted the next one. The Catalog
+  and the Cost Planner are on the same season, so the three cards agree. When the new
+  season's brochure is posted, a re-run of this skill is a refresh to it (step 1).
 - **Ask before downloading a PDF**, naming the file, its URL and its size. The permission is
   per session. Read every downloaded file yourself before relying on it. PDFs stay gitignored
   beside the record, named `<School> - Summer Programs - <Year> Camp Brochure.pdf` so the
@@ -103,7 +114,8 @@ Read, and record every URL:
 
 1. the summer home, dates & rates, parent info, dining/lunch and terms pages;
 2. every session or week page (camp, block, grades, sometimes price);
-3. the current brochure and camp planner PDFs (ask first, step above).
+3. the brochure and camp planner PDFs for the season the build uses (ask first, step above).
+   Check first whether the coming summer's is posted; record where you looked if it is not.
 
 From them, establish:
 
@@ -184,6 +196,8 @@ Print, with counts beside every percentage:
 
 - **Catalog coverage**: priced rows transcribed / brochure rows; rows with sessions, block
   hours and parseable grades. Every one of the four is needed per row.
+- **Season used**: its year, and whether it is the coming summer or the newest published
+  season (with where you looked for the coming one). More than two summers old is a NO-GO.
 - **Season**: sessions with explicit camp days / sessions.
 - **Rates**: which of Before, After, Complete, lunch and registration are published.
 - **Shape**: each step-4 row, fits or gap.
@@ -226,7 +240,8 @@ is **two-phase** (new English prose). Its Phase 1 scope:
 4. **`scheduleBuilder`**: season with every camp day, rates, hours, `compactPrefixes`, aside
    (registration open date, online close, payment terms, only as published), three fee notes
    (camp prices; care, including the short-week rule; lunch, the school's own rule), flags
-   (a `gap` flag for a discount the school does not publish), sources.
+   (a `gap` flag for a discount the school does not publish, and on a past season a `stale`
+   flag naming it), sources.
 5. **Compare cells** for the school: `summer-weeks`, `summer-camps` (priced rows, with the
    comment saying rows vs distinct names), `summer-ages`, `summer-care-span` in
    `src/data/metricValues.ts`, from the record.
@@ -275,6 +290,7 @@ Its Phase 2 scope, which carries what Providence Day's Phase 2 learned:
 
 ## Deliberately cannot
 
-Edit app code, use a third-party camp listing, build on a past season, ship a builder for a
+Edit app code, use a third-party camp listing, build on a season more than two summers before
+the current one (or on a past season when the coming one is posted), ship a builder for a
 partly priced catalog, invent a rate or a lunch rule the school does not publish, decide a
 live-page-vs-brochure disagreement on its own, name a student, or deploy.
