@@ -550,7 +550,8 @@ school's data sets it in this plan, so there is still nothing to splice.
 - Noticed, not changed: `compat.json` → `pages` lists the *archived* pre-schedulebuilder
   mock under the title "Summer Schedule Builder Card", and not the live capture
   `Summer Schedule Builder Card.dc.html` (a #606 slip). Out of this plan's scope; raised
-  with the user.
+  with the user, who asked for it after the merge: the live card was added to the page list on
+  2026-12-20 (artifact version `1797774948-24c1`, verified), the archive entry kept.
 
 ### Build 2026-12-20 (Phase 1, steps 3–14)
 
