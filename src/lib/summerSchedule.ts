@@ -17,6 +17,14 @@
 // family or per camper (the card's wording only; one camper is planned either
 // way). Providence Day's rules are one setting of each. A school that differs in
 // some other way still needs an engine change, never bent data.
+//
+// Four more are data since plan charlottechristianschedulebuilder: what grade -1
+// is called (`preKLabel`, the card's wording only), whether the school publishes
+// a combined care rate (`rates.completeCare`; absent = Before + After are added),
+// the 'bridgeCare' lunch rule (no lunch sold; a morning + an afternoon camp gets
+// the lunch hour free, lunch packed, noted as `bridgeCare`), and a registration
+// fee that rises after a date (`registrationRise`, the card's wording only: the
+// totals count the base fee).
 
 import type {
   BuilderHours,
@@ -112,6 +120,7 @@ export type Issue =
   | { kind: 'completeCare'; saving: number }
   | { kind: 'lunchAlreadyIncluded'; price: number }
   | { kind: 'twoHalfDays' }
+  | { kind: 'bridgeCare' }
   | { kind: 'shortWeek'; offDates: string[]; days: number }
   | { kind: 'audition'; id: number }
   | { kind: 'girlsOnly'; id: number }
@@ -128,6 +137,8 @@ export type Week = {
   /** `lunch` is the chosen option's id, or null. */
   care: { before: boolean; after: boolean; lunch: string | null }
   lunchIncluded: boolean
+  /** Under the 'bridgeCare' rule: a morning and an afternoon camp, so the lunch hour is free supervision. */
+  bridgeCare: boolean
   tuition: number
   careCost: number
   lunchCost: number
@@ -330,6 +341,7 @@ export function week(plan: Plan, ctx: BuilderContext, session: number): Week {
   const am = es.some((e) => e.end <= hours.lunchStart)
   const pm = es.some((e) => e.start >= hours.lunchEnd)
   const halves = ctx.lunch.included === 'fullDayOrHalves'
+  const bridgeCare = has && ctx.lunch.included === 'bridgeCare' && am && pm
   const lunchIncluded = has && (es.some((e) => e.camp.lunchIncluded) || (halves && (coversLunch || (am && pm))))
   const before = has && !!wc.before
   const after = has && !!wc.after
@@ -341,16 +353,18 @@ export function week(plan: Plan, ctx: BuilderContext, session: number): Week {
   if (after && last > hours.campEnd) notes.push({ kind: 'afterOverlap', last })
 
   let careCost = 0
-  if (before && after) {
+  if (before && after && typeof rates.completeCare === 'number') {
     careCost = rates.completeCare
     notes.push({ kind: 'completeCare', saving: rates.beforeCare + rates.afterCare - rates.completeCare })
-  } else if (before) careCost = rates.beforeCare
+  } else if (before && after) careCost = rates.beforeCare + rates.afterCare
+  else if (before) careCost = rates.beforeCare
   else if (after) careCost = rates.afterCare
 
   let lunchCost = 0
   if (option && lunchIncluded) notes.push({ kind: 'lunchAlreadyIncluded', price: option.price })
   else if (option) lunchCost = option.price
   if (halves && !option && am && pm && !coversLunch) notes.push({ kind: 'twoHalfDays' })
+  if (bridgeCare) notes.push({ kind: 'bridgeCare' })
 
   const off = offDates(ses)
   if (has && off.length) notes.push({ kind: 'shortWeek', offDates: off, days: ses.dates.length })
@@ -372,6 +386,7 @@ export function week(plan: Plan, ctx: BuilderContext, session: number): Week {
     has,
     care: { before, after, lunch: option ? option.id : null },
     lunchIncluded,
+    bridgeCare,
     tuition,
     careCost,
     lunchCost,

@@ -44,8 +44,14 @@ import {
   AGE_RATES,
   AGE_AS_OF,
   AGE_PROGRAM,
+  JK_PROGRAM,
+  JK_CAMPS,
+  JK_RATES,
+  JK_LUNCH,
+  JK_HOURS,
 } from './fixtures/summer_schedule_fixture.mjs'
 import { providenceDay } from '../src/data/summer/providence-day.ts'
+import { cannon } from '../src/data/summer/cannon.ts'
 
 const ctx = { camps: builderCamps(CATALOG), season: SEASON, rates: RATES, lunch: LUNCH, hours: HOURS }
 const kinds = (issues) => issues.map((i) => i.kind)
@@ -392,21 +398,22 @@ const CHECK = new URL('./check_summer_builder.mjs', import.meta.url).pathname
 const FIXTURE = new URL('./fixtures/summer_schedule_fixture.mjs', import.meta.url).pathname
 const runCheck = (dir) => spawnSync(process.execPath, [CHECK, '--dir', dir], { encoding: 'utf8' })
 
-/** A temp folder holding one module: the age program, cloned, then changed by `mutate` (JS source). */
-function corrupted(mutate) {
+/** A temp folder holding one module: a fixture program (the age one by default), cloned, then changed by `mutate` (JS source). */
+function corrupted(mutate, program = 'AGE_PROGRAM') {
   const dir = mkdtempSync(join(tmpdir(), 'sbcheck-'))
   writeFileSync(
     join(dir, 'bad.ts'),
-    `import { AGE_PROGRAM } from ${JSON.stringify(FIXTURE)}\nconst p = structuredClone(AGE_PROGRAM)\n${mutate}\nexport const bad = p\n`,
+    `import { ${program} } from ${JSON.stringify(FIXTURE)}\nconst p = structuredClone(${program})\n${mutate}\nexport const bad = p\n`,
   )
   return dir
 }
 
-test('check a. the clean age fixture module passes', () => {
+test('check a. the clean fixture modules pass (the age school and the JK bridge-care school)', () => {
   const r = runCheck(new URL('./fixtures/summer_builder_check', import.meta.url).pathname)
   assert.equal(r.status, 0, r.stdout + r.stderr)
-  assert.match(r.stdout, /1 school\(s\) with a Schedule Builder, 10 camp rows, all consistent/)
+  assert.match(r.stdout, /2 school\(s\) with a Schedule Builder, 15 camp rows, all consistent/)
   assert.equal(AGE_PROGRAM.scheduleBuilder.basis, 'age')
+  assert.equal(JK_PROGRAM.scheduleBuilder.preKLabel, 'JK')
 })
 
 test('check c. registrationPer: \'unstated\' passes (the school does not say who pays; plan cannonschedulebuilder)', () => {
@@ -445,3 +452,112 @@ for (const [name, mutate, message] of [
     assert.match(r.stdout, /check:summerbuilder — 1 failure\(s\)/)
   })
 }
+
+/* ---- plan charlottechristianschedulebuilder: JK, no combined rate, bridge care, a rising fee ---- */
+
+const jctx = { camps: builderCamps(JK_PROGRAM.catalog), season: JK_PROGRAM.scheduleBuilder.season, rates: JK_RATES, lunch: JK_LUNCH, hours: JK_HOURS }
+
+test('ccs a. no combined rate: both care blocks cost Before + After, with no Complete Care note', () => {
+  const w = week(plan({ 1: [{ id: 0, start: 9 }, { id: 1, start: 13 }] }, { 1: { before: true, after: true } }), jctx, 1)
+  assert.equal(w.careCost, 100)
+  assert.equal(w.total, 500)
+  assert.ok(!kinds(w.notes).includes('completeCare'))
+  assert.equal(week(plan({ 1: [{ id: 0, start: 9 }, { id: 1, start: 13 }] }, { 1: { before: true } }), jctx, 1).careCost, 50)
+})
+
+test('ccs b. bridge care: a morning + an afternoon camp is bridgeCare with a note and $0 lunch; a lone morning has neither', () => {
+  const both = week(plan({ 1: [{ id: 0, start: 9 }, { id: 1, start: 13 }] }), jctx, 1)
+  assert.equal(both.bridgeCare, true)
+  assert.equal(both.lunchIncluded, false)
+  assert.equal(both.lunchCost, 0)
+  assert.deepEqual(kinds(both.notes), ['bridgeCare'])
+  const lone = week(plan({ 1: [{ id: 0, start: 9 }] }), jctx, 1)
+  assert.equal(lone.bridgeCare, false)
+  assert.ok(!kinds(lone.notes).includes('bridgeCare'))
+  assert.ok(!kinds(lone.notes).includes('twoHalfDays'))
+  assert.equal(week(plan({}), jctx, 1).bridgeCare, false)
+  // A lone morning with After Care is still the existing gap conflict.
+  assert.deepEqual(kinds(week(plan({ 1: [{ id: 0, start: 9 }] }, { 1: { after: true } }), jctx, 1).conflicts), ['afterGap'])
+})
+
+test('ccs c. single-sex from the grade label: the engine notes girls-only and boys-only rows', () => {
+  assert.deepEqual(kinds(week(plan({ 2: [{ id: 3, start: 13 }] }), jctx, 2).notes), ['girlsOnly'])
+  assert.deepEqual(kinds(week(plan({ 3: [{ id: 2, start: 9 }] }), jctx, 3).notes), ['boysOnly'])
+})
+
+test('ccs d. summary counts the base registration fee once; the rise is wording only', () => {
+  const s = summary(plan({ 1: [{ id: 0, start: 9 }], 2: [{ id: 0, start: 9 }] }), jctx)
+  assert.equal(s.registration, 35)
+  assert.equal(s.total, 435)
+})
+
+test('ccs e. JK: a JK school passes with JK labels; a TK school printing JK fails', () => {
+  const dir = corrupted("p.scheduleBuilder.preKLabel = 'TK'", 'JK_PROGRAM')
+  const r = runCheck(dir)
+  rmSync(dir, { recursive: true })
+  assert.equal(r.status, 1, r.stdout)
+  assert.match(r.stdout, /camp 0 "Slime Lab": gradeLabel "JK-6" does not parse/)
+  const dir2 = corrupted("p.scheduleBuilder.preKLabel = 'JK'; p.catalog.camps[2].gradeLabel = 'TK-6 boys'; p.catalog.camps[2].gradeMin = -1", 'JK_PROGRAM')
+  const r2 = runCheck(dir2)
+  rmSync(dir2, { recursive: true })
+  assert.match(r2.stdout, /gradeLabel "TK-6 boys" does not parse/)
+})
+
+for (const [name, mutate, message] of [
+  ['a boys label without boysOnly', 'delete p.catalog.camps[2].boysOnly', /camp 2 "Flag Football": boysOnly must be set exactly when the name carries \(B\) or the grade label ends in " boys"/],
+  ['a capital-G Girls label without girlsOnly', 'delete p.catalog.camps[3].girlsOnly', /camp 3 "Spa Day": girlsOnly must be set exactly when the name carries \(G\) or the grade label ends in " girls"/],
+  ['girlsOnly with no (G) and no girls label', 'p.catalog.camps[0].girlsOnly = true', /camp 0 "Slime Lab": girlsOnly must be set exactly/],
+  ['a rise not above the base fee', 'p.scheduleBuilder.registrationRise.amount = 35', /registrationRise.amount 35 is not above rates.registration 35/],
+  ['a rise date outside the season year', "p.scheduleBuilder.registrationRise.afterDate = '2026-05-18'", /registrationRise.afterDate 2026-05-18 is not in season.year 2027/],
+  ['a rise date on or after the first camp day', "p.scheduleBuilder.registrationRise.afterDate = '2027-06-07'", /registrationRise.afterDate 2027-06-07 is not before the first camp day, 2027-06-07/],
+  ['a rise date that is no real date', "p.scheduleBuilder.registrationRise.afterDate = '2027-02-30'", /registrationRise.afterDate "2027-02-30" is not a real YYYY-MM-DD date/],
+  ['a rise no fee note names', 'p.costPlanner.fees.pop()', /registrationRise.amount \$45 appears in none of the Cost Planner's fee notes/],
+  ['bridgeCare with a lunch option', "p.scheduleBuilder.lunch.options = [{ id: 'before', price: 50 }]", /lunch.options is not empty under 'bridgeCare'; that rule sells no lunch/],
+  ['a preKLabel that is neither TK nor JK', "p.scheduleBuilder.preKLabel = 'PK'", /preKLabel "PK" is neither 'TK' nor 'JK'/],
+]) {
+  test(`check fails (JK school): ${name}`, () => {
+    const dir = corrupted(mutate, 'JK_PROGRAM')
+    const r = runCheck(dir)
+    rmSync(dir, { recursive: true })
+    assert.equal(r.status, 1, r.stdout)
+    assert.match(r.stdout, message)
+  })
+}
+
+test("check fails: 'never' with no lunch option", () => {
+  const dir = corrupted('p.scheduleBuilder.lunch.options = []')
+  const r = runCheck(dir)
+  rmSync(dir, { recursive: true })
+  assert.equal(r.status, 1, r.stdout)
+  assert.match(r.stdout, /lunch.options is empty under 'never'; that rule sells at least one lunch/)
+  assert.match(r.stdout, /check:summerbuilder — 1 failure\(s\)/)
+})
+
+test('check: a set completeCare still needs its fee note; an absent one needs none', () => {
+  const dir = corrupted('p.scheduleBuilder.rates.completeCare = 95', 'JK_PROGRAM')
+  const r = runCheck(dir)
+  rmSync(dir, { recursive: true })
+  assert.match(r.stdout, /rates.completeCare \$95 appears in none of the Cost Planner's fee notes/)
+  assert.equal(JK_PROGRAM.scheduleBuilder.rates.completeCare, undefined)
+})
+
+test('ccs i. Cannon: every baseline plan gives byte-identical totals under the new engine', () => {
+  const base = JSON.parse(readFileSync(new URL('./fixtures/cannon_builder_baseline.json', import.meta.url), 'utf8'))
+  const sb = cannon.scheduleBuilder
+  const cctx = { camps: builderCamps(cannon.catalog, sb.basis), season: sb.season, rates: sb.rates, lunch: sb.lunch, hours: sb.hours, basis: sb.basis }
+  const names = Object.keys(base.plans)
+  assert.equal(names.length, 12)
+  for (const name of names) {
+    const { plan: p, totals } = base.plans[name]
+    const s = summary(p, cctx)
+    const got = {
+      tuition: s.tuition, care: s.care, lunch: s.lunch, registration: s.registration, total: s.total,
+      days: s.days, nWeeks: s.nWeeks, nCamps: s.nCamps, conflicts: s.conflicts, notes: s.notes, perDay: s.perDay,
+      weeks: s.weeks.filter((w) => w.has).map((w) => ({
+        session: w.session, tuition: w.tuition, careCost: w.careCost, lunchCost: w.lunchCost, total: w.total,
+        lunchIncluded: w.lunchIncluded, conflicts: w.conflicts.map((i) => i.kind), notes: w.notes.map((i) => i.kind),
+      })),
+    }
+    assert.equal(JSON.stringify(got), JSON.stringify(totals), name)
+  }
+})

@@ -18,6 +18,16 @@
 // builder head the column alike; `ageAsOf` must be a real date. Lunch options are
 // matched to the Cost Planner's add-ons by id, and their prices must be equal.
 //
+// Plan charlottechristianschedulebuilder added four school rules. Grade -1 is
+// printed "TK" or "JK" by `preKLabel` (default 'TK'), and a label may print only
+// its own school's word. A camp is single-sex by "(G)"/"(B)" in its name OR a
+// grade label ending in " girls"/" boys" (any case; the suffix is stripped before
+// the range parses, and labels and names stay as printed). `rates.completeCare`
+// is optional, and needs a fee note naming it only when set. The 'bridgeCare'
+// lunch rule has no options; the other two have at least one. A
+// `registrationRise` needs a real `afterDate` in the season's year before its
+// first camp day, an amount above the base fee, and a fee note naming that amount.
+//
 // It imports src/data/summer/<slug>.ts directly (types-only imports), never
 // summerPrograms.ts, whose import.meta.glob cannot run under plain Node.
 // `--dir <path>` points it at another folder (the tests' fixture modules).
@@ -71,10 +81,13 @@ function weekSessions(weeks) {
   }
   return out
 }
-const gnum = (g) => (g === 'TK' ? -1 : g === 'K' ? 0 : /^\d+$/.test(g) ? Number(g) : NaN)
-/** "TK-5", "TK, K", "12", "2–11" → [min, max]. */
-function gradeRange(label) {
-  const parts = String(label).split(/\s*[-–,]\s*/).filter(Boolean).map(gnum)
+/** Grade -1 counts only under the school's own word (`preKLabel`), so no label prints another school's. */
+const gnum = (g, preK = 'TK') => (g === preK ? -1 : g === 'K' ? 0 : /^\d+$/.test(g) ? Number(g) : NaN)
+/** A grade label's single-sex suffix: "JK-3 girls", "1-5 Girls", "K-6 boys". */
+const SEX_SUFFIX = /\s+(girls|boys)$/i
+/** "TK-5", "TK, K", "12", "2–11", "JK-3 girls" → [min, max]. */
+function gradeRange(label, preK = 'TK') {
+  const parts = String(label).replace(SEX_SUFFIX, '').split(/\s*[-–,]\s*/).filter(Boolean).map((g) => gnum(g, preK))
   if (!parts.length || parts.some(Number.isNaN)) return null
   return [Math.min(...parts), Math.max(...parts)]
 }
@@ -114,6 +127,8 @@ for (const file of readdirSync(DIR).filter((f) => /^[a-z0-9-]+\.ts$/.test(f))) {
       const real = ISO.test(sb.ageAsOf) && new Date(noon(sb.ageAsOf)).toISOString().slice(0, 10) === sb.ageAsOf
       if (!real) fail(slug, `ageAsOf "${sb.ageAsOf}" is not a real YYYY-MM-DD date`)
     }
+    const preK = sb.preKLabel ?? 'TK'
+    if (preK !== 'TK' && preK !== 'JK') fail(slug, `preKLabel "${sb.preKLabel}" is neither 'TK' nor 'JK'`)
     if (sb.registrationPer != null && !['family', 'camper', 'unstated'].includes(sb.registrationPer))
       fail(slug, `registrationPer "${sb.registrationPer}" is not 'family', 'camper' or 'unstated'`)
     if (!cat) fail(slug, 'has a scheduleBuilder but no catalog (hasScheduleBuilder would be false)')
@@ -152,7 +167,7 @@ for (const file of readdirSync(DIR).filter((f) => /^[a-z0-9-]+\.ts$/.test(f))) {
         if (c.price !== want) fail(slug, `${where}: price "${c.price}" but amount ${c.amount} prints "${want}"`)
       }
       if (basis === 'grade') {
-        const g = gradeRange(c.gradeLabel)
+        const g = gradeRange(c.gradeLabel, preK)
         if (!g) fail(slug, `${where}: gradeLabel "${c.gradeLabel}" does not parse`)
         else if (g[0] !== c.gradeMin || g[1] !== c.gradeMax)
           fail(slug, `${where}: gradeLabel "${c.gradeLabel}" is ${g[0]}–${g[1]}, but gradeMin/gradeMax are ${c.gradeMin}–${c.gradeMax}`)
@@ -192,10 +207,11 @@ for (const file of readdirSync(DIR).filter((f) => /^[a-z0-9-]+\.ts$/.test(f))) {
         if (want && c.dayLabel !== want) fail(slug, `${where}: dayLabel "${c.dayLabel}" but its sessions have ${[...lens].join('/')} camp days ("${want}")`)
       }
 
-      const hasG = /\(G\)/.test(c.name)
-      const hasB = /\(B\)/.test(c.name)
-      if (hasG !== !!c.girlsOnly) fail(slug, `${where}: girlsOnly must be set exactly when the name carries (G)`)
-      if (hasB !== !!c.boysOnly) fail(slug, `${where}: boysOnly must be set exactly when the name carries (B)`)
+      const sex = SEX_SUFFIX.exec(String(c.gradeLabel))?.[1]?.toLowerCase()
+      const hasG = /\(G\)/.test(c.name) || sex === 'girls'
+      const hasB = /\(B\)/.test(c.name) || sex === 'boys'
+      if (hasG !== !!c.girlsOnly) fail(slug, `${where}: girlsOnly must be set exactly when the name carries (G) or the grade label ends in " girls"`)
+      if (hasB !== !!c.boysOnly) fail(slug, `${where}: boysOnly must be set exactly when the name carries (B) or the grade label ends in " boys"`)
     }
 
     /* ---- the rates restate the Cost Planner ---- */
@@ -208,9 +224,13 @@ for (const file of readdirSync(DIR).filter((f) => /^[a-z0-9-]+\.ts$/.test(f))) {
       const lunch = sb.lunch
       if (!lunch) fail(slug, 'no scheduleBuilder.lunch')
       else {
-        if (lunch.included !== 'fullDayOrHalves' && lunch.included !== 'never')
-          fail(slug, `lunch.included "${lunch.included}" is neither 'fullDayOrHalves' nor 'never'`)
-        if (!Array.isArray(lunch.options) || !lunch.options.length) fail(slug, 'lunch.options is empty; a school sells at least one lunch')
+        if (!['fullDayOrHalves', 'never', 'bridgeCare'].includes(lunch.included))
+          fail(slug, `lunch.included "${lunch.included}" is not 'fullDayOrHalves', 'never' or 'bridgeCare'`)
+        if (!Array.isArray(lunch.options)) fail(slug, 'lunch.options is missing')
+        else if (lunch.included === 'bridgeCare' && lunch.options.length)
+          fail(slug, "lunch.options is not empty under 'bridgeCare'; that rule sells no lunch")
+        else if (lunch.included !== 'bridgeCare' && !lunch.options.length)
+          fail(slug, `lunch.options is empty under '${lunch.included}'; that rule sells at least one lunch`)
         for (const o of lunch.options ?? []) {
           if (addon(o.id) === undefined) fail(slug, `lunch option "${o.id}" is no Cost Planner add-on id`)
           else if (o.price !== addon(o.id)) fail(slug, `lunch option "${o.id}" is ${o.price}, but the Cost Planner's "${o.id}" add-on is ${addon(o.id)}`)
@@ -218,9 +238,27 @@ for (const file of readdirSync(DIR).filter((f) => /^[a-z0-9-]+\.ts$/.test(f))) {
       }
       const reg = cp.fees.find((f) => !f.note && typeof f.amount === 'number')?.amount
       if (sb.rates.registration !== reg) fail(slug, `rates.registration is ${sb.rates.registration}, but the Cost Planner's fee is ${reg}`)
-      const cc = '$' + sb.rates.completeCare.toLocaleString('en-US')
-      if (!cp.fees.some((f) => f.note && f.label.includes(cc)))
-        fail(slug, `rates.completeCare ${cc} appears in none of the Cost Planner's fee notes`)
+      if (sb.rates.completeCare != null) {
+        const cc = '$' + sb.rates.completeCare.toLocaleString('en-US')
+        if (!cp.fees.some((f) => f.note && f.label.includes(cc)))
+          fail(slug, `rates.completeCare ${cc} appears in none of the Cost Planner's fee notes`)
+      }
+      const rise = sb.registrationRise
+      if (rise != null) {
+        const d = rise.afterDate
+        const real = ISO.test(d) && new Date(noon(d)).toISOString().slice(0, 10) === d
+        const firstDay = [...sessions.values()].flatMap((x) => x.dates ?? []).sort()[0]
+        if (!real) fail(slug, `registrationRise.afterDate "${d}" is not a real YYYY-MM-DD date`)
+        else if (+d.slice(0, 4) !== sb.season.year) fail(slug, `registrationRise.afterDate ${d} is not in season.year ${sb.season.year}`)
+        else if (firstDay && d >= firstDay) fail(slug, `registrationRise.afterDate ${d} is not before the first camp day, ${firstDay}`)
+        if (!(typeof rise.amount === 'number' && rise.amount > sb.rates.registration))
+          fail(slug, `registrationRise.amount ${rise.amount} is not above rates.registration ${sb.rates.registration}`)
+        else {
+          const ra = '$' + rise.amount.toLocaleString('en-US')
+          if (!cp.fees.some((f) => f.note && f.label.includes(ra)))
+            fail(slug, `registrationRise.amount ${ra} appears in none of the Cost Planner's fee notes`)
+        }
+      }
     }
     const h = sb.hours
     if (!(h.careOpen < h.campStart && h.campStart < h.lunchStart && h.lunchStart < h.lunchEnd && h.lunchEnd < h.campEnd && h.campEnd < h.careClose))

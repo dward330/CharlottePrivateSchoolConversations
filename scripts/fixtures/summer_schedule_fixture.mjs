@@ -257,3 +257,97 @@ export const PD_PROGRAM = {
     sources: [],
   },
 }
+
+/* ------------------------------------------------------------------------- */
+/* An invented JK school with bridge care (plan charlottechristianschedulebuilder).
+   Shaped like Charlotte Christian, but its camps and prices belong to no school:
+   grade -1 is "JK", every camp is a half day, single-sex camps are marked in the
+   grade label, no combined care rate is published, no lunch is sold (a morning +
+   an afternoon camp gets the noon hour free), and the per-camper registration
+   fee rises after May 18. */
+
+const JK_SEASON = {
+  year: 2027,
+  sessions: [
+    { n: 1, dates: ['2027-06-07', '2027-06-08', '2027-06-09', '2027-06-10', '2027-06-11'] },
+    { n: 2, dates: ['2027-06-14', '2027-06-15', '2027-06-16', '2027-06-17', '2027-06-18'] },
+    { n: 3, dates: ['2027-06-21', '2027-06-22', '2027-06-23', '2027-06-24', '2027-06-25'] },
+  ],
+}
+export const JK_HOURS = { careOpen: 8, campStart: 9, lunchStart: 12, lunchEnd: 13, campEnd: 16, careClose: 17 }
+export const JK_RATES = { beforeCare: 50, afterCare: 50, registration: 35 }
+export const JK_LUNCH = { included: 'bridgeCare', options: [] }
+
+/** One display + builder row of the JK school. */
+function jkRow(name, gradeLabel, gradeMin, gradeMax, amount, sessions, [start, end], extra = {}) {
+  return {
+    name,
+    desc: 'An invented half-day camp.',
+    category: 'test',
+    categoryLabel: 'Test',
+    grades: [],
+    gradeLabel,
+    days: [],
+    dayLabel: 'Mon–Fri',
+    price: '$' + amount.toLocaleString('en-US'),
+    hours: span(start, end),
+    weeks: sessions.map((n) => `S${n}`).join(', '),
+    amount,
+    gradeMin,
+    gradeMax,
+    offerings: sessions.map((session) => ({ session, start, end })),
+    ...extra,
+  }
+}
+
+/** Index = camp id. */
+export const JK_CAMPS = [
+  /* 0 */ jkRow('Slime Lab', 'JK-6', -1, 6, 200, [1, 2], AM),
+  /* 1 */ jkRow('Story Time', 'JK-2', -1, 2, 200, [1], PM),
+  /* 2 */ jkRow('Flag Football', 'K-6 boys', 0, 6, 200, [3], AM, { boysOnly: true }),
+  /* 3 */ jkRow('Spa Day', '1-5 Girls', 1, 5, 190, [2], PM, { girlsOnly: true }),
+  /* 4 */ jkRow('Reading Lab: Second Grade', '2', 2, 2, 325, [3], PM),
+]
+
+export const JK_PROGRAM = {
+  catalog: {
+    headline: 'Every camp in the invented JK summer.',
+    categoryFilters: [{ token: 'All', label: 'All' }],
+    dayFilters: [],
+    gradeFilters: [],
+    camps: JK_CAMPS,
+    flags: [],
+    sources: [],
+  },
+  costPlanner: {
+    headline: 'What an invented JK summer costs.',
+    maxWeeks: 3,
+    defaultWeeks: 2,
+    tiers: [{ id: 'standard', label: 'Half day', panelLabel: 'Half day', price: 200 }],
+    defaultTier: 'standard',
+    addons: [
+      { id: 'before', label: 'Early Care 8-9 a.m.', price: 50 },
+      { id: 'after', label: 'After Care 4-5 p.m.', price: 50 },
+    ],
+    fees: [
+      { label: 'Registration fee (per camper, before May 18)', value: '$35', amount: 35 },
+      { label: 'The registration fee rises to $45 per camper after May 18.', note: true },
+    ],
+  },
+  scheduleBuilder: {
+    headline: 'Pick real camps week by week. This card lays out the calendar, adds up tuition and care, and flags anything that clashes.',
+    subhead: 'Three invented sessions, June 7 to June 25, 2027. Every camp is a half day.',
+    season: JK_SEASON,
+    preKLabel: 'JK',
+    rates: JK_RATES,
+    lunch: JK_LUNCH,
+    registrationPer: 'camper',
+    registrationRise: { afterDate: '2027-05-18', amount: 45 },
+    hours: JK_HOURS,
+    fees: [
+      { label: '**Lunch/Bridge Care** (noon to 1 p.m.) is free with a morning and an afternoon camp. Lunch is not provided.', note: true },
+    ],
+    flags: [],
+    sources: [],
+  },
+}

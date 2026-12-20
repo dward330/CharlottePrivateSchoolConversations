@@ -586,6 +586,21 @@ export function dayDateLabel(iso: string): string {
   return textIsolate(f.format(isoNoonDate(iso)))
 }
 
+/** A month and day with no weekday or year: "May 18" (plan charlottechristianschedulebuilder). */
+export function monthDayLabel(iso: string): string {
+  const d = isoNoonDate(iso)
+  if (isKreyol()) return `${htDay(d.getUTCDate())} ${HT_MONTHS[d.getUTCMonth()]}`
+  const f = new Intl.DateTimeFormat(dateTimeLocale(), { month: 'long', day: 'numeric', timeZone: 'UTC' })
+  let out = f.format(d)
+  // The first of the month is an ordinal in French and Italian, as in longDate().
+  if (d.getUTCDate() === 1) {
+    const base = lang().split('-')[0]
+    if (base === 'fr') out = out.replace(/^1(?=\s)/, '1er')
+    else if (base === 'it') out = out.replace(/^1(?=\s)/, '1º')
+  }
+  return textIsolate(out)
+}
+
 /** A calendar caption: "June 2027". `month` is 1–12. */
 export function monthLabel(year: number, month: number): string {
   if (isKreyol()) return `${capFirst(HT_MONTHS[month - 1])} ${year}`

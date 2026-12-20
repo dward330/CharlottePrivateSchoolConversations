@@ -126,8 +126,9 @@ export function setLeafTransform(fn: ((s: string) => string) | undefined): void 
    Builder's ISO camp days, '2027-06-01') and `compactPrefixes` are parsed or
    matched in code, and an isolate around "06-01" made every date in fa/ar an
    Invalid Date that took the whole Summer section down (plan schedulebuilder).
-   `ageAsOf` is the same kind of ISO date (plan buildershape). */
-const NO_TRANSFORM_KEY = /(?:^|[.:])(?:url|href|src|link|email|photo|image|video|poster|slug|id|key|dates|ageAsOf|compactPrefixes)(?:\[\d+\])*$/i
+   `ageAsOf` is the same kind of ISO date (plan buildershape), and so is
+   `afterDate`, the day a registration fee rises (plan charlottechristianschedulebuilder). */
+const NO_TRANSFORM_KEY = /(?:^|[.:])(?:url|href|src|link|email|photo|image|video|poster|slug|id|key|dates|ageAsOf|afterDate|compactPrefixes)(?:\[\d+\])*$/i
 const NO_TRANSFORM_VALUE = /^(?:https?:|mailto:|tel:|\/|#)/
 
 function transformLeaf(s: string, path: string): string {
