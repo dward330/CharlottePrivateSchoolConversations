@@ -375,6 +375,7 @@ Captured from **Providence Day**.
 |---|---|--:|---|---|
 | `the-camp-catalog` | the-camp-catalog | 12 | Providence Day | https://charlotteschoolinsights.com/school/providence-day/#summer-programs/the-camp-catalog |
 | `the-summer-cost-planner` | the-summer-cost-planner | 10 | Providence Day | https://charlotteschoolinsights.com/school/providence-day/#summer-programs/the-summer-cost-planner |
+| `the-summer-schedule-builder` | the-summer-schedule-builder | 1 | Providence Day | https://charlotteschoolinsights.com/school/providence-day/#summer-programs/the-summer-schedule-builder |
 
 ### Financial Aid & Tuition
 

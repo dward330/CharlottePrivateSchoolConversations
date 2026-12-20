@@ -3546,4 +3546,75 @@ export const providenceDay: SummerProgram = {
       },
     ],
   },
+
+  // The Summer Schedule Builder reads the catalog's camps above; this block holds
+  // only the season, the rates and the card's own text. The rates restate the
+  // Cost Planner's add-ons and fee (check:summerbuilder holds them equal).
+  scheduleBuilder: {
+    headline:
+      'Pick real camps week by week. This card lays out the calendar, adds up tuition and care, and flags anything that clashes.',
+    subhead:
+      'Nine sessions run June 1 to July 30, 2027; three are four-day weeks. Set your camper’s rising grade first and the list only shows camps they can join.',
+    season: {
+      year: 2027,
+      // Camp days as the 2027 brochure prints them: "(No Camp May 31)",
+      // "(No Camp June 18)", "(No Camp July 5)". Sessions 1 and 6 miss a Monday.
+      sessions: [
+        { n: 1, dates: ['2027-06-01', '2027-06-02', '2027-06-03', '2027-06-04'] },
+        { n: 2, dates: ['2027-06-07', '2027-06-08', '2027-06-09', '2027-06-10', '2027-06-11'] },
+        { n: 3, dates: ['2027-06-14', '2027-06-15', '2027-06-16', '2027-06-17'] },
+        { n: 4, dates: ['2027-06-21', '2027-06-22', '2027-06-23', '2027-06-24', '2027-06-25'] },
+        { n: 5, dates: ['2027-06-28', '2027-06-29', '2027-06-30', '2027-07-01', '2027-07-02'] },
+        { n: 6, dates: ['2027-07-06', '2027-07-07', '2027-07-08', '2027-07-09'] },
+        { n: 7, dates: ['2027-07-12', '2027-07-13', '2027-07-14', '2027-07-15', '2027-07-16'] },
+        { n: 8, dates: ['2027-07-19', '2027-07-20', '2027-07-21', '2027-07-22', '2027-07-23'] },
+        { n: 9, dates: ['2027-07-26', '2027-07-27', '2027-07-28', '2027-07-29', '2027-07-30'] },
+      ],
+    },
+    rates: { beforeCare: 125, afterCare: 125, completeCare: 225, lunch: 80, registration: 50 },
+    // Before Care 7–9am, camp 9am–4pm, lunch 12–1pm, After Care 4–6pm.
+    hours: { careOpen: 7, campStart: 9, lunchStart: 12, lunchEnd: 13, campEnd: 16, careClose: 18 },
+    compactPrefixes: ['IDEAS: ', "CK's "],
+    aside: {
+      title: 'Registration opens January 19.',
+      text: 'Online registration closes at 9am on the Friday before each session. Payment is due in full at registration, so there is no deposit option.',
+    },
+    fees: [
+      {
+        label:
+          '**Camp prices** are each camp’s published price for the session you picked. A multi-week camp (the two CreativeKids productions and IDEAS: Battle Bots!) is billed once, in its first week.',
+        note: true,
+      },
+      {
+        label:
+          '**Care** is $125 a week each for Before and After Care, or $225 for both (Complete Care). The school publishes no four-day-week care rate, so short weeks use the full weekly rate.',
+        note: true,
+      },
+      {
+        label:
+          '**Lunch** is included for a full-day camp or two half-day camps in the same session. Only a single half-day camper pays the $80.',
+        note: true,
+      },
+    ],
+    flags: [
+      {
+        kind: 'gap',
+        text: 'No sibling or multi-week discount is published, so none is applied.',
+      },
+    ],
+    sources: [
+      {
+        label: 'summer.providenceday.org — 2027 Camp Brochure (PDF, 8 pp.)',
+        url: 'https://summer.providenceday.org/fs/resource-manager/view/e5c1cc00-ab40-4a9d-be39-e2b9318bcaae',
+      },
+      {
+        label: 'summer.providenceday.org — Parent Info (care rates, lunch, Terms & Conditions 2027)',
+        url: 'https://summer.providenceday.org/parent-info',
+      },
+      {
+        label: 'summer.providenceday.org — Dates & Rates (the nine 2027 sessions)',
+        url: 'https://summer.providenceday.org/dates-rates',
+      },
+    ],
+  },
 }

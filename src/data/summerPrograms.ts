@@ -126,7 +126,11 @@ export type Camp = {
 }
 
 /** One time block a camp row runs in one session. Hours are 24-hour numbers (8.5 = 8:30). */
-export type CampOffering = { session: number; start: number; end: number }
+export type CampOffering = {
+  session: number
+  start: number
+  end: number
+}
 
 export type CampCatalog = {
   /** Lead sentence, bolded on the card. */
@@ -249,7 +253,10 @@ export type CostPlanner = {
 /* ------------------------------------------ the summer schedule builder -- */
 
 /** One session of the season: its camp days, 'YYYY-MM-DD'. Off days are derived. */
-export type BuilderSession = { n: number; dates: string[] }
+export type BuilderSession = {
+  n: number
+  dates: string[]
+}
 
 /** Weekly care rates and the once-a-season fee, in USD. */
 export type BuilderRates = {
@@ -351,6 +358,9 @@ export const SUMMER_CARDS = [
   title: string
   kicker: string
 }[]
+
+/** Cards that span the whole row of the card grid, as the design shows the builder. */
+export const WIDE_SUMMER_CARDS: ReadonlySet<SummerCardKey> = new Set<SummerCardKey>(['scheduleBuilder'])
 
 /** The card keys, excluding the section-level `photos` field. */
 export type SummerCardKey = (typeof SUMMER_CARDS)[number]['key']

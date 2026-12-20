@@ -77,6 +77,8 @@ export const NEW_CONTENT: readonly NewContentEntry[] = [
   { kind: 'area', school: 'cannon', area: 'admissions', addedOn: '2026-12-19' }, // plan cannonadmissions; date and sha/PR set at merge
   { kind: 'area', school: 'gaston-day', area: 'admissions', addedOn: '2026-12-19' }, // plan gastondayadmissions; date and sha/PR set at merge
   { kind: 'area', school: 'charlotte-catholic', area: 'admissions', addedOn: '2026-12-20' }, // plan cchsadmissions; merged 2026-12-20 UTC
+  // Summer Programs
+  { kind: 'card', school: 'providence-day', area: 'summer-programs', card: 'scheduleBuilder', addedOn: '2026-12-20' }, // plan schedulebuilder; date set at merge
 ]
 
 /**

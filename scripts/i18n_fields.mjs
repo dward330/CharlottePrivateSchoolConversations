@@ -233,6 +233,8 @@ export const SKIP_KEYS = new Map([
   ['time', 'time literal'],
   ['until', 'time literal'],
   ['hours', 'time literal'],
+  ['dates', "ISO dates ('2027-06-01') — a Summer Schedule Builder session's camp days, formatted per locale at render (plan schedulebuilder)"],
+  ['compactPrefixes', "proper-noun fragments of camp names ('IDEAS: ', \"CK's \") stripped for short labels — the names they match are never translated"],
   ['division', 'division name — see PATH_OVERRIDES'],
   ['width', 'layout number'],
   ['shade', 'colour token'],
