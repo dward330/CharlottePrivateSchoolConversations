@@ -379,3 +379,56 @@ The main site's late-2026 rebuild did not change summer.providenceday.org: it st
 the 2026 brochure and planner. The 2027 edition, which the brochure promised for December,
 is not posted yet, and the 2027 session pages (`session-1-june-1-4` … `session-9-july-26-30`)
 are linked but return 404. No card change; re-check later in December.
+
+### Re-verification 2026-12-19 (plan schedulebuilder, planning pass)
+
+Read in Claude in Chrome on 2026-12-19. **The 2027 season is now posted.** The 2026 tables
+above are the season that ended in July 2026; plan `schedulebuilder` refreshes this record,
+the Camp Catalog and the Cost Planner to 2027 before the Summer Schedule Builder is built.
+
+- https://summer.providenceday.org/dates-rates (HTTP 200) lists the 2027 sessions, each
+  linking its own session page:
+
+  | Session | 2027 dates as published | Link slug |
+  | --- | --- | --- |
+  | 1 | June 1-4 (4 Days) | session-1-june-1-4 |
+  | 2 | June 7-11 | session-2-june-7-11 |
+  | 3 | June 14-17 (4 Days) | session-3-june-14-17 |
+  | 4 | June 21-25 | session-4-june-21-25 |
+  | 5 | June 28-July 2 | session-5-june-28-july-2 |
+  | 6 | July 6-9 (4 Days) | session-6-july-6-9 |
+  | 7 | July 12-16 | session-7-july-12-16 |
+  | 8 | July 19-23 | session-8-july-19-23 |
+  | 9 | July 26-30 | session-9-july-26-30 |
+
+  Weekdays (computed from the calendar, not published): June 1, 2027 is a Tuesday, so
+  Session 1 runs Tuesday to Friday and the missing day is Monday, May 31 (Memorial Day).
+  Session 3 runs Monday to Thursday; the missing day is Friday, June 18. Session 6 runs
+  Tuesday to Friday; the missing day is Monday, July 5. Session 5 is a full five-day week in
+  2027. The school does not name the missing days; confirm against the 2027 brochure.
+- The same page links a **2027 Camp Brochure**
+  (https://summer.providenceday.org/camp-brochure-pdf, whose "Printable PDF Copy" is
+  https://summer.providenceday.org/fs/resource-manager/view/e5c1cc00-ab40-4a9d-be39-e2b9318bcaae,
+  HTTP 200, application/pdf, 4,673,421 bytes, served as `2027SummerProgramsBrochure.pdf`) and a
+  **2027 Camp Planner** (https://summer.providenceday.org/fs/resource-manager/view/cce19560-259a-4bdb-97a9-fb77d5d2e99d,
+  HTTP 200, application/pdf, 225,665 bytes, served as `SummerPrograms_CampPlanner2027.pdf`).
+  Neither PDF was downloaded or read in this pass.
+- The 2026 brochure URL cited above still answers HTTP 200 (`92646853_SummerProgramsBrochure20263.pdf`).
+- The 2027 session pages list each camp with its sessions, its morning/afternoon block and
+  its rising grades, but **no prices**. Example from Session 1: "Babysitting Essentials Camp
+  Session 1; Morning OR Afternoon; Rising Grades 6-8"; "CAMMP: Amazing Maze Session 1 & 6;
+  Afternoon; Rising Grades TK-2 Session 6; Morning; Rising Grades TK-2" (the same camp runs
+  in a different block in a different session). Prices are in the brochure.
+- https://summer.providenceday.org/parent-info (HTTP 200), 2027 rates as published:
+  "Before Care … Fee: $125/Week"; "After Care … Final pick-up is 6 p.m. Fee: $125/Week";
+  "Complete Care: If you require both Before Care AND After Care, you should register for
+  Complete Care. This includes both services at a discount. Fee: $225/Week"; "Lunch Care: for
+  kids with one half-day camp … Fee: $80/Week"; "Drop-in Care … Fee: $18/hour"; "Late Pick Up
+  Fee is $1 per minute after 6 p.m."; "A non-refundable $50 registration fee applies once per
+  family per season."; "A $50 administrative fee applies for each late registration."; "A $50
+  fee will be assessed for each refund request." Before Care opens at 7 a.m.; After Care
+  starts at 4:00 p.m. The page also says "Registration opens on January 19th." and "2027
+  Summer Programs Lunch Coming Soon".
+- Changes from 2026: Before Care and After Care $120 → $125, Complete Care $220 → $225, Lunch
+  Care $75 → $80. The registration fee ($50), drop-in ($18/hour) and late pick-up ($1/minute)
+  are unchanged. Registration opens January 19 (2026: January 20).
