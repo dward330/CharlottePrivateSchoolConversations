@@ -171,8 +171,8 @@ and the user asked explicitly that **the design artifacts be updated too** (see 
 - **No NEW flag.** `src/data/newContent.ts` flags new areas, cards, schools and Compare cells,
   not a feature inside an existing card.
 - **Two design files are designed before the build.** The Providence Day card (real data) gets
-  the legend, the icons and one open tip. The Ages and Lunch Options page (the only builder page
-  with picks) gets the week-block tags, and its picker gets the icon and legend too. **All
+  the legend, the badges and one open tip. The Ages and Lunch Options page (the only builder page
+  with picks) gets the week-block tags, and its picker gets the badges and legend too. **All
   four** builder-bearing files are re-captured after the build (step 12). No new design page is
   needed: both changes live inside an existing card's existing files.
 
@@ -354,7 +354,7 @@ until they confirm the English wording and look.
 
 ### Phase 2 — Every other locale
 
-Chrome only: the three new keys go into the nine non-English catalogs per `TRANSLATED` in
+Chrome only: the four new keys go into the nine non-English catalogs per `TRANSLATED` in
 `src/lib/i18n.ts`, which are `src/locales/es.json`, `bn.json`, `ht.json`, `te.json`, `fr.json`,
 `fa.json`, `it.json`, `hi.json` and `ar.json`. **No overlay work:** the category labels in the
 week blocks are already translated research prose, and the extractor sees nothing new.
@@ -392,8 +392,8 @@ week blocks are already translated research prose, and the extractor sees nothin
 
 - [ ] `npm run test:summerbuilder`: all tests pass, the new `also …` cases included.
 - [ ] `npx tsc -b`: clean (trust `tsc -b`, not `--noEmit`).
-- [ ] `npm run build`: succeeds. `check:chrome` reports the three new keys as *awaiting
-      translation* in nine catalogs (exit 0), and `check:summerbuilder` and `check:schema` pass
+- [ ] `npm run build`: succeeds. `check:chrome` passes (exit 0; it does not list the
+      four new keys as awaiting translation, see Implementation notes), and `check:summerbuilder` and `check:schema` pass
       untouched.
 - [ ] `npm run build && npx vite preview`, then, logged to a file (never piped through `tail`):
       `npm run audit:summerbuilder -- --lang en,ar > <scratchpad>/ssb-pd.log` and
@@ -465,7 +465,7 @@ week blocks are already translated research prose, and the extractor sees nothin
   Focusing the badge opens its tip (`onFocus`), so moving focus there on Escape would reopen
   the tip it just closed. When focus is already on the badge, it simply stays there. The
   outside-tap and Escape listeners are registered per badge for as long as it is mounted
-  (about 16 to 23 in one session's list), not only while its tip is open; each returns at once
+  (10 to 23 in one session's list, measured across both schools), not only while its tip is open; each returns at once
   when its own tip is closed. (Review pass 1, finding R4.)
 - **A mouse click on a badge always keeps its tip open.** Pass 1 (R5) found that a second
   mouse click closed it; the pointer kind is now read on `pointerdown`, which every mouse or
