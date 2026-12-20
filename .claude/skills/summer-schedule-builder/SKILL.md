@@ -252,7 +252,8 @@ is **two-phase** (new English prose). Its Phase 1 scope:
    one add-on per lunch option (Providence Day's is `lunch`; Cannon's would be `lunchcare` and
    `lunchservice`); the registration fee as the first non-note fee with an `amount`; a fee note
    carrying the combined-care figure; tier counts recomputed by script.
-4. **`scheduleBuilder`**: season with every camp day, `basis` (and `ageAsOf` if published),
+4. **`scheduleBuilder`**: season with every camp day, `basis` (and `ageAsOf` if published;
+   an age school sets `basis: 'age'` here and `catalog.agesNotGrades: true` in the Catalog, together),
    rates, `lunch` (`included` and `options`), `registrationPer` when per camper, hours, `compactPrefixes`, aside
    (registration open date, online close, payment terms, only as published), three fee notes
    (camp prices; care, including the short-week rule; lunch, the school's own rule), flags
