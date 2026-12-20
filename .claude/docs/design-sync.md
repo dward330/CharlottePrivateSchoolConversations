@@ -607,8 +607,9 @@ npm run design:capture -- '--headless' '--cap' '49152' '--page' '/school/cannon/
 # builder pages: copy its rows from those captures, and copy the @media (max-width: 720px) picker block from
 # src/index.css into its <style> with the media query removed and `.ds-phone-frame ` before each selector.
 # The captures drop the table's role attributes (the app keeps them); the page does not need them to render.
-# design:capture runs headed unless given --headless, so every command in this file without it opens a
-# visible Chrome window; plan pickermobile passed --headless to all four Summer captures.
+# design:capture runs headed unless given --headless, so every --page or --screens capture in this file
+# without it opens a visible Chrome window (--css, --fonts and --localize open none); plan pickermobile
+# passed --headless to all four Summer captures.
 
 # School at a Glance Section (plan addschoolglanceccd; unfolded, so all of History and both scroll boxes show)
 npm run design:capture -- '--page' '/school/charlotte-country-day/' '--area' 'school-at-a-glance' '--name' 'School at a Glance Section' '--refs' 'Charlotte Country Day' '--sha' '06b92d16' '--cap' '200000' '--out' <out>

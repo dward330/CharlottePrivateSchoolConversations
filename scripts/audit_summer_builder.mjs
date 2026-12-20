@@ -31,10 +31,11 @@
 //     tip and it is still open 500 ms later while a tap elsewhere closes it, and an
 //     added camp's By week block carries the same category tag as its picker row;
 //   - phone view (plan pickermobile): at 390px and 320px (touch) the picker has no
-//     sideways scroll, every button and price lies inside its box, the page is no
-//     wider than the screen, the clipped <thead> is still rendered (never
-//     display: none), above 0 and at most 1px tall, and the grades or ages cell prints the locale's column name before its
-//     value; at 1280px the first picker row is still a table row.
+//     sideways scroll, every button and price lies inside its box, and the page is
+//     no wider than the screen; at 390px the clipped <thead> is still rendered
+//     (never display: none), above 0 and at most 1px tall, and the grades or ages
+//     cell prints the locale's column name before its value; at 1280px the first
+//     picker row is still a table row.
 //
 // `--fixture` (plan buildershape) drives the DEV-ONLY harness instead, on the
 // invented age school with two lunch options, so it needs `npm run dev`
