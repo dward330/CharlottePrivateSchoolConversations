@@ -674,3 +674,8 @@ Phase 1 built 2026-12-20 on `feat/cannon-schedule-builder`.
 - #7 (R8) minor, **fixed**: the INDEX row now says 12 + 20 = 32 self-contradictions.
 - #8 (R9) minor, **fixed**: the Cost Planner subhead prints `$180`, `$196`, `$392`.
 - R7 **rejected**: a pair in the R8 report ("Session 2 camps" read as a count), which is a heuristic report, never a gate; no page contradicts anything.
+
+**Pass 2** (fix diff `af1dfb48..383c849b`): 2 found, 2 confirmed, 0 rejected, 2 fixed, 0 declined.
+
+- #1 should-fix, **fixed**: pass 1's subhead fix ("the list hides camps for other ages") was still untrue for the 10 grade-listed rows, which the engine never hides; it now adds "The few camps the school lists by grade always show." The Cannon design page was re-captured at `f253d2f1` (39,597 bytes), verified.
+- #2 minor, **fixed**: the comment above the Compare Schools - Summer Programs capture command in `design-sync.md` now names the `9f9922cb` capture.
