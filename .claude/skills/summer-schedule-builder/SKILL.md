@@ -1,0 +1,280 @@
+---
+name: summer-schedule-builder
+description: >
+  Add the Summer Programs area's third card, The Summer Schedule Builder, to another school.
+  Asks which school if not given and refuses a school that is not in the app, has no Summer
+  Programs Catalog and Cost Planner, or already has the builder. Reads the school's own LIVE
+  summer pages and its current camp brochure in Claude in Chrome, checks that the school's
+  summer fits the builder's shape (week-long sessions, one price per camp row, rising grades,
+  weekly Before/After Care, a lunch rule, one registration fee), scores how much of the full
+  priced catalog it could fill with the builder fields (sessions, hours, grades, price), and
+  says plainly GO / NO-GO. On a GO it writes the transcription record to source-material and
+  hands /plan a two-phase brief. Use when the user types /summer-schedule-builder, or asks to
+  "add the schedule builder for <school>", "turn on the Summer Schedule Builder for
+  <school>", "which schools could get the schedule builder". Providence Day (plan
+  schedulebuilder, PR #606) is the shipped model. This skill writes ONLY source-material and
+  the plan (via /plan), never app code.
+---
+
+# /summer-schedule-builder — from a school name to a Schedule Builder plan
+
+The repeatable version of what built Providence Day's card (plan
+[`schedulebuilder`](../../plans/schedulebuilder.md), PR #606, shipped 2026-12-20). The flow is
+**school → gate → live pages + brochure → shape fit → coverage score → GO / NO-GO →
+source-material → `/plan` → `/implement`**.
+
+The card is data-driven. `SummerScheduleBuilder.tsx` and the pure engine
+`src/lib/summerSchedule.ts` read only data, and a school's card turns on when its module has
+`catalog`, `costPlanner` **and** `scheduleBuilder` (`hasScheduleBuilder()` in
+`src/data/summerPrograms.ts`). So a school whose summer fits the shape needs **data, not
+component changes**. A school that does not fit needs an engine change, and the skill says so
+rather than bending the school's data to fit (step 4).
+
+Read the plan document before the first run. Its *Decisions* and *Implementation notes* are
+the reasoning behind every rule below, and its Phase 2 notes hold the translation traps.
+
+## What the card needs, field by field
+
+| Layer | What | Held equal by |
+|---|---|---|
+| `catalog.camps[]` | **every** priced camp row in the school's current brochure, never a sample (the builder and the Catalog are one list, so they cannot disagree) | `check:consistency` R3 (intro count vs rows) |
+| each row, display fields | `name`, `desc`, `category`, `categoryLabel`, `grades`, `gradeLabel`, `dayLabel`, `price`, `hours`, `weeks` | what a parent matches against the brochure |
+| each row, builder fields | `amount` (USD number behind `price`), `gradeMin`/`gradeMax` (TK = −1, K = 0), `offerings: [{ session, start, end }]` (24-hour numbers, 8.5 = 8:30), and where true `run` (multi-week, billed once in `run[0]`), `girlsOnly`, `boysOnly`, `audition` | `check:summerbuilder`, row by row, against the display fields |
+| `scheduleBuilder.season` | `year` and every session's **explicit camp days** (`'YYYY-MM-DD'`), never "N days, Friday off" | `check:summerbuilder` (one Mon–Fri week, ascending, no weekend, in `year`) |
+| `scheduleBuilder.rates` | `beforeCare`, `afterCare`, `completeCare`, `lunch`, `registration` as numbers | `check:summerbuilder`: equal to the Cost Planner's `before`/`after`/`lunch` add-ons, its registration fee, and a `$completeCare` in its fee notes |
+| `scheduleBuilder.hours` | `careOpen < campStart < lunchStart < lunchEnd < campEnd < careClose` | `check:summerbuilder` |
+| prose | `headline`, `subhead`, `aside`, `fees` (the "How this is priced" notes), `flags`, `sources`, optional `compactPrefixes` (the school's own name prefixes stripped in week blocks, PD: `IDEAS: `, `CK's `) | the plain-language hook; Phase 2 translates them |
+
+## Hard constraints
+
+- **This skill writes no app code.** Its outputs are the transcription record under
+  `source-material/summer-programs/<slug>/` and a `/plan` handoff. It edits no component,
+  engine, check, locale or overlay.
+- **Only the school's own pages and documents are evidence**: its summer site, its session or
+  camp pages, its current brochure and camp planner PDFs. A third-party camp listing is not.
+- **Only the current season counts.** If next summer's brochure is posted, build on it and
+  refresh the whole summer area to it (Providence Day moved 2026 → 2027 in Part A of the
+  plan). A past season's brochure is a lead, never the build.
+- **Ask before downloading a PDF**, naming the file, its URL and its size. The permission is
+  per session. Read every downloaded file yourself before relying on it. PDFs stay gitignored
+  beside the record, named `<School> - Summer Programs - <Year> Camp Brochure.pdf` so the
+  ingest titles them cleanly.
+- **Live page beats PDF, unless the user says otherwise for that school.** At Providence Day
+  the user approved the brochure over the live session pages (review pass 1, 2026-12-20),
+  because the live pages contradicted themselves and the brochure's prices fit only its own
+  sessions. That exception is Providence Day's. For a new school, a disagreement between the
+  two goes to the user, with both values and both URLs.
+- **Counts come from a script over the transcription, never by hand**: rows, distinct names,
+  offerings, NEW rows, price points, tier counts.
+- **No student is named** (CLAUDE.md student-name standard). A brochure photo caption or
+  testimonial name is withheld.
+- **No deploy.**
+
+## Step 1 — Which school, and the gate
+
+If the user did not name a school, ask. Then survey every school with a throwaway script in
+the scratchpad that imports each `src/data/summer/<slug>.ts` (they import only types, so
+plain Node runs them) and prints catalog rows, priced rows, rows with `weeks`, and whether the
+school has `costPlanner` and `scheduleBuilder`. **Stop** when the school:
+
+- is not in `src/data/schools.json` (run `/add-school` first);
+- has no `catalog` or no `costPlanner` (the builder reads both; build those first, as
+  ordinary Summer Programs work);
+- already has `scheduleBuilder` (this is then a refresh, not this skill: re-run the source
+  check and hand `/plan` a data refresh).
+
+Survey on 2026-12-20, for orientation only (re-run it; data moves; "priced" means the
+`price` holds a dollar figure, not that the builder fields exist). With a planner and a
+priced, session-tagged catalog: Charlotte Christian 96/96 rows, Trinity Episcopal 83/83,
+Cannon 76/76, Carmel Christian 36/36, Charlotte Latin 65 of 66 priced, Charlotte Prep 16
+priced with 15 session-tagged, Gaston Day 14 of 27 priced. Thin: Charlotte Country Day prices
+2 of 72 rows, Covenant Day tags no sessions. No planner: Charlotte Catholic, Hickory Grove.
+Every catalog other than Providence Day's may be a sample, so step 3 still transcribes the
+full brochure.
+
+## Step 2 — Read the live pages and the brochure
+
+**Use Claude in Chrome** (`mcp__claude-in-chrome__*`): most roster sites answer scripted
+fetches with a Cloudflare challenge. If the extension is not connected, ask the user to turn
+it on; do not fall back to WebFetch. Read `textContent`, since session and camp pages hide
+content in tabs and pop-ups.
+
+Read, and record every URL:
+
+1. the summer home, dates & rates, parent info, dining/lunch and terms pages;
+2. every session or week page (camp, block, grades, sometimes price);
+3. the current brochure and camp planner PDFs (ask first, step above).
+
+From them, establish:
+
+- **Sessions with every camp day.** Find each short week and *which* day it drops. At
+  Providence Day 2027 two of the three four-day weeks were missing a **Monday** (May 31,
+  July 5), not a Friday. The prototype's "the last day is off" rule was wrong, which is why
+  sessions carry explicit dates.
+- **Rates**: Before Care, After Care, a combined (Complete) Care rate, lunch, registration
+  (per family? per season?), drop-in and late fees, and whether short weeks are pro-rated.
+  PD publishes no four-day care rate, so short weeks use the full weekly rate, and a fee note
+  says so.
+- **The lunch rule, verbatim.** PD's: "Lunch is INCLUDED for campers registered for a full
+  day-camp OR 2 half-day camps during the same Session"; only a single half-day camper pays.
+- **Registration**: open date, online close time, payment terms, refund policy.
+- **Every priced camp row**, as in step 3.
+
+## Step 3 — Transcribe the full priced slate
+
+Transcribe **every** priced row into the record's `## Camp Catalog` table: camp, category as
+the school's own site files it, rising grades, price, sessions, and the block per session
+(Morning, Afternoon, Full Day, or the camp's own hours), plus (G)/(B), NEW, audition and any
+multi-week run with its dates. What Providence Day taught:
+
+- **One brochure row is one catalog row.** The same camp at two prices is two rows (Camp
+  Spirit $450/$550). A camp offered morning **and** afternoon in the same session was printed
+  as separate rows in 2027, so it is separate rows; `offerings` still allows two in one row
+  if a brochure prints it that way.
+- **A camp can run in a different block in a different session** ("Session 1 & 6; Afternoon
+  … Session 6; Morning"). That is several offerings on one row, and `hours` prints the
+  per-session form (`S1/S9: 1–4pm; S2: 9am–12pm`), exactly the form `check:summerbuilder`
+  expects.
+- **Session marks may not extract as text.** The 2026 brochure used Wingdings glyphs; 2027
+  printed "AM", "PM", "FD". Assign each mark to a session by the x-coordinate of its centre
+  (pdfplumber word boxes against the column centres), and **verify against a rendered page
+  image**, row by row on at least two pages.
+- **Multi-week camps hide in merged cells.** A filled cell spanning several session columns
+  with **one** label is one multi-week camp (`run`, billed once); one label per column is
+  separate weeks. Check each against its own page: Battle Bots read "$450 per week ($900
+  total for both weeks)", one $900 row with `run: [4, 5]`.
+- **NEW may be colour only.** PD's red names report black in the text layer; sample the
+  name cell's pixels on a 200 dpi render.
+- **Names can lose punctuation in extraction** ("CAMMP: Mathematics-and Coding Program").
+  Use the site's own title and list each one under TO VERIFY.
+- **Grades are rising grades**, written `TK`, `K` or digits with `-`, `–` or `,`. A school
+  that publishes **ages** does not fit (step 4).
+- **Excluded from the builder:** for-credit summer school (PD Academy) and one-evening events
+  (Family Night Creatives). They stay out of the session grid, and the record says why.
+- **Cross-check every row against the live session pages.** Each disagreement on session,
+  block or grades becomes a TO VERIFY line naming both values and URLs, and goes to the user
+  (live beats PDF unless they decide otherwise).
+
+## Step 4 — Does the school fit the builder's shape?
+
+The engine encodes Providence Day's rules. Check each; a **no** is a shape gap.
+
+| # | The engine assumes | If the school differs |
+|---|---|---|
+| 1 | Sessions are week-long, each inside one Monday–Friday week | Multi-day blocks or day camps sold by the day need a new session model |
+| 2 | Each camp row has one price for one session (a multi-week `run` is billed once) | Per-day prices or sibling/multi-week discounts need engine pricing changes |
+| 3 | Grades are rising grades (TK/K/1–12) | Ages need an age filter and new chrome |
+| 4 | Care is sold per week: Before, After, and a combined rate cheaper than both | Daily care, no combined rate, or care included in tuition needs new rate fields |
+| 5 | Lunch is an add-on, included for a full-day camp **or** a morning plus an afternoon camp (`lunchIncluded` in `summerSchedule.ts`) | A different rule needs the rule moved into data |
+| 6 | One registration fee per family per season | Per-camper or per-session fees need new pricing |
+| 7 | A single camp-day frame (`hours`: care open, camp start, lunch, camp end, care close) | Different frames per age group need new hours data |
+| 8 | Camps carry structured offerings for every catalog row | A partly priced catalog cannot be a builder (the check fails the build rather than hide camps) |
+
+A gap is **never** absorbed by bending the data. Inventing a combined-care rate, pricing a day
+camp as a week, or dropping unpriced rows all make the card wrong while every check passes.
+Say which rows of the table fail and what engine change each needs. That change is new
+logic and often new chrome (a new note or rate line), so it means: the UX-design standard
+(design it in the design project, artifact `61c27c59-5840-4642-8db0-3a225d662262`, first), a
+`node --test` case in `scripts/summer_schedule.test.mjs` per new rule, and Providence Day's
+totals unchanged.
+
+## Step 5 — Score and report GO / NO-GO
+
+Print, with counts beside every percentage:
+
+- **Catalog coverage**: priced rows transcribed / brochure rows; rows with sessions, block
+  hours and parseable grades. Every one of the four is needed per row.
+- **Season**: sessions with explicit camp days / sessions.
+- **Rates**: which of Before, After, Complete, lunch and registration are published.
+- **Shape**: each step-4 row, fits or gap.
+- **Disagreements** between live pages and the brochure, each with both values.
+
+**GO** needs: 100% of priced rows with sessions, block hours, grades and price; every
+session's camp days; all five rates published, or a published reason a rate does not apply
+that the shape can express; and no shape gap. **GO with engine work** is a GO with step-4
+gaps that the user agrees to build. **NO-GO** is anything thinner: a builder that leaves out
+camps the Catalog lists breaks "one list, so the two cards cannot disagree". A NO-GO is
+reported plainly with what is missing, never softened.
+
+## Step 6 — Persist on a GO
+
+Write or rewrite `source-material/summer-programs/<slug>/<School> - Summer Programs - Camp Catalog.md`,
+copying the shape of Providence Day's record: `## Season & Facilities` (sessions, every camp
+day, missing days, hours, care window), `## Camp Catalog` (every priced row),
+`## Rates & Add-ons`, `## Registration & Policy`, `## Sources & Where to Verify` (with
+`### Items explicitly NOT PUBLISHED` and `### TO VERIFY`), and `## Method` with a dated
+`### Transcription <year>` entry saying how the session marks were decoded and verified.
+**Keep every existing `## Method` entry.** If the school's earlier tables are replaced, name
+the commit they live at. Leave it uningested; `/implement` runs the ingest on its branch.
+
+## Step 7 — Hand off to `/plan`
+
+Invoke `/plan` with the name `<slug>schedulebuilder` (or the user's own single-word name) and
+a brief that carries everything above, so a fresh window needs nothing from this one. The plan
+is **two-phase** (new English prose). Its Phase 1 scope:
+
+1. **Ingest** the record (`ingest-source-material`); Summer Programs is a full-substitution
+   area, so `npm run check:metrics` must show no new unmatched subtopic.
+2. **Catalog refresh** in `src/data/summer/<slug>.ts`: every priced row with its display
+   **and** builder fields, generated by a throwaway scratchpad script from the record's table
+   and reviewed by hand. Update `headline`/`subhead`/`intro` (no "sample" wording) and the
+   flags. Drop `SUMMER_CATALOG_NOTES['<slug>']` `'sample'` in `src/lib/summerMatrix.ts` if
+   present, and confirm its `SUMMER_OVERRIDES` camp names still exist.
+3. **Cost Planner refresh** to the same season: add-ons with ids `before`, `after`, `lunch`;
+   the registration fee as the first non-note fee with an `amount`; a fee note carrying the
+   combined-care figure; tier counts recomputed by script.
+4. **`scheduleBuilder`**: season with every camp day, rates, hours, `compactPrefixes`, aside
+   (registration open date, online close, payment terms, only as published), three fee notes
+   (camp prices; care, including the short-week rule; lunch, the school's own rule), flags
+   (a `gap` flag for a discount the school does not publish), sources.
+5. **Compare cells** for the school: `summer-weeks`, `summer-camps` (priced rows, with the
+   comment saying rows vs distinct names), `summer-ages`, `summer-care-span` in
+   `src/data/metricValues.ts`, from the record.
+6. **NEW flag**: a `{ kind: 'card', school: '<slug>', area: 'summer-programs', card:
+   'scheduleBuilder', addedOn: <UTC merge date> }` entry in `src/data/newContent.ts`, date set
+   at merge.
+7. **Generalize `audit:summerbuilder`**, which is hardcoded to Providence Day
+   (`scripts/audit_summer_builder.mjs` imports `providence-day.ts` and sets `PATH`): add a
+   `--school <slug>` option that loads that module and builds its plan from that school's own
+   rows. This is a one-time change, made by the second school.
+8. Any **step-4 engine change**, with its design step, unit tests, and Providence Day's
+   totals proven unchanged.
+9. **Checks**: `npm run check:summerbuilder`, `check:consistency` (R3, R14, R15),
+   `check:matrices`, `test:summerbuilder`, `npx tsc -b`, `npm run build`, then
+   `audit:summerbuilder -- --school <slug>`, `audit:mobile`, `audit:cardlink`, and a print
+   preview (one Letter page, light and dark).
+10. **Docs**: `npm run schema` (`DATA-SCHEMA.md`); the Summer Programs row
+    `the-summer-schedule-builder` in `.claude/docs/design-sync.md` Card coverage (held by
+    count, schools); `scripts/data_dependents.json` `summer-programs` if a new consumer
+    appears.
+
+Adding the card to a school is **data on an existing card**, so it needs no UX approval
+(CLAUDE.md, UX-design standard). A step-4 engine change does.
+
+Its Phase 2 scope, which carries what Providence Day's Phase 2 learned:
+
+- **Prose:** splice the new strings with `node scripts/i18n_splice_work.mjs --lang <L> --topic
+  summer-programs` (and `metric-values`), **never** re-extract; translate only the blank units
+  by `of` stamp; rebuild with `i18n_build_overlay.mjs`. A large "dropped" count is the old
+  season's rows, expected after a refresh.
+- **Parallel translators** each get a private scratch folder and write one output file; apply
+  centrally by stamp. Give them the locale's shipped summer glossary (grade labels, session
+  codes, category names, care names) and the retired strings' translations as terminology
+  memory. Session codes, grade ranges, prices and 12-hour hours strings are copied as-is.
+- **Chrome** needs nothing new unless step 4 added keys; a new key goes into all nine catalogs
+  insert-only, Arabic in six plural forms (the dual carries no numeral).
+- **`check_work_integrity.mjs` reports a string-count "violation"** on every spliced file; it
+  assumes counts never change. Run its language-identity test by hand on the new strings
+  (excluding U+0964/0965, the danda Bangla shares).
+- **`check:digits`** flags Arabic's dual ("2-week run" → "فترة من أسبوعين"): a deliberate
+  grammatical rewording, kept.
+- **Haitian Creole has no ICU data**: `format.ts` builds Kreyòl dates from `HT_MONTHS`;
+  `audit:daterender -- --lang ht` proves it.
+- **`audit:moneyrender`** may flag Latest News headlines; those are never localized and are
+  not a finding.
+
+## Deliberately cannot
+
+Edit app code, use a third-party camp listing, build on a past season, ship a builder for a
+partly priced catalog, invent a rate or a lunch rule the school does not publish, decide a
+live-page-vs-brochure disagreement on its own, name a student, or deploy.
