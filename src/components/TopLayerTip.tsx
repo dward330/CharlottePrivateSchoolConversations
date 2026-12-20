@@ -100,11 +100,13 @@ export function TopLayerTip({ idPrefix, className, ariaLabel, trigger, children,
     scheduleClose()
   }
   const onEnter = (e: PointerEvent) => {
-    if (tapToggle) {
-      lastPointer.current = e.pointerType
-      if (e.pointerType !== 'mouse') tapWasOpen.current = isOpen()
-    }
+    if (tapToggle && e.pointerType !== 'mouse') tapWasOpen.current = isOpen()
     open()
+  }
+  // Every mouse or touch click starts with a pointerdown; Enter and Space do not,
+  // so an empty kind at click time means the keyboard.
+  const onDown = (e: PointerEvent) => {
+    lastPointer.current = e.pointerType
   }
   const onClick = () => {
     if (!tapToggle) return
@@ -119,7 +121,7 @@ export function TopLayerTip({ idPrefix, className, ariaLabel, trigger, children,
   // tapToggle: a tap outside the trigger and the tip, or Escape, closes it.
   useEffect(() => {
     if (!tapToggle) return
-    const onDown = (e: Event) => {
+    const onOutside = (e: Event) => {
       const t = e.target as Node | null
       if (!isOpen() || !t) return
       if (btnRef.current?.contains(t) || tipRef.current?.contains(t)) return
@@ -132,11 +134,11 @@ export function TopLayerTip({ idPrefix, className, ariaLabel, trigger, children,
     const onScroll = () => {
       if (isOpen()) place()
     }
-    document.addEventListener('pointerdown', onDown, true)
+    document.addEventListener('pointerdown', onOutside, true)
     document.addEventListener('keydown', onKey)
     window.addEventListener('scroll', onScroll, { capture: true, passive: true })
     return () => {
-      document.removeEventListener('pointerdown', onDown, true)
+      document.removeEventListener('pointerdown', onOutside, true)
       document.removeEventListener('keydown', onKey)
       window.removeEventListener('scroll', onScroll, { capture: true })
       clearClose()
@@ -155,6 +157,7 @@ export function TopLayerTip({ idPrefix, className, ariaLabel, trigger, children,
         onPointerLeave={tapToggle ? onLeave : scheduleClose}
         onFocus={open}
         onBlur={scheduleClose}
+        onPointerDown={tapToggle ? onDown : undefined}
         onClick={tapToggle ? onClick : undefined}
       >
         {trigger}

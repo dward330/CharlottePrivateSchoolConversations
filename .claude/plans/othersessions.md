@@ -1,6 +1,6 @@
 ---
 name: othersessions
-title: "Summer Schedule Builder: an 'also offered in another session' icon with a legend, and the category tag on scheduled camps"
+title: "Summer Schedule Builder: an 'also offered in another session' +N count badge with a legend, and the category tag on scheduled camps"
 status: in-progress
 phases: 2
 created: 2026-12-20
@@ -8,22 +8,24 @@ branch: feat/othersessions
 prs: []
 ---
 
-# Summer Schedule Builder: "also in another session" icon + category tag on scheduled camps
+# Summer Schedule Builder: "also in another session" count badge + category tag on scheduled camps
 
 ## Goal
 
 Two small additions to the Summer Schedule Builder card (Providence Day and Cannon today):
 
-1. **A colored icon on a picker row when the same camp is also offered in another session.**
-   When a parent sees a clash or a full week, the icon tells them they can take this camp in
-   a different week instead. Hovering, focusing or tapping the icon names the other
-   sessions. A one-line **legend at the top of the list** explains the icon.
+1. **A colored mark on a picker row when the same camp is also offered in another session.**
+   It is a blue `+N` count badge, N being the other sessions (chosen at the design stop; the
+   first draft was an icon, see Decisions). When a parent sees a clash or a full week, the
+   badge tells them they can take this camp in a different week instead. Hovering, focusing
+   or tapping it names the other sessions. A one-line **legend at the top of the list**
+   explains it.
 2. **The camp's category tag (e.g. "STEM", "Sports & Games") on each camp block in the
    By week view**, the same grey tag the picker row shows. A parent then knows what kind of
    camp each pick is without going back to the list.
 
 It worked when, on both schools and in a phone-width browser, every qualifying row shows the
-icon and its tip lists exactly the sessions the engine computes. The legend must appear above
+badge and its tip lists exactly the sessions the engine computes. The legend must appear above
 the list, and every By week block must show its camp's category label in the current
 language.
 
@@ -49,7 +51,7 @@ and the user asked explicitly that **the design artifacts be updated too** (see 
 - **Category labels are already translated.** `program` reaches the builder through the same
   object the Catalog card uses (`SummerPrograms.tsx:687`). The overlays already carry every
   `catalog.camps[i].categoryLabel` path (847 entries in `summer-programs.es.json`), so the tag in
-  a week block needs **no new translation**. Only the legend and the icon's tip are new chrome.
+  a week block needs **no new translation**. Only the legend, the badge's `+N` (`alsoBadge`) and its tip are new chrome.
 - **The engine:** [`src/lib/summerSchedule.ts`](../../src/lib/summerSchedule.ts) is pure (types
   only, loaded by `node --test scripts/summer_schedule.test.mjs`). Relevant exports:
   `BuilderCamp` (`id`, `name`, `offerings: {session,start,end}[]`, `run?: number[]`,
@@ -106,8 +108,8 @@ and the user asked explicitly that **the design artifacts be updated too** (see 
 
 ## Decisions
 
-- **Which rows get the icon (user, 2026-12-20: "same name, fits camper").** A row in session
-  *w* gets the icon when some session other than *w* offers a camp with **exactly the same
+- **Which rows get the badge (user, 2026-12-20: "same name, fits camper").** A row in session
+  *w* gets the badge when some session other than *w* offers a camp with **exactly the same
   `name`** that would suit this camper:
   - Candidates are every `ctx.camps` row whose `name === camp.name`, the row itself included.
     Exact match only: a `(G)` / `(B)` variant is a different camp, and that is correct.
@@ -123,10 +125,10 @@ and the user asked explicitly that **the design artifacts be updated too** (see 
     row's range**. A grade school uses `gradeMin..gradeMax`. An age school uses
     `ageMin..ageMax`, and a row with no age fields (listed by grade) overlaps everything,
     matching how `camperMismatch` treats it.
-  - The result is a sorted, de-duplicated `number[]` of sessions. The icon shows when it is
+  - The result is a sorted, de-duplicated `number[]` of sessions. The badge shows when it is
     non-empty. It also shows on a row already added ("Added") and on a "Running since" row,
     because the information is still true there.
-- **The icon is a tip trigger, not a link (user: "icon only, with hover text").** It names the
+- **The badge is a tip trigger, not a link (user: "icon only, with hover text").** It names the
   other sessions in a tip and does not jump the picker. The trigger's `aria-label` carries the
   same sentence, so a screen reader hears it without opening the tip.
 - **Tap must work.** A phone has no hover. The plan adds an opt-in `tapToggle` prop to
@@ -182,7 +184,7 @@ and the user asked explicitly that **the design artifacts be updated too** (see 
 
 ## Out of scope
 
-- Jumping to the other session from the icon. The user chose hover/tap text only.
+- Jumping to the other session from the badge. The user chose hover/tap text only.
 - A category tag in the By month view or on the printed plan.
 - Showing other times **within the same session**, or prices, in the tip.
 - Any change to the Catalog card (`the-camp-catalog`) or the Cost Planner.
@@ -257,7 +259,7 @@ and the user asked explicitly that **the design artifacts be updated too** (see 
    Clean the listeners up on close and on unmount. Update the component's doc comment to say
    it opens on hover, focus and (opt-in) tap.
 
-6. **The icon and legend in `SessionPicker`** (`src/components/SummerScheduleBuilder.tsx`):
+6. **The badge and legend in `SessionPicker`** (`src/components/SummerScheduleBuilder.tsx`):
    - Compute `also = new Map(rows.map((c) => [c.id, otherSessions(st.plan, ctx, c, w)]))`
      per render (rows are already filtered).
    - In the camp cell, right after the `<strong className="as-class-name">`, render, when
@@ -374,11 +376,11 @@ week blocks are already translated research prose, and the extractor sees nothin
 | `src/lib/summerSchedule.ts` | edit: new pure `otherSessions()` |
 | `scripts/summer_schedule.test.mjs` | edit: `also …` unit tests |
 | `src/components/TopLayerTip.tsx` | edit: opt-in `tapToggle` |
-| `src/components/SummerScheduleBuilder.tsx` | edit: icon + tip + legend in `SessionPicker`, tag in `WeekView` blocks, `AlsoBadge` |
+| `src/components/SummerScheduleBuilder.tsx` | edit: badge + tip + legend in `SessionPicker`, tag in `WeekView` blocks, `AlsoBadge` |
 | `src/index.css` | edit: `--su-sb-also`, `.su-sb-also`, legend, block tag |
 | `src/locales/en.json` | edit: `alsoTip_one/_other`, `alsoLegend`, `alsoBadge` (Phase 1) |
 | `src/locales/{es,bn,ht,te,fr,fa,it,hi,ar}.json` | edit: same keys translated (Phase 2) |
-| `scripts/audit_summer_builder.mjs` | edit: icon, legend, tip, touch, block-tag assertions |
+| `scripts/audit_summer_builder.mjs` | edit: badge, legend, tip, touch, block-tag assertions |
 | `.claude/docs/design-sync.md` | edit: four rows + capture `--sha`/`--interactive` |
 | `CLAUDE.md` | edit: one sentence in the Summer Schedule Builder paragraph |
 | design project `61c27c59…` | `Summer Schedule Builder Card`, `… - Ages and Lunch Options` designed then re-captured; `… - Cannon` re-captured; `Summer Programs Section` re-captured if changed |
@@ -402,11 +404,11 @@ week blocks are already translated research prose, and the extractor sees nothin
       320/360/390 px with the picker and the week view open, and no misplaced marks in fa/ar
       around the new chip or tip.
 - [ ] **Browser look (Claude in Chrome or headed Playwright), Providence Day and Cannon:**
-      - the legend sits above the list, and the icon color is distinct from the red conflict
+      - the legend sits above the list, and the badge color is distinct from the red conflict
         and green OK in light and dark theme;
-      - a row with an icon lists the right sessions: spot-check two rows by hand against the
+      - a row with a badge lists the right sessions: spot-check two rows by hand against the
         catalog;
-      - choosing a grade or age changes which rows carry the icon;
+      - choosing a grade or age changes which rows carry the badge;
       - at 390 px a tap opens the tip, and it stays open until a tap elsewhere;
       - a long Providence Day category label wraps inside its week block without widening the
         week grid;
@@ -459,3 +461,16 @@ week blocks are already translated research prose, and the extractor sees nothin
   skip-field chrome promises, so it is not a new-key gate (a known property, not a defect);
   the plan's Verification expected a report there. Phase 2 must add the keys to the nine
   catalogs by the plan's list, not by that report.
+- **Escape closes the tip but does not move focus back to the badge.** Step 5 asked for both.
+  Focusing the badge opens its tip (`onFocus`), so moving focus there on Escape would reopen
+  the tip it just closed. When focus is already on the badge, it simply stays there. The
+  outside-tap and Escape listeners are registered per badge for as long as it is mounted
+  (about 16 to 23 in one session's list), not only while its tip is open; each returns at once
+  when its own tip is closed. (Review pass 1, finding R4.)
+- **A mouse click on a badge always keeps its tip open.** Pass 1 (R5) found that a second
+  mouse click closed it; the pointer kind is now read on `pointerdown`, which every mouse or
+  touch click has and a keyboard Enter or Space does not.
+- **`audit:mobile` passes (full sweep). `audit:rtlpunct` reports 4 findings, all expected in
+  Phase 1:** the new legend is still English in fa and ar on both schools, and an English
+  sentence in a right-to-left page draws its final period on the left. Phase 2 translates it,
+  and **must re-run `npm run audit:rtlpunct` and get 0** before the PR merges.
