@@ -7,7 +7,7 @@
 Every level and category of school data this app presents, derived from the code that
 defines it. This is the answer to "what do we hold on a school, and where does it live?"
 
-**13 schools × 15 research areas**, 617 ingested research documents.
+**13 schools × 15 research areas**, 618 ingested research documents.
 
 This file is **generated**. Adding a research area, a card, or a Compare row updates it
 on the next `npm run schema`; `npm run check:schema` fails the build if it has drifted,
@@ -58,7 +58,7 @@ exists yet and **the section does not render at all** for that school.
 | Research area | Slug | Cannon | Carmel Christian | Charlotte Catholic High | Charlotte Christian | Charlotte Country Day | Charlotte Latin | Charlotte Preparatory | Covenant Day | Davidson Day | Gaston Day | Hickory Grove Christian | Providence Day | Trinity Episcopal |
 |---|---|--:|--:|--:|--:|--:|--:|--:|--:|--:|--:|--:|--:|--:|
 | School at a Glance | `school-at-a-glance` | 1 | — | 1 | 1 | 1 | 1 | — | — | 1 | — | — | 1 | — |
-| Admissions | `admissions` | 1 | 1 | — | 2 | 3 | 2 | 2 | 2 | — | 1 | 4 | 3 | 2 |
+| Admissions | `admissions` | 1 | 1 | 1 | 2 | 3 | 2 | 2 | 2 | — | 1 | 4 | 3 | 2 |
 | Course Offerings | `course-offerings` | 2 | 2 | 2 | 2 | 2 | 2 | 1 | 4 | 2 | 1 | 3 | 4 | 2 |
 | Global Exposure | `international-travel` | 2 | — | — | 2 | 2 | 2 | — | — | 2 | — | — | 7 | — |
 | Learning Support & Student Services | `learning-support` | 2 | — | 2 | — | 2 | — | — | — | 2 | — | 1 | 2 | — |
@@ -94,7 +94,7 @@ research dossier folds in behind a structured card.
 
 | Card key | Label | Schools | Distinct subtopic phrasings |
 |---|---|--:|--:|
-| `redesign-research` | Admissions Research Dossier (2026) | 11/13 | 14 |
+| `redesign-research` | Admissions Research Dossier (2026) | 12/13 | 14 |
 
 ### Course Offerings `course-offerings`
 
@@ -1004,7 +1004,7 @@ ties every date and fee in a cell, sub-line or tooltip to the source above, so a
 guide or a new cycle fails until Compare follows. The rows are out of the `/add-school` row
 floor (`FLOOR_EXCLUDED_TOPICS`); the area still counts.
 
-**Schools with data:** 11/13 — absent: `charlotte-catholic`, `davidson-day`
+**Schools with data:** 12/13 — absent: `davidson-day`
 
 <details><summary>Types defined in <code>admissionsPrograms.ts</code> (11)</summary>
 
@@ -2341,7 +2341,7 @@ date of the merge commit on `main` (day 1), and disappears in the visitor's brow
 from 00:00 UTC on day 31 with no redeploy. The pre-render and the design capture
 suppress every flag, so no static page or design file carries one.
 
-Entries today: 32. `npm run check:newcontent` (in the build) fails on a bad
+Entries today: 33. `npm run check:newcontent` (in the build) fails on a bad
 date, an unknown school, an area the school does not hold, a card key that is not
 that area's, a Compare cell that does not exist, or a duplicate; it lists expired
 entries as safe to delete and suggests school, area and Compare-cell entries for
@@ -2381,6 +2381,7 @@ additions that have none (never a card entry: add those by hand).
 | area | `carmel-christian` | `admissions` | — | 2026-12-19 |
 | area | `cannon` | `admissions` | — | 2026-12-19 |
 | area | `gaston-day` | `admissions` | — | 2026-12-19 |
+| area | `charlotte-catholic` | `admissions` | — | 2026-12-19 |
 
 ## 6. Adding to the schema
 

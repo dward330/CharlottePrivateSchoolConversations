@@ -767,6 +767,8 @@ export const PATH_OVERRIDES = new Map([
   // Gaston Day's first band, Early School (`pspk`: Preschool and Pre-K); its
   // other three reuse `ls`, `ms` and `us`. Unregistered means unextracted.
   ['comparison.rows[].cells.pspk', true],
+  // Charlotte Catholic's first band, Grades 9-12 (`g912`); its second reuses `intl`.
+  ['comparison.rows[].cells.g912', true],
 
   /* ------------------------------------------- high school placement -- */
 
