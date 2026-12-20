@@ -211,7 +211,7 @@ export const charlotteCatholic: AdmissionsProgram = {
             tag: PRIORITY_TAG,
             tagKind: 'accent',
             detail:
-              'A **principal recommendation**, completed by the principal, assistant principal or counselor. And a **teacher recommendation**, from the teacher of that course. Both are sent through the link in your portal.',
+              'A **principal recommendation**, completed by the principal, assistant principal or counselor. And a **teacher recommendation**, from one of your child’s current teachers. Both are sent through the link in your portal.',
           },
           {
             title: 'Meet the priority deadline',
@@ -244,7 +244,7 @@ export const charlotteCatholic: AdmissionsProgram = {
         watchOuts: [
           {
             kicker: 'The order of priority',
-            text: 'In the priority round, places go first to **siblings of current MACS students**, then **children of MACS staff**. Next come **participating Catholics**: first of the school’s parish or a parish without a school, then of a parish with its own school. Catholics from outside Mecklenburg County and nearby areas follow. **Non-participating Catholic and community families** come last.',
+            text: 'In the priority round, places go first to **siblings of current MACS students**, then **children of MACS staff**. Next come **participating Catholics**: first of the school’s parish or a parish without a school, then of a parish with its own school who apply to another school. Participating Catholics from outside Mecklenburg County and nearby areas follow. **Non-participating Catholic and community families** come last.',
           },
           {
             kicker: 'Offers depend on this school year',
@@ -271,7 +271,7 @@ export const charlotteCatholic: AdmissionsProgram = {
             due: 'Last Mon. in Oct.',
           },
           {
-            action: 'Upload the Parish Participation Voucher',
+            action: 'Catholic families: upload the Parish Participation Voucher',
             detail: 'Signed by your pastor, for priority placement and the Catholic tuition rate.',
             due: 'End of Feb 2027',
           },
@@ -311,7 +311,7 @@ export const charlotteCatholic: AdmissionsProgram = {
         deadlines: [
           { value: 'Grades 9–10', label: 'the only grades open to international students' },
           { value: 'TOEFL iBT 87', label: 'minimum score · iTEP Slate and TOEFL Junior also accepted' },
-          { value: 'Paid in full', label: 'international tuition, before enrollment' },
+          { value: 'Paid in full', label: 'international tuition · no due date published' },
         ],
         steps: [
           {
@@ -395,7 +395,7 @@ export const charlotteCatholic: AdmissionsProgram = {
           {
             action: 'Pay tuition in full',
             detail: '$23,562 for 2026–27. No due date is published.',
-            due: 'Before enrolling',
+            due: 'Not published',
           },
         ],
       },
@@ -445,8 +445,9 @@ export const charlotteCatholic: AdmissionsProgram = {
             intl: 'Birth and baptismal certificates, health form and immunizations · I-20 info sheet, guardianship letter, passport, student visa, I-94 and health insurance',
           },
         },
+        { label: 'Interview or shadow day', cells: { all: 'Not stated' } },
         { label: 'Application fee', cells: { all: '$120 per student' } },
-        { label: 'Testing fee', cells: { all: 'Not stated · no admission test' } },
+        { label: 'Testing fee', cells: { all: 'Not stated · no entrance test for grades 9–12' } },
         {
           label: 'Enrollment deposit',
           cells: { all: '$150 per new student (2026–27 Continuous Enrollment Fee), non-refundable' },

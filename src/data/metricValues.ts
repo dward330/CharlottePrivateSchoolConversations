@@ -3176,7 +3176,7 @@ export const VALUE_METRICS: ValueMetric[] = [
     textValues: true,
     values: {
       'carmel-christian': 'Christ-following families',
-      'charlotte-catholic': 'Not stated',
+      'charlotte-catholic': 'Catholics first',
       'charlotte-christian': 'Not stated',
       'covenant-day': 'One Christian parent',
       'hickory-grove-christian': 'Not stated',
@@ -3192,7 +3192,7 @@ export const VALUE_METRICS: ValueMetric[] = [
       },
       'charlotte-catholic': {
         kind: 'scope',
-        text: 'The public pages do not say whether a family must be Catholic to apply. The handbook says “not all our students are Catholic”.',
+        text: 'MACS, which handles admissions, puts participating Catholics ahead of non-participating Catholic and community families. The handbook says “not all our students are Catholic”.',
       },
       'charlotte-christian': {
         kind: 'scope',
@@ -3222,7 +3222,7 @@ export const VALUE_METRICS: ValueMetric[] = [
     textValues: true,
     values: {
       'carmel-christian': 'Required',
-      'charlotte-catholic': 'Not stated',
+      'charlotte-catholic': 'For Catholic priority',
       'charlotte-christian': 'Not stated',
       'covenant-day': 'Required',
       'hickory-grove-christian': 'Required',
@@ -3239,7 +3239,7 @@ export const VALUE_METRICS: ValueMetric[] = [
       },
       'charlotte-catholic': {
         kind: 'scope',
-        text: 'The public pages do not say whether admission asks for a pastor’s letter or proof of parish membership.',
+        text: 'MACS, which handles admissions, asks Catholic families for a Parish Participation Voucher signed by their pastor, for priority placement and the Catholic tuition rate.',
       },
       'charlotte-christian': {
         kind: 'scope',
