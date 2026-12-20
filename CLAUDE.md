@@ -439,6 +439,23 @@ card by card, so the next school can see what the others hold.
 See [`.claude/skills/school-at-a-glance/SKILL.md`](.claude/skills/school-at-a-glance/SKILL.md)
 and [`src/data/schoolGlance/README.md`](src/data/schoolGlance/README.md).
 
+### Summer Schedule Builder card — `/summer-schedule-builder`
+
+**The Summer Schedule Builder** is the third Summer Programs card (plan `schedulebuilder`,
+PR #606, 2026-12-20), Providence Day first. A parent picks real camps session by session and
+gets a week and month view, a total for tuition, care, lunch and registration, every clash
+marked "Conflict", and a one-page printed plan. It is data-driven: the card renders when a
+school's module has `catalog`, `costPlanner` and `scheduleBuilder`, and `check:summerbuilder`
+(in the build) holds each camp row's builder fields to its display fields and the builder's
+rates to the Cost Planner's. **The builder and the Catalog are one list, so a school gets the
+builder only with its full priced slate, never a sample.** The engine
+(`src/lib/summerSchedule.ts`) encodes Providence Day's rules (weekly care with a cheaper
+combined rate; lunch included for a full day or a morning plus an afternoon camp), so a school
+that differs needs an engine change, never bent data. `/summer-schedule-builder` reads a
+school's live summer pages and brochure in Claude in Chrome, scores a go / no-go and hands off
+to `/plan`. See
+[`.claude/skills/summer-schedule-builder/SKILL.md`](.claude/skills/summer-schedule-builder/SKILL.md).
+
 ### Re-checking a school's website — `/site-recheck`
 
 **A school's site can move or change under the app, and no build gate can see it.** Every

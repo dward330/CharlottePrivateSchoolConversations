@@ -7,7 +7,7 @@
 > materially changed gets recorded here **in the same PR that changes it** — see
 > [Maintaining this index](#maintaining) at the bottom.
 
-**21 active** · 0 retired · Last updated **2026-12-19**
+**22 active** · 0 retired · Last updated **2026-12-20**
 
 ---
 
@@ -32,6 +32,7 @@
 | ✝️ | [`faith-life`](#faith-life) | A faith-based school's own site → two research passes → go/no-go → Faith & Spiritual Life plan | ❌ Never | — |
 | 🏛️ | [`school-at-a-glance`](#school-at-a-glance) | The school's own live site → every basic fact (size, faculty, who stays, governance, finances, history) → go/no-go → School at a Glance plan | ❌ Never | — |
 | 🏆 | [`wells-fargo-cup`](#wells-fargo-cup) | Official Cup tables → go/no-go → next school's Cup card plan | ❌ Never | — |
+| 🗓️ | [`summer-schedule-builder`](#summer-schedule-builder) | The school's live summer pages + brochure → shape fit → go/no-go → Summer Schedule Builder plan | ❌ Never | — |
 | 📣 | [`cup-episode`](#cup-episode) | One Cup division → podcast | ❌ Generates files | Single |
 | 💡 | [`episode-ideas`](#episode-ideas) | What should the show cover next? → ranked, de-duplicated episode ideas | ❌ Never | — |
 | 🧭 | [`research-area-ideas`](#research-area-ideas) | What should the school pages cover next? → ranked new research areas, each backed by 2+ schools' own sites | ❌ Never | — |
@@ -867,6 +868,55 @@ Cup for <school>", "add the next school to the Cup card".
 
 **Deliberately cannot:** edit app code, use an estimate for an unverified season, list a
 "recurring point source" with no confirmed year, or deploy.
+
+---
+
+<a id="summer-schedule-builder"></a>
+
+## 🗓️ `summer-schedule-builder`
+
+**Add the Summer Programs area's third card, The Summer Schedule Builder, to another school:
+transcribe its full priced camp slate from its own live pages and brochure, check its summer
+fits the builder's shape, and hand a GO to `/plan`.**
+
+`.claude/skills/summer-schedule-builder/SKILL.md` · added 2026-12-20
+
+The card (plan `schedulebuilder`, PR #606, Providence Day first) lets a parent set a rising
+grade, pick real camps session by session, and see the plan by week and by month with a
+total for tuition, care, lunch and registration; clashes are flagged "Conflict"; a clean plan
+prints on one Letter page. It is data-driven: a school's card turns on when its module has
+`catalog`, `costPlanner` and `scheduleBuilder`, and `check:summerbuilder` holds every row's
+builder fields (`amount`, `gradeMin`/`gradeMax`, `offerings`, `run`) to its display fields and
+the builder's rates to the Cost Planner's. So a school that fits needs data only.
+
+**Use it when** a school should get the builder: `/summer-schedule-builder`, "add the schedule
+builder for <school>", "which schools could get the schedule builder".
+
+| Step | What it does |
+|---|---|
+| **1** | Asks which school; surveys every summer module by script; stops on a school not in the app, without a Catalog and Cost Planner, or that already has the builder. |
+| **2** | Reads the summer site, session pages, rates, lunch and terms pages, and (after asking) the current brochure and camp planner PDFs, in Claude in Chrome. |
+| **3** | Transcribes **every** priced row: sessions with the block per session, rising grades, price, (G)/(B), NEW, audition, multi-week runs; cross-checks each against the live session pages. |
+| **4** | Checks the shape: week-long sessions, one price per row, rising grades, weekly Before/After/combined care, the lunch rule, one registration fee, one camp-day frame. |
+| **5** | Reports **GO / NO-GO** with counts: GO needs every priced row complete, every session's camp days, the five rates, and no shape gap. |
+| **6–7** | Writes the transcription record to `source-material/summer-programs/<slug>/` and invokes `/plan` with a two-phase brief (catalog + planner refresh, `scheduleBuilder`, Compare cells, NEW flag, generalizing `audit:summerbuilder`, and the Phase 2 translation traps). |
+
+> **⚠️ Never bend a school to fit.** The engine encodes Providence Day's rules (weekly care
+> with a cheaper combined rate; lunch included for a full day or a morning plus an afternoon
+> camp). Inventing a rate or dropping unpriced rows makes the card wrong while every check
+> passes, so a mismatch is reported as an engine change, which is new logic and goes through
+> the design project first.
+
+> **⚠️ Brochure traps.** Session marks may be glyphs or text, placed by x-coordinate and
+> verified on a rendered page; multi-week camps hide in merged cells; NEW may be colour only;
+> names can lose commas; a short week can drop a Monday, so sessions carry explicit dates.
+
+> **🔒 Live page beats PDF unless the user says otherwise.** Providence Day's brochure-first
+> exception was the user's call for that school only.
+
+**Deliberately cannot:** edit app code, use a third-party camp listing, build on a past
+season, ship a builder for a partly priced catalog, invent a rate or lunch rule, decide a
+live-page-vs-brochure disagreement alone, name a student, or deploy.
 
 ---
 
