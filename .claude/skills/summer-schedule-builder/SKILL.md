@@ -215,7 +215,7 @@ multi-week run with its dates. What Providence Day taught:
 
 ## Step 4 — Does the school fit the builder's shape?
 
-The engine encodes weekly care with a combined rate, and reads the camper basis, the lunch rule and options, and the registration basis from data (plan `buildershape`). Check each; a **no** is a shape gap.
+The engine encodes weekly care, with a combined rate where the school publishes one, and reads the camper basis, the lunch rule and options, and the registration basis from data (plan `buildershape`). Check each; a **no** is a shape gap.
 
 | # | The engine assumes | If the school differs |
 |---|---|---|

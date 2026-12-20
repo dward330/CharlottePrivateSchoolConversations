@@ -713,7 +713,7 @@ Mechanism: `.claude/docs/prose-translation-architecture.md`, plus Phase 2 of
 - **Step 15:** `data_dependents.json`'s `summer-programs` rates entry now names
   `registrationRise`.
 - **Step 16:** `npm run build` stops at `check:live` until Phase 2 (187 stale entries per
-  locale: the 2026 catalog, planner and Compare strings), as in plans `schedulebuilder` and
+  locale, 191 after review pass 1's fixes: the 2026 catalog, planner and Compare strings), as in plans `schedulebuilder` and
   `cannonschedulebuilder`. Every gate before it passed in the run, and every gate after it was
   run on its own and passes. `check:metrics` exits 1 only on the pre-existing Sports record;
   `check:quals` flags one Carmel Christian Arts cell this branch does not touch.

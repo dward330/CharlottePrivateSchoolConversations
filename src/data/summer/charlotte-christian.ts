@@ -2099,7 +2099,7 @@ export const charlotteChristian: SummerProgram = {
         label: 'Half-day, $190 tier',
         panelLabel: 'Half-day camp · $190 tier',
         price: 190,
-        detail: '17 of the 144 weekly camp offerings, 8 of them sports camps.',
+        detail: '17 of the 144 weekly camp offerings, 8 of them in six sports camps.',
       },
       {
         id: 'standard',
