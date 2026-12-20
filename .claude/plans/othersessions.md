@@ -139,12 +139,21 @@ and the user asked explicitly that **the design artifacts be updated too** (see 
   `listJoin` (already in the component, using `Intl.ListFormat`) and the noun through
   i18next `count`. The design step may refine the wording; use the design's final wording.
 - **The legend sits at the top of the list.** It is one line placed directly above the picker
-  table, after the count line, and reads: "[icon] Also offered in another session. Hover over
-  or tap the icon to see which." It shows only when at least one listed row carries the icon;
-  a legend for an icon that is not on screen is noise.
-- **Icon look (the design step settles it, these are the defaults).** It is a small inline SVG
-  "repeat" glyph (two curved arrows), about 14 px, `aria-hidden` inside its button. It placed
-  right after the camp name, before the category tag. Its color is **one fixed color, never the
+  table, after the count line, and reads: "[+2 badge] The number is how many other sessions
+  offer the same camp. Hover over or tap it to see which." (settled at the design stop,
+  2026-12-20). The badge in the legend is a fixed sample, always `+2`. The legend shows only
+  when at least one listed row carries the badge; a legend for a badge that is not on screen
+  is noise.
+- **The "icon" is a count badge (user, 2026-12-20, option C of four).** The user rejected the
+  first design's repeat-arrows glyph ("I don't think it represents what it's supposed to") and
+  picked, from stacked calendars / calendar with dates / count badge / two copies, the
+  **count badge**: a small filled pill reading `+N`, where N is the number of OTHER sessions
+  (`otherSessions(...).length`), white bold text on `--su-sb-also` (dark theme: dark text on
+  the light blue). The text comes from the key `alsoBadge` (`"+{{n}}"`), digits as plain
+  Western numerals the way `sessionN` already prints them in every locale, and the pill is
+  `direction: ltr; unicode-bidi: isolate` so fa/ar never show `4+`. The pill is
+  `aria-hidden` inside its button; the button's `aria-label` is the tip. It sits right after
+  the camp name, before the category tag. Its color is **one fixed color, never the
   school brand** (brands vary, and Providence Day's is close to red). It is never
   `--su-sb-bad` red or `--su-sb-ok` green, since those mean conflict and OK. Add
   `--su-sb-also` beside the other `--su-sb-*` variables, with a dark-theme value, and keep it at
@@ -254,15 +263,14 @@ and the user asked explicitly that **the design artifacts be updated too** (see 
    - In the camp cell, right after the `<strong className="as-class-name">`, render, when
      `also.get(c.id)?.length`, a `TopLayerTip` with
      `idPrefix={`su-sb-also-${c.id}`}`, `className="su-sb-also"`, `tapToggle`,
-     `ariaLabel={tip}` and `trigger={<AlsoIcon />}`, and `{tip}` as its child, where
+     `ariaLabel={tip}` and `trigger={<AlsoBadge n={list.length} />}`, and `{tip}` as its child, where
      `tip = t(`${B}alsoTip`, { count: list.length, sessions: listJoin(i18n.language, list.map(String)) })`.
      `listJoin` and `i18n` are in `ScheduleBuilderBody`; pass `listJoin` results down or call
      `useTranslation()` in `SessionPicker` as the file already does.
-   - `AlsoIcon` is a small local component returning the inline SVG (`aria-hidden="true"`,
-     `focusable="false"`, `width/height` 14, `stroke="currentColor"`), so the color comes
-     from CSS.
+   - `AlsoBadge` is a small local component returning
+     `<span className="su-sb-also-n" aria-hidden="true">{t(`${B}alsoBadge`, { n })}</span>`.
    - The legend: when any listed row has a non-empty list, render
-     `<p className="as-note text-muted su-sb-also-legend"><AlsoIcon /> {t(`${B}alsoLegend`)}</p>`
+     `<p className="as-note text-muted su-sb-also-legend"><AlsoBadge n={2} /> {t(`${B}alsoLegend`)}</p>`
      between the `as-count` line and the table.
 
 7. **The tag in `WeekView`'s `block()`**: after `.su-sb-block-top` and before
@@ -273,10 +281,15 @@ and the user asked explicitly that **the design artifacts be updated too** (see 
 
 8. **CSS** (`src/index.css`, beside the other `.su-sb-*` rules ~line 6400):
    - `--su-sb-also` in the light block and both dark blocks, next to `--su-sb-ok`.
-   - `.su-sb-also` reset the button (no border or background, `padding: 0 2px`,
-     `vertical-align: -2px`, `color: var(--su-sb-also)`, `cursor: help`), with a visible
-     `:focus-visible` outline.
-   - `.su-sb-also-legend svg { color: var(--su-sb-also); vertical-align: -2px; }`.
+   - `.su-sb-also` reset the button (no border or background, `padding: 0`,
+     `margin-inline-start: 6px`, `vertical-align: 1px`, `cursor: help`), with a visible
+     `:focus-visible` outline in `--su-sb-also`.
+   - `.su-sb-also-n`: the pill, as drawn in the design file (`padding: 1px 6px`,
+     `border-radius: 999px`, `background: var(--su-sb-also)`, `color: #fff`, bold 10.5px,
+     `white-space: nowrap`, `direction: ltr`, `unicode-bidi: isolate`); dark theme text
+     `#0b1220`. White on `#1f5fbf` and `#0b1220` on `#8ab8ff` both clear 4.5:1.
+   - `.su-sb-also-legend { display: flex; align-items: center; gap: 6px; }` and
+     `.su-sb-also-legend .su-sb-also-n { flex: none; }`.
    - `.su-sb-block-tag { margin-top: 3px; }` and
      `.su-sb-block .su-cat-tag { white-space: normal; margin-left: 0; overflow-wrap: anywhere; }`.
    - The tip reuses the global `.tip` styles; add nothing unless the design asks for it.
@@ -285,7 +298,8 @@ and the user asked explicitly that **the design artifacts be updated too** (see 
 9. **English chrome** in `src/locales/en.json` under `summerPrograms.builder`:
    - `alsoTip_one`: `"Also offered in Session {{sessions}}."`
    - `alsoTip_other`: `"Also offered in Sessions {{sessions}}."`
-   - `alsoLegend`: `"Also offered in another session. Hover over or tap the icon to see which."`
+   - `alsoLegend`: `"The number is how many other sessions offer the same camp. Hover over or tap it to see which."`
+   - `alsoBadge`: `"+{{n}}"`
 
    Use the design's final wording if it differs. The plain-language hook runs on `en.json`, so
    keep each sentence short.
@@ -295,6 +309,8 @@ and the user asked explicitly that **the design artifacts be updated too** (see 
     - in the first session with no camper chosen, the count of `.su-sb-also` triggers equals the
       number of listed rows for which `otherSessions` (imported from the engine, with the
       school's live catalog, as the audit already does for totals) is non-empty;
+    - each trigger's badge text is `+N` with N that row's engine list length (in `en`; in other
+      locales, the digits of N appear in it);
     - the legend is present exactly when that count is > 0;
     - focusing one trigger opens a tip whose text equals the `aria-label` and names the
       engine's sessions;
@@ -308,10 +324,10 @@ and the user asked explicitly that **the design artifacts be updated too** (see 
 11. **Docs.**
     - In `.claude/docs/design-sync.md`, update the four rows' notes and each capture command's
       `--sha`. Extend the `--interactive` text of the three builder captures with "the also-offered
-      icon's tip".
+      count badge's tip".
     - In `CLAUDE.md`'s *Summer Schedule Builder card* paragraph, add one sentence: a picker row
       whose camp (same name, fitting the camper) runs in another session shows the
-      also-offered icon, which names those sessions on hover, focus or tap, and each By week
+      also-offered count badge (`+N`, the number of other sessions), which names those sessions on hover, focus or tap, and each By week
       block carries the camp's category tag (plan `othersessions`).
 
 12. **Re-capture the design project** (`.claude/docs/design-sync.md`, with `npm run build &&
@@ -341,7 +357,7 @@ Chrome only: the three new keys go into the nine non-English catalogs per `TRANS
 `fa.json`, `it.json`, `hi.json` and `ar.json`. **No overlay work:** the category labels in the
 week blocks are already translated research prose, and the extractor sees nothing new.
 
-1. **Translate `alsoLegend` and `alsoTip`** into all nine catalogs under
+1. **Translate `alsoLegend` and `alsoTip`, and carry `alsoBadge` (`"+{{n}}"`, normally unchanged)** into all nine catalogs under
    `summerPrograms.builder`, with each language's plural forms (`ar`: `_zero/_one/_two/_few/_many/_other`;
    `fr`/`it`/`es`/`hi`/`bn`/`te`/`fa`/`ht` per i18next's CLDR rules). Keep `{{sessions}}`
    intact. Session numbers are interpolated digits and are never re-typed. Each language uses
@@ -358,9 +374,9 @@ week blocks are already translated research prose, and the extractor sees nothin
 | `src/lib/summerSchedule.ts` | edit: new pure `otherSessions()` |
 | `scripts/summer_schedule.test.mjs` | edit: `also …` unit tests |
 | `src/components/TopLayerTip.tsx` | edit: opt-in `tapToggle` |
-| `src/components/SummerScheduleBuilder.tsx` | edit: icon + tip + legend in `SessionPicker`, tag in `WeekView` blocks, `AlsoIcon` |
+| `src/components/SummerScheduleBuilder.tsx` | edit: icon + tip + legend in `SessionPicker`, tag in `WeekView` blocks, `AlsoBadge` |
 | `src/index.css` | edit: `--su-sb-also`, `.su-sb-also`, legend, block tag |
-| `src/locales/en.json` | edit: `alsoTip_one/_other`, `alsoLegend` (Phase 1) |
+| `src/locales/en.json` | edit: `alsoTip_one/_other`, `alsoLegend`, `alsoBadge` (Phase 1) |
 | `src/locales/{es,bn,ht,te,fr,fa,it,hi,ar}.json` | edit: same keys translated (Phase 2) |
 | `scripts/audit_summer_builder.mjs` | edit: icon, legend, tip, touch, block-tag assertions |
 | `.claude/docs/design-sync.md` | edit: four rows + capture `--sha`/`--interactive` |
@@ -418,5 +434,5 @@ week blocks are already translated research prose, and the extractor sees nothin
 
 ## Open questions
 
-- The icon glyph and exact color: **default:** a repeat-arrows SVG and a blue that clears
-  3:1 in both themes, as settled at the step 2 design stop.
+- ~~The icon glyph and exact color~~ **Settled 2026-12-20:** the count badge (option C), on
+  `#1f5fbf` light / `#8ab8ff` dark.
