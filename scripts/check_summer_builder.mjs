@@ -13,8 +13,10 @@
 // plan buildershape). An age row's English label must parse to exactly its
 // ageMin–ageMax; a row the school lists by grade carries no age fields and its
 // label must start "Rising "; a label with two ranges ("5-8 / 9-12") fails, so
-// every builder row is one brochure row. Lunch options are matched to the Cost
-// Planner's add-ons by id, and their prices must be equal.
+// every builder row is one brochure row. An age school must also set
+// `catalog.agesNotGrades` (and a grade school must not), so the Catalog and the
+// builder head the column alike; `ageAsOf` must be a real date. Lunch options are
+// matched to the Cost Planner's add-ons by id, and their prices must be equal.
 //
 // It imports src/data/summer/<slug>.ts directly (types-only imports), never
 // summerPrograms.ts, whose import.meta.glob cannot run under plain Node.

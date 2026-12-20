@@ -42,7 +42,7 @@ the reasoning behind every rule below, and its Phase 2 notes hold the translatio
 | each row, display fields | `name`, `desc`, `category`, `categoryLabel`, `grades`, `gradeLabel`, `dayLabel`, `price`, `hours`, `weeks` | what a parent matches against the brochure |
 | each row, builder fields | `amount` (USD number behind `price`), `gradeMin`/`gradeMax` (TK = −1, K = 0) in a grade school **or** `ageMin`/`ageMax` in an age school (none on a row the school lists by grade, whose label starts `Rising `), `offerings: [{ session, start, end }]` (24-hour numbers, 8.5 = 8:30), and where true `run` (multi-week, billed once in `run[0]`), `girlsOnly`, `boysOnly`, `audition`, `lunchIncluded` (the camp's own price includes lunch) | `check:summerbuilder`, row by row, against the display fields (an age label must parse to exactly `ageMin`–`ageMax`) |
 | `scheduleBuilder.season` | `year` and every session's **explicit camp days** (`'YYYY-MM-DD'`), never "N days, Friday off" | `check:summerbuilder` (one Mon–Fri week, ascending, no weekend, in `year`) |
-| `scheduleBuilder.basis`, `ageAsOf` | `'grade'` (default) or `'age'`; for an age school, the date age is counted on (`'YYYY-MM-DD'`) **only if the school publishes one**, else absent and the card says it is not stated | `check:summerbuilder` (`ageAsOf` ISO, age schools only) |
+| `scheduleBuilder.basis`, `ageAsOf` | `'grade'` (default) or `'age'`; for an age school, the date age is counted on (`'YYYY-MM-DD'`) **only if the school publishes one**, else absent and the card says it is not stated. An age school also sets the Catalog's `catalog.agesNotGrades: true`, so both cards head the column "Ages" | `check:summerbuilder` (`ageAsOf` a real ISO date, age schools only; `basis: 'age'` exactly when `catalog.agesNotGrades`) |
 | `scheduleBuilder.rates` | `beforeCare`, `afterCare`, `completeCare`, `registration` as numbers | `check:summerbuilder`: equal to the Cost Planner's `before`/`after` add-ons, its registration fee, and a `$completeCare` in its fee notes |
 | `scheduleBuilder.lunch` | `included`: `'fullDayOrHalves'` (free with a full-day camp or a morning + an afternoon camp, Providence Day) or `'never'`; `options: [{ id, price }]`, alternatives (one a week), each `id` a Cost Planner add-on whose label the card shows | `check:summerbuilder`: at least one option, each id an add-on, each price equal to it |
 | `scheduleBuilder.registrationPer` | `'family'` (default) or `'camper'`, which only words the printed registration line | `check:summerbuilder` |
@@ -138,7 +138,7 @@ From them, establish:
 ## Step 3 — Transcribe the full priced slate
 
 Transcribe **every** priced row into the record's `## Camp Catalog` table: camp, category as
-the school's own site files it, rising grades, price, sessions, and the block per session
+the school's own site files it, rising grades or ages, price, sessions, and the block per session
 (Morning, Afternoon, Full Day, or the camp's own hours), plus (G)/(B), NEW, audition and any
 multi-week run with its dates. What Providence Day taught:
 
@@ -168,7 +168,8 @@ multi-week run with its dates. What Providence Day taught:
   it lists by grade keeps that label (`Rising 12th`), gets no age fields and shows at every
   age (never converted to an age range the school does not publish). A label with two ranges
   (`5-8 / 9-12`) is two brochure rows: split it. Record the date age is counted on
-  (`ageAsOf`) only when the school states it.
+  (`ageAsOf`) only when the school states it. Set `catalog.agesNotGrades: true` too, so the
+  Catalog heads its column "Ages" like the builder (the check fails otherwise).
 - **Lunch:** record every lunch option the school sells (each must be a Cost Planner add-on)
   and its rule: included with a full day or two halves, or always charged. A camp whose own
   price includes lunch gets `lunchIncluded`.

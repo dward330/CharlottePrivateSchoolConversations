@@ -368,6 +368,8 @@ this one builds.
     - `sheetCamperAge`: "Camper age {{age}}"
     - `sheetLunchOption`: "{{label}} {{hours}} · {{price}}"
     - `sheetRegistrationCamper`: "Registration fee (once per camper, per season)"
+    - `noMatchAge`: "No camps match. Try another category, clear the search, or set the age to Any."
+      (added by review pass 1, #1; Phase 2 translates it with the rest)
 
     Use the design's final wording where it differs. Use i18next plurals, never a hand-rolled
     `s`. Keep the plain-language hook green.
