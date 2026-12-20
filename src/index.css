@@ -6479,6 +6479,43 @@ a.cs-college-name:focus-visible {
   .su-sb-tab:nth-child(-n + 3) { border-top: none; }
   .su-sb-tab:nth-child(3n + 1) { border-inline-start: none; }
 }
+@media (max-width: 720px) {
+  /* The picker stacks: one block per camp, so the price, hours, grades and the
+     Add button are never off-screen behind a 620px table (plan pickermobile;
+     the table stops fitting below 720px). Same DOM: the roles on the table keep
+     its semantics, and the clipped (never display: none) header still names
+     the columns to a screen reader. Layout "facts line", chosen by the user. */
+  .su-sb .su-catalog { min-width: 0; display: block; }
+  .su-sb .su-catalog thead { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+  .su-sb .su-catalog tbody { display: block; }
+  .su-sb .su-catalog tbody tr { display: flex; flex-wrap: wrap; align-items: center; column-gap: 10px; row-gap: 5px; padding: 10px 10px 11px; border-bottom: 1px solid var(--border); }
+  .su-sb .su-catalog tbody tr:last-child { border-bottom: none; }
+  .su-sb .su-catalog .as-td { display: block; padding: 0; border-bottom: none; }
+  /* The tint moves from the cells to the block. */
+  .su-sb .su-catalog tbody tr.is-selected { background: color-mix(in oklab, var(--accent) 10%, transparent); }
+  .su-sb .su-catalog tbody tr.is-selected .as-td,
+  .su-sb .su-catalog tbody tr:hover .as-td { background: none; }
+  /* 1. the camp. A long category tag wraps, as in the week blocks, or it runs
+     past a 320px screen. */
+  .su-sb .su-catalog .su-sb-camp { flex: 1 1 100%; min-width: 0; }
+  .su-sb .su-catalog .su-cat-tag { white-space: normal; overflow-wrap: anywhere; }
+  /* 2. the facts line: price, days and hours, grades or ages */
+  .su-sb .su-catalog .as-td-fee { order: 1; flex: none; text-align: start; font-family: var(--heading); font-weight: 600; font-size: 16px; }
+  .su-sb .su-catalog .su-sb-when { order: 2; flex: none; white-space: normal; }
+  .su-sb .su-catalog .su-sb-when br { display: none; }
+  .su-sb .su-catalog .su-sb-when span + br + span::before { content: ' · '; }
+  .su-sb .su-catalog .su-sb-grades { order: 3; flex: none; font-size: 12px; }
+  .su-sb .su-catalog .su-sb-grades[data-label]::before { content: attr(data-label); margin-inline-end: 5px; color: var(--muted); font-family: var(--heading); font-weight: 600; font-size: 10.5px; letter-spacing: 0.08em; text-transform: uppercase; }
+  /* 3. add / remove: at the end of the facts line when it fits, else on its own
+     line, with an overlap warning at its start */
+  .su-sb .su-catalog td.su-sb-act { order: 4; flex: 1 1 auto; margin-inline-start: auto; display: flex; flex-wrap: wrap; justify-content: flex-end; align-items: center; gap: 6px 8px; white-space: normal; }
+  .su-sb .su-catalog .su-sb-act-one { flex: 1 1 auto; justify-content: flex-end; gap: 8px; }
+  .su-sb .su-catalog .su-sb-act-one + .su-sb-act-one,
+  .su-sb .su-catalog .su-sb-act .su-sb-added + .su-sb-btn { margin-inline-start: 0; }
+  .su-sb .su-catalog .su-sb-btn { padding: 7px 14px; min-height: 36px; white-space: nowrap; }
+  .su-sb .su-catalog .su-sb-clash { max-width: none; margin-inline-end: auto; text-align: start; }
+  .su-sb-scroll { max-height: 440px; }
+}
 @media (max-width: 560px) {
   .su-sb-week { grid-template-columns: minmax(0, 1fr) auto; }
   .su-sb-week-slots { grid-column: 1 / -1; grid-row: 2; margin-top: 8px; }
@@ -6980,7 +7017,8 @@ a.cs-college-name:focus-visible {
 :root:is([lang='bn'], [lang='te'], [lang='fa'], [lang='hi'], [lang='ar']) .lang-row-label,
 :root:is([lang='bn'], [lang='te'], [lang='fa'], [lang='hi'], [lang='ar']) .lang-soon,
 :root:is([lang='bn'], [lang='te'], [lang='fa'], [lang='hi'], [lang='ar']) .nf-tab,
-:root:is([lang='bn'], [lang='te'], [lang='fa'], [lang='hi'], [lang='ar']) .nf-tag {
+:root:is([lang='bn'], [lang='te'], [lang='fa'], [lang='hi'], [lang='ar']) .nf-tag,
+:root:is([lang='bn'], [lang='te'], [lang='fa'], [lang='hi'], [lang='ar']) .su-sb .su-catalog .su-sb-grades[data-label]::before {
   letter-spacing: 0;
 }
 

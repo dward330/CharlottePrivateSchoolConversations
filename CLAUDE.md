@@ -460,7 +460,8 @@ neither, as at Cannon). A school that differs in another way still needs an
 engine change, never bent data. A picker row whose camp (same name, fitting the camper) also
 runs in another session carries a blue `+N` count badge, N being the other sessions, which
 names them on hover, focus or tap, and each By week block carries its camp's category tag
-(plan `othersessions`, `otherSessions()` in the engine). A dev-only harness (`/__dev/summer-builder/`, never shipped)
+(plan `othersessions`, `otherSessions()` in the engine). Below 720px the picker stacks into one block per camp (CSS only on the same table,
+plan `pickermobile`), so a phone needs no sideways scroll. A dev-only harness (`/__dev/summer-builder/`, never shipped)
 renders the card on an invented age school for browser checks, and `audit:summerbuilder --
 --school <slug>` drives any school's card. `/summer-schedule-builder` reads a
 school's live summer pages and brochure in Claude in Chrome, scores a go / no-go and hands off
