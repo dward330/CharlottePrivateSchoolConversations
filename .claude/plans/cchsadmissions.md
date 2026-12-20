@@ -1,7 +1,7 @@
 ---
 name: cchsadmissions
 title: Add the Admissions research area for Charlotte Catholic High School (Grades 9–12 · International)
-status: in-progress
+status: english-done
 phases: 2
 created: 2026-12-19
 branch: feat/cchsadmissions
@@ -540,8 +540,9 @@ Mechanism: `.claude/docs/prose-translation-architecture.md`; worked example: Pha
   no separate deadline or decision date is published, and aid "Not stated for international
   students" (the MACS pages do not say whether FIT reaches international students). The
   Hickory Grove precedent is the same (`intl: 'No separate international deadline is
-  published'`). The application fee, testing fee, enrollment deposit and recommendations rows
-  are `{ all }` (four); the table has 12 rows.
+  published'`). The recommendations, interview or shadow day (added in review pass 1),
+  application fee, testing fee and enrollment deposit rows are `{ all }` (five); the table
+  has 13 rows.
 - **Sources: 12, not 13.** New Family Resources is left off the card's source row: it holds
   only 2026 dates, none of which the card carries. The Parish Voucher page is kept (it backs
   the voucher step). The school Contact Us page is kept for the school address.
@@ -571,3 +572,85 @@ Mechanism: `.claude/docs/prose-translation-architecture.md`; worked example: Pha
   Charlotte Catholic's cells unchanged; no page errors. `audit:mobile --since 414e357f`: no
   broken card and no page overflow at 320/360/390px; the comparison table scrolls inside its
   card (+130px), as Gaston Day's does.
+
+### Faith & Spiritual Life changed too (review pass 1, #1, developer's pick; outside the plan's scope)
+
+The new guide contradicted Charlotte Catholic's Faith card on the same page: What It Asks of
+Families said the pages do not say whether admission asks for a pastor's letter, or whether a
+family must be Catholic, while the guide prints MACS's pastor-signed Parish Participation
+Voucher and its priority order (ending with community families). The developer chose to fix
+it in this PR:
+- `src/data/faithLife/charlotte-catholic.ts`: "A family's faith" and "Pastor's letter or
+  parish proof" are now `published`, restating the MACS Apply Now page (a `MACS_APPLY`
+  source); the Families headline names the MACS admissions pages; the Ask the School
+  question now asks what the MACS application asks beyond the voucher; verify notes record
+  the source and why.
+- `src/data/metricValues.ts`: `faith-family-faith` → "Catholic priority",
+  `faith-pastor-reference` → "For Catholic priority", with new tooltips (`check:faithrows`
+  requires a non-`Not stated` cell once the row is published).
+- `src/data/faithLife/README.md`: the "school's own pages only" rule records this as a
+  one-school exception for two admission facts, not a general rule (pass 2, #3). No skill or
+  `CLAUDE.md` rule changed.
+
+**So `npm run build` stops at `check:live` in Phase 1, by design:** 5 stale stamps per
+locale (three in `faith-spiritual-life`: the two row details and the Ask question; two in
+`metric-values`: the two tooltips). Every gate before it passed, and every gate after it
+(`check:chrome`, `check:runtime`, `check:moneytext`, `check:dates`, `check:spans`,
+`check:news`, `check:photos`, `check:cardlink`, `check:newcontent`) passed on its own.
+**Phase 2 must splice and translate `faith-spiritual-life` and `metric-values` too**, not
+only `admissions`: the five reworded strings, the new Families headline (its old wording is
+shared with other schools' cards, so it is a new unit rather than a stale one) and the two
+new cell values ("Catholic priority", "For Catholic priority").
+
+### Adversarial review 2026-12-19
+
+Three passes, each by a fresh agent on `.claude/skills/implement/review.md`. Reviewed commit
+`9f048b5c` (pass 1), then each pass's fix diff.
+
+| Pass | Found | Confirmed | Rejected | Fixed | Declined |
+|---|---|---|---|---|---|
+| 1 (whole branch) | 9 | 8 | 1 | 8 | 0 |
+| 2 (`9f048b5c..def056f5`) | 6 | 6 | 0 | 6 | 0 |
+| 3 (`def056f5..2884f4d9`) | 0 | 0 | 0 | 0 | 0 |
+| 4 | skipped: pass 3 found nothing and nothing changed after it | | | | |
+
+Pass 1:
+- #1 (R1) must-fix, fixed (developer's pick, outside the plan's scope): the Faith card's two
+  NOT STATED admission rows contradicted the guide; see the section above.
+- #2 (R2) must-fix, fixed: the International "Paid in full" tile said "before enrollment"
+  and its checklist row "Before enrolling"; MACS gives no timing. Now "no due date published"
+  / "Not published".
+- #3 (R3) should-fix, fixed: the Testing fee row said "no admission test" across both bands,
+  while International requires an English test (final wording: pass 2, #4).
+- #4 (R4) should-fix, fixed: the checklist's voucher row now reads "Catholic families: …".
+- #5 (R5) minor, fixed: a comparison row "Interview or shadow day: Not stated".
+- #6 (R6) minor, fixed: the stale "Six of the eleven schools" comment in
+  `admissionsPrograms.ts` (final wording: pass 2, #6).
+- #7 (R7) minor, fixed: "that course" had no referent (final wording: pass 2, #5).
+- #8 (R8) minor, fixed: the priority watch-out keeps MACS's "applying to another school" and
+  "Participating" qualifiers.
+- R9 rejected: the international path is Step 4 of MACS's own Apply Now process, and the
+  plan's Decisions use that wording.
+
+Pass 2:
+- #1 must-fix, fixed: `faith-family-faith` "Catholics first" contradicted the priority order
+  (siblings and staff children come first); now "Catholic priority".
+- #2 should-fix, fixed: the Families headline names the MACS admissions pages.
+- #3 should-fix, fixed: the README exception is a recorded one-school exception.
+- #4 minor, fixed: the Testing fee row is plain "Not stated", so it no longer adds a third
+  "no entrance test" statement beside the Learning Support row (out of scope).
+- #5 minor, fixed: "completed by a teacher" (the live sentence names no course and no
+  "current").
+- #6 minor, fixed: the comment says Davidson Day has no guide and its research feeds Compare
+  only.
+
+Pass 3: no findings. The International band and checklist, which the dumps cannot show, were
+checked in the browser after pass 3: the three tiles, "no due date published", the
+"Not published" due date, and Compare's two faith cells.
+
+Fixed, not re-reviewed: none. Open: none.
+
+**Left as found (the plan's *Out of scope*), noted by pass 1:** the Learning Support
+"Entrance testing" row files the HS Placement Test under the ADMISSIONS chip; Compare
+`adm-test-9`'s tooltip says the placement test is used "later"; the Financial Aid card's
+March 23, 2026 row.
