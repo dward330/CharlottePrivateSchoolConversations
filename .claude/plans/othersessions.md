@@ -436,3 +436,26 @@ week blocks are already translated research prose, and the extractor sees nothin
 
 - ~~The icon glyph and exact color~~ **Settled 2026-12-20:** the count badge (option C), on
   `#1f5fbf` light / `#8ab8ff` dark.
+
+## Implementation notes
+
+- **The mark is a count badge, not an icon (design stop, 2026-12-20).** The first design drew
+  a repeat-arrows glyph; the user rejected it, four options were drawn side by side on the
+  design page (stacked calendars, a calendar with dates, a `+N` count badge, two copies), and
+  the user chose the count badge. The Decisions, steps 6, 8, 9, 10 and 11 were amended before
+  the build (commit `83b179a3`), adding the key `alsoBadge` (`"+{{n}}"`) and rewording the
+  legend to "The number is how many other sessions offer the same camp. Hover over or tap it
+  to see which."
+- **`tapToggle` also re-places an open tip on scroll.** Not in the plan. A browser look showed
+  a tip that stayed at its first position after the page scrolled; with a tap-opened tip on a
+  phone the finger scroll left it floating away from its badge. The scroll listener lives in
+  the same opt-in effect, so Compare's tips are unchanged (checked: 96 Compare tips still open
+  on hover).
+- **The design re-capture (step 12) and its `design-sync.md` hashes (step 11) run after the
+  adversarial review passes,** not before the commit, so a review fix to the card does not
+  force a second re-capture. The plan's own risk table already allowed re-running step 12
+  after a review pass.
+- **`check:chrome` does not list the four new keys as awaiting translation.** It audits only
+  skip-field chrome promises, so it is not a new-key gate (a known property, not a defect);
+  the plan's Verification expected a report there. Phase 2 must add the keys to the nine
+  catalogs by the plan's list, not by that report.
