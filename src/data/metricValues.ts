@@ -2283,7 +2283,7 @@ export const VALUE_METRICS: ValueMetric[] = [
       },
       'providence-day': {
         kind: 'scope',
-        text: '194 priced rows in the 2027 brochure, covering 157 distinct camp names and 245 camp-session offerings. A camp sold at a four-day and a five-day price counts as two rows.',
+        text: '194 priced rows in the 2027 brochure, covering 157 distinct camp names and 245 camp-session offerings. A camp sold at a four-day and a five-day price, or offered both morning and afternoon, counts as two rows.',
       },
       'charlotte-country-day': {
         kind: 'scope',

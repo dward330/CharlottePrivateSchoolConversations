@@ -820,9 +820,11 @@ what the 2027 data answered:
   by eye. Every row matched a live session-page camp; 9 camps differ on which session page
   lists them and 17 on grades. The brochure is used, and each disagreement is a TO VERIFY
   line plus one dev-only verify flag. That is an exception to "the live page beats the PDF",
-  approved by the user at review pass 1 (2026-12-20): the live pages contradict themselves,
-  and the brochure's prices only fit its own sessions. Neither source is dated against the
-  other, so "newer" (in the first draft of this note) was dropped.
+  approved by the user at review pass 1 (2026-12-20). For sessions, the live pages contradict
+  themselves and the brochure's prices only fit its own sessions; for grades, the brochure
+  prints each row's grades beside its price and sessions, while the pages give grades only in
+  a summary line. Neither source is dated against the other, so "newer" (in the first draft
+  of this note) was dropped.
 - Four brochure names lost their commas ("CAMMP: Mathematics-and Coding Program", "CK's
   Glitter-and Goals", "CK's Sticky-Science Art", "Cooking 101: Skils for Life"); the site's
   titles are used and the record says so.
