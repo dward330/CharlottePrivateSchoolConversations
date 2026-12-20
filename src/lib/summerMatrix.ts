@@ -149,7 +149,6 @@ export const SUMMER_OVERRIDES: Record<string, Partial<Record<SummerRowKey, strin
  */
 export type SummerCatalogNote = 'sample' | 'archive' | 'sportsOnly'
 export const SUMMER_CATALOG_NOTES: Record<string, SummerCatalogNote> = {
-  cannon: 'sample',
   'charlotte-country-day': 'sample',
   'charlotte-latin': 'sample',
   'hickory-grove-christian': 'archive',

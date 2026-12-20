@@ -1246,7 +1246,16 @@ function PrintSheet({
           {sumLine(t(`${B}tuition`), money(sum.tuition))}
           {sum.care > 0 && sumLine(t(`${B}care`), money(sum.care))}
           {sum.lunch > 0 && sumLine(t(`${B}lunchLine`), money(sum.lunch))}
-          {sumLine(t(sb.registrationPer === 'camper' ? `${B}sheetRegistrationCamper` : `${B}sheetRegistration`), money(sum.registration))}
+          {sumLine(
+            t(
+              sb.registrationPer === 'unstated'
+                ? `${B}sheetRegistrationSeason`
+                : sb.registrationPer === 'camper'
+                  ? `${B}sheetRegistrationCamper`
+                  : `${B}sheetRegistration`,
+            ),
+            money(sum.registration),
+          )}
           {sumLine(t(`${B}sheetGrand`), money(sum.total), 'is-total')}
           {sumLine(t(`${B}sheetPerDay`), money(Math.round(sum.perDay)))}
         </tbody>

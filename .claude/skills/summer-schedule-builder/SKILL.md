@@ -45,7 +45,7 @@ the reasoning behind every rule below, and its Phase 2 notes hold the translatio
 | `scheduleBuilder.basis`, `ageAsOf` | `'grade'` (default) or `'age'`; for an age school, the date age is counted on (`'YYYY-MM-DD'`) **only if the school publishes one**, else absent and the card says it is not stated. An age school also sets the Catalog's `catalog.agesNotGrades: true`, so both cards head the column "Ages" | `check:summerbuilder` (`ageAsOf` a real ISO date, age schools only; `basis: 'age'` exactly when `catalog.agesNotGrades`) |
 | `scheduleBuilder.rates` | `beforeCare`, `afterCare`, `completeCare`, `registration` as numbers | `check:summerbuilder`: equal to the Cost Planner's `before`/`after` add-ons, its registration fee, and a `$completeCare` in its fee notes |
 | `scheduleBuilder.lunch` | `included`: `'fullDayOrHalves'` (free with a full-day camp or a morning + an afternoon camp, Providence Day) or `'never'`; `options: [{ id, price }]`, alternatives (one a week), each `id` a Cost Planner add-on whose label the card shows | `check:summerbuilder`: at least one option, each id an add-on, each price equal to it |
-| `scheduleBuilder.registrationPer` | `'family'` (default) or `'camper'`, which only words the printed registration line | `check:summerbuilder` |
+| `scheduleBuilder.registrationPer` | `'family'` (default), `'camper'`, or `'unstated'` when the school does not say who pays (Cannon); it only words the printed registration line, and `'unstated'` claims neither ("once per season") | `check:summerbuilder` |
 | `scheduleBuilder.hours` | `careOpen < campStart < lunchStart < lunchEnd < campEnd < careClose` | `check:summerbuilder` |
 | prose | `headline`, `subhead`, `aside`, `fees` (the "How this is priced" notes), `flags`, `sources`, optional `compactPrefixes` (the school's own name prefixes stripped in week blocks, PD: `IDEAS: `, `CK's `) | the plain-language hook; Phase 2 translates them |
 
@@ -175,6 +175,18 @@ multi-week run with its dates. What Providence Day taught:
   (`5-8 / 9-12`) is two brochure rows: split it. Record the date age is counted on
   (`ageAsOf`) only when the school states it. Set `catalog.agesNotGrades: true` too, so the
   Catalog heads its column "Ages" like the builder (the check fails otherwise).
+- **Registration fee basis:** record whether the school says the fee is per family or per
+  camper. When it does not say, the build uses `registrationPer: 'unstated'` and the printed
+  plan claims neither (Cannon, plan `cannonschedulebuilder`); never infer one.
+- **Single-sex flags need `(G)`/`(B)` in the name.** `check:summerbuilder` sets `girlsOnly` /
+  `boysOnly` exactly when the printed name carries the mark. A school that writes "Girls …"
+  instead gets no flag (its name already says so), and names are never edited to add a mark.
+  Check each such camp's own page: Cannon's "Boys Flag Football" is co-ed there.
+- **Compare every row with the camp's own description page, by script, both ways.** A
+  brochure can disagree with itself on price or ages. Cannon's planning run found 12 such
+  rows and the build found 20 more (mostly one provider's pages at $245 against the
+  workbook's $225), because the first check was incomplete. Run it over every box and every
+  week, and put each disagreement to the user.
 - **Lunch:** record every lunch option the school sells (each must be a Cost Planner add-on)
   and its rule: included with a full day or two halves, or always charged. A camp whose own
   price includes lunch gets `lunchIncluded`.
@@ -195,7 +207,7 @@ The engine encodes weekly care with a combined rate, and reads the camper basis,
 | 3 | Campers are matched by rising grade (TK/K/1–12) **or by age** (fits, by data, plan `buildershape`: `basis: 'age'`, `ageMin`/`ageMax` per age row, a `Rising …` grade-listed row shown at every age, `ageAsOf` when published) | Any other basis (birth year, school division) needs an engine change |
 | 4 | Care is sold per week: Before, After, and a combined rate cheaper than both | Daily care, no combined rate, or care included in tuition needs new rate fields |
 | 5 | Lunch is one or more alternative weekly options under one rule (fits, by data, plan `buildershape`: `lunch.included` `'fullDayOrHalves'` or `'never'`, `lunch.options` matched to Cost Planner add-ons, `CampRow.lunchIncluded` for a camp whose price includes it) | Lunch sold by the day, two options bought together, or a third rule needs an engine change |
-| 6 | One registration fee per season, per family or per camper (`registrationPer`; the builder plans one camper, so the sum is the same) | Per-session fees, or a fee that differs by camper, need new pricing |
+| 6 | One registration fee per season, per family, per camper or unstated (`registrationPer` `'family'`/`'camper'`/`'unstated'`; the builder plans one camper, so the sum is the same) | Per-session fees, or a fee that differs by camper, need new pricing |
 | 7 | A single camp-day frame (`hours`: care open, camp start, lunch, camp end, care close) | Different frames per age group need new hours data |
 | 8 | Camps carry structured offerings for every catalog row | A partly priced catalog cannot be a builder (the check fails the build rather than hide camps) |
 
@@ -259,7 +271,7 @@ is **two-phase** (new English prose). Its Phase 1 scope:
    carrying the combined-care figure; tier counts recomputed by script.
 4. **`scheduleBuilder`**: season with every camp day, `basis` (and `ageAsOf` if published;
    an age school sets `basis: 'age'` here and `catalog.agesNotGrades: true` in the Catalog, together),
-   rates, `lunch` (`included` and `options`), `registrationPer` when per camper, hours, `compactPrefixes`, aside
+   rates, `lunch` (`included` and `options`), `registrationPer` when per camper or unstated, hours, `compactPrefixes`, aside
    (registration open date, online close, payment terms, only as published), three fee notes
    (camp prices; care, including the short-week rule; lunch, the school's own rule), flags
    (a `gap` flag for a discount the school does not publish, and on a past season a `stale`
@@ -270,10 +282,11 @@ is **two-phase** (new English prose). Its Phase 1 scope:
 6. **NEW flag**: a `{ kind: 'card', school: '<slug>', area: 'summer-programs', card:
    'scheduleBuilder', addedOn: <UTC merge date> }` entry in `src/data/newContent.ts`, date set
    at merge.
-7. **Generalize `audit:summerbuilder`**, which is hardcoded to Providence Day
-   (`scripts/audit_summer_builder.mjs` imports `providence-day.ts` and sets `PATH`): add a
-   `--school <slug>` option that loads that module and builds its plan from that school's own
-   rows. This is a one-time change, made by the second school.
+7. **Run `audit:summerbuilder -- --school <slug>`.** Cannon generalized it (plan
+   `cannonschedulebuilder`): it loads that school's module, picks its plan by rule from the
+   school's own rows (a full-day camp, two clashing mornings, a lone morning with After Care)
+   and checks the printed registration line against `registrationPer`. A school whose rows
+   fit none of those rules makes it exit 2 with the reason; that is a plan step, not a skip.
 8. Any **step-4 engine change**, with its design step, unit tests, and Providence Day's
    totals proven unchanged.
 9. **Checks**: `npm run check:summerbuilder`, `check:consistency` (R3, R14, R15),

@@ -105,15 +105,18 @@ two spellings: Field Day Every Day / Field Day Everyday, Play With Clay / Play w
 Track & Field Camp / Cannon Track & Field, Pinewood Derby Build & Race / Build and Race
 (two different camps by age and block), Jump Into Cannon's grade labels.
 
-**Twelve rows where the brochure disagrees with itself.** For these the workbook table
-(pp. 5–11) and the camp's own description page give a different price or age. The user
-decided on 2026-12-20 that the **workbook table is used** for all twelve; each is marked
-CONFLICT in the Notes column below with the description page's value, and listed under
-TO VERIFY.
+**Thirty-two rows where the brochure disagrees with itself.** For these the workbook
+table (pp. 5–11) and the camp's own description page give a different price or age. The
+user decided on 2026-12-20 that the **workbook table is used**: first for twelve rows
+found while planning, then for twenty more found while building (plan
+`cannonschedulebuilder`), all thirty-two under the same rule. Each is marked CONFLICT in
+the Notes column below with the description page's value, and listed under TO VERIFY.
+Most of the twenty are camps run by Little Scholars, whose description pages print $245
+where the workbook prints $225.
 
 | # | Camp | Category (workbook) | Ages / grades | Price | Block | Weeks | Notes |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 1 | Alphabet Art | ARTS - Visual | 4–6 | $225.00 | Morning 9:00 - 12:00 | 1 |  |
+| 1 | Alphabet Art | ARTS - Visual | 4–6 | $225.00 | Morning 9:00 - 12:00 | 1 | CONFLICT, workbook used; camp page p. 36: $245 |
 | 2 | Busy Bees Active Adventures | Sports | 4–9 | $245.00 | Morning 9:00 - 12:00 | 1, 3 |  |
 | 3 | We're Going to the Park | Sports | 4–10 | $225.00 | Morning 9:00 - 12:00 | 1, 3, 5, 7 |  |
 | 4 | Super Sports Sampler | Sports | 5–11 | $225.00 | Morning 9:00 - 12:00 | 1, 3, 4, 6 |  |
@@ -173,7 +176,7 @@ TO VERIFY.
 | 58 | American Girl Doll "Let's Play" | ARTS - Performance | 4–9 | $196.00 | Afternoon 1:00 - 4:00 | 2 | Week 2 four-day price |
 | 59 | Hoops, Scoops & Shots | Sports | 4–10 | $180.00 | Afternoon 1:00 - 4:00 | 2 | Week 2 four-day price |
 | 60 | Globetrotters | STEM | 5–8 | $180.00 | Afternoon 1:00 - 4:00 | 2 | Week 2 four-day price; CONFLICT, workbook used; camp page p. 21: $196 |
-| 61 | Science Exploration | STEM | 5–8 | $180.00 | Afternoon 1:00 - 4:00 | 2 | Week 2 four-day price |
+| 61 | Science Exploration | STEM | 5–8 | $180.00 | Afternoon 1:00 - 4:00 | 2 | Week 2 four-day price; CONFLICT, workbook used; camp page p. 32: ages 4-8 |
 | 62 | Tiny Chefs Healthy Appetites | Culinary | 6–10 | $196.00 | Afternoon 1:00 - 4:00 | 2 | Week 2 four-day price |
 | 63 | Eureka! Camp for Inventors | STEM | 6–11 | $196.00 | Afternoon 1:00 - 4:00 | 2 | Week 2 four-day price |
 | 64 | Watercolor Wonders | ARTS - Visual | 6–12 | $196.00 | Afternoon 1:00 - 4:00 | 2 | Week 2 four-day price |
@@ -186,7 +189,7 @@ TO VERIFY.
 | 71 | How to Train Your Dragon | ARTS - Performance | 8–15 | $392.00 | All Day 9:00 - 4:00 | 2 | Week 2 four-day price |
 | 72 | Adventure Camp | Sports | 10–15 | $392.00 | All Day 9:00 - 4:00 | 2 | Week 2 four-day price |
 | 73 | Little Learners | STEM | Rising K | $225.00 | Morning 9:00 - 12:00 | 3 |  |
-| 74 | Journey Through the Rainforest | STEM | 4–6 | $225.00 | Morning 9:00 - 12:00 | 3 |  |
+| 74 | Journey Through the Rainforest | STEM | 4–6 | $225.00 | Morning 9:00 - 12:00 | 3 | CONFLICT, workbook used; camp page p. 23: $245 |
 | 75 | Cinderella Cinderella | ARTS - Visual | 4–8 | $245.00 | Morning 9:00 - 12:00 | 3 |  |
 | 76 | Cannon Baseball | Sports | 4–13 | $225.00 | Morning 9:00 - 12:00 | 3, 6, 7 |  |
 | 77 | Farm Camp | STEM | 5–9 | $225.00 | Morning 9:00 - 12:00 | 3 |  |
@@ -199,11 +202,11 @@ TO VERIFY.
 | 84 | Code Competitors: Game Design & Esports | STEM | 8–15 | $225.00 | Morning 9:00 - 12:00 | 3 |  |
 | 85 | Literacy Camp | STEM | Rising 5th-8th | $245.00 | Morning 9:00 - 12:00 | 3, 4, 5, 6 |  |
 | 86 | Bluey Dance Camp | ARTS - Performance | 4–7 | $245.00 | Afternoon 1:00 - 4:00 | 3 |  |
-| 87 | Bookworms | STEM | 4–6 | $225.00 | Afternoon 1:00 - 4:00 | 3 |  |
+| 87 | Bookworms | STEM | 4–6 | $225.00 | Afternoon 1:00 - 4:00 | 3 | CONFLICT, workbook used; camp page p. 15: $245 |
 | 88 | Flag Football Stars | Sports | 4–10 | $225.00 | Afternoon 1:00 - 4:00 | 3 |  |
 | 89 | The Tie-Dye Series | ARTS - Visual | 4–9 | $245.00 | Afternoon 1:00 - 4:00 | 3 |  |
 | 90 | Open Art Studio: Create Your Way | ARTS - Visual | 4–11 | $225.00 | Afternoon 1:00 - 4:00 | 3, 4, 7 |  |
-| 91 | Science Exploration | STEM | 5–8 | $225.00 | Afternoon 1:00 - 4:00 | 3 |  |
+| 91 | Science Exploration | STEM | 5–8 | $225.00 | Afternoon 1:00 - 4:00 | 3 | CONFLICT, workbook used; camp page p. 32: ages 4-8 |
 | 92 | Intro to Robotics | STEM | 6–10 | $245.00 | Afternoon 1:00 - 4:00 | 3, 7 |  |
 | 93 | Artful Adventures | ARTS - Visual | 7–11 | $245.00 | Afternoon 1:00 - 4:00 | 3 |  |
 | 94 | Galaxy Defenders | STEM | 7–11 | $245.00 | Afternoon 1:00 - 4:00 | 3 |  |
@@ -218,24 +221,24 @@ TO VERIFY.
 | 103 | Play with Clay: Ceramics Camp | ARTS - Visual | 10–14 | $450.00 | All Day 9:00 - 4:00 | 3 |  |
 | 104 | Junior Creative Quest | ARTS - Visual | 4–6 | $225.00 | Morning 9:00 - 12:00 | 4 |  |
 | 105 | Unicorn, Dragons & More! Drama Camp | ARTS - Performance | 4–6 | $225.00 | Morning 9:00 - 12:00 | 4 |  |
-| 106 | Science Sprouts | STEM | 4–6 | $225.00 | Morning 9:00 - 12:00 | 4 |  |
+| 106 | Science Sprouts | STEM | 4–6 | $225.00 | Morning 9:00 - 12:00 | 4 | CONFLICT, workbook used; camp page p. 32: $245 |
 | 107 | Toy Story | ARTS - Performance | 5–8 | $245.00 | Morning 9:00 - 12:00 | 4 |  |
 | 108 | Little Chefs Dessert Academy | Culinary | 6–10 | $245.00 | Morning 9:00 - 12:00 | 4 |  |
-| 109 | Cannon Basketball Hoops Academy | Sports | 6–13 | $225.00 | Morning 9:00 - 12:00 | 4 |  |
+| 109 | Cannon Basketball Hoops Academy | Sports | 6–13 | $225.00 | Morning 9:00 - 12:00 | 4 | CONFLICT, workbook used; camp page p. 63: ages 6-14 |
 | 110 | Chicken Camp | STEM | 6–9 | $225.00 | Morning 9:00 - 12:00 | 4 |  |
 | 111 | Secret Agent Lab | STEM | 6–11 | $245.00 | Morning 9:00 - 12:00 | 4 |  |
 | 112 | Fishing | Sports | 7–13 | $245.00 | Morning 9:00 - 12:00 | 4, 5, 6, 7 |  |
 | 113 | The Room Refresh Series | ARTS - Visual | 7–12 | $245.00 | Morning 9:00 - 12:00 | 4 |  |
 | 114 | Cannon Whiffle Ball | Sports | 8–11 | $225.00 | Morning 9:00 - 12:00 | 4 |  |
-| 115 | Game On | Sports | 8–11 | $225.00 | Morning 9:00 - 12:00 | 4 |  |
+| 115 | Game On | Sports | 8–11 | $225.00 | Morning 9:00 - 12:00 | 4 | CONFLICT, workbook used; camp page p. 69: $245 |
 | 116 | Crank Up the Karaoke | ARTS - Performance | 9–12 | $225.00 | Morning 9:00 - 12:00 | 4 |  |
-| 117 | Strategy Board Games | Sports | 9–17 | $225.00 | Morning 9:00 - 12:00 | 4 |  |
+| 117 | Strategy Board Games | Sports | 9–17 | $225.00 | Morning 9:00 - 12:00 | 4 | CONFLICT, workbook used; camp page p. 73: $245 |
 | 118 | Flight School | STEM | 10–14 | $245.00 | Morning 9:00 - 12:00 | 4 |  |
 | 119 | SAT & ACT Score Boost Boot Camp: Math Mastery | STEM | Rising 9th-12th | $245.00 | Morning 9:00 - 12:00 | 4 |  |
 | 120 | SportsPlay | Sports | 4–10 | $225.00 | Afternoon 1:00 - 4:00 | 4, 5 |  |
 | 121 | Math Olympics | STEM | 5–7 | $225.00 | Afternoon 1:00 - 4:00 | 4, 5, 6 |  |
-| 122 | Spirit Squad | Sports | 5–8 | $225.00 | Afternoon 1:00 - 4:00 | 4 |  |
-| 123 | Tinker Tank | STEM | 5–8 | $225.00 | Afternoon 1:00 - 4:00 | 4 |  |
+| 122 | Spirit Squad | Sports | 5–8 | $225.00 | Afternoon 1:00 - 4:00 | 4 | CONFLICT, workbook used; camp page p. 72: $245 |
+| 123 | Tinker Tank | STEM | 5–8 | $225.00 | Afternoon 1:00 - 4:00 | 4 | CONFLICT, workbook used; camp page p. 35: $245 |
 | 124 | Chess | Sports | 5–14 | $225.00 | Afternoon 1:00 - 4:00 | 4, 5, 6, 7 |  |
 | 125 | Artistic Math Creations | ARTS - Visual | 6–10 | $225.00 | Afternoon 1:00 - 4:00 | 4 |  |
 | 126 | Spy Academy | STEM | 6–11 | $245.00 | Afternoon 1:00 - 4:00 | 4 |  |
@@ -244,7 +247,7 @@ TO VERIFY.
 | 129 | Camp "SEW" Fun | ARTS - Visual | 7–11 | $225.00 | Afternoon 1:00 - 4:00 | 4 |  |
 | 130 | Ultimate Frisbee | Sports | 10–14 | $225.00 | Afternoon 1:00 - 4:00 | 4 |  |
 | 131 | Race School: From the Garage to the Track | STEM | 10–14 | $245.00 | Afternoon 1:00 - 4:00 | 4 |  |
-| 132 | Dungeons and Dragons | Sports | 10–17 | $225.00 | Afternoon 1:00 - 4:00 | 4 |  |
+| 132 | Dungeons and Dragons | Sports | 10–17 | $225.00 | Afternoon 1:00 - 4:00 | 4 | CONFLICT, workbook used; camp page p. 66: $245 |
 | 133 | Photography Basics | ARTS - Visual | 11–15 | $225.00 | Afternoon 1:00 - 4:00 | 4 |  |
 | 134 | Music Tech for Beginners | STEM | 10–14 | $225.00 | Afternoon 1:00 - 4:00 | 4, 6 |  |
 | 135 | SAT & ACT Score Boost Boot Camp: Reading & English Mastery | STEM | Rising 9th-12th | $245.00 | Afternoon 1:00 - 4:00 | 4 |  |
@@ -253,22 +256,22 @@ TO VERIFY.
 | 138 | Stop Motion Animation | ARTS - Visual | 9–12 | $450.00 | All Day 9:00 - 4:00 | 4 |  |
 | 139 | Let's Get Growing Garden Camp | STEM | 4–6 | $245.00 | Morning 9:00 - 12:00 | 5 |  |
 | 140 | The Little Crafters Series | ARTS - Visual | 4–9 | $245.00 | Morning 9:00 - 12:00 | 5 |  |
-| 141 | Art Safari | ARTS - Visual | 5–8 | $225.00 | Morning 9:00 - 12:00 | 5 |  |
+| 141 | Art Safari | ARTS - Visual | 5–8 | $225.00 | Morning 9:00 - 12:00 | 5 | CONFLICT, workbook used; camp page p. 38: $245 |
 | 142 | Princess Tea Party | ARTS - Visual | 5–9 | $245.00 | Morning 9:00 - 12:00 | 5 |  |
 | 143 | Classic Summer Fun | Sports | 6–10 | $245.00 | Morning 9:00 - 12:00 | 5, 7 |  |
 | 144 | Backyard Games | Sports | 6–10 | $245.00 | Morning 9:00 - 12:00 | 5 |  |
 | 145 | Intro to Phonics & Decoding | STEM | 6–8 | $225.00 | Morning 9:00 - 12:00 | 5 |  |
 | 146 | Cannon Basketball | Sports | 6–15 | $225.00 | Morning 9:00 - 12:00 | 5 |  |
 | 147 | Matilda | ARTS - Performance | 7–12 | $245.00 | Morning 9:00 - 12:00 | 5 |  |
-| 148 | Comic Creations | ARTS - Visual | 8–11 | $225.00 | Morning 9:00 - 12:00 | 5 |  |
+| 148 | Comic Creations | ARTS - Visual | 8–11 | $225.00 | Morning 9:00 - 12:00 | 5 | CONFLICT, workbook used; camp page p. 40: $245 |
 | 149 | Thread & Needle Adventures | ARTS - Visual | 8–11 | $225.00 | Morning 9:00 - 12:00 | 5 |  |
 | 150 | Minecraft: Modding Masters | STEM | 8–15 | $225.00 | Morning 9:00 - 12:00 | 5 |  |
 | 151 | Robotics: Choose Your Own Adventure | STEM | 9–13 | $245.00 | Morning 9:00 - 12:00 | 5 |  |
 | 152 | Jump Into Cannon | STEM | Rising JK&K | $225.00 | Morning 9:00 - 12:00 | 5 |  |
-| 153 | Mermaids & Pirates | ARTS - Performance | 4–6 | $225.00 | Afternoon 1:00 - 4:00 | 5 |  |
+| 153 | Mermaids & Pirates | ARTS - Performance | 4–6 | $225.00 | Afternoon 1:00 - 4:00 | 5 | CONFLICT, workbook used; camp page p. 53: $245 |
 | 154 | Creature Features | STEM | 4–6 | $245.00 | Afternoon 1:00 - 4:00 | 5 |  |
 | 155 | Open Art Studio: Create Your Way | ARTS - Visual | 4–9 | $225.00 | Afternoon 1:00 - 4:00 | 5 | CONFLICT, workbook used; camp page p. 45: ages 4-11 |
-| 156 | Mini Med School | STEM | 5–8 | $225.00 | Afternoon 1:00 - 4:00 | 5 |  |
+| 156 | Mini Med School | STEM | 5–8 | $225.00 | Afternoon 1:00 - 4:00 | 5 | CONFLICT, workbook used; camp page p. 27: $245 |
 | 157 | LEGO Gearbots | STEM | 6–10 | $245.00 | Afternoon 1:00 - 4:00 | 5 |  |
 | 158 | Sew Good Series | ARTS - Visual | 7–12 | $245.00 | Afternoon 1:00 - 4:00 | 5 |  |
 | 159 | Karate | Sports | 8–12 | $225.00 | Afternoon 1:00 - 4:00 | 5 |  |
@@ -283,7 +286,7 @@ TO VERIFY.
 | 168 | Mini Broadway | ARTS - Performance | 4–6 | $225.00 | Morning 9:00 - 12:00 | 6 |  |
 | 169 | Color Me Science | STEM | 5–7 | $225.00 | Morning 9:00 - 12:00 | 6 |  |
 | 170 | Golf | Sports | 5–13 | $225.00 | Morning 9:00 - 12:00 | 6 |  |
-| 171 | Journey Through the Rainforest | STEM | 6–8 | $225.00 | Morning 9:00 - 12:00 | 6 |  |
+| 171 | Journey Through the Rainforest | STEM | 6–8 | $225.00 | Morning 9:00 - 12:00 | 6 | CONFLICT, workbook used; camp page p. 23: $245 |
 | 172 | Dazzling Mermaids | ARTS - Visual | 6–10 | $245.00 | Morning 9:00 - 12:00 | 6 |  |
 | 173 | Detective in Training | STEM | 6–10 | $225.00 | Morning 9:00 - 12:00 | 6 |  |
 | 174 | S.T.E.A.M Camp: Design, Build, Create | STEM | 6–11 | $245.00 | Morning 9:00 - 12:00 | 6 |  |
@@ -304,7 +307,7 @@ TO VERIFY.
 | 189 | STEMtastic Creations | STEM | 6–10 | $225.00 | Afternoon 1:00 - 4:00 | 6 |  |
 | 190 | The Paint Portfolio Series | ARTS - Visual | 7–12 | $245.00 | Afternoon 1:00 - 4:00 | 6 |  |
 | 191 | NASA: Journey Into Outer Space | STEM | 7–11 | $245.00 | Afternoon 1:00 - 4:00 | 6 |  |
-| 192 | The Science Lab | STEM | 8–11 | $225.00 | Afternoon 1:00 - 4:00 | 6 |  |
+| 192 | The Science Lab | STEM | 8–11 | $225.00 | Afternoon 1:00 - 4:00 | 6 | CONFLICT, workbook used; camp page p. 34: $245 |
 | 193 | Chromatics Lab: Art, Chemistry & Creative Design | STEM | 10–15 | $245.00 | Afternoon 1:00 - 4:00 | 6 |  |
 | 194 | Esports - Gold | Sports | 10–17 | $225.00 | Afternoon 1:00 - 4:00 | 6 | CONFLICT, workbook used; camp page p. 67: $245 (Weeks 1 and 7 agree at $245) |
 | 195 | Crime Scene Investigation | STEM | 9–12 | $450.00 | All Day 9:00 - 4:00 | 6 |  |
@@ -325,8 +328,8 @@ TO VERIFY.
 | 210 | Creative Quest | ARTS - Visual | 6–9 | $225.00 | Afternoon 1:00 - 4:00 | 7 |  |
 | 211 | Digging Our Way Back Through Time | STEM | 6–10 | $225.00 | Afternoon 1:00 - 4:00 | 7 |  |
 | 212 | Crazy Chemworks | STEM | 6–11 | $245.00 | Afternoon 1:00 - 4:00 | 7 |  |
-| 213 | Spirit Squad | Sports | 8–11 | $225.00 | Afternoon 1:00 - 4:00 | 7 |  |
-| 214 | Super Sleuths | STEM | 8–11 | $225.00 | Afternoon 1:00 - 4:00 | 7 |  |
+| 213 | Spirit Squad | Sports | 8–11 | $225.00 | Afternoon 1:00 - 4:00 | 7 | CONFLICT, workbook used; camp page p. 72: $245 |
+| 214 | Super Sleuths | STEM | 8–11 | $225.00 | Afternoon 1:00 - 4:00 | 7 | CONFLICT, workbook used; camp page p. 34: $245 |
 | 215 | The Holi-DIY Series | ARTS - Visual | 7–12 | $245.00 | Afternoon 1:00 - 4:00 | 7 |  |
 | 216 | Kaleidoscope of Art | ARTS - Visual | 8–12 | $225.00 | Afternoon 1:00 - 4:00 | 7 |  |
 | 217 | Robotics: Robo-Wrestling Style | STEM | 9–13 | $245.00 | Afternoon 1:00 - 4:00 | 7 |  |
@@ -469,6 +472,18 @@ counted on, and what the asterisk on both lunch prices means.
   (p. 32); Wicked Dance Camp, $245 vs $225 (p. 57); Charlie & The Chocolate Factory,
   $450 vs $490 (p. 50); Open Art Studio: Create Your Way, Week 5, ages 4-9 vs 4-11
   (p. 45). Ask the school which is right: CampCannon@cannonschool.org.
+- **Twenty more such rows, found 2026-12-20 while building** (plan
+  `cannonschedulebuilder`; the workbook value is used, by the same decision, the user
+  confirming it for these twenty the same day; each confirmed on the page images or
+  their text). Price, description page $245 vs workbook $225: Alphabet Art, Week 1
+  (p. 36); Bookworms, Week 3 (p. 15); Journey Through the Rainforest, Weeks 3 and 6
+  (p. 23); Mini Med School, Week 5 (p. 27); Science Sprouts, Week 4 (p. 32); Super
+  Sleuths, Week 7 (p. 34); The Science Lab, Week 6 (p. 34); Tinker Tank, Week 4 (p. 35);
+  Art Safari, Week 5 (p. 38); Comic Creations, Week 5 (p. 40); Mermaids & Pirates, Week 5
+  (p. 53); Dungeons and Dragons, Week 4 (p. 66); Game On, Week 4 (p. 69); Spirit Squad,
+  Weeks 4 and 7 (p. 72); Strategy Board Games, Week 4 (p. 73). Ages: Science Exploration,
+  Weeks 2 and 3, ages 5-8 vs the page's 4-8 (p. 32); Cannon Basketball Hoops Academy,
+  Week 4, ages 6-13 vs the page's 6-14 (p. 63).
 - Names the description pages print differently from the workbook: "Flag Football
   (Co-ed)" (workbook: Boys Flag Football), "Flag Football (Girls)" (Girls Flag Football),
   "Spider Girl & Spider Boy Save the Day" (Super Girl & Spider Boy Save the Day). The
@@ -510,7 +525,19 @@ script.
 
 Each workbook row was then checked by script against the camp description pages
 (pp. 15–74) for its price, its ages and its week numbers. Twelve rows disagree (TO
-VERIFY); each description-page value was confirmed on a crop of the page image. The
+VERIFY); each description-page value was confirmed on a crop of the page image.
+
+### Re-verification 2026-12-20 (plan cannonschedulebuilder, implement)
+
+**That check was incomplete: thirty-two rows disagree, not twelve.** Writing each camp's
+description from its page, the description pages pp. 15–74 were run through macOS Vision
+again (same settings) and every box's printed ages and cost were compared by script
+with every workbook row of that name and week; the workbook pages pp. 5–11 were
+re-recognized to confirm their side. Twenty more rows disagree (listed under TO VERIFY),
+17 on price and 3 on ages. Alphabet Art was confirmed on crops of both page images
+(p. 36 "$245", p. 5 "$225.00"). Boxes whose printed name differs from the workbook's
+were matched by hand; none of those adds a disagreement. The user confirmed the
+workbook rule for all thirty-two the same day. No figure in the table changes. The
 transcription was also checked for completeness in both directions. (1) Every one of the
 76 camps in the app's current Catalog (`src/data/summer/cannon.ts`) is in it, so nothing
 the app shows is dropped; seven of those rows carry errors the full table corrects (four

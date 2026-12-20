@@ -114,8 +114,8 @@ for (const file of readdirSync(DIR).filter((f) => /^[a-z0-9-]+\.ts$/.test(f))) {
       const real = ISO.test(sb.ageAsOf) && new Date(noon(sb.ageAsOf)).toISOString().slice(0, 10) === sb.ageAsOf
       if (!real) fail(slug, `ageAsOf "${sb.ageAsOf}" is not a real YYYY-MM-DD date`)
     }
-    if (sb.registrationPer != null && sb.registrationPer !== 'family' && sb.registrationPer !== 'camper')
-      fail(slug, `registrationPer "${sb.registrationPer}" is neither 'family' nor 'camper'`)
+    if (sb.registrationPer != null && !['family', 'camper', 'unstated'].includes(sb.registrationPer))
+      fail(slug, `registrationPer "${sb.registrationPer}" is not 'family', 'camper' or 'unstated'`)
     if (!cat) fail(slug, 'has a scheduleBuilder but no catalog (hasScheduleBuilder would be false)')
     // The Catalog's own column switch must agree, or one school's page says "Grades" over the
     // Catalog and "Ages" over the builder just below it.
