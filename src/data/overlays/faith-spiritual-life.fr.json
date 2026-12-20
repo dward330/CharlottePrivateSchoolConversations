@@ -845,7 +845,6 @@
       "of": "2700b011",
       "at": [
         "charlotte-christian:families.headline",
-        "charlotte-catholic:families.headline",
         "covenant-day:families.headline",
         "carmel-christian:families.headline",
         "hickory-grove-christian:families.headline",
@@ -2235,6 +2234,13 @@
       ]
     },
     {
+      "t": "Ce que disent les pages de l’école, et les pages admissions de MACS vers lesquelles elle renvoie les familles, sur la foi au moment de la candidature et après l’inscription, et ce qu’elles passent sous silence.",
+      "of": "48e1ed45",
+      "at": [
+        "charlotte-catholic:families.headline"
+      ]
+    },
+    {
       "t": "Élèves d’autres confessions",
       "of": "c07a5095",
       "at": [
@@ -2256,8 +2262,8 @@
       ]
     },
     {
-      "t": "Les pages publiques de l’école ne disent pas si une famille doit être catholique pour poser sa candidature.",
-      "of": "614af5c2",
+      "t": "MACS gère les admissions. Lors de son tour prioritaire, les catholiques pratiquants passent avant les familles catholiques non pratiquantes et les familles de la communauté, qui passent en dernier.",
+      "of": "4e8d99fc",
       "at": [
         "charlotte-catholic:families.groups[0].rows[1].detail"
       ]
@@ -2270,8 +2276,8 @@
       ]
     },
     {
-      "t": "Les pages publiques ne disent pas si l’admission demande une lettre du curé ou une preuve d’appartenance à une paroisse.",
-      "of": "8917a530",
+      "t": "Pour une admission prioritaire et le tarif de scolarité catholique, MACS demande aux familles catholiques un Parish Participation Voucher signé par leur curé.",
+      "of": "2a9bdb85",
       "at": [
         "charlotte-catholic:families.groups[0].rows[2].detail"
       ]
@@ -2789,8 +2795,8 @@
       ]
     },
     {
-      "t": "Une famille doit-elle être catholique, ou appartenir à une paroisse, pour poser sa candidature par MACS ?",
-      "of": "4655c0a9",
+      "t": "Au-delà du bon paroissial pour la priorité catholique, la candidature MACS pose-t-elle des questions sur la foi de la famille ?",
+      "of": "48fe4e34",
       "at": [
         "charlotte-catholic:ask.questions[0]"
       ]

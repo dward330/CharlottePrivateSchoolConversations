@@ -845,7 +845,6 @@
       "of": "2700b011",
       "at": [
         "charlotte-christian:families.headline",
-        "charlotte-catholic:families.headline",
         "covenant-day:families.headline",
         "carmel-christian:families.headline",
         "hickory-grove-christian:families.headline",
@@ -2235,6 +2234,13 @@
       ]
     },
     {
+      "t": "Lo que dicen las páginas de la escuela, y las páginas de admisiones de MACS a las que remite a las familias, sobre la fe al presentar la solicitud y una vez matriculados, y lo que no dicen.",
+      "of": "48e1ed45",
+      "at": [
+        "charlotte-catholic:families.headline"
+      ]
+    },
+    {
       "t": "Estudiantes de otras religiones",
       "of": "c07a5095",
       "at": [
@@ -2256,8 +2262,8 @@
       ]
     },
     {
-      "t": "Las páginas públicas de la escuela no dicen si una familia debe ser católica para presentar la solicitud.",
-      "of": "614af5c2",
+      "t": "MACS gestiona las admisiones. En su ronda prioritaria, los católicos participantes van por delante de las familias católicas no participantes y de las familias de la comunidad, que van al final.",
+      "of": "4e8d99fc",
       "at": [
         "charlotte-catholic:families.groups[0].rows[1].detail"
       ]
@@ -2270,8 +2276,8 @@
       ]
     },
     {
-      "t": "Las páginas públicas no dicen si la admisión pide una carta del párroco o una constancia de pertenencia a una parroquia.",
-      "of": "8917a530",
+      "t": "Para la ubicación prioritaria y la tarifa de matrícula para católicos, MACS pide a las familias católicas un Parish Participation Voucher firmado por su párroco.",
+      "of": "2a9bdb85",
       "at": [
         "charlotte-catholic:families.groups[0].rows[2].detail"
       ]
@@ -2789,8 +2795,8 @@
       ]
     },
     {
-      "t": "¿Debe una familia ser católica, o pertenecer a una parroquia, para presentar la solicitud a través de MACS?",
-      "of": "4655c0a9",
+      "t": "Además del comprobante parroquial para la prioridad católica, ¿pregunta la solicitud de MACS por la fe de la familia?",
+      "of": "48fe4e34",
       "at": [
         "charlotte-catholic:ask.questions[0]"
       ]

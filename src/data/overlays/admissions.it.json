@@ -16,6 +16,7 @@
         "providence-day:guide.cycle",
         "charlotte-latin:guide.cycle",
         "charlotte-christian:guide.cycle",
+        "charlotte-catholic:guide.cycle",
         "charlotte-country-day:guide.cycle",
         "cannon:guide.cycle",
         "covenant-day:guide.cycle",
@@ -781,6 +782,7 @@
         "providence-day:guide.bands[0].checklistRows[7].action",
         "providence-day:guide.bands[1].checklistRows[5].action",
         "providence-day:guide.bands[2].checklistRows[5].action",
+        "charlotte-catholic:guide.bands[1].checklistRows[4].action",
         "charlotte-country-day:guide.bands[0].checklistRows[8].action",
         "charlotte-country-day:guide.bands[1].checklistRows[7].action",
         "charlotte-country-day:guide.bands[2].checklistRows[8].action"
@@ -1274,6 +1276,7 @@
         "providence-day:guide.aid.title",
         "charlotte-latin:guide.aid.title",
         "charlotte-christian:guide.aid.title",
+        "charlotte-catholic:guide.aid.title",
         "charlotte-country-day:guide.aid.title",
         "cannon:guide.aid.title",
         "covenant-day:guide.aid.title",
@@ -1298,6 +1301,7 @@
         "providence-day:guide.aid.button",
         "charlotte-latin:guide.aid.button",
         "charlotte-christian:guide.aid.button",
+        "charlotte-catholic:guide.aid.button",
         "charlotte-country-day:guide.aid.button",
         "cannon:guide.aid.button",
         "covenant-day:guide.aid.button",
@@ -1315,6 +1319,7 @@
         "providence-day:guide.comparison.kicker",
         "charlotte-latin:guide.comparison.kicker",
         "charlotte-christian:guide.comparison.kicker",
+        "charlotte-catholic:guide.comparison.kicker",
         "charlotte-country-day:guide.comparison.kicker",
         "cannon:guide.comparison.kicker",
         "covenant-day:guide.comparison.kicker",
@@ -1332,6 +1337,7 @@
         "providence-day:guide.comparison.title",
         "charlotte-latin:guide.comparison.title",
         "charlotte-christian:guide.comparison.title",
+        "charlotte-catholic:guide.comparison.title",
         "charlotte-country-day:guide.comparison.title",
         "cannon:guide.comparison.title",
         "covenant-day:guide.comparison.title",
@@ -1456,6 +1462,7 @@
         "providence-day:guide.contacts.kicker",
         "charlotte-latin:guide.contacts.kicker",
         "charlotte-christian:guide.contacts.kicker",
+        "charlotte-catholic:guide.contacts.kicker",
         "charlotte-country-day:guide.contacts.kicker",
         "cannon:guide.contacts.kicker",
         "covenant-day:guide.contacts.kicker",
@@ -1474,6 +1481,7 @@
         "charlotte-latin:guide.comparison.rows[1].cells.tkk",
         "charlotte-latin:guide.contacts.title",
         "charlotte-christian:guide.contacts.title",
+        "charlotte-catholic:guide.contacts.title",
         "charlotte-country-day:guide.contacts.title",
         "covenant-day:guide.contacts.title",
         "carmel-christian:guide.contacts.title",
@@ -1566,6 +1574,7 @@
         "providence-day:guide.checklist.aidPanel.kicker",
         "charlotte-latin:guide.checklist.aidPanel.kicker",
         "charlotte-christian:guide.checklist.aidPanel.kicker",
+        "charlotte-catholic:guide.checklist.aidPanel.kicker",
         "charlotte-country-day:guide.checklist.aidPanel.kicker",
         "cannon:guide.checklist.aidPanel.kicker",
         "covenant-day:guide.checklist.aidPanel.kicker",
@@ -1597,6 +1606,7 @@
         "providence-day:guide.checklist.contactPanel.kicker",
         "charlotte-latin:guide.checklist.contactPanel.kicker",
         "charlotte-christian:guide.checklist.contactPanel.kicker",
+        "charlotte-catholic:guide.checklist.contactPanel.kicker",
         "charlotte-country-day:guide.checklist.contactPanel.kicker",
         "covenant-day:guide.checklist.contactPanel.kicker",
         "carmel-christian:guide.checklist.contactPanel.kicker",
@@ -1862,6 +1872,7 @@
         "charlotte-latin:guide.bands[1].steps[5].title",
         "charlotte-latin:guide.bands[2].steps[6].title",
         "charlotte-latin:guide.bands[3].steps[6].title",
+        "charlotte-catholic:guide.comparison.rows[1].label",
         "gaston-day:guide.comparison.rows[1].label"
       ]
     },
@@ -3851,6 +3862,7 @@
       "of": "7e9ff507",
       "at": [
         "charlotte-christian:guide.comparison.rows[3].label",
+        "charlotte-catholic:guide.comparison.rows[5].label",
         "trinity-episcopal:guide.comparison.rows[5].label"
       ]
     },
@@ -4166,6 +4178,1114 @@
       "of": "af4b1407",
       "at": [
         "charlotte-christian:guide.checklist.disclaimer"
+      ]
+    },
+    {
+      "t": "Scegli il punto di ingresso di tuo figlio e la guida si adatta: i passaggi in ordine, le scadenze 2027–28 e una check-list da stampare e portare con te. Le ammissioni di Charlotte Catholic sono gestite da Mecklenburg Area Catholic Schools (MACS). Le domande per le classi 9–12 vanno presentate entro l’ultimo giorno di febbraio 2027 per il turno prioritario. Gli studenti internazionali possono fare domanda solo per le classi 9 e 10.",
+      "of": "2fdf6613",
+      "at": [
+        "charlotte-catholic:guide.headline"
+      ]
+    },
+    {
+      "t": "Fine febbraio 2027",
+      "of": "e54905b7",
+      "at": [
+        "charlotte-catholic:guide.stats[0].value",
+        "charlotte-catholic:guide.bands[0].deadlines[1].value",
+        "charlotte-catholic:guide.bands[0].steps[2].tag",
+        "charlotte-catholic:guide.bands[0].steps[3].tag",
+        "charlotte-catholic:guide.bands[0].steps[4].tag",
+        "charlotte-catholic:guide.bands[0].steps[5].tag",
+        "charlotte-catholic:guide.bands[0].checklistRows[2].due",
+        "charlotte-catholic:guide.bands[0].checklistRows[3].due",
+        "charlotte-catholic:guide.bands[0].checklistRows[4].due"
+      ]
+    },
+    {
+      "t": "scadenza prioritaria: domanda e check-list completate",
+      "of": "e8743ea7",
+      "at": [
+        "charlotte-catholic:guide.stats[0].label",
+        "charlotte-catholic:guide.bands[0].deadlines[1].label"
+      ]
+    },
+    {
+      "t": "15 marzo",
+      "of": "c2f83e0f",
+      "at": [
+        "charlotte-catholic:guide.stats[1].value",
+        "charlotte-catholic:guide.bands[0].deadlines[2].value",
+        "charlotte-catholic:guide.bands[0].steps[7].tag",
+        "charlotte-catholic:guide.bands[0].checklistRows[6].due",
+        "cannon:guide.bands[0].deadlines[3].value",
+        "cannon:guide.bands[0].checklistRows[10].due",
+        "cannon:guide.bands[1].deadlines[3].value",
+        "cannon:guide.bands[1].checklistRows[9].due"
+      ]
+    },
+    {
+      "t": "decisioni del turno prioritario via email",
+      "of": "1edff208",
+      "at": [
+        "charlotte-catholic:guide.stats[1].label",
+        "charlotte-catholic:guide.bands[0].deadlines[2].label"
+      ]
+    },
+    {
+      "t": "$120",
+      "of": "2a17a2a4",
+      "at": [
+        "charlotte-catholic:guide.stats[2].value"
+      ]
+    },
+    {
+      "t": "quota per la domanda, per studente",
+      "of": "61f17ceb",
+      "at": [
+        "charlotte-catholic:guide.stats[2].label"
+      ]
+    },
+    {
+      "t": "Le ammissioni sono gestite dal MACS.",
+      "of": "1ba166e9",
+      "at": [
+        "charlotte-catholic:guide.rules[0].title"
+      ]
+    },
+    {
+      "t": "Mecklenburg Area Catholic Schools gestisce ogni domanda. Una pratica è completa solo quando sono arrivati tutti gli elementi della check-list, le raccomandazioni e i documenti.",
+      "of": "4bea3a90",
+      "at": [
+        "charlotte-catholic:guide.rules[0].text"
+      ]
+    },
+    {
+      "t": "Un turno prioritario, poi su base continua.",
+      "of": "2ff6e794",
+      "at": [
+        "charlotte-catholic:guide.rules[1].title"
+      ]
+    },
+    {
+      "t": "Il turno prioritario si chiude l’ultimo giorno di febbraio 2027. Dopo, l’ammissione prosegue su base continua finché ci sono posti.",
+      "of": "0d31772e",
+      "at": [
+        "charlotte-catholic:guide.rules[1].text"
+      ]
+    },
+    {
+      "t": "Le classi 9–12 seguono un’unica procedura. Visita la scuola, poi avvia la domanda online con la quota di $120. Il tuo portale MACS mostra poi una check-list: documenti, moduli, un voucher parrocchiale se sei cattolico e due raccomandazioni. Tutto va consegnato entro l’ultimo giorno di febbraio 2027. Le decisioni arrivano via email il 15 marzo e le iscrizioni aprono il 16 marzo 2027. Per la classe 9, anche l’HS Placement Test serve a scegliere il livello dei corsi. Gli studenti internazionali seguono un percorso a parte, solo per le classi 9 e 10.",
+      "of": "66acaec9",
+      "at": [
+        "charlotte-catholic:guide.spineNote"
+      ]
+    },
+    {
+      "t": "Classi 9–12",
+      "of": "3699581c",
+      "at": [
+        "charlotte-catholic:guide.bands[0].label",
+        "charlotte-catholic:guide.comparison.rows[2].cells.g912"
+      ]
+    },
+    {
+      "t": "Turno prioritario MACS",
+      "of": "ec88082f",
+      "at": [
+        "charlotte-catholic:guide.bands[0].sublabel"
+      ]
+    },
+    {
+      "t": "Classi 9–12 — Piano per la domanda",
+      "of": "46fb0c11",
+      "at": [
+        "charlotte-catholic:guide.bands[0].title"
+      ]
+    },
+    {
+      "t": "Ultimo lun. di ott.",
+      "of": "1df5d422",
+      "at": [
+        "charlotte-catholic:guide.bands[0].deadlines[0].value",
+        "charlotte-catholic:guide.bands[0].steps[1].tag",
+        "charlotte-catholic:guide.bands[0].checklistRows[1].due"
+      ]
+    },
+    {
+      "t": "aprono le domande per il 2027–28",
+      "of": "eddbb912",
+      "at": [
+        "charlotte-catholic:guide.bands[0].deadlines[0].label"
+      ]
+    },
+    {
+      "t": "16 marzo 2027",
+      "of": "a5b06367",
+      "at": [
+        "charlotte-catholic:guide.bands[0].deadlines[3].value",
+        "charlotte-catholic:guide.bands[0].steps[8].tag",
+        "charlotte-catholic:guide.bands[0].checklistRows[7].due",
+        "carmel-christian:guide.bands[1].deadlines[2].value",
+        "carmel-christian:guide.bands[2].deadlines[2].value"
+      ]
+    },
+    {
+      "t": "aprono le iscrizioni per gli studenti ammessi",
+      "of": "0f856e40",
+      "at": [
+        "charlotte-catholic:guide.bands[0].deadlines[3].label"
+      ]
+    },
+    {
+      "t": "Visitare la scuola",
+      "of": "e12dcc74",
+      "at": [
+        "charlotte-catholic:guide.bands[0].steps[0].title",
+        "carmel-christian:guide.bands[0].steps[0].title",
+        "carmel-christian:guide.bands[0].checklistRows[0].action",
+        "carmel-christian:guide.bands[1].steps[0].title",
+        "carmel-christian:guide.bands[1].checklistRows[0].action",
+        "carmel-christian:guide.bands[2].steps[0].title",
+        "carmel-christian:guide.bands[2].checklistRows[0].action"
+      ]
+    },
+    {
+      "t": "in qualsiasi momento",
+      "of": "aef94486",
+      "at": [
+        "charlotte-catholic:guide.bands[0].steps[0].tag",
+        "gaston-day:guide.bands[0].steps[0].tag",
+        "gaston-day:guide.bands[1].steps[0].tag",
+        "gaston-day:guide.bands[2].steps[0].tag",
+        "gaston-day:guide.bands[3].steps[0].tag"
+      ]
+    },
+    {
+      "t": "La scuola consiglia una **visita con la famiglia** a Charlotte Catholic. Per fissarla, contatta **Jane Carano** a **jscarano@charlottecatholic.com** o al **704-543-1127**. Le scuole MACS organizzano **open day ogni autunno**. Non è indicata nessuna data in arrivo, quindi chiedi di entrare nella mailing list del MACS che li annuncia.",
+      "of": "7ad7b694",
+      "at": [
+        "charlotte-catholic:guide.bands[0].steps[0].detail"
+      ]
+    },
+    {
+      "t": "Avviare la domanda online",
+      "of": "9363c435",
+      "at": [
+        "charlotte-catholic:guide.bands[0].steps[1].title"
+      ]
+    },
+    {
+      "t": "Le domande aprono **l’ultimo lunedì di ottobre**. Fai domanda online tramite il MACS e paga la **quota per la domanda di $120** per ogni studente. Poi accedi di nuovo al tuo **portale MACS** per vedere la **check-list** dei documenti da caricare. La domanda va avanti solo quando ogni elemento della check-list è completato.",
+      "of": "6aeb5b86",
+      "at": [
+        "charlotte-catholic:guide.bands[0].steps[1].detail"
+      ]
+    },
+    {
+      "t": "Caricare il voucher parrocchiale",
+      "of": "e744627e",
+      "at": [
+        "charlotte-catholic:guide.bands[0].steps[2].title"
+      ]
+    },
+    {
+      "t": "Per la **precedenza nelle ammissioni** e la **retta per cattolici partecipanti**, il tuo parroco firma il **Parish Participation Voucher**, che trovi nella check-list. Caricalo **entro la scadenza prioritaria**. Se un fratello o una sorella in una scuola MACS ha già un voucher in archivio, non te ne serve uno nuovo. Una famiglia cattolica che si trasferisce a Charlotte può usare il voucher o una **lettera del suo parroco attuale**.",
+      "of": "d9b3f155",
+      "at": [
+        "charlotte-catholic:guide.bands[0].steps[2].detail"
+      ]
+    },
+    {
+      "t": "Completare la check-list",
+      "of": "05aa6d45",
+      "at": [
+        "charlotte-catholic:guide.bands[0].steps[3].title"
+      ]
+    },
+    {
+      "t": "Carica il **certificato di nascita**, il **certificato di battesimo**, il **certificato vaccinale** e il **modulo sanitario diocesano**, compilato e firmato da un medico. Aggiungi le **pagelle dell’anno in corso e di quello precedente** e i **punteggi dei test standardizzati**. Se non hai questi documenti, con una **Student Record Release Request** la scuola attuale di tuo figlio può caricarli. Includi un **IEP**, se previsto.",
+      "of": "bc3e10ed",
+      "at": [
+        "charlotte-catholic:guide.bands[0].steps[3].detail"
+      ]
+    },
+    {
+      "t": "Chiedere due raccomandazioni",
+      "of": "ec01ae2c",
+      "at": [
+        "charlotte-catholic:guide.bands[0].steps[4].title"
+      ]
+    },
+    {
+      "t": "Una **raccomandazione del preside**, compilata dal preside, dal vicepreside o dal consulente scolastico. E una **raccomandazione di un insegnante**, compilata da un insegnante. Entrambe si inviano tramite il link nel tuo portale.",
+      "of": "6b6e9b54",
+      "at": [
+        "charlotte-catholic:guide.bands[0].steps[4].detail"
+      ]
+    },
+    {
+      "t": "Rispettare la scadenza prioritaria",
+      "of": "45e83c71",
+      "at": [
+        "charlotte-catholic:guide.bands[0].steps[5].title"
+      ]
+    },
+    {
+      "t": "La domanda e la check-list devono essere **complete entro l’ultimo giorno di febbraio 2027** per rientrare nel **turno prioritario**. Dopo, l’ammissione è **su base continua**: le domande vengono esaminate finché ci sono posti. Chiama il **704-370-3273** per chiedere se ci sono posti.",
+      "of": "62a3b667",
+      "at": [
+        "charlotte-catholic:guide.bands[0].steps[5].detail"
+      ]
+    },
+    {
+      "t": "HS Placement Test (classe 9)",
+      "of": "2d2aec2e",
+      "at": [
+        "charlotte-catholic:guide.bands[0].steps[6].title"
+      ]
+    },
+    {
+      "t": "20 febbraio 2027",
+      "of": "be73799d",
+      "at": [
+        "charlotte-catholic:guide.bands[0].steps[6].tag",
+        "charlotte-catholic:guide.bands[0].checklistRows[5].due"
+      ]
+    },
+    {
+      "t": "Il calendario della scuola indica l’**HS Placement Test** il **20 febbraio 2027**, per tutta la giornata, con l’orario ancora da comunicare. Serve per il **collocamento nei corsi**: le classi degli studenti della classe 9 si basano sui **voti della scuola media**, sui **risultati di questo test** e su altri documenti della scuola media.",
+      "of": "4ad8fab4",
+      "at": [
+        "charlotte-catholic:guide.bands[0].steps[6].detail"
+      ]
+    },
+    {
+      "t": "Decisioni via email",
+      "of": "efe09dd5",
+      "at": [
+        "charlotte-catholic:guide.bands[0].steps[7].title"
+      ]
+    },
+    {
+      "t": "Le decisioni del turno prioritario arrivano **via email il 15 marzo**. Le domande del turno continuo ricevono la decisione via email man mano che vengono esaminate. Un’offerta può essere un’**ammissione**, un’**ammissione provvisoria** (per uno studente che non è ancora in regola con le vaccinazioni) o un’**ammissione condizionata**, con l’**Academic Achievement Program** come supporto. Uno studente idoneo può invece ottenere un posto nella **lista d’attesa (wait pool)**, che non passa all’anno successivo.",
+      "of": "4c401ecb",
+      "at": [
+        "charlotte-catholic:guide.bands[0].steps[7].detail"
+      ]
+    },
+    {
+      "t": "Assicurarsi il posto",
+      "of": "582a4894",
+      "at": [
+        "charlotte-catholic:guide.bands[0].steps[8].title"
+      ]
+    },
+    {
+      "t": "Le iscrizioni aprono il **16 marzo 2027** per gli studenti ammessi. Completa i passaggi di iscrizione **entro la data che ti viene indicata**, con una **caparra di iscrizione non rimborsabile**. Per il 2026–27 la Continuous Enrollment Fee era di **$150 per ogni nuovo studente**. Un posto non confermato in tempo può passare a uno studente della lista d’attesa, oppure comportare una penale per ritardo. **I pagamenti della retta iniziano a giugno**, con diversi piani di pagamento.",
+      "of": "e89789ee",
+      "at": [
+        "charlotte-catholic:guide.bands[0].steps[8].detail"
+      ]
+    },
+    {
+      "t": "L’ordine di precedenza",
+      "of": "bdea01f7",
+      "at": [
+        "charlotte-catholic:guide.bands[0].watchOuts[0].kicker"
+      ]
+    },
+    {
+      "t": "Nel turno prioritario, i posti vanno prima ai **fratelli e alle sorelle degli studenti attuali MACS**, poi ai **figli del personale MACS**. Seguono i **cattolici partecipanti**: prima quelli della parrocchia della scuola o di una parrocchia senza scuola, poi quelli di una parrocchia con una propria scuola che fanno domanda a un’altra scuola. Vengono poi i cattolici partecipanti che vivono fuori dalla contea di Mecklenburg e dalle aree vicine. Le **famiglie cattoliche non partecipanti e le altre famiglie della comunità** vengono per ultime.",
+      "of": "3a51574d",
+      "at": [
+        "charlotte-catholic:guide.bands[0].watchOuts[0].text"
+      ]
+    },
+    {
+      "t": "Le offerte dipendono da quest’anno scolastico",
+      "of": "3b5d1a5a",
+      "at": [
+        "charlotte-catholic:guide.bands[0].watchOuts[1].kicker"
+      ]
+    },
+    {
+      "t": "Ogni offerta dipende dal fatto che tuo figlio **completi con successo l’anno scolastico in corso**. Il MACS precisa che **le offerte possono essere revocate**.",
+      "of": "0c11dcc5",
+      "at": [
+        "charlotte-catholic:guide.bands[0].watchOuts[1].text"
+      ]
+    },
+    {
+      "t": "Options a Charlotte Catholic",
+      "of": "7802ec31",
+      "at": [
+        "charlotte-catholic:guide.bands[0].watchOuts[2].kicker"
+      ]
+    },
+    {
+      "t": "Options è un **programma di studio individualizzato e adattato**. Uno studente nuovo al MACS può essere preso in considerazione se la scuola ritiene di poter **rispondere alle sue esigenze**. Serve una **valutazione recente** (neuropsicologica, psicologica o educativa, degli ultimi 3 anni).",
+      "of": "5cfba8e4",
+      "at": [
+        "charlotte-catholic:guide.bands[0].watchOuts[2].text"
+      ]
+    },
+    {
+      "t": "Completa tutto entro l’ultimo giorno di febbraio 2027.",
+      "of": "207dc769",
+      "at": [
+        "charlotte-catholic:guide.bands[0].checklistCallout.lead"
+      ]
+    },
+    {
+      "t": "È la scadenza prioritaria per la domanda, la check-list ed entrambe le raccomandazioni. Le decisioni arrivano via email il 15 marzo e le iscrizioni aprono il 16 marzo 2027. Dopo la scadenza, l’ammissione è su base continua finché ci sono posti.",
+      "of": "8a255ad5",
+      "at": [
+        "charlotte-catholic:guide.bands[0].checklistCallout.text"
+      ]
+    },
+    {
+      "t": "Prenotare una visita con la famiglia",
+      "of": "f4a0c215",
+      "at": [
+        "charlotte-catholic:guide.bands[0].checklistRows[0].action"
+      ]
+    },
+    {
+      "t": "Jane Carano — jscarano@charlottecatholic.com · 704-543-1127.",
+      "of": "5e10f989",
+      "at": [
+        "charlotte-catholic:guide.bands[0].checklistRows[0].detail"
+      ]
+    },
+    {
+      "t": "In qualsiasi momento",
+      "of": "fec295a6",
+      "at": [
+        "charlotte-catholic:guide.bands[0].checklistRows[0].due",
+        "gaston-day:guide.bands[0].checklistRows[0].due",
+        "gaston-day:guide.bands[1].checklistRows[0].due",
+        "gaston-day:guide.bands[2].checklistRows[0].due",
+        "gaston-day:guide.bands[3].checklistRows[0].due"
+      ]
+    },
+    {
+      "t": "Presentare la domanda online e pagare la quota per la domanda di $120",
+      "of": "a4698de5",
+      "at": [
+        "charlotte-catholic:guide.bands[0].checklistRows[1].action"
+      ]
+    },
+    {
+      "t": "Poi accedi di nuovo al tuo portale MACS per vedere la tua check-list.",
+      "of": "5828a765",
+      "at": [
+        "charlotte-catholic:guide.bands[0].checklistRows[1].detail"
+      ]
+    },
+    {
+      "t": "Famiglie cattoliche: caricare il Parish Participation Voucher",
+      "of": "91d46bd4",
+      "at": [
+        "charlotte-catholic:guide.bands[0].checklistRows[2].action"
+      ]
+    },
+    {
+      "t": "Firmato dal tuo parroco, per la precedenza nelle ammissioni e la retta per cattolici.",
+      "of": "83dcf075",
+      "at": [
+        "charlotte-catholic:guide.bands[0].checklistRows[2].detail"
+      ]
+    },
+    {
+      "t": "Caricare i documenti della check-list",
+      "of": "d4f2815d",
+      "at": [
+        "charlotte-catholic:guide.bands[0].checklistRows[3].action"
+      ]
+    },
+    {
+      "t": "Certificati di nascita e di battesimo, vaccinazioni, modulo sanitario diocesano, pagelle e punteggi dei test (anno in corso e precedente), eventuale IEP.",
+      "of": "7e62b305",
+      "at": [
+        "charlotte-catholic:guide.bands[0].checklistRows[3].detail"
+      ]
+    },
+    {
+      "t": "Chiedere le raccomandazioni del preside e di un insegnante",
+      "of": "7d5511d0",
+      "at": [
+        "charlotte-catholic:guide.bands[0].checklistRows[4].action"
+      ]
+    },
+    {
+      "t": "Inviate tramite il link nel tuo portale MACS.",
+      "of": "543dfc47",
+      "at": [
+        "charlotte-catholic:guide.bands[0].checklistRows[4].detail"
+      ]
+    },
+    {
+      "t": "Classe 9: l’HS Placement Test",
+      "of": "66276142",
+      "at": [
+        "charlotte-catholic:guide.bands[0].checklistRows[5].action"
+      ]
+    },
+    {
+      "t": "Per il collocamento nei corsi. Tutta la giornata; l’orario è ancora da comunicare.",
+      "of": "de39fb65",
+      "at": [
+        "charlotte-catholic:guide.bands[0].checklistRows[5].detail"
+      ]
+    },
+    {
+      "t": "Attendere l’email con la decisione",
+      "of": "372b331a",
+      "at": [
+        "charlotte-catholic:guide.bands[0].checklistRows[6].action",
+        "carmel-christian:guide.bands[0].checklistRows[8].action",
+        "carmel-christian:guide.bands[1].checklistRows[7].action",
+        "carmel-christian:guide.bands[2].checklistRows[8].action",
+        "trinity-episcopal:guide.bands[0].checklistRows[7].action",
+        "trinity-episcopal:guide.bands[1].checklistRows[7].action",
+        "charlotte-prep:guide.bands[0].checklistRows[5].action",
+        "charlotte-prep:guide.bands[1].checklistRows[5].action"
+      ]
+    },
+    {
+      "t": "Turno prioritario. Le domande del turno continuo ricevono risposta man mano che vengono esaminate.",
+      "of": "379376bd",
+      "at": [
+        "charlotte-catholic:guide.bands[0].checklistRows[6].detail"
+      ]
+    },
+    {
+      "t": "Iscriversi e pagare la caparra di iscrizione",
+      "of": "43e53439",
+      "at": [
+        "charlotte-catholic:guide.bands[0].checklistRows[7].action"
+      ]
+    },
+    {
+      "t": "Non rimborsabile. $150 per ogni nuovo studente nel 2026–27. Completa entro la data che ti viene indicata.",
+      "of": "0660bfcd",
+      "at": [
+        "charlotte-catholic:guide.bands[0].checklistRows[7].detail"
+      ]
+    },
+    {
+      "t": "Internazionale · Classi 9–10",
+      "of": "5432c85f",
+      "at": [
+        "charlotte-catholic:guide.bands[1].label"
+      ]
+    },
+    {
+      "t": "Visto F-1 · test di inglese",
+      "of": "820c8253",
+      "at": [
+        "charlotte-catholic:guide.bands[1].sublabel"
+      ]
+    },
+    {
+      "t": "Studenti internazionali — Classi 9–10",
+      "of": "6e4c8f7c",
+      "at": [
+        "charlotte-catholic:guide.bands[1].title"
+      ]
+    },
+    {
+      "t": "Classi 9–10",
+      "of": "38995b42",
+      "at": [
+        "charlotte-catholic:guide.bands[1].deadlines[0].value"
+      ]
+    },
+    {
+      "t": "le uniche classi aperte agli studenti internazionali",
+      "of": "a3f16985",
+      "at": [
+        "charlotte-catholic:guide.bands[1].deadlines[0].label"
+      ]
+    },
+    {
+      "t": "TOEFL iBT 87",
+      "of": "aab3d0a5",
+      "at": [
+        "charlotte-catholic:guide.bands[1].deadlines[1].value"
+      ]
+    },
+    {
+      "t": "punteggio minimo · accettati anche iTEP Slate e TOEFL Junior",
+      "of": "26652373",
+      "at": [
+        "charlotte-catholic:guide.bands[1].deadlines[1].label"
+      ]
+    },
+    {
+      "t": "Pagata per intero",
+      "of": "3a3ca213",
+      "at": [
+        "charlotte-catholic:guide.bands[1].deadlines[2].value",
+        "charlotte-catholic:guide.bands[1].steps[5].tag"
+      ]
+    },
+    {
+      "t": "retta internazionale · nessuna scadenza pubblicata",
+      "of": "0321a9bb",
+      "at": [
+        "charlotte-catholic:guide.bands[1].deadlines[2].label"
+      ]
+    },
+    {
+      "t": "Presentare la domanda e inviare i documenti",
+      "of": "d34131ad",
+      "at": [
+        "charlotte-catholic:guide.bands[1].steps[0].title"
+      ]
+    },
+    {
+      "t": "insieme alla domanda",
+      "of": "76771438",
+      "at": [
+        "charlotte-catholic:guide.bands[1].steps[0].tag",
+        "charlotte-catholic:guide.bands[1].steps[1].tag",
+        "charlotte-catholic:guide.bands[1].steps[2].tag",
+        "charlotte-catholic:guide.bands[1].steps[3].tag",
+        "hickory-grove-christian:guide.bands[4].steps[2].tag",
+        "hickory-grove-christian:guide.bands[4].steps[3].tag"
+      ]
+    },
+    {
+      "t": "Invia la **domanda** con le copie dei **certificati di battesimo e di nascita**. Aggiungi il **modulo sanitario** e le **vaccinazioni**. Invia i **risultati dei test** degli ultimi due anni, quest’anno e l’anno scorso. Aggiungi le **raccomandazioni del preside e di un insegnante** e le **pagelle**.",
+      "of": "2469ebcd",
+      "at": [
+        "charlotte-catholic:guide.bands[1].steps[0].detail"
+      ]
+    },
+    {
+      "t": "Inviare il punteggio di un test di inglese",
+      "of": "75b69f68",
+      "at": [
+        "charlotte-catholic:guide.bands[1].steps[1].title",
+        "charlotte-catholic:guide.bands[1].checklistRows[1].action"
+      ]
+    },
+    {
+      "t": "Il MACS accetta **iTEP Slate**, **TOEFL Junior** o **TOEFL iBT**. Il punteggio minimo del TOEFL iBT è **87**. Per gli altri due non è indicato un minimo.",
+      "of": "4bf92b0f",
+      "at": [
+        "charlotte-catholic:guide.bands[1].steps[1].detail"
+      ]
+    },
+    {
+      "t": "Tradurre ogni documento in inglese",
+      "of": "ab56358b",
+      "at": [
+        "charlotte-catholic:guide.bands[1].steps[2].title"
+      ]
+    },
+    {
+      "t": "Ogni documento richiesto deve essere **tradotto in inglese**.",
+      "of": "b9dc3102",
+      "at": [
+        "charlotte-catholic:guide.bands[1].steps[2].detail"
+      ]
+    },
+    {
+      "t": "Inviare i documenti per il visto",
+      "of": "58ea4efc",
+      "at": [
+        "charlotte-catholic:guide.bands[1].steps[3].title",
+        "charlotte-catholic:guide.bands[1].checklistRows[3].action"
+      ]
+    },
+    {
+      "t": "Invia l’**Info Sheet for the I-20** (il modulo che serve a uno studente per ottenere un **visto per studenti F-1**) e una **Guardianship Appointment Letter** (lettera di nomina del tutore). Aggiungi le copie del **passaporto**, del **visto per studenti** e dell’**I-94**, e una **prova dell’assicurazione sanitaria**.",
+      "of": "ad1aec24",
+      "at": [
+        "charlotte-catholic:guide.bands[1].steps[3].detail"
+      ]
+    },
+    {
+      "t": "La decisione",
+      "of": "479ef2ba",
+      "at": [
+        "charlotte-catholic:guide.bands[1].steps[4].title"
+      ]
+    },
+    {
+      "t": "nessuna data pubblicata",
+      "of": "eaeba3c4",
+      "at": [
+        "charlotte-catholic:guide.bands[1].steps[4].tag"
+      ]
+    },
+    {
+      "t": "I candidati internazionali rientrano nella **valutazione delle ammissioni del MACS**. Non è pubblicata alcuna scadenza internazionale separata né una data per la decisione, quindi chiedi all’ufficio ammissioni.",
+      "of": "6d8fbbb0",
+      "at": [
+        "charlotte-catholic:guide.bands[1].steps[4].detail"
+      ]
+    },
+    {
+      "t": "Pagare la retta per intero",
+      "of": "5c3fbbd9",
+      "at": [
+        "charlotte-catholic:guide.bands[1].steps[5].title",
+        "charlotte-catholic:guide.bands[1].checklistRows[5].action"
+      ]
+    },
+    {
+      "t": "La retta internazionale si **paga per intero**. Per il 2026–27 era di **$23,562**. Il MACS pubblica le tariffe 2027–28 quando aprono le iscrizioni. Non è pubblicata alcuna scadenza per il pagamento.",
+      "of": "704b3fcd",
+      "at": [
+        "charlotte-catholic:guide.bands[1].steps[5].detail"
+      ]
+    },
+    {
+      "t": "Solo classi 9 e 10",
+      "of": "3fe8ffbe",
+      "at": [
+        "charlotte-catholic:guide.bands[1].watchOuts[0].kicker"
+      ]
+    },
+    {
+      "t": "Charlotte Catholic accetta domande internazionali **solo per le classi 9 e 10**.",
+      "of": "8737759f",
+      "at": [
+        "charlotte-catholic:guide.bands[1].watchOuts[0].text"
+      ]
+    },
+    {
+      "t": "Solo classi 9 e 10, con la retta pagata per intero.",
+      "of": "c2270f76",
+      "at": [
+        "charlotte-catholic:guide.bands[1].checklistCallout.lead"
+      ]
+    },
+    {
+      "t": "Gli studenti internazionali inviano il punteggio di un test di inglese e i documenti per il visto. Ogni documento deve essere in inglese. Non sono pubblicate scadenze internazionali, date di decisione o date di pagamento. Chiedi all’ufficio ammissioni del MACS.",
+      "of": "704df23a",
+      "at": [
+        "charlotte-catholic:guide.bands[1].checklistCallout.text"
+      ]
+    },
+    {
+      "t": "Inviare la domanda e i documenti",
+      "of": "773a2bbd",
+      "at": [
+        "charlotte-catholic:guide.bands[1].checklistRows[0].action"
+      ]
+    },
+    {
+      "t": "Certificati di battesimo e di nascita, modulo sanitario e vaccinazioni, risultati dei test di due anni, raccomandazioni e pagelle.",
+      "of": "2f60bfe1",
+      "at": [
+        "charlotte-catholic:guide.bands[1].checklistRows[0].detail"
+      ]
+    },
+    {
+      "t": "Insieme alla domanda",
+      "of": "72b1bf58",
+      "at": [
+        "charlotte-catholic:guide.bands[1].checklistRows[0].due",
+        "charlotte-catholic:guide.bands[1].checklistRows[1].due",
+        "charlotte-catholic:guide.bands[1].checklistRows[2].due",
+        "charlotte-catholic:guide.bands[1].checklistRows[3].due",
+        "carmel-christian:guide.bands[0].checklistRows[4].due",
+        "carmel-christian:guide.bands[1].checklistRows[3].due",
+        "carmel-christian:guide.bands[2].checklistRows[3].due",
+        "hickory-grove-christian:guide.bands[0].checklistRows[3].due",
+        "hickory-grove-christian:guide.bands[1].checklistRows[2].due",
+        "hickory-grove-christian:guide.bands[2].checklistRows[2].due",
+        "hickory-grove-christian:guide.bands[3].checklistRows[2].due",
+        "hickory-grove-christian:guide.bands[4].checklistRows[1].due",
+        "hickory-grove-christian:guide.bands[4].checklistRows[2].due",
+        "hickory-grove-christian:guide.bands[4].checklistRows[3].due"
+      ]
+    },
+    {
+      "t": "iTEP Slate, TOEFL Junior o TOEFL iBT (minimo 87).",
+      "of": "b8001611",
+      "at": [
+        "charlotte-catholic:guide.bands[1].checklistRows[1].detail"
+      ]
+    },
+    {
+      "t": "Far tradurre ogni documento in inglese",
+      "of": "aa307895",
+      "at": [
+        "charlotte-catholic:guide.bands[1].checklistRows[2].action"
+      ]
+    },
+    {
+      "t": "Ogni documento richiesto.",
+      "of": "61ec8cac",
+      "at": [
+        "charlotte-catholic:guide.bands[1].checklistRows[2].detail"
+      ]
+    },
+    {
+      "t": "Info Sheet for the I-20, Guardianship Appointment Letter, passaporto, visto per studenti, I-94 e prova dell’assicurazione sanitaria.",
+      "of": "17eecc6d",
+      "at": [
+        "charlotte-catholic:guide.bands[1].checklistRows[3].detail"
+      ]
+    },
+    {
+      "t": "Non è pubblicata alcuna data di decisione internazionale separata.",
+      "of": "2cbda9e1",
+      "at": [
+        "charlotte-catholic:guide.bands[1].checklistRows[4].detail"
+      ]
+    },
+    {
+      "t": "Non pubblicato",
+      "of": "d945d814",
+      "at": [
+        "charlotte-catholic:guide.bands[1].checklistRows[4].due",
+        "charlotte-catholic:guide.bands[1].checklistRows[5].due"
+      ]
+    },
+    {
+      "t": "$23,562 per il 2026–27. Non è pubblicata alcuna scadenza.",
+      "of": "417e2ae5",
+      "at": [
+        "charlotte-catholic:guide.bands[1].checklistRows[5].detail"
+      ]
+    },
+    {
+      "t": "Il MACS offre la **Family Individualized Tuition (FIT)**, basata sul bisogno economico e valutata tramite **Clarity**, che chiede **$65** per l’invio. Le domande FIT per il 2027–28 **sono aperte da novembre 2026**. Una domanda FIT **completa entro il 1º marzo 2027** riceve l’esito **via email il 16 marzo 2027**. Le nuove famiglie sono invitate a chiedere l’aiuto **insieme alla domanda di ammissione**. Le decisioni di ammissione sono prese **senza tenere conto dell’aiuto** né del bisogno economico. Per domande rivolgiti al **MACS Business Office**, 704-370-3265, macsbilling@rcdoc.org.",
+      "of": "115dad74",
+      "at": [
+        "charlotte-catholic:guide.aid.text"
+      ]
+    },
+    {
+      "t": "Scadenza della domanda",
+      "of": "25e476d3",
+      "at": [
+        "charlotte-catholic:guide.comparison.rows[0].label",
+        "cannon:guide.comparison.rows[0].label",
+        "carmel-christian:guide.comparison.rows[0].label",
+        "gaston-day:guide.comparison.rows[0].label"
+      ]
+    },
+    {
+      "t": "Fine febbraio 2027 per il turno prioritario · poi su base continua, finché ci sono posti",
+      "of": "acde4dda",
+      "at": [
+        "charlotte-catholic:guide.comparison.rows[0].cells.g912"
+      ]
+    },
+    {
+      "t": "Non è pubblicata alcuna scadenza internazionale separata",
+      "of": "d6242f35",
+      "at": [
+        "charlotte-catholic:guide.comparison.rows[0].cells.intl",
+        "hickory-grove-christian:guide.comparison.rows[0].cells.intl"
+      ]
+    },
+    {
+      "t": "Via email il 15 marzo per il turno prioritario · domande del turno continuo man mano che vengono esaminate",
+      "of": "fe94b097",
+      "at": [
+        "charlotte-catholic:guide.comparison.rows[1].cells.g912"
+      ]
+    },
+    {
+      "t": "Non è pubblicata alcuna data di decisione internazionale separata",
+      "of": "92119f15",
+      "at": [
+        "charlotte-catholic:guide.comparison.rows[1].cells.intl"
+      ]
+    },
+    {
+      "t": "Classi di ingresso",
+      "of": "b2ab6441",
+      "at": [
+        "charlotte-catholic:guide.comparison.rows[2].label"
+      ]
+    },
+    {
+      "t": "Solo classi 9–10",
+      "of": "b4227cb0",
+      "at": [
+        "charlotte-catholic:guide.comparison.rows[2].cells.intl"
+      ]
+    },
+    {
+      "t": "Test di inglese",
+      "of": "9da9d0b9",
+      "at": [
+        "charlotte-catholic:guide.comparison.rows[3].label"
+      ]
+    },
+    {
+      "t": "Nessuno",
+      "of": "304ff7fb",
+      "at": [
+        "charlotte-catholic:guide.comparison.rows[3].cells.g912"
+      ]
+    },
+    {
+      "t": "TOEFL iBT (minimo 87), iTEP Slate o TOEFL Junior",
+      "of": "448211b1",
+      "at": [
+        "charlotte-catholic:guide.comparison.rows[3].cells.intl"
+      ]
+    },
+    {
+      "t": "Documenti",
+      "of": "593ef94d",
+      "at": [
+        "charlotte-catholic:guide.comparison.rows[4].label",
+        "carmel-christian:guide.comparison.rows[3].label"
+      ]
+    },
+    {
+      "t": "Pagelle e punteggi dei test standardizzati, anno in corso e precedente",
+      "of": "e5b6bbee",
+      "at": [
+        "charlotte-catholic:guide.comparison.rows[4].cells.g912"
+      ]
+    },
+    {
+      "t": "Risultati dei test dei due anni più recenti e pagelle, tradotti in inglese",
+      "of": "a7e84f2e",
+      "at": [
+        "charlotte-catholic:guide.comparison.rows[4].cells.intl"
+      ]
+    },
+    {
+      "t": "Un preside e un insegnante",
+      "of": "726f4b2e",
+      "at": [
+        "charlotte-catholic:guide.comparison.rows[5].cells.all"
+      ]
+    },
+    {
+      "t": "Altri documenti",
+      "of": "e0a4896b",
+      "at": [
+        "charlotte-catholic:guide.comparison.rows[6].label"
+      ]
+    },
+    {
+      "t": "Certificati di nascita e di battesimo, vaccinazioni, modulo sanitario diocesano · un voucher parrocchiale per la precedenza dei cattolici",
+      "of": "7a26b605",
+      "at": [
+        "charlotte-catholic:guide.comparison.rows[6].cells.g912"
+      ]
+    },
+    {
+      "t": "Certificati di nascita e di battesimo, modulo sanitario e vaccinazioni · Info Sheet for the I-20, lettera di nomina del tutore, passaporto, visto per studenti, I-94 e assicurazione sanitaria",
+      "of": "96459b65",
+      "at": [
+        "charlotte-catholic:guide.comparison.rows[6].cells.intl"
+      ]
+    },
+    {
+      "t": "Colloquio o giornata di affiancamento",
+      "of": "1faae7b1",
+      "at": [
+        "charlotte-catholic:guide.comparison.rows[7].label"
+      ]
+    },
+    {
+      "t": "Non indicato",
+      "of": "c8c2d3e5",
+      "at": [
+        "charlotte-catholic:guide.comparison.rows[7].cells.all",
+        "charlotte-catholic:guide.comparison.rows[9].cells.all",
+        "gaston-day:guide.comparison.rows[8].cells.all"
+      ]
+    },
+    {
+      "t": "Quota per la domanda",
+      "of": "b01f638d",
+      "at": [
+        "charlotte-catholic:guide.comparison.rows[8].label",
+        "gaston-day:guide.comparison.rows[7].label"
+      ]
+    },
+    {
+      "t": "$120 per studente",
+      "of": "d2bb230c",
+      "at": [
+        "charlotte-catholic:guide.comparison.rows[8].cells.all"
+      ]
+    },
+    {
+      "t": "Quota per il test",
+      "of": "50d33e3f",
+      "at": [
+        "charlotte-catholic:guide.comparison.rows[9].label",
+        "gaston-day:guide.comparison.rows[8].label"
+      ]
+    },
+    {
+      "t": "Caparra di iscrizione",
+      "of": "e1e9eb43",
+      "at": [
+        "charlotte-catholic:guide.comparison.rows[10].label"
+      ]
+    },
+    {
+      "t": "$150 per ogni nuovo studente (Continuous Enrollment Fee 2026–27), non rimborsabile",
+      "of": "c330e329",
+      "at": [
+        "charlotte-catholic:guide.comparison.rows[10].cells.all"
+      ]
+    },
+    {
+      "t": "Pagare la retta",
+      "of": "3c2010cb",
+      "at": [
+        "charlotte-catholic:guide.comparison.rows[11].label"
+      ]
+    },
+    {
+      "t": "Piani di pagamento, con rate da giugno",
+      "of": "bf3cd4c8",
+      "at": [
+        "charlotte-catholic:guide.comparison.rows[11].cells.g912"
+      ]
+    },
+    {
+      "t": "Pagata per intero · $23,562 per il 2026–27",
+      "of": "c32a91d1",
+      "at": [
+        "charlotte-catholic:guide.comparison.rows[11].cells.intl"
+      ]
+    },
+    {
+      "t": "Aiuti finanziari",
+      "of": "d9077902",
+      "at": [
+        "charlotte-catholic:guide.comparison.rows[12].label",
+        "gaston-day:guide.comparison.rows[10].label"
+      ]
+    },
+    {
+      "t": "FIT basata sul bisogno tramite Clarity ($65) · completa entro il 1º marzo 2027 per un esito il 16 marzo 2027",
+      "of": "f780e7d2",
+      "at": [
+        "charlotte-catholic:guide.comparison.rows[12].cells.g912"
+      ]
+    },
+    {
+      "t": "Non indicato per gli studenti internazionali",
+      "of": "62d3265a",
+      "at": [
+        "charlotte-catholic:guide.comparison.rows[12].cells.intl"
+      ]
+    },
+    {
+      "t": "Charlotte Catholic High School, 7702 Pineville Matthews Rd, Charlotte, NC 28226 · 704-543-1127. Le ammissioni sono gestite dall’ufficio MACS, 1123 S. Church Street, Charlotte, NC 28203.",
+      "of": "5e373f53",
+      "at": [
+        "charlotte-catholic:guide.contacts.address"
+      ]
+    },
+    {
+      "t": "Direttore delle ammissioni (MACS) · slkilby@rcdoc.org · 704-370-3273",
+      "of": "8a142f2a",
+      "at": [
+        "charlotte-catholic:guide.contacts.people[0].detail"
+      ]
+    },
+    {
+      "t": "Assistente amministrativo e referente per le famiglie latine (MACS) · mhplatarote@rcdoc.org · 704-370-3265",
+      "of": "606d3f83",
+      "at": [
+        "charlotte-catholic:guide.contacts.people[1].detail"
+      ]
+    },
+    {
+      "t": "Visite al campus, Charlotte Catholic · jscarano@charlottecatholic.com · 704-543-1127",
+      "of": "2a52c071",
+      "at": [
+        "charlotte-catholic:guide.contacts.people[2].detail"
+      ]
+    },
+    {
+      "t": "Retta, piani di pagamento e aiuti finanziari · macsbilling@rcdoc.org · 704-370-3265",
+      "of": "b9386624",
+      "at": [
+        "charlotte-catholic:guide.contacts.people[3].detail"
+      ]
+    },
+    {
+      "t": "Domanda: la domanda online su discovermacs.org · la check-list, il voucher parrocchiale e le richieste di raccomandazione compaiono poi nel tuo portale MACS",
+      "of": "c6f309d6",
+      "at": [
+        "charlotte-catholic:guide.checklist.portalNote"
+      ]
+    },
+    {
+      "t": "La Family Individualized Tuition (FIT), basata sul bisogno economico, è valutata tramite Clarity, che chiede $65 per l’invio.",
+      "of": "9e4d0ab6",
+      "at": [
+        "charlotte-catholic:guide.checklist.aidPanel.items[0]"
+      ]
+    },
+    {
+      "t": "Completa la domanda FIT entro il 1º marzo 2027 per ricevere l’esito via email il 16 marzo 2027.",
+      "of": "3df1cc24",
+      "at": [
+        "charlotte-catholic:guide.checklist.aidPanel.items[1]"
+      ]
+    },
+    {
+      "t": "Chiedi l’aiuto insieme alla domanda di ammissione. Le decisioni di ammissione sono prese senza tenere conto dell’aiuto.",
+      "of": "d440de65",
+      "at": [
+        "charlotte-catholic:guide.checklist.aidPanel.items[2]"
+      ]
+    },
+    {
+      "t": "MACS Business Office — 704-370-3265 · macsbilling@rcdoc.org",
+      "of": "a1c92ebd",
+      "at": [
+        "charlotte-catholic:guide.checklist.aidPanel.items[3]"
+      ]
+    },
+    {
+      "t": "Sissie Kilby, Direttore delle ammissioni (MACS) — 704-370-3273 · slkilby@rcdoc.org",
+      "of": "e8d7137c",
+      "at": [
+        "charlotte-catholic:guide.checklist.contactPanel.lines[0]"
+      ]
+    },
+    {
+      "t": "Martha Platarote, Assistente amministrativo e referente per le famiglie latine (MACS) — 704-370-3265 · mhplatarote@rcdoc.org",
+      "of": "c05e6033",
+      "at": [
+        "charlotte-catholic:guide.checklist.contactPanel.lines[1]"
+      ]
+    },
+    {
+      "t": "Visite al campus: Jane Carano — 704-543-1127 · jscarano@charlottecatholic.com",
+      "of": "deeb9617",
+      "at": [
+        "charlotte-catholic:guide.checklist.contactPanel.lines[2]"
+      ]
+    },
+    {
+      "t": "Ufficio MACS, 1123 S. Church Street, Charlotte, NC 28203",
+      "of": "387bbd09",
+      "at": [
+        "charlotte-catholic:guide.checklist.contactPanel.lines[3]"
+      ]
+    },
+    {
+      "t": "Questo è il ciclo di ingresso 2027–28 come pubblicato da Mecklenburg Area Catholic Schools (MACS), che gestisce le ammissioni di Charlotte Catholic. È stato consultato il 19 dicembre 2026 dalle pagine del MACS su ammissioni, Apply Now, rette e programmi di supporto. Si basa anche sulle pagine di charlottecatholic.org su ammissioni, calendario e scelta dei corsi. Le quote sono quelle del 2026–27; le quote 2027–28 vengono pubblicate all’apertura delle iscrizioni. Verifica sui siti aggiornati prima di agire. Compilato da Charlotte School Compare; non affiliato a Charlotte Catholic High School né al MACS.",
+      "of": "93f3f0f6",
+      "at": [
+        "charlotte-catholic:guide.checklist.disclaimer"
       ]
     },
     {
@@ -5182,16 +6302,6 @@
       ]
     },
     {
-      "t": "15 marzo",
-      "of": "c2f83e0f",
-      "at": [
-        "cannon:guide.bands[0].deadlines[3].value",
-        "cannon:guide.bands[0].checklistRows[10].due",
-        "cannon:guide.bands[1].deadlines[3].value",
-        "cannon:guide.bands[1].checklistRows[9].due"
-      ]
-    },
-    {
       "t": "scadenza del contratto di iscrizione per i nuovi studenti, online",
       "of": "77a3f2c4",
       "at": [
@@ -5645,15 +6755,6 @@
       "of": "1da0d865",
       "at": [
         "cannon:guide.aid.text"
-      ]
-    },
-    {
-      "t": "Scadenza della domanda",
-      "of": "25e476d3",
-      "at": [
-        "cannon:guide.comparison.rows[0].label",
-        "carmel-christian:guide.comparison.rows[0].label",
-        "gaston-day:guide.comparison.rows[0].label"
       ]
     },
     {
@@ -6988,18 +8089,6 @@
       ]
     },
     {
-      "t": "Visitare la scuola",
-      "of": "e12dcc74",
-      "at": [
-        "carmel-christian:guide.bands[0].steps[0].title",
-        "carmel-christian:guide.bands[0].checklistRows[0].action",
-        "carmel-christian:guide.bands[1].steps[0].title",
-        "carmel-christian:guide.bands[1].checklistRows[0].action",
-        "carmel-christian:guide.bands[2].steps[0].title",
-        "carmel-christian:guide.bands[2].checklistRows[0].action"
-      ]
-    },
-    {
       "t": "Le visite per le classi K–12 si tengono al campus **durante tutta la settimana** e si prenotano dal sito web della scuola. I due open day di questo ciclo si sono svolti il **16 ottobre 2026 alle 9:30 a.m.** e il **17 novembre 2026 alle 6:30 p.m.**, nello Student Center Auditorium.",
       "of": "ec5f56c1",
       "at": [
@@ -7290,22 +8379,6 @@
       ]
     },
     {
-      "t": "Insieme alla domanda",
-      "of": "72b1bf58",
-      "at": [
-        "carmel-christian:guide.bands[0].checklistRows[4].due",
-        "carmel-christian:guide.bands[1].checklistRows[3].due",
-        "carmel-christian:guide.bands[2].checklistRows[3].due",
-        "hickory-grove-christian:guide.bands[0].checklistRows[3].due",
-        "hickory-grove-christian:guide.bands[1].checklistRows[2].due",
-        "hickory-grove-christian:guide.bands[2].checklistRows[2].due",
-        "hickory-grove-christian:guide.bands[3].checklistRows[2].due",
-        "hickory-grove-christian:guide.bands[4].checklistRows[1].due",
-        "hickory-grove-christian:guide.bands[4].checklistRows[2].due",
-        "hickory-grove-christian:guide.bands[4].checklistRows[3].due"
-      ]
-    },
-    {
       "t": "Sostenere la valutazione al campus",
       "of": "ddeeae2a",
       "at": [
@@ -7370,19 +8443,6 @@
       ]
     },
     {
-      "t": "Attendere l’email con la decisione",
-      "of": "372b331a",
-      "at": [
-        "carmel-christian:guide.bands[0].checklistRows[8].action",
-        "carmel-christian:guide.bands[1].checklistRows[7].action",
-        "carmel-christian:guide.bands[2].checklistRows[8].action",
-        "trinity-episcopal:guide.bands[0].checklistRows[7].action",
-        "trinity-episcopal:guide.bands[1].checklistRows[7].action",
-        "charlotte-prep:guide.bands[0].checklistRows[5].action",
-        "charlotte-prep:guide.bands[1].checklistRows[5].action"
-      ]
-    },
-    {
       "t": "Per i fascicoli completi entro il 2 febbraio 2027.",
       "of": "5a273061",
       "at": [
@@ -7442,14 +8502,6 @@
       "at": [
         "carmel-christian:guide.bands[1].deadlines[1].label",
         "carmel-christian:guide.bands[2].deadlines[1].label"
-      ]
-    },
-    {
-      "t": "16 marzo 2027",
-      "of": "a5b06367",
-      "at": [
-        "carmel-christian:guide.bands[1].deadlines[2].value",
-        "carmel-christian:guide.bands[2].deadlines[2].value"
       ]
     },
     {
@@ -7736,13 +8788,6 @@
       "of": "df401f9e",
       "at": [
         "carmel-christian:guide.comparison.rows[2].cells.k"
-      ]
-    },
-    {
-      "t": "Documenti",
-      "of": "593ef94d",
-      "at": [
-        "carmel-christian:guide.comparison.rows[3].label"
       ]
     },
     {
@@ -8985,14 +10030,6 @@
       ]
     },
     {
-      "t": "insieme alla domanda",
-      "of": "76771438",
-      "at": [
-        "hickory-grove-christian:guide.bands[4].steps[2].tag",
-        "hickory-grove-christian:guide.bands[4].steps[3].tag"
-      ]
-    },
-    {
       "t": "Le soglie pubblicate sono **TOEFL 80** e **Duolingo 115**, e il foglio dei punteggi si invia insieme alla domanda. La scuola si dichiara **disponibile a valutare altre opzioni di test**. Quindi, se vostro figlio ha un’altra certificazione d’inglese riconosciuta, chiedete alla scuola invece di dare per scontato che non sarà accettata.",
       "of": "daa420b8",
       "at": [
@@ -9304,13 +10341,6 @@
         "hickory-grove-christian:guide.comparison.rows[0].cells.es",
         "hickory-grove-christian:guide.comparison.rows[0].cells.ms",
         "hickory-grove-christian:guide.comparison.rows[0].cells.hs"
-      ]
-    },
-    {
-      "t": "Non è pubblicata alcuna scadenza internazionale separata",
-      "of": "d6242f35",
-      "at": [
-        "hickory-grove-christian:guide.comparison.rows[0].cells.intl"
       ]
     },
     {
@@ -9776,16 +10806,6 @@
       ]
     },
     {
-      "t": "in qualsiasi momento",
-      "of": "aef94486",
-      "at": [
-        "gaston-day:guide.bands[0].steps[0].tag",
-        "gaston-day:guide.bands[1].steps[0].tag",
-        "gaston-day:guide.bands[2].steps[0].tag",
-        "gaston-day:guide.bands[3].steps[0].tag"
-      ]
-    },
-    {
       "t": "Prenota una **visita individuale del campus**, una **telefonata** o un **incontro su Zoom** con il team delle ammissioni tramite il sito web della scuola. La scuola suggerisce di visitarla **durante le lezioni**. Una visita include un **giro del campus** e la possibilità di **osservare classi e insegnanti**. Non è indicata alcuna data per un prossimo open day.",
       "of": "98755038",
       "at": [
@@ -9943,16 +10963,6 @@
         "gaston-day:guide.bands[1].checklistRows[0].detail",
         "gaston-day:guide.bands[2].checklistRows[0].detail",
         "gaston-day:guide.bands[3].checklistRows[0].detail"
-      ]
-    },
-    {
-      "t": "In qualsiasi momento",
-      "of": "fec295a6",
-      "at": [
-        "gaston-day:guide.bands[0].checklistRows[0].due",
-        "gaston-day:guide.bands[1].checklistRows[0].due",
-        "gaston-day:guide.bands[2].checklistRows[0].due",
-        "gaston-day:guide.bands[3].checklistRows[0].due"
       ]
     },
     {
@@ -10556,27 +11566,6 @@
       ]
     },
     {
-      "t": "Quota per la domanda",
-      "of": "b01f638d",
-      "at": [
-        "gaston-day:guide.comparison.rows[7].label"
-      ]
-    },
-    {
-      "t": "Quota per il test",
-      "of": "50d33e3f",
-      "at": [
-        "gaston-day:guide.comparison.rows[8].label"
-      ]
-    },
-    {
-      "t": "Non indicato",
-      "of": "c8c2d3e5",
-      "at": [
-        "gaston-day:guide.comparison.rows[8].cells.all"
-      ]
-    },
-    {
       "t": "Caparra per i nuovi studenti",
       "of": "7102aa3d",
       "at": [
@@ -10588,13 +11577,6 @@
       "of": "e2c19bfb",
       "at": [
         "gaston-day:guide.comparison.rows[9].cells.all"
-      ]
-    },
-    {
-      "t": "Aiuti finanziari",
-      "of": "d9077902",
-      "at": [
-        "gaston-day:guide.comparison.rows[10].label"
       ]
     },
     {
