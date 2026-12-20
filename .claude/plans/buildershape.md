@@ -518,3 +518,31 @@ school's data sets it in this plan, so there is still nothing to splice.
   **Default here:** build the two rules above. If Cannon needs a third, that plan adds it.
 - **Cannon's age-as-of date:** not found yet. **Default:** the `ageAsOfNotStated` line covers
   it until Cannon's plan finds one.
+
+## Implementation notes
+
+### Progress 2026-12-20 (Phase 1, steps 1–2)
+
+- **Step 1 done** (`34a7a9a8`): `scripts/fixtures/pd_builder_baseline.json`, twelve plans
+  over Providence Day's live 2027 data, captured under the pre-change engine (main at
+  `61393d1a`). Plans are chosen from the data by rule (full day, AM + PM, single halves, a
+  multi-week run, every care mix, lunch charged and included, an overlap, gaps, a grade
+  clash). Stored per plan: the summer totals plus each booked week's costs, `lunchIncluded`
+  and its issue *kinds* (not whole issues, since `lunchAlreadyIncluded` gains `price`).
+- **Step 2 designed**, artifact version `1797771203-f306`: new page
+  `project/Summer Schedule Builder Card - Ages and Lunch Options.dc.html` (27,456 bytes) and
+  its `compat.json` → `pages` entry (`report` unchanged), both `design:verify` ✓. Built by
+  hand in the app's own classes (the PD capture opens empty, so it has no filled-state markup
+  to copy), on an invented fixture: camper age 7, as-of line and its not-stated variant, an
+  Ages column with two `Rising …` rows shown at age 7, an age clash, the bulk row and week
+  chips for two lunch options, a `lunchIncluded` camp, the summary, and the printed plan
+  (camper age, lunch option line, per-camper registration). The page's own `<style>` copies
+  the app's print rules under `.ds-print-frame` so the sheet shows on screen there only.
+  - **Chip length settled: no `PlannerAddon.chip`.** Chips print the add-on's full label
+    ("Lunch Care (bring your own)") and wrap cleanly at 360 px; no new data field.
+  - The as-of line reuses `.as-note text-muted`, so it needs no new CSS.
+- **Waiting for the user's OK on the design before step 3.**
+- Noticed, not changed: `compat.json` → `pages` lists the *archived* pre-schedulebuilder
+  mock under the title "Summer Schedule Builder Card", and not the live capture
+  `Summer Schedule Builder Card.dc.html` (a #606 slip). Out of this plan's scope; raised
+  with the user.
