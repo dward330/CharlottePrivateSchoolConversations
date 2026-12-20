@@ -651,3 +651,23 @@ Mechanism: `.claude/docs/prose-translation-architecture.md`, plus Phase 2 of
   working English in Decisions.
 - Whether Juneteenth (June 18) is really a camp day. **Default:** five days, as printed. The
   TO VERIFY stays in the record and in the dev-only flag; no parent-facing hedge.
+
+## Implementation notes
+
+### Progress 2026-12-20 (implement, Phase 1)
+
+- **Step 1 done** (`3ec67319`, `f6760e1c`). The ingest also added the 2027 brochure PDF to the
+  manifest as a second document (Providence Day's brochures are already ingested the same way);
+  its extracted text names adult camp leaders only. The manifest was put back in `HEAD` order,
+  ten summer notes whose only change was the date stamp were restored, and Cannon's note picked
+  up the `othersessions` section a prior plan had left un-ingested. `check:metrics` reports one
+  unmatched subtopic, `sports :: Podcast Episode 33 Saleh Athletic Center`, which predates this
+  plan (#589) and is not touched here.
+- **Step 2 drawn, waiting for the user's OK.** `project/Summer Schedule Builder Card - Charlotte
+  Christian.dc.html` added to the design project (artifact version `1797800480-edbf`), with
+  `compat.json` → `pages`; both `design:verify` ✓. It shows rising grade 1 with the JK chip, a
+  Session 1 morning + afternoon week (both care blocks, $100, the Lunch/Bridge Care chip and
+  note), a girls-only note, the Session 4 After Care gap conflict, the summary's "Rises to $45
+  after May 18" line, the print sheet, and a notes panel with the proposed English for every new
+  key, an A/B for the registration line, and one open question (the shared "Before Care" chip vs
+  the school's "Early Care"). `compactPrefixes`: none.
