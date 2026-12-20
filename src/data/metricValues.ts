@@ -2212,7 +2212,7 @@ export const VALUE_METRICS: ValueMetric[] = [
       'davidson-day': null, // publishes no summer program — see the negative-finding note
       'hickory-grove-christian': '6', // six distinct weeks in the Summer 2023 catalog (May 30, Jun 5, 12, 19, 26, Jul 24); the live pages show no dates (2027 slate due spring 2027)
       'gaston-day': '8', // June 1 - July 31 2026; no camp the week of June 29 or on June 19, so 8 numbered weeks are not 8 consecutive ones
-      'providence-day': '9', // June 1 – July 31, the longest season on this row
+      'providence-day': '9', // June 1 – July 30, 2027 (the 2027 brochure); S1, S3 and S6 are four-day weeks
       'charlotte-prep': '7', // June 8 – July 31 2026, no camp the week of June 29; the last season published
       'trinity-episcopal': '6', // June 15 – July 24 2026; June 15–18 and June 29–July 2 were four-day weeks
     },
@@ -2240,6 +2240,7 @@ export const VALUE_METRICS: ValueMetric[] = [
       },
       'charlotte-prep': { kind: 'scope', text: 'Seven weeks, June 8 to July 31, 2026, with no camp the week of June 29. June 15–18 was a four-day week. Summer 2026 is the last season the school published.' },
       'trinity-episcopal': { kind: 'scope', text: 'Six weeks, June 15 to July 24, 2026. Two were four-day weeks, with no camp on June 19 or July 3. Registration for the 2027 camps opens in January 2027.' },
+      'providence-day': { kind: 'scope', text: 'Nine weeks, June 1 to July 30, 2027: the 2027 season, from the school’s 2027 brochure. Three are four-day weeks, with no camp on May 31, June 18 or July 5.' },
     },
   },
   {
@@ -2258,7 +2259,7 @@ export const VALUE_METRICS: ValueMetric[] = [
       'davidson-day': null,
       'hickory-grove-christian': '15', // Summer 2023 slate (representative): 15 camps in 17 sessions (Science and Fluency run twice) — 9 academic + Boot Camp + 5 athletic
       'gaston-day': '27', // the live 2026 catalog lists 27 entries (2 Camp Spartan + 11 enrichment + 10 partner + 3 Nike + tutoring); re-counted 2026-11-20
-      'providence-day': '170', // priced brochure rows; 151 distinct names
+      'providence-day': '194', // priced rows in the 2027 brochure; 157 distinct names
       'charlotte-prep': '16', // camps in the 2026 brochure, each counted once; summer 2026
       'trinity-episcopal': '83', // priced rows of the school's 2026 grid (sessions); 71 distinct camps on the card
     },
@@ -2282,7 +2283,7 @@ export const VALUE_METRICS: ValueMetric[] = [
       },
       'providence-day': {
         kind: 'scope',
-        text: '170 priced rows in the 2026 brochure, covering 151 distinct camp names and 231 total camp-session offerings.',
+        text: '194 priced rows in the 2027 brochure, covering 157 distinct camp names and 245 camp-session offerings. A camp sold at a four-day and a five-day price counts as two rows.',
       },
       'charlotte-country-day': {
         kind: 'scope',
@@ -2323,7 +2324,7 @@ export const VALUE_METRICS: ValueMetric[] = [
       'davidson-day': null,
       'hickory-grove-christian': 'rising 1–8, plus 11th and 12th', // Summer 2023: camps rising 1st–8th + the HS College Admissions Boot Camp (11–12)
       'gaston-day': 'rising PK–Grade 12', // Camp Spartan Jr from rising PK; tutoring to rising 12th; Nike camps by age (8-17)
-      'providence-day': '4–18', // four by January 1, 2026; About page says 4.5 to 18
+      'providence-day': '4–18', // four by January 1, 2027; About page says 4.5 to 18 (both read 2026-12-19)
       'charlotte-prep': 'rising Primary & TK–Grade 8', // Young Adventurers (rising Primary & TK) to 8th grade; summer 2026
       'trinity-episcopal': 'rising K–Grade 8', // Wildcat Summer Camp, rising K–8, summer 2026
     },
@@ -2343,7 +2344,7 @@ export const VALUE_METRICS: ValueMetric[] = [
       },
       'providence-day': {
         kind: 'official',
-        text: 'The brochure says campers must be "at least four years old by January 1, 2026"; the About page states ages 4.5 to 18. Both are the school’s own wording.',
+        text: 'The brochure says campers must be "at least four years old by January 1, 2027"; the About page states ages 4.5 to 18. Both are the school’s own wording.',
       },
       'charlotte-country-day': {
         kind: 'scope',
@@ -2411,7 +2412,7 @@ export const VALUE_METRICS: ValueMetric[] = [
       },
       'providence-day': {
         kind: 'scope',
-        text: 'An eleven-hour span — Before Care from 7am and After Care to 6pm, both $120/week, or $220/week bundled as Complete Care.',
+        text: 'An eleven-hour span — Before Care from 7am and After Care to 6pm, both $125/week, or $225/week bundled as Complete Care.',
       },
       'charlotte-christian': {
         kind: 'scope',
