@@ -898,7 +898,7 @@ builder for <school>", "which schools could get the schedule builder".
 |---|---|
 | **1** | Asks which school; surveys every summer module by script; stops on a school not in the app, without a Catalog and Cost Planner, or that already has the builder. |
 | **2** | Reads the summer site, session pages, rates, lunch and terms pages, and (after asking) the brochure and camp planner PDFs, in Claude in Chrome. Builds on the coming summer if it is posted, else on the newest season the school has published, up to two summers old (user, 2026-12-20). |
-| **3** | Transcribes **every** priced row: sessions with the block per session, rising grades, price, (G)/(B), NEW, audition, multi-week runs; cross-checks each against the live session pages. |
+| **3** | Transcribes **every** priced row: sessions with the block per session, rising grades or ages, price, (G)/(B), NEW, audition, multi-week runs; cross-checks each against the live session pages. |
 | **4** | Checks the shape: week-long sessions, one price per row, rising grades **or ages** (a camp the school lists by grade shows at every age), weekly Before/After/combined care, lunch options under one of two rules (with a full day or two halves, or always charged), one registration fee per family or per camper, one camp-day frame. |
 | **5** | Reports **GO / NO-GO** with counts: GO needs every priced row complete, every session's camp days, the five rates, and no shape gap. |
 | **6–7** | Writes the transcription record to `source-material/summer-programs/<slug>/` and invokes `/plan` with a two-phase brief (catalog + planner refresh, `scheduleBuilder`, Compare cells, NEW flag, generalizing `audit:summerbuilder`, and the Phase 2 translation traps). |

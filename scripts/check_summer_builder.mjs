@@ -108,11 +108,17 @@ for (const file of readdirSync(DIR).filter((f) => /^[a-z0-9-]+\.ts$/.test(f))) {
     if (basis !== 'grade' && basis !== 'age') fail(slug, `basis "${sb.basis}" is neither 'grade' nor 'age'`)
     if (sb.ageAsOf != null) {
       if (basis !== 'age') fail(slug, `ageAsOf is set, but basis is '${basis}' (only an age school counts age on a date)`)
-      if (!ISO.test(sb.ageAsOf) || Number.isNaN(noon(sb.ageAsOf))) fail(slug, `ageAsOf "${sb.ageAsOf}" is not YYYY-MM-DD`)
+      // Round-trip it: Date.UTC rolls "2026-02-30" over to March 2, so a pattern match alone passes it.
+      const real = ISO.test(sb.ageAsOf) && new Date(noon(sb.ageAsOf)).toISOString().slice(0, 10) === sb.ageAsOf
+      if (!real) fail(slug, `ageAsOf "${sb.ageAsOf}" is not a real YYYY-MM-DD date`)
     }
     if (sb.registrationPer != null && sb.registrationPer !== 'family' && sb.registrationPer !== 'camper')
       fail(slug, `registrationPer "${sb.registrationPer}" is neither 'family' nor 'camper'`)
     if (!cat) fail(slug, 'has a scheduleBuilder but no catalog (hasScheduleBuilder would be false)')
+    // The Catalog's own column switch must agree, or one school's page says "Grades" over the
+    // Catalog and "Ages" over the builder just below it.
+    else if ((basis === 'age') !== !!cat.agesNotGrades)
+      fail(slug, `scheduleBuilder.basis is '${basis}', but catalog.agesNotGrades is ${!!cat.agesNotGrades} (the Catalog would head its column "${cat.agesNotGrades ? 'Ages' : 'Grades'}")`)
     if (!cp) fail(slug, 'has a scheduleBuilder but no costPlanner (hasScheduleBuilder would be false)')
 
     /* ---- the season ---- */

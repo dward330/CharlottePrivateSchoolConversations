@@ -377,9 +377,11 @@ for (const [name, mutate, message] of [
   ['an age label disagreeing with ageMin/ageMax', 'p.catalog.camps[2].ageMax = 13', /age label "9-12" is 9–12, but ageMin\/ageMax are 9–13/],
   ['a two-range label', "p.catalog.camps[2].gradeLabel = '5-8 / 9-12'", /holds two ranges; split it into one row per brochure row/],
   ['a row without ages whose label is not "Rising …"', "p.catalog.camps[3].gradeLabel = 'K'", /no ageMin\/ageMax, so its label must be a grade the school lists/],
-  ['ageAsOf on a grade school', "p.scheduleBuilder.basis = 'grade'; for (const c of p.catalog.camps) { c.gradeMin = 1; c.gradeMax = 1; c.gradeLabel = '1' }", /ageAsOf is set, but basis is 'grade'/],
+  ['ageAsOf on a grade school', "p.scheduleBuilder.basis = 'grade'; delete p.catalog.agesNotGrades; for (const c of p.catalog.camps) { c.gradeMin = 1; c.gradeMax = 1; c.gradeLabel = '1' }", /ageAsOf is set, but basis is 'grade'/],
   ['a lunch option id missing from the Cost Planner', "p.scheduleBuilder.lunch.options[1].id = 'hotlunch'", /lunch option "hotlunch" is no Cost Planner add-on id/],
   ['a lunch option price differing from its add-on', 'p.scheduleBuilder.lunch.options[0].price = 30', /lunch option "lunchcare" is 30, but the Cost Planner's "lunchcare" add-on is 25/],
+  ['an ageAsOf that is no real date', "p.scheduleBuilder.ageAsOf = '2026-02-30'", /ageAsOf "2026-02-30" is not a real YYYY-MM-DD date/],
+  ['an age builder whose Catalog heads its column Grades', 'delete p.catalog.agesNotGrades', /scheduleBuilder.basis is 'age', but catalog.agesNotGrades is false/],
 ]) {
   test(`check fails: ${name}`, () => {
     const dir = corrupted(mutate)

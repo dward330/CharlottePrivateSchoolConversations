@@ -273,10 +273,14 @@ export function ScheduleBuilderBody({
         const c = ctx.camps.find((x) => x.id === issue.id)
         return t(`${B}conflict_grade`, { camp: short(issue.id), grades: c?.gradeLabel ?? '', grade: gradeLong(t, issue.grade) })
       }
-      case 'age': {
-        const c = ctx.camps.find((x) => x.id === issue.id)
-        return t(`${B}conflict_age`, { camp: short(issue.id), ages: c?.gradeLabel ?? '', age: issue.age })
-      }
+      case 'age':
+        // From the clash's own numbers, never the printed label: a school may print
+        // "Ages 8–12" or "9 - 12y", and "is for ages Ages 8–12" would read wrong.
+        return t(`${B}conflict_age`, {
+          camp: short(issue.id),
+          ages: issue.min === issue.max ? String(issue.min) : `${issue.min}–${issue.max}`,
+          age: issue.age,
+        })
       case 'beforeGap':
         return t(`${B}conflict_beforeGap`, { count: issue.hours, end: hourLabel(h.campStart), start: hourLabel(issue.first) })
       case 'afterGap':
@@ -626,7 +630,7 @@ function SessionPicker({
         {hiddenByCamper > 0 && <> · {t(byAge ? `${B}countHiddenAge` : `${B}countHidden`, { count: hiddenByCamper })}</>}
       </div>
       {rows.length === 0 ? (
-        <div className="su-sb-none text-muted">{t(`${B}noMatch`)}</div>
+        <div className="su-sb-none text-muted">{t(byAge ? `${B}noMatchAge` : `${B}noMatch`)}</div>
       ) : (
         <div className="as-scroll su-sb-scroll">
           <table className="as-table as-catalog su-catalog">

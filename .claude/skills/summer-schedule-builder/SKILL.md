@@ -8,7 +8,7 @@ description: >
   season the school has published if that is no more than two years old), checks that the school's
   summer fits the builder's shape (week-long sessions, one price per camp row, rising grades or
   ages, weekly Before/After Care, lunch options under a rule, one registration fee), scores how much of the full
-  priced catalog it could fill with the builder fields (sessions, hours, grades, price), and
+  priced catalog it could fill with the builder fields (sessions, hours, grades or ages, price), and
   says plainly GO / NO-GO. On a GO it writes the transcription record to source-material and
   hands /plan a two-phase brief. Use when the user types /summer-schedule-builder, or asks to
   "add the schedule builder for <school>", "turn on the Summer Schedule Builder for
@@ -180,7 +180,7 @@ multi-week run with its dates. What Providence Day taught:
 
 ## Step 4 — Does the school fit the builder's shape?
 
-The engine encodes Providence Day's rules. Check each; a **no** is a shape gap.
+The engine encodes weekly care with a combined rate, and reads the camper basis, the lunch rule and options, and the registration basis from data (plan `buildershape`). Check each; a **no** is a shape gap.
 
 | # | The engine assumes | If the school differs |
 |---|---|---|
@@ -206,7 +206,8 @@ totals unchanged.
 Print, with counts beside every percentage:
 
 - **Catalog coverage**: priced rows transcribed / brochure rows; rows with sessions, block
-  hours and parseable grades. Every one of the four is needed per row.
+  hours and parseable grades or ages (in an age school a `Rising …` row counts). Every one of
+  the four is needed per row.
 - **Season used**: its year, and whether it is the coming summer or the newest published
   season (with where you looked for the coming one). More than two summers old is a NO-GO.
 - **Season**: sessions with explicit camp days / sessions.
@@ -214,7 +215,8 @@ Print, with counts beside every percentage:
 - **Shape**: each step-4 row, fits or gap.
 - **Disagreements** between live pages and the brochure, each with both values.
 
-**GO** needs: 100% of priced rows with sessions, block hours, grades and price; every
+**GO** needs: 100% of priced rows with sessions, block hours, grades or ages (a `Rising …`
+row counts in an age school) and price; every
 session's camp days; all five rates published, or a published reason a rate does not apply
 that the shape can express; and no shape gap. **GO with engine work** is a GO with step-4
 gaps that the user agrees to build. **NO-GO** is anything thinner: a builder that leaves out
