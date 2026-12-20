@@ -84,7 +84,7 @@ export type Issue =
   | { kind: 'completeCare'; saving: number }
   | { kind: 'lunchAlreadyIncluded' }
   | { kind: 'twoHalfDays' }
-  | { kind: 'shortWeek'; offDates: string[] }
+  | { kind: 'shortWeek'; offDates: string[]; days: number }
   | { kind: 'audition'; id: number }
   | { kind: 'girlsOnly'; id: number }
   | { kind: 'boysOnly'; id: number }
@@ -290,7 +290,7 @@ export function week(plan: Plan, ctx: BuilderContext, session: number): Week {
   if (!lunch && am && pm && !coversLunch) notes.push({ kind: 'twoHalfDays' })
 
   const off = offDates(ses)
-  if (has && off.length) notes.push({ kind: 'shortWeek', offDates: off })
+  if (has && off.length) notes.push({ kind: 'shortWeek', offDates: off, days: ses.dates.length })
   for (const e of es) {
     if (e.cont) {
       notes.push({ kind: 'continues', id: e.id, from: e.home })

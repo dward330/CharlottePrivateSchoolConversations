@@ -72,7 +72,8 @@ type State = {
   view: View
   printing: boolean
   /** Controls to try, in order, if focus fell out of the card after this action. */
-  focus: { keys: string[]; n: number }
+  /** `force`: move focus even when it is still inside the card (a goto lands on the tab). */
+  focus: { keys: string[]; n: number; force?: boolean }
   /** Bumped when an action should bring the picker into view. */
   reveal: number
 }
@@ -89,7 +90,7 @@ type Action =
   | { type: 'printed' }
 
 function reducer(s: State, a: Action): State {
-  const focus = (keys: string[]) => ({ keys, n: s.focus.n + 1 })
+  const focus = (keys: string[], force = false) => ({ keys, n: s.focus.n + 1, force })
   switch (a.type) {
     case 'grade':
       return { ...s, plan: { ...s.plan, grade: a.grade }, focus: focus([a.fk]) }
@@ -98,7 +99,7 @@ function reducer(s: State, a: Action): State {
     case 'goto':
       // A link from the banner, an empty slot or the calendar: open that session
       // in the picker and hand focus to its tab, where the parent can carry on.
-      return { ...s, session: a.session, view: 'week', focus: focus([`s${a.session}`]), reveal: s.reveal + 1 }
+      return { ...s, session: a.session, view: 'week', focus: focus([`s${a.session}`], true), reveal: s.reveal + 1 }
     case 'category':
       return { ...s, category: a.category, focus: focus([a.fk]) }
     case 'query':
@@ -184,7 +185,9 @@ export function ScheduleBuilderBody({
     const root = rootRef.current
     if (!root || st.focus.n === 0) return
     const active = document.activeElement
-    if (active && active !== document.body && root.contains(active)) return
+    // A goto (empty slot, banner or calendar link) always lands on the session's tab,
+    // even though the control used stays mounted (review pass 1, #1).
+    if (!st.focus.force && active && active !== document.body && root.contains(active)) return
     for (const key of st.focus.keys) {
       const el = key.endsWith('*')
         ? root.querySelector<HTMLElement>(`[data-fk^="${key.slice(0, -1)}"]`)
@@ -248,7 +251,7 @@ export function ScheduleBuilderBody({
       case 'twoHalfDays':
         return t(`${B}note_twoHalfDays`, { hours: hourRange(h.lunchStart, h.lunchEnd) })
       case 'shortWeek':
-        return t(`${B}note_shortWeek`, { days: listJoin(i18n.language, issue.offDates.map(dayDateLabel)) })
+        return t(`${B}note_shortWeek`, { count: issue.days, days: listJoin(i18n.language, issue.offDates.map(dayDateLabel)) })
       case 'audition':
         return t(`${B}note_audition`, { camp: short(issue.id) })
       case 'girlsOnly':
@@ -378,7 +381,8 @@ export function ScheduleBuilderBody({
             </div>
           )}
 
-          {sb.fees.length > 0 && (
+          {/* The design puts the evidence flags inside "How this is priced". */}
+          {sb.fees.length > 0 ? (
             <div className="as-fees">
               <div className="as-fees-kicker text-muted">{t(`${B}howPriced`)}</div>
               {sb.fees.map((f) => (
@@ -386,12 +390,14 @@ export function ScheduleBuilderBody({
                   <RichText text={f.label} />
                 </p>
               ))}
+              <Flags flags={sb.flags} />
             </div>
+          ) : (
+            <Flags flags={sb.flags} />
           )}
         </div>
       </div>
 
-      <Flags flags={sb.flags} />
       <SourceRow sources={sb.sources} className="as-src" />
 
       {st.printing && (

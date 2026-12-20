@@ -818,8 +818,11 @@ what the 2027 data answered:
   the 2026 Wingdings glyphs; columns were assigned by x-coordinate, merged cells found from
   the filled rectangles, NEW from red pixels on a 200 dpi render, and pages 3 and 5 checked
   by eye. Every row matched a live session-page camp; 9 camps differ on which session page
-  lists them and 17 on grades. The brochure is used (internally consistent, newer), and
-  each disagreement is a TO VERIFY line plus one dev-only verify flag.
+  lists them and 17 on grades. The brochure is used, and each disagreement is a TO VERIFY
+  line plus one dev-only verify flag. That is an exception to "the live page beats the PDF",
+  approved by the user at review pass 1 (2026-12-20): the live pages contradict themselves,
+  and the brochure's prices only fit its own sessions. Neither source is dated against the
+  other, so "newer" (in the first draft of this note) was dropped.
 - Four brochure names lost their commas ("CAMMP: Mathematics-and Coding Program", "CK's
   Glitter-and Goals", "CK's Sticky-Science Art", "Cooking 101: Skils for Life"); the site's
   titles are used and the record says so.

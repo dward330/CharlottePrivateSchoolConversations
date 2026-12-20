@@ -25,7 +25,7 @@ export const providenceDay: SummerProgram = {
     subhead:
       'Nine sessions run June 1 to July 30, 2027. Three of them are four-day weeks (no camp May 31, June 18 or July 5) and are priced lower.',
     intro:
-      'Every priced camp in the school’s 2027 brochure is listed below. A camp sold at two prices (a four-day and a five-day week) appears once per price. Grades shown are **rising** grades; (G) and (B) mark the camps the school lists as girls-only or boys-only.',
+      'Every priced camp in the school’s 2027 brochure is listed below, one row per brochure row. A camp sold at two prices, or offered both morning and afternoon, can appear more than once. Grades shown are **rising** grades; (G) and (B) mark the camps the school lists as girls-only or boys-only.',
     categoryFilters: [
       { token: 'All', label: 'All' },
       { token: 'daycamp', label: 'Traditional day camp' },
@@ -3429,7 +3429,7 @@ export const providenceDay: SummerProgram = {
     flags: [
       {
         kind: 'verify',
-        text: 'The live 2027 session pages disagree with the 2027 brochure for about two dozen rows: which session a camp is listed under (9 camps) and its rising grades (17 camps). The brochure is used for every session, grade and price; the research record lists each disagreement under TO VERIFY.',
+        text: 'The live 2027 session pages disagree with the 2027 brochure for about two dozen rows: which session a camp is listed under (9 camps) and its rising grades (17 camps). The brochure is used for every session, grade and price; the research record lists each disagreement under TO VERIFY. The 2027 Camp Planner prints Session 5 as a “SHORT DAY” week, but the brochure grid does not, so the brochure is used. Four camp descriptions are written from the camp name, because the school’s page has none or repeats another camp’s text.',
       },
     ],
     sources: [

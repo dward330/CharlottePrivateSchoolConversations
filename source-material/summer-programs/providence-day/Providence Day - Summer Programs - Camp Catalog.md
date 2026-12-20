@@ -413,10 +413,14 @@ per-camp fill rates and waitlist data, and the 2027 lunch menu ("Coming Soon").
 
 ### TO VERIFY
 
-The brochure (dated 2026-12-08) is used for every session, block, grade and price. The live
-session pages disagree with it as follows; in each case the brochure is internally
-consistent (its four-day prices sit in the four-day sessions), and the page's own summary
-line usually agrees with the brochure rather than with the page it is listed on.
+The brochure (created 2026-12-08) is used for every session, block, grade and price. The
+live session pages disagree with it as follows. Using the brochure here is an exception to
+the standing rule that a school's live page beats its PDF, approved by the user on
+2026-12-20 (plan schedulebuilder, review pass 1), for two reasons: the live pages contradict
+themselves (a camp's own summary line often names a different session from the page it is
+listed on, and usually agrees with the brochure), and the brochure's prices only fit its own
+sessions (its four-day prices sit in the four-day sessions). The pages carry no date, so
+neither source is shown to be newer.
 
 - **Which session page lists the camp (9 camps):** CK's Animation Station — brochure S2;
   also listed on the S6 page. CK's Art of Dessert Art Camp — brochure S6 at the four-day

@@ -147,6 +147,13 @@ for (const lang of LANGS) {
   check(lang, digitsOf(reasonBad) === 2, `the print reason names the 2 conflicts ("${reasonBad}")`)
   await page.screenshot({ path: join(SHOTS, `${lang}-conflicts.png`), fullPage: false })
 
+  /* a goto lands on that session's tab, though the control used stays mounted */
+  await press(page, 'goto4-0')
+  check(lang, (await activeFk(page)) === 's4', `the banner's session link moves focus to the Session 4 tab (${await activeFk(page)})`)
+  await press(page, 'add9morning')
+  check(lang, (await activeFk(page)) === 's9', `an empty "+ Add morning" slot moves focus to the Session 9 tab (${await activeFk(page)})`)
+  check(lang, (await page.locator(`${CARD} .su-sb-tab.is-active`).getAttribute('data-fk')) === 's9', 'and opens Session 9 in the picker')
+
   /* fix both */
   await page.locator(`${CARD} [data-fk="x4-${AM2}"]`).focus()
   await page.keyboard.press('Enter')

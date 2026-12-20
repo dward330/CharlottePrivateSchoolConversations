@@ -133,7 +133,7 @@ test('9. four-day pricing: the $255 Chess row in S3, a short-week note for June 
   const w = s.weeks[2]
   assert.equal(w.tuition, 255)
   assert.deepEqual(w.offDates, ['2026-06-19'])
-  assert.deepEqual(w.notes.filter((n) => n.kind === 'shortWeek'), [{ kind: 'shortWeek', offDates: ['2026-06-19'] }])
+  assert.deepEqual(w.notes.filter((n) => n.kind === 'shortWeek'), [{ kind: 'shortWeek', offDates: ['2026-06-19'], days: 4 }])
   assert.equal(w.days, 4)
   assert.equal(s.days, 4)
 })

@@ -2200,7 +2200,7 @@ export const VALUE_METRICS: ValueMetric[] = [
     topic: 'summer-programs',
     key: 'summer-weeks',
     label: 'Weeks of summer camp',
-    note: 'Number of camp weeks the school runs in summer 2026, counting shortened holiday weeks. A longer season is more weeks a family can cover. Hickory Grove’s figure is from summer 2023, the last schedule found.',
+    note: 'Number of camp weeks the school runs in summer 2026, counting shortened holiday weeks. A longer season is more weeks a family can cover. Hickory Grove’s figure is from summer 2023, the last schedule found. Providence Day’s figure is from summer 2027.',
     values: {
       cannon: '7', // June 8 – July 31, closed Juneteenth + the week of June 29
       'charlotte-christian': '6', // June 1 – July 17, one-week break for July 4 (no camps June 29 – July 3)
@@ -2247,7 +2247,7 @@ export const VALUE_METRICS: ValueMetric[] = [
     topic: 'summer-programs',
     key: 'summer-camps',
     label: 'Camps published',
-    note: 'Camp offerings in the school’s own 2026 catalog. Counting conventions differ — most schools count each week a camp runs as a separate row — so read the per-cell notes before comparing. Hickory Grove’s figure is from summer 2023, the last schedule found.',
+    note: 'Camp offerings in the school’s own 2026 catalog. Counting conventions differ — most schools count each week a camp runs as a separate row — so read the per-cell notes before comparing. Hickory Grove’s figure is from summer 2023, the last schedule found. Providence Day’s figure is from summer 2027.',
     values: {
       cannon: '251', // camp-week offerings; ~180 distinct titles
       'charlotte-christian': '133', // session-level rows; ~96 distinct camps
