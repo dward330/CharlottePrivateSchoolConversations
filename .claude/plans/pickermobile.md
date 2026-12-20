@@ -395,3 +395,33 @@ look: 320 / 390 / 719 / 721px in light and dark, en, hi and ar; focus moves Add 
 in the same block at 320 and 390px; the added block is tinted whole; the badge tap test passes
 at 390px.
 
+### Adversarial review 2026-12-20
+
+Four passes; the developer picked every confirmed finding to fix. No finding was must-fix.
+
+| Pass | Reviewed | Found | Confirmed | Rejected | Fixed | Declined |
+|---|---|--:|--:|--:|--:|--:|
+| 1 | `main...12edebc7`, with page dumps | 6 | 6 | 0 | 6 | 0 |
+| 2 | `12edebc7..9ca02c6e` (pass-1 fixes) | 4 | 4 | 0 | 4 | 0 |
+| 3 | `9ca02c6e..d4a48653` (pass-2 fixes) | 2 | 2 | 0 | 2 | 0 |
+| 4 | `d4a48653..6793e52e` (pass-3 fixes) | 1 | 1 | 0 | 1 | 0 |
+
+- **1.1 (R1)** should-fix, fixed: the Summer Programs Section's file-table row in `design-sync.md` lacked its `4b75c8ca` re-capture note.
+- **1.2 (R2)** should-fix, fixed: in fa and ar the camp cell kept the shared `.as-catalog .as-td { text-align: left }`, so the camp text sat flush left above a right-to-left facts line; `text-align: start` on the block's cells.
+- **1.3 (R3)** minor, fixed: the audit's header check also passed a `display: none` header (0px); it now requires a rendered header above 0 and at most 1px.
+- **1.4 (R4)** minor, fixed: in Arabic the column label reversed a bare range after it (the dev fixture's; shipped schools' ranges arrive isolated); `unicode-bidi: isolate` on the label.
+- **1.5 (R5)** minor, fixed: the Phone View note in `design-sync.md` split Cannon's command from its `--cap` note, and overstated which commands lack `--headless`.
+- **1.6 (R6)** minor, fixed: the first Decision said four `data-label` attributes; there is one.
+- **2.1 (R1)** should-fix, fixed: these notes said the CSS was otherwise *Starting CSS* as written, after pass 1 had added two declarations.
+- **2.2 (R2)** minor, fixed: the audit's header comment described the old header check.
+- **2.3 (R3)** minor, fixed: the `--headless` note named two commands; 38 of 40 lack it.
+- **2.4 (R4)** minor, fixed: the Phone View row's size was changed in place instead of appending the `4f8296e7` re-assembly.
+- **3.1 (R1)** minor, fixed: the `--headless` note then overclaimed that every command without it opens Chrome (`--css`, `--fonts`, `--localize` open none).
+- **3.2 (R2)** minor, fixed: the audit comment put the header and label checks at 320px too; they run at 390px only.
+- **4.1 (R1)** minor, fixed, **not re-reviewed** (no fifth pass): the skill's step 7 put the label check at 320px too.
+
+After pass 1 the app was rebuilt, the three `audit:summerbuilder` runs passed again, the Arabic
+alignment, the fixture's ranges and a `display: none` header were checked directly, and the
+design project's `app-css/app-3.css` and Phone View page were re-written and verified.
+Open: none.
+

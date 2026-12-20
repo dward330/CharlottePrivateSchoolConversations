@@ -300,8 +300,9 @@ is **two-phase** (new English prose). Its Phase 1 scope:
    `+N` badges in the first session against the engine's `otherSessions()` (count, each N,
    each tip, a tap on a phone) and the category tag on a By week block (plan
    `othersessions`). And it checks the phone view (plan `pickermobile`): below 720px the
-   picker stacks into one block per camp, so at 390px and 320px it asserts no sideways scroll,
-   every button and price inside the box, and the grades or ages label in each locale. A new
+   picker stacks into one block per camp, so at 390px and 320px it asserts no sideways scroll
+   and every button and price inside the box, and at 390px the grades or ages label in each
+   locale. A new
    school's longest names, category tags and grade labels are what that check tests; a failure
    there is a CSS fix in the plan, never a shortened name. A school whose rows fit none of
    those rules makes it exit 2 with the reason; that is a plan step, not a skip.
