@@ -1,7 +1,7 @@
 ---
 name: schedulebuilder
 title: The Summer Schedule Builder — a third Summer Programs card for Providence Day, on a 2027 refresh of its full camp slate
-status: english-done
+status: implemented
 phases: 2
 created: 2026-12-19
 branch: feat/summer-schedule-builder
@@ -908,3 +908,27 @@ what the 2027 data answered:
   - Plan Decision vs shipped rows for same-session AM/PM (minor) — fixed, **not re-reviewed**
     (the note above).
 - Open: none.
+
+### Phase 2 (2026-12-20)
+
+- **Chrome:** `cards.summer-programs.scheduleBuilder` and the 137-key `summerPrograms.builder`
+  object added insert-only to the nine catalogs (only `-` lines are trailing commas); Arabic
+  carries all six CLDR plural forms (209 keys), its dual absorbing the numeral.
+- **Prose:** `i18n_splice_work.mjs` per locale: summer-programs 1,441 kept / 247 added / 117
+  dropped (the 2026 Providence Day rows), metric-values 1,677 / 7 / 6. 28,062 shipped
+  translations byte-identical. Nine parallel translators, each in a private folder writing
+  one output file, applied centrally by `of` stamp.
+- **Kreyòl dates (render fix, found by `audit:daterender`):** ICU has no `ht` data, so `Intl`
+  resolved `ht` to en-US and every builder date and time printed English ("Jun 1 – 4").
+  `format.ts` now builds Kreyòl dates from a month/weekday table in the NOTES.md house form
+  (`1ye–4 jen`, `28 jen–2 jiyè`) and keeps the design's `9am–12pm` times. Only the builder
+  uses these helpers.
+- `audit:summerbuilder`'s print-reason check now takes the form for 2 from the catalog
+  (`Intl.PluralRules`), so Arabic's numeral-free dual passes.
+- `check_work_integrity.mjs` reports a string-count "violation" per spliced file (it assumes
+  counts never change); its language-identity test was run by hand over every new string:
+  0 foreign-script strings in all nine locales.
+- `check:digits`: one report, ar `2-week run` → "فترة من أسبوعين" (dual), kept as a
+  grammatical rewording. `i18n:leaks`: only the per-session hours codes, legitimate keeps.
+- `audit:moneyrender` reports two `$1,000` figures in Charlotte Catholic's live Latest News,
+  which is never localized by design; not a finding.
