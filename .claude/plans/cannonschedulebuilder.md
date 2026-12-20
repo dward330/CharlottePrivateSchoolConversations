@@ -632,9 +632,9 @@ Phase 1 built 2026-12-20 on `feat/cannon-schedule-builder`.
   Providence Day number. It now computes the no-camp weekdays inside session weeks in months
   that hold a camp day (PD 2, Cannon 1). Picking by rule moved PD's audit plan to S1 Charger
   Chill Day Camp, an S2 clash, an S3 gap and an empty S9; it passes 64/64 as before.
-- **`npm run build` stops at `check:live` until Phase 2** (111 stale entries per locale: the 76
-  sample rows' strings, the old catalog prose and flags, the Cost Planner fee label and the old
-  Compare qual), as plan `schedulebuilder`'s build did. Every gate after it was run on its own
+- **`npm run build` stops at `check:live` until Phase 2** (112 stale entries per locale: the 76
+  sample rows' strings, the old catalog prose and flags, the Cost Planner fee label and subhead
+  and the old Compare qual), as plan `schedulebuilder`'s build did. Every gate after it was run on its own
   and passes. `check:metrics` exits 1 only on a Charlotte Christian sports record this branch
   does not touch.
 
@@ -660,3 +660,17 @@ Phase 1 built 2026-12-20 on `feat/cannon-schedule-builder`.
   is hidden; all 34 S2 rows "4 days" at $180/$196/$392; Lunch Service replaces Lunch Care;
   the Catalog headed "Ages" with S-codes and `$` prices; the Cost Planner's "Membership fee
   (non-refundable)".
+
+### Adversarial review 2026-12-20
+
+**Pass 1** (commit reviewed `af1dfb48`): 9 found, 8 confirmed, 1 rejected, 8 fixed, 0 declined.
+
+- #1 (R1) should-fix, **fixed**: the ingest's second pass (`scripts/build_site_content.py`) had not run, so the shipped `src/content/summer-programs/cannon.json` still said "251 … roughly 180"; re-run, only that file changed.
+- #2 (R2) should-fix, **fixed**: the "Camps published 263" tile sat over "188 camps"; the headline now says "188 camp names".
+- #3 (R3) should-fix, **fixed**: the builder subhead said the age filter "only shows camps they can join", untrue for the 10 grade-listed rows; it now says the list "hides camps for other ages".
+- #4 (R4) should-fix, **fixed** (outside the plan's scope, the developer's call): the design project's `Compare Schools - Summer Programs` still showed 251; re-captured at `9f9922cb`, verified, with the Cannon card re-captured for #3.
+- #5 (R5) should-fix, **fixed**: `consistency-self-scan/settled.md` S4 (Cannon's 251) marked resolved by this plan.
+- #6 (R6) minor, **fixed**: `en.json` indent of `sheetRegistrationSeason`.
+- #7 (R8) minor, **fixed**: the INDEX row now says 12 + 20 = 32 self-contradictions.
+- #8 (R9) minor, **fixed**: the Cost Planner subhead prints `$180`, `$196`, `$392`.
+- R7 **rejected**: a pair in the R8 report ("Session 2 camps" read as a count), which is a heuristic report, never a gate; no page contradicts anything.
