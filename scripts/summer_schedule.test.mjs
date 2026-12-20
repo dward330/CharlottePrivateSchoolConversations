@@ -364,6 +364,13 @@ test('check a. the clean age fixture module passes', () => {
   assert.equal(AGE_PROGRAM.scheduleBuilder.basis, 'age')
 })
 
+test('check c. registrationPer: \'unstated\' passes (the school does not say who pays; plan cannonschedulebuilder)', () => {
+  const dir = corrupted("p.scheduleBuilder.registrationPer = 'unstated'")
+  const r = runCheck(dir)
+  rmSync(dir, { recursive: true })
+  assert.equal(r.status, 0, r.stdout + r.stderr)
+})
+
 test('check b. every age label form passes when it agrees with ageMin/ageMax', () => {
   for (const [label, min, max] of [['8-12', 8, 12], ['8–12', 8, 12], ['9 - 12y', 9, 12], ['Ages 8–12', 8, 12], ['12', 12, 12], ['12y', 12, 12]]) {
     const dir = corrupted(`Object.assign(p.catalog.camps[2], { gradeLabel: ${JSON.stringify(label)}, ageMin: ${min}, ageMax: ${max} })`)
@@ -381,6 +388,7 @@ for (const [name, mutate, message] of [
   ['a lunch option id missing from the Cost Planner', "p.scheduleBuilder.lunch.options[1].id = 'hotlunch'", /lunch option "hotlunch" is no Cost Planner add-on id/],
   ['a lunch option price differing from its add-on', 'p.scheduleBuilder.lunch.options[0].price = 30', /lunch option "lunchcare" is 30, but the Cost Planner's "lunchcare" add-on is 25/],
   ['an ageAsOf that is no real date', "p.scheduleBuilder.ageAsOf = '2026-02-30'", /ageAsOf "2026-02-30" is not a real YYYY-MM-DD date/],
+  ['a registrationPer that is none of the three', "p.scheduleBuilder.registrationPer = 'perhaps'", /registrationPer "perhaps" is not 'family', 'camper' or 'unstated'/],
   ['an age builder whose Catalog heads its column Grades', 'delete p.catalog.agesNotGrades', /scheduleBuilder.basis is 'age', but catalog.agesNotGrades is false/],
 ]) {
   test(`check fails: ${name}`, () => {

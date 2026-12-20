@@ -237,7 +237,7 @@ export const SKIP_KEYS = new Map([
   ['compactPrefixes', "proper-noun fragments of camp names ('IDEAS: ', \"CK's \") stripped for short labels — the names they match are never translated"],
   ['ageAsOf', "ISO date ('2027-08-01') — the date a school counts camper age on, formatted per locale at render (plan buildershape)"],
   ['included', "render code — 'fullDayOrHalves' / 'never', the Summer Schedule Builder's lunch rule (plan buildershape)"],
-  ['registrationPer', "render code — 'family' / 'camper', picks the print sheet's registration wording (plan buildershape)"],
+  ['registrationPer', "render code — 'family' / 'camper' / 'unstated', picks the print sheet's registration wording (plans buildershape, cannonschedulebuilder)"],
   ['division', 'division name — see PATH_OVERRIDES'],
   ['width', 'layout number'],
   ['shade', 'colour token'],

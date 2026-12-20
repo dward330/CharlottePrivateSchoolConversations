@@ -236,6 +236,12 @@ async function main() {
         const leaf = (g.split('.').pop() || '').replace(/\[\]$/, '')
         if (pathOverridden(g) !== undefined) return
         if (!SKIP_KEYS.has(leaf)) return
+        // The Summer Schedule Builder's camper basis ('grade' / 'age', plan buildershape)
+        // shares the leaf name `basis` with After School's billing period, but it is a
+        // render enum the component branches on and never displays, so it claims no
+        // afterSchool.basis* key. Cannon is the first school to set it (plan
+        // cannonschedulebuilder); without this its 'age' read as a missing key.
+        if (/(^|\.)scheduleBuilder\.basis$/.test(g)) return
         if (!seen.has(leaf)) seen.set(leaf, new Set())
         seen.get(leaf).add(value)
       })

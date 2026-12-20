@@ -4,19 +4,24 @@
 //   npm run build && npx vite preview          # http://localhost:4173
 //   npm run audit:summerbuilder                # en and ar, headless
 //   npm run audit:summerbuilder -- --lang es,hi,ar --headed
+//   npm run audit:summerbuilder -- --school cannon --lang en,ar
 //
-// Log it to a file; never pipe it through `tail`. It drives Providence Day's card
-// with the live 2027 data and asserts, per locale:
+// Log it to a file; never pipe it through `tail`. It drives one school's card
+// (`--school <slug>`, default providence-day; plan cannonschedulebuilder) with its
+// live data and asserts, per locale:
 //   - the card opens EMPTY: neutral banner, print disabled with the "add a camp" reason;
-//   - a plan built through the UI (a full-day camp in Session 2, two overlapping
-//     morning camps in Session 4, After Care on a morning-only week in Session 8)
-//     shows the total the engine's summary() computes for the same picks, a
+//   - a plan built through the UI, chosen BY RULE from that school's own rows (a
+//     full-day camp in the first session that has one, two overlapping morning
+//     camps in the next session with two, and a lone morning camp with After Care
+//     in a later session), shows the total the engine's summary() computes for the
+//     same picks, a
 //     role="alert" banner with 2 items each carrying the Conflict tag, and print
 //     disabled with the conflicts reason;
 //   - fixing both conflicts gives the ok banner and an enabled print button;
 //   - focus stays on the control used after Add, Remove, a care toggle and a grade chip;
 //   - Print calls window.print once (stubbed), marks <html>, and under print media
-//     shows #su-sb-print alone; the PDF is ONE Letter page; in dark theme the sheet
+//     shows #su-sb-print alone, whose registration line matches the school's
+//     registrationPer; the PDF is ONE Letter page; in dark theme the sheet
 //     is still black on white; afterprint removes the class and the sheet;
 //   - print media WITHOUT the button (Ctrl+P) shows the dossier and no sheet.
 //
@@ -35,7 +40,6 @@ import { chromium } from 'playwright'
 import { mkdirSync, readFileSync, writeFileSync } from 'node:fs'
 import { tmpdir } from 'node:os'
 import { join } from 'node:path'
-import { providenceDay } from '../src/data/summer/providence-day.ts'
 import { builderCamps, summary, week } from '../src/lib/summerSchedule.ts'
 import { AGE_PROGRAM } from './fixtures/summer_schedule_fixture.mjs'
 import { settle } from './audit_scope.mjs'
@@ -50,25 +54,57 @@ const LANGS = val('--lang', 'en,ar').split(',')
 const SHOTS = val('--shots', join(tmpdir(), 'audit-summerbuilder'))
 mkdirSync(SHOTS, { recursive: true })
 
+const SCHOOL = val('--school', 'providence-day')
 const CARD = 'details[data-card="summer-programs:scheduleBuilder"]'
-const PATH = '/school/providence-day/'
+const PATH = `/school/${SCHOOL}/`
 const HASH = '#summer-programs/the-summer-schedule-builder'
 
-/* ---- the plan, from the live data ---- */
-const sb = providenceDay.scheduleBuilder
-const ctx = { camps: builderCamps(providenceDay.catalog), season: sb.season, rates: sb.rates, lunch: sb.lunch, hours: sb.hours }
-const find = (name, session, start, price) => {
-  const c = ctx.camps.find((x) => x.name === name && (price == null || x.amount === price) && x.offerings.some((o) => o.session === session && o.start === start))
-  if (!c) throw new Error(`no camp "${name}" in S${session} at ${start}`)
-  return c.id
+/* ---- the plan, chosen by rule from the school's own rows ---- */
+const mod = FIXTURE ? {} : await import(new URL(`../src/data/summer/${SCHOOL}.ts`, import.meta.url).href)
+const prog = Object.values(mod).find((x) => x?.scheduleBuilder)
+if (!FIXTURE && !prog) {
+  console.error(`✗ src/data/summer/${SCHOOL}.ts has no scheduleBuilder`)
+  process.exit(2)
 }
-const FULL = find('Charger Chill Day Camp', 2, 9, 550)
-const AM1 = find('Adventures in Coding (Grades 1-3)', 4, 9)
-const AM2 = find('All Star Baseball Academy (B)', 4, 9, 325)
-const HALF = find('Field Hockey Camp', 8, 9)
-const planBad = { grade: null, picks: { 2: [{ id: FULL, start: 9 }], 4: [{ id: AM1, start: 9 }, { id: AM2, start: 9 }], 8: [{ id: HALF, start: 9 }] }, care: { 8: { after: true } } }
-const planOk = { grade: null, picks: { 2: [{ id: FULL, start: 9 }], 4: [{ id: AM1, start: 9 }], 8: [{ id: HALF, start: 9 }] }, care: { 8: { after: false } } }
-const want = { bad: summary(planBad, ctx), ok: summary(planOk, ctx) }
+const sb = prog?.scheduleBuilder
+const BASIS = sb?.basis ?? 'grade'
+const ctx = prog ? { camps: builderCamps(prog.catalog, BASIS), season: sb.season, rates: sb.rates, lunch: sb.lunch, hours: sb.hours, basis: BASIS } : null
+// No camper grade or age is set, so the plan holds only the conflicts built into it.
+const NO_CAMPER = BASIS === 'age' ? { grade: null, age: null } : { grade: null }
+let FULL, AM1, AM2, HALF, S_FULL, S_CLASH, S_GAP, S_EMPTY
+if (ctx) {
+  const h = sb.hours
+  // Single-session rows only: a multi-week run would bill and block other weeks.
+  const at = (s, start, end) => ctx.camps.filter((c) => !c.run && c.offerings.some((o) => o.session === s && o.start === start && o.end === end))
+  const ns = sb.season.sessions.map((x) => x.n)
+  S_FULL = ns.find((s) => at(s, h.campStart, h.campEnd).length)
+  S_CLASH = ns.find((s) => s > S_FULL && at(s, h.campStart, h.lunchStart).length >= 2)
+  S_GAP = ns.find((s) => s > S_CLASH && at(s, h.campStart, h.lunchStart).length)
+  S_EMPTY = [...ns].reverse().find((s) => ![S_FULL, S_CLASH, S_GAP].includes(s))
+  if ([S_FULL, S_CLASH, S_GAP, S_EMPTY].some((x) => x == null)) {
+    console.error(`✗ ${SCHOOL}: no sessions fit the audit's plan (full ${S_FULL}, clash ${S_CLASH}, gap ${S_GAP}, empty ${S_EMPTY})`)
+    process.exit(2)
+  }
+  FULL = at(S_FULL, h.campStart, h.campEnd)[0].id
+  ;[AM1, AM2] = at(S_CLASH, h.campStart, h.lunchStart).map((c) => c.id)
+  HALF = at(S_GAP, h.campStart, h.lunchStart)[0].id
+}
+const name = (id) => ctx.camps.find((c) => c.id === id).name
+const ST = sb?.hours.campStart
+const planBad = ctx && { ...NO_CAMPER, picks: { [S_FULL]: [{ id: FULL, start: ST }], [S_CLASH]: [{ id: AM1, start: ST }, { id: AM2, start: ST }], [S_GAP]: [{ id: HALF, start: ST }] }, care: { [S_GAP]: { after: true } } }
+const planOk = ctx && { ...NO_CAMPER, picks: { [S_FULL]: [{ id: FULL, start: ST }], [S_CLASH]: [{ id: AM1, start: ST }], [S_GAP]: [{ id: HALF, start: ST }] }, care: { [S_GAP]: { after: false } } }
+const want = ctx && { bad: summary(planBad, ctx), ok: summary(planOk, ctx) }
+// Weekdays of a session's Monday–Friday week with no camp: the month view's hatched days.
+// The view draws only months that hold a camp day, so an off day in another month (PD's
+// Monday, May 31) is outside it. Providence Day 2027: 2 (June 18, July 5); Cannon 2026: 1 (June 19).
+const CAMP_MONTHS = new Set((sb?.season.sessions ?? []).flatMap((s) => s.dates.map((d) => d.slice(0, 7))))
+const OFF_DAYS = (sb?.season.sessions ?? []).reduce((n, s) => {
+  const first = Date.UTC(+s.dates[0].slice(0, 4), +s.dates[0].slice(5, 7) - 1, +s.dates[0].slice(8, 10), 12)
+  const mon = first - (new Date(first).getUTCDay() - 1) * 86_400_000
+  const week = Array.from({ length: 5 }, (_, i) => new Date(mon + i * 86_400_000).toISOString().slice(0, 10))
+  return n + week.filter((d) => !s.dates.includes(d) && CAMP_MONTHS.has(d.slice(0, 7))).length
+}, 0)
+const REG_KEY = sb?.registrationPer === 'unstated' ? 'sheetRegistrationSeason' : sb?.registrationPer === 'camper' ? 'sheetRegistrationCamper' : 'sheetRegistration'
 
 /* ---- chrome strings, with English as the fallback the app itself uses ---- */
 const EN = JSON.parse(readFileSync(join(ROOT, 'src/locales/en.json'), 'utf8'))
@@ -219,7 +255,8 @@ if (FIXTURE) {
 }
 
 
-console.log(`audit:summerbuilder — ${BASE}, ${LANGS.join(', ')}; engine: bad plan $${want.bad.total} with ${want.bad.conflicts} conflicts, fixed $${want.ok.total} with ${want.ok.conflicts}`)
+console.log(`audit:summerbuilder — ${SCHOOL} (${BASIS}), ${BASE}, ${LANGS.join(', ')}; engine: bad plan $${want.bad.total} with ${want.bad.conflicts} conflicts, fixed $${want.ok.total} with ${want.ok.conflicts}`)
+console.log(`  plan: S${S_FULL} ${name(FULL)} (full day); S${S_CLASH} ${name(AM1)} + ${name(AM2)} (clash); S${S_GAP} ${name(HALF)} + After Care (gap); S${S_EMPTY} empty`)
 
 for (const lang of LANGS) {
   const c = cat(lang)
@@ -233,22 +270,23 @@ for (const lang of LANGS) {
   check(lang, (await page.locator(`${CARD} #su-sb-print-why`).innerText()).trim() === B(c, 'printWhyEmpty'), 'the print reason says to add a camp')
   check(lang, await page.locator(`${CARD} [data-fk="clear"]`).count() === 0, 'no Clear plan button on an empty plan')
 
-  /* grade chip keeps focus */
-  await press(page, 'g3')
-  check(lang, (await activeFk(page)) === 'g3', 'focus stays on a grade chip')
-  await press(page, 'gany')
+  /* grade or age chip keeps focus */
+  const chip = BASIS === 'age' ? 'a7' : 'g3'
+  await press(page, chip)
+  check(lang, (await activeFk(page)) === chip, `focus stays on ${BASIS === 'age' ? 'an age' : 'a grade'} chip`)
+  await press(page, BASIS === 'age' ? 'aany' : 'gany')
 
   /* build the plan */
-  await press(page, 's2')
-  await press(page, `p${FULL}-9`)
+  await press(page, `s${S_FULL}`)
+  await press(page, `p${FULL}-${ST}`)
   check(lang, (await activeFk(page)) === `p${FULL}r`, 'after Add, focus moves to the same row’s Remove')
-  await press(page, 's4')
-  await press(page, `p${AM1}-9`)
-  await press(page, `p${AM2}-9`)
-  await press(page, 's8')
-  await press(page, `p${HALF}-9`)
-  await press(page, 'care8after')
-  check(lang, (await activeFk(page)) === 'care8after', 'focus stays on a care toggle')
+  await press(page, `s${S_CLASH}`)
+  await press(page, `p${AM1}-${ST}`)
+  await press(page, `p${AM2}-${ST}`)
+  await press(page, `s${S_GAP}`)
+  await press(page, `p${HALF}-${ST}`)
+  await press(page, `care${S_GAP}after`)
+  check(lang, (await activeFk(page)) === `care${S_GAP}after`, 'focus stays on a care toggle')
 
   const total = await page.locator(`${CARD} .as-estimate-val`).innerText()
   check(lang, digitsOf(total) === want.bad.total, `the shown total ${total.trim()} equals the engine's $${want.bad.total}`)
@@ -269,19 +307,19 @@ for (const lang of LANGS) {
   await page.screenshot({ path: join(SHOTS, `${lang}-conflicts.png`), fullPage: false })
 
   /* a goto lands on that session's tab, though the control used stays mounted */
-  await press(page, 'goto4-0')
-  check(lang, (await activeFk(page)) === 's4', `the banner's session link moves focus to the Session 4 tab (${await activeFk(page)})`)
-  await press(page, 'add9morning')
-  check(lang, (await activeFk(page)) === 's9', `an empty "+ Add morning" slot moves focus to the Session 9 tab (${await activeFk(page)})`)
-  check(lang, (await page.locator(`${CARD} .su-sb-tab.is-active`).getAttribute('data-fk')) === 's9', 'and opens Session 9 in the picker')
+  await press(page, `goto${S_CLASH}-0`)
+  check(lang, (await activeFk(page)) === `s${S_CLASH}`, `the banner's session link moves focus to the Session ${S_CLASH} tab (${await activeFk(page)})`)
+  await press(page, `add${S_EMPTY}morning`)
+  check(lang, (await activeFk(page)) === `s${S_EMPTY}`, `an empty "+ Add morning" slot moves focus to the Session ${S_EMPTY} tab (${await activeFk(page)})`)
+  check(lang, (await page.locator(`${CARD} .su-sb-tab.is-active`).getAttribute('data-fk')) === `s${S_EMPTY}`, `and opens Session ${S_EMPTY} in the picker`)
 
   /* fix both */
-  await page.locator(`${CARD} [data-fk="x4-${AM2}"]`).focus()
+  await page.locator(`${CARD} [data-fk="x${S_CLASH}-${AM2}"]`).focus()
   await page.keyboard.press('Enter')
   await page.waitForTimeout(150)
   const afterRemove = await page.evaluate((sel) => document.querySelector(sel)?.contains(document.activeElement) ?? false, CARD)
   check(lang, afterRemove, `after removing a block, focus stays in the card (on ${await activeFk(page)})`)
-  await press(page, 'care8after')
+  await press(page, `care${S_GAP}after`)
   const totalOk = await page.locator(`${CARD} .as-estimate-val`).innerText()
   check(lang, digitsOf(totalOk) === want.ok.total, `the fixed total ${totalOk.trim()} equals the engine's $${want.ok.total}`)
   check(lang, await page.locator(`${CARD} .su-sb-banner.is-ok[role="status"]`).count() === 1, 'the ok banner shows once the conflicts are fixed')
@@ -291,7 +329,8 @@ for (const lang of LANGS) {
   /* month view renders and goes back */
   await press(page, 'vmonth')
   check(lang, await page.locator(`${CARD} table.su-sb-cal`).count() >= 2, 'the month view draws a table per month (June, July)')
-  check(lang, await page.locator(`${CARD} .su-sb-day.is-off`).count() >= 2, 'the month view hatches the no-camp days')
+  const offShown = await page.locator(`${CARD} .su-sb-day.is-off`).count()
+  check(lang, offShown === OFF_DAYS, `the month view hatches the ${OFF_DAYS} no-camp weekday(s) inside session weeks (${offShown})`)
   await press(page, 'vweek')
 
   /* print, light theme */
@@ -310,6 +349,8 @@ for (const lang of LANGS) {
   })
   check(lang, vis.sheet === 'block', `under print media the sheet is displayed (${vis.sheet})`)
   check(lang, vis.othersHidden, 'under print media every other body child is display: none')
+  const sheetText = await page.locator('#su-sb-print').textContent()
+  check(lang, sheetText.includes(B(c, REG_KEY)), `the sheet's registration line is ${REG_KEY} ("${B(c, REG_KEY)}")`)
   const pdf = await page.pdf({ format: 'Letter', preferCSSPageSize: true })
   writeFileSync(join(SHOTS, `${lang}-plan.pdf`), pdf)
   const pages = (pdf.toString('latin1').match(/\/Type\s*\/Page[^s]/g) ?? []).length
@@ -334,8 +375,8 @@ for (const lang of LANGS) {
   const dark = await browser.newContext({ viewport: { width: 1280, height: 1000 }, colorScheme: 'dark' })
   await dark.addInitScript(() => localStorage.setItem('cs-theme', 'dark'))
   const dp = await openCard(dark, lang)
-  await press(dp, 's2')
-  await press(dp, `p${FULL}-9`)
+  await press(dp, `s${S_FULL}`)
+  await press(dp, `p${FULL}-${ST}`)
   await dp.locator(fk('print')).click()
   await dp.waitForTimeout(300)
   await dp.emulateMedia({ media: 'print' })

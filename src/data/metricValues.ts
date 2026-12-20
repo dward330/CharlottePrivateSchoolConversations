@@ -2249,7 +2249,7 @@ export const VALUE_METRICS: ValueMetric[] = [
     label: 'Camps published',
     note: 'Camp offerings in the school’s own 2026 catalog. Counting conventions differ — most schools count each week a camp runs as a separate row — so read the per-cell notes before comparing. Hickory Grove’s figure is from summer 2023, the last schedule found. Providence Day’s figure is from summer 2027.',
     values: {
-      cannon: '251', // camp-week offerings; ~180 distinct titles
+      cannon: '263', // camp-week offerings; 219 catalog rows; 188 camp names (plan cannonschedulebuilder: Cannon's cell stays on its camp-week basis, like Latin, Christian, Country Day and Trinity)
       'charlotte-christian': '133', // session-level rows; ~96 distinct camps
       'charlotte-catholic': '4', // Cougar Basketball, Eddie Hull Baseball, Cougar Football, Just4Kicks Soccer. Notre Dame Vision and the Mayor's Youth Employment Program are not CCHS-run and are excluded
       'charlotte-country-day': '132', // session-level rows; ~75 distinct titles
@@ -2271,7 +2271,7 @@ export const VALUE_METRICS: ValueMetric[] = [
       },
       cannon: {
         kind: 'scope',
-        text: '251 camp-week offerings across seven weeks, representing roughly 180 distinct camp titles. Counted from the school’s own 80-page 2026 brochure.',
+        text: '263 camp-week offerings across seven weeks: 188 camp names in 219 listings, each one camp at one time of day, one age range and one price. Counted from the school’s own 80-page 2026 brochure.',
       },
       'hickory-grove-christian': {
         kind: 'scope',
@@ -2314,7 +2314,7 @@ export const VALUE_METRICS: ValueMetric[] = [
     // scale; see Compare.tsx.
     compareAs: 'range-width',
     values: {
-      cannon: '4–18', // "Open to all children ages 4 to 18"
+      cannon: '4–18', // "Open to all children ages 4 to 18" (brochure p. 3). The workbook's highest age label is 17, but its Rising 12th and Rising 9th-12th rows take students who may be 18, so the school's own statement stands (plan cannonschedulebuilder)
       'charlotte-christian': 'JK–Grade 12', // rising 2026-27 grades; JK must turn 4 by Feb 1
       'charlotte-catholic': 'rising 2–9', // community youth camps CCHS athletics HOSTS: baseball by age (6–13), basketball rising 2–8, football rising 3–9 (plan consistency5, CCHS-U3)
       'charlotte-country-day': 'Age 4–Grade 12', // listing bands run Age 4 to Grade 12

@@ -316,8 +316,11 @@ export type ScheduleBuilder = {
   ageAsOf?: string
   rates: BuilderRates
   lunch: BuilderLunch
-  /** Whether the registration fee is per family (default) or per camper. */
-  registrationPer?: 'family' | 'camper'
+  /**
+   * Whether the registration fee is per family (default) or per camper.
+   * 'unstated': the school does not say; the printed plan claims neither (plan cannonschedulebuilder).
+   */
+  registrationPer?: 'family' | 'camper' | 'unstated'
   hours: BuilderHours
   /** Stripped from camp names in week blocks and calendar bars, e.g. "IDEAS - ". */
   compactPrefixes?: string[]

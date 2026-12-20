@@ -2356,7 +2356,7 @@ date of the merge commit on `main` (day 1), and disappears in the visitor's brow
 from 00:00 UTC on day 31 with no redeploy. The pre-render and the design capture
 suppress every flag, so no static page or design file carries one.
 
-Entries today: 34. `npm run check:newcontent` (in the build) fails on a bad
+Entries today: 35. `npm run check:newcontent` (in the build) fails on a bad
 date, an unknown school, an area the school does not hold, a card key that is not
 that area's, a Compare cell that does not exist, or a duplicate; it lists expired
 entries as safe to delete and suggests school, area and Compare-cell entries for
@@ -2398,6 +2398,7 @@ additions that have none (never a card entry: add those by hand).
 | area | `gaston-day` | `admissions` | — | 2026-12-19 |
 | area | `charlotte-catholic` | `admissions` | — | 2026-12-20 |
 | card | `providence-day` | `summer-programs` | `scheduleBuilder` | 2026-12-20 |
+| card | `cannon` | `summer-programs` | `scheduleBuilder` | 2026-12-20 |
 
 ## 6. Adding to the schema
 
