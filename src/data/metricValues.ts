@@ -2249,7 +2249,7 @@ export const VALUE_METRICS: ValueMetric[] = [
     label: 'Camps published',
     note: 'Camp offerings in the school’s own 2026 catalog. Counting conventions differ — most schools count each week a camp runs as a separate row — so read the per-cell notes before comparing. Hickory Grove’s figure is from summer 2023, the last schedule found. Providence Day’s figure is from summer 2027.',
     values: {
-      cannon: '263', // camp-week offerings; 219 catalog rows; 188 camp names (plan cannonschedulebuilder: Cannon's cell stays on its camp-week basis, like Latin, Christian, Country Day and Trinity)
+      cannon: '263', // camp-week offerings; 219 catalog rows; 184 camp names, one spelling per camp since plan othersessions (plan cannonschedulebuilder: Cannon's cell stays on its camp-week basis, like Latin, Christian, Country Day and Trinity)
       'charlotte-christian': '133', // session-level rows; ~96 distinct camps
       'charlotte-catholic': '4', // Cougar Basketball, Eddie Hull Baseball, Cougar Football, Just4Kicks Soccer. Notre Dame Vision and the Mayor's Youth Employment Program are not CCHS-run and are excluded
       'charlotte-country-day': '132', // session-level rows; ~75 distinct titles
@@ -2271,7 +2271,7 @@ export const VALUE_METRICS: ValueMetric[] = [
       },
       cannon: {
         kind: 'scope',
-        text: '263 camp-week offerings across seven weeks: 188 camp names in 219 listings, each one camp at one time of day, one age range and one price. Counted from the school’s own 80-page 2026 brochure.',
+        text: '263 camp-week offerings across seven weeks: 184 camp names in 219 listings, each one camp at one time of day, one age range and one price. Counted from the school’s own 80-page 2026 brochure.',
       },
       'hickory-grove-christian': {
         kind: 'scope',

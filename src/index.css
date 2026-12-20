@@ -6304,6 +6304,8 @@ a.cs-college-name:focus-visible {
   --su-sb-bad-bg: #fdecea;
   --su-sb-bad-line: #e6a59e;
   --su-sb-ok: #12924a;
+  --su-sb-also: #1f5fbf;
+  --su-sb-on-also: #fff;
   --su-sb-line: color-mix(in srgb, var(--accent) 45%, var(--bg));
   --su-sb-fill: color-mix(in srgb, var(--accent) 11%, var(--bg));
   --su-sb-on-bad: #fff;
@@ -6314,6 +6316,8 @@ a.cs-college-name:focus-visible {
     --su-sb-bad-bg: #3a1b17;
     --su-sb-bad-line: #8c3b31;
     --su-sb-ok: #34d17e;
+    --su-sb-also: #8ab8ff;
+    --su-sb-on-also: #0b1220;
     --su-sb-on-bad: #161819;
   }
 }
@@ -6322,6 +6326,8 @@ a.cs-college-name:focus-visible {
   --su-sb-bad-bg: #3a1b17;
   --su-sb-bad-line: #8c3b31;
   --su-sb-ok: #34d17e;
+  --su-sb-also: #8ab8ff;
+  --su-sb-on-also: #0b1220;
   --su-sb-on-bad: #161819;
 }
 .su-sb .as-h { margin-top: 22px; }
@@ -6406,6 +6412,16 @@ a.cs-college-name:focus-visible {
 .su-sb-block-meta { font-size: 12px; color: var(--muted); margin-top: 1px; }
 .su-sb-block.is-cont { border-style: dashed; }
 .su-sb-block.is-bad { border-color: var(--su-sb-bad); background: var(--su-sb-bad-bg); }
+/* Also offered in another session (plan othersessions): a count badge after a
+   picker row's camp name, one fixed blue (never the school's color, the red of
+   a conflict or the green of OK), and the category tag in a By week block. */
+.su-sb-also { display: inline-flex; align-items: center; margin-inline-start: 6px; padding: 0; border: 0; background: none; cursor: help; vertical-align: 1px; line-height: 1; }
+.su-sb .su-sb-also:focus-visible { outline: 2px solid var(--su-sb-also); outline-offset: 2px; border-radius: 999px; }
+.su-sb-also-n { display: inline-block; padding: 1px 6px; border-radius: 999px; background: var(--su-sb-also); color: var(--su-sb-on-also); font-family: var(--heading); font-weight: 700; font-size: 10.5px; line-height: 1.45; white-space: nowrap; direction: ltr; unicode-bidi: isolate; }
+.su-sb-also-legend { display: flex; align-items: center; gap: 6px; margin: 4px 0 8px; }
+.su-sb-also-legend .su-sb-also-n { flex: none; }
+.su-sb-block-tag { margin-top: 3px; }
+.su-sb-block .su-cat-tag { white-space: normal; margin-left: 0; overflow-wrap: anywhere; }
 .su-sb-block-flag { margin-top: 4px; font-family: var(--heading); font-weight: 600; font-size: 10.5px; letter-spacing: 0.08em; text-transform: uppercase; color: var(--su-sb-bad); }
 .su-sb-x { appearance: none; flex: none; width: 24px; height: 24px; line-height: 1; font-size: 16px; border: none; background: none; color: var(--muted); cursor: pointer; padding: 0; }
 .su-sb-x:hover { color: var(--text); }

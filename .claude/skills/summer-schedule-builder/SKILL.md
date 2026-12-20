@@ -182,6 +182,17 @@ multi-week run with its dates. What Providence Day taught:
   `boysOnly` exactly when the printed name carries the mark. A school that writes "Girls …"
   instead gets no flag (its name already says so), and names are never edited to add a mark.
   Check each such camp's own page: Cannon's "Boys Flag Football" is co-ed there.
+- **One camp, one spelling, or the user decides.** The picker's `+N` badge (plan
+  `othersessions`) links a camp's rows across sessions by **exact** `name`, so "Little Chefs:
+  Dessert Academy" in one week and "Little Chefs Dessert Academy" in another are two camps to
+  it, and neither gets a badge for the other. Run a script that lists every pair of names
+  equal once case, spaces, dashes and punctuation are ignored, then read the sorted name list
+  for pairs it cannot see ("Cannon Track & Field Camp" / "Cannon Track & Field"). For each
+  pair, check the camp's own page: two different camps (Cannon's two Pinewood Derby camps)
+  stay apart. For one camp printed two ways, put the pair to the user: use the camp page's
+  title on every row, or keep each week's spelling and lose the badge between them. Never
+  pick silently. Cannon's build copied each week's spelling (three pairs), which is why its
+  badges miss those camps.
 - **Compare every row with the camp's own description page, by script, both ways.** A
   brochure can disagree with itself on price or ages. Cannon's planning run found 12 such
   rows and the build found 20 more (mostly one provider's pages at $245 against the
@@ -285,8 +296,11 @@ is **two-phase** (new English prose). Its Phase 1 scope:
 7. **Run `audit:summerbuilder -- --school <slug>`.** Cannon generalized it (plan
    `cannonschedulebuilder`): it loads that school's module, picks its plan by rule from the
    school's own rows (a full-day camp, two clashing mornings, a lone morning with After Care)
-   and checks the printed registration line against `registrationPer`. A school whose rows
-   fit none of those rules makes it exit 2 with the reason; that is a plan step, not a skip.
+   and checks the printed registration line against `registrationPer`. It also checks the
+   `+N` badges in the first session against the engine's `otherSessions()` (count, each N,
+   each tip, a tap on a phone) and the category tag on a By week block (plan
+   `othersessions`). A school whose rows fit none of those rules makes it exit 2 with the
+   reason; that is a plan step, not a skip.
 8. Any **step-4 engine change**, with its design step, unit tests, and Providence Day's
    totals proven unchanged.
 9. **Checks**: `npm run check:summerbuilder`, `check:consistency` (R3, R14, R15),

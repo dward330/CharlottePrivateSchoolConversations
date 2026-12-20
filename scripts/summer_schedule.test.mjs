@@ -22,6 +22,7 @@ import {
   compactName,
   emptyPlan,
   offDates,
+  otherSessions,
   removePick,
   setLunch,
   setLunchAll,
@@ -339,6 +340,50 @@ test('ages i. Providence Day: every baseline plan gives byte-identical totals un
     }
     assert.equal(JSON.stringify(got), JSON.stringify(totals), name)
   }
+})
+
+/* ---- also offered in another session (plan othersessions) ---- */
+
+test('also a. Chess: row 4 in S3 counts the other Chess row and its own S5, never S3', () => {
+  assert.deepEqual(otherSessions(plan({}), ctx, ctx.camps[4], 3), [4, 5, 6, 7, 8, 9])
+  assert.deepEqual(otherSessions(plan({}), ctx, ctx.camps[5], 4), [3, 5, 6, 7, 8, 9])
+})
+
+test('also b. Camp Spirit: two rows of one name join up; a single-session camp gets none', () => {
+  assert.deepEqual(otherSessions(plan({}), ctx, ctx.camps[12], 3), [4, 5, 7])
+  assert.deepEqual(otherSessions(plan({}), ctx, ctx.camps[2], 2), []) // Tiny Uke Tunes, S2 only
+  assert.deepEqual(otherSessions(plan({}), ctx, ctx.camps[9], 6), []) // a different name never counts
+})
+
+test('also c. a run never counts its own later weeks', () => {
+  for (const s of [2, 3, 4]) assert.deepEqual(otherSessions(plan({}), ctx, ctx.camps[11], s), [])
+})
+
+test('also d. grade fit: a camper must fit the other row; with no camper the ranges must overlap', () => {
+  const c = (id, gradeMin, gradeMax, session) => ({
+    id, name: 'Same Camp', desc: '', category: 't', categoryLabel: 'T', gradeLabel: '', amount: 1,
+    gradeMin, gradeMax, offerings: [{ session, start: 9, end: 12 }],
+  })
+  const two = { ...ctx, camps: [c(0, 0, 2, 1), c(1, 3, 5, 2)] }
+  assert.deepEqual(otherSessions(plan({}, {}, 1), two, two.camps[0], 1), []) // grade 1 does not fit 3–5
+  assert.deepEqual(otherSessions(plan({}), two, two.camps[0], 1), []) // K–2 and 3–5 do not overlap
+  const three = { ...ctx, camps: [...two.camps, c(2, 0, 5, 3)] }
+  assert.deepEqual(otherSessions(plan({}), three, three.camps[0], 1), [3])
+  assert.deepEqual(otherSessions(plan({}, {}, 4), three, three.camps[1], 2), [3]) // grade 4 fits K–5
+})
+
+test('also e. ages: Discovery Day Camp in S2; an age camper must fit; a grade-listed row overlaps every age', () => {
+  assert.deepEqual(otherSessions(aplan({}), actx, actx.camps[0], 2), [1, 3, 6])
+  assert.deepEqual(otherSessions(aplan({}, {}, 7), actx, actx.camps[2], 2), []) // Robotics is 9–12
+  assert.deepEqual(otherSessions(aplan({}), actx, actx.camps[2], 2), [7])
+  const c = (id, extra, session) => ({
+    id, name: 'Same Camp', desc: '', category: 't', categoryLabel: 'T', gradeLabel: '', amount: 1,
+    ...extra, offerings: [{ session, start: 9, end: 12 }],
+  })
+  const pair = { ...actx, camps: [c(0, { ageMin: 4, ageMax: 6 }, 1), c(1, { ageMin: 9, ageMax: 12 }, 2), c(2, {}, 3)] }
+  assert.deepEqual(otherSessions(aplan({}), pair, pair.camps[0], 1), [3]) // 9–12 does not overlap 4–6
+  assert.deepEqual(otherSessions(aplan({}, {}, 10), pair, pair.camps[1], 2), [3])
+  assert.deepEqual(otherSessions(aplan({}), pair, pair.camps[2], 3), [1, 2])
 })
 
 /* ---- check:summerbuilder on fixture modules (never live data) ---- */

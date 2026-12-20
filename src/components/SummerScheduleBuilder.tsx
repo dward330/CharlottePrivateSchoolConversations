@@ -48,6 +48,7 @@ import {
   clearPlan,
   compactName,
   emptyPlan,
+  otherSessions,
   removePick,
   setLunch,
   setLunchAll,
@@ -67,6 +68,7 @@ import {
 import type { SummerProgram } from '../data/summerPrograms.ts'
 import { Flags, Lead, RichText, highlight } from './SummerPrograms.tsx'
 import { SourceRow } from './SourceRow.tsx'
+import { TopLayerTip } from './TopLayerTip.tsx'
 
 /* ----------------------------------------------------------------- state -- */
 
@@ -175,6 +177,15 @@ function listJoin(lang: string, items: string[]): string {
   } catch {
     return items.join(', ')
   }
+}
+
+/**
+ * The also-offered count badge (plan othersessions): `+N`, N being how many
+ * other sessions offer the same camp. Its button's aria-label carries the tip.
+ */
+function AlsoBadge({ n }: { n: number }) {
+  const { t } = useTranslation()
+  return <span className="su-sb-also-n" aria-hidden="true">{t(`${B}alsoBadge`, { n })}</span>
 }
 
 /* ----------------------------------------------------------- the card body -- */
@@ -572,7 +583,7 @@ function SessionPicker({
   short: (id: number) => string
   sesDates: (n: number) => string
 }) {
-  const { t } = useTranslation()
+  const { t, i18n } = useTranslation()
   const w = st.session
   const ses = sb.season.sessions.find((s) => s.n === w)!
   const norm = (s: string) => stripBidiMarks(s).toLowerCase()
@@ -582,6 +593,9 @@ function SessionPicker({
   const here = new Map<number, Entry>(sum.weeks.find((k) => k.session === w)?.entries.map((e) => [e.id, e]) ?? [])
   const q = st.query.trim()
   const searchId = `su-sb-q-${w}`
+  // The other sessions offering each listed camp to this camper (plan othersessions).
+  const also = new Map(rows.map((c) => [c.id, otherSessions(st.plan, ctx, c, w)]))
+  const anyAlso = rows.some((c) => (also.get(c.id)?.length ?? 0) > 0)
 
   const when = (c: BuilderCamp) =>
     c.run
@@ -629,6 +643,11 @@ function SessionPicker({
             : t(`${B}countLineGrade`, { count: rows.length, n: w, dates: sesDates(w), grade: gradeName(t, st.plan.grade) })}
         {hiddenByCamper > 0 && <> · {t(byAge ? `${B}countHiddenAge` : `${B}countHidden`, { count: hiddenByCamper })}</>}
       </div>
+      {rows.length > 0 && anyAlso && (
+        <p className="as-note text-muted su-sb-also-legend">
+          <AlsoBadge n={2} /> {t(`${B}alsoLegend`)}
+        </p>
+      )}
       {rows.length === 0 ? (
         <div className="su-sb-none text-muted">{t(byAge ? `${B}noMatchAge` : `${B}noMatch`)}</div>
       ) : (
@@ -687,10 +706,25 @@ function SessionPicker({
                     )
                   })
                 }
+                const other = also.get(c.id) ?? []
+                const tip = other.length
+                  ? t(`${B}alsoTip`, { count: other.length, sessions: listJoin(i18n.language, other.map(String)) })
+                  : ''
                 return (
                   <tr key={c.id} className={mine ? 'is-selected' : undefined}>
                     <td className="as-td">
-                      <strong className="as-class-name">{highlight(c.name, q)}</strong>{' '}
+                      <strong className="as-class-name">{highlight(c.name, q)}</strong>
+                      {other.length > 0 && (
+                        <TopLayerTip
+                          idPrefix={`su-sb-also-${c.id}`}
+                          className="su-sb-also"
+                          ariaLabel={tip}
+                          tapToggle
+                          trigger={<AlsoBadge n={other.length} />}
+                        >
+                          {tip}
+                        </TopLayerTip>
+                      )}{' '}
                       <span className="su-cat-tag tag-neutral">{c.categoryLabel}</span>
                       <br />
                       <span className="text-muted as-class-desc">{highlight(localizeMoneyText(c.desc), q)}</span>
@@ -784,6 +818,9 @@ function WeekView({
           >
             ×
           </button>
+        </div>
+        <div className="su-sb-block-tag">
+          <span className="su-cat-tag tag-neutral">{e.camp.categoryLabel}</span>
         </div>
         <div className="su-sb-block-meta">
           {hourRange(e.start, e.end)} · {e.cont ? t(`${B}paidIn`, { n: e.home }) : money(e.camp.amount)}

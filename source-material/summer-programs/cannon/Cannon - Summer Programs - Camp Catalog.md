@@ -549,3 +549,22 @@ Golf cost-line slip listed under TO VERIFY. The
 earlier per-week sample tables this section replaces are in this file at commit
 5d26847a.
 
+
+### One spelling per camp in the app (plan othersessions, 2026-12-20)
+
+The Catalog table above keeps each week's spelling as the brochure prints it. The app now gives
+four camps one name on every row, because the Summer Schedule Builder's "also offered in
+another session" badge links a camp's weeks only when the names match exactly. Each camp's own
+description page in the 2026 brochure was read (page images, `page_N.jpg` under the Issuu link
+above) and lists both weeks:
+
+| App name (every row) | Week rows' spellings | Camp page |
+|---|---|---|
+| Little Chefs: Dessert Academy | Week 1 "Little Chefs: Dessert Academy", Week 4 "Little Chefs Dessert Academy" | p. 59, "Little Chefs: Dessert Academy", Weeks 1 and 4 |
+| Cannon Track & Field Camp | Week 1 "Cannon Track & Field Camp", Week 7 "Cannon Track & Field" | p. 65, "Cannon Track & Field Camp", Weeks 1 and 7 |
+| Field Day Every Day | Week 1 "Field Day Every Day", Week 7 "Field Day Everyday" | p. 67, "Field Day Every Day", Week 1 ages 5–8 and Week 7 ages 8–11 |
+| Play With Clay: Ceramics Camp | Week 1 "Play With Clay: Ceramics Camp", Week 3 "Play with Clay: Ceramics Camp" | p. 46, "Play With Clay: Ceramics" (Weeks 1 and 3). Both week rows add "Camp", so the app keeps it and takes the page's capital W |
+
+The two Pinewood Derby camps are different camps (different ages and blocks) and keep their
+own names. With these four, the app has **184 distinct camp names** (219 rows, 263 camp-week
+offerings), and the Catalog headline says 184.

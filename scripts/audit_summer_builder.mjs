@@ -23,7 +23,13 @@
 //     shows #su-sb-print alone, whose registration line matches the school's
 //     registrationPer; the PDF is ONE Letter page; in dark theme the sheet
 //     is still black on white; afterprint removes the class and the sheet;
-//   - print media WITHOUT the button (Ctrl+P) shows the dossier and no sheet.
+//   - print media WITHOUT the button (Ctrl+P) shows the dossier and no sheet;
+//   - also offered (plan othersessions): in the first session with no camper, the
+//     count badges equal the rows otherSessions() marks, each reads +N for its row's
+//     N, the legend shows exactly when a badge does, focusing a badge opens a tip
+//     whose text is its aria-label and names the engine's sessions, a tap opens the
+//     tip and it is still open 500 ms later while a tap elsewhere closes it, and an
+//     added camp's By week block carries the same category tag as its picker row.
 //
 // `--fixture` (plan buildershape) drives the DEV-ONLY harness instead, on the
 // invented age school with two lunch options, so it needs `npm run dev`
@@ -40,7 +46,7 @@ import { chromium } from 'playwright'
 import { mkdirSync, readFileSync, writeFileSync } from 'node:fs'
 import { tmpdir } from 'node:os'
 import { join } from 'node:path'
-import { builderCamps, summary, week } from '../src/lib/summerSchedule.ts'
+import { builderCamps, campsIn, otherSessions, summary, week } from '../src/lib/summerSchedule.ts'
 import { AGE_PROGRAM } from './fixtures/summer_schedule_fixture.mjs'
 import { settle } from './audit_scope.mjs'
 
@@ -270,6 +276,52 @@ for (const lang of LANGS) {
   check(lang, (await page.locator(`${CARD} #su-sb-print-why`).innerText()).trim() === B(c, 'printWhyEmpty'), 'the print reason says to add a camp')
   check(lang, await page.locator(`${CARD} [data-fk="clear"]`).count() === 0, 'no Clear plan button on an empty plan')
 
+  /* also offered in another session (plan othersessions) */
+  const s1 = Number((await page.locator(`${CARD} .su-sb-tab.is-active`).getAttribute('data-fk')).slice(1))
+  const blank = { ...NO_CAMPER, picks: {}, care: {} }
+  const marked = new Map(campsIn(blank, ctx, s1).rows.map((r) => [r.id, otherSessions(blank, ctx, r, s1)]).filter(([, l]) => l.length))
+  const badges = page.locator(`${CARD} button.su-sb-also`)
+  check(lang, (await badges.count()) === marked.size, `Session ${s1}: ${await badges.count()} count badges, the engine marks ${marked.size} rows`)
+  check(lang, (await page.locator(`${CARD} .su-sb-also-legend`).count()) === (marked.size ? 1 : 0), `the legend shows ${marked.size ? 'once' : 'not at all'}`)
+  const ids = await badges.evaluateAll((els) => els.map((b) => ({ id: Number(b.getAttribute('aria-details').split('-')[3]), n: b.textContent, label: b.getAttribute('aria-label') })))
+  const wrong = ids.filter((b) => !marked.has(b.id) || digitsOf(b.n) !== marked.get(b.id).length || !marked.get(b.id).every((x) => b.label.includes(String(x))))
+  check(lang, wrong.length === 0, `each badge reads +N and its label names the engine's sessions${wrong.length ? ` (wrong: ${wrong.map((b) => name(b.id)).join('; ')})` : ''}`)
+  if (lang === 'en' && ids.length) {
+    const b = ids[0]
+    const list = marked.get(b.id)
+    const want = `Also offered in Session${list.length > 1 ? 's' : ''} ${new Intl.ListFormat('en', { style: 'long', type: 'conjunction' }).format(list.map(String))}.`
+    check(lang, b.label === want && b.n === `+${list.length}`, `"${name(b.id)}": "${b.n}" and "${b.label}"`)
+  }
+  if (ids.length) {
+    const first = badges.first()
+    await first.focus()
+    await page.waitForTimeout(150)
+    const tip = await page.evaluate((id) => { const el = document.getElementById(id); return { open: el?.matches(':popover-open'), text: el?.textContent } }, await first.getAttribute('aria-details'))
+    check(lang, tip.open && tip.text === ids[0].label, `focusing a badge opens its tip, which reads its aria-label ("${tip.text}")`)
+    await page.locator(`${CARD} .as-search`).focus()
+
+    const touch = await browser.newContext({ viewport: { width: 390, height: 844 }, hasTouch: true, isMobile: true })
+    const tp = await openCard(touch, lang)
+    const tb = tp.locator(`${CARD} button.su-sb-also`).first()
+    await tb.scrollIntoViewIfNeeded()
+    const tid = await tb.getAttribute('aria-details')
+    const isOpen = () => tp.evaluate((id) => !!document.getElementById(id)?.matches(':popover-open'), tid)
+    await tb.tap()
+    await tp.waitForTimeout(500)
+    check(lang, await isOpen(), 'a tap opens the tip and it is still open 500 ms later')
+    await tp.locator(`${CARD} .as-count`).tap()
+    await tp.waitForTimeout(250)
+    check(lang, !(await isOpen()), 'a tap elsewhere closes it')
+    await tb.tap()
+    await tp.waitForTimeout(250)
+    const reopened = await isOpen()
+    await tb.tap()
+    await tp.waitForTimeout(250)
+    check(lang, reopened && !(await isOpen()), 'a second tap on the badge closes it')
+    await tp.screenshot({ path: join(SHOTS, `${lang}-also-phone.png`), fullPage: false })
+    await touch.close()
+  }
+
   /* grade or age chip keeps focus */
   const chip = BASIS === 'age' ? 'a7' : 'g3'
   await press(page, chip)
@@ -280,6 +332,9 @@ for (const lang of LANGS) {
   await press(page, `s${S_FULL}`)
   await press(page, `p${FULL}-${ST}`)
   check(lang, (await activeFk(page)) === `p${FULL}r`, 'after Add, focus moves to the same row’s Remove')
+  const rowTag = await page.locator(`${CARD} tr:has([data-fk="p${FULL}r"]) .su-cat-tag`).first().textContent()
+  const blockTag = await page.locator(`${CARD} .su-sb-block:has([data-fk="x${S_FULL}-${FULL}"]) .su-cat-tag`).textContent().catch(() => null)
+  check(lang, blockTag !== null && blockTag === rowTag, `the By week block carries the row's category tag ("${blockTag}")`)
   await press(page, `s${S_CLASH}`)
   await press(page, `p${AM1}-${ST}`)
   await press(page, `p${AM2}-${ST}`)
