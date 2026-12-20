@@ -1,7 +1,7 @@
 ---
 name: cchsadmissions
 title: Add the Admissions research area for Charlotte Catholic High School (Grades 9–12 · International)
-status: english-done
+status: implemented
 phases: 2
 created: 2026-12-19
 branch: feat/cchsadmissions
@@ -654,3 +654,50 @@ Fixed, not re-reviewed: none. Open: none.
 "Entrance testing" row files the HS Placement Test under the ADMISSIONS chip; Compare
 `adm-test-9`'s tooltip says the placement test is used "later"; the Financial Aid card's
 March 23, 2026 row.
+
+### Phase 2, 2026-12-19/20
+
+English approved by the user. Phase 2 only; Phase 1 was not rebuilt.
+
+- **Residual:** `i18n_extract.mjs --report --residual` clean (`g912` resolved).
+- **Splice:** `i18n_splice_work.mjs` per locale, three topics, as the Faith note above
+  required: admissions 1,517 kept / 132 added / 0 dropped; faith-spiritual-life 1,076 / 4 / 3
+  (the two row details, the Ask question; plus the new Families headline); metric-values
+  1,679 / 4 / 2 (the two tooltips; plus "Catholic priority" and "For Catholic priority").
+  140 new units per locale. The dropped units' shipped translations went to the translators,
+  who reused their wording (the handbook quote is the shipped rendering in every locale).
+- **Translation:** nine parallel translators, each writing only an `of → t` map in a private
+  scratch folder, from a per-locale glossary measured from the corpus (step 5: Grades 9–12,
+  International, priority round, participating Catholic, Director of Admissions, placement
+  test, fees, shadow day, Not stated / Not published, MACS, Clarity/FACTS/FIT, TOEFL/I-20).
+  One script applied them all-or-nothing, asserting every stamp, matching English, an empty
+  prior `t`, the `**` count, every digit run and no bidi mark.
+- **Term calls:** MACS program and form names stay English as the corpus keeps them
+  (Parish Participation Voucher, HS Placement Test, Info Sheet for the I-20, Guardianship
+  Appointment Letter, Student Record Release Request, Continuous Enrollment Fee, Academic
+  Achievement Program, Options, FIT); a lowercase "parish voucher" is translated. Staff titles
+  take each language's generic form (es uses the office form "Dirección de Admisiones"). fr
+  renders "pastor" as `curé` (Catholic priest), not `pasteur`. The placement test reads as
+  course placement only in every locale.
+- **Step 6:** `admissions.guide@charlotte-catholic` added to the nine catalogs from each
+  locale's Hickory Grove title with only the band span changed; committed alone (`ac32efa1`).
+- **Checks:** `check:runtime` and `check:live` resolve in all 9 (`check:live` had stopped
+  Phase 1 at 5 stale stamps per locale); `check:digits` 0 of 1,260 units to review;
+  `check:dates`, `check:money`, `check:currency`, `check:fr`, `check:chrome` pass;
+  `check:sepdrift` exit 0 in all 9; `i18n:leaks` flags none of the 140 new units in any
+  locale (its Charlotte Catholic hits are older units in other areas); `npm run build` exit 0.
+- **`check_work_integrity.mjs`** reports the count changes (admissions 1,517 → 1,649,
+  faith 1,079 → 1,080, metric-values 1,681 → 1,683) per locale and skips those files'
+  language scan, as for Gaston Day. A scan of the 140 new units stood in: own script in
+  bn/te/hi/fa/ar, no other Indic or Arabic-script letters, no Arabic ي/ك in `fa`, no
+  Persian-only letters in `ar`; the only strings identical to English are `$120`,
+  `TOEFL iBT 87` and two contact lines (name, email, phone).
+- **Browser audits** scoped `--since ac32efa1` (Charlotte Catholic Admissions and Faith cards,
+  Compare Admissions and Faith, the three checklists): `audit:daterender` clean in all 9,
+  `audit:moneyrender` clean in es and fr.
+- **Spot-check** in headless Chrome, es / hi / fa: the translated title renders; no English
+  sentence from the new units on the school page (cards opened), both checklists or Compare
+  (the two prefix hits were the kept address and the kept I-20 form names, the rest
+  translated); none of the five replaced English strings appears; fa renders RTL; no page
+  errors.
+- **`newContent.ts`:** `addedOn` set to 2026-12-20, the merge date in UTC.
