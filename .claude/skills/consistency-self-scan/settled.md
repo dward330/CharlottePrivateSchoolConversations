@@ -91,7 +91,13 @@ Each entry's **Still a finding** line names what remains reportable even while i
 - **Still a finding:** either price changing, or the school publishing a period that is not
   per week.
 
-### S4 — Cannon's 251 camp-week offerings (was CAN-3)
+### S4 — Cannon's 251 camp-week offerings (was CAN-3) — RESOLVED 2026-12-20
+
+- **Resolved by plan `cannonschedulebuilder` (2026-12-20):** the full Camp Planning Workbook was
+  transcribed and recounted by script, 263 camp-week offerings (38 + 34 + 40 + 39 + 38 + 39 +
+  35) in 219 rows under 188 names, and the tile, headline and Compare `summer-camps` now say
+  263. Nothing below is still in force; a new finding on these figures is an ordinary finding.
+  The ruling as it stood:
 
 - **Covers:** these values. "251 camp-week offerings across seven weeks" (tile and headline,
   `src/data/summer/cannon.ts` ~L23 and ~L27; Compare `summer-camps` '251', `metricValues.ts`

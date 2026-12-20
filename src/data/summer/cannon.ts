@@ -23,7 +23,7 @@ import type { SummerProgram } from '../summerPrograms.ts'
 export const cannon: SummerProgram = {
   catalog: {
     headline:
-      '263 camp-week offerings across seven weeks of summer 2026: 188 camps, sorted into the school’s own five categories.',
+      '263 camp-week offerings across seven weeks of summer 2026: 188 camp names, sorted into the school’s own five categories.',
     subhead:
       'The 2026 season is the newest the school has posted. It runs June 8 to July 31, closed for Juneteenth and for the whole week of June 29–July 3. Week 2 is a four-day week and every camp is priced down for it.',
     intro:
@@ -3791,7 +3791,7 @@ export const cannon: SummerProgram = {
     headline:
       'Camp Cannon takes a deposit: 50% at registration, the balance due May 15.',
     subhead:
-      'Seven weeks are available. Week 2 is a four-day week and every tier drops for it: $180.00 and $196.00 half-day, $392.00 all-day.',
+      'Seven weeks are available. Week 2 is a four-day week and every tier drops for it: $180 and $196 half-day, $392 all-day.',
     maxWeeks: 7,
     defaultWeeks: 3,
     defaultTier: 'allday',
@@ -3906,7 +3906,7 @@ export const cannon: SummerProgram = {
     headline:
       'Pick real camps week by week. This card lays out the calendar, adds up tuition and care, and flags anything that clashes.',
     subhead:
-      'These are Camp Cannon’s 2026 camps and prices: seven sessions, June 8 to July 31, 2026, and Session 2 is a four-day week. Sessions 1 to 7 are the school’s Weeks 1 to 7. Set your camper’s age first and the list only shows camps they can join.',
+      'These are Camp Cannon’s 2026 camps and prices: seven sessions, June 8 to July 31, 2026, and Session 2 is a four-day week. Sessions 1 to 7 are the school’s Weeks 1 to 7. Set your camper’s age first, and the list hides camps for other ages.',
     season: {
       year: 2026,
       // Camp days as the 2026 brochure prints them. No camp Friday, June 19
