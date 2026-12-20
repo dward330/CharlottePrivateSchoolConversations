@@ -1,0 +1,422 @@
+---
+name: othersessions
+title: "Summer Schedule Builder: an 'also offered in another session' icon with a legend, and the category tag on scheduled camps"
+status: in-progress
+phases: 2
+created: 2026-12-20
+branch: feat/othersessions
+prs: []
+---
+
+# Summer Schedule Builder: "also in another session" icon + category tag on scheduled camps
+
+## Goal
+
+Two small additions to the Summer Schedule Builder card (Providence Day and Cannon today):
+
+1. **A colored icon on a picker row when the same camp is also offered in another session.**
+   When a parent sees a clash or a full week, the icon tells them they can take this camp in
+   a different week instead. Hovering, focusing or tapping the icon names the other
+   sessions. A one-line **legend at the top of the list** explains the icon.
+2. **The camp's category tag (e.g. "STEM", "Sports & Games") on each camp block in the
+   By week view**, the same grey tag the picker row shows. A parent then knows what kind of
+   camp each pick is without going back to the list.
+
+It worked when, on both schools and in a phone-width browser, every qualifying row shows the
+icon and its tip lists exactly the sessions the engine computes. The legend must appear above
+the list, and every By week block must show its camp's category label in the current
+language.
+
+The user asked for both in one request (2026-12-20). It is a direct UI request, so it needs
+no separate UX approval. It is still **designed in the design project first** (hard rule),
+and the user asked explicitly that **the design artifacts be updated too** (see steps 2 and 12).
+
+## Context
+
+- **The card:** [`src/components/SummerScheduleBuilder.tsx`](../../src/components/SummerScheduleBuilder.tsx).
+  `ScheduleBuilderBody` (line ~182) builds `ctx: BuilderContext` from
+  `builderCamps(catalog, basis)` and renders, in order: the camper grade/age chips,
+  `StatusBanner`, the "Pick camps" heading, the session tabs, `SessionPicker`, then the
+  "Your summer" area with `WeekView` / `MonthView`, `EstimatePanel`, and the `PrintSheet`
+  portal. Chrome keys live under `const B = 'summerPrograms.builder.'` in `src/locales/*.json`.
+- **The picker row** (`SessionPicker`, line ~554): it calls `campsIn(...)` for the rows. In each row the
+  camp cell is
+  `<strong className="as-class-name">{highlight(c.name, q)}</strong>{' '}<span className="su-cat-tag tag-neutral">{c.categoryLabel}</span>`,
+  followed by the description. The count line (`as-count`) sits directly above the table.
+- **The week block** (`WeekView` → `block(k, e)`, line ~769): it prints `short(e.id)` (the
+  compact name), an `×` remove button, a meta line `hours · price` (or "paid in Session N"),
+  and a "Conflict" flag. `e.camp` is a `BuilderCamp` and already carries `categoryLabel`.
+- **Category labels are already translated.** `program` reaches the builder through the same
+  object the Catalog card uses (`SummerPrograms.tsx:687`). The overlays already carry every
+  `catalog.camps[i].categoryLabel` path (847 entries in `summer-programs.es.json`), so the tag in
+  a week block needs **no new translation**. Only the legend and the icon's tip are new chrome.
+- **The engine:** [`src/lib/summerSchedule.ts`](../../src/lib/summerSchedule.ts) is pure (types
+  only, loaded by `node --test scripts/summer_schedule.test.mjs`). Relevant exports:
+  `BuilderCamp` (`id`, `name`, `offerings: {session,start,end}[]`, `run?: number[]`,
+  `gradeMin/Max?`, `ageMin/Max?`), `camperMismatch(plan, ctx, camp)`,
+  `campsIn(plan, ctx, session, opts)`. A multi-week run (`run`) is one camp billed once in
+  `run[0]`, and its later weeks are not alternatives. It lists an offering in each week it covers.
+- **The data, measured while planning** (`builderCamps` over each school's live catalog):
+
+  | | Rows | Rows in >1 session | Runs | Distinct names | Names in >1 session | Rows whose name is in >1 session |
+  |---|---|---|---|---|---|---|
+  | Providence Day (9 sessions) | 194 | 35 | 3 | 157 | 51 | 86 |
+  | Cannon (7 sessions) | 219 | 30 | 0 | 188 | 45 | 74 |
+
+  A camp often reappears as a **separate row** under the same name. Sometimes the price differs
+  (PD *All Star Baseball Academy (B)* $265 in S3, $325 in S4). Sometimes the camp is for
+  **different ages** (Cannon *Aeronautics & Rockets*: 5–8 in S4, 9–12 in S5). And sometimes it
+  runs at **another time in the same session** (PD *Babysitting Essentials*, S1 morning and S1
+  afternoon). These three cases drive the rule in Decisions.
+- **Tip mechanism to reuse:** [`src/components/TopLayerTip.tsx`](../../src/components/TopLayerTip.tsx)
+  is a `<button>` with a native `popover="manual"` tip, opened on `pointerenter` / `focus`
+  and closed 160 ms after `pointerleave` / `blur`. Its users are `CellQual.tsx`,
+  `CompareMatrixRows.tsx` and `CompareSportsRows.tsx`, and it has an `ariaLabel` prop. **Touch
+  trap:** on a tap, `pointerenter` opens the tip, but `pointerleave` fires right after
+  `pointerup` and closes it 160 ms later. iOS Safari also does not focus a tapped button. So on
+  a phone the tip will likely flash and vanish. The picker `.as-scroll` wrapper scrolls, which
+  is exactly why the top-layer popover is the right tool here, since it is never clipped.
+- **Colors in the card:** `--su-sb-bad` (#b42318, conflict red) and `--su-sb-ok` (#12924a, OK
+  green) are defined around `src/index.css:6303`, with dark-theme variants beside them. The
+  selected row is tinted (`tr.is-selected`). `.su-cat-tag` (`src/index.css:6275`) is
+  `font-size: 9px; margin-left: 6px; white-space: nowrap`.
+- **Fixtures:** `scripts/fixtures/summer_schedule_fixture.mjs`. `CAMPS` (grade school) has
+  *Junior Masters Chess Camp* on two rows (S3,S5 and S4,S6–S9), *Camp Spirit* on two rows
+  (S3,S5 and S4,S7) and *CK's Madagascar Jr. Production Camp* as a run [2,3,4].
+  `AGE_CAMPS` has *Discovery Day Camp* in S1,S2,S3,S6. The dev harness
+  `src/dev/SummerBuilderHarness.tsx` renders `/__dev/summer-builder/?fixture=age&demo=1`
+  (clicked into a state with picks) and `?fixture=pd`.
+- **Browser audit:** `scripts/audit_summer_builder.mjs` (`npm run audit:summerbuilder`, needs
+  `npm run build && npx vite preview`; `--school <slug>`, `--lang`, `--fixture`).
+- **Design project:** Claude artifact slug `61c27c59-5840-4642-8db0-3a225d662262`. These
+  files show the builder (rows and capture commands are in
+  [`.claude/docs/design-sync.md`](../docs/design-sync.md), file table ~line 467 and
+  *Capture commands* ~line 581):
+  - `project/Summer Schedule Builder Card.dc.html` (Providence Day, opens empty, as it ships)
+  - `project/Summer Schedule Builder Card - Cannon.dc.html` (Cannon, opens empty)
+  - `project/Summer Schedule Builder Card - Ages and Lunch Options.dc.html` (dev harness,
+    `demo=1`, has picks, so the By week view shows blocks)
+  - `project/Summer Programs Section.dc.html` (Providence Day's three summer cards)
+
+  `project/Providence Day School.dc.html` (+ `2 of 3`, `3 of 3`) captures every card
+  **closed**, so the builder internals do not appear there and it needs no re-capture.
+- **Working tree at planning time:** the checkout was on the merged branch
+  `feat/cannon-schedule-builder` (PR #611, merged) with **uncommitted edits to `src/locales/*.json`
+  and `src/data/overlays/**`** that are not this plan's. They are not this plan's to stage.
+
+## Decisions
+
+- **Which rows get the icon (user, 2026-12-20: "same name, fits camper").** A row in session
+  *w* gets the icon when some session other than *w* offers a camp with **exactly the same
+  `name`** that would suit this camper:
+  - Candidates are every `ctx.camps` row whose `name === camp.name`, the row itself included.
+    Exact match only: a `(G)` / `(B)` variant is a different camp, and that is correct.
+  - A candidate's sessions are its `offerings[].session`. **A run counts only by its first
+    week (`run[0]`)**, because that is where a parent picks it.
+  - **The row's own run never counts.** When the row itself is a run, every session in
+    `camp.run` is excluded. Its later weeks are the same booking, not an alternative.
+  - **Session *w* itself is always excluded.** The same camp at another time in the same
+    session is already a separate row in that same list, so it is not "another session".
+  - **Fit:** with a camper chosen (grade school: `plan.grade !== null`; age school:
+    `plan.age != null`), a candidate counts only if `camperMismatch(plan, ctx, candidate)`
+    is `null`. With no camper chosen, a candidate counts only if its range **overlaps this
+    row's range**. A grade school uses `gradeMin..gradeMax`. An age school uses
+    `ageMin..ageMax`, and a row with no age fields (listed by grade) overlaps everything,
+    matching how `camperMismatch` treats it.
+  - The result is a sorted, de-duplicated `number[]` of sessions. The icon shows when it is
+    non-empty. It also shows on a row already added ("Added") and on a "Running since" row,
+    because the information is still true there.
+- **The icon is a tip trigger, not a link (user: "icon only, with hover text").** It names the
+  other sessions in a tip and does not jump the picker. The trigger's `aria-label` carries the
+  same sentence, so a screen reader hears it without opening the tip.
+- **Tap must work.** A phone has no hover. The plan adds an opt-in `tapToggle` prop to
+  `TopLayerTip` (default `false`, so Compare is unchanged). When it is on, a click toggles the
+  tip, a touch `pointerleave` does not close it, and the tip closes on an outside
+  `pointerdown`, on `Escape`, or on a second tap. Only the builder passes `tapToggle`.
+- **The tip lists sessions only, not prices or times.** The rows differ in price, and the
+  parent sees that the moment they open the other session's tab. Wording, in English:
+  "Also offered in Session 4." / "Also offered in Sessions 4, 6 and 8." The list goes through
+  `listJoin` (already in the component, using `Intl.ListFormat`) and the noun through
+  i18next `count`. The design step may refine the wording; use the design's final wording.
+- **The legend sits at the top of the list.** It is one line placed directly above the picker
+  table, after the count line, and reads: "[icon] Also offered in another session. Hover over
+  or tap the icon to see which." It shows only when at least one listed row carries the icon;
+  a legend for an icon that is not on screen is noise.
+- **Icon look (the design step settles it, these are the defaults).** It is a small inline SVG
+  "repeat" glyph (two curved arrows), about 14 px, `aria-hidden` inside its button. It placed
+  right after the camp name, before the category tag. Its color is **one fixed color, never the
+  school brand** (brands vary, and Providence Day's is close to red). It is never
+  `--su-sb-bad` red or `--su-sb-ok` green, since those mean conflict and OK. Add
+  `--su-sb-also` beside the other `--su-sb-*` variables, with a dark-theme value, and keep it at
+  ≥3:1 contrast against the row, the selected-row tint and both themes (WCAG 1.4.11).
+- **The category tag goes in the By week blocks only (user, 2026-12-20).** It does **not** go in
+  the By month bars (cells are narrow) or on the printed plan. It shows on a run's later-week
+  (`is-cont`) blocks and on conflict blocks too. It is the same `su-cat-tag tag-neutral` chip
+  with its full `categoryLabel`, on its own line under the name. Providence Day labels run long
+  ("Academic Enrichment; Games & Hobbies; STEM; The Arts"), so inside a block the chip wraps:
+  scope `.su-sb-block .su-cat-tag { white-space: normal; margin-left: 0; overflow-wrap: anywhere; }`.
+- **No data changes and no new data fields.** `check:summerbuilder`, `DATA-SCHEMA.md`, the
+  `/summer-schedule-builder` skill's shape table and `SKILLS.md` are unaffected.
+- **No NEW flag.** `src/data/newContent.ts` flags new areas, cards, schools and Compare cells,
+  not a feature inside an existing card.
+- **Two design files are designed before the build.** The Providence Day card (real data) gets
+  the legend, the icons and one open tip. The Ages and Lunch Options page (the only builder page
+  with picks) gets the week-block tags, and its picker gets the icon and legend too. **All
+  four** builder-bearing files are re-captured after the build (step 12). No new design page is
+  needed: both changes live inside an existing card's existing files.
+
+## Approvals needed
+
+- **None before `/implement` starts.** It is a direct UI request from the user. Phase 1 still
+  **stops after the design step** for the user's look at the designed pages (step 2), and
+  stops again after the English build for the usual English review.
+
+## Out of scope
+
+- Jumping to the other session from the icon. The user chose hover/tap text only.
+- A category tag in the By month view or on the printed plan.
+- Showing other times **within the same session**, or prices, in the tip.
+- Any change to the Catalog card (`the-camp-catalog`) or the Cost Planner.
+- Changing `TopLayerTip`'s behavior for Compare (the new prop is opt-in).
+- Data or research changes to any school's summer file.
+
+## Steps
+
+### Phase 1 — English
+
+1. **Branch from a clean `main`.** Run `git status --short`. At planning time the tree held
+   uncommitted `src/locales/*.json` and `src/data/overlays/**` edits on the merged
+   `feat/cannon-schedule-builder` branch. They are not this plan's: never stage them, and if
+   they block `git checkout main`, ask the user what to do with them (never `git stash`,
+   because the stash stack is shared). Then `git checkout main && git pull` and
+   `git checkout -b feat/othersessions`.
+
+2. **Design first, then STOP for the user.**
+   - `list_files` on artifact `61c27c59-5840-4642-8db0-3a225d662262`. If it fails, **stop and
+     ask the user to reconnect the Claude artifacts connector.** Never design in another
+     artifact or a scratch canvas.
+   - Read the guide's design topic, and the project's own `SKILL.md` (`read_file`, path
+     `SKILL.md`), before editing.
+   - `read_file` (with `paths`, to save to disk) `project/Summer Schedule Builder Card.dc.html`
+     and `project/Summer Schedule Builder Card - Ages and Lunch Options.dc.html`.
+   - In **`Summer Schedule Builder Card.dc.html`** (Providence Day, Session 1 picker), add:
+     - the legend line above the table;
+     - the icon after the name on every row the Decisions rule marks for "no camper chosen".
+       Compute that list with a throwaway script in the scratchpad over
+       `src/data/summer/providence-day.ts`, never by eye;
+     - one tip drawn open on one row, so the hover/tap text is visible;
+     - the `--su-sb-also` color, checked for contrast in light and dark.
+   - In **`Summer Schedule Builder Card - Ages and Lunch Options.dc.html`** (picks shown), add
+     the category chip under the name in every By week block, including a long label that
+     wraps, and the icon and legend in its picker.
+   - Publish both with `publish_files` (`mode: "patch"`, `base_version` = the `list_files`
+     version), then `read_file` each back and run `npm run design:verify` per
+     `.claude/docs/design-sync.md`.
+   - Give the user both page links and **wait for their OK on the design before step 3.**
+     Fold any change they ask for into the design, and into the Decisions above, before you build.
+
+3. **Engine: `otherSessions`** in `src/lib/summerSchedule.ts`. Export
+   `otherSessions(plan: Plan, ctx: BuilderContext, camp: BuilderCamp, session: number): number[]`,
+   implementing the Decisions rule exactly: exact-name candidates, `run[0]` only for a run
+   candidate, the row's own run excluded, `session` excluded, fit by `camperMismatch` with
+   a camper chosen and by range overlap without one. The result is sorted ascending and
+   de-duplicated. Keep the module pure (types only), and write a doc comment that names this
+   plan and the three data cases from Context.
+
+4. **Unit tests** in `scripts/summer_schedule.test.mjs` (new `test('also …')` cases, using the
+   fixture objects, never live school data):
+   - *Junior Masters Chess Camp* row 4 viewed in S3 with no grade → `[4, 5, 6, 7, 8, 9]`.
+   - *Camp Spirit* row 12 in S3 → `[4, 5, 7]`.
+   - The run *CK's Madagascar Jr. Production Camp* viewed in S2 and in S3 → `[]`.
+   - A row in only one session with no same-name row → `[]`.
+   - Fit with a camper: build a small in-test context with two same-name rows for grades
+     K–2 (S1) and 3–5 (S2). For grade 1 in S1 → `[]`; with no grade the ranges do not overlap
+     → `[]`; with a third row K–5 in S3 → `[3]`.
+   - Age school (`AGE_CAMPS`): *Discovery Day Camp* in S2 with no age → `[1, 3, 6]`; with
+     age 10 (outside 4–8) the row is hidden by `campsIn`, so assert `otherSessions` on a
+     same-name in-test pair instead. A grade-listed row (no age fields) overlaps every age.
+   - Run `npm run test:summerbuilder`, all green.
+
+5. **`TopLayerTip` gains `tapToggle`** (`src/components/TopLayerTip.tsx`). Add an optional
+   `tapToggle?: boolean` (default `false`, so existing callers are byte-for-byte unchanged in
+   behavior). When `true`:
+   - `onClick` toggles the popover;
+   - `onPointerLeave` ignores `e.pointerType === 'touch'`;
+   - while open, a document `pointerdown` outside both the trigger and the tip closes it;
+   - `Escape` closes it and returns focus to the trigger.
+
+   Clean the listeners up on close and on unmount. Update the component's doc comment to say
+   it opens on hover, focus and (opt-in) tap.
+
+6. **The icon and legend in `SessionPicker`** (`src/components/SummerScheduleBuilder.tsx`):
+   - Compute `also = new Map(rows.map((c) => [c.id, otherSessions(st.plan, ctx, c, w)]))`
+     per render (rows are already filtered).
+   - In the camp cell, right after the `<strong className="as-class-name">`, render, when
+     `also.get(c.id)?.length`, a `TopLayerTip` with
+     `idPrefix={`su-sb-also-${c.id}`}`, `className="su-sb-also"`, `tapToggle`,
+     `ariaLabel={tip}` and `trigger={<AlsoIcon />}`, and `{tip}` as its child, where
+     `tip = t(`${B}alsoTip`, { count: list.length, sessions: listJoin(i18n.language, list.map(String)) })`.
+     `listJoin` and `i18n` are in `ScheduleBuilderBody`; pass `listJoin` results down or call
+     `useTranslation()` in `SessionPicker` as the file already does.
+   - `AlsoIcon` is a small local component returning the inline SVG (`aria-hidden="true"`,
+     `focusable="false"`, `width/height` 14, `stroke="currentColor"`), so the color comes
+     from CSS.
+   - The legend: when any listed row has a non-empty list, render
+     `<p className="as-note text-muted su-sb-also-legend"><AlsoIcon /> {t(`${B}alsoLegend`)}</p>`
+     between the `as-count` line and the table.
+
+7. **The tag in `WeekView`'s `block()`**: after `.su-sb-block-top` and before
+   `.su-sb-block-meta`, add
+   `<div className="su-sb-block-tag"><span className="su-cat-tag tag-neutral">{e.camp.categoryLabel}</span></div>`.
+   Render it for every block (`is-cont` and `is-bad` included). Do **not** touch `MonthView`
+   or `PrintSheet`.
+
+8. **CSS** (`src/index.css`, beside the other `.su-sb-*` rules ~line 6400):
+   - `--su-sb-also` in the light block and both dark blocks, next to `--su-sb-ok`.
+   - `.su-sb-also` reset the button (no border or background, `padding: 0 2px`,
+     `vertical-align: -2px`, `color: var(--su-sb-also)`, `cursor: help`), with a visible
+     `:focus-visible` outline.
+   - `.su-sb-also-legend svg { color: var(--su-sb-also); vertical-align: -2px; }`.
+   - `.su-sb-block-tag { margin-top: 3px; }` and
+     `.su-sb-block .su-cat-tag { white-space: normal; margin-left: 0; overflow-wrap: anywhere; }`.
+   - The tip reuses the global `.tip` styles; add nothing unless the design asks for it.
+   - Never use an `ad-` class prefix.
+
+9. **English chrome** in `src/locales/en.json` under `summerPrograms.builder`:
+   - `alsoTip_one`: `"Also offered in Session {{sessions}}."`
+   - `alsoTip_other`: `"Also offered in Sessions {{sessions}}."`
+   - `alsoLegend`: `"Also offered in another session. Hover over or tap the icon to see which."`
+
+   Use the design's final wording if it differs. The plain-language hook runs on `en.json`, so
+   keep each sentence short.
+
+10. **Extend `audit:summerbuilder`** (`scripts/audit_summer_builder.mjs`). Add, per school and
+    locale:
+    - in the first session with no camper chosen, the count of `.su-sb-also` triggers equals the
+      number of listed rows for which `otherSessions` (imported from the engine, with the
+      school's live catalog, as the audit already does for totals) is non-empty;
+    - the legend is present exactly when that count is > 0;
+    - focusing one trigger opens a tip whose text equals the `aria-label` and names the
+      engine's sessions;
+    - with touch emulation (`hasTouch: true`, a tap via `page.tap`), the tip opens and is
+      still open 500 ms later, and a tap elsewhere closes it;
+    - after adding a camp, its By week block contains a `.su-cat-tag` whose text equals that
+      camp row's tag in the picker (both localized, so this holds in `ar` too).
+
+    Update the header comment's assertion list.
+
+11. **Docs.**
+    - In `.claude/docs/design-sync.md`, update the four rows' notes and each capture command's
+      `--sha`. Extend the `--interactive` text of the three builder captures with "the also-offered
+      icon's tip".
+    - In `CLAUDE.md`'s *Summer Schedule Builder card* paragraph, add one sentence: a picker row
+      whose camp (same name, fitting the camper) runs in another session shows the
+      also-offered icon, which names those sessions on hover, focus or tap, and each By week
+      block carries the camp's category tag (plan `othersessions`).
+
+12. **Re-capture the design project** (`.claude/docs/design-sync.md`, with `npm run build &&
+    npx vite preview` for the preview captures and `npm run dev` for the harness). Use each
+    file's existing command from *Capture commands* with this branch's commit as `--sha`:
+    - `Summer Schedule Builder Card` (Providence Day) replaces the designed mock;
+    - `Summer Schedule Builder Card - Cannon`;
+    - `Summer Schedule Builder Card - Ages and Lunch Options` (dev harness `demo=1`) replaces
+      the designed mock;
+    - `Summer Programs Section` is published **only if** its capture differs from the live file
+      by more than the commit/date line.
+
+    Then `list_files` → `publish_files` (`mode: "patch"`) → `read_file` → `design:verify`
+    (every file ✓). Re-run this step after any review pass that changes the card.
+
+13. **Build, commit, PR.** Run Verification Phase 1 below. Stage explicit paths only (never
+    `git add -A`) and commit. Open the PR with `--body-file`. Mark the plan `english-done` and
+    the INDEX row `English shipped`. `/implement` runs its adversarial review here.
+
+**→ STOP. `/implement` ends its turn here and waits for the user's review.** Nothing below runs
+until they confirm the English wording and look.
+
+### Phase 2 — Every other locale
+
+Chrome only: the three new keys go into the nine non-English catalogs per `TRANSLATED` in
+`src/lib/i18n.ts`, which are `src/locales/es.json`, `bn.json`, `ht.json`, `te.json`, `fr.json`,
+`fa.json`, `it.json`, `hi.json` and `ar.json`. **No overlay work:** the category labels in the
+week blocks are already translated research prose, and the extractor sees nothing new.
+
+1. **Translate `alsoLegend` and `alsoTip`** into all nine catalogs under
+   `summerPrograms.builder`, with each language's plural forms (`ar`: `_zero/_one/_two/_few/_many/_other`;
+   `fr`/`it`/`es`/`hi`/`bn`/`te`/`fa`/`ht` per i18next's CLDR rules). Keep `{{sessions}}`
+   intact. Session numbers are interpolated digits and are never re-typed. Each language uses
+   its own word for "session", the one its existing `sessionN` key already uses. Follow the
+   register notes in each locale's rollout doc (`.claude/docs/prose-translation-*.md`) and
+   the chrome conventions in `.claude/docs/prose-translation-architecture.md`.
+2. **Re-capture** any design file whose capture is localized (none of the four are; skip if
+   still so), and commit to the same PR.
+
+## Files touched
+
+| File | Change |
+|---|---|
+| `src/lib/summerSchedule.ts` | edit: new pure `otherSessions()` |
+| `scripts/summer_schedule.test.mjs` | edit: `also …` unit tests |
+| `src/components/TopLayerTip.tsx` | edit: opt-in `tapToggle` |
+| `src/components/SummerScheduleBuilder.tsx` | edit: icon + tip + legend in `SessionPicker`, tag in `WeekView` blocks, `AlsoIcon` |
+| `src/index.css` | edit: `--su-sb-also`, `.su-sb-also`, legend, block tag |
+| `src/locales/en.json` | edit: `alsoTip_one/_other`, `alsoLegend` (Phase 1) |
+| `src/locales/{es,bn,ht,te,fr,fa,it,hi,ar}.json` | edit: same keys translated (Phase 2) |
+| `scripts/audit_summer_builder.mjs` | edit: icon, legend, tip, touch, block-tag assertions |
+| `.claude/docs/design-sync.md` | edit: four rows + capture `--sha`/`--interactive` |
+| `CLAUDE.md` | edit: one sentence in the Summer Schedule Builder paragraph |
+| design project `61c27c59…` | `Summer Schedule Builder Card`, `… - Ages and Lunch Options` designed then re-captured; `… - Cannon` re-captured; `Summer Programs Section` re-captured if changed |
+| `.claude/plans/othersessions.md`, `INDEX.md` | status + PR |
+
+## Verification
+
+### Phase 1 — English
+
+- [ ] `npm run test:summerbuilder`: all tests pass, the new `also …` cases included.
+- [ ] `npx tsc -b`: clean (trust `tsc -b`, not `--noEmit`).
+- [ ] `npm run build`: succeeds. `check:chrome` reports the three new keys as *awaiting
+      translation* in nine catalogs (exit 0), and `check:summerbuilder` and `check:schema` pass
+      untouched.
+- [ ] `npm run build && npx vite preview`, then, logged to a file (never piped through `tail`):
+      `npm run audit:summerbuilder -- --lang en,ar > <scratchpad>/ssb-pd.log` and
+      `npm run audit:summerbuilder -- --school cannon --lang en,ar > <scratchpad>/ssb-cannon.log`:
+      every assertion passes, the new ones included.
+- [ ] `npm run audit:mobile` and `npm run audit:rtlpunct`. A component and CSS change widens
+      them to the full sweep by themselves, so check the scope header. No page overflow at
+      320/360/390 px with the picker and the week view open, and no misplaced marks in fa/ar
+      around the new chip or tip.
+- [ ] **Browser look (Claude in Chrome or headed Playwright), Providence Day and Cannon:**
+      - the legend sits above the list, and the icon color is distinct from the red conflict
+        and green OK in light and dark theme;
+      - a row with an icon lists the right sessions: spot-check two rows by hand against the
+        catalog;
+      - choosing a grade or age changes which rows carry the icon;
+      - at 390 px a tap opens the tip, and it stays open until a tap elsewhere;
+      - a long Providence Day category label wraps inside its week block without widening the
+        week grid;
+      - By month and the printed plan are unchanged.
+- [ ] Design project: all four files ✓ in `design:verify`; the links are in the PR body.
+
+### Phase 2 — Locales
+
+- [ ] `npm run check:chrome`: no key awaiting translation.
+- [ ] `npm run build`: succeeds.
+- [ ] `npm run audit:summerbuilder -- --lang es,hi,ar` (and `--school cannon`), logged to a
+      file: all pass. The tip reads naturally with one session and with three (ar plural forms).
+- [ ] Spot-check es and hi by hand at phone width: the legend, a tip and a week-block tag.
+
+## Risks
+
+| Risk | Mitigation |
+|---|---|
+| A tap flashes the tip closed on phones | `tapToggle` (step 5) and the touch assertion in step 10 |
+| The tip is clipped by the picker's scroll box | It is a top-layer popover (`TopLayerTip`), never CSS-positioned |
+| A long PD category chip blows out the week grid | Wrap rule scoped to `.su-sb-block`, plus `audit:mobile` at 320 px |
+| Same-name rows for other ages mislead | Fit rule: camper match when chosen, range overlap otherwise (unit-tested) |
+| The `tapToggle` change alters Compare tips | Opt-in prop, default `false`, so Compare callers are unchanged |
+| The re-capture drifts from what shipped after a review fix | Step 12 re-runs after any review pass that changes the card |
+
+## Open questions
+
+- The icon glyph and exact color: **default:** a repeat-arrows SVG and a blue that clears
+  3:1 in both themes, as settled at the step 2 design stop.
