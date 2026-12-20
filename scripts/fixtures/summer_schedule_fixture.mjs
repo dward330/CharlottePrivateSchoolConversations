@@ -1,4 +1,8 @@
-// Test fixture for scripts/summer_schedule.test.mjs (plan schedulebuilder).
+// Test fixture for scripts/summer_schedule.test.mjs (plan schedulebuilder), and
+// since plan buildershape also the source of the dev-only harness
+// (src/dev/SummerBuilderHarness.tsx) and of check:summerbuilder's fixture module
+// (scripts/fixtures/summer_builder_check/). The age school below is INVENTED:
+// its camps, prices and season belong to no school.
 //
 // TEST DATA, NOT RESEARCH. It copies the approved design prototype's own rows,
 // season and rates (`Summer Schedule Builder Card.dc.html`, its camps(),
@@ -63,8 +67,11 @@ export const SEASON = {
   ],
 }
 
-/** The prototype's rates(): before 120, after 120, both 220, lunch 75, registration 50. */
-export const RATES = { beforeCare: 120, afterCare: 120, completeCare: 220, lunch: 75, registration: 50 }
+/** The prototype's rates(): before 120, after 120, both 220, registration 50. */
+export const RATES = { beforeCare: 120, afterCare: 120, completeCare: 220, registration: 50 }
+
+/** The prototype's lunch: $75, included for a full day or a morning + an afternoon camp. */
+export const LUNCH = { included: 'fullDayOrHalves', options: [{ id: 'lunch', price: 75 }] }
 
 export const HOURS = { careOpen: 7, campStart: 9, lunchStart: 12, lunchEnd: 13, campEnd: 16, careClose: 18 }
 
@@ -82,4 +89,171 @@ export function examplePlan() {
     },
     care: { 1: { after: true }, 6: { before: true, after: true }, 7: { after: true } },
   }
+}
+
+/* ------------------------------------------------------------------------- */
+/* An invented AGE school with two alternative lunch options (plan buildershape).
+   Shaped like Cannon: campers matched by age, two camps listed by grade, a
+   per-camper registration fee, and one camp whose price includes lunch. */
+
+const H = { careOpen: 7, campStart: 9, lunchStart: 12, lunchEnd: 13, campEnd: 16, careClose: 18 }
+const clock = (h, suffix = true) => `${h > 12 ? h - 12 : h}${suffix ? (h >= 12 ? 'pm' : 'am') : ''}`
+const span = (a, b) => `${clock(a, (a >= 12) !== (b >= 12))}–${clock(b)}`
+const SHORT = new Set(SEASON.sessions.filter((x) => x.dates.length < 5).map((x) => x.n))
+
+/** One display + builder row. `who` is { ageMin, ageMax } or { label } for a grade-listed camp. */
+function ageRow(name, category, categoryLabel, desc, who, amount, sessions, [start, end], extra = {}) {
+  const lens = new Set(sessions.map((n) => (SHORT.has(n) ? 4 : 5)))
+  const label = who.label ?? (who.ageMin === who.ageMax ? `${who.ageMin}` : `${who.ageMin}-${who.ageMax}`)
+  return {
+    name,
+    desc,
+    category,
+    categoryLabel,
+    grades: [],
+    gradeLabel: label,
+    days: ['Mon', 'Tue', 'Wed', 'Thu', 'Fri'],
+    dayLabel: lens.size > 1 ? '4 or 5 days' : lens.has(4) ? '4 days' : 'Mon–Fri',
+    price: '$' + amount.toLocaleString('en-US'),
+    hours: span(start, end),
+    weeks: sessions.map((n) => `S${n}`).join(', '),
+    amount,
+    ...(who.label ? {} : { ageMin: who.ageMin, ageMax: who.ageMax }),
+    offerings: sessions.map((session) => ({ session, start, end })),
+    ...extra,
+  }
+}
+const FULL = [9, 16]
+const AM = [9, 12]
+const PM = [13, 16]
+
+/** Index = camp id. */
+export const AGE_CAMPS = [
+  /* 0 */ ageRow('Discovery Day Camp', 'day', 'Day camp', 'A traditional full day of games, swimming and crafts.', { ageMin: 4, ageMax: 8 }, 425, [1, 2, 3, 6], FULL),
+  /* 1 */ ageRow('Paintbrush Explorers', 'arts', 'The Arts', 'Painting, printmaking and clay, a new medium each day.', { ageMin: 5, ageMax: 8 }, 280, [2, 4], PM),
+  /* 2 */ ageRow('Junior Robotics Lab', 'stem', 'STEM', 'Build and code a small robot, then race it on Friday.', { ageMin: 9, ageMax: 12 }, 300, [2, 7], AM),
+  /* 3 */ ageRow('Ready for Kindergarten', 'ready', 'Readiness', 'Classroom routines, letters and numbers before kindergarten starts.', { label: 'Rising K' }, 260, [2], AM),
+  /* 4 */ ageRow('Counselor in Training', 'day', 'Day camp', 'Older students help run the day camp and learn to lead a group.', { label: 'Rising 12th' }, 200, [2, 8], FULL),
+  /* 5 */ ageRow('Swim and Splash Camp', 'sports', 'Sports', 'Swim lessons every morning and pool games after lunch. Lunch is included.', { ageMin: 6, ageMax: 10 }, 450, [5, 9], FULL, { lunchIncluded: true }),
+  /* 6 */ ageRow('Mini Chefs Kitchen', 'arts', 'The Arts', 'Simple no-bake recipes and kitchen safety for young cooks.', { ageMin: 4, ageMax: 6 }, 240, [2], AM),
+  /* 7 */ ageRow('Teen Leadership Lab', 'stem', 'STEM', 'Team challenges and a service project planned by the campers.', { ageMin: 13, ageMax: 17 }, 290, [2, 6], PM),
+  /* 8 */ ageRow('Soccer Skills Week', 'sports', 'Sports', 'Footwork, passing and small-sided games.', { ageMin: 7, ageMax: 11 }, 275, [1, 3, 4], AM),
+  /* 9 */ ageRow('Story Builders', 'arts', 'The Arts', 'Write, illustrate and bind a short picture book.', { ageMin: 6, ageMax: 9 }, 250, [1, 3, 4], PM),
+]
+
+export const AGE_CATALOG = { camps: AGE_CAMPS }
+/** The season reuses the prototype's dates (S3 and S5 miss their Friday). */
+export const AGE_SEASON = SEASON
+export const AGE_LUNCH = {
+  included: 'never',
+  options: [
+    { id: 'lunchcare', price: 25 },
+    { id: 'lunchservice', price: 35 },
+  ],
+}
+export const AGE_AS_OF = '2026-08-01'
+export const AGE_RATES = { beforeCare: 120, afterCare: 120, completeCare: 220, registration: 50 }
+
+/** The age school as a whole SummerProgram: catalog, Cost Planner and builder. */
+export const AGE_PROGRAM = {
+  catalog: {
+    headline: 'Every camp in the fixture summer.',
+    categoryFilters: [
+      { token: 'All', label: 'All' },
+      { token: 'day', label: 'Day camp' },
+      { token: 'stem', label: 'STEM' },
+      { token: 'arts', label: 'The Arts' },
+      { token: 'sports', label: 'Sports' },
+      { token: 'ready', label: 'Readiness' },
+    ],
+    dayFilters: [],
+    gradeFilters: [],
+    agesNotGrades: true,
+    camps: AGE_CAMPS,
+    flags: [],
+    sources: [],
+  },
+  costPlanner: {
+    headline: 'What a fixture summer costs.',
+    maxWeeks: 9,
+    defaultWeeks: 3,
+    tiers: [{ id: 'half', label: 'Half day', panelLabel: 'Half day', price: 280 }],
+    defaultTier: 'half',
+    addons: [
+      { id: 'before', label: 'Before Care 7–9am', price: 120 },
+      { id: 'after', label: 'After Care 4–6pm', price: 120 },
+      { id: 'lunchcare', label: 'Lunch Care (bring your own)', price: 25 },
+      { id: 'lunchservice', label: 'Lunch Service (hot meal)', price: 35 },
+    ],
+    fees: [
+      { label: 'Membership fee (per camper, non-refundable)', value: '$50', amount: 50 },
+      { label: 'Before and After Care together cost $220 a week.', note: true },
+      { label: 'Lunch Care and Lunch Service are alternatives: choose one a week.', note: true },
+    ],
+  },
+  scheduleBuilder: {
+    headline: 'Pick real camps week by week. This card lays out the calendar, adds up tuition and care, and flags anything that clashes.',
+    subhead: 'Nine sessions run June 1 to July 31, 2026; two are four-day weeks. Set your camper’s age first and the list only shows camps they can join.',
+    season: AGE_SEASON,
+    basis: 'age',
+    ageAsOf: AGE_AS_OF,
+    rates: AGE_RATES,
+    lunch: AGE_LUNCH,
+    registrationPer: 'camper',
+    hours: H,
+    fees: [
+      { label: '**Lunch** is one of two options a week: Lunch Care ($25, bring your own) or Lunch Service ($35, a hot meal). Choosing one replaces the other.', note: true },
+      { label: '**Membership fee** of $50 is charged once per camper.', note: true },
+    ],
+    flags: [],
+    sources: [],
+  },
+}
+
+/* The prototype's grade school as a whole SummerProgram, for the harness's
+   ?fixture=pd view (one lunch option, the fullDayOrHalves rule). */
+const gname = (g) => (g === -1 ? 'TK' : g === 0 ? 'K' : String(g))
+export const PD_PROGRAM = {
+  catalog: {
+    headline: 'The design prototype’s camps.',
+    categoryFilters: [{ token: 'All', label: 'All' }],
+    dayFilters: [],
+    gradeFilters: [],
+    camps: CAMPS.map((c) => ({
+      ...c,
+      gradeLabel: c.gradeMin === c.gradeMax ? gname(c.gradeMin) : `${gname(c.gradeMin)}-${gname(c.gradeMax)}`,
+      grades: [],
+      days: [],
+      dayLabel: 'Mon–Fri',
+      price: '$' + c.amount.toLocaleString('en-US'),
+      hours: '',
+    })),
+    flags: [],
+    sources: [],
+  },
+  costPlanner: {
+    headline: 'The prototype’s rates.',
+    maxWeeks: 9,
+    defaultWeeks: 3,
+    tiers: [{ id: 'full', label: 'Full day', panelLabel: 'Full day', price: 540 }],
+    defaultTier: 'full',
+    addons: [
+      { id: 'before', label: 'Before Care', price: 120 },
+      { id: 'after', label: 'After Care', price: 120 },
+      { id: 'lunch', label: 'Lunch 12–1pm (half-day campers)', price: 75 },
+    ],
+    fees: [{ label: 'Registration fee', value: '$50', amount: 50 }],
+  },
+  scheduleBuilder: {
+    headline: 'Pick real camps week by week. This card lays out the calendar, adds up tuition and care, and flags anything that clashes.',
+    subhead: 'The design prototype’s 2026 camps and rates.',
+    season: SEASON,
+    rates: RATES,
+    lunch: LUNCH,
+    hours: HOURS,
+    compactPrefixes: ['IDEAS - ', "CK's "],
+    fees: [],
+    flags: [],
+    sources: [],
+  },
 }

@@ -109,10 +109,18 @@ export type Camp = {
    */
   /** The row's published price in USD — the number behind `price`. */
   amount?: number
-  /** Lowest rising grade; TK = -1, K = 0. */
+  /** Lowest rising grade; TK = -1, K = 0. Required in a grade school (`basis` 'grade'). */
   gradeMin?: number
-  /** Highest rising grade; TK = -1, K = 0. */
+  /** Highest rising grade; TK = -1, K = 0. Required in a grade school (`basis` 'grade'). */
   gradeMax?: number
+  /**
+   * Lowest age, in an age school (`basis` 'age'): the number behind an age label
+   * such as "8-12". A row the school lists by grade ("Rising 12th") has no age
+   * fields; it is shown to every camper and never flagged (plan buildershape).
+   */
+  ageMin?: number
+  /** Highest age, in an age school. See `ageMin`. */
+  ageMax?: number
   /** Every session the row runs in, with its hours there. */
   offerings?: CampOffering[]
   /** A multi-week run: every session it covers, billed once in run[0]. */
@@ -123,6 +131,8 @@ export type Camp = {
   boysOnly?: true
   /** The school requires an audition (production camps). */
   audition?: true
+  /** The camp's own price includes lunch, so no lunch option is charged that week. */
+  lunchIncluded?: true
 }
 
 /** One time block a camp row runs in one session. Hours are 24-hour numbers (8.5 = 8:30). */
@@ -258,13 +268,26 @@ export type BuilderSession = {
   dates: string[]
 }
 
-/** Weekly care rates and the once-a-season fee, in USD. */
+/** Weekly care rates and the once-a-season fee, in USD. Lunch is `ScheduleBuilder.lunch`. */
 export type BuilderRates = {
   beforeCare: number
   afterCare: number
   completeCare: number
-  lunch: number
   registration: number
+}
+
+/** How a school sells lunch (plan buildershape). */
+export type BuilderLunch = {
+  /** 'fullDayOrHalves': included with a camp covering lunch or a morning + an afternoon camp (Providence Day). 'never': always the chosen option's price. */
+  included: 'fullDayOrHalves' | 'never'
+  /** What a parent can choose, at most one a week. Each id is a Cost Planner add-on id. */
+  options: BuilderLunchOption[]
+}
+
+/** One lunch option; its label is the Cost Planner add-on with the same id. */
+export type BuilderLunchOption = {
+  id: string
+  price: number
 }
 
 /** The day's fixed hours, as 24-hour numbers. */
@@ -287,7 +310,14 @@ export type ScheduleBuilder = {
   headline: string
   subhead?: string
   season: { year: number; sessions: BuilderSession[] }
+  /** How campers are matched to camps: rising grade (default) or age. */
+  basis?: 'grade' | 'age'
+  /** The date age is counted on, 'YYYY-MM-DD', as the school publishes it. Age schools only; never invented. */
+  ageAsOf?: string
   rates: BuilderRates
+  lunch: BuilderLunch
+  /** Whether the registration fee is per family (default) or per camper. */
+  registrationPer?: 'family' | 'camper'
   hours: BuilderHours
   /** Stripped from camp names in week blocks and calendar bars, e.g. "IDEAS - ". */
   compactPrefixes?: string[]

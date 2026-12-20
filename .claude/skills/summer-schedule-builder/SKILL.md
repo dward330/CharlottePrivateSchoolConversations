@@ -6,9 +6,9 @@ description: >
   Programs Catalog and Cost Planner, or already has the builder. Reads the school's own LIVE
   summer pages and its camp brochure in Claude in Chrome (the coming summer's, or the newest
   season the school has published if that is no more than two years old), checks that the school's
-  summer fits the builder's shape (week-long sessions, one price per camp row, rising grades,
-  weekly Before/After Care, a lunch rule, one registration fee), scores how much of the full
-  priced catalog it could fill with the builder fields (sessions, hours, grades, price), and
+  summer fits the builder's shape (week-long sessions, one price per camp row, rising grades or
+  ages, weekly Before/After Care, lunch options under a rule, one registration fee), scores how much of the full
+  priced catalog it could fill with the builder fields (sessions, hours, grades or ages, price), and
   says plainly GO / NO-GO. On a GO it writes the transcription record to source-material and
   hands /plan a two-phase brief. Use when the user types /summer-schedule-builder, or asks to
   "add the schedule builder for <school>", "turn on the Summer Schedule Builder for
@@ -40,9 +40,12 @@ the reasoning behind every rule below, and its Phase 2 notes hold the translatio
 |---|---|---|
 | `catalog.camps[]` | **every** priced camp row in the school's current brochure, never a sample (the builder and the Catalog are one list, so they cannot disagree) | `check:consistency` R3 (intro count vs rows) |
 | each row, display fields | `name`, `desc`, `category`, `categoryLabel`, `grades`, `gradeLabel`, `dayLabel`, `price`, `hours`, `weeks` | what a parent matches against the brochure |
-| each row, builder fields | `amount` (USD number behind `price`), `gradeMin`/`gradeMax` (TK = −1, K = 0), `offerings: [{ session, start, end }]` (24-hour numbers, 8.5 = 8:30), and where true `run` (multi-week, billed once in `run[0]`), `girlsOnly`, `boysOnly`, `audition` | `check:summerbuilder`, row by row, against the display fields |
+| each row, builder fields | `amount` (USD number behind `price`), `gradeMin`/`gradeMax` (TK = −1, K = 0) in a grade school **or** `ageMin`/`ageMax` in an age school (none on a row the school lists by grade, whose label starts `Rising `), `offerings: [{ session, start, end }]` (24-hour numbers, 8.5 = 8:30), and where true `run` (multi-week, billed once in `run[0]`), `girlsOnly`, `boysOnly`, `audition`, `lunchIncluded` (the camp's own price includes lunch) | `check:summerbuilder`, row by row, against the display fields (an age label must parse to exactly `ageMin`–`ageMax`) |
 | `scheduleBuilder.season` | `year` and every session's **explicit camp days** (`'YYYY-MM-DD'`), never "N days, Friday off" | `check:summerbuilder` (one Mon–Fri week, ascending, no weekend, in `year`) |
-| `scheduleBuilder.rates` | `beforeCare`, `afterCare`, `completeCare`, `lunch`, `registration` as numbers | `check:summerbuilder`: equal to the Cost Planner's `before`/`after`/`lunch` add-ons, its registration fee, and a `$completeCare` in its fee notes |
+| `scheduleBuilder.basis`, `ageAsOf` | `'grade'` (default) or `'age'`; for an age school, the date age is counted on (`'YYYY-MM-DD'`) **only if the school publishes one**, else absent and the card says it is not stated. An age school also sets the Catalog's `catalog.agesNotGrades: true`, so both cards head the column "Ages" | `check:summerbuilder` (`ageAsOf` a real ISO date, age schools only; `basis: 'age'` exactly when `catalog.agesNotGrades`) |
+| `scheduleBuilder.rates` | `beforeCare`, `afterCare`, `completeCare`, `registration` as numbers | `check:summerbuilder`: equal to the Cost Planner's `before`/`after` add-ons, its registration fee, and a `$completeCare` in its fee notes |
+| `scheduleBuilder.lunch` | `included`: `'fullDayOrHalves'` (free with a full-day camp or a morning + an afternoon camp, Providence Day) or `'never'`; `options: [{ id, price }]`, alternatives (one a week), each `id` a Cost Planner add-on whose label the card shows | `check:summerbuilder`: at least one option, each id an add-on, each price equal to it |
+| `scheduleBuilder.registrationPer` | `'family'` (default) or `'camper'`, which only words the printed registration line | `check:summerbuilder` |
 | `scheduleBuilder.hours` | `careOpen < campStart < lunchStart < lunchEnd < campEnd < careClose` | `check:summerbuilder` |
 | prose | `headline`, `subhead`, `aside`, `fees` (the "How this is priced" notes), `flags`, `sources`, optional `compactPrefixes` (the school's own name prefixes stripped in week blocks, PD: `IDEAS: `, `CK's `) | the plain-language hook; Phase 2 translates them |
 
@@ -129,13 +132,18 @@ From them, establish:
   says so.
 - **The lunch rule, verbatim.** PD's: "Lunch is INCLUDED for campers registered for a full
   day-camp OR 2 half-day camps during the same Session"; only a single half-day camper pays.
+  Also **every lunch option** with its price, and whether they are alternatives (Cannon sells
+  Lunch Care, bring your own, and Lunch Service, a hot meal), and any camp whose own price
+  includes lunch (Charlotte Latin's Camp Victor, 2026).
+- **Ages or grades**: which one the school's camps are listed by, and, for ages, the date age
+  is counted on if the school states one (Charlotte Latin: as of August 1). Never assume one.
 - **Registration**: open date, online close time, payment terms, refund policy.
 - **Every priced camp row**, as in step 3.
 
 ## Step 3 — Transcribe the full priced slate
 
 Transcribe **every** priced row into the record's `## Camp Catalog` table: camp, category as
-the school's own site files it, rising grades, price, sessions, and the block per session
+the school's own site files it, rising grades or ages, price, sessions, and the block per session
 (Morning, Afternoon, Full Day, or the camp's own hours), plus (G)/(B), NEW, audition and any
 multi-week run with its dates. What Providence Day taught:
 
@@ -160,7 +168,16 @@ multi-week run with its dates. What Providence Day taught:
 - **Names can lose punctuation in extraction** ("CAMMP: Mathematics-and Coding Program").
   Use the site's own title and list each one under TO VERIFY.
 - **Grades are rising grades**, written `TK`, `K` or digits with `-`, `–` or `,`. A school
-  that publishes **ages** does not fit (step 4).
+  that publishes **ages** sets `basis: 'age'` and gives each age row `ageMin`/`ageMax`; its
+  label may read `8-12`, `8–12`, `9 - 12y`, `Ages 8–12` or a single age (`12`, `12y`). A row
+  it lists by grade keeps that label (`Rising 12th`), gets no age fields and shows at every
+  age (never converted to an age range the school does not publish). A label with two ranges
+  (`5-8 / 9-12`) is two brochure rows: split it. Record the date age is counted on
+  (`ageAsOf`) only when the school states it. Set `catalog.agesNotGrades: true` too, so the
+  Catalog heads its column "Ages" like the builder (the check fails otherwise).
+- **Lunch:** record every lunch option the school sells (each must be a Cost Planner add-on)
+  and its rule: included with a full day or two halves, or always charged. A camp whose own
+  price includes lunch gets `lunchIncluded`.
 - **Excluded from the builder:** for-credit summer school (PD Academy) and one-evening events
   (Family Night Creatives). They stay out of the session grid, and the record says why.
 - **Cross-check every row against the live session pages.** Each disagreement on session,
@@ -169,16 +186,16 @@ multi-week run with its dates. What Providence Day taught:
 
 ## Step 4 — Does the school fit the builder's shape?
 
-The engine encodes Providence Day's rules. Check each; a **no** is a shape gap.
+The engine encodes weekly care with a combined rate, and reads the camper basis, the lunch rule and options, and the registration basis from data (plan `buildershape`). Check each; a **no** is a shape gap.
 
 | # | The engine assumes | If the school differs |
 |---|---|---|
 | 1 | Sessions are week-long, each inside one Monday–Friday week | Multi-day blocks or day camps sold by the day need a new session model |
 | 2 | Each camp row has one price for one session (a multi-week `run` is billed once) | Per-day prices or sibling/multi-week discounts need engine pricing changes |
-| 3 | Grades are rising grades (TK/K/1–12) | Ages need an age filter and new chrome |
+| 3 | Campers are matched by rising grade (TK/K/1–12) **or by age** (fits, by data, plan `buildershape`: `basis: 'age'`, `ageMin`/`ageMax` per age row, a `Rising …` grade-listed row shown at every age, `ageAsOf` when published) | Any other basis (birth year, school division) needs an engine change |
 | 4 | Care is sold per week: Before, After, and a combined rate cheaper than both | Daily care, no combined rate, or care included in tuition needs new rate fields |
-| 5 | Lunch is an add-on, included for a full-day camp **or** a morning plus an afternoon camp (`lunchIncluded` in `summerSchedule.ts`) | A different rule needs the rule moved into data |
-| 6 | One registration fee per family per season | Per-camper or per-session fees need new pricing |
+| 5 | Lunch is one or more alternative weekly options under one rule (fits, by data, plan `buildershape`: `lunch.included` `'fullDayOrHalves'` or `'never'`, `lunch.options` matched to Cost Planner add-ons, `CampRow.lunchIncluded` for a camp whose price includes it) | Lunch sold by the day, two options bought together, or a third rule needs an engine change |
+| 6 | One registration fee per season, per family or per camper (`registrationPer`; the builder plans one camper, so the sum is the same) | Per-session fees, or a fee that differs by camper, need new pricing |
 | 7 | A single camp-day frame (`hours`: care open, camp start, lunch, camp end, care close) | Different frames per age group need new hours data |
 | 8 | Camps carry structured offerings for every catalog row | A partly priced catalog cannot be a builder (the check fails the build rather than hide camps) |
 
@@ -195,7 +212,8 @@ totals unchanged.
 Print, with counts beside every percentage:
 
 - **Catalog coverage**: priced rows transcribed / brochure rows; rows with sessions, block
-  hours and parseable grades. Every one of the four is needed per row.
+  hours and parseable grades or ages (in an age school a `Rising …` row counts). Every one of
+  the four is needed per row.
 - **Season used**: its year, and whether it is the coming summer or the newest published
   season (with where you looked for the coming one). More than two summers old is a NO-GO.
 - **Season**: sessions with explicit camp days / sessions.
@@ -203,7 +221,8 @@ Print, with counts beside every percentage:
 - **Shape**: each step-4 row, fits or gap.
 - **Disagreements** between live pages and the brochure, each with both values.
 
-**GO** needs: 100% of priced rows with sessions, block hours, grades and price; every
+**GO** needs: 100% of priced rows with sessions, block hours, grades or ages (a `Rising …`
+row counts in an age school) and price; every
 session's camp days; all five rates published, or a published reason a rate does not apply
 that the shape can express; and no shape gap. **GO with engine work** is a GO with step-4
 gaps that the user agrees to build. **NO-GO** is anything thinner: a builder that leaves out
@@ -234,10 +253,13 @@ is **two-phase** (new English prose). Its Phase 1 scope:
    and reviewed by hand. Update `headline`/`subhead`/`intro` (no "sample" wording) and the
    flags. Drop `SUMMER_CATALOG_NOTES['<slug>']` `'sample'` in `src/lib/summerMatrix.ts` if
    present, and confirm its `SUMMER_OVERRIDES` camp names still exist.
-3. **Cost Planner refresh** to the same season: add-ons with ids `before`, `after`, `lunch`;
-   the registration fee as the first non-note fee with an `amount`; a fee note carrying the
-   combined-care figure; tier counts recomputed by script.
-4. **`scheduleBuilder`**: season with every camp day, rates, hours, `compactPrefixes`, aside
+3. **Cost Planner refresh** to the same season: add-ons with ids `before` and `after`, plus
+   one add-on per lunch option (Providence Day's is `lunch`; Cannon's would be `lunchcare` and
+   `lunchservice`); the registration fee as the first non-note fee with an `amount`; a fee note
+   carrying the combined-care figure; tier counts recomputed by script.
+4. **`scheduleBuilder`**: season with every camp day, `basis` (and `ageAsOf` if published;
+   an age school sets `basis: 'age'` here and `catalog.agesNotGrades: true` in the Catalog, together),
+   rates, `lunch` (`included` and `options`), `registrationPer` when per camper, hours, `compactPrefixes`, aside
    (registration open date, online close, payment terms, only as published), three fee notes
    (camp prices; care, including the short-week rule; lunch, the school's own rule), flags
    (a `gap` flag for a discount the school does not publish, and on a past season a `stale`

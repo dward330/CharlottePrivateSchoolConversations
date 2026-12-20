@@ -10,9 +10,17 @@
 // changes the data required: a session's camp days are explicit dates (2027's
 // short weeks are missing a Monday, not always the Friday), and one catalog row
 // is one published price, so there is no per-session price override.
+//
+// Three things that differ by school are data, not code (plan buildershape):
+// how campers are matched to camps (`basis`: rising grade or age), how lunch is
+// sold (`lunch.included` and its `options`), and whether registration is per
+// family or per camper (the card's wording only; one camper is planned either
+// way). Providence Day's rules are one setting of each. A school that differs in
+// some other way still needs an engine change, never bent data.
 
 import type {
   BuilderHours,
+  BuilderLunch,
   BuilderRates,
   CampCatalog,
   CampOffering,
@@ -30,24 +38,40 @@ export type BuilderCamp = {
   categoryLabel: string
   gradeLabel: string
   amount: number
-  gradeMin: number
-  gradeMax: number
+  /** Present on every camp of a grade school. */
+  gradeMin?: number
+  gradeMax?: number
+  /** An age school's age-listed camp. A grade-listed camp there has neither. */
+  ageMin?: number
+  ageMax?: number
   offerings: CampOffering[]
   run?: number[]
   girlsOnly?: boolean
   boysOnly?: boolean
   audition?: boolean
+  /** The camp's own price includes lunch. */
+  lunchIncluded?: boolean
 }
 
 /** A picked camp, stored under its home session (`run[0]` for a multi-week run). */
 export type Pick = { id: number; start: number }
 
-export type CareKey = 'before' | 'after' | 'lunch'
-export type WeekCare = Partial<Record<CareKey, boolean>>
+export type Basis = 'grade' | 'age'
+
+/** The care toggles. Lunch is not one: it is a choice of option (`WeekCare.lunch`). */
+export type CareKey = 'before' | 'after'
+export type WeekCare = {
+  before?: boolean
+  after?: boolean
+  /** The chosen lunch option's id; absent = no lunch bought. */
+  lunch?: string
+}
 
 export type Plan = {
-  /** Rising grade; TK = -1, K = 0; null = any. */
+  /** Rising grade; TK = -1, K = 0; null = any. Read in a grade school. */
   grade: number | null
+  /** Age in years; null or absent = any. Read in an age school. */
+  age?: number | null
   picks: Record<number, Pick[]>
   care: Record<number, WeekCare>
 }
@@ -57,7 +81,10 @@ export type BuilderContext = {
   camps: BuilderCamp[]
   season: ScheduleBuilder['season']
   rates: BuilderRates
+  lunch: BuilderLunch
   hours: BuilderHours
+  /** Absent = 'grade'. */
+  basis?: Basis
 }
 
 /** One camp the camper is in during one session. */
@@ -76,13 +103,14 @@ export type Issue =
   // conflicts — the plan does not work until these are fixed
   | { kind: 'overlap'; a: number; b: number; from: number; to: number }
   | { kind: 'grade'; id: number; min: number; max: number; grade: number }
+  | { kind: 'age'; id: number; min: number; max: number; age: number }
   | { kind: 'beforeGap'; first: number; hours: number }
   | { kind: 'afterGap'; last: number; hours: number }
   // notes — worth knowing, nothing to fix
   | { kind: 'beforeOverlap'; first: number }
   | { kind: 'afterOverlap'; last: number }
   | { kind: 'completeCare'; saving: number }
-  | { kind: 'lunchAlreadyIncluded' }
+  | { kind: 'lunchAlreadyIncluded'; price: number }
   | { kind: 'twoHalfDays' }
   | { kind: 'shortWeek'; offDates: string[]; days: number }
   | { kind: 'audition'; id: number }
@@ -97,7 +125,8 @@ export type Week = {
   offDates: string[]
   entries: Entry[]
   has: boolean
-  care: Record<CareKey, boolean>
+  /** `lunch` is the chosen option's id, or null. */
+  care: { before: boolean; after: boolean; lunch: string | null }
   lunchIncluded: boolean
   tuition: number
   careCost: number
@@ -130,12 +159,15 @@ export type Summary = {
 /**
  * The catalog's rows with their builder fields. A row missing one is left out
  * rather than guessed at; check:summerbuilder fails the build on such a row, so
- * this never drops a camp on a shipped page.
+ * this never drops a camp on a shipped page. A grade school needs grade fields
+ * on every row; an age school needs none (a row without age fields is one the
+ * school lists by grade, shown to every camper).
  */
-export function builderCamps(catalog: CampCatalog): BuilderCamp[] {
+export function builderCamps(catalog: CampCatalog, basis: Basis = 'grade'): BuilderCamp[] {
   const out: BuilderCamp[] = []
   catalog.camps.forEach((c, id) => {
-    if (c.amount == null || c.gradeMin == null || c.gradeMax == null || !c.offerings?.length) return
+    if (c.amount == null || !c.offerings?.length) return
+    if (basis === 'grade' && (c.gradeMin == null || c.gradeMax == null)) return
     out.push({
       id,
       name: c.name,
@@ -144,16 +176,47 @@ export function builderCamps(catalog: CampCatalog): BuilderCamp[] {
       categoryLabel: c.categoryLabel,
       gradeLabel: c.gradeLabel,
       amount: c.amount,
-      gradeMin: c.gradeMin,
-      gradeMax: c.gradeMax,
+      ...(c.gradeMin != null && c.gradeMax != null ? { gradeMin: c.gradeMin, gradeMax: c.gradeMax } : {}),
+      ...(c.ageMin != null && c.ageMax != null ? { ageMin: c.ageMin, ageMax: c.ageMax } : {}),
       offerings: c.offerings,
       ...(c.run ? { run: c.run } : {}),
       ...(c.girlsOnly ? { girlsOnly: true } : {}),
       ...(c.boysOnly ? { boysOnly: true } : {}),
       ...(c.audition ? { audition: true } : {}),
+      ...(c.lunchIncluded ? { lunchIncluded: true } : {}),
     })
   })
   return out
+}
+
+/**
+ * Why a camp does not fit the camper, or null. Grade school: the rising grade
+ * against the camp's grades. Age school: the age against an age-listed camp; a
+ * grade-listed camp there never mismatches (user, 2026-12-20).
+ */
+export function camperMismatch(plan: Plan, ctx: BuilderContext, camp: BuilderCamp): Issue | null {
+  if ((ctx.basis ?? 'grade') === 'age') {
+    const age = plan.age ?? null
+    if (age === null || camp.ageMin == null || camp.ageMax == null) return null
+    if (age >= camp.ageMin && age <= camp.ageMax) return null
+    return { kind: 'age', id: camp.id, min: camp.ageMin, max: camp.ageMax, age }
+  }
+  if (plan.grade === null || camp.gradeMin == null || camp.gradeMax == null) return null
+  if (plan.grade >= camp.gradeMin && plan.grade <= camp.gradeMax) return null
+  return { kind: 'grade', id: camp.id, min: camp.gradeMin, max: camp.gradeMax, grade: plan.grade }
+}
+
+/** The ages an age school's chips offer: every whole age across its age-listed camps. */
+export function ageRange(camps: BuilderCamp[]): number[] {
+  let lo = Infinity
+  let hi = -Infinity
+  for (const c of camps) {
+    if (c.ageMin == null || c.ageMax == null) continue
+    lo = Math.min(lo, c.ageMin)
+    hi = Math.max(hi, c.ageMax)
+  }
+  if (lo > hi) return []
+  return Array.from({ length: hi - lo + 1 }, (_, i) => lo + i)
 }
 
 function campById(ctx: BuilderContext, id: number): BuilderCamp | undefined {
@@ -252,12 +315,11 @@ export function week(plan: Plan, ctx: BuilderContext, session: number): Week {
       }
     }
   }
-  if (plan.grade !== null) {
-    for (const e of es) {
-      if (plan.grade < e.camp.gradeMin || plan.grade > e.camp.gradeMax) {
-        badIds.add(e.id)
-        conflicts.push({ kind: 'grade', id: e.id, min: e.camp.gradeMin, max: e.camp.gradeMax, grade: plan.grade })
-      }
+  for (const e of es) {
+    const miss = camperMismatch(plan, ctx, e.camp)
+    if (miss) {
+      badIds.add(e.id)
+      conflicts.push(miss)
     }
   }
 
@@ -267,10 +329,11 @@ export function week(plan: Plan, ctx: BuilderContext, session: number): Week {
   const coversLunch = es.some((e) => e.start <= hours.lunchStart && e.end >= hours.lunchEnd)
   const am = es.some((e) => e.end <= hours.lunchStart)
   const pm = es.some((e) => e.start >= hours.lunchEnd)
-  const lunchIncluded = has && (coversLunch || (am && pm))
+  const halves = ctx.lunch.included === 'fullDayOrHalves'
+  const lunchIncluded = has && (es.some((e) => e.camp.lunchIncluded) || (halves && (coversLunch || (am && pm))))
   const before = has && !!wc.before
   const after = has && !!wc.after
-  const lunch = has && !!wc.lunch
+  const option = has && wc.lunch != null ? ctx.lunch.options.find((o) => o.id === wc.lunch) : undefined
 
   if (before && first > hours.campStart) conflicts.push({ kind: 'beforeGap', first, hours: first - hours.campStart })
   if (after && last < hours.campEnd) conflicts.push({ kind: 'afterGap', last, hours: hours.campEnd - last })
@@ -285,9 +348,9 @@ export function week(plan: Plan, ctx: BuilderContext, session: number): Week {
   else if (after) careCost = rates.afterCare
 
   let lunchCost = 0
-  if (lunch && lunchIncluded) notes.push({ kind: 'lunchAlreadyIncluded' })
-  else if (lunch) lunchCost = rates.lunch
-  if (!lunch && am && pm && !coversLunch) notes.push({ kind: 'twoHalfDays' })
+  if (option && lunchIncluded) notes.push({ kind: 'lunchAlreadyIncluded', price: option.price })
+  else if (option) lunchCost = option.price
+  if (halves && !option && am && pm && !coversLunch) notes.push({ kind: 'twoHalfDays' })
 
   const off = offDates(ses)
   if (has && off.length) notes.push({ kind: 'shortWeek', offDates: off, days: ses.dates.length })
@@ -307,7 +370,7 @@ export function week(plan: Plan, ctx: BuilderContext, session: number): Week {
     offDates: off,
     entries: es,
     has,
-    care: { before, after, lunch },
+    care: { before, after, lunch: option ? option.id : null },
     lunchIncluded,
     tuition,
     careCost,
@@ -380,29 +443,30 @@ export function clashFor(
 /**
  * The camps a session's picker lists. A camp is listed when it has an offering
  * in that session (a run lists an offering per week it covers). A camp already
- * picked stays listed even outside the camper's grade, so it can be removed.
+ * picked stays listed even outside the camper's grade or age, so it can be
+ * removed. `hiddenByCamper` counts the camps hidden for grade or age.
  */
 export function campsIn(
   plan: Plan,
   ctx: BuilderContext,
   session: number,
   opts: { category?: string; query?: string; norm?: (s: string) => string } = {},
-): { rows: BuilderCamp[]; hiddenByGrade: number } {
+): { rows: BuilderCamp[]; hiddenByCamper: number } {
   const norm = opts.norm ?? ((s: string) => s.toLowerCase())
   const q = norm((opts.query ?? '').trim())
   const picked = new Set(entries(plan, ctx, session).map((e) => e.id))
-  let hiddenByGrade = 0
+  let hiddenByCamper = 0
   const rows = ctx.camps.filter((c) => {
     if (!c.offerings.some((o) => o.session === session)) return false
     if (opts.category && opts.category !== 'All' && c.category !== opts.category) return false
     if (q && !norm(`${c.name} ${c.desc}`).includes(q)) return false
-    if (plan.grade !== null && (plan.grade < c.gradeMin || plan.grade > c.gradeMax) && !picked.has(c.id)) {
-      hiddenByGrade++
+    if (!picked.has(c.id) && camperMismatch(plan, ctx, c)) {
+      hiddenByCamper++
       return false
     }
     return true
   })
-  return { rows, hiddenByGrade }
+  return { rows, hiddenByCamper }
 }
 
 /** A camp name without the school's own prefixes or a trailing (G)/(B). */
@@ -447,11 +511,28 @@ export function toggleCareAll(plan: Plan, ctx: BuilderContext, key: CareKey): Pl
   return { ...plan, care }
 }
 
+/** Choose a lunch option for one week, or none (null). Options are alternatives. */
+export function setLunch(plan: Plan, session: number, id: string | null): Plan {
+  const { lunch: _drop, ...rest } = plan.care[session] ?? {}
+  const wc: WeekCare = id === null ? rest : { ...rest, lunch: id }
+  return { ...plan, care: { ...plan.care, [session]: wc } }
+}
+
+/** Set one lunch option on every week with a camp, or clear it when all already have it. */
+export function setLunchAll(plan: Plan, ctx: BuilderContext, id: string): Plan {
+  const booked = ctx.season.sessions.map((s) => s.n).filter((n) => entries(plan, ctx, n).length > 0)
+  if (!booked.length) return plan
+  const allOn = booked.every((n) => plan.care[n]?.lunch === id)
+  let next = plan
+  for (const n of booked) next = setLunch(next, n, allOn ? null : id)
+  return next
+}
+
 export function clearPlan(plan: Plan): Plan {
   return { ...plan, picks: {}, care: {} }
 }
 
 /** A plan with no picks and no care: how the card opens. */
-export function emptyPlan(grade: number | null = null): Plan {
-  return { grade, picks: {}, care: {} }
+export function emptyPlan(grade: number | null = null, age: number | null = null): Plan {
+  return { grade, age, picks: {}, care: {} }
 }

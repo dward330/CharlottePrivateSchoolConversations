@@ -8,8 +8,13 @@
 
 import { test } from 'node:test'
 import assert from 'node:assert/strict'
+import { spawnSync } from 'node:child_process'
+import { mkdtempSync, readFileSync, writeFileSync, rmSync } from 'node:fs'
+import { tmpdir } from 'node:os'
+import { join } from 'node:path'
 import {
   addPick,
+  ageRange,
   builderCamps,
   campsIn,
   clashFor,
@@ -18,14 +23,30 @@ import {
   emptyPlan,
   offDates,
   removePick,
+  setLunch,
+  setLunchAll,
   summary,
   toggleCare,
   toggleCareAll,
   week,
 } from '../src/lib/summerSchedule.ts'
-import { CATALOG, SEASON, RATES, HOURS, examplePlan } from './fixtures/summer_schedule_fixture.mjs'
+import {
+  CATALOG,
+  SEASON,
+  RATES,
+  LUNCH,
+  HOURS,
+  examplePlan,
+  AGE_CATALOG,
+  AGE_SEASON,
+  AGE_LUNCH,
+  AGE_RATES,
+  AGE_AS_OF,
+  AGE_PROGRAM,
+} from './fixtures/summer_schedule_fixture.mjs'
+import { providenceDay } from '../src/data/summer/providence-day.ts'
 
-const ctx = { camps: builderCamps(CATALOG), season: SEASON, rates: RATES, hours: HOURS }
+const ctx = { camps: builderCamps(CATALOG), season: SEASON, rates: RATES, lunch: LUNCH, hours: HOURS }
 const kinds = (issues) => issues.map((i) => i.kind)
 const plan = (picks, care = {}, grade = null) => ({ grade, picks, care })
 
@@ -88,23 +109,23 @@ test('6. Complete Care: both on costs the bundled rate and notes the $20 saving'
 })
 
 test('7. lunch: charged for one half-day camp; included for AM + PM or a full day; free in an empty week', () => {
-  const half = week(plan({ 2: [{ id: 1, start: 9 }] }, { 2: { lunch: true } }), ctx, 2)
+  const half = week(plan({ 2: [{ id: 1, start: 9 }] }, { 2: { lunch: 'lunch' } }), ctx, 2)
   assert.equal(half.lunchCost, 75)
   assert.equal(half.lunchIncluded, false)
 
-  const two = week(plan({ 2: [{ id: 1, start: 9 }, { id: 2, start: 13 }] }, { 2: { lunch: true } }), ctx, 2)
+  const two = week(plan({ 2: [{ id: 1, start: 9 }, { id: 2, start: 13 }] }, { 2: { lunch: 'lunch' } }), ctx, 2)
   assert.equal(two.lunchCost, 0)
   assert.equal(two.lunchIncluded, true)
   assert.ok(kinds(two.notes).includes('lunchAlreadyIncluded'))
 
-  const full = week(plan({ 1: [{ id: 0, start: 9 }] }, { 1: { lunch: true } }), ctx, 1)
+  const full = week(plan({ 1: [{ id: 0, start: 9 }] }, { 1: { lunch: 'lunch' } }), ctx, 1)
   assert.equal(full.lunchCost, 0)
   assert.equal(full.lunchIncluded, true)
 
-  const none = week(plan({}, { 5: { before: true, after: true, lunch: true } }), ctx, 5)
+  const none = week(plan({}, { 5: { before: true, after: true, lunch: 'lunch' } }), ctx, 5)
   assert.equal(none.total, 0)
   assert.equal(none.has, false)
-  assert.equal(summary(plan({}, { 5: { lunch: true } }), ctx).total, 0)
+  assert.equal(summary(plan({}, { 5: { lunch: 'lunch' } }), ctx).total, 0)
 
   const twoNoLunch = week(plan({ 2: [{ id: 1, start: 9 }, { id: 2, start: 13 }] }), ctx, 2)
   assert.ok(kinds(twoNoLunch.notes).includes('twoHalfDays'))
@@ -188,8 +209,8 @@ test('14. bulk care: on for every booked week, off again when all are on, never 
 
 test('the picker list: grade hides out-of-range camps but keeps a picked one; clear and compact names', () => {
   // Rising grade 2 in S4: Wizarding Minecraft (3–5) and Stones, Bones (4–8) are out of range.
-  const { rows, hiddenByGrade } = campsIn(plan({}, {}, 2), ctx, 4)
-  assert.equal(hiddenByGrade, 2)
+  const { rows, hiddenByCamper } = campsIn(plan({}, {}, 2), ctx, 4)
+  assert.equal(hiddenByCamper, 2)
   assert.ok(!rows.some((c) => c.id === 8 || c.id === 14))
   assert.ok(rows.some((c) => c.id === 11)) // a run lists in every week it covers
   // Rising grade 5: Rockets (2–3) is hidden, unless it is already picked.
@@ -201,3 +222,173 @@ test('the picker list: grade hides out-of-range camps but keeps a picked one; cl
   assert.equal(compactName('IDEAS - Rockets and Design', ['IDEAS - ', "CK's "]), 'Rockets and Design')
   assert.equal(compactName('All Star Baseball Academy (B)'), 'All Star Baseball Academy')
 })
+
+/* ---------------------------------------------------------------------------
+   Ages and lunch options (plan buildershape). The age school is the invented
+   one in the fixture: ages 4–17, two camps listed by grade ("Rising K",
+   "Rising 12th"), Swim and Splash (5) with lunch in its price, and two
+   alternative lunch options under the 'never' rule.
+   ------------------------------------------------------------------------- */
+
+const actx = { camps: builderCamps(AGE_CATALOG, 'age'), season: AGE_SEASON, rates: AGE_RATES, lunch: AGE_LUNCH, hours: HOURS, basis: 'age' }
+const aplan = (picks, care = {}, age = null) => ({ grade: null, age, picks, care })
+
+test('ages a. the age filter hides out-of-range camps but keeps a picked one; chips span the rows', () => {
+  assert.equal(actx.camps.length, 10) // an age school needs no grade fields on any row
+  assert.deepEqual(ageRange(actx.camps), [4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17])
+  // Age 7 in S2: Robotics (9–12), Mini Chefs (4–6) and Teen Leadership (13–17) are out of range.
+  const { rows, hiddenByCamper } = campsIn(aplan({}, {}, 7), actx, 2)
+  assert.equal(hiddenByCamper, 3)
+  assert.deepEqual(rows.map((c) => c.id).sort(), [0, 1, 3, 4])
+  const picked = campsIn(aplan({ 2: [{ id: 2, start: 9 }] }, {}, 7), actx, 2)
+  assert.ok(picked.rows.some((c) => c.id === 2))
+  assert.equal(picked.hiddenByCamper, 2)
+  assert.equal(campsIn(aplan({}), actx, 2).hiddenByCamper, 0) // no age chosen
+})
+
+test('ages b. an age clash is a conflict naming the camp’s ages and the camper’s age', () => {
+  const w = week(aplan({ 2: [{ id: 2, start: 9 }] }, {}, 7), actx, 2)
+  assert.deepEqual(w.conflicts, [{ kind: 'age', id: 2, min: 9, max: 12, age: 7 }])
+  assert.ok(w.badIds.has(2))
+  assert.deepEqual(week(aplan({ 2: [{ id: 2, start: 9 }] }, {}, 10), actx, 2).conflicts, [])
+  // An age school never reads the grade, even if one is set.
+  assert.deepEqual(week({ grade: 12, age: null, picks: { 2: [{ id: 2, start: 9 }] }, care: {} }, actx, 2).conflicts, [])
+})
+
+test('ages c. a camp listed by grade is never hidden or flagged, at any age', () => {
+  for (let age = 4; age <= 17; age++) {
+    const ids = campsIn(aplan({}, {}, age), actx, 2).rows.map((c) => c.id)
+    assert.ok(ids.includes(3) && ids.includes(4), `age ${age}`)
+    assert.deepEqual(week(aplan({ 2: [{ id: 3, start: 9 }] }, {}, age), actx, 2).conflicts, [], `age ${age}`)
+  }
+})
+
+test('ages d. the never rule charges the chosen option on a full day and on a morning + an afternoon', () => {
+  const full = week(aplan({ 2: [{ id: 0, start: 9 }] }, { 2: { lunch: 'lunchcare' } }), actx, 2)
+  assert.equal(full.lunchIncluded, false)
+  assert.equal(full.lunchCost, 25)
+  assert.equal(full.total, 450)
+  assert.equal(full.care.lunch, 'lunchcare')
+  const halves = week(aplan({ 2: [{ id: 2, start: 9 }, { id: 1, start: 13 }] }, { 2: { lunch: 'lunchservice' } }), actx, 2)
+  assert.equal(halves.lunchCost, 35)
+  assert.equal(halves.total, 300 + 280 + 35)
+  assert.equal(week(aplan({ 2: [{ id: 0, start: 9 }] }, { 2: { lunch: 'nosuch' } }), actx, 2).lunchCost, 0)
+})
+
+test('ages e. choosing the second option replaces the first: one charge of $35, not $60', () => {
+  let p = setLunch(aplan({ 2: [{ id: 0, start: 9 }] }), 2, 'lunchcare')
+  p = setLunch(p, 2, 'lunchservice')
+  assert.deepEqual(p.care[2], { lunch: 'lunchservice' })
+  assert.equal(week(p, actx, 2).lunchCost, 35)
+  assert.equal(summary(p, actx).lunch, 35)
+  const off = setLunch(setLunch(aplan({}, { 2: { before: true } }), 2, 'lunchcare'), 2, null)
+  assert.deepEqual(off.care[2], { before: true })
+})
+
+test('ages f. setLunchAll sets one option on every booked week, then clears it; never an empty week', () => {
+  const base = aplan({ 2: [{ id: 0, start: 9 }], 3: [{ id: 0, start: 9 }] }, { 3: { lunch: 'lunchservice' } })
+  const on = setLunchAll(base, actx, 'lunchcare')
+  assert.equal(on.care[2].lunch, 'lunchcare')
+  assert.equal(on.care[3].lunch, 'lunchcare') // replaces the other option
+  assert.equal(on.care[4], undefined)
+  const off = setLunchAll(on, actx, 'lunchcare')
+  assert.equal(off.care[2].lunch, undefined)
+  assert.equal(off.care[3].lunch, undefined)
+  assert.equal(setLunchAll(aplan({}), actx, 'lunchcare').care[1], undefined)
+})
+
+test('ages g. a camp whose price includes lunch makes lunch included under both rules; the note carries the price', () => {
+  const w = week(aplan({ 5: [{ id: 5, start: 9 }] }, { 5: { lunch: 'lunchservice' } }), actx, 5)
+  assert.equal(w.lunchIncluded, true)
+  assert.equal(w.lunchCost, 0)
+  assert.deepEqual(w.notes.filter((n) => n.kind === 'lunchAlreadyIncluded'), [{ kind: 'lunchAlreadyIncluded', price: 35 }])
+  // The same camp under the fullDayOrHalves rule, in a half-day slot that would otherwise pay.
+  const halfCamps = builderCamps({ camps: [{ ...AGE_CATALOG.camps[5], offerings: [{ session: 5, start: 9, end: 12 }], gradeMin: 1, gradeMax: 4 }] })
+  const hctx = { camps: halfCamps, season: AGE_SEASON, rates: AGE_RATES, lunch: LUNCH, hours: HOURS }
+  const h = week({ grade: null, picks: { 5: [{ id: 0, start: 9 }] }, care: { 5: { lunch: 'lunch' } } }, hctx, 5)
+  assert.equal(h.lunchIncluded, true)
+  assert.equal(h.lunchCost, 0)
+  assert.deepEqual(h.notes.filter((n) => n.kind === 'lunchAlreadyIncluded'), [{ kind: 'lunchAlreadyIncluded', price: 75 }])
+})
+
+test('ages h. the two-half-days note appears only under fullDayOrHalves', () => {
+  const halves = { 2: [{ id: 2, start: 9 }, { id: 1, start: 13 }] }
+  assert.ok(!kinds(week(aplan(halves), actx, 2).notes).includes('twoHalfDays'))
+  assert.ok(kinds(week(aplan(halves), { ...actx, lunch: { ...AGE_LUNCH, included: 'fullDayOrHalves' } }, 2).notes).includes('twoHalfDays'))
+  assert.equal(AGE_AS_OF, '2026-08-01')
+})
+
+test('ages i. Providence Day: every baseline plan gives byte-identical totals under the new engine', () => {
+  const base = JSON.parse(readFileSync(new URL('./fixtures/pd_builder_baseline.json', import.meta.url), 'utf8'))
+  const sb = providenceDay.scheduleBuilder
+  const pctx = { camps: builderCamps(providenceDay.catalog), season: sb.season, rates: sb.rates, lunch: sb.lunch, hours: sb.hours, basis: sb.basis }
+  const names = Object.keys(base.plans)
+  assert.equal(names.length, 12)
+  for (const name of names) {
+    const { plan: p, totals } = base.plans[name]
+    // The baseline stores the one lunch option as 'on'; that option's id is 'lunch'.
+    const care = Object.fromEntries(Object.entries(p.care).map(([k, v]) => [k, { ...v, ...(v.lunch === 'on' ? { lunch: 'lunch' } : {}) }]))
+    const s = summary({ ...p, care }, pctx)
+    const got = {
+      tuition: s.tuition, care: s.care, lunch: s.lunch, registration: s.registration, total: s.total,
+      days: s.days, nWeeks: s.nWeeks, nCamps: s.nCamps, conflicts: s.conflicts, notes: s.notes, perDay: s.perDay,
+      weeks: s.weeks.filter((w) => w.has).map((w) => ({
+        session: w.session, tuition: w.tuition, careCost: w.careCost, lunchCost: w.lunchCost, total: w.total,
+        lunchIncluded: w.lunchIncluded, conflicts: w.conflicts.map((i) => i.kind), notes: w.notes.map((i) => i.kind),
+      })),
+    }
+    assert.equal(JSON.stringify(got), JSON.stringify(totals), name)
+  }
+})
+
+/* ---- check:summerbuilder on fixture modules (never live data) ---- */
+
+const CHECK = new URL('./check_summer_builder.mjs', import.meta.url).pathname
+const FIXTURE = new URL('./fixtures/summer_schedule_fixture.mjs', import.meta.url).pathname
+const runCheck = (dir) => spawnSync(process.execPath, [CHECK, '--dir', dir], { encoding: 'utf8' })
+
+/** A temp folder holding one module: the age program, cloned, then changed by `mutate` (JS source). */
+function corrupted(mutate) {
+  const dir = mkdtempSync(join(tmpdir(), 'sbcheck-'))
+  writeFileSync(
+    join(dir, 'bad.ts'),
+    `import { AGE_PROGRAM } from ${JSON.stringify(FIXTURE)}\nconst p = structuredClone(AGE_PROGRAM)\n${mutate}\nexport const bad = p\n`,
+  )
+  return dir
+}
+
+test('check a. the clean age fixture module passes', () => {
+  const r = runCheck(new URL('./fixtures/summer_builder_check', import.meta.url).pathname)
+  assert.equal(r.status, 0, r.stdout + r.stderr)
+  assert.match(r.stdout, /1 school\(s\) with a Schedule Builder, 10 camp rows, all consistent/)
+  assert.equal(AGE_PROGRAM.scheduleBuilder.basis, 'age')
+})
+
+test('check b. every age label form passes when it agrees with ageMin/ageMax', () => {
+  for (const [label, min, max] of [['8-12', 8, 12], ['8–12', 8, 12], ['9 - 12y', 9, 12], ['Ages 8–12', 8, 12], ['12', 12, 12], ['12y', 12, 12]]) {
+    const dir = corrupted(`Object.assign(p.catalog.camps[2], { gradeLabel: ${JSON.stringify(label)}, ageMin: ${min}, ageMax: ${max} })`)
+    const r = runCheck(dir)
+    rmSync(dir, { recursive: true })
+    assert.equal(r.status, 0, `${label}: ${r.stdout}`)
+  }
+})
+
+for (const [name, mutate, message] of [
+  ['an age label disagreeing with ageMin/ageMax', 'p.catalog.camps[2].ageMax = 13', /age label "9-12" is 9–12, but ageMin\/ageMax are 9–13/],
+  ['a two-range label', "p.catalog.camps[2].gradeLabel = '5-8 / 9-12'", /holds two ranges; split it into one row per brochure row/],
+  ['a row without ages whose label is not "Rising …"', "p.catalog.camps[3].gradeLabel = 'K'", /no ageMin\/ageMax, so its label must be a grade the school lists/],
+  ['ageAsOf on a grade school', "p.scheduleBuilder.basis = 'grade'; delete p.catalog.agesNotGrades; for (const c of p.catalog.camps) { c.gradeMin = 1; c.gradeMax = 1; c.gradeLabel = '1' }", /ageAsOf is set, but basis is 'grade'/],
+  ['a lunch option id missing from the Cost Planner', "p.scheduleBuilder.lunch.options[1].id = 'hotlunch'", /lunch option "hotlunch" is no Cost Planner add-on id/],
+  ['a lunch option price differing from its add-on', 'p.scheduleBuilder.lunch.options[0].price = 30', /lunch option "lunchcare" is 30, but the Cost Planner's "lunchcare" add-on is 25/],
+  ['an ageAsOf that is no real date', "p.scheduleBuilder.ageAsOf = '2026-02-30'", /ageAsOf "2026-02-30" is not a real YYYY-MM-DD date/],
+  ['an age builder whose Catalog heads its column Grades', 'delete p.catalog.agesNotGrades', /scheduleBuilder.basis is 'age', but catalog.agesNotGrades is false/],
+]) {
+  test(`check fails: ${name}`, () => {
+    const dir = corrupted(mutate)
+    const r = runCheck(dir)
+    rmSync(dir, { recursive: true })
+    assert.equal(r.status, 1, r.stdout)
+    assert.match(r.stdout, message)
+    assert.match(r.stdout, /check:summerbuilder — 1 failure\(s\)/)
+  })
+}
