@@ -589,6 +589,7 @@ function SessionPicker({
   const norm = (s: string) => stripBidiMarks(s).toLowerCase()
   const { rows, hiddenByCamper } = campsIn(st.plan, ctx, w, { category: st.category, query: st.query, norm })
   const byAge = ctx.basis === 'age'
+  const gradesCol = t(byAge ? 'tables.ages' : 'tables.grades')
   const age = st.plan.age ?? null
   const here = new Map<number, Entry>(sum.weeks.find((k) => k.session === w)?.entries.map((e) => [e.id, e]) ?? [])
   const q = st.query.trim()
@@ -652,17 +653,22 @@ function SessionPicker({
         <div className="su-sb-none text-muted">{t(byAge ? `${B}noMatchAge` : `${B}noMatch`)}</div>
       ) : (
         <div className="as-scroll su-sb-scroll">
-          <table className="as-table as-catalog su-catalog">
-            <thead>
-              <tr>
-                <th scope="col" className="as-th">{t('summerPrograms.colCamp')}</th>
-                <th scope="col" className="as-th">{t('summerPrograms.colWhen')}</th>
-                <th scope="col" className="as-th">{t(byAge ? 'tables.ages' : 'tables.grades')}</th>
-                <th scope="col" className="as-th as-th-fee">{t('summerPrograms.colPrice')}</th>
-                <th scope="col" className="as-th as-th-fee"><span className="sr-only">{t(`${B}colAction`)}</span></th>
+          {/* Below 720px this table stacks into one block per camp (CSS only, plan
+              pickermobile): the camp, then a line with its price, days and hours,
+              and grades or ages, then Add / Remove. The roles keep it a table for a
+              screen reader once its parts are no longer laid out as one, and the
+              grades cell's data-label prints its column name in the block. */}
+          <table className="as-table as-catalog su-catalog" role="table">
+            <thead role="rowgroup">
+              <tr role="row">
+                <th role="columnheader" scope="col" className="as-th">{t('summerPrograms.colCamp')}</th>
+                <th role="columnheader" scope="col" className="as-th">{t('summerPrograms.colWhen')}</th>
+                <th role="columnheader" scope="col" className="as-th">{gradesCol}</th>
+                <th role="columnheader" scope="col" className="as-th as-th-fee">{t('summerPrograms.colPrice')}</th>
+                <th role="columnheader" scope="col" className="as-th as-th-fee"><span className="sr-only">{t(`${B}colAction`)}</span></th>
               </tr>
             </thead>
-            <tbody>
+            <tbody role="rowgroup">
               {rows.map((c) => {
                 const mine = here.get(c.id)
                 const offs = c.offerings.filter((o) => o.session === w)
@@ -711,8 +717,8 @@ function SessionPicker({
                   ? t(`${B}alsoTip`, { count: other.length, sessions: listJoin(i18n.language, other.map(String)) })
                   : ''
                 return (
-                  <tr key={c.id} className={mine ? 'is-selected' : undefined}>
-                    <td className="as-td">
+                  <tr key={c.id} role="row" className={mine ? 'is-selected' : undefined}>
+                    <td role="cell" className="as-td su-sb-camp">
                       <strong className="as-class-name">{highlight(c.name, q)}</strong>
                       {other.length > 0 && (
                         <TopLayerTip
@@ -729,14 +735,14 @@ function SessionPicker({
                       <br />
                       <span className="text-muted as-class-desc">{highlight(localizeMoneyText(c.desc), q)}</span>
                     </td>
-                    <td className="as-td su-sb-when">
+                    <td role="cell" className="as-td su-sb-when">
                       <span>{when(c)}</span>
                       <br />
                       <span className="text-muted">{offs.map((o) => hourRange(o.start, o.end)).join(' · ')}</span>
                     </td>
-                    <td className="as-td">{c.gradeLabel}</td>
-                    <td className="as-td as-td-fee">{money(c.amount)}</td>
-                    <td className="as-td su-sb-act">{action}</td>
+                    <td role="cell" className="as-td su-sb-grades" data-label={gradesCol}>{c.gradeLabel}</td>
+                    <td role="cell" className="as-td as-td-fee">{money(c.amount)}</td>
+                    <td role="cell" className="as-td su-sb-act">{action}</td>
                   </tr>
                 )
               })}

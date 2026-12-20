@@ -29,7 +29,13 @@
 //     N, the legend shows exactly when a badge does, focusing a badge opens a tip
 //     whose text is its aria-label and names the engine's sessions, a tap opens the
 //     tip and it is still open 500 ms later while a tap elsewhere closes it, and an
-//     added camp's By week block carries the same category tag as its picker row.
+//     added camp's By week block carries the same category tag as its picker row;
+//   - phone view (plan pickermobile): at 390px and 320px (touch) the picker has no
+//     sideways scroll, every button and price lies inside its box, and the page is
+//     no wider than the screen; at 390px the clipped <thead> is still rendered
+//     (never display: none), above 0 and at most 1px tall, and the grades or ages
+//     cell prints the locale's column name before its value; at 1280px the first
+//     picker row is still a table row.
 //
 // `--fixture` (plan buildershape) drives the DEV-ONLY harness instead, on the
 // invented age school with two lunch options, so it needs `npm run dev`
@@ -41,6 +47,9 @@
 // the week total equals the engine's; that the summary total equals summary();
 // and that the printed plan (camper age, per-camper registration) is one Letter
 // page in light and dark.
+// It also loads the harness's picked state (`&demo=1`, with added and clash rows)
+// at 320px and asserts the picker has no sideways scroll and every button and
+// price lies inside its box (plan pickermobile).
 
 import { chromium } from 'playwright'
 import { mkdirSync, readFileSync, writeFileSync } from 'node:fs'
@@ -159,6 +168,32 @@ async function press(page, key) {
   await page.waitForTimeout(150)
 }
 
+/* ---- the phone view (plan pickermobile): below 720px the picker is row blocks ---- */
+const colName = (c, byAge) => (byAge ? c.tables?.ages ?? EN.tables.ages : c.tables?.grades ?? EN.tables.grades)
+/** No sideways scroll in any picker box or the page, and every button and price inside its box. */
+async function phoneFits(page, lang, w) {
+  const r = await page.evaluate((card) => {
+    const boxes = [...document.querySelectorAll(`${card} .su-sb-scroll`)]
+    const out = []
+    for (const box of boxes) {
+      const b = box.getBoundingClientRect()
+      for (const el of box.querySelectorAll('.su-sb-btn, .as-td-fee')) {
+        const e = el.getBoundingClientRect()
+        if (e.left < b.left - 1 || e.right > b.right + 1) out.push(el.textContent.trim())
+      }
+    }
+    return {
+      n: boxes.length,
+      scroll: boxes.map((x) => [x.scrollWidth, x.clientWidth]),
+      outside: out,
+      page: [document.documentElement.scrollWidth, window.innerWidth],
+    }
+  }, CARD)
+  check(lang, r.n > 0 && r.scroll.every(([sw, cw]) => sw <= cw + 1), `${w}px: the picker has no sideways scroll (${r.scroll.map((x) => x.join('/')).join(', ') || 'no picker'})`)
+  check(lang, r.outside.length === 0, `${w}px: every button and price lies inside the picker${r.outside.length ? ` (outside: ${r.outside.slice(0, 5).join('; ')})` : ''}`)
+  check(lang, r.page[0] <= r.page[1], `${w}px: the page is no wider than the screen (${r.page.join('/')})`)
+}
+
 /* ---- --fixture: the dev harness's invented age school ---- */
 if (FIXTURE) {
   const asb = AGE_PROGRAM.scheduleBuilder
@@ -183,6 +218,16 @@ if (FIXTURE) {
   for (const lang of LANGS) {
     const c = cat(lang)
     console.log(`\n── ${lang} (fixture)`)
+    const phone = await browser.newContext({ viewport: { width: 320, height: 800 }, hasTouch: true, isMobile: true })
+    const pp = await phone.newPage()
+    await pp.goto(`${BASE}/__dev/summer-builder/?fixture=age&demo=1${lang === 'en' ? '' : `&lang=${lang}`}`, { waitUntil: 'domcontentloaded' })
+    await pp.waitForSelector(`${CARD}[open] .su-sb-scroll`, { timeout: 30_000 })
+    await settle(pp, 800)
+    const states = await pp.evaluate((card) => ({ sel: document.querySelectorAll(`${card} .su-catalog tr.is-selected`).length, clash: document.querySelectorAll(`${card} .su-catalog .su-sb-clash`).length }), CARD)
+    check(lang, states.sel > 0 && states.clash > 0, `the picked state shows added (${states.sel}) and clash (${states.clash}) rows`)
+    await phoneFits(pp, lang, 320)
+    await pp.screenshot({ path: join(SHOTS, `${lang}-fixture-phone-320.png`), fullPage: false })
+    await phone.close()
     const context = await browser.newContext({ viewport: { width: 1280, height: 1000 } })
     const page = await open(context, lang)
     const chips = await page.locator(`${CARD} .su-sb-camper [data-fk^="a"]`).count()
@@ -320,6 +365,27 @@ for (const lang of LANGS) {
     check(lang, reopened && !(await isOpen()), 'a second tap on the badge closes it')
     await tp.screenshot({ path: join(SHOTS, `${lang}-also-phone.png`), fullPage: false })
     await touch.close()
+  }
+
+  /* phone view (plan pickermobile) */
+  check(lang, await page.locator(`${CARD} .su-catalog tbody tr`).first().evaluate((tr) => getComputedStyle(tr).display) === 'table-row', '1280px: the picker is still a table (its first row is a table row)')
+  {
+    const phone = await browser.newContext({ viewport: { width: 390, height: 844 }, hasTouch: true, isMobile: true })
+    const pp = await openCard(phone, lang)
+    await pp.locator(`${CARD} .su-sb-scroll`).scrollIntoViewIfNeeded()
+    await phoneFits(pp, lang, 390)
+    const head = await pp.evaluate((card) => { const h = document.querySelector(`${card} .su-catalog thead`); return h ? { h: h.getBoundingClientRect().height, d: getComputedStyle(h).display } : null }, CARD)
+    // Clipped, never display: none, which would also measure 0px tall and hide the headers from a screen reader.
+    check(lang, head !== null && head.d !== 'none' && head.h > 0 && head.h <= 1, `390px: the column headers are still rendered, clipped to ${head?.h}px (display ${head?.d})`)
+    const label = await pp.locator(`${CARD} .su-sb-grades`).first().evaluate((el) => getComputedStyle(el, '::before').content)
+    const wantLabel = colName(c, BASIS === 'age')
+    check(lang, label === JSON.stringify(wantLabel), `390px: the ${BASIS === 'age' ? 'ages' : 'grades'} cell is labelled ${label} (want "${wantLabel}")`)
+    await pp.screenshot({ path: join(SHOTS, `${lang}-picker-390.png`), fullPage: false })
+    await pp.setViewportSize({ width: 320, height: 800 })
+    await pp.waitForTimeout(300)
+    await phoneFits(pp, lang, 320)
+    await pp.screenshot({ path: join(SHOTS, `${lang}-picker-320.png`), fullPage: false })
+    await phone.close()
   }
 
   /* grade or age chip keeps focus */
