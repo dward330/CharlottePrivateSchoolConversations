@@ -2,6 +2,9 @@
 // the school detail page (see data/summerPrograms.ts for the data and the card
 // contract).
 //
+// The third card, The Summer Schedule Builder, lives in SummerScheduleBuilder.tsx
+// and reuses Lead, RichText, Flags and highlight from here.
+//
 // Recreates the design's Summer Programs section using the app's own tokens
 // (src/index.css). Each exported *Body component is the inside of one card;
 // SchoolDetail owns the <details> shell, so these render only content.
@@ -33,6 +36,7 @@ import { useTranslation } from 'react-i18next'
 import { SourceRow } from './SourceRow.tsx'
 import { PhotoViewer, PhotoZoomButton } from './PhotoViewer.tsx'
 import { usePhotoViewer } from './usePhotoViewer.ts'
+import { ScheduleBuilderBody } from './SummerScheduleBuilder.tsx'
 import type { TFunction } from 'i18next'
 import type {
   Camp,
@@ -92,7 +96,7 @@ const FLAG_LABEL_KEY: Record<SuFlagKind, string> = {
  * "this school does not publish its camp rates" is decision-relevant on its own,
  * and summer pricing is published far less consistently than tuition.
  */
-function Flags({ flags }: { flags: SuFlag[] }) {
+export function Flags({ flags }: { flags: SuFlag[] }) {
   const { t } = useTranslation()
   const shown = visibleFlags('summer-programs', flags)
   if (shown.length === 0) return null
@@ -112,7 +116,7 @@ function Flags({ flags }: { flags: SuFlag[] }) {
   )
 }
 
-function Lead({ headline, subhead }: { headline: string; subhead?: string }) {
+export function Lead({ headline, subhead }: { headline: string; subhead?: string }) {
   return (
     <p className="as-lead">
       <strong>{localizeMoneyText(headline)}</strong>
@@ -130,7 +134,7 @@ function Lead({ headline, subhead }: { headline: string; subhead?: string }) {
  * already localize. Without localizeMoneyText on both segments the same figure
  * renders two ways on one page.
  */
-function RichText({ text }: { text: string }) {
+export function RichText({ text }: { text: string }) {
   const parts = text.split(/\*\*(.+?)\*\*/gs)
   return (
     <>
@@ -150,7 +154,7 @@ function RichText({ text }: { text: string }) {
  * the list, so a parent searching "robot" can see *why* a row matched when the
  * hit is in the description rather than the camp name. Returns nodes, not HTML.
  */
-function highlight(text: string, q: string): React.ReactNode {
+export function highlight(text: string, q: string): React.ReactNode {
   if (!q) return text
   const parts: React.ReactNode[] = []
   let i = 0
@@ -665,14 +669,21 @@ export function CostPlannerBody({ data }: { data: CostPlanner }) {
 export function SummerProgramsCardBody({
   program,
   cardKey,
+  slug,
+  schoolName,
 }: {
   program: SummerProgram
   cardKey: SummerCardKey
+  /** For the Schedule Builder's printed sheet (its title and footer link). */
+  slug?: string
+  schoolName?: string
 }) {
   switch (cardKey) {
     case 'catalog':
       return <CampCatalogBody data={program.catalog!} />
     case 'costPlanner':
       return <CostPlannerBody data={program.costPlanner!} />
+    case 'scheduleBuilder':
+      return <ScheduleBuilderBody program={program} slug={slug} schoolName={schoolName} />
   }
 }

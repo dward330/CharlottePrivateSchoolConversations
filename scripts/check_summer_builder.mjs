@@ -1,0 +1,172 @@
+#!/usr/bin/env node
+// check:summerbuilder — the Summer Schedule Builder's data gate (plan schedulebuilder).
+//
+// The builder prices and schedules from structured camp fields (amount, gradeMin/
+// gradeMax, offerings, run, girlsOnly/boysOnly) that restate the catalog's display
+// fields (price, gradeLabel, hours, weeks, the name's (G)/(B)). The display fields
+// are what a parent matches against the school's brochure; the structured ones are
+// what the card adds up. This holds the two in step, row by row, for every school
+// whose module has a `scheduleBuilder`, and holds the builder's rates to the Cost
+// Planner's. One line per failure; exit 1 on any.
+//
+// It imports src/data/summer/<slug>.ts directly (types-only imports), never
+// summerPrograms.ts, whose import.meta.glob cannot run under plain Node.
+
+import { readdirSync } from 'node:fs'
+import { join, dirname } from 'node:path'
+import { fileURLToPath, pathToFileURL } from 'node:url'
+
+const ROOT = join(dirname(fileURLToPath(import.meta.url)), '..')
+const DIR = join(ROOT, 'src/data/summer')
+
+const fails = []
+const fail = (slug, msg) => fails.push(`${slug}: ${msg}`)
+
+/** 9 → "9am", 12 → "12pm", 13 → "1pm", 8.5 → "8:30am". */
+function clock(h, withSuffix = true) {
+  const pm = h >= 12
+  const whole = Math.floor(h)
+  const mins = Math.round((h - whole) * 60)
+  const h12 = whole > 12 ? whole - 12 : whole === 0 ? 12 : whole
+  const t = mins ? `${h12}:${String(mins).padStart(2, '0')}` : `${h12}`
+  return withSuffix ? `${t}${pm ? 'pm' : 'am'}` : t
+}
+/** The design's English form: "9am–12pm", "1–4pm", "9am–4pm", "12–1pm". */
+function range(start, end) {
+  const same = (start >= 12) === (end >= 12)
+  return `${clock(start, !same)}–${clock(end)}`
+}
+/** The `hours` string the record writes for a row's offerings. */
+function expectedHours(offerings) {
+  const groups = new Map()
+  for (const o of offerings) {
+    const k = range(o.start, o.end)
+    if (!groups.has(k)) groups.set(k, [])
+    if (!groups.get(k).includes(o.session)) groups.get(k).push(o.session)
+  }
+  if (groups.size === 1) return [...groups.keys()][0]
+  return [...groups.entries()]
+    .sort((a, b) => a[1][0] - b[1][0])
+    .map(([k, ss]) => `${ss.map((s) => `S${s}`).join('/')}: ${k}`)
+    .join('; ')
+}
+/** "S1, S3", "S2–S4, June 7–25" → [1, 3] / [2, 3, 4]. */
+function weekSessions(weeks) {
+  const out = []
+  for (const m of String(weeks).matchAll(/S(\d+)(?:\s*[–-]\s*S(\d+))?/g)) {
+    const a = Number(m[1])
+    const b = m[2] ? Number(m[2]) : a
+    for (let s = a; s <= b; s++) out.push(s)
+  }
+  return out
+}
+const gnum = (g) => (g === 'TK' ? -1 : g === 'K' ? 0 : /^\d+$/.test(g) ? Number(g) : NaN)
+/** "TK-5", "TK, K", "12", "2–11" → [min, max]. */
+function gradeRange(label) {
+  const parts = String(label).split(/\s*[-–,]\s*/).filter(Boolean).map(gnum)
+  if (!parts.length || parts.some(Number.isNaN)) return null
+  return [Math.min(...parts), Math.max(...parts)]
+}
+const ISO = /^\d{4}-\d{2}-\d{2}$/
+const noon = (iso) => Date.UTC(+iso.slice(0, 4), +iso.slice(5, 7) - 1, +iso.slice(8, 10), 12)
+const same = (a, b) => a.length === b.length && a.every((x, i) => x === b[i])
+const uniqSorted = (xs) => [...new Set(xs)].sort((a, b) => a - b)
+
+let schools = 0
+let rows = 0
+for (const file of readdirSync(DIR).filter((f) => /^[a-z0-9-]+\.ts$/.test(f))) {
+  const slug = file.replace(/\.ts$/, '')
+  const mod = await import(pathToFileURL(join(DIR, file)).href)
+  for (const prog of Object.values(mod)) {
+    if (!prog || typeof prog !== 'object' || !prog.scheduleBuilder) continue
+    schools++
+    const sb = prog.scheduleBuilder
+    const cat = prog.catalog
+    const cp = prog.costPlanner
+    if (!cat) fail(slug, 'has a scheduleBuilder but no catalog (hasScheduleBuilder would be false)')
+    if (!cp) fail(slug, 'has a scheduleBuilder but no costPlanner (hasScheduleBuilder would be false)')
+
+    /* ---- the season ---- */
+    const sessions = new Map()
+    for (const s of sb.season?.sessions ?? []) {
+      sessions.set(s.n, s)
+      const d = s.dates ?? []
+      if (!d.length) fail(slug, `session ${s.n}: no camp dates`)
+      if (d.some((x) => !ISO.test(x))) fail(slug, `session ${s.n}: a date is not YYYY-MM-DD`)
+      for (let i = 1; i < d.length; i++) if (noon(d[i]) <= noon(d[i - 1])) fail(slug, `session ${s.n}: dates are not ascending`)
+      const days = d.map((x) => new Date(noon(x)).getUTCDay())
+      if (days.some((w) => w === 0 || w === 6)) fail(slug, `session ${s.n}: a camp date falls on a weekend`)
+      if (d.length && (noon(d[d.length - 1]) - noon(d[0])) / 86_400_000 > 4) fail(slug, `session ${s.n}: dates span more than one Monday–Friday week`)
+      if (d.length && new Date(noon(d[0])).getUTCFullYear() !== sb.season.year) fail(slug, `session ${s.n}: dates are not in season.year ${sb.season.year}`)
+    }
+
+    /* ---- every camp row ---- */
+    for (const [i, c] of (cat?.camps ?? []).entries()) {
+      rows++
+      const where = `camp ${i} "${c.name}"`
+      if (typeof c.amount !== 'number') fail(slug, `${where}: no amount`)
+      if (typeof c.gradeMin !== 'number' || typeof c.gradeMax !== 'number') fail(slug, `${where}: no gradeMin/gradeMax`)
+      if (!Array.isArray(c.offerings) || !c.offerings.length) {
+        fail(slug, `${where}: no offerings`)
+        continue
+      }
+      if (typeof c.amount === 'number') {
+        const want = '$' + c.amount.toLocaleString('en-US')
+        if (c.price !== want) fail(slug, `${where}: price "${c.price}" but amount ${c.amount} prints "${want}"`)
+      }
+      const g = gradeRange(c.gradeLabel)
+      if (!g) fail(slug, `${where}: gradeLabel "${c.gradeLabel}" does not parse`)
+      else if (g[0] !== c.gradeMin || g[1] !== c.gradeMax)
+        fail(slug, `${where}: gradeLabel "${c.gradeLabel}" is ${g[0]}–${g[1]}, but gradeMin/gradeMax are ${c.gradeMin}–${c.gradeMax}`)
+
+      const offS = uniqSorted(c.offerings.map((o) => o.session))
+      for (const o of c.offerings) {
+        if (!sessions.has(o.session)) fail(slug, `${where}: offering in session ${o.session}, which the season does not have`)
+        if (!(o.start < o.end)) fail(slug, `${where}: offering in session ${o.session} starts at or after its end`)
+      }
+      const wk = uniqSorted(weekSessions(c.weeks))
+      if (!same(wk, offS)) fail(slug, `${where}: weeks "${c.weeks}" name sessions ${wk.join(',')}, offerings ${offS.join(',')}`)
+      const hrs = expectedHours(c.offerings)
+      if (c.hours !== hrs) fail(slug, `${where}: hours "${c.hours}" but its offerings print "${hrs}"`)
+
+      if (c.run) {
+        if (!same(c.run, uniqSorted(c.run)) || c.run.some((s, k) => k && s !== c.run[k - 1] + 1))
+          fail(slug, `${where}: run ${c.run.join(',')} is not consecutive sessions`)
+        if (!same(uniqSorted(c.run), offS)) fail(slug, `${where}: run ${c.run.join(',')} differs from its offerings ${offS.join(',')}`)
+        if (c.run.some((s) => !sessions.has(s))) fail(slug, `${where}: run names a session the season does not have`)
+      } else {
+        const lens = new Set(offS.map((s) => sessions.get(s)?.dates.length))
+        const want = lens.size === 1 ? ([...lens][0] === 4 ? '4 days' : [...lens][0] === 5 ? 'Mon–Fri' : null) : '4 or 5 days'
+        if (want && c.dayLabel !== want) fail(slug, `${where}: dayLabel "${c.dayLabel}" but its sessions have ${[...lens].join('/')} camp days ("${want}")`)
+      }
+
+      const hasG = /\(G\)/.test(c.name)
+      const hasB = /\(B\)/.test(c.name)
+      if (hasG !== !!c.girlsOnly) fail(slug, `${where}: girlsOnly must be set exactly when the name carries (G)`)
+      if (hasB !== !!c.boysOnly) fail(slug, `${where}: boysOnly must be set exactly when the name carries (B)`)
+    }
+
+    /* ---- the rates restate the Cost Planner ---- */
+    if (cp) {
+      const addon = (id) => cp.addons.find((a) => a.id === id)?.price
+      for (const [k, id] of [['beforeCare', 'before'], ['afterCare', 'after'], ['lunch', 'lunch']]) {
+        if (sb.rates[k] !== addon(id)) fail(slug, `rates.${k} is ${sb.rates[k]}, but the Cost Planner's "${id}" add-on is ${addon(id)}`)
+      }
+      const reg = cp.fees.find((f) => !f.note && typeof f.amount === 'number')?.amount
+      if (sb.rates.registration !== reg) fail(slug, `rates.registration is ${sb.rates.registration}, but the Cost Planner's fee is ${reg}`)
+      const cc = '$' + sb.rates.completeCare.toLocaleString('en-US')
+      if (!cp.fees.some((f) => f.note && f.label.includes(cc)))
+        fail(slug, `rates.completeCare ${cc} appears in none of the Cost Planner's fee notes`)
+    }
+    const h = sb.hours
+    if (!(h.careOpen < h.campStart && h.campStart < h.lunchStart && h.lunchStart < h.lunchEnd && h.lunchEnd < h.campEnd && h.campEnd < h.careClose))
+      fail(slug, 'hours are not in order careOpen < campStart < lunchStart < lunchEnd < campEnd < careClose')
+  }
+}
+
+if (fails.length) {
+  for (const f of fails) console.log(`  ✗ ${f}`)
+  console.log(`\ncheck:summerbuilder — ${fails.length} failure(s)`)
+  process.exit(1)
+}
+console.log(`check:summerbuilder — ${schools} school(s) with a Schedule Builder, ${rows} camp rows, all consistent`)

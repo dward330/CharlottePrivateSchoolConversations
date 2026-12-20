@@ -183,7 +183,7 @@ Consolidated, cheap-to-read markdown distilled from the raw PDFs in `source-mate
 - [Covenant Day School](summer-programs/covenant-day.md) — 1 docs
 - [Gaston Day School](summer-programs/gaston-day.md) — 1 docs
 - [Hickory Grove Christian School](summer-programs/hickory-grove-christian.md) — 1 docs
-- [Providence Day School](summer-programs/providence-day.md) — 1 docs
+- [Providence Day School](summer-programs/providence-day.md) — 3 docs
 - [Trinity Episcopal School](summer-programs/trinity-episcopal.md) — 2 docs
 
 ### The Arts (`the-arts/`)
@@ -204,4 +204,4 @@ Consolidated, cheap-to-read markdown distilled from the raw PDFs in `source-mate
 
 
 ## Data layer
-- `src/data/schools.json` — 618 documents across 15 topics and 13 schools.
+- `src/data/schools.json` — 620 documents across 15 topics and 13 schools.

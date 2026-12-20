@@ -131,6 +131,8 @@ import {
   summerProgram,
   loadSummerOverlay,
   SUMMER_CARDS,
+  WIDE_SUMMER_CARDS,
+  hasScheduleBuilder,
 } from '../data/summerPrograms.ts'
 import {
   SummerProgramsCardBody,
@@ -945,7 +947,9 @@ export function SchoolDetail({ slug }: { slug: string }) {
     const suEntry =
       t.slug === 'summer-programs' ? summerProgram(slug, lang) : undefined
     const suCardList = suEntry
-      ? SUMMER_CARDS.filter((c) => suEntry[c.key] != null)
+      ? SUMMER_CARDS.filter(
+          (c) => suEntry[c.key] != null && (c.key !== 'scheduleBuilder' || hasScheduleBuilder(suEntry)),
+        )
       : []
     const summer = suCardList.length > 0 ? suEntry : undefined
     const suCards = suCardList
@@ -1596,7 +1600,7 @@ export function SchoolDetail({ slug }: { slug: string }) {
           </div>
         )}
 
-        {/* Summer Programs: the photo band, then the two cards built
+        {/* Summer Programs: the photo band, then the cards built
             from the structured program layer in the fixed order set by
             SUMMER_CARDS.
 
@@ -1607,7 +1611,8 @@ export function SchoolDetail({ slug }: { slug: string }) {
 
             A school with camps but no published rates omits the Cost
             Planner rather than rendering a planner that cannot total
-            anything. */}
+            anything. The Schedule Builder needs both of the others
+            (hasScheduleBuilder) and spans the row (WIDE_SUMMER_CARDS). */}
         {ready && t.slug === 'summer-programs' && summer && (
           <>
             {summer.photos && <SummerPhotoBand photos={summer.photos} />}
@@ -1617,7 +1622,7 @@ export function SchoolDetail({ slug }: { slug: string }) {
                   key={card.key}
                   id={cardLinkId(areaEn, cardTitle(enT, 'summer-programs', card.key, card.title))}
                   data-card={`summer-programs:${card.key}`}
-                  className={`note-card note-card-report note-card-su${nfClass('summer-programs', card.key)}`}
+                  className={`note-card note-card-report note-card-su${WIDE_SUMMER_CARDS.has(card.key) ? ' note-card-wide' : ''}${nfClass('summer-programs', card.key)}`}
                 >
                   <summary>
                     {cardNew('summer-programs', card.key) && <NewFlag variant="card" />}
@@ -1633,6 +1638,8 @@ export function SchoolDetail({ slug }: { slug: string }) {
                     <SummerProgramsCardBody
                       program={summer}
                       cardKey={card.key}
+                      slug={slug}
+                      schoolName={school?.name}
                     />
                   </div>
                 </details>

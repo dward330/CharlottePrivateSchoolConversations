@@ -14,6 +14,10 @@
 //                                          cost? Pick a camp tier, the number of
 //                                          weeks, and the add-ons a working
 //                                          family needs, and total it.
+//   scheduleBuilder The Summer Schedule Builder — which real camps fit together,
+//                                          week by week, and what does that
+//                                          summer cost? Built from the catalog's
+//                                          own rows (plan schedulebuilder).
 //
 // Every figure here is transcribed from that school's OWN published summer
 // pages, rate sheets or camp PDFs — see the committed research files under
@@ -96,6 +100,36 @@ export type Camp = {
   weeks?: string
   /** Set when the price is modeled rather than published — renders EST. */
   estimated?: boolean
+  /*
+   * The Summer Schedule Builder's fields. All optional on the type, and REQUIRED
+   * on every camp of a school that has a `scheduleBuilder` (check:summerbuilder
+   * fails the build otherwise). They restate the display fields above as
+   * numbers, because `weeks` and `dayLabel` are translated prose and must never
+   * be parsed at runtime; the check holds the two in step.
+   */
+  /** The row's published price in USD — the number behind `price`. */
+  amount?: number
+  /** Lowest rising grade; TK = -1, K = 0. */
+  gradeMin?: number
+  /** Highest rising grade; TK = -1, K = 0. */
+  gradeMax?: number
+  /** Every session the row runs in, with its hours there. */
+  offerings?: CampOffering[]
+  /** A multi-week run: every session it covers, billed once in run[0]. */
+  run?: number[]
+  /** The school lists it as girls-only ("(G)" in the name). */
+  girlsOnly?: true
+  /** The school lists it as boys-only ("(B)" in the name). */
+  boysOnly?: true
+  /** The school requires an audition (production camps). */
+  audition?: true
+}
+
+/** One time block a camp row runs in one session. Hours are 24-hour numbers (8.5 = 8:30). */
+export type CampOffering = {
+  session: number
+  start: number
+  end: number
 }
 
 export type CampCatalog = {
@@ -216,6 +250,54 @@ export type CostPlanner = {
   sources: SuSource[]
 }
 
+/* ------------------------------------------ the summer schedule builder -- */
+
+/** One session of the season: its camp days, 'YYYY-MM-DD'. Off days are derived. */
+export type BuilderSession = {
+  n: number
+  dates: string[]
+}
+
+/** Weekly care rates and the once-a-season fee, in USD. */
+export type BuilderRates = {
+  beforeCare: number
+  afterCare: number
+  completeCare: number
+  lunch: number
+  registration: number
+}
+
+/** The day's fixed hours, as 24-hour numbers. */
+export type BuilderHours = {
+  careOpen: number
+  campStart: number
+  lunchStart: number
+  lunchEnd: number
+  campEnd: number
+  careClose: number
+}
+
+/**
+ * The Summer Schedule Builder card. It has no camp list of its own: it reads
+ * the catalog's camps (and their builder fields), so the two cards can never
+ * disagree on what a school offers.
+ */
+export type ScheduleBuilder = {
+  /** The card teaser and lead. */
+  headline: string
+  subhead?: string
+  season: { year: number; sessions: BuilderSession[] }
+  rates: BuilderRates
+  hours: BuilderHours
+  /** Stripped from camp names in week blocks and calendar bars, e.g. "IDEAS - ". */
+  compactPrefixes?: string[]
+  aside?: { title: string; text: string }
+  /** "How this is priced" notes (note: true rows). */
+  fees: PlannerFee[]
+  flags: SuFlag[]
+  sources: SuSource[]
+}
+
 /* ---------------------------------------------------------- the photo band -- */
 
 /**
@@ -244,6 +326,8 @@ export type SummerPhoto = {
 export type SummerProgram = {
   catalog?: CampCatalog
   costPlanner?: CostPlanner
+  /** Renders only with a catalog and a cost planner (see hasScheduleBuilder). */
+  scheduleBuilder?: ScheduleBuilder
   /** Section-level photo band, rendered above the cards. Omitted = no band. */
   photos?: SummerPhoto[]
 }
@@ -264,18 +348,34 @@ export const SUMMER_CARDS = [
     title: 'The Summer Cost Planner',
     kicker: 'What does a whole summer actually cost?',
   },
+  {
+    key: 'scheduleBuilder',
+    title: 'The Summer Schedule Builder',
+    kicker: 'Which camps fit together, week by week, and what does that summer cost?',
+  },
 ] as const satisfies readonly {
-  key: 'catalog' | 'costPlanner'
+  key: 'catalog' | 'costPlanner' | 'scheduleBuilder'
   title: string
   kicker: string
 }[]
 
-/** The two card keys, excluding the section-level `photos` field. */
+/** Cards that span the whole row of the card grid, as the design shows the builder. */
+export const WIDE_SUMMER_CARDS: ReadonlySet<SummerCardKey> = new Set<SummerCardKey>(['scheduleBuilder'])
+
+/** The card keys, excluding the section-level `photos` field. */
 export type SummerCardKey = (typeof SUMMER_CARDS)[number]['key']
 
 /** Title for a card key — used by SchoolDetail's card header. */
 export function summerCardTitle(key: SummerCardKey): string {
   return SUMMER_CARDS.find((c) => c.key === key)!.title
+}
+
+/**
+ * The builder needs all three: it prices with the catalog's camps, and its
+ * rates restate the Cost Planner's (held equal by check:summerbuilder).
+ */
+export function hasScheduleBuilder(p: SummerProgram): boolean {
+  return p.catalog != null && p.costPlanner != null && p.scheduleBuilder != null
 }
 
 /* ------------------------------------------------------------ school data -- */

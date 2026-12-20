@@ -477,3 +477,138 @@ export function localizeMoneyText(text: string): string {
   })
   return isolateFigures(localizeUnits(withMoney))
 }
+
+/* ------------------------------------------------ times and dates (summer) -- */
+// The Summer Schedule Builder's clock times and session dates (plan
+// schedulebuilder). CLAUDE.md: dates translate, their DIGITS do not — so every
+// formatter pins `-u-nu-latn` (Western digits) and lets the locale own the words,
+// order and punctuation. Dates are ISO strings parsed as UTC noon and formatted
+// in UTC, so no visitor's timezone can shift a day.
+
+const FSI = '\u2068'
+
+/** In RTL, isolate a localized date or time on its own first-strong direction. */
+function textIsolate(s: string): string {
+  return isRtl() ? `${FSI}${s}${PDI}` : s
+}
+
+function dateTimeLocale(): string {
+  return `${lang()}-u-nu-latn`
+}
+
+function isEnglish(): boolean {
+  return lang().split('-')[0] === 'en'
+}
+
+/* Haitian Creole has no CLDR date or time data, so Intl resolves `ht` to en-US and
+   every formatter below would print English ("Jun 1 – 4", "Monday, May 31"). Kreyòl
+   dates are built from a table instead, in the house form NOTES.md records
+   ("1ye–8 jen", "28 jen–16 jiyè": day before month, `1ye` for the first). Times keep
+   the design's "9am–12pm" form, which the Kreyòl prose keeps too. */
+function isKreyol(): boolean {
+  return lang().split('-')[0] === 'ht'
+}
+const HT_MONTHS = ['janvye', 'fevriye', 'mas', 'avril', 'me', 'jen', 'jiyè', 'out', 'septanm', 'oktòb', 'novanm', 'desanm']
+const HT_WEEKDAYS = ['dimanch', 'lendi', 'madi', 'mèkredi', 'jedi', 'vandredi', 'samdi']
+const HT_WEEKDAYS_SHORT = ['dim', 'len', 'mad', 'mèk', 'jed', 'van', 'sam']
+const htDay = (d: number): string => (d === 1 ? '1ye' : String(d))
+const capFirst = (s: string): string => s.charAt(0).toUpperCase() + s.slice(1)
+
+/** A clock hour (24-hour number, 8.5 = 8:30) as a UTC instant on a fixed day. */
+function clockInstant(h: number): Date {
+  const whole = Math.floor(h)
+  return new Date(Date.UTC(2027, 0, 4, whole, Math.round((h - whole) * 60)))
+}
+
+/** English, the design's form: 9 → "9am", 12 → "12pm", 13.5 → "1:30pm". */
+function enClock(h: number, suffix: boolean): string {
+  const whole = Math.floor(h)
+  const mins = Math.round((h - whole) * 60)
+  const h12 = whole > 12 ? whole - 12 : whole === 0 ? 12 : whole
+  const t = mins ? `${h12}:${String(mins).padStart(2, '0')}` : `${h12}`
+  return suffix ? `${t}${h >= 12 ? 'pm' : 'am'}` : t
+}
+
+function clockFormat(start: number, end = start): Intl.DateTimeFormat {
+  return new Intl.DateTimeFormat(dateTimeLocale(), {
+    hour: 'numeric',
+    minute: start % 1 || end % 1 ? '2-digit' : undefined,
+    timeZone: 'UTC',
+  })
+}
+
+/** One clock time: "9am" in English, the locale's own form elsewhere. */
+export function hourLabel(h: number): string {
+  if (isEnglish() || isKreyol()) return enClock(h, true)
+  return textIsolate(clockFormat(h).format(clockInstant(h)))
+}
+
+/** A time range: "9am–12pm", "1–4pm" in English, the locale's own range elsewhere. */
+export function hourRange(start: number, end: number): string {
+  if (isEnglish() || isKreyol()) {
+    const same = (start >= 12) === (end >= 12)
+    return `${enClock(start, !same)}–${enClock(end, true)}`
+  }
+  return textIsolate(clockFormat(start, end).formatRange(clockInstant(start), clockInstant(end)))
+}
+
+function isoNoonDate(iso: string): Date {
+  const [y, m, d] = iso.split('-').map(Number)
+  return new Date(Date.UTC(y, m - 1, d, 12))
+}
+
+/** A session's dates as a short range: "Jun 1–4", "Jun 28–Jul 2" in English. */
+export function sessionDates(dates: readonly string[]): string {
+  if (!dates.length) return ''
+  if (isKreyol()) {
+    const [, m1, d1] = dates[0].split('-').map(Number)
+    const [, m2, d2] = dates[dates.length - 1].split('-').map(Number)
+    if (dates.length === 1) return `${htDay(d1)} ${HT_MONTHS[m1 - 1]}`
+    return m1 === m2
+      ? `${htDay(d1)}–${d2} ${HT_MONTHS[m2 - 1]}`
+      : `${htDay(d1)} ${HT_MONTHS[m1 - 1]}–${htDay(d2)} ${HT_MONTHS[m2 - 1]}`
+  }
+  const f = new Intl.DateTimeFormat(dateTimeLocale(), { month: 'short', day: 'numeric', timeZone: 'UTC' })
+  const a = isoNoonDate(dates[0])
+  const b = isoNoonDate(dates[dates.length - 1])
+  const out = dates.length === 1 ? f.format(a) : f.formatRange(a, b)
+  // en-US puts thin spaces around the dash ("Jun 1 – 4"); the design prints "Jun 1–4".
+  return isEnglish() ? out.replace(/\s*[–-]\s*/g, '–') : textIsolate(out)
+}
+
+/** A full weekday and date for a no-camp day: "Monday, May 31". */
+export function dayDateLabel(iso: string): string {
+  if (isKreyol()) {
+    const d = isoNoonDate(iso)
+    return `${HT_WEEKDAYS[d.getUTCDay()]} ${htDay(d.getUTCDate())} ${HT_MONTHS[d.getUTCMonth()]}`
+  }
+  const f = new Intl.DateTimeFormat(dateTimeLocale(), { weekday: 'long', month: 'long', day: 'numeric', timeZone: 'UTC' })
+  return textIsolate(f.format(isoNoonDate(iso)))
+}
+
+/** A calendar caption: "June 2027". `month` is 1–12. */
+export function monthLabel(year: number, month: number): string {
+  if (isKreyol()) return `${capFirst(HT_MONTHS[month - 1])} ${year}`
+  const f = new Intl.DateTimeFormat(dateTimeLocale(), { month: 'long', year: 'numeric', timeZone: 'UTC' })
+  return textIsolate(f.format(new Date(Date.UTC(year, month - 1, 15, 12))))
+}
+
+/** Short weekday names for Monday (0) through Friday (4): "Mon" … "Fri". */
+export function weekdayShort(i: number): string {
+  // 2027-05-31 is a Monday.
+  if (isKreyol()) return capFirst(HT_WEEKDAYS_SHORT[i + 1])
+  const f = new Intl.DateTimeFormat(dateTimeLocale(), { weekday: 'short', timeZone: 'UTC' })
+  return f.format(new Date(Date.UTC(2027, 4, 31 + i, 12)))
+}
+
+/** A calendar day number with Western digits: "31". */
+export function dayOfMonth(iso: string): string {
+  return String(Number(iso.slice(8, 10)))
+}
+
+/** A full date in the reader's own calendar day: "December 19, 2026". */
+export function longDate(d: Date): string {
+  if (isKreyol()) return `${htDay(d.getDate())} ${HT_MONTHS[d.getMonth()]} ${d.getFullYear()}`
+  const f = new Intl.DateTimeFormat(dateTimeLocale(), { year: 'numeric', month: 'long', day: 'numeric' })
+  return textIsolate(f.format(d))
+}

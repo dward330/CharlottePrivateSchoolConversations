@@ -85,7 +85,6 @@ export const SUMMER_CATEGORY_ALIASES: Record<string, SummerRowKey[] | null> = {
   'Music & theater': ['performingArts'],
   'Games & hobbies': ['games'],
   'Academic enrichment': ['academic'],
-  'Premium specialty': null,
   // Trinity Episcopal (PreK-8, plan k8compare)
   'STEM & coding': ['stem'],
   'Arts & making': ['visualArts'],
@@ -117,7 +116,7 @@ export const SUMMER_OVERRIDES: Record<string, Partial<Record<SummerRowKey, strin
   },
   'covenant-day': { culinary: 'The Great Covenant Day Bake Off' },
   'gaston-day': { culinary: 'Ice Cream and Popsicles — FULL, waitlist' },
-  'providence-day': { culinary: 'Ice Cream Camp', nature: 'Ocean Critter Adventure' },
+  'providence-day': { culinary: 'Ice Cream Camp', nature: 'Ocean Critters Adventure' },
   'charlotte-latin': { games: 'Junior Master Chess Camp' },
   // A cooking camp filed under "Games & enrichment" (plan k8compare).
   'trinity-episcopal': { culinary: 'Farm to Fork' },
@@ -153,7 +152,6 @@ export const SUMMER_CATALOG_NOTES: Record<string, SummerCatalogNote> = {
   cannon: 'sample',
   'charlotte-country-day': 'sample',
   'charlotte-latin': 'sample',
-  'providence-day': 'sample',
   'hickory-grove-christian': 'archive',
   'charlotte-catholic': 'sportsOnly',
 }
