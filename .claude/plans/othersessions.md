@@ -417,7 +417,11 @@ week blocks are already translated research prose, and the extractor sees nothin
 
 ### Phase 2 — Locales
 
-- [ ] `npm run check:chrome`: no key awaiting translation.
+- [ ] **The four keys are in all nine catalogs** (`check:chrome` cannot see them; see
+      Implementation notes). This prints nothing when every catalog has `alsoBadge`,
+      `alsoLegend` and an `alsoTip_<form>` for every plural form a count of 0 to 20 reaches in
+      its language (es/fr/it `many` covers only numbers like a million, so it is not required):
+      `node -e "for (const l of ['es','bn','ht','te','fr','fa','it','hi','ar']) { const b = require('./src/locales/' + l + '.json').summerPrograms?.builder ?? {}; const pr = new Intl.PluralRules(l); const forms = new Set(Array.from({ length: 21 }, (_, n) => pr.select(n))); const need = ['alsoBadge', 'alsoLegend', ...[...forms].map((f) => 'alsoTip_' + f)]; const miss = need.filter((k) => !b[k]); if (miss.length) console.log(l, miss.join(' ')) }"`
 - [ ] `npm run build`: succeeds.
 - [ ] `npm run audit:summerbuilder -- --lang es,hi,ar` (and `--school cannon`), logged to a
       file: all pass. The tip reads naturally with one session and with three (ar plural forms).
@@ -465,7 +469,7 @@ week blocks are already translated research prose, and the extractor sees nothin
   Focusing the badge opens its tip (`onFocus`), so moving focus there on Escape would reopen
   the tip it just closed. When focus is already on the badge, it simply stays there. The
   outside-tap and Escape listeners are registered per badge for as long as it is mounted
-  (10 to 23 in one session's list, measured across both schools), not only while its tip is open; each returns at once
+  (10 to 23 in one session's list with no camper chosen, measured across both schools; fewer once a camper is chosen), not only while its tip is open; each returns at once
   when its own tip is closed. (Review pass 1, finding R4.)
 - **A mouse click on a badge always keeps its tip open.** Pass 1 (R5) found that a second
   mouse click closed it; the pointer kind is now read on `pointerdown`, which every mouse or
@@ -474,3 +478,10 @@ week blocks are already translated research prose, and the extractor sees nothin
   Phase 1:** the new legend is still English in fa and ar on both schools, and an English
   sentence in a right-to-left page draws its final period on the left. Phase 2 translates it,
   and **must re-run `npm run audit:rtlpunct` and get 0** before the PR merges.
+- **Steps 11 and 12 ran after review pass 3** (artifact versions `1797787870-f365` and
+  `1797787998-b5af`). All four builder-bearing pages were re-captured from `e87fe56d` with
+  `app-css/app-3.css` and `app-4.css`, and every write was verified byte for byte. Cannon's page
+  is captured with `--cap 49152`. With the badges its untrimmed card is 41.8 KB, just over the
+  40 KB default, which would have cut its 38-row Session 1 picker to 6 rows. Its capture command
+  in `design-sync.md` records the flag. The project's `As Built - Index.md` also gained a
+  refresh note, which the plan did not list.
