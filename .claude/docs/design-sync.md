@@ -82,10 +82,10 @@ What a capture does (`scripts/design_capture.mjs` has the full rules):
   - **Big writes do.** The whole Providence Day page, 80,941 bytes, wrote and verified in
     one call, against the 40 KB that was the largest proven before.
 
-  The capture warns, and exits 1, above `ONE_FILE_PROVEN`: **97,279 bytes**, the largest
+  The capture warns, and exits 1, above `ONE_FILE_PROVEN`: **97,882 bytes**, the largest
   file written to the artifact (with `publish_files`, from disk) and verified byte for byte,
-  Providence Day on 2026-12-16 (plan `addschoolglancepd`, with its School at a Glance
-  section; 88,586 on 2026-12-04 before it). It was 83,159 under Claude Design, whose write API took
+  Providence Day on 2026-12-20 (plan `schedulebuilder`, with the Summer Schedule Builder
+  card header; 97,279 on 2026-12-16, plan `addschoolglancepd`; 88,586 on 2026-12-04). It was 83,159 under Claude Design, whose write API took
   inline data through the model. The
   40 KB figure is now only the trimming threshold. `--format plain` still splits over the
   cap into standalone `<name> (k of N).dc.html` files.
@@ -464,7 +464,7 @@ the existing name.
 | `College Support Section Redesign.dc.html` + `College Support Section Redesign (2 of 2).dc.html` | replaced | Providence Day | 36.5 KB + 24.4 KB | ✓ |
 | `High School Placement Section Redesign.dc.html` | replaced | Charlotte Prep + Trinity Episcopal's Where They Land card | 38.3 KB | ✓ |
 | `After School Section Redesign.dc.html` | replaced | Providence Day | 35.9 KB | ✓ |
-| `Summer Programs Section.dc.html` | new | Providence Day | 17.4 KB | ✓ · re-captured 2026-12-20 from `e6181474` (plan `schedulebuilder`, three cards, after its review fixes, 44.4 KB) |
+| `Summer Programs Section.dc.html` | new | Providence Day | 17.4 KB | ✓ · re-captured 2026-12-20 from `1817c795` (plan `schedulebuilder`, three cards, after its review fixes, 44.4 KB) |
 | `Summer Schedule Builder Card.dc.html` | replaced | Providence Day (2027) | 32.9 KB | ✓ · captured 2026-12-20 from `e6181474` (plan `schedulebuilder`, after its review fixes); the prototype is archived under `archive/2026-12 pre-schedulebuilder/` |
 | `Financial Aid & Tuition.dc.html` | replaced | Cannon + Gaston Day's Bus Services and Named Scholarships cards + Charlotte Catholic's Fees card | 36.6 KB | ✓ · re-captured 2026-11-22 from `6b1b21ee` (plan `consistency3`, linked sources) |
 | `As Built - Index.md` | new | this doc's index | 5.2 KB | ✓ |
@@ -485,7 +485,7 @@ and needs `<out>/fonts/` from `--fonts` beside it when published.
 
 ```
 # Home
-npm run design:capture -- '--page' '/' '--name' 'Home' '--out' <out> '--refs' 'Home page' '--sha' '7de13800' '--card-links' 'off' '--interactive' 'the school cards and the language menu'
+npm run design:capture -- '--page' '/' '--name' 'Home' '--out' <out> '--refs' 'Home page' '--sha' '1817c795' '--card-links' 'off' '--interactive' 'the school cards and the language menu'
 
 # Compare Schools
 npm run design:capture -- '--page' '/compare/?topic=college-support&schools=cannon%2Ccarmel-christian%2Ccharlotte-catholic%2Ccharlotte-christian%2Ccharlotte-country-day%2Ccharlotte-latin%2Ccovenant-day%2Cdavidson-day%2Cgaston-day%2Chickory-grove-christian%2Cprovidence-day' '--name' 'Compare Schools' '--out' <out> '--refs' 'every high school, College Support (the default Compare topic)' '--sha' 'de39229f' '--card-links' 'off' '--interactive' 'the topic and school pickers, row tips and the leader tint'
@@ -524,7 +524,7 @@ npm run design:capture -- '--page' '/compare/?topic=after-school&schools=cannon%
 npm run design:capture -- '--page' '/school/providence-day/admissions-checklist/' '--name' 'Admissions Checklist' '--out' <out> '--refs' 'Providence Day' '--sha' 'ff5ab214' '--interactive' 'the band switch and Print'
 
 # Providence Day School
-npm run design:capture -- '--page' '/school/providence-day/' '--name' 'Providence Day School' '--out' <out> '--refs' 'Providence Day (K-12 school page as first seen, every card closed)' '--sha' 'e5a65c9a' '--cards' 'closed' '--interactive' 'every card opens; chips, side rail, Latest News, video and podcast players'
+npm run design:capture -- '--page' '/school/providence-day/' '--name' 'Providence Day School' '--out' <out> '--refs' 'Providence Day (K-12 school page as first seen, every card closed)' '--sha' '1817c795' '--cards' 'closed' '--interactive' 'every card opens; chips, side rail, Latest News, video and podcast players'
 
 # School Page (K-8)
 npm run design:capture -- '--page' '/school/charlotte-prep/' '--name' 'School Page (K-8)' '--out' <out> '--refs' 'Charlotte Prep (K-8 school page as first seen, every card closed)' '--sha' 'e5a65c9a' '--cards' 'closed' '--interactive' 'every card opens; chips, side rail, Latest News, video and podcast players'
@@ -576,7 +576,7 @@ npm run design:capture -- '--page' '/school/providence-day/' '--name' 'After Sch
 # #topic-after-school) as a labelled `ds-extra` section: --extra takes cards by id, and a stat strip has none
 
 # Summer Programs Section
-npm run design:capture -- '--page' '/school/providence-day/' '--name' 'Summer Programs Section' '--out' <out> '--refs' 'Providence Day + Carmel Christian'\''s Cost Planner (its short-week day divisor) + Charlotte Latin'\''s Camp Catalog (its Ages labels)' '--sha' 'e6181474' '--area' 'summer-programs' '--extra' 'carmel-christian:summer-programs/the-summer-cost-planner,charlotte-latin:summer-programs/the-camp-catalog'
+npm run design:capture -- '--page' '/school/providence-day/' '--name' 'Summer Programs Section' '--out' <out> '--refs' 'Providence Day + Carmel Christian'\''s Cost Planner (its short-week day divisor) + Charlotte Latin'\''s Camp Catalog (its Ages labels)' '--sha' '1817c795' '--area' 'summer-programs' '--extra' 'carmel-christian:summer-programs/the-summer-cost-planner,charlotte-latin:summer-programs/the-camp-catalog'
 # then relabel each extra with what it shows (plans consistency4, consistency5)
 
 # Summer Schedule Builder Card (plan schedulebuilder; the card alone, as it ships: it opens empty)
@@ -745,6 +745,7 @@ The same table is in the design project as `As Built - Index.md`.
 | File | Status |
 |---|---|
 | Home, Compare Schools, Admissions Checklist, Providence Day School | captured, replaced (archive copies in `archive/2026-11 pre-designsync/`) |
+| Summer Programs Section, Summer Schedule Builder Card, Compare Schools - Summer Programs, Providence Day School, Home | re-captured 2026-12-20 (plan `schedulebuilder`, after its review fixes): the card (the built card, opening empty; the prototype kept at `archive/2026-12 pre-schedulebuilder/`, in `compat.json`) and Compare Schools - Summer Programs (Providence Day's 2027 cells) at `e6181474`; the section (2027 catalog, three cards), Providence Day School (the new card header, cards closed; 97,882 bytes, the new largest verified write) and Home (607 source documents) at `1817c795`; `app-css/app-3.css` and `app-4.css` re-written for the `su-sb-` rules; all verified byte for byte; `As Built - Index.md` gained the rows and a refresh note |
 | Home, Providence Day School | re-captured 2026-12-16 at `129bb493` (plan `addschoolglancepd`, after Phase 2): Home shows Providence Day at 13 research areas and 596 source documents (19,763 bytes); the Providence Day page, cards closed, now holds the School at a Glance section (97,279 bytes, the new largest verified write); both verified byte for byte. `app-css/` unchanged (all four chunk hashes match); `As Built - Index.md` gained a refresh note |
 | Home | re-captured 2026-12-16 at `b97b177f` (plan `addschoolglancecc`, after Phase 2): Home shows Charlotte Christian at 13 research areas and 597 source documents (19,763 bytes), verified byte for byte. `app-css/` unchanged (all four chunk hashes match); no Glance page changes (Charlotte Christian uses only existing shapes, and the project has no Charlotte Christian page); `As Built - Index.md` gained a refresh note |
 | Home, `app-css/app-1.css` | re-captured 2026-12-16 at `8c00b9c7` (plan `addschoolglancecannon`, after Phase 2): Home shows Cannon at 12 research areas and 598 source documents (19,763 bytes); `app-1.css` re-written because it was one rule behind the app (`table.compare-pin-table`, from #590), chunks 2–4 identical; both verified byte for byte. No Glance page changes (Cannon uses only existing shapes, and the project has no Cannon school page); `As Built - Index.md` gained a refresh note |
@@ -761,7 +762,7 @@ The same table is in the design project as `As Built - Index.md`.
 | Compare Schools - Faith & Spiritual Life | new 2026-11-30 (plan `faithcompare`): designed first, then given the dashed NOT STATED chip at the English review; re-captured from the built app at `d55507de` with Home and the three Faith & Spiritual Life section files (the section header's Compare button), and `app-css/` chunks 2–4 for the `.mark-gap` rule |
 | Compare Schools - Learning Support | designed 2026-12-07 (plan `lscompare`), then re-captured from the built app at `261c6a46` after Phase 2 (40,702 bytes; all sixteen rows and six group headings, nothing folded), with Home (the Learning Support cell) and Learning Support Section Redesign (the section header's Compare button); all three verified byte for byte; `app-css/` chunks unchanged; designed again 2026-12-19 (plan `lsentrance`: the Entrance testing row reads Part of admissions / the ADMISSIONS chip and its legend line) and re-captured at `f40f57f3`, verified byte for byte |
 | Compare Schools - Admissions | designed 2026-12-08 (plan `admissionscompare`), then re-captured from the built app at `67712037` after Phase 2 (77,850 bytes; all nineteen rows and five group headings, nothing folded), with Home (Admissions second in the grid); both verified byte for byte; `app-css/` chunks unchanged · Home re-captured the same day from `c946a0ce`, once Admissions opened on the six default schools like College Support (user) |
-| Compare Schools - Financial Aid & Tuition, Compare Schools - Summer Programs, Compare Schools - After School | new 2026-12-06 (plan `k8compare`): designed first on captures of `92ca09d6` with the Trinity Episcopal and Charlotte Prep columns, the "Ends at grade 8" / "Starts at grade 9" cell and its footnote drawn in (the user accepted the look), then re-captured from the built app at `cd51b5ba` with every school selected, unfolded (`--cap 200000`), verified byte for byte |
+| Compare Schools - Financial Aid & Tuition, Compare Schools - Summer Programs, Compare Schools - After School | new 2026-12-06 (plan `k8compare`): designed first on captures of `92ca09d6` with the Trinity Episcopal and Charlotte Prep columns, the "Ends at grade 8" / "Starts at grade 9" cell and its footnote drawn in (the user accepted the look), then re-captured from the built app at `cd51b5ba` with every school selected, unfolded (`--cap 200000`), verified byte for byte; Compare Schools - Summer Programs re-captured 2026-12-20 at `e6181474` (plan `schedulebuilder`) |
 | School Page (K-8) | designed 2026-12-06 (plan `k8compare`) with the Compare buttons and stat tiles on After School, Summer Programs and Financial Aid & Tuition, then re-captured from the built app at `cd51b5ba` (53,931 bytes), verified byte for byte; `app-css/` chunks 2–4 re-written the same day for `.mark-span-na` |
 | School at a Glance Section - Charlotte Latin | added 2026-12-15 (plan `addschoolglancelatin`): a school variant page. The linked grid-cell title (Latin's "Vision2020 campaign", and the "Vision2020 ends" entry) was drawn on it first, from a capture at `67e2423c`, then built and re-captured at `06b92d16` (35,774 bytes, unfolded), with its `compat.json` page entry; verified byte for byte. After Phase 2, *Home* was re-captured at `00cc6293` (Charlotte Latin 12 research areas, 595 source documents) and verified byte for byte; both Glance pages re-captured byte-identical, so they were not re-written; `As Built - Index.md` gained this page's row and a refresh note. |
 | School at a Glance Section | re-captured 2026-12-15 at `06b92d16` (38,069 bytes, plan `addschoolglancelatin`): Country Day's "Annual report" cell removed (user); verified byte for byte. Earlier: designed 2026-12-14 (plan `addschoolglanceccd`) and approved; the scroll boxes, two-up closed layout and shorter scroll windows designed at the English review; re-captured from the built app at `329a8dc5` (41,644 bytes, unfolded), with Home (15 areas); `app-css/` re-written as four 44 KB chunks; all verified byte for byte. Providence Day School and School Page (K-8) unchanged: neither school holds the area. Designed again and re-captured at `13476c7e` (41,973 bytes): the first card retitled Students & Campus and the NOT STATED legend in every card with a gap; re-captured after the review at `7fb3f316` (41,989 bytes); the section lead removed (user, 2026-12-15), edited out of the page first, then re-captured at `e5acdc5f` (41,602 bytes) and verified byte for byte; the same day (plan-free review session, user 2026-12-15) drawn again without Families Who Stay and Ask the School, with the alumni tile and the linked Bold Visionary Plan, then re-captured at `36139407` (38,903 bytes, five cards) with `app-css/app-4.css` (21,454 bytes, adds `.sg-entry-link`), both verified byte for byte |

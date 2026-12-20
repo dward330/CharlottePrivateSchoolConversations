@@ -119,12 +119,13 @@ const HEADLESS = has('--headless')
 const CSS_CHUNK_MAX = 44 * 1024
 const FILE_CAP = Number(val('--cap', String(40 * 1024)))
 // The largest single file proven to write to the design project and verify
-// byte for byte: Providence Day School, 97,279 bytes, written with
-// publish_files from disk and checked by design:verify on 2026-12-16 (plan
-// `addschoolglancepd`; 88,586 on 2026-12-04, plan `designmove`). A component
+// byte for byte: Providence Day School, 97,882 bytes, written with
+// publish_files from disk and checked by design:verify on 2026-12-20 (plan
+// `schedulebuilder`; 97,279 on 2026-12-16, plan `addschoolglancepd`; 88,586 on
+// 2026-12-04, plan `designmove`). A component
 // file is never split: the editor cannot edit markup pulled in from another
 // file (<dc-import>), so a page split across files is read-only below the split. Past this size the capture still writes, and warns.
-const ONE_FILE_PROVEN = 97279
+const ONE_FILE_PROVEN = 97882
 // The design project: a Claude artifact since 2026-12-04 (plan `designmove`).
 const DESIGN_ARTIFACT = 'https://claude.ai/artifact/D5AVGBQ3UNbK1AgznrDZcd'
 /** A page's link inside the artifact: #page- + its path minus .dc.html, every other character → '-'. */
