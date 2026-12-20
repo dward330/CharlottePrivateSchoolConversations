@@ -963,7 +963,6 @@
       "of": "2700b011",
       "at": [
         "charlotte-christian:families.headline",
-        "charlotte-catholic:families.headline",
         "covenant-day:families.headline",
         "carmel-christian:families.headline",
         "hickory-grove-christian:families.headline",
@@ -2548,6 +2547,14 @@
       "t": "स्कूल के पेज इसे Diocese of Charlotte और MACS से जोड़ते हैं। वे किसी एक प्रायोजक पल्ली का नाम नहीं लेते।"
     },
     {
+      "text": "What the school’s pages, and the MACS admissions pages it sends families to, say about faith when you apply and once you enroll, and what they leave unsaid.",
+      "of": "48e1ed45",
+      "at": [
+        "charlotte-catholic:families.headline"
+      ],
+      "t": "आवेदन करते समय और नामांकन के बाद आस्था के बारे में स्कूल के पेज, और वे MACS प्रवेश पेज जहाँ स्कूल परिवारों को भेजता है, क्या कहते हैं, और क्या नहीं कहते।"
+    },
+    {
       "text": "Students of other faiths",
       "of": "c07a5095",
       "at": [
@@ -2572,12 +2579,12 @@
       "t": "परिवार की आस्था"
     },
     {
-      "text": "The school’s public pages do not say whether a family must be Catholic to apply.",
-      "of": "614af5c2",
+      "text": "MACS handles admissions. In its priority round, participating Catholics come ahead of non-participating Catholic and community families, who come last.",
+      "of": "4e8d99fc",
       "at": [
         "charlotte-catholic:families.groups[0].rows[1].detail"
       ],
-      "t": "स्कूल के सार्वजनिक पेजों में यह नहीं बताया गया है कि आवेदन करने के लिए परिवार का कैथोलिक होना ज़रूरी है या नहीं।"
+      "t": "प्रवेश का काम MACS संभालता है। उसके प्राथमिकता राउंड में सक्रिय कैथोलिक, ग़ैर-सक्रिय कैथोलिक और समुदाय के परिवारों से पहले आते हैं; ये परिवार सबसे आख़िर में आते हैं।"
     },
     {
       "text": "Pastor’s letter or parish proof",
@@ -2588,12 +2595,12 @@
       "t": "पल्ली पुरोहित का पत्र या पल्ली (parish) का प्रमाण"
     },
     {
-      "text": "The public pages do not say whether admission asks for a pastor’s letter or proof of parish membership.",
-      "of": "8917a530",
+      "text": "For priority placement and the Catholic tuition rate, MACS asks Catholic families for a Parish Participation Voucher signed by their pastor.",
+      "of": "2a9bdb85",
       "at": [
         "charlotte-catholic:families.groups[0].rows[2].detail"
       ],
-      "t": "सार्वजनिक पेजों में यह नहीं बताया गया है कि प्रवेश के लिए पल्ली पुरोहित (pastor) का पत्र या पल्ली की सदस्यता का प्रमाण माँगा जाता है या नहीं।"
+      "t": "प्राथमिकता वाले प्रवेश और कैथोलिक ट्यूशन दर के लिए MACS कैथोलिक परिवारों से उनके पास्टर द्वारा हस्ताक्षरित Parish Participation Voucher माँगता है।"
     },
     {
       "text": "Family Covenant Agreement",
@@ -3179,12 +3186,12 @@
       "t": "वे प्रश्न जिनका उत्तर स्कूल के सार्वजनिक पेज नहीं देते, ताकि आप उन्हें स्कूल के दौरे या इंटरव्यू में पूछ सकें।"
     },
     {
-      "text": "Must a family be Catholic, or belong to a parish, to apply through MACS?",
-      "of": "4655c0a9",
+      "text": "Beyond the parish voucher for Catholic priority, does the MACS application ask about a family’s faith?",
+      "of": "48fe4e34",
       "at": [
         "charlotte-catholic:ask.questions[0]"
       ],
-      "t": "क्या MACS के ज़रिए आवेदन करने के लिए परिवार का कैथोलिक होना, या किसी पल्ली का सदस्य होना ज़रूरी है?"
+      "t": "कैथोलिक प्राथमिकता के लिए पल्ली वाउचर के अलावा, क्या MACS का आवेदन परिवार की आस्था के बारे में कुछ पूछता है?"
     },
     {
       "text": "Does a non-Catholic student take the same theology courses?",

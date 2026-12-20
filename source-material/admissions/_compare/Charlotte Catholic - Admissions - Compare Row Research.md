@@ -65,3 +65,9 @@ Notes:
   profiles were not used.
 - 2026-12-08: the draft table added TK, kindergarten and 6th-grade date and test rows. They do not apply here because Charlotte Catholic serves grades 9–12, so every one of those cells is "Starts at grade 9". No new research was needed.
 - 2026-12-08 (plan `admissionscompare`, implement review): the decision date is printed as "March 15th" with no year, inside the round whose deadline is the "last day in February 2027". The Compare cell keeps the date as printed (`Mar 15`), and its sub-line names the 2027 priority round, so a reader is not left to assume the date recurs every year.
+
+### Re-verification 2026-12-19 (/admissions-refresh)
+
+- Superseded by `source-material/admissions/charlotte-catholic/Charlotte Catholic - Admissions - Grade-by-Grade Application Plans.md` once the guide ships (plan `cchsadmissions`). This record is kept as history, as Carmel Christian's, Cannon's and Gaston Day's are.
+- All four URLs above were re-read in Claude in Chrome on 2026-12-19 and are live. Every cell's supporting quote still reads the same: the 2027-2028 priority round ("last day in February 2027", "March 15th"), $120 per student, $150 per new student, "Principal and Teacher Recommendations for all 6th - 12th", "ABC Testing for all PK4-8th", the priority classes, and the family-tour sentence. No cell moves.
+- New since 2026-12-08: the school calendar lists an "HS Placement Test" on February 20, 2027, which the curriculum page ties to 9th-grade course placement, not admission. `adm-test-9` stays "None".

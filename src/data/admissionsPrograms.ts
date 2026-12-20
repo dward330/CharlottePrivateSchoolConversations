@@ -32,8 +32,8 @@
 //
 // The card is optional, and a school with no admissions research simply has no
 // entry — the section then does not render at all, which is the honest outcome
-// for a school whose process was never researched. Six of the eleven schools
-// are in exactly that position today.
+// for a school with no guide. One of the thirteen schools (Davidson Day) has no
+// guide today; its admissions research feeds Compare only.
 
 /* ---------------------------------------------------------------- shared -- */
 
@@ -310,6 +310,13 @@ const TITLE_OVERRIDES: Record<string, Partial<Record<AdmissionsCardKey, string>>
   'gaston-day': {
     guide: 'Grade-by-Grade Application Guide — Preschool/Pre-K · K–4 · 5–8 · 9–12',
   },
+  // Charlotte Catholic is a 9–12 school, and MACS (the diocese's school system)
+  // runs ONE admission process for every grade it takes, so its grade band is
+  // 9–12 whole. International students have their own path, for grades 9–10
+  // only, and ship as a second band, as Hickory Grove's International band does.
+  'charlotte-catholic': {
+    guide: 'Grade-by-Grade Application Guide — 9–12 · International',
+  },
 }
 
 /**
@@ -358,19 +365,20 @@ import { charlottePrep } from './admissionsPrograms/charlotte-prep.ts'
 import { carmelChristian } from './admissionsPrograms/carmel-christian.ts'
 import { cannon } from './admissionsPrograms/cannon.ts'
 import { gastonDay } from './admissionsPrograms/gaston-day.ts'
+import { charlotteCatholic } from './admissionsPrograms/charlotte-catholic.ts'
 
 /**
- * ELEVEN schools, not thirteen. **The other two are deliberately absent.**
+ * TWELVE schools, not thirteen. **The other one is deliberately absent.**
  *
  * The topic infrastructure is school-agnostic, but a guide ships for Providence
  * Day, Charlotte Country Day, Charlotte Christian, Charlotte Latin, Covenant
  * Day, Hickory Grove Christian, Trinity Episcopal, Charlotte Prep, Carmel
- * Christian, Cannon and Gaston Day only. The other two (Charlotte Catholic and
- * Davidson Day) hold Admissions Compare cells from a live-page record under
+ * Christian, Cannon, Gaston Day and Charlotte Catholic only. The other one
+ * (Davidson Day) holds Admissions Compare cells from a live-page record under
  * `source-material/admissions/_compare/`, whose `_` prefix keeps the ingest out
  * of it. With no source files under `source-material/admissions/<school>/`, the
- * topic has no `doc_count` for those schools, so `topicsForSchool()` never
- * yields it and the Admissions section does not render on their pages at all.
+ * topic has no `doc_count` for that school, so `topicsForSchool()` never
+ * yields it and the Admissions section does not render on its page at all.
  *
  * Adding a stub entry here would be actively wrong: an entry that exists but is
  * empty is still truthy, which is exactly the failure the card-list guard in
@@ -389,6 +397,7 @@ const PROGRAMS: Record<string, AdmissionsProgram> = {
   'carmel-christian': carmelChristian,
   cannon,
   'gaston-day': gastonDay,
+  'charlotte-catholic': charlotteCatholic,
 }
 
 /* ---------------------------------------------------------- translations -- */

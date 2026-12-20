@@ -37,7 +37,12 @@ never shipped empty.
 ## Rules
 
 - **Only the school's own public pages are evidence.** No third-party page and no church
-  site. Every card's `sources` lists the specific pages, never a bare homepage.
+  site. Every card's `sources` lists the specific pages, never a bare homepage. One
+  recorded exception, for one school only: Charlotte Catholic's What It Asks of Families
+  cites the MACS Apply Now page for two admission facts (the parish voucher and the
+  priority order), because the school's own admissions page hands admissions to MACS and
+  the Admissions guide beside it prints both (plan `cchsadmissions`, review pass 1, the
+  developer's pick, 2026-12-19). It is not a general rule for other schools.
 - **Belief statements are verbatim and whole.** `beliefs.articles` holds the statement of
   faith one article per string, char-for-char, in page order, with no summary and no
   comment. Nothing is softened or left out, with one exception: the site is rated E for

@@ -9,6 +9,7 @@ Consolidated, cheap-to-read markdown distilled from the raw PDFs in `source-mate
 
 - [Cannon School](admissions/cannon.md) — 1 docs
 - [Carmel Christian School](admissions/carmel-christian.md) — 1 docs
+- [Charlotte Catholic High School](admissions/charlotte-catholic.md) — 1 docs
 - [Charlotte Christian School](admissions/charlotte-christian.md) — 2 docs
 - [Charlotte Country Day School](admissions/charlotte-country-day.md) — 3 docs
 - [Charlotte Latin School](admissions/charlotte-latin.md) — 2 docs
@@ -203,4 +204,4 @@ Consolidated, cheap-to-read markdown distilled from the raw PDFs in `source-mate
 
 
 ## Data layer
-- `src/data/schools.json` — 617 documents across 15 topics and 13 schools.
+- `src/data/schools.json` — 618 documents across 15 topics and 13 schools.

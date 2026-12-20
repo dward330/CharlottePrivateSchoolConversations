@@ -16,6 +16,7 @@
         "providence-day:guide.cycle",
         "charlotte-latin:guide.cycle",
         "charlotte-christian:guide.cycle",
+        "charlotte-catholic:guide.cycle",
         "charlotte-country-day:guide.cycle",
         "cannon:guide.cycle",
         "covenant-day:guide.cycle",
@@ -781,6 +782,7 @@
         "providence-day:guide.bands[0].checklistRows[7].action",
         "providence-day:guide.bands[1].checklistRows[5].action",
         "providence-day:guide.bands[2].checklistRows[5].action",
+        "charlotte-catholic:guide.bands[1].checklistRows[4].action",
         "charlotte-country-day:guide.bands[0].checklistRows[8].action",
         "charlotte-country-day:guide.bands[1].checklistRows[7].action",
         "charlotte-country-day:guide.bands[2].checklistRows[8].action"
@@ -1274,6 +1276,7 @@
         "providence-day:guide.aid.title",
         "charlotte-latin:guide.aid.title",
         "charlotte-christian:guide.aid.title",
+        "charlotte-catholic:guide.aid.title",
         "charlotte-country-day:guide.aid.title",
         "cannon:guide.aid.title",
         "covenant-day:guide.aid.title",
@@ -1298,6 +1301,7 @@
         "providence-day:guide.aid.button",
         "charlotte-latin:guide.aid.button",
         "charlotte-christian:guide.aid.button",
+        "charlotte-catholic:guide.aid.button",
         "charlotte-country-day:guide.aid.button",
         "cannon:guide.aid.button",
         "covenant-day:guide.aid.button",
@@ -1315,6 +1319,7 @@
         "providence-day:guide.comparison.kicker",
         "charlotte-latin:guide.comparison.kicker",
         "charlotte-christian:guide.comparison.kicker",
+        "charlotte-catholic:guide.comparison.kicker",
         "charlotte-country-day:guide.comparison.kicker",
         "cannon:guide.comparison.kicker",
         "covenant-day:guide.comparison.kicker",
@@ -1332,6 +1337,7 @@
         "providence-day:guide.comparison.title",
         "charlotte-latin:guide.comparison.title",
         "charlotte-christian:guide.comparison.title",
+        "charlotte-catholic:guide.comparison.title",
         "charlotte-country-day:guide.comparison.title",
         "cannon:guide.comparison.title",
         "covenant-day:guide.comparison.title",
@@ -1456,6 +1462,7 @@
         "providence-day:guide.contacts.kicker",
         "charlotte-latin:guide.contacts.kicker",
         "charlotte-christian:guide.contacts.kicker",
+        "charlotte-catholic:guide.contacts.kicker",
         "charlotte-country-day:guide.contacts.kicker",
         "cannon:guide.contacts.kicker",
         "covenant-day:guide.contacts.kicker",
@@ -1474,6 +1481,7 @@
         "charlotte-latin:guide.comparison.rows[1].cells.tkk",
         "charlotte-latin:guide.contacts.title",
         "charlotte-christian:guide.contacts.title",
+        "charlotte-catholic:guide.contacts.title",
         "charlotte-country-day:guide.contacts.title",
         "covenant-day:guide.contacts.title",
         "carmel-christian:guide.contacts.title",
@@ -1566,6 +1574,7 @@
         "providence-day:guide.checklist.aidPanel.kicker",
         "charlotte-latin:guide.checklist.aidPanel.kicker",
         "charlotte-christian:guide.checklist.aidPanel.kicker",
+        "charlotte-catholic:guide.checklist.aidPanel.kicker",
         "charlotte-country-day:guide.checklist.aidPanel.kicker",
         "cannon:guide.checklist.aidPanel.kicker",
         "covenant-day:guide.checklist.aidPanel.kicker",
@@ -1597,6 +1606,7 @@
         "providence-day:guide.checklist.contactPanel.kicker",
         "charlotte-latin:guide.checklist.contactPanel.kicker",
         "charlotte-christian:guide.checklist.contactPanel.kicker",
+        "charlotte-catholic:guide.checklist.contactPanel.kicker",
         "charlotte-country-day:guide.checklist.contactPanel.kicker",
         "covenant-day:guide.checklist.contactPanel.kicker",
         "carmel-christian:guide.checklist.contactPanel.kicker",
@@ -1862,6 +1872,7 @@
         "charlotte-latin:guide.bands[1].steps[5].title",
         "charlotte-latin:guide.bands[2].steps[6].title",
         "charlotte-latin:guide.bands[3].steps[6].title",
+        "charlotte-catholic:guide.comparison.rows[1].label",
         "gaston-day:guide.comparison.rows[1].label"
       ]
     },
@@ -3851,6 +3862,7 @@
       "of": "7e9ff507",
       "at": [
         "charlotte-christian:guide.comparison.rows[3].label",
+        "charlotte-catholic:guide.comparison.rows[5].label",
         "trinity-episcopal:guide.comparison.rows[5].label"
       ]
     },
@@ -4166,6 +4178,1114 @@
       "of": "af4b1407",
       "at": [
         "charlotte-christian:guide.checklist.disclaimer"
+      ]
+    },
+    {
+      "t": "Chwazi nivo kote pitit ou ap antre a epi gid la ap adapte tèt li: etap yo nan lòd, dat limit 2027–28 yo, ak yon lis kontwòl ou ka enprime pou pote avè w. Se Mecklenburg Area Catholic Schools (MACS) ki jere admisyon pou Charlotte Catholic. Aplikasyon pou klas 9–12 yo dwe rive anvan dènye jou fevriye 2027 pou tou priyorite a. Elèv entènasyonal yo aplike pou klas 9 ak 10 sèlman.",
+      "of": "2fdf6613",
+      "at": [
+        "charlotte-catholic:guide.headline"
+      ]
+    },
+    {
+      "t": "Fen fevriye 2027",
+      "of": "e54905b7",
+      "at": [
+        "charlotte-catholic:guide.stats[0].value",
+        "charlotte-catholic:guide.bands[0].deadlines[1].value",
+        "charlotte-catholic:guide.bands[0].steps[2].tag",
+        "charlotte-catholic:guide.bands[0].steps[3].tag",
+        "charlotte-catholic:guide.bands[0].steps[4].tag",
+        "charlotte-catholic:guide.bands[0].steps[5].tag",
+        "charlotte-catholic:guide.bands[0].checklistRows[2].due",
+        "charlotte-catholic:guide.bands[0].checklistRows[3].due",
+        "charlotte-catholic:guide.bands[0].checklistRows[4].due"
+      ]
+    },
+    {
+      "t": "dat limit priyorite: aplikasyon ak lis kontwòl la fin konplè",
+      "of": "e8743ea7",
+      "at": [
+        "charlotte-catholic:guide.stats[0].label",
+        "charlotte-catholic:guide.bands[0].deadlines[1].label"
+      ]
+    },
+    {
+      "t": "15 mas",
+      "of": "c2f83e0f",
+      "at": [
+        "charlotte-catholic:guide.stats[1].value",
+        "charlotte-catholic:guide.bands[0].deadlines[2].value",
+        "charlotte-catholic:guide.bands[0].steps[7].tag",
+        "charlotte-catholic:guide.bands[0].checklistRows[6].due",
+        "cannon:guide.bands[0].deadlines[3].value",
+        "cannon:guide.bands[0].checklistRows[10].due",
+        "cannon:guide.bands[1].deadlines[3].value",
+        "cannon:guide.bands[1].checklistRows[9].due"
+      ]
+    },
+    {
+      "t": "desizyon tou priyorite a pa imèl",
+      "of": "1edff208",
+      "at": [
+        "charlotte-catholic:guide.stats[1].label",
+        "charlotte-catholic:guide.bands[0].deadlines[2].label"
+      ]
+    },
+    {
+      "t": "$120",
+      "of": "2a17a2a4",
+      "at": [
+        "charlotte-catholic:guide.stats[2].value"
+      ]
+    },
+    {
+      "t": "frè aplikasyon, pou chak elèv",
+      "of": "61f17ceb",
+      "at": [
+        "charlotte-catholic:guide.stats[2].label"
+      ]
+    },
+    {
+      "t": "Se MACS ki jere admisyon.",
+      "of": "1ba166e9",
+      "at": [
+        "charlotte-catholic:guide.rules[0].title"
+      ]
+    },
+    {
+      "t": "Mecklenburg Area Catholic Schools okipe chak aplikasyon. Yon dosye konplè sèlman lè chak bagay ki sou lis kontwòl la, chak rekòmandasyon ak chak dosye fin rive.",
+      "of": "4bea3a90",
+      "at": [
+        "charlotte-catholic:guide.rules[0].text"
+      ]
+    },
+    {
+      "t": "Yon tou priyorite, apre sa admisyon kontinyèl.",
+      "of": "2ff6e794",
+      "at": [
+        "charlotte-catholic:guide.rules[1].title"
+      ]
+    },
+    {
+      "t": "Tou priyorite a fèmen dènye jou fevriye 2027. Apre sa, admisyon an kontinyèl toutotan gen plas ki rete.",
+      "of": "0d31772e",
+      "at": [
+        "charlotte-catholic:guide.rules[1].text"
+      ]
+    },
+    {
+      "t": "Klas 9–12 swiv yon sèl pwosesis. Vizite lekòl la, apre sa kòmanse aplikasyon sou entènèt la epi peye frè $120 la. Lè sa a, pòtay MACS ou a montre yon lis kontwòl: dosye, fòm, yon voucher parwas si w Katolik, ak de rekòmandasyon. Tout bagay sa yo dwe rive anvan dènye jou fevriye 2027. Desizyon yo rive pa imèl 15 mas, epi enskripsyon louvri 16 mas 2027. Pou elèv klas 9 yo, plasman nan kou yo itilize tou HS Placement Test la. Elèv entènasyonal yo swiv pwòp chemen pa yo, pou klas 9 ak 10 sèlman.",
+      "of": "66acaec9",
+      "at": [
+        "charlotte-catholic:guide.spineNote"
+      ]
+    },
+    {
+      "t": "Klas 9–12",
+      "of": "3699581c",
+      "at": [
+        "charlotte-catholic:guide.bands[0].label",
+        "charlotte-catholic:guide.comparison.rows[2].cells.g912"
+      ]
+    },
+    {
+      "t": "Tou priyorite MACS",
+      "of": "ec88082f",
+      "at": [
+        "charlotte-catholic:guide.bands[0].sublabel"
+      ]
+    },
+    {
+      "t": "Klas 9–12 — Plan aplikasyon",
+      "of": "46fb0c11",
+      "at": [
+        "charlotte-catholic:guide.bands[0].title"
+      ]
+    },
+    {
+      "t": "Dènye lendi oktòb",
+      "of": "1df5d422",
+      "at": [
+        "charlotte-catholic:guide.bands[0].deadlines[0].value",
+        "charlotte-catholic:guide.bands[0].steps[1].tag",
+        "charlotte-catholic:guide.bands[0].checklistRows[1].due"
+      ]
+    },
+    {
+      "t": "aplikasyon 2027–28 yo louvri",
+      "of": "eddbb912",
+      "at": [
+        "charlotte-catholic:guide.bands[0].deadlines[0].label"
+      ]
+    },
+    {
+      "t": "16 mas 2027",
+      "of": "a5b06367",
+      "at": [
+        "charlotte-catholic:guide.bands[0].deadlines[3].value",
+        "charlotte-catholic:guide.bands[0].steps[8].tag",
+        "charlotte-catholic:guide.bands[0].checklistRows[7].due",
+        "carmel-christian:guide.bands[1].deadlines[2].value",
+        "carmel-christian:guide.bands[2].deadlines[2].value"
+      ]
+    },
+    {
+      "t": "enskripsyon louvri pou elèv yo aksepte yo",
+      "of": "0f856e40",
+      "at": [
+        "charlotte-catholic:guide.bands[0].deadlines[3].label"
+      ]
+    },
+    {
+      "t": "Vizite lekòl la",
+      "of": "e12dcc74",
+      "at": [
+        "charlotte-catholic:guide.bands[0].steps[0].title",
+        "carmel-christian:guide.bands[0].steps[0].title",
+        "carmel-christian:guide.bands[0].checklistRows[0].action",
+        "carmel-christian:guide.bands[1].steps[0].title",
+        "carmel-christian:guide.bands[1].checklistRows[0].action",
+        "carmel-christian:guide.bands[2].steps[0].title",
+        "carmel-christian:guide.bands[2].checklistRows[0].action"
+      ]
+    },
+    {
+      "t": "nenpòt ki lè",
+      "of": "aef94486",
+      "at": [
+        "charlotte-catholic:guide.bands[0].steps[0].tag",
+        "gaston-day:guide.bands[0].steps[0].tag",
+        "gaston-day:guide.bands[1].steps[0].tag",
+        "gaston-day:guide.bands[2].steps[0].tag",
+        "gaston-day:guide.bands[3].steps[0].tag"
+      ]
+    },
+    {
+      "t": "Lekòl la rekòmande yon **vizit an fanmi** nan Charlotte Catholic. Pou fikse youn, kontakte **Jane Carano** nan **jscarano@charlottecatholic.com** oswa **704-543-1127**. Lekòl MACS yo fè **pòt ouvè chak otòn**. Pa gen okenn pwochen dat ki afiche, kidonk mande pou yo mete w sou lis imèl MACS ki anonse yo.",
+      "of": "7ad7b694",
+      "at": [
+        "charlotte-catholic:guide.bands[0].steps[0].detail"
+      ]
+    },
+    {
+      "t": "Kòmanse aplikasyon sou entènèt la",
+      "of": "9363c435",
+      "at": [
+        "charlotte-catholic:guide.bands[0].steps[1].title"
+      ]
+    },
+    {
+      "t": "Aplikasyon yo louvri **dènye lendi nan mwa oktòb**. Aplike sou entènèt atravè MACS epi peye **frè aplikasyon $120 la** pou chak elèv. Apre sa, konekte ankò nan **pòtay MACS** ou a pou w wè **lis kontwòl** dokiman pou w telechaje yo. Aplikasyon an avanse sèlman lè chak bagay ki sou lis kontwòl la fin fèt.",
+      "of": "6aeb5b86",
+      "at": [
+        "charlotte-catholic:guide.bands[0].steps[1].detail"
+      ]
+    },
+    {
+      "t": "Telechaje voucher parwas la",
+      "of": "e744627e",
+      "at": [
+        "charlotte-catholic:guide.bands[0].steps[2].title"
+      ]
+    },
+    {
+      "t": "Pou **plasman priyorite** ak **pri frè eskolè pou Katolik ki patisipe**, pastè w la siyen **Parish Participation Voucher** la, ki sou lis kontwòl la. Telechaje l **anvan dat limit priyorite a**. Si yon frè oswa yon sè nan yon lekòl MACS deja gen yon voucher nan dosye a, ou pa bezwen yon lòt. Yon fanmi Katolik k ap demenaje Charlotte ka itilize voucher la oswa yon **lèt pastè li kounye a**.",
+      "of": "d9b3f155",
+      "at": [
+        "charlotte-catholic:guide.bands[0].steps[2].detail"
+      ]
+    },
+    {
+      "t": "Konplete lis kontwòl la",
+      "of": "05aa6d45",
+      "at": [
+        "charlotte-catholic:guide.bands[0].steps[3].title"
+      ]
+    },
+    {
+      "t": "Telechaje **ak nesans** lan, **sètifika batèm** nan, **dosye vaksen** an ak **fòm sante dyosèz la**, yon doktè ranpli epi siyen. Ajoute **kanè ane sa a ak ane pase a** ak **nòt tès estanda yo**. Si w pa gen dosye sa yo, yon **Student Record Release Request** pèmèt lekòl pitit ou a kounye a telechaje yo. Mete yon **IEP** si genyen youn.",
+      "of": "bc3e10ed",
+      "at": [
+        "charlotte-catholic:guide.bands[0].steps[3].detail"
+      ]
+    },
+    {
+      "t": "Mande de rekòmandasyon",
+      "of": "ec01ae2c",
+      "at": [
+        "charlotte-catholic:guide.bands[0].steps[4].title"
+      ]
+    },
+    {
+      "t": "Yon **rekòmandasyon direktè lekòl**, direktè a, direktè adjwen an oswa konseye a ranpli l. Ak yon **rekòmandasyon pwofesè**, yon pwofesè ranpli l. Toude voye atravè lyen ki nan pòtay ou a.",
+      "of": "6b6e9b54",
+      "at": [
+        "charlotte-catholic:guide.bands[0].steps[4].detail"
+      ]
+    },
+    {
+      "t": "Respekte dat limit priyorite a",
+      "of": "45e83c71",
+      "at": [
+        "charlotte-catholic:guide.bands[0].steps[5].title"
+      ]
+    },
+    {
+      "t": "Aplikasyon an ak lis kontwòl la dwe **konplè anvan dènye jou fevriye 2027** pou yo fè pati **tou priyorite a**. Apre sa, admisyon an **kontinyèl**: yo revize aplikasyon yo toutotan gen plas ki rete. Rele **704-370-3273** pou mande si gen plas.",
+      "of": "62a3b667",
+      "at": [
+        "charlotte-catholic:guide.bands[0].steps[5].detail"
+      ]
+    },
+    {
+      "t": "HS Placement Test (klas 9)",
+      "of": "2d2aec2e",
+      "at": [
+        "charlotte-catholic:guide.bands[0].steps[6].title"
+      ]
+    },
+    {
+      "t": "20 fevriye 2027",
+      "of": "be73799d",
+      "at": [
+        "charlotte-catholic:guide.bands[0].steps[6].tag",
+        "charlotte-catholic:guide.bands[0].checklistRows[5].due"
+      ]
+    },
+    {
+      "t": "Kalandriye lekòl la mete **HS Placement Test** la nan dat **20 fevriye 2027**, tout jounen an, epi yo poko anonse lè a. Tès sa a se pou **plasman nan kou yo**: kou elèv klas 9 yo baze sou **nòt lekòl mwayen**, **rezilta tès sa a** ak lòt dosye lekòl mwayen.",
+      "of": "4ad8fab4",
+      "at": [
+        "charlotte-catholic:guide.bands[0].steps[6].detail"
+      ]
+    },
+    {
+      "t": "Desizyon pa imèl",
+      "of": "efe09dd5",
+      "at": [
+        "charlotte-catholic:guide.bands[0].steps[7].title"
+      ]
+    },
+    {
+      "t": "Desizyon tou priyorite a rive **pa imèl 15 mas**. Aplikasyon nan admisyon kontinyèl la resevwa yon desizyon pa imèl youn apre lòt, lè yo fin revize yo. Yon òf ka se yon **akseptasyon**, yon **akseptasyon pwovizwa** (pou yon elèv ki poko a jou ak vaksen li yo) oswa yon **akseptasyon kondisyonèl**, ak **Academic Achievement Program** la pou sipò. Yon elèv ki kalifye ka resevwa pito yon plas sou **lis datant** lan, ki pa kontinye nan ane apre a.",
+      "of": "4c401ecb",
+      "at": [
+        "charlotte-catholic:guide.bands[0].steps[7].detail"
+      ]
+    },
+    {
+      "t": "Asire plas la",
+      "of": "582a4894",
+      "at": [
+        "charlotte-catholic:guide.bands[0].steps[8].title"
+      ]
+    },
+    {
+      "t": "Enskripsyon louvri **16 mas 2027** pou elèv yo aksepte yo. Fini etap enskripsyon yo **anvan dat yo ba ou a**, ak yon **depo enskripsyon ki pa ranbousab**. Pou 2026–27, Continuous Enrollment Fee a te **$150 pou chak nouvo elèv**. Yon plas ou pa asire alè ka ale bay yon elèv ki sou lis datant lan, oswa li ka gen yon frè reta. **Peman frè eskolè yo kòmanse an jen**, ak plizyè plan peman.",
+      "of": "e89789ee",
+      "at": [
+        "charlotte-catholic:guide.bands[0].steps[8].detail"
+      ]
+    },
+    {
+      "t": "Lòd priyorite a",
+      "of": "bdea01f7",
+      "at": [
+        "charlotte-catholic:guide.bands[0].watchOuts[0].kicker"
+      ]
+    },
+    {
+      "t": "Nan tou priyorite a, plas yo ale an premye bay **frè ak sè elèv MACS aktyèl yo**, apre sa bay **pitit anplwaye MACS yo**. Apre sa se **Katolik ki patisipe yo**: an premye moun ki nan parwas lekòl la oswa nan yon parwas ki pa gen lekòl, apre sa moun ki nan yon parwas ki gen pwòp lekòl li epi k ap aplike nan yon lòt lekòl. Katolik ki patisipe ki soti andeyò Konte Mecklenburg ak zòn ki toupre yo vin apre. **Fanmi Katolik ki pa patisipe ak fanmi kominote a** vin an dènye.",
+      "of": "3a51574d",
+      "at": [
+        "charlotte-catholic:guide.bands[0].watchOuts[0].text"
+      ]
+    },
+    {
+      "t": "Òf yo depann de ane eskolè sa a",
+      "of": "3b5d1a5a",
+      "at": [
+        "charlotte-catholic:guide.bands[0].watchOuts[1].kicker"
+      ]
+    },
+    {
+      "t": "Chak òf depann de si pitit ou a **fini ane eskolè kounye a** byen. MACS di ke **yo ka anile òf yo**.",
+      "of": "0c11dcc5",
+      "at": [
+        "charlotte-catholic:guide.bands[0].watchOuts[1].text"
+      ]
+    },
+    {
+      "t": "Options nan Charlotte Catholic",
+      "of": "7802ec31",
+      "at": [
+        "charlotte-catholic:guide.bands[0].watchOuts[2].kicker"
+      ]
+    },
+    {
+      "t": "Options se yon **pwogram akademik endividyalize ki modifye**. Yo ka konsidere yon elèv ki nouvo nan MACS pou pwogram sa a si lekòl la wè li ka **satisfè bezwen elèv la**. Yo mande yon **evalyasyon resan** (newopsikolojik, sikolojik oswa edikatif, nan 3 dènye ane yo).",
+      "of": "5cfba8e4",
+      "at": [
+        "charlotte-catholic:guide.bands[0].watchOuts[2].text"
+      ]
+    },
+    {
+      "t": "Konplete tout bagay anvan dènye jou fevriye 2027.",
+      "of": "207dc769",
+      "at": [
+        "charlotte-catholic:guide.bands[0].checklistCallout.lead"
+      ]
+    },
+    {
+      "t": "Se dat limit priyorite a pou aplikasyon an, lis kontwòl la ak toude rekòmandasyon yo. Desizyon yo rive pa imèl 15 mas, epi enskripsyon louvri 16 mas 2027. Apre dat limit la, admisyon an kontinyèl toutotan gen plas ki rete.",
+      "of": "8a255ad5",
+      "at": [
+        "charlotte-catholic:guide.bands[0].checklistCallout.text"
+      ]
+    },
+    {
+      "t": "Rezève yon vizit an fanmi",
+      "of": "f4a0c215",
+      "at": [
+        "charlotte-catholic:guide.bands[0].checklistRows[0].action"
+      ]
+    },
+    {
+      "t": "Jane Carano — jscarano@charlottecatholic.com · 704-543-1127.",
+      "of": "5e10f989",
+      "at": [
+        "charlotte-catholic:guide.bands[0].checklistRows[0].detail"
+      ]
+    },
+    {
+      "t": "Nenpòt ki lè",
+      "of": "fec295a6",
+      "at": [
+        "charlotte-catholic:guide.bands[0].checklistRows[0].due",
+        "gaston-day:guide.bands[0].checklistRows[0].due",
+        "gaston-day:guide.bands[1].checklistRows[0].due",
+        "gaston-day:guide.bands[2].checklistRows[0].due",
+        "gaston-day:guide.bands[3].checklistRows[0].due"
+      ]
+    },
+    {
+      "t": "Aplike sou entènèt epi peye frè aplikasyon $120 la",
+      "of": "a4698de5",
+      "at": [
+        "charlotte-catholic:guide.bands[0].checklistRows[1].action"
+      ]
+    },
+    {
+      "t": "Apre sa, konekte ankò nan pòtay MACS ou a pou w wè lis kontwòl ou a.",
+      "of": "5828a765",
+      "at": [
+        "charlotte-catholic:guide.bands[0].checklistRows[1].detail"
+      ]
+    },
+    {
+      "t": "Fanmi Katolik: telechaje Parish Participation Voucher la",
+      "of": "91d46bd4",
+      "at": [
+        "charlotte-catholic:guide.bands[0].checklistRows[2].action"
+      ]
+    },
+    {
+      "t": "Pastè w la siyen l, pou plasman priyorite ak pri frè eskolè pou Katolik.",
+      "of": "83dcf075",
+      "at": [
+        "charlotte-catholic:guide.bands[0].checklistRows[2].detail"
+      ]
+    },
+    {
+      "t": "Telechaje dokiman ki sou lis kontwòl la",
+      "of": "d4f2815d",
+      "at": [
+        "charlotte-catholic:guide.bands[0].checklistRows[3].action"
+      ]
+    },
+    {
+      "t": "Ak nesans ak sètifika batèm, dosye vaksen, fòm sante dyosèz la, kanè ak nòt tès (ane sa a ak ane pase a), nenpòt IEP.",
+      "of": "7e62b305",
+      "at": [
+        "charlotte-catholic:guide.bands[0].checklistRows[3].detail"
+      ]
+    },
+    {
+      "t": "Mande rekòmandasyon direktè lekòl la ak rekòmandasyon pwofesè a",
+      "of": "7d5511d0",
+      "at": [
+        "charlotte-catholic:guide.bands[0].checklistRows[4].action"
+      ]
+    },
+    {
+      "t": "Yo voye atravè lyen ki nan pòtay MACS ou a.",
+      "of": "543dfc47",
+      "at": [
+        "charlotte-catholic:guide.bands[0].checklistRows[4].detail"
+      ]
+    },
+    {
+      "t": "Klas 9: HS Placement Test la",
+      "of": "66276142",
+      "at": [
+        "charlotte-catholic:guide.bands[0].checklistRows[5].action"
+      ]
+    },
+    {
+      "t": "Pou plasman nan kou yo. Tout jounen an; yo poko anonse lè a.",
+      "of": "de39fb65",
+      "at": [
+        "charlotte-catholic:guide.bands[0].checklistRows[5].detail"
+      ]
+    },
+    {
+      "t": "Veye imèl desizyon an",
+      "of": "372b331a",
+      "at": [
+        "charlotte-catholic:guide.bands[0].checklistRows[6].action",
+        "carmel-christian:guide.bands[0].checklistRows[8].action",
+        "carmel-christian:guide.bands[1].checklistRows[7].action",
+        "carmel-christian:guide.bands[2].checklistRows[8].action",
+        "trinity-episcopal:guide.bands[0].checklistRows[7].action",
+        "trinity-episcopal:guide.bands[1].checklistRows[7].action",
+        "charlotte-prep:guide.bands[0].checklistRows[5].action",
+        "charlotte-prep:guide.bands[1].checklistRows[5].action"
+      ]
+    },
+    {
+      "t": "Tou priyorite. Aplikasyon kontinyèl yo resevwa repons lè yo fin revize yo.",
+      "of": "379376bd",
+      "at": [
+        "charlotte-catholic:guide.bands[0].checklistRows[6].detail"
+      ]
+    },
+    {
+      "t": "Enskri epi peye depo enskripsyon an",
+      "of": "43e53439",
+      "at": [
+        "charlotte-catholic:guide.bands[0].checklistRows[7].action"
+      ]
+    },
+    {
+      "t": "Pa ranbousab. $150 pou chak nouvo elèv nan 2026–27. Fini anvan dat yo ba ou a.",
+      "of": "0660bfcd",
+      "at": [
+        "charlotte-catholic:guide.bands[0].checklistRows[7].detail"
+      ]
+    },
+    {
+      "t": "Entènasyonal · Klas 9–10",
+      "of": "5432c85f",
+      "at": [
+        "charlotte-catholic:guide.bands[1].label"
+      ]
+    },
+    {
+      "t": "Viza F-1 · tès angle",
+      "of": "820c8253",
+      "at": [
+        "charlotte-catholic:guide.bands[1].sublabel"
+      ]
+    },
+    {
+      "t": "Elèv Entènasyonal — Klas 9–10",
+      "of": "6e4c8f7c",
+      "at": [
+        "charlotte-catholic:guide.bands[1].title"
+      ]
+    },
+    {
+      "t": "Klas 9–10",
+      "of": "38995b42",
+      "at": [
+        "charlotte-catholic:guide.bands[1].deadlines[0].value"
+      ]
+    },
+    {
+      "t": "sèl klas ki louvri pou elèv entènasyonal",
+      "of": "a3f16985",
+      "at": [
+        "charlotte-catholic:guide.bands[1].deadlines[0].label"
+      ]
+    },
+    {
+      "t": "TOEFL iBT 87",
+      "of": "aab3d0a5",
+      "at": [
+        "charlotte-catholic:guide.bands[1].deadlines[1].value"
+      ]
+    },
+    {
+      "t": "nòt minimòm · yo aksepte iTEP Slate ak TOEFL Junior tou",
+      "of": "26652373",
+      "at": [
+        "charlotte-catholic:guide.bands[1].deadlines[1].label"
+      ]
+    },
+    {
+      "t": "Peye tout an yon sèl fwa",
+      "of": "3a3ca213",
+      "at": [
+        "charlotte-catholic:guide.bands[1].deadlines[2].value",
+        "charlotte-catholic:guide.bands[1].steps[5].tag"
+      ]
+    },
+    {
+      "t": "frè eskolè entènasyonal · yo pa pibliye okenn dat limit",
+      "of": "0321a9bb",
+      "at": [
+        "charlotte-catholic:guide.bands[1].deadlines[2].label"
+      ]
+    },
+    {
+      "t": "Aplike epi voye dokiman yo",
+      "of": "d34131ad",
+      "at": [
+        "charlotte-catholic:guide.bands[1].steps[0].title"
+      ]
+    },
+    {
+      "t": "ak aplikasyon an",
+      "of": "76771438",
+      "at": [
+        "charlotte-catholic:guide.bands[1].steps[0].tag",
+        "charlotte-catholic:guide.bands[1].steps[1].tag",
+        "charlotte-catholic:guide.bands[1].steps[2].tag",
+        "charlotte-catholic:guide.bands[1].steps[3].tag",
+        "hickory-grove-christian:guide.bands[4].steps[2].tag",
+        "hickory-grove-christian:guide.bands[4].steps[3].tag"
+      ]
+    },
+    {
+      "t": "Voye **aplikasyon** an ak kopi **sètifika batèm nan ak ak nesans lan**. Ajoute **fòm sante a** ak **dosye vaksen an**. Voye **rezilta tès** de dènye ane yo, ane sa a ak ane pase a. Ajoute **rekòmandasyon direktè lekòl la ak pwofesè a** ak **relve nòt yo**.",
+      "of": "2469ebcd",
+      "at": [
+        "charlotte-catholic:guide.bands[1].steps[0].detail"
+      ]
+    },
+    {
+      "t": "Voye yon nòt tès angle",
+      "of": "75b69f68",
+      "at": [
+        "charlotte-catholic:guide.bands[1].steps[1].title",
+        "charlotte-catholic:guide.bands[1].checklistRows[1].action"
+      ]
+    },
+    {
+      "t": "MACS aksepte **iTEP Slate**, **TOEFL Junior** oswa **TOEFL iBT**. Nòt minimòm TOEFL iBT a se **87**. Yo pa bay okenn minimòm pou de lòt yo.",
+      "of": "4bf92b0f",
+      "at": [
+        "charlotte-catholic:guide.bands[1].steps[1].detail"
+      ]
+    },
+    {
+      "t": "Tradui chak dokiman an angle",
+      "of": "ab56358b",
+      "at": [
+        "charlotte-catholic:guide.bands[1].steps[2].title"
+      ]
+    },
+    {
+      "t": "Chak dokiman yo mande dwe **tradui an angle**.",
+      "of": "b9dc3102",
+      "at": [
+        "charlotte-catholic:guide.bands[1].steps[2].detail"
+      ]
+    },
+    {
+      "t": "Voye papye viza yo",
+      "of": "58ea4efc",
+      "at": [
+        "charlotte-catholic:guide.bands[1].steps[3].title",
+        "charlotte-catholic:guide.bands[1].checklistRows[3].action"
+      ]
+    },
+    {
+      "t": "Voye **Info Sheet for the I-20** la (fòm yon elèv bezwen pou l jwenn yon **viza etidyan F-1**) ak yon **Guardianship Appointment Letter**. Ajoute kopi **paspò** a, **viza etidyan** an ak **I-94** la, ak **prèv asirans sante**.",
+      "of": "ad1aec24",
+      "at": [
+        "charlotte-catholic:guide.bands[1].steps[3].detail"
+      ]
+    },
+    {
+      "t": "Desizyon an",
+      "of": "479ef2ba",
+      "at": [
+        "charlotte-catholic:guide.bands[1].steps[4].title"
+      ]
+    },
+    {
+      "t": "yo pa pibliye okenn dat",
+      "of": "eaeba3c4",
+      "at": [
+        "charlotte-catholic:guide.bands[1].steps[4].tag"
+      ]
+    },
+    {
+      "t": "Kandida entènasyonal yo fè pati **revizyon admisyon MACS la**. Yo pa pibliye okenn dat limit oswa dat desizyon apa pou elèv entènasyonal, kidonk mande biwo admisyon an.",
+      "of": "6d8fbbb0",
+      "at": [
+        "charlotte-catholic:guide.bands[1].steps[4].detail"
+      ]
+    },
+    {
+      "t": "Peye tout frè eskolè a an yon sèl fwa",
+      "of": "5c3fbbd9",
+      "at": [
+        "charlotte-catholic:guide.bands[1].steps[5].title",
+        "charlotte-catholic:guide.bands[1].checklistRows[5].action"
+      ]
+    },
+    {
+      "t": "Frè eskolè entènasyonal la **peye tout an yon sèl fwa**. Pou 2026–27 li te **$23,562**. MACS pibliye pri 2027–28 yo lè enskripsyon louvri. Yo pa pibliye okenn dat limit pou peman an.",
+      "of": "704b3fcd",
+      "at": [
+        "charlotte-catholic:guide.bands[1].steps[5].detail"
+      ]
+    },
+    {
+      "t": "Klas 9 ak 10 sèlman",
+      "of": "3fe8ffbe",
+      "at": [
+        "charlotte-catholic:guide.bands[1].watchOuts[0].kicker"
+      ]
+    },
+    {
+      "t": "Charlotte Catholic aksepte aplikasyon entènasyonal pou **klas 9 ak 10 sèlman**.",
+      "of": "8737759f",
+      "at": [
+        "charlotte-catholic:guide.bands[1].watchOuts[0].text"
+      ]
+    },
+    {
+      "t": "Klas 9 ak 10 sèlman, epi frè eskolè a peye tout an yon sèl fwa.",
+      "of": "c2270f76",
+      "at": [
+        "charlotte-catholic:guide.bands[1].checklistCallout.lead"
+      ]
+    },
+    {
+      "t": "Elèv entènasyonal yo voye yon nòt tès angle ak papye viza. Chak dokiman dwe an angle. Yo pa pibliye okenn dat limit, dat desizyon oswa dat peman pou elèv entènasyonal. Mande biwo admisyon MACS la.",
+      "of": "704df23a",
+      "at": [
+        "charlotte-catholic:guide.bands[1].checklistCallout.text"
+      ]
+    },
+    {
+      "t": "Voye aplikasyon an ak dokiman yo",
+      "of": "773a2bbd",
+      "at": [
+        "charlotte-catholic:guide.bands[1].checklistRows[0].action"
+      ]
+    },
+    {
+      "t": "Sètifika batèm ak ak nesans, fòm sante ak dosye vaksen, rezilta tès de ane, rekòmandasyon ak relve nòt.",
+      "of": "2f60bfe1",
+      "at": [
+        "charlotte-catholic:guide.bands[1].checklistRows[0].detail"
+      ]
+    },
+    {
+      "t": "Ak aplikasyon an",
+      "of": "72b1bf58",
+      "at": [
+        "charlotte-catholic:guide.bands[1].checklistRows[0].due",
+        "charlotte-catholic:guide.bands[1].checklistRows[1].due",
+        "charlotte-catholic:guide.bands[1].checklistRows[2].due",
+        "charlotte-catholic:guide.bands[1].checklistRows[3].due",
+        "carmel-christian:guide.bands[0].checklistRows[4].due",
+        "carmel-christian:guide.bands[1].checklistRows[3].due",
+        "carmel-christian:guide.bands[2].checklistRows[3].due",
+        "hickory-grove-christian:guide.bands[0].checklistRows[3].due",
+        "hickory-grove-christian:guide.bands[1].checklistRows[2].due",
+        "hickory-grove-christian:guide.bands[2].checklistRows[2].due",
+        "hickory-grove-christian:guide.bands[3].checklistRows[2].due",
+        "hickory-grove-christian:guide.bands[4].checklistRows[1].due",
+        "hickory-grove-christian:guide.bands[4].checklistRows[2].due",
+        "hickory-grove-christian:guide.bands[4].checklistRows[3].due"
+      ]
+    },
+    {
+      "t": "iTEP Slate, TOEFL Junior oswa TOEFL iBT (minimòm 87).",
+      "of": "b8001611",
+      "at": [
+        "charlotte-catholic:guide.bands[1].checklistRows[1].detail"
+      ]
+    },
+    {
+      "t": "Fè tradui chak dokiman an angle",
+      "of": "aa307895",
+      "at": [
+        "charlotte-catholic:guide.bands[1].checklistRows[2].action"
+      ]
+    },
+    {
+      "t": "Chak dokiman yo mande.",
+      "of": "61ec8cac",
+      "at": [
+        "charlotte-catholic:guide.bands[1].checklistRows[2].detail"
+      ]
+    },
+    {
+      "t": "Info Sheet for the I-20, Guardianship Appointment Letter, paspò, viza etidyan, I-94 ak prèv asirans sante.",
+      "of": "17eecc6d",
+      "at": [
+        "charlotte-catholic:guide.bands[1].checklistRows[3].detail"
+      ]
+    },
+    {
+      "t": "Yo pa pibliye okenn dat desizyon apa pou elèv entènasyonal.",
+      "of": "2cbda9e1",
+      "at": [
+        "charlotte-catholic:guide.bands[1].checklistRows[4].detail"
+      ]
+    },
+    {
+      "t": "Pa pibliye",
+      "of": "d945d814",
+      "at": [
+        "charlotte-catholic:guide.bands[1].checklistRows[4].due",
+        "charlotte-catholic:guide.bands[1].checklistRows[5].due"
+      ]
+    },
+    {
+      "t": "$23,562 pou 2026–27. Yo pa pibliye okenn dat limit.",
+      "of": "417e2ae5",
+      "at": [
+        "charlotte-catholic:guide.bands[1].checklistRows[5].detail"
+      ]
+    },
+    {
+      "t": "MACS ofri **Family Individualized Tuition (FIT)** dapre bezwen, yo evalye l atravè **Clarity**, ki mande **$65** pou soumèt. Aplikasyon FIT 2027–28 yo **te louvri nan mwa novanm 2026**. Yon aplikasyon FIT ki **konplè anvan 1ye mas 2027** resevwa rezilta li **pa imèl 16 mas 2027**. Yo ankouraje nouvo fanmi yo aplike pou èd **an menm tan yo aplike pou admisyon**. Yo pran desizyon admisyon yo **san yo pa gade èd** oswa bezwen finansye. Pou kesyon, kontakte **Biwo Biznis MACS**, 704-370-3265, macsbilling@rcdoc.org.",
+      "of": "115dad74",
+      "at": [
+        "charlotte-catholic:guide.aid.text"
+      ]
+    },
+    {
+      "t": "Dat limit aplikasyon",
+      "of": "25e476d3",
+      "at": [
+        "charlotte-catholic:guide.comparison.rows[0].label",
+        "cannon:guide.comparison.rows[0].label",
+        "carmel-christian:guide.comparison.rows[0].label",
+        "gaston-day:guide.comparison.rows[0].label"
+      ]
+    },
+    {
+      "t": "Fen fevriye 2027 pou tou priyorite a · kontinyèl apre sa, toutotan gen plas ki rete",
+      "of": "acde4dda",
+      "at": [
+        "charlotte-catholic:guide.comparison.rows[0].cells.g912"
+      ]
+    },
+    {
+      "t": "Yo pa pibliye okenn dat limit entènasyonal separe",
+      "of": "d6242f35",
+      "at": [
+        "charlotte-catholic:guide.comparison.rows[0].cells.intl",
+        "hickory-grove-christian:guide.comparison.rows[0].cells.intl"
+      ]
+    },
+    {
+      "t": "Pa imèl 15 mas pou tou priyorite a · aplikasyon kontinyèl yo lè yo fin revize yo",
+      "of": "fe94b097",
+      "at": [
+        "charlotte-catholic:guide.comparison.rows[1].cells.g912"
+      ]
+    },
+    {
+      "t": "Yo pa pibliye okenn dat desizyon apa pou elèv entènasyonal",
+      "of": "92119f15",
+      "at": [
+        "charlotte-catholic:guide.comparison.rows[1].cells.intl"
+      ]
+    },
+    {
+      "t": "Klas pou antre",
+      "of": "b2ab6441",
+      "at": [
+        "charlotte-catholic:guide.comparison.rows[2].label"
+      ]
+    },
+    {
+      "t": "Klas 9–10 sèlman",
+      "of": "b4227cb0",
+      "at": [
+        "charlotte-catholic:guide.comparison.rows[2].cells.intl"
+      ]
+    },
+    {
+      "t": "Tès angle",
+      "of": "9da9d0b9",
+      "at": [
+        "charlotte-catholic:guide.comparison.rows[3].label"
+      ]
+    },
+    {
+      "t": "Okenn",
+      "of": "304ff7fb",
+      "at": [
+        "charlotte-catholic:guide.comparison.rows[3].cells.g912"
+      ]
+    },
+    {
+      "t": "TOEFL iBT (minimòm 87), iTEP Slate oswa TOEFL Junior",
+      "of": "448211b1",
+      "at": [
+        "charlotte-catholic:guide.comparison.rows[3].cells.intl"
+      ]
+    },
+    {
+      "t": "Dosye",
+      "of": "593ef94d",
+      "at": [
+        "charlotte-catholic:guide.comparison.rows[4].label",
+        "carmel-christian:guide.comparison.rows[3].label"
+      ]
+    },
+    {
+      "t": "Kanè ak nòt tès estanda, ane sa a ak ane pase a",
+      "of": "e5b6bbee",
+      "at": [
+        "charlotte-catholic:guide.comparison.rows[4].cells.g912"
+      ]
+    },
+    {
+      "t": "Rezilta tès de dènye ane yo ak relve nòt, tradui an angle",
+      "of": "a7e84f2e",
+      "at": [
+        "charlotte-catholic:guide.comparison.rows[4].cells.intl"
+      ]
+    },
+    {
+      "t": "Yon direktè lekòl ak yon pwofesè",
+      "of": "726f4b2e",
+      "at": [
+        "charlotte-catholic:guide.comparison.rows[5].cells.all"
+      ]
+    },
+    {
+      "t": "Lòt dokiman",
+      "of": "e0a4896b",
+      "at": [
+        "charlotte-catholic:guide.comparison.rows[6].label"
+      ]
+    },
+    {
+      "t": "Ak nesans ak sètifika batèm, dosye vaksen, fòm sante dyosèz la · yon voucher parwas pou priyorite Katolik",
+      "of": "7a26b605",
+      "at": [
+        "charlotte-catholic:guide.comparison.rows[6].cells.g912"
+      ]
+    },
+    {
+      "t": "Ak nesans ak sètifika batèm, fòm sante ak dosye vaksen · fich enfòmasyon I-20, lèt gadyen, paspò, viza etidyan, I-94 ak asirans sante",
+      "of": "96459b65",
+      "at": [
+        "charlotte-catholic:guide.comparison.rows[6].cells.intl"
+      ]
+    },
+    {
+      "t": "Entèvyou oswa jounen akonpayman",
+      "of": "1faae7b1",
+      "at": [
+        "charlotte-catholic:guide.comparison.rows[7].label"
+      ]
+    },
+    {
+      "t": "Pa endike",
+      "of": "c8c2d3e5",
+      "at": [
+        "charlotte-catholic:guide.comparison.rows[7].cells.all",
+        "charlotte-catholic:guide.comparison.rows[9].cells.all",
+        "gaston-day:guide.comparison.rows[8].cells.all"
+      ]
+    },
+    {
+      "t": "Frè aplikasyon",
+      "of": "b01f638d",
+      "at": [
+        "charlotte-catholic:guide.comparison.rows[8].label",
+        "gaston-day:guide.comparison.rows[7].label"
+      ]
+    },
+    {
+      "t": "$120 pou chak elèv",
+      "of": "d2bb230c",
+      "at": [
+        "charlotte-catholic:guide.comparison.rows[8].cells.all"
+      ]
+    },
+    {
+      "t": "Frè tès",
+      "of": "50d33e3f",
+      "at": [
+        "charlotte-catholic:guide.comparison.rows[9].label",
+        "gaston-day:guide.comparison.rows[8].label"
+      ]
+    },
+    {
+      "t": "Depo enskripsyon",
+      "of": "e1e9eb43",
+      "at": [
+        "charlotte-catholic:guide.comparison.rows[10].label"
+      ]
+    },
+    {
+      "t": "$150 pou chak nouvo elèv (Continuous Enrollment Fee 2026–27), pa ranbousab",
+      "of": "c330e329",
+      "at": [
+        "charlotte-catholic:guide.comparison.rows[10].cells.all"
+      ]
+    },
+    {
+      "t": "Peye frè eskolè",
+      "of": "3c2010cb",
+      "at": [
+        "charlotte-catholic:guide.comparison.rows[11].label"
+      ]
+    },
+    {
+      "t": "Plan peman, ak peman ki kòmanse an jen",
+      "of": "bf3cd4c8",
+      "at": [
+        "charlotte-catholic:guide.comparison.rows[11].cells.g912"
+      ]
+    },
+    {
+      "t": "Peye tout an yon sèl fwa · $23,562 pou 2026–27",
+      "of": "c32a91d1",
+      "at": [
+        "charlotte-catholic:guide.comparison.rows[11].cells.intl"
+      ]
+    },
+    {
+      "t": "Èd finansye",
+      "of": "d9077902",
+      "at": [
+        "charlotte-catholic:guide.comparison.rows[12].label",
+        "gaston-day:guide.comparison.rows[10].label"
+      ]
+    },
+    {
+      "t": "FIT dapre bezwen atravè Clarity ($65) · konplè anvan 1ye mas 2027 pou yon rezilta 16 mas 2027",
+      "of": "f780e7d2",
+      "at": [
+        "charlotte-catholic:guide.comparison.rows[12].cells.g912"
+      ]
+    },
+    {
+      "t": "Pa endike pou elèv entènasyonal",
+      "of": "62d3265a",
+      "at": [
+        "charlotte-catholic:guide.comparison.rows[12].cells.intl"
+      ]
+    },
+    {
+      "t": "Charlotte Catholic High School, 7702 Pineville Matthews Rd, Charlotte, NC 28226 · 704-543-1127. Se biwo MACS la ki okipe admisyon, 1123 S. Church Street, Charlotte, NC 28203.",
+      "of": "5e373f53",
+      "at": [
+        "charlotte-catholic:guide.contacts.address"
+      ]
+    },
+    {
+      "t": "Direktè Admisyon (MACS) · slkilby@rcdoc.org · 704-370-3273",
+      "of": "8a142f2a",
+      "at": [
+        "charlotte-catholic:guide.contacts.people[0].detail"
+      ]
+    },
+    {
+      "t": "Asistan administratif ak responsab lyen ak fanmi Latino (MACS) · mhplatarote@rcdoc.org · 704-370-3265",
+      "of": "606d3f83",
+      "at": [
+        "charlotte-catholic:guide.contacts.people[1].detail"
+      ]
+    },
+    {
+      "t": "Vizit kanpis, Charlotte Catholic · jscarano@charlottecatholic.com · 704-543-1127",
+      "of": "2a52c071",
+      "at": [
+        "charlotte-catholic:guide.contacts.people[2].detail"
+      ]
+    },
+    {
+      "t": "Frè eskolè, plan peman ak èd finansye · macsbilling@rcdoc.org · 704-370-3265",
+      "of": "b9386624",
+      "at": [
+        "charlotte-catholic:guide.contacts.people[3].detail"
+      ]
+    },
+    {
+      "t": "Aplike: aplikasyon sou entènèt la nan discovermacs.org · apre sa lis kontwòl ou, voucher parwas la ak demann rekòmandasyon yo parèt nan pòtay MACS ou a",
+      "of": "c6f309d6",
+      "at": [
+        "charlotte-catholic:guide.checklist.portalNote"
+      ]
+    },
+    {
+      "t": "Family Individualized Tuition (FIT) dapre bezwen evalye atravè Clarity, ki mande $65 pou soumèt.",
+      "of": "9e4d0ab6",
+      "at": [
+        "charlotte-catholic:guide.checklist.aidPanel.items[0]"
+      ]
+    },
+    {
+      "t": "Konplete aplikasyon FIT la anvan 1ye mas 2027 pou w resevwa rezilta w pa imèl 16 mas 2027.",
+      "of": "3df1cc24",
+      "at": [
+        "charlotte-catholic:guide.checklist.aidPanel.items[1]"
+      ]
+    },
+    {
+      "t": "Aplike pou èd an menm tan ou aplike pou admisyon. Yo pran desizyon admisyon yo san yo pa gade èd.",
+      "of": "d440de65",
+      "at": [
+        "charlotte-catholic:guide.checklist.aidPanel.items[2]"
+      ]
+    },
+    {
+      "t": "Biwo Biznis MACS — 704-370-3265 · macsbilling@rcdoc.org",
+      "of": "a1c92ebd",
+      "at": [
+        "charlotte-catholic:guide.checklist.aidPanel.items[3]"
+      ]
+    },
+    {
+      "t": "Sissie Kilby, Direktè Admisyon (MACS) — 704-370-3273 · slkilby@rcdoc.org",
+      "of": "e8d7137c",
+      "at": [
+        "charlotte-catholic:guide.checklist.contactPanel.lines[0]"
+      ]
+    },
+    {
+      "t": "Martha Platarote, Asistan administratif ak responsab lyen ak fanmi Latino (MACS) — 704-370-3265 · mhplatarote@rcdoc.org",
+      "of": "c05e6033",
+      "at": [
+        "charlotte-catholic:guide.checklist.contactPanel.lines[1]"
+      ]
+    },
+    {
+      "t": "Vizit kanpis: Jane Carano — 704-543-1127 · jscarano@charlottecatholic.com",
+      "of": "deeb9617",
+      "at": [
+        "charlotte-catholic:guide.checklist.contactPanel.lines[2]"
+      ]
+    },
+    {
+      "t": "Biwo MACS, 1123 S. Church Street, Charlotte, NC 28203",
+      "of": "387bbd09",
+      "at": [
+        "charlotte-catholic:guide.checklist.contactPanel.lines[3]"
+      ]
+    },
+    {
+      "t": "Sa a se sik antre 2027–28 la jan Mecklenburg Area Catholic Schools (MACS) pibliye l, se MACS ki jere admisyon pou Charlotte Catholic. Nou pran enfòmasyon yo 19 desanm 2026, sou paj admisyon, Apply Now, frè eskolè ak pwogram sipò MACS yo. Li itilize tou paj admisyon, kalandriye ak seleksyon kou charlottecatholic.org. Frè yo se chif 2026–27 yo; yo pibliye frè 2027–28 yo lè enskripsyon louvri. Verifye sit an dirèk yo anvan w aji. Se Charlotte School Compare ki konpile l; li pa afilye ak Charlotte Catholic High School ni ak MACS.",
+      "of": "93f3f0f6",
+      "at": [
+        "charlotte-catholic:guide.checklist.disclaimer"
       ]
     },
     {
@@ -5182,16 +6302,6 @@
       ]
     },
     {
-      "t": "15 mas",
-      "of": "c2f83e0f",
-      "at": [
-        "cannon:guide.bands[0].deadlines[3].value",
-        "cannon:guide.bands[0].checklistRows[10].due",
-        "cannon:guide.bands[1].deadlines[3].value",
-        "cannon:guide.bands[1].checklistRows[9].due"
-      ]
-    },
-    {
       "t": "kontra enskripsyon nouvo elèv la dwe rive, sou entènèt",
       "of": "77a3f2c4",
       "at": [
@@ -5645,15 +6755,6 @@
       "of": "1da0d865",
       "at": [
         "cannon:guide.aid.text"
-      ]
-    },
-    {
-      "t": "Dat limit aplikasyon",
-      "of": "25e476d3",
-      "at": [
-        "cannon:guide.comparison.rows[0].label",
-        "carmel-christian:guide.comparison.rows[0].label",
-        "gaston-day:guide.comparison.rows[0].label"
       ]
     },
     {
@@ -6988,18 +8089,6 @@
       ]
     },
     {
-      "t": "Vizite lekòl la",
-      "of": "e12dcc74",
-      "at": [
-        "carmel-christian:guide.bands[0].steps[0].title",
-        "carmel-christian:guide.bands[0].checklistRows[0].action",
-        "carmel-christian:guide.bands[1].steps[0].title",
-        "carmel-christian:guide.bands[1].checklistRows[0].action",
-        "carmel-christian:guide.bands[2].steps[0].title",
-        "carmel-christian:guide.bands[2].checklistRows[0].action"
-      ]
-    },
-    {
       "t": "Gen vizit pou klas K–12 sou kanpis la **pandan tout semèn nan**, epi ou rezève youn sou sit entènèt lekòl la. De jounen pòt ouvè sik sa a te fèt **16 oktòb 2026 a 9:30 a.m.** ak **17 novanm 2026 a 6:30 p.m.**, nan Student Center Auditorium.",
       "of": "ec5f56c1",
       "at": [
@@ -7290,22 +8379,6 @@
       ]
     },
     {
-      "t": "Ak aplikasyon an",
-      "of": "72b1bf58",
-      "at": [
-        "carmel-christian:guide.bands[0].checklistRows[4].due",
-        "carmel-christian:guide.bands[1].checklistRows[3].due",
-        "carmel-christian:guide.bands[2].checklistRows[3].due",
-        "hickory-grove-christian:guide.bands[0].checklistRows[3].due",
-        "hickory-grove-christian:guide.bands[1].checklistRows[2].due",
-        "hickory-grove-christian:guide.bands[2].checklistRows[2].due",
-        "hickory-grove-christian:guide.bands[3].checklistRows[2].due",
-        "hickory-grove-christian:guide.bands[4].checklistRows[1].due",
-        "hickory-grove-christian:guide.bands[4].checklistRows[2].due",
-        "hickory-grove-christian:guide.bands[4].checklistRows[3].due"
-      ]
-    },
-    {
       "t": "Pase evalyasyon sou kanpis la",
       "of": "ddeeae2a",
       "at": [
@@ -7370,19 +8443,6 @@
       ]
     },
     {
-      "t": "Veye imèl desizyon an",
-      "of": "372b331a",
-      "at": [
-        "carmel-christian:guide.bands[0].checklistRows[8].action",
-        "carmel-christian:guide.bands[1].checklistRows[7].action",
-        "carmel-christian:guide.bands[2].checklistRows[8].action",
-        "trinity-episcopal:guide.bands[0].checklistRows[7].action",
-        "trinity-episcopal:guide.bands[1].checklistRows[7].action",
-        "charlotte-prep:guide.bands[0].checklistRows[5].action",
-        "charlotte-prep:guide.bands[1].checklistRows[5].action"
-      ]
-    },
-    {
       "t": "Pou dosye ki konplè anvan 2 fevriye 2027.",
       "of": "5a273061",
       "at": [
@@ -7442,14 +8502,6 @@
       "at": [
         "carmel-christian:guide.bands[1].deadlines[1].label",
         "carmel-christian:guide.bands[2].deadlines[1].label"
-      ]
-    },
-    {
-      "t": "16 mas 2027",
-      "of": "a5b06367",
-      "at": [
-        "carmel-christian:guide.bands[1].deadlines[2].value",
-        "carmel-christian:guide.bands[2].deadlines[2].value"
       ]
     },
     {
@@ -7736,13 +8788,6 @@
       "of": "df401f9e",
       "at": [
         "carmel-christian:guide.comparison.rows[2].cells.k"
-      ]
-    },
-    {
-      "t": "Dosye",
-      "of": "593ef94d",
-      "at": [
-        "carmel-christian:guide.comparison.rows[3].label"
       ]
     },
     {
@@ -8985,14 +10030,6 @@
       ]
     },
     {
-      "t": "ak aplikasyon an",
-      "of": "76771438",
-      "at": [
-        "hickory-grove-christian:guide.bands[4].steps[2].tag",
-        "hickory-grove-christian:guide.bands[4].steps[3].tag"
-      ]
-    },
-    {
       "t": "Nivo lekòl la pibliye yo se **TOEFL 80** ak **Duolingo 115**, epi ou soumèt fèy nòt la ansanm ak aplikasyon an. Lekòl la di li **dispoze diskite lòt opsyon tès**. Kidonk si pitit ou gen yon lòt tès anglè ki rekonèt, mande lekòl la olye w sipoze yo p ap aksepte l.",
       "of": "daa420b8",
       "at": [
@@ -9304,13 +10341,6 @@
         "hickory-grove-christian:guide.comparison.rows[0].cells.es",
         "hickory-grove-christian:guide.comparison.rows[0].cells.ms",
         "hickory-grove-christian:guide.comparison.rows[0].cells.hs"
-      ]
-    },
-    {
-      "t": "Yo pa pibliye okenn dat limit entènasyonal separe",
-      "of": "d6242f35",
-      "at": [
-        "hickory-grove-christian:guide.comparison.rows[0].cells.intl"
       ]
     },
     {
@@ -9776,16 +10806,6 @@
       ]
     },
     {
-      "t": "nenpòt ki lè",
-      "of": "aef94486",
-      "at": [
-        "gaston-day:guide.bands[0].steps[0].tag",
-        "gaston-day:guide.bands[1].steps[0].tag",
-        "gaston-day:guide.bands[2].steps[0].tag",
-        "gaston-day:guide.bands[3].steps[0].tag"
-      ]
-    },
-    {
       "t": "Rezève yon **vizit kanpis youn ak youn**, yon **apèl telefòn** oswa yon **reyinyon Zoom** ak ekip admisyon an sou sit entènèt lekòl la. Lekòl la sijere pou w vizite **pandan lekòl ap fonksyone**. Yon vizit gen ladan l yon **vizit kanpis la** ak yon chans pou w **gade klas yo ak pwofesè yo**. Pa gen okenn dat jounen pòt ouvri ki afiche pou kounye a.",
       "of": "98755038",
       "at": [
@@ -9943,16 +10963,6 @@
         "gaston-day:guide.bands[1].checklistRows[0].detail",
         "gaston-day:guide.bands[2].checklistRows[0].detail",
         "gaston-day:guide.bands[3].checklistRows[0].detail"
-      ]
-    },
-    {
-      "t": "Nenpòt ki lè",
-      "of": "fec295a6",
-      "at": [
-        "gaston-day:guide.bands[0].checklistRows[0].due",
-        "gaston-day:guide.bands[1].checklistRows[0].due",
-        "gaston-day:guide.bands[2].checklistRows[0].due",
-        "gaston-day:guide.bands[3].checklistRows[0].due"
       ]
     },
     {
@@ -10556,27 +11566,6 @@
       ]
     },
     {
-      "t": "Frè aplikasyon",
-      "of": "b01f638d",
-      "at": [
-        "gaston-day:guide.comparison.rows[7].label"
-      ]
-    },
-    {
-      "t": "Frè tès",
-      "of": "50d33e3f",
-      "at": [
-        "gaston-day:guide.comparison.rows[8].label"
-      ]
-    },
-    {
-      "t": "Pa endike",
-      "of": "c8c2d3e5",
-      "at": [
-        "gaston-day:guide.comparison.rows[8].cells.all"
-      ]
-    },
-    {
       "t": "Depo pou nouvo elèv",
       "of": "7102aa3d",
       "at": [
@@ -10588,13 +11577,6 @@
       "of": "e2c19bfb",
       "at": [
         "gaston-day:guide.comparison.rows[9].cells.all"
-      ]
-    },
-    {
-      "t": "Èd finansye",
-      "of": "d9077902",
-      "at": [
-        "gaston-day:guide.comparison.rows[10].label"
       ]
     },
     {

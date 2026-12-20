@@ -61,11 +61,11 @@ function readManifest() {
  * The AREA still counts toward the area floor (it is not in
  * FLOOR_EXCLUDED_AREAS).
  *
- * Admissions joined 2026-12-08 (plan `admissionscompare`): two of 13 schools
- * hold no Admissions area (five until Carmel Christian's guide, plan
+ * Admissions joined 2026-12-08 (plan `admissionscompare`): one of 13 schools
+ * holds no Admissions area (five until Carmel Christian's guide, plan
  * `cmadmissions`, four until Cannon's, plan `cannonadmissions`, three until
- * Gaston Day's, plan `gastondayadmissions`); their nineteen cells come from
- * short live-page records.
+ * Gaston Day's, plan `gastondayadmissions`, two until Charlotte Catholic's, plan
+ * `cchsadmissions`); its nineteen cells come from a short live-page record.
  * Davidson Day, the floor school, has Not stated deadlines. The AREA still
  * counts toward the area floor.
  */

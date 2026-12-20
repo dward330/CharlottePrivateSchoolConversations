@@ -16,6 +16,7 @@
         "providence-day:guide.cycle",
         "charlotte-latin:guide.cycle",
         "charlotte-christian:guide.cycle",
+        "charlotte-catholic:guide.cycle",
         "charlotte-country-day:guide.cycle",
         "cannon:guide.cycle",
         "covenant-day:guide.cycle",
@@ -781,6 +782,7 @@
         "providence-day:guide.bands[0].checklistRows[7].action",
         "providence-day:guide.bands[1].checklistRows[5].action",
         "providence-day:guide.bands[2].checklistRows[5].action",
+        "charlotte-catholic:guide.bands[1].checklistRows[4].action",
         "charlotte-country-day:guide.bands[0].checklistRows[8].action",
         "charlotte-country-day:guide.bands[1].checklistRows[7].action",
         "charlotte-country-day:guide.bands[2].checklistRows[8].action"
@@ -1274,6 +1276,7 @@
         "providence-day:guide.aid.title",
         "charlotte-latin:guide.aid.title",
         "charlotte-christian:guide.aid.title",
+        "charlotte-catholic:guide.aid.title",
         "charlotte-country-day:guide.aid.title",
         "cannon:guide.aid.title",
         "covenant-day:guide.aid.title",
@@ -1298,6 +1301,7 @@
         "providence-day:guide.aid.button",
         "charlotte-latin:guide.aid.button",
         "charlotte-christian:guide.aid.button",
+        "charlotte-catholic:guide.aid.button",
         "charlotte-country-day:guide.aid.button",
         "cannon:guide.aid.button",
         "covenant-day:guide.aid.button",
@@ -1315,6 +1319,7 @@
         "providence-day:guide.comparison.kicker",
         "charlotte-latin:guide.comparison.kicker",
         "charlotte-christian:guide.comparison.kicker",
+        "charlotte-catholic:guide.comparison.kicker",
         "charlotte-country-day:guide.comparison.kicker",
         "cannon:guide.comparison.kicker",
         "covenant-day:guide.comparison.kicker",
@@ -1332,6 +1337,7 @@
         "providence-day:guide.comparison.title",
         "charlotte-latin:guide.comparison.title",
         "charlotte-christian:guide.comparison.title",
+        "charlotte-catholic:guide.comparison.title",
         "charlotte-country-day:guide.comparison.title",
         "cannon:guide.comparison.title",
         "covenant-day:guide.comparison.title",
@@ -1456,6 +1462,7 @@
         "providence-day:guide.contacts.kicker",
         "charlotte-latin:guide.contacts.kicker",
         "charlotte-christian:guide.contacts.kicker",
+        "charlotte-catholic:guide.contacts.kicker",
         "charlotte-country-day:guide.contacts.kicker",
         "cannon:guide.contacts.kicker",
         "covenant-day:guide.contacts.kicker",
@@ -1474,6 +1481,7 @@
         "charlotte-latin:guide.comparison.rows[1].cells.tkk",
         "charlotte-latin:guide.contacts.title",
         "charlotte-christian:guide.contacts.title",
+        "charlotte-catholic:guide.contacts.title",
         "charlotte-country-day:guide.contacts.title",
         "covenant-day:guide.contacts.title",
         "carmel-christian:guide.contacts.title",
@@ -1566,6 +1574,7 @@
         "providence-day:guide.checklist.aidPanel.kicker",
         "charlotte-latin:guide.checklist.aidPanel.kicker",
         "charlotte-christian:guide.checklist.aidPanel.kicker",
+        "charlotte-catholic:guide.checklist.aidPanel.kicker",
         "charlotte-country-day:guide.checklist.aidPanel.kicker",
         "cannon:guide.checklist.aidPanel.kicker",
         "covenant-day:guide.checklist.aidPanel.kicker",
@@ -1597,6 +1606,7 @@
         "providence-day:guide.checklist.contactPanel.kicker",
         "charlotte-latin:guide.checklist.contactPanel.kicker",
         "charlotte-christian:guide.checklist.contactPanel.kicker",
+        "charlotte-catholic:guide.checklist.contactPanel.kicker",
         "charlotte-country-day:guide.checklist.contactPanel.kicker",
         "covenant-day:guide.checklist.contactPanel.kicker",
         "carmel-christian:guide.checklist.contactPanel.kicker",
@@ -1862,6 +1872,7 @@
         "charlotte-latin:guide.bands[1].steps[5].title",
         "charlotte-latin:guide.bands[2].steps[6].title",
         "charlotte-latin:guide.bands[3].steps[6].title",
+        "charlotte-catholic:guide.comparison.rows[1].label",
         "gaston-day:guide.comparison.rows[1].label"
       ]
     },
@@ -3851,6 +3862,7 @@
       "of": "7e9ff507",
       "at": [
         "charlotte-christian:guide.comparison.rows[3].label",
+        "charlotte-catholic:guide.comparison.rows[5].label",
         "trinity-episcopal:guide.comparison.rows[5].label"
       ]
     },
@@ -4166,6 +4178,1114 @@
       "of": "af4b1407",
       "at": [
         "charlotte-christian:guide.checklist.disclaimer"
+      ]
+    },
+    {
+      "t": "আপনার সন্তানের ভর্তির স্তরটি বেছে নিন, আর নির্দেশিকাটি সেই অনুযায়ী সাজিয়ে নেবে: ধাপগুলো ক্রম অনুসারে, 2027–28-এর সময়সীমা, এবং সঙ্গে নেওয়ার জন্য একটি ছাপার উপযোগী চেকলিস্ট। Charlotte Catholic-এর ভর্তি পরিচালনা করে Mecklenburg Area Catholic Schools (MACS)। অগ্রাধিকার রাউন্ডের জন্য শ্রেণি 9–12-এর আবেদন জমার শেষ সময় ফেব্রুয়ারি 2027-এর শেষ দিন। আন্তর্জাতিক শিক্ষার্থীরা কেবল 9 ও 10 শ্রেণিতে আবেদন করতে পারে।",
+      "of": "2fdf6613",
+      "at": [
+        "charlotte-catholic:guide.headline"
+      ]
+    },
+    {
+      "t": "ফেব্রুয়ারি 2027-এর শেষে",
+      "of": "e54905b7",
+      "at": [
+        "charlotte-catholic:guide.stats[0].value",
+        "charlotte-catholic:guide.bands[0].deadlines[1].value",
+        "charlotte-catholic:guide.bands[0].steps[2].tag",
+        "charlotte-catholic:guide.bands[0].steps[3].tag",
+        "charlotte-catholic:guide.bands[0].steps[4].tag",
+        "charlotte-catholic:guide.bands[0].steps[5].tag",
+        "charlotte-catholic:guide.bands[0].checklistRows[2].due",
+        "charlotte-catholic:guide.bands[0].checklistRows[3].due",
+        "charlotte-catholic:guide.bands[0].checklistRows[4].due"
+      ]
+    },
+    {
+      "t": "অগ্রাধিকারের সময়সীমা: আবেদন ও চেকলিস্ট সম্পূর্ণ",
+      "of": "e8743ea7",
+      "at": [
+        "charlotte-catholic:guide.stats[0].label",
+        "charlotte-catholic:guide.bands[0].deadlines[1].label"
+      ]
+    },
+    {
+      "t": "15 মার্চ",
+      "of": "c2f83e0f",
+      "at": [
+        "charlotte-catholic:guide.stats[1].value",
+        "charlotte-catholic:guide.bands[0].deadlines[2].value",
+        "charlotte-catholic:guide.bands[0].steps[7].tag",
+        "charlotte-catholic:guide.bands[0].checklistRows[6].due",
+        "cannon:guide.bands[0].deadlines[3].value",
+        "cannon:guide.bands[0].checklistRows[10].due",
+        "cannon:guide.bands[1].deadlines[3].value",
+        "cannon:guide.bands[1].checklistRows[9].due"
+      ]
+    },
+    {
+      "t": "অগ্রাধিকার রাউন্ডের সিদ্ধান্ত ইমেইলে",
+      "of": "1edff208",
+      "at": [
+        "charlotte-catholic:guide.stats[1].label",
+        "charlotte-catholic:guide.bands[0].deadlines[2].label"
+      ]
+    },
+    {
+      "t": "$120",
+      "of": "2a17a2a4",
+      "at": [
+        "charlotte-catholic:guide.stats[2].value"
+      ]
+    },
+    {
+      "t": "আবেদন ফি, প্রতি শিক্ষার্থী",
+      "of": "61f17ceb",
+      "at": [
+        "charlotte-catholic:guide.stats[2].label"
+      ]
+    },
+    {
+      "t": "ভর্তি পরিচালনা করে MACS।",
+      "of": "1ba166e9",
+      "at": [
+        "charlotte-catholic:guide.rules[0].title"
+      ]
+    },
+    {
+      "t": "প্রতিটি আবেদন দেখে Mecklenburg Area Catholic Schools, আর একটি ফাইল তখনই সম্পূর্ণ হয় যখন চেকলিস্টের প্রতিটি বিষয়, সুপারিশ ও নথি জমা পড়ে।",
+      "of": "4bea3a90",
+      "at": [
+        "charlotte-catholic:guide.rules[0].text"
+      ]
+    },
+    {
+      "t": "প্রথমে অগ্রাধিকার রাউন্ড, তারপর চলমান।",
+      "of": "2ff6e794",
+      "at": [
+        "charlotte-catholic:guide.rules[1].title"
+      ]
+    },
+    {
+      "t": "অগ্রাধিকার রাউন্ড শেষ হয় ফেব্রুয়ারি 2027-এর শেষ দিনে। এরপর আসন থাকা পর্যন্ত চলমান ভিত্তিতে ভর্তি চলে।",
+      "of": "0d31772e",
+      "at": [
+        "charlotte-catholic:guide.rules[1].text"
+      ]
+    },
+    {
+      "t": "শ্রেণি 9–12 একই প্রক্রিয়া অনুসরণ করে। স্কুলটি ঘুরে দেখুন, তারপর $120 ফি দিয়ে অনলাইন আবেদন শুরু করুন। এরপর আপনার MACS পোর্টালে একটি চেকলিস্ট দেখা যাবে: নথি, ফর্ম, আপনি ক্যাথলিক হলে একটি প্যারিশ ভাউচার, এবং দুটি সুপারিশ। সবকিছু জমা দিতে হবে ফেব্রুয়ারি 2027-এর শেষ দিনের মধ্যে। সিদ্ধান্ত ইমেইলে আসে 15 মার্চ, আর এনরোলমেন্ট শুরু হয় 16 মার্চ 2027। 9 শ্রেণির শিক্ষার্থীদের কোর্স নির্ধারণে HS Placement Test-ও কাজে লাগে। আন্তর্জাতিক শিক্ষার্থীদের পথ আলাদা, কেবল 9 ও 10 শ্রেণির জন্য।",
+      "of": "66acaec9",
+      "at": [
+        "charlotte-catholic:guide.spineNote"
+      ]
+    },
+    {
+      "t": "শ্রেণি 9–12",
+      "of": "3699581c",
+      "at": [
+        "charlotte-catholic:guide.bands[0].label",
+        "charlotte-catholic:guide.comparison.rows[2].cells.g912"
+      ]
+    },
+    {
+      "t": "MACS অগ্রাধিকার রাউন্ড",
+      "of": "ec88082f",
+      "at": [
+        "charlotte-catholic:guide.bands[0].sublabel"
+      ]
+    },
+    {
+      "t": "শ্রেণি 9–12 — আবেদন পরিকল্পনা",
+      "of": "46fb0c11",
+      "at": [
+        "charlotte-catholic:guide.bands[0].title"
+      ]
+    },
+    {
+      "t": "অক্টোবরের শেষ সোমবার",
+      "of": "1df5d422",
+      "at": [
+        "charlotte-catholic:guide.bands[0].deadlines[0].value",
+        "charlotte-catholic:guide.bands[0].steps[1].tag",
+        "charlotte-catholic:guide.bands[0].checklistRows[1].due"
+      ]
+    },
+    {
+      "t": "2027–28-এর আবেদন শুরু",
+      "of": "eddbb912",
+      "at": [
+        "charlotte-catholic:guide.bands[0].deadlines[0].label"
+      ]
+    },
+    {
+      "t": "16 মার্চ 2027",
+      "of": "a5b06367",
+      "at": [
+        "charlotte-catholic:guide.bands[0].deadlines[3].value",
+        "charlotte-catholic:guide.bands[0].steps[8].tag",
+        "charlotte-catholic:guide.bands[0].checklistRows[7].due",
+        "carmel-christian:guide.bands[1].deadlines[2].value",
+        "carmel-christian:guide.bands[2].deadlines[2].value"
+      ]
+    },
+    {
+      "t": "গৃহীত শিক্ষার্থীদের জন্য এনরোলমেন্ট শুরু",
+      "of": "0f856e40",
+      "at": [
+        "charlotte-catholic:guide.bands[0].deadlines[3].label"
+      ]
+    },
+    {
+      "t": "স্কুল ঘুরে দেখুন",
+      "of": "e12dcc74",
+      "at": [
+        "charlotte-catholic:guide.bands[0].steps[0].title",
+        "carmel-christian:guide.bands[0].steps[0].title",
+        "carmel-christian:guide.bands[0].checklistRows[0].action",
+        "carmel-christian:guide.bands[1].steps[0].title",
+        "carmel-christian:guide.bands[1].checklistRows[0].action",
+        "carmel-christian:guide.bands[2].steps[0].title",
+        "carmel-christian:guide.bands[2].checklistRows[0].action"
+      ]
+    },
+    {
+      "t": "যেকোনো সময়",
+      "of": "aef94486",
+      "at": [
+        "charlotte-catholic:guide.bands[0].steps[0].tag",
+        "gaston-day:guide.bands[0].steps[0].tag",
+        "gaston-day:guide.bands[1].steps[0].tag",
+        "gaston-day:guide.bands[2].steps[0].tag",
+        "gaston-day:guide.bands[3].steps[0].tag"
+      ]
+    },
+    {
+      "t": "স্কুলটি Charlotte Catholic-এ একটি **পারিবারিক ট্যুর**-এর পরামর্শ দেয়। ট্যুর ঠিক করতে **Jane Carano**-র সঙ্গে যোগাযোগ করুন: **jscarano@charlottecatholic.com** বা **704-543-1127**। MACS স্কুলগুলো **প্রতি শরতে ওপেন হাউস** আয়োজন করে। আগামী কোনো তারিখ প্রকাশিত নেই, তাই যে MACS ইমেইল তালিকায় সেগুলোর ঘোষণা আসে, তাতে যুক্ত হওয়ার অনুরোধ করুন।",
+      "of": "7ad7b694",
+      "at": [
+        "charlotte-catholic:guide.bands[0].steps[0].detail"
+      ]
+    },
+    {
+      "t": "অনলাইন আবেদন শুরু করুন",
+      "of": "9363c435",
+      "at": [
+        "charlotte-catholic:guide.bands[0].steps[1].title"
+      ]
+    },
+    {
+      "t": "আবেদন শুরু হয় **অক্টোবরের শেষ সোমবার**। MACS-এর মাধ্যমে অনলাইনে আবেদন করুন এবং প্রতি শিক্ষার্থীর জন্য **$120 আবেদন ফি** দিন। তারপর আবার আপনার **MACS পোর্টালে** লগ ইন করে আপলোড করার বিষয়গুলোর **চেকলিস্ট** দেখুন। চেকলিস্টের প্রতিটি বিষয় সম্পূর্ণ হলেই কেবল আবেদন এগোয়।",
+      "of": "6aeb5b86",
+      "at": [
+        "charlotte-catholic:guide.bands[0].steps[1].detail"
+      ]
+    },
+    {
+      "t": "প্যারিশ ভাউচার আপলোড করুন",
+      "of": "e744627e",
+      "at": [
+        "charlotte-catholic:guide.bands[0].steps[2].title"
+      ]
+    },
+    {
+      "t": "**অগ্রাধিকারভিত্তিক স্থান** এবং **অংশগ্রহণকারী-ক্যাথলিক টিউশন হার** পেতে আপনার পাল-পুরোহিত **Parish Participation Voucher**-এ স্বাক্ষর করেন, যা চেকলিস্টে পাওয়া যাবে। এটি **অগ্রাধিকারের সময়সীমার মধ্যে** আপলোড করুন। কোনো MACS স্কুলে পড়া ভাইবোনের ভাউচার আগে থেকেই জমা থাকলে নতুন ভাউচার লাগবে না। Charlotte-এ চলে আসা কোনো ক্যাথলিক পরিবার ভাউচারটি অথবা **বর্তমান পাল-পুরোহিতের একটি চিঠি** ব্যবহার করতে পারে।",
+      "of": "d9b3f155",
+      "at": [
+        "charlotte-catholic:guide.bands[0].steps[2].detail"
+      ]
+    },
+    {
+      "t": "চেকলিস্ট সম্পূর্ণ করুন",
+      "of": "05aa6d45",
+      "at": [
+        "charlotte-catholic:guide.bands[0].steps[3].title"
+      ]
+    },
+    {
+      "t": "**জন্মসনদ**, **ব্যাপটিজম সনদ**, **টিকার নথি** এবং চিকিৎসকের পূরণ ও স্বাক্ষর করা **ডায়োসিসের স্বাস্থ্য ফর্ম** আপলোড করুন। সঙ্গে দিন **চলতি ও আগের বছরের রিপোর্ট কার্ড** এবং **প্রমিত পরীক্ষার স্কোর**। এই নথিগুলো আপনার কাছে না থাকলে **Student Record Release Request**-এর মাধ্যমে আপনার সন্তানের বর্তমান স্কুল সেগুলো আপলোড করতে পারে। প্রযোজ্য হলে একটি **IEP** দিন।",
+      "of": "bc3e10ed",
+      "at": [
+        "charlotte-catholic:guide.bands[0].steps[3].detail"
+      ]
+    },
+    {
+      "t": "দুটি সুপারিশ চেয়ে নিন",
+      "of": "ec01ae2c",
+      "at": [
+        "charlotte-catholic:guide.bands[0].steps[4].title"
+      ]
+    },
+    {
+      "t": "একটি **প্রধান শিক্ষকের সুপারিশ**, যা পূরণ করবেন প্রধান শিক্ষক, সহকারী প্রধান শিক্ষক বা পরামর্শদাতা। আর একটি **শিক্ষকের সুপারিশ**, যা পূরণ করবেন একজন শিক্ষক। দুটোই পাঠানো হয় আপনার পোর্টালের লিংকের মাধ্যমে।",
+      "of": "6b6e9b54",
+      "at": [
+        "charlotte-catholic:guide.bands[0].steps[4].detail"
+      ]
+    },
+    {
+      "t": "অগ্রাধিকারের সময়সীমা মেনে চলুন",
+      "of": "45e83c71",
+      "at": [
+        "charlotte-catholic:guide.bands[0].steps[5].title"
+      ]
+    },
+    {
+      "t": "**অগ্রাধিকার রাউন্ডে** থাকতে হলে আবেদন ও চেকলিস্ট **ফেব্রুয়ারি 2027-এর শেষ দিনের মধ্যে সম্পূর্ণ** করতে হবে। এরপর ভর্তি **চলমান**: আসন থাকা পর্যন্ত আবেদন বিবেচনা করা হয়। আসন খালি আছে কি না জানতে **704-370-3273**-এ ফোন করুন।",
+      "of": "62a3b667",
+      "at": [
+        "charlotte-catholic:guide.bands[0].steps[5].detail"
+      ]
+    },
+    {
+      "t": "HS Placement Test (9 শ্রেণি)",
+      "of": "2d2aec2e",
+      "at": [
+        "charlotte-catholic:guide.bands[0].steps[6].title"
+      ]
+    },
+    {
+      "t": "20 ফেব্রুয়ারি 2027",
+      "of": "be73799d",
+      "at": [
+        "charlotte-catholic:guide.bands[0].steps[6].tag",
+        "charlotte-catholic:guide.bands[0].checklistRows[5].due"
+      ]
+    },
+    {
+      "t": "স্কুলের ক্যালেন্ডারে **HS Placement Test** রাখা আছে **20 ফেব্রুয়ারি 2027**-এ, সারা দিন, সময় পরে জানানো হবে। এটি **কোর্স নির্ধারণের** জন্য: 9 শ্রেণির শিক্ষার্থীদের ক্লাস ঠিক হয় **মিডল স্কুলের গ্রেড**, এই **পরীক্ষার ফল** এবং মিডল স্কুলের অন্যান্য নথির ভিত্তিতে।",
+      "of": "4ad8fab4",
+      "at": [
+        "charlotte-catholic:guide.bands[0].steps[6].detail"
+      ]
+    },
+    {
+      "t": "ইমেইলে সিদ্ধান্ত",
+      "of": "efe09dd5",
+      "at": [
+        "charlotte-catholic:guide.bands[0].steps[7].title"
+      ]
+    },
+    {
+      "t": "অগ্রাধিকার রাউন্ডের সিদ্ধান্ত আসে **15 মার্চ ইমেইলে**। চলমান রাউন্ডের আবেদনগুলো বিবেচনার সঙ্গে সঙ্গে ইমেইলে সিদ্ধান্ত পায়। প্রস্তাবটি হতে পারে **গ্রহণ**, **অস্থায়ী গ্রহণ** (যে শিক্ষার্থীর টিকা এখনো হালনাগাদ নয়, তার জন্য) বা **শর্তসাপেক্ষ গ্রহণ**, সহায়তার জন্য **Academic Achievement Program**-সহ। যোগ্য কোনো শিক্ষার্থী এর বদলে **অপেক্ষার তালিকায়** জায়গা পেতে পারে, যা পরের বছরে গড়ায় না।",
+      "of": "4c401ecb",
+      "at": [
+        "charlotte-catholic:guide.bands[0].steps[7].detail"
+      ]
+    },
+    {
+      "t": "আসন নিশ্চিত করুন",
+      "of": "582a4894",
+      "at": [
+        "charlotte-catholic:guide.bands[0].steps[8].title"
+      ]
+    },
+    {
+      "t": "গৃহীত শিক্ষার্থীদের জন্য এনরোলমেন্ট শুরু হয় **16 মার্চ 2027**। **আপনাকে দেওয়া তারিখের মধ্যে** এনরোলমেন্টের ধাপগুলো শেষ করুন, সঙ্গে একটি **অফেরতযোগ্য ভর্তির জমা** দিন। 2026–27-এ Continuous Enrollment Fee ছিল **প্রতি নতুন শিক্ষার্থী $150**। সময়মতো নিশ্চিত না করা আসন অপেক্ষার তালিকার কোনো শিক্ষার্থীর কাছে যেতে পারে, অথবা তাতে বিলম্ব ফি লাগতে পারে। **টিউশনের কিস্তি শুরু হয় জুনে**, কয়েকটি পরিশোধ পরিকল্পনাসহ।",
+      "of": "e89789ee",
+      "at": [
+        "charlotte-catholic:guide.bands[0].steps[8].detail"
+      ]
+    },
+    {
+      "t": "অগ্রাধিকারের ক্রম",
+      "of": "bdea01f7",
+      "at": [
+        "charlotte-catholic:guide.bands[0].watchOuts[0].kicker"
+      ]
+    },
+    {
+      "t": "অগ্রাধিকার রাউন্ডে প্রথমে জায়গা পায় **বর্তমান MACS শিক্ষার্থীদের ভাইবোনেরা**, তারপর **MACS কর্মীদের সন্তানেরা**। এরপর আসেন **অংশগ্রহণকারী ক্যাথলিকরা**: প্রথমে স্কুলটির নিজস্ব প্যারিশের বা স্কুলবিহীন কোনো প্যারিশের সদস্যরা, তারপর নিজস্ব স্কুল আছে এমন প্যারিশের সেই সদস্যরা, যাঁরা অন্য কোনো স্কুলে আবেদন করেন। এরপর আসেন Mecklenburg County ও আশপাশের এলাকার বাইরের অংশগ্রহণকারী ক্যাথলিকরা। **অংশগ্রহণকারী নন এমন ক্যাথলিক ও কমিউনিটি পরিবার** আসে সবার শেষে।",
+      "of": "3a51574d",
+      "at": [
+        "charlotte-catholic:guide.bands[0].watchOuts[0].text"
+      ]
+    },
+    {
+      "t": "প্রস্তাব নির্ভর করে চলতি শিক্ষাবর্ষের ওপর",
+      "of": "3b5d1a5a",
+      "at": [
+        "charlotte-catholic:guide.bands[0].watchOuts[1].kicker"
+      ]
+    },
+    {
+      "t": "প্রতিটি প্রস্তাব নির্ভর করে আপনার সন্তানের **চলতি শিক্ষাবর্ষ সফলভাবে শেষ করার** ওপর। MACS জানায় যে **প্রস্তাব বাতিল করা হতে পারে**।",
+      "of": "0c11dcc5",
+      "at": [
+        "charlotte-catholic:guide.bands[0].watchOuts[1].text"
+      ]
+    },
+    {
+      "t": "Charlotte Catholic-এ Options",
+      "of": "7802ec31",
+      "at": [
+        "charlotte-catholic:guide.bands[0].watchOuts[2].kicker"
+      ]
+    },
+    {
+      "t": "Options হলো একটি **ব্যক্তিভিত্তিক, পরিবর্তিত শিক্ষা কর্মসূচি**। MACS-এ নতুন কোনো শিক্ষার্থীকে এর জন্য বিবেচনা করা হতে পারে, যদি স্কুল মনে করে যে তারা **শিক্ষার্থীর প্রয়োজন মেটাতে পারবে**। একটি **সাম্প্রতিক মূল্যায়ন** (নিউরোসাইকোলজিক্যাল, মনস্তাত্ত্বিক বা শিক্ষাগত, গত 3 বছরের মধ্যে করা) আবশ্যক।",
+      "of": "5cfba8e4",
+      "at": [
+        "charlotte-catholic:guide.bands[0].watchOuts[2].text"
+      ]
+    },
+    {
+      "t": "ফেব্রুয়ারি 2027-এর শেষ দিনের মধ্যে সবকিছু সম্পূর্ণ করুন।",
+      "of": "207dc769",
+      "at": [
+        "charlotte-catholic:guide.bands[0].checklistCallout.lead"
+      ]
+    },
+    {
+      "t": "এটিই আবেদন, চেকলিস্ট ও দুটি সুপারিশের জন্য অগ্রাধিকারের সময়সীমা। সিদ্ধান্ত ইমেইলে আসে 15 মার্চ, আর এনরোলমেন্ট শুরু হয় 16 মার্চ 2027। সময়সীমার পরে আসন থাকা পর্যন্ত চলমান ভিত্তিতে ভর্তি চলে।",
+      "of": "8a255ad5",
+      "at": [
+        "charlotte-catholic:guide.bands[0].checklistCallout.text"
+      ]
+    },
+    {
+      "t": "একটি পারিবারিক ট্যুর বুক করুন",
+      "of": "f4a0c215",
+      "at": [
+        "charlotte-catholic:guide.bands[0].checklistRows[0].action"
+      ]
+    },
+    {
+      "t": "Jane Carano — jscarano@charlottecatholic.com · 704-543-1127।",
+      "of": "5e10f989",
+      "at": [
+        "charlotte-catholic:guide.bands[0].checklistRows[0].detail"
+      ]
+    },
+    {
+      "t": "যেকোনো সময়",
+      "of": "fec295a6",
+      "at": [
+        "charlotte-catholic:guide.bands[0].checklistRows[0].due",
+        "gaston-day:guide.bands[0].checklistRows[0].due",
+        "gaston-day:guide.bands[1].checklistRows[0].due",
+        "gaston-day:guide.bands[2].checklistRows[0].due",
+        "gaston-day:guide.bands[3].checklistRows[0].due"
+      ]
+    },
+    {
+      "t": "অনলাইনে আবেদন করুন ও $120 আবেদন ফি দিন",
+      "of": "a4698de5",
+      "at": [
+        "charlotte-catholic:guide.bands[0].checklistRows[1].action"
+      ]
+    },
+    {
+      "t": "তারপর আবার আপনার MACS পোর্টালে লগ ইন করে আপনার চেকলিস্ট দেখুন।",
+      "of": "5828a765",
+      "at": [
+        "charlotte-catholic:guide.bands[0].checklistRows[1].detail"
+      ]
+    },
+    {
+      "t": "ক্যাথলিক পরিবার: Parish Participation Voucher আপলোড করুন",
+      "of": "91d46bd4",
+      "at": [
+        "charlotte-catholic:guide.bands[0].checklistRows[2].action"
+      ]
+    },
+    {
+      "t": "আপনার পাল-পুরোহিতের স্বাক্ষর করা, অগ্রাধিকারভিত্তিক স্থান ও ক্যাথলিক টিউশন হারের জন্য।",
+      "of": "83dcf075",
+      "at": [
+        "charlotte-catholic:guide.bands[0].checklistRows[2].detail"
+      ]
+    },
+    {
+      "t": "চেকলিস্টের নথিগুলো আপলোড করুন",
+      "of": "d4f2815d",
+      "at": [
+        "charlotte-catholic:guide.bands[0].checklistRows[3].action"
+      ]
+    },
+    {
+      "t": "জন্মসনদ ও ব্যাপটিজম সনদ, টিকার নথি, ডায়োসিসের স্বাস্থ্য ফর্ম, রিপোর্ট কার্ড ও পরীক্ষার স্কোর (চলতি ও আগের বছরের), এবং কোনো IEP থাকলে সেটি।",
+      "of": "7e62b305",
+      "at": [
+        "charlotte-catholic:guide.bands[0].checklistRows[3].detail"
+      ]
+    },
+    {
+      "t": "প্রধান শিক্ষক ও শিক্ষকের সুপারিশ চেয়ে নিন",
+      "of": "7d5511d0",
+      "at": [
+        "charlotte-catholic:guide.bands[0].checklistRows[4].action"
+      ]
+    },
+    {
+      "t": "আপনার MACS পোর্টালের লিংকের মাধ্যমে পাঠানো হয়।",
+      "of": "543dfc47",
+      "at": [
+        "charlotte-catholic:guide.bands[0].checklistRows[4].detail"
+      ]
+    },
+    {
+      "t": "9 শ্রেণি: HS Placement Test",
+      "of": "66276142",
+      "at": [
+        "charlotte-catholic:guide.bands[0].checklistRows[5].action"
+      ]
+    },
+    {
+      "t": "কোর্স নির্ধারণের জন্য। সারা দিন; সময় পরে জানানো হবে।",
+      "of": "de39fb65",
+      "at": [
+        "charlotte-catholic:guide.bands[0].checklistRows[5].detail"
+      ]
+    },
+    {
+      "t": "সিদ্ধান্তের ইমেইলের অপেক্ষায় থাকুন",
+      "of": "372b331a",
+      "at": [
+        "charlotte-catholic:guide.bands[0].checklistRows[6].action",
+        "carmel-christian:guide.bands[0].checklistRows[8].action",
+        "carmel-christian:guide.bands[1].checklistRows[7].action",
+        "carmel-christian:guide.bands[2].checklistRows[8].action",
+        "trinity-episcopal:guide.bands[0].checklistRows[7].action",
+        "trinity-episcopal:guide.bands[1].checklistRows[7].action",
+        "charlotte-prep:guide.bands[0].checklistRows[5].action",
+        "charlotte-prep:guide.bands[1].checklistRows[5].action"
+      ]
+    },
+    {
+      "t": "অগ্রাধিকার রাউন্ড। চলমান আবেদনগুলো বিবেচনার সঙ্গে সঙ্গে উত্তর পায়।",
+      "of": "379376bd",
+      "at": [
+        "charlotte-catholic:guide.bands[0].checklistRows[6].detail"
+      ]
+    },
+    {
+      "t": "এনরোলমেন্ট সম্পন্ন করুন ও ভর্তির জমা দিন",
+      "of": "43e53439",
+      "at": [
+        "charlotte-catholic:guide.bands[0].checklistRows[7].action"
+      ]
+    },
+    {
+      "t": "অফেরতযোগ্য। 2026–27-এ প্রতি নতুন শিক্ষার্থী $150। আপনাকে দেওয়া তারিখের মধ্যে শেষ করুন।",
+      "of": "0660bfcd",
+      "at": [
+        "charlotte-catholic:guide.bands[0].checklistRows[7].detail"
+      ]
+    },
+    {
+      "t": "আন্তর্জাতিক · শ্রেণি 9–10",
+      "of": "5432c85f",
+      "at": [
+        "charlotte-catholic:guide.bands[1].label"
+      ]
+    },
+    {
+      "t": "F-1 ভিসা · ইংরেজি পরীক্ষা",
+      "of": "820c8253",
+      "at": [
+        "charlotte-catholic:guide.bands[1].sublabel"
+      ]
+    },
+    {
+      "t": "আন্তর্জাতিক শিক্ষার্থী — শ্রেণি 9–10",
+      "of": "6e4c8f7c",
+      "at": [
+        "charlotte-catholic:guide.bands[1].title"
+      ]
+    },
+    {
+      "t": "শ্রেণি 9–10",
+      "of": "38995b42",
+      "at": [
+        "charlotte-catholic:guide.bands[1].deadlines[0].value"
+      ]
+    },
+    {
+      "t": "আন্তর্জাতিক শিক্ষার্থীদের জন্য খোলা একমাত্র শ্রেণিগুলো",
+      "of": "a3f16985",
+      "at": [
+        "charlotte-catholic:guide.bands[1].deadlines[0].label"
+      ]
+    },
+    {
+      "t": "TOEFL iBT 87",
+      "of": "aab3d0a5",
+      "at": [
+        "charlotte-catholic:guide.bands[1].deadlines[1].value"
+      ]
+    },
+    {
+      "t": "সর্বনিম্ন স্কোর · iTEP Slate ও TOEFL Junior-ও গ্রহণযোগ্য",
+      "of": "26652373",
+      "at": [
+        "charlotte-catholic:guide.bands[1].deadlines[1].label"
+      ]
+    },
+    {
+      "t": "পুরোটা একসঙ্গে পরিশোধ",
+      "of": "3a3ca213",
+      "at": [
+        "charlotte-catholic:guide.bands[1].deadlines[2].value",
+        "charlotte-catholic:guide.bands[1].steps[5].tag"
+      ]
+    },
+    {
+      "t": "আন্তর্জাতিক টিউশন · কোনো শেষ তারিখ প্রকাশিত নয়",
+      "of": "0321a9bb",
+      "at": [
+        "charlotte-catholic:guide.bands[1].deadlines[2].label"
+      ]
+    },
+    {
+      "t": "আবেদন করুন ও নথিগুলো পাঠান",
+      "of": "d34131ad",
+      "at": [
+        "charlotte-catholic:guide.bands[1].steps[0].title"
+      ]
+    },
+    {
+      "t": "আবেদনের সঙ্গে",
+      "of": "76771438",
+      "at": [
+        "charlotte-catholic:guide.bands[1].steps[0].tag",
+        "charlotte-catholic:guide.bands[1].steps[1].tag",
+        "charlotte-catholic:guide.bands[1].steps[2].tag",
+        "charlotte-catholic:guide.bands[1].steps[3].tag",
+        "hickory-grove-christian:guide.bands[4].steps[2].tag",
+        "hickory-grove-christian:guide.bands[4].steps[3].tag"
+      ]
+    },
+    {
+      "t": "**আবেদন**-এর সঙ্গে **ব্যাপটিজম সনদ ও জন্মসনদের** কপি পাঠান। যোগ করুন **স্বাস্থ্য ফর্ম** ও **টিকার নথি**। গত দুই বছরের, অর্থাৎ এ বছর ও গত বছরের **পরীক্ষার ফল** পাঠান। সঙ্গে দিন **প্রধান শিক্ষক ও শিক্ষকের সুপারিশ** এবং **ট্রান্সক্রিপ্ট**।",
+      "of": "2469ebcd",
+      "at": [
+        "charlotte-catholic:guide.bands[1].steps[0].detail"
+      ]
+    },
+    {
+      "t": "ইংরেজি পরীক্ষার স্কোর পাঠান",
+      "of": "75b69f68",
+      "at": [
+        "charlotte-catholic:guide.bands[1].steps[1].title",
+        "charlotte-catholic:guide.bands[1].checklistRows[1].action"
+      ]
+    },
+    {
+      "t": "MACS গ্রহণ করে **iTEP Slate**, **TOEFL Junior** বা **TOEFL iBT**। TOEFL iBT-তে সর্বনিম্ন স্কোর **87**। বাকি দুটির জন্য কোনো সর্বনিম্ন স্কোর উল্লেখ নেই।",
+      "of": "4bf92b0f",
+      "at": [
+        "charlotte-catholic:guide.bands[1].steps[1].detail"
+      ]
+    },
+    {
+      "t": "প্রতিটি নথি ইংরেজিতে অনুবাদ করান",
+      "of": "ab56358b",
+      "at": [
+        "charlotte-catholic:guide.bands[1].steps[2].title"
+      ]
+    },
+    {
+      "t": "প্রতিটি প্রয়োজনীয় নথি **ইংরেজিতে অনূদিত** হতে হবে।",
+      "of": "b9dc3102",
+      "at": [
+        "charlotte-catholic:guide.bands[1].steps[2].detail"
+      ]
+    },
+    {
+      "t": "ভিসার কাগজপত্র পাঠান",
+      "of": "58ea4efc",
+      "at": [
+        "charlotte-catholic:guide.bands[1].steps[3].title",
+        "charlotte-catholic:guide.bands[1].checklistRows[3].action"
+      ]
+    },
+    {
+      "t": "**Info Sheet for the I-20** (যে ফর্মটি একজন শিক্ষার্থীর **F-1 শিক্ষার্থী ভিসা** পেতে লাগে) এবং একটি **Guardianship Appointment Letter** পাঠান। সঙ্গে দিন **পাসপোর্ট**, **শিক্ষার্থী ভিসা** ও **I-94**-এর কপি, এবং **স্বাস্থ্যবিমার প্রমাণ**।",
+      "of": "ad1aec24",
+      "at": [
+        "charlotte-catholic:guide.bands[1].steps[3].detail"
+      ]
+    },
+    {
+      "t": "সিদ্ধান্ত",
+      "of": "479ef2ba",
+      "at": [
+        "charlotte-catholic:guide.bands[1].steps[4].title"
+      ]
+    },
+    {
+      "t": "কোনো তারিখ প্রকাশিত নয়",
+      "of": "eaeba3c4",
+      "at": [
+        "charlotte-catholic:guide.bands[1].steps[4].tag"
+      ]
+    },
+    {
+      "t": "আন্তর্জাতিক আবেদনকারীরা **MACS-এর ভর্তি পর্যালোচনার** অংশ। আলাদা কোনো আন্তর্জাতিক সময়সীমা বা সিদ্ধান্তের তারিখ প্রকাশিত নয়, তাই ভর্তি দপ্তরে জিজ্ঞাসা করুন।",
+      "of": "6d8fbbb0",
+      "at": [
+        "charlotte-catholic:guide.bands[1].steps[4].detail"
+      ]
+    },
+    {
+      "t": "পুরো টিউশন একসঙ্গে পরিশোধ করুন",
+      "of": "5c3fbbd9",
+      "at": [
+        "charlotte-catholic:guide.bands[1].steps[5].title",
+        "charlotte-catholic:guide.bands[1].checklistRows[5].action"
+      ]
+    },
+    {
+      "t": "আন্তর্জাতিক টিউশন **পুরোটা একসঙ্গে পরিশোধ** করতে হয়। 2026–27-এ এর পরিমাণ ছিল **$23,562**। এনরোলমেন্ট শুরু হলে MACS 2027–28-এর হার প্রকাশ করে। পরিশোধের কোনো শেষ তারিখ প্রকাশিত নয়।",
+      "of": "704b3fcd",
+      "at": [
+        "charlotte-catholic:guide.bands[1].steps[5].detail"
+      ]
+    },
+    {
+      "t": "কেবল 9 ও 10 শ্রেণি",
+      "of": "3fe8ffbe",
+      "at": [
+        "charlotte-catholic:guide.bands[1].watchOuts[0].kicker"
+      ]
+    },
+    {
+      "t": "Charlotte Catholic আন্তর্জাতিক আবেদন গ্রহণ করে **কেবল 9 ও 10 শ্রেণির জন্য**।",
+      "of": "8737759f",
+      "at": [
+        "charlotte-catholic:guide.bands[1].watchOuts[0].text"
+      ]
+    },
+    {
+      "t": "কেবল 9 ও 10 শ্রেণি, টিউশন পুরোটা একসঙ্গে পরিশোধসহ।",
+      "of": "c2270f76",
+      "at": [
+        "charlotte-catholic:guide.bands[1].checklistCallout.lead"
+      ]
+    },
+    {
+      "t": "আন্তর্জাতিক শিক্ষার্থীরা একটি ইংরেজি পরীক্ষার স্কোর ও ভিসার কাগজপত্র পাঠায়। প্রতিটি নথি ইংরেজিতে হতে হবে। আন্তর্জাতিক আবেদনের কোনো সময়সীমা, সিদ্ধান্তের তারিখ বা পরিশোধের তারিখ প্রকাশিত নয়। MACS ভর্তি দপ্তরে জিজ্ঞাসা করুন।",
+      "of": "704df23a",
+      "at": [
+        "charlotte-catholic:guide.bands[1].checklistCallout.text"
+      ]
+    },
+    {
+      "t": "আবেদন ও নথিগুলো পাঠান",
+      "of": "773a2bbd",
+      "at": [
+        "charlotte-catholic:guide.bands[1].checklistRows[0].action"
+      ]
+    },
+    {
+      "t": "ব্যাপটিজম সনদ ও জন্মসনদ, স্বাস্থ্য ফর্ম ও টিকার নথি, দুই বছরের পরীক্ষার ফল, সুপারিশ ও ট্রান্সক্রিপ্ট।",
+      "of": "2f60bfe1",
+      "at": [
+        "charlotte-catholic:guide.bands[1].checklistRows[0].detail"
+      ]
+    },
+    {
+      "t": "আবেদনের সঙ্গে",
+      "of": "72b1bf58",
+      "at": [
+        "charlotte-catholic:guide.bands[1].checklistRows[0].due",
+        "charlotte-catholic:guide.bands[1].checklistRows[1].due",
+        "charlotte-catholic:guide.bands[1].checklistRows[2].due",
+        "charlotte-catholic:guide.bands[1].checklistRows[3].due",
+        "carmel-christian:guide.bands[0].checklistRows[4].due",
+        "carmel-christian:guide.bands[1].checklistRows[3].due",
+        "carmel-christian:guide.bands[2].checklistRows[3].due",
+        "hickory-grove-christian:guide.bands[0].checklistRows[3].due",
+        "hickory-grove-christian:guide.bands[1].checklistRows[2].due",
+        "hickory-grove-christian:guide.bands[2].checklistRows[2].due",
+        "hickory-grove-christian:guide.bands[3].checklistRows[2].due",
+        "hickory-grove-christian:guide.bands[4].checklistRows[1].due",
+        "hickory-grove-christian:guide.bands[4].checklistRows[2].due",
+        "hickory-grove-christian:guide.bands[4].checklistRows[3].due"
+      ]
+    },
+    {
+      "t": "iTEP Slate, TOEFL Junior বা TOEFL iBT (সর্বনিম্ন 87)।",
+      "of": "b8001611",
+      "at": [
+        "charlotte-catholic:guide.bands[1].checklistRows[1].detail"
+      ]
+    },
+    {
+      "t": "প্রতিটি নথি ইংরেজিতে অনুবাদ করিয়ে নিন",
+      "of": "aa307895",
+      "at": [
+        "charlotte-catholic:guide.bands[1].checklistRows[2].action"
+      ]
+    },
+    {
+      "t": "প্রতিটি প্রয়োজনীয় নথি।",
+      "of": "61ec8cac",
+      "at": [
+        "charlotte-catholic:guide.bands[1].checklistRows[2].detail"
+      ]
+    },
+    {
+      "t": "Info Sheet for the I-20, Guardianship Appointment Letter, পাসপোর্ট, শিক্ষার্থী ভিসা, I-94 এবং স্বাস্থ্যবিমার প্রমাণ।",
+      "of": "17eecc6d",
+      "at": [
+        "charlotte-catholic:guide.bands[1].checklistRows[3].detail"
+      ]
+    },
+    {
+      "t": "আন্তর্জাতিক আবেদনের জন্য আলাদা কোনো সিদ্ধান্তের তারিখ প্রকাশিত নয়।",
+      "of": "2cbda9e1",
+      "at": [
+        "charlotte-catholic:guide.bands[1].checklistRows[4].detail"
+      ]
+    },
+    {
+      "t": "প্রকাশিত নয়",
+      "of": "d945d814",
+      "at": [
+        "charlotte-catholic:guide.bands[1].checklistRows[4].due",
+        "charlotte-catholic:guide.bands[1].checklistRows[5].due"
+      ]
+    },
+    {
+      "t": "2026–27-এর জন্য $23,562। পরিশোধের কোনো শেষ তারিখ প্রকাশিত নয়।",
+      "of": "417e2ae5",
+      "at": [
+        "charlotte-catholic:guide.bands[1].checklistRows[5].detail"
+      ]
+    },
+    {
+      "t": "MACS প্রয়োজনভিত্তিক **Family Individualized Tuition (FIT)** দেয়, যার মূল্যায়ন হয় **Clarity**-র মাধ্যমে; জমা দিতে Clarity নেয় **$65**। 2027–28-এর FIT আবেদন **নভেম্বর 2026-এ শুরু হয়েছে**। **1 মার্চ 2027-এর মধ্যে সম্পূর্ণ** FIT আবেদনের ফল আসে **16 মার্চ 2027-এ ইমেইলে**। নতুন পরিবারগুলোকে **ভর্তির আবেদনের সময়েই** সহায়তার আবেদন করতে উৎসাহ দেওয়া হয়। ভর্তির সিদ্ধান্ত নেওয়া হয় **সহায়তার কথা বিবেচনা না করে**, আর্থিক প্রয়োজনের কথাও বিবেচনা করা হয় না। প্রশ্ন থাকলে যোগাযোগ করুন **MACS Business Office**-এ, 704-370-3265, macsbilling@rcdoc.org।",
+      "of": "115dad74",
+      "at": [
+        "charlotte-catholic:guide.aid.text"
+      ]
+    },
+    {
+      "t": "আবেদনের সময়সীমা",
+      "of": "25e476d3",
+      "at": [
+        "charlotte-catholic:guide.comparison.rows[0].label",
+        "cannon:guide.comparison.rows[0].label",
+        "carmel-christian:guide.comparison.rows[0].label",
+        "gaston-day:guide.comparison.rows[0].label"
+      ]
+    },
+    {
+      "t": "অগ্রাধিকার রাউন্ডের জন্য ফেব্রুয়ারি 2027-এর শেষে · এরপর আসন থাকা পর্যন্ত চলমান",
+      "of": "acde4dda",
+      "at": [
+        "charlotte-catholic:guide.comparison.rows[0].cells.g912"
+      ]
+    },
+    {
+      "t": "আন্তর্জাতিক আবেদনের জন্য আলাদা কোনো সময়সীমা প্রকাশিত নয়",
+      "of": "d6242f35",
+      "at": [
+        "charlotte-catholic:guide.comparison.rows[0].cells.intl",
+        "hickory-grove-christian:guide.comparison.rows[0].cells.intl"
+      ]
+    },
+    {
+      "t": "অগ্রাধিকার রাউন্ডের জন্য 15 মার্চ ইমেইলে · চলমান আবেদনগুলো বিবেচনার সঙ্গে সঙ্গে",
+      "of": "fe94b097",
+      "at": [
+        "charlotte-catholic:guide.comparison.rows[1].cells.g912"
+      ]
+    },
+    {
+      "t": "আন্তর্জাতিক আবেদনের জন্য আলাদা কোনো সিদ্ধান্তের তারিখ প্রকাশিত নয়",
+      "of": "92119f15",
+      "at": [
+        "charlotte-catholic:guide.comparison.rows[1].cells.intl"
+      ]
+    },
+    {
+      "t": "ভর্তির শ্রেণি",
+      "of": "b2ab6441",
+      "at": [
+        "charlotte-catholic:guide.comparison.rows[2].label"
+      ]
+    },
+    {
+      "t": "কেবল শ্রেণি 9–10",
+      "of": "b4227cb0",
+      "at": [
+        "charlotte-catholic:guide.comparison.rows[2].cells.intl"
+      ]
+    },
+    {
+      "t": "ইংরেজি পরীক্ষা",
+      "of": "9da9d0b9",
+      "at": [
+        "charlotte-catholic:guide.comparison.rows[3].label"
+      ]
+    },
+    {
+      "t": "নেই",
+      "of": "304ff7fb",
+      "at": [
+        "charlotte-catholic:guide.comparison.rows[3].cells.g912"
+      ]
+    },
+    {
+      "t": "TOEFL iBT (সর্বনিম্ন 87), iTEP Slate বা TOEFL Junior",
+      "of": "448211b1",
+      "at": [
+        "charlotte-catholic:guide.comparison.rows[3].cells.intl"
+      ]
+    },
+    {
+      "t": "নথি",
+      "of": "593ef94d",
+      "at": [
+        "charlotte-catholic:guide.comparison.rows[4].label",
+        "carmel-christian:guide.comparison.rows[3].label"
+      ]
+    },
+    {
+      "t": "রিপোর্ট কার্ড ও প্রমিত পরীক্ষার স্কোর, চলতি ও আগের বছরের",
+      "of": "e5b6bbee",
+      "at": [
+        "charlotte-catholic:guide.comparison.rows[4].cells.g912"
+      ]
+    },
+    {
+      "t": "সাম্প্রতিকতম দুই বছরের পরীক্ষার ফল ও ট্রান্সক্রিপ্ট, ইংরেজিতে অনূদিত",
+      "of": "a7e84f2e",
+      "at": [
+        "charlotte-catholic:guide.comparison.rows[4].cells.intl"
+      ]
+    },
+    {
+      "t": "একজন প্রধান শিক্ষক ও একজন শিক্ষক",
+      "of": "726f4b2e",
+      "at": [
+        "charlotte-catholic:guide.comparison.rows[5].cells.all"
+      ]
+    },
+    {
+      "t": "অন্যান্য নথি",
+      "of": "e0a4896b",
+      "at": [
+        "charlotte-catholic:guide.comparison.rows[6].label"
+      ]
+    },
+    {
+      "t": "জন্মসনদ ও ব্যাপটিজম সনদ, টিকার নথি, ডায়োসিসের স্বাস্থ্য ফর্ম · ক্যাথলিক অগ্রাধিকারের জন্য একটি প্যারিশ ভাউচার",
+      "of": "7a26b605",
+      "at": [
+        "charlotte-catholic:guide.comparison.rows[6].cells.g912"
+      ]
+    },
+    {
+      "t": "জন্মসনদ ও ব্যাপটিজম সনদ, স্বাস্থ্য ফর্ম ও টিকার নথি · I-20 তথ্যপত্র, অভিভাবকত্বের চিঠি, পাসপোর্ট, শিক্ষার্থী ভিসা, I-94 ও স্বাস্থ্যবিমা",
+      "of": "96459b65",
+      "at": [
+        "charlotte-catholic:guide.comparison.rows[6].cells.intl"
+      ]
+    },
+    {
+      "t": "সাক্ষাৎকার বা শ্যাডো ডে",
+      "of": "1faae7b1",
+      "at": [
+        "charlotte-catholic:guide.comparison.rows[7].label"
+      ]
+    },
+    {
+      "t": "উল্লেখ নেই",
+      "of": "c8c2d3e5",
+      "at": [
+        "charlotte-catholic:guide.comparison.rows[7].cells.all",
+        "charlotte-catholic:guide.comparison.rows[9].cells.all",
+        "gaston-day:guide.comparison.rows[8].cells.all"
+      ]
+    },
+    {
+      "t": "আবেদন ফি",
+      "of": "b01f638d",
+      "at": [
+        "charlotte-catholic:guide.comparison.rows[8].label",
+        "gaston-day:guide.comparison.rows[7].label"
+      ]
+    },
+    {
+      "t": "প্রতি শিক্ষার্থী $120",
+      "of": "d2bb230c",
+      "at": [
+        "charlotte-catholic:guide.comparison.rows[8].cells.all"
+      ]
+    },
+    {
+      "t": "টেস্টিং ফি",
+      "of": "50d33e3f",
+      "at": [
+        "charlotte-catholic:guide.comparison.rows[9].label",
+        "gaston-day:guide.comparison.rows[8].label"
+      ]
+    },
+    {
+      "t": "ভর্তির জমা",
+      "of": "e1e9eb43",
+      "at": [
+        "charlotte-catholic:guide.comparison.rows[10].label"
+      ]
+    },
+    {
+      "t": "প্রতি নতুন শিক্ষার্থী $150 (2026–27-এর Continuous Enrollment Fee), অফেরতযোগ্য",
+      "of": "c330e329",
+      "at": [
+        "charlotte-catholic:guide.comparison.rows[10].cells.all"
+      ]
+    },
+    {
+      "t": "টিউশন পরিশোধ",
+      "of": "3c2010cb",
+      "at": [
+        "charlotte-catholic:guide.comparison.rows[11].label"
+      ]
+    },
+    {
+      "t": "পরিশোধ পরিকল্পনা, জুন থেকে কিস্তি শুরু",
+      "of": "bf3cd4c8",
+      "at": [
+        "charlotte-catholic:guide.comparison.rows[11].cells.g912"
+      ]
+    },
+    {
+      "t": "পুরোটা একসঙ্গে পরিশোধ · 2026–27-এর জন্য $23,562",
+      "of": "c32a91d1",
+      "at": [
+        "charlotte-catholic:guide.comparison.rows[11].cells.intl"
+      ]
+    },
+    {
+      "t": "আর্থিক সহায়তা",
+      "of": "d9077902",
+      "at": [
+        "charlotte-catholic:guide.comparison.rows[12].label",
+        "gaston-day:guide.comparison.rows[10].label"
+      ]
+    },
+    {
+      "t": "Clarity-র মাধ্যমে প্রয়োজনভিত্তিক FIT ($65) · 16 মার্চ 2027-এ ফল পেতে 1 মার্চ 2027-এর মধ্যে সম্পূর্ণ করুন",
+      "of": "f780e7d2",
+      "at": [
+        "charlotte-catholic:guide.comparison.rows[12].cells.g912"
+      ]
+    },
+    {
+      "t": "আন্তর্জাতিক শিক্ষার্থীদের জন্য উল্লেখ নেই",
+      "of": "62d3265a",
+      "at": [
+        "charlotte-catholic:guide.comparison.rows[12].cells.intl"
+      ]
+    },
+    {
+      "t": "Charlotte Catholic High School, 7702 Pineville Matthews Rd, Charlotte, NC 28226 · 704-543-1127। ভর্তির কাজ দেখে MACS অফিস, 1123 S. Church Street, Charlotte, NC 28203।",
+      "of": "5e373f53",
+      "at": [
+        "charlotte-catholic:guide.contacts.address"
+      ]
+    },
+    {
+      "t": "ভর্তি পরিচালক (MACS) · slkilby@rcdoc.org · 704-370-3273",
+      "of": "8a142f2a",
+      "at": [
+        "charlotte-catholic:guide.contacts.people[0].detail"
+      ]
+    },
+    {
+      "t": "প্রশাসনিক সহকারী ও লাতিনো পরিবারগুলোর সংযোগ কর্মকর্তা (MACS) · mhplatarote@rcdoc.org · 704-370-3265",
+      "of": "606d3f83",
+      "at": [
+        "charlotte-catholic:guide.contacts.people[1].detail"
+      ]
+    },
+    {
+      "t": "ক্যাম্পাস ট্যুর, Charlotte Catholic · jscarano@charlottecatholic.com · 704-543-1127",
+      "of": "2a52c071",
+      "at": [
+        "charlotte-catholic:guide.contacts.people[2].detail"
+      ]
+    },
+    {
+      "t": "টিউশন, পরিশোধ পরিকল্পনা ও আর্থিক সহায়তা · macsbilling@rcdoc.org · 704-370-3265",
+      "of": "b9386624",
+      "at": [
+        "charlotte-catholic:guide.contacts.people[3].detail"
+      ]
+    },
+    {
+      "t": "আবেদন: discovermacs.org-এ অনলাইন আবেদন · এরপর আপনার চেকলিস্ট, প্যারিশ ভাউচার ও সুপারিশের অনুরোধ আপনার MACS পোর্টালে দেখা যাবে",
+      "of": "c6f309d6",
+      "at": [
+        "charlotte-catholic:guide.checklist.portalNote"
+      ]
+    },
+    {
+      "t": "প্রয়োজনভিত্তিক Family Individualized Tuition (FIT)-এর মূল্যায়ন হয় Clarity-র মাধ্যমে, যা জমা দিতে $65 নেয়।",
+      "of": "9e4d0ab6",
+      "at": [
+        "charlotte-catholic:guide.checklist.aidPanel.items[0]"
+      ]
+    },
+    {
+      "t": "16 মার্চ 2027-এ ইমেইলে ফল পেতে 1 মার্চ 2027-এর মধ্যে FIT আবেদন সম্পূর্ণ করুন।",
+      "of": "3df1cc24",
+      "at": [
+        "charlotte-catholic:guide.checklist.aidPanel.items[1]"
+      ]
+    },
+    {
+      "t": "ভর্তির আবেদনের সময়েই সহায়তার আবেদন করুন। ভর্তির সিদ্ধান্ত নেওয়া হয় সহায়তার কথা বিবেচনা না করে।",
+      "of": "d440de65",
+      "at": [
+        "charlotte-catholic:guide.checklist.aidPanel.items[2]"
+      ]
+    },
+    {
+      "t": "MACS Business Office — 704-370-3265 · macsbilling@rcdoc.org",
+      "of": "a1c92ebd",
+      "at": [
+        "charlotte-catholic:guide.checklist.aidPanel.items[3]"
+      ]
+    },
+    {
+      "t": "Sissie Kilby, ভর্তি পরিচালক (MACS) — 704-370-3273 · slkilby@rcdoc.org",
+      "of": "e8d7137c",
+      "at": [
+        "charlotte-catholic:guide.checklist.contactPanel.lines[0]"
+      ]
+    },
+    {
+      "t": "Martha Platarote, প্রশাসনিক সহকারী ও লাতিনো পরিবারগুলোর সংযোগ কর্মকর্তা (MACS) — 704-370-3265 · mhplatarote@rcdoc.org",
+      "of": "c05e6033",
+      "at": [
+        "charlotte-catholic:guide.checklist.contactPanel.lines[1]"
+      ]
+    },
+    {
+      "t": "ক্যাম্পাস ট্যুর: Jane Carano — 704-543-1127 · jscarano@charlottecatholic.com",
+      "of": "deeb9617",
+      "at": [
+        "charlotte-catholic:guide.checklist.contactPanel.lines[2]"
+      ]
+    },
+    {
+      "t": "MACS অফিস, 1123 S. Church Street, Charlotte, NC 28203",
+      "of": "387bbd09",
+      "at": [
+        "charlotte-catholic:guide.checklist.contactPanel.lines[3]"
+      ]
+    },
+    {
+      "t": "এটি 2027–28 ভর্তি চক্র, যেভাবে প্রকাশ করেছে Charlotte Catholic-এর ভর্তি পরিচালনাকারী Mecklenburg Area Catholic Schools (MACS)। তথ্যগুলো নেওয়া হয়েছে 19 ডিসেম্বর 2026-এ, MACS-এর ভর্তি, Apply Now, টিউশন ও সহায়তা কর্মসূচির পাতা থেকে। এতে charlottecatholic.org-এর ভর্তি, ক্যালেন্ডার ও কোর্স নির্বাচনের পাতার তথ্যও আছে। ফিগুলো 2026–27-এর অঙ্ক; 2027–28-এর ফি প্রকাশিত হয় এনরোলমেন্ট শুরু হলে। কিছু করার আগে লাইভ সাইটগুলো যাচাই করুন। সংকলন করেছে Charlotte School Compare; Charlotte Catholic High School বা MACS-এর সঙ্গে সংশ্লিষ্ট নয়।",
+      "of": "93f3f0f6",
+      "at": [
+        "charlotte-catholic:guide.checklist.disclaimer"
       ]
     },
     {
@@ -5182,16 +6302,6 @@
       ]
     },
     {
-      "t": "15 মার্চ",
-      "of": "c2f83e0f",
-      "at": [
-        "cannon:guide.bands[0].deadlines[3].value",
-        "cannon:guide.bands[0].checklistRows[10].due",
-        "cannon:guide.bands[1].deadlines[3].value",
-        "cannon:guide.bands[1].checklistRows[9].due"
-      ]
-    },
-    {
       "t": "নতুন শিক্ষার্থীর ভর্তি চুক্তি জমার শেষ তারিখ, অনলাইনে",
       "of": "77a3f2c4",
       "at": [
@@ -5645,15 +6755,6 @@
       "of": "1da0d865",
       "at": [
         "cannon:guide.aid.text"
-      ]
-    },
-    {
-      "t": "আবেদনের সময়সীমা",
-      "of": "25e476d3",
-      "at": [
-        "cannon:guide.comparison.rows[0].label",
-        "carmel-christian:guide.comparison.rows[0].label",
-        "gaston-day:guide.comparison.rows[0].label"
       ]
     },
     {
@@ -6988,18 +8089,6 @@
       ]
     },
     {
-      "t": "স্কুল ঘুরে দেখুন",
-      "of": "e12dcc74",
-      "at": [
-        "carmel-christian:guide.bands[0].steps[0].title",
-        "carmel-christian:guide.bands[0].checklistRows[0].action",
-        "carmel-christian:guide.bands[1].steps[0].title",
-        "carmel-christian:guide.bands[1].checklistRows[0].action",
-        "carmel-christian:guide.bands[2].steps[0].title",
-        "carmel-christian:guide.bands[2].checklistRows[0].action"
-      ]
-    },
-    {
       "t": "K–12 শ্রেণির জন্য ক্যাম্পাস ঘুরে দেখার সুযোগ থাকে **সপ্তাহজুড়ে**, এবং স্কুলের ওয়েবসাইট থেকে আপনি তা বুক করেন। এই চক্রের দুটি ওপেন হাউস হয়েছিল **16 অক্টোবর 2026, 9:30 a.m.**-এ এবং **17 নভেম্বর 2026, 6:30 p.m.**-এ, Student Center Auditorium-এ।",
       "of": "ec5f56c1",
       "at": [
@@ -7290,22 +8379,6 @@
       ]
     },
     {
-      "t": "আবেদনের সঙ্গে",
-      "of": "72b1bf58",
-      "at": [
-        "carmel-christian:guide.bands[0].checklistRows[4].due",
-        "carmel-christian:guide.bands[1].checklistRows[3].due",
-        "carmel-christian:guide.bands[2].checklistRows[3].due",
-        "hickory-grove-christian:guide.bands[0].checklistRows[3].due",
-        "hickory-grove-christian:guide.bands[1].checklistRows[2].due",
-        "hickory-grove-christian:guide.bands[2].checklistRows[2].due",
-        "hickory-grove-christian:guide.bands[3].checklistRows[2].due",
-        "hickory-grove-christian:guide.bands[4].checklistRows[1].due",
-        "hickory-grove-christian:guide.bands[4].checklistRows[2].due",
-        "hickory-grove-christian:guide.bands[4].checklistRows[3].due"
-      ]
-    },
-    {
       "t": "ক্যাম্পাসে মূল্যায়ন সম্পন্ন করুন",
       "of": "ddeeae2a",
       "at": [
@@ -7370,19 +8443,6 @@
       ]
     },
     {
-      "t": "সিদ্ধান্তের ইমেইলের অপেক্ষায় থাকুন",
-      "of": "372b331a",
-      "at": [
-        "carmel-christian:guide.bands[0].checklistRows[8].action",
-        "carmel-christian:guide.bands[1].checklistRows[7].action",
-        "carmel-christian:guide.bands[2].checklistRows[8].action",
-        "trinity-episcopal:guide.bands[0].checklistRows[7].action",
-        "trinity-episcopal:guide.bands[1].checklistRows[7].action",
-        "charlotte-prep:guide.bands[0].checklistRows[5].action",
-        "charlotte-prep:guide.bands[1].checklistRows[5].action"
-      ]
-    },
-    {
       "t": "2 ফেব্রুয়ারি 2027-এর মধ্যে সম্পূর্ণ ফাইলের জন্য।",
       "of": "5a273061",
       "at": [
@@ -7442,14 +8502,6 @@
       "at": [
         "carmel-christian:guide.bands[1].deadlines[1].label",
         "carmel-christian:guide.bands[2].deadlines[1].label"
-      ]
-    },
-    {
-      "t": "16 মার্চ 2027",
-      "of": "a5b06367",
-      "at": [
-        "carmel-christian:guide.bands[1].deadlines[2].value",
-        "carmel-christian:guide.bands[2].deadlines[2].value"
       ]
     },
     {
@@ -7736,13 +8788,6 @@
       "of": "df401f9e",
       "at": [
         "carmel-christian:guide.comparison.rows[2].cells.k"
-      ]
-    },
-    {
-      "t": "নথি",
-      "of": "593ef94d",
-      "at": [
-        "carmel-christian:guide.comparison.rows[3].label"
       ]
     },
     {
@@ -8985,14 +10030,6 @@
       ]
     },
     {
-      "t": "আবেদনের সঙ্গে",
-      "of": "76771438",
-      "at": [
-        "hickory-grove-christian:guide.bands[4].steps[2].tag",
-        "hickory-grove-christian:guide.bands[4].steps[3].tag"
-      ]
-    },
-    {
       "t": "প্রকাশিত ন্যূনতম স্কোর **TOEFL 80** ও **Duolingo 115**, এবং স্কোর শিট আবেদনের সঙ্গে জমা দিতে হয়। স্কুল জানায় যে এটি **অন্য পরীক্ষার বিকল্প নিয়ে আলোচনা করতে রাজি**। তাই আপনার সন্তানের অন্য কোনো স্বীকৃত ইংরেজি পরীক্ষার ফল থাকলে, তা গ্রহণযোগ্য হবে না ধরে না নিয়ে স্কুলকে জিজ্ঞাসা করুন।",
       "of": "daa420b8",
       "at": [
@@ -9304,13 +10341,6 @@
         "hickory-grove-christian:guide.comparison.rows[0].cells.es",
         "hickory-grove-christian:guide.comparison.rows[0].cells.ms",
         "hickory-grove-christian:guide.comparison.rows[0].cells.hs"
-      ]
-    },
-    {
-      "t": "আন্তর্জাতিক আবেদনের জন্য আলাদা কোনো সময়সীমা প্রকাশিত নয়",
-      "of": "d6242f35",
-      "at": [
-        "hickory-grove-christian:guide.comparison.rows[0].cells.intl"
       ]
     },
     {
@@ -9776,16 +10806,6 @@
       ]
     },
     {
-      "t": "যেকোনো সময়",
-      "of": "aef94486",
-      "at": [
-        "gaston-day:guide.bands[0].steps[0].tag",
-        "gaston-day:guide.bands[1].steps[0].tag",
-        "gaston-day:guide.bands[2].steps[0].tag",
-        "gaston-day:guide.bands[3].steps[0].tag"
-      ]
-    },
-    {
       "t": "স্কুলের ওয়েবসাইটের মাধ্যমে ভর্তি দলের সঙ্গে একটি **একান্ত ক্যাম্পাস পরিদর্শন**, একটি **ফোন কল** বা একটি **Zoom মিটিং** বুক করুন। স্কুলের পরামর্শ, **ক্লাস চলার সময়ে** পরিদর্শন করুন। পরিদর্শনে থাকে একটি **ক্যাম্পাস পরিদর্শন** এবং **ক্লাস ও শিক্ষকদের দেখার** সুযোগ। আসন্ন কোনো ওপেন হাউসের তারিখ প্রকাশ করা হয়নি।",
       "of": "98755038",
       "at": [
@@ -9943,16 +10963,6 @@
         "gaston-day:guide.bands[1].checklistRows[0].detail",
         "gaston-day:guide.bands[2].checklistRows[0].detail",
         "gaston-day:guide.bands[3].checklistRows[0].detail"
-      ]
-    },
-    {
-      "t": "যেকোনো সময়",
-      "of": "fec295a6",
-      "at": [
-        "gaston-day:guide.bands[0].checklistRows[0].due",
-        "gaston-day:guide.bands[1].checklistRows[0].due",
-        "gaston-day:guide.bands[2].checklistRows[0].due",
-        "gaston-day:guide.bands[3].checklistRows[0].due"
       ]
     },
     {
@@ -10556,27 +11566,6 @@
       ]
     },
     {
-      "t": "আবেদন ফি",
-      "of": "b01f638d",
-      "at": [
-        "gaston-day:guide.comparison.rows[7].label"
-      ]
-    },
-    {
-      "t": "টেস্টিং ফি",
-      "of": "50d33e3f",
-      "at": [
-        "gaston-day:guide.comparison.rows[8].label"
-      ]
-    },
-    {
-      "t": "উল্লেখ নেই",
-      "of": "c8c2d3e5",
-      "at": [
-        "gaston-day:guide.comparison.rows[8].cells.all"
-      ]
-    },
-    {
       "t": "নতুন শিক্ষার্থীর জমা",
       "of": "7102aa3d",
       "at": [
@@ -10588,13 +11577,6 @@
       "of": "e2c19bfb",
       "at": [
         "gaston-day:guide.comparison.rows[9].cells.all"
-      ]
-    },
-    {
-      "t": "আর্থিক সহায়তা",
-      "of": "d9077902",
-      "at": [
-        "gaston-day:guide.comparison.rows[10].label"
       ]
     },
     {

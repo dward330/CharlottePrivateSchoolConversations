@@ -24,6 +24,14 @@ const src = (label: string, path: string): Source => ({
   label: `charlottecatholic.org — ${label}`,
   url: path.startsWith('http') ? path : `${BASE}${path}`,
 })
+// The one source off charlottecatholic.org: the school's admissions page says
+// admissions "are handled by the Mecklenburg Area Catholic Schools (MACS)
+// Office", so MACS's public Apply Now page is cited for admission facts only
+// (plan cchsadmissions, review pass 1, user's pick 2026-12-19).
+const MACS_APPLY: Source = {
+  label: 'discovermacs.org — Apply Now (MACS handles Charlotte Catholic’s admissions)',
+  url: 'https://www.discovermacs.org/admissions/apply-now',
+}
 
 const ABOUT = src('About Us', '/about-us')
 const ADMISSIONS = src('Admissions', '/about-us/admissions')
@@ -333,20 +341,20 @@ export const charlotteCatholic: FaithLifeProgram = {
       '"CSO": the Advisory Council page uses the abbreviation; the Strategic Framework spells out "Catholic Schools Office". "appointed by Mr. Telford" — the Principal (Leadership page).',
       'Concern ladder: the Handbook’s "Diocese of Charlotte Catholic Schools School Communication Guidelines" ("Effective Date: June 16, 2026"), steps 1–7, Student/Parent to Bishop. The card skips step 1 and shortens steps 2, 4 and 5.',
       'LEAD, not printed: the "Participating Catholic" and "Community" rates, read by eye from the image-only MACS 2026-2027 Tuition & Fee Schedule; the Sep 9, 2025 Superintendent letter on the President-Principal model.',
-      'The diocese and MACS sites were not read: only the school’s pages are evidence.',
+      'The diocese and MACS sites were not read for this card: only the school’s pages are evidence. (What It Asks of Families cites the MACS Apply Now page for admission facts only, since the school’s admissions page hands admissions to MACS; plan cchsadmissions.)',
       'Card title is the shared "Sponsoring Church" chrome; a diocese goes on this card per the /faith-life skill.',
     ],
   },
 
   families: {
-    headline: 'What the school’s public pages say about faith when you apply and once you enroll, and what they leave unsaid.',
+    headline: 'What the school’s pages, and the MACS admissions pages it sends families to, say about faith when you apply and once you enroll, and what they leave unsaid.',
     groups: [
       {
         name: 'When you apply',
         rows: [
           { label: 'Students of other faiths', status: 'published', detail: 'The handbook says “not all our students are Catholic”.' },
-          { label: 'A family’s faith', status: 'notStated', detail: 'The school’s public pages do not say whether a family must be Catholic to apply.' },
-          { label: 'Pastor’s letter or parish proof', status: 'notStated', detail: 'The public pages do not say whether admission asks for a pastor’s letter or proof of parish membership.' },
+          { label: 'A family’s faith', status: 'published', detail: 'MACS handles admissions. In its priority round, participating Catholics come ahead of non-participating Catholic and community families, who come last.' },
+          { label: 'Pastor’s letter or parish proof', status: 'published', detail: 'For priority placement and the Catholic tuition rate, MACS asks Catholic families for a Parish Participation Voucher signed by their pastor.' },
           { label: 'Family Covenant Agreement', status: 'published', detail: 'The handbook names a Catholic School Family Covenant Agreement. Parents acknowledge the school’s communication policy “annually through the enrollment agreement.”' },
           { label: 'What the agreement says', status: 'notStated', detail: 'The agreement itself is not posted on the school’s public pages.' },
         ],
@@ -377,9 +385,10 @@ export const charlotteCatholic: FaithLifeProgram = {
         ],
       },
     ],
-    sources: [HANDBOOK, ADMISSIONS, GUIDE, PIG_VOLUNTEER, EMPLOYMENT],
+    sources: [HANDBOOK, ADMISSIONS, MACS_APPLY, GUIDE, PIG_VOLUNTEER, EMPLOYMENT],
     verify: [
       'The MACS online application and enrollment agreement are on discovermacs.org behind a login; not read. Any faith or parish question there is unseen.',
+      'A family’s faith and Pastor’s letter: from the public MACS Apply Now page, read 2026-12-19 (source-material/admissions/charlotte-catholic/). Step 3 lists the priority classes, ending "Non-participating Catholic and Community Members", and says "To have priority placement and be eligible for the Catholic tuition rate, your Catholic pastor must sign the Parish Participation Voucher". Both rows were NOT STATED until the Admissions guide shipped beside them (plan cchsadmissions, review pass 1, user’s pick 2026-12-19).',
       'The Catholic School Family Covenant Agreement is named five times in the Handbook and linked nowhere on charlottecatholic.org.',
       'Mass absences: "Seniors and Juniors that miss more than two masses (excused or unexcused) in a semester will not be eligible for exam exemptions." and "Any student missing more than two masses will be assigned two daily masses for each Mass missed." (Handbook). The second rule is not printed.',
       'The Parish Subsidy Program is on the Sponsoring Church card, not here.',
@@ -538,7 +547,7 @@ export const charlotteCatholic: FaithLifeProgram = {
   ask: {
     headline: 'Questions the school’s public pages leave open, to bring to a tour or an interview.',
     questions: [
-      'Must a family be Catholic, or belong to a parish, to apply through MACS?',
+      'Beyond the parish voucher for Catholic priority, does the MACS application ask about a family’s faith?',
       'Does a non-Catholic student take the same theology courses?',
       'What does a student who joins in 10th–12th grade take in theology?',
       'What happens at each grade retreat, and is there a fee?',
