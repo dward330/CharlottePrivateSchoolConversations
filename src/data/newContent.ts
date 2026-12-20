@@ -76,6 +76,7 @@ export const NEW_CONTENT: readonly NewContentEntry[] = [
   { kind: 'area', school: 'carmel-christian', area: 'admissions', addedOn: '2026-12-19' }, // a5d43e75 #597
   { kind: 'area', school: 'cannon', area: 'admissions', addedOn: '2026-12-19' }, // plan cannonadmissions; date and sha/PR set at merge
   { kind: 'area', school: 'gaston-day', area: 'admissions', addedOn: '2026-12-19' }, // plan gastondayadmissions; date and sha/PR set at merge
+  { kind: 'area', school: 'charlotte-catholic', area: 'admissions', addedOn: '2026-12-19' }, // plan cchsadmissions; date and sha/PR set at merge
 ]
 
 /**
