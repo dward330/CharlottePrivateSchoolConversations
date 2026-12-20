@@ -98,7 +98,7 @@ the view be designed in the design project first.
 ## Decisions
 
 - **CSS-first, same DOM.** No second mobile component and no JS width check. The table gets
-  roles, two class names and four `data-label` attributes, and a media query restyles it.
+  roles, two class names and one `data-label` attribute, and a media query restyles it.
   This keeps focus handling, the `data-fk` keys the audit presses and the badge tip untouched.
 - **Breakpoint: `max-width: 720px`.** That is where the table stops fitting (see the table
   above). A 600px breakpoint would leave 601–719px with the sideways scroll.

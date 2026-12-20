@@ -373,8 +373,9 @@ for (const lang of LANGS) {
     const pp = await openCard(phone, lang)
     await pp.locator(`${CARD} .su-sb-scroll`).scrollIntoViewIfNeeded()
     await phoneFits(pp, lang, 390)
-    const head = await pp.evaluate((card) => { const h = document.querySelector(`${card} .su-catalog thead`); return h ? h.getBoundingClientRect().height : -1 }, CARD)
-    check(lang, head >= 0 && head <= 1, `390px: the column headers are still in the DOM, clipped to ${head}px`)
+    const head = await pp.evaluate((card) => { const h = document.querySelector(`${card} .su-catalog thead`); return h ? { h: h.getBoundingClientRect().height, d: getComputedStyle(h).display } : null }, CARD)
+    // Clipped, never display: none, which would also measure 0px tall and hide the headers from a screen reader.
+    check(lang, head !== null && head.d !== 'none' && head.h > 0 && head.h <= 1, `390px: the column headers are still rendered, clipped to ${head?.h}px (display ${head?.d})`)
     const label = await pp.locator(`${CARD} .su-sb-grades`).first().evaluate((el) => getComputedStyle(el, '::before').content)
     const wantLabel = colName(c, BASIS === 'age')
     check(lang, label === JSON.stringify(wantLabel), `390px: the ${BASIS === 'age' ? 'ages' : 'grades'} cell is labelled ${label} (want "${wantLabel}")`)

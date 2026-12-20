@@ -6490,7 +6490,9 @@ a.cs-college-name:focus-visible {
   .su-sb .su-catalog tbody { display: block; }
   .su-sb .su-catalog tbody tr { display: flex; flex-wrap: wrap; align-items: center; column-gap: 10px; row-gap: 5px; padding: 10px 10px 11px; border-bottom: 1px solid var(--border); }
   .su-sb .su-catalog tbody tr:last-child { border-bottom: none; }
-  .su-sb .su-catalog .as-td { display: block; padding: 0; border-bottom: none; }
+  /* text-align: start, so a right-to-left block lines up on its right edge (the
+     shared catalog rule says left). */
+  .su-sb .su-catalog .as-td { display: block; padding: 0; border-bottom: none; text-align: start; }
   /* The tint moves from the cells to the block. */
   .su-sb .su-catalog tbody tr.is-selected { background: color-mix(in oklab, var(--accent) 10%, transparent); }
   .su-sb .su-catalog tbody tr.is-selected .as-td,
@@ -6505,7 +6507,7 @@ a.cs-college-name:focus-visible {
   .su-sb .su-catalog .su-sb-when br { display: none; }
   .su-sb .su-catalog .su-sb-when span + br + span::before { content: ' · '; }
   .su-sb .su-catalog .su-sb-grades { order: 3; flex: none; font-size: 12px; }
-  .su-sb .su-catalog .su-sb-grades[data-label]::before { content: attr(data-label); margin-inline-end: 5px; color: var(--muted); font-family: var(--heading); font-weight: 600; font-size: 10.5px; letter-spacing: 0.08em; text-transform: uppercase; }
+  .su-sb .su-catalog .su-sb-grades[data-label]::before { content: attr(data-label); margin-inline-end: 5px; color: var(--muted); font-family: var(--heading); font-weight: 600; font-size: 10.5px; letter-spacing: 0.08em; text-transform: uppercase; unicode-bidi: isolate; }
   /* 3. add / remove: at the end of the facts line when it fits, else on its own
      line, with an overlap warning at its start */
   .su-sb .su-catalog td.su-sb-act { order: 4; flex: 1 1 auto; margin-inline-start: auto; display: flex; flex-wrap: wrap; justify-content: flex-end; align-items: center; gap: 6px 8px; white-space: normal; }
