@@ -7,7 +7,7 @@
 // CDN and read directly. Every figure comes from those pages.
 //
 // The Catalog is the COMPLETE 2026 slate (plan cannonschedulebuilder): 263
-// camp-week offerings in 219 rows under 188 camp names, one row per workbook row
+// camp-week offerings in 219 rows under 184 camp names, one row per workbook row
 // (pp. 5–11), generated from the record's table. 2026 is the newest season the
 // school has posted. The Summer Schedule Builder reads these same rows. Camp
 // Cannon's deposit structure is different from the others: **50% at
@@ -23,7 +23,7 @@ import type { SummerProgram } from '../summerPrograms.ts'
 export const cannon: SummerProgram = {
   catalog: {
     headline:
-      '263 camp-week offerings across seven weeks of summer 2026: 188 camp names, sorted into the school’s own five categories.',
+      '263 camp-week offerings across seven weeks of summer 2026: 184 camp names, sorted into the school’s own five categories.',
     subhead:
       'The 2026 season is the newest the school has posted. It runs June 8 to July 31, closed for Juneteenth and for the whole week of June 29–July 3. Week 2 is a four-day week and every camp is priced down for it.',
     intro:
@@ -1990,7 +1990,7 @@ export const cannon: SummerProgram = {
         offerings: [{ session: 1, start: 9, end: 16 }],
       },
       {
-        name: 'Play with Clay: Ceramics Camp',
+        name: 'Play With Clay: Ceramics Camp',
         desc: 'Campers hand-build useful clay pieces such as mugs, teapots and bird feeders, shaping and decorating each one.',
         category: 'visual',
         categoryLabel: 'Visual Arts',
@@ -2706,7 +2706,7 @@ export const cannon: SummerProgram = {
         offerings: [{ session: 3, start: 13, end: 16 }],
       },
       {
-        name: 'Little Chefs Dessert Academy',
+        name: 'Little Chefs: Dessert Academy',
         desc: 'Young bakers make ice cream, cookies, cakes and candies from scratch, then take their treats home.',
         category: 'culinary',
         categoryLabel: 'Culinary',
@@ -3098,7 +3098,7 @@ export const cannon: SummerProgram = {
         offerings: [{ session: 1, start: 13, end: 16 }],
       },
       {
-        name: 'Cannon Track & Field',
+        name: 'Cannon Track & Field Camp',
         desc: 'The school\'s track coaches help campers build speed, power and endurance while trying different track and field events.',
         category: 'sports',
         categoryLabel: 'Sports & Games',
@@ -3285,7 +3285,7 @@ export const cannon: SummerProgram = {
         offerings: [{ session: 1, start: 13, end: 16 }],
       },
       {
-        name: 'Field Day Everyday',
+        name: 'Field Day Every Day',
         desc: 'Relay races, outdoor games and team challenges that keep campers running, jumping and laughing.',
         category: 'sports',
         categoryLabel: 'Sports & Games',
