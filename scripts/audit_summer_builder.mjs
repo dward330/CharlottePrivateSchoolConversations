@@ -32,8 +32,8 @@
 //     added camp's By week block carries the same category tag as its picker row;
 //   - phone view (plan pickermobile): at 390px and 320px (touch) the picker has no
 //     sideways scroll, every button and price lies inside its box, the page is no
-//     wider than the screen, the clipped <thead> is still in the DOM at most 1px
-//     tall, and the grades or ages cell prints the locale's column name before its
+//     wider than the screen, the clipped <thead> is still rendered (never
+//     display: none), above 0 and at most 1px tall, and the grades or ages cell prints the locale's column name before its
 //     value; at 1280px the first picker row is still a table row.
 //
 // `--fixture` (plan buildershape) drives the DEV-ONLY harness instead, on the

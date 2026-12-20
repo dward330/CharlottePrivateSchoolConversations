@@ -359,8 +359,13 @@ rows, verified, and the user chose **A · Facts line** (2026-12-20). Drawing it 
 *Starting CSS*: a long category tag (`Academic Enrichment; Games & Hobbies; STEM`) is
 `white-space: nowrap`, so at 320px it ran 24–34px past the camp cell and the picker scrolled
 sideways again. The shipped block adds `.su-sb .su-catalog .su-cat-tag { white-space: normal;
-overflow-wrap: anywhere; }`, the rule the By week blocks already use. The CSS is otherwise
-*Starting CSS* as written.
+overflow-wrap: anywhere; }`, the rule the By week blocks already use. Review pass 1 added two
+more declarations (see *Adversarial review* below): `text-align: start` on the block's cells,
+so a right-to-left block lines up on its right edge (the shared `.as-catalog .as-td` rule says
+`left`), and `unicode-bidi: isolate` on the grades or ages label, so the Arabic label cannot
+reverse a bare range after it. The CSS is otherwise *Starting CSS* as written. The same pass
+made the audit's header check stricter than step 5 states: the `<thead>` must be rendered
+(never `display: none`) and more than 0 and at most 1px tall.
 
 **Deviations.**
 - The non-Latin tracking list got the full selector
