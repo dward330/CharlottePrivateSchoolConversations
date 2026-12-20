@@ -794,3 +794,70 @@ Design:
   **Default:** one token, as today; the builder uses the catalog's own chips.
 - **Online registration close time for 2027** ("9am the Friday before each session" in 2026).
   **Default:** carry it into the aside only if a 2027 page says it; otherwise leave it out.
+
+## Implementation notes
+
+Phase 1 built 2026-12-19/20 on `feat/summer-schedule-builder`. Deviations from the plan, and
+what the 2027 data answered:
+
+**Open questions, answered from the 2027 pages.**
+- Lunch rule: unchanged (Parent Info: "Lunch is INCLUDED for campers registered for a full
+  day-camp OR 2 half-day camps during the same Session"). The engine rule stands.
+- Multi-week camps: three, found from the brochure's merged cells (one label across several
+  session columns): CK's Disney's Moana Jr. (S2–S4) and Beauty and the Beast Jr. (S5–S7),
+  $1,310 each, auditions; and **IDEAS: Battle Bots! (S4–S5, $900)**, which its page prices
+  "$450 per week ($900 total for both weeks)". All three use `run`, billed once.
+- Categories: one token per row, the first of the school's categories in the order Day
+  camp, Sports, Music/Theater, STEM, The Arts, Academic; the rest file under games.
+- Registration close: Terms & Conditions 2027 still say 9am on the Friday before each
+  camp, so the aside keeps it.
+
+**Data (Part A).**
+- 194 priced rows, 157 distinct names, 245 camp-session offerings, 49 NEW, 15 price points,
+  all counted by script. The 2027 brochure prints its session marks as text (AM/PM/FD), not
+  the 2026 Wingdings glyphs; columns were assigned by x-coordinate, merged cells found from
+  the filled rectangles, NEW from red pixels on a 200 dpi render, and pages 3 and 5 checked
+  by eye. Every row matched a live session-page camp; 9 camps differ on which session page
+  lists them and 17 on grades. The brochure is used (internally consistent, newer), and
+  each disagreement is a TO VERIFY line plus one dev-only verify flag.
+- Four brochure names lost their commas ("CAMMP: Mathematics-and Coding Program", "CK's
+  Glitter-and Goals", "CK's Sticky-Science Art", "Cooking 101: Skils for Life"); the site's
+  titles are used and the record says so.
+- No extended-hour camps in 2027 (the 2026 8am–5pm Charger Chill and 8am–12pm girls
+  basketball rows are gone). So the Cost Planner's `chill` tier was dropped and a
+  `fullday4` tier ($450, four-day full day, 14 rows) added; `premium` is now "Specialty
+  full day" (Athena's Path, the one $595 camp). The `premium` category chip went with it,
+  and its `Premium specialty` alias in `summerMatrix.ts`.
+- The Camp Planner PDF prints Session 5 as "SHORT DAY" / "Between"; the brochure grid
+  prints ordinary AM/PM/FD for Session 5. Brochure used; TO VERIFY in the record.
+- `summer-weeks` gained a Providence Day qual saying its figure is the 2027 season (the
+  row note still reads "summer 2026" for the other schools).
+- The PDFs were renamed to the `<School> - <Topic> - <Subtopic>` convention so the ingest
+  titles them cleanly; the manifest order was restored to HEAD's, and the eleven other
+  summer notes, which changed only their "Rebuilt" date, were left out.
+
+**Code (Part B).**
+- `format.ts`: the no-camp-day helper is `dayDateLabel` (SummerPrograms.tsx already has a
+  local `dayLabel`), plus `dayOfMonth` and `longDate`. In RTL a time or date is wrapped in
+  a first-strong isolate (FSI), not `money()`'s LRI: fa/ar times are RTL text.
+- **RTL crash found in the browser, fixed:** `localized()` runs `isolateFigures()` on every
+  string leaf in fa/ar, which wrapped the digits of `'2027-06-01'` and made every date an
+  Invalid Date, taking the whole Summer section down in fa and ar. `dates` and
+  `compactPrefixes` joined `NO_TRANSFORM_KEY` in `src/lib/localizeData.ts`.
+- Chrome strings that hard-coded "4" became count-based (`daysCount`, `tabShortWeek`), so a
+  school with another short-week length needs data only. The audition note no longer says
+  "in May" (that is Providence Day's data); it reads "Check the audition dates before you
+  register." The printed "Before you register." paragraph is the data `aside` plus a chrome
+  disclaimer.
+- `compactPrefixes` are `['IDEAS: ', "CK's "]` (2027 names use "IDEAS:").
+- The schema generator reads one-line object types as their first field only, so
+  `CampOffering` and `BuilderSession` are written across lines.
+- `check:chrome` does not list new keys awaiting translation: it audits skipped fields that
+  promise a chrome key (memory: not a new-key gate). The plan's expectation was wrong.
+- `audit_scope.mjs` needed no change: a component or CSS change already widens every scoped
+  audit to the full sweep.
+- `npm run build` stops at `check:live` until Phase 2 (360 stale entries: 306
+  summer-programs, 54 metric-values, the rewritten Providence Day English). Every gate
+  after it was run on its own and passes.
+- `audit:cardlink` was run `--headless --only providence-day` rather than headed.
+- Not run here: a Safari print preview (named `@page`) — left for the user's review.

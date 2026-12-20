@@ -464,7 +464,8 @@ the existing name.
 | `College Support Section Redesign.dc.html` + `College Support Section Redesign (2 of 2).dc.html` | replaced | Providence Day | 36.5 KB + 24.4 KB | ✓ |
 | `High School Placement Section Redesign.dc.html` | replaced | Charlotte Prep + Trinity Episcopal's Where They Land card | 38.3 KB | ✓ |
 | `After School Section Redesign.dc.html` | replaced | Providence Day | 35.9 KB | ✓ |
-| `Summer Programs Section.dc.html` | new | Providence Day | 17.4 KB | ✓ |
+| `Summer Programs Section.dc.html` | new | Providence Day | 17.4 KB | ✓ · re-captured 2026-12-20 from `439e8ea6` (plan `schedulebuilder`, three cards, 44.4 KB) |
+| `Summer Schedule Builder Card.dc.html` | replaced | Providence Day (2027) | 32.9 KB | ✓ · captured 2026-12-20 from `439e8ea6` (plan `schedulebuilder`); the prototype is archived under `archive/2026-12 pre-schedulebuilder/` |
 | `Financial Aid & Tuition.dc.html` | replaced | Cannon + Gaston Day's Bus Services and Named Scholarships cards + Charlotte Catholic's Fees card | 36.6 KB | ✓ · re-captured 2026-11-22 from `6b1b21ee` (plan `consistency3`, linked sources) |
 | `As Built - Index.md` | new | this doc's index | 5.2 KB | ✓ |
 
@@ -574,8 +575,13 @@ npm run design:capture -- '--page' '/school/providence-day/' '--name' 'After Sch
 # #topic-after-school) as a labelled `ds-extra` section: --extra takes cards by id, and a stat strip has none
 
 # Summer Programs Section
-npm run design:capture -- '--page' '/school/providence-day/' '--name' 'Summer Programs Section' '--out' <out> '--refs' 'Providence Day + Carmel Christian'\''s Cost Planner (its short-week day divisor) + Charlotte Latin'\''s Camp Catalog (its Ages labels)' '--sha' 'ac5ac3bf' '--area' 'summer-programs' '--extra' 'carmel-christian:summer-programs/the-summer-cost-planner,charlotte-latin:summer-programs/the-camp-catalog'
+npm run design:capture -- '--page' '/school/providence-day/' '--name' 'Summer Programs Section' '--out' <out> '--refs' 'Providence Day + Carmel Christian'\''s Cost Planner (its short-week day divisor) + Charlotte Latin'\''s Camp Catalog (its Ages labels)' '--sha' '439e8ea6' '--area' 'summer-programs' '--extra' 'carmel-christian:summer-programs/the-summer-cost-planner,charlotte-latin:summer-programs/the-camp-catalog'
 # then relabel each extra with what it shows (plans consistency4, consistency5)
+
+# Summer Schedule Builder Card (plan schedulebuilder; the card alone, as it ships: it opens empty)
+npm run design:capture -- '--page' '/school/providence-day/' '--name' 'Summer Schedule Builder Card' '--out' <out> '--refs' 'Providence Day (its 2027 season); the card opens empty, as it ships' '--sha' '439e8ea6' '--area' 'summer-programs' '--drop' 'details[data-card="summer-programs:catalog"], details[data-card="summer-programs:costPlanner"], .stat-strip' '--interactive' 'the camper grade, session tabs, Add and Remove, care toggles, By week / By month, and Print'
+# the interactive design prototype it replaced is kept at
+# project/archive/2026-12 pre-schedulebuilder/Summer Schedule Builder Card.dc.html (listed in compat.json)
 
 # School at a Glance Section (plan addschoolglanceccd; unfolded, so all of History and both scroll boxes show)
 npm run design:capture -- '--page' '/school/charlotte-country-day/' '--area' 'school-at-a-glance' '--name' 'School at a Glance Section' '--refs' 'Charlotte Country Day' '--sha' '06b92d16' '--cap' '200000' '--out' <out>
