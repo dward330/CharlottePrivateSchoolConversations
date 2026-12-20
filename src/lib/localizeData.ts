@@ -122,8 +122,11 @@ export function setLeafTransform(fn: ((s: string) => string) | undefined): void 
 }
 
 /* Leaves that are addresses or identifiers, never display text: an isolate
-   inside a URL or an email would break the link. */
-const NO_TRANSFORM_KEY = /(?:^|[.:])(?:url|href|src|link|email|photo|image|video|poster|slug|id|key)(?:\[\d+\])*$/i
+   inside a URL or an email would break the link. `dates` (the Summer Schedule
+   Builder's ISO camp days, '2027-06-01') and `compactPrefixes` are parsed or
+   matched in code, and an isolate around "06-01" made every date in fa/ar an
+   Invalid Date that took the whole Summer section down (plan schedulebuilder). */
+const NO_TRANSFORM_KEY = /(?:^|[.:])(?:url|href|src|link|email|photo|image|video|poster|slug|id|key|dates|compactPrefixes)(?:\[\d+\])*$/i
 const NO_TRANSFORM_VALUE = /^(?:https?:|mailto:|tel:|\/|#)/
 
 function transformLeaf(s: string, path: string): string {

@@ -26,6 +26,7 @@
     "check:cup": "node scripts/check_cup_ledger.mjs",
     "check:consistency": "node scripts/check_consistency.mjs",
     "check:summerbuilder": "node scripts/check_summer_builder.mjs",
+    "audit:summerbuilder": "node scripts/audit_summer_builder.mjs",
     "dependents": "node scripts/notify_dependents.mjs --since main",
     "test:dependents": "node --test scripts/notify_dependents.test.mjs",
     "check:sportsmatrix": "node scripts/check_sports_matrix.mjs",
