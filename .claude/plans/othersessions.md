@@ -496,6 +496,15 @@ week blocks are already translated research prose, and the extractor sees nothin
   none. The skill's step 3 now has a rule: list such pairs and put each to the user. Step 7 says
   what the audit now checks. `SKILLS.md` and the Skills Guide (source and artifact, version
   `1797788291-e583`) were updated to match. Not re-reviewed: it came after pass 4.
+- **Cannon's four two-spelling camps got one name each (user, 2026-12-20: "Go with your
+  recommendation"), commit `2587ffde`.** Each camp's description page in the 2026 brochure (pp. 46,
+  59, 65, 67, read by OCR of the page images and checked by eye) lists both weeks, so each pair is one
+  camp. Three take the page title; Play With Clay keeps "Ceramics Camp" as both week rows print it and
+  takes the page's capital W. Distinct names went from 188 to 184. The consistency gate caught the
+  Catalog headline, and the Compare note said the same. Both are updated in English and in the nine
+  translations, the figure only (`check:live`, `check:runtime` and `check:digits` clean). Cannon's
+  Session 1 now shows 27 badges (was 23). The source record's Method gained a table of the four, and
+  Cannon's design page was re-captured at `2587ffde` and verified. Not re-reviewed: after pass 4.
 
 ### Adversarial review 2026-12-20
 
