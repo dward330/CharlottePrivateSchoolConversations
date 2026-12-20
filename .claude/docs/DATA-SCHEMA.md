@@ -2381,7 +2381,7 @@ additions that have none (never a card entry: add those by hand).
 | area | `carmel-christian` | `admissions` | — | 2026-12-19 |
 | area | `cannon` | `admissions` | — | 2026-12-19 |
 | area | `gaston-day` | `admissions` | — | 2026-12-19 |
-| area | `charlotte-catholic` | `admissions` | — | 2026-12-19 |
+| area | `charlotte-catholic` | `admissions` | — | 2026-12-20 |
 
 ## 6. Adding to the schema
 
