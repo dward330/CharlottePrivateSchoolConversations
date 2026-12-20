@@ -5,7 +5,7 @@ status: implemented
 phases: 2
 created: 2026-12-19
 branch: feat/cchsadmissions
-prs: []
+prs: [604]
 ---
 
 # Add the Admissions research area for Charlotte Catholic High School
