@@ -334,7 +334,7 @@ export function ScheduleBuilderBody({
                   data-fk={fk}
                   onClick={() => dispatch({ type: 'age', age: a, fk })}
                 >
-                  {a === null ? t(`${B}gradeAny`) : String(a)}
+                  {a === null ? t(`${B}ageAny`) : String(a)}
                 </button>
               )
             })}

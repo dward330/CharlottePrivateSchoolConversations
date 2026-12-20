@@ -610,5 +610,13 @@ export function dayOfMonth(iso: string): string {
 export function longDate(d: Date): string {
   if (isKreyol()) return `${htDay(d.getDate())} ${HT_MONTHS[d.getMonth()]} ${d.getFullYear()}`
   const f = new Intl.DateTimeFormat(dateTimeLocale(), { year: 'numeric', month: 'long', day: 'numeric' })
-  return textIsolate(f.format(d))
+  let out = f.format(d)
+  // The first of the month is an ordinal in French and Italian ("1er août", "1º agosto"),
+  // the house form in src/data/overlays/NOTES.md; Intl prints a bare "1".
+  if (d.getDate() === 1) {
+    const base = lang().split('-')[0]
+    if (base === 'fr') out = out.replace(/^1(?=\s)/, '1er')
+    else if (base === 'it') out = out.replace(/^1(?=\s)/, '1º')
+  }
+  return textIsolate(out)
 }

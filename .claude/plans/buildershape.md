@@ -625,3 +625,37 @@ Fixed, not re-reviewed (after pass 4, at the user's question "do we need to upda
 the skill's step 2 now asks for every lunch option, any camp whose price includes lunch, and
 whether camps are listed by age or grade with the date age is counted on. Text only, in the
 skill's research checklist.
+
+### Phase 2 2026-12-20 (same window, at the user's "proceed")
+
+The English was approved ("English looks great"). The eleven step-10 keys, `noMatchAge`
+included, went into all nine catalogs insert-only (a script asserted that no existing key or
+value moved). Arabic carries all six plural forms of `countLineAge` and `countHiddenAge`, its
+`_one`/`_two` absorbing the numeral as `countLineGrade` does. Each locale reuses its shipped
+builder terms (es "campista", fr "participant"/"stage", it "turno", ar "المشارك"/"مخيم").
+The lunch-option templates `bulkLunchOption` and `sheetLunchOption` are the bare
+`{{label}} {{hours}} · {{price}}` in every locale, since the label is the school's add-on.
+
+Two changes beyond the plan, both found on the rendered pages, both **fixed, not re-reviewed**
+(after the four-pass cap):
+
+- **`ageAny`**, a new key (English "Any"): an age school's "Any" chip had reused `gradeAny`,
+  which Arabic renders "أي صف" ("any grade"). The chip now reads `ageAny` ("أي عمر" in Arabic;
+  every other locale's value equals its `gradeAny`). English is unchanged on screen.
+- **`longDate()` writes the first of the month as an ordinal in French and Italian**
+  ("Âge au 1er août 2026", "Età al 1º agosto 2026"), the house form in
+  `src/data/overlays/NOTES.md`; Intl printed a bare "1". It also reaches the printed plan's
+  "Printed …" line on the 1st. Kreyòl already printed `1ye`.
+
+Farsi shows the as-of date in the Persian calendar ("10 مرداد 1405"), as the builder's session
+dates already do there; left as shipped.
+
+**Verification (Phase 2):** every new key, with its placeholders, in all ten catalogs (script);
+`check:chrome`, `check:runtime`, `check:dates`, `check:moneytext` pass; `tsc -b`; `npm run
+build` exit 0 (`check:live` unmoved); `audit:summerbuilder --fixture --lang es,hi,ar` 51/51 on
+the dev server; `audit:summerbuilder --lang es,hi,ar` 93/93 on the build; by hand on the
+harness in ht ("Laj nan dat 1ye out 2026"), ar ("العمر في 1 أغسطس 2026", isolated, no
+Invalid Date), fa and fr, with no page errors. Not run: full `audit:daterender` and
+`audit:mobile` sweeps, since the `format.ts` change reaches only day-1 dates in fr/it on the
+age-as-of line (no live school) and the print sheet; `check:digits` and `i18n:leaks`, which
+cover translated research prose, none of which changed.
