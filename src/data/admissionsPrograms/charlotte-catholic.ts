@@ -162,7 +162,7 @@ export const charlotteCatholic: AdmissionsProgram = {
     ],
 
     spineNote:
-      'Grades 9–12 follow one process. Tour the school, then start the online application with the $120 fee. Your MACS portal then shows a checklist: records, forms, a parish voucher if you are Catholic, and two recommendations. All of it is due by the last day in February 2027. Decisions arrive by email on March 15, and enrollment opens March 16, 2027. Rising 9th graders also sit the HS Placement Test for course placement. International students follow their own path, for grades 9 and 10 only.',
+      'Grades 9–12 follow one process. Tour the school, then start the online application with the $120 fee. Your MACS portal then shows a checklist: records, forms, a parish voucher if you are Catholic, and two recommendations. All of it is due by the last day in February 2027. Decisions arrive by email on March 15, and enrollment opens March 16, 2027. For 9th graders, course placement also uses the HS Placement Test. International students follow their own path, for grades 9 and 10 only.',
 
     bands: [
       {
@@ -286,7 +286,7 @@ export const charlotteCatholic: AdmissionsProgram = {
             due: 'End of Feb 2027',
           },
           {
-            action: 'Rising 9th graders: the HS Placement Test',
+            action: '9th grade: the HS Placement Test',
             detail: 'For course placement. All day; the time is to be announced.',
             due: 'Feb 20, 2027',
           },
