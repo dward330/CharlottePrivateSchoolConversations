@@ -1,7 +1,7 @@
 ---
 name: charlottechristianschedulebuilder
 title: Charlotte Christian gets the Summer Schedule Builder on its 2027 slate, with four engine changes (JK and single-sex grades, no combined care rate, bridge-care lunch, a registration fee that rises after a date)
-status: in-progress
+status: english-done
 phases: 2
 created: 2026-12-20
 branch: feat/ccs-schedule-builder
@@ -729,3 +729,42 @@ Mechanism: `.claude/docs/prose-translation-architecture.md`, plus Phase 2 of
   browser, 925 links ok. A hand check clicked the card into the design's state: $985 with the
   Session 4 gap, then $935 printed on one Letter page in light and dark, the sheet matching the
   drawn one line for line.
+
+### Adversarial review 2026-12-20
+
+Pass 1 reviewed `1c2dca1c`; passes 2–4 each reviewed the previous pass's fixes. The developer
+picked every confirmed finding to fix.
+
+| Pass | Found | Confirmed | Rejected | Fixed | Declined |
+|---|--:|--:|--:|--:|--:|
+| 1 | 10 | 10 | 0 | 10 | 0 |
+| 2 | 5 | 5 | 0 | 5 | 0 |
+| 3 | 1 | 1 | 0 | 1 | 0 |
+| 4 | 1 | 1 | 0 | 1 (not re-reviewed) | 0 |
+
+Pass 1 (fixed in `8e268db2`):
+1. must-fix · After School's summer box still gave the 2026 season and JK–12 (`afterSchoolPrograms/charlotte-christian.ts`): fixed.
+2. must-fix · an After School strength still said 96 camps, JK–12: fixed.
+3. must-fix · the `summer-weeks` and `summer-camps` notes named only Providence Day as 2027: fixed.
+4. should-fix · the Catalog headline said 110 camps under the 144 tile (an R8 pair): fixed (the headline leads with 144 weekly offerings).
+5. should-fix · the $190 tier said "mostly sports and games" (8 sports, 5 STEM, 4 themed): fixed.
+6. should-fix · the record's TO VERIFY and the dev-only flag said Lego Maniacs Week 3 is $190 live; the live page (re-checked in Chrome) has no Week 3 tile: fixed (brochure-only, not used; data unchanged).
+7. should-fix · Implementation notes stopped at step 2: fixed.
+8. minor · two doc lines described the old engine: fixed in part (completed in pass 2).
+9. minor · a code comment said 133: fixed.
+10. minor · `data_dependents.json` did not list After School's summer box: fixed.
+
+Pass 2 (fixed in `1974f2e3`, `167b11b0`):
+1. must-fix · the design project's Compare Schools - Summer Programs page still showed the old row notes: fixed (re-captured at `1974f2e3`, verified).
+2. minor · SKILL.md step 4's lead-in still said "with a combined rate": fixed.
+3. minor · SKILLS.md said shape rows 4–6: fixed (3–6).
+4. minor · the $190 tier said "8 of them sports camps" (8 offerings, 6 camps): fixed.
+5. minor · the step-16 note gave the pre-fix stale count: fixed (191).
+
+Pass 3 (fixed in `b921039c`):
+1. minor · the Compare Summer capture command still named `9f9922cb`: fixed (`1974f2e3`, and the `05b4f97a` capture listed).
+
+Pass 4:
+1. minor · the `k8compare` refresh-log row listed the Compare Summer re-captures only up to Cannon's: fixed, not re-reviewed.
+
+Open: none.
