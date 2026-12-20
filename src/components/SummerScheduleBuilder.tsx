@@ -11,6 +11,11 @@
 // numbers; this file only turns them into words (`t()`), money (`money()`), times
 // (`hourRange()`) and dates (`sessionDates()`), so every sentence translates.
 //
+// Since plan buildershape a school may match campers by AGE instead (chips from
+// its own age range, an "Age on …" line, camps it lists by grade shown at every
+// age) and sell lunch as one or more alternative options under its own rule. A
+// one-option Providence Day-style school keeps the original lunch wording.
+//
 // Three deliberate departures from the prototype, each recorded in the plan:
 //  - The card opens EMPTY. No example plan, no "Load example".
 //  - The plan is component state only. No URL, no storage; a reload clears it.
@@ -36,6 +41,7 @@ import {
 } from '../lib/format.ts'
 import {
   addPick,
+  ageRange,
   builderCamps,
   campsIn,
   clashFor,
@@ -43,6 +49,8 @@ import {
   compactName,
   emptyPlan,
   removePick,
+  setLunch,
+  setLunchAll,
   summary,
   toggleCare,
   toggleCareAll,
@@ -80,6 +88,7 @@ type State = {
 
 type Action =
   | { type: 'grade'; grade: number | null; fk: string }
+  | { type: 'age'; age: number | null; fk: string }
   | { type: 'session'; session: number; fk: string }
   | { type: 'goto'; session: number; fk: string }
   | { type: 'category'; category: string; fk: string }
@@ -94,6 +103,8 @@ function reducer(s: State, a: Action): State {
   switch (a.type) {
     case 'grade':
       return { ...s, plan: { ...s.plan, grade: a.grade }, focus: focus([a.fk]) }
+    case 'age':
+      return { ...s, plan: { ...s.plan, age: a.age }, focus: focus([a.fk]) }
     case 'session':
       return { ...s, session: a.session, focus: focus([a.fk]) }
     case 'goto':
@@ -141,6 +152,22 @@ function gradeLong(t: TFunction, g: number): string {
   return g === -1 ? t(`${B}gradeLongTK`) : g === 0 ? t(`${B}gradeLongK`) : t(`${B}gradeLongN`, { n: g })
 }
 
+/** 'YYYY-MM-DD' → that day at local noon, so longDate() shows it in every timezone. */
+function localNoon(iso: string): Date {
+  const [y, m, d] = iso.split('-').map(Number)
+  return new Date(y, m - 1, d, 12)
+}
+
+/**
+ * How the card words lunch. A school with one option under the full-day-or-two-
+ * halves rule (Providence Day) keeps the original wording ("Lunch", "(half-day
+ * campers)"); any other school names each option by its Cost Planner add-on label.
+ */
+type LunchWords = {
+  classic: boolean
+  label: (id: string | null) => string
+}
+
 /** The listed weekdays of a plan, joined the locale's way: "Monday, May 31". */
 function listJoin(lang: string, items: string[]): string {
   try {
@@ -164,10 +191,20 @@ export function ScheduleBuilderBody({
   const { t, i18n } = useTranslation()
   const sb = program.scheduleBuilder!
   const catalog = program.catalog!
+  const basis = sb.basis ?? 'grade'
   const ctx: BuilderContext = useMemo(
-    () => ({ camps: builderCamps(catalog), season: sb.season, rates: sb.rates, hours: sb.hours }),
-    [catalog, sb],
+    () => ({ camps: builderCamps(catalog, basis), season: sb.season, rates: sb.rates, lunch: sb.lunch, hours: sb.hours, basis }),
+    [catalog, sb, basis],
   )
+  const addons = program.costPlanner?.addons
+  const lunchWords: LunchWords = useMemo(
+    () => ({
+      classic: sb.lunch.included === 'fullDayOrHalves' && sb.lunch.options.length === 1,
+      label: (id) => addons?.find((a) => a.id === id)?.label ?? id ?? '',
+    }),
+    [sb.lunch, addons],
+  )
+  const ages = useMemo(() => (basis === 'age' ? ageRange(ctx.camps) : []), [basis, ctx.camps])
   const [st, dispatch] = useReducer(reducer, undefined, initial)
   const sum = useMemo(() => summary(st.plan, ctx), [st.plan, ctx])
   const rootRef = useRef<HTMLDivElement>(null)
@@ -236,6 +273,10 @@ export function ScheduleBuilderBody({
         const c = ctx.camps.find((x) => x.id === issue.id)
         return t(`${B}conflict_grade`, { camp: short(issue.id), grades: c?.gradeLabel ?? '', grade: gradeLong(t, issue.grade) })
       }
+      case 'age': {
+        const c = ctx.camps.find((x) => x.id === issue.id)
+        return t(`${B}conflict_age`, { camp: short(issue.id), ages: c?.gradeLabel ?? '', age: issue.age })
+      }
       case 'beforeGap':
         return t(`${B}conflict_beforeGap`, { count: issue.hours, end: hourLabel(h.campStart), start: hourLabel(issue.first) })
       case 'afterGap':
@@ -247,7 +288,7 @@ export function ScheduleBuilderBody({
       case 'completeCare':
         return t(`${B}note_completeCare`, { price: money(r.completeCare), saving: money(issue.saving) })
       case 'lunchAlreadyIncluded':
-        return t(`${B}note_lunchAlreadyIncluded`, { price: money(r.lunch) })
+        return t(`${B}note_lunchAlreadyIncluded`, { price: money(issue.price) })
       case 'twoHalfDays':
         return t(`${B}note_twoHalfDays`, { hours: hourRange(h.lunchStart, h.lunchEnd) })
       case 'shortWeek':
@@ -272,40 +313,69 @@ export function ScheduleBuilderBody({
     <div className="as-body su-sb" ref={rootRef}>
       <Lead headline={sb.headline} subhead={sb.subhead} />
 
-      {/* ---- the camper's rising grade ---- */}
+      {/* ---- the camper's rising grade, or age ---- */}
       <div className="su-sb-camper">
-        <div className="as-filters">
-          <span className="as-filters-label text-muted">{t(`${B}camperGrade`)}</span>
-          {GRADES.map((g) => {
-            const on = st.plan.grade === g
-            const fk = `g${g ?? 'any'}`
-            return (
-              <button
-                key={fk}
-                type="button"
-                className={`as-filter${on ? ' is-active' : ''}`}
-                aria-pressed={on}
-                data-fk={fk}
-                onClick={() => dispatch({ type: 'grade', grade: g, fk })}
-              >
-                {gradeName(t, g)}
-              </button>
-            )
-          })}
-        </div>
+        {basis === 'age' ? (
+          <div className="as-filters">
+            <span className="as-filters-label text-muted">{t(`${B}camperAge`)}</span>
+            {[null, ...ages].map((a) => {
+              const on = (st.plan.age ?? null) === a
+              const fk = `a${a ?? 'any'}`
+              return (
+                <button
+                  key={fk}
+                  type="button"
+                  className={`as-filter${on ? ' is-active' : ''}`}
+                  aria-pressed={on}
+                  data-fk={fk}
+                  onClick={() => dispatch({ type: 'age', age: a, fk })}
+                >
+                  {a === null ? t(`${B}gradeAny`) : String(a)}
+                </button>
+              )
+            })}
+          </div>
+        ) : (
+          <div className="as-filters">
+            <span className="as-filters-label text-muted">{t(`${B}camperGrade`)}</span>
+            {GRADES.map((g) => {
+              const on = st.plan.grade === g
+              const fk = `g${g ?? 'any'}`
+              return (
+                <button
+                  key={fk}
+                  type="button"
+                  className={`as-filter${on ? ' is-active' : ''}`}
+                  aria-pressed={on}
+                  data-fk={fk}
+                  onClick={() => dispatch({ type: 'grade', grade: g, fk })}
+                >
+                  {gradeName(t, g)}
+                </button>
+              )
+            })}
+          </div>
+        )}
         {hasPicks && (
           <div className="su-sb-tools">
             <button
               type="button"
               className="catalog-src-toggle"
               data-fk="clear"
-              onClick={() => setPlan(clearPlan(st.plan), ['g' + (st.plan.grade ?? 'any')])}
+              onClick={() =>
+                setPlan(clearPlan(st.plan), [basis === 'age' ? 'a' + (st.plan.age ?? 'any') : 'g' + (st.plan.grade ?? 'any')])
+              }
             >
               {t(`${B}clearPlan`)}
             </button>
           </div>
         )}
       </div>
+      {basis === 'age' && (
+        <p className="as-note text-muted su-sb-asof">
+          {sb.ageAsOf ? t(`${B}ageAsOf`, { date: longDate(localNoon(sb.ageAsOf)) }) : t(`${B}ageAsOfNotStated`)}
+        </p>
+      )}
 
       <StatusBanner sum={sum} t={t} issueText={issueText} sessionLink={sessionLink} onGoto={(n, fk) => dispatch({ type: 'goto', session: n, fk })} onPrint={print} />
 
@@ -366,7 +436,7 @@ export function ScheduleBuilderBody({
             </div>
           </div>
           {st.view === 'week' ? (
-            <WeekView st={st} ctx={ctx} sb={sb} sum={sum} dispatch={dispatch} setPlan={setPlan} short={short} sesDates={sesDates} issueText={issueText} />
+            <WeekView st={st} ctx={ctx} sb={sb} sum={sum} dispatch={dispatch} setPlan={setPlan} short={short} sesDates={sesDates} issueText={issueText} lunchWords={lunchWords} />
           ) : (
             <MonthView sb={sb} sum={sum} dispatch={dispatch} short={short} />
           )}
@@ -401,7 +471,7 @@ export function ScheduleBuilderBody({
       <SourceRow sources={sb.sources} className="as-src" />
 
       {st.printing && (
-        <PrintSheet sum={sum} st={st} sb={sb} t={t} sesDates={sesDates} issueText={issueText} schoolName={schoolName ?? ''} slug={slug ?? ''} nSessions={nSessions} />
+        <PrintSheet sum={sum} st={st} sb={sb} t={t} sesDates={sesDates} issueText={issueText} schoolName={schoolName ?? ''} slug={slug ?? ''} nSessions={nSessions} lunchWords={lunchWords} />
       )}
     </div>
   )
@@ -502,7 +572,9 @@ function SessionPicker({
   const w = st.session
   const ses = sb.season.sessions.find((s) => s.n === w)!
   const norm = (s: string) => stripBidiMarks(s).toLowerCase()
-  const { rows, hiddenByGrade } = campsIn(st.plan, ctx, w, { category: st.category, query: st.query, norm })
+  const { rows, hiddenByCamper } = campsIn(st.plan, ctx, w, { category: st.category, query: st.query, norm })
+  const byAge = ctx.basis === 'age'
+  const age = st.plan.age ?? null
   const here = new Map<number, Entry>(sum.weeks.find((k) => k.session === w)?.entries.map((e) => [e.id, e]) ?? [])
   const q = st.query.trim()
   const searchId = `su-sb-q-${w}`
@@ -544,10 +616,14 @@ function SessionPicker({
         onChange={(e) => dispatch({ type: 'query', query: e.target.value })}
       />
       <div className="as-count text-muted">
-        {st.plan.grade === null
-          ? t(`${B}countLine`, { count: rows.length, n: w, dates: sesDates(w) })
-          : t(`${B}countLineGrade`, { count: rows.length, n: w, dates: sesDates(w), grade: gradeName(t, st.plan.grade) })}
-        {hiddenByGrade > 0 && <> · {t(`${B}countHidden`, { count: hiddenByGrade })}</>}
+        {byAge
+          ? age === null
+            ? t(`${B}countLine`, { count: rows.length, n: w, dates: sesDates(w) })
+            : t(`${B}countLineAge`, { count: rows.length, n: w, dates: sesDates(w), age })
+          : st.plan.grade === null
+            ? t(`${B}countLine`, { count: rows.length, n: w, dates: sesDates(w) })
+            : t(`${B}countLineGrade`, { count: rows.length, n: w, dates: sesDates(w), grade: gradeName(t, st.plan.grade) })}
+        {hiddenByCamper > 0 && <> · {t(byAge ? `${B}countHiddenAge` : `${B}countHidden`, { count: hiddenByCamper })}</>}
       </div>
       {rows.length === 0 ? (
         <div className="su-sb-none text-muted">{t(`${B}noMatch`)}</div>
@@ -558,7 +634,7 @@ function SessionPicker({
               <tr>
                 <th scope="col" className="as-th">{t('summerPrograms.colCamp')}</th>
                 <th scope="col" className="as-th">{t('summerPrograms.colWhen')}</th>
-                <th scope="col" className="as-th">{t('tables.grades')}</th>
+                <th scope="col" className="as-th">{t(byAge ? 'tables.ages' : 'tables.grades')}</th>
                 <th scope="col" className="as-th as-th-fee">{t('summerPrograms.colPrice')}</th>
                 <th scope="col" className="as-th as-th-fee"><span className="sr-only">{t(`${B}colAction`)}</span></th>
               </tr>
@@ -646,6 +722,7 @@ function WeekView({
   short,
   sesDates,
   issueText,
+  lunchWords,
 }: {
   st: State
   ctx: BuilderContext
@@ -656,16 +733,33 @@ function WeekView({
   short: (id: number) => string
   sesDates: (n: number) => string
   issueText: (i: Issue) => string
+  lunchWords: LunchWords
 }) {
   const { t } = useTranslation()
   const h = sb.hours
   const r = sb.rates
   const booked = sum.weeks.filter((k) => k.has)
-  const allOn = (key: CareKey) => booked.length > 0 && booked.every((k) => k.care[key])
-  const bulk: [CareKey, string][] = [
-    ['before', t(`${B}bulkBefore`, { hours: hourRange(h.careOpen, h.campStart), price: money(r.beforeCare) })],
-    ['after', t(`${B}bulkAfter`, { hours: hourRange(h.campEnd, h.careClose), price: money(r.afterCare) })],
-    ['lunch', t(`${B}bulkLunch`, { hours: hourRange(h.lunchStart, h.lunchEnd), price: money(r.lunch) })],
+  const lunchHours = hourRange(h.lunchStart, h.lunchEnd)
+  // One button each. Care toggles; a lunch button sets its option on every booked
+  // week (replacing another option), or clears it when every week already has it.
+  const bulk: { fk: string; label: string; on: boolean; apply: () => Plan }[] = [
+    ...(['before', 'after'] as CareKey[]).map((key) => ({
+      fk: `all${key}`,
+      label:
+        key === 'before'
+          ? t(`${B}bulkBefore`, { hours: hourRange(h.careOpen, h.campStart), price: money(r.beforeCare) })
+          : t(`${B}bulkAfter`, { hours: hourRange(h.campEnd, h.careClose), price: money(r.afterCare) }),
+      on: booked.length > 0 && booked.every((k) => k.care[key]),
+      apply: () => toggleCareAll(st.plan, ctx, key),
+    })),
+    ...sb.lunch.options.map((o) => ({
+      fk: lunchWords.classic ? 'alllunch' : `alllunch-${o.id}`,
+      label: lunchWords.classic
+        ? t(`${B}bulkLunch`, { hours: lunchHours, price: money(o.price) })
+        : t(`${B}bulkLunchOption`, { label: lunchWords.label(o.id), hours: lunchHours, price: money(o.price) }),
+      on: booked.length > 0 && booked.every((k) => k.care.lunch === o.id),
+      apply: () => setLunchAll(st.plan, ctx, o.id),
+    })),
   ]
 
   const block = (k: Week, e: Entry) => {
@@ -710,16 +804,16 @@ function WeekView({
       <div className="su-addons su-sb-bulk">
         <div className="as-filters-label text-muted">{t(`${B}bulkLabel`)}</div>
         <div className="as-filters">
-          {bulk.map(([key, label]) => (
+          {bulk.map((b) => (
             <button
-              key={key}
+              key={b.fk}
               type="button"
-              className={`as-filter${allOn(key) ? ' is-active' : ''}`}
-              aria-pressed={allOn(key)}
-              data-fk={`all${key}`}
-              onClick={() => setPlan(toggleCareAll(st.plan, ctx, key), [`all${key}`])}
+              className={`as-filter${b.on ? ' is-active' : ''}`}
+              aria-pressed={b.on}
+              data-fk={b.fk}
+              onClick={() => setPlan(b.apply(), [b.fk])}
             >
-              {label}
+              {b.label}
             </button>
           ))}
         </div>
@@ -782,7 +876,22 @@ function WeekView({
                       {k.lunchIncluded ? (
                         <span className="su-sb-chip is-info">{t(`${B}lunchIncluded`)}</span>
                       ) : (
-                        chip('lunch', t(`${B}lunch`))
+                        sb.lunch.options.map((o) => {
+                          const on = k.care.lunch === o.id
+                          const fk = lunchWords.classic ? `care${k.session}lunch` : `care${k.session}lunch-${o.id}`
+                          return (
+                            <button
+                              key={o.id}
+                              type="button"
+                              className={`su-sb-chip${on ? ' is-on' : ''}`}
+                              aria-pressed={on}
+                              data-fk={fk}
+                              onClick={() => setPlan(setLunch(st.plan, k.session, on ? null : o.id), [fk])}
+                            >
+                              {lunchWords.classic ? t(`${B}lunch`) : lunchWords.label(o.id)}
+                            </button>
+                          )
+                        })
                       )}
                       {extra > 0 && <span className="text-muted su-sb-care-sum">+{money(extra)}</span>}
                     </div>
@@ -1023,6 +1132,7 @@ function PrintSheet({
   schoolName,
   slug,
   nSessions,
+  lunchWords,
 }: {
   sum: Summary
   st: State
@@ -1033,12 +1143,19 @@ function PrintSheet({
   schoolName: string
   slug: string
   nSessions: number
+  lunchWords: LunchWords
 }) {
   const { i18n } = useTranslation()
   const h = sb.hours
   const dir = document.documentElement.getAttribute('dir') ?? 'ltr'
   const sub = [
-    st.plan.grade === null ? t(`${B}sheetCamperAny`) : t(`${B}sheetCamper`, { grade: gradeLong(t, st.plan.grade) }),
+    sb.basis === 'age'
+      ? st.plan.age == null
+        ? t(`${B}sheetCamperAny`)
+        : t(`${B}sheetCamperAge`, { age: st.plan.age })
+      : st.plan.grade === null
+        ? t(`${B}sheetCamperAny`)
+        : t(`${B}sheetCamper`, { grade: gradeLong(t, st.plan.grade) }),
     t(`${B}campsCount`, { count: sum.nCamps }),
     t(`${B}weeksOf`, { count: sum.nWeeks, total: nSessions }),
     t(`${B}campDays`, { count: sum.days }),
@@ -1080,7 +1197,12 @@ function PrintSheet({
             else if (k.care.before) extras.push(t(`${B}sheetBefore`, { hours: hourRange(h.careOpen, h.campStart), price: money(k.careCost) }))
             else if (k.care.after) extras.push(t(`${B}sheetAfter`, { hours: hourRange(h.campEnd, h.careClose), price: money(k.careCost) }))
             if (k.lunchIncluded) extras.push(t(`${B}sheetLunchIncluded`))
-            else if (k.lunchCost) extras.push(t(`${B}sheetLunch`, { hours: hourRange(h.lunchStart, h.lunchEnd), price: money(k.lunchCost) }))
+            else if (k.lunchCost)
+              extras.push(
+                lunchWords.classic
+                  ? t(`${B}sheetLunch`, { hours: hourRange(h.lunchStart, h.lunchEnd), price: money(k.lunchCost) })
+                  : t(`${B}sheetLunchOption`, { label: lunchWords.label(k.care.lunch), hours: hourRange(h.lunchStart, h.lunchEnd), price: money(k.lunchCost) }),
+              )
             const notes = k.notes.filter((n) => n.kind !== 'completeCare' && n.kind !== 'twoHalfDays')
             return (
               <tr key={k.session}>
@@ -1120,7 +1242,7 @@ function PrintSheet({
           {sumLine(t(`${B}tuition`), money(sum.tuition))}
           {sum.care > 0 && sumLine(t(`${B}care`), money(sum.care))}
           {sum.lunch > 0 && sumLine(t(`${B}lunchLine`), money(sum.lunch))}
-          {sumLine(t(`${B}sheetRegistration`), money(sum.registration))}
+          {sumLine(t(sb.registrationPer === 'camper' ? `${B}sheetRegistrationCamper` : `${B}sheetRegistration`), money(sum.registration))}
           {sumLine(t(`${B}sheetGrand`), money(sum.total), 'is-total')}
           {sumLine(t(`${B}sheetPerDay`), money(Math.round(sum.perDay)))}
         </tbody>

@@ -9,15 +9,24 @@
 // whose module has a `scheduleBuilder`, and holds the builder's rates to the Cost
 // Planner's. One line per failure; exit 1 on any.
 //
+// A school matches campers by rising grade (default) or by age (`basis: 'age'`,
+// plan buildershape). An age row's English label must parse to exactly its
+// ageMin–ageMax; a row the school lists by grade carries no age fields and its
+// label must start "Rising "; a label with two ranges ("5-8 / 9-12") fails, so
+// every builder row is one brochure row. Lunch options are matched to the Cost
+// Planner's add-ons by id, and their prices must be equal.
+//
 // It imports src/data/summer/<slug>.ts directly (types-only imports), never
 // summerPrograms.ts, whose import.meta.glob cannot run under plain Node.
+// `--dir <path>` points it at another folder (the tests' fixture modules).
 
 import { readdirSync } from 'node:fs'
-import { join, dirname } from 'node:path'
+import { join, dirname, resolve } from 'node:path'
 import { fileURLToPath, pathToFileURL } from 'node:url'
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), '..')
-const DIR = join(ROOT, 'src/data/summer')
+const dirArg = process.argv.indexOf('--dir')
+const DIR = dirArg > 0 ? resolve(process.argv[dirArg + 1]) : join(ROOT, 'src/data/summer')
 
 const fails = []
 const fail = (slug, msg) => fails.push(`${slug}: ${msg}`)
@@ -67,6 +76,18 @@ function gradeRange(label) {
   if (!parts.length || parts.some(Number.isNaN)) return null
   return [Math.min(...parts), Math.max(...parts)]
 }
+/**
+ * An age label → [min, max], or null. The forms schools print, all accepted:
+ * "8-12", "8–12", "9 - 12y" (Charlotte Latin), "Ages 8–12", and a single age,
+ * "12" or "12y". Anything else (two ranges, "12+", words) fails.
+ */
+function ageRange(label) {
+  const m = /^(?:Ages\s+)?(\d{1,2})(?:\s*[-–]\s*(\d{1,2}))?\s*y?$/.exec(String(label).trim())
+  if (!m) return null
+  const a = Number(m[1])
+  const b = m[2] ? Number(m[2]) : a
+  return a <= b ? [a, b] : null
+}
 const ISO = /^\d{4}-\d{2}-\d{2}$/
 const noon = (iso) => Date.UTC(+iso.slice(0, 4), +iso.slice(5, 7) - 1, +iso.slice(8, 10), 12)
 const same = (a, b) => a.length === b.length && a.every((x, i) => x === b[i])
@@ -83,6 +104,14 @@ for (const file of readdirSync(DIR).filter((f) => /^[a-z0-9-]+\.ts$/.test(f))) {
     const sb = prog.scheduleBuilder
     const cat = prog.catalog
     const cp = prog.costPlanner
+    const basis = sb.basis ?? 'grade'
+    if (basis !== 'grade' && basis !== 'age') fail(slug, `basis "${sb.basis}" is neither 'grade' nor 'age'`)
+    if (sb.ageAsOf != null) {
+      if (basis !== 'age') fail(slug, `ageAsOf is set, but basis is '${basis}' (only an age school counts age on a date)`)
+      if (!ISO.test(sb.ageAsOf) || Number.isNaN(noon(sb.ageAsOf))) fail(slug, `ageAsOf "${sb.ageAsOf}" is not YYYY-MM-DD`)
+    }
+    if (sb.registrationPer != null && sb.registrationPer !== 'family' && sb.registrationPer !== 'camper')
+      fail(slug, `registrationPer "${sb.registrationPer}" is neither 'family' nor 'camper'`)
     if (!cat) fail(slug, 'has a scheduleBuilder but no catalog (hasScheduleBuilder would be false)')
     if (!cp) fail(slug, 'has a scheduleBuilder but no costPlanner (hasScheduleBuilder would be false)')
 
@@ -105,7 +134,7 @@ for (const file of readdirSync(DIR).filter((f) => /^[a-z0-9-]+\.ts$/.test(f))) {
       rows++
       const where = `camp ${i} "${c.name}"`
       if (typeof c.amount !== 'number') fail(slug, `${where}: no amount`)
-      if (typeof c.gradeMin !== 'number' || typeof c.gradeMax !== 'number') fail(slug, `${where}: no gradeMin/gradeMax`)
+      if (basis === 'grade' && (typeof c.gradeMin !== 'number' || typeof c.gradeMax !== 'number')) fail(slug, `${where}: no gradeMin/gradeMax`)
       if (!Array.isArray(c.offerings) || !c.offerings.length) {
         fail(slug, `${where}: no offerings`)
         continue
@@ -114,10 +143,25 @@ for (const file of readdirSync(DIR).filter((f) => /^[a-z0-9-]+\.ts$/.test(f))) {
         const want = '$' + c.amount.toLocaleString('en-US')
         if (c.price !== want) fail(slug, `${where}: price "${c.price}" but amount ${c.amount} prints "${want}"`)
       }
-      const g = gradeRange(c.gradeLabel)
-      if (!g) fail(slug, `${where}: gradeLabel "${c.gradeLabel}" does not parse`)
-      else if (g[0] !== c.gradeMin || g[1] !== c.gradeMax)
-        fail(slug, `${where}: gradeLabel "${c.gradeLabel}" is ${g[0]}–${g[1]}, but gradeMin/gradeMax are ${c.gradeMin}–${c.gradeMax}`)
+      if (basis === 'grade') {
+        const g = gradeRange(c.gradeLabel)
+        if (!g) fail(slug, `${where}: gradeLabel "${c.gradeLabel}" does not parse`)
+        else if (g[0] !== c.gradeMin || g[1] !== c.gradeMax)
+          fail(slug, `${where}: gradeLabel "${c.gradeLabel}" is ${g[0]}–${g[1]}, but gradeMin/gradeMax are ${c.gradeMin}–${c.gradeMax}`)
+      } else {
+        const hasMin = typeof c.ageMin === 'number'
+        const hasMax = typeof c.ageMax === 'number'
+        if (String(c.gradeLabel).includes('/'))
+          fail(slug, `${where}: label "${c.gradeLabel}" holds two ranges; split it into one row per brochure row`)
+        else if (hasMin !== hasMax) fail(slug, `${where}: has only one of ageMin/ageMax`)
+        else if (hasMin) {
+          const a = ageRange(c.gradeLabel)
+          if (!a) fail(slug, `${where}: age label "${c.gradeLabel}" does not parse`)
+          else if (a[0] !== c.ageMin || a[1] !== c.ageMax)
+            fail(slug, `${where}: age label "${c.gradeLabel}" is ${a[0]}–${a[1]}, but ageMin/ageMax are ${c.ageMin}–${c.ageMax}`)
+        } else if (!/^Rising /.test(c.gradeLabel))
+          fail(slug, `${where}: no ageMin/ageMax, so its label must be a grade the school lists ("Rising …"), but it is "${c.gradeLabel}"`)
+      }
 
       const offS = uniqSorted(c.offerings.map((o) => o.session))
       for (const o of c.offerings) {
@@ -149,8 +193,20 @@ for (const file of readdirSync(DIR).filter((f) => /^[a-z0-9-]+\.ts$/.test(f))) {
     /* ---- the rates restate the Cost Planner ---- */
     if (cp) {
       const addon = (id) => cp.addons.find((a) => a.id === id)?.price
-      for (const [k, id] of [['beforeCare', 'before'], ['afterCare', 'after'], ['lunch', 'lunch']]) {
+      for (const [k, id] of [['beforeCare', 'before'], ['afterCare', 'after']]) {
         if (sb.rates[k] !== addon(id)) fail(slug, `rates.${k} is ${sb.rates[k]}, but the Cost Planner's "${id}" add-on is ${addon(id)}`)
+      }
+      if ('lunch' in sb.rates) fail(slug, 'rates.lunch is gone: lunch is scheduleBuilder.lunch (plan buildershape)')
+      const lunch = sb.lunch
+      if (!lunch) fail(slug, 'no scheduleBuilder.lunch')
+      else {
+        if (lunch.included !== 'fullDayOrHalves' && lunch.included !== 'never')
+          fail(slug, `lunch.included "${lunch.included}" is neither 'fullDayOrHalves' nor 'never'`)
+        if (!Array.isArray(lunch.options) || !lunch.options.length) fail(slug, 'lunch.options is empty; a school sells at least one lunch')
+        for (const o of lunch.options ?? []) {
+          if (addon(o.id) === undefined) fail(slug, `lunch option "${o.id}" is no Cost Planner add-on id`)
+          else if (o.price !== addon(o.id)) fail(slug, `lunch option "${o.id}" is ${o.price}, but the Cost Planner's "${o.id}" add-on is ${addon(o.id)}`)
+        }
       }
       const reg = cp.fees.find((f) => !f.note && typeof f.amount === 'number')?.amount
       if (sb.rates.registration !== reg) fail(slug, `rates.registration is ${sb.rates.registration}, but the Cost Planner's fee is ${reg}`)

@@ -948,7 +948,7 @@ Root type `SummerProgram` · registry `SUMMER_CARDS` · `src/data/summerPrograms
 
 **Schools with data:** 12/13 — absent: `davidson-day`
 
-<details><summary>Types defined in <code>summerPrograms.ts</code> (17)</summary>
+<details><summary>Types defined in <code>summerPrograms.ts</code> (19)</summary>
 
 `SuSource` — `label`, `url?`
 
@@ -956,7 +956,7 @@ Root type `SummerProgram` · registry `SUMMER_CARDS` · `src/data/summerPrograms
 
 `SuFlag` — `kind`, `label?`, `text`
 
-`Camp` — `name`, `desc`, `category`, `categoryLabel`, `grades`, `gradeLabel`, `days`, `dayLabel`, `price`, `hours`, `weeks?`, `estimated?`, `amount?`, `gradeMin?`, `gradeMax?`, `offerings?`, `run?`, `girlsOnly?`, `boysOnly?`, `audition?`
+`Camp` — `name`, `desc`, `category`, `categoryLabel`, `grades`, `gradeLabel`, `days`, `dayLabel`, `price`, `hours`, `weeks?`, `estimated?`, `amount?`, `gradeMin?`, `gradeMax?`, `ageMin?`, `ageMax?`, `offerings?`, `run?`, `girlsOnly?`, `boysOnly?`, `audition?`, `lunchIncluded?`
 
 `CampOffering` — `session`, `start`, `end`
 
@@ -972,11 +972,15 @@ Root type `SummerProgram` · registry `SUMMER_CARDS` · `src/data/summerPrograms
 
 `BuilderSession` — `n`, `dates`
 
-`BuilderRates` — `beforeCare`, `afterCare`, `completeCare`, `lunch`, `registration`
+`BuilderRates` — `beforeCare`, `afterCare`, `completeCare`, `registration`
+
+`BuilderLunch` — `included`, `options`
+
+`BuilderLunchOption` — `id`, `price`
 
 `BuilderHours` — `careOpen`, `campStart`, `lunchStart`, `lunchEnd`, `campEnd`, `careClose`
 
-`ScheduleBuilder` — `headline`, `subhead?`, `season`, `rates`, `hours`, `compactPrefixes?`, `aside?`, `fees`, `flags`, `sources`
+`ScheduleBuilder` — `headline`, `subhead?`, `season`, `basis?`, `ageAsOf?`, `rates`, `lunch`, `registrationPer?`, `hours`, `compactPrefixes?`, `aside?`, `fees`, `flags`, `sources`
 
 `SummerPhoto` — `src`, `caption`, `alt`
 

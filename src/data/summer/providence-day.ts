@@ -3571,7 +3571,13 @@ export const providenceDay: SummerProgram = {
         { n: 9, dates: ['2027-07-26', '2027-07-27', '2027-07-28', '2027-07-29', '2027-07-30'] },
       ],
     },
-    rates: { beforeCare: 125, afterCare: 125, completeCare: 225, lunch: 80, registration: 50 },
+    rates: { beforeCare: 125, afterCare: 125, completeCare: 225, registration: 50 },
+    // Lunch is included for a full-day camp or a morning + an afternoon camp; the
+    // one option is the Cost Planner's `lunch` add-on.
+    lunch: {
+      included: 'fullDayOrHalves',
+      options: [{ id: 'lunch', price: 80 }],
+    },
     // Before Care 7–9am, camp 9am–4pm, lunch 12–1pm, After Care 4–6pm.
     hours: { careOpen: 7, campStart: 9, lunchStart: 12, lunchEnd: 13, campEnd: 16, careClose: 18 },
     compactPrefixes: ['IDEAS: ', "CK's "],
