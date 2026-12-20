@@ -1,7 +1,7 @@
 ---
 name: charlottechristianschedulebuilder
 title: Charlotte Christian gets the Summer Schedule Builder on its 2027 slate, with four engine changes (JK and single-sex grades, no combined care rate, bridge-care lunch, a registration fee that rises after a date)
-status: english-done
+status: implemented
 phases: 2
 created: 2026-12-20
 branch: feat/ccs-schedule-builder
@@ -768,3 +768,44 @@ Pass 4:
 1. minor · the `k8compare` refresh-log row listed the Compare Summer re-captures only up to Cannon's: fixed, not re-reviewed.
 
 Open: none.
+
+### Phase 2 2026-12-20 (fresh window, English approved)
+
+- **Prose:** `i18n_splice_work.mjs` per locale: summer-programs 1,623 kept / 162 added / 185
+  dropped (the 2026 slate), metric-values 1,678 / 7 / 6. Thirteen units per locale were filled
+  by rule (`S` session codes, plain grade ranges, `144`), copied as-is except that Bangla
+  prefixes "সেশন " to session codes as its shipped `weeks` values do. The other 156 per locale
+  went to nine parallel translators, each in a private folder with the 2026 strings'
+  translations as terminology memory and the locale's shipped Charlotte Christian and Cannon
+  glossary. They were applied centrally by `of` stamp: a script rejected any missing, extra or
+  empty value and any bidi mark or zero-width space (U+200C and U+200D allowed: Persian,
+  Telugu and Bangla spelling need them).
+- **Deviation: a third topic.** The plan named only summer-programs and metric-values, but
+  review pass 1 also changed two strings in After School's summer box
+  (`afterSchoolPrograms/charlotte-christian.ts`), so `check:live` failed on `after-school`
+  until it was spliced too (1,078 kept / 2 added / 2 dropped per locale). Each new string is
+  its shipped translation with the dates, grade 12 → 11 and 96 → 110 edited in place.
+- **Chrome:** the six new `summerPrograms.builder` keys (`gradeJK`, `bridgeCare`,
+  `gradeLongJK`, `note_bridgeCare`, `registrationRise`, `sheetBridgeCare`) were inserted into
+  the nine catalogs, each after its predecessor key in `en.json`. A script asserted that no
+  existing key or value moved. The translator who wrote a locale's prose also wrote its chrome,
+  so "Lunch/Bridge Care" reads the same in both (te, bn, hi and fa keep it in Latin, as they
+  keep Before Care / After Care).
+- **Language identity** (by hand on the new strings, U+0964/0965 excluded): 0 foreign-script
+  strings, 0 Persian letters in Arabic or Arabic letters in Persian. Units identical to the
+  English: only `Minecraft` (all nine) and `Minecraft · premium` (fr, it, where "premium" is
+  the word itself, as their shipped `Premium` filter is).
+- **`i18n:leaks`** per locale: the only new string flagged is `Minecraft · premium` in fr/it,
+  a keep as above. Every other Charlotte Christian hit predates this branch.
+
+**Verification (Phase 2):** `check:runtime`, `check:live`, `check:chrome`, `check:dates`,
+`check:moneytext`, `check:summerbuilder`, `check:consistency` pass; `check:sepdrift` ×9 (0
+drifted); `check:digits` (1,539 new units, 0 to review); `tsc -b`; `npm run build` exit 0;
+`audit:summerbuilder -- --school charlotte-christian --lang es,hi,ar` all 174 checks pass
+(JK chip, bridge-care chip and note, the "rises to $45 after May 18" line on the summary and
+the sheet). The browser sweeps ran their full scope, which they chose themselves because Phase 1
+changed render code (`format.ts`'s `monthDayLabel()`, `localizeData.ts`, the builder
+component). Hand spot-check in es and hi on the rendered section: clean.
+Full sweeps: `audit:daterender` clean in all nine locales (May 18 rise line included);
+`audit:rtlpunct` clean in fa and ar; `audit:moneyrender` reports only two Charlotte Catholic
+Latest News headlines in es/fr, fetched live and never localized, so not a finding.
