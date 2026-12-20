@@ -514,3 +514,60 @@ Mechanism: `.claude/docs/prose-translation-architecture.md`; worked example: Pha
   the `intl` pay-in-full step, labelled 2026–27, since paying in full is the band's defining
   step and the figure is published; the user may drop it at the English review.
 - **The `watchOuts` set:** defaults in *Decisions*; the user can trim at review.
+
+## Implementation notes
+
+### Phase 1 build, 2026-12-19
+
+- **Source freshness / step 3:** every value was read on 2026-12-19, the build date. Step 3
+  re-read them in Claude in Chrome before typing: Apply Now (26 strings), Tuition &
+  Affordability (13, including the International $23,562 row under "2026-2027 Tuition
+  Rates"), the MACS admissions team, the school's admissions page, the February 2027 school
+  calendar (HS Placement Test, Saturday February 20, all day) and the Curriculum & Course
+  Selection sentence. All unchanged; recorded as `### Re-verification 2026-12-19 (plan
+  cchsadmissions, implement)` in the record. The ingest was re-run after that entry so the
+  generated note carries it.
+- **Ingest:** as for Gaston Day, both runs re-stamped the nine other schools' admissions notes
+  with a date only and reordered `schools.json`. The notes were reverted and the manifest kept
+  in HEAD order plus one document and one matrix row. `check:metrics`: no admissions
+  subtopic unmatched (its one unmatched subtopic is Charlotte Christian's pre-existing sports
+  podcast file).
+- **Deviation — three comparison rows are per-band, not `{ all }`.** *Decisions* lists the
+  priority deadline, decisions and aid as `{ all }` rows. An `{ all }` cell spans every
+  column, so it would have put the domestic deadline, decision date and Clarity FIT dates on
+  the International band, which the plan's own traps forbid ("no international date borrowed
+  from the domestic band"). They are keyed `g912 / intl`, with the International cell saying
+  no separate deadline or decision date is published, and aid "Not stated for international
+  students" (the MACS pages do not say whether FIT reaches international students). The
+  Hickory Grove precedent is the same (`intl: 'No separate international deadline is
+  published'`). The application fee, testing fee, enrollment deposit and recommendations rows
+  are `{ all }` (four); the table has 12 rows.
+- **Sources: 12, not 13.** New Family Resources is left off the card's source row: it holds
+  only 2026 dates, none of which the card carries. The Parish Voucher page is kept (it backs
+  the voucher step). The school Contact Us page is kept for the school address.
+- **Placement-test wording:** the spine note says "For 9th graders, course placement also
+  uses the HS Placement Test" and the checklist row reads "9th grade: the HS Placement Test",
+  so no line says who must sit it (a first draft said rising 9th graders "sit" it).
+- **Phone form:** house hyphen form throughout (704-370-3273, 704-370-3265, 704-543-1127);
+  MACS's `704.370.3273` and `(704)370-3265` appear only in the record.
+- **`check:admrows`** passed on the first run with Charlotte Catholic off `COMPARE_ONLY` (220
+  cells); no cell changed. **Negative test:** `$120` → `$121` in the guide gave exit 1 with
+  two `adm-app-fee charlotte-catholic` findings; restored byte for byte (`cmp`), it passed.
+- **Commits split for audit scope:** the `en.json` title key (`54c458a9`) and the
+  `newContent.ts` entry (`414e357f`). `check:newcontent` reports the window on 2026-12-20
+  UTC, so the entry's `addedOn` is corrected at merge if the merge lands on the 20th (UTC).
+- **Checks:** `npx tsc -b` 0; `npm run build` 0 (every chained gate); `check:admrows` green;
+  `check:cardlink -- --update` (1 new name); `npm run schema` + `check:schema` (Admissions
+  12/13, Davidson Day the only absent school; no hard-coded count in the generator);
+  `coverage:floor` Charlotte Catholic 10/13 areas (9 before); plain language clean; no `**`
+  in `rules` or `deadlines`; `Feb 28` / `Oct 26` only in the header comment; every
+  `placement` hit says course placement.
+- **Browser check** (headless Chrome, `vite preview`): the card link
+  `#admissions/grade-by-grade-application-guide-9-12-international` opens the card in view;
+  the title reads "… — 9–12 · International"; two band buttons, each swapping tiles (4 / 3),
+  steps (9 / 6) and watch-outs (3 / 1); the four `{ all }` rows span both columns; all 12
+  sources link; both `?band=g912|intl` checklists render title, rows, aid and contact panels
+  and the disclaimer, and a print PDF of the 9–12 sheet is clean; Compare (Admissions) shows
+  Charlotte Catholic's cells unchanged; no page errors. `audit:mobile --since 414e357f`: no
+  broken card and no page overflow at 320/360/390px; the comparison table scrolls inside its
+  card (+130px), as Gaston Day's does.
