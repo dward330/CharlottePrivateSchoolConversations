@@ -242,6 +242,7 @@
       "auto": [],
       "review": [
         { "file": "src/data/schoolGlance/<slug>.ts", "field": "the Students & Campus Campus cell (for Cannon: 65 acres)", "why": "School at a Glance restates the campus acreage (plan addschoolglancecannon)" },
+        { "file": "src/data/afterSchoolPrograms/<slug>.ts", "field": "summer.text and any strength or watchout restating the summer camps (for Charlotte Christian: the season dates, the grade span and the camp count)", "why": "After School's summer box restates the Summer Programs season, so a new season moves it too (plan charlottechristianschedulebuilder, review pass 1)" },
         { "file": "src/data/summer/<slug>.ts", "field": "scheduleBuilder.rates (before, after, Complete Care, lunch, registration) and scheduleBuilder.registrationRise", "why": "The Summer Schedule Builder restates the Cost Planner's add-ons, its registration fee, the Complete Care figure and a rising registration fee in its fee notes; check:summerbuilder holds them equal (plans schedulebuilder, charlottechristianschedulebuilder)" },
         { "file": "src/data/summer/<slug>.ts", "field": "scheduleBuilder.season (session camp dates) and the builder fields on every catalog camp", "why": "The builder's season restates the catalog subhead's dates and no-camp days, and each camp's amount, grades, offerings and run restate its price, gradeLabel, hours and weeks (check:summerbuilder, plan schedulebuilder)" }
       ],

@@ -24,7 +24,7 @@ import type { SummerProgram } from '../summerPrograms.ts'
 
 export const charlotteChristian: SummerProgram = {
   catalog: {
-    headline: '110 camps across six weeks, and every one is a three-hour half-day. There is no full-day camp.',
+    headline: '144 weekly camp offerings across six weeks, and every one is a three-hour half-day. There is no full-day camp.',
     subhead:
       'A full day pairs a morning camp (9 a.m. to noon) with an afternoon camp (1 to 4 p.m.), and the Lunch/Bridge Care hour between them is free. The 2027 season runs June 7 to July 23, with no camps July 5-9.',
     intro:
@@ -2067,7 +2067,7 @@ export const charlotteChristian: SummerProgram = {
       },
       {
         kind: 'verify',
-        text: 'Live page vs 2027 brochure (live page used, user 2026-12-20; details in the record’s TO VERIFY): the Week 2 afternoon (13 camps live, 11 different ones in the brochure, 10 of them the 2026 list); Lego Maniacs Week 3 ($190 live, $90 brochure); JET Track & Field in Week 4 (brochure only); four grade spans (Squishy Camp, Camp Zoo-perstars, Sleuth Squad, Got Talent?); five tiles whose own dates or session label contradict themselves (Monster Truck Mahem, Once Upon a Summer, Style on Stage, Dodgeball Camp, JET); and Friday, June 18 (Juneteenth), printed as a camp day.',
+        text: 'Live page vs 2027 brochure (live page used, user 2026-12-20; details in the record’s TO VERIFY): the Week 2 afternoon (13 camps live, 11 different ones in the brochure, 10 of them the 2026 list); Lego Maniacs in Week 3 (brochure only, at $90; the live page lists it in Weeks 1, 2, 4, 5 and 6 at $190, so Week 3 is not used); JET Track & Field in Week 4 (brochure only); four grade spans (Squishy Camp, Camp Zoo-perstars, Sleuth Squad, Got Talent?); five tiles whose own dates or session label contradict themselves (Monster Truck Mahem, Once Upon a Summer, Style on Stage, Dodgeball Camp, JET); and Friday, June 18 (Juneteenth), printed as a camp day.',
       },
       {
         kind: 'verify',
@@ -2099,7 +2099,7 @@ export const charlotteChristian: SummerProgram = {
         label: 'Half-day, $190 tier',
         panelLabel: 'Half-day camp · $190 tier',
         price: 190,
-        detail: '17 of the 144 weekly camp offerings, mostly sports and games.',
+        detail: '17 of the 144 weekly camp offerings, 8 of them sports camps.',
       },
       {
         id: 'standard',

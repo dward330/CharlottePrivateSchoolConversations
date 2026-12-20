@@ -451,7 +451,7 @@ school's module has `catalog`, `costPlanner` and `scheduleBuilder`, and `check:s
 (in the build) holds each camp row's builder fields to its display fields and the builder's
 rates to the Cost Planner's. **The builder and the Catalog are one list, so a school gets the
 builder only with its full priced slate, never a sample.** The engine
-(`src/lib/summerSchedule.ts`) encodes weekly care with a cheaper combined rate. Since plan
+(`src/lib/summerSchedule.ts`) encodes weekly care, with a combined rate where the school publishes one. Since plan
 `buildershape` (2026-12-20) three school rules are data: the camper basis (`basis`, rising grade
 or age, with `ageMin`/`ageMax` per row, a camp the school lists by grade shown at every age, and
 `ageAsOf` only when published), lunch (`lunch.included`, `'fullDayOrHalves'` as at Providence

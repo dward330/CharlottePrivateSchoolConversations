@@ -671,3 +671,59 @@ Mechanism: `.claude/docs/prose-translation-architecture.md`, plus Phase 2 of
   after May 18" line, the print sheet, and a notes panel with the proposed English for every new
   key, an A/B for the registration line, and one open question (the shared "Before Care" chip vs
   the school's "Early Care"). `compactPrefixes`: none.
+- **Step 2 approved** by the user ("Approved", 2026-12-20) with no comment, so the drawn English
+  ships as is: `gradeJK` "JK", `gradeLongJK` "JK (junior kindergarten)", `bridgeCare`
+  "Lunch/Bridge Care: free", `note_bridgeCare` "A morning and an afternoon camp: the {{hours}}
+  Lunch/Bridge Care hour is free. Lunch is not provided, so pack one.", `sheetBridgeCare`
+  "Lunch/Bridge Care {{hours}} · free, packed lunch", `registrationRise` "Rises to {{amount}}
+  after {{date}}". Registration layout A (the condition on its own line under the fee, card and
+  sheet), and the shared "Before Care" chip label kept.
+
+### Steps 3–17 (2026-12-20)
+
+- **Step 3:** `scripts/fixtures/cannon_builder_baseline.json` holds **12** plans picked by rule
+  from Cannon's own rows (full day with no care, both care, Before only; two clashing mornings;
+  both gaps; morning + afternoon with each lunch option; full day with lunch service; the
+  four-day Session 2; an age clash; three weeks). Cannon has no multi-week run, so there is no
+  run plan. Captured at `b1a907e6`, before the engine moved.
+- **Steps 4–8 as planned**, with these additions: `monthDayLabel()` in `src/lib/format.ts`
+  formats the rise date ("May 18"; Kreyòl from `HT_MONTHS`, the fr/it first-of-month ordinal
+  as in `longDate()`); two CSS rules, `.su-sb-est-cond` (screen) and `.su-sbp-cond` (print),
+  put the condition under the fee line; the print sheet's separate care lines price each block
+  from `rates.beforeCare` / `rates.afterCare` (equal to `careCost` whenever only one is on, so
+  Providence Day and Cannon print exactly as before). The fixture gained an invented JK school,
+  `JK_PROGRAM` (with its own `summer_builder_check/fixture-jk.ts`), so `check a.` now counts 2
+  schools and 15 rows. 59 tests pass, both baselines byte-identical.
+- **`check:chrome`:** the `preKLabel` skip names chrome, so `scripts/check_chrome_keys.mjs`
+  gained a CLAIMS row (`summerPrograms.builder.grade<value>`); `gradeJK` reports as pending
+  translation until Phase 2.
+- **Step 9:** the 2027 description pop-ups were re-read in Claude in Chrome (145 opened) and
+  recorded under a new `### Description pop-ups re-read` Method entry; each `desc` is our own
+  paraphrase. Two facts a parent needs went into the data beyond the plan: **Once Upon a
+  Musical Camp Parts 1 and 2** carry `audition: true` (auditions Saturday, July 10; both parts
+  must be booked), and the Aqua Knights swim test and the OG Literacy Lab's 12-student cap and
+  separate form are in their descs. "Focus on Fun" keeps its 2026 category (`academic`,
+  "Early childhood") per the plan, though its 2027 pop-up reads like classic camp fun.
+- **Step 12:** the `summer-weeks` qual (no camps June 29 – July 3) and the `summer-ages` qual
+  (rising 2026-27) also moved to 2027; the plan named only the cells.
+- **Step 14:** the audit now also checks, on any school, that both care blocks on the full-day
+  week total the engine's figure and show the Complete Care note exactly when `completeCare`
+  is set (Providence Day and Cannon: 103/103 each, en + ar; Charlotte Christian 59/59 en,
+  58/58 ar).
+- **Step 15:** `data_dependents.json`'s `summer-programs` rates entry now names
+  `registrationRise`.
+- **Step 16:** `npm run build` stops at `check:live` until Phase 2 (187 stale entries per
+  locale: the 2026 catalog, planner and Compare strings), as in plans `schedulebuilder` and
+  `cannonschedulebuilder`. Every gate before it passed in the run, and every gate after it was
+  run on its own and passes. `check:metrics` exits 1 only on the pre-existing Sports record;
+  `check:quals` flags one Carmel Christian Arts cell this branch does not touch.
+- **Step 17:** captured at `05b4f97a`: the built Charlotte Christian card (replacing the drawn
+  page), Compare Schools - Summer Programs, Home (608 source documents, not named by the plan
+  but its count moved) and `app-css/app-3.css` / `app-4.css`; Providence Day's and Cannon's
+  cards matched except the commit line and were not republished. All verified byte for byte
+  (artifact version 1797803943-ec10).
+- **Browser checks:** `audit:summerbuilder` as above; `audit:mobile` full sweep (render code
+  changed), clean; `audit:cardlink` run with `--headless` so no window covered the user's
+  browser, 925 links ok. A hand check clicked the card into the design's state: $985 with the
+  Session 4 gap, then $935 printed on one Letter page in light and dark, the sheet matching the
+  drawn one line for line.

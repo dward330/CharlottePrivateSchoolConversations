@@ -313,8 +313,11 @@ Brochure vs live page (live page used, per the user's decision of 2026-12-20):
   those eleven match the 2026 Week 2 afternoon list in commit `5d26847a` exactly, in name,
   grades and price, so the brochure's Week 2 afternoon looks carried over from 2026. The
   live page's 13 are used.
-- **Lego Maniacs, Week 3:** brochure $90, live page $190. $190 used (every other week of
-  this camp is $190 in both sources).
+- **Lego Maniacs, Week 3:** in the brochure (Afternoon, K-5, $90), not on the live page. Not
+  used. The live page lists Lego Maniacs in Weeks 1, 2, 4, 5 and 6, each at $190 (re-checked
+  in Claude in Chrome 2026-12-20, plan `charlottechristianschedulebuilder` review: 5 tiles, none
+  dated June 21-25). The brochure's $90 is likely a typo of $190, but no 2027 Week 3 offering
+  exists to price.
 - **JET Track & Field Camp, Week 4:** in the brochure (Morning, 3-6, $200), not on the live
   page. Not used. The live page lists JET in Weeks 5 and 6 only.
 - **Grade spans:** Squishy Camp (W2) brochure "K-4 girls", live "K-4"; Camp Zoo-perstars: Wild

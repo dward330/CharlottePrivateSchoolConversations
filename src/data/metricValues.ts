@@ -2193,14 +2193,14 @@ export const VALUE_METRICS: ValueMetric[] = [
   // The camp counts are NOT directly comparable school to school, because the
   // schools count differently — Latin and Cannon publish session-level rows (a
   // camp offered in three weeks counts three times), Country Day the same, while
-  // Charlotte Christian's 133 is also session-level. Each cell therefore carries
+  // Charlotte Christian's 144 is also session-level (camp-week offerings). Each cell therefore carries
   // a `quals` note saying which unit it is in; the Compare row is honest only
   // with those notes attached.
   {
     topic: 'summer-programs',
     key: 'summer-weeks',
     label: 'Weeks of summer camp',
-    note: 'Number of camp weeks the school runs in summer 2026, counting shortened holiday weeks. A longer season is more weeks a family can cover. Hickory Grove’s figure is from summer 2023, the last schedule found. Providence Day’s figure is from summer 2027.',
+    note: 'Number of camp weeks the school runs in summer 2026, counting shortened holiday weeks. A longer season is more weeks a family can cover. Hickory Grove’s figure is from summer 2023, the last schedule found. Providence Day’s and Charlotte Christian’s figures are from summer 2027.',
     values: {
       cannon: '7', // June 8 – July 31, closed Juneteenth + the week of June 29
       'charlotte-christian': '6', // June 7 – July 23, 2027; no camps July 5-9 (plan charlottechristianschedulebuilder)
@@ -2247,7 +2247,7 @@ export const VALUE_METRICS: ValueMetric[] = [
     topic: 'summer-programs',
     key: 'summer-camps',
     label: 'Camps published',
-    note: 'Camp offerings in the school’s own 2026 catalog. Counting conventions differ — most schools count each week a camp runs as a separate row — so read the per-cell notes before comparing. Hickory Grove’s figure is from summer 2023, the last schedule found. Providence Day’s figure is from summer 2027.',
+    note: 'Camp offerings in the school’s own 2026 catalog. Counting conventions differ — most schools count each week a camp runs as a separate row — so read the per-cell notes before comparing. Hickory Grove’s figure is from summer 2023, the last schedule found. Providence Day’s and Charlotte Christian’s figures are from summer 2027.',
     values: {
       cannon: '263', // camp-week offerings; 219 catalog rows; 184 camp names, one spelling per camp since plan othersessions (plan cannonschedulebuilder: Cannon's cell stays on its camp-week basis, like Latin, Christian, Country Day and Trinity)
       'charlotte-christian': '144', // camp-week offerings; 116 catalog rows; 110 camp names (2027 live page, plan charlottechristianschedulebuilder)

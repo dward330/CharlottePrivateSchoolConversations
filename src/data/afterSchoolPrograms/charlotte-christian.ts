@@ -73,7 +73,7 @@ export const charlotteChristian: AfterSchoolProgram = {
     ],
     summer: {
       season: 'JUN–JUL',
-      text: '**Charlotte Christian Summer Camps** — six weeks, 1 June to 17 July 2026, JK through grade 12. Early Care 8–9 a.m. and After Care 4–5 p.m. at $50/week or $10/day each; lunch bridge care is free for campers doing both a morning and an afternoon camp.',
+      text: '**Charlotte Christian Summer Camps** — six weeks, June 7 to July 23, 2027 (no camps July 5-9), JK through grade 11. Early Care 8–9 a.m. and After Care 4–5 p.m. at $50/week or $10/day each; lunch bridge care is free for campers doing both a morning and an afternoon camp.',
     },
     facts: [
       {
@@ -293,7 +293,7 @@ export const charlotteChristian: AfterSchoolProgram = {
       '**The MS program splits into separate age groups**: grades 5–6 and 7–8. The split matters at these ages, since putting 8th and 5th graders in one room often goes badly.',
       '**Coverage to 6:00 p.m. for JK–4** is a hard, clearly stated cutoff.',
       '**Explicit, enforced pickup authorization** with ID checks early in the year.',
-      '**A deep summer bench** — 96 distinct camps across six weeks, JK–12, including an Orton-Gillingham literacy intervention.',
+      '**A deep summer bench** — 110 distinct camps across six weeks, JK–11, including an Orton-Gillingham literacy intervention.',
     ],
     watchouts: [
       '**Rates jumped 32–52% in two years**, with the steepest rises on the mid-week tiers. Do not budget off older figures.',
