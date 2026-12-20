@@ -5,7 +5,7 @@ status: implemented
 phases: 2
 created: 2026-12-20
 branch: feat/cannon-schedule-builder
-prs: []
+prs: [611]
 ---
 
 # Cannon gets the Summer Schedule Builder on its full 2026 slate
