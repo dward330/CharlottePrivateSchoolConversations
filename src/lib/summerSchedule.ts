@@ -469,6 +469,51 @@ export function campsIn(
   return { rows, hiddenByCamper }
 }
 
+/** Two ranges overlap; a range with a missing end overlaps everything. */
+function overlaps(aMin?: number, aMax?: number, bMin?: number, bMax?: number): boolean {
+  if (aMin == null || aMax == null || bMin == null || bMax == null) return true
+  return aMin <= bMax && bMin <= aMax
+}
+
+/**
+ * The other sessions that offer this same camp to this camper (plan
+ * `othersessions`): the count badge on a picker row and its tip.
+ *
+ * Candidates are every row with exactly the same `name`, the row itself
+ * included, so a `(G)` variant is a different camp. A run candidate counts only
+ * by its first week, where a parent picks it, and the row's own run never
+ * counts: its later weeks are the same booking. `session` itself never counts,
+ * since a same-session row at another time is already in that list. With a
+ * camper chosen a candidate must fit them (`camperMismatch`); with none its
+ * grades or ages must overlap this row's, and a row without an age range (an
+ * age school's grade-listed camp) overlaps every age.
+ *
+ * The three data cases this was measured on (2026-12-20): Providence Day's
+ * Junior Masters Chess runs at two times in most sessions; Camp Spirit lists
+ * one row per age band; CK's Madagascar is a two-week run.
+ */
+export function otherSessions(plan: Plan, ctx: BuilderContext, camp: BuilderCamp, session: number): number[] {
+  const age = (ctx.basis ?? 'grade') === 'age'
+  const chosen = age ? plan.age != null : plan.grade !== null
+  const own = new Set(camp.run ?? [])
+  const out = new Set<number>()
+  for (const c of ctx.camps) {
+    if (c.name !== camp.name) continue
+    if (chosen) {
+      if (camperMismatch(plan, ctx, c)) continue
+    } else if (
+      age
+        ? !overlaps(c.ageMin, c.ageMax, camp.ageMin, camp.ageMax)
+        : !overlaps(c.gradeMin, c.gradeMax, camp.gradeMin, camp.gradeMax)
+    ) {
+      continue
+    }
+    const sessions = c.run ? [c.run[0]] : c.offerings.map((o) => o.session)
+    for (const s of sessions) if (s !== session && !own.has(s)) out.add(s)
+  }
+  return [...out].sort((a, b) => a - b)
+}
+
 /** A camp name without the school's own prefixes or a trailing (G)/(B). */
 export function compactName(name: string, prefixes: readonly string[] = []): string {
   let n = name

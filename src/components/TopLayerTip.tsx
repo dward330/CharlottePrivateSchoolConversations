@@ -1,4 +1,4 @@
-import { useId, useRef, type ReactNode } from 'react'
+import { useEffect, useId, useRef, type PointerEvent, type ReactNode } from 'react'
 
 type Props = {
   /** Namespaces the popover id when the same trigger repeats across rows. */
@@ -11,6 +11,13 @@ type Props = {
   trigger: ReactNode
   /** The popover's contents. */
   children: ReactNode
+  /**
+   * Opt in to tapping (a phone has no hover): a tap or click toggles the tip,
+   * lifting a finger off the trigger does not close it, and a tap elsewhere or
+   * Escape does, and an open tip follows its trigger on scroll. Off by
+   * default, so the Compare tips are unchanged.
+   */
+  tapToggle?: boolean
 }
 
 /**
@@ -25,13 +32,19 @@ type Props = {
  * It opens on HOVER and on keyboard FOCUS (not click). `popover="manual"` hands
  * open/close to us so a hovered-then-scrolled tooltip stays put; a short close
  * delay lets the pointer travel from the trigger onto the tooltip to scroll it.
+ * With `tapToggle` it also opens on a tap (the Summer Schedule Builder's
+ * also-offered badge, plan othersessions).
  */
-export function TopLayerTip({ idPrefix, className, ariaLabel, trigger, children }: Props) {
+export function TopLayerTip({ idPrefix, className, ariaLabel, trigger, children, tapToggle = false }: Props) {
   // Stable across re-renders, unique when the same trigger appears in several rows.
   const id = `${idPrefix}-${useId().replace(/[:]/g, '')}`
   const btnRef = useRef<HTMLButtonElement>(null)
   const tipRef = useRef<HTMLDivElement>(null)
   const closeTimer = useRef<ReturnType<typeof setTimeout> | null>(null)
+  // tapToggle: whether the tip was already open when this touch began, and the
+  // kind of pointer behind the coming click.
+  const tapWasOpen = useRef(false)
+  const lastPointer = useRef('')
 
   const clearClose = () => {
     if (closeTimer.current) {
@@ -69,6 +82,11 @@ export function TopLayerTip({ idPrefix, className, ariaLabel, trigger, children 
       place()
     }
   }
+  const isOpen = () => !!tipRef.current?.matches(':popover-open')
+  const close = () => {
+    clearClose()
+    if (isOpen()) tipRef.current?.hidePopover()
+  }
   const scheduleClose = () => {
     clearClose()
     closeTimer.current = setTimeout(() => {
@@ -76,6 +94,54 @@ export function TopLayerTip({ idPrefix, className, ariaLabel, trigger, children 
       if (el && el.matches(':popover-open')) el.hidePopover()
     }, 160)
   }
+  // A lifted finger fires pointerleave; with tapToggle that must not close the tip.
+  const onLeave = (e: PointerEvent) => {
+    if (tapToggle && e.pointerType !== 'mouse') return
+    scheduleClose()
+  }
+  const onEnter = (e: PointerEvent) => {
+    if (tapToggle) {
+      lastPointer.current = e.pointerType
+      if (e.pointerType !== 'mouse') tapWasOpen.current = isOpen()
+    }
+    open()
+  }
+  const onClick = () => {
+    if (!tapToggle) return
+    const kind = lastPointer.current
+    lastPointer.current = ''
+    if (kind === 'mouse') return open() // hover already opened it; a click keeps it
+    if (kind === '') return isOpen() ? close() : open() // keyboard Enter or Space
+    if (tapWasOpen.current) close()
+    else open()
+  }
+
+  // tapToggle: a tap outside the trigger and the tip, or Escape, closes it.
+  useEffect(() => {
+    if (!tapToggle) return
+    const onDown = (e: Event) => {
+      const t = e.target as Node | null
+      if (!isOpen() || !t) return
+      if (btnRef.current?.contains(t) || tipRef.current?.contains(t)) return
+      close()
+    }
+    const onKey = (e: KeyboardEvent) => {
+      if (e.key === 'Escape' && isOpen()) close()
+    }
+    // An open tip follows its trigger when the page or a list scrolls under it.
+    const onScroll = () => {
+      if (isOpen()) place()
+    }
+    document.addEventListener('pointerdown', onDown, true)
+    document.addEventListener('keydown', onKey)
+    window.addEventListener('scroll', onScroll, { capture: true, passive: true })
+    return () => {
+      document.removeEventListener('pointerdown', onDown, true)
+      document.removeEventListener('keydown', onKey)
+      window.removeEventListener('scroll', onScroll, { capture: true })
+      clearClose()
+    }
+  }, [tapToggle])
 
   return (
     <>
@@ -85,10 +151,11 @@ export function TopLayerTip({ idPrefix, className, ariaLabel, trigger, children 
         className={className}
         aria-label={ariaLabel}
         aria-details={id}
-        onPointerEnter={open}
-        onPointerLeave={scheduleClose}
+        onPointerEnter={tapToggle ? onEnter : open}
+        onPointerLeave={tapToggle ? onLeave : scheduleClose}
         onFocus={open}
         onBlur={scheduleClose}
+        onClick={tapToggle ? onClick : undefined}
       >
         {trigger}
       </button>
@@ -98,7 +165,7 @@ export function TopLayerTip({ idPrefix, className, ariaLabel, trigger, children 
         popover="manual"
         className="tip"
         onPointerEnter={clearClose}
-        onPointerLeave={scheduleClose}
+        onPointerLeave={tapToggle ? onLeave : scheduleClose}
       >
         <div className="tip-scroll">{children}</div>
       </div>
