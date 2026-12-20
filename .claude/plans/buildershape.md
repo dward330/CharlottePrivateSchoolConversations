@@ -1,7 +1,7 @@
 ---
 name: buildershape
 title: Summer Schedule Builder — an age option and lunch options in data, so schools other than Providence Day fit
-status: in-progress
+status: english-done
 phases: 2
 created: 2026-12-20
 branch: feat/builder-ages-lunch
@@ -595,3 +595,28 @@ resolve"); `audit:summerbuilder` en, ar 62/62 on preview; `audit:summerbuilder -
 ar 36/36 on the dev server; `audit:mobile` (widened itself to the full sweep: component change)
 no overflow; `audit:cardlink --headless --only providence-day` 86/86; the plain-language check
 on `en.json` clean.
+
+### Adversarial review 2026-12-20
+
+Commit reviewed: `30446074`. Four passes, every confirmed finding fixed at the developer's pick.
+
+| Pass | Found | Confirmed | Rejected | Fixed | Declined |
+|---|--:|--:|--:|--:|--:|
+| 1 (the whole Phase 1) | 5 | 5 | 0 | 5 | 0 |
+| 2 (the pass-1 fixes, `30446074..4e495a77`) | 4 | 4 | 0 | 4 | 0 |
+| 3 (the pass-2 fixes, `4e495a77..a351a7d6`) | 1 | 1 | 0 | 1 | 0 |
+| 4 (the pass-3 fix, `a351a7d6..5acaf5ec`) | 0 | 0 | 0 | 0 | 0 |
+
+- **Pass 1 #1 (R1), must-fix: fixed.** An age school's empty picker said "set the grade to Any"; new key `noMatchAge` ("…set the age to Any.").
+- **Pass 1 #2 (R2), should-fix: fixed.** The age clash filled `{{ages}}` with the printed label, so "Ages 8–12" would read "is for ages Ages 8–12"; it now uses the Issue's own `min`–`max`.
+- **Pass 1 #3 (R3), should-fix: fixed.** The skill's description, step-4 intro, step-5 coverage line and GO rule still assumed grades only.
+- **Pass 1 #4 (R4), minor: fixed.** `check:summerbuilder` now fails when `basis: 'age'` disagrees with `catalog.agesNotGrades` (Cannon's Catalog heads its column "Grades" today, so its builder plan must set the switch); negative test added.
+- **Pass 1 #5 (R5), minor: fixed.** The `ageAsOf` guard passed `2026-02-30`; it now round-trips through `toISOString()`; negative test added.
+- **Pass 2 #1 (R1), must-fix: fixed.** The design project's capture still showed "ages 9-12"; re-captured at `b3df3451` and verified.
+- **Pass 2 #2 (R2), minor: fixed.** `noMatchAge` added to step 10's key list, so Phase 2 translates it.
+- **Pass 2 #3 (R3), minor: fixed.** The skill's step-3 lead said "rising grades" only.
+- **Pass 2 #4 (R4), minor: fixed.** `agesNotGrades` named in the skill's field table, its step-3 ages bullet and the check's header comment.
+- **Pass 3 #1 (R1), minor: fixed.** The skill's step-7 `/plan` brief now names `agesNotGrades` with `basis: 'age'`.
+
+Fixed, not re-reviewed: none (pass 4 reviewed the only pass-3 fix). Open: none.
+After pass 1's fixes `npm run build` passed again and the pages were re-dumped; passes 2–4 touched no `src/`.
