@@ -576,7 +576,8 @@ Built as planned, commit `e62ea3db` plus docs. Deviations and additions, each sm
 - **`ageAsOf` renders through `longDate()` on a local-noon `Date`**, so no time zone moves the
   day.
 - **Design re-capture:** the dev-harness capture styled correctly, so the fallback was not
-  needed. The designed page was replaced by it (`e62ea3db`, 21,100 bytes, verified). The
+  needed. The designed page was replaced by it (`e62ea3db`, 21,100 bytes, verified), then
+  re-captured at `b3df3451` (21,104 bytes, verified) after review pass 1 changed the clash range. The
   printed plan is not in the capture (it exists only on paper); `audit:summerbuilder --fixture`
   checks it. Providence Day's card re-captured at `e62ea3db` matched its file but for the
   commit line, so it was not republished. `As Built - Index.md` in the project gained the row.
