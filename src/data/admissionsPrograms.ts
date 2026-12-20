@@ -32,8 +32,8 @@
 //
 // The card is optional, and a school with no admissions research simply has no
 // entry — the section then does not render at all, which is the honest outcome
-// for a school whose process was never researched. One of the thirteen schools
-// (Davidson Day) is in exactly that position today.
+// for a school with no guide. One of the thirteen schools (Davidson Day) has no
+// guide today; its admissions research feeds Compare only.
 
 /* ---------------------------------------------------------------- shared -- */
 

@@ -3176,7 +3176,7 @@ export const VALUE_METRICS: ValueMetric[] = [
     textValues: true,
     values: {
       'carmel-christian': 'Christ-following families',
-      'charlotte-catholic': 'Catholics first',
+      'charlotte-catholic': 'Catholic priority',
       'charlotte-christian': 'Not stated',
       'covenant-day': 'One Christian parent',
       'hickory-grove-christian': 'Not stated',

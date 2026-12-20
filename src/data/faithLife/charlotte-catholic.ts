@@ -347,7 +347,7 @@ export const charlotteCatholic: FaithLifeProgram = {
   },
 
   families: {
-    headline: 'What the school’s public pages say about faith when you apply and once you enroll, and what they leave unsaid.',
+    headline: 'What the school’s pages, and the MACS admissions pages it sends families to, say about faith when you apply and once you enroll, and what they leave unsaid.',
     groups: [
       {
         name: 'When you apply',

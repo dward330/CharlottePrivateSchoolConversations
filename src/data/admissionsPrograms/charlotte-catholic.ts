@@ -211,7 +211,7 @@ export const charlotteCatholic: AdmissionsProgram = {
             tag: PRIORITY_TAG,
             tagKind: 'accent',
             detail:
-              'A **principal recommendation**, completed by the principal, assistant principal or counselor. And a **teacher recommendation**, from one of your child’s current teachers. Both are sent through the link in your portal.',
+              'A **principal recommendation**, completed by the principal, assistant principal or counselor. And a **teacher recommendation**, completed by a teacher. Both are sent through the link in your portal.',
           },
           {
             title: 'Meet the priority deadline',
@@ -447,7 +447,7 @@ export const charlotteCatholic: AdmissionsProgram = {
         },
         { label: 'Interview or shadow day', cells: { all: 'Not stated' } },
         { label: 'Application fee', cells: { all: '$120 per student' } },
-        { label: 'Testing fee', cells: { all: 'Not stated · no entrance test for grades 9–12' } },
+        { label: 'Testing fee', cells: { all: 'Not stated' } },
         {
           label: 'Enrollment deposit',
           cells: { all: '$150 per new student (2026–27 Continuous Enrollment Fee), non-refundable' },
