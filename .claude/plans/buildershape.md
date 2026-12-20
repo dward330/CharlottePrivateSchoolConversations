@@ -1,11 +1,11 @@
 ---
 name: buildershape
 title: Summer Schedule Builder — an age option and lunch options in data, so schools other than Providence Day fit
-status: english-done
+status: implemented
 phases: 2
 created: 2026-12-20
 branch: feat/builder-ages-lunch
-prs: []
+prs: [609]
 ---
 
 # Summer Schedule Builder: ages and lunch options
