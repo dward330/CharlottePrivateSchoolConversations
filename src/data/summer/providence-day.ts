@@ -25,7 +25,7 @@ export const providenceDay: SummerProgram = {
     subhead:
       'Nine sessions run June 1 to July 30, 2027. Three of them are four-day weeks (no camp May 31, June 18 or July 5) and are priced lower.',
     intro:
-      'Every priced camp in the school’s 2027 brochure is listed below, one row per brochure row. A camp sold at two prices, or offered both morning and afternoon, can appear more than once. Grades shown are **rising** grades; (G) and (B) mark the camps the school lists as girls-only or boys-only.',
+      'Every priced camp in the school’s 2027 brochure is listed below, one row per brochure row. A camp sold at two prices, or offered both morning and afternoon in the same session, can appear more than once. Grades shown are **rising** grades; (G) and (B) mark the camps the school lists as girls-only or boys-only.',
     categoryFilters: [
       { token: 'All', label: 'All' },
       { token: 'daycamp', label: 'Traditional day camp' },

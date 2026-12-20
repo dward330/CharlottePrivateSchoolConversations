@@ -1022,10 +1022,16 @@ per-camp fill rates and waitlist data, and the 2027 lunch menu ("Coming Soon").
 
 ### TO VERIFY
 
-The brochure (dated 2026-12-08) is used for every session, block, grade and price. The live
-session pages disagree with it as follows; in each case the brochure is internally
-consistent (its four-day prices sit in the four-day sessions), and the page's own summary
-line usually agrees with the brochure rather than with the page it is listed on.
+The brochure (created 2026-12-08) is used for every session, block, grade and price. The
+live session pages disagree with it as follows. Using the brochure here is an exception to
+the standing rule that a school's live page beats its PDF, approved by the user on
+2026-12-20 (plan schedulebuilder, review pass 1). For sessions there are two reasons: the
+live pages contradict themselves (a camp's own summary line sometimes names a different
+session from the page it is listed on, and either one may be the one that matches the
+brochure), and the brochure's prices only fit its own sessions (its four-day prices sit in
+the four-day sessions). For grades the brochure is used on the user's approval: it prints
+each row's grades beside that row's price and sessions, while the live pages give grades only
+in a camp's summary line. The pages carry no date, so neither source is shown to be newer.
 
 - **Which session page lists the camp (9 camps):** CK's Animation Station — brochure S2;
  also listed on the S6 page. CK's Art of Dessert Art Camp — brochure S6 at the four-day
@@ -1047,7 +1053,7 @@ line usually agrees with the brochure rather than with the page it is listed on.
  S6 Afternoon, S9 Morning and Afternoon); Calling All Minecraft Lovers ("Session 1, 6, & 8;
  Afternoon"; brochure S2, S5, S8 Afternoon and S8 Morning); Hot Shot Hoops ("Session 1 & 8;
  Morning and Afternoon"; brochure S1 Afternoon, S8 Morning).
-- **Grades (17 rows):** Charged Up Tennis (brochure TK-4; page K-4); Charger Crochet (3-7;
+- **Grades (17 camps):** Charged Up Tennis (brochure TK-4; page K-4); Charger Crochet (3-7;
  page 2-5); CK's Animation Station (2-6; page 2-7); CK's Harry Potter Petite (2-7; page
  2-6); CK's K-Pop Demon Hunters (2-7; page 2-6); CK's Little Mermaid Mini-Musical (2-7;
  page 1-6); Disney Adventure Camp $265 S1 (2-6; page 1-5); Jewelry Workshop (4-8; page
@@ -1204,9 +1210,9 @@ Read in Claude in Chrome on 2026-12-19:
  session), Terms & Conditions 2027 (registration fee, 9am Friday close, refund policy,
  minimum age January 1, 2027). Unchanged from the planning pass.
 - https://summer.providenceday.org/about — "campers from 4.5 to 18 years old".
-- The nine session pages: 28, 30, 28, 27, 26, 23, 27, 25 and 27 camp posts.
-- Camp detail pages: IDEAS: Battle Bots! ("$450 per week ($900 total for both weeks)"),
- CK's Moana JR. Production Camp ("Camp Price: $1,310", auditions Sunday, May 16, 1-4 pm).
+- The nine session pages: 28, 30, 2
+
+…[truncated]
 
 
 ---
