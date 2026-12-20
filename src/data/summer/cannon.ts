@@ -3906,7 +3906,7 @@ export const cannon: SummerProgram = {
     headline:
       'Pick real camps week by week. This card lays out the calendar, adds up tuition and care, and flags anything that clashes.',
     subhead:
-      'These are Camp Cannon’s 2026 camps and prices: seven sessions, June 8 to July 31, 2026, and Session 2 is a four-day week. Sessions 1 to 7 are the school’s Weeks 1 to 7. Set your camper’s age first, and the list hides camps for other ages.',
+      'These are Camp Cannon’s 2026 camps and prices: seven sessions, June 8 to July 31, 2026, and Session 2 is a four-day week. Sessions 1 to 7 are the school’s Weeks 1 to 7. Set your camper’s age first, and the list hides camps for other ages. The few camps the school lists by grade always show.',
     season: {
       year: 2026,
       // Camp days as the 2026 brochure prints them. No camp Friday, June 19
