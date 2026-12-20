@@ -442,8 +442,9 @@ and [`src/data/schoolGlance/README.md`](src/data/schoolGlance/README.md).
 ### Summer Schedule Builder card — `/summer-schedule-builder`
 
 **The Summer Schedule Builder** is the third Summer Programs card (plan `schedulebuilder`,
-PR #606, 2026-12-20), Providence Day first and Cannon second (plan `cannonschedulebuilder`, on
-its 2026 slate: 219 rows, ages basis). A parent picks real camps session by session and
+PR #606, 2026-12-20), Providence Day first, Cannon second (plan `cannonschedulebuilder`, on
+its 2026 slate: 219 rows, ages basis) and Charlotte Christian third (plan
+`charlottechristianschedulebuilder`, on its 2027 slate: 116 rows, every camp a half day). A parent picks real camps session by session and
 gets a week and month view, a total for tuition, care, lunch and registration, every clash
 marked "Conflict", and a one-page printed plan. It is data-driven: the card renders when a
 school's module has `catalog`, `costPlanner` and `scheduleBuilder`, and `check:summerbuilder`
@@ -456,8 +457,12 @@ or age, with `ageMin`/`ageMax` per row, a camp the school lists by grade shown a
 `ageAsOf` only when published), lunch (`lunch.included`, `'fullDayOrHalves'` as at Providence
 Day or `'never'`, and its alternative `options`, each a Cost Planner add-on), and whether
 registration is per family, per camper or unstated (`'unstated'`: the printed plan claims
-neither, as at Cannon). A school that differs in another way still needs an
-engine change, never bent data. A picker row whose camp (same name, fitting the camper) also
+neither, as at Cannon). Four more since plan `charlottechristianschedulebuilder`: `preKLabel`
+(`'TK'` or `'JK'` for grade −1), single-sex camps read from a grade label ending " girls" or
+" boys", an optional `completeCare` (absent: Before + After are added), a `'bridgeCare'` lunch
+rule (no lunch sold; a morning + an afternoon camp gets the noon hour free) and
+`registrationRise` (a fee that rises after a date; the totals count the base fee). A school
+that differs in another way still needs an engine change, never bent data. A picker row whose camp (same name, fitting the camper) also
 runs in another session carries a blue `+N` count badge, N being the other sessions, which
 names them on hover, focus or tap, and each By week block carries its camp's category tag
 (plan `othersessions`, `otherSessions()` in the engine). Below 720px the picker stacks into one block per camp (CSS only on the same table,

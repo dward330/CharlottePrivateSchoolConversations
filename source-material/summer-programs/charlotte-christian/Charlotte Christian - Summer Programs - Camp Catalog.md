@@ -393,6 +393,29 @@ Calendar:
   combined care rate; no lunch sold (free Lunch/Bridge Care with a morning and an afternoon
   camp); and a registration fee that rises from $35 to $45 after May 18.
 
+### Description pop-ups re-read 2026-12-20 (plan charlottechristianschedulebuilder, implement)
+
+- All 145 tiles' description pop-ups on https://www.charlottechristian.com/campus-life/summer-camps
+  were opened again by script in Claude in Chrome (144 camps plus the empty slide; each
+  pop-up's title matched its tile). Each Catalog row's `desc` in
+  `src/data/summer/charlotte-christian.ts` is our own one-line paraphrase of its camp's
+  pop-up, not the school's wording. The pop-ups name adult leaders and coaches only; none is
+  carried.
+- Facts in the pop-ups that a parent needs when booking, carried into the rows:
+  - **Once Upon a Musical Camp: Part 1 and Part 2** (W5): "this camp is a part of a full-day
+    camp experience. Campers must register for both the a.m. and p.m. session." "Auditions
+    will be held Saturday, July 10, 9-11:30 a.m." Both rows carry `audition: true`, which
+    gives the Schedule Builder's audition note, and each desc names the other part. (July
+    10, 2027 is a Saturday.)
+  - **Aqua Knights** (W6): "Campers must pass a swim test prior to camp start."
+  - **The OG Literacy Lab** (four grade editions): "limited to a small group of just 12
+    students"; registration is through a separate form the pop-up links ("To register, fill
+    out this google form").
+  - **CCS Tennis Camp**: campers bring their own racquet. **Teachers in Training**: campers
+    bring a "student" (a stuffed animal, action figure or doll) each day.
+- Categories: the school files camps by grade only. A camp that ran in 2026 keeps its 2026
+  category and label; a new camp is assigned one from its pop-up.
+
 ### Re-verification 2026-11-20 (plan consistency2, re-scan)
 
 Re-opened to check the season's break length (finding CC-S1 of the consistency2 re-scan).

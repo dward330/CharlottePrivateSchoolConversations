@@ -2203,7 +2203,7 @@ export const VALUE_METRICS: ValueMetric[] = [
     note: 'Number of camp weeks the school runs in summer 2026, counting shortened holiday weeks. A longer season is more weeks a family can cover. Hickory Grove’s figure is from summer 2023, the last schedule found. Providence Day’s figure is from summer 2027.',
     values: {
       cannon: '7', // June 8 – July 31, closed Juneteenth + the week of June 29
-      'charlotte-christian': '6', // June 1 – July 17, one-week break for July 4 (no camps June 29 – July 3)
+      'charlotte-christian': '6', // June 7 – July 23, 2027; no camps July 5-9 (plan charlottechristianschedulebuilder)
       'charlotte-catholic': '4', // four distinct camp windows across June and July; every one is a half-day block, and the school runs no continuous multi-week season
       'charlotte-country-day': '8', // June 1 – July 24, incl. the June 1-5 "Pre-Camp" week
       'charlotte-latin': '7', // June 8 – July 31, no camps June 29 – July 4
@@ -2232,7 +2232,7 @@ export const VALUE_METRICS: ValueMetric[] = [
       },
       'charlotte-christian': {
         kind: 'scope',
-        text: 'Six weeks, but not consecutive: there are no camps the week of June 29 – July 3.',
+        text: 'Six weeks, but not consecutive: there are no camps the week of July 5-9.',
       },
       'covenant-day': {
         kind: 'scope',
@@ -2250,7 +2250,7 @@ export const VALUE_METRICS: ValueMetric[] = [
     note: 'Camp offerings in the school’s own 2026 catalog. Counting conventions differ — most schools count each week a camp runs as a separate row — so read the per-cell notes before comparing. Hickory Grove’s figure is from summer 2023, the last schedule found. Providence Day’s figure is from summer 2027.',
     values: {
       cannon: '263', // camp-week offerings; 219 catalog rows; 184 camp names, one spelling per camp since plan othersessions (plan cannonschedulebuilder: Cannon's cell stays on its camp-week basis, like Latin, Christian, Country Day and Trinity)
-      'charlotte-christian': '133', // session-level rows; ~96 distinct camps
+      'charlotte-christian': '144', // camp-week offerings; 116 catalog rows; 110 camp names (2027 live page, plan charlottechristianschedulebuilder)
       'charlotte-catholic': '4', // Cougar Basketball, Eddie Hull Baseball, Cougar Football, Just4Kicks Soccer. Notre Dame Vision and the Mayor's Youth Employment Program are not CCHS-run and are excluded
       'charlotte-country-day': '132', // session-level rows; ~75 distinct titles
       'charlotte-latin': '232', // camp offerings; 169 unique titles
@@ -2291,7 +2291,7 @@ export const VALUE_METRICS: ValueMetric[] = [
       },
       'charlotte-christian': {
         kind: 'scope',
-        text: '133 half-day sessions across six weeks, roughly 96 distinct camps. Every one is a three-hour half-day — the school publishes no full-day camp.',
+        text: '144 weekly half-day camp offerings across six weeks in 2027, from 110 distinct camps. Every one is a three-hour half-day; the school publishes no full-day camp.',
       },
       'covenant-day': {
         kind: 'scope',
@@ -2315,7 +2315,7 @@ export const VALUE_METRICS: ValueMetric[] = [
     compareAs: 'range-width',
     values: {
       cannon: '4–18', // "Open to all children ages 4 to 18" (brochure p. 3). The workbook's highest age label is 17, but its Rising 12th and Rising 9th-12th rows take students who may be 18, so the school's own statement stands (plan cannonschedulebuilder)
-      'charlotte-christian': 'JK–Grade 12', // rising 2026-27 grades; JK must turn 4 by Feb 1
+      'charlotte-christian': 'JK–Grade 11', // rising 2027-28; JK must turn 4 by Feb. 1, 2027 (highest grade on any 2027 camp is 11)
       'charlotte-catholic': 'rising 2–9', // community youth camps CCHS athletics HOSTS: baseball by age (6–13), basketball rising 2–8, football rising 3–9 (plan consistency5, CCHS-U3)
       'charlotte-country-day': 'Age 4–Grade 12', // listing bands run Age 4 to Grade 12
       'charlotte-latin': '3.5–18', // "open to all campers ages 3.5 - 18 years old"
@@ -2352,7 +2352,7 @@ export const VALUE_METRICS: ValueMetric[] = [
       },
       'charlotte-christian': {
         kind: 'scope',
-        text: 'Grades are rising 2026-27. JK campers must have turned 4 by February 1, 2026.',
+        text: 'Grades are rising 2027-28. JK campers must have turned 4 by February 1, 2027.',
       },
       cannon: {
         kind: 'official',
