@@ -1,11 +1,11 @@
 ---
 name: pickermobile
 title: "Summer Schedule Builder: the camp picker stacks into row blocks at phone widths, so nothing needs a sideways scroll"
-status: in-progress
+status: implemented
 phases: 1
 created: 2026-12-20
 branch: feat/pickermobile
-prs: []
+prs: [613]
 ---
 
 # Summer Schedule Builder: a phone row-block view for the camp picker
