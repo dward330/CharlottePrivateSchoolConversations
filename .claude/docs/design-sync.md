@@ -583,7 +583,9 @@ npm run design:capture -- '--page' '/school/providence-day/' '--name' 'Summer Pr
 # Summer Schedule Builder Card (plan schedulebuilder; the card alone, as it ships: it opens empty)
 npm run design:capture -- '--page' '/school/providence-day/' '--name' 'Summer Schedule Builder Card' '--out' <out> '--refs' 'Providence Day (its 2027 season); the card opens empty, as it ships' '--sha' 'e6181474' '--area' 'summer-programs' '--drop' 'details[data-card="summer-programs:catalog"], details[data-card="summer-programs:costPlanner"], .stat-strip' '--interactive' 'the camper grade, session tabs, Add and Remove, care toggles, By week / By month, and Print'
 # the interactive design prototype it replaced is kept at
-# project/archive/2026-12 pre-schedulebuilder/Summer Schedule Builder Card.dc.html (listed in compat.json)
+# project/archive/2026-12 pre-schedulebuilder/Summer Schedule Builder Card.dc.html (listed in compat.json).
+# The live card itself was missing from compat.json → pages until 2026-12-20, when it was added
+# beside its Ages and Lunch Options sibling (artifact version 1797774948-24c1).
 
 # Summer Schedule Builder Card - Ages and Lunch Options (plan buildershape; the DEV-ONLY harness on
 # `npm run dev`, never a shipped page: an invented age school, which &demo=1 clicks into the
