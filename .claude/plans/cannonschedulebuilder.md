@@ -1,7 +1,7 @@
 ---
 name: cannonschedulebuilder
 title: Cannon gets the Summer Schedule Builder on its full 2026 slate, with a neutral registration-fee line
-status: in-progress
+status: english-done
 phases: 2
 created: 2026-12-20
 branch: feat/cannon-schedule-builder
@@ -679,3 +679,12 @@ Phase 1 built 2026-12-20 on `feat/cannon-schedule-builder`.
 
 - #1 should-fix, **fixed**: pass 1's subhead fix ("the list hides camps for other ages") was still untrue for the 10 grade-listed rows, which the engine never hides; it now adds "The few camps the school lists by grade always show." The Cannon design page was re-captured at `f253d2f1` (39,597 bytes), verified.
 - #2 minor, **fixed**: the comment above the Compare Schools - Summer Programs capture command in `design-sync.md` now names the `9f9922cb` capture.
+
+**Pass 3** (fix diff `383c849b..3d224a7d`): 0 found. Both pass-2 fixes checked and right.
+
+**Pass 4:** skipped — nothing was fixed or changed after pass 3.
+
+Fixed, not re-reviewed: none. Open: none.
+
+Phase 1 stops here for the user's English review. The PR opens with Phase 2 (both phases land
+in one PR, per `/implement`), not at step 14 as the plan's step list says.
