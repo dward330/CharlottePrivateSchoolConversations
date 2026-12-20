@@ -620,3 +620,8 @@ Commit reviewed: `30446074`. Four passes, every confirmed finding fixed at the d
 
 Fixed, not re-reviewed: none (pass 4 reviewed the only pass-3 fix). Open: none.
 After pass 1's fixes `npm run build` passed again and the pages were re-dumped; passes 2–4 touched no `src/`.
+
+Fixed, not re-reviewed (after pass 4, at the user's question "do we need to update the skill?"):
+the skill's step 2 now asks for every lunch option, any camp whose price includes lunch, and
+whether camps are listed by age or grade with the date age is counted on. Text only, in the
+skill's research checklist.

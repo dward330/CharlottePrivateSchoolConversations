@@ -132,6 +132,11 @@ From them, establish:
   says so.
 - **The lunch rule, verbatim.** PD's: "Lunch is INCLUDED for campers registered for a full
   day-camp OR 2 half-day camps during the same Session"; only a single half-day camper pays.
+  Also **every lunch option** with its price, and whether they are alternatives (Cannon sells
+  Lunch Care, bring your own, and Lunch Service, a hot meal), and any camp whose own price
+  includes lunch (Charlotte Latin's Camp Victor, 2026).
+- **Ages or grades**: which one the school's camps are listed by, and, for ages, the date age
+  is counted on if the school states one (Charlotte Latin: as of August 1). Never assume one.
 - **Registration**: open date, online close time, payment terms, refund policy.
 - **Every priced camp row**, as in step 3.
 
