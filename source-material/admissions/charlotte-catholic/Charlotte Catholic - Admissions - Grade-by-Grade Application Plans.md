@@ -409,3 +409,18 @@ Census (from the `_compare/` record's four URLs plus the school's and MACS's nav
 - The homepage's "Class of 2028 Application" link (a Google Form) is for current students,
   not admissions, and was not opened.
 - No student is named in any page used here; no testimonial was recorded.
+
+### Re-verification 2026-12-19 (plan cchsadmissions, implement)
+
+Every value the guide prints was re-read in Claude in Chrome before it was typed, from
+`textContent`: the MACS Apply Now page (26 quoted strings, including the 2027-2028 heading,
+"last Monday in October", "last day in February 2027", "March 15th", the international
+document list and "min 87"); Tuition & Affordability (13, including the Important Dates
+box, $120, $150 per new student, the International $23,562 row under "2026-2027 Tuition
+Rates", Clarity, the $65 fee and the Business Office line); the MACS admissions team (Kilby,
+Platarote, both phones and emails); the school's admissions page (MACS handles admissions,
+Jane Carano's email and phone, the FACTS paragraph, "Admissions Coordinator"); the school
+calendar for February 2027 (HS Placement Test, Saturday, February 20, all day); and the
+Curriculum & Course Selection page ("Course placement for 9th graders is based on the middle
+school grades, High School Placement test results and any other records from middle
+school"). All unchanged from the planning read.
