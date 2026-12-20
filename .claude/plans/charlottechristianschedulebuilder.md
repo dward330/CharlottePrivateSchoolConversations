@@ -721,7 +721,9 @@ Mechanism: `.claude/docs/prose-translation-architecture.md`, plus Phase 2 of
   page), Compare Schools - Summer Programs, Home (608 source documents, not named by the plan
   but its count moved) and `app-css/app-3.css` / `app-4.css`; Providence Day's and Cannon's
   cards matched except the commit line and were not republished. All verified byte for byte
-  (artifact version 1797803943-ec10).
+  (artifact version 1797803943-ec10). After review pass 1 named Charlotte Christian as 2027 in
+  two Compare row notes, Compare Schools - Summer Programs was re-captured at `1974f2e3` and
+  verified (artifact version 1797806053-c62e).
 - **Browser checks:** `audit:summerbuilder` as above; `audit:mobile` full sweep (render code
   changed), clean; `audit:cardlink` run with `--headless` so no window covered the user's
   browser, 925 links ok. A hand check clicked the card into the design's state: $985 with the
