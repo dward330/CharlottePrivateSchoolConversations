@@ -1,7 +1,7 @@
 ---
 name: schedulebuilder
 title: The Summer Schedule Builder — a third Summer Programs card for Providence Day, on a 2027 refresh of its full camp slate
-status: in-progress
+status: english-done
 phases: 2
 created: 2026-12-19
 branch: feat/summer-schedule-builder
@@ -866,3 +866,45 @@ what the 2027 data answered:
   after it was run on its own and passes.
 - `audit:cardlink` was run `--headless --only providence-day` rather than headed.
 - Not run here: a Safari print preview (named `@page`) — left for the user's review.
+- **Rows, not offerings, for a same-session morning and afternoon.** The Decision expected a
+  camp offered both morning and afternoon in one session to be one row with two offerings
+  (two Add buttons). The 2027 brochure prints those as separate rows, so each is its own
+  catalog row with one offering (six camps have 2–3 rows this way). `offerings` still allows
+  two in one session and the engine and check handle it; no 2027 row uses it.
+- The generated note `.claude/docs/summer-programs/providence-day.md` ends "…[truncated]":
+  the record (45,477 characters) is over `build_docs.py`'s 45,000-character cut, as ten other
+  notes are. The record itself is whole.
+- Beyond B15's two files, the review passes re-captured Compare Schools - Summer Programs
+  (Providence Day's 2027 cells; the developer's pick), Home (source document count) and
+  Providence Day School (the new card header). Providence Day School, at 97,882 bytes, is the
+  new largest verified write (`ONE_FILE_PROVEN`).
+
+### Adversarial review 2026-12-20
+
+- **Pass 1** (reviewed `cbfe23f0`): 7 found, 7 confirmed, 0 rejected, 7 fixed, 0 declined.
+  - R1 goto focus did not land on the session tab (must-fix) — fixed.
+  - R3 catalog intro "appears once per price" false for six camps (must-fix) — fixed.
+  - R2 brochure used over the live pages against the standing rule (should-fix) — fixed as an
+    exception the developer approved; "newer" claim dropped.
+  - R6 Compare row notes said 2026 only (should-fix) — fixed.
+  - R4 `note_shortWeek` hard-coded "Four-day" (minor) — fixed.
+  - R5 no verify flag for the planner's Session 5 / four name-derived descriptions (minor) — fixed.
+  - R7 PUBLICATION GAP flag placed outside "How this is priced" (minor) — fixed.
+- **Pass 2** (fix diff `cbfe23f0..8363bd3d`): 3 found, 3 confirmed, 0 rejected, 3 fixed, 0
+  declined; plus one item the reviewer put out of scope (the Compare Summer Programs design
+  file), which the developer picked and was fixed.
+  - Design files captured before the fixes (must-fix) — fixed (re-captured at `e6181474`).
+  - Exception reasons covered sessions only (minor) — fixed.
+  - Compare note explained rows by price only (minor) — fixed.
+- **Pass 3** (fix diff `8363bd3d..203b6461`): 3 found, 3 confirmed, 0 rejected, 3 fixed, 0
+  declined.
+  - Compare note "offered both morning and afternoon counts as two rows" false for five camps
+    (must-fix) — fixed ("in the same session").
+  - design-sync Index / As Built index not updated (should-fix) — fixed; Home and Providence
+    Day School found behind the app while fixing it and re-captured.
+  - Generated notes stale after the record's wording fixes (should-fix) — fixed (re-ingest).
+- **Pass 4** (fix diff `203b6461..93725e6d`): 1 found, 1 confirmed, 0 rejected, 1 fixed, 0
+  declined; one side remark rejected (MEMORY.md already read 97,882).
+  - Plan Decision vs shipped rows for same-session AM/PM (minor) — fixed, **not re-reviewed**
+    (the note above).
+- Open: none.
