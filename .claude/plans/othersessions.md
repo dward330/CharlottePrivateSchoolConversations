@@ -1,7 +1,7 @@
 ---
 name: othersessions
 title: "Summer Schedule Builder: an 'also offered in another session' +N count badge with a legend, and the category tag on scheduled camps"
-status: in-progress
+status: english-done
 phases: 2
 created: 2026-12-20
 branch: feat/othersessions
@@ -420,8 +420,9 @@ week blocks are already translated research prose, and the extractor sees nothin
 - [ ] **The four keys are in all nine catalogs** (`check:chrome` cannot see them; see
       Implementation notes). This prints nothing when every catalog has `alsoBadge`,
       `alsoLegend` and an `alsoTip_<form>` for every plural form a count of 0 to 20 reaches in
-      its language (es/fr/it `many` covers only numbers like a million, so it is not required):
-      `node -e "for (const l of ['es','bn','ht','te','fr','fa','it','hi','ar']) { const b = require('./src/locales/' + l + '.json').summerPrograms?.builder ?? {}; const pr = new Intl.PluralRules(l); const forms = new Set(Array.from({ length: 21 }, (_, n) => pr.select(n))); const need = ['alsoBadge', 'alsoLegend', ...[...forms].map((f) => 'alsoTip_' + f)]; const miss = need.filter((k) => !b[k]); if (miss.length) console.log(l, miss.join(' ')) }"`
+      its language, plus `_other` always (es/fr/it `many` covers only numbers like a million, so it is
+      not required):
+      `node -e "for (const l of ['es','bn','ht','te','fr','fa','it','hi','ar']) { const b = require('./src/locales/' + l + '.json').summerPrograms?.builder ?? {}; const pr = new Intl.PluralRules(l); const forms = new Set(['other', ...Array.from({ length: 21 }, (_, n) => pr.select(n))]); const need = ['alsoBadge', 'alsoLegend', ...[...forms].map((f) => 'alsoTip_' + f)]; const miss = need.filter((k) => !b[k]); if (miss.length) console.log(l, miss.join(' ')) }"`
 - [ ] `npm run build`: succeeds.
 - [ ] `npm run audit:summerbuilder -- --lang es,hi,ar` (and `--school cannon`), logged to a
       file: all pass. The tip reads naturally with one session and with three (ar plural forms).
@@ -481,7 +482,30 @@ week blocks are already translated research prose, and the extractor sees nothin
 - **Steps 11 and 12 ran after review pass 3** (artifact versions `1797787870-f365` and
   `1797787998-b5af`). All four builder-bearing pages were re-captured from `e87fe56d` with
   `app-css/app-3.css` and `app-4.css`, and every write was verified byte for byte. Cannon's page
-  is captured with `--cap 49152`. With the badges its untrimmed card is 41.8 KB, just over the
+  is captured with `--cap 49152`. With the badges its untrimmed card is 40.8 KB, just over the
   40 KB default, which would have cut its 38-row Session 1 picker to 6 rows. Its capture command
   in `design-sync.md` records the flag. The project's `As Built - Index.md` also gained a
   refresh note, which the plan did not list.
+
+### Adversarial review 2026-12-20
+
+- **Pass 1** (commit `2921f683`): 5 found, 3 confirmed, 3 fixed, 0 declined, 2 rejected.
+  - R1 `design-sync.md` not updated: rejected for that pass. It was deferred until after the
+    passes by design, and done after pass 3.
+  - R2 design files not re-captured: rejected for the same reason, and done after pass 3.
+  - R3 the plan and INDEX still said "icon": fixed.
+  - R4 Escape does not return focus: fixed as an Implementation note, with no code change.
+  - R5 a second mouse click closed the tip: fixed (the pointer kind is read on `pointerdown`).
+- **Pass 2** (fixes `2921f683..e87fe56d`): 3 found, 3 confirmed, 3 fixed, 0 declined, 0 rejected.
+  - R1 Phase 2 said "three keys": fixed.
+  - R2 a Decision still said "icon": fixed.
+  - R3 the badge count range was wrong: fixed.
+- **Pass 3** (fixes `e87fe56d..b4f4df39`): 2 found, 2 confirmed, 2 fixed, 0 declined, 0 rejected.
+  - R1 Phase 2 leaned on `check:chrome`: fixed with a direct key check.
+  - R2 the badge range lacked its "no camper" caveat: fixed.
+- **Pass 4** (`b4f4df39..56bb4552`, the pass-3 fixes and the design re-capture docs): 2 found,
+  2 confirmed, 2 fixed, 0 declined, 0 rejected.
+  - R1 the KB figures used 1,000 bytes, not 1,024: fixed.
+  - R2 the key check did not require Arabic `_other`: fixed.
+- **Fixed, not re-reviewed:** pass 4's two fixes (KB units in `design-sync.md` and this note;
+  `_other` in the Phase 2 key check). **Open:** none.
