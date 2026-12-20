@@ -466,6 +466,7 @@ the existing name.
 | `After School Section Redesign.dc.html` | replaced | Providence Day | 35.9 KB | ✓ |
 | `Summer Programs Section.dc.html` | new | Providence Day | 17.4 KB | ✓ · re-captured 2026-12-20 from `1817c795` (plan `schedulebuilder`, three cards, after its review fixes, 44.4 KB) |
 | `Summer Schedule Builder Card.dc.html` | replaced | Providence Day (2027) | 32.9 KB | ✓ · captured 2026-12-20 from `e6181474` (plan `schedulebuilder`, after its review fixes); the prototype is archived under `archive/2026-12 pre-schedulebuilder/` |
+| `Summer Schedule Builder Card - Ages and Lunch Options.dc.html` | new | an invented age school with two lunch options (dev fixture, shaped like Cannon; never a school's data), clicked into the approved design's state | 20.6 KB | ✓ · designed 2026-12-20 and approved by the user, then replaced the same day by a capture of the built dev harness at `e62ea3db` (plan `buildershape`); in `compat.json`. The Providence Day card re-captured at `e62ea3db` matched its file except the commit line, so it was not republished |
 | `Financial Aid & Tuition.dc.html` | replaced | Cannon + Gaston Day's Bus Services and Named Scholarships cards + Charlotte Catholic's Fees card | 36.6 KB | ✓ · re-captured 2026-11-22 from `6b1b21ee` (plan `consistency3`, linked sources) |
 | `As Built - Index.md` | new | this doc's index | 5.2 KB | ✓ |
 
@@ -583,6 +584,12 @@ npm run design:capture -- '--page' '/school/providence-day/' '--name' 'Summer Pr
 npm run design:capture -- '--page' '/school/providence-day/' '--name' 'Summer Schedule Builder Card' '--out' <out> '--refs' 'Providence Day (its 2027 season); the card opens empty, as it ships' '--sha' 'e6181474' '--area' 'summer-programs' '--drop' 'details[data-card="summer-programs:catalog"], details[data-card="summer-programs:costPlanner"], .stat-strip' '--interactive' 'the camper grade, session tabs, Add and Remove, care toggles, By week / By month, and Print'
 # the interactive design prototype it replaced is kept at
 # project/archive/2026-12 pre-schedulebuilder/Summer Schedule Builder Card.dc.html (listed in compat.json)
+
+# Summer Schedule Builder Card - Ages and Lunch Options (plan buildershape; the DEV-ONLY harness on
+# `npm run dev`, never a shipped page: an invented age school, which &demo=1 clicks into the
+# approved design's state). Pass --headless, or the capture opens a visible Chrome window.
+npm run design:capture -- '--headless' '--base' 'http://localhost:5173' '--page' '/__dev/summer-builder/?fixture=age&demo=1' '--name' 'Summer Schedule Builder Card - Ages and Lunch Options' '--out' <out> '--refs' 'an invented dev fixture (an age school with two lunch options, shaped like Cannon), never any school’s data; the dev harness clicks it into the approved design’s state' '--sha' 'e62ea3db' '--area' 'summer-programs' '--interactive' 'the camper age, session tabs, Add and Remove, care and lunch chips, By week / By month, and Print'
+# the printed plan is not in the capture (it exists only on paper); audit:summerbuilder --fixture checks it
 
 # School at a Glance Section (plan addschoolglanceccd; unfolded, so all of History and both scroll boxes show)
 npm run design:capture -- '--page' '/school/charlotte-country-day/' '--area' 'school-at-a-glance' '--name' 'School at a Glance Section' '--refs' 'Charlotte Country Day' '--sha' '06b92d16' '--cap' '200000' '--out' <out>
@@ -745,6 +752,7 @@ The same table is in the design project as `As Built - Index.md`.
 | File | Status |
 |---|---|
 | Home, Compare Schools, Admissions Checklist, Providence Day School | captured, replaced (archive copies in `archive/2026-11 pre-designsync/`) |
+| Summer Schedule Builder Card - Ages and Lunch Options | new 2026-12-20 (plan `buildershape`): designed first and approved by the user, then replaced by a capture of the built dev harness (`/__dev/summer-builder/?fixture=age&demo=1`) at `e62ea3db`, 21,100 bytes, verified byte for byte; added to `compat.json`. Summer Schedule Builder Card (Providence Day) re-captured at `e62ea3db` and unchanged but for its commit line, so not republished |
 | Summer Programs Section, Summer Schedule Builder Card, Compare Schools - Summer Programs, Providence Day School, Home | re-captured 2026-12-20 (plan `schedulebuilder`, after its review fixes): the card (the built card, opening empty; the prototype kept at `archive/2026-12 pre-schedulebuilder/`, in `compat.json`) and Compare Schools - Summer Programs (Providence Day's 2027 cells) at `e6181474`; the section (2027 catalog, three cards), Providence Day School (the new card header, cards closed; 97,882 bytes, the new largest verified write) and Home (607 source documents) at `1817c795`; `app-css/app-3.css` and `app-4.css` re-written for the `su-sb-` rules; all verified byte for byte; `As Built - Index.md` gained the rows and a refresh note |
 | Home, Providence Day School | re-captured 2026-12-16 at `129bb493` (plan `addschoolglancepd`, after Phase 2): Home shows Providence Day at 13 research areas and 596 source documents (19,763 bytes); the Providence Day page, cards closed, now holds the School at a Glance section (97,279 bytes, the new largest verified write); both verified byte for byte. `app-css/` unchanged (all four chunk hashes match); `As Built - Index.md` gained a refresh note |
 | Home | re-captured 2026-12-16 at `b97b177f` (plan `addschoolglancecc`, after Phase 2): Home shows Charlotte Christian at 13 research areas and 597 source documents (19,763 bytes), verified byte for byte. `app-css/` unchanged (all four chunk hashes match); no Glance page changes (Charlotte Christian uses only existing shapes, and the project has no Charlotte Christian page); `As Built - Index.md` gained a refresh note |

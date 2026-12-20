@@ -879,15 +879,17 @@ Cup for <school>", "add the next school to the Cup card".
 transcribe its full priced camp slate from its own live pages and brochure, check its summer
 fits the builder's shape, and hand a GO to `/plan`.**
 
-`.claude/skills/summer-schedule-builder/SKILL.md` · added 2026-12-20 · updated 2026-12-20
+`.claude/skills/summer-schedule-builder/SKILL.md` · added 2026-12-20 · updated 2026-12-20 (an age school and lunch options now fit by data: shape rows 3, 5 and 6 name `basis`, `ageMin`/`ageMax`, a `Rising …` grade-listed row, `ageAsOf`, `lunch.included`, `lunch.options`, `CampRow.lunchIncluded` and `registrationPer`, plan `buildershape`)
 
 The card (plan `schedulebuilder`, PR #606, Providence Day first) lets a parent set a rising
-grade, pick real camps session by session, and see the plan by week and by month with a
-total for tuition, care, lunch and registration; clashes are flagged "Conflict"; a clean plan
-prints on one Letter page. It is data-driven: a school's card turns on when its module has
-`catalog`, `costPlanner` and `scheduleBuilder`, and `check:summerbuilder` holds every row's
-builder fields (`amount`, `gradeMin`/`gradeMax`, `offerings`, `run`) to its display fields and
-the builder's rates to the Cost Planner's. So a school that fits needs data only.
+grade (or, since plan `buildershape`, an age), pick real camps session by session, and see the
+plan by week and by month with a total for tuition, care, lunch and registration; clashes are
+flagged "Conflict"; a clean plan prints on one Letter page. It is data-driven: a school's card
+turns on when its module has `catalog`, `costPlanner` and `scheduleBuilder`, and
+`check:summerbuilder` holds every row's builder fields (`amount`, `gradeMin`/`gradeMax` or
+`ageMin`/`ageMax`, `offerings`, `run`) to its display fields, the builder's care rates to the
+Cost Planner's, and each lunch option to the add-on with its id. So a school that fits needs
+data only.
 
 **Use it when** a school should get the builder: `/summer-schedule-builder`, "add the schedule
 builder for <school>", "which schools could get the schedule builder".
@@ -897,15 +899,16 @@ builder for <school>", "which schools could get the schedule builder".
 | **1** | Asks which school; surveys every summer module by script; stops on a school not in the app, without a Catalog and Cost Planner, or that already has the builder. |
 | **2** | Reads the summer site, session pages, rates, lunch and terms pages, and (after asking) the brochure and camp planner PDFs, in Claude in Chrome. Builds on the coming summer if it is posted, else on the newest season the school has published, up to two summers old (user, 2026-12-20). |
 | **3** | Transcribes **every** priced row: sessions with the block per session, rising grades, price, (G)/(B), NEW, audition, multi-week runs; cross-checks each against the live session pages. |
-| **4** | Checks the shape: week-long sessions, one price per row, rising grades, weekly Before/After/combined care, the lunch rule, one registration fee, one camp-day frame. |
+| **4** | Checks the shape: week-long sessions, one price per row, rising grades **or ages** (a camp the school lists by grade shows at every age), weekly Before/After/combined care, lunch options under one of two rules (with a full day or two halves, or always charged), one registration fee per family or per camper, one camp-day frame. |
 | **5** | Reports **GO / NO-GO** with counts: GO needs every priced row complete, every session's camp days, the five rates, and no shape gap. |
 | **6–7** | Writes the transcription record to `source-material/summer-programs/<slug>/` and invokes `/plan` with a two-phase brief (catalog + planner refresh, `scheduleBuilder`, Compare cells, NEW flag, generalizing `audit:summerbuilder`, and the Phase 2 translation traps). |
 
-> **⚠️ Never bend a school to fit.** The engine encodes Providence Day's rules (weekly care
-> with a cheaper combined rate; lunch included for a full day or a morning plus an afternoon
-> camp). Inventing a rate or dropping unpriced rows makes the card wrong while every check
-> passes, so a mismatch is reported as an engine change, which is new logic and goes through
-> the design project first.
+> **⚠️ Never bend a school to fit.** The engine encodes weekly care with a cheaper combined
+> rate, and since plan `buildershape` reads the camper basis (grade or age), the lunch rule
+> and options, and the registration basis from data. Inventing a rate, converting a grade row
+> to ages the school does not publish, or dropping unpriced rows makes the card wrong while
+> every check passes, so a mismatch is reported as an engine change, which is new logic and
+> goes through the design project first.
 
 > **⚠️ Brochure traps.** Session marks may be glyphs or text, placed by x-coordinate and
 > verified on a rendered page; multi-week camps hide in merged cells; NEW may be colour only;

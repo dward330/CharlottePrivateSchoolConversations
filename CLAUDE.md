@@ -449,9 +449,14 @@ school's module has `catalog`, `costPlanner` and `scheduleBuilder`, and `check:s
 (in the build) holds each camp row's builder fields to its display fields and the builder's
 rates to the Cost Planner's. **The builder and the Catalog are one list, so a school gets the
 builder only with its full priced slate, never a sample.** The engine
-(`src/lib/summerSchedule.ts`) encodes Providence Day's rules (weekly care with a cheaper
-combined rate; lunch included for a full day or a morning plus an afternoon camp), so a school
-that differs needs an engine change, never bent data. `/summer-schedule-builder` reads a
+(`src/lib/summerSchedule.ts`) encodes weekly care with a cheaper combined rate. Since plan
+`buildershape` (2026-12-20) three school rules are data: the camper basis (`basis`, rising grade
+or age, with `ageMin`/`ageMax` per row, a camp the school lists by grade shown at every age, and
+`ageAsOf` only when published), lunch (`lunch.included`, `'fullDayOrHalves'` as at Providence
+Day or `'never'`, and its alternative `options`, each a Cost Planner add-on), and whether
+registration is per family or per camper. A school that differs in another way still needs an
+engine change, never bent data. A dev-only harness (`/__dev/summer-builder/`, never shipped)
+renders the card on an invented age school for browser checks. `/summer-schedule-builder` reads a
 school's live summer pages and brochure in Claude in Chrome, scores a go / no-go and hands off
 to `/plan`. See
 [`.claude/skills/summer-schedule-builder/SKILL.md`](.claude/skills/summer-schedule-builder/SKILL.md).

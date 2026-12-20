@@ -541,8 +541,54 @@ school's data sets it in this plan, so there is still nothing to splice.
   - **Chip length settled: no `PlannerAddon.chip`.** Chips print the add-on's full label
     ("Lunch Care (bring your own)") and wrap cleanly at 360 px; no new data field.
   - The as-of line reuses `.as-note text-muted`, so it needs no new CSS.
-- **Waiting for the user's OK on the design before step 3.**
+- **Design approved by the user 2026-12-20** ("everything looks great"). They asked whether
+  the top chip should read "14+"; answered no: the chips run to the oldest age any camp takes
+  (Cannon's catalog reaches 17, Latin's 18), and a "+" chip would list camps that stop below
+  the camper's age. The fixture gained a 13–17 camp so its chips reach 17, like Cannon.
 - Noticed, not changed: `compat.json` → `pages` lists the *archived* pre-schedulebuilder
   mock under the title "Summer Schedule Builder Card", and not the live capture
   `Summer Schedule Builder Card.dc.html` (a #606 slip). Out of this plan's scope; raised
   with the user.
+
+### Build 2026-12-20 (Phase 1, steps 3–14)
+
+Built as planned, commit `e62ea3db` plus docs. Deviations and additions, each small:
+
+- **`basis` was already a `SKIP_KEYS` entry** (After School's billing period). A second entry
+  would have silently replaced the first in the `Map`, so the existing reason was extended
+  instead. `ageAsOf`, `included` and `registrationPer` are new entries; `id`, `ageMin`,
+  `ageMax` and `price` were already skipped or are numbers.
+- **`scripts/fixtures/summer_schedule_fixture.d.mts`** (new, not in *Files touched*): the
+  harness imports the `.mjs` fixture, and `tsc -b` needs its two program exports typed.
+- **The harness has a `&demo=1` switch** (not in the plan): after mount it clicks the card into
+  the approved design's state (an age clash at 7, Lunch Service and Lunch Care chosen, a camp
+  with lunch in its price), because `design:capture` cannot click and an empty capture would
+  not show what the design shows. It lives only in the dev-only harness; the card is unchanged.
+- **`audit:summerbuilder`'s default mode needed `lunch` in its engine context**, or it would
+  crash on the new engine. That one line is the only change to the default mode.
+- **The fixture camp names were checked against the app** before use; "Art Explorers", "Little
+  Chefs" and "Kindergarten Readiness" already appear in `src/`, so the fixture uses
+  "Paintbrush Explorers", "Mini Chefs Kitchen" and "Ready for Kindergarten". The `dist/` grep
+  for the fixture names finds nothing. "lunchservice" does appear in `dist/`: it is Cannon's
+  existing Cost Planner add-on, not the fixture.
+- **`ageAsOf` renders through `longDate()` on a local-noon `Date`**, so no time zone moves the
+  day.
+- **Design re-capture:** the dev-harness capture styled correctly, so the fallback was not
+  needed. The designed page was replaced by it (`e62ea3db`, 21,100 bytes, verified). The
+  printed plan is not in the capture (it exists only on paper); `audit:summerbuilder --fixture`
+  checks it. Providence Day's card re-captured at `e62ea3db` matched its file but for the
+  commit line, so it was not republished. `As Built - Index.md` in the project gained the row.
+  `design_capture.mjs` opens a visible Chrome window unless given `--headless`; two headed PD
+  captures were closed mid-load, and the recorded command now passes `--headless`.
+- **Skills:** the shape table, field table, step 3 and step 7 of
+  `/summer-schedule-builder`, its `SKILLS.md` entry and the Skills Guide (source and artifact,
+  version `1797772209-520c`) updated together.
+
+**Verification (Phase 1):** `test:summerbuilder` 32/32, including the Providence Day baseline
+(12 plans byte-identical; the same comparison flags 5 of 12 with lunch at $81) and the check's
+negative tests; `check:summerbuilder` (Providence Day 194 rows; fixture 10 rows); `tsc -b`;
+`npm run build` exit 0 with every chained check, `check:live` unmoved ("all 9 prose locales
+resolve"); `audit:summerbuilder` en, ar 62/62 on preview; `audit:summerbuilder --fixture` en,
+ar 36/36 on the dev server; `audit:mobile` (widened itself to the full sweep: component change)
+no overflow; `audit:cardlink --headless --only providence-day` 86/86; the plain-language check
+on `en.json` clean.
