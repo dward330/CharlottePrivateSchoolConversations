@@ -590,3 +590,73 @@ Two layers, as in plan `schedulebuilder`'s Phase 2 and the skill's Phase 2 notes
   subheads; raise it with the user at the English review.
 - **"Registration fee" or "Membership fee" on the neutral print line?** **Default:** settle it
   in the design step (Phase 1 step 2), with the user's OK.
+
+## Implementation notes
+
+Phase 1 built 2026-12-20 on `feat/cannon-schedule-builder`.
+
+- **Step 2 designed and approved.** `project/Summer Schedule Builder Card - Cannon.dc.html`
+  (27,475 bytes, artifact version `1797776395-c584`) and its `compat.json` → `pages` entry,
+  both `design:verify` ✓, drawn by hand on Cannon's real 2026 rows (age 7; S2 Nature Crafters
+  + Eureka!; S3 Veterinary Science age clash + Intro to Robotics; Little Learners and Literacy
+  Camp shown at every age), with a `.ds-print-frame` print sheet and the Cost Planner fee row.
+  **The user approved it and chose "Registration fee (once per season)"** over "Membership
+  fee", because the chrome key is shared by any school whose basis is unstated and the
+  on-screen line already says "Registration fee (once)". Step 13 replaced the page with a
+  capture of the built card at `24ec93e5` (39,547 bytes, version `1797777483-9fb8`), verified.
+- **The brochure disagrees with itself on 32 rows, not 12.** Writing the descs needed the
+  description pages' text, which the record does not hold, so pp. 15–74 were OCR'd again
+  (Vision, the plan's settings) and every box's ages and cost were compared by script with
+  every workbook row and week. Twenty more rows disagree: 17 on price (page $245, workbook
+  $225, mostly Little Scholars camps) and 3 on ages (Science Exploration S2/S3, Cannon
+  Basketball Hoops Academy S4). Alphabet Art was confirmed on crops of both page images. **The
+  user chose "workbook wins" for all 32** (2026-12-20). No figure changed; the record's
+  table notes, prose, TO VERIFY and a new `### Re-verification 2026-12-20` Method entry say
+  so, and the Catalog's one dev-only `verify` flag lists all 32 with both values.
+- **Descs** were drafted from that OCR text by three parallel agents (one per category group),
+  then read by hand: three rewritten (two awkward phrasings; Super Girl & Spider Boy, whose
+  page repeats Improv Comedy's text word for word, now says only what the title shows, and the
+  second `verify` flag records why). No desc states a price, age, week, hours or count, so no
+  desc can disagree with its row.
+- **A full scripted cross-check**, not a 10-row spot check: every workbook price row on a
+  fresh OCR of pp. 5–11 was matched to a generated catalog offering (week, age label, price,
+  block). 261 of 263 match; the other 2 are the record's two hand-corrected OCR misreads
+  ("2-12", "Rising Ist").
+- **The S1–S7 → Weeks 1–7 map is in the Catalog `intro`**, not its `subhead`, so the subhead
+  stays short; the builder's subhead says "Sessions 1 to 7 are the school’s Weeks 1 to 7".
+- **Not in the plan: `scripts/check_chrome_keys.mjs`.** Cannon is the first real school with
+  `scheduleBuilder.basis: 'age'`, and the checker read every `basis` leaf as After School's
+  billing-period vocabulary, so `'age'` failed as a missing `afterSchool.basisAge` key. The
+  path `scheduleBuilder.basis` is now skipped there, with a comment; it is a render enum.
+- **`audit:summerbuilder`'s month-view check** asserted "at least 2" hatched days, a
+  Providence Day number. It now computes the no-camp weekdays inside session weeks in months
+  that hold a camp day (PD 2, Cannon 1). Picking by rule moved PD's audit plan to S1 Charger
+  Chill Day Camp, an S2 clash, an S3 gap and an empty S9; it passes 64/64 as before.
+- **`npm run build` stops at `check:live` until Phase 2** (111 stale entries per locale: the 76
+  sample rows' strings, the old catalog prose and flags, the Cost Planner fee label and the old
+  Compare qual), as plan `schedulebuilder`'s build did. Every gate after it was run on its own
+  and passes. `check:metrics` exits 1 only on a Charlotte Christian sports record this branch
+  does not touch.
+
+### Verification (Phase 1)
+
+- `npm run check:metrics`: no new unmatched subtopic (the one finding predates the branch).
+- `npm run test:summerbuilder`: 36/36, including `ages i` (Providence Day byte-identical) and
+  the two new `registrationPer` cases.
+- `npm run check:summerbuilder`: 2 schools, 413 rows (Providence Day 194, Cannon 219), clean.
+- `npm run check:consistency`: R1–R7 and R9–R16 clean.
+- `check:matrices`, `check:newcontent`, `check:schema`, `check:chrome`, `check:runtime`,
+  `check:moneytext`, `check:dates`, `check:spans`, `check:news`, `check:photos`,
+  `check:cardlink`: pass. `npx tsc -b`: clean. Plain-language check on `cannon.ts`: clean.
+- `npm run audit:summerbuilder -- --school cannon --lang en,ar`: 64/64 (totals equal the
+  engine's, conflict and gap tags, the sheet's "Registration fee (once per season)", one
+  Letter page in light and dark). `npm run audit:summerbuilder` (Providence Day): 64/64.
+- `npm run audit:cardlink -- --headless --only cannon`: 81/81 links.
+- `npm run audit:mobile` (full sweep, widened by the component change, 281 s): no broken card and
+  no page overflow at 320/360/390 px, Cannon's 219-row Catalog open; its table scrolls inside
+  its own box, as every school's Catalog does.
+- By hand in headless Chrome: age chips Any and 4–17; the "does not say which date" line;
+  College Essay Bootcamp (Rising 12th) listed at age 7 in S1 while Engineering Design (9-12)
+  is hidden; all 34 S2 rows "4 days" at $180/$196/$392; Lunch Service replaces Lunch Care;
+  the Catalog headed "Ages" with S-codes and `$` prices; the Cost Planner's "Membership fee
+  (non-refundable)".
