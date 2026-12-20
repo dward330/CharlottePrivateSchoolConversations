@@ -176,7 +176,7 @@ Consolidated, cheap-to-read markdown distilled from the raw PDFs in `source-mate
 - [Cannon School](summer-programs/cannon.md) — 1 docs
 - [Carmel Christian School](summer-programs/carmel-christian.md) — 1 docs
 - [Charlotte Catholic High School](summer-programs/charlotte-catholic.md) — 1 docs
-- [Charlotte Christian School](summer-programs/charlotte-christian.md) — 1 docs
+- [Charlotte Christian School](summer-programs/charlotte-christian.md) — 2 docs
 - [Charlotte Country Day School](summer-programs/charlotte-country-day.md) — 1 docs
 - [Charlotte Latin School](summer-programs/charlotte-latin.md) — 1 docs
 - [Charlotte Preparatory School](summer-programs/charlotte-prep.md) — 2 docs
@@ -204,4 +204,4 @@ Consolidated, cheap-to-read markdown distilled from the raw PDFs in `source-mate
 
 
 ## Data layer
-- `src/data/schools.json` — 620 documents across 15 topics and 13 schools.
+- `src/data/schools.json` — 621 documents across 15 topics and 13 schools.
