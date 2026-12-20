@@ -351,3 +351,42 @@ column 1 and the action in column 2.
   900px, so it scrolls sideways on a phone too. **Default:** no, this plan covers the picker
   only. It would be a small follow-up plan reusing these rules.
 - **Layout A or B?** **Default:** A (facts line), unless the user picks B at the design stop.
+
+## Implementation notes
+
+**Design (step 2).** The Phone View page was drawn with both layouts at 390px and 320px from real
+rows, verified, and the user chose **A · Facts line** (2026-12-20). Drawing it found one gap in
+*Starting CSS*: a long category tag (`Academic Enrichment; Games & Hobbies; STEM`) is
+`white-space: nowrap`, so at 320px it ran 24–34px past the camp cell and the picker scrolled
+sideways again. The shipped block adds `.su-sb .su-catalog .su-cat-tag { white-space: normal;
+overflow-wrap: anywhere; }`, the rule the By week blocks already use. The CSS is otherwise
+*Starting CSS* as written.
+
+**Deviations.**
+- The non-Latin tracking list got the full selector
+  `.su-sb .su-catalog .su-sb-grades[data-label]::before` rather than the short one, so it
+  out-ranks the phone rule by specificity instead of relying on source order.
+- The audit's phone checks open their **own** 390px touch context rather than running inside
+  the badge tap test's, because that context opens only when a session has a `+N` badge, and a
+  school without one would have skipped the phone checks silently. They also assert the page
+  itself is no wider than the screen.
+- The design captures drop the table's `role` attributes (the capture keeps only attributes the
+  CSS selects on); the app ships them. Recorded in `design-sync.md`.
+- Step 6 also refreshed the project's own `As Built - Index.md`, which mirrors the Index.
+
+**Your request mid-build (2026-12-20):** update the `/summer-schedule-builder` skill if the
+feature affects it. It did: step 7 now says `audit:summerbuilder` checks the phone view and that
+a failure there is a CSS fix, never a shortened name. `SKILLS.md` (updated line) and the Skills
+Guide artifact (job line) were updated in the same PR.
+
+**Verification (Phase 1).** `npx tsc -b` clean; `test:summerbuilder` 41/41; `npm run build`
+green; `audit:summerbuilder` passes for Providence Day and Cannon in en, es, hi, ar and for the
+fixture (`--fixture`, en and ar, picked state at 320px); `audit:mobile` (full sweep, CSS change)
+no broken card and no page overflow, the builder picker gone from the SIDEWAYS SCROLL list;
+`audit:rtlpunct` (full sweep) clean in fa and ar. Negative test: with `min-width: 620px`
+restored inside the media block, the 390px and 320px audit failed by name
+(`the picker has no sideways scroll (620/315)`, `(620/248)`) and nothing else failed. Browser
+look: 320 / 390 / 719 / 721px in light and dark, en, hi and ar; focus moves Add → Remove → Add
+in the same block at 320 and 390px; the added block is tinted whole; the badge tap test passes
+at 390px.
+
