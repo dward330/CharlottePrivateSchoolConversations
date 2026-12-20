@@ -87,6 +87,10 @@ const CLAIMS = [
   // sentinel is worded, and it has its own key.
   { leaf: 'gradeFilters', prefix: null, exempt: null },
   { leaf: 'basis', prefix: 'afterSchool.basis', map: (v) => v[0].toUpperCase() + v.slice(1) },
+  // The Summer Schedule Builder's word for grade -1 ('TK' / 'JK'): the card renders
+  // summerPrograms.builder.grade<TK|JK> on the chip (and gradeLong<TK|JK> beside it;
+  // plan charlottechristianschedulebuilder).
+  { leaf: 'preKLabel', prefix: 'summerPrograms.builder.grade' },
 ]
 
 /**

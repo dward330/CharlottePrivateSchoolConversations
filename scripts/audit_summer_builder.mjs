@@ -37,6 +37,19 @@
 //     cell prints the locale's column name before its value; at 1280px the first
 //     picker row is still a table row.
 //
+// A school with NO full-day camp (Charlotte Christian; plan
+// charlottechristianschedulebuilder) gets its "full day" from a morning and an
+// afternoon camp in one session instead, picked by the same rule. The run then
+// also asserts each rule the school's data turns on:
+//   - 'bridgeCare' lunch: that week shows the bridge-care chip and note, and no
+//     lunch button;
+//   - no `completeCare`: Before + After Care in that week cost both rates added,
+//     and no Complete Care note appears;
+//   - `registrationRise`: its line sits under the registration fee in the summary
+//     and on the printed plan;
+//   - `preKLabel: 'JK'`: the grade -1 chip reads the locale's JK label.
+// Providence Day and Cannon have full-day camps, so their runs are unchanged.
+//
 // `--fixture` (plan buildershape) drives the DEV-ONLY harness instead, on the
 // invented age school with two lunch options, so it needs `npm run dev`
 // (default base http://localhost:5173):
@@ -87,12 +100,19 @@ const ctx = prog ? { camps: builderCamps(prog.catalog, BASIS), season: sb.season
 // No camper grade or age is set, so the plan holds only the conflicts built into it.
 const NO_CAMPER = BASIS === 'age' ? { grade: null, age: null } : { grade: null }
 let FULL, AM1, AM2, HALF, S_FULL, S_CLASH, S_GAP, S_EMPTY
+// The full day's picks: one full-day camp, or (no full-day camp at all) a morning + an afternoon camp.
+let FULL_PICKS = []
+let HALVES = false
 if (ctx) {
   const h = sb.hours
   // Single-session rows only: a multi-week run would bill and block other weeks.
   const at = (s, start, end) => ctx.camps.filter((c) => !c.run && c.offerings.some((o) => o.session === s && o.start === start && o.end === end))
   const ns = sb.season.sessions.map((x) => x.n)
   S_FULL = ns.find((s) => at(s, h.campStart, h.campEnd).length)
+  if (S_FULL == null) {
+    HALVES = true
+    S_FULL = ns.find((s) => at(s, h.campStart, h.lunchStart).length && at(s, h.lunchEnd, h.campEnd).length)
+  }
   S_CLASH = ns.find((s) => s > S_FULL && at(s, h.campStart, h.lunchStart).length >= 2)
   S_GAP = ns.find((s) => s > S_CLASH && at(s, h.campStart, h.lunchStart).length)
   S_EMPTY = [...ns].reverse().find((s) => ![S_FULL, S_CLASH, S_GAP].includes(s))
@@ -100,15 +120,26 @@ if (ctx) {
     console.error(`✗ ${SCHOOL}: no sessions fit the audit's plan (full ${S_FULL}, clash ${S_CLASH}, gap ${S_GAP}, empty ${S_EMPTY})`)
     process.exit(2)
   }
-  FULL = at(S_FULL, h.campStart, h.campEnd)[0].id
+  if (HALVES) {
+    FULL = at(S_FULL, h.campStart, h.lunchStart)[0].id
+    FULL_PICKS = [{ id: FULL, start: h.campStart }, { id: at(S_FULL, h.lunchEnd, h.campEnd)[0].id, start: h.lunchEnd }]
+  } else {
+    FULL = at(S_FULL, h.campStart, h.campEnd)[0].id
+    FULL_PICKS = [{ id: FULL, start: h.campStart }]
+  }
   ;[AM1, AM2] = at(S_CLASH, h.campStart, h.lunchStart).map((c) => c.id)
   HALF = at(S_GAP, h.campStart, h.lunchStart)[0].id
 }
 const name = (id) => ctx.camps.find((c) => c.id === id).name
 const ST = sb?.hours.campStart
-const planBad = ctx && { ...NO_CAMPER, picks: { [S_FULL]: [{ id: FULL, start: ST }], [S_CLASH]: [{ id: AM1, start: ST }, { id: AM2, start: ST }], [S_GAP]: [{ id: HALF, start: ST }] }, care: { [S_GAP]: { after: true } } }
-const planOk = ctx && { ...NO_CAMPER, picks: { [S_FULL]: [{ id: FULL, start: ST }], [S_CLASH]: [{ id: AM1, start: ST }], [S_GAP]: [{ id: HALF, start: ST }] }, care: { [S_GAP]: { after: false } } }
+const planBad = ctx && { ...NO_CAMPER, picks: { [S_FULL]: FULL_PICKS, [S_CLASH]: [{ id: AM1, start: ST }, { id: AM2, start: ST }], [S_GAP]: [{ id: HALF, start: ST }] }, care: { [S_GAP]: { after: true } } }
+const planOk = ctx && { ...NO_CAMPER, picks: { [S_FULL]: FULL_PICKS, [S_CLASH]: [{ id: AM1, start: ST }], [S_GAP]: [{ id: HALF, start: ST }] }, care: { [S_GAP]: { after: false } } }
 const want = ctx && { bad: summary(planBad, ctx), ok: summary(planOk, ctx) }
+// The fixed plan with Before and After Care both on in the full-day week.
+const planBoth = ctx && { ...planOk, care: { ...planOk.care, [S_FULL]: { before: true, after: true } } }
+const wantBoth = ctx && summary(planBoth, ctx)
+/** A chrome template's longest literal stretch, to find its rendered text whatever the values. */
+const lit = (tpl) => tpl.split(/\{\{[^}]+\}\}/).map((x) => x.trim()).sort((a, b) => b.length - a.length)[0]
 // Weekdays of a session's Monday–Friday week with no camp: the month view's hatched days.
 // The view draws only months that hold a camp day, so an off day in another month (PD's
 // Monday, May 31) is outside it. Providence Day 2027: 2 (June 18, July 5); Cannon 2026: 1 (June 19).
@@ -307,7 +338,7 @@ if (FIXTURE) {
 
 
 console.log(`audit:summerbuilder — ${SCHOOL} (${BASIS}), ${BASE}, ${LANGS.join(', ')}; engine: bad plan $${want.bad.total} with ${want.bad.conflicts} conflicts, fixed $${want.ok.total} with ${want.ok.conflicts}`)
-console.log(`  plan: S${S_FULL} ${name(FULL)} (full day); S${S_CLASH} ${name(AM1)} + ${name(AM2)} (clash); S${S_GAP} ${name(HALF)} + After Care (gap); S${S_EMPTY} empty`)
+console.log(`  plan: S${S_FULL} ${FULL_PICKS.map((p) => name(p.id)).join(' + ')} (full day${HALVES ? ', a morning + an afternoon camp' : ''}); S${S_CLASH} ${name(AM1)} + ${name(AM2)} (clash); S${S_GAP} ${name(HALF)} + After Care (gap); S${S_EMPTY} empty`)
 
 for (const lang of LANGS) {
   const c = cat(lang)
@@ -388,6 +419,12 @@ for (const lang of LANGS) {
     await phone.close()
   }
 
+  /* the school's word for grade -1 */
+  if (BASIS === 'grade' && sb.preKLabel === 'JK') {
+    const jk = (await page.locator(fk('g-1')).textContent())?.trim()
+    check(lang, jk === B(c, 'gradeJK'), `the grade -1 chip reads "${jk}" (want "${B(c, 'gradeJK')}")`)
+  }
+
   /* grade or age chip keeps focus */
   const chip = BASIS === 'age' ? 'a7' : 'g3'
   await press(page, chip)
@@ -401,6 +438,15 @@ for (const lang of LANGS) {
   const rowTag = await page.locator(`${CARD} tr:has([data-fk="p${FULL}r"]) .su-cat-tag`).first().textContent()
   const blockTag = await page.locator(`${CARD} .su-sb-block:has([data-fk="x${S_FULL}-${FULL}"]) .su-cat-tag`).textContent().catch(() => null)
   check(lang, blockTag !== null && blockTag === rowTag, `the By week block carries the row's category tag ("${blockTag}")`)
+  for (const p of FULL_PICKS.slice(1)) await press(page, `p${p.id}-${p.start}`)
+  if (sb.lunch.included === 'bridgeCare') {
+    const wk = page.locator(`${CARD} .su-sb-week:has([data-fk="x${S_FULL}-${FULL}"])`)
+    const chips = await wk.locator('.su-sb-chip.is-info').allTextContents()
+    check(lang, chips.includes(B(c, 'bridgeCare')), `the morning + afternoon week shows the bridge-care chip ("${B(c, 'bridgeCare')}"; got ${JSON.stringify(chips)})`)
+    check(lang, (await wk.locator(`[data-fk^="care${S_FULL}lunch"]`).count()) === 0, 'and no lunch button (the school sells no lunch)')
+    const note = lit(B(c, 'note_bridgeCare'))
+    check(lang, (await wk.locator('.su-sb-msg').allTextContents()).some((t) => t.includes(note)), `and the bridge-care note ("${note}")`)
+  }
   await press(page, `s${S_CLASH}`)
   await press(page, `p${AM1}-${ST}`)
   await press(page, `p${AM2}-${ST}`)
@@ -447,6 +493,23 @@ for (const lang of LANGS) {
   check(lang, !(await page.locator(fk('print')).isDisabled()), 'print is enabled once the plan is clean')
   await page.screenshot({ path: join(SHOTS, `${lang}-clean.png`), fullPage: false })
 
+  /* both care blocks in the full-day week: the combined rate, or each rate added */
+  await press(page, `care${S_FULL}before`)
+  await press(page, `care${S_FULL}after`)
+  const totalBoth = await page.locator(`${CARD} .as-estimate-val`).innerText()
+  check(lang, digitsOf(totalBoth) === wantBoth.total, `with both care blocks on, the total ${totalBoth.trim()} equals the engine's $${wantBoth.total}`)
+  const ccNote = lit(B(c, 'note_completeCare'))
+  const ccShown = (await page.locator(`${CARD} .su-sb-msg`).allTextContents()).some((t) => t.includes(ccNote))
+  check(lang, ccShown === (sb.rates.completeCare != null), sb.rates.completeCare != null ? 'the Complete Care note shows' : 'no Complete Care note (the school publishes no combined rate)')
+  await press(page, `care${S_FULL}before`)
+  await press(page, `care${S_FULL}after`)
+
+  /* a registration fee that rises after a date */
+  if (sb.registrationRise) {
+    const cond = await page.locator(`${CARD} .su-sb-est-cond`).allTextContents()
+    check(lang, cond.length === 1 && cond[0].includes(lit(B(c, 'registrationRise'))), `the summary prints the rise under the registration fee (${JSON.stringify(cond)})`)
+  }
+
   /* month view renders and goes back */
   await press(page, 'vmonth')
   check(lang, await page.locator(`${CARD} table.su-sb-cal`).count() >= 2, 'the month view draws a table per month (June, July)')
@@ -472,6 +535,14 @@ for (const lang of LANGS) {
   check(lang, vis.othersHidden, 'under print media every other body child is display: none')
   const sheetText = await page.locator('#su-sb-print').textContent()
   check(lang, sheetText.includes(B(c, REG_KEY)), `the sheet's registration line is ${REG_KEY} ("${B(c, REG_KEY)}")`)
+  if (sb.registrationRise) {
+    const cond = await page.locator('#su-sb-print .su-sbp-cond').allTextContents()
+    check(lang, cond.length === 1 && cond[0].includes(lit(B(c, 'registrationRise'))), `the sheet prints the rise under the registration line (${JSON.stringify(cond)})`)
+  }
+  if (sb.lunch.included === 'bridgeCare') {
+    const line = lit(B(c, 'sheetBridgeCare'))
+    check(lang, sheetText.includes(line), `the sheet's care column carries the bridge-care line ("${line}")`)
+  }
   const pdf = await page.pdf({ format: 'Letter', preferCSSPageSize: true })
   writeFileSync(join(SHOTS, `${lang}-plan.pdf`), pdf)
   const pages = (pdf.toString('latin1').match(/\/Type\s*\/Page[^s]/g) ?? []).length
@@ -497,7 +568,7 @@ for (const lang of LANGS) {
   await dark.addInitScript(() => localStorage.setItem('cs-theme', 'dark'))
   const dp = await openCard(dark, lang)
   await press(dp, `s${S_FULL}`)
-  await press(dp, `p${FULL}-${ST}`)
+  for (const p of FULL_PICKS) await press(dp, `p${p.id}-${p.start}`)
   await dp.locator(fk('print')).click()
   await dp.waitForTimeout(300)
   await dp.emulateMedia({ media: 'print' })

@@ -34,6 +34,7 @@ import {
   localizeMoneyText,
   longDate,
   money,
+  monthDayLabel,
   monthLabel,
   sessionDates,
   stripBidiMarks,
@@ -145,13 +146,16 @@ const GRADES: (number | null)[] = [null, -1, 0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 1
 
 const B = 'summerPrograms.builder.'
 
-function gradeName(t: TFunction, g: number | null): string {
+/** What the school calls grade -1: TK (default) or JK (plan charlottechristianschedulebuilder). */
+type PreK = 'TK' | 'JK'
+
+function gradeName(t: TFunction, g: number | null, preK: PreK = 'TK'): string {
   if (g === null) return t(`${B}gradeAny`)
-  return g === -1 ? t(`${B}gradeTK`) : g === 0 ? t(`${B}gradeK`) : String(g)
+  return g === -1 ? t(`${B}grade${preK}`) : g === 0 ? t(`${B}gradeK`) : String(g)
 }
 
-function gradeLong(t: TFunction, g: number): string {
-  return g === -1 ? t(`${B}gradeLongTK`) : g === 0 ? t(`${B}gradeLongK`) : t(`${B}gradeLongN`, { n: g })
+function gradeLong(t: TFunction, g: number, preK: PreK = 'TK'): string {
+  return g === -1 ? t(`${B}gradeLong${preK}`) : g === 0 ? t(`${B}gradeLongK`) : t(`${B}gradeLongN`, { n: g })
 }
 
 /** 'YYYY-MM-DD' → that day at local noon, so longDate() shows it in every timezone. */
@@ -268,6 +272,9 @@ export function ScheduleBuilderBody({
   }, [st.printing])
 
   const setPlan = (plan: Plan, focus: string[]) => dispatch({ type: 'plan', plan, focus })
+  // A registration fee that rises after a date: printed under the base fee the totals count.
+  const rise = sb.registrationRise
+  const riseText = rise ? t(`${B}registrationRise`, { amount: money(rise.amount), date: monthDayLabel(rise.afterDate) }) : undefined
   const canPrint = sum.nCamps > 0 && sum.conflicts === 0
   const print = () => {
     if (canPrint) dispatch({ type: 'print' })
@@ -282,7 +289,7 @@ export function ScheduleBuilderBody({
         return t(`${B}conflict_overlap`, { a: short(issue.a), b: short(issue.b), hours: hourRange(issue.from, issue.to) })
       case 'grade': {
         const c = ctx.camps.find((x) => x.id === issue.id)
-        return t(`${B}conflict_grade`, { camp: short(issue.id), grades: c?.gradeLabel ?? '', grade: gradeLong(t, issue.grade) })
+        return t(`${B}conflict_grade`, { camp: short(issue.id), grades: c?.gradeLabel ?? '', grade: gradeLong(t, issue.grade, sb.preKLabel) })
       }
       case 'age':
         // From the clash's own numbers, never the printed label: a school may print
@@ -300,12 +307,14 @@ export function ScheduleBuilderBody({
         return t(`${B}note_beforeOverlap`, { start: hourLabel(issue.first), range: hourRange(h.careOpen, issue.first), price: money(r.beforeCare) })
       case 'afterOverlap':
         return t(`${B}note_afterOverlap`, { end: hourLabel(issue.last), range: hourRange(issue.last, h.careClose), price: money(r.afterCare) })
-      case 'completeCare':
-        return t(`${B}note_completeCare`, { price: money(r.completeCare), saving: money(issue.saving) })
+      case 'completeCare': // only emitted when the school publishes completeCare
+        return t(`${B}note_completeCare`, { price: money(r.completeCare ?? 0), saving: money(issue.saving) })
       case 'lunchAlreadyIncluded':
         return t(`${B}note_lunchAlreadyIncluded`, { price: money(issue.price) })
       case 'twoHalfDays':
         return t(`${B}note_twoHalfDays`, { hours: hourRange(h.lunchStart, h.lunchEnd) })
+      case 'bridgeCare':
+        return t(`${B}note_bridgeCare`, { hours: hourRange(h.lunchStart, h.lunchEnd) })
       case 'shortWeek':
         return t(`${B}note_shortWeek`, { count: issue.days, days: listJoin(i18n.language, issue.offDates.map(dayDateLabel)) })
       case 'audition':
@@ -365,7 +374,7 @@ export function ScheduleBuilderBody({
                   data-fk={fk}
                   onClick={() => dispatch({ type: 'grade', grade: g, fk })}
                 >
-                  {gradeName(t, g)}
+                  {gradeName(t, g, sb.preKLabel)}
                 </button>
               )
             })}
@@ -458,7 +467,7 @@ export function ScheduleBuilderBody({
         </div>
 
         <div className="as-cost-side">
-          <EstimatePanel sum={sum} t={t} nSessions={nSessions} sessionLink={sessionLink} canPrint={canPrint} onPrint={print} />
+          <EstimatePanel sum={sum} t={t} nSessions={nSessions} sessionLink={sessionLink} canPrint={canPrint} onPrint={print} riseText={riseText} />
 
           {sb.aside && (
             <div className="as-aside">
@@ -486,7 +495,7 @@ export function ScheduleBuilderBody({
       <SourceRow sources={sb.sources} className="as-src" />
 
       {st.printing && (
-        <PrintSheet sum={sum} st={st} sb={sb} t={t} sesDates={sesDates} issueText={issueText} schoolName={schoolName ?? ''} slug={slug ?? ''} nSessions={nSessions} lunchWords={lunchWords} />
+        <PrintSheet sum={sum} st={st} sb={sb} t={t} sesDates={sesDates} issueText={issueText} schoolName={schoolName ?? ''} slug={slug ?? ''} nSessions={nSessions} lunchWords={lunchWords} riseText={riseText} />
       )}
     </div>
   )
@@ -641,7 +650,7 @@ function SessionPicker({
             : t(`${B}countLineAge`, { count: rows.length, n: w, dates: sesDates(w), age })
           : st.plan.grade === null
             ? t(`${B}countLine`, { count: rows.length, n: w, dates: sesDates(w) })
-            : t(`${B}countLineGrade`, { count: rows.length, n: w, dates: sesDates(w), grade: gradeName(t, st.plan.grade) })}
+            : t(`${B}countLineGrade`, { count: rows.length, n: w, dates: sesDates(w), grade: gradeName(t, st.plan.grade, sb.preKLabel) })}
         {hiddenByCamper > 0 && <> · {t(byAge ? `${B}countHiddenAge` : `${B}countHidden`, { count: hiddenByCamper })}</>}
       </div>
       {rows.length > 0 && anyAlso && (
@@ -922,6 +931,8 @@ function WeekView({
                       {chip('after', t(`${B}afterCare`))}
                       {k.lunchIncluded ? (
                         <span className="su-sb-chip is-info">{t(`${B}lunchIncluded`)}</span>
+                      ) : k.bridgeCare ? (
+                        <span className="su-sb-chip is-info">{t(`${B}bridgeCare`)}</span>
                       ) : (
                         sb.lunch.options.map((o) => {
                           const on = k.care.lunch === o.id
@@ -1077,6 +1088,7 @@ function EstimatePanel({
   sessionLink,
   canPrint,
   onPrint,
+  riseText,
 }: {
   sum: Summary
   t: TFunction
@@ -1084,6 +1096,7 @@ function EstimatePanel({
   sessionLink: (n: number) => string
   canPrint: boolean
   onPrint: () => void
+  riseText?: string
 }) {
   const why = !sum.nCamps
     ? t(`${B}printWhyEmpty`)
@@ -1110,9 +1123,12 @@ function EstimatePanel({
       <p id="su-sb-print-why" className={`su-sb-print-why${sum.conflicts ? ' is-bad' : ''}`}>{why}</p>
     </div>
   )
-  const line = (label: string, val: string) => (
+  const line = (label: string, val: string, cond?: string) => (
     <div key={label}>
-      <span className="text-muted">{label}</span>
+      <span className="text-muted">
+        {label}
+        {cond && <span className="su-sb-est-cond">{cond}</span>}
+      </span>
       <strong>{val}</strong>
     </div>
   )
@@ -1150,7 +1166,7 @@ function EstimatePanel({
             {line(t(`${B}tuition`), money(sum.tuition))}
             {sum.care > 0 && line(t(`${B}care`), money(sum.care))}
             {sum.lunch > 0 && line(t(`${B}lunchLine`), money(sum.lunch))}
-            {line(t(`${B}registrationOnce`), money(sum.registration))}
+            {line(t(`${B}registrationOnce`), money(sum.registration), riseText)}
             {line(t(`${B}perCampDay`), money(Math.round(sum.perDay)))}
           </div>
           <div className="as-estimate-lines su-sb-est-weeks">
@@ -1180,6 +1196,7 @@ function PrintSheet({
   slug,
   nSessions,
   lunchWords,
+  riseText,
 }: {
   sum: Summary
   st: State
@@ -1191,6 +1208,7 @@ function PrintSheet({
   slug: string
   nSessions: number
   lunchWords: LunchWords
+  riseText?: string
 }) {
   const { i18n } = useTranslation()
   const h = sb.hours
@@ -1202,14 +1220,17 @@ function PrintSheet({
         : t(`${B}sheetCamperAge`, { age: st.plan.age })
       : st.plan.grade === null
         ? t(`${B}sheetCamperAny`)
-        : t(`${B}sheetCamper`, { grade: gradeLong(t, st.plan.grade) }),
+        : t(`${B}sheetCamper`, { grade: gradeLong(t, st.plan.grade, sb.preKLabel) }),
     t(`${B}campsCount`, { count: sum.nCamps }),
     t(`${B}weeksOf`, { count: sum.nWeeks, total: nSessions }),
     t(`${B}campDays`, { count: sum.days }),
   ].join(' · ')
-  const sumLine = (label: string, val: string, cls?: string) => (
+  const sumLine = (label: string, val: string, cls?: string, cond?: string) => (
     <tr key={label} className={cls}>
-      <th scope="row">{label}</th>
+      <th scope="row">
+        {label}
+        {cond && <span className="su-sbp-cond">{cond}</span>}
+      </th>
       <td className="su-sbp-num">{val}</td>
     </tr>
   )
@@ -1239,18 +1260,23 @@ function PrintSheet({
           {sum.weeks.filter((k) => k.has).map((k) => {
             const ses = sb.season.sessions.find((s) => s.n === k.session)!
             const extras: string[] = []
-            if (k.care.before && k.care.after)
+            // Complete Care prints as one line only where the school publishes a combined
+            // rate; otherwise each block prints with its own price (plan charlottechristianschedulebuilder).
+            if (k.care.before && k.care.after && sb.rates.completeCare != null)
               extras.push(t(`${B}sheetComplete`, { before: hourRange(h.careOpen, h.campStart), after: hourRange(h.campEnd, h.careClose), price: money(k.careCost) }))
-            else if (k.care.before) extras.push(t(`${B}sheetBefore`, { hours: hourRange(h.careOpen, h.campStart), price: money(k.careCost) }))
-            else if (k.care.after) extras.push(t(`${B}sheetAfter`, { hours: hourRange(h.campEnd, h.careClose), price: money(k.careCost) }))
+            else {
+              if (k.care.before) extras.push(t(`${B}sheetBefore`, { hours: hourRange(h.careOpen, h.campStart), price: money(sb.rates.beforeCare) }))
+              if (k.care.after) extras.push(t(`${B}sheetAfter`, { hours: hourRange(h.campEnd, h.careClose), price: money(sb.rates.afterCare) }))
+            }
             if (k.lunchIncluded) extras.push(t(`${B}sheetLunchIncluded`))
+            else if (k.bridgeCare) extras.push(t(`${B}sheetBridgeCare`, { hours: hourRange(h.lunchStart, h.lunchEnd) }))
             else if (k.lunchCost)
               extras.push(
                 lunchWords.classic
                   ? t(`${B}sheetLunch`, { hours: hourRange(h.lunchStart, h.lunchEnd), price: money(k.lunchCost) })
                   : t(`${B}sheetLunchOption`, { label: lunchWords.label(k.care.lunch), hours: hourRange(h.lunchStart, h.lunchEnd), price: money(k.lunchCost) }),
               )
-            const notes = k.notes.filter((n) => n.kind !== 'completeCare' && n.kind !== 'twoHalfDays')
+            const notes = k.notes.filter((n) => n.kind !== 'completeCare' && n.kind !== 'twoHalfDays' && n.kind !== 'bridgeCare')
             return (
               <tr key={k.session}>
                 <th scope="row">
@@ -1298,6 +1324,8 @@ function PrintSheet({
                   : `${B}sheetRegistration`,
             ),
             money(sum.registration),
+            undefined,
+            riseText,
           )}
           {sumLine(t(`${B}sheetGrand`), money(sum.total), 'is-total')}
           {sumLine(t(`${B}sheetPerDay`), money(Math.round(sum.perDay)))}

@@ -6462,6 +6462,8 @@ a.cs-college-name:focus-visible {
 .su-sb .as-estimate { border-color: var(--su-sb-line); }
 .su-sb .as-estimate.su-sb-est-bad { border-color: var(--su-sb-bad); }
 .su-sb-est-warn { display: flex; gap: 8px; align-items: baseline; margin: 8px 0 0; font-size: 12.5px; line-height: 1.45; font-weight: 600; color: var(--su-sb-bad); }
+/* A registration fee that rises after a date: its condition under the fee line (plan charlottechristianschedulebuilder). */
+.su-sb-est-cond { display: block; font-size: 12px; margin-top: 2px; }
 .su-sb-est-weeks { font-size: 12px; }
 .su-sb-est-weeks strong { font-size: 13.5px !important; }
 .su-sb .as-fee-note:first-of-type { margin-top: 0; }
@@ -6564,6 +6566,7 @@ a.cs-college-name:focus-visible {
   .su-sbp-note { font-size: 9pt; color: #4a4d50; }
   .su-sbp-note { margin: 2pt 0 0; font-style: italic; }
   .su-sbp-extra { display: block; }
+  .su-sbp-cond { display: block; font-size: 9pt; color: #4a4d50; }
   .su-sbp-num { text-align: end !important; white-space: nowrap; font-variant-numeric: tabular-nums; padding-inline-end: 0 !important; }
   .su-sbp-sum { width: 55%; margin-block: 12pt 0; margin-inline: auto 0; break-inside: avoid; }
   .su-sbp-sum .is-total th,

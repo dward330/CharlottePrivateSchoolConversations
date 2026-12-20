@@ -80,6 +80,7 @@ export const NEW_CONTENT: readonly NewContentEntry[] = [
   // Summer Programs
   { kind: 'card', school: 'providence-day', area: 'summer-programs', card: 'scheduleBuilder', addedOn: '2026-12-20' }, // plan schedulebuilder; date set at merge
   { kind: 'card', school: 'cannon', area: 'summer-programs', card: 'scheduleBuilder', addedOn: '2026-12-20' }, // plan cannonschedulebuilder; date set at merge
+  { kind: 'card', school: 'charlotte-christian', area: 'summer-programs', card: 'scheduleBuilder', addedOn: '2026-12-20' }, // plan charlottechristianschedulebuilder; date set at merge
 ]
 
 /**

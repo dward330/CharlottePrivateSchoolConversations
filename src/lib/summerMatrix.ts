@@ -106,7 +106,7 @@ export const SUMMER_CATEGORY_ALIASES: Record<string, SummerRowKey[] | null> = {
 export const SUMMER_OVERRIDES: Record<string, Partial<Record<SummerRowKey, string>>> = {
   // A category the school's filters do not carry but a named camp plainly is.
   cannon: { dayCamp: 'Classic Summer Fun', nature: 'Farm Camp' },
-  'charlotte-christian': { performingArts: 'Superstar Dance Camp' },
+  'charlotte-christian': { performingArts: 'Super Star Dance Camp' },
   'carmel-christian': {
     dayCamp: 'Carmel Castle',
     performingArts: 'Broadway Bound',

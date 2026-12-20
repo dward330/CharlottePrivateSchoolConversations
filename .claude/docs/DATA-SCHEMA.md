@@ -7,7 +7,7 @@
 Every level and category of school data this app presents, derived from the code that
 defines it. This is the answer to "what do we hold on a school, and where does it live?"
 
-**13 schools × 15 research areas**, 620 ingested research documents.
+**13 schools × 15 research areas**, 621 ingested research documents.
 
 This file is **generated**. Adding a research area, a card, or a Compare row updates it
 on the next `npm run schema`; `npm run check:schema` fails the build if it has drifted,
@@ -69,7 +69,7 @@ exists yet and **the section does not render at all** for that school.
 | College Support | `college-support` | 12 | 4 | 3 | 13 | 11 | 13 | — | 9 | 13 | 2 | 3 | 13 | — |
 | High School Placement | `high-school-placement` | — | — | — | — | — | — | 3 | — | — | — | — | — | 3 |
 | After School | `after-school` | 5 | 1 | — | 6 | 6 | 6 | 1 | 4 | 5 | 1 | 1 | 7 | 1 |
-| Summer Programs | `summer-programs` | 1 | 1 | 1 | 1 | 1 | 1 | 2 | 1 | — | 1 | 1 | 3 | 2 |
+| Summer Programs | `summer-programs` | 1 | 1 | 1 | 2 | 1 | 1 | 2 | 1 | — | 1 | 1 | 3 | 2 |
 | Financial Aid & Tuition | `financial-aid-tuition` | 2 | 1 | 1 | 1 | 2 | 2 | 4 | 2 | 2 | 1 | 1 | 3 | 4 |
 | Read Reviews | `read-reviews` | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 |
 
@@ -948,7 +948,7 @@ Root type `SummerProgram` · registry `SUMMER_CARDS` · `src/data/summerPrograms
 
 **Schools with data:** 12/13 — absent: `davidson-day`
 
-<details><summary>Types defined in <code>summerPrograms.ts</code> (19)</summary>
+<details><summary>Types defined in <code>summerPrograms.ts</code> (20)</summary>
 
 `SuSource` — `label`, `url?`
 
@@ -972,15 +972,17 @@ Root type `SummerProgram` · registry `SUMMER_CARDS` · `src/data/summerPrograms
 
 `BuilderSession` — `n`, `dates`
 
-`BuilderRates` — `beforeCare`, `afterCare`, `completeCare`, `registration`
+`BuilderRates` — `beforeCare`, `afterCare`, `completeCare?`, `registration`
 
 `BuilderLunch` — `included`, `options`
 
 `BuilderLunchOption` — `id`, `price`
 
+`BuilderRegistrationRise` — `afterDate`, `amount`
+
 `BuilderHours` — `careOpen`, `campStart`, `lunchStart`, `lunchEnd`, `campEnd`, `careClose`
 
-`ScheduleBuilder` — `headline`, `subhead?`, `season`, `basis?`, `ageAsOf?`, `rates`, `lunch`, `registrationPer?`, `hours`, `compactPrefixes?`, `aside?`, `fees`, `flags`, `sources`
+`ScheduleBuilder` — `headline`, `subhead?`, `season`, `basis?`, `ageAsOf?`, `preKLabel?`, `rates`, `lunch`, `registrationPer?`, `registrationRise?`, `hours`, `compactPrefixes?`, `aside?`, `fees`, `flags`, `sources`
 
 `SummerPhoto` — `src`, `caption`, `alt`
 
@@ -2356,7 +2358,7 @@ date of the merge commit on `main` (day 1), and disappears in the visitor's brow
 from 00:00 UTC on day 31 with no redeploy. The pre-render and the design capture
 suppress every flag, so no static page or design file carries one.
 
-Entries today: 35. `npm run check:newcontent` (in the build) fails on a bad
+Entries today: 36. `npm run check:newcontent` (in the build) fails on a bad
 date, an unknown school, an area the school does not hold, a card key that is not
 that area's, a Compare cell that does not exist, or a duplicate; it lists expired
 entries as safe to delete and suggests school, area and Compare-cell entries for
@@ -2399,6 +2401,7 @@ additions that have none (never a card entry: add those by hand).
 | area | `charlotte-catholic` | `admissions` | — | 2026-12-20 |
 | card | `providence-day` | `summer-programs` | `scheduleBuilder` | 2026-12-20 |
 | card | `cannon` | `summer-programs` | `scheduleBuilder` | 2026-12-20 |
+| card | `charlotte-christian` | `summer-programs` | `scheduleBuilder` | 2026-12-20 |
 
 ## 6. Adding to the schema
 

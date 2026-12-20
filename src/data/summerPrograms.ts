@@ -125,9 +125,12 @@ export type Camp = {
   offerings?: CampOffering[]
   /** A multi-week run: every session it covers, billed once in run[0]. */
   run?: number[]
-  /** The school lists it as girls-only ("(G)" in the name). */
+  /**
+   * The school lists it as girls-only: "(G)" in the name, or a grade label ending in
+   * " girls" ("JK-3 girls", "1-5 Girls"; plan charlottechristianschedulebuilder).
+   */
   girlsOnly?: true
-  /** The school lists it as boys-only ("(B)" in the name). */
+  /** The school lists it as boys-only: "(B)" in the name, or a grade label ending in " boys". */
   boysOnly?: true
   /** The school requires an audition (production camps). */
   audition?: true
@@ -272,15 +275,25 @@ export type BuilderSession = {
 export type BuilderRates = {
   beforeCare: number
   afterCare: number
-  completeCare: number
+  /**
+   * The combined Before + After Care rate. Absent = the school publishes no combined
+   * rate, so both blocks cost beforeCare + afterCare (plan charlottechristianschedulebuilder).
+   */
+  completeCare?: number
   registration: number
 }
 
 /** How a school sells lunch (plan buildershape). */
 export type BuilderLunch = {
-  /** 'fullDayOrHalves': included with a camp covering lunch or a morning + an afternoon camp (Providence Day). 'never': always the chosen option's price. */
-  included: 'fullDayOrHalves' | 'never'
-  /** What a parent can choose, at most one a week. Each id is a Cost Planner add-on id. */
+  /**
+   * 'fullDayOrHalves': included with a camp covering lunch or a morning + an afternoon camp (Providence Day).
+   * 'never': always the chosen option's price.
+   * 'bridgeCare': no lunch is sold; the lunch hour is free supervision for a camper with a morning and an
+   * afternoon camp in the session, with lunch packed from home. Options stay empty
+   * (Charlotte Christian; plan charlottechristianschedulebuilder).
+   */
+  included: 'fullDayOrHalves' | 'never' | 'bridgeCare'
+  /** What a parent can choose, at most one a week. Each id is a Cost Planner add-on id. Empty under 'bridgeCare'. */
   options: BuilderLunchOption[]
 }
 
@@ -288,6 +301,12 @@ export type BuilderLunch = {
 export type BuilderLunchOption = {
   id: string
   price: number
+}
+
+/** The fee after `afterDate` ('YYYY-MM-DD'), in USD; always above `rates.registration`. */
+export type BuilderRegistrationRise = {
+  afterDate: string
+  amount: number
 }
 
 /** The day's fixed hours, as 24-hour numbers. */
@@ -314,6 +333,11 @@ export type ScheduleBuilder = {
   basis?: 'grade' | 'age'
   /** The date age is counted on, 'YYYY-MM-DD', as the school publishes it. Age schools only; never invented. */
   ageAsOf?: string
+  /**
+   * What the school calls grade -1: 'TK' (default) or 'JK'. Only the label changes;
+   * the number stays -1 (plan charlottechristianschedulebuilder).
+   */
+  preKLabel?: 'TK' | 'JK'
   rates: BuilderRates
   lunch: BuilderLunch
   /**
@@ -321,6 +345,11 @@ export type ScheduleBuilder = {
    * 'unstated': the school does not say; the printed plan claims neither (plan cannonschedulebuilder).
    */
   registrationPer?: 'family' | 'camper' | 'unstated'
+  /**
+   * A registration fee that rises after a date. `rates.registration` stays the base fee
+   * the totals count; the card prints this condition under it (plan charlottechristianschedulebuilder).
+   */
+  registrationRise?: BuilderRegistrationRise
   hours: BuilderHours
   /** Stripped from camp names in week blocks and calendar bars, e.g. "IDEAS - ". */
   compactPrefixes?: string[]
