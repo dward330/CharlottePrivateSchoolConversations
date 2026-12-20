@@ -1,7 +1,7 @@
 ---
 name: cannonschedulebuilder
 title: Cannon gets the Summer Schedule Builder on its full 2026 slate, with a neutral registration-fee line
-status: english-done
+status: implemented
 phases: 2
 created: 2026-12-20
 branch: feat/cannon-schedule-builder
@@ -688,3 +688,34 @@ Fixed, not re-reviewed: none. Open: none.
 
 Phase 1 stops here for the user's English review. The PR opens with Phase 2 (both phases land
 in one PR, per `/implement`), not at step 14 as the plan's step list says.
+
+### Phase 2 2026-12-20 (fresh window, English approved)
+
+- **Chrome:** `summerPrograms.builder.sheetRegistrationSeason` added insert-only to the nine
+  catalogs (a script asserted no existing key or value moved). Each value is the locale's own
+  shipped `sheetRegistration` line with "per family" removed.
+- **Prose:** `i18n_splice_work.mjs` per locale: summer-programs 1,578 kept / 230 added / 110
+  dropped (the 76 sample rows' strings and the old catalog prose), metric-values 1,682 / 2 / 2.
+  Thirty units per locale were filled by rule rather than translated: plain age ranges, `S`
+  session codes and `263`, copied as-is, except that Bangla prefixes "সেশন " to session codes
+  as every shipped Bangla `weeks` value does. The other 202 per locale went to nine parallel
+  translators, each in a private folder with the locale's shipped Cannon/builder glossary and
+  the dropped strings' translations as memory, applied centrally by `of` stamp (a script
+  rejected missing, extra, empty values and any bidi or U+200B character).
+- The language-identity test, run by hand on the new strings (U+0964/0965 excluded): 0
+  foreign-script strings, 0 strings left identical to English. One Hindi desc had kept
+  "white-water rafting" in Latin; it is now व्हाइट-वॉटर राफ्टिंग. The dev-only conflict `verify`
+  flag stays Latin-heavy, as it is mostly camp names.
+- `i18n:leaks` per locale: no new Cannon string flagged (the one Cannon hit is the long-shipped
+  `summer-care-span` time cell).
+- **Browser audits scoped, not full.** `audit:scope` widened to full on the Phase 1 component
+  line (print-only), the one new chrome key and `newContent.ts`, none of which can put a date or
+  `$` figure on screen. The scope was computed with `--repo` on a throwaway worktree holding only
+  the data changes: the Summer Programs area on all twelve schools plus Compare's summer rows.
+
+**Verification (Phase 2):** `check:runtime` and `check:live` (all nine prose locales resolve),
+`check:chrome`, `check:dates`, `check:moneytext`, `check:sepdrift` ×9 (0 drifted), `check:digits`
+(2,088 new units, 0 to review); `tsc -b`; `npm run build` exit 0;
+`audit:summerbuilder -- --school cannon --lang es,hi,ar` all pass (96 checks, the sheet's
+`sheetRegistrationSeason` line in each); `audit:moneyrender` (es, fr) and `audit:daterender`
+(nine locales) clean at the scope above.
