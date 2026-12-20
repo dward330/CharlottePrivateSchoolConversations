@@ -486,6 +486,16 @@ week blocks are already translated research prose, and the extractor sees nothin
   40 KB default, which would have cut its 38-row Session 1 picker to 6 rows. Its capture command
   in `design-sync.md` records the flag. The project's `As Built - Index.md` also gained a
   refresh note, which the plan did not list.
+- **The `/summer-schedule-builder` skill was updated after the review (user question at the English
+  hand-back).** The plan had called it unaffected because no data field changed, but the badge
+  links rows by exact `name`. A script found Cannon has three camps printed under two spellings in
+  different weeks ("Little Chefs: Dessert Academy" / "Little Chefs Dessert Academy", "Play With
+  Clay" / "Play with Clay", "Field Day Every Day" / "Field Day Everyday"), plus "Cannon Track &
+  Field Camp" / "Cannon Track & Field", which a normalized match cannot see. Its record copies each
+  week's spelling on purpose, so those camps get no badge between their weeks. Providence Day has
+  none. The skill's step 3 now has a rule: list such pairs and put each to the user. Step 7 says
+  what the audit now checks. `SKILLS.md` and the Skills Guide (source and artifact, version
+  `1797788291-e583`) were updated to match. Not re-reviewed: it came after pass 4.
 
 ### Adversarial review 2026-12-20
 
