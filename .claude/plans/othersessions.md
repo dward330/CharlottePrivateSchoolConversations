@@ -1,7 +1,7 @@
 ---
 name: othersessions
 title: "Summer Schedule Builder: an 'also offered in another session' +N count badge with a legend, and the category tag on scheduled camps"
-status: english-done
+status: implemented
 phases: 2
 created: 2026-12-20
 branch: feat/othersessions
@@ -528,3 +528,18 @@ week blocks are already translated research prose, and the extractor sees nothin
   - R2 the key check did not require Arabic `_other`: fixed.
 - **Fixed, not re-reviewed:** pass 4's two fixes (KB units in `design-sync.md` and this note;
   `_other` in the Phase 2 key check). **Open:** none.
+
+### Phase 2 (2026-12-20, same window, at the user's "Proceed to phase 2")
+
+- The four keys went into es, bn, ht, te, fr, fa, it, hi and ar. Each uses its catalog's existing
+  word for "session" and its existing word for "tap" (es "tóquelo", fr "touchez-le", it "toccalo",
+  hi "टैप करें", ar "اضغط"). Arabic has a tip for each plural form: singular الدورة, dual
+  الدورتين, plural الدورات. Bangla, Haitian Creole, Telugu and Hindi use one sentence for both
+  forms, since the list follows the noun.
+- Checks: the plan's key check printed nothing, and `npm run build` passed with every gate.
+  `audit:summerbuilder` passed 120 of 120 in es, hi and ar for Providence Day and again for
+  Cannon. The tips were read with one, three, four and six sessions in es, hi, ar, fa, fr and bn,
+  each list joined in its language's own way. es and hi were spot-checked at 390px (the legend,
+  a tapped tip, a week-block tag).
+- No design file is localized, so Phase 2 needed no re-capture.
+- `npm run audit:rtlpunct` (full sweep, 140 pages): **0 findings** in fa and ar, so the 4 Phase 1 findings on the English legend are gone.
