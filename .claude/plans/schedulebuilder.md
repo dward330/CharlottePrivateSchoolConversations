@@ -5,7 +5,7 @@ status: implemented
 phases: 2
 created: 2026-12-19
 branch: feat/summer-schedule-builder
-prs: []
+prs: [606]
 ---
 
 # The Summer Schedule Builder (Providence Day, 2027)
