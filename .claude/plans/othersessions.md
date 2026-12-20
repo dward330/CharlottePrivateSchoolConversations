@@ -5,7 +5,7 @@ status: implemented
 phases: 2
 created: 2026-12-20
 branch: feat/othersessions
-prs: []
+prs: [612]
 ---
 
 # Summer Schedule Builder: "also in another session" count badge + category tag on scheduled camps
