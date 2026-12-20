@@ -5,28 +5,28 @@
   "note": "Translate each `text` into `t`. Leave `of` and `at` untouched — they are how the overlay is rebuilt and drift-checked.",
   "strings": [
     {
-      "text": "An unusually large published slate: 170 priced camps across nine sessions, from a $255 four-day half-day to a $1,275 three-week musical production.",
-      "of": "27560d8a",
+      "text": "194 priced camps across nine sessions, from a $265 four-day half-day to a $1,310 three-week musical production.",
+      "of": "2960ae7c",
       "at": [
         "providence-day:catalog.headline"
       ],
-      "t": "एक असामान्य रूप से बड़ी प्रकाशित सूची: नौ सत्रों में 170 शुल्क-सहित कैंप, $255 के चार-दिवसीय आधे दिन के कैंप से लेकर $1,275 के तीन-सप्ताह के म्यूज़िकल प्रोडक्शन तक।"
+      "t": "नौ सत्रों में 194 शुल्क-सहित कैंप, $265 के चार-दिवसीय आधे दिन के कैंप से लेकर $1,310 के तीन-सप्ताह के म्यूज़िकल प्रोडक्शन तक।"
     },
     {
-      "text": "Nine sessions run June 1 to July 31, 2026. Two of them are four-day weeks (no camps June 19 or July 3) and are priced down accordingly.",
-      "of": "7726f717",
+      "text": "Nine sessions run June 1 to July 30, 2027. Three of them are four-day weeks (no camp May 31, June 18 or July 5) and are priced lower.",
+      "of": "f82746e4",
       "at": [
         "providence-day:catalog.subhead"
       ],
-      "t": "नौ सत्र 1 जून से 31 जुलाई 2026 तक चलते हैं। इनमें से दो चार-दिवसीय सप्ताह हैं (19 जून या 3 जुलाई को कोई कैंप नहीं) और उनका शुल्क तदनुसार कम रखा गया है।"
+      "t": "नौ सत्र 1 जून से 30 जुलाई 2027 तक चलते हैं। इनमें से तीन चार-दिवसीय सप्ताह हैं (31 मई, 18 जून या 5 जुलाई को कोई कैंप नहीं) और उनका शुल्क कम है।"
     },
     {
-      "text": "**70 of the 170 published camp rows are listed below**, sampled across every category and every price tier. The full catalog is in the school’s 2026 brochure, linked in the sources. Grades shown are **rising** grades; (G) and (B) mark the camps the school lists as girls-only or boys-only.",
-      "of": "8cd9d6e6",
+      "text": "Every priced camp in the school’s 2027 brochure is listed below, one row per brochure row. A camp sold at two prices, or offered both morning and afternoon in the same session, can appear more than once. Grades shown are **rising** grades; (G) and (B) mark the camps the school lists as girls-only or boys-only.",
+      "of": "6a08fe24",
       "at": [
         "providence-day:catalog.intro"
       ],
-      "t": "**170 प्रकाशित कैंप पंक्तियों में से 70 नीचे दी गई हैं**, हर श्रेणी और हर मूल्य-स्तर से चुनकर। पूरा कैटलॉग स्कूल के 2026 ब्रोशर में है, जिसका लिंक स्रोतों में दिया गया है। दिखाई गई कक्षाएँ **rising** कक्षाएँ हैं; (G) और (B) उन कैंपों को दर्शाते हैं जिन्हें स्कूल केवल लड़कियों या केवल लड़कों के लिए सूचीबद्ध करता है।"
+      "t": "स्कूल के 2027 ब्रोशर का हर शुल्क-सहित कैंप नीचे दिया गया है, ब्रोशर की हर पंक्ति के लिए एक पंक्ति। जो कैंप दो शुल्कों पर बिकता है, या एक ही सत्र में सुबह और दोपहर दोनों में चलता है, वह एक से ज़्यादा बार दिख सकता है। दिखाई गई कक्षाएँ **rising** कक्षाएँ हैं; (G) और (B) उन कैंपों को दर्शाते हैं जिन्हें स्कूल केवल लड़कियों या केवल लड़कों के लिए सूचीबद्ध करता है।"
     },
     {
       "text": "All",
@@ -71,22 +71,8 @@
       "of": "b79768d8",
       "at": [
         "providence-day:catalog.categoryFilters[2].label",
-        "providence-day:catalog.camps[21].categoryLabel",
-        "providence-day:catalog.camps[22].categoryLabel",
-        "providence-day:catalog.camps[23].categoryLabel",
-        "providence-day:catalog.camps[24].categoryLabel",
-        "providence-day:catalog.camps[25].categoryLabel",
-        "providence-day:catalog.camps[26].categoryLabel",
-        "providence-day:catalog.camps[28].categoryLabel",
-        "providence-day:catalog.camps[29].categoryLabel",
-        "providence-day:catalog.camps[30].categoryLabel",
-        "providence-day:catalog.camps[31].categoryLabel",
-        "providence-day:catalog.camps[32].categoryLabel",
-        "providence-day:catalog.camps[33].categoryLabel",
-        "providence-day:catalog.camps[34].categoryLabel",
-        "providence-day:catalog.camps[35].categoryLabel",
-        "providence-day:catalog.camps[36].categoryLabel",
-        "providence-day:catalog.camps[37].categoryLabel",
+        "providence-day:catalog.camps[19].categoryLabel",
+        "providence-day:catalog.camps[20].categoryLabel",
         "charlotte-latin:catalog.categoryFilters[3].label",
         "charlotte-latin:catalog.camps[23].categoryLabel",
         "charlotte-latin:catalog.camps[24].categoryLabel",
@@ -111,12 +97,13 @@
       "of": "d001140e",
       "at": [
         "providence-day:catalog.categoryFilters[3].label",
-        "providence-day:catalog.camps[52].categoryLabel",
-        "providence-day:catalog.camps[53].categoryLabel",
-        "providence-day:catalog.camps[54].categoryLabel",
-        "providence-day:catalog.camps[55].categoryLabel",
-        "providence-day:catalog.camps[56].categoryLabel",
-        "providence-day:catalog.camps[57].categoryLabel"
+        "providence-day:catalog.camps[75].categoryLabel",
+        "providence-day:catalog.camps[77].categoryLabel",
+        "providence-day:catalog.camps[78].categoryLabel",
+        "providence-day:catalog.camps[79].categoryLabel",
+        "providence-day:catalog.camps[80].categoryLabel",
+        "providence-day:catalog.camps[83].categoryLabel",
+        "providence-day:catalog.camps[84].categoryLabel"
       ],
       "t": "कला"
     },
@@ -133,19 +120,29 @@
       "of": "92ee90da",
       "at": [
         "providence-day:catalog.categoryFilters[5].label",
-        "providence-day:catalog.camps[38].categoryLabel",
-        "providence-day:catalog.camps[39].categoryLabel",
-        "providence-day:catalog.camps[40].categoryLabel",
-        "providence-day:catalog.camps[41].categoryLabel",
-        "providence-day:catalog.camps[42].categoryLabel",
-        "providence-day:catalog.camps[43].categoryLabel",
-        "providence-day:catalog.camps[44].categoryLabel",
-        "providence-day:catalog.camps[45].categoryLabel",
-        "providence-day:catalog.camps[46].categoryLabel",
-        "providence-day:catalog.camps[47].categoryLabel",
-        "providence-day:catalog.camps[48].categoryLabel",
-        "providence-day:catalog.camps[49].categoryLabel",
-        "providence-day:catalog.camps[50].categoryLabel",
+        "providence-day:catalog.camps[2].categoryLabel",
+        "providence-day:catalog.camps[3].categoryLabel",
+        "providence-day:catalog.camps[25].categoryLabel",
+        "providence-day:catalog.camps[26].categoryLabel",
+        "providence-day:catalog.camps[27].categoryLabel",
+        "providence-day:catalog.camps[33].categoryLabel",
+        "providence-day:catalog.camps[101].categoryLabel",
+        "providence-day:catalog.camps[105].categoryLabel",
+        "providence-day:catalog.camps[106].categoryLabel",
+        "providence-day:catalog.camps[107].categoryLabel",
+        "providence-day:catalog.camps[113].categoryLabel",
+        "providence-day:catalog.camps[114].categoryLabel",
+        "providence-day:catalog.camps[115].categoryLabel",
+        "providence-day:catalog.camps[124].categoryLabel",
+        "providence-day:catalog.camps[141].categoryLabel",
+        "providence-day:catalog.camps[142].categoryLabel",
+        "providence-day:catalog.camps[154].categoryLabel",
+        "providence-day:catalog.camps[155].categoryLabel",
+        "providence-day:catalog.camps[159].categoryLabel",
+        "providence-day:catalog.camps[160].categoryLabel",
+        "providence-day:catalog.camps[161].categoryLabel",
+        "providence-day:catalog.camps[174].categoryLabel",
+        "providence-day:catalog.camps[175].categoryLabel",
         "charlotte-latin:catalog.categoryFilters[2].label",
         "charlotte-latin:catalog.camps[7].categoryLabel",
         "charlotte-latin:catalog.camps[8].categoryLabel",
@@ -233,16 +230,6 @@
       "t": "शैक्षणिक संवर्धन"
     },
     {
-      "text": "Premium specialty",
-      "of": "381f9d32",
-      "at": [
-        "providence-day:catalog.categoryFilters[8].label",
-        "charlotte-christian:catalog.camps[2].categoryLabel",
-        "charlotte-christian:costPlanner.tiers[4].label"
-      ],
-      "t": "प्रीमियम विशेष"
-    },
-    {
       "text": "TK–K",
       "of": "ad9a656e",
       "at": [
@@ -292,101 +279,173 @@
       "t": "9–12"
     },
     {
-      "text": "The full-day traditional camp, offered in five of the nine sessions.",
-      "of": "5e3b58f9",
+      "text": "Beginning coding for young learners.",
+      "of": "3d002db9",
       "at": [
         "providence-day:catalog.camps[0].desc"
       ],
-      "t": "पूरे दिन का पारंपरिक कैंप, नौ में से पाँच सत्रों में उपलब्ध।"
+      "t": "छोटे बच्चों के लिए शुरुआती कोडिंग।"
     },
     {
-      "text": "Traditional Day Camp",
-      "of": "75e94261",
+      "text": "Academic Enrichment; STEM",
+      "of": "0ad18ec9",
       "at": [
         "providence-day:catalog.camps[0].categoryLabel",
         "providence-day:catalog.camps[1].categoryLabel",
-        "providence-day:catalog.camps[2].categoryLabel",
-        "providence-day:catalog.camps[3].categoryLabel",
-        "providence-day:catalog.camps[4].categoryLabel"
+        "providence-day:catalog.camps[5].categoryLabel",
+        "providence-day:catalog.camps[117].categoryLabel",
+        "providence-day:catalog.camps[119].categoryLabel",
+        "providence-day:catalog.camps[121].categoryLabel",
+        "providence-day:catalog.camps[130].categoryLabel",
+        "providence-day:catalog.camps[132].categoryLabel",
+        "providence-day:catalog.camps[152].categoryLabel",
+        "providence-day:catalog.camps[164].categoryLabel",
+        "providence-day:catalog.camps[165].categoryLabel"
       ],
-      "t": "पारंपरिक डे कैंप"
+      "t": "शैक्षणिक संवर्धन; STEM"
     },
     {
-      "text": "TK-5",
-      "of": "bcb5902e",
+      "text": "1-3",
+      "of": "e23fcf30",
       "at": [
         "providence-day:catalog.camps[0].gradeLabel",
-        "providence-day:catalog.camps[1].gradeLabel",
-        "providence-day:catalog.camps[3].gradeLabel",
-        "providence-day:catalog.camps[4].gradeLabel",
-        "providence-day:catalog.camps[50].gradeLabel"
+        "providence-day:catalog.camps[110].gradeLabel",
+        "providence-day:catalog.camps[134].gradeLabel",
+        "providence-day:catalog.camps[135].gradeLabel",
+        "providence-day:catalog.camps[136].gradeLabel",
+        "providence-day:catalog.camps[167].gradeLabel",
+        "providence-day:catalog.camps[168].gradeLabel",
+        "providence-day:catalog.camps[191].gradeLabel"
       ],
-      "t": "TK-5"
+      "t": "1-3"
     },
     {
       "text": "Mon–Fri",
       "of": "02456afd",
       "at": [
         "providence-day:catalog.camps[0].dayLabel",
-        "providence-day:catalog.camps[1].dayLabel",
-        "providence-day:catalog.camps[2].dayLabel",
-        "providence-day:catalog.camps[4].dayLabel",
-        "providence-day:catalog.camps[5].dayLabel",
+        "providence-day:catalog.camps[3].dayLabel",
         "providence-day:catalog.camps[6].dayLabel",
-        "providence-day:catalog.camps[7].dayLabel",
+        "providence-day:catalog.camps[9].dayLabel",
         "providence-day:catalog.camps[10].dayLabel",
         "providence-day:catalog.camps[11].dayLabel",
-        "providence-day:catalog.camps[12].dayLabel",
         "providence-day:catalog.camps[13].dayLabel",
+        "providence-day:catalog.camps[14].dayLabel",
         "providence-day:catalog.camps[15].dayLabel",
-        "providence-day:catalog.camps[16].dayLabel",
-        "providence-day:catalog.camps[17].dayLabel",
-        "providence-day:catalog.camps[18].dayLabel",
-        "providence-day:catalog.camps[19].dayLabel",
         "providence-day:catalog.camps[20].dayLabel",
-        "providence-day:catalog.camps[21].dayLabel",
         "providence-day:catalog.camps[22].dayLabel",
-        "providence-day:catalog.camps[23].dayLabel",
         "providence-day:catalog.camps[24].dayLabel",
-        "providence-day:catalog.camps[25].dayLabel",
-        "providence-day:catalog.camps[28].dayLabel",
+        "providence-day:catalog.camps[26].dayLabel",
         "providence-day:catalog.camps[29].dayLabel",
         "providence-day:catalog.camps[31].dayLabel",
         "providence-day:catalog.camps[32].dayLabel",
-        "providence-day:catalog.camps[33].dayLabel",
         "providence-day:catalog.camps[34].dayLabel",
-        "providence-day:catalog.camps[35].dayLabel",
         "providence-day:catalog.camps[36].dayLabel",
-        "providence-day:catalog.camps[37].dayLabel",
-        "providence-day:catalog.camps[38].dayLabel",
-        "providence-day:catalog.camps[39].dayLabel",
-        "providence-day:catalog.camps[40].dayLabel",
         "providence-day:catalog.camps[42].dayLabel",
         "providence-day:catalog.camps[43].dayLabel",
         "providence-day:catalog.camps[44].dayLabel",
         "providence-day:catalog.camps[45].dayLabel",
         "providence-day:catalog.camps[46].dayLabel",
         "providence-day:catalog.camps[47].dayLabel",
-        "providence-day:catalog.camps[48].dayLabel",
-        "providence-day:catalog.camps[50].dayLabel",
+        "providence-day:catalog.camps[49].dayLabel",
         "providence-day:catalog.camps[51].dayLabel",
-        "providence-day:catalog.camps[52].dayLabel",
-        "providence-day:catalog.camps[53].dayLabel",
         "providence-day:catalog.camps[54].dayLabel",
         "providence-day:catalog.camps[55].dayLabel",
         "providence-day:catalog.camps[56].dayLabel",
-        "providence-day:catalog.camps[57].dayLabel",
         "providence-day:catalog.camps[58].dayLabel",
         "providence-day:catalog.camps[59].dayLabel",
         "providence-day:catalog.camps[60].dayLabel",
         "providence-day:catalog.camps[61].dayLabel",
         "providence-day:catalog.camps[62].dayLabel",
         "providence-day:catalog.camps[63].dayLabel",
+        "providence-day:catalog.camps[64].dayLabel",
         "providence-day:catalog.camps[65].dayLabel",
-        "providence-day:catalog.camps[66].dayLabel",
         "providence-day:catalog.camps[67].dayLabel",
         "providence-day:catalog.camps[68].dayLabel",
         "providence-day:catalog.camps[69].dayLabel",
+        "providence-day:catalog.camps[72].dayLabel",
+        "providence-day:catalog.camps[74].dayLabel",
+        "providence-day:catalog.camps[75].dayLabel",
+        "providence-day:catalog.camps[76].dayLabel",
+        "providence-day:catalog.camps[78].dayLabel",
+        "providence-day:catalog.camps[80].dayLabel",
+        "providence-day:catalog.camps[82].dayLabel",
+        "providence-day:catalog.camps[83].dayLabel",
+        "providence-day:catalog.camps[87].dayLabel",
+        "providence-day:catalog.camps[88].dayLabel",
+        "providence-day:catalog.camps[89].dayLabel",
+        "providence-day:catalog.camps[90].dayLabel",
+        "providence-day:catalog.camps[91].dayLabel",
+        "providence-day:catalog.camps[93].dayLabel",
+        "providence-day:catalog.camps[94].dayLabel",
+        "providence-day:catalog.camps[95].dayLabel",
+        "providence-day:catalog.camps[97].dayLabel",
+        "providence-day:catalog.camps[98].dayLabel",
+        "providence-day:catalog.camps[100].dayLabel",
+        "providence-day:catalog.camps[101].dayLabel",
+        "providence-day:catalog.camps[106].dayLabel",
+        "providence-day:catalog.camps[107].dayLabel",
+        "providence-day:catalog.camps[108].dayLabel",
+        "providence-day:catalog.camps[109].dayLabel",
+        "providence-day:catalog.camps[110].dayLabel",
+        "providence-day:catalog.camps[112].dayLabel",
+        "providence-day:catalog.camps[113].dayLabel",
+        "providence-day:catalog.camps[115].dayLabel",
+        "providence-day:catalog.camps[116].dayLabel",
+        "providence-day:catalog.camps[117].dayLabel",
+        "providence-day:catalog.camps[119].dayLabel",
+        "providence-day:catalog.camps[120].dayLabel",
+        "providence-day:catalog.camps[121].dayLabel",
+        "providence-day:catalog.camps[123].dayLabel",
+        "providence-day:catalog.camps[124].dayLabel",
+        "providence-day:catalog.camps[125].dayLabel",
+        "providence-day:catalog.camps[126].dayLabel",
+        "providence-day:catalog.camps[127].dayLabel",
+        "providence-day:catalog.camps[129].dayLabel",
+        "providence-day:catalog.camps[131].dayLabel",
+        "providence-day:catalog.camps[132].dayLabel",
+        "providence-day:catalog.camps[133].dayLabel",
+        "providence-day:catalog.camps[135].dayLabel",
+        "providence-day:catalog.camps[136].dayLabel",
+        "providence-day:catalog.camps[138].dayLabel",
+        "providence-day:catalog.camps[139].dayLabel",
+        "providence-day:catalog.camps[141].dayLabel",
+        "providence-day:catalog.camps[142].dayLabel",
+        "providence-day:catalog.camps[143].dayLabel",
+        "providence-day:catalog.camps[145].dayLabel",
+        "providence-day:catalog.camps[147].dayLabel",
+        "providence-day:catalog.camps[149].dayLabel",
+        "providence-day:catalog.camps[150].dayLabel",
+        "providence-day:catalog.camps[151].dayLabel",
+        "providence-day:catalog.camps[152].dayLabel",
+        "providence-day:catalog.camps[153].dayLabel",
+        "providence-day:catalog.camps[154].dayLabel",
+        "providence-day:catalog.camps[155].dayLabel",
+        "providence-day:catalog.camps[157].dayLabel",
+        "providence-day:catalog.camps[158].dayLabel",
+        "providence-day:catalog.camps[162].dayLabel",
+        "providence-day:catalog.camps[163].dayLabel",
+        "providence-day:catalog.camps[164].dayLabel",
+        "providence-day:catalog.camps[165].dayLabel",
+        "providence-day:catalog.camps[166].dayLabel",
+        "providence-day:catalog.camps[168].dayLabel",
+        "providence-day:catalog.camps[170].dayLabel",
+        "providence-day:catalog.camps[171].dayLabel",
+        "providence-day:catalog.camps[173].dayLabel",
+        "providence-day:catalog.camps[175].dayLabel",
+        "providence-day:catalog.camps[178].dayLabel",
+        "providence-day:catalog.camps[179].dayLabel",
+        "providence-day:catalog.camps[180].dayLabel",
+        "providence-day:catalog.camps[181].dayLabel",
+        "providence-day:catalog.camps[183].dayLabel",
+        "providence-day:catalog.camps[186].dayLabel",
+        "providence-day:catalog.camps[187].dayLabel",
+        "providence-day:catalog.camps[188].dayLabel",
+        "providence-day:catalog.camps[189].dayLabel",
+        "providence-day:catalog.camps[190].dayLabel",
+        "providence-day:catalog.camps[191].dayLabel",
+        "providence-day:catalog.camps[192].dayLabel",
+        "providence-day:catalog.camps[193].dayLabel",
         "charlotte-latin:catalog.camps[0].dayLabel",
         "charlotte-latin:catalog.camps[1].dayLabel",
         "charlotte-latin:catalog.camps[2].dayLabel",
@@ -635,580 +694,1768 @@
       "t": "सोम–शुक्र"
     },
     {
-      "text": "9am–4pm",
-      "of": "a4c4d0ea",
+      "text": "9am–12pm",
+      "of": "2f2e822f",
       "at": [
         "providence-day:catalog.camps[0].hours",
         "providence-day:catalog.camps[2].hours",
         "providence-day:catalog.camps[3].hours",
         "providence-day:catalog.camps[4].hours",
         "providence-day:catalog.camps[5].hours",
-        "providence-day:catalog.camps[6].hours",
         "providence-day:catalog.camps[7].hours",
-        "providence-day:catalog.camps[8].hours",
         "providence-day:catalog.camps[9].hours",
         "providence-day:catalog.camps[10].hours",
-        "providence-day:catalog.camps[11].hours",
-        "providence-day:catalog.camps[12].hours",
-        "providence-day:catalog.camps[13].hours",
-        "providence-day:catalog.camps[14].hours",
         "providence-day:catalog.camps[15].hours",
-        "providence-day:catalog.camps[27].hours",
-        "providence-day:catalog.camps[31].hours",
+        "providence-day:catalog.camps[17].hours",
+        "providence-day:catalog.camps[21].hours",
+        "providence-day:catalog.camps[22].hours",
+        "providence-day:catalog.camps[25].hours",
+        "providence-day:catalog.camps[26].hours",
+        "providence-day:catalog.camps[32].hours",
         "providence-day:catalog.camps[33].hours",
-        "providence-day:catalog.camps[34].hours",
-        "providence-day:catalog.camps[38].hours",
-        "providence-day:catalog.camps[40].hours",
-        "providence-day:catalog.camps[41].hours",
+        "providence-day:catalog.camps[35].hours",
+        "providence-day:catalog.camps[39].hours",
+        "providence-day:catalog.camps[44].hours",
+        "providence-day:catalog.camps[46].hours",
         "providence-day:catalog.camps[51].hours",
-        "providence-day:catalog.camps[62].hours"
+        "providence-day:catalog.camps[58].hours",
+        "providence-day:catalog.camps[59].hours",
+        "providence-day:catalog.camps[63].hours",
+        "providence-day:catalog.camps[65].hours",
+        "providence-day:catalog.camps[66].hours",
+        "providence-day:catalog.camps[68].hours",
+        "providence-day:catalog.camps[70].hours",
+        "providence-day:catalog.camps[72].hours",
+        "providence-day:catalog.camps[74].hours",
+        "providence-day:catalog.camps[76].hours",
+        "providence-day:catalog.camps[77].hours",
+        "providence-day:catalog.camps[80].hours",
+        "providence-day:catalog.camps[81].hours",
+        "providence-day:catalog.camps[86].hours",
+        "providence-day:catalog.camps[89].hours",
+        "providence-day:catalog.camps[90].hours",
+        "providence-day:catalog.camps[94].hours",
+        "providence-day:catalog.camps[101].hours",
+        "providence-day:catalog.camps[104].hours",
+        "providence-day:catalog.camps[105].hours",
+        "providence-day:catalog.camps[115].hours",
+        "providence-day:catalog.camps[117].hours",
+        "providence-day:catalog.camps[118].hours",
+        "providence-day:catalog.camps[119].hours",
+        "providence-day:catalog.camps[121].hours",
+        "providence-day:catalog.camps[124].hours",
+        "providence-day:catalog.camps[125].hours",
+        "providence-day:catalog.camps[126].hours",
+        "providence-day:catalog.camps[130].hours",
+        "providence-day:catalog.camps[132].hours",
+        "providence-day:catalog.camps[135].hours",
+        "providence-day:catalog.camps[141].hours",
+        "providence-day:catalog.camps[144].hours",
+        "providence-day:catalog.camps[145].hours",
+        "providence-day:catalog.camps[146].hours",
+        "providence-day:catalog.camps[150].hours",
+        "providence-day:catalog.camps[151].hours",
+        "providence-day:catalog.camps[154].hours",
+        "providence-day:catalog.camps[155].hours",
+        "providence-day:catalog.camps[156].hours",
+        "providence-day:catalog.camps[157].hours",
+        "providence-day:catalog.camps[159].hours",
+        "providence-day:catalog.camps[162].hours",
+        "providence-day:catalog.camps[163].hours",
+        "providence-day:catalog.camps[164].hours",
+        "providence-day:catalog.camps[167].hours",
+        "providence-day:catalog.camps[168].hours",
+        "providence-day:catalog.camps[173].hours",
+        "providence-day:catalog.camps[174].hours",
+        "providence-day:catalog.camps[175].hours",
+        "providence-day:catalog.camps[177].hours",
+        "providence-day:catalog.camps[180].hours",
+        "providence-day:catalog.camps[181].hours",
+        "providence-day:catalog.camps[182].hours",
+        "providence-day:catalog.camps[184].hours",
+        "providence-day:catalog.camps[186].hours",
+        "providence-day:catalog.camps[191].hours",
+        "providence-day:catalog.camps[193].hours"
       ],
-      "t": "9am–4pm"
-    },
-    {
-      "text": "S1, S2, S6, S8, S9",
-      "of": "20c169b6",
-      "at": [
-        "providence-day:catalog.camps[0].weeks",
-        "providence-day:catalog.camps[1].weeks",
-        "providence-day:catalog.camps[2].weeks"
-      ],
-      "t": "S1, S2, S6, S8, S9"
-    },
-    {
-      "text": "The same camp on extended hours — an unusually long published camp day.",
-      "of": "9bec07cc",
-      "at": [
-        "providence-day:catalog.camps[1].desc"
-      ],
-      "t": "वही कैंप बढ़े हुए घंटों के साथ — असामान्य रूप से लंबा प्रकाशित कैंप दिवस।"
-    },
-    {
-      "text": "8am–5pm",
-      "of": "f9006d6e",
-      "at": [
-        "providence-day:catalog.camps[1].hours"
-      ],
-      "t": "8am–5pm"
-    },
-    {
-      "text": "The middle-school edition of the traditional day camp.",
-      "of": "37d37c32",
-      "at": [
-        "providence-day:catalog.camps[2].desc"
-      ],
-      "t": "पारंपरिक डे कैंप का मिडिल-स्कूल संस्करण।"
-    },
-    {
-      "text": "6-8",
-      "of": "8267f27c",
-      "at": [
-        "providence-day:catalog.camps[2].gradeLabel",
-        "providence-day:catalog.camps[24].gradeLabel",
-        "providence-day:catalog.camps[36].gradeLabel",
-        "providence-day:catalog.camps[62].gradeLabel",
-        "providence-day:catalog.camps[68].gradeLabel",
-        "cannon:catalog.camps[43].gradeLabel"
-      ],
-      "t": "6-8"
-    },
-    {
-      "text": "Full-day traditional camp in the four-day sessions, priced down for the short week.",
-      "of": "0c5a6e0a",
-      "at": [
-        "providence-day:catalog.camps[3].desc"
-      ],
-      "t": "चार-दिवसीय सत्रों में पूरे दिन का पारंपरिक कैंप, छोटे सप्ताह के लिए कम शुल्क पर।"
-    },
-    {
-      "text": "4 days",
-      "of": "de9cadc6",
-      "at": [
-        "providence-day:catalog.camps[3].dayLabel",
-        "providence-day:catalog.camps[14].dayLabel",
-        "providence-day:catalog.camps[26].dayLabel",
-        "providence-day:catalog.camps[27].dayLabel",
-        "providence-day:catalog.camps[30].dayLabel",
-        "providence-day:catalog.camps[41].dayLabel",
-        "providence-day:catalog.camps[49].dayLabel"
-      ],
-      "t": "4 दिन"
-    },
-    {
-      "text": "S3, S5",
-      "of": "e116908b",
-      "at": [
-        "providence-day:catalog.camps[3].weeks"
-      ],
-      "t": "S3, S5"
-    },
-    {
-      "text": "The same camp in a full five-day session.",
-      "of": "7dd9dd8d",
-      "at": [
-        "providence-day:catalog.camps[4].desc"
-      ],
-      "t": "पूरे पाँच-दिवसीय सत्र में वही कैंप।"
-    },
-    {
-      "text": "S4, S7",
-      "of": "38ad4280",
-      "at": [
-        "providence-day:catalog.camps[4].weeks",
-        "providence-day:catalog.camps[23].weeks",
-        "providence-day:catalog.camps[53].weeks"
-      ],
-      "t": "S4, S7"
-    },
-    {
-      "text": "Girls-only specialty camp, run in two grade bands in different sessions.",
-      "of": "df5f36ea",
-      "at": [
-        "providence-day:catalog.camps[5].desc"
-      ],
-      "t": "केवल लड़कियों का विशेष कैंप, अलग-अलग सत्रों में दो कक्षा-वर्गों के लिए।"
-    },
-    {
-      "text": "Premium/Specialty",
-      "of": "e4437ec9",
-      "at": [
-        "providence-day:catalog.camps[5].categoryLabel",
-        "providence-day:catalog.camps[6].categoryLabel",
-        "providence-day:catalog.camps[7].categoryLabel"
-      ],
-      "t": "प्रीमियम/विशेष"
-    },
-    {
-      "text": "5-6",
-      "of": "b3e0dbe3",
-      "at": [
-        "providence-day:catalog.camps[5].gradeLabel"
-      ],
-      "t": "5-6"
+      "t": "9am–12pm"
     },
     {
       "text": "S4",
       "of": "0b020ba2",
       "at": [
-        "providence-day:catalog.camps[5].weeks",
-        "providence-day:catalog.camps[7].weeks",
-        "providence-day:catalog.camps[25].weeks",
-        "providence-day:catalog.camps[28].weeks",
-        "providence-day:catalog.camps[29].weeks",
-        "providence-day:catalog.camps[34].weeks",
-        "providence-day:catalog.camps[35].weeks",
-        "providence-day:catalog.camps[37].weeks",
-        "providence-day:catalog.camps[52].weeks"
+        "providence-day:catalog.camps[0].weeks",
+        "providence-day:catalog.camps[3].weeks",
+        "providence-day:catalog.camps[43].weeks",
+        "providence-day:catalog.camps[44].weeks",
+        "providence-day:catalog.camps[59].weeks",
+        "providence-day:catalog.camps[69].weeks",
+        "providence-day:catalog.camps[76].weeks",
+        "providence-day:catalog.camps[78].weeks",
+        "providence-day:catalog.camps[119].weeks",
+        "providence-day:catalog.camps[136].weeks",
+        "providence-day:catalog.camps[147].weeks",
+        "providence-day:catalog.camps[152].weeks",
+        "providence-day:catalog.camps[154].weeks",
+        "providence-day:catalog.camps[173].weeks",
+        "providence-day:catalog.camps[178].weeks",
+        "providence-day:catalog.camps[179].weeks"
       ],
       "t": "S4"
     },
     {
-      "text": "The older band of the same girls-only specialty camp.",
-      "of": "14e000ca",
+      "text": "An introduction to artificial intelligence and thinking critically about it.",
+      "of": "922c846f",
       "at": [
-        "providence-day:catalog.camps[6].desc"
+        "providence-day:catalog.camps[1].desc"
       ],
-      "t": "उसी लड़कियों-मात्र विशेष कैंप का बड़ा आयु-वर्ग।"
+      "t": "आर्टिफ़िशियल इंटेलिजेंस का परिचय और उसके बारे में सोच-समझकर विचार करना।"
     },
     {
-      "text": "7-8",
-      "of": "8efbeafb",
+      "text": "6-12",
+      "of": "09b8ea8f",
       "at": [
-        "providence-day:catalog.camps[6].gradeLabel",
-        "providence-day:catalog.camps[60].gradeLabel"
+        "providence-day:catalog.camps[1].gradeLabel",
+        "providence-day:catalog.camps[99].gradeLabel",
+        "providence-day:catalog.camps[100].gradeLabel",
+        "providence-day:catalog.camps[117].gradeLabel",
+        "providence-day:catalog.camps[119].gradeLabel",
+        "providence-day:catalog.camps[121].gradeLabel",
+        "providence-day:catalog.camps[153].gradeLabel",
+        "cannon:catalog.camps[57].gradeLabel"
       ],
-      "t": "7-8"
+      "t": "6-12"
     },
     {
-      "text": "S7",
-      "of": "0a020a0f",
+      "text": "4 days",
+      "of": "de9cadc6",
       "at": [
-        "providence-day:catalog.camps[6].weeks",
-        "providence-day:catalog.camps[12].weeks",
-        "providence-day:catalog.camps[20].weeks",
-        "providence-day:catalog.camps[38].weeks",
-        "providence-day:catalog.camps[46].weeks",
-        "providence-day:catalog.camps[62].weeks",
-        "providence-day:catalog.camps[66].weeks"
-      ],
-      "t": "S7"
-    },
-    {
-      "text": "New for 2026. Girls-only premium specialty camp.",
-      "of": "37273d1a",
-      "at": [
-        "providence-day:catalog.camps[7].desc"
-      ],
-      "t": "2026 के लिए नया। केवल लड़कियों का प्रीमियम विशेष कैंप।"
-    },
-    {
-      "text": "2-7",
-      "of": "bd16aa8d",
-      "at": [
-        "providence-day:catalog.camps[7].gradeLabel",
-        "providence-day:catalog.camps[10].gradeLabel",
-        "providence-day:catalog.camps[11].gradeLabel",
-        "providence-day:catalog.camps[12].gradeLabel",
-        "providence-day:catalog.camps[13].gradeLabel",
-        "providence-day:catalog.camps[14].gradeLabel",
-        "providence-day:catalog.camps[51].gradeLabel",
-        "providence-day:catalog.camps[66].gradeLabel",
-        "providence-day:catalog.camps[67].gradeLabel"
-      ],
-      "t": "2-7"
-    },
-    {
-      "text": "New for 2026. A three-week run culminating in two public performances; auditions required in May.",
-      "of": "cfad0ffd",
-      "at": [
-        "providence-day:catalog.camps[8].desc"
-      ],
-      "t": "2026 के लिए नया। तीन सप्ताह का कैंप, जिसका समापन दो सार्वजनिक प्रस्तुतियों से होता है; May में ऑडिशन अनिवार्य।"
-    },
-    {
-      "text": "Music; The Arts; Theater",
-      "of": "5f661dd0",
-      "at": [
-        "providence-day:catalog.camps[8].categoryLabel",
-        "providence-day:catalog.camps[9].categoryLabel"
-      ],
-      "t": "संगीत; कला; थिएटर"
-    },
-    {
-      "text": "2–11",
-      "of": "42d79e98",
-      "at": [
-        "providence-day:catalog.camps[8].gradeLabel",
-        "providence-day:catalog.camps[9].gradeLabel"
-      ],
-      "t": "2–11"
-    },
-    {
-      "text": "3-week run",
-      "of": "fc7fdb18",
-      "at": [
+        "providence-day:catalog.camps[1].dayLabel",
+        "providence-day:catalog.camps[2].dayLabel",
+        "providence-day:catalog.camps[4].dayLabel",
+        "providence-day:catalog.camps[5].dayLabel",
+        "providence-day:catalog.camps[7].dayLabel",
         "providence-day:catalog.camps[8].dayLabel",
-        "providence-day:catalog.camps[9].dayLabel"
+        "providence-day:catalog.camps[12].dayLabel",
+        "providence-day:catalog.camps[16].dayLabel",
+        "providence-day:catalog.camps[17].dayLabel",
+        "providence-day:catalog.camps[18].dayLabel",
+        "providence-day:catalog.camps[19].dayLabel",
+        "providence-day:catalog.camps[21].dayLabel",
+        "providence-day:catalog.camps[23].dayLabel",
+        "providence-day:catalog.camps[25].dayLabel",
+        "providence-day:catalog.camps[27].dayLabel",
+        "providence-day:catalog.camps[28].dayLabel",
+        "providence-day:catalog.camps[30].dayLabel",
+        "providence-day:catalog.camps[33].dayLabel",
+        "providence-day:catalog.camps[35].dayLabel",
+        "providence-day:catalog.camps[37].dayLabel",
+        "providence-day:catalog.camps[38].dayLabel",
+        "providence-day:catalog.camps[39].dayLabel",
+        "providence-day:catalog.camps[40].dayLabel",
+        "providence-day:catalog.camps[41].dayLabel",
+        "providence-day:catalog.camps[48].dayLabel",
+        "providence-day:catalog.camps[50].dayLabel",
+        "providence-day:catalog.camps[57].dayLabel",
+        "providence-day:catalog.camps[66].dayLabel",
+        "providence-day:catalog.camps[70].dayLabel",
+        "providence-day:catalog.camps[71].dayLabel",
+        "providence-day:catalog.camps[73].dayLabel",
+        "providence-day:catalog.camps[77].dayLabel",
+        "providence-day:catalog.camps[79].dayLabel",
+        "providence-day:catalog.camps[81].dayLabel",
+        "providence-day:catalog.camps[84].dayLabel",
+        "providence-day:catalog.camps[85].dayLabel",
+        "providence-day:catalog.camps[86].dayLabel",
+        "providence-day:catalog.camps[92].dayLabel",
+        "providence-day:catalog.camps[96].dayLabel",
+        "providence-day:catalog.camps[99].dayLabel",
+        "providence-day:catalog.camps[102].dayLabel",
+        "providence-day:catalog.camps[103].dayLabel",
+        "providence-day:catalog.camps[104].dayLabel",
+        "providence-day:catalog.camps[105].dayLabel",
+        "providence-day:catalog.camps[111].dayLabel",
+        "providence-day:catalog.camps[114].dayLabel",
+        "providence-day:catalog.camps[122].dayLabel",
+        "providence-day:catalog.camps[128].dayLabel",
+        "providence-day:catalog.camps[130].dayLabel",
+        "providence-day:catalog.camps[134].dayLabel",
+        "providence-day:catalog.camps[137].dayLabel",
+        "providence-day:catalog.camps[140].dayLabel",
+        "providence-day:catalog.camps[144].dayLabel",
+        "providence-day:catalog.camps[146].dayLabel",
+        "providence-day:catalog.camps[148].dayLabel",
+        "providence-day:catalog.camps[156].dayLabel",
+        "providence-day:catalog.camps[159].dayLabel",
+        "providence-day:catalog.camps[160].dayLabel",
+        "providence-day:catalog.camps[161].dayLabel",
+        "providence-day:catalog.camps[167].dayLabel",
+        "providence-day:catalog.camps[169].dayLabel",
+        "providence-day:catalog.camps[172].dayLabel",
+        "providence-day:catalog.camps[174].dayLabel",
+        "providence-day:catalog.camps[176].dayLabel",
+        "providence-day:catalog.camps[177].dayLabel",
+        "providence-day:catalog.camps[182].dayLabel",
+        "providence-day:catalog.camps[184].dayLabel",
+        "providence-day:catalog.camps[185].dayLabel"
       ],
-      "t": "3-सप्ताह का कैंप"
-    },
-    {
-      "text": "S2–S4, June 8–26",
-      "of": "ee9a7d2f",
-      "at": [
-        "providence-day:catalog.camps[8].weeks"
-      ],
-      "t": "S2–S4, 8–26 जून"
-    },
-    {
-      "text": "The second three-week production of the season, also audition-based.",
-      "of": "7e607953",
-      "at": [
-        "providence-day:catalog.camps[9].desc"
-      ],
-      "t": "सीज़न का दूसरा तीन-सप्ताह का प्रोडक्शन, यह भी ऑडिशन के आधार पर।"
-    },
-    {
-      "text": "S5–S7, June 29–July 17",
-      "of": "4a7597a4",
-      "at": [
-        "providence-day:catalog.camps[9].weeks"
-      ],
-      "t": "S5–S7, 29 जून–17 जुलाई"
-    },
-    {
-      "text": "A one-week musical, staged inside a single session.",
-      "of": "bc6cd9cc",
-      "at": [
-        "providence-day:catalog.camps[10].desc"
-      ],
-      "t": "एक सप्ताह का म्यूज़िकल, एक ही सत्र के भीतर प्रस्तुत।"
-    },
-    {
-      "text": "The Arts; Theater",
-      "of": "fd54dc7a",
-      "at": [
-        "providence-day:catalog.camps[10].categoryLabel",
-        "providence-day:catalog.camps[11].categoryLabel",
-        "providence-day:catalog.camps[12].categoryLabel",
-        "providence-day:catalog.camps[13].categoryLabel"
-      ],
-      "t": "कला; थिएटर"
-    },
-    {
-      "text": "S2, S6",
-      "of": "6c8eb5b1",
-      "at": [
-        "providence-day:catalog.camps[10].weeks"
-      ],
-      "t": "S2, S6"
-    },
-    {
-      "text": "One-week musical production camp.",
-      "of": "1cfbb642",
-      "at": [
-        "providence-day:catalog.camps[11].desc",
-        "providence-day:catalog.camps[12].desc",
-        "providence-day:catalog.camps[13].desc"
-      ],
-      "t": "एक सप्ताह का म्यूज़िकल प्रोडक्शन कैंप।"
-    },
-    {
-      "text": "S8",
-      "of": "0f0211ee",
-      "at": [
-        "providence-day:catalog.camps[11].weeks",
-        "providence-day:catalog.camps[51].weeks",
-        "providence-day:catalog.camps[61].weeks"
-      ],
-      "t": "S8"
-    },
-    {
-      "text": "S1",
-      "of": "080206e9",
-      "at": [
-        "providence-day:catalog.camps[13].weeks",
-        "providence-day:catalog.camps[15].weeks",
-        "providence-day:catalog.camps[39].weeks",
-        "providence-day:catalog.camps[43].weeks",
-        "providence-day:catalog.camps[56].weeks",
-        "providence-day:catalog.camps[57].weeks",
-        "providence-day:catalog.camps[59].weeks",
-        "providence-day:catalog.camps[68].weeks"
-      ],
-      "t": "S1"
-    },
-    {
-      "text": "The four-day-week edition of the mini-musical format.",
-      "of": "378798fd",
-      "at": [
-        "providence-day:catalog.camps[14].desc"
-      ],
-      "t": "मिनी-म्यूज़िकल प्रारूप का चार-दिवसीय-सप्ताह संस्करण।"
-    },
-    {
-      "text": "Games & Hobbies; Music; The Arts; Theater",
-      "of": "800585e0",
-      "at": [
-        "providence-day:catalog.camps[14].categoryLabel"
-      ],
-      "t": "गेम्स और शौक; संगीत; कला; थिएटर"
-    },
-    {
-      "text": "S3",
-      "of": "060203c3",
-      "at": [
-        "providence-day:catalog.camps[14].weeks",
-        "providence-day:catalog.camps[27].weeks",
-        "providence-day:catalog.camps[30].weeks",
-        "providence-day:catalog.camps[49].weeks"
-      ],
-      "t": "S3"
-    },
-    {
-      "text": "Full-day music and theater camp for the youngest campers.",
-      "of": "6ac732a6",
-      "at": [
-        "providence-day:catalog.camps[15].desc"
-      ],
-      "t": "सबसे छोटे कैंपरों के लिए पूरे दिन का संगीत और थिएटर कैंप।"
-    },
-    {
-      "text": "The Arts; Music",
-      "of": "75e5289c",
-      "at": [
-        "providence-day:catalog.camps[15].categoryLabel"
-      ],
-      "t": "कला; संगीत"
-    },
-    {
-      "text": "TK-2",
-      "of": "bfb594e7",
-      "at": [
-        "providence-day:catalog.camps[15].gradeLabel"
-      ],
-      "t": "TK-2"
-    },
-    {
-      "text": "New for 2026. Half-day vocal camp.",
-      "of": "464f8ce0",
-      "at": [
-        "providence-day:catalog.camps[16].desc"
-      ],
-      "t": "2026 के लिए नया। आधे दिन का गायन कैंप।"
-    },
-    {
-      "text": "Music",
-      "of": "584a1d74",
-      "at": [
-        "providence-day:catalog.camps[16].categoryLabel",
-        "providence-day:catalog.camps[17].categoryLabel",
-        "providence-day:catalog.camps[18].categoryLabel",
-        "providence-day:catalog.camps[19].categoryLabel",
-        "charlotte-latin:catalog.camps[55].categoryLabel"
-      ],
-      "t": "संगीत"
-    },
-    {
-      "text": "3–8",
-      "of": "77b1ad61",
-      "at": [
-        "providence-day:catalog.camps[16].gradeLabel",
-        "providence-day:catalog.camps[47].gradeLabel"
-      ],
-      "t": "3–8"
-    },
-    {
-      "text": "9am–12pm",
-      "of": "2f2e822f",
-      "at": [
-        "providence-day:catalog.camps[16].hours",
-        "providence-day:catalog.camps[18].hours",
-        "providence-day:catalog.camps[21].hours",
-        "providence-day:catalog.camps[22].hours",
-        "providence-day:catalog.camps[25].hours",
-        "providence-day:catalog.camps[29].hours",
-        "providence-day:catalog.camps[30].hours",
-        "providence-day:catalog.camps[32].hours",
-        "providence-day:catalog.camps[42].hours",
-        "providence-day:catalog.camps[43].hours",
-        "providence-day:catalog.camps[44].hours",
-        "providence-day:catalog.camps[45].hours",
-        "providence-day:catalog.camps[46].hours",
-        "providence-day:catalog.camps[48].hours",
-        "providence-day:catalog.camps[52].hours",
-        "providence-day:catalog.camps[56].hours",
-        "providence-day:catalog.camps[58].hours",
-        "providence-day:catalog.camps[59].hours",
-        "providence-day:catalog.camps[61].hours",
-        "providence-day:catalog.camps[63].hours",
-        "providence-day:catalog.camps[67].hours",
-        "providence-day:catalog.camps[68].hours"
-      ],
-      "t": "9am–12pm"
-    },
-    {
-      "text": "S6",
-      "of": "0902087c",
-      "at": [
-        "providence-day:catalog.camps[16].weeks",
-        "providence-day:catalog.camps[22].weeks",
-        "providence-day:catalog.camps[24].weeks",
-        "providence-day:catalog.camps[31].weeks",
-        "providence-day:catalog.camps[33].weeks"
-      ],
-      "t": "S6"
-    },
-    {
-      "text": "Half-day songwriting workshop for grades 3 to 12.",
-      "of": "c5adf40f",
-      "at": [
-        "providence-day:catalog.camps[17].desc"
-      ],
-      "t": "कक्षा 3 से 12 के लिए आधे दिन की गीत-लेखन कार्यशाला।"
-    },
-    {
-      "text": "3-12",
-      "of": "5e220762",
-      "at": [
-        "providence-day:catalog.camps[17].gradeLabel",
-        "providence-day:catalog.camps[27].gradeLabel"
-      ],
-      "t": "3-12"
+      "t": "4 दिन"
     },
     {
       "text": "1–4pm",
       "of": "2f8be224",
       "at": [
-        "providence-day:catalog.camps[17].hours",
+        "providence-day:catalog.camps[1].hours",
+        "providence-day:catalog.camps[8].hours",
+        "providence-day:catalog.camps[11].hours",
+        "providence-day:catalog.camps[13].hours",
+        "providence-day:catalog.camps[14].hours",
+        "providence-day:catalog.camps[16].hours",
+        "providence-day:catalog.camps[18].hours",
+        "providence-day:catalog.camps[27].hours",
+        "providence-day:catalog.camps[34].hours",
+        "providence-day:catalog.camps[36].hours",
+        "providence-day:catalog.camps[38].hours",
+        "providence-day:catalog.camps[40].hours",
+        "providence-day:catalog.camps[41].hours",
+        "providence-day:catalog.camps[43].hours",
+        "providence-day:catalog.camps[45].hours",
+        "providence-day:catalog.camps[49].hours",
+        "providence-day:catalog.camps[50].hours",
+        "providence-day:catalog.camps[55].hours",
+        "providence-day:catalog.camps[56].hours",
+        "providence-day:catalog.camps[57].hours",
+        "providence-day:catalog.camps[62].hours",
+        "providence-day:catalog.camps[67].hours",
+        "providence-day:catalog.camps[75].hours",
+        "providence-day:catalog.camps[78].hours",
+        "providence-day:catalog.camps[79].hours",
+        "providence-day:catalog.camps[82].hours",
+        "providence-day:catalog.camps[83].hours",
+        "providence-day:catalog.camps[84].hours",
+        "providence-day:catalog.camps[88].hours",
+        "providence-day:catalog.camps[91].hours",
+        "providence-day:catalog.camps[92].hours",
+        "providence-day:catalog.camps[93].hours",
+        "providence-day:catalog.camps[95].hours",
+        "providence-day:catalog.camps[96].hours",
+        "providence-day:catalog.camps[103].hours",
+        "providence-day:catalog.camps[106].hours",
+        "providence-day:catalog.camps[107].hours",
+        "providence-day:catalog.camps[108].hours",
+        "providence-day:catalog.camps[109].hours",
+        "providence-day:catalog.camps[110].hours",
+        "providence-day:catalog.camps[111].hours",
+        "providence-day:catalog.camps[112].hours",
+        "providence-day:catalog.camps[114].hours",
+        "providence-day:catalog.camps[116].hours",
+        "providence-day:catalog.camps[120].hours",
+        "providence-day:catalog.camps[122].hours",
+        "providence-day:catalog.camps[123].hours",
+        "providence-day:catalog.camps[127].hours",
+        "providence-day:catalog.camps[128].hours",
+        "providence-day:catalog.camps[129].hours",
+        "providence-day:catalog.camps[131].hours",
+        "providence-day:catalog.camps[134].hours",
+        "providence-day:catalog.camps[136].hours",
+        "providence-day:catalog.camps[137].hours",
+        "providence-day:catalog.camps[138].hours",
+        "providence-day:catalog.camps[139].hours",
+        "providence-day:catalog.camps[142].hours",
+        "providence-day:catalog.camps[143].hours",
+        "providence-day:catalog.camps[147].hours",
+        "providence-day:catalog.camps[148].hours",
+        "providence-day:catalog.camps[149].hours",
+        "providence-day:catalog.camps[153].hours",
+        "providence-day:catalog.camps[165].hours",
+        "providence-day:catalog.camps[169].hours",
+        "providence-day:catalog.camps[170].hours",
+        "providence-day:catalog.camps[171].hours",
+        "providence-day:catalog.camps[172].hours",
+        "providence-day:catalog.camps[179].hours",
+        "providence-day:catalog.camps[185].hours",
+        "providence-day:catalog.camps[187].hours",
+        "providence-day:catalog.camps[188].hours",
+        "providence-day:catalog.camps[189].hours",
+        "providence-day:catalog.camps[190].hours",
+        "providence-day:catalog.camps[192].hours"
+      ],
+      "t": "1–4pm"
+    },
+    {
+      "text": "S3",
+      "of": "060203c3",
+      "at": [
+        "providence-day:catalog.camps[1].weeks",
+        "providence-day:catalog.camps[2].weeks",
+        "providence-day:catalog.camps[4].weeks",
+        "providence-day:catalog.camps[12].weeks",
+        "providence-day:catalog.camps[19].weeks",
+        "providence-day:catalog.camps[48].weeks",
+        "providence-day:catalog.camps[57].weeks",
+        "providence-day:catalog.camps[71].weeks",
+        "providence-day:catalog.camps[81].weeks",
+        "providence-day:catalog.camps[84].weeks",
+        "providence-day:catalog.camps[86].weeks",
+        "providence-day:catalog.camps[103].weeks",
+        "providence-day:catalog.camps[105].weeks",
+        "providence-day:catalog.camps[122].weeks",
+        "providence-day:catalog.camps[130].weeks",
+        "providence-day:catalog.camps[137].weeks",
+        "providence-day:catalog.camps[144].weeks",
+        "providence-day:catalog.camps[159].weeks",
+        "providence-day:catalog.camps[172].weeks",
+        "providence-day:catalog.camps[176].weeks"
+      ],
+      "t": "S3"
+    },
+    {
+      "text": "Hitting and fielding drills, including work in the batting cage.",
+      "of": "4d30c81e",
+      "at": [
+        "providence-day:catalog.camps[2].desc",
+        "providence-day:catalog.camps[3].desc"
+      ],
+      "t": "बैटिंग और फ़ील्डिंग के अभ्यास, बैटिंग केज में अभ्यास सहित।"
+    },
+    {
+      "text": "1-7",
+      "of": "e63fd57c",
+      "at": [
+        "providence-day:catalog.camps[2].gradeLabel",
+        "providence-day:catalog.camps[3].gradeLabel"
+      ],
+      "t": "1-7"
+    },
+    {
+      "text": "Acrylic painting on canvas and pastel techniques for high school artists.",
+      "of": "2c069029",
+      "at": [
+        "providence-day:catalog.camps[4].desc"
+      ],
+      "t": "हाई स्कूल के कलाकारों के लिए कैनवास पर एक्रेलिक पेंटिंग और पेस्टल की तकनीकें।"
+    },
+    {
+      "text": "Academic Enrichment; The Arts",
+      "of": "0e770b87",
+      "at": [
+        "providence-day:catalog.camps[4].categoryLabel"
+      ],
+      "t": "शैक्षणिक संवर्धन; कला"
+    },
+    {
+      "text": "9-12",
+      "of": "2ae7db04",
+      "at": [
+        "providence-day:catalog.camps[4].gradeLabel",
+        "cannon:catalog.camps[6].gradeLabel",
+        "cannon:catalog.camps[7].gradeLabel",
+        "cannon:catalog.camps[42].gradeLabel"
+      ],
+      "t": "9-12"
+    },
+    {
+      "text": "Designing and building model systems for a space mission.",
+      "of": "15009dcb",
+      "at": [
+        "providence-day:catalog.camps[5].desc"
+      ],
+      "t": "अंतरिक्ष मिशन के लिए मॉडल सिस्टम डिज़ाइन करना और बनाना।"
+    },
+    {
+      "text": "2-5",
+      "of": "bb16a767",
+      "at": [
+        "providence-day:catalog.camps[5].gradeLabel",
+        "providence-day:catalog.camps[146].gradeLabel",
+        "providence-day:catalog.camps[164].gradeLabel",
+        "providence-day:catalog.camps[165].gradeLabel"
+      ],
+      "t": "2-5"
+    },
+    {
+      "text": "S6",
+      "of": "0902087c",
+      "at": [
+        "providence-day:catalog.camps[5].weeks",
+        "providence-day:catalog.camps[17].weeks",
+        "providence-day:catalog.camps[18].weeks",
+        "providence-day:catalog.camps[37].weeks",
+        "providence-day:catalog.camps[38].weeks",
+        "providence-day:catalog.camps[39].weeks",
+        "providence-day:catalog.camps[40].weeks",
+        "providence-day:catalog.camps[70].weeks",
+        "providence-day:catalog.camps[73].weeks",
+        "providence-day:catalog.camps[111].weeks",
+        "providence-day:catalog.camps[134].weeks",
+        "providence-day:catalog.camps[146].weeks",
+        "providence-day:catalog.camps[160].weeks",
+        "providence-day:catalog.camps[161].weeks",
+        "providence-day:catalog.camps[182].weeks",
+        "providence-day:catalog.camps[184].weeks"
+      ],
+      "t": "S6"
+    },
+    {
+      "text": "A girls-only camp on handling middle school friendships with confidence.",
+      "of": "4a20e0a7",
+      "at": [
+        "providence-day:catalog.camps[6].desc"
+      ],
+      "t": "केवल लड़कियों का कैंप, जिसमें मिडिल स्कूल की दोस्तियों को आत्मविश्वास से संभालना सिखाया जाता है।"
+    },
+    {
+      "text": "Wellness",
+      "of": "72e2afee",
+      "at": [
+        "providence-day:catalog.camps[6].categoryLabel",
+        "providence-day:catalog.camps[192].categoryLabel"
+      ],
+      "t": "वेलनेस"
+    },
+    {
+      "text": "5-8",
+      "of": "c1e0f1ed",
+      "at": [
+        "providence-day:catalog.camps[6].gradeLabel",
+        "providence-day:catalog.camps[105].gradeLabel",
+        "providence-day:catalog.camps[106].gradeLabel",
+        "providence-day:catalog.camps[118].gradeLabel",
+        "providence-day:catalog.camps[120].gradeLabel",
+        "providence-day:catalog.camps[152].gradeLabel"
+      ],
+      "t": "5-8"
+    },
+    {
+      "text": "9am–4pm",
+      "of": "a4c4d0ea",
+      "at": [
+        "providence-day:catalog.camps[6].hours",
+        "providence-day:catalog.camps[12].hours",
         "providence-day:catalog.camps[19].hours",
         "providence-day:catalog.camps[20].hours",
         "providence-day:catalog.camps[23].hours",
         "providence-day:catalog.camps[24].hours",
-        "providence-day:catalog.camps[26].hours",
         "providence-day:catalog.camps[28].hours",
-        "providence-day:catalog.camps[35].hours",
-        "providence-day:catalog.camps[36].hours",
+        "providence-day:catalog.camps[29].hours",
+        "providence-day:catalog.camps[30].hours",
+        "providence-day:catalog.camps[31].hours",
+        "providence-day:catalog.camps[37].hours",
+        "providence-day:catalog.camps[42].hours",
         "providence-day:catalog.camps[47].hours",
-        "providence-day:catalog.camps[49].hours",
+        "providence-day:catalog.camps[48].hours",
+        "providence-day:catalog.camps[52].hours",
         "providence-day:catalog.camps[53].hours",
-        "providence-day:catalog.camps[54].hours",
-        "providence-day:catalog.camps[55].hours",
-        "providence-day:catalog.camps[57].hours",
         "providence-day:catalog.camps[60].hours",
+        "providence-day:catalog.camps[61].hours",
         "providence-day:catalog.camps[64].hours",
-        "providence-day:catalog.camps[65].hours",
-        "providence-day:catalog.camps[66].hours",
-        "providence-day:catalog.camps[69].hours"
+        "providence-day:catalog.camps[69].hours",
+        "providence-day:catalog.camps[71].hours",
+        "providence-day:catalog.camps[73].hours",
+        "providence-day:catalog.camps[85].hours",
+        "providence-day:catalog.camps[87].hours",
+        "providence-day:catalog.camps[98].hours",
+        "providence-day:catalog.camps[99].hours",
+        "providence-day:catalog.camps[100].hours",
+        "providence-day:catalog.camps[113].hours",
+        "providence-day:catalog.camps[133].hours",
+        "providence-day:catalog.camps[140].hours",
+        "providence-day:catalog.camps[152].hours",
+        "providence-day:catalog.camps[158].hours",
+        "providence-day:catalog.camps[160].hours",
+        "providence-day:catalog.camps[161].hours",
+        "providence-day:catalog.camps[176].hours",
+        "providence-day:catalog.camps[178].hours"
       ],
-      "t": "1–4pm"
+      "t": "9am–4pm"
+    },
+    {
+      "text": "S4, S5",
+      "of": "3aad45a6",
+      "at": [
+        "providence-day:catalog.camps[6].weeks",
+        "providence-day:catalog.camps[94].weeks",
+        "providence-day:catalog.camps[120].weeks",
+        "providence-day:catalog.camps[183].weeks"
+      ],
+      "t": "S4, S5"
+    },
+    {
+      "text": "Safe Sitter® training in skills for staying home alone and babysitting younger children.",
+      "of": "ca57e91d",
+      "at": [
+        "providence-day:catalog.camps[7].desc",
+        "providence-day:catalog.camps[8].desc"
+      ],
+      "t": "Safe Sitter® प्रशिक्षण: घर पर अकेले रहने और छोटे बच्चों की देखभाल (बेबीसिटिंग) के कौशल।"
+    },
+    {
+      "text": "Academic Enrichment; Games & Hobbies; Service",
+      "of": "e1e83dad",
+      "at": [
+        "providence-day:catalog.camps[7].categoryLabel",
+        "providence-day:catalog.camps[8].categoryLabel"
+      ],
+      "t": "शैक्षणिक संवर्धन; गेम्स और शौक; सेवा"
+    },
+    {
+      "text": "6-8",
+      "of": "8267f27c",
+      "at": [
+        "providence-day:catalog.camps[7].gradeLabel",
+        "providence-day:catalog.camps[8].gradeLabel",
+        "providence-day:catalog.camps[30].gradeLabel",
+        "providence-day:catalog.camps[31].gradeLabel",
+        "providence-day:catalog.camps[90].gradeLabel",
+        "providence-day:catalog.camps[131].gradeLabel",
+        "providence-day:catalog.camps[163].gradeLabel",
+        "providence-day:catalog.camps[176].gradeLabel",
+        "providence-day:catalog.camps[181].gradeLabel",
+        "cannon:catalog.camps[43].gradeLabel"
+      ],
+      "t": "6-8"
+    },
+    {
+      "text": "S1",
+      "of": "080206e9",
+      "at": [
+        "providence-day:catalog.camps[7].weeks",
+        "providence-day:catalog.camps[8].weeks",
+        "providence-day:catalog.camps[16].weeks",
+        "providence-day:catalog.camps[21].weeks",
+        "providence-day:catalog.camps[25].weeks",
+        "providence-day:catalog.camps[27].weeks",
+        "providence-day:catalog.camps[28].weeks",
+        "providence-day:catalog.camps[30].weeks",
+        "providence-day:catalog.camps[33].weeks",
+        "providence-day:catalog.camps[35].weeks",
+        "providence-day:catalog.camps[41].weeks",
+        "providence-day:catalog.camps[50].weeks",
+        "providence-day:catalog.camps[66].weeks",
+        "providence-day:catalog.camps[77].weeks",
+        "providence-day:catalog.camps[79].weeks",
+        "providence-day:catalog.camps[85].weeks",
+        "providence-day:catalog.camps[96].weeks",
+        "providence-day:catalog.camps[99].weeks",
+        "providence-day:catalog.camps[104].weeks",
+        "providence-day:catalog.camps[114].weeks",
+        "providence-day:catalog.camps[140].weeks",
+        "providence-day:catalog.camps[148].weeks",
+        "providence-day:catalog.camps[156].weeks",
+        "providence-day:catalog.camps[167].weeks",
+        "providence-day:catalog.camps[169].weeks",
+        "providence-day:catalog.camps[177].weeks"
+      ],
+      "t": "S1"
+    },
+    {
+      "text": "Outdoor learning with soil, sticks, mud and water.",
+      "of": "93aa9a9f",
+      "at": [
+        "providence-day:catalog.camps[9].desc"
+      ],
+      "t": "मिट्टी, टहनियों, कीचड़ और पानी के साथ बाहर सीखना।"
+    },
+    {
+      "text": "Academic Enrichment; STEM; Wellness",
+      "of": "a24aa0d5",
+      "at": [
+        "providence-day:catalog.camps[9].categoryLabel",
+        "providence-day:catalog.camps[181].categoryLabel"
+      ],
+      "t": "शैक्षणिक संवर्धन; STEM; वेलनेस"
+    },
+    {
+      "text": "TK, K",
+      "of": "2a6f12ed",
+      "at": [
+        "providence-day:catalog.camps[9].gradeLabel",
+        "providence-day:catalog.camps[102].gradeLabel",
+        "providence-day:catalog.camps[132].gradeLabel"
+      ],
+      "t": "TK, K"
+    },
+    {
+      "text": "S7, S9",
+      "of": "2ceae093",
+      "at": [
+        "providence-day:catalog.camps[9].weeks"
+      ],
+      "t": "S7, S9"
+    },
+    {
+      "text": "Twisting balloons into animals, from dogs and cats to octopuses.",
+      "of": "dc13ae46",
+      "at": [
+        "providence-day:catalog.camps[10].desc"
+      ],
+      "t": "गुब्बारों को मोड़कर जानवर बनाना, कुत्ते और बिल्ली से लेकर ऑक्टोपस तक।"
+    },
+    {
+      "text": "Games & Hobbies",
+      "of": "591ed876",
+      "at": [
+        "providence-day:catalog.camps[10].categoryLabel",
+        "providence-day:catalog.camps[39].categoryLabel",
+        "providence-day:catalog.camps[49].categoryLabel",
+        "providence-day:catalog.camps[99].categoryLabel",
+        "providence-day:catalog.camps[100].categoryLabel",
+        "providence-day:catalog.camps[108].categoryLabel",
+        "providence-day:catalog.camps[128].categoryLabel",
+        "providence-day:catalog.camps[129].categoryLabel",
+        "providence-day:catalog.camps[144].categoryLabel",
+        "providence-day:catalog.camps[145].categoryLabel"
+      ],
+      "t": "गेम्स और शौक"
+    },
+    {
+      "text": "3-8",
+      "of": "cb48755f",
+      "at": [
+        "providence-day:catalog.camps[10].gradeLabel",
+        "providence-day:catalog.camps[27].gradeLabel",
+        "providence-day:catalog.camps[95].gradeLabel",
+        "providence-day:catalog.camps[107].gradeLabel",
+        "providence-day:catalog.camps[113].gradeLabel",
+        "providence-day:catalog.camps[180].gradeLabel"
+      ],
+      "t": "3-8"
     },
     {
       "text": "S2",
       "of": "05020230",
       "at": [
-        "providence-day:catalog.camps[17].weeks",
-        "providence-day:catalog.camps[18].weeks",
-        "providence-day:catalog.camps[19].weeks",
+        "providence-day:catalog.camps[10].weeks",
+        "providence-day:catalog.camps[22].weeks",
+        "providence-day:catalog.camps[26].weeks",
         "providence-day:catalog.camps[32].weeks",
-        "providence-day:catalog.camps[54].weeks",
-        "providence-day:catalog.camps[63].weeks"
+        "providence-day:catalog.camps[36].weeks",
+        "providence-day:catalog.camps[46].weeks",
+        "providence-day:catalog.camps[62].weeks",
+        "providence-day:catalog.camps[64].weeks",
+        "providence-day:catalog.camps[72].weeks",
+        "providence-day:catalog.camps[83].weeks",
+        "providence-day:catalog.camps[100].weeks",
+        "providence-day:catalog.camps[123].weeks",
+        "providence-day:catalog.camps[139].weeks",
+        "providence-day:catalog.camps[149].weeks",
+        "providence-day:catalog.camps[153].weeks",
+        "providence-day:catalog.camps[155].weeks",
+        "providence-day:catalog.camps[157].weeks",
+        "providence-day:catalog.camps[191].weeks"
       ],
       "t": "S2"
     },
     {
-      "text": "Half-day guitar camp.",
-      "of": "f1383046",
+      "text": "A week of Paris culture and creative projects; no French needed.",
+      "of": "3f12d4d1",
       "at": [
+        "providence-day:catalog.camps[11].desc"
+      ],
+      "t": "पेरिस की संस्कृति और रचनात्मक प्रोजेक्ट्स का एक सप्ताह; फ़्रेंच आना ज़रूरी नहीं।"
+    },
+    {
+      "text": "Games & Hobbies; The Arts",
+      "of": "d3d1f13e",
+      "at": [
+        "providence-day:catalog.camps[11].categoryLabel",
+        "providence-day:catalog.camps[32].categoryLabel",
+        "providence-day:catalog.camps[35].categoryLabel",
+        "providence-day:catalog.camps[40].categoryLabel",
+        "providence-day:catalog.camps[43].categoryLabel",
+        "providence-day:catalog.camps[44].categoryLabel",
+        "providence-day:catalog.camps[46].categoryLabel",
+        "providence-day:catalog.camps[48].categoryLabel",
+        "providence-day:catalog.camps[51].categoryLabel",
+        "providence-day:catalog.camps[54].categoryLabel",
+        "providence-day:catalog.camps[55].categoryLabel",
+        "providence-day:catalog.camps[56].categoryLabel",
+        "providence-day:catalog.camps[57].categoryLabel",
+        "providence-day:catalog.camps[58].categoryLabel",
+        "providence-day:catalog.camps[59].categoryLabel",
+        "providence-day:catalog.camps[63].categoryLabel",
+        "providence-day:catalog.camps[70].categoryLabel",
+        "providence-day:catalog.camps[76].categoryLabel",
+        "providence-day:catalog.camps[81].categoryLabel",
+        "providence-day:catalog.camps[82].categoryLabel",
+        "providence-day:catalog.camps[90].categoryLabel",
+        "providence-day:catalog.camps[122].categoryLabel",
+        "providence-day:catalog.camps[123].categoryLabel",
+        "providence-day:catalog.camps[148].categoryLabel",
+        "providence-day:catalog.camps[149].categoryLabel",
+        "providence-day:catalog.camps[156].categoryLabel",
+        "providence-day:catalog.camps[157].categoryLabel",
+        "providence-day:catalog.camps[167].categoryLabel",
+        "providence-day:catalog.camps[168].categoryLabel",
+        "providence-day:catalog.camps[169].categoryLabel",
+        "providence-day:catalog.camps[170].categoryLabel"
+      ],
+      "t": "गेम्स और शौक; कला"
+    },
+    {
+      "text": "2-6",
+      "of": "bc16a8fa",
+      "at": [
+        "providence-day:catalog.camps[11].gradeLabel",
+        "providence-day:catalog.camps[36].gradeLabel",
+        "providence-day:catalog.camps[38].gradeLabel",
+        "providence-day:catalog.camps[45].gradeLabel",
+        "providence-day:catalog.camps[46].gradeLabel",
+        "providence-day:catalog.camps[56].gradeLabel",
+        "providence-day:catalog.camps[57].gradeLabel",
+        "providence-day:catalog.camps[58].gradeLabel",
+        "providence-day:catalog.camps[59].gradeLabel",
+        "providence-day:catalog.camps[63].gradeLabel",
+        "providence-day:catalog.camps[70].gradeLabel",
+        "providence-day:catalog.camps[77].gradeLabel",
+        "providence-day:catalog.camps[78].gradeLabel",
+        "providence-day:catalog.camps[79].gradeLabel",
+        "providence-day:catalog.camps[80].gradeLabel",
+        "providence-day:catalog.camps[81].gradeLabel",
+        "providence-day:catalog.camps[82].gradeLabel",
+        "providence-day:catalog.camps[96].gradeLabel",
+        "providence-day:catalog.camps[150].gradeLabel",
+        "providence-day:catalog.camps[151].gradeLabel",
+        "providence-day:catalog.camps[178].gradeLabel"
+      ],
+      "t": "2-6"
+    },
+    {
+      "text": "S5, S7",
+      "of": "0c46d6d3",
+      "at": [
+        "providence-day:catalog.camps[11].weeks",
+        "providence-day:catalog.camps[88].weeks"
+      ],
+      "t": "S5, S7"
+    },
+    {
+      "text": "Building LEGO scenes, then turning them into short films.",
+      "of": "11be37a6",
+      "at": [
+        "providence-day:catalog.camps[12].desc"
+      ],
+      "t": "LEGO दृश्य बनाना, फिर उनसे छोटी फ़िल्में बनाना।"
+    },
+    {
+      "text": "Academic Enrichment; Games & Hobbies; STEM",
+      "of": "6c9d3263",
+      "at": [
+        "providence-day:catalog.camps[12].categoryLabel",
+        "providence-day:catalog.camps[16].categoryLabel",
+        "providence-day:catalog.camps[17].categoryLabel",
+        "providence-day:catalog.camps[18].categoryLabel",
+        "providence-day:catalog.camps[120].categoryLabel",
+        "providence-day:catalog.camps[131].categoryLabel",
+        "providence-day:catalog.camps[134].categoryLabel",
+        "providence-day:catalog.camps[135].categoryLabel",
+        "providence-day:catalog.camps[136].categoryLabel",
+        "providence-day:catalog.camps[163].categoryLabel",
+        "providence-day:catalog.camps[179].categoryLabel",
+        "providence-day:catalog.camps[184].categoryLabel",
+        "providence-day:catalog.camps[185].categoryLabel",
+        "providence-day:catalog.camps[186].categoryLabel",
+        "providence-day:catalog.camps[187].categoryLabel",
+        "providence-day:catalog.camps[188].categoryLabel",
+        "providence-day:catalog.camps[189].categoryLabel"
+      ],
+      "t": "शैक्षणिक संवर्धन; गेम्स और शौक; STEM"
+    },
+    {
+      "text": "2-7",
+      "of": "bd16aa8d",
+      "at": [
+        "providence-day:catalog.camps[12].gradeLabel",
+        "providence-day:catalog.camps[35].gradeLabel",
+        "providence-day:catalog.camps[37].gradeLabel",
+        "providence-day:catalog.camps[41].gradeLabel",
+        "providence-day:catalog.camps[42].gradeLabel",
+        "providence-day:catalog.camps[47].gradeLabel",
+        "providence-day:catalog.camps[48].gradeLabel",
+        "providence-day:catalog.camps[51].gradeLabel",
+        "providence-day:catalog.camps[54].gradeLabel",
+        "providence-day:catalog.camps[55].gradeLabel",
+        "providence-day:catalog.camps[60].gradeLabel",
+        "providence-day:catalog.camps[61].gradeLabel",
+        "providence-day:catalog.camps[62].gradeLabel",
+        "providence-day:catalog.camps[64].gradeLabel",
+        "providence-day:catalog.camps[69].gradeLabel",
+        "providence-day:catalog.camps[71].gradeLabel",
+        "providence-day:catalog.camps[73].gradeLabel",
+        "providence-day:catalog.camps[76].gradeLabel",
+        "providence-day:catalog.camps[85].gradeLabel",
+        "providence-day:catalog.camps[87].gradeLabel",
+        "providence-day:catalog.camps[108].gradeLabel",
+        "providence-day:catalog.camps[116].gradeLabel",
+        "providence-day:catalog.camps[144].gradeLabel",
+        "providence-day:catalog.camps[145].gradeLabel",
+        "providence-day:catalog.camps[172].gradeLabel",
+        "providence-day:catalog.camps[173].gradeLabel"
+      ],
+      "t": "2-7"
+    },
+    {
+      "text": "Minecraft play used to practice teamwork and making friends.",
+      "of": "89782e54",
+      "at": [
+        "providence-day:catalog.camps[13].desc",
+        "providence-day:catalog.camps[14].desc",
+        "providence-day:catalog.camps[15].desc"
+      ],
+      "t": "टीमवर्क और दोस्ती करना सीखने के लिए Minecraft खेलना।"
+    },
+    {
+      "text": "Games & Hobbies; STEM",
+      "of": "5b59d148",
+      "at": [
+        "providence-day:catalog.camps[13].categoryLabel",
+        "providence-day:catalog.camps[14].categoryLabel",
+        "providence-day:catalog.camps[15].categoryLabel",
+        "providence-day:catalog.camps[21].categoryLabel",
+        "providence-day:catalog.camps[22].categoryLabel",
+        "providence-day:catalog.camps[73].categoryLabel",
+        "providence-day:catalog.camps[118].categoryLabel",
+        "providence-day:catalog.camps[133].categoryLabel",
+        "providence-day:catalog.camps[147].categoryLabel"
+      ],
+      "t": "गेम्स और शौक; STEM"
+    },
+    {
+      "text": "2-9",
+      "of": "af169483",
+      "at": [
+        "providence-day:catalog.camps[13].gradeLabel",
+        "providence-day:catalog.camps[14].gradeLabel",
+        "providence-day:catalog.camps[15].gradeLabel"
+      ],
+      "t": "2-9"
+    },
+    {
+      "text": "S2, S5",
+      "of": "698eb0f8",
+      "at": [
+        "providence-day:catalog.camps[13].weeks",
+        "providence-day:catalog.camps[132].weeks"
+      ],
+      "t": "S2, S5"
+    },
+    {
+      "text": "S8",
+      "of": "0f0211ee",
+      "at": [
+        "providence-day:catalog.camps[14].weeks",
+        "providence-day:catalog.camps[15].weeks",
+        "providence-day:catalog.camps[34].weeks",
+        "providence-day:catalog.camps[47].weeks",
+        "providence-day:catalog.camps[49].weeks",
+        "providence-day:catalog.camps[58].weeks",
+        "providence-day:catalog.camps[65].weeks",
+        "providence-day:catalog.camps[82].weeks",
+        "providence-day:catalog.camps[87].weeks",
+        "providence-day:catalog.camps[101].weeks",
+        "providence-day:catalog.camps[115].weeks",
+        "providence-day:catalog.camps[141].weeks",
+        "providence-day:catalog.camps[142].weeks",
+        "providence-day:catalog.camps[143].weeks",
+        "providence-day:catalog.camps[151].weeks",
+        "providence-day:catalog.camps[163].weeks",
+        "providence-day:catalog.camps[189].weeks",
+        "providence-day:catalog.camps[190].weeks"
+      ],
+      "t": "S8"
+    },
+    {
+      "text": "A hands-on early engineering camp built around marble-run maze kits.",
+      "of": "18ff3737",
+      "at": [
+        "providence-day:catalog.camps[16].desc",
+        "providence-day:catalog.camps[17].desc",
         "providence-day:catalog.camps[18].desc"
       ],
-      "t": "आधे दिन का गिटार कैंप।"
+      "t": "मार्बल-रन भूलभुलैया किट पर आधारित, हाथों से करके सीखने वाला शुरुआती इंजीनियरिंग कैंप।"
     },
     {
-      "text": "2-8",
-      "of": "ae1692f0",
+      "text": "TK-2",
+      "of": "bfb594e7",
       "at": [
-        "providence-day:catalog.camps[18].gradeLabel"
+        "providence-day:catalog.camps[16].gradeLabel",
+        "providence-day:catalog.camps[17].gradeLabel",
+        "providence-day:catalog.camps[18].gradeLabel",
+        "providence-day:catalog.camps[88].gradeLabel",
+        "providence-day:catalog.camps[114].gradeLabel",
+        "providence-day:catalog.camps[115].gradeLabel",
+        "providence-day:catalog.camps[139].gradeLabel",
+        "providence-day:catalog.camps[143].gradeLabel"
       ],
-      "t": "2-8"
+      "t": "TK-2"
     },
     {
-      "text": "Ukulele camp for the youngest players.",
-      "of": "0e077201",
+      "text": "A full day: half mathematics, half robotics and coding.",
+      "of": "fb34375d",
       "at": [
-        "providence-day:catalog.camps[19].desc"
-      ],
-      "t": "सबसे छोटे बच्चों के लिए यूकुलेले कैंप।"
-    },
-    {
-      "text": "K-3",
-      "of": "066838e2",
-      "at": [
-        "providence-day:catalog.camps[19].gradeLabel"
-      ],
-      "t": "K-3"
-    },
-    {
-      "text": "New for 2026. Audition preparation for older singers.",
-      "of": "393d2982",
-      "at": [
+        "providence-day:catalog.camps[19].desc",
         "providence-day:catalog.camps[20].desc"
       ],
-      "t": "2026 के लिए नया। बड़े गायकों के लिए ऑडिशन की तैयारी।"
+      "t": "पूरा दिन: आधा गणित, आधा रोबोटिक्स और कोडिंग।"
     },
     {
-      "text": "Music; The Arts",
-      "of": "5334f480",
+      "text": "1-6",
+      "of": "e73fd70f",
       "at": [
-        "providence-day:catalog.camps[20].categoryLabel"
+        "providence-day:catalog.camps[19].gradeLabel",
+        "providence-day:catalog.camps[20].gradeLabel",
+        "providence-day:catalog.camps[166].gradeLabel",
+        "providence-day:catalog.camps[192].gradeLabel"
       ],
-      "t": "संगीत; कला"
+      "t": "1-6"
+    },
+    {
+      "text": "S5",
+      "of": "0c020d35",
+      "at": [
+        "providence-day:catalog.camps[20].weeks",
+        "providence-day:catalog.camps[51].weeks",
+        "providence-day:catalog.camps[55].weeks",
+        "providence-day:catalog.camps[56].weeks",
+        "providence-day:catalog.camps[60].weeks",
+        "providence-day:catalog.camps[63].weeks",
+        "providence-day:catalog.camps[68].weeks",
+        "providence-day:catalog.camps[75].weeks",
+        "providence-day:catalog.camps[90].weeks",
+        "providence-day:catalog.camps[110].weeks",
+        "providence-day:catalog.camps[117].weeks",
+        "providence-day:catalog.camps[135].weeks",
+        "providence-day:catalog.camps[171].weeks"
+      ],
+      "t": "S5"
+    },
+    {
+      "text": "An escape room in a box: campers solve clues and decode messages to open it.",
+      "of": "ca5dae06",
+      "at": [
+        "providence-day:catalog.camps[21].desc",
+        "providence-day:catalog.camps[22].desc"
+      ],
+      "t": "डिब्बे में एस्केप रूम: कैंपर सुराग सुलझाते हैं और संदेश डिकोड करके उसे खोलते हैं।"
+    },
+    {
+      "text": "3-5",
+      "of": "ce487a18",
+      "at": [
+        "providence-day:catalog.camps[21].gradeLabel",
+        "providence-day:catalog.camps[22].gradeLabel",
+        "providence-day:catalog.camps[89].gradeLabel",
+        "providence-day:catalog.camps[133].gradeLabel"
+      ],
+      "t": "3-5"
+    },
+    {
+      "text": "A classic full-day camp of games and activities.",
+      "of": "567d4f33",
+      "at": [
+        "providence-day:catalog.camps[23].desc",
+        "providence-day:catalog.camps[24].desc"
+      ],
+      "t": "खेलों और गतिविधियों वाला एक क्लासिक पूरे दिन का कैंप।"
+    },
+    {
+      "text": "Traditional Day Camp",
+      "of": "75e94261",
+      "at": [
+        "providence-day:catalog.camps[23].categoryLabel",
+        "providence-day:catalog.camps[24].categoryLabel",
+        "providence-day:catalog.camps[28].categoryLabel",
+        "providence-day:catalog.camps[29].categoryLabel",
+        "providence-day:catalog.camps[30].categoryLabel",
+        "providence-day:catalog.camps[31].categoryLabel"
+      ],
+      "t": "पारंपरिक डे कैंप"
+    },
+    {
+      "text": "TK-5",
+      "of": "bcb5902e",
+      "at": [
+        "providence-day:catalog.camps[23].gradeLabel",
+        "providence-day:catalog.camps[24].gradeLabel",
+        "providence-day:catalog.camps[28].gradeLabel",
+        "providence-day:catalog.camps[29].gradeLabel",
+        "providence-day:catalog.camps[92].gradeLabel",
+        "providence-day:catalog.camps[93].gradeLabel",
+        "providence-day:catalog.camps[94].gradeLabel",
+        "providence-day:catalog.camps[124].gradeLabel"
+      ],
+      "t": "TK-5"
+    },
+    {
+      "text": "S3, S6",
+      "of": "e216921e",
+      "at": [
+        "providence-day:catalog.camps[23].weeks",
+        "providence-day:catalog.camps[92].weeks",
+        "providence-day:catalog.camps[102].weeks",
+        "providence-day:catalog.camps[185].weeks"
+      ],
+      "t": "S3, S6"
+    },
+    {
+      "text": "S4, S7",
+      "of": "38ad4280",
+      "at": [
+        "providence-day:catalog.camps[24].weeks"
+      ],
+      "t": "S4, S7"
+    },
+    {
+      "text": "Tennis basics with the school's head tennis coach, from warm-ups and strokes to scoring.",
+      "of": "1a5871ef",
+      "at": [
+        "providence-day:catalog.camps[25].desc",
+        "providence-day:catalog.camps[26].desc"
+      ],
+      "t": "स्कूल के मुख्य टेनिस कोच के साथ टेनिस की बुनियादी बातें, वार्म-अप और स्ट्रोक से लेकर स्कोरिंग तक।"
+    },
+    {
+      "text": "TK-4",
+      "of": "bdb591c1",
+      "at": [
+        "providence-day:catalog.camps[25].gradeLabel",
+        "providence-day:catalog.camps[26].gradeLabel"
+      ],
+      "t": "TK-4"
+    },
+    {
+      "text": "A skill-focused, competitive basketball camp.",
+      "of": "50d6db0a",
+      "at": [
+        "providence-day:catalog.camps[27].desc"
+      ],
+      "t": "कौशल पर केंद्रित, प्रतिस्पर्धी बास्केटबॉल कैंप।"
+    },
+    {
+      "text": "The school's traditional full-day camp: old-school summer play in a relaxed setting.",
+      "of": "b99cf260",
+      "at": [
+        "providence-day:catalog.camps[28].desc",
+        "providence-day:catalog.camps[29].desc"
+      ],
+      "t": "स्कूल का पारंपरिक पूरे दिन का कैंप: आरामदायक माहौल में पुराने अंदाज़ की गर्मियों वाली मौज-मस्ती।"
+    },
+    {
+      "text": "S2, S5, S8, S9",
+      "of": "7384fa6b",
+      "at": [
+        "providence-day:catalog.camps[29].weeks",
+        "providence-day:catalog.camps[31].weeks"
+      ],
+      "t": "S2, S5, S8, S9"
+    },
+    {
+      "text": "A middle-school leadership version of Charger Chill Day Camp.",
+      "of": "590ec2db",
+      "at": [
+        "providence-day:catalog.camps[30].desc",
+        "providence-day:catalog.camps[31].desc"
+      ],
+      "t": "Charger Chill Day Camp का मिडिल-स्कूल नेतृत्व संस्करण।"
+    },
+    {
+      "text": "Learning to crochet with a longtime art and sewing teacher.",
+      "of": "e4a4990b",
+      "at": [
+        "providence-day:catalog.camps[32].desc"
+      ],
+      "t": "कला और सिलाई की लंबे समय से पढ़ा रही शिक्षिका के साथ क्रोशिया सीखना।"
+    },
+    {
+      "text": "3-7",
+      "of": "d0487d3e",
+      "at": [
+        "providence-day:catalog.camps[32].gradeLabel"
+      ],
+      "t": "3-7"
+    },
+    {
+      "text": "An introduction to wrestling with the school's wrestling staff.",
+      "of": "a94279e0",
+      "at": [
+        "providence-day:catalog.camps[33].desc"
+      ],
+      "t": "स्कूल के कुश्ती स्टाफ़ के साथ कुश्ती का परिचय।"
+    },
+    {
+      "text": "1-8",
+      "of": "ed3fe081",
+      "at": [
+        "providence-day:catalog.camps[33].gradeLabel"
+      ],
+      "t": "1-8"
+    },
+    {
+      "text": "Art and traditions from four countries, through hands-on projects.",
+      "of": "dd601739",
+      "at": [
+        "providence-day:catalog.camps[34].desc"
+      ],
+      "t": "हाथों से किए जाने वाले प्रोजेक्ट्स के ज़रिए चार देशों की कला और परंपराएँ।"
+    },
+    {
+      "text": "Academic Enrichment; Games & Hobbies; The Arts",
+      "of": "2941e35d",
+      "at": [
+        "providence-day:catalog.camps[34].categoryLabel",
+        "providence-day:catalog.camps[47].categoryLabel",
+        "providence-day:catalog.camps[104].categoryLabel",
+        "providence-day:catalog.camps[111].categoryLabel",
+        "providence-day:catalog.camps[112].categoryLabel",
+        "providence-day:catalog.camps[182].categoryLabel",
+        "providence-day:catalog.camps[183].categoryLabel",
+        "providence-day:catalog.camps[190].categoryLabel"
+      ],
+      "t": "शैक्षणिक संवर्धन; गेम्स और शौक; कला"
+    },
+    {
+      "text": "1-5",
+      "of": "e83fd8a2",
+      "at": [
+        "providence-day:catalog.camps[34].gradeLabel",
+        "providence-day:catalog.camps[97].gradeLabel",
+        "providence-day:catalog.camps[98].gradeLabel"
+      ],
+      "t": "1-5"
+    },
+    {
+      "text": "A doll-party week of crafts and games for American Girl fans.",
+      "of": "d752159d",
+      "at": [
+        "providence-day:catalog.camps[35].desc"
+      ],
+      "t": "American Girl के प्रशंसकों के लिए शिल्प और खेलों वाला डॉल-पार्टी सप्ताह।"
+    },
+    {
+      "text": "Making cartoons with traditional, 2-D and 3-D animation.",
+      "of": "2365a8a2",
+      "at": [
+        "providence-day:catalog.camps[36].desc"
+      ],
+      "t": "पारंपरिक, 2-D और 3-D एनिमेशन से कार्टून बनाना।"
+    },
+    {
+      "text": "STEM; The Arts",
+      "of": "1a867fdc",
+      "at": [
+        "providence-day:catalog.camps[36].categoryLabel",
+        "providence-day:catalog.camps[137].categoryLabel"
+      ],
+      "t": "STEM; कला"
+    },
+    {
+      "text": "A one-week mini-musical based on Annie.",
+      "of": "251dfb80",
+      "at": [
+        "providence-day:catalog.camps[37].desc"
+      ],
+      "t": "Annie पर आधारित एक सप्ताह का मिनी-म्यूज़िकल।"
+    },
+    {
+      "text": "The Arts; Theater",
+      "of": "fd54dc7a",
+      "at": [
+        "providence-day:catalog.camps[37].categoryLabel",
+        "providence-day:catalog.camps[41].categoryLabel",
+        "providence-day:catalog.camps[42].categoryLabel",
+        "providence-day:catalog.camps[60].categoryLabel",
+        "providence-day:catalog.camps[61].categoryLabel",
+        "providence-day:catalog.camps[69].categoryLabel",
+        "providence-day:catalog.camps[85].categoryLabel",
+        "providence-day:catalog.camps[86].categoryLabel",
+        "providence-day:catalog.camps[87].categoryLabel"
+      ],
+      "t": "कला; थिएटर"
+    },
+    {
+      "text": "Art projects inspired by desserts and baking shows.",
+      "of": "a469fdf9",
+      "at": [
+        "providence-day:catalog.camps[38].desc"
+      ],
+      "t": "मिठाइयों और बेकिंग शो से प्रेरित कला प्रोजेक्ट्स।"
+    },
+    {
+      "text": "Cooking; The Arts",
+      "of": "cbc7e743",
+      "at": [
+        "providence-day:catalog.camps[38].categoryLabel"
+      ],
+      "t": "खाना पकाना; कला"
+    },
+    {
+      "text": "Finding and learning about insects outdoors.",
+      "of": "a77137ea",
+      "at": [
+        "providence-day:catalog.camps[39].desc"
+      ],
+      "t": "बाहर कीड़े-मकोड़े ढूँढ़ना और उनके बारे में सीखना।"
+    },
+    {
+      "text": "TK-1",
+      "of": "c0b5967a",
+      "at": [
+        "providence-day:catalog.camps[39].gradeLabel",
+        "providence-day:catalog.camps[40].gradeLabel",
+        "providence-day:catalog.camps[43].gradeLabel",
+        "providence-day:catalog.camps[44].gradeLabel",
+        "providence-day:catalog.camps[49].gradeLabel",
+        "providence-day:catalog.camps[50].gradeLabel",
+        "providence-day:catalog.camps[65].gradeLabel",
+        "providence-day:catalog.camps[66].gradeLabel",
+        "providence-day:catalog.camps[67].gradeLabel",
+        "providence-day:catalog.camps[68].gradeLabel",
+        "providence-day:catalog.camps[72].gradeLabel",
+        "providence-day:catalog.camps[74].gradeLabel",
+        "providence-day:catalog.camps[75].gradeLabel",
+        "providence-day:catalog.camps[83].gradeLabel",
+        "providence-day:catalog.camps[84].gradeLabel",
+        "providence-day:catalog.camps[86].gradeLabel",
+        "providence-day:catalog.camps[138].gradeLabel",
+        "providence-day:catalog.camps[182].gradeLabel",
+        "providence-day:catalog.camps[183].gradeLabel"
+      ],
+      "t": "TK-1"
+    },
+    {
+      "text": "A week of play built around Bluey, Bingo and their friends.",
+      "of": "db95baa6",
+      "at": [
+        "providence-day:catalog.camps[40].desc"
+      ],
+      "t": "Bluey, Bingo और उनके दोस्तों पर आधारित खेल का एक सप्ताह।"
+    },
+    {
+      "text": "Comedy games and skits: timing, facial expressions and how a joke is built.",
+      "of": "b1ce6000",
+      "at": [
+        "providence-day:catalog.camps[41].desc"
+      ],
+      "t": "कॉमेडी खेल और स्किट: टाइमिंग, चेहरे के हाव-भाव और चुटकुला कैसे बनता है।"
+    },
+    {
+      "text": "A one-week mini-musical based on Cinderella.",
+      "of": "3638bbb0",
+      "at": [
+        "providence-day:catalog.camps[42].desc"
+      ],
+      "t": "Cinderella पर आधारित एक सप्ताह का मिनी-म्यूज़िकल।"
+    },
+    {
+      "text": "S7",
+      "of": "0a020a0f",
+      "at": [
+        "providence-day:catalog.camps[42].weeks",
+        "providence-day:catalog.camps[45].weeks",
+        "providence-day:catalog.camps[61].weeks",
+        "providence-day:catalog.camps[67].weeks",
+        "providence-day:catalog.camps[74].weeks",
+        "providence-day:catalog.camps[80].weeks",
+        "providence-day:catalog.camps[89].weeks",
+        "providence-day:catalog.camps[95].weeks",
+        "providence-day:catalog.camps[106].weeks",
+        "providence-day:catalog.camps[113].weeks",
+        "providence-day:catalog.camps[116].weeks",
+        "providence-day:catalog.camps[164].weeks",
+        "providence-day:catalog.camps[165].weeks",
+        "providence-day:catalog.camps[180].weeks"
+      ],
+      "t": "S7"
+    },
+    {
+      "text": "Color play: mixing paint, nature walks and rainbow art.",
+      "of": "d3bbfef5",
+      "at": [
+        "providence-day:catalog.camps[43].desc"
+      ],
+      "t": "रंगों से खेल: पेंट मिलाना, प्रकृति की सैर और इंद्रधनुषी कला।"
+    },
+    {
+      "text": "Colorful, sparkly craft projects for the youngest campers.",
+      "of": "838cbaa2",
+      "at": [
+        "providence-day:catalog.camps[44].desc"
+      ],
+      "t": "सबसे छोटे कैंपरों के लिए रंग-बिरंगे, चमकीले शिल्प प्रोजेक्ट्स।"
+    },
+    {
+      "text": "Coding combined with arts and crafts.",
+      "of": "daed2ab6",
+      "at": [
+        "providence-day:catalog.camps[45].desc"
+      ],
+      "t": "कला और शिल्प के साथ कोडिंग।"
+    },
+    {
+      "text": "Games & Hobbies; STEM; The Arts",
+      "of": "ad31d56c",
+      "at": [
+        "providence-day:catalog.camps[45].categoryLabel",
+        "providence-day:catalog.camps[66].categoryLabel",
+        "providence-day:catalog.camps[67].categoryLabel",
+        "providence-day:catalog.camps[68].categoryLabel"
+      ],
+      "t": "गेम्स और शौक; STEM; कला"
+    },
+    {
+      "text": "Craft projects made from everyday objects and many materials.",
+      "of": "142582e9",
+      "at": [
+        "providence-day:catalog.camps[46].desc"
+      ],
+      "t": "रोज़मर्रा की चीज़ों और कई तरह की सामग्री से बने शिल्प प्रोजेक्ट्स।"
+    },
+    {
+      "text": "Creative writing, using theater exercises to improve it.",
+      "of": "32b5ce0a",
+      "at": [
+        "providence-day:catalog.camps[47].desc"
+      ],
+      "t": "रचनात्मक लेखन, जिसे बेहतर बनाने के लिए थिएटर अभ्यासों का उपयोग होता है।"
+    },
+    {
+      "text": "Several dance styles, some dance history and related art projects.",
+      "of": "84eade62",
+      "at": [
+        "providence-day:catalog.camps[48].desc"
+      ],
+      "t": "नृत्य की कई शैलियाँ, नृत्य का कुछ इतिहास और उससे जुड़े कला प्रोजेक्ट्स।"
+    },
+    {
+      "text": "A dinosaur-themed week for the youngest campers.",
+      "of": "802020e4",
+      "at": [
+        "providence-day:catalog.camps[49].desc"
+      ],
+      "t": "सबसे छोटे कैंपरों के लिए डायनासोर थीम वाला सप्ताह।"
+    },
+    {
+      "text": "A pretend trip through famous theme parks, with crafts, songs and play.",
+      "of": "5c008dc5",
+      "at": [
+        "providence-day:catalog.camps[50].desc"
+      ],
+      "t": "मशहूर थीम पार्कों की काल्पनिक यात्रा, शिल्प, गीतों और खेल के साथ।"
+    },
+    {
+      "text": "Games & Hobbies; Music; Theater",
+      "of": "a341e03c",
+      "at": [
+        "providence-day:catalog.camps[50].categoryLabel"
+      ],
+      "t": "गेम्स और शौक; संगीत; थिएटर"
+    },
+    {
+      "text": "Disney stories, projects and games.",
+      "of": "538327b6",
+      "at": [
+        "providence-day:catalog.camps[51].desc"
+      ],
+      "t": "Disney की कहानियाँ, प्रोजेक्ट्स और खेल।"
+    },
+    {
+      "text": "A three-week musical theater camp that ends in public performances; actors audition in May.",
+      "of": "3a55f665",
+      "at": [
+        "providence-day:catalog.camps[52].desc",
+        "providence-day:catalog.camps[53].desc"
+      ],
+      "t": "तीन सप्ताह का म्यूज़िकल थिएटर कैंप, जिसका समापन सार्वजनिक प्रस्तुतियों से होता है; कलाकार मई में ऑडिशन देते हैं।"
+    },
+    {
+      "text": "Music; The Arts; Theater",
+      "of": "5f661dd0",
+      "at": [
+        "providence-day:catalog.camps[52].categoryLabel",
+        "providence-day:catalog.camps[53].categoryLabel"
+      ],
+      "t": "संगीत; कला; थिएटर"
+    },
+    {
+      "text": "2-11",
+      "of": "629fb51e",
+      "at": [
+        "providence-day:catalog.camps[52].gradeLabel",
+        "providence-day:catalog.camps[53].gradeLabel"
+      ],
+      "t": "2-11"
+    },
+    {
+      "text": "3-week run",
+      "of": "fc7fdb18",
+      "at": [
+        "providence-day:catalog.camps[52].dayLabel",
+        "providence-day:catalog.camps[53].dayLabel"
+      ],
+      "t": "3-सप्ताह का कैंप"
+    },
+    {
+      "text": "S5–S7, June 28–July 16",
+      "of": "b71afff0",
+      "at": [
+        "providence-day:catalog.camps[52].weeks"
+      ],
+      "t": "S5–S7, 28 जून–16 जुलाई"
+    },
+    {
+      "text": "S2–S4, June 7–25",
+      "of": "b7d466f1",
+      "at": [
+        "providence-day:catalog.camps[53].weeks"
+      ],
+      "t": "S2–S4, 7–25 जून"
+    },
+    {
+      "text": "Puzzle and escape-room challenges solved as a team.",
+      "of": "b4c4db40",
+      "at": [
+        "providence-day:catalog.camps[54].desc"
+      ],
+      "t": "टीम के रूप में सुलझाई जाने वाली पहेलियाँ और एस्केप-रूम चुनौतियाँ।"
+    },
+    {
+      "text": "S2: 9am–12pm; S4: 1–4pm",
+      "of": "eb6aaa69",
+      "at": [
+        "providence-day:catalog.camps[54].hours"
+      ],
+      "t": "S2: 9am–12pm; S4: 1–4pm"
+    },
+    {
+      "text": "S2, S4",
+      "of": "6a8eb28b",
+      "at": [
+        "providence-day:catalog.camps[54].weeks"
+      ],
+      "t": "S2, S4"
+    },
+    {
+      "text": "Fantasy worlds: dragons, puzzles and heroes.",
+      "of": "c5ba60da",
+      "at": [
+        "providence-day:catalog.camps[55].desc"
+      ],
+      "t": "काल्पनिक दुनिया: ड्रैगन, पहेलियाँ और नायक।"
+    },
+    {
+      "text": "Sketching and designing clothing looks.",
+      "of": "fa79d59a",
+      "at": [
+        "providence-day:catalog.camps[56].desc"
+      ],
+      "t": "कपड़ों के लुक का स्केच बनाना और डिज़ाइन करना।"
+    },
+    {
+      "text": "Drawing and painting with colored pencil, pastels and paint.",
+      "of": "bd0bbc7c",
+      "at": [
+        "providence-day:catalog.camps[57].desc",
+        "providence-day:catalog.camps[58].desc"
+      ],
+      "t": "रंगीन पेंसिल, पेस्टल और पेंट से ड्रॉइंग और पेंटिंग।"
+    },
+    {
+      "text": "Making crafts and learning how to sell them, like a young entrepreneur.",
+      "of": "d0a8811e",
+      "at": [
+        "providence-day:catalog.camps[59].desc"
+      ],
+      "t": "एक युवा उद्यमी की तरह शिल्प बनाना और उन्हें बेचना सीखना।"
+    },
+    {
+      "text": "American history through songs and dances from Hamilton.",
+      "of": "628ef2ef",
+      "at": [
+        "providence-day:catalog.camps[60].desc"
+      ],
+      "t": "Hamilton के गीतों और नृत्यों के ज़रिए अमेरिकी इतिहास।"
+    },
+    {
+      "text": "A full Hogwarts-themed day: house challenges, wands and spell books.",
+      "of": "e0786724",
+      "at": [
+        "providence-day:catalog.camps[61].desc"
+      ],
+      "t": "Hogwarts थीम वाला पूरा दिन: हाउस चुनौतियाँ, छड़ियाँ और जादू की किताबें।"
+    },
+    {
+      "text": "A Hogwarts-themed half-day: house challenges, wands and spell books.",
+      "of": "313c63e3",
+      "at": [
+        "providence-day:catalog.camps[62].desc"
+      ],
+      "t": "Hogwarts थीम वाला आधा दिन: हाउस चुनौतियाँ, छड़ियाँ और जादू की किताबें।"
+    },
+    {
+      "text": "Games & Hobbies; The Arts; Theater",
+      "of": "1480ce0a",
+      "at": [
+        "providence-day:catalog.camps[62].categoryLabel",
+        "providence-day:catalog.camps[71].categoryLabel",
+        "providence-day:catalog.camps[162].categoryLabel"
+      ],
+      "t": "गेम्स और शौक; कला; थिएटर"
+    },
+    {
+      "text": "Designing and making jewelry.",
+      "of": "d8e81943",
+      "at": [
+        "providence-day:catalog.camps[63].desc"
+      ],
+      "t": "ज्वेलरी डिज़ाइन करना और बनाना।"
+    },
+    {
+      "text": "K-pop dance, singing and costume play built on the K-Pop Demon Hunters story.",
+      "of": "9a298d61",
+      "at": [
+        "providence-day:catalog.camps[64].desc"
+      ],
+      "t": "K-Pop Demon Hunters की कहानी पर आधारित K-pop नृत्य, गायन और कॉस्ट्यूम खेल।"
+    },
+    {
+      "text": "Games & Hobbies; Music; The Arts",
+      "of": "e5f480f0",
+      "at": [
+        "providence-day:catalog.camps[64].categoryLabel",
+        "providence-day:catalog.camps[95].categoryLabel",
+        "providence-day:catalog.camps[96].categoryLabel",
+        "providence-day:catalog.camps[97].categoryLabel",
+        "providence-day:catalog.camps[98].categoryLabel",
+        "providence-day:catalog.camps[139].categoryLabel",
+        "providence-day:catalog.camps[140].categoryLabel",
+        "providence-day:catalog.camps[171].categoryLabel",
+        "providence-day:catalog.camps[178].categoryLabel",
+        "providence-day:catalog.camps[191].categoryLabel"
+      ],
+      "t": "गेम्स और शौक; संगीत; कला"
+    },
+    {
+      "text": "Science experiments with everyday pantry ingredients.",
+      "of": "030cc104",
+      "at": [
+        "providence-day:catalog.camps[65].desc"
+      ],
+      "t": "रसोई में मिलने वाली रोज़मर्रा की चीज़ों से विज्ञान के प्रयोग।"
+    },
+    {
+      "text": "Academic Enrichment; Cooking; Games & Hobbies; The Arts",
+      "of": "5ebc0b34",
+      "at": [
+        "providence-day:catalog.camps[65].categoryLabel"
+      ],
+      "t": "शैक्षणिक संवर्धन; खाना पकाना; गेम्स और शौक; कला"
+    },
+    {
+      "text": "LEGO building, stories and LEGO-based art for the youngest campers.",
+      "of": "d382482d",
+      "at": [
+        "providence-day:catalog.camps[66].desc",
+        "providence-day:catalog.camps[67].desc"
+      ],
+      "t": "सबसे छोटे कैंपरों के लिए LEGO निर्माण, कहानियाँ और LEGO पर आधारित कला।"
+    },
+    {
+      "text": "STEM through building and crafts for the youngest campers.",
+      "of": "d5f1492a",
+      "at": [
+        "providence-day:catalog.camps[68].desc"
+      ],
+      "t": "सबसे छोटे कैंपरों के लिए निर्माण और शिल्प के ज़रिए STEM।"
+    },
+    {
+      "text": "A one-week mini-musical based on The Little Mermaid.",
+      "of": "11e20d7b",
+      "at": [
+        "providence-day:catalog.camps[69].desc"
+      ],
+      "t": "The Little Mermaid पर आधारित एक सप्ताह का मिनी-म्यूज़िकल।"
+    },
+    {
+      "text": "Drawing from careful observation.",
+      "of": "8c171245",
+      "at": [
+        "providence-day:catalog.camps[70].desc"
+      ],
+      "t": "ध्यान से देखकर चित्र बनाना।"
+    },
+    {
+      "text": "A Marvel superhero-themed week of games and projects.",
+      "of": "f201932b",
+      "at": [
+        "providence-day:catalog.camps[71].desc"
+      ],
+      "t": "Marvel सुपरहीरो थीम वाला खेलों और प्रोजेक्ट्स का सप्ताह।"
+    },
+    {
+      "text": "Outdoor discovery: bug hunts, mud painting and nature crafts.",
+      "of": "f43cb312",
+      "at": [
+        "providence-day:catalog.camps[72].desc"
+      ],
+      "t": "बाहर खोजबीन: कीड़ों की खोज, कीचड़ से पेंटिंग और प्रकृति से जुड़े शिल्प।"
+    },
+    {
+      "text": "Games & Hobbies; Service; The Arts",
+      "of": "ff0aa800",
+      "at": [
+        "providence-day:catalog.camps[72].categoryLabel",
+        "providence-day:catalog.camps[74].categoryLabel"
+      ],
+      "t": "गेम्स और शौक; सेवा; कला"
+    },
+    {
+      "text": "Nintendo games, trivia and play.",
+      "of": "c2ee3d45",
+      "at": [
+        "providence-day:catalog.camps[73].desc"
+      ],
+      "t": "Nintendo गेम्स, क्विज़ और खेल।"
+    },
+    {
+      "text": "A pretend trip around the world: cultures, foods and greetings.",
+      "of": "775d507c",
+      "at": [
+        "providence-day:catalog.camps[74].desc"
+      ],
+      "t": "दुनिया भर की काल्पनिक यात्रा: संस्कृतियाँ, खान-पान और अभिवादन।"
+    },
+    {
+      "text": "Pirate and fairy stories, crafts and role play.",
+      "of": "ec19ecf1",
+      "at": [
+        "providence-day:catalog.camps[75].desc"
+      ],
+      "t": "समुद्री डाकुओं और परियों की कहानियाँ, शिल्प और रोल प्ले।"
+    },
+    {
+      "text": "Pokémon games, card play and quizzes.",
+      "of": "d163110b",
+      "at": [
+        "providence-day:catalog.camps[76].desc"
+      ],
+      "t": "Pokémon गेम्स, कार्ड खेल और क्विज़।"
+    },
+    {
+      "text": "3-D art: campers sculpt a new project with different materials each day.",
+      "of": "a9a92906",
+      "at": [
+        "providence-day:catalog.camps[77].desc",
+        "providence-day:catalog.camps[78].desc"
+      ],
+      "t": "3-D कला: कैंपर हर दिन अलग सामग्री से एक नया प्रोजेक्ट गढ़ते हैं।"
+    },
+    {
+      "text": "Drawing techniques such as shading, blending and hatching.",
+      "of": "8fd4d8db",
+      "at": [
+        "providence-day:catalog.camps[79].desc",
+        "providence-day:catalog.camps[80].desc"
+      ],
+      "t": "शेडिंग, ब्लेंडिंग और हैचिंग जैसी ड्रॉइंग तकनीकें।"
+    },
+    {
+      "text": "Messy art: paintings, sculptures and collages made with science-style experiments.",
+      "of": "2376e07a",
+      "at": [
+        "providence-day:catalog.camps[81].desc",
+        "providence-day:catalog.camps[82].desc"
+      ],
+      "t": "गंदगी वाली कला: विज्ञान जैसे प्रयोगों से बनी पेंटिंग, मूर्तियाँ और कोलाज।"
+    },
+    {
+      "text": "Classic fairy tales brought to life through role play and crafts.",
+      "of": "bee08496",
+      "at": [
+        "providence-day:catalog.camps[83].desc"
+      ],
+      "t": "रोल प्ले और शिल्प के ज़रिए जीवंत की गई क्लासिक परी-कथाएँ।"
+    },
+    {
+      "text": "Campers invent their own superheroes and superpowers.",
+      "of": "c59d5deb",
+      "at": [
+        "providence-day:catalog.camps[84].desc"
+      ],
+      "t": "कैंपर अपने खुद के सुपरहीरो और सुपरपावर गढ़ते हैं।"
+    },
+    {
+      "text": "A musical theater week: campers learn songs and dances from Broadway shows.",
+      "of": "6e9845a2",
+      "at": [
+        "providence-day:catalog.camps[85].desc"
+      ],
+      "t": "म्यूज़िकल थिएटर का सप्ताह: कैंपर Broadway शो के गीत और नृत्य सीखते हैं।"
+    },
+    {
+      "text": "Ocean stories, sea crafts and pretend play.",
+      "of": "845ecabf",
+      "at": [
+        "providence-day:catalog.camps[86].desc"
+      ],
+      "t": "समुद्र की कहानियाँ, समुद्री शिल्प और काल्पनिक खेल।"
+    },
+    {
+      "text": "A one-week mini-musical based on Wicked.",
+      "of": "db9abdd8",
+      "at": [
+        "providence-day:catalog.camps[87].desc"
+      ],
+      "t": "Wicked पर आधारित एक सप्ताह का मिनी-म्यूज़िकल।"
+    },
+    {
+      "text": "Exploring color through art, science, movement and stories.",
+      "of": "e8f1832f",
+      "at": [
+        "providence-day:catalog.camps[88].desc",
+        "providence-day:catalog.camps[89].desc"
+      ],
+      "t": "कला, विज्ञान, गतिविधि और कहानियों के ज़रिए रंगों की खोज।"
+    },
+    {
+      "text": "Academic Enrichment; Games & Hobbies; STEM; The Arts",
+      "of": "c8674b37",
+      "at": [
+        "providence-day:catalog.camps[88].categoryLabel",
+        "providence-day:catalog.camps[89].categoryLabel",
+        "providence-day:catalog.camps[146].categoryLabel"
+      ],
+      "t": "शैक्षणिक संवर्धन; गेम्स और शौक; STEM; कला"
+    },
+    {
+      "text": "Stained glass and glass fusing, and the science of color and light.",
+      "of": "a0e04337",
+      "at": [
+        "providence-day:catalog.camps[90].desc"
+      ],
+      "t": "स्टेन्ड ग्लास और ग्लास फ़्यूज़िंग, साथ ही रंग और प्रकाश का विज्ञान।"
+    },
+    {
+      "text": "Hands-on cooking lessons in basic kitchen skills.",
+      "of": "ab4980a5",
+      "at": [
+        "providence-day:catalog.camps[91].desc"
+      ],
+      "t": "रसोई के बुनियादी कौशल पर हाथों से करके सीखने वाले कुकिंग पाठ।"
+    },
+    {
+      "text": "Cooking; Games & Hobbies",
+      "of": "13e9dd29",
+      "at": [
+        "providence-day:catalog.camps[91].categoryLabel",
+        "providence-day:catalog.camps[172].categoryLabel",
+        "providence-day:catalog.camps[173].categoryLabel"
+      ],
+      "t": "खाना पकाना; गेम्स और शौक"
     },
     {
       "text": "8-12",
       "of": "c6f81c9d",
       "at": [
-        "providence-day:catalog.camps[20].gradeLabel",
+        "providence-day:catalog.camps[91].gradeLabel",
         "cannon:catalog.camps[5].gradeLabel",
         "cannon:catalog.camps[26].gradeLabel",
         "cannon:catalog.camps[40].gradeLabel",
@@ -1219,785 +2466,1170 @@
       "t": "8-12"
     },
     {
-      "text": "The IDEAS lab’s architecture camp, for grades 6 to 12.",
-      "of": "8a764216",
+      "text": "S9",
+      "of": "10021381",
       "at": [
-        "providence-day:catalog.camps[21].desc"
+        "providence-day:catalog.camps[91].weeks",
+        "providence-day:catalog.camps[93].weeks",
+        "providence-day:catalog.camps[98].weeks",
+        "providence-day:catalog.camps[109].weeks",
+        "providence-day:catalog.camps[112].weeks",
+        "providence-day:catalog.camps[125].weeks",
+        "providence-day:catalog.camps[126].weeks",
+        "providence-day:catalog.camps[127].weeks",
+        "providence-day:catalog.camps[131].weeks",
+        "providence-day:catalog.camps[138].weeks",
+        "providence-day:catalog.camps[150].weeks",
+        "providence-day:catalog.camps[158].weeks",
+        "providence-day:catalog.camps[162].weeks",
+        "providence-day:catalog.camps[168].weeks",
+        "providence-day:catalog.camps[170].weeks",
+        "providence-day:catalog.camps[181].weeks",
+        "providence-day:catalog.camps[186].weeks",
+        "providence-day:catalog.camps[187].weeks"
       ],
-      "t": "IDEAS लैब का वास्तुकला कैंप, कक्षा 6 से 12 के लिए।"
+      "t": "S9"
     },
     {
-      "text": "6-12",
-      "of": "09b8ea8f",
+      "text": "Art, games and group activities that build confidence.",
+      "of": "45af12d7",
       "at": [
-        "providence-day:catalog.camps[21].gradeLabel",
-        "providence-day:catalog.camps[22].gradeLabel",
-        "providence-day:catalog.camps[25].gradeLabel",
-        "providence-day:catalog.camps[56].gradeLabel",
-        "providence-day:catalog.camps[57].gradeLabel",
-        "providence-day:catalog.camps[63].gradeLabel",
-        "cannon:catalog.camps[57].gradeLabel"
+        "providence-day:catalog.camps[92].desc",
+        "providence-day:catalog.camps[93].desc"
       ],
-      "t": "6-12"
+      "t": "आत्मविश्वास बढ़ाने वाली कला, खेल और समूह गतिविधियाँ।"
+    },
+    {
+      "text": "Games & Hobbies; The Arts; Wellness",
+      "of": "c1570ae6",
+      "at": [
+        "providence-day:catalog.camps[92].categoryLabel",
+        "providence-day:catalog.camps[93].categoryLabel",
+        "providence-day:catalog.camps[109].categoryLabel"
+      ],
+      "t": "गेम्स और शौक; कला; वेलनेस"
+    },
+    {
+      "text": "Mindful movement and wellness activities.",
+      "of": "b4a92212",
+      "at": [
+        "providence-day:catalog.camps[94].desc"
+      ],
+      "t": "माइंडफ़ुल मूवमेंट और वेलनेस गतिविधियाँ।"
+    },
+    {
+      "text": "Games & Hobbies; Wellness",
+      "of": "3f4d447e",
+      "at": [
+        "providence-day:catalog.camps[94].categoryLabel"
+      ],
+      "t": "गेम्स और शौक; वेलनेस"
+    },
+    {
+      "text": "Writing songs and recording them with music technology.",
+      "of": "281f86da",
+      "at": [
+        "providence-day:catalog.camps[95].desc"
+      ],
+      "t": "गीत लिखना और संगीत तकनीक से उन्हें रिकॉर्ड करना।"
+    },
+    {
+      "text": "A week of Disney-themed games, crafts and music.",
+      "of": "06cce1b7",
+      "at": [
+        "providence-day:catalog.camps[96].desc",
+        "providence-day:catalog.camps[97].desc",
+        "providence-day:catalog.camps[98].desc"
+      ],
+      "t": "Disney थीम वाले खेलों, शिल्प और संगीत का एक सप्ताह।"
+    },
+    {
+      "text": "S2: 1–4pm; S7: 9am–12pm",
+      "of": "120af000",
+      "at": [
+        "providence-day:catalog.camps[97].hours"
+      ],
+      "t": "S2: 1–4pm; S7: 9am–12pm"
     },
     {
       "text": "S2, S7",
       "of": "6b8eb41e",
       "at": [
-        "providence-day:catalog.camps[21].weeks",
-        "providence-day:catalog.camps[67].weeks"
+        "providence-day:catalog.camps[97].weeks",
+        "providence-day:catalog.camps[121].weeks",
+        "providence-day:catalog.camps[188].weeks"
       ],
       "t": "S2, S7"
     },
     {
-      "text": "Computer-aided design and 3D printing in the school’s IDEAS lab.",
-      "of": "00c2ec08",
+      "text": "Coached training in Super Smash Bros. Ultimate technique and strategy.",
+      "of": "d6397007",
       "at": [
-        "providence-day:catalog.camps[22].desc"
+        "providence-day:catalog.camps[99].desc",
+        "providence-day:catalog.camps[100].desc"
       ],
-      "t": "स्कूल की IDEAS लैब में कंप्यूटर-सहायित डिज़ाइन और 3D प्रिंटिंग।"
+      "t": "Super Smash Bros. Ultimate की तकनीक और रणनीति में कोच के साथ प्रशिक्षण।"
     },
     {
-      "text": "Drone flight and engineering.",
-      "of": "f5ae070b",
+      "text": "Field hockey skills with the school's coaches and players.",
+      "of": "2ee43a46",
       "at": [
-        "providence-day:catalog.camps[23].desc"
+        "providence-day:catalog.camps[101].desc"
       ],
-      "t": "ड्रोन उड़ान और इंजीनियरिंग।"
-    },
-    {
-      "text": "5–8",
-      "of": "660365d3",
-      "at": [
-        "providence-day:catalog.camps[23].gradeLabel"
-      ],
-      "t": "5–8"
-    },
-    {
-      "text": "Game development using AI tooling.",
-      "of": "a5c49eb4",
-      "at": [
-        "providence-day:catalog.camps[24].desc"
-      ],
-      "t": "AI टूल्स की मदद से गेम डेवलपमेंट।"
-    },
-    {
-      "text": "Building and publishing in Roblox Studio.",
-      "of": "5f5f0c7a",
-      "at": [
-        "providence-day:catalog.camps[25].desc"
-      ],
-      "t": "Roblox Studio में निर्माण और प्रकाशन।"
-    },
-    {
-      "text": "New for 2026. Combat robotics — priced $360 in the four-day session and $450 in the five-day one.",
-      "of": "fbdc0c1b",
-      "at": [
-        "providence-day:catalog.camps[26].desc"
-      ],
-      "t": "2026 के लिए नया। कॉम्बैट रोबोटिक्स — चार-दिवसीय सत्र में $360 और पाँच-दिवसीय सत्र में $450 शुल्क।"
-    },
-    {
-      "text": "5-8",
-      "of": "c1e0f1ed",
-      "at": [
-        "providence-day:catalog.camps[26].gradeLabel",
-        "providence-day:catalog.camps[32].gradeLabel",
-        "providence-day:catalog.camps[34].gradeLabel"
-      ],
-      "t": "5-8"
-    },
-    {
-      "text": "S5",
-      "of": "0c020d35",
-      "at": [
-        "providence-day:catalog.camps[26].weeks",
-        "providence-day:catalog.camps[41].weeks"
-      ],
-      "t": "S5"
-    },
-    {
-      "text": "New for 2026. A full-day camp on social media, spanning grades 3 to 12.",
-      "of": "f46d8bad",
-      "at": [
-        "providence-day:catalog.camps[27].desc"
-      ],
-      "t": "2026 के लिए नया। सोशल मीडिया पर पूरे दिन का कैंप, कक्षा 3 से 12 तक।"
-    },
-    {
-      "text": "Academic Enrichment; STEM",
-      "of": "0ad18ec9",
-      "at": [
-        "providence-day:catalog.camps[27].categoryLabel"
-      ],
-      "t": "शैक्षणिक संवर्धन; STEM"
-    },
-    {
-      "text": "New for 2026. Themed Minecraft building.",
-      "of": "9037ea3c",
-      "at": [
-        "providence-day:catalog.camps[28].desc"
-      ],
-      "t": "2026 के लिए नया। थीम-आधारित Minecraft निर्माण।"
-    },
-    {
-      "text": "3-5",
-      "of": "ce487a18",
-      "at": [
-        "providence-day:catalog.camps[28].gradeLabel",
-        "providence-day:catalog.camps[33].gradeLabel"
-      ],
-      "t": "3-5"
-    },
-    {
-      "text": "Rocketry and design, offered to two grade bands in the same session.",
-      "of": "684c79c8",
-      "at": [
-        "providence-day:catalog.camps[29].desc"
-      ],
-      "t": "रॉकेट्री और डिज़ाइन, एक ही सत्र में दो कक्षा-वर्गों के लिए।"
-    },
-    {
-      "text": "2–3",
-      "of": "d94d6313",
-      "at": [
-        "providence-day:catalog.camps[29].gradeLabel"
-      ],
-      "t": "2–3"
-    },
-    {
-      "text": "New for 2026. LEGO engineering on a space theme.",
-      "of": "2fb55d4d",
-      "at": [
-        "providence-day:catalog.camps[30].desc"
-      ],
-      "t": "2026 के लिए नया। अंतरिक्ष थीम पर LEGO इंजीनियरिंग।"
-    },
-    {
-      "text": "1-3",
-      "of": "e23fcf30",
-      "at": [
-        "providence-day:catalog.camps[30].gradeLabel",
-        "providence-day:catalog.camps[55].gradeLabel"
-      ],
-      "t": "1-3"
-    },
-    {
-      "text": "The school’s long-running full-day math, robotics and coding camp.",
-      "of": "1fa3d8e3",
-      "at": [
-        "providence-day:catalog.camps[31].desc"
-      ],
-      "t": "स्कूल का लंबे समय से चला आ रहा पूरे दिन का गणित, रोबोटिक्स और कोडिंग कैंप।"
-    },
-    {
-      "text": "1-6",
-      "of": "e73fd70f",
-      "at": [
-        "providence-day:catalog.camps[31].gradeLabel"
-      ],
-      "t": "1-6"
-    },
-    {
-      "text": "New for 2026. The middle-school half-day edition of CAMMP.",
-      "of": "0f1cb580",
-      "at": [
-        "providence-day:catalog.camps[32].desc"
-      ],
-      "t": "2026 के लिए नया। CAMMP का मिडिल-स्कूल आधे-दिन का संस्करण।"
-    },
-    {
-      "text": "Full-day LEGO engineering camp.",
-      "of": "523d3d42",
-      "at": [
-        "providence-day:catalog.camps[33].desc"
-      ],
-      "t": "पूरे दिन का LEGO इंजीनियरिंग कैंप।"
-    },
-    {
-      "text": "Full-day marine science camp.",
-      "of": "8bcd2784",
-      "at": [
-        "providence-day:catalog.camps[34].desc"
-      ],
-      "t": "पूरे दिन का समुद्री विज्ञान कैंप।"
-    },
-    {
-      "text": "Half-day web development.",
-      "of": "4cb4dd92",
-      "at": [
-        "providence-day:catalog.camps[35].desc"
-      ],
-      "t": "आधे दिन का वेब डेवलपमेंट।"
-    },
-    {
-      "text": "5-9",
-      "of": "c0e0f05a",
-      "at": [
-        "providence-day:catalog.camps[35].gradeLabel",
-        "cannon:catalog.camps[44].gradeLabel"
-      ],
-      "t": "5-9"
-    },
-    {
-      "text": "New for 2026. Lab technique for middle schoolers.",
-      "of": "a3faa0ad",
-      "at": [
-        "providence-day:catalog.camps[36].desc"
-      ],
-      "t": "2026 के लिए नया। मिडिल-स्कूल के बच्चों के लिए प्रयोगशाला तकनीक।"
-    },
-    {
-      "text": "S9",
-      "of": "10021381",
-      "at": [
-        "providence-day:catalog.camps[36].weeks",
-        "providence-day:catalog.camps[40].weeks",
-        "providence-day:catalog.camps[50].weeks",
-        "providence-day:catalog.camps[60].weeks"
-      ],
-      "t": "S9"
-    },
-    {
-      "text": "Earth science, offered as both a morning and an afternoon camp in the same session.",
-      "of": "e3471037",
-      "at": [
-        "providence-day:catalog.camps[37].desc"
-      ],
-      "t": "भू-विज्ञान, एक ही सत्र में सुबह और दोपहर दोनों कैंप के रूप में उपलब्ध।"
+      "t": "स्कूल के कोच और खिलाड़ियों के साथ फ़ील्ड हॉकी कौशल।"
     },
     {
       "text": "4-8",
       "of": "2423fcf6",
       "at": [
-        "providence-day:catalog.camps[37].gradeLabel",
-        "providence-day:catalog.camps[46].gradeLabel",
-        "providence-day:catalog.camps[61].gradeLabel"
+        "providence-day:catalog.camps[101].gradeLabel",
+        "providence-day:catalog.camps[104].gradeLabel",
+        "providence-day:catalog.camps[122].gradeLabel",
+        "providence-day:catalog.camps[123].gradeLabel",
+        "providence-day:catalog.camps[130].gradeLabel",
+        "providence-day:catalog.camps[159].gradeLabel",
+        "providence-day:catalog.camps[179].gradeLabel"
       ],
       "t": "4-8"
     },
     {
-      "text": "9am–12pm & 1–4pm",
-      "of": "52d46eaa",
+      "text": "Activities that build hand strength and coordination for early handwriting.",
+      "of": "4a9820e0",
       "at": [
-        "providence-day:catalog.camps[37].hours",
-        "providence-day:catalog.camps[50].hours"
+        "providence-day:catalog.camps[102].desc"
       ],
-      "t": "9am–12pm & 1–4pm"
+      "t": "शुरुआती लिखावट के लिए हाथ की ताकत और तालमेल बढ़ाने वाली गतिविधियाँ।"
     },
     {
-      "text": "Full-day boys basketball camp.",
-      "of": "90b19138",
+      "text": "Academic Enrichment; Games & Hobbies",
+      "of": "8cb2a13d",
       "at": [
-        "providence-day:catalog.camps[38].desc"
+        "providence-day:catalog.camps[102].categoryLabel",
+        "providence-day:catalog.camps[110].categoryLabel"
       ],
-      "t": "पूरे दिन का लड़कों का बास्केटबॉल कैंप।"
+      "t": "शैक्षणिक संवर्धन; गेम्स और शौक"
     },
     {
-      "text": "3-8",
-      "of": "cb48755f",
+      "text": "S3: 9am–12pm; S6: 1–4pm",
+      "of": "acdfd86e",
       "at": [
-        "providence-day:catalog.camps[38].gradeLabel",
-        "providence-day:catalog.camps[54].gradeLabel"
+        "providence-day:catalog.camps[102].hours"
       ],
-      "t": "3-8"
+      "t": "S3: 9am–12pm; S6: 1–4pm"
     },
     {
-      "text": "Girls basketball, on extended 8am start hours.",
-      "of": "79f0e3ec",
+      "text": "An introduction to coed flag football.",
+      "of": "d6a32911",
       "at": [
-        "providence-day:catalog.camps[39].desc"
+        "providence-day:catalog.camps[103].desc"
       ],
-      "t": "लड़कियों का बास्केटबॉल, बढ़े हुए 8am प्रारंभ समय के साथ।"
+      "t": "लड़कों और लड़कियों के मिले-जुले फ़्लैग फ़ुटबॉल का परिचय।"
     },
     {
-      "text": "4-9",
-      "of": "2523fe89",
+      "text": "Games & Hobbies; Sports",
+      "of": "ed8d79aa",
       "at": [
-        "providence-day:catalog.camps[39].gradeLabel",
-        "cannon:catalog.camps[31].gradeLabel"
+        "providence-day:catalog.camps[103].categoryLabel",
+        "providence-day:catalog.camps[138].categoryLabel",
+        "providence-day:catalog.camps[158].categoryLabel"
       ],
-      "t": "4-9"
+      "t": "गेम्स और शौक; खेल"
     },
     {
-      "text": "8am–12pm",
-      "of": "2a8300f2",
+      "text": "1-4",
+      "of": "e93fda35",
       "at": [
-        "providence-day:catalog.camps[39].hours"
+        "providence-day:catalog.camps[103].gradeLabel",
+        "providence-day:catalog.camps[109].gradeLabel"
       ],
-      "t": "8am–12pm"
+      "t": "1-4"
     },
     {
-      "text": "New for 2026. Full-day boys lacrosse.",
-      "of": "8abe2411",
+      "text": "Writing very short stories, from flash fiction down to 100-word drabbles.",
+      "of": "f0daf256",
       "at": [
-        "providence-day:catalog.camps[40].desc"
+        "providence-day:catalog.camps[104].desc"
       ],
-      "t": "2026 के लिए नया। पूरे दिन का लड़कों का लैक्रोस।"
+      "t": "बहुत छोटी कहानियाँ लिखना, फ़्लैश फ़िक्शन से लेकर 100 शब्दों की ड्रैबल तक।"
     },
     {
-      "text": "1-8",
-      "of": "ed3fe081",
+      "text": "Tennis for players with some experience, up to tournament level.",
+      "of": "9ed36b70",
       "at": [
-        "providence-day:catalog.camps[40].gradeLabel",
-        "providence-day:catalog.camps[41].gradeLabel",
-        "providence-day:catalog.camps[42].gradeLabel",
-        "providence-day:catalog.camps[43].gradeLabel"
+        "providence-day:catalog.camps[105].desc"
       ],
-      "t": "1-8"
+      "t": "कुछ अनुभव वाले खिलाड़ियों के लिए टेनिस, टूर्नामेंट स्तर तक।"
     },
     {
-      "text": "The four-day-week lacrosse camp.",
-      "of": "617c5b6f",
+      "text": "Volleyball basics: defense, blocking, hitting and setting.",
+      "of": "ee3580bb",
       "at": [
-        "providence-day:catalog.camps[41].desc"
+        "providence-day:catalog.camps[106].desc"
       ],
-      "t": "चार-दिवसीय-सप्ताह का लैक्रोस कैंप।"
+      "t": "वॉलीबॉल की बुनियादी बातें: डिफ़ेंस, ब्लॉकिंग, हिटिंग और सेटिंग।"
     },
     {
-      "text": "Half-day boys baseball.",
-      "of": "230bc2b0",
+      "text": "Football skills taught by the school's coaching staff and players.",
+      "of": "0e423012",
       "at": [
-        "providence-day:catalog.camps[42].desc"
+        "providence-day:catalog.camps[107].desc"
       ],
-      "t": "आधे दिन का लड़कों का बेसबॉल।"
-    },
-    {
-      "text": "S2, S4",
-      "of": "6a8eb28b",
-      "at": [
-        "providence-day:catalog.camps[42].weeks"
-      ],
-      "t": "S2, S4"
-    },
-    {
-      "text": "Half-day wrestling camp.",
-      "of": "b5933a39",
-      "at": [
-        "providence-day:catalog.camps[43].desc"
-      ],
-      "t": "आधे दिन का कुश्ती कैंप।"
-    },
-    {
-      "text": "The widest grade span of any sports camp here — TK through 9.",
-      "of": "fddb6401",
-      "at": [
-        "providence-day:catalog.camps[44].desc"
-      ],
-      "t": "यहाँ के किसी भी स्पोर्ट्स कैंप की सबसे बड़ी कक्षा-सीमा — TK से 9 तक।"
-    },
-    {
-      "text": "TK-9",
-      "of": "b8b589e2",
-      "at": [
-        "providence-day:catalog.camps[44].gradeLabel"
-      ],
-      "t": "TK-9"
-    },
-    {
-      "text": "S1, S4, S6",
-      "of": "b2c0ec0b",
-      "at": [
-        "providence-day:catalog.camps[44].weeks"
-      ],
-      "t": "S1, S4, S6"
-    },
-    {
-      "text": "Half-day tennis.",
-      "of": "1f0aced4",
-      "at": [
-        "providence-day:catalog.camps[45].desc"
-      ],
-      "t": "आधे दिन का टेनिस।"
-    },
-    {
-      "text": "K-6",
-      "of": "03683429",
-      "at": [
-        "providence-day:catalog.camps[45].gradeLabel",
-        "providence-day:catalog.camps[69].gradeLabel"
-      ],
-      "t": "K-6"
-    },
-    {
-      "text": "S1, S2",
-      "of": "b34828b8",
-      "at": [
-        "providence-day:catalog.camps[45].weeks"
-      ],
-      "t": "S1, S2"
-    },
-    {
-      "text": "Half-day field hockey.",
-      "of": "d9282412",
-      "at": [
-        "providence-day:catalog.camps[46].desc"
-      ],
-      "t": "आधे दिन की फ़ील्ड हॉकी।"
-    },
-    {
-      "text": "Half-day football.",
-      "of": "b064a2b2",
-      "at": [
-        "providence-day:catalog.camps[47].desc"
-      ],
-      "t": "आधे दिन का फ़ुटबॉल।"
+      "t": "स्कूल के कोचिंग स्टाफ़ और खिलाड़ियों द्वारा सिखाए जाने वाले फ़ुटबॉल कौशल।"
     },
     {
       "text": "S2, S8",
       "of": "668eac3f",
       "at": [
-        "providence-day:catalog.camps[47].weeks"
+        "providence-day:catalog.camps[107].weeks"
       ],
       "t": "S2, S8"
     },
     {
-      "text": "Cheerleading, offered in three consecutive sessions.",
-      "of": "b32a10bd",
+      "text": "A competitive games camp that teaches sportsmanship and teamwork.",
+      "of": "1023aaa7",
       "at": [
-        "providence-day:catalog.camps[48].desc"
+        "providence-day:catalog.camps[108].desc"
       ],
-      "t": "चीयरलीडिंग, लगातार तीन सत्रों में उपलब्ध।"
+      "t": "प्रतिस्पर्धी खेलों का कैंप, जो खेल भावना और टीमवर्क सिखाता है।"
     },
     {
-      "text": "K-5",
-      "of": "00682f70",
+      "text": "S2, S4, S9",
+      "of": "e0be0627",
       "at": [
-        "providence-day:catalog.camps[48].gradeLabel",
-        "providence-day:catalog.camps[64].gradeLabel"
+        "providence-day:catalog.camps[108].weeks"
       ],
-      "t": "K-5"
+      "t": "S2, S4, S9"
     },
     {
-      "text": "S7, S8, S9",
-      "of": "e87b637c",
+      "text": "Do-it-yourself craft and beauty projects.",
+      "of": "2853949d",
       "at": [
-        "providence-day:catalog.camps[48].weeks",
-        "providence-day:catalog.camps[58].weeks"
+        "providence-day:catalog.camps[109].desc"
       ],
-      "t": "S7, S8, S9"
+      "t": "खुद करके बनाने वाले (DIY) शिल्प और ब्यूटी प्रोजेक्ट्स।"
     },
     {
-      "text": "Four-day-week girls volleyball.",
-      "of": "190054d0",
+      "text": "Building towers, bridges and boats inspired by world architecture.",
+      "of": "eeb2781b",
       "at": [
-        "providence-day:catalog.camps[49].desc"
+        "providence-day:catalog.camps[110].desc"
       ],
-      "t": "चार-दिवसीय-सप्ताह का लड़कियों का वॉलीबॉल।"
+      "t": "दुनिया की वास्तुकला से प्रेरित टावर, पुल और नावें बनाना।"
+    },
+    {
+      "text": "Making custom candles from raw materials.",
+      "of": "7afcf90b",
+      "at": [
+        "providence-day:catalog.camps[111].desc",
+        "providence-day:catalog.camps[112].desc"
+      ],
+      "t": "कच्ची सामग्री से अपनी पसंद की मोमबत्तियाँ बनाना।"
     },
     {
       "text": "6-9",
       "of": "8367f40f",
       "at": [
-        "providence-day:catalog.camps[49].gradeLabel",
+        "providence-day:catalog.camps[111].gradeLabel",
+        "providence-day:catalog.camps[112].gradeLabel",
         "cannon:catalog.camps[45].gradeLabel"
       ],
       "t": "6-9"
     },
     {
-      "text": "Karate, offered as both a morning and an afternoon camp in the same session.",
-      "of": "1610e799",
+      "text": "Boys basketball skills with a Providence Day basketball coach.",
+      "of": "2779bdbe",
       "at": [
-        "providence-day:catalog.camps[50].desc"
+        "providence-day:catalog.camps[113].desc"
       ],
-      "t": "कराटे, एक ही सत्र में सुबह और दोपहर दोनों कैंप के रूप में उपलब्ध।"
+      "t": "Providence Day के बास्केटबॉल कोच के साथ लड़कों के बास्केटबॉल कौशल।"
     },
     {
-      "text": "A full-day writing camp under the CreativeKids partnership.",
-      "of": "dccd9ac4",
+      "text": "Basketball skills with a Providence Day varsity basketball coach.",
+      "of": "6529c9e5",
       "at": [
-        "providence-day:catalog.camps[51].desc"
+        "providence-day:catalog.camps[114].desc",
+        "providence-day:catalog.camps[115].desc"
       ],
-      "t": "CreativeKids साझेदारी के तहत पूरे दिन का लेखन कैंप।"
+      "t": "Providence Day के varsity बास्केटबॉल कोच के साथ बास्केटबॉल कौशल।"
+    },
+    {
+      "text": "Making homemade ice cream, sorbet and other frozen treats.",
+      "of": "a54c660a",
+      "at": [
+        "providence-day:catalog.camps[116].desc"
+      ],
+      "t": "घर जैसी आइसक्रीम, सॉर्बे और दूसरी जमी हुई मिठाइयाँ बनाना।"
+    },
+    {
+      "text": "Cooking",
+      "of": "450b1697",
+      "at": [
+        "providence-day:catalog.camps[116].categoryLabel",
+        "carmel-christian:catalog.categoryFilters[4].label",
+        "carmel-christian:catalog.camps[4].categoryLabel",
+        "carmel-christian:catalog.camps[18].categoryLabel"
+      ],
+      "t": "खाना पकाना"
+    },
+    {
+      "text": "An introduction to designing buildings.",
+      "of": "8bff7cc6",
+      "at": [
+        "providence-day:catalog.camps[117].desc"
+      ],
+      "t": "इमारतों को डिज़ाइन करने का परिचय।"
+    },
+    {
+      "text": "A two-week build of a small fighting robot, from 3D-printed body to motors.",
+      "of": "d94c754d",
+      "at": [
+        "providence-day:catalog.camps[118].desc"
+      ],
+      "t": "दो सप्ताह में एक छोटा लड़ाकू रोबोट बनाना, 3D-प्रिंटेड ढाँचे से लेकर मोटरों तक।"
+    },
+    {
+      "text": "2-week run",
+      "of": "a8f1fca9",
+      "at": [
+        "providence-day:catalog.camps[118].dayLabel"
+      ],
+      "t": "2-सप्ताह का कैंप"
+    },
+    {
+      "text": "S4–S5, June 21–July 2",
+      "of": "e4790a81",
+      "at": [
+        "providence-day:catalog.camps[118].weeks"
+      ],
+      "t": "S4–S5, 21 जून–2 जुलाई"
+    },
+    {
+      "text": "Designing objects on the computer (CAD) and 3D printing them.",
+      "of": "4fbdfb24",
+      "at": [
+        "providence-day:catalog.camps[119].desc"
+      ],
+      "t": "कंप्यूटर पर चीज़ें डिज़ाइन करना (CAD) और उन्हें 3D प्रिंट करना।"
+    },
+    {
+      "text": "Drone racing and filming drone video.",
+      "of": "bc551d7b",
+      "at": [
+        "providence-day:catalog.camps[120].desc"
+      ],
+      "t": "ड्रोन रेसिंग और ड्रोन से वीडियो बनाना।"
+    },
+    {
+      "text": "Building games in Roblox Studio.",
+      "of": "74060449",
+      "at": [
+        "providence-day:catalog.camps[121].desc"
+      ],
+      "t": "Roblox Studio में गेम्स बनाना।"
+    },
+    {
+      "text": "Jewelry skills such as wirework, for older elementary students and teens.",
+      "of": "46110953",
+      "at": [
+        "providence-day:catalog.camps[122].desc",
+        "providence-day:catalog.camps[123].desc"
+      ],
+      "t": "बड़ी प्राथमिक कक्षाओं के विद्यार्थियों और किशोरों के लिए वायरवर्क जैसे ज्वेलरी कौशल।"
+    },
+    {
+      "text": "Cheerleading skills and confidence.",
+      "of": "74ba13cd",
+      "at": [
+        "providence-day:catalog.camps[124].desc"
+      ],
+      "t": "चीयरलीडिंग कौशल और आत्मविश्वास।"
+    },
+    {
+      "text": "S7, S8, S9",
+      "of": "e87b637c",
+      "at": [
+        "providence-day:catalog.camps[124].weeks",
+        "providence-day:catalog.camps[193].weeks"
+      ],
+      "t": "S7, S8, S9"
+    },
+    {
+      "text": "A math refresher before sixth grade: decimals, fractions and integers.",
+      "of": "0e32a689",
+      "at": [
+        "providence-day:catalog.camps[125].desc"
+      ],
+      "t": "छठी कक्षा से पहले गणित का दोहराव: दशमलव, भिन्न और पूर्णांक।"
     },
     {
       "text": "Academic Enrichment",
       "of": "a14e3a93",
       "at": [
-        "providence-day:catalog.camps[51].categoryLabel",
-        "providence-day:catalog.camps[58].categoryLabel",
-        "providence-day:catalog.camps[59].categoryLabel",
-        "providence-day:catalog.camps[60].categoryLabel",
-        "providence-day:catalog.camps[61].categoryLabel"
+        "providence-day:catalog.camps[125].categoryLabel",
+        "providence-day:catalog.camps[126].categoryLabel",
+        "providence-day:catalog.camps[127].categoryLabel",
+        "providence-day:catalog.camps[193].categoryLabel"
       ],
       "t": "शैक्षणिक संवर्धन"
     },
     {
-      "text": "Half-day jewelry studio.",
-      "of": "5ac3d62d",
+      "text": "6",
+      "of": "330ca589",
       "at": [
-        "providence-day:catalog.camps[52].desc"
+        "providence-day:catalog.camps[125].gradeLabel",
+        "trinity-episcopal:catalog.gradeFilters[7].label",
+        "charlotte-prep:catalog.gradeFilters[9].label"
       ],
-      "t": "आधे दिन का ज्वेलरी स्टूडियो।"
+      "t": "6"
     },
     {
-      "text": "2–6",
-      "of": "dc4d67cc",
+      "text": "A review of sixth grade math to prepare for seventh grade.",
+      "of": "9deebf8f",
       "at": [
-        "providence-day:catalog.camps[52].gradeLabel",
-        "providence-day:catalog.camps[53].gradeLabel"
+        "providence-day:catalog.camps[126].desc"
       ],
-      "t": "2–6"
+      "t": "सातवीं कक्षा की तैयारी के लिए छठी कक्षा के गणित का दोहराव।"
     },
     {
-      "text": "Half-day sculpture.",
-      "of": "97150ffe",
+      "text": "7",
+      "of": "320ca3f6",
       "at": [
-        "providence-day:catalog.camps[53].desc"
+        "providence-day:catalog.camps[126].gradeLabel",
+        "trinity-episcopal:catalog.gradeFilters[8].label",
+        "charlotte-prep:catalog.gradeFilters[10].label"
       ],
-      "t": "आधे दिन की मूर्तिकला।"
+      "t": "7"
     },
     {
-      "text": "A separate jewelry camp priced at $340 in a five-day week and $270 in a four-day one.",
-      "of": "c22cea1f",
+      "text": "A pre-algebra preview or review.",
+      "of": "cf835c4f",
       "at": [
-        "providence-day:catalog.camps[54].desc"
+        "providence-day:catalog.camps[127].desc"
       ],
-      "t": "एक अलग ज्वेलरी कैंप, जिसका शुल्क पाँच-दिवसीय सप्ताह में $340 और चार-दिवसीय सप्ताह में $270 है।"
+      "t": "प्री-एल्जेब्रा का पूर्वाभ्यास या दोहराव।"
     },
     {
-      "text": "Sewing for the younger band; a separate 4–7 edition runs alongside it.",
-      "of": "e7f12cb0",
+      "text": "7-9",
+      "of": "8dfbe968",
       "at": [
-        "providence-day:catalog.camps[55].desc"
+        "providence-day:catalog.camps[127].gradeLabel",
+        "providence-day:catalog.camps[190].gradeLabel"
       ],
-      "t": "छोटे आयु-वर्ग के लिए सिलाई; इसके साथ-साथ 4–7 के लिए एक अलग संस्करण भी चलता है।"
+      "t": "7-9"
     },
     {
-      "text": "S1, S2, S9",
-      "of": "cea23974",
+      "text": "Chess for beginners: how the pieces move, then basic tactics and strategy.",
+      "of": "c31e20ba",
       "at": [
-        "providence-day:catalog.camps[55].weeks"
+        "providence-day:catalog.camps[128].desc",
+        "providence-day:catalog.camps[129].desc"
       ],
-      "t": "S1, S2, S9"
+      "t": "शुरुआती खिलाड़ियों के लिए शतरंज: मोहरे कैसे चलते हैं, फिर बुनियादी चालें और रणनीति।"
     },
     {
-      "text": "Half-day filmmaking, open through grade 12.",
-      "of": "6693da47",
+      "text": "K-10",
+      "of": "7c0c4b64",
       "at": [
-        "providence-day:catalog.camps[56].desc"
+        "providence-day:catalog.camps[128].gradeLabel",
+        "providence-day:catalog.camps[129].gradeLabel"
       ],
-      "t": "आधे दिन का फ़िल्म-निर्माण, कक्षा 12 तक खुला।"
+      "t": "K-10"
     },
     {
-      "text": "Half-day photography spanning film and digital.",
-      "of": "3a30baa9",
+      "text": "S1, S3, S6",
+      "of": "f349f416",
       "at": [
-        "providence-day:catalog.camps[57].desc"
+        "providence-day:catalog.camps[128].weeks",
+        "providence-day:catalog.camps[174].weeks"
       ],
-      "t": "आधे दिन की फ़ोटोग्राफ़ी, फ़िल्म और डिजिटल दोनों को समेटे हुए।"
+      "t": "S1, S3, S6"
     },
     {
-      "text": "Rising seniors only; offered in three consecutive sessions.",
-      "of": "24cc4b62",
+      "text": "S5, S7, S8, S9",
+      "of": "1e58c2a0",
       "at": [
-        "providence-day:catalog.camps[58].desc"
+        "providence-day:catalog.camps[129].weeks"
       ],
-      "t": "केवल rising seniors के लिए; लगातार तीन सत्रों में उपलब्ध।"
+      "t": "S5, S7, S8, S9"
+    },
+    {
+      "text": "Learning to type efficiently.",
+      "of": "594c607e",
+      "at": [
+        "providence-day:catalog.camps[130].desc"
+      ],
+      "t": "कुशलता से टाइप करना सीखना।"
+    },
+    {
+      "text": "Hands-on science experiments and engineering.",
+      "of": "67cafe15",
+      "at": [
+        "providence-day:catalog.camps[131].desc"
+      ],
+      "t": "हाथों से करके सीखने वाले विज्ञान प्रयोग और इंजीनियरिंग।"
+    },
+    {
+      "text": "An early learning and STEM camp for the youngest campers.",
+      "of": "675a79d5",
+      "at": [
+        "providence-day:catalog.camps[132].desc"
+      ],
+      "t": "सबसे छोटे कैंपरों के लिए शुरुआती शिक्षा और STEM कैंप।"
+    },
+    {
+      "text": "LEGO design and building challenges that build STEM skills.",
+      "of": "69315567",
+      "at": [
+        "providence-day:catalog.camps[133].desc"
+      ],
+      "t": "STEM कौशल बढ़ाने वाली LEGO डिज़ाइन और निर्माण चुनौतियाँ।"
+    },
+    {
+      "text": "S7, S8",
+      "of": "2beadf00",
+      "at": [
+        "providence-day:catalog.camps[133].weeks"
+      ],
+      "t": "S7, S8"
+    },
+    {
+      "text": "LEGO builds of animal habitats from the North Carolina Zoo.",
+      "of": "9788f7df",
+      "at": [
+        "providence-day:catalog.camps[134].desc"
+      ],
+      "t": "North Carolina Zoo के जानवरों के आवासों के LEGO मॉडल बनाना।"
+    },
+    {
+      "text": "LEGO builds based on real NASA missions.",
+      "of": "825519f1",
+      "at": [
+        "providence-day:catalog.camps[135].desc"
+      ],
+      "t": "NASA के असली मिशनों पर आधारित LEGO निर्माण।"
+    },
+    {
+      "text": "LEGO models of famous buildings and structures around the world.",
+      "of": "296c8b4e",
+      "at": [
+        "providence-day:catalog.camps[136].desc"
+      ],
+      "t": "दुनिया भर की मशहूर इमारतों और संरचनाओं के LEGO मॉडल।"
+    },
+    {
+      "text": "Planning, recording and sharing a podcast.",
+      "of": "cf75b7d5",
+      "at": [
+        "providence-day:catalog.camps[137].desc"
+      ],
+      "t": "पॉडकास्ट की योजना बनाना, उसे रिकॉर्ड करना और साझा करना।"
+    },
+    {
+      "text": "5-9",
+      "of": "c0e0f05a",
+      "at": [
+        "providence-day:catalog.camps[137].gradeLabel",
+        "cannon:catalog.camps[44].gradeLabel"
+      ],
+      "t": "5-9"
+    },
+    {
+      "text": "An introduction to ballet.",
+      "of": "3fb33129",
+      "at": [
+        "providence-day:catalog.camps[138].desc"
+      ],
+      "t": "बैले का परिचय।"
+    },
+    {
+      "text": "Singing, dancing and princess-themed crafts.",
+      "of": "11fc79e1",
+      "at": [
+        "providence-day:catalog.camps[139].desc",
+        "providence-day:catalog.camps[140].desc"
+      ],
+      "t": "गायन, नृत्य और राजकुमारी थीम वाले शिल्प।"
+    },
+    {
+      "text": "K-3",
+      "of": "066838e2",
+      "at": [
+        "providence-day:catalog.camps[140].gradeLabel"
+      ],
+      "t": "K-3"
+    },
+    {
+      "text": "Karate that builds confidence, respect and good manners.",
+      "of": "92a83165",
+      "at": [
+        "providence-day:catalog.camps[141].desc",
+        "providence-day:catalog.camps[142].desc"
+      ],
+      "t": "कराटे, जो आत्मविश्वास, सम्मान और अच्छे व्यवहार को बढ़ाता है।"
+    },
+    {
+      "text": "K-6",
+      "of": "03683429",
+      "at": [
+        "providence-day:catalog.camps[141].gradeLabel",
+        "providence-day:catalog.camps[142].gradeLabel",
+        "providence-day:catalog.camps[160].gradeLabel"
+      ],
+      "t": "K-6"
+    },
+    {
+      "text": "Playing xylophones, chimes and drums while singing along.",
+      "of": "ec79ff26",
+      "at": [
+        "providence-day:catalog.camps[143].desc"
+      ],
+      "t": "साथ में गाते हुए ज़ाइलोफ़ोन, चाइम्स और ड्रम बजाना।"
+    },
+    {
+      "text": "Music",
+      "of": "584a1d74",
+      "at": [
+        "providence-day:catalog.camps[143].categoryLabel",
+        "charlotte-latin:catalog.camps[55].categoryLabel"
+      ],
+      "t": "संगीत"
+    },
+    {
+      "text": "Fast, one-minute challenge games in friendly competition.",
+      "of": "de0cdae3",
+      "at": [
+        "providence-day:catalog.camps[144].desc",
+        "providence-day:catalog.camps[145].desc"
+      ],
+      "t": "दोस्ताना प्रतिस्पर्धा में तेज़, एक-एक मिनट के चुनौती वाले खेल।"
+    },
+    {
+      "text": "S2, S7, S9",
+      "of": "b057942e",
+      "at": [
+        "providence-day:catalog.camps[145].weeks"
+      ],
+      "t": "S2, S7, S9"
+    },
+    {
+      "text": "Escape-room puzzles: cracking codes and opening locks as a team.",
+      "of": "78d1555e",
+      "at": [
+        "providence-day:catalog.camps[146].desc"
+      ],
+      "t": "एस्केप-रूम पहेलियाँ: टीम के रूप में कोड तोड़ना और ताले खोलना।"
+    },
+    {
+      "text": "Money skills taught through games and friendly competition.",
+      "of": "112248ab",
+      "at": [
+        "providence-day:catalog.camps[147].desc"
+      ],
+      "t": "खेलों और दोस्ताना प्रतिस्पर्धा के ज़रिए सिखाए जाने वाले पैसों से जुड़े कौशल।"
+    },
+    {
+      "text": "4-9",
+      "of": "2523fe89",
+      "at": [
+        "providence-day:catalog.camps[147].gradeLabel",
+        "cannon:catalog.camps[31].gradeLabel"
+      ],
+      "t": "4-9"
+    },
+    {
+      "text": "A filmmaking week, from writing the script to the finished film.",
+      "of": "8efaee91",
+      "at": [
+        "providence-day:catalog.camps[148].desc",
+        "providence-day:catalog.camps[149].desc"
+      ],
+      "t": "फ़िल्म-निर्माण का एक सप्ताह, स्क्रिप्ट लिखने से लेकर तैयार फ़िल्म तक।"
+    },
+    {
+      "text": "5-12",
+      "of": "fa06d2d0",
+      "at": [
+        "providence-day:catalog.camps[148].gradeLabel",
+        "providence-day:catalog.camps[149].gradeLabel",
+        "providence-day:catalog.camps[156].gradeLabel",
+        "providence-day:catalog.camps[157].gradeLabel"
+      ],
+      "t": "5-12"
+    },
+    {
+      "text": "Music and activities about feelings, based on the movie Inside Out.",
+      "of": "3094ba3d",
+      "at": [
+        "providence-day:catalog.camps[150].desc"
+      ],
+      "t": "फ़िल्म Inside Out पर आधारित, भावनाओं से जुड़ा संगीत और गतिविधियाँ।"
+    },
+    {
+      "text": "Games & Hobbies; Music",
+      "of": "04684fc4",
+      "at": [
+        "providence-day:catalog.camps[150].categoryLabel",
+        "providence-day:catalog.camps[151].categoryLabel",
+        "providence-day:catalog.camps[180].categoryLabel"
+      ],
+      "t": "गेम्स और शौक; संगीत"
+    },
+    {
+      "text": "Making music with ukuleles, hand drums and other instruments.",
+      "of": "fb650b7c",
+      "at": [
+        "providence-day:catalog.camps[151].desc"
+      ],
+      "t": "यूकुलेले, हैंड ड्रम और दूसरे वाद्यों से संगीत बनाना।"
+    },
+    {
+      "text": "A week of ocean science, from plankton to sharks.",
+      "of": "9d13b8b7",
+      "at": [
+        "providence-day:catalog.camps[152].desc"
+      ],
+      "t": "समुद्र विज्ञान का एक सप्ताह, प्लैंकटन से लेकर शार्क तक।"
+    },
+    {
+      "text": "Leadership skills for team captains and student leaders.",
+      "of": "8246b189",
+      "at": [
+        "providence-day:catalog.camps[153].desc"
+      ],
+      "t": "टीम कप्तानों और छात्र नेताओं के लिए नेतृत्व कौशल।"
+    },
+    {
+      "text": "Academic Enrichment; Sports",
+      "of": "f5aa4303",
+      "at": [
+        "providence-day:catalog.camps[153].categoryLabel"
+      ],
+      "t": "शैक्षणिक संवर्धन; खेल"
+    },
+    {
+      "text": "Girls basketball fundamentals for the youngest players.",
+      "of": "2ccd76e5",
+      "at": [
+        "providence-day:catalog.camps[154].desc"
+      ],
+      "t": "सबसे छोटी खिलाड़ियों के लिए लड़कियों के बास्केटबॉल की बुनियादी बातें।"
+    },
+    {
+      "text": "TK-3",
+      "of": "beb59354",
+      "at": [
+        "providence-day:catalog.camps[154].gradeLabel"
+      ],
+      "t": "TK-3"
+    },
+    {
+      "text": "Girls basketball fundamentals with the school's varsity girls coach.",
+      "of": "54f0636d",
+      "at": [
+        "providence-day:catalog.camps[155].desc"
+      ],
+      "t": "स्कूल की varsity लड़कियों की टीम के कोच के साथ लड़कियों के बास्केटबॉल की बुनियादी बातें।"
+    },
+    {
+      "text": "3-9",
+      "of": "ca4873cc",
+      "at": [
+        "providence-day:catalog.camps[155].gradeLabel"
+      ],
+      "t": "3-9"
+    },
+    {
+      "text": "Film and digital photography, including darkroom work.",
+      "of": "3014d6aa",
+      "at": [
+        "providence-day:catalog.camps[156].desc",
+        "providence-day:catalog.camps[157].desc"
+      ],
+      "t": "फ़िल्म और डिजिटल फ़ोटोग्राफ़ी, डार्करूम के काम सहित।"
+    },
+    {
+      "text": "Box lacrosse and field lacrosse.",
+      "of": "4244eca5",
+      "at": [
+        "providence-day:catalog.camps[158].desc"
+      ],
+      "t": "बॉक्स लैक्रोस और फ़ील्ड लैक्रोस।"
+    },
+    {
+      "text": "K-8",
+      "of": "0d6843e7",
+      "at": [
+        "providence-day:catalog.camps[158].gradeLabel",
+        "providence-day:catalog.camps[161].gradeLabel"
+      ],
+      "t": "K-8"
+    },
+    {
+      "text": "Lacrosse for intermediate to advanced girls: stick skills, footwork and game sense.",
+      "of": "c8f9d09f",
+      "at": [
+        "providence-day:catalog.camps[159].desc"
+      ],
+      "t": "मध्यम से उन्नत स्तर की लड़कियों के लिए लैक्रोस: स्टिक कौशल, फ़ुटवर्क और खेल की समझ।"
+    },
+    {
+      "text": "Beginning girls lacrosse.",
+      "of": "53159ad9",
+      "at": [
+        "providence-day:catalog.camps[160].desc"
+      ],
+      "t": "शुरुआती लड़कियों का लैक्रोस।"
+    },
+    {
+      "text": "Beginning boys lacrosse.",
+      "of": "cd42df4d",
+      "at": [
+        "providence-day:catalog.camps[161].desc"
+      ],
+      "t": "शुरुआती लड़कों का लैक्रोस।"
+    },
+    {
+      "text": "Mermaid-themed crafts such as necklaces, tiaras and wands.",
+      "of": "042e7b8d",
+      "at": [
+        "providence-day:catalog.camps[162].desc"
+      ],
+      "t": "मरमेड थीम वाले शिल्प, जैसे हार, मुकुट और छड़ियाँ।"
+    },
+    {
+      "text": "K-2",
+      "of": "07683a75",
+      "at": [
+        "providence-day:catalog.camps[162].gradeLabel"
+      ],
+      "t": "K-2"
+    },
+    {
+      "text": "Turning a camper's own idea into a finished project.",
+      "of": "55050cb4",
+      "at": [
+        "providence-day:catalog.camps[163].desc"
+      ],
+      "t": "कैंपर के अपने विचार को एक तैयार प्रोजेक्ट में बदलना।"
+    },
+    {
+      "text": "Rocket science and the history of the U.S. space program.",
+      "of": "b371f967",
+      "at": [
+        "providence-day:catalog.camps[164].desc",
+        "providence-day:catalog.camps[165].desc"
+      ],
+      "t": "रॉकेट विज्ञान और U.S. अंतरिक्ष कार्यक्रम का इतिहास।"
+    },
+    {
+      "text": "Community service projects in Charlotte.",
+      "of": "72b494fa",
+      "at": [
+        "providence-day:catalog.camps[166].desc"
+      ],
+      "t": "Charlotte में सामुदायिक सेवा प्रोजेक्ट्स।"
+    },
+    {
+      "text": "Service",
+      "of": "b643c704",
+      "at": [
+        "providence-day:catalog.camps[166].categoryLabel"
+      ],
+      "t": "सेवा"
+    },
+    {
+      "text": "S4: 1–4pm; S8/S9: 9am–12pm",
+      "of": "06899764",
+      "at": [
+        "providence-day:catalog.camps[166].hours"
+      ],
+      "t": "S4: 1–4pm; S8/S9: 9am–12pm"
+    },
+    {
+      "text": "S4, S8, S9",
+      "of": "aec41f25",
+      "at": [
+        "providence-day:catalog.camps[166].weeks"
+      ],
+      "t": "S4, S8, S9"
+    },
+    {
+      "text": "Beginning sewing with color, texture and fabric.",
+      "of": "83b549b9",
+      "at": [
+        "providence-day:catalog.camps[167].desc",
+        "providence-day:catalog.camps[168].desc"
+      ],
+      "t": "रंग, बनावट और कपड़े के साथ शुरुआती सिलाई।"
+    },
+    {
+      "text": "Sewing projects for older campers, working with color, texture and fabric.",
+      "of": "c222e11f",
+      "at": [
+        "providence-day:catalog.camps[169].desc",
+        "providence-day:catalog.camps[170].desc"
+      ],
+      "t": "बड़े कैंपरों के लिए सिलाई प्रोजेक्ट्स, रंग, बनावट और कपड़े के साथ।"
+    },
+    {
+      "text": "4-7",
+      "of": "2f240e47",
+      "at": [
+        "providence-day:catalog.camps[169].gradeLabel",
+        "providence-day:catalog.camps[170].gradeLabel",
+        "cannon:catalog.camps[75].gradeLabel"
+      ],
+      "t": "4-7"
+    },
+    {
+      "text": "Singing with a microphone, stage presence and choreography.",
+      "of": "a19d4898",
+      "at": [
+        "providence-day:catalog.camps[171].desc"
+      ],
+      "t": "माइक्रोफ़ोन के साथ गायन, मंच पर प्रस्तुति और कोरियोग्राफ़ी।"
+    },
+    {
+      "text": "3-6",
+      "of": "d1487ed1",
+      "at": [
+        "providence-day:catalog.camps[171].gradeLabel"
+      ],
+      "t": "3-6"
+    },
+    {
+      "text": "A baking camp: measuring, mixing and working with dough.",
+      "of": "ba41920b",
+      "at": [
+        "providence-day:catalog.camps[172].desc",
+        "providence-day:catalog.camps[173].desc"
+      ],
+      "t": "बेकिंग कैंप: नापना, मिलाना और आटे के साथ काम करना।"
+    },
+    {
+      "text": "Soccer skills for players of every level, boys and girls.",
+      "of": "68d6a820",
+      "at": [
+        "providence-day:catalog.camps[174].desc",
+        "providence-day:catalog.camps[175].desc"
+      ],
+      "t": "हर स्तर के खिलाड़ियों, लड़कों और लड़कियों, के लिए सॉकर कौशल।"
+    },
+    {
+      "text": "K-9",
+      "of": "0c684254",
+      "at": [
+        "providence-day:catalog.camps[174].gradeLabel",
+        "providence-day:catalog.camps[175].gradeLabel"
+      ],
+      "t": "K-9"
+    },
+    {
+      "text": "S4, S8",
+      "of": "47ad5a1d",
+      "at": [
+        "providence-day:catalog.camps[175].weeks"
+      ],
+      "t": "S4, S8"
+    },
+    {
+      "text": "A string camp for middle school violin, viola, cello and bass players.",
+      "of": "204e1681",
+      "at": [
+        "providence-day:catalog.camps[176].desc"
+      ],
+      "t": "मिडिल स्कूल के वायलिन, वायोला, चेलो और बेस वादकों के लिए स्ट्रिंग कैंप।"
+    },
+    {
+      "text": "Music; The Arts",
+      "of": "5334f480",
+      "at": [
+        "providence-day:catalog.camps[176].categoryLabel"
+      ],
+      "t": "संगीत; कला"
+    },
+    {
+      "text": "Games, food and activities from Spanish-speaking countries.",
+      "of": "d8e1e4f1",
+      "at": [
+        "providence-day:catalog.camps[177].desc"
+      ],
+      "t": "स्पेनिश-भाषी देशों के खेल, खान-पान और गतिविधियाँ।"
+    },
+    {
+      "text": "Academic Enrichment; Cooking; Games & Hobbies",
+      "of": "b151ab90",
+      "at": [
+        "providence-day:catalog.camps[177].categoryLabel"
+      ],
+      "t": "शैक्षणिक संवर्धन; खाना पकाना; गेम्स और शौक"
+    },
+    {
+      "text": "2-4",
+      "of": "ba16a5d4",
+      "at": [
+        "providence-day:catalog.camps[177].gradeLabel"
+      ],
+      "t": "2-4"
+    },
+    {
+      "text": "A full-day singing and dancing camp for elementary singers.",
+      "of": "24e43c1b",
+      "at": [
+        "providence-day:catalog.camps[178].desc"
+      ],
+      "t": "प्राथमिक कक्षाओं के गायकों के लिए पूरे दिन का गायन और नृत्य कैंप।"
+    },
+    {
+      "text": "How archaeologists dig up and study artifacts.",
+      "of": "245d3e35",
+      "at": [
+        "providence-day:catalog.camps[179].desc"
+      ],
+      "t": "पुरातत्वविद कलाकृतियों को कैसे खोदकर निकालते और उनका अध्ययन करते हैं।"
+    },
+    {
+      "text": "Guitar chords and melodies, taught one-on-one.",
+      "of": "7ff832f5",
+      "at": [
+        "providence-day:catalog.camps[180].desc"
+      ],
+      "t": "गिटार के कॉर्ड और धुनें, एक-एक करके व्यक्तिगत रूप से सिखाई जाती हैं।"
+    },
+    {
+      "text": "Organization and study skills for middle schoolers.",
+      "of": "7543ebaa",
+      "at": [
+        "providence-day:catalog.camps[181].desc"
+      ],
+      "t": "मिडिल स्कूल के विद्यार्थियों के लिए व्यवस्थित रहने और पढ़ाई के कौशल।"
+    },
+    {
+      "text": "Stories, art, music and play in the Lower School library.",
+      "of": "e76cf977",
+      "at": [
+        "providence-day:catalog.camps[182].desc",
+        "providence-day:catalog.camps[183].desc"
+      ],
+      "t": "Lower School लाइब्रेरी में कहानियाँ, कला, संगीत और खेल।"
+    },
+    {
+      "text": "S4: 1–4pm; S5: 9am–12pm",
+      "of": "fbb75674",
+      "at": [
+        "providence-day:catalog.camps[183].hours"
+      ],
+      "t": "S4: 1–4pm; S5: 9am–12pm"
+    },
+    {
+      "text": "Hands-on projects with artificial intelligence tools.",
+      "of": "ae260347",
+      "at": [
+        "providence-day:catalog.camps[184].desc"
+      ],
+      "t": "आर्टिफ़िशियल इंटेलिजेंस टूल्स के साथ हाथों से करके सीखने वाले प्रोजेक्ट्स।"
+    },
+    {
+      "text": "3-12",
+      "of": "5e220762",
+      "at": [
+        "providence-day:catalog.camps[184].gradeLabel",
+        "providence-day:catalog.camps[185].gradeLabel",
+        "providence-day:catalog.camps[186].gradeLabel",
+        "providence-day:catalog.camps[187].gradeLabel",
+        "providence-day:catalog.camps[189].gradeLabel"
+      ],
+      "t": "3-12"
+    },
+    {
+      "text": "Team video gaming that builds teamwork and leadership.",
+      "of": "404fd694",
+      "at": [
+        "providence-day:catalog.camps[185].desc",
+        "providence-day:catalog.camps[186].desc",
+        "providence-day:catalog.camps[187].desc"
+      ],
+      "t": "टीम वीडियो गेमिंग, जो टीमवर्क और नेतृत्व बढ़ाती है।"
+    },
+    {
+      "text": "Strategy and play with Pokémon and Star Wars trading cards.",
+      "of": "27666648",
+      "at": [
+        "providence-day:catalog.camps[188].desc"
+      ],
+      "t": "Pokémon और Star Wars ट्रेडिंग कार्ड्स के साथ रणनीति और खेल।"
+    },
+    {
+      "text": "2-12",
+      "of": "619fb38b",
+      "at": [
+        "providence-day:catalog.camps[188].gradeLabel"
+      ],
+      "t": "2-12"
+    },
+    {
+      "text": "Typing practice through games, plus word processing and spreadsheets.",
+      "of": "c82a09cc",
+      "at": [
+        "providence-day:catalog.camps[189].desc"
+      ],
+      "t": "खेलों के ज़रिए टाइपिंग का अभ्यास, साथ में वर्ड प्रोसेसिंग और स्प्रेडशीट।"
+    },
+    {
+      "text": "Making digital media and learning to judge what you see online.",
+      "of": "de8efbfe",
+      "at": [
+        "providence-day:catalog.camps[190].desc"
+      ],
+      "t": "डिजिटल मीडिया बनाना और ऑनलाइन दिखने वाली चीज़ों को परखना सीखना।"
+    },
+    {
+      "text": "Ukulele basics, with crafts and games.",
+      "of": "0673d7da",
+      "at": [
+        "providence-day:catalog.camps[191].desc"
+      ],
+      "t": "शिल्प और खेलों के साथ यूकुलेले की बुनियादी बातें।"
+    },
+    {
+      "text": "A confidence and wellness camp for girls.",
+      "of": "2a3dfb2d",
+      "at": [
+        "providence-day:catalog.camps[192].desc"
+      ],
+      "t": "लड़कियों के लिए आत्मविश्वास और वेलनेस कैंप।"
+    },
+    {
+      "text": "S2, S8, S9",
+      "of": "e8c129c3",
+      "at": [
+        "providence-day:catalog.camps[192].weeks"
+      ],
+      "t": "S2, S8, S9"
+    },
+    {
+      "text": "A one-week workshop for rising seniors writing their college essay.",
+      "of": "87c19966",
+      "at": [
+        "providence-day:catalog.camps[193].desc"
+      ],
+      "t": "कॉलेज निबंध लिख रहे rising seniors के लिए एक सप्ताह की कार्यशाला।"
     },
     {
       "text": "12",
       "of": "1deb2d6a",
       "at": [
-        "providence-day:catalog.camps[58].gradeLabel"
+        "providence-day:catalog.camps[193].gradeLabel"
       ],
       "t": "12"
     },
     {
-      "text": "New for 2026. AI literacy for grades 7 through 12.",
-      "of": "0819a3fd",
-      "at": [
-        "providence-day:catalog.camps[59].desc"
-      ],
-      "t": "2026 के लिए नया। कक्षा 7 से 12 तक के लिए AI साक्षरता।"
-    },
-    {
-      "text": "7-12",
-      "of": "cd7cb7c6",
-      "at": [
-        "providence-day:catalog.camps[59].gradeLabel",
-        "cannon:catalog.camps[37].gradeLabel"
-      ],
-      "t": "7-12"
-    },
-    {
-      "text": "One of three JumpStart math camps, all in the final session.",
-      "of": "fd845f79",
-      "at": [
-        "providence-day:catalog.camps[60].desc"
-      ],
-      "t": "तीन JumpStart गणित कैंपों में से एक, तीनों अंतिम सत्र में।"
-    },
-    {
-      "text": "Half-day typing camp.",
-      "of": "7e04f537",
-      "at": [
-        "providence-day:catalog.camps[61].desc"
-      ],
-      "t": "आधे दिन का टाइपिंग कैंप।"
-    },
-    {
-      "text": "New for 2026. A full-day middle-school leadership camp.",
-      "of": "c118fcfd",
-      "at": [
-        "providence-day:catalog.camps[62].desc"
-      ],
-      "t": "2026 के लिए नया। पूरे दिन का मिडिल-स्कूल नेतृत्व कैंप।"
-    },
-    {
-      "text": "Leadership",
-      "of": "c26e03ae",
-      "at": [
-        "providence-day:catalog.camps[62].categoryLabel",
-        "providence-day:catalog.camps[63].categoryLabel"
-      ],
-      "t": "नेतृत्व"
-    },
-    {
-      "text": "New for 2026. Girls-only leadership, grades 6 to 12.",
-      "of": "f786af9b",
-      "at": [
-        "providence-day:catalog.camps[63].desc"
-      ],
-      "t": "2026 के लिए नया। केवल लड़कियों के लिए नेतृत्व, कक्षा 6 से 12 तक।"
-    },
-    {
-      "text": "Offered in seven of the nine sessions — $255 in the four-day weeks, $315 otherwise.",
-      "of": "06a72d8a",
-      "at": [
-        "providence-day:catalog.camps[64].desc"
-      ],
-      "t": "नौ में से सात सत्रों में उपलब्ध — चार-दिवसीय सप्ताहों में $255, अन्यथा $315।"
-    },
-    {
-      "text": "Games & Hobbies",
-      "of": "591ed876",
-      "at": [
-        "providence-day:catalog.camps[64].categoryLabel",
-        "providence-day:catalog.camps[66].categoryLabel",
-        "providence-day:catalog.camps[67].categoryLabel"
-      ],
-      "t": "गेम्स और शौक"
-    },
-    {
-      "text": "4 or 5 days",
-      "of": "4031e882",
-      "at": [
-        "providence-day:catalog.camps[64].dayLabel"
-      ],
-      "t": "4 या 5 दिन"
-    },
-    {
-      "text": "S3, S4, S5, S6, S7, S8, S9",
-      "of": "71bb785c",
-      "at": [
-        "providence-day:catalog.camps[64].weeks"
-      ],
-      "t": "S3, S4, S5, S6, S7, S8, S9"
-    },
-    {
-      "text": "Half-day Minecraft, grades 2 through 9.",
-      "of": "3d7a882a",
-      "at": [
-        "providence-day:catalog.camps[65].desc"
-      ],
-      "t": "आधे दिन का Minecraft, कक्षा 2 से 9 तक।"
-    },
-    {
-      "text": "Games & Hobbies; STEM",
-      "of": "5b59d148",
-      "at": [
-        "providence-day:catalog.camps[65].categoryLabel"
-      ],
-      "t": "गेम्स और शौक; STEM"
-    },
-    {
-      "text": "2-9",
-      "of": "af169483",
-      "at": [
-        "providence-day:catalog.camps[65].gradeLabel"
-      ],
-      "t": "2-9"
-    },
-    {
-      "text": "S1, S6, S8",
-      "of": "383d987b",
-      "at": [
-        "providence-day:catalog.camps[65].weeks"
-      ],
-      "t": "S1, S6, S8"
-    },
-    {
-      "text": "One of the school’s four culinary-leaning hobby camps at the $375 tier.",
-      "of": "12f2fc5c",
-      "at": [
-        "providence-day:catalog.camps[66].desc"
-      ],
-      "t": "$375 स्तर पर स्कूल के चार पाक-कला-प्रधान शौक कैंपों में से एक।"
-    },
-    {
-      "text": "Baking camp, offered in two sessions.",
-      "of": "33297535",
-      "at": [
-        "providence-day:catalog.camps[67].desc"
-      ],
-      "t": "बेकिंग कैंप, दो सत्रों में उपलब्ध।"
-    },
-    {
-      "text": "New for 2026. A service-and-skills camp for grades 6 to 8.",
-      "of": "5c747552",
-      "at": [
-        "providence-day:catalog.camps[68].desc"
-      ],
-      "t": "2026 के लिए नया। कक्षा 6 से 8 तक के लिए सेवा-और-कौशल कैंप।"
-    },
-    {
-      "text": "Games & Hobbies; Service",
-      "of": "cc5954f4",
-      "at": [
-        "providence-day:catalog.camps[68].categoryLabel"
-      ],
-      "t": "गेम्स और शौक; सेवा"
-    },
-    {
-      "text": "A girls-only wellness camp, offered in three sessions.",
-      "of": "e51978fb",
-      "at": [
-        "providence-day:catalog.camps[69].desc"
-      ],
-      "t": "केवल लड़कियों का वेलनेस कैंप, तीन सत्रों में उपलब्ध।"
-    },
-    {
-      "text": "Wellness",
-      "of": "72e2afee",
-      "at": [
-        "providence-day:catalog.camps[69].categoryLabel"
-      ],
-      "t": "वेलनेस"
-    },
-    {
-      "text": "S2, S4, S8",
-      "of": "dfbe0494",
-      "at": [
-        "providence-day:catalog.camps[69].weeks"
-      ],
-      "t": "S2, S4, S8"
-    },
-    {
-      "text": "The school’s brochure and its website give **different weekdays** for the two Family Night Creatives evenings (June 12 and June 18). Both are official sources; they disagree with each other, so confirm the day with the summer office before planning around one.",
-      "of": "97e30786",
+      "text": "The live 2027 session pages disagree with the 2027 brochure for about two dozen rows: which session a camp is listed under (9 camps) and its rising grades (17 camps). The brochure is used for every session, grade and price; the research record lists each disagreement under TO VERIFY. The 2027 Camp Planner prints Session 5 as a “SHORT DAY” week, but the brochure grid does not, so the brochure is used. Four camp descriptions are written from the camp name, because the school’s page has none or repeats another camp’s text.",
+      "of": "02d10e5f",
       "at": [
         "providence-day:catalog.flags[0].text"
       ],
-      "t": "स्कूल के ब्रोशर और उसकी वेबसाइट पर Family Night Creatives की दो शामों (12 जून और 18 जून) के लिए **अलग-अलग वार** दिए गए हैं। दोनों आधिकारिक स्रोत हैं और आपस में असहमत हैं, इसलिए किसी एक के आधार पर योजना बनाने से पहले समर ऑफ़िस से दिन की पुष्टि कर लें।"
-    },
-    {
-      "text": "The live per-camp pages now return 404 — the 2026 season has ended and the school says the 2027 brochure arrives in December. Camp categories here come from January 2026 archived snapshots of the school’s own pages; **18 of the 170 rows** were not in those snapshots and are categorised from the camp name alone.",
-      "of": "9fd61b1a",
-      "at": [
-        "providence-day:catalog.flags[1].text"
-      ],
-      "t": "प्रत्येक कैंप के लाइव पेज अब 404 लौटाते हैं — 2026 का सीज़न समाप्त हो चुका है और स्कूल का कहना है कि 2027 का ब्रोशर December में आएगा। यहाँ दी गई कैंप श्रेणियाँ स्कूल के अपने पेजों के जनवरी 2026 के संग्रहीत स्नैपशॉट से ली गई हैं; **170 में से 18 पंक्तियाँ** उन स्नैपशॉट में नहीं थीं और उन्हें केवल कैंप के नाम के आधार पर वर्गीकृत किया गया है।"
+      "t": "लगभग दो दर्जन पंक्तियों के लिए 2027 के लाइव सत्र पेज 2027 ब्रोशर से मेल नहीं खाते: कोई कैंप किस सत्र में सूचीबद्ध है (9 कैंप) और उसकी rising कक्षाएँ (17 कैंप)। हर सत्र, कक्षा और शुल्क के लिए ब्रोशर का उपयोग किया गया है; रिसर्च रिकॉर्ड में हर अंतर TO VERIFY के अंतर्गत दर्ज है। 2027 Camp Planner में सत्र 5 को “SHORT DAY” सप्ताह छापा गया है, लेकिन ब्रोशर की तालिका में ऐसा नहीं है, इसलिए ब्रोशर का उपयोग किया गया है। चार कैंपों के विवरण कैंप के नाम से लिखे गए हैं, क्योंकि स्कूल के पेज पर उनका विवरण नहीं है या किसी दूसरे कैंप का पाठ दोहराया गया है।"
     },
     {
       "text": "Every tier below is a published Providence Day rate. Pick one, set the number of weeks, and add the care a working family actually needs.",
@@ -2037,12 +3669,12 @@
       "t": "आधे दिन का कैंप · चार-दिवसीय सप्ताह"
     },
     {
-      "text": "Sessions 3 and 5 only — the weeks with no camp June 19 or July 3.",
-      "of": "7dfb45e9",
+      "text": "Sessions 1, 3 and 6 only — the weeks with no camp May 31, June 18 or July 5. 49 of 194 published rows.",
+      "of": "4ba8d4e8",
       "at": [
         "providence-day:costPlanner.tiers[0].detail"
       ],
-      "t": "केवल सत्र 3 और 5 — वे सप्ताह जिनमें 19 जून या 3 जुलाई को कोई कैंप नहीं है।"
+      "t": "केवल सत्र 1, 3 और 6 — वे सप्ताह जिनमें 31 मई, 18 जून या 5 जुलाई को कोई कैंप नहीं है। 194 प्रकाशित पंक्तियों में से 49।"
     },
     {
       "text": "Half-day, five-day week",
@@ -2061,18 +3693,42 @@
       "t": "आधे दिन का कैंप · 9am–12pm या 1–4pm"
     },
     {
-      "text": "The most common rate in the catalog — 80 of 170 published rows.",
-      "of": "68a2d413",
+      "text": "The most common rate in the catalog — 86 of 194 published rows.",
+      "of": "0a7f1ee3",
       "at": [
         "providence-day:costPlanner.tiers[1].detail"
       ],
-      "t": "कैटलॉग की सबसे आम दर — 170 प्रकाशित पंक्तियों में से 80।"
+      "t": "कैटलॉग की सबसे आम दर — 194 प्रकाशित पंक्तियों में से 86।"
+    },
+    {
+      "text": "Full day, four-day week",
+      "of": "2103a0b7",
+      "at": [
+        "providence-day:costPlanner.tiers[2].label"
+      ],
+      "t": "पूरा दिन, चार-दिवसीय सप्ताह"
+    },
+    {
+      "text": "Full-day camp · four-day week",
+      "of": "41462b40",
+      "at": [
+        "providence-day:costPlanner.tiers[2].panelLabel"
+      ],
+      "t": "पूरे दिन का कैंप · चार-दिवसीय सप्ताह"
+    },
+    {
+      "text": "Sessions 1, 3 and 6 only. 14 of 194 published rows.",
+      "of": "3f063020",
+      "at": [
+        "providence-day:costPlanner.tiers[2].detail"
+      ],
+      "t": "केवल सत्र 1, 3 और 6। 194 प्रकाशित पंक्तियों में से 14।"
     },
     {
       "text": "IDEAS lab half-day",
       "of": "1d4abc96",
       "at": [
-        "providence-day:costPlanner.tiers[2].label"
+        "providence-day:costPlanner.tiers[3].label"
       ],
       "t": "IDEAS लैब आधा दिन"
     },
@@ -2080,7 +3736,7 @@
       "text": "IDEAS lab camp · half-day",
       "of": "74cb3a06",
       "at": [
-        "providence-day:costPlanner.tiers[2].panelLabel"
+        "providence-day:costPlanner.tiers[3].panelLabel"
       ],
       "t": "IDEAS लैब कैंप · आधा दिन"
     },
@@ -2088,7 +3744,7 @@
       "text": "The school’s design-and-engineering lab camps.",
       "of": "4fd59751",
       "at": [
-        "providence-day:costPlanner.tiers[2].detail"
+        "providence-day:costPlanner.tiers[3].detail"
       ],
       "t": "स्कूल के डिज़ाइन-और-इंजीनियरिंग लैब कैंप।"
     },
@@ -2096,7 +3752,7 @@
       "text": "Full day, five-day week",
       "of": "c1365aff",
       "at": [
-        "providence-day:costPlanner.tiers[3].label"
+        "providence-day:costPlanner.tiers[4].label"
       ],
       "t": "पूरा दिन, पाँच-दिवसीय सप्ताह"
     },
@@ -2104,65 +3760,41 @@
       "text": "Full-day camp · 9am–4pm",
       "of": "82414c50",
       "at": [
-        "providence-day:costPlanner.tiers[3].panelLabel"
+        "providence-day:costPlanner.tiers[4].panelLabel"
       ],
       "t": "पूरे दिन का कैंप · 9am–4pm"
     },
     {
-      "text": "Includes Flik Dining lunch at no extra charge.",
-      "of": "ee65e4df",
-      "at": [
-        "providence-day:costPlanner.tiers[3].detail"
-      ],
-      "t": "इसमें Flik Dining का दोपहर का भोजन बिना अतिरिक्त शुल्क के शामिल है।"
-    },
-    {
-      "text": "Charger Chill extended day",
-      "of": "22e17216",
-      "at": [
-        "providence-day:costPlanner.tiers[4].label"
-      ],
-      "t": "Charger Chill विस्तारित दिवस"
-    },
-    {
-      "text": "Charger Chill Day Camp · 8am–5pm",
-      "of": "b44e72e6",
-      "at": [
-        "providence-day:costPlanner.tiers[4].panelLabel"
-      ],
-      "t": "Charger Chill Day Camp · 8am–5pm"
-    },
-    {
-      "text": "The traditional day camp on its longest published hours.",
-      "of": "1d41e126",
+      "text": "Includes Flik Dining lunch at no extra charge. 17 of 194 published rows.",
+      "of": "fa1f5553",
       "at": [
         "providence-day:costPlanner.tiers[4].detail"
       ],
-      "t": "पारंपरिक डे कैंप, अपने सबसे लंबे प्रकाशित घंटों पर।"
+      "t": "इसमें Flik Dining का दोपहर का भोजन बिना अतिरिक्त शुल्क के शामिल है। 194 प्रकाशित पंक्तियों में से 17।"
     },
     {
-      "text": "Premium specialty full day",
-      "of": "87dca385",
+      "text": "Specialty full day",
+      "of": "4596ec76",
       "at": [
         "providence-day:costPlanner.tiers[5].label"
       ],
-      "t": "प्रीमियम विशेष पूरा दिन"
+      "t": "विशेष पूरा दिन"
     },
     {
-      "text": "Premium specialty camp · 9am–4pm",
-      "of": "90956d37",
+      "text": "Athena's Path · 9am–4pm",
+      "of": "dc20251f",
       "at": [
         "providence-day:costPlanner.tiers[5].panelLabel"
       ],
-      "t": "प्रीमियम विशेष कैंप · 9am–4pm"
+      "t": "Athena's Path · 9am–4pm"
     },
     {
-      "text": "Athena's Path and Girls Slumber Party Camp.",
-      "of": "d1726832",
+      "text": "Athena's Path (G), the one camp at this rate.",
+      "of": "fb05334c",
       "at": [
         "providence-day:costPlanner.tiers[5].detail"
       ],
-      "t": "Athena's Path और Girls Slumber Party Camp।"
+      "t": "Athena's Path (G), इस दर वाला एकमात्र कैंप।"
     },
     {
       "text": "Before Care 7–9am",
@@ -2198,36 +3830,37 @@
       "t": "पंजीकरण शुल्क (प्रति परिवार, प्रति सीज़न)"
     },
     {
-      "text": "**Complete Care is $220/week** — the school’s bundled rate for Before and After Care together, $20 less than adding both toggles above separately. Drop-in care is $18/hour, and late pick-up after 6pm is $1/minute.",
-      "of": "a3905406",
+      "text": "**Complete Care is $225/week** — the school’s bundled rate for Before and After Care together, $25 less than adding both toggles above separately. Drop-in care is $18/hour, and late pick-up after 6pm is $1/minute.",
+      "of": "994fa380",
       "at": [
         "providence-day:costPlanner.fees[1].label"
       ],
-      "t": "**Complete Care $220/week है** — Before और After Care दोनों के लिए स्कूल की संयुक्त दर, जो ऊपर के दोनों विकल्प अलग-अलग जोड़ने से $20 कम है। Drop-in देखभाल $18/hour है, और 6pm के बाद देर से लेने पर $1/minute लगता है।"
+      "t": "**Complete Care $225/सप्ताह है** — Before और After Care दोनों के लिए स्कूल की संयुक्त दर, जो ऊपर के दोनों विकल्प अलग-अलग जोड़ने से $25 कम है। Drop-in देखभाल $18/घंटा है, और 6pm के बाद देर से लेने पर $1/मिनट लगता है।"
     },
     {
-      "text": "**Lunch by Flik Dining is included in tuition** for campers here all day — a full-day camp, or two half-day camps in the same session. Snacks are included in every camp. Only a single-half-day camper pays the $75/week lunch line.",
-      "of": "7b000321",
+      "text": "**Lunch by Flik Dining is included in tuition** for campers here all day — a full-day camp, or two half-day camps in the same session. Snacks are included in every camp. Only a single-half-day camper pays the $80/week lunch line.",
+      "of": "175b4f69",
       "at": [
         "providence-day:costPlanner.fees[2].label"
       ],
-      "t": "**Flik Dining द्वारा दिया जाने वाला दोपहर का भोजन शुल्क में शामिल है** उन कैंपरों के लिए जो पूरे दिन यहाँ रहते हैं — यानी पूरे दिन का एक कैंप, या एक ही सत्र में आधे-आधे दिन के दो कैंप। नाश्ता हर कैंप में शामिल है। केवल आधे दिन का एक कैंप करने वाला कैंपर ही $75/week की भोजन राशि देता है।"
+      "t": "**Flik Dining द्वारा दिया जाने वाला दोपहर का भोजन शुल्क में शामिल है** उन कैंपरों के लिए जो पूरे दिन यहाँ रहते हैं — यानी पूरे दिन का एक कैंप, या एक ही सत्र में आधे-आधे दिन के दो कैंप। नाश्ता हर कैंप में शामिल है। केवल आधे दिन का एक कैंप करने वाला कैंपर ही $80/सप्ताह की भोजन राशि देता है।"
     },
     {
-      "text": "Walk-in registration on the first day of camp carries a **$50 administration fee**, and refunds — available up to 14 days before a camp starts — carry the same $50. A tuition credit avoids it.",
-      "of": "752998fb",
+      "text": "Late registration on the first day of camp carries a **$50 administrative fee**, and refunds — available up to 14 days before a camp starts — carry a $50 fee too. A tuition credit avoids it.",
+      "of": "1b684da4",
       "at": [
         "providence-day:costPlanner.fees[3].label"
       ],
-      "t": "कैंप के पहले दिन मौके पर पंजीकरण कराने पर **$50 प्रशासनिक शुल्क** लगता है, और धन-वापसी — जो कैंप शुरू होने से 14 दिन पहले तक उपलब्ध है — पर भी वही $50 लगता है। शुल्क-क्रेडिट लेने पर यह नहीं लगता।"
+      "t": "कैंप के पहले दिन देर से पंजीकरण कराने पर **$50 प्रशासनिक शुल्क** लगता है, और धन-वापसी — जो कैंप शुरू होने से 14 दिन पहले तक उपलब्ध है — पर भी $50 शुल्क लगता है। शुल्क-क्रेडिट लेने पर यह नहीं लगता।"
     },
     {
-      "text": "Registration opens January 20.",
-      "of": "a3f65e3f",
+      "text": "Registration opens January 19.",
+      "of": "7d0944ef",
       "at": [
-        "providence-day:costPlanner.aside.title"
+        "providence-day:costPlanner.aside.title",
+        "providence-day:scheduleBuilder.aside.title"
       ],
-      "t": "पंजीकरण 20 जनवरी को खुलता है।"
+      "t": "पंजीकरण 19 जनवरी को खुलता है।"
     },
     {
       "text": "Online registration closes at 9am on the Friday before each session. The school says the favorites \"fill up fast\" but publishes no per-camp fill rates, and **sibling and multi-week discounts are not published at all** — the only bundled rate is Complete Care. Payment is due in full at registration, so there is no deposit option.",
@@ -2238,12 +3871,68 @@
       "t": "ऑनलाइन पंजीकरण हर सत्र से पहले वाले शुक्रवार को 9am पर बंद हो जाता है। स्कूल कहता है कि लोकप्रिय कैंप \"fill up fast\", पर वह प्रति-कैंप भराव दर प्रकाशित नहीं करता, और **भाई-बहन तथा कई-सप्ताह की छूट बिल्कुल भी प्रकाशित नहीं की गई है** — एकमात्र संयुक्त दर Complete Care है। भुगतान पंजीकरण के समय ही पूरा करना होता है, इसलिए जमा-राशि का विकल्प नहीं है।"
     },
     {
-      "text": "Providence Day publishes **no sibling discount and no multi-week discount**. For a family buying several weeks, that is a real difference from a program that does — and it is worth asking about directly.",
-      "of": "19f29669",
+      "text": "Providence Day publishes **no sibling discount and no multi-week discount**. A family buying several weeks should ask the summer office directly.",
+      "of": "53053052",
       "at": [
         "providence-day:costPlanner.flags[0].text"
       ],
-      "t": "Providence Day **न भाई-बहन छूट प्रकाशित करता है और न कई-सप्ताह की छूट**। कई सप्ताह खरीदने वाले परिवार के लिए यह ऐसे कार्यक्रम से वास्तविक अंतर है जो छूट देता है — और इस बारे में सीधे पूछना उचित है।"
+      "t": "Providence Day **न भाई-बहन छूट प्रकाशित करता है और न कई-सप्ताह की छूट**। कई सप्ताह खरीदने वाले परिवार को सीधे समर ऑफ़िस से पूछना चाहिए।"
+    },
+    {
+      "text": "Pick real camps week by week. This card lays out the calendar, adds up tuition and care, and flags anything that clashes.",
+      "of": "c4d2a1fa",
+      "at": [
+        "providence-day:scheduleBuilder.headline"
+      ],
+      "t": "सप्ताह-दर-सप्ताह असली कैंप चुनें। यह कार्ड कैलेंडर बनाता है, शुल्क और देखभाल का खर्च जोड़ता है, और किसी भी टकराव को चिह्नित करता है।"
+    },
+    {
+      "text": "Nine sessions run June 1 to July 30, 2027; three are four-day weeks. Set your camper’s rising grade first and the list only shows camps they can join.",
+      "of": "d921abea",
+      "at": [
+        "providence-day:scheduleBuilder.subhead"
+      ],
+      "t": "नौ सत्र 1 जून से 30 जुलाई 2027 तक चलते हैं; इनमें से तीन चार-दिवसीय सप्ताह हैं। पहले अपने कैंपर की rising कक्षा चुनें, फिर सूची में केवल वही कैंप दिखेंगे जिनमें वह शामिल हो सकता है।"
+    },
+    {
+      "text": "Online registration closes at 9am on the Friday before each session. Payment is due in full at registration, so there is no deposit option.",
+      "of": "8fb8de31",
+      "at": [
+        "providence-day:scheduleBuilder.aside.text"
+      ],
+      "t": "ऑनलाइन पंजीकरण हर सत्र से पहले वाले शुक्रवार को 9am पर बंद हो जाता है। पंजीकरण के समय पूरा भुगतान करना होता है, इसलिए डिपॉज़िट का कोई विकल्प नहीं है।"
+    },
+    {
+      "text": "**Camp prices** are each camp’s published price for the session you picked. A multi-week camp (the two CreativeKids productions and IDEAS: Battle Bots!) is billed once, in its first week.",
+      "of": "7ce70878",
+      "at": [
+        "providence-day:scheduleBuilder.fees[0].label"
+      ],
+      "t": "**कैंप शुल्क** हर कैंप का वह प्रकाशित शुल्क है जो आपके चुने हुए सत्र के लिए है। कई सप्ताह वाला कैंप (CreativeKids के दो प्रोडक्शन और IDEAS: Battle Bots!) एक ही बार, उसके पहले सप्ताह में जोड़ा जाता है।"
+    },
+    {
+      "text": "**Care** is $125 a week each for Before and After Care, or $225 for both (Complete Care). The school publishes no four-day-week care rate, so short weeks use the full weekly rate.",
+      "of": "b6272600",
+      "at": [
+        "providence-day:scheduleBuilder.fees[1].label"
+      ],
+      "t": "**देखभाल** का शुल्क Before Care और After Care में से हर एक के लिए $125 प्रति सप्ताह है, या दोनों के लिए $225 (Complete Care)। स्कूल चार-दिवसीय सप्ताह की देखभाल दर प्रकाशित नहीं करता, इसलिए छोटे सप्ताहों में पूरी साप्ताहिक दर लगाई गई है।"
+    },
+    {
+      "text": "**Lunch** is included for a full-day camp or two half-day camps in the same session. Only a single half-day camper pays the $80.",
+      "of": "451e8976",
+      "at": [
+        "providence-day:scheduleBuilder.fees[2].label"
+      ],
+      "t": "**दोपहर का भोजन** पूरे दिन के कैंप में, या एक ही सत्र में आधे दिन के दो कैंपों में शामिल है। केवल आधे दिन का एक कैंप करने वाला कैंपर ही $80 देता है।"
+    },
+    {
+      "text": "No sibling or multi-week discount is published, so none is applied.",
+      "of": "fc874815",
+      "at": [
+        "providence-day:scheduleBuilder.flags[0].text"
+      ],
+      "t": "भाई-बहन या कई-सप्ताह की कोई छूट प्रकाशित नहीं है, इसलिए कोई छूट नहीं लगाई गई है।"
     },
     {
       "text": "232 camp offerings across seven sessions — 169 distinct titles, from a $245 half-day sports clinic to an $850 two-week musical.",
@@ -4265,6 +5954,15 @@
         "charlotte-christian:catalog.camps[2].desc"
       ],
       "t": "एक प्रीमियम विशेष शिल्प कैंप — कैंपर एक डॉलहाउस बनाकर घर ले जाते हैं।"
+    },
+    {
+      "text": "Premium specialty",
+      "of": "381f9d32",
+      "at": [
+        "charlotte-christian:catalog.camps[2].categoryLabel",
+        "charlotte-christian:costPlanner.tiers[4].label"
+      ],
+      "t": "प्रीमियम विशेष"
     },
     {
       "text": "JK-4 girls",
@@ -8626,16 +10324,6 @@
       "t": "पूरे दिन की इंजीनियरिंग, दो आयु-वर्गों के लिए।"
     },
     {
-      "text": "9-12",
-      "of": "2ae7db04",
-      "at": [
-        "cannon:catalog.camps[6].gradeLabel",
-        "cannon:catalog.camps[7].gradeLabel",
-        "cannon:catalog.camps[42].gradeLabel"
-      ],
-      "t": "9-12"
-    },
-    {
       "text": "Full-day robotics.",
       "of": "3dd5c432",
       "at": [
@@ -9268,6 +10956,14 @@
       "t": "प्रारंभिक ईस्पोर्ट्स स्तर।"
     },
     {
+      "text": "7-12",
+      "of": "cd7cb7c6",
+      "at": [
+        "cannon:catalog.camps[37].gradeLabel"
+      ],
+      "t": "7-12"
+    },
+    {
       "text": "The older esports tier, running to age 17.",
       "of": "7344dfdf",
       "at": [
@@ -9664,14 +11360,6 @@
         "cannon:catalog.camps[75].desc"
       ],
       "t": "सबसे छोटे पाक-कला आयु-वर्ग के लिए अंतरराष्ट्रीय खाना बनाना।"
-    },
-    {
-      "text": "4-7",
-      "of": "2f240e47",
-      "at": [
-        "cannon:catalog.camps[75].gradeLabel"
-      ],
-      "t": "4-7"
     },
     {
       "text": "The brochure and a Week 5 orientation email the school sent give **slightly different care and lunch windows** (before care ending 8:30 vs 9:00; lunch 12:00–12:30 vs 12:00–1:00). The brochure times are the published policy and are what appear here; the email reflects how that particular week actually ran.",
@@ -10587,16 +12275,6 @@
         "carmel-christian:catalog.camps[33].categoryLabel"
       ],
       "t": "STEM और इंजीनियरिंग"
-    },
-    {
-      "text": "Cooking",
-      "of": "450b1697",
-      "at": [
-        "carmel-christian:catalog.categoryFilters[4].label",
-        "carmel-christian:catalog.camps[4].categoryLabel",
-        "carmel-christian:catalog.camps[18].categoryLabel"
-      ],
-      "t": "खाना पकाना"
     },
     {
       "text": "Faith",
@@ -12888,24 +14566,6 @@
         "charlotte-prep:catalog.gradeFilters[8].label"
       ],
       "t": "5"
-    },
-    {
-      "text": "6",
-      "of": "330ca589",
-      "at": [
-        "trinity-episcopal:catalog.gradeFilters[7].label",
-        "charlotte-prep:catalog.gradeFilters[9].label"
-      ],
-      "t": "6"
-    },
-    {
-      "text": "7",
-      "of": "320ca3f6",
-      "at": [
-        "trinity-episcopal:catalog.gradeFilters[8].label",
-        "charlotte-prep:catalog.gradeFilters[10].label"
-      ],
-      "t": "7"
     },
     {
       "text": "8",

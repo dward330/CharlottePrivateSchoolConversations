@@ -3,22 +3,22 @@
   "lang": "es",
   "strings": [
     {
-      "t": "Una oferta publicada inusualmente amplia: 170 campamentos con precio repartidos en nueve sesiones, desde un medio día de cuatro jornadas por $255 hasta una producción musical de tres semanas por $1,275.",
-      "of": "27560d8a",
+      "t": "194 campamentos con precio repartidos en nueve sesiones, desde un medio día de cuatro jornadas por $265 hasta una producción musical de tres semanas por $1,310.",
+      "of": "2960ae7c",
       "at": [
         "providence-day:catalog.headline"
       ]
     },
     {
-      "t": "Nueve sesiones se desarrollan del 1 de junio al 31 de julio de 2026. Dos de ellas son semanas de cuatro días (no hay campamentos el 19 de junio ni el 3 de julio) y su precio se reduce en consecuencia.",
-      "of": "7726f717",
+      "t": "Nueve sesiones se desarrollan del 1 de junio al 30 de julio de 2027. Tres de ellas son semanas de cuatro días (no hay campamento el 31 de mayo, el 18 de junio ni el 5 de julio) y tienen un precio más bajo.",
+      "of": "f82746e4",
       "at": [
         "providence-day:catalog.subhead"
       ]
     },
     {
-      "t": "**A continuación se enumeran 70 de las 170 filas de campamentos publicadas**, tomadas como muestra de todas las categorías y de todos los niveles de precio. El catálogo completo está en el folleto 2026 del colegio, enlazado en las fuentes. Los grados indicados son los grados **de ingreso**; (G) y (B) señalan los campamentos que el colegio indica como solo para niñas o solo para niños.",
-      "of": "8cd9d6e6",
+      "t": "A continuación figuran todos los campamentos con precio del folleto 2027 del colegio, una fila por cada fila del folleto. Un campamento que se vende a dos precios, o que se ofrece de mañana y de tarde en la misma sesión, puede aparecer más de una vez. Los grados indicados son los grados **de ingreso**; (G) y (B) señalan los campamentos que el colegio indica como solo para niñas o solo para niños.",
+      "of": "6a08fe24",
       "at": [
         "providence-day:catalog.intro"
       ]
@@ -64,22 +64,8 @@
       "of": "b79768d8",
       "at": [
         "providence-day:catalog.categoryFilters[2].label",
-        "providence-day:catalog.camps[21].categoryLabel",
-        "providence-day:catalog.camps[22].categoryLabel",
-        "providence-day:catalog.camps[23].categoryLabel",
-        "providence-day:catalog.camps[24].categoryLabel",
-        "providence-day:catalog.camps[25].categoryLabel",
-        "providence-day:catalog.camps[26].categoryLabel",
-        "providence-day:catalog.camps[28].categoryLabel",
-        "providence-day:catalog.camps[29].categoryLabel",
-        "providence-day:catalog.camps[30].categoryLabel",
-        "providence-day:catalog.camps[31].categoryLabel",
-        "providence-day:catalog.camps[32].categoryLabel",
-        "providence-day:catalog.camps[33].categoryLabel",
-        "providence-day:catalog.camps[34].categoryLabel",
-        "providence-day:catalog.camps[35].categoryLabel",
-        "providence-day:catalog.camps[36].categoryLabel",
-        "providence-day:catalog.camps[37].categoryLabel",
+        "providence-day:catalog.camps[19].categoryLabel",
+        "providence-day:catalog.camps[20].categoryLabel",
         "charlotte-latin:catalog.categoryFilters[3].label",
         "charlotte-latin:catalog.camps[23].categoryLabel",
         "charlotte-latin:catalog.camps[24].categoryLabel",
@@ -103,12 +89,13 @@
       "of": "d001140e",
       "at": [
         "providence-day:catalog.categoryFilters[3].label",
-        "providence-day:catalog.camps[52].categoryLabel",
-        "providence-day:catalog.camps[53].categoryLabel",
-        "providence-day:catalog.camps[54].categoryLabel",
-        "providence-day:catalog.camps[55].categoryLabel",
-        "providence-day:catalog.camps[56].categoryLabel",
-        "providence-day:catalog.camps[57].categoryLabel"
+        "providence-day:catalog.camps[75].categoryLabel",
+        "providence-day:catalog.camps[77].categoryLabel",
+        "providence-day:catalog.camps[78].categoryLabel",
+        "providence-day:catalog.camps[79].categoryLabel",
+        "providence-day:catalog.camps[80].categoryLabel",
+        "providence-day:catalog.camps[83].categoryLabel",
+        "providence-day:catalog.camps[84].categoryLabel"
       ]
     },
     {
@@ -123,19 +110,29 @@
       "of": "92ee90da",
       "at": [
         "providence-day:catalog.categoryFilters[5].label",
-        "providence-day:catalog.camps[38].categoryLabel",
-        "providence-day:catalog.camps[39].categoryLabel",
-        "providence-day:catalog.camps[40].categoryLabel",
-        "providence-day:catalog.camps[41].categoryLabel",
-        "providence-day:catalog.camps[42].categoryLabel",
-        "providence-day:catalog.camps[43].categoryLabel",
-        "providence-day:catalog.camps[44].categoryLabel",
-        "providence-day:catalog.camps[45].categoryLabel",
-        "providence-day:catalog.camps[46].categoryLabel",
-        "providence-day:catalog.camps[47].categoryLabel",
-        "providence-day:catalog.camps[48].categoryLabel",
-        "providence-day:catalog.camps[49].categoryLabel",
-        "providence-day:catalog.camps[50].categoryLabel",
+        "providence-day:catalog.camps[2].categoryLabel",
+        "providence-day:catalog.camps[3].categoryLabel",
+        "providence-day:catalog.camps[25].categoryLabel",
+        "providence-day:catalog.camps[26].categoryLabel",
+        "providence-day:catalog.camps[27].categoryLabel",
+        "providence-day:catalog.camps[33].categoryLabel",
+        "providence-day:catalog.camps[101].categoryLabel",
+        "providence-day:catalog.camps[105].categoryLabel",
+        "providence-day:catalog.camps[106].categoryLabel",
+        "providence-day:catalog.camps[107].categoryLabel",
+        "providence-day:catalog.camps[113].categoryLabel",
+        "providence-day:catalog.camps[114].categoryLabel",
+        "providence-day:catalog.camps[115].categoryLabel",
+        "providence-day:catalog.camps[124].categoryLabel",
+        "providence-day:catalog.camps[141].categoryLabel",
+        "providence-day:catalog.camps[142].categoryLabel",
+        "providence-day:catalog.camps[154].categoryLabel",
+        "providence-day:catalog.camps[155].categoryLabel",
+        "providence-day:catalog.camps[159].categoryLabel",
+        "providence-day:catalog.camps[160].categoryLabel",
+        "providence-day:catalog.camps[161].categoryLabel",
+        "providence-day:catalog.camps[174].categoryLabel",
+        "providence-day:catalog.camps[175].categoryLabel",
         "charlotte-latin:catalog.categoryFilters[2].label",
         "charlotte-latin:catalog.camps[7].categoryLabel",
         "charlotte-latin:catalog.camps[8].categoryLabel",
@@ -220,15 +217,6 @@
       ]
     },
     {
-      "t": "Especialidad prémium",
-      "of": "381f9d32",
-      "at": [
-        "providence-day:catalog.categoryFilters[8].label",
-        "charlotte-christian:catalog.camps[2].categoryLabel",
-        "charlotte-christian:costPlanner.tiers[4].label"
-      ]
-    },
-    {
       "t": "TK–K",
       "of": "ad9a656e",
       "at": [
@@ -273,32 +261,41 @@
       ]
     },
     {
-      "t": "El campamento tradicional de día completo, ofrecido en cinco de las nueve sesiones.",
-      "of": "5e3b58f9",
+      "t": "Programación inicial para los más pequeños.",
+      "of": "3d002db9",
       "at": [
         "providence-day:catalog.camps[0].desc"
       ]
     },
     {
-      "t": "Campamento de día tradicional",
-      "of": "75e94261",
+      "t": "Enriquecimiento académico; STEM",
+      "of": "0ad18ec9",
       "at": [
         "providence-day:catalog.camps[0].categoryLabel",
         "providence-day:catalog.camps[1].categoryLabel",
-        "providence-day:catalog.camps[2].categoryLabel",
-        "providence-day:catalog.camps[3].categoryLabel",
-        "providence-day:catalog.camps[4].categoryLabel"
+        "providence-day:catalog.camps[5].categoryLabel",
+        "providence-day:catalog.camps[117].categoryLabel",
+        "providence-day:catalog.camps[119].categoryLabel",
+        "providence-day:catalog.camps[121].categoryLabel",
+        "providence-day:catalog.camps[130].categoryLabel",
+        "providence-day:catalog.camps[132].categoryLabel",
+        "providence-day:catalog.camps[152].categoryLabel",
+        "providence-day:catalog.camps[164].categoryLabel",
+        "providence-day:catalog.camps[165].categoryLabel"
       ]
     },
     {
-      "t": "TK-5",
-      "of": "bcb5902e",
+      "t": "1-3",
+      "of": "e23fcf30",
       "at": [
         "providence-day:catalog.camps[0].gradeLabel",
-        "providence-day:catalog.camps[1].gradeLabel",
-        "providence-day:catalog.camps[3].gradeLabel",
-        "providence-day:catalog.camps[4].gradeLabel",
-        "providence-day:catalog.camps[50].gradeLabel"
+        "providence-day:catalog.camps[110].gradeLabel",
+        "providence-day:catalog.camps[134].gradeLabel",
+        "providence-day:catalog.camps[135].gradeLabel",
+        "providence-day:catalog.camps[136].gradeLabel",
+        "providence-day:catalog.camps[167].gradeLabel",
+        "providence-day:catalog.camps[168].gradeLabel",
+        "providence-day:catalog.camps[191].gradeLabel"
       ]
     },
     {
@@ -306,65 +303,128 @@
       "of": "02456afd",
       "at": [
         "providence-day:catalog.camps[0].dayLabel",
-        "providence-day:catalog.camps[1].dayLabel",
-        "providence-day:catalog.camps[2].dayLabel",
-        "providence-day:catalog.camps[4].dayLabel",
-        "providence-day:catalog.camps[5].dayLabel",
+        "providence-day:catalog.camps[3].dayLabel",
         "providence-day:catalog.camps[6].dayLabel",
-        "providence-day:catalog.camps[7].dayLabel",
+        "providence-day:catalog.camps[9].dayLabel",
         "providence-day:catalog.camps[10].dayLabel",
         "providence-day:catalog.camps[11].dayLabel",
-        "providence-day:catalog.camps[12].dayLabel",
         "providence-day:catalog.camps[13].dayLabel",
+        "providence-day:catalog.camps[14].dayLabel",
         "providence-day:catalog.camps[15].dayLabel",
-        "providence-day:catalog.camps[16].dayLabel",
-        "providence-day:catalog.camps[17].dayLabel",
-        "providence-day:catalog.camps[18].dayLabel",
-        "providence-day:catalog.camps[19].dayLabel",
         "providence-day:catalog.camps[20].dayLabel",
-        "providence-day:catalog.camps[21].dayLabel",
         "providence-day:catalog.camps[22].dayLabel",
-        "providence-day:catalog.camps[23].dayLabel",
         "providence-day:catalog.camps[24].dayLabel",
-        "providence-day:catalog.camps[25].dayLabel",
-        "providence-day:catalog.camps[28].dayLabel",
+        "providence-day:catalog.camps[26].dayLabel",
         "providence-day:catalog.camps[29].dayLabel",
         "providence-day:catalog.camps[31].dayLabel",
         "providence-day:catalog.camps[32].dayLabel",
-        "providence-day:catalog.camps[33].dayLabel",
         "providence-day:catalog.camps[34].dayLabel",
-        "providence-day:catalog.camps[35].dayLabel",
         "providence-day:catalog.camps[36].dayLabel",
-        "providence-day:catalog.camps[37].dayLabel",
-        "providence-day:catalog.camps[38].dayLabel",
-        "providence-day:catalog.camps[39].dayLabel",
-        "providence-day:catalog.camps[40].dayLabel",
         "providence-day:catalog.camps[42].dayLabel",
         "providence-day:catalog.camps[43].dayLabel",
         "providence-day:catalog.camps[44].dayLabel",
         "providence-day:catalog.camps[45].dayLabel",
         "providence-day:catalog.camps[46].dayLabel",
         "providence-day:catalog.camps[47].dayLabel",
-        "providence-day:catalog.camps[48].dayLabel",
-        "providence-day:catalog.camps[50].dayLabel",
+        "providence-day:catalog.camps[49].dayLabel",
         "providence-day:catalog.camps[51].dayLabel",
-        "providence-day:catalog.camps[52].dayLabel",
-        "providence-day:catalog.camps[53].dayLabel",
         "providence-day:catalog.camps[54].dayLabel",
         "providence-day:catalog.camps[55].dayLabel",
         "providence-day:catalog.camps[56].dayLabel",
-        "providence-day:catalog.camps[57].dayLabel",
         "providence-day:catalog.camps[58].dayLabel",
         "providence-day:catalog.camps[59].dayLabel",
         "providence-day:catalog.camps[60].dayLabel",
         "providence-day:catalog.camps[61].dayLabel",
         "providence-day:catalog.camps[62].dayLabel",
         "providence-day:catalog.camps[63].dayLabel",
+        "providence-day:catalog.camps[64].dayLabel",
         "providence-day:catalog.camps[65].dayLabel",
-        "providence-day:catalog.camps[66].dayLabel",
         "providence-day:catalog.camps[67].dayLabel",
         "providence-day:catalog.camps[68].dayLabel",
         "providence-day:catalog.camps[69].dayLabel",
+        "providence-day:catalog.camps[72].dayLabel",
+        "providence-day:catalog.camps[74].dayLabel",
+        "providence-day:catalog.camps[75].dayLabel",
+        "providence-day:catalog.camps[76].dayLabel",
+        "providence-day:catalog.camps[78].dayLabel",
+        "providence-day:catalog.camps[80].dayLabel",
+        "providence-day:catalog.camps[82].dayLabel",
+        "providence-day:catalog.camps[83].dayLabel",
+        "providence-day:catalog.camps[87].dayLabel",
+        "providence-day:catalog.camps[88].dayLabel",
+        "providence-day:catalog.camps[89].dayLabel",
+        "providence-day:catalog.camps[90].dayLabel",
+        "providence-day:catalog.camps[91].dayLabel",
+        "providence-day:catalog.camps[93].dayLabel",
+        "providence-day:catalog.camps[94].dayLabel",
+        "providence-day:catalog.camps[95].dayLabel",
+        "providence-day:catalog.camps[97].dayLabel",
+        "providence-day:catalog.camps[98].dayLabel",
+        "providence-day:catalog.camps[100].dayLabel",
+        "providence-day:catalog.camps[101].dayLabel",
+        "providence-day:catalog.camps[106].dayLabel",
+        "providence-day:catalog.camps[107].dayLabel",
+        "providence-day:catalog.camps[108].dayLabel",
+        "providence-day:catalog.camps[109].dayLabel",
+        "providence-day:catalog.camps[110].dayLabel",
+        "providence-day:catalog.camps[112].dayLabel",
+        "providence-day:catalog.camps[113].dayLabel",
+        "providence-day:catalog.camps[115].dayLabel",
+        "providence-day:catalog.camps[116].dayLabel",
+        "providence-day:catalog.camps[117].dayLabel",
+        "providence-day:catalog.camps[119].dayLabel",
+        "providence-day:catalog.camps[120].dayLabel",
+        "providence-day:catalog.camps[121].dayLabel",
+        "providence-day:catalog.camps[123].dayLabel",
+        "providence-day:catalog.camps[124].dayLabel",
+        "providence-day:catalog.camps[125].dayLabel",
+        "providence-day:catalog.camps[126].dayLabel",
+        "providence-day:catalog.camps[127].dayLabel",
+        "providence-day:catalog.camps[129].dayLabel",
+        "providence-day:catalog.camps[131].dayLabel",
+        "providence-day:catalog.camps[132].dayLabel",
+        "providence-day:catalog.camps[133].dayLabel",
+        "providence-day:catalog.camps[135].dayLabel",
+        "providence-day:catalog.camps[136].dayLabel",
+        "providence-day:catalog.camps[138].dayLabel",
+        "providence-day:catalog.camps[139].dayLabel",
+        "providence-day:catalog.camps[141].dayLabel",
+        "providence-day:catalog.camps[142].dayLabel",
+        "providence-day:catalog.camps[143].dayLabel",
+        "providence-day:catalog.camps[145].dayLabel",
+        "providence-day:catalog.camps[147].dayLabel",
+        "providence-day:catalog.camps[149].dayLabel",
+        "providence-day:catalog.camps[150].dayLabel",
+        "providence-day:catalog.camps[151].dayLabel",
+        "providence-day:catalog.camps[152].dayLabel",
+        "providence-day:catalog.camps[153].dayLabel",
+        "providence-day:catalog.camps[154].dayLabel",
+        "providence-day:catalog.camps[155].dayLabel",
+        "providence-day:catalog.camps[157].dayLabel",
+        "providence-day:catalog.camps[158].dayLabel",
+        "providence-day:catalog.camps[162].dayLabel",
+        "providence-day:catalog.camps[163].dayLabel",
+        "providence-day:catalog.camps[164].dayLabel",
+        "providence-day:catalog.camps[165].dayLabel",
+        "providence-day:catalog.camps[166].dayLabel",
+        "providence-day:catalog.camps[168].dayLabel",
+        "providence-day:catalog.camps[170].dayLabel",
+        "providence-day:catalog.camps[171].dayLabel",
+        "providence-day:catalog.camps[173].dayLabel",
+        "providence-day:catalog.camps[175].dayLabel",
+        "providence-day:catalog.camps[178].dayLabel",
+        "providence-day:catalog.camps[179].dayLabel",
+        "providence-day:catalog.camps[180].dayLabel",
+        "providence-day:catalog.camps[181].dayLabel",
+        "providence-day:catalog.camps[183].dayLabel",
+        "providence-day:catalog.camps[186].dayLabel",
+        "providence-day:catalog.camps[187].dayLabel",
+        "providence-day:catalog.camps[188].dayLabel",
+        "providence-day:catalog.camps[189].dayLabel",
+        "providence-day:catalog.camps[190].dayLabel",
+        "providence-day:catalog.camps[191].dayLabel",
+        "providence-day:catalog.camps[192].dayLabel",
+        "providence-day:catalog.camps[193].dayLabel",
         "charlotte-latin:catalog.camps[0].dayLabel",
         "charlotte-latin:catalog.camps[1].dayLabel",
         "charlotte-latin:catalog.camps[2].dayLabel",
@@ -612,526 +672,1629 @@
       ]
     },
     {
-      "t": "9am–4pm",
-      "of": "a4c4d0ea",
+      "t": "9am–12pm",
+      "of": "2f2e822f",
       "at": [
         "providence-day:catalog.camps[0].hours",
         "providence-day:catalog.camps[2].hours",
         "providence-day:catalog.camps[3].hours",
         "providence-day:catalog.camps[4].hours",
         "providence-day:catalog.camps[5].hours",
-        "providence-day:catalog.camps[6].hours",
         "providence-day:catalog.camps[7].hours",
-        "providence-day:catalog.camps[8].hours",
         "providence-day:catalog.camps[9].hours",
         "providence-day:catalog.camps[10].hours",
-        "providence-day:catalog.camps[11].hours",
-        "providence-day:catalog.camps[12].hours",
-        "providence-day:catalog.camps[13].hours",
-        "providence-day:catalog.camps[14].hours",
         "providence-day:catalog.camps[15].hours",
-        "providence-day:catalog.camps[27].hours",
-        "providence-day:catalog.camps[31].hours",
+        "providence-day:catalog.camps[17].hours",
+        "providence-day:catalog.camps[21].hours",
+        "providence-day:catalog.camps[22].hours",
+        "providence-day:catalog.camps[25].hours",
+        "providence-day:catalog.camps[26].hours",
+        "providence-day:catalog.camps[32].hours",
         "providence-day:catalog.camps[33].hours",
-        "providence-day:catalog.camps[34].hours",
-        "providence-day:catalog.camps[38].hours",
-        "providence-day:catalog.camps[40].hours",
-        "providence-day:catalog.camps[41].hours",
+        "providence-day:catalog.camps[35].hours",
+        "providence-day:catalog.camps[39].hours",
+        "providence-day:catalog.camps[44].hours",
+        "providence-day:catalog.camps[46].hours",
         "providence-day:catalog.camps[51].hours",
-        "providence-day:catalog.camps[62].hours"
-      ]
-    },
-    {
-      "t": "S1, S2, S6, S8, S9",
-      "of": "20c169b6",
-      "at": [
-        "providence-day:catalog.camps[0].weeks",
-        "providence-day:catalog.camps[1].weeks",
-        "providence-day:catalog.camps[2].weeks"
-      ]
-    },
-    {
-      "t": "El mismo campamento con horario ampliado: una jornada de campamento publicada inusualmente larga.",
-      "of": "9bec07cc",
-      "at": [
-        "providence-day:catalog.camps[1].desc"
-      ]
-    },
-    {
-      "t": "8am–5pm",
-      "of": "f9006d6e",
-      "at": [
-        "providence-day:catalog.camps[1].hours"
-      ]
-    },
-    {
-      "t": "La edición de middle school del campamento de día tradicional.",
-      "of": "37d37c32",
-      "at": [
-        "providence-day:catalog.camps[2].desc"
-      ]
-    },
-    {
-      "t": "6-8",
-      "of": "8267f27c",
-      "at": [
-        "providence-day:catalog.camps[2].gradeLabel",
-        "providence-day:catalog.camps[24].gradeLabel",
-        "providence-day:catalog.camps[36].gradeLabel",
-        "providence-day:catalog.camps[62].gradeLabel",
-        "providence-day:catalog.camps[68].gradeLabel",
-        "cannon:catalog.camps[43].gradeLabel"
-      ]
-    },
-    {
-      "t": "Campamento tradicional de día completo en las sesiones de cuatro días, con precio reducido por la semana corta.",
-      "of": "0c5a6e0a",
-      "at": [
-        "providence-day:catalog.camps[3].desc"
-      ]
-    },
-    {
-      "t": "4 días",
-      "of": "de9cadc6",
-      "at": [
-        "providence-day:catalog.camps[3].dayLabel",
-        "providence-day:catalog.camps[14].dayLabel",
-        "providence-day:catalog.camps[26].dayLabel",
-        "providence-day:catalog.camps[27].dayLabel",
-        "providence-day:catalog.camps[30].dayLabel",
-        "providence-day:catalog.camps[41].dayLabel",
-        "providence-day:catalog.camps[49].dayLabel"
-      ]
-    },
-    {
-      "t": "S3, S5",
-      "of": "e116908b",
-      "at": [
-        "providence-day:catalog.camps[3].weeks"
-      ]
-    },
-    {
-      "t": "El mismo campamento en una sesión completa de cinco días.",
-      "of": "7dd9dd8d",
-      "at": [
-        "providence-day:catalog.camps[4].desc"
-      ]
-    },
-    {
-      "t": "S4, S7",
-      "of": "38ad4280",
-      "at": [
-        "providence-day:catalog.camps[4].weeks",
-        "providence-day:catalog.camps[23].weeks",
-        "providence-day:catalog.camps[53].weeks"
-      ]
-    },
-    {
-      "t": "Campamento de especialidad solo para niñas, impartido en dos franjas de grados en sesiones distintas.",
-      "of": "df5f36ea",
-      "at": [
-        "providence-day:catalog.camps[5].desc"
-      ]
-    },
-    {
-      "t": "Prémium/Especialidad",
-      "of": "e4437ec9",
-      "at": [
-        "providence-day:catalog.camps[5].categoryLabel",
-        "providence-day:catalog.camps[6].categoryLabel",
-        "providence-day:catalog.camps[7].categoryLabel"
-      ]
-    },
-    {
-      "t": "5-6",
-      "of": "b3e0dbe3",
-      "at": [
-        "providence-day:catalog.camps[5].gradeLabel"
+        "providence-day:catalog.camps[58].hours",
+        "providence-day:catalog.camps[59].hours",
+        "providence-day:catalog.camps[63].hours",
+        "providence-day:catalog.camps[65].hours",
+        "providence-day:catalog.camps[66].hours",
+        "providence-day:catalog.camps[68].hours",
+        "providence-day:catalog.camps[70].hours",
+        "providence-day:catalog.camps[72].hours",
+        "providence-day:catalog.camps[74].hours",
+        "providence-day:catalog.camps[76].hours",
+        "providence-day:catalog.camps[77].hours",
+        "providence-day:catalog.camps[80].hours",
+        "providence-day:catalog.camps[81].hours",
+        "providence-day:catalog.camps[86].hours",
+        "providence-day:catalog.camps[89].hours",
+        "providence-day:catalog.camps[90].hours",
+        "providence-day:catalog.camps[94].hours",
+        "providence-day:catalog.camps[101].hours",
+        "providence-day:catalog.camps[104].hours",
+        "providence-day:catalog.camps[105].hours",
+        "providence-day:catalog.camps[115].hours",
+        "providence-day:catalog.camps[117].hours",
+        "providence-day:catalog.camps[118].hours",
+        "providence-day:catalog.camps[119].hours",
+        "providence-day:catalog.camps[121].hours",
+        "providence-day:catalog.camps[124].hours",
+        "providence-day:catalog.camps[125].hours",
+        "providence-day:catalog.camps[126].hours",
+        "providence-day:catalog.camps[130].hours",
+        "providence-day:catalog.camps[132].hours",
+        "providence-day:catalog.camps[135].hours",
+        "providence-day:catalog.camps[141].hours",
+        "providence-day:catalog.camps[144].hours",
+        "providence-day:catalog.camps[145].hours",
+        "providence-day:catalog.camps[146].hours",
+        "providence-day:catalog.camps[150].hours",
+        "providence-day:catalog.camps[151].hours",
+        "providence-day:catalog.camps[154].hours",
+        "providence-day:catalog.camps[155].hours",
+        "providence-day:catalog.camps[156].hours",
+        "providence-day:catalog.camps[157].hours",
+        "providence-day:catalog.camps[159].hours",
+        "providence-day:catalog.camps[162].hours",
+        "providence-day:catalog.camps[163].hours",
+        "providence-day:catalog.camps[164].hours",
+        "providence-day:catalog.camps[167].hours",
+        "providence-day:catalog.camps[168].hours",
+        "providence-day:catalog.camps[173].hours",
+        "providence-day:catalog.camps[174].hours",
+        "providence-day:catalog.camps[175].hours",
+        "providence-day:catalog.camps[177].hours",
+        "providence-day:catalog.camps[180].hours",
+        "providence-day:catalog.camps[181].hours",
+        "providence-day:catalog.camps[182].hours",
+        "providence-day:catalog.camps[184].hours",
+        "providence-day:catalog.camps[186].hours",
+        "providence-day:catalog.camps[191].hours",
+        "providence-day:catalog.camps[193].hours"
       ]
     },
     {
       "t": "S4",
       "of": "0b020ba2",
       "at": [
-        "providence-day:catalog.camps[5].weeks",
-        "providence-day:catalog.camps[7].weeks",
-        "providence-day:catalog.camps[25].weeks",
-        "providence-day:catalog.camps[28].weeks",
-        "providence-day:catalog.camps[29].weeks",
-        "providence-day:catalog.camps[34].weeks",
-        "providence-day:catalog.camps[35].weeks",
-        "providence-day:catalog.camps[37].weeks",
-        "providence-day:catalog.camps[52].weeks"
-      ]
-    },
-    {
-      "t": "La franja mayor del mismo campamento de especialidad solo para niñas.",
-      "of": "14e000ca",
-      "at": [
-        "providence-day:catalog.camps[6].desc"
-      ]
-    },
-    {
-      "t": "7-8",
-      "of": "8efbeafb",
-      "at": [
-        "providence-day:catalog.camps[6].gradeLabel",
-        "providence-day:catalog.camps[60].gradeLabel"
-      ]
-    },
-    {
-      "t": "S7",
-      "of": "0a020a0f",
-      "at": [
-        "providence-day:catalog.camps[6].weeks",
-        "providence-day:catalog.camps[12].weeks",
-        "providence-day:catalog.camps[20].weeks",
-        "providence-day:catalog.camps[38].weeks",
-        "providence-day:catalog.camps[46].weeks",
-        "providence-day:catalog.camps[62].weeks",
-        "providence-day:catalog.camps[66].weeks"
-      ]
-    },
-    {
-      "t": "Novedad para 2026. Campamento de especialidad prémium solo para niñas.",
-      "of": "37273d1a",
-      "at": [
-        "providence-day:catalog.camps[7].desc"
-      ]
-    },
-    {
-      "t": "2-7",
-      "of": "bd16aa8d",
-      "at": [
-        "providence-day:catalog.camps[7].gradeLabel",
-        "providence-day:catalog.camps[10].gradeLabel",
-        "providence-day:catalog.camps[11].gradeLabel",
-        "providence-day:catalog.camps[12].gradeLabel",
-        "providence-day:catalog.camps[13].gradeLabel",
-        "providence-day:catalog.camps[14].gradeLabel",
-        "providence-day:catalog.camps[51].gradeLabel",
-        "providence-day:catalog.camps[66].gradeLabel",
-        "providence-day:catalog.camps[67].gradeLabel"
-      ]
-    },
-    {
-      "t": "Novedad para 2026. Una tanda de tres semanas que culmina en dos funciones públicas; se requiere audición en mayo.",
-      "of": "cfad0ffd",
-      "at": [
-        "providence-day:catalog.camps[8].desc"
-      ]
-    },
-    {
-      "t": "Música; Las artes; Teatro",
-      "of": "5f661dd0",
-      "at": [
-        "providence-day:catalog.camps[8].categoryLabel",
-        "providence-day:catalog.camps[9].categoryLabel"
-      ]
-    },
-    {
-      "t": "2–11",
-      "of": "42d79e98",
-      "at": [
-        "providence-day:catalog.camps[8].gradeLabel",
-        "providence-day:catalog.camps[9].gradeLabel"
-      ]
-    },
-    {
-      "t": "tanda de 3 semanas",
-      "of": "fc7fdb18",
-      "at": [
-        "providence-day:catalog.camps[8].dayLabel",
-        "providence-day:catalog.camps[9].dayLabel"
-      ]
-    },
-    {
-      "t": "S2–S4, 8–26 de junio",
-      "of": "ee9a7d2f",
-      "at": [
-        "providence-day:catalog.camps[8].weeks"
-      ]
-    },
-    {
-      "t": "La segunda producción de tres semanas de la temporada, también con audición previa.",
-      "of": "7e607953",
-      "at": [
-        "providence-day:catalog.camps[9].desc"
-      ]
-    },
-    {
-      "t": "S5–S7, 29 de junio–17 de julio",
-      "of": "4a7597a4",
-      "at": [
-        "providence-day:catalog.camps[9].weeks"
-      ]
-    },
-    {
-      "t": "Un musical de una semana, montado dentro de una sola sesión.",
-      "of": "bc6cd9cc",
-      "at": [
-        "providence-day:catalog.camps[10].desc"
-      ]
-    },
-    {
-      "t": "Las artes; Teatro",
-      "of": "fd54dc7a",
-      "at": [
-        "providence-day:catalog.camps[10].categoryLabel",
-        "providence-day:catalog.camps[11].categoryLabel",
-        "providence-day:catalog.camps[12].categoryLabel",
-        "providence-day:catalog.camps[13].categoryLabel"
-      ]
-    },
-    {
-      "t": "S2, S6",
-      "of": "6c8eb5b1",
-      "at": [
-        "providence-day:catalog.camps[10].weeks"
-      ]
-    },
-    {
-      "t": "Campamento de producción musical de una semana.",
-      "of": "1cfbb642",
-      "at": [
-        "providence-day:catalog.camps[11].desc",
-        "providence-day:catalog.camps[12].desc",
-        "providence-day:catalog.camps[13].desc"
-      ]
-    },
-    {
-      "t": "S8",
-      "of": "0f0211ee",
-      "at": [
-        "providence-day:catalog.camps[11].weeks",
-        "providence-day:catalog.camps[51].weeks",
-        "providence-day:catalog.camps[61].weeks"
-      ]
-    },
-    {
-      "t": "S1",
-      "of": "080206e9",
-      "at": [
-        "providence-day:catalog.camps[13].weeks",
-        "providence-day:catalog.camps[15].weeks",
-        "providence-day:catalog.camps[39].weeks",
+        "providence-day:catalog.camps[0].weeks",
+        "providence-day:catalog.camps[3].weeks",
         "providence-day:catalog.camps[43].weeks",
-        "providence-day:catalog.camps[56].weeks",
-        "providence-day:catalog.camps[57].weeks",
+        "providence-day:catalog.camps[44].weeks",
         "providence-day:catalog.camps[59].weeks",
-        "providence-day:catalog.camps[68].weeks"
+        "providence-day:catalog.camps[69].weeks",
+        "providence-day:catalog.camps[76].weeks",
+        "providence-day:catalog.camps[78].weeks",
+        "providence-day:catalog.camps[119].weeks",
+        "providence-day:catalog.camps[136].weeks",
+        "providence-day:catalog.camps[147].weeks",
+        "providence-day:catalog.camps[152].weeks",
+        "providence-day:catalog.camps[154].weeks",
+        "providence-day:catalog.camps[173].weeks",
+        "providence-day:catalog.camps[178].weeks",
+        "providence-day:catalog.camps[179].weeks"
       ]
     },
     {
-      "t": "La edición de semana de cuatro días del formato de mini-musical.",
-      "of": "378798fd",
+      "t": "Una introducción a la inteligencia artificial y a pensar de forma crítica sobre ella.",
+      "of": "922c846f",
       "at": [
-        "providence-day:catalog.camps[14].desc"
+        "providence-day:catalog.camps[1].desc"
       ]
     },
     {
-      "t": "Juegos y pasatiempos; Música; Las artes; Teatro",
-      "of": "800585e0",
+      "t": "6-12",
+      "of": "09b8ea8f",
       "at": [
-        "providence-day:catalog.camps[14].categoryLabel"
+        "providence-day:catalog.camps[1].gradeLabel",
+        "providence-day:catalog.camps[99].gradeLabel",
+        "providence-day:catalog.camps[100].gradeLabel",
+        "providence-day:catalog.camps[117].gradeLabel",
+        "providence-day:catalog.camps[119].gradeLabel",
+        "providence-day:catalog.camps[121].gradeLabel",
+        "providence-day:catalog.camps[153].gradeLabel",
+        "cannon:catalog.camps[57].gradeLabel"
       ]
     },
     {
-      "t": "S3",
-      "of": "060203c3",
+      "t": "4 días",
+      "of": "de9cadc6",
       "at": [
-        "providence-day:catalog.camps[14].weeks",
-        "providence-day:catalog.camps[27].weeks",
-        "providence-day:catalog.camps[30].weeks",
-        "providence-day:catalog.camps[49].weeks"
-      ]
-    },
-    {
-      "t": "Campamento de música y teatro de día completo para los campistas más pequeños.",
-      "of": "6ac732a6",
-      "at": [
-        "providence-day:catalog.camps[15].desc"
-      ]
-    },
-    {
-      "t": "Las artes; Música",
-      "of": "75e5289c",
-      "at": [
-        "providence-day:catalog.camps[15].categoryLabel"
-      ]
-    },
-    {
-      "t": "TK-2",
-      "of": "bfb594e7",
-      "at": [
-        "providence-day:catalog.camps[15].gradeLabel"
-      ]
-    },
-    {
-      "t": "Novedad para 2026. Campamento vocal de medio día.",
-      "of": "464f8ce0",
-      "at": [
-        "providence-day:catalog.camps[16].desc"
-      ]
-    },
-    {
-      "t": "Música",
-      "of": "584a1d74",
-      "at": [
-        "providence-day:catalog.camps[16].categoryLabel",
-        "providence-day:catalog.camps[17].categoryLabel",
-        "providence-day:catalog.camps[18].categoryLabel",
-        "providence-day:catalog.camps[19].categoryLabel",
-        "charlotte-latin:catalog.camps[55].categoryLabel"
-      ]
-    },
-    {
-      "t": "3–8",
-      "of": "77b1ad61",
-      "at": [
-        "providence-day:catalog.camps[16].gradeLabel",
-        "providence-day:catalog.camps[47].gradeLabel"
-      ]
-    },
-    {
-      "t": "9am–12pm",
-      "of": "2f2e822f",
-      "at": [
-        "providence-day:catalog.camps[16].hours",
-        "providence-day:catalog.camps[18].hours",
-        "providence-day:catalog.camps[21].hours",
-        "providence-day:catalog.camps[22].hours",
-        "providence-day:catalog.camps[25].hours",
-        "providence-day:catalog.camps[29].hours",
-        "providence-day:catalog.camps[30].hours",
-        "providence-day:catalog.camps[32].hours",
-        "providence-day:catalog.camps[42].hours",
-        "providence-day:catalog.camps[43].hours",
-        "providence-day:catalog.camps[44].hours",
-        "providence-day:catalog.camps[45].hours",
-        "providence-day:catalog.camps[46].hours",
-        "providence-day:catalog.camps[48].hours",
-        "providence-day:catalog.camps[52].hours",
-        "providence-day:catalog.camps[56].hours",
-        "providence-day:catalog.camps[58].hours",
-        "providence-day:catalog.camps[59].hours",
-        "providence-day:catalog.camps[61].hours",
-        "providence-day:catalog.camps[63].hours",
-        "providence-day:catalog.camps[67].hours",
-        "providence-day:catalog.camps[68].hours"
-      ]
-    },
-    {
-      "t": "S6",
-      "of": "0902087c",
-      "at": [
-        "providence-day:catalog.camps[16].weeks",
-        "providence-day:catalog.camps[22].weeks",
-        "providence-day:catalog.camps[24].weeks",
-        "providence-day:catalog.camps[31].weeks",
-        "providence-day:catalog.camps[33].weeks"
-      ]
-    },
-    {
-      "t": "Taller de composición de canciones de medio día para los grados 3 a 12.",
-      "of": "c5adf40f",
-      "at": [
-        "providence-day:catalog.camps[17].desc"
-      ]
-    },
-    {
-      "t": "3-12",
-      "of": "5e220762",
-      "at": [
-        "providence-day:catalog.camps[17].gradeLabel",
-        "providence-day:catalog.camps[27].gradeLabel"
+        "providence-day:catalog.camps[1].dayLabel",
+        "providence-day:catalog.camps[2].dayLabel",
+        "providence-day:catalog.camps[4].dayLabel",
+        "providence-day:catalog.camps[5].dayLabel",
+        "providence-day:catalog.camps[7].dayLabel",
+        "providence-day:catalog.camps[8].dayLabel",
+        "providence-day:catalog.camps[12].dayLabel",
+        "providence-day:catalog.camps[16].dayLabel",
+        "providence-day:catalog.camps[17].dayLabel",
+        "providence-day:catalog.camps[18].dayLabel",
+        "providence-day:catalog.camps[19].dayLabel",
+        "providence-day:catalog.camps[21].dayLabel",
+        "providence-day:catalog.camps[23].dayLabel",
+        "providence-day:catalog.camps[25].dayLabel",
+        "providence-day:catalog.camps[27].dayLabel",
+        "providence-day:catalog.camps[28].dayLabel",
+        "providence-day:catalog.camps[30].dayLabel",
+        "providence-day:catalog.camps[33].dayLabel",
+        "providence-day:catalog.camps[35].dayLabel",
+        "providence-day:catalog.camps[37].dayLabel",
+        "providence-day:catalog.camps[38].dayLabel",
+        "providence-day:catalog.camps[39].dayLabel",
+        "providence-day:catalog.camps[40].dayLabel",
+        "providence-day:catalog.camps[41].dayLabel",
+        "providence-day:catalog.camps[48].dayLabel",
+        "providence-day:catalog.camps[50].dayLabel",
+        "providence-day:catalog.camps[57].dayLabel",
+        "providence-day:catalog.camps[66].dayLabel",
+        "providence-day:catalog.camps[70].dayLabel",
+        "providence-day:catalog.camps[71].dayLabel",
+        "providence-day:catalog.camps[73].dayLabel",
+        "providence-day:catalog.camps[77].dayLabel",
+        "providence-day:catalog.camps[79].dayLabel",
+        "providence-day:catalog.camps[81].dayLabel",
+        "providence-day:catalog.camps[84].dayLabel",
+        "providence-day:catalog.camps[85].dayLabel",
+        "providence-day:catalog.camps[86].dayLabel",
+        "providence-day:catalog.camps[92].dayLabel",
+        "providence-day:catalog.camps[96].dayLabel",
+        "providence-day:catalog.camps[99].dayLabel",
+        "providence-day:catalog.camps[102].dayLabel",
+        "providence-day:catalog.camps[103].dayLabel",
+        "providence-day:catalog.camps[104].dayLabel",
+        "providence-day:catalog.camps[105].dayLabel",
+        "providence-day:catalog.camps[111].dayLabel",
+        "providence-day:catalog.camps[114].dayLabel",
+        "providence-day:catalog.camps[122].dayLabel",
+        "providence-day:catalog.camps[128].dayLabel",
+        "providence-day:catalog.camps[130].dayLabel",
+        "providence-day:catalog.camps[134].dayLabel",
+        "providence-day:catalog.camps[137].dayLabel",
+        "providence-day:catalog.camps[140].dayLabel",
+        "providence-day:catalog.camps[144].dayLabel",
+        "providence-day:catalog.camps[146].dayLabel",
+        "providence-day:catalog.camps[148].dayLabel",
+        "providence-day:catalog.camps[156].dayLabel",
+        "providence-day:catalog.camps[159].dayLabel",
+        "providence-day:catalog.camps[160].dayLabel",
+        "providence-day:catalog.camps[161].dayLabel",
+        "providence-day:catalog.camps[167].dayLabel",
+        "providence-day:catalog.camps[169].dayLabel",
+        "providence-day:catalog.camps[172].dayLabel",
+        "providence-day:catalog.camps[174].dayLabel",
+        "providence-day:catalog.camps[176].dayLabel",
+        "providence-day:catalog.camps[177].dayLabel",
+        "providence-day:catalog.camps[182].dayLabel",
+        "providence-day:catalog.camps[184].dayLabel",
+        "providence-day:catalog.camps[185].dayLabel"
       ]
     },
     {
       "t": "1–4pm",
       "of": "2f8be224",
       "at": [
-        "providence-day:catalog.camps[17].hours",
+        "providence-day:catalog.camps[1].hours",
+        "providence-day:catalog.camps[8].hours",
+        "providence-day:catalog.camps[11].hours",
+        "providence-day:catalog.camps[13].hours",
+        "providence-day:catalog.camps[14].hours",
+        "providence-day:catalog.camps[16].hours",
+        "providence-day:catalog.camps[18].hours",
+        "providence-day:catalog.camps[27].hours",
+        "providence-day:catalog.camps[34].hours",
+        "providence-day:catalog.camps[36].hours",
+        "providence-day:catalog.camps[38].hours",
+        "providence-day:catalog.camps[40].hours",
+        "providence-day:catalog.camps[41].hours",
+        "providence-day:catalog.camps[43].hours",
+        "providence-day:catalog.camps[45].hours",
+        "providence-day:catalog.camps[49].hours",
+        "providence-day:catalog.camps[50].hours",
+        "providence-day:catalog.camps[55].hours",
+        "providence-day:catalog.camps[56].hours",
+        "providence-day:catalog.camps[57].hours",
+        "providence-day:catalog.camps[62].hours",
+        "providence-day:catalog.camps[67].hours",
+        "providence-day:catalog.camps[75].hours",
+        "providence-day:catalog.camps[78].hours",
+        "providence-day:catalog.camps[79].hours",
+        "providence-day:catalog.camps[82].hours",
+        "providence-day:catalog.camps[83].hours",
+        "providence-day:catalog.camps[84].hours",
+        "providence-day:catalog.camps[88].hours",
+        "providence-day:catalog.camps[91].hours",
+        "providence-day:catalog.camps[92].hours",
+        "providence-day:catalog.camps[93].hours",
+        "providence-day:catalog.camps[95].hours",
+        "providence-day:catalog.camps[96].hours",
+        "providence-day:catalog.camps[103].hours",
+        "providence-day:catalog.camps[106].hours",
+        "providence-day:catalog.camps[107].hours",
+        "providence-day:catalog.camps[108].hours",
+        "providence-day:catalog.camps[109].hours",
+        "providence-day:catalog.camps[110].hours",
+        "providence-day:catalog.camps[111].hours",
+        "providence-day:catalog.camps[112].hours",
+        "providence-day:catalog.camps[114].hours",
+        "providence-day:catalog.camps[116].hours",
+        "providence-day:catalog.camps[120].hours",
+        "providence-day:catalog.camps[122].hours",
+        "providence-day:catalog.camps[123].hours",
+        "providence-day:catalog.camps[127].hours",
+        "providence-day:catalog.camps[128].hours",
+        "providence-day:catalog.camps[129].hours",
+        "providence-day:catalog.camps[131].hours",
+        "providence-day:catalog.camps[134].hours",
+        "providence-day:catalog.camps[136].hours",
+        "providence-day:catalog.camps[137].hours",
+        "providence-day:catalog.camps[138].hours",
+        "providence-day:catalog.camps[139].hours",
+        "providence-day:catalog.camps[142].hours",
+        "providence-day:catalog.camps[143].hours",
+        "providence-day:catalog.camps[147].hours",
+        "providence-day:catalog.camps[148].hours",
+        "providence-day:catalog.camps[149].hours",
+        "providence-day:catalog.camps[153].hours",
+        "providence-day:catalog.camps[165].hours",
+        "providence-day:catalog.camps[169].hours",
+        "providence-day:catalog.camps[170].hours",
+        "providence-day:catalog.camps[171].hours",
+        "providence-day:catalog.camps[172].hours",
+        "providence-day:catalog.camps[179].hours",
+        "providence-day:catalog.camps[185].hours",
+        "providence-day:catalog.camps[187].hours",
+        "providence-day:catalog.camps[188].hours",
+        "providence-day:catalog.camps[189].hours",
+        "providence-day:catalog.camps[190].hours",
+        "providence-day:catalog.camps[192].hours"
+      ]
+    },
+    {
+      "t": "S3",
+      "of": "060203c3",
+      "at": [
+        "providence-day:catalog.camps[1].weeks",
+        "providence-day:catalog.camps[2].weeks",
+        "providence-day:catalog.camps[4].weeks",
+        "providence-day:catalog.camps[12].weeks",
+        "providence-day:catalog.camps[19].weeks",
+        "providence-day:catalog.camps[48].weeks",
+        "providence-day:catalog.camps[57].weeks",
+        "providence-day:catalog.camps[71].weeks",
+        "providence-day:catalog.camps[81].weeks",
+        "providence-day:catalog.camps[84].weeks",
+        "providence-day:catalog.camps[86].weeks",
+        "providence-day:catalog.camps[103].weeks",
+        "providence-day:catalog.camps[105].weeks",
+        "providence-day:catalog.camps[122].weeks",
+        "providence-day:catalog.camps[130].weeks",
+        "providence-day:catalog.camps[137].weeks",
+        "providence-day:catalog.camps[144].weeks",
+        "providence-day:catalog.camps[159].weeks",
+        "providence-day:catalog.camps[172].weeks",
+        "providence-day:catalog.camps[176].weeks"
+      ]
+    },
+    {
+      "t": "Ejercicios de bateo y fildeo, incluido trabajo en la jaula de bateo.",
+      "of": "4d30c81e",
+      "at": [
+        "providence-day:catalog.camps[2].desc",
+        "providence-day:catalog.camps[3].desc"
+      ]
+    },
+    {
+      "t": "1-7",
+      "of": "e63fd57c",
+      "at": [
+        "providence-day:catalog.camps[2].gradeLabel",
+        "providence-day:catalog.camps[3].gradeLabel"
+      ]
+    },
+    {
+      "t": "Pintura acrílica sobre lienzo y técnicas de pastel para artistas de high school.",
+      "of": "2c069029",
+      "at": [
+        "providence-day:catalog.camps[4].desc"
+      ]
+    },
+    {
+      "t": "Enriquecimiento académico; Las artes",
+      "of": "0e770b87",
+      "at": [
+        "providence-day:catalog.camps[4].categoryLabel"
+      ]
+    },
+    {
+      "t": "9-12",
+      "of": "2ae7db04",
+      "at": [
+        "providence-day:catalog.camps[4].gradeLabel",
+        "cannon:catalog.camps[6].gradeLabel",
+        "cannon:catalog.camps[7].gradeLabel",
+        "cannon:catalog.camps[42].gradeLabel"
+      ]
+    },
+    {
+      "t": "Diseño y construcción de sistemas modelo para una misión espacial.",
+      "of": "15009dcb",
+      "at": [
+        "providence-day:catalog.camps[5].desc"
+      ]
+    },
+    {
+      "t": "2-5",
+      "of": "bb16a767",
+      "at": [
+        "providence-day:catalog.camps[5].gradeLabel",
+        "providence-day:catalog.camps[146].gradeLabel",
+        "providence-day:catalog.camps[164].gradeLabel",
+        "providence-day:catalog.camps[165].gradeLabel"
+      ]
+    },
+    {
+      "t": "S6",
+      "of": "0902087c",
+      "at": [
+        "providence-day:catalog.camps[5].weeks",
+        "providence-day:catalog.camps[17].weeks",
+        "providence-day:catalog.camps[18].weeks",
+        "providence-day:catalog.camps[37].weeks",
+        "providence-day:catalog.camps[38].weeks",
+        "providence-day:catalog.camps[39].weeks",
+        "providence-day:catalog.camps[40].weeks",
+        "providence-day:catalog.camps[70].weeks",
+        "providence-day:catalog.camps[73].weeks",
+        "providence-day:catalog.camps[111].weeks",
+        "providence-day:catalog.camps[134].weeks",
+        "providence-day:catalog.camps[146].weeks",
+        "providence-day:catalog.camps[160].weeks",
+        "providence-day:catalog.camps[161].weeks",
+        "providence-day:catalog.camps[182].weeks",
+        "providence-day:catalog.camps[184].weeks"
+      ]
+    },
+    {
+      "t": "Un campamento solo para niñas sobre cómo manejar con confianza las amistades de middle school.",
+      "of": "4a20e0a7",
+      "at": [
+        "providence-day:catalog.camps[6].desc"
+      ]
+    },
+    {
+      "t": "Bienestar",
+      "of": "72e2afee",
+      "at": [
+        "providence-day:catalog.camps[6].categoryLabel",
+        "providence-day:catalog.camps[192].categoryLabel"
+      ]
+    },
+    {
+      "t": "5-8",
+      "of": "c1e0f1ed",
+      "at": [
+        "providence-day:catalog.camps[6].gradeLabel",
+        "providence-day:catalog.camps[105].gradeLabel",
+        "providence-day:catalog.camps[106].gradeLabel",
+        "providence-day:catalog.camps[118].gradeLabel",
+        "providence-day:catalog.camps[120].gradeLabel",
+        "providence-day:catalog.camps[152].gradeLabel"
+      ]
+    },
+    {
+      "t": "9am–4pm",
+      "of": "a4c4d0ea",
+      "at": [
+        "providence-day:catalog.camps[6].hours",
+        "providence-day:catalog.camps[12].hours",
         "providence-day:catalog.camps[19].hours",
         "providence-day:catalog.camps[20].hours",
         "providence-day:catalog.camps[23].hours",
         "providence-day:catalog.camps[24].hours",
-        "providence-day:catalog.camps[26].hours",
         "providence-day:catalog.camps[28].hours",
-        "providence-day:catalog.camps[35].hours",
-        "providence-day:catalog.camps[36].hours",
+        "providence-day:catalog.camps[29].hours",
+        "providence-day:catalog.camps[30].hours",
+        "providence-day:catalog.camps[31].hours",
+        "providence-day:catalog.camps[37].hours",
+        "providence-day:catalog.camps[42].hours",
         "providence-day:catalog.camps[47].hours",
-        "providence-day:catalog.camps[49].hours",
+        "providence-day:catalog.camps[48].hours",
+        "providence-day:catalog.camps[52].hours",
         "providence-day:catalog.camps[53].hours",
-        "providence-day:catalog.camps[54].hours",
-        "providence-day:catalog.camps[55].hours",
-        "providence-day:catalog.camps[57].hours",
         "providence-day:catalog.camps[60].hours",
+        "providence-day:catalog.camps[61].hours",
         "providence-day:catalog.camps[64].hours",
-        "providence-day:catalog.camps[65].hours",
-        "providence-day:catalog.camps[66].hours",
-        "providence-day:catalog.camps[69].hours"
+        "providence-day:catalog.camps[69].hours",
+        "providence-day:catalog.camps[71].hours",
+        "providence-day:catalog.camps[73].hours",
+        "providence-day:catalog.camps[85].hours",
+        "providence-day:catalog.camps[87].hours",
+        "providence-day:catalog.camps[98].hours",
+        "providence-day:catalog.camps[99].hours",
+        "providence-day:catalog.camps[100].hours",
+        "providence-day:catalog.camps[113].hours",
+        "providence-day:catalog.camps[133].hours",
+        "providence-day:catalog.camps[140].hours",
+        "providence-day:catalog.camps[152].hours",
+        "providence-day:catalog.camps[158].hours",
+        "providence-day:catalog.camps[160].hours",
+        "providence-day:catalog.camps[161].hours",
+        "providence-day:catalog.camps[176].hours",
+        "providence-day:catalog.camps[178].hours"
+      ]
+    },
+    {
+      "t": "S4, S5",
+      "of": "3aad45a6",
+      "at": [
+        "providence-day:catalog.camps[6].weeks",
+        "providence-day:catalog.camps[94].weeks",
+        "providence-day:catalog.camps[120].weeks",
+        "providence-day:catalog.camps[183].weeks"
+      ]
+    },
+    {
+      "t": "Formación Safe Sitter® en habilidades para quedarse solo en casa y cuidar de niños más pequeños.",
+      "of": "ca57e91d",
+      "at": [
+        "providence-day:catalog.camps[7].desc",
+        "providence-day:catalog.camps[8].desc"
+      ]
+    },
+    {
+      "t": "Enriquecimiento académico; Juegos y pasatiempos; Servicio",
+      "of": "e1e83dad",
+      "at": [
+        "providence-day:catalog.camps[7].categoryLabel",
+        "providence-day:catalog.camps[8].categoryLabel"
+      ]
+    },
+    {
+      "t": "6-8",
+      "of": "8267f27c",
+      "at": [
+        "providence-day:catalog.camps[7].gradeLabel",
+        "providence-day:catalog.camps[8].gradeLabel",
+        "providence-day:catalog.camps[30].gradeLabel",
+        "providence-day:catalog.camps[31].gradeLabel",
+        "providence-day:catalog.camps[90].gradeLabel",
+        "providence-day:catalog.camps[131].gradeLabel",
+        "providence-day:catalog.camps[163].gradeLabel",
+        "providence-day:catalog.camps[176].gradeLabel",
+        "providence-day:catalog.camps[181].gradeLabel",
+        "cannon:catalog.camps[43].gradeLabel"
+      ]
+    },
+    {
+      "t": "S1",
+      "of": "080206e9",
+      "at": [
+        "providence-day:catalog.camps[7].weeks",
+        "providence-day:catalog.camps[8].weeks",
+        "providence-day:catalog.camps[16].weeks",
+        "providence-day:catalog.camps[21].weeks",
+        "providence-day:catalog.camps[25].weeks",
+        "providence-day:catalog.camps[27].weeks",
+        "providence-day:catalog.camps[28].weeks",
+        "providence-day:catalog.camps[30].weeks",
+        "providence-day:catalog.camps[33].weeks",
+        "providence-day:catalog.camps[35].weeks",
+        "providence-day:catalog.camps[41].weeks",
+        "providence-day:catalog.camps[50].weeks",
+        "providence-day:catalog.camps[66].weeks",
+        "providence-day:catalog.camps[77].weeks",
+        "providence-day:catalog.camps[79].weeks",
+        "providence-day:catalog.camps[85].weeks",
+        "providence-day:catalog.camps[96].weeks",
+        "providence-day:catalog.camps[99].weeks",
+        "providence-day:catalog.camps[104].weeks",
+        "providence-day:catalog.camps[114].weeks",
+        "providence-day:catalog.camps[140].weeks",
+        "providence-day:catalog.camps[148].weeks",
+        "providence-day:catalog.camps[156].weeks",
+        "providence-day:catalog.camps[167].weeks",
+        "providence-day:catalog.camps[169].weeks",
+        "providence-day:catalog.camps[177].weeks"
+      ]
+    },
+    {
+      "t": "Aprendizaje al aire libre con tierra, palitos, barro y agua.",
+      "of": "93aa9a9f",
+      "at": [
+        "providence-day:catalog.camps[9].desc"
+      ]
+    },
+    {
+      "t": "Enriquecimiento académico; STEM; Bienestar",
+      "of": "a24aa0d5",
+      "at": [
+        "providence-day:catalog.camps[9].categoryLabel",
+        "providence-day:catalog.camps[181].categoryLabel"
+      ]
+    },
+    {
+      "t": "TK, K",
+      "of": "2a6f12ed",
+      "at": [
+        "providence-day:catalog.camps[9].gradeLabel",
+        "providence-day:catalog.camps[102].gradeLabel",
+        "providence-day:catalog.camps[132].gradeLabel"
+      ]
+    },
+    {
+      "t": "S7, S9",
+      "of": "2ceae093",
+      "at": [
+        "providence-day:catalog.camps[9].weeks"
+      ]
+    },
+    {
+      "t": "Figuras con globos, desde perros y gatos hasta pulpos.",
+      "of": "dc13ae46",
+      "at": [
+        "providence-day:catalog.camps[10].desc"
+      ]
+    },
+    {
+      "t": "Juegos y pasatiempos",
+      "of": "591ed876",
+      "at": [
+        "providence-day:catalog.camps[10].categoryLabel",
+        "providence-day:catalog.camps[39].categoryLabel",
+        "providence-day:catalog.camps[49].categoryLabel",
+        "providence-day:catalog.camps[99].categoryLabel",
+        "providence-day:catalog.camps[100].categoryLabel",
+        "providence-day:catalog.camps[108].categoryLabel",
+        "providence-day:catalog.camps[128].categoryLabel",
+        "providence-day:catalog.camps[129].categoryLabel",
+        "providence-day:catalog.camps[144].categoryLabel",
+        "providence-day:catalog.camps[145].categoryLabel"
+      ]
+    },
+    {
+      "t": "3-8",
+      "of": "cb48755f",
+      "at": [
+        "providence-day:catalog.camps[10].gradeLabel",
+        "providence-day:catalog.camps[27].gradeLabel",
+        "providence-day:catalog.camps[95].gradeLabel",
+        "providence-day:catalog.camps[107].gradeLabel",
+        "providence-day:catalog.camps[113].gradeLabel",
+        "providence-day:catalog.camps[180].gradeLabel"
       ]
     },
     {
       "t": "S2",
       "of": "05020230",
       "at": [
-        "providence-day:catalog.camps[17].weeks",
-        "providence-day:catalog.camps[18].weeks",
-        "providence-day:catalog.camps[19].weeks",
+        "providence-day:catalog.camps[10].weeks",
+        "providence-day:catalog.camps[22].weeks",
+        "providence-day:catalog.camps[26].weeks",
         "providence-day:catalog.camps[32].weeks",
-        "providence-day:catalog.camps[54].weeks",
-        "providence-day:catalog.camps[63].weeks"
+        "providence-day:catalog.camps[36].weeks",
+        "providence-day:catalog.camps[46].weeks",
+        "providence-day:catalog.camps[62].weeks",
+        "providence-day:catalog.camps[64].weeks",
+        "providence-day:catalog.camps[72].weeks",
+        "providence-day:catalog.camps[83].weeks",
+        "providence-day:catalog.camps[100].weeks",
+        "providence-day:catalog.camps[123].weeks",
+        "providence-day:catalog.camps[139].weeks",
+        "providence-day:catalog.camps[149].weeks",
+        "providence-day:catalog.camps[153].weeks",
+        "providence-day:catalog.camps[155].weeks",
+        "providence-day:catalog.camps[157].weeks",
+        "providence-day:catalog.camps[191].weeks"
       ]
     },
     {
-      "t": "Campamento de guitarra de medio día.",
-      "of": "f1383046",
+      "t": "Una semana de cultura parisina y proyectos creativos; no hace falta saber francés.",
+      "of": "3f12d4d1",
       "at": [
+        "providence-day:catalog.camps[11].desc"
+      ]
+    },
+    {
+      "t": "Juegos y pasatiempos; Las artes",
+      "of": "d3d1f13e",
+      "at": [
+        "providence-day:catalog.camps[11].categoryLabel",
+        "providence-day:catalog.camps[32].categoryLabel",
+        "providence-day:catalog.camps[35].categoryLabel",
+        "providence-day:catalog.camps[40].categoryLabel",
+        "providence-day:catalog.camps[43].categoryLabel",
+        "providence-day:catalog.camps[44].categoryLabel",
+        "providence-day:catalog.camps[46].categoryLabel",
+        "providence-day:catalog.camps[48].categoryLabel",
+        "providence-day:catalog.camps[51].categoryLabel",
+        "providence-day:catalog.camps[54].categoryLabel",
+        "providence-day:catalog.camps[55].categoryLabel",
+        "providence-day:catalog.camps[56].categoryLabel",
+        "providence-day:catalog.camps[57].categoryLabel",
+        "providence-day:catalog.camps[58].categoryLabel",
+        "providence-day:catalog.camps[59].categoryLabel",
+        "providence-day:catalog.camps[63].categoryLabel",
+        "providence-day:catalog.camps[70].categoryLabel",
+        "providence-day:catalog.camps[76].categoryLabel",
+        "providence-day:catalog.camps[81].categoryLabel",
+        "providence-day:catalog.camps[82].categoryLabel",
+        "providence-day:catalog.camps[90].categoryLabel",
+        "providence-day:catalog.camps[122].categoryLabel",
+        "providence-day:catalog.camps[123].categoryLabel",
+        "providence-day:catalog.camps[148].categoryLabel",
+        "providence-day:catalog.camps[149].categoryLabel",
+        "providence-day:catalog.camps[156].categoryLabel",
+        "providence-day:catalog.camps[157].categoryLabel",
+        "providence-day:catalog.camps[167].categoryLabel",
+        "providence-day:catalog.camps[168].categoryLabel",
+        "providence-day:catalog.camps[169].categoryLabel",
+        "providence-day:catalog.camps[170].categoryLabel"
+      ]
+    },
+    {
+      "t": "2-6",
+      "of": "bc16a8fa",
+      "at": [
+        "providence-day:catalog.camps[11].gradeLabel",
+        "providence-day:catalog.camps[36].gradeLabel",
+        "providence-day:catalog.camps[38].gradeLabel",
+        "providence-day:catalog.camps[45].gradeLabel",
+        "providence-day:catalog.camps[46].gradeLabel",
+        "providence-day:catalog.camps[56].gradeLabel",
+        "providence-day:catalog.camps[57].gradeLabel",
+        "providence-day:catalog.camps[58].gradeLabel",
+        "providence-day:catalog.camps[59].gradeLabel",
+        "providence-day:catalog.camps[63].gradeLabel",
+        "providence-day:catalog.camps[70].gradeLabel",
+        "providence-day:catalog.camps[77].gradeLabel",
+        "providence-day:catalog.camps[78].gradeLabel",
+        "providence-day:catalog.camps[79].gradeLabel",
+        "providence-day:catalog.camps[80].gradeLabel",
+        "providence-day:catalog.camps[81].gradeLabel",
+        "providence-day:catalog.camps[82].gradeLabel",
+        "providence-day:catalog.camps[96].gradeLabel",
+        "providence-day:catalog.camps[150].gradeLabel",
+        "providence-day:catalog.camps[151].gradeLabel",
+        "providence-day:catalog.camps[178].gradeLabel"
+      ]
+    },
+    {
+      "t": "S5, S7",
+      "of": "0c46d6d3",
+      "at": [
+        "providence-day:catalog.camps[11].weeks",
+        "providence-day:catalog.camps[88].weeks"
+      ]
+    },
+    {
+      "t": "Construcción de escenas de LEGO que luego se convierten en cortometrajes.",
+      "of": "11be37a6",
+      "at": [
+        "providence-day:catalog.camps[12].desc"
+      ]
+    },
+    {
+      "t": "Enriquecimiento académico; Juegos y pasatiempos; STEM",
+      "of": "6c9d3263",
+      "at": [
+        "providence-day:catalog.camps[12].categoryLabel",
+        "providence-day:catalog.camps[16].categoryLabel",
+        "providence-day:catalog.camps[17].categoryLabel",
+        "providence-day:catalog.camps[18].categoryLabel",
+        "providence-day:catalog.camps[120].categoryLabel",
+        "providence-day:catalog.camps[131].categoryLabel",
+        "providence-day:catalog.camps[134].categoryLabel",
+        "providence-day:catalog.camps[135].categoryLabel",
+        "providence-day:catalog.camps[136].categoryLabel",
+        "providence-day:catalog.camps[163].categoryLabel",
+        "providence-day:catalog.camps[179].categoryLabel",
+        "providence-day:catalog.camps[184].categoryLabel",
+        "providence-day:catalog.camps[185].categoryLabel",
+        "providence-day:catalog.camps[186].categoryLabel",
+        "providence-day:catalog.camps[187].categoryLabel",
+        "providence-day:catalog.camps[188].categoryLabel",
+        "providence-day:catalog.camps[189].categoryLabel"
+      ]
+    },
+    {
+      "t": "2-7",
+      "of": "bd16aa8d",
+      "at": [
+        "providence-day:catalog.camps[12].gradeLabel",
+        "providence-day:catalog.camps[35].gradeLabel",
+        "providence-day:catalog.camps[37].gradeLabel",
+        "providence-day:catalog.camps[41].gradeLabel",
+        "providence-day:catalog.camps[42].gradeLabel",
+        "providence-day:catalog.camps[47].gradeLabel",
+        "providence-day:catalog.camps[48].gradeLabel",
+        "providence-day:catalog.camps[51].gradeLabel",
+        "providence-day:catalog.camps[54].gradeLabel",
+        "providence-day:catalog.camps[55].gradeLabel",
+        "providence-day:catalog.camps[60].gradeLabel",
+        "providence-day:catalog.camps[61].gradeLabel",
+        "providence-day:catalog.camps[62].gradeLabel",
+        "providence-day:catalog.camps[64].gradeLabel",
+        "providence-day:catalog.camps[69].gradeLabel",
+        "providence-day:catalog.camps[71].gradeLabel",
+        "providence-day:catalog.camps[73].gradeLabel",
+        "providence-day:catalog.camps[76].gradeLabel",
+        "providence-day:catalog.camps[85].gradeLabel",
+        "providence-day:catalog.camps[87].gradeLabel",
+        "providence-day:catalog.camps[108].gradeLabel",
+        "providence-day:catalog.camps[116].gradeLabel",
+        "providence-day:catalog.camps[144].gradeLabel",
+        "providence-day:catalog.camps[145].gradeLabel",
+        "providence-day:catalog.camps[172].gradeLabel",
+        "providence-day:catalog.camps[173].gradeLabel"
+      ]
+    },
+    {
+      "t": "Juego en Minecraft para practicar el trabajo en equipo y hacer amigos.",
+      "of": "89782e54",
+      "at": [
+        "providence-day:catalog.camps[13].desc",
+        "providence-day:catalog.camps[14].desc",
+        "providence-day:catalog.camps[15].desc"
+      ]
+    },
+    {
+      "t": "Juegos y pasatiempos; STEM",
+      "of": "5b59d148",
+      "at": [
+        "providence-day:catalog.camps[13].categoryLabel",
+        "providence-day:catalog.camps[14].categoryLabel",
+        "providence-day:catalog.camps[15].categoryLabel",
+        "providence-day:catalog.camps[21].categoryLabel",
+        "providence-day:catalog.camps[22].categoryLabel",
+        "providence-day:catalog.camps[73].categoryLabel",
+        "providence-day:catalog.camps[118].categoryLabel",
+        "providence-day:catalog.camps[133].categoryLabel",
+        "providence-day:catalog.camps[147].categoryLabel"
+      ]
+    },
+    {
+      "t": "2-9",
+      "of": "af169483",
+      "at": [
+        "providence-day:catalog.camps[13].gradeLabel",
+        "providence-day:catalog.camps[14].gradeLabel",
+        "providence-day:catalog.camps[15].gradeLabel"
+      ]
+    },
+    {
+      "t": "S2, S5",
+      "of": "698eb0f8",
+      "at": [
+        "providence-day:catalog.camps[13].weeks",
+        "providence-day:catalog.camps[132].weeks"
+      ]
+    },
+    {
+      "t": "S8",
+      "of": "0f0211ee",
+      "at": [
+        "providence-day:catalog.camps[14].weeks",
+        "providence-day:catalog.camps[15].weeks",
+        "providence-day:catalog.camps[34].weeks",
+        "providence-day:catalog.camps[47].weeks",
+        "providence-day:catalog.camps[49].weeks",
+        "providence-day:catalog.camps[58].weeks",
+        "providence-day:catalog.camps[65].weeks",
+        "providence-day:catalog.camps[82].weeks",
+        "providence-day:catalog.camps[87].weeks",
+        "providence-day:catalog.camps[101].weeks",
+        "providence-day:catalog.camps[115].weeks",
+        "providence-day:catalog.camps[141].weeks",
+        "providence-day:catalog.camps[142].weeks",
+        "providence-day:catalog.camps[143].weeks",
+        "providence-day:catalog.camps[151].weeks",
+        "providence-day:catalog.camps[163].weeks",
+        "providence-day:catalog.camps[189].weeks",
+        "providence-day:catalog.camps[190].weeks"
+      ]
+    },
+    {
+      "t": "Un campamento práctico de iniciación a la ingeniería en torno a kits de laberintos de canicas.",
+      "of": "18ff3737",
+      "at": [
+        "providence-day:catalog.camps[16].desc",
+        "providence-day:catalog.camps[17].desc",
         "providence-day:catalog.camps[18].desc"
       ]
     },
     {
-      "t": "2-8",
-      "of": "ae1692f0",
+      "t": "TK-2",
+      "of": "bfb594e7",
       "at": [
-        "providence-day:catalog.camps[18].gradeLabel"
+        "providence-day:catalog.camps[16].gradeLabel",
+        "providence-day:catalog.camps[17].gradeLabel",
+        "providence-day:catalog.camps[18].gradeLabel",
+        "providence-day:catalog.camps[88].gradeLabel",
+        "providence-day:catalog.camps[114].gradeLabel",
+        "providence-day:catalog.camps[115].gradeLabel",
+        "providence-day:catalog.camps[139].gradeLabel",
+        "providence-day:catalog.camps[143].gradeLabel"
       ]
     },
     {
-      "t": "Campamento de ukelele para los intérpretes más pequeños.",
-      "of": "0e077201",
+      "t": "Un día completo: mitad matemáticas, mitad robótica y programación.",
+      "of": "fb34375d",
       "at": [
-        "providence-day:catalog.camps[19].desc"
-      ]
-    },
-    {
-      "t": "K-3",
-      "of": "066838e2",
-      "at": [
-        "providence-day:catalog.camps[19].gradeLabel"
-      ]
-    },
-    {
-      "t": "Novedad para 2026. Preparación de audiciones para cantantes mayores.",
-      "of": "393d2982",
-      "at": [
+        "providence-day:catalog.camps[19].desc",
         "providence-day:catalog.camps[20].desc"
       ]
     },
     {
-      "t": "Música; Las artes",
-      "of": "5334f480",
+      "t": "1-6",
+      "of": "e73fd70f",
       "at": [
-        "providence-day:catalog.camps[20].categoryLabel"
+        "providence-day:catalog.camps[19].gradeLabel",
+        "providence-day:catalog.camps[20].gradeLabel",
+        "providence-day:catalog.camps[166].gradeLabel",
+        "providence-day:catalog.camps[192].gradeLabel"
+      ]
+    },
+    {
+      "t": "S5",
+      "of": "0c020d35",
+      "at": [
+        "providence-day:catalog.camps[20].weeks",
+        "providence-day:catalog.camps[51].weeks",
+        "providence-day:catalog.camps[55].weeks",
+        "providence-day:catalog.camps[56].weeks",
+        "providence-day:catalog.camps[60].weeks",
+        "providence-day:catalog.camps[63].weeks",
+        "providence-day:catalog.camps[68].weeks",
+        "providence-day:catalog.camps[75].weeks",
+        "providence-day:catalog.camps[90].weeks",
+        "providence-day:catalog.camps[110].weeks",
+        "providence-day:catalog.camps[117].weeks",
+        "providence-day:catalog.camps[135].weeks",
+        "providence-day:catalog.camps[171].weeks"
+      ]
+    },
+    {
+      "t": "Una sala de escape en una caja: los campistas resuelven pistas y descifran mensajes para abrirla.",
+      "of": "ca5dae06",
+      "at": [
+        "providence-day:catalog.camps[21].desc",
+        "providence-day:catalog.camps[22].desc"
+      ]
+    },
+    {
+      "t": "3-5",
+      "of": "ce487a18",
+      "at": [
+        "providence-day:catalog.camps[21].gradeLabel",
+        "providence-day:catalog.camps[22].gradeLabel",
+        "providence-day:catalog.camps[89].gradeLabel",
+        "providence-day:catalog.camps[133].gradeLabel"
+      ]
+    },
+    {
+      "t": "Un clásico campamento de día completo con juegos y actividades.",
+      "of": "567d4f33",
+      "at": [
+        "providence-day:catalog.camps[23].desc",
+        "providence-day:catalog.camps[24].desc"
+      ]
+    },
+    {
+      "t": "Campamento de día tradicional",
+      "of": "75e94261",
+      "at": [
+        "providence-day:catalog.camps[23].categoryLabel",
+        "providence-day:catalog.camps[24].categoryLabel",
+        "providence-day:catalog.camps[28].categoryLabel",
+        "providence-day:catalog.camps[29].categoryLabel",
+        "providence-day:catalog.camps[30].categoryLabel",
+        "providence-day:catalog.camps[31].categoryLabel"
+      ]
+    },
+    {
+      "t": "TK-5",
+      "of": "bcb5902e",
+      "at": [
+        "providence-day:catalog.camps[23].gradeLabel",
+        "providence-day:catalog.camps[24].gradeLabel",
+        "providence-day:catalog.camps[28].gradeLabel",
+        "providence-day:catalog.camps[29].gradeLabel",
+        "providence-day:catalog.camps[92].gradeLabel",
+        "providence-day:catalog.camps[93].gradeLabel",
+        "providence-day:catalog.camps[94].gradeLabel",
+        "providence-day:catalog.camps[124].gradeLabel"
+      ]
+    },
+    {
+      "t": "S3, S6",
+      "of": "e216921e",
+      "at": [
+        "providence-day:catalog.camps[23].weeks",
+        "providence-day:catalog.camps[92].weeks",
+        "providence-day:catalog.camps[102].weeks",
+        "providence-day:catalog.camps[185].weeks"
+      ]
+    },
+    {
+      "t": "S4, S7",
+      "of": "38ad4280",
+      "at": [
+        "providence-day:catalog.camps[24].weeks"
+      ]
+    },
+    {
+      "t": "Fundamentos de tenis con el entrenador principal de tenis del colegio, desde el calentamiento y los golpes hasta el tanteo.",
+      "of": "1a5871ef",
+      "at": [
+        "providence-day:catalog.camps[25].desc",
+        "providence-day:catalog.camps[26].desc"
+      ]
+    },
+    {
+      "t": "TK-4",
+      "of": "bdb591c1",
+      "at": [
+        "providence-day:catalog.camps[25].gradeLabel",
+        "providence-day:catalog.camps[26].gradeLabel"
+      ]
+    },
+    {
+      "t": "Un campamento de baloncesto competitivo centrado en las habilidades.",
+      "of": "50d6db0a",
+      "at": [
+        "providence-day:catalog.camps[27].desc"
+      ]
+    },
+    {
+      "t": "El campamento tradicional de día completo del colegio: juego veraniego de toda la vida en un ambiente relajado.",
+      "of": "b99cf260",
+      "at": [
+        "providence-day:catalog.camps[28].desc",
+        "providence-day:catalog.camps[29].desc"
+      ]
+    },
+    {
+      "t": "S2, S5, S8, S9",
+      "of": "7384fa6b",
+      "at": [
+        "providence-day:catalog.camps[29].weeks",
+        "providence-day:catalog.camps[31].weeks"
+      ]
+    },
+    {
+      "t": "Una versión de liderazgo para middle school de Charger Chill Day Camp.",
+      "of": "590ec2db",
+      "at": [
+        "providence-day:catalog.camps[30].desc",
+        "providence-day:catalog.camps[31].desc"
+      ]
+    },
+    {
+      "t": "Aprender a tejer a ganchillo con una profesora veterana de arte y costura.",
+      "of": "e4a4990b",
+      "at": [
+        "providence-day:catalog.camps[32].desc"
+      ]
+    },
+    {
+      "t": "3-7",
+      "of": "d0487d3e",
+      "at": [
+        "providence-day:catalog.camps[32].gradeLabel"
+      ]
+    },
+    {
+      "t": "Una introducción a la lucha con el personal de lucha del colegio.",
+      "of": "a94279e0",
+      "at": [
+        "providence-day:catalog.camps[33].desc"
+      ]
+    },
+    {
+      "t": "1-8",
+      "of": "ed3fe081",
+      "at": [
+        "providence-day:catalog.camps[33].gradeLabel"
+      ]
+    },
+    {
+      "t": "Arte y tradiciones de cuatro países, a través de proyectos prácticos.",
+      "of": "dd601739",
+      "at": [
+        "providence-day:catalog.camps[34].desc"
+      ]
+    },
+    {
+      "t": "Enriquecimiento académico; Juegos y pasatiempos; Las artes",
+      "of": "2941e35d",
+      "at": [
+        "providence-day:catalog.camps[34].categoryLabel",
+        "providence-day:catalog.camps[47].categoryLabel",
+        "providence-day:catalog.camps[104].categoryLabel",
+        "providence-day:catalog.camps[111].categoryLabel",
+        "providence-day:catalog.camps[112].categoryLabel",
+        "providence-day:catalog.camps[182].categoryLabel",
+        "providence-day:catalog.camps[183].categoryLabel",
+        "providence-day:catalog.camps[190].categoryLabel"
+      ]
+    },
+    {
+      "t": "1-5",
+      "of": "e83fd8a2",
+      "at": [
+        "providence-day:catalog.camps[34].gradeLabel",
+        "providence-day:catalog.camps[97].gradeLabel",
+        "providence-day:catalog.camps[98].gradeLabel"
+      ]
+    },
+    {
+      "t": "Una semana de fiesta de muñecas con manualidades y juegos para fans de American Girl.",
+      "of": "d752159d",
+      "at": [
+        "providence-day:catalog.camps[35].desc"
+      ]
+    },
+    {
+      "t": "Creación de dibujos animados con animación tradicional, 2-D y 3-D.",
+      "of": "2365a8a2",
+      "at": [
+        "providence-day:catalog.camps[36].desc"
+      ]
+    },
+    {
+      "t": "STEM; Las artes",
+      "of": "1a867fdc",
+      "at": [
+        "providence-day:catalog.camps[36].categoryLabel",
+        "providence-day:catalog.camps[137].categoryLabel"
+      ]
+    },
+    {
+      "t": "Un mini-musical de una semana basado en Annie.",
+      "of": "251dfb80",
+      "at": [
+        "providence-day:catalog.camps[37].desc"
+      ]
+    },
+    {
+      "t": "Las artes; Teatro",
+      "of": "fd54dc7a",
+      "at": [
+        "providence-day:catalog.camps[37].categoryLabel",
+        "providence-day:catalog.camps[41].categoryLabel",
+        "providence-day:catalog.camps[42].categoryLabel",
+        "providence-day:catalog.camps[60].categoryLabel",
+        "providence-day:catalog.camps[61].categoryLabel",
+        "providence-day:catalog.camps[69].categoryLabel",
+        "providence-day:catalog.camps[85].categoryLabel",
+        "providence-day:catalog.camps[86].categoryLabel",
+        "providence-day:catalog.camps[87].categoryLabel"
+      ]
+    },
+    {
+      "t": "Proyectos de arte inspirados en postres y programas de repostería.",
+      "of": "a469fdf9",
+      "at": [
+        "providence-day:catalog.camps[38].desc"
+      ]
+    },
+    {
+      "t": "Cocina; Las artes",
+      "of": "cbc7e743",
+      "at": [
+        "providence-day:catalog.camps[38].categoryLabel"
+      ]
+    },
+    {
+      "t": "Buscar insectos al aire libre y aprender sobre ellos.",
+      "of": "a77137ea",
+      "at": [
+        "providence-day:catalog.camps[39].desc"
+      ]
+    },
+    {
+      "t": "TK-1",
+      "of": "c0b5967a",
+      "at": [
+        "providence-day:catalog.camps[39].gradeLabel",
+        "providence-day:catalog.camps[40].gradeLabel",
+        "providence-day:catalog.camps[43].gradeLabel",
+        "providence-day:catalog.camps[44].gradeLabel",
+        "providence-day:catalog.camps[49].gradeLabel",
+        "providence-day:catalog.camps[50].gradeLabel",
+        "providence-day:catalog.camps[65].gradeLabel",
+        "providence-day:catalog.camps[66].gradeLabel",
+        "providence-day:catalog.camps[67].gradeLabel",
+        "providence-day:catalog.camps[68].gradeLabel",
+        "providence-day:catalog.camps[72].gradeLabel",
+        "providence-day:catalog.camps[74].gradeLabel",
+        "providence-day:catalog.camps[75].gradeLabel",
+        "providence-day:catalog.camps[83].gradeLabel",
+        "providence-day:catalog.camps[84].gradeLabel",
+        "providence-day:catalog.camps[86].gradeLabel",
+        "providence-day:catalog.camps[138].gradeLabel",
+        "providence-day:catalog.camps[182].gradeLabel",
+        "providence-day:catalog.camps[183].gradeLabel"
+      ]
+    },
+    {
+      "t": "Una semana de juego en torno a Bluey, Bingo y sus amigos.",
+      "of": "db95baa6",
+      "at": [
+        "providence-day:catalog.camps[40].desc"
+      ]
+    },
+    {
+      "t": "Juegos de comedia y sketches: el ritmo, las expresiones faciales y cómo se construye un chiste.",
+      "of": "b1ce6000",
+      "at": [
+        "providence-day:catalog.camps[41].desc"
+      ]
+    },
+    {
+      "t": "Un mini-musical de una semana basado en Cinderella.",
+      "of": "3638bbb0",
+      "at": [
+        "providence-day:catalog.camps[42].desc"
+      ]
+    },
+    {
+      "t": "S7",
+      "of": "0a020a0f",
+      "at": [
+        "providence-day:catalog.camps[42].weeks",
+        "providence-day:catalog.camps[45].weeks",
+        "providence-day:catalog.camps[61].weeks",
+        "providence-day:catalog.camps[67].weeks",
+        "providence-day:catalog.camps[74].weeks",
+        "providence-day:catalog.camps[80].weeks",
+        "providence-day:catalog.camps[89].weeks",
+        "providence-day:catalog.camps[95].weeks",
+        "providence-day:catalog.camps[106].weeks",
+        "providence-day:catalog.camps[113].weeks",
+        "providence-day:catalog.camps[116].weeks",
+        "providence-day:catalog.camps[164].weeks",
+        "providence-day:catalog.camps[165].weeks",
+        "providence-day:catalog.camps[180].weeks"
+      ]
+    },
+    {
+      "t": "Juego con colores: mezclar pintura, paseos por la naturaleza y arte con arcoíris.",
+      "of": "d3bbfef5",
+      "at": [
+        "providence-day:catalog.camps[43].desc"
+      ]
+    },
+    {
+      "t": "Manualidades coloridas y brillantes para los campistas más pequeños.",
+      "of": "838cbaa2",
+      "at": [
+        "providence-day:catalog.camps[44].desc"
+      ]
+    },
+    {
+      "t": "Programación combinada con artes y manualidades.",
+      "of": "daed2ab6",
+      "at": [
+        "providence-day:catalog.camps[45].desc"
+      ]
+    },
+    {
+      "t": "Juegos y pasatiempos; STEM; Las artes",
+      "of": "ad31d56c",
+      "at": [
+        "providence-day:catalog.camps[45].categoryLabel",
+        "providence-day:catalog.camps[66].categoryLabel",
+        "providence-day:catalog.camps[67].categoryLabel",
+        "providence-day:catalog.camps[68].categoryLabel"
+      ]
+    },
+    {
+      "t": "Manualidades hechas con objetos cotidianos y muchos materiales.",
+      "of": "142582e9",
+      "at": [
+        "providence-day:catalog.camps[46].desc"
+      ]
+    },
+    {
+      "t": "Escritura creativa, con ejercicios de teatro para mejorarla.",
+      "of": "32b5ce0a",
+      "at": [
+        "providence-day:catalog.camps[47].desc"
+      ]
+    },
+    {
+      "t": "Varios estilos de danza, algo de historia de la danza y proyectos de arte relacionados.",
+      "of": "84eade62",
+      "at": [
+        "providence-day:catalog.camps[48].desc"
+      ]
+    },
+    {
+      "t": "Una semana con temática de dinosaurios para los campistas más pequeños.",
+      "of": "802020e4",
+      "at": [
+        "providence-day:catalog.camps[49].desc"
+      ]
+    },
+    {
+      "t": "Un viaje imaginario por parques temáticos famosos, con manualidades, canciones y juego.",
+      "of": "5c008dc5",
+      "at": [
+        "providence-day:catalog.camps[50].desc"
+      ]
+    },
+    {
+      "t": "Juegos y pasatiempos; Música; Teatro",
+      "of": "a341e03c",
+      "at": [
+        "providence-day:catalog.camps[50].categoryLabel"
+      ]
+    },
+    {
+      "t": "Historias, proyectos y juegos de Disney.",
+      "of": "538327b6",
+      "at": [
+        "providence-day:catalog.camps[51].desc"
+      ]
+    },
+    {
+      "t": "Un campamento de teatro musical de tres semanas que termina con funciones públicas; los actores hacen audición en mayo.",
+      "of": "3a55f665",
+      "at": [
+        "providence-day:catalog.camps[52].desc",
+        "providence-day:catalog.camps[53].desc"
+      ]
+    },
+    {
+      "t": "Música; Las artes; Teatro",
+      "of": "5f661dd0",
+      "at": [
+        "providence-day:catalog.camps[52].categoryLabel",
+        "providence-day:catalog.camps[53].categoryLabel"
+      ]
+    },
+    {
+      "t": "2-11",
+      "of": "629fb51e",
+      "at": [
+        "providence-day:catalog.camps[52].gradeLabel",
+        "providence-day:catalog.camps[53].gradeLabel"
+      ]
+    },
+    {
+      "t": "tanda de 3 semanas",
+      "of": "fc7fdb18",
+      "at": [
+        "providence-day:catalog.camps[52].dayLabel",
+        "providence-day:catalog.camps[53].dayLabel"
+      ]
+    },
+    {
+      "t": "S5–S7, 28 de junio–16 de julio",
+      "of": "b71afff0",
+      "at": [
+        "providence-day:catalog.camps[52].weeks"
+      ]
+    },
+    {
+      "t": "S2–S4, 7–25 de junio",
+      "of": "b7d466f1",
+      "at": [
+        "providence-day:catalog.camps[53].weeks"
+      ]
+    },
+    {
+      "t": "Retos de rompecabezas y de sala de escape resueltos en equipo.",
+      "of": "b4c4db40",
+      "at": [
+        "providence-day:catalog.camps[54].desc"
+      ]
+    },
+    {
+      "t": "S2: 9am–12pm; S4: 1–4pm",
+      "of": "eb6aaa69",
+      "at": [
+        "providence-day:catalog.camps[54].hours"
+      ]
+    },
+    {
+      "t": "S2, S4",
+      "of": "6a8eb28b",
+      "at": [
+        "providence-day:catalog.camps[54].weeks"
+      ]
+    },
+    {
+      "t": "Mundos de fantasía: dragones, acertijos y héroes.",
+      "of": "c5ba60da",
+      "at": [
+        "providence-day:catalog.camps[55].desc"
+      ]
+    },
+    {
+      "t": "Bocetos y diseño de looks de moda.",
+      "of": "fa79d59a",
+      "at": [
+        "providence-day:catalog.camps[56].desc"
+      ]
+    },
+    {
+      "t": "Dibujo y pintura con lápices de colores, pasteles y pintura.",
+      "of": "bd0bbc7c",
+      "at": [
+        "providence-day:catalog.camps[57].desc",
+        "providence-day:catalog.camps[58].desc"
+      ]
+    },
+    {
+      "t": "Hacer manualidades y aprender a venderlas, como un joven emprendedor.",
+      "of": "d0a8811e",
+      "at": [
+        "providence-day:catalog.camps[59].desc"
+      ]
+    },
+    {
+      "t": "Historia de Estados Unidos a través de canciones y bailes de Hamilton.",
+      "of": "628ef2ef",
+      "at": [
+        "providence-day:catalog.camps[60].desc"
+      ]
+    },
+    {
+      "t": "Un día completo con temática de Hogwarts: retos entre casas, varitas y libros de hechizos.",
+      "of": "e0786724",
+      "at": [
+        "providence-day:catalog.camps[61].desc"
+      ]
+    },
+    {
+      "t": "Un medio día con temática de Hogwarts: retos entre casas, varitas y libros de hechizos.",
+      "of": "313c63e3",
+      "at": [
+        "providence-day:catalog.camps[62].desc"
+      ]
+    },
+    {
+      "t": "Juegos y pasatiempos; Las artes; Teatro",
+      "of": "1480ce0a",
+      "at": [
+        "providence-day:catalog.camps[62].categoryLabel",
+        "providence-day:catalog.camps[71].categoryLabel",
+        "providence-day:catalog.camps[162].categoryLabel"
+      ]
+    },
+    {
+      "t": "Diseño y elaboración de joyería.",
+      "of": "d8e81943",
+      "at": [
+        "providence-day:catalog.camps[63].desc"
+      ]
+    },
+    {
+      "t": "Baile K-pop, canto y disfraces basados en la historia de K-Pop Demon Hunters.",
+      "of": "9a298d61",
+      "at": [
+        "providence-day:catalog.camps[64].desc"
+      ]
+    },
+    {
+      "t": "Juegos y pasatiempos; Música; Las artes",
+      "of": "e5f480f0",
+      "at": [
+        "providence-day:catalog.camps[64].categoryLabel",
+        "providence-day:catalog.camps[95].categoryLabel",
+        "providence-day:catalog.camps[96].categoryLabel",
+        "providence-day:catalog.camps[97].categoryLabel",
+        "providence-day:catalog.camps[98].categoryLabel",
+        "providence-day:catalog.camps[139].categoryLabel",
+        "providence-day:catalog.camps[140].categoryLabel",
+        "providence-day:catalog.camps[171].categoryLabel",
+        "providence-day:catalog.camps[178].categoryLabel",
+        "providence-day:catalog.camps[191].categoryLabel"
+      ]
+    },
+    {
+      "t": "Experimentos científicos con ingredientes cotidianos de la despensa.",
+      "of": "030cc104",
+      "at": [
+        "providence-day:catalog.camps[65].desc"
+      ]
+    },
+    {
+      "t": "Enriquecimiento académico; Cocina; Juegos y pasatiempos; Las artes",
+      "of": "5ebc0b34",
+      "at": [
+        "providence-day:catalog.camps[65].categoryLabel"
+      ]
+    },
+    {
+      "t": "Construcción con LEGO, cuentos y arte con LEGO para los campistas más pequeños.",
+      "of": "d382482d",
+      "at": [
+        "providence-day:catalog.camps[66].desc",
+        "providence-day:catalog.camps[67].desc"
+      ]
+    },
+    {
+      "t": "STEM a través de construcciones y manualidades para los campistas más pequeños.",
+      "of": "d5f1492a",
+      "at": [
+        "providence-day:catalog.camps[68].desc"
+      ]
+    },
+    {
+      "t": "Un mini-musical de una semana basado en The Little Mermaid.",
+      "of": "11e20d7b",
+      "at": [
+        "providence-day:catalog.camps[69].desc"
+      ]
+    },
+    {
+      "t": "Dibujo a partir de la observación atenta.",
+      "of": "8c171245",
+      "at": [
+        "providence-day:catalog.camps[70].desc"
+      ]
+    },
+    {
+      "t": "Una semana de juegos y proyectos con temática de superhéroes de Marvel.",
+      "of": "f201932b",
+      "at": [
+        "providence-day:catalog.camps[71].desc"
+      ]
+    },
+    {
+      "t": "Descubrimiento al aire libre: búsqueda de bichos, pintura con barro y manualidades con elementos naturales.",
+      "of": "f43cb312",
+      "at": [
+        "providence-day:catalog.camps[72].desc"
+      ]
+    },
+    {
+      "t": "Juegos y pasatiempos; Servicio; Las artes",
+      "of": "ff0aa800",
+      "at": [
+        "providence-day:catalog.camps[72].categoryLabel",
+        "providence-day:catalog.camps[74].categoryLabel"
+      ]
+    },
+    {
+      "t": "Juegos de Nintendo, preguntas de trivia y juego.",
+      "of": "c2ee3d45",
+      "at": [
+        "providence-day:catalog.camps[73].desc"
+      ]
+    },
+    {
+      "t": "Un viaje imaginario alrededor del mundo: culturas, comidas y saludos.",
+      "of": "775d507c",
+      "at": [
+        "providence-day:catalog.camps[74].desc"
+      ]
+    },
+    {
+      "t": "Historias de piratas y hadas, manualidades y juego de roles.",
+      "of": "ec19ecf1",
+      "at": [
+        "providence-day:catalog.camps[75].desc"
+      ]
+    },
+    {
+      "t": "Juegos de Pokémon, partidas de cartas y concursos de preguntas.",
+      "of": "d163110b",
+      "at": [
+        "providence-day:catalog.camps[76].desc"
+      ]
+    },
+    {
+      "t": "Arte en 3-D: cada día los campistas esculpen un proyecto nuevo con materiales distintos.",
+      "of": "a9a92906",
+      "at": [
+        "providence-day:catalog.camps[77].desc",
+        "providence-day:catalog.camps[78].desc"
+      ]
+    },
+    {
+      "t": "Técnicas de dibujo como el sombreado, el difuminado y el rayado.",
+      "of": "8fd4d8db",
+      "at": [
+        "providence-day:catalog.camps[79].desc",
+        "providence-day:catalog.camps[80].desc"
+      ]
+    },
+    {
+      "t": "Arte con desorden: pinturas, esculturas y collages hechos con experimentos al estilo científico.",
+      "of": "2376e07a",
+      "at": [
+        "providence-day:catalog.camps[81].desc",
+        "providence-day:catalog.camps[82].desc"
+      ]
+    },
+    {
+      "t": "Cuentos de hadas clásicos que cobran vida con juego de roles y manualidades.",
+      "of": "bee08496",
+      "at": [
+        "providence-day:catalog.camps[83].desc"
+      ]
+    },
+    {
+      "t": "Los campistas inventan sus propios superhéroes y superpoderes.",
+      "of": "c59d5deb",
+      "at": [
+        "providence-day:catalog.camps[84].desc"
+      ]
+    },
+    {
+      "t": "Una semana de teatro musical: los campistas aprenden canciones y bailes de espectáculos de Broadway.",
+      "of": "6e9845a2",
+      "at": [
+        "providence-day:catalog.camps[85].desc"
+      ]
+    },
+    {
+      "t": "Historias del océano, manualidades marinas y juego imaginario.",
+      "of": "845ecabf",
+      "at": [
+        "providence-day:catalog.camps[86].desc"
+      ]
+    },
+    {
+      "t": "Un mini-musical de una semana basado en Wicked.",
+      "of": "db9abdd8",
+      "at": [
+        "providence-day:catalog.camps[87].desc"
+      ]
+    },
+    {
+      "t": "Explorar el color a través del arte, la ciencia, el movimiento y los cuentos.",
+      "of": "e8f1832f",
+      "at": [
+        "providence-day:catalog.camps[88].desc",
+        "providence-day:catalog.camps[89].desc"
+      ]
+    },
+    {
+      "t": "Enriquecimiento académico; Juegos y pasatiempos; STEM; Las artes",
+      "of": "c8674b37",
+      "at": [
+        "providence-day:catalog.camps[88].categoryLabel",
+        "providence-day:catalog.camps[89].categoryLabel",
+        "providence-day:catalog.camps[146].categoryLabel"
+      ]
+    },
+    {
+      "t": "Vitrales y fusión de vidrio, y la ciencia del color y la luz.",
+      "of": "a0e04337",
+      "at": [
+        "providence-day:catalog.camps[90].desc"
+      ]
+    },
+    {
+      "t": "Clases prácticas de cocina con habilidades básicas en la cocina.",
+      "of": "ab4980a5",
+      "at": [
+        "providence-day:catalog.camps[91].desc"
+      ]
+    },
+    {
+      "t": "Cocina; Juegos y pasatiempos",
+      "of": "13e9dd29",
+      "at": [
+        "providence-day:catalog.camps[91].categoryLabel",
+        "providence-day:catalog.camps[172].categoryLabel",
+        "providence-day:catalog.camps[173].categoryLabel"
       ]
     },
     {
       "t": "8-12",
       "of": "c6f81c9d",
       "at": [
-        "providence-day:catalog.camps[20].gradeLabel",
+        "providence-day:catalog.camps[91].gradeLabel",
         "cannon:catalog.camps[5].gradeLabel",
         "cannon:catalog.camps[26].gradeLabel",
         "cannon:catalog.camps[40].gradeLabel",
@@ -1141,691 +2304,1034 @@
       ]
     },
     {
-      "t": "El campamento de arquitectura del laboratorio IDEAS, para los grados 6 a 12.",
-      "of": "8a764216",
+      "t": "S9",
+      "of": "10021381",
       "at": [
-        "providence-day:catalog.camps[21].desc"
+        "providence-day:catalog.camps[91].weeks",
+        "providence-day:catalog.camps[93].weeks",
+        "providence-day:catalog.camps[98].weeks",
+        "providence-day:catalog.camps[109].weeks",
+        "providence-day:catalog.camps[112].weeks",
+        "providence-day:catalog.camps[125].weeks",
+        "providence-day:catalog.camps[126].weeks",
+        "providence-day:catalog.camps[127].weeks",
+        "providence-day:catalog.camps[131].weeks",
+        "providence-day:catalog.camps[138].weeks",
+        "providence-day:catalog.camps[150].weeks",
+        "providence-day:catalog.camps[158].weeks",
+        "providence-day:catalog.camps[162].weeks",
+        "providence-day:catalog.camps[168].weeks",
+        "providence-day:catalog.camps[170].weeks",
+        "providence-day:catalog.camps[181].weeks",
+        "providence-day:catalog.camps[186].weeks",
+        "providence-day:catalog.camps[187].weeks"
       ]
     },
     {
-      "t": "6-12",
-      "of": "09b8ea8f",
+      "t": "Arte, juegos y actividades en grupo que fortalecen la confianza.",
+      "of": "45af12d7",
       "at": [
-        "providence-day:catalog.camps[21].gradeLabel",
-        "providence-day:catalog.camps[22].gradeLabel",
-        "providence-day:catalog.camps[25].gradeLabel",
-        "providence-day:catalog.camps[56].gradeLabel",
-        "providence-day:catalog.camps[57].gradeLabel",
-        "providence-day:catalog.camps[63].gradeLabel",
-        "cannon:catalog.camps[57].gradeLabel"
+        "providence-day:catalog.camps[92].desc",
+        "providence-day:catalog.camps[93].desc"
+      ]
+    },
+    {
+      "t": "Juegos y pasatiempos; Las artes; Bienestar",
+      "of": "c1570ae6",
+      "at": [
+        "providence-day:catalog.camps[92].categoryLabel",
+        "providence-day:catalog.camps[93].categoryLabel",
+        "providence-day:catalog.camps[109].categoryLabel"
+      ]
+    },
+    {
+      "t": "Movimiento consciente y actividades de bienestar.",
+      "of": "b4a92212",
+      "at": [
+        "providence-day:catalog.camps[94].desc"
+      ]
+    },
+    {
+      "t": "Juegos y pasatiempos; Bienestar",
+      "of": "3f4d447e",
+      "at": [
+        "providence-day:catalog.camps[94].categoryLabel"
+      ]
+    },
+    {
+      "t": "Componer canciones y grabarlas con tecnología musical.",
+      "of": "281f86da",
+      "at": [
+        "providence-day:catalog.camps[95].desc"
+      ]
+    },
+    {
+      "t": "Una semana de juegos, manualidades y música con temática de Disney.",
+      "of": "06cce1b7",
+      "at": [
+        "providence-day:catalog.camps[96].desc",
+        "providence-day:catalog.camps[97].desc",
+        "providence-day:catalog.camps[98].desc"
+      ]
+    },
+    {
+      "t": "S2: 1–4pm; S7: 9am–12pm",
+      "of": "120af000",
+      "at": [
+        "providence-day:catalog.camps[97].hours"
       ]
     },
     {
       "t": "S2, S7",
       "of": "6b8eb41e",
       "at": [
-        "providence-day:catalog.camps[21].weeks",
-        "providence-day:catalog.camps[67].weeks"
+        "providence-day:catalog.camps[97].weeks",
+        "providence-day:catalog.camps[121].weeks",
+        "providence-day:catalog.camps[188].weeks"
       ]
     },
     {
-      "t": "Diseño asistido por computadora e impresión 3D en el laboratorio IDEAS del colegio.",
-      "of": "00c2ec08",
+      "t": "Entrenamiento guiado en la técnica y la estrategia de Super Smash Bros. Ultimate.",
+      "of": "d6397007",
       "at": [
-        "providence-day:catalog.camps[22].desc"
+        "providence-day:catalog.camps[99].desc",
+        "providence-day:catalog.camps[100].desc"
       ]
     },
     {
-      "t": "Vuelo de drones e ingeniería.",
-      "of": "f5ae070b",
+      "t": "Habilidades de hockey sobre césped con los entrenadores y jugadoras del colegio.",
+      "of": "2ee43a46",
       "at": [
-        "providence-day:catalog.camps[23].desc"
-      ]
-    },
-    {
-      "t": "5–8",
-      "of": "660365d3",
-      "at": [
-        "providence-day:catalog.camps[23].gradeLabel"
-      ]
-    },
-    {
-      "t": "Desarrollo de videojuegos con herramientas de IA.",
-      "of": "a5c49eb4",
-      "at": [
-        "providence-day:catalog.camps[24].desc"
-      ]
-    },
-    {
-      "t": "Construcción y publicación en Roblox Studio.",
-      "of": "5f5f0c7a",
-      "at": [
-        "providence-day:catalog.camps[25].desc"
-      ]
-    },
-    {
-      "t": "Novedad para 2026. Robótica de combate: cuesta $360 en la sesión de cuatro días y $450 en la de cinco.",
-      "of": "fbdc0c1b",
-      "at": [
-        "providence-day:catalog.camps[26].desc"
-      ]
-    },
-    {
-      "t": "5-8",
-      "of": "c1e0f1ed",
-      "at": [
-        "providence-day:catalog.camps[26].gradeLabel",
-        "providence-day:catalog.camps[32].gradeLabel",
-        "providence-day:catalog.camps[34].gradeLabel"
-      ]
-    },
-    {
-      "t": "S5",
-      "of": "0c020d35",
-      "at": [
-        "providence-day:catalog.camps[26].weeks",
-        "providence-day:catalog.camps[41].weeks"
-      ]
-    },
-    {
-      "t": "Novedad para 2026. Un campamento de día completo sobre redes sociales, para los grados 3 a 12.",
-      "of": "f46d8bad",
-      "at": [
-        "providence-day:catalog.camps[27].desc"
-      ]
-    },
-    {
-      "t": "Enriquecimiento académico; STEM",
-      "of": "0ad18ec9",
-      "at": [
-        "providence-day:catalog.camps[27].categoryLabel"
-      ]
-    },
-    {
-      "t": "Novedad para 2026. Construcción temática en Minecraft.",
-      "of": "9037ea3c",
-      "at": [
-        "providence-day:catalog.camps[28].desc"
-      ]
-    },
-    {
-      "t": "3-5",
-      "of": "ce487a18",
-      "at": [
-        "providence-day:catalog.camps[28].gradeLabel",
-        "providence-day:catalog.camps[33].gradeLabel"
-      ]
-    },
-    {
-      "t": "Cohetería y diseño, ofrecido a dos franjas de grados en la misma sesión.",
-      "of": "684c79c8",
-      "at": [
-        "providence-day:catalog.camps[29].desc"
-      ]
-    },
-    {
-      "t": "2–3",
-      "of": "d94d6313",
-      "at": [
-        "providence-day:catalog.camps[29].gradeLabel"
-      ]
-    },
-    {
-      "t": "Novedad para 2026. Ingeniería con LEGO sobre temática espacial.",
-      "of": "2fb55d4d",
-      "at": [
-        "providence-day:catalog.camps[30].desc"
-      ]
-    },
-    {
-      "t": "1-3",
-      "of": "e23fcf30",
-      "at": [
-        "providence-day:catalog.camps[30].gradeLabel",
-        "providence-day:catalog.camps[55].gradeLabel"
-      ]
-    },
-    {
-      "t": "El veterano campamento de día completo de matemáticas, robótica y programación del colegio.",
-      "of": "1fa3d8e3",
-      "at": [
-        "providence-day:catalog.camps[31].desc"
-      ]
-    },
-    {
-      "t": "1-6",
-      "of": "e73fd70f",
-      "at": [
-        "providence-day:catalog.camps[31].gradeLabel"
-      ]
-    },
-    {
-      "t": "Novedad para 2026. La edición de medio día de CAMMP para middle school.",
-      "of": "0f1cb580",
-      "at": [
-        "providence-day:catalog.camps[32].desc"
-      ]
-    },
-    {
-      "t": "Campamento de ingeniería con LEGO de día completo.",
-      "of": "523d3d42",
-      "at": [
-        "providence-day:catalog.camps[33].desc"
-      ]
-    },
-    {
-      "t": "Campamento de ciencias marinas de día completo.",
-      "of": "8bcd2784",
-      "at": [
-        "providence-day:catalog.camps[34].desc"
-      ]
-    },
-    {
-      "t": "Desarrollo web de medio día.",
-      "of": "4cb4dd92",
-      "at": [
-        "providence-day:catalog.camps[35].desc"
-      ]
-    },
-    {
-      "t": "5-9",
-      "of": "c0e0f05a",
-      "at": [
-        "providence-day:catalog.camps[35].gradeLabel",
-        "cannon:catalog.camps[44].gradeLabel"
-      ]
-    },
-    {
-      "t": "Novedad para 2026. Técnica de laboratorio para alumnos de middle school.",
-      "of": "a3faa0ad",
-      "at": [
-        "providence-day:catalog.camps[36].desc"
-      ]
-    },
-    {
-      "t": "S9",
-      "of": "10021381",
-      "at": [
-        "providence-day:catalog.camps[36].weeks",
-        "providence-day:catalog.camps[40].weeks",
-        "providence-day:catalog.camps[50].weeks",
-        "providence-day:catalog.camps[60].weeks"
-      ]
-    },
-    {
-      "t": "Ciencias de la Tierra, ofrecido como campamento de mañana y de tarde en la misma sesión.",
-      "of": "e3471037",
-      "at": [
-        "providence-day:catalog.camps[37].desc"
+        "providence-day:catalog.camps[101].desc"
       ]
     },
     {
       "t": "4-8",
       "of": "2423fcf6",
       "at": [
-        "providence-day:catalog.camps[37].gradeLabel",
-        "providence-day:catalog.camps[46].gradeLabel",
-        "providence-day:catalog.camps[61].gradeLabel"
+        "providence-day:catalog.camps[101].gradeLabel",
+        "providence-day:catalog.camps[104].gradeLabel",
+        "providence-day:catalog.camps[122].gradeLabel",
+        "providence-day:catalog.camps[123].gradeLabel",
+        "providence-day:catalog.camps[130].gradeLabel",
+        "providence-day:catalog.camps[159].gradeLabel",
+        "providence-day:catalog.camps[179].gradeLabel"
       ]
     },
     {
-      "t": "9am–12pm & 1–4pm",
-      "of": "52d46eaa",
+      "t": "Actividades que desarrollan la fuerza de la mano y la coordinación para empezar a escribir.",
+      "of": "4a9820e0",
       "at": [
-        "providence-day:catalog.camps[37].hours",
-        "providence-day:catalog.camps[50].hours"
+        "providence-day:catalog.camps[102].desc"
       ]
     },
     {
-      "t": "Campamento de baloncesto masculino de día completo.",
-      "of": "90b19138",
+      "t": "Enriquecimiento académico; Juegos y pasatiempos",
+      "of": "8cb2a13d",
       "at": [
-        "providence-day:catalog.camps[38].desc"
+        "providence-day:catalog.camps[102].categoryLabel",
+        "providence-day:catalog.camps[110].categoryLabel"
       ]
     },
     {
-      "t": "3-8",
-      "of": "cb48755f",
+      "t": "S3: 9am–12pm; S6: 1–4pm",
+      "of": "acdfd86e",
       "at": [
-        "providence-day:catalog.camps[38].gradeLabel",
-        "providence-day:catalog.camps[54].gradeLabel"
+        "providence-day:catalog.camps[102].hours"
       ]
     },
     {
-      "t": "Baloncesto femenino, con horario ampliado desde las 8am.",
-      "of": "79f0e3ec",
+      "t": "Una introducción al flag football mixto.",
+      "of": "d6a32911",
       "at": [
-        "providence-day:catalog.camps[39].desc"
+        "providence-day:catalog.camps[103].desc"
       ]
     },
     {
-      "t": "4-9",
-      "of": "2523fe89",
+      "t": "Juegos y pasatiempos; Deportes",
+      "of": "ed8d79aa",
       "at": [
-        "providence-day:catalog.camps[39].gradeLabel",
-        "cannon:catalog.camps[31].gradeLabel"
+        "providence-day:catalog.camps[103].categoryLabel",
+        "providence-day:catalog.camps[138].categoryLabel",
+        "providence-day:catalog.camps[158].categoryLabel"
       ]
     },
     {
-      "t": "8am–12pm",
-      "of": "2a8300f2",
+      "t": "1-4",
+      "of": "e93fda35",
       "at": [
-        "providence-day:catalog.camps[39].hours"
+        "providence-day:catalog.camps[103].gradeLabel",
+        "providence-day:catalog.camps[109].gradeLabel"
       ]
     },
     {
-      "t": "Novedad para 2026. Lacrosse masculino de día completo.",
-      "of": "8abe2411",
+      "t": "Escritura de relatos muy breves, desde la ficción relámpago hasta los drabbles de 100 palabras.",
+      "of": "f0daf256",
       "at": [
-        "providence-day:catalog.camps[40].desc"
+        "providence-day:catalog.camps[104].desc"
       ]
     },
     {
-      "t": "1-8",
-      "of": "ed3fe081",
+      "t": "Tenis para jugadores con algo de experiencia, hasta nivel de torneo.",
+      "of": "9ed36b70",
       "at": [
-        "providence-day:catalog.camps[40].gradeLabel",
-        "providence-day:catalog.camps[41].gradeLabel",
-        "providence-day:catalog.camps[42].gradeLabel",
-        "providence-day:catalog.camps[43].gradeLabel"
+        "providence-day:catalog.camps[105].desc"
       ]
     },
     {
-      "t": "El campamento de lacrosse de la semana de cuatro días.",
-      "of": "617c5b6f",
+      "t": "Fundamentos de voleibol: defensa, bloqueo, ataque y colocación.",
+      "of": "ee3580bb",
       "at": [
-        "providence-day:catalog.camps[41].desc"
+        "providence-day:catalog.camps[106].desc"
       ]
     },
     {
-      "t": "Béisbol masculino de medio día.",
-      "of": "230bc2b0",
+      "t": "Habilidades de fútbol americano enseñadas por el cuerpo técnico y los jugadores del colegio.",
+      "of": "0e423012",
       "at": [
-        "providence-day:catalog.camps[42].desc"
-      ]
-    },
-    {
-      "t": "S2, S4",
-      "of": "6a8eb28b",
-      "at": [
-        "providence-day:catalog.camps[42].weeks"
-      ]
-    },
-    {
-      "t": "Campamento de lucha de medio día.",
-      "of": "b5933a39",
-      "at": [
-        "providence-day:catalog.camps[43].desc"
-      ]
-    },
-    {
-      "t": "La franja de grados más amplia de todos los campamentos deportivos aquí: de TK a 9.",
-      "of": "fddb6401",
-      "at": [
-        "providence-day:catalog.camps[44].desc"
-      ]
-    },
-    {
-      "t": "TK-9",
-      "of": "b8b589e2",
-      "at": [
-        "providence-day:catalog.camps[44].gradeLabel"
-      ]
-    },
-    {
-      "t": "S1, S4, S6",
-      "of": "b2c0ec0b",
-      "at": [
-        "providence-day:catalog.camps[44].weeks"
-      ]
-    },
-    {
-      "t": "Tenis de medio día.",
-      "of": "1f0aced4",
-      "at": [
-        "providence-day:catalog.camps[45].desc"
-      ]
-    },
-    {
-      "t": "K-6",
-      "of": "03683429",
-      "at": [
-        "providence-day:catalog.camps[45].gradeLabel",
-        "providence-day:catalog.camps[69].gradeLabel"
-      ]
-    },
-    {
-      "t": "S1, S2",
-      "of": "b34828b8",
-      "at": [
-        "providence-day:catalog.camps[45].weeks"
-      ]
-    },
-    {
-      "t": "Hockey sobre césped de medio día.",
-      "of": "d9282412",
-      "at": [
-        "providence-day:catalog.camps[46].desc"
-      ]
-    },
-    {
-      "t": "Fútbol americano de medio día.",
-      "of": "b064a2b2",
-      "at": [
-        "providence-day:catalog.camps[47].desc"
+        "providence-day:catalog.camps[107].desc"
       ]
     },
     {
       "t": "S2, S8",
       "of": "668eac3f",
       "at": [
-        "providence-day:catalog.camps[47].weeks"
+        "providence-day:catalog.camps[107].weeks"
       ]
     },
     {
-      "t": "Porrismo, ofrecido en tres sesiones consecutivas.",
-      "of": "b32a10bd",
+      "t": "Un campamento de juegos competitivos que enseña deportividad y trabajo en equipo.",
+      "of": "1023aaa7",
       "at": [
-        "providence-day:catalog.camps[48].desc"
+        "providence-day:catalog.camps[108].desc"
       ]
     },
     {
-      "t": "K-5",
-      "of": "00682f70",
+      "t": "S2, S4, S9",
+      "of": "e0be0627",
       "at": [
-        "providence-day:catalog.camps[48].gradeLabel",
-        "providence-day:catalog.camps[64].gradeLabel"
+        "providence-day:catalog.camps[108].weeks"
       ]
     },
     {
-      "t": "S7, S8, S9",
-      "of": "e87b637c",
+      "t": "Proyectos de manualidades y belleza hechos por uno mismo.",
+      "of": "2853949d",
       "at": [
-        "providence-day:catalog.camps[48].weeks",
-        "providence-day:catalog.camps[58].weeks"
+        "providence-day:catalog.camps[109].desc"
       ]
     },
     {
-      "t": "Voleibol femenino en semana de cuatro días.",
-      "of": "190054d0",
+      "t": "Construcción de torres, puentes y barcos inspirados en la arquitectura del mundo.",
+      "of": "eeb2781b",
       "at": [
-        "providence-day:catalog.camps[49].desc"
+        "providence-day:catalog.camps[110].desc"
+      ]
+    },
+    {
+      "t": "Elaboración de velas personalizadas a partir de materias primas.",
+      "of": "7afcf90b",
+      "at": [
+        "providence-day:catalog.camps[111].desc",
+        "providence-day:catalog.camps[112].desc"
       ]
     },
     {
       "t": "6-9",
       "of": "8367f40f",
       "at": [
-        "providence-day:catalog.camps[49].gradeLabel",
+        "providence-day:catalog.camps[111].gradeLabel",
+        "providence-day:catalog.camps[112].gradeLabel",
         "cannon:catalog.camps[45].gradeLabel"
       ]
     },
     {
-      "t": "Kárate, ofrecido como campamento de mañana y de tarde en la misma sesión.",
-      "of": "1610e799",
+      "t": "Habilidades de baloncesto masculino con un entrenador de baloncesto de Providence Day.",
+      "of": "2779bdbe",
       "at": [
-        "providence-day:catalog.camps[50].desc"
+        "providence-day:catalog.camps[113].desc"
       ]
     },
     {
-      "t": "Un campamento de escritura de día completo dentro de la alianza con CreativeKids.",
-      "of": "dccd9ac4",
+      "t": "Habilidades de baloncesto con un entrenador de baloncesto varsity de Providence Day.",
+      "of": "6529c9e5",
       "at": [
-        "providence-day:catalog.camps[51].desc"
+        "providence-day:catalog.camps[114].desc",
+        "providence-day:catalog.camps[115].desc"
+      ]
+    },
+    {
+      "t": "Preparación de helado casero, sorbete y otros postres helados.",
+      "of": "a54c660a",
+      "at": [
+        "providence-day:catalog.camps[116].desc"
+      ]
+    },
+    {
+      "t": "Cocina",
+      "of": "450b1697",
+      "at": [
+        "providence-day:catalog.camps[116].categoryLabel",
+        "carmel-christian:catalog.categoryFilters[4].label",
+        "carmel-christian:catalog.camps[4].categoryLabel",
+        "carmel-christian:catalog.camps[18].categoryLabel"
+      ]
+    },
+    {
+      "t": "Una introducción al diseño de edificios.",
+      "of": "8bff7cc6",
+      "at": [
+        "providence-day:catalog.camps[117].desc"
+      ]
+    },
+    {
+      "t": "La construcción en dos semanas de un pequeño robot de combate, desde el cuerpo impreso en 3D hasta los motores.",
+      "of": "d94c754d",
+      "at": [
+        "providence-day:catalog.camps[118].desc"
+      ]
+    },
+    {
+      "t": "tanda de 2 semanas",
+      "of": "a8f1fca9",
+      "at": [
+        "providence-day:catalog.camps[118].dayLabel"
+      ]
+    },
+    {
+      "t": "S4–S5, 21 de junio–2 de julio",
+      "of": "e4790a81",
+      "at": [
+        "providence-day:catalog.camps[118].weeks"
+      ]
+    },
+    {
+      "t": "Diseño de objetos en la computadora (CAD) e impresión en 3D.",
+      "of": "4fbdfb24",
+      "at": [
+        "providence-day:catalog.camps[119].desc"
+      ]
+    },
+    {
+      "t": "Carreras de drones y grabación de video con drones.",
+      "of": "bc551d7b",
+      "at": [
+        "providence-day:catalog.camps[120].desc"
+      ]
+    },
+    {
+      "t": "Creación de juegos en Roblox Studio.",
+      "of": "74060449",
+      "at": [
+        "providence-day:catalog.camps[121].desc"
+      ]
+    },
+    {
+      "t": "Técnicas de joyería como el trabajo con alambre, para alumnos mayores de primaria y adolescentes.",
+      "of": "46110953",
+      "at": [
+        "providence-day:catalog.camps[122].desc",
+        "providence-day:catalog.camps[123].desc"
+      ]
+    },
+    {
+      "t": "Habilidades de porrismo y confianza.",
+      "of": "74ba13cd",
+      "at": [
+        "providence-day:catalog.camps[124].desc"
+      ]
+    },
+    {
+      "t": "S7, S8, S9",
+      "of": "e87b637c",
+      "at": [
+        "providence-day:catalog.camps[124].weeks",
+        "providence-day:catalog.camps[193].weeks"
+      ]
+    },
+    {
+      "t": "Un repaso de matemáticas antes de sexto grado: decimales, fracciones y números enteros.",
+      "of": "0e32a689",
+      "at": [
+        "providence-day:catalog.camps[125].desc"
       ]
     },
     {
       "t": "Enriquecimiento académico",
       "of": "a14e3a93",
       "at": [
-        "providence-day:catalog.camps[51].categoryLabel",
-        "providence-day:catalog.camps[58].categoryLabel",
-        "providence-day:catalog.camps[59].categoryLabel",
-        "providence-day:catalog.camps[60].categoryLabel",
-        "providence-day:catalog.camps[61].categoryLabel"
+        "providence-day:catalog.camps[125].categoryLabel",
+        "providence-day:catalog.camps[126].categoryLabel",
+        "providence-day:catalog.camps[127].categoryLabel",
+        "providence-day:catalog.camps[193].categoryLabel"
       ]
     },
     {
-      "t": "Taller de joyería de medio día.",
-      "of": "5ac3d62d",
+      "t": "6",
+      "of": "330ca589",
       "at": [
-        "providence-day:catalog.camps[52].desc"
+        "providence-day:catalog.camps[125].gradeLabel",
+        "trinity-episcopal:catalog.gradeFilters[7].label",
+        "charlotte-prep:catalog.gradeFilters[9].label"
       ]
     },
     {
-      "t": "2–6",
-      "of": "dc4d67cc",
+      "t": "Un repaso de las matemáticas de sexto grado para preparar séptimo.",
+      "of": "9deebf8f",
       "at": [
-        "providence-day:catalog.camps[52].gradeLabel",
-        "providence-day:catalog.camps[53].gradeLabel"
+        "providence-day:catalog.camps[126].desc"
       ]
     },
     {
-      "t": "Escultura de medio día.",
-      "of": "97150ffe",
+      "t": "7",
+      "of": "320ca3f6",
       "at": [
-        "providence-day:catalog.camps[53].desc"
+        "providence-day:catalog.camps[126].gradeLabel",
+        "trinity-episcopal:catalog.gradeFilters[8].label",
+        "charlotte-prep:catalog.gradeFilters[10].label"
       ]
     },
     {
-      "t": "Un campamento de joyería aparte, con un precio de $340 en semana de cinco días y $270 en la de cuatro.",
-      "of": "c22cea1f",
+      "t": "Un adelanto o repaso de preálgebra.",
+      "of": "cf835c4f",
       "at": [
-        "providence-day:catalog.camps[54].desc"
+        "providence-day:catalog.camps[127].desc"
       ]
     },
     {
-      "t": "Costura para la franja menor; una edición 4–7 aparte se imparte en paralelo.",
-      "of": "e7f12cb0",
+      "t": "7-9",
+      "of": "8dfbe968",
       "at": [
-        "providence-day:catalog.camps[55].desc"
+        "providence-day:catalog.camps[127].gradeLabel",
+        "providence-day:catalog.camps[190].gradeLabel"
       ]
     },
     {
-      "t": "S1, S2, S9",
-      "of": "cea23974",
+      "t": "Ajedrez para principiantes: cómo se mueven las piezas, y luego táctica y estrategia básicas.",
+      "of": "c31e20ba",
       "at": [
-        "providence-day:catalog.camps[55].weeks"
+        "providence-day:catalog.camps[128].desc",
+        "providence-day:catalog.camps[129].desc"
       ]
     },
     {
-      "t": "Cine de medio día, abierto hasta el grado 12.",
-      "of": "6693da47",
+      "t": "K-10",
+      "of": "7c0c4b64",
       "at": [
-        "providence-day:catalog.camps[56].desc"
+        "providence-day:catalog.camps[128].gradeLabel",
+        "providence-day:catalog.camps[129].gradeLabel"
       ]
     },
     {
-      "t": "Fotografía de medio día, entre película y digital.",
-      "of": "3a30baa9",
+      "t": "S1, S3, S6",
+      "of": "f349f416",
       "at": [
-        "providence-day:catalog.camps[57].desc"
+        "providence-day:catalog.camps[128].weeks",
+        "providence-day:catalog.camps[174].weeks"
       ]
     },
     {
-      "t": "Solo para alumnos que pasan a último año; ofrecido en tres sesiones consecutivas.",
-      "of": "24cc4b62",
+      "t": "S5, S7, S8, S9",
+      "of": "1e58c2a0",
       "at": [
-        "providence-day:catalog.camps[58].desc"
+        "providence-day:catalog.camps[129].weeks"
+      ]
+    },
+    {
+      "t": "Aprender a escribir a máquina con eficacia.",
+      "of": "594c607e",
+      "at": [
+        "providence-day:catalog.camps[130].desc"
+      ]
+    },
+    {
+      "t": "Experimentos científicos prácticos e ingeniería.",
+      "of": "67cafe15",
+      "at": [
+        "providence-day:catalog.camps[131].desc"
+      ]
+    },
+    {
+      "t": "Un campamento de aprendizaje temprano y STEM para los campistas más pequeños.",
+      "of": "675a79d5",
+      "at": [
+        "providence-day:catalog.camps[132].desc"
+      ]
+    },
+    {
+      "t": "Retos de diseño y construcción con LEGO que desarrollan habilidades STEM.",
+      "of": "69315567",
+      "at": [
+        "providence-day:catalog.camps[133].desc"
+      ]
+    },
+    {
+      "t": "S7, S8",
+      "of": "2beadf00",
+      "at": [
+        "providence-day:catalog.camps[133].weeks"
+      ]
+    },
+    {
+      "t": "Construcciones de LEGO de hábitats de animales del North Carolina Zoo.",
+      "of": "9788f7df",
+      "at": [
+        "providence-day:catalog.camps[134].desc"
+      ]
+    },
+    {
+      "t": "Construcciones de LEGO basadas en misiones reales de la NASA.",
+      "of": "825519f1",
+      "at": [
+        "providence-day:catalog.camps[135].desc"
+      ]
+    },
+    {
+      "t": "Maquetas de LEGO de edificios y estructuras famosos de todo el mundo.",
+      "of": "296c8b4e",
+      "at": [
+        "providence-day:catalog.camps[136].desc"
+      ]
+    },
+    {
+      "t": "Planificar, grabar y compartir un pódcast.",
+      "of": "cf75b7d5",
+      "at": [
+        "providence-day:catalog.camps[137].desc"
+      ]
+    },
+    {
+      "t": "5-9",
+      "of": "c0e0f05a",
+      "at": [
+        "providence-day:catalog.camps[137].gradeLabel",
+        "cannon:catalog.camps[44].gradeLabel"
+      ]
+    },
+    {
+      "t": "Una introducción al ballet.",
+      "of": "3fb33129",
+      "at": [
+        "providence-day:catalog.camps[138].desc"
+      ]
+    },
+    {
+      "t": "Canto, baile y manualidades con temática de princesas.",
+      "of": "11fc79e1",
+      "at": [
+        "providence-day:catalog.camps[139].desc",
+        "providence-day:catalog.camps[140].desc"
+      ]
+    },
+    {
+      "t": "K-3",
+      "of": "066838e2",
+      "at": [
+        "providence-day:catalog.camps[140].gradeLabel"
+      ]
+    },
+    {
+      "t": "Kárate que fortalece la confianza, el respeto y los buenos modales.",
+      "of": "92a83165",
+      "at": [
+        "providence-day:catalog.camps[141].desc",
+        "providence-day:catalog.camps[142].desc"
+      ]
+    },
+    {
+      "t": "K-6",
+      "of": "03683429",
+      "at": [
+        "providence-day:catalog.camps[141].gradeLabel",
+        "providence-day:catalog.camps[142].gradeLabel",
+        "providence-day:catalog.camps[160].gradeLabel"
+      ]
+    },
+    {
+      "t": "Tocar xilófonos, campanas y tambores mientras se canta.",
+      "of": "ec79ff26",
+      "at": [
+        "providence-day:catalog.camps[143].desc"
+      ]
+    },
+    {
+      "t": "Música",
+      "of": "584a1d74",
+      "at": [
+        "providence-day:catalog.camps[143].categoryLabel",
+        "charlotte-latin:catalog.camps[55].categoryLabel"
+      ]
+    },
+    {
+      "t": "Juegos de retos rápidos de un minuto en una competencia amistosa.",
+      "of": "de0cdae3",
+      "at": [
+        "providence-day:catalog.camps[144].desc",
+        "providence-day:catalog.camps[145].desc"
+      ]
+    },
+    {
+      "t": "S2, S7, S9",
+      "of": "b057942e",
+      "at": [
+        "providence-day:catalog.camps[145].weeks"
+      ]
+    },
+    {
+      "t": "Acertijos de sala de escape: descifrar códigos y abrir candados en equipo.",
+      "of": "78d1555e",
+      "at": [
+        "providence-day:catalog.camps[146].desc"
+      ]
+    },
+    {
+      "t": "Habilidades financieras enseñadas con juegos y competencia amistosa.",
+      "of": "112248ab",
+      "at": [
+        "providence-day:catalog.camps[147].desc"
+      ]
+    },
+    {
+      "t": "4-9",
+      "of": "2523fe89",
+      "at": [
+        "providence-day:catalog.camps[147].gradeLabel",
+        "cannon:catalog.camps[31].gradeLabel"
+      ]
+    },
+    {
+      "t": "Una semana de cine, desde escribir el guion hasta la película terminada.",
+      "of": "8efaee91",
+      "at": [
+        "providence-day:catalog.camps[148].desc",
+        "providence-day:catalog.camps[149].desc"
+      ]
+    },
+    {
+      "t": "5-12",
+      "of": "fa06d2d0",
+      "at": [
+        "providence-day:catalog.camps[148].gradeLabel",
+        "providence-day:catalog.camps[149].gradeLabel",
+        "providence-day:catalog.camps[156].gradeLabel",
+        "providence-day:catalog.camps[157].gradeLabel"
+      ]
+    },
+    {
+      "t": "Música y actividades sobre los sentimientos, basadas en la película Inside Out.",
+      "of": "3094ba3d",
+      "at": [
+        "providence-day:catalog.camps[150].desc"
+      ]
+    },
+    {
+      "t": "Juegos y pasatiempos; Música",
+      "of": "04684fc4",
+      "at": [
+        "providence-day:catalog.camps[150].categoryLabel",
+        "providence-day:catalog.camps[151].categoryLabel",
+        "providence-day:catalog.camps[180].categoryLabel"
+      ]
+    },
+    {
+      "t": "Hacer música con ukeleles, tambores de mano y otros instrumentos.",
+      "of": "fb650b7c",
+      "at": [
+        "providence-day:catalog.camps[151].desc"
+      ]
+    },
+    {
+      "t": "Una semana de ciencias del océano, del plancton a los tiburones.",
+      "of": "9d13b8b7",
+      "at": [
+        "providence-day:catalog.camps[152].desc"
+      ]
+    },
+    {
+      "t": "Habilidades de liderazgo para capitanes de equipo y líderes estudiantiles.",
+      "of": "8246b189",
+      "at": [
+        "providence-day:catalog.camps[153].desc"
+      ]
+    },
+    {
+      "t": "Enriquecimiento académico; Deportes",
+      "of": "f5aa4303",
+      "at": [
+        "providence-day:catalog.camps[153].categoryLabel"
+      ]
+    },
+    {
+      "t": "Fundamentos de baloncesto femenino para las jugadoras más pequeñas.",
+      "of": "2ccd76e5",
+      "at": [
+        "providence-day:catalog.camps[154].desc"
+      ]
+    },
+    {
+      "t": "TK-3",
+      "of": "beb59354",
+      "at": [
+        "providence-day:catalog.camps[154].gradeLabel"
+      ]
+    },
+    {
+      "t": "Fundamentos de baloncesto femenino con el entrenador del equipo varsity femenino del colegio.",
+      "of": "54f0636d",
+      "at": [
+        "providence-day:catalog.camps[155].desc"
+      ]
+    },
+    {
+      "t": "3-9",
+      "of": "ca4873cc",
+      "at": [
+        "providence-day:catalog.camps[155].gradeLabel"
+      ]
+    },
+    {
+      "t": "Fotografía analógica y digital, incluido el trabajo en el cuarto oscuro.",
+      "of": "3014d6aa",
+      "at": [
+        "providence-day:catalog.camps[156].desc",
+        "providence-day:catalog.camps[157].desc"
+      ]
+    },
+    {
+      "t": "Lacrosse en pista (box lacrosse) y lacrosse de campo.",
+      "of": "4244eca5",
+      "at": [
+        "providence-day:catalog.camps[158].desc"
+      ]
+    },
+    {
+      "t": "K-8",
+      "of": "0d6843e7",
+      "at": [
+        "providence-day:catalog.camps[158].gradeLabel",
+        "providence-day:catalog.camps[161].gradeLabel"
+      ]
+    },
+    {
+      "t": "Lacrosse para niñas de nivel intermedio a avanzado: manejo del stick, juego de pies y lectura del juego.",
+      "of": "c8f9d09f",
+      "at": [
+        "providence-day:catalog.camps[159].desc"
+      ]
+    },
+    {
+      "t": "Lacrosse femenino para principiantes.",
+      "of": "53159ad9",
+      "at": [
+        "providence-day:catalog.camps[160].desc"
+      ]
+    },
+    {
+      "t": "Lacrosse masculino para principiantes.",
+      "of": "cd42df4d",
+      "at": [
+        "providence-day:catalog.camps[161].desc"
+      ]
+    },
+    {
+      "t": "Manualidades con temática de sirenas, como collares, tiaras y varitas.",
+      "of": "042e7b8d",
+      "at": [
+        "providence-day:catalog.camps[162].desc"
+      ]
+    },
+    {
+      "t": "K-2",
+      "of": "07683a75",
+      "at": [
+        "providence-day:catalog.camps[162].gradeLabel"
+      ]
+    },
+    {
+      "t": "Convertir una idea propia del campista en un proyecto terminado.",
+      "of": "55050cb4",
+      "at": [
+        "providence-day:catalog.camps[163].desc"
+      ]
+    },
+    {
+      "t": "Ciencia de cohetes e historia del programa espacial de Estados Unidos.",
+      "of": "b371f967",
+      "at": [
+        "providence-day:catalog.camps[164].desc",
+        "providence-day:catalog.camps[165].desc"
+      ]
+    },
+    {
+      "t": "Proyectos de servicio comunitario en Charlotte.",
+      "of": "72b494fa",
+      "at": [
+        "providence-day:catalog.camps[166].desc"
+      ]
+    },
+    {
+      "t": "Servicio",
+      "of": "b643c704",
+      "at": [
+        "providence-day:catalog.camps[166].categoryLabel"
+      ]
+    },
+    {
+      "t": "S4: 1–4pm; S8/S9: 9am–12pm",
+      "of": "06899764",
+      "at": [
+        "providence-day:catalog.camps[166].hours"
+      ]
+    },
+    {
+      "t": "S4, S8, S9",
+      "of": "aec41f25",
+      "at": [
+        "providence-day:catalog.camps[166].weeks"
+      ]
+    },
+    {
+      "t": "Costura inicial con color, textura y tela.",
+      "of": "83b549b9",
+      "at": [
+        "providence-day:catalog.camps[167].desc",
+        "providence-day:catalog.camps[168].desc"
+      ]
+    },
+    {
+      "t": "Proyectos de costura para campistas mayores, trabajando con color, textura y tela.",
+      "of": "c222e11f",
+      "at": [
+        "providence-day:catalog.camps[169].desc",
+        "providence-day:catalog.camps[170].desc"
+      ]
+    },
+    {
+      "t": "4-7",
+      "of": "2f240e47",
+      "at": [
+        "providence-day:catalog.camps[169].gradeLabel",
+        "providence-day:catalog.camps[170].gradeLabel",
+        "cannon:catalog.camps[75].gradeLabel"
+      ]
+    },
+    {
+      "t": "Canto con micrófono, presencia escénica y coreografía.",
+      "of": "a19d4898",
+      "at": [
+        "providence-day:catalog.camps[171].desc"
+      ]
+    },
+    {
+      "t": "3-6",
+      "of": "d1487ed1",
+      "at": [
+        "providence-day:catalog.camps[171].gradeLabel"
+      ]
+    },
+    {
+      "t": "Un campamento de repostería: medir, mezclar y trabajar la masa.",
+      "of": "ba41920b",
+      "at": [
+        "providence-day:catalog.camps[172].desc",
+        "providence-day:catalog.camps[173].desc"
+      ]
+    },
+    {
+      "t": "Habilidades de fútbol para jugadores de todos los niveles, niños y niñas.",
+      "of": "68d6a820",
+      "at": [
+        "providence-day:catalog.camps[174].desc",
+        "providence-day:catalog.camps[175].desc"
+      ]
+    },
+    {
+      "t": "K-9",
+      "of": "0c684254",
+      "at": [
+        "providence-day:catalog.camps[174].gradeLabel",
+        "providence-day:catalog.camps[175].gradeLabel"
+      ]
+    },
+    {
+      "t": "S4, S8",
+      "of": "47ad5a1d",
+      "at": [
+        "providence-day:catalog.camps[175].weeks"
+      ]
+    },
+    {
+      "t": "Un campamento de cuerdas para violinistas, violistas, violonchelistas y contrabajistas de middle school.",
+      "of": "204e1681",
+      "at": [
+        "providence-day:catalog.camps[176].desc"
+      ]
+    },
+    {
+      "t": "Música; Las artes",
+      "of": "5334f480",
+      "at": [
+        "providence-day:catalog.camps[176].categoryLabel"
+      ]
+    },
+    {
+      "t": "Juegos, comida y actividades de países hispanohablantes.",
+      "of": "d8e1e4f1",
+      "at": [
+        "providence-day:catalog.camps[177].desc"
+      ]
+    },
+    {
+      "t": "Enriquecimiento académico; Cocina; Juegos y pasatiempos",
+      "of": "b151ab90",
+      "at": [
+        "providence-day:catalog.camps[177].categoryLabel"
+      ]
+    },
+    {
+      "t": "2-4",
+      "of": "ba16a5d4",
+      "at": [
+        "providence-day:catalog.camps[177].gradeLabel"
+      ]
+    },
+    {
+      "t": "Un campamento de canto y baile de día completo para cantantes de primaria.",
+      "of": "24e43c1b",
+      "at": [
+        "providence-day:catalog.camps[178].desc"
+      ]
+    },
+    {
+      "t": "Cómo los arqueólogos desentierran y estudian artefactos.",
+      "of": "245d3e35",
+      "at": [
+        "providence-day:catalog.camps[179].desc"
+      ]
+    },
+    {
+      "t": "Acordes y melodías de guitarra, en clases individuales.",
+      "of": "7ff832f5",
+      "at": [
+        "providence-day:catalog.camps[180].desc"
+      ]
+    },
+    {
+      "t": "Organización y técnicas de estudio para alumnos de middle school.",
+      "of": "7543ebaa",
+      "at": [
+        "providence-day:catalog.camps[181].desc"
+      ]
+    },
+    {
+      "t": "Cuentos, arte, música y juego en la biblioteca de Lower School.",
+      "of": "e76cf977",
+      "at": [
+        "providence-day:catalog.camps[182].desc",
+        "providence-day:catalog.camps[183].desc"
+      ]
+    },
+    {
+      "t": "S4: 1–4pm; S5: 9am–12pm",
+      "of": "fbb75674",
+      "at": [
+        "providence-day:catalog.camps[183].hours"
+      ]
+    },
+    {
+      "t": "Proyectos prácticos con herramientas de inteligencia artificial.",
+      "of": "ae260347",
+      "at": [
+        "providence-day:catalog.camps[184].desc"
+      ]
+    },
+    {
+      "t": "3-12",
+      "of": "5e220762",
+      "at": [
+        "providence-day:catalog.camps[184].gradeLabel",
+        "providence-day:catalog.camps[185].gradeLabel",
+        "providence-day:catalog.camps[186].gradeLabel",
+        "providence-day:catalog.camps[187].gradeLabel",
+        "providence-day:catalog.camps[189].gradeLabel"
+      ]
+    },
+    {
+      "t": "Videojuegos en equipo que desarrollan el trabajo en equipo y el liderazgo.",
+      "of": "404fd694",
+      "at": [
+        "providence-day:catalog.camps[185].desc",
+        "providence-day:catalog.camps[186].desc",
+        "providence-day:catalog.camps[187].desc"
+      ]
+    },
+    {
+      "t": "Estrategia y juego con cartas coleccionables de Pokémon y Star Wars.",
+      "of": "27666648",
+      "at": [
+        "providence-day:catalog.camps[188].desc"
+      ]
+    },
+    {
+      "t": "2-12",
+      "of": "619fb38b",
+      "at": [
+        "providence-day:catalog.camps[188].gradeLabel"
+      ]
+    },
+    {
+      "t": "Práctica de mecanografía con juegos, además de procesadores de texto y hojas de cálculo.",
+      "of": "c82a09cc",
+      "at": [
+        "providence-day:catalog.camps[189].desc"
+      ]
+    },
+    {
+      "t": "Crear medios digitales y aprender a juzgar lo que ves en internet.",
+      "of": "de8efbfe",
+      "at": [
+        "providence-day:catalog.camps[190].desc"
+      ]
+    },
+    {
+      "t": "Fundamentos de ukelele, con manualidades y juegos.",
+      "of": "0673d7da",
+      "at": [
+        "providence-day:catalog.camps[191].desc"
+      ]
+    },
+    {
+      "t": "Un campamento de confianza y bienestar para niñas.",
+      "of": "2a3dfb2d",
+      "at": [
+        "providence-day:catalog.camps[192].desc"
+      ]
+    },
+    {
+      "t": "S2, S8, S9",
+      "of": "e8c129c3",
+      "at": [
+        "providence-day:catalog.camps[192].weeks"
+      ]
+    },
+    {
+      "t": "Un taller de una semana para alumnos que pasan a último año y escriben su ensayo universitario.",
+      "of": "87c19966",
+      "at": [
+        "providence-day:catalog.camps[193].desc"
       ]
     },
     {
       "t": "12",
       "of": "1deb2d6a",
       "at": [
-        "providence-day:catalog.camps[58].gradeLabel"
+        "providence-day:catalog.camps[193].gradeLabel"
       ]
     },
     {
-      "t": "Novedad para 2026. Alfabetización en IA para los grados 7 a 12.",
-      "of": "0819a3fd",
-      "at": [
-        "providence-day:catalog.camps[59].desc"
-      ]
-    },
-    {
-      "t": "7-12",
-      "of": "cd7cb7c6",
-      "at": [
-        "providence-day:catalog.camps[59].gradeLabel",
-        "cannon:catalog.camps[37].gradeLabel"
-      ]
-    },
-    {
-      "t": "Uno de los tres campamentos de matemáticas JumpStart, todos en la sesión final.",
-      "of": "fd845f79",
-      "at": [
-        "providence-day:catalog.camps[60].desc"
-      ]
-    },
-    {
-      "t": "Campamento de mecanografía de medio día.",
-      "of": "7e04f537",
-      "at": [
-        "providence-day:catalog.camps[61].desc"
-      ]
-    },
-    {
-      "t": "Novedad para 2026. Un campamento de liderazgo de día completo para middle school.",
-      "of": "c118fcfd",
-      "at": [
-        "providence-day:catalog.camps[62].desc"
-      ]
-    },
-    {
-      "t": "Liderazgo",
-      "of": "c26e03ae",
-      "at": [
-        "providence-day:catalog.camps[62].categoryLabel",
-        "providence-day:catalog.camps[63].categoryLabel"
-      ]
-    },
-    {
-      "t": "Novedad para 2026. Liderazgo solo para niñas, grados 6 a 12.",
-      "of": "f786af9b",
-      "at": [
-        "providence-day:catalog.camps[63].desc"
-      ]
-    },
-    {
-      "t": "Ofrecido en siete de las nueve sesiones: $255 en las semanas de cuatro días y $315 en las demás.",
-      "of": "06a72d8a",
-      "at": [
-        "providence-day:catalog.camps[64].desc"
-      ]
-    },
-    {
-      "t": "Juegos y pasatiempos",
-      "of": "591ed876",
-      "at": [
-        "providence-day:catalog.camps[64].categoryLabel",
-        "providence-day:catalog.camps[66].categoryLabel",
-        "providence-day:catalog.camps[67].categoryLabel"
-      ]
-    },
-    {
-      "t": "4 o 5 días",
-      "of": "4031e882",
-      "at": [
-        "providence-day:catalog.camps[64].dayLabel"
-      ]
-    },
-    {
-      "t": "S3, S4, S5, S6, S7, S8, S9",
-      "of": "71bb785c",
-      "at": [
-        "providence-day:catalog.camps[64].weeks"
-      ]
-    },
-    {
-      "t": "Minecraft de medio día, grados 2 a 9.",
-      "of": "3d7a882a",
-      "at": [
-        "providence-day:catalog.camps[65].desc"
-      ]
-    },
-    {
-      "t": "Juegos y pasatiempos; STEM",
-      "of": "5b59d148",
-      "at": [
-        "providence-day:catalog.camps[65].categoryLabel"
-      ]
-    },
-    {
-      "t": "2-9",
-      "of": "af169483",
-      "at": [
-        "providence-day:catalog.camps[65].gradeLabel"
-      ]
-    },
-    {
-      "t": "S1, S6, S8",
-      "of": "383d987b",
-      "at": [
-        "providence-day:catalog.camps[65].weeks"
-      ]
-    },
-    {
-      "t": "Uno de los cuatro campamentos de pasatiempos de corte culinario del colegio en el nivel de $375.",
-      "of": "12f2fc5c",
-      "at": [
-        "providence-day:catalog.camps[66].desc"
-      ]
-    },
-    {
-      "t": "Campamento de repostería, ofrecido en dos sesiones.",
-      "of": "33297535",
-      "at": [
-        "providence-day:catalog.camps[67].desc"
-      ]
-    },
-    {
-      "t": "Novedad para 2026. Un campamento de servicio y destrezas para los grados 6 a 8.",
-      "of": "5c747552",
-      "at": [
-        "providence-day:catalog.camps[68].desc"
-      ]
-    },
-    {
-      "t": "Juegos y pasatiempos; Servicio",
-      "of": "cc5954f4",
-      "at": [
-        "providence-day:catalog.camps[68].categoryLabel"
-      ]
-    },
-    {
-      "t": "Un campamento de bienestar solo para niñas, ofrecido en tres sesiones.",
-      "of": "e51978fb",
-      "at": [
-        "providence-day:catalog.camps[69].desc"
-      ]
-    },
-    {
-      "t": "Bienestar",
-      "of": "72e2afee",
-      "at": [
-        "providence-day:catalog.camps[69].categoryLabel"
-      ]
-    },
-    {
-      "t": "S2, S4, S8",
-      "of": "dfbe0494",
-      "at": [
-        "providence-day:catalog.camps[69].weeks"
-      ]
-    },
-    {
-      "t": "El folleto del colegio y su sitio web indican **días de la semana distintos** para las dos veladas de Family Night Creatives (12 y 18 de junio). Ambas son fuentes oficiales y se contradicen entre sí, así que confirma el día con la oficina de verano antes de planificar en torno a uno de ellos.",
-      "of": "97e30786",
+      "t": "Las páginas de sesiones 2027 en vivo no coinciden con el folleto 2027 en unas dos docenas de filas: en qué sesión figura un campamento (9 campamentos) y sus grados de ingreso (17 campamentos). Para cada sesión, grado y precio se usa el folleto; el registro de investigación detalla cada discrepancia en TO VERIFY. El 2027 Camp Planner marca la Sesión 5 como una semana de “SHORT DAY”, pero la tabla del folleto no, así que se usa el folleto. Cuatro descripciones de campamentos se han redactado a partir del nombre del campamento, porque la página del colegio no tiene ninguna o repite el texto de otro campamento.",
+      "of": "02d10e5f",
       "at": [
         "providence-day:catalog.flags[0].text"
-      ]
-    },
-    {
-      "t": "Las páginas por campamento ya devuelven error 404: la temporada 2026 ha terminado y el colegio indica que el folleto 2027 llegará en diciembre. Las categorías de campamento que figuran aquí proceden de capturas archivadas en enero de 2026 de las propias páginas del colegio; **18 de las 170 filas** no estaban en esas capturas y se han categorizado únicamente a partir del nombre del campamento.",
-      "of": "9fd61b1a",
-      "at": [
-        "providence-day:catalog.flags[1].text"
       ]
     },
     {
@@ -1862,8 +3368,8 @@
       ]
     },
     {
-      "t": "Solo las sesiones 3 y 5: las semanas sin campamento el 19 de junio o el 3 de julio.",
-      "of": "7dfb45e9",
+      "t": "Solo las sesiones 1, 3 y 6: las semanas sin campamento el 31 de mayo, el 18 de junio o el 5 de julio. 49 de las 194 filas publicadas.",
+      "of": "4ba8d4e8",
       "at": [
         "providence-day:costPlanner.tiers[0].detail"
       ]
@@ -1883,92 +3389,92 @@
       ]
     },
     {
-      "t": "La tarifa más común del catálogo: 80 de las 170 filas publicadas.",
-      "of": "68a2d413",
+      "t": "La tarifa más común del catálogo: 86 de las 194 filas publicadas.",
+      "of": "0a7f1ee3",
       "at": [
         "providence-day:costPlanner.tiers[1].detail"
+      ]
+    },
+    {
+      "t": "Día completo, semana de cuatro días",
+      "of": "2103a0b7",
+      "at": [
+        "providence-day:costPlanner.tiers[2].label"
+      ]
+    },
+    {
+      "t": "Campamento de día completo · semana de cuatro días",
+      "of": "41462b40",
+      "at": [
+        "providence-day:costPlanner.tiers[2].panelLabel"
+      ]
+    },
+    {
+      "t": "Solo las sesiones 1, 3 y 6. 14 de las 194 filas publicadas.",
+      "of": "3f063020",
+      "at": [
+        "providence-day:costPlanner.tiers[2].detail"
       ]
     },
     {
       "t": "Medio día en el laboratorio IDEAS",
       "of": "1d4abc96",
       "at": [
-        "providence-day:costPlanner.tiers[2].label"
+        "providence-day:costPlanner.tiers[3].label"
       ]
     },
     {
       "t": "Campamento del laboratorio IDEAS · medio día",
       "of": "74cb3a06",
       "at": [
-        "providence-day:costPlanner.tiers[2].panelLabel"
+        "providence-day:costPlanner.tiers[3].panelLabel"
       ]
     },
     {
       "t": "Los campamentos del laboratorio de diseño e ingeniería del colegio.",
       "of": "4fd59751",
       "at": [
-        "providence-day:costPlanner.tiers[2].detail"
+        "providence-day:costPlanner.tiers[3].detail"
       ]
     },
     {
       "t": "Día completo, semana de cinco días",
       "of": "c1365aff",
       "at": [
-        "providence-day:costPlanner.tiers[3].label"
+        "providence-day:costPlanner.tiers[4].label"
       ]
     },
     {
       "t": "Campamento de día completo · 9am–4pm",
       "of": "82414c50",
       "at": [
-        "providence-day:costPlanner.tiers[3].panelLabel"
-      ]
-    },
-    {
-      "t": "Incluye el almuerzo de Flik Dining sin cargo adicional.",
-      "of": "ee65e4df",
-      "at": [
-        "providence-day:costPlanner.tiers[3].detail"
-      ]
-    },
-    {
-      "t": "Jornada ampliada Charger Chill",
-      "of": "22e17216",
-      "at": [
-        "providence-day:costPlanner.tiers[4].label"
-      ]
-    },
-    {
-      "t": "Charger Chill Day Camp · 8am–5pm",
-      "of": "b44e72e6",
-      "at": [
         "providence-day:costPlanner.tiers[4].panelLabel"
       ]
     },
     {
-      "t": "El campamento de día tradicional con su horario publicado más largo.",
-      "of": "1d41e126",
+      "t": "Incluye el almuerzo de Flik Dining sin cargo adicional. 17 de las 194 filas publicadas.",
+      "of": "fa1f5553",
       "at": [
         "providence-day:costPlanner.tiers[4].detail"
       ]
     },
     {
-      "t": "Día completo de especialidad prémium",
-      "of": "87dca385",
+      "t": "Día completo de especialidad",
+      "of": "4596ec76",
       "at": [
         "providence-day:costPlanner.tiers[5].label"
       ]
     },
     {
-      "t": "Campamento de especialidad prémium · 9am–4pm",
-      "of": "90956d37",
+      "t": "Athena's Path · 9am–4pm",
+      "of": "dc20251f",
       "at": [
         "providence-day:costPlanner.tiers[5].panelLabel"
       ]
     },
     {
-      "t": "Athena's Path y Girls Slumber Party Camp.",
-      "of": "d1726832",
+      "t": "Athena's Path (G), el único campamento con esta tarifa.",
+      "of": "fb05334c",
       "at": [
         "providence-day:costPlanner.tiers[5].detail"
       ]
@@ -2003,31 +3509,32 @@
       ]
     },
     {
-      "t": "**Complete Care cuesta $220/semana**: la tarifa combinada del colegio para el cuidado matutino y vespertino juntos, $20 menos que activar por separado las dos opciones de arriba. El cuidado sin reserva cuesta $18/hora y la recogida tardía después de las 6pm, $1/minuto.",
-      "of": "a3905406",
+      "t": "**Complete Care cuesta $225/semana**: la tarifa combinada del colegio para el cuidado matutino y vespertino juntos, $25 menos que activar por separado las dos opciones de arriba. El cuidado sin reserva cuesta $18/hora y la recogida tardía después de las 6pm, $1/minuto.",
+      "of": "994fa380",
       "at": [
         "providence-day:costPlanner.fees[1].label"
       ]
     },
     {
-      "t": "**El almuerzo de Flik Dining está incluido en la matrícula** de los campistas que pasan aquí todo el día: un campamento de día completo o dos de medio día en la misma sesión. Las meriendas están incluidas en todos los campamentos. Solo quien hace un único campamento de medio día paga la línea de almuerzo de $75/semana.",
-      "of": "7b000321",
+      "t": "**El almuerzo de Flik Dining está incluido en la matrícula** de los campistas que pasan aquí todo el día: un campamento de día completo o dos de medio día en la misma sesión. Las meriendas están incluidas en todos los campamentos. Solo quien hace un único campamento de medio día paga la línea de almuerzo de $80/semana.",
+      "of": "175b4f69",
       "at": [
         "providence-day:costPlanner.fees[2].label"
       ]
     },
     {
-      "t": "La inscripción sin cita el primer día de campamento conlleva una **cuota administrativa de $50**, y los reembolsos —disponibles hasta 14 días antes del inicio de un campamento— llevan esos mismos $50. Un crédito de matrícula lo evita.",
-      "of": "752998fb",
+      "t": "La inscripción tardía el primer día de campamento conlleva una **cuota administrativa de $50**, y los reembolsos —disponibles hasta 14 días antes del inicio de un campamento— también conllevan una cuota de $50. Un crédito de matrícula lo evita.",
+      "of": "1b684da4",
       "at": [
         "providence-day:costPlanner.fees[3].label"
       ]
     },
     {
-      "t": "La inscripción abre el 20 de enero.",
-      "of": "a3f65e3f",
+      "t": "La inscripción abre el 19 de enero.",
+      "of": "7d0944ef",
       "at": [
-        "providence-day:costPlanner.aside.title"
+        "providence-day:costPlanner.aside.title",
+        "providence-day:scheduleBuilder.aside.title"
       ]
     },
     {
@@ -2038,10 +3545,59 @@
       ]
     },
     {
-      "t": "Providence Day **no publica ningún descuento por hermanos ni por varias semanas**. Para una familia que compra varias semanas, esa es una diferencia real frente a un programa que sí lo hace, y vale la pena preguntarlo directamente.",
-      "of": "19f29669",
+      "t": "Providence Day **no publica ningún descuento por hermanos ni por varias semanas**. Una familia que compre varias semanas debería preguntarlo directamente a la oficina de verano.",
+      "of": "53053052",
       "at": [
         "providence-day:costPlanner.flags[0].text"
+      ]
+    },
+    {
+      "t": "Elige campamentos reales semana a semana. Esta tarjeta arma el calendario, suma la matrícula y el cuidado, y señala cualquier choque.",
+      "of": "c4d2a1fa",
+      "at": [
+        "providence-day:scheduleBuilder.headline"
+      ]
+    },
+    {
+      "t": "Nueve sesiones se desarrollan del 1 de junio al 30 de julio de 2027; tres son semanas de cuatro días. Indica primero el grado de ingreso de tu campista y la lista mostrará solo los campamentos a los que puede apuntarse.",
+      "of": "d921abea",
+      "at": [
+        "providence-day:scheduleBuilder.subhead"
+      ]
+    },
+    {
+      "t": "La inscripción en línea cierra a las 9am del viernes anterior a cada sesión. El pago completo se hace al inscribirse, así que no hay opción de depósito.",
+      "of": "8fb8de31",
+      "at": [
+        "providence-day:scheduleBuilder.aside.text"
+      ]
+    },
+    {
+      "t": "**Los precios de los campamentos** son el precio publicado de cada campamento para la sesión que elegiste. Un campamento de varias semanas (las dos producciones de CreativeKids e IDEAS: Battle Bots!) se cobra una sola vez, en su primera semana.",
+      "of": "7ce70878",
+      "at": [
+        "providence-day:scheduleBuilder.fees[0].label"
+      ]
+    },
+    {
+      "t": "**El cuidado** cuesta $125 por semana cada uno, el matutino y el vespertino, o $225 por ambos (Complete Care). El colegio no publica una tarifa de cuidado para las semanas de cuatro días, así que en las semanas cortas se aplica la tarifa semanal completa.",
+      "of": "b6272600",
+      "at": [
+        "providence-day:scheduleBuilder.fees[1].label"
+      ]
+    },
+    {
+      "t": "**El almuerzo** está incluido con un campamento de día completo o con dos de medio día en la misma sesión. Solo quien hace un único campamento de medio día paga los $80.",
+      "of": "451e8976",
+      "at": [
+        "providence-day:scheduleBuilder.fees[2].label"
+      ]
+    },
+    {
+      "t": "No se publica ningún descuento por hermanos ni por varias semanas, así que no se aplica ninguno.",
+      "of": "fc874815",
+      "at": [
+        "providence-day:scheduleBuilder.flags[0].text"
       ]
     },
     {
@@ -3858,6 +5414,14 @@
       "of": "de85fc2e",
       "at": [
         "charlotte-christian:catalog.camps[2].desc"
+      ]
+    },
+    {
+      "t": "Especialidad prémium",
+      "of": "381f9d32",
+      "at": [
+        "charlotte-christian:catalog.camps[2].categoryLabel",
+        "charlotte-christian:costPlanner.tiers[4].label"
       ]
     },
     {
@@ -7766,15 +9330,6 @@
       ]
     },
     {
-      "t": "9-12",
-      "of": "2ae7db04",
-      "at": [
-        "cannon:catalog.camps[6].gradeLabel",
-        "cannon:catalog.camps[7].gradeLabel",
-        "cannon:catalog.camps[42].gradeLabel"
-      ]
-    },
-    {
       "t": "Robótica de día completo.",
       "of": "3dd5c432",
       "at": [
@@ -8338,6 +9893,13 @@
       ]
     },
     {
+      "t": "7-12",
+      "of": "cd7cb7c6",
+      "at": [
+        "cannon:catalog.camps[37].gradeLabel"
+      ]
+    },
+    {
       "t": "El nivel de esports para mayores, hasta los 17 años.",
       "of": "7344dfdf",
       "at": [
@@ -8684,13 +10246,6 @@
       "of": "679dc74f",
       "at": [
         "cannon:catalog.camps[75].desc"
-      ]
-    },
-    {
-      "t": "4-7",
-      "of": "2f240e47",
-      "at": [
-        "cannon:catalog.camps[75].gradeLabel"
       ]
     },
     {
@@ -9499,15 +11054,6 @@
         "carmel-christian:catalog.camps[17].categoryLabel",
         "carmel-christian:catalog.camps[20].categoryLabel",
         "carmel-christian:catalog.camps[33].categoryLabel"
-      ]
-    },
-    {
-      "t": "Cocina",
-      "of": "450b1697",
-      "at": [
-        "carmel-christian:catalog.categoryFilters[4].label",
-        "carmel-christian:catalog.camps[4].categoryLabel",
-        "carmel-christian:catalog.camps[18].categoryLabel"
       ]
     },
     {
@@ -11554,22 +13100,6 @@
       "at": [
         "trinity-episcopal:catalog.gradeFilters[6].label",
         "charlotte-prep:catalog.gradeFilters[8].label"
-      ]
-    },
-    {
-      "t": "6",
-      "of": "330ca589",
-      "at": [
-        "trinity-episcopal:catalog.gradeFilters[7].label",
-        "charlotte-prep:catalog.gradeFilters[9].label"
-      ]
-    },
-    {
-      "t": "7",
-      "of": "320ca3f6",
-      "at": [
-        "trinity-episcopal:catalog.gradeFilters[8].label",
-        "charlotte-prep:catalog.gradeFilters[10].label"
       ]
     },
     {

@@ -144,7 +144,12 @@ for (const lang of LANGS) {
   check(lang, items.length === 2 && items.every((t) => t.includes(tag)), `the banner lists 2 conflicts, each tagged "${tag}" (got ${items.length})`)
   check(lang, await page.locator(fk('print')).isDisabled(), 'print is disabled while conflicts remain')
   const reasonBad = (await page.locator(`${CARD} #su-sb-print-why`).innerText()).trim()
-  check(lang, digitsOf(reasonBad) === 2, `the print reason names the 2 conflicts ("${reasonBad}")`)
+  /* The plural form for 2 comes from the locale's own catalog. Arabic's dual (`_two`)
+     absorbs the numeral ("التعارضَين"), so where that form carries no {{count}} the
+     reason must equal the form itself rather than contain a 2. */
+  const twoForm = B(c, `printWhyConflicts_${new Intl.PluralRules(lang).select(2)}`) ?? B(c, 'printWhyConflicts_other')
+  const twoOk = twoForm.includes('{{count}}') ? digitsOf(reasonBad) === 2 : reasonBad === twoForm.trim()
+  check(lang, twoOk, `the print reason names the 2 conflicts ("${reasonBad}")`)
   await page.screenshot({ path: join(SHOTS, `${lang}-conflicts.png`), fullPage: false })
 
   /* a goto lands on that session's tab, though the control used stays mounted */
