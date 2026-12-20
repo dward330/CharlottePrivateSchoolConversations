@@ -1,0 +1,685 @@
+{
+  "_note": "Plan buildershape step 1: Providence Day builder totals under the pre-change engine (main at 61393d1a), live 2027 data. care.lunch \"on\" = the one lunch option chosen. Asserted byte-identical by scripts/summer_schedule.test.mjs.",
+  "plans": {
+    "01 full day, no care": {
+      "plan": {
+        "grade": null,
+        "picks": {
+          "2": [
+            {
+              "id": 29,
+              "start": 9
+            }
+          ]
+        },
+        "care": {}
+      },
+      "totals": {
+        "tuition": 550,
+        "care": 0,
+        "lunch": 0,
+        "registration": 50,
+        "total": 600,
+        "days": 5,
+        "nWeeks": 1,
+        "nCamps": 1,
+        "conflicts": 0,
+        "notes": 0,
+        "perDay": 120,
+        "weeks": [
+          {
+            "session": 2,
+            "tuition": 550,
+            "careCost": 0,
+            "lunchCost": 0,
+            "total": 550,
+            "lunchIncluded": true,
+            "conflicts": [],
+            "notes": []
+          }
+        ]
+      }
+    },
+    "02 full day, lunch on (included)": {
+      "plan": {
+        "grade": null,
+        "picks": {
+          "2": [
+            {
+              "id": 29,
+              "start": 9
+            }
+          ]
+        },
+        "care": {
+          "2": {
+            "lunch": "on"
+          }
+        }
+      },
+      "totals": {
+        "tuition": 550,
+        "care": 0,
+        "lunch": 0,
+        "registration": 50,
+        "total": 600,
+        "days": 5,
+        "nWeeks": 1,
+        "nCamps": 1,
+        "conflicts": 0,
+        "notes": 1,
+        "perDay": 120,
+        "weeks": [
+          {
+            "session": 2,
+            "tuition": 550,
+            "careCost": 0,
+            "lunchCost": 0,
+            "total": 550,
+            "lunchIncluded": true,
+            "conflicts": [],
+            "notes": [
+              "lunchAlreadyIncluded"
+            ]
+          }
+        ]
+      }
+    },
+    "03 AM + PM, no lunch (twoHalfDays)": {
+      "plan": {
+        "grade": null,
+        "picks": {
+          "2": [
+            {
+              "id": 10,
+              "start": 9
+            },
+            {
+              "id": 13,
+              "start": 13
+            }
+          ]
+        },
+        "care": {}
+      },
+      "totals": {
+        "tuition": 650,
+        "care": 0,
+        "lunch": 0,
+        "registration": 50,
+        "total": 700,
+        "days": 5,
+        "nWeeks": 1,
+        "nCamps": 2,
+        "conflicts": 0,
+        "notes": 1,
+        "perDay": 140,
+        "weeks": [
+          {
+            "session": 2,
+            "tuition": 650,
+            "careCost": 0,
+            "lunchCost": 0,
+            "total": 650,
+            "lunchIncluded": true,
+            "conflicts": [],
+            "notes": [
+              "twoHalfDays"
+            ]
+          }
+        ]
+      }
+    },
+    "04 AM + PM, lunch on (included)": {
+      "plan": {
+        "grade": null,
+        "picks": {
+          "2": [
+            {
+              "id": 10,
+              "start": 9
+            },
+            {
+              "id": 13,
+              "start": 13
+            }
+          ]
+        },
+        "care": {
+          "2": {
+            "lunch": "on"
+          }
+        }
+      },
+      "totals": {
+        "tuition": 650,
+        "care": 0,
+        "lunch": 0,
+        "registration": 50,
+        "total": 700,
+        "days": 5,
+        "nWeeks": 1,
+        "nCamps": 2,
+        "conflicts": 0,
+        "notes": 1,
+        "perDay": 140,
+        "weeks": [
+          {
+            "session": 2,
+            "tuition": 650,
+            "careCost": 0,
+            "lunchCost": 0,
+            "total": 650,
+            "lunchIncluded": true,
+            "conflicts": [],
+            "notes": [
+              "lunchAlreadyIncluded"
+            ]
+          }
+        ]
+      }
+    },
+    "05 single AM, lunch on (charged)": {
+      "plan": {
+        "grade": null,
+        "picks": {
+          "3": [
+            {
+              "id": 2,
+              "start": 9
+            }
+          ]
+        },
+        "care": {
+          "3": {
+            "lunch": "on"
+          }
+        }
+      },
+      "totals": {
+        "tuition": 265,
+        "care": 0,
+        "lunch": 80,
+        "registration": 50,
+        "total": 395,
+        "days": 4,
+        "nWeeks": 1,
+        "nCamps": 1,
+        "conflicts": 0,
+        "notes": 2,
+        "perDay": 98.75,
+        "weeks": [
+          {
+            "session": 3,
+            "tuition": 265,
+            "careCost": 0,
+            "lunchCost": 80,
+            "total": 345,
+            "lunchIncluded": false,
+            "conflicts": [],
+            "notes": [
+              "shortWeek",
+              "boysOnly"
+            ]
+          }
+        ]
+      }
+    },
+    "06 single PM, before care (gap) + lunch": {
+      "plan": {
+        "grade": null,
+        "picks": {
+          "5": [
+            {
+              "id": 11,
+              "start": 13
+            }
+          ]
+        },
+        "care": {
+          "5": {
+            "before": true,
+            "lunch": "on"
+          }
+        }
+      },
+      "totals": {
+        "tuition": 325,
+        "care": 125,
+        "lunch": 80,
+        "registration": 50,
+        "total": 580,
+        "days": 5,
+        "nWeeks": 1,
+        "nCamps": 1,
+        "conflicts": 1,
+        "notes": 0,
+        "perDay": 116,
+        "weeks": [
+          {
+            "session": 5,
+            "tuition": 325,
+            "careCost": 125,
+            "lunchCost": 80,
+            "total": 530,
+            "lunchIncluded": false,
+            "conflicts": [
+              "beforeGap"
+            ],
+            "notes": []
+          }
+        ]
+      }
+    },
+    "07 single AM, after care (gap)": {
+      "plan": {
+        "grade": null,
+        "picks": {
+          "6": [
+            {
+              "id": 5,
+              "start": 9
+            }
+          ]
+        },
+        "care": {
+          "6": {
+            "after": true
+          }
+        }
+      },
+      "totals": {
+        "tuition": 265,
+        "care": 125,
+        "lunch": 0,
+        "registration": 50,
+        "total": 440,
+        "days": 4,
+        "nWeeks": 1,
+        "nCamps": 1,
+        "conflicts": 1,
+        "notes": 1,
+        "perDay": 110,
+        "weeks": [
+          {
+            "session": 6,
+            "tuition": 265,
+            "careCost": 125,
+            "lunchCost": 0,
+            "total": 390,
+            "lunchIncluded": false,
+            "conflicts": [
+              "afterGap"
+            ],
+            "notes": [
+              "shortWeek"
+            ]
+          }
+        ]
+      }
+    },
+    "08 full day, complete care": {
+      "plan": {
+        "grade": null,
+        "picks": {
+          "4": [
+            {
+              "id": 6,
+              "start": 9
+            }
+          ]
+        },
+        "care": {
+          "4": {
+            "before": true,
+            "after": true
+          }
+        }
+      },
+      "totals": {
+        "tuition": 595,
+        "care": 225,
+        "lunch": 0,
+        "registration": 50,
+        "total": 870,
+        "days": 5,
+        "nWeeks": 1,
+        "nCamps": 1,
+        "conflicts": 0,
+        "notes": 2,
+        "perDay": 174,
+        "weeks": [
+          {
+            "session": 4,
+            "tuition": 595,
+            "careCost": 225,
+            "lunchCost": 0,
+            "total": 820,
+            "lunchIncluded": true,
+            "conflicts": [],
+            "notes": [
+              "completeCare",
+              "girlsOnly"
+            ]
+          }
+        ]
+      }
+    },
+    "09 two AM camps overlap": {
+      "plan": {
+        "grade": null,
+        "picks": {
+          "3": [
+            {
+              "id": 2,
+              "start": 9
+            },
+            {
+              "id": 4,
+              "start": 9
+            }
+          ]
+        },
+        "care": {
+          "3": {
+            "lunch": "on",
+            "before": true
+          }
+        }
+      },
+      "totals": {
+        "tuition": 530,
+        "care": 125,
+        "lunch": 80,
+        "registration": 50,
+        "total": 785,
+        "days": 4,
+        "nWeeks": 1,
+        "nCamps": 2,
+        "conflicts": 1,
+        "notes": 2,
+        "perDay": 196.25,
+        "weeks": [
+          {
+            "session": 3,
+            "tuition": 530,
+            "careCost": 125,
+            "lunchCost": 80,
+            "total": 735,
+            "lunchIncluded": false,
+            "conflicts": [
+              "overlap"
+            ],
+            "notes": [
+              "shortWeek",
+              "boysOnly"
+            ]
+          }
+        ]
+      }
+    },
+    "10 multi-week run + care in a later week": {
+      "plan": {
+        "grade": null,
+        "picks": {
+          "5": [
+            {
+              "id": 52,
+              "start": 9
+            }
+          ]
+        },
+        "care": {
+          "5": {
+            "before": true
+          },
+          "6": {
+            "after": true,
+            "lunch": "on"
+          }
+        }
+      },
+      "totals": {
+        "tuition": 1310,
+        "care": 250,
+        "lunch": 0,
+        "registration": 50,
+        "total": 1610,
+        "days": 14,
+        "nWeeks": 3,
+        "nCamps": 1,
+        "conflicts": 0,
+        "notes": 5,
+        "perDay": 115,
+        "weeks": [
+          {
+            "session": 5,
+            "tuition": 1310,
+            "careCost": 125,
+            "lunchCost": 0,
+            "total": 1435,
+            "lunchIncluded": true,
+            "conflicts": [],
+            "notes": [
+              "audition"
+            ]
+          },
+          {
+            "session": 6,
+            "tuition": 0,
+            "careCost": 125,
+            "lunchCost": 0,
+            "total": 125,
+            "lunchIncluded": true,
+            "conflicts": [],
+            "notes": [
+              "lunchAlreadyIncluded",
+              "shortWeek",
+              "continues"
+            ]
+          },
+          {
+            "session": 7,
+            "tuition": 0,
+            "careCost": 0,
+            "lunchCost": 0,
+            "total": 0,
+            "lunchIncluded": true,
+            "conflicts": [],
+            "notes": [
+              "continues"
+            ]
+          }
+        ]
+      }
+    },
+    "11 grade clash (rising 8th in a young camp)": {
+      "plan": {
+        "grade": 8,
+        "picks": {
+          "8": [
+            {
+              "id": 49,
+              "start": 13
+            }
+          ]
+        },
+        "care": {
+          "8": {
+            "lunch": "on"
+          }
+        }
+      },
+      "totals": {
+        "tuition": 325,
+        "care": 0,
+        "lunch": 80,
+        "registration": 50,
+        "total": 455,
+        "days": 5,
+        "nWeeks": 1,
+        "nCamps": 1,
+        "conflicts": 1,
+        "notes": 0,
+        "perDay": 91,
+        "weeks": [
+          {
+            "session": 8,
+            "tuition": 325,
+            "careCost": 0,
+            "lunchCost": 80,
+            "total": 405,
+            "lunchIncluded": false,
+            "conflicts": [
+              "grade"
+            ],
+            "notes": []
+          }
+        ]
+      }
+    },
+    "12 a summer: five weeks, every care mix": {
+      "plan": {
+        "grade": 3,
+        "picks": {
+          "1": [
+            {
+              "id": 7,
+              "start": 9
+            }
+          ],
+          "2": [
+            {
+              "id": 10,
+              "start": 9
+            },
+            {
+              "id": 13,
+              "start": 13
+            }
+          ],
+          "4": [
+            {
+              "id": 6,
+              "start": 9
+            }
+          ],
+          "7": [
+            {
+              "id": 24,
+              "start": 9
+            }
+          ],
+          "9": [
+            {
+              "id": 9,
+              "start": 9
+            }
+          ]
+        },
+        "care": {
+          "1": {
+            "lunch": "on",
+            "after": true
+          },
+          "2": {
+            "before": true,
+            "after": true,
+            "lunch": "on"
+          },
+          "4": {
+            "before": true
+          },
+          "7": {
+            "after": true,
+            "lunch": "on"
+          },
+          "9": {
+            "lunch": "on"
+          }
+        }
+      },
+      "totals": {
+        "tuition": 2395,
+        "care": 600,
+        "lunch": 160,
+        "registration": 50,
+        "total": 3205,
+        "days": 24,
+        "nWeeks": 5,
+        "nCamps": 6,
+        "conflicts": 4,
+        "notes": 5,
+        "perDay": 133.54166666666666,
+        "weeks": [
+          {
+            "session": 1,
+            "tuition": 265,
+            "careCost": 125,
+            "lunchCost": 80,
+            "total": 470,
+            "lunchIncluded": false,
+            "conflicts": [
+              "grade",
+              "afterGap"
+            ],
+            "notes": [
+              "shortWeek"
+            ]
+          },
+          {
+            "session": 2,
+            "tuition": 650,
+            "careCost": 225,
+            "lunchCost": 0,
+            "total": 875,
+            "lunchIncluded": true,
+            "conflicts": [],
+            "notes": [
+              "completeCare",
+              "lunchAlreadyIncluded"
+            ]
+          },
+          {
+            "session": 4,
+            "tuition": 595,
+            "careCost": 125,
+            "lunchCost": 0,
+            "total": 720,
+            "lunchIncluded": true,
+            "conflicts": [
+              "grade"
+            ],
+            "notes": [
+              "girlsOnly"
+            ]
+          },
+          {
+            "session": 7,
+            "tuition": 560,
+            "careCost": 125,
+            "lunchCost": 0,
+            "total": 685,
+            "lunchIncluded": true,
+            "conflicts": [],
+            "notes": [
+              "lunchAlreadyIncluded"
+            ]
+          },
+          {
+            "session": 9,
+            "tuition": 325,
+            "careCost": 0,
+            "lunchCost": 80,
+            "total": 405,
+            "lunchIncluded": false,
+            "conflicts": [
+              "grade"
+            ],
+            "notes": []
+          }
+        ]
+      }
+    }
+  }
+}
