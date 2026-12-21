@@ -239,6 +239,7 @@ export const SKIP_KEYS = new Map([
   ['included', "render code — 'fullDayOrHalves' / 'never' / 'bridgeCare' / 'onCampus', the Summer Schedule Builder's lunch rule (plans buildershape, charlottechristianschedulebuilder, charlottelatinschedulebuilder)"],
   // An After Care tier's `end` and a row's `priceAtVendor` are a number and a boolean, which the
   // extractor never takes; only this string id needs a skip (plan charlottelatinschedulebuilder).
+  ['careBundleName', "proper noun — the school's own name for its combined care rate ('Super Care'), matched against its registration site; kept like a camp brand (plan charlottelatinschedulebuilder)"],
   ['completeCareWith', "render code — the After Care tier id ('after2') a Summer Schedule Builder combined care rate covers (plan charlottelatinschedulebuilder)"],
   ['registrationPer', "render code — 'family' / 'camper' / 'unstated', picks the print sheet's registration wording (plans buildershape, cannonschedulebuilder)"],
   ['afterDate', "ISO date ('2027-05-18') — the day a Summer Schedule Builder registration fee rises, formatted per locale at render (plan charlottechristianschedulebuilder)"],
