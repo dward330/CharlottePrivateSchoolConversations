@@ -5,7 +5,7 @@ status: implemented
 phases: 2
 created: 2026-12-21
 branch: feat/ccd-summer-refresh
-prs: []
+prs: [620]
 ---
 
 # Charlotte Country Day: summer 2026 → 2027 (`/summer-refresh`)
