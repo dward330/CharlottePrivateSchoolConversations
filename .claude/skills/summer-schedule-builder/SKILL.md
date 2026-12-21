@@ -336,10 +336,21 @@ Its Phase 2 scope, which carries what Providence Day's Phase 2 learned:
   summer-programs` (and `metric-values`), **never** re-extract; translate only the blank units
   by `of` stamp; rebuild with `i18n_build_overlay.mjs`. A large "dropped" count is the old
   season's rows, expected after a refresh.
+- **Splice every topic that restates the season**, not only these two. After School's summer
+  box (`afterSchoolPrograms/<slug>.ts`) repeats the season's dates, grades and camp count, so a
+  season refresh that touches it needs `--topic after-school` too (plan
+  `charlottechristianschedulebuilder`: two strings per locale, caught only when `check:live`
+  failed). Before translating, list the topics with
+  `git diff --name-only main...HEAD -- src/data` and splice each one the diff touches;
+  `scripts/data_dependents.json`'s `summer-programs` entry names the restating files.
 - **Parallel translators** each get a private scratch folder and write one output file; apply
   centrally by stamp. Give them the locale's shipped summer glossary (grade labels, session
   codes, category names, care names) and the retired strings' translations as terminology
   memory. Session codes, grade ranges, prices and 12-hour hours strings are copied as-is.
+  When applying, reject bidi marks and the zero-width space (U+200B, U+200E/F, U+202A–202E,
+  U+2066–2069, U+FEFF), but **allow U+200C and U+200D**: the zero-width non-joiner and joiner
+  are ordinary spelling in Persian, Telugu and Bangla (Bangla র‍্য), and a blanket zero-width
+  ban rejects correct translations. A brand name may stay identical to English (`Minecraft`).
 - **Chrome** needs nothing new unless step 4 added keys; a new key goes into all nine catalogs
   insert-only, Arabic in six plural forms (the dual carries no numeral).
 - **`check_work_integrity.mjs` reports a string-count "violation"** on every spliced file; it
