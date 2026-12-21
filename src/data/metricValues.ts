@@ -2287,7 +2287,7 @@ export const VALUE_METRICS: ValueMetric[] = [
       },
       'charlotte-country-day': {
         kind: 'scope',
-        text: '170 camp-week offerings in 2027: 157 at the Cannon Campus from 75 camp names, plus 10 weeks of Wild & Rooted and 3 of Cast & Explore at Our Farm. Leaders in Training is not counted, because its weeks are not published. The school describes "more than 150 classes and sports camps."',
+        text: '170 camp-week offerings in 2027: 157 at the Cannon Campus from 75 camp names, plus 10 weeks of Wild & Rooted and 3 of Cast & Explore at Our Farm. Leaders in Training is not counted, because its weeks are not published.',
       },
       'charlotte-christian': {
         kind: 'scope',
@@ -2317,7 +2317,7 @@ export const VALUE_METRICS: ValueMetric[] = [
       cannon: '4–18', // "Open to all children ages 4 to 18" (brochure p. 3). The workbook's highest age label is 17, but its Rising 12th and Rising 9th-12th rows take students who may be 18, so the school's own statement stands (plan cannonschedulebuilder)
       'charlotte-christian': 'JK–Grade 11', // rising 2027-28; JK must turn 4 by Feb. 1, 2027 (highest grade on any 2027 camp is 11)
       'charlotte-catholic': 'rising 2–9', // community youth camps CCHS athletics HOSTS: baseball by age (6–13), basketball rising 2–8, football rising 3–9 (plan consistency5, CCHS-U3)
-      'charlotte-country-day': 'Age 4–Grade 12', // 2027: camps from age 4 to rising grade 8, plus Writing College Application Essays for rising 12th graders; the farm takes rising grades 2–10 (plan ccdsummerrefresh)
+      'charlotte-country-day': 'Age 4–Grade 12', // 2027: most camps from age 4 to rising grade 8, Field Hockey Development Camp to grade 9, plus Writing College Application Essays for rising 12th graders; the farm takes rising grades 2–10 (plan ccdsummerrefresh)
       'charlotte-latin': '3.5–18', // "open to all campers ages 3.5 - 18 years old" (2027 FAQ); the 2027 catalog's camps run 3.5–16, the CIT program 14–15
       'covenant-day': 'JK–Grade 12', // rising grades, Little Lion/Cub Camp at the bottom to the HS College Admissions camp
       'carmel-christian': 'rising K–8', // Summer Adventures
@@ -2348,7 +2348,7 @@ export const VALUE_METRICS: ValueMetric[] = [
       },
       'charlotte-country-day': {
         kind: 'scope',
-        text: 'Camps run from age 4 to rising grade 8, plus a college-essay program for rising 12th graders. Summer at Our Farm takes rising grades 2–10. The after-school page says camps serve ages 3–18.',
+        text: 'Most camps run from age 4 to rising grade 8. One field hockey camp takes grades 1–9, and a college-essay program serves rising 12th graders. Summer at Our Farm takes rising grades 2–10. The after-school page says camps serve ages 3–18.',
       },
       'charlotte-christian': {
         kind: 'scope',

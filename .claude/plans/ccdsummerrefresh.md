@@ -588,19 +588,19 @@ bn, ht, te, fr, fa, it, hi, ar). No chrome key changes. Mechanism:
 
 ### Phase 1 — English
 
-- [ ] `npm run check:metrics`: no new unmatched subtopic.
-- [ ] `npm run check:consistency`: R3, R14 and R15 clean for `charlotte-country-day`.
-- [ ] `npm run check:matrices`: exits 0, with no override naming a missing camp and every
+- [x] `npm run check:metrics`: no new unmatched subtopic.
+- [x] `npm run check:consistency`: R3, R14 and R15 clean for `charlotte-country-day`.
+- [x] `npm run check:matrices`: exits 0, with no override naming a missing camp and every
       Country Day label aliased.
-- [ ] `npm run check:summerbuilder`: passes, with Country Day not a builder school.
-- [ ] `npm run check:newcontent`, `check:cardlink`, `check:schema` and `check:spelling` pass.
-- [ ] `npx tsc -b`: clean.
-- [ ] `npm run build`: passes up to `check:live`, and each later check passes on its own.
-- [ ] Step 3's script prints 95 rows, 78 names, 13 split pairs and 170 camp-weeks (or the
+- [x] `npm run check:summerbuilder`: passes, with Country Day not a builder school.
+- [x] `npm run check:newcontent`, `check:cardlink`, `check:schema` and `check:spelling` pass.
+- [x] `npx tsc -b`: clean.
+- [x] `npm run build`: passes up to `check:live`, and each later check passes on its own.
+- [x] Step 3's script prints 95 rows, 78 names, 13 split pairs and 170 camp-weeks (or the
       plan's prose is corrected to what it prints).
-- [ ] `npm run audit:mobile` and `npm run audit:moneyrender` at default scope: no finding on
+- [x] `npm run audit:mobile` and `npm run audit:moneyrender` at default scope: no finding on
       Country Day's Summer cards.
-- [ ] Browser: chips filter, the planner totals $3,055 for the sample summer, the Compare
+- [x] Browser: chips filter, the planner totals $3,055 for the sample summer, the Compare
       cells show, there is no sample note, and After School shows `JUN–AUG`.
 
 ### Phase 2 — Locales
@@ -630,3 +630,64 @@ bn, ht, te, fr, fa, it, hi, ar). No chrome key changes. Mechanism:
 
 None. The user settled the roll, the Saturday dates, summer aid and the late fee on
 2026-12-21. Every other item uses the default recorded in Decisions.
+
+## Implementation notes
+
+### Phase 1 (English), 2026-12-21
+
+**Counts (step 3 script, from the record's tables):** 95 rows (92 Cannon + 3 farm), 78 distinct
+names, 13 split pairs, 157 Cannon camp-week offerings + 13 farm weeks = 170. All match the plan.
+Rows per category: Classic 10, Science 8, Engineering 12, Games 9, Art 6, Drama 10, Reading 7,
+Active 9, Individual 3, Team 18, Farm 3.
+
+**Checks.**
+- `check:metrics` exits 1 with the same single finding as `main` (a Sports podcast subtopic at
+  Charlotte Christian); no new unmatched subtopic.
+- `check:consistency` (R1–R7, R9–R16), `check:matrices`, `check:summerbuilder` (4 builder
+  schools, Country Day not one), `check:newcontent`, `check:cardlink`, `check:schema`,
+  `check:spelling`, `check:quals`, `npx tsc -b`: all exit 0.
+- `npm run build` stopped at `check:live` (194 stale entries per run across summer-programs,
+  metric-values and after-school, all nine locales), as expected until Phase 2. Every later
+  check in the chain passes on its own: `check:chrome`, `check:runtime`, `check:moneytext`,
+  `check:dates`, `check:spans`, `check:news`, `check:photos`, `check:cardlink`,
+  `check:newcontent`.
+- The ingest's second topic reordered `schools.json`; restored to HEAD order. Date-only note
+  changes were reverted.
+
+**Browser.**
+- `audit:scope` widened to a full sweep because `src/lib/summerMatrix.ts` changed. That change
+  is the Compare alias/override table and holds no date, dollar figure or layout, so
+  `audit:mobile` ran full scope limited by `--only charlotte-country-day`: no page overflow,
+  no broken card at 320/360/390px (the Catalog and Planner tables scroll inside their own
+  wrappers, as designed).
+- `audit:moneyrender` (no `--only`) ran the full sweep: es clean; fr's one finding is a live
+  Latest News headline on Charlotte Catholic's page, which is never a finding.
+- Headless Playwright walk: all 12 category chips filter (95 / 10 / 8 / 12 / 9 / 6 / 10 / 7 /
+  9 / 3 / 18 / 3 rows); the chip row wraps to 7 lines inside 390px with no overflow; the three
+  `gap` notes read plainly; the planner totals **$3,055** for 4 full-day weeks with both care
+  options; Compare shows 11 / 170 / Age 4–Grade 12 / 7:30 AM–5:30 PM with Yes in all nine
+  expected categories (Faith: not listed) and no "sample" note; After School shows `JUN–AUG`.
+
+**Deviations.**
+- **Enrichment portal (step 7).** The Chrome check found the enrichment page's "Register!" links
+  now go to SchoolDoc (`app.schooldoc.com`), not UltraCamp. The plan's fallback said to change
+  only the summer half, but that would have kept a known-wrong "enrichment on UltraCamp". The
+  watchout became "Four portals, four logins — Extended Day on Veracross, enrichment on
+  SchoolDoc, summer on CampDoc, swim on Jackrabbit"; the enrichment `gap` flag names SchoolDoc;
+  the enrichment `verify` flag records the move; the file's header comment was updated (review
+  pass 1, #8). Recorded in the after-school record's Method.
+- **Camp descriptions.** The record had no per-camp paragraphs, so both program pages were
+  re-read in Chrome on 2026-12-21 for them (camps, grades and weeks matched the record exactly).
+  Recorded in the summer record's Method. An extra dev-only `verify` flag notes that the two
+  Ms. Ellis camps' paragraphs look swapped on the page.
+- **LIT and farm catalog prices** are written `'$400'` and `'$560'` like every other row,
+  though the farm page prints "$400 per session"; one session is one week.
+- **The "more than 150 classes and sports camps" quote** the plan asked for was dropped from
+  the Catalog intro and the `summer-camps` quals (review pass 1, #3): it comes from the Camp
+  Leaders page, which the Catalog does not cite. The headline and intro state the 170
+  camp-week offerings instead (#2).
+- The summer-ages wording names Field Hockey Development Camp's grade 9 (#1), so "age 4 to
+  rising grade 8" is not stated as the whole range.
+- `SummerCatalogNote` keeps its `'sample'` member (its chrome key still exists); no school uses
+  it now.
+

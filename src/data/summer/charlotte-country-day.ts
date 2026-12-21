@@ -20,11 +20,11 @@ import type { SummerProgram } from '../summerPrograms.ts'
 export const charlotteCountryDay: SummerProgram = {
   catalog: {
     headline:
-      'Three summer programs for 2027: Summer Programs, Summer Sports and Summer at Our Farm, with 78 camps in all.',
+      'Three summer programs for 2027 (Summer Programs, Summer Sports and Summer at Our Farm), with 78 camps and 170 camp-week offerings.',
     subhead:
       'Camps on the Cannon Campus run June 1 to August 13, 2027, in 11 one-week sessions. Three are four-day weeks: June 1–4, June 14–17 and July 6–9. Summer at Our Farm runs June 1 to August 6. A five-day week costs $310 for a morning camp, $250 for an afternoon camp and $560 for a full day. In the June 14–17 and July 6–9 weeks it is $250, $200 and $450.',
     intro:
-      '**Every camp on the school’s 2027 summer pages is listed here: 95 rows for 78 camps.** A camp offered in the morning and in the afternoon has a row for each. So does a camp that runs in both a four-day week and a five-day week, since the price differs. Country Day sets one weekly price for each time block (morning, afternoon or full day), not a price for each camp, so each price below is that block’s rate. The school describes its summer as "more than 150 classes and sports camps."',
+      '**Every camp on the school’s 2027 summer pages is listed here: 95 rows for 78 camps.** A camp offered in the morning and in the afternoon has a row for each. So does a camp that runs in both a four-day week and a five-day week, since the price differs. Country Day sets one weekly price for each time block (morning, afternoon or full day), not a price for each camp, so each price below is that block’s rate. Counting each week a camp runs on its own, the camps make 170 camp-week offerings.',
     categoryFilters: [
       { token: 'All', label: 'All' },
       { token: 'classic', label: 'Classic Camp, Life Skills, and Adventure' },

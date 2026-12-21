@@ -7,8 +7,8 @@
 // CCD publishes the most granular rate ladder of the six schools: 13 rows across
 // five pickup tiers and five day-counts, all on the open web. The countervailing
 // finding is that its enrichment catalog is entirely invisible to prospective
-// families — it lives behind the UltraCamp portal, which returned zero results
-// when checked. So the Cost Planner here is the richest of the set while the
+// families — it lives behind a registration portal (UltraCamp when first
+// checked, which returned zero results; SchoolDoc since 2026-12). So the Cost Planner here is the richest of the set while the
 // enrichment block on 1c has no class list at all; what the school does publish
 // about enrichment is its *structure* (per-grade slots, ratios, session prices),
 // which is rendered as the rhythm strip instead.
@@ -85,7 +85,7 @@ export const charlotteCountryDay: AfterSchoolProgram = {
     ],
     summer: {
       season: 'JUN–AUG',
-      text: '**Country Day Summer Programs**, Summer Sports and Summer at Our Farm. Camps run from age 4 to rising grade 8, plus a college-essay program for rising 12th graders. The farm takes rising grades 2–10, and the after-school page says ages 3–18. Cannon camps run 1 June – 13 August 2027, the farm 1 June – 6 August. Before-camp care (Morning Mateys) runs 7:30–8:30 a.m. at $80/wk; after-camp care (Sunset Sailors) runs to 5:30 p.m. at $120/wk. Registration opens 5 January on CampDoc. Current students already in the school’s aid process can apply for **summer financial aid**.',
+      text: '**Country Day Summer Programs**, Summer Sports and Summer at Our Farm. Most camps run from age 4 to rising grade 8. One field hockey camp takes grades 1–9, and a college-essay program serves rising 12th graders. The farm takes rising grades 2–10, and the after-school page says ages 3–18. Cannon camps run 1 June – 13 August 2027, the farm 1 June – 6 August. Before-camp care (Morning Mateys) runs 7:30–8:30 a.m. at $80/wk; after-camp care (Sunset Sailors) runs to 5:30 p.m. at $120/wk. Registration opens 5 January on CampDoc. Current students already in the school’s aid process can apply for **summer financial aid**.',
     },
     facts: [
       { label: 'Program year', text: '19 August 2026 – 25 May 2027' },
@@ -133,6 +133,14 @@ export const charlotteCountryDay: AfterSchoolProgram = {
       {
         label: 'charlottecountryday.org — Summer Programs',
         url: 'https://www.charlottecountryday.org/summer',
+      },
+      {
+        label: 'charlottecountryday.org — Summer Programs (camps, care rates)',
+        url: 'https://www.charlottecountryday.org/summer/program-details',
+      },
+      {
+        label: 'charlottecountryday.org — Summer at Our Farm (grades, dates)',
+        url: 'https://www.charlottecountryday.org/summer/farm-details',
       },
       {
         label: 'charlottecountryday.org — Summer Programs Financial Aid',
