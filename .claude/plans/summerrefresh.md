@@ -512,5 +512,12 @@ Single-phase — adds no user-facing app text.
   list), which the plan did not name; it is part of the register a new skill changes.
 - **A tenth surface (review pass 1):** any other card that names the summer camps (Gaston
   Day's Arts card, "Summer arts camps"), found by a Step 2 grep and registered in
-  `data_dependents.json`. Every "nine surfaces" in the skill, CLAUDE.md and SKILLS.md now says
-  ten; this plan's own text keeps "nine" as the record of what was planned.
+  `data_dependents.json`. Review pass 2 found three more such cards (Gaston Day's and Hickory
+  Grove's College Support, Carmel Christian's Faith & Spiritual Life), so the surface is
+  "any other card that restates the summer", always found by grep, with College Support and
+  Faith Life entries in the registry too. Every "nine surfaces" in the skill, CLAUDE.md and
+  SKILLS.md now says ten; this plan's own text keeps "nine" as the record of what was planned.
+- **R3 does not fail "150+ camps" (review pass 1).** This plan's Step 2 says it does; R3's
+  pattern needs a space or hyphen right after the digits, and on a sampled catalog it reads
+  only the "N of the M … listed" sentence. The skill states the real rule: a marketing figure
+  is written as the school's claim because it misstates the list, not because R3 catches it.

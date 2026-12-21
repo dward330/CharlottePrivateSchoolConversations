@@ -524,7 +524,7 @@ has the Schedule Builder comes here from `/summer-schedule-builder`.
 |---|---|
 | **0** | Tells the developer to **turn on Claude in Chrome**; tools, one tab and 2.5 s pacing as in `site-recheck`. Reads `textContent` (accordions and camp pop-ups hide content) and checks the school's Issuu page for a catalog its site does not link yet. |
 | **1** | Asks which school; refuses one not in `schools.json` or with no Catalog or Cost Planner. Runs `survey.mjs --school <slug>`, checks the plan index for open summer work, and names which of the ten surfaces the school has. |
-| **2** | Reads every surface: the Catalog, the Cost Planner, the builder data, the four `summer-*` Compare cells and both row notes, the matrix wiring in `summerMatrix.ts`, After School's `coverage.summer` box and watchouts, the Financial Aid summer line, Glance acreage, any other card that names the camps (a grep of the school's other modules; Gaston Day's Arts card), and the school's summer records. A record already on the newer season is the starting point. |
+| **2** | Reads every surface: the Catalog, the Cost Planner, the builder data, the four `summer-*` Compare cells and both row notes, the matrix wiring in `summerMatrix.ts`, After School's `coverage.summer` box and watchouts, the Financial Aid summer line, Glance acreage, any other card that restates the summer (a grep of the school's other modules; today Gaston Day's Arts and College Support cards, Hickory Grove's College Support card and Carmel Christian's faith card), and the school's summer records. A record already on the newer season is the starting point. |
 | **3** | Reads the live summer pages, rates and terms, and (after asking) the brochure. A **citation census** of every summer URL the app cites, classed live / redirected / moved / reduced / gone. Decides the season: same, next posted, or none found. |
 | **4** | **The season question.** When the next summer is posted, stops and asks: roll now, wait, or (a builder school whose new slate fails the shape table) roll with engine work. |
 | **5** | A season roll **transcribes** the full slate by `/summer-schedule-builder` Step 3's rules; a same-season run **diffs** every row and rate (CHANGED / NEW / DROPPED / DISAGREEING). Weekdays and "(N camps)" headings checked by script; four-day weeks split into their own rows. With no differences, one line and stop. |
@@ -546,7 +546,7 @@ has the Schedule Builder comes here from `/summer-schedule-builder`.
 
 > **⚠️ Traps, each from a real run.** A survey regex `/\$\d/` misses `'$ 600.00'` (Country
 > Day); After School's summer box was missed by the build and then by the Phase 2 splice
-> (Charlotte Christian); R3 flags a count before "camps" that is not the list's, and lets "150+ camps" through though it misstates the list; printed weeks can touch a Saturday; a
+> (Charlotte Christian); R3 flags a count before "camps" that is not the list's (on a complete slate; a sampled one is read only at its "N of M listed" sentence), and lets "150+ camps" through though it misstates the list; printed weeks can touch a Saturday; a
 > category heading's count can disagree with its own list; a new slate orphans the matrix
 > overrides; the fee basis and the lunch rule change between seasons; a catalog can be on
 > Issuu before the site links it (Charlotte Latin); `npm run build` stops at `check:live`

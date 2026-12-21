@@ -531,7 +531,8 @@ Builder roll together or not at all, since they are one list. It checks the ten 
 summer is restated: the Catalog, the Cost Planner, the builder data, the four `summer-*`
 Compare cells and their row notes, the Compare category wiring in `summerMatrix.ts`, After
 School's summer box, the Financial Aid hidden-cost summer line, School at a Glance acreage,
-every summer citation, and any other card that names the camps (Gaston Day's Arts card).
+every summer citation, and any other card that restates the summer (a grep finds them:
+Gaston Day's Arts card, for one).
 `survey.mjs` beside the skill prints the first six, read-only. `--all` is a
 light sweep that names which schools have posted the next summer: run it monthly from
 December to April. It writes only source-material and the plan, and never deploys. See
