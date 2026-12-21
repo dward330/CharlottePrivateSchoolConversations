@@ -491,3 +491,26 @@ Single-phase — adds no user-facing app text.
 - **Should `--all` also check that each school's cited summer URLs are live?** — **default:**
   no. It reads only each school's summer landing page and catalog link, and `/site-recheck
   --links-only` owns the full citation census.
+
+## Implementation notes
+
+**Deviations from the plan, each deliberate:**
+
+- **After School's summer box is `coverage.summer`, not a top-level `summer`.** The plan's
+  surface table and survey bullet say `summer.season` / `summer.text`; the type
+  (`AfterSchoolProgram` in `src/data/afterSchool.ts`) nests it under `coverage`. The skill and
+  `survey.mjs` use `coverage.summer`. `afterSchoolPrograms/*.ts` import types only, so the
+  survey imports them; no regex fallback was needed.
+- **The skill count is 22 `SKILL.md` files plus 1 command, not 23 `SKILL.md` files.** The
+  plan's Step 10 and Verification line ("`ls .claude/skills/*/SKILL.md | wc -l` = 23") cannot
+  pass: SKILLS.md's counter has always counted the `admissions-episode` command in
+  `.claude/commands/` too. Checked instead: 22 + 1 = 23 = the SKILLS.md counter = its 23
+  At-a-glance rows = "twenty-three" in the guide.
+- **`npm run check:matrices` was added to the `summer-programs` entry's `commands`** in
+  `scripts/data_dependents.json`, beside the new `summerMatrix.ts` dependent it guards.
+- **SKILLS.md's "skills feed research into that road" sentence** was updated too (count and
+  list), which the plan did not name; it is part of the register a new skill changes.
+- **A tenth surface (review pass 1):** any other card that names the summer camps (Gaston
+  Day's Arts card, "Summer arts camps"), found by a Step 2 grep and registered in
+  `data_dependents.json`. Every "nine surfaces" in the skill, CLAUDE.md and SKILLS.md now says
+  ten; this plan's own text keeps "nine" as the record of what was planned.

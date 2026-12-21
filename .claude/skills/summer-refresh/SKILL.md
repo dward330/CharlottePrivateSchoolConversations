@@ -11,7 +11,8 @@ description: >
   changed. Checks every summer surface against what it read (the Camp Catalog, the Cost
   Planner, the builder data, the four summer Compare cells and their row notes, the Compare
   category wiring, After School's summer box, the Financial Aid hidden-cost summer line,
-  School at a Glance acreage, and every summer citation), walks each dropped fact with the
+  School at a Glance acreage, every summer citation, and any other card that names the
+  camps), walks each dropped fact with the
   user, writes the research record and hands /plan a two-phase brief. `--all` is a light sweep
   that names which schools have posted the next summer. Tells the developer to turn on the
   Claude in Chrome extension first, because most roster sites answer scripted fetches with a
@@ -41,7 +42,7 @@ Builder plans. Read their Part A and Implementation notes when a case here is un
   traps below.
 
 **Why summer gets its own pass.** Every school's summer rolls once a year, in the months
-from December to April when schools post the next season. Up to nine places in the app
+from December to April when schools post the next season. Up to ten places in the app
 restate it, and each refresh above rediscovered them by hand. A stale season is the most
 visible kind of stale on the page: a parent planning summer 2027 sees 2026 dates and prices.
 
@@ -102,13 +103,14 @@ this table is behind, so read the registry each run.
 |---|---|---|---|
 | 1 | **Camp Catalog**: `headline`, `subhead`, `intro`, `categoryFilters` and `gradeFilters`, every row in `camps`, `flags`, `sources` | `src/data/summer/<slug>.ts` → `catalog` | `check:consistency` R3 (a count before "camps" in `intro` or `headline` must equal the row count or the distinct-name count; a `' · four-day week'` suffix is the same camp), R14, R15 |
 | 2 | **Summer Cost Planner**: `headline`, `subhead`, `maxWeeks`, `defaultWeeks`, `tiers`, `addons`, `fees` and fee notes, `aside`, `flags`, `sources` | `src/data/summer/<slug>.ts` → `costPlanner` (types `PlannerTier`, `PlannerAddon`, `PlannerFee` in `src/data/summerPrograms.ts`) | `check:summerbuilder`, for a builder school (the builder's rates equal the add-ons and the fee) |
-| 3 | **Summer Schedule Builder data**, for a school that has it: `season` (year and every session's camp days), `rates`, `lunch`, `hours`, `registrationPer`, `registrationRise`, and every row's builder fields (`amount`, `gradeMin`/`gradeMax` or `ageMin`/`ageMax`, `offerings`, `run`, …) | `src/data/summer/<slug>.ts` → `scheduleBuilder` and `catalog.camps[]` | `check:summerbuilder`, `test:summerbuilder`, `audit:summerbuilder -- --school <slug>` |
+| 3 | **Summer Schedule Builder data**, for a school that has it: its own `headline`, `subhead`, `aside`, `fees` (the "How this is priced" notes), `flags` and `sources`, which name the season and its dates; `season` (year and every session's camp days), `rates`, `lunch`, `hours`, `registrationPer`, `registrationRise`, and every row's builder fields (`amount`, `gradeMin`/`gradeMax` or `ageMin`/`ageMax`, `offerings`, `run`, …) | `src/data/summer/<slug>.ts` → `scheduleBuilder` and `catalog.camps[]` | `check:summerbuilder`, `test:summerbuilder`, `audit:summerbuilder -- --school <slug>` |
 | 4 | **Four Compare cells**: `summer-weeks`, `summer-camps`, `summer-ages`, `summer-care-span`, each with its value, its comment and its `quals` text; plus the **row `note`s** of `summer-weeks` and `summer-camps`, which name the season most schools are on and the schools on another | `src/data/metricValues.ts` (search `key: 'summer-weeks'` and the three after it) | — (no gate: read every cell by hand) |
 | 5 | **Compare summer category cells** | `src/lib/summerMatrix.ts`: `SUMMER_CATEGORY_ALIASES` (filter label → row), `SUMMER_OVERRIDES` (row → a camp name in the catalog), `SUMMER_CATALOG_NOTES` (`'sample'`, `'archive'`, `'sportsOnly'`) | `check:matrices` **exits 1** on an override naming a camp the catalog lacks, or a filter label with no alias; it notes an alias no school uses |
 | 6 | **After School's summer box** (`coverage.summer.season`, the chip, and `coverage.summer.text`), plus any fact, strength or watchout that restates summer (dates, care rates, a registration portal, summer financial aid) | `src/data/afterSchoolPrograms/<slug>.ts` | the `summer-programs` dependents entry; `check:live` fails after any English change until Phase 2 re-splices it |
 | 7 | **Financial Aid "hidden costs" summer line**, where a school has one: Gaston Day ("Summer camps · $140–$300/week, plus wrap-around care"), Trinity ("Summer camp — Wildcat Summer Camp, 2026 season · $225–$785 per camp", plus a sentence naming the season), Charlotte Prep ("Summer camp — $175 to $600 a week (2026)"). Find it with `grep -n -i summer src/data/financialAidReports.ts` inside the school's block. Davidson Day's "Summer programs · no rate" is not a summer surface: it has no summer area | `src/data/financialAidReports.ts` | the `summer-programs` dependents entry |
 | 8 | **School at a Glance acreage**, when the summer record is where the campus acreage came from (Cannon: 65 acres) | `src/data/schoolGlance/<slug>.ts` | the `summer-programs` dependents entry |
-| 9 | **Citations**: every summer URL the app cites, in the files above and in the records | every `sources` and `url` on surfaces 1–8 | `/site-recheck`'s five classes (Step 3) |
+| 9 | **Citations**: every summer URL the app cites, in the files above and in the records | every `sources` and `url` on surfaces 1–8 and 10 | `/site-recheck`'s five classes (Step 3) |
+| 10 | **Any other card that names the summer camps**: Gaston Day's Arts card has a "Summer arts camps" fact naming Thespian Camp and its partner camps "in the summer catalog". Found by the Step 2 grep, not by a list. Charlotte Latin's Global Exposure "summer programs" are travel programs, not camps, and are not a summer surface | any other `src/data/<dir>/<slug>.ts` (`artsPrograms/gaston-day.ts` today) | the `summer-programs` dependents entry |
 
 Two mechanics make the records safe to write:
 
@@ -172,7 +174,8 @@ Then:
   and ask whether to go on.
 - **Name the surfaces this school has**, from the table above: builder or not; After School
   summer box or not; a Financial Aid summer line or not; a Glance acreage that came from the
-  summer record or not; its `SUMMER_CATALOG_NOTES` entry if any (see *Special cases*).
+  summer record or not; another card that names its camps or not (Step 2's grep); its
+  `SUMMER_CATALOG_NOTES` entry if any (see *Special cases*).
 
 ## Step 2 — Read what the app holds
 
@@ -189,6 +192,10 @@ the refresh could move:
   `summer`, `camp` and the registration portal's name;
 - the school's block in `src/data/financialAidReports.ts`, grepped for `summer`;
 - `src/data/schoolGlance/<slug>.ts`, if the summer record supplied a fact there;
+- **every other module for the school**, for a card that names its summer camps (surface 10):
+  `grep -n -i "summer\|camp" src/data/*/<slug>.ts`, skipping `summer/`,
+  `afterSchoolPrograms/` and `schoolGlance/` (read above). A coach who "directs the summer camp
+  program" is a staff fact, not a restatement; a fact listing camps or the summer catalog is;
 - `scripts/data_dependents.json`, entry `summer-programs`;
 - **every record in `source-material/summer-programs/<slug>/`**: its season year, its
   `## Sources & Where to Verify`, its TO VERIFY list and every `## Method` entry. Note which
@@ -227,6 +234,9 @@ qualify and 2024 does not; an older season is a lead. The pages are on one of:
 - **the next season, posted** → Step 4;
 - **no summer found** (the pages are gone, or show only a season older than the two-summer
   window) → the dropped-fact walk decides each card's facts (Step 7), and the report says so.
+  **Except a school whose `SUMMER_CATALOG_NOTES` entry is `'archive'`** (Hickory Grove): its
+  catalog is already an older season, shipped by the user's decision, so nothing is walked.
+  The report says the pages still show no newer season (*Special cases*).
 
 ## Step 4 — The season question
 
@@ -303,8 +313,12 @@ Walk the surface table row by row and write **old → new**, with `file:line`, f
 that moves. For each surface, these are the traps:
 
 1. **Catalog.** Never let a number sit before "camps" in `intro` or `headline` unless it is
-   the row count or the distinct-name count: R3 fails "150+ camps". Write the school's own
-   marketing count another way ("150+ offerings across …"). Category filters are the
+   the row count or the distinct-name count. R3 flags any `<N> camps` or `<N>-camp` that is
+   neither ("more than 150 camps" fails). It lets "150+ camps" through only because its
+   pattern needs a space or hyphen right after the digits, so passing R3 there proves
+   nothing: the figure still reads as the size of the list beneath it. Write the school's
+   marketing count as the school's claim, in other words ("the school markets 150+
+   offerings"). Category filters are the
    school's own categories, verbatim, without their "(N camps)" counts. A past-season
    Catalog carries a `stale` flag naming the season.
 2. **Cost Planner.** Tiers, add-ons and fees from the new season's rates page. **The
@@ -314,8 +328,11 @@ that moves. For each surface, these are the traps:
    change between seasons**: Country Day sold $30 Lunch Care in 2026 and sells no lunch in
    2027, so the lunch add-on and its fee note go. Short-week care rates, a combined-care
    rate and a rising fee are fee notes, copied char-for-char.
-3. **Builder** (builder schools). `scheduleBuilder.season` with every camp day, `rates`,
-   `lunch`, `hours`, `registrationPer`, `registrationRise`, and every row's builder fields.
+3. **Builder** (builder schools). The builder's own `headline`, `subhead`, `aside`, `fees`,
+   `flags` and `sources`: its subhead and aside name the season, its dates and the
+   registration opening (Cannon's: "These are Camp Cannon’s 2026 camps and prices"), so they
+   roll with it. Then `scheduleBuilder.season` with every camp day, `rates`, `lunch`, `hours`,
+   `registrationPer`, `registrationRise`, and every row's builder fields.
    `check:summerbuilder` holds them to the Catalog and the Cost Planner, and the add-on ids
    the builder reads (`before`, `after` or the tier ids, the lunch-option ids) must survive
    the Cost Planner rewrite.
@@ -343,8 +360,14 @@ that moves. For each surface, these are the traps:
    sentence in the school's block that names the season (Trinity's "The summer camp prices
    are for the 2026 season."). The range is recomputed from the new rows by script.
 8. **Glance acreage** (Cannon). Only when the new record states it differently.
-9. **Citations.** Every **gone** URL leaves its `sources` list; a **moved** or
-   **redirected** one is repointed; a new page the cards now rest on is added.
+9. **Citations.** A **moved** or **redirected** URL is repointed, and a new page the cards
+   now rest on is added. A **gone** or **reduced** one depends on the run. In a season roll,
+   an old season's page that is gone simply leaves `sources`, since nothing on the cards rests
+   on it any more. In a same-season run, it follows `/site-recheck` Step 3: the citation moves
+   to a Wayback capture, or the source row names it as removed with no link, and the fact it
+   backed goes to Step 7.
+10. **Other cards** (surface 10). A camp the new slate drops, or a catalog the school renamed,
+   moves the sentence that names it (Gaston Day's Arts fact names Thespian Camp).
 
 **Material that fits no existing field** (a new kind of program, a new care product with no
 add-on shape) goes in a separate list for the report, with no action. A new card, tile or
@@ -397,7 +420,7 @@ Print the report, in this order:
 
 1. **The census**: cited N · live · redirected · moved · reduced · gone.
 2. **The season**: what the pages are on, and the user's call.
-3. **Per surface**: old → new, with `file:line`, for each of the nine surfaces the school has.
+3. **Per surface**: old → new, with `file:line`, for each of the ten surfaces the school has.
 4. **The dropped-fact calls and the DISAGREEING pairs**, with both URLs.
 5. **What moves on Compare**: the four cells, the row notes and the category cells.
 6. **New material with no field**, with URLs and no action.
@@ -510,9 +533,11 @@ It asks nothing and plans nothing. It does not check every cited URL: `/site-rec
 > Surface 6 is on the checklist for the first reason, and Phase 2 splices every topic the diff
 > touches for the second.
 
-> **R3 reads "150+ camps".** A count before "camps" in a Catalog intro or headline must be the
-> row count or the distinct-name count. The school's marketing figure is written another way
-> (`ccdsummer2027`).
+> **R3 checks "N camps" in the Catalog intro and headline, and only that shape.** A count
+> before "camps" must be the row count or the distinct-name count, so "more than 150 camps"
+> fails. "150+ camps" gets past R3 (its pattern needs a space or hyphen after the digits) and
+> still misstates the list, so the school's marketing figure is written as its claim, in
+> other words (`ccdsummer2027`).
 
 > **Four-day weeks at their own price are split rows.** A camp in both four-day and five-day
 > weeks is a five-day row and a `'<Camp> · four-day week'` row; R3 strips the suffix when it

@@ -108,8 +108,9 @@ Survey on 2026-12-20, for orientation only (re-run it; data moves; "priced" mean
 `price` holds a dollar figure, not that the builder fields exist). With a planner and a
 priced, session-tagged catalog: Trinity Episcopal 83/83,
 Cannon 76/76, Carmel Christian 36/36, Charlotte Latin 65 of 66 priced, Charlotte Prep 16
-priced with 15 session-tagged, Gaston Day 14 of 27 priced. Thin: Charlotte Country Day prices
-2 of 72 rows, Covenant Day tags no sessions. No planner: Charlotte Catholic, Hickory Grove.
+priced with 15 session-tagged, Gaston Day 14 of 27 priced, Charlotte Country Day 72/72 (first
+misread as 2 of 72 by the `/\$\d/` script, the miscount above). Thin: Covenant Day tags no
+sessions. No planner: Charlotte Catholic, Hickory Grove.
 Every catalog other than Providence Day's may be a sample, so step 3 still transcribes the
 full brochure. Since then Cannon (plan `cannonschedulebuilder`), Charlotte Christian (plan
 `charlottechristianschedulebuilder`, its 2027 slate, 116 rows) and Charlotte Latin (plan

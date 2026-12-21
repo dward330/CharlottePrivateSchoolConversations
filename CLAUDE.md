@@ -527,11 +527,12 @@ source-material and the plan, and never deploys. See
 summer pages and brochure in Claude in Chrome, and finds one of three outcomes: a **new
 season** posted, the current season's **facts changed**, or **nothing changed**. **A season
 roll is always the user's call**, and a builder school's Catalog, Cost Planner and Schedule
-Builder roll together or not at all, since they are one list. It checks the nine places a
+Builder roll together or not at all, since they are one list. It checks the ten places a
 summer is restated: the Catalog, the Cost Planner, the builder data, the four `summer-*`
 Compare cells and their row notes, the Compare category wiring in `summerMatrix.ts`, After
-School's summer box, the Financial Aid hidden-cost summer line, School at a Glance acreage and
-every summer citation. `survey.mjs` beside the skill prints them all, read-only. `--all` is a
+School's summer box, the Financial Aid hidden-cost summer line, School at a Glance acreage,
+every summer citation, and any other card that names the camps (Gaston Day's Arts card).
+`survey.mjs` beside the skill prints the first six, read-only. `--all` is a
 light sweep that names which schools have posted the next summer: run it monthly from
 December to April. It writes only source-material and the plan, and never deploys. See
 [`.claude/skills/summer-refresh/SKILL.md`](.claude/skills/summer-refresh/SKILL.md).

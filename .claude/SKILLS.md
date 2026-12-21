@@ -26,7 +26,7 @@
 | 🔄 | [`nc-admissions-refresh`](#nc-admissions-refresh) | Roll the Top 6 NC admit-rate card to the newest fall term | ❌ Never | — |
 | 🎙️ | [`admissions-episode`](#admissions-episode) | One school's admissions → podcast | ❌ Generates files | Single |
 | 🗓️ | [`admissions-refresh`](#admissions-refresh) | One school's admissions (or all 13) → live-site check → refresh plan; no section yet → go/no-go → build plan | ❌ Never | — |
-| ☀️ | [`summer-refresh`](#summer-refresh) | One school's summer area (or a sweep of all) → live summer pages → season roll or same-season correction across nine surfaces → refresh plan | ❌ Never | — |
+| ☀️ | [`summer-refresh`](#summer-refresh) | One school's summer area (or a sweep of all) → live summer pages → season roll or same-season correction across ten surfaces → refresh plan | ❌ Never | — |
 | 🌍 | [`global-exposure`](#global-exposure) | Deep-research prompt → verified Global Exposure plan | ❌ Never | — |
 | 🧩 | [`learning-support`](#learning-support) | The school's own live site → two research passes → go/no-go → Learning Support plan | ❌ Never | — |
 | 🎧 | [`learning-support-episode`](#learning-support-episode) | One school's Learning Support → podcast | ❌ Generates files | Single |
@@ -52,7 +52,7 @@
                                                         single time
 ```
 
-Thirteen skills feed research **into** that road at any point:
+Fourteen skills feed research **into** that road at any point:
 `nc-admissions-data` (admit rates), `nc-admissions-refresh` (the yearly roll of the admit-rate
 card to a new fall term, ending in a `/plan` handoff), `global-exposure` (a school's Global Exposure area,
 ending in a `/plan` handoff), `learning-support` (a school's Learning Support area, researched from the school's own
@@ -67,7 +67,9 @@ says about it, ending the same way), `admissions-refresh` (one school's admissio
 steps and Compare cells against its own live admissions pages, or a go/no-go and a build
 plan for a school with no Admissions section, ending the same way), `summer-refresh` (one
 school's whole Summer Programs area against its own live summer pages, a season roll or a
-same-season correction, ending the same way) and `ingest-source-material` (everything else).
+same-season correction, ending the same way), `summer-schedule-builder` (the Schedule
+Builder for a school that lacks it, ending in a go/no-go and then a `/plan` handoff) and
+`ingest-source-material` (everything else).
 Six stand alone: `add-school-news`, `admissions-episode`, `learning-support-episode`,
 `cup-episode`, `episode-ideas` (which suggests episodes and routes each to the skill
 that makes it) and `research-area-ideas` (which suggests new research areas and leaves the
@@ -500,14 +502,15 @@ not cover, or deploy.
 or correct it within the same summer, and hand the refresh to `/plan`.**
 
 `.claude/skills/summer-refresh/SKILL.md` · added 2026-12-21 · supporting file
-`.claude/skills/summer-refresh/survey.mjs` (read-only survey of every summer surface, run with
-`node --experimental-strip-types`)
+`.claude/skills/summer-refresh/survey.mjs` (read-only survey of the Catalog, Cost Planner,
+builder, Compare cells and row notes, matrix wiring, record years and After School's summer
+box; run with `node --experimental-strip-types`)
 
 Distilled from five summer refreshes done by hand: Providence Day (`schedulebuilder`, #606),
 Cannon (`cannonschedulebuilder`), Charlotte Christian (`charlottechristianschedulebuilder`,
 #614), Charlotte Latin (`charlottelatinschedulebuilder`, #616), and Charlotte Country Day's
 2027 plan (`ccdsummer2027`, abandoned for this skill and kept as its worked example). Every
-school's summer rolls once a year and up to nine places restate it, and each of those plans
+school's summer rolls once a year and up to ten places restate it, and each of those plans
 found them again by hand. The user asked for a skill on 2026-12-21, after
 `/summer-schedule-builder` found Country Day's whole area a season behind.
 
@@ -520,12 +523,12 @@ has the Schedule Builder comes here from `/summer-schedule-builder`.
 | Step | What it does |
 |---|---|
 | **0** | Tells the developer to **turn on Claude in Chrome**; tools, one tab and 2.5 s pacing as in `site-recheck`. Reads `textContent` (accordions and camp pop-ups hide content) and checks the school's Issuu page for a catalog its site does not link yet. |
-| **1** | Asks which school; refuses one not in `schools.json` or with no Catalog or Cost Planner. Runs `survey.mjs --school <slug>`, checks the plan index for open summer work, and names which of the nine surfaces the school has. |
-| **2** | Reads every surface: the Catalog, the Cost Planner, the builder data, the four `summer-*` Compare cells and both row notes, the matrix wiring in `summerMatrix.ts`, After School's `coverage.summer` box and watchouts, the Financial Aid summer line, Glance acreage, and the school's summer records. A record already on the newer season is the starting point. |
+| **1** | Asks which school; refuses one not in `schools.json` or with no Catalog or Cost Planner. Runs `survey.mjs --school <slug>`, checks the plan index for open summer work, and names which of the ten surfaces the school has. |
+| **2** | Reads every surface: the Catalog, the Cost Planner, the builder data, the four `summer-*` Compare cells and both row notes, the matrix wiring in `summerMatrix.ts`, After School's `coverage.summer` box and watchouts, the Financial Aid summer line, Glance acreage, any other card that names the camps (a grep of the school's other modules; Gaston Day's Arts card), and the school's summer records. A record already on the newer season is the starting point. |
 | **3** | Reads the live summer pages, rates and terms, and (after asking) the brochure. A **citation census** of every summer URL the app cites, classed live / redirected / moved / reduced / gone. Decides the season: same, next posted, or none found. |
 | **4** | **The season question.** When the next summer is posted, stops and asks: roll now, wait, or (a builder school whose new slate fails the shape table) roll with engine work. |
 | **5** | A season roll **transcribes** the full slate by `/summer-schedule-builder` Step 3's rules; a same-season run **diffs** every row and rate (CHANGED / NEW / DROPPED / DISAGREEING). Weekdays and "(N camps)" headings checked by script; four-day weeks split into their own rows. With no differences, one line and stop. |
-| **6** | **Every surface**, old → new with `file:line`, each with its trap: R3 and "150+ camps", overrides naming vanished camps, row notes naming the schools on each season, the fee basis and lunch rule never carried forward, a moved registration portal. |
+| **6** | **Every surface**, old → new with `file:line`, each with its trap: R3 and a count before "camps", the builder's own subhead and aside, overrides naming vanished camps, row notes naming the schools on each season, the fee basis and lunch rule never carried forward, a moved registration portal. |
 | **7** | The **dropped-fact walk**, as in `site-recheck`: keep year-tagged or remove, per fact. A live page against the brochure goes to the user. |
 | **8** | Rewrites the Camp Catalog record in Providence Day's shape on a roll (old tables named by commit, every Method entry kept), or adds a dated Re-verification entry. |
 | **9** | Reports, then invokes `/plan` as `<short slug>summerrefresh` with a two-phase brief: ingest, rows generated by script, no NEW flag, the checks (with `npm run build` expected to stop at `check:live` until Phase 2), and the Phase 2 lines (splice every topic the diff touches, never re-extract). |
@@ -543,7 +546,7 @@ has the Schedule Builder comes here from `/summer-schedule-builder`.
 
 > **⚠️ Traps, each from a real run.** A survey regex `/\$\d/` misses `'$ 600.00'` (Country
 > Day); After School's summer box was missed by the build and then by the Phase 2 splice
-> (Charlotte Christian); R3 fails "150+ camps"; printed weeks can touch a Saturday; a
+> (Charlotte Christian); R3 flags a count before "camps" that is not the list's, and lets "150+ camps" through though it misstates the list; printed weeks can touch a Saturday; a
 > category heading's count can disagree with its own list; a new slate orphans the matrix
 > overrides; the fee basis and the lunch rule change between seasons; a catalog can be on
 > Issuu before the site links it (Charlotte Latin); `npm run build` stops at `check:live`
