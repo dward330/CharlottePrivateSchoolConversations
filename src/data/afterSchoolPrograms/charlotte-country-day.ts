@@ -139,6 +139,10 @@ export const charlotteCountryDay: AfterSchoolProgram = {
         url: 'https://www.charlottecountryday.org/summer/program-details',
       },
       {
+        label: 'charlottecountryday.org — Summer Sports (camps, grades)',
+        url: 'https://www.charlottecountryday.org/summer/sports-details',
+      },
+      {
         label: 'charlottecountryday.org — Summer at Our Farm (grades, dates)',
         url: 'https://www.charlottecountryday.org/summer/farm-details',
       },
