@@ -443,8 +443,10 @@ and [`src/data/schoolGlance/README.md`](src/data/schoolGlance/README.md).
 
 **The Summer Schedule Builder** is the third Summer Programs card (plan `schedulebuilder`,
 PR #606, 2026-12-20), Providence Day first, Cannon second (plan `cannonschedulebuilder`, on
-its 2026 slate: 219 rows, ages basis) and Charlotte Christian third (plan
-`charlottechristianschedulebuilder`, on its 2027 slate: 116 rows, every camp a half day). A parent picks real camps session by session and
+its 2026 slate: 219 rows, ages basis), Charlotte Christian third (plan
+`charlottechristianschedulebuilder`, on its 2027 slate: 116 rows, every camp a half day) and
+Charlotte Latin fourth (plan `charlottelatinschedulebuilder`, on its 2027 slate: 191 rows, ages
+basis). A parent picks real camps session by session and
 gets a week and month view, a total for tuition, care, lunch and registration, every clash
 marked "Conflict", and a one-page printed plan. It is data-driven: the card renders when a
 school's module has `catalog`, `costPlanner` and `scheduleBuilder`, and `check:summerbuilder`
@@ -461,8 +463,14 @@ neither, as at Cannon). Four more since plan `charlottechristianschedulebuilder`
 (`'TK'` or `'JK'` for grade −1), single-sex camps read from a grade label ending " girls" or
 " boys", an optional `completeCare` (absent: Before + After are added), a `'bridgeCare'` lunch
 rule (no lunch sold; a morning + an afternoon camp gets the noon hour free) and
-`registrationRise` (a fee that rises after a date; the totals count the base fee). A school
-that differs in another way still needs an engine change, never bent data. A picker row whose camp (same name, fitting the camper) also
+`registrationRise` (a fee that rises after a date; the totals count the base fee). Four more
+since plan `charlottelatinschedulebuilder`: After Care in tiers that end at different hours
+(`rates.afterTiers`), a combined rate covering one named tier (`completeCareWith`) under the
+school's own name (`careBundleName`, Latin's "Super Care"), an `'onCampus'` lunch rule (sold
+only in a week whose camps cover lunch), half-year ages (3.5–4.5) and `priceAtVendor` (a camp
+an outside company prices: listed, never added). A school
+that differs in another way still needs an engine change, never bent data.
+ A picker row whose camp (same name, fitting the camper) also
 runs in another session carries a blue `+N` count badge, N being the other sessions, which
 names them on hover, focus or tap, and each By week block carries its camp's category tag
 (plan `othersessions`, `otherSessions()` in the engine). Below 720px the picker stacks into one block per camp (CSS only on the same table,
