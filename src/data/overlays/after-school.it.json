@@ -76,7 +76,6 @@
         "providence-day:coverage.summer.season",
         "charlotte-latin:coverage.summer.season",
         "charlotte-christian:coverage.summer.season",
-        "charlotte-country-day:coverage.summer.season",
         "cannon:coverage.summer.season",
         "gaston-day:coverage.summer.season",
         "trinity-episcopal:coverage.summer.season",
@@ -2724,8 +2723,15 @@
       ]
     },
     {
-      "t": "**Country Day Summer Programs** — dai 4 ai 18 anni (la pagina del doposcuola dice 3–18), fino al 24 luglio 2026. La scuola promuove oltre 150 camp dall'8 giugno; il suo elenco con i prezzi comprende 132 sessioni dal 1º giugno. Assistenza pre-camp 7:30–9:00 a.m. a $105 a settimana; assistenza pomeridiana $85 a settimana. Esiste una **domanda separata di aiuto finanziario per l'estate**.",
-      "of": "696610c1",
+      "t": "GIU–AGO",
+      "of": "4f3a376a",
+      "at": [
+        "charlotte-country-day:coverage.summer.season"
+      ]
+    },
+    {
+      "t": "**Country Day Summer Programs**, Summer Sports e Summer at Our Farm. La maggior parte dei campi va dai 4 anni alla classe 8 in ingresso. Un campo di hockey su prato accoglie le classi 1–9, e un programma di saggi per il college è rivolto agli studenti in ingresso in 12ª. La fattoria accoglie le classi in ingresso 2–10, e la pagina del doposcuola indica età 3–18. I campi del Cannon Campus si svolgono dal 1º giugno al 13 agosto 2027, quelli della fattoria dal 1º giugno al 6 agosto. L’assistenza pre-campo (Morning Mateys) va dalle 7:30 alle 8:30 a.m. a $80 a settimana; l’assistenza post-campo (Sunset Sailors) va fino alle 5:30 p.m. a $120 a settimana. Le iscrizioni aprono il 5 gennaio su CampDoc. Gli studenti attuali già inseriti nel processo di aiuto della scuola possono chiedere l’**aiuto finanziario per l’estate**.",
+      "of": "6af28985",
       "at": [
         "charlotte-country-day:coverage.summer.text"
       ]
@@ -2803,6 +2809,13 @@
       "of": "5146c505",
       "at": [
         "charlotte-country-day:coverage.flags[2].text"
+      ]
+    },
+    {
+      "t": "La pagina dell’aiuto finanziario estivo è attiva, ma il suo modulo elenca ancora le settimane del 2026 (\"Week of June 8\", \"Week of June 15\") e i nomi dell’assistenza del 2026, e nessuna pagina estiva 2027 vi rimanda. Mantenuta e limitata alle famiglie che già ricevono aiuti (utente, 2026-12-21). Record estivo TO VERIFY 13.",
+      "of": "61c71845",
+      "at": [
+        "charlotte-country-day:coverage.flags[3].text"
       ]
     },
     {
@@ -3094,8 +3107,8 @@
       ]
     },
     {
-      "t": "Non è pubblicato alcuno sconto per fratelli sull'Extended Day, e non è pubblicata alcuna politica di aiuto finanziario per l'Extended Day. È fatturato come **addebito accessorio**, il che lo colloca al di fuori dell'assistenza alla retta, anche se circa il 20% degli studenti riceve un aiuto sulla retta. La pagina della retta dice $9.4M a 341 studenti e Fast Facts dice $10.1M a 347. I programmi estivi, al contrario, hanno una propria domanda di aiuto.",
-      "of": "a659c262",
+      "t": "Non è pubblicato alcuno sconto per fratelli sull'Extended Day, e non è pubblicata alcuna politica di aiuto finanziario per l'Extended Day. È fatturato come **addebito accessorio**, il che lo colloca al di fuori dell'assistenza alla retta, anche se circa il 20% degli studenti riceve un aiuto sulla retta. La pagina della retta dice $9.4M a 341 studenti e Fast Facts dice $10.1M a 347. I programmi estivi, al contrario, hanno una propria domanda di aiuto, per gli studenti attuali già inseriti nel processo di aiuto della scuola.",
+      "of": "aff77105",
       "at": [
         "charlotte-country-day:cost.flags[1].text"
       ]
@@ -3271,8 +3284,8 @@
       ]
     },
     {
-      "t": "Il catalogo dell'enrichment è invisibile alle famiglie interessate. La scuola pubblicizza \"more than 25 after-school enrichment classes\". I suoi esempi: musica · arte · scienza · scacchi · karate · cheerleading · hockey su prato · baseball · pallavolo · preparazione SAT/ACT · coding · teatro · robotica. Ma l'elenco dei corsi si trova dietro il portale di iscrizione UltraCamp, quindi non è pubblico. Nessuna pagina pubblica riporta i nomi con giorni, gradi e tariffe.",
-      "of": "c9f58a4a",
+      "t": "Il catalogo dell'enrichment è invisibile alle famiglie interessate. La scuola pubblicizza \"more than 25 after-school enrichment classes\". I suoi esempi: musica · arte · scienza · scacchi · karate · cheerleading · hockey su prato · baseball · pallavolo · preparazione SAT/ACT · coding · teatro · robotica. Ma l'elenco dei corsi si trova dietro il portale di iscrizione SchoolDoc, quindi non è pubblico. Nessuna pagina pubblica riporta i nomi con giorni, gradi e tariffe.",
+      "of": "4739d2d5",
       "at": [
         "charlotte-country-day:dayInside.flags[0].text"
       ]
@@ -3299,8 +3312,8 @@
       ]
     },
     {
-      "t": "Il portale UltraCamp ha restituito **zero risultati** quando la ricerca lo ha controllato. Ricontrollalo prima di fare affidamento sulla riga \"non è pubblico\" qui sopra.",
-      "of": "63eae3c3",
+      "t": "Il portale UltraCamp ha restituito **zero risultati** quando la ricerca lo ha controllato. Da allora le iscrizioni all'enrichment sono passate a SchoolDoc (i link Register della pagina dell'enrichment, letti il 2026-12-21). Ricontrollalo prima di fare affidamento sulla riga \"non è pubblico\" qui sopra.",
+      "of": "b3f254a1",
       "at": [
         "charlotte-country-day:dayInside.flags[4].text"
       ]
@@ -3390,8 +3403,8 @@
       ]
     },
     {
-      "t": "**L'Extended Day sembra collocarsi al di fuori dell'aiuto finanziario.** È fatturato come addebito accessorio senza alcuna politica di aiuto pubblicata, anche se circa il 20% degli studenti riceve assistenza alla retta. La pagina della retta dice $9.4M a 341 studenti e Fast Facts dice $10.1M a 347. I programmi estivi, al contrario, hanno una propria domanda di aiuto.",
-      "of": "1829d03b",
+      "t": "**L'Extended Day sembra collocarsi al di fuori dell'aiuto finanziario.** È fatturato come addebito accessorio senza alcuna politica di aiuto pubblicata, anche se circa il 20% degli studenti riceve assistenza alla retta. La pagina della retta dice $9.4M a 341 studenti e Fast Facts dice $10.1M a 347. I programmi estivi, al contrario, hanno una propria domanda di aiuto, per gli studenti attuali già inseriti nel processo di aiuto della scuola.",
+      "of": "7dd0f724",
       "at": [
         "charlotte-country-day:verdict.watchouts[2]"
       ]
@@ -3425,8 +3438,8 @@
       ]
     },
     {
-      "t": "**Tre portali, tre login** — Extended Day su Veracross, enrichment ed estate su UltraCamp, nuoto su Jackrabbit.",
-      "of": "67ff3bdb",
+      "t": "**Quattro portali, quattro login** — Extended Day su Veracross, enrichment su SchoolDoc, estate su CampDoc, nuoto su Jackrabbit.",
+      "of": "cbe61947",
       "at": [
         "charlotte-country-day:verdict.watchouts[7]"
       ]

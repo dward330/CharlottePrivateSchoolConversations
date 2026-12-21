@@ -298,7 +298,6 @@
       "at": [
         "providence-day:[2].values.cannon",
         "providence-day:[2].values.gaston-day",
-        "providence-day:[38].values.charlotte-country-day",
         "providence-day:[38].values.covenant-day",
         "providence-day:[38].values.gaston-day",
         "providence-day:[42].values.charlotte-latin",
@@ -312,6 +311,7 @@
         "providence-day:[2].values.charlotte-christian",
         "providence-day:[2].values.charlotte-catholic",
         "providence-day:[2].values.providence-day",
+        "providence-day:[38].values.charlotte-country-day",
         "providence-day:[42].values.charlotte-christian"
       ]
     },
@@ -5301,8 +5301,8 @@
       ]
     },
     {
-      "t": "Nombre de semaines de camp que l’école organise à l’été 2026, semaines écourtées par les jours fériés comprises. Une saison plus longue, ce sont plus de semaines qu’une famille peut couvrir. Le chiffre de Hickory Grove date de l’été 2023, dernier calendrier trouvé. Les chiffres de Providence Day, de Charlotte Christian et de Charlotte Latin portent sur l’été 2027.",
-      "of": "9d6fa743",
+      "t": "Nombre de semaines de stage que l’école organise à l’été 2026, semaines écourtées par un jour férié comprises. Une saison plus longue représente plus de semaines qu’une famille peut couvrir. Le chiffre de Hickory Grove date de l’été 2023, le dernier calendrier trouvé. Ceux de Providence Day, Charlotte Christian, Charlotte Latin et Charlotte Country Day datent de l’été 2027.",
+      "of": "3028fba9",
       "at": [
         "providence-day:[38].note"
       ]
@@ -5358,8 +5358,8 @@
       ]
     },
     {
-      "t": "Huit semaines, y compris la semaine « Pre-Camp » du 1-5 juin, qui compte 9 camps tarifés. La page d’été de l’école elle-même présente la saison comme les sept semaines à partir du 8 juin.",
-      "of": "e9f9e019",
+      "t": "Onze semaines, du 1er juin au 13 août 2027, au Cannon Campus. Trois sont des semaines de quatre jours : 1er–4 juin, 14–17 juin et 6–9 juillet. Summer at Our Farm dure dix semaines, jusqu’au 6 août.",
+      "of": "003f2bee",
       "at": [
         "providence-day:[38].quals.charlotte-country-day.text"
       ]
@@ -5414,8 +5414,8 @@
       ]
     },
     {
-      "t": "Camps proposés dans le catalogue 2026 de l’école elle-même. Les conventions de décompte diffèrent — la plupart des écoles comptent chaque semaine de camp comme une ligne distincte — il faut donc lire les notes de chaque cellule avant de comparer. Le chiffre de Hickory Grove date de l’été 2023, dernier calendrier trouvé. Les chiffres de Providence Day, de Charlotte Christian et de Charlotte Latin portent sur l’été 2027.",
-      "of": "3ebb0a42",
+      "t": "Offres de stages dans le catalogue 2026 de l’école. Les méthodes de décompte diffèrent — la plupart des écoles comptent chaque semaine d’un stage comme une ligne distincte — lisez donc les notes de chaque cellule avant de comparer. Le chiffre de Hickory Grove date de l’été 2023, le dernier calendrier trouvé. Ceux de Providence Day, Charlotte Christian, Charlotte Latin et Charlotte Country Day datent de l’été 2027.",
+      "of": "14f02a62",
       "at": [
         "providence-day:[39].note"
       ]
@@ -5435,8 +5435,8 @@
       ]
     },
     {
-      "t": "132",
-      "of": "7b3aafdd",
+      "t": "170",
+      "of": "e130c313",
       "at": [
         "providence-day:[39].values.charlotte-country-day"
       ]
@@ -5538,8 +5538,8 @@
       ]
     },
     {
-      "t": "132 lignes tarifées, soit environ 75 intitulés de camp distincts. L’école présente par ailleurs le programme comme « plus de 150 options de camp passionnantes », un chiffre que sa liste publique ne détaille pas.",
-      "of": "cf60e84d",
+      "t": "170 offres stage-semaine en 2027 : 157 au Cannon Campus pour 75 noms de stages, plus 10 semaines de Wild & Rooted et 3 de Cast & Explore à Our Farm. Leaders in Training n’est pas compté, car ses semaines ne sont pas publiées.",
+      "of": "21818110",
       "at": [
         "providence-day:[39].quals.charlotte-country-day.text"
       ]
@@ -5693,8 +5693,8 @@
       ]
     },
     {
-      "t": "La tranche la plus basse publiée dans la liste est Âge 4. Les pages de l’école elle-même divergent sur ce seuil — la page d’été indique 4–18 ans, la page périscolaire 3–18 ans.",
-      "of": "ef5848a4",
+      "t": "La plupart des stages vont de 4 ans au futur niveau 8. Un stage de hockey sur gazon accueille les niveaux 1–9, et un programme d’essais universitaires s’adresse aux futurs élèves de 12e année. Summer at Our Farm accueille les futurs niveaux 2–10. La page périscolaire indique que les stages s’adressent aux 3–18 ans.",
+      "of": "ada045b4",
       "at": [
         "providence-day:[40].quals.charlotte-country-day.text"
       ]
@@ -5767,6 +5767,7 @@
       "of": "ed8a2e9b",
       "at": [
         "providence-day:[41].values.cannon",
+        "providence-day:[41].values.charlotte-country-day",
         "providence-day:[41].values.charlotte-latin",
         "providence-day:[41].values.covenant-day"
       ]
@@ -5777,13 +5778,6 @@
       "at": [
         "providence-day:[41].values.charlotte-christian",
         "providence-day:[41].values.charlotte-prep"
-      ]
-    },
-    {
-      "t": "7:30 a.m.–5:00 p.m.",
-      "of": "792cd57e",
-      "at": [
-        "providence-day:[41].values.charlotte-country-day"
       ]
     },
     {
@@ -5843,8 +5837,8 @@
       ]
     },
     {
-      "t": "Une amplitude de neuf heures et demie : Morning Care dès 7:30 am ($105/semaine) et Afternoon Care jusqu’à 5 pm ($85/semaine), ou $160/semaine en formule groupée Super Care. La récupération tardive est facturée $1/minute après 5 pm.",
-      "of": "e8bfeef8",
+      "t": "Une amplitude de dix heures : Morning Mateys dès 7:30 am ($80/semaine) et Sunset Sailors jusqu’à 5:30 pm ($120/semaine), ou $170 pour les deux (Captain’s Crew). Les semaines de quatre jours coûtent $65, $95 et $135. La garde a lieu uniquement au Cannon Campus.",
+      "of": "f143f63b",
       "at": [
         "providence-day:[41].quals.charlotte-country-day.text"
       ]

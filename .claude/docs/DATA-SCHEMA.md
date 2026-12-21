@@ -2135,9 +2135,9 @@ counts (a label mapping to two rows cannot attribute its clubs; `us-organization
 
 **Camp categories** (Summer Programs topic, `src/lib/summerMatrix.ts` → `CompareSummerRows.tsx`):
 10 rows. Each school's `catalog.categoryFilters[].label` maps through `SUMMER_CATEGORY_ALIASES`
-(generic buckets → null); Charlotte Country Day files camps by time of day, so its rows come from
+(generic buckets → null); a row a school's filters do not carry but a named camp plainly is comes from
 `SUMMER_OVERRIDES`, a camp name per row that the check asserts exists. Every tooltip ends with the
-catalog's `intro`, where the sample / archive caveats live. A school with no summer module is N/A.
+catalog's `intro`, where the archive / sports-only caveats live. A school with no summer module is N/A.
 The PreK-8 schools that hold Summer Programs have columns here too (plan `k8compare`), so its
 counts are over the high schools plus those schools.
 

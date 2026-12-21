@@ -362,3 +362,39 @@ Re-opened before typing (PD-V3).
 - https://www.charlottecountryday.org/bucsnet/after-school/extended-day (HTTP 200): "late pick-ups
   after 6 pm are charged $10 per 10-minute interval". Beyond Tuition now lists it, per the user's
   ruling of 2026-11-23 (list every published Extended Day charge).
+
+### Re-verification 2026-12-21 (/summer-refresh)
+
+Read in Claude in Chrome for the summer facts this area restates (the summer box, the
+summer-aid fact and the portals watchout):
+
+- https://www.charlottecountryday.org/cd-experience/after-school (HTTP 200): still "hundreds of
+  camps for children ages 3–18". The page names no registration portal, so it neither confirms
+  nor changes the enrichment half of the "three portals" watchout.
+- https://www.charlottecountryday.org/summer (HTTP 200): summer 2027 registers on CampDoc, "our
+  new registration platform", opening January 5 at 8 pm. Summer is no longer on UltraCamp.
+- https://www.charlottecountryday.org/summer/financial-aid (HTTP 200): "Country Day’s Summer
+  Programs offer a limited number of financial aid opportunities for current students who are
+  already part of the school’s financial aid process through the Admissions Office". Its form
+  still lists 2026 weeks and 2026 care names, and no 2027 summer page links to it. The user
+  chose (2026-12-21) to keep the summer-aid sentence, cite this page and narrow it to current
+  aid families, with a dev-only verify flag for the 2026 form.
+
+### Re-verification 2026-12-21 (plan ccdsummerrefresh, implement)
+
+Read in Claude in Chrome before rewriting the portals watchout (plan step 7):
+
+- https://www.charlottecountryday.org/bucsnet/after-school (HTTP 200): no UltraCamp or CampDoc
+  link; its portal links are Veracross (inquiry, parent portal).
+- https://www.charlottecountryday.org/bucsnet/after-school/enrichment (HTTP 200): the
+  "Register!" links now go to SchoolDoc,
+  https://app.schooldoc.com/!/dn/login?r=ccds%20enrichment. The page names no UltraCamp. Its
+  2026–27 registration dates: August 31, 10 am (Fall Long, 9/22/26–11/5/26); October 26, 10 am
+  (Mini-Winter and Winter Camps, 11/16/26–12/11/26); December 28, 10 am (Winter Long,
+  1/25/27–3/12/27); March 8, 10 am (Mini-Spring, 4/5/27–4/23/27). "Full payment is due at the
+  time of registration"; "Refunds are not available once a student has been registered for a
+  class".
+- So enrichment is on SchoolDoc and summer on CampDoc, neither on UltraCamp. The watchout
+  becomes "Four portals, four logins — Extended Day on Veracross, enrichment on SchoolDoc,
+  summer on CampDoc, swim on Jackrabbit", and the enrichment gap flag names SchoolDoc as the
+  portal the class list sits behind.

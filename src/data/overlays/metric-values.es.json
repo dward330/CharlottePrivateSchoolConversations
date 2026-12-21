@@ -298,7 +298,6 @@
       "at": [
         "providence-day:[2].values.cannon",
         "providence-day:[2].values.gaston-day",
-        "providence-day:[38].values.charlotte-country-day",
         "providence-day:[38].values.covenant-day",
         "providence-day:[38].values.gaston-day",
         "providence-day:[42].values.charlotte-latin",
@@ -312,6 +311,7 @@
         "providence-day:[2].values.charlotte-christian",
         "providence-day:[2].values.charlotte-catholic",
         "providence-day:[2].values.providence-day",
+        "providence-day:[38].values.charlotte-country-day",
         "providence-day:[42].values.charlotte-christian"
       ]
     },
@@ -5301,8 +5301,8 @@
       ]
     },
     {
-      "t": "Número de semanas de campamento que el colegio ofrece en el verano de 2026, incluidas las semanas acortadas por festivos. Una temporada más larga son más semanas que una familia puede cubrir. La cifra de Hickory Grove es del verano de 2023, el último calendario encontrado. Las cifras de Providence Day, Charlotte Christian y Charlotte Latin son del verano de 2027.",
-      "of": "9d6fa743",
+      "t": "Número de semanas de campamento que el colegio ofrece en el verano de 2026, contando las semanas festivas más cortas. Una temporada más larga son más semanas que una familia puede cubrir. La cifra de Hickory Grove es del verano de 2023, el último calendario encontrado. Las cifras de Providence Day, Charlotte Christian, Charlotte Latin y Charlotte Country Day son del verano de 2027.",
+      "of": "3028fba9",
       "at": [
         "providence-day:[38].note"
       ]
@@ -5358,8 +5358,8 @@
       ]
     },
     {
-      "t": "Ocho semanas, incluida la semana “Pre-Camp” del 1-5 de junio, que incluye 9 campamentos con precio. La propia página de verano del colegio promociona la temporada como las siete semanas a partir del 8 de junio.",
-      "of": "e9f9e019",
+      "t": "Once semanas, del 1 de junio al 13 de agosto de 2027, en el Cannon Campus. Tres son semanas de cuatro días: 1–4 de junio, 14–17 de junio y 6–9 de julio. Summer at Our Farm dura diez semanas, hasta el 6 de agosto.",
+      "of": "003f2bee",
       "at": [
         "providence-day:[38].quals.charlotte-country-day.text"
       ]
@@ -5414,8 +5414,8 @@
       ]
     },
     {
-      "t": "Campamentos ofrecidos en el catálogo 2026 del propio colegio. Los criterios de recuento difieren (la mayoría de los colegios cuenta cada semana en que se imparte un campamento como una fila aparte), así que conviene leer las notas de cada celda antes de comparar. La cifra de Hickory Grove es del verano de 2023, el último calendario encontrado. Las cifras de Providence Day, Charlotte Christian y Charlotte Latin son del verano de 2027.",
-      "of": "3ebb0a42",
+      "t": "Ofertas de campamento en el propio catálogo 2026 del colegio. Los criterios de recuento varían —la mayoría de los colegios cuenta como fila aparte cada semana en que se ofrece un campamento—, así que lee las notas de cada celda antes de comparar. La cifra de Hickory Grove es del verano de 2023, el último calendario encontrado. Las cifras de Providence Day, Charlotte Christian, Charlotte Latin y Charlotte Country Day son del verano de 2027.",
+      "of": "14f02a62",
       "at": [
         "providence-day:[39].note"
       ]
@@ -5435,8 +5435,8 @@
       ]
     },
     {
-      "t": "132",
-      "of": "7b3aafdd",
+      "t": "170",
+      "of": "e130c313",
       "at": [
         "providence-day:[39].values.charlotte-country-day"
       ]
@@ -5538,8 +5538,8 @@
       ]
     },
     {
-      "t": "132 filas con precio, unos 75 títulos de campamento distintos. El colegio promociona además el programa como “más de 150 opciones de campamento apasionantes”, una cifra que su listado público no detalla.",
-      "of": "cf60e84d",
+      "t": "170 combinaciones de campamento y semana en 2027: 157 en el Cannon Campus a partir de 75 nombres de campamento, más 10 semanas de Wild & Rooted y 3 de Cast & Explore en Our Farm. Leaders in Training no se cuenta, porque sus semanas no se publican.",
+      "of": "21818110",
       "at": [
         "providence-day:[39].quals.charlotte-country-day.text"
       ]
@@ -5693,8 +5693,8 @@
       ]
     },
     {
-      "t": "La banda más baja publicada en el listado es Edad 4. Las propias páginas del colegio no coinciden en el mínimo — la página de verano dice de 4–18 años y la de actividades extraescolares dice de 3–18.",
-      "of": "ef5848a4",
+      "t": "La mayoría de los campamentos van desde los 4 años hasta quienes pasan al grado 8. Un campamento de hockey sobre césped admite los grados 1–9, y un programa de ensayos universitarios atiende a quienes pasan al grado 12. Summer at Our Farm admite a quienes pasan a los grados 2–10. La página de After School dice que los campamentos atienden a niños de 3–18 años.",
+      "of": "ada045b4",
       "at": [
         "providence-day:[40].quals.charlotte-country-day.text"
       ]
@@ -5767,6 +5767,7 @@
       "of": "ed8a2e9b",
       "at": [
         "providence-day:[41].values.cannon",
+        "providence-day:[41].values.charlotte-country-day",
         "providence-day:[41].values.charlotte-latin",
         "providence-day:[41].values.covenant-day"
       ]
@@ -5777,13 +5778,6 @@
       "at": [
         "providence-day:[41].values.charlotte-christian",
         "providence-day:[41].values.charlotte-prep"
-      ]
-    },
-    {
-      "t": "7:30 AM–5:00 PM",
-      "of": "792cd57e",
-      "at": [
-        "providence-day:[41].values.charlotte-country-day"
       ]
     },
     {
@@ -5843,8 +5837,8 @@
       ]
     },
     {
-      "t": "Una franja de nueve horas y media: Morning Care desde las 7:30 am ($105/semana) y Afternoon Care hasta las 5 pm ($85/semana), o $160/semana en el paquete Super Care. La recogida tardía cuesta $1/minuto a partir de las 5 pm.",
-      "of": "e8bfeef8",
+      "t": "Un horario de diez horas: Morning Mateys desde las 7:30 am ($80/semana) y Sunset Sailors hasta las 5:30 pm ($120/semana), o $170 por ambos (Captain’s Crew). Las semanas de cuatro días cuestan $65, $95 y $135. El cuidado solo se ofrece en el Cannon Campus.",
+      "of": "f143f63b",
       "at": [
         "providence-day:[41].quals.charlotte-country-day.text"
       ]

@@ -76,7 +76,6 @@
         "providence-day:coverage.summer.season",
         "charlotte-latin:coverage.summer.season",
         "charlotte-christian:coverage.summer.season",
-        "charlotte-country-day:coverage.summer.season",
         "cannon:coverage.summer.season",
         "gaston-day:coverage.summer.season",
         "trinity-episcopal:coverage.summer.season",
@@ -2724,8 +2723,15 @@
       ]
     },
     {
-      "t": "**Country Day Summer Programs** — de 4 a 18 años (la página de After School dice 3–18), hasta el 24 de julio de 2026. El colegio promociona más de 150 campamentos desde el 8 de junio; su listado con precios tiene 132 sesiones desde el 1 de junio. Cuidado previo al campamento de 7:30 a 9:00 a.m. a $105 a la semana; cuidado por la tarde a $85 a la semana. Existe una **solicitud de ayuda financiera aparte para el verano**.",
-      "of": "696610c1",
+      "t": "JUN–AGO",
+      "of": "4f3a376a",
+      "at": [
+        "charlotte-country-day:coverage.summer.season"
+      ]
+    },
+    {
+      "t": "**Country Day Summer Programs**, Summer Sports y Summer at Our Farm. La mayoría de los campamentos van desde los 4 años hasta quienes pasan al grado 8. Un campamento de hockey sobre césped admite los grados 1–9, y un programa de ensayos universitarios atiende a quienes pasan al grado 12. La granja admite a quienes pasan a los grados 2–10, y la página de After School dice de 3–18 años. Los campamentos de Cannon van del 1 de junio al 13 de agosto de 2027, y los de la granja del 1 de junio al 6 de agosto. El cuidado previo al campamento (Morning Mateys) es de 7:30 a 8:30 a.m. a $80 a la semana; el cuidado posterior (Sunset Sailors) llega hasta las 5:30 p.m. a $120 a la semana. La inscripción abre el 5 de enero en CampDoc. Los estudiantes actuales que ya están en el proceso de ayuda del colegio pueden solicitar **ayuda financiera para el verano**.",
+      "of": "6af28985",
       "at": [
         "charlotte-country-day:coverage.summer.text"
       ]
@@ -2803,6 +2809,13 @@
       "of": "5146c505",
       "at": [
         "charlotte-country-day:coverage.flags[2].text"
+      ]
+    },
+    {
+      "t": "La página de ayuda financiera de verano está activa, pero su formulario todavía enumera semanas de 2026 (\"Semana del 8 de junio\", \"Semana del 15 de junio\") y nombres de cuidado de 2026, y ninguna página de verano 2027 enlaza con ella. Se mantiene, limitada a las familias que ya reciben ayuda (usuario, 2026-12-21). Registro de verano TO VERIFY 13.",
+      "of": "61c71845",
+      "at": [
+        "charlotte-country-day:coverage.flags[3].text"
       ]
     },
     {
@@ -3094,8 +3107,8 @@
       ]
     },
     {
-      "t": "No se publica ningún descuento por hermanos para Extended Day, ni se publica ninguna política de ayuda financiera para Extended Day. Se factura como **cargo accesorio**, lo que lo deja fuera de la ayuda a la matrícula, aunque alrededor del 20% de los estudiantes reciban ayuda a la matrícula. La página de matrícula dice $9.4M para 341 estudiantes, y Fast Facts dice $10.1M para 347. Los programas de verano, en cambio, sí tienen su propia solicitud de ayuda.",
-      "of": "a659c262",
+      "t": "No se publica ningún descuento por hermanos para Extended Day, ni se publica ninguna política de ayuda financiera para Extended Day. Se factura como **cargo accesorio**, lo que lo deja fuera de la ayuda a la matrícula, aunque alrededor del 20% de los estudiantes reciban ayuda a la matrícula. La página de matrícula dice $9.4M para 341 estudiantes, y Fast Facts dice $10.1M para 347. Los programas de verano, en cambio, sí tienen su propia solicitud de ayuda, para los estudiantes actuales que ya están en el proceso de ayuda del colegio.",
+      "of": "aff77105",
       "at": [
         "charlotte-country-day:cost.flags[1].text"
       ]
@@ -3271,8 +3284,8 @@
       ]
     },
     {
-      "t": "El catálogo de enriquecimiento es invisible para las familias que aún no se han matriculado. El colegio anuncia \"more than 25 after-school enrichment classes\". Sus ejemplos: música · arte · ciencia · ajedrez · kárate · cheerleading · hockey sobre hierba · béisbol · voleibol · preparación para el SAT/ACT · programación · teatro · robótica. Pero la lista de clases está detrás del portal de inscripción UltraCamp, así que no es pública. Ninguna página pública ofrece nombres con días, grados y tarifas.",
-      "of": "c9f58a4a",
+      "t": "El catálogo de enriquecimiento es invisible para las familias que aún no se han matriculado. El colegio anuncia \"more than 25 after-school enrichment classes\". Sus ejemplos: música · arte · ciencia · ajedrez · kárate · cheerleading · hockey sobre hierba · béisbol · voleibol · preparación para el SAT/ACT · programación · teatro · robótica. Pero la lista de clases está detrás del portal de inscripción SchoolDoc, así que no es pública. Ninguna página pública ofrece nombres con días, grados y tarifas.",
+      "of": "4739d2d5",
       "at": [
         "charlotte-country-day:dayInside.flags[0].text"
       ]
@@ -3299,8 +3312,8 @@
       ]
     },
     {
-      "t": "El portal UltraCamp devolvió **cero resultados** cuando la investigación lo consultó. Vuelve a comprobarlo antes de dar por buena la línea \"no es pública\" de arriba.",
-      "of": "63eae3c3",
+      "t": "El portal UltraCamp devolvió **cero resultados** cuando la investigación lo consultó. Desde entonces, la inscripción a las clases de enriquecimiento ha pasado a SchoolDoc (según los enlaces Register de la página de enriquecimiento, leída el 2026-12-21). Vuelve a comprobarlo antes de dar por buena la línea \"no es pública\" de arriba.",
+      "of": "b3f254a1",
       "at": [
         "charlotte-country-day:dayInside.flags[4].text"
       ]
@@ -3390,8 +3403,8 @@
       ]
     },
     {
-      "t": "**Extended Day parece quedar fuera de la ayuda financiera.** Se factura como cargo accesorio sin ninguna política de ayuda publicada, aunque alrededor del 20% de los estudiantes recibe ayuda para la matrícula. La página de matrícula dice $9.4M para 341 estudiantes, y Fast Facts dice $10.1M para 347. Los programas de verano, en cambio, sí tienen su propia solicitud de ayuda.",
-      "of": "1829d03b",
+      "t": "**Extended Day parece quedar fuera de la ayuda financiera.** Se factura como cargo accesorio sin ninguna política de ayuda publicada, aunque alrededor del 20% de los estudiantes recibe ayuda para la matrícula. La página de matrícula dice $9.4M para 341 estudiantes, y Fast Facts dice $10.1M para 347. Los programas de verano, en cambio, sí tienen su propia solicitud de ayuda, para los estudiantes actuales que ya están en el proceso de ayuda del colegio.",
+      "of": "7dd0f724",
       "at": [
         "charlotte-country-day:verdict.watchouts[2]"
       ]
@@ -3425,8 +3438,8 @@
       ]
     },
     {
-      "t": "**Tres portales, tres accesos** — Extended Day en Veracross, enriquecimiento y verano en UltraCamp, natación en Jackrabbit.",
-      "of": "67ff3bdb",
+      "t": "**Cuatro portales, cuatro accesos** — Extended Day en Veracross, enriquecimiento en SchoolDoc, verano en CampDoc, natación en Jackrabbit.",
+      "of": "cbe61947",
       "at": [
         "charlotte-country-day:verdict.watchouts[7]"
       ]

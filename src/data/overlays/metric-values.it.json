@@ -298,7 +298,6 @@
       "at": [
         "providence-day:[2].values.cannon",
         "providence-day:[2].values.gaston-day",
-        "providence-day:[38].values.charlotte-country-day",
         "providence-day:[38].values.covenant-day",
         "providence-day:[38].values.gaston-day",
         "providence-day:[42].values.charlotte-latin",
@@ -312,6 +311,7 @@
         "providence-day:[2].values.charlotte-christian",
         "providence-day:[2].values.charlotte-catholic",
         "providence-day:[2].values.providence-day",
+        "providence-day:[38].values.charlotte-country-day",
         "providence-day:[42].values.charlotte-christian"
       ]
     },
@@ -5301,8 +5301,8 @@
       ]
     },
     {
-      "t": "Numero di settimane di campo che la scuola organizza nell’estate 2026, incluse le settimane accorciate dalle festività. Una stagione più lunga significa più settimane che una famiglia può coprire. Il dato di Hickory Grove è dell’estate 2023, l’ultimo calendario trovato. I dati di Providence Day, di Charlotte Christian e di Charlotte Latin sono dell’estate 2027.",
-      "of": "9d6fa743",
+      "t": "Numero di settimane di campo che la scuola organizza nell’estate 2026, contando le settimane accorciate per le festività. Una stagione più lunga significa più settimane che una famiglia può coprire. Il dato di Hickory Grove si riferisce all’estate 2023, l’ultimo calendario trovato. I dati di Providence Day, Charlotte Christian, Charlotte Latin e Charlotte Country Day si riferiscono all’estate 2027.",
+      "of": "3028fba9",
       "at": [
         "providence-day:[38].note"
       ]
@@ -5358,8 +5358,8 @@
       ]
     },
     {
-      "t": "Otto settimane, compresa la settimana “Pre-Camp” dell’1-5 giugno, che comprende 9 campi a pagamento. La pagina estiva della scuola stessa presenta la stagione come le sette settimane a partire dall’8 giugno.",
-      "of": "e9f9e019",
+      "t": "Undici settimane, dal 1º giugno al 13 agosto 2027, al Cannon Campus. Tre sono settimane di quattro giorni: 1º–4 giugno, 14–17 giugno e 6–9 luglio. Summer at Our Farm dura dieci settimane, fino al 6 agosto.",
+      "of": "003f2bee",
       "at": [
         "providence-day:[38].quals.charlotte-country-day.text"
       ]
@@ -5414,8 +5414,8 @@
       ]
     },
     {
-      "t": "Campi proposti nel catalogo 2026 della scuola stessa. Le convenzioni di conteggio variano — la maggior parte delle scuole conta come riga distinta ogni settimana in cui si svolge un campo — quindi conviene leggere le note delle singole celle prima di confrontare. Il dato di Hickory Grove è dell’estate 2023, l’ultimo calendario trovato. I dati di Providence Day, di Charlotte Christian e di Charlotte Latin sono dell’estate 2027.",
-      "of": "3ebb0a42",
+      "t": "Proposte di campo nel catalogo 2026 della scuola stessa. I criteri di conteggio variano — la maggior parte delle scuole conta ogni settimana in cui si svolge un campo come una riga a sé — quindi leggete le note di ogni cella prima di confrontare. Il dato di Hickory Grove si riferisce all’estate 2023, l’ultimo calendario trovato. I dati di Providence Day, Charlotte Christian, Charlotte Latin e Charlotte Country Day si riferiscono all’estate 2027.",
+      "of": "14f02a62",
       "at": [
         "providence-day:[39].note"
       ]
@@ -5435,8 +5435,8 @@
       ]
     },
     {
-      "t": "132",
-      "of": "7b3aafdd",
+      "t": "170",
+      "of": "e130c313",
       "at": [
         "providence-day:[39].values.charlotte-country-day"
       ]
@@ -5538,8 +5538,8 @@
       ]
     },
     {
-      "t": "132 righe a pagamento, circa 75 titoli di campo distinti. La scuola promuove inoltre il programma come “oltre 150 entusiasmanti opzioni di campo”, una cifra che il suo elenco pubblico non dettaglia.",
-      "of": "cf60e84d",
+      "t": "170 proposte campo-settimana nel 2027: 157 al Cannon Campus da 75 nomi di campo, più 10 settimane di Wild & Rooted e 3 di Cast & Explore a Our Farm. Leaders in Training non è contato, perché le sue settimane non sono pubblicate.",
+      "of": "21818110",
       "at": [
         "providence-day:[39].quals.charlotte-country-day.text"
       ]
@@ -5693,8 +5693,8 @@
       ]
     },
     {
-      "t": "La fascia più bassa pubblicata nell’elenco è Età 4. Le pagine della scuola stessa non concordano sul limite inferiore — la pagina estiva indica 4–18 anni, quella del doposcuola 3–18.",
-      "of": "ef5848a4",
+      "t": "La maggior parte dei campi va dai 4 anni alla classe 8 in ingresso. Un campo di hockey su prato accoglie le classi 1–9, e un programma di saggi per il college è rivolto agli studenti in ingresso in 12ª. Summer at Our Farm accoglie le classi in ingresso 2–10. La pagina del doposcuola dice che i campi sono per età 3–18.",
+      "of": "ada045b4",
       "at": [
         "providence-day:[40].quals.charlotte-country-day.text"
       ]
@@ -5767,6 +5767,7 @@
       "of": "ed8a2e9b",
       "at": [
         "providence-day:[41].values.cannon",
+        "providence-day:[41].values.charlotte-country-day",
         "providence-day:[41].values.charlotte-latin",
         "providence-day:[41].values.covenant-day"
       ]
@@ -5777,13 +5778,6 @@
       "at": [
         "providence-day:[41].values.charlotte-christian",
         "providence-day:[41].values.charlotte-prep"
-      ]
-    },
-    {
-      "t": "7:30 AM–5:00 PM",
-      "of": "792cd57e",
-      "at": [
-        "providence-day:[41].values.charlotte-country-day"
       ]
     },
     {
@@ -5843,8 +5837,8 @@
       ]
     },
     {
-      "t": "Una fascia di nove ore e mezza: Morning Care dalle 7:30 am ($105/settimana) e Afternoon Care fino alle 5 pm ($85/settimana), oppure $160/settimana nel pacchetto Super Care. Il ritiro in ritardo costa $1/minuto dopo le 5 pm.",
-      "of": "e8bfeef8",
+      "t": "Una fascia di dieci ore: Morning Mateys dalle 7:30 am ($80/settimana) e Sunset Sailors fino alle 5:30 pm ($120/settimana), o $170 per entrambi (Captain’s Crew). Le settimane di quattro giorni costano $65, $95 e $135. L’assistenza è offerta solo al Cannon Campus.",
+      "of": "f143f63b",
       "at": [
         "providence-day:[41].quals.charlotte-country-day.text"
       ]

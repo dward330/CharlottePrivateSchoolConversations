@@ -87,7 +87,6 @@
         "providence-day:coverage.summer.season",
         "charlotte-latin:coverage.summer.season",
         "charlotte-christian:coverage.summer.season",
-        "charlotte-country-day:coverage.summer.season",
         "cannon:coverage.summer.season",
         "gaston-day:coverage.summer.season",
         "trinity-episcopal:coverage.summer.season",
@@ -3102,12 +3101,20 @@
       "t": "कोई Extended Day नहीं — केवल 3:45–4:45 का enrichment समय"
     },
     {
-      "text": "**Country Day Summer Programs** — ages 4–18 (the after-school page says 3–18), to 24 July 2026. The school markets 150+ camps from 8 June; its priced listing has 132 sessions from 1 June. Before-camp care 7:30–9:00 a.m. at $105/wk; afternoon care $85/wk. A **separate summer financial-aid application** exists.",
-      "of": "696610c1",
+      "text": "JUN–AUG",
+      "of": "4f3a376a",
+      "at": [
+        "charlotte-country-day:coverage.summer.season"
+      ],
+      "t": "जून–अगस्त"
+    },
+    {
+      "text": "**Country Day Summer Programs**, Summer Sports and Summer at Our Farm. Most camps run from age 4 to rising grade 8. One field hockey camp takes grades 1–9, and a college-essay program serves rising 12th graders. The farm takes rising grades 2–10, and the after-school page says ages 3–18. Cannon camps run 1 June – 13 August 2027, the farm 1 June – 6 August. Before-camp care (Morning Mateys) runs 7:30–8:30 a.m. at $80/wk; after-camp care (Sunset Sailors) runs to 5:30 p.m. at $120/wk. Registration opens 5 January on CampDoc. Current students already in the school’s aid process can apply for **summer financial aid**.",
+      "of": "6af28985",
       "at": [
         "charlotte-country-day:coverage.summer.text"
       ],
-      "t": "**Country Day Summer Programs** — 4–18 आयु (after-school पृष्ठ 3–18 कहता है), 24 जुलाई 2026 तक। स्कूल 8 जून से 150+ camps का प्रचार करता है; उसकी क़ीमतों वाली सूची में 1 जून से 132 सत्र हैं। camp से पहले की देखभाल 7:30–9:00 a.m., $105/सप्ताह पर; दोपहर बाद की देखभाल $85/सप्ताह। गर्मियों के लिए **वित्तीय सहायता का अलग आवेदन** भी है।"
+      "t": "**Country Day Summer Programs**, Summer Sports और Summer at Our Farm। ज़्यादातर कैंप उम्र 4 से कक्षा 8 में जाने वाले बच्चों तक के लिए हैं। एक फ़ील्ड हॉकी कैंप कक्षा 1–9 लेता है, और एक कॉलेज-निबंध कार्यक्रम कक्षा 12 में जाने वाले विद्यार्थियों के लिए है। फ़ार्म कक्षा 2–10 में जाने वाले बच्चों को लेता है, और after-school पेज 3–18 वर्ष कहता है। Cannon कैंप 1 जून – 13 अगस्त 2027 तक चलते हैं, फ़ार्म 1 जून – 6 अगस्त तक। कैंप से पहले की देखभाल (Morning Mateys) 7:30–8:30 a.m. तक, $80/सप्ताह पर; कैंप के बाद की देखभाल (Sunset Sailors) 5:30 p.m. तक, $120/सप्ताह पर। पंजीकरण 5 जनवरी को CampDoc पर खुलता है। स्कूल की सहायता प्रक्रिया में पहले से शामिल मौजूदा विद्यार्थी **गर्मियों की वित्तीय सहायता** के लिए आवेदन कर सकते हैं।"
     },
     {
       "text": "Program year",
@@ -3193,6 +3200,14 @@
         "charlotte-country-day:coverage.flags[2].text"
       ],
       "t": "2026-27 का पंजीकरण **5 जून 2026** को बंद हो गया। अब नामांकन कराने वाले परिवार को $19/घंटा वाले drop-in या प्रतीक्षा-सूची की ओर भेजा जा सकता है; समय-सीमा के बाद उपलब्धता के बारे में कुछ प्रकाशित नहीं है।"
+    },
+    {
+      "text": "The summer financial-aid page is live, but its form still lists 2026 weeks (\"Week of June 8\", \"Week of June 15\") and 2026 care names, and no 2027 summer page links to it. Kept and narrowed to current aid families (user, 2026-12-21). Summer record TO VERIFY 13.",
+      "of": "61c71845",
+      "at": [
+        "charlotte-country-day:coverage.flags[3].text"
+      ],
+      "t": "गर्मियों की वित्तीय सहायता का पेज चालू है, पर उसका फ़ॉर्म अब भी 2026 के सप्ताह (\"Week of June 8\", \"Week of June 15\") और 2026 के देखभाल-नाम दिखाता है, और 2027 का कोई समर पेज उससे लिंक नहीं करता। इसे रखा गया और मौजूदा सहायता-प्राप्त परिवारों तक सीमित किया गया (उपयोगकर्ता, 2026-12-21)। समर रिकॉर्ड में TO VERIFY 13।"
     },
     {
       "text": "Thirteen published rows across five pickup times and five day-counts — a family pays close to only what it actually uses.",
@@ -3524,12 +3539,12 @@
       "t": "Kindergarten की 6:00 p.m. वाली पंक्ति अकेली ऐसी है जिसके मान गोल नहीं हैं — $208, $489, $615 — जबकि बाकी हर पंक्ति गोल संख्याएँ इस्तेमाल करती है। यह पुष्टि कर लेना ठीक रहेगा कि यह छपाई की गलती नहीं है।"
     },
     {
-      "text": "No Extended Day sibling discount is published, and no financial-aid policy for Extended Day is published. It is billed as an **incidental charge**, which puts it outside tuition assistance, even though about 20% of students receive tuition aid. The tuition page says $9.4M to 341 students, and Fast Facts says $10.1M to 347. Summer programs, by contrast, do have their own aid application.",
-      "of": "a659c262",
+      "text": "No Extended Day sibling discount is published, and no financial-aid policy for Extended Day is published. It is billed as an **incidental charge**, which puts it outside tuition assistance, even though about 20% of students receive tuition aid. The tuition page says $9.4M to 341 students, and Fast Facts says $10.1M to 347. Summer programs, by contrast, do have their own aid application, for current students already in the school’s aid process.",
+      "of": "aff77105",
       "at": [
         "charlotte-country-day:cost.flags[1].text"
       ],
-      "t": "Extended Day के लिए कोई भाई-बहन छूट प्रकाशित नहीं है, और Extended Day के लिए वित्तीय सहायता की कोई नीति भी प्रकाशित नहीं है। इसका बिल **आनुषंगिक शुल्क** के रूप में आता है, जो इसे ट्यूशन सहायता से बाहर रखता है, जबकि लगभग 20% छात्रों को ट्यूशन सहायता मिलती है। ट्यूशन पृष्ठ 341 छात्रों को $9.4M बताता है, और Fast Facts 347 को $10.1M। इसके उलट, summer programs का अपना अलग सहायता आवेदन है।"
+      "t": "Extended Day के लिए कोई भाई-बहन छूट प्रकाशित नहीं है, और Extended Day के लिए वित्तीय सहायता की कोई नीति भी प्रकाशित नहीं है। इसका बिल **आनुषंगिक शुल्क** के रूप में आता है, जो इसे ट्यूशन सहायता से बाहर रखता है, जबकि लगभग 20% छात्रों को ट्यूशन सहायता मिलती है। ट्यूशन पृष्ठ 341 छात्रों को $9.4M बताता है, और Fast Facts 347 को $10.1M। इसके उलट, summer programs का अपना अलग सहायता आवेदन है, जो स्कूल की सहायता प्रक्रिया में पहले से शामिल मौजूदा छात्रों के लिए है।"
     },
     {
       "text": "Contract rigidity is real: one change per semester, $50 for any additional change, and **no changes permitted in August or December** — the two months a family is most likely to discover its schedule was wrong.",
@@ -3726,12 +3741,12 @@
       "t": "\"Our Extended Day program provides a warm, structured environment for students from JK through grade 8. Whether attending daily or dropping in occasionally, students enjoy a mix of homework time, outdoor play, games, enrichment, and a healthy snack.\" स्कूल का अपना लेख इसे \"a home away from home filled with connection, creativity, and exploration\" बताता है, और असली गतिविधियों के नाम गिनाता है — सामूहिक कला, board games, Lego निर्माण, और **Peaches, स्कूल के कुत्ते** के साथ खेल के मैदान में समय। Upper School के छात्र, जिनका अपना कोई Extended Day नहीं है, इस कार्यक्रम में अलग-अलग कक्षाओं के बच्चों की मदद करने वालों के रूप में दिखाई देते हैं।"
     },
     {
-      "text": "The enrichment catalog is invisible to prospective families. The school advertises \"more than 25 after-school enrichment classes\". Its examples: music · art · science · chess · karate · cheerleading · field hockey · baseball · volleyball · SAT/ACT prep · coding · drama · robotics. But the class list sits behind the UltraCamp registration portal, so it is not public. No public page gives names with days, grades and fees.",
-      "of": "c9f58a4a",
+      "text": "The enrichment catalog is invisible to prospective families. The school advertises \"more than 25 after-school enrichment classes\". Its examples: music · art · science · chess · karate · cheerleading · field hockey · baseball · volleyball · SAT/ACT prep · coding · drama · robotics. But the class list sits behind the SchoolDoc registration portal, so it is not public. No public page gives names with days, grades and fees.",
+      "of": "4739d2d5",
       "at": [
         "charlotte-country-day:dayInside.flags[0].text"
       ],
-      "t": "enrichment की सूची संभावित परिवारों को दिखती ही नहीं। स्कूल \"more than 25 after-school enrichment classes\" का प्रचार करता है। उसके उदाहरण: संगीत · कला · विज्ञान · chess · karate · cheerleading · field hockey · baseball · volleyball · SAT/ACT की तैयारी · coding · नाटक · robotics। पर कक्षाओं की सूची UltraCamp पंजीकरण portal के पीछे रहती है, इसलिए वह सार्वजनिक नहीं है। कोई सार्वजनिक पृष्ठ नामों के साथ दिन, कक्षाएँ और शुल्क नहीं देता।"
+      "t": "enrichment की सूची संभावित परिवारों को दिखती ही नहीं। स्कूल \"more than 25 after-school enrichment classes\" का प्रचार करता है। उसके उदाहरण: संगीत · कला · विज्ञान · chess · karate · cheerleading · field hockey · baseball · volleyball · SAT/ACT की तैयारी · coding · नाटक · robotics। पर कक्षाओं की सूची SchoolDoc पंजीकरण portal के पीछे रहती है, इसलिए वह सार्वजनिक नहीं है। कोई सार्वजनिक पृष्ठ नामों के साथ दिन, कक्षाएँ और शुल्क नहीं देता।"
     },
     {
       "text": "Published enrichment session prices are **$260 for a 7-week full session** (about $37/class) and **$225 for a 3-week mini** (about $75/class), across four cycles a year — Fall, Mini-Winter, Winter and Mini-Spring.",
@@ -3758,12 +3773,12 @@
       "t": "घंटे-दर-घंटे की कोई दैनिक समय-सारिणी प्रकाशित नहीं है, और Extended Day के लिए स्टाफ़-प्रति-बच्चा अनुपात नहीं बताया गया। Middle School का अलग कार्यक्रम के रूप में कोई वर्णन नहीं है: कक्षा 5–8 उसी JK–8 छतरी के नीचे आते हैं।"
     },
     {
-      "text": "The UltraCamp portal returned **zero results** when the research checked it. Re-check it before relying on the \"not public\" line above.",
-      "of": "63eae3c3",
+      "text": "The UltraCamp portal returned **zero results** when the research checked it. Enrichment registration has since moved to SchoolDoc (the enrichment page’s Register links, read 2026-12-21). Re-check it before relying on the \"not public\" line above.",
+      "of": "b3f254a1",
       "at": [
         "charlotte-country-day:dayInside.flags[4].text"
       ],
-      "t": "शोध के दौरान जाँचने पर UltraCamp portal ने **शून्य परिणाम** दिए। ऊपर की \"सार्वजनिक नहीं\" वाली पंक्ति पर भरोसा करने से पहले इसे फिर से जाँच लें।"
+      "t": "शोध के दौरान जाँचने पर UltraCamp portal ने **शून्य परिणाम** दिए। enrichment का पंजीकरण तब से SchoolDoc पर चला गया है (enrichment पृष्ठ के Register लिंक, 2026-12-21 को पढ़े गए)। ऊपर की \"सार्वजनिक नहीं\" वाली पंक्ति पर भरोसा करने से पहले इसे फिर से जाँच लें।"
     },
     {
       "text": "An unusually flexible, transparently priced after-school program, but its enrichment offering cannot be seen before you enroll.",
@@ -3862,12 +3877,12 @@
       "t": "**लागत तेज़ी से जुड़ती जाती है** — JK के लिए 6:00 p.m. तक, सप्ताह में पाँच दिन, $900/माह पड़ता है, यानी $24,515 की ट्यूशन के ऊपर साल में लगभग $8,100 — यानी घोषित कीमत से करीब एक-तिहाई अधिक।"
     },
     {
-      "text": "**Extended Day appears to sit outside financial aid.** It is billed as an incidental charge with no published aid policy, even though about 20% of students receive tuition assistance. The tuition page says $9.4M to 341 students, and Fast Facts says $10.1M to 347. Summer programs, by contrast, do have their own aid application.",
-      "of": "1829d03b",
+      "text": "**Extended Day appears to sit outside financial aid.** It is billed as an incidental charge with no published aid policy, even though about 20% of students receive tuition assistance. The tuition page says $9.4M to 341 students, and Fast Facts says $10.1M to 347. Summer programs, by contrast, do have their own aid application, for current students already in the school’s aid process.",
+      "of": "7dd0f724",
       "at": [
         "charlotte-country-day:verdict.watchouts[2]"
       ],
-      "t": "**Extended Day वित्तीय सहायता के दायरे से बाहर लगता है।** इसका बिल आनुषंगिक शुल्क के रूप में आता है और सहायता की कोई प्रकाशित नीति नहीं है, जबकि लगभग 20% छात्रों को ट्यूशन सहायता मिलती है। ट्यूशन पृष्ठ 341 छात्रों को $9.4M बताता है, और Fast Facts 347 को $10.1M। इसके उलट, summer programs का अपना अलग सहायता आवेदन है।"
+      "t": "**Extended Day वित्तीय सहायता के दायरे से बाहर लगता है।** इसका बिल आनुषंगिक शुल्क के रूप में आता है और सहायता की कोई प्रकाशित नीति नहीं है, जबकि लगभग 20% छात्रों को ट्यूशन सहायता मिलती है। ट्यूशन पृष्ठ 341 छात्रों को $9.4M बताता है, और Fast Facts 347 को $10.1M। इसके उलट, summer programs का अपना अलग सहायता आवेदन है, जो स्कूल की सहायता प्रक्रिया में पहले से शामिल मौजूदा छात्रों के लिए है।"
     },
     {
       "text": "**Contract rigidity** — one change per semester, $50 for any additional change, and no changes at all in August or December.",
@@ -3902,12 +3917,12 @@
       "t": "**enrichment की सूची संभावित परिवारों को दिखती ही नहीं** — वह एक पंजीकरण portal के पीछे है।"
     },
     {
-      "text": "**Three portals, three logins** — Extended Day on Veracross, enrichment and summer on UltraCamp, swim on Jackrabbit.",
-      "of": "67ff3bdb",
+      "text": "**Four portals, four logins** — Extended Day on Veracross, enrichment on SchoolDoc, summer on CampDoc, swim on Jackrabbit.",
+      "of": "cbe61947",
       "at": [
         "charlotte-country-day:verdict.watchouts[7]"
       ],
-      "t": "**तीन portal, तीन login** — Extended Day के लिए Veracross, enrichment और गर्मियों के लिए UltraCamp, तैराकी के लिए Jackrabbit।"
+      "t": "**चार portal, चार login** — Extended Day के लिए Veracross, enrichment के लिए SchoolDoc, गर्मियों के लिए CampDoc, तैराकी के लिए Jackrabbit।"
     },
     {
       "text": "What actually happens between 3:15 and 6:00 p.m., hour by hour? How much is homework support versus free play?",

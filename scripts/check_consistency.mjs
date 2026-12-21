@@ -287,7 +287,7 @@ for (const [slug, prog] of Object.entries(data.summer)) {
   const c = prog.catalog
   if (!c?.camps) continue
   const rows = c.camps.length
-  // A camp's separate four-day-week row is the same title (Country Day lists two).
+  // A camp's separate four-day-week row is the same title (Country Day's catalog has several).
   const names = new Set(c.camps.map((x) => x.name.replace(/\s*·\s*(?:four|five)-day week$/i, ''))).size
   const intro = plain(c.intro)
   // A sampled catalog says so: "60 of the 251 offerings are listed below".
