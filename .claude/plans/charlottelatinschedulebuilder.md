@@ -751,5 +751,8 @@ the browser:
   commit line, and the Phone View page needs no re-assembly.
 - **Step 19:** per `/implement`, the PR opens after Phase 2, so both phases land in one PR. Phase 1
   is committed to the branch.
-- The half-age chip prints "3.5" in every locale (`String(a)`, Western digits). The Arabic audit run
-  shows it; fa and bn render the same string.
+- The half-age chip prints "3.5" in every locale (`String(a)`, Western digits, like the whole-age
+  chips beside it): checked headless on the built page in fa, ar and bn ("3.5 4 4.5 5"). After review
+  pass 1 the month view's After Care bar reads the chosen tier's hours ("3:30–4:30pm After Care").
+- `audit:mobile` (full sweep, 278 s: render code changed) and `audit:cardlink -- --headless` (926
+  links on 13 schools) pass.
