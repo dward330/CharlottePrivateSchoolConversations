@@ -1,7 +1,7 @@
 ---
 name: charlottelatinschedulebuilder
 title: Charlotte Latin gets the Summer Schedule Builder on its 2027 slate, with four engine changes (After Care tiers with a named bundle, half-year ages, a lunch sold only to campers on campus at noon, and vendor-priced camps shown but not pickable)
-status: english-done
+status: implemented
 phases: 2
 created: 2026-12-20
 branch: feat/latin-schedule-builder
@@ -783,3 +783,35 @@ the browser:
 - **Pass 3** (fix diff `17ae512a..ea94307d`): 0 found.
 - **Pass 4:** skipped, since pass 3 led to no fix.
 
+
+### Phase 2 2026-12-21 (implement, same window)
+
+- **Spliced** `summer-programs`, `metric-values` and `after-school` for all nine prose locales
+  (`es bn ht te fr fa it hi ar`). Summer: 1625 kept, 119 added, 160 dropped (the 2026 rows).
+  Metric values: 6 changed; After School: 1.
+- **Deviation:** the first splice stopped on an unclassified field,
+  `scheduleBuilder.careBundleName` ("Super Care"). It is now in `SKIP_KEYS`
+  (`scripts/i18n_fields.mjs`) as a proper noun, the school's own name for the bundle, which
+  parents match against its registration site.
+- **Age labels are translated, not copied:** the 2026 labels shipped as `5 - 10 años` and so
+  on, so the 2027 `4–5y` labels went to the translators (es `4–5 años`, hi `4–5 वर्ष`). The
+  half-year figure stays `3.5`. Only session codes and the bare count `240` were filled by rule.
+- Nine parallel translators, each in a private scratch folder: 118 units and 7 chrome keys per
+  locale, applied centrally by stamp (no bidi or zero-width marks; U+200C/D allowed). Chrome
+  keys inserted after their `en.json` predecessors; `vendorNotAdded` chains after the new
+  `vendorPrice`.
+- **Leaks:** `i18n:leaks` across all nine flagged one new string, Telugu's
+  `Before Care 7:30–8:30am` left in English. Fixed to the shipped 2026 pattern
+  (`Before Care ఉదయం 7:30–8:30`).
+- **Checks:** `check:runtime`, `check:live`, `check:chrome` (none missing), `check:dates`,
+  `check:moneytext`, `check:fr`, `check:spelling`, `check:sepdrift` × 9 all pass;
+  `check:digits` 1134 units compared, 0 to review; `npm run build` passes end to end.
+  `check_work_integrity` reports the expected splice-count and changed-English "violations"
+  (15 per locale); a script-identity test on the new strings is clean (the only script-less
+  values are hours strings and session codes, kept as-is).
+- **Browser:** `audit:summerbuilder -- --school charlotte-latin --lang es,hi,ar` passes;
+  `audit:daterender` (full sweep, render code changed) clean in all nine, Kreyòl included;
+  `audit:rtlpunct` clean in fa and ar; `audit:moneyrender` flags only one Charlotte Catholic
+  Latest News headline in es and fr, which is never localized. The half-age chips read
+  `3.5 4 4.5` in fa, ar, bn and es. Hand spot-check of es and hi: natural, figures intact,
+  remaining English is camp names.
