@@ -5,7 +5,7 @@ status: implemented
 phases: 1
 created: 2026-12-21
 branch: feat/summer-refresh-skill
-prs: []
+prs: [617]
 ---
 
 # /summer-refresh: one school's summer area, kept current
