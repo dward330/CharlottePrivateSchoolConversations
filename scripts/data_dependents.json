@@ -244,11 +244,15 @@
         { "file": "src/data/schoolGlance/<slug>.ts", "field": "the Students & Campus Campus cell (for Cannon: 65 acres)", "why": "School at a Glance restates the campus acreage (plan addschoolglancecannon)" },
         { "file": "src/data/afterSchoolPrograms/<slug>.ts", "field": "summer.text and any strength or watchout restating the summer camps (for Charlotte Christian: the season dates, the grade span and the camp count)", "why": "After School's summer box restates the Summer Programs season, so a new season moves it too (plan charlottechristianschedulebuilder, review pass 1)" },
         { "file": "src/data/summer/<slug>.ts", "field": "scheduleBuilder.rates (before, after, Complete Care, lunch, registration) and scheduleBuilder.registrationRise", "why": "The Summer Schedule Builder restates the Cost Planner's add-ons, its registration fee, the Complete Care figure and a rising registration fee in its fee notes; check:summerbuilder holds them equal (plans schedulebuilder, charlottechristianschedulebuilder)" },
-        { "file": "src/data/summer/<slug>.ts", "field": "scheduleBuilder.season (session camp dates) and the builder fields on every catalog camp", "why": "The builder's season restates the catalog subhead's dates and no-camp days, and each camp's amount, grades, offerings and run restate its price, gradeLabel, hours and weeks (check:summerbuilder, plan schedulebuilder)" }
+        { "file": "src/data/summer/<slug>.ts", "field": "scheduleBuilder.season (session camp dates) and the builder fields on every catalog camp", "why": "The builder's season restates the catalog subhead's dates and no-camp days, and each camp's amount, grades, offerings and run restate its price, gradeLabel, hours and weeks (check:summerbuilder, plan schedulebuilder)" },
+        { "file": "src/data/financialAidReports.ts", "field": "the hidden-costs summer camp line (Gaston Day, Trinity Episcopal, Charlotte Prep)", "why": "It restates the school's summer camp price range and season, so a new season moves it too (plan summerrefresh)" },
+        { "file": "src/lib/summerMatrix.ts", "field": "the school's SUMMER_OVERRIDES camp names, its category labels in SUMMER_CATEGORY_ALIASES, and its SUMMER_CATALOG_NOTES entry", "why": "Compare's summer category cells name catalog camps and read the catalog's filter labels; check:matrices exits 1 on an override camp the catalog lacks or an unaliased label (plan summerrefresh)" },
+        { "file": "src/data/metricValues.ts", "field": "the four summer-* cells (summer-weeks, summer-camps, summer-ages, summer-care-span) with their comments and quals, and the summer-weeks and summer-camps row notes", "why": "Compare restates the season's weeks, camp count, ages and care span, and the row notes name which schools are on which season (plan summerrefresh)" }
       ],
       "commands": [
         "npm run check:consistency -- --report",
-        "npm run check:summerbuilder"
+        "npm run check:summerbuilder",
+        "npm run check:matrices"
       ]
     },
     {
