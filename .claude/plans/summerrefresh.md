@@ -5,7 +5,7 @@ status: implemented
 phases: 1
 created: 2026-12-21
 branch: feat/summer-refresh-skill
-prs: [617]
+prs: [617, 618]
 ---
 
 # /summer-refresh: one school's summer area, kept current
@@ -558,6 +558,6 @@ No page dumps (the change touches no `src/`, `public/` or `index.html`).
 4. minor · R3 switches on "titles or distinct", not "titles" alone: fixed.
 
 **Pass 4**
-1. minor · the two Gaston Day Arts entries are on two cards (the arts ladder, Theatre & Drama), not one: fixed, **not re-reviewed** (no fifth pass).
+1. minor · the two Gaston Day Arts entries are on two cards, not one: fixed. After the merge the developer asked for that fix to be re-reviewed (2026-12-21). The re-review found it named the cards wrongly: "Theatre & Drama" is a Compare row label, and the page titles are **The PS–12 Arts Ladder** and **Theatre & the Blumeys**. Corrected in #618 and re-reviewed clean against `en.json`, `TITLE_OVERRIDES` and the built Gaston Day page.
 
 Open: none.
