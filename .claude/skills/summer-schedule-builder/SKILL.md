@@ -326,7 +326,6 @@ is **two-phase** (new English prose). Its Phase 1 scope:
    morning shows no lunch button and the lunchOnlyFullDay line, the vendor row has its text
    and no Add button, a half-year chip exists and hides an older camp, and the printed plan
    carries the shorter tier's line and then the named bundle line. It also checks the
-
    `+N` badges in the first session against the engine's `otherSessions()` (count, each N,
    each tip, a tap on a phone) and the category tag on a By week block (plan
    `othersessions`). And it checks the phone view (plan `pickermobile`): below 720px the

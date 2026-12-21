@@ -713,7 +713,7 @@ the browser:
   before any engine edit.
 - **Steps 4–8** (`52ef7902`): the types, engine, check, component, seven `en.json` keys and
   tests. 79/79 tests pass, and all three baselines are byte-identical. An invented tiered fixture school
-  (`TIER_PROGRAM`, `scripts/fixtures/summer_builder_check/fixture-tier.ts`) carries the new rules.
+  (`TIER_PROGRAM`, defined in `scripts/fixtures/summer_schedule_fixture.mjs` and re-exported for the check by `scripts/fixtures/summer_builder_check/fixture-tier.ts`) carries the new rules.
   - **Deviation:** the age chips run whole ages from `ceil(lo)` to `floor(hi)` plus each half-year
     bound (Latin: 3.5, 4, 4.5, 5 … 16), not from `floor(lo)`, so no chip offers an age no camp takes
     (the design step's choice). The unit test asserts that list.
@@ -726,10 +726,10 @@ the browser:
   - `SKIP_KEYS` gained only `completeCareWith`. A tier's `end` is a number and `priceAtVendor` a
     boolean, which the extractor never takes.
 - **Steps 9–15** (`a854c97c`): the 191-row catalog, generated and checked by
-  `scratchpad/latin/gen2/gen.py` (191 rows, 239 offerings, 163 titles, the per-session and
+  `/private/tmp/claude-501/s/051456928437/scratchpad/latin/gen2/gen.py` (scratch, not committed) (191 rows, 239 offerings, 163 titles, the per-session and
   price-point counts all asserted), the Cost Planner (10 tiers), `scheduleBuilder`, the Compare cells,
   the matrix, the After School box and the NEW flag (`addedOn` 2026-12-21, to be reset at merge).
-  - The category chip `daycamp` reads **"Day camp"** (it now holds the 6 Pre-K full-day camps beside
+  - The category chip `daycamp` reads **"Day camp"** (it now holds the 5 Pre-K full-day camps, 6 offerings, beside
     Camp Victor). That reuses the existing `SUMMER_CATEGORY_ALIASES` entry, and the Latin-only
     `'Camp Victor (day camp)'` alias was removed as unused.
   - Pre-K full-day camps are not Camp Victor, so they do not include lunch: they buy it at $70.
@@ -754,5 +754,8 @@ the browser:
 - The half-age chip prints "3.5" in every locale (`String(a)`, Western digits, like the whole-age
   chips beside it): checked headless on the built page in fa, ar and bn ("3.5 4 4.5 5"). After review
   pass 1 the month view's After Care bar reads the chosen tier's hours ("3:30–4:30pm After Care").
+- After the pass-1 fixes, a rebuild (again stopping only at `check:live`), `test:summerbuilder`
+  (79/79) and `audit:summerbuilder -- --school charlotte-latin --lang en,ar` (all checks pass,
+  including the new short-tier print line "After Care 3:30–4:30pm · $95") were run again.
 - `audit:mobile` (full sweep, 278 s: render code changed) and `audit:cardlink -- --headless` (926
   links on 13 schools) pass.
