@@ -1,7 +1,7 @@
 ---
 name: ccdsummerrefresh
 title: Charlotte Country Day's Summer Programs roll from 2026 to 2027 (Catalog, Cost Planner, Compare cells and wiring, After School's summer box), without the Schedule Builder
-status: in-progress
+status: english-done
 phases: 2
 created: 2026-12-21
 branch: feat/ccd-summer-refresh
@@ -691,3 +691,32 @@ Active 9, Individual 3, Team 18, Farm 3.
 - `SummerCatalogNote` keeps its `'sample'` member (its chrome key still exists); no school uses
   it now.
 
+
+### Adversarial review 2026-12-21
+
+Commit reviewed: `c580127b`. Numbers below are the developer-facing order (by severity), with the
+reviewer's own row in brackets.
+
+- **Pass 1:** 9 found, 9 confirmed, 0 rejected, 9 fixed, 0 declined (`8cadc07c`).
+  - #1 [row 2] must-fix (raised from should-fix): "camps run from age 4 to rising grade 8" while
+    Field Hockey Development Camp is "Grades 1–9" — fixed in the After School box and the
+    `summer-ages` quals and comment.
+  - #2 [row 1] the 170 tile sat above "78 camps" with no explanation — fixed: headline and intro
+    state 170 camp-week offerings.
+  - #3 [row 6] "more than 150 classes and sports camps" credited to the school, from the uncited
+    Camp Leaders page — fixed: dropped from the intro and the `summer-camps` quals.
+  - #4 [row 3] `gen_data_schema.mjs` still said Country Day files camps by time of day — fixed,
+    schema regenerated.
+  - #5 [row 4] enrichment SchoolDoc change unrecorded — fixed: deviation noted above.
+  - #6 [row 5] Implementation notes missing — fixed.
+  - #7 [row 7] After School summer card under-cited — fixed: program-details and farm-details.
+  - #8 [row 8] stale UltraCamp header comment — fixed.
+  - #9 [row 9] stale "Country Day lists two" comment in `check_consistency.mjs` — fixed (outside
+    the plan's scope, developer approved).
+- **Pass 2:** 3 found, 3 confirmed, 0 rejected, 3 fixed, 0 declined (`fca55fb8`).
+  - #1 the intro's "each week a camp runs" did not add up to 170 (rows × weeks) — fixed.
+  - #2 the summer box named the field hockey camp without citing /summer/sports-details — fixed.
+  - #3 the notes' finding numbers did not match the reviewer's file — fixed.
+- **Pass 3:** 1 found, 1 confirmed, 0 rejected, 1 fixed, 0 declined (`9eb381d5`).
+  - #1 the "(Rn)" labels read as `check:consistency` rule names — fixed.
+- **Pass 4:** 0 found. Fixed, not re-reviewed: none. Open: none.
