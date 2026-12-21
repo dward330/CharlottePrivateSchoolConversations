@@ -675,7 +675,7 @@ Active 9, Individual 3, Team 18, Farm 3.
   watchout became "Four portals, four logins — Extended Day on Veracross, enrichment on
   SchoolDoc, summer on CampDoc, swim on Jackrabbit"; the enrichment `gap` flag names SchoolDoc;
   the enrichment `verify` flag records the move; the file's header comment was updated (review
-  pass 1, #8 (R8)). Recorded in the after-school record's Method.
+  pass 1, finding #8, reviewer’s row 8). Recorded in the after-school record's Method.
 - **Camp descriptions.** The record had no per-camp paragraphs, so both program pages were
   re-read in Chrome on 2026-12-21 for them (camps, grades and weeks matched the record exactly).
   Recorded in the summer record's Method. An extra dev-only `verify` flag notes that the two
@@ -683,10 +683,10 @@ Active 9, Individual 3, Team 18, Farm 3.
 - **LIT and farm catalog prices** are written `'$400'` and `'$560'` like every other row,
   though the farm page prints "$400 per session"; one session is one week.
 - **The "more than 150 classes and sports camps" quote** the plan asked for was dropped from
-  the Catalog intro and the `summer-camps` quals (review pass 1, #3 (R6)): it comes from the Camp
+  the Catalog intro and the `summer-camps` quals (review pass 1, finding #3, reviewer’s row 6): it comes from the Camp
   Leaders page, which the Catalog does not cite. The headline and intro state the 170
-  camp-week offerings instead (#2 (R1)).
-- The summer-ages wording names Field Hockey Development Camp's grade 9 (#1 (R2)), so "age 4 to
+  camp-week offerings instead (finding #2, reviewer’s row 1).
+- The summer-ages wording names Field Hockey Development Camp's grade 9 (finding #1, reviewer’s row 2), so "age 4 to
   rising grade 8" is not stated as the whole range.
 - `SummerCatalogNote` keeps its `'sample'` member (its chrome key still exists); no school uses
   it now.
