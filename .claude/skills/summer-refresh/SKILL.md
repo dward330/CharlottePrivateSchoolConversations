@@ -110,7 +110,7 @@ this table is behind, so read the registry each run.
 | 7 | **Financial Aid "hidden costs" summer line**, where a school has one: Gaston Day ("Summer camps · $140–$300/week, plus wrap-around care"), Trinity ("Summer camp — Wildcat Summer Camp, 2026 season · $225–$785 per camp", plus a sentence naming the season), Charlotte Prep ("Summer camp — $175 to $600 a week (2026)"). Find it with `grep -n -i summer src/data/financialAidReports.ts` inside the school's block. Davidson Day's "Summer programs · no rate" is not a summer surface: it has no summer area | `src/data/financialAidReports.ts` | the `summer-programs` dependents entry |
 | 8 | **School at a Glance acreage**, when the summer record is where the campus acreage came from (Cannon: 65 acres) | `src/data/schoolGlance/<slug>.ts` | the `summer-programs` dependents entry |
 | 9 | **Citations**: every summer URL the app cites, in the files above and in the records | every `sources` and `url` on surfaces 1–8 and 10 | `/site-recheck`'s five classes (Step 3) |
-| 10 | **Any other card that restates the summer**: a fact naming the school's camps, its summer season or a summer program's price. As of 2026-12-21: Gaston Day's Arts card ("Summer arts camps": Thespian Camp and its partner camps "in the summer catalog"); Gaston Day's College Support card (summer tutoring "at $30/half-hour"); Hickory Grove's College Support card (the College Admissions Boot Camp, twice, "in the Summer 2023 catalog"); Carmel Christian's Faith & Spiritual Life card ("In summer 2026, camps paused for the church’s Vacation Bible School week"). Always found by the Step 2 grep, never by this list. Charlotte Latin's Global Exposure "summer programs" are travel programs, not camps, and are not a summer surface | any other `src/data/<dir>/<slug>.ts`: today `artsPrograms/gaston-day.ts`, `collegeSupportPrograms/gaston-day.ts`, `collegeSupportPrograms/hickory-grove-christian.ts`, `faithLife/carmel-christian.ts` | the `summer-programs` dependents entry (Arts, College Support, Faith & Spiritual Life) |
+| 10 | **Any other card that restates the summer**: a fact naming the school's camps, its summer season or a summer program's price. As of 2026-12-21: Gaston Day's Arts card, twice (the "Summer arts camps" fact: Thespian Camp and its partner camps "in the summer catalog"; and a Thespian Camp entry with `season: 'Summer'`); Gaston Day's College Support card (summer tutoring "at $30/half-hour"); Hickory Grove's College Support card (the College Admissions Boot Camp, twice, "in the Summer 2023 catalog"); Carmel Christian's Faith & Spiritual Life card ("In summer 2026, camps paused for the church’s Vacation Bible School week"). Always found by the Step 2 grep, never by this list. Charlotte Latin's Global Exposure "summer programs" are travel programs, not camps, and are not a summer surface | any other `src/data/<dir>/<slug>.ts`: today `artsPrograms/gaston-day.ts`, `collegeSupportPrograms/gaston-day.ts`, `collegeSupportPrograms/hickory-grove-christian.ts`, `faithLife/carmel-christian.ts` | the `summer-programs` dependents entry (Arts, College Support, Faith & Spiritual Life) |
 
 Two mechanics make the records safe to write:
 
@@ -318,7 +318,8 @@ that moves. For each surface, these are the traps:
    the row count or the distinct-name count. On a complete slate, R3 flags any `<N> camps`
    or `<N>-camp` that is neither ("more than 150 camps" fails). On a sampled catalog, whose
    intro says "N of the M … are listed", R3 checks that sentence alone (N against the rows,
-   or the distinct names when it says titles), and every other count passes unread. Either
+   or the distinct names when it says titles or distinct), and every other count passes
+   unread. Either
    way it lets "150+ camps" through only because its pattern needs a space or hyphen right
    after the digits. So passing R3 proves nothing: a marketing figure still reads as the
    size of the list beneath it. Write the school's
@@ -367,8 +368,11 @@ that moves. For each surface, these are the traps:
 8. **Glance acreage** (Cannon). Only when the new record states it differently.
 9. **Citations.** A **moved** or **redirected** URL is repointed, and a new page the cards
    now rest on is added. A **gone** or **reduced** one depends on the run. In a season roll,
-   an old season's page that is gone or reduced simply leaves `sources`, since the new
-   season's pages replace it and nothing on the cards rests on it any more. In a same-season
+   judge each URL against the **new** season's facts, not the old ones. A page that keeps its
+   URL across seasons and now carries the new season (Country Day's
+   `https://www.charlottecountryday.org/summer` hub) stays cited, for the new facts. A page
+   tied to the old season (a 2026 brochure, a 2026 camp page) that is gone or no longer
+   carries anything the cards say simply leaves `sources`. In a same-season
    run, it follows `/site-recheck` Step 3: a **reduced** page's citation moves to a Wayback
    capture; a **gone** page's citation moves to a Wayback capture, or the source row names it
    as removed with no link. Either way the fact it backed goes to Step 7.
