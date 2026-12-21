@@ -5,7 +5,7 @@ status: implemented
 phases: 2
 created: 2026-12-20
 branch: feat/latin-schedule-builder
-prs: []
+prs: [616]
 ---
 
 # Charlotte Latin: the Summer Schedule Builder on its 2027 slate
