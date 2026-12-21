@@ -42,15 +42,19 @@ import {
 } from '../lib/format.ts'
 import {
   addPick,
+  afterTierOf,
   ageRange,
   builderCamps,
   campsIn,
   clashFor,
   clearPlan,
   compactName,
+  dropIneligibleLunch,
   emptyPlan,
   otherSessions,
   removePick,
+  setAfterTier,
+  setAfterTierAll,
   setLunch,
   setLunchAll,
   summary,
@@ -167,7 +171,9 @@ function localNoon(iso: string): Date {
 /**
  * How the card words lunch. A school with one option under the full-day-or-two-
  * halves rule (Providence Day) keeps the original wording ("Lunch", "(half-day
- * campers)"); any other school names each option by its Cost Planner add-on label.
+ * campers)"), as does one option under 'onCampus' (Charlotte Latin: "Lunch", and
+ * "(full-day weeks)" on the bulk button); any other school names each option by
+ * its Cost Planner add-on label.
  */
 type LunchWords = {
   classic: boolean
@@ -214,7 +220,7 @@ export function ScheduleBuilderBody({
   const addons = program.costPlanner?.addons
   const lunchWords: LunchWords = useMemo(
     () => ({
-      classic: sb.lunch.included === 'fullDayOrHalves' && sb.lunch.options.length === 1,
+      classic: (sb.lunch.included === 'fullDayOrHalves' || sb.lunch.included === 'onCampus') && sb.lunch.options.length === 1,
       label: (id) => addons?.find((a) => a.id === id)?.label ?? id ?? '',
     }),
     [sb.lunch, addons],
@@ -271,7 +277,8 @@ export function ScheduleBuilderBody({
     }
   }, [st.printing])
 
-  const setPlan = (plan: Plan, focus: string[]) => dispatch({ type: 'plan', plan, focus })
+  // Under 'onCampus' a lunch choice goes when its week stops covering lunch (plan charlottelatinschedulebuilder).
+  const setPlan = (plan: Plan, focus: string[]) => dispatch({ type: 'plan', plan: dropIneligibleLunch(plan, ctx), focus })
   // A registration fee that rises after a date: printed under the base fee the totals count.
   const rise = sb.registrationRise
   const riseText = rise ? t(`${B}registrationRise`, { amount: money(rise.amount), date: monthDayLabel(rise.afterDate) }) : undefined
@@ -279,6 +286,10 @@ export function ScheduleBuilderBody({
   const print = () => {
     if (canPrint) dispatch({ type: 'print' })
   }
+
+  // The After Care the combined rate covers: the named tier ("After Care to 5:30pm"), or After Care.
+  const bundleTier = afterTierOf(sb.rates, sb.rates.completeCareWith)
+  const bundleAfter = bundleTier ? t(`${B}afterTier`, { time: hourLabel(bundleTier.end) }) : t(`${B}afterCare`)
 
   /* Every issue code becomes one translated sentence. */
   const issueText = (issue: Issue): string => {
@@ -305,10 +316,24 @@ export function ScheduleBuilderBody({
         return t(`${B}conflict_afterGap`, { count: issue.hours, start: hourLabel(h.campEnd), end: hourLabel(issue.last) })
       case 'beforeOverlap':
         return t(`${B}note_beforeOverlap`, { start: hourLabel(issue.first), range: hourRange(h.careOpen, issue.first), price: money(r.beforeCare) })
-      case 'afterOverlap':
-        return t(`${B}note_afterOverlap`, { end: hourLabel(issue.last), range: hourRange(issue.last, h.careClose), price: money(r.afterCare) })
+      case 'afterOverlap': {
+        const tier = afterTierOf(r, issue.tier)
+        return t(`${B}note_afterOverlap`, {
+          end: hourLabel(issue.last),
+          range: hourRange(issue.last, tier ? tier.end : h.careClose),
+          price: money(tier ? tier.price : r.afterCare),
+        })
+      }
       case 'completeCare': // only emitted when the school publishes completeCare
-        return t(`${B}note_completeCare`, { price: money(r.completeCare ?? 0), saving: money(issue.saving) })
+        // A school's own name for the bundle ("Super Care") names the After Care it covers.
+        return sb.careBundleName
+          ? t(`${B}note_completeCareNamed`, {
+              name: sb.careBundleName,
+              price: money(r.completeCare ?? 0),
+              after: bundleAfter,
+              saving: money(issue.saving),
+            })
+          : t(`${B}note_completeCare`, { price: money(r.completeCare ?? 0), saving: money(issue.saving) })
       case 'lunchAlreadyIncluded':
         return t(`${B}note_lunchAlreadyIncluded`, { price: money(issue.price) })
       case 'twoHalfDays':
@@ -683,7 +708,14 @@ function SessionPicker({
                 const offs = c.offerings.filter((o) => o.session === w)
                 const firstFk = `p${c.id}-${offs[0]?.start ?? 0}`
                 let action: React.ReactNode
-                if (mine && mine.cont) {
+                if (c.vendorPriced) {
+                  // Priced by the camp's own company: listed, never added (plan charlottelatinschedulebuilder).
+                  action = (
+                    <span className="su-sb-act-one">
+                      <span className="text-muted su-sb-vendor">{t(`${B}vendorNotAdded`)}</span>
+                    </span>
+                  )
+                } else if (mine && mine.cont) {
                   action = <span className="text-muted su-sb-added">{t(`${B}runningSince`, { n: mine.home })}</span>
                 } else if (mine) {
                   action = (
@@ -750,7 +782,9 @@ function SessionPicker({
                       <span className="text-muted">{offs.map((o) => hourRange(o.start, o.end)).join(' · ')}</span>
                     </td>
                     <td role="cell" className="as-td su-sb-grades" data-label={gradesCol}>{c.gradeLabel}</td>
-                    <td role="cell" className="as-td as-td-fee">{money(c.amount)}</td>
+                    <td role="cell" className="as-td as-td-fee">
+                      {c.vendorPriced ? <span className="text-muted">{t(`${B}vendorPrice`)}</span> : money(c.amount)}
+                    </td>
                     <td role="cell" className="as-td su-sb-act">{action}</td>
                   </tr>
                 )
@@ -795,8 +829,12 @@ function WeekView({
   const lunchHours = hourRange(h.lunchStart, h.lunchEnd)
   // One button each. Care toggles; a lunch button sets its option on every booked
   // week (replacing another option), or clears it when every week already has it.
+  const tiers = r.afterTiers
+  const onCampus = sb.lunch.included === 'onCampus'
+  // Under 'onCampus' a bulk lunch button covers only the weeks that can buy lunch.
+  const lunchWeeks = booked.filter((k) => k.lunchEligible)
   const bulk: { fk: string; label: string; on: boolean; apply: () => Plan }[] = [
-    ...(['before', 'after'] as CareKey[]).map((key) => ({
+    ...((tiers ? ['before'] : ['before', 'after']) as CareKey[]).map((key) => ({
       fk: `all${key}`,
       label:
         key === 'before'
@@ -805,12 +843,19 @@ function WeekView({
       on: booked.length > 0 && booked.every((k) => k.care[key]),
       apply: () => toggleCareAll(st.plan, ctx, key),
     })),
+    // After Care tiers: one button each, a tier replacing another on every booked week.
+    ...(tiers ?? []).map((tier) => ({
+      fk: `allafter-${tier.id}`,
+      label: t(`${B}bulkAfter`, { hours: hourRange(h.campEnd, tier.end), price: money(tier.price) }),
+      on: booked.length > 0 && booked.every((k) => k.care.after === tier.id),
+      apply: () => setAfterTierAll(st.plan, ctx, tier.id),
+    })),
     ...sb.lunch.options.map((o) => ({
       fk: lunchWords.classic ? 'alllunch' : `alllunch-${o.id}`,
       label: lunchWords.classic
-        ? t(`${B}bulkLunch`, { hours: lunchHours, price: money(o.price) })
+        ? t(onCampus ? `${B}bulkLunchFullDay` : `${B}bulkLunch`, { hours: lunchHours, price: money(o.price) })
         : t(`${B}bulkLunchOption`, { label: lunchWords.label(o.id), hours: lunchHours, price: money(o.price) }),
-      on: booked.length > 0 && booked.every((k) => k.care.lunch === o.id),
+      on: lunchWeeks.length > 0 && lunchWeeks.every((k) => k.care.lunch === o.id),
       apply: () => setLunchAll(st.plan, ctx, o.id),
     })),
   ]
@@ -892,13 +937,30 @@ function WeekView({
             <button
               type="button"
               className={`su-sb-chip${k.care[key] ? ' is-on' : ''}`}
-              aria-pressed={k.care[key]}
+              aria-pressed={!!k.care[key]}
               data-fk={`care${k.session}${key}`}
               onClick={() => setPlan(toggleCare(st.plan, k.session, key), [`care${k.session}${key}`])}
             >
               {label}
             </button>
           )
+          // After Care tiers are alternatives: choosing one replaces another, choosing it again clears it.
+          const tierChip = (tier: { id: string; end: number }) => {
+            const on = k.care.after === tier.id
+            const fk = `care${k.session}after-${tier.id}`
+            return (
+              <button
+                key={tier.id}
+                type="button"
+                className={`su-sb-chip${on ? ' is-on' : ''}`}
+                aria-pressed={on}
+                data-fk={fk}
+                onClick={() => setPlan(setAfterTier(st.plan, k.session, on ? null : tier.id), [fk])}
+              >
+                {t(`${B}afterTier`, { time: hourLabel(tier.end) })}
+              </button>
+            )
+          }
           const extra = k.careCost + k.lunchCost
           return (
             <div
@@ -928,11 +990,13 @@ function WeekView({
                   {k.has && (
                     <div className="su-sb-care">
                       {chip('before', t(`${B}beforeCare`))}
-                      {chip('after', t(`${B}afterCare`))}
+                      {tiers ? tiers.map(tierChip) : chip('after', t(`${B}afterCare`))}
                       {k.lunchIncluded ? (
                         <span className="su-sb-chip is-info">{t(`${B}lunchIncluded`)}</span>
                       ) : k.bridgeCare ? (
                         <span className="su-sb-chip is-info">{t(`${B}bridgeCare`)}</span>
+                      ) : !k.lunchEligible ? (
+                        <span className="text-muted su-sb-lunch-off">{t(`${B}lunchOnlyFullDay`)}</span>
                       ) : (
                         sb.lunch.options.map((o) => {
                           const on = k.care.lunch === o.id
@@ -1262,11 +1326,19 @@ function PrintSheet({
             const extras: string[] = []
             // Complete Care prints as one line only where the school publishes a combined
             // rate; otherwise each block prints with its own price (plan charlottechristianschedulebuilder).
-            if (k.care.before && k.care.after && sb.rates.completeCare != null)
-              extras.push(t(`${B}sheetComplete`, { before: hourRange(h.careOpen, h.campStart), after: hourRange(h.campEnd, h.careClose), price: money(k.careCost) }))
+            // The chosen tier's hours and price, or the one After Care block's.
+            const tier = afterTierOf(sb.rates, k.care.after)
+            const afterEnd = tier ? tier.end : h.careClose
+            const afterPrice = tier ? tier.price : sb.rates.afterCare
+            if (k.notes.some((n) => n.kind === 'completeCare'))
+              extras.push(
+                sb.careBundleName
+                  ? t(`${B}sheetCompleteNamed`, { name: sb.careBundleName, before: hourRange(h.careOpen, h.campStart), after: hourRange(h.campEnd, afterEnd), price: money(k.careCost) })
+                  : t(`${B}sheetComplete`, { before: hourRange(h.careOpen, h.campStart), after: hourRange(h.campEnd, afterEnd), price: money(k.careCost) }),
+              )
             else {
               if (k.care.before) extras.push(t(`${B}sheetBefore`, { hours: hourRange(h.careOpen, h.campStart), price: money(sb.rates.beforeCare) }))
-              if (k.care.after) extras.push(t(`${B}sheetAfter`, { hours: hourRange(h.campEnd, h.careClose), price: money(sb.rates.afterCare) }))
+              if (k.care.after) extras.push(t(`${B}sheetAfter`, { hours: hourRange(h.campEnd, afterEnd), price: money(afterPrice) }))
             }
             if (k.lunchIncluded) extras.push(t(`${B}sheetLunchIncluded`))
             else if (k.bridgeCare) extras.push(t(`${B}sheetBridgeCare`, { hours: hourRange(h.lunchStart, h.lunchEnd) }))

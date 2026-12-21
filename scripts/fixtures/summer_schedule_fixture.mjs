@@ -351,3 +351,121 @@ export const JK_PROGRAM = {
     sources: [],
   },
 }
+
+/* ------------------------------------------------------------------------- */
+/* An invented tiered school (plan charlottelatinschedulebuilder). Shaped like
+   Charlotte Latin, but its camps and prices belong to no school: campers by age
+   with a half-year Pre-K band, After Care in two tiers (to 4:30 and to 5:30),
+   a combined rate the school names "Super Care" that covers Before + the longer
+   tier only, lunch sold only to a camper on campus at noon (a full day, or a
+   morning + an afternoon), a full-day camp whose price includes lunch, and a
+   camp priced by its outside vendor that is listed but never added. */
+
+export const TIER_HOURS = { careOpen: 7.5, campStart: 8.5, lunchStart: 11.5, lunchEnd: 12.5, campEnd: 15.5, careClose: 17.5 }
+export const TIER_RATES = {
+  beforeCare: 75,
+  afterCare: 160,
+  afterTiers: [
+    { id: 'after1', price: 95, end: 16.5 },
+    { id: 'after2', price: 160, end: 17.5 },
+  ],
+  completeCare: 210,
+  completeCareWith: 'after2',
+  registration: 50,
+}
+export const TIER_LUNCH = { included: 'onCampus', options: [{ id: 'lunch', price: 70 }] }
+const TIER_SEASON = {
+  year: 2027,
+  sessions: [
+    { n: 1, dates: ['2027-06-07', '2027-06-08', '2027-06-09', '2027-06-10', '2027-06-11'] },
+    { n: 2, dates: ['2027-06-14', '2027-06-15', '2027-06-16', '2027-06-17', '2027-06-18'] },
+  ],
+}
+/** 8.5 → "8:30am"; the check's own English form. */
+const hclock = (h, suffix = true) => {
+  const whole = Math.floor(h)
+  const m = Math.round((h - whole) * 60)
+  const h12 = whole > 12 ? whole - 12 : whole
+  return `${m ? `${h12}:${String(m).padStart(2, '0')}` : h12}${suffix ? (h >= 12 ? 'pm' : 'am') : ''}`
+}
+const hspan = (a, b) => `${hclock(a, (a >= 12) !== (b >= 12))}–${hclock(b)}`
+const T_AM = [8.5, 11.5]
+const T_PM = [12.5, 15.5]
+const T_FULL = [8.5, 15.5]
+
+/** One display + builder row of the tiered school; `amount` null = priced by its vendor. */
+function tierRow(name, ages, [ageMin, ageMax], amount, sessions, [start, end], extra = {}) {
+  return {
+    name,
+    desc: 'An invented camp.',
+    category: 'test',
+    categoryLabel: 'Test',
+    grades: [],
+    gradeLabel: ages,
+    days: [],
+    dayLabel: 'Mon–Fri',
+    price: amount == null ? 'See Website' : '$' + amount.toLocaleString('en-US'),
+    hours: hspan(start, end),
+    weeks: sessions.map((n) => `S${n}`).join(', '),
+    ...(amount == null ? { priceAtVendor: true } : { amount }),
+    ageMin,
+    ageMax,
+    offerings: sessions.map((session) => ({ session, start, end })),
+    ...extra,
+  }
+}
+
+/** Index = camp id. */
+export const TIER_CAMPS = [
+  /* 0 */ tierRow('Little Explorers', '3.5–4.5y', [3.5, 4.5], 250, [1, 2], T_AM),
+  /* 1 */ tierRow('Day Camp', '5–7y', [5, 7], 500, [1, 2], T_FULL, { lunchIncluded: true }),
+  /* 2 */ tierRow('Art Studio', '5–10y', [5, 10], 285, [1, 2], T_AM),
+  /* 3 */ tierRow('Chess Club', '5–10y', [5, 10], 285, [1, 2], T_PM),
+  /* 4 */ tierRow('Tennis Co.', '7–16y', [7, 16], null, [1, 2], [8.5, 15]),
+  /* 5 */ tierRow('Robot Build', '8–12y', [8, 12], 550, [2], T_FULL),
+]
+
+export const TIER_PROGRAM = {
+  catalog: {
+    headline: 'Every camp in the invented tiered summer.',
+    agesNotGrades: true,
+    categoryFilters: [{ token: 'All', label: 'All' }],
+    dayFilters: [],
+    gradeFilters: [],
+    camps: TIER_CAMPS,
+    flags: [],
+    sources: [],
+  },
+  costPlanner: {
+    headline: 'What an invented tiered summer costs.',
+    maxWeeks: 2,
+    defaultWeeks: 2,
+    tiers: [{ id: 'standard', label: 'Half day', panelLabel: 'Half day', price: 285 }],
+    defaultTier: 'standard',
+    addons: [
+      { id: 'before', label: 'Before Care 7:30–8:30am', price: 75 },
+      { id: 'after1', label: 'After Care to 4:30pm', price: 95 },
+      { id: 'after2', label: 'After Care to 5:30pm', price: 160 },
+      { id: 'lunch', label: 'Lunch (5 days)', price: 70 },
+    ],
+    fees: [
+      { label: 'Registration fee (per family, per season)', value: '$50.00', amount: 50 },
+      { label: 'Super Care (Before Care and After Care to 5:30pm) is $210 a week.', note: true },
+    ],
+  },
+  scheduleBuilder: {
+    headline: 'Pick real camps week by week.',
+    subhead: 'Two invented sessions, June 7 to June 18, 2027.',
+    season: TIER_SEASON,
+    basis: 'age',
+    ageAsOf: '2027-08-01',
+    rates: TIER_RATES,
+    careBundleName: 'Super Care',
+    lunch: TIER_LUNCH,
+    registrationPer: 'family',
+    hours: TIER_HOURS,
+    fees: [],
+    flags: [],
+    sources: [],
+  },
+}

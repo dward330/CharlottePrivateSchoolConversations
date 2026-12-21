@@ -28,6 +28,16 @@
 // `registrationRise` needs a real `afterDate` in the season's year before its
 // first camp day, an amount above the base fee, and a fee note naming that amount.
 //
+// Plan charlottelatinschedulebuilder added four more. An age label may carry a
+// half year ("3.5–4.5y"), and the stray-space form "4 –7y" parses. A row may have
+// no amount only with `priceAtVendor`, and its `price` is then the school's own
+// words, never a "$" figure. `rates.afterTiers` holds each tier to the Cost
+// Planner add-on with its id (the single "after" add-on is then not required):
+// `afterCare` equals the last tier's price, tiers ascend by `end`, every `end`
+// is after `hours.campEnd`, and the last equals `hours.careClose`;
+// `completeCareWith` must name a tier and comes only with `completeCare`, as
+// does `careBundleName`. 'onCampus' is a lunch rule with at least one option.
+//
 // It imports src/data/summer/<slug>.ts directly (types-only imports), never
 // summerPrograms.ts, whose import.meta.glob cannot run under plain Node.
 // `--dir <path>` points it at another folder (the tests' fixture modules).
@@ -94,10 +104,11 @@ function gradeRange(label, preK = 'TK') {
 /**
  * An age label → [min, max], or null. The forms schools print, all accepted:
  * "8-12", "8–12", "9 - 12y" (Charlotte Latin), "Ages 8–12", and a single age,
- * "12" or "12y". Anything else (two ranges, "12+", words) fails.
+ * "12" or "12y". A bound may be a half year, "3.5–4.5y" (plan
+ * charlottelatinschedulebuilder). Anything else (two ranges, "12+", words) fails.
  */
 function ageRange(label) {
-  const m = /^(?:Ages\s+)?(\d{1,2})(?:\s*[-–]\s*(\d{1,2}))?\s*y?$/.exec(String(label).trim())
+  const m = /^(?:Ages\s+)?(\d{1,2}(?:\.5)?)(?:\s*[-–]\s*(\d{1,2}(?:\.5)?))?\s*y?$/.exec(String(label).trim())
   if (!m) return null
   const a = Number(m[1])
   const b = m[2] ? Number(m[2]) : a
@@ -156,7 +167,11 @@ for (const file of readdirSync(DIR).filter((f) => /^[a-z0-9-]+\.ts$/.test(f))) {
     for (const [i, c] of (cat?.camps ?? []).entries()) {
       rows++
       const where = `camp ${i} "${c.name}"`
-      if (typeof c.amount !== 'number') fail(slug, `${where}: no amount`)
+      if (c.priceAtVendor) {
+        if (c.amount != null) fail(slug, `${where}: priceAtVendor, so it has no amount, but amount is ${c.amount}`)
+        if (!String(c.price ?? '').trim() || /^\$/.test(String(c.price).trim()))
+          fail(slug, `${where}: priceAtVendor, so price is the school's own words, never a "$" figure, but it is "${c.price}"`)
+      } else if (typeof c.amount !== 'number') fail(slug, `${where}: no amount`)
       if (basis === 'grade' && (typeof c.gradeMin !== 'number' || typeof c.gradeMax !== 'number')) fail(slug, `${where}: no gradeMin/gradeMax`)
       if (!Array.isArray(c.offerings) || !c.offerings.length) {
         fail(slug, `${where}: no offerings`)
@@ -217,15 +232,42 @@ for (const file of readdirSync(DIR).filter((f) => /^[a-z0-9-]+\.ts$/.test(f))) {
     /* ---- the rates restate the Cost Planner ---- */
     if (cp) {
       const addon = (id) => cp.addons.find((a) => a.id === id)?.price
-      for (const [k, id] of [['beforeCare', 'before'], ['afterCare', 'after']]) {
+      const tiers = sb.rates.afterTiers
+      for (const [k, id] of tiers ? [['beforeCare', 'before']] : [['beforeCare', 'before'], ['afterCare', 'after']]) {
         if (sb.rates[k] !== addon(id)) fail(slug, `rates.${k} is ${sb.rates[k]}, but the Cost Planner's "${id}" add-on is ${addon(id)}`)
+      }
+      if (tiers != null) {
+        if (!Array.isArray(tiers) || !tiers.length) fail(slug, 'rates.afterTiers is set but holds no tier')
+        else {
+          for (const t of tiers) {
+            if (addon(t.id) === undefined) fail(slug, `After Care tier "${t.id}" is no Cost Planner add-on id`)
+            else if (t.price !== addon(t.id)) fail(slug, `After Care tier "${t.id}" is ${t.price}, but the Cost Planner's "${t.id}" add-on is ${addon(t.id)}`)
+            if (!(typeof t.end === 'number' && t.end > sb.hours.campEnd))
+              fail(slug, `After Care tier "${t.id}" ends at ${t.end}, not after hours.campEnd ${sb.hours.campEnd}`)
+          }
+          for (let k = 1; k < tiers.length; k++)
+            if (!(tiers[k].end > tiers[k - 1].end)) fail(slug, `rates.afterTiers do not ascend by end ("${tiers[k - 1].id}" ${tiers[k - 1].end}, "${tiers[k].id}" ${tiers[k].end})`)
+          const lastT = tiers[tiers.length - 1]
+          if (sb.rates.afterCare !== lastT.price) fail(slug, `rates.afterCare is ${sb.rates.afterCare}, but the last After Care tier "${lastT.id}" is ${lastT.price}`)
+          if (sb.hours.careClose !== lastT.end) fail(slug, `hours.careClose is ${sb.hours.careClose}, but the last After Care tier "${lastT.id}" ends at ${lastT.end}`)
+        }
+      }
+      const cw = sb.rates.completeCareWith
+      if (cw != null) {
+        if (sb.rates.completeCare == null) fail(slug, `rates.completeCareWith "${cw}" is set without rates.completeCare`)
+        if (!tiers?.some((t) => t.id === cw)) fail(slug, `rates.completeCareWith "${cw}" names no After Care tier`)
+      } else if (tiers && sb.rates.completeCare != null)
+        fail(slug, 'rates.completeCare with After Care tiers needs completeCareWith, the tier the combined rate covers')
+      if (sb.careBundleName != null) {
+        if (typeof sb.careBundleName !== 'string' || !sb.careBundleName.trim()) fail(slug, 'careBundleName is set but empty')
+        if (sb.rates.completeCare == null) fail(slug, 'careBundleName names a combined care rate, but rates.completeCare is not set')
       }
       if ('lunch' in sb.rates) fail(slug, 'rates.lunch is gone: lunch is scheduleBuilder.lunch (plan buildershape)')
       const lunch = sb.lunch
       if (!lunch) fail(slug, 'no scheduleBuilder.lunch')
       else {
-        if (!['fullDayOrHalves', 'never', 'bridgeCare'].includes(lunch.included))
-          fail(slug, `lunch.included "${lunch.included}" is not 'fullDayOrHalves', 'never' or 'bridgeCare'`)
+        if (!['fullDayOrHalves', 'never', 'bridgeCare', 'onCampus'].includes(lunch.included))
+          fail(slug, `lunch.included "${lunch.included}" is not 'fullDayOrHalves', 'never', 'bridgeCare' or 'onCampus'`)
         if (!Array.isArray(lunch.options)) fail(slug, 'lunch.options is missing')
         else if (lunch.included === 'bridgeCare' && lunch.options.length)
           fail(slug, "lunch.options is not empty under 'bridgeCare'; that rule sells no lunch")
