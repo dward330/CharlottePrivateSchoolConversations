@@ -680,3 +680,27 @@ the browser:
   "3.5" with no extra line. **The design step settles both with the user.**
 - `compactPrefixes` for Camp Victor names: default none. The design step settles it if week
   blocks overflow.
+
+## Implementation notes
+
+### Progress 2026-12-20 (implement, Phase 1)
+
+- Steps 1–2 done. The record was committed (`46c20f00`) and ingested (`42734c79`). `check:metrics`
+  shows no new unmatched subtopic; the only one listed, a Charlotte Christian sports file, was
+  there before this change. The ingest reordered `schools.json` (the documents were the same
+  set), so the file was restored from HEAD.
+- Design: new page `Summer Schedule Builder Card - Charlotte Latin.dc.html`, drawn by hand in
+  the app's classes, plus its `compat.json` entry. Artifact version `1797824590-186d`; both
+  files pass `design:verify` ✓.
+  - **Deviation:** the age chips start at **3.5**, not `floor(lo)` = 3. Whole ages run from
+    `ceil(lo)` to `floor(hi)`, plus each half-year bound present, so no chip offers an age no
+    camp takes.
+  - New English proposed for the user's look:
+    - `afterTier` "After Care to {{time}}";
+    - `note_completeCareNamed` / `sheetCompleteNamed` (Super Care);
+    - `lunchOnlyFullDay` "Lunch is sold only with a full day.";
+    - `bulkLunchFullDay` "Lunch {{hours}} (full-day weeks) · {{price}}";
+    - `vendorPrice` "Price on the camp company’s site";
+    - `vendorNotAdded` "Not in totals".
+  - The bulk row reuses `bulkAfter` once per tier, with that tier's hours.
+- Waiting for the user's OK on the design before step 3.
