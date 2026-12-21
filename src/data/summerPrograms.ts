@@ -107,7 +107,10 @@ export type Camp = {
    * numbers, because `weeks` and `dayLabel` are translated prose and must never
    * be parsed at runtime; the check holds the two in step.
    */
-  /** The row's published price in USD — the number behind `price`. */
+  /**
+   * The row's published price in USD — the number behind `price`. Required on
+   * every builder row except a `priceAtVendor` one.
+   */
   amount?: number
   /** Lowest rising grade; TK = -1, K = 0. Required in a grade school (`basis` 'grade'). */
   gradeMin?: number
@@ -117,6 +120,7 @@ export type Camp = {
    * Lowest age, in an age school (`basis` 'age'): the number behind an age label
    * such as "8-12". A row the school lists by grade ("Rising 12th") has no age
    * fields; it is shown to every camper and never flagged (plan buildershape).
+   * A half year is allowed ("3.5–4.5y" is 3.5 and 4.5; plan charlottelatinschedulebuilder).
    */
   ageMin?: number
   /** Highest age, in an age school. See `ageMin`. */
@@ -136,6 +140,13 @@ export type Camp = {
   audition?: true
   /** The camp's own price includes lunch, so no lunch option is charged that week. */
   lunchIncluded?: true
+  /**
+   * The camp is priced by an outside vendor, not the school: `price` keeps the
+   * school's printed wording ("See Website"), there is no `amount`, and the
+   * builder lists the row but never adds it to a plan (Charlotte Latin's Nike
+   * Tennis; plan charlottelatinschedulebuilder).
+   */
+  priceAtVendor?: true
 }
 
 /** One time block a camp row runs in one session. Hours are 24-hour numbers (8.5 = 8:30). */
@@ -271,15 +282,38 @@ export type BuilderSession = {
   dates: string[]
 }
 
+/**
+ * One After Care tier: a Cost Planner add-on id (whose label the card shows), its
+ * weekly price and the hour it ends (24-hour, 16.5 = 4:30). Plan
+ * charlottelatinschedulebuilder.
+ */
+export type BuilderCareTier = {
+  id: string
+  price: number
+  end: number
+}
+
 /** Weekly care rates and the once-a-season fee, in USD. Lunch is `ScheduleBuilder.lunch`. */
 export type BuilderRates = {
   beforeCare: number
+  /** The After Care price; with `afterTiers`, the last (longest) tier's price. */
   afterCare: number
+  /**
+   * After Care sold in tiers that end at different hours, shortest first; a
+   * parent picks one a week. Absent = one After Care block at `afterCare`
+   * (plan charlottelatinschedulebuilder).
+   */
+  afterTiers?: BuilderCareTier[]
   /**
    * The combined Before + After Care rate. Absent = the school publishes no combined
    * rate, so both blocks cost beforeCare + afterCare (plan charlottechristianschedulebuilder).
    */
   completeCare?: number
+  /**
+   * With `afterTiers`: the tier id the combined rate applies to. Before + any
+   * other tier is the two prices added (plan charlottelatinschedulebuilder).
+   */
+  completeCareWith?: string
   registration: number
 }
 
@@ -291,8 +325,11 @@ export type BuilderLunch = {
    * 'bridgeCare': no lunch is sold; the lunch hour is free supervision for a camper with a morning and an
    * afternoon camp in the session, with lunch packed from home. Options stay empty
    * (Charlotte Christian; plan charlottechristianschedulebuilder).
+   * 'onCampus': lunch is sold, never included, and offered only in a week whose camps cover
+   * lunch (a full-day camp, or a morning + an afternoon camp); a camp's own `lunchIncluded`
+   * still wins (Charlotte Latin; plan charlottelatinschedulebuilder).
    */
-  included: 'fullDayOrHalves' | 'never' | 'bridgeCare'
+  included: 'fullDayOrHalves' | 'never' | 'bridgeCare' | 'onCampus'
   /** What a parent can choose, at most one a week. Each id is a Cost Planner add-on id. Empty under 'bridgeCare'. */
   options: BuilderLunchOption[]
 }
@@ -339,6 +376,12 @@ export type ScheduleBuilder = {
    */
   preKLabel?: 'TK' | 'JK'
   rates: BuilderRates
+  /**
+   * The school's own name for the combined Before + After Care rate ("Super
+   * Care"). Absent = the card says "Complete Care". Only with `rates.completeCare`
+   * (plan charlottelatinschedulebuilder).
+   */
+  careBundleName?: string
   lunch: BuilderLunch
   /**
    * Whether the registration fee is per family (default) or per camper.

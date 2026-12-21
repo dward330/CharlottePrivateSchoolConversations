@@ -6,3 +6,4 @@ import type { SummerProgram } from '../../src/data/summerPrograms.ts'
 export declare const AGE_PROGRAM: SummerProgram
 export declare const PD_PROGRAM: SummerProgram
 export declare const JK_PROGRAM: SummerProgram
+export declare const TIER_PROGRAM: SummerProgram

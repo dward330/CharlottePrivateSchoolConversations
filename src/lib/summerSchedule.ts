@@ -25,8 +25,17 @@
 // the lunch hour free, lunch packed, noted as `bridgeCare`), and a registration
 // fee that rises after a date (`registrationRise`, the card's wording only: the
 // totals count the base fee).
+//
+// Four more since plan charlottelatinschedulebuilder: After Care sold in tiers
+// that end at different hours (`rates.afterTiers`; `WeekCare.after` then holds
+// the tier id), with the combined rate applying to Before + one named tier
+// (`rates.completeCareWith`); half-year ages (an `ageMin` of 3.5, and the chips
+// that offer it); the 'onCampus' lunch rule (sold, never included, and offered
+// only in a week whose camps cover lunch: `Week.lunchEligible`); and a camp
+// priced by its vendor (`Camp.priceAtVendor`), listed but never added.
 
 import type {
+  BuilderCareTier,
   BuilderHours,
   BuilderLunch,
   BuilderRates,
@@ -59,6 +68,8 @@ export type BuilderCamp = {
   audition?: boolean
   /** The camp's own price includes lunch. */
   lunchIncluded?: boolean
+  /** Priced by an outside vendor: listed in the picker, never added (amount 0). */
+  vendorPriced?: boolean
 }
 
 /** A picked camp, stored under its home session (`run[0]` for a multi-week run). */
@@ -70,7 +81,8 @@ export type Basis = 'grade' | 'age'
 export type CareKey = 'before' | 'after'
 export type WeekCare = {
   before?: boolean
-  after?: boolean
+  /** On/off; with `rates.afterTiers`, the chosen tier's id (absent = none). */
+  after?: boolean | string
   /** The chosen lunch option's id; absent = no lunch bought. */
   lunch?: string
 }
@@ -116,7 +128,8 @@ export type Issue =
   | { kind: 'afterGap'; last: number; hours: number }
   // notes — worth knowing, nothing to fix
   | { kind: 'beforeOverlap'; first: number }
-  | { kind: 'afterOverlap'; last: number }
+  /** `tier`: the chosen After Care tier's id, under `rates.afterTiers`. */
+  | { kind: 'afterOverlap'; last: number; tier?: string }
   | { kind: 'completeCare'; saving: number }
   | { kind: 'lunchAlreadyIncluded'; price: number }
   | { kind: 'twoHalfDays' }
@@ -134,9 +147,18 @@ export type Week = {
   offDates: string[]
   entries: Entry[]
   has: boolean
-  /** `lunch` is the chosen option's id, or null. */
-  care: { before: boolean; after: boolean; lunch: string | null }
+  /**
+   * `lunch` is the chosen option's id, or null. `after` is true/false, or with
+   * `rates.afterTiers` the chosen tier's id (false = none).
+   */
+  care: { before: boolean; after: boolean | string; lunch: string | null }
   lunchIncluded: boolean
+  /**
+   * A lunch option may be bought this week: any booked week, except under
+   * 'onCampus', where the camps must cover lunch (a full day, or a morning + an
+   * afternoon).
+   */
+  lunchEligible: boolean
   /** Under the 'bridgeCare' rule: a morning and an afternoon camp, so the lunch hour is free supervision. */
   bridgeCare: boolean
   tuition: number
@@ -172,12 +194,13 @@ export type Summary = {
  * rather than guessed at; check:summerbuilder fails the build on such a row, so
  * this never drops a camp on a shipped page. A grade school needs grade fields
  * on every row; an age school needs none (a row without age fields is one the
- * school lists by grade, shown to every camper).
+ * school lists by grade, shown to every camper). A `priceAtVendor` row has no
+ * amount and is kept as `vendorPriced`, amount 0, which `addPick` refuses.
  */
 export function builderCamps(catalog: CampCatalog, basis: Basis = 'grade'): BuilderCamp[] {
   const out: BuilderCamp[] = []
   catalog.camps.forEach((c, id) => {
-    if (c.amount == null || !c.offerings?.length) return
+    if ((c.amount == null && !c.priceAtVendor) || !c.offerings?.length) return
     if (basis === 'grade' && (c.gradeMin == null || c.gradeMax == null)) return
     out.push({
       id,
@@ -186,7 +209,7 @@ export function builderCamps(catalog: CampCatalog, basis: Basis = 'grade'): Buil
       category: c.category,
       categoryLabel: c.categoryLabel,
       gradeLabel: c.gradeLabel,
-      amount: c.amount,
+      amount: c.priceAtVendor ? 0 : (c.amount as number),
       ...(c.gradeMin != null && c.gradeMax != null ? { gradeMin: c.gradeMin, gradeMax: c.gradeMax } : {}),
       ...(c.ageMin != null && c.ageMax != null ? { ageMin: c.ageMin, ageMax: c.ageMax } : {}),
       offerings: c.offerings,
@@ -195,6 +218,7 @@ export function builderCamps(catalog: CampCatalog, basis: Basis = 'grade'): Buil
       ...(c.boysOnly ? { boysOnly: true } : {}),
       ...(c.audition ? { audition: true } : {}),
       ...(c.lunchIncluded ? { lunchIncluded: true } : {}),
+      ...(c.priceAtVendor ? { vendorPriced: true } : {}),
     })
   })
   return out
@@ -217,17 +241,32 @@ export function camperMismatch(plan: Plan, ctx: BuilderContext, camp: BuilderCam
   return { kind: 'grade', id: camp.id, min: camp.gradeMin, max: camp.gradeMax, grade: plan.grade }
 }
 
-/** The ages an age school's chips offer: every whole age across its age-listed camps. */
+/**
+ * The ages an age school's chips offer: every whole age across its age-listed
+ * camps, plus every half-year bound a camp uses (3.5, 4.5), sorted. The whole
+ * ages run from the youngest bound rounded up to the oldest rounded down, so no
+ * chip offers an age no camp takes (plan charlottelatinschedulebuilder).
+ */
 export function ageRange(camps: BuilderCamp[]): number[] {
   let lo = Infinity
   let hi = -Infinity
+  const halves = new Set<number>()
   for (const c of camps) {
     if (c.ageMin == null || c.ageMax == null) continue
     lo = Math.min(lo, c.ageMin)
     hi = Math.max(hi, c.ageMax)
+    for (const b of [c.ageMin, c.ageMax]) if (!Number.isInteger(b)) halves.add(b)
   }
   if (lo > hi) return []
-  return Array.from({ length: hi - lo + 1 }, (_, i) => lo + i)
+  const out = new Set<number>(halves)
+  for (let a = Math.ceil(lo); a <= Math.floor(hi); a++) out.add(a)
+  return [...out].sort((a, b) => a - b)
+}
+
+/** The tier a week's After Care choice names, under `rates.afterTiers`. */
+export function afterTierOf(rates: BuilderRates, after: WeekCare['after']): BuilderCareTier | undefined {
+  if (!rates.afterTiers || typeof after !== 'string') return undefined
+  return rates.afterTiers.find((t) => t.id === after)
 }
 
 function campById(ctx: BuilderContext, id: number): BuilderCamp | undefined {
@@ -343,22 +382,30 @@ export function week(plan: Plan, ctx: BuilderContext, session: number): Week {
   const halves = ctx.lunch.included === 'fullDayOrHalves'
   const bridgeCare = has && ctx.lunch.included === 'bridgeCare' && am && pm
   const lunchIncluded = has && (es.some((e) => e.camp.lunchIncluded) || (halves && (coversLunch || (am && pm))))
+  const lunchEligible = has && (ctx.lunch.included !== 'onCampus' || coversLunch || (am && pm))
   const before = has && !!wc.before
-  const after = has && !!wc.after
-  const option = has && wc.lunch != null ? ctx.lunch.options.find((o) => o.id === wc.lunch) : undefined
+  // With tiers, After Care is on only when its stored id names a tier.
+  const tier = rates.afterTiers ? afterTierOf(rates, wc.after) : undefined
+  const after = has && (rates.afterTiers ? !!tier : !!wc.after)
+  const afterPrice = tier ? tier.price : rates.afterCare
+  const option =
+    lunchEligible && wc.lunch != null ? ctx.lunch.options.find((o) => o.id === wc.lunch) : undefined
 
   if (before && first > hours.campStart) conflicts.push({ kind: 'beforeGap', first, hours: first - hours.campStart })
   if (after && last < hours.campEnd) conflicts.push({ kind: 'afterGap', last, hours: hours.campEnd - last })
   if (before && first < hours.campStart) notes.push({ kind: 'beforeOverlap', first })
-  if (after && last > hours.campEnd) notes.push({ kind: 'afterOverlap', last })
+  if (after && last > hours.campEnd) notes.push(tier ? { kind: 'afterOverlap', last, tier: tier.id } : { kind: 'afterOverlap', last })
 
+  // The combined rate applies to Before + After, or with tiers to Before + the named tier only.
+  const bundle =
+    before && after && typeof rates.completeCare === 'number' && (!rates.afterTiers || tier?.id === rates.completeCareWith)
   let careCost = 0
-  if (before && after && typeof rates.completeCare === 'number') {
-    careCost = rates.completeCare
-    notes.push({ kind: 'completeCare', saving: rates.beforeCare + rates.afterCare - rates.completeCare })
-  } else if (before && after) careCost = rates.beforeCare + rates.afterCare
+  if (bundle) {
+    careCost = rates.completeCare as number
+    notes.push({ kind: 'completeCare', saving: rates.beforeCare + afterPrice - careCost })
+  } else if (before && after) careCost = rates.beforeCare + afterPrice
   else if (before) careCost = rates.beforeCare
-  else if (after) careCost = rates.afterCare
+  else if (after) careCost = afterPrice
 
   let lunchCost = 0
   if (option && lunchIncluded) notes.push({ kind: 'lunchAlreadyIncluded', price: option.price })
@@ -384,8 +431,9 @@ export function week(plan: Plan, ctx: BuilderContext, session: number): Week {
     offDates: off,
     entries: es,
     has,
-    care: { before, after, lunch: option ? option.id : null },
+    care: { before, after: after && tier ? tier.id : after, lunch: option ? option.id : null },
     lunchIncluded,
+    lunchEligible,
     bridgeCare,
     tuition,
     careCost,
@@ -541,7 +589,7 @@ export function compactName(name: string, prefixes: readonly string[] = []): str
 
 export function addPick(plan: Plan, ctx: BuilderContext, id: number, session: number, start: number): Plan {
   const camp = campById(ctx, id)
-  if (!camp) return plan
+  if (!camp || camp.vendorPriced) return plan
   const home = homeSession(camp, session)
   const list = plan.picks[home] ?? []
   if (list.some((p) => p.id === id && p.start === start)) return plan
@@ -571,6 +619,23 @@ export function toggleCareAll(plan: Plan, ctx: BuilderContext, key: CareKey): Pl
   return { ...plan, care }
 }
 
+/** Choose an After Care tier for one week, or none (null). Tiers are alternatives. */
+export function setAfterTier(plan: Plan, session: number, id: string | null): Plan {
+  const { after: _drop, ...rest } = plan.care[session] ?? {}
+  const wc: WeekCare = id === null ? rest : { ...rest, after: id }
+  return { ...plan, care: { ...plan.care, [session]: wc } }
+}
+
+/** Set one After Care tier on every week with a camp, or clear it when all already have it. */
+export function setAfterTierAll(plan: Plan, ctx: BuilderContext, id: string): Plan {
+  const booked = ctx.season.sessions.map((s) => s.n).filter((n) => entries(plan, ctx, n).length > 0)
+  if (!booked.length) return plan
+  const allOn = booked.every((n) => plan.care[n]?.after === id)
+  let next = plan
+  for (const n of booked) next = setAfterTier(next, n, allOn ? null : id)
+  return next
+}
+
 /** Choose a lunch option for one week, or none (null). Options are alternatives. */
 export function setLunch(plan: Plan, session: number, id: string | null): Plan {
   const { lunch: _drop, ...rest } = plan.care[session] ?? {}
@@ -578,13 +643,32 @@ export function setLunch(plan: Plan, session: number, id: string | null): Plan {
   return { ...plan, care: { ...plan.care, [session]: wc } }
 }
 
-/** Set one lunch option on every week with a camp, or clear it when all already have it. */
+/**
+ * Set one lunch option on every week where lunch can be bought, or clear it when
+ * all already have it. Under 'onCampus' that skips a week whose camps do not
+ * cover lunch; elsewhere it is every week with a camp.
+ */
 export function setLunchAll(plan: Plan, ctx: BuilderContext, id: string): Plan {
-  const booked = ctx.season.sessions.map((s) => s.n).filter((n) => entries(plan, ctx, n).length > 0)
+  const booked = ctx.season.sessions.map((s) => s.n).filter((n) => week(plan, ctx, n).lunchEligible)
   if (!booked.length) return plan
   const allOn = booked.every((n) => plan.care[n]?.lunch === id)
   let next = plan
   for (const n of booked) next = setLunch(next, n, allOn ? null : id)
+  return next
+}
+
+/**
+ * Under 'onCampus', drop the lunch choice of every week whose camps no longer
+ * cover lunch (a camp was removed), so it does not come back when another camp
+ * is added later. Any other rule: the plan unchanged.
+ */
+export function dropIneligibleLunch(plan: Plan, ctx: BuilderContext): Plan {
+  if (ctx.lunch.included !== 'onCampus') return plan
+  let next = plan
+  for (const key of Object.keys(plan.care)) {
+    const n = Number(key)
+    if (plan.care[n]?.lunch != null && !week(plan, ctx, n).lunchEligible) next = setLunch(next, n, null)
+  }
   return next
 }
 

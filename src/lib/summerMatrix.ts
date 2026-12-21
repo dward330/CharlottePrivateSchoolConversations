@@ -7,8 +7,8 @@
 // a time of day) map to null and are skipped. Charlotte Country Day organizes
 // by TIME OF DAY (Full day / Morning / Afternoon / Farm / Swim / Premium
 // academic), so its activity categories come from SUMMER_OVERRIDES — a camp
-// NAME in its catalog per row, which check:matrices asserts exists. Three
-// catalogs are samples and one is an archive; the catalog's `intro` already
+// NAME in its catalog per row, which check:matrices asserts exists. One
+// catalog is a sample and one is an archive; the catalog's `intro` already
 // says so in translated prose, and every cell tooltip ends with it.
 //
 // Types only, so this loads under plain Node.
@@ -60,7 +60,6 @@ export const SUMMER_CATEGORY_ALIASES: Record<string, SummerRowKey[] | null> = {
   'Swim': ['sports'],
   'Premium academic': ['academic'],
   // Charlotte Latin
-  'Camp Victor (day camp)': ['dayCamp'],
   'STEM premium': ['stem'],
   'Dance & theatre': ['performingArts'],
   // Covenant Day
@@ -150,7 +149,6 @@ export const SUMMER_OVERRIDES: Record<string, Partial<Record<SummerRowKey, strin
 export type SummerCatalogNote = 'sample' | 'archive' | 'sportsOnly'
 export const SUMMER_CATALOG_NOTES: Record<string, SummerCatalogNote> = {
   'charlotte-country-day': 'sample',
-  'charlotte-latin': 'sample',
   'hickory-grove-christian': 'archive',
   'charlotte-catholic': 'sportsOnly',
 }

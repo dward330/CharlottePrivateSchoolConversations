@@ -20,10 +20,13 @@ import {
   clashFor,
   clearPlan,
   compactName,
+  dropIneligibleLunch,
   emptyPlan,
   offDates,
   otherSessions,
   removePick,
+  setAfterTier,
+  setAfterTierAll,
   setLunch,
   setLunchAll,
   summary,
@@ -49,9 +52,11 @@ import {
   JK_RATES,
   JK_LUNCH,
   JK_HOURS,
+  TIER_PROGRAM,
 } from './fixtures/summer_schedule_fixture.mjs'
 import { providenceDay } from '../src/data/summer/providence-day.ts'
 import { cannon } from '../src/data/summer/cannon.ts'
+import { charlotteChristian } from '../src/data/summer/charlotte-christian.ts'
 
 const ctx = { camps: builderCamps(CATALOG), season: SEASON, rates: RATES, lunch: LUNCH, hours: HOURS }
 const kinds = (issues) => issues.map((i) => i.kind)
@@ -408,10 +413,10 @@ function corrupted(mutate, program = 'AGE_PROGRAM') {
   return dir
 }
 
-test('check a. the clean fixture modules pass (the age school and the JK bridge-care school)', () => {
+test('check a. the clean fixture modules pass (the age school, the JK bridge-care school and the tiered school)', () => {
   const r = runCheck(new URL('./fixtures/summer_builder_check', import.meta.url).pathname)
   assert.equal(r.status, 0, r.stdout + r.stderr)
-  assert.match(r.stdout, /2 school\(s\) with a Schedule Builder, 15 camp rows, all consistent/)
+  assert.match(r.stdout, /3 school\(s\) with a Schedule Builder, 21 camp rows, all consistent/)
   assert.equal(AGE_PROGRAM.scheduleBuilder.basis, 'age')
   assert.equal(JK_PROGRAM.scheduleBuilder.preKLabel, 'JK')
 })
@@ -547,6 +552,159 @@ test('ccs i. Cannon: every baseline plan gives byte-identical totals under the n
   const cctx = { camps: builderCamps(cannon.catalog, sb.basis), season: sb.season, rates: sb.rates, lunch: sb.lunch, hours: sb.hours, basis: sb.basis }
   const names = Object.keys(base.plans)
   assert.equal(names.length, 12)
+  for (const name of names) {
+    const { plan: p, totals } = base.plans[name]
+    const s = summary(p, cctx)
+    const got = {
+      tuition: s.tuition, care: s.care, lunch: s.lunch, registration: s.registration, total: s.total,
+      days: s.days, nWeeks: s.nWeeks, nCamps: s.nCamps, conflicts: s.conflicts, notes: s.notes, perDay: s.perDay,
+      weeks: s.weeks.filter((w) => w.has).map((w) => ({
+        session: w.session, tuition: w.tuition, careCost: w.careCost, lunchCost: w.lunchCost, total: w.total,
+        lunchIncluded: w.lunchIncluded, conflicts: w.conflicts.map((i) => i.kind), notes: w.notes.map((i) => i.kind),
+      })),
+    }
+    assert.equal(JSON.stringify(got), JSON.stringify(totals), name)
+  }
+})
+
+/* ---- plan charlottelatinschedulebuilder: After Care tiers, a named bundle, 'onCampus' lunch, half ages, vendor rows ---- */
+
+const tsb = TIER_PROGRAM.scheduleBuilder
+const tctx = { camps: builderCamps(TIER_PROGRAM.catalog, 'age'), season: tsb.season, rates: tsb.rates, lunch: tsb.lunch, hours: tsb.hours, basis: 'age' }
+const tplan = (picks, care = {}, age = null) => ({ grade: null, age, picks, care })
+
+test('lat a. tiers: Before + the bundle tier costs the combined rate and notes the $25 saving', () => {
+  const k = week(tplan({ 1: [{ id: 2, start: 8.5 }, { id: 3, start: 12.5 }] }, { 1: { before: true, after: 'after2' } }), tctx, 1)
+  assert.equal(k.careCost, 210)
+  assert.deepEqual(k.notes.filter((n) => n.kind === 'completeCare'), [{ kind: 'completeCare', saving: 25 }])
+  assert.equal(k.care.after, 'after2')
+})
+
+test('lat b. tiers: Before + the shorter tier is the two prices added, with no bundle note', () => {
+  const k = week(tplan({ 1: [{ id: 2, start: 8.5 }, { id: 3, start: 12.5 }] }, { 1: { before: true, after: 'after1' } }), tctx, 1)
+  assert.equal(k.careCost, 170)
+  assert.ok(!kinds(k.notes).includes('completeCare'))
+})
+
+test('lat c. tiers: one tier alone costs its own price; an unknown id is no After Care', () => {
+  const p = tplan({ 1: [{ id: 2, start: 8.5 }, { id: 3, start: 12.5 }] })
+  assert.equal(week(setAfterTier(p, 1, 'after1'), tctx, 1).careCost, 95)
+  assert.equal(week(setAfterTier(p, 1, 'after2'), tctx, 1).careCost, 160)
+  const bogus = week(tplan(p.picks, { 1: { after: 'after9' } }), tctx, 1)
+  assert.equal(bogus.careCost, 0)
+  assert.equal(bogus.care.after, false)
+  assert.equal(week(setAfterTier(setAfterTier(p, 1, 'after1'), 1, null), tctx, 1).careCost, 0)
+})
+
+test('lat d. tiers: setAfterTierAll sets one tier on every booked week, replaces another, then clears', () => {
+  const p = tplan({ 1: [{ id: 2, start: 8.5 }], 2: [{ id: 3, start: 12.5 }] }, { 1: { after: 'after1' } })
+  const on = setAfterTierAll(p, tctx, 'after2')
+  assert.equal(on.care[1].after, 'after2')
+  assert.equal(on.care[2].after, 'after2')
+  const off = setAfterTierAll(on, tctx, 'after2')
+  assert.equal(off.care[1].after, undefined)
+  assert.equal(off.care[2].after, undefined)
+})
+
+test('lat e. a tierless school is unchanged: true/false After Care at afterCare, Complete Care on both', () => {
+  const k = week(plan({ 1: [{ id: 0, start: 9 }] }, { 1: { before: true, after: true } }), ctx, 1)
+  assert.equal(k.careCost, RATES.completeCare)
+  assert.equal(k.care.after, true)
+})
+
+test('lat f. onCampus lunch: a full day and a morning + an afternoon may buy it; a lone morning may not, even with a stored choice', () => {
+  const full = week(tplan({ 2: [{ id: 5, start: 8.5 }] }, { 2: { lunch: 'lunch' } }), tctx, 2)
+  assert.equal(full.lunchEligible, true)
+  assert.equal(full.lunchCost, 70)
+  assert.equal(full.lunchIncluded, false)
+  const halves = week(tplan({ 1: [{ id: 2, start: 8.5 }, { id: 3, start: 12.5 }] }, { 1: { lunch: 'lunch' } }), tctx, 1)
+  assert.equal(halves.lunchEligible, true)
+  assert.equal(halves.lunchCost, 70)
+  assert.ok(!kinds(halves.notes).includes('twoHalfDays'))
+  const lone = week(tplan({ 1: [{ id: 2, start: 8.5 }] }, { 1: { lunch: 'lunch' } }), tctx, 1)
+  assert.equal(lone.lunchEligible, false)
+  assert.equal(lone.lunchCost, 0)
+  assert.equal(lone.care.lunch, null)
+  assert.deepEqual(lone.notes, [])
+})
+
+test('lat g. onCampus lunch: a camp whose price includes lunch gives lunchAlreadyIncluded', () => {
+  const k = week(tplan({ 1: [{ id: 1, start: 8.5 }] }, { 1: { lunch: 'lunch' } }), tctx, 1)
+  assert.equal(k.lunchIncluded, true)
+  assert.equal(k.lunchCost, 0)
+  assert.deepEqual(k.notes.filter((n) => n.kind === 'lunchAlreadyIncluded'), [{ kind: 'lunchAlreadyIncluded', price: 70 }])
+})
+
+test('lat h. onCampus lunch: setLunchAll skips a lone-morning week; dropIneligibleLunch clears a stale choice', () => {
+  const p = tplan({ 1: [{ id: 2, start: 8.5 }], 2: [{ id: 5, start: 8.5 }] })
+  const on = setLunchAll(p, tctx, 'lunch')
+  assert.equal(on.care[1]?.lunch, undefined)
+  assert.equal(on.care[2].lunch, 'lunch')
+  assert.equal(setLunchAll(on, tctx, 'lunch').care[2].lunch, undefined)
+  const stale = tplan({ 1: [{ id: 2, start: 8.5 }] }, { 1: { lunch: 'lunch', before: true } })
+  assert.deepEqual(dropIneligibleLunch(stale, tctx).care[1], { before: true })
+  assert.equal(dropIneligibleLunch(on, tctx), on)
+  // Any other rule: the plan comes back as it went in.
+  const pd = plan({ 1: [{ id: 0, start: 9 }] }, { 1: { lunch: 'lunch' } })
+  assert.equal(dropIneligibleLunch(pd, ctx), pd)
+})
+
+test('lat i. half ages: the chips add each half-year bound and start at the youngest age a camp takes', () => {
+  assert.deepEqual(ageRange(tctx.camps), [3.5, 4, 4.5, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16])
+  const camp = tctx.camps.find((c) => c.id === 0)
+  const fits = (age) => campsIn(tplan({}, {}, age), tctx, 1).rows.includes(camp)
+  assert.ok(fits(3.5))
+  assert.ok(fits(4))
+  assert.ok(fits(4.5))
+  assert.ok(!fits(5))
+  const clash = week(tplan({ 1: [{ id: 2, start: 8.5 }] }, {}, 3.5), tctx, 1)
+  assert.deepEqual(clash.conflicts, [{ kind: 'age', id: 2, min: 5, max: 10, age: 3.5 }])
+})
+
+test('lat j. a vendor-priced row is listed and counted in other sessions, but never added', () => {
+  const vendor = tctx.camps.find((c) => c.id === 4)
+  assert.equal(vendor.vendorPriced, true)
+  assert.equal(vendor.amount, 0)
+  assert.ok(campsIn(tplan({}), tctx, 1).rows.includes(vendor))
+  const p = tplan({})
+  assert.equal(addPick(p, tctx, 4, 1, 8.5), p)
+  assert.deepEqual(otherSessions(p, tctx, vendor, 1), [2])
+})
+
+for (const [name, mutate, message] of [
+  ['a tier price differing from its add-on', 'p.scheduleBuilder.rates.afterTiers[0].price = 90', /After Care tier "after1" is 90, but the Cost Planner's "after1" add-on is 95/],
+  ['afterCare differing from the last tier', 'p.scheduleBuilder.rates.afterCare = 95', /rates.afterCare is 95, but the last After Care tier "after2" is 160/],
+  ['completeCareWith naming no tier', "p.scheduleBuilder.rates.completeCareWith = 'after9'", /rates.completeCareWith "after9" names no After Care tier/],
+  ['a careBundleName with no combined rate', "delete p.scheduleBuilder.rates.completeCare; delete p.scheduleBuilder.rates.completeCareWith", /careBundleName names a combined care rate, but rates.completeCare is not set/],
+  ['tiers out of order', 'p.scheduleBuilder.rates.afterTiers.reverse(); p.scheduleBuilder.rates.afterCare = 95; p.scheduleBuilder.hours.careClose = 16.5', /rates.afterTiers do not ascend by end/],
+  ['a priceAtVendor row with a $ price', "p.catalog.camps[4].price = '$300'", /priceAtVendor, so price is the school's own words, never a "\$" figure, but it is "\$300"/],
+  ['an amount-less row without priceAtVendor', 'delete p.catalog.camps[4].priceAtVendor', /camp 4 "Tennis Co.": no amount/],
+  ['onCampus with no lunch option', 'p.scheduleBuilder.lunch.options = []', /lunch.options is empty under 'onCampus'/],
+]) {
+  test(`lat check fails: ${name}`, () => {
+    const dir = corrupted(mutate, 'TIER_PROGRAM')
+    const r = runCheck(dir)
+    rmSync(dir, { recursive: true })
+    assert.equal(r.status, 1, r.stdout)
+    assert.match(r.stdout, message)
+  })
+}
+
+test('lat check passes: a half-year label and the stray-space form "4 –7y"', () => {
+  for (const [label, min, max] of [['3.5–4.5y', 3.5, 4.5], ['4 –7y', 4, 7], ['3.5-5y', 3.5, 5]]) {
+    const dir = corrupted(`Object.assign(p.catalog.camps[0], { gradeLabel: ${JSON.stringify(label)}, ageMin: ${min}, ageMax: ${max} })`, 'TIER_PROGRAM')
+    const r = runCheck(dir)
+    rmSync(dir, { recursive: true })
+    assert.equal(r.status, 0, `${label}: ${r.stdout}`)
+  }
+})
+
+test('lat k. Charlotte Christian: every baseline plan gives byte-identical totals under the new engine', () => {
+  const base = JSON.parse(readFileSync(new URL('./fixtures/christian_builder_baseline.json', import.meta.url), 'utf8'))
+  const sb = charlotteChristian.scheduleBuilder
+  const cctx = { camps: builderCamps(charlotteChristian.catalog, sb.basis), season: sb.season, rates: sb.rates, lunch: sb.lunch, hours: sb.hours, basis: sb.basis }
+  const names = Object.keys(base.plans)
+  assert.equal(names.length, 10)
   for (const name of names) {
     const { plan: p, totals } = base.plans[name]
     const s = summary(p, cctx)
