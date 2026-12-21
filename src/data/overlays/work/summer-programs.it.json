@@ -4946,7 +4946,6 @@
       "of": "b532e5a8",
       "at": [
         "providence-day:costPlanner.tiers[0].label",
-        "charlotte-country-day:costPlanner.tiers[0].label",
         "cannon:costPlanner.tiers[0].label"
       ],
       "t": "Mezza giornata, settimana di quattro giorni"
@@ -4956,7 +4955,6 @@
       "of": "733ef548",
       "at": [
         "providence-day:costPlanner.tiers[0].panelLabel",
-        "charlotte-country-day:costPlanner.tiers[0].panelLabel",
         "cannon:costPlanner.tiers[0].panelLabel"
       ],
       "t": "Campo a mezza giornata · settimana di quattro giorni"
@@ -5005,7 +5003,8 @@
       "text": "Full-day camp · four-day week",
       "of": "41462b40",
       "at": [
-        "providence-day:costPlanner.tiers[2].panelLabel"
+        "providence-day:costPlanner.tiers[2].panelLabel",
+        "charlotte-country-day:costPlanner.tiers[5].panelLabel"
       ],
       "t": "Campo a giornata intera · settimana di quattro giorni"
     },
@@ -8854,8 +8853,7 @@
       "text": "Premium academic",
       "of": "ca8f7d2d",
       "at": [
-        "charlotte-christian:costPlanner.tiers[3].label",
-        "charlotte-country-day:catalog.categoryFilters[6].label"
+        "charlotte-christian:costPlanner.tiers[3].label"
       ],
       "t": "Accademico premium"
     },
@@ -9048,7 +9046,8 @@
       "text": "Rising grades 2–8",
       "of": "fb7974d0",
       "at": [
-        "charlotte-catholic:catalog.camps[0].gradeLabel"
+        "charlotte-catholic:catalog.camps[0].gradeLabel",
+        "charlotte-country-day:catalog.camps[92].gradeLabel"
       ],
       "t": "Classi in ingresso 2–8"
     },
@@ -9184,48 +9183,66 @@
       "t": "Non esiste alcun servizio di accoglienza prolungata o a giornata intera: ogni campo è un blocco di mezza giornata da tre a quattro ore. Il campo estivo MACS dalle 8am alle 5pm è il programma di un'altra scuola (St. Matthew e St. Patrick, dai 5 anni alla 6ª in ingresso) e non è attribuito a CCHS."
     },
     {
-      "text": "132 priced camps across eight weeks, including a dedicated farm campus tier, which is rare.",
-      "of": "c744e910",
+      "text": "Three summer programs for 2027 (Summer Programs, Summer Sports and Summer at Our Farm), with 78 camps and 170 camp-week offerings.",
+      "of": "f9cd8658",
       "at": [
         "charlotte-country-day:catalog.headline"
       ],
-      "t": "132 campi con prezzo distribuiti su otto settimane, inclusa una fascia dedicata al campus agricolo, cosa rara."
+      "t": "Tre programmi estivi per il 2027 (Summer Programs, Summer Sports e Summer at Our Farm), con 78 campi e 170 proposte campo-settimana."
     },
     {
-      "text": "The season runs June 1 to July 24, 2026. Two of the eight weeks are shortened — for Juneteenth and for July 3. Half-day camps cost $230 in both. Full-day camps cost less only in the July 3 week (Camp Buccaneer $460, Outdoor Adventure $480).",
-      "of": "ac4b35a8",
+      "text": "Camps on the Cannon Campus run June 1 to August 13, 2027, in 11 one-week sessions. Three are four-day weeks: June 1–4, June 14–17 and July 6–9. Summer at Our Farm runs June 1 to August 6. A five-day week costs $310 for a morning camp, $250 for an afternoon camp and $560 for a full day. In the June 14–17 and July 6–9 weeks it is $250, $200 and $450.",
+      "of": "3007131b",
       "at": [
         "charlotte-country-day:catalog.subhead"
       ],
-      "t": "La stagione va dal 1º giugno al 24 luglio 2026. Due delle otto settimane sono accorciate — per il Juneteenth e per il 3 luglio. I campi a mezza giornata costano $230 in entrambe. I campi a giornata intera costano meno solo nella settimana del 3 luglio (Camp Buccaneer $460, Outdoor Adventure $480)."
+      "t": "I campi del Cannon Campus si svolgono dal 1º giugno al 13 agosto 2027, in 11 turni di una settimana. Tre sono settimane di quattro giorni: 1º–4 giugno, 14–17 giugno e 6–9 luglio. Summer at Our Farm si svolge dal 1º giugno al 6 agosto. Una settimana di cinque giorni costa $310 per un campo al mattino, $250 per un campo al pomeriggio e $560 per la giornata intera. Nelle settimane 14–17 giugno e 6–9 luglio costa $250, $200 e $450."
     },
     {
-      "text": "**70 of the roughly 75 distinct camp titles are listed below**, in 72 rows (two camps have a separate four-day-week row), sampled across every category, tier and week. The full listing is the school’s own 2026 catalog PDF, linked in the sources. The school’s count of 132 is session-level: a camp running three weeks appears there three times. The school separately markets the program as \"over 150 exciting camp options\".",
-      "of": "af952f93",
+      "text": "**Every camp on the school’s 2027 summer pages is listed here: 95 rows for 78 camps.** A camp offered in the morning and in the afternoon has a row for each. So does a camp that runs in both a four-day week and a five-day week, since the price differs. Country Day sets one weekly price for each time block (morning, afternoon or full day), not a price for each camp, so each price below is that block’s rate. Counting every row once for each week it runs, the camps make 170 camp-week offerings.",
+      "of": "2f45a5ed",
       "at": [
         "charlotte-country-day:catalog.intro"
       ],
-      "t": "**Di seguito sono elencati 70 dei circa 75 titoli di campo distinti**, in 72 righe (due campi hanno una riga separata per la settimana di quattro giorni), con un campione per ogni categoria, fascia e settimana. L’elenco completo è il PDF del catalogo 2026 della scuola, collegato nelle fonti. Il conteggio di 132 della scuola è per turno: un campo che si svolge per tre settimane vi compare tre volte. La scuola promuove separatamente il programma come “oltre 150 entusiasmanti proposte di campo”."
+      "t": "**Qui sono elencati tutti i campi delle pagine estive 2027 della scuola: 95 righe per 78 campi.** Un campo proposto sia al mattino sia al pomeriggio ha una riga per ciascuno. Lo stesso vale per un campo che si svolge sia in una settimana di quattro giorni sia in una di cinque, perché il prezzo cambia. Country Day fissa un prezzo settimanale per ogni fascia oraria (mattina, pomeriggio o giornata intera), non un prezzo per ogni campo, quindi ogni prezzo qui sotto è la tariffa di quella fascia. Contando ogni riga una volta per ogni settimana in cui si svolge, i campi danno 170 proposte campo-settimana."
     },
     {
-      "text": "Full day",
-      "of": "ba859c4e",
+      "text": "Classic Camp, Life Skills, and Adventure",
+      "of": "773246ed",
       "at": [
-        "charlotte-country-day:catalog.categoryFilters[1].label"
+        "charlotte-country-day:catalog.categoryFilters[1].label",
+        "charlotte-country-day:catalog.camps[0].categoryLabel",
+        "charlotte-country-day:catalog.camps[1].categoryLabel",
+        "charlotte-country-day:catalog.camps[2].categoryLabel",
+        "charlotte-country-day:catalog.camps[3].categoryLabel",
+        "charlotte-country-day:catalog.camps[4].categoryLabel",
+        "charlotte-country-day:catalog.camps[5].categoryLabel",
+        "charlotte-country-day:catalog.camps[6].categoryLabel",
+        "charlotte-country-day:catalog.camps[7].categoryLabel",
+        "charlotte-country-day:catalog.camps[8].categoryLabel",
+        "charlotte-country-day:catalog.camps[9].categoryLabel"
       ],
-      "t": "Giornata intera"
+      "t": "Campo classico, abilità pratiche e avventura"
     },
     {
-      "text": "Farm campus",
-      "of": "646e6cce",
+      "text": "Science, STEM, and Discovery",
+      "of": "aba4a57b",
       "at": [
-        "charlotte-country-day:catalog.categoryFilters[2].label"
+        "charlotte-country-day:catalog.categoryFilters[2].label",
+        "charlotte-country-day:catalog.camps[10].categoryLabel",
+        "charlotte-country-day:catalog.camps[11].categoryLabel",
+        "charlotte-country-day:catalog.camps[12].categoryLabel",
+        "charlotte-country-day:catalog.camps[13].categoryLabel",
+        "charlotte-country-day:catalog.camps[14].categoryLabel",
+        "charlotte-country-day:catalog.camps[15].categoryLabel",
+        "charlotte-country-day:catalog.camps[16].categoryLabel",
+        "charlotte-country-day:catalog.camps[17].categoryLabel"
       ],
-      "t": "Campus agricolo"
+      "t": "Scienze, STEM e scoperta"
     },
     {
-      "text": "Morning",
-      "of": "02e055cf",
+      "text": "Engineering, Robotics, and Space",
+      "of": "cbb62760",
       "at": [
         "charlotte-country-day:catalog.categoryFilters[3].label",
         "charlotte-country-day:catalog.camps[18].categoryLabel",
@@ -9239,21 +9256,46 @@
         "charlotte-country-day:catalog.camps[26].categoryLabel",
         "charlotte-country-day:catalog.camps[27].categoryLabel",
         "charlotte-country-day:catalog.camps[28].categoryLabel",
-        "charlotte-country-day:catalog.camps[29].categoryLabel",
+        "charlotte-country-day:catalog.camps[29].categoryLabel"
+      ],
+      "t": "Ingegneria, robotica e spazio"
+    },
+    {
+      "text": "Games and Strategy",
+      "of": "c6976272",
+      "at": [
+        "charlotte-country-day:catalog.categoryFilters[4].label",
         "charlotte-country-day:catalog.camps[30].categoryLabel",
         "charlotte-country-day:catalog.camps[31].categoryLabel",
         "charlotte-country-day:catalog.camps[32].categoryLabel",
         "charlotte-country-day:catalog.camps[33].categoryLabel",
         "charlotte-country-day:catalog.camps[34].categoryLabel",
+        "charlotte-country-day:catalog.camps[35].categoryLabel",
         "charlotte-country-day:catalog.camps[36].categoryLabel",
         "charlotte-country-day:catalog.camps[37].categoryLabel",
-        "charlotte-country-day:catalog.camps[38].categoryLabel",
+        "charlotte-country-day:catalog.camps[38].categoryLabel"
+      ],
+      "t": "Giochi e strategia"
+    },
+    {
+      "text": "Art and Creativity",
+      "of": "70e78ad3",
+      "at": [
+        "charlotte-country-day:catalog.categoryFilters[5].label",
         "charlotte-country-day:catalog.camps[39].categoryLabel",
         "charlotte-country-day:catalog.camps[40].categoryLabel",
         "charlotte-country-day:catalog.camps[41].categoryLabel",
         "charlotte-country-day:catalog.camps[42].categoryLabel",
         "charlotte-country-day:catalog.camps[43].categoryLabel",
-        "charlotte-country-day:catalog.camps[44].categoryLabel",
+        "charlotte-country-day:catalog.camps[44].categoryLabel"
+      ],
+      "t": "Arte e creatività"
+    },
+    {
+      "text": "Drama, Music, and Movement",
+      "of": "7e236221",
+      "at": [
+        "charlotte-country-day:catalog.categoryFilters[6].label",
         "charlotte-country-day:catalog.camps[45].categoryLabel",
         "charlotte-country-day:catalog.camps[46].categoryLabel",
         "charlotte-country-day:catalog.camps[47].categoryLabel",
@@ -9263,23 +9305,30 @@
         "charlotte-country-day:catalog.camps[51].categoryLabel",
         "charlotte-country-day:catalog.camps[52].categoryLabel",
         "charlotte-country-day:catalog.camps[53].categoryLabel",
-        "charlotte-country-day:catalog.camps[54].categoryLabel",
-        "charlotte-country-day:catalog.camps[55].categoryLabel",
-        "charlotte-country-day:catalog.camps[70].categoryLabel"
+        "charlotte-country-day:catalog.camps[54].categoryLabel"
       ],
-      "t": "Mattina"
+      "t": "Teatro, musica e movimento"
     },
     {
-      "text": "Afternoon",
-      "of": "0cc20db7",
+      "text": "Reading, Writing, and Learning",
+      "of": "86399018",
       "at": [
-        "charlotte-country-day:catalog.categoryFilters[4].label",
+        "charlotte-country-day:catalog.categoryFilters[7].label",
+        "charlotte-country-day:catalog.camps[55].categoryLabel",
         "charlotte-country-day:catalog.camps[56].categoryLabel",
         "charlotte-country-day:catalog.camps[57].categoryLabel",
         "charlotte-country-day:catalog.camps[58].categoryLabel",
         "charlotte-country-day:catalog.camps[59].categoryLabel",
         "charlotte-country-day:catalog.camps[60].categoryLabel",
-        "charlotte-country-day:catalog.camps[61].categoryLabel",
+        "charlotte-country-day:catalog.camps[61].categoryLabel"
+      ],
+      "t": "Lettura, scrittura e apprendimento"
+    },
+    {
+      "text": "Active Adventures",
+      "of": "371a1030",
+      "at": [
+        "charlotte-country-day:catalog.categoryFilters[8].label",
         "charlotte-country-day:catalog.camps[62].categoryLabel",
         "charlotte-country-day:catalog.camps[63].categoryLabel",
         "charlotte-country-day:catalog.camps[64].categoryLabel",
@@ -9287,25 +9336,70 @@
         "charlotte-country-day:catalog.camps[66].categoryLabel",
         "charlotte-country-day:catalog.camps[67].categoryLabel",
         "charlotte-country-day:catalog.camps[68].categoryLabel",
-        "charlotte-country-day:catalog.camps[69].categoryLabel"
+        "charlotte-country-day:catalog.camps[69].categoryLabel",
+        "charlotte-country-day:catalog.camps[70].categoryLabel"
       ],
-      "t": "Pomeriggio"
+      "t": "Avventure in movimento"
     },
     {
-      "text": "Swim",
-      "of": "f206602d",
+      "text": "Individual Sports",
+      "of": "2446f8ad",
       "at": [
-        "charlotte-country-day:catalog.categoryFilters[5].label",
-        "charlotte-country-day:catalog.camps[16].categoryLabel",
-        "charlotte-country-day:catalog.camps[17].categoryLabel"
+        "charlotte-country-day:catalog.categoryFilters[9].label",
+        "charlotte-country-day:catalog.camps[71].categoryLabel",
+        "charlotte-country-day:catalog.camps[72].categoryLabel",
+        "charlotte-country-day:catalog.camps[73].categoryLabel"
       ],
-      "t": "Nuoto"
+      "t": "Sport individuali"
+    },
+    {
+      "text": "Team Sports",
+      "of": "6797103f",
+      "at": [
+        "charlotte-country-day:catalog.categoryFilters[10].label",
+        "charlotte-country-day:catalog.camps[74].categoryLabel",
+        "charlotte-country-day:catalog.camps[75].categoryLabel",
+        "charlotte-country-day:catalog.camps[76].categoryLabel",
+        "charlotte-country-day:catalog.camps[77].categoryLabel",
+        "charlotte-country-day:catalog.camps[78].categoryLabel",
+        "charlotte-country-day:catalog.camps[79].categoryLabel",
+        "charlotte-country-day:catalog.camps[80].categoryLabel",
+        "charlotte-country-day:catalog.camps[81].categoryLabel",
+        "charlotte-country-day:catalog.camps[82].categoryLabel",
+        "charlotte-country-day:catalog.camps[83].categoryLabel",
+        "charlotte-country-day:catalog.camps[84].categoryLabel",
+        "charlotte-country-day:catalog.camps[85].categoryLabel",
+        "charlotte-country-day:catalog.camps[86].categoryLabel",
+        "charlotte-country-day:catalog.camps[87].categoryLabel",
+        "charlotte-country-day:catalog.camps[88].categoryLabel",
+        "charlotte-country-day:catalog.camps[89].categoryLabel",
+        "charlotte-country-day:catalog.camps[90].categoryLabel",
+        "charlotte-country-day:catalog.camps[91].categoryLabel"
+      ],
+      "t": "Sport di squadra"
+    },
+    {
+      "text": "Summer at Our Farm",
+      "of": "94e30ba5",
+      "at": [
+        "charlotte-country-day:catalog.categoryFilters[11].label",
+        "charlotte-country-day:catalog.camps[92].categoryLabel",
+        "charlotte-country-day:catalog.camps[93].categoryLabel",
+        "charlotte-country-day:catalog.camps[94].categoryLabel",
+        "charlotte-country-day:costPlanner.tiers[6].label"
+      ],
+      "t": "Summer at Our Farm"
     },
     {
       "text": "Age 4–JK",
       "of": "be576bb6",
       "at": [
-        "charlotte-country-day:catalog.gradeFilters[1].label"
+        "charlotte-country-day:catalog.gradeFilters[1].label",
+        "charlotte-country-day:catalog.camps[45].gradeLabel",
+        "charlotte-country-day:catalog.camps[46].gradeLabel",
+        "charlotte-country-day:catalog.camps[47].gradeLabel",
+        "charlotte-country-day:catalog.camps[48].gradeLabel",
+        "charlotte-country-day:catalog.camps[49].gradeLabel"
       ],
       "t": "Età 4–JK"
     },
@@ -9318,34 +9412,30 @@
       "t": "K–2"
     },
     {
-      "text": "On the school’s own farm.",
-      "of": "380264ab",
+      "text": "Science experiments, messy crafts, simple recipes and theme days, ending each week with a Water Day.",
+      "of": "9e21b57d",
       "at": [
-        "charlotte-country-day:catalog.camps[0].desc"
+        "charlotte-country-day:catalog.camps[0].desc",
+        "charlotte-country-day:catalog.camps[2].desc"
       ],
-      "t": "Nella fattoria della scuola."
+      "t": "Esperimenti scientifici, lavoretti pasticcioni, ricette semplici e giornate a tema, e ogni settimana si chiude con un Water Day."
     },
     {
-      "text": "Full Day - Farm",
-      "of": "906e441b",
-      "at": [
-        "charlotte-country-day:catalog.camps[0].categoryLabel",
-        "charlotte-country-day:catalog.camps[1].categoryLabel",
-        "charlotte-country-day:catalog.camps[2].categoryLabel",
-        "charlotte-country-day:catalog.camps[4].categoryLabel"
-      ],
-      "t": "Giornata intera - Fattoria"
-    },
-    {
-      "text": "Grade 1–Grade 4",
-      "of": "e0406e87",
+      "text": "Grades JK–4",
+      "of": "1ec7b3bb",
       "at": [
         "charlotte-country-day:catalog.camps[0].gradeLabel",
-        "charlotte-country-day:catalog.camps[10].gradeLabel",
-        "charlotte-country-day:catalog.camps[52].gradeLabel",
-        "charlotte-country-day:catalog.camps[62].gradeLabel"
+        "charlotte-country-day:catalog.camps[2].gradeLabel",
+        "charlotte-country-day:catalog.camps[63].gradeLabel",
+        "charlotte-country-day:catalog.camps[74].gradeLabel",
+        "charlotte-country-day:catalog.camps[75].gradeLabel",
+        "charlotte-country-day:catalog.camps[77].gradeLabel",
+        "charlotte-country-day:catalog.camps[78].gradeLabel",
+        "charlotte-country-day:catalog.camps[85].gradeLabel",
+        "charlotte-country-day:catalog.camps[89].gradeLabel",
+        "charlotte-country-day:catalog.camps[90].gradeLabel"
       ],
-      "t": "Classi 1–4"
+      "t": "Classi JK–4"
     },
     {
       "text": "M–F",
@@ -9354,639 +9444,93 @@
         "charlotte-country-day:catalog.camps[0].dayLabel",
         "charlotte-country-day:catalog.camps[1].dayLabel",
         "charlotte-country-day:catalog.camps[2].dayLabel",
+        "charlotte-country-day:catalog.camps[3].dayLabel",
+        "charlotte-country-day:catalog.camps[5].dayLabel",
         "charlotte-country-day:catalog.camps[7].dayLabel",
         "charlotte-country-day:catalog.camps[8].dayLabel",
-        "charlotte-country-day:catalog.camps[9].dayLabel",
         "charlotte-country-day:catalog.camps[10].dayLabel",
         "charlotte-country-day:catalog.camps[11].dayLabel",
         "charlotte-country-day:catalog.camps[12].dayLabel",
         "charlotte-country-day:catalog.camps[13].dayLabel",
         "charlotte-country-day:catalog.camps[14].dayLabel",
         "charlotte-country-day:catalog.camps[15].dayLabel",
+        "charlotte-country-day:catalog.camps[17].dayLabel",
         "charlotte-country-day:catalog.camps[18].dayLabel",
-        "charlotte-country-day:catalog.camps[19].dayLabel",
         "charlotte-country-day:catalog.camps[20].dayLabel",
-        "charlotte-country-day:catalog.camps[21].dayLabel",
+        "charlotte-country-day:catalog.camps[22].dayLabel",
         "charlotte-country-day:catalog.camps[23].dayLabel",
         "charlotte-country-day:catalog.camps[24].dayLabel",
-        "charlotte-country-day:catalog.camps[25].dayLabel",
         "charlotte-country-day:catalog.camps[26].dayLabel",
         "charlotte-country-day:catalog.camps[27].dayLabel",
-        "charlotte-country-day:catalog.camps[28].dayLabel",
         "charlotte-country-day:catalog.camps[29].dayLabel",
         "charlotte-country-day:catalog.camps[30].dayLabel",
         "charlotte-country-day:catalog.camps[31].dayLabel",
         "charlotte-country-day:catalog.camps[32].dayLabel",
         "charlotte-country-day:catalog.camps[34].dayLabel",
         "charlotte-country-day:catalog.camps[35].dayLabel",
-        "charlotte-country-day:catalog.camps[36].dayLabel",
         "charlotte-country-day:catalog.camps[37].dayLabel",
         "charlotte-country-day:catalog.camps[38].dayLabel",
+        "charlotte-country-day:catalog.camps[39].dayLabel",
         "charlotte-country-day:catalog.camps[40].dayLabel",
         "charlotte-country-day:catalog.camps[41].dayLabel",
         "charlotte-country-day:catalog.camps[42].dayLabel",
-        "charlotte-country-day:catalog.camps[43].dayLabel",
         "charlotte-country-day:catalog.camps[44].dayLabel",
         "charlotte-country-day:catalog.camps[45].dayLabel",
-        "charlotte-country-day:catalog.camps[46].dayLabel",
         "charlotte-country-day:catalog.camps[47].dayLabel",
-        "charlotte-country-day:catalog.camps[48].dayLabel",
+        "charlotte-country-day:catalog.camps[49].dayLabel",
         "charlotte-country-day:catalog.camps[50].dayLabel",
-        "charlotte-country-day:catalog.camps[51].dayLabel",
         "charlotte-country-day:catalog.camps[52].dayLabel",
         "charlotte-country-day:catalog.camps[53].dayLabel",
+        "charlotte-country-day:catalog.camps[54].dayLabel",
         "charlotte-country-day:catalog.camps[55].dayLabel",
-        "charlotte-country-day:catalog.camps[56].dayLabel",
+        "charlotte-country-day:catalog.camps[57].dayLabel",
         "charlotte-country-day:catalog.camps[58].dayLabel",
+        "charlotte-country-day:catalog.camps[59].dayLabel",
         "charlotte-country-day:catalog.camps[60].dayLabel",
         "charlotte-country-day:catalog.camps[61].dayLabel",
-        "charlotte-country-day:catalog.camps[62].dayLabel",
         "charlotte-country-day:catalog.camps[63].dayLabel",
         "charlotte-country-day:catalog.camps[64].dayLabel",
-        "charlotte-country-day:catalog.camps[65].dayLabel",
-        "charlotte-country-day:catalog.camps[66].dayLabel"
+        "charlotte-country-day:catalog.camps[66].dayLabel",
+        "charlotte-country-day:catalog.camps[67].dayLabel",
+        "charlotte-country-day:catalog.camps[68].dayLabel",
+        "charlotte-country-day:catalog.camps[70].dayLabel",
+        "charlotte-country-day:catalog.camps[71].dayLabel",
+        "charlotte-country-day:catalog.camps[72].dayLabel",
+        "charlotte-country-day:catalog.camps[73].dayLabel",
+        "charlotte-country-day:catalog.camps[74].dayLabel",
+        "charlotte-country-day:catalog.camps[75].dayLabel",
+        "charlotte-country-day:catalog.camps[76].dayLabel",
+        "charlotte-country-day:catalog.camps[77].dayLabel",
+        "charlotte-country-day:catalog.camps[80].dayLabel",
+        "charlotte-country-day:catalog.camps[81].dayLabel",
+        "charlotte-country-day:catalog.camps[82].dayLabel",
+        "charlotte-country-day:catalog.camps[83].dayLabel",
+        "charlotte-country-day:catalog.camps[84].dayLabel",
+        "charlotte-country-day:catalog.camps[86].dayLabel",
+        "charlotte-country-day:catalog.camps[87].dayLabel",
+        "charlotte-country-day:catalog.camps[88].dayLabel",
+        "charlotte-country-day:catalog.camps[89].dayLabel",
+        "charlotte-country-day:catalog.camps[90].dayLabel",
+        "charlotte-country-day:catalog.camps[91].dayLabel",
+        "charlotte-country-day:catalog.camps[93].dayLabel"
       ],
       "t": "L–V"
     },
     {
-      "text": "9 am–4 pm",
-      "of": "276c0134",
+      "text": "8:30 am–12:30 pm",
+      "of": "c28d4170",
       "at": [
         "charlotte-country-day:catalog.camps[0].hours",
         "charlotte-country-day:catalog.camps[1].hours",
-        "charlotte-country-day:catalog.camps[2].hours",
-        "charlotte-country-day:catalog.camps[3].hours",
-        "charlotte-country-day:catalog.camps[4].hours",
-        "charlotte-country-day:catalog.camps[5].hours",
-        "charlotte-country-day:catalog.camps[6].hours",
-        "charlotte-country-day:catalog.camps[7].hours",
-        "charlotte-country-day:catalog.camps[8].hours",
-        "charlotte-country-day:catalog.camps[9].hours",
         "charlotte-country-day:catalog.camps[10].hours",
         "charlotte-country-day:catalog.camps[11].hours",
         "charlotte-country-day:catalog.camps[12].hours",
         "charlotte-country-day:catalog.camps[13].hours",
-        "charlotte-country-day:catalog.camps[14].hours"
-      ],
-      "t": "9 am–4 pm"
-    },
-    {
-      "text": "June 8-12; July 6-10",
-      "of": "0e5eeb2e",
-      "at": [
-        "charlotte-country-day:catalog.camps[0].weeks",
-        "charlotte-country-day:catalog.camps[45].weeks"
-      ],
-      "t": "8-12 giugno; 6-10 luglio"
-    },
-    {
-      "text": "The farm campus’s outdoor program, offered in three weeks here, plus the shortened July 3 week (listed separately).",
-      "of": "b5e95dbc",
-      "at": [
-        "charlotte-country-day:catalog.camps[1].desc"
-      ],
-      "t": "Il programma all’aria aperta del campus agricolo, proposto qui in tre settimane, più la settimana accorciata del 3 luglio (elencata a parte)."
-    },
-    {
-      "text": "Grade 1–Grade 7",
-      "of": "e140701a",
-      "at": [
-        "charlotte-country-day:catalog.camps[1].gradeLabel",
-        "charlotte-country-day:catalog.camps[4].gradeLabel"
-      ],
-      "t": "Classi 1–7"
-    },
-    {
-      "text": "June 1-5; June 22-26; July 13-17",
-      "of": "47abfb52",
-      "at": [
-        "charlotte-country-day:catalog.camps[1].weeks"
-      ],
-      "t": "1-5 giugno; 22-26 giugno; 13-17 luglio"
-    },
-    {
-      "text": "Fly fishing on the farm, for the oldest farm band.",
-      "of": "2f3c84b0",
-      "at": [
-        "charlotte-country-day:catalog.camps[2].desc"
-      ],
-      "t": "Pesca a mosca in fattoria, per la fascia agricola più grande."
-    },
-    {
-      "text": "Grade 5–Grade 9",
-      "of": "9fe9792c",
-      "at": [
-        "charlotte-country-day:catalog.camps[2].gradeLabel"
-      ],
-      "t": "Classi 5–9"
-    },
-    {
-      "text": "June 1-5; July 13-17",
-      "of": "2476c6a6",
-      "at": [
-        "charlotte-country-day:catalog.camps[2].weeks"
-      ],
-      "t": "1-5 giugno; 13-17 luglio"
-    },
-    {
-      "text": "A Spanish-immersion farm camp, priced at the standard full-day rate rather than the farm premium.",
-      "of": "fb278220",
-      "at": [
-        "charlotte-country-day:catalog.camps[3].desc"
-      ],
-      "t": "Un campo agricolo di immersione in spagnolo, al prezzo standard della giornata intera anziché al supplemento fattoria."
-    },
-    {
-      "text": "Full Day",
-      "of": "57fb04ae",
-      "at": [
-        "charlotte-country-day:catalog.camps[3].categoryLabel",
-        "charlotte-country-day:catalog.camps[5].categoryLabel",
-        "charlotte-country-day:catalog.camps[6].categoryLabel",
-        "charlotte-country-day:catalog.camps[7].categoryLabel",
-        "charlotte-country-day:catalog.camps[8].categoryLabel",
-        "charlotte-country-day:catalog.camps[9].categoryLabel",
-        "charlotte-country-day:catalog.camps[11].categoryLabel",
-        "charlotte-country-day:catalog.camps[12].categoryLabel",
-        "charlotte-country-day:catalog.camps[13].categoryLabel",
-        "charlotte-country-day:catalog.camps[14].categoryLabel"
-      ],
-      "t": "Giornata intera"
-    },
-    {
-      "text": "Grade 1–Grade 9",
-      "of": "d3405a10",
-      "at": [
-        "charlotte-country-day:catalog.camps[3].gradeLabel"
-      ],
-      "t": "Classi 1–9"
-    },
-    {
-      "text": "M–F · M–Th in 4-day wk",
-      "of": "4a0b1b32",
-      "at": [
-        "charlotte-country-day:catalog.camps[3].dayLabel",
-        "charlotte-country-day:catalog.camps[5].dayLabel"
-      ],
-      "t": "L–V · L–G nella sett. di 4 giorni"
-    },
-    {
-      "text": "June 8-12; June 15-18; June 22-26",
-      "of": "4971fb10",
-      "at": [
-        "charlotte-country-day:catalog.camps[3].weeks",
-        "charlotte-country-day:catalog.camps[5].weeks"
-      ],
-      "t": "8-12 giugno; 15-18 giugno; 22-26 giugno"
-    },
-    {
-      "text": "The farm adventure camp in the shortened July 3 week, priced down.",
-      "of": "d7f6e6b3",
-      "at": [
-        "charlotte-country-day:catalog.camps[4].desc"
-      ],
-      "t": "Il campo avventura in fattoria nella settimana accorciata del 3 luglio, a prezzo ridotto."
-    },
-    {
-      "text": "4-day wk",
-      "of": "1c5c2b72",
-      "at": [
-        "charlotte-country-day:catalog.camps[4].dayLabel",
-        "charlotte-country-day:catalog.camps[6].dayLabel",
-        "charlotte-country-day:catalog.camps[67].dayLabel",
-        "charlotte-country-day:catalog.camps[68].dayLabel",
-        "charlotte-country-day:catalog.camps[69].dayLabel",
-        "charlotte-country-day:catalog.camps[70].dayLabel",
-        "charlotte-country-day:catalog.camps[71].dayLabel"
-      ],
-      "t": "sett. di 4 gg"
-    },
-    {
-      "text": "June 29-July 2",
-      "of": "a542fb6d",
-      "at": [
-        "charlotte-country-day:catalog.camps[4].weeks",
-        "charlotte-country-day:catalog.camps[6].weeks",
-        "charlotte-country-day:catalog.camps[67].weeks",
-        "charlotte-country-day:catalog.camps[71].weeks"
-      ],
-      "t": "29 giugno-2 luglio"
-    },
-    {
-      "text": "The school’s traditional full-day camp, offered in three weeks here, one of them the shortened Juneteenth week, plus the shortened July 3 week (listed separately).",
-      "of": "8b6b44d7",
-      "at": [
-        "charlotte-country-day:catalog.camps[5].desc"
-      ],
-      "t": "Il campo tradizionale a giornata intera della scuola, proposto qui in tre settimane, tra cui la settimana accorciata di Juneteenth, più la settimana accorciata del 3 luglio (elencata a parte)."
-    },
-    {
-      "text": "JK–Grade 5",
-      "of": "c61ef46d",
-      "at": [
-        "charlotte-country-day:catalog.camps[5].gradeLabel",
-        "charlotte-country-day:catalog.camps[6].gradeLabel",
-        "charlotte-country-day:catalog.camps[19].gradeLabel"
-      ],
-      "t": "JK–classe 5"
-    },
-    {
-      "text": "The traditional camp in the shortened July 3 week.",
-      "of": "3c30c9a7",
-      "at": [
-        "charlotte-country-day:catalog.camps[6].desc"
-      ],
-      "t": "Il campo tradizionale nella settimana accorciata del 3 luglio."
-    },
-    {
-      "text": "The other full-day traditional option, offered in four weeks.",
-      "of": "1376b0e9",
-      "at": [
-        "charlotte-country-day:catalog.camps[7].desc"
-      ],
-      "t": "L’altra opzione tradizionale a giornata intera, proposta in quattro settimane."
-    },
-    {
-      "text": "JK–Grade 4",
-      "of": "c51ef2da",
-      "at": [
-        "charlotte-country-day:catalog.camps[7].gradeLabel",
-        "charlotte-country-day:catalog.camps[18].gradeLabel",
-        "charlotte-country-day:catalog.camps[31].gradeLabel",
-        "charlotte-country-day:catalog.camps[54].gradeLabel",
-        "charlotte-country-day:catalog.camps[56].gradeLabel",
-        "charlotte-country-day:catalog.camps[57].gradeLabel",
-        "charlotte-country-day:catalog.camps[59].gradeLabel",
-        "charlotte-country-day:catalog.camps[60].gradeLabel",
-        "charlotte-country-day:catalog.camps[68].gradeLabel"
-      ],
-      "t": "JK–classe 4"
-    },
-    {
-      "text": "June 1-5; July 6-10; July 13-17; July 20-24",
-      "of": "4d50b96f",
-      "at": [
-        "charlotte-country-day:catalog.camps[7].weeks",
-        "charlotte-country-day:catalog.camps[18].weeks",
-        "charlotte-country-day:catalog.camps[56].weeks"
-      ],
-      "t": "1-5 giugno; 6-10 luglio; 13-17 luglio; 20-24 luglio"
-    },
-    {
-      "text": "The middle-school full-day camp.",
-      "of": "3cd4839b",
-      "at": [
-        "charlotte-country-day:catalog.camps[8].desc"
-      ],
-      "t": "Il campo a giornata intera per la scuola media."
-    },
-    {
-      "text": "Grade 5–Grade 8",
-      "of": "a0e97abf",
-      "at": [
-        "charlotte-country-day:catalog.camps[8].gradeLabel",
-        "charlotte-country-day:catalog.camps[27].gradeLabel",
-        "charlotte-country-day:catalog.camps[28].gradeLabel",
-        "charlotte-country-day:catalog.camps[30].gradeLabel",
-        "charlotte-country-day:catalog.camps[35].gradeLabel",
-        "charlotte-country-day:catalog.camps[49].gradeLabel"
-      ],
-      "t": "Classi 5–8"
-    },
-    {
-      "text": "June 8-12",
-      "of": "66d6879b",
-      "at": [
-        "charlotte-country-day:catalog.camps[8].weeks",
-        "charlotte-country-day:catalog.camps[15].weeks",
-        "charlotte-country-day:catalog.camps[21].weeks",
-        "charlotte-country-day:catalog.camps[26].weeks",
-        "charlotte-country-day:catalog.camps[28].weeks",
-        "charlotte-country-day:catalog.camps[29].weeks",
-        "charlotte-country-day:catalog.camps[30].weeks",
-        "charlotte-country-day:catalog.camps[31].weeks",
-        "charlotte-country-day:catalog.camps[32].weeks",
-        "charlotte-country-day:catalog.camps[40].weeks",
-        "charlotte-country-day:catalog.camps[47].weeks",
-        "charlotte-country-day:catalog.camps[48].weeks",
-        "charlotte-country-day:catalog.camps[53].weeks",
-        "charlotte-country-day:catalog.camps[60].weeks",
-        "charlotte-country-day:catalog.camps[61].weeks",
-        "charlotte-country-day:catalog.camps[62].weeks"
-      ],
-      "t": "8-12 giugno"
-    },
-    {
-      "text": "A full-day athletics camp.",
-      "of": "f34c82f6",
-      "at": [
-        "charlotte-country-day:catalog.camps[9].desc"
-      ],
-      "t": "Un campo di atletica a giornata intera."
-    },
-    {
-      "text": "K–Grade 6",
-      "of": "ddc178bc",
-      "at": [
-        "charlotte-country-day:catalog.camps[9].gradeLabel",
-        "charlotte-country-day:catalog.camps[34].gradeLabel"
-      ],
-      "t": "K–Grade 6"
-    },
-    {
-      "text": "June 1-5",
-      "of": "e79d7870",
-      "at": [
-        "charlotte-country-day:catalog.camps[9].weeks"
-      ],
-      "t": "1-5 giugno"
-    },
-    {
-      "text": "Full-day robotics and coding.",
-      "of": "b95b9589",
-      "at": [
-        "charlotte-country-day:catalog.camps[10].desc"
-      ],
-      "t": "Robotica e programmazione a giornata intera."
-    },
-    {
-      "text": "Full Day (STEM)",
-      "of": "7c7c960e",
-      "at": [
-        "charlotte-country-day:catalog.camps[10].categoryLabel"
-      ],
-      "t": "Giornata intera (STEM)"
-    },
-    {
-      "text": "July 6-10",
-      "of": "b0758c4d",
-      "at": [
-        "charlotte-country-day:catalog.camps[10].weeks",
-        "charlotte-country-day:catalog.camps[42].weeks",
-        "charlotte-country-day:catalog.camps[55].weeks",
-        "charlotte-country-day:catalog.camps[65].weeks",
-        "trinity-episcopal:catalog.camps[38].weeks",
-        "trinity-episcopal:catalog.camps[39].weeks",
-        "trinity-episcopal:catalog.camps[40].weeks",
-        "trinity-episcopal:catalog.camps[41].weeks",
-        "trinity-episcopal:catalog.camps[42].weeks",
-        "trinity-episcopal:catalog.camps[43].weeks",
-        "trinity-episcopal:catalog.camps[44].weeks",
-        "trinity-episcopal:catalog.camps[45].weeks",
-        "trinity-episcopal:catalog.camps[46].weeks",
-        "trinity-episcopal:catalog.camps[47].weeks",
-        "trinity-episcopal:catalog.camps[48].weeks",
-        "trinity-episcopal:catalog.camps[49].weeks",
-        "trinity-episcopal:catalog.camps[50].weeks",
-        "trinity-episcopal:catalog.camps[51].weeks",
-        "trinity-episcopal:catalog.camps[52].weeks",
-        "trinity-episcopal:catalog.camps[53].weeks"
-      ],
-      "t": "6-10 luglio"
-    },
-    {
-      "text": "Full-day musical theatre, offered in two weeks.",
-      "of": "16083e1f",
-      "at": [
-        "charlotte-country-day:catalog.camps[11].desc"
-      ],
-      "t": "Teatro musicale a giornata intera, proposto in due settimane."
-    },
-    {
-      "text": "Grade 1–Grade 5",
-      "of": "df406cf4",
-      "at": [
-        "charlotte-country-day:catalog.camps[11].gradeLabel",
-        "charlotte-country-day:catalog.camps[14].gradeLabel",
-        "charlotte-country-day:catalog.camps[40].gradeLabel",
-        "charlotte-country-day:catalog.camps[41].gradeLabel",
-        "charlotte-country-day:catalog.camps[42].gradeLabel",
-        "charlotte-country-day:catalog.camps[61].gradeLabel",
-        "charlotte-country-day:catalog.camps[64].gradeLabel",
-        "charlotte-country-day:catalog.camps[65].gradeLabel",
-        "charlotte-country-day:catalog.camps[66].gradeLabel",
-        "charlotte-country-day:catalog.camps[67].gradeLabel",
-        "charlotte-country-day:catalog.camps[69].gradeLabel",
-        "charlotte-country-day:catalog.camps[71].gradeLabel"
-      ],
-      "t": "Classi 1–5"
-    },
-    {
-      "text": "July 6-10; July 13-17",
-      "of": "f4a6d26b",
-      "at": [
-        "charlotte-country-day:catalog.camps[11].weeks"
-      ],
-      "t": "6-10 luglio; 13-17 luglio"
-    },
-    {
-      "text": "Full-day theatre with a named faculty member.",
-      "of": "e4a813fe",
-      "at": [
-        "charlotte-country-day:catalog.camps[12].desc"
-      ],
-      "t": "Teatro a giornata intera con un docente indicato per nome."
-    },
-    {
-      "text": "Grade 2–Grade 5",
-      "of": "43301f55",
-      "at": [
-        "charlotte-country-day:catalog.camps[12].gradeLabel",
-        "charlotte-country-day:catalog.camps[43].gradeLabel"
-      ],
-      "t": "Classi 2–5"
-    },
-    {
-      "text": "June 22-26",
-      "of": "2d1d6b8e",
-      "at": [
-        "charlotte-country-day:catalog.camps[12].weeks",
-        "charlotte-country-day:catalog.camps[13].weeks",
-        "charlotte-country-day:catalog.camps[24].weeks",
-        "charlotte-country-day:catalog.camps[34].weeks",
-        "charlotte-country-day:catalog.camps[35].weeks",
-        "charlotte-country-day:catalog.camps[50].weeks",
-        "charlotte-country-day:catalog.camps[52].weeks",
-        "trinity-episcopal:catalog.camps[13].weeks",
-        "trinity-episcopal:catalog.camps[14].weeks",
-        "trinity-episcopal:catalog.camps[15].weeks",
-        "trinity-episcopal:catalog.camps[16].weeks",
-        "trinity-episcopal:catalog.camps[17].weeks",
-        "trinity-episcopal:catalog.camps[18].weeks",
-        "trinity-episcopal:catalog.camps[19].weeks",
-        "trinity-episcopal:catalog.camps[20].weeks",
-        "trinity-episcopal:catalog.camps[21].weeks",
-        "trinity-episcopal:catalog.camps[22].weeks",
-        "trinity-episcopal:catalog.camps[23].weeks",
-        "trinity-episcopal:catalog.camps[24].weeks",
-        "trinity-episcopal:catalog.camps[25].weeks"
-      ],
-      "t": "22-26 giugno"
-    },
-    {
-      "text": "Full-day mountain biking.",
-      "of": "0a322a4e",
-      "at": [
-        "charlotte-country-day:catalog.camps[13].desc"
-      ],
-      "t": "Mountain bike a giornata intera."
-    },
-    {
-      "text": "Grade 2–Grade 4",
-      "of": "42301dc2",
-      "at": [
-        "charlotte-country-day:catalog.camps[13].gradeLabel",
-        "charlotte-country-day:catalog.camps[47].gradeLabel"
-      ],
-      "t": "Classi 2–4"
-    },
-    {
-      "text": "The closing week’s full-day theatre camp.",
-      "of": "bd173ceb",
-      "at": [
-        "charlotte-country-day:catalog.camps[14].desc"
-      ],
-      "t": "Il campo di teatro a giornata intera della settimana conclusiva."
-    },
-    {
-      "text": "July 20-24",
-      "of": "f1330710",
-      "at": [
-        "charlotte-country-day:catalog.camps[14].weeks",
-        "charlotte-country-day:catalog.camps[41].weeks",
-        "trinity-episcopal:catalog.camps[68].weeks",
-        "trinity-episcopal:catalog.camps[69].weeks",
-        "trinity-episcopal:catalog.camps[70].weeks",
-        "trinity-episcopal:catalog.camps[71].weeks",
-        "trinity-episcopal:catalog.camps[72].weeks",
-        "trinity-episcopal:catalog.camps[73].weeks",
-        "trinity-episcopal:catalog.camps[74].weeks",
-        "trinity-episcopal:catalog.camps[75].weeks",
-        "trinity-episcopal:catalog.camps[76].weeks",
-        "trinity-episcopal:catalog.camps[77].weeks",
-        "trinity-episcopal:catalog.camps[78].weeks",
-        "trinity-episcopal:catalog.camps[79].weeks",
-        "trinity-episcopal:catalog.camps[80].weeks",
-        "trinity-episcopal:catalog.camps[81].weeks",
-        "trinity-episcopal:catalog.camps[82].weeks"
-      ],
-      "t": "20-24 luglio"
-    },
-    {
-      "text": "Rising seniors only — the school’s one premium academic tier, offered both morning and afternoon in the same week.",
-      "of": "8b54389a",
-      "at": [
-        "charlotte-country-day:catalog.camps[15].desc"
-      ],
-      "t": "Solo per gli studenti in ingresso all’ultimo anno — l’unica fascia accademica premium della scuola, proposta sia al mattino sia al pomeriggio nella stessa settimana."
-    },
-    {
-      "text": "Morning/Afternoon (academic, premium)",
-      "of": "986ac01f",
-      "at": [
-        "charlotte-country-day:catalog.camps[15].categoryLabel"
-      ],
-      "t": "Mattina/Pomeriggio (accademico, premium)"
-    },
-    {
-      "text": "Grade 12–Grade 12",
-      "of": "a2aaff46",
-      "at": [
-        "charlotte-country-day:catalog.camps[15].gradeLabel"
-      ],
-      "t": "Classi 12–12"
-    },
-    {
-      "text": "9 am–12 pm & 1–4 pm",
-      "of": "51675814",
-      "at": [
-        "charlotte-country-day:catalog.camps[15].hours"
-      ],
-      "t": "9 am–12 pm & 1–4 pm"
-    },
-    {
-      "text": "At the Klein Aquatic Center. Requires 25 yards of continuous freestyle and backstroke; instructor ratio \"at least 5:1\".",
-      "of": "8c54f9ab",
-      "at": [
-        "charlotte-country-day:catalog.camps[16].desc"
-      ],
-      "t": "Al Klein Aquatic Center. Richiede 25 yard continue a stile libero e dorso; rapporto istruttori “almeno 5:1”."
-    },
-    {
-      "text": "Ages 7–12",
-      "of": "4a24645e",
-      "at": [
-        "charlotte-country-day:catalog.camps[16].gradeLabel",
-        "charlotte-country-day:catalog.camps[17].gradeLabel"
-      ],
-      "t": "Età 7–12"
-    },
-    {
-      "text": "Monday–Friday",
-      "of": "d160867d",
-      "at": [
-        "charlotte-country-day:catalog.camps[16].dayLabel",
-        "charlotte-country-day:catalog.camps[17].dayLabel"
-      ],
-      "t": "Lunedì–Venerdì"
-    },
-    {
-      "text": "drop-off 8:45 am, pick-up 5:00 pm",
-      "of": "39a71b3c",
-      "at": [
-        "charlotte-country-day:catalog.camps[16].hours"
-      ],
-      "t": "accoglienza 8:45 am, ritiro 5:00 pm"
-    },
-    {
-      "text": "June 22–26; July 13–17",
-      "of": "51885bdc",
-      "at": [
-        "charlotte-country-day:catalog.camps[16].weeks",
-        "charlotte-country-day:catalog.camps[17].weeks"
-      ],
-      "t": "22–26 giugno; 13–17 luglio"
-    },
-    {
-      "text": "The half-day aquatics option, on its own separate cancellation policy.",
-      "of": "a23f5e13",
-      "at": [
-        "charlotte-country-day:catalog.camps[17].desc"
-      ],
-      "t": "L’opzione acquatica a mezza giornata, con una politica di disdetta propria e separata."
-    },
-    {
-      "text": "drop-off 8:45 am, pick-up 12:45 pm",
-      "of": "031b18b5",
-      "at": [
-        "charlotte-country-day:catalog.camps[17].hours"
-      ],
-      "t": "accoglienza 8:45 am, ritiro 12:45 pm"
-    },
-    {
-      "text": "The morning half of the traditional camp, offered in four weeks.",
-      "of": "081215f2",
-      "at": [
-        "charlotte-country-day:catalog.camps[18].desc"
-      ],
-      "t": "La metà mattutina del campo tradizionale, proposta in quattro settimane."
-    },
-    {
-      "text": "9 am–12 pm",
-      "of": "53a9f507",
-      "at": [
+        "charlotte-country-day:catalog.camps[14].hours",
         "charlotte-country-day:catalog.camps[18].hours",
         "charlotte-country-day:catalog.camps[19].hours",
         "charlotte-country-day:catalog.camps[20].hours",
         "charlotte-country-day:catalog.camps[21].hours",
-        "charlotte-country-day:catalog.camps[22].hours",
-        "charlotte-country-day:catalog.camps[23].hours",
-        "charlotte-country-day:catalog.camps[24].hours",
-        "charlotte-country-day:catalog.camps[25].hours",
-        "charlotte-country-day:catalog.camps[26].hours",
-        "charlotte-country-day:catalog.camps[27].hours",
-        "charlotte-country-day:catalog.camps[28].hours",
-        "charlotte-country-day:catalog.camps[29].hours",
         "charlotte-country-day:catalog.camps[30].hours",
         "charlotte-country-day:catalog.camps[31].hours",
         "charlotte-country-day:catalog.camps[32].hours",
@@ -9995,1091 +9539,1660 @@
         "charlotte-country-day:catalog.camps[35].hours",
         "charlotte-country-day:catalog.camps[36].hours",
         "charlotte-country-day:catalog.camps[37].hours",
-        "charlotte-country-day:catalog.camps[38].hours",
         "charlotte-country-day:catalog.camps[39].hours",
         "charlotte-country-day:catalog.camps[40].hours",
         "charlotte-country-day:catalog.camps[41].hours",
-        "charlotte-country-day:catalog.camps[42].hours",
-        "charlotte-country-day:catalog.camps[43].hours",
-        "charlotte-country-day:catalog.camps[44].hours",
         "charlotte-country-day:catalog.camps[45].hours",
         "charlotte-country-day:catalog.camps[46].hours",
         "charlotte-country-day:catalog.camps[47].hours",
         "charlotte-country-day:catalog.camps[48].hours",
         "charlotte-country-day:catalog.camps[49].hours",
-        "charlotte-country-day:catalog.camps[50].hours",
-        "charlotte-country-day:catalog.camps[51].hours",
-        "charlotte-country-day:catalog.camps[52].hours",
-        "charlotte-country-day:catalog.camps[53].hours",
-        "charlotte-country-day:catalog.camps[54].hours",
         "charlotte-country-day:catalog.camps[55].hours",
-        "charlotte-country-day:catalog.camps[70].hours",
-        "charlotte-country-day:catalog.camps[71].hours"
-      ],
-      "t": "9 am–12 pm"
-    },
-    {
-      "text": "Morning tennis, offered in the first two weeks.",
-      "of": "7c7c81cc",
-      "at": [
-        "charlotte-country-day:catalog.camps[19].desc"
-      ],
-      "t": "Tennis al mattino, proposto nelle prime due settimane."
-    },
-    {
-      "text": "June 1-5; June 8-12",
-      "of": "dd6e2101",
-      "at": [
-        "charlotte-country-day:catalog.camps[19].weeks"
-      ],
-      "t": "1-5 giugno; 8-12 giugno"
-    },
-    {
-      "text": "Morning basketball with the school’s coaching staff.",
-      "of": "375d56e1",
-      "at": [
-        "charlotte-country-day:catalog.camps[20].desc"
-      ],
-      "t": "Basket al mattino con lo staff tecnico della scuola."
-    },
-    {
-      "text": "K–Grade 7",
-      "of": "dec17a4f",
-      "at": [
-        "charlotte-country-day:catalog.camps[20].gradeLabel"
-      ],
-      "t": "K–Grade 7"
-    },
-    {
-      "text": "June 1-5; July 6-10",
-      "of": "950c50cf",
-      "at": [
-        "charlotte-country-day:catalog.camps[20].weeks"
-      ],
-      "t": "1-5 giugno; 6-10 luglio"
-    },
-    {
-      "text": "Soccer with dedicated goalkeeper coaching.",
-      "of": "bc8660cc",
-      "at": [
-        "charlotte-country-day:catalog.camps[21].desc"
-      ],
-      "t": "Calcio con allenamento dedicato per i portieri."
-    },
-    {
-      "text": "K–Grade 8",
-      "of": "e3c1822e",
-      "at": [
-        "charlotte-country-day:catalog.camps[21].gradeLabel",
-        "charlotte-country-day:catalog.camps[22].gradeLabel",
-        "charlotte-country-day:catalog.camps[32].gradeLabel"
-      ],
-      "t": "K–Grade 8"
-    },
-    {
-      "text": "The general soccer camp, offered in three weeks. $230 in the four-day weeks, $280 otherwise.",
-      "of": "e96afce8",
-      "at": [
-        "charlotte-country-day:catalog.camps[22].desc"
-      ],
-      "t": "Il campo di calcio generale, proposto in tre settimane. $230 nelle settimane di quattro giorni, $280 nelle altre."
-    },
-    {
-      "text": "M–F · M–Th in 4-day wks",
-      "of": "d07be753",
-      "at": [
-        "charlotte-country-day:catalog.camps[22].dayLabel",
-        "charlotte-country-day:catalog.camps[33].dayLabel",
-        "charlotte-country-day:catalog.camps[39].dayLabel",
-        "charlotte-country-day:catalog.camps[49].dayLabel",
-        "charlotte-country-day:catalog.camps[54].dayLabel",
-        "charlotte-country-day:catalog.camps[57].dayLabel",
-        "charlotte-country-day:catalog.camps[59].dayLabel"
-      ],
-      "t": "L–V · L–G nelle sett. di 4 giorni"
-    },
-    {
-      "text": "June 15-18; July 13-17; July 20-24",
-      "of": "ecebc3d9",
-      "at": [
-        "charlotte-country-day:catalog.camps[22].weeks"
-      ],
-      "t": "15-18 giugno; 13-17 luglio; 20-24 luglio"
-    },
-    {
-      "text": "A partner-run soccer camp spanning age 4 to grade 8.",
-      "of": "a04c5907",
-      "at": [
-        "charlotte-country-day:catalog.camps[23].desc"
-      ],
-      "t": "Un campo di calcio gestito da un partner, dall’età di 4 anni alla classe 8."
-    },
-    {
-      "text": "Age 4–Grade 8",
-      "of": "b003ec20",
-      "at": [
-        "charlotte-country-day:catalog.camps[23].gradeLabel",
-        "charlotte-country-day:catalog.camps[58].gradeLabel"
-      ],
-      "t": "Età 4–Grade 8"
-    },
-    {
-      "text": "June 22-26; July 6-10",
-      "of": "ebb82755",
-      "at": [
-        "charlotte-country-day:catalog.camps[23].weeks",
-        "charlotte-country-day:catalog.camps[63].weeks"
-      ],
-      "t": "22-26 giugno; 6-10 luglio"
-    },
-    {
-      "text": "Wrestling across a wide grade span.",
-      "of": "74cb11c8",
-      "at": [
-        "charlotte-country-day:catalog.camps[24].desc"
-      ],
-      "t": "Lotta su un’ampia fascia di classi."
-    },
-    {
-      "text": "Grade 1–Grade 8",
-      "of": "d4405ba3",
-      "at": [
-        "charlotte-country-day:catalog.camps[24].gradeLabel"
-      ],
-      "t": "Classi 1–8"
-    },
-    {
-      "text": "Field hockey, K through grade 9.",
-      "of": "92927172",
-      "at": [
-        "charlotte-country-day:catalog.camps[25].desc"
-      ],
-      "t": "Hockey su prato, da K alla classe 9."
-    },
-    {
-      "text": "K–Grade 9",
-      "of": "e4c183c1",
-      "at": [
-        "charlotte-country-day:catalog.camps[25].gradeLabel"
-      ],
-      "t": "K–Grade 9"
-    },
-    {
-      "text": "July 13-17",
-      "of": "c594af34",
-      "at": [
-        "charlotte-country-day:catalog.camps[25].weeks",
-        "charlotte-country-day:catalog.camps[43].weeks",
-        "charlotte-country-day:catalog.camps[44].weeks",
-        "charlotte-country-day:catalog.camps[64].weeks",
-        "charlotte-country-day:catalog.camps[66].weeks",
-        "trinity-episcopal:catalog.camps[54].weeks",
-        "trinity-episcopal:catalog.camps[55].weeks",
-        "trinity-episcopal:catalog.camps[56].weeks",
-        "trinity-episcopal:catalog.camps[57].weeks",
-        "trinity-episcopal:catalog.camps[58].weeks",
-        "trinity-episcopal:catalog.camps[59].weeks",
-        "trinity-episcopal:catalog.camps[60].weeks",
-        "trinity-episcopal:catalog.camps[61].weeks",
-        "trinity-episcopal:catalog.camps[62].weeks",
-        "trinity-episcopal:catalog.camps[63].weeks",
-        "trinity-episcopal:catalog.camps[64].weeks",
-        "trinity-episcopal:catalog.camps[65].weeks",
-        "trinity-episcopal:catalog.camps[66].weeks",
-        "trinity-episcopal:catalog.camps[67].weeks"
-      ],
-      "t": "13-17 luglio"
-    },
-    {
-      "text": "Girls lacrosse for the middle grades.",
-      "of": "79c306bb",
-      "at": [
-        "charlotte-country-day:catalog.camps[26].desc"
-      ],
-      "t": "Lacrosse femminile per le classi intermedie."
-    },
-    {
-      "text": "Grade 2–Grade 6",
-      "of": "40301a9c",
-      "at": [
-        "charlotte-country-day:catalog.camps[26].gradeLabel"
-      ],
-      "t": "Classi 2–6"
-    },
-    {
-      "text": "Girls basketball, run for two different grade bands in different weeks.",
-      "of": "04d20c98",
-      "at": [
-        "charlotte-country-day:catalog.camps[27].desc"
-      ],
-      "t": "Basket femminile, proposto per due diverse fasce di classi in settimane diverse."
-    },
-    {
-      "text": "June 8-12; July 13-17",
-      "of": "ff139ae1",
-      "at": [
-        "charlotte-country-day:catalog.camps[27].weeks"
-      ],
-      "t": "8-12 giugno; 13-17 luglio"
-    },
-    {
-      "text": "Middle-school volleyball.",
-      "of": "f032ff39",
-      "at": [
-        "charlotte-country-day:catalog.camps[28].desc"
-      ],
-      "t": "Pallavolo per la scuola media."
-    },
-    {
-      "text": "Middle-school cheerleading.",
-      "of": "ec695ece",
-      "at": [
-        "charlotte-country-day:catalog.camps[29].desc"
-      ],
-      "t": "Cheerleading per la scuola media."
-    },
-    {
-      "text": "Grade 4–Grade 8",
-      "of": "ec0b7668",
-      "at": [
-        "charlotte-country-day:catalog.camps[29].gradeLabel"
-      ],
-      "t": "Classi 4–8"
-    },
-    {
-      "text": "Position-specific baseball instruction.",
-      "of": "76f11113",
-      "at": [
-        "charlotte-country-day:catalog.camps[30].desc"
-      ],
-      "t": "Istruzione al baseball specifica per ruolo."
-    },
-    {
-      "text": "Baseball for the youngest campers.",
-      "of": "c66946da",
-      "at": [
-        "charlotte-country-day:catalog.camps[31].desc"
-      ],
-      "t": "Baseball per i partecipanti più piccoli."
-    },
-    {
-      "text": "Distance running, K through grade 8.",
-      "of": "1b60f7ea",
-      "at": [
-        "charlotte-country-day:catalog.camps[32].desc"
-      ],
-      "t": "Corsa di fondo, da K alla classe 8."
-    },
-    {
-      "text": "Pickleball with named instructors. $230 in the four-day weeks, $280 otherwise.",
-      "of": "8568eba4",
-      "at": [
-        "charlotte-country-day:catalog.camps[33].desc"
-      ],
-      "t": "Pickleball con istruttori indicati per nome. $230 nelle settimane di quattro giorni, $280 nelle altre."
-    },
-    {
-      "text": "Grade 2–Grade 7",
-      "of": "41301c2f",
-      "at": [
-        "charlotte-country-day:catalog.camps[33].gradeLabel"
-      ],
-      "t": "Classi 2–7"
-    },
-    {
-      "text": "June 22-26; June 29-July 2",
-      "of": "b7da47f5",
-      "at": [
-        "charlotte-country-day:catalog.camps[33].weeks",
-        "charlotte-country-day:catalog.camps[54].weeks"
-      ],
-      "t": "22-26 giugno; 29 giugno-2 luglio"
-    },
-    {
-      "text": "Partner-run karate.",
-      "of": "9554c0e5",
-      "at": [
-        "charlotte-country-day:catalog.camps[34].desc"
-      ],
-      "t": "Karate gestito da un partner."
-    },
-    {
-      "text": "The middle-school robotics and coding half-day.",
-      "of": "cb2d99ca",
-      "at": [
-        "charlotte-country-day:catalog.camps[35].desc"
-      ],
-      "t": "La mezza giornata di robotica e programmazione per la scuola media."
-    },
-    {
-      "text": "Morning (STEM)",
-      "of": "b93b412d",
-      "at": [
-        "charlotte-country-day:catalog.camps[35].categoryLabel",
-        "charlotte-country-day:catalog.camps[71].categoryLabel"
-      ],
-      "t": "Mattina (STEM)"
-    },
-    {
-      "text": "Science paired with picture books, for the youngest band.",
-      "of": "2ee402c5",
-      "at": [
-        "charlotte-country-day:catalog.camps[36].desc"
-      ],
-      "t": "Scienze abbinate ai libri illustrati, per la fascia più piccola."
-    },
-    {
-      "text": "JK–Grade 2",
-      "of": "bf1ee968",
-      "at": [
-        "charlotte-country-day:catalog.camps[36].gradeLabel",
-        "charlotte-country-day:catalog.camps[63].gradeLabel"
-      ],
-      "t": "JK–classe 2"
-    },
-    {
-      "text": "June 8-12; June 22-26",
-      "of": "e5591b67",
-      "at": [
-        "charlotte-country-day:catalog.camps[36].weeks",
-        "charlotte-country-day:catalog.camps[46].weeks"
-      ],
-      "t": "8-12 giugno; 22-26 giugno"
-    },
-    {
-      "text": "Early math enrichment.",
-      "of": "274bfeff",
-      "at": [
-        "charlotte-country-day:catalog.camps[37].desc"
-      ],
-      "t": "Arricchimento matematico per i più piccoli."
-    },
-    {
-      "text": "JK–Grade 1",
-      "of": "c21eee21",
-      "at": [
-        "charlotte-country-day:catalog.camps[37].gradeLabel"
-      ],
-      "t": "JK–classe 1"
-    },
-    {
-      "text": "June 8-12; July 20-24",
-      "of": "56de35e5",
-      "at": [
-        "charlotte-country-day:catalog.camps[37].weeks"
-      ],
-      "t": "8-12 giugno; 20-24 luglio"
-    },
-    {
-      "text": "Early literacy, offered in four separate weeks.",
-      "of": "a392397b",
-      "at": [
-        "charlotte-country-day:catalog.camps[38].desc"
-      ],
-      "t": "Prima alfabetizzazione, proposta in quattro settimane distinte."
-    },
-    {
-      "text": "K–Grade 1",
-      "of": "dcc17729",
-      "at": [
-        "charlotte-country-day:catalog.camps[38].gradeLabel"
-      ],
-      "t": "K–Grade 1"
-    },
-    {
-      "text": "June 8-12; June 22-26; July 6-10; July 20-24",
-      "of": "5511bd4c",
-      "at": [
-        "charlotte-country-day:catalog.camps[38].weeks"
-      ],
-      "t": "8-12 giugno; 22-26 giugno; 6-10 luglio; 20-24 luglio"
-    },
-    {
-      "text": "The widest grade span in the catalog — grade 1 through 12. $230 in the four-day weeks, $280 otherwise.",
-      "of": "883f4c19",
-      "at": [
-        "charlotte-country-day:catalog.camps[39].desc"
-      ],
-      "t": "La fascia di classi più ampia del catalogo — dalla classe 1 alla 12. $230 nelle settimane di quattro giorni, $280 nelle altre."
-    },
-    {
-      "text": "Grade 1–Grade 12",
-      "of": "c061846e",
-      "at": [
-        "charlotte-country-day:catalog.camps[39].gradeLabel"
-      ],
-      "t": "Classi 1–12"
-    },
-    {
-      "text": "June 8-12; June 15-18",
-      "of": "0125086c",
-      "at": [
-        "charlotte-country-day:catalog.camps[39].weeks",
-        "charlotte-country-day:catalog.camps[49].weeks"
-      ],
-      "t": "8-12 giugno; 15-18 giugno"
-    },
-    {
-      "text": "General science and invention.",
-      "of": "b55ba334",
-      "at": [
-        "charlotte-country-day:catalog.camps[40].desc"
-      ],
-      "t": "Scienze generali e invenzione."
-    },
-    {
-      "text": "Hands-on messy science.",
-      "of": "b3299ade",
-      "at": [
-        "charlotte-country-day:catalog.camps[41].desc"
-      ],
-      "t": "Scienze pratiche e sperimentali."
-    },
-    {
-      "text": "Forensics and codebreaking.",
-      "of": "b5fac0b6",
-      "at": [
-        "charlotte-country-day:catalog.camps[42].desc"
-      ],
-      "t": "Scienze forensi e decifrazione di codici."
-    },
-    {
-      "text": "Building and making.",
-      "of": "7109ef41",
-      "at": [
-        "charlotte-country-day:catalog.camps[43].desc"
-      ],
-      "t": "Costruire e creare."
-    },
-    {
-      "text": "Science for the youngest campers.",
-      "of": "4ee8531a",
-      "at": [
-        "charlotte-country-day:catalog.camps[44].desc"
-      ],
-      "t": "Scienze per i partecipanti più piccoli."
-    },
-    {
-      "text": "Age 4–Grade 1",
-      "of": "b903fa4b",
-      "at": [
-        "charlotte-country-day:catalog.camps[44].gradeLabel",
-        "charlotte-country-day:catalog.camps[50].gradeLabel",
-        "charlotte-country-day:catalog.camps[51].gradeLabel"
-      ],
-      "t": "Età 4–Grade 1"
-    },
-    {
-      "text": "Maker camp with a named faculty member, run for two grade bands in different weeks.",
-      "of": "74a698f0",
-      "at": [
-        "charlotte-country-day:catalog.camps[45].desc"
-      ],
-      "t": "Campo maker con un docente indicato per nome, proposto per due fasce di classi in settimane diverse."
-    },
-    {
-      "text": "Grade 1–Grade 2",
-      "of": "de406b61",
-      "at": [
-        "charlotte-country-day:catalog.camps[45].gradeLabel"
-      ],
-      "t": "Classi 1–2"
-    },
-    {
-      "text": "Culinary camp with an international theme.",
-      "of": "50b7d111",
-      "at": [
-        "charlotte-country-day:catalog.camps[46].desc"
-      ],
-      "t": "Campo culinario a tema internazionale."
-    },
-    {
-      "text": "Grade 1–Grade 3",
-      "of": "dd4069ce",
-      "at": [
-        "charlotte-country-day:catalog.camps[46].gradeLabel"
-      ],
-      "t": "Classi 1–3"
-    },
-    {
-      "text": "Creative writing and storytelling.",
-      "of": "77678179",
-      "at": [
-        "charlotte-country-day:catalog.camps[47].desc"
-      ],
-      "t": "Scrittura creativa e narrazione."
-    },
-    {
-      "text": "Theatre for the very youngest.",
-      "of": "52b727fe",
-      "at": [
-        "charlotte-country-day:catalog.camps[48].desc"
-      ],
-      "t": "Teatro per i più piccoli in assoluto."
-    },
-    {
-      "text": "Age 4–K",
-      "of": "c7728de6",
-      "at": [
-        "charlotte-country-day:catalog.camps[48].gradeLabel"
-      ],
-      "t": "Età 4–K"
-    },
-    {
-      "text": "Vocal camp, run for two grade bands in different weeks. $230 in the four-day weeks, $280 otherwise.",
-      "of": "73e9ae92",
-      "at": [
-        "charlotte-country-day:catalog.camps[49].desc"
-      ],
-      "t": "Campo di canto, proposto per due fasce di classi in settimane diverse. $230 nelle settimane di quattro giorni, $280 nelle altre."
-    },
-    {
-      "text": "Run in partnership with Charlotte Ballet Academy.",
-      "of": "a0481fe7",
-      "at": [
-        "charlotte-country-day:catalog.camps[50].desc"
-      ],
-      "t": "Realizzato in collaborazione con la Charlotte Ballet Academy."
-    },
-    {
-      "text": "Movement and music, offered morning and afternoon.",
-      "of": "f493c542",
-      "at": [
-        "charlotte-country-day:catalog.camps[51].desc"
-      ],
-      "t": "Movimento e musica, proposto mattina e pomeriggio."
-    },
-    {
-      "text": "June 22-26; July 20-24",
-      "of": "50a0ba68",
-      "at": [
-        "charlotte-country-day:catalog.camps[51].weeks"
-      ],
-      "t": "22-26 giugno; 20-24 luglio"
-    },
-    {
-      "text": "Craft and design.",
-      "of": "64d29b44",
-      "at": [
-        "charlotte-country-day:catalog.camps[52].desc"
-      ],
-      "t": "Artigianato e design."
-    },
-    {
-      "text": "Beading and jewelry for the younger band.",
-      "of": "3841c5f0",
-      "at": [
-        "charlotte-country-day:catalog.camps[53].desc"
-      ],
-      "t": "Perline e gioielli per la fascia più giovane."
-    },
-    {
-      "text": "K–Grade 2",
-      "of": "d9c17270",
-      "at": [
-        "charlotte-country-day:catalog.camps[53].gradeLabel"
-      ],
-      "t": "K–Grade 2"
-    },
-    {
-      "text": "A multi-sport sampler. $230 in the four-day weeks, $280 otherwise.",
-      "of": "241e46cf",
-      "at": [
-        "charlotte-country-day:catalog.camps[54].desc"
-      ],
-      "t": "Un assaggio di più sport. $230 nelle settimane di quattro giorni, $280 nelle altre."
-    },
-    {
-      "text": "Themed camp for the younger band.",
-      "of": "8ff8de4f",
-      "at": [
-        "charlotte-country-day:catalog.camps[55].desc"
-      ],
-      "t": "Campo a tema per la fascia più giovane."
-    },
-    {
-      "text": "K–Grade 3",
-      "of": "dac17403",
-      "at": [
-        "charlotte-country-day:catalog.camps[55].gradeLabel",
-        "charlotte-country-day:catalog.camps[70].gradeLabel"
-      ],
-      "t": "K–Grade 3"
-    },
-    {
-      "text": "The afternoon half of the traditional camp.",
-      "of": "8c4906b1",
-      "at": [
-        "charlotte-country-day:catalog.camps[56].desc"
-      ],
-      "t": "La metà pomeridiana del campo tradizionale."
-    },
-    {
-      "text": "1–4 pm",
-      "of": "3dd9ed1a",
-      "at": [
         "charlotte-country-day:catalog.camps[56].hours",
         "charlotte-country-day:catalog.camps[57].hours",
         "charlotte-country-day:catalog.camps[58].hours",
-        "charlotte-country-day:catalog.camps[59].hours",
-        "charlotte-country-day:catalog.camps[60].hours",
-        "charlotte-country-day:catalog.camps[61].hours",
         "charlotte-country-day:catalog.camps[62].hours",
         "charlotte-country-day:catalog.camps[63].hours",
         "charlotte-country-day:catalog.camps[64].hours",
         "charlotte-country-day:catalog.camps[65].hours",
         "charlotte-country-day:catalog.camps[66].hours",
         "charlotte-country-day:catalog.camps[67].hours",
+        "charlotte-country-day:catalog.camps[71].hours",
+        "charlotte-country-day:catalog.camps[72].hours",
+        "charlotte-country-day:catalog.camps[73].hours",
+        "charlotte-country-day:catalog.camps[74].hours",
+        "charlotte-country-day:catalog.camps[75].hours",
+        "charlotte-country-day:catalog.camps[76].hours",
+        "charlotte-country-day:catalog.camps[77].hours",
+        "charlotte-country-day:catalog.camps[78].hours",
+        "charlotte-country-day:catalog.camps[79].hours",
+        "charlotte-country-day:catalog.camps[80].hours",
+        "charlotte-country-day:catalog.camps[81].hours",
+        "charlotte-country-day:catalog.camps[82].hours",
+        "charlotte-country-day:catalog.camps[83].hours",
+        "charlotte-country-day:catalog.camps[84].hours",
+        "charlotte-country-day:catalog.camps[85].hours",
+        "charlotte-country-day:catalog.camps[86].hours",
+        "charlotte-country-day:catalog.camps[87].hours",
+        "charlotte-country-day:catalog.camps[88].hours"
+      ],
+      "t": "8:30 am–12:30 pm"
+    },
+    {
+      "text": "June 7–11, July 12–16, July 19–23, July 26–30",
+      "of": "9b2026c8",
+      "at": [
+        "charlotte-country-day:catalog.camps[0].weeks",
+        "charlotte-country-day:catalog.camps[2].weeks"
+      ],
+      "t": "7–11 giugno, 12–16 luglio, 19–23 luglio, 26–30 luglio"
+    },
+    {
+      "text": "Campers cook foods from around the world and learn about the countries they come from.",
+      "of": "acccc4ac",
+      "at": [
+        "charlotte-country-day:catalog.camps[1].desc"
+      ],
+      "t": "I partecipanti cucinano piatti di tutto il mondo e scoprono i paesi da cui provengono."
+    },
+    {
+      "text": "Grades 1–4",
+      "of": "c3d4535d",
+      "at": [
+        "charlotte-country-day:catalog.camps[1].gradeLabel",
+        "charlotte-country-day:catalog.camps[10].gradeLabel",
+        "charlotte-country-day:catalog.camps[14].gradeLabel",
+        "charlotte-country-day:catalog.camps[15].gradeLabel",
+        "charlotte-country-day:catalog.camps[16].gradeLabel",
+        "charlotte-country-day:catalog.camps[17].gradeLabel",
+        "charlotte-country-day:catalog.camps[18].gradeLabel",
+        "charlotte-country-day:catalog.camps[19].gradeLabel",
+        "charlotte-country-day:catalog.camps[21].gradeLabel",
+        "charlotte-country-day:catalog.camps[23].gradeLabel",
+        "charlotte-country-day:catalog.camps[24].gradeLabel",
+        "charlotte-country-day:catalog.camps[25].gradeLabel",
+        "charlotte-country-day:catalog.camps[26].gradeLabel",
+        "charlotte-country-day:catalog.camps[28].gradeLabel",
+        "charlotte-country-day:catalog.camps[30].gradeLabel",
+        "charlotte-country-day:catalog.camps[31].gradeLabel",
+        "charlotte-country-day:catalog.camps[32].gradeLabel",
+        "charlotte-country-day:catalog.camps[33].gradeLabel",
+        "charlotte-country-day:catalog.camps[34].gradeLabel",
+        "charlotte-country-day:catalog.camps[35].gradeLabel",
+        "charlotte-country-day:catalog.camps[36].gradeLabel",
+        "charlotte-country-day:catalog.camps[37].gradeLabel",
+        "charlotte-country-day:catalog.camps[38].gradeLabel",
+        "charlotte-country-day:catalog.camps[40].gradeLabel",
+        "charlotte-country-day:catalog.camps[41].gradeLabel",
+        "charlotte-country-day:catalog.camps[42].gradeLabel",
+        "charlotte-country-day:catalog.camps[43].gradeLabel",
+        "charlotte-country-day:catalog.camps[44].gradeLabel",
+        "charlotte-country-day:catalog.camps[52].gradeLabel",
+        "charlotte-country-day:catalog.camps[54].gradeLabel",
+        "charlotte-country-day:catalog.camps[71].gradeLabel",
+        "charlotte-country-day:catalog.camps[72].gradeLabel"
+      ],
+      "t": "Classi 1–4"
+    },
+    {
+      "text": "June 7–11, June 21–25, June 28–July 2",
+      "of": "3a56fb1f",
+      "at": [
+        "charlotte-country-day:catalog.camps[1].weeks",
+        "charlotte-country-day:catalog.camps[3].weeks"
+      ],
+      "t": "7–11 giugno, 21–25 giugno, 28 giugno–2 luglio"
+    },
+    {
+      "text": "1–4 pm",
+      "of": "3dd9ed1a",
+      "at": [
+        "charlotte-country-day:catalog.camps[2].hours",
+        "charlotte-country-day:catalog.camps[15].hours",
+        "charlotte-country-day:catalog.camps[16].hours",
+        "charlotte-country-day:catalog.camps[17].hours",
+        "charlotte-country-day:catalog.camps[22].hours",
+        "charlotte-country-day:catalog.camps[23].hours",
+        "charlotte-country-day:catalog.camps[24].hours",
+        "charlotte-country-day:catalog.camps[25].hours",
+        "charlotte-country-day:catalog.camps[26].hours",
+        "charlotte-country-day:catalog.camps[27].hours",
+        "charlotte-country-day:catalog.camps[42].hours",
+        "charlotte-country-day:catalog.camps[43].hours",
+        "charlotte-country-day:catalog.camps[44].hours",
+        "charlotte-country-day:catalog.camps[50].hours",
+        "charlotte-country-day:catalog.camps[51].hours",
+        "charlotte-country-day:catalog.camps[59].hours",
+        "charlotte-country-day:catalog.camps[60].hours",
         "charlotte-country-day:catalog.camps[68].hours",
-        "charlotte-country-day:catalog.camps[69].hours"
+        "charlotte-country-day:catalog.camps[69].hours",
+        "charlotte-country-day:catalog.camps[89].hours",
+        "charlotte-country-day:catalog.camps[90].hours",
+        "charlotte-country-day:catalog.camps[91].hours"
       ],
       "t": "1–4 pm"
     },
     {
-      "text": "The most-repeated camp in the catalog — offered in seven of the eight weeks. $230 in the four-day weeks, $280 otherwise.",
-      "of": "563634ce",
+      "text": "The traditional full-day camp: fishing, sports, arts and crafts, theme days and a talent show.",
+      "of": "ca0bb5a2",
+      "at": [
+        "charlotte-country-day:catalog.camps[3].desc",
+        "charlotte-country-day:catalog.camps[4].desc"
+      ],
+      "t": "Il campo tradizionale a giornata intera: pesca, sport, arti e artigianato, giornate a tema e uno spettacolo di talenti."
+    },
+    {
+      "text": "Grades JK–5",
+      "of": "1dc7b228",
+      "at": [
+        "charlotte-country-day:catalog.camps[3].gradeLabel",
+        "charlotte-country-day:catalog.camps[4].gradeLabel",
+        "charlotte-country-day:catalog.camps[5].gradeLabel",
+        "charlotte-country-day:catalog.camps[6].gradeLabel"
+      ],
+      "t": "Classi JK–5"
+    },
+    {
+      "text": "8:30 am–4 pm",
+      "of": "894068a4",
+      "at": [
+        "charlotte-country-day:catalog.camps[3].hours",
+        "charlotte-country-day:catalog.camps[4].hours",
+        "charlotte-country-day:catalog.camps[5].hours",
+        "charlotte-country-day:catalog.camps[6].hours",
+        "charlotte-country-day:catalog.camps[7].hours",
+        "charlotte-country-day:catalog.camps[8].hours",
+        "charlotte-country-day:catalog.camps[9].hours",
+        "charlotte-country-day:catalog.camps[28].hours",
+        "charlotte-country-day:catalog.camps[29].hours",
+        "charlotte-country-day:catalog.camps[38].hours",
+        "charlotte-country-day:catalog.camps[52].hours",
+        "charlotte-country-day:catalog.camps[53].hours",
+        "charlotte-country-day:catalog.camps[54].hours",
+        "charlotte-country-day:catalog.camps[61].hours",
+        "charlotte-country-day:catalog.camps[70].hours"
+      ],
+      "t": "8:30 am–4 pm"
+    },
+    {
+      "text": "4-day wk",
+      "of": "1c5c2b72",
+      "at": [
+        "charlotte-country-day:catalog.camps[4].dayLabel",
+        "charlotte-country-day:catalog.camps[6].dayLabel",
+        "charlotte-country-day:catalog.camps[9].dayLabel",
+        "charlotte-country-day:catalog.camps[16].dayLabel",
+        "charlotte-country-day:catalog.camps[19].dayLabel",
+        "charlotte-country-day:catalog.camps[21].dayLabel",
+        "charlotte-country-day:catalog.camps[25].dayLabel",
+        "charlotte-country-day:catalog.camps[28].dayLabel",
+        "charlotte-country-day:catalog.camps[33].dayLabel",
+        "charlotte-country-day:catalog.camps[36].dayLabel",
+        "charlotte-country-day:catalog.camps[43].dayLabel",
+        "charlotte-country-day:catalog.camps[46].dayLabel",
+        "charlotte-country-day:catalog.camps[48].dayLabel",
+        "charlotte-country-day:catalog.camps[51].dayLabel",
+        "charlotte-country-day:catalog.camps[56].dayLabel",
+        "charlotte-country-day:catalog.camps[62].dayLabel",
+        "charlotte-country-day:catalog.camps[65].dayLabel",
+        "charlotte-country-day:catalog.camps[69].dayLabel",
+        "charlotte-country-day:catalog.camps[78].dayLabel",
+        "charlotte-country-day:catalog.camps[79].dayLabel",
+        "charlotte-country-day:catalog.camps[85].dayLabel"
+      ],
+      "t": "sett. di 4 gg"
+    },
+    {
+      "text": "June 14–17*",
+      "of": "370d57a3",
+      "at": [
+        "charlotte-country-day:catalog.camps[4].weeks",
+        "charlotte-country-day:catalog.camps[6].weeks",
+        "charlotte-country-day:catalog.camps[16].weeks",
+        "charlotte-country-day:catalog.camps[19].weeks",
+        "charlotte-country-day:catalog.camps[28].weeks",
+        "charlotte-country-day:catalog.camps[33].weeks",
+        "charlotte-country-day:catalog.camps[46].weeks",
+        "charlotte-country-day:catalog.camps[51].weeks",
+        "charlotte-country-day:catalog.camps[56].weeks",
+        "charlotte-country-day:catalog.camps[62].weeks",
+        "charlotte-country-day:catalog.camps[79].weeks",
+        "charlotte-country-day:catalog.camps[85].weeks"
+      ],
+      "t": "14–17 giugno*"
+    },
+    {
+      "text": "Pony rides, animals, harvesting and farm snacks at La Finca, a farm in Richburg, South Carolina. Campers travel there by bus.",
+      "of": "420c18ab",
+      "at": [
+        "charlotte-country-day:catalog.camps[5].desc",
+        "charlotte-country-day:catalog.camps[6].desc"
+      ],
+      "t": "Giri sul pony, animali, raccolto e merende in fattoria a La Finca, una fattoria a Richburg, nella Carolina del Sud. I partecipanti ci arrivano in autobus."
+    },
+    {
+      "text": "June 7–11, June 21–25",
+      "of": "9d047f68",
+      "at": [
+        "charlotte-country-day:catalog.camps[5].weeks",
+        "charlotte-country-day:catalog.camps[11].weeks",
+        "charlotte-country-day:catalog.camps[13].weeks"
+      ],
+      "t": "7–11 giugno, 21–25 giugno"
+    },
+    {
+      "text": "Outdoor trips for middle schoolers: hiking, trail biking, quarry swimming, kayaking and paddle boarding. The camp is in its fifteenth year.",
+      "of": "38e109b5",
+      "at": [
+        "charlotte-country-day:catalog.camps[7].desc"
+      ],
+      "t": "Uscite all’aria aperta per i ragazzi della scuola media: escursioni, mountain bike sui sentieri, nuoto in cava, kayak e paddle board. Il campo è al suo quindicesimo anno."
+    },
+    {
+      "text": "Grades 5–8",
+      "of": "0bea3f5d",
+      "at": [
+        "charlotte-country-day:catalog.camps[7].gradeLabel",
+        "charlotte-country-day:catalog.camps[53].gradeLabel",
+        "charlotte-country-day:catalog.camps[73].gradeLabel",
+        "charlotte-country-day:catalog.camps[81].gradeLabel",
+        "charlotte-country-day:catalog.camps[82].gradeLabel",
+        "charlotte-country-day:catalog.camps[83].gradeLabel",
+        "charlotte-country-day:catalog.camps[84].gradeLabel",
+        "charlotte-country-day:catalog.camps[87].gradeLabel",
+        "charlotte-country-day:catalog.camps[91].gradeLabel"
+      ],
+      "t": "Classi 5–8"
+    },
+    {
+      "text": "June 7–11",
+      "of": "f9c432c3",
+      "at": [
+        "charlotte-country-day:catalog.camps[7].weeks",
+        "charlotte-country-day:catalog.camps[12].weeks",
+        "charlotte-country-day:catalog.camps[30].weeks",
+        "charlotte-country-day:catalog.camps[31].weeks",
+        "charlotte-country-day:catalog.camps[39].weeks",
+        "charlotte-country-day:catalog.camps[45].weeks",
+        "charlotte-country-day:catalog.camps[58].weeks",
+        "charlotte-country-day:catalog.camps[60].weeks",
+        "charlotte-country-day:catalog.camps[61].weeks",
+        "charlotte-country-day:catalog.camps[71].weeks",
+        "charlotte-country-day:catalog.camps[72].weeks",
+        "charlotte-country-day:catalog.camps[76].weeks",
+        "charlotte-country-day:catalog.camps[80].weeks",
+        "charlotte-country-day:catalog.camps[81].weeks",
+        "charlotte-country-day:catalog.camps[84].weeks",
+        "charlotte-country-day:catalog.camps[89].weeks"
+      ],
+      "t": "7–11 giugno"
+    },
+    {
+      "text": "The school’s new flagship full-day camp, with a different theme each week.",
+      "of": "5b7075d1",
+      "at": [
+        "charlotte-country-day:catalog.camps[8].desc",
+        "charlotte-country-day:catalog.camps[9].desc"
+      ],
+      "t": "Il nuovo campo di punta a giornata intera della scuola, con un tema diverso ogni settimana."
+    },
+    {
+      "text": "Grades JK–6",
+      "of": "20c7b6e1",
+      "at": [
+        "charlotte-country-day:catalog.camps[8].gradeLabel",
+        "charlotte-country-day:catalog.camps[9].gradeLabel"
+      ],
+      "t": "Classi JK–6"
+    },
+    {
+      "text": "July 12–16, July 19–23, July 26–30, Aug 2–6, Aug 9–13",
+      "of": "1e454a2b",
+      "at": [
+        "charlotte-country-day:catalog.camps[8].weeks"
+      ],
+      "t": "12–16 luglio, 19–23 luglio, 26–30 luglio, 2–6 ago, 9–13 ago"
+    },
+    {
+      "text": "June 1–5*, July 6–9*",
+      "of": "f53bd3b2",
+      "at": [
+        "charlotte-country-day:catalog.camps[9].weeks"
+      ],
+      "t": "1º–5 giugno*, 6–9 luglio*"
+    },
+    {
+      "text": "Campers play junior doctor with real stethoscopes, X-rays and bandages, and take their tools home. Led by Kodely.",
+      "of": "5cf5ef08",
+      "at": [
+        "charlotte-country-day:catalog.camps[10].desc"
+      ],
+      "t": "I partecipanti giocano a fare i piccoli medici con veri stetoscopi, radiografie e bende, e portano a casa i loro strumenti. Condotto da Kodely."
+    },
+    {
+      "text": "June 7–11, June 21–25, July 19–23",
+      "of": "35086b9e",
+      "at": [
+        "charlotte-country-day:catalog.camps[10].weeks"
+      ],
+      "t": "7–11 giugno, 21–25 giugno, 19–23 luglio"
+    },
+    {
+      "text": "Stories paired with hands-on science, technology, engineering and math projects.",
+      "of": "7965a6d3",
+      "at": [
+        "charlotte-country-day:catalog.camps[11].desc"
+      ],
+      "t": "Storie abbinate a progetti pratici di scienze, tecnologia, ingegneria e matematica."
+    },
+    {
+      "text": "Grades JK–1",
+      "of": "21c7b874",
+      "at": [
+        "charlotte-country-day:catalog.camps[11].gradeLabel",
+        "charlotte-country-day:catalog.camps[12].gradeLabel",
+        "charlotte-country-day:catalog.camps[13].gradeLabel",
+        "charlotte-country-day:catalog.camps[39].gradeLabel",
+        "charlotte-country-day:catalog.camps[50].gradeLabel",
+        "charlotte-country-day:catalog.camps[51].gradeLabel",
+        "charlotte-country-day:catalog.camps[59].gradeLabel",
+        "charlotte-country-day:catalog.camps[67].gradeLabel"
+      ],
+      "t": "Classi JK–1"
+    },
+    {
+      "text": "A week of hands-on experiments and problem-solving for girls.",
+      "of": "7656ecc2",
+      "at": [
+        "charlotte-country-day:catalog.camps[12].desc"
+      ],
+      "t": "Una settimana di esperimenti pratici e problem solving per ragazze."
+    },
+    {
+      "text": "A week of stories, games, crafts and hands-on encounters with animals.",
+      "of": "ff337116",
+      "at": [
+        "charlotte-country-day:catalog.camps[13].desc"
+      ],
+      "t": "Una settimana di storie, giochi, lavoretti e incontri ravvicinati con gli animali."
+    },
+    {
+      "text": "Lab safety and real lab skills while making slime and glow-in-the-dark creations. From Mad Science.",
+      "of": "0dcbda69",
+      "at": [
+        "charlotte-country-day:catalog.camps[14].desc"
+      ],
+      "t": "Sicurezza in laboratorio e vere abilità di laboratorio, preparando slime e creazioni che si illuminano al buio. A cura di Mad Science."
+    },
+    {
+      "text": "July 19–23",
+      "of": "b65c1c8b",
+      "at": [
+        "charlotte-country-day:catalog.camps[14].weeks",
+        "charlotte-country-day:catalog.camps[17].weeks",
+        "charlotte-country-day:catalog.camps[66].weeks",
+        "charlotte-country-day:catalog.camps[70].weeks"
+      ],
+      "t": "19–23 luglio"
+    },
+    {
+      "text": "Teams build giant chain-reaction machines and show them to families at the end of the week. Led by Kodely.",
+      "of": "2c12aa25",
+      "at": [
+        "charlotte-country-day:catalog.camps[15].desc",
+        "charlotte-country-day:catalog.camps[16].desc"
+      ],
+      "t": "Le squadre costruiscono giganteschi meccanismi a reazione a catena e li mostrano alle famiglie a fine settimana. Condotto da Kodely."
+    },
+    {
+      "text": "June 21–25, July 12–16, July 26–30",
+      "of": "6a676943",
+      "at": [
+        "charlotte-country-day:catalog.camps[15].weeks"
+      ],
+      "t": "21–25 giugno, 12–16 luglio, 26–30 luglio"
+    },
+    {
+      "text": "Gross chemical reactions, fingerprints, DNA and how the body’s organs work. From Mad Science.",
+      "of": "7dc2c1f0",
+      "at": [
+        "charlotte-country-day:catalog.camps[17].desc"
+      ],
+      "t": "Reazioni chimiche disgustose, impronte digitali, DNA e il funzionamento degli organi del corpo. A cura di Mad Science."
+    },
+    {
+      "text": "Campers build moving robots with motors, gears and pulleys, and keep what they make. Led by Kodely.",
+      "of": "3aa00180",
+      "at": [
+        "charlotte-country-day:catalog.camps[18].desc",
+        "charlotte-country-day:catalog.camps[19].desc"
+      ],
+      "t": "I partecipanti costruiscono robot in movimento con motori, ingranaggi e carrucole, e tengono ciò che realizzano. Condotto da Kodely."
+    },
+    {
+      "text": "June 28–July 2, July 12–16",
+      "of": "8249217f",
+      "at": [
+        "charlotte-country-day:catalog.camps[18].weeks"
+      ],
+      "t": "28 giugno–2 luglio, 12–16 luglio"
+    },
+    {
+      "text": "Rocket safety, several rocket designs and launches with water and solid-fuel engines. From Mad Science.",
+      "of": "156bc61b",
+      "at": [
+        "charlotte-country-day:catalog.camps[20].desc"
+      ],
+      "t": "Sicurezza con i razzi, diversi modelli di razzo e lanci con motori ad acqua e a combustibile solido. A cura di Mad Science."
+    },
+    {
+      "text": "Grades 3–4",
+      "of": "d610c9d3",
+      "at": [
+        "charlotte-country-day:catalog.camps[20].gradeLabel",
+        "charlotte-country-day:catalog.camps[22].gradeLabel",
+        "charlotte-country-day:catalog.camps[27].gradeLabel",
+        "charlotte-country-day:catalog.camps[61].gradeLabel"
+      ],
+      "t": "Classi 3–4"
+    },
+    {
+      "text": "June 21–25",
+      "of": "b36ee992",
+      "at": [
+        "charlotte-country-day:catalog.camps[20].weeks",
+        "charlotte-country-day:catalog.camps[23].weeks",
+        "charlotte-country-day:catalog.camps[29].weeks",
+        "charlotte-country-day:catalog.camps[40].weeks",
+        "charlotte-country-day:catalog.camps[73].weeks",
+        "charlotte-country-day:catalog.camps[87].weeks"
+      ],
+      "t": "21–25 giugno"
+    },
+    {
+      "text": "The history of space travel and rockets of every kind, with a rocket to take home. From Mad Science.",
+      "of": "670ef693",
+      "at": [
+        "charlotte-country-day:catalog.camps[21].desc"
+      ],
+      "t": "La storia dei viaggi spaziali e razzi di ogni tipo, con un razzo da portare a casa. A cura di Mad Science."
+    },
+    {
+      "text": "July 6–9*",
+      "of": "d0625a35",
+      "at": [
+        "charlotte-country-day:catalog.camps[21].weeks",
+        "charlotte-country-day:catalog.camps[25].weeks",
+        "charlotte-country-day:catalog.camps[48].weeks",
+        "charlotte-country-day:catalog.camps[65].weeks"
+      ],
+      "t": "6–9 luglio*"
+    },
+    {
+      "text": "Gravity, inertia and other forces, explored through hands-on building projects. From Mad Science.",
+      "of": "12d4a6ac",
+      "at": [
+        "charlotte-country-day:catalog.camps[22].desc"
+      ],
+      "t": "Gravità, inerzia e altre forze, esplorate con progetti pratici di costruzione. A cura di Mad Science."
+    },
+    {
+      "text": "June 12–16",
+      "of": "e916f6b2",
+      "at": [
+        "charlotte-country-day:catalog.camps[22].weeks"
+      ],
+      "t": "12–16 giugno"
+    },
+    {
+      "text": "Science meets art: simple machines, chemical reactions and the solar system. From Mad Science.",
+      "of": "047df546",
+      "at": [
+        "charlotte-country-day:catalog.camps[23].desc"
+      ],
+      "t": "La scienza incontra l’arte: macchine semplici, reazioni chimiche e il sistema solare. A cura di Mad Science."
+    },
+    {
+      "text": "Campers invent a toy, build a working model and pitch it to a panel of “Sharks.” Led by Kodely.",
+      "of": "a65cbb54",
+      "at": [
+        "charlotte-country-day:catalog.camps[24].desc",
+        "charlotte-country-day:catalog.camps[25].desc"
+      ],
+      "t": "I partecipanti inventano un giocattolo, ne costruiscono un modello funzionante e lo presentano a una giuria di “Sharks.” Condotto da Kodely."
+    },
+    {
+      "text": "June 7–11, June 28–July 2, July 19–23",
+      "of": "ca333896",
+      "at": [
+        "charlotte-country-day:catalog.camps[24].weeks"
+      ],
+      "t": "7–11 giugno, 28 giugno–2 luglio, 19–23 luglio"
+    },
+    {
+      "text": "Experiments and building projects about Earth, nature and engineering. From Mad Science.",
+      "of": "989fe314",
+      "at": [
+        "charlotte-country-day:catalog.camps[26].desc"
+      ],
+      "t": "Esperimenti e progetti di costruzione sulla Terra, la natura e l’ingegneria. A cura di Mad Science."
+    },
+    {
+      "text": "June 28–July 2",
+      "of": "a1f9e216",
+      "at": [
+        "charlotte-country-day:catalog.camps[26].weeks",
+        "charlotte-country-day:catalog.camps[32].weeks",
+        "charlotte-country-day:catalog.camps[34].weeks",
+        "charlotte-country-day:catalog.camps[41].weeks",
+        "charlotte-country-day:catalog.camps[47].weeks",
+        "charlotte-country-day:catalog.camps[68].weeks"
+      ],
+      "t": "28 giugno–2 luglio"
+    },
+    {
+      "text": "Sensors, circuits and robots, ending with a working robot to take home. From Mad Science.",
+      "of": "01d5370e",
+      "at": [
+        "charlotte-country-day:catalog.camps[27].desc"
+      ],
+      "t": "Sensori, circuiti e robot, per finire con un robot funzionante da portare a casa. A cura di Mad Science."
+    },
+    {
+      "text": "July 12–16",
+      "of": "3eca77d0",
+      "at": [
+        "charlotte-country-day:catalog.camps[27].weeks",
+        "charlotte-country-day:catalog.camps[37].weeks",
+        "charlotte-country-day:catalog.camps[44].weeks",
+        "charlotte-country-day:catalog.camps[49].weeks",
+        "charlotte-country-day:catalog.camps[88].weeks"
+      ],
+      "t": "12–16 luglio"
+    },
+    {
+      "text": "Campers design a mission patch, train like astronauts and solve engineering problems in teams. From Mad Science.",
+      "of": "4c66eb44",
+      "at": [
+        "charlotte-country-day:catalog.camps[28].desc"
+      ],
+      "t": "I partecipanti disegnano uno stemma di missione, si allenano come astronauti e risolvono in squadra problemi di ingegneria. A cura di Mad Science."
+    },
+    {
+      "text": "Half a day of math and half a day of robotics and coding, with a robot race or battle at the end of the week.",
+      "of": "ec8f44b6",
+      "at": [
+        "charlotte-country-day:catalog.camps[29].desc"
+      ],
+      "t": "Mezza giornata di matematica e mezza giornata di robotica e programmazione, con una gara o una sfida tra robot a fine settimana."
+    },
+    {
+      "text": "Grades 1–6",
+      "of": "c1d45037",
+      "at": [
+        "charlotte-country-day:catalog.camps[29].gradeLabel"
+      ],
+      "t": "Classi 1–6"
+    },
+    {
+      "text": "Chess strategy for every stage of the game, ending in a friendly tournament.",
+      "of": "0a66f569",
+      "at": [
+        "charlotte-country-day:catalog.camps[30].desc"
+      ],
+      "t": "Strategia scacchistica per ogni fase della partita, per finire con un torneo amichevole."
+    },
+    {
+      "text": "Campers “stranded” on a pretend island use science to find water, build shelters and plan an escape. From Mad Science.",
+      "of": "831aec31",
+      "at": [
+        "charlotte-country-day:catalog.camps[31].desc"
+      ],
+      "t": "I partecipanti, “naufragati” su un’isola immaginaria, usano la scienza per trovare l’acqua, costruire ripari e pianificare la fuga. A cura di Mad Science."
+    },
+    {
+      "text": "Pokémon crafts, active games and beginner trading-card play.",
+      "of": "b6bc2da9",
+      "at": [
+        "charlotte-country-day:catalog.camps[32].desc",
+        "charlotte-country-day:catalog.camps[33].desc"
+      ],
+      "t": "Lavoretti a tema Pokémon, giochi di movimento e prime partite con le carte collezionabili."
+    },
+    {
+      "text": "Observation skills, spy gear, security systems and how crime labs work. From Mad Science.",
+      "of": "70f1a8e8",
+      "at": [
+        "charlotte-country-day:catalog.camps[34].desc"
+      ],
+      "t": "Capacità di osservazione, attrezzatura da spia, sistemi di sicurezza e come funzionano i laboratori della polizia scientifica. A cura di Mad Science."
+    },
+    {
+      "text": "A new mystery each day, solved with fingerprints, mystery powders and secret codes. Led by Kodely.",
+      "of": "0623c04a",
+      "at": [
+        "charlotte-country-day:catalog.camps[35].desc",
+        "charlotte-country-day:catalog.camps[36].desc"
+      ],
+      "t": "Un nuovo mistero ogni giorno, risolto con impronte digitali, polveri misteriose e codici segreti. Condotto da Kodely."
+    },
+    {
+      "text": "July 26–30",
+      "of": "446f01bd",
+      "at": [
+        "charlotte-country-day:catalog.camps[35].weeks",
+        "charlotte-country-day:catalog.camps[38].weeks",
+        "charlotte-country-day:catalog.camps[53].weeks",
+        "charlotte-country-day:catalog.camps[54].weeks",
+        "charlotte-country-day:catalog.camps[67].weeks",
+        "charlotte-country-day:catalog.camps[75].weeks",
+        "charlotte-country-day:catalog.camps[77].weeks",
+        "charlotte-country-day:catalog.camps[83].weeks"
+      ],
+      "t": "26–30 luglio"
+    },
+    {
+      "text": "July 6–9",
+      "of": "3cceb23d",
+      "at": [
+        "charlotte-country-day:catalog.camps[36].weeks"
+      ],
+      "t": "6–9 luglio"
+    },
+    {
+      "text": "A scavenger hunt for a lost gem that builds teamwork and friendships.",
+      "of": "51f7ba18",
+      "at": [
+        "charlotte-country-day:catalog.camps[37].desc"
+      ],
+      "t": "Una caccia al tesoro per ritrovare una gemma perduta, che rafforza il lavoro di squadra e le amicizie."
+    },
+    {
+      "text": "A full day of detective and spy training. From Mad Science.",
+      "of": "56b13dd2",
+      "at": [
+        "charlotte-country-day:catalog.camps[38].desc"
+      ],
+      "t": "Una giornata intera di addestramento da detective e da spia. A cura di Mad Science."
+    },
+    {
+      "text": "Campers make bracelets, necklaces and key chains, and take home a jewelry box.",
+      "of": "54d09467",
+      "at": [
+        "charlotte-country-day:catalog.camps[39].desc"
+      ],
+      "t": "I partecipanti realizzano braccialetti, collane e portachiavi, e portano a casa un portagioie."
+    },
+    {
+      "text": "Campers make lip balm, purses, jewelry and hair pieces, with some painting and drawing.",
+      "of": "2179f21c",
+      "at": [
+        "charlotte-country-day:catalog.camps[40].desc",
+        "charlotte-country-day:catalog.camps[44].desc"
+      ],
+      "t": "I partecipanti realizzano burrocacao, borsette, gioielli e accessori per capelli, con un po’ di pittura e disegno."
+    },
+    {
+      "text": "Mermaid necklaces, tiaras, wands and other under-the-sea crafts to take home.",
+      "of": "3d40b63f",
+      "at": [
+        "charlotte-country-day:catalog.camps[41].desc"
+      ],
+      "t": "Collane da sirena, tiare, bacchette e altri lavoretti a tema fondale marino da portare a casa."
+    },
+    {
+      "text": "Painting, drawing and mixed media, with artists and cultures from around the world. Led by Coloring On Canvas.",
+      "of": "f64aa187",
+      "at": [
+        "charlotte-country-day:catalog.camps[42].desc",
+        "charlotte-country-day:catalog.camps[43].desc"
+      ],
+      "t": "Pittura, disegno e tecniche miste, con artisti e culture di tutto il mondo. Condotto da Coloring On Canvas."
+    },
+    {
+      "text": "June 7–11, June 21–25, June 28–July 2, July 12–16, July 19–23, July 26–30",
+      "of": "72d5173c",
+      "at": [
+        "charlotte-country-day:catalog.camps[42].weeks"
+      ],
+      "t": "7–11 giugno, 21–25 giugno, 28 giugno–2 luglio, 12–16 luglio, 19–23 luglio, 26–30 luglio"
+    },
+    {
+      "text": "June 14–17*, July 6–9*",
+      "of": "42b3b50b",
+      "at": [
+        "charlotte-country-day:catalog.camps[43].weeks",
+        "charlotte-country-day:catalog.camps[69].weeks",
+        "charlotte-country-day:catalog.camps[78].weeks"
+      ],
+      "t": "14–17 giugno*, 6–9 luglio*"
+    },
+    {
+      "text": "Acting, singing, props and costumes, ending in a short musical theater show.",
+      "of": "cee0d135",
+      "at": [
+        "charlotte-country-day:catalog.camps[45].desc"
+      ],
+      "t": "Recitazione, canto, oggetti di scena e costumi, per finire con un breve spettacolo di teatro musicale."
+    },
+    {
+      "text": "Drama games, costumes and songs about fantasy creatures, with a show at the end of the week.",
+      "of": "a96f3d1b",
+      "at": [
+        "charlotte-country-day:catalog.camps[46].desc"
+      ],
+      "t": "Giochi teatrali, costumi e canzoni sulle creature fantastiche, con uno spettacolo a fine settimana."
+    },
+    {
+      "text": "Drama games, costumes and songs about dinosaurs, with a show at the end of the week.",
+      "of": "32e51837",
+      "at": [
+        "charlotte-country-day:catalog.camps[47].desc"
+      ],
+      "t": "Giochi teatrali, costumi e canzoni sui dinosauri, con uno spettacolo a fine settimana."
+    },
+    {
+      "text": "Songs, dance and drama games about ocean animals, with a show at the end of the week.",
+      "of": "11df4910",
+      "at": [
+        "charlotte-country-day:catalog.camps[48].desc"
+      ],
+      "t": "Canzoni, danza e giochi teatrali sugli animali dell’oceano, con uno spettacolo a fine settimana."
+    },
+    {
+      "text": "Dance class and Nutcracker steps for dancers ages 4–6. Led by Charlotte Ballet Academy.",
+      "of": "3dd6e010",
+      "at": [
+        "charlotte-country-day:catalog.camps[49].desc"
+      ],
+      "t": "Lezione di danza e passi dello Schiaccianoci per ballerini di 4–6 anni. Condotto dalla Charlotte Ballet Academy."
+    },
+    {
+      "text": "A week of gymnastics skills, games and themed challenges.",
+      "of": "a3137578",
+      "at": [
+        "charlotte-country-day:catalog.camps[50].desc",
+        "charlotte-country-day:catalog.camps[51].desc"
+      ],
+      "t": "Una settimana di abilità di ginnastica, giochi e sfide a tema."
+    },
+    {
+      "text": "June 7–11, June 21–25, July 12–16, July 19–23, July 26–30",
+      "of": "e0fb3863",
+      "at": [
+        "charlotte-country-day:catalog.camps[50].weeks"
+      ],
+      "t": "7–11 giugno, 21–25 giugno, 12–16 luglio, 19–23 luglio, 26–30 luglio"
+    },
+    {
+      "text": "Campers act, sing and put together a musical theater show in one week.",
+      "of": "d30debf5",
+      "at": [
+        "charlotte-country-day:catalog.camps[52].desc"
+      ],
+      "t": "I partecipanti recitano, cantano e mettono in scena uno spettacolo di teatro musicale in una settimana."
+    },
+    {
+      "text": "June 21–25, July 12–16",
+      "of": "4d69154b",
+      "at": [
+        "charlotte-country-day:catalog.camps[52].weeks",
+        "charlotte-country-day:catalog.camps[59].weeks"
+      ],
+      "t": "21–25 giugno, 12–16 luglio"
+    },
+    {
+      "text": "Campers create characters and scripts and make a 30- to 60-second stop-motion film.",
+      "of": "a34d8710",
+      "at": [
+        "charlotte-country-day:catalog.camps[53].desc"
+      ],
+      "t": "I partecipanti creano personaggi e copioni e realizzano un film in stop-motion da 30 a 60 secondi."
+    },
+    {
+      "text": "Campers create and perform a 30-minute original play for family and friends.",
+      "of": "29afa5f3",
+      "at": [
+        "charlotte-country-day:catalog.camps[54].desc"
+      ],
+      "t": "I partecipanti creano e mettono in scena un’opera teatrale originale di 30 minuti per familiari e amici."
+    },
+    {
+      "text": "A junior kindergarten teacher leads morning circles, fine motor and scissor activities, recess and pretend play.",
+      "of": "d0468e68",
+      "at": [
+        "charlotte-country-day:catalog.camps[55].desc"
+      ],
+      "t": "Un’insegnante di junior kindergarten guida il cerchio del mattino, attività di motricità fine e con le forbici, la ricreazione e il gioco simbolico."
+    },
+    {
+      "text": "Grades K–1",
+      "of": "eccd8524",
+      "at": [
+        "charlotte-country-day:catalog.camps[55].gradeLabel"
+      ],
+      "t": "Classi K–1"
+    },
+    {
+      "text": "June 7–11, June 21–25, July 12–16, July 26–30",
+      "of": "cbb1ec9d",
+      "at": [
+        "charlotte-country-day:catalog.camps[55].weeks"
+      ],
+      "t": "7–11 giugno, 21–25 giugno, 12–16 luglio, 26–30 luglio"
+    },
+    {
+      "text": "A junior kindergarten teacher builds early reading and writing skills through small-group lessons and learning stations.",
+      "of": "571b7335",
+      "at": [
+        "charlotte-country-day:catalog.camps[56].desc"
+      ],
+      "t": "Un’insegnante di junior kindergarten sviluppa le prime abilità di lettura e scrittura con lezioni in piccoli gruppi e postazioni di apprendimento."
+    },
+    {
+      "text": "Grades JK–K",
+      "of": "2bc7c832",
+      "at": [
+        "charlotte-country-day:catalog.camps[56].gradeLabel"
+      ],
+      "t": "Classi JK–K"
+    },
+    {
+      "text": "For rising first and second graders: handwriting, sentences, capital letters, punctuation and creative writing.",
+      "of": "7b4611a1",
       "at": [
         "charlotte-country-day:catalog.camps[57].desc"
       ],
-      "t": "Il campo più replicato del catalogo — proposto in sette delle otto settimane. $230 nelle settimane di quattro giorni, $280 nelle altre."
+      "t": "Per chi entra in prima e in seconda: calligrafia, frasi, lettere maiuscole, punteggiatura e scrittura creativa."
     },
     {
-      "text": "June 1-5; June 8-12; June 15-18; June 22-26; June 29-July 2; July 13-17; July 20-24",
-      "of": "ca7de1b5",
+      "text": "Grades 1–2",
+      "of": "bdd449eb",
+      "at": [
+        "charlotte-country-day:catalog.camps[57].gradeLabel"
+      ],
+      "t": "Classi 1–2"
+    },
+    {
+      "text": "June 7–11, June 28–July 2, July 12–16, July 19–23, July 26–30",
+      "of": "ed168a9b",
       "at": [
         "charlotte-country-day:catalog.camps[57].weeks"
       ],
-      "t": "1-5 giugno; 8-12 giugno; 15-18 giugno; 22-26 giugno; 29 giugno-2 luglio; 13-17 luglio; 20-24 luglio"
+      "t": "7–11 giugno, 28 giugno–2 luglio, 12–16 luglio, 19–23 luglio, 26–30 luglio"
     },
     {
-      "text": "The indoor soccer camp, offered in four weeks.",
-      "of": "7ffbf000",
+      "text": "Country Day English teachers help rising seniors draft and polish two college essays in one week.",
+      "of": "f44c40a5",
       "at": [
-        "charlotte-country-day:catalog.camps[58].desc"
+        "charlotte-country-day:catalog.camps[58].desc",
+        "charlotte-country-day:catalog.camps[60].desc"
       ],
-      "t": "Il campo di calcio indoor, proposto in quattro settimane."
+      "t": "Gli insegnanti di inglese di Country Day aiutano gli studenti in ingresso all’ultimo anno a scrivere e rifinire due saggi per il college in una settimana."
     },
     {
-      "text": "June 22-26; July 6-10; July 13-17; July 20-24",
-      "of": "2bb7211d",
+      "text": "Grade 12",
+      "of": "e7866f7f",
       "at": [
-        "charlotte-country-day:catalog.camps[58].weeks"
+        "charlotte-country-day:catalog.camps[58].gradeLabel",
+        "charlotte-country-day:catalog.camps[60].gradeLabel"
       ],
-      "t": "22-26 giugno; 6-10 luglio; 13-17 luglio; 20-24 luglio"
+      "t": "Classe 12"
     },
     {
-      "text": "Afternoon art, offered in three weeks. $230 in the four-day weeks, $280 otherwise.",
-      "of": "ad21df1a",
+      "text": "Books, songs, art and homemade lemonade in a hands-on reading camp.",
+      "of": "1e9c4ced",
       "at": [
         "charlotte-country-day:catalog.camps[59].desc"
       ],
-      "t": "Arte al pomeriggio, proposta in tre settimane. $230 nelle settimane di quattro giorni, $280 nelle altre."
+      "t": "Libri, canzoni, arte e limonata fatta in casa in un campo di lettura pratico."
     },
     {
-      "text": "June 8-12; June 29-July 2; July 20-24",
-      "of": "a76d6166",
-      "at": [
-        "charlotte-country-day:catalog.camps[59].weeks"
-      ],
-      "t": "8-12 giugno; 29 giugno-2 luglio; 20-24 luglio"
-    },
-    {
-      "text": "Volleyball for the youngest band.",
-      "of": "c5c9ce84",
-      "at": [
-        "charlotte-country-day:catalog.camps[60].desc"
-      ],
-      "t": "Pallavolo per la fascia più piccola."
-    },
-    {
-      "text": "A themed adventure camp.",
-      "of": "f4697bca",
+      "text": "Young writers create characters and stories, and take home their own storybook.",
+      "of": "2d3686b0",
       "at": [
         "charlotte-country-day:catalog.camps[61].desc"
       ],
-      "t": "Un campo avventura a tema."
+      "t": "I giovani scrittori creano personaggi e storie, e portano a casa il proprio libro di racconti."
     },
     {
-      "text": "An instrument sampler. (The typo in the camp name is the school’s own.)",
-      "of": "93052824",
+      "text": "Baseball, basketball and football, coached by Country Day coaches and players, with a camp T-shirt.",
+      "of": "9ef3c24c",
       "at": [
         "charlotte-country-day:catalog.camps[62].desc"
       ],
-      "t": "Un assaggio di più strumenti musicali. (Il refuso nel nome del campo è della scuola stessa.)"
+      "t": "Baseball, basket e football americano, con gli allenatori e i giocatori di Country Day e una maglietta del campo."
     },
     {
-      "text": "Reading and songwriting, offered morning and afternoon in different weeks.",
-      "of": "81bafa4a",
+      "text": "Grades K–4",
+      "of": "e9cd806b",
+      "at": [
+        "charlotte-country-day:catalog.camps[62].gradeLabel",
+        "charlotte-country-day:catalog.camps[66].gradeLabel",
+        "charlotte-country-day:catalog.camps[68].gradeLabel",
+        "charlotte-country-day:catalog.camps[69].gradeLabel",
+        "charlotte-country-day:catalog.camps[70].gradeLabel",
+        "charlotte-country-day:catalog.camps[76].gradeLabel"
+      ],
+      "t": "Classi K–4"
+    },
+    {
+      "text": "Two Lower School PE teachers teach sport skills, game tactics and favorite PE games.",
+      "of": "a705560f",
       "at": [
         "charlotte-country-day:catalog.camps[63].desc"
       ],
-      "t": "Lettura e scrittura di canzoni, proposto mattina e pomeriggio in settimane diverse."
+      "t": "Due insegnanti di educazione fisica della Lower School insegnano abilità sportive, tattiche di gioco e i giochi preferiti dell’ora di educazione fisica."
     },
     {
-      "text": "Afternoon chemistry.",
-      "of": "400d2921",
+      "text": "June 21–25, June 28–July 2",
+      "of": "3d83a021",
       "at": [
-        "charlotte-country-day:catalog.camps[64].desc"
+        "charlotte-country-day:catalog.camps[63].weeks",
+        "charlotte-country-day:catalog.camps[86].weeks"
       ],
-      "t": "Chimica al pomeriggio."
+      "t": "21–25 giugno, 28 giugno–2 luglio"
     },
     {
-      "text": "The afternoon counterpart to Secret Agent Lab.",
-      "of": "e93c7d62",
+      "text": "Handball, soccer, ultimate frisbee, flag football, basketball, baseball and more.",
+      "of": "c71b65ef",
       "at": [
+        "charlotte-country-day:catalog.camps[64].desc",
         "charlotte-country-day:catalog.camps[65].desc"
       ],
-      "t": "La controparte pomeridiana di Secret Agent Lab."
+      "t": "Pallamano, calcio, ultimate frisbee, flag football, basket, baseball e altro ancora."
     },
     {
-      "text": "A puzzle-and-quest camp.",
-      "of": "0a8c847e",
+      "text": "Grades 4–8",
+      "of": "f6d67e9a",
       "at": [
-        "charlotte-country-day:catalog.camps[66].desc"
+        "charlotte-country-day:catalog.camps[64].gradeLabel",
+        "charlotte-country-day:catalog.camps[65].gradeLabel"
       ],
-      "t": "Un campo di enigmi e missioni."
+      "t": "Classi 4–8"
     },
     {
-      "text": "A four-day-week space-themed camp.",
-      "of": "dcb42d19",
+      "text": "June 28–July 2, July 12–16, July 19–23, July 26–30",
+      "of": "15398265",
+      "at": [
+        "charlotte-country-day:catalog.camps[64].weeks"
+      ],
+      "t": "28 giugno–2 luglio, 12–16 luglio, 19–23 luglio, 26–30 luglio"
+    },
+    {
+      "text": "Track and field turned into games: sprints, relays, hurdles, jumps, javelin and shot put.",
+      "of": "78a880ea",
+      "at": [
+        "charlotte-country-day:catalog.camps[66].desc",
+        "charlotte-country-day:catalog.camps[70].desc"
+      ],
+      "t": "L’atletica leggera trasformata in gioco: scatti, staffette, ostacoli, salti, giavellotto e getto del peso."
+    },
+    {
+      "text": "A Lower School PE teacher leads movement and coordination games for young campers.",
+      "of": "9b969c9f",
       "at": [
         "charlotte-country-day:catalog.camps[67].desc"
       ],
-      "t": "Un campo a tema spaziale nella settimana di quattro giorni."
+      "t": "Un insegnante di educazione fisica della Lower School guida giochi di movimento e coordinazione per i partecipanti più piccoli."
     },
     {
-      "text": "A four-day-week games camp with a named coach.",
-      "of": "56b31af8",
+      "text": "Traditional PE games, team challenges and friendly competition.",
+      "of": "334d9cd8",
       "at": [
-        "charlotte-country-day:catalog.camps[68].desc"
-      ],
-      "t": "Un campo di giochi nella settimana di quattro giorni con un allenatore indicato per nome."
-    },
-    {
-      "text": "June 15-18; June 29-July 2",
-      "of": "8d1b9752",
-      "at": [
-        "charlotte-country-day:catalog.camps[68].weeks",
-        "charlotte-country-day:catalog.camps[70].weeks"
-      ],
-      "t": "15-18 giugno; 29 giugno-2 luglio"
-    },
-    {
-      "text": "A four-day-week STEAM camp.",
-      "of": "01478b13",
-      "at": [
+        "charlotte-country-day:catalog.camps[68].desc",
         "charlotte-country-day:catalog.camps[69].desc"
       ],
-      "t": "Un campo STEAM nella settimana di quattro giorni."
+      "t": "Giochi tradizionali di educazione fisica, sfide di squadra e competizione amichevole."
     },
     {
-      "text": "June 15-18",
-      "of": "78da4201",
-      "at": [
-        "charlotte-country-day:catalog.camps[69].weeks",
-        "trinity-episcopal:catalog.camps[0].weeks",
-        "trinity-episcopal:catalog.camps[1].weeks",
-        "trinity-episcopal:catalog.camps[2].weeks",
-        "trinity-episcopal:catalog.camps[3].weeks",
-        "trinity-episcopal:catalog.camps[4].weeks",
-        "trinity-episcopal:catalog.camps[5].weeks",
-        "trinity-episcopal:catalog.camps[6].weeks",
-        "trinity-episcopal:catalog.camps[7].weeks",
-        "trinity-episcopal:catalog.camps[8].weeks",
-        "trinity-episcopal:catalog.camps[9].weeks",
-        "trinity-episcopal:catalog.camps[10].weeks",
-        "trinity-episcopal:catalog.camps[11].weeks",
-        "trinity-episcopal:catalog.camps[12].weeks"
-      ],
-      "t": "15-18 giugno"
-    },
-    {
-      "text": "A four-day-week themed camp, offered in both short weeks.",
-      "of": "ff53a2de",
-      "at": [
-        "charlotte-country-day:catalog.camps[70].desc"
-      ],
-      "t": "Un campo a tema nella settimana di quattro giorni, proposto in entrambe le settimane corte."
-    },
-    {
-      "text": "Four-day-week robotics.",
-      "of": "8a140614",
+      "text": "Golf basics through instruction, drills and golf games.",
+      "of": "3d29220d",
       "at": [
         "charlotte-country-day:catalog.camps[71].desc"
       ],
-      "t": "Robotica nella settimana di quattro giorni."
+      "t": "Le basi del golf con lezioni, esercizi e giochi di golf."
     },
     {
-      "text": "The school’s **Camp Leaders page and its priced listing disagree** on the four-day full-day rate: the page advertises $450, the listing charges $ 460.00 for Camp Buccaneer and $ 480.00 for Outdoor Adventure Camp. The listing figures are used here, since that is the priced catalog — but it is worth confirming at checkout.",
-      "of": "db3d7343",
+      "text": "Running form, sprints, distance running and drills, ending each day with relay races.",
+      "of": "d1b91e99",
+      "at": [
+        "charlotte-country-day:catalog.camps[72].desc"
+      ],
+      "t": "Tecnica di corsa, scatti, corsa di fondo ed esercizi, e ogni giornata si chiude con gare a staffetta."
+    },
+    {
+      "text": "Neutral-position wrestling and takedowns, ending each day with a mini tournament.",
+      "of": "644aed11",
+      "at": [
+        "charlotte-country-day:catalog.camps[73].desc"
+      ],
+      "t": "Lotta dalla posizione neutra e atterramenti, e ogni giornata si chiude con un mini torneo."
+    },
+    {
+      "text": "A morning soccer camp with lots of ball touches in drills and small games, run with Carolina Soccer Factory.",
+      "of": "670fc170",
+      "at": [
+        "charlotte-country-day:catalog.camps[74].desc"
+      ],
+      "t": "Un campo di calcio al mattino con tanti tocchi di palla in esercizi e partitelle, organizzato con Carolina Soccer Factory."
+    },
+    {
+      "text": "June 7–11, June 21–25, July 12–16, July 19–23, August 2–6, August 9–13",
+      "of": "0ef121d8",
+      "at": [
+        "charlotte-country-day:catalog.camps[74].weeks"
+      ],
+      "t": "7–11 giugno, 21–25 giugno, 12–16 luglio, 19–23 luglio, 2–6 agosto, 9–13 agosto"
+    },
+    {
+      "text": "A girls-only soccer camp of drills, small games and friendly competition.",
+      "of": "b9e4dfe8",
+      "at": [
+        "charlotte-country-day:catalog.camps[75].desc"
+      ],
+      "t": "Un campo di calcio solo per ragazze, con esercizi, partitelle e competizione amichevole."
+    },
+    {
+      "text": "Baseball basics and rules through skill challenges and PE games, with a camp T-shirt.",
+      "of": "8e67dea2",
+      "at": [
+        "charlotte-country-day:catalog.camps[76].desc"
+      ],
+      "t": "Le basi e le regole del baseball con sfide di abilità e giochi di educazione fisica, con una maglietta del campo."
+    },
+    {
+      "text": "Non-contact flag football for all levels: passing, catching, routes and scrimmages.",
+      "of": "f0afd4a1",
+      "at": [
+        "charlotte-country-day:catalog.camps[77].desc",
+        "charlotte-country-day:catalog.camps[78].desc"
+      ],
+      "t": "Flag football senza contatto per tutti i livelli: passaggi, ricezioni, tracce e partitelle."
+    },
+    {
+      "text": "Stick handling, passing, shooting and footwork, from beginners up.",
+      "of": "5653fa16",
+      "at": [
+        "charlotte-country-day:catalog.camps[79].desc"
+      ],
+      "t": "Conduzione della pallina, passaggi, tiri e gioco di piedi, dai principianti in su."
+    },
+    {
+      "text": "Grades 1–9",
+      "of": "b6d43ee6",
+      "at": [
+        "charlotte-country-day:catalog.camps[79].gradeLabel"
+      ],
+      "t": "Classi 1–9"
+    },
+    {
+      "text": "Lacrosse skills and games for all levels, led by the school’s girls’ lacrosse coaches and players.",
+      "of": "94fe4d90",
+      "at": [
+        "charlotte-country-day:catalog.camps[80].desc"
+      ],
+      "t": "Abilità e giochi di lacrosse per tutti i livelli, guidati dagli allenatori e dalle giocatrici di lacrosse femminile della scuola."
+    },
+    {
+      "text": "Grades 2–8",
+      "of": "cc99e25c",
+      "at": [
+        "charlotte-country-day:catalog.camps[80].gradeLabel"
+      ],
+      "t": "Classi 2–8"
+    },
+    {
+      "text": "Serving, passing, setting and attacking, in groups by age and skill, led by the varsity coach.",
+      "of": "8127a117",
+      "at": [
+        "charlotte-country-day:catalog.camps[81].desc"
+      ],
+      "t": "Battuta, ricezione, alzata e attacco, in gruppi per età e livello, guidati dall’allenatore della squadra varsity."
+    },
+    {
+      "text": "A morning soccer camp for middle schoolers, with drills and small games, run with Carolina Soccer Factory.",
+      "of": "f9f59508",
+      "at": [
+        "charlotte-country-day:catalog.camps[82].desc"
+      ],
+      "t": "Un campo di calcio al mattino per i ragazzi della scuola media, con esercizi e partitelle, organizzato con Carolina Soccer Factory."
+    },
+    {
+      "text": "June 7–11, June 21–25, July 12–16, July 19–23",
+      "of": "3c61d2eb",
+      "at": [
+        "charlotte-country-day:catalog.camps[82].weeks",
+        "charlotte-country-day:catalog.camps[90].weeks",
+        "charlotte-country-day:catalog.camps[91].weeks"
+      ],
+      "t": "7–11 giugno, 21–25 giugno, 12–16 luglio, 19–23 luglio"
+    },
+    {
+      "text": "A girls-only soccer camp for middle schoolers, with drills, small games and friendly competition.",
+      "of": "4a9dd3b5",
+      "at": [
+        "charlotte-country-day:catalog.camps[83].desc"
+      ],
+      "t": "Un campo di calcio solo per ragazze della scuola media, con esercizi, partitelle e competizione amichevole."
+    },
+    {
+      "text": "Pitching and catching, from mechanics and arm care to game strategy.",
+      "of": "579cc450",
+      "at": [
+        "charlotte-country-day:catalog.camps[84].desc"
+      ],
+      "t": "Lancio e ricezione, dalla meccanica e la cura del braccio alla strategia di gioco."
+    },
+    {
+      "text": "Cheers, chants, dance routines, stunts and jumps over four days.",
+      "of": "c816393a",
+      "at": [
+        "charlotte-country-day:catalog.camps[85].desc"
+      ],
+      "t": "Cori, slogan, coreografie, acrobazie e salti in quattro giorni."
+    },
+    {
+      "text": "Pickleball drills and games for all levels, led by two Lower School teachers.",
+      "of": "0be0cdaf",
+      "at": [
+        "charlotte-country-day:catalog.camps[86].desc"
+      ],
+      "t": "Esercizi e partite di pickleball per tutti i livelli, guidati da due insegnanti della Lower School."
+    },
+    {
+      "text": "Grades 3–8",
+      "of": "e210dcb7",
+      "at": [
+        "charlotte-country-day:catalog.camps[86].gradeLabel"
+      ],
+      "t": "Classi 3–8"
+    },
+    {
+      "text": "A five-day cheer camp of chants, dance routines, stunts and jumps for middle schoolers.",
+      "of": "fd4fc8f2",
+      "at": [
+        "charlotte-country-day:catalog.camps[87].desc"
+      ],
+      "t": "Un campo di cheerleading di cinque giorni con slogan, coreografie, acrobazie e salti per i ragazzi della scuola media."
+    },
+    {
+      "text": "Ball handling, defense, shooting and team play through games and drills.",
+      "of": "43116599",
+      "at": [
+        "charlotte-country-day:catalog.camps[88].desc"
+      ],
+      "t": "Palleggio, difesa, tiro e gioco di squadra attraverso partite ed esercizi."
+    },
+    {
+      "text": "Grades JK–8",
+      "of": "1ac7ad6f",
+      "at": [
+        "charlotte-country-day:catalog.camps[88].gradeLabel"
+      ],
+      "t": "Classi JK–8"
+    },
+    {
+      "text": "Beginner volleyball: passing, serving, setting and spiking, led by the varsity coach and players.",
+      "of": "34c98096",
+      "at": [
+        "charlotte-country-day:catalog.camps[89].desc"
+      ],
+      "t": "Pallavolo per principianti: bagher, battuta, alzata e schiacciata, guidati dall’allenatore e dalle giocatrici della squadra varsity."
+    },
+    {
+      "text": "An indoor afternoon soccer camp with fast drills and small games, run with Carolina Soccer Factory.",
+      "of": "f8c0808f",
+      "at": [
+        "charlotte-country-day:catalog.camps[90].desc"
+      ],
+      "t": "Un campo di calcio indoor al pomeriggio con esercizi veloci e partitelle, organizzato con Carolina Soccer Factory."
+    },
+    {
+      "text": "An indoor afternoon soccer camp for middle schoolers, run with Carolina Soccer Factory.",
+      "of": "70f6d1b8",
+      "at": [
+        "charlotte-country-day:catalog.camps[91].desc"
+      ],
+      "t": "Un campo di calcio indoor al pomeriggio per i ragazzi della scuola media, organizzato con Carolina Soccer Factory."
+    },
+    {
+      "text": "Archery, mountain biking, fishing, low ropes, farm chores and cooking on the school’s farm in Waxhaw, with a new theme each week.",
+      "of": "a8cd294e",
+      "at": [
+        "charlotte-country-day:catalog.camps[92].desc"
+      ],
+      "t": "Tiro con l’arco, mountain bike, pesca, percorsi su corde basse, lavori in fattoria e cucina nella fattoria della scuola a Waxhaw, con un tema nuovo ogni settimana."
+    },
+    {
+      "text": "M–F · 4-day wk in holiday weeks",
+      "of": "559aeeaf",
+      "at": [
+        "charlotte-country-day:catalog.camps[92].dayLabel"
+      ],
+      "t": "L–V · sett. di 4 gg nelle settimane festive"
+    },
+    {
+      "text": "9 am–4 pm",
+      "of": "276c0134",
+      "at": [
+        "charlotte-country-day:catalog.camps[92].hours",
+        "charlotte-country-day:catalog.camps[93].hours",
+        "charlotte-country-day:catalog.camps[94].hours"
+      ],
+      "t": "9 am–4 pm"
+    },
+    {
+      "text": "June 1–August 6",
+      "of": "567bfab0",
+      "at": [
+        "charlotte-country-day:catalog.camps[92].weeks"
+      ],
+      "t": "1º giugno–6 agosto"
+    },
+    {
+      "text": "Part of Wild & Rooted: rising 9th and 10th graders learn to be camp counselors.",
+      "of": "184dc7b5",
+      "at": [
+        "charlotte-country-day:catalog.camps[93].desc"
+      ],
+      "t": "Fa parte di Wild & Rooted: gli studenti in ingresso in 9ª e 10ª classe imparano a fare gli animatori del campo."
+    },
+    {
+      "text": "Rising grades 9–10",
+      "of": "16dc029e",
+      "at": [
+        "charlotte-country-day:catalog.camps[93].gradeLabel"
+      ],
+      "t": "Classi in ingresso 9–10"
+    },
+    {
+      "text": "Fishing with guides from the Fly Shop of Jesse Brown’s, plus two off-site field trips each session.",
+      "of": "4b38669b",
+      "at": [
+        "charlotte-country-day:catalog.camps[94].desc"
+      ],
+      "t": "Pesca con le guide del Fly Shop of Jesse Brown’s, più due gite fuori sede per ogni turno."
+    },
+    {
+      "text": "Rising grades 5–9",
+      "of": "bf999166",
+      "at": [
+        "charlotte-country-day:catalog.camps[94].gradeLabel"
+      ],
+      "t": "Classi in ingresso 5–9"
+    },
+    {
+      "text": "M–F · 4-day wk June 1–4",
+      "of": "1853128d",
+      "at": [
+        "charlotte-country-day:catalog.camps[94].dayLabel"
+      ],
+      "t": "L–V · sett. di 4 gg 1º–4 giugno"
+    },
+    {
+      "text": "June 1–4, July 12–16, or Aug 2–6",
+      "of": "4393410d",
+      "at": [
+        "charlotte-country-day:catalog.camps[94].weeks"
+      ],
+      "t": "1º–4 giugno, 12–16 luglio o 2–6 ago"
+    },
+    {
+      "text": "Country Day publishes **one weekly price for each time block**, not a price for each camp. The prices here are those block rates. A price for each camp may appear on CampDoc when registration opens on January 5, 2027.",
+      "of": "ae0ed2a2",
       "at": [
         "charlotte-country-day:catalog.flags[0].text"
       ],
-      "t": "La **pagina Camp Leaders della scuola e il suo listino con i prezzi non concordano** sulla tariffa della giornata intera nella settimana di quattro giorni: la pagina pubblicizza $450, mentre il listino addebita $ 460.00 per Camp Buccaneer e $ 480.00 per Outdoor Adventure Camp. Qui sono usati i dati del listino, perché è il catalogo con i prezzi — ma vale la pena verificarli al momento del pagamento."
+      "t": "Country Day pubblica **un prezzo settimanale per ogni fascia oraria**, non un prezzo per ogni campo. I prezzi qui sono queste tariffe per fascia. Un prezzo per ogni campo potrebbe comparire su CampDoc all’apertura delle iscrizioni, il 5 gennaio 2027."
     },
     {
-      "text": "The school’s own pages also disagree on the **age floor**: the summer page says ages 4–18, the after-school page says ages 3–18. The listing’s lowest published band is Age 4.",
-      "of": "db135256",
+      "text": "Shipwrecked with Bucky’s four-day row includes the first week of summer, listed as “June 1–5.” The school names **no price for that week**. The $450 shown is its rate for the June 14–17 and July 6–9 weeks.",
+      "of": "2836cdf6",
       "at": [
         "charlotte-country-day:catalog.flags[1].text"
       ],
-      "t": "Le pagine della scuola non concordano nemmeno sull’**età minima**: la pagina estiva indica 4–18 anni, quella del doposcuola 3–18. La fascia più bassa pubblicata nel listino è Età 4."
+      "t": "La riga di quattro giorni di Shipwrecked with Bucky include la prima settimana dell’estate, indicata come “June 1–5.” La scuola non indica **alcun prezzo per quella settimana**. Il prezzo di $450 mostrato è la sua tariffa per le settimane 14–17 giugno e 6–9 luglio."
     },
     {
-      "text": "Country Day’s rates are unusually clean — one half-day price, one full-day price, and a farm premium on top.",
-      "of": "c9463546",
+      "text": "Newton’s Playground is listed for “June 12–16,” but **June 12, 2027 is a Saturday**. Confirm its week when you register.",
+      "of": "69a91b84",
+      "at": [
+        "charlotte-country-day:catalog.flags[2].text"
+      ],
+      "t": "Newton’s Playground è indicato per “June 12–16,” ma **il 12 giugno 2027 è un sabato**. Verificate la settimana al momento dell’iscrizione."
+    },
+    {
+      "text": "Shipwrecked with Bucky \"June 1–5*\": June 5, 2027 is a Saturday. Read as S1 (June 1–4), the farm page’s dating, and placed on the four-day row with July 6–9* at $450 (user, 2026-12-21). Record TO VERIFY 2 and 4.",
+      "of": "a658abc6",
+      "at": [
+        "charlotte-country-day:catalog.flags[3].text"
+      ],
+      "t": "Shipwrecked with Bucky \"June 1–5*\": il 5 giugno 2027 è un sabato. Letto come S1 (1º–4 giugno), secondo la datazione della pagina della fattoria, e collocato sulla riga di quattro giorni con 6–9 luglio* a $450 (utente, 2026-12-21). Record TO VERIFY 2 e 4."
+    },
+    {
+      "text": "Newton’s Playground \"June 12–16\" fits no session (June 12, 2027 is a Saturday). Kept verbatim at the five-day afternoon rate, $250 (user, 2026-12-21). Record TO VERIFY 3.",
+      "of": "0f09c87a",
+      "at": [
+        "charlotte-country-day:catalog.flags[4].text"
+      ],
+      "t": "Newton’s Playground \"June 12–16\" non corrisponde a nessun turno (il 12 giugno 2027 è un sabato). Mantenuto alla lettera alla tariffa pomeridiana di cinque giorni, $250 (utente, 2026-12-21). Record TO VERIFY 3."
+    },
+    {
+      "text": "Writing College Application Essays is listed under both Morning and Afternoon for June 7–11 with the same description, so it is two rows here ($310 and $250). In 2026 it was priced above the half-day rate ($ 410.00). Record TO VERIFY 6.",
+      "of": "db943c77",
+      "at": [
+        "charlotte-country-day:catalog.flags[5].text"
+      ],
+      "t": "Writing College Application Essays è elencato sia in Mattina sia in Pomeriggio per il 7–11 giugno con la stessa descrizione, quindi qui ha due righe ($310 e $250). Nel 2026 aveva un prezzo superiore alla tariffa della mezza giornata ($ 410.00). Record TO VERIFY 6."
+    },
+    {
+      "text": "Season start: the summer home page gives Summer Programs and Summer Sports as \"June 7–August 13\"; both program pages say \"June 1–August 13, 2027\". Only Shipwrecked with Bucky runs in June 1–4. Record TO VERIFY 7.",
+      "of": "006831c9",
+      "at": [
+        "charlotte-country-day:catalog.flags[6].text"
+      ],
+      "t": "Inizio della stagione: la home page estiva indica Summer Programs e Summer Sports come \"June 7–August 13\"; entrambe le pagine dei programmi dicono \"June 1–August 13, 2027\". Solo Shipwrecked with Bucky si svolge il 1º–4 giugno. Record TO VERIFY 7."
+    },
+    {
+      "text": "Two category headings undercount their lists: Science, STEM, and Discovery says \"(8 camps)\" and lists 7; Team Sports says \"(14 camps)\" and lists 17 (three camps added 2026-12-21). The rows follow the listed camps. Record TO VERIFY 5 and 12.",
+      "of": "4f2add87",
+      "at": [
+        "charlotte-country-day:catalog.flags[7].text"
+      ],
+      "t": "Due intestazioni di categoria contano meno campi di quelli elencati: Science, STEM, and Discovery dice \"(8 camps)\" e ne elenca 7; Team Sports dice \"(14 camps)\" e ne elenca 17 (tre campi aggiunti il 2026-12-21). Le righe seguono i campi elencati. Record TO VERIFY 5 e 12."
+    },
+    {
+      "text": "Age floor: the summer pages and the Camp Leaders page say age 4; the after-school page says \"camps for children ages 3–18\". Five drama camps read \"Age 4–JK\" while Nutcracker in July says \"Dancers ages 4–6\". Record TO VERIFY 8.",
+      "of": "fae2d645",
+      "at": [
+        "charlotte-country-day:catalog.flags[8].text"
+      ],
+      "t": "Età minima: le pagine estive e la pagina Camp Leaders indicano 4 anni; la pagina del doposcuola dice \"camps for children ages 3–18\". Cinque campi di teatro riportano \"Age 4–JK\", mentre Nutcracker a luglio dice \"Dancers ages 4–6\". Record TO VERIFY 8."
+    },
+    {
+      "text": "The program page’s descriptions of Fun with Phonics with Ms. Ellis (fine motor and scissor skills) and Fine Motor Fun with Ms. Ellis (early reading and writing) look swapped. Each row’s description follows its own paragraph on the page (read 2026-12-21).",
+      "of": "8d1a025f",
+      "at": [
+        "charlotte-country-day:catalog.flags[9].text"
+      ],
+      "t": "Sulla pagina del programma, le descrizioni di Fun with Phonics with Ms. Ellis (motricità fine e uso delle forbici) e di Fine Motor Fun with Ms. Ellis (prima lettura e scrittura) sembrano scambiate. La descrizione di ogni riga segue il proprio paragrafo sulla pagina (letta il 2026-12-21)."
+    },
+    {
+      "text": "A five-day week costs $310 for a morning camp, $250 for an afternoon camp and $560 for a full day.",
+      "of": "93fe8fc7",
       "at": [
         "charlotte-country-day:costPlanner.headline"
       ],
-      "t": "Le tariffe di Country Day sono insolitamente lineari — un prezzo per la mezza giornata, uno per la giornata intera e un supplemento per la fattoria."
+      "t": "Una settimana di cinque giorni costa $310 per un campo al mattino, $250 per un campo al pomeriggio e $560 per la giornata intera."
     },
     {
-      "text": "Eight weeks are available. Two of them are four-day weeks: half-day camps cost $230 in both, and full-day camps cost less only in the July 3 week. Apart from the first tier, the tiers below are five-day rates.",
-      "of": "9f864e29",
+      "text": "Eleven weeks run June 1 to August 13, 2027. In the four-day weeks of June 14–17 and July 6–9, the rates are $250, $200 and $450. Summer at Our Farm costs $560 a week, and Leaders in Training $400 a session.",
+      "of": "6550dbea",
       "at": [
         "charlotte-country-day:costPlanner.subhead"
       ],
-      "t": "Sono disponibili otto settimane. Due di esse sono settimane di quattro giorni: i campi a mezza giornata costano $230 in entrambe, mentre quelli a giornata intera costano meno solo nella settimana del 3 luglio. A parte la prima fascia, quelle qui sotto sono le tariffe per cinque giorni."
+      "t": "Undici settimane, dal 1º giugno al 13 agosto 2027. Nelle settimane di quattro giorni del 14–17 giugno e del 6–9 luglio, le tariffe sono $250, $200 e $450. Summer at Our Farm costa $560 a settimana, e Leaders in Training $400 a turno."
     },
     {
-      "text": "The June 15-18 and June 29-July 2 weeks only.",
-      "of": "b49a23d2",
+      "text": "Morning camp",
+      "of": "22c1309c",
       "at": [
-        "charlotte-country-day:costPlanner.tiers[0].detail"
+        "charlotte-country-day:costPlanner.tiers[0].label"
       ],
-      "t": "Solo le settimane 15-18 giugno e 29 giugno-2 luglio."
+      "t": "Campo al mattino"
     },
     {
-      "text": "Half-day (3 hours)",
-      "of": "be34c796",
+      "text": "Morning camp · 8:30 am–12:30 pm",
+      "of": "02266d16",
+      "at": [
+        "charlotte-country-day:costPlanner.tiers[0].panelLabel"
+      ],
+      "t": "Campo al mattino · 8:30 am–12:30 pm"
+    },
+    {
+      "text": "Five-day weeks. Lunch is supervised; campers bring their own.",
+      "of": "403dd0a5",
+      "at": [
+        "charlotte-country-day:costPlanner.tiers[0].detail",
+        "charlotte-country-day:costPlanner.tiers[2].detail"
+      ],
+      "t": "Settimane di cinque giorni. Il pranzo è sorvegliato; i partecipanti portano il proprio."
+    },
+    {
+      "text": "Afternoon camp",
+      "of": "c170d5a4",
       "at": [
         "charlotte-country-day:costPlanner.tiers[1].label"
       ],
-      "t": "Mezza giornata (3 ore)"
+      "t": "Campo al pomeriggio"
     },
     {
-      "text": "Half-day camp · 9 am–12 pm or 1–4 pm",
-      "of": "fb288139",
+      "text": "Afternoon camp · 1–4 pm",
+      "of": "620f589c",
       "at": [
         "charlotte-country-day:costPlanner.tiers[1].panelLabel"
       ],
-      "t": "Campo a mezza giornata · 9 am–12 pm o 1–4 pm"
+      "t": "Campo al pomeriggio · 1–4 pm"
     },
     {
-      "text": "The single published half-day rate — morning or afternoon.",
-      "of": "fe999ddf",
+      "text": "Five-day weeks.",
+      "of": "6654cfaf",
       "at": [
         "charlotte-country-day:costPlanner.tiers[1].detail"
       ],
-      "t": "L’unica tariffa pubblicata per la mezza giornata — mattina o pomeriggio."
+      "t": "Settimane di cinque giorni."
     },
     {
-      "text": "Swim camp, half day",
-      "of": "c90a4251",
+      "text": "Full-day camp",
+      "of": "306ccddc",
       "at": [
-        "charlotte-country-day:costPlanner.tiers[2].label"
+        "charlotte-country-day:costPlanner.tiers[2].label",
+        "trinity-episcopal:costPlanner.tiers[3].label"
       ],
-      "t": "Campo di nuoto, mezza giornata"
+      "t": "Campo a giornata intera"
     },
     {
-      "text": "Summer Swim Camp · half day",
-      "of": "1ff28bef",
+      "text": "Full-day camp · 8:30 am–4 pm",
+      "of": "94bc0086",
       "at": [
         "charlotte-country-day:costPlanner.tiers[2].panelLabel"
       ],
-      "t": "Summer Swim Camp · mezza giornata"
+      "t": "Campo a giornata intera · 8:30 am–4 pm"
     },
     {
-      "text": "At the Klein Aquatic Center; separate cancellation terms.",
-      "of": "56321a2b",
-      "at": [
-        "charlotte-country-day:costPlanner.tiers[2].detail"
-      ],
-      "t": "Al Klein Aquatic Center; condizioni di disdetta separate."
-    },
-    {
-      "text": "Premium academic half-day",
-      "of": "730fc8ad",
+      "text": "Morning camp, four-day week",
+      "of": "95047d05",
       "at": [
         "charlotte-country-day:costPlanner.tiers[3].label"
       ],
-      "t": "Accademico premium, mezza giornata"
+      "t": "Campo al mattino, settimana di quattro giorni"
     },
     {
-      "text": "Writing College Essays · rising grade 12",
-      "of": "88df6013",
+      "text": "Morning camp · four-day week",
+      "of": "58775980",
       "at": [
         "charlotte-country-day:costPlanner.tiers[3].panelLabel"
       ],
-      "t": "Writing College Essays · classe 12 in ingresso"
+      "t": "Campo al mattino · settimana di quattro giorni"
     },
     {
-      "text": "The one premium academic camp in the catalog.",
-      "of": "c707520a",
+      "text": "June 14–17 and July 6–9",
+      "of": "8f6b09aa",
       "at": [
-        "charlotte-country-day:costPlanner.tiers[3].detail"
+        "charlotte-country-day:costPlanner.tiers[3].detail",
+        "charlotte-country-day:costPlanner.tiers[4].detail",
+        "charlotte-country-day:costPlanner.tiers[5].detail"
       ],
-      "t": "L’unico campo accademico premium del catalogo."
+      "t": "14–17 giugno e 6–9 luglio"
     },
     {
-      "text": "Swim camp, full day",
-      "of": "90acc8a5",
+      "text": "Afternoon camp, four-day week",
+      "of": "1e3e87ad",
       "at": [
         "charlotte-country-day:costPlanner.tiers[4].label"
       ],
-      "t": "Campo di nuoto, giornata intera"
+      "t": "Campo al pomeriggio, settimana di quattro giorni"
     },
     {
-      "text": "Summer Swim Camp · full day",
-      "of": "6121d733",
+      "text": "Afternoon camp · four-day week",
+      "of": "ad96a968",
       "at": [
         "charlotte-country-day:costPlanner.tiers[4].panelLabel"
       ],
-      "t": "Summer Swim Camp · giornata intera"
+      "t": "Campo al pomeriggio · settimana di quattro giorni"
     },
     {
-      "text": "Drop-off 8:45 am, pick-up 5:00 pm.",
-      "of": "d467adf6",
-      "at": [
-        "charlotte-country-day:costPlanner.tiers[4].detail"
-      ],
-      "t": "Accoglienza alle 8:45 am, ritiro alle 5:00 pm."
-    },
-    {
-      "text": "Full day (6 hours)",
-      "of": "ac78f412",
+      "text": "Full-day camp, four-day week",
+      "of": "fc0e5d45",
       "at": [
         "charlotte-country-day:costPlanner.tiers[5].label"
       ],
-      "t": "Giornata intera (6 ore)"
+      "t": "Campo a giornata intera, settimana di quattro giorni"
     },
     {
-      "text": "Full-day camp · 9 am–4 pm",
-      "of": "bc905dea",
-      "at": [
-        "charlotte-country-day:costPlanner.tiers[5].panelLabel"
-      ],
-      "t": "Campo a giornata intera · 9 am–4 pm"
-    },
-    {
-      "text": "The single published full-day rate.",
-      "of": "21a43238",
-      "at": [
-        "charlotte-country-day:costPlanner.tiers[5].detail"
-      ],
-      "t": "L’unica tariffa pubblicata per la giornata intera."
-    },
-    {
-      "text": "Full day — Farm",
-      "of": "8f93b832",
-      "at": [
-        "charlotte-country-day:costPlanner.tiers[6].label"
-      ],
-      "t": "Giornata intera — Fattoria"
-    },
-    {
-      "text": "Farm campus camp · 9 am–4 pm",
-      "of": "19cf22b5",
+      "text": "Our Farm camp · 9 am–4 pm",
+      "of": "e367f942",
       "at": [
         "charlotte-country-day:costPlanner.tiers[6].panelLabel"
       ],
-      "t": "Campo del campus agricolo · 9 am–4 pm"
+      "t": "Campo a Our Farm · 9 am–4 pm"
     },
     {
-      "text": "The farm campus premium — a rare tier.",
-      "of": "9618dcbf",
+      "text": "Wild & Rooted and Cast & Explore, 9 am–4 pm at Our Farm, Waxhaw.",
+      "of": "8106afed",
       "at": [
         "charlotte-country-day:costPlanner.tiers[6].detail"
       ],
-      "t": "Il supplemento del campus agricolo — una fascia rara."
+      "t": "Wild & Rooted e Cast & Explore, 9 am–4 pm a Our Farm, Waxhaw."
     },
     {
-      "text": "Morning Care 7:30–9 am",
-      "of": "06878084",
+      "text": "Leaders in Training",
+      "of": "2366c5ca",
+      "at": [
+        "charlotte-country-day:costPlanner.tiers[7].label"
+      ],
+      "t": "Leaders in Training"
+    },
+    {
+      "text": "Leaders in Training · rising grades 9–10",
+      "of": "93091be2",
+      "at": [
+        "charlotte-country-day:costPlanner.tiers[7].panelLabel"
+      ],
+      "t": "Leaders in Training · classi in ingresso 9–10"
+    },
+    {
+      "text": "Rising grades 9–10, at Our Farm. Priced per session.",
+      "of": "dd5412c9",
+      "at": [
+        "charlotte-country-day:costPlanner.tiers[7].detail"
+      ],
+      "t": "Classi in ingresso 9–10, a Our Farm. Prezzo per turno."
+    },
+    {
+      "text": "Morning Mateys 7:30–8:30 am",
+      "of": "14be4964",
       "at": [
         "charlotte-country-day:costPlanner.addons[0].label"
       ],
-      "t": "Accoglienza mattutina 7:30–9 am"
+      "t": "Morning Mateys 7:30–8:30 am"
     },
     {
-      "text": "Lunch Care 12–1 pm",
-      "of": "e4325a4e",
+      "text": "Sunset Sailors 4–5:30 pm",
+      "of": "b1c432ca",
       "at": [
         "charlotte-country-day:costPlanner.addons[1].label"
       ],
-      "t": "Assistenza pranzo 12–1 pm"
+      "t": "Sunset Sailors 4–5:30 pm"
     },
     {
-      "text": "Afternoon Care 4–5 pm",
-      "of": "90c8302b",
-      "at": [
-        "charlotte-country-day:costPlanner.addons[2].label"
-      ],
-      "t": "Assistenza pomeridiana 4–5 pm"
-    },
-    {
-      "text": "Annual registration fee (per camper)",
-      "of": "bb537e07",
+      "text": "One-time registration fee, 2027 season",
+      "of": "a43df6ce",
       "at": [
         "charlotte-country-day:costPlanner.fees[0].label"
       ],
-      "t": "Quota di iscrizione annuale (per partecipante)"
+      "t": "Quota di iscrizione una tantum, stagione 2027"
     },
     {
-      "text": "**Super Care is $160/week** — the school’s bundled rate covering morning, lunch and afternoon care when a camper is registered for both a morning and an afternoon camp. That is $60 less than the three toggles above separately. Late pick-up after 5 pm is $1/minute.",
-      "of": "ce47aa9d",
+      "text": "**Captain’s Crew, both care options together, is $170 a week**, or $135 in a four-day week. That is $30 or $25 less than buying the two separately. In a four-day week, Morning Mateys is $65 and Sunset Sailors $95.",
+      "of": "aae5c006",
       "at": [
         "charlotte-country-day:costPlanner.fees[1].label"
       ],
-      "t": "**Super Care costa $160/settimana** — la tariffa combinata della scuola che copre l’assistenza mattutina, del pranzo e pomeridiana quando un partecipante è iscritto sia a un campo mattutino sia a uno pomeridiano. Sono $60 in meno rispetto alle tre voci qui sopra prese separatamente. Il ritiro in ritardo dopo le 5 pm costa $1/minuto."
+      "t": "**Captain’s Crew, entrambe le opzioni di assistenza insieme, costa $170 a settimana**, o $135 in una settimana di quattro giorni. Sono $30 o $25 in meno rispetto all’acquisto separato delle due. In una settimana di quattro giorni, Morning Mateys costa $65 e Sunset Sailors $95."
     },
     {
-      "text": "**If a half-day camper eats lunch on campus, a lunch option must be registered** — it is not optional. The summer page says campers bring their own lunch. The Camp Ready page says both that lunch is provided in the dining hall and that campers must bring a packed lunch.",
-      "of": "37c41680",
+      "text": "**No lunch is sold, and campers bring their own.** Lunch is supervised in morning and full-day camps. A camper in both a morning and an afternoon camp is supervised over lunch at no extra cost.",
+      "of": "ce70164c",
       "at": [
         "charlotte-country-day:costPlanner.fees[2].label"
       ],
-      "t": "**Se un partecipante alla mezza giornata pranza nel campus, è obbligatorio iscriversi a un’opzione pranzo** — non è facoltativa. La pagina estiva dice che i partecipanti portano il proprio pranzo. La pagina Camp Ready dice sia che il pranzo è fornito in mensa sia che i partecipanti devono portare un pranzo al sacco."
+      "t": "**Il pranzo non è in vendita, e i partecipanti portano il proprio.** Il pranzo è sorvegliato nei campi al mattino e a giornata intera. Un partecipante iscritto sia a un campo al mattino sia a uno al pomeriggio è sorvegliato durante il pranzo senza costi aggiuntivi."
     },
     {
-      "text": "Registration began 1/20/26.",
-      "of": "ad849d68",
+      "text": "Farm campers bring their own lunch too. **Before and after care is offered at the Cannon Campus only.** Drop-off for the farm shuttle at the Cannon Campus is 8:15 am.",
+      "of": "9919b6ec",
+      "at": [
+        "charlotte-country-day:costPlanner.fees[3].label"
+      ],
+      "t": "Anche i partecipanti alla fattoria portano il proprio pranzo. **L’assistenza prima e dopo il campo è offerta solo al Cannon Campus.** L’accoglienza per la navetta verso la fattoria al Cannon Campus è alle 8:15 am."
+    },
+    {
+      "text": "Registration opens January 5 at 8 pm.",
+      "of": "ddec0d76",
       "at": [
         "charlotte-country-day:costPlanner.aside.title"
       ],
-      "t": "Le iscrizioni sono aperte dal 1/20/26."
+      "t": "Le iscrizioni aprono il 5 gennaio alle 8 pm."
     },
     {
-      "text": "Registration closes **two weeks before** each camp starts, and camp switches are allowed until then but not after. Full tuition is due at registration — there is no deposit. Withdrawals before **June 5** get a full refund; the school publishes nothing about refunds after that date.",
-      "of": "33491216",
+      "text": "Families register on **CampDoc**, first come, first served. Registration closes at noon on the Tuesday before each camp. When a spot opens in a full camp, the waitlisted family has 24 hours to confirm and pay. Canceling costs nothing from January 5 to February 28, 2027, $50 per camp in March and $75 per camp in April. There are no refunds from May 1, 2027.",
+      "of": "7d922dd6",
       "at": [
         "charlotte-country-day:costPlanner.aside.text"
       ],
-      "t": "Le iscrizioni chiudono **due settimane prima** dell’inizio di ciascun campo, ed è possibile cambiare campo fino a quel momento ma non oltre. La retta intera è dovuta all’iscrizione — non è previsto alcun acconto. I ritiri prima del **5 giugno** ottengono il rimborso completo; la scuola non pubblica nulla sui rimborsi dopo tale data."
+      "t": "Le famiglie si iscrivono su **CampDoc**, in ordine di arrivo. Le iscrizioni chiudono a mezzogiorno del martedì precedente ogni campo. Quando si libera un posto in un campo al completo, la famiglia in lista d’attesa ha 24 ore per confermare e pagare. La disdetta è gratuita dal 5 gennaio al 28 febbraio 2027, costa $50 per campo a marzo e $75 per campo ad aprile. Non sono previsti rimborsi dal 1º maggio 2027."
     },
     {
-      "text": "Two official pages disagree on the **$30/week Lunch Care**: the summer page calls it supervision only with campers bringing their own lunch, while the Camp Ready page says dining-hall lunch is provided to the same enrollees. Camp Ready also contradicts itself: its Lunch Care section says campers must bring their own packed lunch (re-read 2026-11-22). Worth one phone call before assuming either.",
-      "of": "4a2c4b34",
+      "text": "No **sibling or multi-week discount** is published for 2027. The only bundle is Captain’s Crew care.",
+      "of": "db332203",
       "at": [
         "charlotte-country-day:costPlanner.flags[0].text"
       ],
-      "t": "Due pagine ufficiali non concordano sull’**assistenza pranzo da $30/settimana**: la pagina estiva la descrive come sola sorveglianza, con i partecipanti che portano il proprio pranzo, mentre la pagina Camp Ready afferma che agli stessi iscritti viene fornito il pranzo in mensa. Camp Ready si contraddice anche da sola: la sua sezione Lunch Care dice che i partecipanti devono portare il proprio pranzo al sacco (riletto il 2026-11-22). Vale una telefonata prima di dare per buona una delle due versioni."
+      "t": "Per il 2027 non è pubblicato alcuno **sconto per fratelli o per più settimane**. L’unico pacchetto è l’assistenza Captain’s Crew."
     },
     {
-      "text": "No **sibling or multi-week discount** is published for 2026. A 2020 brochure offered 10% for pairing a morning and an afternoon camp with Super Care. No current school page offers it, so do not count on it.",
-      "of": "b1b07c36",
+      "text": "The school does not say whether the **$15 registration fee** is charged per camper or per family.",
+      "of": "78bdf11d",
       "at": [
         "charlotte-country-day:costPlanner.flags[1].text"
       ],
-      "t": "Per il 2026 non è pubblicato alcuno **sconto per fratelli o per più settimane**. Una brochure del 2020 offriva il 10% per l’abbinamento di un campo mattutino e uno pomeridiano con Super Care. Nessuna pagina attuale della scuola lo offre, quindi non contarci."
+      "t": "La scuola non dice se la **quota di iscrizione di $15** si paga per partecipante o per famiglia."
     },
     {
-      "text": "The school publishes nothing about **refunds after June 5** — only that withdrawals before it are refunded in full.",
-      "of": "9c04e5a7",
+      "text": "The school names **no price for the four-day first week** (June 1–4), and **no four-day price at Our Farm**.",
+      "of": "ffc09333",
       "at": [
         "charlotte-country-day:costPlanner.flags[2].text"
       ],
-      "t": "La scuola non pubblica nulla sui **rimborsi dopo il 5 giugno** — solo che i ritiri precedenti sono rimborsati per intero."
+      "t": "La scuola non indica **alcun prezzo per la prima settimana di quattro giorni** (1º–4 giugno), né **alcun prezzo per quattro giorni a Our Farm**."
+    },
+    {
+      "text": "The Camp Leaders page, written for camp directors, prints different half-day rates: \"$300\" / \"$240\" in five-day weeks and \"$240\" / \"$195\" in four-day weeks (full day $560 / $450 on both). The family pages’ $310 / $250 and $250 / $200 are used here. Record TO VERIFY 1.",
+      "of": "5a96856e",
+      "at": [
+        "charlotte-country-day:costPlanner.flags[3].text"
+      ],
+      "t": "La pagina Camp Leaders, scritta per i direttori dei campi, riporta tariffe diverse per la mezza giornata: \"$300\" / \"$240\" nelle settimane di cinque giorni e \"$240\" / \"$195\" in quelle di quattro giorni (giornata intera $560 / $450 in entrambe). Qui sono usati i $310 / $250 e $250 / $200 delle pagine per le famiglie. Record TO VERIFY 1."
+    },
+    {
+      "text": "Registration close: \"noon on the Tuesday before each camp begins\" (summer home) against \"5 pm the Tuesday before camp begins\" (Camp Leaders). Record TO VERIFY 10.",
+      "of": "83ab38c2",
+      "at": [
+        "charlotte-country-day:costPlanner.flags[4].text"
+      ],
+      "t": "Chiusura delle iscrizioni: \"noon on the Tuesday before each camp begins\" (home page estiva) contro \"5 pm the Tuesday before camp begins\" (Camp Leaders). Record TO VERIFY 10."
     },
     {
       "text": "263 camp-week offerings across seven weeks of summer 2026: 184 camp names, sorted into the school’s own five categories.",
@@ -16789,6 +16902,26 @@
       "t": "9-12p"
     },
     {
+      "text": "June 15-18",
+      "of": "78da4201",
+      "at": [
+        "trinity-episcopal:catalog.camps[0].weeks",
+        "trinity-episcopal:catalog.camps[1].weeks",
+        "trinity-episcopal:catalog.camps[2].weeks",
+        "trinity-episcopal:catalog.camps[3].weeks",
+        "trinity-episcopal:catalog.camps[4].weeks",
+        "trinity-episcopal:catalog.camps[5].weeks",
+        "trinity-episcopal:catalog.camps[6].weeks",
+        "trinity-episcopal:catalog.camps[7].weeks",
+        "trinity-episcopal:catalog.camps[8].weeks",
+        "trinity-episcopal:catalog.camps[9].weeks",
+        "trinity-episcopal:catalog.camps[10].weeks",
+        "trinity-episcopal:catalog.camps[11].weeks",
+        "trinity-episcopal:catalog.camps[12].weeks"
+      ],
+      "t": "15-18 giugno"
+    },
+    {
       "text": "A movement-and-play camp pitched at the youngest campers on the slate.",
       "of": "f34817b6",
       "at": [
@@ -17043,6 +17176,26 @@
         "trinity-episcopal:catalog.camps[69].gradeLabel"
       ],
       "t": "In ingresso 3-8"
+    },
+    {
+      "text": "June 22-26",
+      "of": "2d1d6b8e",
+      "at": [
+        "trinity-episcopal:catalog.camps[13].weeks",
+        "trinity-episcopal:catalog.camps[14].weeks",
+        "trinity-episcopal:catalog.camps[15].weeks",
+        "trinity-episcopal:catalog.camps[16].weeks",
+        "trinity-episcopal:catalog.camps[17].weeks",
+        "trinity-episcopal:catalog.camps[18].weeks",
+        "trinity-episcopal:catalog.camps[19].weeks",
+        "trinity-episcopal:catalog.camps[20].weeks",
+        "trinity-episcopal:catalog.camps[21].weeks",
+        "trinity-episcopal:catalog.camps[22].weeks",
+        "trinity-episcopal:catalog.camps[23].weeks",
+        "trinity-episcopal:catalog.camps[24].weeks",
+        "trinity-episcopal:catalog.camps[25].weeks"
+      ],
+      "t": "22-26 giugno"
     },
     {
       "text": "Campers use Roblox Studio to build 3D models, create an adventure world and animate their own characters.",
@@ -17367,6 +17520,29 @@
       "t": "In ingresso K-6"
     },
     {
+      "text": "July 6-10",
+      "of": "b0758c4d",
+      "at": [
+        "trinity-episcopal:catalog.camps[38].weeks",
+        "trinity-episcopal:catalog.camps[39].weeks",
+        "trinity-episcopal:catalog.camps[40].weeks",
+        "trinity-episcopal:catalog.camps[41].weeks",
+        "trinity-episcopal:catalog.camps[42].weeks",
+        "trinity-episcopal:catalog.camps[43].weeks",
+        "trinity-episcopal:catalog.camps[44].weeks",
+        "trinity-episcopal:catalog.camps[45].weeks",
+        "trinity-episcopal:catalog.camps[46].weeks",
+        "trinity-episcopal:catalog.camps[47].weeks",
+        "trinity-episcopal:catalog.camps[48].weeks",
+        "trinity-episcopal:catalog.camps[49].weeks",
+        "trinity-episcopal:catalog.camps[50].weeks",
+        "trinity-episcopal:catalog.camps[51].weeks",
+        "trinity-episcopal:catalog.camps[52].weeks",
+        "trinity-episcopal:catalog.camps[53].weeks"
+      ],
+      "t": "6-10 luglio"
+    },
+    {
       "text": "A full-day manga camp for rising 2-5: campers create original characters and storylines and draw their own short manga comic.",
       "of": "0fa9a693",
       "at": [
@@ -17522,6 +17698,27 @@
       "t": "Una giornata intera di arte, lavoretti, musica e giochi, con progetti artistici individuali e di gruppo in tanti materiali, pasticci compresi."
     },
     {
+      "text": "July 13-17",
+      "of": "c594af34",
+      "at": [
+        "trinity-episcopal:catalog.camps[54].weeks",
+        "trinity-episcopal:catalog.camps[55].weeks",
+        "trinity-episcopal:catalog.camps[56].weeks",
+        "trinity-episcopal:catalog.camps[57].weeks",
+        "trinity-episcopal:catalog.camps[58].weeks",
+        "trinity-episcopal:catalog.camps[59].weeks",
+        "trinity-episcopal:catalog.camps[60].weeks",
+        "trinity-episcopal:catalog.camps[61].weeks",
+        "trinity-episcopal:catalog.camps[62].weeks",
+        "trinity-episcopal:catalog.camps[63].weeks",
+        "trinity-episcopal:catalog.camps[64].weeks",
+        "trinity-episcopal:catalog.camps[65].weeks",
+        "trinity-episcopal:catalog.camps[66].weeks",
+        "trinity-episcopal:catalog.camps[67].weeks"
+      ],
+      "t": "13-17 luglio"
+    },
+    {
       "text": "Campers build their own designs from recycled materials and building blocks, exploring ideas from design, architecture and engineering.",
       "of": "0562cb0e",
       "at": [
@@ -17659,6 +17856,28 @@
         "trinity-episcopal:catalog.camps[68].desc"
       ],
       "t": "I partecipanti producono musica digitale: creano beat, registrano suoni, realizzano effetti sonori e mixano le proprie tracce. Non serve esperienza musicale."
+    },
+    {
+      "text": "July 20-24",
+      "of": "f1330710",
+      "at": [
+        "trinity-episcopal:catalog.camps[68].weeks",
+        "trinity-episcopal:catalog.camps[69].weeks",
+        "trinity-episcopal:catalog.camps[70].weeks",
+        "trinity-episcopal:catalog.camps[71].weeks",
+        "trinity-episcopal:catalog.camps[72].weeks",
+        "trinity-episcopal:catalog.camps[73].weeks",
+        "trinity-episcopal:catalog.camps[74].weeks",
+        "trinity-episcopal:catalog.camps[75].weeks",
+        "trinity-episcopal:catalog.camps[76].weeks",
+        "trinity-episcopal:catalog.camps[77].weeks",
+        "trinity-episcopal:catalog.camps[78].weeks",
+        "trinity-episcopal:catalog.camps[79].weeks",
+        "trinity-episcopal:catalog.camps[80].weeks",
+        "trinity-episcopal:catalog.camps[81].weeks",
+        "trinity-episcopal:catalog.camps[82].weeks"
+      ],
+      "t": "20-24 luglio"
     },
     {
       "text": "Campers learn scripting to build their own Minecraft mods. Projects need the Java version of Minecraft; tablet, phone and console versions do not work.",
@@ -17870,14 +18089,6 @@
         "trinity-episcopal:costPlanner.tiers[2].detail"
       ],
       "t": "8 campi, comprese le sezioni a giornata intera delle settimane di quattro giorni."
-    },
-    {
-      "text": "Full-day camp",
-      "of": "306ccddc",
-      "at": [
-        "trinity-episcopal:costPlanner.tiers[3].label"
-      ],
-      "t": "Campo a giornata intera"
     },
     {
       "text": "Full-day camp · $400–$475 band",

@@ -4647,7 +4647,6 @@
       "of": "b532e5a8",
       "at": [
         "providence-day:costPlanner.tiers[0].label",
-        "charlotte-country-day:costPlanner.tiers[0].label",
         "cannon:costPlanner.tiers[0].label"
       ]
     },
@@ -4656,7 +4655,6 @@
       "of": "733ef548",
       "at": [
         "providence-day:costPlanner.tiers[0].panelLabel",
-        "charlotte-country-day:costPlanner.tiers[0].panelLabel",
         "cannon:costPlanner.tiers[0].panelLabel"
       ]
     },
@@ -4699,7 +4697,8 @@
       "t": "مخيم يوم كامل · أسبوع من أربعة أيام",
       "of": "41462b40",
       "at": [
-        "providence-day:costPlanner.tiers[2].panelLabel"
+        "providence-day:costPlanner.tiers[2].panelLabel",
+        "charlotte-country-day:costPlanner.tiers[5].panelLabel"
       ]
     },
     {
@@ -8172,8 +8171,7 @@
       "t": "أكاديمي مميّز",
       "of": "ca8f7d2d",
       "at": [
-        "charlotte-christian:costPlanner.tiers[3].label",
-        "charlotte-country-day:catalog.categoryFilters[6].label"
+        "charlotte-christian:costPlanner.tiers[3].label"
       ]
     },
     {
@@ -8342,7 +8340,8 @@
       "t": "صاعد إلى الصفوف 2–8",
       "of": "fb7974d0",
       "at": [
-        "charlotte-catholic:catalog.camps[0].gradeLabel"
+        "charlotte-catholic:catalog.camps[0].gradeLabel",
+        "charlotte-country-day:catalog.camps[92].gradeLabel"
       ]
     },
     {
@@ -8461,43 +8460,61 @@
       ]
     },
     {
-      "t": "132 مخيمًا مُسعّرًا موزّعة على ثمانية أسابيع، منها شريحة حرم زراعي مخصّصة، وهذا نادر.",
-      "of": "c744e910",
+      "t": "ثلاثة برامج صيفية لعام 2027 (Summer Programs وSummer Sports وSummer at Our Farm)، تضمّ 78 مخيمًا و170 عرضًا لأسابيع المخيمات.",
+      "of": "f9cd8658",
       "at": [
         "charlotte-country-day:catalog.headline"
       ]
     },
     {
-      "t": "يمتد الموسم من 1 يونيو إلى 24 يوليو 2026. واثنان من الأسابيع الثمانية مختصران — بسبب Juneteenth و3 يوليو. وتكلفة مخيمات نصف اليوم $230 في كليهما. أما مخيمات اليوم الكامل فلا تنخفض تكلفتها إلا في أسبوع 3 يوليو (Camp Buccaneer بسعر $460، وOutdoor Adventure بسعر $480).",
-      "of": "ac4b35a8",
+      "t": "تُقام المخيمات في Cannon Campus من 1 يونيو إلى 13 أغسطس 2027، في 11 دورة مدة كلٍّ منها أسبوع واحد. ثلاثة منها أسابيع من أربعة أيام: 1–4 يونيو و14–17 يونيو و6–9 يوليو. ويمتد Summer at Our Farm من 1 يونيو إلى 6 أغسطس. يكلّف الأسبوع ذو الخمسة أيام $310 للمخيم الصباحي، و$250 لمخيم بعد الظهر، و$560 لليوم الكامل. وفي أسبوعَي 14–17 يونيو و6–9 يوليو تكون الأسعار $250 و$200 و$450.",
+      "of": "3007131b",
       "at": [
         "charlotte-country-day:catalog.subhead"
       ]
     },
     {
-      "t": "**مدرَج أدناه 70 من عناوين المخيمات المتمايزة البالغة نحو 75**، في 72 صفًّا (لمخيمين صفّ منفصل لأسبوع من أربعة أيام)، بعيّنة تشمل كل فئة وشريحة وأسبوع. والقائمة الكاملة هي ملف كتالوج المدرسة نفسه لعام 2026 بصيغة PDF، المرتبط في المصادر. وإحصاء المدرسة البالغ 132 هو على مستوى الدورات: فالمخيم الذي يمتد ثلاثة أسابيع يظهر فيه ثلاث مرات. وتُسوّق المدرسة البرنامج بشكل منفصل بوصفه \"أكثر من 150 خيار مخيم مثيرًا\".",
-      "of": "af952f93",
+      "t": "**كل مخيم في صفحات الصيف لدى المدرسة لعام 2027 مُدرَج هنا: 95 صفًّا لـ 78 مخيمًا.** المخيم الذي يُقدَّم صباحًا وبعد الظهر له صفّ لكلٍّ منهما. وكذلك المخيم الذي يُقام في أسبوع من أربعة أيام وفي أسبوع من خمسة أيام، لأن السعر يختلف. تحدّد Country Day سعرًا أسبوعيًا واحدًا لكل فترة زمنية (صباحًا أو بعد الظهر أو يوم كامل)، لا سعرًا لكل مخيم، لذا فكل سعر أدناه هو سعر تلك الفترة. وبحساب كل صفّ مرة واحدة عن كل أسبوع يُقام فيه، تبلغ المخيمات 170 عرضًا لأسابيع المخيمات.",
+      "of": "2f45a5ed",
       "at": [
         "charlotte-country-day:catalog.intro"
       ]
     },
     {
-      "t": "يوم كامل",
-      "of": "ba859c4e",
+      "t": "المخيم الكلاسيكي ومهارات الحياة والمغامرة",
+      "of": "773246ed",
       "at": [
-        "charlotte-country-day:catalog.categoryFilters[1].label"
+        "charlotte-country-day:catalog.categoryFilters[1].label",
+        "charlotte-country-day:catalog.camps[0].categoryLabel",
+        "charlotte-country-day:catalog.camps[1].categoryLabel",
+        "charlotte-country-day:catalog.camps[2].categoryLabel",
+        "charlotte-country-day:catalog.camps[3].categoryLabel",
+        "charlotte-country-day:catalog.camps[4].categoryLabel",
+        "charlotte-country-day:catalog.camps[5].categoryLabel",
+        "charlotte-country-day:catalog.camps[6].categoryLabel",
+        "charlotte-country-day:catalog.camps[7].categoryLabel",
+        "charlotte-country-day:catalog.camps[8].categoryLabel",
+        "charlotte-country-day:catalog.camps[9].categoryLabel"
       ]
     },
     {
-      "t": "الحرم الزراعي",
-      "of": "646e6cce",
+      "t": "العلوم وSTEM والاستكشاف",
+      "of": "aba4a57b",
       "at": [
-        "charlotte-country-day:catalog.categoryFilters[2].label"
+        "charlotte-country-day:catalog.categoryFilters[2].label",
+        "charlotte-country-day:catalog.camps[10].categoryLabel",
+        "charlotte-country-day:catalog.camps[11].categoryLabel",
+        "charlotte-country-day:catalog.camps[12].categoryLabel",
+        "charlotte-country-day:catalog.camps[13].categoryLabel",
+        "charlotte-country-day:catalog.camps[14].categoryLabel",
+        "charlotte-country-day:catalog.camps[15].categoryLabel",
+        "charlotte-country-day:catalog.camps[16].categoryLabel",
+        "charlotte-country-day:catalog.camps[17].categoryLabel"
       ]
     },
     {
-      "t": "صباحًا",
-      "of": "02e055cf",
+      "t": "الهندسة والروبوتات والفضاء",
+      "of": "cbb62760",
       "at": [
         "charlotte-country-day:catalog.categoryFilters[3].label",
         "charlotte-country-day:catalog.camps[18].categoryLabel",
@@ -8511,21 +8528,43 @@
         "charlotte-country-day:catalog.camps[26].categoryLabel",
         "charlotte-country-day:catalog.camps[27].categoryLabel",
         "charlotte-country-day:catalog.camps[28].categoryLabel",
-        "charlotte-country-day:catalog.camps[29].categoryLabel",
+        "charlotte-country-day:catalog.camps[29].categoryLabel"
+      ]
+    },
+    {
+      "t": "الألعاب والاستراتيجية",
+      "of": "c6976272",
+      "at": [
+        "charlotte-country-day:catalog.categoryFilters[4].label",
         "charlotte-country-day:catalog.camps[30].categoryLabel",
         "charlotte-country-day:catalog.camps[31].categoryLabel",
         "charlotte-country-day:catalog.camps[32].categoryLabel",
         "charlotte-country-day:catalog.camps[33].categoryLabel",
         "charlotte-country-day:catalog.camps[34].categoryLabel",
+        "charlotte-country-day:catalog.camps[35].categoryLabel",
         "charlotte-country-day:catalog.camps[36].categoryLabel",
         "charlotte-country-day:catalog.camps[37].categoryLabel",
-        "charlotte-country-day:catalog.camps[38].categoryLabel",
+        "charlotte-country-day:catalog.camps[38].categoryLabel"
+      ]
+    },
+    {
+      "t": "الفن والإبداع",
+      "of": "70e78ad3",
+      "at": [
+        "charlotte-country-day:catalog.categoryFilters[5].label",
         "charlotte-country-day:catalog.camps[39].categoryLabel",
         "charlotte-country-day:catalog.camps[40].categoryLabel",
         "charlotte-country-day:catalog.camps[41].categoryLabel",
         "charlotte-country-day:catalog.camps[42].categoryLabel",
         "charlotte-country-day:catalog.camps[43].categoryLabel",
-        "charlotte-country-day:catalog.camps[44].categoryLabel",
+        "charlotte-country-day:catalog.camps[44].categoryLabel"
+      ]
+    },
+    {
+      "t": "الدراما والموسيقى والحركة",
+      "of": "7e236221",
+      "at": [
+        "charlotte-country-day:catalog.categoryFilters[6].label",
         "charlotte-country-day:catalog.camps[45].categoryLabel",
         "charlotte-country-day:catalog.camps[46].categoryLabel",
         "charlotte-country-day:catalog.camps[47].categoryLabel",
@@ -8535,22 +8574,28 @@
         "charlotte-country-day:catalog.camps[51].categoryLabel",
         "charlotte-country-day:catalog.camps[52].categoryLabel",
         "charlotte-country-day:catalog.camps[53].categoryLabel",
-        "charlotte-country-day:catalog.camps[54].categoryLabel",
-        "charlotte-country-day:catalog.camps[55].categoryLabel",
-        "charlotte-country-day:catalog.camps[70].categoryLabel"
+        "charlotte-country-day:catalog.camps[54].categoryLabel"
       ]
     },
     {
-      "t": "مساءً",
-      "of": "0cc20db7",
+      "t": "القراءة والكتابة والتعلّم",
+      "of": "86399018",
       "at": [
-        "charlotte-country-day:catalog.categoryFilters[4].label",
+        "charlotte-country-day:catalog.categoryFilters[7].label",
+        "charlotte-country-day:catalog.camps[55].categoryLabel",
         "charlotte-country-day:catalog.camps[56].categoryLabel",
         "charlotte-country-day:catalog.camps[57].categoryLabel",
         "charlotte-country-day:catalog.camps[58].categoryLabel",
         "charlotte-country-day:catalog.camps[59].categoryLabel",
         "charlotte-country-day:catalog.camps[60].categoryLabel",
-        "charlotte-country-day:catalog.camps[61].categoryLabel",
+        "charlotte-country-day:catalog.camps[61].categoryLabel"
+      ]
+    },
+    {
+      "t": "مغامرات حركية",
+      "of": "371a1030",
+      "at": [
+        "charlotte-country-day:catalog.categoryFilters[8].label",
         "charlotte-country-day:catalog.camps[62].categoryLabel",
         "charlotte-country-day:catalog.camps[63].categoryLabel",
         "charlotte-country-day:catalog.camps[64].categoryLabel",
@@ -8558,23 +8603,66 @@
         "charlotte-country-day:catalog.camps[66].categoryLabel",
         "charlotte-country-day:catalog.camps[67].categoryLabel",
         "charlotte-country-day:catalog.camps[68].categoryLabel",
-        "charlotte-country-day:catalog.camps[69].categoryLabel"
+        "charlotte-country-day:catalog.camps[69].categoryLabel",
+        "charlotte-country-day:catalog.camps[70].categoryLabel"
       ]
     },
     {
-      "t": "السباحة",
-      "of": "f206602d",
+      "t": "الرياضات الفردية",
+      "of": "2446f8ad",
       "at": [
-        "charlotte-country-day:catalog.categoryFilters[5].label",
-        "charlotte-country-day:catalog.camps[16].categoryLabel",
-        "charlotte-country-day:catalog.camps[17].categoryLabel"
+        "charlotte-country-day:catalog.categoryFilters[9].label",
+        "charlotte-country-day:catalog.camps[71].categoryLabel",
+        "charlotte-country-day:catalog.camps[72].categoryLabel",
+        "charlotte-country-day:catalog.camps[73].categoryLabel"
+      ]
+    },
+    {
+      "t": "الرياضات الجماعية",
+      "of": "6797103f",
+      "at": [
+        "charlotte-country-day:catalog.categoryFilters[10].label",
+        "charlotte-country-day:catalog.camps[74].categoryLabel",
+        "charlotte-country-day:catalog.camps[75].categoryLabel",
+        "charlotte-country-day:catalog.camps[76].categoryLabel",
+        "charlotte-country-day:catalog.camps[77].categoryLabel",
+        "charlotte-country-day:catalog.camps[78].categoryLabel",
+        "charlotte-country-day:catalog.camps[79].categoryLabel",
+        "charlotte-country-day:catalog.camps[80].categoryLabel",
+        "charlotte-country-day:catalog.camps[81].categoryLabel",
+        "charlotte-country-day:catalog.camps[82].categoryLabel",
+        "charlotte-country-day:catalog.camps[83].categoryLabel",
+        "charlotte-country-day:catalog.camps[84].categoryLabel",
+        "charlotte-country-day:catalog.camps[85].categoryLabel",
+        "charlotte-country-day:catalog.camps[86].categoryLabel",
+        "charlotte-country-day:catalog.camps[87].categoryLabel",
+        "charlotte-country-day:catalog.camps[88].categoryLabel",
+        "charlotte-country-day:catalog.camps[89].categoryLabel",
+        "charlotte-country-day:catalog.camps[90].categoryLabel",
+        "charlotte-country-day:catalog.camps[91].categoryLabel"
+      ]
+    },
+    {
+      "t": "Summer at Our Farm",
+      "of": "94e30ba5",
+      "at": [
+        "charlotte-country-day:catalog.categoryFilters[11].label",
+        "charlotte-country-day:catalog.camps[92].categoryLabel",
+        "charlotte-country-day:catalog.camps[93].categoryLabel",
+        "charlotte-country-day:catalog.camps[94].categoryLabel",
+        "charlotte-country-day:costPlanner.tiers[6].label"
       ]
     },
     {
       "t": "عمر 4–JK",
       "of": "be576bb6",
       "at": [
-        "charlotte-country-day:catalog.gradeFilters[1].label"
+        "charlotte-country-day:catalog.gradeFilters[1].label",
+        "charlotte-country-day:catalog.camps[45].gradeLabel",
+        "charlotte-country-day:catalog.camps[46].gradeLabel",
+        "charlotte-country-day:catalog.camps[47].gradeLabel",
+        "charlotte-country-day:catalog.camps[48].gradeLabel",
+        "charlotte-country-day:catalog.camps[49].gradeLabel"
       ]
     },
     {
@@ -8585,30 +8673,27 @@
       ]
     },
     {
-      "t": "في مزرعة المدرسة نفسها.",
-      "of": "380264ab",
+      "t": "تجارب علمية وحِرَف فوضوية ووصفات بسيطة وأيام بموضوعات محدّدة، ويُختتم كل أسبوع بيوم للألعاب المائية.",
+      "of": "9e21b57d",
       "at": [
-        "charlotte-country-day:catalog.camps[0].desc"
+        "charlotte-country-day:catalog.camps[0].desc",
+        "charlotte-country-day:catalog.camps[2].desc"
       ]
     },
     {
-      "t": "يوم كامل - المزرعة",
-      "of": "906e441b",
-      "at": [
-        "charlotte-country-day:catalog.camps[0].categoryLabel",
-        "charlotte-country-day:catalog.camps[1].categoryLabel",
-        "charlotte-country-day:catalog.camps[2].categoryLabel",
-        "charlotte-country-day:catalog.camps[4].categoryLabel"
-      ]
-    },
-    {
-      "t": "الصف 1–الصف 4",
-      "of": "e0406e87",
+      "t": "الصفوف JK–4",
+      "of": "1ec7b3bb",
       "at": [
         "charlotte-country-day:catalog.camps[0].gradeLabel",
-        "charlotte-country-day:catalog.camps[10].gradeLabel",
-        "charlotte-country-day:catalog.camps[52].gradeLabel",
-        "charlotte-country-day:catalog.camps[62].gradeLabel"
+        "charlotte-country-day:catalog.camps[2].gradeLabel",
+        "charlotte-country-day:catalog.camps[63].gradeLabel",
+        "charlotte-country-day:catalog.camps[74].gradeLabel",
+        "charlotte-country-day:catalog.camps[75].gradeLabel",
+        "charlotte-country-day:catalog.camps[77].gradeLabel",
+        "charlotte-country-day:catalog.camps[78].gradeLabel",
+        "charlotte-country-day:catalog.camps[85].gradeLabel",
+        "charlotte-country-day:catalog.camps[89].gradeLabel",
+        "charlotte-country-day:catalog.camps[90].gradeLabel"
       ]
     },
     {
@@ -8618,585 +8703,92 @@
         "charlotte-country-day:catalog.camps[0].dayLabel",
         "charlotte-country-day:catalog.camps[1].dayLabel",
         "charlotte-country-day:catalog.camps[2].dayLabel",
+        "charlotte-country-day:catalog.camps[3].dayLabel",
+        "charlotte-country-day:catalog.camps[5].dayLabel",
         "charlotte-country-day:catalog.camps[7].dayLabel",
         "charlotte-country-day:catalog.camps[8].dayLabel",
-        "charlotte-country-day:catalog.camps[9].dayLabel",
         "charlotte-country-day:catalog.camps[10].dayLabel",
         "charlotte-country-day:catalog.camps[11].dayLabel",
         "charlotte-country-day:catalog.camps[12].dayLabel",
         "charlotte-country-day:catalog.camps[13].dayLabel",
         "charlotte-country-day:catalog.camps[14].dayLabel",
         "charlotte-country-day:catalog.camps[15].dayLabel",
+        "charlotte-country-day:catalog.camps[17].dayLabel",
         "charlotte-country-day:catalog.camps[18].dayLabel",
-        "charlotte-country-day:catalog.camps[19].dayLabel",
         "charlotte-country-day:catalog.camps[20].dayLabel",
-        "charlotte-country-day:catalog.camps[21].dayLabel",
+        "charlotte-country-day:catalog.camps[22].dayLabel",
         "charlotte-country-day:catalog.camps[23].dayLabel",
         "charlotte-country-day:catalog.camps[24].dayLabel",
-        "charlotte-country-day:catalog.camps[25].dayLabel",
         "charlotte-country-day:catalog.camps[26].dayLabel",
         "charlotte-country-day:catalog.camps[27].dayLabel",
-        "charlotte-country-day:catalog.camps[28].dayLabel",
         "charlotte-country-day:catalog.camps[29].dayLabel",
         "charlotte-country-day:catalog.camps[30].dayLabel",
         "charlotte-country-day:catalog.camps[31].dayLabel",
         "charlotte-country-day:catalog.camps[32].dayLabel",
         "charlotte-country-day:catalog.camps[34].dayLabel",
         "charlotte-country-day:catalog.camps[35].dayLabel",
-        "charlotte-country-day:catalog.camps[36].dayLabel",
         "charlotte-country-day:catalog.camps[37].dayLabel",
         "charlotte-country-day:catalog.camps[38].dayLabel",
+        "charlotte-country-day:catalog.camps[39].dayLabel",
         "charlotte-country-day:catalog.camps[40].dayLabel",
         "charlotte-country-day:catalog.camps[41].dayLabel",
         "charlotte-country-day:catalog.camps[42].dayLabel",
-        "charlotte-country-day:catalog.camps[43].dayLabel",
         "charlotte-country-day:catalog.camps[44].dayLabel",
         "charlotte-country-day:catalog.camps[45].dayLabel",
-        "charlotte-country-day:catalog.camps[46].dayLabel",
         "charlotte-country-day:catalog.camps[47].dayLabel",
-        "charlotte-country-day:catalog.camps[48].dayLabel",
+        "charlotte-country-day:catalog.camps[49].dayLabel",
         "charlotte-country-day:catalog.camps[50].dayLabel",
-        "charlotte-country-day:catalog.camps[51].dayLabel",
         "charlotte-country-day:catalog.camps[52].dayLabel",
         "charlotte-country-day:catalog.camps[53].dayLabel",
+        "charlotte-country-day:catalog.camps[54].dayLabel",
         "charlotte-country-day:catalog.camps[55].dayLabel",
-        "charlotte-country-day:catalog.camps[56].dayLabel",
+        "charlotte-country-day:catalog.camps[57].dayLabel",
         "charlotte-country-day:catalog.camps[58].dayLabel",
+        "charlotte-country-day:catalog.camps[59].dayLabel",
         "charlotte-country-day:catalog.camps[60].dayLabel",
         "charlotte-country-day:catalog.camps[61].dayLabel",
-        "charlotte-country-day:catalog.camps[62].dayLabel",
         "charlotte-country-day:catalog.camps[63].dayLabel",
         "charlotte-country-day:catalog.camps[64].dayLabel",
-        "charlotte-country-day:catalog.camps[65].dayLabel",
-        "charlotte-country-day:catalog.camps[66].dayLabel"
+        "charlotte-country-day:catalog.camps[66].dayLabel",
+        "charlotte-country-day:catalog.camps[67].dayLabel",
+        "charlotte-country-day:catalog.camps[68].dayLabel",
+        "charlotte-country-day:catalog.camps[70].dayLabel",
+        "charlotte-country-day:catalog.camps[71].dayLabel",
+        "charlotte-country-day:catalog.camps[72].dayLabel",
+        "charlotte-country-day:catalog.camps[73].dayLabel",
+        "charlotte-country-day:catalog.camps[74].dayLabel",
+        "charlotte-country-day:catalog.camps[75].dayLabel",
+        "charlotte-country-day:catalog.camps[76].dayLabel",
+        "charlotte-country-day:catalog.camps[77].dayLabel",
+        "charlotte-country-day:catalog.camps[80].dayLabel",
+        "charlotte-country-day:catalog.camps[81].dayLabel",
+        "charlotte-country-day:catalog.camps[82].dayLabel",
+        "charlotte-country-day:catalog.camps[83].dayLabel",
+        "charlotte-country-day:catalog.camps[84].dayLabel",
+        "charlotte-country-day:catalog.camps[86].dayLabel",
+        "charlotte-country-day:catalog.camps[87].dayLabel",
+        "charlotte-country-day:catalog.camps[88].dayLabel",
+        "charlotte-country-day:catalog.camps[89].dayLabel",
+        "charlotte-country-day:catalog.camps[90].dayLabel",
+        "charlotte-country-day:catalog.camps[91].dayLabel",
+        "charlotte-country-day:catalog.camps[93].dayLabel"
       ]
     },
     {
-      "t": "9 am–4 pm",
-      "of": "276c0134",
+      "t": "8:30 am–12:30 pm",
+      "of": "c28d4170",
       "at": [
         "charlotte-country-day:catalog.camps[0].hours",
         "charlotte-country-day:catalog.camps[1].hours",
-        "charlotte-country-day:catalog.camps[2].hours",
-        "charlotte-country-day:catalog.camps[3].hours",
-        "charlotte-country-day:catalog.camps[4].hours",
-        "charlotte-country-day:catalog.camps[5].hours",
-        "charlotte-country-day:catalog.camps[6].hours",
-        "charlotte-country-day:catalog.camps[7].hours",
-        "charlotte-country-day:catalog.camps[8].hours",
-        "charlotte-country-day:catalog.camps[9].hours",
         "charlotte-country-day:catalog.camps[10].hours",
         "charlotte-country-day:catalog.camps[11].hours",
         "charlotte-country-day:catalog.camps[12].hours",
         "charlotte-country-day:catalog.camps[13].hours",
-        "charlotte-country-day:catalog.camps[14].hours"
-      ]
-    },
-    {
-      "t": "8–12 يونيو؛ 6–10 يوليو",
-      "of": "0e5eeb2e",
-      "at": [
-        "charlotte-country-day:catalog.camps[0].weeks",
-        "charlotte-country-day:catalog.camps[45].weeks"
-      ]
-    },
-    {
-      "t": "برنامج الأنشطة الخارجية في الحرم الزراعي، يُقدَّم هنا في ثلاثة أسابيع، إضافةً إلى أسبوع 3 يوليو المختصَر (مُدرَج على حدة).",
-      "of": "b5e95dbc",
-      "at": [
-        "charlotte-country-day:catalog.camps[1].desc"
-      ]
-    },
-    {
-      "t": "الصف 1–الصف 7",
-      "of": "e140701a",
-      "at": [
-        "charlotte-country-day:catalog.camps[1].gradeLabel",
-        "charlotte-country-day:catalog.camps[4].gradeLabel"
-      ]
-    },
-    {
-      "t": "1–5 يونيو؛ 22–26 يونيو؛ 13–17 يوليو",
-      "of": "47abfb52",
-      "at": [
-        "charlotte-country-day:catalog.camps[1].weeks"
-      ]
-    },
-    {
-      "t": "الصيد بالذبابة في المزرعة، لشريحة المزرعة الأكبر سنًّا.",
-      "of": "2f3c84b0",
-      "at": [
-        "charlotte-country-day:catalog.camps[2].desc"
-      ]
-    },
-    {
-      "t": "الصف 5–الصف 9",
-      "of": "9fe9792c",
-      "at": [
-        "charlotte-country-day:catalog.camps[2].gradeLabel"
-      ]
-    },
-    {
-      "t": "1–5 يونيو؛ 13–17 يوليو",
-      "of": "2476c6a6",
-      "at": [
-        "charlotte-country-day:catalog.camps[2].weeks"
-      ]
-    },
-    {
-      "t": "مخيم زراعي بانغماس في اللغة الإسبانية، بسعر اليوم الكامل الاعتيادي لا بسعر المزرعة المميّز.",
-      "of": "fb278220",
-      "at": [
-        "charlotte-country-day:catalog.camps[3].desc"
-      ]
-    },
-    {
-      "t": "يوم كامل",
-      "of": "57fb04ae",
-      "at": [
-        "charlotte-country-day:catalog.camps[3].categoryLabel",
-        "charlotte-country-day:catalog.camps[5].categoryLabel",
-        "charlotte-country-day:catalog.camps[6].categoryLabel",
-        "charlotte-country-day:catalog.camps[7].categoryLabel",
-        "charlotte-country-day:catalog.camps[8].categoryLabel",
-        "charlotte-country-day:catalog.camps[9].categoryLabel",
-        "charlotte-country-day:catalog.camps[11].categoryLabel",
-        "charlotte-country-day:catalog.camps[12].categoryLabel",
-        "charlotte-country-day:catalog.camps[13].categoryLabel",
-        "charlotte-country-day:catalog.camps[14].categoryLabel"
-      ]
-    },
-    {
-      "t": "الصف 1–الصف 9",
-      "of": "d3405a10",
-      "at": [
-        "charlotte-country-day:catalog.camps[3].gradeLabel"
-      ]
-    },
-    {
-      "t": "الاثنين–الجمعة · الاثنين–الخميس في أسبوع الأيام الـ 4",
-      "of": "4a0b1b32",
-      "at": [
-        "charlotte-country-day:catalog.camps[3].dayLabel",
-        "charlotte-country-day:catalog.camps[5].dayLabel"
-      ]
-    },
-    {
-      "t": "8–12 يونيو؛ 15–18 يونيو؛ 22–26 يونيو",
-      "of": "4971fb10",
-      "at": [
-        "charlotte-country-day:catalog.camps[3].weeks",
-        "charlotte-country-day:catalog.camps[5].weeks"
-      ]
-    },
-    {
-      "t": "مخيم المغامرة الزراعي في أسبوع 3 يوليو المختصر، بسعر أقل.",
-      "of": "d7f6e6b3",
-      "at": [
-        "charlotte-country-day:catalog.camps[4].desc"
-      ]
-    },
-    {
-      "t": "أسبوع 4 أيام",
-      "of": "1c5c2b72",
-      "at": [
-        "charlotte-country-day:catalog.camps[4].dayLabel",
-        "charlotte-country-day:catalog.camps[6].dayLabel",
-        "charlotte-country-day:catalog.camps[67].dayLabel",
-        "charlotte-country-day:catalog.camps[68].dayLabel",
-        "charlotte-country-day:catalog.camps[69].dayLabel",
-        "charlotte-country-day:catalog.camps[70].dayLabel",
-        "charlotte-country-day:catalog.camps[71].dayLabel"
-      ]
-    },
-    {
-      "t": "29 يونيو–2 يوليو",
-      "of": "a542fb6d",
-      "at": [
-        "charlotte-country-day:catalog.camps[4].weeks",
-        "charlotte-country-day:catalog.camps[6].weeks",
-        "charlotte-country-day:catalog.camps[67].weeks",
-        "charlotte-country-day:catalog.camps[71].weeks"
-      ]
-    },
-    {
-      "t": "مخيم المدرسة التقليدي ليوم كامل، يُقدَّم هنا في ثلاثة أسابيع، أحدها أسبوع Juneteenth المختصَر، إضافةً إلى أسبوع 3 يوليو المختصَر (مُدرَج على حدة).",
-      "of": "8b6b44d7",
-      "at": [
-        "charlotte-country-day:catalog.camps[5].desc"
-      ]
-    },
-    {
-      "t": "JK–الصف 5",
-      "of": "c61ef46d",
-      "at": [
-        "charlotte-country-day:catalog.camps[5].gradeLabel",
-        "charlotte-country-day:catalog.camps[6].gradeLabel",
-        "charlotte-country-day:catalog.camps[19].gradeLabel"
-      ]
-    },
-    {
-      "t": "المخيم التقليدي في أسبوع 3 يوليو المختصر.",
-      "of": "3c30c9a7",
-      "at": [
-        "charlotte-country-day:catalog.camps[6].desc"
-      ]
-    },
-    {
-      "t": "الخيار التقليدي الآخر ليوم كامل، يُقدَّم في أربعة أسابيع.",
-      "of": "1376b0e9",
-      "at": [
-        "charlotte-country-day:catalog.camps[7].desc"
-      ]
-    },
-    {
-      "t": "JK–الصف 4",
-      "of": "c51ef2da",
-      "at": [
-        "charlotte-country-day:catalog.camps[7].gradeLabel",
-        "charlotte-country-day:catalog.camps[18].gradeLabel",
-        "charlotte-country-day:catalog.camps[31].gradeLabel",
-        "charlotte-country-day:catalog.camps[54].gradeLabel",
-        "charlotte-country-day:catalog.camps[56].gradeLabel",
-        "charlotte-country-day:catalog.camps[57].gradeLabel",
-        "charlotte-country-day:catalog.camps[59].gradeLabel",
-        "charlotte-country-day:catalog.camps[60].gradeLabel",
-        "charlotte-country-day:catalog.camps[68].gradeLabel"
-      ]
-    },
-    {
-      "t": "1–5 يونيو؛ 6–10 يوليو؛ 13–17 يوليو؛ 20–24 يوليو",
-      "of": "4d50b96f",
-      "at": [
-        "charlotte-country-day:catalog.camps[7].weeks",
-        "charlotte-country-day:catalog.camps[18].weeks",
-        "charlotte-country-day:catalog.camps[56].weeks"
-      ]
-    },
-    {
-      "t": "مخيم اليوم الكامل للمرحلة المتوسطة.",
-      "of": "3cd4839b",
-      "at": [
-        "charlotte-country-day:catalog.camps[8].desc"
-      ]
-    },
-    {
-      "t": "الصف 5–الصف 8",
-      "of": "a0e97abf",
-      "at": [
-        "charlotte-country-day:catalog.camps[8].gradeLabel",
-        "charlotte-country-day:catalog.camps[27].gradeLabel",
-        "charlotte-country-day:catalog.camps[28].gradeLabel",
-        "charlotte-country-day:catalog.camps[30].gradeLabel",
-        "charlotte-country-day:catalog.camps[35].gradeLabel",
-        "charlotte-country-day:catalog.camps[49].gradeLabel"
-      ]
-    },
-    {
-      "t": "8–12 يونيو",
-      "of": "66d6879b",
-      "at": [
-        "charlotte-country-day:catalog.camps[8].weeks",
-        "charlotte-country-day:catalog.camps[15].weeks",
-        "charlotte-country-day:catalog.camps[21].weeks",
-        "charlotte-country-day:catalog.camps[26].weeks",
-        "charlotte-country-day:catalog.camps[28].weeks",
-        "charlotte-country-day:catalog.camps[29].weeks",
-        "charlotte-country-day:catalog.camps[30].weeks",
-        "charlotte-country-day:catalog.camps[31].weeks",
-        "charlotte-country-day:catalog.camps[32].weeks",
-        "charlotte-country-day:catalog.camps[40].weeks",
-        "charlotte-country-day:catalog.camps[47].weeks",
-        "charlotte-country-day:catalog.camps[48].weeks",
-        "charlotte-country-day:catalog.camps[53].weeks",
-        "charlotte-country-day:catalog.camps[60].weeks",
-        "charlotte-country-day:catalog.camps[61].weeks",
-        "charlotte-country-day:catalog.camps[62].weeks"
-      ]
-    },
-    {
-      "t": "مخيم ألعاب قوى ليوم كامل.",
-      "of": "f34c82f6",
-      "at": [
-        "charlotte-country-day:catalog.camps[9].desc"
-      ]
-    },
-    {
-      "t": "K–Grade 6",
-      "of": "ddc178bc",
-      "at": [
-        "charlotte-country-day:catalog.camps[9].gradeLabel",
-        "charlotte-country-day:catalog.camps[34].gradeLabel"
-      ]
-    },
-    {
-      "t": "1–5 يونيو",
-      "of": "e79d7870",
-      "at": [
-        "charlotte-country-day:catalog.camps[9].weeks"
-      ]
-    },
-    {
-      "t": "روبوتات وبرمجة ليوم كامل.",
-      "of": "b95b9589",
-      "at": [
-        "charlotte-country-day:catalog.camps[10].desc"
-      ]
-    },
-    {
-      "t": "يوم كامل (STEM)",
-      "of": "7c7c960e",
-      "at": [
-        "charlotte-country-day:catalog.camps[10].categoryLabel"
-      ]
-    },
-    {
-      "t": "6–10 يوليو",
-      "of": "b0758c4d",
-      "at": [
-        "charlotte-country-day:catalog.camps[10].weeks",
-        "charlotte-country-day:catalog.camps[42].weeks",
-        "charlotte-country-day:catalog.camps[55].weeks",
-        "charlotte-country-day:catalog.camps[65].weeks",
-        "trinity-episcopal:catalog.camps[38].weeks",
-        "trinity-episcopal:catalog.camps[39].weeks",
-        "trinity-episcopal:catalog.camps[40].weeks",
-        "trinity-episcopal:catalog.camps[41].weeks",
-        "trinity-episcopal:catalog.camps[42].weeks",
-        "trinity-episcopal:catalog.camps[43].weeks",
-        "trinity-episcopal:catalog.camps[44].weeks",
-        "trinity-episcopal:catalog.camps[45].weeks",
-        "trinity-episcopal:catalog.camps[46].weeks",
-        "trinity-episcopal:catalog.camps[47].weeks",
-        "trinity-episcopal:catalog.camps[48].weeks",
-        "trinity-episcopal:catalog.camps[49].weeks",
-        "trinity-episcopal:catalog.camps[50].weeks",
-        "trinity-episcopal:catalog.camps[51].weeks",
-        "trinity-episcopal:catalog.camps[52].weeks",
-        "trinity-episcopal:catalog.camps[53].weeks"
-      ]
-    },
-    {
-      "t": "مسرح غنائي ليوم كامل، يُقدَّم في أسبوعين.",
-      "of": "16083e1f",
-      "at": [
-        "charlotte-country-day:catalog.camps[11].desc"
-      ]
-    },
-    {
-      "t": "الصف 1–الصف 5",
-      "of": "df406cf4",
-      "at": [
-        "charlotte-country-day:catalog.camps[11].gradeLabel",
-        "charlotte-country-day:catalog.camps[14].gradeLabel",
-        "charlotte-country-day:catalog.camps[40].gradeLabel",
-        "charlotte-country-day:catalog.camps[41].gradeLabel",
-        "charlotte-country-day:catalog.camps[42].gradeLabel",
-        "charlotte-country-day:catalog.camps[61].gradeLabel",
-        "charlotte-country-day:catalog.camps[64].gradeLabel",
-        "charlotte-country-day:catalog.camps[65].gradeLabel",
-        "charlotte-country-day:catalog.camps[66].gradeLabel",
-        "charlotte-country-day:catalog.camps[67].gradeLabel",
-        "charlotte-country-day:catalog.camps[69].gradeLabel",
-        "charlotte-country-day:catalog.camps[71].gradeLabel"
-      ]
-    },
-    {
-      "t": "6–10 يوليو؛ 13–17 يوليو",
-      "of": "f4a6d26b",
-      "at": [
-        "charlotte-country-day:catalog.camps[11].weeks"
-      ]
-    },
-    {
-      "t": "مسرح ليوم كامل مع عضو هيئة تدريس محدّد بالاسم.",
-      "of": "e4a813fe",
-      "at": [
-        "charlotte-country-day:catalog.camps[12].desc"
-      ]
-    },
-    {
-      "t": "الصف 2–الصف 5",
-      "of": "43301f55",
-      "at": [
-        "charlotte-country-day:catalog.camps[12].gradeLabel",
-        "charlotte-country-day:catalog.camps[43].gradeLabel"
-      ]
-    },
-    {
-      "t": "22–26 يونيو",
-      "of": "2d1d6b8e",
-      "at": [
-        "charlotte-country-day:catalog.camps[12].weeks",
-        "charlotte-country-day:catalog.camps[13].weeks",
-        "charlotte-country-day:catalog.camps[24].weeks",
-        "charlotte-country-day:catalog.camps[34].weeks",
-        "charlotte-country-day:catalog.camps[35].weeks",
-        "charlotte-country-day:catalog.camps[50].weeks",
-        "charlotte-country-day:catalog.camps[52].weeks",
-        "trinity-episcopal:catalog.camps[13].weeks",
-        "trinity-episcopal:catalog.camps[14].weeks",
-        "trinity-episcopal:catalog.camps[15].weeks",
-        "trinity-episcopal:catalog.camps[16].weeks",
-        "trinity-episcopal:catalog.camps[17].weeks",
-        "trinity-episcopal:catalog.camps[18].weeks",
-        "trinity-episcopal:catalog.camps[19].weeks",
-        "trinity-episcopal:catalog.camps[20].weeks",
-        "trinity-episcopal:catalog.camps[21].weeks",
-        "trinity-episcopal:catalog.camps[22].weeks",
-        "trinity-episcopal:catalog.camps[23].weeks",
-        "trinity-episcopal:catalog.camps[24].weeks",
-        "trinity-episcopal:catalog.camps[25].weeks"
-      ]
-    },
-    {
-      "t": "دراجات جبلية ليوم كامل.",
-      "of": "0a322a4e",
-      "at": [
-        "charlotte-country-day:catalog.camps[13].desc"
-      ]
-    },
-    {
-      "t": "الصف 2–الصف 4",
-      "of": "42301dc2",
-      "at": [
-        "charlotte-country-day:catalog.camps[13].gradeLabel",
-        "charlotte-country-day:catalog.camps[47].gradeLabel"
-      ]
-    },
-    {
-      "t": "مخيم المسرح ليوم كامل في الأسبوع الختامي.",
-      "of": "bd173ceb",
-      "at": [
-        "charlotte-country-day:catalog.camps[14].desc"
-      ]
-    },
-    {
-      "t": "20–24 يوليو",
-      "of": "f1330710",
-      "at": [
-        "charlotte-country-day:catalog.camps[14].weeks",
-        "charlotte-country-day:catalog.camps[41].weeks",
-        "trinity-episcopal:catalog.camps[68].weeks",
-        "trinity-episcopal:catalog.camps[69].weeks",
-        "trinity-episcopal:catalog.camps[70].weeks",
-        "trinity-episcopal:catalog.camps[71].weeks",
-        "trinity-episcopal:catalog.camps[72].weeks",
-        "trinity-episcopal:catalog.camps[73].weeks",
-        "trinity-episcopal:catalog.camps[74].weeks",
-        "trinity-episcopal:catalog.camps[75].weeks",
-        "trinity-episcopal:catalog.camps[76].weeks",
-        "trinity-episcopal:catalog.camps[77].weeks",
-        "trinity-episcopal:catalog.camps[78].weeks",
-        "trinity-episcopal:catalog.camps[79].weeks",
-        "trinity-episcopal:catalog.camps[80].weeks",
-        "trinity-episcopal:catalog.camps[81].weeks",
-        "trinity-episcopal:catalog.camps[82].weeks"
-      ]
-    },
-    {
-      "t": "لطلاب السنة الأخيرة المرتقين فقط — الشريحة الأكاديمية المميّزة الوحيدة لدى المدرسة، وتُقدَّم صباحًا ومساءً في الأسبوع نفسه.",
-      "of": "8b54389a",
-      "at": [
-        "charlotte-country-day:catalog.camps[15].desc"
-      ]
-    },
-    {
-      "t": "صباحًا/مساءً (أكاديمي، مميّز)",
-      "of": "986ac01f",
-      "at": [
-        "charlotte-country-day:catalog.camps[15].categoryLabel"
-      ]
-    },
-    {
-      "t": "الصف 12–الصف 12",
-      "of": "a2aaff46",
-      "at": [
-        "charlotte-country-day:catalog.camps[15].gradeLabel"
-      ]
-    },
-    {
-      "t": "9 am–12 pm & 1–4 pm",
-      "of": "51675814",
-      "at": [
-        "charlotte-country-day:catalog.camps[15].hours"
-      ]
-    },
-    {
-      "t": "في Klein Aquatic Center. يتطلّب 25 ياردة سباحة حرة وظهر متواصلة؛ ونسبة المدرّبين \"5:1 على الأقل\".",
-      "of": "8c54f9ab",
-      "at": [
-        "charlotte-country-day:catalog.camps[16].desc"
-      ]
-    },
-    {
-      "t": "الأعمار 7–12",
-      "of": "4a24645e",
-      "at": [
-        "charlotte-country-day:catalog.camps[16].gradeLabel",
-        "charlotte-country-day:catalog.camps[17].gradeLabel"
-      ]
-    },
-    {
-      "t": "الاثنين–الجمعة",
-      "of": "d160867d",
-      "at": [
-        "charlotte-country-day:catalog.camps[16].dayLabel",
-        "charlotte-country-day:catalog.camps[17].dayLabel"
-      ]
-    },
-    {
-      "t": "التوصيل 8:45 am، الاصطحاب 5:00 pm",
-      "of": "39a71b3c",
-      "at": [
-        "charlotte-country-day:catalog.camps[16].hours"
-      ]
-    },
-    {
-      "t": "22–26 يونيو؛ 13–17 يوليو",
-      "of": "51885bdc",
-      "at": [
-        "charlotte-country-day:catalog.camps[16].weeks",
-        "charlotte-country-day:catalog.camps[17].weeks"
-      ]
-    },
-    {
-      "t": "خيار الرياضات المائية لنصف يوم، بسياسة إلغاء منفصلة خاصة به.",
-      "of": "a23f5e13",
-      "at": [
-        "charlotte-country-day:catalog.camps[17].desc"
-      ]
-    },
-    {
-      "t": "التوصيل 8:45 am، الاصطحاب 12:45 pm",
-      "of": "031b18b5",
-      "at": [
-        "charlotte-country-day:catalog.camps[17].hours"
-      ]
-    },
-    {
-      "t": "النصف الصباحي من المخيم التقليدي، يُقدَّم في أربعة أسابيع.",
-      "of": "081215f2",
-      "at": [
-        "charlotte-country-day:catalog.camps[18].desc"
-      ]
-    },
-    {
-      "t": "9 am–12 pm",
-      "of": "53a9f507",
-      "at": [
+        "charlotte-country-day:catalog.camps[14].hours",
         "charlotte-country-day:catalog.camps[18].hours",
         "charlotte-country-day:catalog.camps[19].hours",
         "charlotte-country-day:catalog.camps[20].hours",
         "charlotte-country-day:catalog.camps[21].hours",
-        "charlotte-country-day:catalog.camps[22].hours",
-        "charlotte-country-day:catalog.camps[23].hours",
-        "charlotte-country-day:catalog.camps[24].hours",
-        "charlotte-country-day:catalog.camps[25].hours",
-        "charlotte-country-day:catalog.camps[26].hours",
-        "charlotte-country-day:catalog.camps[27].hours",
-        "charlotte-country-day:catalog.camps[28].hours",
-        "charlotte-country-day:catalog.camps[29].hours",
         "charlotte-country-day:catalog.camps[30].hours",
         "charlotte-country-day:catalog.camps[31].hours",
         "charlotte-country-day:catalog.camps[32].hours",
@@ -9205,964 +8797,1481 @@
         "charlotte-country-day:catalog.camps[35].hours",
         "charlotte-country-day:catalog.camps[36].hours",
         "charlotte-country-day:catalog.camps[37].hours",
-        "charlotte-country-day:catalog.camps[38].hours",
         "charlotte-country-day:catalog.camps[39].hours",
         "charlotte-country-day:catalog.camps[40].hours",
         "charlotte-country-day:catalog.camps[41].hours",
-        "charlotte-country-day:catalog.camps[42].hours",
-        "charlotte-country-day:catalog.camps[43].hours",
-        "charlotte-country-day:catalog.camps[44].hours",
         "charlotte-country-day:catalog.camps[45].hours",
         "charlotte-country-day:catalog.camps[46].hours",
         "charlotte-country-day:catalog.camps[47].hours",
         "charlotte-country-day:catalog.camps[48].hours",
         "charlotte-country-day:catalog.camps[49].hours",
-        "charlotte-country-day:catalog.camps[50].hours",
-        "charlotte-country-day:catalog.camps[51].hours",
-        "charlotte-country-day:catalog.camps[52].hours",
-        "charlotte-country-day:catalog.camps[53].hours",
-        "charlotte-country-day:catalog.camps[54].hours",
         "charlotte-country-day:catalog.camps[55].hours",
-        "charlotte-country-day:catalog.camps[70].hours",
-        "charlotte-country-day:catalog.camps[71].hours"
-      ]
-    },
-    {
-      "t": "تنس صباحي، يُقدَّم في الأسبوعين الأولين.",
-      "of": "7c7c81cc",
-      "at": [
-        "charlotte-country-day:catalog.camps[19].desc"
-      ]
-    },
-    {
-      "t": "1–5 يونيو؛ 8–12 يونيو",
-      "of": "dd6e2101",
-      "at": [
-        "charlotte-country-day:catalog.camps[19].weeks"
-      ]
-    },
-    {
-      "t": "كرة سلة صباحية مع الطاقم التدريبي للمدرسة.",
-      "of": "375d56e1",
-      "at": [
-        "charlotte-country-day:catalog.camps[20].desc"
-      ]
-    },
-    {
-      "t": "K–Grade 7",
-      "of": "dec17a4f",
-      "at": [
-        "charlotte-country-day:catalog.camps[20].gradeLabel"
-      ]
-    },
-    {
-      "t": "1–5 يونيو؛ 6–10 يوليو",
-      "of": "950c50cf",
-      "at": [
-        "charlotte-country-day:catalog.camps[20].weeks"
-      ]
-    },
-    {
-      "t": "كرة قدم مع تدريب مخصّص لحرّاس المرمى.",
-      "of": "bc8660cc",
-      "at": [
-        "charlotte-country-day:catalog.camps[21].desc"
-      ]
-    },
-    {
-      "t": "K–Grade 8",
-      "of": "e3c1822e",
-      "at": [
-        "charlotte-country-day:catalog.camps[21].gradeLabel",
-        "charlotte-country-day:catalog.camps[22].gradeLabel",
-        "charlotte-country-day:catalog.camps[32].gradeLabel"
-      ]
-    },
-    {
-      "t": "مخيم كرة القدم العام، يُقدَّم في ثلاثة أسابيع. $230 في أسبوعَي الأربعة أيام، و$280 فيما عداهما.",
-      "of": "e96afce8",
-      "at": [
-        "charlotte-country-day:catalog.camps[22].desc"
-      ]
-    },
-    {
-      "t": "الاثنين–الجمعة · الاثنين–الخميس في أسابيع الأيام الـ 4",
-      "of": "d07be753",
-      "at": [
-        "charlotte-country-day:catalog.camps[22].dayLabel",
-        "charlotte-country-day:catalog.camps[33].dayLabel",
-        "charlotte-country-day:catalog.camps[39].dayLabel",
-        "charlotte-country-day:catalog.camps[49].dayLabel",
-        "charlotte-country-day:catalog.camps[54].dayLabel",
-        "charlotte-country-day:catalog.camps[57].dayLabel",
-        "charlotte-country-day:catalog.camps[59].dayLabel"
-      ]
-    },
-    {
-      "t": "15–18 يونيو؛ 13–17 يوليو؛ 20–24 يوليو",
-      "of": "ecebc3d9",
-      "at": [
-        "charlotte-country-day:catalog.camps[22].weeks"
-      ]
-    },
-    {
-      "t": "مخيم كرة قدم يديره شريك، يشمل من عمر 4 حتى الصف 8.",
-      "of": "a04c5907",
-      "at": [
-        "charlotte-country-day:catalog.camps[23].desc"
-      ]
-    },
-    {
-      "t": "عمر 4–Grade 8",
-      "of": "b003ec20",
-      "at": [
-        "charlotte-country-day:catalog.camps[23].gradeLabel",
-        "charlotte-country-day:catalog.camps[58].gradeLabel"
-      ]
-    },
-    {
-      "t": "22–26 يونيو؛ 6–10 يوليو",
-      "of": "ebb82755",
-      "at": [
-        "charlotte-country-day:catalog.camps[23].weeks",
-        "charlotte-country-day:catalog.camps[63].weeks"
-      ]
-    },
-    {
-      "t": "مصارعة عبر نطاق صفوف واسع.",
-      "of": "74cb11c8",
-      "at": [
-        "charlotte-country-day:catalog.camps[24].desc"
-      ]
-    },
-    {
-      "t": "الصف 1–الصف 8",
-      "of": "d4405ba3",
-      "at": [
-        "charlotte-country-day:catalog.camps[24].gradeLabel"
-      ]
-    },
-    {
-      "t": "هوكي الحقل، من K حتى الصف 9.",
-      "of": "92927172",
-      "at": [
-        "charlotte-country-day:catalog.camps[25].desc"
-      ]
-    },
-    {
-      "t": "K–Grade 9",
-      "of": "e4c183c1",
-      "at": [
-        "charlotte-country-day:catalog.camps[25].gradeLabel"
-      ]
-    },
-    {
-      "t": "13–17 يوليو",
-      "of": "c594af34",
-      "at": [
-        "charlotte-country-day:catalog.camps[25].weeks",
-        "charlotte-country-day:catalog.camps[43].weeks",
-        "charlotte-country-day:catalog.camps[44].weeks",
-        "charlotte-country-day:catalog.camps[64].weeks",
-        "charlotte-country-day:catalog.camps[66].weeks",
-        "trinity-episcopal:catalog.camps[54].weeks",
-        "trinity-episcopal:catalog.camps[55].weeks",
-        "trinity-episcopal:catalog.camps[56].weeks",
-        "trinity-episcopal:catalog.camps[57].weeks",
-        "trinity-episcopal:catalog.camps[58].weeks",
-        "trinity-episcopal:catalog.camps[59].weeks",
-        "trinity-episcopal:catalog.camps[60].weeks",
-        "trinity-episcopal:catalog.camps[61].weeks",
-        "trinity-episcopal:catalog.camps[62].weeks",
-        "trinity-episcopal:catalog.camps[63].weeks",
-        "trinity-episcopal:catalog.camps[64].weeks",
-        "trinity-episcopal:catalog.camps[65].weeks",
-        "trinity-episcopal:catalog.camps[66].weeks",
-        "trinity-episcopal:catalog.camps[67].weeks"
-      ]
-    },
-    {
-      "t": "لاكروس للبنات في الصفوف المتوسطة.",
-      "of": "79c306bb",
-      "at": [
-        "charlotte-country-day:catalog.camps[26].desc"
-      ]
-    },
-    {
-      "t": "الصف 2–الصف 6",
-      "of": "40301a9c",
-      "at": [
-        "charlotte-country-day:catalog.camps[26].gradeLabel"
-      ]
-    },
-    {
-      "t": "كرة سلة للبنات، تُقام لشريحتين مختلفتين من الصفوف في أسبوعين مختلفين.",
-      "of": "04d20c98",
-      "at": [
-        "charlotte-country-day:catalog.camps[27].desc"
-      ]
-    },
-    {
-      "t": "8–12 يونيو؛ 13–17 يوليو",
-      "of": "ff139ae1",
-      "at": [
-        "charlotte-country-day:catalog.camps[27].weeks"
-      ]
-    },
-    {
-      "t": "كرة طائرة للمرحلة المتوسطة.",
-      "of": "f032ff39",
-      "at": [
-        "charlotte-country-day:catalog.camps[28].desc"
-      ]
-    },
-    {
-      "t": "تشجيع رياضي للمرحلة المتوسطة.",
-      "of": "ec695ece",
-      "at": [
-        "charlotte-country-day:catalog.camps[29].desc"
-      ]
-    },
-    {
-      "t": "الصف 4–الصف 8",
-      "of": "ec0b7668",
-      "at": [
-        "charlotte-country-day:catalog.camps[29].gradeLabel"
-      ]
-    },
-    {
-      "t": "تدريب بيسبول متخصّص حسب المركز.",
-      "of": "76f11113",
-      "at": [
-        "charlotte-country-day:catalog.camps[30].desc"
-      ]
-    },
-    {
-      "t": "بيسبول لأصغر المشاركين سنًّا.",
-      "of": "c66946da",
-      "at": [
-        "charlotte-country-day:catalog.camps[31].desc"
-      ]
-    },
-    {
-      "t": "جري المسافات، من K حتى الصف 8.",
-      "of": "1b60f7ea",
-      "at": [
-        "charlotte-country-day:catalog.camps[32].desc"
-      ]
-    },
-    {
-      "t": "بيكلبول مع مدرّبين محدّدين بالاسم. $230 في أسبوعَي الأربعة أيام، و$280 فيما عداهما.",
-      "of": "8568eba4",
-      "at": [
-        "charlotte-country-day:catalog.camps[33].desc"
-      ]
-    },
-    {
-      "t": "الصف 2–الصف 7",
-      "of": "41301c2f",
-      "at": [
-        "charlotte-country-day:catalog.camps[33].gradeLabel"
-      ]
-    },
-    {
-      "t": "22–26 يونيو؛ 29 يونيو–2 يوليو",
-      "of": "b7da47f5",
-      "at": [
-        "charlotte-country-day:catalog.camps[33].weeks",
-        "charlotte-country-day:catalog.camps[54].weeks"
-      ]
-    },
-    {
-      "t": "كاراتيه يديره شريك.",
-      "of": "9554c0e5",
-      "at": [
-        "charlotte-country-day:catalog.camps[34].desc"
-      ]
-    },
-    {
-      "t": "نصف يوم الروبوتات والبرمجة للمرحلة المتوسطة.",
-      "of": "cb2d99ca",
-      "at": [
-        "charlotte-country-day:catalog.camps[35].desc"
-      ]
-    },
-    {
-      "t": "صباحًا (STEM)",
-      "of": "b93b412d",
-      "at": [
-        "charlotte-country-day:catalog.camps[35].categoryLabel",
-        "charlotte-country-day:catalog.camps[71].categoryLabel"
-      ]
-    },
-    {
-      "t": "علوم مقترنة بالكتب المصوّرة، للشريحة الأصغر سنًّا.",
-      "of": "2ee402c5",
-      "at": [
-        "charlotte-country-day:catalog.camps[36].desc"
-      ]
-    },
-    {
-      "t": "JK–الصف 2",
-      "of": "bf1ee968",
-      "at": [
-        "charlotte-country-day:catalog.camps[36].gradeLabel",
-        "charlotte-country-day:catalog.camps[63].gradeLabel"
-      ]
-    },
-    {
-      "t": "8–12 يونيو؛ 22–26 يونيو",
-      "of": "e5591b67",
-      "at": [
-        "charlotte-country-day:catalog.camps[36].weeks",
-        "charlotte-country-day:catalog.camps[46].weeks"
-      ]
-    },
-    {
-      "t": "إثراء مبكر في الرياضيات.",
-      "of": "274bfeff",
-      "at": [
-        "charlotte-country-day:catalog.camps[37].desc"
-      ]
-    },
-    {
-      "t": "JK–الصف 1",
-      "of": "c21eee21",
-      "at": [
-        "charlotte-country-day:catalog.camps[37].gradeLabel"
-      ]
-    },
-    {
-      "t": "8–12 يونيو؛ 20–24 يوليو",
-      "of": "56de35e5",
-      "at": [
-        "charlotte-country-day:catalog.camps[37].weeks"
-      ]
-    },
-    {
-      "t": "محو الأمية القرائية المبكرة، يُقدَّم في أربعة أسابيع منفصلة.",
-      "of": "a392397b",
-      "at": [
-        "charlotte-country-day:catalog.camps[38].desc"
-      ]
-    },
-    {
-      "t": "K–Grade 1",
-      "of": "dcc17729",
-      "at": [
-        "charlotte-country-day:catalog.camps[38].gradeLabel"
-      ]
-    },
-    {
-      "t": "8–12 يونيو؛ 22–26 يونيو؛ 6–10 يوليو؛ 20–24 يوليو",
-      "of": "5511bd4c",
-      "at": [
-        "charlotte-country-day:catalog.camps[38].weeks"
-      ]
-    },
-    {
-      "t": "أوسع نطاق صفوف في الكتالوج — من الصف 1 حتى 12. $230 في أسبوعَي الأربعة أيام، و$280 فيما عداهما.",
-      "of": "883f4c19",
-      "at": [
-        "charlotte-country-day:catalog.camps[39].desc"
-      ]
-    },
-    {
-      "t": "الصف 1–الصف 12",
-      "of": "c061846e",
-      "at": [
-        "charlotte-country-day:catalog.camps[39].gradeLabel"
-      ]
-    },
-    {
-      "t": "8–12 يونيو؛ 15–18 يونيو",
-      "of": "0125086c",
-      "at": [
-        "charlotte-country-day:catalog.camps[39].weeks",
-        "charlotte-country-day:catalog.camps[49].weeks"
-      ]
-    },
-    {
-      "t": "علوم عامة واختراع.",
-      "of": "b55ba334",
-      "at": [
-        "charlotte-country-day:catalog.camps[40].desc"
-      ]
-    },
-    {
-      "t": "علوم تطبيقية بتجارب فوضوية.",
-      "of": "b3299ade",
-      "at": [
-        "charlotte-country-day:catalog.camps[41].desc"
-      ]
-    },
-    {
-      "t": "الأدلّة الجنائية وفكّ الشيفرات.",
-      "of": "b5fac0b6",
-      "at": [
-        "charlotte-country-day:catalog.camps[42].desc"
-      ]
-    },
-    {
-      "t": "البناء والصناعة اليدوية.",
-      "of": "7109ef41",
-      "at": [
-        "charlotte-country-day:catalog.camps[43].desc"
-      ]
-    },
-    {
-      "t": "علوم لأصغر المشاركين سنًّا.",
-      "of": "4ee8531a",
-      "at": [
-        "charlotte-country-day:catalog.camps[44].desc"
-      ]
-    },
-    {
-      "t": "عمر 4–Grade 1",
-      "of": "b903fa4b",
-      "at": [
-        "charlotte-country-day:catalog.camps[44].gradeLabel",
-        "charlotte-country-day:catalog.camps[50].gradeLabel",
-        "charlotte-country-day:catalog.camps[51].gradeLabel"
-      ]
-    },
-    {
-      "t": "مخيم صناعة يدوية مع عضو هيئة تدريس محدّد بالاسم، يُقام لشريحتين من الصفوف في أسبوعين مختلفين.",
-      "of": "74a698f0",
-      "at": [
-        "charlotte-country-day:catalog.camps[45].desc"
-      ]
-    },
-    {
-      "t": "الصف 1–الصف 2",
-      "of": "de406b61",
-      "at": [
-        "charlotte-country-day:catalog.camps[45].gradeLabel"
-      ]
-    },
-    {
-      "t": "مخيم طهي بموضوع عالمي.",
-      "of": "50b7d111",
-      "at": [
-        "charlotte-country-day:catalog.camps[46].desc"
-      ]
-    },
-    {
-      "t": "الصف 1–الصف 3",
-      "of": "dd4069ce",
-      "at": [
-        "charlotte-country-day:catalog.camps[46].gradeLabel"
-      ]
-    },
-    {
-      "t": "الكتابة الإبداعية ورواية القصص.",
-      "of": "77678179",
-      "at": [
-        "charlotte-country-day:catalog.camps[47].desc"
-      ]
-    },
-    {
-      "t": "مسرح لأصغر المشاركين سنًّا على الإطلاق.",
-      "of": "52b727fe",
-      "at": [
-        "charlotte-country-day:catalog.camps[48].desc"
-      ]
-    },
-    {
-      "t": "عمر 4–K",
-      "of": "c7728de6",
-      "at": [
-        "charlotte-country-day:catalog.camps[48].gradeLabel"
-      ]
-    },
-    {
-      "t": "مخيم غناء، يُقام لشريحتين من الصفوف في أسبوعين مختلفين. $230 في أسبوعَي الأربعة أيام، و$280 فيما عداهما.",
-      "of": "73e9ae92",
-      "at": [
-        "charlotte-country-day:catalog.camps[49].desc"
-      ]
-    },
-    {
-      "t": "يُقام بالشراكة مع Charlotte Ballet Academy.",
-      "of": "a0481fe7",
-      "at": [
-        "charlotte-country-day:catalog.camps[50].desc"
-      ]
-    },
-    {
-      "t": "الحركة والموسيقى، يُقدَّم صباحًا ومساءً.",
-      "of": "f493c542",
-      "at": [
-        "charlotte-country-day:catalog.camps[51].desc"
-      ]
-    },
-    {
-      "t": "22–26 يونيو؛ 20–24 يوليو",
-      "of": "50a0ba68",
-      "at": [
-        "charlotte-country-day:catalog.camps[51].weeks"
-      ]
-    },
-    {
-      "t": "الحِرَف والتصميم.",
-      "of": "64d29b44",
-      "at": [
-        "charlotte-country-day:catalog.camps[52].desc"
-      ]
-    },
-    {
-      "t": "الخَرَز والمجوهرات للشريحة الأصغر سنًّا.",
-      "of": "3841c5f0",
-      "at": [
-        "charlotte-country-day:catalog.camps[53].desc"
-      ]
-    },
-    {
-      "t": "K–Grade 2",
-      "of": "d9c17270",
-      "at": [
-        "charlotte-country-day:catalog.camps[53].gradeLabel"
-      ]
-    },
-    {
-      "t": "باقة رياضات متعدّدة. $230 في أسبوعَي الأربعة أيام، و$280 فيما عداهما.",
-      "of": "241e46cf",
-      "at": [
-        "charlotte-country-day:catalog.camps[54].desc"
-      ]
-    },
-    {
-      "t": "مخيم بموضوع محدّد للشريحة الأصغر سنًّا.",
-      "of": "8ff8de4f",
-      "at": [
-        "charlotte-country-day:catalog.camps[55].desc"
-      ]
-    },
-    {
-      "t": "K–Grade 3",
-      "of": "dac17403",
-      "at": [
-        "charlotte-country-day:catalog.camps[55].gradeLabel",
-        "charlotte-country-day:catalog.camps[70].gradeLabel"
-      ]
-    },
-    {
-      "t": "النصف المسائي من المخيم التقليدي.",
-      "of": "8c4906b1",
-      "at": [
-        "charlotte-country-day:catalog.camps[56].desc"
-      ]
-    },
-    {
-      "t": "1–4 pm",
-      "of": "3dd9ed1a",
-      "at": [
         "charlotte-country-day:catalog.camps[56].hours",
         "charlotte-country-day:catalog.camps[57].hours",
         "charlotte-country-day:catalog.camps[58].hours",
-        "charlotte-country-day:catalog.camps[59].hours",
-        "charlotte-country-day:catalog.camps[60].hours",
-        "charlotte-country-day:catalog.camps[61].hours",
         "charlotte-country-day:catalog.camps[62].hours",
         "charlotte-country-day:catalog.camps[63].hours",
         "charlotte-country-day:catalog.camps[64].hours",
         "charlotte-country-day:catalog.camps[65].hours",
         "charlotte-country-day:catalog.camps[66].hours",
         "charlotte-country-day:catalog.camps[67].hours",
-        "charlotte-country-day:catalog.camps[68].hours",
-        "charlotte-country-day:catalog.camps[69].hours"
+        "charlotte-country-day:catalog.camps[71].hours",
+        "charlotte-country-day:catalog.camps[72].hours",
+        "charlotte-country-day:catalog.camps[73].hours",
+        "charlotte-country-day:catalog.camps[74].hours",
+        "charlotte-country-day:catalog.camps[75].hours",
+        "charlotte-country-day:catalog.camps[76].hours",
+        "charlotte-country-day:catalog.camps[77].hours",
+        "charlotte-country-day:catalog.camps[78].hours",
+        "charlotte-country-day:catalog.camps[79].hours",
+        "charlotte-country-day:catalog.camps[80].hours",
+        "charlotte-country-day:catalog.camps[81].hours",
+        "charlotte-country-day:catalog.camps[82].hours",
+        "charlotte-country-day:catalog.camps[83].hours",
+        "charlotte-country-day:catalog.camps[84].hours",
+        "charlotte-country-day:catalog.camps[85].hours",
+        "charlotte-country-day:catalog.camps[86].hours",
+        "charlotte-country-day:catalog.camps[87].hours",
+        "charlotte-country-day:catalog.camps[88].hours"
       ]
     },
     {
-      "t": "أكثر مخيمات الكتالوج تكرارًا — يُقدَّم في سبعة من الأسابيع الثمانية. $230 في أسبوعَي الأربعة أيام، و$280 فيما عداهما.",
-      "of": "563634ce",
+      "t": "7–11 يونيو، 12–16 يوليو، 19–23 يوليو، 26–30 يوليو",
+      "of": "9b2026c8",
+      "at": [
+        "charlotte-country-day:catalog.camps[0].weeks",
+        "charlotte-country-day:catalog.camps[2].weeks"
+      ]
+    },
+    {
+      "t": "يطهو المشاركون أطعمة من حول العالم ويتعرّفون على البلدان التي جاءت منها.",
+      "of": "acccc4ac",
+      "at": [
+        "charlotte-country-day:catalog.camps[1].desc"
+      ]
+    },
+    {
+      "t": "الصفوف 1–4",
+      "of": "c3d4535d",
+      "at": [
+        "charlotte-country-day:catalog.camps[1].gradeLabel",
+        "charlotte-country-day:catalog.camps[10].gradeLabel",
+        "charlotte-country-day:catalog.camps[14].gradeLabel",
+        "charlotte-country-day:catalog.camps[15].gradeLabel",
+        "charlotte-country-day:catalog.camps[16].gradeLabel",
+        "charlotte-country-day:catalog.camps[17].gradeLabel",
+        "charlotte-country-day:catalog.camps[18].gradeLabel",
+        "charlotte-country-day:catalog.camps[19].gradeLabel",
+        "charlotte-country-day:catalog.camps[21].gradeLabel",
+        "charlotte-country-day:catalog.camps[23].gradeLabel",
+        "charlotte-country-day:catalog.camps[24].gradeLabel",
+        "charlotte-country-day:catalog.camps[25].gradeLabel",
+        "charlotte-country-day:catalog.camps[26].gradeLabel",
+        "charlotte-country-day:catalog.camps[28].gradeLabel",
+        "charlotte-country-day:catalog.camps[30].gradeLabel",
+        "charlotte-country-day:catalog.camps[31].gradeLabel",
+        "charlotte-country-day:catalog.camps[32].gradeLabel",
+        "charlotte-country-day:catalog.camps[33].gradeLabel",
+        "charlotte-country-day:catalog.camps[34].gradeLabel",
+        "charlotte-country-day:catalog.camps[35].gradeLabel",
+        "charlotte-country-day:catalog.camps[36].gradeLabel",
+        "charlotte-country-day:catalog.camps[37].gradeLabel",
+        "charlotte-country-day:catalog.camps[38].gradeLabel",
+        "charlotte-country-day:catalog.camps[40].gradeLabel",
+        "charlotte-country-day:catalog.camps[41].gradeLabel",
+        "charlotte-country-day:catalog.camps[42].gradeLabel",
+        "charlotte-country-day:catalog.camps[43].gradeLabel",
+        "charlotte-country-day:catalog.camps[44].gradeLabel",
+        "charlotte-country-day:catalog.camps[52].gradeLabel",
+        "charlotte-country-day:catalog.camps[54].gradeLabel",
+        "charlotte-country-day:catalog.camps[71].gradeLabel",
+        "charlotte-country-day:catalog.camps[72].gradeLabel"
+      ]
+    },
+    {
+      "t": "7–11 يونيو، 21–25 يونيو، 28 يونيو–2 يوليو",
+      "of": "3a56fb1f",
+      "at": [
+        "charlotte-country-day:catalog.camps[1].weeks",
+        "charlotte-country-day:catalog.camps[3].weeks"
+      ]
+    },
+    {
+      "t": "1–4 pm",
+      "of": "3dd9ed1a",
+      "at": [
+        "charlotte-country-day:catalog.camps[2].hours",
+        "charlotte-country-day:catalog.camps[15].hours",
+        "charlotte-country-day:catalog.camps[16].hours",
+        "charlotte-country-day:catalog.camps[17].hours",
+        "charlotte-country-day:catalog.camps[22].hours",
+        "charlotte-country-day:catalog.camps[23].hours",
+        "charlotte-country-day:catalog.camps[24].hours",
+        "charlotte-country-day:catalog.camps[25].hours",
+        "charlotte-country-day:catalog.camps[26].hours",
+        "charlotte-country-day:catalog.camps[27].hours",
+        "charlotte-country-day:catalog.camps[42].hours",
+        "charlotte-country-day:catalog.camps[43].hours",
+        "charlotte-country-day:catalog.camps[44].hours",
+        "charlotte-country-day:catalog.camps[50].hours",
+        "charlotte-country-day:catalog.camps[51].hours",
+        "charlotte-country-day:catalog.camps[59].hours",
+        "charlotte-country-day:catalog.camps[60].hours",
+        "charlotte-country-day:catalog.camps[68].hours",
+        "charlotte-country-day:catalog.camps[69].hours",
+        "charlotte-country-day:catalog.camps[89].hours",
+        "charlotte-country-day:catalog.camps[90].hours",
+        "charlotte-country-day:catalog.camps[91].hours"
+      ]
+    },
+    {
+      "t": "مخيم اليوم الكامل التقليدي: صيد السمك والرياضة والفنون والحِرَف وأيام بموضوعات محدّدة وعرض للمواهب.",
+      "of": "ca0bb5a2",
+      "at": [
+        "charlotte-country-day:catalog.camps[3].desc",
+        "charlotte-country-day:catalog.camps[4].desc"
+      ]
+    },
+    {
+      "t": "الصفوف JK–5",
+      "of": "1dc7b228",
+      "at": [
+        "charlotte-country-day:catalog.camps[3].gradeLabel",
+        "charlotte-country-day:catalog.camps[4].gradeLabel",
+        "charlotte-country-day:catalog.camps[5].gradeLabel",
+        "charlotte-country-day:catalog.camps[6].gradeLabel"
+      ]
+    },
+    {
+      "t": "8:30 am–4 pm",
+      "of": "894068a4",
+      "at": [
+        "charlotte-country-day:catalog.camps[3].hours",
+        "charlotte-country-day:catalog.camps[4].hours",
+        "charlotte-country-day:catalog.camps[5].hours",
+        "charlotte-country-day:catalog.camps[6].hours",
+        "charlotte-country-day:catalog.camps[7].hours",
+        "charlotte-country-day:catalog.camps[8].hours",
+        "charlotte-country-day:catalog.camps[9].hours",
+        "charlotte-country-day:catalog.camps[28].hours",
+        "charlotte-country-day:catalog.camps[29].hours",
+        "charlotte-country-day:catalog.camps[38].hours",
+        "charlotte-country-day:catalog.camps[52].hours",
+        "charlotte-country-day:catalog.camps[53].hours",
+        "charlotte-country-day:catalog.camps[54].hours",
+        "charlotte-country-day:catalog.camps[61].hours",
+        "charlotte-country-day:catalog.camps[70].hours"
+      ]
+    },
+    {
+      "t": "أسبوع 4 أيام",
+      "of": "1c5c2b72",
+      "at": [
+        "charlotte-country-day:catalog.camps[4].dayLabel",
+        "charlotte-country-day:catalog.camps[6].dayLabel",
+        "charlotte-country-day:catalog.camps[9].dayLabel",
+        "charlotte-country-day:catalog.camps[16].dayLabel",
+        "charlotte-country-day:catalog.camps[19].dayLabel",
+        "charlotte-country-day:catalog.camps[21].dayLabel",
+        "charlotte-country-day:catalog.camps[25].dayLabel",
+        "charlotte-country-day:catalog.camps[28].dayLabel",
+        "charlotte-country-day:catalog.camps[33].dayLabel",
+        "charlotte-country-day:catalog.camps[36].dayLabel",
+        "charlotte-country-day:catalog.camps[43].dayLabel",
+        "charlotte-country-day:catalog.camps[46].dayLabel",
+        "charlotte-country-day:catalog.camps[48].dayLabel",
+        "charlotte-country-day:catalog.camps[51].dayLabel",
+        "charlotte-country-day:catalog.camps[56].dayLabel",
+        "charlotte-country-day:catalog.camps[62].dayLabel",
+        "charlotte-country-day:catalog.camps[65].dayLabel",
+        "charlotte-country-day:catalog.camps[69].dayLabel",
+        "charlotte-country-day:catalog.camps[78].dayLabel",
+        "charlotte-country-day:catalog.camps[79].dayLabel",
+        "charlotte-country-day:catalog.camps[85].dayLabel"
+      ]
+    },
+    {
+      "t": "14–17 يونيو*",
+      "of": "370d57a3",
+      "at": [
+        "charlotte-country-day:catalog.camps[4].weeks",
+        "charlotte-country-day:catalog.camps[6].weeks",
+        "charlotte-country-day:catalog.camps[16].weeks",
+        "charlotte-country-day:catalog.camps[19].weeks",
+        "charlotte-country-day:catalog.camps[28].weeks",
+        "charlotte-country-day:catalog.camps[33].weeks",
+        "charlotte-country-day:catalog.camps[46].weeks",
+        "charlotte-country-day:catalog.camps[51].weeks",
+        "charlotte-country-day:catalog.camps[56].weeks",
+        "charlotte-country-day:catalog.camps[62].weeks",
+        "charlotte-country-day:catalog.camps[79].weeks",
+        "charlotte-country-day:catalog.camps[85].weeks"
+      ]
+    },
+    {
+      "t": "ركوب المهور، والحيوانات، والحصاد، ووجبات خفيفة من المزرعة في La Finca، وهي مزرعة في Richburg بولاية ساوث كارولاينا. ينتقل المشاركون إليها بالحافلة.",
+      "of": "420c18ab",
+      "at": [
+        "charlotte-country-day:catalog.camps[5].desc",
+        "charlotte-country-day:catalog.camps[6].desc"
+      ]
+    },
+    {
+      "t": "7–11 يونيو، 21–25 يونيو",
+      "of": "9d047f68",
+      "at": [
+        "charlotte-country-day:catalog.camps[5].weeks",
+        "charlotte-country-day:catalog.camps[11].weeks",
+        "charlotte-country-day:catalog.camps[13].weeks"
+      ]
+    },
+    {
+      "t": "رحلات خارجية لطلاب المرحلة المتوسطة: المشي لمسافات طويلة، وركوب الدراجات على المسارات، والسباحة في المحاجر، والتجديف بالكاياك، والتجديف وقوفًا على اللوح. ويُقام المخيم للعام الخامس عشر.",
+      "of": "38e109b5",
+      "at": [
+        "charlotte-country-day:catalog.camps[7].desc"
+      ]
+    },
+    {
+      "t": "الصفوف 5–8",
+      "of": "0bea3f5d",
+      "at": [
+        "charlotte-country-day:catalog.camps[7].gradeLabel",
+        "charlotte-country-day:catalog.camps[53].gradeLabel",
+        "charlotte-country-day:catalog.camps[73].gradeLabel",
+        "charlotte-country-day:catalog.camps[81].gradeLabel",
+        "charlotte-country-day:catalog.camps[82].gradeLabel",
+        "charlotte-country-day:catalog.camps[83].gradeLabel",
+        "charlotte-country-day:catalog.camps[84].gradeLabel",
+        "charlotte-country-day:catalog.camps[87].gradeLabel",
+        "charlotte-country-day:catalog.camps[91].gradeLabel"
+      ]
+    },
+    {
+      "t": "7–11 يونيو",
+      "of": "f9c432c3",
+      "at": [
+        "charlotte-country-day:catalog.camps[7].weeks",
+        "charlotte-country-day:catalog.camps[12].weeks",
+        "charlotte-country-day:catalog.camps[30].weeks",
+        "charlotte-country-day:catalog.camps[31].weeks",
+        "charlotte-country-day:catalog.camps[39].weeks",
+        "charlotte-country-day:catalog.camps[45].weeks",
+        "charlotte-country-day:catalog.camps[58].weeks",
+        "charlotte-country-day:catalog.camps[60].weeks",
+        "charlotte-country-day:catalog.camps[61].weeks",
+        "charlotte-country-day:catalog.camps[71].weeks",
+        "charlotte-country-day:catalog.camps[72].weeks",
+        "charlotte-country-day:catalog.camps[76].weeks",
+        "charlotte-country-day:catalog.camps[80].weeks",
+        "charlotte-country-day:catalog.camps[81].weeks",
+        "charlotte-country-day:catalog.camps[84].weeks",
+        "charlotte-country-day:catalog.camps[89].weeks"
+      ]
+    },
+    {
+      "t": "مخيم اليوم الكامل الرئيسي الجديد لدى المدرسة، بموضوع مختلف كل أسبوع.",
+      "of": "5b7075d1",
+      "at": [
+        "charlotte-country-day:catalog.camps[8].desc",
+        "charlotte-country-day:catalog.camps[9].desc"
+      ]
+    },
+    {
+      "t": "الصفوف JK–6",
+      "of": "20c7b6e1",
+      "at": [
+        "charlotte-country-day:catalog.camps[8].gradeLabel",
+        "charlotte-country-day:catalog.camps[9].gradeLabel"
+      ]
+    },
+    {
+      "t": "12–16 يوليو، 19–23 يوليو، 26–30 يوليو، 2–6 أغسطس، 9–13 أغسطس",
+      "of": "1e454a2b",
+      "at": [
+        "charlotte-country-day:catalog.camps[8].weeks"
+      ]
+    },
+    {
+      "t": "1–5 يونيو*، 6–9 يوليو*",
+      "of": "f53bd3b2",
+      "at": [
+        "charlotte-country-day:catalog.camps[9].weeks"
+      ]
+    },
+    {
+      "t": "يؤدي المشاركون دور الطبيب الصغير بسمّاعات طبية حقيقية وصور أشعة سينية وضمادات، ويأخذون أدواتهم إلى المنزل. بقيادة Kodely.",
+      "of": "5cf5ef08",
+      "at": [
+        "charlotte-country-day:catalog.camps[10].desc"
+      ]
+    },
+    {
+      "t": "7–11 يونيو، 21–25 يونيو، 19–23 يوليو",
+      "of": "35086b9e",
+      "at": [
+        "charlotte-country-day:catalog.camps[10].weeks"
+      ]
+    },
+    {
+      "t": "قصص مقترنة بمشاريع عملية في العلوم والتكنولوجيا والهندسة والرياضيات.",
+      "of": "7965a6d3",
+      "at": [
+        "charlotte-country-day:catalog.camps[11].desc"
+      ]
+    },
+    {
+      "t": "الصفوف JK–1",
+      "of": "21c7b874",
+      "at": [
+        "charlotte-country-day:catalog.camps[11].gradeLabel",
+        "charlotte-country-day:catalog.camps[12].gradeLabel",
+        "charlotte-country-day:catalog.camps[13].gradeLabel",
+        "charlotte-country-day:catalog.camps[39].gradeLabel",
+        "charlotte-country-day:catalog.camps[50].gradeLabel",
+        "charlotte-country-day:catalog.camps[51].gradeLabel",
+        "charlotte-country-day:catalog.camps[59].gradeLabel",
+        "charlotte-country-day:catalog.camps[67].gradeLabel"
+      ]
+    },
+    {
+      "t": "أسبوع من التجارب العملية وحلّ المشكلات للبنات.",
+      "of": "7656ecc2",
+      "at": [
+        "charlotte-country-day:catalog.camps[12].desc"
+      ]
+    },
+    {
+      "t": "أسبوع من القصص والألعاب والحِرَف واللقاءات المباشرة مع الحيوانات.",
+      "of": "ff337116",
+      "at": [
+        "charlotte-country-day:catalog.camps[13].desc"
+      ]
+    },
+    {
+      "t": "السلامة في المختبر ومهارات مختبرية حقيقية أثناء صنع السلايم وإبداعات تتوهّج في الظلام. من Mad Science.",
+      "of": "0dcbda69",
+      "at": [
+        "charlotte-country-day:catalog.camps[14].desc"
+      ]
+    },
+    {
+      "t": "19–23 يوليو",
+      "of": "b65c1c8b",
+      "at": [
+        "charlotte-country-day:catalog.camps[14].weeks",
+        "charlotte-country-day:catalog.camps[17].weeks",
+        "charlotte-country-day:catalog.camps[66].weeks",
+        "charlotte-country-day:catalog.camps[70].weeks"
+      ]
+    },
+    {
+      "t": "تبني الفرق آلات تفاعل متسلسل عملاقة وتعرضها على الأُسر في نهاية الأسبوع. بقيادة Kodely.",
+      "of": "2c12aa25",
+      "at": [
+        "charlotte-country-day:catalog.camps[15].desc",
+        "charlotte-country-day:catalog.camps[16].desc"
+      ]
+    },
+    {
+      "t": "21–25 يونيو، 12–16 يوليو، 26–30 يوليو",
+      "of": "6a676943",
+      "at": [
+        "charlotte-country-day:catalog.camps[15].weeks"
+      ]
+    },
+    {
+      "t": "تفاعلات كيميائية مقزّزة، وبصمات الأصابع، والحمض النووي، وكيف تعمل أعضاء الجسم. من Mad Science.",
+      "of": "7dc2c1f0",
+      "at": [
+        "charlotte-country-day:catalog.camps[17].desc"
+      ]
+    },
+    {
+      "t": "يبني المشاركون روبوتات متحرّكة بمحرّكات وتروس وبكرات، ويحتفظون بما يصنعونه. بقيادة Kodely.",
+      "of": "3aa00180",
+      "at": [
+        "charlotte-country-day:catalog.camps[18].desc",
+        "charlotte-country-day:catalog.camps[19].desc"
+      ]
+    },
+    {
+      "t": "28 يونيو–2 يوليو، 12–16 يوليو",
+      "of": "8249217f",
+      "at": [
+        "charlotte-country-day:catalog.camps[18].weeks"
+      ]
+    },
+    {
+      "t": "السلامة في التعامل مع الصواريخ، وتصاميم صواريخ متعدّدة، وإطلاقها بمحرّكات مائية ومحرّكات وقود صلب. من Mad Science.",
+      "of": "156bc61b",
+      "at": [
+        "charlotte-country-day:catalog.camps[20].desc"
+      ]
+    },
+    {
+      "t": "الصفوف 3–4",
+      "of": "d610c9d3",
+      "at": [
+        "charlotte-country-day:catalog.camps[20].gradeLabel",
+        "charlotte-country-day:catalog.camps[22].gradeLabel",
+        "charlotte-country-day:catalog.camps[27].gradeLabel",
+        "charlotte-country-day:catalog.camps[61].gradeLabel"
+      ]
+    },
+    {
+      "t": "21–25 يونيو",
+      "of": "b36ee992",
+      "at": [
+        "charlotte-country-day:catalog.camps[20].weeks",
+        "charlotte-country-day:catalog.camps[23].weeks",
+        "charlotte-country-day:catalog.camps[29].weeks",
+        "charlotte-country-day:catalog.camps[40].weeks",
+        "charlotte-country-day:catalog.camps[73].weeks",
+        "charlotte-country-day:catalog.camps[87].weeks"
+      ]
+    },
+    {
+      "t": "تاريخ السفر إلى الفضاء والصواريخ بجميع أنواعها، مع صاروخ يأخذه المشارك إلى المنزل. من Mad Science.",
+      "of": "670ef693",
+      "at": [
+        "charlotte-country-day:catalog.camps[21].desc"
+      ]
+    },
+    {
+      "t": "6–9 يوليو*",
+      "of": "d0625a35",
+      "at": [
+        "charlotte-country-day:catalog.camps[21].weeks",
+        "charlotte-country-day:catalog.camps[25].weeks",
+        "charlotte-country-day:catalog.camps[48].weeks",
+        "charlotte-country-day:catalog.camps[65].weeks"
+      ]
+    },
+    {
+      "t": "الجاذبية والقصور الذاتي وقوى أخرى، تُستكشف من خلال مشاريع بناء عملية. من Mad Science.",
+      "of": "12d4a6ac",
+      "at": [
+        "charlotte-country-day:catalog.camps[22].desc"
+      ]
+    },
+    {
+      "t": "12–16 يونيو",
+      "of": "e916f6b2",
+      "at": [
+        "charlotte-country-day:catalog.camps[22].weeks"
+      ]
+    },
+    {
+      "t": "العلوم تلتقي بالفن: الآلات البسيطة والتفاعلات الكيميائية والمجموعة الشمسية. من Mad Science.",
+      "of": "047df546",
+      "at": [
+        "charlotte-country-day:catalog.camps[23].desc"
+      ]
+    },
+    {
+      "t": "يخترع المشاركون لعبة، ويبنون نموذجًا عاملًا لها، ويعرضونها على لجنة من “أسماك القرش”. بقيادة Kodely.",
+      "of": "a65cbb54",
+      "at": [
+        "charlotte-country-day:catalog.camps[24].desc",
+        "charlotte-country-day:catalog.camps[25].desc"
+      ]
+    },
+    {
+      "t": "7–11 يونيو، 28 يونيو–2 يوليو، 19–23 يوليو",
+      "of": "ca333896",
+      "at": [
+        "charlotte-country-day:catalog.camps[24].weeks"
+      ]
+    },
+    {
+      "t": "تجارب ومشاريع بناء عن الأرض والطبيعة والهندسة. من Mad Science.",
+      "of": "989fe314",
+      "at": [
+        "charlotte-country-day:catalog.camps[26].desc"
+      ]
+    },
+    {
+      "t": "28 يونيو–2 يوليو",
+      "of": "a1f9e216",
+      "at": [
+        "charlotte-country-day:catalog.camps[26].weeks",
+        "charlotte-country-day:catalog.camps[32].weeks",
+        "charlotte-country-day:catalog.camps[34].weeks",
+        "charlotte-country-day:catalog.camps[41].weeks",
+        "charlotte-country-day:catalog.camps[47].weeks",
+        "charlotte-country-day:catalog.camps[68].weeks"
+      ]
+    },
+    {
+      "t": "أجهزة الاستشعار والدوائر الكهربائية والروبوتات، وفي الختام روبوت عامل يأخذه المشارك إلى المنزل. من Mad Science.",
+      "of": "01d5370e",
+      "at": [
+        "charlotte-country-day:catalog.camps[27].desc"
+      ]
+    },
+    {
+      "t": "12–16 يوليو",
+      "of": "3eca77d0",
+      "at": [
+        "charlotte-country-day:catalog.camps[27].weeks",
+        "charlotte-country-day:catalog.camps[37].weeks",
+        "charlotte-country-day:catalog.camps[44].weeks",
+        "charlotte-country-day:catalog.camps[49].weeks",
+        "charlotte-country-day:catalog.camps[88].weeks"
+      ]
+    },
+    {
+      "t": "يصمّم المشاركون شارة مهمة فضائية، ويتدرّبون كروّاد الفضاء، ويحلّون مشكلات هندسية ضمن فرق. من Mad Science.",
+      "of": "4c66eb44",
+      "at": [
+        "charlotte-country-day:catalog.camps[28].desc"
+      ]
+    },
+    {
+      "t": "نصف يوم للرياضيات ونصف يوم للروبوتات والبرمجة، مع سباق أو معركة روبوتات في نهاية الأسبوع.",
+      "of": "ec8f44b6",
+      "at": [
+        "charlotte-country-day:catalog.camps[29].desc"
+      ]
+    },
+    {
+      "t": "الصفوف 1–6",
+      "of": "c1d45037",
+      "at": [
+        "charlotte-country-day:catalog.camps[29].gradeLabel"
+      ]
+    },
+    {
+      "t": "استراتيجية الشطرنج لكل مرحلة من مراحل اللعبة، وتُختتم ببطولة ودّية.",
+      "of": "0a66f569",
+      "at": [
+        "charlotte-country-day:catalog.camps[30].desc"
+      ]
+    },
+    {
+      "t": "يستخدم المشاركون “العالقون” على جزيرة متخيَّلة العلومَ للعثور على الماء وبناء الملاجئ والتخطيط للهروب. من Mad Science.",
+      "of": "831aec31",
+      "at": [
+        "charlotte-country-day:catalog.camps[31].desc"
+      ]
+    },
+    {
+      "t": "حِرَف Pokémon وألعاب حركية ولعب للمبتدئين ببطاقات التداول.",
+      "of": "b6bc2da9",
+      "at": [
+        "charlotte-country-day:catalog.camps[32].desc",
+        "charlotte-country-day:catalog.camps[33].desc"
+      ]
+    },
+    {
+      "t": "مهارات الملاحظة وأدوات التجسّس وأنظمة الأمن وكيف تعمل مختبرات الأدلّة الجنائية. من Mad Science.",
+      "of": "70f1a8e8",
+      "at": [
+        "charlotte-country-day:catalog.camps[34].desc"
+      ]
+    },
+    {
+      "t": "لغز جديد كل يوم، يُحلّ ببصمات الأصابع ومساحيق الألغاز والرموز السرية. بقيادة Kodely.",
+      "of": "0623c04a",
+      "at": [
+        "charlotte-country-day:catalog.camps[35].desc",
+        "charlotte-country-day:catalog.camps[36].desc"
+      ]
+    },
+    {
+      "t": "26–30 يوليو",
+      "of": "446f01bd",
+      "at": [
+        "charlotte-country-day:catalog.camps[35].weeks",
+        "charlotte-country-day:catalog.camps[38].weeks",
+        "charlotte-country-day:catalog.camps[53].weeks",
+        "charlotte-country-day:catalog.camps[54].weeks",
+        "charlotte-country-day:catalog.camps[67].weeks",
+        "charlotte-country-day:catalog.camps[75].weeks",
+        "charlotte-country-day:catalog.camps[77].weeks",
+        "charlotte-country-day:catalog.camps[83].weeks"
+      ]
+    },
+    {
+      "t": "6–9 يوليو",
+      "of": "3cceb23d",
+      "at": [
+        "charlotte-country-day:catalog.camps[36].weeks"
+      ]
+    },
+    {
+      "t": "رحلة بحث عن جوهرة مفقودة تبني روح الفريق والصداقات.",
+      "of": "51f7ba18",
+      "at": [
+        "charlotte-country-day:catalog.camps[37].desc"
+      ]
+    },
+    {
+      "t": "يوم كامل من التدريب على التحرّي والتجسّس. من Mad Science.",
+      "of": "56b13dd2",
+      "at": [
+        "charlotte-country-day:catalog.camps[38].desc"
+      ]
+    },
+    {
+      "t": "يصنع المشاركون أساور وقلائد وميداليات مفاتيح، ويأخذون إلى المنزل صندوق مجوهرات.",
+      "of": "54d09467",
+      "at": [
+        "charlotte-country-day:catalog.camps[39].desc"
+      ]
+    },
+    {
+      "t": "يصنع المشاركون مرطّب شفاه وحقائب يد ومجوهرات وإكسسوارات للشعر، مع شيء من التلوين والرسم.",
+      "of": "2179f21c",
+      "at": [
+        "charlotte-country-day:catalog.camps[40].desc",
+        "charlotte-country-day:catalog.camps[44].desc"
+      ]
+    },
+    {
+      "t": "قلائد حوريات البحر وتيجان وعصيّ سحرية وحِرَف أخرى من عالم ما تحت البحر يأخذها المشاركون إلى المنزل.",
+      "of": "3d40b63f",
+      "at": [
+        "charlotte-country-day:catalog.camps[41].desc"
+      ]
+    },
+    {
+      "t": "التلوين والرسم والوسائط المتعدّدة، مع فنانين وثقافات من حول العالم. بقيادة Coloring On Canvas.",
+      "of": "f64aa187",
+      "at": [
+        "charlotte-country-day:catalog.camps[42].desc",
+        "charlotte-country-day:catalog.camps[43].desc"
+      ]
+    },
+    {
+      "t": "7–11 يونيو، 21–25 يونيو، 28 يونيو–2 يوليو، 12–16 يوليو، 19–23 يوليو، 26–30 يوليو",
+      "of": "72d5173c",
+      "at": [
+        "charlotte-country-day:catalog.camps[42].weeks"
+      ]
+    },
+    {
+      "t": "14–17 يونيو*، 6–9 يوليو*",
+      "of": "42b3b50b",
+      "at": [
+        "charlotte-country-day:catalog.camps[43].weeks",
+        "charlotte-country-day:catalog.camps[69].weeks",
+        "charlotte-country-day:catalog.camps[78].weeks"
+      ]
+    },
+    {
+      "t": "التمثيل والغناء والأدوات المسرحية والأزياء، ويُختتم بعرض مسرحي غنائي قصير.",
+      "of": "cee0d135",
+      "at": [
+        "charlotte-country-day:catalog.camps[45].desc"
+      ]
+    },
+    {
+      "t": "ألعاب درامية وأزياء وأغانٍ عن المخلوقات الخيالية، مع عرض في نهاية الأسبوع.",
+      "of": "a96f3d1b",
+      "at": [
+        "charlotte-country-day:catalog.camps[46].desc"
+      ]
+    },
+    {
+      "t": "ألعاب درامية وأزياء وأغانٍ عن الديناصورات، مع عرض في نهاية الأسبوع.",
+      "of": "32e51837",
+      "at": [
+        "charlotte-country-day:catalog.camps[47].desc"
+      ]
+    },
+    {
+      "t": "أغانٍ ورقص وألعاب درامية عن حيوانات المحيط، مع عرض في نهاية الأسبوع.",
+      "of": "11df4910",
+      "at": [
+        "charlotte-country-day:catalog.camps[48].desc"
+      ]
+    },
+    {
+      "t": "حصة رقص وخطوات من Nutcracker للراقصين بأعمار 4–6. بقيادة Charlotte Ballet Academy.",
+      "of": "3dd6e010",
+      "at": [
+        "charlotte-country-day:catalog.camps[49].desc"
+      ]
+    },
+    {
+      "t": "أسبوع من مهارات الجمباز والألعاب والتحديات ذات الموضوعات المحدّدة.",
+      "of": "a3137578",
+      "at": [
+        "charlotte-country-day:catalog.camps[50].desc",
+        "charlotte-country-day:catalog.camps[51].desc"
+      ]
+    },
+    {
+      "t": "7–11 يونيو، 21–25 يونيو، 12–16 يوليو، 19–23 يوليو، 26–30 يوليو",
+      "of": "e0fb3863",
+      "at": [
+        "charlotte-country-day:catalog.camps[50].weeks"
+      ]
+    },
+    {
+      "t": "يمثّل المشاركون ويغنّون ويُعدّون عرضًا مسرحيًا غنائيًا في أسبوع واحد.",
+      "of": "d30debf5",
+      "at": [
+        "charlotte-country-day:catalog.camps[52].desc"
+      ]
+    },
+    {
+      "t": "21–25 يونيو، 12–16 يوليو",
+      "of": "4d69154b",
+      "at": [
+        "charlotte-country-day:catalog.camps[52].weeks",
+        "charlotte-country-day:catalog.camps[59].weeks"
+      ]
+    },
+    {
+      "t": "يبتكر المشاركون شخصيات ونصوصًا ويصنعون فيلمًا بتقنية إيقاف الحركة مدته من 30 إلى 60 ثانية.",
+      "of": "a34d8710",
+      "at": [
+        "charlotte-country-day:catalog.camps[53].desc"
+      ]
+    },
+    {
+      "t": "يبتكر المشاركون مسرحية أصلية مدتها 30 دقيقة ويؤدّونها أمام العائلة والأصدقاء.",
+      "of": "29afa5f3",
+      "at": [
+        "charlotte-country-day:catalog.camps[54].desc"
+      ]
+    },
+    {
+      "t": "يقود معلّم من الروضة التمهيدية حلقات الصباح، وأنشطة المهارات الحركية الدقيقة واستخدام المقص، والاستراحة، واللعب التخيّلي.",
+      "of": "d0468e68",
+      "at": [
+        "charlotte-country-day:catalog.camps[55].desc"
+      ]
+    },
+    {
+      "t": "الصفوف K–1",
+      "of": "eccd8524",
+      "at": [
+        "charlotte-country-day:catalog.camps[55].gradeLabel"
+      ]
+    },
+    {
+      "t": "7–11 يونيو، 21–25 يونيو، 12–16 يوليو، 26–30 يوليو",
+      "of": "cbb1ec9d",
+      "at": [
+        "charlotte-country-day:catalog.camps[55].weeks"
+      ]
+    },
+    {
+      "t": "يبني معلّم من الروضة التمهيدية مهارات القراءة والكتابة المبكرة من خلال دروس في مجموعات صغيرة ومحطات تعلّم.",
+      "of": "571b7335",
+      "at": [
+        "charlotte-country-day:catalog.camps[56].desc"
+      ]
+    },
+    {
+      "t": "الصفوف JK–K",
+      "of": "2bc7c832",
+      "at": [
+        "charlotte-country-day:catalog.camps[56].gradeLabel"
+      ]
+    },
+    {
+      "t": "للطلاب المنتقلين إلى الصفين الأول والثاني: الخط اليدوي، والجُمل، والحروف الكبيرة، وعلامات الترقيم، والكتابة الإبداعية.",
+      "of": "7b4611a1",
       "at": [
         "charlotte-country-day:catalog.camps[57].desc"
       ]
     },
     {
-      "t": "1–5 يونيو؛ 8–12 يونيو؛ 15–18 يونيو؛ 22–26 يونيو؛ 29 يونيو–2 يوليو؛ 13–17 يوليو؛ 20–24 يوليو",
-      "of": "ca7de1b5",
+      "t": "الصفوف 1–2",
+      "of": "bdd449eb",
+      "at": [
+        "charlotte-country-day:catalog.camps[57].gradeLabel"
+      ]
+    },
+    {
+      "t": "7–11 يونيو، 28 يونيو–2 يوليو، 12–16 يوليو، 19–23 يوليو، 26–30 يوليو",
+      "of": "ed168a9b",
       "at": [
         "charlotte-country-day:catalog.camps[57].weeks"
       ]
     },
     {
-      "t": "مخيم كرة القدم داخل الصالات، يُقدَّم في أربعة أسابيع.",
-      "of": "7ffbf000",
+      "t": "يساعد معلّمو اللغة الإنجليزية في Country Day طلاب السنة الأخيرة المرتقين على صياغة مقالَين للقبول الجامعي وتنقيحهما في أسبوع واحد.",
+      "of": "f44c40a5",
       "at": [
-        "charlotte-country-day:catalog.camps[58].desc"
+        "charlotte-country-day:catalog.camps[58].desc",
+        "charlotte-country-day:catalog.camps[60].desc"
       ]
     },
     {
-      "t": "22–26 يونيو؛ 6–10 يوليو؛ 13–17 يوليو؛ 20–24 يوليو",
-      "of": "2bb7211d",
+      "t": "الصف 12",
+      "of": "e7866f7f",
       "at": [
-        "charlotte-country-day:catalog.camps[58].weeks"
+        "charlotte-country-day:catalog.camps[58].gradeLabel",
+        "charlotte-country-day:catalog.camps[60].gradeLabel"
       ]
     },
     {
-      "t": "فنون بعد الظهر، تُقدَّم في ثلاثة أسابيع. $230 في أسبوعَي الأربعة أيام، و$280 فيما عداهما.",
-      "of": "ad21df1a",
+      "t": "كتب وأغانٍ وفن وعصير ليمون منزلي الصنع في مخيم قراءة عملي.",
+      "of": "1e9c4ced",
       "at": [
         "charlotte-country-day:catalog.camps[59].desc"
       ]
     },
     {
-      "t": "8–12 يونيو؛ 29 يونيو–2 يوليو؛ 20–24 يوليو",
-      "of": "a76d6166",
-      "at": [
-        "charlotte-country-day:catalog.camps[59].weeks"
-      ]
-    },
-    {
-      "t": "كرة طائرة للشريحة الأصغر سنًّا.",
-      "of": "c5c9ce84",
-      "at": [
-        "charlotte-country-day:catalog.camps[60].desc"
-      ]
-    },
-    {
-      "t": "مخيم مغامرة بموضوع محدّد.",
-      "of": "f4697bca",
+      "t": "يبتكر الكتّاب الصغار شخصيات وقصصًا، ويأخذون إلى المنزل كتاب قصصهم الخاص.",
+      "of": "2d3686b0",
       "at": [
         "charlotte-country-day:catalog.camps[61].desc"
       ]
     },
     {
-      "t": "باقة تعريفية بالآلات الموسيقية. (الخطأ المطبعي في اسم المخيم هو من المدرسة نفسها.)",
-      "of": "93052824",
+      "t": "البيسبول وكرة السلة وكرة القدم الأمريكية، بتدريب من مدرّبي Country Day ولاعبيها، مع قميص المخيم.",
+      "of": "9ef3c24c",
       "at": [
         "charlotte-country-day:catalog.camps[62].desc"
       ]
     },
     {
-      "t": "القراءة وتأليف الأغاني، يُقدَّم صباحًا ومساءً في أسبوعين مختلفين.",
-      "of": "81bafa4a",
+      "t": "الصفوف K–4",
+      "of": "e9cd806b",
+      "at": [
+        "charlotte-country-day:catalog.camps[62].gradeLabel",
+        "charlotte-country-day:catalog.camps[66].gradeLabel",
+        "charlotte-country-day:catalog.camps[68].gradeLabel",
+        "charlotte-country-day:catalog.camps[69].gradeLabel",
+        "charlotte-country-day:catalog.camps[70].gradeLabel",
+        "charlotte-country-day:catalog.camps[76].gradeLabel"
+      ]
+    },
+    {
+      "t": "يعلّم معلّمان للتربية البدنية في Lower School المهارات الرياضية وتكتيكات اللعب وألعاب التربية البدنية المفضّلة.",
+      "of": "a705560f",
       "at": [
         "charlotte-country-day:catalog.camps[63].desc"
       ]
     },
     {
-      "t": "كيمياء بعد الظهر.",
-      "of": "400d2921",
+      "t": "21–25 يونيو، 28 يونيو–2 يوليو",
+      "of": "3d83a021",
       "at": [
-        "charlotte-country-day:catalog.camps[64].desc"
+        "charlotte-country-day:catalog.camps[63].weeks",
+        "charlotte-country-day:catalog.camps[86].weeks"
       ]
     },
     {
-      "t": "النظير المسائي لمخيم Secret Agent Lab.",
-      "of": "e93c7d62",
+      "t": "كرة اليد، وكرة القدم، والألتيميت فريسبي، وكرة القدم الأمريكية بالأعلام، وكرة السلة، والبيسبول، وغيرها.",
+      "of": "c71b65ef",
       "at": [
+        "charlotte-country-day:catalog.camps[64].desc",
         "charlotte-country-day:catalog.camps[65].desc"
       ]
     },
     {
-      "t": "مخيم ألغاز ومهام.",
-      "of": "0a8c847e",
+      "t": "الصفوف 4–8",
+      "of": "f6d67e9a",
       "at": [
-        "charlotte-country-day:catalog.camps[66].desc"
+        "charlotte-country-day:catalog.camps[64].gradeLabel",
+        "charlotte-country-day:catalog.camps[65].gradeLabel"
       ]
     },
     {
-      "t": "مخيم بموضوع الفضاء في أسبوع من أربعة أيام.",
-      "of": "dcb42d19",
+      "t": "28 يونيو–2 يوليو، 12–16 يوليو، 19–23 يوليو، 26–30 يوليو",
+      "of": "15398265",
+      "at": [
+        "charlotte-country-day:catalog.camps[64].weeks"
+      ]
+    },
+    {
+      "t": "ألعاب القوى في صورة ألعاب: العدو السريع، والتتابع، والحواجز، والقفز، ورمي الرمح، ودفع الجلة.",
+      "of": "78a880ea",
+      "at": [
+        "charlotte-country-day:catalog.camps[66].desc",
+        "charlotte-country-day:catalog.camps[70].desc"
+      ]
+    },
+    {
+      "t": "يقود معلّم للتربية البدنية في Lower School ألعاب الحركة والتناسق للمشاركين الصغار.",
+      "of": "9b969c9f",
       "at": [
         "charlotte-country-day:catalog.camps[67].desc"
       ]
     },
     {
-      "t": "مخيم ألعاب في أسبوع من أربعة أيام مع مدرّب محدّد بالاسم.",
-      "of": "56b31af8",
+      "t": "ألعاب التربية البدنية التقليدية وتحديات جماعية ومنافسة ودّية.",
+      "of": "334d9cd8",
       "at": [
-        "charlotte-country-day:catalog.camps[68].desc"
-      ]
-    },
-    {
-      "t": "15–18 يونيو؛ 29 يونيو–2 يوليو",
-      "of": "8d1b9752",
-      "at": [
-        "charlotte-country-day:catalog.camps[68].weeks",
-        "charlotte-country-day:catalog.camps[70].weeks"
-      ]
-    },
-    {
-      "t": "مخيم STEAM في أسبوع من أربعة أيام.",
-      "of": "01478b13",
-      "at": [
+        "charlotte-country-day:catalog.camps[68].desc",
         "charlotte-country-day:catalog.camps[69].desc"
       ]
     },
     {
-      "t": "15–18 يونيو",
-      "of": "78da4201",
-      "at": [
-        "charlotte-country-day:catalog.camps[69].weeks",
-        "trinity-episcopal:catalog.camps[0].weeks",
-        "trinity-episcopal:catalog.camps[1].weeks",
-        "trinity-episcopal:catalog.camps[2].weeks",
-        "trinity-episcopal:catalog.camps[3].weeks",
-        "trinity-episcopal:catalog.camps[4].weeks",
-        "trinity-episcopal:catalog.camps[5].weeks",
-        "trinity-episcopal:catalog.camps[6].weeks",
-        "trinity-episcopal:catalog.camps[7].weeks",
-        "trinity-episcopal:catalog.camps[8].weeks",
-        "trinity-episcopal:catalog.camps[9].weeks",
-        "trinity-episcopal:catalog.camps[10].weeks",
-        "trinity-episcopal:catalog.camps[11].weeks",
-        "trinity-episcopal:catalog.camps[12].weeks"
-      ]
-    },
-    {
-      "t": "مخيم بموضوع محدّد في أسبوع من أربعة أيام، يُقدَّم في كلا الأسبوعين القصيرين.",
-      "of": "ff53a2de",
-      "at": [
-        "charlotte-country-day:catalog.camps[70].desc"
-      ]
-    },
-    {
-      "t": "روبوتات في أسبوع من أربعة أيام.",
-      "of": "8a140614",
+      "t": "أساسيات الغولف من خلال التعليم والتمارين وألعاب الغولف.",
+      "of": "3d29220d",
       "at": [
         "charlotte-country-day:catalog.camps[71].desc"
       ]
     },
     {
-      "t": "**صفحة Camp Leaders لدى المدرسة وقائمتها المُسعّرة متعارضتان** بشأن سعر اليوم الكامل في الأسبوع ذي الأربعة أيام: فالصفحة تُعلن $450، بينما تحتسب القائمة $ 460.00 لمخيم Camp Buccaneer و$ 480.00 لمخيم Outdoor Adventure Camp. وقد اعتُمدت أرقام القائمة هنا لأنها الكتالوج المُسعّر — لكن يستحق الأمر التأكّد عند السداد.",
-      "of": "db3d7343",
+      "t": "أسلوب الجري، والعدو السريع، وجري المسافات، والتمارين، ويُختتم كل يوم بسباقات تتابع.",
+      "of": "d1b91e99",
+      "at": [
+        "charlotte-country-day:catalog.camps[72].desc"
+      ]
+    },
+    {
+      "t": "المصارعة من الوضع المحايد والإسقاط، ويُختتم كل يوم ببطولة مصغّرة.",
+      "of": "644aed11",
+      "at": [
+        "charlotte-country-day:catalog.camps[73].desc"
+      ]
+    },
+    {
+      "t": "مخيم كرة قدم صباحي فيه لمسات كثيرة للكرة في التمارين والمباريات المصغّرة، يُقام مع Carolina Soccer Factory.",
+      "of": "670fc170",
+      "at": [
+        "charlotte-country-day:catalog.camps[74].desc"
+      ]
+    },
+    {
+      "t": "7–11 يونيو، 21–25 يونيو، 12–16 يوليو، 19–23 يوليو، 2–6 أغسطس، 9–13 أغسطس",
+      "of": "0ef121d8",
+      "at": [
+        "charlotte-country-day:catalog.camps[74].weeks"
+      ]
+    },
+    {
+      "t": "مخيم كرة قدم للبنات فقط، فيه تمارين ومباريات مصغّرة ومنافسة ودّية.",
+      "of": "b9e4dfe8",
+      "at": [
+        "charlotte-country-day:catalog.camps[75].desc"
+      ]
+    },
+    {
+      "t": "أساسيات البيسبول وقواعده من خلال تحديات المهارات وألعاب التربية البدنية، مع قميص المخيم.",
+      "of": "8e67dea2",
+      "at": [
+        "charlotte-country-day:catalog.camps[76].desc"
+      ]
+    },
+    {
+      "t": "كرة القدم الأمريكية بالأعلام دون احتكاك لجميع المستويات: التمرير، والاستلام، ومسارات الجري، والمباريات التدريبية.",
+      "of": "f0afd4a1",
+      "at": [
+        "charlotte-country-day:catalog.camps[77].desc",
+        "charlotte-country-day:catalog.camps[78].desc"
+      ]
+    },
+    {
+      "t": "التحكّم بالعصا، والتمرير، والتسديد، وحركة القدمين، من مستوى المبتدئين فما فوق.",
+      "of": "5653fa16",
+      "at": [
+        "charlotte-country-day:catalog.camps[79].desc"
+      ]
+    },
+    {
+      "t": "الصفوف 1–9",
+      "of": "b6d43ee6",
+      "at": [
+        "charlotte-country-day:catalog.camps[79].gradeLabel"
+      ]
+    },
+    {
+      "t": "مهارات اللاكروس وألعابه لجميع المستويات، بقيادة مدرّبي فريق اللاكروس للبنات في المدرسة ولاعباته.",
+      "of": "94fe4d90",
+      "at": [
+        "charlotte-country-day:catalog.camps[80].desc"
+      ]
+    },
+    {
+      "t": "الصفوف 2–8",
+      "of": "cc99e25c",
+      "at": [
+        "charlotte-country-day:catalog.camps[80].gradeLabel"
+      ]
+    },
+    {
+      "t": "الإرسال والتمرير والإعداد والهجوم، في مجموعات حسب العمر والمهارة، بقيادة مدرّب الفريق الأول في المدرسة.",
+      "of": "8127a117",
+      "at": [
+        "charlotte-country-day:catalog.camps[81].desc"
+      ]
+    },
+    {
+      "t": "مخيم كرة قدم صباحي لطلاب المرحلة المتوسطة، فيه تمارين ومباريات مصغّرة، يُقام مع Carolina Soccer Factory.",
+      "of": "f9f59508",
+      "at": [
+        "charlotte-country-day:catalog.camps[82].desc"
+      ]
+    },
+    {
+      "t": "7–11 يونيو، 21–25 يونيو، 12–16 يوليو، 19–23 يوليو",
+      "of": "3c61d2eb",
+      "at": [
+        "charlotte-country-day:catalog.camps[82].weeks",
+        "charlotte-country-day:catalog.camps[90].weeks",
+        "charlotte-country-day:catalog.camps[91].weeks"
+      ]
+    },
+    {
+      "t": "مخيم كرة قدم للبنات فقط من طالبات المرحلة المتوسطة، فيه تمارين ومباريات مصغّرة ومنافسة ودّية.",
+      "of": "4a9dd3b5",
+      "at": [
+        "charlotte-country-day:catalog.camps[83].desc"
+      ]
+    },
+    {
+      "t": "الرمي والالتقاط، من أسلوب الحركة والعناية بالذراع إلى استراتيجية المباراة.",
+      "of": "579cc450",
+      "at": [
+        "charlotte-country-day:catalog.camps[84].desc"
+      ]
+    },
+    {
+      "t": "هتافات وأناشيد تشجيع وعروض رقص وحركات استعراضية وقفزات على مدى أربعة أيام.",
+      "of": "c816393a",
+      "at": [
+        "charlotte-country-day:catalog.camps[85].desc"
+      ]
+    },
+    {
+      "t": "تمارين وألعاب بيكلبول لجميع المستويات، بقيادة معلّمَين من Lower School.",
+      "of": "0be0cdaf",
+      "at": [
+        "charlotte-country-day:catalog.camps[86].desc"
+      ]
+    },
+    {
+      "t": "الصفوف 3–8",
+      "of": "e210dcb7",
+      "at": [
+        "charlotte-country-day:catalog.camps[86].gradeLabel"
+      ]
+    },
+    {
+      "t": "مخيم تشجيع رياضي لخمسة أيام فيه هتافات وعروض رقص وحركات استعراضية وقفزات لطلاب المرحلة المتوسطة.",
+      "of": "fd4fc8f2",
+      "at": [
+        "charlotte-country-day:catalog.camps[87].desc"
+      ]
+    },
+    {
+      "t": "التحكّم بالكرة، والدفاع، والتسديد، واللعب الجماعي من خلال الألعاب والتمارين.",
+      "of": "43116599",
+      "at": [
+        "charlotte-country-day:catalog.camps[88].desc"
+      ]
+    },
+    {
+      "t": "الصفوف JK–8",
+      "of": "1ac7ad6f",
+      "at": [
+        "charlotte-country-day:catalog.camps[88].gradeLabel"
+      ]
+    },
+    {
+      "t": "كرة طائرة للمبتدئين: التمرير والإرسال والإعداد والضرب الساحق، بقيادة مدرّب الفريق الأول ولاعبيه.",
+      "of": "34c98096",
+      "at": [
+        "charlotte-country-day:catalog.camps[89].desc"
+      ]
+    },
+    {
+      "t": "مخيم كرة قدم داخلي بعد الظهر فيه تمارين سريعة ومباريات مصغّرة، يُقام مع Carolina Soccer Factory.",
+      "of": "f8c0808f",
+      "at": [
+        "charlotte-country-day:catalog.camps[90].desc"
+      ]
+    },
+    {
+      "t": "مخيم كرة قدم داخلي بعد الظهر لطلاب المرحلة المتوسطة، يُقام مع Carolina Soccer Factory.",
+      "of": "70f6d1b8",
+      "at": [
+        "charlotte-country-day:catalog.camps[91].desc"
+      ]
+    },
+    {
+      "t": "الرماية بالقوس، وركوب الدراجات الجبلية، وصيد السمك، ومسار الحبال المنخفضة، وأعمال المزرعة، والطبخ في مزرعة المدرسة في Waxhaw، بموضوع جديد كل أسبوع.",
+      "of": "a8cd294e",
+      "at": [
+        "charlotte-country-day:catalog.camps[92].desc"
+      ]
+    },
+    {
+      "t": "الاثنين–الجمعة · أسبوع 4 أيام في أسابيع العطلات",
+      "of": "559aeeaf",
+      "at": [
+        "charlotte-country-day:catalog.camps[92].dayLabel"
+      ]
+    },
+    {
+      "t": "9 am–4 pm",
+      "of": "276c0134",
+      "at": [
+        "charlotte-country-day:catalog.camps[92].hours",
+        "charlotte-country-day:catalog.camps[93].hours",
+        "charlotte-country-day:catalog.camps[94].hours"
+      ]
+    },
+    {
+      "t": "1 يونيو–6 أغسطس",
+      "of": "567bfab0",
+      "at": [
+        "charlotte-country-day:catalog.camps[92].weeks"
+      ]
+    },
+    {
+      "t": "جزء من Wild & Rooted: يتعلّم الطلاب المنتقلون إلى الصفين 9 و10 كيف يصبحون مرشدين في المخيم.",
+      "of": "184dc7b5",
+      "at": [
+        "charlotte-country-day:catalog.camps[93].desc"
+      ]
+    },
+    {
+      "t": "صاعد إلى الصفوف 9–10",
+      "of": "16dc029e",
+      "at": [
+        "charlotte-country-day:catalog.camps[93].gradeLabel"
+      ]
+    },
+    {
+      "t": "صيد السمك مع مرشدين من Fly Shop of Jesse Brown’s، إضافةً إلى رحلتين ميدانيتين خارج الموقع في كل دورة.",
+      "of": "4b38669b",
+      "at": [
+        "charlotte-country-day:catalog.camps[94].desc"
+      ]
+    },
+    {
+      "t": "صاعد إلى الصفوف 5–9",
+      "of": "bf999166",
+      "at": [
+        "charlotte-country-day:catalog.camps[94].gradeLabel"
+      ]
+    },
+    {
+      "t": "الاثنين–الجمعة · أسبوع 4 أيام في 1–4 يونيو",
+      "of": "1853128d",
+      "at": [
+        "charlotte-country-day:catalog.camps[94].dayLabel"
+      ]
+    },
+    {
+      "t": "1–4 يونيو، أو 12–16 يوليو، أو 2–6 أغسطس",
+      "of": "4393410d",
+      "at": [
+        "charlotte-country-day:catalog.camps[94].weeks"
+      ]
+    },
+    {
+      "t": "تنشر Country Day **سعرًا أسبوعيًا واحدًا لكل فترة زمنية**، لا سعرًا لكل مخيم. والأسعار هنا هي أسعار تلك الفترات. وقد يظهر سعر لكل مخيم على CampDoc عند فتح التسجيل في 5 يناير 2027.",
+      "of": "ae0ed2a2",
       "at": [
         "charlotte-country-day:catalog.flags[0].text"
       ]
     },
     {
-      "t": "كما تتعارض صفحات المدرسة نفسها بشأن **الحد الأدنى للعمر**: فصفحة الصيف تقول من عمر 4–18، وصفحة ما بعد الدوام تقول من عمر 3–18. وأدنى شريحة منشورة في القائمة هي عمر 4.",
-      "of": "db135256",
+      "t": "يتضمّن صفّ الأيام الأربعة لمخيم Shipwrecked with Bucky الأسبوعَ الأول من الصيف، المُدرَج بوصفه “1–5 يونيو”. ولا تحدّد المدرسة **أي سعر لذلك الأسبوع**. والمبلغ $450 المعروض هو سعرها لأسبوعَي 14–17 يونيو و6–9 يوليو.",
+      "of": "2836cdf6",
       "at": [
         "charlotte-country-day:catalog.flags[1].text"
       ]
     },
     {
-      "t": "أسعار Country Day نظيفة على غير المعتاد — سعر واحد لنصف اليوم، وسعر واحد لليوم الكامل، وعلاوة للمزرعة فوقهما.",
-      "of": "c9463546",
+      "t": "مخيم Newton’s Playground مُدرَج لأسبوع “12–16 يونيو”، لكن **12 يونيو 2027 يوم سبت**. تأكّد من أسبوعه عند التسجيل.",
+      "of": "69a91b84",
+      "at": [
+        "charlotte-country-day:catalog.flags[2].text"
+      ]
+    },
+    {
+      "t": "Shipwrecked with Bucky \"1–5 يونيو*\": يوم 5 يونيو 2027 هو سبت. قُرئ على أنه S1 (1–4 يونيو)، وهو تأريخ صفحة المزرعة، ووُضع في صفّ الأيام الأربعة مع 6–9 يوليو* بسعر $450 (المستخدم، 2026-12-21). السجل TO VERIFY 2 و4.",
+      "of": "a658abc6",
+      "at": [
+        "charlotte-country-day:catalog.flags[3].text"
+      ]
+    },
+    {
+      "t": "Newton’s Playground \"12–16 يونيو\" لا يطابق أي دورة (12 يونيو 2027 يوم سبت). أُبقي كما ورد حرفيًا بسعر بعد الظهر للأسبوع ذي الخمسة أيام، $250 (المستخدم، 2026-12-21). السجل TO VERIFY 3.",
+      "of": "0f09c87a",
+      "at": [
+        "charlotte-country-day:catalog.flags[4].text"
+      ]
+    },
+    {
+      "t": "مخيم Writing College Application Essays مُدرَج تحت الفترتين الصباحية وبعد الظهر لأسبوع 7–11 يونيو بالوصف نفسه، لذا فهو صفّان هنا ($310 و$250). وفي 2026 كان سعره أعلى من سعر نصف اليوم ($ 410.00). السجل TO VERIFY 6.",
+      "of": "db943c77",
+      "at": [
+        "charlotte-country-day:catalog.flags[5].text"
+      ]
+    },
+    {
+      "t": "بداية الموسم: تذكر الصفحة الرئيسية للصيف أن Summer Programs وSummer Sports من \"7 يونيو–13 أغسطس\"؛ بينما تقول صفحتا البرنامجين \"1 يونيو–13 أغسطس 2027\". ولا يُقام في 1–4 يونيو إلا Shipwrecked with Bucky. السجل TO VERIFY 7.",
+      "of": "006831c9",
+      "at": [
+        "charlotte-country-day:catalog.flags[6].text"
+      ]
+    },
+    {
+      "t": "عنوانان من عناوين الفئات يذكران عددًا أقل مما تضمّه قائمتاهما: العلوم وSTEM والاستكشاف يذكر \"(8 مخيمات)\" ويُدرج 7؛ والرياضات الجماعية يذكر \"(14 مخيمًا)\" ويُدرج 17 (أُضيفت ثلاثة مخيمات في 2026-12-21). وتتبع الصفوف المخيمات المُدرَجة. السجل TO VERIFY 5 و12.",
+      "of": "4f2add87",
+      "at": [
+        "charlotte-country-day:catalog.flags[7].text"
+      ]
+    },
+    {
+      "t": "الحد الأدنى للعمر: تذكر صفحات الصيف وصفحة Camp Leaders عمر 4؛ وتذكر صفحة ما بعد الدوام \"مخيمات للأطفال بأعمار 3–18\". وتذكر خمسة مخيمات دراما \"عمر 4–JK\" بينما يذكر Nutcracker in July \"راقصون بأعمار 4–6\". السجل TO VERIFY 8.",
+      "of": "fae2d645",
+      "at": [
+        "charlotte-country-day:catalog.flags[8].text"
+      ]
+    },
+    {
+      "t": "يبدو أن وصفَي Fun with Phonics with Ms. Ellis (المهارات الحركية الدقيقة واستخدام المقص) وFine Motor Fun with Ms. Ellis (القراءة والكتابة المبكرة) في صفحة البرنامج متبادلان. ووصف كل صفّ يتبع فقرته الخاصة في الصفحة (قُرئت في 2026-12-21).",
+      "of": "8d1a025f",
+      "at": [
+        "charlotte-country-day:catalog.flags[9].text"
+      ]
+    },
+    {
+      "t": "يكلّف الأسبوع ذو الخمسة أيام $310 للمخيم الصباحي، و$250 لمخيم بعد الظهر، و$560 لليوم الكامل.",
+      "of": "93fe8fc7",
       "at": [
         "charlotte-country-day:costPlanner.headline"
       ]
     },
     {
-      "t": "ثمانية أسابيع متاحة. اثنان منها أسبوعان من أربعة أيام: تكلفة مخيمات نصف اليوم $230 في كليهما، ولا تنخفض تكلفة مخيمات اليوم الكامل إلا في أسبوع 3 يوليو. وباستثناء الشريحة الأولى، فالشرائح أدناه هي أسعار الخمسة أيام.",
-      "of": "9f864e29",
+      "t": "تمتد أحد عشر أسبوعًا من 1 يونيو إلى 13 أغسطس 2027. وفي الأسبوعين ذوَي الأربعة أيام، 14–17 يونيو و6–9 يوليو، تكون الأسعار $250 و$200 و$450. ويكلّف Summer at Our Farm مبلغ $560 في الأسبوع، وLeaders in Training مبلغ $400 للدورة.",
+      "of": "6550dbea",
       "at": [
         "charlotte-country-day:costPlanner.subhead"
       ]
     },
     {
-      "t": "أسبوعا 15-18 يونيو و29 يونيو-2 يوليو فقط.",
-      "of": "b49a23d2",
+      "t": "مخيم صباحي",
+      "of": "22c1309c",
       "at": [
-        "charlotte-country-day:costPlanner.tiers[0].detail"
+        "charlotte-country-day:costPlanner.tiers[0].label"
       ]
     },
     {
-      "t": "نصف يوم (3 ساعات)",
-      "of": "be34c796",
+      "t": "مخيم صباحي · 8:30 am–12:30 pm",
+      "of": "02266d16",
+      "at": [
+        "charlotte-country-day:costPlanner.tiers[0].panelLabel"
+      ]
+    },
+    {
+      "t": "أسابيع من خمسة أيام. الغداء تحت الإشراف، ويُحضر المشاركون طعامهم.",
+      "of": "403dd0a5",
+      "at": [
+        "charlotte-country-day:costPlanner.tiers[0].detail",
+        "charlotte-country-day:costPlanner.tiers[2].detail"
+      ]
+    },
+    {
+      "t": "مخيم بعد الظهر",
+      "of": "c170d5a4",
       "at": [
         "charlotte-country-day:costPlanner.tiers[1].label"
       ]
     },
     {
-      "t": "مخيم نصف يوم · 9 am–12 pm أو 1–4 pm",
-      "of": "fb288139",
+      "t": "مخيم بعد الظهر · 1–4 pm",
+      "of": "620f589c",
       "at": [
         "charlotte-country-day:costPlanner.tiers[1].panelLabel"
       ]
     },
     {
-      "t": "سعر نصف اليوم المنشور الوحيد — صباحًا أو مساءً.",
-      "of": "fe999ddf",
+      "t": "أسابيع من خمسة أيام.",
+      "of": "6654cfaf",
       "at": [
         "charlotte-country-day:costPlanner.tiers[1].detail"
       ]
     },
     {
-      "t": "مخيم سباحة، نصف يوم",
-      "of": "c90a4251",
+      "t": "مخيم يوم كامل",
+      "of": "306ccddc",
       "at": [
-        "charlotte-country-day:costPlanner.tiers[2].label"
+        "charlotte-country-day:costPlanner.tiers[2].label",
+        "trinity-episcopal:costPlanner.tiers[3].label"
       ]
     },
     {
-      "t": "Summer Swim Camp · نصف يوم",
-      "of": "1ff28bef",
+      "t": "مخيم يوم كامل · 8:30 am–4 pm",
+      "of": "94bc0086",
       "at": [
         "charlotte-country-day:costPlanner.tiers[2].panelLabel"
       ]
     },
     {
-      "t": "في Klein Aquatic Center؛ بشروط إلغاء منفصلة.",
-      "of": "56321a2b",
-      "at": [
-        "charlotte-country-day:costPlanner.tiers[2].detail"
-      ]
-    },
-    {
-      "t": "أكاديمي مميّز نصف يوم",
-      "of": "730fc8ad",
+      "t": "مخيم صباحي، أسبوع من أربعة أيام",
+      "of": "95047d05",
       "at": [
         "charlotte-country-day:costPlanner.tiers[3].label"
       ]
     },
     {
-      "t": "Writing College Essays · الصف 12 المرتقي",
-      "of": "88df6013",
+      "t": "مخيم صباحي · أسبوع من أربعة أيام",
+      "of": "58775980",
       "at": [
         "charlotte-country-day:costPlanner.tiers[3].panelLabel"
       ]
     },
     {
-      "t": "المخيم الأكاديمي المميّز الوحيد في الكتالوج.",
-      "of": "c707520a",
+      "t": "14–17 يونيو و6–9 يوليو",
+      "of": "8f6b09aa",
       "at": [
-        "charlotte-country-day:costPlanner.tiers[3].detail"
+        "charlotte-country-day:costPlanner.tiers[3].detail",
+        "charlotte-country-day:costPlanner.tiers[4].detail",
+        "charlotte-country-day:costPlanner.tiers[5].detail"
       ]
     },
     {
-      "t": "مخيم سباحة، يوم كامل",
-      "of": "90acc8a5",
+      "t": "مخيم بعد الظهر، أسبوع من أربعة أيام",
+      "of": "1e3e87ad",
       "at": [
         "charlotte-country-day:costPlanner.tiers[4].label"
       ]
     },
     {
-      "t": "Summer Swim Camp · يوم كامل",
-      "of": "6121d733",
+      "t": "مخيم بعد الظهر · أسبوع من أربعة أيام",
+      "of": "ad96a968",
       "at": [
         "charlotte-country-day:costPlanner.tiers[4].panelLabel"
       ]
     },
     {
-      "t": "التوصيل 8:45 am والاصطحاب 5:00 pm.",
-      "of": "d467adf6",
-      "at": [
-        "charlotte-country-day:costPlanner.tiers[4].detail"
-      ]
-    },
-    {
-      "t": "يوم كامل (6 ساعات)",
-      "of": "ac78f412",
+      "t": "مخيم يوم كامل، أسبوع من أربعة أيام",
+      "of": "fc0e5d45",
       "at": [
         "charlotte-country-day:costPlanner.tiers[5].label"
       ]
     },
     {
-      "t": "مخيم يوم كامل · 9 am–4 pm",
-      "of": "bc905dea",
-      "at": [
-        "charlotte-country-day:costPlanner.tiers[5].panelLabel"
-      ]
-    },
-    {
-      "t": "سعر اليوم الكامل المنشور الوحيد.",
-      "of": "21a43238",
-      "at": [
-        "charlotte-country-day:costPlanner.tiers[5].detail"
-      ]
-    },
-    {
-      "t": "يوم كامل — المزرعة",
-      "of": "8f93b832",
-      "at": [
-        "charlotte-country-day:costPlanner.tiers[6].label"
-      ]
-    },
-    {
-      "t": "مخيم الحرم الزراعي · 9 am–4 pm",
-      "of": "19cf22b5",
+      "t": "مخيم Our Farm · 9 am–4 pm",
+      "of": "e367f942",
       "at": [
         "charlotte-country-day:costPlanner.tiers[6].panelLabel"
       ]
     },
     {
-      "t": "علاوة الحرم الزراعي — شريحة نادرة.",
-      "of": "9618dcbf",
+      "t": "Wild & Rooted وCast & Explore، 9 am–4 pm في Our Farm، Waxhaw.",
+      "of": "8106afed",
       "at": [
         "charlotte-country-day:costPlanner.tiers[6].detail"
       ]
     },
     {
-      "t": "الرعاية الصباحية 7:30–9 am",
-      "of": "06878084",
+      "t": "Leaders in Training",
+      "of": "2366c5ca",
+      "at": [
+        "charlotte-country-day:costPlanner.tiers[7].label"
+      ]
+    },
+    {
+      "t": "Leaders in Training · صاعد إلى الصفوف 9–10",
+      "of": "93091be2",
+      "at": [
+        "charlotte-country-day:costPlanner.tiers[7].panelLabel"
+      ]
+    },
+    {
+      "t": "للطلاب المنتقلين إلى الصفوف 9–10، في Our Farm. السعر لكل دورة.",
+      "of": "dd5412c9",
+      "at": [
+        "charlotte-country-day:costPlanner.tiers[7].detail"
+      ]
+    },
+    {
+      "t": "Morning Mateys 7:30–8:30 am",
+      "of": "14be4964",
       "at": [
         "charlotte-country-day:costPlanner.addons[0].label"
       ]
     },
     {
-      "t": "رعاية الغداء 12–1 pm",
-      "of": "e4325a4e",
+      "t": "Sunset Sailors 4–5:30 pm",
+      "of": "b1c432ca",
       "at": [
         "charlotte-country-day:costPlanner.addons[1].label"
       ]
     },
     {
-      "t": "رعاية ما بعد الظهر 4–5 pm",
-      "of": "90c8302b",
-      "at": [
-        "charlotte-country-day:costPlanner.addons[2].label"
-      ]
-    },
-    {
-      "t": "رسوم التسجيل السنوية (لكل مشارك)",
-      "of": "bb537e07",
+      "t": "رسوم تسجيل لمرة واحدة، موسم 2027",
+      "of": "a43df6ce",
       "at": [
         "charlotte-country-day:costPlanner.fees[0].label"
       ]
     },
     {
-      "t": "**Super Care بـ $160/week** — وهو السعر المجمّع لدى المدرسة الذي يغطّي الرعاية الصباحية ورعاية الغداء ورعاية ما بعد الظهر عندما يكون المشارك مسجَّلًا في مخيم صباحي ومخيم مسائي معًا. أي $60 أقل من الخيارات الثلاثة أعلاه منفصلة. والتأخّر في الاصطحاب بعد 5 pm بـ $1/minute.",
-      "of": "ce47aa9d",
+      "t": "**Captain’s Crew، أي خيارَا الرعاية معًا، بـ $170 في الأسبوع**، أو $135 في الأسبوع ذي الأربعة أيام. أي أقل بـ $30 أو $25 من شراء الخيارين منفصلين. وفي الأسبوع ذي الأربعة أيام، يكلّف Morning Mateys مبلغ $65 وSunset Sailors مبلغ $95.",
+      "of": "aae5c006",
       "at": [
         "charlotte-country-day:costPlanner.fees[1].label"
       ]
     },
     {
-      "t": "**إذا تناول المشارك لنصف يوم غداءه في الحرم، فيجب تسجيل خيار غداء** — وهو أمر غير اختياري. وتقول صفحة الصيف إن المشاركين يحضرون غداءهم. أما صفحة Camp Ready فتقول الأمرين معًا: إن الغداء يُقدَّم في قاعة الطعام، وإن على المشاركين إحضار غداء مُعدّ في المنزل.",
-      "of": "37c41680",
+      "t": "**لا يُباع غداء، ويُحضر المشاركون طعامهم.** يكون الغداء تحت الإشراف في المخيمات الصباحية ومخيمات اليوم الكامل. والمشارك المسجَّل في مخيم صباحي ومخيم بعد الظهر معًا يكون تحت الإشراف وقت الغداء دون تكلفة إضافية.",
+      "of": "ce70164c",
       "at": [
         "charlotte-country-day:costPlanner.fees[2].label"
       ]
     },
     {
-      "t": "بدأ التسجيل في 1/20/26.",
-      "of": "ad849d68",
+      "t": "مشاركو المزرعة يُحضرون غداءهم أيضًا. **الرعاية قبل المخيم وبعده متاحة في Cannon Campus فقط.** وموعد التوصيل لحافلة المزرعة في Cannon Campus هو 8:15 am.",
+      "of": "9919b6ec",
+      "at": [
+        "charlotte-country-day:costPlanner.fees[3].label"
+      ]
+    },
+    {
+      "t": "يبدأ التسجيل في 5 يناير الساعة 8 pm.",
+      "of": "ddec0d76",
       "at": [
         "charlotte-country-day:costPlanner.aside.title"
       ]
     },
     {
-      "t": "يُغلق التسجيل **قبل أسبوعين** من بدء كل مخيم، ويُسمح بتبديل المخيمات حتى ذلك الحين لا بعده. والرسوم الكاملة مستحقة عند التسجيل — فلا توجد دفعة مقدَّمة. والانسحاب قبل **5 يونيو** يُسترد بالكامل؛ ولا تنشر المدرسة شيئًا عن الاسترداد بعد ذلك التاريخ.",
-      "of": "33491216",
+      "t": "تسجّل الأُسر عبر **CampDoc**، بأسبقية التسجيل. يُغلق التسجيل ظهر يوم الثلاثاء الذي يسبق كل مخيم. وعندما يتوفّر مكان في مخيم مكتمل، يكون أمام الأسرة المدرجة في قائمة الانتظار 24 ساعة للتأكيد والدفع. الإلغاء مجاني من 5 يناير إلى 28 فبراير 2027، وبتكلفة $50 لكل مخيم في مارس، و$75 لكل مخيم في أبريل. ولا استرداد اعتبارًا من 1 مايو 2027.",
+      "of": "7d922dd6",
       "at": [
         "charlotte-country-day:costPlanner.aside.text"
       ]
     },
     {
-      "t": "تتعارض صفحتان رسميتان بشأن **رعاية الغداء البالغة $30/week**: فصفحة الصيف تصفها بأنها إشراف فقط مع إحضار المشاركين غداءهم، بينما تقول صفحة Camp Ready إن غداء قاعة الطعام مُقدَّم للمسجَّلين أنفسهم. كما تناقض Camp Ready نفسها: إذ يقول قسم رعاية الغداء فيها إن على المشاركين إحضار غدائهم المُعدّ في المنزل (أُعيد الاطّلاع في 2026-11-22). يستحق الأمر مكالمة هاتفية واحدة قبل افتراض أيٍّ منهما.",
-      "of": "4a2c4b34",
+      "t": "لا يُنشر **أي خصم للأشقّاء أو لتعدّد الأسابيع** لعام 2027. والباقة الوحيدة هي رعاية Captain’s Crew.",
+      "of": "db332203",
       "at": [
         "charlotte-country-day:costPlanner.flags[0].text"
       ]
     },
     {
-      "t": "لا يُنشر **أي خصم للأشقّاء أو لتعدّد الأسابيع** لعام 2026. وقد عرض كُتيّب صادر عام 2020 خصمًا بنسبة 10% عند الجمع بين مخيم صباحي وآخر مسائي مع Super Care. ولا تعرضه أي صفحة حالية للمدرسة، فلا تعتمد عليه.",
-      "of": "b1b07c36",
+      "t": "لا تذكر المدرسة ما إذا كانت **رسوم التسجيل البالغة $15** تُحتسب لكل مشارك أو لكل أسرة.",
+      "of": "78bdf11d",
       "at": [
         "charlotte-country-day:costPlanner.flags[1].text"
       ]
     },
     {
-      "t": "لا تنشر المدرسة شيئًا عن **الاسترداد بعد 5 يونيو** — بل تكتفي بالقول إن الانسحاب قبله يُسترد بالكامل.",
-      "of": "9c04e5a7",
+      "t": "لا تحدّد المدرسة **أي سعر للأسبوع الأول ذي الأربعة أيام** (1–4 يونيو)، **ولا سعرًا لأسبوع الأيام الأربعة في Our Farm**.",
+      "of": "ffc09333",
       "at": [
         "charlotte-country-day:costPlanner.flags[2].text"
+      ]
+    },
+    {
+      "t": "صفحة Camp Leaders، المكتوبة لمديري المخيمات، تذكر أسعارًا مختلفة لنصف اليوم: \"$300\" / \"$240\" في الأسابيع ذات الخمسة أيام و\"$240\" / \"$195\" في الأسابيع ذات الأربعة أيام (واليوم الكامل $560 / $450 في كليهما). وتُعتمد هنا أسعار صفحات الأُسر $310 / $250 و$250 / $200. السجل TO VERIFY 1.",
+      "of": "5a96856e",
+      "at": [
+        "charlotte-country-day:costPlanner.flags[3].text"
+      ]
+    },
+    {
+      "t": "إغلاق التسجيل: \"ظهر يوم الثلاثاء الذي يسبق بدء كل مخيم\" (الصفحة الرئيسية للصيف) مقابل \"الساعة 5 pm يوم الثلاثاء الذي يسبق بدء المخيم\" (Camp Leaders). السجل TO VERIFY 10.",
+      "of": "83ab38c2",
+      "at": [
+        "charlotte-country-day:costPlanner.flags[4].text"
       ]
     },
     {
@@ -15264,6 +15373,25 @@
       ]
     },
     {
+      "t": "15–18 يونيو",
+      "of": "78da4201",
+      "at": [
+        "trinity-episcopal:catalog.camps[0].weeks",
+        "trinity-episcopal:catalog.camps[1].weeks",
+        "trinity-episcopal:catalog.camps[2].weeks",
+        "trinity-episcopal:catalog.camps[3].weeks",
+        "trinity-episcopal:catalog.camps[4].weeks",
+        "trinity-episcopal:catalog.camps[5].weeks",
+        "trinity-episcopal:catalog.camps[6].weeks",
+        "trinity-episcopal:catalog.camps[7].weeks",
+        "trinity-episcopal:catalog.camps[8].weeks",
+        "trinity-episcopal:catalog.camps[9].weeks",
+        "trinity-episcopal:catalog.camps[10].weeks",
+        "trinity-episcopal:catalog.camps[11].weeks",
+        "trinity-episcopal:catalog.camps[12].weeks"
+      ]
+    },
+    {
       "t": "مخيم حركة ولعب موجَّه إلى أصغر المشاركين في القائمة.",
       "of": "f34817b6",
       "at": [
@@ -15494,6 +15622,25 @@
         "trinity-episcopal:catalog.camps[58].gradeLabel",
         "trinity-episcopal:catalog.camps[68].gradeLabel",
         "trinity-episcopal:catalog.camps[69].gradeLabel"
+      ]
+    },
+    {
+      "t": "22–26 يونيو",
+      "of": "2d1d6b8e",
+      "at": [
+        "trinity-episcopal:catalog.camps[13].weeks",
+        "trinity-episcopal:catalog.camps[14].weeks",
+        "trinity-episcopal:catalog.camps[15].weeks",
+        "trinity-episcopal:catalog.camps[16].weeks",
+        "trinity-episcopal:catalog.camps[17].weeks",
+        "trinity-episcopal:catalog.camps[18].weeks",
+        "trinity-episcopal:catalog.camps[19].weeks",
+        "trinity-episcopal:catalog.camps[20].weeks",
+        "trinity-episcopal:catalog.camps[21].weeks",
+        "trinity-episcopal:catalog.camps[22].weeks",
+        "trinity-episcopal:catalog.camps[23].weeks",
+        "trinity-episcopal:catalog.camps[24].weeks",
+        "trinity-episcopal:catalog.camps[25].weeks"
       ]
     },
     {
@@ -15781,6 +15928,28 @@
       ]
     },
     {
+      "t": "6–10 يوليو",
+      "of": "b0758c4d",
+      "at": [
+        "trinity-episcopal:catalog.camps[38].weeks",
+        "trinity-episcopal:catalog.camps[39].weeks",
+        "trinity-episcopal:catalog.camps[40].weeks",
+        "trinity-episcopal:catalog.camps[41].weeks",
+        "trinity-episcopal:catalog.camps[42].weeks",
+        "trinity-episcopal:catalog.camps[43].weeks",
+        "trinity-episcopal:catalog.camps[44].weeks",
+        "trinity-episcopal:catalog.camps[45].weeks",
+        "trinity-episcopal:catalog.camps[46].weeks",
+        "trinity-episcopal:catalog.camps[47].weeks",
+        "trinity-episcopal:catalog.camps[48].weeks",
+        "trinity-episcopal:catalog.camps[49].weeks",
+        "trinity-episcopal:catalog.camps[50].weeks",
+        "trinity-episcopal:catalog.camps[51].weeks",
+        "trinity-episcopal:catalog.camps[52].weeks",
+        "trinity-episcopal:catalog.camps[53].weeks"
+      ]
+    },
+    {
       "t": "مخيم مانغا ليوم كامل للصاعدين 2-5: يبتكر المشاركون شخصيات وقصصًا أصلية، ويرسمون قصة مانغا مصوّرة قصيرة خاصة بهم.",
       "of": "0fa9a693",
       "at": [
@@ -15917,6 +16086,26 @@
       ]
     },
     {
+      "t": "13–17 يوليو",
+      "of": "c594af34",
+      "at": [
+        "trinity-episcopal:catalog.camps[54].weeks",
+        "trinity-episcopal:catalog.camps[55].weeks",
+        "trinity-episcopal:catalog.camps[56].weeks",
+        "trinity-episcopal:catalog.camps[57].weeks",
+        "trinity-episcopal:catalog.camps[58].weeks",
+        "trinity-episcopal:catalog.camps[59].weeks",
+        "trinity-episcopal:catalog.camps[60].weeks",
+        "trinity-episcopal:catalog.camps[61].weeks",
+        "trinity-episcopal:catalog.camps[62].weeks",
+        "trinity-episcopal:catalog.camps[63].weeks",
+        "trinity-episcopal:catalog.camps[64].weeks",
+        "trinity-episcopal:catalog.camps[65].weeks",
+        "trinity-episcopal:catalog.camps[66].weeks",
+        "trinity-episcopal:catalog.camps[67].weeks"
+      ]
+    },
+    {
       "t": "يبني المشاركون تصاميمهم الخاصة من موادّ مُعاد تدويرها ومكعّبات بناء، ويستكشفون أفكارًا من التصميم والعمارة والهندسة.",
       "of": "0562cb0e",
       "at": [
@@ -16036,6 +16225,27 @@
       "of": "76372858",
       "at": [
         "trinity-episcopal:catalog.camps[68].desc"
+      ]
+    },
+    {
+      "t": "20–24 يوليو",
+      "of": "f1330710",
+      "at": [
+        "trinity-episcopal:catalog.camps[68].weeks",
+        "trinity-episcopal:catalog.camps[69].weeks",
+        "trinity-episcopal:catalog.camps[70].weeks",
+        "trinity-episcopal:catalog.camps[71].weeks",
+        "trinity-episcopal:catalog.camps[72].weeks",
+        "trinity-episcopal:catalog.camps[73].weeks",
+        "trinity-episcopal:catalog.camps[74].weeks",
+        "trinity-episcopal:catalog.camps[75].weeks",
+        "trinity-episcopal:catalog.camps[76].weeks",
+        "trinity-episcopal:catalog.camps[77].weeks",
+        "trinity-episcopal:catalog.camps[78].weeks",
+        "trinity-episcopal:catalog.camps[79].weeks",
+        "trinity-episcopal:catalog.camps[80].weeks",
+        "trinity-episcopal:catalog.camps[81].weeks",
+        "trinity-episcopal:catalog.camps[82].weeks"
       ]
     },
     {
@@ -16221,13 +16431,6 @@
       "of": "bb9f277f",
       "at": [
         "trinity-episcopal:costPlanner.tiers[2].detail"
-      ]
-    },
-    {
-      "t": "مخيم يوم كامل",
-      "of": "306ccddc",
-      "at": [
-        "trinity-episcopal:costPlanner.tiers[3].label"
       ]
     },
     {

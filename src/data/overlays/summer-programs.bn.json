@@ -4647,7 +4647,6 @@
       "of": "b532e5a8",
       "at": [
         "providence-day:costPlanner.tiers[0].label",
-        "charlotte-country-day:costPlanner.tiers[0].label",
         "cannon:costPlanner.tiers[0].label"
       ]
     },
@@ -4656,7 +4655,6 @@
       "of": "733ef548",
       "at": [
         "providence-day:costPlanner.tiers[0].panelLabel",
-        "charlotte-country-day:costPlanner.tiers[0].panelLabel",
         "cannon:costPlanner.tiers[0].panelLabel"
       ]
     },
@@ -4699,7 +4697,8 @@
       "t": "সারাদিনের ক্যাম্প · চার দিনের সপ্তাহ",
       "of": "41462b40",
       "at": [
-        "providence-day:costPlanner.tiers[2].panelLabel"
+        "providence-day:costPlanner.tiers[2].panelLabel",
+        "charlotte-country-day:costPlanner.tiers[5].panelLabel"
       ]
     },
     {
@@ -8172,8 +8171,7 @@
       "t": "প্রিমিয়াম শিক্ষামূলক",
       "of": "ca8f7d2d",
       "at": [
-        "charlotte-christian:costPlanner.tiers[3].label",
-        "charlotte-country-day:catalog.categoryFilters[6].label"
+        "charlotte-christian:costPlanner.tiers[3].label"
       ]
     },
     {
@@ -8342,7 +8340,8 @@
       "t": "গ্রেড 2–8-এ উঠছে",
       "of": "fb7974d0",
       "at": [
-        "charlotte-catholic:catalog.camps[0].gradeLabel"
+        "charlotte-catholic:catalog.camps[0].gradeLabel",
+        "charlotte-country-day:catalog.camps[92].gradeLabel"
       ]
     },
     {
@@ -8461,43 +8460,61 @@
       ]
     },
     {
-      "t": "আট সপ্তাহজুড়ে দাম দেওয়া 132টি ক্যাম্প, যার মধ্যে আছে খামার ক্যাম্পাসের আলাদা একটি ধরন — যা বিরল।",
-      "of": "c744e910",
+      "t": "2027 সালের জন্য তিনটি গ্রীষ্মকালীন কর্মসূচি (Summer Programs, Summer Sports ও Summer at Our Farm), যাতে আছে 78টি ক্যাম্প এবং 170টি ক্যাম্প-সপ্তাহের অফার।",
+      "of": "f9cd8658",
       "at": [
         "charlotte-country-day:catalog.headline"
       ]
     },
     {
-      "t": "মৌসুম চলে 1 জুন থেকে 24 জুলাই 2026 পর্যন্ত। আট সপ্তাহের মধ্যে দুটি ছোট করা হয়েছে — Juneteenth ও 3 জুলাই-এর জন্য। অর্ধদিবসের ক্যাম্পের দাম দুটিতেই $230। সারাদিনের ক্যাম্পের দাম কেবল 3 জুলাইয়ের সপ্তাহেই কম (Camp Buccaneer $460, Outdoor Adventure $480)।",
-      "of": "ac4b35a8",
+      "t": "Cannon Campus-এ ক্যাম্পগুলো চলে 1 জুন থেকে 13 আগস্ট 2027 পর্যন্ত, এক সপ্তাহের 11টি সেশনে। এর তিনটি চার দিনের সপ্তাহ: 1–4 জুন, 14–17 জুন ও 6–9 জুলাই। Summer at Our Farm চলে 1 জুন থেকে 6 আগস্ট পর্যন্ত। পাঁচ দিনের এক সপ্তাহে সকালের ক্যাম্পের দাম $310, বিকেলের ক্যাম্পের $250 আর সারাদিনের $560। 14–17 জুন ও 6–9 জুলাইয়ের সপ্তাহে দাম $250, $200 ও $450।",
+      "of": "3007131b",
       "at": [
         "charlotte-country-day:catalog.subhead"
       ]
     },
     {
-      "t": "**প্রায় 75টি আলাদা ক্যাম্পের নামের মধ্যে 70টি নিচে দেওয়া হলো**, 72টি সারিতে (দুটি ক্যাম্পের চার দিনের সপ্তাহের জন্য আলাদা সারি আছে), প্রতিটি শ্রেণি, ধরন ও সপ্তাহ থেকে নমুনা নিয়ে। পুরো তালিকাটি স্কুলের নিজস্ব 2026 সালের PDF তালিকা, যার লিংক সূত্রে দেওয়া। স্কুলের 132 সংখ্যাটি সেশন-ভিত্তিক: তিন সপ্তাহ ধরে চলা একটি ক্যাম্প সেখানে তিনবার আসে। স্কুল আলাদাভাবে কর্মসূচিটির প্রচার করে \"over 150 exciting camp options\" বলে।",
-      "of": "af952f93",
+      "t": "**স্কুলের 2027 সালের গ্রীষ্মকালীন পাতাগুলোর প্রতিটি ক্যাম্প এখানে আছে: 78টি ক্যাম্পের জন্য 95টি সারি।** যে ক্যাম্প সকালে ও বিকেলে দুই বেলাই চলে, তার প্রতিটি বেলার জন্য একটি করে সারি আছে। যে ক্যাম্প চার দিনের ও পাঁচ দিনের দুই ধরনের সপ্তাহেই চলে, তারও তাই, কারণ দাম আলাদা। Country Day প্রতিটি সময়-ভাগের (সকাল, বিকেল বা সারাদিন) জন্য সপ্তাহে একটি দাম ঠিক করে, প্রতিটি ক্যাম্পের জন্য আলাদা দাম নয়; তাই নিচের প্রতিটি দাম সেই সময়-ভাগের হার। প্রতিটি সারিকে যত সপ্তাহ চলে ততবার গুনলে ক্যাম্পগুলো মিলে 170টি ক্যাম্প-সপ্তাহের অফার হয়।",
+      "of": "2f45a5ed",
       "at": [
         "charlotte-country-day:catalog.intro"
       ]
     },
     {
-      "t": "সারাদিন",
-      "of": "ba859c4e",
+      "t": "ক্লাসিক ক্যাম্প, জীবন-দক্ষতা ও অভিযান",
+      "of": "773246ed",
       "at": [
-        "charlotte-country-day:catalog.categoryFilters[1].label"
+        "charlotte-country-day:catalog.categoryFilters[1].label",
+        "charlotte-country-day:catalog.camps[0].categoryLabel",
+        "charlotte-country-day:catalog.camps[1].categoryLabel",
+        "charlotte-country-day:catalog.camps[2].categoryLabel",
+        "charlotte-country-day:catalog.camps[3].categoryLabel",
+        "charlotte-country-day:catalog.camps[4].categoryLabel",
+        "charlotte-country-day:catalog.camps[5].categoryLabel",
+        "charlotte-country-day:catalog.camps[6].categoryLabel",
+        "charlotte-country-day:catalog.camps[7].categoryLabel",
+        "charlotte-country-day:catalog.camps[8].categoryLabel",
+        "charlotte-country-day:catalog.camps[9].categoryLabel"
       ]
     },
     {
-      "t": "খামার ক্যাম্পাস",
-      "of": "646e6cce",
+      "t": "বিজ্ঞান, STEM ও আবিষ্কার",
+      "of": "aba4a57b",
       "at": [
-        "charlotte-country-day:catalog.categoryFilters[2].label"
+        "charlotte-country-day:catalog.categoryFilters[2].label",
+        "charlotte-country-day:catalog.camps[10].categoryLabel",
+        "charlotte-country-day:catalog.camps[11].categoryLabel",
+        "charlotte-country-day:catalog.camps[12].categoryLabel",
+        "charlotte-country-day:catalog.camps[13].categoryLabel",
+        "charlotte-country-day:catalog.camps[14].categoryLabel",
+        "charlotte-country-day:catalog.camps[15].categoryLabel",
+        "charlotte-country-day:catalog.camps[16].categoryLabel",
+        "charlotte-country-day:catalog.camps[17].categoryLabel"
       ]
     },
     {
-      "t": "সকাল",
-      "of": "02e055cf",
+      "t": "প্রকৌশল, রোবোটিক্স ও মহাকাশ",
+      "of": "cbb62760",
       "at": [
         "charlotte-country-day:catalog.categoryFilters[3].label",
         "charlotte-country-day:catalog.camps[18].categoryLabel",
@@ -8511,21 +8528,43 @@
         "charlotte-country-day:catalog.camps[26].categoryLabel",
         "charlotte-country-day:catalog.camps[27].categoryLabel",
         "charlotte-country-day:catalog.camps[28].categoryLabel",
-        "charlotte-country-day:catalog.camps[29].categoryLabel",
+        "charlotte-country-day:catalog.camps[29].categoryLabel"
+      ]
+    },
+    {
+      "t": "খেলা ও কৌশল",
+      "of": "c6976272",
+      "at": [
+        "charlotte-country-day:catalog.categoryFilters[4].label",
         "charlotte-country-day:catalog.camps[30].categoryLabel",
         "charlotte-country-day:catalog.camps[31].categoryLabel",
         "charlotte-country-day:catalog.camps[32].categoryLabel",
         "charlotte-country-day:catalog.camps[33].categoryLabel",
         "charlotte-country-day:catalog.camps[34].categoryLabel",
+        "charlotte-country-day:catalog.camps[35].categoryLabel",
         "charlotte-country-day:catalog.camps[36].categoryLabel",
         "charlotte-country-day:catalog.camps[37].categoryLabel",
-        "charlotte-country-day:catalog.camps[38].categoryLabel",
+        "charlotte-country-day:catalog.camps[38].categoryLabel"
+      ]
+    },
+    {
+      "t": "শিল্প ও সৃজনশীলতা",
+      "of": "70e78ad3",
+      "at": [
+        "charlotte-country-day:catalog.categoryFilters[5].label",
         "charlotte-country-day:catalog.camps[39].categoryLabel",
         "charlotte-country-day:catalog.camps[40].categoryLabel",
         "charlotte-country-day:catalog.camps[41].categoryLabel",
         "charlotte-country-day:catalog.camps[42].categoryLabel",
         "charlotte-country-day:catalog.camps[43].categoryLabel",
-        "charlotte-country-day:catalog.camps[44].categoryLabel",
+        "charlotte-country-day:catalog.camps[44].categoryLabel"
+      ]
+    },
+    {
+      "t": "নাটক, সংগীত ও নড়াচড়া",
+      "of": "7e236221",
+      "at": [
+        "charlotte-country-day:catalog.categoryFilters[6].label",
         "charlotte-country-day:catalog.camps[45].categoryLabel",
         "charlotte-country-day:catalog.camps[46].categoryLabel",
         "charlotte-country-day:catalog.camps[47].categoryLabel",
@@ -8535,22 +8574,28 @@
         "charlotte-country-day:catalog.camps[51].categoryLabel",
         "charlotte-country-day:catalog.camps[52].categoryLabel",
         "charlotte-country-day:catalog.camps[53].categoryLabel",
-        "charlotte-country-day:catalog.camps[54].categoryLabel",
-        "charlotte-country-day:catalog.camps[55].categoryLabel",
-        "charlotte-country-day:catalog.camps[70].categoryLabel"
+        "charlotte-country-day:catalog.camps[54].categoryLabel"
       ]
     },
     {
-      "t": "বিকেল",
-      "of": "0cc20db7",
+      "t": "পড়া, লেখা ও শেখা",
+      "of": "86399018",
       "at": [
-        "charlotte-country-day:catalog.categoryFilters[4].label",
+        "charlotte-country-day:catalog.categoryFilters[7].label",
+        "charlotte-country-day:catalog.camps[55].categoryLabel",
         "charlotte-country-day:catalog.camps[56].categoryLabel",
         "charlotte-country-day:catalog.camps[57].categoryLabel",
         "charlotte-country-day:catalog.camps[58].categoryLabel",
         "charlotte-country-day:catalog.camps[59].categoryLabel",
         "charlotte-country-day:catalog.camps[60].categoryLabel",
-        "charlotte-country-day:catalog.camps[61].categoryLabel",
+        "charlotte-country-day:catalog.camps[61].categoryLabel"
+      ]
+    },
+    {
+      "t": "সক্রিয় অভিযান",
+      "of": "371a1030",
+      "at": [
+        "charlotte-country-day:catalog.categoryFilters[8].label",
         "charlotte-country-day:catalog.camps[62].categoryLabel",
         "charlotte-country-day:catalog.camps[63].categoryLabel",
         "charlotte-country-day:catalog.camps[64].categoryLabel",
@@ -8558,23 +8603,66 @@
         "charlotte-country-day:catalog.camps[66].categoryLabel",
         "charlotte-country-day:catalog.camps[67].categoryLabel",
         "charlotte-country-day:catalog.camps[68].categoryLabel",
-        "charlotte-country-day:catalog.camps[69].categoryLabel"
+        "charlotte-country-day:catalog.camps[69].categoryLabel",
+        "charlotte-country-day:catalog.camps[70].categoryLabel"
       ]
     },
     {
-      "t": "সাঁতার",
-      "of": "f206602d",
+      "t": "একক ক্রীড়া",
+      "of": "2446f8ad",
       "at": [
-        "charlotte-country-day:catalog.categoryFilters[5].label",
-        "charlotte-country-day:catalog.camps[16].categoryLabel",
-        "charlotte-country-day:catalog.camps[17].categoryLabel"
+        "charlotte-country-day:catalog.categoryFilters[9].label",
+        "charlotte-country-day:catalog.camps[71].categoryLabel",
+        "charlotte-country-day:catalog.camps[72].categoryLabel",
+        "charlotte-country-day:catalog.camps[73].categoryLabel"
+      ]
+    },
+    {
+      "t": "দলগত ক্রীড়া",
+      "of": "6797103f",
+      "at": [
+        "charlotte-country-day:catalog.categoryFilters[10].label",
+        "charlotte-country-day:catalog.camps[74].categoryLabel",
+        "charlotte-country-day:catalog.camps[75].categoryLabel",
+        "charlotte-country-day:catalog.camps[76].categoryLabel",
+        "charlotte-country-day:catalog.camps[77].categoryLabel",
+        "charlotte-country-day:catalog.camps[78].categoryLabel",
+        "charlotte-country-day:catalog.camps[79].categoryLabel",
+        "charlotte-country-day:catalog.camps[80].categoryLabel",
+        "charlotte-country-day:catalog.camps[81].categoryLabel",
+        "charlotte-country-day:catalog.camps[82].categoryLabel",
+        "charlotte-country-day:catalog.camps[83].categoryLabel",
+        "charlotte-country-day:catalog.camps[84].categoryLabel",
+        "charlotte-country-day:catalog.camps[85].categoryLabel",
+        "charlotte-country-day:catalog.camps[86].categoryLabel",
+        "charlotte-country-day:catalog.camps[87].categoryLabel",
+        "charlotte-country-day:catalog.camps[88].categoryLabel",
+        "charlotte-country-day:catalog.camps[89].categoryLabel",
+        "charlotte-country-day:catalog.camps[90].categoryLabel",
+        "charlotte-country-day:catalog.camps[91].categoryLabel"
+      ]
+    },
+    {
+      "t": "Summer at Our Farm",
+      "of": "94e30ba5",
+      "at": [
+        "charlotte-country-day:catalog.categoryFilters[11].label",
+        "charlotte-country-day:catalog.camps[92].categoryLabel",
+        "charlotte-country-day:catalog.camps[93].categoryLabel",
+        "charlotte-country-day:catalog.camps[94].categoryLabel",
+        "charlotte-country-day:costPlanner.tiers[6].label"
       ]
     },
     {
       "t": "বয়স 4–JK",
       "of": "be576bb6",
       "at": [
-        "charlotte-country-day:catalog.gradeFilters[1].label"
+        "charlotte-country-day:catalog.gradeFilters[1].label",
+        "charlotte-country-day:catalog.camps[45].gradeLabel",
+        "charlotte-country-day:catalog.camps[46].gradeLabel",
+        "charlotte-country-day:catalog.camps[47].gradeLabel",
+        "charlotte-country-day:catalog.camps[48].gradeLabel",
+        "charlotte-country-day:catalog.camps[49].gradeLabel"
       ]
     },
     {
@@ -8585,30 +8673,27 @@
       ]
     },
     {
-      "t": "স্কুলের নিজস্ব খামারে।",
-      "of": "380264ab",
+      "t": "বিজ্ঞানের পরীক্ষা, মাখামাখি কারুকাজ, সহজ রান্না আর থিমভিত্তিক দিন; প্রতি সপ্তাহ শেষ হয় পানি-খেলার একটি দিন (Water Day) দিয়ে।",
+      "of": "9e21b57d",
       "at": [
-        "charlotte-country-day:catalog.camps[0].desc"
+        "charlotte-country-day:catalog.camps[0].desc",
+        "charlotte-country-day:catalog.camps[2].desc"
       ]
     },
     {
-      "t": "সারাদিন - খামার",
-      "of": "906e441b",
-      "at": [
-        "charlotte-country-day:catalog.camps[0].categoryLabel",
-        "charlotte-country-day:catalog.camps[1].categoryLabel",
-        "charlotte-country-day:catalog.camps[2].categoryLabel",
-        "charlotte-country-day:catalog.camps[4].categoryLabel"
-      ]
-    },
-    {
-      "t": "গ্রেড 1–গ্রেড 4",
-      "of": "e0406e87",
+      "t": "গ্রেড JK–4",
+      "of": "1ec7b3bb",
       "at": [
         "charlotte-country-day:catalog.camps[0].gradeLabel",
-        "charlotte-country-day:catalog.camps[10].gradeLabel",
-        "charlotte-country-day:catalog.camps[52].gradeLabel",
-        "charlotte-country-day:catalog.camps[62].gradeLabel"
+        "charlotte-country-day:catalog.camps[2].gradeLabel",
+        "charlotte-country-day:catalog.camps[63].gradeLabel",
+        "charlotte-country-day:catalog.camps[74].gradeLabel",
+        "charlotte-country-day:catalog.camps[75].gradeLabel",
+        "charlotte-country-day:catalog.camps[77].gradeLabel",
+        "charlotte-country-day:catalog.camps[78].gradeLabel",
+        "charlotte-country-day:catalog.camps[85].gradeLabel",
+        "charlotte-country-day:catalog.camps[89].gradeLabel",
+        "charlotte-country-day:catalog.camps[90].gradeLabel"
       ]
     },
     {
@@ -8618,585 +8703,92 @@
         "charlotte-country-day:catalog.camps[0].dayLabel",
         "charlotte-country-day:catalog.camps[1].dayLabel",
         "charlotte-country-day:catalog.camps[2].dayLabel",
+        "charlotte-country-day:catalog.camps[3].dayLabel",
+        "charlotte-country-day:catalog.camps[5].dayLabel",
         "charlotte-country-day:catalog.camps[7].dayLabel",
         "charlotte-country-day:catalog.camps[8].dayLabel",
-        "charlotte-country-day:catalog.camps[9].dayLabel",
         "charlotte-country-day:catalog.camps[10].dayLabel",
         "charlotte-country-day:catalog.camps[11].dayLabel",
         "charlotte-country-day:catalog.camps[12].dayLabel",
         "charlotte-country-day:catalog.camps[13].dayLabel",
         "charlotte-country-day:catalog.camps[14].dayLabel",
         "charlotte-country-day:catalog.camps[15].dayLabel",
+        "charlotte-country-day:catalog.camps[17].dayLabel",
         "charlotte-country-day:catalog.camps[18].dayLabel",
-        "charlotte-country-day:catalog.camps[19].dayLabel",
         "charlotte-country-day:catalog.camps[20].dayLabel",
-        "charlotte-country-day:catalog.camps[21].dayLabel",
+        "charlotte-country-day:catalog.camps[22].dayLabel",
         "charlotte-country-day:catalog.camps[23].dayLabel",
         "charlotte-country-day:catalog.camps[24].dayLabel",
-        "charlotte-country-day:catalog.camps[25].dayLabel",
         "charlotte-country-day:catalog.camps[26].dayLabel",
         "charlotte-country-day:catalog.camps[27].dayLabel",
-        "charlotte-country-day:catalog.camps[28].dayLabel",
         "charlotte-country-day:catalog.camps[29].dayLabel",
         "charlotte-country-day:catalog.camps[30].dayLabel",
         "charlotte-country-day:catalog.camps[31].dayLabel",
         "charlotte-country-day:catalog.camps[32].dayLabel",
         "charlotte-country-day:catalog.camps[34].dayLabel",
         "charlotte-country-day:catalog.camps[35].dayLabel",
-        "charlotte-country-day:catalog.camps[36].dayLabel",
         "charlotte-country-day:catalog.camps[37].dayLabel",
         "charlotte-country-day:catalog.camps[38].dayLabel",
+        "charlotte-country-day:catalog.camps[39].dayLabel",
         "charlotte-country-day:catalog.camps[40].dayLabel",
         "charlotte-country-day:catalog.camps[41].dayLabel",
         "charlotte-country-day:catalog.camps[42].dayLabel",
-        "charlotte-country-day:catalog.camps[43].dayLabel",
         "charlotte-country-day:catalog.camps[44].dayLabel",
         "charlotte-country-day:catalog.camps[45].dayLabel",
-        "charlotte-country-day:catalog.camps[46].dayLabel",
         "charlotte-country-day:catalog.camps[47].dayLabel",
-        "charlotte-country-day:catalog.camps[48].dayLabel",
+        "charlotte-country-day:catalog.camps[49].dayLabel",
         "charlotte-country-day:catalog.camps[50].dayLabel",
-        "charlotte-country-day:catalog.camps[51].dayLabel",
         "charlotte-country-day:catalog.camps[52].dayLabel",
         "charlotte-country-day:catalog.camps[53].dayLabel",
+        "charlotte-country-day:catalog.camps[54].dayLabel",
         "charlotte-country-day:catalog.camps[55].dayLabel",
-        "charlotte-country-day:catalog.camps[56].dayLabel",
+        "charlotte-country-day:catalog.camps[57].dayLabel",
         "charlotte-country-day:catalog.camps[58].dayLabel",
+        "charlotte-country-day:catalog.camps[59].dayLabel",
         "charlotte-country-day:catalog.camps[60].dayLabel",
         "charlotte-country-day:catalog.camps[61].dayLabel",
-        "charlotte-country-day:catalog.camps[62].dayLabel",
         "charlotte-country-day:catalog.camps[63].dayLabel",
         "charlotte-country-day:catalog.camps[64].dayLabel",
-        "charlotte-country-day:catalog.camps[65].dayLabel",
-        "charlotte-country-day:catalog.camps[66].dayLabel"
+        "charlotte-country-day:catalog.camps[66].dayLabel",
+        "charlotte-country-day:catalog.camps[67].dayLabel",
+        "charlotte-country-day:catalog.camps[68].dayLabel",
+        "charlotte-country-day:catalog.camps[70].dayLabel",
+        "charlotte-country-day:catalog.camps[71].dayLabel",
+        "charlotte-country-day:catalog.camps[72].dayLabel",
+        "charlotte-country-day:catalog.camps[73].dayLabel",
+        "charlotte-country-day:catalog.camps[74].dayLabel",
+        "charlotte-country-day:catalog.camps[75].dayLabel",
+        "charlotte-country-day:catalog.camps[76].dayLabel",
+        "charlotte-country-day:catalog.camps[77].dayLabel",
+        "charlotte-country-day:catalog.camps[80].dayLabel",
+        "charlotte-country-day:catalog.camps[81].dayLabel",
+        "charlotte-country-day:catalog.camps[82].dayLabel",
+        "charlotte-country-day:catalog.camps[83].dayLabel",
+        "charlotte-country-day:catalog.camps[84].dayLabel",
+        "charlotte-country-day:catalog.camps[86].dayLabel",
+        "charlotte-country-day:catalog.camps[87].dayLabel",
+        "charlotte-country-day:catalog.camps[88].dayLabel",
+        "charlotte-country-day:catalog.camps[89].dayLabel",
+        "charlotte-country-day:catalog.camps[90].dayLabel",
+        "charlotte-country-day:catalog.camps[91].dayLabel",
+        "charlotte-country-day:catalog.camps[93].dayLabel"
       ]
     },
     {
-      "t": "9 am–4 pm",
-      "of": "276c0134",
+      "t": "8:30 am–12:30 pm",
+      "of": "c28d4170",
       "at": [
         "charlotte-country-day:catalog.camps[0].hours",
         "charlotte-country-day:catalog.camps[1].hours",
-        "charlotte-country-day:catalog.camps[2].hours",
-        "charlotte-country-day:catalog.camps[3].hours",
-        "charlotte-country-day:catalog.camps[4].hours",
-        "charlotte-country-day:catalog.camps[5].hours",
-        "charlotte-country-day:catalog.camps[6].hours",
-        "charlotte-country-day:catalog.camps[7].hours",
-        "charlotte-country-day:catalog.camps[8].hours",
-        "charlotte-country-day:catalog.camps[9].hours",
         "charlotte-country-day:catalog.camps[10].hours",
         "charlotte-country-day:catalog.camps[11].hours",
         "charlotte-country-day:catalog.camps[12].hours",
         "charlotte-country-day:catalog.camps[13].hours",
-        "charlotte-country-day:catalog.camps[14].hours"
-      ]
-    },
-    {
-      "t": "জুন 8-12; জুলাই 6-10",
-      "of": "0e5eeb2e",
-      "at": [
-        "charlotte-country-day:catalog.camps[0].weeks",
-        "charlotte-country-day:catalog.camps[45].weeks"
-      ]
-    },
-    {
-      "t": "খামার ক্যাম্পাসের বাইরের কর্মসূচি, এখানে তিন সপ্তাহে চলে, সঙ্গে 3 জুলাই-এর সংক্ষিপ্ত সপ্তাহ (আলাদাভাবে তালিকাভুক্ত)।",
-      "of": "b5e95dbc",
-      "at": [
-        "charlotte-country-day:catalog.camps[1].desc"
-      ]
-    },
-    {
-      "t": "গ্রেড 1–গ্রেড 7",
-      "of": "e140701a",
-      "at": [
-        "charlotte-country-day:catalog.camps[1].gradeLabel",
-        "charlotte-country-day:catalog.camps[4].gradeLabel"
-      ]
-    },
-    {
-      "t": "জুন 1-5; জুন 22-26; জুলাই 13-17",
-      "of": "47abfb52",
-      "at": [
-        "charlotte-country-day:catalog.camps[1].weeks"
-      ]
-    },
-    {
-      "t": "খামারে ফ্লাই ফিশিং, সবচেয়ে বড় খামার-ভাগের জন্য।",
-      "of": "2f3c84b0",
-      "at": [
-        "charlotte-country-day:catalog.camps[2].desc"
-      ]
-    },
-    {
-      "t": "গ্রেড 5–গ্রেড 9",
-      "of": "9fe9792c",
-      "at": [
-        "charlotte-country-day:catalog.camps[2].gradeLabel"
-      ]
-    },
-    {
-      "t": "জুন 1-5; জুলাই 13-17",
-      "of": "2476c6a6",
-      "at": [
-        "charlotte-country-day:catalog.camps[2].weeks"
-      ]
-    },
-    {
-      "t": "স্প্যানিশ ভাষায় নিমগ্ন একটি খামার ক্যাম্প, খামারের প্রিমিয়াম নয়, সারাদিনের সাধারণ দামেই।",
-      "of": "fb278220",
-      "at": [
-        "charlotte-country-day:catalog.camps[3].desc"
-      ]
-    },
-    {
-      "t": "সারাদিন",
-      "of": "57fb04ae",
-      "at": [
-        "charlotte-country-day:catalog.camps[3].categoryLabel",
-        "charlotte-country-day:catalog.camps[5].categoryLabel",
-        "charlotte-country-day:catalog.camps[6].categoryLabel",
-        "charlotte-country-day:catalog.camps[7].categoryLabel",
-        "charlotte-country-day:catalog.camps[8].categoryLabel",
-        "charlotte-country-day:catalog.camps[9].categoryLabel",
-        "charlotte-country-day:catalog.camps[11].categoryLabel",
-        "charlotte-country-day:catalog.camps[12].categoryLabel",
-        "charlotte-country-day:catalog.camps[13].categoryLabel",
-        "charlotte-country-day:catalog.camps[14].categoryLabel"
-      ]
-    },
-    {
-      "t": "গ্রেড 1–গ্রেড 9",
-      "of": "d3405a10",
-      "at": [
-        "charlotte-country-day:catalog.camps[3].gradeLabel"
-      ]
-    },
-    {
-      "t": "সোম–শুক্র · 4 দিনের সপ্তাহে সোম–বৃহস্পতি",
-      "of": "4a0b1b32",
-      "at": [
-        "charlotte-country-day:catalog.camps[3].dayLabel",
-        "charlotte-country-day:catalog.camps[5].dayLabel"
-      ]
-    },
-    {
-      "t": "জুন 8-12; জুন 15-18; জুন 22-26",
-      "of": "4971fb10",
-      "at": [
-        "charlotte-country-day:catalog.camps[3].weeks",
-        "charlotte-country-day:catalog.camps[5].weeks"
-      ]
-    },
-    {
-      "t": "ছোট করা 3 জুলাই সপ্তাহে খামারের অভিযান ক্যাম্প, দাম কম।",
-      "of": "d7f6e6b3",
-      "at": [
-        "charlotte-country-day:catalog.camps[4].desc"
-      ]
-    },
-    {
-      "t": "4 দিনের সপ্তাহ",
-      "of": "1c5c2b72",
-      "at": [
-        "charlotte-country-day:catalog.camps[4].dayLabel",
-        "charlotte-country-day:catalog.camps[6].dayLabel",
-        "charlotte-country-day:catalog.camps[67].dayLabel",
-        "charlotte-country-day:catalog.camps[68].dayLabel",
-        "charlotte-country-day:catalog.camps[69].dayLabel",
-        "charlotte-country-day:catalog.camps[70].dayLabel",
-        "charlotte-country-day:catalog.camps[71].dayLabel"
-      ]
-    },
-    {
-      "t": "জুন 29-জুলাই 2",
-      "of": "a542fb6d",
-      "at": [
-        "charlotte-country-day:catalog.camps[4].weeks",
-        "charlotte-country-day:catalog.camps[6].weeks",
-        "charlotte-country-day:catalog.camps[67].weeks",
-        "charlotte-country-day:catalog.camps[71].weeks"
-      ]
-    },
-    {
-      "t": "স্কুলের প্রথাগত সারাদিনের ক্যাম্প, এখানে তিন সপ্তাহে চলে, যার একটি Juneteenth-এর সংক্ষিপ্ত সপ্তাহ, সঙ্গে 3 জুলাই-এর সংক্ষিপ্ত সপ্তাহ (আলাদাভাবে তালিকাভুক্ত)।",
-      "of": "8b6b44d7",
-      "at": [
-        "charlotte-country-day:catalog.camps[5].desc"
-      ]
-    },
-    {
-      "t": "JK–গ্রেড 5",
-      "of": "c61ef46d",
-      "at": [
-        "charlotte-country-day:catalog.camps[5].gradeLabel",
-        "charlotte-country-day:catalog.camps[6].gradeLabel",
-        "charlotte-country-day:catalog.camps[19].gradeLabel"
-      ]
-    },
-    {
-      "t": "ছোট করা 3 জুলাই সপ্তাহে প্রথাগত ক্যাম্পটি।",
-      "of": "3c30c9a7",
-      "at": [
-        "charlotte-country-day:catalog.camps[6].desc"
-      ]
-    },
-    {
-      "t": "সারাদিনের অন্য প্রথাগত ক্যাম্পটি, চারটি সপ্তাহে চলে।",
-      "of": "1376b0e9",
-      "at": [
-        "charlotte-country-day:catalog.camps[7].desc"
-      ]
-    },
-    {
-      "t": "JK–গ্রেড 4",
-      "of": "c51ef2da",
-      "at": [
-        "charlotte-country-day:catalog.camps[7].gradeLabel",
-        "charlotte-country-day:catalog.camps[18].gradeLabel",
-        "charlotte-country-day:catalog.camps[31].gradeLabel",
-        "charlotte-country-day:catalog.camps[54].gradeLabel",
-        "charlotte-country-day:catalog.camps[56].gradeLabel",
-        "charlotte-country-day:catalog.camps[57].gradeLabel",
-        "charlotte-country-day:catalog.camps[59].gradeLabel",
-        "charlotte-country-day:catalog.camps[60].gradeLabel",
-        "charlotte-country-day:catalog.camps[68].gradeLabel"
-      ]
-    },
-    {
-      "t": "জুন 1-5; জুলাই 6-10; জুলাই 13-17; জুলাই 20-24",
-      "of": "4d50b96f",
-      "at": [
-        "charlotte-country-day:catalog.camps[7].weeks",
-        "charlotte-country-day:catalog.camps[18].weeks",
-        "charlotte-country-day:catalog.camps[56].weeks"
-      ]
-    },
-    {
-      "t": "middle school-এর সারাদিনের ক্যাম্প।",
-      "of": "3cd4839b",
-      "at": [
-        "charlotte-country-day:catalog.camps[8].desc"
-      ]
-    },
-    {
-      "t": "গ্রেড 5–গ্রেড 8",
-      "of": "a0e97abf",
-      "at": [
-        "charlotte-country-day:catalog.camps[8].gradeLabel",
-        "charlotte-country-day:catalog.camps[27].gradeLabel",
-        "charlotte-country-day:catalog.camps[28].gradeLabel",
-        "charlotte-country-day:catalog.camps[30].gradeLabel",
-        "charlotte-country-day:catalog.camps[35].gradeLabel",
-        "charlotte-country-day:catalog.camps[49].gradeLabel"
-      ]
-    },
-    {
-      "t": "জুন 8-12",
-      "of": "66d6879b",
-      "at": [
-        "charlotte-country-day:catalog.camps[8].weeks",
-        "charlotte-country-day:catalog.camps[15].weeks",
-        "charlotte-country-day:catalog.camps[21].weeks",
-        "charlotte-country-day:catalog.camps[26].weeks",
-        "charlotte-country-day:catalog.camps[28].weeks",
-        "charlotte-country-day:catalog.camps[29].weeks",
-        "charlotte-country-day:catalog.camps[30].weeks",
-        "charlotte-country-day:catalog.camps[31].weeks",
-        "charlotte-country-day:catalog.camps[32].weeks",
-        "charlotte-country-day:catalog.camps[40].weeks",
-        "charlotte-country-day:catalog.camps[47].weeks",
-        "charlotte-country-day:catalog.camps[48].weeks",
-        "charlotte-country-day:catalog.camps[53].weeks",
-        "charlotte-country-day:catalog.camps[60].weeks",
-        "charlotte-country-day:catalog.camps[61].weeks",
-        "charlotte-country-day:catalog.camps[62].weeks"
-      ]
-    },
-    {
-      "t": "সারাদিনের একটি ক্রীড়া ক্যাম্প।",
-      "of": "f34c82f6",
-      "at": [
-        "charlotte-country-day:catalog.camps[9].desc"
-      ]
-    },
-    {
-      "t": "K–গ্রেড 6",
-      "of": "ddc178bc",
-      "at": [
-        "charlotte-country-day:catalog.camps[9].gradeLabel",
-        "charlotte-country-day:catalog.camps[34].gradeLabel"
-      ]
-    },
-    {
-      "t": "জুন 1-5",
-      "of": "e79d7870",
-      "at": [
-        "charlotte-country-day:catalog.camps[9].weeks"
-      ]
-    },
-    {
-      "t": "সারাদিনের রোবোটিক্স ও কোডিং।",
-      "of": "b95b9589",
-      "at": [
-        "charlotte-country-day:catalog.camps[10].desc"
-      ]
-    },
-    {
-      "t": "সারাদিন (STEM)",
-      "of": "7c7c960e",
-      "at": [
-        "charlotte-country-day:catalog.camps[10].categoryLabel"
-      ]
-    },
-    {
-      "t": "জুলাই 6-10",
-      "of": "b0758c4d",
-      "at": [
-        "charlotte-country-day:catalog.camps[10].weeks",
-        "charlotte-country-day:catalog.camps[42].weeks",
-        "charlotte-country-day:catalog.camps[55].weeks",
-        "charlotte-country-day:catalog.camps[65].weeks",
-        "trinity-episcopal:catalog.camps[38].weeks",
-        "trinity-episcopal:catalog.camps[39].weeks",
-        "trinity-episcopal:catalog.camps[40].weeks",
-        "trinity-episcopal:catalog.camps[41].weeks",
-        "trinity-episcopal:catalog.camps[42].weeks",
-        "trinity-episcopal:catalog.camps[43].weeks",
-        "trinity-episcopal:catalog.camps[44].weeks",
-        "trinity-episcopal:catalog.camps[45].weeks",
-        "trinity-episcopal:catalog.camps[46].weeks",
-        "trinity-episcopal:catalog.camps[47].weeks",
-        "trinity-episcopal:catalog.camps[48].weeks",
-        "trinity-episcopal:catalog.camps[49].weeks",
-        "trinity-episcopal:catalog.camps[50].weeks",
-        "trinity-episcopal:catalog.camps[51].weeks",
-        "trinity-episcopal:catalog.camps[52].weeks",
-        "trinity-episcopal:catalog.camps[53].weeks"
-      ]
-    },
-    {
-      "t": "সারাদিনের সংগীত-নাট্য, দুটি সপ্তাহে চলে।",
-      "of": "16083e1f",
-      "at": [
-        "charlotte-country-day:catalog.camps[11].desc"
-      ]
-    },
-    {
-      "t": "গ্রেড 1–গ্রেড 5",
-      "of": "df406cf4",
-      "at": [
-        "charlotte-country-day:catalog.camps[11].gradeLabel",
-        "charlotte-country-day:catalog.camps[14].gradeLabel",
-        "charlotte-country-day:catalog.camps[40].gradeLabel",
-        "charlotte-country-day:catalog.camps[41].gradeLabel",
-        "charlotte-country-day:catalog.camps[42].gradeLabel",
-        "charlotte-country-day:catalog.camps[61].gradeLabel",
-        "charlotte-country-day:catalog.camps[64].gradeLabel",
-        "charlotte-country-day:catalog.camps[65].gradeLabel",
-        "charlotte-country-day:catalog.camps[66].gradeLabel",
-        "charlotte-country-day:catalog.camps[67].gradeLabel",
-        "charlotte-country-day:catalog.camps[69].gradeLabel",
-        "charlotte-country-day:catalog.camps[71].gradeLabel"
-      ]
-    },
-    {
-      "t": "জুলাই 6-10; জুলাই 13-17",
-      "of": "f4a6d26b",
-      "at": [
-        "charlotte-country-day:catalog.camps[11].weeks"
-      ]
-    },
-    {
-      "t": "নাম-উল্লেখ করা একজন শিক্ষকের সঙ্গে সারাদিনের নাট্য।",
-      "of": "e4a813fe",
-      "at": [
-        "charlotte-country-day:catalog.camps[12].desc"
-      ]
-    },
-    {
-      "t": "গ্রেড 2–গ্রেড 5",
-      "of": "43301f55",
-      "at": [
-        "charlotte-country-day:catalog.camps[12].gradeLabel",
-        "charlotte-country-day:catalog.camps[43].gradeLabel"
-      ]
-    },
-    {
-      "t": "জুন 22-26",
-      "of": "2d1d6b8e",
-      "at": [
-        "charlotte-country-day:catalog.camps[12].weeks",
-        "charlotte-country-day:catalog.camps[13].weeks",
-        "charlotte-country-day:catalog.camps[24].weeks",
-        "charlotte-country-day:catalog.camps[34].weeks",
-        "charlotte-country-day:catalog.camps[35].weeks",
-        "charlotte-country-day:catalog.camps[50].weeks",
-        "charlotte-country-day:catalog.camps[52].weeks",
-        "trinity-episcopal:catalog.camps[13].weeks",
-        "trinity-episcopal:catalog.camps[14].weeks",
-        "trinity-episcopal:catalog.camps[15].weeks",
-        "trinity-episcopal:catalog.camps[16].weeks",
-        "trinity-episcopal:catalog.camps[17].weeks",
-        "trinity-episcopal:catalog.camps[18].weeks",
-        "trinity-episcopal:catalog.camps[19].weeks",
-        "trinity-episcopal:catalog.camps[20].weeks",
-        "trinity-episcopal:catalog.camps[21].weeks",
-        "trinity-episcopal:catalog.camps[22].weeks",
-        "trinity-episcopal:catalog.camps[23].weeks",
-        "trinity-episcopal:catalog.camps[24].weeks",
-        "trinity-episcopal:catalog.camps[25].weeks"
-      ]
-    },
-    {
-      "t": "সারাদিনের পাহাড়ি সাইক্লিং।",
-      "of": "0a322a4e",
-      "at": [
-        "charlotte-country-day:catalog.camps[13].desc"
-      ]
-    },
-    {
-      "t": "গ্রেড 2–গ্রেড 4",
-      "of": "42301dc2",
-      "at": [
-        "charlotte-country-day:catalog.camps[13].gradeLabel",
-        "charlotte-country-day:catalog.camps[47].gradeLabel"
-      ]
-    },
-    {
-      "t": "শেষ সপ্তাহের সারাদিনের নাট্য ক্যাম্প।",
-      "of": "bd173ceb",
-      "at": [
-        "charlotte-country-day:catalog.camps[14].desc"
-      ]
-    },
-    {
-      "t": "জুলাই 20-24",
-      "of": "f1330710",
-      "at": [
-        "charlotte-country-day:catalog.camps[14].weeks",
-        "charlotte-country-day:catalog.camps[41].weeks",
-        "trinity-episcopal:catalog.camps[68].weeks",
-        "trinity-episcopal:catalog.camps[69].weeks",
-        "trinity-episcopal:catalog.camps[70].weeks",
-        "trinity-episcopal:catalog.camps[71].weeks",
-        "trinity-episcopal:catalog.camps[72].weeks",
-        "trinity-episcopal:catalog.camps[73].weeks",
-        "trinity-episcopal:catalog.camps[74].weeks",
-        "trinity-episcopal:catalog.camps[75].weeks",
-        "trinity-episcopal:catalog.camps[76].weeks",
-        "trinity-episcopal:catalog.camps[77].weeks",
-        "trinity-episcopal:catalog.camps[78].weeks",
-        "trinity-episcopal:catalog.camps[79].weeks",
-        "trinity-episcopal:catalog.camps[80].weeks",
-        "trinity-episcopal:catalog.camps[81].weeks",
-        "trinity-episcopal:catalog.camps[82].weeks"
-      ]
-    },
-    {
-      "t": "কেবল সিনিয়র বর্ষে উঠতে যাওয়াদের জন্য — স্কুলের একমাত্র প্রিমিয়াম শিক্ষামূলক ধরন, একই সপ্তাহে সকাল ও বিকেল দুই বেলাতেই।",
-      "of": "8b54389a",
-      "at": [
-        "charlotte-country-day:catalog.camps[15].desc"
-      ]
-    },
-    {
-      "t": "সকাল/বিকেল (শিক্ষামূলক, প্রিমিয়াম)",
-      "of": "986ac01f",
-      "at": [
-        "charlotte-country-day:catalog.camps[15].categoryLabel"
-      ]
-    },
-    {
-      "t": "গ্রেড 12–গ্রেড 12",
-      "of": "a2aaff46",
-      "at": [
-        "charlotte-country-day:catalog.camps[15].gradeLabel"
-      ]
-    },
-    {
-      "t": "9 am–12 pm & 1–4 pm",
-      "of": "51675814",
-      "at": [
-        "charlotte-country-day:catalog.camps[15].hours"
-      ]
-    },
-    {
-      "t": "Klein Aquatic Center-এ। টানা 25 গজ ফ্রিস্টাইল ও ব্যাকস্ট্রোক পারতে হয়; প্রশিক্ষক-শিক্ষার্থী অনুপাত \"at least 5:1\"।",
-      "of": "8c54f9ab",
-      "at": [
-        "charlotte-country-day:catalog.camps[16].desc"
-      ]
-    },
-    {
-      "t": "বয়স 7–12",
-      "of": "4a24645e",
-      "at": [
-        "charlotte-country-day:catalog.camps[16].gradeLabel",
-        "charlotte-country-day:catalog.camps[17].gradeLabel"
-      ]
-    },
-    {
-      "t": "সোমবার–শুক্রবার",
-      "of": "d160867d",
-      "at": [
-        "charlotte-country-day:catalog.camps[16].dayLabel",
-        "charlotte-country-day:catalog.camps[17].dayLabel"
-      ]
-    },
-    {
-      "t": "পৌঁছে দেওয়া 8:45 am, নিয়ে যাওয়া 5:00 pm",
-      "of": "39a71b3c",
-      "at": [
-        "charlotte-country-day:catalog.camps[16].hours"
-      ]
-    },
-    {
-      "t": "জুন 22–26; জুলাই 13–17",
-      "of": "51885bdc",
-      "at": [
-        "charlotte-country-day:catalog.camps[16].weeks",
-        "charlotte-country-day:catalog.camps[17].weeks"
-      ]
-    },
-    {
-      "t": "অর্ধদিবস সাঁতারের ব্যবস্থা, বাতিলের নীতি এর নিজস্ব ও আলাদা।",
-      "of": "a23f5e13",
-      "at": [
-        "charlotte-country-day:catalog.camps[17].desc"
-      ]
-    },
-    {
-      "t": "পৌঁছে দেওয়া 8:45 am, নিয়ে যাওয়া 12:45 pm",
-      "of": "031b18b5",
-      "at": [
-        "charlotte-country-day:catalog.camps[17].hours"
-      ]
-    },
-    {
-      "t": "প্রথাগত ক্যাম্পের সকালের অংশ, চারটি সপ্তাহে চলে।",
-      "of": "081215f2",
-      "at": [
-        "charlotte-country-day:catalog.camps[18].desc"
-      ]
-    },
-    {
-      "t": "9 am–12 pm",
-      "of": "53a9f507",
-      "at": [
+        "charlotte-country-day:catalog.camps[14].hours",
         "charlotte-country-day:catalog.camps[18].hours",
         "charlotte-country-day:catalog.camps[19].hours",
         "charlotte-country-day:catalog.camps[20].hours",
         "charlotte-country-day:catalog.camps[21].hours",
-        "charlotte-country-day:catalog.camps[22].hours",
-        "charlotte-country-day:catalog.camps[23].hours",
-        "charlotte-country-day:catalog.camps[24].hours",
-        "charlotte-country-day:catalog.camps[25].hours",
-        "charlotte-country-day:catalog.camps[26].hours",
-        "charlotte-country-day:catalog.camps[27].hours",
-        "charlotte-country-day:catalog.camps[28].hours",
-        "charlotte-country-day:catalog.camps[29].hours",
         "charlotte-country-day:catalog.camps[30].hours",
         "charlotte-country-day:catalog.camps[31].hours",
         "charlotte-country-day:catalog.camps[32].hours",
@@ -9205,964 +8797,1481 @@
         "charlotte-country-day:catalog.camps[35].hours",
         "charlotte-country-day:catalog.camps[36].hours",
         "charlotte-country-day:catalog.camps[37].hours",
-        "charlotte-country-day:catalog.camps[38].hours",
         "charlotte-country-day:catalog.camps[39].hours",
         "charlotte-country-day:catalog.camps[40].hours",
         "charlotte-country-day:catalog.camps[41].hours",
-        "charlotte-country-day:catalog.camps[42].hours",
-        "charlotte-country-day:catalog.camps[43].hours",
-        "charlotte-country-day:catalog.camps[44].hours",
         "charlotte-country-day:catalog.camps[45].hours",
         "charlotte-country-day:catalog.camps[46].hours",
         "charlotte-country-day:catalog.camps[47].hours",
         "charlotte-country-day:catalog.camps[48].hours",
         "charlotte-country-day:catalog.camps[49].hours",
-        "charlotte-country-day:catalog.camps[50].hours",
-        "charlotte-country-day:catalog.camps[51].hours",
-        "charlotte-country-day:catalog.camps[52].hours",
-        "charlotte-country-day:catalog.camps[53].hours",
-        "charlotte-country-day:catalog.camps[54].hours",
         "charlotte-country-day:catalog.camps[55].hours",
-        "charlotte-country-day:catalog.camps[70].hours",
-        "charlotte-country-day:catalog.camps[71].hours"
-      ]
-    },
-    {
-      "t": "সকালের টেনিস, প্রথম দুটি সপ্তাহে চলে।",
-      "of": "7c7c81cc",
-      "at": [
-        "charlotte-country-day:catalog.camps[19].desc"
-      ]
-    },
-    {
-      "t": "জুন 1-5; জুন 8-12",
-      "of": "dd6e2101",
-      "at": [
-        "charlotte-country-day:catalog.camps[19].weeks"
-      ]
-    },
-    {
-      "t": "স্কুলের নিজস্ব কোচদের সঙ্গে সকালের বাস্কেটবল।",
-      "of": "375d56e1",
-      "at": [
-        "charlotte-country-day:catalog.camps[20].desc"
-      ]
-    },
-    {
-      "t": "K–গ্রেড 7",
-      "of": "dec17a4f",
-      "at": [
-        "charlotte-country-day:catalog.camps[20].gradeLabel"
-      ]
-    },
-    {
-      "t": "জুন 1-5; জুলাই 6-10",
-      "of": "950c50cf",
-      "at": [
-        "charlotte-country-day:catalog.camps[20].weeks"
-      ]
-    },
-    {
-      "t": "গোলরক্ষকদের জন্য আলাদা কোচিংসহ সকার।",
-      "of": "bc8660cc",
-      "at": [
-        "charlotte-country-day:catalog.camps[21].desc"
-      ]
-    },
-    {
-      "t": "K–গ্রেড 8",
-      "of": "e3c1822e",
-      "at": [
-        "charlotte-country-day:catalog.camps[21].gradeLabel",
-        "charlotte-country-day:catalog.camps[22].gradeLabel",
-        "charlotte-country-day:catalog.camps[32].gradeLabel"
-      ]
-    },
-    {
-      "t": "সাধারণ সকার ক্যাম্প, তিনটি সপ্তাহে চলে। চার দিনের সপ্তাহগুলোতে $230, অন্যথায় $280।",
-      "of": "e96afce8",
-      "at": [
-        "charlotte-country-day:catalog.camps[22].desc"
-      ]
-    },
-    {
-      "t": "সোম–শুক্র · 4 দিনের সপ্তাহে সোম–বৃহস্পতি",
-      "of": "d07be753",
-      "at": [
-        "charlotte-country-day:catalog.camps[22].dayLabel",
-        "charlotte-country-day:catalog.camps[33].dayLabel",
-        "charlotte-country-day:catalog.camps[39].dayLabel",
-        "charlotte-country-day:catalog.camps[49].dayLabel",
-        "charlotte-country-day:catalog.camps[54].dayLabel",
-        "charlotte-country-day:catalog.camps[57].dayLabel",
-        "charlotte-country-day:catalog.camps[59].dayLabel"
-      ]
-    },
-    {
-      "t": "জুন 15-18; জুলাই 13-17; জুলাই 20-24",
-      "of": "ecebc3d9",
-      "at": [
-        "charlotte-country-day:catalog.camps[22].weeks"
-      ]
-    },
-    {
-      "t": "অংশীদার-পরিচালিত একটি সকার ক্যাম্প, বয়স 4 থেকে গ্রেড 8 পর্যন্ত।",
-      "of": "a04c5907",
-      "at": [
-        "charlotte-country-day:catalog.camps[23].desc"
-      ]
-    },
-    {
-      "t": "বয়স 4–গ্রেড 8",
-      "of": "b003ec20",
-      "at": [
-        "charlotte-country-day:catalog.camps[23].gradeLabel",
-        "charlotte-country-day:catalog.camps[58].gradeLabel"
-      ]
-    },
-    {
-      "t": "জুন 22-26; জুলাই 6-10",
-      "of": "ebb82755",
-      "at": [
-        "charlotte-country-day:catalog.camps[23].weeks",
-        "charlotte-country-day:catalog.camps[63].weeks"
-      ]
-    },
-    {
-      "t": "বিস্তৃত একটি গ্রেড-পরিসরজুড়ে কুস্তি।",
-      "of": "74cb11c8",
-      "at": [
-        "charlotte-country-day:catalog.camps[24].desc"
-      ]
-    },
-    {
-      "t": "গ্রেড 1–গ্রেড 8",
-      "of": "d4405ba3",
-      "at": [
-        "charlotte-country-day:catalog.camps[24].gradeLabel"
-      ]
-    },
-    {
-      "t": "ফিল্ড হকি, K থেকে গ্রেড 9।",
-      "of": "92927172",
-      "at": [
-        "charlotte-country-day:catalog.camps[25].desc"
-      ]
-    },
-    {
-      "t": "K–গ্রেড 9",
-      "of": "e4c183c1",
-      "at": [
-        "charlotte-country-day:catalog.camps[25].gradeLabel"
-      ]
-    },
-    {
-      "t": "জুলাই 13-17",
-      "of": "c594af34",
-      "at": [
-        "charlotte-country-day:catalog.camps[25].weeks",
-        "charlotte-country-day:catalog.camps[43].weeks",
-        "charlotte-country-day:catalog.camps[44].weeks",
-        "charlotte-country-day:catalog.camps[64].weeks",
-        "charlotte-country-day:catalog.camps[66].weeks",
-        "trinity-episcopal:catalog.camps[54].weeks",
-        "trinity-episcopal:catalog.camps[55].weeks",
-        "trinity-episcopal:catalog.camps[56].weeks",
-        "trinity-episcopal:catalog.camps[57].weeks",
-        "trinity-episcopal:catalog.camps[58].weeks",
-        "trinity-episcopal:catalog.camps[59].weeks",
-        "trinity-episcopal:catalog.camps[60].weeks",
-        "trinity-episcopal:catalog.camps[61].weeks",
-        "trinity-episcopal:catalog.camps[62].weeks",
-        "trinity-episcopal:catalog.camps[63].weeks",
-        "trinity-episcopal:catalog.camps[64].weeks",
-        "trinity-episcopal:catalog.camps[65].weeks",
-        "trinity-episcopal:catalog.camps[66].weeks",
-        "trinity-episcopal:catalog.camps[67].weeks"
-      ]
-    },
-    {
-      "t": "মাঝের গ্রেডগুলোর জন্য মেয়েদের ল্যাক্রোস।",
-      "of": "79c306bb",
-      "at": [
-        "charlotte-country-day:catalog.camps[26].desc"
-      ]
-    },
-    {
-      "t": "গ্রেড 2–গ্রেড 6",
-      "of": "40301a9c",
-      "at": [
-        "charlotte-country-day:catalog.camps[26].gradeLabel"
-      ]
-    },
-    {
-      "t": "মেয়েদের বাস্কেটবল, ভিন্ন ভিন্ন সপ্তাহে দুটি আলাদা গ্রেড-ভাগের জন্য।",
-      "of": "04d20c98",
-      "at": [
-        "charlotte-country-day:catalog.camps[27].desc"
-      ]
-    },
-    {
-      "t": "জুন 8-12; জুলাই 13-17",
-      "of": "ff139ae1",
-      "at": [
-        "charlotte-country-day:catalog.camps[27].weeks"
-      ]
-    },
-    {
-      "t": "middle school-এর ভলিবল।",
-      "of": "f032ff39",
-      "at": [
-        "charlotte-country-day:catalog.camps[28].desc"
-      ]
-    },
-    {
-      "t": "middle school-এর চিয়ারলিডিং।",
-      "of": "ec695ece",
-      "at": [
-        "charlotte-country-day:catalog.camps[29].desc"
-      ]
-    },
-    {
-      "t": "গ্রেড 4–গ্রেড 8",
-      "of": "ec0b7668",
-      "at": [
-        "charlotte-country-day:catalog.camps[29].gradeLabel"
-      ]
-    },
-    {
-      "t": "অবস্থান অনুযায়ী নির্দিষ্ট বেসবল প্রশিক্ষণ।",
-      "of": "76f11113",
-      "at": [
-        "charlotte-country-day:catalog.camps[30].desc"
-      ]
-    },
-    {
-      "t": "সবচেয়ে ছোট ক্যাম্পারদের জন্য বেসবল।",
-      "of": "c66946da",
-      "at": [
-        "charlotte-country-day:catalog.camps[31].desc"
-      ]
-    },
-    {
-      "t": "দূরপাল্লার দৌড়, K থেকে গ্রেড 8।",
-      "of": "1b60f7ea",
-      "at": [
-        "charlotte-country-day:catalog.camps[32].desc"
-      ]
-    },
-    {
-      "t": "নাম-উল্লেখ করা প্রশিক্ষকদের সঙ্গে পিকলবল। চার দিনের সপ্তাহগুলোতে $230, অন্যথায় $280।",
-      "of": "8568eba4",
-      "at": [
-        "charlotte-country-day:catalog.camps[33].desc"
-      ]
-    },
-    {
-      "t": "গ্রেড 2–গ্রেড 7",
-      "of": "41301c2f",
-      "at": [
-        "charlotte-country-day:catalog.camps[33].gradeLabel"
-      ]
-    },
-    {
-      "t": "জুন 22-26; জুন 29-জুলাই 2",
-      "of": "b7da47f5",
-      "at": [
-        "charlotte-country-day:catalog.camps[33].weeks",
-        "charlotte-country-day:catalog.camps[54].weeks"
-      ]
-    },
-    {
-      "t": "অংশীদার-পরিচালিত কারাতে।",
-      "of": "9554c0e5",
-      "at": [
-        "charlotte-country-day:catalog.camps[34].desc"
-      ]
-    },
-    {
-      "t": "middle school-এর রোবোটিক্স ও কোডিংয়ের অর্ধদিবস।",
-      "of": "cb2d99ca",
-      "at": [
-        "charlotte-country-day:catalog.camps[35].desc"
-      ]
-    },
-    {
-      "t": "সকাল (STEM)",
-      "of": "b93b412d",
-      "at": [
-        "charlotte-country-day:catalog.camps[35].categoryLabel",
-        "charlotte-country-day:catalog.camps[71].categoryLabel"
-      ]
-    },
-    {
-      "t": "সবচেয়ে ছোট ভাগের জন্য ছবির বইয়ের সঙ্গে জুড়ে দেওয়া বিজ্ঞান।",
-      "of": "2ee402c5",
-      "at": [
-        "charlotte-country-day:catalog.camps[36].desc"
-      ]
-    },
-    {
-      "t": "JK–গ্রেড 2",
-      "of": "bf1ee968",
-      "at": [
-        "charlotte-country-day:catalog.camps[36].gradeLabel",
-        "charlotte-country-day:catalog.camps[63].gradeLabel"
-      ]
-    },
-    {
-      "t": "জুন 8-12; জুন 22-26",
-      "of": "e5591b67",
-      "at": [
-        "charlotte-country-day:catalog.camps[36].weeks",
-        "charlotte-country-day:catalog.camps[46].weeks"
-      ]
-    },
-    {
-      "t": "প্রাথমিক গণিতের সমৃদ্ধি।",
-      "of": "274bfeff",
-      "at": [
-        "charlotte-country-day:catalog.camps[37].desc"
-      ]
-    },
-    {
-      "t": "JK–গ্রেড 1",
-      "of": "c21eee21",
-      "at": [
-        "charlotte-country-day:catalog.camps[37].gradeLabel"
-      ]
-    },
-    {
-      "t": "জুন 8-12; জুলাই 20-24",
-      "of": "56de35e5",
-      "at": [
-        "charlotte-country-day:catalog.camps[37].weeks"
-      ]
-    },
-    {
-      "t": "প্রাথমিক সাক্ষরতা, আলাদা চারটি সপ্তাহে চলে।",
-      "of": "a392397b",
-      "at": [
-        "charlotte-country-day:catalog.camps[38].desc"
-      ]
-    },
-    {
-      "t": "K–গ্রেড 1",
-      "of": "dcc17729",
-      "at": [
-        "charlotte-country-day:catalog.camps[38].gradeLabel"
-      ]
-    },
-    {
-      "t": "জুন 8-12; জুন 22-26; জুলাই 6-10; জুলাই 20-24",
-      "of": "5511bd4c",
-      "at": [
-        "charlotte-country-day:catalog.camps[38].weeks"
-      ]
-    },
-    {
-      "t": "তালিকার সবচেয়ে বিস্তৃত গ্রেড-পরিসর — গ্রেড 1 থেকে 12। চার দিনের সপ্তাহগুলোতে $230, অন্যথায় $280।",
-      "of": "883f4c19",
-      "at": [
-        "charlotte-country-day:catalog.camps[39].desc"
-      ]
-    },
-    {
-      "t": "গ্রেড 1–গ্রেড 12",
-      "of": "c061846e",
-      "at": [
-        "charlotte-country-day:catalog.camps[39].gradeLabel"
-      ]
-    },
-    {
-      "t": "জুন 8-12; জুন 15-18",
-      "of": "0125086c",
-      "at": [
-        "charlotte-country-day:catalog.camps[39].weeks",
-        "charlotte-country-day:catalog.camps[49].weeks"
-      ]
-    },
-    {
-      "t": "সাধারণ বিজ্ঞান ও উদ্ভাবন।",
-      "of": "b55ba334",
-      "at": [
-        "charlotte-country-day:catalog.camps[40].desc"
-      ]
-    },
-    {
-      "t": "হাতে-কলমে মাখামাখি বিজ্ঞান।",
-      "of": "b3299ade",
-      "at": [
-        "charlotte-country-day:catalog.camps[41].desc"
-      ]
-    },
-    {
-      "t": "ফরেনসিক ও সংকেত ভাঙা।",
-      "of": "b5fac0b6",
-      "at": [
-        "charlotte-country-day:catalog.camps[42].desc"
-      ]
-    },
-    {
-      "t": "গড়া ও বানানো।",
-      "of": "7109ef41",
-      "at": [
-        "charlotte-country-day:catalog.camps[43].desc"
-      ]
-    },
-    {
-      "t": "সবচেয়ে ছোট ক্যাম্পারদের জন্য বিজ্ঞান।",
-      "of": "4ee8531a",
-      "at": [
-        "charlotte-country-day:catalog.camps[44].desc"
-      ]
-    },
-    {
-      "t": "বয়স 4–গ্রেড 1",
-      "of": "b903fa4b",
-      "at": [
-        "charlotte-country-day:catalog.camps[44].gradeLabel",
-        "charlotte-country-day:catalog.camps[50].gradeLabel",
-        "charlotte-country-day:catalog.camps[51].gradeLabel"
-      ]
-    },
-    {
-      "t": "নাম-উল্লেখ করা একজন শিক্ষকের সঙ্গে মেকার ক্যাম্প, ভিন্ন ভিন্ন সপ্তাহে দুটি গ্রেড-ভাগের জন্য।",
-      "of": "74a698f0",
-      "at": [
-        "charlotte-country-day:catalog.camps[45].desc"
-      ]
-    },
-    {
-      "t": "গ্রেড 1–গ্রেড 2",
-      "of": "de406b61",
-      "at": [
-        "charlotte-country-day:catalog.camps[45].gradeLabel"
-      ]
-    },
-    {
-      "t": "আন্তর্জাতিক থিমে রন্ধন ক্যাম্প।",
-      "of": "50b7d111",
-      "at": [
-        "charlotte-country-day:catalog.camps[46].desc"
-      ]
-    },
-    {
-      "t": "গ্রেড 1–গ্রেড 3",
-      "of": "dd4069ce",
-      "at": [
-        "charlotte-country-day:catalog.camps[46].gradeLabel"
-      ]
-    },
-    {
-      "t": "সৃজনশীল লেখা ও গল্প বলা।",
-      "of": "77678179",
-      "at": [
-        "charlotte-country-day:catalog.camps[47].desc"
-      ]
-    },
-    {
-      "t": "একেবারে ছোটদের জন্য নাট্য।",
-      "of": "52b727fe",
-      "at": [
-        "charlotte-country-day:catalog.camps[48].desc"
-      ]
-    },
-    {
-      "t": "বয়স 4–K",
-      "of": "c7728de6",
-      "at": [
-        "charlotte-country-day:catalog.camps[48].gradeLabel"
-      ]
-    },
-    {
-      "t": "কণ্ঠসংগীত ক্যাম্প, ভিন্ন ভিন্ন সপ্তাহে দুটি গ্রেড-ভাগের জন্য। চার দিনের সপ্তাহগুলোতে $230, অন্যথায় $280।",
-      "of": "73e9ae92",
-      "at": [
-        "charlotte-country-day:catalog.camps[49].desc"
-      ]
-    },
-    {
-      "t": "Charlotte Ballet Academy-র সঙ্গে যৌথভাবে পরিচালিত।",
-      "of": "a0481fe7",
-      "at": [
-        "charlotte-country-day:catalog.camps[50].desc"
-      ]
-    },
-    {
-      "t": "নড়াচড়া ও সংগীত, সকাল ও বিকেল দুই বেলাতেই।",
-      "of": "f493c542",
-      "at": [
-        "charlotte-country-day:catalog.camps[51].desc"
-      ]
-    },
-    {
-      "t": "জুন 22-26; জুলাই 20-24",
-      "of": "50a0ba68",
-      "at": [
-        "charlotte-country-day:catalog.camps[51].weeks"
-      ]
-    },
-    {
-      "t": "কারুশিল্প ও নকশা।",
-      "of": "64d29b44",
-      "at": [
-        "charlotte-country-day:catalog.camps[52].desc"
-      ]
-    },
-    {
-      "t": "ছোটদের ভাগের জন্য পুঁতির কাজ ও গয়না।",
-      "of": "3841c5f0",
-      "at": [
-        "charlotte-country-day:catalog.camps[53].desc"
-      ]
-    },
-    {
-      "t": "K–গ্রেড 2",
-      "of": "d9c17270",
-      "at": [
-        "charlotte-country-day:catalog.camps[53].gradeLabel"
-      ]
-    },
-    {
-      "t": "নানা ধরনের খেলার একটি স্বাদ। চার দিনের সপ্তাহগুলোতে $230, অন্যথায় $280।",
-      "of": "241e46cf",
-      "at": [
-        "charlotte-country-day:catalog.camps[54].desc"
-      ]
-    },
-    {
-      "t": "ছোটদের ভাগের জন্য থিমভিত্তিক ক্যাম্প।",
-      "of": "8ff8de4f",
-      "at": [
-        "charlotte-country-day:catalog.camps[55].desc"
-      ]
-    },
-    {
-      "t": "K–গ্রেড 3",
-      "of": "dac17403",
-      "at": [
-        "charlotte-country-day:catalog.camps[55].gradeLabel",
-        "charlotte-country-day:catalog.camps[70].gradeLabel"
-      ]
-    },
-    {
-      "t": "প্রথাগত ক্যাম্পের বিকেলের অংশ।",
-      "of": "8c4906b1",
-      "at": [
-        "charlotte-country-day:catalog.camps[56].desc"
-      ]
-    },
-    {
-      "t": "1–4 pm",
-      "of": "3dd9ed1a",
-      "at": [
         "charlotte-country-day:catalog.camps[56].hours",
         "charlotte-country-day:catalog.camps[57].hours",
         "charlotte-country-day:catalog.camps[58].hours",
-        "charlotte-country-day:catalog.camps[59].hours",
-        "charlotte-country-day:catalog.camps[60].hours",
-        "charlotte-country-day:catalog.camps[61].hours",
         "charlotte-country-day:catalog.camps[62].hours",
         "charlotte-country-day:catalog.camps[63].hours",
         "charlotte-country-day:catalog.camps[64].hours",
         "charlotte-country-day:catalog.camps[65].hours",
         "charlotte-country-day:catalog.camps[66].hours",
         "charlotte-country-day:catalog.camps[67].hours",
-        "charlotte-country-day:catalog.camps[68].hours",
-        "charlotte-country-day:catalog.camps[69].hours"
+        "charlotte-country-day:catalog.camps[71].hours",
+        "charlotte-country-day:catalog.camps[72].hours",
+        "charlotte-country-day:catalog.camps[73].hours",
+        "charlotte-country-day:catalog.camps[74].hours",
+        "charlotte-country-day:catalog.camps[75].hours",
+        "charlotte-country-day:catalog.camps[76].hours",
+        "charlotte-country-day:catalog.camps[77].hours",
+        "charlotte-country-day:catalog.camps[78].hours",
+        "charlotte-country-day:catalog.camps[79].hours",
+        "charlotte-country-day:catalog.camps[80].hours",
+        "charlotte-country-day:catalog.camps[81].hours",
+        "charlotte-country-day:catalog.camps[82].hours",
+        "charlotte-country-day:catalog.camps[83].hours",
+        "charlotte-country-day:catalog.camps[84].hours",
+        "charlotte-country-day:catalog.camps[85].hours",
+        "charlotte-country-day:catalog.camps[86].hours",
+        "charlotte-country-day:catalog.camps[87].hours",
+        "charlotte-country-day:catalog.camps[88].hours"
       ]
     },
     {
-      "t": "তালিকার সবচেয়ে বেশিবার চলা ক্যাম্প — আট সপ্তাহের মধ্যে সাতটিতেই আছে। চার দিনের সপ্তাহগুলোতে $230, অন্যথায় $280।",
-      "of": "563634ce",
+      "t": "জুন 7–11, জুলাই 12–16, জুলাই 19–23, জুলাই 26–30",
+      "of": "9b2026c8",
+      "at": [
+        "charlotte-country-day:catalog.camps[0].weeks",
+        "charlotte-country-day:catalog.camps[2].weeks"
+      ]
+    },
+    {
+      "t": "ক্যাম্পাররা সারা বিশ্বের খাবার রান্না করে এবং সেই খাবারগুলো যে দেশ থেকে এসেছে সেগুলো সম্পর্কে জানে।",
+      "of": "acccc4ac",
+      "at": [
+        "charlotte-country-day:catalog.camps[1].desc"
+      ]
+    },
+    {
+      "t": "গ্রেড 1–4",
+      "of": "c3d4535d",
+      "at": [
+        "charlotte-country-day:catalog.camps[1].gradeLabel",
+        "charlotte-country-day:catalog.camps[10].gradeLabel",
+        "charlotte-country-day:catalog.camps[14].gradeLabel",
+        "charlotte-country-day:catalog.camps[15].gradeLabel",
+        "charlotte-country-day:catalog.camps[16].gradeLabel",
+        "charlotte-country-day:catalog.camps[17].gradeLabel",
+        "charlotte-country-day:catalog.camps[18].gradeLabel",
+        "charlotte-country-day:catalog.camps[19].gradeLabel",
+        "charlotte-country-day:catalog.camps[21].gradeLabel",
+        "charlotte-country-day:catalog.camps[23].gradeLabel",
+        "charlotte-country-day:catalog.camps[24].gradeLabel",
+        "charlotte-country-day:catalog.camps[25].gradeLabel",
+        "charlotte-country-day:catalog.camps[26].gradeLabel",
+        "charlotte-country-day:catalog.camps[28].gradeLabel",
+        "charlotte-country-day:catalog.camps[30].gradeLabel",
+        "charlotte-country-day:catalog.camps[31].gradeLabel",
+        "charlotte-country-day:catalog.camps[32].gradeLabel",
+        "charlotte-country-day:catalog.camps[33].gradeLabel",
+        "charlotte-country-day:catalog.camps[34].gradeLabel",
+        "charlotte-country-day:catalog.camps[35].gradeLabel",
+        "charlotte-country-day:catalog.camps[36].gradeLabel",
+        "charlotte-country-day:catalog.camps[37].gradeLabel",
+        "charlotte-country-day:catalog.camps[38].gradeLabel",
+        "charlotte-country-day:catalog.camps[40].gradeLabel",
+        "charlotte-country-day:catalog.camps[41].gradeLabel",
+        "charlotte-country-day:catalog.camps[42].gradeLabel",
+        "charlotte-country-day:catalog.camps[43].gradeLabel",
+        "charlotte-country-day:catalog.camps[44].gradeLabel",
+        "charlotte-country-day:catalog.camps[52].gradeLabel",
+        "charlotte-country-day:catalog.camps[54].gradeLabel",
+        "charlotte-country-day:catalog.camps[71].gradeLabel",
+        "charlotte-country-day:catalog.camps[72].gradeLabel"
+      ]
+    },
+    {
+      "t": "জুন 7–11, জুন 21–25, জুন 28–জুলাই 2",
+      "of": "3a56fb1f",
+      "at": [
+        "charlotte-country-day:catalog.camps[1].weeks",
+        "charlotte-country-day:catalog.camps[3].weeks"
+      ]
+    },
+    {
+      "t": "1–4 pm",
+      "of": "3dd9ed1a",
+      "at": [
+        "charlotte-country-day:catalog.camps[2].hours",
+        "charlotte-country-day:catalog.camps[15].hours",
+        "charlotte-country-day:catalog.camps[16].hours",
+        "charlotte-country-day:catalog.camps[17].hours",
+        "charlotte-country-day:catalog.camps[22].hours",
+        "charlotte-country-day:catalog.camps[23].hours",
+        "charlotte-country-day:catalog.camps[24].hours",
+        "charlotte-country-day:catalog.camps[25].hours",
+        "charlotte-country-day:catalog.camps[26].hours",
+        "charlotte-country-day:catalog.camps[27].hours",
+        "charlotte-country-day:catalog.camps[42].hours",
+        "charlotte-country-day:catalog.camps[43].hours",
+        "charlotte-country-day:catalog.camps[44].hours",
+        "charlotte-country-day:catalog.camps[50].hours",
+        "charlotte-country-day:catalog.camps[51].hours",
+        "charlotte-country-day:catalog.camps[59].hours",
+        "charlotte-country-day:catalog.camps[60].hours",
+        "charlotte-country-day:catalog.camps[68].hours",
+        "charlotte-country-day:catalog.camps[69].hours",
+        "charlotte-country-day:catalog.camps[89].hours",
+        "charlotte-country-day:catalog.camps[90].hours",
+        "charlotte-country-day:catalog.camps[91].hours"
+      ]
+    },
+    {
+      "t": "প্রথাগত সারাদিনের ক্যাম্প: মাছ ধরা, খেলাধুলা, আঁকাআঁকি ও কারুকাজ, থিমভিত্তিক দিন আর একটি প্রতিভা প্রদর্শনী।",
+      "of": "ca0bb5a2",
+      "at": [
+        "charlotte-country-day:catalog.camps[3].desc",
+        "charlotte-country-day:catalog.camps[4].desc"
+      ]
+    },
+    {
+      "t": "গ্রেড JK–5",
+      "of": "1dc7b228",
+      "at": [
+        "charlotte-country-day:catalog.camps[3].gradeLabel",
+        "charlotte-country-day:catalog.camps[4].gradeLabel",
+        "charlotte-country-day:catalog.camps[5].gradeLabel",
+        "charlotte-country-day:catalog.camps[6].gradeLabel"
+      ]
+    },
+    {
+      "t": "8:30 am–4 pm",
+      "of": "894068a4",
+      "at": [
+        "charlotte-country-day:catalog.camps[3].hours",
+        "charlotte-country-day:catalog.camps[4].hours",
+        "charlotte-country-day:catalog.camps[5].hours",
+        "charlotte-country-day:catalog.camps[6].hours",
+        "charlotte-country-day:catalog.camps[7].hours",
+        "charlotte-country-day:catalog.camps[8].hours",
+        "charlotte-country-day:catalog.camps[9].hours",
+        "charlotte-country-day:catalog.camps[28].hours",
+        "charlotte-country-day:catalog.camps[29].hours",
+        "charlotte-country-day:catalog.camps[38].hours",
+        "charlotte-country-day:catalog.camps[52].hours",
+        "charlotte-country-day:catalog.camps[53].hours",
+        "charlotte-country-day:catalog.camps[54].hours",
+        "charlotte-country-day:catalog.camps[61].hours",
+        "charlotte-country-day:catalog.camps[70].hours"
+      ]
+    },
+    {
+      "t": "4 দিনের সপ্তাহ",
+      "of": "1c5c2b72",
+      "at": [
+        "charlotte-country-day:catalog.camps[4].dayLabel",
+        "charlotte-country-day:catalog.camps[6].dayLabel",
+        "charlotte-country-day:catalog.camps[9].dayLabel",
+        "charlotte-country-day:catalog.camps[16].dayLabel",
+        "charlotte-country-day:catalog.camps[19].dayLabel",
+        "charlotte-country-day:catalog.camps[21].dayLabel",
+        "charlotte-country-day:catalog.camps[25].dayLabel",
+        "charlotte-country-day:catalog.camps[28].dayLabel",
+        "charlotte-country-day:catalog.camps[33].dayLabel",
+        "charlotte-country-day:catalog.camps[36].dayLabel",
+        "charlotte-country-day:catalog.camps[43].dayLabel",
+        "charlotte-country-day:catalog.camps[46].dayLabel",
+        "charlotte-country-day:catalog.camps[48].dayLabel",
+        "charlotte-country-day:catalog.camps[51].dayLabel",
+        "charlotte-country-day:catalog.camps[56].dayLabel",
+        "charlotte-country-day:catalog.camps[62].dayLabel",
+        "charlotte-country-day:catalog.camps[65].dayLabel",
+        "charlotte-country-day:catalog.camps[69].dayLabel",
+        "charlotte-country-day:catalog.camps[78].dayLabel",
+        "charlotte-country-day:catalog.camps[79].dayLabel",
+        "charlotte-country-day:catalog.camps[85].dayLabel"
+      ]
+    },
+    {
+      "t": "জুন 14–17*",
+      "of": "370d57a3",
+      "at": [
+        "charlotte-country-day:catalog.camps[4].weeks",
+        "charlotte-country-day:catalog.camps[6].weeks",
+        "charlotte-country-day:catalog.camps[16].weeks",
+        "charlotte-country-day:catalog.camps[19].weeks",
+        "charlotte-country-day:catalog.camps[28].weeks",
+        "charlotte-country-day:catalog.camps[33].weeks",
+        "charlotte-country-day:catalog.camps[46].weeks",
+        "charlotte-country-day:catalog.camps[51].weeks",
+        "charlotte-country-day:catalog.camps[56].weeks",
+        "charlotte-country-day:catalog.camps[62].weeks",
+        "charlotte-country-day:catalog.camps[79].weeks",
+        "charlotte-country-day:catalog.camps[85].weeks"
+      ]
+    },
+    {
+      "t": "South Carolina-র Richburg-এর একটি খামার La Finca-তে টাট্টু ঘোড়ায় চড়া, পশুপাখি, ফসল তোলা ও খামারের নাশতা। ক্যাম্পাররা সেখানে বাসে করে যায়।",
+      "of": "420c18ab",
+      "at": [
+        "charlotte-country-day:catalog.camps[5].desc",
+        "charlotte-country-day:catalog.camps[6].desc"
+      ]
+    },
+    {
+      "t": "জুন 7–11, জুন 21–25",
+      "of": "9d047f68",
+      "at": [
+        "charlotte-country-day:catalog.camps[5].weeks",
+        "charlotte-country-day:catalog.camps[11].weeks",
+        "charlotte-country-day:catalog.camps[13].weeks"
+      ]
+    },
+    {
+      "t": "middle school-এর শিক্ষার্থীদের জন্য বাইরে ঘুরতে যাওয়া: হাইকিং, ট্রেইলে সাইক্লিং, কোয়ারির পানিতে সাঁতার, কায়াকিং ও প্যাডেল বোর্ডিং। ক্যাম্পটি এবার পনেরোতম বছরে।",
+      "of": "38e109b5",
+      "at": [
+        "charlotte-country-day:catalog.camps[7].desc"
+      ]
+    },
+    {
+      "t": "গ্রেড 5–8",
+      "of": "0bea3f5d",
+      "at": [
+        "charlotte-country-day:catalog.camps[7].gradeLabel",
+        "charlotte-country-day:catalog.camps[53].gradeLabel",
+        "charlotte-country-day:catalog.camps[73].gradeLabel",
+        "charlotte-country-day:catalog.camps[81].gradeLabel",
+        "charlotte-country-day:catalog.camps[82].gradeLabel",
+        "charlotte-country-day:catalog.camps[83].gradeLabel",
+        "charlotte-country-day:catalog.camps[84].gradeLabel",
+        "charlotte-country-day:catalog.camps[87].gradeLabel",
+        "charlotte-country-day:catalog.camps[91].gradeLabel"
+      ]
+    },
+    {
+      "t": "জুন 7–11",
+      "of": "f9c432c3",
+      "at": [
+        "charlotte-country-day:catalog.camps[7].weeks",
+        "charlotte-country-day:catalog.camps[12].weeks",
+        "charlotte-country-day:catalog.camps[30].weeks",
+        "charlotte-country-day:catalog.camps[31].weeks",
+        "charlotte-country-day:catalog.camps[39].weeks",
+        "charlotte-country-day:catalog.camps[45].weeks",
+        "charlotte-country-day:catalog.camps[58].weeks",
+        "charlotte-country-day:catalog.camps[60].weeks",
+        "charlotte-country-day:catalog.camps[61].weeks",
+        "charlotte-country-day:catalog.camps[71].weeks",
+        "charlotte-country-day:catalog.camps[72].weeks",
+        "charlotte-country-day:catalog.camps[76].weeks",
+        "charlotte-country-day:catalog.camps[80].weeks",
+        "charlotte-country-day:catalog.camps[81].weeks",
+        "charlotte-country-day:catalog.camps[84].weeks",
+        "charlotte-country-day:catalog.camps[89].weeks"
+      ]
+    },
+    {
+      "t": "স্কুলের নতুন প্রধান সারাদিনের ক্যাম্প, প্রতি সপ্তাহে ভিন্ন থিম।",
+      "of": "5b7075d1",
+      "at": [
+        "charlotte-country-day:catalog.camps[8].desc",
+        "charlotte-country-day:catalog.camps[9].desc"
+      ]
+    },
+    {
+      "t": "গ্রেড JK–6",
+      "of": "20c7b6e1",
+      "at": [
+        "charlotte-country-day:catalog.camps[8].gradeLabel",
+        "charlotte-country-day:catalog.camps[9].gradeLabel"
+      ]
+    },
+    {
+      "t": "জুলাই 12–16, জুলাই 19–23, জুলাই 26–30, আগস্ট 2–6, আগস্ট 9–13",
+      "of": "1e454a2b",
+      "at": [
+        "charlotte-country-day:catalog.camps[8].weeks"
+      ]
+    },
+    {
+      "t": "জুন 1–5*, জুলাই 6–9*",
+      "of": "f53bd3b2",
+      "at": [
+        "charlotte-country-day:catalog.camps[9].weeks"
+      ]
+    },
+    {
+      "t": "ক্যাম্পাররা আসল স্টেথোস্কোপ, এক্স-রে ও ব্যান্ডেজ নিয়ে খুদে ডাক্তার সাজে, আর সরঞ্জামগুলো বাড়ি নিয়ে যায়। পরিচালনায় Kodely।",
+      "of": "5cf5ef08",
+      "at": [
+        "charlotte-country-day:catalog.camps[10].desc"
+      ]
+    },
+    {
+      "t": "জুন 7–11, জুন 21–25, জুলাই 19–23",
+      "of": "35086b9e",
+      "at": [
+        "charlotte-country-day:catalog.camps[10].weeks"
+      ]
+    },
+    {
+      "t": "গল্পের সঙ্গে হাতে-কলমে বিজ্ঞান, প্রযুক্তি, প্রকৌশল ও গণিতের প্রকল্প।",
+      "of": "7965a6d3",
+      "at": [
+        "charlotte-country-day:catalog.camps[11].desc"
+      ]
+    },
+    {
+      "t": "গ্রেড JK–1",
+      "of": "21c7b874",
+      "at": [
+        "charlotte-country-day:catalog.camps[11].gradeLabel",
+        "charlotte-country-day:catalog.camps[12].gradeLabel",
+        "charlotte-country-day:catalog.camps[13].gradeLabel",
+        "charlotte-country-day:catalog.camps[39].gradeLabel",
+        "charlotte-country-day:catalog.camps[50].gradeLabel",
+        "charlotte-country-day:catalog.camps[51].gradeLabel",
+        "charlotte-country-day:catalog.camps[59].gradeLabel",
+        "charlotte-country-day:catalog.camps[67].gradeLabel"
+      ]
+    },
+    {
+      "t": "মেয়েদের জন্য হাতে-কলমে পরীক্ষা ও সমস্যা সমাধানের এক সপ্তাহ।",
+      "of": "7656ecc2",
+      "at": [
+        "charlotte-country-day:catalog.camps[12].desc"
+      ]
+    },
+    {
+      "t": "গল্প, খেলা, কারুকাজ আর পশুপাখির সঙ্গে হাতে-কলমে পরিচয়ের এক সপ্তাহ।",
+      "of": "ff337116",
+      "at": [
+        "charlotte-country-day:catalog.camps[13].desc"
+      ]
+    },
+    {
+      "t": "স্লাইম ও অন্ধকারে জ্বলা জিনিস বানাতে বানাতে ল্যাবের নিরাপত্তা ও আসল ল্যাব-দক্ষতা শেখা। Mad Science-এর আয়োজন।",
+      "of": "0dcbda69",
+      "at": [
+        "charlotte-country-day:catalog.camps[14].desc"
+      ]
+    },
+    {
+      "t": "জুলাই 19–23",
+      "of": "b65c1c8b",
+      "at": [
+        "charlotte-country-day:catalog.camps[14].weeks",
+        "charlotte-country-day:catalog.camps[17].weeks",
+        "charlotte-country-day:catalog.camps[66].weeks",
+        "charlotte-country-day:catalog.camps[70].weeks"
+      ]
+    },
+    {
+      "t": "দলগুলো বিশাল চেইন-রিঅ্যাকশন যন্ত্র বানায় এবং সপ্তাহ শেষে পরিবারগুলোকে তা দেখায়। পরিচালনায় Kodely।",
+      "of": "2c12aa25",
+      "at": [
+        "charlotte-country-day:catalog.camps[15].desc",
+        "charlotte-country-day:catalog.camps[16].desc"
+      ]
+    },
+    {
+      "t": "জুন 21–25, জুলাই 12–16, জুলাই 26–30",
+      "of": "6a676943",
+      "at": [
+        "charlotte-country-day:catalog.camps[15].weeks"
+      ]
+    },
+    {
+      "t": "গা-ঘিনঘিনে রাসায়নিক বিক্রিয়া, আঙুলের ছাপ, DNA আর শরীরের অঙ্গগুলো কীভাবে কাজ করে। Mad Science-এর আয়োজন।",
+      "of": "7dc2c1f0",
+      "at": [
+        "charlotte-country-day:catalog.camps[17].desc"
+      ]
+    },
+    {
+      "t": "ক্যাম্পাররা মোটর, গিয়ার ও পুলি দিয়ে চলমান রোবট বানায়, আর যা বানায় তা রেখে দেয়। পরিচালনায় Kodely।",
+      "of": "3aa00180",
+      "at": [
+        "charlotte-country-day:catalog.camps[18].desc",
+        "charlotte-country-day:catalog.camps[19].desc"
+      ]
+    },
+    {
+      "t": "জুন 28–জুলাই 2, জুলাই 12–16",
+      "of": "8249217f",
+      "at": [
+        "charlotte-country-day:catalog.camps[18].weeks"
+      ]
+    },
+    {
+      "t": "রকেটের নিরাপত্তা, নানা ধরনের রকেটের নকশা, আর পানি ও কঠিন জ্বালানির ইঞ্জিনে উৎক্ষেপণ। Mad Science-এর আয়োজন।",
+      "of": "156bc61b",
+      "at": [
+        "charlotte-country-day:catalog.camps[20].desc"
+      ]
+    },
+    {
+      "t": "গ্রেড 3–4",
+      "of": "d610c9d3",
+      "at": [
+        "charlotte-country-day:catalog.camps[20].gradeLabel",
+        "charlotte-country-day:catalog.camps[22].gradeLabel",
+        "charlotte-country-day:catalog.camps[27].gradeLabel",
+        "charlotte-country-day:catalog.camps[61].gradeLabel"
+      ]
+    },
+    {
+      "t": "জুন 21–25",
+      "of": "b36ee992",
+      "at": [
+        "charlotte-country-day:catalog.camps[20].weeks",
+        "charlotte-country-day:catalog.camps[23].weeks",
+        "charlotte-country-day:catalog.camps[29].weeks",
+        "charlotte-country-day:catalog.camps[40].weeks",
+        "charlotte-country-day:catalog.camps[73].weeks",
+        "charlotte-country-day:catalog.camps[87].weeks"
+      ]
+    },
+    {
+      "t": "মহাকাশ ভ্রমণের ইতিহাস ও সব ধরনের রকেট, সঙ্গে বাড়ি নেওয়ার জন্য একটি রকেট। Mad Science-এর আয়োজন।",
+      "of": "670ef693",
+      "at": [
+        "charlotte-country-day:catalog.camps[21].desc"
+      ]
+    },
+    {
+      "t": "জুলাই 6–9*",
+      "of": "d0625a35",
+      "at": [
+        "charlotte-country-day:catalog.camps[21].weeks",
+        "charlotte-country-day:catalog.camps[25].weeks",
+        "charlotte-country-day:catalog.camps[48].weeks",
+        "charlotte-country-day:catalog.camps[65].weeks"
+      ]
+    },
+    {
+      "t": "মহাকর্ষ, জড়তা ও অন্যান্য বল, হাতে-কলমে নির্মাণ প্রকল্পের মাধ্যমে। Mad Science-এর আয়োজন।",
+      "of": "12d4a6ac",
+      "at": [
+        "charlotte-country-day:catalog.camps[22].desc"
+      ]
+    },
+    {
+      "t": "জুন 12–16",
+      "of": "e916f6b2",
+      "at": [
+        "charlotte-country-day:catalog.camps[22].weeks"
+      ]
+    },
+    {
+      "t": "বিজ্ঞানের সঙ্গে শিল্পের মিলন: সরল যন্ত্র, রাসায়নিক বিক্রিয়া ও সৌরজগৎ। Mad Science-এর আয়োজন।",
+      "of": "047df546",
+      "at": [
+        "charlotte-country-day:catalog.camps[23].desc"
+      ]
+    },
+    {
+      "t": "ক্যাম্পাররা একটি খেলনা উদ্ভাবন করে, কাজ করে এমন একটি মডেল বানায় এবং “Sharks”-দের একটি প্যানেলের সামনে তা উপস্থাপন করে। পরিচালনায় Kodely।",
+      "of": "a65cbb54",
+      "at": [
+        "charlotte-country-day:catalog.camps[24].desc",
+        "charlotte-country-day:catalog.camps[25].desc"
+      ]
+    },
+    {
+      "t": "জুন 7–11, জুন 28–জুলাই 2, জুলাই 19–23",
+      "of": "ca333896",
+      "at": [
+        "charlotte-country-day:catalog.camps[24].weeks"
+      ]
+    },
+    {
+      "t": "পৃথিবী, প্রকৃতি ও প্রকৌশল নিয়ে পরীক্ষা ও নির্মাণ প্রকল্প। Mad Science-এর আয়োজন।",
+      "of": "989fe314",
+      "at": [
+        "charlotte-country-day:catalog.camps[26].desc"
+      ]
+    },
+    {
+      "t": "জুন 28–জুলাই 2",
+      "of": "a1f9e216",
+      "at": [
+        "charlotte-country-day:catalog.camps[26].weeks",
+        "charlotte-country-day:catalog.camps[32].weeks",
+        "charlotte-country-day:catalog.camps[34].weeks",
+        "charlotte-country-day:catalog.camps[41].weeks",
+        "charlotte-country-day:catalog.camps[47].weeks",
+        "charlotte-country-day:catalog.camps[68].weeks"
+      ]
+    },
+    {
+      "t": "সেন্সর, সার্কিট ও রোবট; শেষে বাড়ি নেওয়ার জন্য একটি চালু রোবট। Mad Science-এর আয়োজন।",
+      "of": "01d5370e",
+      "at": [
+        "charlotte-country-day:catalog.camps[27].desc"
+      ]
+    },
+    {
+      "t": "জুলাই 12–16",
+      "of": "3eca77d0",
+      "at": [
+        "charlotte-country-day:catalog.camps[27].weeks",
+        "charlotte-country-day:catalog.camps[37].weeks",
+        "charlotte-country-day:catalog.camps[44].weeks",
+        "charlotte-country-day:catalog.camps[49].weeks",
+        "charlotte-country-day:catalog.camps[88].weeks"
+      ]
+    },
+    {
+      "t": "ক্যাম্পাররা একটি মিশন প্যাচের নকশা করে, নভোচারীদের মতো প্রশিক্ষণ নেয় এবং দলে মিলে প্রকৌশলের সমস্যা সমাধান করে। Mad Science-এর আয়োজন।",
+      "of": "4c66eb44",
+      "at": [
+        "charlotte-country-day:catalog.camps[28].desc"
+      ]
+    },
+    {
+      "t": "অর্ধেক দিন গণিত আর অর্ধেক দিন রোবোটিক্স ও কোডিং; সপ্তাহ শেষে রোবটের দৌড় বা লড়াই।",
+      "of": "ec8f44b6",
+      "at": [
+        "charlotte-country-day:catalog.camps[29].desc"
+      ]
+    },
+    {
+      "t": "গ্রেড 1–6",
+      "of": "c1d45037",
+      "at": [
+        "charlotte-country-day:catalog.camps[29].gradeLabel"
+      ]
+    },
+    {
+      "t": "খেলার প্রতিটি পর্যায়ের জন্য দাবার কৌশল; শেষে একটি বন্ধুত্বপূর্ণ প্রতিযোগিতা।",
+      "of": "0a66f569",
+      "at": [
+        "charlotte-country-day:catalog.camps[30].desc"
+      ]
+    },
+    {
+      "t": "একটি কাল্পনিক দ্বীপে “আটকে পড়া” ক্যাম্পাররা বিজ্ঞান কাজে লাগিয়ে পানি খোঁজে, আশ্রয় বানায় এবং পালানোর পরিকল্পনা করে। Mad Science-এর আয়োজন।",
+      "of": "831aec31",
+      "at": [
+        "charlotte-country-day:catalog.camps[31].desc"
+      ]
+    },
+    {
+      "t": "Pokémon কারুকাজ, সক্রিয় খেলা আর নতুনদের জন্য ট্রেডিং-কার্ড খেলা।",
+      "of": "b6bc2da9",
+      "at": [
+        "charlotte-country-day:catalog.camps[32].desc",
+        "charlotte-country-day:catalog.camps[33].desc"
+      ]
+    },
+    {
+      "t": "পর্যবেক্ষণের দক্ষতা, গুপ্তচরের সরঞ্জাম, নিরাপত্তা ব্যবস্থা এবং অপরাধ-ল্যাব কীভাবে কাজ করে। Mad Science-এর আয়োজন।",
+      "of": "70f1a8e8",
+      "at": [
+        "charlotte-country-day:catalog.camps[34].desc"
+      ]
+    },
+    {
+      "t": "প্রতিদিন একটি নতুন রহস্য, যার সমাধান হয় আঙুলের ছাপ, রহস্যময় পাউডার ও গোপন সংকেত দিয়ে। পরিচালনায় Kodely।",
+      "of": "0623c04a",
+      "at": [
+        "charlotte-country-day:catalog.camps[35].desc",
+        "charlotte-country-day:catalog.camps[36].desc"
+      ]
+    },
+    {
+      "t": "জুলাই 26–30",
+      "of": "446f01bd",
+      "at": [
+        "charlotte-country-day:catalog.camps[35].weeks",
+        "charlotte-country-day:catalog.camps[38].weeks",
+        "charlotte-country-day:catalog.camps[53].weeks",
+        "charlotte-country-day:catalog.camps[54].weeks",
+        "charlotte-country-day:catalog.camps[67].weeks",
+        "charlotte-country-day:catalog.camps[75].weeks",
+        "charlotte-country-day:catalog.camps[77].weeks",
+        "charlotte-country-day:catalog.camps[83].weeks"
+      ]
+    },
+    {
+      "t": "জুলাই 6–9",
+      "of": "3cceb23d",
+      "at": [
+        "charlotte-country-day:catalog.camps[36].weeks"
+      ]
+    },
+    {
+      "t": "হারানো এক রত্নের খোঁজে গুপ্তধন-সন্ধান, যা দলগত কাজ ও বন্ধুত্ব গড়ে তোলে।",
+      "of": "51f7ba18",
+      "at": [
+        "charlotte-country-day:catalog.camps[37].desc"
+      ]
+    },
+    {
+      "t": "গোয়েন্দা ও গুপ্তচর প্রশিক্ষণের একটি পুরো দিন। Mad Science-এর আয়োজন।",
+      "of": "56b13dd2",
+      "at": [
+        "charlotte-country-day:catalog.camps[38].desc"
+      ]
+    },
+    {
+      "t": "ক্যাম্পাররা ব্রেসলেট, নেকলেস ও চাবির রিং বানায়, আর বাড়ি নিয়ে যায় একটি গয়নার বাক্স।",
+      "of": "54d09467",
+      "at": [
+        "charlotte-country-day:catalog.camps[39].desc"
+      ]
+    },
+    {
+      "t": "ক্যাম্পাররা লিপ বাম, পার্স, গয়না ও চুলের সাজের জিনিস বানায়, সঙ্গে কিছু রং করা ও আঁকা।",
+      "of": "2179f21c",
+      "at": [
+        "charlotte-country-day:catalog.camps[40].desc",
+        "charlotte-country-day:catalog.camps[44].desc"
+      ]
+    },
+    {
+      "t": "মৎস্যকন্যার নেকলেস, মুকুট, জাদুদণ্ড আর সমুদ্রতলের নানা কারুকাজ, বাড়ি নিয়ে যাওয়ার জন্য।",
+      "of": "3d40b63f",
+      "at": [
+        "charlotte-country-day:catalog.camps[41].desc"
+      ]
+    },
+    {
+      "t": "পেইন্টিং, আঁকা ও মিশ্র মাধ্যম, সারা বিশ্বের শিল্পী ও সংস্কৃতির সঙ্গে পরিচয়। পরিচালনায় Coloring On Canvas।",
+      "of": "f64aa187",
+      "at": [
+        "charlotte-country-day:catalog.camps[42].desc",
+        "charlotte-country-day:catalog.camps[43].desc"
+      ]
+    },
+    {
+      "t": "জুন 7–11, জুন 21–25, জুন 28–জুলাই 2, জুলাই 12–16, জুলাই 19–23, জুলাই 26–30",
+      "of": "72d5173c",
+      "at": [
+        "charlotte-country-day:catalog.camps[42].weeks"
+      ]
+    },
+    {
+      "t": "জুন 14–17*, জুলাই 6–9*",
+      "of": "42b3b50b",
+      "at": [
+        "charlotte-country-day:catalog.camps[43].weeks",
+        "charlotte-country-day:catalog.camps[69].weeks",
+        "charlotte-country-day:catalog.camps[78].weeks"
+      ]
+    },
+    {
+      "t": "অভিনয়, গান, প্রপস ও পোশাক; শেষে একটি ছোট সংগীত-নাট্য প্রদর্শনী।",
+      "of": "cee0d135",
+      "at": [
+        "charlotte-country-day:catalog.camps[45].desc"
+      ]
+    },
+    {
+      "t": "কল্পনার প্রাণীদের নিয়ে নাটকের খেলা, পোশাক ও গান; সপ্তাহ শেষে একটি প্রদর্শনী।",
+      "of": "a96f3d1b",
+      "at": [
+        "charlotte-country-day:catalog.camps[46].desc"
+      ]
+    },
+    {
+      "t": "ডাইনোসর নিয়ে নাটকের খেলা, পোশাক ও গান; সপ্তাহ শেষে একটি প্রদর্শনী।",
+      "of": "32e51837",
+      "at": [
+        "charlotte-country-day:catalog.camps[47].desc"
+      ]
+    },
+    {
+      "t": "সমুদ্রের প্রাণীদের নিয়ে গান, নাচ ও নাটকের খেলা; সপ্তাহ শেষে একটি প্রদর্শনী।",
+      "of": "11df4910",
+      "at": [
+        "charlotte-country-day:catalog.camps[48].desc"
+      ]
+    },
+    {
+      "t": "4–6 বছর বয়সী নৃত্যশিল্পীদের জন্য নাচের ক্লাস ও Nutcracker-এর স্টেপ। পরিচালনায় Charlotte Ballet Academy।",
+      "of": "3dd6e010",
+      "at": [
+        "charlotte-country-day:catalog.camps[49].desc"
+      ]
+    },
+    {
+      "t": "জিমন্যাস্টিকসের দক্ষতা, খেলা ও থিমভিত্তিক চ্যালেঞ্জের এক সপ্তাহ।",
+      "of": "a3137578",
+      "at": [
+        "charlotte-country-day:catalog.camps[50].desc",
+        "charlotte-country-day:catalog.camps[51].desc"
+      ]
+    },
+    {
+      "t": "জুন 7–11, জুন 21–25, জুলাই 12–16, জুলাই 19–23, জুলাই 26–30",
+      "of": "e0fb3863",
+      "at": [
+        "charlotte-country-day:catalog.camps[50].weeks"
+      ]
+    },
+    {
+      "t": "ক্যাম্পাররা অভিনয় করে, গান গায় এবং এক সপ্তাহে একটি সংগীত-নাট্য প্রদর্শনী তৈরি করে।",
+      "of": "d30debf5",
+      "at": [
+        "charlotte-country-day:catalog.camps[52].desc"
+      ]
+    },
+    {
+      "t": "জুন 21–25, জুলাই 12–16",
+      "of": "4d69154b",
+      "at": [
+        "charlotte-country-day:catalog.camps[52].weeks",
+        "charlotte-country-day:catalog.camps[59].weeks"
+      ]
+    },
+    {
+      "t": "ক্যাম্পাররা চরিত্র ও চিত্রনাট্য তৈরি করে এবং 30 থেকে 60 সেকেন্ডের একটি স্টপ-মোশন ফিল্ম বানায়।",
+      "of": "a34d8710",
+      "at": [
+        "charlotte-country-day:catalog.camps[53].desc"
+      ]
+    },
+    {
+      "t": "ক্যাম্পাররা পরিবার ও বন্ধুদের জন্য 30 মিনিটের একটি নিজস্ব নাটক তৈরি করে মঞ্চস্থ করে।",
+      "of": "29afa5f3",
+      "at": [
+        "charlotte-country-day:catalog.camps[54].desc"
+      ]
+    },
+    {
+      "t": "একজন জুনিয়র কিন্ডারগার্টেন শিক্ষক পরিচালনা করেন সকালের বৃত্ত-আলোচনা, হাতের সূক্ষ্ম পেশি ও কাঁচির কাজ, বিরতির খেলা আর কল্পনার খেলা।",
+      "of": "d0468e68",
+      "at": [
+        "charlotte-country-day:catalog.camps[55].desc"
+      ]
+    },
+    {
+      "t": "গ্রেড K–1",
+      "of": "eccd8524",
+      "at": [
+        "charlotte-country-day:catalog.camps[55].gradeLabel"
+      ]
+    },
+    {
+      "t": "জুন 7–11, জুন 21–25, জুলাই 12–16, জুলাই 26–30",
+      "of": "cbb1ec9d",
+      "at": [
+        "charlotte-country-day:catalog.camps[55].weeks"
+      ]
+    },
+    {
+      "t": "একজন জুনিয়র কিন্ডারগার্টেন শিক্ষক ছোট দলের পাঠ ও শেখার স্টেশনের মাধ্যমে প্রাথমিক পড়া ও লেখার দক্ষতা গড়ে তোলেন।",
+      "of": "571b7335",
+      "at": [
+        "charlotte-country-day:catalog.camps[56].desc"
+      ]
+    },
+    {
+      "t": "গ্রেড JK–K",
+      "of": "2bc7c832",
+      "at": [
+        "charlotte-country-day:catalog.camps[56].gradeLabel"
+      ]
+    },
+    {
+      "t": "প্রথম ও দ্বিতীয় গ্রেডে উঠতে যাওয়া শিক্ষার্থীদের জন্য: হাতের লেখা, বাক্য, বড় হাতের অক্ষর, যতিচিহ্ন ও সৃজনশীল লেখা।",
+      "of": "7b4611a1",
       "at": [
         "charlotte-country-day:catalog.camps[57].desc"
       ]
     },
     {
-      "t": "জুন 1-5; জুন 8-12; জুন 15-18; জুন 22-26; জুন 29-জুলাই 2; জুলাই 13-17; জুলাই 20-24",
-      "of": "ca7de1b5",
+      "t": "গ্রেড 1–2",
+      "of": "bdd449eb",
+      "at": [
+        "charlotte-country-day:catalog.camps[57].gradeLabel"
+      ]
+    },
+    {
+      "t": "জুন 7–11, জুন 28–জুলাই 2, জুলাই 12–16, জুলাই 19–23, জুলাই 26–30",
+      "of": "ed168a9b",
       "at": [
         "charlotte-country-day:catalog.camps[57].weeks"
       ]
     },
     {
-      "t": "ইনডোর সকার ক্যাম্প, চারটি সপ্তাহে চলে।",
-      "of": "7ffbf000",
+      "t": "Country Day-এর ইংরেজি শিক্ষকেরা senior বর্ষে উঠতে যাওয়া শিক্ষার্থীদের এক সপ্তাহে কলেজের দুটি প্রবন্ধের খসড়া লিখে তা গুছিয়ে তুলতে সাহায্য করেন।",
+      "of": "f44c40a5",
       "at": [
-        "charlotte-country-day:catalog.camps[58].desc"
+        "charlotte-country-day:catalog.camps[58].desc",
+        "charlotte-country-day:catalog.camps[60].desc"
       ]
     },
     {
-      "t": "জুন 22-26; জুলাই 6-10; জুলাই 13-17; জুলাই 20-24",
-      "of": "2bb7211d",
+      "t": "গ্রেড 12",
+      "of": "e7866f7f",
       "at": [
-        "charlotte-country-day:catalog.camps[58].weeks"
+        "charlotte-country-day:catalog.camps[58].gradeLabel",
+        "charlotte-country-day:catalog.camps[60].gradeLabel"
       ]
     },
     {
-      "t": "বিকেলের চিত্রকলা, তিনটি সপ্তাহে চলে। চার দিনের সপ্তাহগুলোতে $230, অন্যথায় $280।",
-      "of": "ad21df1a",
+      "t": "হাতে-কলমে পড়ার একটি ক্যাম্পে বই, গান, আঁকা আর ঘরে বানানো লেমনেড।",
+      "of": "1e9c4ced",
       "at": [
         "charlotte-country-day:catalog.camps[59].desc"
       ]
     },
     {
-      "t": "জুন 8-12; জুন 29-জুলাই 2; জুলাই 20-24",
-      "of": "a76d6166",
-      "at": [
-        "charlotte-country-day:catalog.camps[59].weeks"
-      ]
-    },
-    {
-      "t": "সবচেয়ে ছোট ভাগের জন্য ভলিবল।",
-      "of": "c5c9ce84",
-      "at": [
-        "charlotte-country-day:catalog.camps[60].desc"
-      ]
-    },
-    {
-      "t": "থিমভিত্তিক একটি অভিযান ক্যাম্প।",
-      "of": "f4697bca",
+      "t": "খুদে লেখকেরা চরিত্র ও গল্প তৈরি করে, আর বাড়ি নিয়ে যায় নিজেদের গল্পের বই।",
+      "of": "2d3686b0",
       "at": [
         "charlotte-country-day:catalog.camps[61].desc"
       ]
     },
     {
-      "t": "নানা বাদ্যযন্ত্রের স্বাদ। (ক্যাম্পের নামের বানান-ভুলটি স্কুলের নিজেরই।)",
-      "of": "93052824",
+      "t": "বেসবল, বাস্কেটবল ও ফুটবল, Country Day-এর কোচ ও খেলোয়াড়দের প্রশিক্ষণে, সঙ্গে ক্যাম্পের একটি টি-শার্ট।",
+      "of": "9ef3c24c",
       "at": [
         "charlotte-country-day:catalog.camps[62].desc"
       ]
     },
     {
-      "t": "পড়া ও গান-রচনা, ভিন্ন ভিন্ন সপ্তাহে সকাল ও বিকেল দুই বেলাতেই।",
-      "of": "81bafa4a",
+      "t": "গ্রেড K–4",
+      "of": "e9cd806b",
+      "at": [
+        "charlotte-country-day:catalog.camps[62].gradeLabel",
+        "charlotte-country-day:catalog.camps[66].gradeLabel",
+        "charlotte-country-day:catalog.camps[68].gradeLabel",
+        "charlotte-country-day:catalog.camps[69].gradeLabel",
+        "charlotte-country-day:catalog.camps[70].gradeLabel",
+        "charlotte-country-day:catalog.camps[76].gradeLabel"
+      ]
+    },
+    {
+      "t": "Lower School-এর দুজন PE শিক্ষক খেলার দক্ষতা, খেলার কৌশল আর জনপ্রিয় PE খেলাগুলো শেখান।",
+      "of": "a705560f",
       "at": [
         "charlotte-country-day:catalog.camps[63].desc"
       ]
     },
     {
-      "t": "বিকেলের রসায়ন।",
-      "of": "400d2921",
+      "t": "জুন 21–25, জুন 28–জুলাই 2",
+      "of": "3d83a021",
       "at": [
-        "charlotte-country-day:catalog.camps[64].desc"
+        "charlotte-country-day:catalog.camps[63].weeks",
+        "charlotte-country-day:catalog.camps[86].weeks"
       ]
     },
     {
-      "t": "Secret Agent Lab-এর বিকেলের সমতুল্য ক্যাম্পটি।",
-      "of": "e93c7d62",
+      "t": "হ্যান্ডবল, সকার, আলটিমেট ফ্রিসবি, ফ্ল্যাগ ফুটবল, বাস্কেটবল, বেসবল ও আরও অনেক কিছু।",
+      "of": "c71b65ef",
       "at": [
+        "charlotte-country-day:catalog.camps[64].desc",
         "charlotte-country-day:catalog.camps[65].desc"
       ]
     },
     {
-      "t": "ধাঁধা ও অভিযানের একটি ক্যাম্প।",
-      "of": "0a8c847e",
+      "t": "গ্রেড 4–8",
+      "of": "f6d67e9a",
       "at": [
-        "charlotte-country-day:catalog.camps[66].desc"
+        "charlotte-country-day:catalog.camps[64].gradeLabel",
+        "charlotte-country-day:catalog.camps[65].gradeLabel"
       ]
     },
     {
-      "t": "4 দিনের সপ্তাহে মহাকাশের থিমে একটি ক্যাম্প।",
-      "of": "dcb42d19",
+      "t": "জুন 28–জুলাই 2, জুলাই 12–16, জুলাই 19–23, জুলাই 26–30",
+      "of": "15398265",
+      "at": [
+        "charlotte-country-day:catalog.camps[64].weeks"
+      ]
+    },
+    {
+      "t": "ট্র্যাক অ্যান্ড ফিল্ডকে খেলায় রূপ দেওয়া: স্প্রিন্ট, রিলে, হার্ডল, লাফ, জ্যাভলিন ও শট পুট।",
+      "of": "78a880ea",
+      "at": [
+        "charlotte-country-day:catalog.camps[66].desc",
+        "charlotte-country-day:catalog.camps[70].desc"
+      ]
+    },
+    {
+      "t": "Lower School-এর একজন PE শিক্ষক ছোট ক্যাম্পারদের জন্য নড়াচড়া ও সমন্বয়ের খেলা পরিচালনা করেন।",
+      "of": "9b969c9f",
       "at": [
         "charlotte-country-day:catalog.camps[67].desc"
       ]
     },
     {
-      "t": "4 দিনের সপ্তাহে নাম-উল্লেখ করা একজন কোচের সঙ্গে খেলার ক্যাম্প।",
-      "of": "56b31af8",
+      "t": "প্রথাগত PE খেলা, দলগত চ্যালেঞ্জ ও বন্ধুত্বপূর্ণ প্রতিযোগিতা।",
+      "of": "334d9cd8",
       "at": [
-        "charlotte-country-day:catalog.camps[68].desc"
-      ]
-    },
-    {
-      "t": "জুন 15-18; জুন 29-জুলাই 2",
-      "of": "8d1b9752",
-      "at": [
-        "charlotte-country-day:catalog.camps[68].weeks",
-        "charlotte-country-day:catalog.camps[70].weeks"
-      ]
-    },
-    {
-      "t": "4 দিনের সপ্তাহে একটি STEAM ক্যাম্প।",
-      "of": "01478b13",
-      "at": [
+        "charlotte-country-day:catalog.camps[68].desc",
         "charlotte-country-day:catalog.camps[69].desc"
       ]
     },
     {
-      "t": "জুন 15-18",
-      "of": "78da4201",
-      "at": [
-        "charlotte-country-day:catalog.camps[69].weeks",
-        "trinity-episcopal:catalog.camps[0].weeks",
-        "trinity-episcopal:catalog.camps[1].weeks",
-        "trinity-episcopal:catalog.camps[2].weeks",
-        "trinity-episcopal:catalog.camps[3].weeks",
-        "trinity-episcopal:catalog.camps[4].weeks",
-        "trinity-episcopal:catalog.camps[5].weeks",
-        "trinity-episcopal:catalog.camps[6].weeks",
-        "trinity-episcopal:catalog.camps[7].weeks",
-        "trinity-episcopal:catalog.camps[8].weeks",
-        "trinity-episcopal:catalog.camps[9].weeks",
-        "trinity-episcopal:catalog.camps[10].weeks",
-        "trinity-episcopal:catalog.camps[11].weeks",
-        "trinity-episcopal:catalog.camps[12].weeks"
-      ]
-    },
-    {
-      "t": "4 দিনের সপ্তাহে থিমভিত্তিক একটি ক্যাম্প, ছোট দুটি সপ্তাহেই চলে।",
-      "of": "ff53a2de",
-      "at": [
-        "charlotte-country-day:catalog.camps[70].desc"
-      ]
-    },
-    {
-      "t": "4 দিনের সপ্তাহে রোবোটিক্স।",
-      "of": "8a140614",
+      "t": "নির্দেশনা, অনুশীলন ও গলফের খেলার মাধ্যমে গলফের মৌলিক বিষয়।",
+      "of": "3d29220d",
       "at": [
         "charlotte-country-day:catalog.camps[71].desc"
       ]
     },
     {
-      "t": "4 দিনের সারাদিনের দাম নিয়ে স্কুলের **Camp Leaders পাতা ও তার দাম-সহ তালিকা ভিন্ন কথা বলে**: পাতাটিতে প্রচার করা হয় $450, আর তালিকায় Camp Buccaneer-এর জন্য নেওয়া হয় $ 460.00 এবং Outdoor Adventure Camp-এর জন্য $ 480.00। এখানে তালিকার সংখ্যাগুলোই ব্যবহার করা হয়েছে, কারণ দাম-সহ তালিকা ওটিই — তবে টাকা দেওয়ার সময় নিশ্চিত করে নেওয়া ভালো।",
-      "of": "db3d7343",
+      "t": "দৌড়ের ভঙ্গি, স্প্রিন্ট, দূরপাল্লার দৌড় ও অনুশীলন; প্রতিদিন শেষ হয় রিলে দৌড় দিয়ে।",
+      "of": "d1b91e99",
+      "at": [
+        "charlotte-country-day:catalog.camps[72].desc"
+      ]
+    },
+    {
+      "t": "নিউট্রাল-পজিশন কুস্তি ও টেকডাউন; প্রতিদিন শেষ হয় একটি ছোট প্রতিযোগিতা দিয়ে।",
+      "of": "644aed11",
+      "at": [
+        "charlotte-country-day:catalog.camps[73].desc"
+      ]
+    },
+    {
+      "t": "সকালের একটি সকার ক্যাম্প, যেখানে অনুশীলন ও ছোট খেলায় প্রচুর বল-স্পর্শ হয়; Carolina Soccer Factory-র সঙ্গে পরিচালিত।",
+      "of": "670fc170",
+      "at": [
+        "charlotte-country-day:catalog.camps[74].desc"
+      ]
+    },
+    {
+      "t": "জুন 7–11, জুন 21–25, জুলাই 12–16, জুলাই 19–23, আগস্ট 2–6, আগস্ট 9–13",
+      "of": "0ef121d8",
+      "at": [
+        "charlotte-country-day:catalog.camps[74].weeks"
+      ]
+    },
+    {
+      "t": "কেবল মেয়েদের একটি সকার ক্যাম্প: অনুশীলন, ছোট খেলা ও বন্ধুত্বপূর্ণ প্রতিযোগিতা।",
+      "of": "b9e4dfe8",
+      "at": [
+        "charlotte-country-day:catalog.camps[75].desc"
+      ]
+    },
+    {
+      "t": "দক্ষতার চ্যালেঞ্জ ও PE খেলার মাধ্যমে বেসবলের মৌলিক বিষয় ও নিয়ম, সঙ্গে ক্যাম্পের একটি টি-শার্ট।",
+      "of": "8e67dea2",
+      "at": [
+        "charlotte-country-day:catalog.camps[76].desc"
+      ]
+    },
+    {
+      "t": "সব স্তরের জন্য সংঘর্ষহীন ফ্ল্যাগ ফুটবল: পাস দেওয়া, ক্যাচ ধরা, রুট ও অনুশীলন-ম্যাচ।",
+      "of": "f0afd4a1",
+      "at": [
+        "charlotte-country-day:catalog.camps[77].desc",
+        "charlotte-country-day:catalog.camps[78].desc"
+      ]
+    },
+    {
+      "t": "স্টিক চালনা, পাস, শট ও পায়ের কাজ, একেবারে নতুনদের থেকে শুরু করে।",
+      "of": "5653fa16",
+      "at": [
+        "charlotte-country-day:catalog.camps[79].desc"
+      ]
+    },
+    {
+      "t": "গ্রেড 1–9",
+      "of": "b6d43ee6",
+      "at": [
+        "charlotte-country-day:catalog.camps[79].gradeLabel"
+      ]
+    },
+    {
+      "t": "সব স্তরের জন্য ল্যাক্রোসের দক্ষতা ও খেলা, পরিচালনায় স্কুলের মেয়েদের ল্যাক্রোস দলের কোচ ও খেলোয়াড়েরা।",
+      "of": "94fe4d90",
+      "at": [
+        "charlotte-country-day:catalog.camps[80].desc"
+      ]
+    },
+    {
+      "t": "গ্রেড 2–8",
+      "of": "cc99e25c",
+      "at": [
+        "charlotte-country-day:catalog.camps[80].gradeLabel"
+      ]
+    },
+    {
+      "t": "সার্ভ, পাস, সেট ও অ্যাটাক, বয়স ও দক্ষতা অনুযায়ী দলে ভাগ করে; পরিচালনায় varsity কোচ।",
+      "of": "8127a117",
+      "at": [
+        "charlotte-country-day:catalog.camps[81].desc"
+      ]
+    },
+    {
+      "t": "middle school-এর শিক্ষার্থীদের জন্য সকালের একটি সকার ক্যাম্প, অনুশীলন ও ছোট খেলাসহ; Carolina Soccer Factory-র সঙ্গে পরিচালিত।",
+      "of": "f9f59508",
+      "at": [
+        "charlotte-country-day:catalog.camps[82].desc"
+      ]
+    },
+    {
+      "t": "জুন 7–11, জুন 21–25, জুলাই 12–16, জুলাই 19–23",
+      "of": "3c61d2eb",
+      "at": [
+        "charlotte-country-day:catalog.camps[82].weeks",
+        "charlotte-country-day:catalog.camps[90].weeks",
+        "charlotte-country-day:catalog.camps[91].weeks"
+      ]
+    },
+    {
+      "t": "middle school-এর শিক্ষার্থীদের জন্য কেবল মেয়েদের একটি সকার ক্যাম্প, অনুশীলন, ছোট খেলা ও বন্ধুত্বপূর্ণ প্রতিযোগিতাসহ।",
+      "of": "4a9dd3b5",
+      "at": [
+        "charlotte-country-day:catalog.camps[83].desc"
+      ]
+    },
+    {
+      "t": "পিচিং ও ক্যাচিং, কৌশল ও হাতের যত্ন থেকে খেলার রণকৌশল পর্যন্ত।",
+      "of": "579cc450",
+      "at": [
+        "charlotte-country-day:catalog.camps[84].desc"
+      ]
+    },
+    {
+      "t": "চার দিন ধরে চিয়ার, স্লোগান, নাচের রুটিন, স্টান্ট ও লাফ।",
+      "of": "c816393a",
+      "at": [
+        "charlotte-country-day:catalog.camps[85].desc"
+      ]
+    },
+    {
+      "t": "সব স্তরের জন্য পিকলবলের অনুশীলন ও খেলা, পরিচালনায় Lower School-এর দুজন শিক্ষক।",
+      "of": "0be0cdaf",
+      "at": [
+        "charlotte-country-day:catalog.camps[86].desc"
+      ]
+    },
+    {
+      "t": "গ্রেড 3–8",
+      "of": "e210dcb7",
+      "at": [
+        "charlotte-country-day:catalog.camps[86].gradeLabel"
+      ]
+    },
+    {
+      "t": "middle school-এর শিক্ষার্থীদের জন্য পাঁচ দিনের একটি চিয়ার ক্যাম্প: স্লোগান, নাচের রুটিন, স্টান্ট ও লাফ।",
+      "of": "fd4fc8f2",
+      "at": [
+        "charlotte-country-day:catalog.camps[87].desc"
+      ]
+    },
+    {
+      "t": "খেলা ও অনুশীলনের মাধ্যমে বল নিয়ন্ত্রণ, রক্ষণ, শুটিং ও দলগত খেলা।",
+      "of": "43116599",
+      "at": [
+        "charlotte-country-day:catalog.camps[88].desc"
+      ]
+    },
+    {
+      "t": "গ্রেড JK–8",
+      "of": "1ac7ad6f",
+      "at": [
+        "charlotte-country-day:catalog.camps[88].gradeLabel"
+      ]
+    },
+    {
+      "t": "নতুনদের ভলিবল: পাস, সার্ভ, সেট ও স্পাইক; পরিচালনায় varsity কোচ ও খেলোয়াড়েরা।",
+      "of": "34c98096",
+      "at": [
+        "charlotte-country-day:catalog.camps[89].desc"
+      ]
+    },
+    {
+      "t": "বিকেলের একটি ইনডোর সকার ক্যাম্প, দ্রুত অনুশীলন ও ছোট খেলাসহ; Carolina Soccer Factory-র সঙ্গে পরিচালিত।",
+      "of": "f8c0808f",
+      "at": [
+        "charlotte-country-day:catalog.camps[90].desc"
+      ]
+    },
+    {
+      "t": "middle school-এর শিক্ষার্থীদের জন্য বিকেলের একটি ইনডোর সকার ক্যাম্প; Carolina Soccer Factory-র সঙ্গে পরিচালিত।",
+      "of": "70f6d1b8",
+      "at": [
+        "charlotte-country-day:catalog.camps[91].desc"
+      ]
+    },
+    {
+      "t": "Waxhaw-তে স্কুলের নিজস্ব খামারে তীরন্দাজি, পাহাড়ি সাইক্লিং, মাছ ধরা, লো রোপস, খামারের কাজ ও রান্না; প্রতি সপ্তাহে নতুন থিম।",
+      "of": "a8cd294e",
+      "at": [
+        "charlotte-country-day:catalog.camps[92].desc"
+      ]
+    },
+    {
+      "t": "সোম–শুক্র · ছুটির সপ্তাহগুলোতে 4 দিন",
+      "of": "559aeeaf",
+      "at": [
+        "charlotte-country-day:catalog.camps[92].dayLabel"
+      ]
+    },
+    {
+      "t": "9 am–4 pm",
+      "of": "276c0134",
+      "at": [
+        "charlotte-country-day:catalog.camps[92].hours",
+        "charlotte-country-day:catalog.camps[93].hours",
+        "charlotte-country-day:catalog.camps[94].hours"
+      ]
+    },
+    {
+      "t": "জুন 1–আগস্ট 6",
+      "of": "567bfab0",
+      "at": [
+        "charlotte-country-day:catalog.camps[92].weeks"
+      ]
+    },
+    {
+      "t": "Wild & Rooted-এর অংশ: গ্রেড 9 ও 10-এ উঠতে যাওয়া শিক্ষার্থীরা ক্যাম্প কাউন্সেলর হতে শেখে।",
+      "of": "184dc7b5",
+      "at": [
+        "charlotte-country-day:catalog.camps[93].desc"
+      ]
+    },
+    {
+      "t": "গ্রেড 9–10-এ উঠছে",
+      "of": "16dc029e",
+      "at": [
+        "charlotte-country-day:catalog.camps[93].gradeLabel"
+      ]
+    },
+    {
+      "t": "Fly Shop of Jesse Brown’s-এর গাইডদের সঙ্গে মাছ ধরা, সঙ্গে প্রতি সেশনে ক্যাম্পাসের বাইরে দুটি শিক্ষাসফর।",
+      "of": "4b38669b",
+      "at": [
+        "charlotte-country-day:catalog.camps[94].desc"
+      ]
+    },
+    {
+      "t": "গ্রেড 5–9-এ উঠছে",
+      "of": "bf999166",
+      "at": [
+        "charlotte-country-day:catalog.camps[94].gradeLabel"
+      ]
+    },
+    {
+      "t": "সোম–শুক্র · 1–4 জুন 4 দিনের সপ্তাহ",
+      "of": "1853128d",
+      "at": [
+        "charlotte-country-day:catalog.camps[94].dayLabel"
+      ]
+    },
+    {
+      "t": "জুন 1–4, জুলাই 12–16, অথবা আগস্ট 2–6",
+      "of": "4393410d",
+      "at": [
+        "charlotte-country-day:catalog.camps[94].weeks"
+      ]
+    },
+    {
+      "t": "Country Day **প্রতিটি সময়-ভাগের জন্য সপ্তাহে একটি দাম** প্রকাশ করে, প্রতিটি ক্যাম্পের জন্য আলাদা দাম নয়। এখানকার দামগুলো সেই সময়-ভাগের হার। 5 জানুয়ারি 2027-এ নিবন্ধন শুরু হলে CampDoc-এ প্রতিটি ক্যাম্পের আলাদা দাম দেখা যেতে পারে।",
+      "of": "ae0ed2a2",
       "at": [
         "charlotte-country-day:catalog.flags[0].text"
       ]
     },
     {
-      "t": "**সর্বনিম্ন বয়স** নিয়েও স্কুলের নিজের পাতাগুলো ভিন্ন কথা বলে: গ্রীষ্মকালীন পাতায় লেখা 4–18 বছর, আর after-school পাতায় লেখা 3–18 বছর। তালিকায় প্রকাশিত সর্বনিম্ন ভাগটি হলো বয়স 4।",
-      "of": "db135256",
+      "t": "Shipwrecked with Bucky-র চার দিনের সারিতে গ্রীষ্মের প্রথম সপ্তাহও আছে, যা “June 1–5” হিসেবে তালিকাভুক্ত। ওই সপ্তাহের জন্য স্কুল **কোনো দাম উল্লেখ করেনি**। দেখানো $450 হলো 14–17 জুন ও 6–9 জুলাইয়ের সপ্তাহের হার।",
+      "of": "2836cdf6",
       "at": [
         "charlotte-country-day:catalog.flags[1].text"
       ]
     },
     {
-      "t": "Country Day-এর দামের কাঠামো অস্বাভাবিক রকম সরল — অর্ধদিবসের একটি দাম, সারাদিনের একটি দাম, আর তার ওপর খামারের প্রিমিয়াম।",
-      "of": "c9463546",
+      "t": "Newton’s Playground তালিকায় আছে “June 12–16” হিসেবে, কিন্তু **12 জুন 2027 শনিবার**। নিবন্ধনের সময় এর সপ্তাহটি নিশ্চিত করে নিন।",
+      "of": "69a91b84",
+      "at": [
+        "charlotte-country-day:catalog.flags[2].text"
+      ]
+    },
+    {
+      "t": "Shipwrecked with Bucky \"June 1–5*\": 5 জুন 2027 শনিবার। এটিকে S1 (1–4 জুন) হিসেবে ধরা হয়েছে, যা খামারের পাতার তারিখ, এবং 6–9 জুলাই*-এর সঙ্গে চার দিনের সারিতে $450-এ রাখা হয়েছে (ব্যবহারকারী, 2026-12-21)। রেকর্ডের TO VERIFY 2 ও 4।",
+      "of": "a658abc6",
+      "at": [
+        "charlotte-country-day:catalog.flags[3].text"
+      ]
+    },
+    {
+      "t": "Newton’s Playground \"June 12–16\" কোনো সেশনের সঙ্গে মেলে না (12 জুন 2027 শনিবার)। এটি হুবহু রাখা হয়েছে, পাঁচ দিনের বিকেলের হার $250-এ (ব্যবহারকারী, 2026-12-21)। রেকর্ডের TO VERIFY 3।",
+      "of": "0f09c87a",
+      "at": [
+        "charlotte-country-day:catalog.flags[4].text"
+      ]
+    },
+    {
+      "t": "Writing College Application Essays একই বিবরণে 7–11 জুনের জন্য সকাল ও বিকেল দুই তালিকাতেই আছে, তাই এখানে এটি দুটি সারি ($310 ও $250)। 2026 সালে এর দাম ছিল অর্ধদিবসের হারের চেয়ে বেশি ($ 410.00)। রেকর্ডের TO VERIFY 6।",
+      "of": "db943c77",
+      "at": [
+        "charlotte-country-day:catalog.flags[5].text"
+      ]
+    },
+    {
+      "t": "মৌসুম শুরু: গ্রীষ্মের মূল পাতায় Summer Programs ও Summer Sports-এর সময় দেওয়া \"June 7–August 13\"; কর্মসূচির দুটি পাতাই বলে \"June 1–August 13, 2027\"। 1–4 জুন কেবল Shipwrecked with Bucky চলে। রেকর্ডের TO VERIFY 7।",
+      "of": "006831c9",
+      "at": [
+        "charlotte-country-day:catalog.flags[6].text"
+      ]
+    },
+    {
+      "t": "দুটি শ্রেণির শিরোনামে তালিকার চেয়ে কম সংখ্যা লেখা: বিজ্ঞান, STEM ও আবিষ্কার বলে \"(8 camps)\" কিন্তু তালিকায় আছে 7টি; দলগত ক্রীড়া বলে \"(14 camps)\" কিন্তু তালিকায় আছে 17টি (2026-12-21-এ তিনটি ক্যাম্প যোগ হয়েছে)। সারিগুলো তালিকাভুক্ত ক্যাম্প অনুসরণ করে। রেকর্ডের TO VERIFY 5 ও 12।",
+      "of": "4f2add87",
+      "at": [
+        "charlotte-country-day:catalog.flags[7].text"
+      ]
+    },
+    {
+      "t": "সর্বনিম্ন বয়স: গ্রীষ্মের পাতাগুলো ও Camp Leaders পাতা বলে বয়স 4; after-school পাতা বলে \"camps for children ages 3–18\"। পাঁচটি নাটকের ক্যাম্পে লেখা \"Age 4–JK\", আর Nutcracker in July-তে লেখা \"Dancers ages 4–6\"। রেকর্ডের TO VERIFY 8।",
+      "of": "fae2d645",
+      "at": [
+        "charlotte-country-day:catalog.flags[8].text"
+      ]
+    },
+    {
+      "t": "কর্মসূচির পাতায় Fun with Phonics with Ms. Ellis (সূক্ষ্ম পেশি ও কাঁচির দক্ষতা) এবং Fine Motor Fun with Ms. Ellis (প্রাথমিক পড়া ও লেখা)-এর বিবরণ অদলবদল হয়ে গেছে বলে মনে হয়। প্রতিটি সারির বিবরণ পাতায় তার নিজের অনুচ্ছেদ অনুসরণ করে (পড়া হয়েছে 2026-12-21)।",
+      "of": "8d1a025f",
+      "at": [
+        "charlotte-country-day:catalog.flags[9].text"
+      ]
+    },
+    {
+      "t": "পাঁচ দিনের এক সপ্তাহে সকালের ক্যাম্পের দাম $310, বিকেলের ক্যাম্পের $250 আর সারাদিনের $560।",
+      "of": "93fe8fc7",
       "at": [
         "charlotte-country-day:costPlanner.headline"
       ]
     },
     {
-      "t": "আটটি সপ্তাহ পাওয়া যায়। এর দুটি চার দিনের সপ্তাহ: অর্ধদিবসের ক্যাম্পের দাম দুটিতেই $230, আর সারাদিনের ক্যাম্পের দাম কেবল 3 জুলাইয়ের সপ্তাহেই কম। প্রথম ধরনটি ছাড়া নিচের ধরনগুলো পাঁচ দিনের দাম।",
-      "of": "9f864e29",
+      "t": "এগারোটি সপ্তাহ চলে 1 জুন থেকে 13 আগস্ট 2027 পর্যন্ত। 14–17 জুন ও 6–9 জুলাইয়ের চার দিনের সপ্তাহে দাম $250, $200 ও $450। Summer at Our Farm-এর দাম সপ্তাহে $560, আর Leaders in Training সেশনপ্রতি $400।",
+      "of": "6550dbea",
       "at": [
         "charlotte-country-day:costPlanner.subhead"
       ]
     },
     {
-      "t": "কেবল 15-18 জুন ও 29 জুন-2 জুলাই সপ্তাহ দুটি।",
-      "of": "b49a23d2",
+      "t": "সকালের ক্যাম্প",
+      "of": "22c1309c",
       "at": [
-        "charlotte-country-day:costPlanner.tiers[0].detail"
+        "charlotte-country-day:costPlanner.tiers[0].label"
       ]
     },
     {
-      "t": "অর্ধদিবস (3 ঘণ্টা)",
-      "of": "be34c796",
+      "t": "সকালের ক্যাম্প · 8:30 am–12:30 pm",
+      "of": "02266d16",
+      "at": [
+        "charlotte-country-day:costPlanner.tiers[0].panelLabel"
+      ]
+    },
+    {
+      "t": "পাঁচ দিনের সপ্তাহ। দুপুরের খাবারের সময় তত্ত্বাবধান থাকে; ক্যাম্পাররা নিজেদের খাবার আনে।",
+      "of": "403dd0a5",
+      "at": [
+        "charlotte-country-day:costPlanner.tiers[0].detail",
+        "charlotte-country-day:costPlanner.tiers[2].detail"
+      ]
+    },
+    {
+      "t": "বিকেলের ক্যাম্প",
+      "of": "c170d5a4",
       "at": [
         "charlotte-country-day:costPlanner.tiers[1].label"
       ]
     },
     {
-      "t": "অর্ধদিবস ক্যাম্প · সকাল 9 am–12 pm বা 1–4 pm",
-      "of": "fb288139",
+      "t": "বিকেলের ক্যাম্প · 1–4 pm",
+      "of": "620f589c",
       "at": [
         "charlotte-country-day:costPlanner.tiers[1].panelLabel"
       ]
     },
     {
-      "t": "অর্ধদিবসের একমাত্র প্রকাশিত দাম — সকাল বা বিকেল।",
-      "of": "fe999ddf",
+      "t": "পাঁচ দিনের সপ্তাহ।",
+      "of": "6654cfaf",
       "at": [
         "charlotte-country-day:costPlanner.tiers[1].detail"
       ]
     },
     {
-      "t": "সাঁতার ক্যাম্প, অর্ধদিবস",
-      "of": "c90a4251",
+      "t": "পূর্ণ দিনের ক্যাম্প",
+      "of": "306ccddc",
       "at": [
-        "charlotte-country-day:costPlanner.tiers[2].label"
+        "charlotte-country-day:costPlanner.tiers[2].label",
+        "trinity-episcopal:costPlanner.tiers[3].label"
       ]
     },
     {
-      "t": "Summer Swim Camp · অর্ধদিবস",
-      "of": "1ff28bef",
+      "t": "সারাদিনের ক্যাম্প · 8:30 am–4 pm",
+      "of": "94bc0086",
       "at": [
         "charlotte-country-day:costPlanner.tiers[2].panelLabel"
       ]
     },
     {
-      "t": "Klein Aquatic Center-এ; বাতিলের শর্ত আলাদা।",
-      "of": "56321a2b",
-      "at": [
-        "charlotte-country-day:costPlanner.tiers[2].detail"
-      ]
-    },
-    {
-      "t": "প্রিমিয়াম শিক্ষামূলক অর্ধদিবস",
-      "of": "730fc8ad",
+      "t": "সকালের ক্যাম্প, চার দিনের সপ্তাহ",
+      "of": "95047d05",
       "at": [
         "charlotte-country-day:costPlanner.tiers[3].label"
       ]
     },
     {
-      "t": "Writing College Essays · গ্রেড 12-এ উঠছে",
-      "of": "88df6013",
+      "t": "সকালের ক্যাম্প · চার দিনের সপ্তাহ",
+      "of": "58775980",
       "at": [
         "charlotte-country-day:costPlanner.tiers[3].panelLabel"
       ]
     },
     {
-      "t": "তালিকার একমাত্র প্রিমিয়াম শিক্ষামূলক ক্যাম্প।",
-      "of": "c707520a",
+      "t": "14–17 জুন ও 6–9 জুলাই",
+      "of": "8f6b09aa",
       "at": [
-        "charlotte-country-day:costPlanner.tiers[3].detail"
+        "charlotte-country-day:costPlanner.tiers[3].detail",
+        "charlotte-country-day:costPlanner.tiers[4].detail",
+        "charlotte-country-day:costPlanner.tiers[5].detail"
       ]
     },
     {
-      "t": "সাঁতার ক্যাম্প, সারাদিন",
-      "of": "90acc8a5",
+      "t": "বিকেলের ক্যাম্প, চার দিনের সপ্তাহ",
+      "of": "1e3e87ad",
       "at": [
         "charlotte-country-day:costPlanner.tiers[4].label"
       ]
     },
     {
-      "t": "Summer Swim Camp · সারাদিন",
-      "of": "6121d733",
+      "t": "বিকেলের ক্যাম্প · চার দিনের সপ্তাহ",
+      "of": "ad96a968",
       "at": [
         "charlotte-country-day:costPlanner.tiers[4].panelLabel"
       ]
     },
     {
-      "t": "পৌঁছে দেওয়া 8:45 am, নিয়ে যাওয়া 5:00 pm।",
-      "of": "d467adf6",
-      "at": [
-        "charlotte-country-day:costPlanner.tiers[4].detail"
-      ]
-    },
-    {
-      "t": "সারাদিন (6 ঘণ্টা)",
-      "of": "ac78f412",
+      "t": "সারাদিনের ক্যাম্প, চার দিনের সপ্তাহ",
+      "of": "fc0e5d45",
       "at": [
         "charlotte-country-day:costPlanner.tiers[5].label"
       ]
     },
     {
-      "t": "সারাদিনের ক্যাম্প · 9 am–4 pm",
-      "of": "bc905dea",
-      "at": [
-        "charlotte-country-day:costPlanner.tiers[5].panelLabel"
-      ]
-    },
-    {
-      "t": "সারাদিনের একমাত্র প্রকাশিত দাম।",
-      "of": "21a43238",
-      "at": [
-        "charlotte-country-day:costPlanner.tiers[5].detail"
-      ]
-    },
-    {
-      "t": "সারাদিন — খামার",
-      "of": "8f93b832",
-      "at": [
-        "charlotte-country-day:costPlanner.tiers[6].label"
-      ]
-    },
-    {
-      "t": "খামার ক্যাম্পাসের ক্যাম্প · 9 am–4 pm",
-      "of": "19cf22b5",
+      "t": "Our Farm ক্যাম্প · 9 am–4 pm",
+      "of": "e367f942",
       "at": [
         "charlotte-country-day:costPlanner.tiers[6].panelLabel"
       ]
     },
     {
-      "t": "খামার ক্যাম্পাসের প্রিমিয়াম — একটি বিরল ধরন।",
-      "of": "9618dcbf",
+      "t": "Wild & Rooted ও Cast & Explore, Waxhaw-এর Our Farm-এ, 9 am–4 pm।",
+      "of": "8106afed",
       "at": [
         "charlotte-country-day:costPlanner.tiers[6].detail"
       ]
     },
     {
-      "t": "Morning Care সকাল 7:30–9",
-      "of": "06878084",
+      "t": "Leaders in Training",
+      "of": "2366c5ca",
+      "at": [
+        "charlotte-country-day:costPlanner.tiers[7].label"
+      ]
+    },
+    {
+      "t": "Leaders in Training · গ্রেড 9–10-এ উঠছে",
+      "of": "93091be2",
+      "at": [
+        "charlotte-country-day:costPlanner.tiers[7].panelLabel"
+      ]
+    },
+    {
+      "t": "গ্রেড 9–10-এ উঠছে, Our Farm-এ। দাম সেশনপ্রতি।",
+      "of": "dd5412c9",
+      "at": [
+        "charlotte-country-day:costPlanner.tiers[7].detail"
+      ]
+    },
+    {
+      "t": "Morning Mateys সকাল 7:30–8:30",
+      "of": "14be4964",
       "at": [
         "charlotte-country-day:costPlanner.addons[0].label"
       ]
     },
     {
-      "t": "Lunch Care 12–1 pm",
-      "of": "e4325a4e",
+      "t": "Sunset Sailors বিকেল 4–5:30",
+      "of": "b1c432ca",
       "at": [
         "charlotte-country-day:costPlanner.addons[1].label"
       ]
     },
     {
-      "t": "Afternoon Care 4–5 pm",
-      "of": "90c8302b",
-      "at": [
-        "charlotte-country-day:costPlanner.addons[2].label"
-      ]
-    },
-    {
-      "t": "বার্ষিক নিবন্ধন ফি (প্রতি ক্যাম্পারে)",
-      "of": "bb537e07",
+      "t": "এককালীন নিবন্ধন ফি, 2027 মৌসুম",
+      "of": "a43df6ce",
       "at": [
         "charlotte-country-day:costPlanner.fees[0].label"
       ]
     },
     {
-      "t": "**Super Care-এর দাম সপ্তাহে $160** — কোনো ক্যাম্পার সকাল ও বিকেল দুটি ক্যাম্পেই নিবন্ধিত হলে সকাল, দুপুরের খাবার ও বিকেলের সেবা মিলিয়ে স্কুলের প্যাকেজ দাম। ওপরের তিনটি সুবিধা আলাদাভাবে নেওয়ার চেয়ে এটি $60 কম। 5 pm-এর পর দেরিতে নিতে এলে মিনিটে $1।",
-      "of": "ce47aa9d",
+      "t": "**Captain’s Crew, অর্থাৎ ক্যাম্পের আগের ও পরের দুটি সেবা একসঙ্গে, সপ্তাহে $170**, অথবা চার দিনের সপ্তাহে $135। এটি দুটি আলাদাভাবে কেনার চেয়ে $30 বা $25 কম। চার দিনের সপ্তাহে Morning Mateys $65 আর Sunset Sailors $95।",
+      "of": "aae5c006",
       "at": [
         "charlotte-country-day:costPlanner.fees[1].label"
       ]
     },
     {
-      "t": "**অর্ধদিবসের কোনো ক্যাম্পার ক্যাম্পাসে দুপুরের খাবার খেলে খাবারের একটি ব্যবস্থা নিবন্ধন করতেই হবে** — এটি ঐচ্ছিক নয়। গ্রীষ্মকালীন পাতা বলে, ক্যাম্পাররা নিজেদের খাবার নিয়ে আসে। Camp Ready পাতা দুটি কথাই বলে: ডাইনিং হলে দুপুরের খাবার দেওয়া হয়, আবার ক্যাম্পারদের প্যাক করা খাবার আনতেই হবে।",
-      "of": "37c41680",
+      "t": "**দুপুরের খাবার বিক্রি হয় না, ক্যাম্পাররা নিজেদের খাবার আনে।** সকালের ও সারাদিনের ক্যাম্পে দুপুরের খাবারের সময় তত্ত্বাবধান থাকে। কোনো ক্যাম্পার একটি সকালের ও একটি বিকেলের ক্যাম্প দুটিতেই থাকলে, দুপুরের খাবারের সময় বিনা খরচে তার তত্ত্বাবধান হয়।",
+      "of": "ce70164c",
       "at": [
         "charlotte-country-day:costPlanner.fees[2].label"
       ]
     },
     {
-      "t": "নিবন্ধন শুরু হয়েছিল 1/20/26-এ।",
-      "of": "ad849d68",
+      "t": "খামারের ক্যাম্পাররাও নিজেদের খাবার আনে। **ক্যাম্পের আগের ও পরের সেবা কেবল Cannon Campus-এ।** খামারের শাটলের জন্য Cannon Campus-এ পৌঁছে দেওয়ার সময় 8:15 am।",
+      "of": "9919b6ec",
+      "at": [
+        "charlotte-country-day:costPlanner.fees[3].label"
+      ]
+    },
+    {
+      "t": "নিবন্ধন শুরু 5 জানুয়ারি, রাত 8টায়।",
+      "of": "ddec0d76",
       "at": [
         "charlotte-country-day:costPlanner.aside.title"
       ]
     },
     {
-      "t": "প্রতিটি ক্যাম্প শুরুর **দুই সপ্তাহ আগে** নিবন্ধন বন্ধ হয়, আর ততক্ষণ পর্যন্ত ক্যাম্প বদলানো যায়, তারপর আর নয়। নিবন্ধনের সময়েই পুরো টিউশন দিতে হয় — অগ্রিম জমার ব্যবস্থা নেই। **5 জুন-এর** আগে নাম প্রত্যাহার করলে পুরো টাকা ফেরত পাওয়া যায়; ওই তারিখের পর ফেরত নিয়ে স্কুল কিছুই প্রকাশ করে না।",
-      "of": "33491216",
+      "t": "পরিবারগুলো **CampDoc**-এ নিবন্ধন করে, আগে এলে আগে পাবেন ভিত্তিতে। প্রতিটি ক্যাম্পের আগের মঙ্গলবার দুপুর বারোটায় নিবন্ধন বন্ধ হয়। পূর্ণ কোনো ক্যাম্পে জায়গা খালি হলে, অপেক্ষমাণ তালিকার পরিবারটির হাতে নিশ্চিত করে টাকা দেওয়ার জন্য 24 ঘণ্টা থাকে। 5 জানুয়ারি থেকে 28 ফেব্রুয়ারি 2027 পর্যন্ত বাতিল করতে কোনো খরচ নেই; মার্চে প্রতি ক্যাম্পে $50 আর এপ্রিলে প্রতি ক্যাম্পে $75। 1 মে 2027 থেকে কোনো টাকা ফেরত দেওয়া হয় না।",
+      "of": "7d922dd6",
       "at": [
         "charlotte-country-day:costPlanner.aside.text"
       ]
     },
     {
-      "t": "**সপ্তাহে $30-এর Lunch Care** নিয়ে দুটি সরকারি পাতা ভিন্ন কথা বলে: গ্রীষ্মকালীন পাতা বলে এটি কেবল তত্ত্বাবধান, ক্যাম্পাররা নিজেদের খাবার নিয়ে আসে; আর Camp Ready পাতা বলে সেই একই ভর্তি হওয়া ক্যাম্পারদের ডাইনিং হলে দুপুরের খাবার দেওয়া হয়। Camp Ready পাতার নিজের কথাতেও মিল নেই: এর Lunch Care অংশে বলা, ক্যাম্পারদের নিজেদের প্যাক করা খাবার আনতেই হবে (আবার পড়া হয়েছে 2026-11-22)। যেকোনো একটি ধরে নেওয়ার আগে একটি ফোন করে নেওয়া ভালো।",
-      "of": "4a2c4b34",
+      "t": "2027 সালের জন্য **ভাইবোন বা একাধিক সপ্তাহের কোনো ছাড়** প্রকাশিত নেই। একমাত্র প্যাকেজ হলো Captain’s Crew সেবা।",
+      "of": "db332203",
       "at": [
         "charlotte-country-day:costPlanner.flags[0].text"
       ]
     },
     {
-      "t": "2026 সালের জন্য **ভাইবোন বা একাধিক সপ্তাহের কোনো ছাড়** প্রকাশিত নেই। 2020 সালের একটি বিবরণপত্রে Super Care-সহ একটি সকালের ও একটি বিকেলের ক্যাম্প একসঙ্গে নিলে 10% ছাড়ের কথা ছিল। স্কুলের বর্তমান কোনো পাতায় এটি দেওয়া হয় না, তাই এর ওপর ভরসা করবেন না।",
-      "of": "b1b07c36",
+      "t": "**$15 নিবন্ধন ফি** প্রতি ক্যাম্পারে নাকি প্রতি পরিবারে নেওয়া হয়, স্কুল তা বলে না।",
+      "of": "78bdf11d",
       "at": [
         "charlotte-country-day:costPlanner.flags[1].text"
       ]
     },
     {
-      "t": "**5 জুন-এর পর টাকা ফেরত** নিয়ে স্কুল কিছুই প্রকাশ করে না — কেবল এটুকু বলে যে তার আগে নাম প্রত্যাহার করলে পুরো টাকা ফেরত দেওয়া হয়।",
-      "of": "9c04e5a7",
+      "t": "স্কুল **চার দিনের প্রথম সপ্তাহের (1–4 জুন) কোনো দাম** উল্লেখ করেনি, আর **Our Farm-এ চার দিনের কোনো দামও নেই**।",
+      "of": "ffc09333",
       "at": [
         "charlotte-country-day:costPlanner.flags[2].text"
+      ]
+    },
+    {
+      "t": "ক্যাম্প পরিচালকদের জন্য লেখা Camp Leaders পাতায় অর্ধদিবসের দাম আলাদা: পাঁচ দিনের সপ্তাহে \"$300\" / \"$240\" আর চার দিনের সপ্তাহে \"$240\" / \"$195\" (সারাদিন দুটিতেই $560 / $450)। এখানে পরিবারের পাতাগুলোর $310 / $250 ও $250 / $200 ব্যবহার করা হয়েছে। রেকর্ডের TO VERIFY 1।",
+      "of": "5a96856e",
+      "at": [
+        "charlotte-country-day:costPlanner.flags[3].text"
+      ]
+    },
+    {
+      "t": "নিবন্ধন বন্ধের সময়: \"noon on the Tuesday before each camp begins\" (গ্রীষ্মের মূল পাতা), বনাম \"5 pm the Tuesday before camp begins\" (Camp Leaders)। রেকর্ডের TO VERIFY 10।",
+      "of": "83ab38c2",
+      "at": [
+        "charlotte-country-day:costPlanner.flags[4].text"
       ]
     },
     {
@@ -15264,6 +15373,25 @@
       ]
     },
     {
+      "t": "জুন 15-18",
+      "of": "78da4201",
+      "at": [
+        "trinity-episcopal:catalog.camps[0].weeks",
+        "trinity-episcopal:catalog.camps[1].weeks",
+        "trinity-episcopal:catalog.camps[2].weeks",
+        "trinity-episcopal:catalog.camps[3].weeks",
+        "trinity-episcopal:catalog.camps[4].weeks",
+        "trinity-episcopal:catalog.camps[5].weeks",
+        "trinity-episcopal:catalog.camps[6].weeks",
+        "trinity-episcopal:catalog.camps[7].weeks",
+        "trinity-episcopal:catalog.camps[8].weeks",
+        "trinity-episcopal:catalog.camps[9].weeks",
+        "trinity-episcopal:catalog.camps[10].weeks",
+        "trinity-episcopal:catalog.camps[11].weeks",
+        "trinity-episcopal:catalog.camps[12].weeks"
+      ]
+    },
+    {
       "t": "তালিকার সবচেয়ে ছোট বয়সের ক্যাম্পারদের জন্য নড়াচড়া ও খেলার একটি ক্যাম্প।",
       "of": "f34817b6",
       "at": [
@@ -15494,6 +15622,25 @@
         "trinity-episcopal:catalog.camps[58].gradeLabel",
         "trinity-episcopal:catalog.camps[68].gradeLabel",
         "trinity-episcopal:catalog.camps[69].gradeLabel"
+      ]
+    },
+    {
+      "t": "জুন 22-26",
+      "of": "2d1d6b8e",
+      "at": [
+        "trinity-episcopal:catalog.camps[13].weeks",
+        "trinity-episcopal:catalog.camps[14].weeks",
+        "trinity-episcopal:catalog.camps[15].weeks",
+        "trinity-episcopal:catalog.camps[16].weeks",
+        "trinity-episcopal:catalog.camps[17].weeks",
+        "trinity-episcopal:catalog.camps[18].weeks",
+        "trinity-episcopal:catalog.camps[19].weeks",
+        "trinity-episcopal:catalog.camps[20].weeks",
+        "trinity-episcopal:catalog.camps[21].weeks",
+        "trinity-episcopal:catalog.camps[22].weeks",
+        "trinity-episcopal:catalog.camps[23].weeks",
+        "trinity-episcopal:catalog.camps[24].weeks",
+        "trinity-episcopal:catalog.camps[25].weeks"
       ]
     },
     {
@@ -15781,6 +15928,28 @@
       ]
     },
     {
+      "t": "জুলাই 6-10",
+      "of": "b0758c4d",
+      "at": [
+        "trinity-episcopal:catalog.camps[38].weeks",
+        "trinity-episcopal:catalog.camps[39].weeks",
+        "trinity-episcopal:catalog.camps[40].weeks",
+        "trinity-episcopal:catalog.camps[41].weeks",
+        "trinity-episcopal:catalog.camps[42].weeks",
+        "trinity-episcopal:catalog.camps[43].weeks",
+        "trinity-episcopal:catalog.camps[44].weeks",
+        "trinity-episcopal:catalog.camps[45].weeks",
+        "trinity-episcopal:catalog.camps[46].weeks",
+        "trinity-episcopal:catalog.camps[47].weeks",
+        "trinity-episcopal:catalog.camps[48].weeks",
+        "trinity-episcopal:catalog.camps[49].weeks",
+        "trinity-episcopal:catalog.camps[50].weeks",
+        "trinity-episcopal:catalog.camps[51].weeks",
+        "trinity-episcopal:catalog.camps[52].weeks",
+        "trinity-episcopal:catalog.camps[53].weeks"
+      ]
+    },
+    {
       "t": "গ্রেড 2-5-এ ওঠা শিক্ষার্থীদের জন্য একটি পূর্ণ দিনের মাঙ্গা ক্যাম্প: ক্যাম্পাররা নিজেদের মৌলিক চরিত্র ও কাহিনি তৈরি করে এবং নিজেদের ছোট একটি মাঙ্গা কমিক আঁকে।",
       "of": "0fa9a693",
       "at": [
@@ -15917,6 +16086,26 @@
       ]
     },
     {
+      "t": "জুলাই 13-17",
+      "of": "c594af34",
+      "at": [
+        "trinity-episcopal:catalog.camps[54].weeks",
+        "trinity-episcopal:catalog.camps[55].weeks",
+        "trinity-episcopal:catalog.camps[56].weeks",
+        "trinity-episcopal:catalog.camps[57].weeks",
+        "trinity-episcopal:catalog.camps[58].weeks",
+        "trinity-episcopal:catalog.camps[59].weeks",
+        "trinity-episcopal:catalog.camps[60].weeks",
+        "trinity-episcopal:catalog.camps[61].weeks",
+        "trinity-episcopal:catalog.camps[62].weeks",
+        "trinity-episcopal:catalog.camps[63].weeks",
+        "trinity-episcopal:catalog.camps[64].weeks",
+        "trinity-episcopal:catalog.camps[65].weeks",
+        "trinity-episcopal:catalog.camps[66].weeks",
+        "trinity-episcopal:catalog.camps[67].weeks"
+      ]
+    },
+    {
       "t": "ক্যাম্পাররা পুনর্ব্যবহৃত উপকরণ ও বিল্ডিং ব্লক দিয়ে নিজেদের নকশা বানায়, আর ডিজাইন, স্থাপত্য ও প্রকৌশলের নানা ধারণা ঘুরে দেখে।",
       "of": "0562cb0e",
       "at": [
@@ -16036,6 +16225,27 @@
       "of": "76372858",
       "at": [
         "trinity-episcopal:catalog.camps[68].desc"
+      ]
+    },
+    {
+      "t": "জুলাই 20-24",
+      "of": "f1330710",
+      "at": [
+        "trinity-episcopal:catalog.camps[68].weeks",
+        "trinity-episcopal:catalog.camps[69].weeks",
+        "trinity-episcopal:catalog.camps[70].weeks",
+        "trinity-episcopal:catalog.camps[71].weeks",
+        "trinity-episcopal:catalog.camps[72].weeks",
+        "trinity-episcopal:catalog.camps[73].weeks",
+        "trinity-episcopal:catalog.camps[74].weeks",
+        "trinity-episcopal:catalog.camps[75].weeks",
+        "trinity-episcopal:catalog.camps[76].weeks",
+        "trinity-episcopal:catalog.camps[77].weeks",
+        "trinity-episcopal:catalog.camps[78].weeks",
+        "trinity-episcopal:catalog.camps[79].weeks",
+        "trinity-episcopal:catalog.camps[80].weeks",
+        "trinity-episcopal:catalog.camps[81].weeks",
+        "trinity-episcopal:catalog.camps[82].weeks"
       ]
     },
     {
@@ -16221,13 +16431,6 @@
       "of": "bb9f277f",
       "at": [
         "trinity-episcopal:costPlanner.tiers[2].detail"
-      ]
-    },
-    {
-      "t": "পূর্ণ দিনের ক্যাম্প",
-      "of": "306ccddc",
-      "at": [
-        "trinity-episcopal:costPlanner.tiers[3].label"
       ]
     },
     {

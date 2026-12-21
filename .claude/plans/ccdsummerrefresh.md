@@ -1,7 +1,7 @@
 ---
 name: ccdsummerrefresh
 title: Charlotte Country Day's Summer Programs roll from 2026 to 2027 (Catalog, Cost Planner, Compare cells and wiring, After School's summer box), without the Schedule Builder
-status: english-done
+status: implemented
 phases: 2
 created: 2026-12-21
 branch: feat/ccd-summer-refresh
@@ -605,14 +605,14 @@ bn, ht, te, fr, fa, it, hi, ar). No chrome key changes. Mechanism:
 
 ### Phase 2 — Locales
 
-- [ ] `npm run check:runtime` and `npm run check:live`: every stamp resolves, and `npm run
+- [x] `npm run check:runtime` and `npm run check:live`: every stamp resolves, and `npm run
       build` passes end to end.
-- [ ] `npm run check:sepdrift -- --lang <L>` for each locale, and `npm run check:digits` on
+- [x] `npm run check:sepdrift -- --lang <L>` for each locale, and `npm run check:digits` on
       the new units.
-- [ ] `npm run check:dates`, then `npm run audit:daterender -- --lang ht` (and fa, ar).
-- [ ] `npm run audit:moneyrender` and `npm run audit:rtlpunct` at default scope. A Latest News
+- [x] `npm run check:dates`, then `npm run audit:daterender -- --lang ht` (and fa, ar).
+- [x] `npm run audit:moneyrender` and `npm run audit:rtlpunct` at default scope. A Latest News
       headline is never a finding.
-- [ ] A hand spot-check of es and hi on the Summer Programs section and the After School box.
+- [x] A hand spot-check of es and hi on the Summer Programs section and the After School box.
 
 ## Risks
 
@@ -720,3 +720,52 @@ reviewer's own row in brackets.
 - **Pass 3:** 1 found, 1 confirmed, 0 rejected, 1 fixed, 0 declined (`9eb381d5`).
   - #1 the "(Rn)" labels read as `check:consistency` rule names — fixed.
 - **Pass 4:** 0 found. Fixed, not re-reviewed: none. Open: none.
+
+### Phase 2 (locales), 2026-12-21
+
+The English was approved by the user before Phase 2 started.
+
+**Splice.** `i18n_splice_work.mjs` ran for `summer-programs`, `metric-values` and `after-school`
+in all nine locales. Each locale got 205 blank units (190 summer, 7 Compare, 8 After School,
+about 3,075 English words); the retired 2026 Country Day strings dropped out.
+
+**Translate.** Nine parallel translators, one per locale, each wrote one output file in a
+private scratch folder. Each brief carried the locale's shipped summer glossary, the retired 2026
+Country Day translations as terminology memory, and the figure, date, proper-name, control-character
+and student-name rules. Outputs were applied centrally by `of` stamp, rejecting U+200B, U+200E/F,
+U+202A–202E, U+2066–2069 and U+FEFF (none found, 205/205 applied per locale). After the apply,
+first-of-month dates inside ranges were set to the NOTES.md ordinal in fr, it and ht (`1er–4 juin`,
+`1º–4 giugno`, `1ye–4 jen`; 9, 8 and 8 units), which all three had written bare.
+
+**Choices worth a reviewer's eye (not defects).**
+- Quotes of the school's own odd date labels (“June 1–5”, “June 12–16”, "Week of June 8") are kept
+  verbatim in English in it, ht, bn, te, hi and fa, and translated in es, fr and ar. Both are within
+  the dates rule (a kept quote keeps its dates).
+- Camp, program and portal names stay English in every locale; the eleven category chips translate
+  except "Summer at Our Farm" (a program name).
+- es carries both "hockey sobre hierba" (the shipped 2026 After School wording) and "hockey sobre
+  césped" (new summer strings); both are standard Spanish.
+- fa renders "Country Day Summer Programs" in Persian in the After School box (following the shipped
+  memory) and keeps "Summer Programs" English in the Catalog headline.
+- hi keeps Latin "portal"/"login" in the After School watchout, matching the shipped Hindi file.
+
+**Checks.**
+- `check:runtime` and `check:live`: every stamp resolves in all nine locales; `npm run build` passes
+  end to end.
+- `check:sepdrift` (each locale): 0 drifted tokens. `check:digits`: 1,845 new units compared, 0 to
+  review. `check:dates`: 0 English-form dates, 0 first-of-month drifts. `check:moneytext`,
+  `check:currency`, `check:money`, `check:bidi`, `check:fa`, `check:hi`, `check:fr`, `check:chrome`:
+  pass.
+- `check_work_integrity.mjs` reports the three expected string-count changes per locale (the splice).
+  The language-identity test, run by hand on the 205 new units: every bn/te/hi/fa/ar string is in its
+  own script with no other Indic script and no fa/ar letter crossover; the es/fr/it/ht strings
+  without a function word are date lists, short labels and names only.
+- `i18n:leaks` per locale: no new unit listed. The only new units identical to English in any
+  locale are names, clock times and the figure 170, kept alike by every locale.
+- Browser (headless, served build; the scope widened to a full sweep because Phase 1 touched
+  `summerMatrix.ts`): `audit:daterender` ht/fa/ar clean; `audit:rtlpunct` fa/ar clean;
+  `audit:moneyrender` es/fr: 2 findings each, both live Latest News headlines on Charlotte Catholic's
+  page, never a finding.
+- Hand spot-check of es and hi on Country Day: the Catalog intro, chips, rows and dates, the stat
+  tiles and the After School `JUN–AUG` box render in the locale, with figures as published.
+
