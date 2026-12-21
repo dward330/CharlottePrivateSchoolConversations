@@ -362,3 +362,20 @@ Re-opened before typing (PD-V3).
 - https://www.charlottecountryday.org/bucsnet/after-school/extended-day (HTTP 200): "late pick-ups
   after 6 pm are charged $10 per 10-minute interval". Beyond Tuition now lists it, per the user's
   ruling of 2026-11-23 (list every published Extended Day charge).
+
+### Re-verification 2026-12-21 (/summer-refresh)
+
+Read in Claude in Chrome for the summer facts this area restates (the summer box, the
+summer-aid fact and the portals watchout):
+
+- https://www.charlottecountryday.org/cd-experience/after-school (HTTP 200): still "hundreds of
+  camps for children ages 3–18". The page names no registration portal, so it neither confirms
+  nor changes the enrichment half of the "three portals" watchout.
+- https://www.charlottecountryday.org/summer (HTTP 200): summer 2027 registers on CampDoc, "our
+  new registration platform", opening January 5 at 8 pm. Summer is no longer on UltraCamp.
+- https://www.charlottecountryday.org/summer/financial-aid (HTTP 200): "Country Day’s Summer
+  Programs offer a limited number of financial aid opportunities for current students who are
+  already part of the school’s financial aid process through the Admissions Office". Its form
+  still lists 2026 weeks and 2026 care names, and no 2027 summer page links to it. The user
+  chose (2026-12-21) to keep the summer-aid sentence, cite this page and narrow it to current
+  aid families, with a dev-only verify flag for the 2026 form.
