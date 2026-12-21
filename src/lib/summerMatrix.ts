@@ -4,12 +4,11 @@
 //
 // Each school's filter labels are its own, so an explicit alias table maps the
 // English label to one or more rows; generic buckets ("Premium", "Enrichment",
-// a time of day) map to null and are skipped. Charlotte Country Day organizes
-// by TIME OF DAY (Full day / Morning / Afternoon / Farm / Swim / Premium
-// academic), so its activity categories come from SUMMER_OVERRIDES — a camp
+// a time of day) map to null and are skipped. A category a school's filters do
+// not carry but a named camp plainly is comes from SUMMER_OVERRIDES — a camp
 // NAME in its catalog per row, which check:matrices asserts exists. One
-// catalog is a sample and one is an archive; the catalog's `intro` already
-// says so in translated prose, and every cell tooltip ends with it.
+// catalog is an archive and one is sports camps only; the catalog's `intro`
+// already says so in translated prose, and every cell tooltip ends with it.
 //
 // Types only, so this loads under plain Node.
 
@@ -52,13 +51,18 @@ export const SUMMER_CATEGORY_ALIASES: Record<string, SummerRowKey[] | null> = {
   'Nature': ['nature'],
   'Games': ['games'],
   'Premium': null,
-  // Charlotte Country Day (time-of-day taxonomy; see SUMMER_OVERRIDES)
-  'Full day': null,
-  'Farm campus': ['nature'],
-  'Morning': null,
-  'Afternoon': null,
-  'Swim': ['sports'],
-  'Premium academic': ['academic'],
+  // Charlotte Country Day (its eleven 2027 categories, plan ccdsummerrefresh)
+  'Classic Camp, Life Skills, and Adventure': ['dayCamp'],
+  'Science, STEM, and Discovery': ['stem'],
+  'Engineering, Robotics, and Space': ['stem'],
+  'Games and Strategy': ['games'],
+  'Art and Creativity': ['visualArts'],
+  'Drama, Music, and Movement': ['performingArts'],
+  'Reading, Writing, and Learning': ['academic'],
+  'Active Adventures': ['sports'],
+  'Individual Sports': ['sports'],
+  'Team Sports': ['sports'],
+  'Summer at Our Farm': ['nature'],
   // Charlotte Latin
   'STEM premium': ['stem'],
   'Dance & theatre': ['performingArts'],
@@ -126,17 +130,8 @@ export const SUMMER_OVERRIDES: Record<string, Partial<Record<SummerRowKey, strin
     performingArts: 'Broadway Bound Juniors',
     culinary: 'Junior Gourmet Cooking Lab',
   },
-  'charlotte-country-day': {
-    dayCamp: 'Camp Buccaneer',
-    sports: 'Bucs Basketball Camp',
-    stem: 'CAMMP: Robotics & Coding',
-    visualArts: 'Kids Adventure Art',
-    performingArts: 'Musical Theatre',
-    culinary: 'Cooking Around the World',
-    academic: 'Fun with Phonics',
-    games: 'Fun with Chess',
-    nature: 'Farm Camp',
-  },
+  // A cooking camp filed under "Classic Camp, Life Skills, and Adventure".
+  'charlotte-country-day': { culinary: 'Cooking Around the World with Ms. Alfano' },
 }
 
 /**
@@ -148,7 +143,6 @@ export const SUMMER_OVERRIDES: Record<string, Partial<Record<SummerRowKey, strin
  */
 export type SummerCatalogNote = 'sample' | 'archive' | 'sportsOnly'
 export const SUMMER_CATALOG_NOTES: Record<string, SummerCatalogNote> = {
-  'charlotte-country-day': 'sample',
   'hickory-grove-christian': 'archive',
   'charlotte-catholic': 'sportsOnly',
 }

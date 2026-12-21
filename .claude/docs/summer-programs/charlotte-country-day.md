@@ -491,6 +491,22 @@ category panels hide their content), so hidden panels were included.
  4. **Late pick-up fee** ($1/minute after 5 pm in 2026): removed. None is published for
  2027.
 
+### Re-verification 2026-12-21 (plan ccdsummerrefresh, implement)
+
+- https://www.charlottecountryday.org/summer/program-details and
+ https://www.charlottecountryday.org/summer/sports-details re-read in Claude in Chrome for each
+ camp's description (one paragraph per camp: name, "Grades … | weeks", description). The
+ 52 + 27 camps, their grades and their weeks match the tables above exactly. Each catalog
+ row's one-line description in the app paraphrases its own paragraph in plain words; partner
+ names (Mad Science, Kodely, Coloring On Canvas, Charlotte Ballet Academy, Carolina Soccer
+ Factory, the Fly Shop of Jesse Brown's) are kept where the paragraph names them.
+- The two Ms. Ellis camps' paragraphs look swapped on the page: Fun with Phonics describes
+ "fine motor and scissor skills", and Fine Motor Fun describes building "early reading and
+ writing skills". Each row follows its own paragraph; a dev-only verify flag records it.
+- Counts recomputed by script from the tables above (plan step 3): 95 catalog rows (92 Cannon
+ + 3 farm), 78 distinct names, 13 four-day/five-day split pairs, 170 camp-week offerings
+ (157 Cannon + 10 Wild & Rooted + 3 Cast & Explore). They match the 2026-12-21 re-verification.
+
 
 ---
 

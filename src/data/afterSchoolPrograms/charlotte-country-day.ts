@@ -84,8 +84,8 @@ export const charlotteCountryDay: AfterSchoolProgram = {
       },
     ],
     summer: {
-      season: 'JUN–JUL',
-      text: '**Country Day Summer Programs** — ages 4–18 (the after-school page says 3–18), to 24 July 2026. The school markets 150+ camps from 8 June; its priced listing has 132 sessions from 1 June. Before-camp care 7:30–9:00 a.m. at $105/wk; afternoon care $85/wk. A **separate summer financial-aid application** exists.',
+      season: 'JUN–AUG',
+      text: '**Country Day Summer Programs**, Summer Sports and Summer at Our Farm. Camps run from age 4 to rising grade 8, plus a college-essay program for rising 12th graders. The farm takes rising grades 2–10, and the after-school page says ages 3–18. Cannon camps run 1 June – 13 August 2027, the farm 1 June – 6 August. Before-camp care (Morning Mateys) runs 7:30–8:30 a.m. at $80/wk; after-camp care (Sunset Sailors) runs to 5:30 p.m. at $120/wk. Registration opens 5 January on CampDoc. Current students already in the school’s aid process can apply for **summer financial aid**.',
     },
     facts: [
       { label: 'Program year', text: '19 August 2026 – 25 May 2027' },
@@ -112,6 +112,10 @@ export const charlotteCountryDay: AfterSchoolProgram = {
         kind: 'verify',
         text: 'Registration for 2026-27 closed on **5 June 2026**. A family enrolling now may be routed to $19/hour drop-in or a waitlist; post-deadline availability is not published.',
       },
+      {
+        kind: 'verify',
+        text: 'The summer financial-aid page is live, but its form still lists 2026 weeks ("Week of June 8", "Week of June 15") and 2026 care names, and no 2027 summer page links to it. Kept and narrowed to current aid families (user, 2026-12-21). Summer record TO VERIFY 13.',
+      },
     ],
     sources: [
       {
@@ -129,6 +133,10 @@ export const charlotteCountryDay: AfterSchoolProgram = {
       {
         label: 'charlottecountryday.org — Summer Programs',
         url: 'https://www.charlottecountryday.org/summer',
+      },
+      {
+        label: 'charlottecountryday.org — Summer Programs Financial Aid',
+        url: 'https://www.charlottecountryday.org/summer/financial-aid',
       },
     ],
   },
@@ -246,7 +254,7 @@ export const charlotteCountryDay: AfterSchoolProgram = {
       },
       {
         kind: 'gap',
-        text: 'No Extended Day sibling discount is published, and no financial-aid policy for Extended Day is published. It is billed as an **incidental charge**, which puts it outside tuition assistance, even though about 20% of students receive tuition aid. The tuition page says $9.4M to 341 students, and Fast Facts says $10.1M to 347. Summer programs, by contrast, do have their own aid application.',
+        text: 'No Extended Day sibling discount is published, and no financial-aid policy for Extended Day is published. It is billed as an **incidental charge**, which puts it outside tuition assistance, even though about 20% of students receive tuition aid. The tuition page says $9.4M to 341 students, and Fast Facts says $10.1M to 347. Summer programs, by contrast, do have their own aid application, for current students already in the school’s aid process.',
       },
       {
         kind: 'verify',
@@ -322,7 +330,7 @@ export const charlotteCountryDay: AfterSchoolProgram = {
     flags: [
       {
         kind: 'gap',
-        text: 'The enrichment catalog is invisible to prospective families. The school advertises "more than 25 after-school enrichment classes". Its examples: music · art · science · chess · karate · cheerleading · field hockey · baseball · volleyball · SAT/ACT prep · coding · drama · robotics. But the class list sits behind the UltraCamp registration portal, so it is not public. No public page gives names with days, grades and fees.',
+        text: 'The enrichment catalog is invisible to prospective families. The school advertises "more than 25 after-school enrichment classes". Its examples: music · art · science · chess · karate · cheerleading · field hockey · baseball · volleyball · SAT/ACT prep · coding · drama · robotics. But the class list sits behind the SchoolDoc registration portal, so it is not public. No public page gives names with days, grades and fees.',
       },
       {
         kind: 'verify',
@@ -338,7 +346,7 @@ export const charlotteCountryDay: AfterSchoolProgram = {
       },
       {
         kind: 'verify',
-        text: 'The UltraCamp portal returned **zero results** when the research checked it. Re-check it before relying on the "not public" line above.',
+        text: 'The UltraCamp portal returned **zero results** when the research checked it. Enrichment registration has since moved to SchoolDoc (the enrichment page’s Register links, read 2026-12-21). Re-check it before relying on the "not public" line above.',
       },
     ],
     sources: [
@@ -379,12 +387,12 @@ export const charlotteCountryDay: AfterSchoolProgram = {
     watchouts: [
       '**No Upper School coverage.** Extended Day stops at grade 8; grades 9–12 get an enrichment slot and nothing else.',
       '**Cost compounds steeply** — JK at 6:00 p.m. five days a week is $900/month, roughly $8,100 a year on top of $24,515 tuition, about a third again over sticker.',
-      '**Extended Day appears to sit outside financial aid.** It is billed as an incidental charge with no published aid policy, even though about 20% of students receive tuition assistance. The tuition page says $9.4M to 341 students, and Fast Facts says $10.1M to 347. Summer programs, by contrast, do have their own aid application.',
+      '**Extended Day appears to sit outside financial aid.** It is billed as an incidental charge with no published aid policy, even though about 20% of students receive tuition assistance. The tuition page says $9.4M to 341 students, and Fast Facts says $10.1M to 347. Summer programs, by contrast, do have their own aid application, for current students already in the school’s aid process.',
       '**Contract rigidity** — one change per semester, $50 for any additional change, and no changes at all in August or December.',
       '**The 2026-27 registration deadline has already passed** (5 June 2026), so a family enrolling now may face drop-in rates or a waitlist.',
       '**No published daily schedule.** Components are listed but never sequenced, and there is no homework-help staffing model.',
       '**The enrichment catalog is invisible** to prospective families — it sits behind a registration portal.',
-      '**Three portals, three logins** — Extended Day on Veracross, enrichment and summer on UltraCamp, swim on Jackrabbit.',
+      '**Four portals, four logins** — Extended Day on Veracross, enrichment on SchoolDoc, summer on CampDoc, swim on Jackrabbit.',
     ],
     checklist: [
       'What actually happens between 3:15 and 6:00 p.m., hour by hour? How much is homework support versus free play?',
