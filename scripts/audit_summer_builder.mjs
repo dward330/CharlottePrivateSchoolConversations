@@ -50,6 +50,22 @@
 //   - `preKLabel: 'JK'`: the grade -1 chip reads the locale's JK label.
 // Providence Day and Cannon have full-day camps, so their runs are unchanged.
 //
+// Plan charlottelatinschedulebuilder (Charlotte Latin) adds the rules its data
+// turns on, each skipped for a school without it:
+//   - `rates.afterTiers`: the plan's After Care uses the shortest tier's chip
+//     (`care<n>after-<id>`); with Before + the `completeCareWith` tier the week
+//     shows the combined note (named by `careBundleName` when set) and costs
+//     `completeCare`; Before + the shorter tier costs both prices added, no note;
+//     the bulk row offers one After Care button per tier;
+//   - a full-day camp with `lunchIncluded` shows "Lunch included" in its week;
+//   - 'onCampus' lunch: a morning + an afternoon week buys lunch and its total
+//     equals week(); a lone-morning week shows no lunch button and the
+//     lunchOnlyFullDay line;
+//   - `priceAtVendor`: the row shows the vendor text and no Add button;
+//   - half-year ages: a half-year chip exists, and choosing the youngest hides
+//     a camp whose ages start above it;
+//   - the printed plan carries the named bundle line and the registration line.
+//
 // `--fixture` (plan buildershape) drives the DEV-ONLY harness instead, on the
 // invented age school with two lunch options, so it needs `npm run dev`
 // (default base http://localhost:5173):
@@ -106,7 +122,7 @@ let HALVES = false
 if (ctx) {
   const h = sb.hours
   // Single-session rows only: a multi-week run would bill and block other weeks.
-  const at = (s, start, end) => ctx.camps.filter((c) => !c.run && c.offerings.some((o) => o.session === s && o.start === start && o.end === end))
+  const at = (s, start, end) => ctx.camps.filter((c) => !c.run && !c.vendorPriced && c.offerings.some((o) => o.session === s && o.start === start && o.end === end))
   const ns = sb.season.sessions.map((x) => x.n)
   S_FULL = ns.find((s) => at(s, h.campStart, h.campEnd).length)
   if (S_FULL == null) {
@@ -132,11 +148,18 @@ if (ctx) {
 }
 const name = (id) => ctx.camps.find((c) => c.id === id).name
 const ST = sb?.hours.campStart
-const planBad = ctx && { ...NO_CAMPER, picks: { [S_FULL]: FULL_PICKS, [S_CLASH]: [{ id: AM1, start: ST }, { id: AM2, start: ST }], [S_GAP]: [{ id: HALF, start: ST }] }, care: { [S_GAP]: { after: true } } }
+// After Care: one toggle, or with tiers (plan charlottelatinschedulebuilder) the
+// shortest tier for the gap and the combined rate's tier for "both care on".
+const TIERS = sb?.rates.afterTiers
+const AFTER = TIERS ? TIERS[0].id : true
+const AFTER_FK = TIERS ? `after-${TIERS[0].id}` : 'after'
+const BUNDLE = TIERS ? sb.rates.completeCareWith ?? TIERS[TIERS.length - 1].id : true
+const BUNDLE_FK = TIERS ? `after-${BUNDLE}` : 'after'
+const planBad = ctx && { ...NO_CAMPER, picks: { [S_FULL]: FULL_PICKS, [S_CLASH]: [{ id: AM1, start: ST }, { id: AM2, start: ST }], [S_GAP]: [{ id: HALF, start: ST }] }, care: { [S_GAP]: { after: AFTER } } }
 const planOk = ctx && { ...NO_CAMPER, picks: { [S_FULL]: FULL_PICKS, [S_CLASH]: [{ id: AM1, start: ST }], [S_GAP]: [{ id: HALF, start: ST }] }, care: { [S_GAP]: { after: false } } }
 const want = ctx && { bad: summary(planBad, ctx), ok: summary(planOk, ctx) }
 // The fixed plan with Before and After Care both on in the full-day week.
-const planBoth = ctx && { ...planOk, care: { ...planOk.care, [S_FULL]: { before: true, after: true } } }
+const planBoth = ctx && { ...planOk, care: { ...planOk.care, [S_FULL]: { before: true, after: BUNDLE } } }
 const wantBoth = ctx && summary(planBoth, ctx)
 /** A chrome template's longest literal stretch, to find its rendered text whatever the values. */
 const lit = (tpl) => tpl.split(/\{\{[^}]+\}\}/).map((x) => x.trim()).sort((a, b) => b.length - a.length)[0]
@@ -225,7 +248,98 @@ async function phoneFits(page, lang, w) {
   check(lang, r.page[0] <= r.page[1], `${w}px: the page is no wider than the screen (${r.page.join('/')})`)
 }
 
+/* ---- plan charlottelatinschedulebuilder: tiers, onCampus lunch, vendor rows, half ages ---- */
+async function latinRules(lang, c) {
+  const h = sb.hours
+  const at = (s, start, end) => ctx.camps.filter((x) => !x.run && !x.vendorPriced && x.offerings.some((o) => o.session === s && o.start === start && o.end === end))
+  const ns = sb.season.sessions.map((x) => x.n)
+  // A morning + an afternoon week and a lone-morning week, picked by rule from the school's rows.
+  const sH = ns.find((s) => at(s, h.campStart, h.lunchStart).length && at(s, h.lunchEnd, h.campEnd).length)
+  const sL = ns.find((s) => s !== sH && at(s, h.campStart, h.lunchStart).length)
+  const am = at(sH, h.campStart, h.lunchStart)[0].id
+  const pm = at(sH, h.lunchEnd, h.campEnd)[0].id
+  const lone = at(sL, h.campStart, h.lunchStart)[0].id
+  console.log(`  rules plan: S${sH} ${name(am)} + ${name(pm)}; S${sL} ${name(lone)} alone`)
+  const context = await browser.newContext({ viewport: { width: 1280, height: 1000 } })
+  const page = await openCard(context, lang)
+  await press(page, `s${sH}`)
+  await press(page, `p${am}-${h.campStart}`)
+  await press(page, `p${pm}-${h.lunchEnd}`)
+  await press(page, `s${sL}`)
+  await press(page, `p${lone}-${h.campStart}`)
+  const wkTotal = async (s, id) => digitsOf(await page.locator(`${CARD} .su-sb-week:has([data-fk="x${s}-${id}"]) .su-sb-week-total`).innerText())
+  const care = {}
+  const engine = (s) => week({ ...NO_CAMPER, picks: { [sH]: [{ id: am, start: h.campStart }, { id: pm, start: h.lunchEnd }], [sL]: [{ id: lone, start: h.campStart }] }, care }, ctx, s)
+  if (sb.lunch.included === 'onCampus') {
+    const opt = sb.lunch.options[0].id
+    const lfk = sb.lunch.options.length === 1 ? `care${sH}lunch` : `care${sH}lunch-${opt}`
+    await press(page, lfk)
+    care[sH] = { lunch: opt }
+    check(lang, (await wkTotal(sH, am)) === engine(sH).total, `S${sH} morning + afternoon with lunch: the week total equals the engine's $${engine(sH).total}`)
+    const loneWk = page.locator(`${CARD} .su-sb-week:has([data-fk="x${sL}-${lone}"])`)
+    check(lang, (await loneWk.locator(`[data-fk^="care${sL}lunch"]`).count()) === 0, `S${sL} lone morning: no lunch button`)
+    check(lang, (await loneWk.locator('.su-sb-lunch-off').allTextContents()).includes(B(c, 'lunchOnlyFullDay')), `and the line "${B(c, 'lunchOnlyFullDay')}"`)
+  }
+  if (TIERS) {
+    const short = TIERS[0]
+    await press(page, `care${sH}before`)
+    await press(page, `care${sH}after-${BUNDLE}`)
+    care[sH] = { ...care[sH], before: true, after: BUNDLE }
+    const k1 = engine(sH)
+    check(lang, (await wkTotal(sH, am)) === k1.total && k1.careCost === sb.rates.completeCare, `Before + the ${BUNDLE} tier: the week total equals the engine's $${k1.total} (care $${k1.careCost})`)
+    const named = lit(B(c, sb.careBundleName ? 'note_completeCareNamed' : 'note_completeCare'))
+    const wkMsgs = () => page.locator(`${CARD} .su-sb-week:has([data-fk="x${sH}-${am}"]) .su-sb-msg`).allTextContents()
+    check(lang, (await wkMsgs()).some((t) => t.includes(named) && (!sb.careBundleName || t.includes(sb.careBundleName))), `and the ${sb.careBundleName ?? 'Complete Care'} note shows`)
+    await press(page, `care${sH}after-${short.id}`)
+    care[sH] = { ...care[sH], after: short.id }
+    const k2 = engine(sH)
+    check(lang, (await wkTotal(sH, am)) === k2.total && k2.careCost === sb.rates.beforeCare + short.price, `Before + the ${short.id} tier: care $${k2.careCost} is both prices added, total $${k2.total}`)
+    check(lang, !(await wkMsgs()).some((t) => t.includes(named)), 'and no combined-rate note')
+    const bulk = await page.locator(`${CARD} [data-fk^="allafter-"]`).count()
+    check(lang, bulk === TIERS.length, `the bulk row offers ${TIERS.length} After Care buttons (${bulk})`)
+    await press(page, `care${sH}after-${BUNDLE}`)
+  }
+  /* the printed plan: the bundle line and the registration line */
+  await page.locator(fk('print')).click()
+  await page.waitForTimeout(300)
+  await page.emulateMedia({ media: 'print' })
+  const sheet = await page.locator('#su-sb-print').textContent()
+  if (TIERS && sb.careBundleName) check(lang, sheet.includes(sb.careBundleName) && sheet.includes(lit(B(c, 'sheetCompleteNamed'))), `the sheet carries the ${sb.careBundleName} line`)
+  check(lang, sheet.includes(B(c, REG_KEY)), `the sheet's registration line is ${REG_KEY}`)
+  await page.emulateMedia({ media: 'screen' })
+  await page.evaluate(() => window.dispatchEvent(new Event('afterprint')))
+  await page.waitForTimeout(200)
+  /* a vendor-priced row: listed, with its text, and no Add button */
+  const vendor = ctx.camps.find((x) => x.vendorPriced)
+  if (vendor) {
+    const vs = vendor.offerings[0].session
+    await press(page, `s${vs}`)
+    const rows = page.locator(`${CARD} .su-catalog tbody tr`).filter({ has: page.locator('.as-class-name', { hasText: vendor.name }) })
+    const n = await rows.count()
+    check(lang, n === 1, `S${vs} lists ${vendor.name} (${n})`)
+    if (n === 1) {
+      const text = await rows.textContent()
+      check(lang, (await rows.locator('.su-sb-btn').count()) === 0 && text.includes(B(c, 'vendorPrice')) && text.includes(B(c, 'vendorNotAdded')), `${vendor.name}: no Add button, and the vendor price and "not in totals" text`)
+    }
+  }
+  /* half-year ages */
+  const halves = [...new Set(ctx.camps.flatMap((x) => [x.ageMin, x.ageMax]).filter((x) => x != null && !Number.isInteger(x)))].sort((a, b) => a - b)
+  if (BASIS === 'age' && halves.length) {
+    const young = halves[0]
+    check(lang, (await page.locator(fk(`a${young}`)).count()) === 1, `a half-year age chip a${young} exists`)
+    const above = ctx.camps.find((x) => x.ageMin != null && x.ageMin > young && x.offerings.some((o) => o.session === 1) && !x.vendorPriced && !x.run)
+    await press(page, 's1')
+    await press(page, `a${young}`)
+    const off = above.offerings.find((o) => o.session === 1)
+    check(lang, (await page.locator(fk(`p${above.id}-${off.start}`)).count()) === 0, `age ${young} hides ${above.name} (${above.gradeLabel})`)
+    await press(page, 'aany')
+  }
+  await page.screenshot({ path: join(SHOTS, `${lang}-latin-rules.png`), fullPage: false })
+  await context.close()
+}
+
 /* ---- --fixture: the dev harness's invented age school ---- */
+
 if (FIXTURE) {
   const asb = AGE_PROGRAM.scheduleBuilder
   const actx = { camps: builderCamps(AGE_PROGRAM.catalog, 'age'), season: asb.season, rates: asb.rates, lunch: asb.lunch, hours: asb.hours, basis: 'age' }
@@ -452,8 +566,8 @@ for (const lang of LANGS) {
   await press(page, `p${AM2}-${ST}`)
   await press(page, `s${S_GAP}`)
   await press(page, `p${HALF}-${ST}`)
-  await press(page, `care${S_GAP}after`)
-  check(lang, (await activeFk(page)) === `care${S_GAP}after`, 'focus stays on a care toggle')
+  await press(page, `care${S_GAP}${AFTER_FK}`)
+  check(lang, (await activeFk(page)) === `care${S_GAP}${AFTER_FK}`, 'focus stays on a care toggle')
 
   const total = await page.locator(`${CARD} .as-estimate-val`).innerText()
   check(lang, digitsOf(total) === want.bad.total, `the shown total ${total.trim()} equals the engine's $${want.bad.total}`)
@@ -486,7 +600,7 @@ for (const lang of LANGS) {
   await page.waitForTimeout(150)
   const afterRemove = await page.evaluate((sel) => document.querySelector(sel)?.contains(document.activeElement) ?? false, CARD)
   check(lang, afterRemove, `after removing a block, focus stays in the card (on ${await activeFk(page)})`)
-  await press(page, `care${S_GAP}after`)
+  await press(page, `care${S_GAP}${AFTER_FK}`)
   const totalOk = await page.locator(`${CARD} .as-estimate-val`).innerText()
   check(lang, digitsOf(totalOk) === want.ok.total, `the fixed total ${totalOk.trim()} equals the engine's $${want.ok.total}`)
   check(lang, await page.locator(`${CARD} .su-sb-banner.is-ok[role="status"]`).count() === 1, 'the ok banner shows once the conflicts are fixed')
@@ -495,20 +609,26 @@ for (const lang of LANGS) {
 
   /* both care blocks in the full-day week: the combined rate, or each rate added */
   await press(page, `care${S_FULL}before`)
-  await press(page, `care${S_FULL}after`)
+  await press(page, `care${S_FULL}${BUNDLE_FK}`)
   const totalBoth = await page.locator(`${CARD} .as-estimate-val`).innerText()
   check(lang, digitsOf(totalBoth) === wantBoth.total, `with both care blocks on, the total ${totalBoth.trim()} equals the engine's $${wantBoth.total}`)
-  const ccNote = lit(B(c, 'note_completeCare'))
-  const ccShown = (await page.locator(`${CARD} .su-sb-msg`).allTextContents()).some((t) => t.includes(ccNote))
-  check(lang, ccShown === (sb.rates.completeCare != null), sb.rates.completeCare != null ? 'the Complete Care note shows' : 'no Complete Care note (the school publishes no combined rate)')
+  const ccNote = lit(B(c, sb.careBundleName ? 'note_completeCareNamed' : 'note_completeCare'))
+  const ccShown = (await page.locator(`${CARD} .su-sb-msg`).allTextContents()).some((t) => t.includes(ccNote) && (!sb.careBundleName || t.includes(sb.careBundleName)))
+  check(lang, ccShown === (sb.rates.completeCare != null), sb.rates.completeCare != null ? `the ${sb.careBundleName ?? 'Complete Care'} note shows` : 'no Complete Care note (the school publishes no combined rate)')
+  if (FULL_PICKS.length === 1 && ctx.camps.find((x) => x.id === FULL).lunchIncluded) {
+    const wk = page.locator(`${CARD} .su-sb-week:has([data-fk="x${S_FULL}-${FULL}"])`)
+    check(lang, (await wk.locator('.su-sb-chip.is-info').allTextContents()).includes(B(c, 'lunchIncluded')), `the ${name(FULL)} week shows "${B(c, 'lunchIncluded')}" (its price includes lunch)`)
+  }
   await press(page, `care${S_FULL}before`)
-  await press(page, `care${S_FULL}after`)
+  await press(page, `care${S_FULL}${BUNDLE_FK}`)
 
   /* a registration fee that rises after a date */
   if (sb.registrationRise) {
     const cond = await page.locator(`${CARD} .su-sb-est-cond`).allTextContents()
     check(lang, cond.length === 1 && cond[0].includes(lit(B(c, 'registrationRise'))), `the summary prints the rise under the registration fee (${JSON.stringify(cond)})`)
   }
+
+  if (TIERS || sb.lunch.included === 'onCampus') await latinRules(lang, c)
 
   /* month view renders and goes back */
   await press(page, 'vmonth')

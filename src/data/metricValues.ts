@@ -2200,13 +2200,13 @@ export const VALUE_METRICS: ValueMetric[] = [
     topic: 'summer-programs',
     key: 'summer-weeks',
     label: 'Weeks of summer camp',
-    note: 'Number of camp weeks the school runs in summer 2026, counting shortened holiday weeks. A longer season is more weeks a family can cover. Hickory Grove’s figure is from summer 2023, the last schedule found. Providence Day’s and Charlotte Christian’s figures are from summer 2027.',
+    note: 'Number of camp weeks the school runs in summer 2026, counting shortened holiday weeks. A longer season is more weeks a family can cover. Hickory Grove’s figure is from summer 2023, the last schedule found. Providence Day’s, Charlotte Christian’s and Charlotte Latin’s figures are from summer 2027.',
     values: {
       cannon: '7', // June 8 – July 31, closed Juneteenth + the week of June 29
       'charlotte-christian': '6', // June 7 – July 23, 2027; no camps July 5-9 (plan charlottechristianschedulebuilder)
       'charlotte-catholic': '4', // four distinct camp windows across June and July; every one is a half-day block, and the school runs no continuous multi-week season
       'charlotte-country-day': '8', // June 1 – July 24, incl. the June 1-5 "Pre-Camp" week
-      'charlotte-latin': '7', // June 8 – July 31, no camps June 29 – July 4
+      'charlotte-latin': '7', // June 7 – July 30, 2027; Session 3 four days; no camps July 5–9 (plan charlottelatinschedulebuilder)
       'covenant-day': '8', // June 1 – July 31, the week of June 29 off
       'carmel-christian': '6', // Jun 8–Jul 23 2026; weeks 2 & 3 are 3-day
       'davidson-day': null, // publishes no summer program — see the negative-finding note
@@ -2247,13 +2247,13 @@ export const VALUE_METRICS: ValueMetric[] = [
     topic: 'summer-programs',
     key: 'summer-camps',
     label: 'Camps published',
-    note: 'Camp offerings in the school’s own 2026 catalog. Counting conventions differ — most schools count each week a camp runs as a separate row — so read the per-cell notes before comparing. Hickory Grove’s figure is from summer 2023, the last schedule found. Providence Day’s and Charlotte Christian’s figures are from summer 2027.',
+    note: 'Camp offerings in the school’s own 2026 catalog. Counting conventions differ — most schools count each week a camp runs as a separate row — so read the per-cell notes before comparing. Hickory Grove’s figure is from summer 2023, the last schedule found. Providence Day’s, Charlotte Christian’s and Charlotte Latin’s figures are from summer 2027.',
     values: {
       cannon: '263', // camp-week offerings; 219 catalog rows; 184 camp names, one spelling per camp since plan othersessions (plan cannonschedulebuilder: Cannon's cell stays on its camp-week basis, like Latin, Christian, Country Day and Trinity)
       'charlotte-christian': '144', // camp-week offerings; 116 catalog rows; 110 camp names (2027 live page, plan charlottechristianschedulebuilder)
       'charlotte-catholic': '4', // Cougar Basketball, Eddie Hull Baseball, Cougar Football, Just4Kicks Soccer. Notre Dame Vision and the Mayor's Youth Employment Program are not CCHS-run and are excluded
       'charlotte-country-day': '132', // session-level rows; ~75 distinct titles
-      'charlotte-latin': '232', // camp offerings; 169 unique titles
+      'charlotte-latin': '240', // session listings in the 2027 catalog, as 2026 counted offerings; 191 catalog rows, 163 titles (plan charlottelatinschedulebuilder)
       'covenant-day': '19', // distinct camps named on the public 2026 page (browser check 2026-11-22); school markets "29 camps"
       'carmel-christian': '36', // named camps across the 6 weeks
       'davidson-day': null,
@@ -2279,7 +2279,7 @@ export const VALUE_METRICS: ValueMetric[] = [
       },
       'charlotte-latin': {
         kind: 'scope',
-        text: '232 offerings across seven sessions, from 169 unique camp titles — a camp running in three sessions is counted three times.',
+        text: '240 session listings across seven sessions in the 2027 catalog, from 163 distinct camp titles. A camp running in three sessions is counted three times, and the two-week musical counts once per week.',
       },
       'providence-day': {
         kind: 'scope',
@@ -2318,7 +2318,7 @@ export const VALUE_METRICS: ValueMetric[] = [
       'charlotte-christian': 'JK–Grade 11', // rising 2027-28; JK must turn 4 by Feb. 1, 2027 (highest grade on any 2027 camp is 11)
       'charlotte-catholic': 'rising 2–9', // community youth camps CCHS athletics HOSTS: baseball by age (6–13), basketball rising 2–8, football rising 3–9 (plan consistency5, CCHS-U3)
       'charlotte-country-day': 'Age 4–Grade 12', // listing bands run Age 4 to Grade 12
-      'charlotte-latin': '3.5–18', // "open to all campers ages 3.5 - 18 years old"
+      'charlotte-latin': '3.5–18', // "open to all campers ages 3.5 - 18 years old" (2027 FAQ); the 2027 catalog's camps run 3.5–16, the CIT program 14–15
       'covenant-day': 'JK–Grade 12', // rising grades, Little Lion/Cub Camp at the bottom to the HS College Admissions camp
       'carmel-christian': 'rising K–8', // Summer Adventures
       'davidson-day': null,
@@ -2340,7 +2340,7 @@ export const VALUE_METRICS: ValueMetric[] = [
       },
       'charlotte-latin': {
         kind: 'official',
-        text: 'The school states camps are "open to all campers ages 3.5 - 18 years old". Age is calculated as of August 1, 2026, and all Pre-K campers must be toilet trained.',
+        text: 'The school states camps are "open to all campers ages 3.5 - 18 years old". Age is calculated as of August 1, 2027, and all Pre-K campers must be toilet trained.',
       },
       'providence-day': {
         kind: 'official',
@@ -2387,7 +2387,7 @@ export const VALUE_METRICS: ValueMetric[] = [
       'charlotte-christian': '8:00 AM–5:00 PM', // "arrive as early as 8 a.m. and stay as late as 5 p.m."
       'charlotte-catholic': null, // no wrap-around care — every camp is a half-day block of 3-4 hours. The MACS 8am-5pm camp serves age 5-rising 6th at St. Matthew and St. Patrick, not CCHS
       'charlotte-country-day': '7:30 AM–5:00 PM', // Morning Care 7:30, Afternoon Care ends 5
-      'charlotte-latin': '7:30 AM–5:30 PM', // Before Care 7:30–8:15, After Care to 5:30
+      'charlotte-latin': '7:30 AM–5:30 PM', // Before Care 7:30–8:30, After Care Option B to 5:30, 2027 catalog
       'covenant-day': '7:30 AM–5:30 PM', // Before Care 7:30–8:45, After Care 4:00–5:30
       // No referent — this row measures the outer limit of a camp DAY, and Carmel
       // publishes only a 12–1 PM After Camp Lunch Hour add-on: a one-hour bridge
@@ -2424,7 +2424,7 @@ export const VALUE_METRICS: ValueMetric[] = [
       },
       'charlotte-latin': {
         kind: 'scope',
-        text: 'A ten-hour span. Before Care runs 7:30–8:15 am ($70.00/week) and After Care to 5:30 pm ($150.00/week); the Super Care bundle is $195.00/week. Late pick-up is $25.00 every 15 minutes.',
+        text: 'A ten-hour span. Before Care runs 7:30–8:30 am ($75.00/week), and After Care runs to 4:30 pm ($95.00/week) or 5:30 pm ($160.00/week); Before Care with After Care to 5:30 is the Super Care bundle, $210.00/week. Late pick-up is $25.00 every 15 minutes.',
       },
       'charlotte-country-day': {
         kind: 'scope',

@@ -60,7 +60,6 @@ export const SUMMER_CATEGORY_ALIASES: Record<string, SummerRowKey[] | null> = {
   'Swim': ['sports'],
   'Premium academic': ['academic'],
   // Charlotte Latin
-  'Camp Victor (day camp)': ['dayCamp'],
   'STEM premium': ['stem'],
   'Dance & theatre': ['performingArts'],
   // Covenant Day
@@ -150,7 +149,6 @@ export const SUMMER_OVERRIDES: Record<string, Partial<Record<SummerRowKey, strin
 export type SummerCatalogNote = 'sample' | 'archive' | 'sportsOnly'
 export const SUMMER_CATALOG_NOTES: Record<string, SummerCatalogNote> = {
   'charlotte-country-day': 'sample',
-  'charlotte-latin': 'sample',
   'hickory-grove-christian': 'archive',
   'charlotte-catholic': 'sportsOnly',
 }

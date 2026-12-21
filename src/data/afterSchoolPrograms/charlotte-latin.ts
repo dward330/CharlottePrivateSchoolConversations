@@ -72,7 +72,7 @@ export const charlotteLatin: AfterSchoolProgram = {
     ],
     summer: {
       season: 'JUN–JUL',
-      text: '**Latin Camps** — open to any child aged 3.5–18, seven weekly sessions 8 June to 31 July 2026, with after care to 5:30 p.m. Registration $45 per family, per season.',
+      text: '**Latin Camps** — open to any child aged 3.5–18, seven weekly sessions June 7 to July 30, 2027, with after care to 5:30 p.m. Registration $50 per family, per season.',
     },
     facts: [
       {
