@@ -1,7 +1,7 @@
 ---
 name: summerrefresh
 title: A /summer-refresh skill that moves one school's whole Summer Programs area to its latest published season (or corrects it in the same season), with an --all season sweep
-status: in-progress
+status: implemented
 phases: 1
 created: 2026-12-21
 branch: feat/summer-refresh-skill
@@ -521,3 +521,43 @@ Single-phase — adds no user-facing app text.
   pattern needs a space or hyphen right after the digits, and on a sampled catalog it reads
   only the "N of the M … listed" sentence. The skill states the real rule: a marketing figure
   is written as the school's claim because it misstates the list, not because R3 catches it.
+
+### Adversarial review 2026-12-21
+
+No page dumps (the change touches no `src/`, `public/` or `index.html`).
+
+| Pass | Found | Confirmed | Rejected | Fixed | Declined |
+|---|---|---|---|---|---|
+| 1 (commit `375c0889`) | 9 | 9 | 0 | 9 | 0 |
+| 2 (pass-1 fixes, `375c0889..5eaf59bf`) | 5 | 5 | 0 | 5 | 0 |
+| 3 (pass-2 fixes, `5eaf59bf..6050cb3d`) | 4 | 4 | 0 | 4 | 0 |
+| 4 (pass-3 fixes, `6050cb3d..16a8d418`) | 1 | 1 | 0 | 1 | 0 |
+
+**Pass 1**
+1. must-fix · the skill said R3 fails "150+ camps"; R3's pattern needs a space or hyphen after the digits: fixed (the trap restated).
+2. should-fix · surface 3 and Step 6 item 3 left out the builder's own headline, subhead, aside, fees, flags and sources, which name the season: fixed.
+3. should-fix · Gaston Day's Arts card restates its summer camps, and no surface or dependents entry covered it: fixed (a tenth surface, a Step 2 grep, an Arts dependents entry).
+4. should-fix · CLAUDE.md and SKILLS.md said the survey prints every surface: fixed (it prints the first six).
+5. should-fix · the builder skill's orientation note still said Country Day prices 2 of 72 rows: fixed (72/72).
+6. minor · "every gone URL leaves `sources`" disagreed with `/site-recheck` Step 3: fixed (split by run).
+7. minor · the no-summer-found branch would walk Hickory Grove's 2023 archive: fixed (an `'archive'` school is exempt).
+8. minor · SKILLS.md's feeder sentence left out `summer-schedule-builder`: fixed (Fourteen).
+9. minor · the plan's `SKILL.md` count of 23 cannot pass (22 + 1 command): fixed (recorded above).
+
+**Pass 2**
+1. should-fix · three more cards restate the summer (Gaston Day and Hickory Grove College Support, Carmel Christian Faith & Spiritual Life): fixed (surface 10 widened; College Support and Faith Life dependents entries).
+2. minor · the Step 3 citation census skipped surface 10: fixed.
+3. minor · the R3 wording ignored a sampled catalog's intro: fixed.
+4. minor · the reduced-page rule disagreed with `/site-recheck`: fixed.
+5. minor · the plan note and the INDEX row still described R3 and nine surfaces the old way: fixed.
+
+**Pass 3**
+1. minor · a season roll would drop a hub page that keeps its URL across seasons (Country Day's `/summer`): fixed (each URL judged against the new season).
+2. minor · surface 10 missed Gaston Day's second summer Arts entry: fixed.
+3. minor · the INDEX row still said nine surfaces: fixed.
+4. minor · R3 switches on "titles or distinct", not "titles" alone: fixed.
+
+**Pass 4**
+1. minor · the two Gaston Day Arts entries are on two cards (the arts ladder, Theatre & Drama), not one: fixed, **not re-reviewed** (no fifth pass).
+
+Open: none.
