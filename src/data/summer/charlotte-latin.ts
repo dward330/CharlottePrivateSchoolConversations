@@ -3945,6 +3945,10 @@ export const charlotteLatin: SummerProgram = {
         label: 'charlottelatinsummer.com — dates & details (fees, cancellation)',
         url: 'https://www.charlottelatinsummer.com/details-faqs',
       },
+      {
+        label: 'charlottelatinsummer.com — FAQ (ages, eligibility)',
+        url: 'https://www.charlottelatinsummer.com/faq',
+      },
     ],
   },
 

@@ -704,3 +704,52 @@ the browser:
     - `vendorNotAdded` "Not in totals".
   - The bulk row reuses `bulkAfter` once per tier, with that tier's hours.
 - Waiting for the user's OK on the design before step 3.
+
+### Phase 1 build 2026-12-21
+
+- **Design approved** by the user on 2026-12-21 ("looks good, proceed"), with the English as drawn.
+- **Step 3:** `scripts/fixtures/christian_builder_baseline.json` holds 10 plans (Charlotte Christian
+  has no short week and no multi-week run, so those two shapes are absent), committed (`2c4d3e1c`)
+  before any engine edit.
+- **Steps 4–8** (`52ef7902`): the types, engine, check, component, seven `en.json` keys and
+  tests. 79/79 tests pass, and all three baselines are byte-identical. An invented tiered fixture school
+  (`TIER_PROGRAM`, `scripts/fixtures/summer_builder_check/fixture-tier.ts`) carries the new rules.
+  - **Deviation:** the age chips run whole ages from `ceil(lo)` to `floor(hi)` plus each half-year
+    bound (Latin: 3.5, 4, 4.5, 5 … 16), not from `floor(lo)`, so no chip offers an age no camp takes
+    (the design step's choice). The unit test asserts that list.
+  - **Deviation:** the tier chip reads "After Care to 4:30pm" (`hourLabel`, the locale's own clock),
+    where the design drew "After Care to 4:30". The note reads "… for Before Care and After Care to
+    5:30pm".
+  - **Added:** `dropIneligibleLunch()`, so a lunch choice goes when its week stops covering lunch
+    (the component runs it on every plan change). The check also fails `completeCare` with tiers but
+    no `completeCareWith`. The After Care overlap note carries the chosen tier.
+  - `SKIP_KEYS` gained only `completeCareWith`. A tier's `end` is a number and `priceAtVendor` a
+    boolean, which the extractor never takes.
+- **Steps 9–15** (`a854c97c`): the 191-row catalog, generated and checked by
+  `scratchpad/latin/gen2/gen.py` (191 rows, 239 offerings, 163 titles, the per-session and
+  price-point counts all asserted), the Cost Planner (10 tiers), `scheduleBuilder`, the Compare cells,
+  the matrix, the After School box and the NEW flag (`addedOn` 2026-12-21, to be reset at merge).
+  - The category chip `daycamp` reads **"Day camp"** (it now holds the 6 Pre-K full-day camps beside
+    Camp Victor). That reuses the existing `SUMMER_CATEGORY_ALIASES` entry, and the Latin-only
+    `'Camp Victor (day camp)'` alias was removed as unused.
+  - Pre-K full-day camps are not Camp Victor, so they do not include lunch: they buy it at $70.
+  - The catalog's descriptions are written from each row's category and time of day ("A morning STEM
+    camp."), since the catalog prints none.
+- **Step 16:** `DATA-SCHEMA.md` lists `BuilderCareTier`, `afterTiers`, `completeCareWith`,
+  `careBundleName` and `priceAtVendor`. It cannot show `'onCampus'`: the generator lists a type's
+  field names, never a union's values. `data_dependents.json` needed no change, because its
+  `summer-programs` entry already names the After School summer box.
+- **Step 17:** `npm run build` stops at `check:live` until Phase 2 (166 stale entries per locale,
+  the 2026 strings), as in the three earlier builder plans. Every gate before it passes, and every
+  gate after it passes when run alone. `check:metrics` exits 1 only on the Charlotte Christian sports
+  file that predates this change. `audit:summerbuilder`: Charlotte Latin passes every check in en and
+  ar, and Providence Day 103/103, Cannon 103/103 and Charlotte Christian 117/117 are unchanged.
+- **Step 18:** Latin's card page was replaced by a capture at `a854c97c` (38,333 bytes). Compare
+  Schools - Summer Programs (54,902) and Summer Programs Section (46,152) were re-captured, and all
+  three were verified byte for byte (artifact version 1797843142-4a68), with `As Built - Index.md`
+  updated (1797843172-6c7e). No CSS changed. The other three builder cards differ only in the
+  commit line, and the Phone View page needs no re-assembly.
+- **Step 19:** per `/implement`, the PR opens after Phase 2, so both phases land in one PR. Phase 1
+  is committed to the branch.
+- The half-age chip prints "3.5" in every locale (`String(a)`, Western digits). The Arabic audit run
+  shows it; fa and bn render the same string.

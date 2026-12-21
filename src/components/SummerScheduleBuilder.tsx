@@ -1062,6 +1062,7 @@ function MonthView({
 }) {
   const { t } = useTranslation()
   const h = sb.hours
+  const tierOf = (k: Week) => afterTierOf(sb.rates, k.care.after)
   // One table per month that holds a camp day, in order.
   const months: [number, number][] = []
   for (const s of sb.season.sessions)
@@ -1113,7 +1114,12 @@ function MonthView({
                               {hourLabel(e.start)} {short(e.id)}
                             </span>
                           ))}
-                          {k.care.after && <span className="su-sb-bar is-care">{t(`${B}calAfter`, { time: hourLabel(h.campEnd) })}</span>}
+                          {k.care.after && (
+                            <span className="su-sb-bar is-care">
+                              {/* With tiers, the chosen tier's own hours (3:30–4:30pm or 3:30–5:30pm). */}
+                              {t(`${B}calAfter`, { time: tierOf(k) ? hourRange(h.campEnd, tierOf(k)!.end) : hourLabel(h.campEnd) })}
+                            </span>
+                          )}
                         </>
                       )
                     )}

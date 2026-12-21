@@ -291,10 +291,12 @@ is **two-phase** (new English prose). Its Phase 1 scope:
    and reviewed by hand. Update `headline`/`subhead`/`intro` (no "sample" wording) and the
    flags. Drop `SUMMER_CATALOG_NOTES['<slug>']` `'sample'` in `src/lib/summerMatrix.ts` if
    present, and confirm its `SUMMER_OVERRIDES` camp names still exist.
-3. **Cost Planner refresh** to the same season: add-ons with ids `before` and `after`, plus
-   one add-on per lunch option (Providence Day's is `lunch`; Cannon's would be `lunchcare` and
-   `lunchservice`); the registration fee as the first non-note fee with an `amount`; a fee note
-   carrying the combined-care figure; tier counts recomputed by script.
+3. **Cost Planner refresh** to the same season: add-ons with ids `before` and `after` (with
+   After Care tiers, one add-on per tier in place of `after`, its id the tier's; Charlotte
+   Latin's are `after1` and `after2`), plus one add-on per lunch option (Providence Day's is
+   `lunch`; Cannon's would be `lunchcare` and `lunchservice`); the registration fee as the
+   first non-note fee with an `amount`; a fee note carrying the combined-care figure; tier
+   counts recomputed by script.
 4. **`scheduleBuilder`**: season with every camp day, `basis` (and `ageAsOf` if published;
    an age school sets `basis: 'age'` here and `catalog.agesNotGrades: true` in the Catalog, together),
    rates, `lunch` (`included` and `options`), `registrationPer` when per camper or unstated, hours, `compactPrefixes`, aside
@@ -315,7 +317,16 @@ is **two-phase** (new English prose). Its Phase 1 scope:
    full-day camp gets a morning + an afternoon camp in one session instead, and the run then
    checks the bridge-care chip, note and print line, both care blocks without a combined rate,
    the `registrationRise` line on the card and the sheet, and the JK chip (plan
-   `charlottechristianschedulebuilder`). It also checks the
+   `charlottechristianschedulebuilder`). A school with After Care tiers, an `'onCampus'` lunch
+   rule, a vendor-priced camp or half-year ages gets those checked too (plan
+   `charlottelatinschedulebuilder`): Before + the combined rate's tier costs `completeCare`
+   with the named note, Before + the shorter tier costs both prices with no note, the bulk row
+   has one After Care button per tier, a camp whose price includes lunch shows "Lunch
+   included", a morning + afternoon week buys lunch at the engine's total while a lone
+   morning shows no lunch button and the lunchOnlyFullDay line, the vendor row has its text
+   and no Add button, a half-year chip exists and hides an older camp, and the printed plan
+   carries the shorter tier's line and then the named bundle line. It also checks the
+
    `+N` badges in the first session against the engine's `otherSessions()` (count, each N,
    each tip, a tap on a phone) and the category tag on a By week block (plan
    `othersessions`). And it checks the phone view (plan `pickermobile`): below 720px the

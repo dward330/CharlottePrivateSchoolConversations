@@ -64,7 +64,8 @@
 //   - `priceAtVendor`: the row shows the vendor text and no Add button;
 //   - half-year ages: a half-year chip exists, and choosing the youngest hides
 //     a camp whose ages start above it;
-//   - the printed plan carries the named bundle line and the registration line.
+//   - the printed plan carries the shorter tier's own After Care line (and no
+//     bundle line), then the named bundle line, and the registration line.
 //
 // `--fixture` (plan buildershape) drives the DEV-ONLY harness instead, on the
 // invented age school with two lunch options, so it needs `npm run dev`
@@ -297,8 +298,23 @@ async function latinRules(lang, c) {
     check(lang, !(await wkMsgs()).some((t) => t.includes(named)), 'and no combined-rate note')
     const bulk = await page.locator(`${CARD} [data-fk^="allafter-"]`).count()
     check(lang, bulk === TIERS.length, `the bulk row offers ${TIERS.length} After Care buttons (${bulk})`)
+    /* the printed plan with the shorter tier: its own After Care line, no bundle line */
+    await page.locator(fk('print')).click()
+    await page.waitForTimeout(300)
+    await page.emulateMedia({ media: 'print' })
+    const shortSheet = await page.locator('#su-sb-print').textContent()
+    const enClock = (x, sfx) => { const w = Math.floor(x); const m = Math.round((x - w) * 60); return `${w > 12 ? w - 12 : w}${m ? `:${String(m).padStart(2, '0')}` : ''}${sfx ? (x >= 12 ? 'pm' : 'am') : ''}` }
+    const shortLine = lang === 'en'
+      ? `After Care ${enClock(h.campEnd, (h.campEnd >= 12) !== (short.end >= 12))}–${enClock(short.end, true)} · $${short.price}`
+      : lit(B(c, 'sheetAfter'))
+    check(lang, shortSheet.includes(shortLine), `the sheet carries the ${short.id} tier's own line ("${shortLine}")`)
+    if (sb.careBundleName) check(lang, !shortSheet.includes(sb.careBundleName), `and no ${sb.careBundleName} line`)
+    await page.emulateMedia({ media: 'screen' })
+    await page.evaluate(() => window.dispatchEvent(new Event('afterprint')))
+    await page.waitForTimeout(200)
     await press(page, `care${sH}after-${BUNDLE}`)
   }
+
   /* the printed plan: the bundle line and the registration line */
   await page.locator(fk('print')).click()
   await page.waitForTimeout(300)
