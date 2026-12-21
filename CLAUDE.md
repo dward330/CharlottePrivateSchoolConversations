@@ -478,7 +478,7 @@ plan `pickermobile`), so a phone needs no sideways scroll. A dev-only harness (`
 renders the card on an invented age school for browser checks, and `audit:summerbuilder --
 --school <slug>` drives any school's card. `/summer-schedule-builder` reads a
 school's live summer pages and brochure in Claude in Chrome, scores a go / no-go and hands off
-to `/plan`. See
+to `/plan`. A school that already has the builder is refreshed by `/summer-refresh`. See
 [`.claude/skills/summer-schedule-builder/SKILL.md`](.claude/skills/summer-schedule-builder/SKILL.md).
 
 ### Re-checking a school's website — `/site-recheck`
@@ -520,6 +520,23 @@ Compare-only school is refreshed in its `_compare/` record, never a new
 `source-material/admissions/<slug>/` folder (that would create the section). It writes only
 source-material and the plan, and never deploys. See
 [`.claude/skills/admissions-refresh/SKILL.md`](.claude/skills/admissions-refresh/SKILL.md).
+
+### Refreshing a school's summer — `/summer-refresh`
+
+`/summer-refresh <school>` checks one school's Summer Programs area against its own live
+summer pages and brochure in Claude in Chrome, and finds one of three outcomes: a **new
+season** posted, the current season's **facts changed**, or **nothing changed**. **A season
+roll is always the user's call**, and a builder school's Catalog, Cost Planner and Schedule
+Builder roll together or not at all, since they are one list. It checks the ten places a
+summer is restated: the Catalog, the Cost Planner, the builder data, the four `summer-*`
+Compare cells and their row notes, the Compare category wiring in `summerMatrix.ts`, After
+School's summer box, the Financial Aid hidden-cost summer line, School at a Glance acreage,
+every summer citation, and any other card that restates the summer (a grep finds them:
+Gaston Day's Arts card, for one).
+`survey.mjs` beside the skill prints the first six, read-only. `--all` is a
+light sweep that names which schools have posted the next summer: run it monthly from
+December to April. It writes only source-material and the plan, and never deploys. See
+[`.claude/skills/summer-refresh/SKILL.md`](.claude/skills/summer-refresh/SKILL.md).
 
 ## Student-name standard (required)
 

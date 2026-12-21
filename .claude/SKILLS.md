@@ -7,7 +7,7 @@
 > materially changed gets recorded here **in the same PR that changes it** — see
 > [Maintaining this index](#maintaining) at the bottom.
 
-**22 active** · 0 retired · Last updated **2026-12-21**
+**23 active** · 0 retired · Last updated **2026-12-21**
 
 ---
 
@@ -26,6 +26,7 @@
 | 🔄 | [`nc-admissions-refresh`](#nc-admissions-refresh) | Roll the Top 6 NC admit-rate card to the newest fall term | ❌ Never | — |
 | 🎙️ | [`admissions-episode`](#admissions-episode) | One school's admissions → podcast | ❌ Generates files | Single |
 | 🗓️ | [`admissions-refresh`](#admissions-refresh) | One school's admissions (or all 13) → live-site check → refresh plan; no section yet → go/no-go → build plan | ❌ Never | — |
+| ☀️ | [`summer-refresh`](#summer-refresh) | One school's summer area (or a sweep of all) → live summer pages → season roll or same-season correction across ten surfaces → refresh plan | ❌ Never | — |
 | 🌍 | [`global-exposure`](#global-exposure) | Deep-research prompt → verified Global Exposure plan | ❌ Never | — |
 | 🧩 | [`learning-support`](#learning-support) | The school's own live site → two research passes → go/no-go → Learning Support plan | ❌ Never | — |
 | 🎧 | [`learning-support-episode`](#learning-support-episode) | One school's Learning Support → podcast | ❌ Generates files | Single |
@@ -51,7 +52,7 @@
                                                         single time
 ```
 
-Twelve skills feed research **into** that road at any point:
+Fourteen skills feed research **into** that road at any point:
 `nc-admissions-data` (admit rates), `nc-admissions-refresh` (the yearly roll of the admit-rate
 card to a new fall term, ending in a `/plan` handoff), `global-exposure` (a school's Global Exposure area,
 ending in a `/plan` handoff), `learning-support` (a school's Learning Support area, researched from the school's own
@@ -64,7 +65,10 @@ the same way), `consistency-self-scan` (a whole-app scan for self-contradictions
 same way), `site-recheck` (one school's own website against everything the app cites and
 says about it, ending the same way), `admissions-refresh` (one school's admissions dates,
 steps and Compare cells against its own live admissions pages, or a go/no-go and a build
-plan for a school with no Admissions section, ending the same way) and
+plan for a school with no Admissions section, ending the same way), `summer-refresh` (one
+school's whole Summer Programs area against its own live summer pages, a season roll or a
+same-season correction, ending the same way), `summer-schedule-builder` (the Schedule
+Builder for a school that lacks it, ending in a go/no-go and then a `/plan` handoff) and
 `ingest-source-material` (everything else).
 Six stand alone: `add-school-news`, `admissions-episode`, `learning-support-episode`,
 `cup-episode`, `episode-ideas` (which suggests episodes and routes each to the skill
@@ -490,6 +494,72 @@ not cover, or deploy.
 
 ---
 
+<a id="summer-refresh"></a>
+
+## ☀️ `summer-refresh`
+
+**Move one school's whole Summer Programs area to the newest summer the school has published,
+or correct it within the same summer, and hand the refresh to `/plan`.**
+
+`.claude/skills/summer-refresh/SKILL.md` · added 2026-12-21 · supporting file
+`.claude/skills/summer-refresh/survey.mjs` (read-only survey of the Catalog, Cost Planner,
+builder, Compare cells and row notes, matrix wiring, record years and After School's summer
+box; run with `node --experimental-strip-types`)
+
+Distilled from five summer refreshes done by hand: Providence Day (`schedulebuilder`, #606),
+Cannon (`cannonschedulebuilder`), Charlotte Christian (`charlottechristianschedulebuilder`,
+#614), Charlotte Latin (`charlottelatinschedulebuilder`, #616), and Charlotte Country Day's
+2027 plan (`ccdsummer2027`, abandoned for this skill and kept as its worked example). Every
+school's summer rolls once a year and up to ten places restate it, and each of those plans
+found them again by hand. The user asked for a skill on 2026-12-21, after
+`/summer-schedule-builder` found Country Day's whole area a season behind.
+
+**Use it when** a school may have posted next summer, or its summer facts may have moved:
+`/summer-refresh <school>`, "refresh <school>'s summer camps", "has <school> posted next
+summer", "is <school>'s summer data current". Run `/summer-refresh --all` monthly from
+December to April to see which schools have posted the next summer. A school that already
+has the Schedule Builder comes here from `/summer-schedule-builder`.
+
+| Step | What it does |
+|---|---|
+| **0** | Tells the developer to **turn on Claude in Chrome**; tools, one tab and 2.5 s pacing as in `site-recheck`. Reads `textContent` (accordions and camp pop-ups hide content) and checks the school's Issuu page for a catalog its site does not link yet. |
+| **1** | Asks which school; refuses one not in `schools.json` or with no Catalog or Cost Planner. Runs `survey.mjs --school <slug>`, checks the plan index for open summer work, and names which of the ten surfaces the school has. |
+| **2** | Reads every surface: the Catalog, the Cost Planner, the builder data, the four `summer-*` Compare cells and both row notes, the matrix wiring in `summerMatrix.ts`, After School's `coverage.summer` box and watchouts, the Financial Aid summer line, Glance acreage, any other card that restates the summer (a grep of the school's other modules; today Gaston Day's Arts and College Support cards, Hickory Grove's College Support card and Carmel Christian's faith card), and the school's summer records. A record already on the newer season is the starting point. |
+| **3** | Reads the live summer pages, rates and terms, and (after asking) the brochure. A **citation census** of every summer URL the app cites, classed live / redirected / moved / reduced / gone. Decides the season: same, next posted, or none found. |
+| **4** | **The season question.** When the next summer is posted, stops and asks: roll now, wait, or (a builder school whose new slate fails the shape table) roll with engine work. |
+| **5** | A season roll **transcribes** the full slate by `/summer-schedule-builder` Step 3's rules; a same-season run **diffs** every row and rate (CHANGED / NEW / DROPPED / DISAGREEING). Weekdays and "(N camps)" headings checked by script; four-day weeks split into their own rows. With no differences, one line and stop. |
+| **6** | **Every surface**, old → new with `file:line`, each with its trap: R3 and a count before "camps", the builder's own subhead and aside, overrides naming vanished camps, row notes naming the schools on each season, the fee basis and lunch rule never carried forward, a moved registration portal. |
+| **7** | The **dropped-fact walk**, as in `site-recheck`: keep year-tagged or remove, per fact. A live page against the brochure goes to the user. |
+| **8** | Rewrites the Camp Catalog record in Providence Day's shape on a roll (old tables named by commit, every Method entry kept), or adds a dated Re-verification entry. |
+| **9** | Reports, then invokes `/plan` as `<short slug>summerrefresh` with a two-phase brief: ingest, rows generated by script, no NEW flag, the checks (with `npm run build` expected to stop at `check:live` until Phase 2), and the Phase 2 lines (splice every topic the diff touches, never re-extract). |
+| **`--all`** | Reads each school's summer landing page and catalog link, prints on current season / next season posted / pages moved / no summer page found, writes one `_shared` record, names the schools due a full run. Asks nothing, plans nothing. |
+
+> **🛑 A season roll is the user's call, every time.** A builder school's Catalog, Cost
+> Planner and Schedule Builder are one list held equal by `check:summerbuilder`, so they roll
+> together or not at all, and a new slate that no longer fits the builder's shape needs engine
+> work through the design project first.
+
+> **🔒 The live page beats the PDF**, unless the user decides otherwise for that school
+> (Providence Day's brochure-first rule is the user's, for it alone). A page written for camp
+> directors is not parent evidence: Country Day's Camp Leaders page priced half days below
+> the family pages.
+
+> **⚠️ Traps, each from a real run.** A survey regex `/\$\d/` misses `'$ 600.00'` (Country
+> Day); After School's summer box was missed by the build and then by the Phase 2 splice
+> (Charlotte Christian); R3 flags a count before "camps" that is not the list's (on a complete slate; a sampled one is read only at its "N of M listed" sentence), and lets "150+ camps" through though it misstates the list; printed weeks can touch a Saturday; a
+> category heading's count can disagree with its own list; a new slate orphans the matrix
+> overrides; the fee basis and the lunch rule change between seasons; a catalog can be on
+> Issuu before the site links it (Charlotte Latin); `npm run build` stops at `check:live`
+> until Phase 2.
+
+**Deliberately cannot:** edit app code, run the ingest, decide a season roll or a dropped
+fact for the user, pick between a school's own disagreeing pages, use a third-party camp
+listing or a Wayback copy as evidence, carry a fee basis or lunch rule forward from an old
+season, remove Hickory Grove's 2023 archive without a newer season and the user's call, name
+a student, or deploy.
+
+---
+
 <a id="global-exposure"></a>
 
 ## 🌍 `global-exposure`
@@ -879,7 +949,7 @@ Cup for <school>", "add the next school to the Cup card".
 transcribe its full priced camp slate from its own live pages and brochure, check its summer
 fits the builder's shape, and hand a GO to `/plan`.**
 
-`.claude/skills/summer-schedule-builder/SKILL.md` · added 2026-12-20 · updated 2026-12-21 (four more school rules fit by data, plan `charlottelatinschedulebuilder`: After Care in tiers that end at different hours (`afterTiers`), a combined rate covering one named tier (`completeCareWith`) under the school's own name (`careBundleName`, "Super Care"), an `'onCampus'` lunch rule sold only in a week whose camps cover lunch, half-year ages (3.5–4.5), and `priceAtVendor` for a camp an outside company prices, listed but never added; shape rows 3, 4, 5 and 8 updated; step 2 notes that a catalog may be posted on Issuu before the school's site links it, and that a flipbook has no text layer; earlier: two Phase 2 traps from plan `charlottechristianschedulebuilder`: splice every topic the diff touches, After School's summer box included, and allow U+200C/U+200D when rejecting zero-width characters; earlier: four more school rules fit by data, plan `charlottechristianschedulebuilder`: `preKLabel` 'TK'/'JK' for grade −1, single-sex from a grade label ending " girls"/" boys", an optional `completeCare` (no combined rate: Before + After are added), a `'bridgeCare'` lunch rule with no options (free Lunch/Bridge Care with a morning + an afternoon camp, packed lunch), and `registrationRise` for a fee that rises after a date; shape rows 3–6 updated, and `audit:summerbuilder` builds a morning + afternoon "full day" for a school with no full-day camp; earlier: step 7 notes that `audit:summerbuilder` also checks the picker's phone view, one block per camp below 720px with no sideways scroll at 390px and 320px, so a new school's long names and tags are tested there, plan `pickermobile`; earlier: one camp keeps one spelling across its rows or the user decides, because the picker's `+N` also-offered badge links rows by exact name, and `audit:summerbuilder` now checks the badges and the week-block category tag, plan `othersessions`; earlier the same day: an age school and lunch options now fit by data: shape rows 3, 5 and 6 name `basis`, `ageMin`/`ageMax`, a `Rising …` grade-listed row, `ageAsOf`, `lunch.included`, `lunch.options`, `CampRow.lunchIncluded` and `registrationPer`, plan `buildershape`; then `registrationPer: 'unstated'` for a school that does not say who pays, single-sex flags only from a `(G)`/`(B)` in the name, a scripted both-ways check of every row against the camp's own page, and `audit:summerbuilder --school <slug>`, plan `cannonschedulebuilder`)
+`.claude/skills/summer-schedule-builder/SKILL.md` · added 2026-12-20 · updated 2026-12-21 (a school that already has the builder now goes to `/summer-refresh`, which owns every season roll and same-season correction; step 1 runs `summer-refresh/survey.mjs` in place of a throwaway script; step 7's Catalog, Cost Planner and Compare items keep only the builder's own fields and point to `/summer-refresh` Step 6's surface checklist, and the Phase 2 translation lines moved to `/summer-refresh` Step 9, plan `summerrefresh`; earlier: four more school rules fit by data, plan `charlottelatinschedulebuilder`: After Care in tiers that end at different hours (`afterTiers`), a combined rate covering one named tier (`completeCareWith`) under the school's own name (`careBundleName`, "Super Care"), an `'onCampus'` lunch rule sold only in a week whose camps cover lunch, half-year ages (3.5–4.5), and `priceAtVendor` for a camp an outside company prices, listed but never added; shape rows 3, 4, 5 and 8 updated; step 2 notes that a catalog may be posted on Issuu before the school's site links it, and that a flipbook has no text layer; earlier: two Phase 2 traps from plan `charlottechristianschedulebuilder`: splice every topic the diff touches, After School's summer box included, and allow U+200C/U+200D when rejecting zero-width characters; earlier: four more school rules fit by data, plan `charlottechristianschedulebuilder`: `preKLabel` 'TK'/'JK' for grade −1, single-sex from a grade label ending " girls"/" boys", an optional `completeCare` (no combined rate: Before + After are added), a `'bridgeCare'` lunch rule with no options (free Lunch/Bridge Care with a morning + an afternoon camp, packed lunch), and `registrationRise` for a fee that rises after a date; shape rows 3–6 updated, and `audit:summerbuilder` builds a morning + afternoon "full day" for a school with no full-day camp; earlier: step 7 notes that `audit:summerbuilder` also checks the picker's phone view, one block per camp below 720px with no sideways scroll at 390px and 320px, so a new school's long names and tags are tested there, plan `pickermobile`; earlier: one camp keeps one spelling across its rows or the user decides, because the picker's `+N` also-offered badge links rows by exact name, and `audit:summerbuilder` now checks the badges and the week-block category tag, plan `othersessions`; earlier the same day: an age school and lunch options now fit by data: shape rows 3, 5 and 6 name `basis`, `ageMin`/`ageMax`, a `Rising …` grade-listed row, `ageAsOf`, `lunch.included`, `lunch.options`, `CampRow.lunchIncluded` and `registrationPer`, plan `buildershape`; then `registrationPer: 'unstated'` for a school that does not say who pays, single-sex flags only from a `(G)`/`(B)` in the name, a scripted both-ways check of every row against the camp's own page, and `audit:summerbuilder --school <slug>`, plan `cannonschedulebuilder`)
 
 The card (plan `schedulebuilder`, PR #606, Providence Day first) lets a parent set a rising
 grade (or, since plan `buildershape`, an age), pick real camps session by session, and see the
@@ -901,12 +971,12 @@ builder for <school>", "which schools could get the schedule builder".
 
 | Step | What it does |
 |---|---|
-| **1** | Asks which school; surveys every summer module by script; stops on a school not in the app, without a Catalog and Cost Planner, or that already has the builder. |
+| **1** | Asks which school; surveys every summer module with `summer-refresh/survey.mjs`; stops on a school not in the app or without a Catalog and Cost Planner, and sends a school that already has the builder to `/summer-refresh`. |
 | **2** | Reads the summer site, session pages, rates, lunch and terms pages, and (after asking) the brochure and camp planner PDFs, in Claude in Chrome. Builds on the coming summer if it is posted, else on the newest season the school has published, up to two summers old (user, 2026-12-20). |
 | **3** | Transcribes **every** priced row: sessions with the block per session, rising grades or ages, price, (G)/(B), NEW, audition, multi-week runs; cross-checks each against the live session pages. Lists every camp printed under two spellings and puts each to the user (one name, or keep both and lose the `+N` badge between them). |
 | **4** | Checks the shape: week-long sessions, one price per row, rising grades (TK or JK) **or ages** (half years included; a camp the school lists by grade shows at every age), weekly Before/After care with or without a combined rate (After Care may come in tiers, with the combined rate covering one named tier), lunch under one of four rules (with a full day or two halves, always charged, none sold with free bridge care, or sold only to a camper on campus at noon), one registration fee per family, per camper or unstated that may rise after one date, one camp-day frame; a camp an outside company prices is listed but never added. |
 | **5** | Reports **GO / NO-GO** with counts: GO needs every priced row complete, every session's camp days, the five rates, and no shape gap. |
-| **6–7** | Writes the transcription record to `source-material/summer-programs/<slug>/` and invokes `/plan` with a two-phase brief (catalog + planner refresh, `scheduleBuilder`, Compare cells, NEW flag, generalizing `audit:summerbuilder`, and the Phase 2 translation traps). |
+| **6–7** | Writes the transcription record to `source-material/summer-programs/<slug>/` and invokes `/plan` with a two-phase brief: the builder's fields on every row, `scheduleBuilder`, the add-on ids the builder reads, NEW flag and `audit:summerbuilder`, plus every other summer surface by `/summer-refresh` Step 6's checklist and the Phase 2 lines from its Step 9. |
 
 > **⚠️ Never bend a school to fit.** The engine encodes weekly care, and since plan
 > `buildershape` reads the camper basis (grade or age), the lunch rule and options, and the
