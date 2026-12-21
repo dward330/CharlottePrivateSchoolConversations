@@ -1,5 +1,5 @@
 # Charlotte Latin School — Summer Programs
-> Distilled from 1 source document(s) in `source-material/summer-programs/charlotte-latin/`. Auto-extracted full text, lightly cleaned. Rebuilt 2026-11-20.
+> Distilled from 1 source document(s) in `source-material/summer-programs/charlotte-latin/`. Auto-extracted full text, lightly cleaned. Rebuilt 2026-12-20.
 **Documents:** Camp Catalog
 
 
@@ -9,376 +9,473 @@
 
 *Source file: `Charlotte Latin - Summer Programs - Camp Catalog.md`*
 
-# Charlotte Latin School — Summer Programs Research (2026)
+# Charlotte Latin School — Summer Programs Research (2027)
 
 Provenance header
-- Compiled: August 11, 2026, for the Summer Programs research-area build (two cards:
- The Camp Catalog, The Summer Cost Planner).
-- Method: deep web research against the school's live summer site
- (charlottelatinsummer.com) and its own camp data feed. The public camp browser at
- /browse-camps is JavaScript-rendered and returns "0 camps found" to a plain fetch;
- the underlying data source it calls is the school's own Google Sheet, titled
- "The HOLY GRAIL", embedded with its API key in the page's own JavaScript. That
- sheet is the school's authoritative camp table and is what the official site
- renders. Every camp fact below is transcribed from that official feed.
-- Every figure is copied char-for-char from a Charlotte Latin source. Where the
- school publishes nothing, this file says NOT PUBLISHED rather than estimating.
-- The school brands the program **Latin Camps**.
+- Compiled: December 20, 2026, by Claude Code running `/summer-schedule-builder` for
+ Charlotte Latin, to build the Summer Schedule Builder card on the 2027 season and refresh
+ the whole Summer Programs area (The Camp Catalog, The Summer Cost Planner) to the same season.
+- Method: the school's own **2027 camp catalog**, "Charlotte Latin Camps Catalog 2027",
+ published by Charlotte Latin School on Issuu on December 10, 2026, read page by page in
+ Claude in Chrome. It is checked against the live summer site (charlottelatinsummer.com),
+ read in Chrome the same day. See `## Method`.
+- Every figure is copied char-for-char from a Charlotte Latin source. Where the school
+ publishes nothing, this file says NOT PUBLISHED rather than estimating.
+- The school brands the program **Latin Camps**. The cover reads "June 7 – July 30 2027".
+- This record replaces the 2026 tables, which were a sample of the 2026 feed. They live at
+ commit `58801945` (the last commit to touch this file before this rewrite).
 
 ## Season & Facilities
 
-**Season: 7 weekly sessions across 8 calendar weeks (one week off), June 8 – July 31, 2026.**
+**Season: 7 weekly sessions across 8 calendar weeks (one week off), June 7 – July 30, 2027.**
 
-| Session | Dates |
-| --- | --- |
-| Session 1 | June 8 - June 12 |
-| Session 2 | June 15 - June 19 |
-| Session 3 | June 22 - June 26 |
-| — | No camps are offered June 29 - July 4 |
-| Session 4 | July 6 - July 10 |
-| Session 5 | July 13 - July 17 |
-| Session 6 | July 20 - July 24 |
-| Session 7 | July 27 - July 31 |
+| Session | Dates (catalog and Dates & Details page) | Camp days used by the build |
+| --- | --- | --- |
+| Session 1 | June 7 - June 11 | 2027-06-07, 08, 09, 10, 11 |
+| Session 2 | June 14 - June 18 | 2027-06-14, 15, 16, 17, 18 |
+| Session 3 | June 21 - June 25 | 2027-06-21, 22, 23, 24 (see below) |
+| Session 4 | June 28 - July 2 | 2027-06-28, 29, 30, 07-01, 07-02 |
+| — | "No camps are offered July 5 - July 9" | — |
+| Session 5 | July 12 - July 16 | 2027-07-12, 13, 14, 15, 16 |
+| Session 6 | July 19 - July 23 | 2027-07-19, 20, 21, 22, 23 |
+| Session 7 | July 26 - July 30 | 2027-07-26, 27, 28, 29, 30 |
 
-Published hours:
+Every session starts on a Monday (checked against the 2027 calendar).
+
+**Session 3 is a four-day week, June 21–24 (user decision, 2026-12-20).** The sources disagree.
+The catalog page heading and the live Dates & Details page both print "Session 3: June 21 -
+June 25". The live Camp Victor page prints "Session 3: June 21 - 24" under its theme. The user
+chose the Camp Victor page's dates, so the build has no camp on Friday, June 25. This is listed
+under TO VERIFY.
+
+Published hours (catalog section headings and the live Dates & Details page, "2027 Hours"):
 - Morning (AM): 8:30am - 11:30am
 - Afternoon (PM): 12:30pm - 3:30pm
 - Full-day (FD): 8:30am - 3:30pm
-- Lunch block between half-days: 11:30am - 12:30pm (11:30am-12:05pm lunch;
- 12:05-12:25pm "Midday rally aka halftime!")
-- Two exceptions in the school's own data: Nike Tennis at 8:30am - 3:00pm, and
- Latin Elite Wrestling Team Camp at 9:00am - 2:00pm.
+- Lunch: 11:30am - 12:30pm (catalog lunch box, "Lunch: FLIK Dining 11:30 a.m. – 12:30 p.m.")
+- One exception: Nike Tennis, printed "8:30 a.m. – 3:00 p.m." beside its name.
+- Midday: "Campers who attend both morning and afternoon camps are escorted to lunch by a
+ staffer and supervised during lunch. After lunch, campers will be checked into their
+ afternoon camp by our staff." (Dates & Details)
 
-**Wrap-around care span: earliest drop-off 7:30am, latest pickup 5:30pm** — a maximum
-supervised day of 7:30am to 5:30pm (10 hours) with Super Care. Bus riders' span is
-8:00am - 4:00pm.
+**Care span: earliest drop-off 7:30am, latest pick-up 5:30pm** (Before Care from 7:30am, After
+Care Option B to 5:30pm). The catalog headings read "Additional Care Options for Campers Ages 4–15".
 
-Facilities used:
-- Beck Activities Center / Student Activities Center (SAC) — Hawk carline pick-up;
- lost and found held in the SAC lobby.
-- The NEST building — Pre-K campers.
-- "HUB" South Campus Sports Complex — "Tennis, baseball, flag football, lacrosse,
- golf, field hockey, and outdoor soccer will use the 'HUB' South Campus Sports
- Complex." Morning south-campus full-day campers are shuttled up in a CLS bus to
- the dining hall.
-- Dining hall — FLIK-catered lunch service.
-- Campus address: 9502 Providence Road, Charlotte, NC 28277.
+Camp Victor (catalog and live page https://www.charlottelatinsummer.com/new-page-2):
+"Charlotte Latin's Flagship Full-Day Camp", 8:30 a.m. – 3:30 p.m., "Includes: Lunch, cabin group
+rotations, water day, special events, rallies, crafts, sports, archery, and weekly themes."
+"NEW EXPANDED AGE RANGE! THIS YEAR AGES 4–11." The live page adds the new Feathered Friends
+cabin group for 4-year-olds, beginning in 2027. The catalog lists it as its own row each session,
+"Camp Victor Feathered Friends: <theme>", 4–5y, $525.00.
 
-Three carlines: HAWK (main entrance, Fox Drive past three speed bumps, turn left),
-RAINTREE (back entrance via Raintree Lane — used for Camp Victor late drop-off/early
-pickup), HUB (main entrance, left on Hawks View Drive). Carline assignment is
-per-camp and communicated in a weekly newsletter.
+Facilities (catalog page 16 map, unchanged from 2026): Beck Student Activities Center (at the Hawk
+statue), the Levine Campus Hub, the Camp Victor / Pre-K camps drop-off, and The Nest (Pre-K camps).
+Campus address: 9502 Providence Road, Charlotte, NC 28277.
 
-Season-end marker: "All lost and found items will be donated at the duration of camp
-on August 1, 2026."
-
-Contact: (704) 846-7277 · summercamps@charlottelatin.org
+Contact: 704-846-7277 · summercamps@charlottelatin.org
 
 ## Camp Catalog
 
-**232 camp offerings across the 7 sessions; 169 unique camp titles.** Per-session
-counts: Sn 1 = 32, Sn 2 = 37, Sn 3 = 38, Sn 4 = 35, Sn 5 = 36, Sn 6 = 34, Sn 7 = 20.
+**240 printed rows across the 7 sessions: 117 Morning, 87 Afternoon, 36 Full Day. 164 distinct
+camp names.** Counted by script over the table below. Per session: S1 34, S2 37, S3 41, S4 34,
+S5 38, S6 33, S7 23.
 
-Two structural notes on the school's own data:
-- **Grades are NOT PUBLISHED.** Latin Camps indexes everything by AGE, not grade.
- The only grade references anywhere are inside prose descriptions (e.g. Latin Elite
- Wrestling: "rising 7th through 12th graders"). Grade equivalents are NOT PUBLISHED.
-- **Days of week are not stated per camp.** All camps are weekly Mon–Fri by session
- structure (registration closes "the Wednesday at 12:00pm prior"; the lunch option
- "includes lunch for five (5) days"). Per-camp day listings are NOT PUBLISHED; the
- Mon–Fri reading is inferred from the session date ranges — TO VERIFY.
-- The school does not publish a category label per camp. The category column below
- is derived from the sheet's own `Facilitator Type` column (Camp Victor / Coach /
- Instructor / Vendor) combined with subject matter — TO VERIFY as a school-published
- taxonomy.
+- **235 rows carry a price.** The other five are the four Nike Tennis rows ("See Website") and
+ *Legally Blonde Jr.* Week 2 of 2 ("---"). That row is the second week of one two-week
+ production priced once at $900.00 on its Week 1 row. **So the bookable camp offerings
+ number 239, of which 235 are priced.**
+- **Ages, not grades.** Every row gives an age range. 12 rows use half years ("3.5–4.5y"),
+ the Pre-K camps. The FAQ age policy is quoted under Registration.
+- **No categories are published.** The catalog lists camps by session and block only. The app's
+ category tags are assigned by subject, as they were in 2026, and are not a school taxonomy.
+- **Days:** every camp runs the session's camp days (Mon–Fri, Session 3 Mon–Thu). Per-camp days
+ are not published.
+- **Price points:** $265.00 (20 rows), $285.00 (119), $290.00 (16), $295.00 (9), $340.00 (40),
+ $495.00 (1), $525.00 (21), $550.00 (7), $555.00 (1), $900.00 (1, two-week run).
+- **One brochure row is one row.** The same camp in another block or session is another row:
+ Crazy Chemistry runs morning (5–7y) and afternoon (7–11y) in Sessions 1 and 5, and Welcome to
+ Hogwarts runs both blocks in Session 4.
+- **The same camp at different prices or ages in different sessions is printed that way** and
+ kept as printed (user decision, 2026-12-20, for the three price cases; see TO VERIFY).
+- Names are copied from the catalog. Curly apostrophes are written straight here. "More…" keeps
+ the catalog's ellipsis.
 
-Prices below are the school's **Regular Price**. Early Bird prices are in the rates
-section. A representative sample across every category and session follows; the full
-232-row feed is at the Holy Grail URL in Sources.
-
-| Camp | Category | Ages | Weekly price | Hours | Session |
-| --- | --- | --- | --- | --- | --- |
-| Camp Victor: S'mores & Lores | Traditional full-day day camp | 5 - 10y | $495.00 | 8:30am - 3:30pm | Sn 1 |
-| Camp Victor: Pixar's Playground of Possibilities | Traditional full-day day camp | 5 - 10y | $495.00 | 8:30am - 3:30pm | Sn 2 |
-| Camp Victor: Fan Fest Block Party & The Crown Town Carnival | Traditional full-day day camp | 5 - 10y | $495.00 | 8:30am - 3:30pm | Sn 3 |
-| Camp Victor: The Legends of OBX (Outer Banks, NC) | Traditional full-day day camp | 5 - 10y | $495.00 | 8:30am - 3:30pm | Sn 4 |
-| Camp Victor: Color Quest | Traditional full-day day camp | 5 - 10y | $495.00 | 8:30am - 3:30pm | Sn 5 |
-| Camp Victor: Monster Mashup | Traditional full-day day camp | 5 - 10y | $495.00 | 8:30am - 3:30pm | Sn 6 |
-| Camp Victor: Happy Camper | Traditional full-day day camp | 5 - 10y | $495.00 | 8:30am - 3:30pm | Sn 7 |
-| Berger/Fullwood Basketball Skills Academy | Half-day sports (Coach) | 7 - 14y | $245.00 | 8:30am - 11:30am | Sn 1, Sn 4 |
-| Boys' Lacrosse | Half-day sports (Coach) | 7 - 14y | $245.00 | 8:30am - 11:30am | Sn 1 |
-| Girls' Lacrosse | Half-day sports (Coach) | 7 - 14y | $245.00 | 8:30am - 11:30am | Sn 1 |
-| Volleyball | Half-day sports (Coach) | 9 - 14y | $245.00 | 12:30pm - 3:30pm | Sn 1 |
-| Co-ed Flag Football | Half-day sports (Coach) | 7 - 14y | $245.00 | 8:30am - 11:30am | Sn 2 |
-| Latin Wrestling | Half-day sports (Coach) | 7 - 14y | $245.00 | 8:30am - 11:30am | Sn 2 |
-| Indoor Soccer Skills & Scrimmage | Half-day sports (Coach) | 5 - 9y | $245.00 | 8:30am - 11:30am | Sn 2, Sn 5 |
-| Baseball Summer Youth Camp | Half-day sports (Coach) | 7 - 14y | $245.00 | 8:30am - 11:30am | Sn 3 |
-| Coach Mack's Girls' Basketball Camp | Half-day sports (Coach) | 7 - 14y | $245.00 | 8:30am - 11:30am | Sn 3 |
-| Little Hawks Tennis | Half-day sports (Vendor) | 4 - 7y | $245.00 | 8:30am - 11:30am | Sn 3, Sn 4, Sn 7 |
-| Tee It Up Golf | Half-day sports (Vendor) | 6 - 14y | $245.00 | 8:30am - 11:30am | Sn 4, Sn 5, Sn 7 |
-| MATI Karate | Half-day sports (Vendor) | 6 - 13y | $245.00 | 8:30am - 11:30am | Sn 4 |
-| Field Hockey with the Hawks | Half-day sports (Coach) | 7 - 14y | $245.00 | 8:30am - 11:30am | Sn 5 |
-| Ultimate Frisbee | Half-day sports (Vendor) | 9 - 14y | $245.00 | 8:30am - 11:30am | Sn 5 |
-| Hawks Running Camp With Coach Weiss | Half-day sports (Coach) | 10 - 15y | $245.00 | 8:30am - 11:30am | Sn 4 |
-| Fit180 Athletics: XC Running & Conditioning | Half-day sports (Vendor) | 9 - 15y | $245.00 | 8:30am - 11:30am | Sn 6 |
-| Outdoor Soccer Skills & Scrimmage | Half-day sports (Coach) | 8 - 15y | $245.00 | 8:30am - 11:30am | Sn 6 |
-| Crazy Chemistry | Half-day STEM (Vendor) | 5 - 7y | $255.00 | 8:30am - 11:30am | Sn 1, Sn 5 |
-| Rockin' Robotics | Half-day STEM (Vendor) | 8 - 11y | $255.00 | 8:30am - 11:30am | Sn 1 |
-| Ocean Adventures | Half-day STEM (Vendor) | 5 - 7y | $255.00 | 8:30am - 11:30am | Sn 2 |
-| Junior Master Chess Camp | Half-day academic (Vendor) | 5 - 10y | $255.00 | 12:30pm - 3:30pm | Sn 2, Sn 4, Sn 5, Sn 7 |
-| Galactic Explorers | Half-day STEM (Vendor) | 5 - 7y | $255.00 | 8:30am - 11:30am | Sn 3 |
-| Science Goes Pop | Half-day STEM (Vendor) | 6 - 10y | $255.00 | 8:30am - 11:30am | Sn 3 |
-| Discover Engineering | Half-day STEM (Vendor) | 8 - 12y | $255.00 | 12:30pm - 3:30pm | Sn 3, Sn 7 |
-| Wilderness Wisdom | Half-day outdoor (Vendor) | 6 - 8y | $255.00 | 12:30pm - 3:30pm | Sn 5 |
-| Secret World of a Spy | Half-day STEM (Vendor) | 8 - 12y | $255.00 | 8:30am - 11:30am | Sn 6 |
-| Artful Science | Half-day STEM/arts (Vendor) | 5 - 7y | $255.00 | 12:30pm - 3:30pm | Sn 6 |
-| Mini Masterpieces | Half-day arts (Instructor) | 4 - 5y | $265.00 | 8:30am - 11:30am | Sn 1 |
-| Paws-itively Perfect Pets | Half-day arts/themed (Instructor) | 3.5 - 4.5y | $265.00 | 8:30am - 11:30am | Sn 1 |
-| Brick Builders: Constructing a City | Half-day STEM (Instructor) | 5 - 7y | $265.00 | 8:30am - 11:30am | Sn 1, Sn 3 |
-| Build-A-Buddy Workshop | Half-day arts (Instructor) | 5 - 7y | $265.00 | 8:30am - 11:30am | Sn 1, Sn 4 |
-| Pamper Me Pretty: Summer at the Spa | Half-day themed (Instructor) | 6 - 8y | $265.00 | 8:30am - 11:30am | Sn 1, Sn 2 |
-| American Girl Doll | Half-day themed (Instructor) | 5 - 7y | $265.00 | 12:30pm - 3:30pm | Sn 1, Sn 3, Sn 6 |
-| Books Alive | Half-day academic (Instructor) | 6 - 8y | $265.00 | 12:30pm - 3:30pm | Sn 1 |
-| Pioneer Cooking | Half-day culinary (Instructor) | 6 - 8y | $265.00 | 12:30pm - 3:30pm | Sn 1 |
-| Digital Photo, Painting & Art with AI | Half-day arts/tech (Vendor) | 9 - 12y | $265.00 | 8:30am - 11:30am | Sn 1 |
-| Digital Cartoons: Digital Illustration & Animation | Half-day arts/tech (Vendor) | 9 - 12y | $265.00 | 12:30pm - 3:30pm | Sn 1, Sn 5 |
-| Creative Coding | Half-day STEM (Vendor) | 6 - 8y | $265.00 | 8:30am - 11:30am | Sn 2, Sn 3, Sn 4, Sn 5, Sn 6 |
-| Vet Academy | Half-day STEM (Instructor) | 6 - 8y | $265.00 | 8:30am - 11:30am | Sn 2, Sn 6 |
-| Road to Success: Young Summer Entrepreneurs | Half-day academic (Instructor) | 6 - 9y | $265.00 | 8:30am - 11:30am | Sn 2 |
-| V.I.B.E. Dance Remix | Half-day dance (Vendor) | 7 - 10y | $265.00 | 8:30am - 11:30am | Sn 2, Sn 4 |
-| Open Art Studio | Half-day arts (Vendor) | 9 - 12y | $265.00 | 8:30am - 11:30am | Sn 2 |
-| Hip Hop Dance | Half-day dance (Vendor) | 7 - 14y | $265.00 | 12:30pm - 3:30pm | Sn 2, Sn 4 |
-| Code It | Half-day STEM (Vendor) | 8 - 10y | $265.00 | 12:30pm - 3:30pm | Sn 2, Sn 4, Sn 6 |
-| Dinosaur Discovery | Half-day STEM (Instructor) | 6 - 8y | $265.00 | 12:30pm - 3:30pm | Sn 2, Sn 4 |
-| Delicious Desserts | Half-day culinary (Instructor) | 6 - 8y | $265.00 | 12:30pm - 3:30pm | Sn 2 |
-| Digital Drawing & Painting with Procreate | Half-day arts/tech (Vendor) | 9 - 12y | $265.00 | 12:30pm - 3:30pm | Sn 2, Sn 6 |
-| Kinder-Garden: Fine Motor Fun | Half-day themed (Instructor) | 4 - 6y | $265.00 | 12:30pm - 3:30pm | Sn 2, Sn 4 |
-| Camp Champs: Gross Motor Games | Half-day sports (Instructor) | 5 - 7y | $265.00 | 8:30am - 11:30am | Sn 3 |
-| Little Dirt Don't Hurt | Half-day outdoor (Instructor) | 6 - 8y | $265.00 | 8:30am - 11:30am | Sn 3 |
-| Acrobatics Dance Camp | Half-day dance (Vendor) | 6 - 13y | $265.00 | 8:30am - 11:30am | Sn 3, Sn 5 |
-| Metal Flowers and Mobiles | Half-day arts (Instructor) | 7 - 10y | $265.00 | 8:30am - 11:30am | Sn 3 |
-| Game On | Half-day STEM (Vendor) | 8 - 10y | $265.00 | 8:30am - 11:30am | Sn 3, Sn 5 |
-| Expressive Photography, Lighting & Editing | Half-day arts (Vendor) | 9 - 12y | $265.00 | 8:30am - 11:30am | Sn 3 |
-| Math Mashup | Half-day academic (Instructor) | 5 - 7y | $265.00 | 12:30pm - 3:30pm | Sn 3 |
-| Wicked Villains: Descendants Dance | Half-day dance (Vendor) | 6 - 9y | $265.00 | 12:30pm - 3:30pm | Sn 3, Sn 5 |
-| Jeep Safari: Educational Art Around the World | Half-day arts (Instructor) | 7 - 9y | $265.00 | 12:30pm - 3:30pm | Sn 3 |
-| Pixel Art & Animation | Half-day arts/tech (Vendor) | 9 - 12y | $265.00 | 12:30pm - 3:30pm | Sn 3 |
-| Canvas Creations | Half-day arts (Instructor) | 7 - 10y | $265.00 | 8:30am - 11:30am | Sn 4 |
-| Rainbow Slip 'n' Slime | Half-day STEM (Instructor) | 6 - 9y | $265.00 | 8:30am - 11:30am | Sn 4, Sn 5 |
-| Animals All Around Us and the Traveling Zoo | Half-day STEM (Instructor) | 6 - 8y | $265.00 | 8:30am - 11:30am | Sn 4 |
-| Digital Photography & Editing | Half-day arts/tech (Vendor) | 9 - 12y | $265.00 | 8:30am - 11:30am | Sn 4 |
-| Bead Boutique | Half-day arts (Instructor) | 6 - 8y | $265.00 | 12:30pm - 3:30pm | Sn 4 |
-| Clay Animation & Sculpture | Half-day arts (Vendor) | 9 - 12y | $265.00 | 12:30pm - 3:30pm | Sn 4, Sn 7 |
-| Baking With Books | Half-day culinary (Instructor) | 5 - 7y | $265.00 | 12:30pm - 3:30pm | Sn 5 |
-| Battlebots | Half-day STEM (Instructor) | 9 - 12y | $265.00 | 8:30am - 11:30am | Sn 5 |
-| Unicorns, Narwhals & Dragons — Oh My! | Half-day themed (Instructor) | 7 - 9y | $265.00 | 8:30am - 11:30am | Sn 5 |
-| Stop Motion Animation & Music Videos | Half-day arts/tech (Vendor) | 9 - 12y | $265.00 | 12:30pm - 3:30pm | Sn 5 |
-| Pedal Bikes & Derby Cars: Design, Race & Ride | Half-day STEM (Instructor) | 9 - 12y | $265.00 | 12:30pm - 3:30pm | Sn 5 |
-| Barbie's Birthday Party Extravaganza | Half-day themed (Instructor) | 5 - 7y | $265.00 | 8:30am - 11:30am | Sn 6 |
-| Camp Quidditch: Design & Play Muggle Style | Half-day themed (Instructor) | 9 - 12y | $265.00 | 8:30am - 11:30am | Sn 6 |
-| Twirls & Tiaras: Storybook Steps | Half-day dance (Vendor) | 4 - 7y | $265.00 | 8:30am - 11:30am | Sn 6 |
-| Advanced Animation & Digital Illustration | Half-day arts/tech (Vendor) | 12 - 15y | $265.00 | 8:30am - 11:30am | Sn 6 |
-| Popstar Music Video | Half-day music (Vendor) | 6 - 13y | $265.00 | 12:30pm - 3:30pm | Sn 6, Sn 7 |
-| Battle of the Forces: Star Wars Engineering | Half-day STEM (Instructor) | 9 - 12y | $265.00 | 12:30pm - 3:30pm | Sn 6 |
-| Musical Theater Character Choreography | Half-day theatre (Vendor) | 6 - 13y | $265.00 | 8:30am - 11:30am | Sn 7 |
-| Squishy, Slimy & Adorable Art | Half-day arts (Vendor) | 9 - 12y | $265.00 | 8:30am - 11:30am | Sn 7 |
-| Shark Tank Strategies: Board Game Edition | Half-day academic (Instructor) | 9 - 12y | $265.00 | 8:30am - 11:30am | Sn 7 |
-| Word Nerds | Half-day academic (Instructor) | 9 - 12y | $265.00 | 12:30pm - 3:30pm | Sn 7 |
-| Dump Trucks, Moving Dirt & More... | Half-day STEM (Vendor) | 4 - 5y | $270.00 | 8:30am - 11:30am | Sn 1, Sn 4 |
-| Barbie's Adventure Camp | Half-day themed (Vendor) | 5 - 7y | $270.00 | 8:30am - 11:30am | Sn 1, Sn 4 |
-| LEGO Brick by Brick Bonanza: Crafting & Constructing Challenges | Half-day STEM (Vendor) | 5 - 7y | $270.00 | 12:30pm - 3:30pm | Sn 1, Sn 4 |
-| Little Makers: Let's Design Wheels and Wings | Half-day STEM (Vendor) | 4 - 5y | $270.00 | 8:30am - 11:30am | Sn 2, Sn 6 |
-| Science Behind Sonic the Hedgehog | Half-day STEM (Vendor) | 4 - 5y | $270.00 | 8:30am - 11:30am | Sn 2, Sn 7 |
-| Transformers Camp: Bumblebee's Boot Camp: Autobots, Roll Out | Half-day themed (Vendor) | 5 - 7y | $270.00 | 12:30pm - 3:30pm | Sn 2, Sn 5 |
-| Little Makers: Junior Builders & Designers | Half-day STEM (Vendor) | 4 - 5y | $270.00 | 8:30am - 11:30am | Sn 3, Sn 5 |
-| Pet Habitats and Creature Comforts | Half-day STEM (Vendor) | 4 - 5y | $270.00 | 8:30am - 11:30am | Sn 3 |
-| Adventures in LEGO Land | Half-day STEM (Vendor) | 6 - 8y | $270.00 | 8:30am - 11:30am | Sn 3, Sn 7 |
-| Welcome to Hogwarts | Half-day themed (Vendor) | 7 - 11y | $270.00 | 8:30am - 11:30am | Sn 4 |
-| Clay Camp: Ceramics, Pottery & Glaze | Half-day arts (Vendor) | 7 - 12y | $275.00 | 8:30am - 11:30am | Sn 1, Sn 2, Sn 4, Sn 5, Sn 7 |
-| Clay Camp: Mold, Paint & Create | Half-day arts (Vendor) | 7 - 12y | $275.00 | 8:30am - 11:30am | Sn 3, Sn 6 |
-| Clay Camp: Next Level Ceramics, Pottery & Glaze | Half-day arts (Vendor) | 11 - 14y | $275.00 | 12:30pm - 3:30pm | Sn 3 |
-| Artists Gallery: Clay, Watercolor & Drawing | Half-day arts (Vendor) | 7 - 12y | $275.00 | 12:30pm - 3:30pm | Sn 6 |
-| Becoming a Pirate: Building Ships, Rafts, & Finding Treasures | Half-day STEM premium (Vendor) | 6 - 8y | $320.00 | 8:30am - 11:30am | Sn 1 |
-| Very Young Makers: Everything Robotics | Half-day STEM premium (Vendor) | 6 - 8y | $320.00 | 8:30am - 11:30am | Sn 1, Sn 4 |
-| Tiny Racers STEAM Camp: Adventures with Matchbox and Hot Wheels | Half-day STEM premium (Vendor) | 6 - 8y | $320.00 | 12:30pm - 3:30pm | Sn 1, Sn 7 |
-| Let's Modify Our Nerf Blasters | Half-day STEM premium (Vendor) | 9 - 12y | $320.00 | 12:30pm - 3:30pm | Sn 1, Sn 4 |
-| Young Makers Woodshop | Half-day STEM premium (Vendor) | 9 - 12y | $320.00 | 12:30pm - 3:30pm | Sn 1, Sn 4 |
-| RaceTech Dynamics: Racing Sim & RC Cars | Half-day STEM premium (Vendor) | 12 - 15y | $320.00 | 12:30pm - 3:30pm | Sn 1, Sn 4 |
-| Our Adventures at Lake Latin: Digging Up the Secrets of Nature | Half-day STEM premium (Vendor) | 6 - 8y | $320.00 | 8:30am - 11:30am | Sn 2, Sn 5 |
-| Young Secret Agents: Criminal Science Investigation | Half-day STEM premium (Vendor) | 9 - 12y | $320.00 | 8:30am - 11:30am | Sn 2 |
-| Build the Future in a 21st Century FabLab | Half-day STEM premium (Vendor) | 12 - 15y | $320.00 | 8:30am - 11:30am | Sn 2 |
-| Jawsome Journeys: Exploring the World of Sharks | Half-day STEM premium (Vendor) | 6 - 8y | $320.00 | 12:30pm - 3:30pm | Sn 2, Sn 5 |
-| 3D Printer Camps: Let's Learn How to Print Almost Anything | Half-day STEM premium (Vendor) | 9 - 12y | $320.00 | 12:30pm - 3:30pm | Sn 2, Sn 5 |
-| Mario's Racing Academy: Build, Drive, and Win! | Half-day STEM premium (Vendor) | 9 - 12y | $320.00 | 12:30pm - 3:30pm | Sn 2 |
-| Land, Sea & Air: The Ultimate Remote-Controlled Vehicle Challenge | Half-day STEM premium (Vendor) | 11 - 15y | $320.00 | 12:30pm - 3:30pm | Sn 2, Sn 5 |
-| Space Camp | Half-day STEM premium (Vendor) | 6 - 8y | $320.00 | 12:30pm - 3:30pm | Sn 3, Sn 6 |
-| Swiftie Summer: The Eras of Engineering Tour | Half-day STEM premium (Vendor) | 8 - 10y | $320.00 | 12:30pm - 3:30pm | Sn 3, Sn 6 |
-| LEGO Sumo Bots: Robotic Wrestling | Half-day STEM premium (Vendor) | 9 - 12y | $320.00 | 8:30am - 11:30am | Sn 3, Sn 6 |
-| Woodworking Workshop: Making Your Own Furniture | Half-day STEM premium (Vendor) | 9 - 12y | $320.00 | 8:30am - 11:30am | Sn 3 |
-| Battle Royale: Nerf Blasters, Laser Tag, Water Balloons & More | Half-day active premium (Vendor) | 9 - 12y | $320.00 | 12:30pm - 3:30pm | Sn 3, Sn 6 |
-| The Ultimate Fan Shop: FabLab Sports Edition | Half-day STEM premium (Vendor) | 9 - 12y | $320.00 | 12:30pm - 3:30pm | Sn 3 |
-| Aim High: RC Airplanes and Quadcopters | Half-day STEM premium (Vendor) | 12 - 15y | $320.00 | 12:30pm - 3:30pm | Sn 3 |
-| Ice Cream Science and Creative Concoctions | Half-day STEM premium (Vendor) | 9 - 12y | $320.00 | 12:30pm - 3:30pm | Sn 5 |
-| Return of the Dinosaurs: Engineering a Giant | Half-day STEM premium (Vendor) | 6 - 8y | $320.00 | 8:30am - 11:30am | Sn 6 |
-| Heavy Metal Robotics | Half-day STEM premium (Vendor) | 12 - 15y | $320.00 | 8:30am - 11:30am | Sn 6 |
-| Underwater Robots | Half-day STEM premium (Vendor) | 12 - 15y | $320.00 | 12:30pm - 3:30pm | Sn 6 |
-| Astro Launch Junior Rocketeers | Half-day STEM premium (Vendor) | 9 - 12y | $320.00 | 12:30pm - 3:30pm | Sn 7 |
-| Medieval Engineering: Defending Your Castle | Half-day STEM premium (Vendor) | 9 - 12y | $320.00 | 12:30pm - 3:30pm | Sn 7 |
-| TechSpark: Summer Soldering Adventures | Half-day STEM premium (Vendor) | 10 - 12y | $320.00 | 8:30am - 11:30am | Sn 7 |
-| Latin Elite Wrestling Team Camp | Elite sports (Coach) | 12 - 18y | $350.00 | 9:00am - 2:00pm | Sn 3 |
-| Science of Happiness | Full-day wellness (Atomz Lab) | 11 - 14y | $450.00 | 8:30am - 3:30pm | Sn 2 |
-| Camp Keepy Uppy: Bluey's Playful Adventure | Full-day themed (Instructor) | 4 - 5y | $495.00 | 8:30am - 3:30pm | Sn 1, Sn 5 |
-| Whale of a Time: Crafting Aquatic Creatures | Full-day arts (Instructor) | 4 - 5y | $495.00 | 8:30am - 3:30pm | Sn 2 |
-| Seussical Jr. Musical Theatre | Full-day theatre (IDA) | 8 - 15y | $495.00 | 8:30am - 3:30pm | Sn 2 |
-| Orienting A Bear Hunt Adventure | Full-day outdoor (Instructor) | 4 - 5y | $495.00 | 8:30am - 3:30pm | Sn 3 |
-| Wiggle Worms: The Dancing Garden | Full-day dance (Instructor) | 4 - 5y | $495.00 | 8:30am - 3:30pm | Sn 4 |
-| Neverland Adventures | Full-day themed (Instructor) | 4 - 5y | $495.00 | 8:30am - 3:30pm | Sn 6 |
-| Monogram, Vinyl & Cricut Designs | Full-day arts premium (Instructor) | 7 - 10y | $515.00 | 8:30am - 3:30pm | Sn 2 |
-| Roblox Learning to Code | Full-day STEM premium (YEOT) | 9 - 12y | $525.00 | 8:30am - 3:30pm | Sn 1, Sn 4 |
-| Minecraft Programming | Full-day STEM premium (YEOT) | 9 - 12y | $525.00 | 8:30am - 3:30pm | Sn 2, Sn 5 |
-| Minecraft Engineering & Redstone Camp — Programming Extravaganza | Full-day STEM premium (YEOT) | 9 - 12y | $525.00 | 8:30am - 3:30pm | Sn 3, Sn 6 |
-| Dollhouse Designs | Full-day arts premium (Instructor) | 7 - 9y | $525.00 | 8:30am - 3:30pm | Sn 6 |
-| Mean Girls Jr. (two-week production, Weeks 1 & 2) | Full-day theatre, 2-week (IDA) | 11 - 15y | $850.00 | 8:30am - 3:30pm | Sn 5 + Sn 6 |
-| Nike Tennis | Full-day sports (external Vendor) | 7 - 18y | See Website | 8:30am - 3:00pm | Sn 1, Sn 2, Sn 5, Sn 6 |
+| # | Session | Block | Hours | Camp | Ages | Price | Notes |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 1 | 1 | Morning | 8:30am - 11:30am | Paws-itively Perfect Pets | 3.5–4.5y | $285.00 | |
+| 2 | 1 | Morning | 8:30am - 11:30am | Dump Trucks, Moving Dirt & More… | 4–5y | $290.00 | |
+| 3 | 1 | Morning | 8:30am - 11:30am | Pixies and Pirates | 4–6y | $285.00 | |
+| 4 | 1 | Morning | 8:30am - 11:30am | Little Hawks Tennis | 4–7y | $285.00 | |
+| 5 | 1 | Morning | 8:30am - 11:30am | Baking with Books | 5–7y | $285.00 | |
+| 6 | 1 | Morning | 8:30am - 11:30am | Barbie's Adventure Camp | 5–7y | $290.00 | |
+| 7 | 1 | Morning | 8:30am - 11:30am | Crazy Chemistry | 5–7y | $285.00 | |
+| 8 | 1 | Morning | 8:30am - 11:30am | LEGO Memory Makers | 5–7y | $285.00 | |
+| 9 | 1 | Morning | 8:30am - 11:30am | Once Upon a Science | 5–8y | $285.00 | |
+| 10 | 1 | Morning | 8:30am - 11:30am | Everything Robotics | 6–8y | $340.00 | |
+| 11 | 1 | Morning | 8:30am - 11:30am | Girls' Lacrosse | 6–12y | $265.00 | |
+| 12 | 1 | Morning | 8:30am - 11:30am | Baseball Summer Youth Camp | 6–13y | $265.00 | |
+| 13 | 1 | Morning | 8:30am - 11:30am | Clay Camp: Ceramics, Pottery & Glaze | 7–12y | $285.00 | |
+| 14 | 1 | Morning | 8:30am - 11:30am | Berger/Fullwood Basketball Skills Academy | 7–14y | $295.00 | |
+| 15 | 1 | Morning | 8:30am - 11:30am | Boys' Lacrosse | 7–14y | $265.00 | |
+| 16 | 1 | Morning | 8:30am - 11:30am | Medieval Engineering: Defending Your Castle | 9–12y | $265.00 | |
+| 17 | 1 | Morning | 8:30am - 11:30am | Digital Photography & Art | 9–13y | $340.00 | |
+| 18 | 1 | Morning | 8:30am - 11:30am | Inspired Young Authors | 11–14y | $285.00 | |
+| 19 | 1 | Afternoon | 12:30pm - 3:30pm | Kinder-Garden: Fine Motor Fun | 4–6y | $285.00 | |
+| 20 | 1 | Afternoon | 12:30pm - 3:30pm | Barbie's Birthday Party Extravaganza | 5–7y | $285.00 | |
+| 21 | 1 | Afternoon | 12:30pm - 3:30pm | Math Mashup | 5–7y | $285.00 | |
+| 22 | 1 | Afternoon | 12:30pm - 3:30pm | LEGO Brick-by-Brick Bonanza: Crafting & Constructing Challenges | 5–7y | $290.00 | |
+| 23 | 1 | Afternoon | 12:30pm - 3:30pm | Tiny Racers STEAM Camp: Adventures with Matchbox & Hot Wheels | 6–8y | $340.00 | |
+| 24 | 1 | Afternoon | 12:30pm - 3:30pm | Tee It Up Golf | 6–12y | $285.00 | |
+| 25 | 1 | Afternoon | 12:30pm - 3:30pm | Loop-de-Loop Crafts | 7–10y | $285.00 | |
+| 26 | 1 | Afternoon | 12:30pm - 3:30pm | Crazy Chemistry | 7–11y | $285.00 | |
+| 27 | 1 | Afternoon | 12:30pm - 3:30pm | Star Wars LEGO Camp | 8–10y | $285.00 | |
+| 28 | 1 | Afternoon | 12:30pm - 3:30pm | Let's Modify Our Nerf Blasters | 9–12y | $340.00 | |
+| 29 | 1 | Afternoon | 12:30pm - 3:30pm | Sketch, Paint & Animate | 9–13y | $285.00 | |
+| 30 | 1 | Afternoon | 12:30pm - 3:30pm | Volleyball | 9–14y | $265.00 | |
+| 31 | 1 | Full Day | 8:30am - 3:30pm | Camp Victor Feathered Friends: Surfs & Sails | 4–5y | $525.00 | Camp Victor; price includes lunch |
+| 32 | 1 | Full Day | 8:30am - 3:30pm | Camp Victor: Surfs & Sails | 5–11y | $525.00 | Camp Victor; price includes lunch |
+| 33 | 1 | Full Day | 8:30am - 3:30pm | Whale of a Time: Crafting Aquatic Creatures | 4–5y | $525.00 | |
+| 34 | 1 | Full Day | 8:30am - 3:30pm | Roblox: Learning to Code | 9–12y | $550.00 | |
+| 35 | 2 | Morning | 8:30am - 11:30am | Magic Kingdom | 3.5–4.5y | $285.00 | |
+| 36 | 2 | Morning | 8:30am - 11:30am | Wags & Wiggles | 3.5–4.5y | $285.00 | |
+| 37 | 2 | Morning | 8:30am - 11:30am | Little Makers: Let's Design Wheels and Wings | 4–5y | $290.00 | |
+| 38 | 2 | Morning | 8:30am - 11:30am | Vet Academy | 5–7y | $285.00 | |
+| 39 | 2 | Morning | 8:30am - 11:30am | Coding Adventures | 6–8y | $285.00 | |
+| 40 | 2 | Morning | 8:30am - 11:30am | Our Adventures at Lake Latin: Digging Up the Secrets of Nature | 6–8y | $340.00 | |
+| 41 | 2 | Morning | 8:30am - 11:30am | Pastries & Pages | 6–8y | $285.00 | |
+| 42 | 2 | Morning | 8:30am - 11:30am | Clay Camp: Ceramics, Pottery & Glaze | 7–12y | $295.00 | |
+| 43 | 2 | Morning | 8:30am - 11:30am | Coed Flag Football | 7–14y | $265.00 | |
+| 44 | 2 | Morning | 8:30am - 11:30am | Field Hockey with the Hawks | 7–14y | $265.00 | |
+| 45 | 2 | Morning | 8:30am - 11:30am | TikTok Summer Jam | 7–14y | $285.00 | |
+| 46 | 2 | Morning | 8:30am - 11:30am | Rockin' Robotics | 8–11y | $285.00 | |
+| 47 | 2 | Morning | 8:30am - 11:30am | Painting with Pixels | 9–13y | $285.00 | |
+| 48 | 2 | Morning | 8:30am - 11:30am | Young Secret Agents: Crime Scene Investigation | 9–12y | $340.00 | |
+| 49 | 2 | Morning | 8:30am - 11:30am | TechSpark: Summer Soldering Adventures | 10–13y | $340.00 | |
+| 50 | 2 | Afternoon | 12:30pm - 3:30pm | American Girl Doll | 5–7y | $285.00 | |
+| 51 | 2 | Afternoon | 12:30pm - 3:30pm | Commotion in the Ocean Theater Camp | 5–7y | $285.00 | |
+| 52 | 2 | Afternoon | 12:30pm - 3:30pm | Pamper Me Pretty: Summer at the Spa | 5–7y | $285.00 | |
+| 53 | 2 | Afternoon | 12:30pm - 3:30pm | Transformers Camp: Bumblebee's Boot Camp: Autobots, Roll Out | 5–7y | $290.00 | |
+| 54 | 2 | Afternoon | 12:30pm - 3:30pm | Indoor Soccer Skills & Scrimmage | 5–9y | $265.00 | |
+| 55 | 2 | Afternoon | 12:30pm - 3:30pm | Junior Master Chess Camp | 5–10y | $285.00 | |
+| 56 | 2 | Afternoon | 12:30pm - 3:30pm | Enchanted Forest: Fairies & Gnomes | 6–8y | $285.00 | |
+| 57 | 2 | Afternoon | 12:30pm - 3:30pm | Space Camp | 6–8y | $340.00 | |
+| 58 | 2 | Afternoon | 12:30pm - 3:30pm | Wicked Villains: Descendants Dance | 6–9y | $285.00 | |
+| 59 | 2 | Afternoon | 12:30pm - 3:30pm | Science Goes Pop | 6–10y | $285.00 | |
+| 60 | 2 | Afternoon | 12:30pm - 3:30pm | Code It | 8–10y | $285.00 | |
+| 61 | 2 | Afternoon | 12:30pm - 3:30pm | Mario's Racing Academy: Build, Drive, and Win! | 8–10y | $340.00 | |
+| 62 | 2 | Afternoon | 12:30pm - 3:30pm | The Maker Chic: Engineering Wearable Art & Accessories | 9–12y | $340.00 | |
+| 63 | 2 | Afternoon | 12:30pm - 3:30pm | 3D Printer Camp: Let's Learn How to Print Almost Anything | 9–12y | $340.00 | |
+| 64 | 2 | Afternoon | 12:30pm - 3:30pm | Squishy, Slimy & Adorable Art | 9–13y | $285.00 | |
+| 65 | 2 | Full Day | 8:30am - 3:30pm | Camp Victor Feathered Friends: Neon Nebula | 4–5y | $525.00 | Camp Victor; price includes lunch |
+| 66 | 2 | Full Day | 8:30am - 3:30pm | Camp Victor: Neon Nebula | 5–11y | $525.00 | Camp Victor; price includes lunch |
+| 67 | 2 | Full Day | 8:30am - 3:30pm | Camp Keepy Uppy: Bluey's Playful Adventure | 4–5y | $525.00 | |
+| 68 | 2 | Full Day | 8:30am - 3:30pm | Monogram, Vinyl & Circuit Designs | 7–10y | $550.00 | |
+| 69 | 2 | Full Day | 8:30am - 3:30pm | Minecraft Programming | 9–12y | $550.00 | |
+| 70 | 2 | Full Day | 8:30am - 3:30pm | Science of Happiness | 11–14y | $495.00 | |
+| 71 | 2 | Full Day | 8:30am - 3:00pm | Nike Tennis | 7–16y | See Website | external vendor; own hours printed beside the name; no price printed |
+| 72 | 3 | Morning | 8:30am - 11:30am | Mini Marvels | 3.5–4.5y | $285.00 | |
+| 73 | 3 | Morning | 8:30am - 11:30am | Olaf's Summer Vacation | 3.5–4.5y | $285.00 | |
+| 74 | 3 | Morning | 8:30am - 11:30am | Little Makers: Tiny Town Architects & Builders | 4–5y | $290.00 | |
+| 75 | 3 | Morning | 8:30am - 11:30am | Wonders of Space | 5–7y | $285.00 | |
+| 76 | 3 | Morning | 8:30am - 11:30am | Pioneer Cooking | 5–7y | $285.00 | |
+| 77 | 3 | Morning | 8:30am - 11:30am | Adventures in LEGO Land | 6–8y | $290.00 | |
+| 78 | 3 | Morning | 8:30am - 11:30am | Rainbow Slip 'n' Slime | 6–9y | $285.00 | |
+| 79 | 3 | Morning | 8:30am - 11:30am | Tee It Up Golf | 6–12y | $285.00 | |
+| 80 | 3 | Morning | 8:30am - 11:30am | Musical Theater Character Choreography | 6–13y | $285.00 | |
+| 81 | 3 | Morning | 8:30am - 11:30am | Clay Camp: Mold, Paint & Create | 7–12y | $295.00 | |
+| 82 | 3 | Morning | 8:30am - 11:30am | Coach Mack's Girls' Basketball Camp | 7–14y | $265.00 | |
+| 83 | 3 | Morning | 8:30am - 11:30am | Latin Wrestling | 7–14y | $265.00 | |
+| 84 | 3 | Morning | 8:30am - 11:30am | Game On | 8–10y | $285.00 | |
+| 85 | 3 | Morning | 8:30am - 11:30am | Shimmery Summer: Bedazzled Bling | 8–10y | $285.00 | |
+| 86 | 3 | Morning | 8:30am - 11:30am | Rockin' Robotics | 8–11y | $285.00 | |
+| 87 | 3 | Morning | 8:30am - 11:30am | LEGO Sumo Bots: Robotic Wrestling | 9–12y | $340.00 | |
+| 88 | 3 | Morning | 8:30am - 11:30am | Alternative Photography & Printmaking | 9–13y | $285.00 | |
+| 89 | 3 | Morning | 8:30am - 11:30am | Ultimate Frisbee | 9–14y | $285.00 | |
+| 90 | 3 | Morning | 8:30am - 11:30am | Middle School Woodworking: Cutting Boards, Pens & Shelves | 11–13y | $340.00 | |
+| 91 | 3 | Afternoon | 12:30pm - 3:30pm | Twirls & Tiaras: Storybook Steps | 4–7y | $285.00 | |
+| 92 | 3 | Afternoon | 12:30pm - 3:30pm | A Little Dirt Don't Hurt | 5–7y | $285.00 | |
+| 93 | 3 | Afternoon | 12:30pm - 3:30pm | Baking with Books | 5–7y | $285.00 | |
+| 94 | 3 | Afternoon | 12:30pm - 3:30pm | Rumble in the Jungle Theater Camp | 5–7y | $285.00 | |
+| 95 | 3 | Afternoon | 12:30pm - 3:30pm | Bead Boutique | 6–8y | $285.00 | |
+| 96 | 3 | Afternoon | 12:30pm - 3:30pm | Coding Adventures | 6–8y | $285.00 | |
+| 97 | 3 | Afternoon | 12:30pm - 3:30pm | Return of the Dinosaurs: Engineering a Giant | 6–8y | $340.00 | |
+| 98 | 3 | Afternoon | 12:30pm - 3:30pm | Science Goes Pop | 6–10y | $285.00 | |
+| 99 | 3 | Afternoon | 12:30pm - 3:30pm | Basketball with Coach Titus | 7–12y | $265.00 | |
+| 100 | 3 | Afternoon | 12:30pm - 3:30pm | Discover Engineering | 8–12y | $285.00 | |
+| 101 | 3 | Afternoon | 12:30pm - 3:30pm | Word Nerds | 8–12y | $285.00 | |
+| 102 | 3 | Afternoon | 12:30pm - 3:30pm | Battle Royale: Nerf Blasters, Laser Tag, Water Balloons & More | 9–12y | $340.00 | |
+| 103 | 3 | Afternoon | 12:30pm - 3:30pm | Swiftie Summer: The Eras of Engineering Tour | 9–12y | $340.00 | |
+| 104 | 3 | Afternoon | 12:30pm - 3:30pm | The Ultimate Fan Shop: FabLab Sports Edition | 9–12y | $340.00 | |
+| 105 | 3 | Afternoon | 12:30pm - 3:30pm | Pixel Art: Design, Craft & Animate | 9–13y | $285.00 | |
+| 106 | 3 | Afternoon | 12:30pm - 3:30pm | Clay Camp: Next Level Ceramics, Pottery & Glaze | 11–14y | $295.00 | |
+| 107 | 3 | Full Day | 8:30am - 3:30pm | Camp Victor Feathered Friends: TBD… (Trees, Boots & Dirt) | 4–5y | $525.00 | Camp Victor; price includes lunch |
+| 108 | 3 | Full Day | 8:30am - 3:30pm | Camp Victor: TBD… (Trees, Boots & Dirt) | 5–11y | $525.00 | Camp Victor; price includes lunch |
+| 109 | 3 | Full Day | 8:30am - 3:30pm | Orienting a Bear Hunt | 4–5y | $525.00 | |
+| 110 | 3 | Full Day | 8:30am - 3:30pm | Dollhouse Designs | 7–9y | $555.00 | |
+| 111 | 3 | Full Day | 8:30am - 3:30pm | Minecraft Engineering & Redstone Camp | 9–12y | $550.00 | |
+| 112 | 3 | Full Day | 8:30am - 3:00pm | Nike Tennis | 7–16y | See Website | external vendor; own hours printed beside the name; no price printed |
+| 113 | 4 | Morning | 8:30am - 11:30am | Camp Car Wash: Sensory & Water Play | 3.5–4.5y | $285.00 | |
+| 114 | 4 | Morning | 8:30am - 11:30am | Mini Masterpieces | 3.5–4.5y | $285.00 | |
+| 115 | 4 | Morning | 8:30am - 11:30am | Little Makers: Build Your Own Amusement Park | 4–5y | $290.00 | |
+| 116 | 4 | Morning | 8:30am - 11:30am | Twist & Shout: Music & Movement | 4–5y | $285.00 | |
+| 117 | 4 | Morning | 8:30am - 11:30am | Little Hawks Tennis | 5–7y | $285.00 | |
+| 118 | 4 | Morning | 8:30am - 11:30am | Under the Sea Adventures | 5–7y | $285.00 | |
+| 119 | 4 | Morning | 8:30am - 11:30am | Animals All Around Us and the Traveling Zoo | 6–8y | $285.00 | |
+| 120 | 4 | Morning | 8:30am - 11:30am | Bead Boutique | 6–8y | $285.00 | |
+| 121 | 4 | Morning | 8:30am - 11:30am | Coding Adventures | 6–8y | $285.00 | |
+| 122 | 4 | Morning | 8:30am - 11:30am | Sweet Science: Candy Engineers | 6–8y | $340.00 | |
+| 123 | 4 | Morning | 8:30am - 11:30am | Pirate Boot Camp: Adventures on the High Seas | 6–8y | $340.00 | |
+| 124 | 4 | Morning | 8:30am - 11:30am | Acrobatics Dance Camp | 6–13y | $285.00 | |
+| 125 | 4 | Morning | 8:30am - 11:30am | Baseball Summer Youth Camp | 6–13y | $265.00 | |
+| 126 | 4 | Morning | 8:30am - 11:30am | Canvas Creations | 7–10y | $285.00 | |
+| 127 | 4 | Morning | 8:30am - 11:30am | Welcome to Hogwarts | 7–11y | $290.00 | |
+| 128 | 4 | Morning | 8:30am - 11:30am | Clay Camp: Mold, Paint & Create | 7–12y | $295.00 | |
+| 129 | 4 | Morning | 8:30am - 11:30am | Young Makers Woodshop | 8–10y | $340.00 | |
+| 130 | 4 | Morning | 8:30am - 11:30am | Clay Animation & Sculpture | 9–13y | $285.00 | |
+| 131 | 4 | Afternoon | 12:30pm - 3:30pm | Kinder-Garden: Fine Motor Fun | 4–6y | $285.00 | |
+| 132 | 4 | Afternoon | 12:30pm - 3:30pm | Junior Master Chess Camp | 5–10y | $285.00 | |
+| 133 | 4 | Afternoon | 12:30pm - 3:30pm | Shimmery Summer: Bedazzled Bling | 6–8y | $285.00 | |
+| 134 | 4 | Afternoon | 12:30pm - 3:30pm | Jawsome Journeys: Exploring the World of Sharks | 6–8y | $340.00 | |
+| 135 | 4 | Afternoon | 12:30pm - 3:30pm | Welcome to Hogwarts | 7–11y | $290.00 | |
+| 136 | 4 | Afternoon | 12:30pm - 3:30pm | Hip-Hop Dance | 7–14y | $285.00 | |
+| 137 | 4 | Afternoon | 12:30pm - 3:30pm | Code It | 8–10y | $285.00 | |
+| 138 | 4 | Afternoon | 12:30pm - 3:30pm | Astro Launch Junior Rocketeers | 9–12y | $340.00 | |
+| 139 | 4 | Afternoon | 12:30pm - 3:30pm | Ice Cream Science and Creative Concoctions | 9–12y | $340.00 | |
+| 140 | 4 | Afternoon | 12:30pm - 3:30pm | 3D Printer Camp: Let's Learn How to Print Almost Anything | 9–12y | $340.00 | |
+| 141 | 4 | Afternoon | 12:30pm - 3:30pm | Squishy, Slimy & Wearable Art | 9–13y | $285.00 | |
+| 142 | 4 | Full Day | 8:30am - 3:30pm | Camp Victor Feathered Friends: Polar-Palooza | 4–5y | $525.00 | Camp Victor; price includes lunch |
+| 143 | 4 | Full Day | 8:30am - 3:30pm | Camp Victor: Polar-Palooza | 5–11y | $525.00 | Camp Victor; price includes lunch |
+| 144 | 4 | Full Day | 8:30am - 3:30pm | Neverland Adventures | 4–5y | $525.00 | |
+| 145 | 4 | Full Day | 8:30am - 3:30pm | Junie B. Jones Jr. | 7–15y | $525.00 | title printed in italics |
+| 146 | 4 | Full Day | 8:30am - 3:30pm | Roblox: Learning to Code | 9–12y | $550.00 | |
+| 147 | 5 | Morning | 8:30am - 11:30am | Elephant & Piggie Go to Camp | 3.5–4.5y | $285.00 | |
+| 148 | 5 | Morning | 8:30am - 11:30am | Magic Kingdom | 3.5–4.5y | $285.00 | |
+| 149 | 5 | Morning | 8:30am - 11:30am | Dump Trucks, Moving Dirt & More… | 4–5y | $290.00 | |
+| 150 | 5 | Morning | 8:30am - 11:30am | Dino Dig | 5–6y | $285.00 | |
+| 151 | 5 | Morning | 8:30am - 11:30am | Crazy Chemistry | 5–7y | $285.00 | |
+| 152 | 5 | Morning | 8:30am - 11:30am | Barbie's Adventure Camp | 5–7y | $290.00 | |
+| 153 | 5 | Morning | 8:30am - 11:30am | MATI Karate | 5–12y | $285.00 | |
+| 154 | 5 | Morning | 8:30am - 11:30am | Prehistoric Ages | 6–8y | $285.00 | |
+| 155 | 5 | Morning | 8:30am - 11:30am | Everything Robotics | 6–8y | $340.00 | |
+| 156 | 5 | Morning | 8:30am - 11:30am | Tropical Takeover: A Beach Bash Adventure! | 6–9y | $285.00 | |
+| 157 | 5 | Morning | 8:30am - 11:30am | Wicked Villains: Descendants Dance | 6–9y | $285.00 | |
+| 158 | 5 | Morning | 8:30am - 11:30am | Unicorns, Narwhals & Dragons — Oh My! | 7–9y | $285.00 | |
+| 159 | 5 | Morning | 8:30am - 11:30am | Welcome to Broadway, Baby; Musical Theater Dance | 7–12y | $265.00 | |
+| 160 | 5 | Morning | 8:30am - 11:30am | Clay Camp: Mold, Paint & Create | 7–12y | $295.00 | |
+| 161 | 5 | Morning | 8:30am - 11:30am | Berger/Fullwood Basketball Skills Academy | 7–14y | $265.00 | |
+| 162 | 5 | Morning | 8:30am - 11:30am | Game On | 8–10y | $285.00 | |
+| 163 | 5 | Morning | 8:30am - 11:30am | Hawks Running Camp With Coach Weiss | 8–12y | $265.00 | |
+| 164 | 5 | Morning | 8:30am - 11:30am | 3D Printer Camp: Let's Learn How to Print Almost Anything | 9–12y | $340.00 | |
+| 165 | 5 | Morning | 8:30am - 11:30am | Comics & Cartoons | 9–13y | $285.00 | |
+| 166 | 5 | Afternoon | 12:30pm - 3:30pm | LEGO Brick-by-Brick Bonanza: Crafting & Constructing Challenges | 5–7y | $290.00 | |
+| 167 | 5 | Afternoon | 12:30pm - 3:30pm | Junior Master Chess Camp | 5–10y | $285.00 | |
+| 168 | 5 | Afternoon | 12:30pm - 3:30pm | MATI Karate | 5–12y | $285.00 | |
+| 169 | 5 | Afternoon | 12:30pm - 3:30pm | Into the Wilderness | 6–8y | $285.00 | |
+| 170 | 5 | Afternoon | 12:30pm - 3:30pm | Coding Adventures | 6–8y | $285.00 | |
+| 171 | 5 | Afternoon | 12:30pm - 3:30pm | Rainbow Slip 'n' Slime | 6–9y | $285.00 | |
+| 172 | 5 | Afternoon | 12:30pm - 3:30pm | Acrobatics Dance Camp | 6–13y | $285.00 | |
+| 173 | 5 | Afternoon | 12:30pm - 3:30pm | Crazy Chemistry | 7–11y | $285.00 | |
+| 174 | 5 | Afternoon | 12:30pm - 3:30pm | Mario's Racing Academy: Build, Drive, and Win! | 8–10y | $340.00 | |
+| 175 | 5 | Afternoon | 12:30pm - 3:30pm | Warm and Fuzzy Fiber Arts | 8–11y | $285.00 | |
+| 176 | 5 | Afternoon | 12:30pm - 3:30pm | Let's Modify Our Nerf Blasters | 9–12y | $340.00 | |
+| 177 | 5 | Afternoon | 12:30pm - 3:30pm | Monster Makers: Build a Creature That Comes to Life | 9–12y | $340.00 | |
+| 178 | 5 | Afternoon | 12:30pm - 3:30pm | LEGO Build, Print, and Animate | 9–13y | $285.00 | |
+| 179 | 5 | Afternoon | 12:30pm - 3:30pm | Clay Camp: Next Level Ceramics, Pottery & Glaze | 10–13y | $295.00 | |
+| 180 | 5 | Full Day | 8:30am - 3:30pm | Camp Victor Feathered Friends: Blockbuster Beats | 4–5y | $525.00 | Camp Victor; price includes lunch |
+| 181 | 5 | Full Day | 8:30am - 3:30pm | Camp Victor: Blockbuster Beats | 5–11y | $525.00 | Camp Victor; price includes lunch |
+| 182 | 5 | Full Day | 8:30am - 3:30pm | Wiggle Worms: The Dancing Garden | 4–5y | $525.00 | |
+| 183 | 5 | Full Day | 8:30am - 3:30pm | Teach a Robot to Think | 9–12y | $550.00 | |
+| 184 | 5 | Full Day | 8:30am - 3:00pm | Nike Tennis | 7–16y | See Website | external vendor; own hours printed beside the name; no price printed |
+| 185 | 6 | Morning | 8:30am - 11:30am | Camp Car Wash: Sensory & Water Play | 3.5–4.5y | $285.00 | |
+| 186 | 6 | Morning | 8:30am - 11:30am | Happily Ever After | 3.5–4.5y | $285.00 | |
+| 187 | 6 | Morning | 8:30am - 11:30am | Little Makers: Tiny Town Architects & Builders | 4–5y | $290.00 | |
+| 188 | 6 | Morning | 8:30am - 11:30am | Twirls & Tiaras: Storybook Steps | 4 –7y | $285.00 | stray space as printed |
+| 189 | 6 | Morning | 8:30am - 11:30am | Indoor Soccer Skills & Scrimmage | 5–9y | $265.00 | |
+| 190 | 6 | Morning | 8:30am - 11:30am | Coding Adventures | 6–8y | $285.00 | |
+| 191 | 6 | Morning | 8:30am - 11:30am | Return of the Dinosaurs: Engineering a Giant | 6–8y | $340.00 | |
+| 192 | 6 | Morning | 8:30am - 11:30am | Vet Academy | 6–8y | $285.00 | |
+| 193 | 6 | Morning | 8:30am - 11:30am | Tee It Up Golf | 6–12y | $285.00 | |
+| 194 | 6 | Morning | 8:30am - 11:30am | Baseball Summer Youth Camp | 6–13y | $265.00 | |
+| 195 | 6 | Morning | 8:30am - 11:30am | Clay Camp: Ceramics, Pottery & Glaze | 7–12y | $295.00 | |
+| 196 | 6 | Morning | 8:30am - 11:30am | Secret World of a Spy | 8–12y | $285.00 | |
+| 197 | 6 | Morning | 8:30am - 11:30am | Fit180 Athletics: XC Running & Conditioning | 8–15y | $285.00 | |
+| 198 | 6 | Morning | 8:30am - 11:30am | LEGO Sumo Bots: Robotic Wrestling | 9–12y | $340.00 | |
+| 199 | 6 | Morning | 8:30am - 11:30am | 3D Printing, The Sequel: Fidgets, Gadgets & Gear You Can Wear | 11–13y | $340.00 | |
+| 200 | 6 | Morning | 8:30am - 11:30am | Advanced Studio: Photography, Animation & Procreate | 12–15y | $285.00 | |
+| 201 | 6 | Afternoon | 12:30pm - 3:30pm | Artful Science | 5–7y | $285.00 | |
+| 202 | 6 | Afternoon | 12:30pm - 3:30pm | Space Camp | 6–8y | $340.00 | |
+| 203 | 6 | Afternoon | 12:30pm - 3:30pm | Pamper Me Pretty: Summer at the Spa | 6–8y | $285.00 | |
+| 204 | 6 | Afternoon | 12:30pm - 3:30pm | Polka-Dotted Pony | 6–8y | $285.00 | |
+| 205 | 6 | Afternoon | 12:30pm - 3:30pm | Popstar Music Video | 6–13y | $285.00 | |
+| 206 | 6 | Afternoon | 12:30pm - 3:30pm | Code It | 8–10y | $285.00 | |
+| 207 | 6 | Afternoon | 12:30pm - 3:30pm | Battle Royale: Nerf Blasters, Laser Tag, Water Balloons & More | 9–12y | $340.00 | |
+| 208 | 6 | Afternoon | 12:30pm - 3:30pm | The Maker Chic: Engineering Wearable Art & Accessories | 9–12y | $340.00 | |
+| 209 | 6 | Afternoon | 12:30pm - 3:30pm | The Ultimate Fan Shop: FabLab Sports Edition | 9–12y | $340.00 | |
+| 210 | 6 | Afternoon | 12:30pm - 3:30pm | Digital Drawing & Painting with Procreate | 9–13y | $285.00 | |
+| 211 | 6 | Afternoon | 12:30pm - 3:30pm | Volleyball | 9–14y | $265.00 | |
+| 212 | 6 | Full Day | 8:30am - 3:30pm | Camp Victor Feathered Friends: Sunny with a Side of Spaghetti | 4–5y | $525.00 | Camp Victor; price includes lunch |
+| 213 | 6 | Full Day | 8:30am - 3:30pm | Camp Victor: Sunny with a Side of Spaghetti | 5–11y | $525.00 | Camp Victor; price includes lunch |
+| 214 | 6 | Full Day | 8:30am - 3:30pm | Camp Keepy Uppy: Bluey's Playful Adventure | 4–5y | $525.00 | |
+| 215 | 6 | Full Day | 8:30am - 3:30pm | Minecraft Engineering & Redstone Camp | 9–12y | $550.00 | |
+| 216 | 6 | Full Day | 8:30am - 3:30pm | Legally Blonde Jr. Week 1 of 2 | 10–15y | $900.00 | title printed in italics; two-week production, S6 + S7, billed once ($900 printed on week 1; week 2 prints "---") |
+| 217 | 6 | Full Day | 8:30am - 3:00pm | Nike Tennis | 7–16y | See Website | external vendor; own hours printed beside the name; no price printed |
+| 218 | 7 | Morning | 8:30am - 11:30am | Pete the Camper | 3.5–4.5y | $285.00 | |
+| 219 | 7 | Morning | 8:30am - 11:30am | Dino Dig | 4–5y | $285.00 | |
+| 220 | 7 | Morning | 8:30am - 11:30am | Science Behind Sonic the Hedgehog | 4–5y | $290.00 | |
+| 221 | 7 | Morning | 8:30am - 11:30am | Little Hawks Tennis | 5–7y | $285.00 | |
+| 222 | 7 | Morning | 8:30am - 11:30am | Pamper Me Pretty: Summer at the Spa | 6–8y | $285.00 | |
+| 223 | 7 | Morning | 8:30am - 11:30am | Tiny Racers STEAM Camp: Adventures with Matchbox & Hot Wheels | 6–8y | $340.00 | |
+| 224 | 7 | Morning | 8:30am - 11:30am | Musical Theater Character Choreography | 6–13y | $285.00 | |
+| 225 | 7 | Morning | 8:30am - 11:30am | Clay Camp: Ceramics, Pottery & Glaze | 7–12y | $295.00 | |
+| 226 | 7 | Morning | 8:30am - 11:30am | Discover Engineering | 8–12y | $285.00 | |
+| 227 | 7 | Morning | 8:30am - 11:30am | Open Studio! Craft, Create & Animate | 9–13y | $285.00 | |
+| 228 | 7 | Morning | 8:30am - 11:30am | Go RC: Drive, Float & Fly | 10–13y | $340.00 | |
+| 229 | 7 | Morning | 8:30am - 11:30am | Outdoor Soccer | 10–14y | $265.00 | |
+| 230 | 7 | Afternoon | 12:30pm - 3:30pm | Kinder-Garden: Fine Motor Fun | 4–5y | $285.00 | |
+| 231 | 7 | Afternoon | 12:30pm - 3:30pm | Junior Master Chess Camp | 5–10y | $285.00 | |
+| 232 | 7 | Afternoon | 12:30pm - 3:30pm | Adventures in LEGO Land | 6–8y | $290.00 | |
+| 233 | 7 | Afternoon | 12:30pm - 3:30pm | Basketball with Coach Titus | 7–12y | $265.00 | |
+| 234 | 7 | Afternoon | 12:30pm - 3:30pm | Popstar Music Video | 6–13y | $285.00 | |
+| 235 | 7 | Afternoon | 12:30pm - 3:30pm | Astro Launch Junior Rocketeers | 9–12y | $340.00 | |
+| 236 | 7 | Afternoon | 12:30pm - 3:30pm | Medieval Engineering: Defending Your Castle | 9–12y | $340.00 | |
+| 237 | 7 | Afternoon | 12:30pm - 3:30pm | Music-Inspired Designs & Animations | 9–13y | $285.00 | |
+| 238 | 7 | Full Day | 8:30am - 3:30pm | Camp Victor Feathered Friends: Happy Camper | 4–5y | $525.00 | Camp Victor; price includes lunch |
+| 239 | 7 | Full Day | 8:30am - 3:30pm | Camp Victor: Happy Camper | 5–11y | $525.00 | Camp Victor; price includes lunch |
+| 240 | 7 | Full Day | 8:30am - 3:30pm | Legally Blonde Jr. Week 2 of 2 | 10–15y | --- | title printed in italics; two-week production, S6 + S7, billed once ($900 printed on week 1; week 2 prints "---") |
 
 ## Rates & Add-ons
 
-Weekly rates by tier (regular price / early-bird price, both as published):
+Weekly camp prices are per row in the Camp Catalog. No early-bird price is printed in the 2027
+catalog or on the live site.
 
-| Tier | Regular | Early Bird | Count |
-| --- | --- | --- | --- |
-| Sports half-day (Coach/Vendor) | $245.00 | $235.00 | 26 |
-| Vendor STEM basic half-day | $255.00 | none offered | 26 |
-| Standard half-day (Instructor & Vendor) | $265.00 | $255.00 or $260.00 | 89 |
-| Vendor themed half-day | $270.00 | $260.00 | 19 |
-| Clay Camp half-day | $275.00 | none offered | 9 |
-| Premium specialty half-day (YEOT/FabLab) | $320.00 | $310.00 | 41 |
-| Science of Happiness (Atomz Lab, full-day) | $450.00 | none offered | 1 |
-| Camp Victor & full-day flagship | $495.00 | one at $495.00 EB | 14 |
-| Monogram, Vinyl & Cricut (full-day) | $515.00 | $495.00 | 1 |
-| Premium full-day (Minecraft/Roblox/Dollhouse) | $525.00 | $515.00 | 7 |
-| Mean Girls Jr. (two-week production, priced once) | $850.00 | none offered | 1 |
-| Latin Elite Wrestling Team Camp | $350.00 | $350.00 | 1 |
-| Nike Tennis (external vendor) | See Website | — | 4 |
-
-- **Camp Victor** (flagship traditional day camp), 5 - 10-year-olds,
- "$495.00/week [Note: this price includes lunch]", 8:30am - 3:30pm.
-- Early bird window: "Early bird pricing will be open on select camp offerings from
- January 7, 2026 to January 11, 2026; no code needed." Typical saving is $10.00 per
- camp ($235 vs $245; $255/$260 vs $265; $310 vs $320; $515 vs $525).
-- Registration fee: "A non-refundable $45.00 registration fee applies once per family
- per season."
-
-Extended care add-ons:
+**Care (catalog, "Additional Care Options for Campers Ages 4–15", printed on every session's
+pages; the build uses these figures, user decision 2026-12-20):**
 
 | Add-on | Hours | Price |
 | --- | --- | --- |
-| Before Care | 7:30am - 8:15am each morning (Hawk carline) | $70.00/week |
-| After Care Option 1 | 3:30pm - 4:30pm | $90.00/wk |
-| After Care Option 2 | 3:30pm - 5:30pm | $150.00/wk |
-| Super Care (bundle of both) | Drop-off 7:30am - 8:15am; pick-up 3:45pm - 5:30pm | $195.00/week |
+| Before Care | 7:30 a.m. – 8:30 a.m. | $75.00 |
+| After Care Option A | 3:30 p.m. – 4:30 p.m. | $95.00 |
+| After Care Option B | 3:30 p.m. – 5:30 p.m. | $160.00 |
+| Super Care | 7:30 a.m. – 5:30 p.m. | $210.00 |
 
-Super Care is described as "the discounted bundle for families in need of both Before
-Care and After Care." Late pick-up: "$25.00 late fee every 15 minutes" after After
-Care ends at 5:30pm.
+- **Super Care is Before Care with After Care Option B.** Its hours (7:30–5:30) are Before Care
+ plus Option B. Before $75.00 + Option B $160.00 = $235.00, so Super Care saves $25.00. Before
+ Care with Option A has no bundle price; it is the two prices added ($170.00).
+- **The live Before Care & After Care page disagrees.**
+ https://www.charlottelatinsummer.com/before-care-and-after-care, read 2026-12-20:
+ "Before Care $75.00/week", drop-off "7:30am - 8:15am"; "Option 1: 3:30pm - 4:30pm • $90.00/wk";
+ "Option 2: 3:30pm - 5:30pm • $150.00/wk"; "Super Care $195.00/week", "the discounted bundle for
+ families in need of both Before Care and After Care". Those After Care and Super Care figures
+ are the 2026 rates. The user chose the 2027 catalog figures. TO VERIFY when registration opens.
+- Late pick-up (live page): "Our late pick-up policy includes a $25.00 late fee every 15 minutes".
+- Short week: no pro-rated care rate is published, and "Camp tuition and camp services may not
+ be prorated or refunded for absences or sickness" (Dates & Details). The four-day Session 3
+ uses the full weekly rates.
 
-Lunch add-on: "$65.00/week. This cost includes lunch for five (5) days and covers the
-supervision of the lunchroom." Prepared by Charlotte Latin's on-campus dining service,
-FLIK. Charlotte Latin school-year pin numbers are not accepted for camp lunch. Camp
-Victor campers "only will be provided the option of hot lunch."
+**Lunch (catalog):** "Lunch: FLIK Dining 11:30 a.m. – 12:30 p.m. $70.00/week. Open to full-day
+campers including campers in same-day morning and afternoon sessions."
+- Live lunch page (https://www.charlottelatinsummer.com/lunch): "Lunch will be provided for
+ campers who have registered for and purchased a lunch option. The lunch option is $70.00/week.
+ This cost includes lunch for five (5) days and covers the supervision of the lunchroom." Also:
+ "If you would like FLIK to provide your child's lunch, you must purchase the lunch option".
+ Charlotte Latin pin numbers are not accepted. Cash in a labeled bag buys individual items.
+- **The rule for the builder:** lunch is never included in a camp's price, except Camp Victor's.
+ It can be bought only by a camper on campus over lunch: a full-day camper, or one with a morning
+ and an afternoon camp in the same session. A camper with a single half-day camp has no lunch
+ option.
+- **Camp Victor's price includes lunch** (catalog: "Includes: Lunch, …"), for both Camp Victor rows
+ each session, Feathered Friends included, since it is a Camp Victor cabin group.
 
-Bus transportation add-on: "$70.00/week, per rider", round-trip from Westminster
-Presbyterian Church on Colville Road; camper must be at least 4 years old.
-"Pro-rating the bus service is not permitted for late registrations or add-ons."
-Three routes: Morning to Midday (8:00am - 12:00pm), Morning to Afternoon (8:00am -
-4:00pm), Midday to Afternoon (12:00pm - 4:00pm).
+**Bus (catalog):** "Bus Transportation Available Weekly. Session 1–7 Every Week, All Summer
+$75.00/week": Morning to Midday 8:00 a.m. – 12:00 p.m.; Morning to Afternoon 8:00 a.m. – 4:00 p.m.;
+Midday to Afternoon 12:00 p.m. – 4:00 p.m. It is optional and not part of the builder.
 
-**Sibling discounts / multi-week discounts: NOT PUBLISHED.** The full site source was
-searched for "sibling", "discount", "multi-week", "payment plan", "financial aid" and
-"scholarship" — the only occurrence of "discount" in visible content is the Super Care
-bundle description.
+**Counselor in Training (CIT) Program (catalog page 11):** "for ages 14–15", "Available to all
+Charlotte area students", $375.00. No session or dates are printed, so it is **excluded from the
+session grid**, like Providence Day's for-credit Academy.
 
-**Deposit policy: NOT PUBLISHED as a deposit** — Latin Camps requires payment in full
-instead: "All camps must be paid in full at the time of registration. Camp selections
-left in the check-out cart without payment are not finalized and cannot be reserved."
-(Nike Tennis, the external vendor, does run a deposit model — but that is US Sports
-Camps' policy, not Charlotte Latin's.)
+**Sibling or multi-week discounts: NOT PUBLISHED.** The only bundle price is Super Care.
 
 ## Registration & Policy
 
-Registration opening (2026):
-- "Our website will open for viewing on Thursday, January 1, 2026 at 9:00am."
-- Registration portal goes live Wednesday, January 7, 2026 at 8:00pm.
-- Early bird pricing window: January 7, 2026 to January 11, 2026.
-- Registration platform: CampBrain — latinsummer.campbrainregistration.com.
+Live Dates & Details page (https://www.charlottelatinsummer.com/details-faqs), read 2026-12-20:
+- "A non-refundable $50.00 registration fee applies once per family per season."
+- "Registrations are accepted on a first-come, first-served basis. Weekly camp registration closes
+ on Wednesday at 12:00pm before the next camp session."
+- "All camps must be paid in full at the time of registration."
+- Waitlist: families self-add once a camp is full; "you will have 24 hours to confirm and complete
+ payment."
+- Refunds: "Any cancellations requested between March 1 - 31, 2027 will be refunded in full minus
+ a $50.00 cancellation fee per camp, per camper." "Any cancellations requested between April 1 -
+ 30, 2027 will be refunded in full minus a $100.00 cancellation fee per camp, per camper." "All
+ camp tuitions as of May 1, 2027 are nonrefundable." Camp swaps without a fee "until May 1, 2027".
+- Registration opens on CampBrain (http://latinsummer.campbrainregistration.com/) **January 6,
+ 2027 at 8:00pm**, as the portal read on 2026-12-19 (recorded in the
+ `/summer-schedule-builder` run of that day).
 
-Weekly registration close: "Weekly camp registration will close the Wednesday at
-12:00pm prior to the next camp session… For example: Session 1 (June 8 - June 12)
-registration will close at 12:00pm on Wednesday, June 3, 2026."
-
-Cancellation & refund policy (verbatim):
-- "The $45.00 registration fee is nonrefundable."
-- "Any cancellations requested between March 1 - 31, 2026 will be refunded in full
- minus a $50.00 cancellation fee per camp, per camper."
-- "Any cancellations requested between April 1 - 30, 2026 will be refunded in full
- minus a $100.00 cancellation fee per camp, per camper."
-- "All camp tuitions as of May 1, 2026 are nonrefundable even if the camp has a
- waitlist."
-- "Camp tuition and camp services may not be prorated or refunded for absences or
- sickness."
-- "Pending availability, families may request to switch camps (transfer funds) until
- May 1, 2026. There is no fee to swap camps if a seat is available."
-- School-side cancellation: "Latin Camps reserves the right to cancel a camp that does
- not meet our required minimum number of campers. If a camp is canceled by Latin
- Camps due to low enrollment, families will be notified at least one week before the
- first day of camp and refunded in full."
-
-**Open to non-Latin families — YES, explicitly.** FAQ: "Does my child have to be a
-Charlotte Latin student to attend camp?" → "No, we welcome all campers to be a part of
-our summer experience. Our camps are open to all campers ages 3.5 - 18 years old. All
-Pre-K-aged campers (3.5 - 4.5 and older) must be toilet trained to attend camp."
-
-Sell-out patterns: the school publishes a waitlist mechanism but NO sell-out statistics
-or historical fill rates — NOT PUBLISHED. What is published: "Registrations are
-accepted on a first-come, first-served basis." and "Once a camp is full, a waitlist
-option will become available for families to self-add. If a space becomes available,
-the Latin Camps office will contact you. If you are contacted regarding an opening,
-you will have 24 hours to confirm and complete payment."
-
-Age policy: "When registering for camp, your camper's age is calculated as of August 1,
-2026. For example, if your camper turns 5 years old in July, you'll be able to register
-them for a camp in June for 5 - 7-year-olds, despite only being 4 years old."
+Live FAQ (https://www.charlottelatinsummer.com/faq), read 2026-12-20:
+- "Our camps are open to all campers ages 3.5 - 18 years old. All Pre-K-aged campers (3.5 - 4.5
+ and older) must be toilet trained to attend camp."
+- "When registering for camp, your camper's age is calculated as of August 1, 2027. For example, if
+ your camper turns 5 years old in July, you'll be able to register them for a camp in June for 5 -
+ 7-year-olds, despite only being 4 years old."
 
 ## Sources & Where to Verify
 
 Official Charlotte Latin sources:
-- https://www.charlottelatin.org/summer — redirects (301) to charlottelatinsummer.com
-- https://www.charlottelatinsummer.com/ — home; Camp Victor, partners (YEOT, Atomz Lab), contact
-- https://www.charlottelatinsummer.com/summer-2026 — website/registration open dates
-- https://www.charlottelatinsummer.com/details-faqs — registration fee, early bird, session dates, hours, cancellation policy, full FAQ, non-Latin eligibility, age policy, waitlist
-- https://www.charlottelatinsummer.com/overview — Camp Victor description and $495.00/week rate
-- https://www.charlottelatinsummer.com/browse-camps — camp browser (JS-rendered)
-- https://www.charlottelatinsummer.com/before-care-and-after-care — Before/After/Super Care rates and hours
-- https://www.charlottelatinsummer.com/lunch — $65.00/week lunch, FLIK
-- https://www.charlottelatinsummer.com/bus-transportation — $70.00/week bus, routes
-- https://www.charlottelatinsummer.com/carline-and-campus-info — facilities and carlines
-- https://www.charlottelatinsummer.com/daily-schedule — minute-by-minute daily schedule
-- https://sheets.googleapis.com/v4/spreadsheets/1nGmBQCAVSPn4yt1T5cCIAcDDm_1xteG4Tui5CIT2IIo/values/The%20HOLY%20GRAIL!A1:I?key=AIzaSyDQYAGNdQJ5UynOW1nLDeijfXwr86pJyp4 — the school's own camp data feed powering /browse-camps; source of all 232 camp rows, ages, prices, and times
-- https://latinsummer.campbrainregistration.com — CampBrain registration portal (renders empty to a plain fetch)
-- https://issuu.com/charlottelatinschool/docs/latin_camps_2026_digital_catalog — official 2026 digital catalog, linked from the site; Issuu returned HTTP 403 to both the page and the reader API, so it could not be read. Worth a manual browser check for any pricing or policy not on the site.
-- https://latin.flikisdining.com — FLIK menus ("View Menus" > "Summer Programs")
-
-Non-official source (flagged):
-- https://www.ussportscamps.com/tennis/nike/charlotte-latin-school-nike-tennis-camp — US Sports Camps runs Nike Tennis at Latin as a host site. When fetched, this page showed only Fall 2026 and Winter 2026-2027 Saturday clinic packages ($500 each, 10:00am-12:00pm), not the summer weekly camp pricing. Summer Nike Tennis rates therefore remain TO VERIFY — Latin's own listing says only "See Website."
+- https://issuu.com/charlottelatinschool/docs/charlotte_latin_camps_catalog_2027 — the 2027 camp
+ catalog, published December 10, 2026 (16 pages; every camp row, care, lunch, bus, CIT). The flipbook
+ has no text layer. Its page images are at
+ https://image.isu.pub/261210201536-18311dfeb1016c6c701fd524a60fba4f/jpg/page_N.jpg (N = 1–16).
+- https://www.charlottelatinsummer.com/ — home ("Summer 2027")
+- https://www.charlottelatinsummer.com/details-faqs — 2027 dates, hours, registration fee, refunds
+- https://www.charlottelatinsummer.com/faq — age policy, eligibility
+- https://www.charlottelatinsummer.com/before-care-and-after-care — care rates (2026 figures; see above)
+- https://www.charlottelatinsummer.com/lunch — lunch option
+- https://www.charlottelatinsummer.com/new-page-2 — Camp Victor, 2027 themes and Session 3 dates
+- https://www.charlottelatinsummer.com/new-page — Pre-K/TK camps
+- https://www.charlottelatinsummer.com/bus-transportation — bus
+- http://latinsummer.campbrainregistration.com/ — registration portal (opens January 6, 2027)
 
 ### Items explicitly NOT PUBLISHED
 
-Grade-level equivalents (ages only), per-camp days of week, sibling discounts,
-multi-week/volume discounts, deposit option (payment in full is required instead),
-financial aid or scholarships for camp, sell-out rates or historical fill data,
-Nike Tennis summer pricing (deferred to vendor).
+Grades (ages only), camp categories, per-camp days of week, per-camp descriptions in the 2027
+catalog, sibling or multi-week discounts, a pro-rated short-week rate, Nike Tennis prices
+("See Website"; the vendor's site is not a school source), CIT session dates.
+
+### TO VERIFY
+
+- Care rates: catalog $95 / $160 / $210 against the live page's $90 / $150 / $195. Before Care
+ drop-off 7:30–8:30 (catalog) against 7:30–8:15 (live). Re-check in CampBrain when it opens.
+- Session 3: four days, June 21–24 (Camp Victor page; user decision) against June 21–25 (catalog
+ and Dates & Details).
+- Three Session 1 prices differ from the same camp in other sessions. They are kept as printed
+ (user decision): Berger/Fullwood Basketball Skills Academy $295.00 (S5 $265.00); Clay Camp:
+ Ceramics, Pottery & Glaze $285.00 (S2, S6, S7 $295.00); Medieval Engineering: Defending Your
+ Castle (morning) $265.00 (S7 afternoon $340.00).
+- Registration close example: the Dates & Details page says Session 1 registration "will close at
+ 12:00pm on Wednesday, June 9, 2027", a day inside Session 1. The rule ("Wednesday at 12:00pm
+ before the next camp session") would give June 2. Do not print the example.
+- Squishy, Slimy & Adorable Art (S2) and Squishy, Slimy & Wearable Art (S4) are read as two
+ different camps, since their names differ in a word. No camp pages exist yet to confirm.
 
 ## Method
+
+### Transcription 2027 (2026-12-20, `/summer-schedule-builder`)
+
+- Found the catalog from the "More from Charlotte Latin School" list on the 2026 catalog's Issuu
+ page. The summer site does not link to it yet. The 2026-12-19 run missed it and scored NO-GO on
+ "2027 slate unpublished".
+- The flipbook has no text layer, so nothing could be extracted. Each of the 16 page images was
+ opened in Claude in Chrome, enlarged and read row by row. No file was downloaded.
+- There are no session marks to decode: each session has its own two pages, headed "Session N:
+ <dates>", with Morning, Afternoon and Full Day tables. A row's block is the table it sits in.
+- Rows were typed into a tab-separated scratch file. Counts, price points, half-year ages and the
+ same-name checks were computed by script over it. The three Session 1 price differences were
+ re-read on a second, larger render of page 2.
+- A same-name check (case, spaces and punctuation ignored) found no camp printed two ways.
+- There are no per-camp description pages for 2027 to compare rows against: the camp browser is
+ private and CampBrain opens January 6, 2027.
 
 ### Re-verification attempt 2026-11-20 (plan `consistency`)
 
@@ -401,19 +498,15 @@ Status: unresolved. "89 of the 232" rests on the Count column, which does not re
 
 ## Sources referenced across these documents
 
-- https://issuu.com/charlottelatinschool/docs/latin_camps_2026_digital_catalog
-- https://latin.flikisdining.com
-- https://latinsummer.campbrainregistration.com
-- https://sheets.googleapis.com/v4/spreadsheets/1nGmBQCAVSPn4yt1T5cCIAcDDm_1xteG4Tui5CIT2IIo/values/The%20HOLY%20GRAIL!A1:I?key=AIzaSyDQYAGNdQJ5UynOW1nLDeijfXwr86pJyp4
-- https://www.charlottelatin.org/summer
+- http://latinsummer.campbrainregistration.com/
+- https://image.isu.pub/261210201536-18311dfeb1016c6c701fd524a60fba4f/jpg/page_N.jpg
+- https://issuu.com/charlottelatinschool/docs/charlotte_latin_camps_catalog_2027
 - https://www.charlottelatinsummer.com/
 - https://www.charlottelatinsummer.com/before-care-and-after-care
 - https://www.charlottelatinsummer.com/browse-camps
 - https://www.charlottelatinsummer.com/bus-transportation
-- https://www.charlottelatinsummer.com/carline-and-campus-info
-- https://www.charlottelatinsummer.com/daily-schedule
 - https://www.charlottelatinsummer.com/details-faqs
+- https://www.charlottelatinsummer.com/faq
 - https://www.charlottelatinsummer.com/lunch
-- https://www.charlottelatinsummer.com/overview
-- https://www.charlottelatinsummer.com/summer-2026
-- https://www.ussportscamps.com/tennis/nike/charlotte-latin-school-nike-tennis-camp
+- https://www.charlottelatinsummer.com/new-page
+- https://www.charlottelatinsummer.com/new-page-2
