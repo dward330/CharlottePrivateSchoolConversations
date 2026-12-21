@@ -1,7 +1,7 @@
 ---
 name: charlottelatinschedulebuilder
 title: Charlotte Latin gets the Summer Schedule Builder on its 2027 slate, with four engine changes (After Care tiers with a named bundle, half-year ages, a lunch sold only to campers on campus at noon, and vendor-priced camps shown but not pickable)
-status: in-progress
+status: english-done
 phases: 2
 created: 2026-12-20
 branch: feat/latin-schedule-builder
@@ -759,3 +759,27 @@ the browser:
   including the new short-tier print line "After Care 3:30–4:30pm · $95") were run again.
 - `audit:mobile` (full sweep, 278 s: render code changed) and `audit:cardlink -- --headless` (926
   links on 13 schools) pass.
+
+### Adversarial review 2026-12-21
+
+- **Pass 1** (commit reviewed `d4ccef8a`, page dumps of the build): 9 found, 9 confirmed, 0 rejected,
+  9 fixed, 0 declined (`3c82d539`, `17ae512a`).
+  1. should-fix · a design-sync table row split across two lines: fixed.
+  2. should-fix · the plan's notes stopped at step 2: fixed (Phase 1 build notes).
+  3. minor · the month view's After Care bar ignored the tier: fixed (it shows the tier's hours).
+  4. minor · the audit did not check the shorter tier's print line: fixed.
+  5. minor · `'onCampus'` cannot appear in DATA-SCHEMA.md, unrecorded: fixed (note).
+  6. minor · skill step 7 still asked for an `after` add-on and omitted the new audit checks: fixed.
+  7. minor · a stale "Three catalogs are samples" comment in `summerMatrix.ts`: fixed.
+  8. minor · the Cost Planner's sources lacked the FAQ page: fixed.
+  9. minor · design-sync's Summer Programs Section row and command named the old commit: fixed.
+- **Pass 2** (fix diff `d4ccef8a..17ae512a`): 5 found, 5 confirmed, 0 rejected, 5 fixed, 0 declined
+  (`ea94307d`).
+  1. should-fix · a blank line mid-sentence in skill step 7: fixed.
+  2. minor · the notes miscounted the Pre-K full-day camps (5 camps, 6 offerings): fixed.
+  3. minor · the notes named the wrong file for `TIER_PROGRAM`: fixed.
+  4. minor · the generator's scratch path was not marked as scratch: fixed.
+  5. minor · the audit rerun after the pass-1 fixes was unrecorded: fixed.
+- **Pass 3** (fix diff `17ae512a..ea94307d`): 0 found.
+- **Pass 4:** skipped, since pass 3 led to no fix.
+
