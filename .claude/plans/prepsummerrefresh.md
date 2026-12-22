@@ -422,3 +422,40 @@ going to "not listed".
 - P1 #5 (minor) fixed: Phase 2 step 0 checks the HOLIDAY10 date before translating and before the merge.
 - P2 #1 (minor) fixed: the age-basis reason corrected (41 Traditional and specialty rows would have no ages and fail the "Rising " label rule; the reviewer's suggested 44 counted the 3 Early School rows, which already pass).
 - P2 #2 (minor) fixed: the Goal points to the NO-GO in these notes.
+
+### Phase 2 (2026-12-22)
+
+- **Step 0:** built on December 22, before January 9, 2027, so the HOLIDAY10 note and its flag
+  stay. **Check again before the merge.**
+- **Rebase:** onto `main` after `refreshbuilder` (#621, #622) merged. `INDEX.md` conflicted
+  twice where both plans appended a row; both rows kept, Prep's first.
+- **Splice:** `summer-programs`, `metric-values`, `after-school` and `financial-aid-report` in
+  all nine locales. 95 blank units per locale (87 / 6 / 1 / 1, plus the one legitimately empty
+  `financial-aid-report` pair, left empty).
+- **Translation:** nine parallel translators, one locale each, each given its blank units and
+  its own retired 2026 Prep strings and other schools' summer labels as memory. They wrote one
+  `output.json` each, applied centrally by `of` stamp after checks: exact stamp set, no empty
+  value, no U+200B/200E/200F/202A–202E/2066–2069/FEFF.
+  - Every locale translated the school's three category headings, as each already does for
+    other schools' categories. "Nike Soccer Camp" stays in English as a brand.
+  - A quoted school sentence (HOLIDAY10, "June 14-18" in the flags) stays verbatim in English,
+    per the Spanish precedent of the 2026 early-bird note.
+  - "Noon" is written as a word (no "12") in bn, hi and te, so no digit is added.
+- **Language identity by hand** (danda excluded): every new string is in its locale's script,
+  except five kept identical in all nine locales: Nike Soccer Camp, MK–8, MK–1, 9:00–12:00,
+  1:00–4:00.
+- **Checks:**
+  - `check:runtime` and `check:live` resolve all nine locales;
+  - `check:sepdrift` shows 0 drifted tokens in each locale;
+  - `check:digits` has 0 to review across 855 new units;
+  - `check:dates`, `check:moneytext` and `check:chrome` pass;
+  - `npm run build` passes end to end;
+  - `i18n:leaks` lists no new string in any locale.
+- **Hand spot-check (es, hi), in Chrome:** the Summer cards, the After School box and the
+  Financial Aid line are translated, with money localized (es `545 US$`, hi keeps `$545`) and
+  no markup residue.
+- **Browser audits** (full sweep: `summerMatrix.ts` widens the scope):
+  - `audit:daterender` for ht, fa and ar is clean;
+  - `audit:rtlpunct` for fa and ar is clean;
+  - `audit:moneyrender`: es is clean, and fr's one finding is a Charlotte Catholic Latest News
+    headline, which is never translated and is not a finding.
