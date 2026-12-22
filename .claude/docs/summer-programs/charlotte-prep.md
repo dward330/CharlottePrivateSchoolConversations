@@ -211,6 +211,28 @@ All read in Chrome on 2026-12-22.
 - **Old season:** the full 2026 catalog tables are in git at commit af32b912, in the file "Charlotte Preparatory School - Summer Programs - Summer Adventures 2026 Catalog.md", which this record replaces.
 - **Names:** no student is named. A family review on the Nike page names a child, and it was not copied.
 
+### Schedule Builder assessment 2026-12-22 (plan prepsummerrefresh, implement): NO-GO
+
+The user asked for the Summer Schedule Builder to be added in this roll if Prep scored a GO.
+Scored against the `/summer-schedule-builder` shape test on this record:
+
+- **Fits:** 45 of 45 priced rows have weeks, hours and a price; all 7 weeks have explicit camp
+ days (June 14–17 is Mon–Thu); one camp-day frame (care 8–9, camp 9–4, care 4–5); weekly Before
+ and After Care with a published combined discount ($20 off, so $110).
+- **Grades:** 0 of 45 grade labels fit the builder's grade model as printed. The Early School
+ camp takes rising Primary (age 3, below TK = −1, the lowest grade the builder has), and "MK"
+ is not a grade token. Whether the other bands are the current or the rising grade is not
+ stated (TO VERIFY 3), and the builder matches by rising grade.
+- **Nike Soccer Camp** is listed by age (6-13) in a grade-listed slate, at two vendor prices.
+- **Care in the four-day week is $52 each**; the engine charges one weekly care rate.
+- **Lunch** is included with a full day or two half-day camps and is never sold on its own; the
+ engine's matching rule requires at least one lunch option to sell.
+- **Registration fee:** not published.
+
+Verdict: NO-GO, so the builder was left out of this plan. Turning it into a GO needs engine
+changes for the grade floor, short-week care and an included-only lunch rule, plus the school
+saying whether its grades are rising grades and what (if anything) it charges to register.
+
 ### Transcription 2026 (superseded, kept for the record)
 
 **Retrieved:** 2026-10-19. Every quotation and figure above is copied from the sources below; nothing is estimated.
