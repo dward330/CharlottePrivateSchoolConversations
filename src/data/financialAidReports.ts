@@ -2088,7 +2088,7 @@ const CARMEL_CHRISTIAN: FinancialAidReport = {
       confidence: 20,
       stats: [
         { value: 'No 990', label: 'church ministry — IRS-exempt from filing' },
-        { value: 'Not published', label: 'aid totals, averages, or budgets' },
+        { value: 'Not published', label: 'aid totals, averages, or aid budgets' },
       ],
       figureNote:
         'The school publishes no share of students on aid, no total awarded and no average award.',

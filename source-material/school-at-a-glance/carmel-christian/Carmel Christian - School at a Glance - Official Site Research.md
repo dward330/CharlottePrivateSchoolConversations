@@ -28,6 +28,7 @@ Chrome, and every small figure was copied from a zoomed view.
 | M12 | https://www.carmelchristian.org/apps/pages/index.jsp?uREC_ID=487077&type=d | Give: the Carmel Educational Foundation |
 | M13 | https://www.carmelchristian.org/apps/pages/index.jsp?uREC_ID=487090&type=d&pREC_ID=1121831 | The Legacy Fund |
 | M14 | https://www.carmelchristian.org/apps/pages/index.jsp?uREC_ID=487090&type=d&pREC_ID=1145138 | The Carmel Fund |
+| M15 | https://www.carmelchristian.org/apps/pages/index.jsp?uREC_ID=503055&type=d | What We Believe: "Carmel Christian School, as a ministry of Carmel Baptist Church" (read 2026-11-28 for the Faith & Spiritual Life record) |
 
 ## Students and campus
 
@@ -38,6 +39,8 @@ Chrome, and every small figure was copied from a zoomed view.
 - "1,260+ School Hours" (M11, p. 3; 2025-2026)
 - "The Alpha & Omega Society honored 25 graduating seniors who attended CCS from kindergarten through twelfth-grade" (M11, p. 16; Class of 2026)
 - "our 13 graduating classes" (M11, p. 17)
+- "a Kindergarten - 12th-grade college-preparatory Christian school" (M9)
+- "Carmel Christian School, as a ministry of Carmel Baptist Church" (M15)
 - Address: 1145 Pineville Matthews Road, Matthews, NC 28105 (every page's footer)
 
 ## Faculty
