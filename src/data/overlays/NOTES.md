@@ -4119,3 +4119,56 @@ area.
   *উৎসর্গ* as a consecration; the English means both.
 - **"deans of students":** es *decanos* and ht *dwayen* read as university words.
 - **ar "Chaplain"** is *المرشد الروحي* (a function), where Charlotte Christian's file has *القسّ*.
+
+### Carmel Christian added (`addschoolglancecm`) — Phase 2, 2026-12-22
+
+Spliced into the existing work files with `i18n_splice_work.mjs --topic school-at-a-glance`: 761
+kept, **89 added**, 0 dropped per locale; `financial-aid-report` gained one unit (`680f6575`, "aid
+totals, averages, or aid budgets"), a minimal edit of the old label's translation in eight locales
+(es already said "aid budgets" and keeps its wording). One translator per locale wrote a
+stamp→translation map for 88 units in its own scratch folder, applied centrally by `of` after a scan
+for every English figure, no added figure, no bidi mark and no foreign script. The mission
+(`1fbdef1b`) has the same stamp as Carmel's Faith & Spiritual Life mission, so each locale's shipped
+quote was copied byte for byte rather than translated again.
+
+**Kept as published (5 in every locale):** `Cognia`, `Association of Christian Schools
+International`, `Carmel Educational Foundation` (entry titles, as the other accreditor and
+foundation titles), `Mission Forward` and the Latin motto `Scientia et Sapientia in Christo`, whose
+text translates its meaning. Inside prose every locale keeps the people's names, Carmel Baptist
+Church, CEF, Legacy Fund, Impact Report (glossed on first use in most), Student Center, STEM,
+Pineville-Matthews Road, Matthews and the association names. Elementary / Middle / High School stay
+English, as on Carmel's other cards in each locale.
+
+**Prescribed forms:** the School Board, the CEF's 7-person committee, "a ministry of Carmel Baptist
+Church", the Elder Liaison and Spiritual Life follow each locale's Carmel Faith & Spiritual Life
+file. The mascot is `Cougar (<word>)`, the pattern of Latin's Hawks (es *puma*, fr *couguar*, fa
+*شیر کوهی*, ar *أسد الجبال*, te *కొండ సింహం*). `Carmel Fund` takes the house gloss (es, fr, it, hi,
+te, bn, ht) or stays bare (fa, ar), as each locale writes Latin Fund and Cannon Fund. "30th" keeps
+its digits in the house ordinal (es *30.º*, it *30º*, fr *30e*, fa `سی‌امین (30مین)`, ar `الثلاثين
+(30)`); word numbers (twelve, seven-person, Thirteen, thirteenth) stay words. `$1.5 million` keeps
+`$1.5`. No role takes a gender from a first name: es, it and ar write Head of School, Associate
+Head and the executive directors as functions; hi, te and fa keep the English title with a gloss.
+
+**Checks:** `check_figures.py` (both topics) and `check:sepdrift` clean in all nine; `check:digits`
+810 units, 0 to review; `check:runtime`, `check:live`, `check:dates`, `check:moneytext`, `check:fr`,
+`check:fa`, `check:hi`, `check:bidi`, `check:currency`, `check:money` and `check:spans` pass.
+`i18n:leaks`: only the five keeps above, identical in all nine. `check_work_integrity.mjs` counts the
+splice growth (761 → 850, 999 → 1000) as violations, as every earlier splice did. Real Chrome
+(headless), every Glance card open, in all nine locales (es, hi, fa, fr, it, te at 1280; fa, ar, bn,
+ht at 390): five cards, 0 overflow, no verify text, 0 of 19 year spans drawn out of order in fa and
+ar; `audit:mobile` (all nine, 320–390px) and `audit:daterender`, scoped to the Phase 2 diff, pass.
+
+**Soft spots for a native reviewer:**
+- **"discipleship"** in the core values and the strategic plan: es *discipulado*, fr *discipulat*,
+  fa *شاگردسازی (discipleship)*, hi *शिष्यता*, ht *fòmasyon disip*.
+- **"Advancement" (fundraising and outreach):** es *desarrollo institucional*, fr *développement*,
+  ar *التطوير*, ht *Devlopman ak Ranmase Lajan*, hi and te keep the word with a gloss.
+- **"Cougar":** pumas and mountain lions; fa *پوما*, ar *الكوغر* and te *కౌగర్* are the alternatives.
+- **"A graduate's child":** es *la hija o el hijo de un exalumno*, it *il figlio di un diplomato*
+  (generic masculine); te uses the neuter verb.
+- **"Executive directors":** fr *Directeurs exécutifs* and ar *المديرون التنفيذيون* are generic
+  masculine plurals, though both people named are women; it *Direzione esecutiva* avoids it.
+- **fa "gifts":** *هدایا* here (the Faith file's word) beside *هدیه‌ها* in the other Glance schools.
+- **hi "Head of School":** Glance *स्कूल प्रमुख* beside the Faith file's *विद्यालय प्रमुख* on the
+  same page.
+- **ht French drift:** *sansibilizasyon*, *agrandisman*, *patenarya*, *vitrin pou ekspozisyon*.
