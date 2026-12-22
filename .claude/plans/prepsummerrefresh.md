@@ -1,7 +1,7 @@
 ---
 name: prepsummerrefresh
 title: Charlotte Prep's Summer Programs roll from 2026 to 2027 (Catalog, Cost Planner, Compare cells and wiring, After School's summer box, Financial Aid's summer line)
-status: in-progress
+status: english-done
 phases: 2
 created: 2026-12-22
 branch: feat/prep-summer-refresh
@@ -405,3 +405,20 @@ going to "not listed".
   `check:summerbuilder` (their labels do not start "Rising "). The assessment is in the record's Method. No builder fields were
   added.
 
+
+### Adversarial review 2026-12-22
+
+| Pass | Found | Confirmed | Rejected | Fixed | Declined |
+|---|---|---|---|---|---|
+| 1 (commit `6ea80512`) | 5 | 5 | 0 | 5 | 0 |
+| 2 (fixes `6ea80512..d3bc652d`) | 2 | 2 | 0 | 2 | 0 |
+| 3 (fixes `d3bc652d..0ccb0d3e`) | 0 | 0 | 0 | 0 | 0 |
+| 4 | skipped: pass 3 fixed nothing and nothing changed after it | | | | |
+
+- P1 #1 (should-fix) fixed: the Nike row now says every camper is picked up at noon on Friday (Nike's own page).
+- P1 #2 (minor) fixed: the parent-facing grade flag names the rows' labels, "Grades 1–4, Grades 3–8".
+- P1 #3 (minor) fixed: the dev-only grade-label flag says the rows print the page's MK–8/MK–1 and the portal's rising Primary & TK.
+- P1 #4 (minor) fixed: the builder NO-GO is in these notes, and the record says why listing by age does not help.
+- P1 #5 (minor) fixed: Phase 2 step 0 checks the HOLIDAY10 date before translating and before the merge.
+- P2 #1 (minor) fixed: the age-basis reason corrected (41 Traditional and specialty rows would have no ages and fail the "Rising " label rule; the reviewer's suggested 44 counted the 3 Early School rows, which already pass).
+- P2 #2 (minor) fixed: the Goal points to the NO-GO in these notes.
