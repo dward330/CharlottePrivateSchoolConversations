@@ -30,7 +30,7 @@ that stays is labeled 2026, and every check in the build passes.
 
 **No Summer Schedule Builder.** Do not add `scheduleBuilder` or any builder field (`amount`,
 `gradeMin`, `offerings`, `run`, …). Whether the school fits it is a later
-`/summer-schedule-builder` run.
+`/summer-schedule-builder` run. (Assessed during `/implement` at the user's request: NO-GO; see Implementation notes.)
 
 ## Context
 
@@ -401,6 +401,7 @@ going to "not listed".
   current-or-rising is TO VERIFY 3); Nike is listed by age in a grade-listed slate; the $52
   four-day care rate needs a short-week care price; lunch is included-only, which needs a rule
   with no option to sell; no registration fee is published. Listing by age does not help: only
-  starting ages are published. The assessment is in the record's Method. No builder fields were
+  starting ages are published, so the 41 Traditional and specialty rows would have no ages and fail
+  `check:summerbuilder` (their labels do not start "Rising "). The assessment is in the record's Method. No builder fields were
   added.
 
