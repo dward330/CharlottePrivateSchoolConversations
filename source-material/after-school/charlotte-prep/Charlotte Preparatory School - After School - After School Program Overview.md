@@ -165,3 +165,7 @@ Retrieved 2026-10-19 by curl of raw HTML, with text extracted locally. Quotes ar
 **Not found.**
 - What "full-care days" in the job listing refers to.
 - Whether the studio list for fall 2026 has been published elsewhere, such as in parent emails. None is on the public site.
+
+### Re-verification 2026-12-22 (/summer-refresh)
+
+Read in Chrome for the summer refresh only. The after-school page, https://charlotteprep.org/student-life/after-school, was live and still gives care until 5:30 p.m., the same four age groups and the same nine sample studios. Summer care for 2027 is $65 a week for Before Care (8:00–9:00 a.m.) and $65 for After Care (4:00–5:00 p.m.), or $52 each in the four-day week. Those rates are on the registration portal, https://www.homeroom.com/sites/charlotte-preparatory-school-charlotte/summer-camp/all, and the full record is in the Summer Programs area. The same portal has tabs named "After School Care", "Spring Break Camp" and "Spring Studios". They were not opened in this run, and they may list studio days and fees this record marks as not published.
