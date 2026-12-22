@@ -1,7 +1,7 @@
 ---
 name: refreshbuilder
 title: /summer-refresh offers the Summer Schedule Builder to a school that does not have it yet
-status: not-implemented
+status: in-progress
 phases: 1
 created: 2026-12-22
 branch: feat/refresh-builder
