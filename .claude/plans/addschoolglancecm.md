@@ -366,12 +366,12 @@ changes. Two topics: `school-at-a-glance`, and one unit in `financial-aid-report
 
 ### Phase 2 — Locales
 
-- [ ] `npm run build` green (`check:live`, `check:runtime`, `check:dates`, `check:moneytext`)
-- [ ] `python3 scripts/check_figures.py --topic <topic>`; `npm run check:sepdrift -- --lang <code>`; `npm run check:digits` reviewed
-- [ ] `npm run i18n:leaks -- --lang <code>`: only documented keeps
-- [ ] `check_work_integrity.mjs` clean; hand spot-check in es and hi
-- [ ] Chrome with every card open: es, hi, fa at 1280; fa and ar at 390; spans in order in RTL; no English sentence left
-- [ ] `audit:daterender` and `audit:mobile` at default scope
+- [x] `npm run build` green (`check:live`, `check:runtime`, `check:dates`, `check:moneytext`)
+- [x] `python3 scripts/check_figures.py --topic <topic>`; `npm run check:sepdrift -- --lang <code>`; `npm run check:digits` reviewed
+- [x] `npm run i18n:leaks -- --lang <code>`: only documented keeps
+- [x] `check_work_integrity.mjs` clean; hand spot-check in es and hi
+- [x] Chrome with every card open: es, hi, fa at 1280; fa and ar at 390; spans in order in RTL; no English sentence left
+- [x] `audit:daterender` and `audit:mobile` at default scope
 
 ## Risks
 
@@ -429,3 +429,31 @@ Nothing is open, and nothing was fixed without a re-review.
 gained the Executive Director of Spiritual Life.
 
 **Before merging:** set the `newContent.ts` entry's `addedOn` to the real UTC merge date.
+
+### Phase 2 built 2026-12-22
+
+The user approved the English (2026-12-22) and Phase 2 ran in a fresh window, as planned.
+
+- **Splice:** 761 kept, 89 added, 0 dropped in School at a Glance per locale; Financial Aid gained
+  its one label (`680f6575`) with 0 dropped, not "at most one replaced", because the old label's
+  stamp is still extracted. es kept its old wording, which already said "aid budgets".
+- **Mission:** `1fbdef1b` has the same stamp as Carmel's Faith & Spiritual Life mission, so each
+  locale's shipped quote was copied byte for byte; nine translators did the other 88 units, one
+  per locale in its own scratch folder, applied centrally by stamp.
+- **Checks:** build green (`check:live`, `check:runtime`, `check:dates`, `check:moneytext` among
+  its gates); `check_figures.py` (both topics) and `check:sepdrift` clean in all nine;
+  `check:digits` 810 units, 0 to review; `check:fr`, `check:fa`, `check:hi`, `check:bidi`,
+  `check:currency`, `check:money`, `check:spans` pass; `i18n:leaks` shows only the five keeps
+  (Cognia, ACSI, Carmel Educational Foundation, Mission Forward, the motto), identical in all
+  nine; `check_work_integrity.mjs` clean at HEAD (before the commit it counted the splice growth,
+  as every earlier splice did). es and hi spot-checked by hand.
+- **Browser:** real Chrome, headless, every Glance card open, in all nine locales (es, hi, fa, fr,
+  it, te at 1280; fa, ar, bn, ht at 390): five cards, 0 overflow, no verify text, 0 of 19 year
+  spans out of order in fa and ar. The only English left is kept names.
+- **Audit scope:** the default scope widened to a full sweep because `newContent.ts` has no scope
+  rule, as in Phase 1, where the full mobile sweep already passed. `audit:daterender` and
+  `audit:mobile` (all nine locales, 320–390px) ran with `--since 2769123d`, the approved English,
+  which scopes them to the translated cards. Both pass.
+- **Design project:** `Home` re-captured at `64e63d32` (Carmel 12 areas, 609 source documents)
+  and verified byte for byte; `app-css/` unchanged; `As Built - Index.md` gained a refresh note.
+  The project has no Carmel school page. `design-sync.md` updated to eight schools.
