@@ -1,11 +1,11 @@
 ---
 name: prepsummerrefresh
 title: Charlotte Prep's Summer Programs roll from 2026 to 2027 (Catalog, Cost Planner, Compare cells and wiring, After School's summer box, Financial Aid's summer line)
-status: english-done
+status: implemented
 phases: 2
 created: 2026-12-22
 branch: feat/prep-summer-refresh
-prs: []
+prs: [623]
 ---
 
 # Charlotte Prep: summer 2026 → 2027 (`/summer-refresh`)
