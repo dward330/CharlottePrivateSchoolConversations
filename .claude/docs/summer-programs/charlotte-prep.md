@@ -1,6 +1,247 @@
 # Charlotte Preparatory School — Summer Programs
-> Distilled from 2 source document(s) in `source-material/summer-programs/charlotte-prep/`. Auto-extracted full text, lightly cleaned. Rebuilt 2026-11-20.
-**Documents:** Summer 2026 Costs, Summer Adventures 2026 Catalog
+> Distilled from 2 source document(s) in `source-material/summer-programs/charlotte-prep/`. Auto-extracted full text, lightly cleaned. Rebuilt 2026-12-22.
+**Documents:** Camp Catalog, Summer 2026 Costs
+
+
+---
+
+## Camp Catalog
+
+*Source file: `Charlotte Preparatory School - Summer Programs - Camp Catalog.md`*
+
+# Charlotte Preparatory School — Summer Programs — Camp Catalog 2027
+
+Everything on this page describes **summer 2027** unless a line says otherwise. The camp is
+"Summer Adventures at Prep", on the Boyce Road campus. The school's own summer page lists the
+whole season with prices, and its registration portal lists the same camps with descriptions.
+
+## Season & Facilities
+
+"Summer Adventures at Prep runs June 7 - July 30 and is closed on June 18 and July 5 - 9."
+
+| School's week number | Dates (2027) | Camp days |
+|---|---|---|
+| Week 1 | June 7–11 | Mon–Fri |
+| Week 2 | June 14–17 | Mon–Thu, four days (closed Friday, June 18) |
+| Week 3 | June 21–25 | Mon–Fri |
+| Week 4 | June 28 – July 2 | Mon–Fri |
+| (Week 5) | July 5–9 | Closed. The school skips this number |
+| Week 6 | July 12–16 | Mon–Fri |
+| Week 7 | July 19–23 | Mon–Fri |
+| Week 8 | July 26–30 | Mon–Fri |
+
+That is seven camp weeks, one of them four days long.
+
+- **Hours:** "Half-day camps run 9:00 a.m. - 12:00 p.m. or 1:00 - 4:00 p.m., and full-day camps run 9:00 a.m. - 4:00 p.m."
+- **Care window:** Before Care from 8:00 a.m., After Care to 5:00 p.m.
+- **Youngest campers:** "Early School Summer Camp starts at age 3, and Traditional & Specialty Camps start at age 5."
+- **Lunch and snacks:** "Lunch is included for full-day campers (including those registered for 2 half-day camps), and snacks are included for every camp."
+- **Enrollment caps on the portal, per listing:** Traditional 250; Young Adventurers full day 50, half day 30; each specialty camp 100; Before Care and After Care 50 each.
+
+## Camp Catalog
+
+45 rows and 35 different camps, Nike Soccer Camp included. One row is one camp, for one
+grade band, at one time of day and one price. The school's page prints 56 priced lines and
+states the seven Early School half-day weeks in a heading; the portal lists all 63.
+
+| # | Camp | School category | Grades (as printed) | Hours | Price per week | Weeks |
+|---|---|---|---|---|---|---|
+| 1 | Traditional Summer Camp | Traditional Camps | MK-8 | 9:00 a.m.–4:00 p.m. | $545 | June 7–11; June 21–25; June 28 – July 2; July 12–16; July 19–23; July 26–30 |
+| 2 | Traditional Summer Camp · four-day week | Traditional Camps | MK-8 | 9:00 a.m.–4:00 p.m. | $435 | June 14–17 |
+| 3 | Young Adventurers Summer Camp | Early School Camps | P-PP (rising Primary & TK) | 9:00 a.m.–4:00 p.m. | $510 | June 7–11; June 21–25; June 28 – July 2; July 12–16; July 19–23; July 26–30 |
+| 4 | Young Adventurers Summer Camp · four-day week | Early School Camps | P-PP (rising Primary & TK) | 9:00 a.m.–4:00 p.m. | $410 | June 14–17 |
+| 5 | Young Adventurers Summer Camp | Early School Camps | P-PP (rising Primary & TK) | 9:00 a.m.–12:00 p.m. | $265 | June 7–11; June 14–17; June 21–25; June 28 – July 2; July 12–16; July 19–23; July 26–30 |
+| 6 | Bluey & Bingo's Backyard Camp | Half-Day Specialty Camps | MK-1 | 9:00 a.m.–12:00 p.m. | $305 | June 7–11 |
+| 7 | Disney Extravaganza Camp | Half-Day Specialty Camps | MK-1 | 1:00–4:00 p.m. | $305 | June 7–11 |
+| 8 | Tennis Camp | Half-Day Specialty Camps | 1st-4th | 9:00 a.m.–12:00 p.m. | $305 | June 7–11; June 28 – July 2 |
+| 9 | Pokemon Camp | Half-Day Specialty Camps | 1st-4th | 1:00–4:00 p.m. | $305 | June 7–11 |
+| 10 | Soccer Skills Camp | Half-Day Specialty Camps | 3rd-8th | 9:00 a.m.–12:00 p.m. | $305 | June 7–11 |
+| 11 | Innovation & Design Camp | Half-Day Specialty Camps | 3rd-8th | 1:00–4:00 p.m. | $305 | June 7–11; July 19–23 |
+| 12 | Pirates & Fairies Camp | Half-Day Specialty Camps | MK-1 | 9:00 a.m.–12:00 p.m. | $305 | June 14–17 |
+| 13 | Science & Potions Camp | Half-Day Specialty Camps | MK-1 | 1:00–4:00 p.m. | $305 | June 14–17 |
+| 14 | Soccer Skills Camp | Half-Day Specialty Camps | 1st-4th | 9:00 a.m.–12:00 p.m. | $305 | June 14–17 |
+| 15 | Gemstones & Minerals Camp | Half-Day Specialty Camps | 1st-4th | 1:00–4:00 p.m. | $305 | June 14–17 |
+| 16 | Disc Golf Camp | Half-Day Specialty Camps | 3rd-8th | 9:00 a.m.–12:00 p.m. | $305 | June 14–17 |
+| 17 | SpaceX Camp | Half-Day Specialty Camps | 3rd-8th | 1:00–4:00 p.m. | $305 | June 14–17 |
+| 18 | Dreamworld Camp | Half-Day Specialty Camps | MK-1 | 9:00 a.m.–12:00 p.m. | $305 | June 21–25 |
+| 19 | Peppa Pig Adventures Camp | Half-Day Specialty Camps | MK-1 | 1:00–4:00 p.m. | $305 | June 21–25 |
+| 20 | Basketball Camp | Half-Day Specialty Camps | 1st-4th | 9:00 a.m.–12:00 p.m. | $305 | June 21–25 |
+| 21 | Lego World Camp | Half-Day Specialty Camps | 1st-4th | 1:00–4:00 p.m. | $305 | June 21–25 |
+| 22 | Innovation & Discovery Camp | Half-Day Specialty Camps | 3rd-8th | 9:00 a.m.–12:00 p.m. | $305 | June 21–25 |
+| 23 | Chess & Board Games Camp | Half-Day Specialty Camps | 3rd-8th | 1:00–4:00 p.m. | $305 | June 21–25; July 12–16 |
+| 24 | Moana & the Sea Camp | Half-Day Specialty Camps | MK-1 | 9:00 a.m.–12:00 p.m. | $305 | June 28 – July 2 |
+| 25 | Dinosaur Adventures Camp | Half-Day Specialty Camps | MK-1 | 1:00–4:00 p.m. | $305 | June 28 – July 2 |
+| 26 | Little Chefs Cooking Camp | Half-Day Specialty Camps | 1st-4th | 1:00–4:00 p.m. | $305 | June 28 – July 2 |
+| 27 | Pickleball Camp | Half-Day Specialty Camps | 3rd-8th | 9:00 a.m.–12:00 p.m. | $305 | June 28 – July 2 |
+| 28 | Nature & Exploration Camp | Half-Day Specialty Camps | 3rd-8th | 1:00–4:00 p.m. | $305 | June 28 – July 2 |
+| 29 | Jr. Veterinarians & Animals Camp | Half-Day Specialty Camps | MK-1 | 9:00 a.m.–12:00 p.m. | $305 | July 12–16 |
+| 30 | Bugs & Insects Camp | Half-Day Specialty Camps | MK-1 | 1:00–4:00 p.m. | $305 | July 12–16 |
+| 31 | Messy Art Camp | Half-Day Specialty Camps | 1st-4th | 9:00 a.m.–12:00 p.m. | $305 | July 12–16 |
+| 32 | Builders & Engineers Camp | Half-Day Specialty Camps | 1st-4th | 1:00–4:00 p.m. | $305 | July 12–16 |
+| 33 | Builders & Engineers Camp | Half-Day Specialty Camps | 3rd-8th | 9:00 a.m.–12:00 p.m. | $305 | July 12–16 |
+| 34 | Creative Movement & Yoga Camp | Half-Day Specialty Camps | MK-1 | 9:00 a.m.–12:00 p.m. | $305 | July 19–23 |
+| 35 | Ice Cream & Desserts Camp | Half-Day Specialty Camps | MK-1 | 1:00–4:00 p.m. | $305 | July 19–23 |
+| 36 | Marvel Superheroes Camp | Half-Day Specialty Camps | 1st-4th | 9:00 a.m.–12:00 p.m. | $305 | July 19–23 |
+| 37 | Jr. Veterinarians & Animals Camp | Half-Day Specialty Camps | 1st-4th | 1:00–4:00 p.m. | $305 | July 19–23 |
+| 38 | Volleyball, Soccer, & Cross Country Camp | Half-Day Specialty Camps | 3rd-8th | 9:00 a.m.–12:00 p.m. | $305 | July 19–23 |
+| 39 | Butterflies & Fireflies Camp | Half-Day Specialty Camps | MK-1 | 9:00 a.m.–12:00 p.m. | $305 | July 26–30 |
+| 40 | Gemstones & Minerals Camp | Half-Day Specialty Camps | MK-1 | 1:00–4:00 p.m. | $305 | July 26–30 |
+| 41 | Science & Potions Camp | Half-Day Specialty Camps | 1st-4th | 9:00 a.m.–12:00 p.m. | $305 | July 26–30 |
+| 42 | Dinosaur Adventures Camp | Half-Day Specialty Camps | 1st-4th | 1:00–4:00 p.m. | $305 | July 26–30 |
+| 43 | Volleyball & Cross Country Camp | Half-Day Specialty Camps | 3rd-8th | 9:00 a.m.–12:00 p.m. | $305 | July 26–30 |
+| 44 | Builders & Engineers Camp | Half-Day Specialty Camps | 3rd-8th | 1:00–4:00 p.m. | $305 | July 26–30 |
+| 45 | Nike Soccer Camp | Run by US Sports Camps; not in the school's table | Ages 6-13 | Half day 9:00am-12:00pm; full day 9:00am-4:00pm (see TO VERIFY 2) | $299 half day; $449 full day | June 28 – July 2; July 26–30 |
+
+In the four-day week, the specialty camps still cost $305 and the Early School half day still
+costs $265. Only the full-day Traditional and Young Adventurers prices drop that week.
+
+### What Each Camp Is
+
+Summarized from the portal's own descriptions.
+
+| Camp | What it is |
+|---|---|
+| Traditional Summer Camp | Games, crafts and outdoor exploration, weekly activities and off-campus field trips, plus dance parties, ice cream and snow cone pop-ups and picnic days. Lunch is included. |
+| Young Adventurers Summer Camp | Rising Primary and rising Transitional Kindergarten. Water play days, nature walks, arts and crafts, and field trips. Full-day campers have lunch and a rest period after it. Half-day carpool pickup is 12:00pm. "Campers must be fully toilet-independent to participate." |
+| Bluey & Bingo's Backyard Camp | Games from the show, themed crafts, storytelling, dramatic play and outdoor team challenges. |
+| Disney Extravaganza Camp | Themed games, crafts, storytelling, singalongs, trivia and prop making. |
+| Tennis Camp | Grip, footwork, forehands, backhands and volleys, with drills and match play. All skill levels. |
+| Pokemon Camp | Scavenger hunts, obstacle challenges, trading card strategy and character design. |
+| Soccer Skills Camp | Ball control, passing, defending and shooting, with drills and small-sided games. |
+| Innovation & Design Camp | STEM challenges: indoor roller coasters, flying drones and programming Sphero robots. |
+| Innovation & Discovery Camp | Word for word the same description as Innovation & Design Camp. |
+| Pirates & Fairies Camp | Treasure hunts, fairy houses, pirate-ship obstacle courses, and wand, hat and potion making. |
+| Science & Potions Camp | Hands-on chemistry: colored potions, volcanoes, slime and simple tests. |
+| Gemstones & Minerals Camp | Panning for gems, cracking geodes, growing crystals, testing minerals and making stone jewelry. |
+| Disc Golf Camp | Backhands, forehands and putting, target challenges and rounds. New and experienced players. |
+| SpaceX Camp | Building and launching model rockets, Mars rover landings and lunar habitats. |
+| Dreamworld Camp | Dreamcatchers, miniature fantasy villages, treasure quests, dramatic play and art. |
+| Peppa Pig Adventures Camp | Storytelling, singalongs, puppet crafts, scavenger hunts and outdoor games. |
+| Basketball Camp | Ball handling, shooting and defense, with scrimmages and contests. All experience levels. |
+| Lego World Camp | Daily building challenges: skyscrapers, rolling vehicles, miniature cities and mosaics. |
+| Chess & Board Games Camp | Chess tactics and board games, mini tournaments, and designing a board game to take home. |
+| Moana & the Sea Camp | Treasure hunts, navigation basics, water games, ocean science, crafts and dance. |
+| Dinosaur Adventures Camp | Digging for model fossils, casting footprints, egg hunts and mask making. |
+| Little Chefs Cooking Camp | Kitchen safety, measuring and cooking from scratch: cupcakes, pasta and smoothies. |
+| Pickleball Camp | Grip, dinking, serving and volleys, court position and doubles play. Beginners welcome. |
+| Nature & Exploration Camp | Plants, animal tracks and insects, shelter building and compass skills. |
+| Jr. Veterinarians & Animals Camp | Mock checkups on plush patients, pretend x-rays, animal anatomy and pet toys. |
+| Bugs & Insects Camp | Watching insects outdoors, building bug hotels and making insect models. |
+| Messy Art Camp | Splatter paint, tie dye, sculpting, paper mache and chalk murals. |
+| Builders & Engineers Camp | Bridges, marble roller coasters, towers, catapults, simple machines and woodworking crafts. |
+| Creative Movement & Yoga Camp | Yoga, dance sequences, balance games, breathing exercises and calming crafts. |
+| Ice Cream & Desserts Camp | Homemade ice cream, decorated cookies, parfaits and dessert-themed art. |
+| Marvel Superheroes Camp | Capes and shields, obstacle courses, mysteries, comic strips and team relays. |
+| Volleyball, Soccer, & Cross Country Camp | "Designed to support Middle School organized sports": practice with future teammates. |
+| Butterflies & Fireflies Camp | Butterfly life cycles, pollinator gardens, firefly lanterns and meadow scavenger hunts. |
+| Volleyball & Cross Country Camp | The same description as Volleyball, Soccer, & Cross Country Camp. |
+| Nike Soccer Camp | Soccer skills for all levels, run by US Sports Camps on the Charlotte Prep campus. Coed. |
+
+## Rates & Add-ons
+
+| Item | Five-day week | Four-day week (June 14–17) |
+|---|---|---|
+| Traditional Camp, full day, MK-8 | $545 | $435 |
+| Young Adventurers, full day, P-PP | $510 | $410 |
+| Young Adventurers, half day (9 a.m.-12 p.m.), P-PP | $265 | $265 |
+| Half-day specialty camp, morning or afternoon | $305 | $305 |
+| Before Care, 8:00–9:00 a.m. | $65 | $52 |
+| After Care, 4:00–5:00 p.m. | $65 | $52 |
+
+- **Both kinds of care:** "$65 per week for Before Care, $65 per week for After Care, or combo both for $20 discount". That is $110 for both in a five-day week (our arithmetic; the portal prints no total).
+- **Half-day campers:** the portal offers only Before Care with a morning camp, and only After Care with an afternoon camp.
+- **Two half-day specialty camps in one week** come to $610 (our arithmetic) and include lunch.
+- **Holiday discount:** "Take advantage of 10% off now through January 9, 2027 with promo code HOLIDAY10."
+- **Nike Soccer Camp:** half day $299, full day $449, paid to US Sports Camps. Its page adds: "Registration Fees are charged once per camper, per season." It gives no amount. Full-day campers get lunch.
+- **Academic help:** "Academic Support and Extension classes will also be offered during Camp for Grades K-8. More information to come later in January."
+
+### Kept from 2026 (user, 2026-12-22)
+
+- **Traditional Camp, half day: $275 a week in summer 2026** ($175 in that year's four-day week). The 2027 page says camps come "with full-day and half-day options", but neither the page nor the portal lists a half-day Traditional Camp. The user chose to keep the $275, labeled 2026. Its source is the 2026 brochure (see the Summer 2026 Costs record).
+
+## Registration & Policy
+
+- **How:** through Homeroom. "Charlotte Prep Students: Visit Homeroom and log in to automatically see your student's available activities based on their grade level. Other Students: Visit Homeroom to create your account, and then you will have access to enroll in our Summer Camp activities."
+- **Opened:** December 16, 2026 at 12:00 p.m. (the portal's enrollment window).
+- **Deadline:** "Online registration closes exactly 7 days before the start of the activity. Manual registration is only available the first day of camp, and a $50 administration fee applies for late registration."
+- **Refunds:** "Withdraw 14 or more days before the activity starts: full refund minus a $50 administration fee". "Withdraw 7 to 13 days before the activity starts: 50% refund". "Withdraw less than 7 days before the activity starts: no refund".
+- **Health forms:** no physical exam or immunization record is needed; "however, you should submit your child's allergy and medication information in your Homeroom account."
+- **Camp contact on the portal:** Justen Kirchner's school email address.
+
+## Sources & Where to Verify
+
+All read in Chrome on 2026-12-22.
+
+- Summer camp page (dates, slate, prices, FAQ): https://charlotteprep.org/community/summer-camp
+- Registration page (embeds the portal): https://charlotteprep.org/community/summer-camp/summer-camp-registration
+- Registration portal, all summer listings: https://www.homeroom.com/sites/charlotte-preparatory-school-charlotte/summer-camp/all
+- Nike Soccer Camp, run by US Sports Camps and linked from the school's page: https://www.ussportscamps.com/soccer/nike/nike-soccer-camp-charlotte-prep-school
+- 2026 brochure, for the one 2026 rate kept: https://issuu.com/charlottepreparatoryschool/docs/summer_adventures_2026
+
+### Items explicitly NOT PUBLISHED
+
+- A half-day Traditional Camp for 2027.
+- A registration fee. No page mentions one.
+- A sibling or multi-week discount, or financial aid for camp.
+- A late pick-up fee or policy.
+- A Junior Counselor program. It was offered in 2026 at $300 a week.
+- Names, times and prices for the Academic Support and Extension classes, due in January 2027. They would follow 2026's Midsummer Tune-Up tutoring.
+- Whether the printed grades are the current grade or the rising grade (see TO VERIFY 3).
+
+### TO VERIFY
+
+1. **Traditional Camp, week 2.** The school's page and the portal's title print "June 14-18". The page also says camp is closed June 18, and the portal's own dates for that listing are June 14 to June 17. The price drops to $435. We read it as June 14–17.
+2. **Nike full-day hours.** The dates-and-prices list says 9:00am-4:00pm. The Camp Info section of the same page says "9:00am-3:00pm (Friday check out is at 12pm for all campers)".
+3. **Grade labels.** The page's "P-PP" is the current grade: the portal describes the same camp as "Rising Primary and rising Transitional Kindergarten". For "MK-8" the portal prints "TK - 8", and for "MK-1" it prints "TK - 1". The other bands (1st-4th, 3rd-8th) match. Neither source says whether those bands mean the current or the rising grade.
+4. **Holiday code end date.** The page says "through January 9, 2027". The portal says "before January, 9 2027".
+5. **Registration close.** The FAQ closes each camp 7 days before it starts. The portal's season window ends June 1, 2027.
+6. **Before Care in week 4.** The portal offers a "Week 3: Before Care" option on the week 4 Moana & the Sea listing. It looks like a mislabel.
+
+## Method
+
+### Transcription 2027 (/summer-refresh, 2026-12-22)
+
+- **Season call:** the user chose to roll from 2026 to 2027 on 2026-12-22. Other calls that day: keep the 2026 half-day Traditional rate, tagged 2026; remove the 2026 rule that Extended-Day children are not enrolled automatically; keep "Innovation & Design Camp" and "Innovation & Discovery Camp" as two names.
+- **How it was read:** in Chrome. The slate came from the page's table, and the FAQ from its opened panels. All 63 portal listings were opened one at a time for their descriptions, dates and withdrawal terms. Care prices came from the options dialog on five listings (weeks 1, 2 and 4; full day, morning and afternoon). Nothing was added to a cart and no account was made.
+- **Check:** a script compared the transcription with both live sources, both ways, on name, week, time of day, grades and price. The page matched 56 of 56 and the portal 63 of 63. Weekdays were computed: every week starts on a Monday, and June 18, 2027 is a Friday.
+- **Counts by script:** 45 rows, 35 names, 42 specialty listings (six a week for seven weeks) under 32 names.
+- **No 2027 brochure:** the school's Issuu page listed none on 2026-12-21. Its newest camp document is summer_adventures_2026.
+- **Citation census, the four summer URLs the app cited:** the Issuu brochure is live and is a 2026 document. The Nike page is live and now shows 2027. The other two are Wayback captures of https://charlotteprep.org/community/summer-camp-registration and https://charlotteprep.org/community/summer-camp/summer-camp-brochure, and both live pages are 404. A 2027 roll no longer needs either capture. One capture was tried and did not finish loading.
+- **Pages that moved:** https://charlotteprep.org/community/summer-camp was a 404 on 2026-10-19 and is now the 2027 page. https://charlotteprep.org/summer redirects to it. The site map lists no other summer page.
+- **Old season:** the full 2026 catalog tables are in git at commit af32b912, in the file "Charlotte Preparatory School - Summer Programs - Summer Adventures 2026 Catalog.md", which this record replaces.
+- **Names:** no student is named. A family review on the Nike page names a child, and it was not copied.
+
+### Transcription 2026 (superseded, kept for the record)
+
+**Retrieved:** 2026-10-19. Every quotation and figure above is copied from the sources below; nothing is estimated.
+
+**Sources**
+
+- Registration form, Wayback capture of 2026-02-26: https://web.archive.org/web/20260226113337/https://charlotteprep.org/community/summer-camp-registration (page title "Summer Adventures Signup"). Fetched raw with the id_ flag and text extracted locally from the HTML; the form's option labels carry every camp, grade band, week and price.
+- Brochure landing page, Wayback capture of 2026-02-26: https://web.archive.org/web/20260226113216/https://charlotteprep.org/community/summer-camp/summer-camp-brochure. It holds only the line "Registration ends on Friday, May 29, 2026" and an embedded Issuu reader (d=summer_adventures_2026).
+- Brochure, Issuu: https://issuu.com/charlottepreparatoryschool/docs/summer_adventures_2026 — "Summer Adventures 2026", 12 pages, Issuu upload id 251212162137 (December 12, 2025). The reader3_4.json manifest returned AccessDenied, so the page images were fetched directly as https://image.isu.pub/251212162137-c85be673e78b017aa310cfa0ad618b4e/jpg/page_N.jpg (N = 1–12) with the header Referer: https://issuu.com/. No OCR tool was installed, so all 12 pages were read visually and transcribed by hand. Pages: 1 cover (2026 Camp Dates June 8 to July 31); 2 photos; 3 contents; 4 Young Adventurers; 5 Traditional; 6 Specialty; 7 Athletic Adventurers; 8 Midsummer Tune-Up Tutoring; 9 Extended-Day Care and Junior Counselor; 10 Pricing for All Camps; 11 FAQ; 12 Registration.
+- Nike Soccer Camp (third party, US Sports Camps): live page https://www.ussportscamps.com/soccer/nike/nike-soccer-camp-charlotte-prep-school (2026 dates, ages, hours, lunch, location; "This camp currently has no active sessions" on 2026-10-19), and its Wayback capture of 2026-02-26 https://web.archive.org/web/20260226113415/https://www.ussportscamps.com/soccer/nike/nike-soccer-camp-charlotte-prep-school for prices.
+- 2025 comparison (not shown in the body): Wayback capture of 2024-11-24 https://web.archive.org/web/20241124043933/https://charlotteprep.org/community/summer-camp/ — the 2025 slate had six weeks (June 9 – July 25, 2025), Traditional Camp at $450 full day / $250 half day, themed camps at $475–$975, a $250 Junior Counselor rate, and before/after care at $50 per week. A 9-page summer_camp_brochure_2025 also exists on Issuu.
+
+**Live-site status (2026-10-19).** /community/summer-camp, /community/summer-camp-registration, /community/summer-camp/summer-camp-brochure and /student-life/summer-camp all return 404. /summer and /camp both 301-redirect to /community/summer-camp, which 404s. The 178-URL sitemap (https://charlotteprep.org/cache/sitemap.xml.gz) contains no camp page. The home page has no summer-camp mention.
+
+**Summer 2027 check.** Nothing found. Checked: the live site and sitemap above; the Issuu account listing (https://issuu.com/charlottepreparatoryschool), whose only camp documents are summer_camp_brochure_2025 and summer_adventures_2026; and a Wayback CDX listing for charlotteprep.org (2,898 URL keys, plus per-path listings for community/summer-camp*, student-life/summer-camp* and uploads/files/summer*). The latest camp captures are from 2026-02-26.
+
+**Camp hours: resolved.** The sweep had inferred about 9–4, while a Macaroni Kid listing said 8–4. The brochure FAQ (page 11) settles it: Full Day 9:00 a.m.–4:00 p.m., with Before Care from 8:00 a.m. The 8–4 figure most likely folds in Before Care. Macaroni Kid was not re-fetched; it is no longer needed.
+
+**Corrections to the indicative sweep**
+
+- The week of June 29 – July 3 is a closed week, and the seven weeks skip it. The only 4-day week is June 15–18 (closed June 19).
+- Traditional Camp's grade band is MK-8 in the brochure but K-7 on the form; the sweep had K–7 only.
+- Specialty and athletic grade bands are K-8 on the form but MK–8 in the brochure (specialty only); the brochure gives no athletic grades.
+- The sweep did not record the brochure's Master Makers: LEGO Engineering (Week 5), which the form drops.
+- Kidokinetics runs twice (June 15–18 and July 13–17), not once.
+- The Week 3 specialty dates read "June 22-27" on the form and page 10 of the brochure, but "June 22–26" on brochure page 6.
+- Prices: see the conflict notes on the Summer 2026 Costs page. The brochure and the form disagree in several cells, and the sweep had read only the form.
+
+**Confirmed not published** (searched: both 2026 captures, all 12 brochure pages, the 178-URL sitemap, the CDX listing): swim instruction; camper ratios and capacity; which athletic camps were vendor-run (only "several"); a sibling or multi-week discount; camp financial aid; a late-pickup policy; any 2027 programme.
+
+**No minor names** appear in this file. Adults are named only in their professional roles: Mickey Stone (camp contact) and Prince Ojok (Nike camp director, a third-party employee).
 
 
 ---
@@ -11,7 +252,7 @@
 
 # Charlotte Preparatory School — Summer Programs — Summer 2026 Costs
 
-Every price on this page is for **summer 2026** (seven weeks, June 8 – July 31, 2026). No summer 2027 prices had been published as of October 19, 2026.
+Every price on this page is for **summer 2026** (seven weeks, June 8 – July 31, 2026). **This is last season's price list.** The school has since posted summer 2027, and those prices are in the Camp Catalog record. This page is kept as the source for one 2026 rate the app still shows, the $275 half-day Traditional Camp week.
 
 The school published its 2026 prices in two places, and they do not always match:
 
@@ -195,197 +436,9 @@ Conclusion: the brochure is the more internally consistent regular price list, a
 
 **For comparison, summer 2025 rates** (Wayback capture of 2024-11-24, https://web.archive.org/web/20241124043933/https://charlotteprep.org/community/summer-camp/): Traditional Camp $450 full day / $250 half day; themed camps $475 (Lego/STEM, Theatre, MasterChef Jr.), $575 (Field Trip Camp, grades 5-8) and $975 (A.I. Pioneers, grades 5-8); Junior Counselor $250; before/after care $50 per week. Traditional full day therefore rose from $450 (2025) to $525 (2026 brochure).
 
+### Re-verification 2026-12-22 (/summer-refresh)
 
----
-
-## Summer Adventures 2026 Catalog
-
-*Source file: `Charlotte Preparatory School - Summer Programs - Summer Adventures 2026 Catalog.md`*
-
-# Charlotte Preparatory School — Summer Programs — Summer Adventures 2026 Catalog
-
-Everything on this page describes **summer 2026**. Charlotte Prep's camp, "Summer Adventures at Prep", ran seven weeks from June 8 to July 31, 2026 on the Boyce Road campus. The school's summer pages have since been taken down, and no summer 2027 camp had been announced as of October 19, 2026. The record below comes from the school's own 2026 camp brochure and its 2026 registration form, both preserved online.
-
-### Who the 2026 Camp Was For
-
-The school's FAQ says camp was "Open to all students PK-8" — not only Charlotte Prep families. The registration form asked "Does your child currently attend Charlotte Prep?" and, if not, which school the child attends.
-
-The camp was organised into four families of camps, plus a teen helper programme:
-
-- **Young Adventurers** — rising Primary and Transitional Kindergarten (the youngest campers, roughly ages 3 to 5)
-- **Traditional Camp** — classic day camp, full or half day
-- **Specialty Camps** — one week-long themed camp each week, full day only
-- **Athletic Adventurers** — one sports camp each week, full day only (except the Nike Soccer Camp, which is run separately)
-- **Junior Counselor Program** — rising or graduated 8th graders
-
-The brochure called Young Adventurers and Athletic Adventurers new for 2026: "This year, we are proud to offer our Young Adventurers camps for our youngest campers and our Athletic Adventurers camps for those campers seeking a sporty summer experience."
-
-### Camp Hours
-
-From the brochure FAQ, verbatim:
-
-- **Full Day:** 9:00 a.m.–4:00 p.m.
-- **Half Day (morning):** 9:00 a.m.–12:00 p.m.
-- **Half Day (afternoon):** 1:00–4:00 p.m.
-
-Half-day families chose AM or PM on the registration form. Optional Before Care ran 8:00–9:00 a.m. and After Care 4:00–5:00 p.m., at extra cost (see the Summer 2026 Costs page).
-
-### The Seven Weeks of Summer 2026
-
-Camp was closed on June 19 (Juneteenth) and for the whole week of June 29 to July 3. In the school's words: "Please note that the camp is closed on June 19 and from June 29 to July 3."
-
-| Week | Dates (2026) | Days | Specialty camp | Athletic camp |
-|---|---|---|---|---|
-| Week 1 | June 8–12 | Mon–Fri | Art Explorers Workshop | Amazing Athletes |
-| Week 2 | June 15–18 | Mon–Thu (4-day week) | Rhythm & Beats Music | Kidokinetics |
-| Week 3 | June 22–26 | Mon–Fri | Broadway Bound Juniors | Nike Soccer (separate registration) |
-| — | June 29 – July 3 | Closed | — | — |
-| Week 4 | July 6–10 | Mon–Fri | GameMakers Coding Camp | Basketball |
-| Week 5 | July 13–17 | Mon–Fri | Master Makers: LEGO Engineering (brochure only — see note) | Kidokinetics |
-| Week 6 | July 20–24 | Mon–Fri | Quantum Creators Camp | Volleyball |
-| Week 7 | July 27–31 | Mon–Fri | Junior Gourmet Cooking Lab | Nike Soccer (separate registration) |
-
-Young Adventurers, Traditional Camp and the Junior Counselor Program ran in **all seven weeks**.
-
-**Note on Week 5:** the December 2025 brochure lists Master Makers: LEGO Engineering (rising MK–5, $550) for July 13–17. The registration form captured on February 26, 2026 does **not** offer it — its only Week 5 specialty option is Kidokinetics. Whether the LEGO camp ran is not published.
-
-### Young Adventurers (Rising Primary and TK)
-
-"Designed for campers to grow in curiosity through play, imagination, and hands-on exploration in a warm, nurturing environment."
-
-- "Each week features exciting themed activities, including water days, nature walks, creative arts and crafts, and fun-filled field trips that spark curiosity and wonder."
-- "A quiet nap time is offered to help our youngest adventurers recharge."
-- Full-day and half-day options; full-day camps include lunch.
-- The registration form labels it "Young Adventurers (ES P/TK)" — Early School Primary and Transitional Kindergarten.
-- The school held a Young Adventurers Camp Information Meeting on January 22 (2026) at 5:30 p.m. in the Lower School cafeteria, "The Lair."
-
-### Traditional Camp
-
-"Campers will experience the classic summer camp vibe with games, crafts, and outdoor adventures packed with variety, excitement, and memorable adventures!"
-
-- "Each week features engaging activities and off-campus field trips, along with special surprises such as karaoke parties, ice cream and snow cone pop-ups, picnic days, and more."
-- Full-day and half-day options.
-- Traditional campers could add the optional Midsummer Tune-Up tutoring sessions (see below).
-
-**Grade band — two school sources disagree.** The brochure says "Rising MK-8 Students" and the FAQ says "All rising MK-8 students are eligible to sign up for traditional summer camps." The registration form lists every Traditional Camp week as "Traditional Camp (K-7)". Rising 8th graders were offered the Junior Counselor Program instead on that form. Both are recorded here; the form is the later document.
-
-### Specialty Camps
-
-"Dive into passions like science, art, coding, or drama through immersive, week-long experiences designed to spark creativity, curiosity, and hands-on learning." The brochure states: "All Specialty Camps are Full-Day Camps."
-
-| Camp | Week (2026) | Rising grades (brochure) | Grades (registration form) | What it is, per the brochure |
-|---|---|---|---|---|
-| Art Explorers Workshop | June 8–12 | MK–8 | K-8 | A creative-arts camp |
-| Rhythm & Beats Music | June 15–18 | MK–8 | K-8 | A music camp |
-| Broadway Bound Juniors | June 22–26 | MK–8 | K-8 | A "performing arts camp" |
-| GameMakers Coding Camp | July 6–10 | 2–8 | 2-8 | Coding — "Bring ideas to life" |
-| Master Makers: LEGO Engineering | July 13–17 | MK–5 | not on the form | "Explore cutting-edge science" |
-| Quantum Creators Camp | July 20–24 | 2–6 | 2-6 | "Quantum Creators Advanced STEM" |
-| Junior Gourmet Cooking Lab | July 27–31 | MK–8 | K-8 | "Campers can whip up delicious dishes" |
-
-The brochure's pricing table on page 10 dates Broadway Bound Juniors "June 22–27", and the registration form reads "June 22-27 Broadway Bound Juniors". Page 6 of the same brochure says June 22–26. The 27th is a Saturday, so June 22–26 is almost certainly meant.
-
-### Athletic Adventurers
-
-"Build confidence and skills through sports and fitness with an action-packed summer filled with movement, teamwork, and fun." The brochure states: "All Athletic Adventures Camps are Full-Day Camps (except Nike Soccer Camp)."
-
-| Camp | Week (2026) | Grades (registration form) | Detail |
-|---|---|---|---|
-| Amazing Athletes | June 8–12 | K-8 | A "multi-sports program" |
-| Kidokinetics | June 15–18 | K-8 | "Sports and physical education enrichment"; 4-day week |
-| Nike Soccer Camp | June 22–26 | ages 6–13 (provider's page) | Run by US Sports Camps; register on their site |
-| Basketball Camp | July 6–10 | K-8 | — |
-| Kidokinetics | July 13–17 | K-8 | Full 5-day week |
-| Volleyball Camp | July 20–24 | K-8 | — |
-| Nike Soccer Camp | July 27–31 | ages 6–13 (provider's page) | Run by US Sports Camps; register on their site |
-
-The brochure says grade levels are given in "individual camp descriptions", but it prints none for the athletic camps; the grades above come from the registration form.
-
-**Who runs them.** The school says: "In addition to Charlotte Prep coaches, several of our Athletic Adventures Camps will be hosted by local and national vendors." Amazing Athletes and Kidokinetics carry outside "Click Here for More Info" links in the brochure. The school does not say which camps its own coaches ran.
-
-### Nike Soccer Is a Separate Camp
-
-The Nike Soccer Camp used Charlotte Prep's campus but was **not** part of Summer Adventures registration. It was run by US Sports Camps, and families registered on that company's website: https://www.ussportscamps.com/soccer/nike/nike-soccer-camp-charlotte-prep-school
-
-Per the provider's page (2026 season):
-
-- Dates: June 22-26, 2026 and July 27-31, 2026 (Mon-Fri)
-- Ages 6-13, coed
-- Half-Day Hours: 9:00am-12:00pm; Day Camp Hours: 9:00am-3:00pm
-- "Lunch is NOT included"
-- Held at Founders Field, with check-in in the Charlotte Preparatory School parking lot
-- Camp Director: Prince Ojok
-
-Prices for this camp are on the Summer 2026 Costs page.
-
-### Midsummer Tune-Up Tutoring
-
-An optional add-on of short morning academic sessions. The brochure: "When registering for a Traditional Camp, families may choose to add morning academic sessions to enrich their camper's day. All tutoring sessions are run by Charlotte Prep teachers and will consist of small groups of 6 or less students, ensuring personalized, focused attention."
-
-| Session | Time | Rising MK–2nd Grade (Monday–Wednesday) | Rising 3rd–5th Grade (Thursday–Friday) |
-|---|---|---|---|
-| Session 1 | 9:00–9:50 a.m. | Literacy & Reading Adventures | Reading & Writing Workshop |
-| Session 2 | 10:00–10:50 a.m. | Math Explorers | Math Challenges |
-| Session 3 | 11:00–11:50 a.m. | Social Skills & Teamwork | Critical Thinking & Strategy |
-
-"NOTE: All sessions include a 10-minute break."
-
-### Junior Counselor Program
-
-"Rising or graduated 8th graders can participate in The Junior Counselor Program. This program offers our older campers leadership opportunities and hands-on experience, while they assist counselors with the younger campers in our Traditional Camps."
-
-"Please note that there are limited spots available and these positions may require an interview."
-
-### Lunch and Snacks
-
-"All full-time campers will enjoy free lunch daily in our new state-of-the-art cafeteria, 'The Lair.' Snack will also be provided to all campers in the morning and the afternoon." Half-day campers get the snacks but not lunch.
-
-### Registration for 2026
-
-- Registration was an online form on the school's website, paid by credit or debit card.
-- "Registration ends on Friday, May 29, 2026."
-- Children in the school-year Extended-Day Program were **not** automatically enrolled: "the Extended-Day Program no longer includes registration for Summer Adventures at Prep. All current Extended-Day students MUST be registered for camp through the registration website."
-- Questions went to camp contact Mickey Stone, mstone@charlotteprep.org.
-
-### What Summer 2026 Did Not Publish
-
-- Swimming: the brochure mentions "water days" for Young Adventurers but no swim lessons or pool.
-- Camper-to-counselor ratios, and the number of places per camp. The only group size published is the tutoring "6 or less".
-- Which Athletic Adventurers camps were run by Charlotte Prep coaches and which by outside vendors.
-- Grade bands for the athletic camps in the brochure itself.
-- Any summer 2027 programme.
-
-## Method
-
-**Retrieved:** 2026-10-19. Every quotation and figure above is copied from the sources below; nothing is estimated.
-
-**Sources**
-
-- Registration form, Wayback capture of 2026-02-26: https://web.archive.org/web/20260226113337/https://charlotteprep.org/community/summer-camp-registration (page title "Summer Adventures Signup"). Fetched raw with the id_ flag and text extracted locally from the HTML; the form's option labels carry every camp, grade band, week and price.
-- Brochure landing page, Wayback capture of 2026-02-26: https://web.archive.org/web/20260226113216/https://charlotteprep.org/community/summer-camp/summer-camp-brochure. It holds only the line "Registration ends on Friday, May 29, 2026" and an embedded Issuu reader (d=summer_adventures_2026).
-- Brochure, Issuu: https://issuu.com/charlottepreparatoryschool/docs/summer_adventures_2026 — "Summer Adventures 2026", 12 pages, Issuu upload id 251212162137 (December 12, 2025). The reader3_4.json manifest returned AccessDenied, so the page images were fetched directly as https://image.isu.pub/251212162137-c85be673e78b017aa310cfa0ad618b4e/jpg/page_N.jpg (N = 1–12) with the header Referer: https://issuu.com/. No OCR tool was installed, so all 12 pages were read visually and transcribed by hand. Pages: 1 cover (2026 Camp Dates June 8 to July 31); 2 photos; 3 contents; 4 Young Adventurers; 5 Traditional; 6 Specialty; 7 Athletic Adventurers; 8 Midsummer Tune-Up Tutoring; 9 Extended-Day Care and Junior Counselor; 10 Pricing for All Camps; 11 FAQ; 12 Registration.
-- Nike Soccer Camp (third party, US Sports Camps): live page https://www.ussportscamps.com/soccer/nike/nike-soccer-camp-charlotte-prep-school (2026 dates, ages, hours, lunch, location; "This camp currently has no active sessions" on 2026-10-19), and its Wayback capture of 2026-02-26 https://web.archive.org/web/20260226113415/https://www.ussportscamps.com/soccer/nike/nike-soccer-camp-charlotte-prep-school for prices.
-- 2025 comparison (not shown in the body): Wayback capture of 2024-11-24 https://web.archive.org/web/20241124043933/https://charlotteprep.org/community/summer-camp/ — the 2025 slate had six weeks (June 9 – July 25, 2025), Traditional Camp at $450 full day / $250 half day, themed camps at $475–$975, a $250 Junior Counselor rate, and before/after care at $50 per week. A 9-page summer_camp_brochure_2025 also exists on Issuu.
-
-**Live-site status (2026-10-19).** /community/summer-camp, /community/summer-camp-registration, /community/summer-camp/summer-camp-brochure and /student-life/summer-camp all return 404. /summer and /camp both 301-redirect to /community/summer-camp, which 404s. The 178-URL sitemap (https://charlotteprep.org/cache/sitemap.xml.gz) contains no camp page. The home page has no summer-camp mention.
-
-**Summer 2027 check.** Nothing found. Checked: the live site and sitemap above; the Issuu account listing (https://issuu.com/charlottepreparatoryschool), whose only camp documents are summer_camp_brochure_2025 and summer_adventures_2026; and a Wayback CDX listing for charlotteprep.org (2,898 URL keys, plus per-path listings for community/summer-camp*, student-life/summer-camp* and uploads/files/summer*). The latest camp captures are from 2026-02-26.
-
-**Camp hours: resolved.** The sweep had inferred about 9–4, while a Macaroni Kid listing said 8–4. The brochure FAQ (page 11) settles it: Full Day 9:00 a.m.–4:00 p.m., with Before Care from 8:00 a.m. The 8–4 figure most likely folds in Before Care. Macaroni Kid was not re-fetched; it is no longer needed.
-
-**Corrections to the indicative sweep**
-
-- The week of June 29 – July 3 is a closed week, and the seven weeks skip it. The only 4-day week is June 15–18 (closed June 19).
-- Traditional Camp's grade band is MK-8 in the brochure but K-7 on the form; the sweep had K–7 only.
-- Specialty and athletic grade bands are K-8 on the form but MK–8 in the brochure (specialty only); the brochure gives no athletic grades.
-- The sweep did not record the brochure's Master Makers: LEGO Engineering (Week 5), which the form drops.
-- Kidokinetics runs twice (June 15–18 and July 13–17), not once.
-- The Week 3 specialty dates read "June 22-27" on the form and page 10 of the brochure, but "June 22–26" on brochure page 6.
-- Prices: see the conflict notes on the Summer 2026 Costs page. The brochure and the form disagree in several cells, and the sweep had read only the form.
-
-**Confirmed not published** (searched: both 2026 captures, all 12 brochure pages, the 178-URL sitemap, the CDX listing): swim instruction; camper ratios and capacity; which athletic camps were vendor-run (only "several"); a sibling or multi-week discount; camp financial aid; a late-pickup policy; any 2027 programme.
-
-**No minor names** appear in this file. Adults are named only in their professional roles: Mickey Stone (camp contact) and Prince Ojok (Nike camp director, a third-party employee).
+Summer 2027 is live at https://charlotteprep.org/community/summer-camp and every 2027 price is in "Charlotte Preparatory School - Summer Programs - Camp Catalog.md". The user chose to keep the $275 half-day Traditional Camp week, labeled as a 2026 rate, because no 2027 page lists a half-day Traditional Camp. The brochure it comes from, https://issuu.com/charlottepreparatoryschool/docs/summer_adventures_2026, was still live on 2026-12-22. No other price on this page is shown in the app after the 2027 roll.
 
 
 ---
@@ -394,6 +447,11 @@ An optional add-on of short morning academic sessions. The brochure: "When regis
 
 - https://charlotteprep.org/admissions/tuition-fees
 - https://charlotteprep.org/cache/sitemap.xml.gz
+- https://charlotteprep.org/community/summer-camp
+- https://charlotteprep.org/community/summer-camp-registration
+- https://charlotteprep.org/community/summer-camp/summer-camp-brochure
+- https://charlotteprep.org/community/summer-camp/summer-camp-registration
+- https://charlotteprep.org/summer
 - https://image.isu.pub/251212162137-c85be673e78b017aa310cfa0ad618b4e/jpg/page_N.jpg
 - https://issuu.com/
 - https://issuu.com/charlottepreparatoryschool
@@ -402,4 +460,5 @@ An optional add-on of short morning academic sessions. The brochure: "When regis
 - https://web.archive.org/web/20260226113216/https://charlotteprep.org/community/summer-camp/summer-camp-brochure
 - https://web.archive.org/web/20260226113337/https://charlotteprep.org/community/summer-camp-registration
 - https://web.archive.org/web/20260226113415/https://www.ussportscamps.com/soccer/nike/nike-soccer-camp-charlotte-prep-school
+- https://www.homeroom.com/sites/charlotte-preparatory-school-charlotte/summer-camp/all
 - https://www.ussportscamps.com/soccer/nike/nike-soccer-camp-charlotte-prep-school
