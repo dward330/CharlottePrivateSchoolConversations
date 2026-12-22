@@ -8,7 +8,9 @@ description: >
   works out one of three outcomes: the school has posted a new season (a season roll, always
   put to the user; a Schedule Builder school's Catalog, Cost Planner and builder roll together
   or not at all), the current season's facts changed (a same-season correction), or nothing
-  changed. Checks every summer surface against what it read (the Camp Catalog, the Cost
+  changed. For a school without the Summer Schedule Builder, it offers to assess the builder
+  on the same slate: a GO joins the same plan, and a NO-GO is recorded in the research record.
+  Checks every summer surface against what it read (the Camp Catalog, the Cost
   Planner, the builder data, the four summer Compare cells and their row notes, the Compare
   category wiring, After School's summer box, the Financial Aid hidden-cost summer line,
   School at a Glance acreage, every summer citation, and any other card that restates the
@@ -25,8 +27,8 @@ description: >
 # /summer-refresh — from a school's live summer pages to a refresh plan
 
 The flow is **school → survey → read what the app holds → read the live pages → the season
-question → transcribe or diff → every surface against it → dropped-fact walk → records →
-report → `/plan` → `/implement`**.
+question → the builder question (a school without it) → transcribe or diff → every surface
+against it → dropped-fact walk → records → report → `/plan` → `/implement`**.
 
 It distills five summer refreshes that were done by hand, four of them inside Schedule
 Builder plans. Read their Part A and Implementation notes when a case here is unclear:
@@ -47,9 +49,10 @@ restate it, and each refresh above rediscovered them by hand. A stale season is 
 visible kind of stale on the page: a parent planning summer 2027 sees 2026 dates and prices.
 
 **Division of labor.** This skill owns every season roll and same-season correction of the
-summer area, a builder school's builder data included. `/summer-schedule-builder` only adds
-the builder to a school that lacks it, and its Step 3 transcription rules and Step 4 shape
-table are used here by reference.
+summer area, a builder school's builder data included. It also offers the builder to a school
+that lacks it (Step 4b), scored by `/summer-schedule-builder` Steps 3–5, whose transcription
+rules and shape table are used here by reference. `/summer-schedule-builder` remains the way
+in when no refresh is wanted, and a school that already has the builder is refreshed here.
 
 ## Hard constraints
 
@@ -266,9 +269,56 @@ Offer these options, with their consequences written out:
    project first, a `node --test` case per new rule, and every other builder school's totals
    unchanged. Say which shape rows fail.
 
-For a non-builder school, the shape check does not apply. When a non-builder school's new
-season looks like a builder candidate (every row priced, week-long sessions), say so in the
-report as a suggestion for `/summer-schedule-builder`, and nothing more.
+Option 3's shape check is for builder schools. For a school without the builder, Step 4b asks
+whether to assess it.
+
+## Step 4b — The builder question
+
+**When it applies.** The school has a `catalog` and a `costPlanner` but no `scheduleBuilder`
+(the survey says which). The season the cards will show after this run must be one the builder
+may be built on: the coming summer, or the newest season published up to two summers back, the
+rule both skills share. So it is **not offered when the user chose "Wait"** in Step 4 while the
+next season is posted: `/summer-schedule-builder` never builds on a past season once the coming
+one is posted. The report says the builder can be assessed when the roll happens. A school with
+no Cost Planner never reaches this step.
+
+**Ask, never assume.** One `AskUserQuestion`, asked once, here: **"Assess the Schedule Builder
+too (Recommended)"** or **"Skip the builder"**. It is asked whatever Step 5 later finds: a
+season roll, a same-season correction or no differences.
+
+**The extra facts the builder needs.** Step 5 already transcribes by `/summer-schedule-builder`
+Step 3's rules. On "Assess", make sure this skill's Step 3 reading of the live pages also
+holds the following. Read them in Chrome now, since Step 3 is already done:
+
+- every session's camp days, and each row's block (morning, afternoon, full day or its own
+  hours) in each session;
+- the lunch rule, verbatim, and every lunch option with its price;
+- the registration fee and whether it is per family, per camper or not stated;
+- short-week care rates, and a combined-care rate if published;
+- the date age is counted on, if the school publishes one.
+
+**Scoring waits for Step 5**, which transcribes or diffs the slate the score counts. At the end
+of Step 5, score it by `/summer-schedule-builder` Steps 4–5: print its counts and each
+shape-table row as fits or gap. Then:
+
+- **GO:** ask **"Include the builder in this plan (Recommended)"** or **"Leave it out"**.
+- **GO with engine work:** ask **"Include with engine work"** or **"Leave it out"**. Including
+  it means the UX-design standard in `CLAUDE.md` (the design project first), a `node --test`
+  case per new rule, and every other builder school's totals unchanged, as
+  `/summer-schedule-builder` Step 4 says.
+- **NO-GO:** no question. Record it (Step 8) and report it plainly, with what would turn it
+  into a GO.
+
+**Worked example: Charlotte Prep, 2026-12-22 (plan `prepsummerrefresh`).** A NO-GO on its 2027
+slate. The five gaps:
+
+- no grade label fit the builder's grade model (rising Primary sits below TK);
+- the Nike camp is listed by age;
+- care is $52 a week in the four-day week;
+- lunch is included and never sold;
+- no registration fee is published.
+
+Listing by age instead did not help: only starting ages are published.
 
 ## Step 5 — Transcribe or diff
 
@@ -293,7 +343,10 @@ each fact:
 | **DISAGREEING** | two of the school's own pages state it two ways. Both recorded, never resolved |
 
 **With no differences**, say so in one line ("No differences: <School>'s summer data matches
-its live pages as of <date>.") and stop. There is nothing to plan.
+its live pages as of <date>.") and stop, unless Step 4b's answer was "Assess". Then score the
+builder first, as below. A NO-GO or "Leave it out" ends the run, with the assessment recorded
+(Step 8). An included GO plans the builder alone. When the run ends with no plan, the report
+names the uncommitted record (Step 8).
 
 Both modes, by script:
 
@@ -308,6 +361,8 @@ Both modes, by script:
   distinct names, so the split costs nothing there.
 - **Count rows, distinct names (after the split suffix), camp-week offerings and weeks.**
   These feed the Catalog intro and the Compare cells.
+
+**Then score the builder**, if Step 4b's answer was "Assess", as Step 4b describes.
 
 ## Step 6 — Every surface against it
 
@@ -416,7 +471,15 @@ punctuation.
 - **An existing record already on the season** (Step 2) is re-verified against the live
   pages, not re-transcribed: add a `### Re-verification <YYYY-MM-DD> (/summer-refresh)` entry
   saying what still matches, what moved, and the census.
-- **The user's calls** from Steps 4 and 7, with the date, go in the record.
+- **The user's calls** from Steps 4, 4b and 7, with the date, go in the record.
+- **A builder assessment** (Step 4b), GO or NO-GO, gets a dated `### Schedule Builder
+  assessment <YYYY-MM-DD> (/summer-refresh): <verdict>` entry under `## Method`. It lists what
+  fits, each gap with its shape-table row and what would turn it into a GO. On an included GO
+  the record also carries every builder fact: the sections `/summer-schedule-builder` Step 6
+  lists (`## Season & Facilities` with every camp day of every session, missing days, hours
+  and the care window; the rates; the registration fee basis), each row's block per session
+  by its Step 3, the lunch rule and options, and a dated `### Transcription <year>` Method
+  entry saying how the session marks were read and checked.
 - **PDFs stay gitignored beside the record**, named `<School> - Summer Programs - <Year> Camp
   Brochure.pdf` so the ingest titles them cleanly.
 - When the refresh touches another area's facts (After School, Financial Aid), add a dated
@@ -424,6 +487,9 @@ punctuation.
   was read there.
 
 Leave everything uningested and uncommitted. `/implement` commits and ingests it on its branch.
+When no plan follows (no differences, and the builder a NO-GO or left out), the report names the
+uncommitted record. It goes in with the next plan that touches the school's summer, or in a
+records-only PR if the user asks for one.
 
 ## Step 9 — Report, then `/plan`
 
@@ -435,11 +501,17 @@ Print the report, in this order:
 4. **The dropped-fact calls and the DISAGREEING pairs**, with both URLs.
 5. **What moves on Compare**: the four cells, the row notes and the category cells.
 6. **New material with no field**, with URLs and no action.
+7. **The builder assessment**, when Step 4b ran: the counts, each shape row, the verdict and
+   the user's call.
 
-**With no differences, one line and stop** (Step 5).
+**With no differences, one line and stop** (Step 5), unless Step 4b included the builder: then
+the plan below is builder-only, named `<slug>schedulebuilder`. When Step 4b ran and the builder
+was a NO-GO or left out, the one line also gives the builder verdict (item 7) and the path of
+the uncommitted record (Step 8).
 
 Otherwise invoke `/plan` with the name `<short slug>summerrefresh` (for example
-`ccdsummerrefresh`, `pdsummerrefresh`, `cannonsummerrefresh`), carrying: the record paths;
+`ccdsummerrefresh`, `pdsummerrefresh`, `cannonsummerrefresh`), or `<slug>schedulebuilder`
+when Step 4b included the builder, carrying: the record paths;
 every finding with its `file:line` (which `/implement` re-greps); the user's calls; and these
 standing lines.
 
@@ -451,7 +523,14 @@ standing lines.
 - **Generate the catalog rows by a scratchpad script from the record's table**, then review
   them by hand against the record before pasting. Never type rows by hand.
 - **No NEW flag** for a refresh: it changes data on existing cards (`check:newcontent`
-  confirms).
+  confirms). The one exception is an included builder, a new card for the school: its
+  `{ kind: 'card', …, card: 'scheduleBuilder' }` entry goes in `src/data/newContent.ts`.
+- **An included builder** (Step 4b) adds `/summer-schedule-builder` Step 7 items 2–10 to
+  Phase 1, by reference: every row's builder fields, `scheduleBuilder`, the add-on ids the
+  builder reads, the NEW flag, `audit:summerbuilder`, any engine change with its design step,
+  the checks and the docs. Its checks add `test:summerbuilder`,
+  `audit:summerbuilder -- --school <slug>` and a print preview. A NO-GO goes in the brief so the
+  plan's notes carry it.
 - **Checks**: `check:consistency` (R3, R14, R15), `check:matrices`, `check:summerbuilder`
   (and, for a builder school, `test:summerbuilder` and `audit:summerbuilder -- --school
   <slug>`), `check:metrics`, `check:cardlink`, `npx tsc -b`. **`npm run build` is expected
@@ -582,15 +661,22 @@ It asks nothing and plans nothing. It does not check every cited URL: `/site-rec
 > were 404 by December 2026 while the cards still cited them. The census in Step 3 finds them
 > (`ccdsummer2027`).
 
+> **A builder verdict that is only reported is lost.** Charlotte Prep's 2027 roll scored the
+> builder NO-GO mid-build. The five gaps were its grade labels, an age-listed camp, a four-day
+> care rate, an included-only lunch rule and no published registration fee, and listing by age
+> did not help because only starting ages are published. The next window could
+> see that only because it went into the record's `## Method` and the plan's notes
+> (`prepsummerrefresh`). Step 8 records every assessment.
+
 > **`npm run build` stops at `check:live` after any English summer change.** That is expected
 > until Phase 2 re-splices the strings; it is not a reason to stop Phase 1 (every summer plan's
 > Implementation notes).
 
 ## Related
 
-- `/summer-schedule-builder` — adds the Schedule Builder to a school that lacks it. Its Step 3
-  transcription rules and Step 4 shape table are used here by reference; a school that
-  already has the builder is refreshed here.
+- `/summer-schedule-builder` — adds the Schedule Builder to a school that lacks it, when no
+  refresh is wanted. This skill offers the same thing during a refresh (Step 4b) and uses its
+  Steps 3–5 by reference; a school that already has the builder is refreshed here.
 - `/site-recheck` — the school's whole site against the whole app. Its Step 0, Step 3 and
   Step 9 are this skill's Step 0, the Step 3 census and Step 7.
 - `/consistency-self-scan` — the app against itself; run it after a refresh ships.

@@ -25,6 +25,9 @@ The repeatable version of what built Providence Day's card (plan
 **school → gate → live pages + brochure → shape fit → coverage score → GO / NO-GO →
 source-material → `/plan` → `/implement`**.
 
+`/summer-refresh` also offers the builder to a school without it during a refresh (its Step
+4b), using this skill's Steps 3–5. This skill is the way in when no refresh is wanted.
+
 The card is data-driven. `SummerScheduleBuilder.tsx` and the pure engine
 `src/lib/summerSchedule.ts` read only data, and a school's card turns on when its module has
 `catalog`, `costPlanner` **and** `scheduleBuilder` (`hasScheduleBuilder()` in
@@ -103,6 +106,9 @@ and a `/\$\d/` throwaway script called 70 of its 72 priced rows unpriced (2026-1
   ordinary Summer Programs work);
 - already has `scheduleBuilder`: run `/summer-refresh <school>` instead. It owns every
   season roll and same-season correction of a builder school, builder data included.
+
+A school without the builder may also reach it through `/summer-refresh`, which offers the
+builder during a refresh (its Step 4b) and uses this skill's Steps 3–5.
 
 Survey on 2026-12-20, for orientation only (re-run it; data moves; "priced" means the
 `price` holds a dollar figure, not that the builder fields exist). With a planner and a
