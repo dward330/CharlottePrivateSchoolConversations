@@ -1,7 +1,7 @@
 ---
 name: refreshbuilder
 title: /summer-refresh offers the Summer Schedule Builder to a school that does not have it yet
-status: in-progress
+status: implemented
 phases: 1
 created: 2026-12-22
 branch: feat/refresh-builder
@@ -359,3 +359,30 @@ Single-phase — adds no user-facing app text.
   was left as is: `prepsummerrefresh` had not merged (Out of scope).
 - **Skills Guide artifact** updated in place with `edit_version`, from version
   `1797867713-30f8` to `1797944456-85de`.
+
+### Adversarial review 2026-12-22
+
+| Pass | Found | Confirmed | Rejected | Fixed | Declined |
+|---|---|---|---|---|---|
+| 1 (commit `11e30d77`) | 8 | 8 | 0 | 8 | 0 |
+| 2 (fixes `11e30d77..10832bc4`) | 4 | 4 | 0 | 4 | 0 |
+| 3 (fixes `10832bc4..780c57f3`) | 2 | 2 | 0 | 2 | 0 |
+| 4 (fixes `780c57f3..089af215`) | 0 | 0 | 0 | 0 | 0 |
+
+- P1 #1 (must-fix) fixed: Step 9's "one line and stop" names the builder-only exception.
+- P1 #2 (should-fix) fixed: the SKILLS.md Step 5 row carries the exception.
+- P1 #3 (should-fix) fixed: 4b asks once and reads the extra facts in this skill's Step 3 reading; the score moved to the end of Step 5.
+- P1 #4 (minor) fixed: a note records the Prep references that are not on `main`.
+- P1 #5 (minor) fixed: the example and the trap both name five gaps plus the starting-ages reason.
+- P1 #6 (minor) fixed: CLAUDE.md cites `prepsummerrefresh` for Prep's example.
+- P1 #7 (minor) fixed: the SKILLS.md family paragraph names the builder offer.
+- P1 #8 (minor) fixed: Step 8 cites builder Step 6's sections, Step 3's block per session and the Transcription entry.
+- P2 #1 (should-fix) fixed: these notes record the two changes from the plan.
+- P2 #2 (minor) fixed: the SKILLS.md 4b and 5 rows match the scoring order.
+- P2 #3 (minor) fixed: the unmerged-references note includes CLAUDE.md.
+- P2 #4 (minor) fixed: when no plan follows, the report names the uncommitted record.
+- P3 #1 (should-fix) fixed: Step 9's no-differences line gives the builder verdict and the record's path.
+- P3 #2 (minor) fixed: the SKILLS.md Step 5 row says "included after a GO".
+- Pass 4 noted, and did not raise, a gap that was already on `main`: a no-differences run that
+  skips Step 4b can still write a Re-verification entry with no plan to commit it. That is left
+  for a later change.
