@@ -478,7 +478,8 @@ plan `pickermobile`), so a phone needs no sideways scroll. A dev-only harness (`
 renders the card on an invented age school for browser checks, and `audit:summerbuilder --
 --school <slug>` drives any school's card. `/summer-schedule-builder` reads a
 school's live summer pages and brochure in Claude in Chrome, scores a go / no-go and hands off
-to `/plan`. A school that already has the builder is refreshed by `/summer-refresh`. See
+to `/plan`. A school that already has the builder is refreshed by `/summer-refresh`, which also
+offers the builder to a school without it. See
 [`.claude/skills/summer-schedule-builder/SKILL.md`](.claude/skills/summer-schedule-builder/SKILL.md).
 
 ### Re-checking a school's website — `/site-recheck`
@@ -527,7 +528,10 @@ source-material and the plan, and never deploys. See
 summer pages and brochure in Claude in Chrome, and finds one of three outcomes: a **new
 season** posted, the current season's **facts changed**, or **nothing changed**. **A season
 roll is always the user's call**, and a builder school's Catalog, Cost Planner and Schedule
-Builder roll together or not at all, since they are one list. It checks the ten places a
+Builder roll together or not at all, since they are one list. For a school without the Summer
+Schedule Builder it offers to assess the builder on the same slate: a GO joins the same plan,
+and a NO-GO is recorded in the research record (Charlotte Prep, 2026-12-22, plan
+`refreshbuilder`). It checks the ten places a
 summer is restated: the Catalog, the Cost Planner, the builder data, the four `summer-*`
 Compare cells and their row notes, the Compare category wiring in `summerMatrix.ts`, After
 School's summer box, the Financial Aid hidden-cost summer line, School at a Glance acreage,
