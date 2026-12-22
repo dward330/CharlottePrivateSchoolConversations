@@ -1,11 +1,11 @@
 ---
 name: addschoolglancecm
 title: Add Carmel Christian School to School at a Glance (four tiles, five cards), English first
-status: english-done
+status: implemented
 phases: 2
 created: 2026-12-22
 branch: feat/addschoolglancecm
-prs: []
+prs: [624]
 ---
 
 # Add Carmel Christian School to School at a Glance
