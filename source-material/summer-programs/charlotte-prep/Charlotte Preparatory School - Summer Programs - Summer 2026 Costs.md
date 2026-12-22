@@ -1,6 +1,6 @@
 # Charlotte Preparatory School — Summer Programs — Summer 2026 Costs
 
-Every price on this page is for **summer 2026** (seven weeks, June 8 – July 31, 2026). No summer 2027 prices had been published as of October 19, 2026.
+Every price on this page is for **summer 2026** (seven weeks, June 8 – July 31, 2026). **This is last season's price list.** The school has since posted summer 2027, and those prices are in the Camp Catalog record. This page is kept as the source for one 2026 rate the app still shows, the $275 half-day Traditional Camp week.
 
 The school published its 2026 prices in two places, and they do not always match:
 
@@ -183,3 +183,7 @@ Conclusion: the brochure is the more internally consistent regular price list, a
 **Confirmed not published** (searched: all 12 brochure pages; the full 2026 registration form; the 2024-11 Wayback capture of the earlier summer page; the 178-URL sitemap; the Wayback CDX listing for charlotteprep.org): a registration fee or deposit amount; a camp sibling or multi-week discount; camp financial aid; a late-pickup policy or fee; a cancellation policy for camps the school cancels; summer 2027 prices.
 
 **For comparison, summer 2025 rates** (Wayback capture of 2024-11-24, https://web.archive.org/web/20241124043933/https://charlotteprep.org/community/summer-camp/): Traditional Camp $450 full day / $250 half day; themed camps $475 (Lego/STEM, Theatre, MasterChef Jr.), $575 (Field Trip Camp, grades 5-8) and $975 (A.I. Pioneers, grades 5-8); Junior Counselor $250; before/after care $50 per week. Traditional full day therefore rose from $450 (2025) to $525 (2026 brochure).
+
+### Re-verification 2026-12-22 (/summer-refresh)
+
+Summer 2027 is live at https://charlotteprep.org/community/summer-camp and every 2027 price is in "Charlotte Preparatory School - Summer Programs - Camp Catalog.md". The user chose to keep the $275 half-day Traditional Camp week, labeled as a 2026 rate, because no 2027 page lists a half-day Traditional Camp. The brochure it comes from, https://issuu.com/charlottepreparatoryschool/docs/summer_adventures_2026, was still live on 2026-12-22. No other price on this page is shown in the app after the 2027 roll.

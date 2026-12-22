@@ -95,14 +95,14 @@ export const SUMMER_CATEGORY_ALIASES: Record<string, SummerRowKey[] | null> = {
   'TES Academy': ['academic'],
   'Games & enrichment': ['games'],
   'Performing arts': ['performingArts'],
-  // Charlotte Prep (PreK-8, plan k8compare). "Specialty" mixes art, music,
-  // theatre, coding and cooking, so it is a generic bucket and the rows come
-  // from named camps (SUMMER_OVERRIDES). Junior Counselor is a leadership
-  // program for rising 8th graders, not an activity category (it still counts
-  // as one of Prep's 16 camps). "Day camp" and "Tutoring" are
-  // already mapped above (Gaston Day).
-  'Specialty': null,
-  'Junior Counselor': null,
+  // Charlotte Prep, summer 2027 (plan prepsummerrefresh): the school's own three
+  // headings, plus Nike Soccer Camp, which it lists apart from them. "Half-Day
+  // Specialty Camps" mixes sports, STEM, art, cooking, nature and games, so it is
+  // a generic bucket and those rows come from named camps (SUMMER_OVERRIDES).
+  'Traditional Camps': ['dayCamp'],
+  'Early School Camps': ['dayCamp'],
+  'Half-Day Specialty Camps': null,
+  'Nike Soccer Camp': ['sports'],
 }
 
 /** Row → a camp NAME in that school's catalog, for a school whose filters are not activities. */
@@ -123,12 +123,14 @@ export const SUMMER_OVERRIDES: Record<string, Partial<Record<SummerRowKey, strin
   'charlotte-latin': { games: 'Junior Master Chess Camp' },
   // A cooking camp filed under "Games & enrichment" (plan k8compare).
   'trinity-episcopal': { culinary: 'Farm to Fork' },
-  // Prep's specialty camps, one per row (plan k8compare).
+  // Prep's half-day specialty camps, one per row (plan prepsummerrefresh, 2027 slate).
   'charlotte-prep': {
-    stem: 'GameMakers Coding Camp',
-    visualArts: 'Art Explorers Workshop',
-    performingArts: 'Broadway Bound Juniors',
-    culinary: 'Junior Gourmet Cooking Lab',
+    sports: 'Soccer Skills Camp',
+    stem: 'Innovation & Design Camp',
+    visualArts: 'Messy Art Camp',
+    culinary: 'Little Chefs Cooking Camp',
+    nature: 'Nature & Exploration Camp',
+    games: 'Chess & Board Games Camp',
   },
   // A cooking camp filed under "Classic Camp, Life Skills, and Adventure".
   'charlotte-country-day': { culinary: 'Cooking Around the World with Ms. Alfano' },

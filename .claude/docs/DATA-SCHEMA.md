@@ -205,7 +205,7 @@ research dossier folds in behind a structured card.
 
 | Card key | Label | Schools | Distinct subtopic phrasings |
 |---|---|--:|--:|
-| `redesign-research` | Summer Programs Research Dossier (2026) | 12/13 | 9 |
+| `redesign-research` | Summer Programs Research Dossier (2026) | 12/13 | 8 |
 
 ### Financial Aid & Tuition `financial-aid-tuition`
 
@@ -2147,11 +2147,11 @@ counts are over the high schools plus those schools.
 | `sports` | 12/13 |
 | `stem` | 10/13 |
 | `visualArts` | 11/13 |
-| `performingArts` | 10/13 |
+| `performingArts` | 9/13 |
 | `culinary` | 10/13 |
-| `academic` | 11/13 |
-| `nature` | 5/13 |
-| `games` | 7/13 |
+| `academic` | 10/13 |
+| `nature` | 6/13 |
+| `games` | 8/13 |
 | `faith` | 2/13 |
 
 **Rule for a new school:** every department name, club category label and summer filter label
