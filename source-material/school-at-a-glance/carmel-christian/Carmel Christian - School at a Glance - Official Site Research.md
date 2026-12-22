@@ -96,7 +96,7 @@ From M11 pp. 20-21 unless noted.
 
 ## Checked against the school's other cards
 
-- **Faith & Spiritual Life** prints the church's role, the twelve-member board, the Foundation's 7-person committee, the mission and the Head of School. Restated facts must match and be registered in `scripts/data_dependents.json`.
+- **Faith & Spiritual Life** prints the church's role, the twelve-member board, the Foundation's 7-person committee, the mission, the Head of School and the Executive Director of Spiritual Life. Restated facts must match and be registered in `scripts/data_dependents.json`.
 - **Financial Aid & Tuition**, "What the Numbers Disclose", has a tile "Not published — aid totals, averages, or budgets". The Impact Report publishes the school's operating budget, so "budgets" must be narrowed to aid budgets. That card also holds the Foundation's FY2025 Form 990 figures ($1,894,088 net assets); do not repeat them here. The $106,500 allocation includes financial aid, so it is left to that area.
 - **Sports** prints 29 teams by counting its own roster, a choice already settled in plan `carmelrefresh`. M2 and M11 say 30 teams. Team counts stay out of this area.
 - **College Support** holds AP, SAT and college figures. None is carried here.

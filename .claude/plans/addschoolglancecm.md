@@ -416,3 +416,8 @@ changes. Two topics: `school-at-a-glance`, and one unit in `financial-aid-report
 4. Our translation of the motto sat in quotation marks: fixed.
 5. No Implementation notes: fixed (this section).
 6. The Academic Vision PDF had no URL in the record: fixed (M16).
+
+**Pass 2 (on the pass-1 fixes):** 1 found, 1 confirmed, 0 rejected, 1 fixed, 0 declined.
+
+1. The research record's own list of facts shared with Faith & Spiritual Life left out the
+   Executive Director of Spiritual Life: fixed.
