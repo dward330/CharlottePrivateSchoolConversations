@@ -345,7 +345,8 @@ each fact:
 **With no differences**, say so in one line ("No differences: <School>'s summer data matches
 its live pages as of <date>.") and stop, unless Step 4b's answer was "Assess". Then score the
 builder first, as below. A NO-GO or "Leave it out" ends the run, with the assessment recorded
-(Step 8). An included GO plans the builder alone.
+(Step 8). An included GO plans the builder alone. When the run ends with no plan, the report
+names the uncommitted record (Step 8).
 
 Both modes, by script:
 
@@ -486,6 +487,9 @@ punctuation.
   was read there.
 
 Leave everything uningested and uncommitted. `/implement` commits and ingests it on its branch.
+When no plan follows (no differences, and the builder a NO-GO or left out), the report names the
+uncommitted record. It goes in with the next plan that touches the school's summer, or in a
+records-only PR if the user asks for one.
 
 ## Step 9 — Report, then `/plan`
 

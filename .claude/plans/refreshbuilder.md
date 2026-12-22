@@ -339,8 +339,20 @@ Single-phase — adds no user-facing app text.
   - the skill's flow line names the builder question;
   - the `SKILLS.md` family paragraph (around L68), listed in Context but in no step, says
     summer-refresh offers the builder (review pass 1, #7).
-- **The Prep references are not on `main` yet.** Step 4b's worked example and the new trap
-  cite plan `prepsummerrefresh` and Prep's record Method entry. Both live on
+- **Changed from the plan (review pass 1, #3):**
+  - the builder question is asked once, in Step 4b, whatever Step 5 finds, not after the
+    one line of a no-differences run;
+  - the extra facts are read as part of this skill's Step 3 reading;
+  - the score comes at the end of Step 5, because it counts the slate Step 5 transcribes or
+    diffs.
+- **Changed from the plan (review pass 1, #5):** Prep's example names five gaps plus a separate
+  line on why listing by age does not help, not "six gaps". It matches Prep's record.
+- **Added after review pass 2 (#4):** a no-differences run that ends with a NO-GO or "Leave it
+  out" writes a record but no plan. The report names the uncommitted record, which goes in with
+  the next summer plan for that school or in a records-only PR.
+- **The Prep references are not on `main` yet.** Step 4b's worked example, the new trap and
+  `CLAUDE.md`'s summer-refresh paragraph cite plan `prepsummerrefresh` and Prep's record Method
+  entry. Both live on
   `feat/prep-summer-refresh`, unmerged when this shipped (its Phase 2 translation is pending).
   They resolve once that plan merges; nothing here depends on them.
 - **Prep's Financial Aid example line** in the skill (surface 7, "$175 to $600 a week (2026)")
