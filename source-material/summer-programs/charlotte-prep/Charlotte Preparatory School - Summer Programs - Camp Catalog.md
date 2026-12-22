@@ -217,6 +217,7 @@ Scored against the `/summer-schedule-builder` shape test on this record:
 - **Lunch** is included with a full day or two half-day camps and is never sold on its own; the
   engine's matching rule requires at least one lunch option to sell.
 - **Registration fee:** not published.
+- **Listing by age instead does not help:** the school publishes only starting ages (3 for the Early School camp, 5 for the rest), not an age range for each camp, so the grade-listed rows would still need grade matching.
 
 Verdict: NO-GO, so the builder was left out of this plan. Turning it into a GO needs engine
 changes for the grade floor, short-week care and an included-only lunch rule, plus the school

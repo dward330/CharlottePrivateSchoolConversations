@@ -635,7 +635,7 @@ export const charlottePrep: SummerProgram = {
       },
       {
         name: 'Nike Soccer Camp',
-        desc: 'Soccer for all skill levels, run on campus by US Sports Camps and booked on its own site. Lunch is included for full-day campers. Its page gives two end times for a full day, 3:00 and 4:00 p.m., so check before booking.',
+        desc: 'Soccer for all skill levels, run on campus by US Sports Camps and booked on its own site. Lunch is included for full-day campers. Its page gives two end times for a full day, 3:00 and 4:00 p.m., so check before booking. Every camper is picked up at noon on Friday.',
         category: 'nike',
         categoryLabel: 'Nike Soccer Camp',
         grades: ['1', '2', '3', '4', '5', '6', '7'],
@@ -650,7 +650,7 @@ export const charlottePrep: SummerProgram = {
     flags: [
       {
         kind: 'gap',
-        text: 'The school does not say whether a camp’s grades (MK–8, MK–1, 1st–4th, 3rd–8th) mean a camper’s grade this year or the grade they start in the fall.',
+        text: 'The school does not say whether a camp’s grades (MK–8, MK–1, Grades 1–4, Grades 3–8) mean a camper’s grade this year or the grade they start in the fall.',
       },
       {
         kind: 'verify',
@@ -662,7 +662,7 @@ export const charlottePrep: SummerProgram = {
       },
       {
         kind: 'verify',
-        text: 'Grade labels: the page prints "P-PP", "MK-8" and "MK-1"; the portal describes the first as rising Primary and rising TK and prints "TK - 8" and "TK - 1" for the others. The rows follow the page. Record TO VERIFY 3.',
+        text: 'Grade labels: the page prints "P-PP", "MK-8" and "MK-1"; the portal describes the first as rising Primary and rising TK and prints "TK - 8" and "TK - 1" for the others. The rows print the page’s MK–8 and MK–1 and, for P-PP, the portal’s rising Primary & TK. Record TO VERIFY 3.',
       },
       {
         kind: 'verify',

@@ -287,6 +287,9 @@ Already written and **uncommitted**; `/implement` commits and ingests them:
 Research prose only, through the overlay layer (`PROSE_TRANSLATED`: es, bn, ht, te, fr, fa, it,
 hi, ar). No chrome key changes. Mechanism: `.claude/docs/prose-translation-architecture.md`.
 
+0. **HOLIDAY10 date check** (review pass 1, #5). If today is past January 9, 2027, remove the
+   planner's Holiday discount fee note and the holiday-code `verify` flag in English first, then
+   translate. Check the date again just before the merge.
 1. **Splice every topic the diff touches.** List them with `git diff --name-only main...HEAD --
    src/data`; expect `summer-programs`, `metric-values`, `after-school` and
    `financial-aid-report`. Run `node scripts/i18n_splice_work.mjs --lang <L> --topic <topic>`
@@ -369,3 +372,35 @@ hi, ar). No chrome key changes. Mechanism: `.claude/docs/prose-translation-archi
 None blocking. Two calls were made without asking, and the user can change either at the English
 review: the $275 as a note rather than a planner option, and Compare's performing-arts cell
 going to "not listed".
+
+## Implementation notes
+
+### Phase 1 (2026-12-22)
+
+- **Step 2, page re-check:** reopened in Chrome. Still 56 priced lines (7 Traditional, 7 Young
+  Adventurers, 42 specialty at $305), and each matched the record, so the record was not changed.
+- **Step 3, ingest:** each topic's ingest re-dated every school's note and reordered
+  `src/data/schools.json`. Date-only notes were reverted, and the manifest was restored to HEAD
+  order, so the diff holds only Prep's notes and the one renamed document.
+- **Step 5, wording:** the plain-language checker does not split a sentence after "p.m.", so the
+  catalog subhead puts its hours sentence last. The planner aside reads "It opened December 16,
+  2026" under its "Registration is open on Homeroom." title, so the name is not said twice.
+- **Step 11, audits:** `summerMatrix.ts` widens the scope to a full sweep. `audit:mobile` ran
+  with `--only charlotte-prep` (no overflow at 320/360/390). `audit:moneyrender` has no `--only`,
+  so it ran the full sweep: es clean; fr's one finding is a Charlotte Catholic Latest News
+  headline, which is never translated and is not a finding.
+- **Browser walk:** chips 45 / 2 / 3 / 39 / 1; grade chips Primary / TK 3, Montessori K 16,
+  grade 1 30, grade 8 14; planner $2,025 for 3 Traditional weeks with both care toggles, with
+  the $20-off note showing; Compare 7 / 35 / rising Primary & TK–Grade 8 / 8:00 AM–5:00 PM, Yes
+  for day camp, sports, STEM, visual arts, culinary, nature and games, and not listed for
+  academic, performing arts and faith; After School 2027 and $65/week; Financial Aid $265 to
+  $545 (2027).
+- **Summer Schedule Builder, assessed at the user's request (2026-12-22): NO-GO.** The user
+  asked for the builder to be included if Prep scored a GO. It does not: 0 of 45 grade labels
+  fit the builder's grade model (rising Primary sits below TK = −1, "MK" is not a token, and
+  current-or-rising is TO VERIFY 3); Nike is listed by age in a grade-listed slate; the $52
+  four-day care rate needs a short-week care price; lunch is included-only, which needs a rule
+  with no option to sell; no registration fee is published. Listing by age does not help: only
+  starting ages are published. The assessment is in the record's Method. No builder fields were
+  added.
+
