@@ -2200,7 +2200,7 @@ export const VALUE_METRICS: ValueMetric[] = [
     topic: 'summer-programs',
     key: 'summer-weeks',
     label: 'Weeks of summer camp',
-    note: 'Number of camp weeks the school runs in summer 2026, counting shortened holiday weeks. A longer season is more weeks a family can cover. Hickory Grove’s figure is from summer 2023, the last schedule found. Providence Day’s, Charlotte Christian’s, Charlotte Latin’s and Charlotte Country Day’s figures are from summer 2027.',
+    note: 'Number of camp weeks the school runs in summer 2026, counting shortened holiday weeks. A longer season is more weeks a family can cover. Hickory Grove’s figure is from summer 2023, the last schedule found. Providence Day’s, Charlotte Christian’s, Charlotte Latin’s, Charlotte Country Day’s and Charlotte Prep’s figures are from summer 2027.',
     values: {
       cannon: '7', // June 8 – July 31, closed Juneteenth + the week of June 29
       'charlotte-christian': '6', // June 7 – July 23, 2027; no camps July 5-9 (plan charlottechristianschedulebuilder)
@@ -2213,7 +2213,7 @@ export const VALUE_METRICS: ValueMetric[] = [
       'hickory-grove-christian': '6', // six distinct weeks in the Summer 2023 catalog (May 30, Jun 5, 12, 19, 26, Jul 24); the live pages show no dates (2027 slate due spring 2027)
       'gaston-day': '8', // June 1 - July 31 2026; no camp the week of June 29 or on June 19, so 8 numbered weeks are not 8 consecutive ones
       'providence-day': '9', // June 1 – July 30, 2027 (the 2027 brochure); S1, S3 and S6 are four-day weeks
-      'charlotte-prep': '7', // June 8 – July 31 2026, no camp the week of June 29; the last season published
+      'charlotte-prep': '7', // June 7 – July 30, 2027; closed June 18 and July 5–9; June 14–17 four days (plan prepsummerrefresh)
       'trinity-episcopal': '6', // June 15 – July 24 2026; June 15–18 and June 29–July 2 were four-day weeks
     },
     quals: {
@@ -2238,7 +2238,7 @@ export const VALUE_METRICS: ValueMetric[] = [
         kind: 'scope',
         text: 'Eight camp weeks between June 1 and July 31, not consecutive — the week of June 29 has no camps.',
       },
-      'charlotte-prep': { kind: 'scope', text: 'Seven weeks, June 8 to July 31, 2026, with no camp the week of June 29. June 15–18 was a four-day week. Summer 2026 is the last season the school published.' },
+      'charlotte-prep': { kind: 'scope', text: 'Seven weeks, June 7 to July 30, 2027, with no camp the week of July 5. June 14–17 is a four-day week.' },
       'trinity-episcopal': { kind: 'scope', text: 'Six weeks, June 15 to July 24, 2026. Two were four-day weeks, with no camp on June 19 or July 3. Registration for the 2027 camps opens in January 2027.' },
       'providence-day': { kind: 'scope', text: 'Nine weeks, June 1 to July 30, 2027: the 2027 season, from the school’s 2027 brochure. Three are four-day weeks, with no camp on May 31, June 18 or July 5.' },
     },
@@ -2247,7 +2247,7 @@ export const VALUE_METRICS: ValueMetric[] = [
     topic: 'summer-programs',
     key: 'summer-camps',
     label: 'Camps published',
-    note: 'Camp offerings in the school’s own 2026 catalog. Counting conventions differ — most schools count each week a camp runs as a separate row — so read the per-cell notes before comparing. Hickory Grove’s figure is from summer 2023, the last schedule found. Providence Day’s, Charlotte Christian’s, Charlotte Latin’s and Charlotte Country Day’s figures are from summer 2027.',
+    note: 'Camp offerings in the school’s own 2026 catalog. Counting conventions differ — most schools count each week a camp runs as a separate row — so read the per-cell notes before comparing. Hickory Grove’s figure is from summer 2023, the last schedule found. Providence Day’s, Charlotte Christian’s, Charlotte Latin’s, Charlotte Country Day’s and Charlotte Prep’s figures are from summer 2027.',
     values: {
       cannon: '263', // camp-week offerings; 219 catalog rows; 184 camp names, one spelling per camp since plan othersessions (plan cannonschedulebuilder: Cannon's cell stays on its camp-week basis, like Latin, Christian, Country Day and Trinity)
       'charlotte-christian': '144', // camp-week offerings; 116 catalog rows; 110 camp names (2027 live page, plan charlottechristianschedulebuilder)
@@ -2260,7 +2260,7 @@ export const VALUE_METRICS: ValueMetric[] = [
       'hickory-grove-christian': '15', // Summer 2023 slate (representative): 15 camps in 17 sessions (Science and Fluency run twice) — 9 academic + Boot Camp + 5 athletic
       'gaston-day': '27', // the live 2026 catalog lists 27 entries (2 Camp Spartan + 11 enrichment + 10 partner + 3 Nike + tutoring); re-counted 2026-11-20
       'providence-day': '194', // priced rows in the 2027 brochure; 157 distinct names
-      'charlotte-prep': '16', // camps in the 2026 brochure, each counted once; summer 2026
+      'charlotte-prep': '35', // camps on the school's 2027 page, each counted once; 45 catalog rows, Nike included (plan prepsummerrefresh)
       'trinity-episcopal': '83', // priced rows of the school's 2026 grid (sessions); 71 distinct camps on the card
     },
     quals: {
@@ -2297,7 +2297,7 @@ export const VALUE_METRICS: ValueMetric[] = [
         kind: 'scope',
         text: '19 distinct camps named on the public 2026 page — a per-camp count, not the per-week session count most schools beside it publish. The school separately markets "29 camps"; per-week variants and portal-only offerings likely account for the difference.',
       },
-      'charlotte-prep': { kind: 'scope', text: '16 camps in the school’s own 2026 brochure, each counted once however many weeks it ran. Nike Soccer Camp, run on campus by US Sports Camps, is included. Summer 2026 is the last season the school published.' },
+      'charlotte-prep': { kind: 'scope', text: '35 camps on the school’s own 2027 summer page, each counted once however many weeks it runs. Nike Soccer Camp, run on campus by US Sports Camps, is included.' },
       'trinity-episcopal': { kind: 'scope', text: '83 camp sessions in the school’s own 2026 grid, from 71 distinct camps. A camp offered in two weeks counts twice.' },
     },
   },
@@ -2325,7 +2325,7 @@ export const VALUE_METRICS: ValueMetric[] = [
       'hickory-grove-christian': 'rising 1–8, plus 11th and 12th', // Summer 2023: camps rising 1st–8th + the HS College Admissions Boot Camp (11–12)
       'gaston-day': 'rising PK–Grade 12', // Camp Spartan Jr from rising PK; tutoring to rising 12th; Nike camps by age (8-17)
       'providence-day': '4–18', // four by January 1, 2027; About page says 4.5 to 18 (both read 2026-12-19)
-      'charlotte-prep': 'rising Primary & TK–Grade 8', // Young Adventurers (rising Primary & TK) to 8th grade; summer 2026
+      'charlotte-prep': 'rising Primary & TK–Grade 8', // Young Adventurers (rising Primary & TK) to 8th grade; summer 2027 (plan prepsummerrefresh)
       'trinity-episcopal': 'rising K–Grade 8', // Wildcat Summer Camp, rising K–8, summer 2026
     },
     quals: {
@@ -2370,7 +2370,7 @@ export const VALUE_METRICS: ValueMetric[] = [
         kind: 'range',
         text: 'From the Summer 2023 catalog: camps for rising 1st–8th graders, plus a College Admissions Boot Camp for rising 11th and 12th graders. The live page now advertises camps for rising kindergarten through middle school.',
       },
-      'charlotte-prep': { kind: 'range', text: 'The youngest camp, Young Adventurers, takes rising Primary and Transitional Kindergarten campers. The other camps run through 8th grade. Summer 2026 is the last season the school published.' },
+      'charlotte-prep': { kind: 'range', text: 'In summer 2027, the Early School camp, Young Adventurers, starts at age 3. Traditional and specialty camps start at age 5 and run through 8th grade.' },
       'trinity-episcopal': { kind: 'range', text: 'Wildcat Summer Camp served rising kindergarten through rising 8th grade in 2026. It is open to any child in the community.' },
     },
   },
@@ -2402,7 +2402,7 @@ export const VALUE_METRICS: ValueMetric[] = [
       'hickory-grove-christian': null, // no summer wrap-around care — after-school program is closed in summer, camps are half-day only
       'gaston-day': '7:45 AM–5:00 PM', // before-camp care 7:45-8:30 ($25/wk) through after-camp care 3:30-5:00 ($35/wk)
       'providence-day': '7:00 AM–6:00 PM', // Before Care from 7, After Care to 6 — the widest span
-      'charlotte-prep': '8:00 AM–5:00 PM', // Before Care 8–9, After Care 4–5, summer 2026
+      'charlotte-prep': '8:00 AM–5:00 PM', // Before Care 8–9, After Care 4–5, summer 2027 (plan prepsummerrefresh)
       'trinity-episcopal': '7:45 AM–5:30 PM', // before-camp 7:45–9:00, after-camp 4:00–5:30, summer 2026
     },
     quals: {
@@ -2438,7 +2438,7 @@ export const VALUE_METRICS: ValueMetric[] = [
         kind: 'scope',
         text: 'Wrap-around care is limited to the 12–1 PM After Camp Lunch Hour add-on; no before-camp or full-day care is published.',
       },
-      'charlotte-prep': { kind: 'scope', text: 'A nine-hour span in summer 2026. Before Care ran 8:00–9:00 a.m. and After Care 4:00–5:00 p.m., at $60 a week each or $110 a week for both. Summer 2026 is the last season the school published.' },
+      'charlotte-prep': { kind: 'scope', text: 'A nine-hour span in summer 2027. Before Care runs 8:00–9:00 a.m. and After Care 4:00–5:00 p.m., at $65 a week each or $110 a week for both.' },
       'trinity-episcopal': { kind: 'scope', text: 'A span of nine hours and 45 minutes in summer 2026. Before-camp care ran 7:45–9:00 a.m. at $85 a week, and after-camp care 4:00–5:30 p.m. at $90 a week, or $175 for both. Half-day morning campers could not buy after-care.' },
     },
   },

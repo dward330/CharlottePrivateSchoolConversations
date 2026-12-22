@@ -3134,14 +3134,14 @@ const CHARLOTTE_PREP: FinancialAidReport = {
         { label: 'After School Program, K–8 — $4,500 a year', status: 'priced' },
         { label: 'Drop-in after school — $20 an hour', status: 'priced' },
         { label: 'Early School Extended Day — $2,700 (TK) to $5,900 (Pre-Primary/Primary)', status: 'range' },
-        { label: 'Summer camp — $175 to $600 a week (2026)', status: 'range' },
+        { label: 'Summer camp — $265 to $545 a week (2027)', status: 'range' },
         { label: 'Lunch through FLIK — billed separately', status: 'unpriced' },
         { label: 'After School Studios — a fee for each class', status: 'unpriced' },
         { label: 'Field trips — "may be assessed"', status: 'unpriced' },
       ],
       componentsNote:
         'The **Tuition Refund Plan is required unless the full annual fees are paid by May 1**, in which case it is optional. At about 1.45%, it would add roughly $418 to Grades 1–4 tuition — our estimate, since the school gives a percentage and no dollar figure.',
-      source: 'charlotteprep.org — [Tuition & Fees 2026-27](https://charlotteprep.org/admissions/tuition-fees); [Tuition Refund Plan pamphlet 2026-2027](https://charlotteprep.org/uploads/files/Admissions/Tuition-Assistance/trp_20pamphlet_202026-2027.pdf), retrieved 19 Oct 2026',
+      source: 'charlotteprep.org — [Tuition & Fees 2026-27](https://charlotteprep.org/admissions/tuition-fees); [Tuition Refund Plan pamphlet 2026-2027](https://charlotteprep.org/uploads/files/Admissions/Tuition-Assistance/trp_20pamphlet_202026-2027.pdf), retrieved 19 Oct 2026; [Summer Camp 2027](https://charlotteprep.org/community/summer-camp), retrieved 22 Dec 2026',
     },
     {
       id: 'fa-engine',
@@ -3195,7 +3195,7 @@ const CHARLOTTE_PREP: FinancialAidReport = {
     },
   ],
   sources:
-    'charlotteprep.org — [Tuition & Fees 2026-27](https://charlotteprep.org/admissions/tuition-fees) · [Tuition Assistance](https://charlotteprep.org/admissions/tuition-fees#financial) · [Strategic Plan 2022-2027](https://charlotteprep.org/about/strategic-plan-2022-2027) · [Tuition Refund Plan pamphlet 2026-2027](https://charlotteprep.org/uploads/files/Admissions/Tuition-Assistance/trp_20pamphlet_202026-2027.pdf) · archived tuition pages via the Wayback Machine (2015 to 2024) · IRS Form 990 filings, EIN 45-2588411 (FY2018–FY2025) · [ProPublica Nonprofit Explorer](https://projects.propublica.org/nonprofits/organizations/452588411) — retrieved 19 Oct 2026',
+    'charlotteprep.org — [Tuition & Fees 2026-27](https://charlotteprep.org/admissions/tuition-fees) · [Tuition Assistance](https://charlotteprep.org/admissions/tuition-fees#financial) · [Strategic Plan 2022-2027](https://charlotteprep.org/about/strategic-plan-2022-2027) · [Tuition Refund Plan pamphlet 2026-2027](https://charlotteprep.org/uploads/files/Admissions/Tuition-Assistance/trp_20pamphlet_202026-2027.pdf) · archived tuition pages via the Wayback Machine (2015 to 2024) · IRS Form 990 filings, EIN 45-2588411 (FY2018–FY2025) · [ProPublica Nonprofit Explorer](https://projects.propublica.org/nonprofits/organizations/452588411) — retrieved 19 Oct 2026 · [Summer Camp 2027](https://charlotteprep.org/community/summer-camp) — retrieved 22 Dec 2026',
 }
 
 const REPORTS: Record<string, FinancialAidReport> = {

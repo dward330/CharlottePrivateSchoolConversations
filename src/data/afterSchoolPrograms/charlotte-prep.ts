@@ -71,7 +71,7 @@ export const charlottePrep: AfterSchoolProgram = {
     ],
     summer: {
       season: 'JUN–JUL',
-      text: '**Summer Adventures at Prep** ran seven weeks in 2026, June 8 to July 31, for campers from the Early School through 8th grade. The camp offered Before Care 8:00–9:00 a.m. and After Care 4:00–5:00 p.m., at **$60/week** each.',
+      text: '**Summer Adventures at Prep** runs seven weeks in 2027, June 7 to July 30, for campers from age 3 through 8th grade. The camp offers Before Care 8:00–9:00 a.m. and After Care 4:00–5:00 p.m., at **$65/week** each.',
     },
     facts: [
       {
@@ -96,6 +96,11 @@ export const charlottePrep: AfterSchoolProgram = {
       { label: 'charlotteprep.org — After School', url: AFTER_SCHOOL },
       { label: 'charlotteprep.org — Tuition & Fees 2026–27', url: TUITION },
       { label: 'charlotteprep.org — Faculty & Staff Directory', url: DIRECTORY },
+      { label: 'charlotteprep.org — 2027 summer camp', url: 'https://charlotteprep.org/community/summer-camp' },
+      {
+        label: 'Homeroom — Charlotte Prep summer camp listings (care prices)',
+        url: 'https://www.homeroom.com/sites/charlotte-preparatory-school-charlotte/summer-camp/all',
+      },
     ],
   },
 
