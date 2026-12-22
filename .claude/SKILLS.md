@@ -67,7 +67,8 @@ says about it, ending the same way), `admissions-refresh` (one school's admissio
 steps and Compare cells against its own live admissions pages, or a go/no-go and a build
 plan for a school with no Admissions section, ending the same way), `summer-refresh` (one
 school's whole Summer Programs area against its own live summer pages, a season roll or a
-same-season correction, ending the same way), `summer-schedule-builder` (the Schedule
+same-season correction, with the Schedule Builder offered to a school without it, ending the
+same way), `summer-schedule-builder` (the Schedule
 Builder for a school that lacks it, ending in a go/no-go and then a `/plan` handoff) and
 `ingest-source-material` (everything else).
 Six stand alone: `add-school-news`, `admissions-episode`, `learning-support-episode`,
@@ -531,7 +532,7 @@ builder is offered it here too (Step 4b), so one run can roll the summer and add
 | **3** | Reads the live summer pages, rates and terms, and (after asking) the brochure. A **citation census** of every summer URL the app cites, classed live / redirected / moved / reduced / gone. Decides the season: same, next posted, or none found. |
 | **4** | **The season question.** When the next summer is posted, stops and asks: roll now, wait, or (a builder school whose new slate fails the shape table) roll with engine work. |
 | **4b** | **The builder question**, for a school with a Catalog and a Cost Planner but no builder, when the cards' season is one the builder may use (not after "Wait" while the next season is posted). Asks whether to assess it; scores it by `/summer-schedule-builder` Steps 3–5; a GO or a GO with engine work asks whether to include it, and a NO-GO is recorded in the record's Method with what would turn it into a GO (Charlotte Prep, 2026-12-22). |
-| **5** | A season roll **transcribes** the full slate by `/summer-schedule-builder` Step 3's rules; a same-season run **diffs** every row and rate (CHANGED / NEW / DROPPED / DISAGREEING). Weekdays and "(N camps)" headings checked by script; four-day weeks split into their own rows. With no differences, one line and stop. |
+| **5** | A season roll **transcribes** the full slate by `/summer-schedule-builder` Step 3's rules; a same-season run **diffs** every row and rate (CHANGED / NEW / DROPPED / DISAGREEING). Weekdays and "(N camps)" headings checked by script; four-day weeks split into their own rows. With no differences, one line and stop, unless Step 4b's builder assessment includes the builder (then a builder-only plan). |
 | **6** | **Every surface**, old → new with `file:line`, each with its trap: R3 and a count before "camps", the builder's own subhead and aside, overrides naming vanished camps, row notes naming the schools on each season, the fee basis and lunch rule never carried forward, a moved registration portal. |
 | **7** | The **dropped-fact walk**, as in `site-recheck`: keep year-tagged or remove, per fact. A live page against the brochure goes to the user. |
 | **8** | Rewrites the Camp Catalog record in Providence Day's shape on a roll (old tables named by commit, every Method entry kept), or adds a dated Re-verification entry. |

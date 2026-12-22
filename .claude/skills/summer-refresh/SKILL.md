@@ -282,13 +282,13 @@ next season is posted: `/summer-schedule-builder` never builds on a past season 
 one is posted. The report says the builder can be assessed when the roll happens. A school with
 no Cost Planner never reaches this step.
 
-**Ask, never assume.** One `AskUserQuestion`: **"Assess the Schedule Builder too
-(Recommended)"** or **"Skip the builder"**. It is asked in a season roll and in a same-season
-correction, and in the no-differences outcome too (Step 5).
+**Ask, never assume.** One `AskUserQuestion`, asked once, here: **"Assess the Schedule Builder
+too (Recommended)"** or **"Skip the builder"**. It is asked whatever Step 5 later finds: a
+season roll, a same-season correction or no differences.
 
-**The extra facts the builder needs.** A refresh already transcribes by `/summer-schedule-builder`
-Step 3's rules. On "Assess", make sure the Step 3 reading also holds the following. Read them
-in Chrome now if Step 3 is already done:
+**The extra facts the builder needs.** Step 5 already transcribes by `/summer-schedule-builder`
+Step 3's rules. On "Assess", make sure this skill's Step 3 reading of the live pages also
+holds the following. Read them in Chrome now, since Step 3 is already done:
 
 - every session's camp days, and each row's block (morning, afternoon, full day or its own
   hours) in each session;
@@ -297,8 +297,9 @@ in Chrome now if Step 3 is already done:
 - short-week care rates, and a combined-care rate if published;
 - the date age is counted on, if the school publishes one.
 
-**Score it** by `/summer-schedule-builder` Steps 4–5: print its counts and each shape-table row
-as fits or gap. Then:
+**Scoring waits for Step 5**, which transcribes or diffs the slate the score counts. At the end
+of Step 5, score it by `/summer-schedule-builder` Steps 4–5: print its counts and each
+shape-table row as fits or gap. Then:
 
 - **GO:** ask **"Include the builder in this plan (Recommended)"** or **"Leave it out"**.
 - **GO with engine work:** ask **"Include with engine work"** or **"Leave it out"**. Including
@@ -309,14 +310,15 @@ as fits or gap. Then:
   into a GO.
 
 **Worked example: Charlotte Prep, 2026-12-22 (plan `prepsummerrefresh`).** A NO-GO on its 2027
-slate. The gaps:
+slate. The five gaps:
 
 - no grade label fit the builder's grade model (rising Primary sits below TK);
 - the Nike camp is listed by age;
 - care is $52 a week in the four-day week;
 - lunch is included and never sold;
-- no registration fee is published;
-- only starting ages are published, so listing by age does not help either.
+- no registration fee is published.
+
+Listing by age instead did not help: only starting ages are published.
 
 ## Step 5 — Transcribe or diff
 
@@ -341,9 +343,9 @@ each fact:
 | **DISAGREEING** | two of the school's own pages state it two ways. Both recorded, never resolved |
 
 **With no differences**, say so in one line ("No differences: <School>'s summer data matches
-its live pages as of <date>.") and stop, unless Step 4b applies. Then ask the builder question.
-A skip or a NO-GO ends the run, with the NO-GO recorded (Step 8). An included GO plans the
-builder alone.
+its live pages as of <date>.") and stop, unless Step 4b's answer was "Assess". Then score the
+builder first, as below. A NO-GO or "Leave it out" ends the run, with the assessment recorded
+(Step 8). An included GO plans the builder alone.
 
 Both modes, by script:
 
@@ -358,6 +360,8 @@ Both modes, by script:
   distinct names, so the split costs nothing there.
 - **Count rows, distinct names (after the split suffix), camp-week offerings and weeks.**
   These feed the Catalog intro and the Compare cells.
+
+**Then score the builder**, if Step 4b's answer was "Assess", as Step 4b describes.
 
 ## Step 6 — Every surface against it
 
@@ -470,9 +474,11 @@ punctuation.
 - **A builder assessment** (Step 4b), GO or NO-GO, gets a dated `### Schedule Builder
   assessment <YYYY-MM-DD> (/summer-refresh): <verdict>` entry under `## Method`. It lists what
   fits, each gap with its shape-table row and what would turn it into a GO. On an included GO
-  the record also carries every builder fact `/summer-schedule-builder` Step 6 lists (every
-  camp day of every session, each row's block per session, the lunch rule and options, the
-  fee basis).
+  the record also carries every builder fact: the sections `/summer-schedule-builder` Step 6
+  lists (`## Season & Facilities` with every camp day of every session, missing days, hours
+  and the care window; the rates; the registration fee basis), each row's block per session
+  by its Step 3, the lunch rule and options, and a dated `### Transcription <year>` Method
+  entry saying how the session marks were read and checked.
 - **PDFs stay gitignored beside the record**, named `<School> - Summer Programs - <Year> Camp
   Brochure.pdf` so the ingest titles them cleanly.
 - When the refresh touches another area's facts (After School, Financial Aid), add a dated
@@ -494,7 +500,8 @@ Print the report, in this order:
 7. **The builder assessment**, when Step 4b ran: the counts, each shape row, the verdict and
    the user's call.
 
-**With no differences, one line and stop** (Step 5).
+**With no differences, one line and stop** (Step 5), unless Step 4b included the builder: then
+the plan below is builder-only, named `<slug>schedulebuilder`.
 
 Otherwise invoke `/plan` with the name `<short slug>summerrefresh` (for example
 `ccdsummerrefresh`, `pdsummerrefresh`, `cannonsummerrefresh`), or `<slug>schedulebuilder`
@@ -649,8 +656,9 @@ It asks nothing and plans nothing. It does not check every cited URL: `/site-rec
 > (`ccdsummer2027`).
 
 > **A builder verdict that is only reported is lost.** Charlotte Prep's 2027 roll scored the
-> builder NO-GO mid-build. The gaps were its grade labels, an age-listed camp, a four-day care
-> rate, an included-only lunch rule and no published registration fee. The next window could
+> builder NO-GO mid-build. The five gaps were its grade labels, an age-listed camp, a four-day
+> care rate, an included-only lunch rule and no published registration fee, and listing by age
+> did not help because only starting ages are published. The next window could
 > see that only because it went into the record's `## Method` and the plan's notes
 > (`prepsummerrefresh`). Step 8 records every assessment.
 

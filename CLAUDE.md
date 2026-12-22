@@ -531,7 +531,7 @@ roll is always the user's call**, and a builder school's Catalog, Cost Planner a
 Builder roll together or not at all, since they are one list. For a school without the Summer
 Schedule Builder it offers to assess the builder on the same slate: a GO joins the same plan,
 and a NO-GO is recorded in the research record (Charlotte Prep, 2026-12-22, plan
-`refreshbuilder`). It checks the ten places a
+`prepsummerrefresh`). It checks the ten places a
 summer is restated: the Catalog, the Cost Planner, the builder data, the four `summer-*`
 Compare cells and their row notes, the Compare category wiring in `summerMatrix.ts`, After
 School's summer box, the Financial Aid hidden-cost summer line, School at a Glance acreage,

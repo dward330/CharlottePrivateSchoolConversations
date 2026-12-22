@@ -328,3 +328,22 @@ Single-phase — adds no user-facing app text.
 | Step 4b drifts from `/summer-schedule-builder`'s rules as that skill changes | It cites Steps 3–7 by reference and restates only the extra facts to read |
 | A builder offered on a season about to be replaced | Not offered after "Wait" while the next season is posted (Decisions) |
 | The `INDEX.md` conflict with `prepsummerrefresh` | Step 1: keep both rows |
+
+## Implementation notes
+
+### Build (2026-12-22)
+
+- **Built in the planning window**, at the user's request (`/implement refreshbuilder` right
+  after `/plan`).
+- **Beyond the steps:**
+  - the skill's flow line names the builder question;
+  - the `SKILLS.md` family paragraph (around L68), listed in Context but in no step, says
+    summer-refresh offers the builder (review pass 1, #7).
+- **The Prep references are not on `main` yet.** Step 4b's worked example and the new trap
+  cite plan `prepsummerrefresh` and Prep's record Method entry. Both live on
+  `feat/prep-summer-refresh`, unmerged when this shipped (its Phase 2 translation is pending).
+  They resolve once that plan merges; nothing here depends on them.
+- **Prep's Financial Aid example line** in the skill (surface 7, "$175 to $600 a week (2026)")
+  was left as is: `prepsummerrefresh` had not merged (Out of scope).
+- **Skills Guide artifact** updated in place with `edit_version`, from version
+  `1797867713-30f8` to `1797944456-85de`.
