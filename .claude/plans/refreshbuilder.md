@@ -5,7 +5,7 @@ status: implemented
 phases: 1
 created: 2026-12-22
 branch: feat/refresh-builder
-prs: []
+prs: [621]
 ---
 
 # /summer-refresh offers the Schedule Builder to a school without it
