@@ -6,7 +6,7 @@
 // is an image-only PDF, read by eye. The 2025–26 Impact Report and the
 // five-year strategic plan are page-image booklets on calameo.com that the
 // school's own pages link, read by eye with every printed figure zoomed. The
-// full record, every quote with its URL (M1–M15), the facts the school states
+// full record, every quote with its URL (M1–M16), the facts the school states
 // two ways and the facts it does not state are in
 // source-material/school-at-a-glance/carmel-christian/
 //   Carmel Christian - School at a Glance - Official Site Research.md
@@ -29,8 +29,8 @@
 // Restated from Faith & Spiritual Life, and they must match (registered in
 // scripts/data_dependents.json): a ministry of Carmel Baptist Church; the
 // School Board as a standing committee of twelve church members with four-year
-// terms and an Elder Liaison; the CEF's 7-person committee; the Head of School;
-// and the mission quote.
+// terms and an Elder Liaison; the CEF's 7-person committee; the Head of School
+// and the Executive Director of Spiritual Life; and the mission quote.
 //
 // `colors` are the pair Carmel Christian's Faith & Spiritual Life section
 // already uses, navy #13294b and gold #FACD01.
@@ -276,7 +276,7 @@ export const carmelChristian: SchoolGlanceProgram = {
           {
             chip: { word: 'motto' },
             title: 'Scientia et Sapientia in Christo',
-            text: 'The Latin motto on the school seal. It means “knowledge and wisdom in Christ.”',
+            text: 'The Latin motto on the school seal. It means knowledge and wisdom in Christ.',
           },
         ],
       },
@@ -348,7 +348,7 @@ export const carmelChristian: SchoolGlanceProgram = {
         title: 'Endowment',
         href: LEGACY.url,
         value: '$323,235',
-        text: 'An endowment is money a school invests and draws on each year. This is the balance of the Legacy Fund, started in 2024.',
+        text: 'An endowment is money a school invests and draws on each year. This is the balance of the Legacy Fund, started in 2024, from the school’s 2025–26 Impact Report.',
       },
       {
         icon: 'bank',
@@ -415,7 +415,7 @@ export const carmelChristian: SchoolGlanceProgram = {
             chip: { year: '2024' },
             title: 'The Legacy Fund',
             href: LEGACY.url,
-            text: 'The school marks its 30th anniversary in the spring by starting an endowment.',
+            text: 'To mark the school’s 30th anniversary, the Carmel Educational Foundation sets out in the spring to start an endowment.',
           },
           {
             chip: { year: '2025–26' },

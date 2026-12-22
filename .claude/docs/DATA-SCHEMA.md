@@ -1413,7 +1413,8 @@ Advisory Council's appointment with the Catholic Schools Office's approval, and 
 Charlotte Foundation's management of the school's endowment funds; for Carmel Christian, facts
 Faith & Spiritual Life prints: a ministry of Carmel Baptist Church, the School Board of twelve
 church members with four-year terms and an Elder Liaison, the Carmel Educational Foundation's
-7-person committee, the Head of School and the mission). Davidson Day's Endowment
+7-person committee, the Head of School, the Executive Director of Spiritual Life and the
+mission). Davidson Day's Endowment
 cell is the first whose value is `None`: its 990 answers "No" on Part IV, line 10, and leaves
 Schedule D, Part V blank. Charlotte Catholic's enrollment, ratio and faculty figures come from
 its 2025 capital campaign booklet (its Case Statement), printed with the year (user,

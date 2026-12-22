@@ -29,6 +29,7 @@ Chrome, and every small figure was copied from a zoomed view.
 | M13 | https://www.carmelchristian.org/apps/pages/index.jsp?uREC_ID=487090&type=d&pREC_ID=1121831 | The Legacy Fund |
 | M14 | https://www.carmelchristian.org/apps/pages/index.jsp?uREC_ID=487090&type=d&pREC_ID=1145138 | The Carmel Fund |
 | M15 | https://www.carmelchristian.org/apps/pages/index.jsp?uREC_ID=503055&type=d | What We Believe: "Carmel Christian School, as a ministry of Carmel Baptist Church" (read 2026-11-28 for the Faith & Spiritual Life record) |
+| M16 | https://www.carmelchristian.org/Academic%20Vision%20_%20Philosophy%20of%20Christian%20Education.pdf | Academic Vision & Philosophy of Christian Education (PDF) |
 
 ## Students and campus
 
@@ -91,7 +92,7 @@ From M11 pp. 20-21 unless noted.
 - **Enrollment.** M1: 1124, for 2026-2027. M2: "Total student body: 1118" (Aug. 2026). M9: "an enrollment of 1140 students", no year. M11: "1,131 Students Prayed for by Name" is 2025-2026 and not an enrollment figure. Use **1124**: a live page, and the only one that names the year. A dev-only verify note is enough.
 - **Board size.** M7 says twelve members and lists thirteen names, one of them the Elder Liaison. The Faith & Spiritual Life sponsoring-church card prints "twelve"; use the same.
 - **Foundation committee.** M12: a 7-person committee. M11 names a chair and six members, which agrees.
-- **Advanced degrees.** The Academic Vision PDF says "Many of our teachers hold advanced degrees"; no share is published.
+- **Advanced degrees.** The Academic Vision PDF (M16) says "Many of our teachers hold advanced degrees"; no share is published.
 
 ## Checked against the school's other cards
 

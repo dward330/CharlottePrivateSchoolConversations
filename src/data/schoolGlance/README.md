@@ -196,14 +196,14 @@ on the first card; that changed at the English review.)
   capital campaign booklet, its 2025 Case Statement, printed with the year (user, 2026-12-17:
   "Use them, dated"), and the first with no Form 990 of its own: it is a diocesan school, so its
   Endowment cell is NOT STATED and the CCHS Foundation's separate filing is not used (user,
-  2026-12-17). For Carmel Christian there are five facts Faith & Spiritual Life
+  2026-12-17). For Carmel Christian there are six facts Faith & Spiritual Life
   prints: the school is a ministry of Carmel Baptist Church; its School Board is a standing
   committee of twelve church members with four-year terms and an Elder Liaison; the Carmel
-  Educational Foundation's 7-person committee; the Head of School; and the mission. A church
-  ministry, it files no Form 990, so its finances come from its own Impact Report, and its
-  Endowment cell is the Legacy Fund's published balance. Financial Aid & Tuition's "Not
-  published" tile for the school must stay limited to aid, because the yearly budget is printed
-  here.
+  Educational Foundation's 7-person committee; the Head of School; the Executive
+  Director of Spiritual Life; and the mission. A church ministry, it files no Form 990, so its
+  finances come from its own Impact Report, and its Endowment cell is the Legacy Fund's
+  published balance. Financial Aid & Tuition's "Not published" tile for the school must stay
+  limited to aid, because the yearly budget is printed here.
 - **Check the school's other cards first.** A fact another area also states (an opening
   year, a campus figure) must agree with it or stay out of this area; the conflict goes
   under *Stated two ways* in the research record.

@@ -385,3 +385,34 @@ changes. Two topics: `school-at-a-glance`, and one unit in `financial-aid-report
 ## Open questions
 
 - None blocking. The 1993 History line has a stated default (Step 4).
+
+## Implementation notes
+
+**Phase 1 built 2026-12-22.** Differences from the plan:
+
+- **Captcha.** carmelchristian.org still showed one at Step 2. The user completed it, and nine
+  pages were then re-read one at a time. Every value matched.
+- **Grades served** says "A Christian, college-prep school", without "day": no page read uses it.
+  "A ministry of Carmel Baptist Church" is from What We Believe, so that page (M15) joined the
+  Students & Campus sources and the Welcome page, which states none of its facts, left them.
+- **1993** reads "The year on the school's seal.", the plan's fallback: no page says who founded
+  the school.
+- **2017** reads "A Student Center and an addition to the gym are built." The report does not
+  plainly say who built them.
+- **Carmel Fund** says "in the two-week fall campaign", closer to the report than "in two weeks".
+- **Ingest.** Other schools' notes that changed only their rebuild date were restored.
+  Charlotte Catholic's note was also restored; it is behind its own source record (its
+  re-verification section is missing), which is outside this plan.
+- **Mobile audit** ran as a full sweep by itself, because `newContent.ts` has no scope rule. Passed.
+- **Coverage floor:** Carmel went from 9/13 to 10/13 areas; the bar did not move.
+
+### Adversarial review 2026-12-22
+
+**Pass 1:** 6 found, 6 confirmed, 0 rejected, 6 fixed, 0 declined.
+
+1. Endowment balance undated: fixed (names the 2025–26 Impact Report).
+2. 2024 History entry credited the school, not the foundation, and overstated "set out to": fixed.
+3. The Executive Director of Spiritual Life not registered as a shared fact: fixed.
+4. Our translation of the motto sat in quotation marks: fixed.
+5. No Implementation notes: fixed (this section).
+6. The Academic Vision PDF had no URL in the record: fixed (M16).
