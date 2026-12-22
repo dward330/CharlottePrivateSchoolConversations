@@ -1,7 +1,7 @@
 ---
 name: addschoolglancecm
 title: Add Carmel Christian School to School at a Glance (four tiles, five cards), English first
-status: in-progress
+status: english-done
 phases: 2
 created: 2026-12-22
 branch: feat/addschoolglancecm
@@ -421,3 +421,11 @@ changes. Two topics: `school-at-a-glance`, and one unit in `financial-aid-report
 
 1. The research record's own list of facts shared with Faith & Spiritual Life left out the
    Executive Director of Spiritual Life: fixed.
+
+**Pass 3 (on the pass-2 fix):** 0 found. **Pass 4:** skipped, nothing changed after pass 3.
+Nothing is open, and nothing was fixed without a re-review.
+
+**DATA-SCHEMA.md:** the review findings needed no new rule. The doc's list of Carmel's shared facts
+gained the Executive Director of Spiritual Life.
+
+**Before merging:** set the `newContent.ts` entry's `addedOn` to the real UTC merge date.
