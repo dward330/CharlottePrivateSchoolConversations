@@ -505,7 +505,9 @@ Print the report, in this order:
    the user's call.
 
 **With no differences, one line and stop** (Step 5), unless Step 4b included the builder: then
-the plan below is builder-only, named `<slug>schedulebuilder`.
+the plan below is builder-only, named `<slug>schedulebuilder`. When Step 4b ran and the builder
+was a NO-GO or left out, the one line also gives the builder verdict (item 7) and the path of
+the uncommitted record (Step 8).
 
 Otherwise invoke `/plan` with the name `<short slug>summerrefresh` (for example
 `ccdsummerrefresh`, `pdsummerrefresh`, `cannonsummerrefresh`), or `<slug>schedulebuilder`
