@@ -238,6 +238,7 @@ export const covenantDay: SchoolGlanceProgram = {
     verify: [
       'High school degrees are stated two ways: the live High School page says “over 83%” hold post-baccalaureate degrees; the August 2026 profile says 74% of full-time high school faculty hold advanced degrees. User decision 2026-12-22: print the live page’s 83% here and on College Support (registered dependent).',
       '175 counts full-time employees, not only teachers. The staff directory lists everyone and states no count; no count was made from it.',
+      'The July 2026 edition of the 2026–27 profile (still served, superseded by the August edition the college-guidance page links) lists “37 Teaching Faculty” for the high school. The August edition gives no count, so Teachers stays NOT STATED. College Support’s record cites the same 37.',
     ],
   },
 
@@ -509,7 +510,7 @@ export const covenantDay: SchoolGlanceProgram = {
           {
             chip: { year: '2024' },
             title: 'Covenant Field/Davis Track',
-            text: 'A field and track at the middle school open for play, PE and track practice.',
+            text: 'A field and track that give middle school students an outdoor play area, more outdoor PE and a practice space for track and field.',
           },
           {
             chip: { year: '2025' },
@@ -525,7 +526,7 @@ export const covenantDay: SchoolGlanceProgram = {
           {
             chip: { year: '2026' },
             title: 'The 1989 Society',
-            text: 'A new giving circle, named for the year the school was founded.',
+            text: 'The school’s giving circle, renamed from the Leadership Circle for the year the school was founded.',
           },
           {
             chip: { year: '2027' },
@@ -541,7 +542,7 @@ export const covenantDay: SchoolGlanceProgram = {
     verify: [
       '2006 is from the profile (“Since 2006, the year of its first graduating class” is College Support’s wording; registered dependent). No live page dates the first class.',
       'The timeline also notes the 2016 playground and the 2011 pavilion; both kept. No founders are named beyond Christ Covenant Church and “a small group of men and women”.',
-      'The 1989 Society was formerly called the Leadership Circle (Annual Report p. 2).',
+      'The 1989 Society was formerly called the Leadership Circle (Annual Report p. 2: “introducing the 1989 Society … (formerly Leadership Circle)”), so the entry says it was renamed.',
     ],
   },
 }

@@ -514,7 +514,10 @@ changes. Three topics: `school-at-a-glance`, `college-support` (the one tile) an
   so `check:live` reports 2 unresolvable entries in all nine locales. Phase 2's splice replaces
   them. Every other gate in `npm run build`, `check:runtime` included, was run and passes.
 - **Debt.** Only the research record and its two generated copies (the docs note and
-  `src/content/school-at-a-glance/covenant-day.json`) hold a debt figure, as for six earlier
-  schools; that content does not render. The browser found no "debt" on the page.
+  `src/content/school-at-a-glance/covenant-day.json`) hold a debt figure, as Charlotte Christian's
+  and Davidson Day's do; that content does not render. The browser found no "debt" on the page.
 - **Coverage floor:** Covenant Day went from 9/13 to 10/13 areas; the bar did not move (34/46).
 - **Before merging:** set the `newContent.ts` entry's `addedOn` to the real UTC merge date.
+- **Mobile audit** ran as a full sweep by itself, because `newContent.ts` has no scope rule. Passed:
+  no broken card and no page overflow at any width.
+- **Browser check** (installed Chrome, headless, 1280 light and dark, 390): every Step 9 item held.

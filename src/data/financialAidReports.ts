@@ -903,7 +903,7 @@ const CHARLOTTE_CHRISTIAN: FinancialAidReport = {
    totals exist anywhere to find — a first for this roster. */
 const COVENANT_DAY: FinancialAidReport = {
   title: 'Tuition & Financial Aid — Deep Dive Report',
-  meta: '2026–27 school year · figures as of 15 Aug 2026; aid fee and dates 22 Nov 2026',
+  meta: '2026–27 school year · figures as of 15 Aug 2026; aid fee and dates 22 Nov 2026; budget line 22 Dec 2026',
   framing: [
     {
       icon: 'info',

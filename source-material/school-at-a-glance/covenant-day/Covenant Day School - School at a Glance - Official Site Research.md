@@ -134,7 +134,7 @@ S1 timeline (decade tabs, all hidden-tab text):
 - 2011: "expanding the Wilcox C Building to include an addition to the Fireplace Room and the Academic Resources suite. That same year, Warner Park saw several updates, including the development of baseball, soccer, and practice fields, as well as the addition of a pavilion at the tennis courts."
 - 2013: "the first Butterfly Garden was planted behind the A Building".
 - 2016: "Covenant Day opened the current high school building and installed new playground equipment for the lower school."
-- 2024: "Covenant Day celebrated the opening of Covenant Field/Davis Track".
+- 2024: "In 2024, Covenant Day celebrated the opening of Covenant Field/Davis Track, a multi-use space designed to support the physical, social, and athletic development of students. The new field provides middle school students with a dedicated outdoor play area, expanded options for outdoor PE classes, and a long-awaited practice space for the school's track and field teams." (full sentence re-read 2026-12-23)
 - 2025: "construction began on a new worship and choir room addition to the Wilcox C Building".
 - 2025: "Covenant Day launched Phase 1 of the Forever Covenant campaign with the development of Warner Park".
 - S2: "1989" over "FOUNDED".
@@ -180,7 +180,7 @@ S1 timeline (decade tabs, all hidden-tab text):
 
 - S17 Forever Covenant campaign book (Issuu, Sept 25, 2025): not read.
 - 2024–2025 and 2023–2024 Annual Reports on Issuu: prior-year documents.
-- July 2026 edition of the profile (80% advanced degrees): superseded by the August edition.
+- July 2026 edition of the profile (80% advanced degrees; "37 Teaching Faculty" in its high school staff table, re-read 2026-12-23 at https://resources.finalsite.net/images/v1758547252/covenant/x8i0qddxvctsp5jqbpmt/2025-26HSGuidanceProfile.pdf): superseded by the August edition, which gives no teacher count. The Teachers cell stays NOT STATED.
 
 ## Method
 
