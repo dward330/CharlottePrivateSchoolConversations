@@ -532,3 +532,45 @@ Only after the user confirms the English.
 ## Open questions
 
 - None blocking. The user's two decisions of 2026-12-23 are recorded above.
+
+## Implementation notes
+
+**Phase 1 built 2026-12-23**, in the window that wrote the plan. Differences from the plan:
+
+- **Two History lines differ from Step 4's draft** (review pass 1, findings #4 and #5, both
+  picked by the user):
+  - 1992: the entry quotes the school, "In the school’s own words, “our Sardis Road campus opened
+    in 1992.”", instead of "The school’s own name for its campus." (the plan's fallback allowed
+    the school's words only). Its verify note says why.
+  - 2025: "The former dining hall is renovated into classrooms for the Early School’s extended
+    day." The plan's "becomes permanent classrooms" implied there were temporary ones, against
+    user decision 2.
+- **Step 2 re-read in full after review** (pass 1, finding #1). The first pass re-read only Fast
+  Facts and the board page, on the grounds that the record was same-day. Every page on Step 2's
+  list was then re-read (Impact Report pages 3–5 byte-identical; the 990's Part I, Part IV and
+  Schedule D unchanged). The record's implement re-verification note lists them.
+- **The record gained two quotes** (pass 1, findings #2 and #3): the Impact Report's page-5
+  sentence behind the Prep Fund cell ("Tuition covers most of what it costs … The Prep Fund
+  closes that gap every year.") and the strategic plan's 2023-2024 line the header comment
+  quotes ("which will fund a portion of the new lower school"). No printed text changed.
+- **Ingest:** other schools' notes that changed only their rebuild date were restored, and
+  `schools.json` was put back in HEAD's order (the ingest had moved Cannon's Admissions entry and
+  dropped the trailing newline), leaving only Prep's two new entries.
+- **Coverage floor:** Prep 9/13 → 10/13 areas, still under "Excluded from the floor" (K–8); the
+  bar did not move (34/46 rows, 10/13 areas).
+- **Dependents:** Step 7's re-grep found no restatement (Seher Khanna's title matches Admissions
+  and Financial Aid), and no Financial Aid framing claims the school publishes no budget, so
+  `scripts/data_dependents.json` is unchanged.
+- **Browser check** (installed Chrome, headless, from `vite preview`, every card open, 1280
+  light, 1280 dark, 390): Welcome Video (y 432) → School at a Glance (y 1138) → Latest News; the
+  contents list reads Welcome Video, School at a Glance (NEW), Latest News; tiles `440`, `8:1`,
+  `614`, `1971`; closed cards two-up with History full width; NOT STATED cells 3 / 2 / 0 / 0 / 0
+  with the legend on the first two cards only; "11 entries" and "8 entries" scroll captions;
+  every `href` right; the light blue legible in both themes; no `verify` text and no "loss",
+  "fire", "rebuild" or "modular" on the page; 0 overflow at every width;
+  `#school-at-a-glance/history` lands and opens.
+- **Mobile audit** widened to a full sweep by itself (`newContent.ts` has no scope rule): no
+  broken card and no page overflow at any width.
+- **Before merging:** set the `newContent.ts` entry's `addedOn` to the real UTC merge date (it
+  reads 2026-12-23 now).
+

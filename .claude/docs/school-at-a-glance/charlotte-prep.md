@@ -322,7 +322,8 @@ P10 and P11 (the division heads, K–4 and grades 5–8); P12 (the Director of P
 July 1 fiscal year); P13 (the $350,000 goal and 100% participation, the Impact Report link).
 P15's pages 3, 4 and 5 were re-downloaded from `image.isu.pub` and are byte-identical to the
 first read. P19: tax year 07-01-2025 to 06-30-2026, Part IV line 10 "No", Part I line 22
-$20,051,494 → $20,335,820. Nothing changed.
+$20,051,494 → $20,335,820; Schedule D re-opened (submission 2026-11-24): Part V (Endowment
+Funds) is still blank. Nothing changed.
 
 
 ---
