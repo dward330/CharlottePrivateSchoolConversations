@@ -509,3 +509,53 @@ Mechanism: `.claude/docs/prose-translation-architecture.md`.
 ## Open questions
 
 - None blocking. The user's two decisions of 2026-12-23 are recorded above.
+
+## Implementation notes
+
+**Phase 1 built 2026-12-23**, in the window that wrote the plan (the user ran `/implement`
+there). Differences from the plan:
+
+- **The Students & Campus note is three sentences, not one** (review pass 1, finding #3). The
+  plan's single 40-word sentence failed the plain-language hook (over 30 words, grade 18). The
+  shipped note: "The school’s campus map names the William S. Henry Family Academic Building,
+  Rankin Hall and the Kimbrell Learning Center. It also names the Pamela Kimbrell Warlick
+  Visual & Performing Arts Center. The James Heyward Henry Student Activity Center holds the gym
+  and the dining hall." A draft that said classes "meet in" those buildings was rejected: the
+  map names places and says nothing about what happens in them.
+- **Sports' careNote says "athletic venues"** (finding #4): the plan's "names its venues but
+  does not describe them" contradicted the arts-center row above it, which the card does
+  describe.
+- **Sports' "Athletic Director" became "Director of Athletics"** (finding #5, outside the plan's
+  original scope, user-approved 2026-12-23): the care row label, the two Academic Profile source
+  labels and the header comment, matching the profile, the directory and the Glance card.
+  Phase 2 re-splices that label with the facilities units.
+- **The research record gained two things** (findings #1 and #2): the Head of School letter's
+  sentence behind the History line "surveys and focus groups" (G17, page 3), and a second
+  re-verification that re-opened the annual report's pages 3, 5 and 6–7, which Step 2's first
+  pass had skipped. Every figure was unchanged; the content JSON was re-ingested.
+- **`check:live` is red in Phase 1, as expected.** It names exactly the Sports facilities
+  stamps this plan changed (`10c1b3fd`, `643d095a`, `038a61f0`, `9d4d522c`, `4d3ff496`,
+  `8c25ff75`) in all nine locales; Phase 2 re-splices them. Every gate after it in the build
+  chain was run on its own and passed (`check:chrome`, `check:runtime`, `check:moneytext`,
+  `check:dates`, `check:spans`, `check:news`, `check:photos`, `check:cardlink`,
+  `check:newcontent`), and every gate before it passed inside the build (`check:schema`,
+  `check:spelling` 0, `check:consistency`). Same precedent as `addschoolglancecc` and
+  `addschoolglancedd`.
+- **`check:metrics` exits 1 on findings already on `main`:** the Charlotte Christian "Podcast
+  Episode 33 Saleh Athletic Center" subtopic, and two Gaston Day records that are not ingested by
+  design (`admissions/_compare/` and the news-board record). No new unmatched subtopic.
+- **Ingest:** other schools' notes that changed only their rebuild date were restored, and
+  `schools.json` was put back in HEAD's order (the two-topic ingest had reordered it), leaving
+  only Gaston Day's two new entries.
+- **Coverage floor:** Gaston Day 9/13 → 10/13 areas; the bar did not move (34/46, 10/13).
+- **Browser check** (installed Chrome, headless, from `vite preview`, every card open, 1280
+  light, 1280 dark, 390): Welcome Video (y 432) → School at a Glance (y 1138) → Latest News
+  (y 1709); tiles `510`, `8:1`, `1967`, `15`; five cards two-up with History wide; NOT STATED
+  chips 4 / 2 / 0 / 0 / 0 with the legend on the first two cards only; "11 entries" and "7
+  entries" scroll captions; every `href` right; the gold legible in both themes; no `verify`
+  text; 0 overflow at every width; `#school-at-a-glance/history` lands and opens; NEW on the
+  area chip and cards. Sports: six venues, no "60", the Campus Map in its sources.
+- **Mobile audit** widened to a full sweep by itself (`newContent.ts` has no scope rule): no
+  broken card and no page overflow at any width.
+- **Before merging:** set the `newContent.ts` entry's `addedOn` to the real UTC merge date (it
+  reads 2026-12-23 now).

@@ -15,7 +15,7 @@
 //    confirmed absence, so the Compare commit rows are deliberate nulls and the
 //    funnel card would be an empty shell. Same treatment as the omitted cards
 //    on Davidson Day and Covenant Day.
-//  - 1f Coaching — only the Athletic Director (Lulu Brase) and the 2025
+//  - 1f Coaching — only the Director of Athletics (Lulu Brase) and the 2025
 //    volleyball head coach (Derek Bing) are named anywhere public; there is no
 //    tenure ledger, no coach bios, no records-by-coach. Two names is not a card.
 //  - 1h National Stage & NIL — no national schedule, no national ranking, and
@@ -112,7 +112,7 @@ export const gastonDay: SportsProgram = {
     sources: [
       { label: 'MaxPreps — Gaston Day Spartans (sport list by gender and season)', url: MAXPREPS },
       { label: 'MaxPreps — Gaston Day volleyball (varsity / JV / freshman levels, 2A classification)', url: MAXPREPS_VB },
-      { label: 'gastonday.org — Academic Profile 2025-2026 (Athletic Director)', url: PROFILE },
+      { label: 'gastonday.org — Academic Profile 2025-2026 (Director of Athletics)', url: PROFILE },
       { label: 'gastondayathletics.com — Spartan Athletics', url: ATHLETICS },
     ],
   },
@@ -384,7 +384,7 @@ export const gastonDay: SportsProgram = {
     ],
     care: [
       {
-        label: 'Athletic Director',
+        label: 'Director of Athletics',
         text: 'Lulu Brase, named in the school’s own Academic Profile. She also co-directs the summer camp program.',
       },
       {
@@ -401,9 +401,9 @@ export const gastonDay: SportsProgram = {
       },
     ],
     careNote:
-      'This card is short because Gaston Day names its venues but does not describe them. The one document that would, the Athletic Handbook, is mentioned on the school’s athletics site, but not in a form this page can show.',
+      'This card is short because Gaston Day names its athletic venues but does not describe them. The one document that would, the Athletic Handbook, is mentioned on the school’s athletics site, but not in a form this page can show.',
     sources: [
-      { label: 'gastonday.org — Academic Profile 2025-2026 (Athletic Director, five-county draw)', url: PROFILE },
+      { label: 'gastonday.org — Academic Profile 2025-2026 (Director of Athletics, five-county draw)', url: PROFILE },
       { label: 'gastonday.org — Campus Map, September 2025 (PDF: venue names)', url: MAP },
       { label: 'gastondayathletics.com — Spartan Athletics (handbook referenced)', url: ATHLETICS },
       { label: 'gastonday.org — Middle School (grades 6-8 athletics and eligibility)', url: 'https://www.gastonday.org/middle-school/' },

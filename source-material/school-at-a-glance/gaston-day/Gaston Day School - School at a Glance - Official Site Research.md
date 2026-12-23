@@ -232,9 +232,13 @@ is tax year 2024, "tax year beginning 07-01-2024, and ending 06-30-2025", submit
 - 2025: the "Together We Build Tomorrow" capital campaign (G11; officially launched in fall
   2025, G17).
 - 2025–26: 3 new Lower School classrooms; 2026–27: 4 expanded Middle School classrooms (G15).
-- The strategic plan, "Lead the Way", came from a year-long planning process (G13); the
-  2024–25 report says "We also took important steps forward … we launched a strategic
-  planning process" (G17), so the plan followed in 2025–26.
+- The strategic plan, "Lead the Way", came from a year-long planning process (G13). The
+  2024–25 report's Head of School letter (G17, page 3): "We also took important steps forward
+  as an institution. With our Board of Trustees, we launched a strategic planning process
+  designed to chart the course for Gaston Day's future. Hundreds of you—parents, students,
+  alumni, and faculty—shared your thoughts through surveys and focus groups, helping us
+  clarify our collective hopes and values." So the planning ran in 2024–25 and the plan
+  followed in 2025–26.
 - Gaston County community partner: "Gaston Day School is proud to be a partner with Go Gaston
   NC" (G3). Not a history fact; not used.
 
@@ -347,3 +351,16 @@ grade spans and heads); G9 ("founded in February 2019"); G10; G11 ("2025 Capital
 files); G13 (LeeAnn Harris, Chair); G14 (the priorities and the faculty investment); G15
 (counters 10M, 3, 4, 500, unchanged). G18 and G19 re-downloaded: SHA-1s unchanged. The live
 College Counseling page still links the 2025-2026 profile (no 2026–27 edition posted).
+
+### Re-verification 2026-12-23, annual report (plan addschoolglancegds, review pass 1)
+
+The first re-verification above left out G17, so the flipbook was re-opened in the Yumpu
+reader the same day and read by zooming each page image. Page 3 (Head of School letter): the
+strategic-planning sentence now quoted under *History* ("Hundreds of you—parents, students,
+alumni, and faculty—shared your thoughts through surveys and focus groups"), and "the
+official launch of our capital campaign this fall". Page 5 ("Annual Fund Numbers AT A
+GLANCE"): $265,224, $250,215, $7,083, $7,925, 100% faculty/staff and 100% Board of Trustees
+participation, all unchanged. Pages 6–7 ("All About Rankin Hall"): "This fall, Gaston Day
+School proudly opened Rankin Hall, a 25,000-square-foot academic facility", 13 classrooms,
+"the first new building constructed on our campus in nearly 20 years", named for "Dr.
+Richard Rankin, former long-time Head of School", all unchanged.
