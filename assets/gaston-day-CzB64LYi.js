@@ -1,4 +1,4 @@
-var e=`gaston-day`,t=`sports`,n=32,r=[{subtopic:`College Commitments Class of 2027`,source_file:`Gaston Day - Sports - College Commitments Class of 2027.md`,preview:`# Gaston Day — Sports — College Commitments, Class of 2027 (current seniors)`,text:`# Gaston Day — Sports — College Commitments, Class of 2027 (current seniors)`},{subtopic:`Sweep record (2026-11-08)`,source_file:null,preview:`Searched: the 17 HighSchoolOT per-sport recruiting trackers (no Class of 2027 entry for any roster school yet — they fill after the signing periods), the NC Football News 2027 NC commitment tracker, 247Sports' 2027 NC football and basketball rankings, Team 91 Charlotte's 2027 commitment list (Jan 2026), Ultimate…`,text:`Searched: the 17 HighSchoolOT per-sport recruiting trackers (no Class of 2027 entry for any
+var e=`gaston-day`,t=`sports`,n=33,r=[{subtopic:`College Commitments Class of 2027`,source_file:`Gaston Day - Sports - College Commitments Class of 2027.md`,preview:`# Gaston Day — Sports — College Commitments, Class of 2027 (current seniors)`,text:`# Gaston Day — Sports — College Commitments, Class of 2027 (current seniors)`},{subtopic:`Sweep record (2026-11-08)`,source_file:null,preview:`Searched: the 17 HighSchoolOT per-sport recruiting trackers (no Class of 2027 entry for any roster school yet — they fill after the signing periods), the NC Football News 2027 NC commitment tracker, 247Sports' 2027 NC football and basketball rankings, Team 91 Charlotte's 2027 commitment list (Jan 2026), Ultimate…`,text:`Searched: the 17 HighSchoolOT per-sport recruiting trackers (no Class of 2027 entry for any
 roster school yet — they fill after the signing periods), the NC Football News 2027 NC
 commitment tracker, 247Sports' 2027 NC football and basketball rankings, Team 91 Charlotte's
 2027 commitment list (Jan 2026), Ultimate Lacrosse Charlotte and Team 91 Carolina girls'
@@ -63,10 +63,10 @@ Conference string: \`'Southern'\` (12 existing uses), not \`'SoCon'\` (3).`},{su
  the tracker spells it "Isben"). She passes the graduate test, since she is a senior on the
  2023-24 girls tennis roster. **Unverified:** she is absent from Emerson's women's tennis
  rosters for 2024-25 and 2025-26, and no second source was found. A reader-submitted
- tracker alone is a lead, not a row (the Cannon girls-lacrosse precedent).`},{subtopic:`Program and Championship Ledger 2026`,source_file:`Gaston Day School - Sports - Program and Championship Ledger 2026.md`,preview:`# Gaston Day School — Sports (Program and Championship Ledger 2026) - School: Gaston Day School — Spartans. NCISAA 2A. - Athletic Director: Lulu Brase (named in the 2025-26 Academic Profile).`,text:`# Gaston Day School — Sports (Program and Championship Ledger 2026)
+ tracker alone is a lead, not a row (the Cannon girls-lacrosse precedent).`},{subtopic:`Program and Championship Ledger 2026`,source_file:`Gaston Day School - Sports - Program and Championship Ledger 2026.md`,preview:`# Gaston Day School — Sports (Program and Championship Ledger 2026) - School: Gaston Day School — Spartans. NCISAA 2A. - Director of Athletics: Lulu Brase (named in the 2025-26 Academic Profile).`,text:`# Gaston Day School — Sports (Program and Championship Ledger 2026)
 
 - **School:** Gaston Day School — **Spartans**. NCISAA **2A**.
-- **Athletic Director:** **Lulu Brase** (named in the 2025-26 Academic Profile).`},{subtopic:`Source URLs`,source_file:null,preview:`| Ref | URL | What it covers | | --- | --- | --- | | S1 | https://www.maxpreps.com/nc/gastonia/gaston-day-spartans/ | Full sport list by gender and season; AD listed as Lulu Brase; co-ed private | | S2 | https://www.maxpreps.com/nc/gastonia/gaston-day-spartans/volleyball/ | Volleyball levels (varsity, JV, freshman),…`,text:`| Ref | URL | What it covers |
+- **Director of Athletics:** **Lulu Brase** (named in the 2025-26 Academic Profile).`},{subtopic:`Source URLs`,source_file:null,preview:`| Ref | URL | What it covers | | --- | --- | --- | | S1 | https://www.maxpreps.com/nc/gastonia/gaston-day-spartans/ | Full sport list by gender and season; AD listed as Lulu Brase; co-ed private | | S2 | https://www.maxpreps.com/nc/gastonia/gaston-day-spartans/volleyball/ | Volleyball levels (varsity, JV, freshman),…`,text:`| Ref | URL | What it covers |
 | --- | --- | --- |
 | S1 | https://www.maxpreps.com/nc/gastonia/gaston-day-spartans/ | Full sport list by gender and season; AD listed as Lulu Brase; co-ed private |
 | S2 | https://www.maxpreps.com/nc/gastonia/gaston-day-spartans/volleyball/ | Volleyball levels (**varsity, JV, freshman**), NCISAA 2A classification, 2025 title match detail |
@@ -134,7 +134,28 @@ plan, **no further research pass should be spent rediscovering this absence.**`}
 conference, 2nd in conference) at the time of this pass. That is a live mid-season figure,
 not a completed-season result, and it is **not** carried into the app: a season ledger row
 must be a final record. Completed prior-season won-lost records were not available in an
-extractable form from the JS-rendered athletics site.`},{subtopic:`Varsity Roster Cross-Reference 2026`,source_file:`Gaston Day School - Sports - Varsity Roster Cross-Reference 2026.md`,preview:`# Gaston Day School — Sports — Varsity Roster Cross-Reference (2026)`,text:`# Gaston Day School — Sports — Varsity Roster Cross-Reference (2026)`},{subtopic:`Result in one line`,source_file:null,preview:`From nothing on record to 3 committed, 2 Division I, 1 Power 4 for the Classes of 2024–2026: two volleyball players (Megan Brown ’24, Wofford; Anne Bradley Bing ’25, South Carolina) and one boys basketball player (Braylen Todd ’26, Johnson & Wales–Charlotte, C2C, NCAA Division III; corrected 2026-11-22). Gaston Day…`,text:`From nothing on record to **3** committed, **2** Division I, **1** Power 4 for the Classes of
+extractable form from the JS-rendered athletics site.`},{subtopic:`Campus venues (2026-12-23, plan addschoolglancegds)`,source_file:null,preview:"From the school's own Campus Map (September 2025), https://www.gastonday.org/wp-content/uploads/2025/09/MAP-Flyers.pdf (2,156,832 bytes, SHA-1 `05b5cca6d38cc148124b21fb58a2a58c98f2a0c3`, created 2025-09-04), linked from the gastonday.org site header and the College Counseling page, read with `pdftotext -layout`. The…",text:`From the school's own **Campus Map** (September 2025),
+https://www.gastonday.org/wp-content/uploads/2025/09/MAP-Flyers.pdf (2,156,832 bytes, SHA-1
+\`05b5cca6d38cc148124b21fb58a2a58c98f2a0c3\`, created 2025-09-04), linked from the gastonday.org
+site header and the College Counseling page, read with \`pdftotext -layout\`. The athletic
+places it names, quoted:
+
+- "I. The James Heyward Henry Student Activity Center (including Gym & Dining Hall)"
+- "D. The Pharr Athletic Field"
+- "J. Quad Field"
+- "L. Henry Field"
+- "M. Francis H. Henry Baseball Field"
+- "N. Spartan Field House"
+
+The map also names "C. Pamela Kimbrell Warlick Visual & Performing Arts Center". It gives no
+acreage, seat counts or other detail for any venue, and no pool.
+
+**Removed:** the Facilities card's "60 acres" / "A 60-acre campus" came from Private School
+Review (S8, a third-party site). The school's own pages give no acreage anywhere (site search
+for "acres" and "acre", 2026-12-23), so the figure and its citation were removed and the card
+names the map's venues instead (user, 2026-12-23: "Fix it in this plan"). The full read is in
+\`source-material/school-at-a-glance/gaston-day/Gaston Day School - School at a Glance - Official Site Research.md\`
+(source G19). Do not add the 60 acres back.`},{subtopic:`Varsity Roster Cross-Reference 2026`,source_file:`Gaston Day School - Sports - Varsity Roster Cross-Reference 2026.md`,preview:`# Gaston Day School — Sports — Varsity Roster Cross-Reference (2026)`,text:`# Gaston Day School — Sports — Varsity Roster Cross-Reference (2026)`},{subtopic:`Result in one line`,source_file:null,preview:`From nothing on record to 3 committed, 2 Division I, 1 Power 4 for the Classes of 2024–2026: two volleyball players (Megan Brown ’24, Wofford; Anne Bradley Bing ’25, South Carolina) and one boys basketball player (Braylen Todd ’26, Johnson & Wales–Charlotte, C2C, NCAA Division III; corrected 2026-11-22). Gaston Day…`,text:`From nothing on record to **3** committed, **2** Division I, **1** Power 4 for the Classes of
 2024–2026: two volleyball players (Megan Brown ’24, Wofford; Anne Bradley Bing ’25, South
 Carolina) and one boys basketball player (Braylen Todd ’26, Johnson & Wales–Charlotte,
 C2C, NCAA Division III; corrected 2026-11-22). Gaston Day had no College Pipeline card before this pass, and the two Compare window
@@ -277,4 +298,4 @@ Evidence for each final:
 
 Dropped, under the usual bar of a title or a runner-up year: boys golf 2021 (3rd), the girls swimming finishes of 4th and 5th, the boys and girls basketball semifinals and quarterfinals, and every cross country finish.
 
----`}],i={school_slug:e,topic_slug:t,section_count:32,sections:r};export{i as default,e as school_slug,n as section_count,r as sections,t as topic_slug};
+---`}],i={school_slug:e,topic_slug:t,section_count:33,sections:r};export{i as default,e as school_slug,n as section_count,r as sections,t as topic_slug};
