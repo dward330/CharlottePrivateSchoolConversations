@@ -157,10 +157,15 @@ Financial Aid & Tuition record transcribes.
  "154 donors". P5 (2024-2025 report card): "We completed the first capital campaign in our
  school's history. The campaign was very successful. After exceeding our first fundraising
  goal, a higher goal was set, and ultimately that goal was exceeded as well." (Goals not
- stated.) No page of its own: the Impact Report page (P14) is its link.
+ stated.) P5 (2023-2024 report card): "Major donors have been identified for the school's
+ first capital campaign, which will fund a portion of the new lower school." No page of its
+ own: the Impact Report page (P14) is its link.
 - P15 p.3: "the Prep Fund … reached an all-time high of $368,101 this year." p.5: "$368,101
  Total Raised", "63% Parent Participation", "100% Board of Trustee Participation", "100%
  Faculty & Staff Participation", "6 Areas of Impact".
+- P15 p.5, "How it Works": "Tuition covers most of what it costs to educate a student at
+ Charlotte Prep, but not all of it. The Prep Fund closes that gap every year." P13: "The Prep
+ Fund is the school's top fundraising priority".
 - P13: "The 2026-2027 Prep Fund: Excellence and Innovation in the Classroom / Help us reach
  our goal of $350,000 and 100% parent participation."
 - P13, the six areas: "Tools for Teaching and Learning; Professional Development; Diversity,
@@ -301,10 +306,23 @@ Part IV line 10 "No"; Part I line 22 $20,051,494 → $20,335,820.
 
 ### Re-verification 2026-12-23 (plan addschoolglanceprep, implement)
 
-Same day as the research, so the 7-day freshness rule does not apply. A light re-check
-anyway: P1 Fast Facts (440, 40%, 8:1, 16, 60%, 77, 614 and the five accreditations and
-affiliations) and P4's board officers (Jeff Mitchell, Jade Murray, Kristen Martin, David
-Reisner, with Todd Ballaban as Head of School) read the same in Claude in Chrome.
+Same day as the research, so the 7-day freshness rule does not apply; the plan's Step 2 list
+was re-read in full anyway (the first pass re-read only P1 and P4; review pass 1, finding #1).
+In Claude in Chrome: P1 Fast Facts (440, 40%, 8:1, 16, 60%, 77, 614 and the five
+accreditations and affiliations); P2 (the mission sentence, the four pillars' definitions,
+1971, 1992, 1998, and planning that "began in January 2022"); P3 (Todd Ballaban's bio);
+P4 (the four board officers and the Head of School); P5 (the plan's name and its three goals,
+the 2024-2025 report card's new building, cottages and dining hall, "We completed the first
+capital campaign in our school's history", the 2023-2024 card's "which will fund a portion of
+the new lower school", and the master plan "completed in December 2023 and shared with the
+school community in January 2024"); P7 (40 percent, 77 countries, the Director of Equity,
+Belonging, & Engagement); P8 ("Intentionally scaled at around 400 students", Seher Khanna);
+P9 (degree-educated and Montessori certified, ages two to five, the Head of Early School);
+P10 and P11 (the division heads, K–4 and grades 5–8); P12 (the Director of Philanthropy, the
+July 1 fiscal year); P13 (the $350,000 goal and 100% participation, the Impact Report link).
+P15's pages 3, 4 and 5 were re-downloaded from `image.isu.pub` and are byte-identical to the
+first read. P19: tax year 07-01-2025 to 06-30-2026, Part IV line 10 "No", Part I line 22
+$20,051,494 → $20,335,820. Nothing changed.
 
 
 ---

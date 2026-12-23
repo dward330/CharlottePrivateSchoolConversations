@@ -360,7 +360,7 @@ export const charlottePrep: SchoolGlanceProgram = {
           {
             chip: { year: '1992' },
             title: 'The Sardis Road campus opens',
-            text: 'The school’s own name for its campus.',
+            text: 'In the school’s own words, “our Sardis Road campus opened in 1992.”',
           },
           {
             chip: { year: '1998' },
@@ -389,7 +389,7 @@ export const charlottePrep: SchoolGlanceProgram = {
             chip: { year: '2025' },
             title: 'The new Lower School building opens',
             href: NEW_BUILDING.url,
-            text: 'Teachers move in for the first day of the 2025–26 school year. The former dining hall becomes permanent classrooms for the Early School’s extended day.',
+            text: 'Teachers move in for the first day of the 2025–26 school year. The former dining hall is renovated into classrooms for the Early School’s extended day.',
           },
           {
             chip: { year: '2025' },
@@ -402,7 +402,7 @@ export const charlottePrep: SchoolGlanceProgram = {
     sources: [MISSION, PLAN, MASTER_PLAN, IMPACT, NEW_BUILDING, HEAD],
     verify: [
       'User decision 2026-12-23: History shows only the 2025 opening. The 2023 loss of the old Lower School building (news posts of September and October 2023) and its cause (the 2024–25 annual report, a lead) are not printed anywhere in this area. Keep “rebuild” out of every line.',
-      '1992: the mission page’s words, “our Sardis Road campus opened in 1992”. The address is 212 Boyce Road; “where it is today” is not stated, so it is not printed.',
+      '1992: the mission page’s words, “our Sardis Road campus opened in 1992”. The address is 212 Boyce Road; the entry quotes the school rather than saying the campus is where the school is today.',
       '2025: the strategic plan’s 2024-2025 report card says teachers moved in “in time for the first day of the 2025-2026 school year”; the Impact Report says the ribbon was cut in August. Three cottages were removed then, too (not printed).',
       'Not printed: Joy Term (January 2025; Course Offerings covers it) and the 50th-anniversary heading on the mission page.',
     ],
