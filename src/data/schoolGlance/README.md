@@ -12,8 +12,9 @@ same day (plan `addschoolglancecannon`), likewise, Davidson Day School the same 
 `addschoolglancecchs`), likewise, Carmel Christian School on 2026-12-22 (plan
 `addschoolglancecm`), likewise, Covenant Day School the same day (plan
 `addschoolglancecovenant`), likewise, Hickory Grove Christian School on 2026-12-23 (plan
-`addschoolglancehg`), with four cards: it publishes no finances, and Gaston Day School the same
-day (plan `addschoolglancegds`), with no new shape.
+`addschoolglancehg`), with four cards: it publishes no finances, Gaston Day School the same
+day (plan `addschoolglancegds`), with no new shape, and Charlotte Preparatory School the same day
+(plan `addschoolglanceprep`), the area's first K–8 school, with no new shape.
 
 The area answers a parent's first questions about a school: how big it is, how big a
 class is, who teaches, how many families come back, who accredits and runs it, how it is
@@ -240,6 +241,12 @@ on the first card; that changed at the English review.)
   profile's 510, 8:1 and 68 full-time faculty, printed with the year, over the older "500
   approximate", 10:1 and "65 full and part-time faculty and staff" on its live Fast Facts and
   Welcome pages (user, 2026-12-23, "Profile, dated"); the ratio cell names the 10:1.
+  For Charlotte Prep, the area's first K–8 school, no other area restates its figures (Admissions
+  names Seher Khanna with the same title). Its Endowment cell is `None`: its Form 990 for the year
+  ending June 30, 2026 answers "No" on Part IV, line 10. Its enrollment is the Fast Facts page's
+  440 over the Admissions page's "around 400" (user, 2026-12-23). Its History shows only the 2025
+  opening of the new Lower School building and never the 2023 loss of the old one, and no line
+  says "rebuild" (user, 2026-12-23).
 - **Check the school's other cards first.** A fact another area also states (an opening
   year, a campus figure) must agree with it or stay out of this area; the conflict goes
   under *Stated two ways* in the research record.
