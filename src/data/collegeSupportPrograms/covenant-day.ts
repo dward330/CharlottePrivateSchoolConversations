@@ -18,7 +18,11 @@ import type { CollegeSupportProgram } from '../collegeSupport.ts'
 
 const GUIDANCE = 'https://www.covenantday.org/academics/college-guidance'
 // Two 2026-2027 editions. August 2026 is the one the college-guidance page links
-// (74% advanced degrees, 3.5 units of Bible). July 2026 is still served and is the
+// (3.5 units of Bible). Its 74% of full-time HS faculty with advanced degrees is
+// superseded on the transcript tile by the live High School page's "over 83% of
+// high school teachers hold post-baccalaureate degrees" (the live page wins;
+// user, 2026-12-22, plan addschoolglancecovenant, which School at a Glance's
+// Faculty card prints too). July 2026 is still served and is the
 // only one printing the staff table, 85 seniors, AP gating, the 4-or-5 share, the
 // AP Scholar tiers and the five-year SAT/ACT averages.
 const PROFILE_2627 =
@@ -173,7 +177,7 @@ export const covenantDay: CollegeSupportProgram = {
       { value: '96%', label: 'of AP exams scored 3+ in 2026 (401 exams, 179 students)' },
       { value: '78%', label: 'of AP scores were a 4 or 5' },
       { value: '1263 / 26', label: 'Class of 2026 SAT / ACT averages' },
-      { value: '74%', label: 'of HS faculty hold advanced degrees' },
+      { value: '83%', label: 'of HS teachers hold a degree beyond a bachelor’s' },
     ],
     meritTitle: 'The five-year AP line, as the profile charts it',
     meritApResults: true,
@@ -209,6 +213,7 @@ export const covenantDay: CollegeSupportProgram = {
       { label: 'High School Profile 2024–2025 (PDF)', url: PROFILE_2425 },
       { label: 'High School Profile 2023–24 (PDF)', url: PROFILE_2324 },
       { label: 'High School Profile 2026–2027, July edition (AP gating, 4-or-5 share, PDF)', url: PROFILE_2627_JULY },
+      { label: 'covenantday.org — High School (teachers’ advanced degrees)', url: HS_ACADEMICS },
     ],
   },
 

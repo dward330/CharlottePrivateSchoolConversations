@@ -9,8 +9,9 @@ Providence Day School on 2026-12-16 (plan `addschoolglancepd`), likewise, Charlo
 Christian School the same day (plan `addschoolglancecc`), likewise, Cannon School the
 same day (plan `addschoolglancecannon`), likewise, Davidson Day School the same day
 (plan `addschoolglancedd`), likewise, Charlotte Catholic High School on 2026-12-17 (plan
-`addschoolglancecchs`), likewise, and Carmel Christian School on 2026-12-22 (plan
-`addschoolglancecm`), likewise.
+`addschoolglancecchs`), likewise, Carmel Christian School on 2026-12-22 (plan
+`addschoolglancecm`), likewise, and Covenant Day School the same day (plan
+`addschoolglancecovenant`), likewise.
 
 The area answers a parent's first questions about a school: how big it is, how big a
 class is, who teaches, how many families come back, who accredits and runs it, how it is
@@ -203,7 +204,18 @@ on the first card; that changed at the English review.)
   Director of Spiritual Life; and the mission. A church ministry, it files no Form 990, so its
   finances come from its own Impact Report, and its Endowment cell is the Legacy Fund's
   published balance. Financial Aid & Tuition's "Not published" tile for the school must stay
-  limited to aid, because the yearly budget is printed here.
+  limited to aid, because the yearly budget is printed here. For Covenant Day there are
+  four groups. College Support prints the 350 high school students, the 83% of high school
+  teachers with advanced degrees (moved there from the profile's 74% in the same plan, user
+  2026-12-22, because the live High School page says "over 83%"), the 2006 first graduating
+  class, and its NACCAP and NACAC memberships. Sports prints Warner Park's 27 acres. Faith &
+  Spiritual Life prints that the school is a ministry of Christ Covenant Church (PCA), the
+  mission quote, the Session's appointment of the Board of Trustees and the Head of School.
+  Also a church ministry, Covenant Day files no Form 990 (the IRS treats it as a religious
+  organization), so its finances come from its own 2025–2026 Annual Report. The Finances card
+  prints the operating budget without its "Financial Aid & Base Discounts" line, which
+  Financial Aid & Tuition prints in *Aid in Numbers* instead, labeled as aid plus discounts
+  (user, 2026-12-22); that card's "Not published" tile stays limited to aid.
 - **Check the school's other cards first.** A fact another area also states (an opening
   year, a campus figure) must agree with it or stay out of this area; the conflict goes
   under *Stated two ways* in the research record.

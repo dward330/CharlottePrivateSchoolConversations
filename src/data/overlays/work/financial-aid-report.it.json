@@ -4739,12 +4739,12 @@
       "t": "Quanto costano le attività della Lower School? Il documento delle quote attuale le elenca senza prezzarle."
     },
     {
-      "text": "2026–27 school year · figures as of 15 Aug 2026; aid fee and dates 22 Nov 2026",
-      "of": "ed0cf5be",
+      "text": "2026–27 school year · figures as of 15 Aug 2026; aid fee and dates 22 Nov 2026; budget line 22 Dec 2026",
+      "of": "02ba0ca8",
       "at": [
         "covenant-day:meta"
       ],
-      "t": "Anno scolastico 2026–27 · dati aggiornati al 15 ago 2026; quota e date degli aiuti al 22 nov 2026"
+      "t": "Anno scolastico 2026–27 · dati aggiornati al 15 ago 2026; quota e date degli aiuti al 22 nov 2026; voce di bilancio al 22 dic 2026"
     },
     {
       "text": "Tuition and payment terms are for 2026–27. The 2025–26 terms supply last year’s rates only. The aid dates are from the 2026–27 cycle, which has closed.",
@@ -5092,27 +5092,42 @@
       "t": "Non pubblicato"
     },
     {
-      "text": "aid totals, averages, or budgets",
-      "of": "3838e82f",
+      "text": "aid alone, averages, or share on aid",
+      "of": "4f6eb5e3",
       "at": [
         "covenant-day:sections[3].stats[1].label"
       ],
-      "t": "totali, medie o budget degli aiuti"
+      "t": "solo aiuti, medie o quota di beneficiari degli aiuti"
     },
     {
-      "text": "The school publishes no share of students on aid, no total awarded and no average award.",
-      "of": "1f3fec6c",
+      "text": "The school publishes no share of students on aid and no average award. Its 2025–26 budget gives financial aid and base discounts as one figure.",
+      "of": "f26fabdb",
       "at": [
-        "covenant-day:sections[3].figureNote",
-        "carmel-christian:sections[3].figureNote"
+        "covenant-day:sections[3].figureNote"
       ],
-      "t": "La scuola non pubblica alcuna quota di studenti che ricevono aiuti, alcun totale assegnato né alcuna assegnazione media."
+      "t": "La scuola non pubblica la quota di studenti che ricevono aiuti né l’importo medio degli aiuti. Il suo bilancio 2025–26 indica gli aiuti economici e gli sconti di base sulla retta come un’unica cifra."
+    },
+    {
+      "text": "PUBLISHED — AID AND DISCOUNTS AS ONE FIGURE",
+      "of": "ca6ba53e",
+      "at": [
+        "covenant-day:sections[3].boxes[0].tag"
+      ],
+      "t": "PUBBLICATO — AIUTI E SCONTI COME UN’UNICA CIFRA"
+    },
+    {
+      "text": "The school’s 2025–26 Annual Report lists **$1,406,137** for “Financial Aid & Base Discounts” in its operating budget. It counts aid and discounts together, so it is not an aid total by itself.",
+      "of": "eb917d88",
+      "at": [
+        "covenant-day:sections[3].boxes[0].body"
+      ],
+      "t": "L’Annual Report 2025–26 della scuola indica **$1,406,137** per “Financial Aid & Base Discounts” (aiuti economici e sconti di base sulla retta) nel suo bilancio operativo. Conta insieme aiuti e sconti, quindi da solo non è un totale degli aiuti."
     },
     {
       "text": "NOT PUBLISHED — AND NOT RECOVERABLE",
       "of": "98106920",
       "at": [
-        "covenant-day:sections[3].boxes[0].tag",
+        "covenant-day:sections[3].boxes[1].tag",
         "carmel-christian:sections[3].boxes[0].tag",
         "hickory-grove-christian:sections[2].boxes[0].tag"
       ],
@@ -5122,7 +5137,7 @@
       "text": "Covenant Day is a ministry of Christ Covenant Church (PCA), and the IRS designates it a **religious organization not required to file Form 990** (EIN 56-1656570, exempt since 1989). ProPublica’s Nonprofit Explorer confirms no filing exists. When a school files a Form 990, its aid totals can be checked against a return. Here there is **no filing to check**. The gap comes from how the school is set up, not from a page that has yet to be found.",
       "of": "9d5c66b9",
       "at": [
-        "covenant-day:sections[3].boxes[0].body"
+        "covenant-day:sections[3].boxes[1].body"
       ],
       "t": "Covenant Day è un ministero della Christ Covenant Church (PCA), e l'IRS la designa come **organizzazione religiosa non tenuta a presentare il Form 990** (EIN 56-1656570, esente dal 1989). Il Nonprofit Explorer di ProPublica conferma che non esiste alcuna presentazione. Quando una scuola presenta un Form 990, i suoi totali di aiuto possono essere verificati rispetto a una dichiarazione. Qui non c'è **alcuna presentazione da verificare**. La lacuna deriva da come è costituita la scuola, non da una pagina ancora da trovare."
     },
@@ -6210,6 +6225,14 @@
         "carmel-christian:sections[3].stats[1].label"
       ],
       "t": "totali degli aiuti, medie o budget degli aiuti"
+    },
+    {
+      "text": "The school publishes no share of students on aid, no total awarded and no average award.",
+      "of": "1f3fec6c",
+      "at": [
+        "carmel-christian:sections[3].figureNote"
+      ],
+      "t": "La scuola non pubblica alcuna quota di studenti che ricevono aiuti, alcun totale assegnato né alcuna assegnazione media."
     },
     {
       "text": "Carmel Christian is a ministry of Carmel Baptist Church. As a church-affiliated organization, it is **not required to file Form 990**, and ProPublica returns no filing for the school itself. When a school files a Form 990, its aid totals can be checked against a return. Here there is **no filing to check**. The gap comes from how the school is set up, not from a page that has yet to be found.",

@@ -4739,12 +4739,12 @@
       "t": "Lower School की गतिविधियों की लागत कितनी है? मौजूदा शुल्क दस्तावेज़ उनके नाम तो देता है पर क़ीमत नहीं।"
     },
     {
-      "text": "2026–27 school year · figures as of 15 Aug 2026; aid fee and dates 22 Nov 2026",
-      "of": "ed0cf5be",
+      "text": "2026–27 school year · figures as of 15 Aug 2026; aid fee and dates 22 Nov 2026; budget line 22 Dec 2026",
+      "of": "02ba0ca8",
       "at": [
         "covenant-day:meta"
       ],
-      "t": "2026–27 शैक्षणिक वर्ष · 15 अगस्त 2026 तक के आँकड़े; सहायता शुल्क और तारीख़ें 22 नवंबर 2026 की"
+      "t": "2026–27 शैक्षणिक वर्ष · 15 अगस्त 2026 तक के आँकड़े; सहायता शुल्क और तारीख़ें 22 नवंबर 2026 की; बजट पंक्ति 22 दिसंबर 2026 की"
     },
     {
       "text": "Tuition and payment terms are for 2026–27. The 2025–26 terms supply last year’s rates only. The aid dates are from the 2026–27 cycle, which has closed.",
@@ -5092,27 +5092,42 @@
       "t": "प्रकाशित नहीं"
     },
     {
-      "text": "aid totals, averages, or budgets",
-      "of": "3838e82f",
+      "text": "aid alone, averages, or share on aid",
+      "of": "4f6eb5e3",
       "at": [
         "covenant-day:sections[3].stats[1].label"
       ],
-      "t": "सहायता कुल, औसत, या बजट"
+      "t": "सिर्फ़ सहायता, औसत, या सहायता पाने वालों का हिस्सा"
     },
     {
-      "text": "The school publishes no share of students on aid, no total awarded and no average award.",
-      "of": "1f3fec6c",
+      "text": "The school publishes no share of students on aid and no average award. Its 2025–26 budget gives financial aid and base discounts as one figure.",
+      "of": "f26fabdb",
       "at": [
-        "covenant-day:sections[3].figureNote",
-        "carmel-christian:sections[3].figureNote"
+        "covenant-day:sections[3].figureNote"
       ],
-      "t": "स्कूल सहायता पाने वाले छात्रों का कोई हिस्सा, कोई कुल दिया गया और कोई औसत अनुदान प्रकाशित नहीं करता।"
+      "t": "स्कूल यह प्रकाशित नहीं करता कि कितने प्रतिशत छात्रों को सहायता मिलती है, और न ही औसत सहायता राशि। इसका 2025–26 का बजट वित्तीय सहायता और मूल ट्यूशन छूट (base discounts) को एक ही आँकड़े में देता है।"
+    },
+    {
+      "text": "PUBLISHED — AID AND DISCOUNTS AS ONE FIGURE",
+      "of": "ca6ba53e",
+      "at": [
+        "covenant-day:sections[3].boxes[0].tag"
+      ],
+      "t": "प्रकाशित — सहायता और छूट एक ही आँकड़े में"
+    },
+    {
+      "text": "The school’s 2025–26 Annual Report lists **$1,406,137** for “Financial Aid & Base Discounts” in its operating budget. It counts aid and discounts together, so it is not an aid total by itself.",
+      "of": "eb917d88",
+      "at": [
+        "covenant-day:sections[3].boxes[0].body"
+      ],
+      "t": "स्कूल की 2025–26 Annual Report अपने संचालन बजट में “Financial Aid & Base Discounts” (वित्तीय सहायता और मूल छूट) के लिए **$1,406,137** दिखाती है। इसमें सहायता और छूट एक साथ गिनी गई हैं, इसलिए यह अकेले सहायता की कुल राशि नहीं है।"
     },
     {
       "text": "NOT PUBLISHED — AND NOT RECOVERABLE",
       "of": "98106920",
       "at": [
-        "covenant-day:sections[3].boxes[0].tag",
+        "covenant-day:sections[3].boxes[1].tag",
         "carmel-christian:sections[3].boxes[0].tag",
         "hickory-grove-christian:sections[2].boxes[0].tag"
       ],
@@ -5122,7 +5137,7 @@
       "text": "Covenant Day is a ministry of Christ Covenant Church (PCA), and the IRS designates it a **religious organization not required to file Form 990** (EIN 56-1656570, exempt since 1989). ProPublica’s Nonprofit Explorer confirms no filing exists. When a school files a Form 990, its aid totals can be checked against a return. Here there is **no filing to check**. The gap comes from how the school is set up, not from a page that has yet to be found.",
       "of": "9d5c66b9",
       "at": [
-        "covenant-day:sections[3].boxes[0].body"
+        "covenant-day:sections[3].boxes[1].body"
       ],
       "t": "Covenant Day, Christ Covenant Church (PCA) की एक ministry है, और IRS इसे **Form 990 दाखिल करने के लिए आवश्यक नहीं एक धार्मिक संगठन** नामित करता है (EIN 56-1656570, 1989 से छूट-प्राप्त)। ProPublica का Nonprofit Explorer पुष्टि करता है कि कोई filing मौजूद नहीं है। जब कोई स्कूल Form 990 दाख़िल करता है, तो उसकी सहायता के कुल आँकड़े किसी return से जाँचे जा सकते हैं। यहाँ **जाँचने के लिए कोई filing नहीं** है। यह कमी स्कूल की बनावट से आती है, किसी ऐसे पेज से नहीं जो अभी मिलना बाक़ी हो।"
     },
@@ -6210,6 +6225,14 @@
         "carmel-christian:sections[3].stats[1].label"
       ],
       "t": "सहायता कुल, औसत, या सहायता बजट"
+    },
+    {
+      "text": "The school publishes no share of students on aid, no total awarded and no average award.",
+      "of": "1f3fec6c",
+      "at": [
+        "carmel-christian:sections[3].figureNote"
+      ],
+      "t": "स्कूल सहायता पाने वाले छात्रों का कोई हिस्सा, कोई कुल दिया गया और कोई औसत अनुदान प्रकाशित नहीं करता।"
     },
     {
       "text": "Carmel Christian is a ministry of Carmel Baptist Church. As a church-affiliated organization, it is **not required to file Form 990**, and ProPublica returns no filing for the school itself. When a school files a Form 990, its aid totals can be checked against a return. Here there is **no filing to check**. The gap comes from how the school is set up, not from a page that has yet to be found.",

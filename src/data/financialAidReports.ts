@@ -903,7 +903,7 @@ const CHARLOTTE_CHRISTIAN: FinancialAidReport = {
    totals exist anywhere to find — a first for this roster. */
 const COVENANT_DAY: FinancialAidReport = {
   title: 'Tuition & Financial Aid — Deep Dive Report',
-  meta: '2026–27 school year · figures as of 15 Aug 2026; aid fee and dates 22 Nov 2026',
+  meta: '2026–27 school year · figures as of 15 Aug 2026; aid fee and dates 22 Nov 2026; budget line 22 Dec 2026',
   framing: [
     {
       icon: 'info',
@@ -1020,18 +1020,22 @@ const COVENANT_DAY: FinancialAidReport = {
       confidence: 25,
       stats: [
         { value: 'No 990', label: 'church ministry — IRS-exempt from filing' },
-        { value: 'Not published', label: 'aid totals, averages, or budgets' },
+        { value: 'Not published', label: 'aid alone, averages, or share on aid' },
       ],
       figureNote:
-        'The school publishes no share of students on aid, no total awarded and no average award.',
+        'The school publishes no share of students on aid and no average award. Its 2025–26 budget gives financial aid and base discounts as one figure.',
       boxes: [
+        {
+          tag: 'PUBLISHED — AID AND DISCOUNTS AS ONE FIGURE',
+          body: 'The school’s 2025–26 Annual Report lists **$1,406,137** for “Financial Aid & Base Discounts” in its operating budget. It counts aid and discounts together, so it is not an aid total by itself.',
+        },
         {
           tag: 'NOT PUBLISHED — AND NOT RECOVERABLE',
           body: 'Covenant Day is a ministry of Christ Covenant Church (PCA), and the IRS designates it a **religious organization not required to file Form 990** (EIN 56-1656570, exempt since 1989). ProPublica’s Nonprofit Explorer confirms no filing exists. When a school files a Form 990, its aid totals can be checked against a return. Here there is **no filing to check**. The gap comes from how the school is set up, not from a page that has yet to be found.',
         },
       ],
       source:
-        'projects.propublica.org — [Nonprofit Explorer](https://projects.propublica.org/nonprofits/organizations/561656570), EIN 56-1656570, retrieved 15 Aug 2026',
+        'projects.propublica.org — [Nonprofit Explorer](https://projects.propublica.org/nonprofits/organizations/561656570), EIN 56-1656570, retrieved 15 Aug 2026; [2025–2026 Annual Report](https://issuu.com/covenantday/docs/annual_report_2026_pages), p. 4, read 22 Dec 2026',
     },
     {
       id: 'fa-merit',

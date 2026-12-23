@@ -14,6 +14,7 @@
         "charlotte-catholic:stats[0].label",
         "charlotte-country-day:stats[0].label",
         "cannon:stats[0].label",
+        "covenant-day:stats[0].label",
         "davidson-day:stats[0].label",
         "carmel-christian:stats[0].label"
       ],
@@ -34,6 +35,7 @@
       "at": [
         "providence-day:stats[1].label",
         "charlotte-latin:stats[1].label",
+        "covenant-day:stats[1].label",
         "davidson-day:stats[1].label",
         "carmel-christian:stats[1].label"
       ],
@@ -102,6 +104,7 @@
         "charlotte-catholic:size.cells[0].title",
         "charlotte-country-day:size.cells[0].title",
         "cannon:size.cells[0].title",
+        "covenant-day:size.cells[0].title",
         "davidson-day:size.cells[0].title",
         "carmel-christian:size.cells[0].title"
       ],
@@ -177,6 +180,7 @@
         "providence-day:size.cells[4].title",
         "charlotte-latin:size.cells[3].title",
         "charlotte-christian:size.cells[4].title",
+        "covenant-day:size.cells[3].title",
         "davidson-day:size.cells[3].title",
         "carmel-christian:size.cells[3].title"
       ],
@@ -231,6 +235,7 @@
         "charlotte-christian:size.cells[6].title",
         "charlotte-catholic:size.cells[4].title",
         "cannon:size.cells[5].title",
+        "covenant-day:size.cells[9].title",
         "davidson-day:size.cells[6].title",
         "carmel-christian:size.cells[5].title"
       ],
@@ -261,6 +266,7 @@
         "charlotte-latin:size.cells[6].title",
         "charlotte-christian:size.cells[7].title",
         "cannon:size.cells[6].title",
+        "covenant-day:size.cells[12].title",
         "davidson-day:size.cells[7].title",
         "carmel-christian:size.cells[11].title"
       ],
@@ -325,6 +331,7 @@
         "charlotte-catholic:size.cells[7].title",
         "charlotte-country-day:size.cells[10].title",
         "cannon:size.cells[10].title",
+        "covenant-day:size.cells[13].title",
         "davidson-day:size.cells[10].title",
         "carmel-christian:size.cells[8].title"
       ],
@@ -345,7 +352,8 @@
         "providence-day:size.cells[12].title",
         "charlotte-latin:size.cells[8].title",
         "charlotte-catholic:size.cells[8].title",
-        "cannon:size.cells[11].title"
+        "cannon:size.cells[11].title",
+        "covenant-day:size.cells[14].title"
       ],
       "t": "প্রাক্তন শিক্ষার্থী"
     },
@@ -511,6 +519,7 @@
         "charlotte-catholic:faculty.cells[3].title",
         "charlotte-country-day:faculty.cells[6].title",
         "cannon:faculty.cells[4].title",
+        "covenant-day:faculty.cells[6].title",
         "davidson-day:faculty.cells[3].title",
         "carmel-christian:faculty.cells[3].title"
       ],
@@ -577,6 +586,7 @@
         "providence-day:governance.groups[0].entries[1].title",
         "charlotte-christian:governance.groups[0].entries[1].title",
         "charlotte-country-day:governance.groups[0].entries[0].title",
+        "covenant-day:governance.groups[0].entries[1].title",
         "davidson-day:governance.groups[0].entries[0].title"
       ],
       "t": "Southern Association of Colleges and Schools"
@@ -702,6 +712,7 @@
         "charlotte-catholic:governance.groups[0].entries[8].title",
         "charlotte-country-day:governance.groups[0].entries[6].title",
         "cannon:governance.groups[0].entries[7].title",
+        "covenant-day:governance.groups[0].entries[10].title",
         "davidson-day:governance.groups[0].entries[8].title",
         "carmel-christian:governance.groups[0].entries[9].title"
       ],
@@ -1133,6 +1144,7 @@
         "charlotte-latin:stats[2].label",
         "charlotte-christian:stats[2].label",
         "cannon:stats[3].label",
+        "covenant-day:stats[2].label",
         "davidson-day:stats[2].label",
         "carmel-christian:stats[2].label"
       ],
@@ -1186,6 +1198,7 @@
         "charlotte-latin:size.cells[2].title",
         "charlotte-country-day:size.cells[2].title",
         "cannon:size.cells[2].title",
+        "covenant-day:size.cells[2].title",
         "davidson-day:size.cells[2].title"
       ],
       "t": "Lower School ও Middle School-এর শিক্ষার্থী"
@@ -1259,6 +1272,7 @@
         "charlotte-latin:size.cells[7].text",
         "charlotte-catholic:size.cells[7].text",
         "cannon:size.cells[10].text",
+        "covenant-day:size.cells[13].text",
         "davidson-day:size.cells[10].text",
         "carmel-christian:size.cells[8].text"
       ],
@@ -2082,7 +2096,8 @@
       "text": "JK–12",
       "of": "12658e2c",
       "at": [
-        "charlotte-christian:size.cells[6].value"
+        "charlotte-christian:size.cells[6].value",
+        "covenant-day:size.cells[9].value"
       ],
       "t": "JK–12"
     },
@@ -2189,6 +2204,7 @@
         "charlotte-christian:faculty.cells[1].title",
         "charlotte-catholic:faculty.cells[2].title",
         "cannon:faculty.cells[3].title",
+        "covenant-day:faculty.cells[1].title",
         "davidson-day:faculty.cells[1].title"
       ],
       "t": "শিক্ষক"
@@ -2197,7 +2213,8 @@
       "text": "The school does not say how many of its employees teach.",
       "of": "3a9e742f",
       "at": [
-        "charlotte-christian:faculty.cells[1].text"
+        "charlotte-christian:faculty.cells[1].text",
+        "covenant-day:faculty.cells[1].text"
       ],
       "t": "কর্মীদের মধ্যে কতজন পড়ান, স্কুল তা বলে না।"
     },
@@ -2291,6 +2308,7 @@
       "at": [
         "charlotte-christian:governance.groups[0].entries[3].title",
         "cannon:governance.groups[0].entries[1].title",
+        "covenant-day:governance.groups[0].entries[3].title",
         "davidson-day:governance.groups[0].entries[2].title",
         "carmel-christian:governance.groups[0].entries[2].title"
       ],
@@ -2466,6 +2484,7 @@
       "of": "d1939632",
       "at": [
         "charlotte-christian:finances.cells[4].title",
+        "covenant-day:finances.cells[6].title",
         "carmel-christian:finances.cells[2].title"
       ],
       "t": "বেতন ও সুবিধা"
@@ -3099,6 +3118,7 @@
       "at": [
         "charlotte-catholic:faculty.cells[3].text",
         "cannon:faculty.cells[4].text",
+        "covenant-day:faculty.cells[6].text",
         "davidson-day:faculty.cells[3].text",
         "carmel-christian:faculty.cells[3].text"
       ],
@@ -3318,7 +3338,8 @@
       "text": "$10.5 million",
       "of": "3cef558b",
       "at": [
-        "charlotte-catholic:finances.cells[0].value"
+        "charlotte-catholic:finances.cells[0].value",
+        "covenant-day:finances.cells[14].value"
       ],
       "t": "$10.5 মিলিয়ন"
     },
@@ -3334,7 +3355,8 @@
       "text": "Raised so far",
       "of": "f01e7758",
       "at": [
-        "charlotte-catholic:finances.cells[1].title"
+        "charlotte-catholic:finances.cells[1].title",
+        "covenant-day:finances.cells[15].title"
       ],
       "t": "এ পর্যন্ত সংগ্রহ"
     },
@@ -3872,6 +3894,7 @@
       "at": [
         "charlotte-country-day:size.cells[1].text",
         "cannon:size.cells[1].text",
+        "covenant-day:size.cells[1].text",
         "carmel-christian:size.cells[1].text"
       ],
       "t": "গ্রেড 9–12-এর শিক্ষার্থী, স্কুলের 2026–27 প্রোফাইল থেকে।"
@@ -5633,6 +5656,1030 @@
       "t": "2008 সালে গৃহীত। এই মূলমন্ত্রের ভিত্তি স্কুলের লক্ষ্য এবং ছয়টি প্রধান মূল্যবোধ: সাহস, সততা, অনুরাগ, শ্রদ্ধা, দলগত কাজ ও দয়া।"
     },
     {
+      "text": "junior kindergarten through grade 12, June 30, 2026",
+      "of": "3a1029f6",
+      "at": [
+        "covenant-day:stats[0].note"
+      ],
+      "t": "জুনিয়র কিন্ডারগার্টেন থেকে গ্রেড 12 পর্যন্ত, 30 জুন 2026"
+    },
+    {
+      "text": "the school’s average student-to-teacher ratio",
+      "of": "5eff4d32",
+      "at": [
+        "covenant-day:stats[1].note"
+      ],
+      "t": "স্কুলের গড় শিক্ষার্থী-শিক্ষক অনুপাত"
+    },
+    {
+      "text": "the first high school opened in 2005",
+      "of": "a772b383",
+      "at": [
+        "covenant-day:stats[2].note"
+      ],
+      "t": "প্রথম হাই স্কুল চালু হয় 2005 সালে"
+    },
+    {
+      "text": "average class size",
+      "of": "4bee83e1",
+      "at": [
+        "covenant-day:stats[3].label",
+        "davidson-day:stats[3].label",
+        "carmel-christian:stats[3].label"
+      ],
+      "t": "ক্লাসের গড় আকার"
+    },
+    {
+      "text": "most middle and high school classes",
+      "of": "1fb29642",
+      "at": [
+        "covenant-day:stats[3].note"
+      ],
+      "t": "মিডল ও হাই স্কুলের বেশির ভাগ ক্লাস"
+    },
+    {
+      "text": "Covenant Day had 1,052 students, from junior kindergarten through grade 12, on June 30, 2026. Its average student-to-teacher ratio is 6:1-11:1.",
+      "of": "8c2a4709",
+      "at": [
+        "covenant-day:size.headline"
+      ],
+      "t": "30 জুন 2026-এ Covenant Day-এ জুনিয়র কিন্ডারগার্টেন থেকে গ্রেড 12 পর্যন্ত 1,052 জন শিক্ষার্থী ছিল। এর গড় শিক্ষার্থী-শিক্ষক অনুপাত 6:1-11:1।"
+    },
+    {
+      "text": "Junior kindergarten through grade 12, on June 30, 2026, from the school’s 2025–26 Annual Report.",
+      "of": "80f24075",
+      "at": [
+        "covenant-day:size.cells[0].text"
+      ],
+      "t": "জুনিয়র কিন্ডারগার্টেন থেকে গ্রেড 12 পর্যন্ত, 30 জুন 2026-এ, স্কুলের 2025–26 Annual Report (বার্ষিক প্রতিবেদন) থেকে।"
+    },
+    {
+      "text": "High School students",
+      "of": "3b826c3d",
+      "at": [
+        "covenant-day:size.cells[1].title",
+        "carmel-christian:size.cells[1].title"
+      ],
+      "t": "High School-এর শিক্ষার্থী"
+    },
+    {
+      "text": "The school does not publish enrollment for these grades.",
+      "of": "6eefeebb",
+      "at": [
+        "covenant-day:size.cells[2].text",
+        "carmel-christian:size.cells[2].text"
+      ],
+      "t": "এই গ্রেডগুলোর ভর্তির সংখ্যা স্কুল প্রকাশ করে না।"
+    },
+    {
+      "text": "The school’s average student-to-teacher ratio. This is not the same as class size.",
+      "of": "34623861",
+      "at": [
+        "covenant-day:size.cells[3].text"
+      ],
+      "t": "স্কুলের গড় শিক্ষার্থী-শিক্ষক অনুপাত। এটি ক্লাসের আকারের সমান নয়।"
+    },
+    {
+      "text": "Average class size, junior kindergarten",
+      "of": "5502232c",
+      "at": [
+        "covenant-day:size.cells[4].title"
+      ],
+      "t": "ক্লাসের গড় আকার, জুনিয়র কিন্ডারগার্টেন"
+    },
+    {
+      "text": "From the school’s admissions questions page.",
+      "of": "083df05a",
+      "at": [
+        "covenant-day:size.cells[4].text"
+      ],
+      "t": "স্কুলের ভর্তি-সংক্রান্ত প্রশ্নোত্তরের পাতা থেকে।"
+    },
+    {
+      "text": "Average class size, kindergarten",
+      "of": "a0da2e99",
+      "at": [
+        "covenant-day:size.cells[5].title"
+      ],
+      "t": "ক্লাসের গড় আকার, কিন্ডারগার্টেন"
+    },
+    {
+      "text": "From the same page.",
+      "of": "cdf327d7",
+      "at": [
+        "covenant-day:size.cells[5].text",
+        "covenant-day:size.cells[6].text",
+        "covenant-day:size.cells[7].text"
+      ],
+      "t": "একই পাতা থেকে।"
+    },
+    {
+      "text": "Average class size, grades 1–3",
+      "of": "137850a8",
+      "at": [
+        "covenant-day:size.cells[6].title"
+      ],
+      "t": "ক্লাসের গড় আকার, গ্রেড 1–3"
+    },
+    {
+      "text": "Average class size, grades 4–5",
+      "of": "43184659",
+      "at": [
+        "covenant-day:size.cells[7].title"
+      ],
+      "t": "ক্লাসের গড় আকার, গ্রেড 4–5"
+    },
+    {
+      "text": "Average class size, middle and high school",
+      "of": "97ad4f21",
+      "at": [
+        "covenant-day:size.cells[8].title"
+      ],
+      "t": "ক্লাসের গড় আকার, মিডল ও হাই স্কুল"
+    },
+    {
+      "text": "Most classes. Size depends on the subject and level, and many high school classes are smaller.",
+      "of": "039844f5",
+      "at": [
+        "covenant-day:size.cells[8].text"
+      ],
+      "t": "বেশির ভাগ ক্লাস। আকার বিষয় ও স্তরের ওপর নির্ভর করে, আর হাই স্কুলের অনেক ক্লাস এর চেয়ে ছোট।"
+    },
+    {
+      "text": "A Christ-centered, college-prep school and a ministry of Christ Covenant Church (PCA).",
+      "of": "df2f842c",
+      "at": [
+        "covenant-day:size.cells[9].text"
+      ],
+      "t": "একটি খ্রিস্টকেন্দ্রিক, কলেজ-প্রস্তুতিমূলক স্কুল এবং Christ Covenant Church (PCA)-এর একটি পরিচর্যা কাজ (মিনিস্ট্রি)।"
+    },
+    {
+      "text": "High school building",
+      "of": "d1b18dc1",
+      "at": [
+        "covenant-day:size.cells[10].title"
+      ],
+      "t": "হাই স্কুল ভবন"
+    },
+    {
+      "text": "54,000 square feet",
+      "of": "8567582d",
+      "at": [
+        "covenant-day:size.cells[10].value"
+      ],
+      "t": "54,000 বর্গফুট"
+    },
+    {
+      "text": "Opened in 2016, with labs, a greenhouse, a makerspace and a college guidance suite.",
+      "of": "8b9d7f40",
+      "at": [
+        "covenant-day:size.cells[10].text"
+      ],
+      "t": "2016 সালে চালু হয়, এতে আছে ল্যাব, একটি গ্রিনহাউস, একটি মেকারস্পেস এবং কলেজ নির্দেশনার একটি কক্ষ-সমষ্টি।"
+    },
+    {
+      "text": "Warner Park",
+      "of": "e19cdf36",
+      "at": [
+        "covenant-day:size.cells[11].title",
+        "covenant-day:history.groups[0].entries[2].title"
+      ],
+      "t": "Warner Park"
+    },
+    {
+      "text": "27 acres",
+      "of": "43ba5e00",
+      "at": [
+        "covenant-day:size.cells[11].value"
+      ],
+      "t": "27 একর"
+    },
+    {
+      "text": "Athletic fields directly across from the main campus.",
+      "of": "e87fa55c",
+      "at": [
+        "covenant-day:size.cells[11].text"
+      ],
+      "t": "মূল ক্যাম্পাসের ঠিক উল্টো দিকে খেলার মাঠ।"
+    },
+    {
+      "text": "The school does not give the size of its main campus in Matthews.",
+      "of": "0777a894",
+      "at": [
+        "covenant-day:size.cells[12].text"
+      ],
+      "t": "Matthews-এ মূল ক্যাম্পাসের আয়তন স্কুল জানায় না।"
+    },
+    {
+      "text": "The school does not publish how many graduates it has.",
+      "of": "bad4b107",
+      "at": [
+        "covenant-day:size.cells[14].text"
+      ],
+      "t": "স্কুলের কতজন স্নাতক আছে, স্কুল তা প্রকাশ করে না।"
+    },
+    {
+      "text": "International Program.",
+      "of": "906d69f3",
+      "at": [
+        "covenant-day:size.note.strong"
+      ],
+      "t": "আন্তর্জাতিক প্রোগ্রাম।"
+    },
+    {
+      "text": "High school students from Haiti, France, Germany, China, Ethiopia, Honduras and Nigeria have studied at Covenant Day, living with host families during the school year.",
+      "of": "4c7c5abb",
+      "at": [
+        "covenant-day:size.note.text"
+      ],
+      "t": "হাইতি, ফ্রান্স, জার্মানি, চীন, ইথিওপিয়া, হন্ডুরাস ও নাইজেরিয়া থেকে আসা হাই স্কুলের শিক্ষার্থীরা Covenant Day-এ পড়েছে, শিক্ষাবর্ষজুড়ে আশ্রয়দাতা পরিবারের সঙ্গে থেকে।"
+    },
+    {
+      "text": "Covenant Day had 175 full-time employees on June 30, 2026. Over 83% of its high school teachers hold a degree beyond a bachelor’s.",
+      "of": "1b58d509",
+      "at": [
+        "covenant-day:faculty.headline"
+      ],
+      "t": "30 জুন 2026-এ Covenant Day-এর পূর্ণকালীন কর্মী ছিলেন 175 জন। এর হাই স্কুলের 83%-এর বেশি শিক্ষকের স্নাতকের চেয়ে উচ্চতর ডিগ্রি আছে।"
+    },
+    {
+      "text": "Full-time employees",
+      "of": "ed1e36fb",
+      "at": [
+        "covenant-day:faculty.cells[0].title"
+      ],
+      "t": "পূর্ণকালীন কর্মী"
+    },
+    {
+      "text": "Teachers and staff, on June 30, 2026, from the school’s 2025–26 Annual Report.",
+      "of": "38ed8209",
+      "at": [
+        "covenant-day:faculty.cells[0].text"
+      ],
+      "t": "শিক্ষক ও কর্মী, 30 জুন 2026-এ, স্কুলের 2025–26 Annual Report থেকে।"
+    },
+    {
+      "text": "High school teachers with advanced degrees",
+      "of": "9deddf31",
+      "at": [
+        "covenant-day:faculty.cells[2].title"
+      ],
+      "t": "উচ্চতর ডিগ্রিধারী হাই স্কুল শিক্ষক"
+    },
+    {
+      "text": "Teachers holding a degree beyond a bachelor’s, from the school’s High School page.",
+      "of": "acfe254a",
+      "at": [
+        "covenant-day:faculty.cells[2].text"
+      ],
+      "t": "স্নাতকের চেয়ে উচ্চতর ডিগ্রিধারী শিক্ষক, স্কুলের High School পাতা থেকে।"
+    },
+    {
+      "text": "Lower and Middle School advanced degrees",
+      "of": "975756ab",
+      "at": [
+        "covenant-day:faculty.cells[3].title"
+      ],
+      "t": "Lower School ও Middle School-এ উচ্চতর ডিগ্রি"
+    },
+    {
+      "text": "The school gives this share for high school teachers only.",
+      "of": "aa398e5d",
+      "at": [
+        "covenant-day:faculty.cells[3].text"
+      ],
+      "t": "স্কুল এই অংশটি শুধু হাই স্কুলের শিক্ষকদের জন্য দেয়।"
+    },
+    {
+      "text": "High school teachers’ degrees",
+      "of": "db3a5f50",
+      "at": [
+        "covenant-day:faculty.cells[4].title"
+      ],
+      "t": "হাই স্কুল শিক্ষকদের ডিগ্রি"
+    },
+    {
+      "text": "All",
+      "of": "75afe364",
+      "at": [
+        "covenant-day:faculty.cells[4].value",
+        "covenant-day:faculty.cells[5].value"
+      ],
+      "t": "সবাই"
+    },
+    {
+      "text": "Every high school teacher has a bachelor’s or master’s degree and takes training each year.",
+      "of": "db269adf",
+      "at": [
+        "covenant-day:faculty.cells[4].text"
+      ],
+      "t": "হাই স্কুলের প্রত্যেক শিক্ষকের স্নাতক বা স্নাতকোত্তর ডিগ্রি আছে এবং তাঁরা প্রতি বছর প্রশিক্ষণ নেন।"
+    },
+    {
+      "text": "Teaching licenses",
+      "of": "c9bc3682",
+      "at": [
+        "covenant-day:faculty.cells[5].title"
+      ],
+      "t": "শিক্ষকতার লাইসেন্স"
+    },
+    {
+      "text": "Every teacher is licensed or working toward a license in the subject they teach.",
+      "of": "edd73189",
+      "at": [
+        "covenant-day:faculty.cells[5].text"
+      ],
+      "t": "প্রত্যেক শিক্ষক যে বিষয় পড়ান, সেই বিষয়ে তাঁর লাইসেন্স আছে বা তিনি লাইসেন্সের জন্য কাজ করছেন।"
+    },
+    {
+      "text": "Christian Schools International, SACS (now AdvancED) and the National Council for Private School Accreditation accredit Covenant Day. Mark Helmer is its fourth Head of School, and a Board of Trustees appointed by Christ Covenant Church oversees it.",
+      "of": "3fe3356f",
+      "at": [
+        "covenant-day:governance.headline"
+      ],
+      "t": "Christian Schools International, SACS (এখন AdvancED) এবং National Council for Private School Accreditation Covenant Day-কে স্বীকৃতি দেয়। Mark Helmer এর চতুর্থ স্কুলপ্রধান, আর Christ Covenant Church-এর নিয়োগ করা একটি Board of Trustees (ট্রাস্টি বোর্ড) স্কুলটির তত্ত্বাবধান করে।"
+    },
+    {
+      "text": "Christian Schools International",
+      "of": "55fedfcd",
+      "at": [
+        "covenant-day:governance.groups[0].entries[0].title"
+      ],
+      "t": "Christian Schools International"
+    },
+    {
+      "text": "A Christian school association (CSI) that accredits schools.",
+      "of": "8005b6fe",
+      "at": [
+        "covenant-day:governance.groups[0].entries[0].text"
+      ],
+      "t": "খ্রিস্টান স্কুলগুলোর একটি সংগঠন (CSI), যা স্কুলগুলোকে স্বীকৃতি দেয়।"
+    },
+    {
+      "text": "SACS, which the school notes is now called AdvancED.",
+      "of": "b0aa8539",
+      "at": [
+        "covenant-day:governance.groups[0].entries[1].text"
+      ],
+      "t": "SACS, যার নাম স্কুলের ভাষ্যমতে এখন AdvancED।"
+    },
+    {
+      "text": "National Council for Private School Accreditation",
+      "of": "fdf94522",
+      "at": [
+        "covenant-day:governance.groups[0].entries[2].title"
+      ],
+      "t": "National Council for Private School Accreditation"
+    },
+    {
+      "text": "A national body (NCPSA) that accredits private schools.",
+      "of": "5c6c8e5f",
+      "at": [
+        "covenant-day:governance.groups[0].entries[2].text"
+      ],
+      "t": "একটি জাতীয় সংস্থা (NCPSA), যা বেসরকারি স্কুলগুলোকে স্বীকৃতি দেয়।"
+    },
+    {
+      "text": "NCAIS, NASSP, NACCAP, NACAC and the Association of Middle Level Educators, as listed in its 2026–27 profile.",
+      "of": "af423d08",
+      "at": [
+        "covenant-day:governance.groups[0].entries[3].text"
+      ],
+      "t": "NCAIS, NASSP, NACCAP, NACAC এবং Association of Middle Level Educators, স্কুলের 2026–27 প্রোফাইলের তালিকা অনুযায়ী।"
+    },
+    {
+      "text": "Council on Educational Standards and Accountability",
+      "of": "b10e6d70",
+      "at": [
+        "covenant-day:governance.groups[0].entries[4].title"
+      ],
+      "t": "Council on Educational Standards and Accountability"
+    },
+    {
+      "text": "The school is a candidate (CESA).",
+      "of": "ba23448d",
+      "at": [
+        "covenant-day:governance.groups[0].entries[4].text"
+      ],
+      "t": "স্কুলটি একজন প্রার্থী (CESA)।"
+    },
+    {
+      "text": "Mark Helmer, Head of School",
+      "of": "e3aa332a",
+      "at": [
+        "covenant-day:governance.groups[0].entries[5].title"
+      ],
+      "t": "Mark Helmer, স্কুলপ্রধান"
+    },
+    {
+      "text": "The school’s fourth Head of School. In 27 years at Covenant Day he has also been associate head of school, lower school principal, a classroom teacher, assistant athletic director and a coach.",
+      "of": "2f30adb6",
+      "at": [
+        "covenant-day:governance.groups[0].entries[5].text"
+      ],
+      "t": "স্কুলের চতুর্থ স্কুলপ্রধান। Covenant Day-এ 27 বছরে তিনি সহযোগী স্কুলপ্রধান, লোয়ার স্কুলের অধ্যক্ষ, ক্লাসরুম শিক্ষক, সহকারী অ্যাথলেটিক ডিরেক্টর এবং কোচ হিসেবেও কাজ করেছেন।"
+    },
+    {
+      "text": "Jason Klohr, Associate Head of School",
+      "of": "88cc50a9",
+      "at": [
+        "covenant-day:governance.groups[0].entries[6].title"
+      ],
+      "t": "Jason Klohr, সহযোগী স্কুলপ্রধান (Associate Head of School)"
+    },
+    {
+      "text": "Britton Goodling, High School Interim Principal",
+      "of": "782ba7e8",
+      "at": [
+        "covenant-day:governance.groups[0].entries[7].title"
+      ],
+      "t": "Britton Goodling, High School-এর অন্তর্বর্তীকালীন অধ্যক্ষ (Interim Principal)"
+    },
+    {
+      "text": "Donna Deans, Middle School Principal",
+      "of": "3c51ce57",
+      "at": [
+        "covenant-day:governance.groups[0].entries[8].title"
+      ],
+      "t": "Donna Deans, Middle School-এর অধ্যক্ষ"
+    },
+    {
+      "text": "Board of Trustees, 2026–2027",
+      "of": "eef2f7d9",
+      "at": [
+        "covenant-day:governance.groups[0].entries[9].title"
+      ],
+      "t": "ট্রাস্টি বোর্ড, 2026–2027"
+    },
+    {
+      "text": "The Session (the elders) of Christ Covenant Church appoints up to 15 trustees, each for a three-year term. The board hires only the Head of School. Drew Peterson is chairman, Brandon Ruby vice chairman, Courtney Silver secretary and Josh Grissom treasurer.",
+      "of": "3f9202d9",
+      "at": [
+        "covenant-day:governance.groups[0].entries[9].text"
+      ],
+      "t": "Christ Covenant Church-এর Session (এল্ডারদের পরিষদ) সর্বোচ্চ 15 জন ট্রাস্টি নিয়োগ করে, প্রত্যেককে তিন বছর মেয়াদে। বোর্ড শুধু স্কুলপ্রধানকে নিয়োগ দেয়। Drew Peterson বোর্ডের সভাপতি, Brandon Ruby সহ-সভাপতি, Courtney Silver সচিব এবং Josh Grissom কোষাধ্যক্ষ।"
+    },
+    {
+      "text": "“The mission of Covenant Day School is to assist the Christian family by providing an education marked by a biblical worldview and academic excellence so that students are equipped to be salt and light for God’s glory.”",
+      "of": "1f42aa5c",
+      "at": [
+        "covenant-day:governance.groups[0].entries[10].text"
+      ],
+      "t": "“Covenant Day School-এর লক্ষ্য হলো বাইবেলভিত্তিক বিশ্বদৃষ্টি ও শিক্ষাগত উৎকর্ষে চিহ্নিত একটি শিক্ষা দিয়ে খ্রিস্টান পরিবারকে সহায়তা করা, যাতে শিক্ষার্থীরা ঈশ্বরের গৌরবের জন্য লবণ ও আলো হওয়ার উপযোগী হয়ে ওঠে।”"
+    },
+    {
+      "text": "Every thought captive",
+      "of": "7fbb42b3",
+      "at": [
+        "covenant-day:governance.groups[0].entries[11].title"
+      ],
+      "t": "প্রতিটি চিন্তা বন্দী করা"
+    },
+    {
+      "text": "“We are taking every thought captive to the obedience of Christ.” From 2 Corinthians 10:5.",
+      "of": "a57cdef6",
+      "at": [
+        "covenant-day:governance.groups[0].entries[11].text"
+      ],
+      "t": "“আমরা প্রতিটি চিন্তাকে বন্দী করে খ্রিস্টের বাধ্য করছি।” 2 করিন্থীয় 10:5 থেকে।"
+    },
+    {
+      "text": "Navy blue",
+      "of": "767294f7",
+      "at": [
+        "covenant-day:governance.groups[0].entries[12].title"
+      ],
+      "t": "নেভি ব্লু"
+    },
+    {
+      "text": "The school’s main color. Its mascot is the Lion.",
+      "of": "cb3a774c",
+      "at": [
+        "covenant-day:governance.groups[0].entries[12].text"
+      ],
+      "t": "স্কুলের প্রধান রং। এর মাসকট সিংহ (Lion)।"
+    },
+    {
+      "text": "Covenant Day’s operating budget for 2025–26 was $19,045,463. Gifts that year came to $3,398,164, and its endowments held $8,384,504 on June 30, 2026.",
+      "of": "0ab104e9",
+      "at": [
+        "covenant-day:finances.headline"
+      ],
+      "t": "2025–26-এর জন্য Covenant Day-এর পরিচালন বাজেট ছিল $19,045,463। সে বছর দানের পরিমাণ ছিল $3,398,164, আর 30 জুন 2026-এ এর এনডাওমেন্টগুলোতে ছিল $8,384,504।"
+    },
+    {
+      "text": "Operating budget",
+      "of": "e5e4aa59",
+      "at": [
+        "covenant-day:finances.cells[0].title"
+      ],
+      "t": "পরিচালন বাজেট"
+    },
+    {
+      "text": "Income and spending for 2025–26, from the school’s Annual Report.",
+      "of": "e8bd0312",
+      "at": [
+        "covenant-day:finances.cells[0].text"
+      ],
+      "t": "2025–26-এর আয় ও খরচ, স্কুলের Annual Report থেকে।"
+    },
+    {
+      "text": "Tuition and fees",
+      "of": "a7f7eb5f",
+      "at": [
+        "covenant-day:finances.cells[1].title"
+      ],
+      "t": "টিউশন ও ফি"
+    },
+    {
+      "text": "Gross tuition and fees in the 2025–26 budget, before financial aid and discounts.",
+      "of": "8cd1d829",
+      "at": [
+        "covenant-day:finances.cells[1].text"
+      ],
+      "t": "2025–26-এর বাজেটে মোট টিউশন ও ফি, আর্থিক সহায়তা ও ছাড় বাদ দেওয়ার আগে।"
+    },
+    {
+      "text": "Paid by tuition and school revenue",
+      "of": "fab7eba7",
+      "at": [
+        "covenant-day:finances.cells[2].title"
+      ],
+      "t": "টিউশন ও স্কুলের আয় থেকে মেটানো"
+    },
+    {
+      "text": "The share of the operating budget paid by net tuition and other school revenue.",
+      "of": "b658b754",
+      "at": [
+        "covenant-day:finances.cells[2].text"
+      ],
+      "t": "পরিচালন বাজেটের যে অংশ নিট টিউশন ও স্কুলের অন্যান্য আয় থেকে মেটানো হয়।"
+    },
+    {
+      "text": "Interest and endowment draw",
+      "of": "44098321",
+      "at": [
+        "covenant-day:finances.cells[3].title"
+      ],
+      "t": "সুদ ও এনডাওমেন্ট থেকে উত্তোলন"
+    },
+    {
+      "text": "Other income in the 2025–26 budget.",
+      "of": "bb3c0641",
+      "at": [
+        "covenant-day:finances.cells[3].text"
+      ],
+      "t": "2025–26-এর বাজেটে অন্যান্য আয়।"
+    },
+    {
+      "text": "Support from the church",
+      "of": "972a288e",
+      "at": [
+        "covenant-day:finances.cells[4].title"
+      ],
+      "t": "গির্জার সহায়তা"
+    },
+    {
+      "text": "Christ Covenant Church’s direct support in the 2025–26 budget. The church also funds and keeps up some buildings students use every day.",
+      "of": "07e2a694",
+      "at": [
+        "covenant-day:finances.cells[4].text"
+      ],
+      "t": "2025–26-এর বাজেটে Christ Covenant Church-এর সরাসরি সহায়তা। শিক্ষার্থীরা প্রতিদিন ব্যবহার করে এমন কিছু ভবনের খরচ ও রক্ষণাবেক্ষণও গির্জা বহন করে।"
+    },
+    {
+      "text": "Gifts to the budget",
+      "of": "a5349e47",
+      "at": [
+        "covenant-day:finances.cells[5].title"
+      ],
+      "t": "বাজেটে দান"
+    },
+    {
+      "text": "Donations that support the 2025–26 operating budget.",
+      "of": "a641398f",
+      "at": [
+        "covenant-day:finances.cells[5].text"
+      ],
+      "t": "2025–26-এর পরিচালন বাজেটে সহায়তা করা দান।"
+    },
+    {
+      "text": "Employee pay, benefits and related costs in the 2025–26 budget.",
+      "of": "854db6c8",
+      "at": [
+        "covenant-day:finances.cells[6].text"
+      ],
+      "t": "2025–26-এর বাজেটে কর্মীদের বেতন, সুবিধা ও সংশ্লিষ্ট খরচ।"
+    },
+    {
+      "text": "Classroom and operating costs",
+      "of": "4447780c",
+      "at": [
+        "covenant-day:finances.cells[7].title"
+      ],
+      "t": "ক্লাসরুম ও পরিচালনার খরচ"
+    },
+    {
+      "text": "Curriculum, classroom needs, technology and other operating costs.",
+      "of": "09a79016",
+      "at": [
+        "covenant-day:finances.cells[7].text"
+      ],
+      "t": "পাঠ্যক্রম, ক্লাসরুমের প্রয়োজন, প্রযুক্তি এবং পরিচালনার অন্যান্য খরচ।"
+    },
+    {
+      "text": "Buildings and facilities",
+      "of": "44584914",
+      "at": [
+        "covenant-day:finances.cells[8].title"
+      ],
+      "t": "ভবন ও সুযোগ-সুবিধা"
+    },
+    {
+      "text": "Support for buildings and facilities in the 2025–26 budget.",
+      "of": "b65e1961",
+      "at": [
+        "covenant-day:finances.cells[8].text"
+      ],
+      "t": "2025–26-এর বাজেটে ভবন ও সুযোগ-সুবিধার জন্য বরাদ্দ।"
+    },
+    {
+      "text": "Athletics and Warner Park",
+      "of": "dda4625e",
+      "at": [
+        "covenant-day:finances.cells[9].title"
+      ],
+      "t": "খেলাধুলা ও Warner Park"
+    },
+    {
+      "text": "Athletics and upkeep of Warner Park in the 2025–26 budget.",
+      "of": "256fd104",
+      "at": [
+        "covenant-day:finances.cells[9].text"
+      ],
+      "t": "2025–26-এর বাজেটে খেলাধুলা ও Warner Park-এর রক্ষণাবেক্ষণ।"
+    },
+    {
+      "text": "Endowments",
+      "of": "2d320b2d",
+      "at": [
+        "covenant-day:finances.cells[10].title"
+      ],
+      "t": "এনডাওমেন্ট"
+    },
+    {
+      "text": "An endowment is money a school invests and draws on each year. This is the value of the school’s eight named endowments on June 30, 2026; most pay for scholarships.",
+      "of": "a9f97e95",
+      "at": [
+        "covenant-day:finances.cells[10].text"
+      ],
+      "t": "এনডাওমেন্ট হলো এমন টাকা, যা স্কুল বিনিয়োগ করে এবং প্রতি বছর সেখান থেকে খরচ করে। এটি 30 জুন 2026-এ স্কুলের আটটি নামাঙ্কিত এনডাওমেন্টের মূল্য; এগুলোর বেশির ভাগ থেকে বৃত্তির খরচ মেটানো হয়।"
+    },
+    {
+      "text": "Lions Fund",
+      "of": "b048e0cb",
+      "at": [
+        "covenant-day:finances.cells[11].title"
+      ],
+      "t": "Lions Fund"
+    },
+    {
+      "text": "The school’s annual fund, given in 2025–26. Gifts go to the school’s greatest needs.",
+      "of": "6c516b1d",
+      "at": [
+        "covenant-day:finances.cells[11].text"
+      ],
+      "t": "স্কুলের বার্ষিক তহবিল, 2025–26-এ দেওয়া। দানগুলো স্কুলের সবচেয়ে জরুরি প্রয়োজনে যায়।"
+    },
+    {
+      "text": "All cash gifts, 2025–26",
+      "of": "2aa23244",
+      "at": [
+        "covenant-day:finances.cells[12].title"
+      ],
+      "t": "সব নগদ দান, 2025–26"
+    },
+    {
+      "text": "Every cash gift that year, including the capital campaign.",
+      "of": "b2cdfa4b",
+      "at": [
+        "covenant-day:finances.cells[12].text"
+      ],
+      "t": "সে বছরের প্রতিটি নগদ দান, ভবন নির্মাণের তহবিল সংগ্রহ অভিযানসহ।"
+    },
+    {
+      "text": "Donors, 2025–26",
+      "of": "c0a47270",
+      "at": [
+        "covenant-day:finances.cells[13].title"
+      ],
+      "t": "দাতা, 2025–26"
+    },
+    {
+      "text": "Parents, grandparents, alumni, staff, board members and friends who gave.",
+      "of": "1a87869f",
+      "at": [
+        "covenant-day:finances.cells[13].text"
+      ],
+      "t": "যেসব অভিভাবক, দাদা-দাদি ও নানা-নানি, প্রাক্তন শিক্ষার্থী, কর্মী, বোর্ড সদস্য ও শুভানুধ্যায়ী দান করেছেন।"
+    },
+    {
+      "text": "Forever Covenant campaign goal",
+      "of": "c9074ff1",
+      "at": [
+        "covenant-day:finances.cells[14].title"
+      ],
+      "t": "Forever Covenant অভিযানের লক্ষ্য"
+    },
+    {
+      "text": "A capital campaign to rebuild Warner Park with a field house, an eight-lane track and stadium seating.",
+      "of": "02ecc11f",
+      "at": [
+        "covenant-day:finances.cells[14].text"
+      ],
+      "t": "একটি ফিল্ড হাউস, আট লেনের একটি ট্র্যাক ও স্টেডিয়ামের আসনসহ Warner Park নতুন করে গড়ার জন্য ভবন ও স্থাপনা নির্মাণের তহবিল সংগ্রহ অভিযান।"
+    },
+    {
+      "text": "$7.5 million",
+      "of": "ebd8c641",
+      "at": [
+        "covenant-day:finances.cells[15].value"
+      ],
+      "t": "$7.5 মিলিয়ন"
+    },
+    {
+      "text": "Raised toward the goal, as the campaign page reports.",
+      "of": "718cf5c3",
+      "at": [
+        "covenant-day:finances.cells[15].text"
+      ],
+      "t": "লক্ষ্যের দিকে সংগৃহীত, অভিযানের পাতার তথ্য অনুযায়ী।"
+    },
+    {
+      "text": "Warner Park gifts, 2025–26",
+      "of": "6f7c3633",
+      "at": [
+        "covenant-day:finances.cells[16].title"
+      ],
+      "t": "Warner Park-এর জন্য দান, 2025–26"
+    },
+    {
+      "text": "Cash given to the campaign in 2025–26.",
+      "of": "7ff5ca90",
+      "at": [
+        "covenant-day:finances.cells[16].text"
+      ],
+      "t": "2025–26-এ অভিযানে দেওয়া নগদ অর্থ।"
+    },
+    {
+      "text": "Covenant Day opened in 1989 with 149 students in kindergarten through grade 5. Its first high school opened in 2005, and its current high school building in 2016.",
+      "of": "7cecbf51",
+      "at": [
+        "covenant-day:history.headline"
+      ],
+      "t": "Covenant Day চালু হয় 1989 সালে, কিন্ডারগার্টেন থেকে গ্রেড 5 পর্যন্ত 149 জন শিক্ষার্থী নিয়ে। এর প্রথম হাই স্কুল চালু হয় 2005 সালে, আর বর্তমান হাই স্কুল ভবন 2016 সালে।"
+    },
+    {
+      "text": "Covenant Day opens",
+      "of": "f5f07c3a",
+      "at": [
+        "covenant-day:history.groups[0].entries[0].title"
+      ],
+      "t": "Covenant Day চালু হয়"
+    },
+    {
+      "text": "Christ Covenant Church and a small group of men and women start the school with ten paid teachers, a handful of volunteers and 149 students in kindergarten through grade 5.",
+      "of": "a498daa8",
+      "at": [
+        "covenant-day:history.groups[0].entries[0].text"
+      ],
+      "t": "Christ Covenant Church ও কয়েকজন নারী-পুরুষের একটি ছোট দল দশজন বেতনভুক্ত শিক্ষক, হাতে গোনা কয়েকজন স্বেচ্ছাসেবক এবং কিন্ডারগার্টেন থেকে গ্রেড 5 পর্যন্ত 149 জন শিক্ষার্থী নিয়ে স্কুলটি শুরু করে।"
+    },
+    {
+      "text": "Wilcox C Building",
+      "of": "c44fd9ba",
+      "at": [
+        "covenant-day:history.groups[0].entries[1].title"
+      ],
+      "t": "Wilcox C Building"
+    },
+    {
+      "text": "The school’s first building for its middle school.",
+      "of": "522d3536",
+      "at": [
+        "covenant-day:history.groups[0].entries[1].text"
+      ],
+      "t": "মিডল স্কুলের জন্য স্কুলের প্রথম ভবন।"
+    },
+    {
+      "text": "The first fields are built. The park is named for Anne Warner, the school’s first athletic director.",
+      "of": "569f7a8c",
+      "at": [
+        "covenant-day:history.groups[0].entries[2].text"
+      ],
+      "t": "প্রথম মাঠগুলো তৈরি হয়। পার্কটির নাম রাখা হয় স্কুলের প্রথম অ্যাথলেটিক ডিরেক্টর Anne Warner-এর নামে।"
+    },
+    {
+      "text": "Lions Theater",
+      "of": "d0d0d29d",
+      "at": [
+        "covenant-day:history.groups[0].entries[3].title"
+      ],
+      "t": "Lions Theater"
+    },
+    {
+      "text": "The theater is added to the Wilcox C Building.",
+      "of": "28d7319a",
+      "at": [
+        "covenant-day:history.groups[0].entries[3].text"
+      ],
+      "t": "Wilcox C Building-এ থিয়েটারটি যোগ করা হয়।"
+    },
+    {
+      "text": "Tennis courts",
+      "of": "15630ade",
+      "at": [
+        "covenant-day:history.groups[0].entries[4].title"
+      ],
+      "t": "টেনিস কোর্ট"
+    },
+    {
+      "text": "The school builds its tennis courts.",
+      "of": "c2458f50",
+      "at": [
+        "covenant-day:history.groups[0].entries[4].text"
+      ],
+      "t": "স্কুল তার টেনিস কোর্টগুলো তৈরি করে।"
+    },
+    {
+      "text": "The first high school opens",
+      "of": "a3e3b663",
+      "at": [
+        "covenant-day:history.groups[0].entries[5].title"
+      ],
+      "t": "প্রথম হাই স্কুল চালু হয়"
+    },
+    {
+      "text": "It meets in what is now the middle school building.",
+      "of": "3ed452cf",
+      "at": [
+        "covenant-day:history.groups[0].entries[5].text"
+      ],
+      "t": "এর ক্লাস হতো যে ভবনে, সেটি এখন মিডল স্কুল ভবন।"
+    },
+    {
+      "text": "First graduating class",
+      "of": "d5041bf9",
+      "at": [
+        "covenant-day:history.groups[0].entries[6].title"
+      ],
+      "t": "প্রথম স্নাতক ব্যাচ"
+    },
+    {
+      "text": "The first class graduates from the high school.",
+      "of": "6f7cd0ef",
+      "at": [
+        "covenant-day:history.groups[0].entries[6].text"
+      ],
+      "t": "হাই স্কুল থেকে প্রথম ব্যাচ স্নাতক হয়।"
+    },
+    {
+      "text": "New space and fields",
+      "of": "d4052407",
+      "at": [
+        "covenant-day:history.groups[0].entries[7].title"
+      ],
+      "t": "নতুন জায়গা ও মাঠ"
+    },
+    {
+      "text": "The Wilcox C Building adds to its Fireplace Room and an Academic Resources suite. Warner Park gains baseball, soccer and practice fields and a tennis pavilion.",
+      "of": "e0832e56",
+      "at": [
+        "covenant-day:history.groups[0].entries[7].text"
+      ],
+      "t": "Wilcox C Building-এর Fireplace Room (ফায়ারপ্লেস কক্ষ) বড় করা হয় এবং একটি Academic Resources কক্ষ-সমষ্টি যোগ হয়। Warner Park-এ যোগ হয় বেসবল, ফুটবল (সকার) ও অনুশীলনের মাঠ এবং একটি টেনিস প্যাভিলিয়ন।"
+    },
+    {
+      "text": "Butterfly Garden",
+      "of": "16729f35",
+      "at": [
+        "covenant-day:history.groups[0].entries[8].title"
+      ],
+      "t": "Butterfly Garden (প্রজাপতি বাগান)"
+    },
+    {
+      "text": "The first Butterfly Garden is planted behind the A Building.",
+      "of": "78829af8",
+      "at": [
+        "covenant-day:history.groups[0].entries[8].text"
+      ],
+      "t": "A Building-এর পেছনে প্রথম Butterfly Garden তৈরি করা হয়।"
+    },
+    {
+      "text": "The current high school building",
+      "of": "6df09d47",
+      "at": [
+        "covenant-day:history.groups[0].entries[9].title"
+      ],
+      "t": "বর্তমান হাই স্কুল ভবন"
+    },
+    {
+      "text": "It opens, and the lower school gets new playground equipment.",
+      "of": "7b14830a",
+      "at": [
+        "covenant-day:history.groups[0].entries[9].text"
+      ],
+      "t": "এটি চালু হয়, আর লোয়ার স্কুল খেলার মাঠের নতুন সরঞ্জাম পায়।"
+    },
+    {
+      "text": "Covenant Field/Davis Track",
+      "of": "08fb9d9e",
+      "at": [
+        "covenant-day:history.groups[0].entries[10].title"
+      ],
+      "t": "Covenant Field/Davis Track"
+    },
+    {
+      "text": "A field and track that give middle school students an outdoor play area, more outdoor PE and a practice space for track and field.",
+      "of": "c4b04937",
+      "at": [
+        "covenant-day:history.groups[0].entries[10].text"
+      ],
+      "t": "একটি মাঠ ও ট্র্যাক, যা মিডল স্কুলের শিক্ষার্থীদের খোলা জায়গায় খেলার স্থান, বাইরে আরও বেশি শারীরিক শিক্ষা (PE) এবং ট্র্যাক অ্যান্ড ফিল্ডের অনুশীলনের জায়গা দেয়।"
+    },
+    {
+      "text": "Worship and choir room",
+      "of": "df8f677e",
+      "at": [
+        "covenant-day:history.groups[0].entries[11].title"
+      ],
+      "t": "উপাসনা ও গায়কদলের কক্ষ"
+    },
+    {
+      "text": "Construction begins on an addition to the Wilcox C Building.",
+      "of": "a0213629",
+      "at": [
+        "covenant-day:history.groups[0].entries[11].text"
+      ],
+      "t": "Wilcox C Building-এর একটি বাড়তি অংশের নির্মাণকাজ শুরু হয়।"
+    },
+    {
+      "text": "Forever Covenant",
+      "of": "680cb9c0",
+      "at": [
+        "covenant-day:history.groups[0].entries[12].title"
+      ],
+      "t": "Forever Covenant"
+    },
+    {
+      "text": "The school launches the capital campaign’s first phase, at Warner Park.",
+      "of": "f9aa1c9f",
+      "at": [
+        "covenant-day:history.groups[0].entries[12].text"
+      ],
+      "t": "স্কুল Warner Park-এ ভবন ও স্থাপনা নির্মাণের তহবিল সংগ্রহ অভিযানের প্রথম পর্ব শুরু করে।"
+    },
+    {
+      "text": "The 1989 Society",
+      "of": "3efbf8c7",
+      "at": [
+        "covenant-day:history.groups[0].entries[13].title"
+      ],
+      "t": "The 1989 Society"
+    },
+    {
+      "text": "The school’s giving circle, renamed from the Leadership Circle for the year the school was founded.",
+      "of": "0aca4efa",
+      "at": [
+        "covenant-day:history.groups[0].entries[13].text"
+      ],
+      "t": "স্কুলের দাতাদের চক্র, যার নাম Leadership Circle থেকে বদলে স্কুল প্রতিষ্ঠার বছরের নামে রাখা হয়।"
+    },
+    {
+      "text": "Warner Park’s new facilities",
+      "of": "7c35ac99",
+      "at": [
+        "covenant-day:history.groups[0].entries[14].title"
+      ],
+      "t": "Warner Park-এর নতুন সুযোগ-সুবিধা"
+    },
+    {
+      "text": "Targeted to be ready for use by fall 2027.",
+      "of": "cf73550f",
+      "at": [
+        "covenant-day:history.groups[0].entries[14].text"
+      ],
+      "t": "2027 সালের শরতের মধ্যে ব্যবহারের উপযোগী করার লক্ষ্য রাখা হয়েছে।"
+    },
+    {
+      "text": "A target, not a finished project.",
+      "of": "88156dfe",
+      "at": [
+        "covenant-day:history.groups[0].entries[14].muted"
+      ],
+      "t": "এটি একটি লক্ষ্য, শেষ হওয়া কোনো প্রকল্প নয়।"
+    },
+    {
       "text": "age 2 through grade 12",
       "of": "6a9f8bdf",
       "at": [
@@ -5647,15 +6694,6 @@
         "davidson-day:stats[2].note"
       ],
       "t": "Acclaim Academy of Davidson নামে চালু হয়"
-    },
-    {
-      "text": "average class size",
-      "of": "4bee83e1",
-      "at": [
-        "davidson-day:stats[3].label",
-        "carmel-christian:stats[3].label"
-      ],
-      "t": "ক্লাসের গড় আকার"
     },
     {
       "text": "students in a typical class",
@@ -6316,28 +7354,12 @@
       "t": "কিন্ডারগার্টেন থেকে গ্রেড 12 পর্যন্ত, 2026–27 শিক্ষাবর্ষের জন্য।"
     },
     {
-      "text": "High School students",
-      "of": "3b826c3d",
-      "at": [
-        "carmel-christian:size.cells[1].title"
-      ],
-      "t": "High School-এর শিক্ষার্থী"
-    },
-    {
       "text": "Elementary and Middle School students",
       "of": "c38b7b87",
       "at": [
         "carmel-christian:size.cells[2].title"
       ],
       "t": "Elementary School ও Middle School-এর শিক্ষার্থী"
-    },
-    {
-      "text": "The school does not publish enrollment for these grades.",
-      "of": "6eefeebb",
-      "at": [
-        "carmel-christian:size.cells[2].text"
-      ],
-      "t": "এই গ্রেডগুলোর ভর্তির সংখ্যা স্কুল প্রকাশ করে না।"
     },
     {
       "text": "The school’s student-to-teacher ratio. This is not the same as class size.",

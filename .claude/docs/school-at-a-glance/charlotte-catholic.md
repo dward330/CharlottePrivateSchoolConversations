@@ -1,5 +1,5 @@
 # Charlotte Catholic High School — School at a Glance
-> Distilled from 1 source document(s) in `source-material/school-at-a-glance/charlotte-catholic/`. Auto-extracted full text, lightly cleaned. Rebuilt 2026-12-17.
+> Distilled from 1 source document(s) in `source-material/school-at-a-glance/charlotte-catholic/`. Auto-extracted full text, lightly cleaned. Rebuilt 2026-12-22.
 **Documents:** Official Site Research
 
 
@@ -302,6 +302,44 @@ All facts above were read on 2026-12-17 in one session, so the printed figures (
 $267,000 / $275,000, Michael Seeley 2026, Kurt Telford since 2014, Lumen, 1887 / 1955 / 1995)
 were each read on their page that day. Re-open them at `/implement`.
 
+### Re-verification 2026-12-17 (plan addschoolglancecchs, implement)
+
+Same day as the research, so no figure was re-fetched for freshness. Read in Claude in Chrome
+(same-origin `fetch()` in a charlottecatholic.org tab) to confirm wording the cards print that
+the record above does not quote:
+
+- Every cited page answered 200 at its own path, plus two the cards add:
+ https://www.charlottecatholic.org/supportcchs/cchs-annual-fund ("The Annual Fund supports our
+ students and faculty in the current academic year.") and
+ https://www.charlottecatholic.org/community/fac/campaign-leadership (live; its "CCHS Principal
+ 1980-2000" for Sister Paulette Williams, RSM, is quoted under History above).
+- S2: Seeley's "previous experience includes roles as the President of the Lafayette Catholic
+ School System (IN), and leadership positions at the University of Notre Dame, Phillips Exeter
+ Academy, and Culver Academies." Telford "has served the role of Principal at various schools
+ since 1993."
+- S4: the council "is comprised of leaders in the local school community … This volunteer group
+ assists the CCHS administration with the identification, planning, and execution of
+ site-specific, short, and long-term goals in a number of key areas aligned with the school’s
+ strategic plan." The 2025-2026 list: two chairs, 13 members, two CSO representatives.
+- S6: "All funds raised through the CCHS Annual Fund will remain at the school."
+- S7: "to fund a $10.5 million campus expansion and renovation"; the 1994 campaign was "to help
+ pay for the construction of a new high school on Highway 51". No final campaign total posted.
+- S11: "Separate from the Annual Fund, The CCHS Foundation focuses on the oversight of long-term
+ gifts which support the sustainability of Catholic education for generations to come." and
+ "The CCHS Foundation priorities are Need-Based Tuition Assistance, Post-Graduate Merit
+ Scholarships, Teacher Impact Fund, and other CCHS Strategic Priorities."
+- S19: "every student having a school issued MacBook Air to complete daily assignments …".
+- S20, StrategicFramework1.pdf
+ (https://resources.finalsite.net/images/v1744807052/charlottecatholicorg/xakir8dadc7q8hs0wptr/StrategicFramework1.pdf):
+ the seven priorities are 1) Live the Mission, 2) Provide an Excellent Catholic Education,
+ 3) achieve and Maintain Optimal Enrollment, 4) Engage the Community and Inspire Philanthropic
+ Support, 5) Attract and Retain Talented Administrators, Faculty and Staff, 6) Lead Purposefully
+ and Strategically, 7) Plan for and Provide Exceptional Facilities.
+- Colors: the site paints rgb(215, 16, 42) (`#d7102a`) on its h1/h2 headings
+ (`h2.fsElementTitle`), buttons, nav links and the search form's background. No light blue is
+ painted at rest on the homepage or the Strategic Framework page; the Branding record finds
+ `#75b2dd` in the theme stylesheet's hover and button-block rules.
+
 
 ---
 
@@ -309,6 +347,7 @@ were each read on their page that day. Re-open them at `/implement`.
 
 - https://issuu.com/charlottecatholic/docs/mini_case_statement_
 - https://itce.catholic.edu/programs-services/lumen-accreditation/
+- https://resources.finalsite.net/images/v1744807052/charlottecatholicorg/xakir8dadc7q8hs0wptr/StrategicFramework1.pdf
 - https://resources.finalsite.net/images/v1787830297/charlottecatholicorg/ihsker6gva69wmhq5agy/2026-2027CCHSSchoolProfile.pdf
 - https://www.charlottecatholic.org/
 - https://www.charlottecatholic.org/about-us
@@ -322,6 +361,7 @@ were each read on their page that day. Re-open them at `/implement`.
 - https://www.charlottecatholic.org/community/alumni/about-us
 - https://www.charlottecatholic.org/community/alumni/board-of-directors
 - https://www.charlottecatholic.org/community/fac
+- https://www.charlottecatholic.org/community/fac/campaign-leadership
 - https://www.charlottecatholic.org/community/fac/tradition
 - https://www.charlottecatholic.org/community/news/details/~board/news/post/the-cchs-foundation-is-seeking-new-board-members
 - https://www.charlottecatholic.org/departments/options
@@ -329,6 +369,7 @@ were each read on their page that day. Re-open them at `/implement`.
 - https://www.charlottecatholic.org/departments/technology
 - https://www.charlottecatholic.org/supportcchs
 - https://www.charlottecatholic.org/supportcchs/capital-campaign
+- https://www.charlottecatholic.org/supportcchs/cchs-annual-fund
 - https://www.charlottecatholic.org/supportcchs/endowment
 - https://www.charlottecatholic.org/supportcchs/foundation
 - https://www.discovermacs.org/about-us

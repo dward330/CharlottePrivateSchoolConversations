@@ -1,5 +1,5 @@
 # Covenant Day School — Financial Aid & Tuition
-> Distilled from 2 source document(s) in `source-material/financial-aid-tuition/covenant-day/`. Auto-extracted full text, lightly cleaned. Rebuilt 2026-11-22.
+> Distilled from 2 source document(s) in `source-material/financial-aid-tuition/covenant-day/`. Auto-extracted full text, lightly cleaned. Rebuilt 2026-12-22.
 **Documents:** Deep Dive Report, Tuition History
 
 
@@ -93,6 +93,16 @@ the site's live table year, matching the year used for the other six schools.
  Day School Inc." Every other school in this project is a 990 filer — this is a
  first for the roster. No filing exists to find; `aid-awarded` and `avg-award`
  are deliberate nulls.
+- **2026-12-22 (plan `addschoolglancecovenant`): the school's 2025–2026 Annual Report
+ publishes the operating budget**, with aid and discounts as one line. Page 4,
+ "Operating Budget 2025-2026", reads "Less: Financial Aid & Base Discounts $1,406,137"
+ (https://issuu.com/covenantday/docs/annual_report_2026_pages, linked from the school's
+ Lions Fund page as "ANNUAL REPORT"; read by eye from the page image on 2026-12-22). It
+ combines financial aid with base discounts, so it is not an aid total by itself, and
+ `aid-awarded` stays null. User decision 2026-12-22: *Aid in Numbers* prints the combined line,
+ labeled as aid plus discounts, and its "Not published" tile is narrowed to aid alone, averages
+ and the share on aid, because School at a Glance's Finances card prints the budget
+ ($19,045,463 total revenue).
 
 ### Force majeure and account terms
 
@@ -152,6 +162,7 @@ payment-terms PDF understands the two live years; no app figure mixes years.
 
 ## Sources referenced across these documents
 
+- https://issuu.com/covenantday/docs/annual_report_2026_pages
 - https://projects.propublica.org/nonprofits/organizations/561656570
 - https://resources.finalsite.net/images/v1754326613/covenant/bhpp1ljaepvofjcqlxnh/2025-2026TuitionPaymentTermsandConditions.pdf
 - https://resources.finalsite.net/images/v1768486957/covenant/gmuysnpyrcfzpsnlxnnc/2026-2027TuitionPaymentTermsandConditions.pdf

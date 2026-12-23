@@ -72,6 +72,7 @@ export const NEW_CONTENT: readonly NewContentEntry[] = [
   { kind: 'area', school: 'davidson-day', area: 'school-at-a-glance', addedOn: '2026-12-16' }, // 7c824332 #593
   { kind: 'area', school: 'charlotte-catholic', area: 'school-at-a-glance', addedOn: '2026-12-17' }, // 5c8d316e #594
   { kind: 'area', school: 'carmel-christian', area: 'school-at-a-glance', addedOn: '2026-12-22' }, // plan addschoolglancecm
+  { kind: 'area', school: 'covenant-day', area: 'school-at-a-glance', addedOn: '2026-12-23' }, // plan addschoolglancecovenant
 
   // Admissions
   { kind: 'area', school: 'carmel-christian', area: 'admissions', addedOn: '2026-12-19' }, // a5d43e75 #597

@@ -12,6 +12,7 @@
         "charlotte-catholic:stats[0].label",
         "charlotte-country-day:stats[0].label",
         "cannon:stats[0].label",
+        "covenant-day:stats[0].label",
         "davidson-day:stats[0].label",
         "carmel-christian:stats[0].label"
       ]
@@ -30,6 +31,7 @@
       "at": [
         "providence-day:stats[1].label",
         "charlotte-latin:stats[1].label",
+        "covenant-day:stats[1].label",
         "davidson-day:stats[1].label",
         "carmel-christian:stats[1].label"
       ]
@@ -91,6 +93,7 @@
         "charlotte-catholic:size.cells[0].title",
         "charlotte-country-day:size.cells[0].title",
         "cannon:size.cells[0].title",
+        "covenant-day:size.cells[0].title",
         "davidson-day:size.cells[0].title",
         "carmel-christian:size.cells[0].title"
       ]
@@ -158,6 +161,7 @@
         "providence-day:size.cells[4].title",
         "charlotte-latin:size.cells[3].title",
         "charlotte-christian:size.cells[4].title",
+        "covenant-day:size.cells[3].title",
         "davidson-day:size.cells[3].title",
         "carmel-christian:size.cells[3].title"
       ]
@@ -206,6 +210,7 @@
         "charlotte-christian:size.cells[6].title",
         "charlotte-catholic:size.cells[4].title",
         "cannon:size.cells[5].title",
+        "covenant-day:size.cells[9].title",
         "davidson-day:size.cells[6].title",
         "carmel-christian:size.cells[5].title"
       ]
@@ -233,6 +238,7 @@
         "charlotte-latin:size.cells[6].title",
         "charlotte-christian:size.cells[7].title",
         "cannon:size.cells[6].title",
+        "covenant-day:size.cells[12].title",
         "davidson-day:size.cells[7].title",
         "carmel-christian:size.cells[11].title"
       ]
@@ -290,6 +296,7 @@
         "charlotte-catholic:size.cells[7].title",
         "charlotte-country-day:size.cells[10].title",
         "cannon:size.cells[10].title",
+        "covenant-day:size.cells[13].title",
         "davidson-day:size.cells[10].title",
         "carmel-christian:size.cells[8].title"
       ]
@@ -308,7 +315,8 @@
         "providence-day:size.cells[12].title",
         "charlotte-latin:size.cells[8].title",
         "charlotte-catholic:size.cells[8].title",
-        "cannon:size.cells[11].title"
+        "cannon:size.cells[11].title",
+        "covenant-day:size.cells[14].title"
       ]
     },
     {
@@ -455,6 +463,7 @@
         "charlotte-catholic:faculty.cells[3].title",
         "charlotte-country-day:faculty.cells[6].title",
         "cannon:faculty.cells[4].title",
+        "covenant-day:faculty.cells[6].title",
         "davidson-day:faculty.cells[3].title",
         "carmel-christian:faculty.cells[3].title"
       ]
@@ -514,6 +523,7 @@
         "providence-day:governance.groups[0].entries[1].title",
         "charlotte-christian:governance.groups[0].entries[1].title",
         "charlotte-country-day:governance.groups[0].entries[0].title",
+        "covenant-day:governance.groups[0].entries[1].title",
         "davidson-day:governance.groups[0].entries[0].title"
       ]
     },
@@ -625,6 +635,7 @@
         "charlotte-catholic:governance.groups[0].entries[8].title",
         "charlotte-country-day:governance.groups[0].entries[6].title",
         "cannon:governance.groups[0].entries[7].title",
+        "covenant-day:governance.groups[0].entries[10].title",
         "davidson-day:governance.groups[0].entries[8].title",
         "carmel-christian:governance.groups[0].entries[9].title"
       ]
@@ -1005,6 +1016,7 @@
         "charlotte-latin:stats[2].label",
         "charlotte-christian:stats[2].label",
         "cannon:stats[3].label",
+        "covenant-day:stats[2].label",
         "davidson-day:stats[2].label",
         "carmel-christian:stats[2].label"
       ]
@@ -1052,6 +1064,7 @@
         "charlotte-latin:size.cells[2].title",
         "charlotte-country-day:size.cells[2].title",
         "cannon:size.cells[2].title",
+        "covenant-day:size.cells[2].title",
         "davidson-day:size.cells[2].title"
       ]
     },
@@ -1117,6 +1130,7 @@
         "charlotte-latin:size.cells[7].text",
         "charlotte-catholic:size.cells[7].text",
         "cannon:size.cells[10].text",
+        "covenant-day:size.cells[13].text",
         "davidson-day:size.cells[10].text",
         "carmel-christian:size.cells[8].text"
       ]
@@ -1838,7 +1852,8 @@
       "t": "JK–12",
       "of": "12658e2c",
       "at": [
-        "charlotte-christian:size.cells[6].value"
+        "charlotte-christian:size.cells[6].value",
+        "covenant-day:size.cells[9].value"
       ]
     },
     {
@@ -1932,6 +1947,7 @@
         "charlotte-christian:faculty.cells[1].title",
         "charlotte-catholic:faculty.cells[2].title",
         "cannon:faculty.cells[3].title",
+        "covenant-day:faculty.cells[1].title",
         "davidson-day:faculty.cells[1].title"
       ]
     },
@@ -1939,7 +1955,8 @@
       "t": "مدرسه نمی‌گوید چند نفر از کارکنانش تدریس می‌کنند.",
       "of": "3a9e742f",
       "at": [
-        "charlotte-christian:faculty.cells[1].text"
+        "charlotte-christian:faculty.cells[1].text",
+        "covenant-day:faculty.cells[1].text"
       ]
     },
     {
@@ -2022,6 +2039,7 @@
       "at": [
         "charlotte-christian:governance.groups[0].entries[3].title",
         "cannon:governance.groups[0].entries[1].title",
+        "covenant-day:governance.groups[0].entries[3].title",
         "davidson-day:governance.groups[0].entries[2].title",
         "carmel-christian:governance.groups[0].entries[2].title"
       ]
@@ -2176,6 +2194,7 @@
       "of": "d1939632",
       "at": [
         "charlotte-christian:finances.cells[4].title",
+        "covenant-day:finances.cells[6].title",
         "carmel-christian:finances.cells[2].title"
       ]
     },
@@ -2731,6 +2750,7 @@
       "at": [
         "charlotte-catholic:faculty.cells[3].text",
         "cannon:faculty.cells[4].text",
+        "covenant-day:faculty.cells[6].text",
         "davidson-day:faculty.cells[3].text",
         "carmel-christian:faculty.cells[3].text"
       ]
@@ -2923,7 +2943,8 @@
       "t": "$10.5 میلیون",
       "of": "3cef558b",
       "at": [
-        "charlotte-catholic:finances.cells[0].value"
+        "charlotte-catholic:finances.cells[0].value",
+        "covenant-day:finances.cells[14].value"
       ]
     },
     {
@@ -2937,7 +2958,8 @@
       "t": "مبلغ جمع‌آوری‌شده تاکنون",
       "of": "f01e7758",
       "at": [
-        "charlotte-catholic:finances.cells[1].title"
+        "charlotte-catholic:finances.cells[1].title",
+        "covenant-day:finances.cells[15].title"
       ]
     },
     {
@@ -3408,6 +3430,7 @@
       "at": [
         "charlotte-country-day:size.cells[1].text",
         "cannon:size.cells[1].text",
+        "covenant-day:size.cells[1].text",
         "carmel-christian:size.cells[1].text"
       ]
     },
@@ -4950,6 +4973,903 @@
       ]
     },
     {
+      "t": "از Junior Kindergarten تا پایهٔ 12، در 30 ژوئن 2026",
+      "of": "3a1029f6",
+      "at": [
+        "covenant-day:stats[0].note"
+      ]
+    },
+    {
+      "t": "میانگین نسبت دانش‌آموز به معلم در مدرسه",
+      "of": "5eff4d32",
+      "at": [
+        "covenant-day:stats[1].note"
+      ]
+    },
+    {
+      "t": "نخستین دبیرستان در 2005 افتتاح شد",
+      "of": "a772b383",
+      "at": [
+        "covenant-day:stats[2].note"
+      ]
+    },
+    {
+      "t": "میانگین اندازهٔ کلاس",
+      "of": "4bee83e1",
+      "at": [
+        "covenant-day:stats[3].label",
+        "davidson-day:stats[3].label",
+        "carmel-christian:stats[3].label"
+      ]
+    },
+    {
+      "t": "در بیشتر کلاس‌های دورهٔ راهنمایی و دبیرستان",
+      "of": "1fb29642",
+      "at": [
+        "covenant-day:stats[3].note"
+      ]
+    },
+    {
+      "t": "Covenant Day در 30 ژوئن 2026 شمار 1,052 دانش‌آموز، از Junior Kindergarten تا پایهٔ 12، داشت. میانگین نسبت دانش‌آموز به معلم در این مدرسه 6:1-11:1 است.",
+      "of": "8c2a4709",
+      "at": [
+        "covenant-day:size.headline"
+      ]
+    },
+    {
+      "t": "از Junior Kindergarten تا پایهٔ 12، در 30 ژوئن 2026، از Annual Report (گزارش سالانه) 2025–26 مدرسه.",
+      "of": "80f24075",
+      "at": [
+        "covenant-day:size.cells[0].text"
+      ]
+    },
+    {
+      "t": "دانش‌آموزان High School",
+      "of": "3b826c3d",
+      "at": [
+        "covenant-day:size.cells[1].title",
+        "carmel-christian:size.cells[1].title"
+      ]
+    },
+    {
+      "t": "مدرسه شمار دانش‌آموزان این پایه‌ها را منتشر نمی‌کند.",
+      "of": "6eefeebb",
+      "at": [
+        "covenant-day:size.cells[2].text",
+        "carmel-christian:size.cells[2].text"
+      ]
+    },
+    {
+      "t": "میانگین نسبت دانش‌آموز به معلم در مدرسه. این رقم با اندازهٔ کلاس یکی نیست.",
+      "of": "34623861",
+      "at": [
+        "covenant-day:size.cells[3].text"
+      ]
+    },
+    {
+      "t": "میانگین اندازهٔ کلاس، Junior Kindergarten",
+      "of": "5502232c",
+      "at": [
+        "covenant-day:size.cells[4].title"
+      ]
+    },
+    {
+      "t": "از صفحهٔ پرسش‌های پذیرش مدرسه.",
+      "of": "083df05a",
+      "at": [
+        "covenant-day:size.cells[4].text"
+      ]
+    },
+    {
+      "t": "میانگین اندازهٔ کلاس، کودکستان",
+      "of": "a0da2e99",
+      "at": [
+        "covenant-day:size.cells[5].title"
+      ]
+    },
+    {
+      "t": "از همان صفحه.",
+      "of": "cdf327d7",
+      "at": [
+        "covenant-day:size.cells[5].text",
+        "covenant-day:size.cells[6].text",
+        "covenant-day:size.cells[7].text"
+      ]
+    },
+    {
+      "t": "میانگین اندازهٔ کلاس، پایه‌های 1–3",
+      "of": "137850a8",
+      "at": [
+        "covenant-day:size.cells[6].title"
+      ]
+    },
+    {
+      "t": "میانگین اندازهٔ کلاس، پایه‌های 4–5",
+      "of": "43184659",
+      "at": [
+        "covenant-day:size.cells[7].title"
+      ]
+    },
+    {
+      "t": "میانگین اندازهٔ کلاس، دورهٔ راهنمایی و دبیرستان",
+      "of": "97ad4f21",
+      "at": [
+        "covenant-day:size.cells[8].title"
+      ]
+    },
+    {
+      "t": "بیشتر کلاس‌ها. اندازه به درس و سطح آن بستگی دارد، و بسیاری از کلاس‌های دبیرستان کوچک‌ترند.",
+      "of": "039844f5",
+      "at": [
+        "covenant-day:size.cells[8].text"
+      ]
+    },
+    {
+      "t": "مدرسه‌ای مسیح‌محور و آماده‌کننده برای کالج، و یکی از خدمت‌های Christ Covenant Church (PCA).",
+      "of": "df2f842c",
+      "at": [
+        "covenant-day:size.cells[9].text"
+      ]
+    },
+    {
+      "t": "ساختمان دبیرستان",
+      "of": "d1b18dc1",
+      "at": [
+        "covenant-day:size.cells[10].title"
+      ]
+    },
+    {
+      "t": "54,000 فوت مربع",
+      "of": "8567582d",
+      "at": [
+        "covenant-day:size.cells[10].value"
+      ]
+    },
+    {
+      "t": "در 2016 افتتاح شد، با آزمایشگاه‌ها، یک گلخانه، یک کارگاه ساخت (makerspace) و یک مجموعهٔ مشاورهٔ دانشگاهی.",
+      "of": "8b9d7f40",
+      "at": [
+        "covenant-day:size.cells[10].text"
+      ]
+    },
+    {
+      "t": "Warner Park",
+      "of": "e19cdf36",
+      "at": [
+        "covenant-day:size.cells[11].title",
+        "covenant-day:history.groups[0].entries[2].title"
+      ]
+    },
+    {
+      "t": "27 جریب",
+      "of": "43ba5e00",
+      "at": [
+        "covenant-day:size.cells[11].value"
+      ]
+    },
+    {
+      "t": "زمین‌های ورزشی درست روبه‌روی پردیس اصلی.",
+      "of": "e87fa55c",
+      "at": [
+        "covenant-day:size.cells[11].text"
+      ]
+    },
+    {
+      "t": "مدرسه وسعت پردیس اصلی خود در Matthews را اعلام نمی‌کند.",
+      "of": "0777a894",
+      "at": [
+        "covenant-day:size.cells[12].text"
+      ]
+    },
+    {
+      "t": "مدرسه منتشر نمی‌کند که چند فارغ‌التحصیل دارد.",
+      "of": "bad4b107",
+      "at": [
+        "covenant-day:size.cells[14].text"
+      ]
+    },
+    {
+      "t": "برنامهٔ بین‌المللی.",
+      "of": "906d69f3",
+      "at": [
+        "covenant-day:size.note.strong"
+      ]
+    },
+    {
+      "t": "دانش‌آموزان دبیرستانی از هائیتی، فرانسه، آلمان، چین، اتیوپی، هندوراس و نیجریه در Covenant Day درس خوانده‌اند و در طول سال تحصیلی نزد خانواده‌های میزبان زندگی کرده‌اند.",
+      "of": "4c7c5abb",
+      "at": [
+        "covenant-day:size.note.text"
+      ]
+    },
+    {
+      "t": "Covenant Day در 30 ژوئن 2026 شمار 175 کارمند تمام‌وقت داشت. بیش از 83% معلمان دبیرستان آن مدرکی بالاتر از کارشناسی دارند.",
+      "of": "1b58d509",
+      "at": [
+        "covenant-day:faculty.headline"
+      ]
+    },
+    {
+      "t": "کارکنان تمام‌وقت",
+      "of": "ed1e36fb",
+      "at": [
+        "covenant-day:faculty.cells[0].title"
+      ]
+    },
+    {
+      "t": "معلمان و کارکنان، در 30 ژوئن 2026، از Annual Report (گزارش سالانه) 2025–26 مدرسه.",
+      "of": "38ed8209",
+      "at": [
+        "covenant-day:faculty.cells[0].text"
+      ]
+    },
+    {
+      "t": "معلمان دبیرستان با مدرک تحصیلات تکمیلی",
+      "of": "9deddf31",
+      "at": [
+        "covenant-day:faculty.cells[2].title"
+      ]
+    },
+    {
+      "t": "معلمانی که مدرکی بالاتر از کارشناسی دارند، از صفحهٔ High School مدرسه.",
+      "of": "acfe254a",
+      "at": [
+        "covenant-day:faculty.cells[2].text"
+      ]
+    },
+    {
+      "t": "مدرک تحصیلات تکمیلی در Lower School و Middle School",
+      "of": "975756ab",
+      "at": [
+        "covenant-day:faculty.cells[3].title"
+      ]
+    },
+    {
+      "t": "مدرسه این سهم را فقط برای معلمان دبیرستان اعلام می‌کند.",
+      "of": "aa398e5d",
+      "at": [
+        "covenant-day:faculty.cells[3].text"
+      ]
+    },
+    {
+      "t": "مدرک‌های معلمان دبیرستان",
+      "of": "db3a5f50",
+      "at": [
+        "covenant-day:faculty.cells[4].title"
+      ]
+    },
+    {
+      "t": "همه",
+      "of": "75afe364",
+      "at": [
+        "covenant-day:faculty.cells[4].value",
+        "covenant-day:faculty.cells[5].value"
+      ]
+    },
+    {
+      "t": "هر معلم دبیرستان مدرک کارشناسی یا کارشناسی ارشد دارد و هر سال دوره‌های آموزشی می‌گذراند.",
+      "of": "db269adf",
+      "at": [
+        "covenant-day:faculty.cells[4].text"
+      ]
+    },
+    {
+      "t": "مجوز تدریس",
+      "of": "c9bc3682",
+      "at": [
+        "covenant-day:faculty.cells[5].title"
+      ]
+    },
+    {
+      "t": "هر معلم برای درسی که تدریس می‌کند مجوز دارد یا در حال گرفتن مجوز است.",
+      "of": "edd73189",
+      "at": [
+        "covenant-day:faculty.cells[5].text"
+      ]
+    },
+    {
+      "t": "Christian Schools International، SACS (اکنون AdvancED) و National Council for Private School Accreditation مدرسهٔ Covenant Day را اعتباربخشی می‌کنند. Mark Helmer چهارمین رئیس مدرسه است، و هیئت امنایی که Christ Covenant Church منصوب می‌کند بر آن نظارت دارد.",
+      "of": "3fe3356f",
+      "at": [
+        "covenant-day:governance.headline"
+      ]
+    },
+    {
+      "t": "Christian Schools International",
+      "of": "55fedfcd",
+      "at": [
+        "covenant-day:governance.groups[0].entries[0].title"
+      ]
+    },
+    {
+      "t": "انجمنی از مدرسه‌های مسیحی (CSI) که مدرسه‌ها را اعتباربخشی می‌کند.",
+      "of": "8005b6fe",
+      "at": [
+        "covenant-day:governance.groups[0].entries[0].text"
+      ]
+    },
+    {
+      "t": "SACS، که به گفتهٔ مدرسه اکنون AdvancED نام دارد.",
+      "of": "b0aa8539",
+      "at": [
+        "covenant-day:governance.groups[0].entries[1].text"
+      ]
+    },
+    {
+      "t": "National Council for Private School Accreditation",
+      "of": "fdf94522",
+      "at": [
+        "covenant-day:governance.groups[0].entries[2].title"
+      ]
+    },
+    {
+      "t": "نهادی ملی (NCPSA) که مدرسه‌های خصوصی را اعتباربخشی می‌کند.",
+      "of": "5c6c8e5f",
+      "at": [
+        "covenant-day:governance.groups[0].entries[2].text"
+      ]
+    },
+    {
+      "t": "NCAIS، NASSP، NACCAP، NACAC و Association of Middle Level Educators، به گونه‌ای که در نمایهٔ 2026–27 مدرسه آمده است.",
+      "of": "af423d08",
+      "at": [
+        "covenant-day:governance.groups[0].entries[3].text"
+      ]
+    },
+    {
+      "t": "Council on Educational Standards and Accountability",
+      "of": "b10e6d70",
+      "at": [
+        "covenant-day:governance.groups[0].entries[4].title"
+      ]
+    },
+    {
+      "t": "مدرسه نامزد دریافت اعتبار (CESA) است.",
+      "of": "ba23448d",
+      "at": [
+        "covenant-day:governance.groups[0].entries[4].text"
+      ]
+    },
+    {
+      "t": "Mark Helmer، رئیس مدرسه",
+      "of": "e3aa332a",
+      "at": [
+        "covenant-day:governance.groups[0].entries[5].title"
+      ]
+    },
+    {
+      "t": "چهارمین رئیس مدرسه. او در 27 سال حضور در Covenant Day معاون رئیس مدرسه، مدیر Lower School، معلم کلاس، معاون مدیر ورزش و مربی نیز بوده است.",
+      "of": "2f30adb6",
+      "at": [
+        "covenant-day:governance.groups[0].entries[5].text"
+      ]
+    },
+    {
+      "t": "Jason Klohr، معاون رئیس مدرسه (Associate Head of School)",
+      "of": "88cc50a9",
+      "at": [
+        "covenant-day:governance.groups[0].entries[6].title"
+      ]
+    },
+    {
+      "t": "Britton Goodling، مدیر موقت High School (High School Interim Principal)",
+      "of": "782ba7e8",
+      "at": [
+        "covenant-day:governance.groups[0].entries[7].title"
+      ]
+    },
+    {
+      "t": "Donna Deans، مدیر Middle School (Middle School Principal)",
+      "of": "3c51ce57",
+      "at": [
+        "covenant-day:governance.groups[0].entries[8].title"
+      ]
+    },
+    {
+      "t": "هیئت امنا، 2026–2027",
+      "of": "eef2f7d9",
+      "at": [
+        "covenant-day:governance.groups[0].entries[9].title"
+      ]
+    },
+    {
+      "t": "Session (شورای پیران کلیسا) در Christ Covenant Church حداکثر 15 عضو هیئت امنا را، هر یک برای دوره‌ای سه‌ساله، منصوب می‌کند. هیئت امنا تنها رئیس مدرسه را استخدام می‌کند. Drew Peterson رئیس هیئت است، Brandon Ruby نایب‌رئیس، Courtney Silver منشی و Josh Grissom خزانه‌دار.",
+      "of": "3f9202d9",
+      "at": [
+        "covenant-day:governance.groups[0].entries[9].text"
+      ]
+    },
+    {
+      "t": "«مأموریت Covenant Day School یاری رساندن به خانوادهٔ مسیحی است، با فراهم کردن آموزشی که نشانِ جهان‌بینی کتاب‌مقدسی و برتری تحصیلی را بر خود دارد، تا دانش‌آموزان مجهز شوند که برای جلال خدا نمک و نور باشند».",
+      "of": "1f42aa5c",
+      "at": [
+        "covenant-day:governance.groups[0].entries[10].text"
+      ]
+    },
+    {
+      "t": "هر اندیشه‌ای در اسارت",
+      "of": "7fbb42b3",
+      "at": [
+        "covenant-day:governance.groups[0].entries[11].title"
+      ]
+    },
+    {
+      "t": "«ما هر اندیشه‌ای را به اسارت درمی‌آوریم تا مطیع مسیح گردد». از رسالهٔ 2 قرنتیان 10:5.",
+      "of": "a57cdef6",
+      "at": [
+        "covenant-day:governance.groups[0].entries[11].text"
+      ]
+    },
+    {
+      "t": "سرمه‌ای",
+      "of": "767294f7",
+      "at": [
+        "covenant-day:governance.groups[0].entries[12].title"
+      ]
+    },
+    {
+      "t": "رنگ اصلی مدرسه. نماد آن Lion (شیر) است.",
+      "of": "cb3a774c",
+      "at": [
+        "covenant-day:governance.groups[0].entries[12].text"
+      ]
+    },
+    {
+      "t": "بودجهٔ عملیاتی Covenant Day برای 2025–26 برابر $19,045,463 بود. هدایای آن سال به $3,398,164 رسید، و موقوفه‌های مدرسه در 30 ژوئن 2026 مبلغ $8,384,504 را در خود داشتند.",
+      "of": "0ab104e9",
+      "at": [
+        "covenant-day:finances.headline"
+      ]
+    },
+    {
+      "t": "بودجهٔ عملیاتی",
+      "of": "e5e4aa59",
+      "at": [
+        "covenant-day:finances.cells[0].title"
+      ]
+    },
+    {
+      "t": "درآمد و هزینه‌ها برای 2025–26، از Annual Report (گزارش سالانه) مدرسه.",
+      "of": "e8bd0312",
+      "at": [
+        "covenant-day:finances.cells[0].text"
+      ]
+    },
+    {
+      "t": "شهریه و هزینه‌ها",
+      "of": "a7f7eb5f",
+      "at": [
+        "covenant-day:finances.cells[1].title"
+      ]
+    },
+    {
+      "t": "شهریه و هزینه‌های ناخالص در بودجهٔ 2025–26، پیش از کمک‌هزینهٔ مالی و تخفیف‌ها.",
+      "of": "8cd1d829",
+      "at": [
+        "covenant-day:finances.cells[1].text"
+      ]
+    },
+    {
+      "t": "تأمین‌شده از شهریه و درآمد مدرسه",
+      "of": "fab7eba7",
+      "at": [
+        "covenant-day:finances.cells[2].title"
+      ]
+    },
+    {
+      "t": "سهمی از بودجهٔ عملیاتی که از شهریهٔ خالص و دیگر درآمدهای مدرسه پرداخت می‌شود.",
+      "of": "b658b754",
+      "at": [
+        "covenant-day:finances.cells[2].text"
+      ]
+    },
+    {
+      "t": "سود و برداشت از موقوفه",
+      "of": "44098321",
+      "at": [
+        "covenant-day:finances.cells[3].title"
+      ]
+    },
+    {
+      "t": "درآمدهای دیگر در بودجهٔ 2025–26.",
+      "of": "bb3c0641",
+      "at": [
+        "covenant-day:finances.cells[3].text"
+      ]
+    },
+    {
+      "t": "حمایت کلیسا",
+      "of": "972a288e",
+      "at": [
+        "covenant-day:finances.cells[4].title"
+      ]
+    },
+    {
+      "t": "حمایت مستقیم Christ Covenant Church در بودجهٔ 2025–26. کلیسا همچنین هزینهٔ برخی ساختمان‌هایی را که دانش‌آموزان هر روز از آن‌ها استفاده می‌کنند می‌پردازد و آن‌ها را نگهداری می‌کند.",
+      "of": "07e2a694",
+      "at": [
+        "covenant-day:finances.cells[4].text"
+      ]
+    },
+    {
+      "t": "هدایا به بودجه",
+      "of": "a5349e47",
+      "at": [
+        "covenant-day:finances.cells[5].title"
+      ]
+    },
+    {
+      "t": "کمک‌های مالی‌ای که از بودجهٔ عملیاتی 2025–26 پشتیبانی می‌کنند.",
+      "of": "a641398f",
+      "at": [
+        "covenant-day:finances.cells[5].text"
+      ]
+    },
+    {
+      "t": "حقوق، مزایا و هزینه‌های مرتبط کارکنان در بودجهٔ 2025–26.",
+      "of": "854db6c8",
+      "at": [
+        "covenant-day:finances.cells[6].text"
+      ]
+    },
+    {
+      "t": "هزینه‌های کلاس و عملیات",
+      "of": "4447780c",
+      "at": [
+        "covenant-day:finances.cells[7].title"
+      ]
+    },
+    {
+      "t": "برنامهٔ درسی، نیازهای کلاس، فناوری و دیگر هزینه‌های عملیاتی.",
+      "of": "09a79016",
+      "at": [
+        "covenant-day:finances.cells[7].text"
+      ]
+    },
+    {
+      "t": "ساختمان‌ها و تأسیسات",
+      "of": "44584914",
+      "at": [
+        "covenant-day:finances.cells[8].title"
+      ]
+    },
+    {
+      "t": "پشتیبانی از ساختمان‌ها و تأسیسات در بودجهٔ 2025–26.",
+      "of": "b65e1961",
+      "at": [
+        "covenant-day:finances.cells[8].text"
+      ]
+    },
+    {
+      "t": "ورزش و Warner Park",
+      "of": "dda4625e",
+      "at": [
+        "covenant-day:finances.cells[9].title"
+      ]
+    },
+    {
+      "t": "ورزش و نگهداری Warner Park در بودجهٔ 2025–26.",
+      "of": "256fd104",
+      "at": [
+        "covenant-day:finances.cells[9].text"
+      ]
+    },
+    {
+      "t": "موقوفه‌ها",
+      "of": "2d320b2d",
+      "at": [
+        "covenant-day:finances.cells[10].title"
+      ]
+    },
+    {
+      "t": "موقوفه پولی است که مدرسه سرمایه‌گذاری می‌کند و هر سال از آن برداشت می‌کند. این رقم ارزش هشت موقوفهٔ نام‌دار مدرسه در 30 ژوئن 2026 است؛ بیشتر آن‌ها هزینهٔ بورسیه‌ها را می‌پردازند.",
+      "of": "a9f97e95",
+      "at": [
+        "covenant-day:finances.cells[10].text"
+      ]
+    },
+    {
+      "t": "Lions Fund",
+      "of": "b048e0cb",
+      "at": [
+        "covenant-day:finances.cells[11].title"
+      ]
+    },
+    {
+      "t": "صندوق سالانهٔ مدرسه، هدایای 2025–26. هدایا صرف بزرگ‌ترین نیازهای مدرسه می‌شود.",
+      "of": "6c516b1d",
+      "at": [
+        "covenant-day:finances.cells[11].text"
+      ]
+    },
+    {
+      "t": "همهٔ هدایای نقدی، 2025–26",
+      "of": "2aa23244",
+      "at": [
+        "covenant-day:finances.cells[12].title"
+      ]
+    },
+    {
+      "t": "همهٔ هدایای نقدی آن سال، از جمله کارزار جمع‌آوری کمک برای ساختمان‌ها.",
+      "of": "b2cdfa4b",
+      "at": [
+        "covenant-day:finances.cells[12].text"
+      ]
+    },
+    {
+      "t": "اهداکنندگان، 2025–26",
+      "of": "c0a47270",
+      "at": [
+        "covenant-day:finances.cells[13].title"
+      ]
+    },
+    {
+      "t": "والدین، پدربزرگ‌ها و مادربزرگ‌ها، دانش‌آموختگان، کارکنان، اعضای هیئت امنا و دوستان مدرسه که هدیه دادند.",
+      "of": "1a87869f",
+      "at": [
+        "covenant-day:finances.cells[13].text"
+      ]
+    },
+    {
+      "t": "هدف کارزار Forever Covenant",
+      "of": "c9074ff1",
+      "at": [
+        "covenant-day:finances.cells[14].title"
+      ]
+    },
+    {
+      "t": "کارزاری برای جمع‌آوری کمک برای ساختمان‌ها (capital campaign) تا Warner Park با یک ساختمان ورزشی (field house)، یک پیست دو هشت‌خطه و جایگاه تماشاگران از نو ساخته شود.",
+      "of": "02ecc11f",
+      "at": [
+        "covenant-day:finances.cells[14].text"
+      ]
+    },
+    {
+      "t": "$7.5 میلیون",
+      "of": "ebd8c641",
+      "at": [
+        "covenant-day:finances.cells[15].value"
+      ]
+    },
+    {
+      "t": "جمع‌آوری‌شده برای رسیدن به هدف، طبق گزارش صفحهٔ کارزار.",
+      "of": "718cf5c3",
+      "at": [
+        "covenant-day:finances.cells[15].text"
+      ]
+    },
+    {
+      "t": "هدایا به Warner Park، 2025–26",
+      "of": "6f7c3633",
+      "at": [
+        "covenant-day:finances.cells[16].title"
+      ]
+    },
+    {
+      "t": "پول نقدی که در 2025–26 به کارزار داده شد.",
+      "of": "7ff5ca90",
+      "at": [
+        "covenant-day:finances.cells[16].text"
+      ]
+    },
+    {
+      "t": "Covenant Day در 1989 با 149 دانش‌آموز از کودکستان تا پایهٔ 5 افتتاح شد. نخستین دبیرستان آن در 2005 افتتاح شد، و ساختمان کنونی دبیرستان در 2016.",
+      "of": "7cecbf51",
+      "at": [
+        "covenant-day:history.headline"
+      ]
+    },
+    {
+      "t": "افتتاح Covenant Day",
+      "of": "f5f07c3a",
+      "at": [
+        "covenant-day:history.groups[0].entries[0].title"
+      ]
+    },
+    {
+      "t": "Christ Covenant Church و گروه کوچکی از مردان و زنان مدرسه را با ده معلم حقوق‌بگیر، چند داوطلب و 149 دانش‌آموز از کودکستان تا پایهٔ 5 راه‌اندازی می‌کنند.",
+      "of": "a498daa8",
+      "at": [
+        "covenant-day:history.groups[0].entries[0].text"
+      ]
+    },
+    {
+      "t": "Wilcox C Building",
+      "of": "c44fd9ba",
+      "at": [
+        "covenant-day:history.groups[0].entries[1].title"
+      ]
+    },
+    {
+      "t": "نخستین ساختمان مدرسه برای دورهٔ راهنمایی.",
+      "of": "522d3536",
+      "at": [
+        "covenant-day:history.groups[0].entries[1].text"
+      ]
+    },
+    {
+      "t": "نخستین زمین‌های ورزشی ساخته می‌شوند. این پارک به نام Anne Warner، نخستین مدیر ورزش مدرسه، نام‌گذاری شده است.",
+      "of": "569f7a8c",
+      "at": [
+        "covenant-day:history.groups[0].entries[2].text"
+      ]
+    },
+    {
+      "t": "Lions Theater",
+      "of": "d0d0d29d",
+      "at": [
+        "covenant-day:history.groups[0].entries[3].title"
+      ]
+    },
+    {
+      "t": "سالن تئاتر به Wilcox C Building افزوده می‌شود.",
+      "of": "28d7319a",
+      "at": [
+        "covenant-day:history.groups[0].entries[3].text"
+      ]
+    },
+    {
+      "t": "زمین‌های تنیس",
+      "of": "15630ade",
+      "at": [
+        "covenant-day:history.groups[0].entries[4].title"
+      ]
+    },
+    {
+      "t": "مدرسه زمین‌های تنیس خود را می‌سازد.",
+      "of": "c2458f50",
+      "at": [
+        "covenant-day:history.groups[0].entries[4].text"
+      ]
+    },
+    {
+      "t": "افتتاح نخستین دبیرستان",
+      "of": "a3e3b663",
+      "at": [
+        "covenant-day:history.groups[0].entries[5].title"
+      ]
+    },
+    {
+      "t": "در ساختمانی تشکیل می‌شود که اکنون ساختمان دورهٔ راهنمایی است.",
+      "of": "3ed452cf",
+      "at": [
+        "covenant-day:history.groups[0].entries[5].text"
+      ]
+    },
+    {
+      "t": "نخستین دورهٔ فارغ‌التحصیلان",
+      "of": "d5041bf9",
+      "at": [
+        "covenant-day:history.groups[0].entries[6].title"
+      ]
+    },
+    {
+      "t": "نخستین دوره از دبیرستان فارغ‌التحصیل می‌شود.",
+      "of": "6f7cd0ef",
+      "at": [
+        "covenant-day:history.groups[0].entries[6].text"
+      ]
+    },
+    {
+      "t": "فضا و زمین‌های تازه",
+      "of": "d4052407",
+      "at": [
+        "covenant-day:history.groups[0].entries[7].title"
+      ]
+    },
+    {
+      "t": "Wilcox C Building به Fireplace Room (اتاق شومینه) خود فضا می‌افزاید و یک مجموعهٔ Academic Resources (منابع آموزشی) پیدا می‌کند. Warner Park زمین‌های بیسبال، فوتبال و تمرین و یک سایبان تنیس به دست می‌آورد.",
+      "of": "e0832e56",
+      "at": [
+        "covenant-day:history.groups[0].entries[7].text"
+      ]
+    },
+    {
+      "t": "Butterfly Garden (باغ پروانه‌ها)",
+      "of": "16729f35",
+      "at": [
+        "covenant-day:history.groups[0].entries[8].title"
+      ]
+    },
+    {
+      "t": "نخستین Butterfly Garden (باغ پروانه‌ها) پشت A Building کاشته می‌شود.",
+      "of": "78829af8",
+      "at": [
+        "covenant-day:history.groups[0].entries[8].text"
+      ]
+    },
+    {
+      "t": "ساختمان کنونی دبیرستان",
+      "of": "6df09d47",
+      "at": [
+        "covenant-day:history.groups[0].entries[9].title"
+      ]
+    },
+    {
+      "t": "افتتاح می‌شود، و Lower School وسایل تازهٔ زمین بازی می‌گیرد.",
+      "of": "7b14830a",
+      "at": [
+        "covenant-day:history.groups[0].entries[9].text"
+      ]
+    },
+    {
+      "t": "Covenant Field/Davis Track",
+      "of": "08fb9d9e",
+      "at": [
+        "covenant-day:history.groups[0].entries[10].title"
+      ]
+    },
+    {
+      "t": "یک زمین و پیست دو که به دانش‌آموزان دورهٔ راهنمایی فضای بازی در هوای آزاد، تربیت بدنی بیشتر در فضای باز و جایی برای تمرین دو و میدانی می‌دهد.",
+      "of": "c4b04937",
+      "at": [
+        "covenant-day:history.groups[0].entries[10].text"
+      ]
+    },
+    {
+      "t": "اتاق نیایش و گروه کر",
+      "of": "df8f677e",
+      "at": [
+        "covenant-day:history.groups[0].entries[11].title"
+      ]
+    },
+    {
+      "t": "ساخت بخش الحاقی به Wilcox C Building آغاز می‌شود.",
+      "of": "a0213629",
+      "at": [
+        "covenant-day:history.groups[0].entries[11].text"
+      ]
+    },
+    {
+      "t": "Forever Covenant",
+      "of": "680cb9c0",
+      "at": [
+        "covenant-day:history.groups[0].entries[12].title"
+      ]
+    },
+    {
+      "t": "مدرسه نخستین مرحلهٔ کارزار جمع‌آوری کمک برای ساختمان‌ها را در Warner Park آغاز می‌کند.",
+      "of": "f9aa1c9f",
+      "at": [
+        "covenant-day:history.groups[0].entries[12].text"
+      ]
+    },
+    {
+      "t": "The 1989 Society",
+      "of": "3efbf8c7",
+      "at": [
+        "covenant-day:history.groups[0].entries[13].title"
+      ]
+    },
+    {
+      "t": "حلقهٔ اهدای مدرسه، که نام پیشین آن Leadership Circle بود و به یاد سال تأسیس مدرسه تغییر نام داد.",
+      "of": "0aca4efa",
+      "at": [
+        "covenant-day:history.groups[0].entries[13].text"
+      ]
+    },
+    {
+      "t": "تأسیسات تازهٔ Warner Park",
+      "of": "7c35ac99",
+      "at": [
+        "covenant-day:history.groups[0].entries[14].title"
+      ]
+    },
+    {
+      "t": "هدف این است که تا پاییز 2027 آمادهٔ استفاده باشد.",
+      "of": "cf73550f",
+      "at": [
+        "covenant-day:history.groups[0].entries[14].text"
+      ]
+    },
+    {
+      "t": "یک هدف، نه پروژه‌ای پایان‌یافته.",
+      "of": "88156dfe",
+      "at": [
+        "covenant-day:history.groups[0].entries[14].muted"
+      ]
+    },
+    {
       "t": "از سن 2 تا پایهٔ 12",
       "of": "6a9f8bdf",
       "at": [
@@ -4961,14 +5881,6 @@
       "of": "2c7f2587",
       "at": [
         "davidson-day:stats[2].note"
-      ]
-    },
-    {
-      "t": "میانگین اندازهٔ کلاس",
-      "of": "4bee83e1",
-      "at": [
-        "davidson-day:stats[3].label",
-        "carmel-christian:stats[3].label"
       ]
     },
     {
@@ -5548,24 +6460,10 @@
       ]
     },
     {
-      "t": "دانش‌آموزان High School",
-      "of": "3b826c3d",
-      "at": [
-        "carmel-christian:size.cells[1].title"
-      ]
-    },
-    {
       "t": "دانش‌آموزان Elementary School و Middle School",
       "of": "c38b7b87",
       "at": [
         "carmel-christian:size.cells[2].title"
-      ]
-    },
-    {
-      "t": "مدرسه شمار دانش‌آموزان این پایه‌ها را منتشر نمی‌کند.",
-      "of": "6eefeebb",
-      "at": [
-        "carmel-christian:size.cells[2].text"
       ]
     },
     {

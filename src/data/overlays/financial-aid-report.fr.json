@@ -4167,8 +4167,8 @@
       ]
     },
     {
-      "t": "Année scolaire 2026–27 · chiffres au 15 août 2026 ; frais et dates d’aide au 22 novembre 2026",
-      "of": "ed0cf5be",
+      "t": "Année scolaire 2026–27 · chiffres au 15 août 2026 ; frais et dates d’aide au 22 novembre 2026 ; ligne budgétaire au 22 décembre 2026",
+      "of": "02ba0ca8",
       "at": [
         "covenant-day:meta"
       ]
@@ -4480,25 +4480,38 @@
       ]
     },
     {
-      "t": "totaux d’aide, moyennes ou budgets",
-      "of": "3838e82f",
+      "t": "aide seule, moyennes ou part des élèves aidés",
+      "of": "4f6eb5e3",
       "at": [
         "covenant-day:sections[3].stats[1].label"
       ]
     },
     {
-      "t": "L’école ne publie ni la part des élèves bénéficiant d’une aide, ni le total attribué, ni l’aide moyenne.",
-      "of": "1f3fec6c",
+      "t": "L’école ne publie ni la part des élèves aidés ni le montant moyen de l’aide. Son budget 2025–26 présente l’aide financière et les remises de base sur les frais de scolarité en un seul chiffre.",
+      "of": "f26fabdb",
       "at": [
-        "covenant-day:sections[3].figureNote",
-        "carmel-christian:sections[3].figureNote"
+        "covenant-day:sections[3].figureNote"
+      ]
+    },
+    {
+      "t": "PUBLIÉ — AIDE ET REMISES EN UN SEUL CHIFFRE",
+      "of": "ca6ba53e",
+      "at": [
+        "covenant-day:sections[3].boxes[0].tag"
+      ]
+    },
+    {
+      "t": "L’Annual Report 2025–26 de l’école indique **$1,406,137** pour « Financial Aid & Base Discounts » (aide financière et remises de base) dans son budget de fonctionnement. Ce chiffre regroupe l’aide et les remises ; ce n’est donc pas à lui seul un total de l’aide.",
+      "of": "eb917d88",
+      "at": [
+        "covenant-day:sections[3].boxes[0].body"
       ]
     },
     {
       "t": "NON PUBLIÉ — ET NON RÉCUPÉRABLE",
       "of": "98106920",
       "at": [
-        "covenant-day:sections[3].boxes[0].tag",
+        "covenant-day:sections[3].boxes[1].tag",
         "carmel-christian:sections[3].boxes[0].tag",
         "hickory-grove-christian:sections[2].boxes[0].tag"
       ]
@@ -4507,7 +4520,7 @@
       "t": "Covenant Day est un ministère de la Christ Covenant Church (PCA), et l’IRS la désigne comme **organisation religieuse non tenue de déposer un Form 990** (EIN 56-1656570, exemptée depuis 1989). Le Nonprofit Explorer de ProPublica confirme qu’aucun dépôt n’existe. Quand une école dépose un Form 990, le total de ses aides peut être recoupé avec une déclaration. Ici, il n’y a **aucun dépôt à vérifier**. La lacune tient à la structure de l’école, et non à une page qui resterait à trouver.",
       "of": "9d5c66b9",
       "at": [
-        "covenant-day:sections[3].boxes[0].body"
+        "covenant-day:sections[3].boxes[1].body"
       ]
     },
     {
@@ -5460,6 +5473,13 @@
       "of": "680f6575",
       "at": [
         "carmel-christian:sections[3].stats[1].label"
+      ]
+    },
+    {
+      "t": "L’école ne publie ni la part des élèves bénéficiant d’une aide, ni le total attribué, ni l’aide moyenne.",
+      "of": "1f3fec6c",
+      "at": [
+        "carmel-christian:sections[3].figureNote"
       ]
     },
     {
