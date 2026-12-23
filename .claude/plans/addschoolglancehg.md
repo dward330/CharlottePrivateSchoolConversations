@@ -497,3 +497,28 @@ Commit reviewed: `be85bd0e`. Page dumps were made for every pass (the change tou
 - Pass 3: no findings. The plan's Context still says "Sources H1–H24", which described the record as planned; the H25 addition is recorded above.
 
 Fixed, not re-reviewed: none. Open: none.
+
+### Phase 2 built 2026-12-23
+
+The user approved the English (2026-12-23) and Phase 2 ran in the same window.
+
+- **Splice:** School at a Glance 975 kept, 58 added, 0 dropped per locale. The mission quote
+  (`1f42aa5c`) shares its stamp with Hickory Grove's Faith & Spiritual Life file, so each locale's
+  shipped text was copied byte for byte; nine translators did the other 57 units, one per locale in
+  its own scratch folder, applied centrally by stamp after a figure and bidi-mark scan.
+- **Fix after the translators:** `check:digits` flagged it repeating the ages ("da 2 a 4 anni
+  (2s–4s)"); the parenthetical was dropped.
+- **Checks:** build green (`check:live`, `check:runtime` with all nine resolving, `check:dates`,
+  `check:moneytext` among its gates); `check_figures.py` and `check:sepdrift` clean in all nine;
+  `check:digits` 522 units, 0 to review; `check:fr`, `check:fa`, `check:hi`, `check:bidi`,
+  `check:spans` pass; `i18n:leaks` shows no Hickory Grove School at a Glance unit in any locale;
+  `check_work_integrity.mjs` counts only the splice growth (975 → 1033), as every earlier splice did.
+- **Browser:** real Chrome, headless, every Glance card open (es, hi, fa, fr, te, it at 1280; fa,
+  ar, bn, ht at 390): four cards, the four tiles as written (`16-18` isolated in RTL), no English
+  sentence left, no verify text, 0 overflow.
+- **Audits:** `audit:daterender` and `audit:mobile` widened to a full sweep by themselves
+  (`newContent.ts` has no scope rule) and both pass in all nine locales.
+- **Design project:** `Home` re-captured at `72518abe` (611 source documents; Hickory Grove's card
+  now lists 13 research areas) and verified byte for byte. The project has no Hickory Grove school
+  page. `design-sync.md` updated to ten schools.
+- **`newContent.ts`:** `addedOn` is the merge day, 2026-12-23 (UTC).
