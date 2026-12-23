@@ -1,7 +1,7 @@
 ---
 name: addschoolglanceprep
 title: Add Charlotte Preparatory School to School at a Glance (four tiles, five cards), the area's first K–8 school, English first
-status: in-progress
+status: english-done
 phases: 2
 created: 2026-12-23
 branch: feat/addschoolglanceprep
@@ -575,4 +575,28 @@ Only after the user confirms the English.
   broken card and no page overflow at any width.
 - **Before merging:** set the `newContent.ts` entry's `addedOn` to the real UTC merge date (it
   reads 2026-12-23 now).
+
+### Adversarial review 2026-12-23
+
+Commit reviewed: `be51d966`. Page dumps were made for passes 1 and 2 (the change touches `src/`);
+passes 3 and 4 reviewed plan and record edits only, so they had none.
+
+| Pass | Found | Confirmed | Rejected | Fixed | Declined |
+|---|---|---|---|---|---|
+| 1 (full) | 5 | 5 | 0 | 5 | 0 |
+| 2 (pass-1 fixes, `be51d966..579430f5`) | 2 | 2 | 0 | 2 | 0 |
+| 3 (pass-2 fixes, `579430f5..f16012df`) | 1 | 1 | 0 | 1 | 0 |
+| 4 (pass-3 fix, `f16012df..2ea8a98e`) | 0 | 0 | 0 | 0 | 0 |
+
+- Pass 1 #1 (R1, must-fix): Step 2 re-read only two pages — **fixed** (every listed page re-read; nothing changed).
+- Pass 1 #2 (R2, reported should-fix, set to minor: the cell is backed by the Impact Report's page 5): the Prep Fund cell's wording had no quote in the record — **fixed** (quote added; the cell stays).
+- Pass 1 #3 (R3, minor): the header comment's strategic-plan quote was not in the record — **fixed** (quote added).
+- Pass 1 #4 (R4, minor): the 1992 History line read oddly — **fixed** (quotes the school).
+- Pass 1 #5 (R5, minor): "permanent classrooms" implied temporary ones, against user decision 2 — **fixed** ("is renovated into classrooms").
+- Pass 2 #1 (R1, minor): no Implementation notes for the pass-1 changes — **fixed**.
+- Pass 2 #2 (R2, minor): the re-read note omitted Schedule D — **fixed** (re-opened; Part V still blank).
+- Pass 3 #1 (R1, minor): the 1992 note misdescribed what was replaced — **fixed**.
+- Pass 4: no findings.
+
+Fixed, not re-reviewed: none. Open: none.
 
