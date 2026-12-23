@@ -1,7 +1,7 @@
 ---
 name: addschoolglancecovenant
 title: Add Covenant Day School to School at a Glance (four tiles, five cards), and fix the two cards it contradicts, English first
-status: english-done
+status: implemented
 phases: 2
 created: 2026-12-22
 branch: feat/addschoolglancecovenant
@@ -552,3 +552,34 @@ the new `22 Dec 2026` the way that locale already renders the line's other two d
 **Pass 4 (on the pass-3 fixes):** 0 found. Nothing is open, and nothing was fixed without a re-review.
 
 **DATA-SCHEMA.md:** no review finding needed a new rule; the fixes were wording, research-record and plan-note changes.
+
+### Phase 2 built 2026-12-23
+
+The user approved the English (2026-12-23) and Phase 2 ran in a fresh window, as planned.
+
+- **Splice:** School at a Glance 850 kept, 124 added, 0 dropped per locale; College Support 2
+  replaced (the `83%` tile value and label); Financial Aid 5 added, 2 replaced (tile label,
+  `figureNote`, the new box and its tag, `covenant-day:meta`). The mission quote (`1f42aa5c`) and
+  `Endowments` (`2d320b2d`) share stamps with Covenant's Faith & Spiritual Life file, so each
+  locale's shipped text was copied byte for byte; nine translators did the other 129 units, one
+  per locale in its own scratch folder, applied centrally by stamp.
+- **Fixes after the translators:** it wrote two roles gendered from a first name (*segretario*,
+  *direttrice*); both are now functions. `i18n:leaks` found bn keeping `Board of Trustees,
+  2026–2027` in English; now the consensus form.
+- **Checks:** build green (`check:live` is green again, `check:runtime`, `check:dates`,
+  `check:moneytext` among its gates); `check_figures.py` (three topics) and `check:sepdrift`
+  clean in all nine; `check:digits` 1,179 units, 0 to review; `check:fr`, `check:fa`, `check:hi`,
+  `check:bidi`, `check:currency`, `check:money`, `check:spans` pass; `i18n:leaks` on the new units
+  shows only `27 acres` in es and fr (a KEEP); `check_work_integrity.mjs` clean at HEAD. es and hi
+  spot-checked by hand.
+- **Browser:** real Chrome, headless, every Glance card open, in all nine locales (es, hi, fa, fr,
+  it, te at 1280; fa, ar, bn, ht at 390): five cards, 0 overflow, no verify or debt text, College
+  Support shows 83% and no 74%, 0 of 18 year spans out of order in fa and ar; es Financial Aid
+  shows the new box translated.
+- **Audits:** `audit:daterender` (scoped with `--since 6bb33816`, the approved English) passes in
+  all nine; `audit:mobile` widened to a full sweep by itself (`newContent.ts` has no scope rule)
+  and passes.
+- **Design project:** `Home` re-captured at `eb9f218d` and verified byte for byte; `app-css/` and
+  the logo unchanged. The project has no Covenant Day school page. `design-sync.md` updated to
+  nine schools.
+- **`newContent.ts`:** `addedOn` set to the merge day, 2026-12-23.
