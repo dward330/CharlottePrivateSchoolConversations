@@ -2035,7 +2035,7 @@ the brand flag; `check:tuition` holds both flags to the school's tuition bands.
 |---|---|--:|---|
 | `sat-scores` | SAT total | 11/13 | – Q C sub S |
 | `act-scores` | ACT composite | 11/13 | – Q C sub S |
-| `ap-performance` | AP scoring 3+ | 9/13 | Q sub |
+| `ap-performance` | AP scoring 3+ | 10/13 | Q sub |
 | `ap-top-scores` | AP scoring 4 or 5 | 5/13 | Q sub |
 | `bucket-ivy` | Ivy League | 11/13 | Q sub |
 | `bucket-ivyplus` | “Ivy Plus” | 11/13 | Q sub |

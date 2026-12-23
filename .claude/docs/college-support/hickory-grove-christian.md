@@ -1,5 +1,5 @@
 # Hickory Grove Christian School — College Support
-> Distilled from 3 source document(s) in `source-material/college-support/hickory-grove-christian/`. Auto-extracted full text, lightly cleaned. Rebuilt 2026-12-03.
+> Distilled from 3 source document(s) in `source-material/college-support/hickory-grove-christian/`. Auto-extracted full text, lightly cleaned. Rebuilt 2026-12-23.
 **Documents:** School Profile 2026-2027, School Profile, UNC System Admissions
 
 
@@ -27,6 +27,24 @@
 - **No Fall 2024 profile was found.** Wayback captures of `hgchristian.org/academics/guidance`
  (2024-11-02, 2025-03-24, 2025-06-13) link no profile PDF. The Class of 2024 list is
  therefore still missing from the record; the merged list covers 2023, 2025 and 2026.
+
+### Re-verification 2026-12-23 (AP pass rate and AP course count, on the user's request)
+
+Read in Claude in Chrome on 2026-12-23 (every page of https://www.hgchristian.org/sitemap.xml
+searched for "84%" and "pass rate").
+
+- https://www.hgchristian.org/ (home page, its stat block): "84% Advanced Placement exam pass
+ rate across all subjects."
+- https://www.hgchristian.org/high-school-home: "17 Advanced Placement Courses Offered 84%
+ Advanced Placement exam pass rate across all subjects."
+- Neither page gives a year, an exam count or what counts as a pass. No other page carries
+ the figure. The profile's own AP block (below) still gives only the overlapping
+ "earned a 5 / 4 / 3 on at least one exam" student counts.
+
+**Outcome:** the Compare row "AP scoring 3+" carries `84%` for Hickory Grove with no year
+under it and a tooltip saying what the school does not give. The College Support card's AP
+item states it. The "17 AP" Compare cell gets a tooltip naming the profile's 13 titles, the
+reconciliation the card already prints.
 
 ## Source URLs
 
@@ -717,7 +735,10 @@ dashboard reproduced in all nine Fall 2017 – Fall 2025 columns.
 - https://resources.finalsite.net/images/v1699879706/hgchristianorg/obmpbhs6ludijizshc8k/HGCSHSProfileFall23.pdf
 - https://resources.finalsite.net/images/v1759254561/hgchristianorg/zymp8lu0k9m6ndgumpgi/HGCSHSProfileFall25.pdf
 - https://resources.finalsite.net/images/v1790771210/hgchristianorg/l6paia83bjrvwh9kpm20/2026-2027SchoolProfile.pdf
+- https://www.hgchristian.org/
 - https://www.hgchristian.org/about-us/our-staff
 - https://www.hgchristian.org/academics/guidance
 - https://www.hgchristian.org/academics/high-school
 - https://www.hgchristian.org/academics/student-services
+- https://www.hgchristian.org/high-school-home:
+- https://www.hgchristian.org/sitemap.xml

@@ -334,7 +334,7 @@ export const VALUE_METRICS: ValueMetric[] = [
       },
       'hickory-grove-christian': {
         kind: 'scope',
-        text: 'The 17 courses named in the Advanced Placement section of the school’s 2026-2027 Course Selection Catalog, which includes the full AP Capstone track (AP Seminar and AP Research). All AP students are required to sit the exam, and AP Biology, Calculus and Chemistry additionally require an 80 or higher in the first-semester prerequisite.',
+        text: 'The 17 courses named in the Advanced Placement section of the school’s 2026-2027 Course Selection Catalog, which includes the full AP Capstone track (AP Seminar and AP Research). All AP students are required to sit the exam, and AP Biology, Calculus and Chemistry additionally require an 80 or higher in the first-semester prerequisite. The 2026–27 school profile names 13 AP courses, so which ones run varies from year to year.',
       },
     },
   },
@@ -492,7 +492,7 @@ export const VALUE_METRICS: ValueMetric[] = [
     topic: 'college-support',
     key: 'ap-performance',
     label: 'AP scoring 3+',
-    note: 'Share of AP exams scoring 3 or higher, most recent reported year. Davidson Day & Hickory Grove Christian do not publish a per-exam pass rate. Gaston Day and Carmel Christian report a share of students, so those two do not compare directly with the per-exam figures. Cannon’s profile labels its figure a share of students but also gives an exam count, so its basis is not certain.',
+    note: 'Share of AP exams scoring 3 or higher, most recent reported year. Davidson Day does not publish a pass rate. Hickory Grove Christian gives its pass rate with no year or exam count. Gaston Day and Carmel Christian report a share of students, so those two do not compare directly with the per-exam figures. Cannon’s profile labels its figure a share of students but also gives an exam count, so its basis is not certain.',
     values: {
       cannon: '90%', // 90.16% labelled "Students with Scores 3+", May 2026 (446 exams, 195 students); whether it counts students or exams is not stated
       'charlotte-christian': '94%', // 2026: 94% of 435 exams (2026–27 profile; no pass count printed)
@@ -502,7 +502,7 @@ export const VALUE_METRICS: ValueMetric[] = [
       'covenant-day': '96%', // 2026: 96% of 401 exams scored 3+; 5-yr series 84/93/92/96/96
       'carmel-christian': '96%', // May 2026: 96% of 143 AP students scored 3+ on at least one exam (2026-27 profile; plan carmelrefresh)
       'davidson-day': null, // pass rate not published
-      'hickory-grove-christian': null, // only overlapping "students who earned a 3/4/5 on ≥1 exam" published — no per-exam pass rate
+      'hickory-grove-christian': '84%', // "84% Advanced Placement exam pass rate across all subjects." — home page + /high-school-home, read 2026-12-23; no year, no exam count (College Support - School Profile 2026-2027.md, Re-verification 2026-12-23)
       'gaston-day': '95%', // % of AP students scoring 3+, 2025; all AP students are required to sit the exam. Five-year series: 72/76/86/89/95
       'providence-day': '93%', // May 2026: 93% of 1,282 exams scored 3+ (497 students); AP exams are mandatory (School Profile 2026-2027.md)
     },
@@ -531,6 +531,10 @@ export const VALUE_METRICS: ValueMetric[] = [
       'charlotte-latin': { kind: 'scope', text: '92% of 833 AP exams scored 3 or higher in 2026 (308 students; mean score 4.10). Latin requires every AP student to sit the exam. A score of 3+ is the level most colleges treat as a passing result.' },
       'charlotte-country-day': { kind: 'scope', text: '96% of AP exams scored 3 or higher overall in 2026 (589 exams). A score of 3+ is the level most colleges treat as a passing result.' },
       'providence-day': { kind: 'scope', text: '93% of AP exams scored 3 or higher in May 2026, across 1,282 exams. A score of 3+ is the level most colleges treat as a passing result.' },
+      'hickory-grove-christian': {
+        kind: 'scope',
+        text: 'The school reports an “84% Advanced Placement exam pass rate across all subjects” on its home page and High School page. It gives no year or exam count, and does not say what it counts as a pass. A score of 3+ is the level most colleges treat as a passing result.',
+      },
       'carmel-christian': {
         kind: 'scope',
         text: 'Share of the 143 students who took AP exams in May 2026 who scored 3 or higher on at least one, from the school’s 2026–27 High School Profile. It counts students, not exams.',

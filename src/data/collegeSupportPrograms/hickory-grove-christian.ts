@@ -376,7 +376,7 @@ export const hickoryGroveChristian: CollegeSupportProgram = {
       },
       {
         label: 'Real depth in the scores',
-        text: '**14 students earned a 5 on one or more AP exams in May 2026** (38 a 4, 50 a 3) — these are students-scoring-X counts, which overlap, not a per-exam distribution the school does not publish.',
+        text: '**14 students earned a 5 on one or more AP exams in May 2026** (38 a 4, 50 a 3) — these are students-scoring-X counts, which overlap, not a per-exam distribution the school does not publish. Its home page and High School page also give an **84% AP exam pass rate across all subjects**, with no year or exam count.',
       },
       {
         label: 'Dual enrollment beyond AP',
@@ -401,7 +401,7 @@ export const hickoryGroveChristian: CollegeSupportProgram = {
     flags: [
       {
         kind: 'verify',
-        text: 'No per-exam AP 1–5 distribution is published — only the overlapping "students who earned a 5 / 4 / 3 on at least one exam" counts. The "17 AP courses" marketing figure and the profile\'s shorter named list (13) are reconciled here as catalog-vs-offered-this-year, not a contradiction.',
+        text: 'No per-exam AP 1–5 distribution is published — only the overlapping "students who earned a 5 / 4 / 3 on at least one exam" counts, and the 84% "Advanced Placement exam pass rate across all subjects" (home page + High School page, read 2026-12-23, no year), which Compare\'s AP scoring 3+ row carries. The "17 AP courses" marketing figure and the profile\'s shorter named list (13) are reconciled here as catalog-vs-offered-this-year, not a contradiction.',
       },
       {
         kind: 'verify',
@@ -412,7 +412,7 @@ export const hickoryGroveChristian: CollegeSupportProgram = {
       { label: 'hgchristian.org — 2026–27 High School Profile (CEEB, AP list, grading scale, May 2026 AP results, recognition)', url: PROFILE_26 },
       { label: 'hgchristian.org — Fall 2025 High School Profile (the earlier AP Scholar counts)', url: PROFILE_25 },
       { label: 'hgchristian.org — Fall 2023 High School Profile (prior-year window)', url: PROFILE_23 },
-      { label: 'hgchristian.org — High School (AP + full honors track, dual enrollment)', url: HIGH_SCHOOL },
+      { label: 'hgchristian.org — High School (AP + full honors track, dual enrollment, the 84% AP exam pass rate)', url: HIGH_SCHOOL },
     ],
   },
 

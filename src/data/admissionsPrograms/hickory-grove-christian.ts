@@ -142,8 +142,11 @@
 // "This fall … exploring" framing reads as the prior cycle's text, so a bare
 // "February 18" would read as a 2027 date the school has not published. Only
 // the "expected limited availability" ships; the date stays in the research
-// file. The campus is "exploring" the classical TK/K, so the card says it
-// "plans to open" one, not that it "is launching".
+// file. THE CLASSICAL TK/K IS GONE (2026-12-23): no live page mentions it, the
+// Mallard Creek page is a part-time preschool (2s–4s) only, and the admissions
+// pages link one FACTS portal (496). The classical sentence, the two-portal and
+// limited-availability lines, portal 15083 and the classical source were removed.
+// See the 2026-11-04 refresh record's "Re-verification 2026-12-23".
 //
 // THE INTERNATIONAL FEE TIMING IS NOW SETTLED BY THE SCHOOL (2026-11-04). On
 // 2026-10-04 the enrollment-process page gave two timings, and the card shipped
@@ -175,10 +178,9 @@
 // international students, host-family vetting, the waitlist procedure, legacy /
 // faculty-children / re-application / mid-year transfer policies, a fixed
 // notification date, any reduced deposit for aid applicants, the specific
-// assessment instruments, whether Mallard Creek's classical TK/K runs different
-// steps) lives in this header and in the research file. The international fee
-// amount and Mallard Creek's limited availability are also named where a parent
-// acts on them, in the international application step and the TK/K5 apply step.
+// assessment instruments) lives in this header and in the research file. The international fee
+// amount is also named where a parent acts on it, in the international
+// application step.
 //
 // NEVER NARRATE THE CHECKLIST DOCUMENTS — standing editorial rule (user, PR
 // #261). This card's best material comes from two PDFs, which makes the
@@ -229,8 +231,8 @@ export const hickoryGroveChristian: AdmissionsProgram = {
 
     rules: [
       {
-        title: 'One portal, two campuses.',
-        text: 'Everything runs through FACTS: inquire, apply, and track which supplemental forms have arrived. Harris and Mallard Creek use separate portals, so apply through the one for your campus.',
+        title: 'One portal for every step.',
+        text: 'Everything runs through FACTS: inquire, apply, and track which supplemental forms have arrived.',
       },
       {
         title: 'Two windows, then rolling admission.',
@@ -258,7 +260,7 @@ export const hickoryGroveChristian: AdmissionsProgram = {
             tag: 'Fall 2026',
             tagKind: 'outline',
             detail:
-              'The first two steps are linked from the admissions page: an inquiry form, then the visit. The visit now means registering for the **Admissions Open House on Tuesday, November 10, 2026**. Sessions are at 12, 4 and 6 p.m., with separate elementary, middle and high school tours. This is also the point to decide which campus you are applying to. **Harris** runs Transitional Kindergarten and Kindergarten alongside the rest of TK–12. **Mallard Creek** plans to open a **classical Christian TK and Kindergarten** that would grow one grade a year, with students moving to Harris at middle school.',
+              'The first two steps are linked from the admissions page: an inquiry form, then the visit. The visit now means registering for the **Admissions Open House on Tuesday, November 10, 2026**. Sessions are at 12, 4 and 6 p.m., with separate elementary, middle and high school tours.',
           },
           {
             title: 'Check which grade your child is eligible for',
@@ -272,7 +274,7 @@ export const hickoryGroveChristian: AdmissionsProgram = {
             tag: 'from Nov 2 or Nov 16',
             tagKind: 'accent',
             detail:
-              'Apply through the FACTS portal for your campus. **Harris and Mallard Creek use different portals**. The school expects **limited availability at Mallard Creek**, so confirm its dates and steps with the admissions office if you are applying there. Send your child\'s **birth certificate** and **Immunization Registry Record** with the application. On the fee: the school publishes a **non-refundable $300 application fee** for applications from **November 2, 2026 through May 31, 2027**. After that, the fee rises to a **$550 late enrollment application fee from June 1, 2027**. The application fee is **not applied toward tuition**.',
+              'Apply through the **FACTS portal**, and send your child\'s **birth certificate** and **Immunization Registry Record** with the application. On the fee: the school publishes a **non-refundable $300 application fee** for applications from **November 2, 2026 through May 31, 2027**. After that, the fee rises to a **$550 late enrollment application fee from June 1, 2027**. The application fee is **not applied toward tuition**.',
           },
           {
             title: 'Send the three forms this band requires',
@@ -311,7 +313,7 @@ export const hickoryGroveChristian: AdmissionsProgram = {
         checklistRows: [
           {
             action: 'Submit the inquiry form and register for the Open House',
-            detail: 'Both are forms linked from the admissions page; the Open House is Tuesday, November 10, 2026. Decide Harris or Mallard Creek here.',
+            detail: 'Both are forms linked from the admissions page; the Open House is Tuesday, November 10, 2026.',
             due: 'Fall 2026',
           },
           {
@@ -320,8 +322,8 @@ export const hickoryGroveChristian: AdmissionsProgram = {
             due: 'Before applying',
           },
           {
-            action: 'Apply in the FACTS portal for your campus and pay the application fee',
-            detail: 'Harris and Mallard Creek use different portals. Non-refundable and not applied toward tuition: $300 through May 31, 2027, then $550.',
+            action: 'Apply in the FACTS portal and pay the application fee',
+            detail: 'Non-refundable and not applied toward tuition: $300 through May 31, 2027, then $550.',
             due: 'Nov 2 or Nov 16, 2026',
           },
           {
@@ -1001,7 +1003,7 @@ export const hickoryGroveChristian: AdmissionsProgram = {
         },
         {
           name: 'Early Education Center — Mallard Creek',
-          detail: 'Half-day preschool and the classical TK/K campus · 704-531-5345 · mallardcreekeec@hgchristian.org',
+          detail: 'Half-day preschool, below TK · 704-531-5345 · mallardcreekeec@hgchristian.org',
         },
         {
           name: 'Mrs. Lori Cheuvront',
@@ -1012,7 +1014,7 @@ export const hickoryGroveChristian: AdmissionsProgram = {
 
     checklist: {
       portalNote:
-        'Portal: FACTS · hg-nc.client.factsmgt.com — memberId 496 for Harris, 15083 for Mallard Creek',
+        'Portal: FACTS · hg-nc.client.factsmgt.com — memberId 496',
       aidPanel: {
         kicker: 'In parallel — the financial aid clock',
         items: [
@@ -1109,18 +1111,8 @@ export const hickoryGroveChristian: AdmissionsProgram = {
       },
       {
         label:
-          'hgchristian.org — Mallard Creek campus: the classical Christian Transitional Kindergarten and Kindergarten, growing one grade a year, with students moving to Harris at middle school',
-        url: 'https://hgchristian.org/academics/hgcs-mallard-creek-campus',
-      },
-      {
-        label:
-          'FACTS — the Harris campus application portal, memberId 496 (login-gated)',
+          'FACTS — the application portal, memberId 496 (login-gated)',
         url: 'https://hg-nc.client.factsmgt.com/oa/index.cfm?memberid=496',
-      },
-      {
-        label:
-          'FACTS — the Mallard Creek campus application portal, memberId 15083 (login-gated)',
-        url: 'https://hg-nc.client.factsmgt.com/oa/index.cfm?memberid=15083',
       },
       {
         label:
