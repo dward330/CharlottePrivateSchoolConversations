@@ -5,7 +5,7 @@ status: implemented
 phases: 2
 created: 2026-12-23
 branch: feat/addschoolglancegds
-prs: []
+prs: [629]
 ---
 
 # Add Gaston Day School to School at a Glance
