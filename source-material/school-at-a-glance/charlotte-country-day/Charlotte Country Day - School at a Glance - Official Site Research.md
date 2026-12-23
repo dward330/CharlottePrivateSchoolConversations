@@ -33,6 +33,12 @@ are left out or described by role only.
   https://resources.finalsite.net/images/v1790254021/charlottecds/qo26oegmsg1nwpis3l9b/CCDSCollegeProfile2026-FNA.pdf
   (linked from https://www.charlottecountryday.org/cd-education/college-counseling as
   "Download the 2026–27 School Profile")
+- **T1 — Form 990, tax year 2025 (July 1, 2025 – June 30, 2026)**, EIN 56-0623935, filed
+  with the IRS 2026-11-13, object id 202643179349307294, read on ProPublica Nonprofit
+  Explorer: https://projects.propublica.org/nonprofits/organizations/560623935/202643179349307294/full
+  (Schedule D: https://projects.propublica.org/nonprofits/full_text/202643179349307294/IRS990ScheduleD).
+  The school's own federal tax return: the secondary source for a financial fact the site
+  does not publish (user, 2026-12-15).
 - Also read, no basic facts found: Middle School
   (https://www.charlottecountryday.org/cd-education/middle-school), Lower School
   (https://www.charlottecountryday.org/cd-education/lower-school), the site footer.
@@ -95,6 +101,12 @@ are left out or described by role only.
 - "72,000 additional square feet of educational space was added with the Forefront Campaign." — P8
 - Not for this area: "$10.1 million financial aid awarded to 347 students" (P1) and "35 endowments that support scholarships" plus the gift ladder (P9) — Financial Aid & Tuition holds aid.
 - Annual report (income, spending, debt): **not found** (P8, P9, P10, footer).
+- **Form 990, year ending June 30, 2026 (T1), added 2026-12-23:**
+  - Net assets, end of year (Part I line 22 / Part X): **$238,926,943** — not on the site; print, dated June 30, 2026.
+  - Endowment, end of year (Schedule D Part V line 1g, column (a)): **$86,873,919**; beginning of year $75,595,831; contributions $1,563,216; net investment earnings $12,664,872; grants or scholarships $888,225; other expenditures $2,061,775. Board-designated 15.090%, permanent 84.910%, term 0%. **Agrees with the site's "$86.8 million (as of 6/30/26)"** (P1): the site figure stays on the card; the match is a dev-only verify note. Prior year-end balances (columns b–e): $75,595,831; $71,386,810; $65,131,140; $62,649,581.
+  - Revenue $72,991,287; expenses $71,798,213; net income $1,193,074 (ProPublica's extracted summary). Program service revenue $60,048,626 (82.3%) — tuition plus other fees, so **not** a tuition share; contributions $9,586,262 (13.1%); investment income $1,981,536 (2.7%). Not printed in this area (other schools leave revenue and expenses to Financial Aid & Tuition).
+  - Total assets $276,585,274; total liabilities $37,658,331. **Liabilities never printed** (no-debt rule, user 2026-12-16).
+  - Land, buildings and equipment, book value (Schedule D Part VI): $142,091,782. Not printed.
 - Annual fund participation rate: **not found** (P10).
 
 ## History
@@ -182,3 +194,12 @@ SACS and SAIS · NAIS and NCAIS · Dr. Tara Christie Kinsey, 13th Head, July 202
 Dr. Lauren I. Browne and Ronald E. Eliasek, Jr. · 1951, 1960, 1962, 1980, 1992 timeline
 entries. One addition to the design's picture: the 2026–27 profile gives 1,746, not 1,745
 (see *Stated two ways*).
+
+### Form 990 for the year ending June 30, 2026 (2026-12-23, plan `ccdnetassets`)
+
+ProPublica's Nonprofit Explorer alert (2026-12-22) reported a new 990 and 990-T for the
+fiscal year ending 2026. Read in Claude in Chrome: the organization page
+(`/nonprofits/organizations/560623935`) for the extracted summary, then the Schedule D frame
+URL (`/nonprofits/full_text/202643179349307294/IRS990ScheduleD`, which redirects to a signed
+copy titled "TY 2025 Form 990 Schedule D") for Part V. The 990-T (unrelated business income)
+was not read: it carries nothing this area prints.
