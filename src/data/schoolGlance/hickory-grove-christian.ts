@@ -3,7 +3,7 @@
 // Every fact is from the school's own pages and its 2026–27 High School
 // Profile, read 2026-12-23 in Claude in Chrome and re-verified the same day
 // (52 exact strings on 19 pages). The full record, every quote with its URL
-// (H1–H24), the facts the school states two ways and the facts it does not
+// (H1–H25), the facts the school states two ways and the facts it does not
 // state are in
 // source-material/school-at-a-glance/hickory-grove-christian/
 //   Hickory Grove Christian - School at a Glance - Official Site Research.md
