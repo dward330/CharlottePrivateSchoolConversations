@@ -102,6 +102,31 @@ not a completed-season result, and it is **not** carried into the app: a season 
 must be a final record. Completed prior-season won-lost records were not available in an
 extractable form from the JS-rendered athletics site.
 
+## Campus venues (2026-12-23, plan addschoolglancegds)
+
+From the school's own **Campus Map** (September 2025),
+https://www.gastonday.org/wp-content/uploads/2025/09/MAP-Flyers.pdf (2,156,832 bytes, SHA-1
+`05b5cca6d38cc148124b21fb58a2a58c98f2a0c3`, created 2025-09-04), linked from the gastonday.org
+site header and the College Counseling page, read with `pdftotext -layout`. The athletic
+places it names, quoted:
+
+- "I. The James Heyward Henry Student Activity Center (including Gym & Dining Hall)"
+- "D. The Pharr Athletic Field"
+- "J. Quad Field"
+- "L. Henry Field"
+- "M. Francis H. Henry Baseball Field"
+- "N. Spartan Field House"
+
+The map also names "C. Pamela Kimbrell Warlick Visual & Performing Arts Center". It gives no
+acreage, seat counts or other detail for any venue, and no pool.
+
+**Removed:** the Facilities card's "60 acres" / "A 60-acre campus" came from Private School
+Review (S8, a third-party site). The school's own pages give no acreage anywhere (site search
+for "acres" and "acre", 2026-12-23), so the figure and its citation were removed and the card
+names the map's venues instead (user, 2026-12-23: "Fix it in this plan"). The full read is in
+`source-material/school-at-a-glance/gaston-day/Gaston Day School - School at a Glance - Official Site Research.md`
+(source G19). Do not add the 60 acres back.
+
 ## Method
 
 ### Re-verification 2026-11-20 (plan `consistency`)
