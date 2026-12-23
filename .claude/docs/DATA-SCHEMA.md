@@ -2499,7 +2499,7 @@ additions that have none (never a card entry: add those by hand).
 | area | `davidson-day` | `school-at-a-glance` | — | 2026-12-16 |
 | area | `charlotte-catholic` | `school-at-a-glance` | — | 2026-12-17 |
 | area | `carmel-christian` | `school-at-a-glance` | — | 2026-12-22 |
-| area | `covenant-day` | `school-at-a-glance` | — | 2026-12-22 |
+| area | `covenant-day` | `school-at-a-glance` | — | 2026-12-23 |
 | area | `carmel-christian` | `admissions` | — | 2026-12-19 |
 | area | `cannon` | `admissions` | — | 2026-12-19 |
 | area | `gaston-day` | `admissions` | — | 2026-12-19 |
