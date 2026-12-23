@@ -437,3 +437,41 @@ chrome key changes.
 ## Open questions
 
 - None blocking. The user's two decisions of 2026-12-23 are recorded above.
+
+## Implementation notes
+
+**Phase 1 built 2026-12-23.** Differences from the plan:
+
+- **No Latest News on this page.** The Goal and Step 7 say the section sits "between the Welcome
+  Video and Latest News". Hickory Grove has never had a news source (`src/lib/news/sources.ts`
+  holds none, on `main` either), so the page runs Welcome Video → School at a Glance →
+  Admissions. Measured in the browser: welcome at y 432, the section at y 1138, Admissions at
+  y 1649. Correct for this school; nothing to fix.
+- **`verify` notes, against Step 4.** The size card gained one note the plan did not list,
+  quoting the licensing sentence from the Harris Campus page (the cell's "The state licenses the
+  center" cites it). The governance card's conditional note ("If the plain-language hook refuses
+  the Advisory Board entry …") was left out, because the hook passed the entry as written; it
+  was an instruction to the implementer, not a research note.
+- **MAP and ~850 wording changed at review (pass 1, findings #1 and #2).** The plan's
+  "a national math test" was our description, not the school's: MAP also tests reading, language
+  and science. The tile note now reads "the school’s average on the MAP math test" and the cell
+  "The school’s average in math on MAP, a standardized test". The ~850 is no longer tied to
+  "transitional kindergarten through grade 12": the Employment page's enrollment sentence gives
+  no span (TK-12 is from its line about teaching positions). The tile note reads "an approximate
+  count from the school", the cell "An approximate count, from the school’s employment page", and
+  the headline states the count and the grades as two facts. A verify note records why.
+- **`/esos` added to the record** as source H25 (pass 1, finding #5).
+- **Ingest.** Other schools' notes that changed only their rebuild date were restored, and
+  `schools.json` was put back in HEAD's order (one Cannon admissions entry had moved), leaving
+  only Hickory Grove's two entries added.
+- **`check:metrics` exits 1 on a finding that is on `main`,** not this change: the unmatched
+  sports subtopic "Podcast Episode 33 Saleh Athletic Center" (Charlotte Christian), a tracked file
+  already in `main`'s manifest. Out of scope; left as is.
+- **Coverage floor:** Hickory Grove went from 10/13 to 11/13 areas; the bar did not move (34/46,
+  10/13).
+- **Mobile audit** widened to a full sweep by itself (`newContent.ts` has no scope rule): no broken
+  card and no page overflow at any width.
+- **Browser check** (installed Chrome, headless, 1280 light and dark, 390): every Step 7 item held.
+  NOT STATED chips in the cells are 5 / 3 / 0 / 0 (each card with a gap also shows one sample chip
+  in its legend). `#school-at-a-glance/the-schools-finances` lands on the section with no card open.
+- **Before merging:** set the `newContent.ts` entry's `addedOn` to the real UTC merge date.

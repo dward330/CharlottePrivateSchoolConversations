@@ -81,21 +81,21 @@ const PROFILE: Source = {
 export const hickoryGroveChristian: SchoolGlanceProgram = {
   colors: { brand: '#14396e', gold: '#c5b358' },
   stats: [
-    { value: '~850', label: 'students enrolled', note: 'transitional kindergarten through grade 12' },
+    { value: '~850', label: 'students enrolled', note: 'an approximate count from the school' },
     { value: '1995', label: 'year founded', note: 'started by Hickory Grove Baptist Church' },
     { value: '16-18', label: 'students per class', note: 'the Middle School average' },
-    { value: '68', label: 'percentile in MAP math', note: 'the school’s average on a national math test' },
+    { value: '68', label: 'percentile in MAP math', note: 'the school’s average on the MAP math test' },
   ],
 
   size: {
     headline:
-      'Hickory Grove serves about 850 students, from transitional kindergarten through grade 12. It also runs an Early Education Center on two campuses.',
+      'Hickory Grove has about 850 students and teaches transitional kindergarten through grade 12. It also runs an Early Education Center on two campuses.',
     cells: [
       {
         icon: 'users',
         title: 'Students enrolled',
         value: '~850',
-        text: 'An approximate count the school gives, from transitional kindergarten through grade 12.',
+        text: 'An approximate count, from the school’s employment page.',
       },
       {
         icon: 'users',
@@ -137,7 +137,7 @@ export const hickoryGroveChristian: SchoolGlanceProgram = {
         icon: 'bars',
         title: 'MAP math percentile',
         value: '68',
-        text: 'The school’s average on MAP, a national math test, from its home page.',
+        text: 'The school’s average in math on MAP, a standardized test, from its home page.',
       },
       {
         icon: 'users',
@@ -210,7 +210,7 @@ export const hickoryGroveChristian: SchoolGlanceProgram = {
     ],
     verify: [
       'No Finances card (user, 2026-12-23): the site publishes no budget, endowment, annual fund or giving total, and the church ministry files no Form 990 (ProPublica finds none). Its only finance figure, the $10,000 Legacy Sponsorship, is a sponsorship price. Do not add the card back unless the school publishes its finances.',
-      'The Employment page says “approximately 850 students” with no year; written ~850 so the tile reads the same in every locale.',
+      'The Employment page says “approximately 850 students” with no year and no grade span; written ~850 so the tile reads the same in every locale. TK-12 comes from the same page’s line about teaching positions, so the count is not tied to a span, and the page does not say whether Early Education Center children are counted.',
       'The home page prints “68th / Percentile MAP math average, well above national benchmarks.” Written 68 with “percentile” in the label; the benchmark claim is left out.',
       'The 152 runs from kindergarten through grade 10, so it is more than the 110 + 31 shown for the two lower divisions; no total is computed.',
       'The Middle School page gives no grade span, so none is printed. The home page says only “Small classes”.',

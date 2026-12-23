@@ -52,6 +52,7 @@ file the College Support record transcribes) and read with `pdftotext -layout`.
 | H22 | https://www.hgchristian.org/site_map | Site map: no history page |
 | H23 | https://resources.finalsite.net/images/v1790771210/hgchristianorg/l6paia83bjrvwh9kpm20/2026-2027SchoolProfile.pdf | 2026–2027 High School Profile, linked from H10 ("High School Profile") |
 | H24 | https://projects.propublica.org/nonprofits/search?q=Hickory+Grove+Christian+School | ProPublica Nonprofit Explorer: no organization found (no Form 990) |
+| H25 | https://www.hgchristian.org/esos | Expected Student Outcomes: Committed to God, Connected to the Mission, Wise in Christ (added 2026-12-23 at review; in the same-day re-verification) |
 
 ## Students and campus
 
@@ -135,7 +136,8 @@ file the College Support record transcribes) and read with `pdftotext -layout`.
  forming them in academics, athletics, and arts to be committed to God, connected to the
  mission, and wise in Christ, that they may know Him and make Him known." (H7)
 - Expected Student Outcomes: "Committed to God orders our loves. Connected to the Mission
- orders our relationships with others. Wise in Christ orders our pursuit of knowledge." (H7)
+ orders our relationships with others. Wise in Christ orders our pursuit of knowledge." (H7); the
+ same three outcomes head the school's Expected Student Outcomes page (H25).
 - School verse: "Our school verse is Matthew 6:33" (H7). Faith & Spiritual Life prints it.
 
 ## Finances
@@ -270,6 +272,7 @@ The 2026–2027 profile (H23) re-downloaded: HTTP 200, 735,949 bytes, SHA-1
 - https://www.hgchristian.org/early-education-center-home
 - https://www.hgchristian.org/elementary-school-home
 - https://www.hgchristian.org/employment-opportunities
+- https://www.hgchristian.org/esos
 - https://www.hgchristian.org/give
 - https://www.hgchristian.org/harris-campus-home
 - https://www.hgchristian.org/high-school-home
