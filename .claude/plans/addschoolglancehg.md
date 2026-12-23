@@ -1,7 +1,7 @@
 ---
 name: addschoolglancehg
 title: Add Hickory Grove Christian School to School at a Glance (four tiles, four cards, no Finances card), English first
-status: in-progress
+status: english-done
 phases: 2
 created: 2026-12-23
 branch: feat/addschoolglancehg
@@ -475,3 +475,25 @@ chrome key changes.
   NOT STATED chips in the cells are 5 / 3 / 0 / 0 (each card with a gap also shows one sample chip
   in its legend). `#school-at-a-glance/the-schools-finances` lands on the section with no card open.
 - **Before merging:** set the `newContent.ts` entry's `addedOn` to the real UTC merge date.
+
+### Adversarial review 2026-12-23
+
+Commit reviewed: `be85bd0e`. Page dumps were made for every pass (the change touches `src/`).
+
+| Pass | Found | Confirmed | Rejected | Fixed | Declined |
+|---|---|---|---|---|---|
+| 1 (full) | 6 | 5 | 1 | 5 | 0 |
+| 2 (pass-1 fixes, `be85bd0e..dcb4cb29`) | 1 | 1 | 0 | 1 | 0 |
+| 3 (pass-2 fix, `dcb4cb29..2c2bd280`) | 0 | 0 | 0 | 0 | 0 |
+| 4 | skipped: nothing was fixed or changed after pass 3 | | | | |
+
+- Pass 1 #1 (R1, should-fix): the MAP tile note and cell called MAP "a national math test", our description, not the school's — **fixed** ("the school’s average on the MAP math test"; "The school’s average in math on MAP, a standardized test").
+- Pass 1 #2 (R2, minor): ~850 tied to a TK–12 span the enrollment sentence does not give — **fixed** (span off the tile note and cell; headline states two facts; verify note).
+- Pass 1 #3 (R3, minor): the plan says "before Latest News"; Hickory Grove has no news board — **fixed** (Implementation note).
+- Pass 1 #4 (R4, minor): verify notes differ from Step 4 — **fixed** (Implementation note).
+- Pass 1 #5 (R5, minor): `/esos` missing from the record's Sources — **fixed** (H25; content re-ingested).
+- Pass 1 R6: `addedOn` must equal the merge day — **rejected**: nothing is wrong now; Step 5 already sets it before merging.
+- Pass 2 #1 (R1, minor): the data file's header comment said "(H1–H24)" after H25 was added — **fixed**.
+- Pass 3: no findings. The plan's Context still says "Sources H1–H24", which described the record as planned; the H25 addition is recorded above.
+
+Fixed, not re-reviewed: none. Open: none.
