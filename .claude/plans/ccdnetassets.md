@@ -224,3 +224,29 @@ fr, fa, it, hi, ar. No chrome key is added; `src/locales/*.json` do not change. 
 ## Open questions
 
 None.
+
+## Implementation notes
+
+### Deviations (Phase 1, 2026-12-23)
+
+- **`check:live` stayed green**, not red as Step 5 and the Verification list expected. It
+  reports shipped overlay entries whose English moved. It does not report English that has
+  no translation yet, so the new cell simply falls back to English in the nine locales until
+  Phase 2. The whole `npm run build` chain passed.
+- **Endowment verify note reworded** after review pass 1: the plan's text said the 990's
+  $86,873,919 "agrees with" the site's $86.8 million. It now says the site figure is the 990
+  figure truncated to one decimal (it would round to $86.9 million). The research record's
+  endowment line was reworded to match in pass 2.
+- **Header comment** opens "Every fact but Net assets is from the school's own pages…", and
+  the research record's provenance header now names the Form 990 addition (review pass 1).
+
+### Adversarial review 2026-12-23
+
+- **Pass 1** (commit reviewed `95c17893`): 3 found, 3 confirmed, 0 rejected, 3 fixed, 0 declined.
+  - #1 (R1) should-fix: record provenance header still said nothing was from a third party — fixed.
+  - #2 (R2) minor: data-file header comment contradicted the new 990 paragraph — fixed.
+  - #3 (R3) minor: endowment verify note said "agrees" for a truncated figure — fixed.
+- **Pass 2** (fix diff `95c17893..2fcadef8`): 3 found, 3 confirmed, 0 rejected, 3 fixed, 0 declined.
+  - #1 (R1) minor: research record line still said "Agrees with" the site's figure — fixed (record + regenerated note/content).
+  - #2 (R2) minor: Method said Schedule D was read for Part V only, but the building value is Part VI — fixed ("Parts V and VI").
+  - #3 (R3) minor: verify note now differs from the plan's text with no note — fixed (this section).
