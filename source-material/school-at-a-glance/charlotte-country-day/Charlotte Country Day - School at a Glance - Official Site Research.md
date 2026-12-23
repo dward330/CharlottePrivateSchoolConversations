@@ -6,7 +6,12 @@ count), from charlottecountryday.org. One document was read by fetch: the school
 **2026–27 School Profile** PDF (4 pages, dated 2026-09-23), linked from its College
 Counseling page and already transcribed in
 `source-material/college-support/charlotte-country-day/CCD - College Support - School Profile 2026-2027.md`.
-Nothing here is from a third party. Figures are copied char-for-char. **No student is named
+Apart from the Form 990 below, nothing here is from a third party. **Added 2026-12-23
+(plan `ccdnetassets`):** the school's own Form 990 for the year ending June 30, 2026 (source
+T1), read on ProPublica Nonprofit Explorer in Claude in Chrome. Its totals (revenue,
+expenses, assets, liabilities, net assets) are from ProPublica's summary of the filing; the
+endowment and building figures were read from the filing's Schedule D (see Method). Figures
+are copied char-for-char. **No student is named
 in this record**: timeline entries and DEIB milestones that name a student or former student
 are left out or described by role only.
 

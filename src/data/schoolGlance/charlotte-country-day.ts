@@ -1,6 +1,6 @@
 // Charlotte Country Day School — School at a Glance.
 //
-// Every fact is from the school's own pages and its 2026–27 School Profile
+// Every fact but Net assets is from the school's own pages and its 2026–27 School Profile
 // PDF, read 2026-12-14 in Claude in Chrome and re-verified against the live
 // pages the same day. The full record, every quote with its URL, the facts the
 // school states two ways and the facts it does not state are in
@@ -331,7 +331,7 @@ export const charlotteCountryDay: SchoolGlanceProgram = {
       'The About page adds “Our endowment is the largest among independent schools in NC”: a comparison, left out.',
       'Annual fund participation rate: not found on the Country Day Fund page (/about/support/country-day-fund).',
       'Net assets: Form 990 for July 2025 – June 2026 (TY 2025), Part I line 22, end of year; filed 2026-11-13; read on ProPublica 2026-12-23. The site gives no figure.',
-      'Endowment: the same 990, Schedule D, Part V, line 1g, column (a), gives $86,873,919, which agrees with the site’s $86.8 million as of 6/30/26. The site figure is printed. Board-designated 15.090%, permanent 84.910% (not printed).',
+      'Endowment: the same 990, Schedule D, Part V, line 1g, column (a), gives $86,873,919; the site’s $86.8 million as of 6/30/26 is that figure truncated to one decimal. The site figure is printed. Board-designated 15.090%, permanent 84.910% (not printed).',
       'Left out on purpose: the 990’s total liabilities (no debt figure on any card, user 2026-12-16); revenue and expenses (left to Financial Aid & Tuition); program service revenue’s 82.3% share, which is not tuition alone.',
     ],
   },
