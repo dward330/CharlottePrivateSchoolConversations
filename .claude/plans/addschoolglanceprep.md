@@ -537,14 +537,16 @@ Only after the user confirms the English.
 
 **Phase 1 built 2026-12-23**, in the window that wrote the plan. Differences from the plan:
 
-- **Two History lines differ from Step 4's draft** (review pass 1, findings #4 and #5, both
-  picked by the user):
-  - 1992: the entry quotes the school, "In the school’s own words, “our Sardis Road campus opened
-    in 1992.”", instead of "The school’s own name for its campus." (the plan's fallback allowed
-    the school's words only). Its verify note says why.
+- **Two History lines changed after review** (pass 1, findings #4 and #5, both picked by the
+  user):
+  - 1992: Step 4's draft was "The school’s own name for the campus where it is today.", with a
+    fallback to drop "where it is today" and keep the school's words only. The first build used
+    "The school’s own name for its campus."; review pass 1 (#4) changed it to quote the school
+    only, as the fallback says: "In the school’s own words, “our Sardis Road campus opened in
+    1992.”" Its verify note says why.
   - 2025: "The former dining hall is renovated into classrooms for the Early School’s extended
-    day." The plan's "becomes permanent classrooms" implied there were temporary ones, against
-    user decision 2.
+    day." Step 4's "becomes permanent classrooms" implied there were temporary ones, against user
+    decision 2.
 - **Step 2 re-read in full after review** (pass 1, finding #1). The first pass re-read only Fast
   Facts and the board page, on the grounds that the record was same-day. Every page on Step 2's
   list was then re-read (Impact Report pages 3–5 byte-identical; the 990's Part I, Part IV and
