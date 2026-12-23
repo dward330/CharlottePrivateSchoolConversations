@@ -4228,6 +4228,38 @@ spans drawn out of order in fa and ar.
   *स्कूल प्रमुख*; ar *مدير/ة المدرسة* (Faith) beside Carmel's *رئيس المدرسة*.
 - **"capital campaign":** bn *ভবন ও স্থাপনা নির্মাণের তহবিল সংগ্রহ অভিযান* is long.
 
+
+### Hickory Grove Christian added (`addschoolglancehg`) — Phase 2, 2026-12-23
+
+Spliced with `i18n_splice_work.mjs`: School at a Glance 975 kept, **58 added**, 0 dropped per
+locale. The mission quote (`1f42aa5c`) has the same stamp as Hickory Grove's Faith & Spiritual
+Life file, so each locale's shipped text was copied byte for byte. One translator per locale wrote
+a stamp→translation map for the other 57 units in its own scratch folder, applied centrally by
+`of` after a scan for every English figure and no bidi mark. Hickory Grove has **four cards** (no
+Finances card, user 2026-12-23).
+
+**Tiles carry no words.** `~850` and `68` are authored without words because a tile value is not
+extracted unless it is one whole word; every locale shows them as written, `16-18` isolated in RTL
+at render. **Kept as published:** Hickory Grove Baptist Church, Harris Campus, Mallard Creek, MAP,
+NCISAA, Metrolina Athletic Conference, Cognia, the people's names and the address
+`7200 E. WT Harris Blvd.`; Early Education Center and International Student Program keep the
+English name with a gloss (as Covenant's Early Education Building). **Prescribed forms:** the
+vision quote, "a ministry of Hickory Grove Baptist Church" and the three Expected Student Outcomes
+follow each locale's Hickory Grove Faith & Spiritual Life file. No role takes a gender from a first
+name (the co-directors, Directors and Head of School are written as functions where the language
+forces gender). "2s to 4s" is "children aged 2 to 4" in every locale.
+
+**Caught at the checks (`check:digits`):** it first kept "(2s–4s)" after "da 2 a 4 anni", so the
+ages showed twice; the parenthetical was dropped.
+
+**Checks:** `check_figures.py` and `check:sepdrift` clean in all nine; `check:digits` 522 units, 0
+to review; `check:runtime` (all nine resolve), `check:live`, `check:dates`, `check:moneytext`,
+`check:fr`, `check:fa`, `check:hi`, `check:bidi` and `check:spans` pass; `i18n:leaks` shows no
+Hickory Grove School at a Glance unit in any locale. `check_work_integrity.mjs` counts the splice
+growth (975 → 1033) as one violation per locale, as every earlier splice did. Real Chrome
+(headless), every Glance card open: es, hi, fa, fr, te, it at 1280; fa, ar, bn, ht at 390 — four
+cards, the four tiles as written, no English sentence left, no verify text, 0 overflow, the 1995 and
+2013 chips in order in RTL.
 ## Country Day net assets added (`ccdnetassets`) — Phase 2, 2026-12-23
 
 One new unit per locale: the text of Charlotte Country Day's new *Net assets* cell
