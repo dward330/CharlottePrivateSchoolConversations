@@ -1,5 +1,5 @@
 # Hickory Grove Christian School — Admissions
-> Distilled from 4 source document(s) in `source-material/admissions/hickory-grove-christian/`. Auto-extracted full text, lightly cleaned. Rebuilt 2026-12-06.
+> Distilled from 4 source document(s) in `source-material/admissions/hickory-grove-christian/`. Auto-extracted full text, lightly cleaned. Rebuilt 2026-12-23.
 **Documents:** Grade-by-Grade Application Plans, Live-Site Refresh 2026-10-04, Live-Site Refresh 2026-11-04, School Profile 2026-2027
 
 
@@ -669,6 +669,32 @@ https://hgchristian.org/international-student-enrollment-pr (curl):
 - The page names no enrollment or acceptance deposit. Its only $500 is the "Early Withdrawal fee
  of $500.00 and 50% of the International Tuition".
 
+### Re-verification 2026-12-23 (Mallard Creek, plan-free fix on the user's request)
+
+Read in Claude in Chrome on 2026-12-23. Every page in https://www.hgchristian.org/sitemap.xml
+(85 entries) was fetched from the site's own origin; 75 returned a page. The other 10 are
+redirects to forms or outside services (registration, apply, visit, live stream, store) or a
+404 (`/give-2`).
+
+- **No page mentions a classical program.** The old classical TK/K page,
+ https://hgchristian.org/academics/hgcs-mallard-creek-campus, still redirects to
+ `/academics-home`.
+- **https://www.hgchristian.org/mallard-creek-campus is a part-time preschool page only:**
+ "Mallard Creek Campus | Part Time Preschool" · "All programs operate from 9:00 AM - 1:00 PM.
+ Each school year runs September - May." · "3 Day Program: Monday, Wednesday, Friday (2s and
+ 3s)" · "5 Day Program: Monday - Friday (3s and 4s)". No TK or Kindergarten.
+- **The admissions pages link one FACTS portal**, memberid 496 (on `/admissions-home` and the
+ home page). No live page links memberid 15083 or says Harris and Mallard Creek use
+ separate portals, and none says "limited availability" at Mallard Creek.
+- The only other Mallard Creek mention on the admissions side is the bus line on
+ `/tuition-and-fees` ("From/To HGCS Mallard Creek Campus location is a yearly charge of
+ $1,000"), which Financial Aid already carries.
+
+**Outcome:** the Admissions card's classical TK/K sentence, the two-portal lines, the
+limited-availability line, the Mallard Creek portal and the classical source link are
+removed (user, 2026-12-23: "fix the other 3 problems"). Live pages only: the October
+"exploring" text is a LEAD now, never printed.
+
 ## Source URLs (live 2026-11-04)
 
 | Page | URL | Replaces |
@@ -971,3 +997,5 @@ Admissions Home page.
 - https://www.hgchristian.org/fs/resource-manager/view/adf10069-819d-4420-83c4-ebba8281c071>
 - https://www.hgchristian.org/fs/resource-manager/view/c7376a64-1d57-4a98-a5fb-6cab591a4c65
 - https://www.hgchristian.org/fs/resource-manager/view/c7376a64-1d57-4a98-a5fb-6cab591a4c65>
+- https://www.hgchristian.org/mallard-creek-campus
+- https://www.hgchristian.org/sitemap.xml

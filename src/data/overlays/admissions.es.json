@@ -9028,15 +9028,15 @@
       ]
     },
     {
-      "t": "Un solo portal, dos campus.",
-      "of": "242d24c6",
+      "t": "Un solo portal para cada paso.",
+      "of": "15f73853",
       "at": [
         "hickory-grove-christian:guide.rules[0].title"
       ]
     },
     {
-      "t": "Todo pasa por FACTS: informarse, solicitar y dar seguimiento a qué formularios complementarios han llegado. Harris y Mallard Creek usan portales distintos, así que solicite a través del que corresponde a su campus.",
-      "of": "beedf199",
+      "t": "Todo pasa por FACTS: informarse, solicitar y dar seguimiento a qué formularios complementarios han llegado.",
+      "of": "92e5c91e",
       "at": [
         "hickory-grove-christian:guide.rules[0].text"
       ]
@@ -9107,8 +9107,8 @@
       ]
     },
     {
-      "t": "Los dos primeros pasos están enlazados desde la página de admisiones: un formulario de solicitud de información y después la visita. La visita ahora consiste en inscribirse en la **jornada de puertas abiertas de admisiones del martes 10 de noviembre de 2026**. Hay sesiones a las 12, 4 y 6 p. m., con recorridos separados de primaria, escuela media y high school. Este es también el momento de decidir a qué campus solicita. **Harris** ofrece Transitional Kindergarten y Kindergarten junto con el resto de TK–12. **Mallard Creek** prevé abrir un **TK y Kindergarten cristiano clásico** que crecería un grado por año, y los estudiantes pasarían a Harris al llegar a la escuela media.",
-      "of": "d5bae507",
+      "t": "Los dos primeros pasos están enlazados desde la página de admisiones: un formulario de solicitud de información y después la visita. La visita ahora consiste en inscribirse en la **jornada de puertas abiertas de admisiones del martes 10 de noviembre de 2026**. Hay sesiones a las 12, 4 y 6 p. m., con recorridos separados de primaria, escuela media y high school.",
+      "of": "89766c5c",
       "at": [
         "hickory-grove-christian:guide.bands[0].steps[0].detail"
       ]
@@ -9148,10 +9148,11 @@
       ]
     },
     {
-      "t": "Solicite a través del portal FACTS de su campus. **Harris y Mallard Creek usan portales distintos**. La escuela prevé **disponibilidad limitada en Mallard Creek**, así que confirme sus fechas y pasos con la oficina de admisiones si solicita allí. Envíe el **certificado de nacimiento** de su hijo y el **Immunization Registry Record** con la solicitud. Sobre la cuota: la escuela publica una **cuota de solicitud no reembolsable de $300** para las solicitudes presentadas del **2 de noviembre de 2026 al 31 de mayo de 2027**. Después, la cuota sube a una **cuota de solicitud de matriculación tardía de $550 a partir del 1 de junio de 2027**. La cuota de solicitud **no se acredita a la matrícula**.",
-      "of": "692bf8bd",
+      "t": "Solicite a través del **portal FACTS** y envíe el **certificado de nacimiento** de su hijo y el **Immunization Registry Record** con la solicitud. Sobre la cuota: la escuela publica una **cuota de solicitud no reembolsable de $300** para las solicitudes presentadas del **2 de noviembre de 2026 al 31 de mayo de 2027**. Después, la cuota sube a una **cuota de solicitud de matriculación tardía de $550 a partir del 1 de junio de 2027**. La cuota de solicitud **no se acredita a la matrícula**.",
+      "of": "0a4f16f7",
       "at": [
-        "hickory-grove-christian:guide.bands[0].steps[2].detail"
+        "hickory-grove-christian:guide.bands[0].steps[2].detail",
+        "hickory-grove-christian:guide.bands[1].steps[1].detail"
       ]
     },
     {
@@ -9266,10 +9267,13 @@
       ]
     },
     {
-      "t": "Ambos son formularios enlazados desde la página de admisiones; la jornada de puertas abiertas es el martes 10 de noviembre de 2026. Decida aquí entre Harris y Mallard Creek.",
-      "of": "d2428581",
+      "t": "Ambos son formularios enlazados desde la página de admisiones; la jornada de puertas abiertas es el martes 10 de noviembre de 2026.",
+      "of": "942f72c2",
       "at": [
-        "hickory-grove-christian:guide.bands[0].checklistRows[0].detail"
+        "hickory-grove-christian:guide.bands[0].checklistRows[0].detail",
+        "hickory-grove-christian:guide.bands[1].checklistRows[0].detail",
+        "hickory-grove-christian:guide.bands[2].checklistRows[0].detail",
+        "hickory-grove-christian:guide.bands[3].checklistRows[0].detail"
       ]
     },
     {
@@ -9287,17 +9291,23 @@
       ]
     },
     {
-      "t": "Solicitar en el portal FACTS de su campus y pagar la cuota de solicitud",
-      "of": "b5ed2dfd",
+      "t": "Solicitar en el portal FACTS y pagar la cuota de solicitud",
+      "of": "2f9b02da",
       "at": [
-        "hickory-grove-christian:guide.bands[0].checklistRows[2].action"
+        "hickory-grove-christian:guide.bands[0].checklistRows[2].action",
+        "hickory-grove-christian:guide.bands[1].checklistRows[1].action",
+        "hickory-grove-christian:guide.bands[2].checklistRows[1].action",
+        "hickory-grove-christian:guide.bands[3].checklistRows[1].action"
       ]
     },
     {
-      "t": "Harris y Mallard Creek usan portales distintos. No reembolsable y no se descuenta de la matrícula: $300 hasta el 31 de mayo de 2027; después, $550.",
-      "of": "0497acf8",
+      "t": "No reembolsable y no se descuenta de la matrícula: $300 hasta el 31 de mayo de 2027; después, $550.",
+      "of": "83699a46",
       "at": [
-        "hickory-grove-christian:guide.bands[0].checklistRows[2].detail"
+        "hickory-grove-christian:guide.bands[0].checklistRows[2].detail",
+        "hickory-grove-christian:guide.bands[1].checklistRows[1].detail",
+        "hickory-grove-christian:guide.bands[2].checklistRows[1].detail",
+        "hickory-grove-christian:guide.bands[3].checklistRows[1].detail"
       ]
     },
     {
@@ -9484,13 +9494,6 @@
       ]
     },
     {
-      "t": "Solicite a través del **portal FACTS** y envíe el **certificado de nacimiento** de su hijo y el **Immunization Registry Record** con la solicitud. Sobre la cuota: la escuela publica una **cuota de solicitud no reembolsable de $300** para las solicitudes presentadas del **2 de noviembre de 2026 al 31 de mayo de 2027**. Después, la cuota sube a una **cuota de solicitud de matriculación tardía de $550 a partir del 1 de junio de 2027**. La cuota de solicitud **no se acredita a la matrícula**.",
-      "of": "0a4f16f7",
-      "at": [
-        "hickory-grove-christian:guide.bands[1].steps[1].detail"
-      ]
-    },
-    {
       "t": "Envíe los formularios y expedientes que exige este nivel",
       "of": "a07a2d41",
       "at": [
@@ -9533,33 +9536,6 @@
       "of": "caf0c70f",
       "at": [
         "hickory-grove-christian:guide.bands[1].checklistCallout.text"
-      ]
-    },
-    {
-      "t": "Ambos son formularios enlazados desde la página de admisiones; la jornada de puertas abiertas es el martes 10 de noviembre de 2026.",
-      "of": "942f72c2",
-      "at": [
-        "hickory-grove-christian:guide.bands[1].checklistRows[0].detail",
-        "hickory-grove-christian:guide.bands[2].checklistRows[0].detail",
-        "hickory-grove-christian:guide.bands[3].checklistRows[0].detail"
-      ]
-    },
-    {
-      "t": "Solicitar en el portal FACTS y pagar la cuota de solicitud",
-      "of": "2f9b02da",
-      "at": [
-        "hickory-grove-christian:guide.bands[1].checklistRows[1].action",
-        "hickory-grove-christian:guide.bands[2].checklistRows[1].action",
-        "hickory-grove-christian:guide.bands[3].checklistRows[1].action"
-      ]
-    },
-    {
-      "t": "No reembolsable y no se descuenta de la matrícula: $300 hasta el 31 de mayo de 2027; después, $550.",
-      "of": "83699a46",
-      "at": [
-        "hickory-grove-christian:guide.bands[1].checklistRows[1].detail",
-        "hickory-grove-christian:guide.bands[2].checklistRows[1].detail",
-        "hickory-grove-christian:guide.bands[3].checklistRows[1].detail"
       ]
     },
     {
@@ -10572,8 +10548,8 @@
       ]
     },
     {
-      "t": "Preescolar de media jornada y el campus clásico de TK/K · 704-531-5345 · mallardcreekeec@hgchristian.org",
-      "of": "23a32780",
+      "t": "Preescolar de media jornada, por debajo de TK · 704-531-5345 · mallardcreekeec@hgchristian.org",
+      "of": "1099ad9f",
       "at": [
         "hickory-grove-christian:guide.contacts.people[3].detail"
       ]
@@ -10586,8 +10562,8 @@
       ]
     },
     {
-      "t": "Portal: FACTS · hg-nc.client.factsmgt.com — memberId 496 para Harris, 15083 para Mallard Creek",
-      "of": "99b89586",
+      "t": "Portal: FACTS · hg-nc.client.factsmgt.com — memberId 496",
+      "of": "979b5ce3",
       "at": [
         "hickory-grove-christian:guide.checklist.portalNote"
       ]

@@ -9028,15 +9028,15 @@
       ]
     },
     {
-      "t": "Un seul portail, deux campus.",
-      "of": "242d24c6",
+      "t": "Un seul portail pour chaque étape.",
+      "of": "15f73853",
       "at": [
         "hickory-grove-christian:guide.rules[0].title"
       ]
     },
     {
-      "t": "Tout passe par FACTS : se renseigner, candidater et suivre l’arrivée des formulaires complémentaires. Harris et Mallard Creek utilisent des portails distincts : candidatez donc via celui de votre campus.",
-      "of": "beedf199",
+      "t": "Tout passe par FACTS : se renseigner, candidater et suivre l’arrivée des formulaires complémentaires.",
+      "of": "92e5c91e",
       "at": [
         "hickory-grove-christian:guide.rules[0].text"
       ]
@@ -9107,8 +9107,8 @@
       ]
     },
     {
-      "t": "Les deux premières étapes sont accessibles depuis la page des admissions : un formulaire de demande de renseignements, puis la visite. La visite consiste désormais à s’inscrire à la **journée portes ouvertes des admissions du mardi 10 novembre 2026**. Les séances ont lieu à 12, 4 et 6 p.m., avec des visites distinctes pour le primaire, le collège et le lycée. C’est aussi le moment de décider du campus auquel vous candidatez. **Harris** accueille la Transitional Kindergarten et la Kindergarten aux côtés du reste des niveaux TK–12. **Mallard Creek** prévoit d’ouvrir une **TK et une Kindergarten chrétiennes classiques** qui s’étofferaient d’un niveau par an, les élèves rejoignant Harris au collège.",
-      "of": "d5bae507",
+      "t": "Les deux premières étapes sont accessibles depuis la page des admissions : un formulaire de demande de renseignements, puis la visite. La visite consiste désormais à s’inscrire à la **journée portes ouvertes des admissions du mardi 10 novembre 2026**. Les séances ont lieu à 12, 4 et 6 p.m., avec des visites distinctes pour le primaire, le collège et le lycée.",
+      "of": "89766c5c",
       "at": [
         "hickory-grove-christian:guide.bands[0].steps[0].detail"
       ]
@@ -9148,10 +9148,11 @@
       ]
     },
     {
-      "t": "Candidatez via le portail FACTS de votre campus. **Harris et Mallard Creek utilisent des portails différents**. L’école prévoit des **places limitées à Mallard Creek** : confirmez ses dates et ses étapes auprès du bureau des admissions si vous y candidatez. Joignez au dossier l’**acte de naissance** et l’**Immunization Registry Record** de votre enfant. Concernant les frais : l’école publie des **frais de dossier non remboursables de $300** pour les candidatures déposées du **2 novembre 2026 au 31 mai 2027**. Ensuite, les frais passent à des **frais de dossier d’inscription tardive de $550 à partir du 1er juin 2027**. Les frais de dossier **ne sont pas déduits des frais de scolarité**.",
-      "of": "692bf8bd",
+      "t": "Candidatez via le **portail FACTS**, et joignez au dossier l’**acte de naissance** et l’**Immunization Registry Record** de votre enfant. Concernant les frais : l’école publie des **frais de dossier non remboursables de $300** pour les candidatures déposées du **2 novembre 2026 au 31 mai 2027**. Ensuite, les frais passent à des **frais de dossier d’inscription tardive de $550 à partir du 1er juin 2027**. Les frais de dossier **ne sont pas déduits des frais de scolarité**.",
+      "of": "0a4f16f7",
       "at": [
-        "hickory-grove-christian:guide.bands[0].steps[2].detail"
+        "hickory-grove-christian:guide.bands[0].steps[2].detail",
+        "hickory-grove-christian:guide.bands[1].steps[1].detail"
       ]
     },
     {
@@ -9266,10 +9267,13 @@
       ]
     },
     {
-      "t": "Ce sont deux formulaires accessibles depuis la page des admissions ; la journée portes ouvertes a lieu le mardi 10 novembre 2026. Choisissez ici entre Harris et Mallard Creek.",
-      "of": "d2428581",
+      "t": "Ce sont deux formulaires accessibles depuis la page des admissions ; la journée portes ouvertes a lieu le mardi 10 novembre 2026.",
+      "of": "942f72c2",
       "at": [
-        "hickory-grove-christian:guide.bands[0].checklistRows[0].detail"
+        "hickory-grove-christian:guide.bands[0].checklistRows[0].detail",
+        "hickory-grove-christian:guide.bands[1].checklistRows[0].detail",
+        "hickory-grove-christian:guide.bands[2].checklistRows[0].detail",
+        "hickory-grove-christian:guide.bands[3].checklistRows[0].detail"
       ]
     },
     {
@@ -9287,17 +9291,23 @@
       ]
     },
     {
-      "t": "Candidater dans le portail FACTS de votre campus et régler les frais de dossier",
-      "of": "b5ed2dfd",
+      "t": "Candidater dans le portail FACTS et régler les frais de dossier",
+      "of": "2f9b02da",
       "at": [
-        "hickory-grove-christian:guide.bands[0].checklistRows[2].action"
+        "hickory-grove-christian:guide.bands[0].checklistRows[2].action",
+        "hickory-grove-christian:guide.bands[1].checklistRows[1].action",
+        "hickory-grove-christian:guide.bands[2].checklistRows[1].action",
+        "hickory-grove-christian:guide.bands[3].checklistRows[1].action"
       ]
     },
     {
-      "t": "Harris et Mallard Creek utilisent des portails différents. Non remboursables et non déduits des frais de scolarité : $300 jusqu’au 31 mai 2027, puis $550.",
-      "of": "0497acf8",
+      "t": "Non remboursables et non déduits des frais de scolarité : $300 jusqu’au 31 mai 2027, puis $550.",
+      "of": "83699a46",
       "at": [
-        "hickory-grove-christian:guide.bands[0].checklistRows[2].detail"
+        "hickory-grove-christian:guide.bands[0].checklistRows[2].detail",
+        "hickory-grove-christian:guide.bands[1].checklistRows[1].detail",
+        "hickory-grove-christian:guide.bands[2].checklistRows[1].detail",
+        "hickory-grove-christian:guide.bands[3].checklistRows[1].detail"
       ]
     },
     {
@@ -9484,13 +9494,6 @@
       ]
     },
     {
-      "t": "Candidatez via le **portail FACTS**, et joignez au dossier l’**acte de naissance** et l’**Immunization Registry Record** de votre enfant. Concernant les frais : l’école publie des **frais de dossier non remboursables de $300** pour les candidatures déposées du **2 novembre 2026 au 31 mai 2027**. Ensuite, les frais passent à des **frais de dossier d’inscription tardive de $550 à partir du 1er juin 2027**. Les frais de dossier **ne sont pas déduits des frais de scolarité**.",
-      "of": "0a4f16f7",
-      "at": [
-        "hickory-grove-christian:guide.bands[1].steps[1].detail"
-      ]
-    },
-    {
       "t": "Envoyez les formulaires et les documents exigés à ce niveau",
       "of": "a07a2d41",
       "at": [
@@ -9533,33 +9536,6 @@
       "of": "caf0c70f",
       "at": [
         "hickory-grove-christian:guide.bands[1].checklistCallout.text"
-      ]
-    },
-    {
-      "t": "Ce sont deux formulaires accessibles depuis la page des admissions ; la journée portes ouvertes a lieu le mardi 10 novembre 2026.",
-      "of": "942f72c2",
-      "at": [
-        "hickory-grove-christian:guide.bands[1].checklistRows[0].detail",
-        "hickory-grove-christian:guide.bands[2].checklistRows[0].detail",
-        "hickory-grove-christian:guide.bands[3].checklistRows[0].detail"
-      ]
-    },
-    {
-      "t": "Candidater dans le portail FACTS et régler les frais de dossier",
-      "of": "2f9b02da",
-      "at": [
-        "hickory-grove-christian:guide.bands[1].checklistRows[1].action",
-        "hickory-grove-christian:guide.bands[2].checklistRows[1].action",
-        "hickory-grove-christian:guide.bands[3].checklistRows[1].action"
-      ]
-    },
-    {
-      "t": "Non remboursables et non déduits des frais de scolarité : $300 jusqu’au 31 mai 2027, puis $550.",
-      "of": "83699a46",
-      "at": [
-        "hickory-grove-christian:guide.bands[1].checklistRows[1].detail",
-        "hickory-grove-christian:guide.bands[2].checklistRows[1].detail",
-        "hickory-grove-christian:guide.bands[3].checklistRows[1].detail"
       ]
     },
     {
@@ -10572,8 +10548,8 @@
       ]
     },
     {
-      "t": "Maternelle à mi-temps et campus classique TK/K · 704-531-5345 · mallardcreekeec@hgchristian.org",
-      "of": "23a32780",
+      "t": "Maternelle à mi-temps, avant la TK · 704-531-5345 · mallardcreekeec@hgchristian.org",
+      "of": "1099ad9f",
       "at": [
         "hickory-grove-christian:guide.contacts.people[3].detail"
       ]
@@ -10586,8 +10562,8 @@
       ]
     },
     {
-      "t": "Portail : FACTS · hg-nc.client.factsmgt.com — memberId 496 pour Harris, 15083 pour Mallard Creek",
-      "of": "99b89586",
+      "t": "Portail : FACTS · hg-nc.client.factsmgt.com — memberId 496",
+      "of": "979b5ce3",
       "at": [
         "hickory-grove-christian:guide.checklist.portalNote"
       ]
