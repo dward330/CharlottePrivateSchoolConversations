@@ -1,7 +1,7 @@
 ---
 name: ccdnetassets
 title: Charlotte Country Day — add Net assets to The School's Finances from its new Form 990
-status: in-progress
+status: english-done
 phases: 2
 created: 2026-12-23
 branch: data/ccdnetassets
@@ -250,3 +250,6 @@ None.
   - #1 (R1) minor: research record line still said "Agrees with" the site's figure — fixed (record + regenerated note/content).
   - #2 (R2) minor: Method said Schedule D was read for Part V only, but the building value is Part VI — fixed ("Parts V and VI").
   - #3 (R3) minor: verify note now differs from the plan's text with no note — fixed (this section).
+- **Pass 3** (fix diff `2fcadef8..c4425505`): 0 found. Every pass-2 fix checked correct, with no second-place conflict.
+- **Pass 4**: skipped — nothing was fixed or changed after pass 3.
+- Fixed, not re-reviewed: none. Open: none.
