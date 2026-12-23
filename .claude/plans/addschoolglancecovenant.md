@@ -414,7 +414,9 @@ either way.
 Only after the user confirms the English. Overlay prose only, for every locale in
 `PROSE_TRANSLATED` (`src/lib/i18n.ts`): es, bn, ht, te, fr, fa, it, hi, ar. No chrome key
 changes. Three topics: `school-at-a-glance`, `college-support` (the one tile) and
-`financial-aid-report` (the tile label, note, new box and its tag).
+`financial-aid-report` (the tile label, note, new box and its tag, and Covenant's report `meta`
+line, `covenant-day:meta`, which pass-1 review fix #5 changed: re-translate it, keeping
+`22 Dec 2026` and the other dates per each locale's existing rendering of that line).
 
 1. **Splice, never re-extract:** `node scripts/i18n_splice_work.mjs --lang <code> --topic <topic>`
    for all three topics. Expect 0 dropped in School at a Glance and only the changed units in the
@@ -508,14 +510,16 @@ changes. Three topics: `school-at-a-glance`, `college-support` (the one tile) an
   kept, since the ingest brought them up to date: Charlotte Catholic's School at a Glance note (its
   2026-12-17 re-verification) and Davidson Day's Financial Aid note (its 2026-12-08
   re-verification). Neither changes what a page renders.
-- **`check:live` is red in Phase 1, as expected.** Two English strings changed: College Support's
-  tile label and Financial Aid's "aid totals, averages, or budgets" (Carmel's narrowing kept that
-  stamp alive only because Covenant still used it). Each locale's overlay holds one stamp for each,
-  so `check:live` reports 2 unresolvable entries in all nine locales. Phase 2's splice replaces
+- **`check:live` is red in Phase 1, as expected.** Three translated English strings changed:
+  College Support's tile label, Financial Aid's "aid totals, averages, or budgets" (Carmel's
+  narrowing kept that stamp alive only because Covenant still used it) and Covenant's Financial
+  Aid report `meta` line (stamp `ed0cf5be`, which pass-1 review fix #5 dated). Each locale's
+  overlay holds one stamp for each, so `check:live` reports 3 unresolvable entries in all nine
+  locales. Phase 2's splice replaces
   them. Every other gate in `npm run build`, `check:runtime` included, was run and passes.
 - **Debt.** Only the research record and its two generated copies (the docs note and
-  `src/content/school-at-a-glance/covenant-day.json`) hold a debt figure, as Charlotte Christian's
-  and Davidson Day's do; that content does not render. The browser found no "debt" on the page.
+  `src/content/school-at-a-glance/covenant-day.json`) hold a debt figure, as Cannon's, Charlotte
+  Christian's and Davidson Day's hold a debt or liabilities figure; that content does not render. The browser found no "debt" on the page.
 - **Coverage floor:** Covenant Day went from 9/13 to 10/13 areas; the bar did not move (34/46).
 - **Before merging:** set the `newContent.ts` entry's `addedOn` to the real UTC merge date.
 - **Mobile audit** ran as a full sweep by itself, because `newContent.ts` has no scope rule. Passed:
