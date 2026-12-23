@@ -2257,7 +2257,8 @@
         "charlotte-latin:coaching.tenure[3].role",
         "charlotte-country-day:coaching.tenure[3].role",
         "cannon:coaching.tenure[0].role",
-        "davidson-day:coaching.tenure[2].role"
+        "davidson-day:coaching.tenure[2].role",
+        "gaston-day:facilities.care[0].label"
       ]
     },
     {
@@ -3825,7 +3826,6 @@
         "charlotte-catholic:coaching.featured[0].kicker",
         "charlotte-catholic:coaching.tenure[1].role",
         "covenant-day:coaching.tenure[1].role",
-        "gaston-day:facilities.care[0].label",
         "trinity-episcopal:coaching.featured[0].kicker",
         "trinity-episcopal:coaching.tenure[0].role"
       ]
@@ -7595,38 +7595,59 @@
       ]
     },
     {
-      "t": "19 खेलों को सँभालता 60 एकड़ का कैंपस, जिसका athletics विभाग एक ही नामित निदेशक चलाता है।",
-      "of": "10c1b3fd",
+      "t": "Gastonia में एक कैंपस, जहाँ 19 खेल होते हैं, और खेल विभाग एक ही नामित निदेशक के ज़िम्मे है।",
+      "of": "676f9ebc",
       "at": [
         "gaston-day:facilities.headline"
       ]
     },
     {
-      "t": "स्थल-स्तर का विवरण स्कूल के सार्वजनिक रिकॉर्ड का सबसे कमज़ोर हिस्सा है: स्कूल सुविधाओं की कोई सूची प्रकाशित नहीं करता।",
-      "of": "643d095a",
+      "t": "स्कूल का कैंपस मैप उसके जिम और मैदानों के नाम देता है, पर स्कूल इनमें से किसी का वर्णन नहीं करता।",
+      "of": "a2cacddd",
       "at": [
         "gaston-day:facilities.subhead"
       ]
     },
     {
-      "t": "Gastonia में 60 एकड़, जो पाँच काउंटी — Gaston, Lincoln, Cleveland, Mecklenburg और York — से छात्रों को खींचता है।",
-      "of": "038a61f0",
+      "t": "Gastonia में, पाँच काउंटी से आने वाले परिवारों के लिए — Gaston, Lincoln, Cleveland, Mecklenburg और York।",
+      "of": "5a031d1e",
       "at": [
         "gaston-day:facilities.venues[0].detail"
       ]
     },
     {
-      "t": "550 सीटें, आधुनिक रोशनी और ध्वनि, और एक पेशेवर नृत्य स्टूडियो। कैंपस का यही एक स्थल है जिसका विवरण स्कूल विस्तार से देता है — यह athletics नहीं, कला के काम आता है, और इसे Arts कार्डों में शामिल किया गया है।",
-      "of": "9d4d522c",
+      "t": "स्कूल के कैंपस मैप के अनुसार, इसमें जिम और डाइनिंग हॉल हैं।",
+      "of": "4e6ae134",
       "at": [
         "gaston-day:facilities.venues[1].detail"
       ]
     },
     {
-      "t": "प्रकाशित नहीं। किसी भी सुलभ पेज पर gymnasium, मैदान, कोर्ट या pool की कोई सूची नहीं दिखती; घरेलू swim और wrestling की व्यवस्था के बारे में कुछ नहीं बताया गया।",
-      "of": "4d3ff496",
+      "t": "The Pharr Athletic Field, Quad Field, Henry Field और Francis H. Henry Baseball Field, कैंपस मैप से।",
+      "of": "b63f3a62",
       "at": [
         "gaston-day:facilities.venues[2].detail"
+      ]
+    },
+    {
+      "t": "कैंपस मैप पर इसका नाम है।",
+      "of": "2750f597",
+      "at": [
+        "gaston-day:facilities.venues[3].detail"
+      ]
+    },
+    {
+      "t": "550 सीटें, आधुनिक लाइटिंग और साउंड, और एक पेशेवर डांस स्टूडियो। यह खेलों के बजाय कला के काम आता है, और इसकी जानकारी कला कार्ड्स में है।",
+      "of": "665b634e",
+      "at": [
+        "gaston-day:facilities.venues[4].detail"
+      ]
+    },
+    {
+      "t": "प्रकाशित नहीं। तैराकी और कुश्ती के होम मुकाबलों की व्यवस्था नहीं बताई गई है।",
+      "of": "21e33df6",
+      "at": [
+        "gaston-day:facilities.venues[5].detail"
       ]
     },
     {
@@ -7679,8 +7700,8 @@
       ]
     },
     {
-      "t": "यह कार्ड छोटा है, क्योंकि Gaston Day स्थलों की कोई सूची प्रकाशित नहीं करता। जो एक दस्तावेज़ वह सूची रखता, उस Athletic Handbook का उल्लेख स्कूल की athletics साइट पर है, पर ऐसे रूप में नहीं जिसे यह पेज दिखा सके। यह स्कूल की प्रकाशित जानकारी की कमी है, सुविधाओं की कमी नहीं। 19 खेल उतारने वाले कैंपस में वे स्पष्ट रूप से हैं।",
-      "of": "8c25ff75",
+      "t": "यह कार्ड छोटा है क्योंकि Gaston Day अपनी खेल जगहों के नाम देता है, पर उनका वर्णन नहीं करता। जो एक दस्तावेज़ यह करता, Athletic Handbook, उसका उल्लेख स्कूल की athletics साइट पर है, पर ऐसे रूप में नहीं जिसे यह पेज दिखा सके।",
+      "of": "63065edb",
       "at": [
         "gaston-day:facilities.careNote"
       ]

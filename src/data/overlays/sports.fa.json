@@ -2257,7 +2257,8 @@
         "charlotte-latin:coaching.tenure[3].role",
         "charlotte-country-day:coaching.tenure[3].role",
         "cannon:coaching.tenure[0].role",
-        "davidson-day:coaching.tenure[2].role"
+        "davidson-day:coaching.tenure[2].role",
+        "gaston-day:facilities.care[0].label"
       ]
     },
     {
@@ -3825,7 +3826,6 @@
         "charlotte-catholic:coaching.featured[0].kicker",
         "charlotte-catholic:coaching.tenure[1].role",
         "covenant-day:coaching.tenure[1].role",
-        "gaston-day:facilities.care[0].label",
         "trinity-episcopal:coaching.featured[0].kicker",
         "trinity-episcopal:coaching.tenure[0].role"
       ]
@@ -7595,38 +7595,59 @@
       ]
     },
     {
-      "t": "محوطه‌ای 60 جریبی که از 19 رشتهٔ ورزشی پشتیبانی می‌کند، با بخش ورزش که یک مدیر نام‌برده آن را اداره می‌کند.",
-      "of": "10c1b3fd",
+      "t": "پردیسی در Gastonia که از 19 رشتهٔ ورزشی پشتیبانی می‌کند، با بخش ورزشی‌ای که یک مدیر نام‌برده به‌تنهایی آن را اداره می‌کند.",
+      "of": "676f9ebc",
       "at": [
         "gaston-day:facilities.headline"
       ]
     },
     {
-      "t": "جزئیات در سطح مکان‌ها ضعیف‌ترین بخش سابقهٔ عمومی مدرسه است: مدرسه هیچ سیاههٔ امکاناتی منتشر نمی‌کند.",
-      "of": "643d095a",
+      "t": "نقشهٔ پردیس مدرسه از سالن ورزشی و زمین‌هایش نام می‌برد، اما مدرسه هیچ‌یک از آن‌ها را توصیف نمی‌کند.",
+      "of": "a2cacddd",
       "at": [
         "gaston-day:facilities.subhead"
       ]
     },
     {
-      "t": "60 جریب در Gastonia، که دانش‌آموزانی از پنج شهرستان را جذب می‌کند — Gaston، Lincoln، Cleveland، Mecklenburg و York.",
-      "of": "038a61f0",
+      "t": "در Gastonia، با دانش‌آموزانی از پنج شهرستان — Gaston، Lincoln، Cleveland، Mecklenburg و York.",
+      "of": "5a031d1e",
       "at": [
         "gaston-day:facilities.venues[0].detail"
       ]
     },
     {
-      "t": "550 صندلی، نورپردازی و صدابرداری امروزی، و یک استودیوی رقص حرفه‌ای. تنها مکانی در محوطه که مدرسه آن را با جزئیات توصیف می‌کند — در خدمت هنر است و نه ورزش، و در کارت‌های هنر پوشش داده می‌شود.",
-      "of": "9d4d522c",
+      "t": "سالن ورزشی و سالن غذاخوری را در خود جای داده است، به گفتهٔ نقشهٔ پردیس مدرسه.",
+      "of": "4e6ae134",
       "at": [
         "gaston-day:facilities.venues[1].detail"
       ]
     },
     {
-      "t": "منتشر نشده. هیچ سیاهه‌ای از سالن ورزشی، زمین، زمین بازی یا استخر در هیچ صفحهٔ در دسترسی دیده نمی‌شود؛ ترتیبات میزبانی شنا و کشتی اعلام نشده است.",
-      "of": "4d3ff496",
+      "t": "The Pharr Athletic Field، Quad Field، Henry Field و Francis H. Henry Baseball Field، بر پایهٔ نقشهٔ پردیس.",
+      "of": "b63f3a62",
       "at": [
         "gaston-day:facilities.venues[2].detail"
+      ]
+    },
+    {
+      "t": "در نقشهٔ پردیس نام برده شده است.",
+      "of": "2750f597",
+      "at": [
+        "gaston-day:facilities.venues[3].detail"
+      ]
+    },
+    {
+      "t": "550 صندلی، نورپردازی و صدای مدرن، و یک استودیوی رقص حرفه‌ای. این مکان در خدمت هنرهاست و نه ورزش، و در کارت‌های هنرها به آن پرداخته شده است.",
+      "of": "665b634e",
+      "at": [
+        "gaston-day:facilities.venues[4].detail"
+      ]
+    },
+    {
+      "t": "منتشر نشده. ترتیبات محل خانگی شنا و کشتی اعلام نشده است.",
+      "of": "21e33df6",
+      "at": [
+        "gaston-day:facilities.venues[5].detail"
       ]
     },
     {
@@ -7679,8 +7700,8 @@
       ]
     },
     {
-      "t": "این کارت کوتاه است چون Gaston Day هیچ سیاههٔ مکان‌ها منتشر نمی‌کند. تنها سندی که آن سیاهه را در بر می‌داشت، یعنی Athletic Handbook، در سایت ورزشی مدرسه ذکر شده است، اما نه به شکلی که این صفحه بتواند نشان دهد. این یک کاستی در آنچه مدرسه منتشر می‌کند است و نه نبود امکانات. محوطه‌ای که 19 رشته را به میدان می‌فرستد آشکارا آن‌ها را دارد.",
-      "of": "8c25ff75",
+      "t": "این کارت کوتاه است، چون Gaston Day نام مکان‌های ورزشی‌اش را می‌آورد اما آن‌ها را توصیف نمی‌کند. تنها سندی که آن‌ها را توصیف می‌کند، Athletic Handbook، در سایت ورزشی مدرسه ذکر شده است، اما نه به شکلی که این صفحه بتواند نشان دهد.",
+      "of": "63065edb",
       "at": [
         "gaston-day:facilities.careNote"
       ]

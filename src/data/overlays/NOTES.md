@@ -4271,3 +4271,40 @@ extractor skips. Each translation joins two shipped phrases in that locale: the 
 school's federal tax filing (Form 990)" (Providence Day's cell). It does not copy Cannon's "from
 the same filing", because Country Day's Endowment cell is from the site, not the 990. `Form 990`
 stays as is; the date translates and its digits do not.
+
+### Gaston Day added (`addschoolglancegds`) — Phase 2, 2026-12-23
+
+**Splice:** School at a Glance 1033 kept, 70 added, 0 dropped per locale. The same plan rewrote
+Gaston Day's Sports *Facilities* card (the third-party 60 acres removed, the campus map's venues
+named), so `sports` was re-spliced too: 9 added, the 6 old facilities units dropped. The renamed
+care label "Director of Athletics" was already shipped (other schools' coaching roles) and needed
+no translator. Nine translators, one per locale in its own scratch folder; applied centrally by
+stamp after a figure and bidi-mark scan.
+
+**Keeps and choices:** every building and field name, Gaston Day School Fund, Together We Build
+Tomorrow, Lead the Way, Shanghai Shangde, Cognia, SACS CASI, the association acronyms, the county
+names and "North Carolina Department of Education" (as each locale keeps NCDPI) stay English. The
+cell value `10M` has one letter, so it is not a worded value and renders `10M` in every locale, as
+the school prints it. `Preschool–12` is the first preschool grade span: es Preescolar–12, fr
+Maternelle–12, it Scuola dell’infanzia–12, ht Preskolè–12, bn প্রি-স্কুল–12, te/hi ప్రీస్కూల్/प्रीस्कूल–12,
+fa پیش‌دبستانی–12, ar ما قبل المدرسة–12. bn, te, fr and it gloss "Gaston Day School Fund" as the
+annual fund (the school calls it "formerly the Annual Fund"); es, ht, fa, ar and hi keep it bare
+(`i18n:leaks` flags the split; both are correct).
+
+**Caught at review:** es, it, hi and ar first gave the three division leaders feminine titles,
+inferred from their first names. A first name does not say a person's gender, so each was recast
+as a function: es "dirige / coordina", it "(coordina la Middle School)", hi "…का नेतृत्व … के पास
+है", ar English title plus a verbal-noun gloss (رئاسة، تنسيق، عمادة). fr wrote roles as functions from
+the start. Watch for this on every school whose staff are named.
+
+**Checks:** build green (`check:live`, `check:runtime` all nine, `check:dates`, `check:moneytext`);
+`check_figures.py` (both topics) and `check:sepdrift` clean in all nine; `check:digits` 711 units, 0
+to review; `check:fr`, `check:fa`, `check:hi`, `check:bidi`, `check:spans` pass;
+`check_work_integrity.mjs` counts only the splice growth (one violation per file, as every earlier
+splice). Real Chrome (headless), every card open: es, hi, fa, fr, te, it at 1280; fa, ar, bn, ht at
+390 — five cards, tiles `510`, `8:1`, `1967`, `15`, every NOT STATED chip translated, no verify text,
+0 overflow.
+
+**Known leak, not fixed here:** Sports venue `name` is a skipped field (proper nouns), so the
+generic labels "Fields" and "Pool and other venues" on Gaston Day's Facilities card render English
+in every locale, like "Campus" there and Charlotte Latin's "Playing fields" before them.

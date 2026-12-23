@@ -2257,7 +2257,8 @@
         "charlotte-latin:coaching.tenure[3].role",
         "charlotte-country-day:coaching.tenure[3].role",
         "cannon:coaching.tenure[0].role",
-        "davidson-day:coaching.tenure[2].role"
+        "davidson-day:coaching.tenure[2].role",
+        "gaston-day:facilities.care[0].label"
       ]
     },
     {
@@ -3825,7 +3826,6 @@
         "charlotte-catholic:coaching.featured[0].kicker",
         "charlotte-catholic:coaching.tenure[1].role",
         "covenant-day:coaching.tenure[1].role",
-        "gaston-day:facilities.care[0].label",
         "trinity-episcopal:coaching.featured[0].kicker",
         "trinity-episcopal:coaching.tenure[0].role"
       ]
@@ -7595,38 +7595,59 @@
       ]
     },
     {
-      "t": "حرم مساحته 60 فدّانًا يدعم 19 رياضة، مع إدارة قسم الرياضة على يد مدير واحد مذكور بالاسم.",
-      "of": "10c1b3fd",
+      "t": "حرم في Gastonia يدعم 19 رياضة، ويدير القسم الرياضي مدير واحد معروف بالاسم.",
+      "of": "676f9ebc",
       "at": [
         "gaston-day:facilities.headline"
       ]
     },
     {
-      "t": "التفصيل على مستوى المرافق هو أضعف أجزاء السجلّ العلني للمدرسة: فالمدرسة لا تنشر أي جرد للمرافق.",
-      "of": "643d095a",
+      "t": "تسمّي خريطة الحرم المدرسي صالتها الرياضية وملاعبها، لكن المدرسة لا تصف أيًّا منها.",
+      "of": "a2cacddd",
       "at": [
         "gaston-day:facilities.subhead"
       ]
     },
     {
-      "t": "60 فدّانًا في Gastonia، تخدم نطاق استقطاب من خمس مقاطعات — Gaston وLincoln وCleveland وMecklenburg وYork.",
-      "of": "038a61f0",
+      "t": "في Gastonia، ويستقطب الطلاب من خمس مقاطعات — Gaston وLincoln وCleveland وMecklenburg وYork.",
+      "of": "5a031d1e",
       "at": [
         "gaston-day:facilities.venues[0].detail"
       ]
     },
     {
-      "t": "550 مقعدًا، وإضاءة وصوتيات حديثة، واستوديو رقص احترافي. وهو المرفق الوحيد في الحرم الذي تصفه المدرسة بالتفصيل — ويخدم الفنون لا الرياضة، وتغطّيه بطاقات الفنون.",
-      "of": "9d4d522c",
+      "t": "يضمّ الصالة الرياضية وقاعة الطعام، بحسب خريطة الحرم المدرسي.",
+      "of": "4e6ae134",
       "at": [
         "gaston-day:facilities.venues[1].detail"
       ]
     },
     {
-      "t": "غير منشور. لا يظهر في أي صفحة يمكن الوصول إليها جرد لصالة رياضية أو ملعب أو مضمار أو مسبح؛ وترتيبات السباحة والمصارعة على أرض المدرسة غير مذكورة.",
-      "of": "4d3ff496",
+      "t": "The Pharr Athletic Field وQuad Field وHenry Field وFrancis H. Henry Baseball Field، من خريطة الحرم المدرسي.",
+      "of": "b63f3a62",
       "at": [
         "gaston-day:facilities.venues[2].detail"
+      ]
+    },
+    {
+      "t": "مذكور بالاسم على خريطة الحرم المدرسي.",
+      "of": "2750f597",
+      "at": [
+        "gaston-day:facilities.venues[3].detail"
+      ]
+    },
+    {
+      "t": "550 مقعدًا، وإضاءة وصوت حديثان، واستوديو رقص احترافي. وهو يخدم الفنون لا الرياضة، وتتناوله بطاقات الفنون.",
+      "of": "665b634e",
+      "at": [
+        "gaston-day:facilities.venues[4].detail"
+      ]
+    },
+    {
+      "t": "غير منشور. ولا تُذكر ترتيبات استضافة منافسات السباحة والمصارعة.",
+      "of": "21e33df6",
+      "at": [
+        "gaston-day:facilities.venues[5].detail"
       ]
     },
     {
@@ -7679,8 +7700,8 @@
       ]
     },
     {
-      "t": "هذه البطاقة قصيرة لأن Gaston Day لا تنشر قائمة مرافق. والوثيقة الوحيدة التي كانت ستحمل تلك القائمة، أي Athletic Handbook، مذكورة على موقع المدرسة الرياضي، لكن ليس بصيغة يمكن لهذه الصفحة عرضها. وهذه فجوة في ما تنشره المدرسة لا غياب مرافق. فحرم يُنزل 19 رياضة يملكها بوضوح.",
-      "of": "8c25ff75",
+      "t": "هذه البطاقة قصيرة لأن Gaston Day تسمّي ملاعبها الرياضية لكنها لا تصفها. والوثيقة الوحيدة التي قد تصفها، Athletic Handbook (دليل الرياضة)، مذكورة في موقع المدرسة الرياضي، لكن ليس بصيغة يمكن لهذه الصفحة عرضها.",
+      "of": "63065edb",
       "at": [
         "gaston-day:facilities.careNote"
       ]

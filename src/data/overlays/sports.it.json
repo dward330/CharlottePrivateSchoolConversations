@@ -2257,7 +2257,8 @@
         "charlotte-latin:coaching.tenure[3].role",
         "charlotte-country-day:coaching.tenure[3].role",
         "cannon:coaching.tenure[0].role",
-        "davidson-day:coaching.tenure[2].role"
+        "davidson-day:coaching.tenure[2].role",
+        "gaston-day:facilities.care[0].label"
       ]
     },
     {
@@ -3825,7 +3826,6 @@
         "charlotte-catholic:coaching.featured[0].kicker",
         "charlotte-catholic:coaching.tenure[1].role",
         "covenant-day:coaching.tenure[1].role",
-        "gaston-day:facilities.care[0].label",
         "trinity-episcopal:coaching.featured[0].kicker",
         "trinity-episcopal:coaching.tenure[0].role"
       ]
@@ -7595,38 +7595,59 @@
       ]
     },
     {
-      "t": "Un campus di 60 acri a sostegno di 19 sport, con il dipartimento di atletica guidato da un unico direttore nominato.",
-      "of": "10c1b3fd",
+      "t": "Un campus a Gastonia che sostiene 19 sport, con il dipartimento di atletica guidato da un solo direttore indicato per nome.",
+      "of": "676f9ebc",
       "at": [
         "gaston-day:facilities.headline"
       ]
     },
     {
-      "t": "Il dettaglio a livello di strutture è la parte più debole del record pubblico della scuola: la scuola non pubblica alcun inventario degli impianti.",
-      "of": "643d095a",
+      "t": "La mappa del campus della scuola indica la palestra e i campi, ma la scuola non ne descrive nessuno.",
+      "of": "a2cacddd",
       "at": [
         "gaston-day:facilities.subhead"
       ]
     },
     {
-      "t": "60 acri a Gastonia, con un bacino d'utenza di cinque contee — Gaston, Lincoln, Cleveland, Mecklenburg e York.",
-      "of": "038a61f0",
+      "t": "A Gastonia, con studenti da cinque contee — Gaston, Lincoln, Cleveland, Mecklenburg e York.",
+      "of": "5a031d1e",
       "at": [
         "gaston-day:facilities.venues[0].detail"
       ]
     },
     {
-      "t": "550 posti, illuminazione e impianto audio moderni e uno studio di danza professionale. L'unica sede del campus che la scuola descrive nel dettaglio — serve le arti anziché l'atletica, ed è trattata nelle schede sulle Arti.",
-      "of": "9d4d522c",
+      "t": "Ospita la palestra e la mensa, secondo la mappa del campus della scuola.",
+      "of": "4e6ae134",
       "at": [
         "gaston-day:facilities.venues[1].detail"
       ]
     },
     {
-      "t": "Non pubblicato. Nessun inventario di palestre, campi, campi da gioco o piscine compare su alcuna pagina accessibile; le soluzioni casalinghe per nuoto e wrestling non sono dichiarate.",
-      "of": "4d3ff496",
+      "t": "The Pharr Athletic Field, Quad Field, Henry Field e il Francis H. Henry Baseball Field, dalla mappa del campus.",
+      "of": "b63f3a62",
       "at": [
         "gaston-day:facilities.venues[2].detail"
+      ]
+    },
+    {
+      "t": "Indicato sulla mappa del campus.",
+      "of": "2750f597",
+      "at": [
+        "gaston-day:facilities.venues[3].detail"
+      ]
+    },
+    {
+      "t": "550 posti, luci e impianto audio moderni e uno studio di danza professionale. È al servizio delle arti e non dell'atletica, e viene trattato nelle schede della sezione Le arti.",
+      "of": "665b634e",
+      "at": [
+        "gaston-day:facilities.venues[4].detail"
+      ]
+    },
+    {
+      "t": "Non pubblicato. Le soluzioni per le gare casalinghe di nuoto e wrestling non sono indicate.",
+      "of": "21e33df6",
+      "at": [
+        "gaston-day:facilities.venues[5].detail"
       ]
     },
     {
@@ -7679,8 +7700,8 @@
       ]
     },
     {
-      "t": "Questa scheda è breve perché Gaston Day non pubblica alcuna lista degli impianti. L'unico documento che conterrebbe quella lista, l'Athletic Handbook, è citato sul sito dell'atletica della scuola, ma non in una forma che questa pagina possa mostrare. Si tratta di una lacuna in ciò che la scuola pubblica, non di una mancanza di strutture. Un campus che schiera 19 sport evidentemente le possiede.",
-      "of": "8c25ff75",
+      "t": "Questa scheda è breve perché Gaston Day indica per nome le sue strutture sportive ma non le descrive. L'unico documento che lo farebbe, l'Athletic Handbook, è citato sul sito dell'atletica della scuola, ma non in una forma che questa pagina possa mostrare.",
+      "of": "63065edb",
       "at": [
         "gaston-day:facilities.careNote"
       ]
