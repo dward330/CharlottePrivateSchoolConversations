@@ -528,7 +528,9 @@ there). Differences from the plan:
 - **Sports' "Athletic Director" became "Director of Athletics"** (finding #5, outside the plan's
   original scope, user-approved 2026-12-23): the care row label, the two Academic Profile source
   labels and the header comment, matching the profile, the directory and the Glance card.
-  Phase 2 re-splices that label with the facilities units.
+  Phase 2 re-splices that label with the facilities units. `check:live` does not flag it: the old
+  label's stamp (`e3e4c54b`) is shared with other schools' "Athletic Director" roles, so it still
+  resolves, while the new label has no entry yet and renders English until Phase 2 adds one.
 - **The research record gained two things** (findings #1 and #2): the Head of School letter's
   sentence behind the History line "surveys and focus groups" (G17, page 3), and a second
   re-verification that re-opened the annual report's pages 3, 5 and 6–7, which Step 2's first
