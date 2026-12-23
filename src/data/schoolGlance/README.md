@@ -10,8 +10,9 @@ Christian School the same day (plan `addschoolglancecc`), likewise, Cannon Schoo
 same day (plan `addschoolglancecannon`), likewise, Davidson Day School the same day
 (plan `addschoolglancedd`), likewise, Charlotte Catholic High School on 2026-12-17 (plan
 `addschoolglancecchs`), likewise, Carmel Christian School on 2026-12-22 (plan
-`addschoolglancecm`), likewise, and Covenant Day School the same day (plan
-`addschoolglancecovenant`), likewise.
+`addschoolglancecm`), likewise, Covenant Day School the same day (plan
+`addschoolglancecovenant`), likewise, and Hickory Grove Christian School on 2026-12-23 (plan
+`addschoolglancehg`), with four cards: it publishes no finances.
 
 The area answers a parent's first questions about a school: how big it is, how big a
 class is, who teaches, how many families come back, who accredits and runs it, how it is
@@ -215,7 +216,20 @@ on the first card; that changed at the English review.)
   organization), so its finances come from its own 2025–2026 Annual Report. The Finances card
   prints the operating budget without its "Financial Aid & Base Discounts" line, which
   Financial Aid & Tuition prints in *Aid in Numbers* instead, labeled as aid plus discounts
-  (user, 2026-12-22); that card's "Not published" tile stays limited to aid.
+  (user, 2026-12-22); that card's "Not published" tile stays limited to aid. For Hickory Grove
+  Christian there are five groups. College Support prints the 287 high school students. Faith &
+  Spiritual Life prints that the school is a ministry of Hickory Grove Baptist Church, which
+  started it in 1995, its Cognia and ACSI dual accreditation, the vision and mission quotes, and
+  Clint Pressley as the church's Senior Pastor and an Advisory Board member. Sports prints the
+  NCISAA and the Metrolina Athletic Conference. Learning Support names Dr. Mildred Similton,
+  Administrator for Student Services. Admissions dates the International Student Program to 2013
+  in a source label. Hickory Grove is the **first school with no Finances card** (user,
+  2026-12-23, "Omit the card"): a ministry of the church, it files no Form 990, and its site
+  publishes no budget, endowment, annual fund or giving total. Its one finance figure, the
+  $10,000 Legacy Sponsorship, is a sponsorship price, so it is not carried. Its enrollment and
+  MAP tiles read `~850` and `68`, never "About 850" or "68th": a tile value is translated only
+  when it is one whole word (`WORDED_VALUES` in `scripts/i18n_fields.mjs`), so a word in it
+  would stay English in every locale.
 - **Check the school's other cards first.** A fact another area also states (an opening
   year, a campus figure) must agree with it or stay out of this area; the conflict goes
   under *Stated two ways* in the research record.

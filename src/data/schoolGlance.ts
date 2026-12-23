@@ -246,8 +246,9 @@ export function glanceCardIsWide(index: number, cardCount: number): boolean {
  * Providence Day (plan addschoolglancepd), Charlotte Christian (plan
  * addschoolglancecc), Cannon (plan addschoolglancecannon), Davidson Day
  * (plan addschoolglancedd), Charlotte Catholic (plan addschoolglancecchs),
- * Carmel Christian (plan addschoolglancecm) and Covenant Day (plan
- * addschoolglancecovenant) are researched;
+ * Carmel Christian (plan addschoolglancecm), Covenant Day (plan
+ * addschoolglancecovenant) and Hickory Grove Christian (plan
+ * addschoolglancehg, four cards: it publishes no finances) are researched;
  * every other school is ABSENT rather than present-and-empty, and with no
  * source-material folder the section never renders on its page.
  */
@@ -267,6 +268,7 @@ import { charlotteCountryDay } from './schoolGlance/charlotte-country-day.ts'
 import { charlotteLatin } from './schoolGlance/charlotte-latin.ts'
 import { covenantDay } from './schoolGlance/covenant-day.ts'
 import { davidsonDay } from './schoolGlance/davidson-day.ts'
+import { hickoryGroveChristian } from './schoolGlance/hickory-grove-christian.ts'
 import { providenceDay } from './schoolGlance/providence-day.ts'
 
 const PROGRAMS: Record<string, SchoolGlanceProgram> = {
@@ -278,6 +280,7 @@ const PROGRAMS: Record<string, SchoolGlanceProgram> = {
   'charlotte-latin': charlotteLatin,
   'covenant-day': covenantDay,
   'davidson-day': davidsonDay,
+  'hickory-grove-christian': hickoryGroveChristian,
   'providence-day': providenceDay,
 }
 
