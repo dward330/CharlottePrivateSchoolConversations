@@ -1,7 +1,7 @@
 ---
 name: addschoolglancecovenant
 title: Add Covenant Day School to School at a Glance (four tiles, five cards), and fix the two cards it contradicts, English first
-status: in-progress
+status: english-done
 phases: 2
 created: 2026-12-22
 branch: feat/addschoolglancecovenant
@@ -526,3 +526,29 @@ the new `22 Dec 2026` the way that locale already renders the line's other two d
 - **Mobile audit** ran as a full sweep by itself, because `newContent.ts` has no scope rule. Passed:
   no broken card and no page overflow at any width.
 - **Browser check** (installed Chrome, headless, 1280 light and dark, 390): every Step 9 item held.
+
+### Adversarial review 2026-12-23
+
+**Pass 1:** 7 found, 5 confirmed, 2 rejected, 5 fixed, 0 declined.
+
+1. (R1) History called the 1989 Society "a new giving circle"; the Annual Report says it is the renamed Leadership Circle: fixed.
+2. (R2) The July 2026 profile edition's "37 Teaching Faculty" was unaccounted for: fixed (Teachers stays NOT STATED; a verify note and a LEADs line record the superseded edition).
+3. (R3) The 2024 field entry went past the record's quote and said "at the middle school": fixed (full About-page sentence in the record; entry reworded).
+4. (R4) The debt implementation note overcounted other schools: fixed.
+5. (R5) Financial Aid's report date line did not date the new budget figure: fixed (the developer ticked both "#5" and "Don't fix"; applied as picked).
+- (R6) 2 Corinthians 10:5 vs 10:5b: rejected, the plan's decision, recorded in a verify note.
+- (R7) Acronyms in the Associations entry: rejected, a recorded deviation matching Cannon and Davidson Day.
+
+**Pass 2 (on the pass-1 fixes):** 2 found, 2 confirmed, 0 rejected, 2 fixed, 0 declined.
+
+1. Fix #5 made a third translated string stale and the notes still said two: fixed (notes; Phase 2 now re-translates `covenant-day:meta`).
+2. The debt note left out Cannon's liabilities figure: fixed.
+
+**Pass 3 (on the pass-2 fixes):** 2 found, 2 confirmed, 0 rejected, 2 fixed, 0 declined.
+
+1. The College Support tile's value (`74%`) is a fourth stale translation: fixed (the note explains why the full build reports 3).
+2. The Phase 2 date wording could read as "keep the English date": fixed.
+
+**Pass 4 (on the pass-3 fixes):** 0 found. Nothing is open, and nothing was fixed without a re-review.
+
+**DATA-SCHEMA.md:** no review finding needed a new rule; the fixes were wording, research-record and plan-note changes.
