@@ -1,7 +1,7 @@
 ---
 name: addschoolglancegds
 title: Add Gaston Day School to School at a Glance (four tiles, five cards) and fix Sports' facilities card, English first
-status: in-progress
+status: english-done
 phases: 2
 created: 2026-12-23
 branch: feat/addschoolglancegds
@@ -561,3 +561,26 @@ there). Differences from the plan:
   broken card and no page overflow at any width.
 - **Before merging:** set the `newContent.ts` entry's `addedOn` to the real UTC merge date (it
   reads 2026-12-23 now).
+
+### Adversarial review 2026-12-23
+
+Commit reviewed: `89cc1dfa`. Page dumps were made for passes 1 and 2 (the change touches `src/`);
+pass 3's fixes changed no rendered text, so it had none.
+
+| Pass | Found | Confirmed | Rejected | Fixed | Declined |
+|---|---|---|---|---|---|
+| 1 (full) | 5 | 5 | 0 | 5 | 0 |
+| 2 (pass-1 fixes, `89cc1dfa..3882fb1d`) | 2 | 2 | 0 | 2 | 0 |
+| 3 (pass-2 fixes, `3882fb1d..826c280b`) | 0 | 0 | 0 | 0 | 0 |
+| 4 | skipped: nothing was fixed or changed after pass 3 | | | | |
+
+- Pass 1 #1 (R1, reported must-fix, set to should-fix): History's "surveys and focus groups" had no quote in the research record — **fixed** (the annual report's page-3 sentence is quoted; the printed line was right).
+- Pass 1 #2 (R2, should-fix): Step 2 skipped the annual report — **fixed** (pages 3, 5 and 6–7 re-read and recorded; nothing changed).
+- Pass 1 #3 (R3, minor): the campus note's three-sentence split had no Implementation note — **fixed**.
+- Pass 1 #4 (R4, minor): Sports' careNote said the school "does not describe" its venues, beside the described arts center — **fixed** ("athletic venues").
+- Pass 1 #5 (R5, minor, outside the original scope): "Athletic Director" on Sports against "Director of Athletics" on the Glance card — **fixed** (user-approved).
+- Pass 2 #1 (R1, minor): the History verify note did not quote the page-3 sentence — **fixed**.
+- Pass 2 #2 (R2, minor): the Sports research record still said "Athletic Director" — **fixed** (re-ingested).
+- Pass 3: no findings.
+
+Fixed, not re-reviewed: none. Open: none.
