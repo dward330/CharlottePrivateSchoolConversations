@@ -44,6 +44,7 @@ const TENNIS_24 =
 const PROFILE =
   'https://www.gastonday.org/wp-content/uploads/2025/09/New-GDS-Profile-25-26.pdf'
 const ATHLETICS = 'https://gastondayathletics.com/'
+const MAP = 'https://www.gastonday.org/wp-content/uploads/2025/09/MAP-Flyers.pdf'
 const CUP_BASE = 'https://www.ncisaa.org/recognition/wells-fargo-cup/'
 const ARCHIVE = 'https://archives.ncisaa.org/index.php?sport='
 const SWIM = 'https://admin.ncisaa.org/uploads/SWIMMING/'
@@ -349,24 +350,36 @@ export const gastonDay: SportsProgram = {
   /* ------------------------------------------------------ 1g facilities --- */
   facilities: {
     headline:
-      'A 60-acre campus supporting 19 sports, with the athletics department run by a single named director.',
+      'A campus in Gastonia supporting 19 sports, with the athletics department run by a single named director.',
     subhead:
-      'Venue-level detail is the weakest part of the school’s public record: the school publishes no facility inventory.',
+      'The school’s campus map names its gym and fields, but the school describes none of them.',
     venues: [
       {
         name: 'Campus',
         detail:
-          '60 acres in Gastonia, serving a five-county draw — Gaston, Lincoln, Cleveland, Mecklenburg and York.',
+          'In Gastonia, serving a five-county draw — Gaston, Lincoln, Cleveland, Mecklenburg and York.',
+      },
+      {
+        name: 'James Heyward Henry Student Activity Center',
+        detail: 'Holds the gym and the dining hall, according to the school’s campus map.',
+      },
+      {
+        name: 'Fields',
+        detail:
+          'The Pharr Athletic Field, Quad Field, Henry Field and the Francis H. Henry Baseball Field, from the campus map.',
+      },
+      {
+        name: 'Spartan Field House',
+        detail: 'Named on the campus map.',
       },
       {
         name: 'Pamela Kimbrell Warlick Visual & Performing Arts Center',
         detail:
-          '550 seats, modern lighting and sound, and a professional dance studio. The one campus venue the school describes in detail — it serves the arts rather than athletics, and is covered on the Arts cards.',
+          '550 seats, modern lighting and sound, and a professional dance studio. It serves the arts rather than athletics, and is covered on the Arts cards.',
       },
       {
-        name: 'Athletics venues',
-        detail:
-          'Not published. No gymnasium, field, court or pool inventory appears on any accessible page; home swim and wrestling arrangements are unstated.',
+        name: 'Pool and other venues',
+        detail: 'Not published. Home swim and wrestling arrangements are unstated.',
       },
     ],
     care: [
@@ -388,10 +401,10 @@ export const gastonDay: SportsProgram = {
       },
     ],
     careNote:
-      'This card is short because Gaston Day publishes no venue list. The one document that would carry that list, the Athletic Handbook, is mentioned on the school’s athletics site, but not in a form this page can show. That is a gap in what the school publishes, not a lack of facilities. A campus that fields 19 sports clearly has them.',
+      'This card is short because Gaston Day names its venues but does not describe them. The one document that would, the Athletic Handbook, is mentioned on the school’s athletics site, but not in a form this page can show.',
     sources: [
       { label: 'gastonday.org — Academic Profile 2025-2026 (Athletic Director, five-county draw)', url: PROFILE },
-      { label: 'Private School Review — Gaston Day School profile (60-acre campus)', url: 'https://www.privateschoolreview.com/gaston-day-school-profile' },
+      { label: 'gastonday.org — Campus Map, September 2025 (PDF: venue names)', url: MAP },
       { label: 'gastondayathletics.com — Spartan Athletics (handbook referenced)', url: ATHLETICS },
       { label: 'gastonday.org — Middle School (grades 6-8 athletics and eligibility)', url: 'https://www.gastonday.org/middle-school/' },
     ],

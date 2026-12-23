@@ -74,6 +74,7 @@ export const NEW_CONTENT: readonly NewContentEntry[] = [
   { kind: 'area', school: 'carmel-christian', area: 'school-at-a-glance', addedOn: '2026-12-22' }, // plan addschoolglancecm
   { kind: 'area', school: 'covenant-day', area: 'school-at-a-glance', addedOn: '2026-12-23' }, // plan addschoolglancecovenant
   { kind: 'area', school: 'hickory-grove-christian', area: 'school-at-a-glance', addedOn: '2026-12-23' }, // plan addschoolglancehg
+  { kind: 'area', school: 'gaston-day', area: 'school-at-a-glance', addedOn: '2026-12-23' }, // plan addschoolglancegds
 
   // Admissions
   { kind: 'area', school: 'carmel-christian', area: 'admissions', addedOn: '2026-12-19' }, // a5d43e75 #597

@@ -11,8 +11,9 @@ same day (plan `addschoolglancecannon`), likewise, Davidson Day School the same 
 (plan `addschoolglancedd`), likewise, Charlotte Catholic High School on 2026-12-17 (plan
 `addschoolglancecchs`), likewise, Carmel Christian School on 2026-12-22 (plan
 `addschoolglancecm`), likewise, Covenant Day School the same day (plan
-`addschoolglancecovenant`), likewise, and Hickory Grove Christian School on 2026-12-23 (plan
-`addschoolglancehg`), with four cards: it publishes no finances.
+`addschoolglancecovenant`), likewise, Hickory Grove Christian School on 2026-12-23 (plan
+`addschoolglancehg`), with four cards: it publishes no finances, and Gaston Day School the same
+day (plan `addschoolglancegds`), with no new shape.
 
 The area answers a parent's first questions about a school: how big it is, how big a
 class is, who teaches, how many families come back, who accredits and runs it, how it is
@@ -229,7 +230,16 @@ on the first card; that changed at the English review.)
   $10,000 Legacy Sponsorship, is a sponsorship price, so it is not carried. Its enrollment and
   MAP tiles read `~850` and `68`, never "About 850" or "68th": a tile value is translated only
   when it is one whole word (`WORDED_VALUES` in `scripts/i18n_fields.mjs`), so a word in it
-  would stay English in every locale.
+  would stay English in every locale. For Gaston Day there are three groups. College Support prints
+  the 510 enrollment, the Class of 2026's 35 seniors, the Cognia (SACS CASI) accreditation with its
+  NAIS, SAIS, NCAIS, NACAC and ACCIS memberships, and Peter Gangemi as Director of College
+  Counseling. The Arts says the 550-seat arts center is larger than the school's entire enrollment.
+  Sports' Facilities card names the venues on the school's own campus map and prints no acreage: the
+  same plan removed Private School Review's 60 acres from it (user, 2026-12-23), so the Campus cell
+  here is NOT STATED for size. Gaston Day's enrollment, ratio and faculty count are its 2025–26
+  profile's 510, 8:1 and 68 full-time faculty, printed with the year, over the older "500
+  approximate", 10:1 and "65 full and part-time faculty and staff" on its live Fast Facts and
+  Welcome pages (user, 2026-12-23, "Profile, dated"); the ratio cell names the 10:1.
 - **Check the school's other cards first.** A fact another area also states (an opening
   year, a campus figure) must agree with it or stay out of this area; the conflict goes
   under *Stated two ways* in the research record.
