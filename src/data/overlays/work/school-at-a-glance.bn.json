@@ -837,7 +837,7 @@
       "at": [
         "providence-day:finances.cells[4].title",
         "charlotte-latin:finances.cells[8].title",
-        "charlotte-country-day:finances.cells[3].title"
+        "charlotte-country-day:finances.cells[4].title"
       ],
       "t": "টিউশন কতটা মেটায়"
     },
@@ -2426,6 +2426,7 @@
       "of": "1c1e4da1",
       "at": [
         "charlotte-christian:finances.cells[1].title",
+        "charlotte-country-day:finances.cells[1].title",
         "cannon:finances.cells[1].title",
         "davidson-day:finances.cells[1].title"
       ],
@@ -4209,10 +4210,18 @@
       "t": "এনডাওমেন্ট হলো এমন টাকা, যা স্কুল বিনিয়োগ করে এবং প্রতি বছর সেখান থেকে খরচ করে। সংখ্যাটি “6/30/26 অনুযায়ী।”"
     },
     {
+      "text": "What the school owns minus what it owes, on June 30, 2026, from the school’s federal tax filing (Form 990).",
+      "of": "ff103111",
+      "at": [
+        "charlotte-country-day:finances.cells[1].text"
+      ],
+      "t": "স্কুলের যা আছে, তা থেকে তার দায় বাদ দিলে যা থাকে, 30 জুন 2026-এ, স্কুলের ফেডারেল কর-বিবরণী (Form 990) থেকে।"
+    },
+    {
       "text": "Annual fund, 2025–26",
       "of": "e419fbdf",
       "at": [
-        "charlotte-country-day:finances.cells[1].title"
+        "charlotte-country-day:finances.cells[2].title"
       ],
       "t": "বার্ষিক তহবিল, 2025–26"
     },
@@ -4220,7 +4229,7 @@
       "text": "$3.1 million",
       "of": "d0b76489",
       "at": [
-        "charlotte-country-day:finances.cells[1].value"
+        "charlotte-country-day:finances.cells[2].value"
       ],
       "t": "$3.1 মিলিয়ন"
     },
@@ -4228,7 +4237,7 @@
       "text": "Raised “for the Country Day Fund in 2025-26, our top fundraising priority.” An annual fund collects gifts each year toward the school’s day-to-day costs.",
       "of": "195ef20f",
       "at": [
-        "charlotte-country-day:finances.cells[1].text"
+        "charlotte-country-day:finances.cells[2].text"
       ],
       "t": "সংগৃহীত হয়েছে “2025-26-এ Country Day Fund-এর জন্য, যা আমাদের তহবিল সংগ্রহের প্রধান অগ্রাধিকার।” বার্ষিক তহবিলে প্রতি বছর অনুদান তোলা হয় স্কুলের দৈনন্দিন খরচ মেটাতে।"
     },
@@ -4236,7 +4245,7 @@
       "text": "Annual fund’s share of the budget",
       "of": "a3aa5981",
       "at": [
-        "charlotte-country-day:finances.cells[2].title"
+        "charlotte-country-day:finances.cells[3].title"
       ],
       "t": "বাজেটে বার্ষিক তহবিলের অংশ"
     },
@@ -4244,7 +4253,7 @@
       "text": "The share of the operating budget that comes from the Country Day Fund.",
       "of": "9a12b0c1",
       "at": [
-        "charlotte-country-day:finances.cells[2].text"
+        "charlotte-country-day:finances.cells[3].text"
       ],
       "t": "পরিচালন বাজেটের যত শতাংশ আসে Country Day Fund থেকে।"
     },
@@ -4252,7 +4261,7 @@
       "text": "The school says “tuition covers only 80–85% of the cost per student each year.”",
       "of": "0a57bff7",
       "at": [
-        "charlotte-country-day:finances.cells[3].text"
+        "charlotte-country-day:finances.cells[4].text"
       ],
       "t": "স্কুল বলে, “টিউশন প্রতি বছর প্রতি শিক্ষার্থীর খরচের মাত্র 80–85% মেটায়।”"
     },
@@ -4260,7 +4269,7 @@
       "text": "Average gift",
       "of": "0ea6307e",
       "at": [
-        "charlotte-country-day:finances.cells[4].title"
+        "charlotte-country-day:finances.cells[5].title"
       ],
       "t": "গড় অনুদান"
     },
@@ -4268,7 +4277,7 @@
       "text": "The average gift to the Country Day Fund.",
       "of": "8190f7ec",
       "at": [
-        "charlotte-country-day:finances.cells[4].text"
+        "charlotte-country-day:finances.cells[5].text"
       ],
       "t": "Country Day Fund-এ গড় অনুদানের পরিমাণ।"
     },
@@ -4276,7 +4285,7 @@
       "text": "Endowment and scholarship funds",
       "of": "a3486871",
       "at": [
-        "charlotte-country-day:finances.cells[5].title"
+        "charlotte-country-day:finances.cells[6].title"
       ],
       "t": "এনডাওমেন্ট ও বৃত্তি তহবিল"
     },
@@ -4284,7 +4293,7 @@
       "text": "The school has 78 “restricted and unrestricted endowment and scholarship funds.” A restricted fund can be spent only on the purpose its donor chose.",
       "of": "32000944",
       "at": [
-        "charlotte-country-day:finances.cells[5].text"
+        "charlotte-country-day:finances.cells[6].text"
       ],
       "t": "স্কুলের 78টি “শর্তযুক্ত ও শর্তহীন এনডাওমেন্ট ও বৃত্তি তহবিল” আছে। শর্তযুক্ত তহবিলের টাকা শুধু দাতার বেছে নেওয়া কাজেই খরচ করা যায়।"
     },

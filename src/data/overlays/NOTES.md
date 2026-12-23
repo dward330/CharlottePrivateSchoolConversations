@@ -4227,3 +4227,15 @@ spans drawn out of order in fa and ar.
 - **hi "Head of School":** *विद्यालय प्रमुख* here (the Faith file's word) beside Carmel's Glance
   *स्कूल प्रमुख*; ar *مدير/ة المدرسة* (Faith) beside Carmel's *رئيس المدرسة*.
 - **"capital campaign":** bn *ভবন ও স্থাপনা নির্মাণের তহবিল সংগ্রহ অভিযান* is long.
+
+## Country Day net assets added (`ccdnetassets`) — Phase 2, 2026-12-23
+
+One new unit per locale: the text of Charlotte Country Day's new *Net assets* cell
+(stamp `ff103111`), from its Form 990 for the year ending June 30, 2026. The splice kept all
+974 shipped units, added this one and dropped none. The title `Net assets` was already shipped
+(Cannon, Davidson Day, Charlotte Christian), and the figure `$238,926,943` is a value field the
+extractor skips. Each translation joins two shipped phrases in that locale: the Net assets opening
+("what the school owns minus what it owes", Cannon's cell) and the Endowment ending "from the
+school's federal tax filing (Form 990)" (Providence Day's cell). It does not copy Cannon's "from
+the same filing", because Country Day's Endowment cell is from the site, not the 990. `Form 990`
+stays as is; the date translates and its digits do not.
