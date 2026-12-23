@@ -2257,7 +2257,8 @@
         "charlotte-latin:coaching.tenure[3].role",
         "charlotte-country-day:coaching.tenure[3].role",
         "cannon:coaching.tenure[0].role",
-        "davidson-day:coaching.tenure[2].role"
+        "davidson-day:coaching.tenure[2].role",
+        "gaston-day:facilities.care[0].label"
       ]
     },
     {
@@ -3825,7 +3826,6 @@
         "charlotte-catholic:coaching.featured[0].kicker",
         "charlotte-catholic:coaching.tenure[1].role",
         "covenant-day:coaching.tenure[1].role",
-        "gaston-day:facilities.care[0].label",
         "trinity-episcopal:coaching.featured[0].kicker",
         "trinity-episcopal:coaching.tenure[0].role"
       ]
@@ -7595,38 +7595,59 @@
       ]
     },
     {
-      "t": "19 క్రీడలకు ఆధారంగా నిలుస్తున్న 60-acre ప్రాంగణం, athletics విభాగాన్ని పేరు పేర్కొన్న ఒకే డైరెక్టర్ నడుపుతున్నారు.",
-      "of": "10c1b3fd",
+      "t": "Gastoniaలో 19 క్రీడలకు తోడ్పడే క్యాంపస్. క్రీడా విభాగాన్ని పేరున్న ఒకే డైరెక్టర్ నడిపిస్తారు.",
+      "of": "676f9ebc",
       "at": [
         "gaston-day:facilities.headline"
       ]
     },
     {
-      "t": "వేదికల వివరాలే పాఠశాల బహిరంగ రికార్డులో అత్యంత బలహీన భాగం: పాఠశాల ఏ సదుపాయాల జాబితానూ ప్రచురించదు.",
-      "of": "643d095a",
+      "t": "పాఠశాల క్యాంపస్ మ్యాప్ దాని వ్యాయామశాల (gym), మైదానాల పేర్లను చూపుతుంది, కానీ పాఠశాల వాటిలో దేనినీ వివరించదు.",
+      "of": "a2cacddd",
       "at": [
         "gaston-day:facilities.subhead"
       ]
     },
     {
-      "t": "Gastoniaలో 60 acres, ఐదు కౌంటీల నుంచి విద్యార్థులను ఆకర్షిస్తుంది — Gaston, Lincoln, Cleveland, Mecklenburg మరియు York.",
-      "of": "038a61f0",
+      "t": "Gastoniaలో ఉంది. ఐదు కౌంటీల నుంచి విద్యార్థులు వస్తారు — Gaston, Lincoln, Cleveland, Mecklenburg, York.",
+      "of": "5a031d1e",
       "at": [
         "gaston-day:facilities.venues[0].detail"
       ]
     },
     {
-      "t": "550 సీట్లు, ఆధునిక లైటింగ్ మరియు సౌండ్, మరియు ఒక వృత్తిపరమైన నృత్య స్టూడియో. పాఠశాల వివరంగా వర్ణించిన ఏకైక ప్రాంగణ వేదిక ఇదే — ఇది athletics కాక కళలకు ఉపయోగపడుతుంది, మరియు దీని గురించి కళల కార్డుల్లో ఉంది.",
-      "of": "9d4d522c",
+      "t": "పాఠశాల క్యాంపస్ మ్యాప్ ప్రకారం, ఇందులో వ్యాయామశాల (gym), భోజనశాల ఉన్నాయి.",
+      "of": "4e6ae134",
       "at": [
         "gaston-day:facilities.venues[1].detail"
       ]
     },
     {
-      "t": "ప్రచురించలేదు. అందుబాటులో ఉన్న ఏ పేజీలోనూ gymnasium, మైదానం, court లేదా pool జాబితా కనిపించదు; స్వస్థల swim మరియు wrestling ఏర్పాట్లు పేర్కొనబడలేదు.",
-      "of": "4d3ff496",
+      "t": "The Pharr Athletic Field, Quad Field, Henry Field, Francis H. Henry Baseball Field, క్యాంపస్ మ్యాప్ నుంచి.",
+      "of": "b63f3a62",
       "at": [
         "gaston-day:facilities.venues[2].detail"
+      ]
+    },
+    {
+      "t": "క్యాంపస్ మ్యాప్‌లో పేరు ఉంది.",
+      "of": "2750f597",
+      "at": [
+        "gaston-day:facilities.venues[3].detail"
+      ]
+    },
+    {
+      "t": "550 సీట్లు, ఆధునిక లైటింగ్, సౌండ్, ఒక ప్రొఫెషనల్ డ్యాన్స్ స్టూడియో. ఇది క్రీడలకు కాకుండా కళలకు ఉపయోగపడుతుంది. దీని వివరాలు కళలు కార్డుల్లో ఉన్నాయి.",
+      "of": "665b634e",
+      "at": [
+        "gaston-day:facilities.venues[4].detail"
+      ]
+    },
+    {
+      "t": "ప్రచురించలేదు. ఈత, కుస్తీ (wrestling) హోమ్ ఏర్పాట్లు ఏమిటో పేర్కొనలేదు.",
+      "of": "21e33df6",
+      "at": [
+        "gaston-day:facilities.venues[5].detail"
       ]
     },
     {
@@ -7679,8 +7700,8 @@
       ]
     },
     {
-      "t": "Gaston Day వేదికల జాబితాను ప్రచురించదు కాబట్టి ఈ కార్డు చిన్నది. ఆ జాబితాను కలిగి ఉండాల్సిన ఏకైక పత్రం Athletic Handbook పాఠశాల athletics సైట్‌లో ప్రస్తావించబడింది, కానీ ఈ పేజీ చూపగలిగే రూపంలో కాదు. ఇది పాఠశాల ప్రచురించే సమాచారంలోని లోటు, సదుపాయాల కొరత కాదు. 19 క్రీడలను నడిపే ప్రాంగణానికి అవి స్పష్టంగా ఉంటాయి.",
-      "of": "8c25ff75",
+      "t": "Gaston Day తన క్రీడా వేదికల పేర్లు చెబుతుంది కానీ వాటిని వివరించదు, అందుకే ఈ కార్డు చిన్నదిగా ఉంది. వాటిని వివరించే ఒకే పత్రం Athletic Handbook. పాఠశాల అథ్లెటిక్స్ సైట్‌లో దాని ప్రస్తావన ఉంది, కానీ ఈ పేజీ చూపగలిగే రూపంలో లేదు.",
+      "of": "63065edb",
       "at": [
         "gaston-day:facilities.careNote"
       ]

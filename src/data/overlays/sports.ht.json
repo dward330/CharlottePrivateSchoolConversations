@@ -2257,7 +2257,8 @@
         "charlotte-latin:coaching.tenure[3].role",
         "charlotte-country-day:coaching.tenure[3].role",
         "cannon:coaching.tenure[0].role",
-        "davidson-day:coaching.tenure[2].role"
+        "davidson-day:coaching.tenure[2].role",
+        "gaston-day:facilities.care[0].label"
       ]
     },
     {
@@ -3825,7 +3826,6 @@
         "charlotte-catholic:coaching.featured[0].kicker",
         "charlotte-catholic:coaching.tenure[1].role",
         "covenant-day:coaching.tenure[1].role",
-        "gaston-day:facilities.care[0].label",
         "trinity-episcopal:coaching.featured[0].kicker",
         "trinity-episcopal:coaching.tenure[0].role"
       ]
@@ -7595,38 +7595,59 @@
       ]
     },
     {
-      "t": "Yon kanpis 60 kawo tè k ap sipòte 19 espò, ak depatman atletik la ki dirije pa yon sèl direktè yo nonmen.",
-      "of": "10c1b3fd",
+      "t": "Yon kanpis nan Gastonia ki sipòte 19 espò, ak yon depatman atletism yon sèl direktè ki nonmen dirije.",
+      "of": "676f9ebc",
       "at": [
         "gaston-day:facilities.headline"
       ]
     },
     {
-      "t": "Detay nan nivo enstalasyon se pati ki pi fèb nan dosye piblik lekòl la: lekòl la pa pibliye okenn envantè enstalasyon.",
-      "of": "643d095a",
+      "t": "Kat kanpis lekòl la nonmen jimnaz li ak teren li yo, men lekòl la pa dekri okenn ladan yo.",
+      "of": "a2cacddd",
       "at": [
         "gaston-day:facilities.subhead"
       ]
     },
     {
-      "t": "60 kawo tè nan Gastonia, k ap sèvi yon zòn senk konte — Gaston, Lincoln, Cleveland, Mecklenburg ak York.",
-      "of": "038a61f0",
+      "t": "Nan Gastonia, li resevwa elèv ki soti nan senk konte — Gaston, Lincoln, Cleveland, Mecklenburg ak York.",
+      "of": "5a031d1e",
       "at": [
         "gaston-day:facilities.venues[0].detail"
       ]
     },
     {
-      "t": "550 plas chita, limyè ak son modèn, ak yon estidyo dans pwofesyonèl. Sèl enstalasyon sou kanpis la lekòl la dekri an detay — li sèvi zafè atistik olye ke atletik, epi kat Arts yo kouvri l.",
-      "of": "9d4d522c",
+      "t": "Li gen jimnaz la ak kafeterya a ladan l, dapre kat kanpis lekòl la.",
+      "of": "4e6ae134",
       "at": [
         "gaston-day:facilities.venues[1].detail"
       ]
     },
     {
-      "t": "Pa pibliye. Pa gen okenn envantè jimnazyòm, teren, kou oswa pisin ki parèt sou okenn paj ki aksesib; aranjman natasyon ak lit lakay pa deklare.",
-      "of": "4d3ff496",
+      "t": "The Pharr Athletic Field, Quad Field, Henry Field ak Francis H. Henry Baseball Field, dapre kat kanpis la.",
+      "of": "b63f3a62",
       "at": [
         "gaston-day:facilities.venues[2].detail"
+      ]
+    },
+    {
+      "t": "Kat kanpis la nonmen l.",
+      "of": "2750f597",
+      "at": [
+        "gaston-day:facilities.venues[3].detail"
+      ]
+    },
+    {
+      "t": "550 plas chita, limyè ak son modèn, ak yon estidyo dans pwofesyonèl. Li sèvi pou atizay olye pou atletism, epi kat Atizay yo pale de li.",
+      "of": "665b634e",
+      "at": [
+        "gaston-day:facilities.venues[4].detail"
+      ]
+    },
+    {
+      "t": "Pa pibliye. Yo pa di ki kote ekip naj ak lit yo jwe lakay yo.",
+      "of": "21e33df6",
+      "at": [
+        "gaston-day:facilities.venues[5].detail"
       ]
     },
     {
@@ -7679,8 +7700,8 @@
       ]
     },
     {
-      "t": "Kat sa a kout paske Gaston Day pa pibliye okenn lis enstalasyon. Sèl dokiman ki ta pote lis sa a, Athletic Handbook la, mansyone sou sit atletik lekòl la, men pa nan yon fòm paj sa a ka montre. Sa a se yon mank nan sa lekòl la pibliye, se pa yon mank enstalasyon. Yon kanpis k ap mete 19 espò sou teren klèman genyen yo.",
-      "of": "8c25ff75",
+      "t": "Kat sa a kout paske Gaston Day nonmen kote li fè espò yo, men li pa dekri yo. Sèl dokiman ki ta dekri yo, Athletic Handbook la, mansyone sou sit atletik lekòl la, men pa nan yon fòm paj sa a ka montre.",
+      "of": "63065edb",
       "at": [
         "gaston-day:facilities.careNote"
       ]

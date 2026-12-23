@@ -2257,7 +2257,8 @@
         "charlotte-latin:coaching.tenure[3].role",
         "charlotte-country-day:coaching.tenure[3].role",
         "cannon:coaching.tenure[0].role",
-        "davidson-day:coaching.tenure[2].role"
+        "davidson-day:coaching.tenure[2].role",
+        "gaston-day:facilities.care[0].label"
       ]
     },
     {
@@ -3825,7 +3826,6 @@
         "charlotte-catholic:coaching.featured[0].kicker",
         "charlotte-catholic:coaching.tenure[1].role",
         "covenant-day:coaching.tenure[1].role",
-        "gaston-day:facilities.care[0].label",
         "trinity-episcopal:coaching.featured[0].kicker",
         "trinity-episcopal:coaching.tenure[0].role"
       ]
@@ -7595,38 +7595,59 @@
       ]
     },
     {
-      "t": "19টি খেলা ধারণ করা 60 একরের একটি ক্যাম্পাস, যেখানে ক্রীড়া বিভাগ চালান নাম-উল্লেখ করা একজন মাত্র পরিচালক।",
-      "of": "10c1b3fd",
+      "t": "Gastonia-র একটি ক্যাম্পাস, যেখানে 19টি খেলা চলে, আর ক্রীড়া বিভাগ চালান নামসহ একজন পরিচালক।",
+      "of": "676f9ebc",
       "at": [
         "gaston-day:facilities.headline"
       ]
     },
     {
-      "t": "ভেন্যু-পর্যায়ের বিবরণই স্কুলের সর্বজনীন নথির সবচেয়ে দুর্বল অংশ: স্কুল কোনো সুবিধার তালিকা প্রকাশ করে না।",
-      "of": "643d095a",
+      "t": "স্কুলের ক্যাম্পাস মানচিত্রে এর জিম ও মাঠগুলোর নাম আছে, কিন্তু স্কুল এর কোনোটিরই বর্ণনা দেয় না।",
+      "of": "a2cacddd",
       "at": [
         "gaston-day:facilities.subhead"
       ]
     },
     {
-      "t": "Gastonia-তে 60 একর, যা পাঁচ কাউন্টি থেকে শিক্ষার্থী টানে — Gaston, Lincoln, Cleveland, Mecklenburg ও York।",
-      "of": "038a61f0",
+      "t": "Gastonia-তে, যেখানে পাঁচটি কাউন্টি থেকে শিক্ষার্থী আসে — Gaston, Lincoln, Cleveland, Mecklenburg ও York।",
+      "of": "5a031d1e",
       "at": [
         "gaston-day:facilities.venues[0].detail"
       ]
     },
     {
-      "t": "550টি আসন, আধুনিক আলো ও শব্দব্যবস্থা, এবং একটি পেশাদার ড্যান্স স্টুডিও। স্কুল যে একটিমাত্র ক্যাম্পাস ভেন্যুর বিস্তারিত বর্ণনা দেয় — এটি ক্রীড়ার নয়, শিল্পকলার কাজে লাগে, এবং Arts কার্ডগুলোতে এর আলোচনা আছে।",
-      "of": "9d4d522c",
+      "t": "স্কুলের ক্যাম্পাস মানচিত্র অনুযায়ী, এখানে আছে জিম ও ডাইনিং হল।",
+      "of": "4e6ae134",
       "at": [
         "gaston-day:facilities.venues[1].detail"
       ]
     },
     {
-      "t": "প্রকাশিত নয়। কোনো প্রবেশযোগ্য পৃষ্ঠায় জিমনেসিয়াম, মাঠ, কোর্ট বা পুলের তালিকা নেই; ঘরের মাঠে সাঁতার ও কুস্তির ব্যবস্থা সম্পর্কে কিছু বলা হয়নি।",
-      "of": "4d3ff496",
+      "t": "The Pharr Athletic Field, Quad Field, Henry Field ও Francis H. Henry Baseball Field, ক্যাম্পাস মানচিত্র থেকে।",
+      "of": "b63f3a62",
       "at": [
         "gaston-day:facilities.venues[2].detail"
+      ]
+    },
+    {
+      "t": "ক্যাম্পাস মানচিত্রে নাম আছে।",
+      "of": "2750f597",
+      "at": [
+        "gaston-day:facilities.venues[3].detail"
+      ]
+    },
+    {
+      "t": "550টি আসন, আধুনিক আলো ও শব্দব্যবস্থা এবং একটি পেশাদার নৃত্য স্টুডিও। এটি খেলাধুলার জন্য নয়, শিল্পকলার জন্য, আর এর কথা আছে আর্টস-এর কার্ডগুলোতে।",
+      "of": "665b634e",
+      "at": [
+        "gaston-day:facilities.venues[4].detail"
+      ]
+    },
+    {
+      "t": "প্রকাশিত নয়। সাঁতার ও কুস্তির হোম প্রতিযোগিতার ব্যবস্থা কী, তা বলা হয়নি।",
+      "of": "21e33df6",
+      "at": [
+        "gaston-day:facilities.venues[5].detail"
       ]
     },
     {
@@ -7679,8 +7700,8 @@
       ]
     },
     {
-      "t": "এই কার্ডটি সংক্ষিপ্ত, কারণ Gaston Day কোনো ভেন্যুর তালিকা প্রকাশ করে না। যে একটিমাত্র নথিতে সেই তালিকা থাকার কথা, সেই Athletic Handbook-এর উল্লেখ স্কুলের athletics সাইটে আছে, কিন্তু এমন রূপে নয়, যা এই পাতা দেখাতে পারে। এটি স্কুলের প্রকাশিত তথ্যের ঘাটতি, সুবিধার অভাব নয়। 19টি খেলা নামানো একটি ক্যাম্পাসে স্পষ্টতই সেগুলো আছে।",
-      "of": "8c25ff75",
+      "t": "এই কার্ডটি ছোট, কারণ Gaston Day তার খেলার জায়গাগুলোর নাম দেয়, কিন্তু বর্ণনা দেয় না। যে একটি নথিতে সেই বর্ণনা থাকত, সেই Athletic Handbook-এর কথা স্কুলের ক্রীড়া সাইটে আছে, তবে এমন রূপে নয় যা এই পাতা দেখাতে পারে।",
+      "of": "63065edb",
       "at": [
         "gaston-day:facilities.careNote"
       ]

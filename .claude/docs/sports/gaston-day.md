@@ -1,5 +1,5 @@
 # Gaston Day School — Sports
-> Distilled from 5 source document(s) in `source-material/sports/gaston-day/`. Auto-extracted full text, lightly cleaned. Rebuilt 2026-11-22.
+> Distilled from 5 source document(s) in `source-material/sports/gaston-day/`. Auto-extracted full text, lightly cleaned. Rebuilt 2026-12-23.
 **Documents:** College Commitments Class of 2027, College Commitments 2024-2026, Program and Championship Ledger 2026, Varsity Roster Cross-Reference 2026, Wells Fargo Cup Standings 2020-2026
 
 
@@ -195,10 +195,10 @@ wrong (finding CAR-U6).
  signing news are invisible to a plain fetch (the same class as the documented Finalsite
  popup-tile trap). Championship ledger built from **HighSchoolOT**'s per-season "NCISAA
  team state champions in every sport" round-ups plus its Gaston Day coverage page, then
- cross-checked against MaxPreps. Athletic Director and division-level participation
+ cross-checked against MaxPreps. Director of Athletics and division-level participation
  confirmed from the school's own profile and division pages.
 - **School:** Gaston Day School — **Spartans**. NCISAA **2A**.
-- **Athletic Director:** **Lulu Brase** (named in the 2025-26 Academic Profile).
+- **Director of Athletics:** **Lulu Brase** (named in the 2025-26 Academic Profile).
 
 ## Source URLs
 
@@ -287,6 +287,31 @@ conference, 2nd in conference) at the time of this pass. That is a live mid-seas
 not a completed-season result, and it is **not** carried into the app: a season ledger row
 must be a final record. Completed prior-season won-lost records were not available in an
 extractable form from the JS-rendered athletics site.
+
+## Campus venues (2026-12-23, plan addschoolglancegds)
+
+From the school's own **Campus Map** (September 2025),
+https://www.gastonday.org/wp-content/uploads/2025/09/MAP-Flyers.pdf (2,156,832 bytes, SHA-1
+`05b5cca6d38cc148124b21fb58a2a58c98f2a0c3`, created 2025-09-04), linked from the gastonday.org
+site header and the College Counseling page, read with `pdftotext -layout`. The athletic
+places it names, quoted:
+
+- "I. The James Heyward Henry Student Activity Center (including Gym & Dining Hall)"
+- "D. The Pharr Athletic Field"
+- "J. Quad Field"
+- "L. Henry Field"
+- "M. Francis H. Henry Baseball Field"
+- "N. Spartan Field House"
+
+The map also names "C. Pamela Kimbrell Warlick Visual & Performing Arts Center". It gives no
+acreage, seat counts or other detail for any venue, and no pool.
+
+**Removed:** the Facilities card's "60 acres" / "A 60-acre campus" came from Private School
+Review (S8, a third-party site). The school's own pages give no acreage anywhere (site search
+for "acres" and "acre", 2026-12-23), so the figure and its citation were removed and the card
+names the map's venues instead (user, 2026-12-23: "Fix it in this plan"). The full read is in
+`source-material/school-at-a-glance/gaston-day/Gaston Day School - School at a Glance - Official Site Research.md`
+(source G19). Do not add the 60 acres back.
 
 ## Method
 
@@ -637,6 +662,7 @@ Dropped, under the usual bar of a title or a runner-up year: boys golf 2021 (3rd
 - https://woffordterriers.com/sports/womens-volleyball/roster/megan-brown/8731
 - https://www.dailygamecock.com/article/2025/08/season-preview-south-carolina-volleyball-looks-for-growth-and-success-under-new-staff-sports-navare
 - https://www.gastonday.org/middle-school/
+- https://www.gastonday.org/wp-content/uploads/2025/09/MAP-Flyers.pdf
 - https://www.highschoolot.com/gaston-day-school/17527719/
 - https://www.highschoolot.com/story/gaston-day-repeats-ncisaa-2a-girls-tennis-title-downs-epiphany-school/21693252/
 - https://www.highschoolot.com/story/gaston-day-rolls-to-ncisaa-2a-girls-tennis-title-over-trinity-school-of-durham-chapel-hill/21119771/

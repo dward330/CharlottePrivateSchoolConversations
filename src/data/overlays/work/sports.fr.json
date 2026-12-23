@@ -2506,7 +2506,8 @@
         "charlotte-latin:coaching.tenure[3].role",
         "charlotte-country-day:coaching.tenure[3].role",
         "cannon:coaching.tenure[0].role",
-        "davidson-day:coaching.tenure[2].role"
+        "davidson-day:coaching.tenure[2].role",
+        "gaston-day:facilities.care[0].label"
       ],
       "t": "Director of Athletics"
     },
@@ -4287,7 +4288,6 @@
         "charlotte-catholic:coaching.featured[0].kicker",
         "charlotte-catholic:coaching.tenure[1].role",
         "covenant-day:coaching.tenure[1].role",
-        "gaston-day:facilities.care[0].label",
         "trinity-episcopal:coaching.featured[0].kicker",
         "trinity-episcopal:coaching.tenure[0].role"
       ],
@@ -8591,44 +8591,68 @@
       "t": "Volley-ball — un quatrième titre depuis 2021, remporté à l’automne 2026, plus trois autres finales NCISAA disputées et cinq titres de ligue, en plus des championnats."
     },
     {
-      "text": "A 60-acre campus supporting 19 sports, with the athletics department run by a single named director.",
-      "of": "10c1b3fd",
+      "text": "A campus in Gastonia supporting 19 sports, with the athletics department run by a single named director.",
+      "of": "676f9ebc",
       "at": [
         "gaston-day:facilities.headline"
       ],
-      "t": "Un campus de 60 acres accueillant 19 sports, avec un service des sports dirigé par une seule responsable nommément identifiée."
+      "t": "Un campus à Gastonia qui accueille 19 sports, avec un département des sports dirigé par une seule personne nommée."
     },
     {
-      "text": "Venue-level detail is the weakest part of the school’s public record: the school publishes no facility inventory.",
-      "of": "643d095a",
+      "text": "The school’s campus map names its gym and fields, but the school describes none of them.",
+      "of": "a2cacddd",
       "at": [
         "gaston-day:facilities.subhead"
       ],
-      "t": "Le détail des installations est le point le plus faible du dossier public de l’école : l’école ne publie aucun inventaire d’équipements."
+      "t": "Le plan du campus de l’école nomme son gymnase et ses terrains, mais l’école n’en décrit aucun."
     },
     {
-      "text": "60 acres in Gastonia, serving a five-county draw — Gaston, Lincoln, Cleveland, Mecklenburg and York.",
-      "of": "038a61f0",
+      "text": "In Gastonia, serving a five-county draw — Gaston, Lincoln, Cleveland, Mecklenburg and York.",
+      "of": "5a031d1e",
       "at": [
         "gaston-day:facilities.venues[0].detail"
       ],
-      "t": "60 acres à Gastonia, desservant un bassin de recrutement de cinq comtés — Gaston, Lincoln, Cleveland, Mecklenburg et York."
+      "t": "À Gastonia, avec des familles venues de cinq comtés — Gaston, Lincoln, Cleveland, Mecklenburg et York."
     },
     {
-      "text": "550 seats, modern lighting and sound, and a professional dance studio. The one campus venue the school describes in detail — it serves the arts rather than athletics, and is covered on the Arts cards.",
-      "of": "9d4d522c",
+      "text": "Holds the gym and the dining hall, according to the school’s campus map.",
+      "of": "4e6ae134",
       "at": [
         "gaston-day:facilities.venues[1].detail"
       ],
-      "t": "550 places, éclairage et sonorisation modernes, et un studio de danse professionnel. Le seul lieu du campus que l’école décrit en détail — il sert les arts plutôt que le sport, et il est traité dans les cartes Arts."
+      "t": "Abrite le gymnase et la cantine, d’après le plan du campus de l’école."
     },
     {
-      "text": "Not published. No gymnasium, field, court or pool inventory appears on any accessible page; home swim and wrestling arrangements are unstated.",
-      "of": "4d3ff496",
+      "text": "The Pharr Athletic Field, Quad Field, Henry Field and the Francis H. Henry Baseball Field, from the campus map.",
+      "of": "b63f3a62",
       "at": [
         "gaston-day:facilities.venues[2].detail"
       ],
-      "t": "Non publié. Aucun inventaire de gymnases, terrains, courts ou bassins n’apparaît sur une page accessible ; les modalités d’accueil pour la natation et la lutte ne sont pas précisées."
+      "t": "The Pharr Athletic Field, Quad Field, Henry Field et le Francis H. Henry Baseball Field, d’après le plan du campus."
+    },
+    {
+      "text": "Named on the campus map.",
+      "of": "2750f597",
+      "at": [
+        "gaston-day:facilities.venues[3].detail"
+      ],
+      "t": "Nommé sur le plan du campus."
+    },
+    {
+      "text": "550 seats, modern lighting and sound, and a professional dance studio. It serves the arts rather than athletics, and is covered on the Arts cards.",
+      "of": "665b634e",
+      "at": [
+        "gaston-day:facilities.venues[4].detail"
+      ],
+      "t": "550 places, un éclairage et une sonorisation modernes, et un studio de danse professionnel. Il sert les arts plutôt que le sport, et il est présenté dans les cartes de la section « Les arts »."
+    },
+    {
+      "text": "Not published. Home swim and wrestling arrangements are unstated.",
+      "of": "21e33df6",
+      "at": [
+        "gaston-day:facilities.venues[5].detail"
+      ],
+      "t": "Non publié. Les dispositions pour la natation et la lutte à domicile ne sont pas précisées."
     },
     {
       "text": "Lulu Brase, named in the school’s own Academic Profile. She also co-directs the summer camp program.",
@@ -8687,12 +8711,12 @@
       "t": "Le site d’athlétisme mentionne un Athletic Department Handbook 2026-2027 et des informations sur les sélections, mais pas sous une forme que cette page peut afficher."
     },
     {
-      "text": "This card is short because Gaston Day publishes no venue list. The one document that would carry that list, the Athletic Handbook, is mentioned on the school’s athletics site, but not in a form this page can show. That is a gap in what the school publishes, not a lack of facilities. A campus that fields 19 sports clearly has them.",
-      "of": "8c25ff75",
+      "text": "This card is short because Gaston Day names its athletic venues but does not describe them. The one document that would, the Athletic Handbook, is mentioned on the school’s athletics site, but not in a form this page can show.",
+      "of": "63065edb",
       "at": [
         "gaston-day:facilities.careNote"
       ],
-      "t": "Cette carte est courte parce que Gaston Day ne publie aucun inventaire de ses installations. Le seul document qui porterait cette liste, l’Athletic Handbook, est mentionné sur le site d’athlétisme de l’école, mais pas sous une forme que cette page peut afficher. Il s’agit d’une lacune dans ce que publie l’école, non d’un manque d’installations. Un campus qui engage 19 sports en possède manifestement."
+      "t": "Cette carte est courte parce que Gaston Day nomme ses installations sportives sans les décrire. Le seul document qui le ferait, l’Athletic Handbook (guide des sports), est mentionné sur le site sportif de l’école, mais pas sous une forme que cette page peut afficher."
     },
     {
       "text": "7 sports across 10 season-teams, with no skill-based cuts — \"If a student wants to play one of the sports we offer then we create that opportunity.\"",
