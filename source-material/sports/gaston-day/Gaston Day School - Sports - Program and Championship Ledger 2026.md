@@ -9,10 +9,10 @@
   signing news are invisible to a plain fetch (the same class as the documented Finalsite
   popup-tile trap). Championship ledger built from **HighSchoolOT**'s per-season "NCISAA
   team state champions in every sport" round-ups plus its Gaston Day coverage page, then
-  cross-checked against MaxPreps. Athletic Director and division-level participation
+  cross-checked against MaxPreps. Director of Athletics and division-level participation
   confirmed from the school's own profile and division pages.
 - **School:** Gaston Day School — **Spartans**. NCISAA **2A**.
-- **Athletic Director:** **Lulu Brase** (named in the 2025-26 Academic Profile).
+- **Director of Athletics:** **Lulu Brase** (named in the 2025-26 Academic Profile).
 
 ## Source URLs
 

@@ -428,7 +428,7 @@ export const gastonDay: SchoolGlanceProgram = {
     sources: [WELCOME, SHANGDE, ANNUAL_REPORT, LETTERS, CAMPAIGN, PROGRESS, HOME],
     verify: [
       'When the school moved from Belmont to Gastonia, Dr. Rankin’s years and the other past heads are not published.',
-      'The 2024–25 report: “we launched a strategic planning process”; the plan site’s letters: “Over the past year our strategic planning process brought together voices…”.',
+      'The 2024–25 report’s Head of School letter (page 3): “we launched a strategic planning process … Hundreds of you—parents, students, alumni, and faculty—shared your thoughts through surveys and focus groups”; the plan site’s letters: “Over the past year our strategic planning process brought together voices…”.',
       'Campaign: the page is headed “2025 Capital Campaign”; the 2024–25 report says its official launch is “this fall” (2025).',
       'The Welcome page’s “enrollment continues to top 500 students” is undated and not used.',
     ],
