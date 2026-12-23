@@ -5,7 +5,7 @@ status: implemented
 phases: 2
 created: 2026-12-23
 branch: data/ccdnetassets
-prs: []
+prs: [627]
 ---
 
 # Charlotte Country Day — add Net assets to The School's Finances from its new Form 990
