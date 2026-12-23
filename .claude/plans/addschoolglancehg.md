@@ -1,11 +1,11 @@
 ---
 name: addschoolglancehg
 title: Add Hickory Grove Christian School to School at a Glance (four tiles, four cards, no Finances card), English first
-status: english-done
+status: implemented
 phases: 2
 created: 2026-12-23
 branch: feat/addschoolglancehg
-prs: []
+prs: [628]
 ---
 
 # Add Hickory Grove Christian School to School at a Glance
