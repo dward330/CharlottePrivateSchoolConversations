@@ -1,6 +1,6 @@
 // Charlotte Country Day School — School at a Glance.
 //
-// Every fact is from the school's own pages and its 2026–27 School Profile
+// Every fact but Net assets is from the school's own pages and its 2026–27 School Profile
 // PDF, read 2026-12-14 in Claude in Chrome and re-verified against the live
 // pages the same day. The full record, every quote with its URL, the facts the
 // school states two ways and the facts it does not state are in
@@ -23,6 +23,12 @@
 // 1,746 (standing rule, 2026-12-06). The difference is a dev-only verify note.
 // It is not an Ask the School question: one student is too small a difference
 // to send a parent to ask about (user, 2026-12-14).
+//
+// The Net assets cell is from the school's Form 990 for the year ending
+// June 30, 2026, read on ProPublica Nonprofit Explorer 2026-12-23: the
+// secondary source for a financial fact the site does not publish (user,
+// 2026-12-15). The filing's liabilities are left out (no debt figure on any
+// card, user 2026-12-16).
 //
 // `colors` are the pair Country Day's Learning Support section already uses,
 // and the pair the approved design shows.
@@ -54,6 +60,10 @@ const PROFILE = src(
   '2026–27 School Profile (PDF)',
   'https://resources.finalsite.net/images/v1790254021/charlottecds/qo26oegmsg1nwpis3l9b/CCDSCollegeProfile2026-FNA.pdf',
 )
+const TAX: Source = {
+  label: 'Form 990 tax filing, year ending June 30, 2026 (ProPublica Nonprofit Explorer)',
+  url: 'https://projects.propublica.org/nonprofits/organizations/560623935/202643179349307294/full',
+}
 
 export const charlotteCountryDay: SchoolGlanceProgram = {
   colors: { brand: '#00664A', gold: '#FFC757' },
@@ -280,6 +290,12 @@ export const charlotteCountryDay: SchoolGlanceProgram = {
         text: 'An endowment is money the school invests and draws on each year. Figure “as of 6/30/26.”',
       },
       {
+        icon: 'bank',
+        title: 'Net assets',
+        value: '$238,926,943',
+        text: 'What the school owns minus what it owes, on June 30, 2026, from the school’s federal tax filing (Form 990).',
+      },
+      {
         icon: 'heart',
         title: 'Annual fund, 2025–26',
         value: '$3.1 million',
@@ -310,10 +326,13 @@ export const charlotteCountryDay: SchoolGlanceProgram = {
         text: 'The school has 78 “restricted and unrestricted endowment and scholarship funds.” A restricted fund can be spent only on the purpose its donor chose.',
       },
     ],
-    sources: [ABOUT, SUPPORT, ENDOWMENT],
+    sources: [ABOUT, SUPPORT, ENDOWMENT, TAX],
     verify: [
       'The About page adds “Our endowment is the largest among independent schools in NC”: a comparison, left out.',
       'Annual fund participation rate: not found on the Country Day Fund page (/about/support/country-day-fund).',
+      'Net assets: Form 990 for July 2025 – June 2026 (TY 2025), Part I line 22, end of year; filed 2026-11-13; read on ProPublica 2026-12-23. The site gives no figure.',
+      'Endowment: the same 990, Schedule D, Part V, line 1g, column (a), gives $86,873,919; the site’s $86.8 million as of 6/30/26 is that figure truncated to one decimal. The site figure is printed. Board-designated 15.090%, permanent 84.910% (not printed).',
+      'Left out on purpose: the 990’s total liabilities (no debt figure on any card, user 2026-12-16); revenue and expenses (left to Financial Aid & Tuition); program service revenue’s 82.3% share, which is not tuition alone.',
     ],
   },
 
