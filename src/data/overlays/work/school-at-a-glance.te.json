@@ -14,6 +14,7 @@
         "charlotte-catholic:stats[0].label",
         "charlotte-country-day:stats[0].label",
         "cannon:stats[0].label",
+        "covenant-day:stats[0].label",
         "davidson-day:stats[0].label",
         "carmel-christian:stats[0].label"
       ],
@@ -34,6 +35,7 @@
       "at": [
         "providence-day:stats[1].label",
         "charlotte-latin:stats[1].label",
+        "covenant-day:stats[1].label",
         "davidson-day:stats[1].label",
         "carmel-christian:stats[1].label"
       ],
@@ -102,6 +104,7 @@
         "charlotte-catholic:size.cells[0].title",
         "charlotte-country-day:size.cells[0].title",
         "cannon:size.cells[0].title",
+        "covenant-day:size.cells[0].title",
         "davidson-day:size.cells[0].title",
         "carmel-christian:size.cells[0].title"
       ],
@@ -177,6 +180,7 @@
         "providence-day:size.cells[4].title",
         "charlotte-latin:size.cells[3].title",
         "charlotte-christian:size.cells[4].title",
+        "covenant-day:size.cells[3].title",
         "davidson-day:size.cells[3].title",
         "carmel-christian:size.cells[3].title"
       ],
@@ -231,6 +235,7 @@
         "charlotte-christian:size.cells[6].title",
         "charlotte-catholic:size.cells[4].title",
         "cannon:size.cells[5].title",
+        "covenant-day:size.cells[9].title",
         "davidson-day:size.cells[6].title",
         "carmel-christian:size.cells[5].title"
       ],
@@ -261,6 +266,7 @@
         "charlotte-latin:size.cells[6].title",
         "charlotte-christian:size.cells[7].title",
         "cannon:size.cells[6].title",
+        "covenant-day:size.cells[12].title",
         "davidson-day:size.cells[7].title",
         "carmel-christian:size.cells[11].title"
       ],
@@ -325,6 +331,7 @@
         "charlotte-catholic:size.cells[7].title",
         "charlotte-country-day:size.cells[10].title",
         "cannon:size.cells[10].title",
+        "covenant-day:size.cells[13].title",
         "davidson-day:size.cells[10].title",
         "carmel-christian:size.cells[8].title"
       ],
@@ -345,7 +352,8 @@
         "providence-day:size.cells[12].title",
         "charlotte-latin:size.cells[8].title",
         "charlotte-catholic:size.cells[8].title",
-        "cannon:size.cells[11].title"
+        "cannon:size.cells[11].title",
+        "covenant-day:size.cells[14].title"
       ],
       "t": "పూర్వ విద్యార్థులు"
     },
@@ -511,6 +519,7 @@
         "charlotte-catholic:faculty.cells[3].title",
         "charlotte-country-day:faculty.cells[6].title",
         "cannon:faculty.cells[4].title",
+        "covenant-day:faculty.cells[6].title",
         "davidson-day:faculty.cells[3].title",
         "carmel-christian:faculty.cells[3].title"
       ],
@@ -577,6 +586,7 @@
         "providence-day:governance.groups[0].entries[1].title",
         "charlotte-christian:governance.groups[0].entries[1].title",
         "charlotte-country-day:governance.groups[0].entries[0].title",
+        "covenant-day:governance.groups[0].entries[1].title",
         "davidson-day:governance.groups[0].entries[0].title"
       ],
       "t": "Southern Association of Colleges and Schools"
@@ -702,6 +712,7 @@
         "charlotte-catholic:governance.groups[0].entries[8].title",
         "charlotte-country-day:governance.groups[0].entries[6].title",
         "cannon:governance.groups[0].entries[7].title",
+        "covenant-day:governance.groups[0].entries[10].title",
         "davidson-day:governance.groups[0].entries[8].title",
         "carmel-christian:governance.groups[0].entries[9].title"
       ],
@@ -1133,6 +1144,7 @@
         "charlotte-latin:stats[2].label",
         "charlotte-christian:stats[2].label",
         "cannon:stats[3].label",
+        "covenant-day:stats[2].label",
         "davidson-day:stats[2].label",
         "carmel-christian:stats[2].label"
       ],
@@ -1186,6 +1198,7 @@
         "charlotte-latin:size.cells[2].title",
         "charlotte-country-day:size.cells[2].title",
         "cannon:size.cells[2].title",
+        "covenant-day:size.cells[2].title",
         "davidson-day:size.cells[2].title"
       ],
       "t": "Lower School, Middle School విద్యార్థులు"
@@ -1259,6 +1272,7 @@
         "charlotte-latin:size.cells[7].text",
         "charlotte-catholic:size.cells[7].text",
         "cannon:size.cells[10].text",
+        "covenant-day:size.cells[13].text",
         "davidson-day:size.cells[10].text",
         "carmel-christian:size.cells[8].text"
       ],
@@ -2082,7 +2096,8 @@
       "text": "JK–12",
       "of": "12658e2c",
       "at": [
-        "charlotte-christian:size.cells[6].value"
+        "charlotte-christian:size.cells[6].value",
+        "covenant-day:size.cells[9].value"
       ],
       "t": "JK–12"
     },
@@ -2189,6 +2204,7 @@
         "charlotte-christian:faculty.cells[1].title",
         "charlotte-catholic:faculty.cells[2].title",
         "cannon:faculty.cells[3].title",
+        "covenant-day:faculty.cells[1].title",
         "davidson-day:faculty.cells[1].title"
       ],
       "t": "ఉపాధ్యాయులు"
@@ -2197,7 +2213,8 @@
       "text": "The school does not say how many of its employees teach.",
       "of": "3a9e742f",
       "at": [
-        "charlotte-christian:faculty.cells[1].text"
+        "charlotte-christian:faculty.cells[1].text",
+        "covenant-day:faculty.cells[1].text"
       ],
       "t": "తన ఉద్యోగుల్లో ఎంత మంది బోధిస్తారో పాఠశాల చెప్పదు."
     },
@@ -2291,6 +2308,7 @@
       "at": [
         "charlotte-christian:governance.groups[0].entries[3].title",
         "cannon:governance.groups[0].entries[1].title",
+        "covenant-day:governance.groups[0].entries[3].title",
         "davidson-day:governance.groups[0].entries[2].title",
         "carmel-christian:governance.groups[0].entries[2].title"
       ],
@@ -2466,6 +2484,7 @@
       "of": "d1939632",
       "at": [
         "charlotte-christian:finances.cells[4].title",
+        "covenant-day:finances.cells[6].title",
         "carmel-christian:finances.cells[2].title"
       ],
       "t": "జీతాలు, ప్రయోజనాలు"
@@ -3099,6 +3118,7 @@
       "at": [
         "charlotte-catholic:faculty.cells[3].text",
         "cannon:faculty.cells[4].text",
+        "covenant-day:faculty.cells[6].text",
         "davidson-day:faculty.cells[3].text",
         "carmel-christian:faculty.cells[3].text"
       ],
@@ -3318,7 +3338,8 @@
       "text": "$10.5 million",
       "of": "3cef558b",
       "at": [
-        "charlotte-catholic:finances.cells[0].value"
+        "charlotte-catholic:finances.cells[0].value",
+        "covenant-day:finances.cells[14].value"
       ],
       "t": "$10.5 మిలియన్"
     },
@@ -3334,7 +3355,8 @@
       "text": "Raised so far",
       "of": "f01e7758",
       "at": [
-        "charlotte-catholic:finances.cells[1].title"
+        "charlotte-catholic:finances.cells[1].title",
+        "covenant-day:finances.cells[15].title"
       ],
       "t": "ఇప్పటివరకు సేకరించినది"
     },
@@ -3872,6 +3894,7 @@
       "at": [
         "charlotte-country-day:size.cells[1].text",
         "cannon:size.cells[1].text",
+        "covenant-day:size.cells[1].text",
         "carmel-christian:size.cells[1].text"
       ],
       "t": "9–12 తరగతుల విద్యార్థులు, పాఠశాల 2026–27 ప్రొఫైల్ నుంచి."
@@ -5633,6 +5656,1030 @@
       "t": "2008లో స్వీకరించారు. ఈ నినాదం పాఠశాల లక్ష్యం (mission), ఆరు ప్రధాన విలువలపై ఆధారపడి ఉంది: ధైర్యం, నిజాయితీ, తపన, గౌరవం, జట్టుగా పనిచేయడం, దయ."
     },
     {
+      "text": "junior kindergarten through grade 12, June 30, 2026",
+      "of": "3a1029f6",
+      "at": [
+        "covenant-day:stats[0].note"
+      ],
+      "t": "Junior Kindergarten నుంచి 12వ తరగతి వరకు, జూన్ 30, 2026 నాటికి"
+    },
+    {
+      "text": "the school’s average student-to-teacher ratio",
+      "of": "5eff4d32",
+      "at": [
+        "covenant-day:stats[1].note"
+      ],
+      "t": "పాఠశాల సగటు విద్యార్థి-ఉపాధ్యాయ నిష్పత్తి"
+    },
+    {
+      "text": "the first high school opened in 2005",
+      "of": "a772b383",
+      "at": [
+        "covenant-day:stats[2].note"
+      ],
+      "t": "మొదటి High School 2005లో ప్రారంభమైంది"
+    },
+    {
+      "text": "average class size",
+      "of": "4bee83e1",
+      "at": [
+        "covenant-day:stats[3].label",
+        "davidson-day:stats[3].label",
+        "carmel-christian:stats[3].label"
+      ],
+      "t": "సగటు తరగతి పరిమాణం"
+    },
+    {
+      "text": "most middle and high school classes",
+      "of": "1fb29642",
+      "at": [
+        "covenant-day:stats[3].note"
+      ],
+      "t": "చాలా Middle School, High School తరగతులు"
+    },
+    {
+      "text": "Covenant Day had 1,052 students, from junior kindergarten through grade 12, on June 30, 2026. Its average student-to-teacher ratio is 6:1-11:1.",
+      "of": "8c2a4709",
+      "at": [
+        "covenant-day:size.headline"
+      ],
+      "t": "జూన్ 30, 2026 నాటికి Covenant Dayలో Junior Kindergarten నుంచి 12వ తరగతి వరకు 1,052 మంది విద్యార్థులు ఉన్నారు. దాని సగటు విద్యార్థి-ఉపాధ్యాయ నిష్పత్తి 6:1-11:1."
+    },
+    {
+      "text": "Junior kindergarten through grade 12, on June 30, 2026, from the school’s 2025–26 Annual Report.",
+      "of": "80f24075",
+      "at": [
+        "covenant-day:size.cells[0].text"
+      ],
+      "t": "Junior Kindergarten నుంచి 12వ తరగతి వరకు, జూన్ 30, 2026 నాటికి, పాఠశాల 2025–26 Annual Report (వార్షిక నివేదిక) నుంచి."
+    },
+    {
+      "text": "High School students",
+      "of": "3b826c3d",
+      "at": [
+        "covenant-day:size.cells[1].title",
+        "carmel-christian:size.cells[1].title"
+      ],
+      "t": "High School విద్యార్థులు"
+    },
+    {
+      "text": "The school does not publish enrollment for these grades.",
+      "of": "6eefeebb",
+      "at": [
+        "covenant-day:size.cells[2].text",
+        "carmel-christian:size.cells[2].text"
+      ],
+      "t": "ఈ తరగతుల నమోదును పాఠశాల ప్రచురించదు."
+    },
+    {
+      "text": "The school’s average student-to-teacher ratio. This is not the same as class size.",
+      "of": "34623861",
+      "at": [
+        "covenant-day:size.cells[3].text"
+      ],
+      "t": "పాఠశాల సగటు విద్యార్థి-ఉపాధ్యాయ నిష్పత్తి. ఇది తరగతి పరిమాణంతో సమానం కాదు."
+    },
+    {
+      "text": "Average class size, junior kindergarten",
+      "of": "5502232c",
+      "at": [
+        "covenant-day:size.cells[4].title"
+      ],
+      "t": "సగటు తరగతి పరిమాణం, Junior Kindergarten"
+    },
+    {
+      "text": "From the school’s admissions questions page.",
+      "of": "083df05a",
+      "at": [
+        "covenant-day:size.cells[4].text"
+      ],
+      "t": "పాఠశాల ప్రవేశాల ప్రశ్నల (admissions questions) పేజీ నుంచి."
+    },
+    {
+      "text": "Average class size, kindergarten",
+      "of": "a0da2e99",
+      "at": [
+        "covenant-day:size.cells[5].title"
+      ],
+      "t": "సగటు తరగతి పరిమాణం, కిండర్‌గార్టెన్"
+    },
+    {
+      "text": "From the same page.",
+      "of": "cdf327d7",
+      "at": [
+        "covenant-day:size.cells[5].text",
+        "covenant-day:size.cells[6].text",
+        "covenant-day:size.cells[7].text"
+      ],
+      "t": "అదే పేజీ నుంచి."
+    },
+    {
+      "text": "Average class size, grades 1–3",
+      "of": "137850a8",
+      "at": [
+        "covenant-day:size.cells[6].title"
+      ],
+      "t": "సగటు తరగతి పరిమాణం, 1–3 తరగతులు"
+    },
+    {
+      "text": "Average class size, grades 4–5",
+      "of": "43184659",
+      "at": [
+        "covenant-day:size.cells[7].title"
+      ],
+      "t": "సగటు తరగతి పరిమాణం, 4–5 తరగతులు"
+    },
+    {
+      "text": "Average class size, middle and high school",
+      "of": "97ad4f21",
+      "at": [
+        "covenant-day:size.cells[8].title"
+      ],
+      "t": "సగటు తరగతి పరిమాణం, Middle School, High School"
+    },
+    {
+      "text": "Most classes. Size depends on the subject and level, and many high school classes are smaller.",
+      "of": "039844f5",
+      "at": [
+        "covenant-day:size.cells[8].text"
+      ],
+      "t": "చాలా తరగతులు. పరిమాణం సబ్జెక్టు, స్థాయిపై ఆధారపడి ఉంటుంది; చాలా High School తరగతులు ఇంకా చిన్నవి."
+    },
+    {
+      "text": "A Christ-centered, college-prep school and a ministry of Christ Covenant Church (PCA).",
+      "of": "df2f842c",
+      "at": [
+        "covenant-day:size.cells[9].text"
+      ],
+      "t": "క్రీస్తు కేంద్రిత, కాలేజీ సన్నద్ధత (college-prep) పాఠశాల. ఇది Christ Covenant Church (PCA) పరిచర్యలో భాగం."
+    },
+    {
+      "text": "High school building",
+      "of": "d1b18dc1",
+      "at": [
+        "covenant-day:size.cells[10].title"
+      ],
+      "t": "High School భవనం"
+    },
+    {
+      "text": "54,000 square feet",
+      "of": "8567582d",
+      "at": [
+        "covenant-day:size.cells[10].value"
+      ],
+      "t": "54,000 చదరపు అడుగులు"
+    },
+    {
+      "text": "Opened in 2016, with labs, a greenhouse, a makerspace and a college guidance suite.",
+      "of": "8b9d7f40",
+      "at": [
+        "covenant-day:size.cells[10].text"
+      ],
+      "t": "2016లో ప్రారంభమైంది. ఇందులో ల్యాబ్‌లు, ఒక గ్రీన్‌హౌస్, ఒక మేకర్‌స్పేస్ (makerspace), ఒక కాలేజీ మార్గదర్శక (college guidance) విభాగం ఉన్నాయి."
+    },
+    {
+      "text": "Warner Park",
+      "of": "e19cdf36",
+      "at": [
+        "covenant-day:size.cells[11].title",
+        "covenant-day:history.groups[0].entries[2].title"
+      ],
+      "t": "Warner Park"
+    },
+    {
+      "text": "27 acres",
+      "of": "43ba5e00",
+      "at": [
+        "covenant-day:size.cells[11].value"
+      ],
+      "t": "27 ఎకరాలు"
+    },
+    {
+      "text": "Athletic fields directly across from the main campus.",
+      "of": "e87fa55c",
+      "at": [
+        "covenant-day:size.cells[11].text"
+      ],
+      "t": "ప్రధాన క్యాంపస్‌కు నేరుగా ఎదురుగా ఉన్న క్రీడా మైదానాలు."
+    },
+    {
+      "text": "The school does not give the size of its main campus in Matthews.",
+      "of": "0777a894",
+      "at": [
+        "covenant-day:size.cells[12].text"
+      ],
+      "t": "Matthewsలోని తన ప్రధాన క్యాంపస్ విస్తీర్ణాన్ని పాఠశాల చెప్పదు."
+    },
+    {
+      "text": "The school does not publish how many graduates it has.",
+      "of": "bad4b107",
+      "at": [
+        "covenant-day:size.cells[14].text"
+      ],
+      "t": "తనకు ఎంత మంది గ్రాడ్యుయేట్లు ఉన్నారో పాఠశాల ప్రచురించదు."
+    },
+    {
+      "text": "International Program.",
+      "of": "906d69f3",
+      "at": [
+        "covenant-day:size.note.strong"
+      ],
+      "t": "International Program (అంతర్జాతీయ కార్యక్రమం)."
+    },
+    {
+      "text": "High school students from Haiti, France, Germany, China, Ethiopia, Honduras and Nigeria have studied at Covenant Day, living with host families during the school year.",
+      "of": "4c7c5abb",
+      "at": [
+        "covenant-day:size.note.text"
+      ],
+      "t": "హైతీ, ఫ్రాన్స్, జర్మనీ, చైనా, ఇథియోపియా, హోండురాస్, నైజీరియా నుంచి వచ్చిన High School విద్యార్థులు విద్యా సంవత్సరంలో ఆతిథ్య కుటుంబాలతో (host families) ఉంటూ Covenant Dayలో చదువుకున్నారు."
+    },
+    {
+      "text": "Covenant Day had 175 full-time employees on June 30, 2026. Over 83% of its high school teachers hold a degree beyond a bachelor’s.",
+      "of": "1b58d509",
+      "at": [
+        "covenant-day:faculty.headline"
+      ],
+      "t": "జూన్ 30, 2026 నాటికి Covenant Dayలో 175 మంది పూర్తి సమయ ఉద్యోగులు ఉన్నారు. దాని High School ఉపాధ్యాయుల్లో 83% కంటే ఎక్కువ మందికి బ్యాచిలర్స్ డిగ్రీ కంటే ఉన్నత డిగ్రీ ఉంది."
+    },
+    {
+      "text": "Full-time employees",
+      "of": "ed1e36fb",
+      "at": [
+        "covenant-day:faculty.cells[0].title"
+      ],
+      "t": "పూర్తి సమయ ఉద్యోగులు"
+    },
+    {
+      "text": "Teachers and staff, on June 30, 2026, from the school’s 2025–26 Annual Report.",
+      "of": "38ed8209",
+      "at": [
+        "covenant-day:faculty.cells[0].text"
+      ],
+      "t": "ఉపాధ్యాయులు, సిబ్బంది, జూన్ 30, 2026 నాటికి, పాఠశాల 2025–26 Annual Report (వార్షిక నివేదిక) నుంచి."
+    },
+    {
+      "text": "High school teachers with advanced degrees",
+      "of": "9deddf31",
+      "at": [
+        "covenant-day:faculty.cells[2].title"
+      ],
+      "t": "ఉన్నత డిగ్రీలున్న High School ఉపాధ్యాయులు"
+    },
+    {
+      "text": "Teachers holding a degree beyond a bachelor’s, from the school’s High School page.",
+      "of": "acfe254a",
+      "at": [
+        "covenant-day:faculty.cells[2].text"
+      ],
+      "t": "బ్యాచిలర్స్ డిగ్రీ కంటే ఉన్నత డిగ్రీ ఉన్న ఉపాధ్యాయులు, పాఠశాల High School పేజీ నుంచి."
+    },
+    {
+      "text": "Lower and Middle School advanced degrees",
+      "of": "975756ab",
+      "at": [
+        "covenant-day:faculty.cells[3].title"
+      ],
+      "t": "Lower School, Middle School ఉన్నత డిగ్రీలు"
+    },
+    {
+      "text": "The school gives this share for high school teachers only.",
+      "of": "aa398e5d",
+      "at": [
+        "covenant-day:faculty.cells[3].text"
+      ],
+      "t": "ఈ వాటాను పాఠశాల High School ఉపాధ్యాయులకు మాత్రమే ఇస్తుంది."
+    },
+    {
+      "text": "High school teachers’ degrees",
+      "of": "db3a5f50",
+      "at": [
+        "covenant-day:faculty.cells[4].title"
+      ],
+      "t": "High School ఉపాధ్యాయుల డిగ్రీలు"
+    },
+    {
+      "text": "All",
+      "of": "75afe364",
+      "at": [
+        "covenant-day:faculty.cells[4].value",
+        "covenant-day:faculty.cells[5].value"
+      ],
+      "t": "అందరూ"
+    },
+    {
+      "text": "Every high school teacher has a bachelor’s or master’s degree and takes training each year.",
+      "of": "db269adf",
+      "at": [
+        "covenant-day:faculty.cells[4].text"
+      ],
+      "t": "High School ఉపాధ్యాయులందరికీ బ్యాచిలర్స్ లేదా మాస్టర్స్ డిగ్రీ ఉంది, వారు ప్రతి సంవత్సరం శిక్షణ పొందుతారు."
+    },
+    {
+      "text": "Teaching licenses",
+      "of": "c9bc3682",
+      "at": [
+        "covenant-day:faculty.cells[5].title"
+      ],
+      "t": "బోధనా లైసెన్సులు"
+    },
+    {
+      "text": "Every teacher is licensed or working toward a license in the subject they teach.",
+      "of": "edd73189",
+      "at": [
+        "covenant-day:faculty.cells[5].text"
+      ],
+      "t": "ఉపాధ్యాయులందరూ తాము బోధించే సబ్జెక్టులో లైసెన్సు పొందినవారు, లేదా లైసెన్సు పొందే దిశగా పనిచేస్తున్నారు."
+    },
+    {
+      "text": "Christian Schools International, SACS (now AdvancED) and the National Council for Private School Accreditation accredit Covenant Day. Mark Helmer is its fourth Head of School, and a Board of Trustees appointed by Christ Covenant Church oversees it.",
+      "of": "3fe3356f",
+      "at": [
+        "covenant-day:governance.headline"
+      ],
+      "t": "Christian Schools International, SACS (ఇప్పుడు AdvancED), National Council for Private School Accreditation, Covenant Dayకి గుర్తింపు (accreditation) ఇస్తాయి. Mark Helmer దాని నాల్గవ పాఠశాల అధిపతి (Head of School). Christ Covenant Church నియమించిన Board of Trustees (ధర్మకర్తల మండలి) పాఠశాలను పర్యవేక్షిస్తుంది."
+    },
+    {
+      "text": "Christian Schools International",
+      "of": "55fedfcd",
+      "at": [
+        "covenant-day:governance.groups[0].entries[0].title"
+      ],
+      "t": "Christian Schools International"
+    },
+    {
+      "text": "A Christian school association (CSI) that accredits schools.",
+      "of": "8005b6fe",
+      "at": [
+        "covenant-day:governance.groups[0].entries[0].text"
+      ],
+      "t": "పాఠశాలలకు గుర్తింపు ఇచ్చే ఒక క్రైస్తవ పాఠశాలల సంఘం (CSI)."
+    },
+    {
+      "text": "SACS, which the school notes is now called AdvancED.",
+      "of": "b0aa8539",
+      "at": [
+        "covenant-day:governance.groups[0].entries[1].text"
+      ],
+      "t": "SACS. దీనిని ఇప్పుడు AdvancED అని పిలుస్తారని పాఠశాల పేర్కొంటుంది."
+    },
+    {
+      "text": "National Council for Private School Accreditation",
+      "of": "fdf94522",
+      "at": [
+        "covenant-day:governance.groups[0].entries[2].title"
+      ],
+      "t": "National Council for Private School Accreditation"
+    },
+    {
+      "text": "A national body (NCPSA) that accredits private schools.",
+      "of": "5c6c8e5f",
+      "at": [
+        "covenant-day:governance.groups[0].entries[2].text"
+      ],
+      "t": "ప్రైవేట్ పాఠశాలలకు గుర్తింపు ఇచ్చే ఒక జాతీయ సంస్థ (NCPSA)."
+    },
+    {
+      "text": "NCAIS, NASSP, NACCAP, NACAC and the Association of Middle Level Educators, as listed in its 2026–27 profile.",
+      "of": "af423d08",
+      "at": [
+        "covenant-day:governance.groups[0].entries[3].text"
+      ],
+      "t": "పాఠశాల 2026–27 ప్రొఫైల్‌లో జాబితా చేసినట్లు: NCAIS, NASSP, NACCAP, NACAC, Association of Middle Level Educators."
+    },
+    {
+      "text": "Council on Educational Standards and Accountability",
+      "of": "b10e6d70",
+      "at": [
+        "covenant-day:governance.groups[0].entries[4].title"
+      ],
+      "t": "Council on Educational Standards and Accountability"
+    },
+    {
+      "text": "The school is a candidate (CESA).",
+      "of": "ba23448d",
+      "at": [
+        "covenant-day:governance.groups[0].entries[4].text"
+      ],
+      "t": "పాఠశాల ఈ సంస్థ గుర్తింపు కోసం అభ్యర్థి (candidate) స్థాయిలో ఉంది (CESA)."
+    },
+    {
+      "text": "Mark Helmer, Head of School",
+      "of": "e3aa332a",
+      "at": [
+        "covenant-day:governance.groups[0].entries[5].title"
+      ],
+      "t": "Mark Helmer, పాఠశాల అధిపతి (Head of School)"
+    },
+    {
+      "text": "The school’s fourth Head of School. In 27 years at Covenant Day he has also been associate head of school, lower school principal, a classroom teacher, assistant athletic director and a coach.",
+      "of": "2f30adb6",
+      "at": [
+        "covenant-day:governance.groups[0].entries[5].text"
+      ],
+      "t": "పాఠశాల నాల్గవ అధిపతి (Head of School). Covenant Dayలో 27 సంవత్సరాల్లో ఆయన సహ పాఠశాల అధిపతి (associate head of school), Lower School ప్రిన్సిపల్, తరగతి ఉపాధ్యాయుడు, సహాయ అథ్లెటిక్ డైరెక్టర్, కోచ్‌గా కూడా పనిచేశారు."
+    },
+    {
+      "text": "Jason Klohr, Associate Head of School",
+      "of": "88cc50a9",
+      "at": [
+        "covenant-day:governance.groups[0].entries[6].title"
+      ],
+      "t": "Jason Klohr, సహ పాఠశాల అధిపతి (Associate Head of School)"
+    },
+    {
+      "text": "Britton Goodling, High School Interim Principal",
+      "of": "782ba7e8",
+      "at": [
+        "covenant-day:governance.groups[0].entries[7].title"
+      ],
+      "t": "Britton Goodling, High School తాత్కాలిక ప్రిన్సిపల్ (Interim Principal)"
+    },
+    {
+      "text": "Donna Deans, Middle School Principal",
+      "of": "3c51ce57",
+      "at": [
+        "covenant-day:governance.groups[0].entries[8].title"
+      ],
+      "t": "Donna Deans, Middle School ప్రిన్సిపల్"
+    },
+    {
+      "text": "Board of Trustees, 2026–2027",
+      "of": "eef2f7d9",
+      "at": [
+        "covenant-day:governance.groups[0].entries[9].title"
+      ],
+      "t": "Board of Trustees (ధర్మకర్తల మండలి), 2026–2027"
+    },
+    {
+      "text": "The Session (the elders) of Christ Covenant Church appoints up to 15 trustees, each for a three-year term. The board hires only the Head of School. Drew Peterson is chairman, Brandon Ruby vice chairman, Courtney Silver secretary and Josh Grissom treasurer.",
+      "of": "3f9202d9",
+      "at": [
+        "covenant-day:governance.groups[0].entries[9].text"
+      ],
+      "t": "Christ Covenant Church యొక్క Session (పెద్దల మండలి) గరిష్ఠంగా 15 మంది ధర్మకర్తలను, ఒక్కొక్కరిని మూడేళ్ల పదవీకాలానికి నియమిస్తుంది. బోర్డు ఉద్యోగంలోకి తీసుకునేది Head of Schoolను మాత్రమే. Drew Peterson అధ్యక్షులు (chairman), Brandon Ruby ఉపాధ్యక్షులు (vice chairman), Courtney Silver కార్యదర్శి (secretary), Josh Grissom కోశాధికారి (treasurer)."
+    },
+    {
+      "text": "“The mission of Covenant Day School is to assist the Christian family by providing an education marked by a biblical worldview and academic excellence so that students are equipped to be salt and light for God’s glory.”",
+      "of": "1f42aa5c",
+      "at": [
+        "covenant-day:governance.groups[0].entries[10].text"
+      ],
+      "t": "“Covenant Day School లక్ష్యం, బైబిల్ ప్రపంచ దృక్పథం, విద్యా శ్రేష్ఠతలతో కూడిన విద్యను అందించడం ద్వారా క్రైస్తవ కుటుంబానికి తోడ్పడటం; దీంతో విద్యార్థులు దేవుని మహిమ కోసం ఉప్పుగా, వెలుగుగా ఉండేందుకు సన్నద్ధులవుతారు.”"
+    },
+    {
+      "text": "Every thought captive",
+      "of": "7fbb42b3",
+      "at": [
+        "covenant-day:governance.groups[0].entries[11].title"
+      ],
+      "t": "ప్రతి ఆలోచనను చెరపట్టి"
+    },
+    {
+      "text": "“We are taking every thought captive to the obedience of Christ.” From 2 Corinthians 10:5.",
+      "of": "a57cdef6",
+      "at": [
+        "covenant-day:governance.groups[0].entries[11].text"
+      ],
+      "t": "“మేము ప్రతి ఆలోచనను క్రీస్తుకు విధేయమయ్యేలా చెరపట్టుతున్నాము.” 2 కొరింథీయులకు 10:5 నుంచి."
+    },
+    {
+      "text": "Navy blue",
+      "of": "767294f7",
+      "at": [
+        "covenant-day:governance.groups[0].entries[12].title"
+      ],
+      "t": "నేవీ బ్లూ"
+    },
+    {
+      "text": "The school’s main color. Its mascot is the Lion.",
+      "of": "cb3a774c",
+      "at": [
+        "covenant-day:governance.groups[0].entries[12].text"
+      ],
+      "t": "పాఠశాల ప్రధాన రంగు. దాని మాస్కాట్ Lion (సింహం)."
+    },
+    {
+      "text": "Covenant Day’s operating budget for 2025–26 was $19,045,463. Gifts that year came to $3,398,164, and its endowments held $8,384,504 on June 30, 2026.",
+      "of": "0ab104e9",
+      "at": [
+        "covenant-day:finances.headline"
+      ],
+      "t": "2025–26కు Covenant Day నిర్వహణ బడ్జెట్ $19,045,463. ఆ సంవత్సరం విరాళాలు $3,398,164కు చేరాయి, జూన్ 30, 2026 నాటికి దాని ఎండోమెంట్లలో $8,384,504 ఉంది."
+    },
+    {
+      "text": "Operating budget",
+      "of": "e5e4aa59",
+      "at": [
+        "covenant-day:finances.cells[0].title"
+      ],
+      "t": "నిర్వహణ బడ్జెట్"
+    },
+    {
+      "text": "Income and spending for 2025–26, from the school’s Annual Report.",
+      "of": "e8bd0312",
+      "at": [
+        "covenant-day:finances.cells[0].text"
+      ],
+      "t": "2025–26 ఆదాయం, ఖర్చు, పాఠశాల Annual Report (వార్షిక నివేదిక) నుంచి."
+    },
+    {
+      "text": "Tuition and fees",
+      "of": "a7f7eb5f",
+      "at": [
+        "covenant-day:finances.cells[1].title"
+      ],
+      "t": "ట్యూషన్, ఫీజులు"
+    },
+    {
+      "text": "Gross tuition and fees in the 2025–26 budget, before financial aid and discounts.",
+      "of": "8cd1d829",
+      "at": [
+        "covenant-day:finances.cells[1].text"
+      ],
+      "t": "ఆర్థిక సహాయం, రాయితీలకు ముందు, 2025–26 బడ్జెట్‌లో స్థూల ట్యూషన్, ఫీజులు."
+    },
+    {
+      "text": "Paid by tuition and school revenue",
+      "of": "fab7eba7",
+      "at": [
+        "covenant-day:finances.cells[2].title"
+      ],
+      "t": "ట్యూషన్, పాఠశాల ఆదాయం భరించే వాటా"
+    },
+    {
+      "text": "The share of the operating budget paid by net tuition and other school revenue.",
+      "of": "b658b754",
+      "at": [
+        "covenant-day:finances.cells[2].text"
+      ],
+      "t": "నికర ట్యూషన్, ఇతర పాఠశాల ఆదాయం భరించే నిర్వహణ బడ్జెట్ వాటా."
+    },
+    {
+      "text": "Interest and endowment draw",
+      "of": "44098321",
+      "at": [
+        "covenant-day:finances.cells[3].title"
+      ],
+      "t": "వడ్డీ, ఎండోమెంట్ నుంచి తీసుకునే మొత్తం"
+    },
+    {
+      "text": "Other income in the 2025–26 budget.",
+      "of": "bb3c0641",
+      "at": [
+        "covenant-day:finances.cells[3].text"
+      ],
+      "t": "2025–26 బడ్జెట్‌లో ఇతర ఆదాయం."
+    },
+    {
+      "text": "Support from the church",
+      "of": "972a288e",
+      "at": [
+        "covenant-day:finances.cells[4].title"
+      ],
+      "t": "చర్చి నుంచి మద్దతు"
+    },
+    {
+      "text": "Christ Covenant Church’s direct support in the 2025–26 budget. The church also funds and keeps up some buildings students use every day.",
+      "of": "07e2a694",
+      "at": [
+        "covenant-day:finances.cells[4].text"
+      ],
+      "t": "2025–26 బడ్జెట్‌లో Christ Covenant Church నేరుగా ఇచ్చిన మద్దతు. విద్యార్థులు రోజూ వాడే కొన్ని భవనాలకు చర్చి నిధులు సమకూర్చి, వాటి నిర్వహణనూ చూసుకుంటుంది."
+    },
+    {
+      "text": "Gifts to the budget",
+      "of": "a5349e47",
+      "at": [
+        "covenant-day:finances.cells[5].title"
+      ],
+      "t": "బడ్జెట్‌కు విరాళాలు"
+    },
+    {
+      "text": "Donations that support the 2025–26 operating budget.",
+      "of": "a641398f",
+      "at": [
+        "covenant-day:finances.cells[5].text"
+      ],
+      "t": "2025–26 నిర్వహణ బడ్జెట్‌కు తోడ్పడే విరాళాలు."
+    },
+    {
+      "text": "Employee pay, benefits and related costs in the 2025–26 budget.",
+      "of": "854db6c8",
+      "at": [
+        "covenant-day:finances.cells[6].text"
+      ],
+      "t": "2025–26 బడ్జెట్‌లో ఉద్యోగుల జీతాలు, ప్రయోజనాలు, సంబంధిత ఖర్చులు."
+    },
+    {
+      "text": "Classroom and operating costs",
+      "of": "4447780c",
+      "at": [
+        "covenant-day:finances.cells[7].title"
+      ],
+      "t": "తరగతి గది, నిర్వహణ ఖర్చులు"
+    },
+    {
+      "text": "Curriculum, classroom needs, technology and other operating costs.",
+      "of": "09a79016",
+      "at": [
+        "covenant-day:finances.cells[7].text"
+      ],
+      "t": "పాఠ్యప్రణాళిక, తరగతి గది అవసరాలు, సాంకేతికత, ఇతర నిర్వహణ ఖర్చులు."
+    },
+    {
+      "text": "Buildings and facilities",
+      "of": "44584914",
+      "at": [
+        "covenant-day:finances.cells[8].title"
+      ],
+      "t": "భవనాలు, సౌకర్యాలు"
+    },
+    {
+      "text": "Support for buildings and facilities in the 2025–26 budget.",
+      "of": "b65e1961",
+      "at": [
+        "covenant-day:finances.cells[8].text"
+      ],
+      "t": "2025–26 బడ్జెట్‌లో భవనాలు, సౌకర్యాలకు మద్దతు."
+    },
+    {
+      "text": "Athletics and Warner Park",
+      "of": "dda4625e",
+      "at": [
+        "covenant-day:finances.cells[9].title"
+      ],
+      "t": "క్రీడలు, Warner Park"
+    },
+    {
+      "text": "Athletics and upkeep of Warner Park in the 2025–26 budget.",
+      "of": "256fd104",
+      "at": [
+        "covenant-day:finances.cells[9].text"
+      ],
+      "t": "2025–26 బడ్జెట్‌లో క్రీడలు, Warner Park నిర్వహణ."
+    },
+    {
+      "text": "Endowments",
+      "of": "2d320b2d",
+      "at": [
+        "covenant-day:finances.cells[10].title"
+      ],
+      "t": "నిధులు (Endowments)"
+    },
+    {
+      "text": "An endowment is money a school invests and draws on each year. This is the value of the school’s eight named endowments on June 30, 2026; most pay for scholarships.",
+      "of": "a9f97e95",
+      "at": [
+        "covenant-day:finances.cells[10].text"
+      ],
+      "t": "ఎండోమెంట్ అంటే పాఠశాల పెట్టుబడి పెట్టి, ప్రతి సంవత్సరం దాని నుంచి వాడుకునే డబ్బు. జూన్ 30, 2026 నాటికి పాఠశాలకు చెందిన ఎనిమిది పేరున్న ఎండోమెంట్ల విలువ ఇది; వీటిలో చాలావరకు స్కాలర్‌షిప్‌లకు ఖర్చవుతాయి."
+    },
+    {
+      "text": "Lions Fund",
+      "of": "b048e0cb",
+      "at": [
+        "covenant-day:finances.cells[11].title"
+      ],
+      "t": "Lions Fund"
+    },
+    {
+      "text": "The school’s annual fund, given in 2025–26. Gifts go to the school’s greatest needs.",
+      "of": "6c516b1d",
+      "at": [
+        "covenant-day:finances.cells[11].text"
+      ],
+      "t": "పాఠశాల వార్షిక నిధి (annual fund), 2025–26లో ఇచ్చినది. విరాళాలు పాఠశాల అత్యంత ముఖ్యమైన అవసరాలకు వెళ్తాయి."
+    },
+    {
+      "text": "All cash gifts, 2025–26",
+      "of": "2aa23244",
+      "at": [
+        "covenant-day:finances.cells[12].title"
+      ],
+      "t": "అన్ని నగదు విరాళాలు, 2025–26"
+    },
+    {
+      "text": "Every cash gift that year, including the capital campaign.",
+      "of": "b2cdfa4b",
+      "at": [
+        "covenant-day:finances.cells[12].text"
+      ],
+      "t": "ఆ సంవత్సరం వచ్చిన ప్రతి నగదు విరాళం, భవన నిర్మాణ నిధుల ప్రచారం (capital campaign)తో సహా."
+    },
+    {
+      "text": "Donors, 2025–26",
+      "of": "c0a47270",
+      "at": [
+        "covenant-day:finances.cells[13].title"
+      ],
+      "t": "దాతలు, 2025–26"
+    },
+    {
+      "text": "Parents, grandparents, alumni, staff, board members and friends who gave.",
+      "of": "1a87869f",
+      "at": [
+        "covenant-day:finances.cells[13].text"
+      ],
+      "t": "విరాళం ఇచ్చిన తల్లిదండ్రులు, తాతయ్యలు, అమ్మమ్మ-నానమ్మలు, పూర్వ విద్యార్థులు, సిబ్బంది, బోర్డు సభ్యులు, స్నేహితులు."
+    },
+    {
+      "text": "Forever Covenant campaign goal",
+      "of": "c9074ff1",
+      "at": [
+        "covenant-day:finances.cells[14].title"
+      ],
+      "t": "Forever Covenant ప్రచార లక్ష్యం"
+    },
+    {
+      "text": "A capital campaign to rebuild Warner Park with a field house, an eight-lane track and stadium seating.",
+      "of": "02ecc11f",
+      "at": [
+        "covenant-day:finances.cells[14].text"
+      ],
+      "t": "ఒక field house, ఎనిమిది లేన్ల ట్రాక్, స్టేడియం సీటింగ్‌తో Warner Parkను పునర్నిర్మించడానికి భవన నిర్మాణ నిధుల ప్రచారం (capital campaign)."
+    },
+    {
+      "text": "$7.5 million",
+      "of": "ebd8c641",
+      "at": [
+        "covenant-day:finances.cells[15].value"
+      ],
+      "t": "$7.5 మిలియన్"
+    },
+    {
+      "text": "Raised toward the goal, as the campaign page reports.",
+      "of": "718cf5c3",
+      "at": [
+        "covenant-day:finances.cells[15].text"
+      ],
+      "t": "లక్ష్యం దిశగా సేకరించినది, ప్రచార పేజీ తెలిపినట్లు."
+    },
+    {
+      "text": "Warner Park gifts, 2025–26",
+      "of": "6f7c3633",
+      "at": [
+        "covenant-day:finances.cells[16].title"
+      ],
+      "t": "Warner Park విరాళాలు, 2025–26"
+    },
+    {
+      "text": "Cash given to the campaign in 2025–26.",
+      "of": "7ff5ca90",
+      "at": [
+        "covenant-day:finances.cells[16].text"
+      ],
+      "t": "2025–26లో ప్రచారానికి ఇచ్చిన నగదు."
+    },
+    {
+      "text": "Covenant Day opened in 1989 with 149 students in kindergarten through grade 5. Its first high school opened in 2005, and its current high school building in 2016.",
+      "of": "7cecbf51",
+      "at": [
+        "covenant-day:history.headline"
+      ],
+      "t": "Covenant Day 1989లో కిండర్‌గార్టెన్ నుంచి 5వ తరగతి వరకు 149 మంది విద్యార్థులతో ప్రారంభమైంది. దాని మొదటి High School 2005లో, ప్రస్తుత High School భవనం 2016లో ప్రారంభమయ్యాయి."
+    },
+    {
+      "text": "Covenant Day opens",
+      "of": "f5f07c3a",
+      "at": [
+        "covenant-day:history.groups[0].entries[0].title"
+      ],
+      "t": "Covenant Day ప్రారంభం"
+    },
+    {
+      "text": "Christ Covenant Church and a small group of men and women start the school with ten paid teachers, a handful of volunteers and 149 students in kindergarten through grade 5.",
+      "of": "a498daa8",
+      "at": [
+        "covenant-day:history.groups[0].entries[0].text"
+      ],
+      "t": "Christ Covenant Church, పురుషులు, స్త్రీలతో కూడిన ఒక చిన్న బృందం కలిసి పది మంది జీతం పొందే ఉపాధ్యాయులు, కొద్దిమంది స్వచ్ఛంద సేవకులు, కిండర్‌గార్టెన్ నుంచి 5వ తరగతి వరకు 149 మంది విద్యార్థులతో పాఠశాలను ప్రారంభిస్తారు."
+    },
+    {
+      "text": "Wilcox C Building",
+      "of": "c44fd9ba",
+      "at": [
+        "covenant-day:history.groups[0].entries[1].title"
+      ],
+      "t": "Wilcox C Building"
+    },
+    {
+      "text": "The school’s first building for its middle school.",
+      "of": "522d3536",
+      "at": [
+        "covenant-day:history.groups[0].entries[1].text"
+      ],
+      "t": "Middle School కోసం పాఠశాల మొదటి భవనం."
+    },
+    {
+      "text": "The first fields are built. The park is named for Anne Warner, the school’s first athletic director.",
+      "of": "569f7a8c",
+      "at": [
+        "covenant-day:history.groups[0].entries[2].text"
+      ],
+      "t": "మొదటి మైదానాలు నిర్మిస్తారు. పాఠశాల మొదటి అథ్లెటిక్ డైరెక్టర్ Anne Warner పేరును ఈ పార్కుకు పెట్టారు."
+    },
+    {
+      "text": "Lions Theater",
+      "of": "d0d0d29d",
+      "at": [
+        "covenant-day:history.groups[0].entries[3].title"
+      ],
+      "t": "Lions Theater"
+    },
+    {
+      "text": "The theater is added to the Wilcox C Building.",
+      "of": "28d7319a",
+      "at": [
+        "covenant-day:history.groups[0].entries[3].text"
+      ],
+      "t": "Wilcox C Buildingకు ఈ థియేటర్‌ను జోడిస్తారు."
+    },
+    {
+      "text": "Tennis courts",
+      "of": "15630ade",
+      "at": [
+        "covenant-day:history.groups[0].entries[4].title"
+      ],
+      "t": "టెన్నిస్ కోర్టులు"
+    },
+    {
+      "text": "The school builds its tennis courts.",
+      "of": "c2458f50",
+      "at": [
+        "covenant-day:history.groups[0].entries[4].text"
+      ],
+      "t": "పాఠశాల తన టెన్నిస్ కోర్టులను నిర్మిస్తుంది."
+    },
+    {
+      "text": "The first high school opens",
+      "of": "a3e3b663",
+      "at": [
+        "covenant-day:history.groups[0].entries[5].title"
+      ],
+      "t": "మొదటి High School ప్రారంభం"
+    },
+    {
+      "text": "It meets in what is now the middle school building.",
+      "of": "3ed452cf",
+      "at": [
+        "covenant-day:history.groups[0].entries[5].text"
+      ],
+      "t": "ఇది ఇప్పుడు Middle School భవనంగా ఉన్న చోట నడుస్తుంది."
+    },
+    {
+      "text": "First graduating class",
+      "of": "d5041bf9",
+      "at": [
+        "covenant-day:history.groups[0].entries[6].title"
+      ],
+      "t": "మొదటి గ్రాడ్యుయేటింగ్ బ్యాచ్"
+    },
+    {
+      "text": "The first class graduates from the high school.",
+      "of": "6f7cd0ef",
+      "at": [
+        "covenant-day:history.groups[0].entries[6].text"
+      ],
+      "t": "High School నుంచి మొదటి బ్యాచ్ గ్రాడ్యుయేట్ అవుతుంది."
+    },
+    {
+      "text": "New space and fields",
+      "of": "d4052407",
+      "at": [
+        "covenant-day:history.groups[0].entries[7].title"
+      ],
+      "t": "కొత్త స్థలం, మైదానాలు"
+    },
+    {
+      "text": "The Wilcox C Building adds to its Fireplace Room and an Academic Resources suite. Warner Park gains baseball, soccer and practice fields and a tennis pavilion.",
+      "of": "e0832e56",
+      "at": [
+        "covenant-day:history.groups[0].entries[7].text"
+      ],
+      "t": "Wilcox C Building తన Fireplace Room (చలిమంట పొయ్యి ఉన్న గది)ను విస్తరిస్తుంది, ఒక Academic Resources విభాగాన్ని జోడిస్తుంది. Warner Parkకు బేస్‌బాల్, సాకర్, ప్రాక్టీస్ మైదానాలు, ఒక టెన్నిస్ పెవిలియన్ వస్తాయి."
+    },
+    {
+      "text": "Butterfly Garden",
+      "of": "16729f35",
+      "at": [
+        "covenant-day:history.groups[0].entries[8].title"
+      ],
+      "t": "Butterfly Garden (సీతాకోకచిలుకల తోట)"
+    },
+    {
+      "text": "The first Butterfly Garden is planted behind the A Building.",
+      "of": "78829af8",
+      "at": [
+        "covenant-day:history.groups[0].entries[8].text"
+      ],
+      "t": "A Building వెనుక మొదటి Butterfly Garden (సీతాకోకచిలుకల తోట)ను నాటుతారు."
+    },
+    {
+      "text": "The current high school building",
+      "of": "6df09d47",
+      "at": [
+        "covenant-day:history.groups[0].entries[9].title"
+      ],
+      "t": "ప్రస్తుత High School భవనం"
+    },
+    {
+      "text": "It opens, and the lower school gets new playground equipment.",
+      "of": "7b14830a",
+      "at": [
+        "covenant-day:history.groups[0].entries[9].text"
+      ],
+      "t": "ఇది ప్రారంభమవుతుంది, Lower Schoolకు కొత్త ఆటస్థల పరికరాలు వస్తాయి."
+    },
+    {
+      "text": "Covenant Field/Davis Track",
+      "of": "08fb9d9e",
+      "at": [
+        "covenant-day:history.groups[0].entries[10].title"
+      ],
+      "t": "Covenant Field/Davis Track"
+    },
+    {
+      "text": "A field and track that give middle school students an outdoor play area, more outdoor PE and a practice space for track and field.",
+      "of": "c4b04937",
+      "at": [
+        "covenant-day:history.groups[0].entries[10].text"
+      ],
+      "t": "Middle School విద్యార్థులకు బహిరంగ ఆట స్థలం, మరింత బహిరంగ PE, ట్రాక్ అండ్ ఫీల్డ్ సాధనకు స్థలం ఇచ్చే ఒక మైదానం, ట్రాక్."
+    },
+    {
+      "text": "Worship and choir room",
+      "of": "df8f677e",
+      "at": [
+        "covenant-day:history.groups[0].entries[11].title"
+      ],
+      "t": "ఆరాధన, గాయక బృందం గది"
+    },
+    {
+      "text": "Construction begins on an addition to the Wilcox C Building.",
+      "of": "a0213629",
+      "at": [
+        "covenant-day:history.groups[0].entries[11].text"
+      ],
+      "t": "Wilcox C Buildingకు ఒక అదనపు భాగం నిర్మాణం ప్రారంభమవుతుంది."
+    },
+    {
+      "text": "Forever Covenant",
+      "of": "680cb9c0",
+      "at": [
+        "covenant-day:history.groups[0].entries[12].title"
+      ],
+      "t": "Forever Covenant"
+    },
+    {
+      "text": "The school launches the capital campaign’s first phase, at Warner Park.",
+      "of": "f9aa1c9f",
+      "at": [
+        "covenant-day:history.groups[0].entries[12].text"
+      ],
+      "t": "పాఠశాల Warner Park వద్ద భవన నిర్మాణ నిధుల ప్రచారం (capital campaign) మొదటి దశను ప్రారంభిస్తుంది."
+    },
+    {
+      "text": "The 1989 Society",
+      "of": "3efbf8c7",
+      "at": [
+        "covenant-day:history.groups[0].entries[13].title"
+      ],
+      "t": "The 1989 Society"
+    },
+    {
+      "text": "The school’s giving circle, renamed from the Leadership Circle for the year the school was founded.",
+      "of": "0aca4efa",
+      "at": [
+        "covenant-day:history.groups[0].entries[13].text"
+      ],
+      "t": "పాఠశాల దాతల బృందం (giving circle). పాఠశాల స్థాపించిన సంవత్సరం పేరుతో, Leadership Circle అనే పాత పేరు నుంచి దీని పేరు మార్చారు."
+    },
+    {
+      "text": "Warner Park’s new facilities",
+      "of": "7c35ac99",
+      "at": [
+        "covenant-day:history.groups[0].entries[14].title"
+      ],
+      "t": "Warner Park కొత్త సౌకర్యాలు"
+    },
+    {
+      "text": "Targeted to be ready for use by fall 2027.",
+      "of": "cf73550f",
+      "at": [
+        "covenant-day:history.groups[0].entries[14].text"
+      ],
+      "t": "2027 శరదృతువు (fall) నాటికి వాడకానికి సిద్ధం కావాలన్నది లక్ష్యం."
+    },
+    {
+      "text": "A target, not a finished project.",
+      "of": "88156dfe",
+      "at": [
+        "covenant-day:history.groups[0].entries[14].muted"
+      ],
+      "t": "ఇది ఒక లక్ష్యం, పూర్తయిన ప్రాజెక్టు కాదు."
+    },
+    {
       "text": "age 2 through grade 12",
       "of": "6a9f8bdf",
       "at": [
@@ -5647,15 +6694,6 @@
         "davidson-day:stats[2].note"
       ],
       "t": "Acclaim Academy of Davidson పేరుతో ప్రారంభమైంది"
-    },
-    {
-      "text": "average class size",
-      "of": "4bee83e1",
-      "at": [
-        "davidson-day:stats[3].label",
-        "carmel-christian:stats[3].label"
-      ],
-      "t": "సగటు తరగతి పరిమాణం"
     },
     {
       "text": "students in a typical class",
@@ -6316,28 +7354,12 @@
       "t": "2026–27 విద్యా సంవత్సరానికి, కిండర్‌గార్టెన్ నుంచి 12వ తరగతి వరకు."
     },
     {
-      "text": "High School students",
-      "of": "3b826c3d",
-      "at": [
-        "carmel-christian:size.cells[1].title"
-      ],
-      "t": "High School విద్యార్థులు"
-    },
-    {
       "text": "Elementary and Middle School students",
       "of": "c38b7b87",
       "at": [
         "carmel-christian:size.cells[2].title"
       ],
       "t": "Elementary School, Middle School విద్యార్థులు"
-    },
-    {
-      "text": "The school does not publish enrollment for these grades.",
-      "of": "6eefeebb",
-      "at": [
-        "carmel-christian:size.cells[2].text"
-      ],
-      "t": "ఈ తరగతుల నమోదును పాఠశాల ప్రచురించదు."
     },
     {
       "text": "The school’s student-to-teacher ratio. This is not the same as class size.",

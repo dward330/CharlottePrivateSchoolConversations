@@ -12,6 +12,7 @@
         "charlotte-catholic:stats[0].label",
         "charlotte-country-day:stats[0].label",
         "cannon:stats[0].label",
+        "covenant-day:stats[0].label",
         "davidson-day:stats[0].label",
         "carmel-christian:stats[0].label"
       ]
@@ -30,6 +31,7 @@
       "at": [
         "providence-day:stats[1].label",
         "charlotte-latin:stats[1].label",
+        "covenant-day:stats[1].label",
         "davidson-day:stats[1].label",
         "carmel-christian:stats[1].label"
       ]
@@ -91,6 +93,7 @@
         "charlotte-catholic:size.cells[0].title",
         "charlotte-country-day:size.cells[0].title",
         "cannon:size.cells[0].title",
+        "covenant-day:size.cells[0].title",
         "davidson-day:size.cells[0].title",
         "carmel-christian:size.cells[0].title"
       ]
@@ -158,6 +161,7 @@
         "providence-day:size.cells[4].title",
         "charlotte-latin:size.cells[3].title",
         "charlotte-christian:size.cells[4].title",
+        "covenant-day:size.cells[3].title",
         "davidson-day:size.cells[3].title",
         "carmel-christian:size.cells[3].title"
       ]
@@ -206,6 +210,7 @@
         "charlotte-christian:size.cells[6].title",
         "charlotte-catholic:size.cells[4].title",
         "cannon:size.cells[5].title",
+        "covenant-day:size.cells[9].title",
         "davidson-day:size.cells[6].title",
         "carmel-christian:size.cells[5].title"
       ]
@@ -233,6 +238,7 @@
         "charlotte-latin:size.cells[6].title",
         "charlotte-christian:size.cells[7].title",
         "cannon:size.cells[6].title",
+        "covenant-day:size.cells[12].title",
         "davidson-day:size.cells[7].title",
         "carmel-christian:size.cells[11].title"
       ]
@@ -290,6 +296,7 @@
         "charlotte-catholic:size.cells[7].title",
         "charlotte-country-day:size.cells[10].title",
         "cannon:size.cells[10].title",
+        "covenant-day:size.cells[13].title",
         "davidson-day:size.cells[10].title",
         "carmel-christian:size.cells[8].title"
       ]
@@ -308,7 +315,8 @@
         "providence-day:size.cells[12].title",
         "charlotte-latin:size.cells[8].title",
         "charlotte-catholic:size.cells[8].title",
-        "cannon:size.cells[11].title"
+        "cannon:size.cells[11].title",
+        "covenant-day:size.cells[14].title"
       ]
     },
     {
@@ -455,6 +463,7 @@
         "charlotte-catholic:faculty.cells[3].title",
         "charlotte-country-day:faculty.cells[6].title",
         "cannon:faculty.cells[4].title",
+        "covenant-day:faculty.cells[6].title",
         "davidson-day:faculty.cells[3].title",
         "carmel-christian:faculty.cells[3].title"
       ]
@@ -514,6 +523,7 @@
         "providence-day:governance.groups[0].entries[1].title",
         "charlotte-christian:governance.groups[0].entries[1].title",
         "charlotte-country-day:governance.groups[0].entries[0].title",
+        "covenant-day:governance.groups[0].entries[1].title",
         "davidson-day:governance.groups[0].entries[0].title"
       ]
     },
@@ -625,6 +635,7 @@
         "charlotte-catholic:governance.groups[0].entries[8].title",
         "charlotte-country-day:governance.groups[0].entries[6].title",
         "cannon:governance.groups[0].entries[7].title",
+        "covenant-day:governance.groups[0].entries[10].title",
         "davidson-day:governance.groups[0].entries[8].title",
         "carmel-christian:governance.groups[0].entries[9].title"
       ]
@@ -1005,6 +1016,7 @@
         "charlotte-latin:stats[2].label",
         "charlotte-christian:stats[2].label",
         "cannon:stats[3].label",
+        "covenant-day:stats[2].label",
         "davidson-day:stats[2].label",
         "carmel-christian:stats[2].label"
       ]
@@ -1052,6 +1064,7 @@
         "charlotte-latin:size.cells[2].title",
         "charlotte-country-day:size.cells[2].title",
         "cannon:size.cells[2].title",
+        "covenant-day:size.cells[2].title",
         "davidson-day:size.cells[2].title"
       ]
     },
@@ -1117,6 +1130,7 @@
         "charlotte-latin:size.cells[7].text",
         "charlotte-catholic:size.cells[7].text",
         "cannon:size.cells[10].text",
+        "covenant-day:size.cells[13].text",
         "davidson-day:size.cells[10].text",
         "carmel-christian:size.cells[8].text"
       ]
@@ -1838,7 +1852,8 @@
       "t": "JK–12",
       "of": "12658e2c",
       "at": [
-        "charlotte-christian:size.cells[6].value"
+        "charlotte-christian:size.cells[6].value",
+        "covenant-day:size.cells[9].value"
       ]
     },
     {
@@ -1932,6 +1947,7 @@
         "charlotte-christian:faculty.cells[1].title",
         "charlotte-catholic:faculty.cells[2].title",
         "cannon:faculty.cells[3].title",
+        "covenant-day:faculty.cells[1].title",
         "davidson-day:faculty.cells[1].title"
       ]
     },
@@ -1939,7 +1955,8 @@
       "t": "لا تذكر المدرسة عدد المعلّمين بين موظفيها.",
       "of": "3a9e742f",
       "at": [
-        "charlotte-christian:faculty.cells[1].text"
+        "charlotte-christian:faculty.cells[1].text",
+        "covenant-day:faculty.cells[1].text"
       ]
     },
     {
@@ -2022,6 +2039,7 @@
       "at": [
         "charlotte-christian:governance.groups[0].entries[3].title",
         "cannon:governance.groups[0].entries[1].title",
+        "covenant-day:governance.groups[0].entries[3].title",
         "davidson-day:governance.groups[0].entries[2].title",
         "carmel-christian:governance.groups[0].entries[2].title"
       ]
@@ -2176,6 +2194,7 @@
       "of": "d1939632",
       "at": [
         "charlotte-christian:finances.cells[4].title",
+        "covenant-day:finances.cells[6].title",
         "carmel-christian:finances.cells[2].title"
       ]
     },
@@ -2731,6 +2750,7 @@
       "at": [
         "charlotte-catholic:faculty.cells[3].text",
         "cannon:faculty.cells[4].text",
+        "covenant-day:faculty.cells[6].text",
         "davidson-day:faculty.cells[3].text",
         "carmel-christian:faculty.cells[3].text"
       ]
@@ -2923,7 +2943,8 @@
       "t": "$10.5 مليون",
       "of": "3cef558b",
       "at": [
-        "charlotte-catholic:finances.cells[0].value"
+        "charlotte-catholic:finances.cells[0].value",
+        "covenant-day:finances.cells[14].value"
       ]
     },
     {
@@ -2937,7 +2958,8 @@
       "t": "ما جُمع حتى الآن",
       "of": "f01e7758",
       "at": [
-        "charlotte-catholic:finances.cells[1].title"
+        "charlotte-catholic:finances.cells[1].title",
+        "covenant-day:finances.cells[15].title"
       ]
     },
     {
@@ -3408,6 +3430,7 @@
       "at": [
         "charlotte-country-day:size.cells[1].text",
         "cannon:size.cells[1].text",
+        "covenant-day:size.cells[1].text",
         "carmel-christian:size.cells[1].text"
       ]
     },
@@ -4950,6 +4973,903 @@
       ]
     },
     {
+      "t": "من Junior Kindergarten حتى الصف 12، في 30 يونيو 2026",
+      "of": "3a1029f6",
+      "at": [
+        "covenant-day:stats[0].note"
+      ]
+    },
+    {
+      "t": "متوسط نسبة الطلاب إلى المعلّمين في المدرسة",
+      "of": "5eff4d32",
+      "at": [
+        "covenant-day:stats[1].note"
+      ]
+    },
+    {
+      "t": "افتُتحت أول مرحلة ثانوية في 2005",
+      "of": "a772b383",
+      "at": [
+        "covenant-day:stats[2].note"
+      ]
+    },
+    {
+      "t": "متوسط حجم الصف",
+      "of": "4bee83e1",
+      "at": [
+        "covenant-day:stats[3].label",
+        "davidson-day:stats[3].label",
+        "carmel-christian:stats[3].label"
+      ]
+    },
+    {
+      "t": "معظم صفوف المرحلتين المتوسطة والثانوية",
+      "of": "1fb29642",
+      "at": [
+        "covenant-day:stats[3].note"
+      ]
+    },
+    {
+      "t": "كان لدى Covenant Day عدد 1,052 طالبًا، من Junior Kindergarten حتى الصف 12، في 30 يونيو 2026. ومتوسط نسبة الطلاب إلى المعلّمين فيها 6:1-11:1.",
+      "of": "8c2a4709",
+      "at": [
+        "covenant-day:size.headline"
+      ]
+    },
+    {
+      "t": "من Junior Kindergarten حتى الصف 12، في 30 يونيو 2026، من التقرير السنوي للمدرسة لعام 2025–26.",
+      "of": "80f24075",
+      "at": [
+        "covenant-day:size.cells[0].text"
+      ]
+    },
+    {
+      "t": "طلاب High School",
+      "of": "3b826c3d",
+      "at": [
+        "covenant-day:size.cells[1].title",
+        "carmel-christian:size.cells[1].title"
+      ]
+    },
+    {
+      "t": "لا تنشر المدرسة عدد الطلاب المسجّلين في هذه الصفوف.",
+      "of": "6eefeebb",
+      "at": [
+        "covenant-day:size.cells[2].text",
+        "carmel-christian:size.cells[2].text"
+      ]
+    },
+    {
+      "t": "متوسط نسبة الطلاب إلى المعلّمين في المدرسة. وهي ليست هي حجم الصف.",
+      "of": "34623861",
+      "at": [
+        "covenant-day:size.cells[3].text"
+      ]
+    },
+    {
+      "t": "متوسط حجم الصف، Junior Kindergarten",
+      "of": "5502232c",
+      "at": [
+        "covenant-day:size.cells[4].title"
+      ]
+    },
+    {
+      "t": "من صفحة أسئلة القبول في موقع المدرسة.",
+      "of": "083df05a",
+      "at": [
+        "covenant-day:size.cells[4].text"
+      ]
+    },
+    {
+      "t": "متوسط حجم الصف، Kindergarten",
+      "of": "a0da2e99",
+      "at": [
+        "covenant-day:size.cells[5].title"
+      ]
+    },
+    {
+      "t": "من الصفحة نفسها.",
+      "of": "cdf327d7",
+      "at": [
+        "covenant-day:size.cells[5].text",
+        "covenant-day:size.cells[6].text",
+        "covenant-day:size.cells[7].text"
+      ]
+    },
+    {
+      "t": "متوسط حجم الصف، الصفوف 1–3",
+      "of": "137850a8",
+      "at": [
+        "covenant-day:size.cells[6].title"
+      ]
+    },
+    {
+      "t": "متوسط حجم الصف، الصفوف 4–5",
+      "of": "43184659",
+      "at": [
+        "covenant-day:size.cells[7].title"
+      ]
+    },
+    {
+      "t": "متوسط حجم الصف، المرحلتان المتوسطة والثانوية",
+      "of": "97ad4f21",
+      "at": [
+        "covenant-day:size.cells[8].title"
+      ]
+    },
+    {
+      "t": "معظم الصفوف. يختلف الحجم حسب المادة والمستوى، وكثير من صفوف المرحلة الثانوية أصغر.",
+      "of": "039844f5",
+      "at": [
+        "covenant-day:size.cells[8].text"
+      ]
+    },
+    {
+      "t": "مدرسة محورها المسيح تُعِدّ للجامعة، وهي إحدى خدمات Christ Covenant Church (PCA).",
+      "of": "df2f842c",
+      "at": [
+        "covenant-day:size.cells[9].text"
+      ]
+    },
+    {
+      "t": "مبنى المرحلة الثانوية",
+      "of": "d1b18dc1",
+      "at": [
+        "covenant-day:size.cells[10].title"
+      ]
+    },
+    {
+      "t": "54,000 قدم مربع",
+      "of": "8567582d",
+      "at": [
+        "covenant-day:size.cells[10].value"
+      ]
+    },
+    {
+      "t": "افتُتح في 2016، وفيه مختبرات ودفيئة زراعية ومساحة للابتكار (makerspace) وجناح للإرشاد الجامعي.",
+      "of": "8b9d7f40",
+      "at": [
+        "covenant-day:size.cells[10].text"
+      ]
+    },
+    {
+      "t": "Warner Park",
+      "of": "e19cdf36",
+      "at": [
+        "covenant-day:size.cells[11].title",
+        "covenant-day:history.groups[0].entries[2].title"
+      ]
+    },
+    {
+      "t": "27 فدّانًا",
+      "of": "43ba5e00",
+      "at": [
+        "covenant-day:size.cells[11].value"
+      ]
+    },
+    {
+      "t": "ملاعب رياضية مقابل الحرم الرئيسي مباشرة.",
+      "of": "e87fa55c",
+      "at": [
+        "covenant-day:size.cells[11].text"
+      ]
+    },
+    {
+      "t": "لا تذكر المدرسة مساحة حرمها الرئيسي في Matthews.",
+      "of": "0777a894",
+      "at": [
+        "covenant-day:size.cells[12].text"
+      ]
+    },
+    {
+      "t": "لا تنشر المدرسة عدد خرّيجيها.",
+      "of": "bad4b107",
+      "at": [
+        "covenant-day:size.cells[14].text"
+      ]
+    },
+    {
+      "t": "البرنامج الدولي.",
+      "of": "906d69f3",
+      "at": [
+        "covenant-day:size.note.strong"
+      ]
+    },
+    {
+      "t": "درس في Covenant Day طلاب في المرحلة الثانوية من هايتي وفرنسا وألمانيا والصين وإثيوبيا والهندوراس ونيجيريا، وأقاموا مع أسر مضيفة خلال العام الدراسي.",
+      "of": "4c7c5abb",
+      "at": [
+        "covenant-day:size.note.text"
+      ]
+    },
+    {
+      "t": "كان لدى Covenant Day عدد 175 موظفًا بدوام كامل في 30 يونيو 2026. ويحمل أكثر من 83% من معلّمي المرحلة الثانوية فيها شهادة أعلى من البكالوريوس.",
+      "of": "1b58d509",
+      "at": [
+        "covenant-day:faculty.headline"
+      ]
+    },
+    {
+      "t": "الموظفون بدوام كامل",
+      "of": "ed1e36fb",
+      "at": [
+        "covenant-day:faculty.cells[0].title"
+      ]
+    },
+    {
+      "t": "المعلّمون والعاملون، في 30 يونيو 2026، من التقرير السنوي للمدرسة لعام 2025–26.",
+      "of": "38ed8209",
+      "at": [
+        "covenant-day:faculty.cells[0].text"
+      ]
+    },
+    {
+      "t": "معلّمو المرحلة الثانوية الحاملون لشهادات عليا",
+      "of": "9deddf31",
+      "at": [
+        "covenant-day:faculty.cells[2].title"
+      ]
+    },
+    {
+      "t": "المعلّمون الذين يحملون شهادة أعلى من البكالوريوس، من صفحة المرحلة الثانوية في موقع المدرسة.",
+      "of": "acfe254a",
+      "at": [
+        "covenant-day:faculty.cells[2].text"
+      ]
+    },
+    {
+      "t": "الشهادات العليا في Lower School وMiddle School",
+      "of": "975756ab",
+      "at": [
+        "covenant-day:faculty.cells[3].title"
+      ]
+    },
+    {
+      "t": "تذكر المدرسة هذه النسبة لمعلّمي المرحلة الثانوية فقط.",
+      "of": "aa398e5d",
+      "at": [
+        "covenant-day:faculty.cells[3].text"
+      ]
+    },
+    {
+      "t": "شهادات معلّمي المرحلة الثانوية",
+      "of": "db3a5f50",
+      "at": [
+        "covenant-day:faculty.cells[4].title"
+      ]
+    },
+    {
+      "t": "الجميع",
+      "of": "75afe364",
+      "at": [
+        "covenant-day:faculty.cells[4].value",
+        "covenant-day:faculty.cells[5].value"
+      ]
+    },
+    {
+      "t": "يحمل كل معلّم في المرحلة الثانوية شهادة بكالوريوس أو ماجستير، ويتلقّى تدريبًا كل سنة.",
+      "of": "db269adf",
+      "at": [
+        "covenant-day:faculty.cells[4].text"
+      ]
+    },
+    {
+      "t": "رخص التدريس",
+      "of": "c9bc3682",
+      "at": [
+        "covenant-day:faculty.cells[5].title"
+      ]
+    },
+    {
+      "t": "كل معلّم مرخَّص، أو يعمل على الحصول على رخصة، في المادة التي يدرّسها.",
+      "of": "edd73189",
+      "at": [
+        "covenant-day:faculty.cells[5].text"
+      ]
+    },
+    {
+      "t": "تعتمد مدرسةَ Covenant Day كلٌّ من Christian Schools International وSACS (التي أصبحت الآن AdvancED) وNational Council for Private School Accreditation. وMark Helmer هو مدير المدرسة الرابع (Head of School)، ويشرف عليها مجلس أمناء يعيّنه Christ Covenant Church.",
+      "of": "3fe3356f",
+      "at": [
+        "covenant-day:governance.headline"
+      ]
+    },
+    {
+      "t": "Christian Schools International",
+      "of": "55fedfcd",
+      "at": [
+        "covenant-day:governance.groups[0].entries[0].title"
+      ]
+    },
+    {
+      "t": "جمعية للمدارس المسيحية (CSI) تعتمد المدارس.",
+      "of": "8005b6fe",
+      "at": [
+        "covenant-day:governance.groups[0].entries[0].text"
+      ]
+    },
+    {
+      "t": "SACS، التي تذكر المدرسة أنها تُسمّى الآن AdvancED.",
+      "of": "b0aa8539",
+      "at": [
+        "covenant-day:governance.groups[0].entries[1].text"
+      ]
+    },
+    {
+      "t": "National Council for Private School Accreditation",
+      "of": "fdf94522",
+      "at": [
+        "covenant-day:governance.groups[0].entries[2].title"
+      ]
+    },
+    {
+      "t": "جهة وطنية (NCPSA) تعتمد المدارس الخاصة.",
+      "of": "5c6c8e5f",
+      "at": [
+        "covenant-day:governance.groups[0].entries[2].text"
+      ]
+    },
+    {
+      "t": "NCAIS وNASSP وNACCAP وNACAC وAssociation of Middle Level Educators، كما يذكرها الملف التعريفي للمدرسة لعام 2026–27.",
+      "of": "af423d08",
+      "at": [
+        "covenant-day:governance.groups[0].entries[3].text"
+      ]
+    },
+    {
+      "t": "Council on Educational Standards and Accountability",
+      "of": "b10e6d70",
+      "at": [
+        "covenant-day:governance.groups[0].entries[4].title"
+      ]
+    },
+    {
+      "t": "المدرسة مرشّحة للاعتماد (CESA).",
+      "of": "ba23448d",
+      "at": [
+        "covenant-day:governance.groups[0].entries[4].text"
+      ]
+    },
+    {
+      "t": "Mark Helmer، مدير المدرسة (Head of School)",
+      "of": "e3aa332a",
+      "at": [
+        "covenant-day:governance.groups[0].entries[5].title"
+      ]
+    },
+    {
+      "t": "مدير المدرسة الرابع. وخلال 27 عامًا في Covenant Day شغل أيضًا منصب مساعد مدير المدرسة، ومدير Lower School، ومعلّم فصل، ومساعد المدير الرياضي، ومدرّب.",
+      "of": "2f30adb6",
+      "at": [
+        "covenant-day:governance.groups[0].entries[5].text"
+      ]
+    },
+    {
+      "t": "Jason Klohr، Associate Head of School (نيابة إدارة المدرسة)",
+      "of": "88cc50a9",
+      "at": [
+        "covenant-day:governance.groups[0].entries[6].title"
+      ]
+    },
+    {
+      "t": "Britton Goodling، High School Interim Principal (الإدارة المؤقتة للمرحلة الثانوية)",
+      "of": "782ba7e8",
+      "at": [
+        "covenant-day:governance.groups[0].entries[7].title"
+      ]
+    },
+    {
+      "t": "Donna Deans، Middle School Principal (إدارة المرحلة المتوسطة)",
+      "of": "3c51ce57",
+      "at": [
+        "covenant-day:governance.groups[0].entries[8].title"
+      ]
+    },
+    {
+      "t": "مجلس الأمناء، 2026–2027",
+      "of": "eef2f7d9",
+      "at": [
+        "covenant-day:governance.groups[0].entries[9].title"
+      ]
+    },
+    {
+      "t": "يعيّن Session (مجلس الشيوخ) في Christ Covenant Church ما يصل إلى 15 أمينًا، لكلٍّ منهم فترة مدّتها ثلاث سنوات. ولا يعيّن المجلس سوى مدير/ة المدرسة. ورئاسة المجلس لـDrew Peterson، ونيابة الرئاسة لـBrandon Ruby، وأمانة السر لـCourtney Silver، وأمانة الصندوق لـJosh Grissom.",
+      "of": "3f9202d9",
+      "at": [
+        "covenant-day:governance.groups[0].entries[9].text"
+      ]
+    },
+    {
+      "t": "«رسالة Covenant Day School هي مساعدة الأسرة المسيحية من خلال تقديم تعليم يتّسم بالنظرة الكتابية إلى العالم والتميّز الأكاديمي، حتى يكون الطلاب مجهَّزين ليكونوا ملحًا ونورًا لمجد الله».",
+      "of": "1f42aa5c",
+      "at": [
+        "covenant-day:governance.groups[0].entries[10].text"
+      ]
+    },
+    {
+      "t": "كل فكر مأسور",
+      "of": "7fbb42b3",
+      "at": [
+        "covenant-day:governance.groups[0].entries[11].title"
+      ]
+    },
+    {
+      "t": "«نحن نأسر كل فكر إلى طاعة المسيح». من 2 كورنثوس 10:5.",
+      "of": "a57cdef6",
+      "at": [
+        "covenant-day:governance.groups[0].entries[11].text"
+      ]
+    },
+    {
+      "t": "الأزرق الكحلي",
+      "of": "767294f7",
+      "at": [
+        "covenant-day:governance.groups[0].entries[12].title"
+      ]
+    },
+    {
+      "t": "اللون الرئيسي للمدرسة. وتميمتها الأسد (Lion).",
+      "of": "cb3a774c",
+      "at": [
+        "covenant-day:governance.groups[0].entries[12].text"
+      ]
+    },
+    {
+      "t": "بلغت ميزانية التشغيل في Covenant Day لعام 2025–26 مبلغ $19,045,463. وبلغت التبرّعات في ذلك العام $3,398,164، وكانت أوقافها تحوي $8,384,504 في 30 يونيو 2026.",
+      "of": "0ab104e9",
+      "at": [
+        "covenant-day:finances.headline"
+      ]
+    },
+    {
+      "t": "ميزانية التشغيل",
+      "of": "e5e4aa59",
+      "at": [
+        "covenant-day:finances.cells[0].title"
+      ]
+    },
+    {
+      "t": "الإيرادات والنفقات لعام 2025–26، من التقرير السنوي للمدرسة.",
+      "of": "e8bd0312",
+      "at": [
+        "covenant-day:finances.cells[0].text"
+      ]
+    },
+    {
+      "t": "الرسوم الدراسية والرسوم الأخرى",
+      "of": "a7f7eb5f",
+      "at": [
+        "covenant-day:finances.cells[1].title"
+      ]
+    },
+    {
+      "t": "إجمالي الرسوم الدراسية والرسوم الأخرى في ميزانية 2025–26، قبل المساعدات المالية والخصومات.",
+      "of": "8cd1d829",
+      "at": [
+        "covenant-day:finances.cells[1].text"
+      ]
+    },
+    {
+      "t": "ما تغطّيه الرسوم الدراسية وإيرادات المدرسة",
+      "of": "fab7eba7",
+      "at": [
+        "covenant-day:finances.cells[2].title"
+      ]
+    },
+    {
+      "t": "حصة ميزانية التشغيل التي يغطّيها صافي الرسوم الدراسية وإيرادات المدرسة الأخرى.",
+      "of": "b658b754",
+      "at": [
+        "covenant-day:finances.cells[2].text"
+      ]
+    },
+    {
+      "t": "الفوائد والسحب من الوقف",
+      "of": "44098321",
+      "at": [
+        "covenant-day:finances.cells[3].title"
+      ]
+    },
+    {
+      "t": "إيرادات أخرى في ميزانية 2025–26.",
+      "of": "bb3c0641",
+      "at": [
+        "covenant-day:finances.cells[3].text"
+      ]
+    },
+    {
+      "t": "دعم الكنيسة",
+      "of": "972a288e",
+      "at": [
+        "covenant-day:finances.cells[4].title"
+      ]
+    },
+    {
+      "t": "الدعم المباشر من Christ Covenant Church في ميزانية 2025–26. وتموّل الكنيسة أيضًا بعض المباني التي يستخدمها الطلاب كل يوم وتتولّى صيانتها.",
+      "of": "07e2a694",
+      "at": [
+        "covenant-day:finances.cells[4].text"
+      ]
+    },
+    {
+      "t": "التبرّعات للميزانية",
+      "of": "a5349e47",
+      "at": [
+        "covenant-day:finances.cells[5].title"
+      ]
+    },
+    {
+      "t": "تبرّعات تدعم ميزانية التشغيل لعام 2025–26.",
+      "of": "a641398f",
+      "at": [
+        "covenant-day:finances.cells[5].text"
+      ]
+    },
+    {
+      "t": "رواتب الموظفين ومزاياهم والتكاليف المرتبطة بها في ميزانية 2025–26.",
+      "of": "854db6c8",
+      "at": [
+        "covenant-day:finances.cells[6].text"
+      ]
+    },
+    {
+      "t": "تكاليف الفصول الدراسية والتشغيل",
+      "of": "4447780c",
+      "at": [
+        "covenant-day:finances.cells[7].title"
+      ]
+    },
+    {
+      "t": "المناهج واحتياجات الفصول الدراسية والتقنية وتكاليف التشغيل الأخرى.",
+      "of": "09a79016",
+      "at": [
+        "covenant-day:finances.cells[7].text"
+      ]
+    },
+    {
+      "t": "المباني والمرافق",
+      "of": "44584914",
+      "at": [
+        "covenant-day:finances.cells[8].title"
+      ]
+    },
+    {
+      "t": "دعم المباني والمرافق في ميزانية 2025–26.",
+      "of": "b65e1961",
+      "at": [
+        "covenant-day:finances.cells[8].text"
+      ]
+    },
+    {
+      "t": "الرياضة وWarner Park",
+      "of": "dda4625e",
+      "at": [
+        "covenant-day:finances.cells[9].title"
+      ]
+    },
+    {
+      "t": "الرياضة وصيانة Warner Park في ميزانية 2025–26.",
+      "of": "256fd104",
+      "at": [
+        "covenant-day:finances.cells[9].text"
+      ]
+    },
+    {
+      "t": "الأوقاف",
+      "of": "2d320b2d",
+      "at": [
+        "covenant-day:finances.cells[10].title"
+      ]
+    },
+    {
+      "t": "الوقف أموال تستثمرها المدرسة وتسحب منها كل سنة. وهذه قيمة أوقاف المدرسة الثمانية المسمّاة في 30 يونيو 2026؛ ويموّل معظمها المنح الدراسية.",
+      "of": "a9f97e95",
+      "at": [
+        "covenant-day:finances.cells[10].text"
+      ]
+    },
+    {
+      "t": "Lions Fund",
+      "of": "b048e0cb",
+      "at": [
+        "covenant-day:finances.cells[11].title"
+      ]
+    },
+    {
+      "t": "الصندوق السنوي للمدرسة، ما قُدِّم له في 2025–26. وتذهب التبرّعات إلى أكبر احتياجات المدرسة.",
+      "of": "6c516b1d",
+      "at": [
+        "covenant-day:finances.cells[11].text"
+      ]
+    },
+    {
+      "t": "كل التبرّعات النقدية، 2025–26",
+      "of": "2aa23244",
+      "at": [
+        "covenant-day:finances.cells[12].title"
+      ]
+    },
+    {
+      "t": "كل تبرّع نقدي في ذلك العام، بما في ذلك حملة جمع التبرّعات للمباني (capital campaign).",
+      "of": "b2cdfa4b",
+      "at": [
+        "covenant-day:finances.cells[12].text"
+      ]
+    },
+    {
+      "t": "المتبرّعون، 2025–26",
+      "of": "c0a47270",
+      "at": [
+        "covenant-day:finances.cells[13].title"
+      ]
+    },
+    {
+      "t": "أولياء الأمور والأجداد والخرّيجون والعاملون وأعضاء المجلس والأصدقاء الذين تبرّعوا.",
+      "of": "1a87869f",
+      "at": [
+        "covenant-day:finances.cells[13].text"
+      ]
+    },
+    {
+      "t": "هدف حملة Forever Covenant",
+      "of": "c9074ff1",
+      "at": [
+        "covenant-day:finances.cells[14].title"
+      ]
+    },
+    {
+      "t": "حملة لجمع التبرّعات للمباني، لإعادة بناء Warner Park بمبنى رياضي (field house) ومضمار من ثمانية مسارات ومدرّجات للجمهور.",
+      "of": "02ecc11f",
+      "at": [
+        "covenant-day:finances.cells[14].text"
+      ]
+    },
+    {
+      "t": "$7.5 مليون",
+      "of": "ebd8c641",
+      "at": [
+        "covenant-day:finances.cells[15].value"
+      ]
+    },
+    {
+      "t": "ما جُمع نحو الهدف، كما تذكر صفحة الحملة.",
+      "of": "718cf5c3",
+      "at": [
+        "covenant-day:finances.cells[15].text"
+      ]
+    },
+    {
+      "t": "تبرّعات Warner Park، 2025–26",
+      "of": "6f7c3633",
+      "at": [
+        "covenant-day:finances.cells[16].title"
+      ]
+    },
+    {
+      "t": "المبالغ النقدية المقدَّمة للحملة في 2025–26.",
+      "of": "7ff5ca90",
+      "at": [
+        "covenant-day:finances.cells[16].text"
+      ]
+    },
+    {
+      "t": "افتُتحت Covenant Day في 1989 بعدد 149 طالبًا من Kindergarten حتى الصف 5. وافتُتحت أول مرحلة ثانوية فيها في 2005، ومبنى مرحلتها الثانوية الحالي في 2016.",
+      "of": "7cecbf51",
+      "at": [
+        "covenant-day:history.headline"
+      ]
+    },
+    {
+      "t": "افتتاح Covenant Day",
+      "of": "f5f07c3a",
+      "at": [
+        "covenant-day:history.groups[0].entries[0].title"
+      ]
+    },
+    {
+      "t": "يؤسّس Christ Covenant Church ومجموعة صغيرة من الرجال والنساء المدرسةَ بعشرة معلّمين بأجر، وعدد قليل من المتطوّعين، و149 طالبًا من Kindergarten حتى الصف 5.",
+      "of": "a498daa8",
+      "at": [
+        "covenant-day:history.groups[0].entries[0].text"
+      ]
+    },
+    {
+      "t": "Wilcox C Building",
+      "of": "c44fd9ba",
+      "at": [
+        "covenant-day:history.groups[0].entries[1].title"
+      ]
+    },
+    {
+      "t": "أول مبنى للمدرسة خاص بمرحلتها المتوسطة.",
+      "of": "522d3536",
+      "at": [
+        "covenant-day:history.groups[0].entries[1].text"
+      ]
+    },
+    {
+      "t": "إنشاء أول الملاعب. ويحمل المجمّع اسم Anne Warner، أول مدير/ة رياضي/ة في المدرسة.",
+      "of": "569f7a8c",
+      "at": [
+        "covenant-day:history.groups[0].entries[2].text"
+      ]
+    },
+    {
+      "t": "Lions Theater",
+      "of": "d0d0d29d",
+      "at": [
+        "covenant-day:history.groups[0].entries[3].title"
+      ]
+    },
+    {
+      "t": "إضافة المسرح إلى Wilcox C Building.",
+      "of": "28d7319a",
+      "at": [
+        "covenant-day:history.groups[0].entries[3].text"
+      ]
+    },
+    {
+      "t": "ملاعب التنس",
+      "of": "15630ade",
+      "at": [
+        "covenant-day:history.groups[0].entries[4].title"
+      ]
+    },
+    {
+      "t": "تبني المدرسة ملاعب التنس الخاصة بها.",
+      "of": "c2458f50",
+      "at": [
+        "covenant-day:history.groups[0].entries[4].text"
+      ]
+    },
+    {
+      "t": "افتتاح أول مرحلة ثانوية",
+      "of": "a3e3b663",
+      "at": [
+        "covenant-day:history.groups[0].entries[5].title"
+      ]
+    },
+    {
+      "t": "تُعقد في المبنى الذي أصبح الآن مبنى المرحلة المتوسطة.",
+      "of": "3ed452cf",
+      "at": [
+        "covenant-day:history.groups[0].entries[5].text"
+      ]
+    },
+    {
+      "t": "أول دفعة متخرّجة",
+      "of": "d5041bf9",
+      "at": [
+        "covenant-day:history.groups[0].entries[6].title"
+      ]
+    },
+    {
+      "t": "تتخرّج أول دفعة من المرحلة الثانوية.",
+      "of": "6f7cd0ef",
+      "at": [
+        "covenant-day:history.groups[0].entries[6].text"
+      ]
+    },
+    {
+      "t": "مساحات وملاعب جديدة",
+      "of": "d4052407",
+      "at": [
+        "covenant-day:history.groups[0].entries[7].title"
+      ]
+    },
+    {
+      "t": "يضيف Wilcox C Building توسعة إلى Fireplace Room (غرفة المدفأة) وجناحًا للموارد الأكاديمية (Academic Resources). ويحصل Warner Park على ملاعب للبيسبول وكرة القدم وللتدريب، وعلى جناح مظلّل للتنس.",
+      "of": "e0832e56",
+      "at": [
+        "covenant-day:history.groups[0].entries[7].text"
+      ]
+    },
+    {
+      "t": "Butterfly Garden (حديقة الفراشات)",
+      "of": "16729f35",
+      "at": [
+        "covenant-day:history.groups[0].entries[8].title"
+      ]
+    },
+    {
+      "t": "زراعة أول Butterfly Garden (حديقة الفراشات) خلف A Building.",
+      "of": "78829af8",
+      "at": [
+        "covenant-day:history.groups[0].entries[8].text"
+      ]
+    },
+    {
+      "t": "مبنى المرحلة الثانوية الحالي",
+      "of": "6df09d47",
+      "at": [
+        "covenant-day:history.groups[0].entries[9].title"
+      ]
+    },
+    {
+      "t": "يُفتتح المبنى، وتحصل Lower School على معدّات جديدة لساحة اللعب.",
+      "of": "7b14830a",
+      "at": [
+        "covenant-day:history.groups[0].entries[9].text"
+      ]
+    },
+    {
+      "t": "Covenant Field/Davis Track",
+      "of": "08fb9d9e",
+      "at": [
+        "covenant-day:history.groups[0].entries[10].title"
+      ]
+    },
+    {
+      "t": "ملعب ومضمار يوفّران لطلاب المرحلة المتوسطة مساحة للعب في الهواء الطلق، ومزيدًا من التربية البدنية في الخارج، ومكانًا للتدريب على ألعاب القوى.",
+      "of": "c4b04937",
+      "at": [
+        "covenant-day:history.groups[0].entries[10].text"
+      ]
+    },
+    {
+      "t": "قاعة العبادة والكورال",
+      "of": "df8f677e",
+      "at": [
+        "covenant-day:history.groups[0].entries[11].title"
+      ]
+    },
+    {
+      "t": "بدء البناء لتوسعة Wilcox C Building.",
+      "of": "a0213629",
+      "at": [
+        "covenant-day:history.groups[0].entries[11].text"
+      ]
+    },
+    {
+      "t": "Forever Covenant",
+      "of": "680cb9c0",
+      "at": [
+        "covenant-day:history.groups[0].entries[12].title"
+      ]
+    },
+    {
+      "t": "تطلق المدرسة المرحلة الأولى من حملة جمع التبرّعات للمباني، في Warner Park.",
+      "of": "f9aa1c9f",
+      "at": [
+        "covenant-day:history.groups[0].entries[12].text"
+      ]
+    },
+    {
+      "t": "The 1989 Society",
+      "of": "3efbf8c7",
+      "at": [
+        "covenant-day:history.groups[0].entries[13].title"
+      ]
+    },
+    {
+      "t": "دائرة المتبرّعين في المدرسة، وكان اسمها Leadership Circle ثم سُمّيت باسم سنة تأسيس المدرسة.",
+      "of": "0aca4efa",
+      "at": [
+        "covenant-day:history.groups[0].entries[13].text"
+      ]
+    },
+    {
+      "t": "المرافق الجديدة في Warner Park",
+      "of": "7c35ac99",
+      "at": [
+        "covenant-day:history.groups[0].entries[14].title"
+      ]
+    },
+    {
+      "t": "من المستهدف أن تكون جاهزة للاستخدام بحلول خريف 2027.",
+      "of": "cf73550f",
+      "at": [
+        "covenant-day:history.groups[0].entries[14].text"
+      ]
+    },
+    {
+      "t": "هدف مستهدف، وليس مشروعًا منجزًا.",
+      "of": "88156dfe",
+      "at": [
+        "covenant-day:history.groups[0].entries[14].muted"
+      ]
+    },
+    {
       "t": "من سن 2 حتى الصف 12",
       "of": "6a9f8bdf",
       "at": [
@@ -4961,14 +5881,6 @@
       "of": "2c7f2587",
       "at": [
         "davidson-day:stats[2].note"
-      ]
-    },
-    {
-      "t": "متوسط حجم الصف",
-      "of": "4bee83e1",
-      "at": [
-        "davidson-day:stats[3].label",
-        "carmel-christian:stats[3].label"
       ]
     },
     {
@@ -5548,24 +6460,10 @@
       ]
     },
     {
-      "t": "طلاب High School",
-      "of": "3b826c3d",
-      "at": [
-        "carmel-christian:size.cells[1].title"
-      ]
-    },
-    {
       "t": "طلاب Elementary School وMiddle School",
       "of": "c38b7b87",
       "at": [
         "carmel-christian:size.cells[2].title"
-      ]
-    },
-    {
-      "t": "لا تنشر المدرسة عدد الطلاب المسجّلين في هذه الصفوف.",
-      "of": "6eefeebb",
-      "at": [
-        "carmel-christian:size.cells[2].text"
       ]
     },
     {

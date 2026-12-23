@@ -4172,3 +4172,58 @@ ar; `audit:mobile` (all nine, 320–390px) and `audit:daterender`, scoped to the
 - **hi "Head of School":** Glance *स्कूल प्रमुख* beside the Faith file's *विद्यालय प्रमुख* on the
   same page.
 - **ht French drift:** *sansibilizasyon*, *agrandisman*, *patenarya*, *vitrin pou ekspozisyon*.
+
+### Covenant Day added (`addschoolglancecovenant`) — Phase 2, 2026-12-23
+
+Spliced into the existing work files with `i18n_splice_work.mjs`: School at a Glance 850 kept,
+**124 added**, 0 dropped per locale; College Support 2 replaced (the degree tile, `74%` → `83%`
+and its label); Financial Aid 5 added, 2 replaced (the narrowed tile label, the new note, box and
+tag, and Covenant's `meta` date line). Two Glance units, the mission quote (`1f42aa5c`) and
+`Endowments` (`2d320b2d`), have the same stamps as Covenant's Faith & Spiritual Life file, so each
+locale's shipped text was copied byte for byte. One translator per locale wrote a stamp→translation
+map for the other 129 units in its own scratch folder, applied centrally by `of` after a scan for
+every English figure, no bidi mark, no native digit and no foreign script. The three replaced
+units are minimal edits of the shipped translations; the `meta` line's new `22 Dec 2026` takes
+the same form as the line's two other dates in each locale.
+
+**Kept as published (in every locale):** `Council on Educational Standards and Accountability`
+and the other accreditor titles, `Forever Covenant`, `The 1989 Society` (the "The" kept, as
+`The Mill`) and the people's names. Inside prose every locale keeps Christ Covenant Church (PCA),
+Warner Park, Lions Fund, Lions Theater, Wilcox C Building, Covenant Field/Davis Track, Annual
+Report (glossed in most) and the association acronyms. `27 acres` follows the house words (ht
+`27 akr`, as the other Glance schools; es and fr keep `27 acres`, the same word, a KEEP like
+`117 acres`). `6:1-11:1` and `20-22` keep the school's hyphen.
+
+**Prescribed forms:** "a ministry of Christ Covenant Church (PCA)", the Session's appointment of
+trustees and Head of School follow each locale's Covenant Faith & Spiritual Life file. The motto is
+translated as a quote, with `2 Corinthians 10:5` in each locale's book name and the digits kept
+(fa `رسالهٔ 2 قرنتیان`, ar `2 كورنثوس`). "Base discounts" are tuition discounts in every locale,
+and "capital campaign" is fundraising for buildings. No role takes a gender from a first name:
+the board officers and Anne Warner (first athletic director) are written as functions where the
+language forces gender (it first wrote *segretario* and *direttrice*; now *la segreteria a…* and
+*la prima persona a dirigere lo sport*). Mark Helmer takes the English "he".
+
+**Caught at the checks (`i18n:leaks`):** bn kept `Board of Trustees, 2026–2027` in English where
+the other eight translated it; now `ট্রাস্টি বোর্ড, 2026–2027`, the form of its `2026–27` title.
+
+**Checks:** `check_figures.py` (three topics) and `check:sepdrift` clean in all nine;
+`check:digits` 1,179 units, 0 to review; `check:runtime`, `check:live` (red in Phase 1 by
+design, green after the splice), `check:dates`, `check:moneytext`, `check:fr`, `check:fa`,
+`check:hi`, `check:bidi`, `check:currency`, `check:money` and `check:spans` pass.
+`check_work_integrity.mjs` counts the splice growth and the two replaced College Support stamps
+(6 per locale) as violations, as every earlier splice did. Real Chrome (headless), every Glance
+card open, in all nine locales (es, hi, fa, fr, it, te at 1280; fa, ar, bn, ht at 390): five
+cards, 0 overflow, no verify text, no debt text, College Support shows 83%, and 0 of 18 year
+spans drawn out of order in fa and ar.
+
+**Soft spots for a native reviewer:**
+- **"a degree beyond a bachelor's":** fr *diplôme supérieur à la licence (bachelor’s)* replaced the
+  shipped tile's *troisième cycle*, which reads as a doctorate; ht *lisans* for bachelor's, so the
+  teaching license is *pèmi pou anseye*.
+- **"All" (two cells):** fa *همه*, ar *الجميع*, te *అందరూ*: bare under the cell titles.
+- **The motto** is the translators' own wording, not a quoted Bible edition (fr follows Segond).
+- **"adds to its Fireplace Room"** is ambiguous in the English; fa, ht and te read it as the room
+  being enlarged.
+- **hi "Head of School":** *विद्यालय प्रमुख* here (the Faith file's word) beside Carmel's Glance
+  *स्कूल प्रमुख*; ar *مدير/ة المدرسة* (Faith) beside Carmel's *رئيس المدرسة*.
+- **"capital campaign":** bn *ভবন ও স্থাপনা নির্মাণের তহবিল সংগ্রহ অভিযান* is long.

@@ -14,6 +14,7 @@
         "charlotte-catholic:stats[0].label",
         "charlotte-country-day:stats[0].label",
         "cannon:stats[0].label",
+        "covenant-day:stats[0].label",
         "davidson-day:stats[0].label",
         "carmel-christian:stats[0].label"
       ],
@@ -34,6 +35,7 @@
       "at": [
         "providence-day:stats[1].label",
         "charlotte-latin:stats[1].label",
+        "covenant-day:stats[1].label",
         "davidson-day:stats[1].label",
         "carmel-christian:stats[1].label"
       ],
@@ -102,6 +104,7 @@
         "charlotte-catholic:size.cells[0].title",
         "charlotte-country-day:size.cells[0].title",
         "cannon:size.cells[0].title",
+        "covenant-day:size.cells[0].title",
         "davidson-day:size.cells[0].title",
         "carmel-christian:size.cells[0].title"
       ],
@@ -177,6 +180,7 @@
         "providence-day:size.cells[4].title",
         "charlotte-latin:size.cells[3].title",
         "charlotte-christian:size.cells[4].title",
+        "covenant-day:size.cells[3].title",
         "davidson-day:size.cells[3].title",
         "carmel-christian:size.cells[3].title"
       ],
@@ -231,6 +235,7 @@
         "charlotte-christian:size.cells[6].title",
         "charlotte-catholic:size.cells[4].title",
         "cannon:size.cells[5].title",
+        "covenant-day:size.cells[9].title",
         "davidson-day:size.cells[6].title",
         "carmel-christian:size.cells[5].title"
       ],
@@ -261,6 +266,7 @@
         "charlotte-latin:size.cells[6].title",
         "charlotte-christian:size.cells[7].title",
         "cannon:size.cells[6].title",
+        "covenant-day:size.cells[12].title",
         "davidson-day:size.cells[7].title",
         "carmel-christian:size.cells[11].title"
       ],
@@ -325,6 +331,7 @@
         "charlotte-catholic:size.cells[7].title",
         "charlotte-country-day:size.cells[10].title",
         "cannon:size.cells[10].title",
+        "covenant-day:size.cells[13].title",
         "davidson-day:size.cells[10].title",
         "carmel-christian:size.cells[8].title"
       ],
@@ -345,7 +352,8 @@
         "providence-day:size.cells[12].title",
         "charlotte-latin:size.cells[8].title",
         "charlotte-catholic:size.cells[8].title",
-        "cannon:size.cells[11].title"
+        "cannon:size.cells[11].title",
+        "covenant-day:size.cells[14].title"
       ],
       "t": "Ansyen elèv"
     },
@@ -511,6 +519,7 @@
         "charlotte-catholic:faculty.cells[3].title",
         "charlotte-country-day:faculty.cells[6].title",
         "cannon:faculty.cells[4].title",
+        "covenant-day:faculty.cells[6].title",
         "davidson-day:faculty.cells[3].title",
         "carmel-christian:faculty.cells[3].title"
       ],
@@ -577,6 +586,7 @@
         "providence-day:governance.groups[0].entries[1].title",
         "charlotte-christian:governance.groups[0].entries[1].title",
         "charlotte-country-day:governance.groups[0].entries[0].title",
+        "covenant-day:governance.groups[0].entries[1].title",
         "davidson-day:governance.groups[0].entries[0].title"
       ],
       "t": "Southern Association of Colleges and Schools"
@@ -702,6 +712,7 @@
         "charlotte-catholic:governance.groups[0].entries[8].title",
         "charlotte-country-day:governance.groups[0].entries[6].title",
         "cannon:governance.groups[0].entries[7].title",
+        "covenant-day:governance.groups[0].entries[10].title",
         "davidson-day:governance.groups[0].entries[8].title",
         "carmel-christian:governance.groups[0].entries[9].title"
       ],
@@ -1133,6 +1144,7 @@
         "charlotte-latin:stats[2].label",
         "charlotte-christian:stats[2].label",
         "cannon:stats[3].label",
+        "covenant-day:stats[2].label",
         "davidson-day:stats[2].label",
         "carmel-christian:stats[2].label"
       ],
@@ -1186,6 +1198,7 @@
         "charlotte-latin:size.cells[2].title",
         "charlotte-country-day:size.cells[2].title",
         "cannon:size.cells[2].title",
+        "covenant-day:size.cells[2].title",
         "davidson-day:size.cells[2].title"
       ],
       "t": "Elèv Lower School ak Middle School"
@@ -1259,6 +1272,7 @@
         "charlotte-latin:size.cells[7].text",
         "charlotte-catholic:size.cells[7].text",
         "cannon:size.cells[10].text",
+        "covenant-day:size.cells[13].text",
         "davidson-day:size.cells[10].text",
         "carmel-christian:size.cells[8].text"
       ],
@@ -2082,7 +2096,8 @@
       "text": "JK–12",
       "of": "12658e2c",
       "at": [
-        "charlotte-christian:size.cells[6].value"
+        "charlotte-christian:size.cells[6].value",
+        "covenant-day:size.cells[9].value"
       ],
       "t": "JK–12"
     },
@@ -2189,6 +2204,7 @@
         "charlotte-christian:faculty.cells[1].title",
         "charlotte-catholic:faculty.cells[2].title",
         "cannon:faculty.cells[3].title",
+        "covenant-day:faculty.cells[1].title",
         "davidson-day:faculty.cells[1].title"
       ],
       "t": "Pwofesè"
@@ -2197,7 +2213,8 @@
       "text": "The school does not say how many of its employees teach.",
       "of": "3a9e742f",
       "at": [
-        "charlotte-christian:faculty.cells[1].text"
+        "charlotte-christian:faculty.cells[1].text",
+        "covenant-day:faculty.cells[1].text"
       ],
       "t": "Lekòl la pa di konbyen nan anplwaye li yo ki anseye."
     },
@@ -2291,6 +2308,7 @@
       "at": [
         "charlotte-christian:governance.groups[0].entries[3].title",
         "cannon:governance.groups[0].entries[1].title",
+        "covenant-day:governance.groups[0].entries[3].title",
         "davidson-day:governance.groups[0].entries[2].title",
         "carmel-christian:governance.groups[0].entries[2].title"
       ],
@@ -2466,6 +2484,7 @@
       "of": "d1939632",
       "at": [
         "charlotte-christian:finances.cells[4].title",
+        "covenant-day:finances.cells[6].title",
         "carmel-christian:finances.cells[2].title"
       ],
       "t": "Salè ak avantaj"
@@ -3099,6 +3118,7 @@
       "at": [
         "charlotte-catholic:faculty.cells[3].text",
         "cannon:faculty.cells[4].text",
+        "covenant-day:faculty.cells[6].text",
         "davidson-day:faculty.cells[3].text",
         "carmel-christian:faculty.cells[3].text"
       ],
@@ -3318,7 +3338,8 @@
       "text": "$10.5 million",
       "of": "3cef558b",
       "at": [
-        "charlotte-catholic:finances.cells[0].value"
+        "charlotte-catholic:finances.cells[0].value",
+        "covenant-day:finances.cells[14].value"
       ],
       "t": "$10.5 milyon"
     },
@@ -3334,7 +3355,8 @@
       "text": "Raised so far",
       "of": "f01e7758",
       "at": [
-        "charlotte-catholic:finances.cells[1].title"
+        "charlotte-catholic:finances.cells[1].title",
+        "covenant-day:finances.cells[15].title"
       ],
       "t": "Sa yo ranmase jiskaprezan"
     },
@@ -3872,6 +3894,7 @@
       "at": [
         "charlotte-country-day:size.cells[1].text",
         "cannon:size.cells[1].text",
+        "covenant-day:size.cells[1].text",
         "carmel-christian:size.cells[1].text"
       ],
       "t": "Elèv nan grad 9–12, dapre pwofil 2026–27 lekòl la."
@@ -5633,6 +5656,1030 @@
       "t": "Adopte an 2008. Deviz la chita sou misyon an ak sis valè fondamantal: Kouraj, Entegrite, Pasyon, Respè, Travay an Ekip ak Bonte."
     },
     {
+      "text": "junior kindergarten through grade 12, June 30, 2026",
+      "of": "3a1029f6",
+      "at": [
+        "covenant-day:stats[0].note"
+      ],
+      "t": "depi junior kindergarten rive nan 12yèm ane, 30 jen 2026"
+    },
+    {
+      "text": "the school’s average student-to-teacher ratio",
+      "of": "5eff4d32",
+      "at": [
+        "covenant-day:stats[1].note"
+      ],
+      "t": "rapò mwayen elèv/pwofesè lekòl la"
+    },
+    {
+      "text": "the first high school opened in 2005",
+      "of": "a772b383",
+      "at": [
+        "covenant-day:stats[2].note"
+      ],
+      "t": "premye High School la te louvri an 2005"
+    },
+    {
+      "text": "average class size",
+      "of": "4bee83e1",
+      "at": [
+        "covenant-day:stats[3].label",
+        "davidson-day:stats[3].label",
+        "carmel-christian:stats[3].label"
+      ],
+      "t": "gwosè klas mwayen"
+    },
+    {
+      "text": "most middle and high school classes",
+      "of": "1fb29642",
+      "at": [
+        "covenant-day:stats[3].note"
+      ],
+      "t": "pifò klas Middle School ak High School"
+    },
+    {
+      "text": "Covenant Day had 1,052 students, from junior kindergarten through grade 12, on June 30, 2026. Its average student-to-teacher ratio is 6:1-11:1.",
+      "of": "8c2a4709",
+      "at": [
+        "covenant-day:size.headline"
+      ],
+      "t": "Covenant Day te gen 1,052 elèv, depi junior kindergarten rive nan 12yèm ane, nan dat 30 jen 2026. Rapò mwayen elèv/pwofesè li se 6:1-11:1."
+    },
+    {
+      "text": "Junior kindergarten through grade 12, on June 30, 2026, from the school’s 2025–26 Annual Report.",
+      "of": "80f24075",
+      "at": [
+        "covenant-day:size.cells[0].text"
+      ],
+      "t": "Depi junior kindergarten rive nan 12yèm ane, nan dat 30 jen 2026, dapre Annual Report (rapò anyèl) 2025–26 lekòl la."
+    },
+    {
+      "text": "High School students",
+      "of": "3b826c3d",
+      "at": [
+        "covenant-day:size.cells[1].title",
+        "carmel-christian:size.cells[1].title"
+      ],
+      "t": "Elèv High School"
+    },
+    {
+      "text": "The school does not publish enrollment for these grades.",
+      "of": "6eefeebb",
+      "at": [
+        "covenant-day:size.cells[2].text",
+        "carmel-christian:size.cells[2].text"
+      ],
+      "t": "Lekòl la pa pibliye kantite elèv ki enskri nan grad sa yo."
+    },
+    {
+      "text": "The school’s average student-to-teacher ratio. This is not the same as class size.",
+      "of": "34623861",
+      "at": [
+        "covenant-day:size.cells[3].text"
+      ],
+      "t": "Rapò mwayen elèv/pwofesè lekòl la. Sa pa menm bagay ak gwosè klas."
+    },
+    {
+      "text": "Average class size, junior kindergarten",
+      "of": "5502232c",
+      "at": [
+        "covenant-day:size.cells[4].title"
+      ],
+      "t": "Gwosè klas mwayen, junior kindergarten"
+    },
+    {
+      "text": "From the school’s admissions questions page.",
+      "of": "083df05a",
+      "at": [
+        "covenant-day:size.cells[4].text"
+      ],
+      "t": "Dapre paj kesyon sou admisyon lekòl la."
+    },
+    {
+      "text": "Average class size, kindergarten",
+      "of": "a0da2e99",
+      "at": [
+        "covenant-day:size.cells[5].title"
+      ],
+      "t": "Gwosè klas mwayen, kindergarten"
+    },
+    {
+      "text": "From the same page.",
+      "of": "cdf327d7",
+      "at": [
+        "covenant-day:size.cells[5].text",
+        "covenant-day:size.cells[6].text",
+        "covenant-day:size.cells[7].text"
+      ],
+      "t": "Dapre menm paj la."
+    },
+    {
+      "text": "Average class size, grades 1–3",
+      "of": "137850a8",
+      "at": [
+        "covenant-day:size.cells[6].title"
+      ],
+      "t": "Gwosè klas mwayen, klas 1–3"
+    },
+    {
+      "text": "Average class size, grades 4–5",
+      "of": "43184659",
+      "at": [
+        "covenant-day:size.cells[7].title"
+      ],
+      "t": "Gwosè klas mwayen, klas 4–5"
+    },
+    {
+      "text": "Average class size, middle and high school",
+      "of": "97ad4f21",
+      "at": [
+        "covenant-day:size.cells[8].title"
+      ],
+      "t": "Gwosè klas mwayen, Middle School ak High School"
+    },
+    {
+      "text": "Most classes. Size depends on the subject and level, and many high school classes are smaller.",
+      "of": "039844f5",
+      "at": [
+        "covenant-day:size.cells[8].text"
+      ],
+      "t": "Pifò klas yo. Gwosè a depann de matyè a ak nivo a, epi anpil klas High School pi piti."
+    },
+    {
+      "text": "A Christ-centered, college-prep school and a ministry of Christ Covenant Church (PCA).",
+      "of": "df2f842c",
+      "at": [
+        "covenant-day:size.cells[9].text"
+      ],
+      "t": "Yon lekòl ki santre sou Kris, ki prepare elèv pou inivèsite, epi yon ministè Christ Covenant Church (PCA)."
+    },
+    {
+      "text": "High school building",
+      "of": "d1b18dc1",
+      "at": [
+        "covenant-day:size.cells[10].title"
+      ],
+      "t": "Batiman High School la"
+    },
+    {
+      "text": "54,000 square feet",
+      "of": "8567582d",
+      "at": [
+        "covenant-day:size.cells[10].value"
+      ],
+      "t": "54,000 pye kare"
+    },
+    {
+      "text": "Opened in 2016, with labs, a greenhouse, a makerspace and a college guidance suite.",
+      "of": "8b9d7f40",
+      "at": [
+        "covenant-day:size.cells[10].text"
+      ],
+      "t": "Li louvri an 2016, ak laboratwa, yon sè pou plant (greenhouse), yon makerspace (atelye kreyasyon) ak yon espas pou oryantasyon inivèsite."
+    },
+    {
+      "text": "Warner Park",
+      "of": "e19cdf36",
+      "at": [
+        "covenant-day:size.cells[11].title",
+        "covenant-day:history.groups[0].entries[2].title"
+      ],
+      "t": "Warner Park"
+    },
+    {
+      "text": "27 acres",
+      "of": "43ba5e00",
+      "at": [
+        "covenant-day:size.cells[11].value"
+      ],
+      "t": "27 akr"
+    },
+    {
+      "text": "Athletic fields directly across from the main campus.",
+      "of": "e87fa55c",
+      "at": [
+        "covenant-day:size.cells[11].text"
+      ],
+      "t": "Teren espò ki chita dirèkteman anfas kanpis prensipal la."
+    },
+    {
+      "text": "The school does not give the size of its main campus in Matthews.",
+      "of": "0777a894",
+      "at": [
+        "covenant-day:size.cells[12].text"
+      ],
+      "t": "Lekòl la pa bay gwosè kanpis prensipal li nan Matthews."
+    },
+    {
+      "text": "The school does not publish how many graduates it has.",
+      "of": "bad4b107",
+      "at": [
+        "covenant-day:size.cells[14].text"
+      ],
+      "t": "Lekòl la pa pibliye konbyen moun ki gradye nan lekòl la."
+    },
+    {
+      "text": "International Program.",
+      "of": "906d69f3",
+      "at": [
+        "covenant-day:size.note.strong"
+      ],
+      "t": "Pwogram Entènasyonal."
+    },
+    {
+      "text": "High school students from Haiti, France, Germany, China, Ethiopia, Honduras and Nigeria have studied at Covenant Day, living with host families during the school year.",
+      "of": "4c7c5abb",
+      "at": [
+        "covenant-day:size.note.text"
+      ],
+      "t": "Elèv High School ki soti Ayiti, Lafrans, Almay, Lachin, Etyopi, Ondiras ak Nijerya te etidye nan Covenant Day, epi yo te viv lakay fanmi akèy pandan ane lekòl la."
+    },
+    {
+      "text": "Covenant Day had 175 full-time employees on June 30, 2026. Over 83% of its high school teachers hold a degree beyond a bachelor’s.",
+      "of": "1b58d509",
+      "at": [
+        "covenant-day:faculty.headline"
+      ],
+      "t": "Covenant Day te gen 175 anplwaye aplentan nan dat 30 jen 2026. Plis pase 83% nan pwofesè High School li yo gen yon diplòm ki pi wo pase lisans (bachelor)."
+    },
+    {
+      "text": "Full-time employees",
+      "of": "ed1e36fb",
+      "at": [
+        "covenant-day:faculty.cells[0].title"
+      ],
+      "t": "Anplwaye aplentan"
+    },
+    {
+      "text": "Teachers and staff, on June 30, 2026, from the school’s 2025–26 Annual Report.",
+      "of": "38ed8209",
+      "at": [
+        "covenant-day:faculty.cells[0].text"
+      ],
+      "t": "Pwofesè ak anplwaye, nan dat 30 jen 2026, dapre Annual Report 2025–26 lekòl la."
+    },
+    {
+      "text": "High school teachers with advanced degrees",
+      "of": "9deddf31",
+      "at": [
+        "covenant-day:faculty.cells[2].title"
+      ],
+      "t": "Pwofesè High School ki gen diplòm avanse"
+    },
+    {
+      "text": "Teachers holding a degree beyond a bachelor’s, from the school’s High School page.",
+      "of": "acfe254a",
+      "at": [
+        "covenant-day:faculty.cells[2].text"
+      ],
+      "t": "Pwofesè ki gen yon diplòm ki pi wo pase lisans, dapre paj High School lekòl la."
+    },
+    {
+      "text": "Lower and Middle School advanced degrees",
+      "of": "975756ab",
+      "at": [
+        "covenant-day:faculty.cells[3].title"
+      ],
+      "t": "Diplòm avanse nan Lower School ak Middle School"
+    },
+    {
+      "text": "The school gives this share for high school teachers only.",
+      "of": "aa398e5d",
+      "at": [
+        "covenant-day:faculty.cells[3].text"
+      ],
+      "t": "Lekòl la bay pousantaj sa a pou pwofesè High School sèlman."
+    },
+    {
+      "text": "High school teachers’ degrees",
+      "of": "db3a5f50",
+      "at": [
+        "covenant-day:faculty.cells[4].title"
+      ],
+      "t": "Diplòm pwofesè High School yo"
+    },
+    {
+      "text": "All",
+      "of": "75afe364",
+      "at": [
+        "covenant-day:faculty.cells[4].value",
+        "covenant-day:faculty.cells[5].value"
+      ],
+      "t": "Tout"
+    },
+    {
+      "text": "Every high school teacher has a bachelor’s or master’s degree and takes training each year.",
+      "of": "db269adf",
+      "at": [
+        "covenant-day:faculty.cells[4].text"
+      ],
+      "t": "Chak pwofesè High School gen yon lisans oswa yon metriz, epi yo swiv fòmasyon chak ane."
+    },
+    {
+      "text": "Teaching licenses",
+      "of": "c9bc3682",
+      "at": [
+        "covenant-day:faculty.cells[5].title"
+      ],
+      "t": "Pèmi pou anseye"
+    },
+    {
+      "text": "Every teacher is licensed or working toward a license in the subject they teach.",
+      "of": "edd73189",
+      "at": [
+        "covenant-day:faculty.cells[5].text"
+      ],
+      "t": "Chak pwofesè gen pèmi pou anseye matyè li anseye a, oswa l ap travay pou l jwenn li."
+    },
+    {
+      "text": "Christian Schools International, SACS (now AdvancED) and the National Council for Private School Accreditation accredit Covenant Day. Mark Helmer is its fourth Head of School, and a Board of Trustees appointed by Christ Covenant Church oversees it.",
+      "of": "3fe3356f",
+      "at": [
+        "covenant-day:governance.headline"
+      ],
+      "t": "Christian Schools International, SACS (kounye a AdvancED) ak National Council for Private School Accreditation akredite Covenant Day. Mark Helmer se katriyèm Direktè Jeneral Lekòl la, epi yon Konsèy Administrasyon Christ Covenant Church nonmen siveye l."
+    },
+    {
+      "text": "Christian Schools International",
+      "of": "55fedfcd",
+      "at": [
+        "covenant-day:governance.groups[0].entries[0].title"
+      ],
+      "t": "Christian Schools International"
+    },
+    {
+      "text": "A Christian school association (CSI) that accredits schools.",
+      "of": "8005b6fe",
+      "at": [
+        "covenant-day:governance.groups[0].entries[0].text"
+      ],
+      "t": "Yon asosyasyon lekòl kretyen (CSI) ki akredite lekòl."
+    },
+    {
+      "text": "SACS, which the school notes is now called AdvancED.",
+      "of": "b0aa8539",
+      "at": [
+        "covenant-day:governance.groups[0].entries[1].text"
+      ],
+      "t": "SACS, lekòl la fè remake kounye a yo rele l AdvancED."
+    },
+    {
+      "text": "National Council for Private School Accreditation",
+      "of": "fdf94522",
+      "at": [
+        "covenant-day:governance.groups[0].entries[2].title"
+      ],
+      "t": "National Council for Private School Accreditation"
+    },
+    {
+      "text": "A national body (NCPSA) that accredits private schools.",
+      "of": "5c6c8e5f",
+      "at": [
+        "covenant-day:governance.groups[0].entries[2].text"
+      ],
+      "t": "Yon òganis nasyonal (NCPSA) ki akredite lekòl prive."
+    },
+    {
+      "text": "NCAIS, NASSP, NACCAP, NACAC and the Association of Middle Level Educators, as listed in its 2026–27 profile.",
+      "of": "af423d08",
+      "at": [
+        "covenant-day:governance.groups[0].entries[3].text"
+      ],
+      "t": "NCAIS, NASSP, NACCAP, NACAC ak Association of Middle Level Educators, jan pwofil 2026–27 lekòl la bay yo."
+    },
+    {
+      "text": "Council on Educational Standards and Accountability",
+      "of": "b10e6d70",
+      "at": [
+        "covenant-day:governance.groups[0].entries[4].title"
+      ],
+      "t": "Council on Educational Standards and Accountability"
+    },
+    {
+      "text": "The school is a candidate (CESA).",
+      "of": "ba23448d",
+      "at": [
+        "covenant-day:governance.groups[0].entries[4].text"
+      ],
+      "t": "Lekòl la se yon kandida (CESA)."
+    },
+    {
+      "text": "Mark Helmer, Head of School",
+      "of": "e3aa332a",
+      "at": [
+        "covenant-day:governance.groups[0].entries[5].title"
+      ],
+      "t": "Mark Helmer, Direktè Jeneral Lekòl la"
+    },
+    {
+      "text": "The school’s fourth Head of School. In 27 years at Covenant Day he has also been associate head of school, lower school principal, a classroom teacher, assistant athletic director and a coach.",
+      "of": "2f30adb6",
+      "at": [
+        "covenant-day:governance.groups[0].entries[5].text"
+      ],
+      "t": "Katriyèm Direktè Jeneral lekòl la. Pandan 27 ane nan Covenant Day, li te sèvi tou kòm direktè jeneral asosye, direktè Lower School, pwofesè nan sal klas, asistan direktè espò ak antrenè."
+    },
+    {
+      "text": "Jason Klohr, Associate Head of School",
+      "of": "88cc50a9",
+      "at": [
+        "covenant-day:governance.groups[0].entries[6].title"
+      ],
+      "t": "Jason Klohr, Direktè Jeneral Lekòl Asosye"
+    },
+    {
+      "text": "Britton Goodling, High School Interim Principal",
+      "of": "782ba7e8",
+      "at": [
+        "covenant-day:governance.groups[0].entries[7].title"
+      ],
+      "t": "Britton Goodling, Direktè Pwovizwa High School"
+    },
+    {
+      "text": "Donna Deans, Middle School Principal",
+      "of": "3c51ce57",
+      "at": [
+        "covenant-day:governance.groups[0].entries[8].title"
+      ],
+      "t": "Donna Deans, Direktè Middle School"
+    },
+    {
+      "text": "Board of Trustees, 2026–2027",
+      "of": "eef2f7d9",
+      "at": [
+        "covenant-day:governance.groups[0].entries[9].title"
+      ],
+      "t": "Konsèy Administrasyon, 2026–2027"
+    },
+    {
+      "text": "The Session (the elders) of Christ Covenant Church appoints up to 15 trustees, each for a three-year term. The board hires only the Head of School. Drew Peterson is chairman, Brandon Ruby vice chairman, Courtney Silver secretary and Josh Grissom treasurer.",
+      "of": "3f9202d9",
+      "at": [
+        "covenant-day:governance.groups[0].entries[9].text"
+      ],
+      "t": "Session an (ansyen yo) nan Christ Covenant Church nonmen jiska 15 manm konsèy administrasyon, chak pou yon manda twa an. Konsèy la anboche sèlman Direktè Jeneral Lekòl la. Drew Peterson se prezidan, Brandon Ruby vis-prezidan, Courtney Silver sekretè epi Josh Grissom trezorye."
+    },
+    {
+      "text": "“The mission of Covenant Day School is to assist the Christian family by providing an education marked by a biblical worldview and academic excellence so that students are equipped to be salt and light for God’s glory.”",
+      "of": "1f42aa5c",
+      "at": [
+        "covenant-day:governance.groups[0].entries[10].text"
+      ],
+      "t": "“Misyon Covenant Day School se ede fanmi kretyen an lè li bay yon edikasyon ki make pa yon vizyon biblik sou lemonn ak ekselans akademik, pou elèv yo ekipe pou yo sèl ak limyè pou glwa Bondye.”"
+    },
+    {
+      "text": "Every thought captive",
+      "of": "7fbb42b3",
+      "at": [
+        "covenant-day:governance.groups[0].entries[11].title"
+      ],
+      "t": "Chak panse prizonye"
+    },
+    {
+      "text": "“We are taking every thought captive to the obedience of Christ.” From 2 Corinthians 10:5.",
+      "of": "a57cdef6",
+      "at": [
+        "covenant-day:governance.groups[0].entries[11].text"
+      ],
+      "t": "“N ap fè chak panse tounen prizonye pou yo obeyi Kris.” Soti nan 2 Korentyen 10:5."
+    },
+    {
+      "text": "Navy blue",
+      "of": "767294f7",
+      "at": [
+        "covenant-day:governance.groups[0].entries[12].title"
+      ],
+      "t": "Ble maren"
+    },
+    {
+      "text": "The school’s main color. Its mascot is the Lion.",
+      "of": "cb3a774c",
+      "at": [
+        "covenant-day:governance.groups[0].entries[12].text"
+      ],
+      "t": "Koulè prensipal lekòl la. Maskòt li se Lyon an."
+    },
+    {
+      "text": "Covenant Day’s operating budget for 2025–26 was $19,045,463. Gifts that year came to $3,398,164, and its endowments held $8,384,504 on June 30, 2026.",
+      "of": "0ab104e9",
+      "at": [
+        "covenant-day:finances.headline"
+      ],
+      "t": "Bidjè fonksyònman Covenant Day pou 2025–26 te $19,045,463. Don ane sa a te rive $3,398,164, epi dotasyon li yo te gen $8,384,504 nan dat 30 jen 2026."
+    },
+    {
+      "text": "Operating budget",
+      "of": "e5e4aa59",
+      "at": [
+        "covenant-day:finances.cells[0].title"
+      ],
+      "t": "Bidjè fonksyònman"
+    },
+    {
+      "text": "Income and spending for 2025–26, from the school’s Annual Report.",
+      "of": "e8bd0312",
+      "at": [
+        "covenant-day:finances.cells[0].text"
+      ],
+      "t": "Revni ak depans pou 2025–26, dapre Annual Report lekòl la."
+    },
+    {
+      "text": "Tuition and fees",
+      "of": "a7f7eb5f",
+      "at": [
+        "covenant-day:finances.cells[1].title"
+      ],
+      "t": "Frè eskolè ak lòt frè"
+    },
+    {
+      "text": "Gross tuition and fees in the 2025–26 budget, before financial aid and discounts.",
+      "of": "8cd1d829",
+      "at": [
+        "covenant-day:finances.cells[1].text"
+      ],
+      "t": "Total brit frè eskolè ak lòt frè nan bidjè 2025–26 la, anvan èd finansye ak rabè."
+    },
+    {
+      "text": "Paid by tuition and school revenue",
+      "of": "fab7eba7",
+      "at": [
+        "covenant-day:finances.cells[2].title"
+      ],
+      "t": "Peye ak frè eskolè ak revni lekòl la"
+    },
+    {
+      "text": "The share of the operating budget paid by net tuition and other school revenue.",
+      "of": "b658b754",
+      "at": [
+        "covenant-day:finances.cells[2].text"
+      ],
+      "t": "Pati nan bidjè fonksyònman an ki peye ak frè eskolè nèt ak lòt revni lekòl la."
+    },
+    {
+      "text": "Interest and endowment draw",
+      "of": "44098321",
+      "at": [
+        "covenant-day:finances.cells[3].title"
+      ],
+      "t": "Enterè ak lajan yo tire nan dotasyon"
+    },
+    {
+      "text": "Other income in the 2025–26 budget.",
+      "of": "bb3c0641",
+      "at": [
+        "covenant-day:finances.cells[3].text"
+      ],
+      "t": "Lòt revni nan bidjè 2025–26 la."
+    },
+    {
+      "text": "Support from the church",
+      "of": "972a288e",
+      "at": [
+        "covenant-day:finances.cells[4].title"
+      ],
+      "t": "Sipò legliz la"
+    },
+    {
+      "text": "Christ Covenant Church’s direct support in the 2025–26 budget. The church also funds and keeps up some buildings students use every day.",
+      "of": "07e2a694",
+      "at": [
+        "covenant-day:finances.cells[4].text"
+      ],
+      "t": "Sipò dirèk Christ Covenant Church nan bidjè 2025–26 la. Legliz la finanse epi antretni kèk batiman elèv yo itilize chak jou tou."
+    },
+    {
+      "text": "Gifts to the budget",
+      "of": "a5349e47",
+      "at": [
+        "covenant-day:finances.cells[5].title"
+      ],
+      "t": "Don pou bidjè a"
+    },
+    {
+      "text": "Donations that support the 2025–26 operating budget.",
+      "of": "a641398f",
+      "at": [
+        "covenant-day:finances.cells[5].text"
+      ],
+      "t": "Don ki sipòte bidjè fonksyònman 2025–26 la."
+    },
+    {
+      "text": "Employee pay, benefits and related costs in the 2025–26 budget.",
+      "of": "854db6c8",
+      "at": [
+        "covenant-day:finances.cells[6].text"
+      ],
+      "t": "Salè anplwaye, avantaj ak lòt depans ki mache ak yo nan bidjè 2025–26 la."
+    },
+    {
+      "text": "Classroom and operating costs",
+      "of": "4447780c",
+      "at": [
+        "covenant-day:finances.cells[7].title"
+      ],
+      "t": "Depans sal klas ak fonksyònman"
+    },
+    {
+      "text": "Curriculum, classroom needs, technology and other operating costs.",
+      "of": "09a79016",
+      "at": [
+        "covenant-day:finances.cells[7].text"
+      ],
+      "t": "Pwogram etid, bezwen sal klas, teknoloji ak lòt depans fonksyònman."
+    },
+    {
+      "text": "Buildings and facilities",
+      "of": "44584914",
+      "at": [
+        "covenant-day:finances.cells[8].title"
+      ],
+      "t": "Batiman ak enstalasyon"
+    },
+    {
+      "text": "Support for buildings and facilities in the 2025–26 budget.",
+      "of": "b65e1961",
+      "at": [
+        "covenant-day:finances.cells[8].text"
+      ],
+      "t": "Sipò pou batiman ak enstalasyon nan bidjè 2025–26 la."
+    },
+    {
+      "text": "Athletics and Warner Park",
+      "of": "dda4625e",
+      "at": [
+        "covenant-day:finances.cells[9].title"
+      ],
+      "t": "Espò ak Warner Park"
+    },
+    {
+      "text": "Athletics and upkeep of Warner Park in the 2025–26 budget.",
+      "of": "256fd104",
+      "at": [
+        "covenant-day:finances.cells[9].text"
+      ],
+      "t": "Espò ak antretyen Warner Park nan bidjè 2025–26 la."
+    },
+    {
+      "text": "Endowments",
+      "of": "2d320b2d",
+      "at": [
+        "covenant-day:finances.cells[10].title"
+      ],
+      "t": "Dotasyon"
+    },
+    {
+      "text": "An endowment is money a school invests and draws on each year. This is the value of the school’s eight named endowments on June 30, 2026; most pay for scholarships.",
+      "of": "a9f97e95",
+      "at": [
+        "covenant-day:finances.cells[10].text"
+      ],
+      "t": "Yon dotasyon se lajan yon lekòl envesti epi li tire ladan l chak ane. Sa se valè uit dotasyon lekòl la, ki chak gen yon non, nan dat 30 jen 2026; pifò ladan yo peye pou bous etid."
+    },
+    {
+      "text": "Lions Fund",
+      "of": "b048e0cb",
+      "at": [
+        "covenant-day:finances.cells[11].title"
+      ],
+      "t": "Lions Fund"
+    },
+    {
+      "text": "The school’s annual fund, given in 2025–26. Gifts go to the school’s greatest needs.",
+      "of": "6c516b1d",
+      "at": [
+        "covenant-day:finances.cells[11].text"
+      ],
+      "t": "Fon anyèl lekòl la, sa yo te bay an 2025–26. Don yo ale pou pi gwo bezwen lekòl la."
+    },
+    {
+      "text": "All cash gifts, 2025–26",
+      "of": "2aa23244",
+      "at": [
+        "covenant-day:finances.cells[12].title"
+      ],
+      "t": "Tout don an lajan kach, 2025–26"
+    },
+    {
+      "text": "Every cash gift that year, including the capital campaign.",
+      "of": "b2cdfa4b",
+      "at": [
+        "covenant-day:finances.cells[12].text"
+      ],
+      "t": "Chak don an lajan kach ane sa a, ansanm ak kanpay pou batiman an (kanpay kapital)."
+    },
+    {
+      "text": "Donors, 2025–26",
+      "of": "c0a47270",
+      "at": [
+        "covenant-day:finances.cells[13].title"
+      ],
+      "t": "Donatè, 2025–26"
+    },
+    {
+      "text": "Parents, grandparents, alumni, staff, board members and friends who gave.",
+      "of": "1a87869f",
+      "at": [
+        "covenant-day:finances.cells[13].text"
+      ],
+      "t": "Paran, granparan, ansyen elèv, anplwaye, manm konsèy ak zanmi ki te bay."
+    },
+    {
+      "text": "Forever Covenant campaign goal",
+      "of": "c9074ff1",
+      "at": [
+        "covenant-day:finances.cells[14].title"
+      ],
+      "t": "Objektif kanpay Forever Covenant"
+    },
+    {
+      "text": "A capital campaign to rebuild Warner Park with a field house, an eight-lane track and stadium seating.",
+      "of": "02ecc11f",
+      "at": [
+        "covenant-day:finances.cells[14].text"
+      ],
+      "t": "Yon kanpay pou ranmase lajan pou batiman, pou rebati Warner Park ak yon field house (batiman espò), yon pis kous uit koulwa ak plas chita pou estad."
+    },
+    {
+      "text": "$7.5 million",
+      "of": "ebd8c641",
+      "at": [
+        "covenant-day:finances.cells[15].value"
+      ],
+      "t": "$7.5 milyon"
+    },
+    {
+      "text": "Raised toward the goal, as the campaign page reports.",
+      "of": "718cf5c3",
+      "at": [
+        "covenant-day:finances.cells[15].text"
+      ],
+      "t": "Lajan yo ranmase deja pou objektif la, dapre paj kanpay la."
+    },
+    {
+      "text": "Warner Park gifts, 2025–26",
+      "of": "6f7c3633",
+      "at": [
+        "covenant-day:finances.cells[16].title"
+      ],
+      "t": "Don pou Warner Park, 2025–26"
+    },
+    {
+      "text": "Cash given to the campaign in 2025–26.",
+      "of": "7ff5ca90",
+      "at": [
+        "covenant-day:finances.cells[16].text"
+      ],
+      "t": "Lajan kach yo bay pou kanpay la an 2025–26."
+    },
+    {
+      "text": "Covenant Day opened in 1989 with 149 students in kindergarten through grade 5. Its first high school opened in 2005, and its current high school building in 2016.",
+      "of": "7cecbf51",
+      "at": [
+        "covenant-day:history.headline"
+      ],
+      "t": "Covenant Day te louvri an 1989 ak 149 elèv depi kindergarten rive nan 5yèm ane. Premye High School li te louvri an 2005, epi batiman High School li genyen kounye a te louvri an 2016."
+    },
+    {
+      "text": "Covenant Day opens",
+      "of": "f5f07c3a",
+      "at": [
+        "covenant-day:history.groups[0].entries[0].title"
+      ],
+      "t": "Covenant Day louvri"
+    },
+    {
+      "text": "Christ Covenant Church and a small group of men and women start the school with ten paid teachers, a handful of volunteers and 149 students in kindergarten through grade 5.",
+      "of": "a498daa8",
+      "at": [
+        "covenant-day:history.groups[0].entries[0].text"
+      ],
+      "t": "Christ Covenant Church ak yon ti gwoup gason ak fanm kòmanse lekòl la ak dis pwofesè ki touche salè, kèk volontè ak 149 elèv depi kindergarten rive nan 5yèm ane."
+    },
+    {
+      "text": "Wilcox C Building",
+      "of": "c44fd9ba",
+      "at": [
+        "covenant-day:history.groups[0].entries[1].title"
+      ],
+      "t": "Wilcox C Building"
+    },
+    {
+      "text": "The school’s first building for its middle school.",
+      "of": "522d3536",
+      "at": [
+        "covenant-day:history.groups[0].entries[1].text"
+      ],
+      "t": "Premye batiman lekòl la pou Middle School li."
+    },
+    {
+      "text": "The first fields are built. The park is named for Anne Warner, the school’s first athletic director.",
+      "of": "569f7a8c",
+      "at": [
+        "covenant-day:history.groups[0].entries[2].text"
+      ],
+      "t": "Yo bati premye teren yo. Pak la pote non Anne Warner, premye direktè espò lekòl la."
+    },
+    {
+      "text": "Lions Theater",
+      "of": "d0d0d29d",
+      "at": [
+        "covenant-day:history.groups[0].entries[3].title"
+      ],
+      "t": "Lions Theater"
+    },
+    {
+      "text": "The theater is added to the Wilcox C Building.",
+      "of": "28d7319a",
+      "at": [
+        "covenant-day:history.groups[0].entries[3].text"
+      ],
+      "t": "Yo ajoute teyat la nan Wilcox C Building."
+    },
+    {
+      "text": "Tennis courts",
+      "of": "15630ade",
+      "at": [
+        "covenant-day:history.groups[0].entries[4].title"
+      ],
+      "t": "Teren tenis"
+    },
+    {
+      "text": "The school builds its tennis courts.",
+      "of": "c2458f50",
+      "at": [
+        "covenant-day:history.groups[0].entries[4].text"
+      ],
+      "t": "Lekòl la bati teren tenis li yo."
+    },
+    {
+      "text": "The first high school opens",
+      "of": "a3e3b663",
+      "at": [
+        "covenant-day:history.groups[0].entries[5].title"
+      ],
+      "t": "Premye High School la louvri"
+    },
+    {
+      "text": "It meets in what is now the middle school building.",
+      "of": "3ed452cf",
+      "at": [
+        "covenant-day:history.groups[0].entries[5].text"
+      ],
+      "t": "Li fèt nan batiman ki se Middle School la kounye a."
+    },
+    {
+      "text": "First graduating class",
+      "of": "d5041bf9",
+      "at": [
+        "covenant-day:history.groups[0].entries[6].title"
+      ],
+      "t": "Premye pwomosyon ki gradye"
+    },
+    {
+      "text": "The first class graduates from the high school.",
+      "of": "6f7cd0ef",
+      "at": [
+        "covenant-day:history.groups[0].entries[6].text"
+      ],
+      "t": "Premye pwomosyon an gradye nan High School la."
+    },
+    {
+      "text": "New space and fields",
+      "of": "d4052407",
+      "at": [
+        "covenant-day:history.groups[0].entries[7].title"
+      ],
+      "t": "Nouvo espas ak teren"
+    },
+    {
+      "text": "The Wilcox C Building adds to its Fireplace Room and an Academic Resources suite. Warner Park gains baseball, soccer and practice fields and a tennis pavilion.",
+      "of": "e0832e56",
+      "at": [
+        "covenant-day:history.groups[0].entries[7].text"
+      ],
+      "t": "Wilcox C Building agrandi Fireplace Room li (sal chemine a) epi li jwenn yon espas Academic Resources (resous akademik). Warner Park jwenn teren bezbòl, foutbòl ak pratik, ansanm ak yon pavilyon tenis."
+    },
+    {
+      "text": "Butterfly Garden",
+      "of": "16729f35",
+      "at": [
+        "covenant-day:history.groups[0].entries[8].title"
+      ],
+      "t": "Butterfly Garden (jaden papiyon)"
+    },
+    {
+      "text": "The first Butterfly Garden is planted behind the A Building.",
+      "of": "78829af8",
+      "at": [
+        "covenant-day:history.groups[0].entries[8].text"
+      ],
+      "t": "Yo plante premye Butterfly Garden (jaden papiyon) dèyè A Building."
+    },
+    {
+      "text": "The current high school building",
+      "of": "6df09d47",
+      "at": [
+        "covenant-day:history.groups[0].entries[9].title"
+      ],
+      "t": "Batiman High School kounye a"
+    },
+    {
+      "text": "It opens, and the lower school gets new playground equipment.",
+      "of": "7b14830a",
+      "at": [
+        "covenant-day:history.groups[0].entries[9].text"
+      ],
+      "t": "Li louvri, epi Lower School la jwenn nouvo ekipman pou lakou rekreyasyon."
+    },
+    {
+      "text": "Covenant Field/Davis Track",
+      "of": "08fb9d9e",
+      "at": [
+        "covenant-day:history.groups[0].entries[10].title"
+      ],
+      "t": "Covenant Field/Davis Track"
+    },
+    {
+      "text": "A field and track that give middle school students an outdoor play area, more outdoor PE and a practice space for track and field.",
+      "of": "c4b04937",
+      "at": [
+        "covenant-day:history.groups[0].entries[10].text"
+      ],
+      "t": "Yon teren ak yon pis kous ki bay elèv Middle School yo yon espas deyò pou jwe, plis edikasyon fizik (PE) deyò ak yon kote pou pratike atletis."
+    },
+    {
+      "text": "Worship and choir room",
+      "of": "df8f677e",
+      "at": [
+        "covenant-day:history.groups[0].entries[11].title"
+      ],
+      "t": "Sal adorasyon ak koral"
+    },
+    {
+      "text": "Construction begins on an addition to the Wilcox C Building.",
+      "of": "a0213629",
+      "at": [
+        "covenant-day:history.groups[0].entries[11].text"
+      ],
+      "t": "Konstriksyon kòmanse sou yon agrandisman Wilcox C Building."
+    },
+    {
+      "text": "Forever Covenant",
+      "of": "680cb9c0",
+      "at": [
+        "covenant-day:history.groups[0].entries[12].title"
+      ],
+      "t": "Forever Covenant"
+    },
+    {
+      "text": "The school launches the capital campaign’s first phase, at Warner Park.",
+      "of": "f9aa1c9f",
+      "at": [
+        "covenant-day:history.groups[0].entries[12].text"
+      ],
+      "t": "Lekòl la lanse premye faz kanpay pou batiman an, nan Warner Park."
+    },
+    {
+      "text": "The 1989 Society",
+      "of": "3efbf8c7",
+      "at": [
+        "covenant-day:history.groups[0].entries[13].title"
+      ],
+      "t": "The 1989 Society"
+    },
+    {
+      "text": "The school’s giving circle, renamed from the Leadership Circle for the year the school was founded.",
+      "of": "0aca4efa",
+      "at": [
+        "covenant-day:history.groups[0].entries[13].text"
+      ],
+      "t": "Sèk donatè lekòl la. Avan, li te rele Leadership Circle; yo chanje non li pou ane lekòl la te fonde a."
+    },
+    {
+      "text": "Warner Park’s new facilities",
+      "of": "7c35ac99",
+      "at": [
+        "covenant-day:history.groups[0].entries[14].title"
+      ],
+      "t": "Nouvo enstalasyon Warner Park yo"
+    },
+    {
+      "text": "Targeted to be ready for use by fall 2027.",
+      "of": "cf73550f",
+      "at": [
+        "covenant-day:history.groups[0].entries[14].text"
+      ],
+      "t": "Objektif la se pou yo pare pou itilize nan otòn 2027."
+    },
+    {
+      "text": "A target, not a finished project.",
+      "of": "88156dfe",
+      "at": [
+        "covenant-day:history.groups[0].entries[14].muted"
+      ],
+      "t": "Se yon objektif, se pa yon pwojè ki fini."
+    },
+    {
       "text": "age 2 through grade 12",
       "of": "6a9f8bdf",
       "at": [
@@ -5647,15 +6694,6 @@
         "davidson-day:stats[2].note"
       ],
       "t": "te louvri sou non Acclaim Academy of Davidson"
-    },
-    {
-      "text": "average class size",
-      "of": "4bee83e1",
-      "at": [
-        "davidson-day:stats[3].label",
-        "carmel-christian:stats[3].label"
-      ],
-      "t": "gwosè klas mwayen"
     },
     {
       "text": "students in a typical class",
@@ -6316,28 +7354,12 @@
       "t": "Depi kindergarten rive nan 12yèm ane, pou ane lekòl 2026–27 la."
     },
     {
-      "text": "High School students",
-      "of": "3b826c3d",
-      "at": [
-        "carmel-christian:size.cells[1].title"
-      ],
-      "t": "Elèv High School"
-    },
-    {
       "text": "Elementary and Middle School students",
       "of": "c38b7b87",
       "at": [
         "carmel-christian:size.cells[2].title"
       ],
       "t": "Elèv Elementary School ak Middle School"
-    },
-    {
-      "text": "The school does not publish enrollment for these grades.",
-      "of": "6eefeebb",
-      "at": [
-        "carmel-christian:size.cells[2].text"
-      ],
-      "t": "Lekòl la pa pibliye kantite elèv ki enskri nan grad sa yo."
     },
     {
       "text": "The school’s student-to-teacher ratio. This is not the same as class size.",

@@ -14,6 +14,7 @@
         "charlotte-catholic:stats[0].label",
         "charlotte-country-day:stats[0].label",
         "cannon:stats[0].label",
+        "covenant-day:stats[0].label",
         "davidson-day:stats[0].label",
         "carmel-christian:stats[0].label"
       ],
@@ -34,6 +35,7 @@
       "at": [
         "providence-day:stats[1].label",
         "charlotte-latin:stats[1].label",
+        "covenant-day:stats[1].label",
         "davidson-day:stats[1].label",
         "carmel-christian:stats[1].label"
       ],
@@ -102,6 +104,7 @@
         "charlotte-catholic:size.cells[0].title",
         "charlotte-country-day:size.cells[0].title",
         "cannon:size.cells[0].title",
+        "covenant-day:size.cells[0].title",
         "davidson-day:size.cells[0].title",
         "carmel-christian:size.cells[0].title"
       ],
@@ -177,6 +180,7 @@
         "providence-day:size.cells[4].title",
         "charlotte-latin:size.cells[3].title",
         "charlotte-christian:size.cells[4].title",
+        "covenant-day:size.cells[3].title",
         "davidson-day:size.cells[3].title",
         "carmel-christian:size.cells[3].title"
       ],
@@ -231,6 +235,7 @@
         "charlotte-christian:size.cells[6].title",
         "charlotte-catholic:size.cells[4].title",
         "cannon:size.cells[5].title",
+        "covenant-day:size.cells[9].title",
         "davidson-day:size.cells[6].title",
         "carmel-christian:size.cells[5].title"
       ],
@@ -261,6 +266,7 @@
         "charlotte-latin:size.cells[6].title",
         "charlotte-christian:size.cells[7].title",
         "cannon:size.cells[6].title",
+        "covenant-day:size.cells[12].title",
         "davidson-day:size.cells[7].title",
         "carmel-christian:size.cells[11].title"
       ],
@@ -325,6 +331,7 @@
         "charlotte-catholic:size.cells[7].title",
         "charlotte-country-day:size.cells[10].title",
         "cannon:size.cells[10].title",
+        "covenant-day:size.cells[13].title",
         "davidson-day:size.cells[10].title",
         "carmel-christian:size.cells[8].title"
       ],
@@ -345,7 +352,8 @@
         "providence-day:size.cells[12].title",
         "charlotte-latin:size.cells[8].title",
         "charlotte-catholic:size.cells[8].title",
-        "cannon:size.cells[11].title"
+        "cannon:size.cells[11].title",
+        "covenant-day:size.cells[14].title"
       ],
       "t": "Ex studenti"
     },
@@ -511,6 +519,7 @@
         "charlotte-catholic:faculty.cells[3].title",
         "charlotte-country-day:faculty.cells[6].title",
         "cannon:faculty.cells[4].title",
+        "covenant-day:faculty.cells[6].title",
         "davidson-day:faculty.cells[3].title",
         "carmel-christian:faculty.cells[3].title"
       ],
@@ -577,6 +586,7 @@
         "providence-day:governance.groups[0].entries[1].title",
         "charlotte-christian:governance.groups[0].entries[1].title",
         "charlotte-country-day:governance.groups[0].entries[0].title",
+        "covenant-day:governance.groups[0].entries[1].title",
         "davidson-day:governance.groups[0].entries[0].title"
       ],
       "t": "Southern Association of Colleges and Schools"
@@ -702,6 +712,7 @@
         "charlotte-catholic:governance.groups[0].entries[8].title",
         "charlotte-country-day:governance.groups[0].entries[6].title",
         "cannon:governance.groups[0].entries[7].title",
+        "covenant-day:governance.groups[0].entries[10].title",
         "davidson-day:governance.groups[0].entries[8].title",
         "carmel-christian:governance.groups[0].entries[9].title"
       ],
@@ -1133,6 +1144,7 @@
         "charlotte-latin:stats[2].label",
         "charlotte-christian:stats[2].label",
         "cannon:stats[3].label",
+        "covenant-day:stats[2].label",
         "davidson-day:stats[2].label",
         "carmel-christian:stats[2].label"
       ],
@@ -1186,6 +1198,7 @@
         "charlotte-latin:size.cells[2].title",
         "charlotte-country-day:size.cells[2].title",
         "cannon:size.cells[2].title",
+        "covenant-day:size.cells[2].title",
         "davidson-day:size.cells[2].title"
       ],
       "t": "Studenti della Lower e della Middle School"
@@ -1259,6 +1272,7 @@
         "charlotte-latin:size.cells[7].text",
         "charlotte-catholic:size.cells[7].text",
         "cannon:size.cells[10].text",
+        "covenant-day:size.cells[13].text",
         "davidson-day:size.cells[10].text",
         "carmel-christian:size.cells[8].text"
       ],
@@ -2082,7 +2096,8 @@
       "text": "JK–12",
       "of": "12658e2c",
       "at": [
-        "charlotte-christian:size.cells[6].value"
+        "charlotte-christian:size.cells[6].value",
+        "covenant-day:size.cells[9].value"
       ],
       "t": "JK–12"
     },
@@ -2189,6 +2204,7 @@
         "charlotte-christian:faculty.cells[1].title",
         "charlotte-catholic:faculty.cells[2].title",
         "cannon:faculty.cells[3].title",
+        "covenant-day:faculty.cells[1].title",
         "davidson-day:faculty.cells[1].title"
       ],
       "t": "Insegnanti"
@@ -2197,7 +2213,8 @@
       "text": "The school does not say how many of its employees teach.",
       "of": "3a9e742f",
       "at": [
-        "charlotte-christian:faculty.cells[1].text"
+        "charlotte-christian:faculty.cells[1].text",
+        "covenant-day:faculty.cells[1].text"
       ],
       "t": "La scuola non dice quanti dei suoi dipendenti insegnano."
     },
@@ -2291,6 +2308,7 @@
       "at": [
         "charlotte-christian:governance.groups[0].entries[3].title",
         "cannon:governance.groups[0].entries[1].title",
+        "covenant-day:governance.groups[0].entries[3].title",
         "davidson-day:governance.groups[0].entries[2].title",
         "carmel-christian:governance.groups[0].entries[2].title"
       ],
@@ -2466,6 +2484,7 @@
       "of": "d1939632",
       "at": [
         "charlotte-christian:finances.cells[4].title",
+        "covenant-day:finances.cells[6].title",
         "carmel-christian:finances.cells[2].title"
       ],
       "t": "Stipendi e benefici"
@@ -3099,6 +3118,7 @@
       "at": [
         "charlotte-catholic:faculty.cells[3].text",
         "cannon:faculty.cells[4].text",
+        "covenant-day:faculty.cells[6].text",
         "davidson-day:faculty.cells[3].text",
         "carmel-christian:faculty.cells[3].text"
       ],
@@ -3318,7 +3338,8 @@
       "text": "$10.5 million",
       "of": "3cef558b",
       "at": [
-        "charlotte-catholic:finances.cells[0].value"
+        "charlotte-catholic:finances.cells[0].value",
+        "covenant-day:finances.cells[14].value"
       ],
       "t": "$10.5 milioni"
     },
@@ -3334,7 +3355,8 @@
       "text": "Raised so far",
       "of": "f01e7758",
       "at": [
-        "charlotte-catholic:finances.cells[1].title"
+        "charlotte-catholic:finances.cells[1].title",
+        "covenant-day:finances.cells[15].title"
       ],
       "t": "Raccolto finora"
     },
@@ -3872,6 +3894,7 @@
       "at": [
         "charlotte-country-day:size.cells[1].text",
         "cannon:size.cells[1].text",
+        "covenant-day:size.cells[1].text",
         "carmel-christian:size.cells[1].text"
       ],
       "t": "Studenti delle classi 9–12, dal profilo 2026–27 della scuola."
@@ -5633,6 +5656,1030 @@
       "t": "Adottato nel 2008. Il motto si fonda sulla missione e su sei valori fondamentali: coraggio, integrità, passione, rispetto, lavoro di squadra e gentilezza."
     },
     {
+      "text": "junior kindergarten through grade 12, June 30, 2026",
+      "of": "3a1029f6",
+      "at": [
+        "covenant-day:stats[0].note"
+      ],
+      "t": "dal junior kindergarten alla classe 12, al 30 giugno 2026"
+    },
+    {
+      "text": "the school’s average student-to-teacher ratio",
+      "of": "5eff4d32",
+      "at": [
+        "covenant-day:stats[1].note"
+      ],
+      "t": "il rapporto medio studenti/insegnanti della scuola"
+    },
+    {
+      "text": "the first high school opened in 2005",
+      "of": "a772b383",
+      "at": [
+        "covenant-day:stats[2].note"
+      ],
+      "t": "la prima high school ha aperto nel 2005"
+    },
+    {
+      "text": "average class size",
+      "of": "4bee83e1",
+      "at": [
+        "covenant-day:stats[3].label",
+        "davidson-day:stats[3].label",
+        "carmel-christian:stats[3].label"
+      ],
+      "t": "dimensione media delle classi"
+    },
+    {
+      "text": "most middle and high school classes",
+      "of": "1fb29642",
+      "at": [
+        "covenant-day:stats[3].note"
+      ],
+      "t": "nella maggior parte delle classi di middle e high school"
+    },
+    {
+      "text": "Covenant Day had 1,052 students, from junior kindergarten through grade 12, on June 30, 2026. Its average student-to-teacher ratio is 6:1-11:1.",
+      "of": "8c2a4709",
+      "at": [
+        "covenant-day:size.headline"
+      ],
+      "t": "Al 30 giugno 2026 Covenant Day aveva 1,052 studenti, dal junior kindergarten alla classe 12. Il suo rapporto medio studenti/insegnanti è 6:1-11:1."
+    },
+    {
+      "text": "Junior kindergarten through grade 12, on June 30, 2026, from the school’s 2025–26 Annual Report.",
+      "of": "80f24075",
+      "at": [
+        "covenant-day:size.cells[0].text"
+      ],
+      "t": "Dal junior kindergarten alla classe 12, al 30 giugno 2026, dall’Annual Report (resoconto annuale) 2025–26 della scuola."
+    },
+    {
+      "text": "High School students",
+      "of": "3b826c3d",
+      "at": [
+        "covenant-day:size.cells[1].title",
+        "carmel-christian:size.cells[1].title"
+      ],
+      "t": "Studenti della High School"
+    },
+    {
+      "text": "The school does not publish enrollment for these grades.",
+      "of": "6eefeebb",
+      "at": [
+        "covenant-day:size.cells[2].text",
+        "carmel-christian:size.cells[2].text"
+      ],
+      "t": "La scuola non pubblica le iscrizioni per queste classi."
+    },
+    {
+      "text": "The school’s average student-to-teacher ratio. This is not the same as class size.",
+      "of": "34623861",
+      "at": [
+        "covenant-day:size.cells[3].text"
+      ],
+      "t": "Il rapporto medio studenti/insegnanti della scuola. Non equivale alla dimensione delle classi."
+    },
+    {
+      "text": "Average class size, junior kindergarten",
+      "of": "5502232c",
+      "at": [
+        "covenant-day:size.cells[4].title"
+      ],
+      "t": "Dimensione media delle classi, junior kindergarten"
+    },
+    {
+      "text": "From the school’s admissions questions page.",
+      "of": "083df05a",
+      "at": [
+        "covenant-day:size.cells[4].text"
+      ],
+      "t": "Dalla pagina delle domande frequenti sulle ammissioni della scuola."
+    },
+    {
+      "text": "Average class size, kindergarten",
+      "of": "a0da2e99",
+      "at": [
+        "covenant-day:size.cells[5].title"
+      ],
+      "t": "Dimensione media delle classi, kindergarten"
+    },
+    {
+      "text": "From the same page.",
+      "of": "cdf327d7",
+      "at": [
+        "covenant-day:size.cells[5].text",
+        "covenant-day:size.cells[6].text",
+        "covenant-day:size.cells[7].text"
+      ],
+      "t": "Dalla stessa pagina."
+    },
+    {
+      "text": "Average class size, grades 1–3",
+      "of": "137850a8",
+      "at": [
+        "covenant-day:size.cells[6].title"
+      ],
+      "t": "Dimensione media delle classi, classi 1–3"
+    },
+    {
+      "text": "Average class size, grades 4–5",
+      "of": "43184659",
+      "at": [
+        "covenant-day:size.cells[7].title"
+      ],
+      "t": "Dimensione media delle classi, classi 4–5"
+    },
+    {
+      "text": "Average class size, middle and high school",
+      "of": "97ad4f21",
+      "at": [
+        "covenant-day:size.cells[8].title"
+      ],
+      "t": "Dimensione media delle classi, middle e high school"
+    },
+    {
+      "text": "Most classes. Size depends on the subject and level, and many high school classes are smaller.",
+      "of": "039844f5",
+      "at": [
+        "covenant-day:size.cells[8].text"
+      ],
+      "t": "La maggior parte delle classi. La dimensione dipende dalla materia e dal livello, e molte classi della high school sono più piccole."
+    },
+    {
+      "text": "A Christ-centered, college-prep school and a ministry of Christ Covenant Church (PCA).",
+      "of": "df2f842c",
+      "at": [
+        "covenant-day:size.cells[9].text"
+      ],
+      "t": "Una scuola cristocentrica di preparazione al college e un ministero della Christ Covenant Church (PCA)."
+    },
+    {
+      "text": "High school building",
+      "of": "d1b18dc1",
+      "at": [
+        "covenant-day:size.cells[10].title"
+      ],
+      "t": "Edificio della high school"
+    },
+    {
+      "text": "54,000 square feet",
+      "of": "8567582d",
+      "at": [
+        "covenant-day:size.cells[10].value"
+      ],
+      "t": "54,000 piedi quadrati"
+    },
+    {
+      "text": "Opened in 2016, with labs, a greenhouse, a makerspace and a college guidance suite.",
+      "of": "8b9d7f40",
+      "at": [
+        "covenant-day:size.cells[10].text"
+      ],
+      "t": "Aperto nel 2016, con laboratori, una serra, un makerspace (laboratorio creativo) e uno spazio per l’orientamento universitario."
+    },
+    {
+      "text": "Warner Park",
+      "of": "e19cdf36",
+      "at": [
+        "covenant-day:size.cells[11].title",
+        "covenant-day:history.groups[0].entries[2].title"
+      ],
+      "t": "Warner Park"
+    },
+    {
+      "text": "27 acres",
+      "of": "43ba5e00",
+      "at": [
+        "covenant-day:size.cells[11].value"
+      ],
+      "t": "27 acri"
+    },
+    {
+      "text": "Athletic fields directly across from the main campus.",
+      "of": "e87fa55c",
+      "at": [
+        "covenant-day:size.cells[11].text"
+      ],
+      "t": "Campi sportivi proprio di fronte al campus principale."
+    },
+    {
+      "text": "The school does not give the size of its main campus in Matthews.",
+      "of": "0777a894",
+      "at": [
+        "covenant-day:size.cells[12].text"
+      ],
+      "t": "La scuola non indica la dimensione del suo campus principale a Matthews."
+    },
+    {
+      "text": "The school does not publish how many graduates it has.",
+      "of": "bad4b107",
+      "at": [
+        "covenant-day:size.cells[14].text"
+      ],
+      "t": "La scuola non pubblica quanti diplomati ha."
+    },
+    {
+      "text": "International Program.",
+      "of": "906d69f3",
+      "at": [
+        "covenant-day:size.note.strong"
+      ],
+      "t": "Programma internazionale."
+    },
+    {
+      "text": "High school students from Haiti, France, Germany, China, Ethiopia, Honduras and Nigeria have studied at Covenant Day, living with host families during the school year.",
+      "of": "4c7c5abb",
+      "at": [
+        "covenant-day:size.note.text"
+      ],
+      "t": "Studenti di high school provenienti da Haiti, Francia, Germania, Cina, Etiopia, Honduras e Nigeria hanno studiato alla Covenant Day, vivendo presso famiglie ospitanti durante l’anno scolastico."
+    },
+    {
+      "text": "Covenant Day had 175 full-time employees on June 30, 2026. Over 83% of its high school teachers hold a degree beyond a bachelor’s.",
+      "of": "1b58d509",
+      "at": [
+        "covenant-day:faculty.headline"
+      ],
+      "t": "Al 30 giugno 2026 Covenant Day aveva 175 dipendenti a tempo pieno. Oltre l’83% dei suoi insegnanti della high school ha un titolo di studio superiore alla laurea di primo livello (bachelor’s)."
+    },
+    {
+      "text": "Full-time employees",
+      "of": "ed1e36fb",
+      "at": [
+        "covenant-day:faculty.cells[0].title"
+      ],
+      "t": "Dipendenti a tempo pieno"
+    },
+    {
+      "text": "Teachers and staff, on June 30, 2026, from the school’s 2025–26 Annual Report.",
+      "of": "38ed8209",
+      "at": [
+        "covenant-day:faculty.cells[0].text"
+      ],
+      "t": "Insegnanti e personale, al 30 giugno 2026, dall’Annual Report 2025–26 della scuola."
+    },
+    {
+      "text": "High school teachers with advanced degrees",
+      "of": "9deddf31",
+      "at": [
+        "covenant-day:faculty.cells[2].title"
+      ],
+      "t": "Insegnanti della high school con titoli post-laurea"
+    },
+    {
+      "text": "Teachers holding a degree beyond a bachelor’s, from the school’s High School page.",
+      "of": "acfe254a",
+      "at": [
+        "covenant-day:faculty.cells[2].text"
+      ],
+      "t": "Insegnanti con un titolo di studio superiore alla laurea di primo livello (bachelor’s), dalla pagina High School della scuola."
+    },
+    {
+      "text": "Lower and Middle School advanced degrees",
+      "of": "975756ab",
+      "at": [
+        "covenant-day:faculty.cells[3].title"
+      ],
+      "t": "Titoli post-laurea nella Lower e Middle School"
+    },
+    {
+      "text": "The school gives this share for high school teachers only.",
+      "of": "aa398e5d",
+      "at": [
+        "covenant-day:faculty.cells[3].text"
+      ],
+      "t": "La scuola indica questa quota solo per gli insegnanti della high school."
+    },
+    {
+      "text": "High school teachers’ degrees",
+      "of": "db3a5f50",
+      "at": [
+        "covenant-day:faculty.cells[4].title"
+      ],
+      "t": "Titoli di studio degli insegnanti della high school"
+    },
+    {
+      "text": "All",
+      "of": "75afe364",
+      "at": [
+        "covenant-day:faculty.cells[4].value",
+        "covenant-day:faculty.cells[5].value"
+      ],
+      "t": "Tutti"
+    },
+    {
+      "text": "Every high school teacher has a bachelor’s or master’s degree and takes training each year.",
+      "of": "db269adf",
+      "at": [
+        "covenant-day:faculty.cells[4].text"
+      ],
+      "t": "Ogni insegnante della high school ha una laurea di primo livello (bachelor’s) o un master e segue una formazione ogni anno."
+    },
+    {
+      "text": "Teaching licenses",
+      "of": "c9bc3682",
+      "at": [
+        "covenant-day:faculty.cells[5].title"
+      ],
+      "t": "Abilitazioni all’insegnamento"
+    },
+    {
+      "text": "Every teacher is licensed or working toward a license in the subject they teach.",
+      "of": "edd73189",
+      "at": [
+        "covenant-day:faculty.cells[5].text"
+      ],
+      "t": "Ogni insegnante è abilitato, o sta conseguendo l’abilitazione, nella materia che insegna."
+    },
+    {
+      "text": "Christian Schools International, SACS (now AdvancED) and the National Council for Private School Accreditation accredit Covenant Day. Mark Helmer is its fourth Head of School, and a Board of Trustees appointed by Christ Covenant Church oversees it.",
+      "of": "3fe3356f",
+      "at": [
+        "covenant-day:governance.headline"
+      ],
+      "t": "Christian Schools International, SACS (ora AdvancED) e il National Council for Private School Accreditation accreditano Covenant Day. Mark Helmer è il suo quarto Head of School (dirigente della scuola), e la supervisiona un Board of Trustees (consiglio di amministrazione) nominato dalla Christ Covenant Church."
+    },
+    {
+      "text": "Christian Schools International",
+      "of": "55fedfcd",
+      "at": [
+        "covenant-day:governance.groups[0].entries[0].title"
+      ],
+      "t": "Christian Schools International"
+    },
+    {
+      "text": "A Christian school association (CSI) that accredits schools.",
+      "of": "8005b6fe",
+      "at": [
+        "covenant-day:governance.groups[0].entries[0].text"
+      ],
+      "t": "Un’associazione di scuole cristiane (CSI) che accredita le scuole."
+    },
+    {
+      "text": "SACS, which the school notes is now called AdvancED.",
+      "of": "b0aa8539",
+      "at": [
+        "covenant-day:governance.groups[0].entries[1].text"
+      ],
+      "t": "SACS, che secondo la scuola oggi si chiama AdvancED."
+    },
+    {
+      "text": "National Council for Private School Accreditation",
+      "of": "fdf94522",
+      "at": [
+        "covenant-day:governance.groups[0].entries[2].title"
+      ],
+      "t": "National Council for Private School Accreditation"
+    },
+    {
+      "text": "A national body (NCPSA) that accredits private schools.",
+      "of": "5c6c8e5f",
+      "at": [
+        "covenant-day:governance.groups[0].entries[2].text"
+      ],
+      "t": "Un ente nazionale (NCPSA) che accredita le scuole private."
+    },
+    {
+      "text": "NCAIS, NASSP, NACCAP, NACAC and the Association of Middle Level Educators, as listed in its 2026–27 profile.",
+      "of": "af423d08",
+      "at": [
+        "covenant-day:governance.groups[0].entries[3].text"
+      ],
+      "t": "NCAIS, NASSP, NACCAP, NACAC e la Association of Middle Level Educators, come elencato nel suo profilo 2026–27."
+    },
+    {
+      "text": "Council on Educational Standards and Accountability",
+      "of": "b10e6d70",
+      "at": [
+        "covenant-day:governance.groups[0].entries[4].title"
+      ],
+      "t": "Council on Educational Standards and Accountability"
+    },
+    {
+      "text": "The school is a candidate (CESA).",
+      "of": "ba23448d",
+      "at": [
+        "covenant-day:governance.groups[0].entries[4].text"
+      ],
+      "t": "La scuola è candidata all’accreditamento (CESA)."
+    },
+    {
+      "text": "Mark Helmer, Head of School",
+      "of": "e3aa332a",
+      "at": [
+        "covenant-day:governance.groups[0].entries[5].title"
+      ],
+      "t": "Mark Helmer, Head of School (dirigente della scuola)"
+    },
+    {
+      "text": "The school’s fourth Head of School. In 27 years at Covenant Day he has also been associate head of school, lower school principal, a classroom teacher, assistant athletic director and a coach.",
+      "of": "2f30adb6",
+      "at": [
+        "covenant-day:governance.groups[0].entries[5].text"
+      ],
+      "t": "Il quarto Head of School della scuola. In 27 anni alla Covenant Day ha ricoperto anche i ruoli di associate head of school (vicedirigente), preside della lower school, insegnante, vicedirettore sportivo e allenatore."
+    },
+    {
+      "text": "Jason Klohr, Associate Head of School",
+      "of": "88cc50a9",
+      "at": [
+        "covenant-day:governance.groups[0].entries[6].title"
+      ],
+      "t": "Jason Klohr, Associate Head of School (vicedirigente)"
+    },
+    {
+      "text": "Britton Goodling, High School Interim Principal",
+      "of": "782ba7e8",
+      "at": [
+        "covenant-day:governance.groups[0].entries[7].title"
+      ],
+      "t": "Britton Goodling, High School Interim Principal (preside ad interim della high school)"
+    },
+    {
+      "text": "Donna Deans, Middle School Principal",
+      "of": "3c51ce57",
+      "at": [
+        "covenant-day:governance.groups[0].entries[8].title"
+      ],
+      "t": "Donna Deans, Middle School Principal (preside della middle school)"
+    },
+    {
+      "text": "Board of Trustees, 2026–2027",
+      "of": "eef2f7d9",
+      "at": [
+        "covenant-day:governance.groups[0].entries[9].title"
+      ],
+      "t": "Board of Trustees (consiglio di amministrazione), 2026–2027"
+    },
+    {
+      "text": "The Session (the elders) of Christ Covenant Church appoints up to 15 trustees, each for a three-year term. The board hires only the Head of School. Drew Peterson is chairman, Brandon Ruby vice chairman, Courtney Silver secretary and Josh Grissom treasurer.",
+      "of": "3f9202d9",
+      "at": [
+        "covenant-day:governance.groups[0].entries[9].text"
+      ],
+      "t": "La Session (il consiglio degli anziani) della Christ Covenant Church nomina fino a 15 membri del consiglio, ciascuno per un mandato di tre anni. Il consiglio assume soltanto l’Head of School. La presidenza è affidata a Drew Peterson, la vicepresidenza a Brandon Ruby, la segreteria a Courtney Silver e la tesoreria a Josh Grissom."
+    },
+    {
+      "text": "“The mission of Covenant Day School is to assist the Christian family by providing an education marked by a biblical worldview and academic excellence so that students are equipped to be salt and light for God’s glory.”",
+      "of": "1f42aa5c",
+      "at": [
+        "covenant-day:governance.groups[0].entries[10].text"
+      ],
+      "t": "“La missione della Covenant Day School è aiutare la famiglia cristiana offrendo un’educazione segnata da una visione biblica del mondo e dall’eccellenza negli studi, perché gli studenti siano preparati a essere sale e luce per la gloria di Dio.”"
+    },
+    {
+      "text": "Every thought captive",
+      "of": "7fbb42b3",
+      "at": [
+        "covenant-day:governance.groups[0].entries[11].title"
+      ],
+      "t": "Ogni pensiero prigioniero"
+    },
+    {
+      "text": "“We are taking every thought captive to the obedience of Christ.” From 2 Corinthians 10:5.",
+      "of": "a57cdef6",
+      "at": [
+        "covenant-day:governance.groups[0].entries[11].text"
+      ],
+      "t": "“Facciamo prigioniero ogni pensiero per sottometterlo all’obbedienza a Cristo.” Da 2 Corinzi 10:5."
+    },
+    {
+      "text": "Navy blue",
+      "of": "767294f7",
+      "at": [
+        "covenant-day:governance.groups[0].entries[12].title"
+      ],
+      "t": "Blu navy"
+    },
+    {
+      "text": "The school’s main color. Its mascot is the Lion.",
+      "of": "cb3a774c",
+      "at": [
+        "covenant-day:governance.groups[0].entries[12].text"
+      ],
+      "t": "Il colore principale della scuola. La sua mascotte è il Leone (Lion)."
+    },
+    {
+      "text": "Covenant Day’s operating budget for 2025–26 was $19,045,463. Gifts that year came to $3,398,164, and its endowments held $8,384,504 on June 30, 2026.",
+      "of": "0ab104e9",
+      "at": [
+        "covenant-day:finances.headline"
+      ],
+      "t": "Il bilancio operativo di Covenant Day per il 2025–26 era di $19,045,463. Le donazioni di quell’anno sono state di $3,398,164, e al 30 giugno 2026 i suoi fondi patrimoniali ammontavano a $8,384,504."
+    },
+    {
+      "text": "Operating budget",
+      "of": "e5e4aa59",
+      "at": [
+        "covenant-day:finances.cells[0].title"
+      ],
+      "t": "Bilancio operativo"
+    },
+    {
+      "text": "Income and spending for 2025–26, from the school’s Annual Report.",
+      "of": "e8bd0312",
+      "at": [
+        "covenant-day:finances.cells[0].text"
+      ],
+      "t": "Entrate e spese per il 2025–26, dall’Annual Report della scuola."
+    },
+    {
+      "text": "Tuition and fees",
+      "of": "a7f7eb5f",
+      "at": [
+        "covenant-day:finances.cells[1].title"
+      ],
+      "t": "Rette e contributi"
+    },
+    {
+      "text": "Gross tuition and fees in the 2025–26 budget, before financial aid and discounts.",
+      "of": "8cd1d829",
+      "at": [
+        "covenant-day:finances.cells[1].text"
+      ],
+      "t": "Rette e contributi lordi nel bilancio 2025–26, prima degli aiuti economici e degli sconti."
+    },
+    {
+      "text": "Paid by tuition and school revenue",
+      "of": "fab7eba7",
+      "at": [
+        "covenant-day:finances.cells[2].title"
+      ],
+      "t": "Coperto da rette ed entrate della scuola"
+    },
+    {
+      "text": "The share of the operating budget paid by net tuition and other school revenue.",
+      "of": "b658b754",
+      "at": [
+        "covenant-day:finances.cells[2].text"
+      ],
+      "t": "La quota del bilancio operativo coperta dalle rette nette e da altre entrate della scuola."
+    },
+    {
+      "text": "Interest and endowment draw",
+      "of": "44098321",
+      "at": [
+        "covenant-day:finances.cells[3].title"
+      ],
+      "t": "Interessi e prelievo dal fondo patrimoniale"
+    },
+    {
+      "text": "Other income in the 2025–26 budget.",
+      "of": "bb3c0641",
+      "at": [
+        "covenant-day:finances.cells[3].text"
+      ],
+      "t": "Altre entrate nel bilancio 2025–26."
+    },
+    {
+      "text": "Support from the church",
+      "of": "972a288e",
+      "at": [
+        "covenant-day:finances.cells[4].title"
+      ],
+      "t": "Sostegno della chiesa"
+    },
+    {
+      "text": "Christ Covenant Church’s direct support in the 2025–26 budget. The church also funds and keeps up some buildings students use every day.",
+      "of": "07e2a694",
+      "at": [
+        "covenant-day:finances.cells[4].text"
+      ],
+      "t": "Il sostegno diretto della Christ Covenant Church nel bilancio 2025–26. La chiesa finanzia e cura anche la manutenzione di alcuni edifici che gli studenti usano ogni giorno."
+    },
+    {
+      "text": "Gifts to the budget",
+      "of": "a5349e47",
+      "at": [
+        "covenant-day:finances.cells[5].title"
+      ],
+      "t": "Donazioni al bilancio"
+    },
+    {
+      "text": "Donations that support the 2025–26 operating budget.",
+      "of": "a641398f",
+      "at": [
+        "covenant-day:finances.cells[5].text"
+      ],
+      "t": "Donazioni che sostengono il bilancio operativo 2025–26."
+    },
+    {
+      "text": "Employee pay, benefits and related costs in the 2025–26 budget.",
+      "of": "854db6c8",
+      "at": [
+        "covenant-day:finances.cells[6].text"
+      ],
+      "t": "Stipendi, benefici e costi collegati per i dipendenti nel bilancio 2025–26."
+    },
+    {
+      "text": "Classroom and operating costs",
+      "of": "4447780c",
+      "at": [
+        "covenant-day:finances.cells[7].title"
+      ],
+      "t": "Costi didattici e operativi"
+    },
+    {
+      "text": "Curriculum, classroom needs, technology and other operating costs.",
+      "of": "09a79016",
+      "at": [
+        "covenant-day:finances.cells[7].text"
+      ],
+      "t": "Programmi didattici, necessità delle aule, tecnologia e altri costi operativi."
+    },
+    {
+      "text": "Buildings and facilities",
+      "of": "44584914",
+      "at": [
+        "covenant-day:finances.cells[8].title"
+      ],
+      "t": "Edifici e strutture"
+    },
+    {
+      "text": "Support for buildings and facilities in the 2025–26 budget.",
+      "of": "b65e1961",
+      "at": [
+        "covenant-day:finances.cells[8].text"
+      ],
+      "t": "Sostegno a edifici e strutture nel bilancio 2025–26."
+    },
+    {
+      "text": "Athletics and Warner Park",
+      "of": "dda4625e",
+      "at": [
+        "covenant-day:finances.cells[9].title"
+      ],
+      "t": "Sport e Warner Park"
+    },
+    {
+      "text": "Athletics and upkeep of Warner Park in the 2025–26 budget.",
+      "of": "256fd104",
+      "at": [
+        "covenant-day:finances.cells[9].text"
+      ],
+      "t": "Sport e manutenzione del Warner Park nel bilancio 2025–26."
+    },
+    {
+      "text": "Endowments",
+      "of": "2d320b2d",
+      "at": [
+        "covenant-day:finances.cells[10].title"
+      ],
+      "t": "Fondi patrimoniali"
+    },
+    {
+      "text": "An endowment is money a school invests and draws on each year. This is the value of the school’s eight named endowments on June 30, 2026; most pay for scholarships.",
+      "of": "a9f97e95",
+      "at": [
+        "covenant-day:finances.cells[10].text"
+      ],
+      "t": "Un fondo patrimoniale è denaro che una scuola investe e da cui attinge ogni anno. Questo è il valore degli otto fondi patrimoniali intitolati della scuola al 30 giugno 2026; la maggior parte finanzia borse di studio."
+    },
+    {
+      "text": "Lions Fund",
+      "of": "b048e0cb",
+      "at": [
+        "covenant-day:finances.cells[11].title"
+      ],
+      "t": "Lions Fund"
+    },
+    {
+      "text": "The school’s annual fund, given in 2025–26. Gifts go to the school’s greatest needs.",
+      "of": "6c516b1d",
+      "at": [
+        "covenant-day:finances.cells[11].text"
+      ],
+      "t": "Il fondo annuale della scuola, donato nel 2025–26. Le donazioni vanno alle necessità più grandi della scuola."
+    },
+    {
+      "text": "All cash gifts, 2025–26",
+      "of": "2aa23244",
+      "at": [
+        "covenant-day:finances.cells[12].title"
+      ],
+      "t": "Tutte le donazioni in denaro, 2025–26"
+    },
+    {
+      "text": "Every cash gift that year, including the capital campaign.",
+      "of": "b2cdfa4b",
+      "at": [
+        "covenant-day:finances.cells[12].text"
+      ],
+      "t": "Ogni donazione in denaro di quell’anno, inclusa la campagna di raccolta fondi per gli edifici."
+    },
+    {
+      "text": "Donors, 2025–26",
+      "of": "c0a47270",
+      "at": [
+        "covenant-day:finances.cells[13].title"
+      ],
+      "t": "Donatori, 2025–26"
+    },
+    {
+      "text": "Parents, grandparents, alumni, staff, board members and friends who gave.",
+      "of": "1a87869f",
+      "at": [
+        "covenant-day:finances.cells[13].text"
+      ],
+      "t": "Genitori, nonni, ex studenti, personale, membri del consiglio e amici che hanno donato."
+    },
+    {
+      "text": "Forever Covenant campaign goal",
+      "of": "c9074ff1",
+      "at": [
+        "covenant-day:finances.cells[14].title"
+      ],
+      "t": "Obiettivo della campagna Forever Covenant"
+    },
+    {
+      "text": "A capital campaign to rebuild Warner Park with a field house, an eight-lane track and stadium seating.",
+      "of": "02ecc11f",
+      "at": [
+        "covenant-day:finances.cells[14].text"
+      ],
+      "t": "Una campagna di raccolta fondi per gli edifici, per ricostruire il Warner Park con una field house (struttura sportiva coperta), una pista a otto corsie e tribune."
+    },
+    {
+      "text": "$7.5 million",
+      "of": "ebd8c641",
+      "at": [
+        "covenant-day:finances.cells[15].value"
+      ],
+      "t": "$7.5 milioni"
+    },
+    {
+      "text": "Raised toward the goal, as the campaign page reports.",
+      "of": "718cf5c3",
+      "at": [
+        "covenant-day:finances.cells[15].text"
+      ],
+      "t": "Raccolti per l’obiettivo, come riporta la pagina della campagna."
+    },
+    {
+      "text": "Warner Park gifts, 2025–26",
+      "of": "6f7c3633",
+      "at": [
+        "covenant-day:finances.cells[16].title"
+      ],
+      "t": "Donazioni per il Warner Park, 2025–26"
+    },
+    {
+      "text": "Cash given to the campaign in 2025–26.",
+      "of": "7ff5ca90",
+      "at": [
+        "covenant-day:finances.cells[16].text"
+      ],
+      "t": "Denaro donato alla campagna nel 2025–26."
+    },
+    {
+      "text": "Covenant Day opened in 1989 with 149 students in kindergarten through grade 5. Its first high school opened in 2005, and its current high school building in 2016.",
+      "of": "7cecbf51",
+      "at": [
+        "covenant-day:history.headline"
+      ],
+      "t": "Covenant Day ha aperto nel 1989 con 149 studenti dal kindergarten alla classe 5. La sua prima high school ha aperto nel 2005, e l’attuale edificio della high school nel 2016."
+    },
+    {
+      "text": "Covenant Day opens",
+      "of": "f5f07c3a",
+      "at": [
+        "covenant-day:history.groups[0].entries[0].title"
+      ],
+      "t": "Apre Covenant Day"
+    },
+    {
+      "text": "Christ Covenant Church and a small group of men and women start the school with ten paid teachers, a handful of volunteers and 149 students in kindergarten through grade 5.",
+      "of": "a498daa8",
+      "at": [
+        "covenant-day:history.groups[0].entries[0].text"
+      ],
+      "t": "La Christ Covenant Church e un piccolo gruppo di uomini e donne fondano la scuola con dieci insegnanti retribuiti, alcuni volontari e 149 studenti dal kindergarten alla classe 5."
+    },
+    {
+      "text": "Wilcox C Building",
+      "of": "c44fd9ba",
+      "at": [
+        "covenant-day:history.groups[0].entries[1].title"
+      ],
+      "t": "Wilcox C Building"
+    },
+    {
+      "text": "The school’s first building for its middle school.",
+      "of": "522d3536",
+      "at": [
+        "covenant-day:history.groups[0].entries[1].text"
+      ],
+      "t": "Il primo edificio della scuola per la sua middle school."
+    },
+    {
+      "text": "The first fields are built. The park is named for Anne Warner, the school’s first athletic director.",
+      "of": "569f7a8c",
+      "at": [
+        "covenant-day:history.groups[0].entries[2].text"
+      ],
+      "t": "Vengono costruiti i primi campi. Il parco porta il nome di Anne Warner, la prima persona a dirigere lo sport della scuola."
+    },
+    {
+      "text": "Lions Theater",
+      "of": "d0d0d29d",
+      "at": [
+        "covenant-day:history.groups[0].entries[3].title"
+      ],
+      "t": "Lions Theater"
+    },
+    {
+      "text": "The theater is added to the Wilcox C Building.",
+      "of": "28d7319a",
+      "at": [
+        "covenant-day:history.groups[0].entries[3].text"
+      ],
+      "t": "Il teatro viene aggiunto al Wilcox C Building."
+    },
+    {
+      "text": "Tennis courts",
+      "of": "15630ade",
+      "at": [
+        "covenant-day:history.groups[0].entries[4].title"
+      ],
+      "t": "Campi da tennis"
+    },
+    {
+      "text": "The school builds its tennis courts.",
+      "of": "c2458f50",
+      "at": [
+        "covenant-day:history.groups[0].entries[4].text"
+      ],
+      "t": "La scuola costruisce i suoi campi da tennis."
+    },
+    {
+      "text": "The first high school opens",
+      "of": "a3e3b663",
+      "at": [
+        "covenant-day:history.groups[0].entries[5].title"
+      ],
+      "t": "Apre la prima high school"
+    },
+    {
+      "text": "It meets in what is now the middle school building.",
+      "of": "3ed452cf",
+      "at": [
+        "covenant-day:history.groups[0].entries[5].text"
+      ],
+      "t": "Ha sede in quello che oggi è l’edificio della middle school."
+    },
+    {
+      "text": "First graduating class",
+      "of": "d5041bf9",
+      "at": [
+        "covenant-day:history.groups[0].entries[6].title"
+      ],
+      "t": "Prima classe diplomata"
+    },
+    {
+      "text": "The first class graduates from the high school.",
+      "of": "6f7cd0ef",
+      "at": [
+        "covenant-day:history.groups[0].entries[6].text"
+      ],
+      "t": "La prima classe si diploma alla high school."
+    },
+    {
+      "text": "New space and fields",
+      "of": "d4052407",
+      "at": [
+        "covenant-day:history.groups[0].entries[7].title"
+      ],
+      "t": "Nuovi spazi e campi"
+    },
+    {
+      "text": "The Wilcox C Building adds to its Fireplace Room and an Academic Resources suite. Warner Park gains baseball, soccer and practice fields and a tennis pavilion.",
+      "of": "e0832e56",
+      "at": [
+        "covenant-day:history.groups[0].entries[7].text"
+      ],
+      "t": "Il Wilcox C Building amplia la sua Fireplace Room (sala del camino) e aggiunge uno spazio Academic Resources. Il Warner Park si arricchisce di campi da baseball, da calcio e di allenamento e di un padiglione per il tennis."
+    },
+    {
+      "text": "Butterfly Garden",
+      "of": "16729f35",
+      "at": [
+        "covenant-day:history.groups[0].entries[8].title"
+      ],
+      "t": "Butterfly Garden (giardino delle farfalle)"
+    },
+    {
+      "text": "The first Butterfly Garden is planted behind the A Building.",
+      "of": "78829af8",
+      "at": [
+        "covenant-day:history.groups[0].entries[8].text"
+      ],
+      "t": "Il primo Butterfly Garden viene piantato dietro l’A Building."
+    },
+    {
+      "text": "The current high school building",
+      "of": "6df09d47",
+      "at": [
+        "covenant-day:history.groups[0].entries[9].title"
+      ],
+      "t": "L’attuale edificio della high school"
+    },
+    {
+      "text": "It opens, and the lower school gets new playground equipment.",
+      "of": "7b14830a",
+      "at": [
+        "covenant-day:history.groups[0].entries[9].text"
+      ],
+      "t": "Viene inaugurato, e la lower school riceve nuove attrezzature per il parco giochi."
+    },
+    {
+      "text": "Covenant Field/Davis Track",
+      "of": "08fb9d9e",
+      "at": [
+        "covenant-day:history.groups[0].entries[10].title"
+      ],
+      "t": "Covenant Field/Davis Track"
+    },
+    {
+      "text": "A field and track that give middle school students an outdoor play area, more outdoor PE and a practice space for track and field.",
+      "of": "c4b04937",
+      "at": [
+        "covenant-day:history.groups[0].entries[10].text"
+      ],
+      "t": "Un campo e una pista che offrono agli studenti della middle school un’area di gioco all’aperto, più educazione fisica all’aperto e uno spazio di allenamento per l’atletica leggera."
+    },
+    {
+      "text": "Worship and choir room",
+      "of": "df8f677e",
+      "at": [
+        "covenant-day:history.groups[0].entries[11].title"
+      ],
+      "t": "Aula per il culto e il coro"
+    },
+    {
+      "text": "Construction begins on an addition to the Wilcox C Building.",
+      "of": "a0213629",
+      "at": [
+        "covenant-day:history.groups[0].entries[11].text"
+      ],
+      "t": "Iniziano i lavori per un ampliamento del Wilcox C Building."
+    },
+    {
+      "text": "Forever Covenant",
+      "of": "680cb9c0",
+      "at": [
+        "covenant-day:history.groups[0].entries[12].title"
+      ],
+      "t": "Forever Covenant"
+    },
+    {
+      "text": "The school launches the capital campaign’s first phase, at Warner Park.",
+      "of": "f9aa1c9f",
+      "at": [
+        "covenant-day:history.groups[0].entries[12].text"
+      ],
+      "t": "La scuola avvia la prima fase della campagna di raccolta fondi per gli edifici, al Warner Park."
+    },
+    {
+      "text": "The 1989 Society",
+      "of": "3efbf8c7",
+      "at": [
+        "covenant-day:history.groups[0].entries[13].title"
+      ],
+      "t": "The 1989 Society"
+    },
+    {
+      "text": "The school’s giving circle, renamed from the Leadership Circle for the year the school was founded.",
+      "of": "0aca4efa",
+      "at": [
+        "covenant-day:history.groups[0].entries[13].text"
+      ],
+      "t": "Il circolo dei donatori della scuola, prima chiamato Leadership Circle e rinominato con l’anno di fondazione della scuola."
+    },
+    {
+      "text": "Warner Park’s new facilities",
+      "of": "7c35ac99",
+      "at": [
+        "covenant-day:history.groups[0].entries[14].title"
+      ],
+      "t": "Le nuove strutture del Warner Park"
+    },
+    {
+      "text": "Targeted to be ready for use by fall 2027.",
+      "of": "cf73550f",
+      "at": [
+        "covenant-day:history.groups[0].entries[14].text"
+      ],
+      "t": "L’obiettivo è che siano pronte per l’uso entro l’autunno 2027."
+    },
+    {
+      "text": "A target, not a finished project.",
+      "of": "88156dfe",
+      "at": [
+        "covenant-day:history.groups[0].entries[14].muted"
+      ],
+      "t": "Un obiettivo, non un progetto concluso."
+    },
+    {
       "text": "age 2 through grade 12",
       "of": "6a9f8bdf",
       "at": [
@@ -5647,15 +6694,6 @@
         "davidson-day:stats[2].note"
       ],
       "t": "aperta come Acclaim Academy of Davidson"
-    },
-    {
-      "text": "average class size",
-      "of": "4bee83e1",
-      "at": [
-        "davidson-day:stats[3].label",
-        "carmel-christian:stats[3].label"
-      ],
-      "t": "dimensione media delle classi"
     },
     {
       "text": "students in a typical class",
@@ -6316,28 +7354,12 @@
       "t": "Dal kindergarten alla classe 12, per l’anno scolastico 2026–27."
     },
     {
-      "text": "High School students",
-      "of": "3b826c3d",
-      "at": [
-        "carmel-christian:size.cells[1].title"
-      ],
-      "t": "Studenti della High School"
-    },
-    {
       "text": "Elementary and Middle School students",
       "of": "c38b7b87",
       "at": [
         "carmel-christian:size.cells[2].title"
       ],
       "t": "Studenti dell’Elementary e della Middle School"
-    },
-    {
-      "text": "The school does not publish enrollment for these grades.",
-      "of": "6eefeebb",
-      "at": [
-        "carmel-christian:size.cells[2].text"
-      ],
-      "t": "La scuola non pubblica le iscrizioni per queste classi."
     },
     {
       "text": "The school’s student-to-teacher ratio. This is not the same as class size.",

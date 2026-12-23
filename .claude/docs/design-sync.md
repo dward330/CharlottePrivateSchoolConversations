@@ -168,15 +168,16 @@ Christian page. Cannon (plan `addschoolglancecannon`, 2026-12-16) is the fifth, 
 existing shapes; the project has no Cannon school page. Davidson Day (plan `addschoolglancedd`, 2026-12-16) is the sixth, with
 only existing shapes; the project has no Davidson Day school page. Charlotte Catholic (plan `addschoolglancecchs`, 2026-12-17) is the seventh, with only
 existing shapes; the project has no Charlotte Catholic school page. Carmel Christian (plan `addschoolglancecm`, 2026-12-22) is the eighth, with
-only existing shapes; the project has no Carmel Christian school page.
+only existing shapes; the project has no Carmel Christian school page. Covenant Day (plan `addschoolglancecovenant`, 2026-12-23) is the ninth, with
+only existing shapes; the project has no Covenant Day school page.
 
 | Card (link name) | Kind | Held by | Captured from | Deep link |
 |---|---|--:|---|---|
-| `students-and-campus` | grid | 8 | Charlotte Country Day, Charlotte Latin | https://charlotteschoolinsights.com/school/charlotte-latin/#school-at-a-glance/students-and-campus |
-| `the-faculty` | grid, with a note | 8 | Charlotte Country Day, Charlotte Latin | https://charlotteschoolinsights.com/school/charlotte-latin/#school-at-a-glance/the-faculty |
-| `accreditation-and-leadership` | entries (scrolling past six) | 8 | Charlotte Country Day, Charlotte Latin | https://charlotteschoolinsights.com/school/charlotte-country-day/#school-at-a-glance/accreditation-and-leadership |
-| `the-schools-finances` | grid, a linked cell title | 8 | Charlotte Country Day, Charlotte Latin | https://charlotteschoolinsights.com/school/charlotte-latin/#school-at-a-glance/the-schools-finances |
-| `history` | entries in groups, scrolling | 8 | Charlotte Country Day, Charlotte Latin | https://charlotteschoolinsights.com/school/charlotte-latin/#school-at-a-glance/history |
+| `students-and-campus` | grid | 9 | Charlotte Country Day, Charlotte Latin | https://charlotteschoolinsights.com/school/charlotte-latin/#school-at-a-glance/students-and-campus |
+| `the-faculty` | grid, with a note | 9 | Charlotte Country Day, Charlotte Latin | https://charlotteschoolinsights.com/school/charlotte-latin/#school-at-a-glance/the-faculty |
+| `accreditation-and-leadership` | entries (scrolling past six) | 9 | Charlotte Country Day, Charlotte Latin | https://charlotteschoolinsights.com/school/charlotte-country-day/#school-at-a-glance/accreditation-and-leadership |
+| `the-schools-finances` | grid, a linked cell title | 9 | Charlotte Country Day, Charlotte Latin | https://charlotteschoolinsights.com/school/charlotte-latin/#school-at-a-glance/the-schools-finances |
+| `history` | entries in groups, scrolling | 9 | Charlotte Country Day, Charlotte Latin | https://charlotteschoolinsights.com/school/charlotte-latin/#school-at-a-glance/history |
 
 Families Who Stay and Ask the School were removed (user, 2026-12-15); their links resolve to
 the area through the card-link fallback.
