@@ -488,3 +488,33 @@ changes. Three topics: `school-at-a-glance`, `college-support` (the one tile) an
 ## Open questions
 
 - None blocking. The user's three decisions of 2026-12-22 are recorded above.
+
+## Implementation notes
+
+**Phase 1 built 2026-12-22.** Differences from the plan:
+
+- **Step 2 re-read.** Twelve live pages were fetched from an open covenantday.org tab and 76 exact
+  strings matched; Annual Report pp. 4 and 6 and the profile's administration block were re-opened
+  as images and zoomed. Nothing moved. Recorded under the record's `## Method`.
+- **Associations entry.** The plan's one-sentence list of five full names was 40 words at reading
+  grade 18.6, and the plain-language hook refused it. It now reads "NCAIS, NASSP, NACCAP, NACAC and
+  the Association of Middle Level Educators, as listed in its 2026–27 profile.", the form Cannon's
+  and Davidson Day's Associations entries use. A `verify` note spells the names out.
+- **College Support sources.** The transcript card's `sources` gained the High School page, which
+  the 83% tile now cites.
+- **Ingest.** Other schools' notes that changed only their rebuild date were restored, and
+  `schools.json` was put back in HEAD's order after each of the three ingests (school-at-a-glance,
+  college-support, financial-aid-tuition). Two notes that had fallen behind their own records were
+  kept, since the ingest brought them up to date: Charlotte Catholic's School at a Glance note (its
+  2026-12-17 re-verification) and Davidson Day's Financial Aid note (its 2026-12-08
+  re-verification). Neither changes what a page renders.
+- **`check:live` is red in Phase 1, as expected.** Two English strings changed: College Support's
+  tile label and Financial Aid's "aid totals, averages, or budgets" (Carmel's narrowing kept that
+  stamp alive only because Covenant still used it). Each locale's overlay holds one stamp for each,
+  so `check:live` reports 2 unresolvable entries in all nine locales. Phase 2's splice replaces
+  them. Every other gate in `npm run build`, `check:runtime` included, was run and passes.
+- **Debt.** Only the research record and its two generated copies (the docs note and
+  `src/content/school-at-a-glance/covenant-day.json`) hold a debt figure, as for six earlier
+  schools; that content does not render. The browser found no "debt" on the page.
+- **Coverage floor:** Covenant Day went from 9/13 to 10/13 areas; the bar did not move (34/46).
+- **Before merging:** set the `newContent.ts` entry's `addedOn` to the real UTC merge date.

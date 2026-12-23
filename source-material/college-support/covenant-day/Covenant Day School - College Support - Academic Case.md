@@ -65,6 +65,13 @@ so the ledger is still accruing.
   https://resources.finalsite.net/images/v1788450343/covenant/xsfiowwd1hd8ooel8svi/2026-2027HSGuidanceProfile.pdf, read 2026-11-22).
 - Earlier: **80% of full-time high school faculty hold advanced degrees** (July 2026 edition of the 2026-2027 profile;
   81% in 2024-2025; the live academics page says "over 83%").
+- **2026-12-22 (plan `addschoolglancecovenant`):** the live High School page,
+  https://www.covenantday.org/academics/high-school, read in Claude in Chrome on 2026-12-22, says
+  "83% of whom hold post-baccalaureate degrees" and "over 83% of high school teachers hold
+  post-baccalaureate degrees". The school's live page wins over its PDF (standing rule,
+  2026-12-06), so College Support's transcript tile now prints **83%** "of HS teachers hold a
+  degree beyond a bachelor's" (user decision, 2026-12-22). School at a Glance's Faculty card
+  prints the same figure. The profile's 74% stays recorded above as the August edition's figure.
 - 37 teaching faculty for ~350 high school students (2026-2027 profile).
 
 ### Distinctive department
