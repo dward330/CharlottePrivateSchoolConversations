@@ -1,7 +1,7 @@
 ---
 name: ccdnetassets
 title: Charlotte Country Day — add Net assets to The School's Finances from its new Form 990
-status: english-done
+status: implemented
 phases: 2
 created: 2026-12-23
 branch: data/ccdnetassets
@@ -253,3 +253,22 @@ None.
 - **Pass 3** (fix diff `2fcadef8..c4425505`): 0 found. Every pass-2 fix checked correct, with no second-place conflict.
 - **Pass 4**: skipped — nothing was fixed or changed after pass 3.
 - Fixed, not re-reviewed: none. Open: none.
+
+### Phase 2 (2026-12-23)
+
+- **One unit per locale, not three.** The splice kept all 974 shipped units, added one
+  (the cell text, stamp `ff103111`) and dropped none. `Net assets` was already a shipped title,
+  and `$238,926,943` sits in a value field the extractor skips. Each translation joins that
+  locale's shipped Net assets opening (Cannon) with its shipped "from the school's federal tax
+  filing (Form 990)" (Providence Day's Endowment cell).
+- **Checks:** `npm run build` green (`check:live`, `check:runtime`, `check:dates`,
+  `check:moneytext`); `check:sepdrift` 0 drifted in all nine; `check:digits` 9 units, 0 to
+  review; `check:fr`, `check:fa`, `check:hi`, `check:bidi`, `check:currency`, `check:money`,
+  `check:spans` pass; `i18n:leaks` lists nothing new in `school-at-a-glance` (the acreage
+  values it lists predate this plan); `audit:daterender` and `audit:moneyrender` clean at
+  default scope.
+- **Browser:** headless Chrome at 390, all nine locales (wider than the plan's es + hi): the
+  cell's text is translated and the card does not overflow. es shows `238.926.943 US$`; hi and
+  te show `$23,89,26,943`, regrouped at render as designed.
+- **Design project:** *School at a Glance Section* re-captured at `1fb0b948` (38,627 bytes) and
+  verified byte for byte; `design-sync.md` row updated.
