@@ -415,8 +415,8 @@ Only after the user confirms the English. Overlay prose only, for every locale i
 `PROSE_TRANSLATED` (`src/lib/i18n.ts`): es, bn, ht, te, fr, fa, it, hi, ar. No chrome key
 changes. Three topics: `school-at-a-glance`, `college-support` (the one tile) and
 `financial-aid-report` (the tile label, note, new box and its tag, and Covenant's report `meta`
-line, `covenant-day:meta`, which pass-1 review fix #5 changed: re-translate it, keeping
-`22 Dec 2026` and the other dates per each locale's existing rendering of that line).
+line, `covenant-day:meta`, which pass-1 review fix #5 changed: re-translate it, rendering
+the new `22 Dec 2026` the way that locale already renders the line's other two dates).
 
 1. **Splice, never re-extract:** `node scripts/i18n_splice_work.mjs --lang <code> --topic <topic>`
    for all three topics. Expect 0 dropped in School at a Glance and only the changed units in the
@@ -510,12 +510,13 @@ line, `covenant-day:meta`, which pass-1 review fix #5 changed: re-translate it, 
   kept, since the ingest brought them up to date: Charlotte Catholic's School at a Glance note (its
   2026-12-17 re-verification) and Davidson Day's Financial Aid note (its 2026-12-08
   re-verification). Neither changes what a page renders.
-- **`check:live` is red in Phase 1, as expected.** Three translated English strings changed:
-  College Support's tile label, Financial Aid's "aid totals, averages, or budgets" (Carmel's
+- **`check:live` is red in Phase 1, as expected.** Four translated English strings changed:
+  College Support's tile value (`74%` → `83%`, stamp `7dbd6779`) and label, Financial Aid's "aid totals, averages, or budgets" (Carmel's
   narrowing kept that stamp alive only because Covenant still used it) and Covenant's Financial
   Aid report `meta` line (stamp `ed0cf5be`, which pass-1 review fix #5 dated). Each locale's
-  overlay holds one stamp for each, so `check:live` reports 3 unresolvable entries in all nine
-  locales. Phase 2's splice replaces
+  overlay holds one stamp for each. The full build's `check:live` reports 3 unresolvable entries
+  in all nine locales, because "74%" is still live English elsewhere; a `--topic
+  college-support` run shows the fourth. Phase 2's splice replaces
   them. Every other gate in `npm run build`, `check:runtime` included, was run and passes.
 - **Debt.** Only the research record and its two generated copies (the docs note and
   `src/content/school-at-a-glance/covenant-day.json`) hold a debt figure, as Cannon's, Charlotte
