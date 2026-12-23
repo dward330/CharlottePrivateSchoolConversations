@@ -1,7 +1,7 @@
 ---
 name: addschoolglancegds
 title: Add Gaston Day School to School at a Glance (four tiles, five cards) and fix Sports' facilities card, English first
-status: english-done
+status: implemented
 phases: 2
 created: 2026-12-23
 branch: feat/addschoolglancegds
@@ -584,3 +584,34 @@ pass 3's fixes changed no rendered text, so it had none.
 - Pass 3: no findings.
 
 Fixed, not re-reviewed: none. Open: none.
+
+### Phase 2 built 2026-12-23
+
+The user approved the English (2026-12-23) and Phase 2 ran in the same window.
+
+- **Splice:** School at a Glance 1033 kept, 70 added, 0 dropped per locale; Sports 9 added, the 6
+  old facilities units dropped. "Director of Athletics" was already shipped for other schools'
+  coaching roles, so it needed no translator. Nine translators, one per locale in its own scratch
+  folder, applied centrally by stamp after a figure and bidi-mark scan (711 units).
+- **Fixed after the translators:** es, it, hi and ar gave the division leaders feminine titles
+  inferred from first names; each was recast as a function, with no gender. Recorded in NOTES.md.
+- **Checks:** build green (`check:live` now green, `check:runtime` all nine, `check:dates`,
+  `check:moneytext`); `check_figures.py` (both topics) and `check:sepdrift` clean in all nine;
+  `check:digits` 711 units, 0 to review; `check:fr`, `check:fa`, `check:hi`, `check:bidi`,
+  `check:spans` pass; `check_work_integrity.mjs` counts only the splice growth. `i18n:leaks` flags one
+  Glance unit, the "Gaston Day School Fund" title (five locales keep it bare, four gloss it): a keep.
+- **Browser:** real Chrome, headless, every card open: es, hi, fa, fr, te, it at 1280; fa, ar, bn, ht
+  at 390. Five cards, tiles `510`, `8:1`, `1967`, `15`, translated NOT STATED chips, no verify text,
+  0 overflow, figures in order in RTL.
+- **Audits** (full sweeps by themselves, `newContent.ts` has no scope rule): `audit:daterender`,
+  `audit:mobile` and `audit:rtlpunct` pass. `audit:moneyrender` reports 2 figures in es and fr on
+  Charlotte Catholic's page ("CADY $1,000 Senior Scholarship"), in no file this branch touches:
+  already on `main`, out of scope.
+- **Known leak, out of scope:** Sports venue `name` is a skipped field, so the generic labels
+  "Fields" and "Pool and other venues" on the Facilities card render English in every locale, like
+  "Campus" there and Charlotte Latin's "Playing fields". Fixing it means rewording the approved
+  English or promoting the field; suggested as a follow-up.
+- **Design project:** *Home* re-captured at `0c63a2ad` (19,764 bytes) and verified byte for byte
+  (version `1798061906-01ad`). The *School at a Glance Section* page is captured from Country Day and
+  unchanged; the project has no Gaston Day page. `design-sync.md` updated to eleven schools.
+- **`newContent.ts`:** `addedOn` is the merge day, 2026-12-23 (UTC).
