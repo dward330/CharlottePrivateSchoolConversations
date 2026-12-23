@@ -1608,7 +1608,7 @@ its entry count; — means the school does not carry that data point.
 | Data point | Cannon | Carmel Christian | Charlotte Catholic High | Charlotte Christian | Charlotte Country Day | Charlotte Latin | Covenant Day | Davidson Day | Providence Day |
 |---|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|
 | Endowment | ✓ | ✓ | not stated | ✓ | ✓ | ✓ | — | ✓ | ✓ |
-| Net assets | ✓ | — | — | ✓ | — | — | — | ✓ | — |
+| Net assets | ✓ | — | — | ✓ | ✓ | — | — | ✓ | — |
 | Total giving, 2025–26 | ✓ | — | — | — | — | — | — | — | — |
 | Cannon Fund, 2025–26 | ✓ | — | — | — | — | — | — | — | — |
 | Unrestricted gifts | ✓ | — | — | — | — | — | — | — | — |
