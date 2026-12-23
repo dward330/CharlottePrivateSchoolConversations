@@ -5,7 +5,7 @@ status: implemented
 phases: 2
 created: 2026-12-22
 branch: feat/addschoolglancecovenant
-prs: []
+prs: [625]
 ---
 
 # Add Covenant Day School to School at a Glance
