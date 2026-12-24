@@ -1,0 +1,74 @@
+---
+name: voicepass2
+title: Speak with the school, batch 2 of 5 — College Support and High School Placement
+status: not-implemented
+phases: 2
+created: 2026-12-24
+branch: feat/voicepass2
+prs: []
+---
+
+# Speak with the school, batch 2 of 5 — College Support and High School Placement
+
+**Read [`voicepass.md`](voicepass.md) first.** Its Context, Decisions, Steps, Verification and
+Risks are the method for this batch. Wherever it says batch 1, use batch 2. This file holds only
+what differs.
+
+## Goal
+
+Apply this batch's 175 approved rewrites (172 passages, 6,100 words) so these pages speak with the
+school instead of quoting scraps of it, in English and then in nine languages.
+
+**Run it after batch 1 has merged**, from an up-to-date `main`.
+
+## Approvals needed
+
+None. The user approved the set on 2026-12-24 and reviews this batch's English before translation.
+
+## Out of scope
+
+As in `voicepass.md`.
+
+## Steps
+
+### Phase 1 — English
+
+`voicepass.md` steps 1–6 with `--batch 2`. Expect `175 changes in 172 passages; 172 placed`.
+34 rows carry `flags`. The review file is `review-batch2.md`.
+
+**→ STOP for the user's review.**
+
+### Phase 2 — Every other locale
+
+`voicepass.md` Phase 2, for the `college-support`, `high-school-placement` and `metric-values`
+overlays.
+
+## Notes for this batch
+
+- **Policy lines to show the user first:** V5555, V5369.
+- **V6943 changes a label.** Check that it still fits its place on the page.
+- **V6409:** the rewrite explains "most rigorous course load" instead of quoting it. Keep the Common
+  App question's gloss that follows it.
+- **V6305, V6341, V6277** (Covenant Day) drop "checked across three editions", which was research
+  talk. If the page has no `verify` flag recording that check, add one with the old wording.
+- The `ncAdmissions` block is generated. If a changed line sits in it, stop: that wording belongs in
+  `scripts/nc_admissions.mjs`. None does today (`check:ncsource` passed).
+
+## Files touched
+
+`src/data/collegeSupportPrograms/*.ts`, `src/data/highSchoolPlacementPrograms/*.ts`,
+`src/data/metricValues.ts`, their overlays and work files, the review file, this plan, `INDEX.md`.
+
+## Verification
+
+As in `voicepass.md`, plus:
+
+- [ ] Phase 1: `check:scores`, `check:ncsource`, `check:ncsuper`, `check:ncrows`, `check:buckets`,
+      `check:memberships`
+- [ ] Phase 1: `plain_review.mjs --dir src/data/collegeSupportPrograms --arts-markers` and
+      `--dir src/data/highSchoolPlacementPrograms --small-markers`; only guard (d) is expected
+- [ ] Browser: two schools' College Support, Charlotte Prep and Trinity's High School Placement
+
+## Open questions
+
+- Kept lines, V5555 and V5369 — **default:** apply the rewrites and show those two first.
