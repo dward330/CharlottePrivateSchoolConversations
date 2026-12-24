@@ -1,7 +1,7 @@
 ---
 name: transportccd
 title: Build the Transportation & Carpool research area, with Charlotte Country Day first — four tiles and six data-driven cards directly after After School, off Compare, out of the area floor
-status: in-progress
+status: english-done
 phases: 2
 created: 2026-12-23
 branch: feat/transportccd
@@ -608,3 +608,26 @@ Built 2026-12-23 on `feat/transportccd`. What differs from the plan:
 - **`schools.json` keeps its order.** The ingest reordered it (a diff of about 8,000 lines), so the
   old order was restored and only this area's entry was added.
 - **The live pages were re-read** on 2026-12-23: every route time and every printed quote matched.
+- **The NEW tag wraps the side-list entry.** `audit:newcontent` reports that "Transportation &
+  Carpool" takes two lines in the side list while its NEW tag shows (30 days), then one. It is the
+  longest one-line area name with a tag. Left as is: this plan adds no CSS.
+- **`audit:daterender`** lists seven English dates per locale, all in this area's untranslated text,
+  and **`audit:rtlpunct`** one mark, the untranslated "Research current as of …" line. Phase 2
+  clears both. `audit:moneyrender` lists only a Latest News headline and preview, which are exempt.
+
+### Adversarial review 2026-12-24
+
+Pass 1: 7 found, 7 confirmed, 0 rejected; 5 fixed at the developer's pick, 2 were plan step 17,
+not yet run, and are done. Pass 2 (on the fixes): 1 found, 1 confirmed, 1 fixed. Pass 3 (on that
+fix): 0 found. Pass 4: skipped, nothing changed after pass 3. Open: none. Fixed, not re-reviewed:
+none.
+
+- 1.1 must-fix, design project not re-captured though the docs said so: done (step 17).
+- 1.2 should-fix, `design-sync.md` lacked the inventory row and capture command: done (step 17).
+- 1.3 should-fix, the June 5 deadline had no school year and the closed registration was only in a
+  dev note: fixed in the lead, the tile, Signing Up and the waitlist question.
+- 1.4 should-fix, the aid question ignored the endowment page's partial answer: fixed, quoted.
+- 1.5 minor, After School was not registered as a source the Carpool card restates: fixed.
+- 1.6 minor, the Middle School front-lot rule omitted quick stops: fixed.
+- 1.7 minor, an implementation note named a correction that was not made: fixed.
+- 2.1 minor, the new registry entry had no command and printed an empty "Run:" heading: fixed.
