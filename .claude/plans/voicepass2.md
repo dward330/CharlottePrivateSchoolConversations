@@ -1,7 +1,7 @@
 ---
 name: voicepass2
 title: Speak with the school, batch 2 of 5 — College Support and High School Placement
-status: in-progress
+status: english-done
 phases: 2
 created: 2026-12-24
 branch: feat/voicepass2
@@ -90,3 +90,28 @@ As in `voicepass.md`, plus:
   component prints that note only beside one. That was so before this batch.
 - **`check:live`** fails as expected until Phase 2: 172 stale entries per locale. `check:metrics` exits 1 on
   its standing advisories, untouched here.
+- **Outside the ledger:** Phase 2 should read the English from `src/data`, not from `rewrites.json` alone: V6181's
+  passage also changed “defences” and “genuine list”.
+
+### Adversarial review 2026-12-24
+
+| Pass | Found | Confirmed | Rejected | Fixed | Declined |
+|---|--:|--:|--:|--:|--:|
+| 1 | 12 | 12 | 0 | 12 | 0 |
+| 2 (on the pass-1 fixes) | 4 | 4 | 0 | 4 | 0 |
+| 3 (on the pass-2 fixes) | 1 | 1 | 0 | 1 | 0 |
+| 4 | skipped: the pass-3 fix was a pure deletion | | | | |
+
+Pass 1, all fixed: (1) Cannon's 90% tile called a share of students, when the school does not say whether it
+counts students or exams; (2) Charlotte Christian's discipline policy read as the NACAC's, and “expect and
+advise” had been softened; (3) learning support called the only gap; (4) Covenant Day's headline repeated by its
+subhead; (5) “we judge” on Gaston Day; (6) a stiff Gaston Day line; (7) “describes as exclusive” on Charlotte
+Prep; (8) a “So” that no longer followed on Charlotte Catholic; (9) “yet” implied a coming Cannon course; (10)
+“exam by exam” meant the score breakdown on Hickory Grove; (11) one AP point made three times on Charlotte
+Catholic; (12) Covenant Day's `verify` flag left out the yearly-refresh check.
+
+Pass 2, all fixed: (1) a circular Gaston Day line; (2) an unsupported “best signs” claim there; (3) Charlotte
+Christian's headline and subhead gave the same advice; (4) the Covenant Day flag claimed a refresh “every year”
+from editions that skip 2025–26.
+
+Pass 3, fixed: (1) Gaston Day's “not through the school’s name” went further than the original.

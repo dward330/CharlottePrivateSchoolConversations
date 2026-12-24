@@ -592,7 +592,7 @@ Page: `/school/gaston-day/#topic-college-support`
 
 - **V6988** `edge.subhead`
   - Before: What the school cannot offer is wide name recognition. Gaston Day is a 510-student school in Gastonia, not a nationally known feeder school. So its case rests on being distinctive, not on sending many students.
-  - After: Gaston Day is a 510-student school in Gastonia, not a nationally known feeder school. Its students stand out through programs like these, not through the school’s name.
+  - After: Gaston Day is a 510-student school in Gastonia, not a nationally known feeder school. Its students stand out through programs like these.
 
 - **V7002** `edge.levers[1].note`
   - Before: The school publishes no evidence of ties with college admissions offices. It gives no counts of college rep visits and makes no claims about its alumni network. So its pull with colleges is judged from accreditation and profile quality, not shown.

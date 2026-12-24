@@ -637,7 +637,7 @@ export const gastonDay: CollegeSupportProgram = {
     headline:
       'The standout strengths here are unusually concrete. Its VEX Robotics squad reached TSA Nationals in its first year. And every senior must complete a 40-hour Capstone.',
     subhead:
-      'Gaston Day is a 510-student school in Gastonia, not a nationally known feeder school. Its students stand out through programs like these, not through the school’s name.',
+      'Gaston Day is a 510-student school in Gastonia, not a nationally known feeder school. Its students stand out through programs like these.',
     levers: [
       {
         title: 'Lever 1 — Build the spike',
