@@ -1,11 +1,11 @@
 ---
 name: voicepass6
 title: Speak with the school, milder lines 1 of 2 — College Support, High School Placement, Sports, The Arts and eight site labels
-status: english-done
+status: implemented
 phases: 2
 created: 2026-12-24
 branch: feat/voicepass6
-prs: []
+prs: [645]
 ---
 
 # Speak with the school, milder lines 1 of 2 — College Support, High School Placement, Sports, The Arts and eight site labels
@@ -186,3 +186,25 @@ Pass 2, all fixed: (1) British "marks"; (2) "Documented commits" (Charlotte Cath
 (Charlotte Catholic's musicals); (4) "one teacher" (Cannon); (5) counts in these records; (6) the R6 descriptions.
 
 Pass 3, both fixed: (1) a row count here; (2) the R6 comment.
+
+### Phase 2 (2026-12-24)
+
+- **Approval:** the user approved the English as it stood.
+- **Work:** 320 distinct strings per locale (150 College Support, 4 High School Placement, 60 Sports, 93 The Arts, 13
+  Compare; 323 counts the repeats), equal in all nine, plus the eight catalog keys (six changed in the six locales whose
+  `categoryLinked_*` already said "its page"). Each was revised from its approved predecessor by one translator per locale and
+  applied centrally by stamp. No untouched translation changed.
+- **Central fixes:** ten: the Hindi "(median)" gloss, a gap-year count in es and hi, a finalist's gender in es, fr and it, and two
+  words in a Telugu Compare cell. They and the soft spots are in `src/data/overlays/NOTES.md`.
+- **Checks:** `npm run build` green (so `check:live` is back to 0); `check:fr`, `bidi`, `fa`, `hi`, `script`, `dates`, `money`,
+  `currency`, `moneytext`, and `check_figures.py` and `check:sepdrift` per locale pass; `check:digits` 4 to review, all kept
+  (`NOTES.md`); `i18n:leaks` lists nothing from this batch. `check_work_integrity.mjs` was replaced by a scripted
+  comparison, as in batches 1–5.
+- **Browser:** every changed line was found in es, hi and fa on all 13 school pages and in Compare (13 of 13), and in fa and ar at
+  390px on Charlotte Latin, Charlotte Prep and Trinity. No English left, no overflow. The one script error is the class picker
+  on Charlotte Prep and Trinity noted under Phase 1. The four audits ran over
+  every page: `audit:mobile`, `audit:rtlpunct` and `audit:daterender` pass. `audit:moneyrender` exits 1 on one item only, a live
+  Charlotte Catholic Latest News story with "$1,000" in its headline and preview, as in batch 5. News is never localized.
+- **English left as it was, for a later pass:** `7af65c38` "a placement count"; `0e2101ca` "to help build one"; `d5f2290d` "his
+  goal is to be the epicenter" (Grier or the program?); `699ad754` "Blutopia stands out" does not say it is a magazine;
+  `10a7d180` a finalist with no noun; also `2722f63a`, `94b98aca`, `487bb3f7`, `72d9b7e7`, `1c66c277` and `831bc8b0`.
