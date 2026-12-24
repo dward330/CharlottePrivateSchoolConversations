@@ -259,7 +259,8 @@
       "text": "7:30 am",
       "of": "8f2c25ab",
       "at": [
-        "charlotte-country-day:routes.groups[0].rows[5].stops[1].time"
+        "charlotte-country-day:routes.groups[0].rows[5].stops[1].time",
+        "cannon:carpool.cells[0].value"
       ],
       "t": "7:30 a.m."
     },
@@ -283,7 +284,9 @@
       "text": "3:00 pm",
       "of": "436af2cf",
       "at": [
-        "charlotte-country-day:routes.groups[1].rows[0].stops[0].time"
+        "charlotte-country-day:routes.groups[1].rows[0].stops[0].time",
+        "cannon:stats[3].value",
+        "cannon:carpool.cells[2].value"
       ],
       "t": "3:00 p.m."
     },
@@ -751,7 +754,8 @@
       "text": "CONTACT",
       "of": "d04dc443",
       "at": [
-        "charlotte-country-day:signup.entries[5].chip.word"
+        "charlotte-country-day:signup.entries[5].chip.word",
+        "cannon:signup.entries[5].chip.word"
       ],
       "t": "संपर्क"
     },
@@ -759,7 +763,8 @@
       "text": "Who to ask about the bus",
       "of": "89a0df01",
       "at": [
-        "charlotte-country-day:signup.entries[5].title"
+        "charlotte-country-day:signup.entries[5].title",
+        "cannon:signup.entries[5].title"
       ],
       "t": "बस के बारे में किससे पूछें"
     },
@@ -951,7 +956,8 @@
       "text": "Student drivers",
       "of": "a2697e17",
       "at": [
-        "charlotte-country-day:carpool.cells[9].title"
+        "charlotte-country-day:carpool.cells[9].title",
+        "cannon:carpool.cells[9].title"
       ],
       "t": "गाड़ी चलाने वाले छात्र"
     },
@@ -967,7 +973,8 @@
       "text": "Lightning hold",
       "of": "0c135b06",
       "at": [
-        "charlotte-country-day:carpool.cells[10].title"
+        "charlotte-country-day:carpool.cells[10].title",
+        "cannon:carpool.cells[8].title"
       ],
       "t": "बिजली कड़कने पर रोक"
     },
@@ -999,7 +1006,8 @@
       "text": "Questions the school’s own pages leave open, to bring to a tour or an admissions call.",
       "of": "1efec13f",
       "at": [
-        "charlotte-country-day:ask.headline"
+        "charlotte-country-day:ask.headline",
+        "cannon:ask.headline"
       ],
       "t": "वे सवाल जिनका जवाब स्कूल के अपने पेज नहीं देते, स्कूल टूर या दाख़िला कॉल पर पूछने के लिए।"
     },
@@ -1090,6 +1098,753 @@
         "charlotte-country-day:ask.asOf"
       ],
       "t": "23 दिसंबर 2026"
+    },
+    {
+      "text": "Getting to school at Cannon: buses cover four counties and pick up at group stops called hubs, from Mooresville and Salisbury to Charlotte. An activity bus runs in each sports season.",
+      "of": "555a4dcd",
+      "at": [
+        "cannon:lead.strong"
+      ],
+      "t": "Cannon तक पहुँचना: बसें चार काउंटियों में चलती हैं और hub कहे जाने वाले समूह स्टॉप से बच्चों को लेती हैं, Mooresville और Salisbury से लेकर Charlotte तक। हर खेल सीज़न में गतिविधियों के लिए एक बस चलती है।"
+    },
+    {
+      "text": "Families register in the My Cannon Portal, and seats depend on space. The public pages give no deadline.",
+      "of": "c91a0a31",
+      "at": [
+        "cannon:lead.muted"
+      ],
+      "t": "परिवार My Cannon Portal में पंजीकरण करते हैं, और सीटें जगह होने पर मिलती हैं। सार्वजनिक पेज कोई अंतिम तिथि नहीं बताते।"
+    },
+    {
+      "text": "bus routes",
+      "of": "863cd7a1",
+      "at": [
+        "cannon:stats[0].label"
+      ],
+      "t": "बस रूट"
+    },
+    {
+      "text": "with nearly 40 hub stops",
+      "of": "4061df98",
+      "at": [
+        "cannon:stats[0].note"
+      ],
+      "t": "लगभग 40 hub स्टॉप के साथ"
+    },
+    {
+      "text": "round trip, first child",
+      "of": "56bc515e",
+      "at": [
+        "cannon:stats[1].label"
+      ],
+      "t": "आना-जाना, पहला बच्चा"
+    },
+    {
+      "text": "2026–27 fee; the school lists one price, with no zones",
+      "of": "dba7991f",
+      "at": [
+        "cannon:stats[1].note"
+      ],
+      "t": "2026–27 का शुल्क; स्कूल एक ही दाम बताता है, कोई ज़ोन नहीं"
+    },
+    {
+      "text": "activity bus",
+      "of": "748ef682",
+      "at": [
+        "cannon:stats[2].label"
+      ],
+      "t": "गतिविधियों के लिए बस"
+    },
+    {
+      "text": "per athletic season in 2026–27",
+      "of": "9a575c24",
+      "at": [
+        "cannon:stats[2].note"
+      ],
+      "t": "2026–27 में प्रति खेल सीज़न"
+    },
+    {
+      "text": "pickup begins",
+      "of": "8c3ca969",
+      "at": [
+        "cannon:stats[3].label"
+      ],
+      "t": "बच्चों को लेना शुरू"
+    },
+    {
+      "text": "for every division; 11:45 am on early-dismissal days",
+      "of": "45a48c37",
+      "at": [
+        "cannon:stats[3].note"
+      ],
+      "t": "हर डिवीज़न के लिए; जल्दी छुट्टी वाले दिनों में 11:45 a.m."
+    },
+    {
+      "text": "Cannon runs 14 bus routes with nearly 40 group stops, called hubs. The public pages name the areas and some neighborhoods, but not the stop times.",
+      "of": "c1294900",
+      "at": [
+        "cannon:routes.headline"
+      ],
+      "t": "Cannon 14 बस रूट चलाता है, जिनमें लगभग 40 समूह स्टॉप हैं, जिन्हें hub कहते हैं। सार्वजनिक पेज इलाक़ों और कुछ मोहल्लों के नाम बताते हैं, पर स्टॉप के समय नहीं।"
+    },
+    {
+      "text": "Where the buses go",
+      "of": "509ac5c9",
+      "at": [
+        "cannon:routes.areas[0].name"
+      ],
+      "t": "बसें कहाँ जाती हैं"
+    },
+    {
+      "text": "Areas on the bus routes",
+      "of": "3cafa16f",
+      "at": [
+        "cannon:routes.areas[0].rows[0].name"
+      ],
+      "t": "बस रूट वाले इलाक़े"
+    },
+    {
+      "text": "Neighborhoods with a stop",
+      "of": "da69c4b3",
+      "at": [
+        "cannon:routes.areas[0].rows[1].name"
+      ],
+      "t": "स्टॉप वाले मोहल्ले"
+    },
+    {
+      "text": "The school adds “numerous other neighborhoods.”",
+      "of": "92abacd6",
+      "at": [
+        "cannon:routes.areas[0].rows[1].text"
+      ],
+      "t": "स्कूल इसमें “कई दूसरे मोहल्ले” भी जोड़ता है।"
+    },
+    {
+      "text": "Stop places and times",
+      "of": "06acf4e0",
+      "at": [
+        "cannon:routes.areas[0].rows[2].name"
+      ],
+      "t": "स्टॉप की जगहें और समय"
+    },
+    {
+      "text": "Families see the hub stops after they log in to the My Cannon Portal.",
+      "of": "bb9ffa57",
+      "at": [
+        "cannon:routes.areas[0].rows[2].text"
+      ],
+      "t": "परिवार My Cannon Portal में लॉग इन करने के बाद hub स्टॉप देखते हैं।"
+    },
+    {
+      "text": "Where are the hub stops, and what time does the bus reach each one?",
+      "of": "37e6eec0",
+      "at": [
+        "cannon:routes.areas[0].rows[2].question"
+      ],
+      "t": "hub स्टॉप कहाँ हैं, और बस हर स्टॉप पर कितने बजे पहुँचती है?"
+    },
+    {
+      "text": "A hub is a group stop. The school says hubs cut ride times and improve on-time arrivals.",
+      "of": "8fde7d20",
+      "at": [
+        "cannon:routes.note"
+      ],
+      "t": "hub एक समूह स्टॉप है। स्कूल कहता है कि hub से सफ़र छोटा होता है और बसें समय पर पहुँचती हैं।"
+    },
+    {
+      "text": "A round trip costs $1,990 for a first child and $1,890 for each sibling in 2026–27. Families who ride now and then pay $12.00 a ride, plus a $200 registration fee.",
+      "of": "b2fc7b9c",
+      "at": [
+        "cannon:cost.headline"
+      ],
+      "t": "2026–27 में आने-जाने का शुल्क पहले बच्चे के लिए $1,990 और हर भाई-बहन के लिए $1,890 है। कभी-कभार बस लेने वाले परिवार हर सफ़र के $12.00 देते हैं, और साथ में $200 का पंजीकरण शुल्क।"
+    },
+    {
+      "text": "Round trip, first child",
+      "of": "48e6227e",
+      "at": [
+        "cannon:cost.cells[0].title"
+      ],
+      "t": "आना-जाना, पहला बच्चा"
+    },
+    {
+      "text": "For 2026–27.",
+      "of": "cb761d26",
+      "at": [
+        "cannon:cost.cells[0].text",
+        "cannon:cost.cells[1].text",
+        "cannon:cost.cells[2].text",
+        "cannon:cost.cells[3].text"
+      ],
+      "t": "2026–27 के लिए।"
+    },
+    {
+      "text": "Round trip, each sibling",
+      "of": "1c581051",
+      "at": [
+        "cannon:cost.cells[1].title"
+      ],
+      "t": "आना-जाना, हर भाई-बहन"
+    },
+    {
+      "text": "One way, first child",
+      "of": "14a31200",
+      "at": [
+        "cannon:cost.cells[2].title"
+      ],
+      "t": "एकतरफ़ा, पहला बच्चा"
+    },
+    {
+      "text": "One way, each sibling",
+      "of": "afe16433",
+      "at": [
+        "cannon:cost.cells[3].title"
+      ],
+      "t": "एकतरफ़ा, हर भाई-बहन"
+    },
+    {
+      "text": "Single drop-in ride",
+      "of": "3dda8f08",
+      "at": [
+        "cannon:cost.cells[4].title"
+      ],
+      "t": "एक drop-in (कभी-कभार का) सफ़र"
+    },
+    {
+      "text": "One way, in 2026–27, for students without a bus contract.",
+      "of": "b1aa4d63",
+      "at": [
+        "cannon:cost.cells[4].text"
+      ],
+      "t": "एकतरफ़ा, 2026–27 में, उन छात्रों के लिए जिनका बस अनुबंध नहीं है।"
+    },
+    {
+      "text": "Drop-in registration",
+      "of": "7d52e771",
+      "at": [
+        "cannon:cost.cells[5].title"
+      ],
+      "t": "Drop-in पंजीकरण"
+    },
+    {
+      "text": "New in 2026–27 for families who ride now and then. It holds a seat and is non-refundable.",
+      "of": "d5bb8f03",
+      "at": [
+        "cannon:cost.cells[5].text"
+      ],
+      "t": "कभी-कभार बस लेने वाले परिवारों के लिए 2026–27 में नया। इससे सीट पक्की होती है और यह शुल्क वापस नहीं होता।"
+    },
+    {
+      "text": "Activity bus",
+      "of": "9c619c22",
+      "at": [
+        "cannon:cost.cells[6].title"
+      ],
+      "t": "गतिविधियों के लिए बस"
+    },
+    {
+      "text": "Per athletic season in 2026–27: fall, winter or spring.",
+      "of": "44ef0912",
+      "at": [
+        "cannon:cost.cells[6].text"
+      ],
+      "t": "2026–27 में प्रति खेल सीज़न: पतझड़, सर्दी या वसंत।"
+    },
+    {
+      "text": "Financial aid",
+      "of": "d9077902",
+      "at": [
+        "cannon:cost.cells[7].title"
+      ],
+      "t": "वित्तीय सहायता"
+    },
+    {
+      "text": "Cannon’s financial aid does not cover the bus.",
+      "of": "8e5082bd",
+      "at": [
+        "cannon:cost.cells[7].text"
+      ],
+      "t": "Cannon की वित्तीय सहायता में बस शामिल नहीं है।"
+    },
+    {
+      "text": "An activity bus runs in the fall, winter and spring sports seasons for $290 a season. The public pages do not give its times or stops.",
+      "of": "8e883109",
+      "at": [
+        "cannon:late.headline"
+      ],
+      "t": "पतझड़, सर्दी और वसंत के खेल सीज़न में गतिविधियों के लिए एक बस चलती है, $290 प्रति सीज़न। सार्वजनिक पेज इसके समय या स्टॉप नहीं बताते।"
+    },
+    {
+      "text": "ACTIVITY BUS",
+      "of": "933642a2",
+      "at": [
+        "cannon:late.entries[0].chip.word"
+      ],
+      "t": "गतिविधि बस"
+    },
+    {
+      "text": "Sold by the season",
+      "of": "862da0c8",
+      "at": [
+        "cannon:late.entries[0].title"
+      ],
+      "t": "सीज़न के हिसाब से बिकती है"
+    },
+    {
+      "text": "Fall, winter or spring, at $290 per athletic season in 2026–27.",
+      "of": "d93ec848",
+      "at": [
+        "cannon:late.entries[0].text"
+      ],
+      "t": "पतझड़, सर्दी या वसंत, 2026–27 में $290 प्रति खेल सीज़न।"
+    },
+    {
+      "text": "MIDDLE SCHOOL",
+      "of": "f44b30b4",
+      "at": [
+        "cannon:late.entries[1].chip.word"
+      ],
+      "t": "MIDDLE SCHOOL"
+    },
+    {
+      "text": "Built around team practice",
+      "of": "f262a062",
+      "at": [
+        "cannon:late.entries[1].title"
+      ],
+      "t": "टीम के अभ्यास के हिसाब से"
+    },
+    {
+      "text": "The school says the bus “caters to the Middle School sports team practice schedule.”",
+      "of": "377a42f1",
+      "at": [
+        "cannon:late.entries[1].text"
+      ],
+      "t": "स्कूल कहता है कि यह बस “Middle School की खेल टीमों के अभ्यास की समय-सारणी के अनुसार” चलती है।"
+    },
+    {
+      "text": "Families register for the bus in the My Cannon Portal, and seats depend on space. Bus contracts are billed in September and January.",
+      "of": "7ef11dff",
+      "at": [
+        "cannon:signup.headline"
+      ],
+      "t": "परिवार बस के लिए My Cannon Portal में पंजीकरण करते हैं, और सीटें जगह होने पर मिलती हैं। बस अनुबंधों का बिल सितंबर और जनवरी में आता है।"
+    },
+    {
+      "text": "PORTAL",
+      "of": "94591b4b",
+      "at": [
+        "cannon:signup.entries[0].chip.word"
+      ],
+      "t": "पोर्टल"
+    },
+    {
+      "text": "Where to register",
+      "of": "e6ebe3c6",
+      "at": [
+        "cannon:signup.entries[0].title"
+      ],
+      "t": "पंजीकरण कहाँ करें"
+    },
+    {
+      "text": "Log in to the My Cannon Portal to sign up, see the hub stops and read the bus policies.",
+      "of": "fe3481e8",
+      "at": [
+        "cannon:signup.entries[0].text"
+      ],
+      "t": "पंजीकरण करने, hub स्टॉप देखने और बस के नियम पढ़ने के लिए My Cannon Portal में लॉग इन करें।"
+    },
+    {
+      "text": "SPACE",
+      "of": "1808f0e5",
+      "at": [
+        "cannon:signup.entries[1].chip.word"
+      ],
+      "t": "जगह"
+    },
+    {
+      "text": "Seats are limited",
+      "of": "b4e10cf1",
+      "at": [
+        "cannon:signup.entries[1].title"
+      ],
+      "t": "सीटें सीमित हैं"
+    },
+    {
+      "text": "The school offers the bus “space permitting.”",
+      "of": "b32010ee",
+      "at": [
+        "cannon:signup.entries[1].text"
+      ],
+      "t": "स्कूल बस की सुविधा “जगह होने पर” देता है।"
+    },
+    {
+      "text": "DROP-IN",
+      "of": "f5aab980",
+      "at": [
+        "cannon:signup.entries[2].chip.word"
+      ],
+      "t": "DROP-IN"
+    },
+    {
+      "text": "For families who ride now and then",
+      "of": "36838d76",
+      "at": [
+        "cannon:signup.entries[2].title"
+      ],
+      "t": "कभी-कभार बस लेने वाले परिवारों के लिए"
+    },
+    {
+      "text": "Register and pay the $200 fee, which holds a seat. Each ride is then $12.00 one way.",
+      "of": "b6159a2f",
+      "at": [
+        "cannon:signup.entries[2].text"
+      ],
+      "t": "पंजीकरण करें और $200 का शुल्क दें, जिससे सीट पक्की होती है। फिर हर सफ़र $12.00 का है, एकतरफ़ा।"
+    },
+    {
+      "text": "NO CONTRACT",
+      "of": "810d58ec",
+      "at": [
+        "cannon:signup.entries[3].chip.word"
+      ],
+      "t": "बिना अनुबंध"
+    },
+    {
+      "text": "Riding home with a friend",
+      "of": "bce3dc2e",
+      "at": [
+        "cannon:signup.entries[3].title"
+      ],
+      "t": "दोस्त के साथ घर जाना"
+    },
+    {
+      "text": "A student who rides without a contract is billed the drop-in rate.",
+      "of": "bccdc73b",
+      "at": [
+        "cannon:signup.entries[3].text"
+      ],
+      "t": "जो छात्र बिना अनुबंध के बस लेता है, उससे drop-in दर ली जाती है।"
+    },
+    {
+      "text": "September",
+      "of": "c212b600",
+      "at": [
+        "cannon:signup.entries[4].chip.when"
+      ],
+      "t": "सितंबर"
+    },
+    {
+      "text": "The first bus bill",
+      "of": "23b4f03d",
+      "at": [
+        "cannon:signup.entries[4].title"
+      ],
+      "t": "बस का पहला बिल"
+    },
+    {
+      "text": "Contracts are billed twice a year, in September and January. Drop-in rides go on the monthly statement.",
+      "of": "2d391bbd",
+      "at": [
+        "cannon:signup.entries[4].text"
+      ],
+      "t": "अनुबंधों का बिल साल में दो बार आता है, सितंबर और जनवरी में। Drop-in सफ़र मासिक स्टेटमेंट में जुड़ते हैं।"
+    },
+    {
+      "text": "The Admission Office, admission@cannonschool.org. The bus page lists no contact of its own.",
+      "of": "abb6a39a",
+      "at": [
+        "cannon:signup.entries[5].text"
+      ],
+      "t": "Admission Office (दाख़िला कार्यालय), admission@cannonschool.org. बस वाला पेज अपना कोई संपर्क नहीं देता।"
+    },
+    {
+      "text": "Students may arrive from 7:30 am, and pickup begins at 3:00 pm. Parents who drive use the car line and stay in their cars.",
+      "of": "d847fdb6",
+      "at": [
+        "cannon:carpool.headline"
+      ],
+      "t": "छात्र 7:30 a.m. से आ सकते हैं, और बच्चों को लेना 3:00 p.m. पर शुरू होता है। गाड़ी से आने वाले माता-पिता कार लाइन में लगते हैं और गाड़ी में ही रहते हैं।"
+    },
+    {
+      "text": "Earliest drop-off",
+      "of": "2607e441",
+      "at": [
+        "cannon:carpool.cells[0].title"
+      ],
+      "t": "सबसे जल्दी छोड़ने का समय"
+    },
+    {
+      "text": "For every division.",
+      "of": "d613c7bc",
+      "at": [
+        "cannon:carpool.cells[0].text"
+      ],
+      "t": "हर डिवीज़न के लिए।"
+    },
+    {
+      "text": "When a student is late",
+      "of": "9091ca99",
+      "at": [
+        "cannon:carpool.cells[1].title"
+      ],
+      "t": "छात्र कब देर से माना जाता है"
+    },
+    {
+      "text": "From 8:10 am in Lower School, 8:05 am in Middle School and 8:11 am in Upper School.",
+      "of": "0cd78001",
+      "at": [
+        "cannon:carpool.cells[1].text"
+      ],
+      "t": "Lower School में 8:10 a.m. से, Middle School में 8:05 a.m. से और Upper School में 8:11 a.m. से।"
+    },
+    {
+      "text": "Pickup",
+      "of": "856f3aa5",
+      "at": [
+        "cannon:carpool.cells[2].title"
+      ],
+      "t": "बच्चों को लेना"
+    },
+    {
+      "text": "For every division. On early-dismissal days, pickup is at 11:45 am.",
+      "of": "3a9a0097",
+      "at": [
+        "cannon:carpool.cells[2].text"
+      ],
+      "t": "हर डिवीज़न के लिए। जल्दी छुट्टी वाले दिनों में बच्चों को 11:45 a.m. पर लिया जाता है।"
+    },
+    {
+      "text": "Joining the afternoon line",
+      "of": "56a3a0b2",
+      "at": [
+        "cannon:carpool.cells[3].title"
+      ],
+      "t": "दोपहर बाद की लाइन में लगना"
+    },
+    {
+      "text": "2:30 pm",
+      "of": "4174f8f9",
+      "at": [
+        "cannon:carpool.cells[3].value"
+      ],
+      "t": "2:30 p.m."
+    },
+    {
+      "text": "The school asks parents to arrive no earlier than this.",
+      "of": "b14ab06f",
+      "at": [
+        "cannon:carpool.cells[3].text"
+      ],
+      "t": "स्कूल माता-पिता से कहता है कि इससे पहले न आएँ।"
+    },
+    {
+      "text": "Morning car line",
+      "of": "6d178381",
+      "at": [
+        "cannon:carpool.cells[4].title"
+      ],
+      "t": "सुबह की कार लाइन"
+    },
+    {
+      "text": "Pull as far forward as staff direct and stay in the car. Children get out on the right side, and staff help those who need it.",
+      "of": "04e6b609",
+      "at": [
+        "cannon:carpool.cells[4].text"
+      ],
+      "t": "स्टाफ़ जहाँ तक कहे, वहाँ तक आगे बढ़ें और गाड़ी में ही रहें। बच्चे दाईं ओर से उतरते हैं, और जिन्हें ज़रूरत हो, स्टाफ़ उनकी मदद करता है।"
+    },
+    {
+      "text": "Afternoon car line",
+      "of": "b5f088a9",
+      "at": [
+        "cannon:carpool.cells[5].title"
+      ],
+      "t": "दोपहर बाद की कार लाइन"
+    },
+    {
+      "text": "Put your name placard on the dashboard, then the green sheet on top once your children are in. Parents may not park and wait. Staff walk Lower School students to the car.",
+      "of": "9c979694",
+      "at": [
+        "cannon:carpool.cells[5].text"
+      ],
+      "t": "अपने नाम का कार्ड डैशबोर्ड पर रखें, और बच्चों के बैठ जाने पर उसके ऊपर हरा काग़ज़ रखें। माता-पिता गाड़ी खड़ी करके इंतज़ार नहीं कर सकते। स्टाफ़ Lower School के छात्रों को गाड़ी तक पहुँचाता है।"
+    },
+    {
+      "text": "Finding the bus",
+      "of": "9ad708d3",
+      "at": [
+        "cannon:carpool.cells[6].title"
+      ],
+      "t": "अपनी बस ढूँढना"
+    },
+    {
+      "text": "Buses line up in a different order each day. Drivers stand outside to help students find the right one.",
+      "of": "35f61a9c",
+      "at": [
+        "cannon:carpool.cells[6].text"
+      ],
+      "t": "बसें हर दिन अलग क्रम में खड़ी होती हैं। सही बस ढूँढने में छात्रों की मदद के लिए ड्राइवर बाहर खड़े रहते हैं।"
+    },
+    {
+      "text": "Walking to Kings Crossing",
+      "of": "e9580da7",
+      "at": [
+        "cannon:carpool.cells[7].title"
+      ],
+      "t": "पैदल Kings Crossing जाना"
+    },
+    {
+      "text": "Students are supervised at the crosswalk.",
+      "of": "a9af73cc",
+      "at": [
+        "cannon:carpool.cells[7].text"
+      ],
+      "t": "क्रॉसवॉक पर छात्रों की निगरानी होती है।"
+    },
+    {
+      "text": "Dismissal stops during a lightning alert. The school tells families by email, phone and text. If traffic backs up, wait at the Dorton Park lot.",
+      "of": "c5826b28",
+      "at": [
+        "cannon:carpool.cells[8].text"
+      ],
+      "t": "बिजली कड़कने की चेतावनी के दौरान छुट्टी रोक दी जाती है। स्कूल परिवारों को ईमेल, फ़ोन और टेक्स्ट से बताता है। अगर ट्रैफ़िक जमा हो जाए, तो Dorton Park की पार्किंग में इंतज़ार करें।"
+    },
+    {
+      "text": "The public pages do not say which grades may drive, or whether a parking permit is needed.",
+      "of": "958df961",
+      "at": [
+        "cannon:carpool.cells[9].text"
+      ],
+      "t": "सार्वजनिक पेज यह नहीं बताते कि किन कक्षाओं के छात्र गाड़ी चला सकते हैं, या पार्किंग परमिट चाहिए या नहीं।"
+    },
+    {
+      "text": "Which grades may drive to school, and is a parking permit needed? If so, what does it cost?",
+      "of": "bc7256b8",
+      "at": [
+        "cannon:carpool.cells[9].question"
+      ],
+      "t": "किन कक्षाओं के छात्र गाड़ी चलाकर स्कूल आ सकते हैं, और क्या पार्किंग परमिट चाहिए? अगर हाँ, तो उसका शुल्क कितना है?"
+    },
+    {
+      "text": "The car-line rules come from a page written for 2025–26, during construction that has since finished. Ask whether anything has changed.",
+      "of": "6d3ac2db",
+      "at": [
+        "cannon:carpool.note"
+      ],
+      "t": "कार लाइन के नियम 2025–26 के लिए लिखे गए पेज से हैं, जब निर्माण चल रहा था। वह निर्माण अब पूरा हो चुका है। पूछें कि क्या कुछ बदला है।"
+    },
+    {
+      "text": "Your homepage says 14 bus routes, and your Transportation page says “a dozen.” How many run this year?",
+      "of": "4548625e",
+      "at": [
+        "cannon:ask.questions[0]"
+      ],
+      "t": "आपका होमपेज 14 बस रूट बताता है, और आपका Transportation पेज “एक दर्जन”। इस साल कितने रूट चल रहे हैं?"
+    },
+    {
+      "text": "Which hub is closest to south Charlotte? The homepage says stops reach “South Charlotte,” but the route list says only “Charlotte.”",
+      "of": "63a70b28",
+      "at": [
+        "cannon:ask.questions[1]"
+      ],
+      "t": "दक्षिण Charlotte के सबसे पास कौन-सा hub है? होमपेज कहता है कि स्टॉप “South Charlotte” तक हैं, पर रूट सूची में केवल “Charlotte” लिखा है।"
+    },
+    {
+      "text": "Is there a hub in Cornelius? The FAQ lists it as a pick-up area, but the Transportation page’s list does not.",
+      "of": "8900300e",
+      "at": [
+        "cannon:ask.questions[2]"
+      ],
+      "t": "क्या Cornelius में कोई hub है? FAQ में यह बच्चों को लेने का इलाक़ा बताया गया है, पर Transportation पेज की सूची में नहीं है।"
+    },
+    {
+      "text": "Is the $200 drop-in registration paid once or every year, and is it per child or per family?",
+      "of": "f94944d0",
+      "at": [
+        "cannon:ask.questions[3]"
+      ],
+      "t": "$200 का drop-in पंजीकरण एक बार देना होता है या हर साल, और यह प्रति बच्चा है या प्रति परिवार?"
+    },
+    {
+      "text": "If my child rides home with a friend once, do we owe the $200 as well as the $12.00 ride?",
+      "of": "e6dba0d2",
+      "at": [
+        "cannon:ask.questions[4]"
+      ],
+      "t": "अगर मेरा बच्चा एक बार दोस्त के साथ घर जाए, तो क्या हमें $12.00 के सफ़र के साथ $200 भी देने होंगे?"
+    },
+    {
+      "text": "When does bus registration open and close, and is there a waitlist when a route is full?",
+      "of": "d5992cb9",
+      "at": [
+        "cannon:ask.questions[5]"
+      ],
+      "t": "बस का पंजीकरण कब खुलता और कब बंद होता है, और रूट भर जाने पर क्या प्रतीक्षा सूची होती है?"
+    },
+    {
+      "text": "When does the activity bus leave, where does it stop, and may Upper School athletes ride it?",
+      "of": "90f4de00",
+      "at": [
+        "cannon:ask.questions[6]"
+      ],
+      "t": "गतिविधियों वाली बस कब निकलती है, कहाँ रुकती है, और क्या Upper School के खिलाड़ी उसमें जा सकते हैं?"
+    },
+    {
+      "text": "Where do buses unload in the morning now that construction is finished? Has the car line changed too?",
+      "of": "e3c5feab",
+      "at": [
+        "cannon:ask.questions[7]"
+      ],
+      "t": "निर्माण पूरा होने के बाद अब सुबह छात्र बसों से कहाँ उतरते हैं? क्या कार लाइन भी बदली है?"
+    },
+    {
+      "text": "How early can students be dropped off? The School Hours page says 7:30 am, and the drop-off map says 7:00 am.",
+      "of": "05da2c5e",
+      "at": [
+        "cannon:ask.questions[8]"
+      ],
+      "t": "छात्रों को कितनी जल्दी छोड़ा जा सकता है? School Hours पेज 7:30 a.m. कहता है, और सुबह छोड़ने का नक्शा 7:00 a.m. कहता है।"
+    },
+    {
+      "text": "What time does the day start? The FAQ says 8:05 am. The School Hours page says 8:00 am for Lower and Middle School and 8:10 am for Upper School.",
+      "of": "008260fd",
+      "at": [
+        "cannon:ask.questions[9]"
+      ],
+      "t": "स्कूल का दिन कितने बजे शुरू होता है? FAQ में 8:05 a.m. लिखा है। School Hours पेज Lower और Middle School के लिए 8:00 a.m. और Upper School के लिए 8:10 a.m. बताता है।"
+    },
+    {
+      "text": "The 2025–26 Middle School handbook says students are supervised until 3:15 pm, then sent to After School Care. Is that still the rule, is there a charge, and is it the same in every division?",
+      "of": "ce24bcbe",
+      "at": [
+        "cannon:ask.questions[10]"
+      ],
+      "t": "2025–26 की Middle School हैंडबुक कहती है कि छात्रों की निगरानी 3:15 p.m. तक होती है, फिर उन्हें After School Care भेजा जाता है। क्या नियम अब भी यही है, क्या इसका शुल्क लगता है, और क्या यह हर डिवीज़न में एक जैसा है?"
+    },
+    {
+      "text": "Who runs the bus program this year? The Transportation page lists no contact.",
+      "of": "8d977808",
+      "at": [
+        "cannon:ask.questions[11]"
+      ],
+      "t": "इस साल बस कार्यक्रम कौन चलाता है? Transportation पेज कोई संपर्क नहीं देता।"
+    },
+    {
+      "text": "How do families find out that a bus is running late?",
+      "of": "c856f3d7",
+      "at": [
+        "cannon:ask.questions[12]"
+      ],
+      "t": "परिवारों को कैसे पता चलता है कि बस देर से चल रही है?"
+    },
+    {
+      "text": "December 24, 2026",
+      "of": "1b4e7caa",
+      "at": [
+        "cannon:ask.asOf"
+      ],
+      "t": "24 दिसंबर 2026"
     }
   ]
 }

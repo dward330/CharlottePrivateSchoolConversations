@@ -259,7 +259,8 @@
       "text": "7:30 am",
       "of": "8f2c25ab",
       "at": [
-        "charlotte-country-day:routes.groups[0].rows[5].stops[1].time"
+        "charlotte-country-day:routes.groups[0].rows[5].stops[1].time",
+        "cannon:carpool.cells[0].value"
       ],
       "t": "7:30 a.m."
     },
@@ -283,7 +284,9 @@
       "text": "3:00 pm",
       "of": "436af2cf",
       "at": [
-        "charlotte-country-day:routes.groups[1].rows[0].stops[0].time"
+        "charlotte-country-day:routes.groups[1].rows[0].stops[0].time",
+        "cannon:stats[3].value",
+        "cannon:carpool.cells[2].value"
       ],
       "t": "3:00 p.m."
     },
@@ -751,7 +754,8 @@
       "text": "CONTACT",
       "of": "d04dc443",
       "at": [
-        "charlotte-country-day:signup.entries[5].chip.word"
+        "charlotte-country-day:signup.entries[5].chip.word",
+        "cannon:signup.entries[5].chip.word"
       ],
       "t": "KONTAK"
     },
@@ -759,7 +763,8 @@
       "text": "Who to ask about the bus",
       "of": "89a0df01",
       "at": [
-        "charlotte-country-day:signup.entries[5].title"
+        "charlotte-country-day:signup.entries[5].title",
+        "cannon:signup.entries[5].title"
       ],
       "t": "Ki moun pou mande sou bis la"
     },
@@ -951,7 +956,8 @@
       "text": "Student drivers",
       "of": "a2697e17",
       "at": [
-        "charlotte-country-day:carpool.cells[9].title"
+        "charlotte-country-day:carpool.cells[9].title",
+        "cannon:carpool.cells[9].title"
       ],
       "t": "Elèv ki kondui"
     },
@@ -967,7 +973,8 @@
       "text": "Lightning hold",
       "of": "0c135b06",
       "at": [
-        "charlotte-country-day:carpool.cells[10].title"
+        "charlotte-country-day:carpool.cells[10].title",
+        "cannon:carpool.cells[8].title"
       ],
       "t": "Kanpe pou zèklè"
     },
@@ -999,7 +1006,8 @@
       "text": "Questions the school’s own pages leave open, to bring to a tour or an admissions call.",
       "of": "1efec13f",
       "at": [
-        "charlotte-country-day:ask.headline"
+        "charlotte-country-day:ask.headline",
+        "cannon:ask.headline"
       ],
       "t": "Kesyon paj lekòl la kite san repons, pou w poze pandan yon vizit oswa yon apèl ak biwo admisyon an."
     },
@@ -1090,6 +1098,753 @@
         "charlotte-country-day:ask.asOf"
       ],
       "t": "23 desanm 2026"
+    },
+    {
+      "text": "Getting to school at Cannon: buses cover four counties and pick up at group stops called hubs, from Mooresville and Salisbury to Charlotte. An activity bus runs in each sports season.",
+      "of": "555a4dcd",
+      "at": [
+        "cannon:lead.strong"
+      ],
+      "t": "Ki jan pou rive lekòl Cannon: bis yo kouvri kat konte epi yo pran elèv nan arè pou gwoup yo rele hub, soti Mooresville ak Salisbury rive Charlotte. Gen yon bis pou aktivite nan chak sezon espò."
+    },
+    {
+      "text": "Families register in the My Cannon Portal, and seats depend on space. The public pages give no deadline.",
+      "of": "c91a0a31",
+      "at": [
+        "cannon:lead.muted"
+      ],
+      "t": "Fanmi yo enskri nan My Cannon Portal, epi plas yo depann de espas ki genyen. Paj piblik yo pa bay yon dat limit."
+    },
+    {
+      "text": "bus routes",
+      "of": "863cd7a1",
+      "at": [
+        "cannon:stats[0].label"
+      ],
+      "t": "wout bis"
+    },
+    {
+      "text": "with nearly 40 hub stops",
+      "of": "4061df98",
+      "at": [
+        "cannon:stats[0].note"
+      ],
+      "t": "ak prèske 40 arè hub"
+    },
+    {
+      "text": "round trip, first child",
+      "of": "56bc515e",
+      "at": [
+        "cannon:stats[1].label"
+      ],
+      "t": "ale-retou, premye timoun"
+    },
+    {
+      "text": "2026–27 fee; the school lists one price, with no zones",
+      "of": "dba7991f",
+      "at": [
+        "cannon:stats[1].note"
+      ],
+      "t": "pri 2026–27; lekòl la bay yon sèl pri, san zòn"
+    },
+    {
+      "text": "activity bus",
+      "of": "748ef682",
+      "at": [
+        "cannon:stats[2].label"
+      ],
+      "t": "bis pou aktivite"
+    },
+    {
+      "text": "per athletic season in 2026–27",
+      "of": "9a575c24",
+      "at": [
+        "cannon:stats[2].note"
+      ],
+      "t": "pou chak sezon espò nan 2026–27"
+    },
+    {
+      "text": "pickup begins",
+      "of": "8c3ca969",
+      "at": [
+        "cannon:stats[3].label"
+      ],
+      "t": "lè yo kòmanse vin chèche timoun"
+    },
+    {
+      "text": "for every division; 11:45 am on early-dismissal days",
+      "of": "45a48c37",
+      "at": [
+        "cannon:stats[3].note"
+      ],
+      "t": "pou tout divizyon yo; 11:45 a.m. jou lekòl lage bonè"
+    },
+    {
+      "text": "Cannon runs 14 bus routes with nearly 40 group stops, called hubs. The public pages name the areas and some neighborhoods, but not the stop times.",
+      "of": "c1294900",
+      "at": [
+        "cannon:routes.headline"
+      ],
+      "t": "Cannon gen 14 wout bis ak prèske 40 arè pou gwoup, yo rele hub. Paj piblik yo nonmen zòn yo ak kèk katye, men yo pa bay lè bis la pase nan arè yo."
+    },
+    {
+      "text": "Where the buses go",
+      "of": "509ac5c9",
+      "at": [
+        "cannon:routes.areas[0].name"
+      ],
+      "t": "Ki kote bis yo ale"
+    },
+    {
+      "text": "Areas on the bus routes",
+      "of": "3cafa16f",
+      "at": [
+        "cannon:routes.areas[0].rows[0].name"
+      ],
+      "t": "Zòn ki sou wout bis yo"
+    },
+    {
+      "text": "Neighborhoods with a stop",
+      "of": "da69c4b3",
+      "at": [
+        "cannon:routes.areas[0].rows[1].name"
+      ],
+      "t": "Katye ki gen yon arè"
+    },
+    {
+      "text": "The school adds “numerous other neighborhoods.”",
+      "of": "92abacd6",
+      "at": [
+        "cannon:routes.areas[0].rows[1].text"
+      ],
+      "t": "Lekòl la ajoute “anpil lòt katye”."
+    },
+    {
+      "text": "Stop places and times",
+      "of": "06acf4e0",
+      "at": [
+        "cannon:routes.areas[0].rows[2].name"
+      ],
+      "t": "Kote arè yo ye ak lè yo"
+    },
+    {
+      "text": "Families see the hub stops after they log in to the My Cannon Portal.",
+      "of": "bb9ffa57",
+      "at": [
+        "cannon:routes.areas[0].rows[2].text"
+      ],
+      "t": "Fanmi yo wè arè hub yo apre yo konekte nan My Cannon Portal."
+    },
+    {
+      "text": "Where are the hub stops, and what time does the bus reach each one?",
+      "of": "37e6eec0",
+      "at": [
+        "cannon:routes.areas[0].rows[2].question"
+      ],
+      "t": "Ki kote arè hub yo ye, epi a ki lè bis la rive nan chak?"
+    },
+    {
+      "text": "A hub is a group stop. The school says hubs cut ride times and improve on-time arrivals.",
+      "of": "8fde7d20",
+      "at": [
+        "cannon:routes.note"
+      ],
+      "t": "Yon hub se yon arè pou gwoup. Lekòl la di hub yo fè vwayaj yo pi kout epi yo ede bis yo rive alè."
+    },
+    {
+      "text": "A round trip costs $1,990 for a first child and $1,890 for each sibling in 2026–27. Families who ride now and then pay $12.00 a ride, plus a $200 registration fee.",
+      "of": "b2fc7b9c",
+      "at": [
+        "cannon:cost.headline"
+      ],
+      "t": "Yon ale-retou koute $1,990 pou premye timoun nan ak $1,890 pou chak frè oswa sè pou 2026–27. Fanmi ki pran bis la detanzantan peye $12.00 pou chak vwayaj, plis yon frè enskripsyon $200."
+    },
+    {
+      "text": "Round trip, first child",
+      "of": "48e6227e",
+      "at": [
+        "cannon:cost.cells[0].title"
+      ],
+      "t": "Ale-retou, premye timoun"
+    },
+    {
+      "text": "For 2026–27.",
+      "of": "cb761d26",
+      "at": [
+        "cannon:cost.cells[0].text",
+        "cannon:cost.cells[1].text",
+        "cannon:cost.cells[2].text",
+        "cannon:cost.cells[3].text"
+      ],
+      "t": "Pou 2026–27."
+    },
+    {
+      "text": "Round trip, each sibling",
+      "of": "1c581051",
+      "at": [
+        "cannon:cost.cells[1].title"
+      ],
+      "t": "Ale-retou, chak frè oswa sè"
+    },
+    {
+      "text": "One way, first child",
+      "of": "14a31200",
+      "at": [
+        "cannon:cost.cells[2].title"
+      ],
+      "t": "Yon sèl sans, premye timoun"
+    },
+    {
+      "text": "One way, each sibling",
+      "of": "afe16433",
+      "at": [
+        "cannon:cost.cells[3].title"
+      ],
+      "t": "Yon sèl sans, chak frè oswa sè"
+    },
+    {
+      "text": "Single drop-in ride",
+      "of": "3dda8f08",
+      "at": [
+        "cannon:cost.cells[4].title"
+      ],
+      "t": "Yon vwayaj detanzantan"
+    },
+    {
+      "text": "One way, in 2026–27, for students without a bus contract.",
+      "of": "b1aa4d63",
+      "at": [
+        "cannon:cost.cells[4].text"
+      ],
+      "t": "Yon sèl sans, nan 2026–27, pou elèv ki pa gen kontra bis."
+    },
+    {
+      "text": "Drop-in registration",
+      "of": "7d52e771",
+      "at": [
+        "cannon:cost.cells[5].title"
+      ],
+      "t": "Enskripsyon pou vwayaj detanzantan"
+    },
+    {
+      "text": "New in 2026–27 for families who ride now and then. It holds a seat and is non-refundable.",
+      "of": "d5bb8f03",
+      "at": [
+        "cannon:cost.cells[5].text"
+      ],
+      "t": "Li nouvo nan 2026–27 pou fanmi ki pran bis la detanzantan. Li kenbe yon plas epi li pa ranbousab."
+    },
+    {
+      "text": "Activity bus",
+      "of": "9c619c22",
+      "at": [
+        "cannon:cost.cells[6].title"
+      ],
+      "t": "Bis pou aktivite"
+    },
+    {
+      "text": "Per athletic season in 2026–27: fall, winter or spring.",
+      "of": "44ef0912",
+      "at": [
+        "cannon:cost.cells[6].text"
+      ],
+      "t": "Pou chak sezon espò nan 2026–27: otòn, ivè oswa prentan."
+    },
+    {
+      "text": "Financial aid",
+      "of": "d9077902",
+      "at": [
+        "cannon:cost.cells[7].title"
+      ],
+      "t": "Èd finansye"
+    },
+    {
+      "text": "Cannon’s financial aid does not cover the bus.",
+      "of": "8e5082bd",
+      "at": [
+        "cannon:cost.cells[7].text"
+      ],
+      "t": "Èd finansye Cannon pa kouvri bis la."
+    },
+    {
+      "text": "An activity bus runs in the fall, winter and spring sports seasons for $290 a season. The public pages do not give its times or stops.",
+      "of": "8e883109",
+      "at": [
+        "cannon:late.headline"
+      ],
+      "t": "Yon bis pou aktivite sikile nan sezon espò otòn, ivè ak prentan pou $290 pa sezon. Paj piblik yo pa bay ni lè li ni arè li."
+    },
+    {
+      "text": "ACTIVITY BUS",
+      "of": "933642a2",
+      "at": [
+        "cannon:late.entries[0].chip.word"
+      ],
+      "t": "BIS POU AKTIVITE"
+    },
+    {
+      "text": "Sold by the season",
+      "of": "862da0c8",
+      "at": [
+        "cannon:late.entries[0].title"
+      ],
+      "t": "Yo vann li pa sezon"
+    },
+    {
+      "text": "Fall, winter or spring, at $290 per athletic season in 2026–27.",
+      "of": "d93ec848",
+      "at": [
+        "cannon:late.entries[0].text"
+      ],
+      "t": "Otòn, ivè oswa prentan, a $290 pou chak sezon espò nan 2026–27."
+    },
+    {
+      "text": "MIDDLE SCHOOL",
+      "of": "f44b30b4",
+      "at": [
+        "cannon:late.entries[1].chip.word"
+      ],
+      "t": "MIDDLE SCHOOL"
+    },
+    {
+      "text": "Built around team practice",
+      "of": "f262a062",
+      "at": [
+        "cannon:late.entries[1].title"
+      ],
+      "t": "Li fèt pou antrènman ekip yo"
+    },
+    {
+      "text": "The school says the bus “caters to the Middle School sports team practice schedule.”",
+      "of": "377a42f1",
+      "at": [
+        "cannon:late.entries[1].text"
+      ],
+      "t": "Lekòl la di bis la “adapte ak orè antrènman ekip espò Middle School yo”."
+    },
+    {
+      "text": "Families register for the bus in the My Cannon Portal, and seats depend on space. Bus contracts are billed in September and January.",
+      "of": "7ef11dff",
+      "at": [
+        "cannon:signup.headline"
+      ],
+      "t": "Fanmi yo enskri pou bis la nan My Cannon Portal, epi plas yo depann de espas ki genyen. Yo voye bòdwo kontra bis yo an septanm ak an janvye."
+    },
+    {
+      "text": "PORTAL",
+      "of": "94591b4b",
+      "at": [
+        "cannon:signup.entries[0].chip.word"
+      ],
+      "t": "PÒTAY"
+    },
+    {
+      "text": "Where to register",
+      "of": "e6ebe3c6",
+      "at": [
+        "cannon:signup.entries[0].title"
+      ],
+      "t": "Ki kote pou enskri"
+    },
+    {
+      "text": "Log in to the My Cannon Portal to sign up, see the hub stops and read the bus policies.",
+      "of": "fe3481e8",
+      "at": [
+        "cannon:signup.entries[0].text"
+      ],
+      "t": "Konekte nan My Cannon Portal pou w enskri, wè arè hub yo epi li règ bis la."
+    },
+    {
+      "text": "SPACE",
+      "of": "1808f0e5",
+      "at": [
+        "cannon:signup.entries[1].chip.word"
+      ],
+      "t": "ESPAS"
+    },
+    {
+      "text": "Seats are limited",
+      "of": "b4e10cf1",
+      "at": [
+        "cannon:signup.entries[1].title"
+      ],
+      "t": "Plas yo limite"
+    },
+    {
+      "text": "The school offers the bus “space permitting.”",
+      "of": "b32010ee",
+      "at": [
+        "cannon:signup.entries[1].text"
+      ],
+      "t": "Lekòl la ofri bis la “si gen espas”."
+    },
+    {
+      "text": "DROP-IN",
+      "of": "f5aab980",
+      "at": [
+        "cannon:signup.entries[2].chip.word"
+      ],
+      "t": "DETANZANTAN"
+    },
+    {
+      "text": "For families who ride now and then",
+      "of": "36838d76",
+      "at": [
+        "cannon:signup.entries[2].title"
+      ],
+      "t": "Pou fanmi ki pran bis la detanzantan"
+    },
+    {
+      "text": "Register and pay the $200 fee, which holds a seat. Each ride is then $12.00 one way.",
+      "of": "b6159a2f",
+      "at": [
+        "cannon:signup.entries[2].text"
+      ],
+      "t": "Enskri epi peye frè $200 la, ki kenbe yon plas. Apre sa, chak vwayaj koute $12.00, yon sèl sans."
+    },
+    {
+      "text": "NO CONTRACT",
+      "of": "810d58ec",
+      "at": [
+        "cannon:signup.entries[3].chip.word"
+      ],
+      "t": "SAN KONTRA"
+    },
+    {
+      "text": "Riding home with a friend",
+      "of": "bce3dc2e",
+      "at": [
+        "cannon:signup.entries[3].title"
+      ],
+      "t": "Tounen lakay ak yon zanmi"
+    },
+    {
+      "text": "A student who rides without a contract is billed the drop-in rate.",
+      "of": "bccdc73b",
+      "at": [
+        "cannon:signup.entries[3].text"
+      ],
+      "t": "Yon elèv ki pran bis la san kontra peye pri vwayaj detanzantan an."
+    },
+    {
+      "text": "September",
+      "of": "c212b600",
+      "at": [
+        "cannon:signup.entries[4].chip.when"
+      ],
+      "t": "Septanm"
+    },
+    {
+      "text": "The first bus bill",
+      "of": "23b4f03d",
+      "at": [
+        "cannon:signup.entries[4].title"
+      ],
+      "t": "Premye bòdwo bis la"
+    },
+    {
+      "text": "Contracts are billed twice a year, in September and January. Drop-in rides go on the monthly statement.",
+      "of": "2d391bbd",
+      "at": [
+        "cannon:signup.entries[4].text"
+      ],
+      "t": "Yo voye bòdwo kontra yo de fwa pa ane, an septanm ak an janvye. Vwayaj detanzantan yo parèt sou relve kont chak mwa a."
+    },
+    {
+      "text": "The Admission Office, admission@cannonschool.org. The bus page lists no contact of its own.",
+      "of": "abb6a39a",
+      "at": [
+        "cannon:signup.entries[5].text"
+      ],
+      "t": "Admission Office la (biwo admisyon), admission@cannonschool.org. Paj bis la pa bay yon kontak pa li."
+    },
+    {
+      "text": "Students may arrive from 7:30 am, and pickup begins at 3:00 pm. Parents who drive use the car line and stay in their cars.",
+      "of": "d847fdb6",
+      "at": [
+        "cannon:carpool.headline"
+      ],
+      "t": "Elèv yo ka rive apati 7:30 a.m., epi yo kòmanse vin chèche timoun a 3:00 p.m. Paran ki vini nan machin pran liy machin nan epi yo rete nan machin yo."
+    },
+    {
+      "text": "Earliest drop-off",
+      "of": "2607e441",
+      "at": [
+        "cannon:carpool.cells[0].title"
+      ],
+      "t": "Lè ki pi bonè pou depoze"
+    },
+    {
+      "text": "For every division.",
+      "of": "d613c7bc",
+      "at": [
+        "cannon:carpool.cells[0].text"
+      ],
+      "t": "Pou tout divizyon yo."
+    },
+    {
+      "text": "When a student is late",
+      "of": "9091ca99",
+      "at": [
+        "cannon:carpool.cells[1].title"
+      ],
+      "t": "Ki lè yon elèv an reta"
+    },
+    {
+      "text": "From 8:10 am in Lower School, 8:05 am in Middle School and 8:11 am in Upper School.",
+      "of": "0cd78001",
+      "at": [
+        "cannon:carpool.cells[1].text"
+      ],
+      "t": "Apati 8:10 a.m. nan Lower School, 8:05 a.m. nan Middle School ak 8:11 a.m. nan Upper School."
+    },
+    {
+      "text": "Pickup",
+      "of": "856f3aa5",
+      "at": [
+        "cannon:carpool.cells[2].title"
+      ],
+      "t": "Vin chèche timoun"
+    },
+    {
+      "text": "For every division. On early-dismissal days, pickup is at 11:45 am.",
+      "of": "3a9a0097",
+      "at": [
+        "cannon:carpool.cells[2].text"
+      ],
+      "t": "Pou tout divizyon yo. Jou lekòl lage bonè, yo vin chèche timoun a 11:45 a.m."
+    },
+    {
+      "text": "Joining the afternoon line",
+      "of": "56a3a0b2",
+      "at": [
+        "cannon:carpool.cells[3].title"
+      ],
+      "t": "Antre nan liy aprèmidi a"
+    },
+    {
+      "text": "2:30 pm",
+      "of": "4174f8f9",
+      "at": [
+        "cannon:carpool.cells[3].value"
+      ],
+      "t": "2:30 p.m."
+    },
+    {
+      "text": "The school asks parents to arrive no earlier than this.",
+      "of": "b14ab06f",
+      "at": [
+        "cannon:carpool.cells[3].text"
+      ],
+      "t": "Lekòl la mande paran yo pou yo pa rive anvan lè sa a."
+    },
+    {
+      "text": "Morning car line",
+      "of": "6d178381",
+      "at": [
+        "cannon:carpool.cells[4].title"
+      ],
+      "t": "Liy machin maten an"
+    },
+    {
+      "text": "Pull as far forward as staff direct and stay in the car. Children get out on the right side, and staff help those who need it.",
+      "of": "04e6b609",
+      "at": [
+        "cannon:carpool.cells[4].text"
+      ],
+      "t": "Avanse jis kote anplwaye yo montre w epi rete nan machin nan. Timoun yo desann sou bò dwat, epi anplwaye yo ede sa ki bezwen èd."
+    },
+    {
+      "text": "Afternoon car line",
+      "of": "b5f088a9",
+      "at": [
+        "cannon:carpool.cells[5].title"
+      ],
+      "t": "Liy machin aprèmidi a"
+    },
+    {
+      "text": "Put your name placard on the dashboard, then the green sheet on top once your children are in. Parents may not park and wait. Staff walk Lower School students to the car.",
+      "of": "9c979694",
+      "at": [
+        "cannon:carpool.cells[5].text"
+      ],
+      "t": "Mete pankat non ou sou tablodbò a, epi mete fèy vèt la sou li lè timoun ou yo fin monte. Paran yo pa gen dwa pakin pou tann. Anplwaye yo mache ak elèv Lower School yo rive nan machin nan."
+    },
+    {
+      "text": "Finding the bus",
+      "of": "9ad708d3",
+      "at": [
+        "cannon:carpool.cells[6].title"
+      ],
+      "t": "Jwenn bis la"
+    },
+    {
+      "text": "Buses line up in a different order each day. Drivers stand outside to help students find the right one.",
+      "of": "35f61a9c",
+      "at": [
+        "cannon:carpool.cells[6].text"
+      ],
+      "t": "Bis yo aliyen nan yon lòd diferan chak jou. Chofè yo kanpe deyò pou ede elèv yo jwenn bon bis la."
+    },
+    {
+      "text": "Walking to Kings Crossing",
+      "of": "e9580da7",
+      "at": [
+        "cannon:carpool.cells[7].title"
+      ],
+      "t": "Mache ale Kings Crossing"
+    },
+    {
+      "text": "Students are supervised at the crosswalk.",
+      "of": "a9af73cc",
+      "at": [
+        "cannon:carpool.cells[7].text"
+      ],
+      "t": "Yo sipèvize elèv yo kote pyeton travèse a."
+    },
+    {
+      "text": "Dismissal stops during a lightning alert. The school tells families by email, phone and text. If traffic backs up, wait at the Dorton Park lot.",
+      "of": "c5826b28",
+      "at": [
+        "cannon:carpool.cells[8].text"
+      ],
+      "t": "Yo sispann lage elèv yo pandan yon alèt zèklè. Lekòl la avèti fanmi yo pa imèl, telefòn ak mesaj tèks. Si trafik la bloke, tann nan pakin Dorton Park la."
+    },
+    {
+      "text": "The public pages do not say which grades may drive, or whether a parking permit is needed.",
+      "of": "958df961",
+      "at": [
+        "cannon:carpool.cells[9].text"
+      ],
+      "t": "Paj piblik yo pa di ki klas ki gen dwa kondwi, ni si yon pèmi pakin nesesè."
+    },
+    {
+      "text": "Which grades may drive to school, and is a parking permit needed? If so, what does it cost?",
+      "of": "bc7256b8",
+      "at": [
+        "cannon:carpool.cells[9].question"
+      ],
+      "t": "Ki klas ki gen dwa kondwi vin lekòl, epi èske yon pèmi pakin nesesè? Si wi, konbyen li koute?"
+    },
+    {
+      "text": "The car-line rules come from a page written for 2025–26, during construction that has since finished. Ask whether anything has changed.",
+      "of": "6d3ac2db",
+      "at": [
+        "cannon:carpool.note"
+      ],
+      "t": "Règ liy machin yo soti nan yon paj yo te ekri pou 2025–26, pandan yon konstriksyon ki fini depi lè sa a. Mande si gen anyen ki chanje."
+    },
+    {
+      "text": "Your homepage says 14 bus routes, and your Transportation page says “a dozen.” How many run this year?",
+      "of": "4548625e",
+      "at": [
+        "cannon:ask.questions[0]"
+      ],
+      "t": "Paj dakèy ou a di 14 wout bis, epi paj Transportation ou a di “yon douzèn”. Konbyen ki genyen ane sa a?"
+    },
+    {
+      "text": "Which hub is closest to south Charlotte? The homepage says stops reach “South Charlotte,” but the route list says only “Charlotte.”",
+      "of": "63a70b28",
+      "at": [
+        "cannon:ask.questions[1]"
+      ],
+      "t": "Ki hub ki pi pre sid Charlotte? Paj dakèy la di arè yo rive “South Charlotte”, men lis wout yo di “Charlotte” sèlman."
+    },
+    {
+      "text": "Is there a hub in Cornelius? The FAQ lists it as a pick-up area, but the Transportation page’s list does not.",
+      "of": "8900300e",
+      "at": [
+        "cannon:ask.questions[2]"
+      ],
+      "t": "Èske gen yon hub nan Cornelius? FAQ a bay li kòm yon zòn kote yo pran elèv, men lis paj Transportation an pa bay li."
+    },
+    {
+      "text": "Is the $200 drop-in registration paid once or every year, and is it per child or per family?",
+      "of": "f94944d0",
+      "at": [
+        "cannon:ask.questions[3]"
+      ],
+      "t": "Èske yo peye enskripsyon $200 pou vwayaj detanzantan an yon sèl fwa oswa chak ane, epi èske se pou chak timoun oswa pou chak fanmi?"
+    },
+    {
+      "text": "If my child rides home with a friend once, do we owe the $200 as well as the $12.00 ride?",
+      "of": "e6dba0d2",
+      "at": [
+        "cannon:ask.questions[4]"
+      ],
+      "t": "Si pitit mwen tounen lakay ak yon zanmi yon sèl fwa, èske nou dwe $200 la anplis vwayaj $12.00 la?"
+    },
+    {
+      "text": "When does bus registration open and close, and is there a waitlist when a route is full?",
+      "of": "d5992cb9",
+      "at": [
+        "cannon:ask.questions[5]"
+      ],
+      "t": "Ki lè enskripsyon pou bis la louvri epi fèmen, epi èske gen yon lis datant lè yon wout plen?"
+    },
+    {
+      "text": "When does the activity bus leave, where does it stop, and may Upper School athletes ride it?",
+      "of": "90f4de00",
+      "at": [
+        "cannon:ask.questions[6]"
+      ],
+      "t": "A ki lè bis pou aktivite a pati, ki kote li kanpe, epi èske atlèt Upper School yo gen dwa pran li?"
+    },
+    {
+      "text": "Where do buses unload in the morning now that construction is finished? Has the car line changed too?",
+      "of": "e3c5feab",
+      "at": [
+        "cannon:ask.questions[7]"
+      ],
+      "t": "Ki kote elèv yo desann bis yo nan maten kounye a konstriksyon an fini? Èske liy machin nan chanje tou?"
+    },
+    {
+      "text": "How early can students be dropped off? The School Hours page says 7:30 am, and the drop-off map says 7:00 am.",
+      "of": "05da2c5e",
+      "at": [
+        "cannon:ask.questions[8]"
+      ],
+      "t": "Apati ki lè yo ka depoze elèv yo? Paj School Hours la di 7:30 a.m., epi kat depo maten an di 7:00 a.m."
+    },
+    {
+      "text": "What time does the day start? The FAQ says 8:05 am. The School Hours page says 8:00 am for Lower and Middle School and 8:10 am for Upper School.",
+      "of": "008260fd",
+      "at": [
+        "cannon:ask.questions[9]"
+      ],
+      "t": "A ki lè jounen an kòmanse? FAQ a di 8:05 a.m. Paj School Hours la di 8:00 a.m. pou Lower School ak Middle School, ak 8:10 a.m. pou Upper School."
+    },
+    {
+      "text": "The 2025–26 Middle School handbook says students are supervised until 3:15 pm, then sent to After School Care. Is that still the rule, is there a charge, and is it the same in every division?",
+      "of": "ce24bcbe",
+      "at": [
+        "cannon:ask.questions[10]"
+      ],
+      "t": "Manyèl Middle School 2025–26 la di yo sipèvize elèv yo jiska 3:15 p.m., apre sa yo voye yo nan After School Care. Èske règ sa a toujou valab, èske gen yon frè, epi èske li menm nan tout divizyon yo?"
+    },
+    {
+      "text": "Who runs the bus program this year? The Transportation page lists no contact.",
+      "of": "8d977808",
+      "at": [
+        "cannon:ask.questions[11]"
+      ],
+      "t": "Ki moun ki dirije pwogram bis la ane sa a? Paj Transportation an pa bay okenn kontak."
+    },
+    {
+      "text": "How do families find out that a bus is running late?",
+      "of": "c856f3d7",
+      "at": [
+        "cannon:ask.questions[12]"
+      ],
+      "t": "Ki jan fanmi yo aprann yon bis an reta?"
+    },
+    {
+      "text": "December 24, 2026",
+      "of": "1b4e7caa",
+      "at": [
+        "cannon:ask.asOf"
+      ],
+      "t": "24 desanm 2026"
     }
   ]
 }

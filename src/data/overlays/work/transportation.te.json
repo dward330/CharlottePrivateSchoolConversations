@@ -259,7 +259,8 @@
       "text": "7:30 am",
       "of": "8f2c25ab",
       "at": [
-        "charlotte-country-day:routes.groups[0].rows[5].stops[1].time"
+        "charlotte-country-day:routes.groups[0].rows[5].stops[1].time",
+        "cannon:carpool.cells[0].value"
       ],
       "t": "7:30 a.m."
     },
@@ -283,7 +284,9 @@
       "text": "3:00 pm",
       "of": "436af2cf",
       "at": [
-        "charlotte-country-day:routes.groups[1].rows[0].stops[0].time"
+        "charlotte-country-day:routes.groups[1].rows[0].stops[0].time",
+        "cannon:stats[3].value",
+        "cannon:carpool.cells[2].value"
       ],
       "t": "3:00 p.m."
     },
@@ -751,7 +754,8 @@
       "text": "CONTACT",
       "of": "d04dc443",
       "at": [
-        "charlotte-country-day:signup.entries[5].chip.word"
+        "charlotte-country-day:signup.entries[5].chip.word",
+        "cannon:signup.entries[5].chip.word"
       ],
       "t": "సంప్రదింపు"
     },
@@ -759,7 +763,8 @@
       "text": "Who to ask about the bus",
       "of": "89a0df01",
       "at": [
-        "charlotte-country-day:signup.entries[5].title"
+        "charlotte-country-day:signup.entries[5].title",
+        "cannon:signup.entries[5].title"
       ],
       "t": "బస్సు గురించి ఎవరిని అడగాలి"
     },
@@ -951,7 +956,8 @@
       "text": "Student drivers",
       "of": "a2697e17",
       "at": [
-        "charlotte-country-day:carpool.cells[9].title"
+        "charlotte-country-day:carpool.cells[9].title",
+        "cannon:carpool.cells[9].title"
       ],
       "t": "కారు నడిపే విద్యార్థులు"
     },
@@ -967,7 +973,8 @@
       "text": "Lightning hold",
       "of": "0c135b06",
       "at": [
-        "charlotte-country-day:carpool.cells[10].title"
+        "charlotte-country-day:carpool.cells[10].title",
+        "cannon:carpool.cells[8].title"
       ],
       "t": "పిడుగుల సమయంలో నిలిపివేత"
     },
@@ -999,7 +1006,8 @@
       "text": "Questions the school’s own pages leave open, to bring to a tour or an admissions call.",
       "of": "1efec13f",
       "at": [
-        "charlotte-country-day:ask.headline"
+        "charlotte-country-day:ask.headline",
+        "cannon:ask.headline"
       ],
       "t": "పాఠశాల సొంత పేజీలు సమాధానం ఇవ్వని ప్రశ్నలు, పాఠశాల సందర్శనలో లేదా ప్రవేశాల కాల్‌లో అడగడానికి."
     },
@@ -1090,6 +1098,753 @@
         "charlotte-country-day:ask.asOf"
       ],
       "t": "డిసెంబర్ 23, 2026"
+    },
+    {
+      "text": "Getting to school at Cannon: buses cover four counties and pick up at group stops called hubs, from Mooresville and Salisbury to Charlotte. An activity bus runs in each sports season.",
+      "of": "555a4dcd",
+      "at": [
+        "cannon:lead.strong"
+      ],
+      "t": "Cannonకు చేరుకోవడం: బస్సులు నాలుగు కౌంటీల్లో నడుస్తాయి, hub అని పిలిచే సమూహ స్టాప్‌ల వద్ద విద్యార్థులను ఎక్కించుకుంటాయి, Mooresville, Salisbury నుంచి Charlotte వరకు. ప్రతి క్రీడా సీజన్‌లో కార్యకలాపాల కోసం ఒక బస్సు నడుస్తుంది."
+    },
+    {
+      "text": "Families register in the My Cannon Portal, and seats depend on space. The public pages give no deadline.",
+      "of": "c91a0a31",
+      "at": [
+        "cannon:lead.muted"
+      ],
+      "t": "కుటుంబాలు My Cannon Portalలో నమోదు చేసుకుంటాయి, ఖాళీ ఉంటేనే సీట్లు దొరుకుతాయి. అందరికీ కనిపించే పేజీలు గడువు తేదీ ఇవ్వవు."
+    },
+    {
+      "text": "bus routes",
+      "of": "863cd7a1",
+      "at": [
+        "cannon:stats[0].label"
+      ],
+      "t": "బస్సు రూట్లు"
+    },
+    {
+      "text": "with nearly 40 hub stops",
+      "of": "4061df98",
+      "at": [
+        "cannon:stats[0].note"
+      ],
+      "t": "దాదాపు 40 hub స్టాప్‌లతో"
+    },
+    {
+      "text": "round trip, first child",
+      "of": "56bc515e",
+      "at": [
+        "cannon:stats[1].label"
+      ],
+      "t": "రాను పోను, మొదటి బిడ్డ"
+    },
+    {
+      "text": "2026–27 fee; the school lists one price, with no zones",
+      "of": "dba7991f",
+      "at": [
+        "cannon:stats[1].note"
+      ],
+      "t": "2026–27 రుసుము; పాఠశాల ఒకే ధర ఇస్తుంది, జోన్లు లేవు"
+    },
+    {
+      "text": "activity bus",
+      "of": "748ef682",
+      "at": [
+        "cannon:stats[2].label"
+      ],
+      "t": "కార్యకలాపాల కోసం బస్సు"
+    },
+    {
+      "text": "per athletic season in 2026–27",
+      "of": "9a575c24",
+      "at": [
+        "cannon:stats[2].note"
+      ],
+      "t": "2026–27లో ఒక్కో క్రీడా సీజన్‌కు"
+    },
+    {
+      "text": "pickup begins",
+      "of": "8c3ca969",
+      "at": [
+        "cannon:stats[3].label"
+      ],
+      "t": "తీసుకెళ్లడం మొదలు"
+    },
+    {
+      "text": "for every division; 11:45 am on early-dismissal days",
+      "of": "45a48c37",
+      "at": [
+        "cannon:stats[3].note"
+      ],
+      "t": "అన్ని విభాగాలకు; త్వరగా విడిచిపెట్టే రోజుల్లో 11:45 a.m."
+    },
+    {
+      "text": "Cannon runs 14 bus routes with nearly 40 group stops, called hubs. The public pages name the areas and some neighborhoods, but not the stop times.",
+      "of": "c1294900",
+      "at": [
+        "cannon:routes.headline"
+      ],
+      "t": "Cannon 14 బస్సు రూట్లు నడుపుతుంది, వాటిలో hub అని పిలిచే దాదాపు 40 సమూహ స్టాప్‌లు ఉన్నాయి. అందరికీ కనిపించే పేజీలు ప్రాంతాల పేర్లు, కొన్ని నివాస ప్రాంతాల పేర్లు ఇస్తాయి, కానీ స్టాప్ సమయాలు ఇవ్వవు."
+    },
+    {
+      "text": "Where the buses go",
+      "of": "509ac5c9",
+      "at": [
+        "cannon:routes.areas[0].name"
+      ],
+      "t": "బస్సులు ఎక్కడికి వెళ్తాయి"
+    },
+    {
+      "text": "Areas on the bus routes",
+      "of": "3cafa16f",
+      "at": [
+        "cannon:routes.areas[0].rows[0].name"
+      ],
+      "t": "బస్సు రూట్లలోని ప్రాంతాలు"
+    },
+    {
+      "text": "Neighborhoods with a stop",
+      "of": "da69c4b3",
+      "at": [
+        "cannon:routes.areas[0].rows[1].name"
+      ],
+      "t": "స్టాప్ ఉన్న నివాస ప్రాంతాలు"
+    },
+    {
+      "text": "The school adds “numerous other neighborhoods.”",
+      "of": "92abacd6",
+      "at": [
+        "cannon:routes.areas[0].rows[1].text"
+      ],
+      "t": "పాఠశాల “ఇంకా ఎన్నో నివాస ప్రాంతాలు” అని కూడా చెబుతుంది."
+    },
+    {
+      "text": "Stop places and times",
+      "of": "06acf4e0",
+      "at": [
+        "cannon:routes.areas[0].rows[2].name"
+      ],
+      "t": "స్టాప్ స్థలాలు, సమయాలు"
+    },
+    {
+      "text": "Families see the hub stops after they log in to the My Cannon Portal.",
+      "of": "bb9ffa57",
+      "at": [
+        "cannon:routes.areas[0].rows[2].text"
+      ],
+      "t": "కుటుంబాలు My Cannon Portalలో లాగిన్ అయిన తర్వాత hub స్టాప్‌లను చూస్తాయి."
+    },
+    {
+      "text": "Where are the hub stops, and what time does the bus reach each one?",
+      "of": "37e6eec0",
+      "at": [
+        "cannon:routes.areas[0].rows[2].question"
+      ],
+      "t": "hub స్టాప్‌లు ఎక్కడ ఉన్నాయి, బస్సు ఒక్కో స్టాప్‌కు ఎన్ని గంటలకు చేరుతుంది?"
+    },
+    {
+      "text": "A hub is a group stop. The school says hubs cut ride times and improve on-time arrivals.",
+      "of": "8fde7d20",
+      "at": [
+        "cannon:routes.note"
+      ],
+      "t": "hub అంటే సమూహ స్టాప్. hubల వల్ల ప్రయాణ సమయం తగ్గుతుందని, బస్సులు సమయానికి చేరడం మెరుగవుతుందని పాఠశాల చెబుతుంది."
+    },
+    {
+      "text": "A round trip costs $1,990 for a first child and $1,890 for each sibling in 2026–27. Families who ride now and then pay $12.00 a ride, plus a $200 registration fee.",
+      "of": "b2fc7b9c",
+      "at": [
+        "cannon:cost.headline"
+      ],
+      "t": "2026–27లో రాను పోను ప్రయాణానికి మొదటి బిడ్డకు $1,990, ఒక్కో తోబుట్టువుకు $1,890 అవుతుంది. అప్పుడప్పుడు బస్సు ఎక్కే కుటుంబాలు ఒక్కో ప్రయాణానికి $12.00, దానితో పాటు $200 నమోదు రుసుము చెల్లిస్తాయి."
+    },
+    {
+      "text": "Round trip, first child",
+      "of": "48e6227e",
+      "at": [
+        "cannon:cost.cells[0].title"
+      ],
+      "t": "రాను పోను, మొదటి బిడ్డ"
+    },
+    {
+      "text": "For 2026–27.",
+      "of": "cb761d26",
+      "at": [
+        "cannon:cost.cells[0].text",
+        "cannon:cost.cells[1].text",
+        "cannon:cost.cells[2].text",
+        "cannon:cost.cells[3].text"
+      ],
+      "t": "2026–27కు."
+    },
+    {
+      "text": "Round trip, each sibling",
+      "of": "1c581051",
+      "at": [
+        "cannon:cost.cells[1].title"
+      ],
+      "t": "రాను పోను, ఒక్కో తోబుట్టువు"
+    },
+    {
+      "text": "One way, first child",
+      "of": "14a31200",
+      "at": [
+        "cannon:cost.cells[2].title"
+      ],
+      "t": "ఒక వైపు, మొదటి బిడ్డ"
+    },
+    {
+      "text": "One way, each sibling",
+      "of": "afe16433",
+      "at": [
+        "cannon:cost.cells[3].title"
+      ],
+      "t": "ఒక వైపు, ఒక్కో తోబుట్టువు"
+    },
+    {
+      "text": "Single drop-in ride",
+      "of": "3dda8f08",
+      "at": [
+        "cannon:cost.cells[4].title"
+      ],
+      "t": "ఒక్క drop-in (అప్పుడప్పుడు చేసే) ప్రయాణం"
+    },
+    {
+      "text": "One way, in 2026–27, for students without a bus contract.",
+      "of": "b1aa4d63",
+      "at": [
+        "cannon:cost.cells[4].text"
+      ],
+      "t": "ఒక వైపు, 2026–27లో, బస్సు ఒప్పందం లేని విద్యార్థులకు."
+    },
+    {
+      "text": "Drop-in registration",
+      "of": "7d52e771",
+      "at": [
+        "cannon:cost.cells[5].title"
+      ],
+      "t": "Drop-in నమోదు"
+    },
+    {
+      "text": "New in 2026–27 for families who ride now and then. It holds a seat and is non-refundable.",
+      "of": "d5bb8f03",
+      "at": [
+        "cannon:cost.cells[5].text"
+      ],
+      "t": "అప్పుడప్పుడు బస్సు ఎక్కే కుటుంబాల కోసం 2026–27లో కొత్తది. ఇది ఒక సీటును కేటాయించి ఉంచుతుంది, రుసుము తిరిగి ఇవ్వబడదు."
+    },
+    {
+      "text": "Activity bus",
+      "of": "9c619c22",
+      "at": [
+        "cannon:cost.cells[6].title"
+      ],
+      "t": "కార్యకలాపాల కోసం బస్సు"
+    },
+    {
+      "text": "Per athletic season in 2026–27: fall, winter or spring.",
+      "of": "44ef0912",
+      "at": [
+        "cannon:cost.cells[6].text"
+      ],
+      "t": "2026–27లో ఒక్కో క్రీడా సీజన్‌కు: శరదృతువు, శీతాకాలం లేదా వసంతకాలం."
+    },
+    {
+      "text": "Financial aid",
+      "of": "d9077902",
+      "at": [
+        "cannon:cost.cells[7].title"
+      ],
+      "t": "ఆర్థిక సహాయం"
+    },
+    {
+      "text": "Cannon’s financial aid does not cover the bus.",
+      "of": "8e5082bd",
+      "at": [
+        "cannon:cost.cells[7].text"
+      ],
+      "t": "Cannon ఆర్థిక సహాయం బస్సుకు వర్తించదు."
+    },
+    {
+      "text": "An activity bus runs in the fall, winter and spring sports seasons for $290 a season. The public pages do not give its times or stops.",
+      "of": "8e883109",
+      "at": [
+        "cannon:late.headline"
+      ],
+      "t": "శరదృతువు, శీతాకాలం, వసంతకాలపు క్రీడా సీజన్లలో కార్యకలాపాల కోసం ఒక బస్సు నడుస్తుంది, సీజన్‌కు $290. అందరికీ కనిపించే పేజీలు దాని సమయాలు గానీ స్టాప్‌లు గానీ ఇవ్వవు."
+    },
+    {
+      "text": "ACTIVITY BUS",
+      "of": "933642a2",
+      "at": [
+        "cannon:late.entries[0].chip.word"
+      ],
+      "t": "కార్యకలాపాల బస్సు"
+    },
+    {
+      "text": "Sold by the season",
+      "of": "862da0c8",
+      "at": [
+        "cannon:late.entries[0].title"
+      ],
+      "t": "సీజన్ వారీగా అమ్ముతారు"
+    },
+    {
+      "text": "Fall, winter or spring, at $290 per athletic season in 2026–27.",
+      "of": "d93ec848",
+      "at": [
+        "cannon:late.entries[0].text"
+      ],
+      "t": "శరదృతువు, శీతాకాలం లేదా వసంతకాలం, 2026–27లో ఒక్కో క్రీడా సీజన్‌కు $290."
+    },
+    {
+      "text": "MIDDLE SCHOOL",
+      "of": "f44b30b4",
+      "at": [
+        "cannon:late.entries[1].chip.word"
+      ],
+      "t": "MIDDLE SCHOOL"
+    },
+    {
+      "text": "Built around team practice",
+      "of": "f262a062",
+      "at": [
+        "cannon:late.entries[1].title"
+      ],
+      "t": "జట్ల సాధనకు తగ్గట్టుగా"
+    },
+    {
+      "text": "The school says the bus “caters to the Middle School sports team practice schedule.”",
+      "of": "377a42f1",
+      "at": [
+        "cannon:late.entries[1].text"
+      ],
+      "t": "ఈ బస్సు “Middle School క్రీడా జట్ల సాధన సమయాలకు తగ్గట్టుగా ఉంటుంది” అని పాఠశాల చెబుతుంది."
+    },
+    {
+      "text": "Families register for the bus in the My Cannon Portal, and seats depend on space. Bus contracts are billed in September and January.",
+      "of": "7ef11dff",
+      "at": [
+        "cannon:signup.headline"
+      ],
+      "t": "కుటుంబాలు బస్సు కోసం My Cannon Portalలో నమోదు చేసుకుంటాయి, ఖాళీ ఉంటేనే సీట్లు దొరుకుతాయి. బస్సు ఒప్పందాలకు సెప్టెంబర్‌లో, జనవరిలో బిల్లు వేస్తారు."
+    },
+    {
+      "text": "PORTAL",
+      "of": "94591b4b",
+      "at": [
+        "cannon:signup.entries[0].chip.word"
+      ],
+      "t": "పోర్టల్"
+    },
+    {
+      "text": "Where to register",
+      "of": "e6ebe3c6",
+      "at": [
+        "cannon:signup.entries[0].title"
+      ],
+      "t": "ఎక్కడ నమోదు చేసుకోవాలి"
+    },
+    {
+      "text": "Log in to the My Cannon Portal to sign up, see the hub stops and read the bus policies.",
+      "of": "fe3481e8",
+      "at": [
+        "cannon:signup.entries[0].text"
+      ],
+      "t": "నమోదు చేసుకోవడానికి, hub స్టాప్‌లు చూడడానికి, బస్సు నియమాలు చదవడానికి My Cannon Portalలో లాగిన్ అవ్వండి."
+    },
+    {
+      "text": "SPACE",
+      "of": "1808f0e5",
+      "at": [
+        "cannon:signup.entries[1].chip.word"
+      ],
+      "t": "ఖాళీ"
+    },
+    {
+      "text": "Seats are limited",
+      "of": "b4e10cf1",
+      "at": [
+        "cannon:signup.entries[1].title"
+      ],
+      "t": "సీట్లు పరిమితం"
+    },
+    {
+      "text": "The school offers the bus “space permitting.”",
+      "of": "b32010ee",
+      "at": [
+        "cannon:signup.entries[1].text"
+      ],
+      "t": "పాఠశాల బస్సు సౌకర్యాన్ని “ఖాళీ ఉంటే” అందిస్తుంది."
+    },
+    {
+      "text": "DROP-IN",
+      "of": "f5aab980",
+      "at": [
+        "cannon:signup.entries[2].chip.word"
+      ],
+      "t": "DROP-IN"
+    },
+    {
+      "text": "For families who ride now and then",
+      "of": "36838d76",
+      "at": [
+        "cannon:signup.entries[2].title"
+      ],
+      "t": "అప్పుడప్పుడు బస్సు ఎక్కే కుటుంబాలకు"
+    },
+    {
+      "text": "Register and pay the $200 fee, which holds a seat. Each ride is then $12.00 one way.",
+      "of": "b6159a2f",
+      "at": [
+        "cannon:signup.entries[2].text"
+      ],
+      "t": "నమోదు చేసుకుని $200 రుసుము చెల్లించండి, దానితో ఒక సీటు కేటాయిస్తారు. ఆ తర్వాత ఒక్కో ప్రయాణానికి $12.00, ఒక వైపు."
+    },
+    {
+      "text": "NO CONTRACT",
+      "of": "810d58ec",
+      "at": [
+        "cannon:signup.entries[3].chip.word"
+      ],
+      "t": "ఒప్పందం లేదు"
+    },
+    {
+      "text": "Riding home with a friend",
+      "of": "bce3dc2e",
+      "at": [
+        "cannon:signup.entries[3].title"
+      ],
+      "t": "స్నేహితుడితో ఇంటికి వెళ్లడం"
+    },
+    {
+      "text": "A student who rides without a contract is billed the drop-in rate.",
+      "of": "bccdc73b",
+      "at": [
+        "cannon:signup.entries[3].text"
+      ],
+      "t": "ఒప్పందం లేకుండా బస్సు ఎక్కే విద్యార్థికి drop-in ధరతో బిల్లు వేస్తారు."
+    },
+    {
+      "text": "September",
+      "of": "c212b600",
+      "at": [
+        "cannon:signup.entries[4].chip.when"
+      ],
+      "t": "సెప్టెంబర్"
+    },
+    {
+      "text": "The first bus bill",
+      "of": "23b4f03d",
+      "at": [
+        "cannon:signup.entries[4].title"
+      ],
+      "t": "మొదటి బస్సు బిల్లు"
+    },
+    {
+      "text": "Contracts are billed twice a year, in September and January. Drop-in rides go on the monthly statement.",
+      "of": "2d391bbd",
+      "at": [
+        "cannon:signup.entries[4].text"
+      ],
+      "t": "ఒప్పందాలకు ఏడాదికి రెండుసార్లు, సెప్టెంబర్‌లో, జనవరిలో బిల్లు వేస్తారు. Drop-in ప్రయాణాలు నెలవారీ స్టేట్‌మెంట్‌లో కలుస్తాయి."
+    },
+    {
+      "text": "The Admission Office, admission@cannonschool.org. The bus page lists no contact of its own.",
+      "of": "abb6a39a",
+      "at": [
+        "cannon:signup.entries[5].text"
+      ],
+      "t": "Admission Office (ప్రవేశాల కార్యాలయం), admission@cannonschool.org. బస్సు పేజీలో ప్రత్యేకంగా సంప్రదింపు వివరాలు లేవు."
+    },
+    {
+      "text": "Students may arrive from 7:30 am, and pickup begins at 3:00 pm. Parents who drive use the car line and stay in their cars.",
+      "of": "d847fdb6",
+      "at": [
+        "cannon:carpool.headline"
+      ],
+      "t": "విద్యార్థులు 7:30 a.m. నుంచి రావచ్చు, తీసుకెళ్లడం 3:00 p.m.కు మొదలవుతుంది. కారులో వచ్చే తల్లిదండ్రులు కార్ల లైన్‌లో వెళ్లి కారులోనే ఉంటారు."
+    },
+    {
+      "text": "Earliest drop-off",
+      "of": "2607e441",
+      "at": [
+        "cannon:carpool.cells[0].title"
+      ],
+      "t": "అన్నింటికంటే ముందుగా దింపగల సమయం"
+    },
+    {
+      "text": "For every division.",
+      "of": "d613c7bc",
+      "at": [
+        "cannon:carpool.cells[0].text"
+      ],
+      "t": "అన్ని విభాగాలకు."
+    },
+    {
+      "text": "When a student is late",
+      "of": "9091ca99",
+      "at": [
+        "cannon:carpool.cells[1].title"
+      ],
+      "t": "విద్యార్థి ఆలస్యమైనట్టు ఎప్పటి నుంచి లెక్కిస్తారు"
+    },
+    {
+      "text": "From 8:10 am in Lower School, 8:05 am in Middle School and 8:11 am in Upper School.",
+      "of": "0cd78001",
+      "at": [
+        "cannon:carpool.cells[1].text"
+      ],
+      "t": "Lower Schoolలో 8:10 a.m. నుంచి, Middle Schoolలో 8:05 a.m. నుంచి, Upper Schoolలో 8:11 a.m. నుంచి."
+    },
+    {
+      "text": "Pickup",
+      "of": "856f3aa5",
+      "at": [
+        "cannon:carpool.cells[2].title"
+      ],
+      "t": "తీసుకెళ్లడం"
+    },
+    {
+      "text": "For every division. On early-dismissal days, pickup is at 11:45 am.",
+      "of": "3a9a0097",
+      "at": [
+        "cannon:carpool.cells[2].text"
+      ],
+      "t": "అన్ని విభాగాలకు. త్వరగా విడిచిపెట్టే రోజుల్లో 11:45 a.m.కు తీసుకెళ్లాలి."
+    },
+    {
+      "text": "Joining the afternoon line",
+      "of": "56a3a0b2",
+      "at": [
+        "cannon:carpool.cells[3].title"
+      ],
+      "t": "మధ్యాహ్నపు లైన్‌లో చేరడం"
+    },
+    {
+      "text": "2:30 pm",
+      "of": "4174f8f9",
+      "at": [
+        "cannon:carpool.cells[3].value"
+      ],
+      "t": "2:30 p.m."
+    },
+    {
+      "text": "The school asks parents to arrive no earlier than this.",
+      "of": "b14ab06f",
+      "at": [
+        "cannon:carpool.cells[3].text"
+      ],
+      "t": "తల్లిదండ్రులు ఇంతకంటే ముందు రావద్దని పాఠశాల కోరుతుంది."
+    },
+    {
+      "text": "Morning car line",
+      "of": "6d178381",
+      "at": [
+        "cannon:carpool.cells[4].title"
+      ],
+      "t": "ఉదయపు కార్ల లైన్"
+    },
+    {
+      "text": "Pull as far forward as staff direct and stay in the car. Children get out on the right side, and staff help those who need it.",
+      "of": "04e6b609",
+      "at": [
+        "cannon:carpool.cells[4].text"
+      ],
+      "t": "సిబ్బంది చెప్పినంత దూరం ముందుకు వెళ్లి కారులోనే ఉండండి. పిల్లలు కుడి వైపు నుంచి దిగుతారు, అవసరమైన వారికి సిబ్బంది సహాయం చేస్తారు."
+    },
+    {
+      "text": "Afternoon car line",
+      "of": "b5f088a9",
+      "at": [
+        "cannon:carpool.cells[5].title"
+      ],
+      "t": "మధ్యాహ్నపు కార్ల లైన్"
+    },
+    {
+      "text": "Put your name placard on the dashboard, then the green sheet on top once your children are in. Parents may not park and wait. Staff walk Lower School students to the car.",
+      "of": "9c979694",
+      "at": [
+        "cannon:carpool.cells[5].text"
+      ],
+      "t": "మీ పేరున్న కార్డును డ్యాష్‌బోర్డ్‌పై పెట్టండి, మీ పిల్లలు ఎక్కాక దానిపై ఆకుపచ్చ కాగితం పెట్టండి. తల్లిదండ్రులు కారు పార్క్ చేసి వేచి ఉండకూడదు. Lower School విద్యార్థులను సిబ్బంది కారు వరకు నడిపించి తీసుకువస్తారు."
+    },
+    {
+      "text": "Finding the bus",
+      "of": "9ad708d3",
+      "at": [
+        "cannon:carpool.cells[6].title"
+      ],
+      "t": "తమ బస్సును కనుక్కోవడం"
+    },
+    {
+      "text": "Buses line up in a different order each day. Drivers stand outside to help students find the right one.",
+      "of": "35f61a9c",
+      "at": [
+        "cannon:carpool.cells[6].text"
+      ],
+      "t": "బస్సులు ప్రతిరోజూ వేరే క్రమంలో నిలుస్తాయి. సరైన బస్సును కనుక్కోవడంలో విద్యార్థులకు సహాయం చేయడానికి డ్రైవర్లు బయట నిలబడతారు."
+    },
+    {
+      "text": "Walking to Kings Crossing",
+      "of": "e9580da7",
+      "at": [
+        "cannon:carpool.cells[7].title"
+      ],
+      "t": "Kings Crossingకు నడిచి వెళ్లడం"
+    },
+    {
+      "text": "Students are supervised at the crosswalk.",
+      "of": "a9af73cc",
+      "at": [
+        "cannon:carpool.cells[7].text"
+      ],
+      "t": "క్రాస్‌వాక్ వద్ద విద్యార్థులను పర్యవేక్షిస్తారు."
+    },
+    {
+      "text": "Dismissal stops during a lightning alert. The school tells families by email, phone and text. If traffic backs up, wait at the Dorton Park lot.",
+      "of": "c5826b28",
+      "at": [
+        "cannon:carpool.cells[8].text"
+      ],
+      "t": "పిడుగుల హెచ్చరిక సమయంలో విద్యార్థులను పంపడం ఆపేస్తారు. పాఠశాల కుటుంబాలకు ఇమెయిల్, ఫోన్, టెక్స్ట్ ద్వారా చెబుతుంది. ట్రాఫిక్ పేరుకుపోతే Dorton Park పార్కింగ్ స్థలంలో వేచి ఉండండి."
+    },
+    {
+      "text": "The public pages do not say which grades may drive, or whether a parking permit is needed.",
+      "of": "958df961",
+      "at": [
+        "cannon:carpool.cells[9].text"
+      ],
+      "t": "ఏ తరగతుల విద్యార్థులు కారు నడపవచ్చో, పార్కింగ్ పర్మిట్ అవసరమో కాదో అందరికీ కనిపించే పేజీలు చెప్పవు."
+    },
+    {
+      "text": "Which grades may drive to school, and is a parking permit needed? If so, what does it cost?",
+      "of": "bc7256b8",
+      "at": [
+        "cannon:carpool.cells[9].question"
+      ],
+      "t": "ఏ తరగతుల విద్యార్థులు కారు నడుపుకుంటూ పాఠశాలకు రావచ్చు, పార్కింగ్ పర్మిట్ అవసరమా? అవసరమైతే దాని ధర ఎంత?"
+    },
+    {
+      "text": "The car-line rules come from a page written for 2025–26, during construction that has since finished. Ask whether anything has changed.",
+      "of": "6d3ac2db",
+      "at": [
+        "cannon:carpool.note"
+      ],
+      "t": "కార్ల లైన్ నియమాలు 2025–26 కోసం రాసిన పేజీలోవి, అప్పుడు నిర్మాణం జరుగుతోంది, అది ఇప్పుడు పూర్తయింది. ఏమైనా మారిందా అని అడగండి."
+    },
+    {
+      "text": "Your homepage says 14 bus routes, and your Transportation page says “a dozen.” How many run this year?",
+      "of": "4548625e",
+      "at": [
+        "cannon:ask.questions[0]"
+      ],
+      "t": "మీ హోమ్‌పేజీ 14 బస్సు రూట్లు అంటుంది, మీ Transportation పేజీ “ఒక డజను” అంటుంది. ఈ సంవత్సరం ఎన్ని నడుస్తున్నాయి?"
+    },
+    {
+      "text": "Which hub is closest to south Charlotte? The homepage says stops reach “South Charlotte,” but the route list says only “Charlotte.”",
+      "of": "63a70b28",
+      "at": [
+        "cannon:ask.questions[1]"
+      ],
+      "t": "దక్షిణ Charlotteకు అత్యంత దగ్గరగా ఉన్న hub ఏది? స్టాప్‌లు “South Charlotte” వరకు ఉన్నాయని హోమ్‌పేజీ అంటుంది, కానీ రూట్ల జాబితాలో “Charlotte” అని మాత్రమే ఉంది."
+    },
+    {
+      "text": "Is there a hub in Cornelius? The FAQ lists it as a pick-up area, but the Transportation page’s list does not.",
+      "of": "8900300e",
+      "at": [
+        "cannon:ask.questions[2]"
+      ],
+      "t": "Corneliusలో hub ఉందా? FAQ దాన్ని విద్యార్థులను ఎక్కించుకునే ప్రాంతంగా చెబుతుంది, కానీ Transportation పేజీ జాబితాలో అది లేదు."
+    },
+    {
+      "text": "Is the $200 drop-in registration paid once or every year, and is it per child or per family?",
+      "of": "f94944d0",
+      "at": [
+        "cannon:ask.questions[3]"
+      ],
+      "t": "$200 drop-in నమోదు రుసుము ఒక్కసారే చెల్లించాలా, ప్రతి సంవత్సరమా, అది ఒక్కో బిడ్డకా, ఒక్కో కుటుంబానికా?"
+    },
+    {
+      "text": "If my child rides home with a friend once, do we owe the $200 as well as the $12.00 ride?",
+      "of": "e6dba0d2",
+      "at": [
+        "cannon:ask.questions[4]"
+      ],
+      "t": "నా బిడ్డ ఒక్కసారి స్నేహితుడితో ఇంటికి వెళ్తే, $12.00 ప్రయాణంతో పాటు $200 కూడా చెల్లించాలా?"
+    },
+    {
+      "text": "When does bus registration open and close, and is there a waitlist when a route is full?",
+      "of": "d5992cb9",
+      "at": [
+        "cannon:ask.questions[5]"
+      ],
+      "t": "బస్సు నమోదు ఎప్పుడు మొదలై ఎప్పుడు ముగుస్తుంది, రూట్ నిండితే వేచి ఉండే జాబితా ఉందా?"
+    },
+    {
+      "text": "When does the activity bus leave, where does it stop, and may Upper School athletes ride it?",
+      "of": "90f4de00",
+      "at": [
+        "cannon:ask.questions[6]"
+      ],
+      "t": "కార్యకలాపాల బస్సు ఎప్పుడు బయలుదేరుతుంది, ఎక్కడ ఆగుతుంది, Upper School క్రీడాకారులు దానిలో వెళ్లవచ్చా?"
+    },
+    {
+      "text": "Where do buses unload in the morning now that construction is finished? Has the car line changed too?",
+      "of": "e3c5feab",
+      "at": [
+        "cannon:ask.questions[7]"
+      ],
+      "t": "నిర్మాణం పూర్తయింది కాబట్టి ఇప్పుడు ఉదయం విద్యార్థులు బస్సుల నుంచి ఎక్కడ దిగుతారు? కార్ల లైన్ కూడా మారిందా?"
+    },
+    {
+      "text": "How early can students be dropped off? The School Hours page says 7:30 am, and the drop-off map says 7:00 am.",
+      "of": "05da2c5e",
+      "at": [
+        "cannon:ask.questions[8]"
+      ],
+      "t": "విద్యార్థులను ఎంత ముందుగా దింపవచ్చు? School Hours పేజీ 7:30 a.m. అంటుంది, ఉదయం దింపే మ్యాప్ 7:00 a.m. అంటుంది."
+    },
+    {
+      "text": "What time does the day start? The FAQ says 8:05 am. The School Hours page says 8:00 am for Lower and Middle School and 8:10 am for Upper School.",
+      "of": "008260fd",
+      "at": [
+        "cannon:ask.questions[9]"
+      ],
+      "t": "పాఠశాల రోజు ఎన్ని గంటలకు మొదలవుతుంది? FAQ 8:05 a.m. అంటుంది. School Hours పేజీ Lower, Middle Schoolకు 8:00 a.m., Upper Schoolకు 8:10 a.m. అంటుంది."
+    },
+    {
+      "text": "The 2025–26 Middle School handbook says students are supervised until 3:15 pm, then sent to After School Care. Is that still the rule, is there a charge, and is it the same in every division?",
+      "of": "ce24bcbe",
+      "at": [
+        "cannon:ask.questions[10]"
+      ],
+      "t": "విద్యార్థులను 3:15 p.m. వరకు పర్యవేక్షించి, తర్వాత After School Careకు పంపుతారని 2025–26 Middle School మార్గదర్శిని చెబుతుంది. ఆ నియమం ఇప్పటికీ ఉందా, దానికి రుసుము ఉందా, అన్ని విభాగాల్లో ఒకేలా ఉంటుందా?"
+    },
+    {
+      "text": "Who runs the bus program this year? The Transportation page lists no contact.",
+      "of": "8d977808",
+      "at": [
+        "cannon:ask.questions[11]"
+      ],
+      "t": "ఈ సంవత్సరం బస్సు కార్యక్రమాన్ని ఎవరు నడుపుతున్నారు? Transportation పేజీలో సంప్రదింపు వివరాలు లేవు."
+    },
+    {
+      "text": "How do families find out that a bus is running late?",
+      "of": "c856f3d7",
+      "at": [
+        "cannon:ask.questions[12]"
+      ],
+      "t": "బస్సు ఆలస్యంగా నడుస్తోందని కుటుంబాలకు ఎలా తెలుస్తుంది?"
+    },
+    {
+      "text": "December 24, 2026",
+      "of": "1b4e7caa",
+      "at": [
+        "cannon:ask.asOf"
+      ],
+      "t": "డిసెంబర్ 24, 2026"
     }
   ]
 }

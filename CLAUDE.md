@@ -446,11 +446,12 @@ students get to a school: bus routes and stops, what the bus costs, shuttles and
 bus, signing up, and carpool, parking and student driving, then Ask the School. It was idea
 #3 from `/research-area-ideas` on 2026-12-14, named by the user that day, and its design is
 the design project page *Transportation & Carpool Section*, approved on 2026-12-23.
-**Charlotte Country Day is the first school** (plan `transportccd`). The data lives in
+**Charlotte Country Day is the first school** (plan `transportccd`) and **Cannon the second**
+(plan `transportcannon`). The data lives in
 `src/data/transportation.ts` (registry `TRANSPORTATION_CARDS`, the types, the overlay loader)
 and one file per school in `src/data/transportation/<slug>.ts`; the cards render from
 `src/components/Transportation.tsx` on the Learning Support `ls-*` classes, `sg-fig` and
-`sg-year`, with the small pieces it shares with School at a Glance in
+`sg-year`, plus the area's own `tr-*` stop pills, with the small pieces it shares with School at a Glance in
 `src/components/GlancePrimitives.tsx`.
 
 It sits **directly after After School**, off Compare (`COMPARE_DEFERRED_TOPICS`) and out of
@@ -460,6 +461,11 @@ page every run, researches the school's own site in Claude in Chrome, scores a g
 hands off to `/plan`. `npm run check:transportation` (in the build) holds the stat tiles and
 the Compare values to the cards, checks that every route's times rise in order, and fails on a
 gap with no question.
+
+**A school that names its bus areas but publishes no stop times uses `areas`** on the routes card
+(user-approved 2026-12-24, Cannon first): place names as pills, no arrow and no AM or PM chip,
+and a NOT STATED row for the times. With no timed rows to count, the card itself prints the route
+count, and the check holds the tile to it.
 
 Five rules travel with the area. **The design's figures are examples, never data.** **A gap
 is a NOT STATED cell and also a question in Ask the School** (the question is written on the
