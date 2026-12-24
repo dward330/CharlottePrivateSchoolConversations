@@ -136,7 +136,9 @@ function CardNote({ note }: { note?: string }) {
   return <p className="text-muted ls-note">{localizeMoneyText(note)}</p>
 }
 
-/** A route's stops in order, each kept whole, with the arrow drawn between. */
+/** A route's stops in order, each kept whole, with the arrow drawn between.
+ *  The unit is set right to left in fa/ar: a Latin stop name would otherwise make
+ *  it left to right and put the Arabic "am" word ahead of the name. */
 function Stops({ stops }: { stops: TransportStop[] }) {
   const arrow = isRtl() ? '←' : '→'
   return (
@@ -144,8 +146,8 @@ function Stops({ stops }: { stops: TransportStop[] }) {
       {stops.map((s, i) => (
         <Fragment key={i}>
           {i > 0 && ` ${arrow} `}
-          <bdi>
-            {s.stop} {localizeMoneyText(s.time)}
+          <bdi dir={isRtl() ? 'rtl' : undefined}>
+            {s.stop} <bdi>{localizeMoneyText(s.time)}</bdi>
           </bdi>
         </Fragment>
       ))}
