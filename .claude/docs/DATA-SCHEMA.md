@@ -2096,7 +2096,7 @@ chip and title; — means the school does not carry that data point.
 | Data point | Charlotte Country Day |
 |---|:-:|
 | May · Registration opens | ✓ |
-| June 5 · Deadline | ✓ |
+| June 5 · Deadline for 2026–27 | ✓ |
 | August · Passes arrive | ✓ |
 | SHUTTLE · The campus shuttle has room for everyone | ✓ |
 | DELAYS · If a bus runs late | ✓ |
