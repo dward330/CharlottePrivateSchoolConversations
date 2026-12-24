@@ -427,7 +427,7 @@ export const VALUE_METRICS: ValueMetric[] = [
       },
       'davidson-day': {
         kind: 'scope',
-        text: 'From the school’s 2020–21 profile, the last to print test scores: only 12 of 53 seniors had taken the SAT, a sample the school attributes to COVID-19. Every later profile withholds scores.',
+        text: 'From the school’s 2020–21 profile, the last to print test scores: only 12 of 53 seniors had taken the SAT, a sample the school attributes to COVID-19. None of the later profiles includes scores.',
       },
     },
   },
@@ -484,7 +484,7 @@ export const VALUE_METRICS: ValueMetric[] = [
       },
       'davidson-day': {
         kind: 'scope',
-        text: 'From the school’s 2020–21 profile, the last to print test scores: 43 of 53 seniors took the ACT. Every later profile withholds scores.',
+        text: 'From the school’s 2020–21 profile, the last to print test scores: 43 of 53 seniors took the ACT. None of the later profiles includes scores.',
       },
     },
   },
@@ -523,7 +523,7 @@ export const VALUE_METRICS: ValueMetric[] = [
       'charlotte-catholic': {
         kind: 'scope',
         text:
-          '94% of 1,184 AP exams scored 3 or above in 2026 (22 subjects, 393 students); 76% scored 4 or 5. AP exams are mandatory in every AP course at CCHS, so this is a whole-cohort rate and cannot be flattered by weaker candidates skipping the exam.',
+          '94% of 1,184 AP exams scored 3 or above in 2026 (22 subjects, 393 students); 76% scored 4 or 5. AP exams are mandatory in every AP course at CCHS, so this rate covers every AP student, not only those who choose to test.',
       },
       cannon: { kind: 'scope', text: 'The profile labels 90.16% “Students with Scores 3+” for May 2026. It gives both 195 students and 446 exams, so its basis is not certain. A score of 3+ is the level most colleges treat as a passing result.' },
       'covenant-day': { kind: 'scope', text: '96% of AP exams scored 3 or higher in 2026 (179 students took 401 exams; every AP student must sit the exam). A score of 3+ is the level most colleges treat as a passing result.' },
@@ -533,7 +533,7 @@ export const VALUE_METRICS: ValueMetric[] = [
       'providence-day': { kind: 'scope', text: '93% of AP exams scored 3 or higher in May 2026, across 1,282 exams. A score of 3+ is the level most colleges treat as a passing result.' },
       'hickory-grove-christian': {
         kind: 'scope',
-        text: 'The school reports an “84% Advanced Placement exam pass rate across all subjects” on its home page and High School page. It gives no year or exam count, and does not say what it counts as a pass. A score of 3+ is the level most colleges treat as a passing result.',
+        text: 'The school reports an 84% pass rate on AP exams across all subjects. It does not give a year or an exam count, or say which scores it counts as a pass. A score of 3+ is the level most colleges treat as a passing result.',
       },
       'carmel-christian': {
         kind: 'scope',
@@ -1127,7 +1127,7 @@ export const VALUE_METRICS: ValueMetric[] = [
       },
       'gaston-day': {
         kind: 'scope',
-        text: 'COMPUTED, not published — the school states neither a caseload nor a ratio. 35 seniors in the Class of 2026 over two college-counseling staff (Peter Gangemi, Director; Kristy Smith, Assistant) gives ~18:1; counted against the Director alone it would be 35:1.',
+        text: 'This is our own math, since the school does not publish a caseload or a ratio. 35 seniors in the Class of 2026 over two college-counseling staff (Peter Gangemi, Director; Kristy Smith, Assistant) gives ~18:1; counted against the Director alone it would be 35:1.',
       },
       cannon: { kind: 'scope', text: 'About 26 seniors per dedicated college counselor at peak application season — 105 seniors across 4 counselors. A lower ratio means more counselor time per student.' },
       'charlotte-christian': { kind: 'scope', text: 'An effective caseload of about 55 seniors per college counselor at peak application season, counted on the 110 Class of 2026 graduates because the current senior class size is not published. A lower ratio means more counselor time per student.' },

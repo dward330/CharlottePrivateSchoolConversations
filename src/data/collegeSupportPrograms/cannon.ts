@@ -536,9 +536,9 @@ export const cannon: CollegeSupportProgram = {
       'That ceiling is the key to reading a Cannon transcript. Here, “most rigorous” has a published limit, though the two documents differ for 10th grade. And the 90% scoring 3+ comes from students who chose to take an optional exam.',
     stats: [
       { value: '27', label: 'advanced courses — AP plus school-designed Advanced Topics, the school’s own count' },
-      { value: '90%', label: '“Students with Scores 3+”, as the profile labels it (446 exams, 195 students, May 2026)' },
+      { value: '90%', label: 'scoring 3+ on AP exams, May 2026 (195 students, 446 exams; the school does not say which the 90% counts)' },
       { value: '0 / 1 / 5 / 6', label: 'max AP/AT in grades 9 / 10 / 11 / 12, Class of 2027 (the catalog allows 2 in 10th)' },
-      { value: 'No rank', label: '“Cannon School does not rank students”' },
+      { value: 'No rank', label: 'Cannon does not rank its students' },
     ],
     // No merit ledger: no National Merit counts are published in any year.
     merit: [],
@@ -549,7 +549,7 @@ export const cannon: CollegeSupportProgram = {
       },
       {
         label: 'Computer science',
-        text: '**AP Computer Science plus AT: Principles of Computer Science & Coding**, still with no data-structures or post-AP course — thin relative to the rest of the advanced catalog.',
+        text: '**AP Computer Science plus AT: Principles of Computer Science & Coding**, with no data-structures or post-AP course. This subject has fewer steps than the rest of the advanced catalog.',
       },
       {
         label: 'Advanced Topics',
@@ -557,7 +557,7 @@ export const cannon: CollegeSupportProgram = {
       },
       {
         label: 'Beyond campus',
-        text: 'No Global Online Academy membership and no dual-enrollment partnership is published — this was checked specifically.',
+        text: 'The school does not publish a Global Online Academy membership or a dual-enrollment partnership.',
       },
       {
         label: 'Before and after the school year',
@@ -575,7 +575,7 @@ export const cannon: CollegeSupportProgram = {
       },
       {
         label: 'A key to the hardest courses in each subject',
-        text: 'Bold entries in the profile’s course table mark the “most demanding coursework in that discipline per appropriate grade level”, so a reader can see the ceiling subject by subject rather than guessing.',
+        text: 'Bold entries in the profile’s course table mark the most demanding courses in each subject for each grade level. So a reader can see the ceiling subject by subject rather than guessing.',
       },
     ],
     flags: [
@@ -585,7 +585,7 @@ export const cannon: CollegeSupportProgram = {
       },
       {
         kind: 'gap',
-        text: 'No National Merit ledger of any kind is published — no Semifinalist, Finalist or Commended counts in any year, on any profile or in news posts. Repeated searches surfaced only a 2011 item naming a single Scholar. AP Scholar counts and the share scoring 4–5 are likewise unpublished; Cannon reports only the 3+ threshold.',
+        text: 'Cannon does not publish National Merit counts (Semifinalist, Finalist or Commended) for any year. A 2011 news item names one Scholar. The school also does not publish AP Scholar counts or the share scoring 4–5. It reports only scores of 3+.',
       },
       {
         kind: 'verify',
@@ -650,10 +650,10 @@ export const cannon: CollegeSupportProgram = {
       'Testing interpretation',
     ],
     mechanicsNote:
-      'That is the published scope. Note what it leaves out. The school does not state outright that it offers essay coaching or brainstorming workshops, a way of lining up teacher recommendations, interview practice, or any help finding scholarships. That fits with the missing scholarship-dollar headline.',
+      'Some things are worth asking about, because the school does not say whether it offers them. They are essay coaching or brainstorming workshops, a way of lining up teacher recommendations, interview practice, and help finding scholarships. The school also does not publish a scholarship-dollar total.',
     reach: [
       '**Hosts** the Lake Norman Area College Admissions Case Studies Program and College Fair, co-hosted with Davidson Day — Cannon is the venue',
-      'Second annual edition held **26 April 2026**, confirmed independently from a college’s own registration portal',
+      'Second annual edition held **26 April 2026**',
       'SCOIR · an annually refreshed School Profile · CEEB 340879',
     ],
     flags: [],
@@ -725,7 +725,7 @@ export const cannon: CollegeSupportProgram = {
         glyph: '▲',
         items: [
           '**The profile publishes its own ceiling** — the most AP/AT courses allowed in each grade. A footnote says math placement decides whether a student can reach that limit. Printing the cap protects students. They will not be judged against an unlimited course load they were never allowed to try.',
-          '**Integrity signaling** — the office “reports out-of-school suspensions and expulsions through time of graduation to any colleges and universities that request this information”: a disclose-on-request posture consistent with current NACAC norms.',
+          '**Integrity signaling** — the office reports out-of-school suspensions and expulsions, up to graduation, to any college or university that asks. That is consistent with current NACAC norms.',
           '**Institutional memberships** — **SAIS** accreditation; NAIS, NCAIS, CSEE, **ACCIS**, NACAC and SACAC; and a **National Honor Society** chapter awarded in 2025.',
           '**Hosting regional admissions traffic** — Cannon hosts the Lake Norman case-studies program and fair. That brings visiting admissions officers to its own campus for a regional event. It does not only send its students out.',
         ],
@@ -756,14 +756,14 @@ export const cannon: CollegeSupportProgram = {
         hint: '— Class of 2026 · number of testers not published',
         rows: [{ label: 'SAT total', values: ['—', '1290', '—', '1410', '1510', '—'] }],
         note:
-          'Cannon publishes a middle-50% band and a top-10% band only. The middle-50% endpoints conventionally ARE the 25th and 75th percentiles, so those columns are real; the top-10% figure is shown in the 90th column as the floor of that band (1510–1560). No mean, median, section subscores, or tester counts are published for either test.',
+          'Cannon publishes a middle-50% band and a top-10% band only. The two ends of a middle-50% band are normally the 25th and 75th percentiles, so they fill those columns. The 90th column shows the bottom of the top-10% band (1510–1560). The school does not publish a mean, median, section subscores or tester counts for either test.',
       },
       {
         title: 'ACT score percentiles',
         hint: '— Class of 2026 · number of testers not published',
         rows: [{ label: 'ACT composite', values: ['—', '25', '—', '31', '33', '—'] }],
         note:
-          'Same reporting format: the 90th column shows the floor of the published top-10% band (33–36). Without a tester count there is no way to tell what share of 105 seniors sat either exam, which materially limits how far these bands can be read.',
+          'Same reporting format: the 90th column shows the floor of the published top-10% band (33–36). The school does not publish how many of the 105 seniors took either exam, so read these bands with that in mind.',
       },
     ],
     gpaTitle: 'GPA distribution',
@@ -775,11 +775,11 @@ export const cannon: CollegeSupportProgram = {
       { label: 'Unweighted · mid 50%', gpa: '3.56–3.93', detail: 'the middle of the class, before weighting' },
     ],
     gpaNote:
-      'These are bands, not a quintile table (a split of the class into fifths). The school publishes no full quintile or decile breakdown, no median GPA and no count of students in each band. The weighted top is modest because of two limits: the 1.0-quality-point cap and the AP/AT maximum in each grade. Publishing these limits counts in Cannon’s favor. But readers used to schools that add more weight will need that context.',
+      'These are bands, not a quintile table (a split of the class into fifths). The school publishes no full quintile or decile breakdown, no median GPA and no count of students in each band. The weighted top is modest because of two limits: the 1.0-quality-point cap and the AP/AT maximum in each grade. Cannon publishes both limits. Keep them in mind if you are used to schools that add more weight.',
     support: [
       {
         label: 'Two named Upper School learning-support staff',
-        text: '**Michelle Donah**, Upper School Learning Specialist, and **Jennifer Ridenhour**, Upper School Dean of Academic Support. That is substantial staffing for 421 Upper School students. It is also unusually well-documented learning support.',
+        text: '**Michelle Donah**, Upper School Learning Specialist, and **Jennifer Ridenhour**, Upper School Dean of Academic Support. That is substantial staffing for 421 Upper School students, and the school explains its learning support in detail.',
       },
       {
         label: 'The student owns the plan',
@@ -796,8 +796,8 @@ export const cannon: CollegeSupportProgram = {
     ],
     middle: [
       {
-        label: 'The list is printed honestly',
-        text: 'At one end of the acceptance list are MIT, Caltech, Stanford, Princeton and Yale. At the other are Rowan-Cabarrus, Cape Fear, Central Piedmont and Davidson-Davie community colleges. That end also includes Brevard, Barton, Catawba, Mars Hill, Wingate, Charleston Southern, Coastal Carolina, Lenoir-Rhyne, Queens, Western Carolina, UNC Pembroke and USC Beaufort. A school chasing prestige would leave these out. Cannon prints them, and it shows its 2% two-year figure rather than burying it.',
+        label: 'The list shows the full range',
+        text: 'At one end of the acceptance list are MIT, Caltech, Stanford, Princeton and Yale. At the other are Rowan-Cabarrus, Cape Fear, Central Piedmont and Davidson-Davie community colleges. That end also includes Brevard, Barton, Catawba, Mars Hill, Wingate, Charleston Southern, Coastal Carolina, Lenoir-Rhyne, Queens, Western Carolina, UNC Pembroke and USC Beaufort. Cannon prints them all, and it shows its 2% two-year figure too.',
       },
       {
         label: 'A design-weighted arts pathway',
@@ -823,16 +823,16 @@ export const cannon: CollegeSupportProgram = {
 
   verdict: {
     headline:
-      'A stable program that is honest by design. Students keep the same counselor for all four years. It also has a published course-load ceiling, real research defences and a genuine list of where graduates enrolled.',
+      'A stable program that is open about how it works. Students keep the same counselor for all four years. It also has a published course-load ceiling, real research defenses and a list of where graduates enrolled.',
     subhead:
-      'Most of what is missing here is publication rather than practice, which makes almost every gap a question a tour can answer.',
+      'Most of what is missing here is simply not published, so a tour can answer almost every open question.',
     points: [
       {
         label: 'Four-year counselor continuity, stated in writing',
         text: 'students keep the same college counselor for all of Upper School, rather than being handed off in junior year. The roster also shows the same four directors across three published profiles (only the coordinator changed).',
       },
       {
-        label: 'The course-load ceiling is disclosed, not implied',
+        label: 'The school publishes its course-load limit',
         text: 'the profile gives the Class of 2027 a maximum of 0/1/5/6 AP or AT courses by grade, while the 2026–27 catalog allows two in 10th. Either way, colleges read “most rigorous” against a limit the school itself states.',
       },
       {

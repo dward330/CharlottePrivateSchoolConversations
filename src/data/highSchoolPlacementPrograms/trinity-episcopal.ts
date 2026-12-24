@@ -82,7 +82,7 @@ export const trinityEpiscopal: HighSchoolPlacementProgram = {
       {
         when: 'Fall of 8th grade — the search begins',
         kind: 'Exposure',
-        text: 'Trinity’s two high school counselors “work closely with families and students to sift through the many options available for the next chapter in their education, whether it’s in a public school, another independent institution, or a boarding school.” The school says families “begin the process of picking a high school” in the fall of 8th grade. On Sept. 21, 2026, alumni came back to advise 8th graders, on a panel led by the high school counselor. They talked about touring schools and the in-person interview that is part of a high school application.',
+        text: 'Trinity’s two high school counselors work closely with families and students to sort through the many options for high school. That can mean a public school, another independent school or a boarding school. Families begin the process of picking a high school in the fall of 8th grade. On Sept. 21, 2026, alumni came back to advise 8th graders, on a panel led by the high school counselor. They talked about touring schools and the in-person interview that is part of a high school application.',
       },
       {
         when: 'Middle School — the boarding track, if a family wants it',
@@ -92,7 +92,7 @@ export const trinityEpiscopal: HighSchoolPlacementProgram = {
       {
         when: 'Grade 8 — the decision',
         kind: 'The K–8 thesis',
-        text: 'The school’s stated case is that nine years of one faculty knowing a child produces a better-informed choice: parents “feel more confident about finding the high school that’s best suited for their child at the end of 8th Grade rather than at the beginning of Kindergarten.”',
+        text: 'The school says that after nine years with one faculty who know the child, families can make a better-informed choice. It says parents feel more confident finding the best-suited high school at the end of 8th grade than at the beginning of kindergarten.',
       },
     ],
     // No owns / notPublished columns and no flags (user, 2026-09-16). The two
@@ -125,7 +125,7 @@ export const trinityEpiscopal: HighSchoolPlacementProgram = {
          sentence is the only place the figure is written by hand. */
       'Ninety-five named high schools across 23 graduating classes — and ten of them have their own dossier here.',
     subhead:
-      'This is the school’s own cumulative list for the Classes of 2004–2026, grouped by what each destination actually is. It is a list of names only: the school publishes no per-school counts and no per-year attribution, so no destination should be read as “N students went there”.',
+      'This is the school’s own cumulative list for the Classes of 2004–2026, grouped by what each destination actually is. It is a list of names only. The school does not publish how many students went to each high school, or in which years.',
     categories: [
       {
         key: 'charlotte-independent',

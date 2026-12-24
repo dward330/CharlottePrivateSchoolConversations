@@ -525,7 +525,7 @@ export const gastonDay: CollegeSupportProgram = {
         grade: '9',
         intensity: 'Light touch',
         items: ['Plan expansion — personal development goals', 'Co-curricular focus', '**PSAT required**'],
-        note: 'An "initial look at the college process timeline"',
+        note: 'A first look at the college process timeline',
       },
       {
         grade: '10',
@@ -546,7 +546,7 @@ export const gastonDay: CollegeSupportProgram = {
         note: 'Capstone completes in the first semester',
       },
     ],
-    mechanicsTitle: 'What the office states it owns',
+    mechanicsTitle: 'What the office says it covers',
     mechanics: [
       'Applications',
       'Personal statements & essays',
@@ -556,7 +556,7 @@ export const gastonDay: CollegeSupportProgram = {
       'Final college selection',
     ],
     mechanicsNote:
-      'The school publishes how it sends transcripts, rather than leaving it unsaid. First transcripts show grades through the end of junior year, plus senior-year courses. Early Decision transcripts with first-semester grades so far go out in late November **by request only**. Midyear transcripts go out in early January for everything else.',
+      'The school explains how it sends transcripts. First transcripts show grades through the end of junior year, plus senior-year courses. Early Decision transcripts with first-semester grades so far go out in late November **by request only**. Midyear transcripts go out in early January for everything else.',
     reachTitle: 'Reach and tools',
     reach: [
       '**SCOIR** — the counseling platform linking student, family, counselor and college',
@@ -637,7 +637,7 @@ export const gastonDay: CollegeSupportProgram = {
     headline:
       'The standout strengths here are unusually concrete. Its VEX Robotics squad reached TSA Nationals in its first year. And every senior must complete a 40-hour Capstone.',
     subhead:
-      'What the school cannot offer is wide name recognition. Gaston Day is a 510-student school in Gastonia, not a nationally known feeder school. So its case rests on being distinctive, not on sending many students.',
+      'Gaston Day is a 510-student school in Gastonia, not a nationally known feeder school. Its students stand out through programs like these.',
     levers: [
       {
         title: 'Lever 1 — Build the spike',
@@ -662,7 +662,7 @@ export const gastonDay: CollegeSupportProgram = {
           '**A five-county draw** — Gaston, Lincoln, Cleveland, Mecklenburg and York counties, so the school is regionally rather than locally known.',
         ],
         note:
-          'The school publishes no evidence of ties with college admissions offices. It gives no counts of college rep visits and makes no claims about its alumni network. So its pull with colleges is judged from accreditation and profile quality, not shown.',
+          'The school does not say what ties it has with college admissions offices. It also does not publish counts of college rep visits or describe its alumni network. It does publish its accreditation and a detailed school profile.',
       },
     ],
     flags: [
@@ -686,7 +686,7 @@ export const gastonDay: CollegeSupportProgram = {
     scoreTables: [
       {
         title: 'SAT score ranges',
-        hint: 'mid-50% as published — the endpoints ARE the 25th and 75th percentiles',
+        hint: 'the middle 50% — its two ends are the 25th and 75th percentiles',
         rows: [
           { label: 'SAT total — 2025', values: ['—', '1190', '—', '1330', '—', '—'] },
           { label: 'SAT EBRW — 2025', values: ['—', '630', '—', '690', '—', '—'] },
@@ -758,9 +758,9 @@ export const gastonDay: CollegeSupportProgram = {
     headline:
       'A small school that publishes a great deal — five-year test and AP series, full GPA quintiles and a seven-year acceptance list.',
     subhead:
-      'The concerns are about size and disclosure, not quality. With a 35-senior class, every rate can swing a lot. And the public athletics and club rosters are thinner than the academic record.',
+      'The things to keep in mind are size and detail, not quality. With a 35-senior class, every rate can swing a lot. The public athletics and club rosters also give less detail than the academic record.',
     points: [
-      { label: 'The AP trend is real and rising', text: 'The 3+ rate went 72% → 76% → 86% → 89% → **95%** across 2021–2025, and because **every AP student must sit the exam**, that rate is not flattered by opting out.' },
+      { label: 'The AP trend is real and rising', text: 'The 3+ rate went 72% → 76% → 86% → 89% → **95%** across 2021–2025. And because **every AP student must sit the exam**, that rate covers all of them.' },
       { label: 'Rank is replaced, not merely omitted', text: 'Gaston Day publishes a **five-band GPA quintile table** and **defined AP maxima** as substitutes. Its September 2025 profile also has a **grade distribution by department**; the November 2025 edition does not.' },
       { label: 'Counseling starts in eighth grade', text: 'Course planning begins four years before applications, and two college-counseling staff for 35 seniors is an unusually small caseload.' },
       { label: 'The spike is institutional', text: '**TSA VEX Nationals in year one** and a **required 40-hour Capstone** make distinctiveness part of the program, rather than something left to each student.' },

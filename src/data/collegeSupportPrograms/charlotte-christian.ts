@@ -447,7 +447,7 @@ export const charlotteChristian: CollegeSupportProgram = {
       { year: '2025', detail: '**4** College Board National Recognition awards — 1 African American, 3 Hispanic (Class of 2024: 5)' },
     ],
     meritNote:
-      'All three National Merit figures cover a rolling 15-year window. That is why the Finalist count can fall from 16 to 14 to 12 while Commended moves from 45 to 48 to 46: strong older years drop out of the window. The math allows this, so it is not necessarily an error. But the school does not explain it, and no edition publishes a count for each class year.',
+      'All three National Merit figures cover a rolling 15-year window. That is why the Finalist count can fall from 16 to 14 to 12 while Commended moves from 45 to 48 to 46: strong older years drop out of the window. The school does not explain the change or publish a count for each class year.',
     depth: [
       {
         label: 'Mathematics',
@@ -477,7 +477,7 @@ export const charlotteChristian: CollegeSupportProgram = {
       },
       {
         label: 'No rank → a five-quintile table',
-        text: '“Charlotte Christian School does not rank its students”, stated flatly in every published profile — but a full five-quintile GPA table through the sixth semester is published every year, letting colleges locate a band without a rank.',
+        text: 'The school does not rank its students. Instead, it publishes a full five-quintile GPA table through the sixth semester every year, which lets colleges locate a band without a rank.',
       },
       {
         label: 'A Christian-specific load signature',
@@ -491,7 +491,7 @@ export const charlotteChristian: CollegeSupportProgram = {
       },
       {
         kind: 'gap',
-        text: 'Only the share scoring 3+ is reported. The share of exams scoring 4 or 5 is not published in any year, so no 4–5 rate should be guessed. The 2026–27 profile also drops the pass count and the AP Scholar breakdown by award level that the 2024–25 edition printed. What counts as a “Most rigorous” course load is not defined either. There is no published rubric and no statement of what share of students take the most demanding program.',
+        text: 'The school reports the share of exams scoring 3+. It does not publish the share scoring 4 or 5 in any year, so there is no 4–5 rate to give. The 2026–27 profile also leaves out the pass count and the AP Scholar breakdown by award level that the 2024–25 edition printed. The school does not define a “Most rigorous” course load or publish a rubric for one. It also does not say what share of students take the most demanding program.',
       },
       {
         kind: 'verify',
@@ -652,7 +652,7 @@ export const charlotteChristian: CollegeSupportProgram = {
         title: 'Lever 1 — Build the spike',
         glyph: '◆',
         items: [
-          '**Academic Conservatory** — the school’s strongest published credential. Importantly, it is **noted on the transcript**, so it reaches the admissions reader rather than appearing only on a résumé. The 2026–27 profile names six areas: Math and Science; Fine Arts; Bible, Philosophy & Religion; English; Social Studies; World Languages. **20% of the Class of 2026** earned at least one distinction.',
+          '**Academic Conservatory** — a distinction that is **noted on the transcript**, so college admissions readers see it there and not only on a résumé. The school offers it in six areas, per the 2026–27 profile: Math and Science; Fine Arts; Bible, Philosophy & Religion; English; Social Studies; World Languages. **20% of the Class of 2026** earned at least one distinction.',
           '**Winterim** (the transcript’s January Term credit) — a required credit every year (0.25 per year toward graduation). It offers internships, travel and job shadowing. The job-shadowing part is small: only about seven placements are published.',
           '**Junior Seminar** — a required, graded half-credit course containing a mock admission committee and two mandatory college visits.',
           '**Athletic recruiting at scale** — 21 signees in the Class of 2025, roughly 22% of a 94-student class, with athletic scholarships at Florida State, Queens, Wake Forest, Kentucky and New Hampshire.',
@@ -670,7 +670,7 @@ export const charlotteChristian: CollegeSupportProgram = {
           '**Detailed scholarship reporting** — the school published roughly ninety named awards for a single class. That is far more specific than one total dollar figure. It lets a family see which colleges actually fund this school’s students.',
         ],
         note:
-          'The discipline policy is published. The school follows the NACAC Statement of Principles of Good Practice. It “does not permit the reporting of any disciplinary infractions”. But it advises students to report on their own any grade 9–12 infraction that led to an out-of-school suspension.',
+          'On discipline, the school follows the NACAC Statement of Principles of Good Practice. School policy does not permit reporting any disciplinary infractions to colleges. But the school expects and advises students to report on their own any grade 9–12 infraction that led to an out-of-school suspension.',
       },
     ],
     flags: [],
@@ -693,7 +693,7 @@ export const charlotteChristian: CollegeSupportProgram = {
         hint: '— Class of 2026 · 83 testers of 110 graduates (~75%)',
         rows: [{ label: 'SAT total', values: ['—', '1120', '—', '1320', '—', '—'] }],
         note:
-          'The school publishes the composite middle-50% band and a tester count only. Those endpoints ARE the 25th and 75th percentiles; the mean, the median and any Reading or Math section split are unpublished, so none is interpolated here.',
+          'The school publishes the composite middle-50% band and a tester count only. The two ends of that band are the 25th and 75th percentiles. The school does not publish the mean, the median or any Reading or Math section split.',
       },
       {
         title: 'ACT score percentiles',
@@ -716,7 +716,7 @@ export const charlotteChristian: CollegeSupportProgram = {
       'All five quintiles are the school’s own published figures. Compared with the Class of 2025 table, the spread narrowed in one year. The first-quintile floor eased from 4.277 to 4.240. The third rose from 3.686 to 3.804, the fourth from 3.124 to 3.542 and the fifth from 1.941 to 2.269. The bottom of the class moved up much more than the top moved down. No unweighted distribution is published.',
     support: [
       {
-        label: 'What is published is counseling, not learning support',
+        label: 'Counseling, rather than learning support',
         text: 'Two Upper School counselors teach study skills, help with course choices and track academic progress. They also help with test anxiety and refer students to outside resources. That is general counseling, not a program for learning differences.',
       },
       {
@@ -725,16 +725,16 @@ export const charlotteChristian: CollegeSupportProgram = {
       },
       {
         label: 'The named academic-support structures',
-        text: '**WIN (“What I Need”) labs** and advisory lessons are the Upper School’s named academic support. The **Media & Writing Center** is free and focused on writing. What WIN Lab actually teaches is not described.',
+        text: '**WIN (“What I Need”) labs** and advisory lessons are the Upper School’s named academic support. The **Media & Writing Center** is free and focused on writing. The school does not describe what WIN Lab teaches.',
       },
     ],
     middle: [
       {
         label: 'The middle may be the best-served group',
-        text: 'The list runs from Duke, Harvard and Columbia down to Central Piedmont Community College, Barton, Catawba, Spartanburg Methodist, Belmont Abbey, Wingate and Winthrop. A fourth- or fifth-quintile student at 3.803 or below has real, named places to go. The checklist also tells students to include “every possible type of college that might be of interest”.',
+        text: 'The list runs from Duke, Harvard and Columbia down to Central Piedmont Community College, Barton, Catawba, Spartanburg Methodist, Belmont Abbey, Wingate and Winthrop. A fourth- or fifth-quintile student at 3.803 or below has real, named places to go. The checklist also tells students to include every possible type of college that might interest them.',
       },
       {
-        label: 'The Christian-college route is real, not decorative',
+        label: 'Graduates do take the Christian-college route',
         text: '14% of recent graduates enroll at a Christian college. Graduates of both the Class of 2025 and the Class of 2026 enrolled at Wheaton, Liberty, Samford and Baylor. Class of 2026 graduates also enrolled at Gordon and Lipscomb, and Class of 2025 graduates at Charleston Southern, Cedarville, Grove City and Abilene Christian.',
       },
       {
@@ -756,13 +756,13 @@ export const charlotteChristian: CollegeSupportProgram = {
 
   verdict: {
     headline:
-      'A demanding, open transcript: required AP exams, a full published quintile table, and published AP exam and Scholar counts. It publishes unusually little about learning support.',
+      'A demanding, open transcript: required AP exams, a full published quintile table, and published AP exam and Scholar counts.',
     subhead:
-      'The academic reporting is unusually honest. The gaps are concentrated in exactly one place, which makes the tour questions easy to aim.',
+      'The school is very open about its academic numbers. The biggest gap is learning support, so start there on a tour.',
     points: [
       {
         label: 'AP exams are mandatory, so the pass rate means something',
-        text: '“Students in AP classes are required to take the AP exam” — so 94% scoring 3+ in 2026, after 89% in 2024 and 78% in 2021, rests on a non-self-selected pool rather than only confident testers.',
+        text: 'Students in AP classes are required to take the AP exam. So the share scoring 3+ (94% in 2026, after 89% in 2024 and 78% in 2021) covers every AP student, not only confident testers.',
       },
       {
         label: 'The AP counts are published with the rate',
