@@ -19,6 +19,7 @@
         "carmel-christian:stats[0].label",
         "hickory-grove-christian:stats[0].label",
         "gaston-day:stats[0].label",
+        "trinity-episcopal:stats[0].label",
         "charlotte-prep:stats[0].label"
       ],
       "t": "नामांकित छात्र"
@@ -79,6 +80,7 @@
         "charlotte-latin:stats[3].label",
         "charlotte-catholic:stats[2].label",
         "cannon:stats[2].label",
+        "trinity-episcopal:stats[2].label",
         "charlotte-prep:stats[2].label"
       ],
       "t": "पूर्व छात्र"
@@ -114,6 +116,7 @@
         "carmel-christian:size.cells[0].title",
         "hickory-grove-christian:size.cells[0].title",
         "gaston-day:size.cells[0].title",
+        "trinity-episcopal:size.cells[0].title",
         "charlotte-prep:size.cells[0].title"
       ],
       "t": "नामांकित छात्र"
@@ -251,6 +254,7 @@
         "carmel-christian:size.cells[5].title",
         "hickory-grove-christian:size.cells[8].title",
         "gaston-day:size.cells[5].title",
+        "trinity-episcopal:size.cells[2].title",
         "charlotte-prep:size.cells[2].title"
       ],
       "t": "पढ़ाई जाने वाली कक्षाएँ"
@@ -286,6 +290,7 @@
         "carmel-christian:size.cells[11].title",
         "hickory-grove-christian:size.cells[10].title",
         "gaston-day:size.cells[7].title",
+        "trinity-episcopal:size.cells[7].title",
         "charlotte-prep:size.cells[7].title"
       ],
       "t": "कैंपस"
@@ -356,6 +361,7 @@
         "carmel-christian:size.cells[8].title",
         "hickory-grove-christian:size.cells[16].title",
         "gaston-day:size.cells[9].title",
+        "trinity-episcopal:size.cells[9].title",
         "charlotte-prep:size.cells[8].title"
       ],
       "t": "दोबारा नामांकन की दर"
@@ -378,6 +384,7 @@
         "cannon:size.cells[11].title",
         "covenant-day:size.cells[14].title",
         "gaston-day:size.cells[10].title",
+        "trinity-episcopal:size.cells[10].title",
         "charlotte-prep:size.cells[9].title"
       ],
       "t": "पूर्व छात्र"
@@ -549,6 +556,7 @@
         "carmel-christian:faculty.cells[3].title",
         "hickory-grove-christian:faculty.cells[3].title",
         "gaston-day:faculty.cells[2].title",
+        "trinity-episcopal:faculty.cells[5].title",
         "charlotte-prep:faculty.cells[2].title"
       ],
       "t": "शिक्षक कितने समय तक टिकते हैं"
@@ -746,6 +754,7 @@
         "carmel-christian:governance.groups[0].entries[9].title",
         "hickory-grove-christian:governance.groups[0].entries[10].title",
         "gaston-day:governance.groups[0].entries[7].title",
+        "trinity-episcopal:governance.groups[0].entries[6].title",
         "charlotte-prep:governance.groups[0].entries[7].title"
       ],
       "t": "स्कूल का मिशन"
@@ -795,6 +804,7 @@
         "davidson-day:finances.cells[0].title",
         "carmel-christian:finances.cells[8].title",
         "gaston-day:finances.cells[0].title",
+        "trinity-episcopal:finances.cells[0].title",
         "charlotte-prep:finances.cells[0].title"
       ],
       "t": "एंडोमेंट"
@@ -1183,7 +1193,8 @@
         "davidson-day:stats[2].label",
         "carmel-christian:stats[2].label",
         "hickory-grove-christian:stats[1].label",
-        "gaston-day:stats[2].label"
+        "gaston-day:stats[2].label",
+        "trinity-episcopal:stats[3].label"
       ],
       "t": "स्थापना का वर्ष"
     },
@@ -1267,6 +1278,7 @@
         "davidson-day:size.cells[4].title",
         "carmel-christian:size.cells[4].title",
         "gaston-day:size.cells[4].title",
+        "trinity-episcopal:size.cells[5].title",
         "charlotte-prep:size.cells[4].title"
       ],
       "t": "कक्षा का औसत आकार"
@@ -2274,6 +2286,7 @@
         "carmel-christian:faculty.cells[2].title",
         "hickory-grove-christian:faculty.cells[2].title",
         "gaston-day:faculty.cells[1].title",
+        "trinity-episcopal:faculty.cells[3].title",
         "charlotte-prep:faculty.cells[0].title"
       ],
       "t": "उच्च डिग्रियाँ"
@@ -2360,6 +2373,7 @@
         "davidson-day:governance.groups[0].entries[2].title",
         "carmel-christian:governance.groups[0].entries[2].title",
         "gaston-day:governance.groups[0].entries[1].title",
+        "trinity-episcopal:governance.groups[0].entries[1].title",
         "charlotte-prep:governance.groups[0].entries[2].title"
       ],
       "t": "संघ"
@@ -2430,6 +2444,7 @@
         "cannon:governance.groups[0].entries[6].title",
         "davidson-day:governance.groups[0].entries[7].title",
         "gaston-day:governance.groups[0].entries[6].title",
+        "trinity-episcopal:governance.groups[0].entries[5].title",
         "charlotte-prep:governance.groups[0].entries[6].title"
       ],
       "t": "ट्रस्टी बोर्ड (Board of Trustees)"
@@ -2483,6 +2498,7 @@
         "cannon:finances.cells[1].title",
         "davidson-day:finances.cells[1].title",
         "gaston-day:finances.cells[1].title",
+        "trinity-episcopal:finances.cells[1].title",
         "charlotte-prep:finances.cells[1].title"
       ],
       "t": "शुद्ध संपत्ति"
@@ -3184,6 +3200,7 @@
         "carmel-christian:faculty.cells[3].text",
         "hickory-grove-christian:faculty.cells[3].text",
         "gaston-day:faculty.cells[2].text",
+        "trinity-episcopal:faculty.cells[5].text",
         "charlotte-prep:faculty.cells[2].text"
       ],
       "t": "स्कूल शिक्षकों का औसत कार्यकाल या अनुभव के साल नहीं बताता।"
@@ -7547,7 +7564,8 @@
       "of": "f7078d5f",
       "at": [
         "carmel-christian:faculty.cells[0].title",
-        "hickory-grove-christian:faculty.cells[1].title"
+        "hickory-grove-christian:faculty.cells[1].title",
+        "trinity-episcopal:faculty.cells[0].title"
       ],
       "t": "शिक्षक"
     },
@@ -8612,6 +8630,7 @@
       "of": "048ed104",
       "at": [
         "gaston-day:size.cells[1].title",
+        "trinity-episcopal:size.cells[1].title",
         "charlotte-prep:size.cells[1].title"
       ],
       "t": "हर डिवीज़न में छात्र"
@@ -9131,6 +9150,737 @@
       "t": "चार कक्षाओं का विस्तार किया जाता है।"
     },
     {
+      "text": "kindergarten through grade 8, 2026–27",
+      "of": "c83b128d",
+      "at": [
+        "trinity-episcopal:stats[0].note"
+      ],
+      "t": "किंडरगार्टन से कक्षा 8 तक, 2026–27"
+    },
+    {
+      "text": "Middle School students per teacher",
+      "of": "fce33b81",
+      "at": [
+        "trinity-episcopal:stats[1].label",
+        "trinity-episcopal:size.cells[4].title"
+      ],
+      "t": "Middle School में हर शिक्षक पर छात्र"
+    },
+    {
+      "text": "Lower School: 22:2 and 24:2",
+      "of": "d2b56345",
+      "at": [
+        "trinity-episcopal:stats[1].note"
+      ],
+      "t": "Lower School: 22:2 और 24:2"
+    },
+    {
+      "text": "graduates since the first class in 2004",
+      "of": "888302d9",
+      "at": [
+        "trinity-episcopal:stats[2].note"
+      ],
+      "t": "2004 में पहले बैच के बाद से स्नातक"
+    },
+    {
+      "text": "in First Ward, uptown Charlotte",
+      "of": "e9e80e7b",
+      "at": [
+        "trinity-episcopal:stats[3].note"
+      ],
+      "t": "First Ward, uptown Charlotte में"
+    },
+    {
+      "text": "Trinity enrolls 419 students in kindergarten through grade 8, on one campus in uptown Charlotte. Its Middle School has 20 students per teacher.",
+      "of": "bd6fd8ae",
+      "at": [
+        "trinity-episcopal:size.headline"
+      ],
+      "t": "Trinity में किंडरगार्टन से कक्षा 8 तक 419 छात्र नामांकित हैं, जो uptown Charlotte में एक ही कैंपस पर पढ़ते हैं। इसके Middle School में हर शिक्षक पर 20 छात्र हैं।"
+    },
+    {
+      "text": "Kindergarten through grade 8 in 2026–27, from the school’s At a Glance page and profile.",
+      "of": "5437d752",
+      "at": [
+        "trinity-episcopal:size.cells[0].text"
+      ],
+      "t": "2026–27 में किंडरगार्टन से कक्षा 8 तक, स्कूल के At a Glance पेज और profile से।"
+    },
+    {
+      "text": "The school does not publish enrollment for the Lower and Middle Schools.",
+      "of": "c04b798b",
+      "at": [
+        "trinity-episcopal:size.cells[1].text"
+      ],
+      "t": "स्कूल Lower School और Middle School का अलग-अलग नामांकन प्रकाशित नहीं करता।"
+    },
+    {
+      "text": "The Lower School runs from kindergarten through grade 5, and the Middle School grades 6–8.",
+      "of": "e90b5752",
+      "at": [
+        "trinity-episcopal:size.cells[2].text"
+      ],
+      "t": "Lower School में किंडरगार्टन से कक्षा 5 तक की पढ़ाई होती है, और Middle School में कक्षा 6–8 की।"
+    },
+    {
+      "text": "Lower School students per teacher",
+      "of": "3af01adb",
+      "at": [
+        "trinity-episcopal:size.cells[3].title"
+      ],
+      "t": "Lower School में हर शिक्षक पर छात्र"
+    },
+    {
+      "text": "22:2 and 24:2",
+      "of": "999747b2",
+      "at": [
+        "trinity-episcopal:size.cells[3].value"
+      ],
+      "t": "22:2 और 24:2"
+    },
+    {
+      "text": "For kindergarten through grade 2, and grades 3–5, from the At a Glance page.",
+      "of": "aea83c28",
+      "at": [
+        "trinity-episcopal:size.cells[3].text"
+      ],
+      "t": "किंडरगार्टन से कक्षा 2 तक के लिए, और कक्षा 3–5 के लिए, At a Glance पेज से।"
+    },
+    {
+      "text": "Grades 6–8, from the At a Glance page. It is not the same as class size.",
+      "of": "cf1cdaec",
+      "at": [
+        "trinity-episcopal:size.cells[4].text"
+      ],
+      "t": "कक्षा 6–8, At a Glance पेज से। यह कक्षा के आकार जैसा नहीं है।"
+    },
+    {
+      "text": "The school does not give a class size.",
+      "of": "690fb85b",
+      "at": [
+        "trinity-episcopal:size.cells[5].text"
+      ],
+      "t": "स्कूल कक्षा का आकार नहीं बताता।"
+    },
+    {
+      "text": "ZIP codes represented",
+      "of": "027caa1f",
+      "at": [
+        "trinity-episcopal:size.cells[6].title"
+      ],
+      "t": "शामिल ZIP कोड"
+    },
+    {
+      "text": "Where families live, from the At a Glance page.",
+      "of": "c073681c",
+      "at": [
+        "trinity-episcopal:size.cells[6].text"
+      ],
+      "t": "परिवार कहाँ रहते हैं, At a Glance पेज से।"
+    },
+    {
+      "text": "One campus at 750 E. 9th Street, in First Ward. The school does not give its size.",
+      "of": "8d7e537a",
+      "at": [
+        "trinity-episcopal:size.cells[7].text"
+      ],
+      "t": "First Ward में 750 E. 9th Street पर एक कैंपस। स्कूल इसका आकार नहीं बताता।"
+    },
+    {
+      "text": "Walks to ImaginOn",
+      "of": "62cb72d2",
+      "at": [
+        "trinity-episcopal:size.cells[8].title"
+      ],
+      "t": "ImaginOn तक पैदल"
+    },
+    {
+      "text": "Steps walked to and from the ImaginOn library each year, from the At a Glance page.",
+      "of": "2b5a7356",
+      "at": [
+        "trinity-episcopal:size.cells[8].text"
+      ],
+      "t": "हर साल ImaginOn लाइब्रेरी तक आने-जाने में पैदल चले गए क़दम, At a Glance पेज से।"
+    },
+    {
+      "text": "The school said in February 2026 that the share of students leaving “has been cut nearly in half over the past 3 years,” but gives no rate.",
+      "of": "617e35c2",
+      "at": [
+        "trinity-episcopal:size.cells[9].text"
+      ],
+      "t": "स्कूल ने फ़रवरी 2026 में कहा कि स्कूल छोड़ने वाले छात्रों का हिस्सा “पिछले 3 साल में लगभग आधा हो गया है,” लेकिन कोई दर नहीं बताई।"
+    },
+    {
+      "text": "Graduates of the Classes of 2004–2026, from the school’s profile.",
+      "of": "c1c6e2d1",
+      "at": [
+        "trinity-episcopal:size.cells[10].text"
+      ],
+      "t": "Classes of 2004–2026 के स्नातक, स्कूल के profile से।"
+    },
+    {
+      "text": "Class of 2026 “lifers”",
+      "of": "5289ae02",
+      "at": [
+        "trinity-episcopal:size.cells[11].title"
+      ],
+      "t": "Class of 2026 के “शुरू से पढ़ने वाले” (lifers)"
+    },
+    {
+      "text": "Graduates the school calls “lifers”, from its Fall 2026 magazine.",
+      "of": "5e4128ca",
+      "at": [
+        "trinity-episcopal:size.cells[11].text"
+      ],
+      "t": "वे स्नातक जिन्हें स्कूल “शुरू से यहीं पढ़ने वाले” (lifers) कहता है, उसकी Fall 2026 पत्रिका से।"
+    },
+    {
+      "text": "Race, as the school reports it.",
+      "of": "657b1197",
+      "at": [
+        "trinity-episcopal:size.note.strong"
+      ],
+      "t": "नस्ल, जैसा स्कूल बताता है।"
+    },
+    {
+      "text": "White 65%, Black or African American 18%, Two or More Races 8%, Latino or Hispanic 6%, Asian 1%, not reported 2%. From the 2026–27 profile.",
+      "of": "2b536414",
+      "at": [
+        "trinity-episcopal:size.note.text"
+      ],
+      "t": "श्वेत 65%, अश्वेत या अफ़्रीकी अमेरिकी 18%, दो या अधिक नस्लें 8%, लैटिनो या हिस्पैनिक 6%, एशियाई 1%, नहीं बताया 2%। 2026–27 profile से।"
+    },
+    {
+      "text": "Trinity has 59 faculty, 28 administrative staff and 7 Extended Day and support staff. It does not say how many hold advanced degrees.",
+      "of": "0fd72592",
+      "at": [
+        "trinity-episcopal:faculty.headline"
+      ],
+      "t": "Trinity में 59 शिक्षक, 28 प्रशासनिक कर्मचारी और 7 Extended Day और सहायक कर्मचारी हैं। स्कूल यह नहीं बताता कि कितनों के पास उच्च डिग्रियाँ हैं।"
+    },
+    {
+      "text": "Teachers in 2026–27, from the school’s profile.",
+      "of": "9f810e57",
+      "at": [
+        "trinity-episcopal:faculty.cells[0].text"
+      ],
+      "t": "2026–27 में शिक्षक, स्कूल के profile से।"
+    },
+    {
+      "text": "Administrative staff",
+      "of": "99d24e09",
+      "at": [
+        "trinity-episcopal:faculty.cells[1].title"
+      ],
+      "t": "प्रशासनिक कर्मचारी"
+    },
+    {
+      "text": "From the same profile.",
+      "of": "0f850069",
+      "at": [
+        "trinity-episcopal:faculty.cells[1].text",
+        "trinity-episcopal:faculty.cells[2].text"
+      ],
+      "t": "उसी profile से।"
+    },
+    {
+      "text": "Extended Day & support staff",
+      "of": "988c53a9",
+      "at": [
+        "trinity-episcopal:faculty.cells[2].title"
+      ],
+      "t": "Extended Day (विस्तारित दिन) और सहायक कर्मचारी"
+    },
+    {
+      "text": "The school does not say how many teachers hold an advanced degree.",
+      "of": "7667930d",
+      "at": [
+        "trinity-episcopal:faculty.cells[3].text"
+      ],
+      "t": "स्कूल यह नहीं बताता कि कितने शिक्षकों के पास उच्च डिग्री है।"
+    },
+    {
+      "text": "Staff pursuing advanced degrees",
+      "of": "8604dd59",
+      "at": [
+        "trinity-episcopal:faculty.cells[4].title"
+      ],
+      "t": "उच्च डिग्री की पढ़ाई कर रहे कर्मचारी"
+    },
+    {
+      "text": "Supported by the Trinity Fund in 2025–26, from the school’s Impact Report.",
+      "of": "47f86aed",
+      "at": [
+        "trinity-episcopal:faculty.cells[4].text"
+      ],
+      "t": "2025–26 में Trinity Fund की मदद से, स्कूल की Impact Report से।"
+    },
+    {
+      "text": "Professional development",
+      "of": "e821b24f",
+      "at": [
+        "trinity-episcopal:faculty.cells[6].title"
+      ],
+      "t": "पेशेवर विकास"
+    },
+    {
+      "text": "More than 2,300",
+      "of": "03f07254",
+      "at": [
+        "trinity-episcopal:faculty.cells[6].value"
+      ],
+      "t": "2,300 से ज़्यादा"
+    },
+    {
+      "text": "Hours for faculty and staff in 2025–26, paid for by the Trinity Fund.",
+      "of": "6cf62ce0",
+      "at": [
+        "trinity-episcopal:faculty.cells[6].text"
+      ],
+      "t": "2025–26 में शिक्षकों और कर्मचारियों के लिए घंटे, जिनका ख़र्च Trinity Fund ने उठाया।"
+    },
+    {
+      "text": "Staculty.",
+      "of": "997ef98a",
+      "at": [
+        "trinity-episcopal:faculty.note.strong"
+      ],
+      "t": "Staculty."
+    },
+    {
+      "text": "The school’s own word for its faculty and staff together.",
+      "of": "78a46d5e",
+      "at": [
+        "trinity-episcopal:faculty.note.text"
+      ],
+      "t": "शिक्षकों (faculty) और कर्मचारियों (staff) को एक साथ कहने के लिए स्कूल का अपना शब्द: staculty।"
+    },
+    {
+      "text": "SAIS accredits Trinity. Imana Sherrill is Head of School, and Sommers Errington chairs the Board of Trustees.",
+      "of": "a521c73a",
+      "at": [
+        "trinity-episcopal:governance.headline"
+      ],
+      "t": "SAIS, Trinity को मान्यता देता है। Imana Sherrill स्कूल प्रमुख (Head of School) हैं, और बोर्ड ऑफ़ ट्रस्टीज़ (Board of Trustees) की अध्यक्षता Sommers Errington के पास है।"
+    },
+    {
+      "text": "Southern Association of Independent Schools (SAIS)",
+      "of": "4d7937f7",
+      "at": [
+        "trinity-episcopal:governance.groups[0].entries[0].title",
+        "charlotte-prep:governance.groups[0].entries[1].title"
+      ],
+      "t": "Southern Association of Independent Schools (SAIS)"
+    },
+    {
+      "text": "Named as the school’s accreditor in its profile and its magazine.",
+      "of": "7a2b7c04",
+      "at": [
+        "trinity-episcopal:governance.groups[0].entries[0].text"
+      ],
+      "t": "स्कूल के profile और उसकी पत्रिका में उसकी मान्यता संस्था के रूप में दिया गया।"
+    },
+    {
+      "text": "NAIS, NCAIS and the National Association of Episcopal Schools.",
+      "of": "493d6a53",
+      "at": [
+        "trinity-episcopal:governance.groups[0].entries[1].text"
+      ],
+      "t": "NAIS, NCAIS और National Association of Episcopal Schools।"
+    },
+    {
+      "text": "Imana Sherrill, Head of School",
+      "of": "3bf86f89",
+      "at": [
+        "trinity-episcopal:governance.groups[0].entries[2].title"
+      ],
+      "t": "Imana Sherrill, स्कूल प्रमुख (Head of School)"
+    },
+    {
+      "text": "She is also the Interim Head of Lower School in 2026–27.",
+      "of": "cc4c761a",
+      "at": [
+        "trinity-episcopal:governance.groups[0].entries[2].text"
+      ],
+      "t": "2026–27 में वे Lower School की अंतरिम प्रमुख (Interim Head of Lower School) भी हैं।"
+    },
+    {
+      "text": "Tracy Onze, Head of Middle School",
+      "of": "ddf3f882",
+      "at": [
+        "trinity-episcopal:governance.groups[0].entries[3].title"
+      ],
+      "t": "Tracy Onze, Middle School प्रमुख (Head of Middle School)"
+    },
+    {
+      "text": "Senior Leadership Team",
+      "of": "a65321e9",
+      "at": [
+        "trinity-episcopal:governance.groups[0].entries[4].title"
+      ],
+      "t": "वरिष्ठ नेतृत्व टीम"
+    },
+    {
+      "text": "Adam Coleman, Chief Financial Officer · Stephanie Griffin, Assistant Head of School for Academics · Ayeola Elias, Assistant Head of School for Belonging and Community Engagement · The Rev. Lindsey Peery, Head Chaplain · Fé Patriciu, Chief Enrollment Officer · Dallas Schwerin, Director of Facilities · Monica Johnson, Chief of Staff to the Head of School.",
+      "of": "b3d38585",
+      "at": [
+        "trinity-episcopal:governance.groups[0].entries[4].text"
+      ],
+      "t": "Adam Coleman, मुख्य वित्त अधिकारी (Chief Financial Officer) · Stephanie Griffin, शिक्षा के लिए सहायक स्कूल प्रमुख (Assistant Head of School for Academics) · Ayeola Elias, अपनापन और सामुदायिक जुड़ाव के लिए सहायक स्कूल प्रमुख (Assistant Head of School for Belonging and Community Engagement) · Rev. Lindsey Peery, मुख्य पादरी (Head Chaplain) · Fé Patriciu, मुख्य नामांकन अधिकारी (Chief Enrollment Officer) · Dallas Schwerin, सुविधा निदेशक (Director of Facilities) · Monica Johnson, स्कूल प्रमुख के मुख्य स्टाफ़ अधिकारी (Chief of Staff to the Head of School)।"
+    },
+    {
+      "text": "Sommers Errington is Chair, Eugene Brown Past Chair, John Laughlin Treasurer and Sharai Lavoie Secretary. David Keesler and Angus Mcbryde are Senior Trustees.",
+      "of": "4bd38b36",
+      "at": [
+        "trinity-episcopal:governance.groups[0].entries[5].text"
+      ],
+      "t": "बोर्ड के अध्यक्ष (Chair) Sommers Errington हैं। पूर्व अध्यक्ष (Past Chair) Eugene Brown हैं, कोषाध्यक्ष (Treasurer) John Laughlin और सचिव (Secretary) Sharai Lavoie। David Keesler और Angus Mcbryde वरिष्ठ ट्रस्टी (Senior Trustees) हैं।"
+    },
+    {
+      "text": "“Trinity Episcopal School is committed to the breadth of the Episcopal tradition in both its unity and diversity. A student of Trinity Episcopal School is challenged to academic excellence while honored as an individual with unique potential. As faculty and families influence young lives, students themselves are affirmed as ambassadors of grace, and as citizens who live and teach an ethic of service and respect for others. A student of Trinity Episcopal School is trained in the example of Christ and toward stewardship of a healthy body, lively soul, and discerning mind.”",
+      "of": "929394f0",
+      "at": [
+        "trinity-episcopal:governance.groups[0].entries[6].text"
+      ],
+      "t": "“Trinity Episcopal School एपिस्कोपल परंपरा की व्यापकता के प्रति, उसकी एकता और विविधता, दोनों में, प्रतिबद्ध है। Trinity Episcopal School के छात्र को शैक्षिक उत्कृष्टता की चुनौती दी जाती है, और साथ ही अनोखी क्षमता वाले एक व्यक्ति के रूप में उसका सम्मान किया जाता है। जब शिक्षक और परिवार युवा जीवनों को प्रभावित करते हैं, तब छात्रों को स्वयं अनुग्रह के दूतों के रूप में, और ऐसे नागरिकों के रूप में पुष्ट किया जाता है जो सेवा और दूसरों के प्रति सम्मान के आचरण को जीते और सिखाते हैं। Trinity Episcopal School के छात्र को मसीह के उदाहरण में, और एक स्वस्थ शरीर, जीवंत आत्मा और विवेकशील मन की देखभाल (stewardship) की ओर प्रशिक्षित किया जाता है।”"
+    },
+    {
+      "text": "Three core values",
+      "of": "4470469c",
+      "at": [
+        "trinity-episcopal:governance.groups[0].entries[7].title"
+      ],
+      "t": "तीन मूल मूल्य"
+    },
+    {
+      "text": "Creating scholars, nurturing spirituality and embracing diversity.",
+      "of": "3611775c",
+      "at": [
+        "trinity-episcopal:governance.groups[0].entries[7].text"
+      ],
+      "t": "विद्वान तैयार करना, आध्यात्मिकता को पोषित करना और विविधता को अपनाना।"
+    },
+    {
+      "text": "Trinity’s endowment is more than $25 million. Its 2026–27 operating budget is $11.09 million, and its fourth capital campaign, True North, drew $5,097,806 in pledges.",
+      "of": "46d6bdbb",
+      "at": [
+        "trinity-episcopal:finances.headline"
+      ],
+      "t": "Trinity का एंडोमेंट $25 मिलियन से ज़्यादा है। 2026–27 के लिए उसका संचालन बजट $11.09 मिलियन है, और उसके चौथे पूँजी अभियान, True North, में $5,097,806 के दान-वचन मिले।"
+    },
+    {
+      "text": "More than $25 million",
+      "of": "9cea25a2",
+      "at": [
+        "trinity-episcopal:finances.cells[0].value"
+      ],
+      "t": "$25 मिलियन से ज़्यादा"
+    },
+    {
+      "text": "An endowment is money the school invests and draws on each year. Reported to families in February 2026.",
+      "of": "e66133c6",
+      "at": [
+        "trinity-episcopal:finances.cells[0].text"
+      ],
+      "t": "एंडोमेंट वह पैसा है जिसे स्कूल निवेश करता है और जिसमें से हर साल ख़र्च के लिए राशि निकालता है। फ़रवरी 2026 में परिवारों को बताया गया।"
+    },
+    {
+      "text": "What the school owns minus what it owes, on June 30, 2025, from its federal tax filing (Form 990).",
+      "of": "5b7ecd2b",
+      "at": [
+        "trinity-episcopal:finances.cells[1].text"
+      ],
+      "t": "30 जून 2025 को स्कूल की संपत्ति में से उसकी देनदारी घटाकर बची राशि, उसके संघीय कर रिटर्न (Form 990) से।"
+    },
+    {
+      "text": "Operating budget, 2026–27",
+      "of": "b75c0d7b",
+      "at": [
+        "trinity-episcopal:finances.cells[2].title"
+      ],
+      "t": "संचालन बजट, 2026–27"
+    },
+    {
+      "text": "$11.09 million",
+      "of": "220331ea",
+      "at": [
+        "trinity-episcopal:finances.cells[2].value"
+      ],
+      "t": "$11.09 मिलियन"
+    },
+    {
+      "text": "From the school’s profile.",
+      "of": "7b39b2db",
+      "at": [
+        "trinity-episcopal:finances.cells[2].text"
+      ],
+      "t": "स्कूल के profile से।"
+    },
+    {
+      "text": "Tuition’s share of cost",
+      "of": "0564a85a",
+      "at": [
+        "trinity-episcopal:finances.cells[3].title"
+      ],
+      "t": "लागत में ट्यूशन का हिस्सा"
+    },
+    {
+      "text": "The school says tuition covers only 70% of the cost of a Trinity education.",
+      "of": "e64dd8d8",
+      "at": [
+        "trinity-episcopal:finances.cells[3].text"
+      ],
+      "t": "स्कूल के अनुसार ट्यूशन Trinity में पढ़ाई की लागत का केवल 70% पूरा करती है।"
+    },
+    {
+      "text": "Trinity Fund, 2025–26",
+      "of": "72e390bd",
+      "at": [
+        "trinity-episcopal:finances.cells[4].title"
+      ],
+      "t": "Trinity Fund, 2025–26"
+    },
+    {
+      "text": "Raised by the school’s yearly fund, which bridges the gap between tuition and costs.",
+      "of": "2983bb29",
+      "at": [
+        "trinity-episcopal:finances.cells[4].text"
+      ],
+      "t": "स्कूल के सालाना कोष से जुटाया गया, जो ट्यूशन और लागत के बीच का अंतर पूरा करता है।"
+    },
+    {
+      "text": "Share of the operating budget",
+      "of": "45ba91ba",
+      "at": [
+        "trinity-episcopal:finances.cells[5].title"
+      ],
+      "t": "संचालन बजट में हिस्सा"
+    },
+    {
+      "text": "The part of the 2025–26 budget the Trinity Fund covered.",
+      "of": "42fdfa8f",
+      "at": [
+        "trinity-episcopal:finances.cells[5].text"
+      ],
+      "t": "2025–26 के बजट का वह हिस्सा जो Trinity Fund ने पूरा किया।"
+    },
+    {
+      "text": "Family participation",
+      "of": "38e8b210",
+      "at": [
+        "trinity-episcopal:finances.cells[6].title"
+      ],
+      "t": "परिवारों की भागीदारी"
+    },
+    {
+      "text": "Families who gave to the Trinity Fund in 2025–26.",
+      "of": "318d0661",
+      "at": [
+        "trinity-episcopal:finances.cells[6].text"
+      ],
+      "t": "2025–26 में Trinity Fund को दान देने वाले परिवार।"
+    },
+    {
+      "text": "Donors",
+      "of": "25722600",
+      "at": [
+        "trinity-episcopal:finances.cells[7].title"
+      ],
+      "t": "दानदाता"
+    },
+    {
+      "text": "Donors to the Trinity Fund in 2025–26, from the Impact Report.",
+      "of": "6d5e2aa2",
+      "at": [
+        "trinity-episcopal:finances.cells[7].text"
+      ],
+      "t": "2025–26 में Trinity Fund के दानदाता, Impact Report से।"
+    },
+    {
+      "text": "True North",
+      "of": "3c408c3e",
+      "at": [
+        "trinity-episcopal:finances.cells[8].title"
+      ],
+      "t": "True North"
+    },
+    {
+      "text": "Pledged to the school’s fourth capital campaign, completed in May 2026. The school’s page rounds it to $5.1 million.",
+      "of": "3b320138",
+      "at": [
+        "trinity-episcopal:finances.cells[8].text"
+      ],
+      "t": "स्कूल के चौथे पूँजी अभियान (capital campaign) के लिए दान-वचन, जो मई 2026 में पूरा हुआ। स्कूल का पेज इसे $5.1 मिलियन तक राउंड करता है।"
+    },
+    {
+      "text": "True North family participation",
+      "of": "e2065287",
+      "at": [
+        "trinity-episcopal:finances.cells[9].title"
+      ],
+      "t": "True North में परिवारों की भागीदारी"
+    },
+    {
+      "text": "Families who gave or pledged to the campaign.",
+      "of": "c3a6be66",
+      "at": [
+        "trinity-episcopal:finances.cells[9].text"
+      ],
+      "t": "अभियान के लिए दान देने या दान-वचन देने वाले परिवार।"
+    },
+    {
+      "text": "True North donors",
+      "of": "3b5e56f3",
+      "at": [
+        "trinity-episcopal:finances.cells[10].title"
+      ],
+      "t": "True North के दानदाता"
+    },
+    {
+      "text": "From the Impact Report.",
+      "of": "e6110df0",
+      "at": [
+        "trinity-episcopal:finances.cells[10].text"
+      ],
+      "t": "Impact Report से।"
+    },
+    {
+      "text": "Named endowed funds.",
+      "of": "8022f16a",
+      "at": [
+        "trinity-episcopal:finances.note.strong"
+      ],
+      "t": "नामित एंडोमेंट कोष।"
+    },
+    {
+      "text": "The school’s Ways to Give page names four funds. Two are The Trinity Endowment and the Faculty and Staff Compensation and Benefits Endowment. The other two are the Mayor Vi Lyles Endowed Scholarship and the Tom Franz Outstanding Teaching and Service Endowment.",
+      "of": "176d0c20",
+      "at": [
+        "trinity-episcopal:finances.note.text"
+      ],
+      "t": "स्कूल का Ways to Give पेज चार कोषों के नाम देता है। दो हैं The Trinity Endowment और Faculty and Staff Compensation and Benefits Endowment। बाक़ी दो हैं Mayor Vi Lyles Endowed Scholarship और Tom Franz Outstanding Teaching and Service Endowment।"
+    },
+    {
+      "text": "Trinity opened in 2000 in Charlotte’s First Ward, after founding families sought the site in 1997. Its first eighth-grade class graduated in 2004.",
+      "of": "98c240e1",
+      "at": [
+        "trinity-episcopal:history.headline"
+      ],
+      "t": "Trinity, Charlotte के First Ward में 2000 में खुला, जब संस्थापक परिवारों ने 1997 में इस जगह के लिए कोशिश की थी। इसका पहला आठवीं कक्षा का बैच 2004 में स्नातक हुआ।"
+    },
+    {
+      "text": "Founding families seek a site",
+      "of": "81d63f25",
+      "at": [
+        "trinity-episcopal:history.groups[0].entries[0].title"
+      ],
+      "t": "संस्थापक परिवार जगह ढूँढते हैं"
+    },
+    {
+      "text": "Families hoping to open an Episcopal school ask the city to sell them the land at 9th and McDowell Streets. Ted Rast is the founding chair of the Board of Trustees.",
+      "of": "c1c834ed",
+      "at": [
+        "trinity-episcopal:history.groups[0].entries[0].text"
+      ],
+      "t": "एक एपिस्कोपल स्कूल खोलने की उम्मीद रखने वाले परिवार शहर से 9th and McDowell Streets पर ज़मीन बेचने को कहते हैं। Ted Rast, Board of Trustees (ट्रस्टी बोर्ड) के संस्थापक अध्यक्ष हैं।"
+    },
+    {
+      "text": "Trinity Episcopal School opens",
+      "of": "e6df4f79",
+      "at": [
+        "trinity-episcopal:history.groups[0].entries[1].title"
+      ],
+      "t": "Trinity Episcopal School खुलता है"
+    },
+    {
+      "text": "Its founding head of school is Father “Smokey” Oats.",
+      "of": "d1bd39b4",
+      "at": [
+        "trinity-episcopal:history.groups[0].entries[1].text"
+      ],
+      "t": "इसके संस्थापक स्कूल प्रमुख Father “Smokey” Oats हैं।"
+    },
+    {
+      "text": "Learning cottages and a banner of hope",
+      "of": "4e205d44",
+      "at": [
+        "trinity-episcopal:history.groups[0].entries[2].title"
+      ],
+      "t": "“सीखने की कुटियाएँ” (learning cottages) और उम्मीद का एक बैनर"
+    },
+    {
+      "text": "In its second year, the school still works out of “learning cottages.” After 9/11, students and families paint banners for St. Paul’s Chapel near Ground Zero, where one still hangs.",
+      "of": "e71edca2",
+      "at": [
+        "trinity-episcopal:history.groups[0].entries[2].text"
+      ],
+      "t": "अपने दूसरे साल में भी स्कूल “सीखने की कुटियाओं” (learning cottages) से चलता है। 9/11 के बाद छात्र और परिवार Ground Zero (ग्राउंड ज़ीरो) के पास St. Paul’s Chapel के लिए बैनर पेंट करते हैं, जहाँ एक बैनर आज भी टंगा है।"
+    },
+    {
+      "text": "The Honor Code",
+      "of": "1ceee0f1",
+      "at": [
+        "trinity-episcopal:history.groups[0].entries[3].title"
+      ],
+      "t": "Honor Code (सम्मान संहिता)"
+    },
+    {
+      "text": "Written by Middle School students and adopted that year.",
+      "of": "76cfc480",
+      "at": [
+        "trinity-episcopal:history.groups[0].entries[3].text"
+      ],
+      "t": "Middle School के छात्रों ने लिखा और उसी साल अपनाया गया।"
+    },
+    {
+      "text": "The first eighth-grade class graduates",
+      "of": "081ae84b",
+      "at": [
+        "trinity-episcopal:history.groups[0].entries[4].title"
+      ],
+      "t": "आठवीं कक्षा का पहला बैच स्नातक होता है"
+    },
+    {
+      "text": "In June 2004, from the school’s profile.",
+      "of": "1da5084e",
+      "at": [
+        "trinity-episcopal:history.groups[0].entries[4].text"
+      ],
+      "t": "जून 2004 में, स्कूल के profile से।"
+    },
+    {
+      "text": "True North goes public",
+      "of": "4d3e20f5",
+      "at": [
+        "trinity-episcopal:history.groups[0].entries[5].title"
+      ],
+      "t": "True North सार्वजनिक होता है"
+    },
+    {
+      "text": "In September, on the 25th anniversary of the school’s ribbon-cutting.",
+      "of": "ab83658d",
+      "at": [
+        "trinity-episcopal:history.groups[0].entries[5].text"
+      ],
+      "t": "सितंबर में, स्कूल के रिबन-कटिंग की 25वीं वर्षगाँठ पर।"
+    },
+    {
+      "text": "The first Giving Day",
+      "of": "b3a58542",
+      "at": [
+        "trinity-episcopal:history.groups[0].entries[6].title"
+      ],
+      "t": "पहला Giving Day (दान दिवस)"
+    },
+    {
+      "text": "On May 1, it carries True North past its $5 million goal.",
+      "of": "bfa6955d",
+      "at": [
+        "trinity-episcopal:history.groups[0].entries[6].text"
+      ],
+      "t": "1 मई को यह True North को उसके $5 मिलियन के लक्ष्य से आगे ले जाता है।"
+    },
+    {
       "text": "PreK through grade 8",
       "of": "fcb42021",
       "at": [
@@ -9297,14 +10047,6 @@
         "charlotte-prep:governance.groups[0].entries[0].text"
       ],
       "t": "स्कूलों के लिए एक मान्यता संस्था, Fast Facts पेज पर दी गई।"
-    },
-    {
-      "text": "Southern Association of Independent Schools (SAIS)",
-      "of": "4d7937f7",
-      "at": [
-        "charlotte-prep:governance.groups[0].entries[1].title"
-      ],
-      "t": "Southern Association of Independent Schools (SAIS)"
     },
     {
       "text": "Listed on the Fast Facts page and the Early School page.",
