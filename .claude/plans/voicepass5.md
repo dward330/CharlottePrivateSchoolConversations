@@ -1,7 +1,7 @@
 ---
 name: voicepass5
 title: Speak with the school, batch 5 of 5 — Clubs, Admissions, Courses, the smaller areas and footer lines
-status: in-progress
+status: english-done
 phases: 2
 created: 2026-12-24
 branch: feat/voicepass5
@@ -112,3 +112,29 @@ All 1,265 clear rewrites have shipped. Ask the user whether to do the 718 in `mi
   `plain_review.mjs` fails only guard (d), plus (h), (r) and (p) rows that were each read and are harmless.
 - **Browser:** every change was found on its page (behind the Admissions bands and course tabs too) and in the Compare
   tooltips; no overflow, no script error.
+
+### Adversarial review 2026-12-24
+
+| Pass | Found | Confirmed | Rejected | Fixed | Declined |
+|---|--:|--:|--:|--:|--:|
+| 1 | 10 | 10 | 0 | 10 | 0 |
+| 2 (on the pass-1 fixes) | 1 | 1 | 0 | 1 | 0 |
+| 3 (on the pass-2 fix) | 0 | 0 | 0 | 0 | 0 |
+| 4 | skipped: pass 3 led to no fix | | | | |
+
+Pass 1, all fixed: (1) the Arts footer named "cards 1a–1d", which no longer exist; (2) Trinity's Spanish I line covered
+every graduate, though students choose Latin or Spanish; (3) Charlotte Christian's "not a misprint" aside, removed nearby
+by the user on 2026-08-31; (4) "structurally true" left in Charlotte Catholic's Compare cell (V20060); (5) an added "on
+record" (Charlotte Catholic); (6) Cannon's three Winterm tracks beside "four experiences"; (7) Covenant Day's Mock Trial
+team name without its source; (8) "enjoys" (Charlotte Latin's Visit Day); (9) Davidson Day's deposit, now tied to the signed
+contract (live page checked 2026-12-24); (10) counts in these records.
+
+Pass 2, fixed: (1) "its team" in the Mock Trial line could mean the Program's own team.
+
+### For Phase 2
+
+- **`en.json`, six keys** (`"area": "chrome"` in `rewrites.json`). `cardLabels.verdictSynthesized_1a1d` now has the
+  same words as `cardLabels.verdictSynthesized`, so give both one translation.
+- **Covenant Day's guide:** "Wechsler" and "WPPSI" replace two spellings in its labels too, so those strings need new
+  stamps although their translations barely move.
+- The four footer labels `src/lib/labels.ts` now matches need no overlay work.
