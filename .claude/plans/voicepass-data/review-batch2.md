@@ -210,8 +210,8 @@ Page: `/school/charlotte-christian/#topic-college-support`
   - After: Graduates do take the Christian-college route
 
 - **V5591** `verdict.headline`
-  - Before: It publishes unusually little about learning support.
-  - After: The school publishes little about learning support, so ask about it.
+  - Before: A demanding, open transcript: required AP exams, a full published quintile table, and published AP exam and Scholar counts. It publishes unusually little about learning support.
+  - After: A demanding, open transcript: required AP exams, a full published quintile table, and published AP exam and Scholar counts.
 
 - **V5592** `verdict.subhead`
   - Before: The academic reporting is unusually honest. The gaps are concentrated in exactly one place, which makes the tour questions easy to aim.
@@ -592,11 +592,11 @@ Page: `/school/gaston-day/#topic-college-support`
 
 - **V6988** `edge.subhead`
   - Before: What the school cannot offer is wide name recognition. Gaston Day is a 510-student school in Gastonia, not a nationally known feeder school. So its case rests on being distinctive, not on sending many students.
-  - After: Gaston Day is a 510-student school in Gastonia, not a nationally known feeder school. It stands out for being distinctive, not for how many students it sends.
+  - After: Gaston Day is a 510-student school in Gastonia, not a nationally known feeder school. Its students stand out through programs like these, not through the school’s name.
 
 - **V7002** `edge.levers[1].note`
   - Before: The school publishes no evidence of ties with college admissions offices. It gives no counts of college rep visits and makes no claims about its alumni network. So its pull with colleges is judged from accreditation and profile quality, not shown.
-  - After: The school does not say what ties it has with college admissions offices. It also does not publish counts of college rep visits or describe its alumni network. So its accreditation and the quality of its profile are the best signs of how colleges see it.
+  - After: The school does not say what ties it has with college admissions offices. It also does not publish counts of college rep visits or describe its alumni network. It does publish its accreditation and a detailed school profile.
 
 - **V7006** `wholeClass.scoreTables[0].hint`
   - Before: mid-50% as published — the endpoints ARE the 25th and 75th percentiles

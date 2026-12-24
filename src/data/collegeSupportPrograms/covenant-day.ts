@@ -564,7 +564,7 @@ export const covenantDay: CollegeSupportProgram = {
       },
       {
         kind: 'verify',
-        text: 'Scholarship dollar totals and any GPA distribution were looked for in all three profile editions (2023–24, 2024–25 and 2026–27). None prints either. The same three editions show the profile is refreshed every year.',
+        text: 'Scholarship dollar totals and any GPA distribution were looked for in all three profile editions (2023–24, 2024–25 and 2026–27). None prints either. The page’s “updated every year” rests on the same three editions; none has a 2025–26 cover.',
       },
     ],
     sources: [

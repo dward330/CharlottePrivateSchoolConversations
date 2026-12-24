@@ -756,7 +756,7 @@ export const charlotteChristian: CollegeSupportProgram = {
 
   verdict: {
     headline:
-      'A demanding, open transcript: required AP exams, a full published quintile table, and published AP exam and Scholar counts. The school publishes little about learning support, so ask about it.',
+      'A demanding, open transcript: required AP exams, a full published quintile table, and published AP exam and Scholar counts.',
     subhead:
       'The school is very open about its academic numbers. The biggest gap is learning support, so start there on a tour.',
     points: [
