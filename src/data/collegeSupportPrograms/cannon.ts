@@ -536,7 +536,7 @@ export const cannon: CollegeSupportProgram = {
       'That ceiling is the key to reading a Cannon transcript. Here, “most rigorous” has a published limit, though the two documents differ for 10th grade. And the 90% scoring 3+ comes from students who chose to take an optional exam.',
     stats: [
       { value: '27', label: 'advanced courses — AP plus school-designed Advanced Topics, the school’s own count' },
-      { value: '90%', label: 'students with scores of 3+ (446 exams, 195 students, May 2026)' },
+      { value: '90%', label: 'scoring 3+ on AP exams, May 2026 (195 students, 446 exams; the school does not say which the 90% counts)' },
       { value: '0 / 1 / 5 / 6', label: 'max AP/AT in grades 9 / 10 / 11 / 12, Class of 2027 (the catalog allows 2 in 10th)' },
       { value: 'No rank', label: 'Cannon does not rank its students' },
     ],
@@ -549,7 +549,7 @@ export const cannon: CollegeSupportProgram = {
       },
       {
         label: 'Computer science',
-        text: '**AP Computer Science plus AT: Principles of Computer Science & Coding**, with no data-structures or post-AP course yet. This subject has fewer steps than the rest of the advanced catalog.',
+        text: '**AP Computer Science plus AT: Principles of Computer Science & Coding**, with no data-structures or post-AP course. This subject has fewer steps than the rest of the advanced catalog.',
       },
       {
         label: 'Advanced Topics',

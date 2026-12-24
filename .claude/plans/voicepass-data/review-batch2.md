@@ -7,8 +7,8 @@
 These are policies on reporting discipline to colleges. Each now uses our words; say so if you would rather keep the school's exact words.
 
 - **V5555** `edge.levers[1].note`
-  - Before: The discipline policy is published. The school follows the NACAC Statement of Principles of Good Practice. It “does not permit the reporting of any disciplinary infractions”.
-  - After: On discipline, the school follows the NACAC Statement of Principles of Good Practice. It does not permit the reporting of any disciplinary infractions.
+  - Before: The discipline policy is published. The school follows the NACAC Statement of Principles of Good Practice. It “does not permit the reporting of any disciplinary infractions”. But it advises students to report on their own any grade 9–12 infraction that led to an out-of-school suspension.
+  - After: On discipline, the school follows the NACAC Statement of Principles of Good Practice. School policy does not permit reporting any disciplinary infractions to colleges. But the school expects and advises students to report on their own any grade 9–12 infraction that led to an out-of-school suspension.
 
 - **V5369** `edge.levers[1].items[1]`
   - Before: **The integrity block was deleted wholesale.** All three archived editions carried, verbatim: “Reflecting our emphasis on ‘HONOR ABOVE ALL,’ our policy is to report any **probations, suspensions, and expulsions through time of graduation** to any colleges that request this information. CLS complies with the **NACAC Statement of Principles of Good Practice**.” None of that survives, and the 2026–27 edition does not restore it.
@@ -24,7 +24,7 @@ Page: `/school/cannon/#topic-college-support`
 
 - **V6051** `transcript.stats[1].label`
   - Before: “Students with Scores 3+”, as the profile labels it (446 exams, 195 students, May 2026)
-  - After: students with scores of 3+ (446 exams, 195 students, May 2026)
+  - After: scoring 3+ on AP exams, May 2026 (195 students, 446 exams; the school does not say which the 90% counts)
 
 - **V6055** `transcript.stats[3].label`
   - Before: “Cannon School does not rank students”
@@ -32,7 +32,7 @@ Page: `/school/cannon/#topic-college-support`
 
 - **V6059** `transcript.depth[1].text`
   - Before: still with no data-structures or post-AP course — thin relative to the rest of the advanced catalog.
-  - After: with no data-structures or post-AP course yet. This subject has fewer steps than the rest of the advanced catalog.
+  - After: with no data-structures or post-AP course. This subject has fewer steps than the rest of the advanced catalog.
 
 - **V6063** `transcript.depth[3].text`
   - Before: No Global Online Academy membership and no dual-enrollment partnership is published — this was checked specifically.
@@ -134,7 +134,7 @@ Page: `/school/charlotte-catholic/#topic-college-support`
 
 - **V5714** `counseling.mechanicsNote`
   - Before: Junior and senior college-process detail is published as embedded Prezi presentations rather than as HTML, so the office almost certainly runs more structure than this list captures.
-  - After: The counseling office shares its junior and senior college-process details in Prezi presentations on its site. So it almost certainly does more than this list shows.
+  - After: The counseling office shares more about junior and senior year in Prezi presentations on its site, so this list is probably not everything it does.
 
 - **V5774** `edge.flags[0].text`
   - Before: CCHS publishes no admissions-outcome tool (no scattergrams, no admit rates by band), so "what it takes" cannot be answered quantitatively from the school’s own materials.
@@ -161,8 +161,8 @@ Page: `/school/charlotte-catholic/#topic-college-support`
   - After: The AP rate covers every AP student
 
 - **V5820** `verdict.points[1].text`
-  - Before: Weaker students cannot be quietly left out of the count.
-  - After: So no AP student is left out of the count.
+  - Before: **94% of scores at 3+** across **1,184 exams** in 2026 covers every AP student, because **the exam is mandatory in every AP course**. Weaker students cannot be quietly left out of the count.
+  - After: **94% of scores at 3+** across **1,184 exams** in 2026 covers every AP student, because **the exam is mandatory in every AP course**.
 
 - **V5827** `verdict.points[5].label`
   - Before: The gaps are structural, not sloppy
@@ -215,7 +215,7 @@ Page: `/school/charlotte-christian/#topic-college-support`
 
 - **V5592** `verdict.subhead`
   - Before: The academic reporting is unusually honest. The gaps are concentrated in exactly one place, which makes the tour questions easy to aim.
-  - After: The school is very open about its academic numbers. The gaps are in one place, learning support, which makes it easy to know what to ask on a tour.
+  - After: The school is very open about its academic numbers. The biggest gap is learning support, so start there on a tour.
 
 - **V5594** `verdict.points[0].text`
   - Before: “Students in AP classes are required to take the AP exam” — so 94% scoring 3+ in 2026, after 89% in 2024 and 78% in 2021, rests on a non-self-selected pool rather than only confident testers.
@@ -430,7 +430,7 @@ Page: `/school/covenant-day/#topic-college-support`
 
 - **V6327** `wholeClass.headline`
   - Before: Strong aggregates, no distributions: per-class SAT/ACT averages and a five-year AP line, but no quantiles of any kind — by policy.
-  - After: Strong overall results: SAT/ACT averages for each class and a five-year AP line. In keeping with its no-rank policy, the school does not publish how results are spread.
+  - After: Strong overall results: SAT/ACT averages for each class and a five-year AP line.
 
 - **V6328** `wholeClass.subhead`
   - Before: "We do not rank" extends to the data: a school that declines to rank does not publish distribution tables either.
@@ -592,11 +592,11 @@ Page: `/school/gaston-day/#topic-college-support`
 
 - **V6988** `edge.subhead`
   - Before: What the school cannot offer is wide name recognition. Gaston Day is a 510-student school in Gastonia, not a nationally known feeder school. So its case rests on being distinctive, not on sending many students.
-  - After: Gaston Day is a 510-student school in Gastonia, not a nationally known feeder school. What it offers is being distinctive, not sending many students.
+  - After: Gaston Day is a 510-student school in Gastonia, not a nationally known feeder school. It stands out for being distinctive, not for how many students it sends.
 
 - **V7002** `edge.levers[1].note`
   - Before: The school publishes no evidence of ties with college admissions offices. It gives no counts of college rep visits and makes no claims about its alumni network. So its pull with colleges is judged from accreditation and profile quality, not shown.
-  - After: The school does not say what ties it has with college admissions offices. It also does not publish counts of college rep visits or describe its alumni network. So we judge its pull with colleges from its accreditation and the quality of its profile.
+  - After: The school does not say what ties it has with college admissions offices. It also does not publish counts of college rep visits or describe its alumni network. So its accreditation and the quality of its profile are the best signs of how colleges see it.
 
 - **V7006** `wholeClass.scoreTables[0].hint`
   - Before: mid-50% as published — the endpoints ARE the 25th and 75th percentiles
@@ -621,7 +621,7 @@ Page: `/school/hickory-grove-christian/#topic-college-support`
 
 - **V6745** `transcript.depth[1].text`
   - Before: **14 students earned a 5 on one or more AP exams in May 2026** (38 a 4, 50 a 3) — these are students-scoring-X counts, which overlap, not a per-exam distribution the school does not publish. Its home page and High School page also give an **84% AP exam pass rate across all subjects**, with no year or exam count.
-  - After: **14 students earned a 5 on one or more AP exams in May 2026** (38 a 4, 50 a 3). A student can be in more than one of these groups, and the school does not publish results exam by exam. The school also gives an **84% AP exam pass rate across all subjects**, without a year or an exam count.
+  - After: **14 students earned a 5 on one or more AP exams in May 2026** (38 a 4, 50 a 3). A student can be in more than one of these groups, and the school does not publish how many exams earned each score. The school also gives an **84% AP exam pass rate across all subjects**, without a year or an exam count.
 
 - **V6750** `transcript.trust[0].text`
   - Before: The school **does not rank students** (verbatim, both profiles).
@@ -702,7 +702,7 @@ Page: `/school/charlotte-prep/#topic-high-school-placement`
 
 - **V8254** `outcomes.scholarships[0].detail`
   - Before: "an exclusive four-year scholarship [that] includes a financial award and a personal mentorship with Grant Williams himself, NBA player and Providence Day alum"
-  - After: a four-year scholarship that Charlotte Prep describes as exclusive. It includes a financial award and a personal mentorship with Grant Williams himself, NBA player and Providence Day alum.
+  - After: an exclusive four-year scholarship, Charlotte Prep says. It includes a financial award and a personal mentorship with Grant Williams himself, NBA player and Providence Day alum.
 
 - **V8255** `outcomes.scholarships[1].detail`
   - Before: "Over the past 16 years, Charlotte Prep has sent 11 graduates to McCallie, seven of whom earned the highly selective Michaels‑Dickson Merit Scholarship."

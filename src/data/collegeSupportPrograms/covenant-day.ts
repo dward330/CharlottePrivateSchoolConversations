@@ -564,7 +564,7 @@ export const covenantDay: CollegeSupportProgram = {
       },
       {
         kind: 'verify',
-        text: 'Scholarship dollar totals and any GPA distribution were looked for in all three profile editions (2023–24, 2024–25 and 2026–27). None prints either.',
+        text: 'Scholarship dollar totals and any GPA distribution were looked for in all three profile editions (2023–24, 2024–25 and 2026–27). None prints either. The same three editions show the profile is refreshed every year.',
       },
     ],
     sources: [
@@ -624,7 +624,7 @@ export const covenantDay: CollegeSupportProgram = {
   /* -------------------------------------------------------- 3e wholeClass -- */
   wholeClass: {
     headline:
-      'Strong overall results: SAT/ACT averages for each class and a five-year AP line. In keeping with its no-rank policy, the school does not publish how results are spread.',
+      'Strong overall results: SAT/ACT averages for each class and a five-year AP line.',
     subhead:
       'The school does not rank its students, and it does not publish tables showing how results are spread.',
     scoreTables: [

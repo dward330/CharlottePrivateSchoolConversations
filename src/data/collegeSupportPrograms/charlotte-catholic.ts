@@ -536,7 +536,7 @@ export const charlotteCatholic: CollegeSupportProgram = {
       'Transcript production and the registrar function',
     ],
     mechanicsNote:
-      'The counseling office shares its junior and senior college-process details in Prezi presentations on its site. So it almost certainly does more than this list shows.',
+      'The counseling office shares more about junior and senior year in Prezi presentations on its site, so this list is probably not everything it does.',
     reachTitle: 'Reach and tools',
     reach: [
       'NC State University lists Charlotte Catholic as a named admissions-visit venue.',
@@ -724,7 +724,7 @@ export const charlotteCatholic: CollegeSupportProgram = {
       'The profile answers the questions a family actually asks.',
     points: [
       { label: 'The school shares a lot of detail', text: 'A **10-decile GPA chart including the bottom decile**, stated load norms, an explicit no-rank policy and exam-level AP performance.' },
-      { label: 'The AP rate covers every AP student', text: '**94% of scores at 3+** across **1,184 exams** in 2026 covers every AP student, because **the exam is mandatory in every AP course**. So no AP student is left out of the count.' },
+      { label: 'The AP rate covers every AP student', text: '**94% of scores at 3+** across **1,184 exams** in 2026 covers every AP student, because **the exam is mandatory in every AP course**.' },
       { label: 'Read the college list as enrollments', text: '**199 institutions** across the Classes of 2023–2026 is where graduates actually enrolled, a smaller measure than an acceptance list by construction. CCHS looks stronger, not weaker, once that is understood.' },
       { label: 'Athletics is the standout', text: '**79 state championships** since 2000 and **10 Wells Fargo Cups**, won inside the **NCHSAA** against public schools rather than in a private-school bracket.' },
       { label: 'Tuition turns on parish participation', text: '**$15,041** for a participating Catholic family against **$21,562** at the community rate — a ~30% difference driven by parish involvement rather than financial need, and the single biggest cost variable here.' },

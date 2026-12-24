@@ -670,7 +670,7 @@ export const charlotteChristian: CollegeSupportProgram = {
           '**Detailed scholarship reporting** — the school published roughly ninety named awards for a single class. That is far more specific than one total dollar figure. It lets a family see which colleges actually fund this school’s students.',
         ],
         note:
-          'On discipline, the school follows the NACAC Statement of Principles of Good Practice. It does not permit the reporting of any disciplinary infractions. But it advises students to report on their own any grade 9–12 infraction that led to an out-of-school suspension.',
+          'On discipline, the school follows the NACAC Statement of Principles of Good Practice. School policy does not permit reporting any disciplinary infractions to colleges. But the school expects and advises students to report on their own any grade 9–12 infraction that led to an out-of-school suspension.',
       },
     ],
     flags: [],
@@ -758,7 +758,7 @@ export const charlotteChristian: CollegeSupportProgram = {
     headline:
       'A demanding, open transcript: required AP exams, a full published quintile table, and published AP exam and Scholar counts. The school publishes little about learning support, so ask about it.',
     subhead:
-      'The school is very open about its academic numbers. The gaps are in one place, learning support, which makes it easy to know what to ask on a tour.',
+      'The school is very open about its academic numbers. The biggest gap is learning support, so start there on a tour.',
     points: [
       {
         label: 'AP exams are mandatory, so the pass rate means something',

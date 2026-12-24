@@ -97,7 +97,7 @@ export const charlottePrep: HighSchoolPlacementProgram = {
       {
         name: 'Grant D. Williams Foundation Scholarship',
         detail:
-          'Providence Day School · Class of 2025 · a four-year scholarship that Charlotte Prep describes as exclusive. It includes a financial award and a personal mentorship with Grant Williams himself, NBA player and Providence Day alum.',
+          'Providence Day School · Class of 2025 · an exclusive four-year scholarship, Charlotte Prep says. It includes a financial award and a personal mentorship with Grant Williams himself, NBA player and Providence Day alum.',
       },
       {
         name: 'Michaels-Dickson Merit Scholarship',

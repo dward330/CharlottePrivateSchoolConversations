@@ -637,7 +637,7 @@ export const gastonDay: CollegeSupportProgram = {
     headline:
       'The standout strengths here are unusually concrete. Its VEX Robotics squad reached TSA Nationals in its first year. And every senior must complete a 40-hour Capstone.',
     subhead:
-      'Gaston Day is a 510-student school in Gastonia, not a nationally known feeder school. What it offers is being distinctive, not sending many students.',
+      'Gaston Day is a 510-student school in Gastonia, not a nationally known feeder school. It stands out for being distinctive, not for how many students it sends.',
     levers: [
       {
         title: 'Lever 1 — Build the spike',
@@ -662,7 +662,7 @@ export const gastonDay: CollegeSupportProgram = {
           '**A five-county draw** — Gaston, Lincoln, Cleveland, Mecklenburg and York counties, so the school is regionally rather than locally known.',
         ],
         note:
-          'The school does not say what ties it has with college admissions offices. It also does not publish counts of college rep visits or describe its alumni network. So we judge its pull with colleges from its accreditation and the quality of its profile.',
+          'The school does not say what ties it has with college admissions offices. It also does not publish counts of college rep visits or describe its alumni network. So its accreditation and the quality of its profile are the best signs of how colleges see it.',
       },
     ],
     flags: [

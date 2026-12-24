@@ -376,7 +376,7 @@ export const hickoryGroveChristian: CollegeSupportProgram = {
       },
       {
         label: 'Real depth in the scores',
-        text: '**14 students earned a 5 on one or more AP exams in May 2026** (38 a 4, 50 a 3). A student can be in more than one of these groups, and the school does not publish results exam by exam. The school also gives an **84% AP exam pass rate across all subjects**, without a year or an exam count.',
+        text: '**14 students earned a 5 on one or more AP exams in May 2026** (38 a 4, 50 a 3). A student can be in more than one of these groups, and the school does not publish how many exams earned each score. The school also gives an **84% AP exam pass rate across all subjects**, without a year or an exam count.',
       },
       {
         label: 'Dual enrollment beyond AP',
