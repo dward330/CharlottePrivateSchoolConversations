@@ -414,6 +414,37 @@ export function isSpellingOnly(oldText, newText, cfg) {
   return { ok: true, diffs }
 }
 
+/**
+ * Rule `quoted` (CLAUDE.md "Speak with the school"): the first place the text
+ * credits the school and then splices in a short quoted fragment, or null.
+ *   The school adds “numerous other neighborhoods.”   → flagged
+ *   “space permitting,” the page says                 → flagged
+ * Only a fragment that starts lowercase counts: a capital opens an official
+ * name or a whole quoted sentence, and both keep their quotes. Text that asks a
+ * question is skipped, because Ask the School quotes two pages that disagree.
+ * A pattern check only: it cannot hear stiff wording that has no quote marks,
+ * which is the reviewer's job (.claude/skills/implement/review.md).
+ */
+export function findQuotedFragment(text, cfg) {
+  const rule = cfg.quotedFragment
+  if (!rule) return null
+  const plain = text
+    .replace(EXEMPT.mdLink, '$1')
+    .replace(EXEMPT.url, '')
+    .replace(EXEMPT.citeParen, '')
+    .replace(EXEMPT.citeBracket, '')
+  if (plain.replace(EXEMPT.curlyQuote, '').replace(EXEMPT.straightQuote, '').includes('?')) return null
+  const subject = `\\b(?:${rule.subjects.join('|')})\\b`
+  const quote = '(?:“([^”]+)”|"([^"]+)")'
+  for (const src of [`${subject}[^.!?;“"]{0,70}${quote}`, `${quote}[^.!?;“"]{0,20}${subject} (?:says?|adds?|notes?|states?)\\b`]) {
+    for (const m of plain.matchAll(new RegExp(src, 'g'))) {
+      const q = m[1] ?? m[2]
+      if (/^[a-z]/.test(q) && wordsOf(q).length <= rule.maxWords) return q
+    }
+  }
+  return null
+}
+
 const isWord = (tok) => /[A-Za-z]/.test(tok)
 export const wordsOf = (s) => s.split(/\s+/).filter(isWord)
 
@@ -499,6 +530,10 @@ export function analyze(text, cfg) {
     if (seenForms.has(term)) continue
     seenForms.add(term)
     issues.push({ rule: 'spelling', term, detail: `British spelling "${h.form}" → "${h.american}" (CLAUDE.md "American spelling")` })
+  }
+  const quoted = findQuotedFragment(text, cfg)
+  if (quoted) {
+    issues.push({ rule: 'quoted', detail: `quoted fragment "${quoted}" → say it in our own natural sentence, speaking with the school (CLAUDE.md "Speak with the school"); keep it with \`// plain-ok: quoted\` only when the exact words matter` })
   }
   for (const s of sentences(norm)) {
     const w = wordsOf(s)
@@ -642,7 +677,7 @@ export async function corpus(root) {
 }
 
 function tally(rows, units, cfg) {
-  const r = { units: 0, flagged: 0, jargon: 0, spelling: 0, long: 0, gradeTarget: 0, gradeMax: 0 }
+  const r = { units: 0, flagged: 0, jargon: 0, spelling: 0, quoted: 0, long: 0, gradeTarget: 0, gradeMax: 0 }
   for (const u of units) {
     r.units++
     const { grade } = analyze(u.text, cfg)
@@ -650,6 +685,7 @@ function tally(rows, units, cfg) {
     if (u.issues.length) r.flagged++
     if (rules.has('jargon')) r.jargon++
     if (rules.has('spelling')) r.spelling++
+    if (rules.has('quoted')) r.quoted++
     if (rules.has('long')) r.long++
     if (grade != null && grade > cfg.targetGrade) r.gradeTarget++
     if (rules.has('grade')) r.gradeMax++
@@ -687,7 +723,7 @@ async function reportMode(json) {
     record('src/content/financial-aid-tuition (live blocks)', 'financial-aid-tuition', units, '')
   }
 
-  const cols = ['units', 'flagged', 'jargon', 'spelling', 'long', 'gradeTarget', 'gradeMax']
+  const cols = ['units', 'flagged', 'jargon', 'spelling', 'quoted', 'long', 'gradeTarget', 'gradeMax']
   const sum = (rows) => Object.fromEntries(cols.map((c) => [c, rows.reduce((a, r) => a + r[c], 0)]))
   const areas = [...new Set(perFile.map((r) => r.area))].map((area) => ({ area, ...sum(perFile.filter((r) => r.area === area)) }))
   const total = sum(perFile)
@@ -697,13 +733,13 @@ async function reportMode(json) {
     console.log(JSON.stringify({ config: { maxGrade: cfg.maxGrade, targetGrade: cfg.targetGrade }, perArea: areas, perFile, total, topJargon: top }, null, 2))
     return 0
   }
-  const head = `| Prose units | Flagged | Jargon | British spelling | Sentence >${cfg.maxSentenceWords} words | Grade >${cfg.targetGrade} | Grade >${cfg.maxGrade} |`
+  const head = `| Prose units | Flagged | Jargon | British spelling | Quoted fragment | Sentence >${cfg.maxSentenceWords} words | Grade >${cfg.targetGrade} | Grade >${cfg.maxGrade} |`
   const row = (name, r) => `| ${name} | ${cols.map((c) => r[c]).join(' | ')} |`
   console.log(`Plain-language audit — "Flagged" uses the hook's rule (grade >${cfg.maxGrade}); grade columns count units of ≥${cfg.gradeMinWords} words.\n`)
-  console.log(`### Per area\n\n| Area ${head}\n|---|--:|--:|--:|--:|--:|--:|--:|`)
+  console.log(`### Per area\n\n| Area ${head}\n|---|--:|--:|--:|--:|--:|--:|--:|--:|`)
   for (const a of areas) console.log(row(a.area, a))
   console.log(row('**Total**', total))
-  console.log(`\n### Per file\n\n| File ${head}\n|---|--:|--:|--:|--:|--:|--:|--:|`)
+  console.log(`\n### Per file\n\n| File ${head}\n|---|--:|--:|--:|--:|--:|--:|--:|--:|`)
   for (const f of perFile) console.log(row(`\`${f.file}\``, f))
   console.log(`\nTop jargon terms: ${top.map(([t, n]) => `${t} ${n}`).join(', ') || '(none)'}`)
   return 0

@@ -4,6 +4,11 @@
   "maxGrade": 12,
   "targetGrade": 10,
   "gradeMinWords": 30,
+  "quotedFragment": {
+    "_doc": "Rule `quoted` (CLAUDE.md 'Speak with the school'): a lowercase quoted fragment of up to maxWords, in the same sentence as one of these subjects. Capitalized quotes (official names, whole sentences) and passages that ask a question are never flagged.",
+    "maxWords": 15,
+    "subjects": ["school", "pages?", "site", "website", "homepage", "handbook", "profile", "catalog", "brochure", "FAQ"]
+  },
   "terms": [
     { "term": "documented minimum", "match": "documented minimums?", "plain": "say what the school publishes, then: so the real count may be higher" },
     { "term": "matriculation", "match": "matriculat(?:e|es|ed|ing|ion|ions)", "plain": "enroll / enrolled at / where graduates enrolled" },

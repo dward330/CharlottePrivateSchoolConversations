@@ -66,7 +66,12 @@ line and write `[name withheld]` in place of the name, in every column.
    Claude Design file the plan names (see the plan's design step)? Report a visible
    difference; you cannot judge taste, only mismatch.
 
-Do not report wording or style preferences, translation (Phase 2 has its own checks), or
+8. **Voice** (`CLAUDE.md`, "Speak with the school"). In each new or changed parent-facing
+   sentence, report a scrap of the school's wording held up in quotes, or a stiff,
+   evidence-style line, and give the natural rewrite. Exact words stay for a statement of
+   faith, an official name, a policy or disclaimer, and a question where two pages disagree.
+
+Do not report other wording or style preferences, translation (Phase 2 has its own checks), or
 anything `settled.md` covers. Do not re-report a worklist finding the plan deliberately left
 out (its *Out of scope* section) unless the diff made it worse.
 

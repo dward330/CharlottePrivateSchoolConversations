@@ -107,9 +107,9 @@ test('6. URLs and citations ignored; a link label is not', () => {
   assert.deepEqual(terms('Read [the rigor page](https://x.org) first.'), ['rigor'])
 })
 
-test('7. quotes ignored', () => {
-  assert.deepEqual(checkText('The school calls it “a rigorous, holistic pedagogy.”', cfg), [])
-  assert.deepEqual(checkText('The school calls it "a rigorous, holistic pedagogy."', cfg), [])
+test('7. jargon and length inside quotes are ignored; only the quoting itself is flagged', () => {
+  assert.deepEqual(rules('The school calls it “a rigorous, holistic pedagogy.”'), ['quoted'])
+  assert.deepEqual(rules('The school calls it "a rigorous, holistic pedagogy."'), ['quoted'])
 })
 
 test('8. sentence splitting', () => {
@@ -491,4 +491,35 @@ test('F. check:flags passes a clean tree and fails each drift with its own messa
   r = flagFixture({ extra: { 'src/components/Other.tsx': "const HIDDEN_FLAG_KINDS = { x: ['gap'] }\n" } })
   assert.equal(r.status, 1)
   assert.match(r.stderr, /Other\.tsx:1 — declares its own HIDDEN_FLAG_KINDS/)
+})
+
+/* ------------------------------------------------------ quoted fragment -- */
+
+test('G. quoted: a school-said fragment is flagged, in either order', () => {
+  for (const s of [
+    'The school adds “numerous other neighborhoods.”',
+    'The school offers the bus “space permitting.”',
+    'Its page calls the class "award-winning" and small.',
+    'Seats are offered “as space allows,” the school says.',
+  ]) assert.deepEqual(rules(s), ['quoted'], s)
+})
+
+test('H. quoted: names, whole sentences, questions, long quotes and plain wording pass', () => {
+  for (const s of [
+    'The school also mentions stops in numerous other neighborhoods.',
+    'The site names a “Main Stage” for plays.',
+    'The school puts it this way: “The Honor Code follows you everywhere.”',
+    'Your homepage says 14 bus routes, and your Transportation page says “a dozen.” How many run this year?',
+    'Students call the lounge “the den.”',
+  ]) assert.ok(!rules(s).includes('quoted'), s)
+  const long = `The school says “${Array(cfg.quotedFragment.maxWords + 1).fill('we').join(' ')}.”`
+  assert.ok(!rules(long).includes('quoted'))
+})
+
+test('I. quoted: plain-ok keeps a fragment whose exact words matter', () => {
+  const text = 'The school says the deposit is “not refundable for any reason.”'
+  const issues = checkText(text, cfg)
+  const at = (lines) => filterAllowed(issues, { relPath: 'src/data/x.ts', unitPath: 'a', line: 1, sourceLines: lines, cfg })
+  assert.equal(at([`a: '${text}',`]).length, 1)
+  assert.equal(at([`a: '${text}', // plain-ok: quoted`]).length, 0)
 })

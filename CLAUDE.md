@@ -1582,6 +1582,15 @@ becomes nine unclear sentences nobody here can read to fix.
 - **Concrete numbers over vague words.** "38 of 112 seniors", not "many". "$4,200", not
   "affordable". "Since 2019", not "long-standing". Figures are still copied
   char-for-char from their source.
+- **Speak with the school (user, 2026-12-24).** Write the way a person who knows the
+  school would tell a parent about it: say what it offers in our own natural sentence, and
+  credit the school lightly. Never hold up a scrap of its wording as evidence. Not "The
+  school adds “numerous other neighborhoods.”" but "The school also mentions stops in
+  numerous other neighborhoods." The quote marks can read as doubt. **Quote only when the
+  exact words matter:** a statement of faith, an official name, a policy or disclaimer a
+  parent needs word for word, or an Ask the School question where two pages disagree. The
+  rewrite states only what the school said: a figure stays char-for-char, and a condition
+  ("space permitting") stays a condition.
 - **The jargon list and the thresholds live in one file,**
   [`scripts/plain_language.json`](scripts/plain_language.json): matriculation, rigor,
   pedagogy, holistic review, yield rate and more, each with the plain word to use
@@ -1603,7 +1612,8 @@ another way, so a component cannot start rendering a kind the checker skips (pla
 
 **A hook enforces the floor.** After each Edit/Write/MultiEdit on an in-scope file,
 `.claude/settings.json` runs `scripts/check_plain_language.mjs` on **only the changed
-text**. It flags jargon, sentences over 30 words, and passages of 30+ words above
+text**. It flags jargon, sentences over 30 words, a short quoted fragment credited to the
+school (rule `quoted`; keep one with `// plain-ok: quoted`), and passages of 30+ words above
 **grade 12**, and exits 2 with the lines to rewrite. Grade 12 is temporary: most existing
 long passages sit above 10, so a small data fix must not force a rewrite. It drops to 10
 after the follow-up audit. Write to the 8–10 target regardless. To keep a correct,
