@@ -4308,3 +4308,44 @@ splice). Real Chrome (headless), every card open: es, hi, fa, fr, te, it at 1280
 **Known leak, not fixed here:** Sports venue `name` is a skipped field (proper nouns), so the
 generic labels "Fields" and "Pool and other venues" on Gaston Day's Facilities card render English
 in every locale, like "Campus" there and Charlotte Latin's "Playing fields" before them.
+
+### Charlotte Prep added (`addschoolglanceprep`) — Phase 2, 2026-12-23
+
+The area's first K–8 school. **Splice:** School at a Glance 1103 kept, 66 added, 0 dropped per
+locale. Nine translators, one per locale in its own scratch folder; applied centrally by stamp after
+a figure and bidi-mark scan (594 units).
+
+**Keeps and choices:** Charlotte Prep, Charlotte Preparatory School, #OnePrepStrong, Writing Our Next
+Chapter, Little Diversified Architectural Consulting, Cognia, the Southern Association of Independent
+Schools (SAIS), NAIS, NCAIS, the American Montessori Society, Fast Facts, Sardis Road, Boyce Road,
+Uptown Charlotte and every person's name stay English. `PreK–8` stays as published in every locale,
+like `TK–12` and `JK–12`. `The Prep Fund` takes the annual-fund gloss in es, ht, fr, it, te, fa and
+hi; bn writes `Prep Fund (বার্ষিক তহবিল)` without the article, as its other fund titles do; ar keeps
+it bare. People / Program / Potential (the plan's goal names) stay English with a gloss. fr and fa
+quote the mission in « », as their shipped quotes do. Every named staff member and trustee is written
+as a function (es *ocupa la presidencia*, it *ricopre la presidenza*, fr *assure la présidence*, ar
+verbal nouns, hi नाम + role + English title), never a gendered title from a first name: the
+`addschoolglancegds` lesson held.
+
+**Caught centrally:** hi wrote the History title "Todd Ballaban becomes Head of School" with a stray
+comma ("Todd Ballaban, Head of School बनते हैं"), which read as the appositive title; the comma was
+removed.
+
+**Known render issue, not fixed here (render code is out of this plan's scope):** in fa and ar the
+title `#OnePrepStrong` draws as `ONEPREPSTRONG#`: `keepLatinPunctuation()` has no rule for a leading
+`#` on a whole-English string, and `audit:rtlpunct` does not look for one. Two titles on Charlotte
+Prep's page (Finances and History). Suggested as a follow-up.
+
+**Checks:** build green (`check:live`, `check:runtime` all nine, `check:dates`, `check:moneytext`);
+`check_figures.py` and `check:sepdrift` clean in all nine; `check:digits` 594 units, 0 to review;
+`check:fr`, `check:fa`, `check:hi`, `check:bidi`, `check:spans` pass; `i18n:leaks` shows only the
+documented `117 acres` / `128 acres` keeps; `check_work_integrity.mjs` counts only the splice growth
+(one violation per file, as every earlier splice). Real Chrome (headless), every card open: es, hi,
+fa, fr, te, it at 1280; fa, ar, bn, ht at 390 — tiles `440`, `8:1`, `614`, `1971`, five cards,
+translated NOT STATED chips, no verify text, 0 overflow; `2025–26` draws in order in fa (checked at
+2×, LRI…PDI present).
+
+**Soft spots for a native reviewer:** "Countries represented" (hi, te, bn, fa read literal); the
+Director of Equity, Belonging, & Engagement title in every locale; "extended day" (kept English with
+a gloss in bn, hi, te, fa); "unaudited" (ht *pa odite* leans French); te "graduates" (గ్రాడ్యుయేట్లు)
+where పూర్వ విద్యార్థులు may suit a K–8 school.
