@@ -32,7 +32,7 @@ worked when every line reads naturally, no fact moved, and nine languages match.
 | File | What it holds |
 |---|---|
 | `rewrites.json` | The 1,265 clear changes: `id, batch, kind, school, area, file, path, text, old, new, why`, and `flags` on 197 of them (below). `text` is the whole passage and is the key. |
-| `mild.json` | The mild ones, same shape: 733 at first, 718 after batches 3 to 5 used some. **Not in any of the five plans.** |
+| `mild.json` | The mild ones: 733 at first, 718 after batches 3 to 5. **Removed 2026-12-24:** its rows are now batches 6 and 7 in `rewrites.json` ([`voicepass6.md`](voicepass6.md), [`voicepass7.md`](voicepass7.md)). |
 | `apply.mjs` | Applies one batch: `--batch N [--keep ids] [--dry-run]`. |
 | `brief.md` | The brief the scan's readers followed: what to flag, what to keep, how to rewrite. |
 
