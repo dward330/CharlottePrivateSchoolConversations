@@ -97,12 +97,12 @@ export const charlottePrep: HighSchoolPlacementProgram = {
       {
         name: 'Grant D. Williams Foundation Scholarship',
         detail:
-          'Providence Day School · Class of 2025 · "an exclusive four-year scholarship [that] includes a financial award and a personal mentorship with Grant Williams himself, NBA player and Providence Day alum"',
+          'Providence Day School · Class of 2025 · a four-year scholarship that Charlotte Prep describes as exclusive. It includes a financial award and a personal mentorship with Grant Williams himself, NBA player and Providence Day alum.',
       },
       {
         name: 'Michaels-Dickson Merit Scholarship',
         detail:
-          'The McCallie School · Class of 2025 · "Over the past 16 years, Charlotte Prep has sent 11 graduates to McCallie, seven of whom earned the highly selective Michaels‑Dickson Merit Scholarship."',
+          'The McCallie School · Class of 2025 · Charlotte Prep says it has sent 11 graduates to McCallie over the past 16 years. Seven of them earned the highly selective Michaels‑Dickson Merit Scholarship.',
       },
     ],
     flags: [],
@@ -122,7 +122,7 @@ export const charlottePrep: HighSchoolPlacementProgram = {
     headline:
       'A dedicated placement team, a twelve-step path that starts before 8th grade, and a fall fair that brings over 40 high schools to campus to recruit.',
     subhead:
-      'The application is parent-driven, but the school manages the rest: "Our team manages all other aspects of the process to minimize stress and provide all necessary materials."',
+      'The application is parent-driven. The school says its team manages every other part of the process, to keep stress low and provide all the materials needed.',
     stats: [
       { value: '12', denominator: 'steps in the school’s guide', caption: 'from the start of the path to acceptance' },
       { value: '40+', denominator: 'schools invited each September', caption: 'to the High School Fair and Boarding School Fair' },
@@ -132,32 +132,32 @@ export const charlottePrep: HighSchoolPlacementProgram = {
       {
         when: 'Spring of 7th grade — the Parent Coffee',
         kind: 'Orientation',
-        text: '"Each spring, rising 8th-grade parents attend a Parent Coffee to learn about the admissions process, events, deadlines, and other tips and information to prepare for the year ahead."',
+        text: 'Each spring, rising 8th-grade parents attend a Parent Coffee. They learn about the admissions process, events and deadlines, and get other tips to prepare for the year ahead.',
       },
       {
         when: 'Grade 7 — a practice ISEE',
         kind: 'Testing',
-        text: 'Students sit the Independent School Entrance Exam for practice in 7th grade, then for high school placement in 8th, and the school provides ISEE test preparation in between: "Students learn test-taking strategies and prepare for admissions testing to gain comfort and fine tune skills."',
+        text: 'Students sit the Independent School Entrance Exam for practice in 7th grade, then for high school placement in 8th, and the school provides ISEE test preparation in between. Students learn test-taking strategies, get comfortable with admissions testing and fine-tune their skills.',
       },
       {
         when: 'September of 8th grade — the High School Fair',
         kind: 'Exposure',
-        text: '"In September, administrators from over 40 schools are invited to Charlotte Prep\'s High School Fair and Boarding School Fair to recruit our students." The boarding fair includes a panel discussion — one 2026 family credits it with their decision to pursue boarding school.',
+        text: 'In September, administrators from over 40 schools are invited to Charlotte Prep\'s High School Fair and Boarding School Fair to recruit its students. The boarding fair includes a panel discussion — one 2026 family credits it with their decision to pursue boarding school.',
       },
       {
         when: 'Fall of 8th grade — meetings and school visits',
         kind: 'Fit',
-        text: 'The team meets individually with each 8th grader. The team also meets separately with each student\'s parents "to discuss their plans, their objectives for their child, and appropriate placement opportunities." Families are encouraged to visit open houses and tours. Students make day visits to the schools on their list.',
+        text: 'The team meets individually with each 8th grader. The team also meets separately with each student\'s parents to discuss their plans, their goals for their child and the placements that would fit. Families are encouraged to visit open houses and tours. Students make day visits to the schools on their list.',
       },
       {
         when: 'Grade 8 — interviews',
         kind: 'Preparation',
-        text: '"In Leadership class, students learn interview etiquette and conduct. They learn about proper dress, eye contact, handshake, and what to look for as they seek the school that fits them best." Teachers and administrators run mock interviews, and the brochure adds a practice interview with the head of school.',
+        text: 'In Leadership class, students learn how to act in an interview. They learn about proper dress, eye contact, the handshake, and what to look for in the school that fits them best. Teachers and administrators run mock interviews, and there is also a practice interview with the head of school.',
       },
       {
         when: 'Winter of 8th grade — applications and advocacy',
         kind: 'Advocacy',
-        text: '"Charlotte Prep electronically delivers our students\' complete transcripts and teacher recommendation packets to the schools prior to deadlines." The team then meets with each high school "for in-depth conversations about our student applicants and to provide further insight to ensure each student is well known."',
+        text: 'Charlotte Prep sends its students\' complete transcripts and teacher recommendation packets to the schools electronically before the deadlines. The team then meets with each high school to talk in depth about its applicants, so that each student is well known.',
       },
     ],
     owns: [

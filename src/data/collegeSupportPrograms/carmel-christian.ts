@@ -571,7 +571,7 @@ export const carmelChristian: CollegeSupportProgram = {
     flags: [
       {
         kind: 'gap',
-        text: 'The public site does not publish the senior class size, the number of seniors per counselor, or the yearly count of college rep visits. So this card states no caseload figure, rather than working one out from a number that is not published.',
+        text: 'The school does not publish the senior class size, the number of seniors per counselor, or the yearly count of college rep visits. Ask how many seniors the college counselor works with.',
       },
     ],
     sources: [
@@ -609,7 +609,7 @@ export const carmelChristian: CollegeSupportProgram = {
       'No enrollment markings — acceptances only',
     ],
     scholarshipsNote:
-      'The school publishes no scholarship-offer totals and no named-award ledger anywhere in the materials located for this pass.',
+      'The school does not publish scholarship-offer totals or a list of named awards.',
     flags: [
       {
         kind: 'verify',
@@ -664,7 +664,7 @@ export const carmelChristian: CollegeSupportProgram = {
   /* -------------------------------------------------------- wholeClass ----- */
   wholeClass: {
     headline:
-      'The 2026–27 profile publishes Class of 2026 test and GPA data as ranges, not distributions — a middle 50% for SAT, ACT and GPA, and nothing behind it.',
+      'The 2026–27 profile gives Class of 2026 test and GPA data as ranges: a middle 50% for SAT, ACT and GPA.',
     subhead:
       'The school does not rank, so the weighted range stands in for class position. But it publishes no percentiles, quintiles or counts of test-takers. So the shape of the class behind these ranges cannot be worked out.',
     scoreTables: [
@@ -711,7 +711,7 @@ export const carmelChristian: CollegeSupportProgram = {
     flags: [
       {
         kind: 'gap',
-        text: 'No score percentiles, no GPA quintiles, no tester counts and no per-quintile outcomes are published — only the ranges above. The shape of the class is not recoverable from public sources.',
+        text: 'The school does not publish score percentiles, GPA quintiles, tester counts or outcomes by quintile, only the ranges above. Ask the college office if you want more detail.',
       },
     ],
     sources: [
@@ -723,9 +723,9 @@ export const carmelChristian: CollegeSupportProgram = {
   /* ---------------------------------------------------------- verdict ------ */
   verdict: {
     headline:
-      'A well-documented, sequenced counseling program and a strong AP record — with enrollment data behind the acceptance list the one real hole a visit should close.',
+      'A clear, step-by-step counseling program and a strong AP record. On a visit, ask where students on the acceptance list went on to enroll.',
     subhead:
-      'The process disclosure is unusually complete; the outcomes and test data are thinner.',
+      'The school explains its counseling process in unusual detail. It shares less about outcomes and test data.',
     points: [
       {
         label: 'The AP record is broad',

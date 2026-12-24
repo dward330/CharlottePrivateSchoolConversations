@@ -525,7 +525,7 @@ export const charlotteLatin: CollegeSupportProgram = {
     headline:
       'Students in AP classes must sit the exam — and in 2026, 92% of the 833 exams Latin students took scored 3 or higher, with a mean score of 4.10.',
     subhead:
-      'The profile also gives an unusually frank warning about its own math placement. And it reports a spring-2026 decision to weight Advanced math and science courses +0.5. The change reaches back to grades already earned, starting with the Class of 2027.',
+      'The school also explains that many strong math students are placed in standard and advanced courses. And in spring 2026 it decided to weight Advanced math and science courses +0.5. The change reaches back to grades already earned, starting with the Class of 2027.',
     stats: [
       { value: '24', label: 'AP subjects in the 2026–27 profile — exams required of AP students' },
       { value: '92%', label: 'of 833 AP exams scored 3+ (2026, 308 students)' },
@@ -541,11 +541,11 @@ export const charlotteLatin: CollegeSupportProgram = {
       { year: '2015–17', detail: '34 Semifinalists · 33 Commended · 2 National Achievement Semifinalists' },
     ],
     meritNote:
-      'The Class of 2026 alone produced 12 Semifinalists — more than half the 20 recorded across the three preceding classes combined. Both figures are school-published and the surge is real per the sources, but the school does not explain it. Note too that both recent profile editions report Semifinalists and Commended only: neither reports Finalists, so Finalist counts for 2023, 2025 and 2026 are unpublished.',
+      'The Class of 2026 alone produced 12 Semifinalists — more than half the 20 recorded across the three preceding classes combined. The school publishes both figures but does not explain the rise. Its two recent profiles list Semifinalists and Commended students only. So Finalist counts for 2023, 2025 and 2026 are not published.',
     depth: [
       {
         label: 'Mathematics',
-        text: 'The ceiling is **AP Calculus BC** — there is no multivariable calculus and no linear algebra. Honors Data Analytics, Honors Intro to Probability & Statistics and Honors Graphs, Governance & Games: Applied Mathematics run alongside rather than beyond it. A genuine ceiling worth noting.',
+        text: 'The highest math course is **AP Calculus BC**. There is no multivariable calculus and no linear algebra. Honors Data Analytics, Honors Intro to Probability & Statistics and Honors Graphs, Governance & Games: Applied Mathematics run alongside rather than beyond it.',
       },
       {
         label: 'Computer science',
@@ -561,21 +561,21 @@ export const charlotteLatin: CollegeSupportProgram = {
       },
       {
         label: 'Across subjects',
-        text: '**Honors American Studies-History**, a double-period seminar co-created by the History and English departments and taught, per an earlier profile, “at an equivalent level of rigor and depth to Advanced Placement curricula”.',
+        text: '**Honors American Studies-History**, a double-period seminar co-created by the History and English departments. An earlier school profile described it as equal to Advanced Placement courses in difficulty and depth.',
       },
     ],
     trust: [
       {
         label: 'Weighted — and stated again',
-        text: 'A weighted 4-point scale (A+ 4.33, A 4.00 for 93–97, down to F 0.00). It gives **one additional quality point** for Honors and AP. It gives **one-half point for each Advanced course**, except Advanced Functions with Trigonometry. The scale was missing from every edition after 2017–18 and **returned in 2026–27**.',
+        text: 'A weighted 4-point scale (A+ 4.33, A 4.00 for 93–97, down to F 0.00). It gives **one additional quality point** for Honors and AP. It gives **one-half point for each Advanced course**, except Advanced Functions with Trigonometry. The scale is **back in the 2026–27 profile**, for the first time since 2017–18.',
       },
       {
         label: 'No rank — stated again',
-        text: 'Verbatim: “Charlotte Latin School **does not report class rank**.” The sentence appeared in 2017–18, disappeared, and is back in 2026–27. No quintile or decile table has ever been published.',
+        text: 'Charlotte Latin School **does not report class rank**. The school said so in 2017–18 and says so again in its 2026–27 profile. It has not published a quintile or decile table.',
       },
       {
         label: 'Candid about math placement',
-        text: 'The one real interpretive aid the profile offers, verbatim: “As our Honors math curriculum is unusually rigorous and fast-paced, **many fine math students are placed in standard and advanced courses**.” An unusually honest warning against misreading a transcript.',
+        text: 'The school says its Honors math courses are unusually demanding and fast-paced, so **many fine math students are placed in standard and advanced courses**. That is helpful to know when you read a transcript.',
       },
     ],
     flags: [
@@ -604,7 +604,7 @@ export const charlotteLatin: CollegeSupportProgram = {
     headline:
       'Four full-time counselors inside a nine-person office — and, unusually, three dedicated essay specialists.',
     subhead:
-      'Counselors are assigned in freshman year, and the office commits in writing to proofreading each essay and application before submission.',
+      'Counselors are assigned in freshman year, and the office says it proofreads each essay and application before submission.',
     stats: [
       { value: '~38:1', label: 'seniors per counselor (computed — 151 ÷ 4; no ratio is published)' },
       { value: '9', label: 'office staff — 4 counselors, 3 essay specialists, registrar, admin' },
@@ -615,7 +615,7 @@ export const charlotteLatin: CollegeSupportProgram = {
       {
         role: 'Director',
         name: 'Jody Jennings',
-        detail: 'Listed as Director in the 2017–18, 2019–20, 2020–21, 2025–26 and 2026–27 profiles — 9+ years documented.',
+        detail: 'Director for 9+ years, going by the 2017–18, 2019–20, 2020–21, 2025–26 and 2026–27 profiles.',
         email: 'jody.jennings@charlottelatin.org',
       },
       {
@@ -678,7 +678,7 @@ export const charlotteLatin: CollegeSupportProgram = {
       'Collegiate athletics & arts',
     ],
     mechanicsNote:
-      'Note two absences from that list. **Teacher recommendations** are not described as an office-owned process anywhere — there is no published account of how recs are solicited, assigned or capped. Neither is a **scholarship search** named as a service, and no scholarship platform is described.',
+      'Two things are worth asking about. The school does not describe how **teacher recommendations** are requested, assigned or capped, or whether the office manages them. It also does not list a **scholarship search** service or platform.',
     reach: [
       '**~100** college representatives a year — published in the 2017–18 profile only',
       'Recurring programs on **Financial Aid**, **Collegiate Athletics** and **Arts in College**',
@@ -691,7 +691,7 @@ export const charlotteLatin: CollegeSupportProgram = {
       },
       {
         kind: 'gap',
-        text: 'No count of campus visits made by counselors is published — only the qualitative claim that they “stay current by attending conferences, visiting colleges, and speaking extensively with college representatives”.',
+        text: 'The school says its counselors stay current by attending conferences, visiting colleges and speaking extensively with college representatives. It does not publish how many campuses they visit.',
       },
     ],
     sources: [
@@ -732,7 +732,7 @@ export const charlotteLatin: CollegeSupportProgram = {
       'U.S. Air Force Academy appointment (2025)',
     ],
     scholarshipsNote:
-      'The school stopped publishing its merit-dollar total after the Class of 2023. The 2024, 2025 and 2026 write-ups carry no figure. It is unclear whether the school stopped collecting the figure or only stopped publishing it. Morehead-Cain belongs to the Class of 2022, outside this list’s window. QuestBridge, Robertson, Jefferson, Belk, Stamps and Coca-Cola were not found for any recent class. Robertson, Jefferson and Belk appear only in a 2017–18 history paragraph, so they should not be read as current pipelines. The 2026–27 profile carries no merit figures either.',
+      'The school last published a merit-dollar total for the Class of 2023. It has not published one for 2024, 2025 or 2026. Morehead-Cain belongs to the Class of 2022, outside this list’s window. The school does not list QuestBridge, Robertson, Jefferson, Belk, Stamps or Coca-Cola awards for any recent class. Its 2017–18 profile mentions Robertson, Jefferson and Belk as part of the school’s history. The 2026–27 profile carries no merit figures either.',
     flags: [],
     sources: [
       { label: 'charlottelatin.org — 2026–27 Upper School Profile (College Admission Summary 2024–26)', url: PROFILE_2627 },
@@ -744,7 +744,7 @@ export const charlotteLatin: CollegeSupportProgram = {
 
   edge: {
     headline:
-      'Latin’s strengths are narrow and deep, and truly elite in two places: a top-20 national debate program and a Fab Lab that follows MIT’s model. The school leaves it almost entirely to the student to build a standout strength.',
+      'Latin’s strengths run deep, and they are truly elite in two places: a top-20 national debate program and a Fab Lab that follows MIT’s model. Building a standout strength is left almost entirely to the student.',
     subhead:
       'There is no required capstone or senior project that manufactures one, which makes the two flagship programs carry more weight.',
     levers: [
@@ -754,9 +754,9 @@ export const charlotteLatin: CollegeSupportProgram = {
         items: [
           '**Speech & Debate — the strongest documented spike.** An NSDA **Debate School of Excellence Award**, one of the top 20 programs in the country; NSDA **charter status**; **200 Club** membership in 2025. Director Bilal Butt has earned a second Diamond award with 30,000+ NSDA points over ten years. At 2025 Nationals, 7 debaters competed and 6 earned recognition against 6,700+ students — including a **5th place in Public Forum**.',
           '**It is curricular, not merely a club.** The courses carry a competition mandate: the intro course requires participation in two tournaments a year, and the advanced course requires six.',
-          '**Innovation & Design / Fab Lab** — an official Fab Lab school that traces back to **MIT’s Center for Bits and Atoms**. It has been an active Fab Academy site since 2016. Engineering has been taught here since 1989. The lab runs 3D printing, CNC milling, circuit production, laser and precision milling. Upper School courses are taught “like a professional software engineering firm”. Students present to outside panels of industry experts.',
-          '**Malone Scholars School** — North Carolina’s only one, endowed by the Malone Family Foundation, which selects 50 independent schools nationally partly for their “excellent accommodations for gifted and talented students”.',
-          '**Internships do exist**, despite a common belief that they do not. A **Biomedical Internship Program** places seniors with Atrium Health as part of the Advanced Topics in Engineering course. There is also a Student Internship Program elective.',
+          '**Innovation & Design / Fab Lab** — an official Fab Lab school that traces back to **MIT’s Center for Bits and Atoms**. It has been an active Fab Academy site since 2016. Engineering has been taught here since 1989. The lab runs 3D printing, CNC milling, circuit production, laser and precision milling. The school says Upper School courses are taught like a professional software engineering firm. Students present to outside panels of industry experts.',
+          '**Malone Scholars School** — North Carolina’s only one, endowed by the Malone Family Foundation. The foundation selects 50 independent schools nationally, partly for how well they serve gifted and talented students.',
+          '**Internships are available.** A **Biomedical Internship Program** places seniors with Atrium Health as part of the Advanced Topics in Engineering course. There is also a Student Internship Program elective.',
         ],
         note:
           'There is still no required internship, capstone, senior project, independent study or school-wide research project. To graduate, a student needs only the required course credits. There is no global-studies certificate or diploma. Help with sports recruiting and with arts in college is limited to sharing information. No named recruiting coordinator, highlight-film service, conservatory-prep track or portfolio review is published.',
@@ -765,13 +765,13 @@ export const charlotteLatin: CollegeSupportProgram = {
         title: 'Lever 2 — What the school brings',
         glyph: '▲',
         items: [
-          '**The School Profile argues with numbers again.** It is the one document every admissions office reads. The 2026–27 edition restores the grading scale, the weighting statement and the class-rank policy. It also adds AP results and SAT and ACT averages after years without them. It still leaves out a CEEB code, the share of graduates who enrolled at four-year colleges and National Merit Finalists.',
-          '**The integrity block was deleted wholesale.** All three archived editions carried, verbatim: “Reflecting our emphasis on ‘HONOR ABOVE ALL,’ our policy is to report any **probations, suspensions, and expulsions through time of graduation** to any colleges that request this information. CLS complies with the **NACAC Statement of Principles of Good Practice**.” None of that survives, and the 2026–27 edition does not restore it.',
-          '**Named-scholarship history was deleted too.** The 2017–18 edition told readers the school’s students had won Morehead-Cain, Robertson, B.N. Duke, Jefferson, Belk, Bryan, Chancellor’s, Danforth and Johnson scholarships. It also showed how widely students applied and enrolled. Not one of those sentences survives, and the 2026–27 edition does not restore them.',
-          '**What remains is genuine and external** — the NSDA recognition, the Fab Academy site and the Malone Family Foundation selection. All three come from outside groups and do not depend on the profile.',
+          '**The School Profile gives test results again.** It is the one document every admissions office reads. The 2026–27 edition restores the grading scale, the weighting statement and the class-rank policy. It also adds AP results and SAT and ACT averages after years without them. It still leaves out a CEEB code, the share of graduates who enrolled at four-year colleges and National Merit Finalists.',
+          '**Ask how the school reports discipline to colleges.** Three earlier profiles said it reports any **probations, suspensions, and expulsions through time of graduation** to colleges that request it. They also said it follows the **NACAC Statement of Principles of Good Practice**. The 2026–27 profile does not include that policy.',
+          '**The school’s scholarship history is in an older profile.** The 2017–18 edition said its students had won Morehead-Cain, Robertson, B.N. Duke, Jefferson, Belk, Bryan, Chancellor’s, Danforth and Johnson scholarships. It also showed how widely students applied and enrolled. The 2026–27 edition does not include either.',
+          '**Three honors come from outside groups** — the NSDA recognition, the Fab Academy site and the Malone Family Foundation selection.',
         ],
         note:
-          'The net effect is a profile that now argues with numbers again, but still omits the integrity statement and the scholarship history earlier editions carried.',
+          'In short, the profile gives test results again. For the discipline-reporting policy and the scholarship history that earlier editions carried, ask the college counseling office.',
       },
     ],
     flags: [
@@ -839,7 +839,7 @@ export const charlotteLatin: CollegeSupportProgram = {
       },
       {
         label: 'The Upper School model is coaching, not remediation',
-        text: 'In the school’s own words, the Upper School program “becomes more of a **consultative and coaching model**”. It coaches skills such as organization, time management and study strategies. Lower School Learning Resources (LR) is explicitly remedial, but the Upper School is not. That matters most for a family whose 9–12 student needs direct help.',
+        text: 'The school describes the Upper School program as more of a **consultative and coaching model**. It coaches skills such as organization, time management and study strategies. Lower School Learning Resources (LR) is explicitly remedial, but the Upper School is not. That matters most for a family whose 9–12 student needs direct help.',
       },
       {
         label: 'Accommodations and cost',
@@ -847,7 +847,7 @@ export const charlotteLatin: CollegeSupportProgram = {
       },
       {
         label: 'Do not confuse ATSS with Learning Resources',
-        text: 'The Office of Academic Transition and Student Success is a **transition and belonging office**. It serves students new to independent schools, especially those from underrepresented backgrounds. Its page never mentions learning differences, 504 plans or accommodations. Take a student with dyslexia who is not new to Latin and not from an underrepresented background. That student falls fully outside the group the office says it serves.',
+        text: 'The Office of Academic Transition and Student Success is a **transition and belonging office**. It serves students new to independent schools, especially those from underrepresented backgrounds. The school does not describe it as a place for help with learning differences, 504 plans or accommodations. So for a child with dyslexia, for example, Learning Resources is the office to ask.',
       },
     ],
     middle: [
@@ -884,13 +884,13 @@ export const charlotteLatin: CollegeSupportProgram = {
 
   verdict: {
     headline:
-      'Genuinely elite in two narrow places — debate and design engineering — with a stable, unusually well-staffed counseling office — and, from 2026–27, a profile that publishes its numbers again.',
+      'Latin is truly elite in two areas, debate and design engineering, and has a stable, unusually well-staffed counseling office. From 2026–27, its profile gives test results again.',
     subhead:
-      'The open questions are now about spread and outcomes rather than basic disclosure: the averages are printed, but not the range around them or where each class enrolled.',
+      'The open questions are now about spread and outcomes. The school publishes the averages, but not the range around them or where each class enrolled.',
     points: [
       {
         label: 'Two externally validated flagship programs',
-        text: 'an NSDA top-20 debate program with charter and 200 Club status and a 5th-place national finish, and an MIT-lineage Fab Lab running an active Fab Academy node since 2016. Neither validation depends on the school’s own marketing.',
+        text: 'an NSDA top-20 debate program with charter and 200 Club status and a 5th-place national finish, and an MIT-lineage Fab Lab running an active Fab Academy node since 2016. Both kinds of recognition come from outside the school.',
       },
       {
         label: 'An unusually well-staffed counseling office',

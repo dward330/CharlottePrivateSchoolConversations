@@ -439,7 +439,7 @@ export const charlotteCatholic: CollegeSupportProgram = {
     trustTitle: 'How the grade is engineered to be read',
     trust: [
       { label: 'Weighted only', text: 'One additional quality point for AP, Honors and Dual Enrollment classes. Only the weighted GPA appears on the transcript — there is no unweighted figure to compare against.' },
-      { label: 'No class rank', text: 'The profile states plainly that "Charlotte Catholic does not rank students." A 10-decile GPA chart is published instead, so a college can place a student without a rank.' },
+      { label: 'No class rank', text: 'Charlotte Catholic does not rank its students. It publishes a 10-decile GPA chart instead, so a college can place a student without a rank.' },
       { label: 'Load norms stated', text: '"Most demanding" is defined by the school as 2 AP courses in junior year plus 4 in senior year — the reader is told the ceiling rather than left to guess it.' },
       { label: 'AP entry is competitive', text: 'Students apply for each AP course; placement weighs prior coursework and grades, PSAT results and teacher feedback. AP is not open enrollment here.' },
       { label: 'Honors is rationed early', text: 'A maximum of 1 honors class in 9th grade and 5 in 10th — so an underclass transcript is capped by policy, not by ambition.' },
@@ -536,7 +536,7 @@ export const charlotteCatholic: CollegeSupportProgram = {
       'Transcript production and the registrar function',
     ],
     mechanicsNote:
-      'Junior and senior college-process detail is published as embedded Prezi presentations rather than as HTML, so the office almost certainly runs more structure than this list captures.',
+      'The counseling office shares its junior and senior college-process details in Prezi presentations on its site. So it almost certainly does more than this list shows.',
     reachTitle: 'Reach and tools',
     reach: [
       'NC State University lists Charlotte Catholic as a named admissions-visit venue.',
@@ -657,7 +657,7 @@ export const charlotteCatholic: CollegeSupportProgram = {
     flags: [
       {
         kind: 'gap',
-        text: 'CCHS publishes no admissions-outcome tool (no scattergrams, no admit rates by band), so "what it takes" cannot be answered quantitatively from the school’s own materials.',
+        text: 'CCHS does not publish scattergrams or admit rates by band, so its materials do not show in numbers what it takes to get into a college. Ask the counseling office.',
       },
     ],
     sources: [
@@ -669,7 +669,7 @@ export const charlotteCatholic: CollegeSupportProgram = {
   wholeClass: {
     headline: 'The whole class, not just the top of it.',
     subhead:
-      'CCHS publishes mid-50% test ranges and a 10-decile GPA chart — enough to place a student honestly, and it refuses to rank them.',
+      'CCHS publishes mid-50% test ranges and a 10-decile GPA chart, enough to see where a student stands. It does not rank its students.',
     scoreTables: [
       {
         title: 'SAT and ACT, mid-50% ranges',
@@ -702,7 +702,7 @@ export const charlotteCatholic: CollegeSupportProgram = {
     ],
     middle: [
       { label: 'The middle band is published', text: 'The 5th and 6th deciles run 3.83–3.97 and 3.70–3.82 — a family can locate a median student, which a school publishing only averages would hide.' },
-      { label: 'The bottom decile is not hidden', text: 'The 10th decile is published as 2.22–3.15 rather than truncated, which is unusually candid.' },
+      { label: 'You can see the full range', text: 'The school shares the full 10th decile, which runs 2.22–3.15.' },
       { label: '98% continue immediately', text: 'In the Class of 2026, 98% planned to go straight on to post-secondary education. Of those, 2% were headed to two-year institutions.' },
       { label: 'Public-university weighted', text: 'Of those going on in 2026, 76% enrolled at public universities and 24% at private ones — an outcome pattern closer to a strong public high school than to an independent day school.' },
     ],
@@ -723,12 +723,12 @@ export const charlotteCatholic: CollegeSupportProgram = {
     subhead:
       'The profile answers the questions a family actually asks.',
     points: [
-      { label: 'The disclosure is genuinely strong', text: 'A **10-decile GPA chart including the bottom decile**, stated load norms, an explicit no-rank policy and exam-level AP performance.' },
-      { label: 'The AP rate cannot be flattered', text: '**94% of scores at 3+** across **1,184 exams** in 2026 covers every AP student, because **the exam is mandatory in every AP course**. Weaker students cannot be quietly left out of the count.' },
+      { label: 'The school shares a lot of detail', text: 'A **10-decile GPA chart including the bottom decile**, stated load norms, an explicit no-rank policy and exam-level AP performance.' },
+      { label: 'The AP rate covers every AP student', text: '**94% of scores at 3+** across **1,184 exams** in 2026 covers every AP student, because **the exam is mandatory in every AP course**. So no AP student is left out of the count.' },
       { label: 'Read the college list as enrollments', text: '**199 institutions** across the Classes of 2023–2026 is where graduates actually enrolled, a smaller measure than an acceptance list by construction. CCHS looks stronger, not weaker, once that is understood.' },
       { label: 'Athletics is the standout', text: '**79 state championships** since 2000 and **10 Wells Fargo Cups**, won inside the **NCHSAA** against public schools rather than in a private-school bracket.' },
       { label: 'Tuition turns on parish participation', text: '**$15,041** for a participating Catholic family against **$21,562** at the community rate — a ~30% difference driven by parish involvement rather than financial need, and the single biggest cost variable here.' },
-      { label: 'The gaps are structural, not sloppy', text: 'No per-school aid figures (MACS publishes diocese-wide only), **no Form 990** (the diocese is exempt as a religious organization), and no published tuition history.' },
+      { label: 'A few figures you will not find published', text: 'No per-school aid figures (MACS publishes diocese-wide only), **no Form 990** (the diocese is exempt as a religious organization), and no published tuition history.' },
     ],
     checklist: [
       'Are we a participating Catholic family for tuition purposes — and what does our parish require beyond the published minimums?',

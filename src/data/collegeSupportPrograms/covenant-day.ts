@@ -193,7 +193,7 @@ export const covenantDay: CollegeSupportProgram = {
     depthTitle: 'How the course load is built',
     depth: [
       { label: 'Weighting', text: 'A+ = 4.33 unweighted; Honors +0.5; Dual Enrollment and AP +1.0. GPA computed on all subjects, grades 9–12.' },
-      { label: 'AP gating', text: 'No AP for freshmen; sophomores capped at one. The profile itself calls two junior-year and four senior-year APs "a very demanding course load."' },
+      { label: 'AP gating', text: 'No AP for freshmen; sophomores capped at one. The school considers two APs in junior year and four in senior year a very demanding course load.' },
       { label: 'Dual enrollment', text: 'Honors Calculus, Statistics, and Literature & Philosophy carry Covenant College credit; SevenStar Academy extends the catalog online, noted on the transcript.' },
       { label: 'Graduation', text: '25 Carnegie Units, including 3.5 units of Bible (a Bible course every year) and a Fine Arts unit.' },
     ],
@@ -266,7 +266,7 @@ export const covenantDay: CollegeSupportProgram = {
       {
         grade: '11–12',
         intensity: 'College-facing',
-        items: ['The office "meets with juniors and seniors throughout their high school careers"', 'One-on-one support from course planning to application to scholarship search', 'College rep visits via the College Representatives page'],
+        items: ['The office meets with juniors and seniors throughout their high school years', 'One-on-one support from course planning to application to scholarship search', 'College rep visits via the College Representatives page'],
       },
     ],
     mechanicsTitle: 'What the office says it covers',
@@ -278,7 +278,7 @@ export const covenantDay: CollegeSupportProgram = {
       'The annual High School Profile (CEEB 342532)',
     ],
     mechanicsNote:
-      'The profile is the office’s application artifact: weighting key, rank policy, AP gating and the acceptance list in a two-page PDF, refreshed annually — three editions verified.',
+      'The profile is what the office uses for college applications. It puts the weighting key, rank policy, AP rules and acceptance list in a two-page PDF, updated every year.',
     reach: [
       'NACCAP membership plus a Professional of the Year director — name recognition inside the Christian-college admissions circuit',
       'NACAC membership on the mainstream side',
@@ -287,7 +287,7 @@ export const covenantDay: CollegeSupportProgram = {
     flags: [
       {
         kind: 'gap',
-        text: 'No grade-by-grade counseling timeline is published — only the junior/senior meeting cadence — and no college-counseling platform (Naviance, Scoir) is named anywhere on the public site.',
+        text: 'The school does not publish a grade-by-grade counseling timeline, only that it meets with juniors and seniors. It does not name a college-counseling platform (Naviance, Scoir) either, so ask which one families use.',
       },
       {
         kind: 'verify',
@@ -551,16 +551,20 @@ export const covenantDay: CollegeSupportProgram = {
     ],
     collegesTotal: '225 institutions · **bold** = at least one graduate enrolled',
     scholarships: [
-      'No scholarship dollar totals — checked across all three profile editions',
+      'No scholarship dollar totals',
       'No per-class acceptance breakdowns — the lists are multi-year windows',
       'No enrollment-rate percentages',
     ],
     scholarshipsNote:
-      'Marking enrollments in bold is itself an unusual level of openness. Both published lists use it, and they overlap on the classes of 2023–24. So acceptances and enrollments can be checked against each other across editions.',
+      'The school marks enrollments in bold, so you can see where graduates went as well as where they were accepted. Both published lists do this, and they overlap on the classes of 2023–24.',
     flags: [
       {
         kind: 'verify',
         text: 'The bolded matriculation names were recovered from the PDF’s font data (plain text extraction drops bold) — spot-checked but machine-extracted. The acceptance list itself extracted cleanly.',
+      },
+      {
+        kind: 'verify',
+        text: 'Scholarship dollar totals and any GPA distribution were looked for in all three profile editions (2023–24, 2024–25 and 2026–27). None prints either.',
       },
     ],
     sources: [
@@ -606,7 +610,7 @@ export const covenantDay: CollegeSupportProgram = {
           'Every-AP-student-tests policy makes the 96% pass rate cover the whole program',
           'The no-rank policy plus a full weighting key lets readers work out how demanding a schedule was, in context',
         ],
-        note: 'The support model is relational — a 30-year director in the NACCAP circuit — rather than a productized essay-bootcamp curriculum, and the school publishes none of the latter.',
+        note: 'Support here is built on relationships, with a 30-year director in the NACCAP circuit. The school does not publish an essay-bootcamp curriculum.',
       },
     ],
     flags: [],
@@ -620,9 +624,9 @@ export const covenantDay: CollegeSupportProgram = {
   /* -------------------------------------------------------- 3e wholeClass -- */
   wholeClass: {
     headline:
-      'Strong aggregates, no distributions: per-class SAT/ACT averages and a five-year AP line, but no quantiles of any kind — by policy.',
+      'Strong overall results: SAT/ACT averages for each class and a five-year AP line. In keeping with its no-rank policy, the school does not publish how results are spread.',
     subhead:
-      '"We do not rank" extends to the data: a school that declines to rank does not publish distribution tables either.',
+      'The school does not rank its students, and it does not publish tables showing how results are spread.',
     scoreTables: [
       {
         title: 'SAT & ACT class averages',
@@ -647,12 +651,12 @@ export const covenantDay: CollegeSupportProgram = {
           { label: 'Scholars with Honor', values: ['27'] },
           { label: 'AP Scholars', values: ['33'] },
         ],
-        note: '98 scholar designations against 179 AP students — the closest thing to a shape-of-the-class disclosure the school makes.',
+        note: '98 scholar designations among 179 AP students. Of the figures the school shares, this one comes closest to showing the shape of the class.',
       },
     ],
     quintiles: [],
     gpaNote:
-      'No GPA distribution exists in any of the three profile editions — no highest/median/lowest, no quintiles. The weighting key (4.33 / +0.5 / +1.0) is the entire GPA disclosure.',
+      'The school does not publish how GPAs are spread, so there is no highest, median or lowest GPA and no quintiles to show. It does share its weighting key (4.33 / +0.5 / +1.0).',
     support: [
       {
         label: 'Learning specialists',
@@ -664,7 +668,7 @@ export const covenantDay: CollegeSupportProgram = {
       },
       {
         label: 'Priced help',
-        text: 'The tuition terms disclose that tutoring and special testing beyond classroom help are available at extra cost — a stated, priced channel rather than an unspoken one.',
+        text: 'Tutoring and special testing beyond classroom help are available at extra cost. The school says so up front in its tuition terms.',
       },
     ],
     middle: [
@@ -680,7 +684,7 @@ export const covenantDay: CollegeSupportProgram = {
     flags: [
       {
         kind: 'gap',
-        text: 'Nothing about how results are spread is published anywhere: no GPA breakdowns, no score percentiles and no enrollment rates for each class. This card shows the summary figures above because they are genuinely useful. But the shape of the class cannot be worked out from public sources. That follows from the school’s own no-rank policy.',
+        text: 'The school does not publish how results are spread: no GPA breakdowns, no score percentiles and no enrollment rates for each class. That follows from its no-rank policy. The summary figures above are still useful, but they cannot show the shape of the class.',
       },
     ],
     sources: [
@@ -693,13 +697,13 @@ export const covenantDay: CollegeSupportProgram = {
   /* ----------------------------------------------------------- 3f verdict -- */
   verdict: {
     headline:
-      'A demanding, clearly documented academic program with an unusually heavy counselor caseload. It shares excellent detail about outcomes but is silent about process.',
+      'A demanding, clearly documented academic program with an unusually heavy counselor caseload. The school shares excellent detail about outcomes, but not about how the counseling works.',
     subhead:
       'The profile tells colleges nearly everything; the website tells parents much less about how the counseling actually works.',
     points: [
       {
         label: 'The AP story is genuinely strong',
-        text: '96% of exams at 3+, 78% at 4–5, with a required-exam policy that makes the number honest, and a five-year rising line to back it.',
+        text: '96% of exams at 3+, 78% at 4–5, with a required-exam policy, so every AP student is counted, and a five-year rising line to back it.',
       },
       {
         label: 'A heavy caseload',
@@ -710,12 +714,12 @@ export const covenantDay: CollegeSupportProgram = {
         text: 'Bold marks on two overlapping multi-year lists let you verify where students enrolled, not just where they were accepted.',
       },
       {
-        label: 'The ceiling is real but episodic',
+        label: 'Top-college enrollments vary by class',
         text: 'Dartmouth, Penn and Duke enrollments in the current window; Stanford/MIT/Princeton belong to earlier windows. The dependable strength is NC publics and the Christian-college network.',
       },
       {
         label: 'Process disclosure is thin',
-        text: 'No counseling timeline, no platform named, no essay or application programming published — the model rides on the director’s relationships.',
+        text: 'The school does not publish a counseling timeline, name a platform, or describe any essay or application programs. Its approach rests on the director’s relationships.',
       },
     ],
     checklist: [

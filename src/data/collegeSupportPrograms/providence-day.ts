@@ -635,7 +635,7 @@ export const providenceDay: CollegeSupportProgram = {
       },
       {
         kind: 'gap',
-        text: 'The school publishes no comparison of how hard it grades against local public schools, and no outside group checks its grades. The quintile table and the rule that AP exams are required answer the question indirectly. A direct comparison of grade inflation is not published.',
+        text: 'The school does not publish a direct comparison of its grading, or of grade inflation, with local public schools. No outside group checks its grades. The quintile table and the required AP exams help answer the question indirectly.',
       },
       {
         kind: 'verify',
@@ -732,7 +732,7 @@ export const providenceDay: CollegeSupportProgram = {
       'The school named these six workstreams on its guidance page until its 2026 site rebuild. Family programs add grade-level college coffees, “Paying for College” and “Advice on College Scholarships and Aid”. There is also a program on understanding PSAT scores, a Senior Application Workshop and a Gap Year Fair in winter. Athletic-recruiting and arts-in-college sessions run in alternating years.',
     reach: [
       '**~150** college reps hosted annually, especially in the fall travel season',
-      '**50+** campuses visited each year; the Director says the team has “almost 100 years of combined experience”',
+      '**50+** campuses visited each year; the Director says the team has almost 100 years of combined experience',
       'SCOIR · the data-rich annual profile · CEEB **340687** · reps are met even when no students sign up',
     ],
     flags: [
@@ -742,7 +742,7 @@ export const providenceDay: CollegeSupportProgram = {
       },
       {
         kind: 'gap',
-        text: 'The office leaves four things unpublished. It gives no promise that every application is formally reviewed before it is sent. It states no written Early Decision / Early Action strategy and no position on test-optional applying. And it gives no FAFSA/CSS Profile timelines beyond its general “Paying for College” sessions.',
+        text: 'Four things are worth asking the office, because the school does not publish them. Is every application formally reviewed before it is sent? Is there a written Early Decision / Early Action strategy? What is its position on test-optional applying? And what are the FAFSA/CSS Profile timelines, beyond the general “Paying for College” sessions?',
       },
     ],
     sources: [
@@ -761,7 +761,7 @@ export const providenceDay: CollegeSupportProgram = {
     headline:
       'All eight Ivies appear on the 2023–2026 acceptance list, and all eight are bolded, meaning more than one graduate from the Classes of 2023–2026 enrolled there.',
     subhead:
-      'The Class of 2026 — 176 graduates — enrolled at 77 colleges in 24 states, and 70% of its Early Decision applicants were accepted. The profile says 100% of graduates attend four-year colleges, yet the 2023–2026 list bolds Central Piedmont Community College, meaning more than one graduate from the Classes of 2023–2026 enrolled there. Here the 383-institution list is scored against current U.S. News tiers.',
+      'The Class of 2026 — 176 graduates — enrolled at 77 colleges in 24 states, and 70% of its Early Decision applicants were accepted. The school’s profile says 100% of graduates attend four-year colleges. But the 2023–2026 list bolds Central Piedmont Community College, meaning more than one graduate from the Classes of 2023–2026 enrolled there. This card sorts the 383-institution list by current U.S. News tiers.',
     stats: [
       { value: '100%', label: 'of graduates attend four-year colleges or universities' },
       { value: '8 of 8', label: 'Ivy League — every one bolded: more than one graduate enrolled' },
@@ -940,13 +940,13 @@ export const providenceDay: CollegeSupportProgram = {
         title: 'Lever 1 — Build the spike',
         glyph: '◆',
         items: [
-          '**Global Studies Diploma** — “the first of its kind in the country”. It begins in 9th grade and requires a world language all four years. It also requires globally focused courses, a cross-cultural experience and a personal portfolio. The final course, the Advanced Global Leadership Capstone, ends in a long research paper. The course catalog lists it as Global Leadership (Advanced). **375 graduates since 2007**, 23 in the Class of 2026 alone.',
+          '**Global Studies Diploma** — the school calls it the first of its kind in the country. It begins in 9th grade and requires a world language all four years. It also requires globally focused courses, a cross-cultural experience and a personal portfolio. The final course, the Advanced Global Leadership Capstone, ends in a long research paper. The course catalog lists it as Global Leadership (Advanced). **375 graduates since 2007**, 23 in the Class of 2026 alone.',
           '**Diploma in Entrepreneurial Studies** — new for 2026, part of IDEAS@PD (Innovation, Design, Entrepreneurship, Analytics, Sustainability), with business partners. Students can earn job certificates in 3D printing (Stratasys) and green building (LEED). The school says an entrepreneurship micro-credential is coming.',
           '**Required 30-hour Senior Project internship** — every student must complete it to graduate, so every graduate leaves with documented work experience. The school deliberately has no community-service requirement.',
           '**Recruiting & arts tracks** — “Facts About Athletic Recruiting” and “Studying the Arts in College” sessions run in alternating years. The Class of 2026 sent 31 student-athletes to college sport, 13 at Division I.',
         ],
         note:
-          'The 2026–27 Course of Study lists the Entrepreneurial Studies Diploma\'s requirements: 5.5 credits (Social or Global Entrepreneurship, AP Business with Personal Finance, 3.5 credits of IDEAS electives and the senior capstone). It also requires one external internship, two extension experiences and a final business plan defended before a panel. How many students have earned it is not published. Global Studies, by contrast, publishes its count of 375 graduates.',
+          'The 2026–27 Course of Study lists the Entrepreneurial Studies Diploma\'s requirements: 5.5 credits (Social or Global Entrepreneurship, AP Business with Personal Finance, 3.5 credits of IDEAS electives and the senior capstone). It also requires one external internship, two extension experiences and a final business plan defended before a panel. The school does not publish how many students have earned it. For Global Studies, the school counts 375 graduates.',
       },
       {
         title: 'Lever 2 — What the school brings',
@@ -982,7 +982,7 @@ export const providenceDay: CollegeSupportProgram = {
     headline:
       'No class rank — a published quintile table gives colleges rank-like context without pitting classmates against each other, so several students can present as top candidates.',
     subhead:
-      'It is also the most revealing and honest table the school prints. A 338-point SAT gap between the top and bottom fifths shows a large class with a wide range of students, not one that is elite all the way through.',
+      'It is also a very open table. A 338-point SAT gap between the top and bottom fifths shows a large class with a wide range of students, not only top scorers.',
     scoreTables: [
       {
         title: 'SAT score percentiles',
@@ -1023,7 +1023,7 @@ export const providenceDay: CollegeSupportProgram = {
     support: [
       {
         label: 'Learning Specialists at every division',
-        text: 'Two are dedicated to the Upper School (Sarah Ramsden, Emily Young), working alongside school counselors Michele Mobley and Marissa Kohn. The published role is helping students “become successful learners and self-advocates”.',
+        text: 'Two are dedicated to the Upper School (Sarah Ramsden, Emily Young), working alongside school counselors Michele Mobley and Marissa Kohn. The school says their role is to help students become successful learners and self-advocates.',
       },
       {
         label: 'Why it matters',
@@ -1055,7 +1055,7 @@ export const providenceDay: CollegeSupportProgram = {
       },
       {
         kind: 'gap',
-        text: 'No breakdown of outcomes BY quintile is published. The table gives inputs (GPA, SAT, ACT per fifth) but never says where the middle and bottom fifths actually enroll. That is the single biggest gap in a profile that otherwise shares unusually much.',
+        text: 'The school does not publish college outcomes by quintile. The table gives the GPA, SAT and ACT for each fifth, but not where the middle and bottom fifths enroll. That is the main thing to ask about, since the profile otherwise shares unusually much.',
       },
     ],
     sources: [

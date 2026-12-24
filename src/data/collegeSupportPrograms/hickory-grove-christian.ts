@@ -372,11 +372,11 @@ export const hickoryGroveChristian: CollegeSupportProgram = {
     depth: [
       {
         label: 'A broad AP catalog',
-        text: 'The school advertises **17 AP courses, among them the AP Capstone track** (AP Seminar + AP Research). The 2026–27 profile names 13 by title. Calculus BC and Psychology are no longer printed, and Human Geography is back. The 2023 profile named 17, covering every title any edition has printed. So which of them run varies from year to year.',
+        text: 'The school says it offers **17 AP courses, among them the AP Capstone track** (AP Seminar + AP Research). The 2026–27 profile names 13 by title, without Calculus BC and Psychology and with Human Geography back on the list. The 2023 profile named 17. So which ones run varies from year to year.',
       },
       {
         label: 'Real depth in the scores',
-        text: '**14 students earned a 5 on one or more AP exams in May 2026** (38 a 4, 50 a 3) — these are students-scoring-X counts, which overlap, not a per-exam distribution the school does not publish. Its home page and High School page also give an **84% AP exam pass rate across all subjects**, with no year or exam count.',
+        text: '**14 students earned a 5 on one or more AP exams in May 2026** (38 a 4, 50 a 3). A student can be in more than one of these groups, and the school does not publish results exam by exam. The school also gives an **84% AP exam pass rate across all subjects**, without a year or an exam count.',
       },
       {
         label: 'Dual enrollment beyond AP',
@@ -387,7 +387,7 @@ export const hickoryGroveChristian: CollegeSupportProgram = {
     trust: [
       {
         label: 'Weighted, and does not rank',
-        text: 'The school **does not rank students** (verbatim, both profiles). GPA averages regular and weighted courses together on a 4.0 base.',
+        text: 'The school **does not rank students**. GPA averages regular and weighted courses together on a 4.0 base.',
       },
       {
         label: 'The weighting was halved mid-2024',
@@ -558,7 +558,7 @@ export const hickoryGroveChristian: CollegeSupportProgram = {
   /* -------------------------------------------------------- wholeClass ----- */
   wholeClass: {
     headline:
-      'The school publishes class means — not percentile distributions — and it says so: small tester counts (SAT n=45) are disclosed on the profile itself.',
+      'The school publishes class averages rather than percentiles, and its profile shows how many students tested (SAT n=45).',
     subhead:
       'Test scores are the Class of 2026’s, the same class as the newest acceptance list; the counted attendance split is the Class of 2025’s. Every table below is means, so none carries a percentile header.',
     scoreTables: [
@@ -587,7 +587,7 @@ export const hickoryGroveChristian: CollegeSupportProgram = {
     ],
     quintiles: [],
     gpaNote:
-      'No GPA distribution or quintile table is published — the school does not rank, and prints no GPA quantiles. The published grading scales (§transcript) are the entire GPA disclosure.',
+      'The school does not rank students or publish a GPA distribution or quintile table. For GPA, it publishes its grading scales, shown under The Transcript Colleges See.',
     support: [
       {
         label: 'Educational Support Services',
@@ -597,7 +597,7 @@ export const hickoryGroveChristian: CollegeSupportProgram = {
     middle: [
       {
         label: 'The list matches a broad class',
-        text: 'The three acceptance lists run from Bowdoin, Pomona, Georgia Tech and Boston University through the full NC public system. That includes Chapel Hill, NC State, Charlotte, Wilmington, Greensboro, Asheville and Pembroke. Christian colleges, HBCUs and community colleges (Central Piedmont, Cape Fear, Rowan-Cabarrus) appear too. That is the spread of a broad class, not one that is elite all the way through.',
+        text: 'The three acceptance lists run from Bowdoin, Pomona, Georgia Tech and Boston University through the full NC public system. That includes Chapel Hill, NC State, Charlotte, Wilmington, Greensboro, Asheville and Pembroke. Christian colleges, HBCUs and community colleges (Central Piedmont, Cape Fear, Rowan-Cabarrus) appear too. That is the spread of a broad class.',
       },
       {
         label: 'Non-4-year paths are real',
@@ -620,9 +620,9 @@ export const hickoryGroveChristian: CollegeSupportProgram = {
   /* ---------------------------------------------------------- verdict ------ */
   verdict: {
     headline:
-      'A college-prep school with a biblical worldview, a real AP-and-Capstone program and a growing record of awards. The small tester counts and the unpublished caseload are the two things a visit should probe.',
+      'A college-prep school with a biblical worldview, an AP-and-Capstone program and a growing record of awards. On a visit, ask about the small number of testers and how many seniors each counselor serves.',
     subhead:
-      'The AP catalog and the three-class acceptance record are the real strengths; the quantitative profile is thin by design (means, not distributions) and the counseling caseload is never stated.',
+      'The AP catalog and the three-class acceptance record are the main strengths. The school publishes averages rather than the full spread of scores, and it does not say how many seniors each counselor serves.',
     points: [
       {
         label: 'The AP story is real and broad',
@@ -641,7 +641,7 @@ export const hickoryGroveChristian: CollegeSupportProgram = {
         text: '158 institutions across the 2023, 2025 and 2026 lists — Bowdoin and Pomona at the top, 23 HBCUs, the full NC public system. But the lists do not mark where students enrolled, so they show acceptances, not enrollment.',
       },
       {
-        label: 'The quantitative profile is thin by design',
+        label: 'The school shares averages, not the full spread',
         text: 'The school publishes class averages based on small numbers of testers (SAT n=45). It publishes no percentile spread or GPA table, and it does not rank. So the shape of the class is not public.',
       },
     ],

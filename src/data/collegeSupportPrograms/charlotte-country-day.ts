@@ -565,14 +565,14 @@ export const charlotteCountryDay: CollegeSupportProgram = {
     merit: [
       { year: '2027', detail: '**4** Semifinalists — Finalists and Commended not yet announced' },
       { year: '2026', detail: '**6** Semifinalists · **5** Finalists · **13** Commended · 1 NMSC Special Scholarship (C.D. Spangler Foundation)' },
-      { year: '2025', detail: '**2** Semifinalists · **2** Finalists · **5** Commended — a conspicuous trough between two normal years', unconfirmed: true },
+      { year: '2025', detail: '**2** Semifinalists · **2** Finalists · **5** Commended — fewer Semifinalists and Finalists than the classes just before and after', unconfirmed: true },
       { year: '2024', detail: '**7** Semifinalists · **7** Finalists · **2** Commended · 1 Scholar, 1 College-Sponsored Scholar' },
       { year: '2022', detail: '**11** Semifinalists · **13** Commended' },
       { year: '2021', detail: '**9** Semifinalists · **8** Commended — 17 in the 97th percentile or above' },
       { year: '2018', detail: '**7** Semifinalists · **8** Commended' },
     ],
     meritNote:
-      'The Class of 2025 line is the school’s own published figure but sits three times below the classes on either side of it, so it is flagged rather than smoothed. Note also that Semifinalists are named each autumn of senior year, which is why the 2026–27 profile already carries the Class of 2027. College Board National Recognition Program counts are not published in any year.',
+      'The Class of 2025 numbers come from the school. It had about a third as many Semifinalists as the classes on either side. Semifinalists are named each autumn of senior year, which is why the 2026–27 profile already includes the Class of 2027. The school does not publish College Board National Recognition Program counts.',
     depth: [
       {
         label: 'Mathematics',
@@ -620,7 +620,7 @@ export const charlotteCountryDay: CollegeSupportProgram = {
       },
       {
         kind: 'gap',
-        text: 'No mandatory-AP-exam policy is published, so the 96% rests on an unstated denominator. The curriculum page says the exam “is the driver for the curriculum”, which implies a strong expectation but is not a stated requirement. AP Scholar counts have not been published since 2021.',
+        text: 'The school says the AP exam drives the curriculum, which suggests students are strongly expected to take it. It does not say whether the exam is required, or what share of AP students take it, so keep that in mind when you read the 96%. The school last published AP Scholar counts in 2021.',
       },
       {
         kind: 'verify',
@@ -730,7 +730,7 @@ export const charlotteCountryDay: CollegeSupportProgram = {
       },
       {
         kind: 'gap',
-        text: 'No count of campus visits made by counseling staff is published anywhere, and no named scholarship-search tool or database is described.',
+        text: 'The school does not publish how many campus visits its counselors make, and it does not name a scholarship-search tool or database.',
       },
     ],
     sources: [
@@ -772,7 +772,7 @@ export const charlotteCountryDay: CollegeSupportProgram = {
       'Recent: Jefferson, Jack Kent Cooke, QuestBridge, Ron Brown, Coca-Cola',
     ],
     scholarshipsNote:
-      'The Class of 2026 page gives two scholarship totals: $14.7 million+ in its summary and more than $14.8 million in its text. Treat the “34 Morehead-Cain recipients” figure with care. The College Counseling main page shows it next to Class of 2026 numbers. But the Class of 2026 had exactly one Morehead-Cain Scholar. The 34 is an all-time total, and the school never says what years it covers. Robertson Scholars and NC State Park Scholars appear only in the 2015–16 profile. They should not be shown as awards students win today.',
+      'The school gives two scholarship totals for the Class of 2026: $14.7 million+ and more than $14.8 million. Its main counseling page shows 34 Morehead-Cain recipients beside Class of 2026 numbers. The 34 is an all-time total, and the school does not say what years it covers. The Class of 2026 had exactly one Morehead-Cain Scholar. Robertson Scholars and NC State Park Scholars appear only in the 2015–16 profile, so do not read them as awards students win today.',
     flags: [
       {
         kind: 'verify',
@@ -803,7 +803,7 @@ export const charlotteCountryDay: CollegeSupportProgram = {
         glyph: '◆',
         items: [
           '**IB Diploma Programme** — the school’s profile calls it the **first school in North Carolina** to offer it, and its history page the first private school. **26 seniors in the Class of 2027** take the full diploma from junior year. Its five-year pass rate is 88%. For a student whose strengths do not fit the AP model, it is a second clear path to the hardest course load. It also has an Extended Essay built in.',
-          '**Senior Externship** — a January job-shadowing program that started in 2017. The school’s Beyond the Classroom page says it works with **175+ local employers across 20+ industries**, and elsewhere on the same page 100+ employers in 20 industries. In a recent year **136 seniors** were placed with 68 Charlotte-area employers. Most hosts were current and past parents and alumni.',
+          '**Senior Externship** — a January job-shadowing program that started in 2017. The school says it works with **175+ local employers across 20+ industries**, and also gives the numbers as 100+ employers in 20 industries. In a recent year **136 seniors** were placed with 68 Charlotte-area employers. Most hosts were current and past parents and alumni.',
           '**Science Outreach Program** — rising juniors and seniors work with science professors at local institutions on primary research over the summer, then present at the annual Science Symposium.',
           '**Weddington Farm** — a **330-acre living classroom** with crops, farm animals, beekeeping, mushroom farming and a ten-mile trail system. It is used for lessons in green farming, ecology and starting a business.',
           '**Special Olympics Mecklenburg County Spring Games** — the Upper School has paused classes for two days every April **since 1984** to host them. To an admissions office, a 40-year commitment by the whole school reads very differently than a service club.',
@@ -821,7 +821,7 @@ export const charlotteCountryDay: CollegeSupportProgram = {
           '**A substantial HBCU pipeline** — North Carolina A&T, Howard, Hampton and Clark Atlanta all enrolled Class of 2026 students. The list holds 20 HBCUs (historically Black colleges and universities), with Claflin new. Recent awards include a February One Scholarship and a Ron Brown Scholar.',
         ],
         note:
-          'The school does not publish its policy on reporting discipline. That policy would say whether, and how, Honor Council findings or suspensions reach the secondary school report (the form the school sends to colleges). The school lists NACAC membership, so this gap is a sharp question to ask on a tour.',
+          'The school does not publish its policy on reporting discipline. That policy would say whether, and how, Honor Council findings or suspensions reach the secondary school report (the form the school sends to colleges). The school is a member of NACAC, so this is a good question to ask on a tour.',
       },
     ],
     flags: [],
@@ -869,7 +869,7 @@ export const charlotteCountryDay: CollegeSupportProgram = {
       { label: 'Fifth', gpa: '3.012' },
     ],
     gpaNote:
-      'All five quintiles are the school’s own published figures — nothing is interpolated. Grades reflect work done at Country Day only, as of the end of junior year, for students with at least seven semesters at the school. The 2025–26 edition tied each fifth to a median SAT and ACT for the Class of 2025 (4.472/1470/33 down to 2.991/1110/24); the 2026–27 edition drops that pairing. From the Class of 2016 to the Class of 2025 the distribution stretched at both ends. The top-quintile mean rose from 4.198 to 4.540 while the bottom-quintile floor fell from 2.546 to 2.076.',
+      'All five quintiles are the school’s own figures. Grades reflect work done at Country Day only, as of the end of junior year, for students with at least seven semesters at the school. The 2025–26 edition tied each fifth to a median SAT and ACT for the Class of 2025 (4.472/1470/33 down to 2.991/1110/24); the 2026–27 edition drops that pairing. From the Class of 2016 to the Class of 2025 the distribution stretched at both ends. The top-quintile mean rose from 4.198 to 4.540 while the bottom-quintile floor fell from 2.546 to 2.076.',
     support: [
       {
         label: 'The Educational Resource Program',
@@ -881,7 +881,7 @@ export const charlotteCountryDay: CollegeSupportProgram = {
       },
       {
         label: 'Where it reaches the application',
-        text: 'Unusually, the ERP explicitly **“assists in requesting accommodations with the College Board, ACT, and IB”** — the hand-off into admissions testing is stated rather than left implicit.',
+        text: 'The ERP also **helps with requesting accommodations from the College Board, ACT and IB**, so its support carries over into admissions testing.',
       },
     ],
     middle: [
@@ -891,7 +891,7 @@ export const charlotteCountryDay: CollegeSupportProgram = {
       },
       {
         label: 'Community colleges published',
-        text: 'Cape Fear and Central Piedmont both appear on the acceptance list. Publishing them is a meaningful transparency signal.',
+        text: 'Cape Fear and Central Piedmont both appear on the acceptance list. Including them shows families a wider range of paths.',
       },
       {
         label: 'Non-traditional destinations',
@@ -901,7 +901,7 @@ export const charlotteCountryDay: CollegeSupportProgram = {
     flags: [
       {
         kind: 'gap',
-        text: 'The 2026–27 profile brings back a whole-class SAT and ACT middle 50%. But it does not say which class it covers or how many students took the tests. It also drops the 2025–26 edition’s medians for each fifth. The number of test-takers has never been published in any year. A range without a count shows a shape, but not how many students stand behind it.',
+        text: 'The 2026–27 profile brings back a whole-class SAT and ACT middle 50%. It does not say which class the range covers, so ask the school. It also no longer has the medians for each fifth that the 2025–26 edition gave. The school does not publish how many students took the tests in any year.',
       },
       {
         kind: 'gap',
@@ -924,7 +924,7 @@ export const charlotteCountryDay: CollegeSupportProgram = {
     headline:
       'A deep, stable office and an unusually open profile. The 2026–27 edition also brings back the whole-class SAT and ACT ranges it had dropped.',
     subhead:
-      'The strengths are structural and durable; the gaps are disclosure choices, which is exactly what a tour can put pressure on.',
+      'The strengths are built in and lasting. Some details are not published, and a tour is a good time to ask about them.',
     points: [
       {
         label: 'The profile gives readers useful context',
@@ -932,7 +932,7 @@ export const charlotteCountryDay: CollegeSupportProgram = {
       },
       {
         label: 'AP performance is high, improving and candidly disclosed',
-        text: '589 exams at 96% scoring 3+ and 87% at 4–5, up from 530 at 93%/74% a year earlier — published discipline by discipline, Fine Arts at 91%/61% rather than hidden.',
+        text: '589 exams at 96% scoring 3+ and 87% at 4–5, up from 530 at 93%/74% a year earlier. The school shares results subject by subject, including Fine Arts at 91%/61%.',
       },
       {
         label: 'The IB Diploma is a real structural differentiator',
@@ -947,7 +947,7 @@ export const charlotteCountryDay: CollegeSupportProgram = {
         text: 'Freshman Seminar and Scoir in 9th grade. PreACT and the Charlotte Area Case Studies mock committee in 10th. One-on-one meetings from the second semester of junior year. An essay workshop in August before senior year.',
       },
       {
-        label: 'The outcomes are honest across the whole distribution',
+        label: 'The outcomes cover the whole class',
         text: '70 destinations for 141 seniors across 24 states, DC and Canada, 55% public and 45% private. Community colleges are listed alongside Princeton and MIT. UNC–Chapel Hill admitted 32 of them. And a substantial HBCU pipeline, with students enrolling at four of them.',
       },
     ],

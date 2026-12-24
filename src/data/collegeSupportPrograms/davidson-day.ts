@@ -471,13 +471,13 @@ export const davidsonDay: CollegeSupportProgram = {
   },
   transcript: {
     headline:
-      'Davidson Day publishes how its grades work in full: the scale, the weighting, and an unusually clear list of what the GPA leaves out. But it publishes no AP exam results and no National Merit record at all.',
+      'Davidson Day publishes how its grades work in full: the scale, the weighting, and an unusually clear list of what the GPA leaves out. It does not publish AP exam results or a National Merit record.',
     subhead:
-      'The School Profile does the work test scores would otherwise do: full quality-point table, +0.5 Honors / +1.0 AP, a stated no-rank policy, and a three-point GPA distribution that discloses a 2.58 floor.',
+      'The School Profile gives colleges plenty to go on without test scores. It has a full quality-point table (+0.5 Honors / +1.0 AP), a no-rank policy, and the highest, median and lowest GPA, down to 2.58.',
     stats: [
       { value: '22', label: 'AP courses on the 2026–27 Profile’s offered list (the catalog lists 26)' },
       { value: 'Not published', label: 'AP exams sat, % scoring 3+, and exam policy' },
-      { value: 'No rank', label: '“Davidson Day does not rank its students”' },
+      { value: 'No rank', label: 'Davidson Day does not rank its students' },
       { value: '4.67 / 3.93 / 2.58', label: 'Class of 2027 GPA — highest, median, lowest' },
     ],
     // No merit ledger: the school publishes no National Merit record of any
@@ -508,7 +508,7 @@ export const davidsonDay: CollegeSupportProgram = {
       },
       {
         label: 'No rank → three summary points',
-        text: 'The Profile gives the Class of 2027 highest (4.67), median (3.93) and lowest (2.58) GPA, transfers excluded. There is no quintile or decile table, so the shape of the distribution stays hidden.',
+        text: 'The Profile gives the Class of 2027 highest (4.67), median (3.93) and lowest (2.58) GPA, transfers excluded. There is no quintile or decile table, so you cannot see how the rest of the class is spread out.',
       },
       {
         label: 'Unusually explicit exclusions',
@@ -526,15 +526,15 @@ export const davidsonDay: CollegeSupportProgram = {
       },
       {
         kind: 'gap',
-        text: 'No AP exam results of any kind are published. The school does not give the number of exams taken, the number of students, or the share scoring 3+. Nor does it say whether students in an AP course must take the exam. The course list tells you what a student may take. It says nothing about results.',
+        text: 'The school does not publish AP exam results: the number of exams taken, the number of students, or the share scoring 3+. It also does not say whether students in an AP course must take the exam. The course list tells you what a student may take, not how students score.',
       },
       {
         kind: 'gap',
-        text: 'No National Merit or College Board recognition record could be found in the school’s materials, its news feed, or National Merit Scholarship Corporation listings. Unpublished does not mean zero. In a class of ~50, a count of zero or just a few would be normal.',
+        text: 'The school does not publish National Merit or College Board recognition. That does not mean there is none. In a class of ~50, a count of zero or just a few would be normal.',
       },
       {
         kind: 'gap',
-        text: '“Most rigorous course load” is never defined. There is no stated AP maximum and no published rule for who may take AP. Nor does the school describe how it answers the Common App’s question on curriculum rigor (how demanding a student’s courses are).',
+        text: 'The school does not say which courses add up to its most demanding course load. It does not publish an AP maximum or a rule for who may take AP. It also does not say how it answers the Common App’s question on curriculum rigor (how demanding a student’s courses are).',
       },
     ],
     sources: [
@@ -547,7 +547,7 @@ export const davidsonDay: CollegeSupportProgram = {
     headline:
       'Two counselors for 184 Upper Schoolers — about 92 Upper School students and 25 seniors (Class of 2027) per counselor — with the office’s stated start point in 9th grade rather than junior year.',
     subhead:
-      'The small caseload is the believable part. What is missing is any written promise about what the office actually guarantees. It publishes no promise to review applications before they are sent, no stance on Early Decision or Early Action, and no process for recommendations.',
+      'The small caseload is a real plus. Some things are worth asking about, because the school does not publish them. They are whether applications are reviewed before they are sent, how the office views Early Decision or Early Action, and how recommendations work.',
     stats: [
       { value: '~92:1', label: 'Upper School students per counselor (computed — 184 ÷ 2)' },
       { value: '2', label: 'college counselors, plus a registrar' },
@@ -604,7 +604,7 @@ export const davidsonDay: CollegeSupportProgram = {
       'Final enrollment decision',
     ],
     mechanicsNote:
-      'Applications and materials are sent through Scoir. Note what that list leaves out. Teacher recommendations appear only as a step in Scoir. There is no published policy on how many, how teachers are asked, or how the office supports them.',
+      'Applications and materials are sent through Scoir. Teacher recommendations are a step in Scoir too. The school does not say how many a student needs, how teachers are asked, or how the office supports them.',
     reach: [
       '**80+** college reps hosted per year for a 184-student Upper School',
       '**~70** colleges at the co-hosted Lake Norman case-studies fair',
@@ -617,11 +617,11 @@ export const davidsonDay: CollegeSupportProgram = {
       },
       {
         kind: 'gap',
-        text: 'No grade-by-grade curriculum map is published. The live page carries no 9/10/11/12 breakdown — only “begins in 9th grade” plus the fall/spring event list, whose names map to grades only loosely.',
+        text: 'The school does not publish a counseling plan for each grade (9/10/11/12). It says counseling begins in 9th grade and lists fall and spring events, but the event names match grades only loosely.',
       },
       {
         kind: 'gap',
-        text: 'The office makes no published promise that it reads every application before it is sent. It states no approach to Early Decision / Early Action, and no count of counselor campus visits. A two-person office could well review everything. But it never says so in writing.',
+        text: 'The school does not say whether the office reads every application before it is sent. It also does not publish its approach to Early Decision / Early Action, or how many campuses its counselors visit. A two-person office could well review everything, so it is worth asking.',
       },
     ],
     sources: [
@@ -664,7 +664,7 @@ export const davidsonDay: CollegeSupportProgram = {
       'USAFA swimming signing (Matthew Doty)',
     ],
     scholarshipsNote:
-      'The $7.9M uses the school’s own word, “offered”, not accepted. So it includes awards from colleges no student attended. The school does not publish how many students received merit awards, the median award, or the accepted total. Morehead-Cain, Robertson, QuestBridge and ROTC results are also unpublished.',
+      'The $7.9M is what colleges offered, not what students accepted. So it includes awards from colleges no student attended. The school does not publish how many students received merit awards, the median award, or the accepted total. Morehead-Cain, Robertson, QuestBridge and ROTC results are also unpublished.',
     flags: [
       {
         kind: 'gap',
@@ -682,9 +682,9 @@ export const davidsonDay: CollegeSupportProgram = {
 
   edge: {
     headline:
-      'The spike-building machinery is substantial: real permitted archaeology abroad, and a Global Studies Diploma that sends a second transcript and profile to colleges.',
+      'Students here have real ways to stand out: permitted archaeology abroad, and a Global Studies Diploma that sends a second transcript and profile to colleges.',
     subhead:
-      'What the school cannot offer is a well-known name. So what it can control is the Profile itself, the number of college rep visits, and access to counselors.',
+      'The school may not have a widely known name. What it can control is the Profile itself, the number of college rep visits, and access to counselors.',
     levers: [
       {
         title: 'Lever 1 — Build the spike',
@@ -705,10 +705,10 @@ export const davidsonDay: CollegeSupportProgram = {
           '**The School Profile as an instrument** — the strongest lever here, and well done. It is four pages, current and linked in public. It gives the full grading scale and weighting, what the GPA leaves out, and the Class of 2027 GPA range. It also has a course grid, with courses not offered marked. Then come graduation requirements, the Honor Code and the five-year acceptance list. A reader who has never been to Davidson, NC, can understand a student without relying on test scores or rank. That is exactly the job the Profile has to do.',
           '**Integrity signaling** — the Honor Code is published word for word. The school holds the usual memberships in groups that set ethics rules for college admissions: NACAC, SACAC and ACCIS. It also belongs to SACS, SAIS, NAIS, NCAIS, NCISAA, the Educational Records Bureau (ERB) and College Board.',
           '**Regional co-hosting** — each spring Davidson Day and Cannon School co-host the Lake Norman Area College Admissions Case Studies Program and College Fair. Families act as a mock admissions committee. They read real files with the details changed.',
-          '**Proximity, not partnership** — Davidson College is one mile away and appears on the acceptance list. But the school publishes no deal for dual enrollment, course access or preferred admission. Being close is a fact, not a documented path from one to the other.',
+          '**Proximity, not partnership** — Davidson College is one mile away and appears on the acceptance list. But the school publishes no deal for dual enrollment, course access or preferred admission. So being close does not mean there is a set path from one to the other.',
         ],
         note:
-          'The discipline-reporting half of integrity signaling is not disclosed. The school does not say whether suspensions or honor-code violations go on the secondary school report it sends colleges. Nor does it say how a student may explain an incident.',
+          'The school does not say whether suspensions or honor-code violations go on the secondary school report it sends colleges. It also does not say how a student may explain an incident.',
       },
     ],
     flags: [
@@ -732,7 +732,7 @@ export const davidsonDay: CollegeSupportProgram = {
 
   wholeClass: {
     headline:
-      'Davidson Day has published no SAT or ACT scores since its 2020–21 profile — the current one says “due to the popularity of test-optional policies, we will not be providing the testing profiles for the Class of 2027”.',
+      'Davidson Day has not published SAT or ACT scores since its 2020–21 profile. The school says it is not sharing them for the Class of 2027 because test-optional policies are so popular.',
     subhead:
       'What remains is a three-point GPA disclosure, a genuinely staffed Learning Enrichment Center, and an acceptance list broad enough to show the middle of the class is served.',
     // Last published scores: the 2020–21 profile. See source-material/
@@ -759,7 +759,7 @@ export const davidsonDay: CollegeSupportProgram = {
           { label: 'ACT composite — Class of 2020', values: ['—', '22', '—', '29', '—', '24'] },
         ],
         note:
-          'From the same profile: 43 students in the Class of 2021 and 51 in the Class of 2020 took the ACT. Every profile since has withheld testing data.',
+          'From the same profile: 43 students in the Class of 2021 and 51 in the Class of 2020 took the ACT. The school’s profiles since then have not included testing data.',
       },
     ],
     gpaTitle: 'GPA distribution',
@@ -767,7 +767,7 @@ export const davidsonDay: CollegeSupportProgram = {
     quintiles: [
       { label: 'Highest', gpa: '4.67', detail: 'on a scale where APs add a full point' },
       { label: 'Median', gpa: '3.93', detail: 'the midpoint — no mean is published' },
-      { label: 'Lowest', gpa: '2.58', detail: 'the school discloses its floor' },
+      { label: 'Lowest', gpa: '2.58', detail: 'the lowest GPA in the class' },
     ],
     gpaNote:
       'Three summary points are all the school shares. There is no table splitting the class into fifths or tenths. So an admissions reader learns the range and the midpoint, but nothing about the shape. The reader cannot see how tightly the class bunches, how many sit above 4.0, or where the 25th percentile falls. Still, publishing a 2.58 low beside a 4.67 high is a choice to be open.',
@@ -782,7 +782,7 @@ export const davidsonDay: CollegeSupportProgram = {
       },
       {
         label: 'Where it stops',
-        text: 'The school’s pages never say whether the LEC writes or manages accommodations. They also do not say how those would carry over to College Board / ACT testing or to college disability services. The services are well documented. Any hand-off into the application process is not.',
+        text: 'The school describes the LEC’s services well. It does not say whether the LEC writes or manages accommodations. It also does not say how those would carry over to College Board / ACT testing or to college disability services.',
       },
     ],
     middle: [
@@ -802,7 +802,7 @@ export const davidsonDay: CollegeSupportProgram = {
     flags: [
       {
         kind: 'gap',
-        text: 'For every class after 2021, all SAT and ACT data is withheld — means, ranges, and even the number of testers. The count of testers is as revealing as the scores, since it shows whether a class is testing at all; neither is available. This is a disclosure decision tied to test-optional admissions, not a signal about how students score.',
+        text: 'The school does not publish SAT or ACT data for any class after 2021. That includes means, ranges and the number of testers, which would show how much of a class is testing. The choice is tied to test-optional admissions. It is not a sign of how students score.',
       },
       {
         kind: 'gap',
@@ -823,12 +823,12 @@ export const davidsonDay: CollegeSupportProgram = {
 
   verdict: {
     headline:
-      'A small, program-rich school whose strengths are process, access and spike-building — and whose weakness is disclosure.',
+      'A small, program-rich school whose strengths are process, access and helping students stand out. It publishes few results, so plan to ask.',
     subhead:
-      'Every verdict point below is about what the school does. A family that evaluates schools on published outcome metrics will find few of them here, which puts the burden of verification on the tour.',
+      'Every verdict point below is about what the school does. If published results matter to your family, you will find few of them here, so the tour is the time to ask.',
     points: [
       {
-        label: 'The spike machinery is real and credited',
+        label: 'Real, recognized research that helps students stand out',
         text: 'AFAR is not a service trip. Students dug under permit at Cahal Pech with the BVAR project. AFAR worked there for 20 seasons, through 2026. The Belize dig moves to Baking Pot in 2027. The 2026–27 profile lists four countries, each with a start year; the 2027 schedule names three. Students publish and present at conferences, and the program’s history appears in a peer-reviewed journal.',
       },
       {
@@ -837,7 +837,7 @@ export const davidsonDay: CollegeSupportProgram = {
       },
       {
         label: 'The caseload is genuinely small, and starts in 9th grade',
-        text: 'Two counselors for 184 Upper Schoolers (~92:1, ~25:1 at senior level) makes the “individualized” language credible rather than promotional.',
+        text: 'There are two counselors for 184 Upper Schoolers (~92:1, ~25:1 at senior level). That fits the individualized counseling the school describes.',
       },
       {
         label: 'The Profile does the work test scores would',
