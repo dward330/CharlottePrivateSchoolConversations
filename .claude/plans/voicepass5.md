@@ -5,7 +5,7 @@ status: implemented
 phases: 2
 created: 2026-12-24
 branch: feat/voicepass5
-prs: []
+prs: [644]
 ---
 
 # Speak with the school, batch 5 of 5 — Clubs, Admissions, Courses, the smaller areas and footer lines
