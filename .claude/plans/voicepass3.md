@@ -1,7 +1,7 @@
 ---
 name: voicepass3
 title: Speak with the school, batch 3 of 5 — The Arts and Sports
-status: in-progress
+status: english-done
 phases: 2
 created: 2026-12-24
 branch: feat/voicepass3
@@ -96,3 +96,27 @@ As in `voicepass.md`, plus:
 - **`check:live`** fails as expected until Phase 2, only in this batch's overlays.
 - **Browser:** every change was found on its page and in the Compare tooltips, with no overflow or script error.
 - **`check:metrics`** fails on files this batch does not touch, exactly as it did for batch 2.
+- **Stale entries before Phase 2:** 196 per locale.
+
+### Adversarial review 2026-12-24
+
+| Pass | Found | Confirmed | Rejected | Fixed | Declined |
+|---|--:|--:|--:|--:|--:|
+| 1 | 12 | 12 | 0 | 12 | 0 |
+| 2 (on the pass-1 fixes) | 4 | 4 | 0 | 4 | 0 |
+| 3 (on the pass-2 fixes) | 2, plus 1 of our own | 3 | 0 | 3 | 0 |
+| 4 (on the pass-3 fixes) | 0 | 0 | 0 | 0 | 0 |
+
+Pass 1, all fixed: (1) Davidson Day's "not where they were admitted" against its own acceptance list; (2) Country
+Day's orchestra ratings said to be unpublished, though the school's news story gives them; (3) "some of these
+teams" wrongly took in girls basketball (Davidson Day); (4) a note about a dead 2021 page (Trinity); (5) a label
+that no longer fit its text (Trinity); (6) an unclear "they" and two lost periods (Charlotte Prep, Course
+Offerings); (7) three Gaston Day lines not credited to the school as Compare does; (8) "Not found" labels
+(Davidson Day); (9) "we can name" (Davidson Day); (10) "confirmed" in a headline (Providence Day); (11) a second
+quoted "Set Builds" (Providence Day); (12) the five rewordings recorded.
+
+Pass 2, all fixed: (1) Country Day's music subhead still said no results are published; (2) the Chamber Orchestra
+added to its ensemble board; (3) the `apply.mjs` note; (4) the mild count.
+
+Pass 3, all fixed: (1) V3780 removed from `mild.json`; (2) the new board row added to the review file; (3) the
+board note counts 15, AP Music Theory included.
