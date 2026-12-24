@@ -1,0 +1,1095 @@
+{
+  "topic": "transportation",
+  "lang": "bn",
+  "generated": "i18n_extract.mjs",
+  "note": "Translate each `text` into `t`. Leave `of` and `at` untouched — they are how the overlay is rebuilt and drift-checked.",
+  "strings": [
+    {
+      "text": "Getting to school at Charlotte Country Day: buses run from Myers Park, Charlotte Country Club and Sugar Creek, and a shuttle links the Cannon and Bissell campuses. A late activity bus leaves at 5:15 pm.",
+      "of": "2f442a4e",
+      "at": [
+        "charlotte-country-day:lead.strong"
+      ],
+      "t": "Charlotte Country Day-তে যাতায়াত: Myers Park, Charlotte Country Club ও Sugar Creek থেকে বাস চলে, আর একটি শাটল Cannon ও Bissell ক্যাম্পাসকে যুক্ত করে। কার্যক্রমের জন্য দেরির বাস ছাড়ে 5:15 p.m.-এ।"
+    },
+    {
+      "text": "Registration opens online in May, and the deadline for 2026–27 was June 5. Seats on neighborhood routes go first come, first served.",
+      "of": "391bcd79",
+      "at": [
+        "charlotte-country-day:lead.muted"
+      ],
+      "t": "নিবন্ধন মে মাসে অনলাইনে শুরু হয়, আর 2026–27-এর শেষ তারিখ ছিল 5 জুন। পাড়ার রুটগুলোর আসন আগে এলে আগে পাবেন ভিত্তিতে দেওয়া হয়।"
+    },
+    {
+      "text": "bus routes on the schedule",
+      "of": "401ec852",
+      "at": [
+        "charlotte-country-day:stats[0].label"
+      ],
+      "t": "সময়সূচিতে থাকা বাস রুট"
+    },
+    {
+      "text": "6 morning and 6 afternoon, each with a time at every stop",
+      "of": "6f89d29d",
+      "at": [
+        "charlotte-country-day:stats[0].note"
+      ],
+      "t": "সকালে 6টি ও বিকেলে 6টি, প্রতিটি স্টপের সময়সহ"
+    },
+    {
+      "text": "round trip from Myers Park/Cornwell",
+      "of": "00295d4b",
+      "at": [
+        "charlotte-country-day:stats[1].label"
+      ],
+      "t": "Myers Park/Cornwell থেকে যাওয়া-আসা"
+    },
+    {
+      "text": "2026–27 fee for a full year of morning and afternoon rides",
+      "of": "03fa3bac",
+      "at": [
+        "charlotte-country-day:stats[1].note"
+      ],
+      "t": "সকাল ও বিকেলে পুরো বছরের যাতায়াতের 2026–27 ফি"
+    },
+    {
+      "text": "5:15 pm",
+      "of": "237cee7f",
+      "at": [
+        "charlotte-country-day:stats[2].value",
+        "charlotte-country-day:late.entries[2].chip.when"
+      ],
+      "t": "5:15 p.m."
+    },
+    {
+      "text": "late activity bus",
+      "of": "b4e95720",
+      "at": [
+        "charlotte-country-day:stats[2].label"
+      ],
+      "t": "কার্যক্রমের জন্য দেরির বাস"
+    },
+    {
+      "text": "leaves Bissell Campus, reaching Cornwell Center at 5:55 pm",
+      "of": "1efbb07b",
+      "at": [
+        "charlotte-country-day:stats[2].note"
+      ],
+      "t": "Bissell Campus থেকে ছেড়ে 5:55 p.m.-এ Cornwell Center-এ পৌঁছায়"
+    },
+    {
+      "text": "June 5",
+      "of": "8cd3e13e",
+      "at": [
+        "charlotte-country-day:stats[3].value",
+        "charlotte-country-day:signup.entries[1].chip.when"
+      ],
+      "t": "5 জুন"
+    },
+    {
+      "text": "registration deadline",
+      "of": "d7c325fc",
+      "at": [
+        "charlotte-country-day:stats[3].label"
+      ],
+      "t": "নিবন্ধনের শেষ তারিখ"
+    },
+    {
+      "text": "for 2026–27; online registration opens in May",
+      "of": "90266452",
+      "at": [
+        "charlotte-country-day:stats[3].note"
+      ],
+      "t": "2026–27-এর জন্য; অনলাইন নিবন্ধন মে মাসে শুরু হয়"
+    },
+    {
+      "text": "All 12 routes, six in the morning and six in the afternoon, with the time at every stop. Buses serve Myers Park, Charlotte Country Club and Sugar Creek, and stop at both campuses.",
+      "of": "81468e18",
+      "at": [
+        "charlotte-country-day:routes.headline"
+      ],
+      "t": "মোট 12টি রুট, সকালে ছয়টি ও বিকেলে ছয়টি, প্রতিটি স্টপের সময়সহ। বাসগুলো Myers Park, Charlotte Country Club ও Sugar Creek-এ যায় এবং দুই ক্যাম্পাসেই থামে।"
+    },
+    {
+      "text": "Morning routes",
+      "of": "be147ebf",
+      "at": [
+        "charlotte-country-day:routes.groups[0].name"
+      ],
+      "t": "সকালের রুট"
+    },
+    {
+      "text": "Route #1",
+      "of": "1a61085e",
+      "at": [
+        "charlotte-country-day:routes.groups[0].rows[0].name"
+      ],
+      "t": "রুট #1"
+    },
+    {
+      "text": "7:20 am",
+      "of": "d0b16d9c",
+      "at": [
+        "charlotte-country-day:routes.groups[0].rows[0].stops[0].time",
+        "charlotte-country-day:routes.groups[0].rows[1].stops[1].time",
+        "charlotte-country-day:routes.groups[0].rows[4].stops[2].time",
+        "charlotte-country-day:late.entries[0].chip.when"
+      ],
+      "t": "7:20 a.m."
+    },
+    {
+      "text": "7:50 am",
+      "of": "a9b437c9",
+      "at": [
+        "charlotte-country-day:routes.groups[0].rows[0].stops[1].time",
+        "charlotte-country-day:routes.groups[0].rows[1].stops[3].time",
+        "charlotte-country-day:routes.groups[0].rows[4].stops[4].time"
+      ],
+      "t": "7:50 a.m."
+    },
+    {
+      "text": "Route #2",
+      "of": "196106cb",
+      "at": [
+        "charlotte-country-day:routes.groups[0].rows[1].name"
+      ],
+      "t": "রুট #2"
+    },
+    {
+      "text": "7:05 am",
+      "of": "dae0fe87",
+      "at": [
+        "charlotte-country-day:routes.groups[0].rows[1].stops[0].time"
+      ],
+      "t": "7:05 a.m."
+    },
+    {
+      "text": "7:35 am",
+      "of": "105516da",
+      "at": [
+        "charlotte-country-day:routes.groups[0].rows[1].stops[2].time",
+        "charlotte-country-day:routes.groups[0].rows[4].stops[3].time"
+      ],
+      "t": "7:35 a.m."
+    },
+    {
+      "text": "Route #3",
+      "of": "18610538",
+      "at": [
+        "charlotte-country-day:routes.groups[0].rows[2].name"
+      ],
+      "t": "রুট #3"
+    },
+    {
+      "text": "7:10 am",
+      "of": "e0c93fdd",
+      "at": [
+        "charlotte-country-day:routes.groups[0].rows[2].stops[0].time"
+      ],
+      "t": "7:10 a.m."
+    },
+    {
+      "text": "7:25 am",
+      "of": "1f19b445",
+      "at": [
+        "charlotte-country-day:routes.groups[0].rows[2].stops[1].time",
+        "charlotte-country-day:routes.groups[0].rows[3].stops[0].time"
+      ],
+      "t": "7:25 a.m."
+    },
+    {
+      "text": "7:45 am",
+      "of": "31766aab",
+      "at": [
+        "charlotte-country-day:routes.groups[0].rows[2].stops[2].time",
+        "charlotte-country-day:routes.groups[0].rows[3].stops[1].time",
+        "charlotte-country-day:routes.groups[0].rows[5].stops[2].time"
+      ],
+      "t": "7:45 a.m."
+    },
+    {
+      "text": "Route #4",
+      "of": "1f61103d",
+      "at": [
+        "charlotte-country-day:routes.groups[0].rows[3].name"
+      ],
+      "t": "রুট #4"
+    },
+    {
+      "text": "Route #5",
+      "of": "1e610eaa",
+      "at": [
+        "charlotte-country-day:routes.groups[0].rows[4].name"
+      ],
+      "t": "রুট #5"
+    },
+    {
+      "text": "6:45 am",
+      "of": "08435fbc",
+      "at": [
+        "charlotte-country-day:routes.groups[0].rows[4].stops[0].time"
+      ],
+      "t": "6:45 a.m."
+    },
+    {
+      "text": "7:00 am",
+      "of": "0c2d6c4e",
+      "at": [
+        "charlotte-country-day:routes.groups[0].rows[4].stops[1].time"
+      ],
+      "t": "7:00 a.m."
+    },
+    {
+      "text": "Route #6",
+      "of": "1d610d17",
+      "at": [
+        "charlotte-country-day:routes.groups[0].rows[5].name"
+      ],
+      "t": "রুট #6"
+    },
+    {
+      "text": "7:15 am",
+      "of": "94db6234",
+      "at": [
+        "charlotte-country-day:routes.groups[0].rows[5].stops[0].time"
+      ],
+      "t": "7:15 a.m."
+    },
+    {
+      "text": "7:30 am",
+      "of": "8f2c25ab",
+      "at": [
+        "charlotte-country-day:routes.groups[0].rows[5].stops[1].time"
+      ],
+      "t": "7:30 a.m."
+    },
+    {
+      "text": "Afternoon routes",
+      "of": "bd4efd87",
+      "at": [
+        "charlotte-country-day:routes.groups[1].name"
+      ],
+      "t": "বিকেলের রুট"
+    },
+    {
+      "text": "Route #7",
+      "of": "1c610b84",
+      "at": [
+        "charlotte-country-day:routes.groups[1].rows[0].name"
+      ],
+      "t": "রুট #7"
+    },
+    {
+      "text": "3:00 pm",
+      "of": "436af2cf",
+      "at": [
+        "charlotte-country-day:routes.groups[1].rows[0].stops[0].time"
+      ],
+      "t": "3:00 p.m."
+    },
+    {
+      "text": "3:15 pm",
+      "of": "3333aba5",
+      "at": [
+        "charlotte-country-day:routes.groups[1].rows[0].stops[1].time"
+      ],
+      "t": "3:15 p.m."
+    },
+    {
+      "text": "3:25 pm",
+      "of": "0af601bc",
+      "at": [
+        "charlotte-country-day:routes.groups[1].rows[0].stops[2].time"
+      ],
+      "t": "3:25 p.m."
+    },
+    {
+      "text": "3:40 pm",
+      "of": "9030d603",
+      "at": [
+        "charlotte-country-day:routes.groups[1].rows[0].stops[3].time"
+      ],
+      "t": "3:40 p.m."
+    },
+    {
+      "text": "Route #8",
+      "of": "1360fd59",
+      "at": [
+        "charlotte-country-day:routes.groups[1].rows[1].name"
+      ],
+      "t": "রুট #8"
+    },
+    {
+      "text": "3:20 pm",
+      "of": "041d3c75",
+      "at": [
+        "charlotte-country-day:routes.groups[1].rows[1].stops[0].time",
+        "charlotte-country-day:routes.groups[1].rows[2].stops[0].time",
+        "charlotte-country-day:routes.groups[1].rows[3].stops[0].time",
+        "charlotte-country-day:routes.groups[1].rows[4].stops[0].time",
+        "charlotte-country-day:routes.groups[1].rows[5].stops[0].time"
+      ],
+      "t": "3:20 p.m."
+    },
+    {
+      "text": "3:30 pm",
+      "of": "9384f832",
+      "at": [
+        "charlotte-country-day:routes.groups[1].rows[1].stops[1].time",
+        "charlotte-country-day:routes.groups[1].rows[2].stops[1].time",
+        "charlotte-country-day:routes.groups[1].rows[3].stops[1].time",
+        "charlotte-country-day:routes.groups[1].rows[4].stops[1].time",
+        "charlotte-country-day:routes.groups[1].rows[5].stops[1].time",
+        "charlotte-country-day:carpool.cells[6].value"
+      ],
+      "t": "3:30 p.m."
+    },
+    {
+      "text": "3:45 pm",
+      "of": "646e8902",
+      "at": [
+        "charlotte-country-day:routes.groups[1].rows[1].stops[2].time",
+        "charlotte-country-day:routes.groups[1].rows[2].stops[2].time",
+        "charlotte-country-day:routes.groups[1].rows[5].stops[2].time"
+      ],
+      "t": "3:45 p.m."
+    },
+    {
+      "text": "3:55 pm",
+      "of": "0abdbd01",
+      "at": [
+        "charlotte-country-day:routes.groups[1].rows[1].stops[3].time"
+      ],
+      "t": "3:55 p.m."
+    },
+    {
+      "text": "Route #9",
+      "of": "1260fbc6",
+      "at": [
+        "charlotte-country-day:routes.groups[1].rows[2].name"
+      ],
+      "t": "রুট #9"
+    },
+    {
+      "text": "Route #10",
+      "of": "f4c0452a",
+      "at": [
+        "charlotte-country-day:routes.groups[1].rows[3].name"
+      ],
+      "t": "রুট #10"
+    },
+    {
+      "text": "3:50 pm",
+      "of": "4eb19e40",
+      "at": [
+        "charlotte-country-day:routes.groups[1].rows[3].stops[2].time",
+        "charlotte-country-day:routes.groups[1].rows[4].stops[2].time"
+      ],
+      "t": "3:50 p.m."
+    },
+    {
+      "text": "4:05 pm",
+      "of": "8f14aae3",
+      "at": [
+        "charlotte-country-day:routes.groups[1].rows[3].stops[3].time"
+      ],
+      "t": "4:05 p.m."
+    },
+    {
+      "text": "4:15 pm",
+      "of": "3d88e5ac",
+      "at": [
+        "charlotte-country-day:routes.groups[1].rows[3].stops[4].time"
+      ],
+      "t": "4:15 p.m."
+    },
+    {
+      "text": "Route #11",
+      "of": "f5c046bd",
+      "at": [
+        "charlotte-country-day:routes.groups[1].rows[4].name"
+      ],
+      "t": "রুট #11"
+    },
+    {
+      "text": "Route #12",
+      "of": "f2c04204",
+      "at": [
+        "charlotte-country-day:routes.groups[1].rows[5].name"
+      ],
+      "t": "রুট #12"
+    },
+    {
+      "text": "Morning times are departure times. The school asks riders to be ready at least five minutes early. Traffic can move any time by five to ten minutes either way.",
+      "of": "69fe255f",
+      "at": [
+        "charlotte-country-day:routes.note"
+      ],
+      "t": "সকালের সময়গুলো বাস ছাড়ার সময়। স্কুল যাত্রীদের অন্তত পাঁচ মিনিট আগে তৈরি থাকতে বলে। যানজটের কারণে যেকোনো সময় পাঁচ থেকে দশ মিনিট আগে বা পরে হতে পারে।"
+    },
+    {
+      "text": "A full year of round trips costs $1,670 from Myers Park/Cornwell and $1,785 from Charlotte Country Club in 2026–27. The campus shuttle is $715.",
+      "of": "57dcb205",
+      "at": [
+        "charlotte-country-day:cost.headline"
+      ],
+      "t": "2026–27-এ পুরো বছরের যাওয়া-আসার খরচ Myers Park/Cornwell থেকে $1,670 এবং Charlotte Country Club থেকে $1,785। ক্যাম্পাস শাটলের খরচ $715।"
+    },
+    {
+      "text": "Myers Park/Cornwell",
+      "of": "bc5801ce",
+      "at": [
+        "charlotte-country-day:cost.cells[0].title"
+      ],
+      "t": "Myers Park/Cornwell"
+    },
+    {
+      "text": "Round trip for the 2026–27 year. One way: $955.",
+      "of": "fd5eeddb",
+      "at": [
+        "charlotte-country-day:cost.cells[0].text"
+      ],
+      "t": "2026–27 সালের পুরো বছরের যাওয়া-আসা। একমুখী: $955।"
+    },
+    {
+      "text": "Charlotte Country Club",
+      "of": "f23f210f",
+      "at": [
+        "charlotte-country-day:cost.cells[1].title"
+      ],
+      "t": "Charlotte Country Club"
+    },
+    {
+      "text": "Round trip for the 2026–27 year. One way: $1005.",
+      "of": "6fa4ea72",
+      "at": [
+        "charlotte-country-day:cost.cells[1].text"
+      ],
+      "t": "2026–27 সালের পুরো বছরের যাওয়া-আসা। একমুখী: $1005।"
+    },
+    {
+      "text": "Campus shuttle",
+      "of": "09aa354d",
+      "at": [
+        "charlotte-country-day:cost.cells[2].title"
+      ],
+      "t": "ক্যাম্পাস শাটল"
+    },
+    {
+      "text": "Round trip between the Cannon and Bissell campuses for 2026–27. One way: $400.",
+      "of": "d0cc2f3e",
+      "at": [
+        "charlotte-country-day:cost.cells[2].text"
+      ],
+      "t": "2026–27-এ Cannon ও Bissell ক্যাম্পাসের মধ্যে যাওয়া-আসা। একমুখী: $400।"
+    },
+    {
+      "text": "A second child",
+      "of": "66bdb206",
+      "at": [
+        "charlotte-country-day:cost.cells[3].title"
+      ],
+      "t": "দ্বিতীয় সন্তান"
+    },
+    {
+      "text": "The fee table gives one price per rider. It does not list a sibling price.",
+      "of": "8819b813",
+      "at": [
+        "charlotte-country-day:cost.cells[3].text"
+      ],
+      "t": "ফি-র তালিকায় যাত্রীপ্রতি একটিই দাম দেওয়া আছে। ভাইবোনের জন্য কোনো দাম উল্লেখ নেই।"
+    },
+    {
+      "text": "Is there a lower bus fee for a second child?",
+      "of": "8e640d5c",
+      "at": [
+        "charlotte-country-day:cost.cells[3].question"
+      ],
+      "t": "দ্বিতীয় সন্তানের জন্য বাসের ফি কি কম?"
+    },
+    {
+      "text": "Nothing is due when you register. The school’s pages give different dates for the bus bill, so ask when it will come.",
+      "of": "cf029229",
+      "at": [
+        "charlotte-country-day:cost.note"
+      ],
+      "t": "নিবন্ধনের সময় কিছু দিতে হয় না। স্কুলের পাতাগুলো বাসের বিলের আলাদা আলাদা তারিখ দেয়, তাই বিল কবে আসবে জিজ্ঞাসা করুন।"
+    },
+    {
+      "text": "Shuttles run between the two campuses morning and afternoon. A late activity bus leaves Bissell Campus at 5:15 pm for students who stay after school.",
+      "of": "9003ace1",
+      "at": [
+        "charlotte-country-day:late.headline"
+      ],
+      "t": "সকাল ও বিকেলে দুই ক্যাম্পাসের মধ্যে শাটল চলে। যে শিক্ষার্থীরা স্কুলের পরে থাকে, তাদের জন্য কার্যক্রমের দেরির বাস 5:15 p.m.-এ Bissell Campus থেকে ছাড়ে।"
+    },
+    {
+      "text": "Morning shuttles",
+      "of": "8581c467",
+      "at": [
+        "charlotte-country-day:late.entries[0].title"
+      ],
+      "t": "সকালের শাটল"
+    },
+    {
+      "text": "Shuttles leave Cannon Campus as they fill, starting at 7:20 am. The last one leaves at 7:40 am. One shuttle also leaves Bissell Campus in the morning.",
+      "of": "87371ca1",
+      "at": [
+        "charlotte-country-day:late.entries[0].text"
+      ],
+      "t": "7:20 a.m. থেকে শাটলগুলো ভরে গেলেই Cannon Campus থেকে ছাড়ে। শেষটি ছাড়ে 7:40 a.m.-এ। সকালে Bissell Campus থেকেও একটি শাটল ছাড়ে।"
+    },
+    {
+      "text": "3:05 pm",
+      "of": "0268d446",
+      "at": [
+        "charlotte-country-day:late.entries[1].chip.when"
+      ],
+      "t": "3:05 p.m."
+    },
+    {
+      "text": "Afternoon shuttles",
+      "of": "a89efbdf",
+      "at": [
+        "charlotte-country-day:late.entries[1].title"
+      ],
+      "t": "বিকেলের শাটল"
+    },
+    {
+      "text": "From Cannon Campus at 3:05 pm and 3:30 pm. From Bissell Campus at 3:20 pm, 3:50 pm and 5:15 pm.",
+      "of": "0c252739",
+      "at": [
+        "charlotte-country-day:late.entries[1].text"
+      ],
+      "t": "Cannon Campus থেকে 3:05 p.m. ও 3:30 p.m.-এ। Bissell Campus থেকে 3:20 p.m., 3:50 p.m. ও 5:15 p.m.-এ।"
+    },
+    {
+      "text": "Late activity bus",
+      "of": "5044d540",
+      "at": [
+        "charlotte-country-day:late.entries[2].title"
+      ],
+      "t": "কার্যক্রমের জন্য দেরির বাস"
+    },
+    {
+      "text": "Leaves Bissell Campus at 5:15 pm, stops at Cannon Campus at 5:30 pm and reaches Cornwell Center at 5:55 pm.",
+      "of": "823e157d",
+      "at": [
+        "charlotte-country-day:late.entries[2].text"
+      ],
+      "t": "5:15 p.m.-এ Bissell Campus থেকে ছাড়ে, 5:30 p.m.-এ Cannon Campus-এ থামে এবং 5:55 p.m.-এ Cornwell Center-এ পৌঁছায়।"
+    },
+    {
+      "text": "PASS",
+      "of": "24965098",
+      "at": [
+        "charlotte-country-day:late.entries[3].chip.word"
+      ],
+      "t": "পাস"
+    },
+    {
+      "text": "Who can ride the late bus to Cornwell",
+      "of": "32be84ed",
+      "at": [
+        "charlotte-country-day:late.entries[3].title"
+      ],
+      "t": "Cornwell-এর দেরির বাসে কে যেতে পারে"
+    },
+    {
+      "text": "Only students with an annual neighborhood pass. “Seasonal passes are NOT sold for this bus.”",
+      "of": "89b53a54",
+      "at": [
+        "charlotte-country-day:late.entries[3].text"
+      ],
+      "t": "শুধু যাদের পাড়ার রুটের বার্ষিক পাস আছে। “এই বাসের জন্য মৌসুমি পাস বিক্রি করা হয় না।”"
+    },
+    {
+      "text": "EXTENDED DAY",
+      "of": "9b5cd96a",
+      "at": [
+        "charlotte-country-day:late.entries[4].chip.word"
+      ],
+      "t": "EXTENDED DAY"
+    },
+    {
+      "text": "Middle School students in Extended Day",
+      "of": "58d91f66",
+      "at": [
+        "charlotte-country-day:late.entries[4].title"
+      ],
+      "t": "Extended Day-তে থাকা Middle School-এর শিক্ষার্থী"
+    },
+    {
+      "text": "The after-school program is on Cannon Campus, so these students take the shuttle over from Bissell.",
+      "of": "9021b4a8",
+      "at": [
+        "charlotte-country-day:late.entries[4].text"
+      ],
+      "t": "স্কুলের পরের কার্যক্রমটি Cannon Campus-এ হয়, তাই এই শিক্ষার্থীরা Bissell থেকে শাটলে সেখানে যায়।"
+    },
+    {
+      "text": "Registration opens online in May. The deadline for 2026–27 was June 5, and the school’s form now says registration is closed. Seats on neighborhood routes are limited and go first come, first served.",
+      "of": "a2cb5b04",
+      "at": [
+        "charlotte-country-day:signup.headline"
+      ],
+      "t": "নিবন্ধন মে মাসে অনলাইনে শুরু হয়। 2026–27-এর শেষ তারিখ ছিল 5 জুন, আর স্কুলের ফর্মে এখন লেখা আছে নিবন্ধন বন্ধ। পাড়ার রুটগুলোর আসন সীমিত এবং আগে এলে আগে পাবেন ভিত্তিতে দেওয়া হয়।"
+    },
+    {
+      "text": "May",
+      "of": "3ba7e226",
+      "at": [
+        "charlotte-country-day:signup.entries[0].chip.when"
+      ],
+      "t": "মে"
+    },
+    {
+      "text": "Registration opens",
+      "of": "57db52b9",
+      "at": [
+        "charlotte-country-day:signup.entries[0].title"
+      ],
+      "t": "নিবন্ধন শুরু"
+    },
+    {
+      "text": "Online, for the next school year. The school asks families to register early, because routes “fill quickly.”",
+      "of": "924d3950",
+      "at": [
+        "charlotte-country-day:signup.entries[0].text"
+      ],
+      "t": "অনলাইনে, পরের শিক্ষাবর্ষের জন্য। স্কুল পরিবারগুলোকে আগেভাগে নিবন্ধন করতে বলে, কারণ রুটগুলো “দ্রুত ভরে যায়।”"
+    },
+    {
+      "text": "Deadline for 2026–27",
+      "of": "5dfef636",
+      "at": [
+        "charlotte-country-day:signup.entries[1].title"
+      ],
+      "t": "2026–27-এর শেষ তারিখ"
+    },
+    {
+      "text": "A bus contract received after June 5 waits until the first week of September. No changes are made between June 5 and then. The online form now reads “Registration Closed.”",
+      "of": "ac07ba9e",
+      "at": [
+        "charlotte-country-day:signup.entries[1].text"
+      ],
+      "t": "5 জুনের পরে পাওয়া বাসের চুক্তি সেপ্টেম্বরের প্রথম সপ্তাহ পর্যন্ত অপেক্ষায় থাকে। 5 জুন থেকে সেই সময় পর্যন্ত কোনো পরিবর্তন করা হয় না। অনলাইন ফর্মে এখন লেখা আছে “Registration Closed” (নিবন্ধন বন্ধ)।"
+    },
+    {
+      "text": "August",
+      "of": "5ddb609c",
+      "at": [
+        "charlotte-country-day:signup.entries[2].chip.when"
+      ],
+      "t": "আগস্ট"
+    },
+    {
+      "text": "Passes arrive",
+      "of": "6e77716b",
+      "at": [
+        "charlotte-country-day:signup.entries[2].title"
+      ],
+      "t": "পাস এসে পৌঁছায়"
+    },
+    {
+      "text": "With them come directions for each parking lot: where buses park, where to drop students off, and how to enter and leave.",
+      "of": "ce1938a5",
+      "at": [
+        "charlotte-country-day:signup.entries[2].text"
+      ],
+      "t": "সঙ্গে আসে প্রতিটি পার্কিং লটের নির্দেশনা: বাস কোথায় দাঁড়ায়, শিক্ষার্থীদের কোথায় নামাতে হবে, আর কীভাবে ঢুকতে ও বের হতে হবে।"
+    },
+    {
+      "text": "SHUTTLE",
+      "of": "cc19d5c6",
+      "at": [
+        "charlotte-country-day:signup.entries[3].chip.word"
+      ],
+      "t": "শাটল"
+    },
+    {
+      "text": "The campus shuttle has room for everyone",
+      "of": "ed06f545",
+      "at": [
+        "charlotte-country-day:signup.entries[3].title"
+      ],
+      "t": "ক্যাম্পাস শাটলে সবার জায়গা আছে"
+    },
+    {
+      "text": "There is no limit on shuttle seats, but riders still need to register.",
+      "of": "211b18d7",
+      "at": [
+        "charlotte-country-day:signup.entries[3].text"
+      ],
+      "t": "শাটলের আসনের কোনো সীমা নেই, তবে যাত্রীদের তবু নিবন্ধন করতে হয়।"
+    },
+    {
+      "text": "DELAYS",
+      "of": "902f1f71",
+      "at": [
+        "charlotte-country-day:signup.entries[4].chip.word"
+      ],
+      "t": "বিলম্ব"
+    },
+    {
+      "text": "If a bus runs late",
+      "of": "547a1c11",
+      "at": [
+        "charlotte-country-day:signup.entries[4].title"
+      ],
+      "t": "বাস দেরি করলে"
+    },
+    {
+      "text": "Families are told by email or voice message, so the phone numbers on file need to be current.",
+      "of": "995d0662",
+      "at": [
+        "charlotte-country-day:signup.entries[4].text"
+      ],
+      "t": "পরিবারগুলোকে ইমেইল বা ভয়েস মেসেজে জানানো হয়, তাই নথিভুক্ত ফোন নম্বর হালনাগাদ থাকা দরকার।"
+    },
+    {
+      "text": "CONTACT",
+      "of": "d04dc443",
+      "at": [
+        "charlotte-country-day:signup.entries[5].chip.word"
+      ],
+      "t": "যোগাযোগ"
+    },
+    {
+      "text": "Who to ask about the bus",
+      "of": "89a0df01",
+      "at": [
+        "charlotte-country-day:signup.entries[5].title"
+      ],
+      "t": "বাস নিয়ে কাকে জিজ্ঞাসা করবেন"
+    },
+    {
+      "text": "Lynette Harris in the Business Office, lynette.harris@charlottecountryday.org.",
+      "of": "30066607",
+      "at": [
+        "charlotte-country-day:signup.entries[5].text"
+      ],
+      "t": "Business Office (প্রশাসনিক দপ্তর)-এর Lynette Harris, lynette.harris@charlottecountryday.org."
+    },
+    {
+      "text": "Lower School carpool runs on set times by grade, at two entrances. Students in grades 10–12 may drive with a $10 parking sticker, but ninth graders may not.",
+      "of": "f9908b75",
+      "at": [
+        "charlotte-country-day:carpool.headline"
+      ],
+      "t": "Lower School-এর কারপুল শ্রেণি অনুযায়ী নির্দিষ্ট সময়ে, দুটি প্রবেশপথে চলে। 10–12 শ্রেণির শিক্ষার্থীরা $10-এর পার্কিং স্টিকার নিয়ে গাড়ি চালিয়ে আসতে পারে, কিন্তু নবম শ্রেণির শিক্ষার্থীরা পারে না।"
+    },
+    {
+      "text": "Lower School morning drop-off",
+      "of": "133af1eb",
+      "at": [
+        "charlotte-country-day:carpool.cells[0].title"
+      ],
+      "t": "Lower School-এ সকালে পৌঁছে দেওয়া"
+    },
+    {
+      "text": "7:45–8:00 am",
+      "of": "e0d1c0d0",
+      "at": [
+        "charlotte-country-day:carpool.cells[0].value"
+      ],
+      "t": "7:45–8:00 a.m."
+    },
+    {
+      "text": "On Cannon Campus. JK and kindergarten, with their older siblings, use the back entrance on Buccaneer Blvd, off Fairview Road. Grades 1–4 use the front entrance on Carmel Road.",
+      "of": "ab93d75d",
+      "at": [
+        "charlotte-country-day:carpool.cells[0].text"
+      ],
+      "t": "Cannon Campus-এ। JK ও কিন্ডারগার্টেনের শিশুরা, বড় ভাইবোনসহ, Fairview Road-এর কাছে Buccaneer Blvd-এর পেছনের প্রবেশপথ ব্যবহার করে। 1–4 শ্রেণি Carmel Road-এর সামনের প্রবেশপথ ব্যবহার করে।"
+    },
+    {
+      "text": "Early drop-off",
+      "of": "f353adc9",
+      "at": [
+        "charlotte-country-day:carpool.cells[1].title"
+      ],
+      "t": "আগেভাগে পৌঁছে দেওয়া"
+    },
+    {
+      "text": "7:15–7:45 am",
+      "of": "8de28651",
+      "at": [
+        "charlotte-country-day:carpool.cells[1].value"
+      ],
+      "t": "7:15–7:45 a.m."
+    },
+    {
+      "text": "Supervised Morning Wait is free for Lower School students who arrive early. Drop off at the curb in front of the Lower School Office.",
+      "of": "c6c3e493",
+      "at": [
+        "charlotte-country-day:carpool.cells[1].text"
+      ],
+      "t": "Supervised Morning Wait (তত্ত্বাবধানে সকালের অপেক্ষা) আগে আসা Lower School-এর শিক্ষার্থীদের জন্য বিনা খরচে। Lower School Office-এর সামনে রাস্তার ধারে নামিয়ে দিন।"
+    },
+    {
+      "text": "Afternoon pickup at Fairview Road",
+      "of": "ac908dcd",
+      "at": [
+        "charlotte-country-day:carpool.cells[2].title"
+      ],
+      "t": "বিকেলে Fairview Road থেকে নেওয়া"
+    },
+    {
+      "text": "JK at 1:15 pm, kindergarten at 2:00 pm, grade 1 at 2:50 pm and grade 3 at 3:05 pm.",
+      "of": "39eb0cc7",
+      "at": [
+        "charlotte-country-day:carpool.cells[2].text"
+      ],
+      "t": "JK 1:15 p.m.-এ, কিন্ডারগার্টেন 2:00 p.m.-এ, 1 শ্রেণি 2:50 p.m.-এ এবং 3 শ্রেণি 3:05 p.m.-এ।"
+    },
+    {
+      "text": "Afternoon pickup at Carmel Road",
+      "of": "a27191c8",
+      "at": [
+        "charlotte-country-day:carpool.cells[3].title"
+      ],
+      "t": "বিকেলে Carmel Road থেকে নেওয়া"
+    },
+    {
+      "text": "Grade 2 at 2:50 pm and grade 4 at 3:05 pm, in front of the Lower School Office.",
+      "of": "e08909cc",
+      "at": [
+        "charlotte-country-day:carpool.cells[3].text"
+      ],
+      "t": "2 শ্রেণি 2:50 p.m.-এ এবং 4 শ্রেণি 3:05 p.m.-এ, Lower School Office-এর সামনে থেকে।"
+    },
+    {
+      "text": "Carpools with more than one grade",
+      "of": "281c1ecb",
+      "at": [
+        "charlotte-country-day:carpool.cells[4].title"
+      ],
+      "t": "একাধিক শ্রেণির শিশু নিয়ে কারপুল"
+    },
+    {
+      "text": "Younger children are walked to the oldest child’s pickup spot and picked up there.",
+      "of": "49a1cde4",
+      "at": [
+        "charlotte-country-day:carpool.cells[4].text"
+      ],
+      "t": "ছোট শিশুদের হাঁটিয়ে সবচেয়ে বড় শিশুর নেওয়ার জায়গায় পৌঁছে দেওয়া হয়, আর সেখান থেকেই নেওয়া হয়।"
+    },
+    {
+      "text": "If you are running late",
+      "of": "41598240",
+      "at": [
+        "charlotte-country-day:carpool.cells[5].title"
+      ],
+      "t": "আপনার দেরি হলে"
+    },
+    {
+      "text": "A Lower School child not picked up within 10 minutes goes to Extended Day, which charges a fee.",
+      "of": "1f4017ed",
+      "at": [
+        "charlotte-country-day:carpool.cells[5].text"
+      ],
+      "t": "Lower School-এর কোনো শিশুকে 10 মিনিটের মধ্যে না নিলে সে Extended Day-তে যায়, যার জন্য ফি লাগে।"
+    },
+    {
+      "text": "Waiting for a Middle School sibling",
+      "of": "c10ddfd9",
+      "at": [
+        "charlotte-country-day:carpool.cells[6].title"
+      ],
+      "t": "Middle School-এর ভাইবোনের জন্য অপেক্ষা"
+    },
+    {
+      "text": "Late Wait Carpool is for grades 1–4 with a sibling riding the bus over from Bissell Campus. Pickup is in front of the Claudia Belk building.",
+      "of": "3569cf24",
+      "at": [
+        "charlotte-country-day:carpool.cells[6].text"
+      ],
+      "t": "Late Wait Carpool (দেরি পর্যন্ত অপেক্ষার কারপুল) 1–4 শ্রেণির সেই শিশুদের জন্য, যাদের ভাই বা বোন Bissell Campus থেকে বাসে আসে। Claudia Belk ভবনের সামনে থেকে নিতে হয়।"
+    },
+    {
+      "text": "Middle School drop-off and pickup",
+      "of": "a668f920",
+      "at": [
+        "charlotte-country-day:carpool.cells[7].title"
+      ],
+      "t": "Middle School-এ পৌঁছে দেওয়া ও নেওয়া"
+    },
+    {
+      "text": "On Bissell Campus, use the areas behind the gym and the Dowd Science Building. The front lot is for buses and for families who also have a Lower School student, and for quick stops such as appointments.",
+      "of": "2413c380",
+      "at": [
+        "charlotte-country-day:carpool.cells[7].text"
+      ],
+      "t": "Bissell Campus-এ জিমনেসিয়াম ও Dowd Science Building-এর পেছনের জায়গা ব্যবহার করুন। সামনের লটটি বাসের জন্য, যেসব পরিবারের একজন শিক্ষার্থী Lower School-এও আছে তাদের জন্য, এবং অ্যাপয়েন্টমেন্টের মতো অল্প সময়ের থামার জন্য।"
+    },
+    {
+      "text": "Middle and Upper School carpool times",
+      "of": "9933b789",
+      "at": [
+        "charlotte-country-day:carpool.cells[8].title"
+      ],
+      "t": "Middle ও Upper School-এর কারপুলের সময়"
+    },
+    {
+      "text": "The school’s pages and handbooks give no carpool window for these grades. Middle School runs 8 am–3:10 pm, and Upper School runs 8 am–3:15 pm.",
+      "of": "66670cf3",
+      "at": [
+        "charlotte-country-day:carpool.cells[8].text"
+      ],
+      "t": "স্কুলের পাতা ও নির্দেশিকায় এই শ্রেণিগুলোর কারপুলের কোনো সময়সীমা দেওয়া নেই। Middle School চলে 8 a.m. থেকে 3:10 p.m. পর্যন্ত, আর Upper School 8 a.m. থেকে 3:15 p.m. পর্যন্ত।"
+    },
+    {
+      "text": "How early can Middle and Upper School students be dropped off, how late can they be picked up, and where is the Upper School carpool line?",
+      "of": "e38db59c",
+      "at": [
+        "charlotte-country-day:carpool.cells[8].question"
+      ],
+      "t": "Middle ও Upper School-এর শিক্ষার্থীদের কত আগে পৌঁছে দেওয়া যায়, কত দেরিতে নেওয়া যায়, আর Upper School-এর কারপুল লাইন কোথায়?"
+    },
+    {
+      "text": "Student drivers",
+      "of": "a2697e17",
+      "at": [
+        "charlotte-country-day:carpool.cells[9].title"
+      ],
+      "t": "গাড়ি চালানো শিক্ষার্থী"
+    },
+    {
+      "text": "For a parking sticker, cash only. Licensed students in grades 10–12 get a numbered, assigned spot. Breaking a parking or driving rule brings a $25 fine.",
+      "of": "ae38889c",
+      "at": [
+        "charlotte-country-day:carpool.cells[9].text"
+      ],
+      "t": "পার্কিং স্টিকারের দাম, শুধু নগদে। 10–12 শ্রেণির লাইসেন্সধারী শিক্ষার্থীরা নম্বর দেওয়া নির্দিষ্ট জায়গা পায়। পার্কিং বা গাড়ি চালানোর নিয়ম ভাঙলে $25 জরিমানা হয়।"
+    },
+    {
+      "text": "Lightning hold",
+      "of": "0c135b06",
+      "at": [
+        "charlotte-country-day:carpool.cells[10].title"
+      ],
+      "t": "বজ্রপাতের বিরতি"
+    },
+    {
+      "text": "When the lightning alarm sounds, students do not get in or out of cars in carpool until the all-clear signal.",
+      "of": "7b505bba",
+      "at": [
+        "charlotte-country-day:carpool.cells[10].text"
+      ],
+      "t": "বজ্রপাতের অ্যালার্ম বাজলে বিপদ কেটে যাওয়ার সংকেত না আসা পর্যন্ত কারপুলে শিক্ষার্থীরা গাড়িতে ওঠে না বা নামে না।"
+    },
+    {
+      "text": "Uber and Lyft",
+      "of": "00f82809",
+      "at": [
+        "charlotte-country-day:carpool.cells[11].title"
+      ],
+      "t": "Uber ও Lyft"
+    },
+    {
+      "text": "Students under 18 may not use them to get to or from school unless the account holder, who must be over 18, rides along.",
+      "of": "0c44d1ab",
+      "at": [
+        "charlotte-country-day:carpool.cells[11].text"
+      ],
+      "t": "18 বছরের কম বয়সী শিক্ষার্থীরা স্কুলে আসা-যাওয়ার জন্য এগুলো ব্যবহার করতে পারে না, যদি না অ্যাকাউন্টের মালিক সঙ্গে যান, যাঁর বয়স 18-এর বেশি হতে হবে।"
+    },
+    {
+      "text": "Questions the school’s own pages leave open, to bring to a tour or an admissions call.",
+      "of": "1efec13f",
+      "at": [
+        "charlotte-country-day:ask.headline"
+      ],
+      "t": "স্কুলের নিজস্ব পাতায় যে প্রশ্নগুলোর উত্তর নেই, স্কুল ঘুরে দেখার সময় বা ভর্তি-সংক্রান্ত ফোনে জিজ্ঞাসা করার জন্য।"
+    },
+    {
+      "text": "What does a rider from Sugar Creek pay? The fee table lists Myers Park/Cornwell, Charlotte Country Club and the shuttle only.",
+      "of": "15102f30",
+      "at": [
+        "charlotte-country-day:ask.questions[0]"
+      ],
+      "t": "Sugar Creek থেকে আসা যাত্রী কত দেয়? ফি-র তালিকায় শুধু Myers Park/Cornwell, Charlotte Country Club ও শাটল আছে।"
+    },
+    {
+      "text": "When is the bus bill due? One page says half in August and half in January. Another says September 15 and December 15. A third says monthly.",
+      "of": "1ad67b56",
+      "at": [
+        "charlotte-country-day:ask.questions[1]"
+      ],
+      "t": "বাসের বিল কবে দিতে হয়? একটি পাতা বলে অর্ধেক আগস্টে আর অর্ধেক জানুয়ারিতে। আরেকটি বলে 15 সেপ্টেম্বর ও 15 ডিসেম্বর। তৃতীয়টি বলে প্রতি মাসে।"
+    },
+    {
+      "text": "Your About page says “7 bus stops.” The route schedule names six neighborhood stops. Which is the seventh?",
+      "of": "70dc48e3",
+      "at": [
+        "charlotte-country-day:ask.questions[2]"
+      ],
+      "t": "আপনাদের About পাতায় “7টি বাস স্টপ” লেখা আছে। রুটের সময়সূচিতে পাড়ার ছয়টি স্টপের নাম আছে। সপ্তমটি কোনটি?"
+    },
+    {
+      "text": "Does the morning shuttle leave Bissell Campus at 7:35 am or 7:20 am? The bus page gives both.",
+      "of": "1f1ca8b4",
+      "at": [
+        "charlotte-country-day:ask.questions[3]"
+      ],
+      "t": "সকালের শাটল Bissell Campus থেকে 7:35 a.m.-এ ছাড়ে, নাকি 7:20 a.m.-এ? বাসের পাতায় দুটোই দেওয়া আছে।"
+    },
+    {
+      "text": "The Lower School handbook shows the Fairview Road gate closed at 2:00 pm and 3:05 pm. How do kindergarten and third-grade families get in for pickup then?",
+      "of": "049eee6f",
+      "at": [
+        "charlotte-country-day:ask.questions[4]"
+      ],
+      "t": "Lower School-এর নির্দেশিকায় 2:00 p.m. ও 3:05 p.m.-এ Fairview Road-এর গেট বন্ধ দেখানো আছে। তখন কিন্ডারগার্টেন ও তৃতীয় শ্রেণির পরিবারগুলো শিশুদের নিতে কীভাবে ঢোকে?"
+    },
+    {
+      "text": "Is a daily or seasonal bus pass sold, and what does it cost?",
+      "of": "4ae2093a",
+      "at": [
+        "charlotte-country-day:ask.questions[5]"
+      ],
+      "t": "দৈনিক বা মৌসুমি বাস পাস কি বিক্রি হয়, আর তার দাম কত?"
+    },
+    {
+      "text": "Your endowment page says extra support for scholarship families “might include” transportation. Can financial aid help with bus fees?",
+      "of": "b2641b3e",
+      "at": [
+        "charlotte-country-day:ask.questions[6]"
+      ],
+      "t": "আপনাদের এনডাওমেন্ট (স্থায়ী তহবিল) পাতায় বলা আছে, বৃত্তিপ্রাপ্ত পরিবারের বাড়তি সহায়তায় পরিবহন “থাকতে পারে”। আর্থিক সহায়তা কি বাসের ফি-তে সাহায্য করতে পারে?"
+    },
+    {
+      "text": "Where do JK and kindergarten bus riders wait? Their day ends before the first afternoon bus leaves at 3:00 pm.",
+      "of": "57a5ef41",
+      "at": [
+        "charlotte-country-day:ask.questions[7]"
+      ],
+      "t": "JK ও কিন্ডারগার্টেনের বাসযাত্রীরা কোথায় অপেক্ষা করে? 3:00 p.m.-এ বিকেলের প্রথম বাস ছাড়ার আগেই তাদের দিন শেষ হয়।"
+    },
+    {
+      "text": "The bus form for 2026–27 says registration is closed. Is there a waitlist for a seat?",
+      "of": "3a7fec60",
+      "at": [
+        "charlotte-country-day:ask.questions[8]"
+      ],
+      "t": "2026–27-এর বাস ফর্মে লেখা আছে নিবন্ধন বন্ধ। আসনের জন্য কি কোনো অপেক্ষমাণ তালিকা আছে?"
+    },
+    {
+      "text": "Is there a bus for students who stay later than 5:15 pm for practices or rehearsals?",
+      "of": "45738f0c",
+      "at": [
+        "charlotte-country-day:ask.questions[9]"
+      ],
+      "t": "যে শিক্ষার্থীরা অনুশীলন বা মহড়ার জন্য 5:15 p.m.-এর পরেও থাকে, তাদের জন্য কি কোনো বাস আছে?"
+    },
+    {
+      "text": "December 23, 2026",
+      "of": "76eefbb3",
+      "at": [
+        "charlotte-country-day:ask.asOf"
+      ],
+      "t": "23 ডিসেম্বর 2026"
+    }
+  ]
+}

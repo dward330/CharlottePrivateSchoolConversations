@@ -1,0 +1,1095 @@
+{
+  "topic": "transportation",
+  "lang": "ar",
+  "generated": "i18n_extract.mjs",
+  "note": "Translate each `text` into `t`. Leave `of` and `at` untouched — they are how the overlay is rebuilt and drift-checked.",
+  "strings": [
+    {
+      "text": "Getting to school at Charlotte Country Day: buses run from Myers Park, Charlotte Country Club and Sugar Creek, and a shuttle links the Cannon and Bissell campuses. A late activity bus leaves at 5:15 pm.",
+      "of": "2f442a4e",
+      "at": [
+        "charlotte-country-day:lead.strong"
+      ],
+      "t": "الوصول إلى Charlotte Country Day: تنطلق الحافلات من Myers Park وCharlotte Country Club وSugar Creek، وتربط حافلة مكوكية بين حرمَي Cannon وBissell. وتغادر حافلة الأنشطة المتأخرة عند 5:15 مساءً."
+    },
+    {
+      "text": "Registration opens online in May, and the deadline for 2026–27 was June 5. Seats on neighborhood routes go first come, first served.",
+      "of": "391bcd79",
+      "at": [
+        "charlotte-country-day:lead.muted"
+      ],
+      "t": "يُفتح التسجيل عبر الإنترنت في مايو، وكان الموعد النهائي لعام 2026–27 هو 5 يونيو. وتُمنح مقاعد خطوط الأحياء بحسب أسبقية التسجيل."
+    },
+    {
+      "text": "bus routes on the schedule",
+      "of": "401ec852",
+      "at": [
+        "charlotte-country-day:stats[0].label"
+      ],
+      "t": "خط حافلات في الجدول"
+    },
+    {
+      "text": "6 morning and 6 afternoon, each with a time at every stop",
+      "of": "6f89d29d",
+      "at": [
+        "charlotte-country-day:stats[0].note"
+      ],
+      "t": "6 صباحًا و6 بعد الظهر، مع وقت كل محطة"
+    },
+    {
+      "text": "round trip from Myers Park/Cornwell",
+      "of": "00295d4b",
+      "at": [
+        "charlotte-country-day:stats[1].label"
+      ],
+      "t": "ذهابًا وإيابًا من Myers Park/Cornwell"
+    },
+    {
+      "text": "2026–27 fee for a full year of morning and afternoon rides",
+      "of": "03fa3bac",
+      "at": [
+        "charlotte-country-day:stats[1].note"
+      ],
+      "t": "رسم 2026–27 لسنة كاملة من رحلات الصباح وبعد الظهر"
+    },
+    {
+      "text": "5:15 pm",
+      "of": "237cee7f",
+      "at": [
+        "charlotte-country-day:stats[2].value",
+        "charlotte-country-day:late.entries[2].chip.when"
+      ],
+      "t": "5:15 مساءً"
+    },
+    {
+      "text": "late activity bus",
+      "of": "b4e95720",
+      "at": [
+        "charlotte-country-day:stats[2].label"
+      ],
+      "t": "حافلة الأنشطة المتأخرة"
+    },
+    {
+      "text": "leaves Bissell Campus, reaching Cornwell Center at 5:55 pm",
+      "of": "1efbb07b",
+      "at": [
+        "charlotte-country-day:stats[2].note"
+      ],
+      "t": "تغادر Bissell Campus وتصل إلى Cornwell Center عند 5:55 مساءً"
+    },
+    {
+      "text": "June 5",
+      "of": "8cd3e13e",
+      "at": [
+        "charlotte-country-day:stats[3].value",
+        "charlotte-country-day:signup.entries[1].chip.when"
+      ],
+      "t": "5 يونيو"
+    },
+    {
+      "text": "registration deadline",
+      "of": "d7c325fc",
+      "at": [
+        "charlotte-country-day:stats[3].label"
+      ],
+      "t": "الموعد النهائي للتسجيل"
+    },
+    {
+      "text": "for 2026–27; online registration opens in May",
+      "of": "90266452",
+      "at": [
+        "charlotte-country-day:stats[3].note"
+      ],
+      "t": "لعام 2026–27؛ ويُفتح التسجيل عبر الإنترنت في مايو"
+    },
+    {
+      "text": "All 12 routes, six in the morning and six in the afternoon, with the time at every stop. Buses serve Myers Park, Charlotte Country Club and Sugar Creek, and stop at both campuses.",
+      "of": "81468e18",
+      "at": [
+        "charlotte-country-day:routes.headline"
+      ],
+      "t": "جميع الخطوط وعددها 12، ستة صباحًا وستة بعد الظهر، مع وقت كل محطة. تخدم الحافلات Myers Park وCharlotte Country Club وSugar Creek، وتتوقف في الحرمين كليهما."
+    },
+    {
+      "text": "Morning routes",
+      "of": "be147ebf",
+      "at": [
+        "charlotte-country-day:routes.groups[0].name"
+      ],
+      "t": "خطوط الصباح"
+    },
+    {
+      "text": "Route #1",
+      "of": "1a61085e",
+      "at": [
+        "charlotte-country-day:routes.groups[0].rows[0].name"
+      ],
+      "t": "الخط 1"
+    },
+    {
+      "text": "7:20 am",
+      "of": "d0b16d9c",
+      "at": [
+        "charlotte-country-day:routes.groups[0].rows[0].stops[0].time",
+        "charlotte-country-day:routes.groups[0].rows[1].stops[1].time",
+        "charlotte-country-day:routes.groups[0].rows[4].stops[2].time",
+        "charlotte-country-day:late.entries[0].chip.when"
+      ],
+      "t": "7:20 صباحًا"
+    },
+    {
+      "text": "7:50 am",
+      "of": "a9b437c9",
+      "at": [
+        "charlotte-country-day:routes.groups[0].rows[0].stops[1].time",
+        "charlotte-country-day:routes.groups[0].rows[1].stops[3].time",
+        "charlotte-country-day:routes.groups[0].rows[4].stops[4].time"
+      ],
+      "t": "7:50 صباحًا"
+    },
+    {
+      "text": "Route #2",
+      "of": "196106cb",
+      "at": [
+        "charlotte-country-day:routes.groups[0].rows[1].name"
+      ],
+      "t": "الخط 2"
+    },
+    {
+      "text": "7:05 am",
+      "of": "dae0fe87",
+      "at": [
+        "charlotte-country-day:routes.groups[0].rows[1].stops[0].time"
+      ],
+      "t": "7:05 صباحًا"
+    },
+    {
+      "text": "7:35 am",
+      "of": "105516da",
+      "at": [
+        "charlotte-country-day:routes.groups[0].rows[1].stops[2].time",
+        "charlotte-country-day:routes.groups[0].rows[4].stops[3].time"
+      ],
+      "t": "7:35 صباحًا"
+    },
+    {
+      "text": "Route #3",
+      "of": "18610538",
+      "at": [
+        "charlotte-country-day:routes.groups[0].rows[2].name"
+      ],
+      "t": "الخط 3"
+    },
+    {
+      "text": "7:10 am",
+      "of": "e0c93fdd",
+      "at": [
+        "charlotte-country-day:routes.groups[0].rows[2].stops[0].time"
+      ],
+      "t": "7:10 صباحًا"
+    },
+    {
+      "text": "7:25 am",
+      "of": "1f19b445",
+      "at": [
+        "charlotte-country-day:routes.groups[0].rows[2].stops[1].time",
+        "charlotte-country-day:routes.groups[0].rows[3].stops[0].time"
+      ],
+      "t": "7:25 صباحًا"
+    },
+    {
+      "text": "7:45 am",
+      "of": "31766aab",
+      "at": [
+        "charlotte-country-day:routes.groups[0].rows[2].stops[2].time",
+        "charlotte-country-day:routes.groups[0].rows[3].stops[1].time",
+        "charlotte-country-day:routes.groups[0].rows[5].stops[2].time"
+      ],
+      "t": "7:45 صباحًا"
+    },
+    {
+      "text": "Route #4",
+      "of": "1f61103d",
+      "at": [
+        "charlotte-country-day:routes.groups[0].rows[3].name"
+      ],
+      "t": "الخط 4"
+    },
+    {
+      "text": "Route #5",
+      "of": "1e610eaa",
+      "at": [
+        "charlotte-country-day:routes.groups[0].rows[4].name"
+      ],
+      "t": "الخط 5"
+    },
+    {
+      "text": "6:45 am",
+      "of": "08435fbc",
+      "at": [
+        "charlotte-country-day:routes.groups[0].rows[4].stops[0].time"
+      ],
+      "t": "6:45 صباحًا"
+    },
+    {
+      "text": "7:00 am",
+      "of": "0c2d6c4e",
+      "at": [
+        "charlotte-country-day:routes.groups[0].rows[4].stops[1].time"
+      ],
+      "t": "7:00 صباحًا"
+    },
+    {
+      "text": "Route #6",
+      "of": "1d610d17",
+      "at": [
+        "charlotte-country-day:routes.groups[0].rows[5].name"
+      ],
+      "t": "الخط 6"
+    },
+    {
+      "text": "7:15 am",
+      "of": "94db6234",
+      "at": [
+        "charlotte-country-day:routes.groups[0].rows[5].stops[0].time"
+      ],
+      "t": "7:15 صباحًا"
+    },
+    {
+      "text": "7:30 am",
+      "of": "8f2c25ab",
+      "at": [
+        "charlotte-country-day:routes.groups[0].rows[5].stops[1].time"
+      ],
+      "t": "7:30 صباحًا"
+    },
+    {
+      "text": "Afternoon routes",
+      "of": "bd4efd87",
+      "at": [
+        "charlotte-country-day:routes.groups[1].name"
+      ],
+      "t": "خطوط بعد الظهر"
+    },
+    {
+      "text": "Route #7",
+      "of": "1c610b84",
+      "at": [
+        "charlotte-country-day:routes.groups[1].rows[0].name"
+      ],
+      "t": "الخط 7"
+    },
+    {
+      "text": "3:00 pm",
+      "of": "436af2cf",
+      "at": [
+        "charlotte-country-day:routes.groups[1].rows[0].stops[0].time"
+      ],
+      "t": "3:00 مساءً"
+    },
+    {
+      "text": "3:15 pm",
+      "of": "3333aba5",
+      "at": [
+        "charlotte-country-day:routes.groups[1].rows[0].stops[1].time"
+      ],
+      "t": "3:15 مساءً"
+    },
+    {
+      "text": "3:25 pm",
+      "of": "0af601bc",
+      "at": [
+        "charlotte-country-day:routes.groups[1].rows[0].stops[2].time"
+      ],
+      "t": "3:25 مساءً"
+    },
+    {
+      "text": "3:40 pm",
+      "of": "9030d603",
+      "at": [
+        "charlotte-country-day:routes.groups[1].rows[0].stops[3].time"
+      ],
+      "t": "3:40 مساءً"
+    },
+    {
+      "text": "Route #8",
+      "of": "1360fd59",
+      "at": [
+        "charlotte-country-day:routes.groups[1].rows[1].name"
+      ],
+      "t": "الخط 8"
+    },
+    {
+      "text": "3:20 pm",
+      "of": "041d3c75",
+      "at": [
+        "charlotte-country-day:routes.groups[1].rows[1].stops[0].time",
+        "charlotte-country-day:routes.groups[1].rows[2].stops[0].time",
+        "charlotte-country-day:routes.groups[1].rows[3].stops[0].time",
+        "charlotte-country-day:routes.groups[1].rows[4].stops[0].time",
+        "charlotte-country-day:routes.groups[1].rows[5].stops[0].time"
+      ],
+      "t": "3:20 مساءً"
+    },
+    {
+      "text": "3:30 pm",
+      "of": "9384f832",
+      "at": [
+        "charlotte-country-day:routes.groups[1].rows[1].stops[1].time",
+        "charlotte-country-day:routes.groups[1].rows[2].stops[1].time",
+        "charlotte-country-day:routes.groups[1].rows[3].stops[1].time",
+        "charlotte-country-day:routes.groups[1].rows[4].stops[1].time",
+        "charlotte-country-day:routes.groups[1].rows[5].stops[1].time",
+        "charlotte-country-day:carpool.cells[6].value"
+      ],
+      "t": "3:30 مساءً"
+    },
+    {
+      "text": "3:45 pm",
+      "of": "646e8902",
+      "at": [
+        "charlotte-country-day:routes.groups[1].rows[1].stops[2].time",
+        "charlotte-country-day:routes.groups[1].rows[2].stops[2].time",
+        "charlotte-country-day:routes.groups[1].rows[5].stops[2].time"
+      ],
+      "t": "3:45 مساءً"
+    },
+    {
+      "text": "3:55 pm",
+      "of": "0abdbd01",
+      "at": [
+        "charlotte-country-day:routes.groups[1].rows[1].stops[3].time"
+      ],
+      "t": "3:55 مساءً"
+    },
+    {
+      "text": "Route #9",
+      "of": "1260fbc6",
+      "at": [
+        "charlotte-country-day:routes.groups[1].rows[2].name"
+      ],
+      "t": "الخط 9"
+    },
+    {
+      "text": "Route #10",
+      "of": "f4c0452a",
+      "at": [
+        "charlotte-country-day:routes.groups[1].rows[3].name"
+      ],
+      "t": "الخط 10"
+    },
+    {
+      "text": "3:50 pm",
+      "of": "4eb19e40",
+      "at": [
+        "charlotte-country-day:routes.groups[1].rows[3].stops[2].time",
+        "charlotte-country-day:routes.groups[1].rows[4].stops[2].time"
+      ],
+      "t": "3:50 مساءً"
+    },
+    {
+      "text": "4:05 pm",
+      "of": "8f14aae3",
+      "at": [
+        "charlotte-country-day:routes.groups[1].rows[3].stops[3].time"
+      ],
+      "t": "4:05 مساءً"
+    },
+    {
+      "text": "4:15 pm",
+      "of": "3d88e5ac",
+      "at": [
+        "charlotte-country-day:routes.groups[1].rows[3].stops[4].time"
+      ],
+      "t": "4:15 مساءً"
+    },
+    {
+      "text": "Route #11",
+      "of": "f5c046bd",
+      "at": [
+        "charlotte-country-day:routes.groups[1].rows[4].name"
+      ],
+      "t": "الخط 11"
+    },
+    {
+      "text": "Route #12",
+      "of": "f2c04204",
+      "at": [
+        "charlotte-country-day:routes.groups[1].rows[5].name"
+      ],
+      "t": "الخط 12"
+    },
+    {
+      "text": "Morning times are departure times. The school asks riders to be ready at least five minutes early. Traffic can move any time by five to ten minutes either way.",
+      "of": "69fe255f",
+      "at": [
+        "charlotte-country-day:routes.note"
+      ],
+      "t": "أوقات الصباح هي أوقات المغادرة. وتطلب المدرسة من الركاب أن يكونوا جاهزين قبل الموعد بخمس دقائق على الأقل. وقد تقدّم حركة المرور أي موعد أو تؤخّره من خمس إلى عشر دقائق."
+    },
+    {
+      "text": "A full year of round trips costs $1,670 from Myers Park/Cornwell and $1,785 from Charlotte Country Club in 2026–27. The campus shuttle is $715.",
+      "of": "57dcb205",
+      "at": [
+        "charlotte-country-day:cost.headline"
+      ],
+      "t": "تبلغ تكلفة سنة كاملة ذهابًا وإيابًا $1,670 من Myers Park/Cornwell و$1,785 من Charlotte Country Club في 2026–27. أما الحافلة المكوكية بين الحرمين فتكلّف $715."
+    },
+    {
+      "text": "Myers Park/Cornwell",
+      "of": "bc5801ce",
+      "at": [
+        "charlotte-country-day:cost.cells[0].title"
+      ],
+      "t": "Myers Park/Cornwell"
+    },
+    {
+      "text": "Round trip for the 2026–27 year. One way: $955.",
+      "of": "fd5eeddb",
+      "at": [
+        "charlotte-country-day:cost.cells[0].text"
+      ],
+      "t": "ذهابًا وإيابًا لعام 2026–27. لاتّجاه واحد: $955."
+    },
+    {
+      "text": "Charlotte Country Club",
+      "of": "f23f210f",
+      "at": [
+        "charlotte-country-day:cost.cells[1].title"
+      ],
+      "t": "Charlotte Country Club"
+    },
+    {
+      "text": "Round trip for the 2026–27 year. One way: $1005.",
+      "of": "6fa4ea72",
+      "at": [
+        "charlotte-country-day:cost.cells[1].text"
+      ],
+      "t": "ذهابًا وإيابًا لعام 2026–27. لاتّجاه واحد: $1005."
+    },
+    {
+      "text": "Campus shuttle",
+      "of": "09aa354d",
+      "at": [
+        "charlotte-country-day:cost.cells[2].title"
+      ],
+      "t": "الحافلة المكوكية بين الحرمين"
+    },
+    {
+      "text": "Round trip between the Cannon and Bissell campuses for 2026–27. One way: $400.",
+      "of": "d0cc2f3e",
+      "at": [
+        "charlotte-country-day:cost.cells[2].text"
+      ],
+      "t": "ذهابًا وإيابًا بين حرمَي Cannon وBissell لعام 2026–27. لاتّجاه واحد: $400."
+    },
+    {
+      "text": "A second child",
+      "of": "66bdb206",
+      "at": [
+        "charlotte-country-day:cost.cells[3].title"
+      ],
+      "t": "الطفل الثاني"
+    },
+    {
+      "text": "The fee table gives one price per rider. It does not list a sibling price.",
+      "of": "8819b813",
+      "at": [
+        "charlotte-country-day:cost.cells[3].text"
+      ],
+      "t": "يعطي جدول الرسوم سعرًا واحدًا لكل راكب. ولا يذكر سعرًا للأشقاء."
+    },
+    {
+      "text": "Is there a lower bus fee for a second child?",
+      "of": "8e640d5c",
+      "at": [
+        "charlotte-country-day:cost.cells[3].question"
+      ],
+      "t": "هل رسم الحافلة أقل للطفل الثاني؟"
+    },
+    {
+      "text": "Nothing is due when you register. The school’s pages give different dates for the bus bill, so ask when it will come.",
+      "of": "cf029229",
+      "at": [
+        "charlotte-country-day:cost.note"
+      ],
+      "t": "لا يُدفع شيء عند التسجيل. وتعطي صفحات المدرسة تواريخ مختلفة لفاتورة الحافلة، فاسأل متى ستصل."
+    },
+    {
+      "text": "Shuttles run between the two campuses morning and afternoon. A late activity bus leaves Bissell Campus at 5:15 pm for students who stay after school.",
+      "of": "9003ace1",
+      "at": [
+        "charlotte-country-day:late.headline"
+      ],
+      "t": "تعمل الحافلات المكوكية بين الحرمين صباحًا وبعد الظهر. وتغادر حافلة الأنشطة المتأخرة Bissell Campus عند 5:15 مساءً للطلاب الذين يبقون بعد الدوام."
+    },
+    {
+      "text": "Morning shuttles",
+      "of": "8581c467",
+      "at": [
+        "charlotte-country-day:late.entries[0].title"
+      ],
+      "t": "الحافلات المكوكية الصباحية"
+    },
+    {
+      "text": "Shuttles leave Cannon Campus as they fill, starting at 7:20 am. The last one leaves at 7:40 am. One shuttle also leaves Bissell Campus in the morning.",
+      "of": "87371ca1",
+      "at": [
+        "charlotte-country-day:late.entries[0].text"
+      ],
+      "t": "تغادر الحافلات المكوكية Cannon Campus كلما امتلأت، ابتداءً من 7:20 صباحًا. وتغادر الأخيرة عند 7:40 صباحًا. وتغادر حافلة مكوكية واحدة أيضًا من Bissell Campus في الصباح."
+    },
+    {
+      "text": "3:05 pm",
+      "of": "0268d446",
+      "at": [
+        "charlotte-country-day:late.entries[1].chip.when"
+      ],
+      "t": "3:05 مساءً"
+    },
+    {
+      "text": "Afternoon shuttles",
+      "of": "a89efbdf",
+      "at": [
+        "charlotte-country-day:late.entries[1].title"
+      ],
+      "t": "الحافلات المكوكية بعد الظهر"
+    },
+    {
+      "text": "From Cannon Campus at 3:05 pm and 3:30 pm. From Bissell Campus at 3:20 pm, 3:50 pm and 5:15 pm.",
+      "of": "0c252739",
+      "at": [
+        "charlotte-country-day:late.entries[1].text"
+      ],
+      "t": "من Cannon Campus عند 3:05 مساءً و3:30 مساءً. ومن Bissell Campus عند 3:20 مساءً و3:50 مساءً و5:15 مساءً."
+    },
+    {
+      "text": "Late activity bus",
+      "of": "5044d540",
+      "at": [
+        "charlotte-country-day:late.entries[2].title"
+      ],
+      "t": "حافلة الأنشطة المتأخرة"
+    },
+    {
+      "text": "Leaves Bissell Campus at 5:15 pm, stops at Cannon Campus at 5:30 pm and reaches Cornwell Center at 5:55 pm.",
+      "of": "823e157d",
+      "at": [
+        "charlotte-country-day:late.entries[2].text"
+      ],
+      "t": "تغادر Bissell Campus عند 5:15 مساءً، وتتوقف في Cannon Campus عند 5:30 مساءً، وتصل إلى Cornwell Center عند 5:55 مساءً."
+    },
+    {
+      "text": "PASS",
+      "of": "24965098",
+      "at": [
+        "charlotte-country-day:late.entries[3].chip.word"
+      ],
+      "t": "بطاقة"
+    },
+    {
+      "text": "Who can ride the late bus to Cornwell",
+      "of": "32be84ed",
+      "at": [
+        "charlotte-country-day:late.entries[3].title"
+      ],
+      "t": "من يمكنه ركوب الحافلة المتأخرة إلى Cornwell"
+    },
+    {
+      "text": "Only students with an annual neighborhood pass. “Seasonal passes are NOT sold for this bus.”",
+      "of": "89b53a54",
+      "at": [
+        "charlotte-country-day:late.entries[3].text"
+      ],
+      "t": "فقط الطلاب الذين لديهم بطاقة سنوية لخطوط الأحياء. «لا تُباع بطاقات موسمية لهذه الحافلة.»"
+    },
+    {
+      "text": "EXTENDED DAY",
+      "of": "9b5cd96a",
+      "at": [
+        "charlotte-country-day:late.entries[4].chip.word"
+      ],
+      "t": "EXTENDED DAY"
+    },
+    {
+      "text": "Middle School students in Extended Day",
+      "of": "58d91f66",
+      "at": [
+        "charlotte-country-day:late.entries[4].title"
+      ],
+      "t": "طلاب Middle School في Extended Day"
+    },
+    {
+      "text": "The after-school program is on Cannon Campus, so these students take the shuttle over from Bissell.",
+      "of": "9021b4a8",
+      "at": [
+        "charlotte-country-day:late.entries[4].text"
+      ],
+      "t": "يُقام برنامج ما بعد المدرسة في Cannon Campus، لذا ينتقل هؤلاء الطلاب إليه من Bissell بالحافلة المكوكية."
+    },
+    {
+      "text": "Registration opens online in May. The deadline for 2026–27 was June 5, and the school’s form now says registration is closed. Seats on neighborhood routes are limited and go first come, first served.",
+      "of": "a2cb5b04",
+      "at": [
+        "charlotte-country-day:signup.headline"
+      ],
+      "t": "يُفتح التسجيل عبر الإنترنت في مايو. وكان الموعد النهائي لعام 2026–27 هو 5 يونيو، ويذكر نموذج المدرسة الآن أن التسجيل مغلق. ومقاعد خطوط الأحياء محدودة وتُمنح بحسب أسبقية التسجيل."
+    },
+    {
+      "text": "May",
+      "of": "3ba7e226",
+      "at": [
+        "charlotte-country-day:signup.entries[0].chip.when"
+      ],
+      "t": "مايو"
+    },
+    {
+      "text": "Registration opens",
+      "of": "57db52b9",
+      "at": [
+        "charlotte-country-day:signup.entries[0].title"
+      ],
+      "t": "فتح التسجيل"
+    },
+    {
+      "text": "Online, for the next school year. The school asks families to register early, because routes “fill quickly.”",
+      "of": "924d3950",
+      "at": [
+        "charlotte-country-day:signup.entries[0].text"
+      ],
+      "t": "عبر الإنترنت، للعام الدراسي التالي. وتطلب المدرسة من العائلات التسجيل مبكرًا لأن الخطوط «تمتلئ بسرعة»."
+    },
+    {
+      "text": "Deadline for 2026–27",
+      "of": "5dfef636",
+      "at": [
+        "charlotte-country-day:signup.entries[1].title"
+      ],
+      "t": "الموعد النهائي لعام 2026–27"
+    },
+    {
+      "text": "A bus contract received after June 5 waits until the first week of September. No changes are made between June 5 and then. The online form now reads “Registration Closed.”",
+      "of": "ac07ba9e",
+      "at": [
+        "charlotte-country-day:signup.entries[1].text"
+      ],
+      "t": "عقد الحافلة الذي يصل بعد 5 يونيو ينتظر حتى الأسبوع الأول من سبتمبر. ولا تُجرى أي تغييرات من 5 يونيو حتى ذلك الحين. ويُظهر النموذج الإلكتروني الآن عبارة «Registration Closed» (التسجيل مغلق)."
+    },
+    {
+      "text": "August",
+      "of": "5ddb609c",
+      "at": [
+        "charlotte-country-day:signup.entries[2].chip.when"
+      ],
+      "t": "أغسطس"
+    },
+    {
+      "text": "Passes arrive",
+      "of": "6e77716b",
+      "at": [
+        "charlotte-country-day:signup.entries[2].title"
+      ],
+      "t": "وصول البطاقات"
+    },
+    {
+      "text": "With them come directions for each parking lot: where buses park, where to drop students off, and how to enter and leave.",
+      "of": "ce1938a5",
+      "at": [
+        "charlotte-country-day:signup.entries[2].text"
+      ],
+      "t": "وتصل معها إرشادات لكل موقف سيارات: أين تقف الحافلات، وأين يُنزَل الطلاب، وكيفية الدخول والخروج."
+    },
+    {
+      "text": "SHUTTLE",
+      "of": "cc19d5c6",
+      "at": [
+        "charlotte-country-day:signup.entries[3].chip.word"
+      ],
+      "t": "حافلة مكوكية"
+    },
+    {
+      "text": "The campus shuttle has room for everyone",
+      "of": "ed06f545",
+      "at": [
+        "charlotte-country-day:signup.entries[3].title"
+      ],
+      "t": "الحافلة المكوكية بين الحرمين تتّسع للجميع"
+    },
+    {
+      "text": "There is no limit on shuttle seats, but riders still need to register.",
+      "of": "211b18d7",
+      "at": [
+        "charlotte-country-day:signup.entries[3].text"
+      ],
+      "t": "لا حدّ لعدد مقاعد الحافلة المكوكية، لكن على الركاب التسجيل مع ذلك."
+    },
+    {
+      "text": "DELAYS",
+      "of": "902f1f71",
+      "at": [
+        "charlotte-country-day:signup.entries[4].chip.word"
+      ],
+      "t": "تأخيرات"
+    },
+    {
+      "text": "If a bus runs late",
+      "of": "547a1c11",
+      "at": [
+        "charlotte-country-day:signup.entries[4].title"
+      ],
+      "t": "إذا تأخرت الحافلة"
+    },
+    {
+      "text": "Families are told by email or voice message, so the phone numbers on file need to be current.",
+      "of": "995d0662",
+      "at": [
+        "charlotte-country-day:signup.entries[4].text"
+      ],
+      "t": "تُبلَّغ العائلات بالبريد الإلكتروني أو برسالة صوتية، لذا يجب أن تكون أرقام الهاتف المسجّلة محدَّثة."
+    },
+    {
+      "text": "CONTACT",
+      "of": "d04dc443",
+      "at": [
+        "charlotte-country-day:signup.entries[5].chip.word"
+      ],
+      "t": "للتواصل"
+    },
+    {
+      "text": "Who to ask about the bus",
+      "of": "89a0df01",
+      "at": [
+        "charlotte-country-day:signup.entries[5].title"
+      ],
+      "t": "من تسأل عن الحافلة"
+    },
+    {
+      "text": "Lynette Harris in the Business Office, lynette.harris@charlottecountryday.org.",
+      "of": "30066607",
+      "at": [
+        "charlotte-country-day:signup.entries[5].text"
+      ],
+      "t": "Lynette Harris في Business Office (المكتب الإداري)، lynette.harris@charlottecountryday.org"
+    },
+    {
+      "text": "Lower School carpool runs on set times by grade, at two entrances. Students in grades 10–12 may drive with a $10 parking sticker, but ninth graders may not.",
+      "of": "f9908b75",
+      "at": [
+        "charlotte-country-day:carpool.headline"
+      ],
+      "t": "يجري إنزال طلاب Lower School واصطحابهم بالسيارات في أوقات محدّدة لكل صف، عند مدخلين. ويمكن لطلاب الصفوف 10–12 القيادة بملصق موقف سيارات سعره $10، أما طلاب الصف التاسع فلا يمكنهم ذلك."
+    },
+    {
+      "text": "Lower School morning drop-off",
+      "of": "133af1eb",
+      "at": [
+        "charlotte-country-day:carpool.cells[0].title"
+      ],
+      "t": "الإنزال الصباحي في Lower School"
+    },
+    {
+      "text": "7:45–8:00 am",
+      "of": "e0d1c0d0",
+      "at": [
+        "charlotte-country-day:carpool.cells[0].value"
+      ],
+      "t": "7:45–8:00 صباحًا"
+    },
+    {
+      "text": "On Cannon Campus. JK and kindergarten, with their older siblings, use the back entrance on Buccaneer Blvd, off Fairview Road. Grades 1–4 use the front entrance on Carmel Road.",
+      "of": "ab93d75d",
+      "at": [
+        "charlotte-country-day:carpool.cells[0].text"
+      ],
+      "t": "في Cannon Campus. يستخدم أطفال JK ورياض الأطفال، مع أشقائهم الأكبر سنًا، المدخل الخلفي في Buccaneer Blvd قرب Fairview Road. وتستخدم الصفوف 1–4 المدخل الأمامي في Carmel Road."
+    },
+    {
+      "text": "Early drop-off",
+      "of": "f353adc9",
+      "at": [
+        "charlotte-country-day:carpool.cells[1].title"
+      ],
+      "t": "الإنزال المبكّر"
+    },
+    {
+      "text": "7:15–7:45 am",
+      "of": "8de28651",
+      "at": [
+        "charlotte-country-day:carpool.cells[1].value"
+      ],
+      "t": "7:15–7:45 صباحًا"
+    },
+    {
+      "text": "Supervised Morning Wait is free for Lower School students who arrive early. Drop off at the curb in front of the Lower School Office.",
+      "of": "c6c3e493",
+      "at": [
+        "charlotte-country-day:carpool.cells[1].text"
+      ],
+      "t": "برنامج Supervised Morning Wait (الانتظار الصباحي تحت الإشراف) مجاني لطلاب Lower School الذين يصلون مبكرًا. أنزِلهم عند الرصيف أمام مكتب Lower School."
+    },
+    {
+      "text": "Afternoon pickup at Fairview Road",
+      "of": "ac908dcd",
+      "at": [
+        "charlotte-country-day:carpool.cells[2].title"
+      ],
+      "t": "الاصطحاب بعد الظهر من Fairview Road"
+    },
+    {
+      "text": "JK at 1:15 pm, kindergarten at 2:00 pm, grade 1 at 2:50 pm and grade 3 at 3:05 pm.",
+      "of": "39eb0cc7",
+      "at": [
+        "charlotte-country-day:carpool.cells[2].text"
+      ],
+      "t": "أطفال JK عند 1:15 مساءً، ورياض الأطفال عند 2:00 مساءً، والصف 1 عند 2:50 مساءً، والصف 3 عند 3:05 مساءً."
+    },
+    {
+      "text": "Afternoon pickup at Carmel Road",
+      "of": "a27191c8",
+      "at": [
+        "charlotte-country-day:carpool.cells[3].title"
+      ],
+      "t": "الاصطحاب بعد الظهر من Carmel Road"
+    },
+    {
+      "text": "Grade 2 at 2:50 pm and grade 4 at 3:05 pm, in front of the Lower School Office.",
+      "of": "e08909cc",
+      "at": [
+        "charlotte-country-day:carpool.cells[3].text"
+      ],
+      "t": "الصف 2 عند 2:50 مساءً والصف 4 عند 3:05 مساءً، أمام مكتب Lower School."
+    },
+    {
+      "text": "Carpools with more than one grade",
+      "of": "281c1ecb",
+      "at": [
+        "charlotte-country-day:carpool.cells[4].title"
+      ],
+      "t": "سيارات تقلّ أطفالًا من أكثر من صف"
+    },
+    {
+      "text": "Younger children are walked to the oldest child’s pickup spot and picked up there.",
+      "of": "49a1cde4",
+      "at": [
+        "charlotte-country-day:carpool.cells[4].text"
+      ],
+      "t": "يُرافَق الأطفال الأصغر سيرًا إلى نقطة اصطحاب الطفل الأكبر، ويُصطحبون من هناك."
+    },
+    {
+      "text": "If you are running late",
+      "of": "41598240",
+      "at": [
+        "charlotte-country-day:carpool.cells[5].title"
+      ],
+      "t": "إذا كنت ستتأخر"
+    },
+    {
+      "text": "A Lower School child not picked up within 10 minutes goes to Extended Day, which charges a fee.",
+      "of": "1f4017ed",
+      "at": [
+        "charlotte-country-day:carpool.cells[5].text"
+      ],
+      "t": "طفل Lower School الذي لا يُصطحب خلال 10 دقائق ينتقل إلى Extended Day، وهو برنامج برسوم."
+    },
+    {
+      "text": "Waiting for a Middle School sibling",
+      "of": "c10ddfd9",
+      "at": [
+        "charlotte-country-day:carpool.cells[6].title"
+      ],
+      "t": "انتظار شقيق في Middle School"
+    },
+    {
+      "text": "Late Wait Carpool is for grades 1–4 with a sibling riding the bus over from Bissell Campus. Pickup is in front of the Claudia Belk building.",
+      "of": "3569cf24",
+      "at": [
+        "charlotte-country-day:carpool.cells[6].text"
+      ],
+      "t": "برنامج Late Wait Carpool (الانتظار المتأخر للسيارات) مخصّص للصفوف 1–4 ممّن لديهم شقيق يصل بالحافلة من Bissell Campus. ويكون الاصطحاب أمام مبنى Claudia Belk."
+    },
+    {
+      "text": "Middle School drop-off and pickup",
+      "of": "a668f920",
+      "at": [
+        "charlotte-country-day:carpool.cells[7].title"
+      ],
+      "t": "الإنزال والاصطحاب في Middle School"
+    },
+    {
+      "text": "On Bissell Campus, use the areas behind the gym and the Dowd Science Building. The front lot is for buses and for families who also have a Lower School student, and for quick stops such as appointments.",
+      "of": "2413c380",
+      "at": [
+        "charlotte-country-day:carpool.cells[7].text"
+      ],
+      "t": "في Bissell Campus، استخدم المناطق الواقعة خلف الصالة الرياضية وDowd Science Building. أما الموقف الأمامي فهو للحافلات، وللعائلات التي لديها أيضًا طالب في Lower School، وللتوقفات السريعة مثل المواعيد."
+    },
+    {
+      "text": "Middle and Upper School carpool times",
+      "of": "9933b789",
+      "at": [
+        "charlotte-country-day:carpool.cells[8].title"
+      ],
+      "t": "أوقات الإنزال والاصطحاب في Middle School وUpper School"
+    },
+    {
+      "text": "The school’s pages and handbooks give no carpool window for these grades. Middle School runs 8 am–3:10 pm, and Upper School runs 8 am–3:15 pm.",
+      "of": "66670cf3",
+      "at": [
+        "charlotte-country-day:carpool.cells[8].text"
+      ],
+      "t": "لا تعطي صفحات المدرسة وأدلّتها أي فترة زمنية للإنزال والاصطحاب لهذه الصفوف. ويمتد دوام Middle School من 8 صباحًا إلى 3:10 مساءً، ودوام Upper School من 8 صباحًا إلى 3:15 مساءً."
+    },
+    {
+      "text": "How early can Middle and Upper School students be dropped off, how late can they be picked up, and where is the Upper School carpool line?",
+      "of": "e38db59c",
+      "at": [
+        "charlotte-country-day:carpool.cells[8].question"
+      ],
+      "t": "ما أبكر وقت يمكن فيه إنزال طلاب Middle School وUpper School، وما آخر وقت لاصطحابهم، وأين يقع صفّ سيارات Upper School؟"
+    },
+    {
+      "text": "Student drivers",
+      "of": "a2697e17",
+      "at": [
+        "charlotte-country-day:carpool.cells[9].title"
+      ],
+      "t": "الطلاب السائقون"
+    },
+    {
+      "text": "For a parking sticker, cash only. Licensed students in grades 10–12 get a numbered, assigned spot. Breaking a parking or driving rule brings a $25 fine.",
+      "of": "ae38889c",
+      "at": [
+        "charlotte-country-day:carpool.cells[9].text"
+      ],
+      "t": "لملصق موقف السيارات، نقدًا فقط. ويحصل طلاب الصفوف 10–12 الحاصلون على رخصة على مكان مرقّم ومخصّص. ومخالفة قاعدة من قواعد الوقوف أو القيادة غرامتها $25."
+    },
+    {
+      "text": "Lightning hold",
+      "of": "0c135b06",
+      "at": [
+        "charlotte-country-day:carpool.cells[10].title"
+      ],
+      "t": "التوقف عند البرق"
+    },
+    {
+      "text": "When the lightning alarm sounds, students do not get in or out of cars in carpool until the all-clear signal.",
+      "of": "7b505bba",
+      "at": [
+        "charlotte-country-day:carpool.cells[10].text"
+      ],
+      "t": "عندما ينطلق إنذار البرق، لا يصعد الطلاب إلى السيارات ولا ينزلون منها حتى صدور إشارة زوال الخطر."
+    },
+    {
+      "text": "Uber and Lyft",
+      "of": "00f82809",
+      "at": [
+        "charlotte-country-day:carpool.cells[11].title"
+      ],
+      "t": "Uber وLyft"
+    },
+    {
+      "text": "Students under 18 may not use them to get to or from school unless the account holder, who must be over 18, rides along.",
+      "of": "0c44d1ab",
+      "at": [
+        "charlotte-country-day:carpool.cells[11].text"
+      ],
+      "t": "لا يجوز للطلاب دون سن 18 استخدامهما للذهاب إلى المدرسة أو العودة منها، إلا إذا رافقهم صاحب الحساب، الذي يجب أن يكون عمره أكثر من 18 عامًا."
+    },
+    {
+      "text": "Questions the school’s own pages leave open, to bring to a tour or an admissions call.",
+      "of": "1efec13f",
+      "at": [
+        "charlotte-country-day:ask.headline"
+      ],
+      "t": "أسئلة تتركها صفحات المدرسة بلا إجابة، لتطرحها في جولة أو في مكالمة مع مكتب القبول."
+    },
+    {
+      "text": "What does a rider from Sugar Creek pay? The fee table lists Myers Park/Cornwell, Charlotte Country Club and the shuttle only.",
+      "of": "15102f30",
+      "at": [
+        "charlotte-country-day:ask.questions[0]"
+      ],
+      "t": "كم يدفع الراكب من Sugar Creek؟ لا يذكر جدول الرسوم سوى Myers Park/Cornwell وCharlotte Country Club والحافلة المكوكية."
+    },
+    {
+      "text": "When is the bus bill due? One page says half in August and half in January. Another says September 15 and December 15. A third says monthly.",
+      "of": "1ad67b56",
+      "at": [
+        "charlotte-country-day:ask.questions[1]"
+      ],
+      "t": "متى تُستحق فاتورة الحافلة؟ تقول صفحة إن النصف في أغسطس والنصف في يناير. وتقول أخرى 15 سبتمبر و15 ديسمبر. وتقول ثالثة شهريًا."
+    },
+    {
+      "text": "Your About page says “7 bus stops.” The route schedule names six neighborhood stops. Which is the seventh?",
+      "of": "70dc48e3",
+      "at": [
+        "charlotte-country-day:ask.questions[2]"
+      ],
+      "t": "تقول صفحة About لديكم «7 محطات للحافلات». ويسمّي جدول الخطوط ست محطات في الأحياء. فما هي السابعة؟"
+    },
+    {
+      "text": "Does the morning shuttle leave Bissell Campus at 7:35 am or 7:20 am? The bus page gives both.",
+      "of": "1f1ca8b4",
+      "at": [
+        "charlotte-country-day:ask.questions[3]"
+      ],
+      "t": "هل تغادر الحافلة المكوكية الصباحية Bissell Campus عند 7:35 صباحًا أم 7:20 صباحًا؟ تعطي صفحة الحافلات الوقتين معًا."
+    },
+    {
+      "text": "The Lower School handbook shows the Fairview Road gate closed at 2:00 pm and 3:05 pm. How do kindergarten and third-grade families get in for pickup then?",
+      "of": "049eee6f",
+      "at": [
+        "charlotte-country-day:ask.questions[4]"
+      ],
+      "t": "يُظهر دليل Lower School أن بوابة Fairview Road مغلقة عند 2:00 مساءً و3:05 مساءً. فكيف تدخل عائلات رياض الأطفال والصف الثالث للاصطحاب حينها؟"
+    },
+    {
+      "text": "Is a daily or seasonal bus pass sold, and what does it cost?",
+      "of": "4ae2093a",
+      "at": [
+        "charlotte-country-day:ask.questions[5]"
+      ],
+      "t": "هل تُباع بطاقة حافلة يومية أو موسمية، وكم سعرها؟"
+    },
+    {
+      "text": "Your endowment page says extra support for scholarship families “might include” transportation. Can financial aid help with bus fees?",
+      "of": "b2641b3e",
+      "at": [
+        "charlotte-country-day:ask.questions[6]"
+      ],
+      "t": "تقول صفحة الوقف المالي لديكم إن الدعم الإضافي لعائلات المنح «قد يشمل» النقل. فهل يمكن أن تساعد المساعدات المالية في رسوم الحافلة؟"
+    },
+    {
+      "text": "Where do JK and kindergarten bus riders wait? Their day ends before the first afternoon bus leaves at 3:00 pm.",
+      "of": "57a5ef41",
+      "at": [
+        "charlotte-country-day:ask.questions[7]"
+      ],
+      "t": "أين ينتظر ركاب الحافلة من JK ورياض الأطفال؟ ينتهي يومهم قبل مغادرة أول حافلة بعد الظهر عند 3:00 مساءً."
+    },
+    {
+      "text": "The bus form for 2026–27 says registration is closed. Is there a waitlist for a seat?",
+      "of": "3a7fec60",
+      "at": [
+        "charlotte-country-day:ask.questions[8]"
+      ],
+      "t": "يذكر نموذج الحافلة لعام 2026–27 أن التسجيل مغلق. فهل توجد قائمة انتظار للحصول على مقعد؟"
+    },
+    {
+      "text": "Is there a bus for students who stay later than 5:15 pm for practices or rehearsals?",
+      "of": "45738f0c",
+      "at": [
+        "charlotte-country-day:ask.questions[9]"
+      ],
+      "t": "هل توجد حافلة للطلاب الذين يبقون بعد 5:15 مساءً للتدريبات الرياضية أو البروفات؟"
+    },
+    {
+      "text": "December 23, 2026",
+      "of": "76eefbb3",
+      "at": [
+        "charlotte-country-day:ask.asOf"
+      ],
+      "t": "23 ديسمبر 2026"
+    }
+  ]
+}
