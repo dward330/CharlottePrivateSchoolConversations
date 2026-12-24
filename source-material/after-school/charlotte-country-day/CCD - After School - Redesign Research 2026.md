@@ -56,9 +56,11 @@ Notes & gaps
 - Upper School (grades 9–12): NO Extended Day coverage. Extended Day is explicitly JK–8
   on every page. Upper School students may access enrichment classes (a 3:45–4:45 pm
   slot exists) but there is no supervised-care program for them.
-- Before-school care during the school year: NOT PUBLISHED. Nothing on the Quick
-  Reference guide, the FAQ, or anywhere else. Before-care exists only for summer camps
-  (7:30–9:00 am).
+- Before-school care during the school year: Lower School only. "Supervised Morning Wait is
+  available, free of charge, for students who arrive early to school, from 7:15–7:45 am."
+  (https://www.charlottecountryday.org/bucsnet/back-to-school/lower-school). Nothing earlier,
+  and nothing for Middle School, is published. Corrected 2026-12-23 (plan `transportccd`):
+  this line first said none was published.
 - Half-day / conference / professional days: "The program operates on a full-day basis
   during parent conferences and faculty professional days at a separate cost," with
   special activities planned. The separate cost is NOT PUBLISHED. School holiday and
@@ -267,8 +269,8 @@ Watch-outs
 - Conflicting ratio figures: 12:1 on the enrichment hub versus up to 20:1 in the
   per-grade table. Both are published by the school.
 - No Middle School differentiation published.
-- Before-school care is entirely NOT PUBLISHED for the school year despite an 8:00 am
-  start across all divisions.
+- Before-school care for the school year is the Lower School's free Supervised Morning Wait,
+  7:15–7:45 am, and nothing else is published (corrected 2026-12-23, plan `transportccd`).
 - Fragmented systems: Extended Day registers via Veracross, enrichment and summer via
   UltraCamp, swim via Jackrabbit — three portals, three logins, three billing rhythms.
 - Outside providers mean outside terms — fees, refunds and vetting sit with the vendor.
@@ -281,7 +283,7 @@ Visit checklist
 - Is homework help staffed by teachers or by supervision-only staff?
 - Are Middle School students programmed separately from Lower School?
 - Does financial aid ever apply to Extended Day? If not, what do aided families do?
-- Is there any before-school or early drop-off option during the school year?
+- Is there any supervised drop-off before 7:15 am, or any for Middle School students?
 - Registration closed June 5 — what are the options now for 2026-27?
 - What is the separate cost for full-day care on conference and professional days, and
   how many such days are there?
@@ -398,3 +400,12 @@ Read in Claude in Chrome before rewriting the portals watchout (plan step 7):
   becomes "Four portals, four logins — Extended Day on Veracross, enrichment on SchoolDoc,
   summer on CampDoc, swim on Jackrabbit", and the enrichment gap flag names SchoolDoc as the
   portal the class list sits behind.
+
+### Re-verification 2026-12-23 (plan `transportccd`, implement)
+
+The Lower School Back-to-School Essentials page
+(https://www.charlottecountryday.org/bucsnet/back-to-school/lower-school), read in Claude in
+Chrome, publishes a free Supervised Morning Wait for early arrivals, 7:15–7:45 am, and the
+2026–27 Lower School Family Handbook agrees. The record had said before-school care was not
+published, so three lines above and three on the After School card were corrected. The quotes
+are in `source-material/transportation/charlotte-country-day/`.

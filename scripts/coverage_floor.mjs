@@ -94,8 +94,12 @@ const FLOOR_EXCLUDED_KEYS = new Set(['cup-finish', 'cup-titles', 'cup-best'])
  * NOT here: it is counted in the area floor (user, 2026-12-14, "Count it now").
  * Every school can publish its basic facts, and every new school gets the
  * section through /add-school.
+ *
+ * Transportation & Carpool (2026-12-23, plan `transportccd`) is left out: a
+ * school may publish nothing on getting to school, and the area is added later
+ * by its own skill, so a candidate is never marked down for lacking it.
  */
-const FLOOR_EXCLUDED_AREAS = new Set(['read-reviews', 'faith-spiritual-life'])
+const FLOOR_EXCLUDED_AREAS = new Set(['read-reviews', 'faith-spiritual-life', 'transportation'])
 const isFloorExcluded = (r) => FLOOR_EXCLUDED_TOPICS.has(r.topic) || FLOOR_EXCLUDED_KEYS.has(r.key)
 
 /** Pull each VALUE_METRICS row's `values:{…}` block by brace-matching. Every row

@@ -187,6 +187,17 @@ import {
   glanceCardIsWide,
 } from '../data/schoolGlance.ts'
 import { SchoolGlanceCardBody, SchoolGlanceStatBand } from '../components/SchoolGlance.tsx'
+import {
+  transportationProgram,
+  loadTransportationOverlay,
+  TRANSPORTATION_CARDS,
+  WIDE_TRANSPORTATION_CARDS,
+} from '../data/transportation.ts'
+import {
+  TransportationCardBody,
+  TransportationLead,
+  TransportationStatBand,
+} from '../components/Transportation.tsx'
 import { WelcomeVideo, ClassVideo, PlayIcon } from '../components/WelcomeVideo.tsx'
 import { LatestNews, NewspaperIcon } from '../components/LatestNews.tsx'
 import { newsSourceFor } from '../lib/news/sources.ts'
@@ -598,6 +609,7 @@ export function SchoolDetail({ slug }: { slug: string }) {
       loadLearningSupportOverlay(lang),
       loadFaithLifeOverlay(lang),
       loadSchoolGlanceOverlay(lang),
+      loadTransportationOverlay(lang),
       /* The content overlay must be warmed BEFORE loadMetricGroups reads it —
          it resolves blocks synchronously off the cached index, so racing them
          would render English on first paint. */
@@ -616,8 +628,9 @@ export function SchoolDetail({ slug }: { slug: string }) {
          what `tsc -b` caught when Summer Programs made it nine. Admissions
          made it ten. High School Placement made it eleven. International
          Travel made it twelve. Learning Support made it thirteen. Faith &
-         Spiritual Life made it fourteen. School at a Glance made it fifteen. */
-    ]).then(([, , , , , , , , , , , , , , , ...entries]) => {
+         Spiritual Life made it fourteen. School at a Glance made it fifteen.
+         Transportation & Carpool made it sixteen. */
+    ]).then(([, , , , , , , , , , , , , , , , ...entries]) => {
       if (!alive) return
       setLoaded(Object.fromEntries(entries))
       setReady(true)
@@ -1017,9 +1030,17 @@ export function SchoolDetail({ slug }: { slug: string }) {
       t.slug === 'school-at-a-glance' ? schoolGlanceProgram(slug, lang) : undefined
     const sgCards = sgEntry ? SCHOOL_GLANCE_CARDS.filter((c) => sgEntry[c.key] != null) : []
     const glance = sgCards.length > 0 ? sgEntry : undefined
-    /* All three areas share the `ls-section` look and take the school's
+    /* Transportation & Carpool: the same full substitution — six structured
+       cards replace the ingested prose, folded onto one metric key by
+       RULES.transportation (plan `transportccd`). Only Charlotte Country Day
+       is researched. Same present-but-empty guard as the areas above. */
+    const trEntry =
+      t.slug === 'transportation' ? transportationProgram(slug, lang) : undefined
+    const trCards = trEntry ? TRANSPORTATION_CARDS.filter((c) => trEntry[c.key] != null) : []
+    const transport = trCards.length > 0 ? trEntry : undefined
+    /* All four areas share the `ls-section` look and take the school's
        own two colors from their data file. */
-    const sectionColors = (learning ?? faith ?? glance)?.colors
+    const sectionColors = (learning ?? faith ?? glance ?? transport)?.colors
     /* Read Reviews: link boxes to review sites replace the ingested
        link list, folded onto one metric key by RULES['read-reviews'].
        No cards (plan `readreviews`). */
@@ -1049,6 +1070,8 @@ export function SchoolDetail({ slug }: { slug: string }) {
                       ? flCards.length
                       : glance
                       ? sgCards.length
+                      : transport
+                      ? trCards.length
                       : clubs
                       ? clubsCards.length + groups.length
                       : groups.length
@@ -1067,6 +1090,7 @@ export function SchoolDetail({ slug }: { slug: string }) {
       (t.slug === 'learning-support' && learning) ||
       (t.slug === 'faith-spiritual-life' && faith) ||
       (t.slug === 'school-at-a-glance' && glance) ||
+      (t.slug === 'transportation' && transport) ||
       (t.slug === 'read-reviews' && hasReviews)
         ? []
         : groups
@@ -1195,8 +1219,9 @@ export function SchoolDetail({ slug }: { slug: string }) {
         /* Learning Support takes the school's own colours (the handoff's
            navy + Vegas gold for Hickory Grove): --brand for ink and
            fills, --ls-gold for rules and badges only. Faith &
-           Spiritual Life (plan `faithlife`) and School at a Glance (plan
-           `addschoolglanceccd`) share the look. */
+           Spiritual Life (plan `faithlife`), School at a Glance (plan
+           `addschoolglanceccd`) and Transportation & Carpool (plan
+           `transportccd`) share the look. */
         style={
           sectionColors
             ? ({ '--brand': sectionColors.brand, '--ls-gold': sectionColors.gold } as React.CSSProperties)
@@ -1346,6 +1371,16 @@ export function SchoolDetail({ slug }: { slug: string }) {
             their own plan. */}
         {ready && t.slug === 'school-at-a-glance' && glance && (
           <SchoolGlanceStatBand program={glance} />
+        )}
+
+        {/* Transportation & Carpool: the lead line, then its stat band — the
+            topic's own data. The area is off Compare (COMPARE_DEFERRED_TOPICS)
+            until its rows get their own plan. */}
+        {ready && t.slug === 'transportation' && transport && (
+          <>
+            <TransportationLead program={transport} />
+            <TransportationStatBand program={transport} />
+          </>
         )}
 
         {/* Read Reviews: the boxes and the map are the whole area. */}
@@ -1816,6 +1851,38 @@ export function SchoolDetail({ slug }: { slug: string }) {
                 </summary>
                 <div className="note-card-body">
                   <SchoolGlanceCardBody program={glance} cardKey={card.key} schoolName={school.name} />
+                </div>
+              </details>
+            ))}
+          </div>
+        )}
+
+        {/* Transportation & Carpool: up to six cards in the fixed order set by
+            TRANSPORTATION_CARDS. Bus Routes & Stops and Ask the School span the
+            full row; the rest sit two-up. Titles are constant chrome. */}
+        {ready && t.slug === 'transportation' && transport && (
+          <div className="note-cards">
+            {trCards.map((card) => (
+              <details
+                key={card.key}
+                id={cardLinkId(areaEn, cardTitle(enT, 'transportation', card.key, card.title))}
+                data-card={`transportation:${card.key}`}
+                className={`note-card note-card-report note-card-ls${WIDE_TRANSPORTATION_CARDS.has(card.key) ? ' note-card-wide' : ''}${nfClass('transportation', card.key)}`}
+              >
+                <summary>
+                  {cardNew('transportation', card.key) && <NewFlag variant="card" />}
+                  <span className="note-card-head">
+                    <span className="topic-title">
+                      {cardTitle(tr, 'transportation', card.key, card.title)}
+                    </span>
+                    <span className="topic-teaser">
+                      {localizeMoneyText(transport[card.key]!.headline)}
+                    </span>
+                  </span>
+                  <span className="plusmark"><PlusIcon /></span>
+                </summary>
+                <div className="note-card-body">
+                  <TransportationCardBody program={transport} cardKey={card.key} />
                 </div>
               </details>
             ))}

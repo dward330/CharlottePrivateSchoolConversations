@@ -78,6 +78,9 @@ export const NEW_CONTENT: readonly NewContentEntry[] = [
   { kind: 'area', school: 'charlotte-prep', area: 'school-at-a-glance', addedOn: '2026-12-24' }, // plan addschoolglanceprep
   { kind: 'area', school: 'trinity-episcopal', area: 'school-at-a-glance', addedOn: '2026-12-24' }, // plan addschoolglancetrinity
 
+  // Transportation & Carpool
+  { kind: 'area', school: 'charlotte-country-day', area: 'transportation', addedOn: '2026-12-24' }, // plan transportccd; date set at merge
+
   // Admissions
   { kind: 'area', school: 'carmel-christian', area: 'admissions', addedOn: '2026-12-19' }, // a5d43e75 #597
   { kind: 'area', school: 'cannon', area: 'admissions', addedOn: '2026-12-19' }, // plan cannonadmissions; date and sha/PR set at merge

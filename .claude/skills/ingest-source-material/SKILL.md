@@ -91,6 +91,10 @@ src/content/<topic>/<school>.json          (per-school-topic text the web app la
                 └─ scripts/check_metrics.mjs verifies these against the manifest
 ```
 
+**Every file in a school folder is ingested, PDFs included**, and its full text ships in
+`src/content/`. A raw file kept only for re-checking (a family handbook, a route sheet) goes in
+`source-material/<topic>/_raw/<school>/`: a folder whose name starts with `_` is skipped.
+
 Two passes: `build_docs.py` produces the notes + manifest; then
 `scripts/build_site_content.py` slices those notes into the per-school-topic JSON the
 React app reads. Always run the second pass after the first, or the website's school
@@ -248,12 +252,13 @@ school page, so it is a UX change by definition: get the user's approval on the 
 its card breakdown before wiring `TOPIC_ORDER` / `SECTION_ORDER`.
 
 **Catch-all areas need no new rule per record.** Admissions, Global Exposure, Learning
-Support, Faith & Spiritual Life, School at a Glance, Summer Programs and Read Reviews render
-their cards from a typed data module, not from the ingested prose. Each one's `RULES` array is a single
+Support, Faith & Spiritual Life, School at a Glance, Transportation & Carpool, Summer Programs
+and Read Reviews render their cards from a typed data module, not from the ingested prose. Each one's `RULES` array is a single
 catch-all, `{ match: /.*/, key: … }`, so any new record folds onto that key and never
 slugifies into a card. Ingesting a record for one of
 them updates the notes and the manifest; the cards change only when the data file does.
-(School at a Glance joined 2026-12-14, plan `addschoolglanceccd`.)
+(School at a Glance joined 2026-12-14, plan `addschoolglanceccd`; Transportation & Carpool
+2026-12-23, plan `transportccd`.)
 
 ### 2. Comparison numbers → `src/data/metricValues.ts`
 

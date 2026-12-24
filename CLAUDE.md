@@ -441,29 +441,42 @@ and [`src/data/schoolGlance/README.md`](src/data/schoolGlance/README.md).
 
 ### Transportation & Carpool research area — `/transportation-and-carpool`
 
-**Transportation & Carpool** (slug `transportation`) is a planned research area on how
+**Transportation & Carpool** (slug `transportation`) is a six-card research area on how
 students get to a school: bus routes and stops, what the bus costs, shuttles and the late
 bus, signing up, and carpool, parking and student driving, then Ask the School. It was idea
 #3 from `/research-area-ideas` on 2026-12-14, named by the user that day, and its design is
-the design project page *Transportation & Carpool Section*, drawn from Charlotte Country Day
-and approved on 2026-12-23. **It is not built yet.** `/transportation-and-carpool <school>`
-is modeled on `/school-at-a-glance`: it reads the design page every run, researches the
-school's own site in Claude in Chrome, scores a go / no-go and hands off to `/plan`. Its
-first run, on **Charlotte Country Day**, also plans the one-time build of the area, which
-will sit **directly after After School**, off Compare and out of the `/add-school` area
-floor (a school may publish nothing on getting to school).
+the design project page *Transportation & Carpool Section*, approved on 2026-12-23.
+**Charlotte Country Day is the first school** (plan `transportccd`). The data lives in
+`src/data/transportation.ts` (registry `TRANSPORTATION_CARDS`, the types, the overlay loader)
+and one file per school in `src/data/transportation/<slug>.ts`; the cards render from
+`src/components/Transportation.tsx` on the Learning Support `ls-*` classes, `sg-fig` and
+`sg-year`, with the small pieces it shares with School at a Glance in
+`src/components/GlancePrimitives.tsx`.
+
+It sits **directly after After School**, off Compare (`COMPARE_DEFERRED_TOPICS`) and out of
+the `/add-school` area floor (`FLOOR_EXCLUDED_AREAS`: a school may publish nothing on getting
+to school). `/transportation-and-carpool <school>` adds each later school: it reads the design
+page every run, researches the school's own site in Claude in Chrome, scores a go / no-go and
+hands off to `/plan`. `npm run check:transportation` (in the build) holds the stat tiles and
+the Compare values to the cards, checks that every route's times rise in order, and fails on a
+gap with no question.
 
 Five rules travel with the area. **The design's figures are examples, never data.** **A gap
-is a NOT STATED cell and also a question in Ask the School**, and so is a contradiction
-between the school's own pages, which we never resolve. **There is no standing approval**: a
+is a NOT STATED cell and also a question in Ask the School** (the question is written on the
+cell, and `askQuestions()` puts it first), and so is a contradiction between the school's own
+pages, which we never resolve: when two pages give two figures and neither is clearly the
+specific one, the card prints none. **There is no standing approval**: a
 card, layout or stat pattern the design lacks is a proposal page in the design project, and
 it waits for the user. **Official live pages only**: press is a lead, the skill never signs
 in, and no student or bus driver is named. **Four Compare values are captured per school**
 (bus service, round-trip fare for a first child, activity or late bus, registration
 deadline) and held unrendered until the Compare rows get their own plan. Data beyond the
-design stays in the research record, never unrendered in `src/data`.
+design stays in the research record, never unrendered in `src/data`. **Raw handbooks and route
+sheets go in `source-material/transportation/_raw/<slug>/`**, never the school's own folder:
+the ingest reads every file there, and a handbook would ship in `src/content/`.
 
-See [`.claude/skills/transportation-and-carpool/SKILL.md`](.claude/skills/transportation-and-carpool/SKILL.md).
+See [`.claude/skills/transportation-and-carpool/SKILL.md`](.claude/skills/transportation-and-carpool/SKILL.md)
+and [`src/data/transportation/README.md`](src/data/transportation/README.md).
 
 ### Summer Schedule Builder card — `/summer-schedule-builder`
 

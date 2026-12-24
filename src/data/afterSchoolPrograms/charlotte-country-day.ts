@@ -23,7 +23,7 @@ export const charlotteCountryDay: AfterSchoolProgram = {
     headline:
       'Extended Day covers JK through grade 8 to 6:00 p.m., with five separate pickup tiers — an unusually fine-grained coverage ladder.',
     subhead:
-      'Upper School has no Extended Day at all, and no before-school care is published for the school year. The unusually early 1:15 p.m. JK dismissal is backstopped by its own 2:00 p.m. tier.',
+      'Upper School has no Extended Day at all. The only before-school care published is the Lower School’s free Supervised Morning Wait, 7:15–7:45 a.m. The unusually early 1:15 p.m. JK dismissal is backstopped by its own 2:00 p.m. tier.',
     hours: ['1 pm', '2 pm', '3 pm', '4 pm', '5 pm', '6 pm'],
     basisNote:
       'Prices on the bars are the **full-time monthly rate — 5 days a week**, the most common case. Country Day contracts 1–5 days a week, and the cheaper day-counts are substantially less; open **The Cost Planner** below to price any of the 13 published combinations. The 3:00 p.m. pickup is for carpool siblings only.',
@@ -102,7 +102,7 @@ export const charlotteCountryDay: AfterSchoolProgram = {
     flags: [
       {
         kind: 'gap',
-        text: 'No before-school care is published for the school year, despite an 8:00 a.m. start across all divisions. Morning care exists only for summer camps.',
+        text: 'The only before-school care published for the school year is the Lower School’s free Supervised Morning Wait, 7:15–7:45 a.m. Nothing earlier, and nothing for Middle School, is published.',
       },
       {
         kind: 'gap',
@@ -121,6 +121,10 @@ export const charlotteCountryDay: AfterSchoolProgram = {
       {
         label: 'charlottecountryday.org — Quick Reference (all dismissal times)',
         url: 'https://www.charlottecountryday.org/bucsnet/quick-reference',
+      },
+      {
+        label: 'charlottecountryday.org — Lower School Back-to-School Essentials (Supervised Morning Wait)',
+        url: 'https://www.charlottecountryday.org/bucsnet/back-to-school/lower-school',
       },
       {
         label: 'charlottecountryday.org — Extended Day (tiers, program dates, drop-in, late fee)',
@@ -411,7 +415,7 @@ export const charlotteCountryDay: AfterSchoolProgram = {
       'Is homework help staffed by teachers, or is it supervision only?',
       'Are Middle School students programmed separately from Lower School? What does an 8th grader do at 5:00 p.m.?',
       'Does financial aid ever apply to Extended Day? If not, what do aided families do for after-care?',
-      'Is there any before-school or early drop-off option during the school year?',
+      'Is there any supervised drop-off before 7:15 a.m., or any for Middle School students?',
       'Registration closed 5 June — what are the options now for 2026-27?',
       'What is the separate cost for full-day care on conference and professional days, and how many such days are there?',
       'What happens on school holidays, snow days and breaks?',

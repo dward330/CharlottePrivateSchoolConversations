@@ -378,6 +378,21 @@ Captured from **Providence Day**.
 | `a-day-inside-enrichment` | a-day-inside-enrichment | 11 | Providence Day | https://charlotteschoolinsights.com/school/providence-day/#after-school/a-day-inside-enrichment |
 | `verdict-and-visit-checklist` | verdict-and-visit-checklist | 12 | Providence Day | https://charlotteschoolinsights.com/school/providence-day/#after-school/verdict-and-visit-checklist |
 
+### Transportation & Carpool
+
+Captured from **Charlotte Country Day** (plan `transportccd`), **unfolded** (`--cap 200000`) so
+all twelve routes, twelve carpool cells and twelve questions show. The page was the approved
+mock (read at version `1798084136-3e05`) until the built area replaced it.
+
+| Card (link name) | Kind | Held by | Captured from | Deep link |
+|---|---|--:|---|---|
+| `bus-routes-and-stops` | route groups, AM / PM legend | 1 | Charlotte Country Day | https://charlotteschoolinsights.com/school/charlotte-country-day/#transportation-and-carpool/bus-routes-and-stops |
+| `what-the-bus-costs` | grid, a NOT STATED cell | 1 | Charlotte Country Day | https://charlotteschoolinsights.com/school/charlotte-country-day/#transportation-and-carpool/what-the-bus-costs |
+| `shuttle-and-late-bus` | entries, time and word chips | 1 | Charlotte Country Day | https://charlotteschoolinsights.com/school/charlotte-country-day/#transportation-and-carpool/shuttle-and-late-bus |
+| `signing-up` | entries, date and word chips | 1 | Charlotte Country Day | https://charlotteschoolinsights.com/school/charlotte-country-day/#transportation-and-carpool/signing-up |
+| `carpool-parking-and-driving` | grid, cells with and without a figure | 1 | Charlotte Country Day | https://charlotteschoolinsights.com/school/charlotte-country-day/#transportation-and-carpool/carpool-parking-and-driving |
+| `ask-the-school` | questions, gap questions first | 1 | Charlotte Country Day | https://charlotteschoolinsights.com/school/charlotte-country-day/#transportation-and-carpool/ask-the-school |
+
 ### Summer Programs
 
 Captured from **Providence Day**.

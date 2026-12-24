@@ -1,0 +1,191 @@
+#!/usr/bin/env node
+/**
+ * check:transportation — each school's Transportation & Carpool data must agree
+ * with itself, and with the research folder behind it.
+ *
+ * WHY THIS EXISTS. The area (plan `transportccd`, 2026-12-23) prints the same
+ * facts more than once: a stat tile restates a card, and the four Compare values
+ * wait in the data file UNRENDERED, so nobody would see one go stale. A bus
+ * timetable is also 41 hand-typed times. And Ask the School is composed from the
+ * NOT STATED cells, so a lost question disappears without a trace.
+ *
+ * Asserts, for every src/data/transportation/<slug>.ts:
+ *   1. TILES — a stat tile's value appears char-for-char on one of the school's
+ *      cards (a count of routes may instead equal the number of route rows);
+ *   2. COMPARE — every fare amount, late-bus time and deadline date in `compare`
+ *      appears char-for-char on a card, each fare's school year too, and
+ *      `busService.routes` equals the number of route rows;
+ *   3. TIMES — a route's stop times parse (`7:20 am`) and rise in order, and
+ *      every time agrees with its group's direction (`am` / `pm`);
+ *   4. FARES — a cost cell with a `$` value names its school year (`2026–27`);
+ *   5. QUESTIONS — every NOT STATED cell has a question, and no question
+ *      appears twice in askQuestions(). A school with a gap has an `ask` card;
+ *   6. NO ALL-GAP CARD — a grid card holds at least one published fact, and no
+ *      card is empty;
+ *   7. FOLDERS — the data files and the source-material/transportation/<slug>/
+ *      folders name the same schools (folders starting with `_` hold raw files
+ *      or Compare-only records, and render nothing), and each data file is
+ *      registered in PROGRAMS.
+ *
+ * Run: npm run check:transportation  (chained into `npm run build`).
+ * TRANSPORT_DIR=<dir> points it at a copy of the data files and
+ * TRANSPORT_SOURCE_DIR=<dir> at another research folder, for negative tests.
+ */
+import fs from 'node:fs'
+import path from 'node:path'
+import { pathToFileURL } from 'node:url'
+import { askQuestions } from '../src/data/transportationAsk.ts'
+
+const DIR = process.env.TRANSPORT_DIR || 'src/data/transportation'
+const SOURCE_DIR = process.env.TRANSPORT_SOURCE_DIR || 'source-material/transportation'
+const REGISTRY = 'src/data/transportation.ts'
+const SCHOOL_YEAR = /\b20\d\d–\d\d\b/
+
+const errors = []
+
+/** '7:20 am' → minutes after midnight, or null when it is not a clock time. */
+function minutes(time) {
+  const m = /^(\d{1,2}):(\d{2}) (am|pm)$/.exec(time)
+  if (!m) return null
+  const [h, min] = [Number(m[1]), Number(m[2])]
+  if (h < 1 || h > 12 || min > 59) return null
+  return ((h % 12) + (m[3] === 'pm' ? 12 : 0)) * 60 + min
+}
+
+/** Every string a card prints: not its sources, and not the dev-only notes. */
+function printed(card) {
+  const out = []
+  const walk = (v, key) => {
+    if (key === 'sources' || key === 'verify') return
+    if (typeof v === 'string') out.push(v)
+    else if (Array.isArray(v)) v.forEach((x) => walk(x))
+    else if (v && typeof v === 'object') for (const [k, x] of Object.entries(v)) walk(x, k)
+  }
+  walk(card)
+  return out
+}
+
+/**
+ * Does `needle` appear whole in one of the strings? A digit, or a separator
+ * leading into one, on either side means it is part of a longer figure: `$1,67`
+ * must not pass on `$1,670`, nor `5:15 pm` on `15:15 pm`.
+ */
+function appears(needle, strings) {
+  const esc = needle.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')
+  const re = new RegExp(`(?<![\\d$]|\\d[.,:])${esc}(?![A-Za-z\\d]|[.,:]\\d)`)
+  return strings.some((s) => re.test(s))
+}
+
+const files = fs.readdirSync(DIR).filter((f) => f.endsWith('.ts')).sort()
+const slugs = files.map((f) => f.replace(/\.ts$/, ''))
+if (!slugs.length) {
+  console.error(`check:transportation: no data files in ${DIR} — nothing to check, which is itself wrong.`)
+  process.exit(2)
+}
+
+/* ---------------------------------------------------------- 7. folders -- */
+
+const folders = fs
+  .readdirSync(SOURCE_DIR, { withFileTypes: true })
+  .filter((d) => d.isDirectory() && !d.name.startsWith('_'))
+  .map((d) => d.name)
+for (const s of folders)
+  if (!slugs.includes(s))
+    errors.push(`${s}: has a research folder in ${SOURCE_DIR}/ but no data file, so its section would render as prose. A Compare-only record belongs in _compare/`)
+for (const s of slugs)
+  if (!folders.includes(s))
+    errors.push(`${s}: has a data file but no research folder in ${SOURCE_DIR}/, so its section never renders`)
+const registry = fs.readFileSync(REGISTRY, 'utf8')
+for (const s of slugs)
+  if (!registry.includes(`'./transportation/${s}.ts'`))
+    errors.push(`${s}: its data file is not imported in ${REGISTRY}`)
+
+/* ------------------------------------------------------- per-school data -- */
+
+const CARD_KEYS = ['routes', 'cost', 'late', 'signup', 'carpool', 'ask']
+let routeCount = 0
+let stopCount = 0
+let questionCount = 0
+
+for (const slug of slugs) {
+  const mod = await import(pathToFileURL(path.resolve(DIR, `${slug}.ts`)).href)
+  const p = Object.values(mod).find((v) => v && typeof v === 'object' && v.stats && v.compare)
+  if (!p) {
+    errors.push(`${slug}: exports no TransportationProgram`)
+    continue
+  }
+  const bad = (msg) => errors.push(`${slug}: ${msg}`)
+  const rows = (p.routes?.groups ?? []).flatMap((g) => g.rows)
+  const cards = CARD_KEYS.filter((k) => p[k])
+  // Ask the School restates figures inside questions, so it backs nothing.
+  const text = cards.filter((k) => k !== 'ask').flatMap((k) => printed(p[k]))
+
+  /* 1. tiles */
+  for (const s of p.stats) {
+    const isRouteCount = /^\d+$/.test(s.value) && Number(s.value) === rows.length && /route/i.test(s.label)
+    if (!isRouteCount && !appears(s.value, text))
+      bad(`stat tile "${s.value}" (${s.label}) is not printed char-for-char on any card`)
+  }
+
+  /* 2. compare */
+  const { busService, roundTripFare: fare, lateBus, deadline } = p.compare
+  if (busService.status === 'yes' && busService.routes !== rows.length)
+    bad(`compare.busService.routes is ${busService.routes}, but the routes card holds ${rows.length} route rows`)
+  if (fare.status === 'year') {
+    for (const [name, f] of [['low', fare.low], ['high', fare.high]])
+      if (f && !appears(f.amount, text)) bad(`compare.roundTripFare.${name} "${f.amount}" is not printed on any card`)
+    if (!appears(fare.schoolYear, text)) bad(`compare.roundTripFare.schoolYear "${fare.schoolYear}" is not printed on any card`)
+  }
+  if (lateBus.status === 'time' && !appears(lateBus.time, text))
+    bad(`compare.lateBus.time "${lateBus.time}" is not printed on any card`)
+  if (deadline.status === 'date' && !appears(deadline.date, text))
+    bad(`compare.deadline.date "${deadline.date}" is not printed on any card`)
+
+  /* 3. times */
+  for (const g of p.routes?.groups ?? []) {
+    for (const r of g.rows) {
+      let last = -1
+      for (const s of r.stops) {
+        const at = minutes(s.time)
+        if (at === null) {
+          bad(`${r.name}, ${s.stop}: "${s.time}" is not a clock time like "7:20 am"`)
+          continue
+        }
+        if (!s.time.endsWith(g.direction)) bad(`${r.name}, ${s.stop}: "${s.time}" sits in the ${g.direction} group "${g.name}"`)
+        if (at <= last) bad(`${r.name}, ${s.stop}: "${s.time}" is not later than the stop before it`)
+        last = at
+        stopCount++
+      }
+    }
+  }
+  routeCount += rows.length
+
+  /* 4. fares */
+  for (const c of p.cost?.cells ?? [])
+    if (c.value?.includes('$') && !SCHOOL_YEAR.test(c.text)) bad(`cost cell "${c.title}" (${c.value}) names no school year`)
+
+  /* 5. questions */
+  const gaps = [p.cost, p.carpool].flatMap((c) => c?.cells ?? []).filter((c) => c.status === 'notStated')
+  for (const c of gaps) if (!c.question?.trim()) bad(`NOT STATED cell "${c.title}" has no question for Ask the School`)
+  if (gaps.length && !p.ask) bad('has a NOT STATED cell but no Ask the School card to carry its question')
+  const qs = askQuestions(p)
+  for (const q of new Set(qs.filter((x, i) => qs.indexOf(x) !== i))) bad(`Ask the School shows a question twice: "${q}"`)
+  questionCount += qs.length
+
+  /* 6. no empty or all-gap card */
+  for (const k of ['cost', 'carpool'])
+    if (p[k] && !p[k].cells.some((c) => c.status !== 'notStated')) bad(`the ${k} card holds no published fact: omit the card`)
+  for (const k of ['late', 'signup']) if (p[k] && !p[k].entries.length) bad(`the ${k} card has no entries: omit the card`)
+  if (p.routes && !rows.length) bad('the routes card has no routes: omit the card')
+  if (p.ask && !qs.length) bad('the ask card has no questions: omit the card')
+}
+
+if (errors.length) {
+  console.error(`check:transportation: ${errors.length} problem(s)\n`)
+  for (const e of errors) console.error(`  ✗ ${e}`)
+  console.error('\nThe school page is the source: fix the data against the research record in source-material/transportation/.')
+  process.exit(1)
+}
+console.log(
+  `✓ check:transportation: ${slugs.length} school(s), ${routeCount} routes, ${stopCount} timed stops, ${questionCount} questions; tiles, Compare values and gaps all agree with the cards`,
+)

@@ -72,6 +72,8 @@ export const TOPICS = {
   'faith-spiritual-life': 'faithLife',
   // Charlotte Country Day (2026-12-14, plan `addschoolglanceccd`). Registered from the start, same reason.
   'school-at-a-glance': 'schoolGlance',
+  // Charlotte Country Day (2026-12-23, plan `transportccd`). Registered from the start, same reason.
+  transportation: 'transportation',
   'course-offerings': null,   // single module + accessor, see ACCESSORS
   'financial-aid-report': null,
   'metric-values': null,

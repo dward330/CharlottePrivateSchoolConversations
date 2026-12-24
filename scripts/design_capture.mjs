@@ -894,6 +894,7 @@ const AREA_FILES = {
   'international-travel': 'International Travel Section Redesign.dc.html',
   'learning-support': 'Learning Support Section Redesign.dc.html',
   'faith-spiritual-life': 'Faith & Spiritual Life Section.dc.html',
+  'transportation': 'Transportation & Carpool Section.dc.html',
   'read-reviews': 'Read Reviews Section.dc.html',
   'student-clubs': 'Clubs Section Redesign.dc.html',
   'the-arts': 'Arts Section Redesign.dc.html',

@@ -10,7 +10,8 @@ description: >
   students get to school (in Claude in Chrome, since most roster sites block scripted
   fetches), records every fact with its URL and read date, re-verifies what the cards would
   print, captures the four Compare values, scores a go / no-go and hands off to /plan. The
-  FIRST run (Charlotte Country Day) also plans the one-time build of the area itself. A
+  area is built (Charlotte Country Day first, plan transportccd, 2026-12-23), so each run adds
+  one school to it. A
   school that needs a card or layout the design does not have gets a design-change proposal
   page and waits for the user's approval; there is NO standing approval here. Use when the
   user types /transportation-and-carpool, or asks to "add Transportation & Carpool for
@@ -155,12 +156,11 @@ One strong proposal is better than five marginal ones.
 2. **Confirm the school by name and city** on its own pages. Same-name schools exist in
    other states.
 3. **Pick the mode from the repo, never from memory:**
-   - **First-school mode** when `src/data/transportation.ts` does not exist. The area is not
-     built. The plan this run hands off builds the area once (Part A) and adds this school
-     (Part B), kept as separately labelled steps. The first school is **Charlotte Country
-     Day** (user, 2026-12-23), so the built page can be compared with the design side by
-     side. If the user names another school while the area is unbuilt, say so and ask.
-   - **Next-school mode** once it exists. Read its live contract in Step 1.
+   - **Next-school mode is the normal case**: the area was built on 2026-12-23 (plan
+     `transportccd`, Charlotte Country Day first). Read its live contract in Step 1. Cannon is
+     the user's choice for the second school (2026-12-23).
+   - **First-school mode** (history) applied while `src/data/transportation.ts` did not exist: its
+     plan built the area once (Part A) and added Charlotte Country Day (Part B).
 4. If the school already holds the area, ask whether this is a refresh. If
    `.claude/plans/INDEX.md` already has a plan for it, say so.
 5. Tell the developer to turn on the Claude in Chrome extension, and confirm it is connected.
@@ -229,13 +229,15 @@ When a theme is not found, write what was looked at. "Not found in this read" is
 published": before recording NOT STATED, check the transportation page, the handbooks, the
 fee schedule and every division's arrival page.
 
-**Save the raw material beside the record** in
-`source-material/transportation/<slug>/`: route PDFs, fee schedules, registration forms and
-images of route maps. `.gitignore` keeps everything there except `.md` files out of the
-repo, so these stay on this machine as a re-verification aid. (School at a Glance keeps no
-raw files; a timetable is easier to re-check against its PDF.) The committed record is the
-`.md` in Step 3. Look at each image for a readable
-student name first.
+**Save the raw material in `source-material/transportation/_raw/<slug>/`**: route PDFs, fee
+schedules, handbooks, registration forms and images of route maps. **⛔ Never in the school's
+own `<slug>/` folder.** The ingest reads every file there, PDFs included, and puts its full
+text in `src/content/`, which ships publicly; three family handbooks came close to shipping
+that way in the first run. A folder whose name starts with `_` is skipped. `.gitignore` keeps
+everything except `.md` files out of the repo, so these stay on this machine as a
+re-verification aid. (School at a Glance keeps no raw files; a timetable is easier to re-check
+against its PDF.) The committed record is the `.md` in Step 3. Look at each image for a
+readable student name first.
 
 ## Step 3 — the research record
 
@@ -243,7 +245,7 @@ Write `source-material/transportation/<slug>/<School> - Transportation & Carpool
 
 - a provenance header (who, when, how: "read in Claude in Chrome on <date>");
 - **a sources table**: every page and file read, its URL, the date read, and the local
-  filename when a raw copy was saved;
+  filename when a raw copy was saved in `_raw/<slug>/`;
 - per theme, every fact as a quote copied char-for-char, with its page URL;
 - **"Stated two ways"**: every fact the school prints differently on two of its pages, with
   both quotes and URLs. Each one a parent would care about becomes an Ask the School
@@ -400,8 +402,30 @@ Step 6.
 **Next-school plans** add the school's data file and register it, ingest the record, and
 add no component or CSS unless an approved proposal drew a new shape.
 
-**The first-build plan (Part A, once) must also cover the list below.** Keep Part A and
-Part B as separately labelled steps in the one plan.
+### What the first build settled (plan `transportccd`, 2026-12-23)
+
+- **Ask the School is composed.** A gap cell carries its own `question`; `askQuestions()`
+  (`src/data/transportationAsk.ts`) shows the gap questions first (cost, then carpool), then
+  `ask.questions`. Never type a gap's question into `ask.questions` too.
+- **No figure is printed when the school's pages give two** and neither is clearly the specific
+  one. Country Day's bus billing dates (three versions; user, 2026-12-23) and the time of its
+  morning shuttle from Bissell (two) appear only as quoted questions.
+- **A cell may have no figure** (a rule, a place), but a gap cell may never have one.
+- **Entry chips are data** in the school's own terms (`PASS`, `DELAYS`). Only AM, PM and NOT
+  STATED are chrome.
+- **Times are written `7:20 am`** and translate their am/pm only. **Stop names never translate.**
+- **The `compare` block** is `busService`, `roundTripFare`, `lateBus` and `deadline`, each with a
+  `status`. Copy its shape from `src/data/transportation/charlotte-country-day.ts`.
+- **`npm run check:transportation`** (in the build) fails on a tile or Compare value no card
+  prints, a wrong route count, times out of order, a fare with no school year, a gap with no
+  question, a repeated question, an all-gap card, and a research folder with no data file.
+- **Another card may contradict what this run finds.** Country Day's After School card said no
+  before-school care was published; the Lower School's carpool page publishes a free one. Grep
+  the school's other data files for the opposite claim, not only for the same figure.
+
+### The first-build list (done, kept as history)
+
+Part A shipped with Charlotte Country Day. This is what it covered.
 
 - **The area:** topic slug `transportation` (the design's `topic-transportation`; permanent
   once shipped), display name "Transportation & Carpool", so card links read
@@ -461,7 +485,7 @@ user's English review. **Never deploy** unless the user asks at that moment.
 | New cards and shapes | standing approval, drawn first | **approval per proposal**, on a proposal page |
 | Second source | the school's Form 990, for finances | none |
 | Press | never evidence | a LEAD only, same result |
-| Raw files | none kept | route PDFs and maps saved locally beside the record |
+| Raw files | none kept | route PDFs, handbooks and maps saved locally in `_raw/<slug>/`, outside the ingest |
 | `/add-school` floor | counted | not counted |
 
 ## Deliberately cannot

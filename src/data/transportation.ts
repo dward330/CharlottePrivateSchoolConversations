@@ -1,0 +1,355 @@
+// Structured data for the "Transportation & Carpool" research area — how a
+// child gets to this school and home again. Six cards in a fixed order: bus
+// routes and stops, what the bus costs, the shuttle and late bus, signing up,
+// carpool, parking and driving, then Ask the School. Every card is optional per
+// school, and a card with zero items is omitted.
+//
+// From the design project page "Transportation & Carpool Section" (approved by
+// the user 2026-12-23, plan `transportccd`), built first for Charlotte Country
+// Day. It reuses the Learning Support and School at a Glance card vocabulary
+// (`ls-*`, `sg-fig`, `sg-year`) and adds no class of its own. The section sits
+// directly after After School. It is off Compare (COMPARE_DEFERRED_TOPICS) until
+// its rows get their own plan, and out of the /add-school area floor
+// (FLOOR_EXCLUDED_AREAS): a school may publish nothing on getting to school.
+//
+// The rules that shape every type below (see ./transportation/README.md):
+//
+//  - ONLY THE SCHOOL'S OWN LIVE PAGES ARE EVIDENCE, and documents those pages
+//    link to. Local press is a lead, never a source.
+//  - A GAP IS SHOWN, NEVER BLANK, AND IS ALSO A QUESTION. A cell for something
+//    the pages do not state is `status: 'notStated'`, and its type requires the
+//    `question` a parent would ask. askQuestions() puts those questions first in
+//    Ask the School, so a gap has one copy of its question to translate.
+//  - A CONTRADICTION BETWEEN THE SCHOOL'S OWN PAGES IS A QUESTION, never ours
+//    to resolve. No figure is printed when two pages give two and neither is
+//    clearly the specific one.
+//  - A ROUTE'S STOPS ARE AN ORDERED LIST. The component draws the arrow between
+//    them, `→` or, right to left, `←`. An arrow is never typed in the data.
+//  - FIGURES ARE COPIED CHAR-FOR-CHAR from the school's page, and a fare always
+//    states its school year.
+//  - NO CROSS-SCHOOL COMPARISONS, no student and no bus driver named.
+//  - RESEARCH BOOKKEEPING goes in `verify` only, which renders on the dev
+//    server alone.
+//  - NO STANDING APPROVAL. More or fewer routes, cells, entries and questions
+//    are data. A new card, layout, icon or stat pattern is a proposal page in
+//    the design project, and it waits for the user.
+
+import type { Source } from '../components/SourceRow.tsx'
+
+/* ------------------------------------------------------------------ types -- */
+
+/**
+ * The icon beside a grid cell's title, from the design: a map pin, an arrow, two
+ * heads, a car, a lightning bolt, a parking sign, a clock. A new icon is a
+ * design change: draw it in the design project first.
+ */
+export type TransportIcon = 'pin' | 'arrow' | 'people' | 'car' | 'bolt' | 'parking' | 'clock'
+
+/** The section lead: a bold sentence, then a muted follow-on. */
+export type TransportLead = {
+  strong: string
+  muted?: string
+}
+
+/** One stat tile. Its value is also printed on a card, char-for-char. */
+export type TransportStat = {
+  value: string
+  label: string
+  note?: string
+}
+
+/** One stop. `stop` is a proper noun, never translated; `time` is prose. */
+export type TransportStop = {
+  stop: string
+  time: string
+}
+
+/** One route: its name and its stops, in the order the bus makes them. */
+export type TransportRoute = {
+  name: string
+  stops: TransportStop[]
+}
+
+/** A run of routes in one direction. The group name is the school's own term. */
+export type TransportRouteGroup = {
+  name: string
+  direction: 'am' | 'pm'
+  rows: TransportRoute[]
+}
+
+/** A grid cell with a published fact. `value` is the figure, when there is one. */
+export type TransportFactCell = {
+  icon: TransportIcon
+  title: string
+  value?: string
+  text: string
+  status?: never
+  question?: never
+}
+
+/**
+ * A grid cell for something the school's pages do not state. It renders a
+ * dashed NOT STATED chip where the figure would be, and its question opens Ask
+ * the School.
+ */
+export type TransportGapCell = {
+  icon: TransportIcon
+  title: string
+  value?: never
+  text: string
+  status: 'notStated'
+  question: string
+}
+
+/** A grid cell: a published fact, or a gap with its question. */
+export type TransportCell = TransportFactCell | TransportGapCell
+
+/** A time or date chip (`5:15 pm`, `June 5`), as the school prints it. */
+export type TransportWhenChip = {
+  when: string
+  word?: never
+}
+
+/** A word chip in the school's own terms (`PASS`, `DELAYS`). Data, not chrome. */
+export type TransportWordChip = {
+  word: string
+  when?: never
+}
+
+/** The chip beside an entry: a time or date, or a word. */
+export type TransportChip = TransportWhenChip | TransportWordChip
+
+/** One chip + title + text row. */
+export type TransportEntry = {
+  chip: TransportChip
+  title: string
+  text: string
+}
+
+/**
+ * Every card but Ask carries `headline` (the teaser under the card title),
+ * `sources` and an optional `verify` (research bookkeeping: dev server only).
+ * The fields are written out on each card type, never shared through an
+ * intersection: `gen_data_schema.mjs` reads `export type X = { … }` as text.
+ */
+export type TransportRoutesCard = {
+  headline: string
+  groups: TransportRouteGroup[]
+  note?: string
+  sources: Source[]
+  verify?: string[]
+}
+
+export type TransportGridCard = {
+  headline: string
+  cells: TransportCell[]
+  note?: string
+  sources: Source[]
+  verify?: string[]
+}
+
+export type TransportEntriesCard = {
+  headline: string
+  entries: TransportEntry[]
+  note?: string
+  sources: Source[]
+  verify?: string[]
+}
+
+/**
+ * Ask the School. `questions` holds the questions that are NOT a gap cell's
+ * own: contradictions and anything else the pages leave open. The page shows
+ * askQuestions(program), which puts the gap questions first.
+ */
+export type TransportAskCard = {
+  headline: string
+  questions: string[]
+  asOf: string
+  verify?: string[]
+}
+
+/* The four Compare values. UNRENDERED ON PURPOSE: the area is off Compare until
+   its rows get their own plan, and these wait for it. Never translated (pinned
+   out of the prose extractor). check:transportation holds each one to a card. */
+
+export type TransportBusYes = {
+  status: 'yes'
+  routes: number
+}
+
+/** `no` only when the school says so. */
+export type TransportBusOther = {
+  status: 'no' | 'notStated'
+}
+
+export type TransportBusService = TransportBusYes | TransportBusOther
+
+/** A fare as printed, with its zone. */
+export type TransportFare = {
+  amount: string
+  zone: string
+}
+
+/** The lowest and, when zones differ, the highest full-year round-trip fare. */
+export type TransportYearFare = {
+  status: 'year'
+  low: TransportFare
+  high?: TransportFare
+  schoolYear: string
+}
+
+/** A school that prices another way (per ride, per month), as published. */
+export type TransportOtherFare = {
+  status: 'other'
+  basis: string
+}
+
+export type TransportFareNotStated = {
+  status: 'notStated'
+}
+
+export type TransportRoundTripFare = TransportYearFare | TransportOtherFare | TransportFareNotStated
+
+export type TransportLateBusTime = {
+  status: 'time'
+  time: string
+  from: string
+}
+
+/** `none` only when the school says so. */
+export type TransportLateBusOther = {
+  status: 'none' | 'notStated'
+}
+
+export type TransportLateBus = TransportLateBusTime | TransportLateBusOther
+
+export type TransportDeadlineDate = {
+  status: 'date'
+  date: string
+  schoolYear: string
+}
+
+/** `rolling` only when the school says so. */
+export type TransportDeadlineOther = {
+  status: 'rolling' | 'notStated'
+}
+
+export type TransportDeadline = TransportDeadlineDate | TransportDeadlineOther
+
+export type TransportCompare = {
+  busService: TransportBusService
+  roundTripFare: TransportRoundTripFare
+  lateBus: TransportLateBus
+  deadline: TransportDeadline
+}
+
+/** One school's Transportation & Carpool entry. */
+export type TransportationProgram = {
+  /**
+   * The section takes the school's colors: `brand` for ink and fills, `gold`
+   * (the second accent) for rules and badges only.
+   */
+  colors: { brand: string; gold: string }
+  lead: TransportLead
+  /** ≤4 tiles; the strip renders nothing when empty. */
+  stats: TransportStat[]
+  /** The four Compare values, typed and unrendered (see above). */
+  compare: TransportCompare
+  routes?: TransportRoutesCard
+  cost?: TransportGridCard
+  late?: TransportEntriesCard
+  signup?: TransportEntriesCard
+  carpool?: TransportGridCard
+  ask?: TransportAskCard
+}
+
+/**
+ * The card contract — order is fixed across schools, and each `key` matches the
+ * optional field on TransportationProgram so SchoolDetail can filter to the
+ * cards a school actually has. Titles are chrome (`cards.transportation.<key>`).
+ */
+export const TRANSPORTATION_CARDS = [
+  { key: 'routes', title: 'Bus Routes & Stops' },
+  { key: 'cost', title: 'What the Bus Costs' },
+  { key: 'late', title: 'Shuttle & Late Bus' },
+  { key: 'signup', title: 'Signing Up' },
+  { key: 'carpool', title: 'Carpool, Parking & Driving' },
+  { key: 'ask', title: 'Ask the School' },
+] as const satisfies readonly {
+  key: 'routes' | 'cost' | 'late' | 'signup' | 'carpool' | 'ask'
+  title: string
+}[]
+
+export type TransportationCardKey = (typeof TRANSPORTATION_CARDS)[number]['key']
+
+/** Cards that span the full grid row when closed, from the design. */
+export const WIDE_TRANSPORTATION_CARDS: ReadonlySet<TransportationCardKey> = new Set([
+  'routes',
+  'ask',
+])
+
+/* ------------------------------------------------------------ school data -- */
+
+/**
+ * Per-school entries live in ./transportation/<slug>.ts. Charlotte Country Day
+ * (plan `transportccd`) is the first. A school is ABSENT until researched,
+ * rather than present-and-empty, and with no source-material folder the section
+ * never renders on its page.
+ */
+import {
+  localized,
+  indexOverlay,
+  setOverlayIndex,
+  overlayIndex,
+  hasOverlay,
+  type OverlayFile,
+} from '../lib/localizeData.ts'
+import { charlotteCountryDay } from './transportation/charlotte-country-day.ts'
+
+const PROGRAMS: Record<string, TransportationProgram> = {
+  'charlotte-country-day': charlotteCountryDay,
+}
+
+/* ---------------------------------------------------------- translations -- */
+
+/**
+ * Locale overlays for this topic's prose, loaded on demand.
+ *
+ * MUST stand alone — `import.meta.glob` is a compile-time transform, and a
+ * runtime guard around it survives into the output where `import.meta.glob` is
+ * undefined, silently resolving every overlay to nothing. See afterSchool.ts.
+ */
+const overlayFiles = import.meta.glob<OverlayFile>('./overlays/transportation.*.json', {
+  import: 'default',
+})
+
+/** Warms the overlay for a locale; resolves once the index is ready. */
+export async function loadTransportationOverlay(lang: string): Promise<void> {
+  if (hasOverlay('transportation', lang)) return
+  const load = overlayFiles?.[`./overlays/transportation.${lang}.json`]
+  if (!load) {
+    setOverlayIndex('transportation', lang, undefined)
+    return
+  }
+  try {
+    setOverlayIndex('transportation', lang, indexOverlay(await load()))
+  } catch {
+    // A missing or malformed overlay must not break the page: English stands in.
+    setOverlayIndex('transportation', lang, undefined)
+  }
+}
+
+/**
+ * The structured Transportation & Carpool entry for a school, or undefined.
+ *
+ * With no overlay for `lang` this returns the English object BY REFERENCE (see
+ * the identity requirement in src/lib/localizeData.ts).
+ */
+export function transportationProgram(
+  slug: string,
+  lang = 'en',
+): TransportationProgram | undefined {
+  const en = PROGRAMS[slug]
+  if (!en || lang === 'en') return en
+  return localized(en, overlayIndex('transportation', lang), slug)
+}

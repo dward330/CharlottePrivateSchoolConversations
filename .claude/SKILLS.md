@@ -32,7 +32,7 @@
 | 🎧 | [`learning-support-episode`](#learning-support-episode) | One school's Learning Support → podcast | ❌ Generates files | Single |
 | ✝️ | [`faith-life`](#faith-life) | A faith-based school's own site → two research passes → go/no-go → Faith & Spiritual Life plan | ❌ Never | — |
 | 🏛️ | [`school-at-a-glance`](#school-at-a-glance) | The school's own live site → every basic fact (size, faculty, who stays, governance, finances, history) → go/no-go → School at a Glance plan | ❌ Never | — |
-| 🚌 | [`transportation-and-carpool`](#transportation-and-carpool) | The school's own live site → bus routes, fares, shuttle and late bus, sign-up, carpool and parking → four Compare values → go/no-go → Transportation & Carpool plan (the first run also plans the area's one-time build) | ❌ Never | — |
+| 🚌 | [`transportation-and-carpool`](#transportation-and-carpool) | The school's own live site → bus routes, fares, shuttle and late bus, sign-up, carpool and parking → four Compare values → go/no-go → Transportation & Carpool plan | ❌ Never | — |
 | 🏆 | [`wells-fargo-cup`](#wells-fargo-cup) | Official Cup tables → go/no-go → next school's Cup card plan | ❌ Never | — |
 | 🗓️ | [`summer-schedule-builder`](#summer-schedule-builder) | The school's live summer pages + brochure → shape fit → go/no-go → Summer Schedule Builder plan | ❌ Never | — |
 | 📣 | [`cup-episode`](#cup-episode) | One Cup division → podcast | ❌ Generates files | Single |
@@ -915,10 +915,11 @@ design's cells.
 
 **Research how students get to one school from its own website (bus routes and stops, fares,
 shuttles and the late bus, sign-up, carpool, parking and student driving), decide whether it
-makes a healthy Transportation & Carpool section, and hand a GO to `/plan`. The area is not
-built yet: the first run (Charlotte Country Day) also plans its one-time build.**
+makes a healthy Transportation & Carpool section, and hand a GO to `/plan`. The area is built
+(Charlotte Country Day first, plan `transportccd`), so each run adds one school.**
 
-`.claude/skills/transportation-and-carpool/SKILL.md` · added 2026-12-23
+`.claude/skills/transportation-and-carpool/SKILL.md` · added 2026-12-23 · updated 2026-12-23
+(the area built; raw files moved to `_raw/`)
 
 Picked from `/research-area-ideas` (2026-12-14, idea #3, 7 of 13 schools), named by the user
 the same day, and designed first: the design project page *Transportation & Carpool Section*,
@@ -927,15 +928,15 @@ drawn from Charlotte Country Day. The user approved the design and asked for thi
 
 | Step | What it does |
 |---|---|
-| **0** | Resolves the school from the argument; with none, or no exact match, it asks first. Picks the mode from the repo: **first-school** while `src/data/transportation.ts` does not exist, **next-school** after. |
-| **1** | Reads the approved design page from the design project **every run**, and stops if the artifact connector cannot read it. In next-school mode it also reads the live data contract and every shipped school's file. |
-| **2** | Reads the school's site **in Claude in Chrome**, following transportation wherever it lives: bus pages, public portal pages, handbooks, fee schedules, registration forms, route PDFs, maps, parking and driver policies, carpool pages, a bus provider the school links to. Saves raw PDFs and map images beside the record (local only). |
+| **0** | Resolves the school from the argument; with none, or no exact match, it asks first. Next-school mode is the normal case since the area was built; first-school mode is history. |
+| **1** | Reads the approved design page from the design project **every run**, and stops if the artifact connector cannot read it. It also reads the live data contract and every shipped school's file. |
+| **2** | Reads the school's site **in Claude in Chrome**, following transportation wherever it lives: bus pages, public portal pages, handbooks, fee schedules, registration forms, route PDFs, maps, parking and driver policies, carpool pages, a bus provider the school links to. Saves raw PDFs, handbooks and map images in `source-material/transportation/_raw/<school>/` (local only, never ingested). |
 | **3** | Writes `Official Site Research.md`: a sources table (URL and date read), every fact quoted with its page, stated two ways, not found, **held with no card yet**, the **four Compare values**, LEADs. |
 | **4** | Re-verifies every time, fare, date and quote the cards would print, and that each tile equals its card figure. |
 | **5** | Scores the six cards with counts and gives a **GO / NO-GO**. |
 | **6** | Reports, with three extra parts (found with no place in the design, marked NOT STATED, design change proposals), and asks one round of questions. |
 | **7** | Only when the data clearly does not fit: draws a **design change proposal** on its own page in the design project and waits for approval on that change. |
-| **8** | Invokes `/plan` with the brief. The first plan carries Part A (build the area once) and Part B (this school) as separate steps. |
+| **8** | Invokes `/plan` with the brief. The plan adds the school's data file and its translations; the area itself is built. |
 
 > **⛔ No standing approval.** School at a Glance may add a card without asking; this area
 > may not. A new card, a different card layout, a route map, a fare calculator or a new stat
@@ -954,8 +955,9 @@ drawn from Charlotte Country Day. The user approved the design and asked for thi
 > contradiction between the school's own pages ("7 bus stops" against six named stops) is a
 > question too, never resolved by us.
 
-> **📦 Where things are kept.** The committed record is the research `.md`. Raw PDFs and map
-> images sit beside it but are gitignored, so they stay on the machine that ran the skill.
+> **📦 Where things are kept.** The committed record is the research `.md`. Raw PDFs,
+> handbooks and map images go in `_raw/<school>/`, gitignored and outside the ingest, which
+> would otherwise ship a whole handbook in `src/content/`.
 > Data beyond the design stays in the record's "Held, no card yet" section, never unrendered
 > in `src/data`, which ships publicly and is translated nine times. A school that gets no
 > section keeps its four Compare values in `source-material/transportation/_compare/`,
@@ -963,8 +965,8 @@ drawn from Charlotte Country Day. The user approved the design and asked for thi
 
 > **📊 Four Compare values, no Compare rows.** Bus service, round-trip fare for a first
 > child, activity or late bus, registration deadline: captured per school in a comparable
-> form and held in a typed, unrendered `compare` block. The area is off Compare until its
-> rows get their own plan and design page.
+> form and held in a typed, unrendered `compare` block, which `check:transportation` holds to
+> the cards. The area is off Compare until its rows get their own plan and design page.
 
 > **🔒 Official live pages only; never sign in.** Local press is a LEAD and nothing from it
 > is printed. A third-party bus provider's page counts only when the school's site links to
