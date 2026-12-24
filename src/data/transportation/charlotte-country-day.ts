@@ -74,7 +74,7 @@ export const charlotteCountryDay: TransportationProgram = {
     strong:
       'Getting to school at Charlotte Country Day: buses run from Myers Park, Charlotte Country Club and Sugar Creek, and a shuttle links the Cannon and Bissell campuses. A late activity bus leaves at 5:15 pm.',
     muted:
-      'Families register online by June 5. Seats on neighborhood routes go first come, first served.',
+      'Registration opens online in May, and the deadline for 2026–27 was June 5. Seats on neighborhood routes go first come, first served.',
   },
   stats: [
     {
@@ -95,7 +95,7 @@ export const charlotteCountryDay: TransportationProgram = {
     {
       value: 'June 5',
       label: 'registration deadline',
-      note: 'online registration opens in May',
+      note: 'for 2026–27; online registration opens in May',
     },
   ],
 
@@ -314,7 +314,7 @@ export const charlotteCountryDay: TransportationProgram = {
 
   signup: {
     headline:
-      'Registration opens online in May, and the deadline is June 5. Seats on neighborhood routes are limited and go first come, first served.',
+      'Registration opens online in May. The deadline for 2026–27 was June 5, and the school’s form now says registration is closed. Seats on neighborhood routes are limited and go first come, first served.',
     entries: [
       {
         chip: { when: 'May' },
@@ -323,8 +323,8 @@ export const charlotteCountryDay: TransportationProgram = {
       },
       {
         chip: { when: 'June 5' },
-        title: 'Deadline',
-        text: 'A bus contract received after June 5 waits until the first week of September. No changes are made between June 5 and then.',
+        title: 'Deadline for 2026–27',
+        text: 'A bus contract received after June 5 waits until the first week of September. No changes are made between June 5 and then. The online form now reads “Registration Closed.”',
       },
       {
         chip: { when: 'August' },
@@ -349,7 +349,7 @@ export const charlotteCountryDay: TransportationProgram = {
     ],
     sources: [BUS, FORM, BILL],
     verify: [
-      'The 2026–27 form now reads “Registration Closed”, so the card says when registration opens and closes each year, not that it is open.',
+      'The 2026–27 form now reads “Registration Closed”, and adds that “All events have reached capacity”. That reads like the form tool’s stock wording, so the card prints only that registration is closed.',
       'The bus page’s email link is mistyped (no dot before “org”). The address here is the working form on Understanding Your Bill.',
     ],
   },
@@ -399,7 +399,7 @@ export const charlotteCountryDay: TransportationProgram = {
       {
         icon: 'parking',
         title: 'Middle School drop-off and pickup',
-        text: 'On Bissell Campus, use the areas behind the gym and the Dowd Science Building. The front lot is for buses and for families who also have a Lower School student.',
+        text: 'On Bissell Campus, use the areas behind the gym and the Dowd Science Building. The front lot is for buses and for families who also have a Lower School student, and for quick stops such as appointments.',
       },
       {
         icon: 'clock',
@@ -455,9 +455,9 @@ export const charlotteCountryDay: TransportationProgram = {
       'Does the morning shuttle leave Bissell Campus at 7:35 am or 7:20 am? The bus page gives both.',
       'The Lower School handbook shows the Fairview Road gate closed at 2:00 pm and 3:05 pm. How do kindergarten and third-grade families get in for pickup then?',
       'Is a daily or seasonal bus pass sold, and what does it cost?',
-      'Does financial aid help with bus fees?',
+      'Your endowment page says extra support for scholarship families “might include” transportation. Can financial aid help with bus fees?',
       'Where do JK and kindergarten bus riders wait? Their day ends before the first afternoon bus leaves at 3:00 pm.',
-      'If registration has closed, is there a waitlist for a seat?',
+      'The bus form for 2026–27 says registration is closed. Is there a waitlist for a seat?',
       'Is there a bus for students who stay later than 5:15 pm for practices or rehearsals?',
     ],
     asOf: 'December 23, 2026',

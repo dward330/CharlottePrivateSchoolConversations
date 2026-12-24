@@ -597,7 +597,7 @@ Built 2026-12-23 on `feat/transportccd`. What differs from the plan:
   `SchoolGlance.tsx` into `src/components/GlancePrimitives.tsx`, and both areas import them. The
   School at a Glance HTML for Providence Day and Charlotte Prep is byte-identical to the live site.
 - **The After School research record was corrected too**, not only the card: three lines said
-  before-school care and the late wait were not published. The card's new wording uses "a.m." and
+  before-school care was not published. The card's new wording uses "a.m." and
   "p.m.", as that card already does; this area writes `7:20 am`.
 - **The Compare types carry a `status`** (`yes`, `year`, `time`, `date`), so a later Compare plan
   can tell a published value from an unstated one without reading its text.
