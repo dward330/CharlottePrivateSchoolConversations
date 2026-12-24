@@ -121,6 +121,7 @@ From C10:
 - **Earliest drop-off.** C6 and C4: "as early as 7:30 a.m." C8: "Morning Drop-Off Operational Hours: 7:00 - 8:30 a.m."
 - **Start of the day.** C4: "School begins at 8:05 a.m." C6: Lower and Middle School "Starts at 8:00 a.m."; Upper School "Advisory starts at 8:10 a.m."
 - **Service area.** C5 reaches "South Charlotte". C1 lists only "Charlotte", and the map's Charlotte labels are "Charlotte/Concord" and "Charlotte/University Area".
+- **Cornelius.** C4 names it as a pick-up area and the C2 map labels it. The list of areas in C1 leaves it out.
 
 ## Not found
 
@@ -178,3 +179,4 @@ Re-opened C1, C3, C4, C5, C6, C7, C10 and C11 with the cache bypassed. Every far
 - **Routes card:** the areas served and the named neighborhood stops (C1, C4) did not fit a card that needed a time at every stop. The no-times layout drawn for them on the design page "Transportation & Carpool Section - Proposal - Cannon" is approved, and plan `transportcannon` builds it.
 - **Route count:** print 14, the homepage's figure, in this section as in School at a Glance. Ask the School still quotes "a dozen".
 - **Drop-off page (C7):** print its general car-line rules, with a note that the page was written during the 2025–26 construction. Leave out the temporary bus unloading spot and ask about it.
+- **Middle School 3:15 rule** (2025–26 handbook, a lead above): Ask the School names it, with its year, and asks whether it still holds. After School already prints it.

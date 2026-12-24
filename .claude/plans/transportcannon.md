@@ -409,7 +409,7 @@ Nothing below runs until they confirm the wording. For every bug that review fin
 - [ ] Name check on every new and generated file: no student, no bus driver, no phone number in the
       data file. `src/content/transportation/cannon.json` holds one document.
 - [ ] Real Chrome (headless, never `networkidle`) at 1280 light, 1280 dark and 390, every card open:
-      - Cannon: the section after After School; four tiles, six cards, 14 questions; 11 and 6 pills;
+      - Cannon: the section after After School; four tiles, six cards, 15 questions (14 before the review); 11 and 6 pills;
         one NOT STATED chip and legend on routes and one on carpool; no AM or PM chip, no arrow;
       - Country Day: 12 routes and 41 stops as pills, the same words and order as before, and no
         arrow alone at a line end;
@@ -468,3 +468,20 @@ Phase 1 built 2026-12-24 on `feat/transportcannon`. What differs from the steps 
   untranslated English until Phase 2.
 - **Design project** re-captured at `afba6aab` (artifact version `1798119923-8099`). The proposal page
   was removed, since Cannon's captured page replaced it.
+
+### Adversarial review 2026-12-24
+
+**Pass 1** (reviewed `4cd1d803`): 6 found, 6 confirmed, 0 rejected, 6 fixed, 0 declined.
+
+- #1 should-fix: the FAQ names Cornelius as a pick-up area and the Transportation page's list leaves
+  it out, with no question. **Fixed**: a new question, so Ask the School has 15, and a line in the
+  record's *Stated two ways*.
+- #2 minor: the student-driver question assumed a permit is needed. **Fixed**: it asks whether one is.
+- #3 minor: the late-pickup question did not name the Middle School 3:15 rule that After School
+  prints. **Fixed** (user, 2026-12-24): the question names the 2025–26 handbook and asks whether the
+  rule still holds. This replaces Step 8's wording, which kept that handbook off the page.
+- #4 minor: the Financial Aid entry in `data_dependents.json` listed only Country Day's fares.
+  **Fixed**: Cannon's added.
+- #5 minor: `SKILL.md` gave the old gap-question order in one place. **Fixed**.
+- #6 minor: `DATA-SCHEMA.md` printed the raw `notStated` in the Compare values table. **Fixed** in the
+  generator.

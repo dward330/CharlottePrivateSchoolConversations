@@ -406,7 +406,7 @@ add no component or CSS unless an approved proposal drew a new shape.
 ### What the first build settled (plan `transportccd`, 2026-12-23)
 
 - **Ask the School is composed.** A gap cell carries its own `question`; `askQuestions()`
-  (`src/data/transportationAsk.ts`) shows the gap questions first (cost, then carpool), then
+  (`src/data/transportationAsk.ts`) shows the gap questions first (routes, cost, then carpool), then
   `ask.questions`. Never type a gap's question into `ask.questions` too.
 - **No figure is printed when the school's pages give two** and neither is clearly the specific
   one. Country Day's bus billing dates (three versions; user, 2026-12-23) and the time of its

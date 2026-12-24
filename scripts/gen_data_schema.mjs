@@ -1302,12 +1302,13 @@ for (const s of STRUCTURED) {
     }
     section('**Compare values** `compare` (unrendered)', (prog, add) => {
       const { busService, roundTripFare: f, lateBus, deadline } = prog.compare
-      add('Bus service', busService.status === 'yes' ? `yes, ${busService.routes} routes` : busService.status)
+      const gap = (status) => (status === 'notStated' ? 'not stated' : status)
+      add('Bus service', busService.status === 'yes' ? `yes, ${busService.routes} routes` : gap(busService.status))
       add('Round-trip fare, first child', f.status === 'year'
         ? `${f.low.amount}${f.high ? ` to ${f.high.amount}` : ''}, ${f.schoolYear}`
-        : f.status === 'other' ? f.basis : f.status)
-      add('Activity or late bus', lateBus.status === 'time' ? `${lateBus.time}, ${lateBus.from}` : lateBus.status)
-      add('Registration deadline', deadline.status === 'date' ? `${deadline.date}, ${deadline.schoolYear}` : deadline.status)
+        : f.status === 'other' ? f.basis : gap(f.status))
+      add('Activity or late bus', lateBus.status === 'time' ? `${lateBus.time}, ${lateBus.from}` : gap(lateBus.status))
+      add('Registration deadline', deadline.status === 'date' ? `${deadline.date}, ${deadline.schoolYear}` : gap(deadline.status))
     })
   }
   const missing = schools.map((x) => x.slug).filter((x) => !s.schools.includes(x))

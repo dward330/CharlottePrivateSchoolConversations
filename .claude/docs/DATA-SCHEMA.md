@@ -2162,7 +2162,7 @@ data point.
 
 | Data point | Cannon | Charlotte Country Day |
 |---|:-:|:-:|
-| Questions | 14 (2 from gaps) | 12 (2 from gaps) |
+| Questions | 15 (2 from gaps) | 12 (2 from gaps) |
 
 **Compare values** `compare` (unrendered)
 
@@ -2170,8 +2170,8 @@ data point.
 |---|:-:|:-:|
 | Bus service | yes, 14 routes | yes, 12 routes |
 | Round-trip fare, first child | $1,990, 2026–27 | $1,670 to $1,785, 2026–27 |
-| Activity or late bus | notStated | 5:15 pm, Bissell Campus |
-| Registration deadline | notStated | June 5, 2026–27 |
+| Activity or late bus | not stated | 5:15 pm, Bissell Campus |
+| Registration deadline | not stated | June 5, 2026–27 |
 
 **Schools with data:** 2/13 — absent: `carmel-christian`, `charlotte-catholic`, `charlotte-christian`, `charlotte-latin`, `charlotte-prep`, `covenant-day`, `davidson-day`, `gaston-day`, `hickory-grove-christian`, `providence-day`, `trinity-episcopal`
 
