@@ -19,9 +19,9 @@
 //     field). Five finalist places each year 2023–26 (plan consistency4, X2).
 //
 // Several baseline claims did NOT survive checking and are therefore absent
-// here rather than asserted: the Middle School Chamber Orchestra's state
-// adjudication ratings and the MS "Iron Ring" NCTC honor. (Tri-M and the
-// National Art Honor Society were later found on the Fast Facts page, and the
+// here rather than asserted: the MS "Iron Ring" NCTC honor. (The Middle School
+// Chamber Orchestra's ratings were confirmed on the school's own news page on
+// 2026-12-24, plan `voicepass3`. Tri-M and the National Art Honor Society were later found on the Fast Facts page, and the
 // Upper School course guide names the AP Studio and IB Art titles and the
 // three auditioned honors groups — plan `consistency2`, CCD-9 and CCD-R1.)
 //
@@ -269,10 +269,14 @@ export const charlotteCountryDay: ArtsProgram = {
       },
     ],
     ladderNote:
-      'The school also says its Middle School Chamber Orchestra has earned top ratings at state adjudication. It does not name the festival, year or rating, or list its 20+ music events, so ask about both.',
+      'In March 2026 the school shared that its Middle School Chamber Orchestra earned Superior ratings from every judge at the North Carolina Music Educators Association’s Music Performance Adjudication. The school does not list its 20+ music events, so ask which ones students take part in.',
     sources: [
       { label: 'charlottecountryday.org — Music', url: CCD_MUSIC },
       { label: 'Arts', url: CCD_ARTS },
+      {
+        label: 'School news — Middle School Chamber Orchestra ratings (March 10, 2026)',
+        url: 'https://www.charlottecountryday.org/news-events/news-details-page/~board/school-news/post/middle-school-chamber-orchestra-earns-top-ratings-at-state-adjudication',
+      },
       { label: 'Fast Facts (honor societies)', url: 'https://www.charlottecountryday.org/about/fast-facts' },
     ],
   },

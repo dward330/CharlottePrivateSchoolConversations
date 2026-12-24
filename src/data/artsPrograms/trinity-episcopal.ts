@@ -110,7 +110,7 @@ export const trinityEpiscopal: ArtsProgram = {
           'Beginning in 5th Grade, students may choose one of two ensembles: chorus or band',
           'Ensembles perform at chapels, commencement, and venues outside of school',
           'No audition is described — the choice is between two ensembles, not a competition for a seat',
-          'Trinity does not offer strings or orchestra. An older page from 2021 that said otherwise is no longer up',
+          'Trinity does not offer strings or orchestra',
         ],
       },
       {
@@ -131,7 +131,7 @@ export const trinityEpiscopal: ArtsProgram = {
         text: 'Ensembles may perform at chapels, commencement and various venues outside of school. The school posts full-length recordings to its own Vimeo channel instead of a photo gallery. The full concerts and plays, including the Shakespeare review, run 20 to 70 minutes each. Visual work travels further: to two off-campus Charlotte venues in 2026 alone, the Carolina Theatre and the VAPA Center.',
       },
       {
-        label: 'The wording shift, preserved',
+        label: 'Chorus or choir?',
         text: 'The 5th-grade ensemble is called chorus, and the 6th-grade one is called choir.',
       },
       // No "What is not published" row (user, 2026-09-16) — it inventoried

@@ -276,7 +276,7 @@ export const davidsonDay: SportsProgram = {
       },
       {
         program: '2025–26',
-        text: "A down year. Girls soccer's three-peat and boys soccer's two-year title run both ended, volleyball lost the final, and both cross country titles went elsewhere. Girls soccer fell from 14–2 champions to 3–11. Some of these teams also had coaching changes. Soccer changed hands after 2024–25, and girls basketball has had seven head coaches in the eight seasons on record.",
+        text: "A down year. Girls soccer's three-peat and boys soccer's two-year title run both ended, volleyball lost the final, and both cross country titles went elsewhere. Girls soccer fell from 14–2 champions to 3–11. There were coaching changes too. Soccer changed hands after 2024–25, and girls basketball has had seven head coaches in the eight seasons on record.",
       },
     ],
     sources: [
@@ -528,7 +528,7 @@ export const davidsonDay: SportsProgram = {
       { name: 'P. Letourneau', role: 'Soccer — succeeded Laatsch', width: 0.12, since: 'since 2025' },
     ],
     worthKnowing:
-      'we can name head coaches for only three of the school’s sports: volleyball, soccer and basketball. The school does not publish a coaching directory, and its athletics website is offline. Volleyball’s Catherine Glass and soccer’s Brad Laatsch have had long tenures that produced titles. Basketball is the opposite, with at least seven boys head coaches since 2008 and seven girls head coaches in eight documented seasons. The 2024 title-winning coach, James Long, left for the college ranks a season later.',
+      'head coaches are listed here for only three of the school’s sports: volleyball, soccer and basketball. The school does not publish a coaching directory, and its athletics website is offline. Volleyball’s Catherine Glass and soccer’s Brad Laatsch have had long tenures that produced titles. Basketball is the opposite, with at least seven boys head coaches since 2008 and seven girls head coaches in eight documented seasons. The 2024 title-winning coach, James Long, left for the college ranks a season later.',
     sources: [
       { label: 'davidsonday.org — Athletics', url: ATHLETICS },
       {

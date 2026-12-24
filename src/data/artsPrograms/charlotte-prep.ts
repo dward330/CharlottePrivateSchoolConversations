@@ -73,7 +73,7 @@ export const charlottePrep: ArtsProgram = {
         grades: '5–8',
         items: [
           'Students may choose between Chorus and Band as 5th graders, while they keep taking both Drama and Art',
-          'Once they are in 7th grade, they may choose between Drama and Art',
+          'From 7th grade, students may choose between Drama and Art',
           'Middle School drama runs as year-long electives',
           'The spring show is open to 3rd–8th grade artists',
         ],

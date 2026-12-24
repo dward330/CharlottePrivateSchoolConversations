@@ -108,7 +108,7 @@ export const providenceDay: ArtsProgram = {
 
   theatre: {
     headline:
-      'A play and a musical every year in a 500-seat home theatre — with one confirmed Blumey win and a strong NCTC one-act record.',
+      'A play and a musical every year in a 500-seat home theatre — with one Blumey win and a strong NCTC one-act record.',
     subhead:
       'The Blumeys are Blumenthal Performing Arts’ regional high-school musical-theater awards, judged at home-venue performances; 59 schools submitted in 2026. NCTC is the NC Theatre Conference one-act festival circuit.',
     seasonTitle: 'The season rhythm — every year, on the McMahon stage',
@@ -351,7 +351,7 @@ export const providenceDay: ArtsProgram = {
       },
       {
         label: 'Design and tech are first-class',
-        text: 'technical theatre starts in Middle School, and "Set Builds" gets its own showcase section. Students win named NCTC awards in lighting, set design, stage management and carpentry. One student earned Blumey Best Student Set Designer placements in both 2024 and 2026.',
+        text: 'technical theatre starts in Middle School, and set builds get their own showcase section. Students win named NCTC awards in lighting, set design, stage management and carpentry. One student earned Blumey Best Student Set Designer placements in both 2024 and 2026.',
       },
       {
         label: 'A working wet darkroom',

@@ -1,5 +1,5 @@
 # Charlotte Country Day School — The Arts
-> Distilled from 9 source document(s) in `source-material/the-arts/charlotte-country-day/`. Auto-extracted full text, lightly cleaned. Rebuilt 2026-11-22.
+> Distilled from 9 source document(s) in `source-material/the-arts/charlotte-country-day/`. Auto-extracted full text, lightly cleaned. Rebuilt 2026-12-24.
 **Documents:** Arts Redesign Deep Research, Awards and Recognition, Deep Research, Drama, Facilities, Music Ensembles Web Check 2026, Music, Program Overview, Visual Arts
 
 
@@ -112,9 +112,9 @@ https://www.charlottecountryday.org/cd-experience/arts
 - **Mixed Choir** in grades 7–8.
 - Drama with staged Middle School plays and musicals (recent: *Aladdin, Jr.*).
 - Visual arts across 3 dedicated rooms.
-- **MS Chamber Orchestra top state adjudication ratings** — **[NOT FOUND]**. No page fetched in
- this pass documents a specific adjudication rating, year, or festival for a Middle School
- Chamber Orchestra. Do not surface as verified.
+- **MS Chamber Orchestra top state adjudication ratings** — **[VERIFIED 2026-12-24]**. The school’s
+ March 10, 2026 news story says the group earned Superior ratings from every judge at the North
+ Carolina Music Educators Association’s Music Performance Adjudication: https://www.charlottecountryday.org/news-events/news-details-page/~board/school-news/post/middle-school-chamber-orchestra-earns-top-ratings-at-state-adjudication
 - **MS "The Iron Ring" NCTC honors** — **[NOT FOUND]**. No source located naming *The Iron Ring*
  or a Middle School NCTC award. Flag as unverified in the app.
 
@@ -439,8 +439,8 @@ https://www.charlottecountryday.org/cd-experience/arts
  Institute**, **Eastern Music Festival**, **Heifetz International Summer Music Institute**
  - These are strong, recognizable credentials. Note they are *student placements the school
  reports*, not counts — no numbers per year were published. **[NOT FOUND]** for counts.
-- **MS Chamber Orchestra top state adjudication ratings** — **[NOT FOUND]**. No festival,
- year, or rating located.
+- **MS Chamber Orchestra top state adjudication ratings** — **[VERIFIED 2026-12-24]**, March 10, 2026
+ school news story (see the Middle School section above).
 - **Tri-M Music Honor Society chapter** — **[NOT FOUND]**. Not mentioned on any page fetched.
  Do not assert.
 - **Fine Arts Honor Society** — **[NOT FOUND]** as a named CCD chapter.
@@ -682,8 +682,8 @@ Press / third party
  be pulled manually; none were exposed in fetched content.
 
 **Medium priority**
-5. **MS Chamber Orchestra "top state adjudication ratings": [NOT FOUND]** — no festival, year or
- rating.
+5. **MS Chamber Orchestra "top state adjudication ratings": [RESOLVED 2026-12-24]** — see the
+ Middle School section above.
 6. **MS "The Iron Ring" NCTC honors: [NOT FOUND]** — the title appears nowhere in sources fetched.
 7. **The ~39 US fine arts courses figure: [SCHOOL-CLAIM]** — no itemized catalog located to
  corroborate.
@@ -699,10 +699,7 @@ Press / third party
 **Lower priority**
 12. **Tri-M Music Honor Society and National Art Honor Society chapters: [NOT FOUND]** — neither
  is mentioned on any CCD page fetched. Art Honor Society service projects likewise **[NOT FOUND]**.
-13. **Arts department chair / visual arts chair / choral director names: [NOT FOUND].** Only
- Jenny Goodfellow (theatre), Chris Rydel (US instrumental), Stacy Utley (US art), Karl Hoffman
- (technical director), Linda Booth (choreography), Megan DeLaura and Lindsey Schroeder (music
- direct
+13. **Arts department chair / vi
 
 …[truncated]
 
@@ -1032,6 +1029,7 @@ External context: Blumey Awards (Blumenthal Performing Arts); NC Theatre Confere
 - https://www.charlottecountryday.org/news-events/news-details-page/~board/school-news/post/award-winning-theater-program
 - https://www.charlottecountryday.org/news-events/news-details-page/~board/school-news/post/blumey-nominations-recognize-excellence-in-high-school-musical-theater
 - https://www.charlottecountryday.org/news-events/news-details-page/~board/school-news/post/jenny-goodfellow-receives-2022-k12-theatre-arts-educator-award
+- https://www.charlottecountryday.org/news-events/news-details-page/~board/school-news/post/middle-school-chamber-orchestra-earns-top-ratings-at-state-adjudication
 - https://www.charlottecountryday.org/news-events/news-details-page/~board/school-news/post/something-rotten-nominated-for-numerous-blumey-awards
 - https://www.charlottecountryday.org/news-events/news-details-page/~board/school-news/post/students-shine-on-stage-and-backstage-at-blumey-awards
 - https://www.facebook.com/charlottecountryday/videos/theatre-director-jenny-newell-goodfellow-shared-these-photos-and-some-highlights/463643344426591/

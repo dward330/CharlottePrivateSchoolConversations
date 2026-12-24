@@ -110,7 +110,7 @@ export const davidsonDay: ArtsProgram = {
         text: 'The Visual Arts room is well equipped, as a catalog photo shows: flat-file drawing cabinets · wall storage · a sink and wet area · tabletop easels · a plaster bust · student work throughout. It looks like a true art studio.',
       },
       {
-        label: 'Not found',
+        label: 'Not published',
         text: 'The school does not publish these: a visiting-artist or artist-in-residence series · a parent arts organization · an arts festival or gallery-night calendar · its arts teachers’ names.',
       },
     ],
@@ -295,13 +295,13 @@ export const davidsonDay: ArtsProgram = {
         detail: 'student work is displayed throughout the art studio; no gallery space is named',
       },
       {
-        when: 'Not found',
+        when: 'Not published',
         name: 'No public show',
         detail: 'no student art show, exhibition calendar or Art Honor Society chapter is published',
       },
     ],
     footnote:
-      'The school does not name its visual arts, photography or AP Studio Art teachers. It says students building AP portfolios apply to schools such as the Savannah College of Art and Design, Rhode Island School of Design and Chapman University. That is where students apply, not where they were admitted. The school does not say whether it supplies cameras, though catalog photos show students with their own DSLR cameras. One related honor is worth knowing. A sophomore was named Photographer of the Year in the Private School Journalism Association contest, co-sponsored by Quill and Scroll, announced April 2025. But that came through the yearbook and journalism program, which the catalog places under English, not the arts department.',
+      'The school does not name its visual arts, photography or AP Studio Art teachers. It says students building AP portfolios apply to schools such as the Savannah College of Art and Design, Rhode Island School of Design and Chapman University. The school does not say whether it supplies cameras, though catalog photos show students with their own DSLR cameras. One related honor is worth knowing. A sophomore was named Photographer of the Year in the Private School Journalism Association contest, co-sponsored by Quill and Scroll, announced April 2025. But that came through the yearbook and journalism program, which the catalog places under English, not the arts department.',
     sources: [
       { label: '2026-27 Upper School Course Catalog', url: DD_CATALOG },
       { label: 'davidsonday.org — Arts', url: DD_ARTS },

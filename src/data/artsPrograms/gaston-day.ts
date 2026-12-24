@@ -172,7 +172,7 @@ export const gastonDay: ArtsProgram = {
   /* ------------------------------------------------------------ 2c music -- */
   music: {
     headline:
-      'Chorus students earned “superior” ratings in regional adjudications across six years, and the program has sent students on to the UNC School of the Arts and Governor’s School.',
+      'The school says its chorus students earned superior ratings in regional adjudications across six years. The program has sent students on to the UNC School of the Arts and Governor’s School.',
     subhead:
       'Music is taught as a practice rather than a subject — the curriculum covers singing, movement, improvisation, reading, writing and performing.',
     boardTitle: 'The ensembles',
@@ -210,7 +210,7 @@ export const gastonDay: ArtsProgram = {
     ladder: [
       {
         label: 'Regional adjudication',
-        text: 'Chorus students earned “superior” ratings in regional adjudications over six years — a sustained record rather than a single strong year.',
+        text: 'The school says its chorus students earned superior ratings in regional adjudications over six years — a sustained record rather than a single strong year.',
       },
       {
         label: 'Conservatory admission',
@@ -302,7 +302,7 @@ export const gastonDay: ArtsProgram = {
       },
       {
         label: 'Recognition is sustained, not one-off',
-        text: 'Six years of “superior” regional chorus adjudications, and admissions to UNC School of the Arts and Governor’s School.',
+        text: 'The school reports six years of superior ratings in regional chorus adjudications, and admissions to UNC School of the Arts and Governor’s School.',
       },
       {
         label: 'Blutopia is a genuine distinction',

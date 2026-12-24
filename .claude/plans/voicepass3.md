@@ -73,3 +73,22 @@ As in `voicepass.md`, plus:
 ## Open questions
 
 - Kept lines — **default:** none.
+
+## Implementation notes
+
+### Phase 1 (2026-12-24)
+
+- **Kept lines:** the user gave none, so all 204 rewrites went in.
+- **Own read:** every change was read old against new. Five were reworded before the review: V2824 (Covenant
+  Day soccer, "ranked first in the nation" credited to the school again), V4188 (Carmel, a loose "Footloose
+  sold out." dropped; the season list above it says so), V3458c (Latin, "its visual arts faculty"), V4094a
+  (Davidson Day, "very own School of Rock"), and V4088b (Davidson Day, the "Matilda Jr." lines dropped: our
+  record says no source ties that show to the school, so a parent never needed the correction).
+- **Beyond the 204:** the review added seven rows to `rewrites.json`: X4–X6 (Gaston Day chorus ratings), X7
+  (Trinity label), X8 and X9 (Davidson Day "Not published" labels) and V3356, moved out of `mild.json`.
+  Phase 2 translates these too. `apply.mjs` would now count 211 rows.
+- **New fact, from the school's live site:** Country Day's Middle School Chamber Orchestra ratings (news story of
+  March 10, 2026), recorded and ingested in its Arts research record.
+- **`check:live`** fails as expected until Phase 2, only in this batch's overlays.
+- **Browser:** every change was found on its page and in the Compare tooltips, with no overflow or script error.
+- **`check:metrics`** fails on files this batch does not touch, exactly as it did for batch 2.

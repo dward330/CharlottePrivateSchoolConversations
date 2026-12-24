@@ -1,6 +1,6 @@
 # Voice batch 3: before and after
 
-204 changes. To keep an original, give its number.
+211 changes. To keep an original, give its number.
 
 ## Your call first
 
@@ -296,7 +296,7 @@ Page: `/school/charlotte-country-day/#topic-the-arts`
 
 - **V3795** `music.ladderNote`
   - Before: Two claims could not be backed up, so they are left out on purpose. One is the Middle School Chamber Orchestra’s "top state adjudication ratings" (no festival, year or rating could be located). The other is an itemized record of the "20+ music events" figure.
-  - After: The school also says its Middle School Chamber Orchestra has earned top ratings at state adjudication. It does not name the festival, year or rating, or list its 20+ music events, so ask about both.
+  - After: In March 2026 the school shared that its Middle School Chamber Orchestra earned Superior ratings from every judge at the North Carolina Music Educators Association’s Music Performance Adjudication. The school does not list its 20+ music events, so ask which ones students take part in.
 
 - **V3813a** `visual.footnote`
   - Before: No visual arts or arts department chair is named publicly. The school cites recognition at:
@@ -414,7 +414,7 @@ Page: `/school/charlotte-prep/#topic-the-arts`
 
 - **V4504** `ladder.divisions[2].items[1]`
   - Before: "Once they are in 7th grade they may choose between Drama and Art."
-  - After: Once they are in 7th grade, they may choose between Drama and Art
+  - After: From 7th grade, students may choose between Drama and Art
 
 - **V4511** `ladder.enrichment[1].text`
   - Before: The school’s Fine Arts page says students have performed at the Biltmore Estate, at Charlotte Knights and Hornets games, "and with Distinguished Concerts International New York at Carnegie Hall".
@@ -540,7 +540,7 @@ Page: `/school/davidson-day/#topic-the-arts`
 
 - **V4122** `visual.footnote`
   - Before: No visual arts, photography or AP Studio Art teacher is named in any source. The school states that students building AP portfolios "pursue admission" at schools such as the Savannah College of Art and Design, Rhode Island School of Design and Chapman University. Note the careful wording: it describes where students apply, not confirmed admissions. Whether the school supplies cameras is unpublished, though catalog photos show students with their own DSLR cameras.
-  - After: The school does not name its visual arts, photography or AP Studio Art teachers. It says students building AP portfolios apply to schools such as the Savannah College of Art and Design, Rhode Island School of Design and Chapman University. That is where students apply, not where they were admitted. The school does not say whether it supplies cameras, though catalog photos show students with their own DSLR cameras.
+  - After: The school does not name its visual arts, photography or AP Studio Art teachers. It says students building AP portfolios apply to schools such as the Savannah College of Art and Design, Rhode Island School of Design and Chapman University. The school does not say whether it supplies cameras, though catalog photos show students with their own DSLR cameras.
 
 - **V4123** `verdict.headline`
   - Before: with a real Blumey record and a full visual ladder, but almost nothing about it published.
@@ -549,6 +549,14 @@ Page: `/school/davidson-day/#topic-the-arts`
 - **V4129** `verdict.holdsUp[2].label`
   - Before: The Blumey record is program-level, not just lucky individuals
   - After: The Blumeys have honored the whole program, not just individuals
+
+- **X8** `ladder.enrichment[3].label`
+  - Before: Not found
+  - After: Not published
+
+- **X9** `visual.exhibits[3].when`
+  - Before: Not found
+  - After: Not published
 
 
 ## Gaston Day School
@@ -570,6 +578,18 @@ Page: `/school/gaston-day/#topic-the-arts`
 - **V4401** `verdict.holdsUp[0].label`
   - Before: The facility is real and named
   - After: A dedicated, named arts center
+
+- **X4** `music.headline`
+  - Before: Chorus students earned “superior” ratings in regional adjudications across six years, and the program
+  - After: The school says its chorus students earned superior ratings in regional adjudications across six years. The program
+
+- **X5** `music.ladder[0].text`
+  - Before: Chorus students earned “superior” ratings in regional adjudications over six years — a sustained record rather than a single strong year.
+  - After: The school says its chorus students earned superior ratings in regional adjudications over six years — a sustained record rather than a single strong year.
+
+- **X6** `verdict.holdsUp[1].text`
+  - Before: Six years of “superior” regional chorus adjudications, and admissions to UNC School of the Arts and Governor’s School.
+  - After: The school reports six years of superior ratings in regional chorus adjudications, and admissions to UNC School of the Arts and Governor’s School.
 
 
 ## Hickory Grove Christian School
@@ -595,7 +615,7 @@ Page: `/school/providence-day/#topic-the-arts`
 
 - **V3291** `theatre.headline`
   - Before: with one verified Blumey win and a genuinely strong NCTC one-act record.
-  - After: with one confirmed Blumey win and a strong NCTC one-act record.
+  - After: with one Blumey win and a strong NCTC one-act record.
 
 - **V3300** `theatre.whoRunsIt`
   - Before: The awards page gives "Set Builds" its own media section alongside "Productions."
@@ -645,6 +665,10 @@ Page: `/school/providence-day/#topic-the-arts`
   - Before: the bodies whose honors circuits the pipeline in card 1c actually feeds.
   - After: the groups behind the honors that PD’s arts students work toward.
 
+- **V3356** `verdict.holdsUp[3].text`
+  - Before: and "Set Builds" gets its own showcase section.
+  - After: and set builds get their own showcase section.
+
 
 ## Trinity Episcopal School
 
@@ -660,7 +684,7 @@ Page: `/school/trinity-episcopal/#topic-the-arts`
 
 - **V4429** `ladder.divisions[1].items[3]`
   - Before: NOT offered: strings or orchestra. Neither exists at Trinity; a 2021 page that said otherwise is dead
-  - After: Trinity does not offer strings or orchestra. An older page from 2021 that said otherwise is no longer up
+  - After: Trinity does not offer strings or orchestra
 
 - **V4431** `ladder.divisions[2].items[0]`
   - Before: "Sixth-grade students choose from one of two ensembles: Choir or Band."
@@ -709,6 +733,10 @@ Page: `/school/trinity-episcopal/#topic-the-arts`
 - **V4477** `visual.footnote`
   - Before: Jen Rankey-Zona is Visual Art Director and an art teacher, and "a founding Trinity faculty member."
   - After: Jen Rankey-Zona is Visual Art Director, an art teacher and a founding Trinity faculty member.
+
+- **X7** `ladder.enrichment[1].label`
+  - Before: The wording shift, preserved
+  - After: Chorus or choir?
 
 
 # Sports
@@ -839,7 +867,7 @@ Page: `/school/davidson-day/#topic-sports`
 
 - **V2942** `record.seasonDetail[2].text`
   - Before: Coaching turnover is the visible common factor: soccer changed hands after 2024–25, and girls basketball has had seven head coaches in eight documented seasons.
-  - After: Some of these teams also had coaching changes. Soccer changed hands after 2024–25, and girls basketball has had seven head coaches in the eight seasons on record.
+  - After: There were coaching changes too. Soccer changed hands after 2024–25, and girls basketball has had seven head coaches in the eight seasons on record.
 
 - **V2951a** `pipeline.funnelNote`
   - Before: These are documented floors, not a census.
@@ -851,7 +879,7 @@ Page: `/school/davidson-day/#topic-sports`
 
 - **V3015** `coaching.worthKnowing`
   - Before: the school publishes no coaching directory, so head coaches are documented for only three of its sports: volleyball, soccer and basketball. That is because its official athletics website is offline.
-  - After: we can name head coaches for only three of the school’s sports: volleyball, soccer and basketball. The school does not publish a coaching directory, and its athletics website is offline.
+  - After: head coaches are listed here for only three of the school’s sports: volleyball, soccer and basketball. The school does not publish a coaching directory, and its athletics website is offline.
 
 
 ## Gaston Day School
