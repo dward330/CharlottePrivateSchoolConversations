@@ -1,6 +1,6 @@
 # Voice batch 3: before and after
 
-211 changes. To keep an original, give its number.
+212 changes. To keep an original, give its number.
 
 ## Your call first
 
@@ -284,7 +284,7 @@ Page: `/school/charlotte-country-day/#topic-the-arts`
 
 - **V3785** `music.boardNote`
   - Before: No choral director or arts department chair is named on the public pages. The school counts eight ensembles. The board lists 13 groups and classes across both divisions, including Piano class and General Music, so the school’s count uses a narrower definition it does not state.
-  - After: The school does not name a choral director or arts department chair on its site. The school counts eight ensembles. The board here lists 13 groups and classes across both divisions, including Piano class and General Music, so it counts more broadly than the school does.
+  - After: The school does not name a choral director or arts department chair on its site. The school counts eight ensembles. The board here lists 14 groups and classes across both divisions, including Piano class and General Music, so it counts more broadly than the school does. The school does not say how students join the Middle School Chamber Orchestra.
 
 - **V3792** `music.ladder[2].text`
   - Before: But the school reports them as placements students reach, with no counts for each year.
@@ -317,6 +317,10 @@ Page: `/school/charlotte-country-day/#topic-the-arts`
 - **V3825** `verdict.holdsUp[4].text`
   - Before: NCTC named Jenny Goodfellow North Carolina’s 2022 K-12 Theatre Arts Educator — verified on NCTC’s own awards page, not the school’s.
   - After: NCTC named Jenny Goodfellow North Carolina’s 2022 K-12 Theatre Arts Educator.
+
+- **X10** `music.subhead`
+  - Before: The school reports students earn recognition at 20+ state and regional music events a year; no itemized list of those events or results is published.
+  - After: The school reports students earn recognition at 20+ state and regional music events a year.
 
 
 ## Charlotte Latin School

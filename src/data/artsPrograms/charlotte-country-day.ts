@@ -21,9 +21,10 @@
 // Several baseline claims did NOT survive checking and are therefore absent
 // here rather than asserted: the MS "Iron Ring" NCTC honor. (The Middle School
 // Chamber Orchestra's ratings were confirmed on the school's own news page on
-// 2026-12-24, plan `voicepass3`. Tri-M and the National Art Honor Society were later found on the Fast Facts page, and the
-// Upper School course guide names the AP Studio and IB Art titles and the
-// three auditioned honors groups — plan `consistency2`, CCD-9 and CCD-R1.)
+// 2026-12-24, plan `voicepass3`. Tri-M and the National Art Honor Society were
+// later found on the Fast Facts page, and the Upper School course guide names
+// the AP Studio and IB Art titles and the three auditioned honors groups — plan
+// `consistency2`, CCD-9 and CCD-R1.)
 //
 // The strongest independently verified credential is not a trophy at all:
 // NCTC named Jenny Goodfellow North Carolina's 2022 K-12 Theatre Arts Educator,
@@ -223,7 +224,7 @@ export const charlotteCountryDay: ArtsProgram = {
     headline:
       'Eight ensembles across Middle and Upper School, tiered into honors and entry sections, feeding conservatory summers and national honor bands.',
     subhead:
-      'The school reports students earn recognition at 20+ state and regional music events a year; no itemized list of those events or results is published.',
+      'The school reports students earn recognition at 20+ state and regional music events a year.',
     tracks: [
       {
         label: 'Honors / select tier — Upper School',
@@ -243,12 +244,16 @@ export const charlotteCountryDay: ArtsProgram = {
         ensembles: ['Band', 'Orchestra', 'Mixed Choir (7–8)', 'General Music'],
       },
       {
+        label: 'Middle School — chamber group',
+        ensembles: ['Chamber Orchestra'],
+      },
+      {
         label: 'Classroom — theory track',
         ensembles: ['AP Music Theory'],
       },
     ],
     boardNote:
-      'Chris Rydel directs Upper School instrumental music. The school does not name a choral director or arts department chair on its site. The school counts eight ensembles. The board here lists 13 groups and classes across both divisions, including Piano class and General Music, so it counts more broadly than the school does. The Upper School course guide sets an audition for all four honors groups. Symphonic Band and Orchestra take students from the Middle School programs, or others by audition. Percussion Ensemble needs no musical experience.',
+      'Chris Rydel directs Upper School instrumental music. The school does not name a choral director or arts department chair on its site. The school counts eight ensembles. The board here lists 14 groups and classes across both divisions, including Piano class and General Music, so it counts more broadly than the school does. The school does not say how students join the Middle School Chamber Orchestra. The Upper School course guide sets an audition for all four honors groups. Symphonic Band and Orchestra take students from the Middle School programs, or others by audition. Percussion Ensemble needs no musical experience.',
     ladderTitle: 'The honors ladder — how far it goes',
     ladder: [
       {

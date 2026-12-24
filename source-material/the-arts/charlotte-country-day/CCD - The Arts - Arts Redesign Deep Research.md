@@ -733,3 +733,5 @@ https://www.charlottecountryday.org/news-events/news-details-page/~board/school-
 The earlier [NOT FOUND] was a miss by that pass, so the card now states the result. The Arts page still
 gives "20+" for "Number of prestigious music events and programs where our student musicians compete and
 earn recognition at top state and regional competitions", with no list.
+The story names the group and its director, Mandi Colson, an adult in a staff role. Neither it, the Music page nor the
+Middle School page says how students join it or whether it is separate from the Middle School Orchestra class.

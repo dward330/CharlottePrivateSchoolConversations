@@ -32,7 +32,7 @@ worked when every line reads naturally, no fact moved, and nine languages match.
 | File | What it holds |
 |---|---|
 | `rewrites.json` | The 1,265 clear changes: `id, batch, kind, school, area, file, path, text, old, new, why`, and `flags` on 197 of them (below). `text` is the whole passage and is the key. |
-| `mild.json` | The 733 mild ones, same shape. **Not in any of the five plans.** |
+| `mild.json` | The mild ones, same shape: 733 at first, 732 since batch 3 used V3356. **Not in any of the five plans.** |
 | `apply.mjs` | Applies one batch: `--batch N [--keep ids] [--dry-run]`. |
 | `brief.md` | The brief the scan's readers followed: what to flag, what to keep, how to rewrite. |
 
@@ -71,7 +71,7 @@ before translation. No card, section, title or layout changes, so there is no de
 
 ## Out of scope
 
-- The 733 mild rewrites.
+- The mild rewrites (732 left since batch 3).
 - Statements of faith and official names, which stay as published.
 - Card and area titles. If a title must change it needs `cardLinkAliases.ts`; none does here.
 - "Not a figure the school reports itself", which repeats across many Compare college notes.
