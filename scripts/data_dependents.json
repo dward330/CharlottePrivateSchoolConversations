@@ -327,7 +327,9 @@
       "review": [
         { "file": "src/data/transportation/<slug>.ts", "field": "the Carpool, Parking & Driving cells for pickup times and morning care (for Country Day: dismissals 1:15, 2:00, 2:50, 3:05, 3:10 and 3:15 pm; Supervised Morning Wait 7:15–7:45 am)", "why": "The Carpool card prints the same end-of-day times and the same morning care as the coverage rows, so they must match (plan transportccd)" }
       ],
-      "commands": []
+      "commands": [
+        "npm run check:consistency -- --report"
+      ]
     }
   ]
 }
