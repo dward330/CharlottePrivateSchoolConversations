@@ -4496,3 +4496,36 @@ No untouched translation changed.
   15-year window; older lines may use *గవాక్షం*.
 - hi "median" is *मध्यमान*, the approved word everywhere; some readers take it as "mean", so a change would be site-wide.
 - fr *établissement pourvoyeur* for "feeder school"; ar *رؤية كتابية للعالم* can also read as "written".
+
+## Speak with the school, batch 3 (`voicepass3`) — Phase 2, 2026-12-24
+
+197 English strings reworded in The Arts, Sports and the Compare and Course Offerings lines that restate them
+(151 / 41 / 3 / 2 per locale). Same method and rule as batches 1 and 2: each is a **revision of its approved
+predecessor**. No untouched translation changed.
+
+**Corrected centrally, against the English:**
+- "The school's athletics site" read as a *track-and-field* site in fr (*site de l'athlétisme*), it (*sito
+  dell'atletica*) and ht (*sit atletism*). It is now *site sportif*, *sito sportivo*, *sit atletik*.
+- es had dropped "a.m." from a 7:30 a.m. audition time. ar had given a staff title a gender the English does not state.
+- te "turned around" (a program) was mistranslated in the approved text; it is now *విజయాల బాట పట్టించారు*.
+- bn "arts department" was *চারুকলা*, which reads as visual art only; now *আর্টস বিভাগ*.
+
+**`check:digits`: 0 to review. `i18n:leaks` lists nothing from this batch.** Two staff quotes stay in English, as
+before (`ce45e843`, `8bae775e`).
+
+**"Chorus" and "choir" are deliberate English words on Trinity's page.** The school calls the 5th-grade ensemble
+chorus and the 6th-grade one choir, and `33805960` / `7e5f2123` explain it, so most languages, which have one word
+for both, keep the two in Latin letters. ht and ar put them in brackets after their own word.
+
+**Soft spots for a native reviewer:**
+- **"Athletic trainer"** is a medical role with no exact word: es *fisioterapeuta deportivo*, fr *préparateur sportif*,
+  ar *مدرّب رياضي*, bn *ক্রীড়া প্রশিক্ষক*, fa *مربی ورزشی* / *بدنسازی درمانی*. All are the forms already approved; most can
+  read as "coach". it *sala per le cure agli atleti* for "training room" (`26dda6e5`); fa keeps the approved
+  *اتاق تمرین*, a practice room.
+- **"Finalist placement"** (not a win): ar *مراكز نهائية*, fa *راه‌یابی به مرحلهٔ نهایی*.
+- **"Quieter results since":** ht *pi modès*, te *నెమ్మదించాయి*, bn "fewer successes since", hi *शांत*.
+- **"Regional adjudications":** fr *auditions régionales*, es *certámenes regionales*, bn *আঞ্চলিক বিচার*.
+- **"Chapels" and "commencement"** (Trinity, K–8): ar *الاجتماعات الروحية*, where an older line says *القدّاسات*;
+  te *స్నాతకోత్సవం* may sound too formal for grade 8; hi keeps both English words.
+- **"Seventh and 8th grade"** mixes a word and a digit in it, bn and fa, because the English does (`b5a49c63`, `d58cd5e6`).
+- es "Best Stage Management" is *Mejor Regiduría Estudiantil* in `6487e679`; other Latin lines say *Regidora*.

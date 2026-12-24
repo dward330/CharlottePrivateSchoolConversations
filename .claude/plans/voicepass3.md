@@ -1,7 +1,7 @@
 ---
 name: voicepass3
 title: Speak with the school, batch 3 of 5 — The Arts and Sports
-status: english-done
+status: implemented
 phases: 2
 created: 2026-12-24
 branch: feat/voicepass3
@@ -120,3 +120,21 @@ added to its ensemble board; (3) the `apply.mjs` note; (4) the mild count.
 
 Pass 3, all fixed: (1) V3780 removed from `mild.json`; (2) the new board row added to the review file; (3) the
 board note counts 15, AP Music Theory included.
+
+### Phase 2 (2026-12-24)
+
+- **Approval:** the user approved the English as it stood.
+- **Work:** 197 distinct strings per locale (151 / 41 / 3 / 2 across The Arts, Sports, Compare and Course
+  Offerings), equal in all nine. Each was revised from its approved predecessor by one translator per locale and
+  applied centrally by stamp. No untouched translation changed.
+- **Central wording fixes** in fr, it, ht, es and ar; they and the soft spots are in `src/data/overlays/NOTES.md`.
+- **Checks:** `npm run build` green (so `check:live` is back to 0); `check:fr`, `bidi`, `fa`, `hi`, `script`, and
+  `check_figures.py` and `check:sepdrift` per locale pass; `check:digits` 0 to review. `check_work_integrity.mjs`
+  was replaced by a scripted comparison, as in batches 1 and 2.
+- **Browser:** every changed line was found in es, hi and fa on all 13 school pages and in Compare, and in fa and ar
+  at 390px on three; no English left, no overflow, no script error. `audit:mobile`, `audit:rtlpunct` and
+  `audit:daterender` at default scope pass, run one at a time.
+- **Splices share a temp file**, so run them one locale at a time. Run together, they failed and were redone.
+- **English left as it was, for a later pass** (unchanged sentences outside this batch): `ce45e843` "could be found
+  for any year", `18c84067` "recognition found", `b46e323e` "longest verified", `5b756657` "documented seasons",
+  `eb143727` "thinner".
