@@ -214,7 +214,7 @@ export const charlotteChristian: AdmissionsProgram = {
             tag: 'by Jan 15',
             tagKind: 'outline',
             detail:
-              'There is a set window for this request. **After November 1**, ask your child\'s current teacher for the recommendation through the checklist in myCCS. It should be completed before **January 15, 2027**. That date falls **after** the Jan 2 application deadline, and it is not a misprint.',
+              'There is a set window for this request. **After November 1**, ask your child\'s current teacher for the recommendation through the checklist in myCCS. It should be completed before **January 15, 2027**. That date falls **after** the Jan 2 application deadline, so apply first and the recommendation can follow.',
           },
           {
             title: 'CAIS testing — WPPSI-IV',

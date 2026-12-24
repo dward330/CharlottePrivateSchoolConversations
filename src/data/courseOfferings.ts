@@ -8753,7 +8753,7 @@ const TRINITY_EPISCOPAL: CourseOfferings = {
               title: 'Spanish I',
               tag: 'High school course',
               description:
-                'Students graduate from Trinity having completed Spanish I, a high school level course. The school says they will be ready for Spanish II if they choose to continue.',
+                'Students who take Spanish complete Spanish I, a high school level course, by graduation. The school says they will be ready for Spanish II if they choose to continue.',
             },
             {
               title: 'Latin I',

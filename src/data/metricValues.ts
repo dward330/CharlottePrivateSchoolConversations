@@ -1928,7 +1928,7 @@ export const VALUE_METRICS: ValueMetric[] = [
       'charlotte-catholic': {
         kind: 'scope',
         text:
-          'Fifteen Blumey finalist places across three years, five in each of 2024, 2025 and 2026, with no win in 2025 or 2026. It is the strongest recent competitive result on record. The Speech & Debate team was also a state runner-up in 2017.',
+          'Fifteen Blumey finalist places across three years, five in each of 2024, 2025 and 2026, with no win in 2025 or 2026. It is the strongest recent competitive result. The Speech & Debate team was also a state runner-up in 2017.',
       },
       'gaston-day': {
         kind: 'official',
@@ -1991,7 +1991,7 @@ export const VALUE_METRICS: ValueMetric[] = [
       'charlotte-catholic': {
         kind: 'scope',
         text:
-          '100% is structurally true rather than a survey result. 70 approved service hours over four years is a graduation requirement at CCHS. That is 10 hours in 9th grade and 20 in each of 10th-12th, with at least 5 parish hours a year. Hours are due March 1, or April 1 in the 2026–27 handbook.',
+          'The figure is 100% because every student must serve to graduate: 70 approved service hours over four years is a graduation requirement at CCHS. That is 10 hours in 9th grade and 20 in each of 10th-12th, with at least 5 parish hours a year. Hours are due March 1, or April 1 in the 2026–27 handbook.',
       },
       cannon: {
         kind: 'scope',
@@ -5340,7 +5340,7 @@ export const VALUE_METRICS: ValueMetric[] = [
       },
       'davidson-day': {
         kind: 'school',
-        text: 'The school drafts the enrollment deposit immediately from the bank account on file. It does not publish the amount.',
+        text: 'Once a family submits the signed enrollment contract, the school drafts the deposit immediately from the bank account on file. It does not publish the amount.',
       },
       'gaston-day': {
         kind: 'school',

@@ -108,7 +108,7 @@ export const cannon: ClubsProgram = {
         valueLabel: 'experience tracks · one week each January',
         name: 'Winterm',
         detail:
-          'A week-long hands-on program after winter break. The school says it challenges students to think critically and practically, and to serve others. Service options include a Sea Island Habitat for Humanity trip and a food-bank week on hunger and food waste. The school describes three tracks: the First & Second Year Experience (local community), the Junior Experience (professional skills) and Trips and Certifications. It also says the week has four experiences in all.',
+          'A week-long hands-on program after winter break. The school says it challenges students to think critically and practically, and to serve others. Service options include a Sea Island Habitat for Humanity trip and a food-bank week on hunger and food waste. The school describes three tracks: the First & Second Year Experience (local community), the Junior Experience (professional skills) and Trips and Certifications. The school mentions four experiences in all, so ask what the fourth one is.',
         source: { label: 'Winterm', url: WINTERM },
       },
     ],

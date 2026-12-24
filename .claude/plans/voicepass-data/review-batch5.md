@@ -1,6 +1,6 @@
 # Voice batch 5: before and after
 
-293 changes. To keep an original, give its number.
+294 changes. To keep an original, give its number.
 
 ## Your call first
 
@@ -34,7 +34,7 @@ Covenant Day's Admissions guide now spells its preschool test the standard way e
 
 - Covenant Day School, Student Clubs: **V21188** `covenant-day:clusters.rows[0].note`
   - Before: The school’s flagship competitive club, named on its own high-school page. NC Mock Trial Program records show a "Covenant Day School Blue" team. The suffix implies more than one team.
-  - After: The school’s flagship competitive club. One team competes as "Covenant Day School Blue", so there may be more than one.
+  - After: The school’s flagship competitive club. The NC Mock Trial Program lists its team as Covenant Day School Blue, so there may be more than one.
 
 - Trinity Episcopal School, Student Clubs: **V21226b** `trinity-episcopal:clusters.rows[2].note`
   - Before: The Honor Council is the school’s only confirmed honor or leadership body. There is no National Junior Honor Society and no Student Council anywhere on the site or in the School Profile, despite third-party pages claiming both.
@@ -70,7 +70,7 @@ Page: `/school/cannon/#topic-student-clubs`
 
 - **V4827** `service.programs[2].detail`
   - Before: A week-long hands-on program after winter break that "challenges students to think critically and practically, to serve others," with service options such as a Sea Island Habitat for Humanity trip and a food-bank week on hunger and food waste. The page names three tracks: the First & Second Year Experience (local community), the Junior Experience (professional skills) and Trips and Certifications. The school says the week is "broken into four experiences."
-  - After: A week-long hands-on program after winter break. The school says it challenges students to think critically and practically, and to serve others. Service options include a Sea Island Habitat for Humanity trip and a food-bank week on hunger and food waste. The school describes three tracks: the First & Second Year Experience (local community), the Junior Experience (professional skills) and Trips and Certifications. It also says the week has four experiences in all.
+  - After: A week-long hands-on program after winter break. The school says it challenges students to think critically and practically, and to serve others. Service options include a Sea Island Habitat for Humanity trip and a food-bank week on hunger and food waste. The school describes three tracks: the First & Second Year Experience (local community), the Junior Experience (professional skills) and Trips and Certifications. The school mentions four experiences in all, so ask what the fourth one is.
 
 - **V21499** `cannon:catalog.verdict`
   - Before: One consolidated view of every student organization Cannon names directly, across Upper, Middle, and Lower School — the school publishes no chartered directory, so this is representative, not exhaustive.
@@ -520,7 +520,7 @@ Page: `/school/charlotte-christian/#topic-admissions`
 
 - **V371** `guide.bands[0].steps[4].detail`
   - Before: The request window is bounded at **both** ends: "**After November 1**, please request the teacher recommendation from your child's current teacher through the checklist in myCCS. The recommendation should be completed before **January 15, 2027**." That completion date falls **after** the Jan 2 application deadline — not a misprint.
-  - After: There is a set window for this request. **After November 1**, ask your child's current teacher for the recommendation through the checklist in myCCS. It should be completed before **January 15, 2027**. That date falls **after** the Jan 2 application deadline, and it is not a misprint.
+  - After: There is a set window for this request. **After November 1**, ask your child's current teacher for the recommendation through the checklist in myCCS. It should be completed before **January 15, 2027**. That date falls **after** the Jan 2 application deadline, so apply first and the recommendation can follow.
 
 - **V374** `guide.bands[0].steps[5].detail`
   - Before: "Contact a CAIS psychologist to schedule WPPSI-IV Test (Wechsler Preschool and Primary Scale of Intelligence - Fourth Edition). Request that scores be sent to Charlotte Christian School."
@@ -622,7 +622,7 @@ Page: `/school/charlotte-latin/#topic-admissions`
 
 - **V185b** `guide.bands[0].steps[3].detail`
   - Before: On the day, "your child will experience the joy of a Latin classroom for a few hours while you meet with current parents and hear from a panel of Upper School students."
-  - After: On the day, your child enjoys a few hours in a Latin classroom while you meet current parents and hear from a panel of Upper School students.
+  - After: On the day, your child spends a few hours in a Latin classroom while you meet current parents and hear from a panel of Upper School students.
 
 - **V188** `guide.bands[0].steps[4].detail`
   - Before: Testing "need[s] to be scheduled in advance."
@@ -897,7 +897,7 @@ Page: `/school/trinity-episcopal/#topic-course-offerings`
 
 - **V18274** `trinity-episcopal:divisions[1].departments[1].courses[0].description`
   - Before: "Students will graduate from Trinity having completed Spanish I, a high school level course, and will be ready for Spanish II should they choose to continue studying the language."
-  - After: Students graduate from Trinity having completed Spanish I, a high school level course. The school says they will be ready for Spanish II if they choose to continue.
+  - After: Students who take Spanish complete Spanish I, a high school level course, by graduation. The school says they will be ready for Spanish II if they choose to continue.
 
 - **V18275** `trinity-episcopal:divisions[1].departments[1].courses[1].description`
   - Before: "Middle School students choose between Latin and Spanish, completing Level 1, a high school course, by the end of their 8th Grade year."
@@ -1141,7 +1141,7 @@ Page: `/compare`, Student Clubs and Admissions.
 
 - **V20044** `[34].quals.charlotte-catholic.text`
   - Before: It is the strongest recent competitive result. The only alternative found is a Speech & Debate state runner-up finish from 2017 — nine years old, and older than any result shipped for another school here.
-  - After: It is the strongest recent competitive result on record. The Speech & Debate team was also a state runner-up in 2017.
+  - After: It is the strongest recent competitive result. The Speech & Debate team was also a state runner-up in 2017.
 
 - **V20061** `[35].quals.cannon.text`
   - Before: About 10,000 service hours a year, scoped to the Upper School page that carries it. This replaces an older ~15,000 school-wide figure the school no longer publishes.
@@ -1261,7 +1261,7 @@ Page: `/compare`, Student Clubs and Admissions.
 
 - **V20907** `[92].quals.davidson-day.text`
   - Before: The school’s enrollment instructions say “the enrollment deposit will be drafted immediately from the bank account on file.” Its pages do not give the amount.
-  - After: The school drafts the enrollment deposit immediately from the bank account on file. It does not publish the amount.
+  - After: Once a family submits the signed enrollment contract, the school drafts the deposit immediately from the bank account on file. It does not publish the amount.
 
 - **V20926** `[93].quals.cannon.text`
   - Before: The applicant’s checklist “may include” a readiness evaluation or an entrance evaluation, and Cannon does not name the test.
@@ -1375,6 +1375,10 @@ Page: `/compare`, Student Clubs and Admissions.
   - Before: This is the school’s “Grades 1-11 notification day,” and
   - After: This is the school’s notification day for Grades 1-11, and
 
+- **V20060** `[35].quals.charlotte-catholic.text`
+  - Before: 100% is structurally true rather than a survey result. 70 approved service hours over four years is a graduation requirement at CCHS.
+  - After: The figure is 100% because every student must serve to graduate: 70 approved service hours over four years is a graduation requirement at CCHS.
+
 
 # Other site-wide lines
 
@@ -1384,4 +1388,4 @@ Page: `/compare`, Student Clubs and Admissions.
 
 - **V22577** `cardLabels.verdictSynthesized_1a1d`
   - Before: Verdict synthesized by the researcher from the sources cited on cards 1a–1d
-  - After: Our own summary, drawn from the sources on cards 1a–1d
+  - After: Our own summary, drawn from the sources on the cards above

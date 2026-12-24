@@ -238,7 +238,7 @@ export const charlotteLatin: AdmissionsProgram = {
             tag: 'scheduled for you',
             tagKind: 'outline',
             detail:
-              'Required, and **this is the one band where you do not book it**: the admissions office schedules it for you. Every other grade schedules its own. On the day, your child enjoys a few hours in a Latin classroom while you meet current parents and hear from a panel of Upper School students.',
+              'Required, and **this is the one band where you do not book it**: the admissions office schedules it for you. Every other grade schedules its own. On the day, your child spends a few hours in a Latin classroom while you meet current parents and hear from a panel of Upper School students.',
           },
           {
             title: 'Complete the WPPSI assessment',

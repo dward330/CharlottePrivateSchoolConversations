@@ -84,7 +84,7 @@ As in `voicepass.md`, plus:
 
 ## After this batch
 
-All 1,265 clear rewrites have shipped. Ask the user whether to do the 721 in `mild.json`.
+All 1,265 clear rewrites have shipped. Ask the user whether to do the 718 in `mild.json`.
 
 ## Open questions
 
@@ -94,9 +94,9 @@ All 1,265 clear rewrites have shipped. Ask the user whether to do the 721 in `mi
 
 ### Phase 1 (2026-12-24)
 
-- **Kept lines:** the user gave none, so all 289 went in. Four rows were added: X21 and X22 (two Charlotte Latin
-  Compare cells that still quoted "notification day"), and V21163 and V21620 from `mild.json`, which restate changed
-  lines. `mild.json` holds 719; three of its rows were re-keyed to the new passages.
+- **Kept lines:** the user gave none, so all 289 went in. Five rows were added: X21 and X22 (two Charlotte Latin
+  Compare cells that still quoted "notification day"), and V21163, V21620 and V20060 from `mild.json`, which restate changed
+  lines. That makes 294, and `mild.json` holds 718; three of its rows were re-keyed to the new passages.
 - **Own read:** every change was read old against new. Two were reworded: V13856 (Charlotte Catholic, "its
   accreditation seal") and V115/V147 (Providence Day: the *tuition page* does not show the aid date; the rewrite had
   said the website).

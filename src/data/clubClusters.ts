@@ -339,7 +339,7 @@ const COVENANT_DAY: ClubClusters = {
       oneLiner: 'Courtroom artist: regional champion, 2025 NC state runner-up',
       evidence: 'verified',
       evidenceLabel: 'Verified — NC Mock Trial',
-      note: 'The school’s flagship competitive club. One team competes as "Covenant Day School Blue", so there may be more than one. A courtroom artist on that team won the courtroom-artist regional in Hickory and finished as 2025 State Champion Courtroom Artist runner-up.',
+      note: 'The school’s flagship competitive club. The NC Mock Trial Program lists its team as Covenant Day School Blue, so there may be more than one. A courtroom artist on that team won the courtroom-artist regional in Hickory and finished as 2025 State Champion Courtroom Artist runner-up.',
       source: 'ncmocktrial.org — regional & state courtroom-artist results',
     },
     {
