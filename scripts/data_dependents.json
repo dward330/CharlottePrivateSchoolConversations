@@ -147,7 +147,7 @@
         { "file": "src/data/metricValues.ts", "field": "ADMISSIONS_COMPARE_CYCLE", "why": "a new entry cycle rolls this constant and every adm-* date together" },
         { "file": "src/data/overlays/metric-values.<lang>.json", "field": "changed adm-* units", "why": "translation (Phase 2): re-splice by stamp" },
         { "file": "src/data/financialAidReports.ts", "field": "the school's fa-engine timeline: the aid application deadline and when aid offers are made (for Cannon: 15 Jan 2027 and March)", "why": "the guide's aid strip and the Financial Aid card state the same aid dates; Cannon's card kept a past year's deadline until plan cannonadmissions" },
-        { "file": "src/data/schoolGlance/<slug>.ts", "field": "a History entry that dates a program the guide names (for Hickory Grove: the 2013 International Student Program); for Trinity Episcopal: the Senior Leadership Team entry, which names Fé Patriciu, Chief Enrollment Officer (plan addschoolglancetrinity)", "why": "the guide's source label and School at a Glance's History date the same program (plan addschoolglancehg)" }
+        { "file": "src/data/schoolGlance/<slug>.ts", "field": "a History or leadership entry: one that dates a program the guide names (for Hickory Grove: the 2013 International Student Program); for Trinity Episcopal: the Senior Leadership Team entry, which names Fé Patriciu, Chief Enrollment Officer (plan addschoolglancetrinity)", "why": "the guide's source label and School at a Glance's History date the same program (plan addschoolglancehg); for Trinity Episcopal, the Senior Leadership Team entry gives the same person and title the guide's contacts print (plan addschoolglancetrinity)" }
       ],
       "commands": [
         "npm run check:admrows"
